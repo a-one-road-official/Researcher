@@ -1,0 +1,1155 @@
+{
+ "name": "アポロ技研",
+ "aliases": [],
+ "context": "神奈川県・資本金31173.4万円・東京都 ものづくり企業データベース",
+ "researched_at": "2026-12-01T05:19:45.573551+00:00",
+ "official_url": "https://www.apollo-g.co.jp/",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "■電子機器開発に関する総合的な技術支援/開発\n■プリント基板におけるCAD設計/製造/販売　■オリジナル製品の開発/製造/販売\n【主要取引先】キヤノン・ソニー・パナソニック・エプソン　等",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：1978年08月02日",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "荒井　勇輝",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "85人",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   }
+  ],
+  "資本金": [
+   {
+    "label": "資本金",
+    "value": "311百万円",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "224-0037神奈川県横浜市都筑区茅ケ崎南２－６－２５",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "売上の柱（何で稼ぐか）": [
+   {
+    "quote": "仕様作成から回路設計、ソフトウェア設計、機構設計、プリント基板実装設計、 基板製造、部品実装、部品調達、評価まで一貫した電子機器開発を行ないます",
+    "url": "https://www.apollo-g.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "基板に合わせて筐体の設計/製造または筐体に合わせて基板の設計/製造が可能です",
+    "url": "https://www.apollo-g.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品の仕様が決まっていなくても、ご相談いただければ製造可能な提案ができます",
+    "url": "https://www.apollo-g.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "フレキ、リジットフレキ基板の設計、製造",
+    "url": "https://www.apollo-g.co.jp/case/caseboard/",
+    "pass": 1
+   },
+   {
+    "quote": "「プラスチックフィルム」「ポリイミド」「PET」「液晶ポリマ」の材料を考慮した基板の設計、製造を行うことが可能です",
+    "url": "https://www.apollo-g.co.jp/case/caseboard/",
+    "pass": 1
+   },
+   {
+    "quote": "LED照明用として使用する高反射FPC基板の対応も可能で、リジット基板でいうところのレジストに白色カバーレイフィルム、または白色レジストを使用し製造いたします",
+    "url": "https://www.apollo-g.co.jp/case/caseboard/",
+    "pass": 1
+   },
+   {
+    "quote": "片面～多層FPCに関しては多数の設計～製造実績がありますので、製造1枚からの対応もいたします",
+    "url": "https://www.apollo-g.co.jp/case/caseboard/",
+    "pass": 1
+   },
+   {
+    "quote": "また、リジット基板に実装出来る部品を実装することも出来るため、フレキ基板ではなく、リジットフレキ基板として製造する場合もあります",
+    "url": "https://www.apollo-g.co.jp/case/caseboard/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社はファブレスですので、基板の製造は全て外部に委託をしています",
+    "url": "https://www.apollo-g.co.jp/case/caseboard/",
+    "pass": 1
+   },
+   {
+    "quote": "案件に応じて、製造の可否、納期、コストに合わせて製造メーカーを選定し、最適な提案をすることが可能です",
+    "url": "https://www.apollo-g.co.jp/case/caseboard/",
+    "pass": 1
+   },
+   {
+    "quote": "国内外に、製造ネットワークがありますので、多種多様の対応が可能です",
+    "url": "https://www.apollo-g.co.jp/case/caseboard/",
+    "pass": 1
+   },
+   {
+    "quote": "ビアのインピーダンスを狙った値にコントロールするには、シミュレーション技術を用いて、ビア径やビア配置位置の検討が不可欠でありますが、製造制約を満たしつつ狙いのインピーダンス値に設計するには、基板設計テクニックと製造ノウハウ、そしてシミュレーションの協調設計が重要となってきます",
+    "url": "https://www.apollo-g.co.jp/case/casesim/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社、アポロ技研は、高い基板設計技術とシミュレーション、および、ファブレスの強みを生かし様々な製造知識を駆使して、PCI ExpressGen4、Gen5をはじめとする高速伝送線路を高品質に設計いたします",
+    "url": "https://www.apollo-g.co.jp/case/casesim/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタでこのようなものを製造しました",
+    "url": "https://www.apollo-g.co.jp/case/mechanical_design/",
+    "pass": 1
+   },
+   {
+    "quote": "シリアルラベルや警告ラベルの製造も可能です",
+    "url": "https://www.apollo-g.co.jp/case/mechanical_design/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂（プラスチック）の設計から製造まで行います",
+    "url": "https://www.apollo-g.co.jp/case/mechanical_design/",
+    "pass": 1
+   },
+   {
+    "quote": "また、組立製造まで対応致します",
+    "url": "https://www.apollo-g.co.jp/case/mechanical_design/",
+    "pass": 1
+   },
+   {
+    "quote": "PCカード開発用延長基板「CARD SIGNAL」発売 （販売終了）",
+    "url": "https://www.apollo-g.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "文字放送受信システム「MOJI－BIT」発売 （販売終了）",
+    "url": "https://www.apollo-g.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "車両管理システム「GPS21」発売 （販売終了）",
+    "url": "https://www.apollo-g.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "石油化学、食品メーカー、半導体メーカーなどその製造工程で利用される流量計や液面計の開発メーカーです",
+    "url": "https://www.apollo-g.co.jp/case/tokyokeiso/",
+    "pass": 1
+   },
+   {
+    "quote": "これらの製品開発にかかわる、基板設計シミュレーション~基板製造を当グループにご依頼いただいています",
+    "url": "https://www.apollo-g.co.jp/case/tokyokeiso/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置に組み込む超音波流量計を開発",
+    "url": "https://www.apollo-g.co.jp/case/tokyokeiso/",
+    "pass": 1
+   },
+   {
+    "quote": "―貴社の業務内容および超音波流量計について、ご紹介をお願いいたします",
+    "url": "https://www.apollo-g.co.jp/case/tokyokeiso/",
+    "pass": 1
+   },
+   {
+    "quote": "超音波流量計は、主に半導体の製造工程で使う半導体製造装置に組み込まれており、たとえばレジスト工程やエッチング工程、洗浄工程などで使用する水や薬液の量を測るのに必要な機器です",
+    "url": "https://www.apollo-g.co.jp/case/tokyokeiso/",
+    "pass": 1
+   },
+   {
+    "quote": "－細胞機能科学研究室の研究内容について、ご紹介をお願いいたします",
+    "url": "https://www.apollo-g.co.jp/case/hokudai/",
+    "pass": 1
+   },
+   {
+    "quote": "2～3年ほど悩み、光検出器メーカーに相談したところ、FPGAで優れた技術を有す会社があると紹介されました",
+    "url": "https://www.apollo-g.co.jp/case/hokudai/",
+    "pass": 1
+   },
+   {
+    "quote": "こうしたことに悩んでいる研究者がいたら、「FPGAの分野で、こんなによい装置とメーカーがある」とアポロ技研を紹介したいですね",
+    "url": "https://www.apollo-g.co.jp/case/hokudai/",
+    "pass": 1
+   },
+   {
+    "quote": "－長田教授の研究内容について、ご紹介をお願いいたします",
+    "url": "https://www.apollo-g.co.jp/case/kwansei_ac/",
+    "pass": 1
+   },
+   {
+    "quote": "2019年に日本科学未来館で開催された「ぴったりファクトリ」という展示会で紹介しました",
+    "url": "https://www.apollo-g.co.jp/case/kwansei_ac/",
+    "pass": 1
+   },
+   {
+    "quote": "開発から製造まで電子機器の開発一式を承ります",
+    "url": "https://www.apollo-g.co.jp/case/kwansei_ac/",
+    "pass": 1
+   },
+   {
+    "quote": "ご希望に合わせて、開発、基板設計、製造などの複数の工程にまたがるサービスをフレキシブルに提供いたします",
+    "url": "https://www.apollo-g.co.jp/case/kwansei_ac/",
+    "pass": 1
+   },
+   {
+    "quote": "創業以来40有余年、一貫してベストソリューションパートナー企業を目指し、専門技術の探求と品質向上に努めることで、設計・製造のエキスパートとして、お客様の信頼を頂戴し成長してまいりました",
+    "url": "https://www.apollo-g.co.jp/company/message/",
+    "pass": 1
+   },
+   {
+    "quote": "プリント基板CAD設計・プリント基板設計・製造",
+    "url": "https://recruit.fujiprix.com/apollo.html",
+    "pass": 3
+   },
+   {
+    "quote": "各種自動機、省力機器、パーツフィーダーの設計、製作、販売",
+    "url": "https://www.apollo-eng.co.jp/company/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "アポロ技研は、たくさんある工業製品の中でも主に最新のIT機器などで使われる「電子デバイス」を量産するための生産設備の開発から設計・製造まで一貫して行っている会社です",
+    "url": "https://job.mynavi.jp/27/pc/search/corp80275/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "アポロ技研は自動機の設計から製造の一貫メーカーとしての体制をつくり、他の生産設備メーカーではつくれない難易度の高い自動機の開発を目指してきました",
+    "url": "https://job.mynavi.jp/27/pc/search/corp80275/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "以来、アポロ技研は他に真似のできない精緻な機構と高い生産性をもった自動機開発に取り組みつつ、巻線機を主力製品に育て上げ、現在の大きな成長へと結びつけました",
+    "url": "https://job.mynavi.jp/27/pc/search/corp80275/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "◆各種産業用生産設備機械の開発・設計・製造・販売",
+    "url": "https://job.mynavi.jp/27/pc/search/corp80275/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "アポロ技研は、たくさんある工業製品の中でも主に最新のIT機器などで使われる「電子デバイス」を量産するための生産設備の開発から設計・製造まで一貫して行っている会社です",
+    "url": "https://job.mynavi.jp/28/pc/search/corp80275/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "◆各種産業用生産設備機械の開発・設計・製造・販売",
+    "url": "https://job.mynavi.jp/28/pc/search/corp80275/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "仕様作成から回路設計、機構設計、プリント基板実装設計、基板製造、",
+    "url": "https://type.jp/job-company/4147/",
+    "pass": 3
+   },
+   {
+    "quote": "■プリント基板におけるCAD設計/製造/販売 ■オリジナル製品の開発/製造/販売",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "■備品・消耗品の発注、在庫管理■オフィス設備・レイアウト・環境整備の管理■来客・電話・メール応対■社内文書・規定・契約書の管理、登記変更などの会社管理業務■法務管理（顧問弁護士との連携等）■安全衛生管理（衛生委員会運営補助、健康診断手配等） ★単なる事務作業に留まらず、組織全体の効率化を目指した業務改善案にも主体的に関われる、様々なご経験を積んでいただけるポジションです！ 募集職種 ◎未経験可【横浜市/総務担当】年休120日/残業月平均20H/プリント基板メーカー",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 アポロ技研株式会社 求人名 課長候補【新横浜/回路設計開発部】即戦力募集・様々な最終製品に携わる◎ 仕事の内容 これまでのご経験を活かし、開発部の課長候補として下記の業務をお任せします ■開発課業務のマネジメント（受注案件の進捗・予実管理） ■開発課メンバーのマネジメント（スキル管理、育成） ■業務支援（受注案件の要件定義、設計支援） ■顧客との関係構築（ニーズの共有、技術営業支援） ■グループ企業と連携したシナジーの創出（開発から量産製造までのワンストップサービス） 募集職種 課長候補【新横浜/回路設計開発部】即戦力募集・様々な最終製品に携わる◎",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "■お客様の要望やニーズを踏まえた仕様検討、基本設計/原価見積り対応/外部協力会社のプロジェクト管理(詳細設計、評価、納品) ◎産業設備（ロボット、半導体製造装置、包装機械、食品機械など）の設計分野を強化するためブラシレス、インバータ、サーボのモーター制御系経験者を募集！ 募集職種 【横浜/組込ソフト設計】様々な最終製品に関わる◎フレックスタイム制◎",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "≪具体的には≫ ■受託開発案件の要件定義/顧客との関係性構築(受諾ニーズの把握,営業活動等)■プロジェクトおよび案件の進捗管理 ■予実管理(売上･利益･KP等)■メンバーのマネジメントおよび育成 ■技術継承 ■社内調整(基板設計･シュミレーション･生産管理等の各部門との横断連携)■グループ企業との調整など ★顧客からの引き合い増加による組織強化になります",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 アポロ技研株式会社 求人名 【横浜/品質管理】未経験歓迎/完全週休二日制/転勤無/年休120日/月平均残業20H 仕事の内容 ■当社の製造・開発部門と連携し第三者評価の強化、当社の製造する製品品質評価の妥当性検証および品質管理プロセスの計画や実行、改善をリードしていただきます",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "【営業課長候補】電子機器受託開発/グループ拡大を牽引頂ける方/経験者採用 機械/電気/電子製品法人営業",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 アポロ技研株式会社 求人名 【営業課長候補】電子機器受託開発/グループ拡大を牽引頂ける方/経験者採用 仕事の内容 当面は既存クライアントを担当頂き、売上の維持・拡大をミッションとして頂きます",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "（部長昇格時の年収は920万円程度） 募集職種 【営業課長候補】電子機器受託開発/グループ拡大を牽引頂ける方/経験者採用",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 アポロ技研株式会社 求人名 【横浜/法人営業】未経験可！専門知識不要！最先端の技術開発を支える◎ 仕事の内容 電子機器開発の技術支援企業として、設計開発、回路設計、アートワーク設計、シミュレーション、コンサル、製造のみなど様々なお悩みに提案を行います",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "【営業部長候補】電子機器受託製造/グループ拡大を牽引頂ける方/ベテラン歓迎 機械/電気/電子製品法人営業",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 アポロ技研株式会社 求人名 【営業部長候補】電子機器受託製造/グループ拡大を牽引頂ける方/ベテラン歓迎 仕事の内容 当面は大型クライアントを含む既存クライアントを担当いただき、売上の維持・拡大をミッションとしてお任せします",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "（部長昇格時の年収は920万円程度） 募集職種 【営業部長候補】電子機器受託製造/グループ拡大を牽引頂ける方/ベテラン歓迎",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 アポロ技研株式会社 求人名 横浜/プリント基板設計(経験者向け)技術力でチームをリードいただける方へ 仕事の内容 ■業界のリーディングカンパニーとして創業48年の歴史を持つ弊社にて、基板設計の中心メンバーとしてご活躍いただけます■電子回路設計⇒基板製造⇒実装まで一連の流れをグループ内で完結できる環境です",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "電子回路設計から基板製造、実装まで一連の流れをグループ内で完結できるため、全体像を把握しながら業務を進められます",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 アポロ技研株式会社 求人名 【横浜/ソリューションエンジニア】製品開発への最適なソリューションを提供 仕事の内容 大手電機メーカー様を中心に、製品開発時の技術的な課題をヒアリング、課題解決に向けた技術提供や受託内容について当社営業と一緒に提案いただきます",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "★電子機器開発・基板設計・基板製造・電子部品実装・組立・筐体設計製造等などニーズにあわせ多岐に提案が可能です",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 アポロ技研株式会社 求人名 【横浜/インサイドセールス】電子機器開発における営業のトータルサポート 仕事の内容 電子機器の開発から製造販売までを行う当社にて、お客様との最初の商談機会創出や営業担当のサポート、チームの既存メンバーや営業担当と協力しながら売上を創るインサイドセールスをお任せします",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   }
+  ],
+  "客の産業（導入事例・取引先）": [
+   {
+    "quote": "実績/お客様の声│基板設計・シミュレーション・FPGA設計のアポロ技研",
+    "url": "https://www.apollo-g.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "脳波計のデジタルフィルタを実装し、FPGA・CPLD・CPUを1チップに統合した医療機器開発",
+    "url": "https://www.apollo-g.co.jp/case/casedevlop/",
+    "pass": 1
+   },
+   {
+    "quote": "上流の仕様提案から担う、医療機器向け制御システム開発（センサ・バルブ・ポンプ制御）",
+    "url": "https://www.apollo-g.co.jp/case/casedevlop/",
+    "pass": 1
+   },
+   {
+    "quote": "低誘導率で、高速伝送が出来るのが特長であり、通信システム、音響システム、医療機器などで使用されています",
+    "url": "https://www.apollo-g.co.jp/case/caseboard/",
+    "pass": 1
+   },
+   {
+    "quote": "案件に応じて、製造の可否、納期、コストに合わせて製造メーカーを選定し、最適な提案をすることが可能です",
+    "url": "https://www.apollo-g.co.jp/case/caseboard/",
+    "pass": 1
+   },
+   {
+    "quote": "国内においては、PCI Express Gen5が普及するまでには、まだ時間がありそうですが、Gen4については多くのメーカーで採用が進んできております",
+    "url": "https://www.apollo-g.co.jp/case/casesim/",
+    "pass": 1
+   },
+   {
+    "quote": "石油化学、食品メーカー、半導体メーカーなどその製造工程で利用される流量計や液面計の開発メーカーです",
+    "url": "https://www.apollo-g.co.jp/case/tokyokeiso/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は流量計の総合メーカーとして、流量計や液面レベル計などの製品をメインに扱っています",
+    "url": "https://www.apollo-g.co.jp/case/tokyokeiso/",
+    "pass": 1
+   },
+   {
+    "quote": "顕微鏡と光検出器について、日本には世界的に有名なメーカーがありますので、私たちでも手に入れられます",
+    "url": "https://www.apollo-g.co.jp/case/hokudai/",
+    "pass": 1
+   },
+   {
+    "quote": "海外の装置メーカーの開発した相関器は十分な性能があるのに、私たちのつくるFPGAのコントローラの性能がまったく足りず、開発は頓挫したのです",
+    "url": "https://www.apollo-g.co.jp/case/hokudai/",
+    "pass": 1
+   },
+   {
+    "quote": "2～3年ほど悩み、光検出器メーカーに相談したところ、FPGAで優れた技術を有す会社があると紹介されました",
+    "url": "https://www.apollo-g.co.jp/case/hokudai/",
+    "pass": 1
+   },
+   {
+    "quote": "こうしたことに悩んでいる研究者がいたら、「FPGAの分野で、こんなによい装置とメーカーがある」とアポロ技研を紹介したいですね",
+    "url": "https://www.apollo-g.co.jp/case/hokudai/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度な海外メーカーの装置を購入するには、膨大な予算が必要で、私たちには高額すぎて手を出せません",
+    "url": "https://www.apollo-g.co.jp/case/hokudai/",
+    "pass": 1
+   },
+   {
+    "quote": "実は、モノづくりの現場では「触感を計測したい」というニーズが多く、化粧品や素材、自動車などさまざまなメーカーから要望をいただいていました",
+    "url": "https://www.apollo-g.co.jp/case/kwansei_ac/",
+    "pass": 1
+   },
+   {
+    "quote": "そこで私たちは、メーカーと共同研究をさせていただきながら知見を積み、装置に触れたときの感覚を数値化する「触感計測装置」を独自開発したのです",
+    "url": "https://www.apollo-g.co.jp/case/kwansei_ac/",
+    "pass": 1
+   },
+   {
+    "quote": "ある化粧品メーカーから、試作品の触感計測装置で計測したいものがあると申し出がありました",
+    "url": "https://www.apollo-g.co.jp/case/kwansei_ac/",
+    "pass": 1
+   },
+   {
+    "quote": "群馬銀行、桐生信用金庫、みずほ銀行、三井住友銀行",
+    "url": "https://www.apollo-eng.co.jp/company/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "完全週休2日制で、退職金制度や育児・介護休業制度などがあります",
+    "url": "https://job.mynavi.jp/27/pc/search/corp80275/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "アポロ技研は自動機の設計から製造の一貫メーカーとしての体制をつくり、他の生産設備メーカーではつくれない難易度の高い自動機の開発を目指してきました",
+    "url": "https://job.mynavi.jp/27/pc/search/corp80275/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "本社（群馬県伊勢崎市）、福島工場（福島県伊達市）",
+    "url": "https://job.mynavi.jp/27/pc/search/corp80275/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "完全週休2日制で、退職金制度や育児・介護休業制度などがあります",
+    "url": "https://job.mynavi.jp/28/pc/search/corp80275/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "本社（群馬県伊勢崎市）、福島工場（福島県伊達市）",
+    "url": "https://job.mynavi.jp/28/pc/search/corp80275/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "40年来お付き合いが続く大手メーカーをはじめ多くの企業と、新製品開発時に真っ先にお声がけをいただけるほどの関係性を築いています",
+    "url": "https://type.jp/job-company/4147/",
+    "pass": 3
+   },
+   {
+    "quote": "近年、メーカー内での電子回路設計ができるエンジニアが減少しているという話もある中、同社には今もなお依頼が増加している",
+    "url": "https://type.jp/job-company/4147/",
+    "pass": 3
+   },
+   {
+    "quote": "大手メーカーから頼られるほどの技術力を身に付けた日には、何物にも代えがたいやりがいを得ることができるだろう",
+    "url": "https://type.jp/job-company/4147/",
+    "pass": 3
+   },
+   {
+    "quote": "【主要取引先】キヤノン・ソニー・パナソニック・エプソン 等",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "未経験可【横浜市/総務担当】年休120日/残業月平均20H/プリント基板メーカー 総務",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 アポロ技研株式会社 求人名 ◎未経験可【横浜市/総務担当】年休120日/残業月平均20H/プリント基板メーカー 仕事の内容 ■電子機器開発の技術支援開発企業である弊社にて、総務業務・管理業務を幅広くご担当いただきます",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "■備品・消耗品の発注、在庫管理■オフィス設備・レイアウト・環境整備の管理■来客・電話・メール応対■社内文書・規定・契約書の管理、登記変更などの会社管理業務■法務管理（顧問弁護士との連携等）■安全衛生管理（衛生委員会運営補助、健康診断手配等） ★単なる事務作業に留まらず、組織全体の効率化を目指した業務改善案にも主体的に関われる、様々なご経験を積んでいただけるポジションです！ 募集職種 ◎未経験可【横浜市/総務担当】年休120日/残業月平均20H/プリント基板メーカー",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 アポロ技研株式会社 求人名 課長候補【新横浜/回路設計開発部】即戦力募集・様々な最終製品に携わる◎ 仕事の内容 これまでのご経験を活かし、開発部の課長候補として下記の業務をお任せします ■開発課業務のマネジメント（受注案件の進捗・予実管理） ■開発課メンバーのマネジメント（スキル管理、育成） ■業務支援（受注案件の要件定義、設計支援） ■顧客との関係構築（ニーズの共有、技術営業支援） ■グループ企業と連携したシナジーの創出（開発から量産製造までのワンストップサービス） 募集職種 課長候補【新横浜/回路設計開発部】即戦力募集・様々な最終製品に携わる◎",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "メーカーと異なり、一つの製品ではなく、様々な製品に携われるのが面白さです",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "★製品例…様々な業種のIoT製品や、医療関連、民生品など多種多様",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "未経験歓迎 横浜/回路設計【大手メーカー向け製品設計 技術力向上 】 回路設計",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 アポロ技研株式会社 求人名 未経験歓迎★横浜/回路設計【大手メーカー向け製品設計◎技術力向上◎】 仕事の内容 ◆情報社会や生活に欠かせないエレクトロニクス製品の電子回路設計をお任せします◆熟練の技術者による教育体制で未経験の方でも基礎から技術習得ができます ◆様々な分野の製品開発を手掛けているため、多種多様な設計経験ができます◆設計はチームで行うため、熟練者のサポートを受けながら成功体験ができます",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "≪具体的には≫ ◆通信インフラ機器◆産業機器◆医用機器の各種制御ユニット,インターフェースユニット,電源ユニット◆通信インフラ機器のIoT端末,ゲートウェイ◆測定機器,ロガー◆各種センサーユニットなど 募集職種 未経験歓迎★横浜/回路設計【大手メーカー向け製品設計◎技術力向上◎】",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "現場を統括する部長候補として顧客の新製品開発に伴う部品選定や電子回路図作成等の実務の担当,組織のマネジメント業務をお任せします",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "≪具体的には≫ ■受託開発案件の要件定義/顧客との関係性構築(受諾ニーズの把握,営業活動等)■プロジェクトおよび案件の進捗管理 ■予実管理(売上･利益･KP等)■メンバーのマネジメントおよび育成 ■技術継承 ■社内調整(基板設計･シュミレーション･生産管理等の各部門との横断連携)■グループ企業との調整など ★顧客からの引き合い増加による組織強化になります",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "未経験歓迎 新横浜/回路設計【大手メーカー向け製品設計 技術力向上 】 回路設計",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 アポロ技研株式会社 求人名 未経験歓迎★新横浜/回路設計【大手メーカー向け製品設計◎技術力向上◎】 仕事の内容 ◆情報社会や生活に欠かせないエレクトロニクス製品の電子回路設計をお任せします◆熟練の技術者による教育体制で未経験の方でも基礎から技術習得ができます ◆様々な分野の製品開発を手掛けているため、多種多様な設計経験ができます◆設計はチームで行うため、熟練者のサポートを受けながら成功体験ができます",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "≪具体的には≫ ◆通信インフラ機器◆産業機器◆医用機器の各種制御ユニット,インターフェースユニット,電源ユニット◆通信インフラ機器のIoT端末,ゲートウェイ◆測定機器,ロガー◆各種センサーユニットなど 募集職種 未経験歓迎★新横浜/回路設計【大手メーカー向け製品設計◎技術力向上◎】",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "PL候補【横浜/回路設計】大手メーカーの様々な製品の設計 技術力向上 回路設計",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 アポロ技研株式会社 求人名 PL候補【横浜/回路設計】大手メーカーの様々な製品の設計◎技術力向上◎ 仕事の内容 ■プロジェクトのマネジメント（受注案件の進捗・予実管理）■プロジェクトメンバーのマネジメント（スキル管理、育成）■業務支援（受注案件の要件定義、設計支援）■顧客との折衝と提案 ≪具体的には≫ ◆通信インフラ機器◆産業機器◆医用機器の各種制御ユニット,インターフェースユニット,電源ユニット◆通信インフラ機器のIoT端末,ゲートウェイ◆測定機器,ロガー◆各種センサーユニットなど 募集職種 PL候補【横浜/回路設計】大手メーカーの様々な製品の設計◎技術力向上◎",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 アポロ技研株式会社 求人名 【営業課長候補】電子機器受託開発/グループ拡大を牽引頂ける方/経験者採用 仕事の内容 当面は既存クライアントを担当頂き、売上の維持・拡大をミッションとして頂きます",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "大型クライアントも担当頂きますので、当社事業成長に関わる重要なポジションとなります",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "未経験の方も技術社員が同行で知識習得が可能です！ ★お客様はソニー、キヤノン、パナソニック、エプソンなど大手メーカーも多く、ダイナミックなお仕事が可",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "人々の役に立つものを開発するメーカーを支えることにやりがいが感じられます",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 アポロ技研株式会社 求人名 【営業部長候補】電子機器受託製造/グループ拡大を牽引頂ける方/ベテラン歓迎 仕事の内容 当面は大型クライアントを含む既存クライアントを担当いただき、売上の維持・拡大をミッションとしてお任せします",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "ソニー・キヤノン・パナソニックなど大手メーカーからの案件に携わり、高品質な基板設計を担当",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "企業名 アポロ技研株式会社 求人名 【横浜/ソリューションエンジニア】製品開発への最適なソリューションを提供 仕事の内容 大手電機メーカー様を中心に、製品開発時の技術的な課題をヒアリング、課題解決に向けた技術提供や受託内容について当社営業と一緒に提案いただきます",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "★メーカーとは異なり、1機種の開発ではなく様々な最終製品に向けた電子機器や基板などを開発します",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   }
+  ],
+  "表彰・認定の記録": [
+   {
+    "quote": "案件に応じて、製造の可否、納期、コストに合わせて製造メーカーを選定し、最適な提案をすることが可能です",
+    "url": "https://www.apollo-g.co.jp/case/caseboard/",
+    "pass": 1
+   },
+   {
+    "quote": "などの理由で、ビルドアップ基板を選定される場合もあります",
+    "url": "https://www.apollo-g.co.jp/case/caseboard/",
+    "pass": 1
+   },
+   {
+    "quote": "ISO27001認定取得",
+    "url": "https://www.apollo-g.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "現場を統括する部長候補として顧客の新製品開発に伴う部品選定や電子回路図作成等の実務の担当,組織のマネジメント業務をお任せします",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   }
+  ],
+  "資本金・株主": [
+   {
+    "quote": "資本金6000万円に増資",
+    "url": "https://www.apollo-g.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "資本金118,084,000円に増資",
+    "url": "https://www.apollo-g.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "資本金163,084,000円に増資",
+    "url": "https://www.apollo-g.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "資本金311,734,000円に増",
+    "url": "https://www.apollo-g.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ユリ電気商会の全株式を取得し完全子会社とする",
+    "url": "https://www.apollo-g.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "・私たちは、株主への責務を果たします",
+    "url": "https://www.apollo-g.co.jp/company/message/",
+    "pass": 1
+   },
+   {
+    "quote": "大丸エナウィン(株)【東証スタンダード上場】",
+    "url": "https://job.mynavi.jp/28/pc/search/corp80275/outline.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 基板設計・シミュレーション・FPGA設計の アポロ技研 — 会社概要 基板設計・シミュレーション・FPGA設計の アポロ技研 アポロ技研 https://www.apollo-g.co.jp > company",
+    "url": "https://www.apollo-g.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "アポロ技研 - フジプリグループ株式 会社 — アポロ技研 - フジプリグループ株式 会社 フジプリグループ https://recruit.fujiprix.com > apollo",
+    "url": "https://recruit.fujiprix.com/apollo.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社 情報 | アポロ技研 について | 株式 会社アポロ技研 — 会社 情報 | アポロ技研 について | 株式 会社アポロ技研 株式会社アポロ技研 https://www.apollo-eng.co.jp > アポロ技研について",
+    "url": "https://www.apollo-eng.co.jp/company/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "(株) アポロ技研 の 会社概要 | マイナビ2028 — (株) アポロ技研 の 会社概要 | マイナビ2028 マイナビ https://job.mynavi.jp > search > corp80275 > outline",
+    "url": "https://job.mynavi.jp/28/pc/search/corp80275/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "アポロ技研 株式会社の 会社概要 ・製品情報 - Metoree — アポロ技研 株式会社の 会社概要 ・製品情報 - Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/47201/",
+    "pass": 3
+   },
+   {
+    "quote": "(株) アポロ技研 の新卒採用・会社概要 | マイナビ2027 — (株) アポロ技研 の新卒採用・会社概要 | マイナビ2027 マイナビ https://job.mynavi.jp > search > corp80275 > outline",
+    "url": "https://job.mynavi.jp/27/pc/search/corp80275/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要  基板設計・シミュレーション・FPGA設計の アポロ技研 — 会社概要  基板設計・シミュレーション・FPGA設計の アポロ技研 アポロ技研 https://www.apollo-g.co.jp > company",
+    "url": "https://www.apollo-g.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "(株) アポロ技研 の会社概要 | マイナビ2028 — (株) アポロ技研 の会社概要 | マイナビ2028 マイナビ https://job.mynavi.jp > search > corp80275 > outline",
+    "url": "https://job.mynavi.jp/28/pc/search/corp80275/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "アポロ技研 株式会社の中途採用・転職・求人情報 — アポロ技研 株式会社の中途採用・転職・求人情報 リクルートエージェント https://www.r-agent.com > company",
+    "url": "https://www.r-agent.com/company/b8068/",
+    "pass": 3
+   },
+   {
+    "quote": "アポロ技研 の 新卒採用・就職・企業情報 - 就活会議 — アポロ技研 の 新卒採用・就職・企業情報 - 就活会議 就活会議 https://syukatsu-kaigi.jp > companies",
+    "url": "https://syukatsu-kaigi.jp/companies/52669",
+    "pass": 3
+   },
+   {
+    "quote": "基板設計・シミュレーション・FPGA設計の アポロ技研 — 基板設計・シミュレーション・FPGA設計の アポロ技研 アポロ技研株式会社 https://www.apollo-g.co.jp",
+    "url": "https://www.apollo-g.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 | アポロ技研 について | 株式 会社 アポロ技研 — 会社情報 | アポロ技研 について | 株式 会社 アポロ技研 株式会社アポロ技研 https://www.apollo-eng.co.jp > アポロ技研について",
+    "url": "https://www.apollo-eng.co.jp/company/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "実績/お客様の声  基板設計・シミュレーション ... - アポロ技研 — 実績/お客様の声  基板設計・シミュレーション ... - アポロ技研 アポロ技研 https://www.apollo-g.co.jp > case",
+    "url": "https://www.apollo-g.co.jp/case/",
+    "pass": 3
+   },
+   {
+    "quote": "電子機器開発実績  基板設計・シミュレーション ... - アポロ技研 — 電子機器開発実績  基板設計・シミュレーション ... - アポロ技研 アポロ技研 https://www.apollo-g.co.jp > case > casedevlop",
+    "url": "https://www.apollo-g.co.jp/case/casedevlop/",
+    "pass": 3
+   },
+   {
+    "quote": "機構設計の実績紹介 - アポロ技研 — 機構設計の実績紹介 - アポロ技研 アポロ技研 https://www.apollo-g.co.jp > case > mechanical_design",
+    "url": "https://www.apollo-g.co.jp/case/mechanical_design/",
+    "pass": 3
+   },
+   {
+    "quote": "プリント基板シミュレーション実績 - アポロ技研 — プリント基板シミュレーション実績 - アポロ技研 アポロ技研 https://www.apollo-g.co.jp > case > casesim",
+    "url": "https://www.apollo-g.co.jp/case/casesim/",
+    "pass": 3
+   },
+   {
+    "quote": "アポロ技研 、プリント配線基板の解析にAgilentのADSを 導入 — アポロ技研 、プリント配線基板の解析にAgilentのADSを 導入 日経クロステック https://xtech.nikkei.com > article > NEWS",
+    "url": "https://xtech.nikkei.com/dm/article/NEWS/20121130/253891/",
+    "pass": 3
+   },
+   {
+    "quote": "アポロ技研 株式会社/フェイス株式会社【グループ合同募集】 — アポロ技研 株式会社/フェイス株式会社【グループ合同募集】 type転職サイト https://type.jp > 掲載企業一覧",
+    "url": "https://type.jp/job-company/4147/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちについて | アポロ技研 新卒採用サイト — 私たちについて | アポロ技研 新卒採用サイト 株式会社アポロ技研 http://www.apollo-eng.co.jp > saiyo > about",
+    "url": "http://www.apollo-eng.co.jp/saiyo/about/",
+    "pass": 3
+   },
+   {
+    "quote": "アポロ技研 株式会社の採用・求人情報-engage - エンゲージ — アポロ技研 株式会社の採用・求人情報-engage - エンゲージ エンゲージ https://en-gage.net > apollo-g_saiyo1",
+    "url": "https://en-gage.net/apollo-g_saiyo1/",
+    "pass": 3
+   }
+  ],
+  "客は誰か": [
+   {
+    "quote": "創業40年の歴史の中で、大手企業から信頼を得てきたアポロ技研株式会社をはじめとする、7社の協業体制からなるフジプリグループ",
+    "url": "https://type.jp/job-company/4147/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "藤岡清美 Stf - 取締役会、特別顧問 - アポロ技研 株式会社 藤岡清美 Stf - 取締役会、特別顧問 - アポロ技研 株式会社 LinkedIn https://jp.linkedin.com > stf-藤岡清美-2446318b",
+    "url": "https://jp.linkedin.com/in/stf-%E8%97%A4%E5%B2%A1%E6%B8%85%E7%BE%8E-2446318b",
+    "pass": 3
+   },
+   {
+    "quote": "橘 祥啓 - アポロ技研 株式会社 - ハードウェアエンジニア 橘 祥啓 - アポロ技研 株式会社 - ハードウェアエンジニア LinkedIn https://jp.linkedin.com > 祥啓-橘-27552937a",
+    "url": "https://jp.linkedin.com/in/%E7%A5%A5%E5%95%93-%E6%A9%98-27552937a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "アポロ技研 有限会社 | Saitama-shi Saitama - Facebook アポロ技研 有限会社 | Saitama-shi Saitama - Facebook Facebook https://www.facebook.com > ... > Motorcycle Dealership",
+    "url": "https://www.facebook.com/apollogiken/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.apollo-g.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apollo-g.co.jp/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apollo-g.co.jp/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apollo-g.co.jp/case/casedevlop/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apollo-g.co.jp/case/caseboard/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apollo-g.co.jp/case/casesim/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apollo-g.co.jp/case/mechanical_design/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apollo-g.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apollo-g.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apollo-g.co.jp/company/group_strength/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apollo-g.co.jp/case/tokyokeiso/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apollo-g.co.jp/case/hokudai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apollo-g.co.jp/case/kwansei_ac/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apollo-g.co.jp/company/message/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://recruit.fujiprix.com/apollo.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apollo-eng.co.jp/company/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp80275/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/28/pc/search/corp80275/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apollo.com/content/dam/apolloaem/japan/insights/bloomberg-big-take-japanese-final.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.reuters.com/jp/markets/japan/D5JYFRSZO5JOTH2ZRMKIMPF4TM-2026-05-28/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://type.jp/job-company/4147/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.r-agent.com/company/b8068/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/stf-%E8%97%A4%E5%B2%A1%E6%B8%85%E7%BE%8E-2446318b",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/%E7%A5%A5%E5%95%93-%E6%A9%98-27552937a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/apollogiken/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アポロ技研 会社概要 資本金 設立",
+   "results": [
+    "https://www.apollo-g.co.jp/company/",
+    "https://recruit.fujiprix.com/apollo.html",
+    "https://www.apollo-eng.co.jp/company/outline/",
+    "https://job.mynavi.jp/28/pc/search/corp80275/outline.html",
+    "https://metoree.com/companies/47201/",
+    "https://compalyze.co.jp/company/9020001001821",
+    "https://mid-tenshoku.com/agency/a-9450/",
+    "https://www.job-j.net/company/detail/3935027/",
+    "https://job.mynavi.jp/27/pc/search/corp80275/outline.html",
+    "https://apollo-techlab.com/company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "アポロ技研 事業内容 売上",
+   "results": [
+    "https://job.mynavi.jp/27/pc/search/corp80275/outline.html",
+    "https://www.apollo-g.co.jp/company/",
+    "https://job.mynavi.jp/28/pc/search/corp80275/outline.html",
+    "https://www.r-agent.com/company/b8068/",
+    "https://syukatsu-kaigi.jp/companies/52669",
+    "https://www.geekly.co.jp/companys/data/4272/",
+    "https://www.openwork.jp/company.php?m_id=a0C30000003LbsO",
+    "https://www.apollo-eng.co.jp/company/outline/",
+    "https://jobcatalog.yahoo.co.jp/company/1500061769/information/",
+    "https://www.apollo-g.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "アポロ技研 資金調達 株主",
+   "results": [
+    "https://www.apollo.com/content/dam/apolloaem/japan/insights/bloomberg-big-take-japanese-final.pdf",
+    "https://www.apollo-g.co.jp/",
+    "https://www.reuters.com/jp/markets/japan/D5JYFRSZO5JOTH2ZRMKIMPF4TM-2026-05-28/",
+    "https://finance.biggo.jp/news/3489c6d2-3980-4522-b94c-201adb64301c",
+    "https://www.apollo-eng.co.jp/company/outline/",
+    "https://www.bloomberg.com/jp/news/articles/2026-07-16/TI6T4OKJH6V500",
+    "https://www.nikkei.com/article/DGKKZO83189650S4A900C2EE9000/",
+    "https://advance-composite.co.jp/%E7%AC%AC%E4%B8%89%E8%80%85%E5%89%B2%E5%BD%93%E5%A2%97%E8%B3%87%E3%82%92%E5%AE%9F%E6%96%BD%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82/",
+    "https://www.tikr.com/ja/blog/oracle-courts-apollo-and-goldman-for-ai-chip-financing-as-debt-tops-169-billion",
+    "https://www.apollo-g.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "アポロ技研 導入事例",
+   "results": [
+    "https://www.apollo-g.co.jp/case/",
+    "https://www.apollo-g.co.jp/case/casedevlop/",
+    "https://www.apollo-g.co.jp/case/mechanical_design/",
+    "https://www.apollo-g.co.jp/case/casesim/",
+    "https://xtech.nikkei.com/dm/article/NEWS/20121130/253891/",
+    "https://www.apollo-g.co.jp/blog/example/a27",
+    "https://www.apollo-eng.co.jp/product/partsfeeder/",
+    "https://www.youtube.com/watch?v=fGFI1OryAeI",
+    "https://www.apollo-g.co.jp/",
+    "https://apollo-techlab.com/product/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "アポロ技研 主要取引先",
+   "results": [
+    "https://www.apollo-g.co.jp/company/",
+    "https://type.jp/job-company/4147/",
+    "https://www.r-agent.com/company/b8068/",
+    "http://www.apollo-eng.co.jp/saiyo/about/",
+    "https://en-gage.net/apollo-g_saiyo1/",
+    "https://recruit.fujiprix.com/apollo.html",
+    "https://metoree.com/companies/47201/",
+    "https://faith-ltd.co.jp/report/report170201.html",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10006576987/",
+    "https://www.partsfeeder-practice.com/list/apollo-eng.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com アポロ技研",
+   "results": [
+    "https://note.com/lofty_ferret8447/n/n44e624cd1556",
+    "https://note.com/lofty_ferret8447/n/n36a4b8261024",
+    "https://note.com/staconne/n/n007d91e3921f",
+    "https://note.com/shi3zblog/n/n7c06031ce7b5",
+    "https://note.com/nhk_pr/n/n7f077a3bb8ee",
+    "https://note.com/shinya1204/n/n18f3572fb90a",
+    "https://note.com/emobi/n/nd7b63938eca2",
+    "https://note.com/nonoonenono/n/n6307a242895d",
+    "https://note.com/good_dill292/n/n537d1bc4238e",
+    "https://note.com/good_dill292/n/nda211cfd3ca9"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com アポロ技研",
+   "results": [
+    "https://x.com/mother_party",
+    "https://x.com/thegranturismo?lang=ar",
+    "https://x.com/shizuokaslot/status/2126591951424414124",
+    "https://x.com/bsa_kenkoba/status/1956003491077320945",
+    "https://x.com/mk_oil",
+    "https://x.com/nyanpachi_chan/status/1814482553358955007",
+    "https://x.com/okada_chiho/status/2124293868304887953",
+    "https://x.com/Toyohashi_Tech",
+    "https://x.com/ondolab",
+    "https://x.com/apollo__inc"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com アポロ技研",
+   "results": [
+    "https://jp.linkedin.com/in/stf-%E8%97%A4%E5%B2%A1%E6%B8%85%E7%BE%8E-2446318b",
+    "https://jp.linkedin.com/in/%E7%A5%A5%E5%95%93-%E6%A9%98-27552937a",
+    "https://www.linkedin.com/pub/dir/Kiyomi/Fujioka",
+    "https://www.linkedin.com/pub/dir/Satoshi/Oota",
+    "https://jp.linkedin.com/pub/dir/Kiyomi/Fujioka",
+    "https://www.linkedin.com/pub/dir/Yoshihiro/Tachibana",
+    "https://jp.linkedin.com/in/toshio-sakai-96268643",
+    "https://jp.linkedin.com/pub/dir/%E3%82%B5%E3%83%88%E3%82%B7/%E5%A4%AA%E7%94%B0",
+    "https://jp.linkedin.com/pub/dir/Satoshi/Oota/jp-0-%E6%97%A5%E6%9C%AC"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com アポロ技研",
+   "results": [
+    "https://www.facebook.com/apollogiken/",
+    "https://www.facebook.com/yokohamatrading/posts/nissan-juke-2012-car-id-62250-1500cc-use-up-to-23-km-litres-km-on-the-certified/3415074861917101/",
+    "https://www.facebook.com/groups/1466973356925257/posts/4768544286768131/",
+    "https://www.facebook.com/groups/259096092008715/posts/1595728811678763/",
+    "https://www.facebook.com/groups/1466973356925257/posts/4765643703724856/",
+    "https://www.facebook.com/groups/1466973356925257/posts/4763983540557539/",
+    "https://www.facebook.com/groups/3943436932404568/posts/29173432325645014/",
+    "https://www.facebook.com/ApolloIndustryMetalpressDiemaking/",
+    "https://www.facebook.com/groups/malawicars/posts/8271570036214865/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "アポロ技研 note 社長",
+   "results": [
+    "https://note.com/apollo132",
+    "https://www.apollo-g.co.jp/company/",
+    "http://www.apollo-eng.co.jp/saiyo/interview/",
+    "https://note.com/apollo132/m/m4f5cd16d4d75",
+    "https://note.com/apollo132/m/m6148f4b67ce9/hashtag/%E6%A9%9F%E6%A2%B0%E5%AD%A6%E7%BF%92",
+    "https://recruit.fujiprix.com/apollo.html",
+    "https://note.com/apollo132/m/mbecb9061ac0b",
+    "https://job.mynavi.jp/27/pc/search/corp80275/outline.html",
+    "https://x.com/apollo__inc/status/2044656527366357340",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "アポロ技研 X 投稿",
+   "results": [
+    "https://x.com/_aporoG",
+    "https://www.apollo-g.co.jp/",
+    "https://x.com/ssksn1230",
+    "https://syukatsu-kaigi.jp/companies/52669/jobhunt_prompt_reports",
+    "https://note.com/lofty_ferret8447/n/n44e624cd1556",
+    "https://www.apollo-g.co.jp/blog/column",
+    "http://www.mother-jp.net/info/",
+    "https://www.apollo-eng.co.jp/",
+    "http://apollo-techlab.com/",
+    "https://x.com/aporo_ada"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部11頁・検索11回）",
+  "株主": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部11頁・検索11回）",
+  "主要取引先": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部11頁・検索11回）"
+ }
+}

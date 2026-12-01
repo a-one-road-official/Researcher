@@ -1,0 +1,561 @@
+# ④顧客目線B：ASTEEDA Executive Salon（2026-11-25〜28 沖縄）に来る経営者（事実のみ・5品目）
+
+数字は引用元の文そのまま。調査会社ごとに範囲・期間が違う。順位づけ・解釈はしていない。
+
+## ASTEEDA Executive Salon 登壇者（ASTEEDA Executive Salon speakers）
+- 文脈：Bの母集団の一部。公式ページの登壇者プロフィール（所属・役職・事業）から取る
+- 項目1_分母：
+  - 「1000名の経営者が熱狂！」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「登壇者唯一の「プロ芸人」が2日目の夜を最高潮に盛り上げます！」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「セッション：60セッション以上/登壇150名以上（予定）」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「定員：会場 2,000名 限定」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「国内最大級の福利厚生サービス「ベネフィット・ステーション」の会員数を1,000万人超にまで拡大させた実績を持つ」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「プロダクト開発の内製化を推し進め、2018年の1人から現在は100名規模へ組織を拡大」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「各会場 300名限定」（https://satellite.ryukyuasteeda.jp/）
+  - 「定員：300名限定」（https://satellite.ryukyuasteeda.jp/）
+  - 「【登壇者発表】一般社団法人企業Xふるさと推進機構 理事長・吉川 浩民氏の登壇が決定しました – アスティーダエグゼクティブサロン2026」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/2026/11/24/%E3%80%90%E7%99%BB%E5%A3%87%E8%80%85%E7%99%BA%E8%A1%A8%E3%80%91%E4%B8%80%E8%88%AC%E7%A4%BE%E5%9B%A3%E6%B3%95%E4%BA%BA%E4%BC%81%E6%A5%ADx%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E6%8E%A8%E9%80%B2%E6%A9%9F/）
+  - 「セッション：30セッション以上／登壇100名以上（予定）」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/2026/11/24/%E3%80%90%E7%99%BB%E5%A3%87%E8%80%85%E7%99%BA%E8%A1%A8%E3%80%91%E4%B8%80%E8%88%AC%E7%A4%BE%E5%9B%A3%E6%B3%95%E4%BA%BA%E4%BC%81%E6%A5%ADx%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E6%8E%A8%E9%80%B2%E6%A9%9F/）
+  - 「定員：会場 2,000社 限定」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/2026/11/24/%E3%80%90%E7%99%BB%E5%A3%87%E8%80%85%E7%99%BA%E8%A1%A8%E3%80%91%E4%B8%80%E8%88%AC%E7%A4%BE%E5%9B%A3%E6%B3%95%E4%BA%BA%E4%BC%81%E6%A5%ADx%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E6%8E%A8%E9%80%B2%E6%A9%9F/）
+  - 「【 📣 アスティーダサロン会員様 1社3名まで無料ご招待‼️ 】」（https://asteedasalon.commmune.com/view/event/25419）
+  - 「資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アスティーダエグゼクティブサロン2026」に冠協賛 | FINCHI」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「会期中は基調講演、ブース出展のほか、主催者との共催を含む5つのサイドイベントを開催いたします」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「2026年は沖縄コンベンションセンターを会場に、60を超えるセッションと150名以上の登壇者を予定しており、定員2,000名の規模で開催されます」（https://finchi.co.jp/news/event-asteeda2026/）
+- 項目2_払う困りごと：
+  - 「海外進出・大型資金調達ベンチャー、VC、CVC、上場準備」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「FINCHIは、資金調達やM&Aを検討する企業(資金需要者)と出資やM&Aで事業拡大を目指す企業(資金提供者)をダイレクトにつなぐファイナンスプラットフォームです」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「資金提供者には審査制を採用し、資金需要者は動画やテキストで事業の魅力や経営者の想いを発信できるほか、資金調達とM&Aの両方を一つの環境で確認・検討できる仕組みを提供しています」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「IPOか、M&Aか、それとも売らないか」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「〜 資金調達・IPO・M&Aを当事者として経験した二人が明かす、決断の裏側 〜」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「M&Aで成長する会社、失敗する会社」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「〜 M&A実践企業・売却経験者・投資家が語る、企業価値を高める成長戦略 〜」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「〜 M&A・地域金融・人材でつくる“地方企業の成長戦略” 〜」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「〜 新規事業・CVC・オープンイノベーションのリアル 〜」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「〜投資家・上場企業・証券取引所が語る、資金調達と企業価値を高める成長戦略〜」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「サイドイベントでは、ワークショップ、セミナー、展示会、交流パーティーなどを通じて、」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「・大手企業の幹部・新規事業担当者（登壇者・参加者が繋がりたい事業会社他）」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「楽天グループ株式会社、KDDI 株式会社等、上場企業の資金調達にも携わる」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「1988年4月 富士銀行（現みずほ銀行）入行、営業店長や本部業務に従事する中でM&A・MBOなど法人業務を歴任」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「プロスポーツリーグ・クラブ、中央競技団体の経営・マーケティング支援、企業スポーツ改革、スポーツを活用した新規事業開発、スタジアム・アリーナの構想策定・ICT計画など、スポーツ産業における全ステークホルダーをターゲットとし、資金循環を生み出すための課題解決に取り組んでいる」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+- 項目3_目の高さ：
+  - 「【登壇者発表】シンバホールディングス株式会社 代表取締役会長CEO・安里 繁信氏の登壇が決定しました」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「会場限定・オフレコ】45分で完全マスター！社長の仕事をAIに任せる実践術」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「1997年株式会社光通信入社、2004年取締役、2007年常務取締役、2017年取締役副社長を経て2019年より現職」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「1998年、株式会社ファーストリテイリングに入社、2002年に同社代表取締役社長 兼 COOに就任」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「2005年9月に企業再生・事業の成長を手掛ける企業、株式会社リヴァンプを創業し、代表取締役社長に就任」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「同社取締役代表執行役員COO経て、2014年5月より代表取締役社長、2016年6月に代表取締役会長CEOに就任」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「2017年6月、株式会社デジタルハーツホールディングス代表取締役社長CEOに就任」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「2021年6月株式会社ロッテホールディングス代表取締役社長CEOに就任」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「法人営業から経営戦略、グループ経営まで幅広い分野で経験を重ね、2020年りそな銀行代表取締役社長に就任」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「現在は取締役会長として、次世代の経営人材育成や地域社会の発展に向けた活動に加え、「日本経済はスタートアップ企業なしには成長できない」との考えのもと、スタートアップ支援や新たな産業創出に向けた取り組みを推進している」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「現在、自由民主党 経済産業部会長として、経済産業・中小企業・スタートアップ・通商・エネルギー分野の政策を統括し、日本の産業競争力強化に向けた政策立案を主導している」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「コミュニケーションやデモンストレーションといった分野での講演や執筆活動も行い、製造業、金融業、官公庁、教育機関などでのプレゼンテーション講座を幅広く手がける」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「EC事業責任者等を歴任後、2012年米国へ赴任し米州本社社長、2014年シンガポールを拠点とするアジア本社社長を歴任」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「2023年3月、ZVC JAPAN 株式会社(Zoom VideoCommunications, Inc.の日本法人)の代表取締役会長兼社長に就任」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「ZVC JAPAN に入社以前は、ブランド管理支援のクラウドプラットフォームを提供するYextで社長兼COOとして、過去2年間の間、日本市場向けの新しいテクノロジーの発展と、ビジネス拡大に貢献」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+- 項目4_比較相手：
+  - 「サイドイベントでは、ワークショップ、セミナー、展示会、交流パーティーなどを通じて、」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「現在はIPOを目指す経営者コミュニティ「Nマイナス」、Youtube「上場の法則」の運営、上場・非上場企業の社外役員や顧問として、成長戦略、IPO、M&A等を支援」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「2001年の株式上場（現・東証スタンダード市場）当時より営業の最前線に立ち、全国の大手企業から地場の優良企業まで、幅広いクライアントに向けた営業セミナーやソリューション提案を牽引」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「2000社以上が集う、日本最大級の経営者サロンが沖縄にやってきます」（https://note.com/shusakuhayakawa/n/nf3e7f078afa1）
+- 項目5_選ばれない理由：
+  - 「ビジネスコンテストやピッチに登壇者・審査員として参加している方も多いです」（https://www.startuplist.jp/alliance_posts/101）
+- 項目6_聞いてくること：
+  - 「上記の起業家・経営層を中心に一定の参加条件を満たした企業をご招待し、会場600社限定で開催」（https://asteedasalon.commmune.com/view/event/25419）
+- 項目7_払う額：
+  - 「アスリート応援プロジェクト「AthTAG」や「AthTAG GENKIDAMA AWARD」を運営し、2025年度は総額1,250万円の活動応援費を世界に挑むアスリートへ届けている」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「⭐️一般ご参加者様：定価20万円 → 【5月後半限定早期割】25％OFF／150,000円（税別）」（https://asteedasalon.commmune.com/view/event/25419）
+  - 「資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アスティーダエグゼクティブサロン2026」に冠協賛 | FINCHI」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「このたびFINCHIは、2026年11月26日（木）から28日（土）までの3日間、沖縄コンベンションセンター（沖縄県宜野湾市）で開催される「ASTEEDA Executive Salon 2026 in OKINAWA by FINCHI」（主催：琉球アスティーダスポーツクラブ株式会社）に、冠スポンサーとして協賛いたします」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「参加費：事前決済 6,000円／当日決済 7,000円」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「参加費：事前決済 7,000円」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「参加費：2,000円」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アスティーダエグゼクティブサロン2026」に冠協賛 | 株式会社FINCHIのプレスリリース」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アス��ティーダエグゼクティブサロン2026」に冠協賛」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「このたびFINCHIは、2026年11月26日（木）から28日（土）までの3日間、沖縄コンベンションセンター（沖縄県宜野湾市）で開催される「ASTEEDA Executive Salon 2026 in OKINAWA by FINCHI」（主催：琉球アスティーダスポーツクラブ株式会社）に、冠スポンサーとして協賛いたします」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「参加費：事前決済 6,000円／当日決済 7,000円」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「参加費：事前決済 7,000円」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「参加費：2,000円」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「1000万円」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「参加費：会場参加22万円▶︎超早割11万円（2/20まで）」（https://prtimes.jp/main/html/rd/p/000000287.000037540.html）
+- 項目8_導入後の変化：
+  - 「〜 ビッグテック・スタートアップとの出資・提携・買収の最適解 〜」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「直近までみずほフィナンシャルグループ兼みずほ銀行エグゼクティブアドバイザーとして実績をおさめた」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「国内最大級の福利厚生サービス「ベネフィット・ステーション」の会員数を1,000万人超にまで拡大させた実績を持つ」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「前々職では、360度画像を使ったインタラクティブなバナー広告「360度バナー広告」をオープンイノベーションにて開発し、複写機メーカーを広告事業への参入を実現させた実績を持つ」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「経営企画部門では、グループ会社再編、資本政策、経営計画、新規事業や提携事業に携わる」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「経営コンサルタントとして1000社以上の支援実績がある他、「中小企業診断士&行政書士Youtuberマキノヤ先生」として、政府の中小企業支援策、補助金情報をYouTubeで配信」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「センシング関連企業との資本業務提携と、民間企業や行政機関のIoTDXなどデータ事業の開発実装に従事」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「2023年、投資・提携・M&Aを行うインキュベーション推進室を立ち上げ、室長に就任」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「年間200件以上の登壇実績があり、そのうち約50本は省庁との連携によるものです」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「KDDI∞LaboとCVCに初期から携わり、Google AI Futures Fundとの協調プログラムを手がけるKDDIの舘林俊平氏と、シンガポールのデータ企業の買収・統合など、M&AからPMIまでを自ら率いてきたユーザベース代表の稲垣裕介氏が、出資・提携・買収の使い分けから見切りの判断まで、アライアンスの最適解を語る」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「株式会社FINCHI（フィンチ、本社：東京都新宿区、代表取締役：井上健）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCなどを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」を運営しています」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「FINCHI（フィンチ）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォームです」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「株式会社FINCHIは、「ファイナンスを進化のはじまりに」をビジョンに掲げ、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」の開発・運営をしています」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「株式会社FINCHI（フィンチ、本社：東京都新宿区、代表取締役：井上健）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCなどを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」を運営しています」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「FINCHI（フィンチ）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォームです」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+- 項目9_決め方：
+  - 「資金提供者には審査制を採用し、資金需要者は動画やテキストで事業の魅力や経営者の想いを発信できるほか、資金調達とM&Aの両方を一つの環境で確認・検討できる仕組みを提供しています」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「・総務省ICTスタートアップリーグ 審査委員」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「国内最大規模、審査通過済み7,000人の決裁者マッチングプラットフォーム運営」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「経営者・経営幹部・CXOを対象とした招待制です」（https://satellite.ryukyuasteeda.jp/）
+  - 「経営者・経営幹部・CXOの方を対象とした招待制です」（https://satellite.ryukyuasteeda.jp/）
+  - 「株式会社FINCHI（フィンチ、本社：東京都新宿区、代表取締役：井上健）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCなどを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」を運営しています」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「FINCHI（フィンチ）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォームです」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「株式会社FINCHIは、「ファイナンスを進化のはじまりに」をビジョンに掲げ、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」の開発・運営をしています」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「株式会社FINCHI（フィンチ、本社：東京都新宿区、代表取締役：井上健）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCなどを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」を運営しています」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「FINCHI（フィンチ）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォームです」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「株式会社FINCHIは、「ファイナンスを進化のはじまりに」をビジョンに掲げ、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」の開発・運営をしています」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「他にサイトビジット社外監査役、経済産業省 先進的IoTプロジェクト選考会議 審査委員・支援機関代表等を歴任」（https://www.startuplist.jp/alliance_posts/101）
+  - 「ホロラボ社外監査役、東京都 政策目的随意契約認定審査会 外部審査委員、青山学院大学「アントレプレナーシップ概論」非常勤教師、グローバルビジネス研究所プロジェクト研究員」（https://www.startuplist.jp/alliance_posts/101）
+  - 「起業家は厳しい審査を通過した優良な投資家（ベンチャーキャピタル）を調べることができます」（https://www.startuplist.jp/alliance_posts/101）
+  - 「起業家は無料登録するだけで厳正な審査を通過した800名以上の投資家からコンタクトオファーを受けることができ、マッチングすることが可能です」（https://www.startuplist.jp/alliance_posts/101）
+- 項目B_参加の形：
+  - 「アスティーダエグゼクティブサロン2026 in 沖縄コンベンションセンター」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「【登壇者発表】宜野湾市役所 市長・佐喜眞 淳氏の登壇が決定しました」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「【登壇者発表】ソニー・ミュージックアーティスツ 所属 ピン芸人・小仲くん氏の登壇が決定しました」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「【登壇者発表】シンバホールディングス株式会社 代表取締役会長CEO・安里 繁信氏の登壇が決定しました」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「【登壇者発表】株式会社XLOCAL 代表取締役・坂本 大典氏の登壇が決定しました」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「【登壇者発表】有限会社インターリンクス 代表取締役・島田 大介氏の登壇が決定しました」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「登壇者唯一の「プロ芸人」が2日目の夜を最高潮に盛り上げます！」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「エグゼクティブサロン 前夜祭（FISH TAIL@宜野湾マリーナ）」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「いきなり！ネットワーキング大集合（会場A）」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「セッション：60セッション以上/登壇150名以上（予定）」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「・大手企業の幹部・新規事業担当者（登壇者・参加者が繋がりたい事業会社他）」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「2018年、日本初「トークンエコノミー」のセッションを慶應大・日吉キャンパスにて開催」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「毎夏開催されるアジア最大のブロックチェーンイベント「WebX」にて初回から『最先端技術と未来の決済』のセッションを継続開催している」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「また、三井住友海上キャピタルのパートナーを兼務し、投資開発、ビジネスマッチング、オープンイノベーションを活用した投資先のバリューアップにも取り組む」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「銀行と経営者、双方の視点からこの問いを語り合うオープニングセッションです」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+- 検索結果の抜粋：
+  - 「【 登壇 者発表】一般社団法人企業Xふるさと推進機構 理事長 ... — 【 登壇 者発表】一般社団法人企業Xふるさと推進機構 理事長 ... 琉球アスティーダ https://ryukyuasteeda.jp > 2026/11/24 > 【登壇者発表】...」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/2026/11/24/%E3%80%90%E7%99%BB%E5%A3%87%E8%80%85%E7%99%BA%E8%A1%A8%E3%80%91%E4%B8%80%E8%88%AC%E7%A4%BE%E5%9B%A3%E6%B3%95%E4%BA%BA%E4%BC%81%E6%A5%ADx%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E6%8E%A8%E9%80%B2%E6%A9%9F/）
+  - 「【 登壇 者発表】株式会社カスタメディア CEO・浦坂 周氏の ... — 【 登壇 者発表】株式会社カスタメディア CEO・浦坂 周氏の ... 琉球アスティーダ https://ryukyuasteeda.jp > 2026/11/10 > 【登壇者発表】...」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/2026/11/10/%E3%80%90%E7%99%BB%E5%A3%87%E8%80%85%E7%99%BA%E8%A1%A8%E3%80%91%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2-ceo%E3%83%BB%E6%B5%A6%E5%9D%82/）
+
+## ASTEEDA 展示パートナー企業（ASTEEDA exhibition partners）
+- 文脈：Bの母集団の一部。公式ページの出展パートナー一覧から取る
+- 項目1_分母：
+  - 「1000名の経営者が熱狂！」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「登壇者唯一の「プロ芸人」が2日目の夜を最高潮に盛り上げます！」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「セッション：60セッション以上/登壇150名以上（予定）」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「定員：会場 2,000名 限定」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「国内最大級の福利厚生サービス「ベネフィット・ステーション」の会員数を1,000万人超にまで拡大させた実績を持つ」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「プロダクト開発の内製化を推し進め、2018年の1人から現在は100名規模へ組織を拡大」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+- 項目2_払う困りごと：
+  - 「海外進出・大型資金調達ベンチャー、VC、CVC、上場準備」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「FINCHIは、資金調達やM&Aを検討する企業(資金需要者)と出資やM&Aで事業拡大を目指す企業(資金提供者)をダイレクトにつなぐファイナンスプラットフォームです」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「資金提供者には審査制を採用し、資金需要者は動画やテキストで事業の魅力や経営者の想いを発信できるほか、資金調達とM&Aの両方を一つの環境で確認・検討できる仕組みを提供しています」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「IPOか、M&Aか、それとも売らないか」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「〜 資金調達・IPO・M&Aを当事者として経験した二人が明かす、決断の裏側 〜」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「M&Aで成長する会社、失敗する会社」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「〜 M&A実践企業・売却経験者・投資家が語る、企業価値を高める成長戦略 〜」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「〜 M&A・地域金融・人材でつくる“地方企業の成長戦略” 〜」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「〜 新規事業・CVC・オープンイノベーションのリアル 〜」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「〜投資家・上場企業・証券取引所が語る、資金調達と企業価値を高める成長戦略〜」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「サイドイベントでは、ワークショップ、セミナー、展示会、交流パーティーなどを通じて、」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「・大手企業の幹部・新規事業担当者（登壇者・参加者が繋がりたい事業会社他）」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「楽天グループ株式会社、KDDI 株式会社等、上場企業の資金調達にも携わる」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「1988年4月 富士銀行（現みずほ銀行）入行、営業店長や本部業務に従事する中でM&A・MBOなど法人業務を歴任」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「プロスポーツリーグ・クラブ、中央競技団体の経営・マーケティング支援、企業スポーツ改革、スポーツを活用した新規事業開発、スタジアム・アリーナの構想策定・ICT計画など、スポーツ産業における全ステークホルダーをターゲットとし、資金循環を生み出すための課題解決に取り組んでいる」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+- 項目3_目の高さ：
+  - 「【登壇者発表】シンバホールディングス株式会社 代表取締役会長CEO・安里 繁信氏の登壇が決定しました」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「会場限定・オフレコ】45分で完全マスター！社長の仕事をAIに任せる実践術」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「1997年株式会社光通信入社、2004年取締役、2007年常務取締役、2017年取締役副社長を経て2019年より現職」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「1998年、株式会社ファーストリテイリングに入社、2002年に同社代表取締役社長 兼 COOに就任」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「2005年9月に企業再生・事業の成長を手掛ける企業、株式会社リヴァンプを創業し、代表取締役社長に就任」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「同社取締役代表執行役員COO経て、2014年5月より代表取締役社長、2016年6月に代表取締役会長CEOに就任」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「2017年6月、株式会社デジタルハーツホールディングス代表取締役社長CEOに就任」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「2021年6月株式会社ロッテホールディングス代表取締役社長CEOに就任」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「法人営業から経営戦略、グループ経営まで幅広い分野で経験を重ね、2020年りそな銀行代表取締役社長に就任」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「現在は取締役会長として、次世代の経営人材育成や地域社会の発展に向けた活動に加え、「日本経済はスタートアップ企業なしには成長できない」との考えのもと、スタートアップ支援や新たな産業創出に向けた取り組みを推進している」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「現在、自由民主党 経済産業部会長として、経済産業・中小企業・スタートアップ・通商・エネルギー分野の政策を統括し、日本の産業競争力強化に向けた政策立案を主導している」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「コミュニケーションやデモンストレーションといった分野での講演や執筆活動も行い、製造業、金融業、官公庁、教育機関などでのプレゼンテーション講座を幅広く手がける」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「EC事業責任者等を歴任後、2012年米国へ赴任し米州本社社長、2014年シンガポールを拠点とするアジア本社社長を歴任」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「2023年3月、ZVC JAPAN 株式会社(Zoom VideoCommunications, Inc.の日本法人)の代表取締役会長兼社長に就任」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「ZVC JAPAN に入社以前は、ブランド管理支援のクラウドプラットフォームを提供するYextで社長兼COOとして、過去2年間の間、日本市場向けの新しいテクノロジーの発展と、ビジネス拡大に貢献」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+- 項目4_比較相手：
+  - 「サイドイベントでは、ワークショップ、セミナー、展示会、交流パーティーなどを通じて、」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「現在はIPOを目指す経営者コミュニティ「Nマイナス」、Youtube「上場の法則」の運営、上場・非上場企業の社外役員や顧問として、成長戦略、IPO、M&A等を支援」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「2001年の株式上場（現・東証スタンダード市場）当時より営業の最前線に立ち、全国の大手企業から地場の優良企業まで、幅広いクライアントに向けた営業セミナーやソリューション提案を牽引」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+- 項目7_払う額：
+  - 「アスリート応援プロジェクト「AthTAG」や「AthTAG GENKIDAMA AWARD」を運営し、2025年度は総額1,250万円の活動応援費を世界に挑むアスリートへ届けている」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+- 項目8_導入後の変化：
+  - 「〜 ビッグテック・スタートアップとの出資・提携・買収の最適解 〜」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「直近までみずほフィナンシャルグループ兼みずほ銀行エグゼクティブアドバイザーとして実績をおさめた」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「国内最大級の福利厚生サービス「ベネフィット・ステーション」の会員数を1,000万人超にまで拡大させた実績を持つ」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「前々職では、360度画像を使ったインタラクティブなバナー広告「360度バナー広告」をオープンイノベーションにて開発し、複写機メーカーを広告事業への参入を実現させた実績を持つ」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「経営企画部門では、グループ会社再編、資本政策、経営計画、新規事業や提携事業に携わる」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「経営コンサルタントとして1000社以上の支援実績がある他、「中小企業診断士&行政書士Youtuberマキノヤ先生」として、政府の中小企業支援策、補助金情報をYouTubeで配信」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「センシング関連企業との資本業務提携と、民間企業や行政機関のIoTDXなどデータ事業の開発実装に従事」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「2023年、投資・提携・M&Aを行うインキュベーション推進室を立ち上げ、室長に就任」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「年間200件以上の登壇実績があり、そのうち約50本は省庁との連携によるものです」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「KDDI∞LaboとCVCに初期から携わり、Google AI Futures Fundとの協調プログラムを手がけるKDDIの舘林俊平氏と、シンガポールのデータ企業の買収・統合など、M&AからPMIまでを自ら率いてきたユーザベース代表の稲垣裕介氏が、出資・提携・買収の使い分けから見切りの判断まで、アライアンスの最適解を語る」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+- 項目9_決め方：
+  - 「資金提供者には審査制を採用し、資金需要者は動画やテキストで事業の魅力や経営者の想いを発信できるほか、資金調達とM&Aの両方を一つの環境で確認・検討できる仕組みを提供しています」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「・総務省ICTスタートアップリーグ 審査委員」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「国内最大規模、審査通過済み7,000人の決裁者マッチングプラットフォーム運営」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+- 項目B_参加の形：
+  - 「アスティーダエグゼクティブサロン2026 in 沖縄コンベンションセンター」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「【登壇者発表】宜野湾市役所 市長・佐喜眞 淳氏の登壇が決定しました」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「【登壇者発表】ソニー・ミュージックアーティスツ 所属 ピン芸人・小仲くん氏の登壇が決定しました」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「【登壇者発表】シンバホールディングス株式会社 代表取締役会長CEO・安里 繁信氏の登壇が決定しました」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「【登壇者発表】株式会社XLOCAL 代表取締役・坂本 大典氏の登壇が決定しました」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「【登壇者発表】有限会社インターリンクス 代表取締役・島田 大介氏の登壇が決定しました」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「登壇者唯一の「プロ芸人」が2日目の夜を最高潮に盛り上げます！」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「エグゼクティブサロン 前夜祭（FISH TAIL@宜野湾マリーナ）」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「いきなり！ネットワーキング大集合（会場A）」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「セッション：60セッション以上/登壇150名以上（予定）」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「・大手企業の幹部・新規事業担当者（登壇者・参加者が繋がりたい事業会社他）」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「2018年、日本初「トークンエコノミー」のセッションを慶應大・日吉キャンパスにて開催」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「毎夏開催されるアジア最大のブロックチェーンイベント「WebX」にて初回から『最先端技術と未来の決済』のセッションを継続開催している」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「また、三井住友海上キャピタルのパートナーを兼務し、投資開発、ビジネスマッチング、オープンイノベーションを活用した投資先のバリューアップにも取り組む」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「銀行と経営者、双方の視点からこの問いを語り合うオープニングセッションです」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+- 項目5_選ばれない理由：記載なし（読んだ30頁・検索13回）
+- 項目6_聞いてくること：記載なし（読んだ30頁・検索13回）
+
+## ASTEEDA サロン会員・参加経営者（ASTEEDA salon members）
+- 文脈：B本体。参加費・会員制度・参加者数・推薦制の仕組み
+- 項目1_分母：
+  - 「1000名の経営者が熱狂！」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「登壇者唯一の「プロ芸人」が2日目の夜を最高潮に盛り上げます！」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「セッション：60セッション以上/登壇150名以上（予定）」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「定員：会場 2,000名 限定」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「国内最大級の福利厚生サービス「ベネフィット・ステーション」の会員数を1,000万人超にまで拡大させた実績を持つ」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「プロダクト開発の内製化を推し進め、2018年の1人から現在は100名規模へ組織を拡大」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「各会場 300名限定」（https://satellite.ryukyuasteeda.jp/）
+  - 「定員：300名限定」（https://satellite.ryukyuasteeda.jp/）
+  - 「⾃然と開放感に溢れる沖縄の地で年に数回、1,000名規模のイベントを開催し、」（https://partners.ryukyuasteeda.jp/salon/）
+  - 「【 📣 アスティーダサロン会員様 1社3名まで無料ご招待‼️ 】」（https://asteedasalon.commmune.com/view/event/25419）
+  - 「資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アスティーダエグゼクティブサロン2026」に冠協賛 | FINCHI」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「会期中は基調講演、ブース出展のほか、主催者との共催を含む5つのサイドイベントを開催いたします」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「2026年は沖縄コンベンションセンターを会場に、60を超えるセッションと150名以上の登壇者を予定しており、定員2,000名の規模で開催されます」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「出資からM&Aまで1つのサービスで検討でき、ネームクリアまで社名を匿名にしたまま、動画やテキストで事業を発信できます」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「■お部屋タイプ：シングル(1名様1室利用)、ツイン(2名様1室利用)、トリプル(3名様1室利用)」（https://va.apollon.nta.co.jp/salonokinawa2026/）
+- 項目2_払う困りごと：
+  - 「海外進出・大型資金調達ベンチャー、VC、CVC、上場準備」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「FINCHIは、資金調達やM&Aを検討する企業(資金需要者)と出資やM&Aで事業拡大を目指す企業(資金提供者)をダイレクトにつなぐファイナンスプラットフォームです」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「資金提供者には審査制を採用し、資金需要者は動画やテキストで事業の魅力や経営者の想いを発信できるほか、資金調達とM&Aの両方を一つの環境で確認・検討できる仕組みを提供しています」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「IPOか、M&Aか、それとも売らないか」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「〜 資金調達・IPO・M&Aを当事者として経験した二人が明かす、決断の裏側 〜」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「M&Aで成長する会社、失敗する会社」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「〜 M&A実践企業・売却経験者・投資家が語る、企業価値を高める成長戦略 〜」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「〜 M&A・地域金融・人材でつくる“地方企業の成長戦略” 〜」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「〜 新規事業・CVC・オープンイノベーションのリアル 〜」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「〜投資家・上場企業・証券取引所が語る、資金調達と企業価値を高める成長戦略〜」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「サイドイベントでは、ワークショップ、セミナー、展示会、交流パーティーなどを通じて、」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「・大手企業の幹部・新規事業担当者（登壇者・参加者が繋がりたい事業会社他）」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「楽天グループ株式会社、KDDI 株式会社等、上場企業の資金調達にも携わる」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「1988年4月 富士銀行（現みずほ銀行）入行、営業店長や本部業務に従事する中でM&A・MBOなど法人業務を歴任」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「プロスポーツリーグ・クラブ、中央競技団体の経営・マーケティング支援、企業スポーツ改革、スポーツを活用した新規事業開発、スタジアム・アリーナの構想策定・ICT計画など、スポーツ産業における全ステークホルダーをターゲットとし、資金循環を生み出すための課題解決に取り組んでいる」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+- 項目3_目の高さ：
+  - 「【登壇者発表】シンバホールディングス株式会社 代表取締役会長CEO・安里 繁信氏の登壇が決定しました」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「会場限定・オフレコ】45分で完全マスター！社長の仕事をAIに任せる実践術」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「1997年株式会社光通信入社、2004年取締役、2007年常務取締役、2017年取締役副社長を経て2019年より現職」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「1998年、株式会社ファーストリテイリングに入社、2002年に同社代表取締役社長 兼 COOに就任」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「2005年9月に企業再生・事業の成長を手掛ける企業、株式会社リヴァンプを創業し、代表取締役社長に就任」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「同社取締役代表執行役員COO経て、2014年5月より代表取締役社長、2016年6月に代表取締役会長CEOに就任」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「2017年6月、株式会社デジタルハーツホールディングス代表取締役社長CEOに就任」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「2021年6月株式会社ロッテホールディングス代表取締役社長CEOに就任」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「法人営業から経営戦略、グループ経営まで幅広い分野で経験を重ね、2020年りそな銀行代表取締役社長に就任」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「現在は取締役会長として、次世代の経営人材育成や地域社会の発展に向けた活動に加え、「日本経済はスタートアップ企業なしには成長できない」との考えのもと、スタートアップ支援や新たな産業創出に向けた取り組みを推進している」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「現在、自由民主党 経済産業部会長として、経済産業・中小企業・スタートアップ・通商・エネルギー分野の政策を統括し、日本の産業競争力強化に向けた政策立案を主導している」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「コミュニケーションやデモンストレーションといった分野での講演や執筆活動も行い、製造業、金融業、官公庁、教育機関などでのプレゼンテーション講座を幅広く手がける」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「EC事業責任者等を歴任後、2012年米国へ赴任し米州本社社長、2014年シンガポールを拠点とするアジア本社社長を歴任」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「2023年3月、ZVC JAPAN 株式会社(Zoom VideoCommunications, Inc.の日本法人)の代表取締役会長兼社長に就任」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「ZVC JAPAN に入社以前は、ブランド管理支援のクラウドプラットフォームを提供するYextで社長兼COOとして、過去2年間の間、日本市場向けの新しいテクノロジーの発展と、ビジネス拡大に貢献」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+- 項目4_比較相手：
+  - 「サイドイベントでは、ワークショップ、セミナー、展示会、交流パーティーなどを通じて、」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「現在はIPOを目指す経営者コミュニティ「Nマイナス」、Youtube「上場の法則」の運営、上場・非上場企業の社外役員や顧問として、成長戦略、IPO、M&A等を支援」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「2001年の株式上場（現・東証スタンダード市場）当時より営業の最前線に立ち、全国の大手企業から地場の優良企業まで、幅広いクライアントに向けた営業セミナーやソリューション提案を牽引」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「アスティーダサロンは、⽇本最⼤級のスポーツを軸とした会員制の経営者コミュニティ」（https://partners.ryukyuasteeda.jp/salon/）
+  - 「上場企業の社⻑を招待したセミナーへのご招待」（https://partners.ryukyuasteeda.jp/salon/）
+  - 「その後は、経営者としてベンチャー企業を対象とした異業種交流会を運営するほか、企業顧問などを務めてきた」（https://www.businessinsider.jp/article/2511-asteeda-executivesalon-okinawa-tabletennins/）
+  - 「2018年には、卓球のプロリーグであるTリーグに参戦する「琉球アスティーダ」や会員制経営者コミュニティ「アスティーダサロン」等を運営する」（https://www.businessinsider.jp/article/2511-asteeda-executivesalon-okinawa-tabletennins/）
+  - 「チームスポンサーやチケット収入が落ち込む中、バルなどの飲食事業に加え、かつて携わったベンチャー企業の異業種交流会のノウハウを活かし、ビジネスサロンを展開」（https://www.businessinsider.jp/article/2511-asteeda-executivesalon-okinawa-tabletennins/）
+- 項目5_選ばれない理由：
+  - 「アスティーダエグゼクティブサロン2025に参加して｜藤永悠介」（https://note.com/rashin_fy817/n/n34d83ea776b3）
+  - 「アスティーダエグゼクティブサロン2025に参加して」（https://note.com/rashin_fy817/n/n34d83ea776b3）
+  - 「など、非常にレベルの高いビジネスパーソンが多数参加しており、経営者・リーダー層だけで約2,000名が集まる規模感でした」（https://note.com/rashin_fy817/n/n34d83ea776b3）
+  - 「前回はAIがメインテーマだったこともあり、それらに関するセッションに多く参加していましたが、今年の夏から正式にマネジメントを任される立場になったこともあり、」（https://note.com/rashin_fy817/n/n34d83ea776b3）
+- 項目6_聞いてくること：
+  - 「上記の起業家・経営層を中心に一定の参加条件を満たした企業をご招待し、会場600社限定で開催」（https://asteedasalon.commmune.com/view/event/25419）
+  - 「参加対象：経営者・CXO・経営幹部、大手企業の幹部・新規事業担当者、VC・金融機関、行政関係・地方自治体など、特定の参加条件を満たした企業・担当者」（https://www.businessinsider.jp/article/2511-asteeda-executivesalon-okinawa-tabletennins/）
+- 項目7_払う額：
+  - 「アスリート応援プロジェクト「AthTAG」や「AthTAG GENKIDAMA AWARD」を運営し、2025年度は総額1,250万円の活動応援費を世界に挑むアスリートへ届けている」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「⭐️一般ご参加者様：定価20万円 → 【5月後半限定早期割】25％OFF／150,000円（税別）」（https://asteedasalon.commmune.com/view/event/25419）
+  - 「【読者限定・参加費75％オフ】今年最後の大型ビジネスカンファレンス「アスティーダエグゼクティブサロン」沖縄でビジネスが動く理由 | Business Insider Japan」（https://www.businessinsider.jp/article/2511-asteeda-executivesalon-okinawa-tabletennins/）
+  - 「下記リンクから参加費20万円が」（https://www.businessinsider.jp/article/2511-asteeda-executivesalon-okinawa-tabletennins/）
+  - 「資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アスティーダエグゼクティブサロン2026」に冠協賛 | FINCHI」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「このたびFINCHIは、2026年11月26日（木）から28日（土）までの3日間、沖縄コンベンションセンター（沖縄県宜野湾市）で開催される「ASTEEDA Executive Salon 2026 in OKINAWA by FINCHI」（主催：琉球アスティーダスポーツクラブ株式会社）に、冠スポンサーとして協賛いたします」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「参加費：事前決済 6,000円／当日決済 7,000円」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「参加費：事前決済 7,000円」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「参加費：2,000円」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アスティーダエグゼクティブサロン2026」に冠協賛」（https://finchi.co.jp/）
+  - 「出資・M&Aのダイレクトマッチング「FINCHI」、日本最大級のCFOカンファレンス「CFO LEADERS SUMMIT 2026」に協賛」（https://finchi.co.jp/）
+  - 「・成約手数料：成約価額の5%（最低手数料500万円）」（https://finchi.co.jp/）
+  - 「・成約手数料：成約価額の2%（最低手数料200万円）」（https://finchi.co.jp/）
+  - 「参加費：会場参加22万円▶︎超早割11万円（2/20まで）」（https://prtimes.jp/main/html/rd/p/000000287.000037540.html）
+  - 「オンライン参加11万円▶︎超早割5万円」（https://prtimes.jp/main/html/rd/p/000000287.000037540.html）
+- 項目8_導入後の変化：
+  - 「〜 ビッグテック・スタートアップとの出資・提携・買収の最適解 〜」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「直近までみずほフィナンシャルグループ兼みずほ銀行エグゼクティブアドバイザーとして実績をおさめた」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「国内最大級の福利厚生サービス「ベネフィット・ステーション」の会員数を1,000万人超にまで拡大させた実績を持つ」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「前々職では、360度画像を使ったインタラクティブなバナー広告「360度バナー広告」をオープンイノベーションにて開発し、複写機メーカーを広告事業への参入を実現させた実績を持つ」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「経営企画部門では、グループ会社再編、資本政策、経営計画、新規事業や提携事業に携わる」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「経営コンサルタントとして1000社以上の支援実績がある他、「中小企業診断士&行政書士Youtuberマキノヤ先生」として、政府の中小企業支援策、補助金情報をYouTubeで配信」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「センシング関連企業との資本業務提携と、民間企業や行政機関のIoTDXなどデータ事業の開発実装に従事」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「2023年、投資・提携・M&Aを行うインキュベーション推進室を立ち上げ、室長に就任」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「年間200件以上の登壇実績があり、そのうち約50本は省庁との連携によるものです」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「KDDI∞LaboとCVCに初期から携わり、Google AI Futures Fundとの協調プログラムを手がけるKDDIの舘林俊平氏と、シンガポールのデータ企業の買収・統合など、M&AからPMIまでを自ら率いてきたユーザベース代表の稲垣裕介氏が、出資・提携・買収の使い分けから見切りの判断まで、アライアンスの最適解を語る」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「株式会社FINCHI（フィンチ、本社：東京都新宿区、代表取締役：井上健）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCなどを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」を運営しています」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「FINCHI（フィンチ）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォームです」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「株式会社FINCHIは、「ファイナンスを進化のはじまりに」をビジョンに掲げ、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」の開発・運営をしています」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「そのため、マッチングしていない企業に、資金調達・資本業務提携・M&Aを検討していることが社名とともに伝わることはありません」（https://finchi.co.jp/）
+  - 「・成約手数料：成約価額の5%（最低手数料500万円）」（https://finchi.co.jp/）
+- 項目9_決め方：
+  - 「資金提供者には審査制を採用し、資金需要者は動画やテキストで事業の魅力や経営者の想いを発信できるほか、資金調達とM&Aの両方を一つの環境で確認・検討できる仕組みを提供しています」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「・総務省ICTスタートアップリーグ 審査委員」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「国内最大規模、審査通過済み7,000人の決裁者マッチングプラットフォーム運営」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「経営者・経営幹部・CXOを対象とした招待制です」（https://satellite.ryukyuasteeda.jp/）
+  - 「経営者・経営幹部・CXOの方を対象とした招待制です」（https://satellite.ryukyuasteeda.jp/）
+  - 「アスティーダサロンは、⽇本最⼤級のスポーツを軸とした会員制の経営者コミュニティ」（https://partners.ryukyuasteeda.jp/salon/）
+  - 「サロンメンバーが推薦した企業のみが加⼊できる完全招待制とすることで、信頼性の⾼い企業のみが参画できる仕組みです」（https://partners.ryukyuasteeda.jp/salon/）
+  - 「2018年には、卓球のプロリーグであるTリーグに参戦する「琉球アスティーダ」や会員制経営者コミュニティ「アスティーダサロン」等を運営する」（https://www.businessinsider.jp/article/2511-asteeda-executivesalon-okinawa-tabletennins/）
+  - 「株式会社FINCHI（フィンチ、本社：東京都新宿区、代表取締役：井上健）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCなどを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」を運営しています」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「FINCHI（フィンチ）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォームです」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「株式会社FINCHIは、「ファイナンスを進化のはじまりに」をビジョンに掲げ、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」の開発・運営をしています」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「【申込フォーム】エグゼクティブサロンサテライト松江会場」（https://mix-matsue.jp/events/asteeda-executive-salon-2026-in-okinawa/）
+  - 「出資や事業買収を検討する事業会社等が、審査を経て登録」（https://finchi.co.jp/）
+  - 「運営の審査を通るとマイページが公開され、アプリを使用できるようになります」（https://finchi.co.jp/）
+  - 「資金調達・資本業務提携・M&Aを検討するスタートアップや成長企業（資金需要者）と、出資・協業・買収を検討する事業会社・CVCなど（資金提供者）で、FINCHIの審査を通過した法人がご登録いただけます」（https://finchi.co.jp/）
+- 項目B_参加の形：
+  - 「アスティーダエグゼクティブサロン2026 in 沖縄コンベンションセンター」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「【登壇者発表】宜野湾市役所 市長・佐喜眞 淳氏の登壇が決定しました」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「【登壇者発表】ソニー・ミュージックアーティスツ 所属 ピン芸人・小仲くん氏の登壇が決定しました」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「【登壇者発表】シンバホールディングス株式会社 代表取締役会長CEO・安里 繁信氏の登壇が決定しました」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「【登壇者発表】株式会社XLOCAL 代表取締役・坂本 大典氏の登壇が決定しました」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「【登壇者発表】有限会社インターリンクス 代表取締役・島田 大介氏の登壇が決定しました」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「登壇者唯一の「プロ芸人」が2日目の夜を最高潮に盛り上げます！」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「エグゼクティブサロン 前夜祭（FISH TAIL@宜野湾マリーナ）」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「いきなり！ネットワーキング大集合（会場A）」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「セッション：60セッション以上/登壇150名以上（予定）」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「・大手企業の幹部・新規事業担当者（登壇者・参加者が繋がりたい事業会社他）」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「2018年、日本初「トークンエコノミー」のセッションを慶應大・日吉キャンパスにて開催」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「毎夏開催されるアジア最大のブロックチェーンイベント「WebX」にて初回から『最先端技術と未来の決済』のセッションを継続開催している」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「また、三井住友海上キャピタルのパートナーを兼務し、投資開発、ビジネスマッチング、オープンイノベーションを活用した投資先のバリューアップにも取り組む」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「銀行と経営者、双方の視点からこの問いを語り合うオープニングセッションです」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+- 検索結果の抜粋：
+  - 「アスティーダ エグゼクティブサロン2026 in 沖縄 ... — アスティーダ エグゼクティブサロン2026 in 沖縄 ... 琉球アスティーダ https://ryukyuasteeda.jp > asteedafes2026-okinawa」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「お知らせ – アスティーダ エグゼクティブサロン2026 — お知らせ – アスティーダ エグゼクティブサロン2026 琉球アスティーダ https://ryukyuasteeda.jp > asteedafes2026-okinawa > news」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/news/）
+  - 「アスティーダエグゼクティブサロン 2026 in 野沢温泉村 — アスティーダエグゼクティブサロン 2026 in 野沢温泉村 asteedasalon.commmune.com https://asteedasalon.commmune.com > view > event」（https://asteedasalon.commmune.com/view/event/25419）
+  - 「いま始まる⚡️ アスティーダエグゼクティブサロン 2026 in ... — いま始まる⚡️ アスティーダエグゼクティブサロン 2026 in ... Instagram https://www.instagram.com > ...」（https://www.instagram.com/p/DZv0D8ogVA2/）
+  - 「アスティーダ エグゼクティブサロン 2026 in 沖縄 ... — アスティーダ エグゼクティブサロン 2026 in 沖縄 ... 琉球アスティーダ https://ryukyuasteeda.jp > asteedafes2026-okinawa」（https://ryukyuasteeda.jp/asteedafes2026-okinawa/）
+  - 「【アスティーダエグゼクティブ サロン 2024の開催決定】 沖縄 ... — 【アスティーダエグゼクティブ サロン 2024の開催決定】 沖縄 ... PR TIMES https://prtimes.jp > イベント」（https://prtimes.jp/main/html/rd/p/000000287.000037540.html）
+
+## FINCHI 利用経営者（FINCHI platform users）
+- 文脈：Bの接点。資金調達を考える経営者層
+- 項目1_分母：
+  - 「資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アスティーダエグゼクティブサロン2026」に冠協賛 | FINCHI」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「会期中は基調講演、ブース出展のほか、主催者との共催を含む5つのサイドイベントを開催いたします」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「2026年は沖縄コンベンションセンターを会場に、60を超えるセッションと150名以上の登壇者を予定しており、定員2,000名の規模で開催されます」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「出資からM&Aまで1つのサービスで検討でき、ネームクリアまで社名を匿名にしたまま、動画やテキストで事業を発信できます」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アスティーダエグゼクティブサロン2026」に冠協賛 | 株式会社FINCHIのプレスリリース」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アス��ティーダエグゼクティブサロン2026」に冠協賛」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「60超のセッションに150名以上が登壇予定」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「会期中は基調講演、ブース出展のほか、主催者との共催を含む5つのサイドイベントを開催いたします」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「2026年は沖縄コンベンションセンターを会場に、60を超えるセッションと150名以上の登壇者を予定しており、定員2,000名の規模で開催されます」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「出資からM&Aまで1つのサービスで検討でき、ネームクリアまで社名を匿名にしたまま、動画やテキストで事業を発信できます」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アスティーダエグゼクティブサロン2026」に冠協賛」（https://finchi.co.jp/）
+  - 「「Hiroshima Open Innovation Conference -TSUNAGU広島-2026」出展のお知らせ」（https://finchi.co.jp/）
+  - 「【イベントレポート】「TSUNAGU広島2026」に出展しました（2026/11/4〜11/5）」（https://finchi.co.jp/）
+  - 「スタンダードプラン（利用人数5名まで）：6か月契約 588,000円（月額98,000円相当）／12か月契約 1,058,400円（月額88,200円相当・10%OFF）」（https://finchi.co.jp/）
+- 項目2_払う困りごと：
+  - 「資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アスティーダエグゼクティブサロン2026」に冠協賛 | FINCHI」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「株式会社FINCHI（フィンチ、本社：東京都新宿区、代表取締役：井上健）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCなどを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」を運営しています」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「資金調達やM&Aをご検討中の方はもちろん、情報収集が目的の方も、ぜひお気軽にお立ち寄りください」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「〜 資金調達・IPO・M&Aを当事者として経験した二人が明かす、決断の裏側 〜」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「資金調達・IPO・M&Aをこれから考える経営者が、自社の次の一手を考えるヒントを持ち帰れるセッションです」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「長洲弘毅氏（オープンワーク株式会社 Chief of Staff / M&A責任者）」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「「ASTEEDA Executive Salon 2026 in OKINAWA by FINCHI」は、琉球アスティーダスポーツクラブ株式会社が主催する、経営者・CXO・経営幹部、大手企業の幹部・新規事業担当者、VC・金融機関、行政関係者などが集うカンファレンス＆マッチングイベントです」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「FINCHI（フィンチ）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォームです」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「出資からM&Aまで1つのサービスで検討でき、ネームクリアまで社名を匿名にしたまま、動画やテキストで事業を発信できます」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「株式会社FINCHIは、「ファイナンスを進化のはじまりに」をビジョンに掲げ、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」の開発・運営をしています」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アスティーダエグゼクティブサロン2026」に冠協賛 | 株式会社FINCHIのプレスリリース」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アス��ティーダエグゼクティブサロン2026」に冠協賛」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「株式会社FINCHI（フィンチ、本社：東京都新宿区、代表取締役：井上健）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCなどを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」を運営しています」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「資金調達やM&Aをご検討中の方はもちろん、情報収集が目的の方も、ぜひお気軽にお立ち寄りください」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「〜 資金調達・IPO・M&Aを当事者として経験した二人が明かす、決断の裏側 〜」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+- 項目3_目の高さ：
+  - 「会期中は基調講演、ブース出展のほか、主催者との共催を含む5つのサイドイベントを開催いたします」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「琉球アスティーダスポーツクラブ株式会社 代表取締役会長兼社長 早川周作氏よりコメント」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「琉球アスティーダスポーツクラブ株式会社代表取締役会長兼社長」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「早川周作氏（琉球アスティーダスポーツクラブ株式会社 代表取締役会長兼社長）」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「佐橋宏隆氏（STATION Ai株式会社 取締役社長兼CEO）」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「会期中は基調講演、ブース出展のほか、主催者との共催を含む5つのサイドイベントを開催いたします」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「琉球アスティーダスポーツクラブ株式会社 代表取締役会長兼社長 早川周作氏よりコメント」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「琉球アスティーダスポーツクラブ株式会社代表取締役会長兼社長」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「早川周作氏（琉球アスティーダスポーツクラブ株式会社 代表取締役会長兼社長）」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「佐橋宏隆氏（STATION Ai株式会社 取締役社長兼CEO）」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+- 項目7_払う額：
+  - 「資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アスティーダエグゼクティブサロン2026」に冠協賛 | FINCHI」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「このたびFINCHIは、2026年11月26日（木）から28日（土）までの3日間、沖縄コンベンションセンター（沖縄県宜野湾市）で開催される「ASTEEDA Executive Salon 2026 in OKINAWA by FINCHI」（主催：琉球アスティーダスポーツクラブ株式会社）に、冠スポンサーとして協賛いたします」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「参加費：事前決済 6,000円／当日決済 7,000円」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「参加費：事前決済 7,000円」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「参加費：2,000円」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アスティーダエグゼクティブサロン2026」に冠協賛 | 株式会社FINCHIのプレスリリース」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アス��ティーダエグゼクティブサロン2026」に冠協賛」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「このたびFINCHIは、2026年11月26日（木）から28日（土）までの3日間、沖縄コンベンションセンター（沖縄県宜野湾市）で開催される「ASTEEDA Executive Salon 2026 in OKINAWA by FINCHI」（主催：琉球アスティーダスポーツクラブ株式会社）に、冠スポンサーとして協賛いたします」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「参加費：事前決済 6,000円／当日決済 7,000円」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「参加費：事前決済 7,000円」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「参加費：2,000円」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「1000万円」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アスティーダエグゼクティブサロン2026」に冠協賛」（https://finchi.co.jp/）
+  - 「出資・M&Aのダイレクトマッチング「FINCHI」、日本最大級のCFOカンファレンス「CFO LEADERS SUMMIT 2026」に協賛」（https://finchi.co.jp/）
+  - 「・成約手数料：成約価額の5%（最低手数料500万円）」（https://finchi.co.jp/）
+- 項目8_導入後の変化：
+  - 「株式会社FINCHI（フィンチ、本社：東京都新宿区、代表取締役：井上健）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCなどを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」を運営しています」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「FINCHI（フィンチ）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォームです」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「株式会社FINCHIは、「ファイナンスを進化のはじまりに」をビジョンに掲げ、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」の開発・運営をしています」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「株式会社FINCHI（フィンチ、本社：東京都新宿区、代表取締役：井上健）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCなどを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」を運営しています」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「FINCHI（フィンチ）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォームです」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「株式会社FINCHIは、「ファイナンスを進化のはじまりに」をビジョンに掲げ、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」の開発・運営をしています」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「そのため、マッチングしていない企業に、資金調達・資本業務提携・M&Aを検討していることが社名とともに伝わることはありません」（https://finchi.co.jp/）
+  - 「・成約手数料：成約価額の5%（最低手数料500万円）」（https://finchi.co.jp/）
+  - 「・成約手数料：成約価額の2%（最低手数料200万円）」（https://finchi.co.jp/）
+  - 「資金調達・資本業務提携・M&Aを検討するスタートアップや成長企業（資金需要者）と、出資・協業・買収を検討する事業会社・CVCなど（資金提供者）で、FINCHIの審査を通過した法人がご登録いただけます」（https://finchi.co.jp/）
+- 項目9_決め方：
+  - 「株式会社FINCHI（フィンチ、本社：東京都新宿区、代表取締役：井上健）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCなどを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」を運営しています」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「FINCHI（フィンチ）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォームです」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「株式会社FINCHIは、「ファイナンスを進化のはじまりに」をビジョンに掲げ、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」の開発・運営をしています」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「株式会社FINCHI（フィンチ、本社：東京都新宿区、代表取締役：井上健）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCなどを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」を運営しています」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「FINCHI（フィンチ）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォームです」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「株式会社FINCHIは、「ファイナンスを進化のはじまりに」をビジョンに掲げ、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」の開発・運営をしています」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「出資や事業買収を検討する事業会社等が、審査を経て登録」（https://finchi.co.jp/）
+  - 「運営の審査を通るとマイページが公開され、アプリを使用できるようになります」（https://finchi.co.jp/）
+  - 「資金調達・資本業務提携・M&Aを検討するスタートアップや成長企業（資金需要者）と、出資・協業・買収を検討する事業会社・CVCなど（資金提供者）で、FINCHIの審査を通過した法人がご登録いただけます」（https://finchi.co.jp/）
+- 項目B_参加の形：
+  - 「資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アスティーダエグゼクティブサロン2026」に冠協賛 | FINCHI」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「セッション名：上場か、売却か」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「資金調達・IPO・M&Aをこれから考える経営者が、自社の次の一手を考えるヒントを持ち帰れるセッションです」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「2026年は沖縄コンベンションセンターを会場に、60を超えるセッションと150名以上の登壇者を予定しており、定員2,000名の規模で開催されます」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アスティーダエグゼクティブサロン2026」に冠協賛 | 株式会社FINCHIのプレスリリース」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アス��ティーダエグゼクティブサロン2026」に冠協賛」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「60超のセッションに150名以上が登壇予定」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「セッション名：上場か、売却か」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「資金調達・IPO・M&Aをこれから考える経営者が、自社の次の一手を考えるヒントを持ち帰れるセッションです」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「2026年は沖縄コンベンションセンターを会場に、60を超えるセッションと150名以上の登壇者を予定しており、定員2,000名の規模で開催されます」（https://prtimes.jp/main/html/rd/p/000000009.000183852.html）
+  - 「資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アスティーダエグゼクティブサロン2026」に冠協賛」（https://finchi.co.jp/）
+- 項目4_比較相手：記載なし（読んだ31頁・検索13回）
+- 項目5_選ばれない理由：記載なし（読んだ31頁・検索13回）
+- 項目6_聞いてくること：記載なし（読んだ31頁・検索13回）
+
+## 沖縄の経営者コミュニティ参加者（Okinawa business community）
+- 文脈：Bの周辺層
+- 項目1_分母：
+  - 「⾃然と開放感に溢れる沖縄の地で年に数回、1,000名規模のイベントを開催し、」（https://partners.ryukyuasteeda.jp/salon/）
+  - 「【 📣 アスティーダサロン会員様 1社3名まで無料ご招待‼️ 】」（https://asteedasalon.commmune.com/view/event/25419）
+  - 「資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アスティーダエグゼクティブサロン2026」に冠協賛 | FINCHI」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「会期中は基調講演、ブース出展のほか、主催者との共催を含む5つのサイドイベントを開催いたします」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「2026年は沖縄コンベンションセンターを会場に、60を超えるセッションと150名以上の登壇者を予定しており、定員2,000名の規模で開催されます」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「出資からM&Aまで1つのサービスで検討でき、ネームクリアまで社名を匿名にしたまま、動画やテキストで事業を発信できます」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「定員：先着100社」（https://mix-matsue.jp/events/asteeda-executive-salon-2026-in-okinawa/）
+  - 「各会場 300名限定」（https://satellite.ryukyuasteeda.jp/）
+  - 「定員：300名限定」（https://satellite.ryukyuasteeda.jp/）
+  - 「20-40名の参加が毎回あります」（https://asteedasalon.commmune.com/view/event/19539）
+  - 「本イベントでは、最先端のテクノロジーと過去の英知を組み合わせたセッションが30以上用意され、登壇者は100名を超える予定です」（https://prtimes.jp/main/html/rd/p/000000287.000037540.html）
+  - 「名称：アスティーダ エグゼクティブ サロン2024」（https://prtimes.jp/main/html/rd/p/000000287.000037540.html）
+  - 「参加者数：会場1,200名限定・オンライン500社限定」（https://prtimes.jp/main/html/rd/p/000000287.000037540.html）
+  - 「アスティーダエグゼクティブサロン2024参加申込フォーム」（https://prtimes.jp/main/html/rd/p/000000287.000037540.html）
+  - 「【 定 員 】50名（参加無料）」（https://okinawa-ric.jp/news/info/71121.html）
+- 項目2_払う困りごと：
+  - 「サロンメンバー同⼠の勉強会と交流会を通じて、事業加速に繋がる」（https://partners.ryukyuasteeda.jp/salon/）
+  - 「経営同士「相談できる！」「人脈が作れる」「学べる！」」（https://partners.ryukyuasteeda.jp/salon/）
+  - 「定例会や勉強会、⾷事会等を通じてメンバー同⼠の交流を深め、経営者の学びの機会を創出します」（https://partners.ryukyuasteeda.jp/salon/）
+  - 「独特の空気感があるこの場所だからこそ、参加者同⼠がリラックスした状態で深い交流を⾏うことができます」（https://partners.ryukyuasteeda.jp/salon/）
+  - 「「ビジネス交流会に出たが、あまり話すことなく終わってしまった」（https://partners.ryukyuasteeda.jp/salon/）
+  - 「サロンメンバー同⼠の勉強会と交流会を通じて、事業加速に繋がる出会いと学びの場を提供します」（https://partners.ryukyuasteeda.jp/salon/）
+  - 「経営同士「相談できる！」「人脈が作れる」「学べる！」多くの経営者が抱えるお悩みを、アスティーダサロンが解決します」（https://partners.ryukyuasteeda.jp/salon/）
+  - 「“学び・挑戦・交流”の新しいカンファレンスを創り上げます！」（https://asteedasalon.commmune.com/view/event/25419）
+  - 「海外進出・大型資金調達ベンチャー、VC、CVC」（https://asteedasalon.commmune.com/view/event/25419）
+  - 「⭐️大手企業の幹部・新規事業担当者(登壇者・参加者が繋がりたい事業会社他)」（https://asteedasalon.commmune.com/view/event/25419）
+  - 「・三宅 卓 様（株式会社日本M&Aセンターホールディングス 代表取締役社長）」（https://asteedasalon.commmune.com/view/event/25419）
+  - 「資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アスティーダエグゼクティブサロン2026」に冠協賛 | FINCHI」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「株式会社FINCHI（フィンチ、本社：東京都新宿区、代表取締役：井上健）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCなどを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」を運営しています」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「資金調達やM&Aをご検討中の方はもちろん、情報収集が目的の方も、ぜひお気軽にお立ち寄りください」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「〜 資金調達・IPO・M&Aを当事者として経験した二人が明かす、決断の裏側 〜」（https://finchi.co.jp/news/event-asteeda2026/）
+- 項目3_目の高さ：
+  - 「各業界の第⼀⼈者である豪華ゲストによる講演を実施」（https://partners.ryukyuasteeda.jp/salon/）
+  - 「・玉塚 元一 様（株式会社ロッテホールディングス 代表取締役社長CEO）」（https://asteedasalon.commmune.com/view/event/25419）
+  - 「・三木谷 浩史 様（楽天グループ株式会社 代表取締役会長兼社長）」（https://asteedasalon.commmune.com/view/event/25419）
+  - 「・三宅 卓 様（株式会社日本M&Aセンターホールディングス 代表取締役社長）」（https://asteedasalon.commmune.com/view/event/25419）
+  - 「・出雲 充 様（株式会社ユーグレナ 代表取締役社長）」（https://asteedasalon.commmune.com/view/event/25419）
+  - 「・河野 貴輝 様（株式会社ティーケーピー 代表取締役社長）」（https://asteedasalon.commmune.com/view/event/25419）
+  - 「・佐野 健一 様（株式会社ビジョン 代表取締役会長CEO）」（https://asteedasalon.commmune.com/view/event/25419）
+  - 「・山本 正喜 様（株式会社Kubell（旧Chatwork） 代表取締役社長CEO）」（https://asteedasalon.commmune.com/view/event/25419）
+  - 「・田中 邦裕 様（さくらインターネット株式会社 代表取締役社長）」（https://asteedasalon.commmune.com/view/event/25419）
+  - 「・下垣 典弘 様（ZVC JAPAN株式会社（Zoom） 代表取締役社長）」（https://asteedasalon.commmune.com/view/event/25419）
+  - 「会期中は基調講演、ブース出展のほか、主催者との共催を含む5つのサイドイベントを開催いたします」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「琉球アスティーダスポーツクラブ株式会社 代表取締役会長兼社長 早川周作氏よりコメント」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「琉球アスティーダスポーツクラブ株式会社代表取締役会長兼社長」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「早川周作氏（琉球アスティーダスポーツクラブ株式会社 代表取締役会長兼社長）」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「佐橋宏隆氏（STATION Ai株式会社 取締役社長兼CEO）」（https://finchi.co.jp/news/event-asteeda2026/）
+- 項目4_比較相手：
+  - 「アスティーダサロンは、⽇本最⼤級のスポーツを軸とした会員制の経営者コミュニティ」（https://partners.ryukyuasteeda.jp/salon/）
+  - 「上場企業の社⻑を招待したセミナーへのご招待」（https://partners.ryukyuasteeda.jp/salon/）
+  - 「【 場 所 】那覇商工会議所 2階ホール」（https://okinawa-ric.jp/news/info/71121.html）
+  - 「その後は、経営者としてベンチャー企業を対象とした異業種交流会を運営するほか、企業顧問などを務めてきた」（https://www.businessinsider.jp/article/2511-asteeda-executivesalon-okinawa-tabletennins/）
+  - 「2018年には、卓球のプロリーグであるTリーグに参戦する「琉球アスティーダ」や会員制経営者コミュニティ「アスティーダサロン」等を運営する」（https://www.businessinsider.jp/article/2511-asteeda-executivesalon-okinawa-tabletennins/）
+  - 「チームスポンサーやチケット収入が落ち込む中、バルなどの飲食事業に加え、かつて携わったベンチャー企業の異業種交流会のノウハウを活かし、ビジネスサロンを展開」（https://www.businessinsider.jp/article/2511-asteeda-executivesalon-okinawa-tabletennins/）
+- 項目6_聞いてくること：
+  - 「上記の起業家・経営層を中心に一定の参加条件を満たした企業をご招待し、会場600社限定で開催」（https://asteedasalon.commmune.com/view/event/25419）
+  - 「・参加条件を満たさない場合は入場をお断りする場合があります」（https://asteedasalon.commmune.com/view/event/19539）
+  - 「参加対象：経営者・CXO・経営幹部、大手企業の幹部・新規事業担当者、VC・金融機関、行政関係・地方自治体など、特定の参加条件を満たした企業・担当者」（https://www.businessinsider.jp/article/2511-asteeda-executivesalon-okinawa-tabletennins/）
+- 項目7_払う額：
+  - 「⭐️一般ご参加者様：定価20万円 → 【5月後半限定早期割】25％OFF／150,000円（税別）」（https://asteedasalon.commmune.com/view/event/25419）
+  - 「資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アスティーダエグゼクティブサロン2026」に冠協賛 | FINCHI」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「このたびFINCHIは、2026年11月26日（木）から28日（土）までの3日間、沖縄コンベンションセンター（沖縄県宜野湾市）で開催される「ASTEEDA Executive Salon 2026 in OKINAWA by FINCHI」（主催：琉球アスティーダスポーツクラブ株式会社）に、冠スポンサーとして協賛いたします」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「参加費：事前決済 6,000円／当日決済 7,000円」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「参加費：事前決済 7,000円」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「参加費：2,000円」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「参加費＋クラフトビール&カクテルスペシャル飲み放題＋ガッツリ勝負飯 10,000円(事前決済)」（https://asteedasalon.commmune.com/view/event/19539）
+  - 「参加費＋クラフトビール&カクテルスペシャル飲み放題＋ガッツリ勝負飯 11,000円(当日支払)」（https://asteedasalon.commmune.com/view/event/19539）
+  - 「参加費：会場参加22万円▶︎超早割11万円（2/20まで）」（https://prtimes.jp/main/html/rd/p/000000287.000037540.html）
+  - 「オンライン参加11万円▶︎超早割5万円」（https://prtimes.jp/main/html/rd/p/000000287.000037540.html）
+  - 「資本金及び資本準備金の合計額：3億1,348万円」（https://prtimes.jp/main/html/rd/p/000000287.000037540.html）
+  - 「3億1348万円」（https://prtimes.jp/main/html/rd/p/000000287.000037540.html）
+  - 「「ASTEEDA Executive Salon 2026」のスポンサーに決定」（https://anfini-group.com/news/20261110）
+  - 「「ASTEEDA Executive Salon 2026」のスポンサーに決定 読み込まれました」（https://anfini-group.com/news/20261110）
+  - 「「ASTEEDA Executive Salon 2026 in OKINAWA by FINCHI」に、スポンサーとして協賛する」（https://anfini-group.com/news/20261110）
+- 項目8_導入後の変化：
+  - 「株式会社FINCHI（フィンチ、本社：東京都新宿区、代表取締役：井上健）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCなどを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」を運営しています」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「FINCHI（フィンチ）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォームです」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「株式会社FINCHIは、「ファイナンスを進化のはじまりに」をビジョンに掲げ、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」の開発・運営をしています」（https://finchi.co.jp/news/event-asteeda2026/）
+- 項目9_決め方：
+  - 「アスティーダサロンは、⽇本最⼤級のスポーツを軸とした会員制の経営者コミュニティ」（https://partners.ryukyuasteeda.jp/salon/）
+  - 「サロンメンバーが推薦した企業のみが加⼊できる完全招待制とすることで、信頼性の⾼い企業のみが参画できる仕組みです」（https://partners.ryukyuasteeda.jp/salon/）
+  - 「株式会社FINCHI（フィンチ、本社：東京都新宿区、代表取締役：井上健）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCなどを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」を運営しています」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「FINCHI（フィンチ）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォームです」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「株式会社FINCHIは、「ファイナンスを進化のはじまりに」をビジョンに掲げ、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」の開発・運営をしています」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「【申込フォーム】エグゼクティブサロンサテライト松江会場」（https://mix-matsue.jp/events/asteeda-executive-salon-2026-in-okinawa/）
+  - 「経営者・経営幹部・CXOを対象とした招待制です」（https://satellite.ryukyuasteeda.jp/）
+  - 「経営者・経営幹部・CXOの方を対象とした招待制です」（https://satellite.ryukyuasteeda.jp/）
+  - 「完全招待制！経営者ゆいまーる会 by アスティーダサロン | ASTEEDA SALON COMMUNITY」（https://asteedasalon.commmune.com/view/event/19539）
+  - 「完全招待制！経営者ゆいまーる会 by アスティーダサロン」（https://asteedasalon.commmune.com/view/event/19539）
+  - 「アスティーダエグゼクティブサロン2024参加申込フォーム」（https://prtimes.jp/main/html/rd/p/000000287.000037540.html）
+  - 「2018年には、卓球のプロリーグであるTリーグに参戦する「琉球アスティーダ」や会員制経営者コミュニティ「アスティーダサロン」等を運営する」（https://www.businessinsider.jp/article/2511-asteeda-executivesalon-okinawa-tabletennins/）
+- 項目B_参加の形：
+  - 「12⽉に開催される沖縄アリーナでのエグゼクティブサロンへの無料ご招待」（https://partners.ryukyuasteeda.jp/salon/）
+  - 「アスティーダエグゼクティブサロンは、⼀定の条件を満たした⽅のみが参加可能な経営者イベントコミュニティ」（https://partners.ryukyuasteeda.jp/salon/）
+  - 「アスティーダエグゼクティブサロン2026 in 野沢温泉村 | ASTEEDA SALON COMMUNITY」（https://asteedasalon.commmune.com/view/event/25419）
+  - 「アスティーダエグゼクティブサロン2026 in 野沢温泉村」（https://asteedasalon.commmune.com/view/event/25419）
+  - 「この度、伝説のビジネスサミット【アスティーダエグゼクティブサロン】を何と！人口約3,000人の村・野沢温泉村で開催します！」（https://asteedasalon.commmune.com/view/event/25419）
+  - 「⭐️大手企業の幹部・新規事業担当者(登壇者・参加者が繋がりたい事業会社他)」（https://asteedasalon.commmune.com/view/event/25419）
+  - 「資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アスティーダエグゼクティブサロン2026」に冠協賛 | FINCHI」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「セッション名：上場か、売却か」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「資金調達・IPO・M&Aをこれから考える経営者が、自社の次の一手を考えるヒントを持ち帰れるセッションです」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「2026年は沖縄コンベンションセンターを会場に、60を超えるセッションと150名以上の登壇者を予定しており、定員2,000名の規模で開催されます」（https://finchi.co.jp/news/event-asteeda2026/）
+  - 「沖縄メイン会場で開催される一流経営者による講演やスペシャルセッションを、全国各地のサテライト会場へリアルタイムで届ける、新しい形の経営者向けイベントです」（https://mix-matsue.jp/events/asteeda-executive-salon-2026-in-okinawa/）
+  - 「各サテライト会場では、LIVE中継の視聴だけでなく、地域の経営者同士による交流会、企業展示、商談、ビジネスマッチング、地域限定セッションなどを実施します」（https://mix-matsue.jp/events/asteeda-executive-salon-2026-in-okinawa/）
+  - 「「学び」「出会い」「ビジネスマッチング」「地方創生」をテーマに、沖縄の熱量を全国へ届けながら、地域や業種を越えた新たなつながりとビジネスの創出を目指します」（https://mix-matsue.jp/events/asteeda-executive-salon-2026-in-okinawa/）
+  - 「アスティーダエグゼクティブサロン_ご案内チラシ」（https://mix-matsue.jp/events/asteeda-executive-salon-2026-in-okinawa/）
+  - 「【申込フォーム】エグゼクティブサロンサテライト松江会場」（https://mix-matsue.jp/events/asteeda-executive-salon-2026-in-okinawa/）
+- 検索結果の抜粋：
+  - 「【令和8年11月27日(金)開催】 おきなわ 後継者 交流会 参加 者募集 — 【令和8年11月27日(金)開催】 おきなわ 後継者 交流会 参加 者募集 公益財団法人 沖縄県産業振興公社 https://okinawa-ric.jp > news > info」（https://okinawa-ric.jp/news/info/71121.html）
+- 項目5_選ばれない理由：記載なし（読んだ31頁・検索13回）

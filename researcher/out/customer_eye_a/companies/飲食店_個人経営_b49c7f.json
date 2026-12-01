@@ -1,0 +1,2865 @@
+{
+ "name": "飲食店（個人経営）",
+ "en": "independent restaurant owner",
+ "aliases": [
+  "個人飲食店",
+  "飲食店経営"
+ ],
+ "context": "A条件。POS・予約・手数料を払う層",
+ "kind": "market",
+ "researched_at": "2026-12-01T05:28:32.986626+00:00",
+ "evidence": {
+  "項目1_分母": [
+   {
+    "quote": "経済センサス‐活動調査 17 飲食店及び持ち帰り・配達飲食サービス業（細分類），経営組織（４区分）別民営事業所数，従業上の地位（３区分）別従業者数，８時間換算雇用者数及び売上（収入）金額―全国，都道府県 | データベース | 統計データを探す | 政府統計の総合窓口",
+    "url": "https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215480",
+    "pass": 3
+   },
+   {
+    "quote": "経済センサス‐活動調査 / 平成28年経済センサス‐活動調査 / 事業所に関する集計 産業別集計 サービス関連産業Ｂに関する集計",
+    "url": "https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215480",
+    "pass": 3
+   },
+   {
+    "quote": "経済センサス‐活動調査は、全産業分野の経済活動を同一時点で把握するため、日本国内に所在する全ての事業所・企業を対象として、５年ごとに実施されます",
+    "url": "https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215480",
+    "pass": 3
+   },
+   {
+    "quote": "平成28年経済センサス‐活動調査",
+    "url": "https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215480",
+    "pass": 3
+   },
+   {
+    "quote": "飲食店及び持ち帰り・配達飲食サービス業（細分類），経営組織（４区分）別民営事業所数，従業上の地位（３区分）別従業者数，８時間換算雇用者数及び売上（収入）金額―全国，都道府県",
+    "url": "https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215480",
+    "pass": 3
+   },
+   {
+    "quote": "従業者数 うち常用雇用者 (再掲)パート・アルバイトなどの８時間換算雇用者数",
+    "url": "https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215480",
+    "pass": 3
+   },
+   {
+    "quote": "１ 全産業における事業所数及びその割合の推移",
+    "url": "https://www.stat.go.jp/info/kenkyu/kojinke/01/pdf/siryo9.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "「経済センサス－基礎調査」 （平成 21 年）",
+    "url": "https://www.stat.go.jp/info/kenkyu/kojinke/01/pdf/siryo9.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "２ 主な産業における事業所数及びその割合の推移",
+    "url": "https://www.stat.go.jp/info/kenkyu/kojinke/01/pdf/siryo9.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "１ 全産業における従業者数及びその割合の推移",
+    "url": "https://www.stat.go.jp/info/kenkyu/kojinke/01/pdf/siryo9.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "２ 主な産業における従業者数及びその割合の推移",
+    "url": "https://www.stat.go.jp/info/kenkyu/kojinke/01/pdf/siryo9.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "経済センサス‐活動調査 平成28年経済センサス‐活動調査 事業所に関する集計 産業別集計 サービス関連産業Ｂに関する集計17 飲食店及び持ち帰り・配達飲食サービス業（細分類），経営組織（４区分）別民営事業所数，従業上の地位（３区分）別従業者数，８時間換算雇用者数及び売上（収入）金額―全国，都道府県 | 統計表・グラフ表示 | 政府統計の総合窓口",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003215480",
+    "pass": 3
+   },
+   {
+    "quote": "経済センサス‐活動調査 平成28年経済センサス‐活動調査 事業所に関する集計 産業別集計 サービス関連産業Ｂに関する集計",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003215480",
+    "pass": 3
+   },
+   {
+    "quote": "飲食店及び持ち帰り・配達飲食サービス業（細分類），経営組織（４区分）別民営事業所数，従業上の地位（３区分）別従業者数，８時間換算雇用者数及び売上（収入）金額―全国，都道府県",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003215480",
+    "pass": 3
+   },
+   {
+    "quote": "経済センサス‐活動調査は、全産業分野の経済活動を同一時点で把握するため、日本国内に所在する全ての事業所・企業を対象として、５年ごとに実施されます",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003215480",
+    "pass": 3
+   },
+   {
+    "quote": "平成28年経済センサス‐活動調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003215480",
+    "pass": 3
+   },
+   {
+    "quote": "従業者数 うち常用雇用者 (再掲)パート・アルバイトなどの８時間換算雇用者数",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003215480",
+    "pass": 3
+   },
+   {
+    "quote": "令和３年経済センサス‐活動調査",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "令和３年経済センサス‐活動調査の概要 ......................................... 12",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・ 調査対象の事業所は、平成28年経済センサス‐活動調査では活用されていなかった",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "１．事業所数及び従業者数",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "2021年６月１日現在の事業所数は、「不動産業， 物品賃貸業」 が34万669事業所、「学術研究，",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "2021年６月１日現在の従業者数は、「不動産業， 物品賃貸業」 が141万５千人、「学術研究，",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "表Ⅰ－１ 産業分類別事業所数及び従業者数",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "表Ⅱ－１ 「冠婚葬祭業」における産業小分類別事業所数、売上高",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "注：「事業所数」 、 「売上高」 、 「結婚式・披露宴の年間取扱件数」 、 「１事業所当たり結婚式・披露宴の年間取扱件数」 、 「葬儀の年",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "表Ⅱ－３ 「娯楽業」における産業小分類別事業所数、売上高及び年間入場者数",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "注：「事業所数」 、 「売上高」 、 「１事業所当たり売上高」 、 「年間入場者１人当たり売上高」 、 「年間入場者数」及び「１事業所当た",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ア 産業小分類別に受講生数（会員数）（※）をみると、「その他の教養・技能教授業」が312",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "表Ⅱ－５ 「学習塾」及び「教養・技能教授業」における産業小分類別事業所数、",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（ 1）事業所数・従業者数の推移 ............................................................................. 4",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（ 1） 1 施設当たり平均従業者数 ............................................................................ 18",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（ 2）経営主体別・雇用形態別１施設当たり平均従業者数 ....................................... 18",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（1）事業所数・従業者数の推移",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "「外食産業データ集」（2014 年改訂版）によれば、飲食店の事業所数は 610,782 店で",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "従業者数は 4,201,947 人となっている(表 3)",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "表 3 飲食店の民営事業所数及び従業者数の推移",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "資料：「平成 24 年経済センサス・活動調査」、「平成 21 年経済センサス・基礎調査」",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（1）1 施設当たり平均従業者数",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "(図 19)は、1 施設当たり平均従業者数をみたものである",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "1 施設当たり平均従業者数",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "図 19 雇用形態別１施設当たり平均従業者数",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（2）経営主体別・雇用形態別１施設当たり平均従業者数",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（図 20）は経営主体別に、雇用形態別平均従業者数をみたものである",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "図 20 経営主体別・雇用形態別１施設当たり平均従業者数",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "令和3年経済センサス‐活動調査",
+    "url": "https://www.net-bizs.jp/dataguide/28300/",
+    "pass": 3
+   },
+   {
+    "quote": "2018年からは飲食店ドットコムを運営する株式会社シンクロフードの傘下に入り、会員数約30万人以上のネットワークを活かした最適なマッチングによる支援を行っています",
+    "url": "https://wit-consul.com/article/5",
+    "pass": 3
+   },
+   {
+    "quote": "でも、そんな廃業率の高い飲食店を、なぜ僕がすすめるのか、です",
+    "url": "https://note.com/bar_bossa/n/n1caa6311ed82",
+    "pass": 3
+   }
+  ],
+  "項目6_聞いてくること": [
+   {
+    "quote": "各機関のホームページには該当する政府統計の「調査概要」「調査結果」「利用上の注意」「公表予定」「お問い合わせ先」等の情報が掲載されております",
+    "url": "https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215480",
+    "pass": 3
+   },
+   {
+    "quote": "各機関のホームページには該当する政府統計の「調査概要」「調査結果」「利用上の注意」「公表予定」「お問い合わせ先」等の情報が掲載されております",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003215480",
+    "pass": 3
+   },
+   {
+    "quote": "無料トライアル期間を3ヶ月間→6ヶ月間に延長",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "pass": 3
+   },
+   {
+    "quote": "よくある質問（FAQ）｜飲食店のデジタル化・AI導入補助金",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   }
+  ],
+  "項目7_払う額": [
+   {
+    "quote": "行団」が２万円と最も多く、次いで「ゴルフ場」が１万２千円、 「ボウリング場」が５千",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（ 5） 1 施設当たり客１人平均料金単価 .................................................................. 14",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（ 6）立地条件別１施設当たり客１人平均料金単価 ................................................ 14",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（ 7）営業形態別１施設当たり客１人平均料金単価 ................................................ 15",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（ 8）経営主体別１施設当たり客１人平均料金単価 ................................................ 15",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（5）1 施設当たり客１人平均料金単価",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "(図 9)は、経営主体別に 1 施設当たり客 1 人平均料金単価をみたものである",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "図 9 経営主体別１施設当たり客１人平均料金単価",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（6）立地条件別１施設当たり客１人平均料金単価",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "立地条件別に１施設当たり客１人平均料金単価をみると（図 10）、「商業地区」が",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "図 10 立地条件別１施設当たり客１人平均料金単価",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（7）営業形態別１施設当たり客１人平均料金単価",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "営業形態別に１施設当たり客１人平均料金単価をみると（図 11）、「居酒屋等（酒",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "図 11 営業形態別１施設当たり客１人平均料金単価",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（8）経営主体別１施設当たり客１人平均料金単価",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "月額利用料：半額 （利用開始から2ヵ月間）",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "pass": 3
+   },
+   {
+    "quote": "月額費用6ヶ月間無料",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "pass": 3
+   },
+   {
+    "quote": "月額費用3ヶ月間無料",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "pass": 3
+   },
+   {
+    "quote": "初期費用無料＆月額料金5,500円（税込）OFF（初回契約時/初年度）",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "pass": 3
+   },
+   {
+    "quote": "月額費用3,300円→1,100円",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "pass": 3
+   },
+   {
+    "quote": "月額料金33,000円（税込）※初回契約時/6か月間",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "pass": 3
+   },
+   {
+    "quote": "表示価格から30％OFF",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "pass": 3
+   },
+   {
+    "quote": "月額0円（利用開始から2か月間）",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "pass": 3
+   },
+   {
+    "quote": "基本料金63,000円（税込）OFF（初回契約時/初年度）",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "pass": 3
+   },
+   {
+    "quote": "月額支援管理費が入社月から3か月間無料（82,500円OFF）",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "pass": 3
+   },
+   {
+    "quote": "月額費用2ヶ月間無料",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "pass": 3
+   },
+   {
+    "quote": "5000万円〜1億円",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "「1店舗だけでも買い手はつくの？」「赤字の店でも売れる可能性はある？」「ラーメン屋が1億5000万円で売れたって本当？」など、飲食業界のM&Aの最前線について、包み隠さず語っていただきました",
+    "url": "https://wit-consul.com/article/5",
+    "pass": 3
+   },
+   {
+    "quote": "スミンク氏が導入した3Dプリンターは1台4000ドル（約44万円）もするという",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "スミンク氏は2台の3Dプリンターを使っているので、導入コストに8000ドル（約88万円）を支払ったわけだ",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、いずれも価格が5000ドル（約55万円）程度となっている",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "スリーディーシステムズ社は、シュガーパウダーを素材にキャンディーなどの菓子を製造する3Dプリンターを製造しているが、それも価格が1万ドル（約110万円）以上と高額だ",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "価格3万円台のクッキー型製造用3Dプリンター",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "各種のフード3Dプリンターの価格が10万円を切る水準になれば、導入するシェフの数がそれなりに増えてくると筆者は予想する",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "フード3Dプリンターの価格が下がり、性能がさらに向上すれば、導入するシェフや飲食店は間違いなく増えてくるだろう",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "POSレジ・セルフオーダー・モバイルオーダーなどの導入費用を、最大450万円・補助率最大4/5で賄えます",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "150万円以上の賃上げ要件",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "通常枠で150万円以上を申請する場合、給与支給総額の年平均成長率3%以上・事業場内最低賃金を地域別最低賃金＋30円以上にする賃上げ計画の策定が必須",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "5万円〜150万円未満",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "150万円〜450万円以下",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "小規模事業者は50万円以下の部分で補助率4/5（実質負担1/5）",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "最大350万円",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "50万円以下の部分：",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "50万円超の部分：2/3",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "最大10万円",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "最大20万円",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "最大150万円",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "インボイス対応ソフトとセットで申請すれば、レジ本体も補助対象（上限20万円・補助率1/2）になります",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "50万円以下の部分に",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "経費の一部（３０～４５０万円）が補助される補助金（ＩＴ導入補助金）があります",
+    "url": "https://insyoku.navi-r.jp/subsidy/110/",
+    "pass": 3
+   },
+   {
+    "quote": "Ａ類型： ３０～１５０万円",
+    "url": "https://insyoku.navi-r.jp/subsidy/110/",
+    "pass": 3
+   },
+   {
+    "quote": "Ｂ類型： １５０～４５０万円",
+    "url": "https://insyoku.navi-r.jp/subsidy/110/",
+    "pass": 3
+   },
+   {
+    "quote": "インボイス枠での申請で本来なら80万円以上かかる費用が、補助金の活用で約1/3の費用で導入",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "19.5万円",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "59.5万円",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "26.5万円",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "39.2万円",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "21.8万円",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "17.4万円",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "合計150万円以上の補助金交付",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   }
+  ],
+  "項目9_決め方": [
+   {
+    "quote": "イ 物品賃貸業のレンタル年間売上高及びリース年間契約高",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "オ 物品賃貸業のレンタル年間売上高及びリース年間契約高",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、個人事業主向けのサポートも強化されており、必要に応じてM&A仲介会社や専門家を紹介してもらうことが可能です",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "また、ITツールの導入には、小・中規模事業者がITツールを導入したり、専門家からコンサルティングを受けたりした際、費用の一部が補助される『IT導入補助金（※）』があるので、活用を検討するのもひとつの手です",
+    "url": "https://www.kikkoman.co.jp/gyoumuyou/special/post0045/",
+    "pass": 3
+   },
+   {
+    "quote": "※出典：IT導入補助金（サービス等生産性向上IT導入支援事業）",
+    "url": "https://www.kikkoman.co.jp/gyoumuyou/special/post0045/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年度から「IT導入補助金」は",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧：IT導入補助金）の2026年度の変更点を確認したい方",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "（旧：IT導入補助金）は、中小企業・小規模事業者がAIを含むITツールを導入する際の費用の一部を国が補助する制度です",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "「IT導入補助金」→「デジタル化・AI導入補助金」へ正式変更",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金2022〜2025で交付決定を受けた事業者は、給与支給総額の年平均成長率3%以上などの要件が追加",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "✅ チェック③：過去にIT導入補助金を使ったことがありますか？",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金2022〜2025で交付決定を受けた",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "過去にIT導入補助金を使ったことがあります",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金2022〜2025で交付決定を受けた事業者には追加要件と審査上の減点措置",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "2019年ではIT導入補助金の採択率が約28.8％（申請数 25,669件、採択数 7,386件）と厳しい採択率",
+    "url": "https://insyoku.navi-r.jp/subsidy/110/",
+    "pass": 3
+   },
+   {
+    "quote": "飲食店・美容院のオーナーが活用できるデジタル化・AI導入補助金2026（旧：IT導入補助金） | 店舗設計施工.com",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "飲食店・美容院のオーナーが活用できるデジタル化・AI導入補助金2026（旧：IT導入補助金）",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧：IT導入補助金）はデジタル化を促進し、中小企業の競争力強化を支援する注目度の高い制度です",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "この補助金をうまく活用することで、中小企業や個人事業主の皆さまは経済的負担を軽減しつつ、業務効率化や人手不足の解消、顧客サービスの向上を実現できるかもしれません",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "飲食・美容などの個人事業主、中小企業",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金2025とデジタル化・AI導入補助金2026の変更点は？",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "個人事業主を含む中小企業・小規模事業者が対象となり、大企業は申請できません",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "2022年のIT導入補助金",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "2023年のIT導入補助金",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "2024年のIT導入補助金",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "2025年のIT導入補助金",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、飲食店の方がデジタル化・AI導入補助金（旧IT導入補助金）を利用して導入できるITツールの例や、それらのITツールを導入するメリットをご紹介します",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "ここからは、デジタル化・AI導入補助金（旧IT導入補助金）で対象となりえる具体的なITツールを解説していきます",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "そのような方に是非ご利用いただきたいのが、デジタル化・AI導入補助金（旧IT導入補助金）です",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "ここからは、デジタル化・AI導入補助金（旧IT導入補助金）の概要と利用するメリットを解説していきます",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "「そもそもデジタル化・AI導入補助金（旧IT導入補助金）ってなに？」と感じた方もいらっしゃるかと思います",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）とは、中小企業・小規模事業者の方が、生産性向上を図るにあたっての課題やニーズに合ったITツール（ソフトウェア、サービス）を導入する際の、経費の一部に補助が受けられる制度です",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "それでは、デジタル化・AI導入補助金（旧IT導入補助金）を利用する具体的なメリットを見ていきましょう",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）の大きな特徴の一つが、「IT導入支援事業者と共同で申請作業を行う」という点です",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入支援事業者とは、中小企業・小規模事業者等がデジタル化・AI導入補助金（旧IT導入補助金）を申請・受給する際に、事業を共同で進めるパートナーとして諸業務をサポートする事業者のことで、ITツールのベンダー・サービス事業者であることが一般的です",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）は他の補助金とは異なり、必ずIT導入支援事業者と共同で申請作業を進める必要があり、申請者単独で申請することはできません",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "注意点としては、申請対象となるITツールは、事前にデジタル化・AI導入補助金（旧IT導入補助金）事務局に登録され、IT導入支援事業者が提供するツール（ソフトウェア、サービス等）のみとなっている点です",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）は必要な書類も少なく、基本的にオンライン入力で申請が完結するようになっており、入力すべき内容も非常にシンプルに設計されています",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）を利用して業務の効率化、労働生産性の向上に成功した事業者の方が多数いらっしゃいますので、「どんな規模の、どんなお店が申請しているのかな」と気になった方は、当法人の",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、飲食店の方がデジタル化・AI導入補助金（旧IT導入補助金）を利用してITツールを導入するメリットを解説しました",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "日々様々な課題に取り組まれる飲食業の事業者様にも役立つITツールが、デジタル化・AI導入補助金（旧IT導入補助金）の対象になっています",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "経済センサス ‐活動調査 17 飲食店 及び持ち帰り・配達飲食 ... — 経済センサス ‐活動調査 17 飲食店 及び持ち帰り・配達飲食 ... 政府統計の総合窓口 https://www.e-stat.go.jp > stat-search > database",
+    "url": "https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215480",
+    "pass": 3
+   },
+   {
+    "quote": "個人経営事業所 に係る推移 — 個人経営事業所 に係る推移 統計局ホームページ PDF https://www.stat.go.jp > info > kojinke > pdf > siryo9",
+    "url": "https://www.stat.go.jp/info/kenkyu/kojinke/01/pdf/siryo9.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "飲食店 営業（一般食堂） の実態と 経営 改善の方策 - 厚生労働省 — 飲食店 営業（一般食堂） の実態と 経営 改善の方策 - 厚生労働省 厚生労働省 PDF https://www.mhlw.go.jp > file > 06-Seisakujouhou-1...",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "飲食店経営 における大きな 課題 「 人手不足 」の原因とは？解決 ... — 飲食店経営 における大きな 課題 「 人手不足 」の原因とは？解決 ... キッコーマン株式会社 https://www.kikkoman.co.jp > special > post0045",
+    "url": "https://www.kikkoman.co.jp/gyoumuyou/special/post0045/",
+    "pass": 3
+   },
+   {
+    "quote": "飲食店 オーナーが知っておくべき「4つの出口戦略」とは ... — 飲食店 オーナーが知っておくべき「4つの出口戦略」とは ... wit-consul.com https://wit-consul.com > article",
+    "url": "https://wit-consul.com/article/5",
+    "pass": 3
+   },
+   {
+    "quote": "【 飲食店 】デジタル化・AI 導入補助金 を使って 導入 できる IT ... — 【 飲食店 】デジタル化・AI 導入補助金 を使って 導入 できる IT ... G1info https://g1info.jp > 分野別ITツール活用例 > 飲食業",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "飲食店 の開業時に使える 補助金 解説 — 飲食店 の開業時に使える 補助金 解説 株式会社マルト水谷 https://kaigyo.010m.co.jp > knowledge > subside",
+    "url": "https://kaigyo.010m.co.jp/knowledge/subside",
+    "pass": 3
+   }
+  ],
+  "項目2_払う困りごと": [
+   {
+    "quote": "（ 2）前回と今回の共通の課題 ................................................................................ 7",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（ 2）経営の問題点及び課題 .................................................................................. 57",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（ 3）経営改善の具体的方策（問題点課題別方策） ................................................ 58",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "の問題点・課題を整理し、今後の経営改善の方策について述べる",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（2）前回と今回の共通の課題",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ることが、引き続き重要な課題となっている",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "後継者の確保は、特に個人経営では重要課題となっている",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "「工場・オフィス街」では、「人手不足・求人難」が第 2 位となっている",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "規則に的確に対応しつつ、現下の諸課題に適切に対応することにより、経営の安定及び",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "新たな衛生上の課題や経済社会情勢の変化、営業者及び消費者等のニーズを反映して、",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "経営上の課題としては（複数回答）、飲食店営業及び喫茶店営業の全ての業種にお",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "よれば、販売促進に向けた集客への取り組みとしては「口コミ」が、店内の雰囲気・",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "一 営業者の直面する課題と地域社会から期待される役割",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "重要な機能を引き続き担えるよう、衛生課題に適切に対応しつつ、各々の営業者の",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "衛生課題は、食中毒等食品衛生上の問題防止のような営業者の地道な取り組み",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "QRコードとは？個別の情報を埋め込んで、アナログ営業・マーケティングを進化させよう",
+    "url": "https://www.net-bizs.jp/dataguide/28300/",
+    "pass": 3
+   },
+   {
+    "quote": "個店経営の課題を解決する、具体的かつ実用的なメリットをご用意しています",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "pass": 3
+   },
+   {
+    "quote": "飲食店の事業承継を成功へ導く！現状の課題・M&A事例・注意点を専門家が徹底解説 | M&A・事業承継の理解を深める",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "飲食店の事業承継を成功へ導く！現状の課題・M&A事例・注意点を専門家が徹底解説",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "お店が繁盛しているにも関わらず、後継者不足により飲食店が存続できないのであれば、M&Aによる事業承継を検討する方法があります",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、飲食店の事業承継について課題や注意点も含め紹介します",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、外食産業では慢性的な人手不足が深刻な課題となっており、「ポストコロナ」期においても、業界全体として厳しい運営環境が続いていると言えるでしょう",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "全国における中小企業の後継者不在率と比較しても、飲食店が含まれるサービス業の数値は高くなっており、後継者不足が深刻な問題になっているといえます",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "帝国データバンクの「人手不足に対する企業の動向調査」によると、およそ7割の飲食店で人材が不足しているといい、飲食店業界の全体が人材不足となっていることもわかります",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "帝国データバンク「人手不足に対する企業の動向調査（2024年7月）」",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "次に、飲食店に関する事業承継の課題を説明していきます",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "現店主の子供が必ずしもお店を継いでくれる保証はなく、やはり後継者については今後も大きな課題となりそうです",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "従業員の中から後継者を選定する方法もありますが、人手不足により適当な後継者を見つけることが難しい状態といえます",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "【関連】跡取りがいない会社のM&Aを成功させるには？M&A相談先の選び方や後継者不足問題を解説",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "資さんは九州で親しまれるうどん・和食チェーンを運営しており、高い集客力と地域に根付いたブランド力が特徴です",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "これらの専門的なサポートを活用することで、経営者は事業承継や成長戦略としてのM&Aといった複雑な課題に対し、的確な助言を得ながら、取引の成功確度を高めることが期待できます",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "全国各地に設置された「事業承継・引継ぎ支援センター」では、後継者不足に悩む中小企業に向けて、事業承継やM&Aに関する情報提供やアドバイスを無料で実施しています",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "飲食店経営における大きな課題「人手不足」の原因とは？解決策もあわせて解説 | 業務用",
+    "url": "https://www.kikkoman.co.jp/gyoumuyou/special/post0045/",
+    "pass": 3
+   },
+   {
+    "quote": "飲食店経営における大きな課題「人手不足」の原因とは？解決策もあわせて解説",
+    "url": "https://www.kikkoman.co.jp/gyoumuyou/special/post0045/",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、現在飲食業界に大きな打撃を与えている新型コロナウイルスの流行もまた、人手不足の要因となっています",
+    "url": "https://www.kikkoman.co.jp/gyoumuyou/special/post0045/",
+    "pass": 3
+   },
+   {
+    "quote": "人手不足による弊害は、提供されるサービスの質の低下や、店の存続に関わるものまでさまざま",
+    "url": "https://www.kikkoman.co.jp/gyoumuyou/special/post0045/",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、飲食店における人手不足の原因と解決策について、日々多くの飲食店オーナーから相談を受ける経営コンサルタント・中野裕哲さんにお話を伺いました",
+    "url": "https://www.kikkoman.co.jp/gyoumuyou/special/post0045/",
+    "pass": 3
+   },
+   {
+    "quote": "1.飲食業界における人手不足の原因とは？",
+    "url": "https://www.kikkoman.co.jp/gyoumuyou/special/post0045/",
+    "pass": 3
+   },
+   {
+    "quote": "3.飲食店の人手不足を解決する方法",
+    "url": "https://www.kikkoman.co.jp/gyoumuyou/special/post0045/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の飲食業界では、恒常的な人手不足が深刻化しています",
+    "url": "https://www.kikkoman.co.jp/gyoumuyou/special/post0045/",
+    "pass": 3
+   },
+   {
+    "quote": "2022年7月に帝国データバンクが実施した調査「人手不足に対する企業の動向調査（※）」では、飲食店の約76%が非正社員（アルバイト・パート）が不足していると回答",
+    "url": "https://www.kikkoman.co.jp/gyoumuyou/special/post0045/",
+    "pass": 3
+   },
+   {
+    "quote": "飲食店が人手不足に陥れば、従業員一人ひとりの作業が増え、お客様への迅速な対応ができなかったり、料理の提供が遅れたりなど、サービスの質の低下を招きます",
+    "url": "https://www.kikkoman.co.jp/gyoumuyou/special/post0045/",
+    "pass": 3
+   },
+   {
+    "quote": "また中野さんによると、東京都がオリンピック開催地に決定した際、インバウンド需要で日本経済が盛り上がりを見せた時期にも、飲食業界の人手不足は深刻だったとのこと",
+    "url": "https://www.kikkoman.co.jp/gyoumuyou/special/post0045/",
+    "pass": 3
+   },
+   {
+    "quote": "では、飲食店に深刻な影響を与える人手不足は、なぜここまで慢性化してしまっているのでしょう",
+    "url": "https://www.kikkoman.co.jp/gyoumuyou/special/post0045/",
+    "pass": 3
+   },
+   {
+    "quote": "飲食業界における人手不足の原因としてよく挙げられるのは、以下の4つです",
+    "url": "https://www.kikkoman.co.jp/gyoumuyou/special/post0045/",
+    "pass": 3
+   },
+   {
+    "quote": "人手不足に対する企業の動向調査（2022年7月） | 株式会社 帝国データバンク[TDB]",
+    "url": "https://www.kikkoman.co.jp/gyoumuyou/special/post0045/",
+    "pass": 3
+   },
+   {
+    "quote": "飲食店では、従業員の採用対象をシニア世代から外国人まで広げるなどの対策を実施していますが、人手不足を解消するまでには至っていないのが現状です",
+    "url": "https://www.kikkoman.co.jp/gyoumuyou/special/post0045/",
+    "pass": 3
+   },
+   {
+    "quote": "体力の限界、人手不足、原材料の高騰……",
+    "url": "https://wit-consul.com/article/5",
+    "pass": 3
+   },
+   {
+    "quote": "また、京都などの観光地で最近よく起こっているのは、資本力のある異業種（IT企業など）が参入し、SNSを駆使してインバウンド客をごっそり集客してしまうことです",
+    "url": "https://wit-consul.com/article/5",
+    "pass": 3
+   },
+   {
+    "quote": "日本人顧客向けの店舗は集客に苦戦し、「この先、自分たちの店は生き残れるのか」と不安を感じて相談に来られるケースも増えています",
+    "url": "https://wit-consul.com/article/5",
+    "pass": 3
+   },
+   {
+    "quote": "まず、現在は後継者不足に悩む飲食店経営者が多くいらっしゃいます",
+    "url": "https://wit-consul.com/article/5",
+    "pass": 3
+   },
+   {
+    "quote": "図１は、帝国データバンクが２０２３年１０月 に実施した「人手不足に対する企業の動向調査」のうち、従業員（非正社員）の過不足状況について行ったアンケート調査結果をまとめたものです",
+    "url": "https://www.threewell.co/blog/detail/246",
+    "pass": 3
+   },
+   {
+    "quote": "飲食業界の労働環境は、以前に比べるとだいぶ改善されてきてはいますが、まだまだ「長時間勤務」「不規則な休日」「慢性的な人手不足」「人材が定着しにくい」などの課題があり、結果として正社員の負担が増えて離職してしまうという「",
+    "url": "https://www.threewell.co/blog/detail/246",
+    "pass": 3
+   },
+   {
+    "quote": "物価高騰と人手不足のダブルパンチに悩む飲食店オーナーの方へ、朗報があります",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "国が今、飲食店のDX・AI導入を強力に後押ししています",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年度（令和7年度補正予算）より名称が変更され、AI活用・DX推進への支援が大幅に強化されました",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "通常枠は、業務効率化やDX推進のためのITツール全般に使える基本枠です",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "セルフオーダーシステム｜ホールの人手不足を解消",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年度から、申請前に「省力化ナビ」で業務課題の診断（ステップ1〜4）を実施することが加点項目になりました",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "飲食店のDX・IT導入に使える補助金はデジタル化・AI導入補助金だけですか？",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   }
+  ],
+  "項目3_目の高さ": [
+   {
+    "quote": "規模専門店としての個性と顔なじみの「おもてなしの心」をもって地域密着型で",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "この店舗は兵庫県、徳島県、香川県にあり、長年の営業実績と地域密着の運営で高い評価を受けています",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "なお、今回のブログは下記YouTubeでも解説しておりますので、ぜひご覧ください！",
+    "url": "https://www.threewell.co/blog/detail/246",
+    "pass": 3
+   },
+   {
+    "quote": "本ブログが少しでも飲食店経営者の皆様のご参考になれば幸いです",
+    "url": "https://www.threewell.co/blog/detail/246",
+    "pass": 3
+   }
+  ],
+  "項目4_比較相手": [
+   {
+    "quote": "に占める「食堂・レストラン」のシェアは、平成 24 年 38.0％、平成 25 年 38.0％、平",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "場に占めるマーケットシェア：平成 4 年 13％→平成 12 年 17.5％→平成 23 年 23％）",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "M&A総合研究所が全国で選ばれる４つの特徴をご紹介します",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "M&A総合研究所が全国で選ばれる４つの特徴",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "POSレジの乗り換え手順｜旧契約の確認からデータ移行・切り替え当日まで",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "既存システムからの乗り換えに補助金が使えるか知りたい方",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "既存のレジからの乗り換え（リプレイス）も補助金の対象",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "既存システムからの乗り換えも補助対象｜リプレイス需要に朗報",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "「古いPOSレジを使い続けているが、乗り換えに補助金は使えるか？」という質問をよくいただきます",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "既存システムからの乗り換え（リプレイス）も補助対象です",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "まったく同一機能のツールへの乗り換えは審査上の減点対象",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "既存のPOSシステムから乗り換えても補助金は使えますか？",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "はい、既存システムからの乗り換え（リプレイス）も補助対象です",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "まったく同一機能のツールへの乗り換えは減点対象",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "どちらが選ばれるのか？そういうことだと思うんです",
+    "url": "https://note.com/tbg2010/n/n3199f0763b6e",
+    "pass": 3
+   },
+   {
+    "quote": "同じ「単価5000円前後のイタリアン」の中でも独自の特徴を打ち出すことで、「敵のいないスペース」でシェアを取る",
+    "url": "https://note.com/tbg2010/n/n3199f0763b6e",
+    "pass": 3
+   },
+   {
+    "quote": "例えば当店なら、「単価5000円前後のイタリアン× 家族経営×ナポリ料理が中心×イベリコ豚のステーキならどこにも負けない」といったように、ベースとなるカテゴリー要素に、近隣競合店にない特徴を三つほど掛け合わせる事で、競争スペースから抜け出し、独占的にシェアを取る、といった戦略です",
+    "url": "https://note.com/tbg2010/n/n3199f0763b6e",
+    "pass": 3
+   }
+  ],
+  "項目5_選ばれない理由": [
+   {
+    "quote": "ては、国産食品は価格が「高い」一方で、「安全である」という回答が多かった",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "一方、「経済性志向」や「簡便化志向」は、年代が低いほど割合が高い傾向にある",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "「健康志向」「簡便化志向」及び「手作り志向」で女性の割合が高いという結果となっ",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ＦＣへの加盟状況をみると（表 10）、ＦＣに加盟していない割合が非常に高い",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "～1250 円未満」のウエイトが高いが、「有限会社」では「750～1000 円未満」が最多",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "よれば、販売促進に向けた集客への取り組みとしては「口コミ」が、店内の雰囲気・",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "の比重が高い産業として、生活者の日常生活に溶け込んで発展してきた",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "県や連合会と適切に連携を図り、信頼性の高い情報発信や的確な政策ニーズの把",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ア 営業者は、営業におけるサービスの比重が高いことに考慮し、以下の事項",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "⑥看板商品へのこだわり（高い商品力・価値訴求）",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "(2) 東日本大震災を教訓とした緊急に実施する必要性が高く、即効性の高い防災、",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "「商業地区」と「郊外」において減少の割合が高い",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本に店舗はいくつ存在する？店舗数とその店舗を運営する企業の数を予測！ | NBS：ネットビジネスサポート株式会社",
+    "url": "https://www.net-bizs.jp/dataguide/28300/",
+    "pass": 3
+   },
+   {
+    "quote": "「”待ち”のデジタルマーケティングはもう終わり！」非効率的なループ営業より「確度の高い順にアプローチする効率的な”攻め”の営業を！ 」",
+    "url": "https://www.net-bizs.jp/dataguide/28300/",
+    "pass": 3
+   },
+   {
+    "quote": "特定技能申請サポート【外国人雇用まるっとサポート】",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "pass": 3
+   },
+   {
+    "quote": "個人経営の場合は、常連客が定着して人気が高い場合もあり、お店の雰囲気や味などを引き継ぐものが多いでしょう",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "アドバイザーは、企業価値評価、買い手候補の探索、交渉、契約手続きなどをサポートしてくれます",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "この店舗は兵庫県、徳島県、香川県にあり、長年の営業実績と地域密着の運営で高い評価を受けています",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "資さんは九州で親しまれるうどん・和食チェーンを運営しており、高い集客力と地域に根付いたブランド力が特徴です",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "立地開発力やサプライチェーン、人材、資金を提供し、全国への店舗展開をサポート",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "特に大手都市銀行や一部の地方銀行、証券会社などは、資金調達のサポートだけでなく、M&A戦略の策定から実行に至るまで、包括的なアドバイザリーサービスを提供しています",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "これらの専門的なサポートを活用することで、経営者は事業承継や成長戦略としてのM&Aといった複雑な課題に対し、的確な助言を得ながら、取引の成功確度を高めることが期待できます",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "自社の規模や事業承継の目的に合致したサポート体制を持つ金融機関を選ぶことが重要です",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、個人事業主向けのサポートも強化されており、必要に応じてM&A仲介会社や専門家を紹介してもらうことが可能です",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "これらの会社は、単なる売り手と買い手の橋渡しにとどまらず、交渉の調整や進行管理、企業価値の評価、契約書の作成など、多岐にわたるサポートを行い、取引成功を後押しします",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "費用を抑えたい場合には、成功報酬型サービスを提供する会社を選ぶことで、コスト効率の高いサポートを受けることができます",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "M&A総合研究所は、M&Aに関する知識・経験が豊富なM&Aアドバイザーによって、相談から成約に至るまで丁寧なサポートを提供しています",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "1-2.高い離職率",
+    "url": "https://www.kikkoman.co.jp/gyoumuyou/special/post0045/",
+    "pass": 3
+   },
+   {
+    "quote": "これは、他業界の数字と比較しても高い数字です",
+    "url": "https://www.kikkoman.co.jp/gyoumuyou/special/post0045/",
+    "pass": 3
+   },
+   {
+    "quote": "（2）高い離職率",
+    "url": "https://www.kikkoman.co.jp/gyoumuyou/special/post0045/",
+    "pass": 3
+   },
+   {
+    "quote": "他の業種と比較しても、飲食業界は離職率が高い傾向にあります",
+    "url": "https://www.kikkoman.co.jp/gyoumuyou/special/post0045/",
+    "pass": 3
+   },
+   {
+    "quote": "飲食店の離職率が高い要因と考えられるのが、労働環境の問題です",
+    "url": "https://www.kikkoman.co.jp/gyoumuyou/special/post0045/",
+    "pass": 3
+   },
+   {
+    "quote": "離職率が高いためにお店が人手不足に陥ってしまい、従業員一人頭の業務が増え、さらなる離職につながる負の連鎖が生まれてしまっています",
+    "url": "https://www.kikkoman.co.jp/gyoumuyou/special/post0045/",
+    "pass": 3
+   },
+   {
+    "quote": "離職率が高い要因として、一般的な企業と比較し、飲食店は福利厚生があまり充実していないことが挙げられます",
+    "url": "https://www.kikkoman.co.jp/gyoumuyou/special/post0045/",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、実はこれはハードルが高いんです",
+    "url": "https://wit-consul.com/article/5",
+    "pass": 3
+   },
+   {
+    "quote": "飲食M&Aの専門家に聞く！ 飲食店を売却する時のリアルな手順と、失敗のパターンとは？",
+    "url": "https://wit-consul.com/article/5",
+    "pass": 3
+   },
+   {
+    "quote": "厚生労働省が発表した「令和４年雇用動向調査結果の概況」によると、２０２２年の宿泊業，飲食サービス業の離職率は２６．８％と元来全業種の中で最も高い数値となっています",
+    "url": "https://www.threewell.co/blog/detail/246",
+    "pass": 3
+   },
+   {
+    "quote": "この高い離職率の要因となっているのが、以前から言われている飲食業界の労働環境です",
+    "url": "https://www.threewell.co/blog/detail/246",
+    "pass": 3
+   },
+   {
+    "quote": "が、価格が高いのがネックだ",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "同様のケースが今後、レストランにおいても生じる可能性は高い",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "そして、一旦導入が始まれば、創造性あふれるシェフたちに、それを使って自らの料理の表現性をさらに高めようとする機運が生じる可能性が高い",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "▶ まいどソリューションズの補助金サポート（無料）を見る",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "ツール選定から申請書類の準備・提出まで一貫してサポートが可能です",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "データ移行作業もサポート対象に含められる場合があります",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "はモバイルオーダーの導入から運用まで一貫サポートします",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "家族だけで切り盛りしている飲食店でも、高い補助率が適用される可能性があります",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "しており、ツール選定から申請マイページの手続きまで一貫してサポートします",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "補助金申請から導入後のサポートまで一貫してご支援が可能です",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧：IT導入補助金）はデジタル化を促進し、中小企業の競争力強化を支援する注目度の高い制度です",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "事業場内最低賃金を地域別最低賃金より高い水準に設定すること",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "最も多い失敗が、交付決定が出る前に契約してしまうケースです",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "導入サービス：陣屋コネクト ゴールドサポートプラン【インボイス枠（インボイス対応類型）】",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "【インボイス枠】ソフトウェア、オプション、役務（導入費、ライセンス費、サポート費）",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "また、ソフトウェア本体だけでなく導入後の保守・活用支援まで補助対象が広がり、セキュリティ対策推進枠の上限も150万円に拡充されるなど、運用面でのサポートが一段と手厚くなった年です",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "当サイトでは店舗開業・改装の一括見積もりの依頼登録をスタッフが無料でサポートいたします！",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "飲食業界で人手不足の状態が長く続いている原因は、一概には言えませんが、「待遇面が求職者の希望に合わず、なかなか採用に至らない」「体力を要する仕事で負担が大きいため、離職率が高い」「コロナ禍で退職した人員が戻ってきていない」といった要因が挙げられます",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "当法人が補助金等のサポートをさせていただいたく中で、伺った取り組みの一例をご紹介します",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "従来は口コミや紹介、グルメサイトへの掲載などで集客をされていた飲食店の方でも、新たに自社ウェブサイトを立ち上げたり、SNSやGoogleビジネスプロフィール（地図上の店舗情報掲載スペース）を活用されることが増えました",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "申請作業はIT導入支援事業者がサポートするので安心",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入支援事業者とは、中小企業・小規模事業者等がデジタル化・AI導入補助金（旧IT導入補助金）を申請・受給する際に、事業を共同で進めるパートナーとして諸業務をサポートする事業者のことで、ITツールのベンダー・サービス事業者であることが一般的です",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   }
+  ],
+  "項目8_導入後の変化": [
+   {
+    "quote": "「経営改善策」が 14.9％、「光熱費等コストの削減」が 4.7％となっている",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "居心地の向上に向けた取り組みとしては「店内の清潔さ」が、コスト削減の取り組",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "規模を実現するとともに、経営管理の合理化及び効率化を図ることが必要",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "イ コンピュータ・情報システムを利用した業務の合理化及び効率化",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "衛生水準の向上、経営マネジメントの合理化及び効率化、消費者の利益の増",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "(4) 経営マネジメントの合理化及び効率化に関する事項",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "事業の円滑な承継に関するケーススタディ及び成功事例等の経営知識の情報",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "共通のブランド、経営方針、商品構成、販売促進戦略のもと、集中化された管理体制で運営され、大量仕入れによるコスト削減や、標準化されたオペレーションによる効率化、広範なマーケティングによるブランド認知度の向上といったメリットがあります",
+    "url": "https://www.net-bizs.jp/dataguide/28300/",
+    "pass": 3
+   },
+   {
+    "quote": "小売業全体の効率化・標準化・集約化の流れの一環とも言えるでしょう",
+    "url": "https://www.net-bizs.jp/dataguide/28300/",
+    "pass": 3
+   },
+   {
+    "quote": "食団連のオフィシャルパートナー企業からの特別割引や優遇サービスを利用でき、コストの削減に役立ちます",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "pass": 3
+   },
+   {
+    "quote": "従業員に事業承継の情報が広まると、人員削減やリストラなどの憶測が生まれて不安を与えることになります",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "また、グループの物件情報や出店ノウハウ、物流網を活用することでコスト削減を図り、企業価値の向上を目指す狙いがあります",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "グループの仕入れ力を活用した原材料コストの削減や、新規店舗展開の促進、既存の中食事業との連携によるシナジー効果",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "従業員の負荷を少しでも減らすためにも、キッチン、フロア、バックヤードと、それぞれのセクションでオペレーション効率化を図ることが重要です",
+    "url": "https://www.kikkoman.co.jp/gyoumuyou/special/post0045/",
+    "pass": 3
+   },
+   {
+    "quote": "組み合わせ自在！『小鉢アラカルト』で朝食・ランチ・夜メニューを効率化!",
+    "url": "https://www.kikkoman.co.jp/gyoumuyou/special/post0045/",
+    "pass": 3
+   },
+   {
+    "quote": "経営コンサルティング（売上アップ・多店舗化）",
+    "url": "https://www.threewell.co/blog/detail/246",
+    "pass": 3
+   },
+   {
+    "quote": "業態別の導入事例で、",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "に名称変更され、AIを活用した省力化・業務効率化への支援が一段と強化されました",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "通常枠は、業務効率化やDX推進のためのITツール全般に使える基本枠です",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "オーダーミスの削減・客単価アップ・スタッフ負担軽減が同時に実現できます",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "キャッシュレス決済システム｜現金管理コストを削減",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "勤怠管理システム｜シフト・給与計算の手間を削減",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "スタッフの出退勤管理をデジタル化することで、給与計算の工数を大幅に削減できます",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "フロアスタッフの人員削減でき、現場の負担が軽減される",
+    "url": "https://insyoku.navi-r.jp/subsidy/110/",
+    "pass": 3
+   },
+   {
+    "quote": "作業効率化、売上アップを目的に、ＩＴツール※を中小企業・小規模事業者への導入を支援してくれる制度です",
+    "url": "https://insyoku.navi-r.jp/subsidy/110/",
+    "pass": 3
+   },
+   {
+    "quote": "この補助金をうまく活用することで、中小企業や個人事業主の皆さまは経済的負担を軽減しつつ、業務効率化や人手不足の解消、顧客サービスの向上を実現できるかもしれません",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "本記事ではIT補助金を活用して導入できるツールや、飲食店や美容サロン、ホテルなどの宿泊施設での導入事例、デジタル化・AI導入補助金を活用するメリットなどを分かりやすく解説していきます",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "【事例①】飲食店の導入事例【インボイス枠（インボイス対応類型）】",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "【事例②】美容室の導入事例【インボイス枠（インボイス対応類型）】",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "【事例③】旅館の導入事例【インボイス枠（インボイス対応類型）/通常枠】",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "この補助金は、内装検討段階からシステム導入を計画することで、店舗オペレーションの自動化とコスト削減を同時に実現できる、開業時の強力な味方です",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "名称が「デジタル化・AI導入補助金」へと刷新され、AI活用による業務効率化がより重視されるようになりました",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "ロスの少ない在庫管理の実現や、棚卸の負担軽減による人件費の削減",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "人的ミスやオーダーの機会損失、人件費の削減",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "本補助金を活用することで、事業者は最小限の自己負担でITツールを導入し、業務効率化や生産性向上を図ることができます",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "業務の効率化が実現できると、従業員のスキルアップやサービスの向上にもつながり、それが顧客満足度や新規顧客の獲得にもつながっていきます",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "業務の効率化、省人化、売上アップ",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "、ホールスタッフの削減もでき",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "オンライン予約システムの導入で電話対応時間を削減し、",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "ITツールを活用し施術以外の対応時間を削減することで、",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "「無駄な人件費を削減したいけど、何からしたらいいんだろう」",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "「どのようにして、限られた人員で業務をこなせるよう、業務を効率化するか」",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "「経費削減できる部分は無いか細かく見直す」「新商品を開発するなど新たな方法で売上を増やし、値上がりした分の経費を補填する」といった方法で、様々にこの状況を乗り切る取り組みをされていることを、事業者の方からお聞きします",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "人手不足や必要経費の値上げに対処していくためには、業務を効率化し、労働生産性を向上させることも重要です",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "「それまで人的コストを割いていた部分を削減し、その時間を別の業務に充当することができる」",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "従来人手のかかる部分の多い業種だからこそ、ITツールの利用が、業務の効率化に寄与できる余地も大きいのではないでしょうか",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "「店舗のスタッフが客席まで行き、注文を伺う」というオペレーションを省略できるため、接客フローの省力化や、注文ミスの削減といった労働生産性の向上が期待できます",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "在庫管理や売上分析、顧客管理や売上報告書の作成などが可能であり、業務の効率化につながるだけでなく、分析結果からメニューやサービスの改善・向上に取り組むことも可能です",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "会計ソフトウェアの利用により、単に記録がデジタル化するだけでなく、帳簿やレポートの自動作成、会計事務所との連携などが行えるようになり、経理業務・売上分析の効率化を見込めます",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "「会計業務の効率化とインボイス管理を一緒に進めたい」",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "申請が採択され補助金が交付されることで、自己負担額をおさえた投資が可能となりますので、事業の拡大や業務の効率化に取り組まれる事業者の方にはぜひ活用いただきたい補助金です",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）を利用して業務の効率化、労働生産性の向上に成功した事業者の方が多数いらっしゃいますので、「どんな規模の、どんなお店が申請しているのかな」と気になった方は、当法人の",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   }
+  ],
+  "項目A_買っている道具": [
+   {
+    "quote": "オランダのシェフが3Dプリンターで調理、フード3Dプリンターは普及するか？ | 飲食店経営PRO",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "オランダのシェフが3Dプリンターで調理、フード3Dプリンターは普及するか？",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "恒常的に提供されるコース料理に3Dプリンターを活用",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターといえば主に工場などのモノづくりの現場や、医療や歯科医療の領域で導入が進んでいるが、",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "スミンク氏は、3Dプリンターをどのように活用しているのだろうか",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "過去にはミシュラン星シェフも3Dプリンターを利用",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "フォーカス3Dプリンター",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "まずはスミンク氏が導入した3Dプリンターを見てみよう",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "スミンク氏が導入したのはオランダの3DプリンターメーカーのbyFlowが開発した",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "小型フード3Dプリンター「フォーカス3Dプリンター」",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "フード3Dプリンターそのものは30センチ角程度の大きさで、FDM（Fused Deposition Modeling／熱溶解積層法）と呼ばれるタイプのものだ",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "人間の手によっては実現が困難なものを実現できるのが3Dプリンターの醍醐味のひとつ",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "その意味において、スミンク氏は3Dプリンターに適切な仕事をさせているといえるだろう",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "料理に3Dプリンターを活用したのはスミンク氏が初めてではない",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "バルセロナの名門レストラン、ミラマールのミシュランスターシェフのパコ・ペレズ氏や、同じくスペインのミシュランスターシェフのジョエル・カスタニエ氏も、これまでに3Dプリンターを使って料理したことがある",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "POSレジ・セルフオーダー・モバイルオーダーなどの導入費用を、最大450万円・補助率最大4/5で賄えます",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "個人経営の飲食店で、POSレジやセルフオーダーの導入を検討している方",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "顧客管理・販売管理・会計・人事・在庫管理などを複数まとめてカバーするツール",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "インボイス枠（インボイス対応類型）｜POSレジ導入に最もお得",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "インボイス制度に対応したソフトウェアとセットでPOSレジやタブレットを導入する場合に使える枠です",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "パターン①｜個人経営の居酒屋：POSレジ＋セルフオーダー（インボイス枠）",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "クラウドPOSレジ（2年分）",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "「古いPOSレジを使い続けているが、乗り換えに補助金は使えるか？」という質問をよくいただきます",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "飲食店でPOSレジのハードウェア本体も補助対象になりますか？",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "インボイス対応が必要で、POSレジやタブレットの導入を同時に検討しているなら",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "pass": 3
+   },
+   {
+    "quote": "24時間受付可能なウェブ予約システム",
+    "url": "https://insyoku.navi-r.jp/subsidy/110/",
+    "pass": 3
+   },
+   {
+    "quote": "PC・タブレット・POSレジ・券売機等のハードウェアも補助対象",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "最近はタブレットやiPadにPOSレジアプリをインストールして使用でき、キャッシュレス決済にも対応しているスマレジやAirレジ、USENレジなどのクラウド型のPOSレジが主流となっています",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "クラウド型POSレジを導入する際には、",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "ソフトウェアであるPOSレジアプリの導入費とハードウェアであるタブレットやiPadが補助対象経費",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "代表的なサービスでは、業種を問わず利用しやすいAirリザーブやSquare予約、ホテルや旅館などの宿泊施設に特化した予約番などの予約システムがあります",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "オンライン予約システムの導入で電話対応時間を削減し、",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "オンライン予約システムの導入により、",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "POSレジとは、お客様と金銭の授受が発生した時点で商品の販売情報を収集、管理する機能を備えたレジのことを言います",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "マネーフォワードやfreeeといった会計ソフトも、労働生産性の向上に効果的です",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "会計ソフトウェアの利用により、単に記録がデジタル化するだけでなく、帳簿やレポートの自動作成、会計事務所との連携などが行えるようになり、経理業務・売上分析の効率化を見込めます",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "会計ソフトによっては、POSレジやECサイトとのデータ連携機能もあり、実店舗とECサイトでの売上状況管理を一元化したり、迅速化することが可能です",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   },
+   {
+    "quote": "【経理・会計】デジタル化・AI導入補助金で導入できる「会計ソフト」とは",
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【結論】小さな 個人飲食店経営 「最大の悩み」に対する究極の ... 【結論】小さな 個人飲食店経営 「最大の悩み」に対する究極の ... note https://note.com > ビジネス > ビジネス全般",
+    "url": "https://note.com/tbg2010/n/n3199f0763b6e",
+    "pass": 3
+   },
+   {
+    "quote": "日本で一番わかりやすくてためになる小さな 飲食店 の始め方 ... 日本で一番わかりやすくてためになる小さな 飲食店 の始め方 ... note https://note.com > ビジネス > ビジネス全般",
+    "url": "https://note.com/bar_bossa/n/n1caa6311ed82",
+    "pass": 3
+   },
+   {
+    "quote": "飲食店 開業への道――ぎょぎょうま屋店主が語る - note 飲食店 開業への道――ぎょぎょうま屋店主が語る - note note https://note.com > ビジネス > ビジネス全般",
+    "url": "https://note.com/noble_broom1706/n/n6bd90aac71fc",
+    "pass": 3
+   },
+   {
+    "quote": "やまだ社長｜コロナ禍なのに黒字経営の個人飲食店オーナー｜note 】顧客の心を鷲掴む接客のプロ｜コロナで悩む個人飲食店オーナーさん・独立を夢見る方向けの発信します｜現場12年経営4年｜高卒フリーター ︎個人飲食店オーナー｜リピーター続出のノウハウ｜戦略的黒字経営の秘密・マインドを発信！",
+    "url": "https://note.com/inthefooture",
+    "pass": 3
+   },
+   {
+    "quote": "三毛社長｜飲食×多店舗経営のリアル｜note 三毛社長｜飲食×多店舗経営のリアル 多業態の飲食店を展開｜代表取締役 現場で失敗を重ねながら多店舗展開を実現。 「また来たくなる店」を造るコツを経営者が余すことなく言語化します。",
+    "url": "https://note.com/gogorestaurants",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "☀️【結論】小さな個人飲食店経営「最大の悩み」に対する究極の答え（10年前の自分へ向けて）｜ジョルノ☀️大阪四ツ橋で2010年開業の小さなイタリアン🇮🇹を運営して来た中で学んだ事🌱",
+    "url": "https://note.com/tbg2010/n/n3199f0763b6e",
+    "pass": 3
+   },
+   {
+    "quote": "☀️【結論】小さな個人飲食店経営「最大の悩み」に対する究極の答え（10年前の自分へ向けて）",
+    "url": "https://note.com/tbg2010/n/n3199f0763b6e",
+    "pass": 3
+   },
+   {
+    "quote": "ジョルノ☀️大阪四ツ橋で2010年開業の小さなイタリアン🇮🇹を運営して来た中で学んだ事🌱",
+    "url": "https://note.com/tbg2010/n/n3199f0763b6e",
+    "pass": 3
+   },
+   {
+    "quote": "まだまだnoteを始めたばかりで書きたいことも多い中、経営や集客、ビジネスコラムもあまり書けてないんですが、小さな個人飲食店経営最大の悩みに対する結論です。少しハードなタイトルになってしまいすが、自分に対する戒め、問いかけのつもりで記載させていただきます。",
+    "url": "https://note.com/tbg2010/n/n3199f0763b6e",
+    "pass": 3
+   },
+   {
+    "quote": "当店は大阪市内四ツ橋エリアに位置しています。当店の近隣1キロ圏内に、「イタリアン」というカテゴリーでの飲食店は、",
+    "url": "https://note.com/tbg2010/n/n3199f0763b6e",
+    "pass": 3
+   },
+   {
+    "quote": "価格帯を「6000円以下」に絞ると、200店舗ほど存在します。",
+    "url": "https://note.com/tbg2010/n/n3199f0763b6e",
+    "pass": 3
+   },
+   {
+    "quote": "因みに、同一キロ圏内に【居酒屋 1125軒】【カフェ 609軒】【イタリアン 244軒】【焼肉屋 241軒】【焼き鳥屋 204軒】【寿司屋 182軒】【カレー屋 180軒】【ラーメン176軒】がひしめいていますが、「居酒屋、カフェ」という大きすぎる括りを除けば、最も店舗数が多いのが「イタリアン」になります。とは言っても、低単価から高単価、下町食堂から高級ホテル、カフェやバール、フレンチやビストロでも「イタリアン」のカテゴリーに入っている（集客のために敢えて入れている）場合もあります。競合店が多い反面、需要も多いジャンルと言ってもいいかもしれないですね。（それにしても多い。。。）",
+    "url": "https://note.com/tbg2010/n/n3199f0763b6e",
+    "pass": 3
+   },
+   {
+    "quote": "お店の概要としては、【席数20席、家賃26.5万円、18〜22時営業、スタッフ2名、平均客単価¥6000（下は¥2000〜上は¥20000） の１店舗経営】となっております。メイン顧客層は【40代以上の男性】です。そんなお店を2010年から経営してきた中で見出した見解です。もしかしたら、似たような規模、環境、スタイルの店舗様の「参考ぐらい」には、なるかもしれません。よろしくお願い致します。",
+    "url": "https://note.com/tbg2010/n/n3199f0763b6e",
+    "pass": 3
+   },
+   {
+    "quote": "日本で一番わかりやすくてためになる小さな飲食店の始め方 ３００万円でお店をやろう｜林伸次",
+    "url": "https://note.com/bar_bossa/n/n1caa6311ed82",
+    "pass": 3
+   },
+   {
+    "quote": "日本で一番わかりやすくてためになる小さな飲食店の始め方 ３００万円でお店をやろう",
+    "url": "https://note.com/bar_bossa/n/n1caa6311ed82",
+    "pass": 3
+   },
+   {
+    "quote": "たまにお客様から「お店でお酒を出すのって、何か免許はいるんですか？」とか「夜の１２時をこえてお酒を出すのって風営法はどう関係しているんですか？」とか「お店を出すのに調理師免許がいるんですよね」とかって質問をされることがあるのですが、実は、日本では、「食品衛生責任者」という資格を持っているだけで小さい飲食店は始められます。この「小さい」ですが、店内で店員の数とお客様を足してその数が３０人までのことです。",
+    "url": "https://note.com/bar_bossa/n/n1caa6311ed82",
+    "pass": 3
+   },
+   {
+    "quote": "ちなみに、僕がやっているbar bossaは席数は１８席で、働いているのは僕１人だけなので、食品衛生責任者の資格だけで大丈夫です。これで２４時間、お酒も出せますし、焼き肉も刺身も出せます。",
+    "url": "https://note.com/bar_bossa/n/n1caa6311ed82",
+    "pass": 3
+   },
+   {
+    "quote": "店内での店員数とお客様の数が３０人以上の場合は防火管理者というのが必要です。",
+    "url": "https://note.com/bar_bossa/n/n1caa6311ed82",
+    "pass": 3
+   },
+   {
+    "quote": "どちらも講習を受けるだけです。テストもないです。",
+    "url": "https://note.com/bar_bossa/n/n1caa6311ed82",
+    "pass": 3
+   },
+   {
+    "quote": "食品衛生責任者というのは、保健所に連絡して、「今度、飲食店を渋谷でやろうと思ってまして、食品衛生責任者の資格をとりたいんですけど」と言えば、講習会の日時を教えてくれるので、それを１日うけて、１２０００円支払えば資格はもらえます。講習内容は、食中毒のこととか、衛生のことを教えてくれます。この資格は生涯なくなることはありません。",
+    "url": "https://note.com/bar_bossa/n/n1caa6311ed82",
+    "pass": 3
+   },
+   {
+    "quote": "防火管理者です。３００平方メートル以下は乙種防火管理者で１日の受講で取得できます。３００平方メートル以上は甲種防火管理者で２日の受講で取得できます。どちらも７０００円から８０００円です。管轄の消防署に「防火管理者をとりたいんですけど」と言えば、講習会の日時を教えてくれます。",
+    "url": "https://note.com/bar_bossa/n/n1caa6311ed82",
+    "pass": 3
+   },
+   {
+    "quote": "飲食店開業への道――ぎょぎょうま屋店主が語る、リアルな開業ステップ｜ぎょぎょうま屋・ノブオカ",
+    "url": "https://note.com/noble_broom1706/n/n6bd90aac71fc",
+    "pass": 3
+   },
+   {
+    "quote": "飲食店開業への道――ぎょぎょうま屋店主が語る、リアルな開業ステップ",
+    "url": "https://note.com/noble_broom1706/n/n6bd90aac71fc",
+    "pass": 3
+   },
+   {
+    "quote": "こんにちは、ぎょぎょうま屋の店主・のぶおかです。",
+    "url": "https://note.com/noble_broom1706/n/n6bd90aac71fc",
+    "pass": 3
+   },
+   {
+    "quote": "小さくてもいいから自分で飲食店をやりたいと思ったとき、何から手をつければいいかわからない、という人は多いと思います。",
+    "url": "https://note.com/noble_broom1706/n/n6bd90aac71fc",
+    "pass": 3
+   },
+   {
+    "quote": "私自身がそうでした。今回は、自分の経験をもとに開業までの流れを話していこうと思います。",
+    "url": "https://note.com/noble_broom1706/n/n6bd90aac71fc",
+    "pass": 3
+   },
+   {
+    "quote": "偉そうなことを言える立場でもないんですけど、知っておけばよかったなと思うことが結構あったので、これから開業を考えている人の参考になれば嬉しいです。",
+    "url": "https://note.com/noble_broom1706/n/n6bd90aac71fc",
+    "pass": 3
+   },
+   {
+    "quote": "まず「どんな店をやりたいか」を決める、これが全ての出発点です。",
+    "url": "https://note.com/noble_broom1706/n/n6bd90aac71fc",
+    "pass": 3
+   },
+   {
+    "quote": "当たり前のように聞こえるかもしれないけど、これが意外とちゃんとできていない人が多い。",
+    "url": "https://note.com/noble_broom1706/n/n6bd90aac71fc",
+    "pass": 3
+   },
+   {
+    "quote": "やまだ社長｜コロナ禍なのに黒字経営の個人飲食店オーナー｜note",
+    "url": "https://note.com/inthefooture",
+    "pass": 3
+   },
+   {
+    "quote": "やまだ社長｜コロナ禍なのに黒字経営の個人飲食店オーナー",
+    "url": "https://note.com/inthefooture",
+    "pass": 3
+   },
+   {
+    "quote": "【コロナ禍でも潰れない飲食店経営のノウハウを公開！】顧客の心を鷲掴む接客のプロ｜コロナで悩む個人飲食店オーナーさん・独立を夢見る方向けの発信します｜現場12年経営４年｜高卒フリーター▶︎個人飲食店オーナー｜リピーター続出のノウハウ｜戦略的黒字経営の秘密・マインドを発信！",
+    "url": "https://note.com/inthefooture",
+    "pass": 3
+   },
+   {
+    "quote": "【コロナ禍でも潰れない飲食店経営のノウハウを公開！】顧客の心を鷲掴む接客のプロ｜コロナで…",
+    "url": "https://note.com/inthefooture",
+    "pass": 3
+   },
+   {
+    "quote": "最初に読んでください~黒字経営のノウハウよりも大事なこと~",
+    "url": "https://note.com/inthefooture",
+    "pass": 3
+   },
+   {
+    "quote": "三毛社長｜飲食×多店舗経営のリアル｜note",
+    "url": "https://note.com/gogorestaurants",
+    "pass": 3
+   },
+   {
+    "quote": "衛生管理は「罰則を避けるため」じゃない、という話――保健所の方に褒めてもらった日、スタッフ全員の顔が変わった。",
+    "url": "https://note.com/gogorestaurants",
+    "pass": 3
+   },
+   {
+    "quote": "物件選びで失敗しない立地調査の実践的な見方",
+    "url": "https://note.com/gogorestaurants",
+    "pass": 3
+   },
+   {
+    "quote": "2店舗目を出す前に必ず確認すべき5つのこと――「1店舗うまくいったから」は、2店舗目を出す理由にならない。",
+    "url": "https://note.com/gogorestaurants",
+    "pass": 3
+   },
+   {
+    "quote": "飲食店の人材育成でいちばん最初にやるべきこと――スタッフが育たないのは、あなたの教え方のせいではないかもしれない。",
+    "url": "https://note.com/gogorestaurants",
+    "pass": 3
+   },
+   {
+    "quote": "飲食店経営者が最初に理解すべき3つの数字――どんぶり勘定で潰れた店を、私は何軒見てきたか。",
+    "url": "https://note.com/gogorestaurants",
+    "pass": 3
+   },
+   {
+    "quote": "また来たいと思わせる接客の本質とは――「おいしかった」だけでは、人は戻ってこない。",
+    "url": "https://note.com/gogorestaurants",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "「お客様に申し訳ない」が店をぶっ潰す。 個人飲食店 の値上げ ... 「お客様に申し訳ない」が店をぶっ潰す。 個人飲食店 の値上げ ... X https://x.com > @hayatatsu_drm",
+    "url": "https://x.com/hayatatsu_drm/article/2079155165714952218",
+    "pass": 3
+   },
+   {
+    "quote": "飲食店 独立学校/こうせい校長 (@KOUSEI26578627) / X 飲食店 独立学校/こうせい校長 (@KOUSEI26578627) / X X https://x.com > KOUSEI26578627",
+    "url": "https://x.com/KOUSEI26578627",
+    "pass": 3
+   },
+   {
+    "quote": "山ｶｽﾞ  ‍ 飲食店 開業ノウハウ (@insyokukaigyo) / X 山ｶｽﾞ  ‍ 飲食店 開業ノウハウ (@insyokukaigyo) / X X https://x.com > insyokukaigyo",
+    "url": "https://x.com/insyokukaigyo",
+    "pass": 3
+   },
+   {
+    "quote": "個人経営 の 飲食店 × Claude Code 完全活用ガイド - X 個人経営 の 飲食店 × Claude Code 完全活用ガイド - X X https://x.com > @claudecode_lab",
+    "url": "https://x.com/claudecode_lab/article/2070705114927751380",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "飲食店 の明日の一手｜毎週金曜 - LinkedIn 飲食店 の明日の一手｜毎週金曜 - LinkedIn LinkedIn https://www.linkedin.com > newsletters > 飲食店の明日の...",
+    "url": "https://www.linkedin.com/newsletters/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E6%98%8E%E6%97%A5%E3%81%AE%E4%B8%80%E6%89%8B%E6%AF%8E%E9%80%B1%E9%87%91%E6%9B%9C-7531309260551643136",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "みんなの 飲食店 開業 - 繁盛店への道のり (@insyokukaigyo) みんなの 飲食店 開業 - 繁盛店への道のり (@insyokukaigyo) Facebook https://www.facebook.com > ... > ブランド > ウェブサイト",
+    "url": "https://www.facebook.com/insyokukaigyo/?locale=ja_JP",
+    "pass": 3
+   },
+   {
+    "quote": "飲食店 の開業支援【トラナビ】 | Shibuya-ku Tokyo - Facebook 飲食店 の開業支援【トラナビ】 | Shibuya-ku Tokyo - Facebook Facebook https://www.facebook.com > ... > ビジネスサービス",
+    "url": "https://www.facebook.com/toranavi/?locale=ja_JP",
+    "pass": 3
+   },
+   {
+    "quote": "飲食店 開業応援マガジン RESTA (@MagazineRESTA) 飲食店 開業応援マガジン RESTA (@MagazineRESTA) Facebook https://www.facebook.com > ... > Magazine",
+    "url": "https://www.facebook.com/MagazineRESTA/",
+    "pass": 3
+   },
+   {
+    "quote": "【#タイ 飲食店 開業】 飲食店 を開業する日本人も ... - Facebook 【#タイ 飲食店 開業】 飲食店 を開業する日本人も ... - Facebook Facebook https://www.facebook.com > posts > タイ飲食店開業-飲食...",
+    "url": "https://www.facebook.com/LongstayConsultingThailand/posts/%E3%82%BF%E3%82%A4%E9%A3%B2%E9%A3%9F%E5%BA%97%E9%96%8B%E6%A5%AD-%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%82%92%E9%96%8B%E6%A5%AD%E3%81%99%E3%82%8B%E6%97%A5%E6%9C%AC%E4%BA%BA%E3%82%82%E5%A4%9A%E3%81%84%E3%82%BF%E3%82%A4-%E5%95%86%E6%A5%AD%E7%99%BB%E8%A8%98%E3%82%84vat%E7%99%BB%E9%8C%B2%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%99%BA%E7%99%BB%E9%8C%B2%E7%AD%89%E3%81%AE%E4%BB%96-%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%E5%96%B6%E6%A5%AD%E8%A8%B1%E5%8F%AF%E8%A8%BC%E3%82%84%E9%85%92%E9%A1%9E%E8%B2%A9%E5%A3%B2%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9%E7%AD%89%E3%82%82%E5%BF%85%E8%A6%81%E3%81%A8%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%99-lcc%E3%81%AF%E9%A3%B2/1719823040149790/",
+    "pass": 3
+   }
+  ]
+ },
+ "figures": {
+  "事業所数": [
+   {
+    "value": "１",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "quote": "注：「事業所数」 、 「売上高」 、 「１事業所当たり売上高」 、 「年間入場者１人当たり売上高」 、 「年間入場者数」及び「１事業所当た"
+   }
+  ],
+  "従業者数": [
+   {
+    "value": "4,201,947",
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "quote": "従業者数は 4,201,947 人となっている(表 3)"
+   }
+  ],
+  "金額_万円": [
+   {
+    "value": "２",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "quote": "行団」が２万円と最も多く、次いで「ゴルフ場」が１万２千円、 「ボウリング場」が５千"
+   },
+   {
+    "value": "5000",
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "quote": "5000万円〜1億円"
+   },
+   {
+    "value": "5000",
+    "url": "https://wit-consul.com/article/5",
+    "quote": "「1店舗だけでも買い手はつくの？」「赤字の店でも売れる可能性はある？」「ラーメン屋が1億5000万円で売れたって本当？」など、飲食業界のM&Aの最前線について、包み隠さず語っていただきました"
+   },
+   {
+    "value": "44",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "quote": "スミンク氏が導入した3Dプリンターは1台4000ドル（約44万円）もするという"
+   },
+   {
+    "value": "88",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "quote": "スミンク氏は2台の3Dプリンターを使っているので、導入コストに8000ドル（約88万円）を支払ったわけだ"
+   },
+   {
+    "value": "55",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "quote": "しかし、いずれも価格が5000ドル（約55万円）程度となっている"
+   },
+   {
+    "value": "110",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "quote": "スリーディーシステムズ社は、シュガーパウダーを素材にキャンディーなどの菓子を製造する3Dプリンターを製造しているが、それも価格が1万ドル（約110万円）以上と高額だ"
+   },
+   {
+    "value": "3",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "quote": "価格3万円台のクッキー型製造用3Dプリンター"
+   },
+   {
+    "value": "10",
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "quote": "各種のフード3Dプリンターの価格が10万円を切る水準になれば、導入するシェフの数がそれなりに増えてくると筆者は予想する"
+   },
+   {
+    "value": "450",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "quote": "POSレジ・セルフオーダー・モバイルオーダーなどの導入費用を、最大450万円・補助率最大4/5で賄えます"
+   },
+   {
+    "value": "150",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "quote": "150万円以上の賃上げ要件"
+   },
+   {
+    "value": "5",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "quote": "5万円〜150万円未満"
+   },
+   {
+    "value": "50",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "quote": "小規模事業者は50万円以下の部分で補助率4/5（実質負担1/5）"
+   },
+   {
+    "value": "350",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "quote": "最大350万円"
+   },
+   {
+    "value": "10",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "quote": "最大10万円"
+   },
+   {
+    "value": "20",
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "quote": "最大20万円"
+   },
+   {
+    "value": "４５０",
+    "url": "https://insyoku.navi-r.jp/subsidy/110/",
+    "quote": "経費の一部（３０～４５０万円）が補助される補助金（ＩＴ導入補助金）があります"
+   },
+   {
+    "value": "１５０",
+    "url": "https://insyoku.navi-r.jp/subsidy/110/",
+    "quote": "Ａ類型： ３０～１５０万円"
+   },
+   {
+    "value": "80",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "quote": "インボイス枠での申請で本来なら80万円以上かかる費用が、補助金の活用で約1/3の費用で導入"
+   },
+   {
+    "value": "5",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "quote": "19.5万円"
+   },
+   {
+    "value": "2",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "quote": "39.2万円"
+   },
+   {
+    "value": "8",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "quote": "21.8万円"
+   },
+   {
+    "value": "4",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "quote": "17.4万円"
+   },
+   {
+    "value": "150",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "quote": "合計150万円以上の補助金交付"
+   }
+  ],
+  "月額_円": [
+   {
+    "value": "5,500",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "quote": "初期費用無料＆月額料金5,500円（税込）OFF（初回契約時/初年度）"
+   },
+   {
+    "value": "3,300",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "quote": "月額費用3,300円→1,100円"
+   },
+   {
+    "value": "33,000",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "quote": "月額料金33,000円（税込）※初回契約時/6か月間"
+   },
+   {
+    "value": "0",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "quote": "月額0円（利用開始から2か月間）"
+   }
+  ]
+ },
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215480",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/info/kenkyu/kojinke/01/pdf/siryo9.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003215480",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.e-census2026.go.jp/document/pdf/howto_07.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.net-bizs.jp/dataguide/28300/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wakachoku.com/articles/franchise-gyoshu-ichiran",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jftc.go.jp/houdou/pressrelease/2020/sep/kitori0902/200902_02.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inshokuten.com/ma/manual/magazines/23/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.kikkoman.co.jp/gyoumuyou/special/post0045/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wit-consul.com/article/5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.threewell.co/blog/detail/246",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/establish/basic/52568/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://news.sharelab.jp/study/price/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maido-system.net/archives/column/hojyokin4/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://insyoku.navi-r.jp/subsidy/110/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://it-shien.smrj.go.jp/search/tooldetail/?it_tool_numbering=DL04-0039390",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lumiformapp.com/comparisons/restaurant-owner-apps",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://operandio.com/restaurant-apps-for-owners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.davosalestax.com/3-tools-to-help-restaurant-owners-spend-less-time-in-the-back-office/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://quickbooks.intuit.com/industry/restaurants/",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.restaurant365.com/blog/best-inventory-management-software-for-small-businesses-top-options-compared/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tbg2010/n/n3199f0763b6e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/bar_bossa/n/n1caa6311ed82",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/noble_broom1706/n/n6bd90aac71fc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hayatatsu_drm/article/2079155165714952218",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/KOUSEI26578627",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/insyokukaigyo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/claudecode_lab/article/2070705114927751380",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/newsletters/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E6%98%8E%E6%97%A5%E3%81%AE%E4%B8%80%E6%89%8B%E6%AF%8E%E9%80%B1%E9%87%91%E6%9B%9C-7531309260551643136",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/insyokukaigyo/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/toranavi/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MagazineRESTA/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/LongstayConsultingThailand/posts/%E3%82%BF%E3%82%A4%E9%A3%B2%E9%A3%9F%E5%BA%97%E9%96%8B%E6%A5%AD-%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%82%92%E9%96%8B%E6%A5%AD%E3%81%99%E3%82%8B%E6%97%A5%E6%9C%AC%E4%BA%BA%E3%82%82%E5%A4%9A%E3%81%84%E3%82%BF%E3%82%A4-%E5%95%86%E6%A5%AD%E7%99%BB%E8%A8%98%E3%82%84vat%E7%99%BB%E9%8C%B2%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%99%BA%E7%99%BB%E9%8C%B2%E7%AD%89%E3%81%AE%E4%BB%96-%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%E5%96%B6%E6%A5%AD%E8%A8%B1%E5%8F%AF%E8%A8%BC%E3%82%84%E9%85%92%E9%A1%9E%E8%B2%A9%E5%A3%B2%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9%E7%AD%89%E3%82%82%E5%BF%85%E8%A6%81%E3%81%A8%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%99-lcc%E3%81%AF%E9%A3%B2/1719823040149790/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/inthefooture",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gogorestaurants",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "飲食店（個人経営） 事業所数 経済センサス 従業者数 統計",
+   "results": [
+    "https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215480",
+    "https://www.stat.go.jp/info/kenkyu/kojinke/01/pdf/siryo9.pdf",
+    "https://www.e-stat.go.jp/dbview?sid=0003215480",
+    "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "https://www.e-census2026.go.jp/document/pdf/howto_07.pdf",
+    "https://www.kokudo.or.jp/database/012.html",
+    "https://www.stat.go.jp/info/today/082.htm",
+    "https://www.pref.yamaguchi.lg.jp/soshiki/22/15712.html",
+    "https://www.e-stat.go.jp/index.php/stat-search/database?page=1&layout=dataset&iroha=9&toukei=00200553&statdisp_id=0004005689",
+    "https://www.e-stat.go.jp/stat-search/database?toukei=00200553&layout=dataset&statdisp_id=0003094894"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "飲食店（個人経営） 業界団体 会員数 加盟店数",
+   "results": [
+    "https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf",
+    "https://www.net-bizs.jp/dataguide/28300/",
+    "https://shokudanren.jp/subcommittee/Independentrestaurant",
+    "https://www.wakachoku.com/articles/franchise-gyoshu-ichiran",
+    "https://www.jftc.go.jp/houdou/pressrelease/2020/sep/kitori0902/200902_02.pdf",
+    "https://entrenet.jp/dokuritsu/C03/",
+    "https://web-repo.jp/ranking/c/%E9%A3%B2%E9%A3%9F%E6%A5%AD",
+    "https://www.jfa-fc.or.jp/particle/38.html",
+    "https://franchise-compass.jp/industry/food",
+    "https://app.deskrex.ai/discover/cltvn92ci003r4lx6sk1b5it9"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "飲食店（個人経営） 社長 インタビュー 人手不足 後継者 課題",
+   "results": [
+    "https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "https://www.inshokuten.com/ma/manual/magazines/23/",
+    "https://www.kikkoman.co.jp/gyoumuyou/special/post0045/",
+    "https://wit-consul.com/article/5",
+    "https://www.threewell.co/blog/detail/246",
+    "https://gf-support.com/media/tag/%E9%A3%B2%E9%A3%9F%E5%BA%97%E7%B5%8C%E5%96%B6%E8%80%85%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC",
+    "https://nekkyo-navi.jp/working-adult/keieisha-nayami/",
+    "https://masouken.com/%E9%A3%B2%E9%A3%9F%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "https://www.u-hyogo.ac.jp/mba/pdf/SBR/15-1/185.pdf",
+    "http://food-consulting.jp/2025/08/20/restaurants-are-short-staffed/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "飲食店（個人経営） 3Dプリンター 導入事例 価格 小規模",
+   "results": [
+    "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "https://biz.moneyforward.com/establish/basic/52568/",
+    "https://news.sharelab.jp/study/price/",
+    "https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/",
+    "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-side-business-guide-2026",
+    "https://3day-printer.com/media/product-service/3d-printer-personal/",
+    "https://www.ricoh.co.jp/3dp/case/takachi/",
+    "https://make.dmm.com/print/case/biz/",
+    "https://www.ricoh.co.jp/3dp/case"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "飲食店（個人経営） ソフト 月額 導入 IT導入補助金",
+   "results": [
+    "https://www.maido-system.net/archives/column/hojyokin4/",
+    "https://insyoku.navi-r.jp/subsidy/110/",
+    "https://it-shien.smrj.go.jp/search/tooldetail/?it_tool_numbering=DL04-0039390",
+    "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "https://g1info.jp/2023/12/06/it-hojokin-foodservice/",
+    "https://kaigyo.010m.co.jp/knowledge/subside",
+    "https://usen.com/service/pos/it-hojo/",
+    "https://pro.gnavi.co.jp/magazine/t_res/cat_2/a_5067/",
+    "https://koyake-planning.net/money/solo_operation_it_grant_application_guide/",
+    "https://carearc.co.jp/blog/4334/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "independent restaurant owner small business owners statistics establishments employees spending software",
+   "results": [
+    "https://lumiformapp.com/comparisons/restaurant-owner-apps",
+    "https://operandio.com/restaurant-apps-for-owners/",
+    "https://www.davosalestax.com/3-tools-to-help-restaurant-owners-spend-less-time-in-the-back-office/",
+    "https://quickbooks.intuit.com/industry/restaurants/",
+    "https://www.restaurant365.com/blog/best-inventory-management-software-for-small-businesses-top-options-compared/",
+    "https://hoteltechreport.com/news/restaurant-software-statistics",
+    "https://tabcommerce.com/blog/bookkeeping-software-for-restaurants",
+    "https://www.xero.com/us/small-businesses/restaurants/",
+    "https://www.owner.com/",
+    "https://www.jamesbeard.org/2025-independent-restaurant-industry-report"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 飲食店（個人経営）",
+   "results": [
+    "https://note.com/takuizawa/n/n80baf8c8c74d",
+    "https://note.com/tbg2010/n/n3199f0763b6e",
+    "https://note.com/bar_bossa/n/n1caa6311ed82",
+    "https://note.com/noble_broom1706/n/n6bd90aac71fc",
+    "https://note.com/kobogumi/n/n290272e90fb3",
+    "https://note.com/westfumi13/n/ne7da83d87cf7",
+    "https://note.com/naka212/n/n80086546a180",
+    "https://note.com/cheeky_dietes431/n/nfd8b9bb0f144",
+    "https://note.com/witty_peony490/n/n8ab4a285e25b",
+    "https://note.com/ryuji_shiode/n/nadeb8c022cd7"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 飲食店（個人経営）",
+   "results": [
+    "https://x.com/hayatatsu_drm/article/2079155165714952218",
+    "https://x.com/KOUSEI26578627",
+    "https://x.com/insyokukaigyo",
+    "https://x.com/claudecode_lab/article/2070705114927751380",
+    "https://x.com/sales_fukky",
+    "https://x.com/H_YOSHIDA_1973/status/2127055326155579721",
+    "https://x.com/shokuhinet/status/2115667085556908474",
+    "https://x.com/kubun_investor/status/2124814537618833795",
+    "https://x.com/takoyakitakoba/status/2115082623626465315",
+    "https://x.com/KOUSEI26578627/status/2125871536578126203"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com 飲食店（個人経営）",
+   "results": [
+    "https://jp.linkedin.com/jobs/view/%E3%80%90%E7%8B%AC%E7%AB%8B%E3%83%BB%E9%96%8B%E6%A5%AD%E3%80%91%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89-%E3%83%95%E3%83%A9%E3%83%B3%E3%83%81%E3%83%A3%E3%82%A4%E3%82%BA%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%BC%E5%8B%9F%E9%9B%86%EF%BC%8F%E6%97%A2%E5%AD%98%E5%BA%97%E8%88%97%E3%81%AE%E7%B5%8C%E5%96%B6%E3%82%92%E6%89%BF%E7%B6%99-at-mcdonald-s-japan-4495585411",
+    "https://jp.linkedin.com/pulse/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89%E3%81%AE%E3%83%95%E3%83%A9%E3%83%B3%E3%83%81%E3%83%A3%E3%82%A4%E3%82%BA%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%BC%E5%AF%BE%E8%AB%87%E7%AC%AC1%E5%BC%BE%E5%89%8D%E7%B7%A8-%E4%BA%BA%E3%81%A8%E3%81%AE%E3%81%94%E7%B8%81%E3%81%8C%E5%B0%8E%E3%81%84%E3%81%9F%E6%96%B0%E3%81%9F%E3%81%AA%E6%8C%91%E6%88%A6-mcdonalds-japan-nln2c",
+    "https://jp.linkedin.com/pulse/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89%E3%81%AE%E3%83%95%E3%83%A9%E3%83%B3%E3%83%81%E3%83%A3%E3%82%A4%E3%82%BA%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%BC%E5%AF%BE%E8%AB%87%E7%AC%AC1%E5%BC%BE%E5%BE%8C%E7%B7%A8-%E4%BA%BA%E3%81%8C%E8%82%B2%E3%81%A1%E7%AC%91%E9%A1%94%E3%81%8C%E9%9B%86%E3%81%BE%E3%82%8B%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%BC%E3%82%89%E3%81%97%E3%81%95%E3%82%92%E6%B4%BB%E3%81%8B%E3%81%97%E3%81%9F%E5%BA%97%E3%81%A5%E3%81%8F%E3%82%8A-7iwhf",
+    "https://www.linkedin.com/newsletters/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E6%98%8E%E6%97%A5%E3%81%AE%E4%B8%80%E6%89%8B%E6%AF%8E%E9%80%B1%E9%87%91%E6%9B%9C-7531309260551643136",
+    "https://jp.linkedin.com/pulse/%E4%B8%80%E4%BA%BA%E3%81%A7%E3%81%8A%E5%BA%97%E3%82%92%E5%9B%9E%E3%81%99%E3%81%8A%E3%81%9D%E3%81%B0%E5%B1%8B%E3%81%AE%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%BC%E3%81%95%E3%82%93%E3%81%B8%E5%AD%A3%E7%AF%80%E3%81%AE%E5%93%81%E3%81%AF%E4%B8%80%E5%93%81%E6%9B%BF%E3%81%88%E3%82%8B%E3%81%A0%E3%81%91%E3%81%A7%E8%B6%B3%E3%82%8A%E3%81%BE%E3%81%99-%E5%B0%86%E4%B9%9F-%E9%AB%99%E4%BA%95-zislc",
+    "https://www.linkedin.com/posts/ktyst_%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E3%83%B3%E3%82%A8%E3%82%AD%E3%82%B9%E3%83%97%E3%83%AC%E3%82%B9%E5%80%8B%E4%BA%BA%E7%B5%8C%E5%96%B6%E3%81%AE%E9%A3%B2%E9%A3%9F%E5%BA%97%E5%BF%9C%E6%8F%B4%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E6%9D%B1%E4%BA%AC%E5%A4%A7%E9%98%AA%E6%9C%AD%E5%B9%8C%E7%A6%8F%E5%B2%A1%E3%81%AE-activity-7331577579109318656-ZPPC",
+    "https://jp.linkedin.com/in/fminter",
+    "https://jp.linkedin.com/posts/masaya-nagamine_%E3%82%AB%E3%83%AC%E3%83%BC%E5%B1%8B%E3%81%95%E3%82%93%E3%82%92%E3%81%AF%E3%81%98%E3%82%81%E3%81%9F%E3%81%84-%E3%83%90%E3%83%96%E3%83%AB%E6%9C%9F%E3%81%AE3c-%E9%AB%98%E5%AD%A6%E6%AD%B4%E9%AB%98%E8%BA%AB%E9%95%B7%E9%AB%98%E5%8F%8E%E5%85%A5-activity-7264431199022981120-kEEP",
+    "https://jp.linkedin.com/in/%E7%A5%90%E4%B8%80-%E6%A4%8E%E5%90%8D-0309b884",
+    "https://jp.linkedin.com/learning/bring-your-best-to-restaurant-shifts-55491639/30004001"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com 飲食店（個人経営）",
+   "results": [
+    "https://www.facebook.com/insyokukaigyo/?locale=ja_JP",
+    "https://www.facebook.com/toranavi/?locale=ja_JP",
+    "https://www.facebook.com/MagazineRESTA/",
+    "https://www.facebook.com/LongstayConsultingThailand/posts/%E3%82%BF%E3%82%A4%E9%A3%B2%E9%A3%9F%E5%BA%97%E9%96%8B%E6%A5%AD-%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%82%92%E9%96%8B%E6%A5%AD%E3%81%99%E3%82%8B%E6%97%A5%E6%9C%AC%E4%BA%BA%E3%82%82%E5%A4%9A%E3%81%84%E3%82%BF%E3%82%A4-%E5%95%86%E6%A5%AD%E7%99%BB%E8%A8%98%E3%82%84vat%E7%99%BB%E9%8C%B2%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%99%BA%E7%99%BB%E9%8C%B2%E7%AD%89%E3%81%AE%E4%BB%96-%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%E5%96%B6%E6%A5%AD%E8%A8%B1%E5%8F%AF%E8%A8%BC%E3%82%84%E9%85%92%E9%A1%9E%E8%B2%A9%E5%A3%B2%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9%E7%AD%89%E3%82%82%E5%BF%85%E8%A6%81%E3%81%A8%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%99-lcc%E3%81%AF%E9%A3%B2/1719823040149790/",
+    "https://www.facebook.com/2016venezia.shokudou/posts/9%E6%9C%8825%E6%97%A5%E9%87%91%E6%9B%9C%E6%97%A5%E4%BB%95%E8%BE%BC%E3%81%BF%E3%81%A8%E3%81%AF%E8%BF%BD%E3%81%84%E3%81%8B%E3%81%91%E3%81%A3%E3%81%93%E3%81%A7%E3%81%82%E3%82%8A%E3%82%A4%E3%82%BF%E3%83%81%E3%81%94%E3%81%A3%E3%81%93%E3%81%A7%E3%82%82%E3%81%82%E3%82%8B%E5%80%8B%E4%BA%BA%E7%B5%8C%E5%96%B6%E3%81%AE%E9%A3%B2%E9%A3%9F%E5%BA%97%E4%BB%95%E8%BE%BC%E3%81%BF%E3%81%AE%E7%82%BA%E3%81%AB%E5%96%B6%E6%A5%AD%E3%82%92%E4%BC%91%E3%82%80%E3%81%A8%E3%81%84%E3%81%86%E4%BA%8B%E3%82%82%E3%81%82%E3%82%8B%E9%A3%B2%E9%A3%9F%E6%A5%AD%E7%B5%8C%E9%A8%93%E3%81%AE%E7%84%A1%E3%81%84%E6%96%B9%E3%80%85%E3%81%8B%E3%82%89%E3%81%AF%E3%81%9D%E3%82%93%E3%81%AA%E4%BA%8B%E3%81%AF%E4%BF%A1%E3%81%98%E3%82%89%E3%82%8C/1596758955482322/",
+    "https://www.facebook.com/p/%E3%83%88%E3%83%A9%E3%82%AA%E3%83%A0-%E9%A3%B2%E9%A3%9F%E5%BA%97%E9%96%8B%E6%A5%AD%E3%81%AE%E5%AD%A6%E6%A0%A1-100063804622577/",
+    "https://www.facebook.com/americanexpressjapan/videos/%E4%BB%8A%E5%B9%B4%E3%82%82%E3%82%84%E3%82%8A%E3%81%BE%E3%81%99-international-downtown-association-ida%E8%B2%A1%E5%9B%A3%E3%81%A8%E3%81%AE%E5%8D%94%E5%83%8D%E3%81%A7%E5%AE%9F%E6%96%BD%E3%81%99%E3%82%8B%E5%80%8B%E4%BA%BA%E7%B5%8C%E5%96%B6%E3%81%AE%E9%A3%B2%E9%A3%9F%E5%BA%97%E5%BF%9C%E6%8F%B4%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E4%BB%8A%E5%B9%B4%E3%81%A75%E5%91%A8%E5%B9%B4%E3%82%92%E8%BF%8E/1621482279387869/",
+    "https://www.facebook.com/100003349738442/posts/%E6%98%8E%E6%97%A5%E3%81%AF%E7%A7%81%E3%81%8C%E4%B8%BB%E5%82%AC%E3%81%AE%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%BC%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E6%89%8B%E5%8F%96%E3%82%8A%E3%82%92%E5%A2%97%E3%82%84%E3%81%99%E7%B5%8C%E5%96%B6%E6%88%A6%E7%95%A5%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E3%82%84%E3%82%8B%E3%81%AE%E3%81%A7%E5%91%8A%E7%9F%A5%E3%81%A7%E3%81%99%EF%B8%8F%E5%A3%B2%E4%B8%8A%E3%81%AF%E4%BC%B8%E3%81%B3%E3%81%A6%E3%81%84%E3%82%8B%E3%81%AE%E3%81%AB%E3%81%AA%E3%81%9C%E3%81%8B%E3%81%8A%E9%87%91%E3%81%8C%E6%AE%8B%E3%82%89%E3%81%AA%E3%81%84%E3%81%9D%E3%82%93%E3%81%AA%E7%8A%B6%E6%85%8B%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%9B%E3%82%93%E3%81%8B%E5%AE%9F%E3%81%AF%E5%A4%9A/26998685829826376/",
+    "https://www.facebook.com/100050556589494/videos/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%BC%E3%81%8C%E5%91%9F%E3%81%8F-%E8%89%B2%E3%82%93%E3%81%AA%E8%B1%86%E6%83%85%E5%A0%B1-%E3%81%AE%E5%9C%9F%E6%9B%9C%E6%97%A5%E3%81%8B%E3%82%89%E3%81%93%E3%82%93%E3%81%B0%E3%82%93%E3%81%AF%E3%81%A9%E3%81%86%E3%81%97%E3%81%A6%E9%A7%85%E3%81%8B%E3%82%89%E9%9B%A2%E3%82%8C%E3%81%9F%E6%96%B9%E3%81%8C%E8%89%AF%E3%81%84%E5%BA%97%E3%82%92%E7%99%BA%E8%A6%8B%E5%87%BA%E6%9D%A5%E3%82%8B%E7%A2%BA%E7%8E%87%E3%81%8C%E4%B8%8A%E3%81%8C%E3%82%8B%E3%81%AE%E3%81%8B%E4%BA%BA%E3%81%AB%E5%AF%84%E3%81%A3%E3%81%A6%E8%89%AF%E3%81%84%E5%BA%97%E3%81%AE%E5%AE%9A%E7%BE%A9%E3%81%BF%E3%81%9F%E3%81%84%E3%81%AA%E3%81%AE%E3%81%AF%E8%89%B2%E3%80%85%E3%81%82%E3%82%8B%E3%81%A8/1481725790534983/",
+    "https://www.facebook.com/ganbare.inshokuten/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "飲食店（個人経営） note 社長",
+   "results": [
+    "https://note.com/inthefooture",
+    "https://keieicho.com/",
+    "https://note.com/gogorestaurants",
+    "https://keieicho.com/insyokuten-mokaru/",
+    "https://hanjo-guide.jp/articles/inshokuten-keiei-jigoku",
+    "https://inshoku-note.com/",
+    "https://www.gourmetcaree.jp/column/owner"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "飲食店（個人経営） X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "independent restaurant owner site:linkedin.com",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {}
+}

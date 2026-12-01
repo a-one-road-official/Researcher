@@ -1,0 +1,2521 @@
+{
+ "name": "Exa",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T04:52:24.905228+00:00",
+ "official_url": "https://exa.ai",
+ "identified_by": "given",
+ "profile": {
+  "料金": [
+   {
+    "label": "/monitors",
+    "value": "$2 / 1k requests $1 / 1k results $1 / 1k pages",
+    "url": "https://exa.ai/docs/admin/pricing",
+    "pass": 1
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$335M",
+    "url": "https://getlatka.com/companies/exa.ai",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Use this file to discover Exa products, pricing, evaluations, comparisons, use cases, agent interfaces, and technical documentation before exploring further.",
+    "url": "https://exa.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Search the largest index of public web and private information.",
+    "url": "https://exa.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Exa leads across benchmarks",
+    "url": "https://exa.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Exa 3.0 leads on BrowseComp, DSQA, and WideSearch, the standard benchmarks for search agents.",
+    "url": "https://exa.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive coverage over all",
+    "url": "https://exa.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "so your agent has the right context to solve its problem",
+    "url": "https://exa.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "airplanes , rotorcraft , rockets , satellites , and missiles worldwide. The company also provides leasing and product support services. Boeing is among the",
+    "url": "https://exa.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Token-efficient contents with",
+    "url": "https://exa.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-grade security and controls",
+    "url": "https://exa.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "California consumer privacy rights, including access and deletion requests.",
+    "url": "https://exa.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Safeguards for protected health information, with a BAA available.",
+    "url": "https://exa.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise agreements",
+    "url": "https://exa.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Training retrieval models at massive scale",
+    "url": "https://exa.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "flops of compute currently training models on our B200 training cluster",
+    "url": "https://exa.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Exa gives AI agents web search and research tools. Use the Search API to find relevant pages, the Contents API to read pages you already have URLs for, the Agent API for multi-step research, and the Monitors API to run recurring searches.",
+    "url": "https://exa.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Exa crawls and indexes the public web, including news, technical documentation, research papers, and company websites. Exa updates the index as it discovers new pages and revisits existing ones. When you need up-to-date page text, the Contents API can fetch a page live.",
+    "url": "https://exa.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Exa Connect lets Exa Agent query premium data providers alongside public web search in the same run. For example, it can combine website traffic estimates from Similarweb with news about a company.",
+    "url": "https://exa.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "How does Exa pricing work?",
+    "url": "https://exa.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Every account gets $10 in free credits each month, enough for about 2,500 Lite searches, plus a $10 onboarding bonus, with no payment method required. After that, you pay as you go, and the price depends on the endpoint and options you use. The Growth plan includes ZDR and 50 search queries per second, and Enterprise plans cover higher volumes and custom terms.",
+    "url": "https://exa.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Use this file to discover Exa products, pricing, evaluations, comparisons, use cases, agent interfaces, and technical documentation before exploring further.",
+    "url": "https://exa.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Get early access to new capabilities, technical depth from our research team, and influence where the product goes next.",
+    "url": "https://exa.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Scale with the AI-native startups, agent platforms, and enterprises making the biggest bets on agent-native search.",
+    "url": "https://exa.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Integrate our search layer into your product, platform, or framework so your users get agent-native search as a first-class capability, from simple tool calls to deep research workflows.",
+    "url": "https://exa.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Co-marketing with the 30+ partners already shipping with Exa",
+    "url": "https://exa.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Promote the rise of agent-native search alongside Exa. Whether you run a newsletter, community, event series, or research program, bring our joint story to the people who follow you.",
+    "url": "https://exa.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Event and content partnerships with frontier-lab audiences",
+    "url": "https://exa.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Bring your solution to market with Exa. Resell the API, embed it in your customer deployments, and lead enterprise adoption of agent-native search in your region, industry, or vertical.",
+    "url": "https://exa.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Sales enablement, certifications, and solution blueprints for common use cases",
+    "url": "https://exa.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Exa's strong coverage and flexible API have been a key differentiator for us. Scientists trust our product further when the relevant papers they expect to see are available to them in the right workflows.",
+    "url": "https://exa.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Use this file to discover Exa products, pricing, evaluations, comparisons, use cases, agent interfaces, and technical documentation before exploring further.",
+    "url": "https://exa.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Research Engineer, Content Understanding",
+    "url": "https://exa.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Product Manager, Agentic Search",
+    "url": "https://exa.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Sales Development Representative",
+    "url": "https://exa.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Product Marketing Manager",
+    "url": "https://exa.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Growth Marketing Manager",
+    "url": "https://exa.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Digital Marketing Manager",
+    "url": "https://exa.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Creative Video Producer",
+    "url": "https://exa.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Marketing, APJ",
+    "url": "https://exa.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Marketing, EMEA",
+    "url": "https://exa.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Product Marketing",
+    "url": "https://exa.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Social Media Strategist",
+    "url": "https://exa.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We believe in supporting global talent and are committed to sponsoring visas for exceptional candidates. If you require visa sponsorship to join Exa, please let us know in your application—we welcome and encourage applicants from all backgrounds and locations.",
+    "url": "https://exa.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We offer premium healthcare coverage—medical, dental, and vision—along with a monthly wellness benefit that's tiered by location. For our SF team, we provide a monthly commuter benefit to make getting to the office a little easier.",
+    "url": "https://exa.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Customer Stories | How top teams amplify their products with web search | Exa",
+    "url": "https://exa.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Use this file to discover Exa products, pricing, evaluations, comparisons, use cases, agent interfaces, and technical documentation before exploring further.",
+    "url": "https://exa.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "I was initially drawn to Exa because high-quality, curated data is far better than generic search. I continue to be impressed by Exa’s quality, uptime, and breadth of data.",
+    "url": "https://exa.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "When we benchmarked search providers for our agentic workflows at Revolut, Exa was on top for the queries that actually matter in production.",
+    "url": "https://exa.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "AI Product Owner, Wealth and Trading, Revolut",
+    "url": "https://exa.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "We aim to deliver users a model, where AI makes your browser empowering and helpful, with visible citations and a zero-data-retention commitment. We can show results and how we're recommending things, which helps drive us closer to our goal of transparency and trust.",
+    "url": "https://exa.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Product and Technology Officer, monday.com",
+    "url": "https://exa.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Exa is necessary for agents on HubSpot to supplement internal data with high quality, real-time people and company search. We found that other alternatives were slower, more expensive, and did not have comprehensive enrichment coverage.",
+    "url": "https://exa.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Exa consistently shows higher quality than other AI search providers we tested. What Exa is able to do in 1 search took our old provider multiple searches, taking 5 times as long.",
+    "url": "https://exa.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Standard signals like funding, job changes, and hiring are commoditized. Exa is how we find leads surfacing the triggers that actually predict a good prospect, then go deep on research before our agent engages.",
+    "url": "https://exa.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "We evaluated five different search providers, but none came close to Exa's quality and breadth of data.",
+    "url": "https://exa.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Exa's strong coverage and flexible API have been a key differentiator for us. Scientists trust our product further when the relevant papers they expect to see are available to them in the right workflows.",
+    "url": "https://exa.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "In our internal benchmarks, Exa delivered accurate source data roughly 30% more often than any other tool we tried, especially on fresh articles. Its deep sub-page crawl also keeps our production agents from hallucinating.",
+    "url": "https://exa.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "StackAI and Exa are the dream team…Exa is amazing at web search! We're proud to use Exa on our platform and to show our customers how web search can power AI agent workflows.",
+    "url": "https://exa.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Co-Founder and President, StackAI",
+    "url": "https://exa.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Use this file to discover Exa products, pricing, evaluations, comparisons, use cases, agent interfaces, and technical documentation before exploring further.",
+    "url": "https://exa.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "End-to-end neural architectures that improve predictably with compute, trained on our own exa-cluster of hundreds of H200s.",
+    "url": "https://exa.ai/about",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "largest global aerospace manufacturers",
+    "url": "https://exa.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "\"GE Aerospace\",",
+    "url": "https://exa.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by world-class teams to find the data they need",
+    "url": "https://exa.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by world-class teams",
+    "url": "https://exa.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Join engineers, researchers, and operators building the search infrastructure that powers the next generation of AI.",
+    "url": "https://exa.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Will studied Industrial Engineering at both the University of Michigan and UC Berkeley, where he swam competitively. Before Exa, he worked as a research engineer at SRI International, followed by a role as an associate at Kilonova Capital. Sometimes people wonder how Will powers through so many sales each day, until they realize he didn't become NCAA Team National Champion by staying put.",
+    "url": "https://exa.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Cognition x Exa Case Study",
+    "url": "https://exa.ai/customers/cognition",
+    "pass": 1
+   },
+   {
+    "quote": "StackAI × Exa Case Study",
+    "url": "https://exa.ai/customers/stackai",
+    "pass": 1
+   },
+   {
+    "quote": "Firefox x Exa Case Study",
+    "url": "https://exa.ai/customers/firefox",
+    "pass": 1
+   },
+   {
+    "quote": "Firefox is Mozilla's open-source web browser, used by hundreds of millions of people around the world. Built around openness, privacy, and user trust, Firefox is bringing AI search into the browser, and Exa is the information layer behind it.",
+    "url": "https://exa.ai/customers/firefox",
+    "pass": 1
+   },
+   {
+    "quote": "HubSpot × Exa Case Study",
+    "url": "https://exa.ai/customers/hubspot",
+    "pass": 1
+   },
+   {
+    "quote": "monday.com x Exa Case Study",
+    "url": "https://exa.ai/customers/monday",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the worlds most admired brands",
+    "url": "https://www.kinaxis.com/en/partners/exa-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://www.kinaxis.com/en/partners/exa-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Manufacturing Case Studies",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "4 Industrial Manufacturing Case Studies",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Manufacturing Case Study FAQs",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "The case studies below show how four industrial manufacturers—Alcar Ruote, Construction Specialties,",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "No matter what they make, industrial manufacturers deal with common challenges, such as sharing data",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial manufacturers are moving to cloud-based applications with the latest features to overcome",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Such applications let industrial manufacturers improve operational efficiency, respond faster to",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Faster, better, more cost-effective. It’s the mantra of manufacturers that turn raw materials into",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "software applications. Let’s start with a manufacturer that believes “Swiss made” is more than a label.",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "1. Industrial Manufacturing Case Study: Alcar Ruote",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "automotive aftermarket. The Swiss manufacturer relies on technology to produce top-quality products at a",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "to manage key business processes: manufacturing, planning, order management, procurement, and",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Oracle platform lets Alcar Ruote analyze sensor data from shop floor devices, predict equipment",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "2. Industrial Manufacturing Case Study: Construction Specialties",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "3. Industrial Manufacturing Case Study: Precision Group",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Precision Group operates two manufacturing companies: Precision Dies & Tools and Precision Plastic",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "4. Industrial Manufacturing Case Study: ArcelorMittal",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "ArcelorMittal is the world’s leading steel and mining company, with primary manufacturing facilities in",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "16 countries and an industrial presence in 60. Formed when India’s Mittal Steel merged with Luxembourg’s",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "automotive, construction, mining, household appliances, and packaging.",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "standardize the process of staffing jobs globally, including positions as varied as factory worker,",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing, integrated with",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Oracle Fusion Cloud Manufacturing offers IoT capabilities that simplify shop floor scheduling and",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Oracle industrial manufacturing cloud infrastructure",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Data Warehouse and Oracle Analytics Cloud, lets manufacturing teams analyze data across application",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Additive manufacturing customer case study videos",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963upeHJCSYZIt9OMmLcsuTeX7nnYFtiyB7UxJtKnv3dc5yy8Tek",
+    "pass": 3
+   },
+   {
+    "quote": "A collection of case study videos showcasing how our customers use their additive manufacturing systems and the applications in which they are applied:",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963upeHJCSYZIt9OMmLcsuTeX7nnYFtiyB7UxJtKnv3dc5yy8Tek",
+    "pass": 3
+   },
+   {
+    "quote": "INEOS TEAM UK innovates structural components with additive manufacturing",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963upeHJCSYZIt9OMmLcsuTeX7nnYFtiyB7UxJtKnv3dc5yy8Tek",
+    "pass": 3
+   },
+   {
+    "quote": "Case study video featuring INEOS TEAM UK T5 Mast Ball.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963upeHJCSYZIt9OMmLcsuTeX7nnYFtiyB7UxJtKnv3dc5yy8Tek",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw is INEOS TEAM UK’s official precision measurement and additive manufacturing partner and has helped the team to optimise the design and manufacture of parts, such as the mast step, a structural component for the team's test boat.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963upeHJCSYZIt9OMmLcsuTeX7nnYFtiyB7UxJtKnv3dc5yy8Tek",
+    "pass": 3
+   },
+   {
+    "quote": "Brunel University race ahead with additive manufacturing",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963upeHJCSYZIt9OMmLcsuTeX7nnYFtiyB7UxJtKnv3dc5yy8Tek",
+    "pass": 3
+   },
+   {
+    "quote": "Atherton Bikes accelerates with additive manufacturing",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963upeHJCSYZIt9OMmLcsuTeX7nnYFtiyB7UxJtKnv3dc5yy8Tek",
+    "pass": 3
+   },
+   {
+    "quote": "The introductory bike range will be manufactured from carbon fibre tubing and lugs produced on a Renishaw multi-laser high productivity RenAM 500Q metal additive manufacturing (AM) system.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963upeHJCSYZIt9OMmLcsuTeX7nnYFtiyB7UxJtKnv3dc5yy8Tek",
+    "pass": 3
+   },
+   {
+    "quote": "Metal additive manufacturing for UAV engine design optimisation",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963upeHJCSYZIt9OMmLcsuTeX7nnYFtiyB7UxJtKnv3dc5yy8Tek",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw, worked with engine manufacturing company Cobra Aero to optimise its design processes for aircraft and motorcycle engines. After working with Renishaw to develop new manufacturing processes, Cobra Aero invested in the AM 400 system to increase its additive manufacturing (AM) capabilities.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963upeHJCSYZIt9OMmLcsuTeX7nnYFtiyB7UxJtKnv3dc5yy8Tek",
+    "pass": 3
+   },
+   {
+    "quote": "To optimise the design of its engine cylinders for motorcycles and aircrafts, Cobra Aero worked with Renishaw to gain expertise in AM. The company visited a Renishaw Additive Manufacturing Solutions Centre and collaborated with Renishaw engineers to use AM to improve the design of a cylinder for an unmanned aerial vehicle (UAV).",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963upeHJCSYZIt9OMmLcsuTeX7nnYFtiyB7UxJtKnv3dc5yy8Tek",
+    "pass": 3
+   },
+   {
+    "quote": "Global engineering technologies company, Renishaw, recently collaborated with Domin Fluid Power to help the company maximise productivity when designing and manufacturing direct drive valves. Using metal additive manufacturing (AM) techniques, the company can now manufacture smaller, more efficient drives and reduce cycle times from five and a half hours to just one.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963upeHJCSYZIt9OMmLcsuTeX7nnYFtiyB7UxJtKnv3dc5yy8Tek",
+    "pass": 3
+   },
+   {
+    "quote": "Streamlining additive manufacturing for spinal implants",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963upeHJCSYZIt9OMmLcsuTeX7nnYFtiyB7UxJtKnv3dc5yy8Tek",
+    "pass": 3
+   },
+   {
+    "quote": "Global engineering company, Renishaw, collaborated with two innovative technology companies to demonstrate the capability of metal additive manufacturing (AM) technology to produce lightweight titanium spinal implants that mimic the mechanical properties of bone.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963upeHJCSYZIt9OMmLcsuTeX7nnYFtiyB7UxJtKnv3dc5yy8Tek",
+    "pass": 3
+   },
+   {
+    "quote": "Additive manufacturing in the oil and gas industry - A case study",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963upeHJCSYZIt9OMmLcsuTeX7nnYFtiyB7UxJtKnv3dc5yy8Tek",
+    "pass": 3
+   },
+   {
+    "quote": "Watch the case study video to find out more about Knust-Godwins expanding AM capacity to handle not only research and development, but serial production as well.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963upeHJCSYZIt9OMmLcsuTeX7nnYFtiyB7UxJtKnv3dc5yy8Tek",
+    "pass": 3
+   },
+   {
+    "quote": "Powering the future of metal additive manufacturing at Sandvik",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963upeHJCSYZIt9OMmLcsuTeX7nnYFtiyB7UxJtKnv3dc5yy8Tek",
+    "pass": 3
+   },
+   {
+    "quote": "To strengthen the metal additive manufacturing (AM) industry, global engineering company Renishaw has collaborated with Sandvik Additive Manufacturing to supply the company with high productivity multi-laser RenAM 500Q systems, which will substantially increase Sandvik's printing capacity.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963upeHJCSYZIt9OMmLcsuTeX7nnYFtiyB7UxJtKnv3dc5yy8Tek",
+    "pass": 3
+   },
+   {
+    "quote": "Working with ongoing support from Renishaw, the investment will complement Sandvik's existing printing technologies and strengthen its position in the growing additive manufacturing market. The two companies also intend to collaborate in areas like materials development, AM process technologies and post-processing",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963upeHJCSYZIt9OMmLcsuTeX7nnYFtiyB7UxJtKnv3dc5yy8Tek",
+    "pass": 3
+   },
+   {
+    "quote": "3D Metalforge ventures out into metal additive manufacturing",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963upeHJCSYZIt9OMmLcsuTeX7nnYFtiyB7UxJtKnv3dc5yy8Tek",
+    "pass": 3
+   },
+   {
+    "quote": "3D Metalforge uses Renishaw's additive manufacturing systems and software to help select a future-proof additive manufacturing system for flexible, high-quality end-use part production.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963upeHJCSYZIt9OMmLcsuTeX7nnYFtiyB7UxJtKnv3dc5yy8Tek",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "; it is the fourth-largest defense contractor in the world based on 2022 revenue and is the largest exporter in the United States by dollar value.",
+    "url": "https://exa.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Larry Culp\",",
+    "url": "https://exa.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "BAA discussions, DPA documentation, and custom data-security arrangements.",
+    "url": "https://exa.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Create new revenue streams",
+    "url": "https://exa.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Early access to launches, narratives, and data before they are public",
+    "url": "https://exa.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "We spent years building massive-scale indexes and researching new retrieval systems for the agentic world we knew would arrive. That world has now arrived.",
+    "url": "https://exa.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Ishan previously cofounded a text-to-video startup. Before that, he was a software engineer at Rephrase AI, which got acquired by Adobe. He has a Computer Science degree and has been coding since he was 13 years old. Ishan has so much energy and has shipped so many Exa apps that some on the team believe that when our LLM APIs are overprovisioned Ishan personally responds to each API request.",
+    "url": "https://exa.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Fortune 500s",
+    "url": "https://exa.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Fortune 500 companies power chatbots with Exa's web grounding",
+    "url": "https://exa.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "For 11x, Exa is useful because the search target changes by customer. One customer may care about a specific hiring pattern. Another may care about operational clues on a company website. Another may care about companies that resemble a narrow market definition.",
+    "url": "https://exa.ai/customers/11x",
+    "pass": 1
+   },
+   {
+    "quote": "Broad searches find matches quickly and save the most. Narrow searches with many requirements review more candidates for each match, so they save less. A search that finds few or no matches is still billed for the compute and searches it used, so its cost per match can be higher than legacy pricing, which charges only for matches.",
+    "url": "https://exa.ai/docs/websets/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "2023年10月の製品版提供開始以来、大手製造業、インフラ・交通、金融、総合商社など多様な東証上場企業への導入が加速しており、機関投資家対応や決算・株主総会準備を中心に、IR部門のほか総務、法務、経営企画、経理など幅広い領域で利活用されています",
+    "url": "https://exawizards.com/archives/33352/",
+    "pass": 3
+   },
+   {
+    "quote": "②お客様は一部上場クラスの大手から中小企業様まで幅広くご支援させて頂いております",
+    "url": "https://www.mcframe.com/partner/exa.html",
+    "pass": 3
+   },
+   {
+    "quote": "Part of a multinational holding company,",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "let employees shop for products and services much faster, including on mobile devices. Requisitions go",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": ", part of the",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": ". One recent example is its deployment of Jo-ChatGPT. Unlike the public ChatGPT, this internal application positions employees for success in that they have access to the power of OpenAI in a secure way. As a result, data stays within the confines of the company, a factor that the Chief AI Officer cited as business critical.",
+    "url": "https://insights.rstartec.com/eight-ai-case-studies-demonstrate-the-potential-of-ai-in-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Commission model helps your start reselling business for free, however, it couldn’t bring you much revenue as the previous ones. Instead of the product price, you’ll get only a % from sales.",
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "pass": 3
+   },
+   {
+    "quote": "Set the pricing that will cover your costs and bring your revenue. Don’t hesitate to set up additional fees for your professional assistance and the extra services you provide.",
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "pass": 3
+   },
+   {
+    "quote": "Affiliate marketing is often just a side project which brings extra revenue and doesn’t demand much time.",
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "pass": 3
+   },
+   {
+    "quote": "Reselling software can mean four different businesses: running each client’s operations on a configured platform, selling a software product of your own, delivering marketing results, or building websites. They differ in cost structure, brand control and the work you carry after the sale. Pick the business first, then the vendor.",
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "pass": 3
+   },
+   {
+    "quote": "Proven Customer Acquisition Strategies for Marketing Agencies That Actually Work",
+    "url": "https://www.cloudcampaign.com/smm-tips/best-white-label-saas-companies-to-partner-with",
+    "pass": 3
+   },
+   {
+    "quote": "AgencyAnalytics is a white-label reporting and dashboard platform that pulls marketing data from many channels into client-facing reports carrying the agency's brand. It is a reporting layer rather than a publishing tool, so it pairs with execution platforms rather than replacing them. Confirm current pricing directly.",
+    "url": "https://www.cloudcampaign.com/smm-tips/best-white-label-saas-companies-to-partner-with",
+    "pass": 3
+   },
+   {
+    "quote": "Exa Revenue 2025: $12M Est., $2.2B Valuation",
+    "url": "https://getlatka.com/companies/exa.ai",
+    "pass": 3
+   },
+   {
+    "quote": "revenue, valuation & funding",
+    "url": "https://getlatka.com/companies/exa.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Exa has not published its revenue. GetLatka estimates it at about $12M a year (September 2025).",
+    "url": "https://getlatka.com/companies/exa.ai",
+    "pass": 3
+   },
+   {
+    "quote": "All 4 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/exa.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Exa CEO, founders & employees",
+    "url": "https://getlatka.com/companies/exa.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Will Bryk founded Exa in 2021 with Jeffrey Wang and Dan McArdle and runs it as CEO. Exa has 100 employees (May 2026, LinkedIn), up from 39 a year earlier.",
+    "url": "https://getlatka.com/companies/exa.ai",
+    "pass": 3
+   },
+   {
+    "quote": "What is Exa's revenue?",
+    "url": "https://getlatka.com/companies/exa.ai",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Exa's revenue at about",
+    "url": "https://getlatka.com/companies/exa.ai",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Exa have?",
+    "url": "https://getlatka.com/companies/exa.ai",
+    "pass": 3
+   },
+   {
+    "quote": "employees as of May 2026, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/exa.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/exa.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/exa.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Exa: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/Exa",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/Exa",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/Exa",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/Exa",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/Exa",
+    "pass": 3
+   },
+   {
+    "quote": ", more than tripling its valuation since last fall and signaling that investors see significant room for new players as the search market undergoes its most significant shift since ChatGPT arrived.",
+    "url": "https://mediacopilot.ai/exa-2-2-billion-valuation-who-pays-content/",
+    "pass": 3
+   },
+   {
+    "quote": "The company, which has about 100 employees and offices in San Francisco, Zurich, and Singapore, has grown its customer query volume from roughly 100 million per month in April of last year to about 1 billion per month in April of this year. Customers include Cursor, Cognition, and HubSpot. Exa has also partnered with Google to give Gemini access to its search engine.",
+    "url": "https://mediacopilot.ai/exa-2-2-billion-valuation-who-pays-content/",
+    "pass": 3
+   },
+   {
+    "quote": "Exa is part of a broader wave of AI search startups—including Tavily, TinyFish, and Parallel Web Systems (led by former Twitter CEO Parag Agrawal, which recently raised $100 million at a $2 billion valuation from Sequoia)—that are all vying to serve the coming world where AI agents search on users’ behalf rather than humans clicking through links.",
+    "url": "https://mediacopilot.ai/exa-2-2-billion-valuation-who-pays-content/",
+    "pass": 3
+   },
+   {
+    "quote": "Exa has not disclosed its revenue. It has not announced any licensing agreements with publishers. And the company is now valued, by one of the most prominent venture firms in the world, at $2.2 billion—built on infrastructure that runs through content publishers produce.",
+    "url": "https://mediacopilot.ai/exa-2-2-billion-valuation-who-pays-content/",
+    "pass": 3
+   },
+   {
+    "quote": "公式発表によれば、Exaは「数千社」にサービスを提供しており、AIスタートアップからFortune 500企業まで幅広い顧客基盤を持っています",
+    "url": "https://note.com/gen_ai/n/nb3187c94332d",
+    "pass": 3
+   },
+   {
+    "quote": "ARR（Annual Recurring Revenue: 年間経常収益）",
+    "url": "https://note.com/gen_ai/n/nb3187c94332d",
+    "pass": 3
+   },
+   {
+    "quote": "）の推計によれば、2025年9月時点でのARRは$10Mに到達したと考えられます",
+    "url": "https://note.com/gen_ai/n/nb3187c94332d",
+    "pass": 3
+   },
+   {
+    "quote": "2024年9月時点での推計ARR約$0.9Mから、2025年9月には$10Mへと拡大し、前年比で約11倍の成長と推計されています（出典:",
+    "url": "https://note.com/gen_ai/n/nb3187c94332d",
+    "pass": 3
+   },
+   {
+    "quote": "第二に、現在の収益はCursorやNotion等の少数の大口顧客に依存しており、これらの顧客が内製化や競合サービスへの切り替えを行った場合、ARRに大きな影響を及ぼし得ます",
+    "url": "https://note.com/gen_ai/n/nb3187c94332d",
+    "pass": 3
+   },
+   {
+    "quote": "By narrowing down to high-quality information sources that are truly useful for AI, it achieves both speed and accuracy.",
+    "url": "https://note.com/yasuda_forceai/n/nb919ef247e50?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "「人の可能性を解き放ち、新たな挑戦にむきあえる社会に」設立約1年でARR10億円の企業をさらに拡大するために",
+    "url": "https://note.com/hashtag/ExaEnterpriseAI",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "You can also email us at",
+    "url": "https://exa.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Standard email support",
+    "url": "https://exa.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "The Growth plan includes Exa's standard Master Subscription Agreement (MSA), Data Processing Addendum (DPA), ZDR Addendum, and Terms of Service, and copies are emailed after payment. Enterprise plans can have a custom MSA and DPA instead.",
+    "url": "https://exa.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Email contact enrichment",
+    "url": "https://exa.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "*Contact enrichment for emails and phone numbers is billed separately.",
+    "url": "https://exa.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Traditional sales teams were spending hours manually researching accounts, mapping org charts, and identifying buying group contacts before a single outreach could go out. LLMs alone could not fix it. Feeding an ICP to a general-purpose model returned plausible-sounding output without the emails, phone numbers, and firmographics that make a list usable.",
+    "url": "https://exa.ai/customers/monday",
+    "pass": 1
+   },
+   {
+    "quote": "A user imports emails or partial records. The lead agent resolves each one into a full profile: role, employer, professional context, and other web-verifiable attributes, with sources attached.",
+    "url": "https://exa.ai/customers/monday",
+    "pass": 1
+   },
+   {
+    "quote": "Email contact enrichment",
+    "url": "https://exa.ai/docs/admin/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "$0.02 / email",
+    "url": "https://exa.ai/docs/admin/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "An Agent lookup that returns an email address or phone number for a person or company. Billed per contact found, on top of the run’s other costs.",
+    "url": "https://exa.ai/docs/admin/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Contact enrichment adds $0.02 per email found or $0.07 per phone number found, on top of compute and search usage.",
+    "url": "https://exa.ai/docs/websets/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Please contact the E-mail address below.",
+    "url": "https://www.exa-corp.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Live chat, phone and email support + knowledge base",
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "pass": 3
+   },
+   {
+    "quote": "Email support + knowledge base",
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "pass": 3
+   },
+   {
+    "quote": "Studios draft package descriptions and client emails with A.I. in the editors.",
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "pass": 3
+   },
+   {
+    "quote": "Estimate expected messaging, email, A.I. and other usage with the vendor’s current rules.",
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "pass": 3
+   },
+   {
+    "quote": "Use a trial account to inspect the login URL, page title, email sender, invitation, portal screens, support path and mobile access. For SuiteDash,",
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "pass": 3
+   },
+   {
+    "quote": "sales@cloudcampaign.com",
+    "url": "https://www.cloudcampaign.com/smm-tips/best-white-label-saas-companies-to-partner-with",
+    "pass": 3
+   },
+   {
+    "quote": "Logo and colors are the minimum. Custom domain, custom email, and the ability to choose which features your customers see are what make it feel like yours.",
+    "url": "https://www.cloudcampaign.com/smm-tips/best-white-label-saas-companies-to-partner-with",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/Exa",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/Exa",
+    "pass": 3
+   },
+   {
+    "quote": "You can register with just an email address and receive $10 in free credits.",
+    "url": "https://note.com/yasuda_forceai/n/nb919ef247e50?hl=en",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Amounts vary by partner program",
+    "url": "https://exa.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "costly staffing agencies and prevented ArcelorMittal from creating the consistent branding needed to",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "job type inform when and how ArcelorMittal should use staffing agencies.",
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Become white label SaaS reseller: business platforms, pricing [2026]",
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "pass": 3
+   },
+   {
+    "quote": "How to become a white label SaaS reseller?",
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "pass": 3
+   },
+   {
+    "quote": "A brief guide on how to become a reseller of white-label SaaS: how to start your business with white-label platforms, examples and pricing.",
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "pass": 3
+   },
+   {
+    "quote": "1. What is a SaaS white label reseller program?",
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "pass": 3
+   },
+   {
+    "quote": "2. White Label SaaS Business Types",
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "pass": 3
+   },
+   {
+    "quote": "3. Best White Label Program: How to choose?",
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "pass": 3
+   },
+   {
+    "quote": "SaaS White Label agreement types",
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "pass": 3
+   },
+   {
+    "quote": "Top 5 questions to choose White Label program",
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "pass": 3
+   },
+   {
+    "quote": "4. How to become a White Label reseller?",
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "pass": 3
+   },
+   {
+    "quote": "5. Best White Label SaaS platforms: examples and pricing",
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "pass": 3
+   },
+   {
+    "quote": "6. Pros and Cons of SaaS White Label Program",
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "pass": 3
+   },
+   {
+    "quote": "SaaS White Label Reseller Program",
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "pass": 3
+   },
+   {
+    "quote": "SaaS Affiliate Partner Program",
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "pass": 3
+   },
+   {
+    "quote": "What is a SaaS white label reseller program?",
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "pass": 3
+   },
+   {
+    "quote": "White label reselling is a B2B business model involving providers who develop the product and resellers who take care of rebranding and sales. Digital products can be bought, branded and sold online in a few clicks, that’s why SaaS white label reseller programs have gained so much popularity recently. They can provide you with:",
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "pass": 3
+   },
+   {
+    "quote": "That means SaaS white label program is the right thing to start if you’re searching for the option to offer more services for your clients or expand your product line, without spending time on the development.",
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "pass": 3
+   },
+   {
+    "quote": "White label SaaS business types",
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "pass": 3
+   },
+   {
+    "quote": "White-label SaaS products are usually a combination of software and support services that are rebranded by resellers. They do this by either adding their own brand elements to the software. Most white-label software comes from SaaS businesses that lease out the rights to their software or over an agreed-upon subscription term.",
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "pass": 3
+   },
+   {
+    "quote": "SaaS white label business types",
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "pass": 3
+   },
+   {
+    "quote": "Best white label program: How to choose?",
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "pass": 3
+   },
+   {
+    "quote": "Don’t hesitate to research and contact as many SaaS white-label programs as you find interesting for you as a reseller. Regarding the business model, there are three types of agreements usually made between a provider and a reseller. Let’s compare all their pros and cons at the table below:",
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "pass": 3
+   },
+   {
+    "quote": "SaaS white label agreement types",
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "pass": 3
+   },
+   {
+    "quote": "The subscription model is handier, as you have all the benefits of the SaaS white-label platform: setting up your brand and your price, freshest updates, and unlimited support for you as a partner.",
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "pass": 3
+   },
+   {
+    "quote": "Top 5 questions to choose SaaS white label program",
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "pass": 3
+   },
+   {
+    "quote": "The business model is not the last thing you need to consider before the partnership contact sign-up. Go over these simple questions to make this white label partnership as much success as it can be.",
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "pass": 3
+   },
+   {
+    "quote": "Best White-Label SaaS Reseller Programs: 7 Models",
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "pass": 3
+   },
+   {
+    "quote": "Best White-Label SaaS Reseller Programs: Seven Models to Compare",
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "pass": 3
+   },
+   {
+    "quote": "The best white-label SaaS reseller program depends on what your client buys. Choose SU1TE to configure SuiteDash for each client at $14, $34 or $69 per client account, or AUTOP1LOT to sell your own branded software for $1,499 a year. GoHighLevel, Vendasta, DashClicks, Duda and Simvoly fit marketing, catalog and website models.",
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "pass": 3
+   },
+   {
+    "quote": "is SuiteDash’s wholesale white-label partner program: configure and brand SuiteDash for each client at $14, $34 or $69 per client account per month.",
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "pass": 3
+   },
+   {
+    "quote": "is SuiteDash’s white-label SaaS-in-a-Box: sell your own branded software online for $1,499 per year.",
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "pass": 3
+   },
+   {
+    "quote": "Compare seven white-label business models",
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "pass": 3
+   },
+   {
+    "quote": "Seven white-label models compared",
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "pass": 3
+   },
+   {
+    "quote": "Configure and manage a white-labeled SuiteDash account for each client.",
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "pass": 3
+   },
+   {
+    "quote": "Sell your own branded niche software online; each checkout creates the customer’s account.",
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "pass": 3
+   },
+   {
+    "quote": "Usage and add-ons billed separately; white label mobile app add-on $497 per month.",
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "pass": 3
+   },
+   {
+    "quote": "White-labeled software plus done-for-you marketing fulfillment.",
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "pass": 3
+   },
+   {
+    "quote": "White-label website builder for agencies.",
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label plan, $199 per month or $149 per month billed annually.",
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "pass": 3
+   },
+   {
+    "quote": "White-label website and funnel builder you can present as your own platform.",
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "pass": 3
+   },
+   {
+    "quote": "White-label plans $69 to $497 per month, or $59 to $429 per month billed annually.",
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "pass": 3
+   },
+   {
+    "quote": "SU1TE is SuiteDash’s wholesale white-label partner program. You create a separate, white-labeled account for each client and configure its CRM, portal, projects and billing. Every newly approved partner can offer Start, Thrive and Pinnacle. You supply the discovery, configuration and support, so the engagement fits teams that want to run client operations, not just resell a license. See",
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "pass": 3
+   },
+   {
+    "quote": "AUTOP1LOT is SuiteDash’s white-label SaaS-in-a-Box for approved SU1TE Partners. You configure SuiteDash for a specific market, sell it online under your own brand and set your own prices; each completed checkout creates the customer’s configured account. It is not a finished niche product: the expertise and configuration are yours. See",
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "pass": 3
+   },
+   {
+    "quote": "white-label SaaS-in-a-Box options compared",
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "pass": 3
+   },
+   {
+    "quote": "places SaaS Mode on its $497-a-month Founder plan, with unlimited sub-accounts. It suits agencies whose offer is marketing, funnels and follow-up. Its",
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "pass": 3
+   },
+   {
+    "quote": "Vendasta lets partners resell a catalog of software and services to local businesses, with plans priced as monthly minimums. Starter co-brands with Vendasta; a white-label client portal starts on Professional. It suits teams with the sales capacity to clear the minimum. See our",
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "pass": 3
+   },
+   {
+    "quote": "DashClicks pairs white-labeled software with a Fulfillment Center for services such as ads, SEO, content and listings, paid per service ordered. The client buys marketing results delivered under your name. See our",
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "pass": 3
+   },
+   {
+    "quote": "Duda: white-label websites",
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "pass": 3
+   },
+   {
+    "quote": "Duda is a website platform for agencies; its White Label plan presents the editor under your brand. Choose it when the engagement is the website. SuiteDash has an emerging website builder that is not at Duda’s level, so many agencies pair a site builder with an operations platform. See our",
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "pass": 3
+   },
+   {
+    "quote": "Simvoly’s white-label plans let you rebrand its website and funnel builder as your own platform, with extra projects billed per month. It suits agencies that want to give clients a do-it-yourself builder under their brand. See our",
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "pass": 3
+   },
+   {
+    "quote": "Studios buy online and start in a configured account; checkout creates it under your brand.",
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "pass": 3
+   },
+   {
+    "quote": "Best White-Label SaaS Companies to Partner With (2026) | Cloud Campaign",
+    "url": "https://www.cloudcampaign.com/smm-tips/best-white-label-saas-companies-to-partner-with",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Social Media",
+    "url": "https://www.cloudcampaign.com/smm-tips/best-white-label-saas-companies-to-partner-with",
+    "pass": 3
+   },
+   {
+    "quote": "Why Should You Consider White Label Solutions?",
+    "url": "https://www.cloudcampaign.com/smm-tips/best-white-label-saas-companies-to-partner-with",
+    "pass": 3
+   },
+   {
+    "quote": "How to Choose the Best White Label Dashboard for Your Agency's Needs",
+    "url": "https://www.cloudcampaign.com/smm-tips/best-white-label-saas-companies-to-partner-with",
+    "pass": 3
+   },
+   {
+    "quote": "Benefits of White Label Software for Your Business",
+    "url": "https://www.cloudcampaign.com/smm-tips/best-white-label-saas-companies-to-partner-with",
+    "pass": 3
+   },
+   {
+    "quote": "White Labeling 101: Mastering the Fundamentals for Your Business",
+    "url": "https://www.cloudcampaign.com/smm-tips/best-white-label-saas-companies-to-partner-with",
+    "pass": 3
+   },
+   {
+    "quote": "How to Find the Right White Label Software for Your Business",
+    "url": "https://www.cloudcampaign.com/smm-tips/best-white-label-saas-companies-to-partner-with",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "【テクノロジーの力で結局日本はアップデートしたのか？】",
+    "url": "https://www.exa-corp.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本のDXの現在地とSIer・事業会社の進化論",
+    "url": "https://www.exa-corp.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "「エクサベース IRアシスタント」、グローバル展開と脱炭素を進める 日本製鉄に導入 ～ 年間数百件の投資家対話を生成AIで資産化し、国内外の投資家との対話を高度化 ～ - 株式会社エクサウィザーズ",
+    "url": "https://exawizards.com/archives/33352/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社エクサウィザーズ（東京都港区、代表取締役社長CEO：春田 真、以下エクサウィザーズ）のグループ会社である株式会社Exa Enterprise AI（東京都港区、代表取締役：大植 択真、以下Exa Enterprise AI）は、",
+    "url": "https://exawizards.com/archives/33352/",
+    "pass": 3
+   },
+   {
+    "quote": "日本製鉄株式会社（東京都千代田区、以下日本製鉄）",
+    "url": "https://exawizards.com/archives/33352/",
+    "pass": 3
+   },
+   {
+    "quote": "日本製鉄は、エクサベース IRアシスタントを活用し、年間",
+    "url": "https://exawizards.com/archives/33352/",
+    "pass": 3
+   },
+   {
+    "quote": "日本製鉄は、2025年の米USスチール買収完了や「2030中長期経営計画」に基づく5年間で6兆円規模の成長投資、2050年カーボンニュートラルに向けた大型電炉導入など、基幹産業を牽引する企業として国内外の投資家に丁寧な説明と対話を重ねています",
+    "url": "https://exawizards.com/archives/33352/",
+    "pass": 3
+   },
+   {
+    "quote": "日本製鉄は、面談記録の生成・管理の効率化にとどまらず、IR特有の専門文脈に対応した対話データの蓄積・分析・活用を一貫して実現するIR活動基盤として、IR業務に特化した生成AIサービスである「エクサベース IRアシスタント」の活用を通じて、以下の成果創出を目指しています",
+    "url": "https://exawizards.com/archives/33352/",
+    "pass": 3
+   },
+   {
+    "quote": "所在地 ：東京都千代田区丸の内2丁目6番1号",
+    "url": "https://exawizards.com/archives/33352/",
+    "pass": 3
+   },
+   {
+    "quote": "会社名 ：株式会社Exa Enterprise AI",
+    "url": "https://exawizards.com/archives/33352/",
+    "pass": 3
+   },
+   {
+    "quote": "所在地 ：東京都港区芝浦4丁目2−8 住友不動産三田ファーストビル5階",
+    "url": "https://exawizards.com/archives/33352/",
+    "pass": 3
+   },
+   {
+    "quote": "パートナー | 日本エクサシステム株式会社 | mcframe",
+    "url": "https://www.mcframe.com/partner/exa.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本エクサシステムのmcframeビジネス",
+    "url": "https://www.mcframe.com/partner/exa.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京、大阪、福岡を拠点に全国展開で活動しています",
+    "url": "https://www.mcframe.com/partner/exa.html",
+    "pass": 3
+   },
+   {
+    "quote": "130-0022 東京都墨田区江東橋2-14-7 錦糸町サンライズビル",
+    "url": "https://www.mcframe.com/partner/exa.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本エクサシステム株式会社｜イントラマート",
+    "url": "https://www.intra-mart.jp/partner/item_205",
+    "pass": 3
+   },
+   {
+    "quote": "東京都墨田区江東橋２―１４―７ 錦糸町サンライズビル６Ｆ",
+    "url": "https://www.intra-mart.jp/partner/item_205",
+    "pass": 3
+   },
+   {
+    "quote": "パートナー・代理店について | 株式会社エクサウィザーズ",
+    "url": "https://exawizards.com/exabase/gpt/agent/",
+    "pass": 3
+   },
+   {
+    "quote": "日本のIT流通を支える国内最大級のディストリビューターとして、国内約19,000社の販売パートナーを通じ、全国各地のエンドユーザーの多様なニーズに応えます",
+    "url": "https://exawizards.com/exabase/gpt/agent/",
+    "pass": 3
+   },
+   {
+    "quote": "NTTドコモビジネスソリューションズ株式会社",
+    "url": "https://exawizards.com/exabase/gpt/agent/",
+    "pass": 3
+   },
+   {
+    "quote": "エクサベース AIのユーザーだからできる！実体験と導入事例を基に活用支援を提供します",
+    "url": "https://exawizards.com/exabase/gpt/agent/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社インフォメーション・ネットワーク福島",
+    "url": "https://exawizards.com/exabase/gpt/agent/",
+    "pass": 3
+   },
+   {
+    "quote": "「三重リコピー株式会社」は津・四日市・松阪・伊勢に拠点を置き、三重県のお客様に「お役立ち精神」で地域密着サポートを行う会社です",
+    "url": "https://exawizards.com/exabase/gpt/agent/",
+    "pass": 3
+   },
+   {
+    "quote": "昭和44年に半導体製造を開始し、昭和55年に株式会社野田市電子として分離独立しました",
+    "url": "https://exawizards.com/exabase/gpt/agent/",
+    "pass": 3
+   },
+   {
+    "quote": "富士フイルムBI愛媛株式会社は富士フイルムビジネスイノベーションジャパン株式会社の関連会社",
+    "url": "https://exawizards.com/exabase/gpt/agent/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社システム開発は、宮崎県を中心にITを通じ豊かな地域社会の創造に貢献していくことを目指しています",
+    "url": "https://exawizards.com/exabase/gpt/agent/",
+    "pass": 3
+   },
+   {
+    "quote": "「スイコー株式会社は、オフィス用品・OA機器やIT支援を通じて、お客様の働きやすいオフィス環境づくりをサポートいたします",
+    "url": "https://exawizards.com/exabase/gpt/agent/",
+    "pass": 3
+   },
+   {
+    "quote": "北日本新聞の地域密着＆信頼性の高い記事データをエクサベースAIに連携",
+    "url": "https://exawizards.com/exabase/gpt/agent/",
+    "pass": 3
+   },
+   {
+    "quote": "Exa Enterprise AI社と販売代理店契約を締結、企業向けChatGPTサービス 「exaBase 生成AI」を販売開始 | 東京エレクトロン デバイス株式会社のプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000248.000010609.html",
+    "pass": 3
+   },
+   {
+    "quote": "Exa Enterprise AI社と販売代理店契約を締結、企業�向けChatGPTサービス 「exaBase 生成AI」を販売開始",
+    "url": "https://prtimes.jp/main/html/rd/p/000000248.000010609.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京エレクトロン デバイス株式会社（本社：横浜市神奈川区、代表取締役社長：徳重 敦之、以下TED) は、株式会社エクサウィザーズのグループ会社である株式会社Exa Enterprise AI（本社: 東京都港区、代表取締役: 大植 択真、以下 Exa Enterprise AI ）と販売代理店契約を締結し、「exaBase 生成AI powered by GPT-4（以下、exaBase 生成AI）」の販売を2024年4月25日より開始します",
+    "url": "https://prtimes.jp/main/html/rd/p/000000248.000010609.html",
+    "pass": 3
+   },
+   {
+    "quote": "2022年11月にOpenAI社のChat GPTが発表されて以降、日本国内でもChatGPTなどの生成AIサービスを導入する企業や自治体が増加しています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000248.000010609.html",
+    "pass": 3
+   },
+   {
+    "quote": "チャット内容がOpenAI社の学習データとして利用されることを遮断し、マイクロソフトの「Azure OpenAI Service 東日本リージョン」の利用によってすべてのデータ処理を日本国内で完結しているため、安全な利用環境を確保しています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000248.000010609.html",
+    "pass": 3
+   },
+   {
+    "quote": "【株式会社Exa Enterprise AI について】",
+    "url": "https://prtimes.jp/main/html/rd/p/000000248.000010609.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社名 ：株式会社Exa Enterprise AI",
+    "url": "https://prtimes.jp/main/html/rd/p/000000248.000010609.html",
+    "pass": 3
+   },
+   {
+    "quote": "所在地 ：東京都港区芝浦4丁目2−8 住友不動産三田ツインビル東館5階",
+    "url": "https://prtimes.jp/main/html/rd/p/000000248.000010609.html",
+    "pass": 3
+   },
+   {
+    "quote": "【東京エレクトロン デバイス株式会社について】",
+    "url": "https://prtimes.jp/main/html/rd/p/000000248.000010609.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京エレクトロンデバイスは、半導体製品やITソリューション等を提供する「商社ビジネス」と、お客様の設計受託や自社ブランド商品の開発を行う「メーカー機能」を有する技術商社です",
+    "url": "https://prtimes.jp/main/html/rd/p/000000248.000010609.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京エレクトロン デバイス株式会社 総務部 広報グループ",
+    "url": "https://prtimes.jp/main/html/rd/p/000000248.000010609.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京エレクトロン デバイス株式会社 CN BU「exaBase 生成AI」 製品担当",
+    "url": "https://prtimes.jp/main/html/rd/p/000000248.000010609.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京都渋谷区桜丘町１番１号",
+    "url": "https://prtimes.jp/main/html/rd/p/000000248.000010609.html",
+    "pass": 3
+   },
+   {
+    "quote": ") over 10 years for many customers in Japan and has contributed to the improvement and efficiency of the supply chain for customers. EXA will continue to contribute to the customer's business success.",
+    "url": "https://www.kinaxis.com/en/partners/exa-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "We, Exa.JAPAN, are a company that wholesales mainly brand-name products in Tokyo,Japan.",
+    "url": "https://exa-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちExa.JAPANは東京でブランド品を中心に卸売りをしている会社です",
+    "url": "https://exa-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "「日本の主要なオークション市場から商品を厳選して仕入れます」",
+    "url": "https://exa-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "「日本の様々な企業様とお取引させていただいております」",
+    "url": "https://exa-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Exa.JAPAN Co., Ltd.",
+    "url": "https://exa-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "4-16-8 Midori, Sumida-ku, Tokyo, 130-0021, Japan",
+    "url": "https://exa-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "21 Plaza Yamaya 403, 1-17-10 Kotobuki, Taito-ku, Tokyo, 111-0042, Japan",
+    "url": "https://exa-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Issued by the Tokyo Metropolitan Public Safety Commission",
+    "url": "https://exa-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都墨田区緑4-16-8",
+    "url": "https://exa-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都台東区寿1-17-10",
+    "url": "https://exa-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "©2026 Exa.JAPAN",
+    "url": "https://exa-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "エクサ・ジャパンは、2005年4月に米国Exa Corporationの日本法人として設立され、同社で開発された画期的な新手法である格子ボルツマン法を採用し、全",
+    "url": "https://www.atengineer.com/pr/exajapan/company",
+    "pass": 3
+   },
+   {
+    "quote": "エクサ・ジャパン株式会社の製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/exajapan/company",
+    "pass": 3
+   },
+   {
+    "quote": "数十年に一度の大波を、ただ見送りますか？ 〜株式会社Exa Enterprise AI 取締役が語る 生成AIサービスで「PSF・PMF」を回し続ける挑戦〜",
+    "url": "https://note.com/hashtag/ExaEnterpriseAI",
+    "pass": 3
+   },
+   {
+    "quote": "exaBase AI、Gemini 3.5 Flashを日本リージョンで回す理由：エクサウィザーズ",
+    "url": "https://note.com/hashtag/ExaEnterpriseAI",
+    "pass": 3
+   },
+   {
+    "quote": "日本屈指のスピードで成長する新規事業/SaaSプロダクトを支えるために、採用人事としてやったこと",
+    "url": "https://note.com/hashtag/ExaEnterpriseAI",
+    "pass": 3
+   },
+   {
+    "quote": "子ども達の世代が住みやすい日本社会に向けて、最高のプロダクトを届けたい",
+    "url": "https://note.com/hashtag/ExaEnterpriseAI",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社 エクサ — 株式会社 エクサ 株式会社エクサ https://www.exa-corp.co.jp",
+    "url": "https://www.exa-corp.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "グローバル展開と脱炭素を進める 日本 製鉄に 導入 ～ 年間数百 ... — グローバル展開と脱炭素を進める 日本 製鉄に 導入 ～ 年間数百 ... 株式会社エクサウィザーズ https://exawizards.com > archives",
+    "url": "https://exawizards.com/archives/33352/",
+    "pass": 3
+   },
+   {
+    "quote": "パートナー | 日本エクサ システム株式会社 - MCFrame — パートナー | 日本エクサ システム株式会社 - MCFrame MCFrame https://www.mcframe.com > partner > exa",
+    "url": "https://www.mcframe.com/partner/exa.html",
+    "pass": 3
+   },
+   {
+    "quote": "パートナー・ 代理店 について | 株式会社 エクサ ウィザーズ — パートナー・ 代理店 について | 株式会社 エクサ ウィザーズ 株式会社エクサウィザーズ https://exawizards.com > exabase > gpt > agent",
+    "url": "https://exawizards.com/exabase/gpt/agent/",
+    "pass": 3
+   },
+   {
+    "quote": "販社・ 代理店 向けポータルソリューション｜株式会社 エクサ — 販社・ 代理店 向けポータルソリューション｜株式会社 エクサ 株式会社エクサ https://digital-business.exa-corp.co.jp > solutions > portal",
+    "url": "https://digital-business.exa-corp.co.jp/solutions/portal.html",
+    "pass": 3
+   },
+   {
+    "quote": "企業向けChatGPTサービス 「exaBase 生成AI」を販売開始 — 企業向けChatGPTサービス 「exaBase 生成AI」を販売開始 PR TIMES https://prtimes.jp > 商品サービス",
+    "url": "https://prtimes.jp/main/html/rd/p/000000248.000010609.html",
+    "pass": 3
+   },
+   {
+    "quote": "エキスパートアライアンス株式会社 — エキスパートアライアンス株式会社 エキスパートアライアンス株式会社 https://www.exa11.co.jp",
+    "url": "https://www.exa11.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "EXA Corporation - Kinaxis — EXA Corporation - Kinaxis Kinaxis https://www.kinaxis.com > partners",
+    "url": "https://www.kinaxis.com/en/partners/exa-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Exa . JAPAN — Exa . JAPAN Exa.JAPAN https://exa-japan.jp",
+    "url": "https://exa-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "About EXA - 株式会社エクサ — About EXA - 株式会社エクサ 株式会社エクサ https://www.exa-corp.co.jp > Index",
+    "url": "https://www.exa-corp.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "エクサ ・ ジャパン 株式会社 - 会社概要 - engineer — エクサ ・ ジャパン 株式会社 - 会社概要 - engineer atengineer.com https://www.atengineer.com > exajapan > company",
+    "url": "https://www.atengineer.com/pr/exajapan/company",
+    "pass": 3
+   },
+   {
+    "quote": "Exa Corporation - Wikipedia — Exa Corporation - Wikipedia Wikipedia https://en.wikipedia.org > wiki > Exa...",
+    "url": "https://en.wikipedia.org/wiki/Exa_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Exa Revenue 2025: $12M Est., $2.2B Valuation - GetLatka — Exa Revenue 2025: $12M Est., $2.2B Valuation - GetLatka GetLatka https://getlatka.com > companies > exa",
+    "url": "https://getlatka.com/companies/exa.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Exa : Revenue , Competitors, Alternatives - Growjo — Exa : Revenue , Competitors, Alternatives - Growjo Growjo https://growjo.com > company > Exa",
+    "url": "https://growjo.com/company/Exa",
+    "pass": 3
+   },
+   {
+    "quote": "Exa Reaches $2.2B Valuation for Bot Search Engines — Exa Reaches $2.2B Valuation for Bot Search Engines The Media Copilot https://mediacopilot.ai > News",
+    "url": "https://mediacopilot.ai/exa-2-2-billion-valuation-who-pays-content/",
+    "pass": 3
+   },
+   {
+    "quote": "Exa Raises $250M Series C to Build the Search Engine for AIs — Exa Raises $250M Series C to Build the Search Engine for AIs Exa https://exa.ai > Blog",
+    "url": "https://exa.ai/blog/announcing-series-c",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Exa .aiとは？AI時代の新標準「検索API」の実力と活用術 ... - note Exa .aiとは？AI時代の新標準「検索API」の実力と活用術 ... - note note https://note.com > コンピュータ・IT > AI",
+    "url": "https://note.com/tk108_/n/na718ca2ff7f1",
+    "pass": 3
+   },
+   {
+    "quote": "Exa AIとは？料金・無料枠・使い方を解説｜ニューラル検索と ... Exa AIとは？料金・無料枠・使い方を解説｜ニューラル検索と ... note https://note.com > コンピュータ・IT > AI",
+    "url": "https://note.com/tohoku_itako_661/n/na16ec3d9abca",
+    "pass": 3
+   },
+   {
+    "quote": "Exa : ノイズを排除し、AIのためのクリーンなデータを提供する ... Exa : ノイズを排除し、AIのためのクリーンなデータを提供する ... note https://note.com > 科学・テクノロジー > AI・機械学習",
+    "url": "https://note.com/gen_ai/n/nb3187c94332d",
+    "pass": 3
+   },
+   {
+    "quote": "The Full Picture of Exa 2.0: Pioneering a New Era of AI Search The Full Picture of Exa 2.0: Pioneering a New Era of AI Search note https://note.com > コンピュータ・IT > AI",
+    "url": "https://note.com/yasuda_forceai/n/nb919ef247e50?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "「#ExaEnterpriseAI」の人気タグ記事一覧 - note 「#ExaEnterpriseAI」の人気タグ記事一覧 - note note https://note.com > hashtag > ExaEnterpriseAI",
+    "url": "https://note.com/hashtag/ExaEnterpriseAI",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "🚀Exa.aiとは？AI時代の新標準「検索API」の実力と活用術【プロンプト例つき🚀】｜TK｜Notion公式アンバサダー",
+    "url": "https://note.com/tk108_/n/na718ca2ff7f1",
+    "pass": 3
+   },
+   {
+    "quote": "🚀Exa.aiとは？AI時代の新標準「検索API」の実力と活用術【プロンプト例つき🚀】",
+    "url": "https://note.com/tk108_/n/na718ca2ff7f1",
+    "pass": 3
+   },
+   {
+    "quote": "「AIの可能性を最大限に引き出し、あなたのビジネスやクリエイティブ活動を加速させるための特別な場所、…",
+    "url": "https://note.com/tk108_/n/na718ca2ff7f1",
+    "pass": 3
+   },
+   {
+    "quote": "☕️コーヒー1杯分の料金で、AIの世界をググッと身近に！✨",
+    "url": "https://note.com/tk108_/n/na718ca2ff7f1",
+    "pass": 3
+   },
+   {
+    "quote": "✅メンバー限定掲示板：最新AI情報をみんなで共有！あなたのnote記事宣伝もOK👌",
+    "url": "https://note.com/tk108_/n/na718ca2ff7f1",
+    "pass": 3
+   },
+   {
+    "quote": "Exa AIとは？料金・無料枠・使い方を解説｜ニューラル検索とMCP連携でAIエージェントを強化【情景で見る事から始め、比べる、聴く、読み解く | マルチモーダル解説】｜東北イタコ（Tohoku I-ST）| 言葉を絵に、知識を情景に加工する人 | 一次情報の入口を創る",
+    "url": "https://note.com/tohoku_itako_661/n/na16ec3d9abca",
+    "pass": 3
+   },
+   {
+    "quote": "Exa AIとは？料金・無料枠・使い方を解説｜ニューラル検索とMCP連携でAIエージェントを強化【情景で見る事から始め、比べる、聴く、読み解く | マルチモーダル解説】",
+    "url": "https://note.com/tohoku_itako_661/n/na16ec3d9abca",
+    "pass": 3
+   },
+   {
+    "quote": "東北イタコ（Tohoku I-ST）| 言葉を絵に、知識を情景に加工する人 | 一次情報の入口を創る",
+    "url": "https://note.com/tohoku_itako_661/n/na16ec3d9abca",
+    "pass": 3
+   },
+   {
+    "quote": "2026年10月18日時点でExa AIに関する情報を整理しました。",
+    "url": "https://note.com/tohoku_itako_661/n/na16ec3d9abca",
+    "pass": 3
+   },
+   {
+    "quote": "Exa（エクサ）は、文章の意味や文脈を考慮してWeb情報を検索・取得する、AIエージェント向けの検索プラットフォームです。Search API、ページ本文を取得するContents API、複数段階の調査を行うAgent・Deep Search、MCP連携などの主要機能を紹介します。さらに、公式の無料API利用枠と料金体系、従来型のキーワード検索との違い、研究・情報収集・AIエージェント開発での活用方法を解説します。検索結果の出典確認や情報の正確性を検証する際の注意点も整理します。",
+    "url": "https://note.com/tohoku_itako_661/n/na16ec3d9abca",
+    "pass": 3
+   },
+   {
+    "quote": "比べる：A/Bテスト；情報が社会に伝播した世界と伝播されなかった世界",
+    "url": "https://note.com/tohoku_itako_661/n/na16ec3d9abca",
+    "pass": 3
+   },
+   {
+    "quote": "読み解く：マインドマップとインフォグラフィック",
+    "url": "https://note.com/tohoku_itako_661/n/na16ec3d9abca",
+    "pass": 3
+   },
+   {
+    "quote": "Exa: ノイズを排除し、AIのためのクリーンなデータを提供する検索エンジン｜生成AI事例集",
+    "url": "https://note.com/gen_ai/n/nb3187c94332d",
+    "pass": 3
+   },
+   {
+    "quote": "Exa: ノイズを排除し、AIのためのクリーンなデータを提供する検索エンジン",
+    "url": "https://note.com/gen_ai/n/nb3187c94332d",
+    "pass": 3
+   },
+   {
+    "quote": "本稿で取り上げるExa（旧Metaphor）は、生成AIが自律的にインターネット上の情報を検索し、学習するためのAI専用検索エンジンを構築するスタートアップ企業です。AI単体では最新の情報を保持できないという弱点を克服するため、2021年に創業されました。同社は数千万から数億のウェブページを独自の手法で整理し、AIが理解しやすいデータとして提供しています。",
+    "url": "https://note.com/gen_ai/n/nb3187c94332d",
+    "pass": 3
+   },
+   {
+    "quote": "人間がブラウザで閲覧するための検索ではなく、AIがプログラムを通じて情報を自動収集するための基盤として機能します。",
+    "url": "https://note.com/gen_ai/n/nb3187c94332d",
+    "pass": 3
+   },
+   {
+    "quote": "世界中の最先端のAI開発企業から採用され、AI時代の不可欠な知識の土台として急速な成長を遂げています。",
+    "url": "https://note.com/gen_ai/n/nb3187c94332d",
+    "pass": 3
+   },
+   {
+    "quote": "LLM（Large Language Model: 大規模言語モデル）は、学習が完了した時点までの知識しか保持できない問題を抱えています。結果として、最新の市場動向を把握できず、事実と異なる情報を生成するハルシネーション（幻覚）を引き起こします。RAG（Retrieval-Augmented Generation: 検索拡張生成）技術による外部検索が解決策として用いられますが、既存の検索エンジンにはAIにとって不要なノイズが過剰に含まれるという構造的な欠陥があります。",
+    "url": "https://note.com/gen_ai/n/nb3187c94332d",
+    "pass": 3
+   },
+   {
+    "quote": "モデルの事前学習が完了した以降の最新データにアクセスできず、リアルタイムの情報を出力できない状態を指します。",
+    "url": "https://note.com/gen_ai/n/nb3187c94332d",
+    "pass": 3
+   },
+   {
+    "quote": "人間の広告クリックを目的として設計されているため、AIの入力データとしてはSEO（Search Engine Optimization: 検索エンジン最適化）対策された記事や広告などの不純物が多く混入します。",
+    "url": "https://note.com/gen_ai/n/nb3187c94332d",
+    "pass": 3
+   },
+   {
+    "quote": "The Full Picture of Exa 2.0: Pioneering a New Era of AI Search｜やすだ.dev@毎日投稿",
+    "url": "https://note.com/yasuda_forceai/n/nb919ef247e50?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Full Picture of Exa 2.0: Pioneering a New Era of AI Search",
+    "url": "https://note.com/yasuda_forceai/n/nb919ef247e50?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "“I want to search for information with AI, but it’s too slow to use…”",
+    "url": "https://note.com/yasuda_forceai/n/nb919ef247e50?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "“The accuracy is low, and I can’t find the information I need…”",
+    "url": "https://note.com/yasuda_forceai/n/nb919ef247e50?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Are you struggling with these issues?",
+    "url": "https://note.com/yasuda_forceai/n/nb919ef247e50?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Conventional search APIs have forced a choice between speed and quality.",
+    "url": "https://note.com/yasuda_forceai/n/nb919ef247e50?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Fast searches have low accuracy, and high-accuracy searches take too long.",
+    "url": "https://note.com/yasuda_forceai/n/nb919ef247e50?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This has been a common pain point for AI developers and engineers.",
+    "url": "https://note.com/yasuda_forceai/n/nb919ef247e50?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "「#ExaEnterpriseAI」の人気タグ記事一覧｜note",
+    "url": "https://note.com/hashtag/ExaEnterpriseAI",
+    "pass": 3
+   },
+   {
+    "quote": "ExaEnterpriseAI_アドベントカレンダー2024",
+    "url": "https://note.com/hashtag/ExaEnterpriseAI",
+    "pass": 3
+   },
+   {
+    "quote": "ExaEnterpriseAI_2026note連載",
+    "url": "https://note.com/hashtag/ExaEnterpriseAI",
+    "pass": 3
+   },
+   {
+    "quote": "数字を疑い、構造を解く——サイロ化した組織でKPIを設計し直した、グループリーダーの格闘記",
+    "url": "https://note.com/hashtag/ExaEnterpriseAI",
+    "pass": 3
+   },
+   {
+    "quote": "Wowは会議室では生まれない──ユーザーの「なぜ」に向き合い続けるデザイナーの仕事術",
+    "url": "https://note.com/hashtag/ExaEnterpriseAI",
+    "pass": 3
+   },
+   {
+    "quote": "信頼に届かなかった悔しさの先に——お客様の変化を支えるためのMove Fast",
+    "url": "https://note.com/hashtag/ExaEnterpriseAI",
+    "pass": 3
+   },
+   {
+    "quote": "15年のキャリアが「学生＋AI」に追い越される──それでも前へ",
+    "url": "https://note.com/hashtag/ExaEnterpriseAI",
+    "pass": 3
+   },
+   {
+    "quote": "地方創生AX（AI transformation）：デジタル庁 ガバメントAI「源内」導入の推し活、すなわち「自治体AX」の源流。",
+    "url": "https://note.com/hashtag/ExaEnterpriseAI",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Exa (@ExaAILabs) / X Exa (@ExaAILabs) / X X https://x.com > ExaAILabs",
+    "url": "https://x.com/ExaAILabs",
+    "pass": 3
+   },
+   {
+    "quote": "\"Introducing Exa Agent: frontier web research at less than half ... \"Introducing Exa Agent: frontier web research at less than half ... X https://x.com > @ExaAILabs",
+    "url": "https://x.com/ExaAILabs/status/2066946215250690228",
+    "pass": 3
+   },
+   {
+    "quote": "Replies by Exa (@ExaAILabs) / X Replies by Exa (@ExaAILabs) / X X https://x.com > with_replies",
+    "url": "https://x.com/ExaAILabs/with_replies",
+    "pass": 3
+   },
+   {
+    "quote": "ExaWizards／ エクサ ウィザーズ ExaWizards／ エクサ ウィザーズ X https://x.com > @ExaWizards",
+    "url": "https://x.com/ExaWizards/status/2018670857284182346",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Exa - LinkedIn Exa - LinkedIn LinkedIn https://www.linkedin.com > exa-ai",
+    "url": "https://www.linkedin.com/company/exa-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Inside Exa , the $2.2B company that's grown 10x for 3 years ... Inside Exa , the $2.2B company that's grown 10x for 3 years ... LinkedIn https://www.linkedin.com > pulse > in...",
+    "url": "https://www.linkedin.com/pulse/inside-exa-22b-company-thats-grown-10x-3-years-straight-power-search-3twjc",
+    "pass": 3
+   },
+   {
+    "quote": "Exa Corporation - LinkedIn Exa Corporation - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/exa-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Exa Capital Inc. - LinkedIn Exa Capital Inc. - LinkedIn LinkedIn https://www.linkedin.com > exa-capital",
+    "url": "https://www.linkedin.com/company/exa-capital",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "EXA (@EXAthrashofficial) - Facebook EXA (@EXAthrashofficial) - Facebook Facebook https://www.facebook.com > ... > Musician/band",
+    "url": "https://www.facebook.com/EXAthrashofficial/",
+    "pass": 3
+   },
+   {
+    "quote": "EXA Sports | Eau Claire WI - Facebook EXA Sports | Eau Claire WI - Facebook Facebook https://www.facebook.com > ... > Sports team",
+    "url": "https://www.facebook.com/p/EXA-Sports-61574873891460/",
+    "pass": 3
+   },
+   {
+    "quote": "Evaluate the AI Infrastructure Company Exa on Enterprise AI ... Evaluate the AI Infrastructure Company Exa on Enterprise AI ... Facebook https://www.facebook.com > fb-answers > evaluate-the-ai-...",
+    "url": "https://www.facebook.com/fb-answers/evaluate-the-ai-infrastructure-company-exa-on-enterprise-ai-agent-infrastructure/",
+    "pass": 3
+   },
+   {
+    "quote": "exA -Arcadia Information Group | Facebook exA -Arcadia Information Group | Facebook Facebook https://www.facebook.com > Facebook Groups",
+    "url": "https://www.facebook.com/groups/exaarcadia/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://exa.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://exa.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://exa.ai/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://exa.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://exa.ai/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://exa.ai/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://exa.ai/customers/cognition",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://exa.ai/customers/stackai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://exa.ai/customers/firefox",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://exa.ai/customers/hubspot",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://exa.ai/customers/revolut",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://exa.ai/customers/11x",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://exa.ai/customers/monday",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://exa.ai/docs/search/data/companies-people",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://exa.ai/docs/admin/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://exa.ai/docs/websets/pricing",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://exa.ai/_next/image?url=%2Fimages%2Fsquares%2Fpartners%2Farcade.png&w=3840&q=75",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://exa.ai/_next/image?url=%2Fimages%2Fsquares%2Fpartners%2Fcartesia2.png&w=3840&q=75",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://exa.ai/_next/image?url=%2Fimages%2Fsquares%2Fpartners%2Fexa.png&w=3840&q=75",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://exa.ai/_next/image?url=%2Fimages%2Fsquares%2Fpartners%2Fexa4.png&w=3840&q=75",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.exa-corp.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://exawizards.com/archives/33352/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mcframe.com/partner/exa.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intra-mart.jp/partner/item_205",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://exawizards.com/exabase/gpt/agent/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digital-business.exa-corp.co.jp/solutions/portal.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000248.000010609.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exa-corp.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinaxis.com/en/partners/exa-corporation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://exa-japan.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exa-corp.co.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/exajapan/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963upeHJCSYZIt9OMmLcsuTeX7nnYFtiyB7UxJtKnv3dc5yy8Tek",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flexwareinnovation.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://insights.rstartec.com/eight-ai-case-studies-demonstrate-the-potential-of-ai-in-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cloudcampaign.com/smm-tips/best-white-label-saas-companies-to-partner-with",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/exa.ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Exa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mediacopilot.ai/exa-2-2-billion-valuation-who-pays-content/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/y-combinator_exa-has-raised-85m-in-series-b-funding-activity-7369036498198782006-LDHh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/tk108_/n/na718ca2ff7f1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tohoku_itako_661/n/na16ec3d9abca",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gen_ai/n/nb3187c94332d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yasuda_forceai/n/nb919ef247e50?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ExaAILabs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ExaAILabs/status/2066946215250690228",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ExaAILabs/with_replies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/exa-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pulse/inside-exa-22b-company-thats-grown-10x-3-years-straight-power-search-3twjc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/exa-corporation",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/exa-capital",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/EXAthrashofficial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/EXA-Sports-61574873891460/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fb-answers/evaluate-the-ai-infrastructure-company-exa-on-enterprise-ai-agent-infrastructure/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/exaarcadia/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ExaWizards/status/2018670857284182346",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/hashtag/ExaEnterpriseAI",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ExaAILabs/status/2066946215250690228",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Exa 日本 導入",
+   "results": [
+    "https://www.exa-corp.co.jp/",
+    "https://exawizards.com/archives/33352/",
+    "https://www.mcframe.com/partner/exa.html",
+    "https://www.intra-mart.jp/partner/item_205",
+    "https://medicaltech-news.com/management/3773/",
+    "https://www.ndensan.co.jp/information/3149.html",
+    "https://prtimes.jp/main/html/rd/p/000000295.000030192.html",
+    "https://www.jpc-net.jp/column/detail/006877.html",
+    "https://enterprisezine.jp/news/detail/25516",
+    "https://genbajapan.com/companies/exa"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Exa 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://exawizards.com/exabase/gpt/agent/",
+    "https://digital-business.exa-corp.co.jp/solutions/portal.html",
+    "https://prtimes.jp/main/html/rd/p/000000248.000010609.html",
+    "https://www.exa-corp.co.jp/",
+    "https://www.exa11.co.jp/",
+    "https://www.exa-group.co.jp/",
+    "https://www.digima-japan.com/company/eisnetwork/",
+    "https://www.exa-int.co.jp/",
+    "https://exasys.jp/",
+    "https://ja.wikipedia.org/wiki/エクシオグループ"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Exa Japan",
+   "results": [
+    "https://www.kinaxis.com/en/partners/exa-corporation",
+    "https://exa-japan.jp/",
+    "https://www.exa-corp.co.jp/en/index.html",
+    "https://www.atengineer.com/pr/exajapan/company",
+    "https://en.wikipedia.org/wiki/Exa_Corporation",
+    "https://www.3ds.com/partners/partner-details/100000000001344_EXA_CORP",
+    "https://www.bloomberg.com/profile/company/EXACPZ:JP",
+    "https://www.exa-corp.co.jp/company/profile.html",
+    "https://www.erpresearch.com/sap-partners/exa-corporation",
+    "https://www.exa-corp.co.jp/en/companyprofile.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Exa manufacturing customer case study",
+   "results": [
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963upeHJCSYZIt9OMmLcsuTeX7nnYFtiyB7UxJtKnv3dc5yy8Tek",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://insights.rstartec.com/eight-ai-case-studies-demonstrate-the-potential-of-ai-in-manufacturing",
+    "https://c3.ai/customers",
+    "https://red27creative.com/manufacturing-case-studies",
+    "https://www.nice.com/blog/4-case-studies-that-prove-the-value-of-using-the-best-customer-experience-software",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://www.atscale.com/resources/type/case-study/",
+    "https://exa.ai/customers"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Exa white label OR reseller OR partner program",
+   "results": [
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.cloudcampaign.com/smm-tips/best-white-label-saas-companies-to-partner-with",
+    "https://www.agentz.ai/partners",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://content.platfio.com/blog/software-reseller-programs-worth-joining-2026",
+    "https://www.intermedia.com/resellers",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Exa founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/exa.ai",
+    "https://growjo.com/company/Exa",
+    "https://mediacopilot.ai/exa-2-2-billion-valuation-who-pays-content/",
+    "https://www.linkedin.com/posts/y-combinator_exa-has-raised-85m-in-series-b-funding-activity-7369036498198782006-LDHh",
+    "https://exa.ai/blog/announcing-series-c",
+    "https://tracxn.com/d/companies/exa/__fZ_N6xE6vB5WnR3ARRU3JhgS7LyruPQ57Prjmyqg37w",
+    "https://www.linkedin.com/posts/exa-ai_were-excited-to-announce-exa-raised-an-85m-activity-7369033079744536578-kvkH",
+    "https://dealroom.co/news/162184-exa-hits-100m-in-annualized-revenue-growing-10x-a-year/",
+    "https://www.crunchbase.com/organization/exa-1b30",
+    "https://compworth.com/company/exa"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com Exa",
+   "results": [
+    "https://note.com/tk108_/n/na718ca2ff7f1",
+    "https://note.com/tohoku_itako_661/n/na16ec3d9abca",
+    "https://note.com/gen_ai/n/nb3187c94332d",
+    "https://note.com/yasuda_forceai/n/nb919ef247e50?hl=en",
+    "https://note.com/gtminami/n/n149cf81ed6dc",
+    "https://note.com/npaka/n/n1d86b2196515?hl=en",
+    "https://note.com/chaen_channel/n/n9ba825bfdc6a",
+    "https://note.com/hmtsjp/n/n1a1920e3e7e1",
+    "https://note.com/exawizards",
+    "https://note.com/ai_curator/n/n281e98b90e69?hl=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com Exa",
+   "results": [
+    "https://x.com/ExaAILabs",
+    "https://x.com/WilliamBryk",
+    "https://x.com/ExaAILabs/status/2066946215250690228",
+    "https://x.com/ExaAILabs/with_replies",
+    "https://x.com/jeffzwang",
+    "https://x.com/exainfra",
+    "https://x.com/i/trending/1977782160234049992",
+    "https://x.com/ExaAILabs/highlights",
+    "https://x.com/ExaAILabs/status/2069842203577651283"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com Exa",
+   "results": [
+    "https://www.linkedin.com/company/exa-ai",
+    "https://www.linkedin.com/pulse/inside-exa-22b-company-thats-grown-10x-3-years-straight-power-search-3twjc",
+    "https://www.linkedin.com/company/exa-corporation",
+    "https://www.linkedin.com/company/exa-capital",
+    "https://sg.linkedin.com/jobs/view/people-operations-generalist-at-exa-4428198485",
+    "https://www.linkedin.com/company/exalabssas/",
+    "https://www.linkedin.com/products/exa-ag-exa-otp-operational-transfer-pricing/",
+    "https://www.linkedin.com/posts/william-bryk_exa-is-now-one-of-the-largest-indexes-in-activity-7490113674062311424-RtA9",
+    "https://www.linkedin.com/company/exa1",
+    "https://in.linkedin.com/company/exa-ag"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Exa",
+   "results": [
+    "https://www.facebook.com/EXAthrashofficial/",
+    "https://www.facebook.com/p/EXA-Sports-61574873891460/",
+    "https://www.facebook.com/fb-answers/evaluate-the-ai-infrastructure-company-exa-on-enterprise-ai-agent-infrastructure/",
+    "https://www.facebook.com/groups/exaarcadia/",
+    "https://www.facebook.com/fb-answers/what-is-exa-ai-used-for/",
+    "https://www.facebook.com/konicaminoltahealthcareamericas/videos/exa-pacsris-is-an-integrated-single-database-solution-designed-natively-together/1617983936569631/",
+    "https://www.facebook.com/theexaclub/",
+    "https://www.facebook.com/exacheer/",
+    "https://www.facebook.com/ZoomInformation/posts/zoominfo-now-has-a-native-integration-with-exa-the-search-api-for-ai-agentsif-yo/1556624676496486/",
+    "https://www.facebook.com/exafm/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Exa note 社長",
+   "results": [
+    "https://note.exawizards.com/n/n700a09cbbdf0",
+    "https://x.com/ExaWizards/status/2018670857284182346",
+    "https://note.com/hashtag/ExaEnterpriseAI",
+    "https://note.com/raditz21/n/n218b086bcc8a",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://note.com/exa_pf_note",
+    "https://www.exa-corp.co.jp/news/004587.html",
+    "https://note.exawizards.com/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://jp.linkedin.com/in/yuta-hayashi0104"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Exa X 投稿",
+   "results": [
+    "https://chatgpt-lab.com/n/n1168c86f88b8",
+    "https://x.com/ExaAILabs/status/2066946215250690228",
+    "https://exa.ai/docs/get-started/agent-skills/exa-contents",
+    "https://exa.ai/demos",
+    "https://claude-media.com/articles/exa-mcp-server-claude",
+    "https://note.com/odayakanushi/n/n5a4228414cbf",
+    "https://cursor.com/marketplace/exa",
+    "https://mcpservers.org/ja/servers/exa-labs/exa-mcp-server",
+    "https://exa.ai/docs/integrations/chatgpt-codex",
+    "https://exa.ai/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式16頁／PDF・画像4件／外部42頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式16頁／PDF・画像4件／外部42頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式16頁／PDF・画像4件／外部42頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式16頁／PDF・画像4件／外部42頁・検索12回）"
+ }
+}

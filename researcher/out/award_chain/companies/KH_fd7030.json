@@ -1,0 +1,1775 @@
+{
+ "name": "KH",
+ "aliases": [],
+ "context": "東京都・資本金885500万円・東京都 ものづくり企業データベース",
+ "researched_at": "2026-12-01T05:07:03.502532+00:00",
+ "official_url": "https://www.khneochem.co.jp/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：2010年12月8日（前身の協和油化（株）は1966年11月設立）",
+    "url": "https://www.khneochem.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "label": "設立",
+    "value": "設立：2010年12月",
+    "url": "https://www.wanbishi.co.jp/datasolution/case/dxai-ocr.html",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "863名（連結、2025年12月末現在） 組織図を見る",
+    "url": "https://www.khneochem.co.jp/company/outline/",
+    "pass": 1
+   }
+  ],
+  "資本金": [
+   {
+    "label": "資本金",
+    "value": "8,855百万円（2025年12月末現在）",
+    "url": "https://www.khneochem.co.jp/company/outline/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "各種石油化学製品の研究・製造・販売",
+    "url": "https://www.khneochem.co.jp/company/outline/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "〒103-0022 東京都中央区日本橋室町二丁目３番１号 室町古河三井ビルディング　13階 TEL: 03-3510-3550 FAX: 03-3510-3571 地図を見る",
+    "url": "https://www.khneochem.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "東京都中央区日本橋室町2-3-1",
+    "url": "https://www.wanbishi.co.jp/datasolution/case/dxai-ocr.html",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "資本金・株主": [
+   {
+    "quote": "当社子会社における個人情報の漏えいまたはそのおそれに関するお知らせ(続報）",
+    "url": "https://www.khneochem.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社子会社サーバーへの不正アクセスに関するお知らせ",
+    "url": "https://www.khneochem.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株主及び投資家の皆様へ向けて、投資判断に必要な各種情報をご提供しています",
+    "url": "https://www.khneochem.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "協和油化（株）設立（協和発酵工業（株）の化学品製造子会社",
+    "url": "https://www.khneochem.co.jp/company/outline/history/",
+    "pass": 1
+   },
+   {
+    "quote": "日本オキソコール（株）設立（協和発酵工業（株）の化学品製造子会社）千葉・四日市の二工場体制となる",
+    "url": "https://www.khneochem.co.jp/company/outline/history/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、株主・投資家の皆様との建設的な対話に努め、財務情報・非財務情報を適正に管理し、適時・適切に情報開示を行います",
+    "url": "https://www.khneochem.co.jp/company/philosophy/principles/compliance.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社基陽 子会社、製造部門 有限会社安琳は2021年1月18日『ホワイト企業大賞 特別賞』を受賞いたしました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "当社グループ（当社及び当社の関係会社）は、当社（ＫＨネオケム株式会社）、子会社４社及び関連会社１社（2025年12月31日現在）により構成されており、各種石油化学製品の製造・販売を主たる業務としています",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "黒金化成㈱の子会社として健康食品原料、医薬原料、工業薬品等の販売を行っています",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "※１ 非連結子会社で持分法非適用会社",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "それらの結果、当連結会計年度の当社グループの売上高は1,150億98百万円（前連結会計年度比3.9%減）、営業利益は112億48百万円（同7.8%減）、経常利益は107億93百万円（同10.5%減）、親会社株主に帰属する当期純利益は77億99百万円（同6.7%減）となりました",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "半導体市場において生成AI向けなどの需要好調が続くなか、当社高純度溶剤の販売が増加し、子会社の最先端半導体材料も堅調に推移しました",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "これは主に、自己株式の取得50億54百万円及び剰余金の配当35億42百万円により減少しましたが、親会社株主に帰属する当期純利益が77億99百万円並びにその他有価証券評価差額金が８億80百万円及び退職給付に係る調整累計額が４億89百万円増加したことによるものであります",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "当連結会計年度の当社グループの売上高は1,150億98百万円（前連結会計年度比3.9%減）、営業利益は112億48百万円（同7.8%減）、経常利益は107億93百万円（同10.5%減）、親会社株主に帰属する当期純利益は77億99百万円（同6.7%減）となり、前連結会計年度に比べ減収減益となりました",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "このうち、有利子負債による資金調達につきましては、運転資金を主に短期借入金及びコマーシャル・ペーパーにより、設備投資などのための長期資金を主に長期借入金及び社債により、それぞれ調達しております",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "上場企業の決算発表日程や株主総会の日程を事前に確認することができます",
+    "url": "https://www.nikkei.com/nkd/company/kessan/?scode=4189",
+    "pass": 3
+   },
+   {
+    "quote": "総額約19億円のシリーズBラウンド資金調達完了のお知らせ - Gojo & Company, Inc.",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   },
+   {
+    "quote": "総額約19億円のシリーズBラウンド資金調達完了のお知らせ",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   },
+   {
+    "quote": "JAFCO株式会社（以下「JAFCO」）が五常・アンド・カンパニー株式会社（以下「五常」）の第三者割当増資に応じ、新たに株主として加わります",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   },
+   {
+    "quote": "本件をもってシリーズBラウンドの資金調達は完了し、本ラウンドの総額は約19億円となりました",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   },
+   {
+    "quote": "資金は主に、既存子会社及び新規事業開発を含む、マイクロファイナンス機関へ投資する予定です",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   },
+   {
+    "quote": "東京証券取引所に上場しているJAFCOは、ジャフコは、ベンチャー投資およびバイアウト投資に特化したファンドで、「新事業の創造にコミットし、ともに未来を切り開く」をミッションとしており、世の中に必要とされる新しい技術・サービスを発掘し、それを起業家とともに事業化し、よりよい社会を実現することを使命としています",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   },
+   {
+    "quote": "また、来年にはシリーズCラウンドの資金調達を予定しています",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   },
+   {
+    "quote": "100.0%（連結子会社）（2026年7月時点）",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   },
+   {
+    "quote": "慶應義塾大学政策・メディア研究科委員、上場企業を含む複数のスタートアップの社外役員を兼務",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   },
+   {
+    "quote": "IPO準備の責任者として同社を東証マザーズ上場に導き、執行役員CFOに就任",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   },
+   {
+    "quote": "コーポレート部門の立ち上げ、累計85億円強の資本調達、米国子会社の設立、採用・人事・組織開発等を担当したのち執行役員 財務担当に就任",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   },
+   {
+    "quote": "グループ経営、資金調達、投資など全般に従事している",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   },
+   {
+    "quote": "99.7%（連結子会社）（2026年3月時点）",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   },
+   {
+    "quote": "97.0%（連結子会社）（2026年3月時点）",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   },
+   {
+    "quote": "100.0%（連結子会社）（2026年3月時点）",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   },
+   {
+    "quote": "97.1%（連結子会社）（2026年3月時点）",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   },
+   {
+    "quote": "70.7%（連結子会社）（2026年1月時点）",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   },
+   {
+    "quote": ": 顧客が EDINET DB に登録されてる上場社の場合、企業ページへ内部リンク (リンク先で逆方向の取引関係も追える)",
+    "url": "https://edinetdb.jp/company/E32642/main-customers",
+    "pass": 3
+   }
+  ],
+  "売上の柱（何で稼ぐか）": [
+   {
+    "quote": "基幹技術であるオキソ反応やエステル、グリコールエーテル製造技術を通して、高品質かつ様々な特性を有するアルコール群や、含酸素系溶剤群を世界の市場に供給しています",
+    "url": "https://www.khneochem.co.jp/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "国内では、わたしたちにしか製造できない製品があります",
+    "url": "https://www.khneochem.co.jp/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "世界有数の製造設備を有し、高度な技術力で製品を製造する工場をご紹介します",
+    "url": "https://www.khneochem.co.jp/company/network/",
+    "pass": 1
+   },
+   {
+    "quote": "革新的な技術開発や製品の品質向上に向けた研究拠点をご紹介します",
+    "url": "https://www.khneochem.co.jp/company/network/",
+    "pass": 1
+   },
+   {
+    "quote": "大協和石油化学（株）四日市工場午起製造所完成",
+    "url": "https://www.khneochem.co.jp/company/outline/history/",
+    "pass": 1
+   },
+   {
+    "quote": "協和油化（株）設立（協和発酵工業（株）の化学品製造子会社",
+    "url": "https://www.khneochem.co.jp/company/outline/history/",
+    "pass": 1
+   },
+   {
+    "quote": "日本オキソコール（株）設立（協和発酵工業（株）の化学品製造子会社）千葉・四日市の二工場体制となる",
+    "url": "https://www.khneochem.co.jp/company/outline/history/",
+    "pass": 1
+   },
+   {
+    "quote": "通産大臣表彰（高圧ガス保安表彰：午起製造所）受賞",
+    "url": "https://www.khneochem.co.jp/company/outline/history/",
+    "pass": 1
+   },
+   {
+    "quote": "四日市工場が無災害記録の業種別最長記録を樹立（有機化学工業製品製造業）",
+    "url": "https://www.khneochem.co.jp/company/outline/history/",
+    "pass": 1
+   },
+   {
+    "quote": "四日市工場が業種別無災害最長記録を更新（有機化学工業製品製造業）",
+    "url": "https://www.khneochem.co.jp/company/outline/history/",
+    "pass": 1
+   },
+   {
+    "quote": "不動産の販売、仲介、管理、不動産開発事業、トリートメントサウナSteaaMs.の運営",
+    "url": "https://k-h.co/company/",
+    "pass": 3
+   },
+   {
+    "quote": "ＫＨ株式会社は、人材派遣を中心に企業と働く人をつなぐ総合サービスを提供することを目的として設立いたしました",
+    "url": "https://www.kh-jp.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "当社はこれまで、多様な企業ニーズに応える派遣業務の実績を重ね、派遣スタッフの募集、派遣先企業の開拓、派遣社員のキャリア支援などを通じて、企業と人材双方の成長に貢献してまいりました",
+    "url": "https://www.kh-jp.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "また、業務請負や中古車・ブランド品の買取・販売など、多岐にわたる事業を展開し、幅広い分野で信頼されるサービスを提供しています",
+    "url": "https://www.kh-jp.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "KH NEWS 357（2026年6月号） お客様から よくいただくご質問と 新製品のご紹介、労働安全衛生展のご案内",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "KH NEWS 353（2026年2月号） 業界最軽量の女性専用フルハーネスをご紹介します！",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "KH NEWS 351（2025年12月号） 今年もありがとうございました！ KH人気のシリーズを一気にご紹介！",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "KH NEWS 350（2025年11月号） 国土交通省 新技術登録 ハーネスの詳細をご紹介します",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "KH NEWS 345（2025年06月号） 『 あなたにエールを！ 青空に映える工具袋のご紹介！ 』",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "KH NEWS 344（2025年05月号） 『 動きやすいハーネスのご紹介！ 』",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "KH NEWS 336 女性用ハーネス プロミネをご紹介します",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "【重要なお知らせ】フリマアプリ等を含む、弊社製品の中古品の販売について",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "【スタッフブログ】人気の腰袋フムヘムシリーズのご紹介",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社基陽 子会社、製造部門 有限会社安琳は2021年1月18日『ホワイト企業大賞 特別賞』を受賞いたしました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "【スタッフブログ】女性専用フルハーネス「ノングラ」のご紹介",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "【スタッフブログ更新】厚生労働省『過重労働解消のためのセミナー』「 新しい時代に、人々が求めている職場とは？」 にて株式会社 基陽が取組事例に紹介されました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "【スタッフブログ】ふるさと納税で人気の商品ＴＯＰ3をご紹介",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "新規格対応の墜落制止用器具を動画でご紹介します",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "「日刊工業新聞」で藤田尊子著『ミスを成果に変える』を紹介いただきました！",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "兵庫県男女共同参画ニュースに弊社が紹介されました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "神戸新聞 「雪下ろし用命綱 販売強化」について掲載",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "神戸新聞「女性が輝く理想の職場」に紹介されました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "産経新聞「明るく、元気に、前向きに！ＷＬＢ進める『ええ会社』」に紹介されました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "フルハーネスやランヤード、腰ベルトなどの墜落制止用器具をご紹介するページです",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "素材に適した縫製で丈夫に仕上げている、KHの腰袋/工具袋 をご紹介いたします",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "細部にまでこだわった製品をご紹介いたします",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "こちらでは、当社の取り組みについてご紹介いたします",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "KHネオケム【4189】の事業内容 - キタイシホン",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "※セグメントの売上や利益は、企業毎にその定義が異なる場合があります",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "単一セグメントの企業の場合は、連結（あるいは単体）の売上と営業利益を反映しています",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "当社グループ（当社及び当社の関係会社）は、当社（ＫＨネオケム株式会社）、子会社４社及び関連会社１社（2025年12月31日現在）により構成されており、各種石油化学製品の製造・販売を主たる業務としています",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "オキソ技術とはオレフィン（注１）とオキソガス（注２）を原料にアルデヒド（注３）を製造する技術です",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "当社グループの事業分野は、「機能性材料」「電子材料」「基礎化学品」の３分野であり、各事業分野の事業内容は以下のとおりです",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "エアコンや冷凍庫等に使用される冷凍機油（注７）の原料、化粧品原料等に用いられる特殊ジオール（注８）等を製造し、販売しています",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "液晶ディスプレイや半導体、フォトレジスト（注10）の製造に使用される高純度溶剤を製造し、販売しています",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "・液晶ディスプレイやＣＰＵ・メモリー等の半導体の製造プロセスには、非常に高純度の溶剤が必要とされています",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "自動車や住宅など様々な産業で使用される溶剤、可塑剤原料、樹脂原料等を製造し、販売しています",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "グループの中核会社として、各種石油化学製品の研究、製造、販売を行っています",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "電子情報分野、医療分野向け高機能有機材料等の受託製造、販売を行っています",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "黒金化成㈱の子会社として健康食品原料、医薬原料、工業薬品等の販売を行っています",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "三菱ケミカル㈱との合弁により設立し、各種可塑剤の製造及び販売を行っています",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "当社が製造・販売する化学品等の米国等における輸出入、販売、開発及び市場調査を行っています",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "当社が製造する化学品等の中国等における輸出入、販売及び市場調査を行っています",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "それらの結果、当連結会計年度の当社グループの売上高は1,150億98百万円（前連結会計年度比3.9%減）、営業利益は112億48百万円（同7.8%減）、経常利益は107億93百万円（同10.5%減）、親会社株主に帰属する当期純利益は77億99百万円（同6.7%減）となりました",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "当社は冷凍機油原料の設備増強を活かした拡販に取り組み、また化粧品原料に関しても国内を中心に高品質グレード品の販売が伸長しました",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "その結果、売上高は566億86百万円（前連結会計年度比1.5％増）、営業利益は減価償却費負担増により109億31百万円（同1.2％減）となりました",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "半導体市場において生成AI向けなどの需要好調が続くなか、当社高純度溶剤の販売が増加し、子会社の最先端半導体材料も堅調に推移しました",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "その結果、売上高は123億９百万円（前連結会計年度比2.9％増）、営業利益は26億81百万円（同11.4％増）となりました",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "その結果、売上高は453億74百万円（前連結会計年度比11.4％減）、営業利益は９億16百万円（同53.5％減）となりました",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "売上高は７億27百万円（前連結会計年度比0.8％減）、営業利益は1億29百万円（同106.9％増）となりました",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   }
+  ],
+  "客の産業（導入事例・取引先）": [
+   {
+    "quote": "”を企業使命とし、様々な産業分野に特色ある高品質な製品を提供する化学素材メーカーです",
+    "url": "https://www.khneochem.co.jp/company/message/",
+    "pass": 1
+   },
+   {
+    "quote": "また、石油化学メーカーとして、当社は安全を最優先課題とし、工場設備の維持・更新といったハード面での対策と、従業員による安全点検や教育実施といったソフト面からの対応を、引き続き進めてまいります",
+    "url": "https://www.khneochem.co.jp/company/message/",
+    "pass": 1
+   },
+   {
+    "quote": "世界有数の製造設備を有し、高度な技術力で製品を製造する工場をご紹介します",
+    "url": "https://www.khneochem.co.jp/company/network/",
+    "pass": 1
+   },
+   {
+    "quote": "大協和石油化学（株）四日市工場午起製造所完成",
+    "url": "https://www.khneochem.co.jp/company/outline/history/",
+    "pass": 1
+   },
+   {
+    "quote": "日本オキソコール（株）設立（協和発酵工業（株）の化学品製造子会社）千葉・四日市の二工場体制となる",
+    "url": "https://www.khneochem.co.jp/company/outline/history/",
+    "pass": 1
+   },
+   {
+    "quote": "四日市工場 エネルギー管理優良工場として通商産業（現経済産業） 大臣賞受賞",
+    "url": "https://www.khneochem.co.jp/company/outline/history/",
+    "pass": 1
+   },
+   {
+    "quote": "千葉工場ISO9002認証取得",
+    "url": "https://www.khneochem.co.jp/company/outline/history/",
+    "pass": 1
+   },
+   {
+    "quote": "四日市工場ISO9002認証取得",
+    "url": "https://www.khneochem.co.jp/company/outline/history/",
+    "pass": 1
+   },
+   {
+    "quote": "四日市工場、千葉工場ISO14001認証取得",
+    "url": "https://www.khneochem.co.jp/company/outline/history/",
+    "pass": 1
+   },
+   {
+    "quote": "四日市工場が無災害記録の業種別最長記録を樹立（有機化学工業製品製造業）",
+    "url": "https://www.khneochem.co.jp/company/outline/history/",
+    "pass": 1
+   },
+   {
+    "quote": "四日市工場、千葉工場ISO9002の認証を2000年版ISO9001に切り替え",
+    "url": "https://www.khneochem.co.jp/company/outline/history/",
+    "pass": 1
+   },
+   {
+    "quote": "千葉工場が「海の日」海事関係功労者 国土交通大臣表彰受賞",
+    "url": "https://www.khneochem.co.jp/company/outline/history/",
+    "pass": 1
+   },
+   {
+    "quote": "四日市工場が業種別無災害最長記録を更新（有機化学工業製品製造業）",
+    "url": "https://www.khneochem.co.jp/company/outline/history/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、株主・投資家の皆様との建設的な対話に努め、財務情報・非財務情報を適正に管理し、適時・適切に情報開示を行います",
+    "url": "https://www.khneochem.co.jp/company/philosophy/principles/compliance.html",
+    "pass": 1
+   },
+   {
+    "quote": "不動産の販売、仲介、管理、不動産開発事業、トリートメントサウナSteaaMs.の運営",
+    "url": "https://k-h.co/company/",
+    "pass": 3
+   },
+   {
+    "quote": "マーケティング × 不動産で、",
+    "url": "https://k-h.co/company/",
+    "pass": 3
+   },
+   {
+    "quote": "私がこの事業を立ち上げた原点は、「不動産という商品を使って、もっと面白いことができるはずだ」というシンプルな好奇心でした",
+    "url": "https://k-h.co/company/",
+    "pass": 3
+   },
+   {
+    "quote": "そのプロセスで学んだのは、徹底的に顧客視点に立ち、磨き上げることで、事業価値は何倍にも「最大化」できるという事実です",
+    "url": "https://k-h.co/company/",
+    "pass": 3
+   },
+   {
+    "quote": "この経験は、現在の不動産事業にも色濃く反映されています",
+    "url": "https://k-h.co/company/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の不動産業界には、まだ「安く仕入れて流すだけ」の商習慣が残っています",
+    "url": "https://k-h.co/company/",
+    "pass": 3
+   },
+   {
+    "quote": "KH 株式会社基陽|フルハーネス・工具袋・工具のメーカー",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "KH 株式会社基陽 フルハーネス・工具袋・工具のメーカー",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "【メディア掲載】日刊建設産業新聞に新商品ノングラフルハーネスが掲載されました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "【メディア掲載】日刊建設産業新聞にて『ホワイト企業大賞特別賞受賞』の記事が掲載されました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "【スタッフブログ】 新規格ランヤードをご購入されたお客様の声",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "【スタッフブログ更新】地域の中学校で講演をしてきました！",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "【スタッフブログ更新】『建設業は、社会貢献です",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "【日刊建設タイムズ】安全講習会の記事が掲載されました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "日刊建設産業新聞に「スカイツリーからの落下をVR体験」として掲載されました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "日刊建設産業新聞に「ハーネス忍者羽ノ助」四コマ漫画が掲載されました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "日刊建設産業新聞に基陽のキャンペーンが掲載されました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "日刊建設産業新聞に「越後雪かき道場総務大臣賞受賞」が掲載されました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "日刊建設産業新聞に「越後雪かき道場」総務大臣賞受賞記事が掲載されました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "日刊建設通信新聞に「伸縮する安全帯、動きやすいじゃばら式製品開発」が掲載されました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "日刊建設産業新聞に「伸縮するハーネス安全帯」が掲載されました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "内閣府主催「女性のチャレンジ賞」の受賞が日刊建設産業新聞に掲載されました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "日経ビジネスオンラインにて「建設女子を応援する『かわいい現場グッズ』」で掲載されました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "日刊建設産業新聞にキティの安全帯が掲載されました！",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "ダイヤモンドメディアオンラインにて『“建設女子”を応援！キティ工具袋がヒット！』が掲載されました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "日経トレンディネット「建設女子の招き猫となれ キティの工具袋に秘めた思い」で掲載されました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "当社グループは1970年にオキソ技術によるアルデヒドの大量生産を開始して以来、アルデヒドを原料にアルコールや脂肪酸（注４）などの生産品目を拡充し、溶剤（注５）や可塑剤（注６）原料、機能性材料等の多様な製品群を国内外の顧客へ供給しています",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "電子情報分野、医療分野向け高機能有機材料等の受託製造、販売を行っています",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "一方で、継続する物価高騰に加え、中国の景気停滞や米国の政策動向、地政学リスクの高まりなどが、わが国の景気を下押しするリスクとなっており、物価や金融資本市場の動向も含め、依然として先行き不透明な状況が続いております",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "これは主に、棚卸資産が35億57百万円増加しましたが、受取手形、売掛金及び契約資産が44億60百万円、現金及び預金が４億39百万円、その他が７億70百万円それぞれ減少したことによるものであります",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "これは主に、法人税等の支払額35億61百万円、棚卸資産の増加額35億51百万円により資金が減少しましたが、税金等調整前当期純利益107億93百万円、減価償却費61億99百万円、売上債権の減少額44億55百万円により資金が増加したことによるものであります",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "（注）売上高は顧客の所在地を基礎とし、国又は地域に分類しております",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "３．主要な顧客ごとの情報",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "例えば、エネルギー利用の見える化システム、宇宙のゴミを除去する人工衛星、モノや情報のシェアリングサービス、AIやビッグデータを活用した医療支援、コミュニケーションを促進するプラットフォーム、生活に彩りを添えるゲームなどのエンターテイメントなどです",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   },
+   {
+    "quote": "五常・アンド・カンパニーは2014年7月の創業以降順調に事業は成長し、現在ではアジア4カ国でマイクロクレジットを中心とした金融サービスを提供しています",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   },
+   {
+    "quote": "2030年までに民間版の世界銀行となり、1億人以上の顧客に金融サービスを提供し、金融アクセスを人類にとって当たり前のものにすることをミッションに掲げています",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   },
+   {
+    "quote": "資本市場、リスク管理、およびストラクチャードファイナンス分野において30年の経験を持ち、過去15年間はインドの金融包摂分野に注力",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   },
+   {
+    "quote": "金融の力を活用した良い社会の実現に対する知識と献身が評価され、インド政府によって設置された様々な高権限委員会のメンバーも務めた",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   },
+   {
+    "quote": "また世界銀行、シカゴ・マーカンタイル取引所（CME）、インド財務省、NSEITなどの機関のコンサルティング業務に携わった経験も持つ",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   },
+   {
+    "quote": "従来の金融機関によって取り残されてきた人々を対象とした債務市場の創出と発展において、革新的で先駆的な取り組みを通じてインドに多大な貢献を果たす",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   },
+   {
+    "quote": "またNorthern Arc Groupの副会長も務め、インドの銀行サービスを受けていない法人を投資家と結びつけている",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   },
+   {
+    "quote": "にインドの金融市場およびインパクト投資の分野で指導的な人物として認識されている",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   },
+   {
+    "quote": "近年は、急成長中のグローバルWeb 3金融サービス企業のシニアエグゼクティブとしても活躍",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   },
+   {
+    "quote": "ボスニア難民として送金や金融アクセスに関する課題に直面した経験が、後に金融包摂やデジタル金融、また広範な社会問題に対する強い関心を抱くきっかけとなった",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   },
+   {
+    "quote": "それ以前は、ビル＆メリンダ・ゲイツ財団の貧困層向け金融サービスプログラムの副ディレクター、CGAPのテクノロジープログラムのシニアアドバイザー、ボーダフォン・グループのグローバルビジネス戦略ディレクター、DoCoMo interTouchのマーケティングおよびアカウントマネジメント担当エグゼクティブVP、インテルキャピタルのヨーロッパにおける通信投資担当シニアマネージャーなどを歴任",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   },
+   {
+    "quote": "ヤマハ株式会社入社前には、プルデンシャル・ファイナンシャル、ステート・ストリート信託銀行、シグナ・コーポレーション、エース・リミテッドなどのグローバル大手金融機関各社でシニア法務担当者を歴任",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   }
+  ],
+  "表彰・認定の記録": [
+   {
+    "quote": "四日市工場 エネルギー管理優良工場として通商産業（現経済産業） 大臣賞受賞",
+    "url": "https://www.khneochem.co.jp/company/outline/history/",
+    "pass": 1
+   },
+   {
+    "quote": "通産大臣表彰（高圧ガス保安表彰：午起製造所）受賞",
+    "url": "https://www.khneochem.co.jp/company/outline/history/",
+    "pass": 1
+   },
+   {
+    "quote": "千葉工場が「海の日」海事関係功労者 国土交通大臣表彰受賞",
+    "url": "https://www.khneochem.co.jp/company/outline/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Forbes 30 under 30 ASIA 2021 (アジアを代表する30歳未満の30人) Enterprise Technology 部門受賞",
+    "url": "https://k-h.co/company/",
+    "pass": 3
+   },
+   {
+    "quote": "プレスリリース【4月10日 女性の日】株式会社 基陽 地域初、ミモザ企業認定4年継続",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "ホワイト企業大賞 『 継続賞 』 受賞致しました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "【スタッフブログ】1月14日にホワイト企業大賞特別賞『命を守り、つなぎ、広げる経営賞』を受賞しました！",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "【受賞】女性用フルハーネス「ノングラプロミネ」がグッドデザイン賞を受賞しました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "ホワイト企業大賞 特別賞を受賞致しました！",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "【メディア掲載】神戸新聞に『ホワイト企業大賞特別賞受賞』の記事が掲載されました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "【メディア掲載】日刊建設産業新聞にて『ホワイト企業大賞特別賞受賞』の記事が掲載されました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "【スタッフブログ】1月17日に『 ホワイト企業 大賞特別賞 助け合い社風賞』を受賞しました！",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社基陽 子会社、製造部門 有限会社安琳は2021年1月18日『ホワイト企業大賞 特別賞』を受賞いたしました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "「ひょうご新商品調達認定制度」認定商品カタログ掲載",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "【スタッフブログ更新】『 人間力を上げよう！ ・・社内表彰を行ないました・・ 基陽 総務より -2-2 』",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "【スタッフブログ更新】『 人間力を上げよう！ ・・社内表彰を行ないました・・ 基陽 総務より 1-2 』",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "【志在千里（社長ブログ）更新】ホワイト企業大賞特別賞 縁と絆の経営賞 受賞 ②",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "【志在千里(社長ブログ) 更新】『ホワイト企業大賞 特別賞 縁と絆の経営賞』を 受賞しました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "【スタッフブログ更新】『ホワイト企業大賞特別賞 縁と絆の経営賞 受賞』",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "ホワイト企業大賞にて特別賞「縁と絆の経営賞」を受賞しました！",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "「健康経営優良法人2019」の認定を受けました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "『ひょうご新商品調達認定制度』認定商品カタログ（第12回、13回、14回）に、 第14回認定商品として「じゃばらストレッチハーネス」が掲載されました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "内閣府主催「女性のチャレンジ賞」の受賞が神戸新聞に掲載されました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "「ひょうご新商品調達認定制度」の認定を受けました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "第５回ホワイト企業大賞 特別賞「愛あるモノづくり経営賞」受賞！",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "「越後雪かき道場」平成30年防災功労者内閣総理大臣表彰受賞！",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "『ひょうご新商品調達認定制度』認定商品カタログに掲載されました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "神戸新聞に「ホワイト表彰で特別賞」として掲載されました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "ホワイト企業「人間愛経営賞」を受賞しました",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "また、Global Ethics Officerとして携わったプルデンシャル・ファイナンシャルは、2015年に初めて「世界で最も倫理的な企業」の1つに認定され、その後複数回にわたり認定を受ける",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   },
+   {
+    "quote": "日本証券アナリスト協会認定アナリスト(CMA)",
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "pass": 3
+   },
+   {
+    "quote": "選定にあたっては、セキュリティ面、AI-OCRの読み取り精度、コストを重視し、複数社と比較検討を実施",
+    "url": "https://www.wanbishi.co.jp/datasolution/case/dxai-ocr.html",
+    "pass": 3
+   },
+   {
+    "quote": "他社と比較した際に、読み取り精度とコストのバランスが優れていたのも選定理由として大きかった",
+    "url": "https://www.wanbishi.co.jp/datasolution/case/dxai-ocr.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社情報 - KH株式会社 — 会社情報 - KH株式会社 k-h.co https://k-h.co > company",
+    "url": "https://k-h.co/company/",
+    "pass": 3
+   },
+   {
+    "quote": "COMPANY 会社概要 — COMPANY 会社概要 kh-jp.com https://www.kh-jp.com > company",
+    "url": "https://www.kh-jp.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | KH リクルートサイト - 基陽 — 会社概要 | KH リクルートサイト - 基陽 基陽 https://www.kh-kiyo.com > recruit > company",
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 埼玉県八潮市｜一般貨物・軽自動車運送事業の株式 ... — 会社概要 | 埼玉県八潮市｜一般貨物・軽自動車運送事業の株式 ... kh-inc.jp https://kh-inc.jp > company",
+    "url": "https://kh-inc.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社 案内 - 株式会社KH — 会社 案内 - 株式会社KH 株式会社 K・H http://www.kind-heart.jp > company",
+    "url": "http://www.kind-heart.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "財務ハイライト | 株主・投資家情報 - KHネオケム株式会社 — 財務ハイライト | 株主・投資家情報 - KHネオケム株式会社 ＫＨネオケム株式会社 http://www.khneochem.co.jp > financial > highlight",
+    "url": "http://www.khneochem.co.jp/ir/financial/highlight/",
+    "pass": 3
+   },
+   {
+    "quote": "KH ネオケム【4189】の 事業内容 - キタイシホン — KH ネオケム【4189】の 事業内容 - キタイシホン キタイシホン https://kitaishihon.com > company > business",
+    "url": "https://kitaishihon.com/company/4189/business",
+    "pass": 3
+   },
+   {
+    "quote": "【 KH ネオケム】[4189]決算発表や業務・財務情報 | 日経電子版 — 【 KH ネオケム】[4189]決算発表や業務・財務情報 | 日経電子版 日本経済新聞 https://www.nikkei.com > nkd > company > kessan",
+    "url": "https://www.nikkei.com/nkd/company/kessan/?scode=4189",
+    "pass": 3
+   },
+   {
+    "quote": "KH ネオケム株式会社（41890）の財務分析 - EDINET DB — KH ネオケム株式会社（41890）の財務分析 - EDINET DB EDINET DB https://edinetdb.jp > 化学",
+    "url": "https://edinetdb.jp/company/E32642",
+    "pass": 3
+   },
+   {
+    "quote": "KH ネオケムの企業情報 - 4189 / プライム / 化学 — KH ネオケムの企業情報 - 4189 / プライム / 化学 バフェット・コード https://www.buffett-code.com > company",
+    "url": "https://www.buffett-code.com/company/4189/",
+    "pass": 3
+   },
+   {
+    "quote": "株式情報 | 株主 ・投資家情報 - KHネオケム株式会社 — 株式情報 | 株主 ・投資家情報 - KHネオケム株式会社 ＫＨネオケム株式会社 http://www.khneochem.co.jp > stock-information > stock",
+    "url": "http://www.khneochem.co.jp/ir/stock-information/stock/",
+    "pass": 3
+   },
+   {
+    "quote": "KH ネオケム<4189>、主要 株主 の異動を発表 ストラテジック ... — KH ネオケム<4189>、主要 株主 の異動を発表 ストラテジック ... マールオンライン https://www.marr.jp > news > entry",
+    "url": "https://www.marr.jp/news/entry/68001",
+    "pass": 3
+   },
+   {
+    "quote": "KH ネオケム株式会社様｜ 導入事例 - NXワンビシアーカイブズ — KH ネオケム株式会社様｜ 導入事例 - NXワンビシアーカイブズ 株式会社ＮＸワンビシアーカイブズ https://www.wanbishi.co.jp > datasolution > case > dxai-ocr",
+    "url": "https://www.wanbishi.co.jp/datasolution/case/dxai-ocr.html",
+    "pass": 3
+   },
+   {
+    "quote": "【PatSnap 導入事例 】 KH ネオケム株式会社 — 【PatSnap 導入事例 】 KH ネオケム株式会社 知財デジタルイノベーションハブ https://ipdigitalinnovationhub.substack.com > patsnapkh",
+    "url": "https://ipdigitalinnovationhub.substack.com/p/patsnapkh",
+    "pass": 3
+   },
+   {
+    "quote": "EDIサービス 導入事例 KH ネオケム株式会社様 - オージス総研 — EDIサービス 導入事例 KH ネオケム株式会社様 - オージス総研 株式会社オージス総研 https://www.ogis-ri.co.jp > 導入・活用事例",
+    "url": "https://www.ogis-ri.co.jp/casestudy/1235660_7541.html",
+    "pass": 3
+   },
+   {
+    "quote": "導入事例 ： KH ネオケム株式会社 様 - プリザンター — 導入事例 ： KH ネオケム株式会社 様 - プリザンター プリザンター https://pleasanter.org > cases > khneochem",
+    "url": "https://pleasanter.org/cases/khneochem/",
+    "pass": 3
+   },
+   {
+    "quote": "導入事例 Neumann KH 150 - エヌトライブ 井上氏 ... - YouTube — 導入事例 Neumann KH 150 - エヌトライブ 井上氏 ... - YouTube YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=McG5-PDtfak",
+    "pass": 3
+   },
+   {
+    "quote": "KH ネオケム株式会社の 主要 販売先 - EDINET DB — KH ネオケム株式会社の 主要 販売先 - EDINET DB EDINET DB https://edinetdb.jp > ＫＨネオケム株式会社",
+    "url": "https://edinetdb.jp/company/E32642/main-customers",
+    "pass": 3
+   },
+   {
+    "quote": "関係会社一覧 | 会社案内 - KHネオケム株式会社 — 関係会社一覧 | 会社案内 - KHネオケム株式会社 ＫＨネオケム株式会社 http://www.khneochem.co.jp > network > affiliates",
+    "url": "http://www.khneochem.co.jp/company/network/affiliates/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | ケイ・エイチ工業株式会社 — 会社概要 | ケイ・エイチ工業株式会社 ケイ・エイチ工業株式会社 https://www.kh-co.jp > company",
+    "url": "https://www.kh-co.jp/company",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "[ KH Level 1 Walkthrough #1] An Ordinary Boy Who Can't See ... [ KH Level 1 Walkthrough #1] An Ordinary Boy Who Can't See ... note https://note.com > can27809124",
+    "url": "https://note.com/can27809124/n/n6c5726733acb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[ KH Level 1 Walkthrough #7] A Friend of a Friend is Awkward ... [ KH Level 1 Walkthrough #7] A Friend of a Friend is Awkward ... note https://note.com > can27809124",
+    "url": "https://note.com/can27809124/n/nd7d6e52b1cc2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[ KH Level 1 Walkthrough #5] My Daily Life Was Supposed to ... [ KH Level 1 Walkthrough #5] My Daily Life Was Supposed to ... note https://note.com > can27809124",
+    "url": "https://note.com/can27809124/n/n8a15882a95dd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "KH 株式会社 - note KH 株式会社 - note note https://note.com > kh_corporation",
+    "url": "https://note.com/kh_corporation",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "[KH Level 1 Walkthrough #1] An Ordinary Boy Who Can't See Enemy HP [Kingdom Hearts Original]｜canユー",
+    "url": "https://note.com/can27809124/n/n6c5726733acb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[KH Level 1 Walkthrough #1] An Ordinary Boy Who Can't See Enemy HP [Kingdom Hearts Original]",
+    "url": "https://note.com/can27809124/n/n6c5726733acb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "'I'm not really sure myself.",
+    "url": "https://note.com/can27809124/n/n6c5726733acb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Whether this world is truly real.",
+    "url": "https://note.com/can27809124/n/n6c5726733acb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I've never even thought about that...'",
+    "url": "https://note.com/can27809124/n/n6c5726733acb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hello everyone, it's can-you! Starting from this post, I will be sharing my",
+    "url": "https://note.com/can27809124/n/n6c5726733acb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Kingdom Hearts original Level 1 walkthrough",
+    "url": "https://note.com/can27809124/n/n6c5726733acb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "at my own pace. I plan to touch on the story as well, so I hope both those who have already played KH and those who haven't will feel free to watch.",
+    "url": "https://note.com/can27809124/n/n6c5726733acb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[KH Level 1 Walkthrough #7] A Friend of a Friend is Awkward [Kingdom Hearts Original]｜canユー",
+    "url": "https://note.com/can27809124/n/nd7d6e52b1cc2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[KH Level 1 Walkthrough #7] A Friend of a Friend is Awkward [Kingdom Hearts Original]",
+    "url": "https://note.com/can27809124/n/nd7d6e52b1cc2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hello everyone, it's can-U! Let's continue our Level 1 walkthrough of the original Kingdom Hearts! Recently, the",
+    "url": "https://note.com/can27809124/n/nd7d6e52b1cc2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Kingdom Hearts 4 trailer (Remember Me)",
+    "url": "https://note.com/can27809124/n/nd7d6e52b1cc2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "was announced, and the community is really buzzing. I'm also looking forward to the Switch 2 version of the Kingdom Hearts collection that includes all the past games, which is coming out in October.",
+    "url": "https://note.com/can27809124/n/nd7d6e52b1cc2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Last time, we cleared Olympus Coliseum. This time, we'll be tackling",
+    "url": "https://note.com/can27809124/n/nd7d6e52b1cc2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Traverse Town (Second Visit)",
+    "url": "https://note.com/can27809124/n/nd7d6e52b1cc2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I love the trope of revisiting locations.",
+    "url": "https://note.com/can27809124/n/nd7d6e52b1cc2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[KH Level 1 Walkthrough #5] My Daily Life Was Supposed to Be Gorilla-like... [Kingdom Hearts Original]｜canユー",
+    "url": "https://note.com/can27809124/n/n8a15882a95dd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[KH Level 1 Walkthrough #5] My Daily Life Was Supposed to Be Gorilla-like... [Kingdom Hearts Original]",
+    "url": "https://note.com/can27809124/n/n8a15882a95dd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hello everyone, it's can-you!",
+    "url": "https://note.com/can27809124/n/n8a15882a95dd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Let's continue our Level 1 walkthrough of the original Kingdom Hearts!",
+    "url": "https://note.com/can27809124/n/n8a15882a95dd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Last time, we managed to defeat the Heartless in Wonderland, but Alice was still kidnapped, leading to a bad ending... It was a rather unsatisfying way to end things.",
+    "url": "https://note.com/can27809124/n/n8a15882a95dd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The next world the Sora party visits is a world filled with greenery,",
+    "url": "https://note.com/can27809124/n/n8a15882a95dd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ". It's the world from the Disney movie \"",
+    "url": "https://note.com/can27809124/n/n8a15882a95dd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\". Ignoring Donald's logical point that the King probably wouldn't come to a place like this, Sora forces a landing.",
+    "url": "https://note.com/can27809124/n/n8a15882a95dd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "愛車と生きる美学を継承し、更なる高みへ。インフィストデザイン×KHが拓くガレージハウスの未来",
+    "url": "https://note.com/kh_corporation",
+    "pass": 3
+   },
+   {
+    "quote": "【レポート】猛暑のサーキットで挑んだ12時間耐久。ビジネスもモータースポーツも「全力」で駆け抜けるKHのカルチャー",
+    "url": "https://note.com/kh_corporation",
+    "pass": 3
+   },
+   {
+    "quote": "【メディア掲載】Starfield idlers Games 耐久第2戦 夏の12時間耐久の様子が掲載されました。",
+    "url": "https://note.com/kh_corporation",
+    "pass": 3
+   },
+   {
+    "quote": "KHがモータースポーツへ挑戦するモチベーションと、ガレージハウスに込める想い",
+    "url": "https://note.com/kh_corporation",
+    "pass": 3
+   },
+   {
+    "quote": "不動産業界の「新しい当たり前」を創る。KHとOpenPropが目指す、リアルとテックの融合による未来",
+    "url": "https://note.com/kh_corporation",
+    "pass": 3
+   },
+   {
+    "quote": "キャリアの上限を超える。不動産開発のプロがKHで見つけた「伸び続けられる環境」",
+    "url": "https://note.com/kh_corporation",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "KH Tomorrow (@KHMLTomorrow) / X KH Tomorrow (@KHMLTomorrow) / X X https://x.com > KHMLTomorrow",
+    "url": "https://x.com/KHMLTomorrow",
+    "pass": 3
+   },
+   {
+    "quote": "KH / Killin9Hit - X KH / Killin9Hit - X X https://x.com > ...",
+    "url": "https://x.com/Killin9Hit",
+    "pass": 3
+   },
+   {
+    "quote": "KINGDOM HEARTS DARK ROAD (@kh_dr_na) / X KINGDOM HEARTS DARK ROAD (@kh_dr_na) / X X https://x.com > kh_dr_na",
+    "url": "https://x.com/kh_dr_na",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "KH Holdings - LinkedIn KH Holdings - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/kh-holdings",
+    "pass": 3
+   },
+   {
+    "quote": "KH Holdings - LinkedIn KH Holdings - LinkedIn LinkedIn Estonia https://ee.linkedin.com > kh-holdings",
+    "url": "https://ee.linkedin.com/company/kh-holdings",
+    "pass": 3
+   },
+   {
+    "quote": "KH Properties - LinkedIn KH Properties - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/khproperties",
+    "pass": 3
+   },
+   {
+    "quote": "KH International - LinkedIn KH International - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/kh-international",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Kingdom Hearts (@KingdomHearts) - Facebook Kingdom Hearts (@KingdomHearts) - Facebook Facebook https://www.facebook.com > ... > Brand > Video Game",
+    "url": "https://www.facebook.com/KingdomHearts/",
+    "pass": 3
+   },
+   {
+    "quote": "The ENTIRE Kingdom Hearts Story! Made Simple in 10 ... The ENTIRE Kingdom Hearts Story! Made Simple in 10 ... Facebook https://www.facebook.com > ... > HMK > Videos",
+    "url": "https://www.facebook.com/HMKilla/videos/the-entire-kingdom-hearts-story-made-simple-in-10-minutes-part-1-kingdomhearts-k/1213030530974079/",
+    "pass": 3
+   },
+   {
+    "quote": "How many fans fully understand Kingdom Hearts lore? How many fans fully understand Kingdom Hearts lore? Facebook https://www.facebook.com > groups > khsavepoint > posts",
+    "url": "https://www.facebook.com/groups/khsavepoint/posts/4192908264322351/",
+    "pass": 3
+   },
+   {
+    "quote": "Kingdom Hearts Save Point - Facebook Kingdom Hearts Save Point - Facebook Facebook https://www.facebook.com > Facebook Groups",
+    "url": "https://www.facebook.com/groups/khsavepoint/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.khneochem.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.khneochem.co.jp/company/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.khneochem.co.jp/company/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.khneochem.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.khneochem.co.jp/company/business-plan/vision/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.khneochem.co.jp/company/message/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.khneochem.co.jp/company/philosophy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.khneochem.co.jp/company/business-plan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.khneochem.co.jp/company/network/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.khneochem.co.jp/hotline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.khneochem.co.jp/company/outline/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.khneochem.co.jp/company/philosophy/principles/compliance.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://k-h.co/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kh-jp.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kh-kiyo.com/recruit/company/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://kitaishihon.com/company/4189/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikkei.com/nkd/company/kessan/?scode=4189",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://qunasys.com/news/posts/fundraising2024jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wanbishi.co.jp/datasolution/case/dxai-ocr.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ipdigitalinnovationhub.substack.com/p/patsnapkh",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ogis-ri.co.jp/casestudy/1235660_7541.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://edinetdb.jp/company/E32642/main-customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.hosakadenki.com/company/client.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/can27809124/n/n6c5726733acb?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/can27809124/n/nd7d6e52b1cc2?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/can27809124/n/n8a15882a95dd?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/KHMLTomorrow",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Killin9Hit",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kh_dr_na",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/kh-holdings",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ee.linkedin.com/company/kh-holdings",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/khproperties",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/kh-international",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KingdomHearts/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HMKilla/videos/the-entire-kingdom-hearts-story-made-simple-in-10-minutes-part-1-kingdomhearts-k/1213030530974079/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/khsavepoint/posts/4192908264322351/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/khsavepoint/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/kh_corporation",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "KH 会社概要 資本金 設立",
+   "results": [
+    "https://k-h.co/company/",
+    "https://www.kh-jp.com/company",
+    "https://www.kh-kiyo.com/recruit/company/",
+    "https://kh-inc.jp/company/",
+    "http://www.kind-heart.jp/company",
+    "https://kh-logi.com/company/",
+    "https://www.kh-kikaku.co.jp/kaisyagaiyou/",
+    "https://www.kh-kiyo.com/company/",
+    "http://www.khneochem.co.jp/company/outline/",
+    "https://ja.wikipedia.org/wiki/KHネオケム"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "KH 事業内容 売上",
+   "results": [
+    "http://www.khneochem.co.jp/ir/financial/highlight/",
+    "https://kitaishihon.com/company/4189/business",
+    "https://www.nikkei.com/nkd/company/kessan/?scode=4189",
+    "https://edinetdb.jp/company/E32642",
+    "https://www.buffett-code.com/company/4189/",
+    "https://compalyze.co.jp/company/8010001136966",
+    "https://kabuyoho.jp/sp/reportTop?bcode=4189",
+    "https://zaimani.com/financial-analysis-catalog/4189/",
+    "https://ja.wikipedia.org/wiki/KHネオケム",
+    "https://zukaikeizai.com/kaisha/4189/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "KH 資金調達 株主",
+   "results": [
+    "http://www.khneochem.co.jp/ir/stock-information/stock/",
+    "https://gojo.co/completion-of-the-final-leg-of-series-b-financing-jp",
+    "https://qunasys.com/news/posts/fundraising2024jp",
+    "https://www.marr.jp/news/entry/68001",
+    "https://www.ey.com/ja_jp/technical/ipo/ipo-insights/basic/ipo-insights-basic-2022-05",
+    "https://coralcap.co/2019/12/seed-finance-02/",
+    "https://www.gridshare.co.jp/2025/12/post-75/",
+    "https://www.nihon-ma.co.jp/news/20220420_1-258/",
+    "https://www.nikkei.com/article/DGKKZO51386510V21C19A0EA5000/",
+    "https://jp.investing.com/news/stock-market-news/article-93CH-1332237"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "KH 導入事例",
+   "results": [
+    "https://www.wanbishi.co.jp/datasolution/case/dxai-ocr.html",
+    "https://ipdigitalinnovationhub.substack.com/p/patsnapkh",
+    "https://www.ogis-ri.co.jp/casestudy/1235660_7541.html",
+    "https://pleasanter.org/cases/khneochem/",
+    "https://www.youtube.com/watch?v=McG5-PDtfak",
+    "https://www.bsearchtech.com/casestudy/khneochem/",
+    "https://www.comture.com/casestudy/groupware/servicenow-khneochem.html",
+    "https://mono.ipros.com/product/detail/2001567674/",
+    "https://digi-mado.jp/products/3f98f0d8-d136-42e7-8aa1-3c667e516f1c/cases/",
+    "https://kawasakirobotics.com/jp/case-studies/case_khf/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "KH 主要取引先",
+   "results": [
+    "https://edinetdb.jp/company/E32642/main-customers",
+    "http://www.khneochem.co.jp/company/network/affiliates/",
+    "http://www.hosakadenki.com/company/client.html",
+    "https://kinki-tar.co.jp/pages/56/",
+    "https://www.kh-co.jp/company",
+    "https://www.buffett-code.com/company/4189/",
+    "http://www.khneochem.co.jp/ir/stock-information/stock/",
+    "https://shikiho.toyokeizai.net/stocks/4189/corporate",
+    "https://www.firstcvc.jp/company/khneochem.co.jp",
+    "https://nikko-sg.co.jp/corporate/supplier"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com KH",
+   "results": [
+    "https://note.com/can27809124/n/n6c5726733acb?hl=en",
+    "https://note.com/deft_sorrel152/n/nedaaecd7a5dc?hl=en",
+    "https://note.com/can27809124/n/nd7d6e52b1cc2?hl=en",
+    "https://note.com/can27809124/n/n8a15882a95dd?hl=en",
+    "https://note.com/can27809124/n/n4faf2d431d64?hl=en",
+    "https://note.com/can27809124/n/n3fe7190a6464?hl=en",
+    "https://note.com/marine_aquarium/n/n15a7bf9f3e93?hl=en",
+    "https://note.com/rbsgood999/n/n14d9701fa20a?hl=en",
+    "https://note.com/mouru555/n/n14f34ef338e7?hl=en",
+    "https://note.com/fab_kanano"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com KH",
+   "results": [
+    "https://x.com/KINGDOMHEARTS",
+    "https://x.com/KHMLTomorrow",
+    "https://x.com/Killin9Hit",
+    "https://x.com/kh_dr_na",
+    "https://x.com/Moxaths",
+    "https://x.com/KH_Tears",
+    "https://x.com/KHNyctophiliac",
+    "https://x.com/KHVidsNET",
+    "https://x.com/KHMLink_NA",
+    "https://x.com/kh_outofcontext"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:linkedin.com KH",
+   "results": [
+    "https://www.linkedin.com/company/kh-holdings",
+    "https://ee.linkedin.com/company/kh-holdings",
+    "https://www.linkedin.com/company/khproperties",
+    "https://www.linkedin.com/company/kh-international",
+    "https://www.linkedin.com/company/kh-chemicals-bv",
+    "https://www.linkedin.com/company/kh-industries",
+    "https://sg.linkedin.com/company/kh-roberts",
+    "https://www.linkedin.com/company/kh-complete-advertising",
+    "https://sg.linkedin.com/in/k-h-koh-511a641b",
+    "https://pk.linkedin.com/company/kh-group"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com KH",
+   "results": [
+    "https://www.facebook.com/KingdomHearts/",
+    "https://www.facebook.com/HMKilla/videos/the-entire-kingdom-hearts-story-made-simple-in-10-minutes-part-1-kingdomhearts-k/1213030530974079/",
+    "https://www.facebook.com/groups/khsavepoint/posts/4192908264322351/",
+    "https://www.facebook.com/groups/khsavepoint/",
+    "https://www.facebook.com/groups/classic2strokesforsaleuk/posts/2048007282286598/",
+    "https://www.facebook.com/KingdomHearts/posts/need-a-refresher-on-the-kingdom-hearts-story-check-out-these-memory-archive-vide/10156034271780841/",
+    "https://www.facebook.com/groups/khsavepoint/posts/4548955238717650/",
+    "https://www.facebook.com/groups/khsavepoint/posts/4459583550988153/",
+    "https://www.facebook.com/groups/khsavepoint/posts/4067017233578122/",
+    "https://www.facebook.com/KingdomHeartsInsider/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "KH note 社長",
+   "results": [
+    "https://note.com/kh_corporation",
+    "https://x.com/sadaaki",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.com/tag/KH%20Coder",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "KH X 投稿",
+   "results": [
+    "https://x.com/_KINGDOMHEARTS",
+    "https://www.reddit.com/r/KingdomHearts/comments/vshtob/could_somebody_explain_%CF%87_to_me/?tl=ja",
+    "https://www.jp.square-enix.com/kingdom/timeline/uc.html",
+    "https://dic.pixiv.net/a/KHx",
+    "https://x.com/KINGDOMHEARTS",
+    "https://www.khinsider.com/kingdom-hearts-x",
+    "https://jp.pinterest.com/pin/kingdom-hearts--411797959686816951/",
+    "https://en.wikipedia.org/wiki/Kingdom_Hearts_χ",
+    "https://en.wikipedia.org/wiki/Kha_(Cyrillic)",
+    "https://x.com/Killin9Hit"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部27頁・検索11回）",
+  "株主": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部27頁・検索11回）",
+  "代表者": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部27頁・検索11回）",
+  "主要取引先": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部27頁・検索11回）",
+  "客は誰か": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部27頁・検索11回）"
+ }
+}

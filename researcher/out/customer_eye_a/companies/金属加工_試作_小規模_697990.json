@@ -1,0 +1,2023 @@
+{
+ "name": "金属加工・試作（小規模）",
+ "en": "small metal machining workshop",
+ "aliases": [
+  "町工場",
+  "試作加工"
+ ],
+ "context": "A条件。従業員一桁の受託加工。社長が設備・ソフトを決める",
+ "kind": "market",
+ "researched_at": "2026-12-01T05:16:19.267784+00:00",
+ "evidence": {
+  "項目2_払う困りごと": [
+   {
+    "quote": "しかし、著しく変動する市場に対応するには更なる技術の研究、開発が求められ尚かつ、環境に対応した物作りが最重要課題になりました",
+    "url": "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "近年、製造業では人手不足や原材料費の高騰が",
+    "url": "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "課題となり、効率的な試作加工の選定が求められています",
+    "url": "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "(有)光沢は、創業25年のノウハウと設備を駆使し、アナログからデジタル技術を融合した生産体制により、お客様のニーズに合った",
+    "url": "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "| 経営課題解決メニュー | J-Net21[中小企業ビジネス支援サイト]",
+    "url": "https://j-net21.smrj.go.jp/solution/qa/marketanalysis/Q1078.html",
+    "pass": 3
+   },
+   {
+    "quote": "SDGs宣言策定に向け、優先課題の絞り込みはどのように進めればよいでしょうか？",
+    "url": "https://j-net21.smrj.go.jp/solution/qa/marketanalysis/Q1078.html",
+    "pass": 3
+   },
+   {
+    "quote": "これまでの金属加工技術は、経験、勘などによって支えられ日々の現場での改善の積み重ねによって蓄積されてきた部分が少なくなく、継承人材が不足する中で、技能の継承が大きな課題となっています",
+    "url": "https://j-net21.smrj.go.jp/solution/qa/marketanalysis/Q1078.html",
+    "pass": 3
+   },
+   {
+    "quote": "そうなると従業員の質の転換が課題となりました",
+    "url": "https://www.new-ceo.jp/interview_part/no13/",
+    "pass": 3
+   },
+   {
+    "quote": "そのような意味からも研究課題の方向を的確に定め，それを実施するとともに，結果を広報することが求められています",
+    "url": "https://www.new-ceo.jp/interview_part/no13/",
+    "pass": 3
+   },
+   {
+    "quote": "そのためにデジタル技術を使おうとしており，例えば，現在進めている具体的な研究課題としては，マルチインテリジェンスといって，高度なセンサーを回転工具に取り付け，工具の温度や振動などリアルタイムに計測して，加工条件と加工器機の変化や加工精度との関係が把握できる機器の開発，また，機械加工には冷却用の油を沢山使っているのですが，その油についての計測はほとんどなされていないのですが，その情報を計測し，加工環境を「見える化」することなどを行っています",
+    "url": "https://www.new-ceo.jp/interview_part/no13/",
+    "pass": 3
+   },
+   {
+    "quote": "これからは明らかに人手不足になりますし，その中でニーズも高度になり多様化してより厳しくなってきます",
+    "url": "https://www.new-ceo.jp/interview_part/no13/",
+    "pass": 3
+   },
+   {
+    "quote": "そのため、どのような仕上がりになるかが具体的にイメージでき、実際に作った際の課題や改善点なども挙げやすくなるでしょう",
+    "url": "https://jampt.jp/column/column_1425/",
+    "pass": 3
+   },
+   {
+    "quote": "実際に試作することで具体的なイメージがわきやすく、完成品を量産化する前段階でのコスト削減や課題改善などが可能になるでしょう",
+    "url": "https://jampt.jp/column/column_1425/",
+    "pass": 3
+   },
+   {
+    "quote": "金属3Dプリンターは航空機部品に使える？金属3Dプリンターの基礎・メリット・課題を解説",
+    "url": "https://jampt.jp/column/column_1425/",
+    "pass": 3
+   },
+   {
+    "quote": "自社の課題にあったITツールを導入し、",
+    "url": "https://it-shien.smrj.go.jp/applicant/subsidy/normal/",
+    "pass": 3
+   },
+   {
+    "quote": "中小企業・小規模事業者等のみなさまが自社の課題やニーズに合ったITツールを導入するための経費の一部を補助することで、みなさまの労働生産性の向上をサポートするものです",
+    "url": "https://it-shien.smrj.go.jp/applicant/subsidy/normal/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）は、こうした課題に対応するために、中小企業・小規模事業者等がITツール（ソフトウェア、サービス等）を導入する際にかかる経費の一部を補助して、生産性向上を図ることを目的としています",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "自社の経営課題を理解し、経営改善に向けた具体的な問題意識を持っているか",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "自社の状況や課題分析及び将来計画に対し改善すべきプロセスが、導入するＩＴツールの機能により期待される導入効果とマッチしているか",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "」で会員登録を行い、挑戦課題を登録していること",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "※登録されている課題のステータスが「掲載中」となっている課題を確認できた場合のみ加点を行う",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金は、中小企業・小規模事業者等の労働生産性の向上を目的として、業務効率化やDX等に向けた ITツールの導入を支援する補助金です",
+    "url": "https://shoryokuka.jp/subsidy/ithojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "DX時代に対応するため、さらに進化したMJSLINK",
+    "url": "https://shoryokuka.jp/subsidy/ithojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "AIによるDX、システム連携によるDX、オンプレミスとクラウド利用可能、5年使用プランとサブスクリプションプランも選択可能等の特徴を持ち、貴社業務...",
+    "url": "https://shoryokuka.jp/subsidy/ithojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "【プリンタ一体型POSターミナル「QT-200」】日々変化するお客様の購買行動、また人手不足などの課題が多い中、変化するチェックアウトシーンにフレキシブルに対応できるPOSを",
+    "url": "https://shoryokuka.jp/subsidy/ithojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "製造業の人手不足・高齢化問題とデジタル化の必要性",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "品質管理高度化・サプライチェーンDXが製造業の競争力を決める",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "ポイント①：製造業DXの事業計画書の書き方（数値化が最重要）",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "人手不足・熟練技能の継承問題・品質管理の高度化・サプライチェーンのDX化など、山積する課題に対して限られたリソースで取り組まなければならない中小製造業にとって、デジタル化・AI導入補助金（旧IT導入補助金）はスマートファクトリー化への最短ルートです",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "人手不足・熟練技能の継承問題・品質管理の高度化・サプライチェーンのDX化など、山積する課題に対して限られたリソースで取り組まなければならない中小製造業にとって、",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "製造業のDXに必要な初期投資を軽減できます",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "：通常枠は1/2（条件により2/3）、インボイス対応類型は最大3/4（小規模事業者4/5）の補助でDX投資の自己負担を軽減",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "中小製造業では熟練工の高齢化・引退が加速しており、技能継承が最大の経営課題となっています",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）はこうした技能継承DXへの投資を支援する重要な制度です",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "しかし従来の人手による品質管理・アナログな在庫管理・Excelベースの発注管理では、品質のバラつきと納期遅延リスクを根本的に解消できません",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "AI需要予測・AI品質判定・AI異常検知などの機能は、自社の課題（工数・不良率・在庫）の改善に役立つかで選ぶ",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "製造業のDX化において最も効果が大きいのが、",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "月4.5万円の投資が実質2.25万円になり、紙帳票・手作業のデジタル化によって生まれる工数削減効果を考えると、投資回収は非常に早いと言えます",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "また、チームコミュニケーションDXには",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "特に製造業では「現状の課題」と「導入後の効果目標」を具体的な数値で示すことが重要です",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "定型処理作業の自動化や社内の情報共有の円滑化など、自社の課題やニーズに合ったITツール（ソフトウェア、サービス等）の導入費用の一部を補助し、労働生産性の向上を後押しします",
+    "url": "https://www.cpu-net.co.jp/form/itsubsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "先代が築いてくれた歴史と技術力をベースにしながら、今後は完全な大量生産ではなく、高品質・小ロットの高度な量産分野へと領域を広げ、DX推進や品質管理の強化を進めていきます」",
+    "url": "https://note.com/koga0701/n/nd89e5498eb0f",
+    "pass": 3
+   }
+  ],
+  "項目5_選ばれない理由": [
+   {
+    "quote": "社会的ニーズの高い環境・マイクロ・ヒューマンロボット分野への試作・開発も手がけています",
+    "url": "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "難易度の高い物も対応！量産を前提とした試作加工を行い工程能力の達成を目指します",
+    "url": "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "研削加工にしろ非常に難易度の高い物となっています",
+    "url": "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "難易度の高い異形状部品の製造を行っております",
+    "url": "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "スタンスがお客様より高い評価を得ており、その信頼が多くのご注文に",
+    "url": "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "後藤精機は1970年の創業以来、とりわけ精度と形状に高い要件が求められる光学・測定機器分野において切削加工技術を培ってまいりました",
+    "url": "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "このような事業姿勢は高く評価され，これまでに「KANSAIモノづくり元気企業100社」，「元気なモノ作り中小企業300社」などに選定されたことを初めとして，中小企業庁からの数々の表彰や，更にはグッドデザイン・ベスト100受賞など，高いレベルの評価・開発技術をもとに、差別化をキイワードに新しい経営の形を目指しておられます",
+    "url": "https://www.new-ceo.jp/interview_part/no13/",
+    "pass": 3
+   },
+   {
+    "quote": "ただ，自社製品といったときに，自ら持っておられる高い技術を活かすのでなく，技術レベルが小さく（古いものに）なっている場合も多く見られるのですが",
+    "url": "https://www.new-ceo.jp/interview_part/no13/",
+    "pass": 3
+   },
+   {
+    "quote": "今，自社製品と自社技術の二つをあげられましたが，高い自社技術を売りにすることが更なる発展のためにも重要ではないでしょうか",
+    "url": "https://www.new-ceo.jp/interview_part/no13/",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、加工の自由度が高い反面、事前のプログラミングには一定の技量が必要となり、また加工時間が長くコストが高めなのが難点でしょう",
+    "url": "https://jampt.jp/column/column_1425/",
+    "pass": 3
+   },
+   {
+    "quote": "中小企業・小規模事業者等のみなさまが自社の課題やニーズに合ったITツールを導入するための経費の一部を補助することで、みなさまの労働生産性の向上をサポートするものです",
+    "url": "https://it-shien.smrj.go.jp/applicant/subsidy/normal/",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、認定を受けた企業が、より高い水準の取組みを行い一定の基準を満たすと、特例認定（プラチナくるみん認定）を受けることができます",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、認定を受けた企業が、より高い水準の取組みを行い一定の基準を満たすと、特例認定（プラチナえるぼし認定）を受けることができます",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "お客様の受発注情報と工程情報を一元管理し、製造工程の「見える化」を実現して生産効率向上を強力にサポートします",
+    "url": "https://shoryokuka.jp/subsidy/ithojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "会計・販売・給与・税務の豊富なラインアップで企業活動をサポート",
+    "url": "https://shoryokuka.jp/subsidy/ithojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "汎用ツールよりも業種特化ツールの方が現場定着率が高い",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "生産工数削減による間接的な収益改善も加味すると、ROIは非常に高い投資といえます",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "：製造業への補助金申請サポート実績が豊富か",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "：年次報告・実績確認書作成のサポートがあるか",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "補助金以上に「リコール・クレームリスクの回避」という保険的価値が非常に高い",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "上記は一例ですが、製造業での生産管理DXのROIは補助金なしでも高いことが多く、補助金を活用することでさらに初年度の投資回収が加速します",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "製造業のIT導入補助金申請でよくある失敗パターンと、その回避策をまとめます",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "失敗①：GビズIDの取得を後回しにして公募締切に間に合わない",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "失敗②：交付決定前にツールを契約・導入してしまう",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "失敗③：事業計画書の効果目標が抽象的で審査落ち",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "失敗④：補助対象外のハードウェアを対象経費に計上してしまう",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "失敗⑤：補助事業完了後の年次報告を怠り補助金返還を求められる",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "→ 回避策：KPI計測・記録を導入初日から始め、IT導入支援事業者の報告サポートを活用する",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金申請の失敗事例10選",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "クラウド型・SaaS型の品質検査AIソフトウェアはIT導入補助金の補助対象となる可能性が高いです",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入支援事業者である当社は、豊富な実績に基づき、申請手続きをサポートいたします",
+    "url": "https://www.cpu-net.co.jp/form/itsubsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "職人の頭の中にある段取りの順序、治具の作り方、材料ごとの加工条件、失敗したときの対処",
+    "url": "https://note.com/eyar/n/ndc4cf6bb27a9",
+    "pass": 3
+   },
+   {
+    "quote": "逆に、地味な修理部品でも、手際よく回せば時間あたりの粗利は高い",
+    "url": "https://note.com/eyar/n/ndc4cf6bb27a9",
+    "pass": 3
+   },
+   {
+    "quote": "量産の比率が高い時期ほど、この規律が効く",
+    "url": "https://note.com/eyar/n/ndc4cf6bb27a9",
+    "pass": 3
+   },
+   {
+    "quote": "【まとめ】 若き日の苦い失敗と、余命宣告を受けた実兄からの重いバトン",
+    "url": "https://note.com/koga0701/n/nd89e5498eb0f",
+    "pass": 3
+   }
+  ],
+  "項目6_聞いてくること": [
+   {
+    "quote": "詳しくはお問い合わせ、もしくはカタログをご覧ください",
+    "url": "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "詳しくはお問い合わせ、またはカタログをダウンロードしてください",
+    "url": "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "→ 回避策：ベンダーに「交付決定まで契約できない」と明示し、デモ・無料トライアルに留める",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金のご相談やお問い合わせは、こちらのフォームにて承っております",
+    "url": "https://www.cpu-net.co.jp/form/itsubsidy.html",
+    "pass": 3
+   }
+  ],
+  "項目7_払う額": [
+   {
+    "quote": "短納期、低価格、高精度でユーザのニーズに合わせて対応可能 独自の技術を駆使し１ｍ級の大型注型も得意",
+    "url": "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "第6ステップ：価格を設定する",
+    "url": "https://j-net21.smrj.go.jp/solution/qa/marketanalysis/Q1078.html",
+    "pass": 3
+   },
+   {
+    "quote": "要望や3DCADデータをもとに、工程・価格・納期などを詳細にした見積りを作成してもらいましょう",
+    "url": "https://jampt.jp/column/column_1425/",
+    "pass": 3
+   },
+   {
+    "quote": "5万円以上150万円未満",
+    "url": "https://it-shien.smrj.go.jp/applicant/subsidy/normal/",
+    "pass": 3
+   },
+   {
+    "quote": "150万円以上450万円以下",
+    "url": "https://it-shien.smrj.go.jp/applicant/subsidy/normal/",
+    "pass": 3
+   },
+   {
+    "quote": "5万円～150万円未満",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "150万円～450万円以下",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "（下限なし）～350万円",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "うち、～50万円部分",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "うち、50万円超～350万円部分",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "(a) 150万円未満の補助金を申請しようとする者であって、IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者（（※1)に掲げる適用外の者は除く）は、以下の要件を全て満たす、交付申請時点の翌事業年度以降3年間の事業計画を策定し、実行すること",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "(b) 150万円以上の補助金を申請しようとする者（（※1）に掲げる適用外の者は除く）は、以下の要件を全て満たす、交付申請時点の翌事業年度以降3年間の事業計画を策定し、実行すること",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "(c) 150万円以上の補助金を申請しようとする者であって、IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者（（※1）に掲げる適用外の者は除く）は、以下の要件を全て満たす、交付申請時点の翌事業年度以降3年間の事業計画を策定し、実行すること",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "補助金申請額150万円未満の申請者であって、IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者以外は、以下の要件を全て満たす、交付申請時点の翌事業年度以降3年間の事業計画を策定し、実行していること",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "補助金申請額150万円以上の申請者であって、IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者以外は、以下の要件を全て満たす、交付申請時点の翌事業年度以降3年間の事業計画を策定し、実行していること",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "最大１５０万円～４５０万円 補助率：１／２～４／５",
+    "url": "https://shoryokuka.jp/subsidy/ithojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "シミュレーション①：生産管理クラウド（月5万円・20名製造業）",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "シミュレーション②：品質検査AIクラウド（月10万円・食品製造業）",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "通常枠の補助率は1/2以内（最低賃金近傍の従業員が多い場合は2/3以内）、補助額は5万円〜450万円で、会計・受発注・決済の機能を持つツールはインボイス枠（インボイス対応類型）で最大3/4（小規模事業者は4/5）の補助を受けられます",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "5万〜150万円未満",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "150万〜450万円以下（賃上げ要件が必須）",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "〜50万円部分は3/4以内（小規模事業者4/5以内）、50万円超部分は2/3以内",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "最大350万円（会計・受発注・決済のうち1機能だけなら50万円）",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "5万〜150万円",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "月額費用・カテゴリ・補助後の実質費用（補助率1/2を適用した2年間の概算）・おすすめ度を整理しました",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "月10名利用で12万〜21.6万円（2年自己負担）",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "10.8〜59.8万円（2年自己負担、プロフェッショナルプラン除く）",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "6.6〜47.7万円（2年自己負担、エンタープライズ除く）",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "月30名利用で約10.8万円（2年自己負担）",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "本表の価格は2026年9月22日時点の各社公式サイト掲載の税抜月額を基に、補助率1/2・24ヶ月利用を仮定して試算したものです（",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "［１プロセス以上］5万円 ～",
+    "url": "https://www.cpu-net.co.jp/form/itsubsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "［４プロセス以上］150万円 ～",
+    "url": "https://www.cpu-net.co.jp/form/itsubsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "試作の見積もりは長年の「勘」で出されており、段取り時間も技術的な難しさも、価格に十分反映されていなかった",
+    "url": "https://note.com/eyar/n/ndc4cf6bb27a9",
+    "pass": 3
+   },
+   {
+    "quote": "顧客に対しては価格の根拠が見えるため、値下げ交渉が「技術料を削るのか、仕様を変えるのか」という建設的な議論に変わる",
+    "url": "https://note.com/eyar/n/ndc4cf6bb27a9",
+    "pass": 3
+   },
+   {
+    "quote": "値引きを求められたら、価格ではなく仕様・納期・数量条件の変更で応じる",
+    "url": "https://note.com/eyar/n/ndc4cf6bb27a9",
+    "pass": 3
+   }
+  ],
+  "項目8_導入後の変化": [
+   {
+    "quote": "短納期、コストの削減も実現し、グローバルな単価でご提供いたします",
+    "url": "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "試作加工とは？営業担当者必見のコスト削減に効く方法",
+    "url": "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "試作加工の基礎から、コスト削減につながる工法選びのポイント、活用事例までをわかりやすく解説！",
+    "url": "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "特に、営業担当者がコスト削減や納期短縮を提案する際、試作加工の基礎知識を",
+    "url": "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、試作加工の基礎から、コスト削減につながる工法選びのポイント、",
+    "url": "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "CAD・CAMによりお見積もり、加工、洗浄、検査、梱包を効率よく実施し、データの活用による効率化を図り、それぞれの場面で最適な加工方法を選択しつつ最も精度良く、効率良く加工できる方法で、一品ずつお客様のご要望に応じて、丹念に精密に、作り上げていきます",
+    "url": "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "短納期、コストの削減も実現しグローバルな単価でご提供いたします",
+    "url": "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "リードタイムの削減について様々なご提案が可能です",
+    "url": "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "接客で売上アップ「スタッフにも体験してもらおう」（相談室12回目）",
+    "url": "https://j-net21.smrj.go.jp/solution/qa/marketanalysis/Q1078.html",
+    "pass": 3
+   },
+   {
+    "quote": "業種・業態に共通する5つの手法（売上アップ1回目）",
+    "url": "https://j-net21.smrj.go.jp/solution/qa/marketanalysis/Q1078.html",
+    "pass": 3
+   },
+   {
+    "quote": "なぜCO₂排出量削減が求められるのでしょうか？",
+    "url": "https://j-net21.smrj.go.jp/solution/qa/marketanalysis/Q1078.html",
+    "pass": 3
+   },
+   {
+    "quote": "また、製作や設計変更にかかる時間の削減により、人件費を抑えられるのも大きな魅力でしょう",
+    "url": "https://jampt.jp/column/column_1425/",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、金属3Dプリンターでは、大きさにもよりますがいくつかの候補となる形を1回で造形するカスタマイゼーションも可能なので、より効果的にコストを削減できます",
+    "url": "https://jampt.jp/column/column_1425/",
+    "pass": 3
+   },
+   {
+    "quote": "また、従来の木型を使用する砂型鋳造ではコスト削減などに限度があったことから、鋳造用砂型3Dプリンターが注目されています",
+    "url": "https://jampt.jp/column/column_1425/",
+    "pass": 3
+   },
+   {
+    "quote": "実際に試作することで具体的なイメージがわきやすく、完成品を量産化する前段階でのコスト削減や課題改善などが可能になるでしょう",
+    "url": "https://jampt.jp/column/column_1425/",
+    "pass": 3
+   },
+   {
+    "quote": "クラウド型ホテル管理システム導入で遠隔地でのリアルタイム管理を実現し、業務の効率化を目指す",
+    "url": "https://it-shien.smrj.go.jp/applicant/subsidy/normal/",
+    "pass": 3
+   },
+   {
+    "quote": "内部プロセスの高度化、効率化及びデータ連携による社内横断的なデータ共有・分析等を取り入れ、継続的な生産性向上と事業の成長に取り組んでいるか等",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "より多くの中小企業に省力化や業務効率化のノウハウを伝えるため、省力化の知見をイラスト形式で直感的に把握できるサイトです",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "飲食業、宿泊業、運輸業、製造業等の業種別に、業務に関する悩み事を選択すると、その解決策が表示され、具体的な事例や、今からできる取組ステップを確認し、省力化、業務効率化によって会社を更に良くする道筋を確認できます",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金は、中小企業・小規模事業者等の労働生産性の向上を目的として、業務効率化やDX等に向けた ITツールの導入を支援する補助金です",
+    "url": "https://shoryokuka.jp/subsidy/ithojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "事例②：食品製造業（従業員50名）品質検査AIで不良率1/5に削減",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "生産管理システム・品質検査AI・在庫管理ツールの導入により、工数の削減が期待できます",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "製造工数削減・不良率低減などの数値目標を記載",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "補助率1/2適用で大幅削減",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "事業計画書には「AI機能を使って生産工数を月◯時間削減する」という具体的な数値目標を記載してください",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "生産工数削減による間接的な収益改善も加味すると、ROIは非常に高い投資といえます",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "測定工数90%削減・測定精度向上",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "月4.5万円の投資が実質2.25万円になり、紙帳票・手作業のデジタル化によって生まれる工数削減効果を考えると、投資回収は非常に早いと言えます",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "：棚卸し作業を従来比80%削減の実績",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "「月40時間の管理工数を月8時間に削減（80%削減）、残業を月20時間→月5時間に削減」",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "品質検査AIで不良率を1.5%→0.3%に削減」",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "①生産工数の削減率、②不良率・クレーム件数の低減、③在庫回転率の向上",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "：金属加工・食品製造・電子部品など自社業種への導入事例があるか",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "月末集計が3日間から4時間に短縮（工数87%削減）",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "AI需要予測機能で資材発注の「勘」から「データ根拠」に移行し、過剰在庫を30%削減",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金は、中小企業・小規模事業者の皆さまの生産性向上や業務効率化・収益向上を支援する目的で、ITツール導入にかかる経費の一部を補助されるものです",
+    "url": "https://www.cpu-net.co.jp/form/itsubsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "目的はマニュアル化による効率化だけではない",
+    "url": "https://note.com/eyar/n/ndc4cf6bb27a9",
+    "pass": 3
+   }
+  ],
+  "項目A_買っている道具": [
+   {
+    "quote": "●『光造形（３Dプリンター）について』",
+    "url": "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "また、早期より光造形を取り入れ、ご利用のお客様より",
+    "url": "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "■光造形(3Dプリンタ)",
+    "url": "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "FDM、光造形、粉体造形など、社内＆ネットワークにより、ニーズに合った造形を提供可能です",
+    "url": "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "■試作金型（NAK)、量産金型、成形、ABS樹脂積層造形（FDM)、",
+    "url": "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "CAD・CAMによりお見積もり、加工、洗浄、検査、梱包を効率よく実施し、データの活用による効率化を図り、それぞれの場面で最適な加工方法を選択しつつ最も精度良く、効率良く加工できる方法で、一品ずつお客様のご要望に応じて、丹念に精密に、作り上げていきます",
+    "url": "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "ダイキャスト加工、SLM（金属3Dプリンター）加工など",
+    "url": "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "◎樹脂加工：切削・粉体造形、3Dプリンター加工、",
+    "url": "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "このため、NC複合加工機や3Dプリンターなど高機能化した加工設備の導入や活用といった一定の技術力・設備の保有を前提とした上での競争力が問われる状況が見受けられるようになっています",
+    "url": "https://j-net21.smrj.go.jp/solution/qa/marketanalysis/Q1078.html",
+    "pass": 3
+   },
+   {
+    "quote": "造るものの変化は，電卓をたたいて座標を出していた簡単な形状の段階からCADが出てきたのですが，更に高度で複雑なものつくりには，CAMが無いと仕事ができないということでCAMを入れることになりました",
+    "url": "https://www.new-ceo.jp/interview_part/no13/",
+    "pass": 3
+   },
+   {
+    "quote": "従来の作業者で，テープで動かしていたものが，CADからCAMに落とし込むなどの変化には対応できなかったり，拒否反応があったりする状況を迎えました",
+    "url": "https://www.new-ceo.jp/interview_part/no13/",
+    "pass": 3
+   },
+   {
+    "quote": "金属3Dプリンターを用いた金属加工試作！加工の種類や依頼の流れを紹介！ | 日本積層造形株式会社",
+    "url": "https://jampt.jp/column/column_1425/",
+    "pass": 3
+   },
+   {
+    "quote": "金属3Dプリンター",
+    "url": "https://jampt.jp/column/column_1425/",
+    "pass": 3
+   },
+   {
+    "quote": "金属3Dプリンターを用いた金属加工試作！加工の種類や依頼の流れを紹介！",
+    "url": "https://jampt.jp/column/column_1425/",
+    "pass": 3
+   },
+   {
+    "quote": "3DCADデータさえあれば、短期間で金属を加工できる金属3Dプリンターは、近年海外を中心に普及しており、国内でも活用が始まっています",
+    "url": "https://jampt.jp/column/column_1425/",
+    "pass": 3
+   },
+   {
+    "quote": "金属3Dプリンターによる試作はさまざまな利点があることから、試作のために導入を検討する企業も少なくありません",
+    "url": "https://jampt.jp/column/column_1425/",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、金属3Dプリンターを用いた試作について解説したうえで、金属加工の種類や試作の依頼方法を紹介します",
+    "url": "https://jampt.jp/column/column_1425/",
+    "pass": 3
+   },
+   {
+    "quote": "企業の経営者や担当者の方は、ぜひ金属3Dプリンターの導入や金属3Dプリンターでの試作依頼の際の参考にしてください",
+    "url": "https://jampt.jp/column/column_1425/",
+    "pass": 3
+   },
+   {
+    "quote": "金属3Dプリンターで試作をする理由",
+    "url": "https://jampt.jp/column/column_1425/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターでの積層造形",
+    "url": "https://jampt.jp/column/column_1425/",
+    "pass": 3
+   },
+   {
+    "quote": "金属3Dプリンターの試作依頼方法",
+    "url": "https://jampt.jp/column/column_1425/",
+    "pass": 3
+   },
+   {
+    "quote": "金属3Dプリンターを用いて試作をする理由について紹介します",
+    "url": "https://jampt.jp/column/column_1425/",
+    "pass": 3
+   },
+   {
+    "quote": "金属3Dプリンターを使うと、これまでは2次元の図面上や画面上でしか確認できなかった段階でも、完成品に近い実物の試作品を手に取ることができます",
+    "url": "https://jampt.jp/column/column_1425/",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、金属3Dプリンターを用いた試作は、データがあれば短時間で簡単に実行でき、データを修正するだけで改良を重ねることが可能です",
+    "url": "https://jampt.jp/column/column_1425/",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、金属3Dプリンターでは、大きさにもよりますがいくつかの候補となる形を1回で造形するカスタマイゼーションも可能なので、より効果的にコストを削減できます",
+    "url": "https://jampt.jp/column/column_1425/",
+    "pass": 3
+   },
+   {
+    "quote": "金属3Dプリンターにより、3Dデータからスライスされたデータに基づいて金属粉末などを1層ずつ積み重ねて3次元の形状を作り出します",
+    "url": "https://jampt.jp/column/column_1425/",
+    "pass": 3
+   },
+   {
+    "quote": "販売管理業務のＤＸ化で出荷対応キャパシティを拡げ、売上に貢献！さらなる販路拡大を狙う",
+    "url": "https://it-shien.smrj.go.jp/applicant/subsidy/normal/",
+    "pass": 3
+   },
+   {
+    "quote": "携帯電話販売管理ネットワークシステム MK.NS 本部システム",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "携帯電話販売管理ネットワークシステム MK.NS 店舗システム",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "携帯電話販売管理ネットワークシステム MK.NS 店舗卸システム",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "EXCESS-HYBRIDⅡは『3次元設計でより正確に、2次元設計でより早く』をコンセプトに独自のハイブリッド技術を搭載する金型用CAD/CAMシステムです",
+    "url": "https://shoryokuka.jp/subsidy/ithojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "CAM-TOOLは、金属切削における加工品質に定評のある、純国産のCAD/CAMソフトウェアです",
+    "url": "https://shoryokuka.jp/subsidy/ithojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "Archicadは、建築家向けに開発された高度なBIM（ビルディング・インフォメーション・モデリング）ソフトウェアです",
+    "url": "https://shoryokuka.jp/subsidy/ithojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "中小企業の食肉卸・小売、製造業向けに特化した総合販売管理システム【しすてむ２９】を取り扱っています",
+    "url": "https://shoryokuka.jp/subsidy/ithojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "設備特徴食肉加工の販売管理システムトレース管理、在庫管理、加工製...",
+    "url": "https://shoryokuka.jp/subsidy/ithojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年版のデジタル化・AI導入補助金では、製造業向けの生産管理・品質検査AI・在庫管理・CAD/CAMなどのツールが幅広く補助対象に含まれています",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "製造業がスマートファクトリー化で活用すべき補助対象ツールの代表例は、①生産管理クラウド（受注〜納品の一元管理）、②品質検査AI（外観検査・画像認識による自動検査）、③CAD/CAM（設計・NC加工データ連携）、④在庫・部品管理ツール、⑤勤怠・給与管理などのバックオフィスツールです",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "生産管理・在庫管理クラウド、CAD/CAM",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "会計ソフト・生産管理システムとの自動データ連携",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "は製造業の会計・原価管理・給与計算のデジタル化に最適なクラウド会計ソフトです",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "生産管理クラウド・品質検査AIソフト・CAD/CAM（ソフトウェア）",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "CAD/CAMソフトもデジタル化・AI導入補助金（旧IT導入補助金）の補助対象になりますか？",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "はい、クラウド型・SaaS型のCAD/CAMソフトはIT導入補助金の補助対象となる可能性があります",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "公募要領では買取形式のソフトウェアも対象とされており、インストール型（買い切り型）のCADソフトも、ITツールとして登録されていれば対象になり得ます",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "また、CAD/CAMソフトがIT導入支援事業者によって補助対象ツールとして登録されている必要があります",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "具体的には導入予定のCAD/CAMベンダーに「IT導入支援事業者として登録しているか」を確認してください",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "建築３次元CAD",
+    "url": "https://www.cpu-net.co.jp/form/itsubsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター、レーザーカッター、CNC、電子工作などを活用し、自分のアイデアを盛り込んだオリジナルマシンをつくります",
+    "url": "https://note.com/amauchi_industry/n/n608535d8aadf",
+    "pass": 3
+   },
+   {
+    "quote": "そこで5年半ほど現場の職人として、機械やCADを使って樹脂の切削加工に没頭しました",
+    "url": "https://note.com/koga0701/n/nd89e5498eb0f",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "試作加工 - メーカー・企業35社の業務用製品ランキング — 試作加工 - メーカー・企業35社の業務用製品ランキング 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 試作加工",
+    "url": "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   }
+  ],
+  "項目9_決め方": [
+   {
+    "quote": "第13回対談：「計るを活かしてお客様とつながり続ける新しいビジネスの構築 －精密加工技術と計測評価技術をコアに特別の存在を目指して－」<br />株式会社山本金属製作所 代表取締役社長 山本 憲吾 氏｜新鋭経営会",
+    "url": "https://www.new-ceo.jp/interview_part/no13/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社山本金属製作所 代表取締役社長 山本 憲吾 氏",
+    "url": "https://www.new-ceo.jp/interview_part/no13/",
+    "pass": 3
+   },
+   {
+    "quote": "父親と一緒になって，門前払いも覚悟で大学巡りをしました",
+    "url": "https://www.new-ceo.jp/interview_part/no13/",
+    "pass": 3
+   },
+   {
+    "quote": "新しい機能が追加されたモデルや付加価値が付いたものなどが次々とリリースされており、この技術進歩によりますます高機能化が進むと考えられるでしょう",
+    "url": "https://jampt.jp/column/column_1425/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）は、こうした課題に対応するために、中小企業・小規模事業者等がITツール（ソフトウェア、サービス等）を導入する際にかかる経費の一部を補助して、生産性向上を図ることを目的としています",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "※IT導入補助金2023の通常枠、デジタル化基盤導入枠（複数社連携ＩＴ導入類型）、またはIT導入補助金2024,IT導入補助金の通常枠、複数社連携IT導入枠の交付を受けている場合は、１年後の労働生産性を4％以上向上させること",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "(a) 150万円未満の補助金を申請しようとする者であって、IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者（（※1)に掲げる適用外の者は除く）は、以下の要件を全て満たす、交付申請時点の翌事業年度以降3年間の事業計画を策定し、実行すること",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "(c) 150万円以上の補助金を申請しようとする者であって、IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者（（※1）に掲げる適用外の者は除く）は、以下の要件を全て満たす、交付申請時点の翌事業年度以降3年間の事業計画を策定し、実行すること",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金2022から2025の決定を受けた事業者の場合、加点の要件が下記とは異なりますので、必ず公募要項でご確認下さい",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "補助金申請額150万円未満の申請者であって、IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者以外は、以下の要件を全て満たす、交付申請時点の翌事業年度以降3年間の事業計画を策定し、実行していること",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "補助金申請額150万円以上の申請者であって、IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者以外は、以下の要件を全て満たす、交付申請時点の翌事業年度以降3年間の事業計画を策定し、実行していること",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金2034又はIT導入補助金2025において交付決定を受けたソフトウェアのプロセスと、今回導入するソフトウェアが有するプロセスが重複する事業者",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金2024以降において賃金引上げ計画による加点を受けたうえで採択されたにも関わらず、申請した加点要件を達成できなかった事業者（やむを得ない理由によるものを除く",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "※令和8年1月時点では、ものづくり・商業・サービス生産性向上促進補助金（第17次公募以降）、小規模事業者持続化補助金（第15回公募以降）、事業承継・引継ぎ補助金（第8次公募以降）、成長型中小企業等研究開発支援事業（Go-Tech事業）（令和6年度公募以降）、事業再構築補助金（第12回公募）、中小企業省力化投資補助事業（第1回公募以降）",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "法人の場合、法務局が発行した印鑑証明書（オンライン申請可）の原本、個人事業主の場合、地方公共団体が発行した印鑑登録証明書の原本（いずれも発行日より3ヶ月以内のもの）",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "法人代表者印又は個人事業主の実印を押印した申請書（gBizID ホームページで作成して印刷・押印すること）",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "「法人代表者ご自身」又は「個人事業主ご自身」のメールアドレス",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "「法人代表者ご自身」又は「個人事業主ご自身」のSMS 受信が可能な電話番号",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "『さらなるビジネスの成長を加速するERP』本システムは財務大将、販売大将、債権・債務、給与大将、人事大将、固定資産・リース管理、工事大将の7つから構成されており、企業内の全体業務最適化、経理事務省力可...",
+    "url": "https://shoryokuka.jp/subsidy/ithojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "製造業のデジタル化・AI導入補助金（旧IT導入補助金）｜対象ツール一覧と補助額・申請のコツ【2026年版】 | AI導入補助金ナビ",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "製造業向けデジタル化・AI導入補助金（旧IT導入補助金）の概要",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "人手不足・熟練技能の継承問題・品質管理の高度化・サプライチェーンのDX化など、山積する課題に対して限られたリソースで取り組まなければならない中小製造業にとって、デジタル化・AI導入補助金（旧IT導入補助金）はスマートファクトリー化への最短ルートです",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）はスマートファクトリー化への最短ルート",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）はこうした技能継承DXへの投資を支援する重要な制度です",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）を活用することで、品質検査AI・在庫管理システム・サプライチェーン可視化ツールを低コストで導入し、",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金の補助対象ツールには、こうしたサプライチェーン管理を強化するクラウドサービスも多数含まれています",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）はスマートファクトリー化の「ソフトウェア・クラウドサービス部分」をカバーします",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）の対象は",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）は、中小企業・小規模事業者がITツールやクラウドサービスを導入する際の費用の一部を国が補助する制度です",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "労働生産性を1年後に3%以上、3年間の年平均成長率で3%以上向上させる計画が必要（IT導入補助金2023〜2025の通常枠などで交付決定を受けた事業者は4%以上）",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "を、個人事業主として製造業を営む方は",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年版のデジタル化・AI導入補助金（旧IT導入補助金）には、",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "製造業でデジタル化・AI導入補助金（旧IT導入補助金）の補助対象として申請できる主要ツールを一覧で比較します",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "製造業がデジタル化・AI導入補助金（旧IT導入補助金）でツールを選定する際は、以下の3つの基準で評価することをお勧めします",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧：IT導入補助金）は、中小企業・小規模事業者の皆さまがITツールの導入にご活用いただける補助金です",
+    "url": "https://www.cpu-net.co.jp/form/itsubsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "試作を急ぐ開発部門や、設備の修理部品に困る近隣の工場へは、社長自らが足を運び、「1個から、短納期で」と伝えた",
+    "url": "https://note.com/eyar/n/ndc4cf6bb27a9",
+    "pass": 3
+   },
+   {
+    "quote": "現在、代表取締役として舵を取る渡邊悠一氏は、かつて朝寝坊を繰り返し、バンド活動とギャンブルに明け暮れる破天荒な青年期を過ごしていました",
+    "url": "https://note.com/koga0701/n/nd89e5498eb0f",
+    "pass": 3
+   },
+   {
+    "quote": "本日のゲストは株式会社渡辺製作所の代表取締役、渡邊悠一さんです",
+    "url": "https://note.com/koga0701/n/nd89e5498eb0f",
+    "pass": 3
+   },
+   {
+    "quote": "こうして2023年に正式に3代目代表取締役に就任することができました」",
+    "url": "https://note.com/koga0701/n/nd89e5498eb0f",
+    "pass": 3
+   }
+  ],
+  "項目1_分母": [
+   {
+    "quote": "法人の場合、法務局が発行した印鑑証明書（オンライン申請可）の原本、個人事業主の場合、地方公共団体が発行した印鑑登録証明書の原本（いずれも発行日より3ヶ月以内のもの）",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【町工場 生き残り戦略】後継者不在の小さな 金属加工 所が - note 【町工場 生き残り戦略】後継者不在の小さな 金属加工 所が - note note https://note.com > ビジネス > 戦略・組織論",
+    "url": "https://note.com/eyar/n/ndc4cf6bb27a9",
+    "pass": 3
+   },
+   {
+    "quote": "試作 ・製品開発で「板金で困った」ときに相談される町工場 試作 ・製品開発で「板金で困った」ときに相談される町工場 note https://note.com > ビジネス > スタートアップ・VC",
+    "url": "https://note.com/amauchi_industry/n/ndfff2c778db1",
+    "pass": 3
+   },
+   {
+    "quote": "町工場が本気でミニ四駆をつくったら、チタン製ロブスターに ... 町工場が本気でミニ四駆をつくったら、チタン製ロブスターに ... note https://note.com > DIY > 板金・溶接",
+    "url": "https://note.com/amauchi_industry/n/n608535d8aadf",
+    "pass": 3
+   },
+   {
+    "quote": "試作加工 のプロが語る！どん底から社員を守る経営者へ変われ ... 試作加工 のプロが語る！どん底から社員を守る経営者へ変われ ... note https://note.com > ... > ビジネスリーダーインタビュー",
+    "url": "https://note.com/koga0701/n/nd89e5498eb0f",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【町工場 生き残り戦略】後継者不在の小さな金属加工所が、仕事を選ぶ側になる理由｜中小企業の役立つ知識",
+    "url": "https://note.com/eyar/n/ndc4cf6bb27a9",
+    "pass": 3
+   },
+   {
+    "quote": "【町工場 生き残り戦略】後継者不在の小さな金属加工所が、仕事を選ぶ側になる理由",
+    "url": "https://note.com/eyar/n/ndc4cf6bb27a9",
+    "pass": 3
+   },
+   {
+    "quote": "「何でも受ける」をやめた先に、選ぶ側の景色がある",
+    "url": "https://note.com/eyar/n/ndc4cf6bb27a9",
+    "pass": 3
+   },
+   {
+    "quote": "発注元の生産拠点は海外へ移り、量産部品の単価は年々切り下げられる。材料費と電気代は上がり続け、現場を支える職人は高齢化していく。そして何より、事業を引き継ぐ後継者がいない。一般に、中小の製造業では後継者が未定のまま経営者が高齢を迎えるケースが少なくないとされる。従業員5人以下の金属加工所にとって、これは明日にも閉めざるを得ない問題に見える。",
+    "url": "https://note.com/eyar/n/ndc4cf6bb27a9",
+    "pass": 3
+   },
+   {
+    "quote": "だが、逆に考えればどうか。従業員が少ないということは、段取り替えが速く、意思決定が速く、顧客との距離が近いということでもある。大手の工場がラインの都合で引き受けられない仕事は、この規模だからこそ引き受けられる。本稿では、後継者不在の小さな金属加工所が、下請けの量産仕事を「広く受ける」発想から脱し、試作・小ロット・短納期・難加工へとセグメントを絞ることで、仕事を選ぶ側に回るための考え方と実行手順を解説する。畳むかどうかを考えるのは、その後でよい。まず、自社の価値を測れる形にすることが出発点である。",
+    "url": "https://note.com/eyar/n/ndc4cf6bb27a9",
+    "pass": 3
+   },
+   {
+    "quote": "小さな金属加工所の苦境は、技術力の不足によって生じているのではない。構造の問題である。第一に、量産の下請け仕事では、単価の決定権が発注側にある。数量がまとまる代わりに単価は厳しく、しかも発注量の変動リスクは受注側が負う。景気が傾けば真っ先に削られるのは、こうした外注の量産部品である。",
+    "url": "https://note.com/eyar/n/ndc4cf6bb27a9",
+    "pass": 3
+   },
+   {
+    "quote": "第二に、量産の競争は設備投資の競争でもある。最新のマシニングセンタを並べ、無人化を進める工場と同じ土俵で単価を競えば、資金力の差がそのまま勝敗になる。従業員5人以下の工場がこの競争に参加し続けることは、構造的に不利である。",
+    "url": "https://note.com/eyar/n/ndc4cf6bb27a9",
+    "pass": 3
+   },
+   {
+    "quote": "第三に、後継者不在は「時間の制約」として効いてくる。経営者自身の年齢、職人の年齢、設備の残存寿命。あと何年続けられるかが見えてくる中で、新しい設備投資にも、新規開拓にも踏み出しにくくなる。そして「どうせ畳むのだから」という空気が、値付けの弱さにもつながっていく。",
+    "url": "https://note.com/eyar/n/ndc4cf6bb27a9",
+    "pass": 3
+   },
+   {
+    "quote": "試作・製品開発で「板金で困った」ときに相談される町工場｜海内工業｜横浜市にある精密板金の町工場",
+    "url": "https://note.com/amauchi_industry/n/ndfff2c778db1",
+    "pass": 3
+   },
+   {
+    "quote": "試作・製品開発で「板金で困った」ときに相談される町工場",
+    "url": "https://note.com/amauchi_industry/n/ndfff2c778db1",
+    "pass": 3
+   },
+   {
+    "quote": "https://forms.gle/HsKWRgJ2AyhCo7FM6",
+    "url": "https://note.com/amauchi_industry/n/ndfff2c778db1",
+    "pass": 3
+   },
+   {
+    "quote": "「こんな相談でも大丈夫？」という段階でもお気軽にご相談ください。",
+    "url": "https://note.com/amauchi_industry/n/ndfff2c778db1",
+    "pass": 3
+   },
+   {
+    "quote": "ハードウェア開発では、こんな壁にぶつかりませんか？",
+    "url": "https://note.com/amauchi_industry/n/ndfff2c778db1",
+    "pass": 3
+   },
+   {
+    "quote": "図面通り作るだけでは、良い製品は生まれない",
+    "url": "https://note.com/amauchi_industry/n/ndfff2c778db1",
+    "pass": 3
+   },
+   {
+    "quote": "海内工業は、横浜にある精密板金の町工場です。",
+    "url": "https://note.com/amauchi_industry/n/ndfff2c778db1",
+    "pass": 3
+   },
+   {
+    "quote": "しかし現在は、単に図面通りに加工するだけではなく",
+    "url": "https://note.com/amauchi_industry/n/ndfff2c778db1",
+    "pass": 3
+   },
+   {
+    "quote": "町工場が本気でミニ四駆をつくったら、チタン製ロブスターになった。｜海内工業｜横浜市にある精密板金の町工場",
+    "url": "https://note.com/amauchi_industry/n/n608535d8aadf",
+    "pass": 3
+   },
+   {
+    "quote": "町工場が本気でミニ四駆をつくったら、チタン製ロブスターになった。",
+    "url": "https://note.com/amauchi_industry/n/n608535d8aadf",
+    "pass": 3
+   },
+   {
+    "quote": "「こんな形にしたい」というイメージはある。",
+    "url": "https://note.com/amauchi_industry/n/n608535d8aadf",
+    "pass": 3
+   },
+   {
+    "quote": "でも、材質や構造、加工方法までは決まっていない。",
+    "url": "https://note.com/amauchi_industry/n/n608535d8aadf",
+    "pass": 3
+   },
+   {
+    "quote": "そんな開発途中のご相談も、海内工業ではお受けしています。",
+    "url": "https://note.com/amauchi_industry/n/n608535d8aadf",
+    "pass": 3
+   },
+   {
+    "quote": "海内工業は2016年、デジタル工作機械などを使ってオリジナルマシンをつくる「Fabミニ四駆カップ」に、チタン合金製のロブスター型マシン「LOBSTRIKER」で参加しました。",
+    "url": "https://note.com/amauchi_industry/n/n608535d8aadf",
+    "pass": 3
+   },
+   {
+    "quote": "このプロジェクトで海内工業が担当したのは、チタン合金やアルミ合金を使った金属製ボディの精密板金加工です。",
+    "url": "https://note.com/amauchi_industry/n/n608535d8aadf",
+    "pass": 3
+   },
+   {
+    "quote": "デザイン・設計を担当したTAK-TEK、アルミホイールの削り出しを担当したHILLTOP株式会社と、それぞれの技術を持ち寄り、一台のマシンを形にしました。",
+    "url": "https://note.com/amauchi_industry/n/n608535d8aadf",
+    "pass": 3
+   },
+   {
+    "quote": "試作加工のプロが語る！どん底から社員を守る経営者へ変われた理由｜古賀博紀",
+    "url": "https://note.com/koga0701/n/nd89e5498eb0f",
+    "pass": 3
+   },
+   {
+    "quote": "試作加工のプロが語る！どん底から社員を守る経営者へ変われた理由",
+    "url": "https://note.com/koga0701/n/nd89e5498eb0f",
+    "pass": 3
+   },
+   {
+    "quote": "大阪府豊中市に本社を構え、昭和50年の創業以来、樹脂の切削加工や金型成形を通じて自動車、医療、OA機器などの高度な試作品・開発品を世に送り出してきた株式会社渡辺製作所。現在、代表取締役として舵を取る渡邊悠一氏は、かつて朝寝坊を繰り返し、バンド活動とギャンブルに明け暮れる破天荒な青年期を過ごしていました。",
+    "url": "https://note.com/koga0701/n/nd89e5498eb0f",
+    "pass": 3
+   },
+   {
+    "quote": "見かねた父親の勧めで入社し、熊本の工場で職人として手腕を磨いた渡邊氏。しかし、順風満帆に思えたキャリアの裏で、家業を継ぐはずだった実兄の病死という大きな試練が訪れます。深夜のホテルロビーで涙ながらに託された兄の言葉、経営塾での大きな挫折、そして「自責」に目覚めて断行した組織改革の全貌について伺いました。",
+    "url": "https://note.com/koga0701/n/nd89e5498eb0f",
+    "pass": 3
+   },
+   {
+    "quote": "[古賀]：「皆さんこんにちは。『社長の本音ラジオ』パーソナリティの古賀博紀です。この番組は経営者の方をお招きし、原体験や決断、仲間への想いを残していく番組です。本日のゲストは株式会社渡辺製作所の代表取締役、渡邊悠一さんです。渡邊さん、よろしくお願いします」",
+    "url": "https://note.com/koga0701/n/nd89e5498eb0f",
+    "pass": 3
+   },
+   {
+    "quote": "[渡辺]：「株式会社渡辺製作所の渡邊です。弊社は製造業で、主に樹脂の切削加工や金型成形を行い、試作品や開発品をメインに扱っています。試作といっても初期の原理試作から量産に近い高度なレベルまで、フェーズ1から10まで一貫して対応できる点が独自の強みですね」",
+    "url": "https://note.com/koga0701/n/nd89e5498eb0f",
+    "pass": 3
+   },
+   {
+    "quote": "[古賀]：「最初から最後まで一貫して対応できるのは心強いですね。さて、今回は渡邊さんの過去・現在・未来を掘り下げていきたいのですが、ご出身は大阪の豊中市ですよね。幼少期や学生時代はどのようなお子さんだったのでしょうか」",
+    "url": "https://note.com/koga0701/n/nd89e5498eb0f",
+    "pass": 3
+   },
+   {
+    "quote": "[渡辺]：「生まれも育ちも豊中です。幼少期はとにかく前に出るのが苦手で、いつも誰かの後ろに隠れているすごく内気な子でした。小中学校の頃の記憶はあまりないのですが、ストレスで自家中毒になって入院ばかりしていたと母から聞いたことがあります。中学では野球部に入りましたがずっと補欠でしたね」",
+    "url": "https://note.com/koga0701/n/nd89e5498eb0f",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "片山幹健（Tomotake Katayama) on X: \"京都の町工場HILLTOP ... 片山幹健（Tomotake Katayama) on X: \"京都の町工場HILLTOP ... X https://x.com > @tomotake94",
+    "url": "https://x.com/tomotake94/status/2006933549832876411",
+    "pass": 3
+   },
+   {
+    "quote": "アイジーエヴァース｜金型・ 試作加工 (@ig_evearth) / X アイジーエヴァース｜金型・ 試作加工 (@ig_evearth) / X X https://x.com > ig_evearth",
+    "url": "https://x.com/ig_evearth",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "球を 加工 することに成功しました   葛飾区の町工場で ... 球を 加工 することに成功しました   葛飾区の町工場で ... Facebook https://www.facebook.com > ... > Videos",
+    "url": "https://www.facebook.com/miyoshi.co.jp/videos/-%E7%90%83%E4%BD%93%E3%81%AF%E3%81%A9%E3%81%86%E3%82%84%E3%81%A3%E3%81%A6%E5%8A%A0%E5%B7%A5%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%81%AE%E3%81%93%E3%81%AE%E9%87%91%E5%B1%9E%E3%81%AE%E7%90%83%E3%81%AF%E3%83%9E%E3%82%B7%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%BB%E3%83%B3%E3%82%BF%E3%81%AE5%E8%BB%B8%E5%8A%A0%E5%B7%A5%E3%82%84%E6%B2%BB%E5%85%B7%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E8%A3%BD%E4%BD%9C%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E5%88%9D%E8%A9%A6%E4%BD%9C%E3%81%A7%E3%81%AF%E6%80%9D%E3%82%8F%E3%81%AC%E5%A4%B1%E6%95%97%E3%82%82%E3%81%82%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%E3%81%8C%E7%84%A1%E4%BA%8B%E7%90%83%E3%82%92%E5%8A%A0%E5%B7%A5%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8%E3%81%AB%E6%88%90%E5%8A%9F/1797766344782043/",
+    "pass": 3
+   }
+  ]
+ },
+ "figures": {
+  "金額_万円": [
+   {
+    "value": "5",
+    "url": "https://it-shien.smrj.go.jp/applicant/subsidy/normal/",
+    "quote": "5万円以上150万円未満"
+   },
+   {
+    "value": "150",
+    "url": "https://it-shien.smrj.go.jp/applicant/subsidy/normal/",
+    "quote": "5万円以上150万円未満"
+   },
+   {
+    "value": "450",
+    "url": "https://it-shien.smrj.go.jp/applicant/subsidy/normal/",
+    "quote": "150万円以上450万円以下"
+   },
+   {
+    "value": "5",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "quote": "5万円～150万円未満"
+   },
+   {
+    "value": "150",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "quote": "5万円～150万円未満"
+   },
+   {
+    "value": "450",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "quote": "150万円～450万円以下"
+   },
+   {
+    "value": "350",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "quote": "（下限なし）～350万円"
+   },
+   {
+    "value": "50",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "quote": "うち、～50万円部分"
+   },
+   {
+    "value": "１５０",
+    "url": "https://shoryokuka.jp/subsidy/ithojokin/",
+    "quote": "最大１５０万円～４５０万円 補助率：１／２～４／５"
+   },
+   {
+    "value": "４５０",
+    "url": "https://shoryokuka.jp/subsidy/ithojokin/",
+    "quote": "最大１５０万円～４５０万円 補助率：１／２～４／５"
+   },
+   {
+    "value": "5",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "quote": "シミュレーション①：生産管理クラウド（月5万円・20名製造業）"
+   },
+   {
+    "value": "10",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "quote": "シミュレーション②：品質検査AIクラウド（月10万円・食品製造業）"
+   },
+   {
+    "value": "450",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "quote": "通常枠の補助率は1/2以内（最低賃金近傍の従業員が多い場合は2/3以内）、補助額は5万円〜450万円で、会計・受発注・決済の機能を持つツールはインボイス枠（インボイス対応類型）で最大3/4（小規模事業者は4/5）の補助を受けられます"
+   },
+   {
+    "value": "150",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "quote": "5万〜150万円未満"
+   },
+   {
+    "value": "50",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "quote": "〜50万円部分は3/4以内（小規模事業者4/5以内）、50万円超部分は2/3以内"
+   },
+   {
+    "value": "350",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "quote": "最大350万円（会計・受発注・決済のうち1機能だけなら50万円）"
+   },
+   {
+    "value": "6",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "quote": "月10名利用で12万〜21.6万円（2年自己負担）"
+   },
+   {
+    "value": "8",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "quote": "10.8〜59.8万円（2年自己負担、プロフェッショナルプラン除く）"
+   },
+   {
+    "value": "7",
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "quote": "6.6〜47.7万円（2年自己負担、エンタープライズ除く）"
+   },
+   {
+    "value": "5",
+    "url": "https://www.cpu-net.co.jp/form/itsubsidy.html",
+    "quote": "［１プロセス以上］5万円 ～"
+   },
+   {
+    "value": "150",
+    "url": "https://www.cpu-net.co.jp/form/itsubsidy.html",
+    "quote": "［４プロセス以上］150万円 ～"
+   }
+  ]
+ },
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://www.e-stat.go.jp/stat-search/database?page=1&layout=dataset&cycle=0&toukei=00200553&tstat=000001145590&tclass1=000001145649&tclass2=000001145668&tclass3=000001169888&lid=000001178406&tclass4val=0&statdisp_id=0004003967",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/data/e-census/2021/kekka/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/r03_index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-stat.go.jp/stat-search/files?page=1&bunya_l=07&layout=dataset&toukei=00200553&stat_infid=000040067885",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000003d2000000955",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://bisai-monozukuri.com/membership/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/categories/7198/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://j-net21.smrj.go.jp/solution/qa/marketanalysis/Q1078.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://genba-media.com/article/moross",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smbiz.asahi.com/article/16998311",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dentou-chousen.jp/company/9324/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.new-ceo.jp/interview_part/no13/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsudenshi.co.jp/11830/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E3%82%B3%E3%82%B9%E3%83%88/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mfg-hack.com/metal-parts-processing/2704/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.sharelab.jp/study/metal-3dprinter/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://j3d.co.jp/casestudy/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://jampt.jp/column/column_1425/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://it-shien.smrj.go.jp/applicant/subsidy/normal/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shoryokuka.jp/subsidy/ithojokin/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cpu-net.co.jp/form/itsubsidy.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://advocacy.sba.gov/2025/03/10/facts-about-small-business-manufacturing-statistics-2025/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ibisworld.com/united-states/industry/metalworking-machinery-manufacturing/704/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://nam.org/member-services/smm-membership/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fortunebusinessinsights.com/metalworking-equipment-market-111062",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ecisolutions.com/en-au/industries/manufacturing/machine-shop-software/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/eyar/n/ndc4cf6bb27a9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/amauchi_industry/n/ndfff2c778db1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/amauchi_industry/n/n608535d8aadf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/tomotake94/status/2006933549832876411",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ig_evearth",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/miyoshi.co.jp/videos/-%E7%90%83%E4%BD%93%E3%81%AF%E3%81%A9%E3%81%86%E3%82%84%E3%81%A3%E3%81%A6%E5%8A%A0%E5%B7%A5%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%81%AE%E3%81%93%E3%81%AE%E9%87%91%E5%B1%9E%E3%81%AE%E7%90%83%E3%81%AF%E3%83%9E%E3%82%B7%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%BB%E3%83%B3%E3%82%BF%E3%81%AE5%E8%BB%B8%E5%8A%A0%E5%B7%A5%E3%82%84%E6%B2%BB%E5%85%B7%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E8%A3%BD%E4%BD%9C%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E5%88%9D%E8%A9%A6%E4%BD%9C%E3%81%A7%E3%81%AF%E6%80%9D%E3%82%8F%E3%81%AC%E5%A4%B1%E6%95%97%E3%82%82%E3%81%82%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%E3%81%8C%E7%84%A1%E4%BA%8B%E7%90%83%E3%82%92%E5%8A%A0%E5%B7%A5%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8%E3%81%AB%E6%88%90%E5%8A%9F/1797766344782043/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/eyar/n/ndc4cf6bb27a9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/koga0701/n/nd89e5498eb0f",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "金属加工・試作（小規模） 事業所数 経済センサス 従業者数 統計",
+   "results": [
+    "https://www.e-stat.go.jp/stat-search/database?page=1&layout=dataset&cycle=0&toukei=00200553&tstat=000001145590&tclass1=000001145649&tclass2=000001145668&tclass3=000001169888&lid=000001178406&tclass4val=0&statdisp_id=0004003967",
+    "https://www.stat.go.jp/data/e-census/2021/kekka/index.html",
+    "https://www.meti.go.jp/statistics/tyo/census/r3result/r03_index.html",
+    "https://www.e-stat.go.jp/stat-search/files?page=1&bunya_l=07&layout=dataset&toukei=00200553&stat_infid=000040067885",
+    "https://catalog.data.metro.tokyo.lg.jp/dataset/t000003d2000000955",
+    "https://www.meti.go.jp/statistics/tyo/kkj/seizo_result.html",
+    "https://www.stat.go.jp/data/e-census/2021/kekka/pdf/k1_summary.pdf",
+    "https://www.city.chiba.jp/sogoseisaku/sogoseisaku/kikaku/tokei/03keisen.html",
+    "https://www.jdmia.or.jp/toukei/about_toukei_2026.pdf",
+    "https://www.e-stat.go.jp/stat-search/database?layout=dataset&statdisp_id=0004003966"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "金属加工・試作（小規模） 業界団体 会員数 加盟店数",
+   "results": [
+    "https://bisai-monozukuri.com/membership/",
+    "https://metoree.com/categories/7198/",
+    "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/",
+    "https://www.zen.co.jp/",
+    "https://j-net21.smrj.go.jp/solution/qa/marketanalysis/Q1078.html",
+    "https://japan-parts.org/memberlist/",
+    "https://yoshida-seiko.jp/news/890/",
+    "https://www.ric-shizuoka.or.jp/images/833.pdf",
+    "https://batonz.jp/sell_cases/80200",
+    "https://ja.wikipedia.org/wiki/非鉄金属関連の業界団体の一覧"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "金属加工・試作（小規模） 社長 インタビュー 人手不足 後継者 課題",
+   "results": [
+    "https://genba-media.com/article/moross",
+    "https://smbiz.asahi.com/article/16998311",
+    "https://dentou-chousen.jp/company/9324/",
+    "https://www.new-ceo.jp/interview_part/no13/",
+    "https://mitsudenshi.co.jp/11830/",
+    "https://j-net21.smrj.go.jp/special/vibrant/2017053101.html",
+    "https://www.chusho.meti.go.jp/koukai/kenkyukai/hitodetaiou/2017/170331torimatomejireisyu.pdf",
+    "https://monozukuri.co.jp/article/786/",
+    "https://note.com/monozukuribito/n/n3f8921ae3a19",
+    "https://www.jfc.go.jp/n/findings/pdf/ronbun2411_01.pdf"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "金属加工・試作（小規模） 3Dプリンター 導入事例 価格 小規模",
+   "results": [
+    "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E3%82%B3%E3%82%B9%E3%83%88/",
+    "https://mfg-hack.com/metal-parts-processing/2704/",
+    "https://news.sharelab.jp/study/metal-3dprinter/",
+    "https://j3d.co.jp/casestudy/",
+    "https://jampt.jp/column/column_1425/",
+    "https://3day-printer.com/media/product-service/3d-printer-metal/",
+    "https://www.recmbus-3dprint.com/example/make.html",
+    "https://monoist.itmedia.co.jp/mn/articles/1903/01/news024.html",
+    "https://www.kinzoku.co.jp/media/techinfo/about-metal-3dprinter",
+    "https://www.ricoh.co.jp/3dp/case"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "金属加工・試作（小規模） ソフト 月額 導入 IT導入補助金",
+   "results": [
+    "https://it-shien.smrj.go.jp/applicant/subsidy/normal/",
+    "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "https://shoryokuka.jp/subsidy/ithojokin/",
+    "https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/",
+    "https://www.cpu-net.co.jp/form/itsubsidy.html",
+    "https://www.daishin-giken.co.jp/ithojo/index.html",
+    "https://nsksystem.co.jp/topic/it_donyu.html",
+    "https://www.smart-go.net/it-hojo_ko.html",
+    "https://kikaicatalog.com/blog/digital_it_2026/",
+    "https://www.chusho.meti.go.jp/koukai/yosan/r7/r6_it_summary.pdf"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "small metal machining workshop small business owners statistics establishments employees spending software",
+   "results": [
+    "https://advocacy.sba.gov/2025/03/10/facts-about-small-business-manufacturing-statistics-2025/",
+    "https://www.ibisworld.com/united-states/industry/metalworking-machinery-manufacturing/704/",
+    "https://nam.org/member-services/smm-membership/",
+    "https://www.fortunebusinessinsights.com/metalworking-equipment-market-111062",
+    "https://www.ecisolutions.com/en-au/industries/manufacturing/machine-shop-software/",
+    "https://www.selecthub.com/research/top-job-shop-software/",
+    "https://www.pasbdc.org/newsampleindustryanalysis/",
+    "https://www.gardnerintelligence.com/report/gbi",
+    "https://eziil.com/best-manufacturing-software-small-business/",
+    "https://advocacy.sba.gov/2025/06/30/2025-small-business-profiles-for-the-states-territories-and-nation/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 金属加工・試作（小規模）",
+   "results": [
+    "https://note.com/amagasaki_mono/n/na20d8c674dab",
+    "https://note.com/eyar/n/ndc4cf6bb27a9",
+    "https://note.com/amauchi_industry/n/ndfff2c778db1",
+    "https://note.com/amauchi_industry/n/n608535d8aadf",
+    "https://note.com/castem/n/n343d72c65d5c",
+    "https://note.com/joyous_swift3677/n/n34b20acffc96",
+    "https://note.com/akmy/n/nfa147d40652a",
+    "https://note.com/swic/n/ncd805a0f7376",
+    "https://note.com/castem/n/nf9ffb25c2485",
+    "https://note.com/niigata_nbk/n/nc5dc22c3e1b6"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com 金属加工・試作（小規模）",
+   "results": [
+    "https://x.com/dmgmorijapan/status/2121211592075595870",
+    "https://x.com/tomotake94/status/2006933549832876411",
+    "https://x.com/Kintan_sessaku/status/1887388708661551268",
+    "https://x.com/ig_evearth",
+    "https://x.com/hashtag/%E6%A8%B9%E8%84%82%E5%8A%A0%E5%B7%A5",
+    "https://x.com/wadass1923",
+    "https://x.com/SUTOH_KIKAI",
+    "https://x.com/paurooteri/status/2099980902684385301",
+    "https://x.com/ig_evearth/status/2115358017252384931",
+    "https://x.com/mtd_weldy/status/2052523873632223628"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com 金属加工・試作（小規模）",
+   "results": [
+    "https://jp.linkedin.com/pulse/from-prototype-production-choosing-right-cnc-machining-clyde-verse-oac9c?tl=ja",
+    "https://jp.linkedin.com/pulse/%E5%B0%8F%E5%9E%8B%E7%94%A3%E6%A5%AD%E7%94%A8%E3%83%A1%E3%82%BF%E3%83%ABam%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E5%B8%82%E5%A0%B4%E3%81%AE%E8%A6%8F%E6%A8%A1%E3%82%B7%E3%82%A7%E3%82%A2%E4%BA%88%E6%B8%AC%E6%88%90%E9%95%B7%E7%8E%87108%E3%81%8A%E3%82%88%E3%81%B32026%E5%B9%B4%E3%81%8B%E3%82%892033%E5%B9%B4%E3%81%BE%E3%81%A7%E3%81%AE%E8%B2%A9%E5%A3%B2-7525967629472415745-pkq3e",
+    "https://jp.linkedin.com/pulse/%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%BF%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%83%E3%83%88%E5%88%87%E6%96%AD%E6%A9%9F-%E5%B8%82%E5%A0%B4%E5%88%86%E6%9E%902026%E5%B9%B4%E3%81%8B%E3%82%892033%E5%B9%B4%E3%81%AB%E3%81%8B%E3%81%91%E3%81%A6141%E3%81%AEcagr%E3%81%AB%E3%82%88%E3%82%8B%E5%B0%86%E6%9D%A5%E3%81%AE%E6%88%90%E9%95%B7%E3%83%88%E3%83%AC%E3%83%B3%E3%83%89%E3%81%A8%E5%8F%8E%E7%9B%8A%E4%BA%88%E6%B8%AC-rhewe",
+    "https://jp.linkedin.com/pulse/5%E8%BB%B8cnc%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%E5%B8%82%E5%A0%B4%E3%81%AE%E5%8B%95%E5%90%91%E5%88%86%E6%9E%902026%E5%B9%B4%E3%81%8B%E3%82%892033%E5%B9%B4%E3%81%AB%E3%81%8B%E3%81%91%E3%81%A6%E5%B9%B4%E5%B9%B3%E5%9D%87%E6%88%90%E9%95%B7%E7%8E%8759%E3%81%A7%E3%81%AE%E6%88%90%E9%95%B7%E3%81%8C%E8%A6%8B%E8%BE%BC%E3%81%BE%E3%82%8C%E3%82%8B-kettle-kinetics-cdh4e",
+    "https://jp.linkedin.com/pulse/%E4%B8%96%E7%95%8C%E3%81%AE%E3%82%AD%E3%83%A3%E3%83%93%E3%83%8D%E3%83%83%E3%83%88%E5%9E%8B%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC%E5%8A%A0%E5%B7%A5%E6%A9%9F%E5%B8%82%E5%A0%B4%E3%83%88%E3%83%AC%E3%83%B3%E3%83%89%E3%81%AE%E5%A4%89%E5%8C%96%E3%81%AB%E3%82%82%E3%81%8B%E3%81%8B%E3%82%8F%E3%82%89%E3%81%9A%E6%88%90%E9%95%B7%E3%81%8C%E8%A6%8B%E8%BE%BC%E3%81%BE%E3%82%8C2026%E5%B9%B4%E3%81%8B%E3%82%892033%E5%B9%B4%E3%81%AB%E3%81%8B%E3%81%91%E3%81%A6ca-7518838502206193664-yzxle",
+    "https://jp.linkedin.com/company/ec-international-group",
+    "https://jp.linkedin.com/pulse/%E5%B0%8F%E5%9E%8B%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC%E5%88%87%E6%96%AD%E6%A9%9F%E5%B8%82%E5%A0%B4%E3%81%AE%E5%B0%86%E6%9D%A5%E5%8B%95%E5%90%91%E3%81%A8%E7%AB%B6%E5%90%88%E7%8A%B6%E6%B3%812026%E5%B9%B4%E3%81%8B%E3%82%892033%E5%B9%B4%E3%81%AB%E3%81%8B%E3%81%91%E3%81%A6cagr134%E3%81%A7%E6%8B%A1%E5%A4%A7%E3%81%8C%E8%A6%8B%E8%BE%BC%E3%81%BE%E3%82%8C%E3%82%8B%E4%BA%88%E6%B8%AC-lunge-logic-y1lfe",
+    "https://jp.linkedin.com/company/sakaikinzoku",
+    "https://jp.linkedin.com/jobs/view/%EF%BC%9C%E8%8C%85%E9%87%8E%E5%B8%82%EF%BC%9E%E8%87%AA%E5%8B%95%E8%BB%8A%E9%83%A8%E5%93%81%E3%81%AE%E3%83%9E%E3%82%B7%E3%83%B3%E5%8A%A0%E5%B7%A5-%E6%97%A5%E6%89%95%E3%81%84ok%E3%80%90%E6%9C%AA%E7%B5%8C%E9%A8%93ok%EF%BC%81%E3%83%93%E3%82%AE%E3%83%8A%E3%83%BC%E6%B4%BB%E8%BA%8D%E4%B8%AD%E2%99%AA%E3%80%91%E6%AE%8B%E6%A5%AD%E3%81%BB%E3%81%BC%E3%83%8A%E3%82%B7%EF%BC%81%E3%83%98%E3%82%A2%E3%82%AB%E3%83%A9%E3%83%BCok%EF%BC%81-at-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E7%B6%9C%E5%90%88%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2%E3%82%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3-4451386269",
+    "https://jp.linkedin.com/in/晓敏-文-04ab2713a"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com 金属加工・試作（小規模）",
+   "results": [
+    "https://www.facebook.com/watanabe.mfg/",
+    "https://www.facebook.com/fufufukouba/videos/%E7%B2%BE%E5%AF%86%E3%83%9F%E3%83%8B%E6%97%8B%E7%9B%A4%E3%81%A7%E7%B2%BE%E5%AF%86%E9%83%A8%E5%93%81%E8%A3%BD%E9%80%A0/1720547189106826/",
+    "https://www.facebook.com/miyoshi.co.jp/videos/-%E7%90%83%E4%BD%93%E3%81%AF%E3%81%A9%E3%81%86%E3%82%84%E3%81%A3%E3%81%A6%E5%8A%A0%E5%B7%A5%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%81%AE%E3%81%93%E3%81%AE%E9%87%91%E5%B1%9E%E3%81%AE%E7%90%83%E3%81%AF%E3%83%9E%E3%82%B7%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%BB%E3%83%B3%E3%82%BF%E3%81%AE5%E8%BB%B8%E5%8A%A0%E5%B7%A5%E3%82%84%E6%B2%BB%E5%85%B7%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E8%A3%BD%E4%BD%9C%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E5%88%9D%E8%A9%A6%E4%BD%9C%E3%81%A7%E3%81%AF%E6%80%9D%E3%82%8F%E3%81%AC%E5%A4%B1%E6%95%97%E3%82%82%E3%81%82%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%E3%81%8C%E7%84%A1%E4%BA%8B%E7%90%83%E3%82%92%E5%8A%A0%E5%B7%A5%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8%E3%81%AB%E6%88%90%E5%8A%9F/1797766344782043/",
+    "https://www.facebook.com/littlelabkochi/videos/%E7%B0%A1%E6%98%93%E9%87%91%E5%9E%8B%E3%81%AE%E8%A8%AD%E8%A8%88%E3%81%8B%E3%82%89%E9%87%91%E5%9E%8B%E8%A3%BD%E4%BD%9C%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%81%AE%E6%88%90%E5%BD%A2%E3%81%BE%E3%81%A7%E3%83%AF%E3%83%B3%E3%82%B9%E3%83%88%E3%83%83%E3%83%97%E3%81%A7%E6%89%BF%E3%82%8A%E3%81%BE%E3%81%99%E7%B0%A1%E6%98%93%E9%87%91%E5%9E%8B%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%83%AF%E3%83%B3%E3%82%B9%E3%83%88%E3%83%83%E3%83%97%E3%82%8A%E3%81%A8%E3%82%8B%E3%83%A9%E3%83%9C-%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E6%88%90%E5%BD%A2/2170551644343649/",
+    "https://www.facebook.com/100057333915221/videos/%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD-ai%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88-%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E6%94%BE%E9%9B%BB%E5%8A%A0%E5%B7%A5-%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88-%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5/1703113701525706/",
+    "https://www.facebook.com/takahashi.machining/videos/%E3%83%8B%E3%83%87%E3%83%83%E3%82%AFokk%E6%A5%B5%E9%99%90%E7%B2%BE%E5%BA%A6-%E9%87%8D%E8%A6%81%E7%B2%BE%E5%AF%86%E9%83%A8%E5%93%81%E3%81%AE%E7%A5%9E%E4%BB%95%E4%B8%8A%E3%81%92-%E5%B0%8F%E5%9E%8B%E6%A9%9F%E6%A2%B0%E3%83%8B%E3%83%87%E3%83%83%E3%82%AFokk%E3%81%A7%E8%B6%85%E9%87%8D%E8%A6%81%E3%81%AA%E7%B2%BE%E5%AF%86%E6%A9%9F%E5%99%A8%E9%83%A8%E5%93%81%E3%81%AE%E4%BB%95%E4%B8%8A%E3%81%92%E5%8A%A0%E5%B7%A5%E3%81%AB%E6%8C%91%E6%88%A6-%E3%82%A8%E3%83%B3%E3%83%89%E3%83%9F%E3%83%AB%E3%81%A7%E6%A5%B5%E3%82%81%E3%82%8B%E9%9D%A2%E7%B2%BE%E5%BA%A6%E3%81%A8%E7%9B%B4%E8%A7%92%E5%BA%A6%E3%82%B7%E3%83%93%E3%82%A2%E3%81%AA%E4%B8%96%E7%95%8C%E3%81%A0%E3%81%91/1360879838757471/",
+    "https://www.facebook.com/toyosatokinzoku/",
+    "https://www.facebook.com/100093465984542/videos/we-are-manufacturing-soft-jaws-from-large-size-to-small-size-this-time-we-will-i/28644445968556408/",
+    "https://www.facebook.com/DMGMORI.CO/posts/dmgmori%E3%81%AE%E5%8F%96%E3%82%8A%E7%B5%84%E3%81%BF-amazing-creations-made-by-machining-the-cutting-dream-contest-2026/1750621143738382/",
+    "https://www.facebook.com/sisakubisai/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "金属加工・試作（小規模） note 社長",
+   "results": [
+    "https://note.com/mobio_osaka/n/n8f11e9f2428b",
+    "https://note.com/eyar/n/ndc4cf6bb27a9",
+    "https://note.com/tame_ni_naru/n/n5d38b930c13d",
+    "https://note.com/koga0701/n/nd89e5498eb0f",
+    "https://note.com/mobio_osaka/n/n8593ee315cf0",
+    "https://note.com/mobio_osaka/n/n6f64b4861aaf",
+    "https://note.aktio.co.jp/business/20200708-1550.html",
+    "https://note.com/mobio_osaka/n/n0b31c394b511",
+    "https://note.com/sugimoto_seiki/n/n0293a424da7c",
+    "https://note.com/mil_biz/all"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "金属加工・試作（小規模） X 投稿",
+   "results": [
+    "https://x.com/norion_tech",
+    "https://takumi-senpai.com/blog/cutting-industry-x-usage/",
+    "https://www.kyokutouseiki.co.jp/president-column/machine-shop-social-media-communication/",
+    "https://mdfujimaki.com/sample-page/%E6%8A%95%E7%A8%BF",
+    "https://fukuipress.jp/1shisaku",
+    "https://x.com/bisai_matsuura",
+    "https://www.ks-model.com/services/",
+    "https://1-off.jp/",
+    "https://asiaplanning.com/machining/column/column-4733/",
+    "https://www.anazawa.co.jp/2026/07/27/metalworking-prototyping/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "small metal machining workshop site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/pulse/general-metal-fabrication-vietnam-brief-description-process-nguyen",
+    "https://ae.linkedin.com/company/mechden-steel-fabrication-llc",
+    "https://www.linkedin.com/pulse/why-marking-matters-more-than-looks-structural-steel-fabrication-liu-cupoc",
+    "https://cn.linkedin.com/in/cherry-liu-bb162b310",
+    "https://uk.linkedin.com/company/jbi-engineering-nw-ltd",
+    "https://cn.linkedin.com/company/zintilon",
+    "https://au.linkedin.com/company/mentl-metal-fabrications",
+    "https://uz.linkedin.com/company/musakacnc",
+    "https://es.linkedin.com/company/sendcutsend?trk=similar-pages_result-card_full-click",
+    "https://www.linkedin.com/company/metal-pro-inc"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "項目3_目の高さ": "記載なし（読んだ38頁・検索13回）",
+  "項目4_比較相手": "記載なし（読んだ38頁・検索13回）"
+ }
+}

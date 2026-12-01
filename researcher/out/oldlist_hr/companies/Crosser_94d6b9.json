@@ -1,0 +1,1596 @@
+{
+ "name": "Crosser",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial IoT / Edge Computing｜未接触",
+ "researched_at": "2026-12-01T05:17:36.083449+00:00",
+ "official_url": "https://crosser.io/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": ". In-memory processing for millisecond processing latency and high throughput.",
+    "url": "https://crosser.io/",
+    "pass": 1
+   },
+   {
+    "quote": "With real-time processing capabilities you can do more.",
+    "url": "https://crosser.io/",
+    "pass": 1
+   },
+   {
+    "quote": "The modern enterprise is event-driven and real-time enabled. The foundation for this is the ability to connect to any data source and capture and act on changes. New data, updated data or deleted data. We have you covered for all of it.",
+    "url": "https://crosser.io/",
+    "pass": 1
+   },
+   {
+    "quote": ". Process streams of IoT data and take actions based on smart conditions.",
+    "url": "https://crosser.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Apply fixed rules, custom algorithms or ML/AI models on streaming data to detect anomalies on IoT data, Video/Audio, user behaviour or transactions.",
+    "url": "https://crosser.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Intelligent Processing for your Integration & ETL Pipelines",
+    "url": "https://crosser.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Add advanced real-time processing, stream analytics and logic to your integration and ETL pipelines and get ready-to-use data in minutes. Or improve your operational efficiency with smart automations.",
+    "url": "https://crosser.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Streams from IoT, machines, Video/Audio, transactions, logs and Apps.",
+    "url": "https://crosser.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Process & run analytics",
+    "url": "https://crosser.io/",
+    "pass": 1
+   },
+   {
+    "quote": "to any destination in the Cloud, on-prem or in the edge.",
+    "url": "https://crosser.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Dive into customer and partner projects",
+    "url": "https://crosser.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Use the simplicity of Flows-as-a-Service for your SaaS and Cloud services and leverage self-hosted nodes for on-premise data or self-host in your own Cloud. The only platform where you can",
+    "url": "https://crosser.io/",
+    "pass": 1
+   },
+   {
+    "quote": "on-prem behind the firewall.",
+    "url": "https://crosser.io/",
+    "pass": 1
+   },
+   {
+    "quote": ". Pre-process data in the edge, on-premise or in the cloud.",
+    "url": "https://crosser.io/",
+    "pass": 1
+   },
+   {
+    "quote": "for integration, stream analytics and event processing.",
+    "url": "https://crosser.io/",
+    "pass": 1
+   },
+   {
+    "quote": "by leveraging hybrid edge, on-premise and multi-cloud for the ultimate balance of data processing cost and performance.",
+    "url": "https://crosser.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Design and deploy your first Intelligent data processing pipelines today!",
+    "url": "https://crosser.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Crosser designs and develops a hybrid-first Streaming Analytics & Integration software for any Cloud, On-premise or Edge. The Crosser Platform enables real-time processing of streaming, event-driven or batch data for Intelligent Pipelines & Automations and for Industrial IoT. All managed from a single Control Center and powered by a low-code and low-effort experience.",
+    "url": "https://crosser.io/",
+    "pass": 1
+   },
+   {
+    "quote": "IFS develops and delivers enterprise software for companies around the world designed and built to respond to customers’ needs when shifting to digital business models.",
+    "url": "https://www.crosser.io/partners/partner-pages/ifs/",
+    "pass": 1
+   },
+   {
+    "quote": "All American Poly selects IFS Cloud as its core ERP, alongside Crosser to bridge the gap between shop floor data and enterprise processes, delivering accurate insights and a rapid implementation.",
+    "url": "https://www.crosser.io/partners/partner-pages/ifs/",
+    "pass": 1
+   },
+   {
+    "quote": "In this video, Crosser CTO, Dr. Göran Appelquist, demonstrates with a simple yet powerful flow, how the Crosser Data Trigger Module can monitor values coming from any number of data sources, and trigger events based on predefined conditions.",
+    "url": "https://www.crosser.io/partners/partner-pages/ifs/",
+    "pass": 1
+   },
+   {
+    "quote": "Design and deploy your first Intelligent data processing pipelines today!",
+    "url": "https://www.crosser.io/partners/partner-pages/ifs/",
+    "pass": 1
+   },
+   {
+    "quote": "Crosser designs and develops a hybrid-first Streaming Analytics & Integration software for any Cloud, On-premise or Edge. The Crosser Platform enables real-time processing of streaming, event-driven or batch data for Intelligent Pipelines & Automations and for Industrial IoT. All managed from a single Control Center and powered by a low-code and low-effort experience.",
+    "url": "https://www.crosser.io/partners/partner-pages/ifs/",
+    "pass": 1
+   },
+   {
+    "quote": "AVEVA is a global leader in industrial software, sparking ingenuity to drive responsible use of the world’s resources. The company’s secure industrial cloud platform and applications enable businesses to harness the power of their information and improve collaboration with customers, suppliers and partners.",
+    "url": "https://www.crosser.io/partners/partner-pages/aveva/",
+    "pass": 1
+   },
+   {
+    "quote": "Crosser is radically simplifying the integration of the AVEVA product portfolio. By enabling a low code design and integration studio with pre-built connectors for AVEVA products and 800+ other industrial OT and IT systems.",
+    "url": "https://www.crosser.io/partners/partner-pages/aveva/",
+    "pass": 1
+   },
+   {
+    "quote": "Purpose built to bridge OT, IT and Data Science into any Industrial IoT project.",
+    "url": "https://www.crosser.io/partners/partner-pages/aveva/",
+    "pass": 1
+   },
+   {
+    "quote": "Reducing complexity for industrial integration projects",
+    "url": "https://www.crosser.io/partners/partner-pages/aveva/",
+    "pass": 1
+   },
+   {
+    "quote": "Suitable for both small and large projects",
+    "url": "https://www.crosser.io/partners/partner-pages/aveva/",
+    "pass": 1
+   },
+   {
+    "quote": "Crosser announces a full suite of connectors covering the AVEVA product portfolio, ranging from key on-premise applications to the newest applications running on the CONNECT platform.",
+    "url": "https://www.crosser.io/partners/partner-pages/aveva/",
+    "pass": 1
+   },
+   {
+    "quote": "This session showcases real-world use cases from joint AVEVA and Crosser projects, where the combined solutions —powered by low-code integrations— are simplifying complex industrial data workflows.",
+    "url": "https://www.crosser.io/partners/partner-pages/aveva/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore how Crosser and the AVEVA System Platform, empowers manufacturers to scale their Work Order Process Automation into SAP.",
+    "url": "https://www.crosser.io/partners/partner-pages/aveva/",
+    "pass": 1
+   },
+   {
+    "quote": "TAMKO Chooses Crosser as their Preferred Integration Platform",
+    "url": "https://www.crosser.io/partners/partner-pages/aveva/",
+    "pass": 1
+   },
+   {
+    "quote": "TAMKO has chosen Crosser as the integration platform to optimize and automate data-driven processes across their 11 factories.",
+    "url": "https://www.crosser.io/partners/partner-pages/aveva/",
+    "pass": 1
+   },
+   {
+    "quote": "In this video we show you how to use Crosser to get Machine Data into AVEVA Insight in the cloud.",
+    "url": "https://www.crosser.io/partners/partner-pages/aveva/",
+    "pass": 1
+   },
+   {
+    "quote": "Design and deploy your first Intelligent data processing pipelines today!",
+    "url": "https://www.crosser.io/partners/partner-pages/aveva/",
+    "pass": 1
+   },
+   {
+    "quote": "Crosser designs and develops a hybrid-first Streaming Analytics & Integration software for any Cloud, On-premise or Edge. The Crosser Platform enables real-time processing of streaming, event-driven or batch data for Intelligent Pipelines & Automations and for Industrial IoT. All managed from a single Control Center and powered by a low-code and low-effort experience.",
+    "url": "https://www.crosser.io/partners/partner-pages/aveva/",
+    "pass": 1
+   },
+   {
+    "quote": "Accelerate your projects together with Crosser",
+    "url": "https://www.crosser.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Intelligent data processing pipelines from edge to cloud",
+    "url": "https://www.crosser.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Provide the best Stream Analytics & Integration Platform. And partner for everything else.",
+    "url": "https://www.crosser.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Crosser’s broad capabilities in ONE platform simplifies any data engineering, Integration or IoT project. It makes collaboration between different teams easier and provides a lot of value.",
+    "url": "https://www.crosser.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "explore our partner programs and get in touch →",
+    "url": "https://www.crosser.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Cloud Providers, Enterprise SW, ERP, IoT Platforms",
+    "url": "https://www.crosser.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Why you'll like our program",
+    "url": "https://www.crosser.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Besides joint sales and marketing activities, we think sharing knowledge and opening new opportunities are essential for a successful partnership. Within our partner programs, you will:",
+    "url": "https://www.crosser.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "IoT edge best practice",
+    "url": "https://www.crosser.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Use cases and project examples",
+    "url": "https://www.crosser.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Design and deploy your first Intelligent data processing pipelines today!",
+    "url": "https://www.crosser.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Crosser designs and develops a hybrid-first Streaming Analytics & Integration software for any Cloud, On-premise or Edge. The Crosser Platform enables real-time processing of streaming, event-driven or batch data for Intelligent Pipelines & Automations and for Industrial IoT. All managed from a single Control Center and powered by a low-code and low-effort experience.",
+    "url": "https://www.crosser.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Intelligent data processing pipelines from edge to cloud",
+    "url": "https://www.crosser.io/solutions/industry-40/unified-namespace/",
+    "pass": 1
+   },
+   {
+    "quote": "What could you do with Intelligent Data Processing?",
+    "url": "https://www.crosser.io/solutions/industry-40/unified-namespace/",
+    "pass": 1
+   },
+   {
+    "quote": "With real-time processing capabilities you can do more.",
+    "url": "https://www.crosser.io/solutions/industry-40/unified-namespace/",
+    "pass": 1
+   },
+   {
+    "quote": "Talk to an Expert about your UNS project",
+    "url": "https://www.crosser.io/solutions/industry-40/unified-namespace/",
+    "pass": 1
+   },
+   {
+    "quote": "If you already have a centralized MQTT broker architecture, Crosser works perfectly in combination with it by preprocessing and preparing all the data in UNS format.",
+    "url": "https://www.crosser.io/solutions/industry-40/unified-namespace/",
+    "pass": 1
+   },
+   {
+    "quote": "you can leverage your cloud or storage data layer as the single version of the truth with data preprocessed in Crosser according to your UNS requirements.",
+    "url": "https://www.crosser.io/solutions/industry-40/unified-namespace/",
+    "pass": 1
+   },
+   {
+    "quote": "you build real-time data Flows in Crosser and deliver the data to the receiving system directly, in MQTT format or in any format the receiving system prefers.",
+    "url": "https://www.crosser.io/solutions/industry-40/unified-namespace/",
+    "pass": 1
+   },
+   {
+    "quote": "Intelligent Data Processing",
+    "url": "https://www.crosser.io/solutions/industry-40/unified-namespace/",
+    "pass": 1
+   },
+   {
+    "quote": "Hundreds of pre-built modules & templates",
+    "url": "https://www.crosser.io/solutions/industry-40/unified-namespace/",
+    "pass": 1
+   },
+   {
+    "quote": "Design and deploy your first Intelligent data processing pipelines today!",
+    "url": "https://www.crosser.io/solutions/industry-40/unified-namespace/",
+    "pass": 1
+   },
+   {
+    "quote": "Crosser designs and develops a hybrid-first Streaming Analytics & Integration software for any Cloud, On-premise or Edge. The Crosser Platform enables real-time processing of streaming, event-driven or batch data for Intelligent Pipelines & Automations and for Industrial IoT. All managed from a single Control Center and powered by a low-code and low-effort experience.",
+    "url": "https://www.crosser.io/solutions/industry-40/unified-namespace/",
+    "pass": 1
+   },
+   {
+    "quote": "Intelligent data processing pipelines from edge to cloud",
+    "url": "https://www.crosser.io/blog/clarebout-case-study-edge-analytics-for-the-factory-floor/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Crosser designs and develops a hybrid-first Streaming Analytics & Integration software for any Cloud, On-premise or Edge. The Crosser Platform enables real-time processing of streaming, event-driven or batch data for Intelligent Pipelines & Automations and for Industrial IoT. All managed from a single Control Center and powered by a low-code and low-effort experience.",
+    "url": "https://crosser.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Crosser as a global partner enables IFS customers to integrate, act on and create value from their IoT data. The combined solution empowers IFS customers to use machine data for digitalization of industrial use cases.",
+    "url": "https://www.crosser.io/partners/partner-pages/ifs/",
+    "pass": 1
+   },
+   {
+    "quote": "IFS Connected Factory",
+    "url": "https://www.crosser.io/partners/partner-pages/ifs/",
+    "pass": 1
+   },
+   {
+    "quote": "IFS Connected Factory solution offers seamless integration with a factory floor with advanced edge analytics capabilities.",
+    "url": "https://www.crosser.io/partners/partner-pages/ifs/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn more about Crosser for IFS Connected Factory here →",
+    "url": "https://www.crosser.io/partners/partner-pages/ifs/",
+    "pass": 1
+   },
+   {
+    "quote": "All American Poly selects IFS Cloud as its core ERP, alongside Crosser to bridge the gap between shop floor data and enterprise processes, delivering accurate insights and a rapid implementation.",
+    "url": "https://www.crosser.io/partners/partner-pages/ifs/",
+    "pass": 1
+   },
+   {
+    "quote": "IFS Connected Factory Documentation",
+    "url": "https://www.crosser.io/partners/partner-pages/ifs/",
+    "pass": 1
+   },
+   {
+    "quote": "Crosser designs and develops a hybrid-first Streaming Analytics & Integration software for any Cloud, On-premise or Edge. The Crosser Platform enables real-time processing of streaming, event-driven or batch data for Intelligent Pipelines & Automations and for Industrial IoT. All managed from a single Control Center and powered by a low-code and low-effort experience.",
+    "url": "https://www.crosser.io/partners/partner-pages/ifs/",
+    "pass": 1
+   },
+   {
+    "quote": "AVEVA is a global leader in industrial software, sparking ingenuity to drive responsible use of the world’s resources. The company’s secure industrial cloud platform and applications enable businesses to harness the power of their information and improve collaboration with customers, suppliers and partners.",
+    "url": "https://www.crosser.io/partners/partner-pages/aveva/",
+    "pass": 1
+   },
+   {
+    "quote": "Crosser is radically simplifying the integration of the AVEVA product portfolio. By enabling a low code design and integration studio with pre-built connectors for AVEVA products and 800+ other industrial OT and IT systems.",
+    "url": "https://www.crosser.io/partners/partner-pages/aveva/",
+    "pass": 1
+   },
+   {
+    "quote": "Purpose built to bridge OT, IT and Data Science into any Industrial IoT project.",
+    "url": "https://www.crosser.io/partners/partner-pages/aveva/",
+    "pass": 1
+   },
+   {
+    "quote": "Reducing complexity for industrial integration projects",
+    "url": "https://www.crosser.io/partners/partner-pages/aveva/",
+    "pass": 1
+   },
+   {
+    "quote": "This session showcases real-world use cases from joint AVEVA and Crosser projects, where the combined solutions —powered by low-code integrations— are simplifying complex industrial data workflows.",
+    "url": "https://www.crosser.io/partners/partner-pages/aveva/",
+    "pass": 1
+   },
+   {
+    "quote": "Crosser Low-code Streaming Analytics, Integration and Automation platform is a great complement to AVEVA and OSISoft PI for Industrial IoT.",
+    "url": "https://www.crosser.io/partners/partner-pages/aveva/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore how Crosser and the AVEVA System Platform, empowers manufacturers to scale their Work Order Process Automation into SAP.",
+    "url": "https://www.crosser.io/partners/partner-pages/aveva/",
+    "pass": 1
+   },
+   {
+    "quote": "TAMKO has chosen Crosser as the integration platform to optimize and automate data-driven processes across their 11 factories.",
+    "url": "https://www.crosser.io/partners/partner-pages/aveva/",
+    "pass": 1
+   },
+   {
+    "quote": "Crosser designs and develops a hybrid-first Streaming Analytics & Integration software for any Cloud, On-premise or Edge. The Crosser Platform enables real-time processing of streaming, event-driven or batch data for Intelligent Pipelines & Automations and for Industrial IoT. All managed from a single Control Center and powered by a low-code and low-effort experience.",
+    "url": "https://www.crosser.io/partners/partner-pages/aveva/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial SI & Deployment",
+    "url": "https://www.crosser.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Crosser designs and develops a hybrid-first Streaming Analytics & Integration software for any Cloud, On-premise or Edge. The Crosser Platform enables real-time processing of streaming, event-driven or batch data for Intelligent Pipelines & Automations and for Industrial IoT. All managed from a single Control Center and powered by a low-code and low-effort experience.",
+    "url": "https://www.crosser.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Crosser designs and develops a hybrid-first Streaming Analytics & Integration software for any Cloud, On-premise or Edge. The Crosser Platform enables real-time processing of streaming, event-driven or batch data for Intelligent Pipelines & Automations and for Industrial IoT. All managed from a single Control Center and powered by a low-code and low-effort experience.",
+    "url": "https://www.crosser.io/solutions/industry-40/unified-namespace/",
+    "pass": 1
+   },
+   {
+    "quote": "Clarebout Case Study - ML for the Factory Floor | Crosser",
+    "url": "https://www.crosser.io/blog/clarebout-case-study-edge-analytics-for-the-factory-floor/",
+    "pass": 1
+   },
+   {
+    "quote": "Edge Analytics for the Factory Floor. Enabling real-time integrations for MES and ERP. Implementing Machine Learning at scale.",
+    "url": "https://www.crosser.io/blog/clarebout-case-study-edge-analytics-for-the-factory-floor/",
+    "pass": 1
+   },
+   {
+    "quote": "for the Industrial Internet of Things (IIoT).",
+    "url": "https://www.crosser.io/blog/clarebout-case-study-edge-analytics-for-the-factory-floor/",
+    "pass": 1
+   },
+   {
+    "quote": "With manufacturing plants in Nieuwkerke and Waasten, both in Belgium, Clarebout works tirelessly to manufacture enough potato-based goods to meet the demand of its global clientele. In fact, its facilities never switch off.",
+    "url": "https://www.crosser.io/blog/clarebout-case-study-edge-analytics-for-the-factory-floor/",
+    "pass": 1
+   },
+   {
+    "quote": "Continuous manufacturing can be overwhelming for any plant. For Clarebout, handling a constant flow of potatoes with no chance for downtime made streamlining difficult.",
+    "url": "https://www.crosser.io/blog/clarebout-case-study-edge-analytics-for-the-factory-floor/",
+    "pass": 1
+   },
+   {
+    "quote": "This constant stream of activity made it difficult to sync-up operations. As a highly-automated producer that’s always keen to upgrade its equipment, Clarebout wanted to solve this issue — particularly as its plants produce so much data. However, this would prove challenging with data from multiple origins being siloed.",
+    "url": "https://www.crosser.io/blog/clarebout-case-study-edge-analytics-for-the-factory-floor/",
+    "pass": 1
+   },
+   {
+    "quote": "“We needed to see exactly what’s happening on our production lines and how that activity relates to the entire business,” Beun explained.",
+    "url": "https://www.crosser.io/blog/clarebout-case-study-edge-analytics-for-the-factory-floor/",
+    "pass": 1
+   },
+   {
+    "quote": "Edge analytics: a manufacturer’s glue",
+    "url": "https://www.crosser.io/blog/clarebout-case-study-edge-analytics-for-the-factory-floor/",
+    "pass": 1
+   },
+   {
+    "quote": "Contrary to what many manufacturers think, you don’t always need cloud providers to run an enterprise IIoT project. For Clarebout, the answer to its challenge would be found at the edge.",
+    "url": "https://www.crosser.io/blog/clarebout-case-study-edge-analytics-for-the-factory-floor/",
+    "pass": 1
+   },
+   {
+    "quote": "How does edge analytics software benefit this? It allows data produced by sensor-rich assets to be pre-processed in real-time closer to its source. When it is deployed on-premise — typically the shop floor — Crosser’s edge analytics software is installed on a server, or virtual machine, where it can process data from multiple on-premise sources.",
+    "url": "https://www.crosser.io/blog/clarebout-case-study-edge-analytics-for-the-factory-floor/",
+    "pass": 1
+   },
+   {
+    "quote": "Beun agrees that the agility of edge analytics has been a key ingredient in the project’s success: “We are no longer daunted by data that is so vast, it cannot tell a story. Now, factory data is not only smaller and more meaningful, but also joined together. We have found our data glue.”",
+    "url": "https://www.crosser.io/blog/clarebout-case-study-edge-analytics-for-the-factory-floor/",
+    "pass": 1
+   },
+   {
+    "quote": "Although it takes many manufacturing processes to transform a humble potato into its frozen final product, managing this data needn’t be chaotic. By processing data close to the source, in ways that are agile and don’t require complex coding, Clarebout can ensure its high-tech production plants deliver on-time.",
+    "url": "https://www.crosser.io/blog/clarebout-case-study-edge-analytics-for-the-factory-floor/",
+    "pass": 1
+   },
+   {
+    "quote": "Industry 4.0 / Industrial IoT",
+    "url": "https://www.crosser.io/blog/clarebout-case-study-edge-analytics-for-the-factory-floor/",
+    "pass": 1
+   },
+   {
+    "quote": "Crosser designs and develops a hybrid-first Streaming Analytics & Integration software for any Cloud, On-premise or Edge. The Crosser Platform enables real-time processing of streaming, event-driven or batch data for Intelligent Pipelines & Automations and for Industrial IoT. All managed from a single Control Center and powered by a low-code and low-effort experience.",
+    "url": "https://www.crosser.io/blog/clarebout-case-study-edge-analytics-for-the-factory-floor/",
+    "pass": 1
+   },
+   {
+    "quote": "Intelligent Integrations and ML for Industry 4.0 | Crosser Case Study",
+    "url": "https://www.crosser.io/blog/voestalpine-rotec-case-study-intelligent-integrations-and-ml-for-industry-40/",
+    "pass": 1
+   },
+   {
+    "quote": "Industry 4.0 / Industrial IoT",
+    "url": "https://www.crosser.io/blog/voestalpine-rotec-case-study-intelligent-integrations-and-ml-for-industry-40/",
+    "pass": 1
+   },
+   {
+    "quote": "Crosser designs and develops a hybrid-first Streaming Analytics & Integration software for any Cloud, On-premise or Edge. The Crosser Platform enables real-time processing of streaming, event-driven or batch data for Intelligent Pipelines & Automations and for Industrial IoT. All managed from a single Control Center and powered by a low-code and low-effort experience.",
+    "url": "https://www.crosser.io/blog/voestalpine-rotec-case-study-intelligent-integrations-and-ml-for-industry-40/",
+    "pass": 1
+   },
+   {
+    "quote": "Gebhardt Case Study - Towards Artificial Intelligence in Warehouse Automation | Crosser",
+    "url": "https://www.crosser.io/blog/gebhardt-case-study-towards-artificial-intelligence-in-warehouse-automation/",
+    "pass": 1
+   },
+   {
+    "quote": "Towards Artificial Intelligence in Warehouse Automation",
+    "url": "https://www.crosser.io/blog/gebhardt-case-study-towards-artificial-intelligence-in-warehouse-automation/",
+    "pass": 1
+   },
+   {
+    "quote": "GEBHARDT Fördertechnik was founded in 1952 as a mechanical engineering company and has a long-standing experience in developing and manufacturing of system solutions for intralogistics. With this broad range of knowledge GEBHARDT can deliver everything out of one hand: from planning, design, implementation and continuous support up to an optimally integrated solution for warehouse management.",
+    "url": "https://www.crosser.io/blog/gebhardt-case-study-towards-artificial-intelligence-in-warehouse-automation/",
+    "pass": 1
+   },
+   {
+    "quote": "As part of GEBHARDT’s digital transformation CEO Marco Gebhardt is preparing his company for the future. He calls the next generation of warehouse automation ”Innovation of Things”, based on the term ”Internet of Things” in which physical and virtual objects are interconnected in order to allow them to work together through information and communication techniques.",
+    "url": "https://www.crosser.io/blog/gebhardt-case-study-towards-artificial-intelligence-in-warehouse-automation/",
+    "pass": 1
+   },
+   {
+    "quote": "GEBHARDT’S warehouse solutions consist of all components of a modern warehouse automation system. For example to move containers from one storage location to another in a high rack, GEBHARDT uses fast and intelligent shuttles which they call ”GEBHARDT One-Level-Shuttle” or OLS.",
+    "url": "https://www.crosser.io/blog/gebhardt-case-study-towards-artificial-intelligence-in-warehouse-automation/",
+    "pass": 1
+   },
+   {
+    "quote": "GEBHARDT will use artificial intelligence in its warehouse automation to learn from the data collected during processing.",
+    "url": "https://www.crosser.io/blog/gebhardt-case-study-towards-artificial-intelligence-in-warehouse-automation/",
+    "pass": 1
+   },
+   {
+    "quote": "Time critical use cases can be implemented without the risk of processing delays caused by long data transmission between e.g. on-premise and the cloud.",
+    "url": "https://www.crosser.io/blog/gebhardt-case-study-towards-artificial-intelligence-in-warehouse-automation/",
+    "pass": 1
+   },
+   {
+    "quote": "Industry 4.0 / Industrial IoT",
+    "url": "https://www.crosser.io/blog/gebhardt-case-study-towards-artificial-intelligence-in-warehouse-automation/",
+    "pass": 1
+   },
+   {
+    "quote": "Crosser designs and develops a hybrid-first Streaming Analytics & Integration software for any Cloud, On-premise or Edge. The Crosser Platform enables real-time processing of streaming, event-driven or batch data for Intelligent Pipelines & Automations and for Industrial IoT. All managed from a single Control Center and powered by a low-code and low-effort experience.",
+    "url": "https://www.crosser.io/blog/gebhardt-case-study-towards-artificial-intelligence-in-warehouse-automation/",
+    "pass": 1
+   },
+   {
+    "quote": "Crosser Case Study - When palletizing meets Industry 4.0",
+    "url": "https://www.crosser.io/blog/mirka-case-study-when-palletizing-meets-industry-40/",
+    "pass": 1
+   },
+   {
+    "quote": "Like many other manufacturing facilities, Mirka’s site in Western Finland is home to a mismatch of data sources. Some equipment is modern, other pieces several generations old, and data previously remained in siloes. In the past, this wasn’t much of an issue — Mirka didn’t need its data in real time as it was only used for reporting purposes. But a new, digital strategy has changed this.",
+    "url": "https://www.crosser.io/blog/mirka-case-study-when-palletizing-meets-industry-40/",
+    "pass": 1
+   },
+   {
+    "quote": "Because Mirka distributes so many of its products internationally, the company was keen to reinvigorate its palletizing process. In the past, the journey from the production line to the delivery truck involved many manual steps.",
+    "url": "https://www.crosser.io/blog/mirka-case-study-when-palletizing-meets-industry-40/",
+    "pass": 1
+   },
+   {
+    "quote": "Attaching a RFID tag and Internet of Things (IoT)-enabled sensors to pallets provides greater visibility of the product the pallet is carrying, its location in the supply chain and its availability. Manufacturers can check that the right product is reaching the end user in the correct quantity, meeting quality assurance and saving money on waste and product recalls.",
+    "url": "https://www.crosser.io/blog/mirka-case-study-when-palletizing-meets-industry-40/",
+    "pass": 1
+   },
+   {
+    "quote": "Having access to this data is helpful, that’s for sure. However, Mirka needed a system that created value from that data. Getting all the information on the pallet’s status back to the plant was just as important as getting the pallets out there in the first instance.",
+    "url": "https://www.crosser.io/blog/mirka-case-study-when-palletizing-meets-industry-40/",
+    "pass": 1
+   },
+   {
+    "quote": "“We wanted to receive all our palletizing data via a programmable logic controller (PLC), so we knew our products were in the right places at the right time, but we also wanted to transfer that data over to an enterprise resource planning (ERP) system so that the entire plant could benefit from it,” explained Granberg.",
+    "url": "https://www.crosser.io/blog/mirka-case-study-when-palletizing-meets-industry-40/",
+    "pass": 1
+   },
+   {
+    "quote": "We’re even looking into how Crosser could help us digitize other steps in our production, other than palletizing. Because we can test and tweak workflows before we implement them on the factory floor, the Crosser platform lets us approach IoT project with creativity. We believe the options are endless and look forward to seeing what else we can achieve in the future.\"",
+    "url": "https://www.crosser.io/blog/mirka-case-study-when-palletizing-meets-industry-40/",
+    "pass": 1
+   },
+   {
+    "quote": "Now, with the help of Crosser and the RFID tagging system, Mirka has boosted plant efficiency. Less people are needed to complete the same volume of work, meaning staff can be distributed to work on other areas of the plant.",
+    "url": "https://www.crosser.io/blog/mirka-case-study-when-palletizing-meets-industry-40/",
+    "pass": 1
+   },
+   {
+    "quote": "“We’re even looking into how Crosser could help us digitize other steps in our production, other than palletizing. Because we can test and tweak workflows before we implement them on the factory floor, the Crosser platform lets us approach IoT project with creativity. We believe the options are endless and look forward to seeing what else we can achieve in the future.”",
+    "url": "https://www.crosser.io/blog/mirka-case-study-when-palletizing-meets-industry-40/",
+    "pass": 1
+   },
+   {
+    "quote": "Industry 4.0 / Industrial IoT",
+    "url": "https://www.crosser.io/blog/mirka-case-study-when-palletizing-meets-industry-40/",
+    "pass": 1
+   },
+   {
+    "quote": "Mirka Case Study - When palletizing meets Industry 4.0",
+    "url": "https://www.crosser.io/blog/mirka-case-study-when-palletizing-meets-industry-40/",
+    "pass": 1
+   },
+   {
+    "quote": "Crosser designs and develops a hybrid-first Streaming Analytics & Integration software for any Cloud, On-premise or Edge. The Crosser Platform enables real-time processing of streaming, event-driven or batch data for Intelligent Pipelines & Automations and for Industrial IoT. All managed from a single Control Center and powered by a low-code and low-effort experience.",
+    "url": "https://www.crosser.io/blog/mirka-case-study-when-palletizing-meets-industry-40/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Stream Analytics & Integration",
+    "url": "https://www.crosser.io/resources/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how customers and partners have successfully partnered with Crosser for their industrial digitalization projects.",
+    "url": "https://www.crosser.io/resources/case-studies/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Crosser platform is now part of CONNECT",
+    "url": "https://crosser.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Crosser has been acquired by AVEVA",
+    "url": "https://crosser.io/",
+    "pass": 1
+   },
+   {
+    "quote": "But. It is only one part of a tech stack. Crosser is fully committed to partner with adjacent software and hardware vendors as well as system integrators and value added resellers that complement the Crosser Platform with other technologies or know-how.",
+    "url": "https://www.crosser.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "We believe that it is our responsibility in the technology ecosystem to lower the barrier and simplify for the end customers by working together.",
+    "url": "https://www.crosser.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "If you are part of the ecosystem,",
+    "url": "https://www.crosser.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "As part of GEBHARDT’s digital transformation CEO Marco Gebhardt is preparing his company for the future. He calls the next generation of warehouse automation ”Innovation of Things”, based on the term ”Internet of Things” in which physical and virtual objects are interconnected in order to allow them to work together through information and communication techniques.",
+    "url": "https://www.crosser.io/blog/gebhardt-case-study-towards-artificial-intelligence-in-warehouse-automation/",
+    "pass": 1
+   },
+   {
+    "quote": "When transferring wrapped pallets from production, determining their height and weight is a vital part of the process. However, for Mirka, completing this process was largely down to the guess work of workers who would estimate the height and weight of each pallet and input that data into an enterprise resource planning (ERP) system. Then, the pallets could be wrapped and the labels printed.",
+    "url": "https://www.crosser.io/blog/mirka-case-study-when-palletizing-meets-industry-40/",
+    "pass": 1
+   },
+   {
+    "quote": "Attaching a RFID tag and Internet of Things (IoT)-enabled sensors to pallets provides greater visibility of the product the pallet is carrying, its location in the supply chain and its availability. Manufacturers can check that the right product is reaching the end user in the correct quantity, meeting quality assurance and saving money on waste and product recalls.",
+    "url": "https://www.crosser.io/blog/mirka-case-study-when-palletizing-meets-industry-40/",
+    "pass": 1
+   },
+   {
+    "quote": "My career started in the academic world where I got a PhD in physics by researching large scale data acquisition systems for physics experiments, such as the LHC at CERN. After leaving academia I have been working in several tech startups in different management positions over the last 20 years.",
+    "url": "https://www.crosser.io/blog/databricks-and-crosser-resolving-manufacturing-quality-with-machine-vision-and-mlops-edge-to-cloud/",
+    "pass": 1
+   },
+   {
+    "quote": "With over 800 data connectors, Crosser.io ensures seamless connectivity to a wide array of data sources, including Manufacturing Execution Systems (MES) such as Aveva, various SQL databases and OPC servers and can communicate over the MQTT protocol.",
+    "url": "https://element61.be/en/resource/how-crosserio-can-facilitate-getting-your-ot-data-azure",
+    "pass": 3
+   },
+   {
+    "quote": "Almi Invest is Sweden’s most active startup investor. Almi Invest manages a total equity of SEK 3 billion and has since start invested in about 600 startups. Our best holdings have been divested to major industry players such as Google, Apple, Microsoft and Qlik or through successful IPOs such as Tobii and MIPS. Almi Invest is a Venture Capital company within the Almi Group.",
+    "url": "https://spintopventures.com/news/crosser-raises-e3-million-round-led-by-ntt-docomo-ventures-to-further-advance-its-lowcode-streaming-analytics-platform-for-industrial-iot-and-expand-to-east-asia-markets",
+    "pass": 3
+   },
+   {
+    "quote": "To be honest, the starting point when deciding on the name was the middle ground between F and T—the image of \"traveling back and forth between the two territories of logic and emotion.\" However, if you change the other three axes, the name actually ceases to hold true. Looking back, E, N, and P each carry a component of the word \"border crossing.\"",
+    "url": "https://note.com/qsona/n/na6348afb84be?hl=en",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "But. It is only one part of a tech stack. Crosser is fully committed to partner with adjacent software and hardware vendors as well as system integrators and value added resellers that complement the Crosser Platform with other technologies or know-how.",
+    "url": "https://www.crosser.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "explore our partner programs and get in touch →",
+    "url": "https://www.crosser.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Besides joint sales and marketing activities, we think sharing knowledge and opening new opportunities are essential for a successful partnership. Within our partner programs, you will:",
+    "url": "https://www.crosser.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Clarebout Potatoes is a producer of frozen potato products for private labels. Working closely with restaurant chains, retail giants and other major players in the food industry, Clarebout exports its products to more than 60 countries worldwide.",
+    "url": "https://www.crosser.io/blog/clarebout-case-study-edge-analytics-for-the-factory-floor/",
+    "pass": 1
+   },
+   {
+    "quote": "- Crosser, creator of a leading low-code platform for edge analytics for the Industrial Internet of Things (IIoT), and Triple-S, an industrial advisor and channel partner, have announced their collaboration as Triple-S extends its IIoT offering in Norway.",
+    "url": "https://www.crosser.io/blog/partners/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Tokyo Electron selects Crosser to enable a next-generation predictive maintenance system.",
+    "url": "https://www.crosser.io/resources/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Crosser is proud to announce its role in a recent project aimed at improving the remote support capabilities for semiconductor manufacturing equipment. In collaboration with Tokyo Electron (TEL) and Nippon Steel Solutions (NSSOL), Crosser's edge solutions have played a key role in enabling a next-generation predictive maintenance system.",
+    "url": "https://www.crosser.io/resources/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Tokyo Electron selects Crosser to enable a next-generation predictive maintenance system.",
+    "url": "https://www.crosser.io/blog/case-studies-testimonials/",
+    "pass": 1
+   },
+   {
+    "quote": "Crosser is proud to announce its role in a recent project aimed at improving the remote support capabilities for semiconductor manufacturing equipment. In collaboration with Tokyo Electron (TEL) and Nippon Steel Solutions (NSSOL), Crosser's edge solutions have played a key role in enabling a next-generation predictive maintenance system.",
+    "url": "https://www.crosser.io/blog/case-studies-testimonials/",
+    "pass": 1
+   },
+   {
+    "quote": "製造業向けエッジ処理型データ活用プラットフォームを提供する Crosser Technologies ABへの出資について | 株式会社NTTドコモ・ベンチャーズ",
+    "url": "https://www.nttdocomo-v.com/news/342lyd9dx/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社NTTドコモ・ベンチャーズ（本社：東京都港区、代表取締役社長：稲川 尚之、以下、NDV）は、同社が運用するファンドを通じて、製造業向けエッジ処理型データ活用プラットフォーム(*1)を提供するCrosser Technologies AB（本社：スウェーデン ストックホルム、代表取締役社長：Martin Thunman、以下、Crosser）に出資を行いました",
+    "url": "https://www.nttdocomo-v.com/news/342lyd9dx/",
+    "pass": 3
+   },
+   {
+    "quote": "今後日本においても、スマートファクトリーの実現に向け製造業のデジタル化を推進するサービスとして普及が見込まれています",
+    "url": "https://www.nttdocomo-v.com/news/342lyd9dx/",
+    "pass": 3
+   },
+   {
+    "quote": "日本は様々な医療機器が保険認可を受けており、安全で効率的な治療を受けられる環境にあります",
+    "url": "https://www.omichikai.or.jp/morinomiya_h/aso/equipment",
+    "pass": 3
+   },
+   {
+    "quote": "当院では条件が合えばそういった医療機器に加え、治験機器といった、まだ日本でも保険で認可されていない新しい医療機器も使用できる場合があります",
+    "url": "https://www.omichikai.or.jp/morinomiya_h/aso/equipment",
+    "pass": 3
+   },
+   {
+    "quote": "当院の川崎大三医師は日本にEluvia™ドラッグエルーティングステントの導入前の国際共同治験にも参加しており、数多くの使用経験があり多くの患者さんでその有効性・安全性を確認しています",
+    "url": "https://www.omichikai.or.jp/morinomiya_h/aso/equipment",
+    "pass": 3
+   },
+   {
+    "quote": "当院の川崎大三医師は海外（フランス）ですでに日本に導入前の段階から使用経験があり、日本にSuperaステントの導入段階早期から使用できる医師の一人です",
+    "url": "https://www.omichikai.or.jp/morinomiya_h/aso/equipment",
+    "pass": 3
+   },
+   {
+    "quote": "川崎大三医師は日本国内で最もアウトバックの使用経験がありその有効性・安全性を論文に報告しております",
+    "url": "https://www.omichikai.or.jp/morinomiya_h/aso/equipment",
+    "pass": 3
+   },
+   {
+    "quote": "東京エレクトロンに向け、半導体製造装置のグローバルリモート保全サービス高付加価値化を目指し、共同での技術検証、及びCrosser Technologies AB社のソリューション導入による新エッジ処理基盤の構築を支援｜プレスルーム｜日鉄ソリューションズ",
+    "url": "https://www.nssol.nipponsteel.com/press/2024/20241028_110000.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京エレクトロンに向け、半導体製造装置のグローバルリモート保全サービス高付加価値化を目指し、共同での技術検証、及びCrosser Technologies AB社のソリューション導入による新エッジ処理基盤の構築を支援",
+    "url": "https://www.nssol.nipponsteel.com/press/2024/20241028_110000.html",
+    "pass": 3
+   },
+   {
+    "quote": "日鉄ソリューションズ株式会社（本社：東京都港区、代表取締役社長：玉置 和彦、以下「NSSOL」）は、東京エレクトロン株式会社（本社：東京都港区、代表取締役社長：河合 利樹、以下「東京エレクトロン」）の製造する半導体製造装置のリモートサポートシステムの高付加価値化に向けて、共同で技術検証を行い、新たに遠隔からの故障予兆検出モニタリングを実現するためのエッジ処理基盤を構築し、その導入を支援いたしました",
+    "url": "https://www.nssol.nipponsteel.com/press/2024/20241028_110000.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京エレクトロンは、世界トップクラスの売上高、業界最大の装置出荷台数（約93,000台）を誇る半導体製造装置メーカーであり、グローバルに87の拠点を構えています",
+    "url": "https://www.nssol.nipponsteel.com/press/2024/20241028_110000.html",
+    "pass": 3
+   },
+   {
+    "quote": "半導体産業においては、世界的なサプライチェーンが形成されているため、東京エレクトロンは、グローバルに対応可能なリアルタイムでのリモート保全サービス「TELeMetrics™」を世界中の半導体メーカーに提供しています",
+    "url": "https://www.nssol.nipponsteel.com/press/2024/20241028_110000.html",
+    "pass": 3
+   },
+   {
+    "quote": "そうした課題に対し、東京エレクトロンはNSSOLと共同での技術検証を重ね、セキュリティ上の理由で自社の装置データを外部に出せない企業にも「TELeMetrics™」を提供できるようにするために、新たなエッジ処理システム基盤を利用した「遠隔予知保全システム」を構築し、2024年1月より本番環境での検証を開始いたしました",
+    "url": "https://www.nssol.nipponsteel.com/press/2024/20241028_110000.html",
+    "pass": 3
+   },
+   {
+    "quote": "今後もNSSOLは、エッジ処理基盤の導入を通じて東京エレクトロンのリモートメンテナンスサービスの価値向上、企業価値の向上を支援していくとともに、「Social Value Producer with Digital」をビジョンに掲げ、アプリケーション・基盤・通信を含めたトータルDXソリューションを提供し、日本のインダストリー4.0の実現に貢献していきます",
+    "url": "https://www.nssol.nipponsteel.com/press/2024/20241028_110000.html",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo Electron selects Crosser to enable a next-generation predictive maintenance system.",
+    "url": "https://www.crosser.io/blog/tokyo-electron-selects-crosser-to-enable-a-next-generation-predictive-maintenance-system/",
+    "pass": 3
+   },
+   {
+    "quote": "Crosser is proud to announce its role in a recent project aimed at improving the remote support capabilities for semiconductor manufacturing equipment. In collaboration with Tokyo Electron (TEL) and Nippon Steel Solutions (NSSOL), Crosser's edge solutions have played a key role in enabling a next-generation predictive maintenance system.",
+    "url": "https://www.crosser.io/blog/tokyo-electron-selects-crosser-to-enable-a-next-generation-predictive-maintenance-system/",
+    "pass": 3
+   },
+   {
+    "quote": "To address these challenges, NSSOL worked with Tokyo Electron to design an edge-based predictive maintenance platform, leveraging Crosser’s edge processing solutions. The system processes data locally, ensuring sensitive information remains secure while enabling accurate equipment failure predictions and real-time monitoring.",
+    "url": "https://www.crosser.io/blog/tokyo-electron-selects-crosser-to-enable-a-next-generation-predictive-maintenance-system/",
+    "pass": 3
+   },
+   {
+    "quote": "“Crosser is honored to have been selected as a key component in Tokyo Electron architecture, providing the required Edge analytics capabilities while adhering to the strict security requirements set by Tokyo Electron and its customers,” said Andrea Magnago, Director International Sales & Partners at Crosser.",
+    "url": "https://www.crosser.io/blog/tokyo-electron-selects-crosser-to-enable-a-next-generation-predictive-maintenance-system/",
+    "pass": 3
+   },
+   {
+    "quote": "For a detailed look at this case study, please visit the full Japanese press release on NSSOL’s website",
+    "url": "https://www.crosser.io/blog/tokyo-electron-selects-crosser-to-enable-a-next-generation-predictive-maintenance-system/",
+    "pass": 3
+   },
+   {
+    "quote": "“We believe that the visual programming capabilities that Crossers low-code platform offers can play a key role in accelerating the adoption of Industrial IoT. We look forward to partnering with Crosser to promote digitalization processes of manufacturing companies in Japan and globally”",
+    "url": "https://spintopventures.com/news/crosser-raises-e3-million-round-led-by-ntt-docomo-ventures-to-further-advance-its-lowcode-streaming-analytics-platform-for-industrial-iot-and-expand-to-east-asia-markets",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us for more information",
+    "url": "https://www.crosser.io/partners/partner-pages/ifs/crosser-and-ifs-connected-factory/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Crosser iQ™ システム - BD — Crosser iQ™ システム - BD Becton Dickinson https://www.bd.com > crosser-iq-ultrasonics-cto-device",
+    "url": "https://www.bd.com/ja-jp/products-and-solutions/products/product-families/crosser-iq-ultrasonics-cto-device",
+    "pass": 3
+   },
+   {
+    "quote": "ヤマハ「 CROSSER Z／S」新型モデル ブラジル市場に 導入 — ヤマハ「 CROSSER Z／S」新型モデル ブラジル市場に 導入 バイクのニュース https://bike-news.jp > ニュース",
+    "url": "https://bike-news.jp/post/252710",
+    "pass": 3
+   },
+   {
+    "quote": "Crosser ™ 振動式末梢血管貫通用カテーテル - BD — Crosser ™ 振動式末梢血管貫通用カテーテル - BD Becton Dickinson https://www.bd.com > crosser-cto-recanalization-catheters",
+    "url": "https://www.bd.com/ja-jp/products-and-solutions/products/product-families/crosser-cto-recanalization-catheters",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo Electron selects Crosser to enable a next-generation ... — Tokyo Electron selects Crosser to enable a next-generation ... crosser.io https://www.crosser.io > Blog",
+    "url": "https://www.crosser.io/blog/tokyo-electron-selects-crosser-to-enable-a-next-generation-predictive-maintenance-system/",
+    "pass": 3
+   },
+   {
+    "quote": "CROSSER iQシステム （ クロッサー iQカテーテル） — CROSSER iQシステム （ クロッサー iQカテーテル） 独立行政法人 医薬品医療機器総合機構 PDF https://www.pmda.go.jp > ResultDataSetPDF",
+    "url": "https://www.pmda.go.jp/PmdaSearch/kikiDetail/ResultDataSetPDF/780045_30600BZX00169000_A_01_02",
+    "pass": 3
+   },
+   {
+    "quote": "CROSSER translation in Japanese - Reverso Dictionary — CROSSER translation in Japanese - Reverso Dictionary Reverso Dictionary https://dictionary.reverso.net > english-japanese > crosser",
+    "url": "https://dictionary.reverso.net/english-japanese/crosser",
+    "pass": 3
+   },
+   {
+    "quote": "Stream Analytics & Integration | Crosser — Stream Analytics & Integration | Crosser crosser.io https://crosser.io",
+    "url": "https://crosser.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies | Crosser Resources — Case Studies | Crosser Resources crosser.io https://crosser.io > Resources",
+    "url": "https://crosser.io/resources/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Intelligent Integrations and ML for Industry 4.0 - Crosser .io — Intelligent Integrations and ML for Industry 4.0 - Crosser .io crosser.io https://crosser.io > blog > voestalpine-...",
+    "url": "https://crosser.io/blog/voestalpine-rotec-case-study-intelligent-integrations-and-ml-for-industry-40/",
+    "pass": 3
+   },
+   {
+    "quote": "How Crosser .io can facilitate getting your OT data to Azure — How Crosser .io can facilitate getting your OT data to Azure element61 https://element61.be > resource > how...",
+    "url": "https://element61.be/en/resource/how-crosserio-can-facilitate-getting-your-ot-data-azure",
+    "pass": 3
+   },
+   {
+    "quote": "White - Label and Embedded | Crosser Platform — White - Label and Embedded | Crosser Platform crosser.io https://crosser.io > Platform",
+    "url": "https://crosser.io/platform/deployment/crosser-white-label-and-embedded/",
+    "pass": 3
+   },
+   {
+    "quote": "Crosser - 2026 Company Profile, Funding & Competitors — Crosser - 2026 Company Profile, Funding & Competitors Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/crosser/__0OUIAV9sb8eKVf9FMdIL6yVhhbApzHDX9WZmS-xkj0E",
+    "pass": 3
+   },
+   {
+    "quote": "Crosser - Crunchbase Company Profile & Funding — Crosser - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > crosse...",
+    "url": "https://www.crunchbase.com/organization/crosser-technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Crosser raises €3 million round led by NTT DOCOMO ... — Crosser raises €3 million round led by NTT DOCOMO ... Spintop Ventures https://spintopventures.com > crosser-...",
+    "url": "https://spintopventures.com/crosser-raises-e3-million-round-led-by-ntt-docomo-ventures-to-further-advance-its-lowcode-streaming-analytics-platform-for-industrial-iot-and-expand-to-east-asia-markets/",
+    "pass": 3
+   },
+   {
+    "quote": "About - Crosser.io — About - Crosser.io crosser.io https://crosser.io > Company",
+    "url": "https://crosser.io/company/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Crosser Platform Reviews & Ratings 2026 - Gartner — Crosser Platform Reviews & Ratings 2026 - Gartner Gartner https://www.gartner.com > product",
+    "url": "https://www.gartner.com/reviews/product/crosser-platform",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "The Border Crosser (ENxP Personality Type)｜qsona - note The Border Crosser (ENxP Personality Type)｜qsona - note note https://note.com > 人文・思想 > 心理学",
+    "url": "https://note.com/qsona/n/na6348afb84be?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "There is no need to become a border- crosser from now ... - note There is no need to become a border- crosser from now ... - note note https://note.com > キャリア > 転職・キャリアチェンジ",
+    "url": "https://note.com/amano_shokyu/n/n7cd873f1e531?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "The Border Crosser (ENxP Personality Type)｜qsona",
+    "url": "https://note.com/qsona/n/na6348afb84be?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Border Crosser (ENxP Personality Type)",
+    "url": "https://note.com/qsona/n/na6348afb84be?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When taking the so-called 16Personalities test, my results show strong tendencies for the first, second, and fourth axes (E, N, P), but for the third axis, T (Thinking) versus F (Feeling), I consistently land right around 50%.",
+    "url": "https://note.com/qsona/n/na6348afb84be?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I used an AI (GPT-6 Astra) to conduct a deeper diagnostic, but the result was the same: the F/T axis remains inconclusive.",
+    "url": "https://note.com/qsona/n/na6348afb84be?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ENxP—ENTP or ENFP are the candidates, with T/F undetermined",
+    "url": "https://note.com/qsona/n/na6348afb84be?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When I read the descriptions for",
+    "url": "https://note.com/qsona/n/na6348afb84be?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "(Campaigner) on 16Personalities, they describe quite different colors. I feel that neither one fits me perfectly when I read them.",
+    "url": "https://note.com/qsona/n/na6348afb84be?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "So, I used an AI (Claude Fable 5.1) to generate a description of the ENxP personality type—where the T and F axes are in the middle—following the 16Personalities format. I found it quite accurate for who I am right now, which was interesting, so I am leaving it written down below. (I didn't clear the context, so my previous conversation history might have influenced it a bit...)",
+    "url": "https://note.com/qsona/n/na6348afb84be?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "There is no need to become a border-crosser from now on. The final design for you, who have already crossed over, to start moving this week｜天野零｜給与アップの仕組み",
+    "url": "https://note.com/amano_shokyu/n/n7cd873f1e531?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "There is no need to become a border-crosser from now on. The final design for you, who have already crossed over, to start moving this week",
+    "url": "https://note.com/amano_shokyu/n/n7cd873f1e531?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Let me be clear at the end. You are already a border-crosser.",
+    "url": "https://note.com/amano_shokyu/n/n7cd873f1e531?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "There is no need to become a border-crosser from now on.",
+    "url": "https://note.com/amano_shokyu/n/n7cd873f1e531?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "You have moved departments, changed industries, and relearned unfamiliar jobs. Each time, you have experienced the feeling of not fully belonging anywhere.",
+    "url": "https://note.com/amano_shokyu/n/n7cd873f1e531?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "You are a person who has already crossed borders many times. You just mistakenly thought of it as a weakness.",
+    "url": "https://note.com/amano_shokyu/n/n7cd873f1e531?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I am Rei Amano. A contractor for explosive salary increases.",
+    "url": "https://note.com/amano_shokyu/n/n7cd873f1e531?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In this series, I have broken down the qualities of a border-crosser.",
+    "url": "https://note.com/amano_shokyu/n/n7cd873f1e531?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Crosser Basketball Agency (@crosseragency) / X Crosser Basketball Agency (@crosseragency) / X X https://x.com > crosseragency",
+    "url": "https://x.com/crosseragency",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Crosser - Edge DataOps & Integration - LinkedIn Crosser - Edge DataOps & Integration - LinkedIn LinkedIn Sverige https://se.linkedin.com > crosser",
+    "url": "https://se.linkedin.com/company/crosser",
+    "pass": 3
+   },
+   {
+    "quote": "Adam Crosser - Staff Offensive Security Engineer at Praetorian Adam Crosser - Staff Offensive Security Engineer at Praetorian LinkedIn https://www.linkedin.com > adam-cro...",
+    "url": "https://www.linkedin.com/in/adam-crosser-366263265",
+    "pass": 3
+   },
+   {
+    "quote": "Christian Crosser - Technical Support Engineer - LinkedIn Christian Crosser - Technical Support Engineer - LinkedIn LinkedIn https://www.linkedin.com > christian-...",
+    "url": "https://www.linkedin.com/in/christian-crosser-ba803254",
+    "pass": 3
+   },
+   {
+    "quote": "Matt Crosser - US National Sales Manager at Canada Pooch ... Matt Crosser - US National Sales Manager at Canada Pooch ... LinkedIn https://www.linkedin.com > matt-cros...",
+    "url": "https://www.linkedin.com/in/matt-crosser-132712136",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Skinner Crosser & Jobe AA/FD - Facebook Skinner Crosser & Jobe AA/FD - Facebook Facebook https://www.facebook.com > ... > Sports team",
+    "url": "https://www.facebook.com/p/Skinner-Crosser-Jobe-AAFD-100063451570274/",
+    "pass": 3
+   },
+   {
+    "quote": "Neidecker, Crosser & Priesman Funeral Home & Cremation ... Neidecker, Crosser & Priesman Funeral Home & Cremation ... Facebook https://www.facebook.com > Neideckercrossmanpriesman",
+    "url": "https://www.facebook.com/Neideckercrossmanpriesman/",
+    "pass": 3
+   },
+   {
+    "quote": "T. C. Crosser (@tccrosser) • Facebook T. C. Crosser (@tccrosser) • Facebook Facebook https://www.facebook.com > ... > Musician/band",
+    "url": "https://www.facebook.com/tccrosser/",
+    "pass": 3
+   },
+   {
+    "quote": "Habitual line crosser (@Habituallinecroser) - Facebook Habitual line crosser (@Habituallinecroser) - Facebook Facebook https://www.facebook.com > Habituallinecroser",
+    "url": "https://www.facebook.com/Habituallinecroser/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://crosser.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crosser.io/partners/partner-pages/ifs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crosser.io/partners/partner-pages/aveva/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crosser.io/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crosser.io/solutions/industry-40/unified-namespace/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crosser.io/blog/clarebout-case-study-edge-analytics-for-the-factory-floor/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crosser.io/blog/voestalpine-rotec-case-study-intelligent-integrations-and-ml-for-industry-40/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crosser.io/blog/gebhardt-case-study-towards-artificial-intelligence-in-warehouse-automation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crosser.io/blog/mirka-case-study-when-palletizing-meets-industry-40/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crosser.io/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crosser.io/partners/partner-pages/ifs/crosser-and-ifs-connected-factory/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crosser.io/blog/crosser-enables-ifs-customers-to-integrate-act-on-and-create-value-from-their-iot-data/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crosser.io/blog/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crosser.io/blog/use-cases-solutions-ideas/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crosser.io/blog/case-studies-testimonials/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crosser.io/solutions/stream-analytics-and-integration/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crosser.io/blog/databricks-and-crosser-resolving-manufacturing-quality-with-machine-vision-and-mlops-edge-to-cloud/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crosser.io/blog/mirka-case-study-when-palletizing-meets-industry-40/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crosser.io/media/2d4lhpk1/crosser-ifs-ref-architecture.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.crosser.io/blog/maximizing-manufacturing-efficiency-with-ifs-connected-factory-and-crosser/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.crosser.io/media/aikhorua/crosser-partners.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.crosser.io/media/ldtbnyda/crosser-databrics-article_resolving-manufacturing-quality-with-machine-vision-and-mlops-edge-to-cloudwb-python-og.png?width=160&height=90&rnd=133898022544470000",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.crosser.io/media/ehsnsluk/ifs-partnership-badge.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.crosser.io/media/b15o32aq/partnership-announcement_crosser-and-solita.png?width=160&height=106&rnd=133844356379830000",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.nttdocomo-v.com/news/342lyd9dx/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bd.com/ja-jp/products-and-solutions/products/product-families/crosser-iq-ultrasonics-cto-device",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.omichikai.or.jp/morinomiya_h/aso/equipment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nssol.nipponsteel.com/press/2024/20241028_110000.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nttdocomo-v.com/news/342lyd9dx/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bd.com/ja-jp/products-and-solutions/products/product-families/crosser-cto-recanalization-catheters",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cardiovascular.abbott/jp/ja/customer-service.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crosser.io/blog/tokyo-electron-selects-crosser-to-enable-a-next-generation-predictive-maintenance-system/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bd.com/ja-jp/products-and-solutions/products/product-families/crosser-iq-ultrasonics-cto-device",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pmda.go.jp/PmdaSearch/kikiDetail/ResultDataSetPDF/780045_30600BZX00169000_A_01_02",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://dictionary.reverso.net/english-japanese/crosser",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://element61.be/en/resource/how-crosserio-can-facilitate-getting-your-ot-data-azure",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://c3.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/crosser/__0OUIAV9sb8eKVf9FMdIL6yVhhbApzHDX9WZmS-xkj0E",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/crosser-technologies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://spintopventures.com/news/crosser-raises-e3-million-round-led-by-ntt-docomo-ventures-to-further-advance-its-lowcode-streaming-analytics-platform-for-industrial-iot-and-expand-to-east-asia-markets",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/qsona/n/na6348afb84be?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/amano_shokyu/n/n7cd873f1e531?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/crosseragency",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://se.linkedin.com/company/crosser",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/adam-crosser-366263265",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/christian-crosser-ba803254",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/matt-crosser-132712136",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Skinner-Crosser-Jobe-AAFD-100063451570274/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Neideckercrossmanpriesman/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/tccrosser/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Habituallinecroser/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Crosser 日本 導入",
+   "results": [
+    "https://www.nttdocomo-v.com/news/342lyd9dx/",
+    "https://www.bd.com/ja-jp/products-and-solutions/products/product-families/crosser-iq-ultrasonics-cto-device",
+    "https://www.omichikai.or.jp/morinomiya_h/aso/equipment",
+    "https://www.nssol.nipponsteel.com/press/2024/20241028_110000.html",
+    "https://bike-news.jp/post/252710",
+    "https://www.sumitomo-hp.or.jp/about/shinryoka/images/crosser.pdf",
+    "https://pub.confit.atlas.jp/ja/event/cvit2025/presentation/CO22-4",
+    "https://www.bdj.co.jp/pi/info-kiki/202512-01.html",
+    "http://www.hakueikai.or.jp/ukima/news3.html",
+    "https://www.crosser.io/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "Crosser 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.nttdocomo-v.com/news/342lyd9dx/",
+    "https://www.bd.com/ja-jp/products-and-solutions/products/product-families/crosser-cto-recanalization-catheters",
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://www.cardiovascular.abbott/jp/ja/customer-service.html",
+    "https://www.deex.co.jp/media/8uGKOPAJ",
+    "https://onyxcentersource.com/ja/%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC/",
+    "https://www.rakus.co.jp/rakurakucloud/hanbai/column/2021/0202.php",
+    "https://www.youtube.com/watch?v=Gcr01pLRick",
+    "https://ecnomikata.com/blog/51124/",
+    "https://www.koaglobal.com/corporate/offices/distributors1"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Crosser Japan",
+   "results": [
+    "https://www.crosser.io/blog/tokyo-electron-selects-crosser-to-enable-a-next-generation-predictive-maintenance-system/",
+    "https://www.bd.com/ja-jp/products-and-solutions/products/product-families/crosser-iq-ultrasonics-cto-device",
+    "https://www.pmda.go.jp/PmdaSearch/kikiDetail/ResultDataSetPDF/780045_30600BZX00169000_A_01_02",
+    "https://dictionary.reverso.net/english-japanese/crosser",
+    "https://crosser.io/",
+    "https://ejje.weblio.jp/content/crosser",
+    "https://twmu-cardiology.jp/forefront/catheter/",
+    "https://www.sumitomo-hp.or.jp/about/shinryoka/images/crosser.pdf",
+    "https://coj2026.com/",
+    "https://www.crossjapan.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Crosser manufacturing customer case study",
+   "results": [
+    "https://crosser.io/resources/case-studies/",
+    "https://crosser.io/blog/voestalpine-rotec-case-study-intelligent-integrations-and-ml-for-industry-40/",
+    "https://element61.be/en/resource/how-crosserio-can-facilitate-getting-your-ot-data-azure",
+    "https://c3.ai/customers",
+    "https://markforged.com/resources/case-studies",
+    "https://www.nice.com/blog/4-case-studies-that-prove-the-value-of-using-the-best-customer-experience-software",
+    "https://www.crossbeam.com/resources/case-studies",
+    "https://663810.fs1.hubspotusercontent-na1.net/hubfs/663810/2022%20-%20CLEVR%20Success%20Stories%20EBooks/CLEVR%20Success%20Stories%20-%20Manufacturing%20-%20ENG.pdf",
+    "https://www.3pillar.ai/insights/blog/customer-experience-case-studies/",
+    "https://www.crosser.io/resources/case-studies/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Crosser white label OR reseller OR partner program",
+   "results": [
+    "https://crosser.io/platform/deployment/crosser-white-label-and-embedded/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://webinone.com/reseller-program",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://content.platfio.com/blog/software-reseller-programs-worth-joining-2026",
+    "https://www.totalum.app/blog/white-label-crm-2026",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Crosser founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/crosser/__0OUIAV9sb8eKVf9FMdIL6yVhhbApzHDX9WZmS-xkj0E",
+    "https://www.crunchbase.com/organization/crosser-technologies",
+    "https://spintopventures.com/crosser-raises-e3-million-round-led-by-ntt-docomo-ventures-to-further-advance-its-lowcode-streaming-analytics-platform-for-industrial-iot-and-expand-to-east-asia-markets/",
+    "https://crosser.io/company/about/",
+    "https://www.gartner.com/reviews/product/crosser-platform",
+    "https://getlatka.com/companies/crossengage",
+    "https://growjo.com/company/Crosschq",
+    "https://crosser.io/resources/webinars-and-videos/videos/introductions/crosser-solution-introduction/",
+    "https://yourstory.com/companies/crosser",
+    "https://pitchbook.com/profiles/company/172672-75"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Crosser",
+   "results": [
+    "https://note.com/qsona/n/na6348afb84be?hl=en",
+    "https://note.com/amano_shokyu/n/n7cd873f1e531?hl=en",
+    "https://note.com/maeda9kazuaki/n/n43a6c027d2d9?hl=en",
+    "https://note.com/nega9clecle/n/nb50d5857e2b0?hl=en",
+    "https://note.com/maeda9kazuaki/n/n5dd3b7cbe53d",
+    "https://note.com/alphabetaunlimi/n/n8341ace8ae9c?hl=en",
+    "https://note.com/ssm_wat_89/n/na12ca59dc119?hl=en",
+    "https://note.com/sunrisetradingjp/n/nd6da924de5be",
+    "https://note.com/hakuten_corp/n/n8bc969a7afca?hl=en"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:x.com Crosser",
+   "results": [
+    "https://x.com/crosseragency",
+    "https://x.com/ezlazar/status/2121981796849967499",
+    "https://x.com/ezlazar/status/2101750106231865417",
+    "https://x.com/tommy_yarrish/status/2088787062833234261",
+    "https://x.com/CoachBurlage/status/2126845342167568684",
+    "https://x.com/minakimes/status/2124694539373879496",
+    "https://x.com/Armzinnho/status/2127433472558166102",
+    "https://x.com/FarabaughFB/status/2090952642130284738",
+    "https://x.com/TheRujiK",
+    "https://x.com/crossertech"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com Crosser",
+   "results": [
+    "https://se.linkedin.com/company/crosser",
+    "https://www.linkedin.com/in/adam-crosser-366263265",
+    "https://www.linkedin.com/in/christian-crosser-ba803254",
+    "https://www.linkedin.com/in/matt-crosser-132712136",
+    "https://www.linkedin.com/in/robert-crosser-7409793b",
+    "https://www.linkedin.com/in/tony-crosser-49710818",
+    "https://www.linkedin.com/in/ryanmcrosser",
+    "https://www.linkedin.com/in/macycrosser",
+    "https://www.linkedin.com/in/benjamin-crosser-85561755",
+    "https://www.linkedin.com/company/crosser"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com Crosser",
+   "results": [
+    "https://www.facebook.com/p/Skinner-Crosser-Jobe-AAFD-100063451570274/",
+    "https://www.facebook.com/Neideckercrossmanpriesman/",
+    "https://www.facebook.com/tccrosser/",
+    "https://www.facebook.com/Habituallinecroser/",
+    "https://www.facebook.com/jeffery.crosser.9/",
+    "https://www.facebook.com/crosserpriesmanfuneralhome/",
+    "https://www.facebook.com/sam.crosser/",
+    "https://www.facebook.com/THE.EYES.OF.THE.WORLD/",
+    "https://www.facebook.com/cameron.crosser/",
+    "https://www.facebook.com/CrosserClub/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Crosser note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://diamond.jp/articles/-/388572",
+    "https://www.youtube.com/watch?v=xPafg3yYObE",
+    "https://note.com/sadaaki",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/aicross_pr_team",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/cbp189/n/nfe57c972839a"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Crosser X 投稿",
+   "results": [
+    "https://www.reddit.com/r/Games/comments/10papwb/critter_crosser_formerly_cross_breeder_x/?tl=ja",
+    "https://centerpointgaming.com/ja/",
+    "https://store.epicgames.com/p/crosshair-x-5d70eb",
+    "https://crosser.io/",
+    "https://crosser.io/resources/webinars-and-videos/videos/introductions/crosser-solution-introduction/",
+    "https://www.reddit.com/r/ArcRaiders/comments/1u7kvvc/crosshair_x_legal/",
+    "https://github.com/lacymorrow/crossover",
+    "https://x.com/crossertech",
+    "https://www.crosser.io/",
+    "https://x.com/CROSRERofficial"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部31頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部31頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部31頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部31頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部31頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部31頁・検索12回）"
+ }
+}

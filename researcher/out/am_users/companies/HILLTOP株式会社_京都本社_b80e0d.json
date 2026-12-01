@@ -1,0 +1,434 @@
+{
+ "name": "HILLTOP株式会社 京都本社",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T04:50:29.643684+00:00",
+ "official_url": "http://www.hilltop21.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社、アーバイン工場",
+    "value": "51 Parker, Irvine, California 92618",
+    "url": "https://hilltop21.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "高品質の試作品を新規5日リピート3日(表面処理込み)の超短納期で！図面がなくても大丈夫",
+    "url": "https://hilltop21.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "精密機器部品の機械加工、表面処理、装置・治具等の設計・デザイン・組立、試作開発",
+    "url": "https://hilltop21.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品、航空機部品、医療関連の金属加工などの試作・単品、半導体関連部品などの精密部品、軽量化が必要な機械部品など様々な加工にお応えします",
+    "url": "https://hilltop21.co.jp/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "また、アルミ、鉄、ステンレス、樹脂、難削材をはじめ様々な素材の加工にも対応！個数に関しても単品から量産まで、お客様のご要望に柔軟に対応いたします！",
+    "url": "https://hilltop21.co.jp/manufacturing/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3Dプリンタ、光造形機などのデジタルファブリケーションマシンや工作ツール等も揃っております",
+    "url": "https://hilltop21.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "シリコンバレーオフィス：5201 Great America Pkwy.Suite 320 office #3260 Santa Clara CA 95054",
+    "url": "https://hilltop21.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "MAM72-63V",
+    "url": "https://hilltop21.co.jp/machinery/",
+    "pass": 1
+   },
+   {
+    "quote": "MAM72-S40",
+    "url": "https://hilltop21.co.jp/machinery/",
+    "pass": 1
+   },
+   {
+    "quote": "MAM72-3VS",
+    "url": "https://hilltop21.co.jp/machinery/",
+    "pass": 1
+   },
+   {
+    "quote": "MAM72-35V",
+    "url": "https://hilltop21.co.jp/machinery/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "FAXの場合はお問い合わせフォーマットをご利用ください",
+    "url": "https://hilltop21.co.jp/",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "様々な技術とアイデアで、満足して頂ける製品を提供する",
+    "url": "https://hilltop21.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "お客さまに満足していただける製品品質を確実にする",
+    "url": "https://hilltop21.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "製品含有化学物質に関する法規制、顧客要求を順守します",
+    "url": "https://hilltop21.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "サプライヤより製品含有化学物質に関する情報を入手し、禁止物質を使用しません",
+    "url": "https://hilltop21.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ステークホルダーへ製品含有化学物質に関する情報を適切に提供します",
+    "url": "https://hilltop21.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "超高圧成形技術を用いた製品開発、各種磁性材料に係る技術コンサルティング",
+    "url": "https://hilltop21.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "また、熟練のノウハウや職人技とよばれる技術のデータベース化によって、高品質な製品の安定供給が可能になりました",
+    "url": "https://hilltop21.co.jp/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工を知り尽くした、知識と経験豊富なプロ集団だからこそ、スピーディーに高品質な製品を供給することができるのです",
+    "url": "https://hilltop21.co.jp/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "HILLTOPシステムと呼ばれる弊社独自のオリジナル生産加工システムにより精度はもちろん、高い生産能力で在庫がなくても瞬時に製品を供給!!",
+    "url": "https://hilltop21.co.jp/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "他社で断られたような納期や、技術的に難しいといわれた製品も是非1度ご相談下さい",
+    "url": "https://hilltop21.co.jp/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "ることにより、品質と信頼性を高め、満足して頂ける製品を提供する",
+    "url": "https://hilltop21.co.jp/wp/wp-content/uploads/2025/09/MS-AA-005_V0102.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "2. お客さまに満足していただける製品品質を確実にします",
+    "url": "https://hilltop21.co.jp/wp/wp-content/uploads/2025/09/MS-AA-005_V0102.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "お取引先様におかれましては、製品及び工程副資材、梱包材の選定、変更手順、材",
+    "url": "https://hilltop21.co.jp/wp/wp-content/uploads/2025/09/MS-AA-005_V0102.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品の材料及び工程の副資材（切削油、洗浄液、メッキ液等付着による汚染源）、",
+    "url": "https://hilltop21.co.jp/wp/wp-content/uploads/2025/09/MS-AA-005_V0102.pdf",
+    "pass": 2
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "精密機器部品の機械加工、表面処理、装置・治具等の設計・デザイン・組立、試作開発",
+    "url": "https://hilltop21.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "京奈和自動車道 城陽インターチェンジから5分",
+    "url": "https://hilltop21.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品、航空機部品、医療関連の金属加工などの試作・単品、半導体関連部品などの精密部品、軽量化が必要な機械部品など様々な加工にお応えします",
+    "url": "https://hilltop21.co.jp/manufacturing/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "また、アルミ、鉄、ステンレス、樹脂、難削材をはじめ様々な素材の加工にも対応！個数に関しても単品から量産まで、お客様のご要望に柔軟に対応いたします！",
+    "url": "https://hilltop21.co.jp/manufacturing/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://hilltop21.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hilltop21.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hilltop21.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hilltop21.co.jp/manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hilltop21.co.jp/machinery/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hilltop21.co.jp/works_tag/%E9%83%A8%E5%93%81%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hilltop21.co.jp/manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hilltop21.co.jp/machinery/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hilltop21.co.jp/works_tag/%E9%83%A8%E5%93%81%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://hilltop21.co.jp/wp/wp-content/uploads/2025/09/MS-AA-005_V0102.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://hilltop21.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/73066/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/73066/product/detail/111934/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hilltop21.co.jp/company_2014/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01559-00.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.pref.kyoto.jp/sangyo-sien/company/hilltop.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hilltop21.co.jp/contact2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hilltop21.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hilltop-jp.com/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HILLTOP 京都本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://hilltop21.co.jp/",
+    "https://ja.nc-net.or.jp/company/73066/",
+    "https://ja.nc-net.or.jp/company/73066/product/detail/111934/",
+    "https://hilltop21.co.jp/manufacturing/",
+    "https://mono.ipros.com/product/detail/2000782739/",
+    "https://kyobusi.kyoto/company/2017-1600101070/",
+    "https://mono.ipros.com/product/detail/2000643121/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HILLTOP 京都本社 会社概要 事業内容",
+   "results": [
+    "https://hilltop21.co.jp/company_2014/",
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/01559-00.pdf",
+    "https://www.pref.kyoto.jp/sangyo-sien/company/hilltop.html",
+    "https://kaijiwire.jp/companies/6130001034516",
+    "https://manabi-naoshi.mhlw.go.jp/jirei/02/",
+    "https://eigyo-mfg.com/service/navi/company/b3SULoAScvQe",
+    "https://hilltop21.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HILLTOP 京都本社 お問い合わせ メール",
+   "results": [
+    "https://hilltop21.co.jp/contact2/",
+    "https://hilltop21.co.jp/contact/",
+    "https://www.hilltop-jp.com/お問い合わせ/",
+    "http://www.hilltop.co.jp/contact/index.php",
+    "https://hilltech.jp/menu/contact/inquiry",
+    "https://ja.nc-net.or.jp/company/73066/inquiry/input/",
+    "https://www.hilltop-jp.com/お取引ガイド/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com HILLTOP 京都本社",
+   "results": [
+    "https://note.com/hiroshi_gomi/n/n454c4a968ad2",
+    "https://note.com/fab_kanano",
+    "https://note.com/",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/daikidomon/n/n238268ba8967",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/researchranking/n/nb440b4baa309"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com HILLTOP 京都本社",
+   "results": [
+    "https://x.com/HilltopWorks",
+    "https://x.com/fc_hilltop",
+    "https://x.com/HTS_Financial",
+    "https://x.com/",
+    "https://x.com/PlayHilltop",
+    "https://x.com/TopTcg",
+    "https://x.com/constantino/status/2117891836572226014"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com HILLTOP 京都本社",
+   "results": [
+    "https://www.linkedin.com/company/hilltopconnect",
+    "https://www.linkedin.com/company/hill-top-research",
+    "https://uk.linkedin.com/company/hilltop-products-ltd",
+    "https://ca.linkedin.com/company/hill-top-research",
+    "https://uk.linkedin.com/company/hilltopfoodgroup",
+    "https://in.linkedin.com/company/hilltop-hirise-private-limited-mining",
+    "https://hu.linkedin.com/company/hilltop-logisztikai-kft-"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com HILLTOP 京都本社",
+   "results": [
+    "https://www.facebook.com/hilltop21.jp/",
+    "https://www.facebook.com/eHilltop/",
+    "https://www.facebook.com/hilltopnp/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/hilltopresidential/",
+    "https://www.facebook.com/hilltopbreadcompany/",
+    "https://www.facebook.com/hilltoprestaurantandcafe/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HILLTOP 京都本社 note 社長",
+   "results": [
+    "https://hilltop21.co.jp/company/",
+    "https://hilltop21.co.jp/message/",
+    "https://note.com/hilltop_corp",
+    "https://recruit.hilltop21.co.jp/",
+    "https://www.kyokogyo.or.jp/member_detail.php?id=205",
+    "https://emidas-magazine.nc-net.com/strategy/10949/",
+    "https://note.com/yoikaisha/n/n183eb4e5e769"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HILLTOP 京都本社 X 投稿",
+   "results": [
+    "https://x.com/HILLTOP_Corp",
+    "https://x.com/HILLTOP_Corp/with_replies",
+    "https://hilltop21.co.jp/",
+    "https://mobile.twstalker.com/HILLTOP_Corp",
+    "https://www.instagram.com/hilltop_corp/",
+    "https://hilltop21.co.jp/company/",
+    "https://www.facebook.com/hilltop21.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部9頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部9頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部9頁・検索9回）"
+ }
+}

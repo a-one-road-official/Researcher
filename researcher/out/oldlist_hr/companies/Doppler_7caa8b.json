@@ -1,0 +1,1297 @@
+{
+ "name": "Doppler",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Technology / B2B Infrastructure｜未接触",
+ "researched_at": "2026-12-01T04:51:09.421324+00:00",
+ "official_url": "https://doppler.com",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$75,000",
+    "url": "https://prospeo.io/c/doppler-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/doppler-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "San Francisco, California, United States",
+    "url": "https://prospeo.io/c/doppler-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2018",
+    "url": "https://prospeo.io/c/doppler-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Centralize and control your secrets across projects and teams",
+    "url": "https://www.doppler.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Secure your secrets with our enterprise-grade governance suite",
+    "url": "https://www.doppler.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Achieve and maintain compliance with enterprise observability",
+    "url": "https://www.doppler.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Simplify and secure secrets management across all projects",
+    "url": "https://www.doppler.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Least privilege access",
+    "url": "https://www.doppler.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prevent accidental leaks when developing and deploying",
+    "url": "https://www.doppler.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Eliminate secrets sprawl across your teams and projects",
+    "url": "https://www.doppler.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Your go-to hub for Doppler resources, press, guides, and more",
+    "url": "https://www.doppler.com/",
+    "pass": 1
+   },
+   {
+    "quote": "For every engineer on your team, there are now dozens of AI agents and automated workflows that need secrets, too. Doppler manages them all, whether you deploy on-prem or in the cloud.",
+    "url": "https://www.doppler.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Deploy 10 agents or 1,000. Your Doppler cost doesn't change. User-based pricing was designed for this.",
+    "url": "https://www.doppler.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every engineer, pipeline, and non-human identity needs secrets without per-agent pricing that punishes you for scaling.",
+    "url": "https://www.doppler.com/",
+    "pass": 1
+   },
+   {
+    "quote": "User-based pricing with no extra costs for non-human identities",
+    "url": "https://www.doppler.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Eliminate secrets sprawl",
+    "url": "https://www.doppler.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Protect secrets across your entire stack with centralized management, automated workflows, and the flexibility to deploy in the cloud or on-prem.",
+    "url": "https://www.doppler.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Centralize and control your secrets across projects and teams",
+    "url": "https://www.doppler.com/integrations",
+    "pass": 1
+   },
+   {
+    "quote": "Secure your secrets with our enterprise-grade governance suite",
+    "url": "https://www.doppler.com/integrations",
+    "pass": 1
+   },
+   {
+    "quote": "Achieve and maintain compliance with enterprise observability",
+    "url": "https://www.doppler.com/integrations",
+    "pass": 1
+   },
+   {
+    "quote": "Simplify and secure secrets management across all projects",
+    "url": "https://www.doppler.com/integrations",
+    "pass": 1
+   },
+   {
+    "quote": "Least privilege access",
+    "url": "https://www.doppler.com/integrations",
+    "pass": 1
+   },
+   {
+    "quote": "Prevent accidental leaks when developing and deploying",
+    "url": "https://www.doppler.com/integrations",
+    "pass": 1
+   },
+   {
+    "quote": "Eliminate secrets sprawl across your teams and projects",
+    "url": "https://www.doppler.com/integrations",
+    "pass": 1
+   },
+   {
+    "quote": "Your go-to hub for Doppler resources, press, guides, and more",
+    "url": "https://www.doppler.com/integrations",
+    "pass": 1
+   },
+   {
+    "quote": "Directly pass secrets or manage Doppler resources and projects using the Doppler CLI or Terraform provider.",
+    "url": "https://www.doppler.com/integrations",
+    "pass": 1
+   },
+   {
+    "quote": "Fetch your secrets at runtime with our growing list of supported languages. Create and manage Doppler objects, such as projects and environments, with our robust SDKs.",
+    "url": "https://www.doppler.com/integrations",
+    "pass": 1
+   },
+   {
+    "quote": "Connect Doppler with a 3rd party service that facilitates the provisioning and revocation of a dynamic secret lease.",
+    "url": "https://www.doppler.com/integrations",
+    "pass": 1
+   },
+   {
+    "quote": "Authentication & provisioning",
+    "url": "https://www.doppler.com/integrations",
+    "pass": 1
+   },
+   {
+    "quote": "Enable SAML Single Sign-On for Doppler using your identity provider.",
+    "url": "https://www.doppler.com/integrations",
+    "pass": 1
+   },
+   {
+    "quote": "Enable SCIM provisioning for Doppler using your identity provider.",
+    "url": "https://www.doppler.com/integrations",
+    "pass": 1
+   },
+   {
+    "quote": "Protect secrets across your entire stack with centralized management, automated workflows, and the flexibility to deploy in the cloud or on-prem.",
+    "url": "https://www.doppler.com/integrations",
+    "pass": 1
+   },
+   {
+    "quote": "Centralize Secrets and Stop Secret Sprawl with Doppler",
+    "url": "https://www.doppler.com/solutions/use-cases/single-source-of-truth",
+    "pass": 1
+   },
+   {
+    "quote": "Centralize and control your secrets across projects and teams",
+    "url": "https://www.doppler.com/solutions/use-cases/single-source-of-truth",
+    "pass": 1
+   },
+   {
+    "quote": "Secure your secrets with our enterprise-grade governance suite",
+    "url": "https://www.doppler.com/solutions/use-cases/single-source-of-truth",
+    "pass": 1
+   },
+   {
+    "quote": "Achieve and maintain compliance with enterprise observability",
+    "url": "https://www.doppler.com/solutions/use-cases/single-source-of-truth",
+    "pass": 1
+   },
+   {
+    "quote": "Simplify and secure secrets management across all projects",
+    "url": "https://www.doppler.com/solutions/use-cases/single-source-of-truth",
+    "pass": 1
+   },
+   {
+    "quote": "Least privilege access",
+    "url": "https://www.doppler.com/solutions/use-cases/single-source-of-truth",
+    "pass": 1
+   },
+   {
+    "quote": "Prevent accidental leaks when developing and deploying",
+    "url": "https://www.doppler.com/solutions/use-cases/single-source-of-truth",
+    "pass": 1
+   },
+   {
+    "quote": "Eliminate secrets sprawl across your teams and projects",
+    "url": "https://www.doppler.com/solutions/use-cases/single-source-of-truth",
+    "pass": 1
+   },
+   {
+    "quote": "Your go-to hub for Doppler resources, press, guides, and more",
+    "url": "https://www.doppler.com/solutions/use-cases/single-source-of-truth",
+    "pass": 1
+   },
+   {
+    "quote": "Simplify and secure secrets management across all projects, environments, and infrastructure at scale. The perfect vantage point for your enterprise.",
+    "url": "https://www.doppler.com/solutions/use-cases/single-source-of-truth",
+    "pass": 1
+   },
+   {
+    "quote": "Automatically keep your secrets consistent across your teams and infrastructure preventing outages and broken builds.",
+    "url": "https://www.doppler.com/solutions/use-cases/single-source-of-truth",
+    "pass": 1
+   },
+   {
+    "quote": "Our prowess in secrets management stems from a combination of advanced security, real-time synchronization, and developer-first design.",
+    "url": "https://www.doppler.com/solutions/use-cases/single-source-of-truth",
+    "pass": 1
+   },
+   {
+    "quote": "Securely store all secrets in an encrypted, centralized vault. Ensure protection and eliminate scattered storage risks.",
+    "url": "https://www.doppler.com/solutions/use-cases/single-source-of-truth",
+    "pass": 1
+   },
+   {
+    "quote": "Enforce the principal of least privilege at scale by creating fine-grained access controls that meet your unique requirements.",
+    "url": "https://www.doppler.com/solutions/use-cases/single-source-of-truth",
+    "pass": 1
+   },
+   {
+    "quote": "Doppler integrates into diverse tech stacks, major cloud providers, CI/CD platforms, and version control systems.",
+    "url": "https://www.doppler.com/solutions/use-cases/single-source-of-truth",
+    "pass": 1
+   },
+   {
+    "quote": "Every version of a secret is automatically captured. Quickly revert to a prior version to recover from an outage.",
+    "url": "https://www.doppler.com/solutions/use-cases/single-source-of-truth",
+    "pass": 1
+   },
+   {
+    "quote": "Designed to scale with your needs. Handle increasing volumes of secrets and integrations without compromising performance.",
+    "url": "https://www.doppler.com/solutions/use-cases/single-source-of-truth",
+    "pass": 1
+   },
+   {
+    "quote": "How many developers work at your company? Use the slider below to see the estimated scope and impact of your secrets sprawl problem. For every developer on your team, your infrastructure generates an average of 92 additional non-human identities each with its own secrets. Your true secrets exposure is likely much larger than your headcount suggests.",
+    "url": "https://www.doppler.com/solutions/use-cases/single-source-of-truth",
+    "pass": 1
+   },
+   {
+    "quote": "Average hours recovered per developer per week. We do this by preventing missing and misconfigured secrets through secrets management.",
+    "url": "https://www.doppler.com/solutions/use-cases/single-source-of-truth",
+    "pass": 1
+   },
+   {
+    "quote": "Estimated annual savings for your organization from eliminating secrets sprawl. Mitigated costs of prevented breaches compounds further savings.",
+    "url": "https://www.doppler.com/solutions/use-cases/single-source-of-truth",
+    "pass": 1
+   },
+   {
+    "quote": "Protect secrets across your entire stack with centralized management, automated workflows, and the flexibility to deploy in the cloud or on-prem.",
+    "url": "https://www.doppler.com/solutions/use-cases/single-source-of-truth",
+    "pass": 1
+   },
+   {
+    "quote": "Ensure Least Privilege Access for Every Human and Every Agent",
+    "url": "https://www.doppler.com/solutions/use-cases/least-privilege-access",
+    "pass": 1
+   },
+   {
+    "quote": "Centralize and control your secrets across projects and teams",
+    "url": "https://www.doppler.com/solutions/use-cases/least-privilege-access",
+    "pass": 1
+   },
+   {
+    "quote": "Secure your secrets with our enterprise-grade governance suite",
+    "url": "https://www.doppler.com/solutions/use-cases/least-privilege-access",
+    "pass": 1
+   },
+   {
+    "quote": "Achieve and maintain compliance with enterprise observability",
+    "url": "https://www.doppler.com/solutions/use-cases/least-privilege-access",
+    "pass": 1
+   },
+   {
+    "quote": "Simplify and secure secrets management across all projects",
+    "url": "https://www.doppler.com/solutions/use-cases/least-privilege-access",
+    "pass": 1
+   },
+   {
+    "quote": "Least privilege access",
+    "url": "https://www.doppler.com/solutions/use-cases/least-privilege-access",
+    "pass": 1
+   },
+   {
+    "quote": "Prevent accidental leaks when developing and deploying",
+    "url": "https://www.doppler.com/solutions/use-cases/least-privilege-access",
+    "pass": 1
+   },
+   {
+    "quote": "Eliminate secrets sprawl across your teams and projects",
+    "url": "https://www.doppler.com/solutions/use-cases/least-privilege-access",
+    "pass": 1
+   },
+   {
+    "quote": "Your go-to hub for Doppler resources, press, guides, and more",
+    "url": "https://www.doppler.com/solutions/use-cases/least-privilege-access",
+    "pass": 1
+   },
+   {
+    "quote": "Ensure least privilege access for",
+    "url": "https://www.doppler.com/solutions/use-cases/least-privilege-access",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Integrate with Kubernetes via operators and inject secrets with in Docker with the Doppler CLI.",
+    "url": "https://www.doppler.com/integrations",
+    "pass": 1
+   },
+   {
+    "quote": "a satellite image of convective clouds caused by a large temperature difference",
+    "url": "https://www.jma.go.jp/jma/en/Activities/radar/radar.html",
+    "pass": 3
+   },
+   {
+    "quote": "radiative cooling and advection caused by land/sea breezes.",
+    "url": "https://www.jma.go.jp/jma/en/Activities/radar/radar.html",
+    "pass": 3
+   },
+   {
+    "quote": "Problematic data caused by radio wave reflection from immobile surfaces such as the ground or fixed structures",
+    "url": "https://www.jma.go.jp/jma/en/Activities/radar/radar.html",
+    "pass": 3
+   },
+   {
+    "quote": "for removal in quality control. However, clutter data caused by moving objects such as trees swaying in the wind,",
+    "url": "https://www.jma.go.jp/jma/en/Activities/radar/radar.html",
+    "pass": 3
+   },
+   {
+    "quote": "Doppler: Customer Results & Case Studies · Case Study Desk",
+    "url": "https://www.casestudydesk.com/company/doppler",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study Desk indexes 10 sourced Doppler customer stories. Representative results include Children's Cancer Institute cutting secrets-management time by 98%, Retraced reporting a 200% ROI with a three-month payback, and Traive reducing secret-audit time by 90%. Every figure is quoted from Doppler's own published case study and dated to its public source.",
+    "url": "https://www.casestudydesk.com/company/doppler",
+    "pass": 3
+   },
+   {
+    "quote": "Every figure is quoted directly from Doppler's own published customer case studies at doppler.com/case-studies and dated. Case Study Desk traces each number to that public source rather than restating summarized marketing claims.",
+    "url": "https://www.casestudydesk.com/company/doppler",
+    "pass": 3
+   },
+   {
+    "quote": "No. The results are the customers' own published claims quoted from Doppler's case studies. Case Study Desk documents and dates each figure against its public source; it does not audit or independently verify the underlying numbers.",
+    "url": "https://www.casestudydesk.com/company/doppler",
+    "pass": 3
+   },
+   {
+    "quote": "that are later used by other teams. One segment captures customers who activated a 30-day free add-on trial but did not buy, which the commercial team uses to reach out and understand why.",
+    "url": "https://userpilot.com/blog/doppler-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Ultrasonic sensors: Used to measure the speed and position of objects without contact, such as in ultrasonic diagnostic equipment used in the medical field and flow meters used in the industrial field.",
+    "url": "https://note.com/digitech_ymg/n/nb103aae63cbe?hl=en",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "We’re building something great. We want you to be a part of it.",
+    "url": "https://www.doppler.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We encourage employees to find a comfortable work-life balance by taking as many days off as they need while still being able to perform their jobs well.",
+    "url": "https://www.doppler.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Including top of the line 401k, medical, dental, vision, life, and disability insurance for all eligible employees.",
+    "url": "https://www.doppler.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Rather than start small, they integrated Doppler into their largest and most complex Python monolith, which had been part of their architecture since the company’s beginning. This application had the highest risk and the highest value.",
+    "url": "https://www.doppler.com/case-studies/ada",
+    "pass": 1
+   },
+   {
+    "quote": "\"Doppler is a fundamental part of our strategy to move towards a zero-trust model. It has been instrumental in ensuring that we truly don't need to trust people. With features like automated secret rotation and comprehensive access controls, we are well on our way to achieving our enhanced security and compliance goals.”",
+    "url": "https://www.doppler.com/case-studies/paradox",
+    "pass": 1
+   },
+   {
+    "quote": "years, corporate experience (Over 100 years employees combined experience), we specialize in delivering advanced radar operations, maintenance services, fixed and tracking optics operations, mission site geodetic surveys, and data analysis. Our long-standing commitment to excellence and precision has positioned us as a trusted provider for complex mission-critical support.",
+    "url": "https://dopplertech.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Boost Expansion Revenue by Promoting Add-Ons and Upgrades",
+    "url": "https://userpilot.com/blog/doppler-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Doppler first used Beamer to send in-app notifications to customers, but the tool wasn’t built to track adoption or onboard users. When Beamer was acquired by Userflow, Diego Noya, Chief Product and Technology Officer at Doppler, started looking for a solution that would combine product analytics and in-app engagement, and let the Doppler team act faster on insights.",
+    "url": "https://userpilot.com/blog/doppler-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Doppler uses in-app messages for the moments that matter most to revenue and trust. The most common case is billing: when a paying customer’s credit card expires, the platform prompts them to update their payment details. The team also announces its two big online events each year and warns users ahead of scheduled maintenance.",
+    "url": "https://userpilot.com/blog/doppler-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "“Last year, we worked hard on extending lifetime value, and Userpilot helped us a lot. Our lifetime value went from 11 months to 15 months, and the flows and checklists were a big part of that.”",
+    "url": "https://userpilot.com/blog/doppler-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Doppler Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/doppler-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Doppler",
+    "url": "https://prospeo.io/c/doppler-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/doppler-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/doppler-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/doppler-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Doppler?",
+    "url": "https://prospeo.io/c/doppler-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Doppler generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/doppler-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/doppler-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/doppler-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Doppler have?",
+    "url": "https://prospeo.io/c/doppler-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/doppler-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Email alerts and recurring reminders",
+    "url": "https://www.doppler.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Doppler is a marketing platform that helps businesses reach their customers across every channel. What started as an email tool now covers landing pages, marketing automation, SMS, ecommerce integrations, push notifications, in-app pop-ups, and AI-supported chatbots. The product serves marketing teams who want to engage their audiences and grow customer relationships over time.",
+    "url": "https://userpilot.com/blog/doppler-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Billing reminders, launch announcements, and maintenance notices land better in the product than in another email.",
+    "url": "https://userpilot.com/blog/doppler-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/doppler-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ドップラー・レーダー - Wikipedia — ドップラー・レーダー （英語: Doppler radar）とは、 ドップラー効果 による 周波数 の変移を観測することで、観測対象の相対的な移動速度と変位を観測する事のできる レーダー である。",
+    "url": "https://ja.wikipedia.org/wiki/ドップラー・レーダー",
+    "pass": 3
+   },
+   {
+    "quote": "ドップラー効果 - Wikipedia — ドップラー効果[注 1] （ドップラーこうか、 独: Doppler-Effekt 、 英: Doppler effect）または ドップラーシフト （英: Doppler shift）とは、 音波 や 電磁波 などの 波 の発生源（音源・光源など）が移動したりその観測者が移動することにより、波の発生源と観測者と ...",
+    "url": "https://ja.wikipedia.org/wiki/ドップラー効果",
+    "pass": 3
+   },
+   {
+    "quote": "ecial eiion ae - JR東日本 — Keywords: Train operation control, Wind gust, Tornado, Doppler radar, AI *1JR東日本研究開発センター 防災研究所 研究員 *2JR東日本研究開発センター 担当部長 (防災)",
+    "url": "https://www.jreast.co.jp/development/tech/pdf_66/tech-66-40-43.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "DopplerTech – Providing advanced radar operations ... — DopplerTech is a woman-owned small business proudly operating out of Yuma, Arizona, and Tooele, Utah. With over 25 years, corporate experience (Over 100 years employees combined experience), we specialize in delivering advanced radar operations, maintenance services, fixed and tracking optics operations, mission site geodetic surveys, and dat",
+    "url": "https://dopplertech.com/",
+    "pass": 3
+   },
+   {
+    "quote": "doppler.gr – Moving Together — ReNaissance ®️ is Doppler’s patented tailored solution for modernizing your elevator, enhancing safety and reliability while reducing energy consumption, costs, and maintenance needs. Designed for both low-rise and high-rise applications, it ensures an optimal experience for passengers. Understanding the challenges of modernization, ReNaissance ®️ is carefully engine",
+    "url": "https://doppler.gr/",
+    "pass": 3
+   },
+   {
+    "quote": "Doppler | Secrets Management for Humans and AI Agents — Doppler's secrets management platform helps teams secure, sync, and automate secrets across cloud and on-prem environments with security and developer-friendly workflows.",
+    "url": "https://www.doppler.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Weather Radar | AccuWeather — See the latest Japan Doppler radar weather map including areas of rain, snow and ice. Our interactive map allows you to see the local & national weather",
+    "url": "https://www.accuweather.com/en/jp/national/weather-radar",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Meteorological Agency | Weather Radar - 気象庁 — The Japan Meteorological Agency (JMA) started updating its weather radars to dual polarization Doppler weather radars in March 2020. These transmit and receive horizontal and vertical waves simultaneously, and enable classification of cloud-borne precipitation types as well as precise determination of rain intensity.",
+    "url": "https://www.jma.go.jp/jma/en/Activities/radar/radar.html",
+    "pass": 3
+   },
+   {
+    "quote": "NICT PAWR — Real-time rainfall distribution (radar reflectivity at 2km height) every 30 seconds observed by Multi-Parameter Phased Array Weather Radars (MP-PAWR) installed at Saitama university (Saitama City), Osaka university (Suita City), and NICT Advanced ICT Research Institute (Kobe City). Click a rainfall image to jump each radar data which includes the latest images of rainfall and Doppler v",
+    "url": "https://pawr.nict.go.jp/index_en.html",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Doppler Achieves 36% Higher Customer Lifetime ... — Doppler grows customer lifetime value by 36% with Userpilot Doppler, a midsize MarTech company, faced a challenge in product adoption and user onboarding while relying heavily on engineering resources. They sought to replace their single-purpose changelog tool with a more comprehensive, no-code solution to better understand user behav",
+    "url": "https://www.casestudies.com/company/userpilot/case-study/doppler-grows-customer-lifetime-value-by-36-with-userpilot",
+    "pass": 3
+   },
+   {
+    "quote": "Doppler: Customer Results & Case Studies · Case Study Desk — Doppler is a secrets-management (SecretOps) vendor founded in 2018 by Brian Vallelunga and headquartered in Austin, Texas. It publishes named customer case studies such as Children's Cancer Institute, Whatnot, Paradox and AgentSync with quantified results.",
+    "url": "https://www.casestudydesk.com/company/doppler",
+    "pass": 3
+   },
+   {
+    "quote": "How Doppler Grew Customer Lifetime Value by 36% With Userpilot — Jul 24, 2026 · Doppler uses in-app engagement to onboard users and drive adoption of new features, monitors satisfaction and spots upsell opportunities with surveys, and tracks success with analytics. The challenge: Searching for a self-serve product analytics and engagement solution Doppler’s main goal is to grow its customer base a",
+    "url": "https://userpilot.com/blog/doppler-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Doppler B2B Case Studies & Customer Successes — See how Doppler solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/doppler",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study Doppler | Making Sense — Backed by deep regional expertise and a broad customer base spanning small businesses to large e-commerce operations, Doppler continues to expand its product capabilities to meet growing demand for smarter, more automated marketing tools. Doppler's platform already gave users access to meaningful account and campaign data.",
+    "url": "https://makingsense.com/case-doppler",
+    "pass": 3
+   },
+   {
+    "quote": "Doppler Revenue, Funding & Valuation - prospeo.ioDoppler 2026 Company Profile: Valuation, Funding & Investors ...Doppler - 2026 Company Profile, Team, Funding & Competitors ...Doppler – Growth Analysis & Alternative Companies – 2026Doppler (Palo Alto) 2026 Company Profile: Valuation, Funding ...Doppler Revenue 2023: $4.9M Est. - getlatka.comDoppler (ATH:DOPPLER) Revenue - Stock Analysis — Doppler ",
+    "url": "https://prospeo.io/c/doppler-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Doppler 2026 Company Profile: Valuation, Funding & Investors ...Doppler - 2026 Company Profile, Team, Funding & Competitors ...Doppler – Growth Analysis & Alternative Companies – 2026Doppler (Palo Alto) 2026 Company Profile: Valuation, Funding ...Doppler Revenue 2023: $4.9M Est. - getlatka.comDoppler (ATH:DOPPLER) Revenue - Stock Analysis — Information on valuation, funding, cap tables, investors,",
+    "url": "https://pitchbook.com/profiles/company/265276-09",
+    "pass": 3
+   },
+   {
+    "quote": "Doppler - 2026 Company Profile, Team, Funding & Competitors ... — Nov 10, 2026 · Doppler is a series B company based in Walnut (United States), founded in 2018 by Cesar DOnofrio. It operates as a Provider of cloud-based secrets manager solutions. Doppler has raised $28.9M in funding from investors like Y Combinator, Sequoia Capital and CRV, with a current valuation of $ *****. The company has 68 a",
+    "url": "https://tracxn.com/d/companies/doppler/__pxlcp684nZx98888AiMUVicWy0t8S3sjw8HsfleQ64s",
+    "pass": 3
+   },
+   {
+    "quote": "Doppler – Growth Analysis & Alternative Companies – 2026 — Discover Doppler's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/doppler",
+    "pass": 3
+   },
+   {
+    "quote": "Doppler (Palo Alto) 2026 Company Profile: Valuation, Funding ...Doppler Revenue 2023: $4.9M Est. - getlatka.comDoppler (ATH:DOPPLER) Revenue - Stock Analysis — Jan 1, 2012 · Information on valuation, funding, cap tables, investors, and executives for Doppler (Palo Alto). Use the PitchBook Platform to explore the full profile. Oct 5, 2026 · Doppler 2023 estimated revenue: $4.9M. 41 employees. Indus",
+    "url": "https://pitchbook.com/profiles/company/83870-29",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Japan Meteorological Agency | Weather Radar",
+    "url": "https://www.jma.go.jp/jma/en/Activities/radar/radar.html",
+    "pass": 3
+   },
+   {
+    "quote": "The Japan Meteorological Agency (JMA) started updating its weather radars",
+    "url": "https://www.jma.go.jp/jma/en/Activities/radar/radar.html",
+    "pass": 3
+   },
+   {
+    "quote": "As Japan is a mountainous country, radar observation ranges depend on geographic location.",
+    "url": "https://www.jma.go.jp/jma/en/Activities/radar/radar.html",
+    "pass": 3
+   },
+   {
+    "quote": "for most of Japan and its vicinity.",
+    "url": "https://www.jma.go.jp/jma/en/Activities/radar/radar.html",
+    "pass": 3
+   },
+   {
+    "quote": "Mt. Takayasu-yama, Yao-shi, Osaka",
+    "url": "https://www.jma.go.jp/jma/en/Activities/radar/radar.html",
+    "pass": 3
+   },
+   {
+    "quote": "and a satellite image of a cold front heading southward along the Japanese archipelago.",
+    "url": "https://www.jma.go.jp/jma/en/Activities/radar/radar.html",
+    "pass": 3
+   },
+   {
+    "quote": "Linear echoes are observed from northern to western Japan, and significantly developed echoes are also seen in places",
+    "url": "https://www.jma.go.jp/jma/en/Activities/radar/radar.html",
+    "pass": 3
+   },
+   {
+    "quote": "a satellite image of a typhoon (tropical cyclone) approaching Japan.",
+    "url": "https://www.jma.go.jp/jma/en/Activities/radar/radar.html",
+    "pass": 3
+   },
+   {
+    "quote": "In winter, a cold dry northwestern monsoon from Siberia tends to blow over the Japanese archipelago.",
+    "url": "https://www.jma.go.jp/jma/en/Activities/radar/radar.html",
+    "pass": 3
+   },
+   {
+    "quote": "Its air mass absorbs water vapor and heat as it passes over the Sea of Japan, resulting in the formation of",
+    "url": "https://www.jma.go.jp/jma/en/Activities/radar/radar.html",
+    "pass": 3
+   },
+   {
+    "quote": "This is the main cause of the heavy snowfall observed in areas along Japan’s northwestern Sea of Japan coast",
+    "url": "https://www.jma.go.jp/jma/en/Activities/radar/radar.html",
+    "pass": 3
+   },
+   {
+    "quote": "The figures below show streaks of radar echoes (convective clouds) on the Sea of Japan side.",
+    "url": "https://www.jma.go.jp/jma/en/Activities/radar/radar.html",
+    "pass": 3
+   },
+   {
+    "quote": "For details, please see the website of the Information-technology Promotion Agency, Japan.",
+    "url": "https://note.com/digitech_ymg/n/nb103aae63cbe?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Applying the Doppler Effect to Medical Technology? I Asked ... First, let me reconfirm the definition of the Doppler effect. When I asked, \"Please explain the Doppler effect in a way that anyone can understand,\" it said: The Doppler effect is a phenomenon where the frequency of sound waves or light waves changes due to the movement of the wave source or the observer.",
+    "url": "https://note.com/digitech_ymg/n/nb103aae63cbe?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Applying the Doppler Effect to Medical Technology? I Asked ChatGPT!｜デジテック for YAMAGUCHI 事務局",
+    "url": "https://note.com/digitech_ymg/n/nb103aae63cbe?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Applying the Doppler Effect to Medical Technology? I Asked ChatGPT!",
+    "url": "https://note.com/digitech_ymg/n/nb103aae63cbe?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "デジテック for YAMAGUCHI 事務局",
+    "url": "https://note.com/digitech_ymg/n/nb103aae63cbe?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hello everyone, nice to meet you.",
+    "url": "https://note.com/digitech_ymg/n/nb103aae63cbe?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "From now on, I would like to share my daily observations, useful event information, and more with you all. Thank you for your support.",
+    "url": "https://note.com/digitech_ymg/n/nb103aae63cbe?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The other day, I took the Applied Information Technology Engineer Examination.",
+    "url": "https://note.com/digitech_ymg/n/nb103aae63cbe?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Applied Information Technology Engineer Examination is a test that assesses knowledge and skills in utilizing IT,",
+    "url": "https://note.com/digitech_ymg/n/nb103aae63cbe?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "covering a wide range of topics such as security, networks, and management strategy.",
+    "url": "https://note.com/digitech_ymg/n/nb103aae63cbe?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Doppler (@doppler) / X The Doppler and @MongoDB integration offers a path to scaling confidently for DevOps and security leads. You can centralize secrets management while automating access controls directly in MongoDB Atlas.",
+    "url": "https://x.com/doppler",
+    "pass": 3
+   },
+   {
+    "quote": "Doppler (@dopplerprotocol) / X Doppler skills give your agent everything it needs to work with our contracts: launch pools, pair against stock tokens, and handle auctions and fees in your own product.",
+    "url": "https://x.com/dopplerprotocol",
+    "pass": 3
+   },
+   {
+    "quote": "LiveDoppler7 (@LiveDoppler7) / X ABC7’s Live Doppler 7 is the most powerful radar in the Bay Area. Follow to get weather forecasts, severe weather updates, fun weather facts and more!",
+    "url": "https://x.com/LiveDoppler7",
+    "pass": 3
+   },
+   {
+    "quote": "Doppler Finance (@doppler_fi) / X Doppler’s ecosystem has continued to expand, and we’re still growing. Across ecosystems, institutions, infrastructure, and distribution, we’ve been building the network behind Doppler.",
+    "url": "https://x.com/doppler_fi",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Doppler - LinkedIn Doppler | 9,881 followers on LinkedIn. Centralized secrets management without the chaos - Securely manage, orchestrate, & govern secrets at scale with Doppler | The developer-first security ...",
+    "url": "https://www.linkedin.com/company/dopplerhq",
+    "pass": 3
+   },
+   {
+    "quote": "Doppler - Email, Automation and Data Marketing | LinkedIn Doppler - Email, Automation and Data Marketing | 14,589 followers on LinkedIn. Marketing Multicanal, simple y potenciado por IA 🦾 ¡Crea tu cuenta gratuita! | Plataforma de Marketing Multicanal ...",
+    "url": "https://www.linkedin.com/company/doppler",
+    "pass": 3
+   },
+   {
+    "quote": "Doppler | Marketing Multicanal - LinkedIn Doppler | Marketing Multicanal | 14.607 seguidores en LinkedIn. Marketing Multicanal, simple y potenciado por IA 🦾 ¡Crea tu cuenta gratuita! | Plataforma de Marketing Multicanal, simple y potenciado por IA. Crea tu cuenta gratis 🚀 ¿Tienes dudas? Escríbenos y te asesoraremos.",
+    "url": "https://ar.linkedin.com/company/doppler",
+    "pass": 3
+   },
+   {
+    "quote": "doppler E. Doppler & Co GmbH | LinkedIn doppler E. Doppler & Co GmbH Einzelhandel: Bekleidung und Mode Braunau am Inn, Oberösterreich 893 Follower:innen Unsere Leidenschaft für Schirme bestimmt, wer wir sind und was wir tun. Jeden Tag und bei jedem Wetter.",
+    "url": "https://de.linkedin.com/company/dopplerschirme",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Doppler - FacebookDr Doppler - Broadcast Meteorologist Cary Burgess - Facebookشئون بيطرية | FacebookDoppler Lifts | Polýkastro - FacebookDoppler Construction, Inc. | Crown Point IN - FacebookDoppler Douglas - FacebookDoppler on Wheels | Boulder CO - Facebook Oct 9, 2026 · Here is it: Fiona. Our first song in nearly 4 years. We really hope you enjoy it. Please share and comment to get the algorithm",
+    "url": "https://www.facebook.com/dopplerireland/",
+    "pass": 3
+   },
+   {
+    "quote": "Dr Doppler - Broadcast Meteorologist Cary Burgess - Facebookشئون بيطرية | FacebookDoppler Lifts | Polýkastro - FacebookDoppler Construction, Inc. | Crown Point IN - FacebookDoppler Douglas - FacebookDoppler on Wheels | Boulder CO - Facebook Nov 5, 2026 · Dr Doppler - Broadcast Meteorologist Cary Burgess. 19,127 followers · 1,693 talking about this. Kerrville and Fredericksburg native. Meteorologis",
+    "url": "https://www.facebook.com/drdopplerhillcountry/",
+    "pass": 3
+   },
+   {
+    "quote": "شئون بيطرية | Facebook ⸻ Lecture 2: Doppler Ultrasonography * Doppler physics and principles * Types of Doppler ultrasound * Blood flow assessment * Velocity measurements and interpretation * Doppler applications in abdominal vessels * Doppler evaluation of portosystemic shunt ⸻ Lecture 3: Adrenal Gland Ultrasonography * Adrenal anatomy in dogs and cats",
+    "url": "https://business.facebook.com/groups/787799418572282/",
+    "pass": 3
+   },
+   {
+    "quote": "Doppler Lifts | Polýkastro - FacebookDoppler Construction, Inc. | Crown Point IN - FacebookDoppler Douglas - FacebookDoppler on Wheels | Boulder CO - Facebook Oct 19, 2026 · Doppler Lifts, Polýkastro. 1,014 followers · 520 talking about this · 3 were here. #MovingTogether For more than 20 years, Doppler provides integrated lift solutions from design to final... Oct 19, 2026 · Doppler Construction,",
+    "url": "https://www.facebook.com/dopplerlifts/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.doppler.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.doppler.com/integrations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.doppler.com/solutions/use-cases/single-source-of-truth",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.doppler.com/solutions/use-cases/least-privilege-access",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.doppler.com/solutions/use-cases/leak-prevention",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.doppler.com/solutions/use-cases/breach-remediation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.doppler.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.doppler.com/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.doppler.com/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.doppler.com/case-studies/ada",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.doppler.com/case-studies/traive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.doppler.com/case-studies/paradox",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.doppler.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.doppler.com/case-studies/whatnot",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.doppler.com/case-studies/retraced",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.doppler.com/case-studies/endear",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.doppler.com/demo",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%83%E3%83%97%E3%83%A9%E3%83%BC%E3%83%BB%E3%83%AC%E3%83%BC%E3%83%80%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%83%E3%83%97%E3%83%A9%E3%83%BC%E5%8A%B9%E6%9E%9C",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jreast.co.jp/development/tech/pdf_66/tech-66-40-43.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://metsoc.jp/tenki/pdf/2007/2007_09_0017.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://dopplertech.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://doppler.gr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.doppler.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dolphin-s.co.jp.siteindices.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.accuweather.com/en/jp/national/weather-radar",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jma.go.jp/jma/en/Activities/radar/radar.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://zoom.earth/places/japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.accuweather.com/en/jp/tokyo/226396/weather-radar/226396",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/userpilot/case-study/doppler-grows-customer-lifetime-value-by-36-with-userpilot",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudydesk.com/company/doppler",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://userpilot.com/blog/doppler-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/doppler",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/doppler-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/265276-09",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/doppler/__pxlcp684nZx98888AiMUVicWy0t8S3sjw8HsfleQ64s",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://compworth.com/company/doppler",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/digitech_ymg/n/nb103aae63cbe?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/doppler",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/dopplerprotocol",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/LiveDoppler7",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/doppler_fi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/dopplerhq",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/doppler",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ar.linkedin.com/company/doppler",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/dopplerschirme",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dopplerireland/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/drdopplerhillcountry/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://business.facebook.com/groups/787799418572282/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dopplerlifts/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/doppler",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/dopplerprotocol",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Doppler 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ドップラー・レーダー",
+    "https://ja.wikipedia.org/wiki/ドップラー効果",
+    "https://www.jreast.co.jp/development/tech/pdf_66/tech-66-40-43.pdf",
+    "https://metsoc.jp/tenki/pdf/2007/2007_09_0017.pdf",
+    "https://www.rtri.or.jp/rd/division/rd50/rd5040/rd50400304.html",
+    "https://www.jreast.co.jp/company/innovation/r-and-d/case_study/safety/doppler_radar/",
+    "https://www.mri-jma.go.jp/Facility/dopplerradar.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Doppler 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://dopplertech.com/",
+    "https://doppler.gr/",
+    "https://www.doppler.com/",
+    "https://dolphin-s.co.jp.siteindices.com/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Doppler Japan",
+   "results": [
+    "https://www.accuweather.com/en/jp/national/weather-radar",
+    "https://www.jma.go.jp/jma/en/Activities/radar/radar.html",
+    "https://zoom.earth/places/japan/",
+    "https://www.accuweather.com/en/jp/tokyo/226396/weather-radar/226396",
+    "https://pawr.nict.go.jp/index_en.html",
+    "https://www.metroweather.jp/en/",
+    "https://www.mri-jma.go.jp/Facility/dopplerradar.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Doppler manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/userpilot/case-study/doppler-grows-customer-lifetime-value-by-36-with-userpilot",
+    "https://www.casestudydesk.com/company/doppler",
+    "https://userpilot.com/blog/doppler-case-study/",
+    "https://www.casestudies.com/company/doppler",
+    "https://makingsense.com/case-doppler",
+    "https://www.featuredcustomers.com/vendor/doppler/case-studies",
+    "https://www.doppler.com/customers"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Doppler white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.teachable.com/partners",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Doppler founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/doppler-revenue",
+    "https://pitchbook.com/profiles/company/265276-09",
+    "https://tracxn.com/d/companies/doppler/__pxlcp684nZx98888AiMUVicWy0t8S3sjw8HsfleQ64s",
+    "https://compworth.com/company/doppler",
+    "https://pitchbook.com/profiles/company/83870-29",
+    "https://getlatka.com/companies/doppler.com",
+    "https://stockanalysis.com/quote/ath/DOPPLER/revenue/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Doppler",
+   "results": [
+    "https://note.com/digitech_ymg/n/nb103aae63cbe?hl=en",
+    "https://note.com/fab_kanano",
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/dashboard",
+    "https://note.com/soy_echolab/n/n9b7a0fd86509?hl=en",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/para7mii/n/n036af9e505b2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Doppler",
+   "results": [
+    "https://x.com/doppler",
+    "https://x.com/dopplerprotocol",
+    "https://x.com/LiveDoppler7",
+    "https://x.com/doppler_fi",
+    "https://x.com:8443/DopplerBar",
+    "https://x.com/DopplerLine",
+    "https://x.com/DOWFacility"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Doppler",
+   "results": [
+    "https://www.linkedin.com/company/dopplerhq",
+    "https://www.linkedin.com/company/doppler",
+    "https://ar.linkedin.com/company/doppler",
+    "https://de.linkedin.com/company/dopplerschirme",
+    "https://at.linkedin.com/in/guenther-doppler-4a50055b",
+    "https://de.linkedin.com/in/joachim-doppler-20980a171",
+    "https://at.linkedin.com/in/thomasdoppler"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Doppler",
+   "results": [
+    "https://www.facebook.com/dopplerireland/",
+    "https://www.facebook.com/drdopplerhillcountry/",
+    "https://business.facebook.com/groups/787799418572282/",
+    "https://www.facebook.com/dopplerlifts/",
+    "https://www.facebook.com/dopplerconstruction/",
+    "https://www.facebook.com/dopplerdouglas/",
+    "https://www.facebook.com/DOWFacility/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Doppler note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://ir.note.jp/message",
+    "https://www.instagram.com/dopplernote/",
+    "https://rollingstonejapan.com/articles/detail/43225"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Doppler X 投稿",
+   "results": [
+    "https://x.com/doppler",
+    "https://x.com/dopplerprotocol",
+    "https://github.com/doppler-x",
+    "https://www.doppler.finance/",
+    "https://x.com/XRPLJapan/status/2034576058243252283",
+    "https://www.cndoppler.com/",
+    "https://note.com/mgane/n/n1c0d7384c8a0"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部39頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部39頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部39頁・検索12回）"
+ }
+}

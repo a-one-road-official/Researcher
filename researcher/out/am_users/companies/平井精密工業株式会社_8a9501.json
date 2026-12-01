@@ -1,0 +1,1561 @@
+{
+ "name": "平井精密工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T05:10:57.593027+00:00",
+ "official_url": "http://www.hirai.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "大阪市北区天満橋3丁目4番34号",
+    "url": "https://www.hirai.co.jp/company/overview/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "営業拠点",
+    "value": "本社　大阪市北区天満橋3丁目4番34号 東京支店　東京都港区三田1丁目4番28号 三田国際ビル 23F 大垣営業所　岐阜県大垣市横曽根5丁目145番地 九州営業所　福岡市博多区博多駅前1丁目15番20号 NMF博多駅前ビル 5F",
+    "url": "https://www.hirai.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "label": "生産拠点",
+    "value": "大阪本社　大阪市北区天満橋3丁目4番34号 大垣工場　岐阜県大垣市横曽根5丁目145番地 熊本事業所　熊本県荒尾市宮内字下山下902",
+    "url": "https://www.hirai.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "label": "グループ会社",
+    "value": "千葉精密プレス(株)　本社/千葉 ハイジェント(株)(販売)　本社/東京 営業所/仙台・長野 ハイジェントテクノロジー(株)(製造)　本社/岐阜 工場/岐阜・山形・輪之内 ハイジェントミクロ(株)(製造)　本社/岐阜 工場/岐阜・輪之内 MACKIN TECHNOLOGIES(販売)　活動拠点 アメリカ",
+    "url": "https://www.hirai.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "label": "東京支店",
+    "value": "〒108-0073 東京都港区三田1丁目4番28号 三田国際ビル23F GoogleMapで見る TEL : 03-6365-4411 FAX : 03-6365-4414",
+    "url": "https://www.hirai.co.jp/company/office/",
+    "pass": 1
+   },
+   {
+    "label": "九州営業所",
+    "value": "〒812-0011 福岡市博多区博多駅前1丁目15番20号 NMF博多駅前ビル5F GoogleMapで見る TEL : 092-471-5066 FAX : 092-415-3830",
+    "url": "https://www.hirai.co.jp/company/office/",
+    "pass": 1
+   },
+   {
+    "label": "グループ会社",
+    "value": "千葉精密プレス株式会社",
+    "url": "https://www.hirai.co.jp/company/office/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "430名(2024年10月現在)",
+    "url": "https://www.hirai.co.jp/company/overview/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主な販売先",
+    "value": "オムロン(株)・キヤノン(株)・京セラ(株)・(株)島津製作所・シャープ(株)・住友電気工業(株)・\n                  ソニー(株)・(株)デンソー・(株)東芝・トヨタ自動車(株)・日本電気(株)・日本特殊陶業(株)・\n                  パナソニック(株)・富士通(株)・三菱電機(株)・(株)村田製作所・ローム(株) ・ハイジェント(株)\n                  他 約1000社",
+    "url": "https://www.hirai.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "label": "主な仕入先",
+    "value": "JX金属商事(株)・日立金属商事(株)・日立金属ソリューションズ(株)・(株)日立金属ネオマテリアル・\n                  日本特殊金属(株)・サカタインクス(株)・甲陽ケミカル(株)・田中貴金属工業(株)・西谷商事(株)・\n                  大垣機工(株)・(株)イビコーポレーション 他",
+    "url": "https://www.hirai.co.jp/company/overview/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "加工技術、対応素材、製品名称別で掲載しています",
+    "url": "https://www.hirai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "更に、製品を実装する場合に必要となるアンカー効果も期待できる加工となります",
+    "url": "https://www.hirai.co.jp/technology/surface/",
+    "pass": 1
+   },
+   {
+    "quote": "またエッチング加工にレーザー、ワイヤ、マシニング加工をジョイントさせた複合加工や既存製品への追加工も可能で大きな活用範囲をもっています",
+    "url": "https://www.hirai.co.jp/technology/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "先進のスポット溶接設備によって、様々な金属製品（マスク等）の溶接加工が可能です",
+    "url": "https://www.hirai.co.jp/technology/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "冷蔵保管が必要な接着シート材料については冷蔵管理（5℃以下）出来る環境を整えており高品質な製品を提供することが出来ます",
+    "url": "https://www.hirai.co.jp/technology/adhesive/",
+    "pass": 1
+   },
+   {
+    "quote": "対象製品に貫通穴を設け、その貫通穴にピンを押し込み固定する方法です",
+    "url": "https://www.hirai.co.jp/case/11177/",
+    "pass": 1
+   },
+   {
+    "quote": "対象製品に貫通孔を設けて、「カシメピン」を圧入した後、裏側から押しつぶすことで固定します",
+    "url": "https://www.hirai.co.jp/case/11177/",
+    "pass": 1
+   },
+   {
+    "quote": "対象製品とピンを「レーザー溶接」する事で「圧入」や「カシメ」よりもピン抜けが起こりにくく、ピン周辺の歪みも最小となる固定方法です",
+    "url": "https://www.hirai.co.jp/case/11177/",
+    "pass": 1
+   },
+   {
+    "quote": "対象製品とピンの厚みや形状から最適な溶接条件を導き出し溶接することで強度を保ちながら反り、歪みを抑える事が可能です",
+    "url": "https://www.hirai.co.jp/case/11177/",
+    "pass": 1
+   },
+   {
+    "quote": "薄板へのピン立てでは圧入やカシメのような外部から機械的な力が加わる方法の場合、周囲または製品全体に反り,変形が発生するリスクがあります",
+    "url": "https://www.hirai.co.jp/case/11177/",
+    "pass": 1
+   },
+   {
+    "quote": "平井精密工業では、セラミック製品（LTCC）の製造を行っております",
+    "url": "https://www.hirai.co.jp/case/4807/",
+    "pass": 1
+   },
+   {
+    "quote": "その生産のために各種設備を保有しておりますが、一貫した製品加工のご依頼だけではなく特定の設備のみを使用しての加工も対応可能です",
+    "url": "https://www.hirai.co.jp/case/4807/",
+    "pass": 1
+   },
+   {
+    "quote": "製品内部の不具合解析、断面形状の確認、接合品の界面確認",
+    "url": "https://www.hirai.co.jp/case/4807/",
+    "pass": 1
+   },
+   {
+    "quote": "平井精密工業では、貼付加工部門にてエッチング加工品や機械加工品に限らず、ご支給材、ご支給部品など、あらゆる金属加工製品に対して、テープ貼付・接着加工の対応を行っております",
+    "url": "https://www.hirai.co.jp/case/5126/",
+    "pass": 1
+   },
+   {
+    "quote": "形状加工後の取り扱いが難しい金属箔の製品でも、テープに貼り付けておく事で変形リスクを抑える事が出来ます",
+    "url": "https://www.hirai.co.jp/case/5126/",
+    "pass": 1
+   },
+   {
+    "quote": "精密写真と写真腐食法の応用により生まれたこの技法は、プレス打ち抜き加工では不可能だった超精密な要求にも対応できる、極小極薄・複雑形状の製品に最適です",
+    "url": "https://www.hirai.co.jp/technology/etching/",
+    "pass": 1
+   },
+   {
+    "quote": "極小部品や極薄製品、複雑な部品でも高い加工精度でお応えします",
+    "url": "https://www.hirai.co.jp/technology/etching/",
+    "pass": 1
+   },
+   {
+    "quote": "エッチング加工された製品上のレジストを除去した後、製品を純水で洗浄し、検査工程へ",
+    "url": "https://www.hirai.co.jp/technology/etching/",
+    "pass": 1
+   },
+   {
+    "quote": "エッチング加工製品には、非常に高い精度が要求されます",
+    "url": "https://www.hirai.co.jp/technology/etching/",
+    "pass": 1
+   },
+   {
+    "quote": "現在は国内外1,000社を超えるお客様の研究開発から量産までの製品供給を担っております",
+    "url": "https://www.hirai.co.jp/company/greeting/",
+    "pass": 1
+   },
+   {
+    "quote": "対象製品に貫通穴を設け、その貫通穴にピンを押し込み固定する方法です",
+    "url": "https://www.hirai.co.jp/case/3005/",
+    "pass": 1
+   },
+   {
+    "quote": "対象製品に貫通孔を設けて、「カシメピン」を圧入した後、裏側から押しつぶすことで固定します",
+    "url": "https://www.hirai.co.jp/case/3005/",
+    "pass": 1
+   },
+   {
+    "quote": "対象製品とピンを「レーザー溶接」する事で「圧入」や「カシメ」よりもピン抜けが起こりにくく、ピン周辺の歪みも最小となる固定方法です",
+    "url": "https://www.hirai.co.jp/case/3005/",
+    "pass": 1
+   },
+   {
+    "quote": "対象製品とピンの厚みや形状から最適な溶接条件を導き出し溶接することで強度を保ちながら反り、歪みを抑える事が可能です",
+    "url": "https://www.hirai.co.jp/case/3005/",
+    "pass": 1
+   },
+   {
+    "quote": "平井精密工業の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(35)",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■製品サイズ：φ30mm",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品形状の精度、ご希望の価格、リードタイムに合わせた加工技術をご提案します！",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■製品形状：0～9の個片状の数字",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■加工済み製品への追加工やレーザーマーキングにも対応",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "精密写真と写真腐食法の応用から生まれた技法！極小極薄・複雑形状の製品に好適 な加工法",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "精密写真と腐食加工の応用により、エレクトロニクス製品などにおける",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "極小部品・極薄製品、複雑な部品などに高い加工精度を発揮します",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "平井精密工業株式会社では、エッチングされた製品の完成度を高めるために",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■一貫体制により正確かつ迅速に製品の完成度を高めることが可能",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "既製品の再加工も可能ですので、大きな活用範囲を持っています",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(35)",
+    "url": "https://mono.ipros.com/company/detail/2008350/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "Ｑ２．何故、製品含有化学物質管理に携わるようになったのですか？",
+    "url": "https://note.com/shotoku_yawaragi/n/nffbec84130f2",
+    "pass": 3
+   },
+   {
+    "quote": "製品含有化学物質に係る問い合わせへの対応を行っていたISO事務局に配属されたためです",
+    "url": "https://note.com/shotoku_yawaragi/n/nffbec84130f2",
+    "pass": 3
+   },
+   {
+    "quote": "現在、平井精密工業は400名超の従業員を有しますが、その中で、製品含有化学物質管理の専属人員は、私一人です",
+    "url": "https://note.com/shotoku_yawaragi/n/nffbec84130f2",
+    "pass": 3
+   },
+   {
+    "quote": "つまり、例えば、利害関係者から製品含有化学物質に係る問い合わせがあった場合、私が誤ったことを答えると、平井精密工業が誤ったことを答えたことになってしまいます",
+    "url": "https://note.com/shotoku_yawaragi/n/nffbec84130f2",
+    "pass": 3
+   },
+   {
+    "quote": "取り分け、製品含有化学物質に係る問い合わせは、ＥＵをはじめとする海外の環境法規制に端を発することが多く、海外の法律への目配りも必要であり、気が抜けません",
+    "url": "https://note.com/shotoku_yawaragi/n/nffbec84130f2",
+    "pass": 3
+   },
+   {
+    "quote": "直近に修了した大学院１度目の経済情報研究科時代には、当に仕事のテーマである「製品含有化学物質管理」を、経済的観点で見る目を養い、その効率性を追求する研究を行いました",
+    "url": "https://note.com/shotoku_yawaragi/n/nffbec84130f2",
+    "pass": 3
+   },
+   {
+    "quote": "製品含有化学物質に係るものに限らずですが、外部からの情報は、営業を通じて入ってくることが多いです",
+    "url": "https://note.com/shotoku_yawaragi/n/nffbec84130f2",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "半導体、LED、自動車、医療、通信など",
+    "url": "https://www.hirai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ソニー(株)・(株)デンソー・(株)東芝・トヨタ自動車(株)・日本電気(株)・日本特殊陶業(株)・",
+    "url": "https://www.hirai.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "quote": "事業内容 金型製作・プレス加工・切削加工・放電加工",
+    "url": "https://www.hirai.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "quote": "九州自動車道,南関インターから車で約30分",
+    "url": "https://www.hirai.co.jp/company/office/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体PKGの小型化に伴いQFN用リードフレームによる一括封止方式",
+    "url": "https://www.hirai.co.jp/technology/adhesive/",
+    "pass": 1
+   },
+   {
+    "quote": "熱プレス、熱ラミネートによる半導体パッケージ用熱硬化型接着シート貼付加工",
+    "url": "https://www.hirai.co.jp/technology/adhesive/",
+    "pass": 1
+   },
+   {
+    "quote": "平井精密工業では、エッチング加工、機械加工、熱圧着、拡散接合などの加工技術にて「治具」のお手伝いをさせて頂いております",
+    "url": "https://www.hirai.co.jp/case/11177/",
+    "pass": 1
+   },
+   {
+    "quote": "治具をご使用頂く際に、対象物との位置精度を上げる為に「ピン付き」にてご提供させて頂く事が有ります",
+    "url": "https://www.hirai.co.jp/case/11177/",
+    "pass": 1
+   },
+   {
+    "quote": "各種治具製作から、ピン加工、ピン立てまでを一貫して対応する事が可能です",
+    "url": "https://www.hirai.co.jp/case/11177/",
+    "pass": 1
+   },
+   {
+    "quote": "特にご指定が無い場合は、「ピン付き治具」の完成イメージからピン形状を平井精密工業にて、検討、製作させて頂きます",
+    "url": "https://www.hirai.co.jp/case/11177/",
+    "pass": 1
+   },
+   {
+    "quote": "治具作製では平井精密工業の加工技術にて様々なお手伝いをさせていただきます",
+    "url": "https://www.hirai.co.jp/case/11177/",
+    "pass": 1
+   },
+   {
+    "quote": "治具作製後の嵌らない/干渉するといった不具合を未然に防ぐために、データを頂ければ設計した治具の実装や部材との嵌合を弊社で確認するサービスもございます",
+    "url": "https://www.hirai.co.jp/case/11177/",
+    "pass": 1
+   },
+   {
+    "quote": "→実際に手に取って確かめたい場合には、3Dプリンタ造形によるモックアップで治具作製前の確認も可能です",
+    "url": "https://www.hirai.co.jp/case/11177/",
+    "pass": 1
+   },
+   {
+    "quote": "●食品向けや医療向けの装置の中で、金網メッシュが使用される事は多く有りますが、目開きやほつれから断線する事が有ります",
+    "url": "https://www.hirai.co.jp/case/8916/",
+    "pass": 1
+   },
+   {
+    "quote": "その他、各社様の製造ラインの改善や、作業の合理化に繋がる部品や治具などもご提供させて頂いております",
+    "url": "https://www.hirai.co.jp/case/6244/",
+    "pass": 1
+   },
+   {
+    "quote": "※12インチサイズ対応（12インチより小さいワークは専用治具作成にて対応）",
+    "url": "https://www.hirai.co.jp/case/4807/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイシング（英語: dicing または die cutting）とは、半導体のウエハー上に形成された集積回路などを、ダイシングソーでウエハーを切削して切り出しチップ化する加工です",
+    "url": "https://www.hirai.co.jp/case/4807/",
+    "pass": 1
+   },
+   {
+    "quote": "近年では接着剤の高機能化に伴い、航空機や自動車など接着剤による接合があらゆる部分で多く採用されております",
+    "url": "https://www.hirai.co.jp/case/5126/",
+    "pass": 1
+   },
+   {
+    "quote": "その他、小型・軽量化が進んできた小型電子機器などの半導体部品においても様々な接着技術が採用されており、液状接着剤以外に厚みが管理しやすい、接着シートが使用されております",
+    "url": "https://www.hirai.co.jp/case/5126/",
+    "pass": 1
+   },
+   {
+    "quote": "粘着タイプは、治具等の初期イニシャル費用は不要です",
+    "url": "https://www.hirai.co.jp/case/5126/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体パッケージのスティフナー、ヒートスプレッダーをはじめ、各種金属・樹脂材料へ熱硬化型接着シートを仮接着し、供給させて頂く事が可能です",
+    "url": "https://www.hirai.co.jp/case/5126/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車産業への展開 平井精密工業 | 平井精密工業株式会社",
+    "url": "https://www.hirai.co.jp/case/4899/",
+    "pass": 1
+   },
+   {
+    "quote": "平井精密工業では、エッチング加工・メッキ加工・機械加工等を用いて自動車産業向けに様々な部品を製作しております",
+    "url": "https://www.hirai.co.jp/case/4899/",
+    "pass": 1
+   },
+   {
+    "quote": "特徴：半導体用のリードフレームに使用される金属は、主にNi合金（コバール、42アロイ）や銅合金が用いられます",
+    "url": "https://www.hirai.co.jp/case/4899/",
+    "pass": 1
+   },
+   {
+    "quote": "当日は弊社のリードフレームなど半導体業界向けのサンプルを展示しており、その場での案件相談も可能です",
+    "url": "https://www.hirai.co.jp/news/11157/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体をはじめ、多くの電子部品や精密部品の製造に欠かせないフォトエッチング技術",
+    "url": "https://www.hirai.co.jp/technology/etching/",
+    "pass": 1
+   },
+   {
+    "quote": "光学技術と化学技術の組み合わせ処理により、金型を使うことなく、複雑・微細な形状をミクロンレベルの精度で",
+    "url": "https://www.hirai.co.jp/technology/etching/",
+    "pass": 1
+   },
+   {
+    "quote": "平井精密工業では、エッチング加工、機械加工、熱圧着、拡散接合などの加工技術にて「治具」のお手伝いをさせて頂いております",
+    "url": "https://www.hirai.co.jp/case/3005/",
+    "pass": 1
+   },
+   {
+    "quote": "治具をご使用頂く際に、対象物との位置精度を上げる為に「ピン付き」にてご提供させて頂く事が有ります",
+    "url": "https://www.hirai.co.jp/case/3005/",
+    "pass": 1
+   },
+   {
+    "quote": "各種治具製作から、ピン加工、ピン立てまでを一貫して対応する事が可能です",
+    "url": "https://www.hirai.co.jp/case/3005/",
+    "pass": 1
+   },
+   {
+    "quote": "特にご指定が無い場合は、「ピン付き治具」の完成イメージからピン形状を平井精密工業にて、検討、製作させて頂きます",
+    "url": "https://www.hirai.co.jp/case/3005/",
+    "pass": 1
+   },
+   {
+    "quote": "パワー半導体（パワーデバイス）の放熱に貢献！『エッチング加工』",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "電気自動車（EV）やスマートフォンで活用されるパワー半導体の発熱を抑制！エッチング加工を使用した「放熱板」にて効率よく放熱します",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "パワー半導体（パワーデバイス）とは、大電流や高電圧を扱うことが可能な半導体の事で、",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "電気自動車やスマートフォンなど、幅広い範囲で開発されています",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、主にパワー半導体（パワーデバイス）のチップの支持固定と",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "生産工程などで使用される、治具・メタルマスクなどでご協力させて頂くことが多いです",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "金型を使うことなく、複雑・微細な形状の加工が可能で、",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■金型なしで、複雑な部品などミクロンレベルの加工精度が短時間で製作可能",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "【加工事例】パワー半導体（パワーデバイス）エッチング加工",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "パワー半導体（パワーデバイス）とは、大電流や高電圧を扱うことが",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "使用される治具・メタルマスクなどでご協力させて頂くことが多いです",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "例えば自動車の1台の中に、50個以上のモーターが使用されております",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "高い精度で迅速に動作させる必要がある装置に使用され、組み立てロボット、",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "溶接ロボット、搬送機、マシニングセンタなどに搭載されております",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "金型と比べて初期イニシャル費が安価で、加工最大",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "携帯電話PC音楽端末用コネクタや、車載コネクタ、自動車用部品などに対応しております",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "金型サイズは、単発型～順送1,500mm、加工可能材厚は",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "長年にわたって培ってきた独自の加工技術は、半導体、LED、自動車、医療",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "平井精密工業株式会社 では、複合加工として半導体パッケージ部品への",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "エッチング加工は、光学技術と化学技術の組み合わせ処理により、金型を",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "当社のエッチング加工品は、半導体製造装置をはじめ、各種医療機器、",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■金型を使用せずとも複雑、微細な形状を高精度かつ短時間で製作可能",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "リードフレームとは？半導体チップを支持する外枠✨｜半導体Times",
+    "url": "https://note.com/semicontimes/n/n817f33f734eb",
+    "pass": 3
+   },
+   {
+    "quote": "リードフレームとは？半導体チップを支持する外枠✨",
+    "url": "https://note.com/semicontimes/n/n817f33f734eb",
+    "pass": 3
+   },
+   {
+    "quote": "その半導体を支える重要な部品、それが",
+    "url": "https://note.com/semicontimes/n/n817f33f734eb",
+    "pass": 3
+   },
+   {
+    "quote": "は、半導体デバイス（ICやLSIなど）のパッケージングに使用される重要な部品です",
+    "url": "https://note.com/semicontimes/n/n817f33f734eb",
+    "pass": 3
+   },
+   {
+    "quote": "で作られた薄い金属フレームで、半導体チップを支持し、外部との電気的接続を提供する役割を果たします",
+    "url": "https://note.com/semicontimes/n/n817f33f734eb",
+    "pass": 3
+   },
+   {
+    "quote": "リードフレームは、半導体パッケージの中でも最も基本的な要素の一つで、半導体産業の発展に大きく貢献してきました",
+    "url": "https://note.com/semicontimes/n/n817f33f734eb",
+    "pass": 3
+   },
+   {
+    "quote": "半導体チップ（ダイ）が直接接着される中心部分です",
+    "url": "https://note.com/semicontimes/n/n817f33f734eb",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "フォトエッチング加工品、機械加工品、メッキ加工品、セラミック基板",
+    "url": "https://www.hirai.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "quote": "ベースとなるエッチング工程~メッキ、セラミックまで",
+    "url": "https://www.hirai.co.jp/company/office/",
+    "pass": 1
+   },
+   {
+    "quote": "アンカー効果で樹脂との密着性向上やエッチングでの断面を丸くする為に使用されます(写真上部：梨地加工部)",
+    "url": "https://www.hirai.co.jp/technology/surface/",
+    "pass": 1
+   },
+   {
+    "quote": "エッチングでは不可能な金属、非鉄金属及びセラミックなどの切断、彫り込み、穴あけ加工を可能にしています",
+    "url": "https://www.hirai.co.jp/technology/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "レーザマーカーは、レーザを利用して金属や樹脂などの材質に直接文字や絵などを書く装置です",
+    "url": "https://www.hirai.co.jp/technology/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "SUS・42アロイ・アンバー・チタン・銅",
+    "url": "https://www.hirai.co.jp/technology/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "鉄・SUS・アルミ・銅・真鍮・珪素鋼板・チタン・銀・モリブデン・42アロイ・アンバー",
+    "url": "https://www.hirai.co.jp/technology/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "ガラスセラミック基板は1000℃以下で焼成できることから、内部導体として Ag、Auの使用が可能",
+    "url": "https://www.hirai.co.jp/technology/ceramic/",
+    "pass": 1
+   },
+   {
+    "quote": "(金属プレス品、樹脂成型品、セラミック、フィルム、ガラス等)",
+    "url": "https://www.hirai.co.jp/technology/adhesive/",
+    "pass": 1
+   },
+   {
+    "quote": "材質は、SUS、アルミなどを選択可能です",
+    "url": "https://www.hirai.co.jp/case/11177/",
+    "pass": 1
+   },
+   {
+    "quote": "平井精密工業のエッチング加工では、SUS(ステンレス)、Cu（銅）、Fe（鉄）、Aⅼ（アルミ）、Ni合金（コバール、42アロイ、アンバー）、また珪素鋼板、Aｇ（銀）、Ti（チタン）や、アモルファス、パーマロイ等の特殊材も対応可能です",
+    "url": "https://www.hirai.co.jp/case/5923/",
+    "pass": 1
+   },
+   {
+    "quote": "平井精密工業では、セラミック製品（LTCC）の製造を行っております",
+    "url": "https://www.hirai.co.jp/case/4807/",
+    "pass": 1
+   },
+   {
+    "quote": "※インク：導体ペースト、樹脂ペースト、ガラスペースト、フォトレジスト",
+    "url": "https://www.hirai.co.jp/case/4807/",
+    "pass": 1
+   },
+   {
+    "quote": "セラミック品に限らず、金属や当社加工品に対してもスクリーン印刷の対応が可能です",
+    "url": "https://www.hirai.co.jp/case/4807/",
+    "pass": 1
+   },
+   {
+    "quote": "ロータリー平面研削盤により、セラミック素材の表面研磨加工を行います",
+    "url": "https://www.hirai.co.jp/case/4807/",
+    "pass": 1
+   },
+   {
+    "quote": "※面粗度：Ra0.18 ⇒ Ra0.04μm ※参考値（ガラスセラミックス）",
+    "url": "https://www.hirai.co.jp/case/4807/",
+    "pass": 1
+   },
+   {
+    "quote": "※ワーク厚み：～3.0㎜（材質によって制限が出る場合があります",
+    "url": "https://www.hirai.co.jp/case/4807/",
+    "pass": 1
+   },
+   {
+    "quote": "※チッピング幅：材質により変動致しますので要ご相談",
+    "url": "https://www.hirai.co.jp/case/4807/",
+    "pass": 1
+   },
+   {
+    "quote": "平井精密工業のエッチング加工では、SUS(ステンレス)、Cu（銅）、Fe（鉄）、Aⅼ（アルミ）、Ni合金（コバール、42アロイ、アンバー）、また珪素鋼板、Aｇ（銀）、Ti（チタン）や、アモルファス、パーマロイ等の特殊材も対応可能です",
+    "url": "https://www.hirai.co.jp/case/5369/",
+    "pass": 1
+   },
+   {
+    "quote": "一括封止時の樹脂漏れ防止として、リードフレーム裏面にポリイミドテープをテーピングして供給させて頂きます",
+    "url": "https://www.hirai.co.jp/case/5126/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体パッケージのスティフナー、ヒートスプレッダーをはじめ、各種金属・樹脂材料へ熱硬化型接着シートを仮接着し、供給させて頂く事が可能です",
+    "url": "https://www.hirai.co.jp/case/5126/",
+    "pass": 1
+   },
+   {
+    "quote": "平井精密工業のエッチング加工では、SUS(ステンレス)、Cu（銅）、Fe（鉄）、Aⅼ（アルミ）、Ni合金（コバール、42アロイ、アンバー）、また珪素鋼板、Aｇ（銀）、Ti（チタン）、アモルファス、パーマロイ等の特殊材も対応可能です",
+    "url": "https://www.hirai.co.jp/case/5123/",
+    "pass": 1
+   },
+   {
+    "quote": "加工可能な材質、板厚、及び最大加工サイズ",
+    "url": "https://www.hirai.co.jp/technology/etching/",
+    "pass": 1
+   },
+   {
+    "quote": "その他、材質、板厚のご相談を承っておりますので",
+    "url": "https://www.hirai.co.jp/technology/etching/",
+    "pass": 1
+   },
+   {
+    "quote": "エッチング加工の性質上、素材の厚みと材質、およびサイドエッチング（アンダーカット）との関係で寸法と許容差が発生します",
+    "url": "https://www.hirai.co.jp/technology/etching/",
+    "pass": 1
+   },
+   {
+    "quote": "上記の最小加工寸法と公差の関係は、弊社のこれまでの実績に基づいていますが、材質・数量によって変わりますので、設計の段階でご相談ください",
+    "url": "https://www.hirai.co.jp/technology/etching/",
+    "pass": 1
+   },
+   {
+    "quote": "材質は、SUS303、アルミなどを選択可能です",
+    "url": "https://www.hirai.co.jp/case/3005/",
+    "pass": 1
+   },
+   {
+    "quote": "ご希望の材質、板厚の調達、ご要望形状に合わせて加工の検討をさせて頂きます",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■材質：SUS304-HTA、板厚0.02mm",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "ご使用用途に応じて材質・板厚・形状の検討をさせて頂きます",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■材質：SUS304-HTA",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■材質：SUS304-CSP-H",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "銅（Cu）材の厚1.0mmに、ガラエポ樹脂を貼り合わせた材料を、",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "材質は、銅（Cu）材が主流ですが、アルミニウム（AL）も可能",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "絶縁層は、ガラエポ樹脂以外、セラミック（窒化アルミニウム基板、",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "ステンレス、銅、ニッケル、チタン、アルミなどの",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "金属、非鉄金属及びセラミックなどの切断、彫り込み、",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■金属、非鉄金属及びセラミックなどの切断、彫り込み、穴あけ加工可能",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "平井精密工業株式会社は、フォトエッチング加工品、機械加工品、メッキ加工品、セラミック基板等の製造を行っている会社です",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "耐食性の優れた材質を選定することもでき、厚み、外形およびメッシュサイズについても自由設計が可能です",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "平井精密工業株式会社 セラミック加工 技術紹介",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "セラミック加工は、熱膨張係数がシリコンに近いガラスセラミック基板を",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "ガラスセラミック基板は、1000℃以下で焼成できるため内部導体としてAg、",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "不可能な金属及びプラスチック、セラミックなどの切断、穴あけ加工が可能となりました",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "：リードの形状や材質は、信号の伝達速度や品質に影響します",
+    "url": "https://note.com/semicontimes/n/n817f33f734eb",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "金属加工全般、特に試作対応に強い",
+    "url": "https://www.hirai.co.jp/company/office/",
+    "pass": 1
+   },
+   {
+    "quote": "試作対応となりますが、プレス加工品のバリ取り加工にも用いられる事があります",
+    "url": "https://www.hirai.co.jp/technology/surface/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では数々の接着加工に挑んできた経験を活かし、接着材料・接着プロセスの提案をはじめ少量試作～量産まで一貫したトータルサポートで高精度・高品質な要求にお応えします",
+    "url": "https://www.hirai.co.jp/technology/adhesive/",
+    "pass": 1
+   },
+   {
+    "quote": "少量の試作・開発品から量産まで一貫生産とトータル技術でサポート対応いたします",
+    "url": "https://www.hirai.co.jp/technology/adhesive/",
+    "pass": 1
+   },
+   {
+    "quote": "試作対応から実施させて頂き、ご要望の目的に沿っているか検証を行って頂きながら、ご案件を立ち上げるまでのお手伝いをさせて下さい",
+    "url": "https://www.hirai.co.jp/case/8916/",
+    "pass": 1
+   },
+   {
+    "quote": "平井精密工業は、試作や研究、要素開発のお手伝いとして、数量1個からでも対応させて頂きます",
+    "url": "https://www.hirai.co.jp/case/5923/",
+    "pass": 1
+   },
+   {
+    "quote": "安定量産の為の試作を、量産と同じ工場で対応する事が出来る事は、お客様にとってのメリットに繋がると考えております",
+    "url": "https://www.hirai.co.jp/case/5923/",
+    "pass": 1
+   },
+   {
+    "quote": "熱可塑型タイプは初期イニシャルを抑え、少量・多品種の対応が可能です",
+    "url": "https://www.hirai.co.jp/case/5126/",
+    "pass": 1
+   },
+   {
+    "quote": "平井精密工業では、試作（1個）～中量産までご要望の数量に合わせて対応可能となります",
+    "url": "https://www.hirai.co.jp/case/4899/",
+    "pass": 1
+   },
+   {
+    "quote": "1個の試作から100万個単位の量産品まで加工可能です",
+    "url": "https://www.hirai.co.jp/technology/etching/",
+    "pass": 1
+   },
+   {
+    "quote": "試作、テストトライにて確認が必要となります",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■1個の試作から数万個レベルの量産までの対応可能",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "金属箔へのパターニング（エッチング）をお手伝い！少量試作から量産まで幅広く対応",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "少量品からの対応も可能！変形や歪みの発生が無い状態でお届けする事が出来ます！",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "エッチング加工特有の「テーパー」を利用！試作からお手伝いさせて頂く事が可能",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "反り、歪が少なく、小ロット～量産まで対応可能！さまざまな金属に対応しております",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "反り、歪が少なく、小ロット～量産まで対応可能",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■反り、歪が少なく、小ロット～量産まで対応可能",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "試作品の小ロットから、さまざまなご要望にもお応えします",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット生産から100万個単位の本格生産まで、多彩なニーズに対応して",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "→実際に手に取って確かめたい場合には、3Dプリンタ造形によるモックアップで治具作製前の確認も可能です",
+    "url": "https://www.hirai.co.jp/case/11177/",
+    "pass": 1
+   },
+   {
+    "quote": "リードフレームでは、純銅から銅合金（TAMACやKFC）などの多種の材料を",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■リードフレームでは、純銅から銅合金（TAMACやKFC）などの多種の材料を",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "相談窓口はHPのお問い合わせフォームからご連絡を頂く事が可能です",
+    "url": "https://www.hirai.co.jp/case/6244/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ | 平井精密工業株式会社 (hirai.co.jp)",
+    "url": "https://www.hirai.co.jp/case/6244/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "平井精密工業の製品・サービス一覧｜イプロスものづくり — Sep 6, 2021 · 小ロット、多品種、短納期をモットーに、試作加工から量産対応まで一貫した生産体制で高品質の製品をご提供します。 半導体PKG等の開発段階から様々な提案をさせて頂き、精密加工技術を通じて、国内外1000社を越すお客様のニーズにお応えしています。",
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "pass": 3
+   },
+   {
+    "quote": "金属エッチング加工の平井精密工業株式会社 — ”超精密”を追求する金属エッチング加工の平井精密工業。 ベースとなるエッチング技術と表面処理や機械加工との組み合わせによる「複合加工」の技術で国内トップクラスの実績が有ります。",
+    "url": "https://www.hirai.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "平井精密工業のカタログ一覧 | イプロスものづくり — Sep 6, 2021 · 小ロット、多品種、短納期をモットーに、試作加工から量産対応まで一貫した生産体制で高品質の製品をご提供します。 半導体PKG等の開発段階から様々な提案をさせて頂き、精密加工技術を通じて、国内外1000社を越すお客様のニーズにお応えしています。",
+    "url": "https://mono.ipros.com/company/detail/2008350/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "製品名 | 平井精密工業株式会社 - HIRAI — 製品名 のページ。 ”超精密”を追求する金属エッチング加工の平井精密工業。 ベースとなるエッチング技術と表面処理や機械加工との組み合わせによる「複合加工」の技術で国内トップクラスの実績が有ります。",
+    "url": "https://www.hirai.co.jp/case/product-cat/product/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 平井精密工業株式会社 - HIRAI — 会社概要 のページ。 ”超精密”を追求する金属エッチング加工の平井精密工業。 ベースとなるエッチング技術と表面処理や機械加工との組み合わせによる「複合加工」の技術で国内トップクラスの実績が有ります。",
+    "url": "https://www.hirai.co.jp/company/overview/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社平井企業情報 | 株式会社平井会社概要／所在地Company Overview／location - 平井工業株式会社平井精密工業株式会社の会社概要・製品情報 | Metoreeひらいの技術と事業を知る｜平井精密工業株式会社 採用サイト — TEL：03-3667-7311（代表） FAX：03-3667-7341（代表） 事業内容 特殊鋼・高合金・非鉄金属材料並びにその加工品の販売 工業炉、各種設備の取り扱い（代理店） 半導体・光ファイバー・発光ダイオード・合成石英関連装置の設計、製造、販売及び付帯サービス COMPANY 企業情報 特殊鋼の専門商社として、半導体関連の装置メーカーとして、つねに進化を続けるHIRAI。 代表が語る企業ポリシー、会社概要、事業拠点をご紹介します。 取締役 前田芳秀 監査役 八木達博 所在地 静岡県静岡市葵区太田町33番地 創業 大正1",
+    "url": "https://www.kk-hirai.co.jp/company/company-profile/",
+    "pass": 3
+   },
+   {
+    "quote": "平井精密工業株式会社の会社概要・製品情報 | Metoree — 平井精密工業株式会社は1967年に設立された大阪府大阪市北区天満橋3丁目4番34号に本社が所在する会社です。 エッチング加工、シムプレート、スポット溶接、精密機械加工、微細加工、溶接加工等を取り扱っています。",
+    "url": "https://metoree.com/companies/8747/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 平井精密工業株式会社 - HIRAIお問い合わせ | 株式会社平井お問い合わせフォーム｜平井工業株式会社最後の研磨で全てが決まる。｜平井工業株式会社お問い合わせ | 株式会社平井工業お問い合わせ | 平井工業株式会社Inquiry | Hirai Seimitsu Kogyo Corporation, Metal Etching Process — メールが届かない方へ お客様が迷惑メール対策等で、ドメイン指定受信を設定されている場合に、メールが正しく届かないことがございます。 【@hirai.co.jp】からのメールを受信できるように設定してください。 株式会社 平井 ホーム トピックス一覧 個人情報保護方針 サイトのご利用について 03-3667-7311 （大代表） お気軽にお問い合わせください 企業情報 製品情報 品質・環境への取り組み サスティナビリティ 採用情",
+    "url": "https://www.hirai.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "国際文化研究科 橋口さんの活動紹介！｜岐阜聖徳学園大学 WEBマガジン... Jun 19, 2025 · ここでは、社会人と学生の両立を実現されている橋口さんご本人にインタビューを行い、素顔に迫りました。 橋口卓馬さん Q1．お勤め先である平井精密工業 (株)に入社されたきっかけを教えてください。 昔から学者に憧れがありました。",
+    "url": "https://note.com/shotoku_yawaragi/n/nffbec84130f2",
+    "pass": 3
+   },
+   {
+    "quote": "リードフレームとは？半導体チップを支持する外枠 ｜半導体Times Apr 20, 2024 · 精密金型を使って打ち抜く方法です。 大量生産に向いています。 どちらの方法も、高い精度と品質が要求されるため、製造には高度な技術が必要とされます。 😊 プレスやエッチングによって作成されるリードフレーム（引用元： 平井精密工業HP）",
+    "url": "https://note.com/semicontimes/n/n817f33f734eb",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "国際文化研究科 橋口さんの活動紹介！｜岐阜聖徳学園大学 WEBマガジン「WEB YAWARAGI",
+    "url": "https://note.com/shotoku_yawaragi/n/nffbec84130f2",
+    "pass": 3
+   },
+   {
+    "quote": "岐阜聖徳学園大学 WEBマガジン「WEB YAWARAGI",
+    "url": "https://note.com/shotoku_yawaragi/n/nffbec84130f2",
+    "pass": 3
+   },
+   {
+    "quote": "本学大学院経済情報研究科(博士課程前期）修了生で、現在、国際文化研究科１年生(社会人学生)の橋口卓馬さんの活動が、専門誌 情報機構発行「月刊 化学物質管理」の巻頭特集記事として掲載されました。詳細は、大学ホームページ (",
+    "url": "https://note.com/shotoku_yawaragi/n/nffbec84130f2",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.shotoku.ac.jp/news/050220.html",
+    "url": "https://note.com/shotoku_yawaragi/n/nffbec84130f2",
+    "pass": 3
+   },
+   {
+    "quote": "に掲載しております。ここでは、社会人と学生の両立を実現されている橋口さんご本人にインタビューを行い、素顔に迫りました。",
+    "url": "https://note.com/shotoku_yawaragi/n/nffbec84130f2",
+    "pass": 3
+   },
+   {
+    "quote": "Ｑ１．お勤め先である平井精密工業(株)に入社されたきっかけを教えてください。",
+    "url": "https://note.com/shotoku_yawaragi/n/nffbec84130f2",
+    "pass": 3
+   },
+   {
+    "quote": "昔から学者に憧れがありました。経済情報学部時代は、現在もお世話になっている大石晴美先生(当時は経済情報学部所属)を含む、各先生方の研究室を巡り、議論してはその思いを深めていきましたが、諸般の事情もあって、手に職を、ということになりました。そんな折、入社試験を受けていた数社の中から、平井精密工業にご縁をいただきました。",
+    "url": "https://note.com/shotoku_yawaragi/n/nffbec84130f2",
+    "pass": 3
+   },
+   {
+    "quote": "Ｑ２．何故、製品含有化学物質管理に携わるようになったのですか？",
+    "url": "https://note.com/shotoku_yawaragi/n/nffbec84130f2",
+    "pass": 3
+   },
+   {
+    "quote": "リードフレームとは？半導体チップを支持する外枠✨｜半導体Times",
+    "url": "https://note.com/semicontimes/n/n817f33f734eb",
+    "pass": 3
+   },
+   {
+    "quote": "リードフレームとは？半導体チップを支持する外枠✨",
+    "url": "https://note.com/semicontimes/n/n817f33f734eb",
+    "pass": 3
+   },
+   {
+    "quote": "みなさん、スマートフォンやパソコンの中身って気になりませんか？🤔",
+    "url": "https://note.com/semicontimes/n/n817f33f734eb",
+    "pass": 3
+   },
+   {
+    "quote": "これらの電子機器の心臓部とも言える半導体。その半導体を支える重要な部品、それが",
+    "url": "https://note.com/semicontimes/n/n817f33f734eb",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、このリードフレームについて詳しく見ていきましょう。",
+    "url": "https://note.com/semicontimes/n/n817f33f734eb",
+    "pass": 3
+   },
+   {
+    "quote": "は、半導体デバイス（ICやLSIなど）のパッケージングに使用される重要な部品です。主に",
+    "url": "https://note.com/semicontimes/n/n817f33f734eb",
+    "pass": 3
+   },
+   {
+    "quote": "で作られた薄い金属フレームで、半導体チップを支持し、外部との電気的接続を提供する役割を果たします。リードフレームは、半導体パッケージの中でも最も基本的な要素の一つで、半導体産業の発展に大きく貢献してきました。📈",
+    "url": "https://note.com/semicontimes/n/n817f33f734eb",
+    "pass": 3
+   },
+   {
+    "quote": "リードフレームは主に以下の部分から構成されています：",
+    "url": "https://note.com/semicontimes/n/n817f33f734eb",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "国士舘大学モビリティクラブ (KMC)【学生フォーミュラ】 on X: \"学生... 学生フォーミュラ日本大会で、 2024年に支援いただいた平井精密工業 (hirai.co.jp)様のブースを訪問しました！ 左の写真のような今回の学生フォーミュラ大会用に加工した、エッチング加工品を配布中です！",
+    "url": "https://x.com/kokushi_formula/status/2085244851289985354",
+    "pass": 3
+   },
+   {
+    "quote": "国士舘大学モビリティクラブ (KMC)【学生フォーミュラ】 (@kokushi_fo... 学生フォーミュラ日本大会で、 2024年に支援いただいた平井精密工業 (hirai.co.jp)様のブースを訪問しました！ 左の写真のような今回の学生フォーミュラ大会用に加工した、エッチング加工品を配布中です！",
+    "url": "https://x.com/kokushi_formula",
+    "pass": 3
+   },
+   {
+    "quote": "国士舘大学モビリティクラブ (KMC)【学生フォーミュラ】 on X: \"学生... Aug 5, 2026 · 学生フォーミュラ日本大会で、 2024年に支援いただいた平井精密工業 (hirai.co.jp)様のブースを訪問しました！ 左の写真のような今回の学生フォーミュラ大会用に加工した、エッチング加工品を配布中です！",
+    "url": "https://x.com/kokushi_formula/status/2085244851289985354",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "平井精密工業（株） | LinkedIn 平井精密工業（株） 鉱業 大阪市 北区、大阪府 2人のフォロワー",
+    "url": "https://jp.linkedin.com/company/平井精密工業（株）",
+    "pass": 3
+   },
+   {
+    "quote": "平井精密工業（株）の平井精密工業 (株) — 大阪 | LinkedIn求人 大阪での平井精密工業（株）の平井精密工業 (株)に応募しましょう。 正社員 エントリーレベルのポジション。 LinkedInで職務内容や要件、類似する求人をご覧ください。",
+    "url": "https://jp.linkedin.com/jobs/view/平井精密工業-株-at-平井精密工業（株）-4447517596",
+    "pass": 3
+   },
+   {
+    "quote": "Toru Fukasawa - 主査 - 平井精密工業㈱ | LinkedIn 平井精密工業㈱ - 主査 Tokyo, Tokyo, Japan 1 follower 1 connection See your mutual connections 平井精密工業㈱",
+    "url": "https://www.linkedin.com/pub/dir/Toru/Fukasawa",
+    "pass": 3
+   },
+   {
+    "quote": "Katsuhiro Hida - 平井精密工業株式会社 - 社員 | LinkedInYosuke Kobayashi - 平井精密工業株式会社 - 国内外営業 | LinkedIn大崎 凌 - 会社員 | LinkedIn 平井精密工業株式会社 - 社員 · 職歴: 平井精密工業株式会社 · 場所: 福岡 · LinkedInのつながり1人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでKatsuhiro Hidaさんのプロフィールを閲覧しましょう。 平井精密工業株式会社 - 国内外営業 · 職歴: 平井精密工業株式会社 · 学歴: 青山学院大学 · 場所: 東京。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでYosuke Kobayashiさんのプロフィールを閲覧しましょう。 会社員 · 職歴: 平井精密工業株式会",
+    "url": "https://jp.linkedin.com/in/katsuhiro-hida-58399962",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "平井精密工業 - Facebook 平井精密工業",
+    "url": "https://www.facebook.com/平井精密工業-704978256199592/",
+    "pass": 3
+   },
+   {
+    "quote": "(株)平井精密工業 - Facebook (株)平井精密工業",
+    "url": "https://www.facebook.com/株平井精密工業-136308309814666/",
+    "pass": 3
+   },
+   {
+    "quote": "平井精密工業株式会社 - Facebook 平井精密工業株式会社",
+    "url": "https://www.facebook.com/平井精密工業株式会社-244095722276611/",
+    "pass": 3
+   },
+   {
+    "quote": "平井精密工業 (株)熊本事業所 - Facebook Jun 22, 2012 · Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/平井精密工業株熊本事業所-149305128538468/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.hirai.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirai.co.jp/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirai.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirai.co.jp/case/product-cat/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirai.co.jp/company/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirai.co.jp/company/office/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirai.co.jp/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirai.co.jp/technology/surface/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirai.co.jp/technology/machining/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirai.co.jp/technology/ceramic/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirai.co.jp/technology/adhesive/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirai.co.jp/case/processing-cat/processing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirai.co.jp/case/11177/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirai.co.jp/case/8916/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirai.co.jp/case/6244/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirai.co.jp/case/5923/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirai.co.jp/case/4807/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirai.co.jp/case/5369/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirai.co.jp/case/5126/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirai.co.jp/case/5123/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirai.co.jp/case/4899/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirai.co.jp/case/4605/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirai.co.jp/news/11157/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirai.co.jp/technology/etching/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirai.co.jp/company/greeting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirai.co.jp/case/processing-cat/processing1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirai.co.jp/case/processing-cat/processing2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirai.co.jp/case/processing-cat/processing3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirai.co.jp/case/processing-cat/processing4/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirai.co.jp/case/3005/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2008350/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2008350/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-hirai.co.jp/company/company-profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-hirai.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hiraken.com/?page_id=59",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/shotoku_yawaragi/n/nffbec84130f2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/semicontimes/n/n817f33f734eb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/kokushi_formula/status/2085244851289985354",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kokushi_formula",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/平井精密工業（株）",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/jobs/view/平井精密工業-株-at-平井精密工業（株）-4447517596",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pub/dir/Toru/Fukasawa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/katsuhiro-hida-58399962",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/平井精密工業-704978256199592/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株平井精密工業-136308309814666/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/平井精密工業株式会社-244095722276611/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/平井精密工業株熊本事業所-149305128538468/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kokushi_formula/status/2085244851289985354",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "平井精密工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/2008350/category/",
+    "https://www.hirai.co.jp/",
+    "https://mono.ipros.com/company/detail/2008350/catalog/",
+    "https://www.hirai.co.jp/case/product-cat/product/",
+    "https://morpha.co.jp/work/precision/",
+    "https://www.h-k-k.co.jp/small_lot/",
+    "https://www.h-k-k.co.jp/prototype/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "平井精密工業 会社概要 事業内容",
+   "results": [
+    "https://www.hirai.co.jp/company/overview/",
+    "https://www.hirai.co.jp/",
+    "https://www.kk-hirai.co.jp/company/company-profile/",
+    "https://hi-hirai.co.jp/profile/company-overview／location/",
+    "https://metoree.com/companies/8747/",
+    "https://hiraic.com/about/",
+    "https://www.kk-hirai.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "平井精密工業 お問い合わせ メール",
+   "results": [
+    "https://www.hirai.co.jp/contact/",
+    "https://www.kk-hirai.co.jp/contact/",
+    "https://hiraken.com/?page_id=59",
+    "https://www.hiraikogyo.co.jp/contact",
+    "https://www.hirai-k.net/contact/",
+    "https://hiraken.com/",
+    "https://www.hirai.co.jp/en/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 平井精密工業",
+   "results": [
+    "https://note.com/shotoku_yawaragi/n/nffbec84130f2",
+    "https://note.com/clipcorporation/n/n375b6ab05403",
+    "https://note.com/semicontimes/n/n817f33f734eb",
+    "https://note.com/mobio_osaka/n/n44526855d01f",
+    "https://note.com/tanakaminoru_/n/n981e997291bf",
+    "https://note.com/monojirei/n/nc5f1f38d8d1c",
+    "https://note.com/hunter_5160/n/n4cb471478b9d",
+    "https://note.com/Hidetoshi_H_",
+    "https://tales.note.com/menmennovel2/works",
+    "https://note.com/zephel01/n/ned33f5291e49"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com 平井精密工業",
+   "results": [
+    "https://jf.x.com/images/media-preview/2123910098754134141",
+    "https://about.x.com/en",
+    "https://x.com/kokushi_formula/status/2085244851289985354",
+    "https://x.com/kokushi_formula",
+    "https://x.com/HIRANUMASEIMITU",
+    "https://x.com/hiraokakogyo",
+    "https://x.com/murai_CRAFT"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 平井精密工業",
+   "results": [
+    "https://jp.linkedin.com/company/平井精密工業（株）",
+    "https://jp.linkedin.com/jobs/view/平井精密工業-株-at-平井精密工業（株）-4447517596",
+    "https://www.linkedin.com/pub/dir/Toru/Fukasawa",
+    "https://jp.linkedin.com/in/katsuhiro-hida-58399962",
+    "https://jp.linkedin.com/in/yosuke-kobayashi-35b1a11b9",
+    "https://jp.linkedin.com/in/凌-大崎-7a1bb6116",
+    "https://jp.linkedin.com/jobs/view/平井精密工業-株-at-平井精密工業（株）-4434414403"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 平井精密工業",
+   "results": [
+    "https://www.facebook.com/平井精密工業-704978256199592/",
+    "https://www.facebook.com/株平井精密工業-136308309814666/",
+    "https://www.facebook.com/平井精密工業株式会社-244095722276611/",
+    "https://www.facebook.com/平井精密工業株熊本事業所-149305128538468/",
+    "https://www.facebook.com/平井精密工業株式会社熊本事業所-1407420352808603/",
+    "https://www.facebook.com/kobayashiseimitu/",
+    "https://www.facebook.com/musashiseimitsuindustry/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "平井精密工業 note 社長",
+   "results": [
+    "https://www.hirai.co.jp/company/greeting/",
+    "https://www.hirai.co.jp/company/overview/",
+    "https://compalyze.co.jp/company/3120001069573",
+    "https://jobtalk.jp/companies/76933/answers?question_codes=president",
+    "https://jobtalk.jp/companies/76933/answers/8655173",
+    "https://hi-hirai.co.jp/profile/message/",
+    "https://hi-hirai.co.jp/profile/company-overview／location/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "平井精密工業 X 投稿",
+   "results": [
+    "https://www.hirai.co.jp/",
+    "https://hiraic.com/",
+    "https://x.com/kokushi_formula/status/2085244851289985354",
+    "https://www.hirai.co.jp/en/",
+    "https://www.instagram.com/p/DTH2boXj5ph/",
+    "https://x.com/Ippei_painter/status/2127065195487117593",
+    "https://www.hiraisk.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式30頁／PDF・画像0件／外部18頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式30頁／PDF・画像0件／外部18頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像0件／外部18頁・検索9回）"
+ }
+}

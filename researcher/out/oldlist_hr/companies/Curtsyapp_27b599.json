@@ -1,0 +1,891 @@
+{
+ "name": "Curtsyapp",
+ "aliases": [],
+ "context": "旧営業リスト｜Fashion E-commerce / Resale｜未接触",
+ "researched_at": "2026-12-01T05:22:46.101452+00:00",
+ "official_url": "https://www.curtsyapp.com/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2015",
+    "url": "https://craft.co/curtsy-inc",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Top trends 🤝 Secondhand prices",
+    "url": "https://curtsyapp.com:443",
+    "pass": 1
+   },
+   {
+    "quote": "Printed Fleece & Sherpa",
+    "url": "https://curtsyapp.com:443",
+    "pass": 1
+   },
+   {
+    "quote": "I get bored of my clothes so easily... I made $500 in my first week selling on Curtsy. They make the process so easy.",
+    "url": "https://curtsyapp.com:443",
+    "pass": 1
+   },
+   {
+    "quote": "Consuming fashion should be guilt-free. We want people to spend less, waste less, and express themselves more.",
+    "url": "https://curtsyapp.com:443/about",
+    "pass": 1
+   },
+   {
+    "quote": "Provide the best customer support",
+    "url": "https://curtsyapp.com:443/about",
+    "pass": 1
+   },
+   {
+    "quote": "We imagine a world where changing your look doesn't come at a high price to your wallet, the environment, or your conscience.",
+    "url": "https://curtsyapp.com:443/about",
+    "pass": 1
+   },
+   {
+    "quote": "Our team cares deeply about building out a great brand, product, and customer experience. Since launching in 2016, the Curtsy team has experienced tremendous user and employee growth.",
+    "url": "https://curtsyapp.com:443/about",
+    "pass": 1
+   },
+   {
+    "quote": "I just love this app. There are so many good deals!!! I love the weekly sales and coupons. If I have a problem with an order it's very easy to talk to someone and get it taken care of!!!",
+    "url": "https://curtsyapp.com:443/about",
+    "pass": 1
+   },
+   {
+    "quote": "When sellers first list their item in the app, Curtsy will recommend a price, then fill in details like the brand, category, subcategory, shipping weight, and the suggested selling price, using machine learning systems training on the previous items sold on its marketplace. Human review fixes any errors in that process.",
+    "url": "https://curtsyapp.com:443/about",
+    "pass": 1
+   },
+   {
+    "quote": "I love the shipping features you all provide better then any other online service I use",
+    "url": "https://curtsyapp.com:443/about",
+    "pass": 1
+   },
+   {
+    "quote": "Curtsy is a women's clothing resale marketplace app that makes it exceptionally easy to buy and sell clothes. Unlike other resale apps, Curtsy caters to casual sellers — everyday women who appreciate the unique value, sustainability, and options that resale offers, but don’t have the time to dedicate to a high-touch sales process.",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "As Curtsy’s CEO and co-founder David Oates puts it, “Curtsy is more like TikTok than Instagram in that it doesn’t matter how many followers you have, all that matters is the content itself. That means that top sellers don’t have a leg up over new users.” By building a more algorithmically-driven product, their goal was to create a more equal and accessible market for all types of users.",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "“Curtsy is more like TikTok than Instagram in that it doesn’t matter how many followers you have, all that matters is the content itself. That means that top sellers don’t have a leg up over new users.”",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "Before Curtsy was a retail app, it started as a platform for women to rent dresses locally. Reflecting on the flagship product, Oates explains, “there were a lot of behavioral triggers, moving parts, and back and forth for each transaction.” That meant that finding the right messaging platform was a vital part of their product strategy.",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "“This was a day one need for us — we needed transactional notifications in order for that process to work. Traditional companies use email for transactional messages. Since we’re a mobile-first company, we need push notifications.”",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "Because Curtsy targets inexperienced (i.e. casual) users, it’s paramount that their app experience is seamless, efficient, and straightforward from the moment a user downloads the app. That’s no easy feat when you consider the level of communication and logistical precision digital resale demands.",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "To deliver on their core value proposition, they’ve built a robust customer messaging strategy that leverages mobile push notifications, in-app messaging, and SMS.",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "“This [push notifications] was a day-one need for us — we needed transactional notifications in order for that process to work. Traditional companies use email for transactional messages. Since we’re a mobile-first company, we need push notifications.”",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "As Oates and his team considered different messaging providers, SignalAiML emerged as a clear choice. Like Curtsy, SignalAiML was a",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "For Curtsy, push notifications have been a versatile medium. Oates explains, “I really view push as a re-engagement tool. In the past, product and marketing were fairly siloed — we try to think of them as extensions of each other, one unified system.”",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "Curtsy uses push notifications to share order tracking information, to send alerts to ensure that sellers ship orders on time, to notify users about messages they’ve received, and to provide recommendations to help novices move inventory.",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "to identify specific engagement behaviors, segment users, and automate the messaging process.",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "Driving Growth with Marketing Notifications",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "As their product and business model evolved, so did their user messaging needs. After setting up transactional notifications, Curtsy started using push notifications to increase app engagement and drive revenue and saw immediate results.",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "Unlike transactional notifications, promotional messages needed to be sent to a much larger audience within a limited timeframe. As Curtsy’s user base grew, the overwhelming amount of app traffic generated by promotional messages began stressing their infrastructure and slowing down their product. Although more engagement and users was a good thing, Oates faced a unique hurdle:",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "“It was a funny problem that was proportional to our size. If you’re just starting out with 100 subscribers, then you’re fine sending to all of them at once. When you hit 1,000 and then 100,000 users, you need to improve your infrastructure — and, like every startup, we constantly need to keep up with that growth.”",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "“I really view push as a re-engagement tool. In the past, product and marketing were fairly siloed — we try to think of them as extensions of each other, one unified system.”",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "As Curtsy worked to scale its infrastructure, Oates worked to come up with a more immediate fix. Rather than scheduling a promotional message for a specific time, he started using SignalAiML’s",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "Although this strategy alleviated some pressure, the Intelligent Delivery feature was built to optimize message send time based on user activity, not to control audience size and traffic. Furthermore, the optimal send time can vary greatly between users, which isn’t ideal for limited-time promotions.",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "Nearly three years later, Oates was struck by another thought: “It just dawned on me one day that we should talk to SignalAiML about it — that you’d want to know if we hadn't been able to use the product as intended.”",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "Using Oates feedback as a blueprint, SignalAiML built a feature that would allow users to control how many messages were sent per minute in order to align traffic volume with server capacity.",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "“This was a complete game changer for us,” says Oates. He only wishes he'd connected with SignalAiML sooner. In addition to preventing server overload, the throttling feature also enabled Oates to schedule promotional message sends rather than manually overseeing the process — a feat that has freed him up to work on other projects.",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "Improving Automation & Targeting with In-App Messaging",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "In addition to using push notifications, Oates promotes app-wide sales through in-app messaging. He’s just beginning to build out their in-app messaging strategy, but is excited about the growth potential this channel provides. Using SignalAiML’s",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "and Data Tags, he plans to send more targeted offers and rewards to drive engagement, increase loyalty, and boost revenue. Rather than launching app-wide sales, he envisions creating a promotional campaign specifically for high-spending customers, as well as campaigns to congratulate sellers when they reach different revenue milestones.",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "Curtsy 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/161418-52",
+    "pass": 3
+   },
+   {
+    "quote": "Privately Held (backing)",
+    "url": "https://pitchbook.com/profiles/company/161418-52",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/161418-52",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/161418-52",
+    "pass": 3
+   },
+   {
+    "quote": "Calculated using Exit Type probabilities, the company’s stage, and PitchBook’s historical returns data.",
+    "url": "https://pitchbook.com/profiles/company/161418-52",
+    "pass": 3
+   },
+   {
+    "quote": "Private Equity-Backed",
+    "url": "https://pitchbook.com/profiles/company/161418-52",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/161418-52",
+    "pass": 3
+   },
+   {
+    "quote": "Curtsy’s primary industry is Media and Information Services (B2B).",
+    "url": "https://pitchbook.com/profiles/company/161418-52",
+    "pass": 3
+   },
+   {
+    "quote": "Is Curtsy a private or public company?",
+    "url": "https://pitchbook.com/profiles/company/161418-52",
+    "pass": 3
+   },
+   {
+    "quote": "Curtsy is a Private company.",
+    "url": "https://pitchbook.com/profiles/company/161418-52",
+    "pass": 3
+   },
+   {
+    "quote": "Opt out of sale of personal data and targeted advertising",
+    "url": "https://pitchbook.com/profiles/company/161418-52",
+    "pass": 3
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://pitchbook.com/profiles/company/161418-52",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/161418-52",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing and social media tools",
+    "url": "https://getlatka.com/companies/curtsyapp.com",
+    "pass": 3
+   },
+   {
+    "quote": "Curtsy Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Subsidiaries | Craft.co",
+    "url": "https://craft.co/curtsy-inc",
+    "pass": 3
+   },
+   {
+    "quote": "Share price data provided by IEX",
+    "url": "https://craft.co/curtsy-inc",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Get notified when new matches arrive.",
+    "url": "https://curtsyapp.com:443",
+    "pass": 1
+   },
+   {
+    "quote": "December’s plus-ones give familiar outfits new sparkle: vintage-inspired oversized brooches, statement earrings, crystal necklaces, and beaded or metallic clutches.",
+    "url": "https://curtsyapp.com:443",
+    "pass": 1
+   },
+   {
+    "quote": "Get notified when new matches arrive.",
+    "url": "https://curtsyapp.com:443/about",
+    "pass": 1
+   },
+   {
+    "quote": "Before Curtsy was a retail app, it started as a platform for women to rent dresses locally. Reflecting on the flagship product, Oates explains, “there were a lot of behavioral triggers, moving parts, and back and forth for each transaction.” That meant that finding the right messaging platform was a vital part of their product strategy.",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "As their product and business model evolved, so did their user messaging needs. After setting up transactional notifications, Curtsy started using push notifications to increase app engagement and drive revenue and saw immediate results.",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "and Data Tags, he plans to send more targeted offers and rewards to drive engagement, increase loyalty, and boost revenue. Rather than launching app-wide sales, he envisions creating a promotional campaign specifically for high-spending customers, as well as campaigns to congratulate sellers when they reach different revenue milestones.",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "Doubling Engagement and Revenue with SignalAiML",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "Discover how Zenni Optical doubled engagement and revenue with SignalAiML.",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/161418-52",
+    "pass": 3
+   },
+   {
+    "quote": "Curtsy has 47 total employees.",
+    "url": "https://pitchbook.com/profiles/company/161418-52",
+    "pass": 3
+   },
+   {
+    "quote": "What is Curtsy’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/161418-52",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Curtsy is",
+    "url": "https://pitchbook.com/profiles/company/161418-52",
+    "pass": 3
+   },
+   {
+    "quote": "Curtsy Revenue 2024: $2.3M Est.",
+    "url": "https://getlatka.com/companies/curtsyapp.com",
+    "pass": 3
+   },
+   {
+    "quote": "Curtsy has not published its revenue. GetLatka estimates it at about $2.3M a year (June 2024).",
+    "url": "https://getlatka.com/companies/curtsyapp.com",
+    "pass": 3
+   },
+   {
+    "quote": "Curtsy CEO, founders & employees",
+    "url": "https://getlatka.com/companies/curtsyapp.com",
+    "pass": 3
+   },
+   {
+    "quote": "David Oates founded Curtsy in 2016 and runs it as CEO. Curtsy had 15 employees (June 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/curtsyapp.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is Curtsy's revenue?",
+    "url": "https://getlatka.com/companies/curtsyapp.com",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Curtsy's revenue at about",
+    "url": "https://getlatka.com/companies/curtsyapp.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Curtsy have?",
+    "url": "https://getlatka.com/companies/curtsyapp.com",
+    "pass": 3
+   },
+   {
+    "quote": "employees in June 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/curtsyapp.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/curtsyapp.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/curtsyapp.com",
+    "pass": 3
+   },
+   {
+    "quote": "Curtsy Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Subsidiaries | Craft.co",
+    "url": "https://craft.co/curtsy-inc",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Curtsyの資金調達・投資家情報 | 海外スタートアップ | FIRST CVC — 本ページの企業情報は、公式サイト（https://curtsyapp.com）および公開情報（報道・プレスリリース等）をもとにAIが調査・要約したものです。 内容の正確性については公式サイト・出典をご確認ください。 続きの詳しい内容は、無料会員登録でご覧いただけ ...",
+    "url": "https://www.firstcvc.jp/global/curtsyapp.com",
+    "pass": 3
+   },
+   {
+    "quote": "Curtsy - Mac、Windows (PC) 用デスクトップアプリ - WebCatalog — ウェブサイト： curtsyapp.com 免責事項：WebCatalogは Curtsy によって提携、関連、認可、承認されたものではなく、また何らかの方法で公式に接続されたものでもありません。 すべての製品名、ロゴ、ブランドはそれぞれの所有者の所有物です。",
+    "url": "https://webcatalog.io/ja/apps/curtsy",
+    "pass": 3
+   },
+   {
+    "quote": "Curtsy Frequently Asked Questions - curtsyapp.com — Answers to common questions about shopping and selling on Curtsy.",
+    "url": "https://curtsyapp.com/help",
+    "pass": 3
+   },
+   {
+    "quote": "Curtsyapp - 2026 Company Profile, Team, Funding & Competitors ...Curtsy 2026 Company Profile: Valuation, Funding & Investors ...Curtsy Revenue 2024: $2.3M Est. ARR - getlatka.comCurtsy – Competitor List & Expansion Signals – 2026Curtsy Company Profile - Office Locations, Competitors ...Curtsyapp: 13 Tools Behind $6M Revenue [2026] | TechList.aiCurtsy — Company Profile, Funding & Investors — Jan 12",
+    "url": "https://tracxn.com/d/companies/curtsyapp/__mGNwswKXOHZr2Wy4NpF1ukYFTq3zW6AtZgNLeGw_QnI",
+    "pass": 3
+   },
+   {
+    "quote": "Curtsy 2026 Company Profile: Valuation, Funding & Investors ...Curtsy Revenue 2024: $2.3M Est. ARR - getlatka.comCurtsy – Competitor List & Expansion Signals – 2026Curtsy Company Profile - Office Locations, Competitors ...Curtsyapp: 13 Tools Behind $6M Revenue [2026] | TechList.aiCurtsy — Company Profile, Funding & Investors — Information on valuation, funding, cap tables, investors, and executive",
+    "url": "https://pitchbook.com/profiles/company/161418-52",
+    "pass": 3
+   },
+   {
+    "quote": "Curtsy Company Profile - Office Locations, Competitors ...Curtsyapp: 13 Tools Behind $6M Revenue [2026] | TechList.aiCurtsy — Company Profile, Funding & Investors — See insights on Curtsy including office locations, competitors, revenue, financials, executives, subsidiaries and more at Craft. With $12.6M in funding and a lean 50-person team, Curtsy is proving that in the resale wars, depth of comm",
+    "url": "https://craft.co/curtsy-inc",
+    "pass": 3
+   },
+   {
+    "quote": "Curtsyapp: 13 Tools Behind $6M Revenue [2026] | TechList.ai — With $12.6M in funding and a lean 50-person team, Curtsy is proving that in the resale wars, depth of community beats width of inventory. They're not just selling clothes; they're monetizing the fleeting nature of Gen Z trends.",
+    "url": "https://techlist.ai/curtsyapp.com",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Curtsy Case Study - SignalAiML",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://craft.co/curtsy-inc",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "“This was a day one need for us — we needed transactional notifications in order for that process to work. Traditional companies use email for transactional messages. Since we’re a mobile-first company, we need push notifications.”",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "“This [push notifications] was a day-one need for us — we needed transactional notifications in order for that process to work. Traditional companies use email for transactional messages. Since we’re a mobile-first company, we need push notifications.”",
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/161418-52",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Curtsy (@curtsy) / X Curated with care for you and the planet 🌍 Shop the best in sustainable fashion from the brands you love when you check out our latest collection, Sustainable Summer. We're all about that guilt-free shopping spree 😉 curtsyapp.com #sustainability #secondhandfashion",
+    "url": "https://x.com/curtsy",
+    "pass": 3
+   },
+   {
+    "quote": "Beeatique on X: \"Polo Ralph Lauren Women's Wool-Cashmere ... Post Beeatique @beeatique Polo Ralph Lauren Women's Wool-Cashmere Cable Knit Quarter-Zip Sweater curtsyapp.com/item/9Ft3f4YG60 7:03 PM · Nov 27, 2026 · 3 Views",
+    "url": "https://x.com/beeatique/status/2126391409456652780",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "David Oates - Founder/CEO of Curtsy | LinkedIn#teamcurtsy #thrifting #thriftingapp #rebrand #newlook # ...Eli Allen - Founder, CTO at Curtsy | LinkedIn#supersaver #curtsysavings #curtsyapp #shopsecondhand # ...#extendthetrend #extendthetrend #sustainablefashion # ...Clara Agnes Ault - Co-Founder @ Curtsy (YC) | Head of ... Founder/CEO of Curtsy · I’m the CEO of Curtsy, a women’s fashion resale app",
+    "url": "https://www.linkedin.com/in/deoates",
+    "pass": 3
+   },
+   {
+    "quote": "Eli Allen - Founder, CTO at Curtsy | LinkedIn#supersaver #curtsysavings #curtsyapp #shopsecondhand # ...#extendthetrend #extendthetrend #sustainablefashion # ...Clara Agnes Ault - Co-Founder @ Curtsy (YC) | Head of ... Founder, CTO at Curtsy · - Founder/CTO and technical product leader with 10+ years building and scaling consumer marketplace products from zero to millions of users and $25M+ GMV. -",
+    "url": "https://www.linkedin.com/in/eli-allen-311b2367",
+    "pass": 3
+   },
+   {
+    "quote": "#supersaver #curtsysavings #curtsyapp #shopsecondhand # ... Visit our FAQ page or feel free to reach out to us at hi@curtsyapp.com. We're here to help!",
+    "url": "https://www.linkedin.com/posts/curtsy_supersaver-curtsysavings-curtsyapp-activity-7110985781959135232-WS4r",
+    "pass": 3
+   },
+   {
+    "quote": "David Oates - Founder/CEO of Curtsy | LinkedInDavid Oates - Founder, CEO @ Curtsy - Crunchbase Person ProfileDavid Oates - Chief Executive Officer & Co-.. - Curtsy | ZoomInfo社長｜noteCurtsy — Women’s Fashion Resale AppMeet the Team - Curtsy FAQ - curtsyapp.comCurtsyapp - 2026 Company Profile & Team - Tracxn • Brought calls, emails, tasks, and notes into a single contact timeline, making it easier to",
+    "url": "https://www.linkedin.com/in/deoates",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "this is UNBEATABLE when it comes to buy and sell!! ⭐️ ️ # ... Jan 17, 2026 · this is UNBEATABLE when it comes to buy and sell!! 📦⭐️💖🛍️ #thriftapp #curtsyapp #buyandsellapp #collegejob #fashion",
+    "url": "https://www.facebook.com/curtsyapp/videos/this-is-unbeatable-when-it-comes-to-buy-and-sell-️️thriftapp-curtsyapp-buyandsel/1939228314142645/",
+    "pass": 3
+   },
+   {
+    "quote": "the biggest side hustle life hack… FEE FREE ... - Facebook FEE FREE SUNDAY ON CURTSY! 💵🛍️📦 today, 09/27/2025 only! ♻️ download the app Curtsy to find more dates #sidehustle #easysidehustle #curtsyapp #collegestudent #collegejob #curtsyseller #curtsy #depop #depopseller #howtosellondepop #howtosellonposhmark | Curtsy | Facebook",
+    "url": "https://www.facebook.com/curtsyapp/videos/the-biggest-side-hustle-life-hack-fee-free-sunday-on-curtsy-️-today-09272025-onl/1145476334145395/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://curtsyapp.com:443",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://curtsyapp.com:443/about",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.firstcvc.jp/global/curtsyapp.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webcatalog.io/ja/apps/curtsy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://curtsyapp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.livedoor.com/article/detail/32527792/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%91%E3%82%A4%E3%83%A9%E3%83%AB%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%88",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/IFS_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://curtsyapp.com/login",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://curtsyapp.com/help",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://curtsyapp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dashboard.curtsyapp.com/login",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://curtsyapp.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/curtsy",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://info.constructor.io/hubfs/Case+Studies/Curtsy-Case-Study.pdf?hsLang=en",
+    "status": "http_404",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/onesignal/case-study/curtsy-builds-a-multichannel-communication-strategy-fit-for-a-mobile-first-company",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/curtsyapp/__mGNwswKXOHZr2Wy4NpF1ukYFTq3zW6AtZgNLeGw_QnI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/161418-52",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://getlatka.com/companies/curtsyapp.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://craft.co/curtsy-inc",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/curtsy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/beeatique/status/2126391409456652780",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/deoates",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/eli-allen-311b2367",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/curtsy_supersaver-curtsysavings-curtsyapp-activity-7110985781959135232-WS4r",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/curtsyapp/videos/this-is-unbeatable-when-it-comes-to-buy-and-sell-️️thriftapp-curtsyapp-buyandsel/1939228314142645/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/curtsyapp/videos/the-biggest-side-hustle-life-hack-fee-free-sunday-on-curtsy-️-today-09272025-onl/1145476334145395/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/deoates",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/curtsy",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Curtsyapp 日本 導入",
+   "results": [
+    "https://www.firstcvc.jp/global/curtsyapp.com",
+    "https://webcatalog.io/ja/apps/curtsy",
+    "https://curtsyapp.com/",
+    "https://news.livedoor.com/article/detail/32527792/",
+    "https://japan.cnet.com/article/35253873/",
+    "https://prtimes.jp/main/html/rd/p/000000011.000128267.html",
+    "https://curtsyapp.com/help/general"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Curtsyapp 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/スパイラルキュート",
+    "https://ja.wikipedia.org/wiki/IFS_(企業)",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://curtsyapp.com/login",
+    "https://apps.apple.com/us/app/curtsy-shop-sell-top-trends/id1029107786",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Curtsyapp Japan",
+   "results": [
+    "https://curtsyapp.com/help",
+    "https://curtsyapp.com/",
+    "https://dashboard.curtsyapp.com/",
+    "https://curtsyapp.com/about",
+    "https://curtsyapp.com/sell",
+    "https://curtsyapp.com/selling",
+    "https://curtsyapp.com/login"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Curtsyapp manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/customer/curtsy",
+    "https://info.constructor.io/hubfs/Case+Studies/Curtsy-Case-Study.pdf?hsLang=en",
+    "https://www.signalaiml.com/case-studies/curtsy-case-study.html",
+    "https://www.casestudies.com/company/onesignal/case-study/curtsy-builds-a-multichannel-communication-strategy-fit-for-a-mobile-first-company",
+    "https://www.horizon-labs.co/clients/curtsy",
+    "https://curtsyapp.com/",
+    "https://curtsyapp.com/blog"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Curtsyapp white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.youtube.com/creators/earn/youtube-partner-program/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://curtsyapp.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Curtsyapp founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/curtsyapp/__mGNwswKXOHZr2Wy4NpF1ukYFTq3zW6AtZgNLeGw_QnI",
+    "https://pitchbook.com/profiles/company/161418-52",
+    "https://getlatka.com/companies/curtsyapp.com",
+    "https://craft.co/curtsy-inc",
+    "https://techlist.ai/curtsyapp.com",
+    "https://acquirezy.com/organization/curtsy",
+    "https://compworth.com/company/curtsy"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Curtsyapp",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/winracingclub",
+    "https://note.com/tag/スト6",
+    "https://note.com/cute_serval3337/n/nf8fed42104ca?hl=en",
+    "https://note.com/taida_reizi/n/nce434b91bd49",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/take1029tomar/n/necbf91c49751"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Curtsyapp",
+   "results": [
+    "https://x.com/",
+    "https://x.com/curtsy",
+    "https://x.com/curtsymusic",
+    "https://x.com/beeatique/status/2126391409456652780",
+    "https://x.com/OldUncleEli",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x/download-the-x-app"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Curtsyapp",
+   "results": [
+    "https://www.linkedin.com/in/deoates",
+    "https://www.linkedin.com/in/eli-allen-311b2367",
+    "https://www.linkedin.com/posts/curtsy_supersaver-curtsysavings-curtsyapp-activity-7110985781959135232-WS4r",
+    "https://www.linkedin.com/company/curtsy",
+    "https://www.linkedin.com/posts/curtsy_teamcurtsy-thrifting-thriftingapp-activity-6861739808172187648-JvWb",
+    "https://www.linkedin.com/posts/curtsy_extendthetrend-extendthetrend-sustainablefashion-activity-7053782701543211009-fZFJ",
+    "https://www.linkedin.com/in/clara-agnes-ault-b23057105"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Curtsyapp",
+   "results": [
+    "https://www.facebook.com/curtsyapp/videos/this-is-unbeatable-when-it-comes-to-buy-and-sell-️️thriftapp-curtsyapp-buyandsel/1939228314142645/",
+    "https://www.facebook.com/curtsyapp/videos/the-biggest-side-hustle-life-hack-fee-free-sunday-on-curtsy-️-today-09272025-onl/1145476334145395/",
+    "https://www.facebook.com/curtsyapp/",
+    "https://www.facebook.com/curtsyapp/menu/",
+    "https://www.facebook.com/curtsyapp/posts/haul-of-things-i-use-to-package-my-curtsy-sales-️sidehustle-fyp-sellingclothes-c/908269034652079/",
+    "https://www.facebook.com/curtsyapp/videos/the-coziest-shoe-trend-for-less-on-curtsy-clogs-uggs-birkenstocks-fallfashion-fa/2317868452323921/",
+    "https://www.facebook.com/curtsyapp/videos/elevate-your-wishlist-favorites-with-the-app-curtsy-christmaswishlist-wishlistid/2987649398261591/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Curtsyapp note 社長",
+   "results": [
+    "https://www.linkedin.com/in/deoates",
+    "https://www.crunchbase.com/person/david-oates-2",
+    "https://tracxn.com/d/companies/curtsyapp/__mGNwswKXOHZr2Wy4NpF1ukYFTq3zW6AtZgNLeGw_QnI",
+    "https://note.com/hearty_curlew251",
+    "https://curtsyapp.com/help/meet-the-team/meet-the-team",
+    "https://www.zoominfo.com/p/David-Oates/2107004819",
+    "https://curtsyapp.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Curtsyapp X 投稿",
+   "results": [
+    "https://www.tiktok.com/@curtsyapp",
+    "https://www.pinterest.com/curtsyapp/",
+    "https://x.com/curtsy",
+    "https://curtsyapp.com/",
+    "https://dashboard.curtsyapp.com/",
+    "https://curtsyapp.com/login",
+    "https://uravation.com/media/claude-code-x-auto-post-2026/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部33頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部33頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部33頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部33頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部33頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部33頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部33頁・検索12回）"
+ }
+}

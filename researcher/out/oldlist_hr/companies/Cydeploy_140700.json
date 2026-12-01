@@ -1,0 +1,685 @@
+{
+ "name": "Cydeploy",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Cybersecurity / IT Security｜状態なし",
+ "researched_at": "2026-12-01T05:30:16.532638+00:00",
+ "official_url": "https://www.cydeploy.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "CyDeploy provides a third choice.",
+    "url": "https://www.cydeploy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Continuous Change Assurance for Critical Enterprises.",
+    "url": "https://www.cydeploy.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Change is the only constant in modern enterprise environments—but for critical infrastructure, change is also the primary source of risk. Every patch, upgrade, configuration, or modernization introduces unknown dependencies and potential operational consequences.",
+    "url": "https://www.cydeploy.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "We provide the continuous change assurance layer that empowers organizations to move from reactive, project-based testing to an always-on operational capability. By continuously maintaining an actionable understanding of your environment—including assets, identities, and dependencies—CyDeploy allows you to simulate the impact of every change before it ever reaches production.",
+    "url": "https://www.cydeploy.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Technical Co-Founder/President of Engineering",
+    "url": "https://www.cydeploy.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "By then, Tina had spent years working directly with organizations facing the same problem she had seen throughout her career: teams knew they needed to make security changes, but often lacked a reliable way to understand the operational consequences before making them.",
+    "url": "https://www.cydeploy.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "She had begun developing an original concept for a platform that could help answer that question—using automation, intelligent analysis, testing, and replicated environments to understand what a change might affect before touching production.",
+    "url": "https://www.cydeploy.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "enterprise-grade platform",
+    "url": "https://www.cydeploy.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "David brought the engineering and infrastructure perspective necessary to help transform the original design into a technology architecture capable of operating in the complexity of real-world enterprise environments. Tina brought the cybersecurity, risk, business, and customer perspective that defined the problem the platform needed to solve.",
+    "url": "https://www.cydeploy.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Organizations should not have to choose between improving security and keeping the business running.",
+    "url": "https://www.cydeploy.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "How can we make technology change more predictable?",
+    "url": "https://www.cydeploy.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Modern organizations are constantly changing. They are patching, upgrading, migrating, hardening, integrating, and responding to new threats. The pace of change is only accelerating—and complexity makes the consequences increasingly difficult to predict.",
+    "url": "https://www.cydeploy.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Two professionals who first worked together more than a decade ago went on to develop different expertise, then reunited around a problem they both understood from different sides.",
+    "url": "https://www.cydeploy.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "CyDeploy helps organizations seamlessly understand the impact of technology changes — like patches, updates, and digital transformations — on their environment. Test safely with digital twins before deploying to production.",
+    "url": "https://portal.cydeploy.com/",
+    "pass": 3
+   },
+   {
+    "quote": "TCecure has recommended partnering cybersecurity solutions that help support businesses with protection, compliance, and growth.",
+    "url": "https://www.tcecure.com/partners/",
+    "pass": 3
+   },
+   {
+    "quote": "is an intelligent, automated testing system that demonstrates how an update will affect your system, giving you the control to maintain cybersecurity and cybersecurity compliance while avoiding costly workforce delays. It provides automation for performing security scans and for the deployment of patch and configuration updates or changes.",
+    "url": "https://www.tcecure.com/partners/",
+    "pass": 3
+   },
+   {
+    "quote": "Customers evaluate the quality of CyDeploy’s products using the following success metrics.",
+    "url": "https://www.cbinsights.com/company/cydeploy/customers",
+    "pass": 3
+   },
+   {
+    "quote": "permits us to improve and customize your experience. You can read more about your",
+    "url": "https://www.cbinsights.com/company/cydeploy/customers",
+    "pass": 3
+   },
+   {
+    "quote": "CyDeploy - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "url": "https://www.cbinsights.com/company/cydeploy",
+    "pass": 3
+   },
+   {
+    "quote": "The Mosaic Score is an algorithm that measures the overall financial health and market potential of private companies.",
+    "url": "https://www.cbinsights.com/company/cydeploy",
+    "pass": 3
+   },
+   {
+    "quote": "CyDeploy operates in the automated environment verification within the cybersecurity sector. The company provides a platform that automates asset discovery and mapping, offers reporting on system status, and allows the creation of secure, remote sandboxes with digital twins for testing. It was founded in 2020 and is based in Baltimore, Maryland.",
+    "url": "https://www.cbinsights.com/company/cydeploy",
+    "pass": 3
+   },
+   {
+    "quote": "'s Products & Differentiators",
+    "url": "https://www.cbinsights.com/company/cydeploy",
+    "pass": 3
+   },
+   {
+    "quote": "Apr 22, 2024",
+    "url": "https://www.cbinsights.com/company/cydeploy",
+    "pass": 3
+   },
+   {
+    "quote": "Investors of CyDeploy include CyberTech|X Accelerator, Black Founders Fund, BCPA Catalyst Accelerator, Preface Ventures, Techstars Ventures and 29 more.",
+    "url": "https://www.cbinsights.com/company/cydeploy",
+    "pass": 3
+   },
+   {
+    "quote": "What products does CyDeploy offer?",
+    "url": "https://www.cbinsights.com/company/cydeploy",
+    "pass": 3
+   },
+   {
+    "quote": "CyDeploy's products include CyDeploy.",
+    "url": "https://www.cbinsights.com/company/cydeploy",
+    "pass": 3
+   },
+   {
+    "quote": "permits us to improve and customize your experience. You can read more about your",
+    "url": "https://www.cbinsights.com/company/cydeploy",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Every technology decision carries balance-sheet consequences.",
+    "url": "https://www.cydeploy.com/",
+    "pass": 1
+   },
+   {
+    "quote": "What happens in one part of an environment can have consequences somewhere else.",
+    "url": "https://www.cydeploy.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "CyDeploy - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "url": "https://www.cbinsights.com/company/cydeploy",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "CyDeploy | Automated Environment Verification — CyDeploy offers automated environment verification with a suite of features: it discovers and maps assets, creates sandbox environments on demand with digital twins, generates AI-driven verification scripts, and provides comprehensive reporting.",
+    "url": "https://www.cydeploy.com/",
+    "pass": 3
+   },
+   {
+    "quote": "CyDeploy | Automated Environment Verification — CyDeploy helps organizations seamlessly understand the impact of technology changes — like patches, updates, and digital transformations — on their environment.",
+    "url": "https://portal.cydeploy.com/",
+    "pass": 3
+   },
+   {
+    "quote": "About | CyDeploy — CyDeploy was created to replace that uncertainty with confidence. It started with a working relationship. Long before CyDeploy had a name, Tina Williams-Koroma and David Steadman first worked together at Unisys Federal. Tina was focused on cybersecurity, risk management, and helping organizations understand and manage security requirements.",
+    "url": "https://www.cydeploy.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "CyDeploy - LinkedIn 日本 — CyDeploy | LinkedInのフォロワー数818人。Change with Confidence | The current approach to cybersecurity isn't sustainable, as evidenced by the increasing gap between the global cost of cyber crime (trillions) and the global size of cyber budgets (billions). Cyber INsecurity isn't inevitable. Cybersecuirity investments must shift back to the basics - get a detailed understanding ...",
+    "url": "https://jp.linkedin.com/company/cydeploy",
+    "pass": 3
+   },
+   {
+    "quote": "Features | CyDeploy — Acting as a predictive \"modification wind tunnel,\" our digital twin solution allows you to safely rehearse patches, system upgrades, and digital transformations. CyDeploy extracts crash-consistent disk images (VHDX) without disrupting live foreground processes to spin up high-fidelity, virtual replicas of your specific workloads. Hosted in a highly secure, isolated sandbox—wh",
+    "url": "https://www.cydeploy.com/features",
+    "pass": 3
+   },
+   {
+    "quote": "CyDeploy OwlThis - CybersecTools — CyDeploy OwlThis is a free Cyber Asset Attack Surface Management product by CyDeploy. Free community tool for asset visibility across devices, apps, and vulns.",
+    "url": "https://cybersectools.com/tools/cydeploy-owlthis",
+    "pass": 3
+   },
+   {
+    "quote": "Partners - TCecure — Partners Cybersecurity tools and solutions for every business need. TCecure has recommended partnering cybersecurity solutions that help support businesses with protection, compliance, and growth. CyDeploy is an intelligent, automated testing system that demonstrates how an update will affect",
+    "url": "https://www.tcecure.com/partners/",
+    "pass": 3
+   },
+   {
+    "quote": "About | CyDeploy — CyDeploy was founded on a simple, transformative realization: Change never stops, so your validation capability shouldn’t either. We provide the continuous change assurance layer that empowers organizations to move from reactive, project-based testing to an always-on operational capability.",
+    "url": "https://www.cydeploy.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "CyDeploy | Automated Environment Verification — CyDeploy - Intelligent, automated testing system that demonstrates how updates affect your system. Maintain cybersecurity compliance while avoiding costly delays.",
+    "url": "https://portal.cydeploy.com/",
+    "pass": 3
+   },
+   {
+    "quote": "CyDeploy - LinkedIn — CyDeploy | 818 followers on LinkedIn. Change with Confidence | The current approach to cybersecurity isn't sustainable, as evidenced by the increasing gap between the global cost of cyber ...",
+    "url": "https://www.linkedin.com/company/cydeploy",
+    "pass": 3
+   },
+   {
+    "quote": "Brian May - CyDeploy - Principal CEO | LinkedInCyDeploy - cybersecurityintelligence.comPartners - TCecure — CyDeploy - Principal CEO · 職歴: CyDeploy · 場所: 9830821。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでBrian Mayさんのプロフィールを閲覧しましょう。 CyDeploy helps organizations seamlessly understand the impact of technology changes - like patches and digital transformations - on their environment. Partners Cybersecur",
+    "url": "https://jp.linkedin.com/in/brian-may-1468b3337",
+    "pass": 3
+   },
+   {
+    "quote": "Features | CyDeploy — Crucially, CyDeploy 2.0 now discovers Non-Human Identities (NHIs)—such as service accounts, scheduled tasks, and API keys, which often outnumber human identities 50-to-1.",
+    "url": "https://www.cydeploy.com/features",
+    "pass": 3
+   },
+   {
+    "quote": "CyDeploy Customers - CB Insights — Explore CyDeploy's customers. Testsigma is a test automation platform trained on data up to October 2023. The platform allows Agile teams to plan, develop, execute, analyze, debug, and report on testing for websites, native mobile apps, and APIs, featuring natural language processing for test script creation and cloud-based testing. Testsigma serves various secto",
+    "url": "https://www.cbinsights.com/company/cydeploy/customers",
+    "pass": 3
+   },
+   {
+    "quote": "CyDeploy 2026 Company Profile: Valuation, Funding & Investors ...CyDeploy: $270K Funding, 3 Employees & Latest News | MandosCyDeploy — Company Profile & Funding | Indexed.vcCyDeploy - Products, Competitors, Financials, Employees ...CyDeploy - 2025 Company Profile, Team, Funding & Competitors ...CyDeploy Company Profile: Financials, Valuation, and GrowthCyDeploy Funding History, Valuation and Inves",
+    "url": "https://pitchbook.com/profiles/company/494181-19",
+    "pass": 3
+   },
+   {
+    "quote": "CyDeploy: $270K Funding, 3 Employees & Latest News | Mandos — Oct 20, 2026 · CyDeploy is a cybersecurity company specializing in Exposure & Vulnerability Management, founded in 2020 and headquartered in Baltimore, United States. It has raised $270K in equity across 2 priced rounds, plus $315K non-dilutive & grants, employs about 3 people, and is privately held.",
+    "url": "https://mandos.io/data/companies/cydeploy",
+    "pass": 3
+   },
+   {
+    "quote": "CyDeploy — Company Profile & Funding | Indexed.vc — Jul 11, 2026 · CyDeploy is an Artificial Intelligence company based in Laurel, United States, founded in 2023. It has raised $1.1M in total across 1 round, most recently a $1.1M Pre-Seed round in Mar 2023. Investors include TEDCO.",
+    "url": "https://indexed.vc/companies/cydeploy",
+    "pass": 3
+   },
+   {
+    "quote": "CyDeploy - Products, Competitors, Financials, Employees ... — About CyDeploy CyDeploy serves as technology solutions provider in secure system modifications for the business and government sectors. The company offers solutions for organizations to implement security changes, ensuring operations without interruptions. CyDeploy utilizes machine learning to understand and optimize the functional uses",
+    "url": "https://www.cbinsights.com/company/cydeploy",
+    "pass": 3
+   },
+   {
+    "quote": "CyDeploy - 2025 Company Profile, Team, Funding & Competitors ...CyDeploy Company Profile: Financials, Valuation, and GrowthCyDeploy Funding History, Valuation and Investors - aVenture — CyDeploy - About the company CyDeploy is a seed company based in Baltimore (United States), founded in 2021 by Tina Williams Koroma. It operates as an Offering cyber risk and vulnerability assessment solutions. CyD",
+    "url": "https://tracxn.com/d/companies/cydeploy/__mbiADgaMGAC53wMjyhSEV94z8xhuDwjZD-LeO5pP5DE",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "CyDeploy, Inc. (@CyDeploy) / X CyDeploy is a patent-pending sandbox-on-demand where you can quickly test drive patches and changes on a digital twin of your systems BEFORE you roll them out.",
+    "url": "https://x.com/cydeploy",
+    "pass": 3
+   },
+   {
+    "quote": "Selah Hanna (@uamin29687113) / Posts / X Today’s #BlackHistoryMonth featured founder is Tina Williams-Koroma, CEO of @CyDeploy, an intelligent solution for quality assurance testing, ensuring timely security configurations.",
+    "url": "https://x.com/uamin29687113",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "CyDeploy - LinkedIn CyDeploy | 818 followers on LinkedIn. Change with Confidence | The current approach to cybersecurity isn't sustainable, as evidenced by the increasing gap between the global cost of cyber ...",
+    "url": "https://www.linkedin.com/company/cydeploy",
+    "pass": 3
+   },
+   {
+    "quote": "David S. - CyDeploy | LinkedInCyDeploy on LinkedIn: CyDeployHemen Henok - Information Systems Security Officer Intern ...CyDeploy Enterprise | CyDeploy - LinkedInProviding Cyber Resilience is why CyDeploy exists. It's ...CyDeploy | Automated Environment Verification | CyDeploy Entrepreneur & Expert technology solutions provider, having accrued over two decades of… · Experience: CyDeploy · Location",
+    "url": "https://www.linkedin.com/in/david-steadman",
+    "pass": 3
+   },
+   {
+    "quote": "CyDeploy Enterprise | CyDeploy - LinkedIn Introducing CyDeploy Enterprise - your co-pilot for digital transformation. CyDeploy Enterprise allows you to efficiently determine the functional impact of making changes to your systems, before ...",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7135583205713190913/",
+    "pass": 3
+   },
+   {
+    "quote": "Providing Cyber Resilience is why CyDeploy exists. It's ... Providing Cyber Resilience is why CyDeploy exists. It's forethought and preemptive action.",
+    "url": "https://www.linkedin.com/posts/cydeploy_providing-cyber-resilience-is-why-cydeploy-activity-7366528576654831616-uEPV",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "CyDeploy, Inc. | Baltimore MD - Facebook Oct 24, 2025 · CyDeploy, Inc., Baltimore. 5 followers. CyDeploy is a sandbox-on-demand to quickly test drive updates.",
+    "url": "https://www.facebook.com/p/CyDeploy-Inc-61550949434624/",
+    "pass": 3
+   },
+   {
+    "quote": "CyDeploy - Facebook CyDeploy. 1 like. Intelligent Security Automation and Quality Assurance are coming! Get a quick, efficient automated a",
+    "url": "https://www.facebook.com/CyDeploy-108606101270831/",
+    "pass": 3
+   },
+   {
+    "quote": "TCecure, LLC - CyDeploy won the Maryland ... - Facebook Oct 20, 2022 · CyDeploy won the Maryland Cybersecurity Awards 2022 Company To Watch! We're honored and excited to receive this award from The Cybersecurity Association of Maryland, Inc.. Thank you! Congrats to Chris Barber of Cheaper Than A Geek, who also won the Best of Anne Arundel County Business award!",
+    "url": "https://www.facebook.com/TCecure/posts/-cydeploy-won-the-maryland-cybersecurity-awards-2022-company-to-watch-were-honor/524386189696215/",
+    "pass": 3
+   },
+   {
+    "quote": "TCecure, LLC - CyDeploy has LAUNCHED! Cybersecurity... - Facebook CyDeploy has LAUNCHED! Cybersecurity innovator and entrepreneur Tina Williams-Koroma started CyDeploy as a way to solve the tension between CIOs and CISOs - answering the question \"what will break...",
+    "url": "https://www.facebook.com/TCecure/posts/cydeploy-has-launched-cybersecurity-innovator-and-entrepreneur-tina-williams-kor/2120538261441082/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.cydeploy.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cydeploy.com/about",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://portal.cydeploy.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/cydeploy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://cybersectools.com/tools/cydeploy-owlthis",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tcecure.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://portal.cydeploy.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/company/cydeploy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.cbinsights.com/company/cydeploy/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://azure.microsoft.com/en-us/resources/customer-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/global/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/494181-19",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://mandos.io/data/companies/cydeploy",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://indexed.vc/companies/cydeploy",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/cydeploy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/cydeploy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/uamin29687113",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/cydeploy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/david-steadman",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7135583205713190913/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/cydeploy_providing-cyber-resilience-is-why-cydeploy-activity-7366528576654831616-uEPV",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/CyDeploy-Inc-61550949434624/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CyDeploy-108606101270831/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TCecure/posts/-cydeploy-won-the-maryland-cybersecurity-awards-2022-company-to-watch-were-honor/524386189696215/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TCecure/posts/cydeploy-has-launched-cybersecurity-innovator-and-entrepreneur-tina-williams-kor/2120538261441082/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/cydeploy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/cydeploy",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Cydeploy 日本 導入",
+   "results": [
+    "https://www.cydeploy.com/",
+    "https://portal.cydeploy.com/",
+    "https://www.cydeploy.com/about",
+    "https://jp.linkedin.com/company/cydeploy",
+    "https://www.cydeploy.com/features",
+    "https://jp.linkedin.com/in/brian-may-1468b3337",
+    "https://fde-consulting.jp/blog/fde-companies-japan"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cydeploy 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://cybersectools.com/tools/cydeploy-owlthis",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://www.tcecure.com/partners/",
+    "https://www.tcecure.com/about-us/",
+    "https://ycp.com/ja",
+    "https://www.kelacyber.com/ja/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cydeploy Japan",
+   "results": [
+    "https://www.cydeploy.com/",
+    "https://www.cydeploy.com/about",
+    "https://portal.cydeploy.com/",
+    "https://www.linkedin.com/company/cydeploy",
+    "https://jp.linkedin.com/in/brian-may-1468b3337",
+    "https://www.cybersecurityintelligence.com/cydeploy-12282.html",
+    "https://www.tcecure.com/partners/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cydeploy manufacturing customer case study",
+   "results": [
+    "https://www.cydeploy.com/",
+    "https://www.cydeploy.com/features",
+    "https://www.cbinsights.com/company/cydeploy/customers",
+    "https://azure.microsoft.com/en-us/resources/customer-stories/",
+    "https://portal.cydeploy.com/",
+    "https://www.kyndryl.com/us/en/customer-stories",
+    "https://www.mckinsey.com/about-us/case-studies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cydeploy white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://upcloud.com/partner-program/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.teachable.com/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cydeploy founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/494181-19",
+    "https://mandos.io/data/companies/cydeploy",
+    "https://indexed.vc/companies/cydeploy",
+    "https://www.cbinsights.com/company/cydeploy",
+    "https://tracxn.com/d/companies/cydeploy/__mbiADgaMGAC53wMjyhSEV94z8xhuDwjZD-LeO5pP5DE",
+    "https://www.privco.com/company/cydeploy",
+    "https://aventure.vc/companies/cydeploy-baltimore-md-us/fundraising"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Cydeploy",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/seigo77",
+    "https://note.com/dashboard",
+    "https://note.com/diparururun",
+    "https://note.com/",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/taida_reizi/n/ncf7255a9db72"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Cydeploy",
+   "results": [
+    "https://x.com/cydeploy",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://x.com/uamin29687113",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/ASliver0fSilver",
+    "https://business.x.com/en/advertising"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Cydeploy",
+   "results": [
+    "https://www.linkedin.com/company/cydeploy",
+    "https://www.linkedin.com/in/david-steadman",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7135583205713190913/",
+    "https://www.linkedin.com/posts/cydeploy_providing-cyber-resilience-is-why-cydeploy-activity-7366528576654831616-uEPV",
+    "https://www.linkedin.com/posts/cydeploy_cydeploy-activity-6955185759708418048-yDm8",
+    "https://www.linkedin.com/in/hemen-henok"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "site:facebook.com Cydeploy",
+   "results": [
+    "https://www.facebook.com/p/CyDeploy-Inc-61550949434624/",
+    "https://www.facebook.com/CyDeploy-108606101270831/",
+    "https://www.facebook.com/TCecure/posts/-cydeploy-won-the-maryland-cybersecurity-awards-2022-company-to-watch-were-honor/524386189696215/",
+    "https://www.facebook.com/TCecure/posts/cydeploy-has-launched-cybersecurity-innovator-and-entrepreneur-tina-williams-kor/2120538261441082/",
+    "https://www.facebook.com/TCecure/posts/tcecure-llc-partner-cydeploy-has-made-the-listthe-reallist-that-is-tech-resource/1999743450187231/",
+    "https://www.facebook.com/tcecure/posts/tcecure-llc-partner-cydeploy-is-a-startup-showdown-finalist-the-team-looks-forwa/1921689501325960/",
+    "https://www.facebook.com/MDTEDCO/posts/tedcos-pre-seed-builder-fund-invests-in-maryland-cybersecurity-start-up-cydeploy/4968016786599682/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cydeploy note 社長",
+   "results": [
+    "https://www.cydeploy.com/about",
+    "https://www.cydeploy.com/",
+    "https://www.linkedin.com/company/cydeploy",
+    "https://www.bipventures.vc/portfolio/cydeploy",
+    "https://jp.linkedin.com/in/brian-may-1468b3337",
+    "https://www.cbinsights.com/company/cydeploy/people",
+    "https://www.tcecure.com/tcecure-ceo/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cydeploy X 投稿",
+   "results": [
+    "https://x.com/cydeploy",
+    "https://www.cydeploy.com/",
+    "https://portal.cydeploy.com/",
+    "https://www.cydeploy.com/features",
+    "https://www.linkedin.com/company/cydeploy",
+    "https://www.instagram.com/cydeploy/",
+    "https://www.youtube.com/channel/UCABXyDX1UNM9DtYFKozlZfQ"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部30頁・検索12回）"
+ }
+}

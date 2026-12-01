@@ -1,0 +1,312 @@
+{
+ "name": "トリオセラミックス 有限会社トリオ商事",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T04:55:44.789206+00:00",
+ "official_url": "http://www.trio-inc.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　加藤 義之",
+    "url": "https://trio-inc.com/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "109名(内パート9名)　※2026年4月現在",
+    "url": "https://trio-inc.com/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本　社",
+    "value": "〒489-0971 愛知県瀬戸市西本地町2-277-1 Google MAP",
+    "url": "https://trio-inc.com/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "関連事業",
+    "value": "トリオセラミックス トリオエンジニアリング",
+    "url": "https://trio-inc.com/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "日常生活を支えるセラミックスを創業期から扱っているセラミックスのプロフェッショナル集団です",
+    "url": "https://trio-inc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックメーカーとして国内有数の展示会へ初出展",
+    "url": "https://trio-inc.com/company/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "半導体製造技術・装置・材料など、半導体産業の最先端技術が集まる国際展…",
+    "url": "https://trio-inc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "液晶・半導体製造設備向けCIP成形素材の供給を開始",
+    "url": "https://trio-inc.com/company/",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "高純度アルミナ押出製品の開発、販売を開始",
+    "url": "https://trio-inc.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "RHK用ローラー等ムライト押出製品の製造・販売を開始",
+    "url": "https://trio-inc.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "精密研削盤を導入し、二次加工製品の製造を開始",
+    "url": "https://trio-inc.com/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://trio-inc.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trio-inc.com/company/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://trio-inc.com/wp-content/uploads/2026/10/trio-calendar2026-2027.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://trio-inc.com/wp-content/uploads/2026/03/449758353deb54225e6ff2ff8a97dc13.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://trio-inc.com/ceramics/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trio-inc.com/ceramics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/trio/?t=product",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trio-inc.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/trio/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://recruit-trio-inc.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trio-inc.com/ceramics/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trio-inc.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/trio/inquiry?fm_cn=cera_o",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "トリオセラミックス トリオ商事 取扱製品 試作 小ロット",
+   "results": [
+    "https://trio-inc.com/ceramics/product/",
+    "https://trio-inc.com/ceramics/",
+    "https://www.atengineer.com/pr/trio/?t=product",
+    "https://www.ipros.com/en/company/detail/2045134/catalog/",
+    "https://www.atengineer.com/pr/trio/",
+    "https://mono.ipros.com/company/detail/2045134/category/",
+    "https://mono.ipros.com/company/detail/2045134/catalog/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "トリオセラミックス トリオ商事 会社概要 事業内容",
+   "results": [
+    "https://trio-inc.com/company/",
+    "https://www.atengineer.com/pr/trio/company",
+    "https://recruit-trio-inc.com/company/",
+    "https://trio-inc.com/",
+    "http://sv.trio-inc.com/",
+    "https://mono.ipros.com/product/detail/2000199235/",
+    "https://mono.ipros.com/company/detail/2045134/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "トリオセラミックス トリオ商事 お問い合わせ メール",
+   "results": [
+    "https://trio-inc.com/ceramics/contact/",
+    "https://trio-inc.com/contact/",
+    "https://www.atengineer.com/pr/trio/inquiry?fm_cn=cera_o",
+    "http://sv.trio-inc.com/",
+    "https://www.trio.co.jp/contact/",
+    "https://triosys.co.jp/contact.html",
+    "https://trio1971.com/contact"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com トリオセラミックス トリオ商事",
+   "results": [
+    "https://note.com/qy_research/n/n252535dd53c0",
+    "https://note.com/company_scope/n/nf3cd7590eed0",
+    "https://tales.note.com/",
+    "https://note.com/weatherbowie34/n/n3016dcf17308",
+    "https://note.com/ryokubota/n/n42e4df28fa67",
+    "https://note.com/engames/n/n8daac1586af6",
+    "https://note.com/weatherbowie34/n/n329d7dfae876"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com トリオセラミックス トリオ商事",
+   "results": [
+    "https://x.com/trio19761124",
+    "https://x.com/TrioTiles",
+    "https://x.com/__72955111629/status/2119008218181685623",
+    "https://x.com/yorozuyaani/status/2127406628064629004",
+    "https://x.com/semi_journal_jp/status/2081151479847793023",
+    "https://x.com/torinotorio",
+    "https://x.com/mumyou513/status/2073585235208638554"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com トリオセラミックス トリオ商事",
+   "results": [
+    "https://jp.linkedin.com/in/tetsuji-takezawa-56199273",
+    "https://www.linkedin.com/pub/dir/Tetsuji/Takezawa",
+    "https://uk.linkedin.com/in/donna-davies-7097ba24",
+    "https://pl.linkedin.com/in/rafał-sobczak-68b3621a3",
+    "https://ch.linkedin.com/in/dr-stefan-m-toth-2520481ba",
+    "https://www.linkedin.com/company/triodotso",
+    "https://jp.linkedin.com/in/哲次-竹澤-2755b1155"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com トリオセラミックス トリオ商事",
+   "results": [
+    "https://www.facebook.com/トリオ商事-251385821992634/",
+    "https://www.facebook.com/p/トリオセラミックス株-100054322879548/",
+    "https://www.facebook.com/有限会社トリオ商事-335048383201199/",
+    "https://www.facebook.com/トリオ商事株式会社--157761560914953/",
+    "https://www.facebook.com/people/株式会社-トリオセラミックス-株式会社-トリオエンジニアリング-有限会社-トリオ商事/100067123028971/",
+    "https://www.facebook.com/people/Trio-Ceramics/100063721972222/",
+    "https://www.facebook.com/atengineer/posts/小ロットから大量生産まで短納期を実現セラミックスのエキスパートトリオ商事トリオセラミックスhttpswwwatengineercomprmag-library2/1080408833787785/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "トリオセラミックス トリオ商事 note 社長",
+   "results": [
+    "https://recruit-trio-inc.com/company/",
+    "https://trio-inc.com/",
+    "https://recruit-trio-inc.com/crosstalk/",
+    "https://www.atengineer.com/pr/trio/company",
+    "http://sv.trio-inc.com/",
+    "https://note.com/trio_corporation",
+    "https://trio-inc.com/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "トリオセラミックス トリオ商事 X 投稿",
+   "results": [
+    "https://trio-inc.com/ceramics/",
+    "https://trio-inc.com/",
+    "http://sv.trio-inc.com/",
+    "https://recruit-trio-inc.com/company/",
+    "https://www.atengineer.com/pr/trio/document_box",
+    "https://www.atengineer.com/pr/trio/",
+    "https://x.com/teriosdolls/status/2127312338160333075"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像2件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式2頁／PDF・画像2件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式2頁／PDF・画像2件／外部9頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式2頁／PDF・画像2件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式2頁／PDF・画像2件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像2件／外部9頁・検索9回）"
+ }
+}

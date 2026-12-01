@@ -1,0 +1,662 @@
+{
+ "name": "Finnix",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Technology / B2B Infrastructure｜未接触",
+ "researched_at": "2026-12-01T04:41:40.237822+00:00",
+ "official_url": "https://finnix.id",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": ", the oldest live Linux distribution still in production. Finnix 0.03 was released on March 22, 2000, and to celebrate this anniversary, I’m proud to announce the 35th Finnix release,",
+    "url": "https://blog.finnix.org/2025/03/22/finnix-250-released/",
+    "pass": 3
+   },
+   {
+    "quote": "Besides the continuing trend of Finnix version number inflation (the previous release was Finnix 126), Finnix 250 is simply a solid regular release, with the following notes:",
+    "url": "https://blog.finnix.org/2025/03/22/finnix-250-released/",
+    "pass": 3
+   },
+   {
+    "quote": "Removed packages: reiserfsprogs, reiser4progs (ReiserFS removed from Linux kernel)",
+    "url": "https://blog.finnix.org/2025/03/22/finnix-250-released/",
+    "pass": 3
+   },
+   {
+    "quote": "htop display improvements (primarily better display of large numbers of CPU cores)",
+    "url": "https://blog.finnix.org/2025/03/22/finnix-250-released/",
+    "pass": 3
+   },
+   {
+    "quote": "Many minor fixes and improvements",
+    "url": "https://blog.finnix.org/2025/03/22/finnix-250-released/",
+    "pass": 3
+   },
+   {
+    "quote": ") utility, but during early boot and before shell prompts",
+    "url": "https://blog.finnix.org/2024/07/04/finnix-126-released/",
+    "pass": 3
+   },
+   {
+    "quote": "Many minor fixes and improvements",
+    "url": "https://blog.finnix.org/2024/07/04/finnix-126-released/",
+    "pass": 3
+   },
+   {
+    "quote": ". Additionally, the build provides",
+    "url": "https://blog.finnix.org/2024/07/04/finnix-126-released/",
+    "pass": 3
+   },
+   {
+    "quote": "utility live Linux distribution. Write it to a USB flash drive or burn it to a CD, boot it, and you're seconds from a root prompt with hundreds of utilities available for recovery, maintenance, testing and more.",
+    "url": "https://www.finnix.org/",
+    "pass": 3
+   },
+   {
+    "quote": "If you would like to financially support Finnix, a donation of any amount is appreciated!",
+    "url": "https://www.finnix.org/",
+    "pass": 3
+   },
+   {
+    "quote": "(Please note that Finnix is a part of Velociraptor Aerospace Dynamics LLC, a Nevada limited liability company owned by Ryan Finnie, and is not a 501(c)(3) nonprofit.)",
+    "url": "https://www.finnix.org/",
+    "pass": 3
+   },
+   {
+    "quote": "🏛️ Trust and Legality: We are a 100% legally constituted Mexican company. We will never ask you for money to approve your credit or to make an application.",
+    "url": "https://play.google.com/store/apps/details?id=ai.finnix.app&hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "📱 Quick Start: Start the process from your cell phone and receive a response in less than 24 hours. Access an immediate loan without leaving home.",
+    "url": "https://play.google.com/store/apps/details?id=ai.finnix.app&hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "💵 No Bureau: Get a loan without the need for a credit bureau review. Simply download the app and follow a simple process to receive your money.",
+    "url": "https://play.google.com/store/apps/details?id=ai.finnix.app&hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "to. All loans are subject to credit approval.",
+    "url": "https://play.google.com/store/apps/details?id=ai.finnix.app&hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "b. Your information is protected by our Privacy Policy and will not be shared without your consent.",
+    "url": "https://play.google.com/store/apps/details?id=ai.finnix.app&hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Safety starts with understanding how developers collect and share your data. Data privacy and security practices may vary based on your use, region, and age. The developer provided this information and may update it over time.",
+    "url": "https://play.google.com/store/apps/details?id=ai.finnix.app&hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Flag as inappropriate",
+    "url": "https://play.google.com/store/apps/details?id=ai.finnix.app&hl=en",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "SCBXの子会社であり、サイアム商業銀行の子会社でもあるMannix Co., Ltd.が開発したこのアプリは、タイの人々が非公式な借金を避け、安心してシステムから借り入れを楽しめるよう支援することに専念しています",
+    "url": "https://play.google.com/store/apps/details?id=com.hahimoney.android.loan",
+    "pass": 3
+   },
+   {
+    "quote": "(Please note that Finnix is a part of Velociraptor Aerospace Dynamics LLC, a Nevada limited liability company owned by Ryan Finnie, and is not a 501(c)(3) nonprofit.)",
+    "url": "https://www.finnix.org/",
+    "pass": 3
+   },
+   {
+    "quote": "This organization has no public members. You must be a member to see who’s a part of this organization.",
+    "url": "https://github.com/finnix",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Finnix 250 released — Finnix 250 released blog.finnix.org https://blog.finnix.org > 2025/03/22",
+    "url": "https://blog.finnix.org/2025/03/22/finnix-250-released/",
+    "pass": 3
+   },
+   {
+    "quote": "Finnix - Wikipedia — Finnix - Wikipedia Wikipedia https://en.wikipedia.org > wiki > Finnix",
+    "url": "https://en.wikipedia.org/wiki/Finnix",
+    "pass": 3
+   },
+   {
+    "quote": "FINNIX : Revolving Credit Line - Apps on Google Play — FINNIX : Revolving Credit Line - Apps on Google Play Google Play https://play.google.com > apps > details",
+    "url": "https://play.google.com/store/apps/details?id=com.hahimoney.android.loan",
+    "pass": 3
+   },
+   {
+    "quote": "Finnix 126 released - Finnix Blog — Finnix 126 released - Finnix Blog blog.finnix.org https://blog.finnix.org > 2024/07/04",
+    "url": "https://blog.finnix.org/2024/07/04/finnix-126-released/",
+    "pass": 3
+   },
+   {
+    "quote": "Finnix — Finnix finnix.org https://www.finnix.org",
+    "url": "https://www.finnix.org/",
+    "pass": 3
+   },
+   {
+    "quote": "Finnix .ai - Apps on Google Play — Finnix .ai - Apps on Google Play Google Play https://play.google.com > apps > details",
+    "url": "https://play.google.com/store/apps/details?id=ai.finnix.app&hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Finnix - GitHub — Finnix - GitHub GitHub https://github.com > finnix",
+    "url": "https://github.com/finnix",
+    "pass": 3
+   },
+   {
+    "quote": "FINNIX Celebrates 5 Years as the Platform for Life Fighters — FINNIX Celebrates 5 Years as the Platform for Life Fighters SCBX https://www.scbx.com > Home > News",
+    "url": "https://www.scbx.com/en/news/finnix-celebrates-5-years/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "(Please note that Finnix is a part of Velociraptor Aerospace Dynamics LLC, a Nevada limited liability company owned by Ryan Finnie, and is not a 501(c)(3) nonprofit.)",
+    "url": "https://www.finnix.org/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Support: Personalized attention by chat, telephone or email",
+    "url": "https://play.google.com/store/apps/details?id=ai.finnix.app&hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "𖦹 finnix 𖦹 (@finnixfever) / X 𖦹 finnix 𖦹 (@finnixfever) / X X https://x.com > finnixfever",
+    "url": "https://x.com/finnixfever",
+    "pass": 3
+   },
+   {
+    "quote": "FINNIX pop (@finnixpop) / X FINNIX pop (@finnixpop) / X X https://x.com > finnixpop",
+    "url": "https://x.com/finnixpop",
+    "pass": 3
+   },
+   {
+    "quote": "X 上的Finixx：“ Finnix finest Ojeabo Ohis with an electrifying ... X 上的Finixx：“ Finnix finest Ojeabo Ohis with an electrifying ... X https://x.com > @Finixx_2020",
+    "url": "https://x.com/Finixx_2020/status/1514236111807254532?lang=zh",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Finnix Consultancy | LinkedIn Finnix Consultancy | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/finnix-consultancy",
+    "pass": 3
+   },
+   {
+    "quote": "Finnix undefined - LinkedIn Zimbabwe Finnix undefined - LinkedIn Zimbabwe LinkedIn Zimbabwe https://zw.linkedin.com > finnix-unde...",
+    "url": "https://zw.linkedin.com/in/finnix-undefined-51182b355",
+    "pass": 3
+   },
+   {
+    "quote": "Finnix (YC W22) - LinkedIn Finnix (YC W22) - LinkedIn LinkedIn https://id.linkedin.com > finnix-id",
+    "url": "https://id.linkedin.com/company/finnix-id",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Finnix Consultancy - Facebook Finnix Consultancy - Facebook Facebook https://www.facebook.com > ... > Business Consultant",
+    "url": "https://www.facebook.com/p/Finnix-Consultancy-61574654578675/",
+    "pass": 3
+   },
+   {
+    "quote": "West Virginia physician Dr. Samuel Finnix , lead character of ... West Virginia physician Dr. Samuel Finnix , lead character of ... Facebook https://www.facebook.com > timesnews > posts > west-vir...",
+    "url": "https://www.facebook.com/timesnews/posts/west-virginia-physician-dr-samuel-finnix-lead-character-of-emmy-award-winning-te/1613719210760693/",
+    "pass": 3
+   },
+   {
+    "quote": "Dr. Finnix found himself at the center of an epidemic ... Dr. Finnix found himself at the center of an epidemic ... Facebook https://www.facebook.com > DopesickOnHulu > posts > d...",
+    "url": "https://www.facebook.com/DopesickOnHulu/posts/dr-finnix-found-himself-at-the-center-of-an-epidemic-congratulations-to-michael/633055258449149/",
+    "pass": 3
+   },
+   {
+    "quote": "FINNIX - ฟินนิกซ์ | Bangkok - Facebook FINNIX - ฟินนิกซ์ | Bangkok - Facebook Facebook https://www.facebook.com > ... > Credit Counseling Service",
+    "url": "https://www.facebook.com/finnixapp/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://finnix.id",
+    "status": "network_error:SSLError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://blog.finnix.org/2025/03/22/finnix-250-released/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Finnix",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.hahimoney.android.loan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blog.finnix.org/2024/07/04/finnix-126-released/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.efinixinc.com/jp/company-distributors.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/691/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://findex.co.jp/agency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3max.co.jp/2023/05/6244/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.finnix.org/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Finnix",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=ai.finnix.app&hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://github.com/finnix",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960b1hFHgctK2ZaONfiZ4dVN5eGpbbvL0ZQdokiUl9-kKevpD4U-",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.f5.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finix.com/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finix.com/resources/blogs/next-frontier-in-fintech-whitelabel-paymentsinfrastructure",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://connectpay.com/blog/fintech-white-label-software/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finovate.com/finix-brings-in-75-million/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/finix/__YhxP_q5fl8dwBBZiEpC-_gr6h6lHhOXbyDJoFsadg3I",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.startupfrequency.com/?industry=FinTech",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/182911-06",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/finnixfever",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/finnixpop",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Finixx_2020/status/1514236111807254532?lang=zh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/finnix-consultancy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://zw.linkedin.com/in/finnix-undefined-51182b355",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://id.linkedin.com/company/finnix-id",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Finnix-Consultancy-61574654578675/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/timesnews/posts/west-virginia-physician-dr-samuel-finnix-lead-character-of-emmy-award-winning-te/1613719210760693/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DopesickOnHulu/posts/dr-finnix-found-himself-at-the-center-of-an-epidemic-congratulations-to-michael/633055258449149/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/finnixapp/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Finnix 日本 導入",
+   "results": [
+    "https://blog.finnix.org/2025/03/22/finnix-250-released/",
+    "https://en.wikipedia.org/wiki/Finnix",
+    "https://play.google.com/store/apps/details?id=com.hahimoney.android.loan",
+    "https://blog.finnix.org/2024/07/04/finnix-126-released/",
+    "https://www.youtube.com/watch?v=71eQQHTZIPo",
+    "https://www.fisglobal.com/jp",
+    "https://baike.baidu.com/item/Finnix/6613870",
+    "https://www.mof.go.jp/pri/publication/financial_review/fr_list7/r139/r139_03.pdf",
+    "https://www.equinix.com/jp/ja/resources/whitepapers/non-cash-payments-in-japan",
+    "https://www.finnix.org/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Finnix 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.efinixinc.com/jp/company-distributors.html",
+    "https://metoree.com/companies/691/distributors/",
+    "https://findex.co.jp/agency/",
+    "https://3max.co.jp/2023/05/6244/",
+    "https://www.famictech.com/ja/%E4%BC%9A%E7%A4%BE/%E4%BB%A3%E7%90%86%E5%BA%97%E3%81%BE%E3%81%9F%E3%81%AF%E5%86%8D%E8%B2%A9%E6%A5%AD%E8%80%85",
+    "https://www.manageengine.jp/pace/",
+    "https://partner.infinicloud.com/agencypartner.html",
+    "https://bizresearch.net/search",
+    "https://www.nnlife.co.jp/agencies/about/corporate_agencies",
+    "https://en.wikipedia.org/wiki/Infinix_Mobile"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Finnix Japan",
+   "results": [
+    "https://www.finnix.org/",
+    "https://en.wikipedia.org/wiki/Finnix",
+    "https://play.google.com/store/apps/details?id=ai.finnix.app&hl=en",
+    "https://github.com/finnix",
+    "https://www.scbx.com/en/news/finnix-celebrates-5-years/",
+    "https://distrowatch.com/finnix",
+    "https://paazmaya.fi/using-finnix-linux-from-usb-stick-in-2025-with-customization/",
+    "https://open.spotify.com/artist/4A9ZIulzSTIC6MgKZWIjdK",
+    "https://www.finnix.com/",
+    "https://mirrors.finnix.org/mirror/linode-tokyo/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Finnix manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960b1hFHgctK2ZaONfiZ4dVN5eGpbbvL0ZQdokiUl9-kKevpD4U-",
+    "https://www.f5.com/case-studies",
+    "https://finix.com/customers",
+    "https://www.factbird.com/resources/case-studies",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://www.factory-twin.com/casestudies",
+    "https://c3.ai/customers",
+    "https://f7i.ai/case-studies",
+    "https://www.ifs.com/en/insights/customer-stories",
+    "https://fiixsoftware.com/customers/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Finnix white label OR reseller OR partner program",
+   "results": [
+    "https://finix.com/resources/blogs/next-frontier-in-fintech-whitelabel-paymentsinfrastructure",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://connectpay.com/blog/fintech-white-label-software/",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://finixpayservice.com/white-label",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.ifaxapp.com/whats-new/partner-program/",
+    "https://webinone.com/reseller-program",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Finnix founded funding employees revenue",
+   "results": [
+    "https://finovate.com/finix-brings-in-75-million/",
+    "https://tracxn.com/d/companies/finix/__YhxP_q5fl8dwBBZiEpC-_gr6h6lHhOXbyDJoFsadg3I",
+    "https://www.startupfrequency.com/?industry=FinTech",
+    "https://pitchbook.com/profiles/company/182911-06",
+    "https://www.crunchbase.com/organization/finix-payments",
+    "https://finix.com/press/announcing-finix-series-c",
+    "https://leadiq.com/c/finix/5a1dac4f2300005300a18828",
+    "https://gaps.com/finance/",
+    "https://getlatka.com/companies/finix.com",
+    "https://exa.ai/exapedia/finix"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com Finnix",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/winracingclub",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/taida_reizi/n/nce434b91bd49"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Finnix",
+   "results": [
+    "https://x.com/finnixfever",
+    "https://x.com/finnixpop",
+    "https://x.com/poiupoiu",
+    "https://x.com/Finixx_2020/status/1514236111807254532?lang=zh",
+    "https://x.com/oniichanph/status/2095854493367955696",
+    "https://x.com/Finnix777/with_replies",
+    "https://x.com/Feger_23/with_replies",
+    "https://x.com/jakekalifa/status/2127467346231271909",
+    "https://x.com/monty_avo/status/2117881746091815052",
+    "https://x.com/FAFMovieCars"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com Finnix",
+   "results": [
+    "https://www.linkedin.com/company/finnix-consultancy",
+    "https://www.linkedin.com/company/finix-payments",
+    "https://zw.linkedin.com/in/finnix-undefined-51182b355",
+    "https://id.linkedin.com/company/finnix-id",
+    "https://in.linkedin.com/company/monix",
+    "https://id.linkedin.com/in/reinhart-hermanus-6a149115",
+    "https://id.linkedin.com/in/hariyanto-alpen-72338966",
+    "https://zw.linkedin.com/in/fallon-kupfuwa-38ba06a8",
+    "https://uk.linkedin.com/in/ruthfinnie",
+    "https://www.linkedin.com/company/finnix-id"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Finnix",
+   "results": [
+    "https://www.facebook.com/p/Finnix-Consultancy-61574654578675/",
+    "https://www.facebook.com/timesnews/posts/west-virginia-physician-dr-samuel-finnix-lead-character-of-emmy-award-winning-te/1613719210760693/",
+    "https://www.facebook.com/DopesickOnHulu/posts/dr-finnix-found-himself-at-the-center-of-an-epidemic-congratulations-to-michael/633055258449149/",
+    "https://www.facebook.com/finnixapp/",
+    "https://www.facebook.com/DisneyPlusUK/videos/official-clip-dopesick-disney/380902217925078/",
+    "https://www.facebook.com/finnixsolutions/",
+    "https://www.facebook.com/Finnix.iT/",
+    "https://www.facebook.com/DopesickOnHulu/videos/dopesick-billy-visits-dr-finnix/1028022817981876/",
+    "https://www.facebook.com/DopesickOnHulu/posts/he-made-dr-finnixs-story-all-the-more-powerful-congratulations-to-michael-keaton/553863036368372/",
+    "https://www.facebook.com/FinnixFilmCenterThailand/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Finnix note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://note.com/sadaaki",
+    "https://note.com/_funeo/n/n0a0d61306685",
+    "https://note.com/yuichiro826",
+    "https://dimension-note.jp/",
+    "https://note.findy.co.jp/",
+    "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%97%A4%E8%B2%9E%E9%A1%95",
+    "https://note.com/finctechnologies",
+    "https://note.moneyforward.com/m/m932b0b5c06c8",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Finnix X 投稿",
+   "results": [
+    "https://www.finnix.org/",
+    "https://vimeo.com/1102368215",
+    "https://paazmaya.fi/using-finnix-linux-from-usb-stick-in-2025-with-customization/",
+    "https://www.youtube.com/@FinnixLive",
+    "https://x.com/finix",
+    "https://www.finnixinternational.com/",
+    "https://en.wikipedia.org/wiki/Finnix",
+    "https://www.finnix.com/",
+    "https://play.google.com/store/apps/details?id=ai.finnix.app",
+    "https://x.com/finnixfever"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）"
+ }
+}

@@ -1,0 +1,1531 @@
+{
+ "name": "三共製作所",
+ "aliases": [],
+ "context": "東京都・資本金767000万円・東京都 ものづくり企業データベース",
+ "researched_at": "2026-12-01T05:21:07.770578+00:00",
+ "official_url": "https://sankyo-seisakusho.co.jp/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "創業",
+    "value": "創業：昭和13年",
+    "url": "https://sankyo-seisakusho.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "label": "会社設立",
+    "value": "会社設立：昭和26年5月",
+    "url": "https://sankyo-seisakusho.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "label": "設立",
+    "value": "設立：1951年5月1日",
+    "url": "https://sankyorecruit.com/company/topmessage/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒114-8538 東京都北区田端新町3-37-3 TEL :（03）3800-3305（代表） FAX :（03）3800-3378 Google Mapsで見る",
+    "url": "https://sankyo-seisakusho.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "本社　〒114-8538 東京都北区田端新町3-37-3",
+    "url": "https://sankyorecruit.com/company/topmessage/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役 会長兼社長　小川 廣海",
+    "url": "https://sankyo-seisakusho.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役 会長兼社長　小川 廣海",
+    "url": "https://sankyorecruit.com/company/topmessage/",
+    "pass": 3
+   }
+  ],
+  "資本金": [
+   {
+    "label": "資本金 （グループ）",
+    "value": "7,670百万円",
+    "url": "https://sankyo-seisakusho.co.jp/company/outline/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数 （グループ）",
+    "value": "650名（国内355名、海外295名）",
+    "url": "https://sankyo-seisakusho.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数（グループ）",
+    "value": "765名（国内396名、海外369名）",
+    "url": "https://sankyorecruit.com/company/topmessage/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "自動化技術サービスメーカー （カムをコア技術とした自動化機器メーカーとして お客様が使い易い商品を幅広く品揃えする機械要素メーカーを目指しています） 自動化、省力化機器 FA向け精密位置決め機器 工作機械用精密位置決め機器 プレス周辺機器 （材料送り装置・リコイラー・ループコントローラー・金型転積装置・スクラップカッター等） 溶接ロボット用ポジショナー 各種自働機",
+    "url": "https://sankyo-seisakusho.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "◆生産設備向け各種自動化装置の開発・製造・販売 ◆産業用各種自動機械の開発・製造・販売 ◆自動車業界向け加工設備機器の開発・製造・販売 ◆工作機械用搭載機器の開発・製造・販売",
+    "url": "https://sankyorecruit.com/company/topmessage/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "売上の柱（何で稼ぐか）": [
+   {
+    "quote": "社会貢献活動のポリシーと活動についてご紹介します",
+    "url": "https://sankyo-seisakusho.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "代表取締役 会長兼社長の小川 廣海より皆様へのメッセージをご紹介します",
+    "url": "https://sankyo-seisakusho.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "カム技術で人類の夢をカタチにする三共製作所のビジョンをご紹介します",
+    "url": "https://sankyo-seisakusho.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "設立年、資本金、事業内容、所在地などはこちらからご確認ください",
+    "url": "https://sankyo-seisakusho.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "前身である小川製作所の設立から現在までの軌跡をご紹介します",
+    "url": "https://sankyo-seisakusho.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "キャタピラー部品の製造を目的に、前身の小川製作所を創業",
+    "url": "https://sankyo-seisakusho.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品、家庭用電気部品の製造を開始",
+    "url": "https://sankyo-seisakusho.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "（自社製造したカム加工機に関する特許を出願）",
+    "url": "https://sankyo-seisakusho.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "出力がシャフトタイプのベースモデル、Dシリーズの販売を開始",
+    "url": "https://sankyo-seisakusho.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "韓国、台湾に販売・サービス拠点を設置",
+    "url": "https://sankyo-seisakusho.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "グローバル体制 | 販売・サービス拠点 | 三共製作所",
+    "url": "https://sankyo-seisakusho.co.jp/global/sales_service/",
+    "pass": 1
+   },
+   {
+    "quote": "製造業を取り巻く環境が急速に変化する中、当社は従来の「機器メーカー」の枠を超え、研究開発と価値創造を軸とした「開発型企業」へと進化しています",
+    "url": "https://sankyo-seisakusho.co.jp/company/message/",
+    "pass": 1
+   },
+   {
+    "quote": "グループ一体となって、お客様の利便性向上と製造現場の付加価値創造に貢献してまいります",
+    "url": "https://sankyo-seisakusho.co.jp/company/message/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、自動化・省力化機器を幅広く提供し、顧客の利便性と製造現場の付加価値を高める「100年企業」を目指します",
+    "url": "https://sankyo-seisakusho.co.jp/company/message/",
+    "pass": 1
+   },
+   {
+    "quote": "三共製作所では日本・米国・中国・ベトナムとグローバル生産体制を構築、地域に根差した生産・販売・敏速なサービス展開をしています",
+    "url": "https://sankyo-seisakusho.co.jp/global/",
+    "pass": 1
+   },
+   {
+    "quote": "各地域の強みを生かした製品開発・生産・販売・物流を国内拠点を含めたグループ全体で取り組み、コスト競争力、生産性の最適化等、各機能部門や拠点の効果的な連携が我々の強みです",
+    "url": "https://sankyo-seisakusho.co.jp/global/",
+    "pass": 1
+   },
+   {
+    "quote": "お使いいただけますように、当社独自の販売・サービス拠点を築いています",
+    "url": "https://sankyo-seisakusho.co.jp/global/",
+    "pass": 1
+   },
+   {
+    "quote": "国内外の販売・サービス拠点、",
+    "url": "https://sankyo-seisakusho.co.jp/global/",
+    "pass": 1
+   },
+   {
+    "quote": "◆生産設備向け各種自動化装置の開発・製造・販売",
+    "url": "https://sankyorecruit.com/company/topmessage/",
+    "pass": 3
+   },
+   {
+    "quote": "◆自動車業界向け加工設備機器の開発・製造・販売",
+    "url": "https://sankyorecruit.com/company/topmessage/",
+    "pass": 3
+   },
+   {
+    "quote": "これは1分間に5,000回の材料を送る高性能で「日本の中の世界一の技術」として紹介されました",
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "1．生産設備向け各種自動化装置の開発・製造・販売",
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "2．産業用各種自動機械の開発・製造・販売",
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "4．工作機械用搭載機器の開発・製造・販売",
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "小川良平が、東京都北区田端3-128に航空機械翼、キャタピラー部品の製造を目的に、前身の小川製作所を創業",
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "自動車部品、家庭用電気部品の製造を開始",
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "（自社製造したカム加工機に関する特許を出願）出力がシャフトタイプのベースモデル、Dシリーズ（写真2）の販売を開始",
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "アンプル異物検査機AIMの製造を開始（写真3）",
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "韓国、台湾に販売・サービス拠点を設置",
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "売上高100億円実現の目標と課題",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/02000-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "売上高100億円実現に向けた具体的措置",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/02000-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "※本宣言は企業自身がその責任において売上高１００億円を目指して、自社の取組を進める旨を宣言するものです",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/02000-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "２０３５年の売上達成のため、業界を越えて部品を供給する",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/02000-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "〇現在の売上高：15億円",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/02000-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "売上高 （百万円） 84,857 157,296 199,099 191,821 179,211",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "株価収益率 （倍） 11.1 6.8 8.2 8.8 8.5",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "売上高 （百万円） 68,063 134,284 161,597 179,338 153,669",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "株価収益率 （倍） 11.6 7.9 9.6 8.1 8.9",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "1968年11月 九州地区の販売拠点として福岡市に九州支店(現福岡支店)を開設",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "1969年４月 北海道地区の販売拠点として札幌市に札幌支店を開設",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "1970年９月 中国・山陰地区の販売拠点として広島市に広島支店を開設",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "1970年11月 東北地区の販売拠点として仙台市に仙台支店を開設",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "1971年４月 北関東・信越地区の販売拠点として群馬県桐生市に北関東支店(現群馬県高崎市)を開設",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "1971年５月 中部・北陸地区の販売拠点として名古屋市に名古屋支店を開設",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "1994年９月 ホール向けＰＯＳシステム等のシステム機器販売開始に伴い、パールライン事業部をパーラー",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "2024年４月 営業本部に販売管理部を新設",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "製造本部に品質保証部、資材部を新設",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "当社グループが営んでいる事業内容、主な関係会社の当該事業に係わる位置付けは次のとおりであります",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "パチンコ機、パチンコ機ゲージ盤の製造",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "販売、関連部品販売及びパチンコ機関連",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ＳＡＮＫＹＯ ＩＺＭ㈱パチスロ機関連事業 パチスロ機の製造販売、関連部品販売及びパチスロ機関連ロイヤリティー収入",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "その他 不動産賃貸収入、一般成形部品販売その他 ㈱ＳＡＮＫＹＯ、㈱三共エクセル、エンビジョン㈱、ＳＡＮＫＹＯ ＩＺＭ㈱",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "(注)２、３ 東京都渋谷区 450 パチンコ機関連事業パチスロ機関連事業 100 なし 独自のブランドで遊技機を製造販売しており、当社は遊技機・部品を供給しております",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ジェイビー 東京都渋谷区 364 パチンコ機関連事業パチスロ機関連事業 100 なし 独自のブランドで遊技機を製造販売しており、当社は部品の供給及び販売業務を担っております",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "３ 株式会社ビスティについては、売上高（連結会社相互間の内部売上高を除く）の連結売上高に占める割合が",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "主要な損益情報等 (1) 売上高 62,776百万円",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "また、経営資源を高い収益性",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ファン・パーラーから信頼と支持を獲得し、パチンコ機・パチスロ機の販売台数シェアの向上を目指して",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "また、収益力強化に向けた取り組みとして、部品の共通化、リサイクル率の向上、開発の効",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "●液晶パネル、ＰＣ、タブレットの製造",
+    "url": "https://www.sankyo-seisakusho.co.jp/creation/index.html",
+    "pass": 3
+   }
+  ],
+  "資本金・株主": [
+   {
+    "quote": "設立年、資本金、事業内容、所在地などはこちらからご確認ください",
+    "url": "https://sankyo-seisakusho.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、世界経済の変化に柔軟に対応するため、アメリカ・中国・韓国・ベトナムをはじめとする海外子会社の力を結集し、グローバルな製品供給と現地サポート体制を強化しています",
+    "url": "https://sankyo-seisakusho.co.jp/company/message/",
+    "pass": 1
+   },
+   {
+    "quote": "非上場の為、非公開",
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "資本金 （百万円） 14,840 14,840 14,840 14,840 14,840",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "株主総利回り （％） 119.2 197.1 307.5 409.7 385.3",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "1992年３月 三共化成株式会社(現株式会社三共エクセル(現連結子会社))を買収",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "1992年４月 株式会社ダイワ電機製作所(現株式会社三共エクセル(現連結子会社))を買収",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "1995年８月 東京証券取引所市場第二部に株式を上場",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "1996年３月 株式会社大同(現株式会社ビスティ(現連結子会社))を買収",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "2012年３月 株式会社ジェイビー(現連結子会社)を買収",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "(1) 当社の企業集団は株式会社ＳＡＮＫＹＯ（当社）及び子会社６社（当連結会計年度末現在）並びに関連会社１社",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "２ 特定子会社に該当しております",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ていきたいと考えており、顧客、取引先、株主、従業員、地域社会をはじめとするあらゆるステークホルダーへの",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "なお、再生可能エネルギー活用の取り組みとして、当社連結子会社の株式会社三共エクセル",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "当連結会計年度における当社グループ（当社、連結子会社）の財政状態、経営成績及びキャッシュ・フロー（以",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "％減）、親会社株主に帰属する当期純利益467億円（同13.4％減）となりました",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "これは主に、親会社株主に帰属する当期純利益を467億",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "なお、本取引は関連当事者取引に該当するため、会社や株主共同の利益を害すること",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "資本金 9,060万円",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "現在、グループの研究開発活動は、当社商品本部及び各子会社の開発部門で行っており、研究開発担当のスタッ",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "(2) 国内子会社",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "当社子会社取締役11名",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "当社子会社取締役12名",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "当社子会社取締役14名",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "当社子会社取締役17名",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "当社子会社取締役８名",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "当社子会社取締役６名",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "を減少して資本金又は準備金を増加する議案が当社株主総会において承認されることを条件として株式",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "守秘義務等の関係で個別の企業名は掲載できませんが、一部上場企業もしくはそれに準ずる企業とお取引させていただいております",
+    "url": "http://www.sankyo-mfg.co.jp/aboutus/",
+    "pass": 3
+   },
+   {
+    "quote": "資本金18万円",
+    "url": "http://www.sankyo-mfg.co.jp/aboutus/",
+    "pass": 3
+   },
+   {
+    "quote": "資本金144万円",
+    "url": "http://www.sankyo-mfg.co.jp/aboutus/",
+    "pass": 3
+   },
+   {
+    "quote": "増資により資本金500万円、授権資本金2,000万円",
+    "url": "http://www.sankyo-mfg.co.jp/aboutus/",
+    "pass": 3
+   }
+  ],
+  "客の産業（導入事例・取引先）": [
+   {
+    "quote": "（カムをコア技術とした自動化機器メーカーとして",
+    "url": "https://sankyo-seisakusho.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様が使い易い商品を幅広く品揃えする機械要素メーカーを目指しています）",
+    "url": "https://sankyo-seisakusho.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "当社のインデックス装置が大手高速実装器メーカーの",
+    "url": "https://sankyo-seisakusho.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "静岡県菊川町（現 菊川市）に静岡工場を新設",
+    "url": "https://sankyo-seisakusho.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "静岡第二工場増築棟が第24回中部建築賞入選",
+    "url": "https://sankyo-seisakusho.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "静岡工場が第12回日本緑化センター会長賞受賞",
+    "url": "https://sankyo-seisakusho.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "静岡第二工場が第6回県都市景観賞優秀賞受賞",
+    "url": "https://sankyo-seisakusho.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "宮城県栗原郡志波姫町（現 栗原市）に宮城工場竣工",
+    "url": "https://sankyo-seisakusho.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "静岡工場が緑化優良工場等経済産業大臣賞を受賞",
+    "url": "https://sankyo-seisakusho.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "製造業を取り巻く環境が急速に変化する中、当社は従来の「機器メーカー」の枠を超え、研究開発と価値創造を軸とした「開発型企業」へと進化しています",
+    "url": "https://sankyo-seisakusho.co.jp/company/message/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちが何よりも大切にしているのは、「顧客ファースト」の姿勢です",
+    "url": "https://sankyo-seisakusho.co.jp/company/message/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の声に耳を傾け、共に課題を解決し、共に成長する―",
+    "url": "https://sankyo-seisakusho.co.jp/company/message/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、自動化・省力化機器を幅広く提供し、顧客の利便性と製造現場の付加価値を高める「100年企業」を目指します",
+    "url": "https://sankyo-seisakusho.co.jp/company/message/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車産業、航空、医療、食品、工作機械など多様な産業の生産システムおよび生産ラインに組み込まれています",
+    "url": "https://sankyo-seisakusho.co.jp/technology/projects/",
+    "pass": 1
+   },
+   {
+    "quote": "各地域の強みを生かした製品開発・生産・販売・物流を国内拠点を含めたグループ全体で取り組み、コスト競争力、生産性の最適化等、各機能部門や拠点の効果的な連携が我々の強みです",
+    "url": "https://sankyo-seisakusho.co.jp/global/",
+    "pass": 1
+   },
+   {
+    "quote": "静岡メイン工場は、東京ドーム4個分の規模を誇る世界最大規模のカム専用工場です",
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "「高品質な製品は、よい環境から生み出される」という理念に基づき、工場全体の緑化にも注力し、訪れた方々の好評を博しています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "【顧客満足を実現するグローバルネットワーク】",
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "顧客満足を高めるために生産・物流・アフターメンテナンスのスピードアップを三共グループ全体で強力に推進しています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "一関工業高等専門学校、外語ビジネス専門学校、沼津工業高等専門学校",
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社のインデックス装置が大手高速実装器メーカーの駆動装置に採用",
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "静岡県菊川町（現 菊川市）に静岡工場を新設",
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "静岡第二工場増築棟が第24回中部建築賞入選",
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "静岡工場が第12回日本緑化センター会長賞受賞",
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "静岡第二工場が第6回県都市景観賞優秀賞受賞",
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "宮城県栗原郡志波姫町（現 栗原市）に宮城工場竣工",
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "静岡工場が緑化優良工場等経済産業大臣賞を受賞",
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "【根拠条文】 金融商品取引法第24条第１項",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "名古屋工場、東京支店、大阪支店、本社業務部(現本社)を開設",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "1975年11月 生産拡大のため群馬県桐生市に桐生工場を開設",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "2001年４月 群馬県伊勢崎市に三和工場を開設、生産拠点を桐生工場より移転",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "その他 不動産賃貸収入、一般成形部品販売その他 ㈱ＳＡＮＫＹＯ、㈱三共エクセル、エンビジョン㈱、ＳＡＮＫＹＯ ＩＺＭ㈱",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "また、広告宣伝の効率化、使用部材の共通化、物流の合理化などのコストダウン策にも継続的に取",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ていきたいと考えており、顧客、取引先、株主、従業員、地域社会をはじめとするあらゆるステークホルダーへの",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "当社事業へのリスクとしては、炭素価格（炭素税・排出量取引制度）の導入や再生可能エネルギー政策によ",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "る電力価格高騰に伴う操業コストの増加、サステナビリティ情報開示の対応にかかるコスト及び原材料価格の",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "衝材を発泡スチロールから段ボールへ切り替えることによる顧客先での廃棄物削減、さらには、部品・資源の再利",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "また、遊技機メーカーとして採用に注力している職種は、開発と営業であり、開発はパチンコ・パチスロの",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "「３年で一人前」を目的とした入社１年目から３年目までの段階的な教育研",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "参加者がメーカーの「現場」を理解し、",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ントや差別に関する教育・啓発の一環として、毎年実施している新任管理職向け研修において、ハラスメント",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "製造業者団体の自主的な取り組みとして、遊技客に向けて、統一フレーズ「パチンコ・パチスロは適度に楽",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "り、太陽光発電の活用などによる省エネルギー施策の一層の推進や、再生可能エネルギーの導入などの検討も併せ",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "なお、再生可能エネルギー活用の取り組みとして、当社連結子会社の株式会社三共エクセル",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "の工場屋根上にＰＰＡモデルによる太陽光発電設備を設置し、そこで発電された電気を消費することで、ＣＯ２排",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "2026年３月期は当該設備による再生可能エネルギーの活用により、ＣＯ２排出量を約",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "また、2026年秋頃には、当社生産工場である三和工場の屋根上においても太陽光発電設備の設置を予定してお",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "当社グループの主たる事業である遊技機及び補給機器等の販売における主な顧客はパーラーです",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "これら当社主力事業セグメントは製品及びサービスを販売する市場・顧客が共通しており、当連結会計年度にお",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "50億円、棚卸資産の減少額39億円であり、支出の主な内訳は、法人税等の支払額251億円、仕入債務の減少額48億円",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "(2) 不動産売買契約",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、2025年９月25日開催の取締役会において、次のとおり固定資産の取得を決議し、同日付で不動産売買",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "当社製品は自動車・航空・医療・食品産業の生産現場で、自動機械の中枢を担う動きの主要コンポーネントとして活躍しています",
+    "url": "https://www.sankyo-seisakusho.co.jp/creation/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "各地域の強みを生かした製品開発・生産・販売・物流を国内拠点を含めたグループ全体で取り組み、コスト競争力、生産性の最適化等、各機能部門や拠点の効果的な連携が我々の強みです",
+    "url": "https://sankyorecruit.com/service/strengths/",
+    "pass": 3
+   },
+   {
+    "quote": "静岡メイン工場は、東京ドーム4個分の規模を誇る世界最大規模のカム専用工場です",
+    "url": "https://sankyorecruit.com/service/strengths/",
+    "pass": 3
+   },
+   {
+    "quote": "工場では、研究から製造まで、高性能・高品質・高信頼性な製品供給のために独自の生産環境を構築しています",
+    "url": "https://sankyorecruit.com/service/strengths/",
+    "pass": 3
+   },
+   {
+    "quote": "また、「高品質な製品は、よい環境から生み出される」という理念に基づき、工場全体の緑化にも注力し、緑豊かな環境の中で日々製品づくりに努めています",
+    "url": "https://sankyorecruit.com/service/strengths/",
+    "pass": 3
+   },
+   {
+    "quote": "私たち株式会社三共製作所は、1955年に給湯器部品メーカーとして創業来、急速な技術革新の進行を背景に、独自の技術とモノづくりのこだわりによって進化を繰り返し、事業の歩みを進めてきました",
+    "url": "http://www.sankyo-mfg.co.jp/aboutus/",
+    "pass": 3
+   },
+   {
+    "quote": "これからもお客様の多彩なニーズにフレキシブルにお答えするオールラウンドメーカーとしてお力添えすることをお約束します",
+    "url": "http://www.sankyo-mfg.co.jp/aboutus/",
+    "pass": 3
+   },
+   {
+    "quote": "それは品質（Quality)、価格（Xost）、納期（Delivery）を追求し妥協のない完璧さを求める三共製作所の闘いであり、メーカーとしての歴史そのものです",
+    "url": "http://www.sankyo-mfg.co.jp/aboutus/",
+    "pass": 3
+   }
+  ],
+  "表彰・認定の記録": [
+   {
+    "quote": "静岡工場が第12回日本緑化センター会長賞受賞",
+    "url": "https://sankyo-seisakusho.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "静岡第二工場が第6回県都市景観賞優秀賞受賞",
+    "url": "https://sankyo-seisakusho.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "静岡工場が緑化優良工場等経済産業大臣賞を受賞",
+    "url": "https://sankyo-seisakusho.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "ローラドライブRAシリーズがグッドデザイン賞を受賞",
+    "url": "https://sankyo-seisakusho.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "静岡工場が第12回日本緑化センター会長賞受賞",
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "静岡第二工場が第6回県都市景観賞優秀賞受賞",
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "静岡工場が緑化優良工場等経済産業大臣賞を受賞",
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "ローラドライブRAシリーズがグッドデザイン賞を受賞",
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "て、パーラーにおいては、パチンコ市場の稼働状況が回復しない中、新機種導入時の機種選定や導入台数の見極め",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "酬の合理性及び妥当性を勘案し、会計監査人を総合的に評価し、選定について判断しております",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "この場合、監査等委員会が選定した監査等委員は、解任後最初に招集される株主総会において、会計監査",
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "pass": 3
+   }
+  ],
+  "客は誰か": [
+   {
+    "quote": "◆自動車業界向け加工設備機器の開発・製造・販売",
+    "url": "https://sankyorecruit.com/company/topmessage/",
+    "pass": 3
+   },
+   {
+    "quote": "3．自動車業界向け加工設備機器",
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "経済産業省「はばたく中小企業300社」に選ばれる",
+    "url": "http://www.sankyo-mfg.co.jp/aboutus/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "代表挨拶・ 会社概要 - 株式会社三共製作所の求人・採用サイト — 代表挨拶・ 会社概要 - 株式会社三共製作所の求人・採用サイト sankyorecruit.com https://sankyorecruit.com > company > topmessage",
+    "url": "https://sankyorecruit.com/company/topmessage/",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 | 会社概要 - 三共製作所 — 企業情報 | 会社概要 - 三共製作所 三共製作所 https://sankyo-seisakusho.co.jp > 企業情報",
+    "url": "https://sankyo-seisakusho.co.jp/company/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "(株) 三共製作所 の新卒採用・ 会社概要 | マイナビ2027 — (株) 三共製作所 の新卒採用・ 会社概要 | マイナビ2027 マイナビ https://job.mynavi.jp > search > corp245363 > outline",
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社 案内 - 大阪で精密切削加工なら 三共製作所 — 会社 案内 - 大阪で精密切削加工なら 三共製作所 sankyo-mfg.co.jp http://www.sankyo-mfg.co.jp > aboutus",
+    "url": "http://www.sankyo-mfg.co.jp/aboutus/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社三共製作所 の求人・採用 情報 - ビズリーチ — 株式 会社三共製作所 の求人・採用 情報 - ビズリーチ ビズリーチ https://www.bizreach.jp > companies",
+    "url": "https://www.bizreach.jp/companies/11945/",
+    "pass": 3
+   },
+   {
+    "quote": "(株) 三共製作所 の新卒採用・会社 概要 | マイナビ2027 — (株) 三共製作所 の新卒採用・会社 概要 | マイナビ2027 マイナビ https://job.mynavi.jp > search > corp245363 > outline",
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "代表挨拶・会社 概要 - 株式会社三共製作所の求人・採用サイト — 代表挨拶・会社 概要 - 株式会社三共製作所の求人・採用サイト sankyorecruit.com https://sankyorecruit.com > company > topmessage",
+    "url": "https://sankyorecruit.com/company/topmessage/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 三共製作所 （製造業） - 100億企業成長ポータル — 株式会社 三共製作所 （製造業） - 100億企業成長ポータル １００億企業成長ポータル PDF https://growth-100-oku.smrj.go.jp > companies > pdf",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/02000-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "三共製作所 ｜夢をカタチにする三共のカム技術 — 三共製作所 ｜夢をカタチにする三共のカム技術 三共製作所 https://sankyo-seisakusho.co.jp",
+    "url": "https://sankyo-seisakusho.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "三共製作所 の 将来性・業績・ 売上 に関する評判・口コミ一覧 ... — 三共製作所 の 将来性・業績・ 売上 に関する評判・口コミ一覧 ... 就活会議 https://syukatsu-kaigi.jp > post_items > word_mouths",
+    "url": "https://syukatsu-kaigi.jp/companies/124619/post_items/6/word_mouths",
+    "pass": 3
+   },
+   {
+    "quote": "お客様による価値創造 事例 - 三共製作所 — お客様による価値創造 事例 - 三共製作所 三共製作所 https://www.sankyo-seisakusho.co.jp > creation",
+    "url": "https://www.sankyo-seisakusho.co.jp/creation/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "(株) 三共製作所 の新卒採用・会社概要 | マイナビ2027 — (株) 三共製作所 の新卒採用・会社概要 | マイナビ2027 マイナビ https://job.mynavi.jp > search > corp245363 > outline",
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "三共の3つの魅力 - 株式会社三共製作所の求人・採用サイト — 三共の3つの魅力 - 株式会社三共製作所の求人・採用サイト sankyorecruit.com https://sankyorecruit.com > service > strengths",
+    "url": "https://sankyorecruit.com/service/strengths/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 - 大阪で精密切削加工なら 三共製作所 — 会社案内 - 大阪で精密切削加工なら 三共製作所 sankyo-mfg.co.jp http://www.sankyo-mfg.co.jp > aboutus",
+    "url": "http://www.sankyo-mfg.co.jp/aboutus/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 三共製作所 会社案内 — 株式会社 三共製作所 会社案内 三共製作所 PDF https://www.sankyo-seisakusho.co.jp > pdf > sankyo...",
+    "url": "https://www.sankyo-seisakusho.co.jp/pdf/sankyo_corporate_profile_jp.pdf",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "山崎@(有) 三共製作所 - note 山崎@(有) 三共製作所 - note note https://note.com > yamates",
+    "url": "https://note.com/yamates",
+    "pass": 3
+   },
+   {
+    "quote": "吊るし焼豚の世界、そして沼｜山崎@(有) 三共製作所 - note 吊るし焼豚の世界、そして沼｜山崎@(有) 三共製作所 - note note https://note.com > 料理・グルメ > レシピ・作り方",
+    "url": "https://note.com/yamates/n/n2601919dbdf9",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "マネジメントについて新入社員に教えたかった事",
+    "url": "https://note.com/yamates",
+    "pass": 3
+   },
+   {
+    "quote": "この世の中には、ちょっと変わった人、大いに変わった人、の2種類しかいない",
+    "url": "https://note.com/yamates",
+    "pass": 3
+   },
+   {
+    "quote": "このサイト（note.com）のファンになって２年が経ったそうです",
+    "url": "https://note.com/yamates",
+    "pass": 3
+   },
+   {
+    "quote": "吊るし焼豚の世界、そして沼｜山崎@(有)三共製作所",
+    "url": "https://note.com/yamates/n/n2601919dbdf9",
+    "pass": 3
+   },
+   {
+    "quote": "チャーシュー、焼豚、煮豚。私もそうだったのですが、呼び名が複数あってハッキリと区別出来ていない方が結構いるのではないでしょうか？",
+    "url": "https://note.com/yamates/n/n2601919dbdf9",
+    "pass": 3
+   },
+   {
+    "quote": "と言いますか、むしろ無関心ですよねそんな事。",
+    "url": "https://note.com/yamates/n/n2601919dbdf9",
+    "pass": 3
+   },
+   {
+    "quote": "ネット検索したりchatGPTさんに聞いたりしましたが、解釈が色々あるみたいではっきりしませんでしたので、ここで勝手ながら私が大胆に定義致します。",
+    "url": "https://note.com/yamates/n/n2601919dbdf9",
+    "pass": 3
+   },
+   {
+    "quote": "・もう１つは煮て作る煮豚。（表面を焼いて後は煮て作るパターンは、煮豚とします。）",
+    "url": "https://note.com/yamates/n/n2601919dbdf9",
+    "pass": 3
+   },
+   {
+    "quote": "そして、私がはまっているのは、まさに焼豚です。焼いて作る焼豚。",
+    "url": "https://note.com/yamates/n/n2601919dbdf9",
+    "pass": 3
+   },
+   {
+    "quote": "知り合いから、焼豚の吊るし焼き器を作って欲しい、との依頼がまずはの始まり。あ～、そういえば何となく吊るして焼く感じだなあと、この時にはその程度の認識でした。",
+    "url": "https://note.com/yamates/n/n2601919dbdf9",
+    "pass": 3
+   },
+   {
+    "quote": "その程度の認識から、自社商品に出来るように作ってみよう！という認識に変わった切っ掛けとなる出来事がありました。近所にある精肉店で、チャーシューが売っていたのを見ての、店員さんとのやり取り。",
+    "url": "https://note.com/yamates/n/n2601919dbdf9",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "菊川市公式 on X: \"【株式会社 三共製作所 納涼花火大会】 9月 ... 菊川市公式 on X: \"【株式会社 三共製作所 納涼花火大会】 9月 ... X https://x.com > @kikugawa_city",
+    "url": "https://x.com/kikugawa_city/status/1833654543764378108",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Shigeo Yuasa - 監査役 at 株式会社 三共製作所 - LinkedIn Shigeo Yuasa - 監査役 at 株式会社 三共製作所 - LinkedIn LinkedIn https://jp.linkedin.com > shigeo-yuasa-96075698",
+    "url": "https://jp.linkedin.com/in/shigeo-yuasa-96075698",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 三共製作所 - Facebook 株式会社 三共製作所 - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E4%B8%89%E5%85%B1%E8%A3%BD%E4%BD%9C%E6%89%80-61579839699782/",
+    "pass": 3
+   },
+   {
+    "quote": "三共製作所 株式会社 - Home - Facebook 三共製作所 株式会社 - Home - Facebook Facebook https://www.facebook.com > pages > 三共製作所-株式会社",
+    "url": "https://www.facebook.com/pages/%E4%B8%89%E5%85%B1%E8%A3%BD%E4%BD%9C%E6%89%80-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/583100621785622",
+    "pass": 3
+   },
+   {
+    "quote": "日本デザイン振興会賞を受賞しました このたび、 三共製作所 ... 日本デザイン振興会賞を受賞しました このたび、 三共製作所 ... Facebook https://www.facebook.com > posts",
+    "url": "https://www.facebook.com/61579839699782/posts/-%E6%97%A5%E6%9C%AC%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E6%8C%AF%E8%88%88%E4%BC%9A%E8%B3%9E%E3%82%92%E5%8F%97%E8%B3%9E%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%81%93%E3%81%AE%E3%81%9F%E3%81%B3%E4%B8%89%E5%85%B1%E8%A3%BD%E4%BD%9C%E6%89%80%E3%81%AE%E8%A3%BD%E5%93%81precision-spin-table-rps330%E3%81%8C%E7%AC%AC56%E5%9B%9E%E6%A9%9F%E6%A2%B0%E5%B7%A5%E6%A5%AD%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E8%B3%9Eidea%E3%81%AB%E3%81%8A%E3%81%84%E3%81%A6%E6%97%A5/122149242662994656/",
+    "pass": 3
+   },
+   {
+    "quote": "ほっとひと息。 三共製作所 では、社員の心の健康を大切に ... ほっとひと息。 三共製作所 では、社員の心の健康を大切に ... Facebook https://www.facebook.com > posts",
+    "url": "https://www.facebook.com/61579839699782/posts/-%E5%BF%99%E3%81%97%E3%81%84%E6%AF%8E%E6%97%A5%E3%81%AB%E3%81%BB%E3%81%A3%E3%81%A8%E3%81%B2%E3%81%A8%E6%81%AF%E4%B8%89%E5%85%B1%E8%A3%BD%E4%BD%9C%E6%89%80%E3%81%A7%E3%81%AF%E7%A4%BE%E5%93%A1%E3%81%AE%E5%BF%83%E3%81%AE%E5%81%A5%E5%BA%B7%E3%82%92%E5%A4%A7%E5%88%87%E3%81%AB%E3%81%99%E3%82%8B%E5%8F%96%E3%82%8A%E7%B5%84%E3%81%BF%E3%81%A8%E3%81%97%E3%81%A6%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%82%84%E7%B4%85%E8%8C%B6%E3%82%92%E3%81%94%E7%94%A8%E6%84%8F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E5%BF%99%E3%81%97%E3%81%84%E4%BB%95%E4%BA%8B%E3%81%AE%E5%90%88%E9%96%93%E3%81%AB%E3%82%82%E5%B0%91%E3%81%97%E3%81%A0%E3%81%91%E6%89%8B%E3%82%92%E6%AD%A2%E3%82%81%E3%81%A6%E3%83%AA%E3%83%A9%E3%83%83%E3%82%AF%E3%82%B9%E3%81%8A/122157928046994656/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://sankyo-seisakusho.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sankyo-seisakusho.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sankyo-seisakusho.co.jp/company/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sankyo-seisakusho.co.jp/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sankyo-seisakusho.co.jp/global/sales_service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sankyo-seisakusho.co.jp/company/message/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sankyo-seisakusho.co.jp/company/vision/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sankyo-seisakusho.co.jp/technology/projects/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sankyo-seisakusho.co.jp/news/corporate-website-renewal/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sankyo-seisakusho.co.jp/technology/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sankyo-seisakusho.co.jp/global/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://sankyo-seisakusho.co.jp/pdf/sankyo_corporate_profile_jp.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://sankyorecruit.com/company/topmessage/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sankyorecruit.com/company/topmessage/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/02000-00.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://edinetdb.jp/company/E02419/shareholders",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.buffett-code.com/company/6417/mainshareholder",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=0iNWgFLXbpQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sankyo-seisakusho.co.jp/creation/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hitachi-systems.com/case/manufacturing/13021/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sankyorecruit.com/service/strengths/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sankyo-mfg.co.jp/aboutus/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamates",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamates/n/n2601919dbdf9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/kikugawa_city/status/1833654543764378108",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/shigeo-yuasa-96075698",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E4%B8%89%E5%85%B1%E8%A3%BD%E4%BD%9C%E6%89%80-61579839699782/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/%E4%B8%89%E5%85%B1%E8%A3%BD%E4%BD%9C%E6%89%80-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/583100621785622",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61579839699782/posts/-%E6%97%A5%E6%9C%AC%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E6%8C%AF%E8%88%88%E4%BC%9A%E8%B3%9E%E3%82%92%E5%8F%97%E8%B3%9E%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%81%93%E3%81%AE%E3%81%9F%E3%81%B3%E4%B8%89%E5%85%B1%E8%A3%BD%E4%BD%9C%E6%89%80%E3%81%AE%E8%A3%BD%E5%93%81precision-spin-table-rps330%E3%81%8C%E7%AC%AC56%E5%9B%9E%E6%A9%9F%E6%A2%B0%E5%B7%A5%E6%A5%AD%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E8%B3%9Eidea%E3%81%AB%E3%81%8A%E3%81%84%E3%81%A6%E6%97%A5/122149242662994656/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61579839699782/posts/-%E5%BF%99%E3%81%97%E3%81%84%E6%AF%8E%E6%97%A5%E3%81%AB%E3%81%BB%E3%81%A3%E3%81%A8%E3%81%B2%E3%81%A8%E6%81%AF%E4%B8%89%E5%85%B1%E8%A3%BD%E4%BD%9C%E6%89%80%E3%81%A7%E3%81%AF%E7%A4%BE%E5%93%A1%E3%81%AE%E5%BF%83%E3%81%AE%E5%81%A5%E5%BA%B7%E3%82%92%E5%A4%A7%E5%88%87%E3%81%AB%E3%81%99%E3%82%8B%E5%8F%96%E3%82%8A%E7%B5%84%E3%81%BF%E3%81%A8%E3%81%97%E3%81%A6%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%82%84%E7%B4%85%E8%8C%B6%E3%82%92%E3%81%94%E7%94%A8%E6%84%8F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E5%BF%99%E3%81%97%E3%81%84%E4%BB%95%E4%BA%8B%E3%81%AE%E5%90%88%E9%96%93%E3%81%AB%E3%82%82%E5%B0%91%E3%81%97%E3%81%A0%E3%81%91%E6%89%8B%E3%82%92%E6%AD%A2%E3%82%81%E3%81%A6%E3%83%AA%E3%83%A9%E3%83%83%E3%82%AF%E3%82%B9%E3%81%8A/122157928046994656/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/yamates",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E4%B8%89%E5%85%B1%E8%A3%BD%E4%BD%9C%E6%89%80-61579839699782/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "三共製作所 会社概要 資本金 設立",
+   "results": [
+    "https://sankyorecruit.com/company/topmessage/",
+    "https://sankyo-seisakusho.co.jp/company/outline/",
+    "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "http://www.sankyo-mfg.co.jp/aboutus/",
+    "https://www.bizreach.jp/companies/11945/",
+    "https://sankyo-seisakusho.co.jp/company/",
+    "https://www.sankyo-s-s.co.jp/about/about_history.html",
+    "https://www.sankyo-ss.co.jp/company/outline.html",
+    "https://baseconnect.in/companies/df685843-dba6-4e6f-aac4-ffb596ef622b",
+    "https://sk-ss.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "三共製作所 事業内容 売上",
+   "results": [
+    "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "https://sankyorecruit.com/company/topmessage/",
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/02000-00.pdf",
+    "https://sankyo-seisakusho.co.jp/",
+    "https://syukatsu-kaigi.jp/companies/124619/post_items/6/word_mouths",
+    "https://www.buffett-code.com/company/5qdefnizwe/",
+    "https://www.sankyo-ss.co.jp/company/outline.html",
+    "https://www.openwork.jp/company.php?m_id=a0C1000000pmbCL",
+    "https://www.bizreach.jp/companies/11945/",
+    "https://sankyo-seisakusho.co.jp/company/outline/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "三共製作所 資金調達 株主",
+   "results": [
+    "https://edinetdb.jp/company/E02419/shareholders",
+    "https://www.buffett-code.com/company/6417/mainshareholder",
+    "https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf",
+    "https://kabutan.jp/stock/holder?code=6417",
+    "https://www.buffett-code.com/company/6417/",
+    "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R9UK.pdf",
+    "https://the-shashi.com/tse/6594/decisions/sankyo-seiki-acquisition-2003/",
+    "https://www.daiichisankyo.co.jp/investors/shareholders/stock/",
+    "https://kabutan.jp/stock/holder?code=4568",
+    "https://sankyo-seisakusho.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "三共製作所 導入事例",
+   "results": [
+    "https://www.youtube.com/watch?v=0iNWgFLXbpQ",
+    "https://www.sankyo-seisakusho.co.jp/creation/index.html",
+    "https://www.hitachi-systems.com/case/manufacturing/13021/",
+    "http://sankyo-nut.co.jp/case/",
+    "https://www.robot-digest.com/contents/?id=1749783710-242455",
+    "https://www.otsuka-shokai.co.jp/products/case/tokuhatsu-sankyo-dx.html",
+    "https://sankyorecruit.com/service/strengths/",
+    "https://www.partsfeeder-practice.com/list/sankyo.html",
+    "https://www.best-position.com/list/sankyo-seisakusho.html",
+    "https://sankyo-seisakusho.co.jp/technology/projects/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "三共製作所 主要取引先",
+   "results": [
+    "https://job.mynavi.jp/27/pc/search/corp245363/outline.html",
+    "https://sankyorecruit.com/service/strengths/",
+    "http://www.sankyo-mfg.co.jp/aboutus/",
+    "https://www.sankyo-seisakusho.co.jp/pdf/sankyo_corporate_profile_jp.pdf",
+    "https://sankyo-shoji.co.jp/pages/62/",
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/02000-00.pdf",
+    "https://www.chusho.meti.go.jp/keiei/sapoin/monozukuri300sha/2018/ninai033_sankyoseisakusho.pdf",
+    "https://www.sankyo-s-s.co.jp/about/about_history.html",
+    "https://www.bizreach.jp/companies/11945/",
+    "https://www.sankyokk.co.jp/pages/59/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 三共製作所",
+   "results": [
+    "https://note.com/yamates",
+    "https://note.com/yamates/n/n3684c3f911b4",
+    "https://note.com/yamates/n/n2601919dbdf9",
+    "https://note.com/road_to_2050/n/n2139f035e33b",
+    "https://note.com/akaruinews/n/n3ea262d35be4",
+    "https://note.com/road_to_2050/n/n5221209f877d",
+    "https://note.com/road_to_2050/n/ndf3fc124a6db",
+    "https://note.com/mobio_osaka/n/nede33b14bdc8",
+    "https://note.com/kin_kyo/n/n8120af28c640",
+    "https://note.com/yamates/all"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com 三共製作所",
+   "results": [
+    "https://x.com/BigAdvance/status/1864868114032398739",
+    "https://x.com/araya_anteikan/status/2125415978330976723",
+    "https://x.com/kikugawa_city/status/1833654543764378108",
+    "https://x.com/s_FAcom/status/2062348510931099711",
+    "https://x.com/toysclub/status/1812614191431426196",
+    "https://x.com/sankyoyama/status/2055517646037319974",
+    "https://x.com/sankyoyama/status/1897822596567384388",
+    "https://x.com/kikugawa_city/status/1877282021229109545",
+    "https://x.com/sankyoyama/status/2014174656425496577",
+    "https://x.com/sankyo_tools"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com 三共製作所",
+   "results": [
+    "https://jp.linkedin.com/in/shigeo-yuasa-96075698",
+    "https://www.linkedin.com/pub/dir/%E8%89%AF%E5%B9%B3/%E5%B0%8F%E5%B7%9D",
+    "https://www.linkedin.com/pub/dir/Terumasa/+",
+    "https://jp.linkedin.com/in/%E8%BC%9D%E9%9B%85-%E6%9D%BE%E6%9C%AC-661b2671",
+    "https://www.linkedin.com/pub/dir/+/Matsumoto/jp-7682-Shiga,-Japan",
+    "https://www.linkedin.com/pub/dir/%E3%81%A6%E3%82%8B/%E3%81%BE%E3%81%A4",
+    "https://jp.linkedin.com/company/murata-electronics",
+    "https://www.linkedin.com/pub/dir/+/Matsumoto/jp-7680-Osaka,-Japan",
+    "https://jp.linkedin.com/pub/dir/Chikako/Wada/jp-0-%E6%97%A5%E6%9C%AC"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com 三共製作所",
+   "results": [
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E4%B8%89%E5%85%B1%E8%A3%BD%E4%BD%9C%E6%89%80-61579839699782/",
+    "https://www.facebook.com/pages/%E4%B8%89%E5%85%B1%E8%A3%BD%E4%BD%9C%E6%89%80-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/583100621785622",
+    "https://www.facebook.com/61579839699782/posts/-%E6%97%A5%E6%9C%AC%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E6%8C%AF%E8%88%88%E4%BC%9A%E8%B3%9E%E3%82%92%E5%8F%97%E8%B3%9E%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%81%93%E3%81%AE%E3%81%9F%E3%81%B3%E4%B8%89%E5%85%B1%E8%A3%BD%E4%BD%9C%E6%89%80%E3%81%AE%E8%A3%BD%E5%93%81precision-spin-table-rps330%E3%81%8C%E7%AC%AC56%E5%9B%9E%E6%A9%9F%E6%A2%B0%E5%B7%A5%E6%A5%AD%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E8%B3%9Eidea%E3%81%AB%E3%81%8A%E3%81%84%E3%81%A6%E6%97%A5/122149242662994656/",
+    "https://www.facebook.com/61579839699782/posts/-%E5%BF%99%E3%81%97%E3%81%84%E6%AF%8E%E6%97%A5%E3%81%AB%E3%81%BB%E3%81%A3%E3%81%A8%E3%81%B2%E3%81%A8%E6%81%AF%E4%B8%89%E5%85%B1%E8%A3%BD%E4%BD%9C%E6%89%80%E3%81%A7%E3%81%AF%E7%A4%BE%E5%93%A1%E3%81%AE%E5%BF%83%E3%81%AE%E5%81%A5%E5%BA%B7%E3%82%92%E5%A4%A7%E5%88%87%E3%81%AB%E3%81%99%E3%82%8B%E5%8F%96%E3%82%8A%E7%B5%84%E3%81%BF%E3%81%A8%E3%81%97%E3%81%A6%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%82%84%E7%B4%85%E8%8C%B6%E3%82%92%E3%81%94%E7%94%A8%E6%84%8F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E5%BF%99%E3%81%97%E3%81%84%E4%BB%95%E4%BA%8B%E3%81%AE%E5%90%88%E9%96%93%E3%81%AB%E3%82%82%E5%B0%91%E3%81%97%E3%81%A0%E3%81%91%E6%89%8B%E3%82%92%E6%AD%A2%E3%82%81%E3%81%A6%E3%83%AA%E3%83%A9%E3%83%83%E3%82%AF%E3%82%B9%E3%81%8A/122157928046994656/",
+    "https://www.facebook.com/e.kikugawa/posts/%E5%85%AD%E9%83%B7%E5%B0%8F%E5%AD%A6%E6%A0%A1%E5%85%90%E7%AB%A5%E3%81%8C%E4%B8%89%E5%85%B1%E8%A3%BD%E4%BD%9C%E6%89%80%E3%82%92%E8%A6%8B%E5%AD%A65%E6%9C%8827%E6%97%A5%E5%85%AD%E9%83%B7%E5%B0%8F%E5%AD%A6%E6%A0%A15%E5%B9%B4%E7%94%9F%E3%81%8C%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E4%B8%89%E5%85%B1%E8%A3%BD%E4%BD%9C%E6%89%80%E3%82%92%E8%A6%8B%E5%AD%A6%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E5%B7%A5%E5%A0%B4%E3%81%A7%E3%82%A2%E3%83%AB%E3%83%9F%E7%BC%B6%E3%81%8C%E9%A3%B2%E3%81%BF%E5%8F%A3%E3%81%AE%E5%BD%A2%E3%81%AB%E5%A4%89%E3%82%8F%E3%82%8B%E6%A7%98%E5%AD%90%E3%82%92%E8%A6%8B%E5%AD%A6%E3%81%97%E3%81%9F%E4%BB%96%E8%B3%87%E6%96%99%E9%A4%A8%E3%81%A7%E6%AD%B4%E5%8F%B2%E3%81%82%E3%82%8B%E5%B7%A5/1437393535083736/",
+    "https://hu-hu.facebook.com/pages/%E4%B8%89%E5%85%B1%E8%A3%BD%E4%BD%9C%E6%89%80-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/583100621785622",
+    "https://www.facebook.com/basic.jp/videos/%E6%9C%AC%E6%A0%A1%E3%81%AE%E6%AF%8D%E4%BD%93%E3%81%A7%E3%81%82%E3%82%8B%E6%A0%AA%E4%B8%89%E5%85%B1%E8%A3%BD%E4%BD%9C%E6%89%80%E3%81%A8basic%E6%97%A5%E6%9C%AC%E8%AA%9E%E5%AD%A6%E9%99%A2%E8%A8%AD%E7%AB%8B%E3%81%AE%E7%90%86%E5%BF%B5%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E7%90%86%E4%BA%8B%E9%95%B7%E3%81%AE%E6%9D%BE%E6%9C%AC%E4%B8%89%E5%85%B1%E8%A3%BD%E4%BD%9C%E6%89%80-%E4%BB%A3%E8%A1%A8%E5%8F%96%E7%B7%A0%E5%BD%B9%E3%81%8C%E8%AA%AC%E6%98%8E%E3%81%95%E3%81%9B%E3%81%A6%E9%A0%82%E3%81%84%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%81%9C%E3%81%B2%E3%81%94%E8%A6%A7%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84/523524754414835/",
+    "https://www.facebook.com/61579839699782/posts/-%E4%B8%89%E5%85%B1%E8%A3%BD%E4%BD%9C%E6%89%80-%E7%B4%8D%E6%B6%BC%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A%E3%82%92%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E5%A4%A9%E5%80%99%E3%82%82%E5%BF%83%E9%85%8D%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E3%81%8C%E7%84%A1%E4%BA%8B%E3%81%AB%E9%96%8B%E5%82%AC%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8C%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%82%84%E5%B7%A5%E5%A0%B4%E8%A6%8B%E5%AD%A6%E3%81%AA%E3%81%A9%E3%81%95%E3%81%BE%E3%81%96%E3%81%BE%E3%81%AA%E4%BC%81%E7%94%BB%E3%82%92%E5%AE%9F%E6%96%BD%E3%81%97%E6%9C%80%E5%BE%8C%E3%81%AF%E5%A4%9C%E7%A9%BA%E3%81%84%E3%81%A3%E3%81%B1/122153584376994656/",
+    "https://www.facebook.com/sankyo.seiki/",
+    "https://www.facebook.com/p/株式会社-三共製作所-61579839699782/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "三共製作所 note 社長",
+   "results": [
+    "https://note.com/yamates",
+    "https://sankyo-seisakusho.co.jp/company/",
+    "https://shachomeikan.jp/industry_article/2188",
+    "https://sankyorecruit.com/company/topmessage/",
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/02000-00.pdf",
+    "https://note.com/akaruinews/n/n3ea262d35be4",
+    "https://note.com/sankyo_recruit/n/nfaa01ec12317",
+    "http://www.sankyo-mfg.co.jp/aboutus/",
+    "https://note.com/yamates/n/n3684c3f911b4",
+    "https://shachomeikan.jp/industry_article/5536"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "三共製作所 X 投稿",
+   "results": [
+    "https://sankyo-seisakusho.co.jp/",
+    "https://sankyorecruit.com/service/overseas-bases/",
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E4%B8%89%E5%85%B1%E8%A3%BD%E4%BD%9C%E6%89%80-61579839699782/",
+    "http://www.sankyo-mfg.co.jp/",
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/02000-00.pdf",
+    "https://syukatsu-kaigi.jp/companies/124619/jobhunt_prompt_reports",
+    "https://www.instagram.com/sankyorecruit/",
+    "https://www.openwork.jp/company.php?m_id=a0C1000000pmbCL",
+    "https://www.youtube.com/watch?v=oKjBMSK0e9U",
+    "https://www.instagram.com/tetsu.sankyo/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像1件／外部24頁・検索11回）",
+  "株主": "記載なし（3回確認済み：公式11頁／PDF・画像1件／外部24頁・検索11回）",
+  "主要取引先": "記載なし（3回確認済み：公式11頁／PDF・画像1件／外部24頁・検索11回）"
+ }
+}

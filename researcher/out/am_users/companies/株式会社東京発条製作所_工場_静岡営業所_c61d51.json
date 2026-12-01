@@ -1,0 +1,733 @@
+{
+ "name": "株式会社東京発条製作所 工場/静岡営業所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T04:41:48.281121+00:00",
+ "official_url": "http://www.tohatsu-springs.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　荒井宏武",
+    "url": "https://www.tohatsu-springs.com/company/outline.php",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "115名（連結）",
+    "url": "https://www.tohatsu-springs.com/company/outline.php",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "ばねの製造・販売",
+    "url": "https://www.tohatsu-springs.com/company/outline.php",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "[本社] 〒144-0052 東京都大田区蒲田4丁目27番3号 TEL : 03-3732-4111 FAX : 03-3732-4119 [工場／静岡営業部] 〒411-0931 静岡県駿東郡長泉町東野50-19 TEL : 055-987-4111 FAX : 055-987-4119 [海外事業所] ○浙江東発弾簧 有限公司 中国工場：中国浙江省平湖市 ○平湖東発貿易有限公司 本社事務所：中国浙江省平湖市 天津営業所：中国（直轄）天津市 [本社] 〒144-0052 東京都大田区蒲田4丁目27番3号 TEL : 03-3732-4111 FAX : 03-3732-4119   [工場／静岡営業部] 〒411-0931 静岡県駿東郡長泉町東野50-19 TEL : 055-987-4111 FAX : 055-987-4119   [海外事業所] ○浙江東発弾簧 有限公司 中国工場：中国浙江省平湖市 ○平湖東発貿易有限公司 本社事務所：中国浙江省平湖市 天津営業所：中国（直轄）天津市",
+    "url": "https://www.tohatsu-springs.com/company/outline.php",
+    "pass": 1
+   },
+   {
+    "label": "本社事務所",
+    "value": "中国浙江省平湖市",
+    "url": "https://www.tohatsu-springs.com/company/outline.php",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "中国工場",
+    "value": "中国浙江省平湖市",
+    "url": "https://www.tohatsu-springs.com/company/outline.php",
+    "pass": 1
+   },
+   {
+    "label": "天津営業所",
+    "value": "中国（直轄）天津市",
+    "url": "https://www.tohatsu-springs.com/company/outline.php",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "その中でお客様のニーズにお応えできる製品やばねの販売に関するノウハウを活かせる商品を知ることができました",
+    "url": "https://www.tohatsu-springs.com/product/",
+    "pass": 1
+   },
+   {
+    "quote": "そこで、お客様のニーズにお応えできる製品の提案やばね以外の商品の販売協力を行うことにいたしました",
+    "url": "https://www.tohatsu-springs.com/product/",
+    "pass": 1
+   },
+   {
+    "quote": "コンパウンド加工製品の自動取り出し機の効果は絶大です",
+    "url": "https://www.tohatsu-springs.com/product/",
+    "pass": 1
+   },
+   {
+    "quote": "それらの活動は、良い製品をつくることはもちろん、より良いサービスを提供するためのシステムの一環です",
+    "url": "https://www.tohatsu-springs.com/company/iso.php",
+    "pass": 1
+   },
+   {
+    "quote": "企業理念である「新しい価値の創造」の精神で、ばねの創造を通じて、「お客様に満足と感動」を持っていただける製品を",
+    "url": "https://www.tohatsu-springs.com/company/iso.php",
+    "pass": 1
+   },
+   {
+    "quote": "規格表ダウンロード | 製品情報 | 株式会社東京発条製作所",
+    "url": "https://www.tohatsu-springs.com/product/download.php",
+    "pass": 1
+   },
+   {
+    "quote": "オートキャッチャー | 製品情報 | 株式会社東京発条製作所",
+    "url": "https://www.tohatsu-springs.com/product/?page_id=245",
+    "pass": 1
+   },
+   {
+    "quote": "防振ダンパースプリング | 製品情報 | 株式会社東京発条製作所",
+    "url": "https://www.tohatsu-springs.com/product/?page_id=328",
+    "pass": 1
+   },
+   {
+    "quote": "従来、別途に減衰ダンパーを設ける必要がありましたが、本製品のみで置き換えができます",
+    "url": "https://www.tohatsu-springs.com/product/?page_id=328",
+    "pass": 1
+   },
+   {
+    "quote": "荷重特性は標準品とほぼ変わらないためカタログから選定頂き、粘弾性体を追加工する製品となります",
+    "url": "https://www.tohatsu-springs.com/product/?page_id=328",
+    "pass": 1
+   },
+   {
+    "quote": "基本的なミッションは、お客様や市場のニーズにおける問題を解決するばねを提案し、お客様の製品や製造ラインの質を向上させることです",
+    "url": "https://www.tohatsu-springs.com/company/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "そのミッションを達成させるためには、市場の背景、製品の情報、様々な技術、時間などといった要素を的確にお聞きすることが重要なポイントです",
+    "url": "https://www.tohatsu-springs.com/company/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "ご希望する製品が特殊な形状をしている場合でも製作できる可能性を検討します",
+    "url": "https://www.tohatsu-springs.com/madeintohatsu/preproduction.php",
+    "pass": 1
+   },
+   {
+    "quote": "検討した製品は試作として成形し確認ができます",
+    "url": "https://www.tohatsu-springs.com/madeintohatsu/preproduction.php",
+    "pass": 1
+   },
+   {
+    "quote": "希望するばねが見つからない」と諦めていた製品・企画はありませんか？",
+    "url": "https://www.tohatsu-springs.com/madeintohatsu/preproduction.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(35)",
+    "url": "https://mono.ipros.com/company/detail/405651/",
+    "pass": 3
+   },
+   {
+    "quote": "様々な分野・業界からご相談を受け、製品化を遂げています",
+    "url": "https://mono.ipros.com/company/detail/405651/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (35)",
+    "url": "https://mono.ipros.com/company/detail/405651/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "樹脂ガイドはばね本来の寿命を維持するために開発標準化しました",
+    "url": "https://www.tohatsu-springs.com/product/",
+    "pass": 1
+   },
+   {
+    "quote": "強力ばね、樹脂ガイド、ISO STANDARD、高たわみ用強力ばね、強力ばね",
+    "url": "https://www.tohatsu-springs.com/company/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂ガイドはばね本来の寿命を維持するために開発標準化しました",
+    "url": "https://mono.ipros.com/company/detail/405651/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "ばねの試作や量産、コンパクト化したい、寿命を延ばしたい、耐熱性を上げたい、長尺ものなど、様々なご相談に応じています",
+    "url": "https://www.tohatsu-springs.com/product/",
+    "pass": 1
+   },
+   {
+    "quote": "「強力ばね」を筆頭とする規格品をはじめ、お客様の希望値による特注ばねの設計、製造、販売を中心に、新たな “ばね” に挑戦し続けています",
+    "url": "https://www.tohatsu-springs.com/company/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "試作品製造 | 東発のばね | 株式会社東京発条製作所",
+    "url": "https://www.tohatsu-springs.com/madeintohatsu/preproduction.php",
+    "pass": 1
+   },
+   {
+    "quote": "検討した製品は試作として成形し確認ができます",
+    "url": "https://www.tohatsu-springs.com/madeintohatsu/preproduction.php",
+    "pass": 1
+   },
+   {
+    "quote": "１個などの小ロットや試作品、量産品",
+    "url": "https://www.tohatsu-springs.com/madeintohatsu/preproduction.php",
+    "pass": 1
+   },
+   {
+    "quote": "設計から試作品づくり、納品からアフターフォローまで東発のばねは 活躍する分野を広げて、お客様のニーズに合った提案を致します",
+    "url": "https://mono.ipros.com/company/detail/405651/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "SAMJIN INTERNATIONAL CO.",
+    "url": "https://www.tohatsu-springs.com/company/international.php",
+    "pass": 1
+   },
+   {
+    "quote": "STAMPING MASTERS ENTERPRISE CO.,LTD.",
+    "url": "https://www.tohatsu-springs.com/company/international.php",
+    "pass": 1
+   },
+   {
+    "quote": "Taman Permata Indah ll Blok,Z1/1OB/1OC (BLK BANK DANAMON) Jakarta 14450",
+    "url": "https://www.tohatsu-springs.com/company/international.php",
+    "pass": 1
+   },
+   {
+    "quote": "46/22 Moo 4, Soi Thakham 7 Rama 2 Road,Thakham Bangkhuntien Bangkok 10150 Thailand",
+    "url": "https://www.tohatsu-springs.com/company/international.php",
+    "pass": 1
+   },
+   {
+    "quote": "United States of America",
+    "url": "https://www.tohatsu-springs.com/company/international.php",
+    "pass": 1
+   },
+   {
+    "quote": "HONESTON AMERICA CORPORATION",
+    "url": "https://www.tohatsu-springs.com/company/international.php",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-mail：cuitao@tohatsu-springs.com",
+    "url": "https://www.tohatsu-springs.com/company/international.php",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail: info@tohatsu.com.tw",
+    "url": "https://www.tohatsu-springs.com/company/international.php",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail: mailto:sales@modic.co.th",
+    "url": "https://www.tohatsu-springs.com/company/international.php",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail:xlr@airtelmail.in",
+    "url": "https://www.tohatsu-springs.com/company/international.php",
+    "pass": 1
+   },
+   {
+    "quote": "TEL:(61)-2-9560-7566 E-mail:roblan@roblan.com.au",
+    "url": "https://www.tohatsu-springs.com/company/international.php",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail: info@sarltsf.fr",
+    "url": "https://www.tohatsu-springs.com/company/international.php",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail: info@sankyo-oilless.com",
+    "url": "https://www.tohatsu-springs.com/company/international.php",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "プレス機や金型のサイズに合わせて全4機種をご用意しております",
+    "url": "https://www.tohatsu-springs.com/product/?page_id=245",
+    "pass": 1
+   },
+   {
+    "quote": "●トレースライド量：200㎜ ●金型寸法目安：100Ｘ100㎜",
+    "url": "https://www.tohatsu-springs.com/product/?page_id=245",
+    "pass": 1
+   },
+   {
+    "quote": "●トレースライド量：300㎜ ●金型寸法目安：200Ｘ200㎜",
+    "url": "https://www.tohatsu-springs.com/product/?page_id=245",
+    "pass": 1
+   },
+   {
+    "quote": "●トレースライド量：400㎜ ●金型寸法目安：300Ｘ300㎜",
+    "url": "https://www.tohatsu-springs.com/product/?page_id=245",
+    "pass": 1
+   },
+   {
+    "quote": "●トレースライド量：500㎜ ●金型寸法目安：400Ｘ400㎜",
+    "url": "https://www.tohatsu-springs.com/product/?page_id=245",
+    "pass": 1
+   },
+   {
+    "quote": "LR・MR 丸線コイルばね、Jスプリング、S・w・i・f・t（自動車用サスペンションスプリング）",
+    "url": "https://www.tohatsu-springs.com/company/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "搬送用スパイラル、耐熱ばね、自動車用サスペンションスプリング",
+    "url": "https://www.tohatsu-springs.com/company/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型用コイルばねのJIS原案作成委員会に参加",
+    "url": "https://www.tohatsu-springs.com/company/history.php",
+    "pass": 1
+   },
+   {
+    "quote": "規格品「S・w・i・f・t（自動車用サスペンションスプリング）」を発売",
+    "url": "https://www.tohatsu-springs.com/company/history.php",
+    "pass": 1
+   },
+   {
+    "quote": "規格品「SPORT MACH（自動車用サスペンションスプリング）」を発売",
+    "url": "https://www.tohatsu-springs.com/company/history.php",
+    "pass": 1
+   },
+   {
+    "quote": "新しい材料や加工治具、熱処理や表面処理などを検討し、お客様のニーズに添えるように熟慮します",
+    "url": "https://www.tohatsu-springs.com/madeintohatsu/preproduction.php",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型、モールド型用｢東発の強力ばね｣規格品、冷間コイルばね、熱間 コイルばね、薄板ばね、チップコンベア用スパイラル、サスペンションスプ リング製作販売",
+    "url": "https://mono.ipros.com/company/detail/405651/",
+    "pass": 3
+   },
+   {
+    "quote": "防振装置 風力発電所 半導体製造装置 各種金型 エスカレーター 飼料搬送 コークス炉",
+    "url": "https://mono.ipros.com/company/detail/405651/",
+    "pass": 3
+   },
+   {
+    "quote": "柔道場用床下設備 シールドマシン プレス機 ロボットアーム 印刷機械",
+    "url": "https://mono.ipros.com/company/detail/405651/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.tohatsu-springs.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/company/international.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/madeintohatsu/solution.php?id=5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/company/iso.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/product/download.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/company/domestic.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/product/?page_id=245",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/product/?page_id=328",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/company/business.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/company/outline.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/company/history.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/madeintohatsu/preproduction.php",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.tohatsu-springs.com/pdf/TF.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/pdf/TL.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/pdf/TM.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/pdf/TH.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/pdf/TB.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/pdf/TR.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/pdf/TY.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/pdf/TU.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/product/wp-content/uploads/2025/05/dbe10ff3955e4fbb7b4da12147cf33ab-180x135.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/product/wp-content/uploads/2023/11/AC200H-180x124.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/product/wp-content/uploads/2014/11/PATAGUN-180x67.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/product/wp-content/uploads/2014/12/ncs-180x86.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/product/wp-content/uploads/2023/11/AC200H.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/product/wp-content/uploads/2023/11/AC300H.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/product/wp-content/uploads/2023/11/AC400H.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/product/wp-content/uploads/2023/11/AC500H.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/product/wp-content/uploads/2023/03/d13817d1faf2016872ea9eae001f18d6-400x195.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/product/wp-content/uploads/2023/03/aa26426f95aa140606a73e229d708bfe-400x221.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/product/wp-content/uploads/2023/03/1-400x82.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tohatsu-springs.com/product/wp-content/uploads/2023/03/2JPG-400x82.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/405651/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tohatsu-springs.com/madeintohatsu/preproduction.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/405651/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pio-ota.jp/techno-plaza/blog/exhibition/techno-frontier-tohatsu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/405651/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toho-hatujyo.com/company",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "東京発条製作所 工場/静岡営業所 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/405651/",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://tohatsu-springs.com/madeintohatsu/preproduction.php",
+    "https://metoree.com/companies/21209/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=5396",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://www.hotty.co.jp/product/shasyutsuseikei/",
+    "https://www.zen.co.jp/area/kanto/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "東京発条製作所 工場/静岡営業所 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/405651/",
+    "https://www.tohatsu-springs.com/company/outline.php",
+    "https://www.pio-ota.jp/techno-plaza/blog/exhibition/techno-frontier-tohatsu/",
+    "https://toho-hatujyo.com/company",
+    "https://metoree.com/companies/21209/",
+    "https://www.jdmia.or.jp/srvchg/search/member.php?C_ID=241",
+    "https://www.nhkspg.co.jp/company/map",
+    "https://wagasyade-saiyo.jp/tohatsu-springs/recruitment/detail/4205496/",
+    "https://compalyze.co.jp/company/3010801007900",
+    "https://en.m.wikipedia.org/wiki/United_States_Postal_Service"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 29
+  },
+  {
+   "query": "東京発条製作所 工場/静岡営業所 お問い合わせ メール",
+   "results": [
+    "https://mono.ipros.com/company/detail/405651/",
+    "https://www.tohatsu-springs.com/quotation/extension.php",
+    "https://toho-hatujyo.com/company",
+    "https://www.nhkspg.co.jp/company/map",
+    "https://www.taiyo-spring.co.jp/company/network.html",
+    "https://www.nippan-inc.co.jp/company-jigyo",
+    "https://job.atimes.co.jp/shizuoka/ad/tys/0041903645",
+    "https://www.jdmia.or.jp/srvchg/search/member.php?C_ID=241",
+    "https://www.koyou.pref.shizuoka.jp/employment/detail/1827",
+    "https://www.theguardian.com/sport/2026/mar/05/india-hold-off-brave-england-and-briliant-bethell-to-reach-t20-world-cup-final"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:note.com 東京発条製作所 工場/静岡営業所",
+   "results": [
+    "https://note.com/clipcorporation/n/n1c9bfdb464b5",
+    "https://note.com/happy_hebe580/n/n8b8943f5ffe5",
+    "https://note.com/novel_wren92/n/n2ad5499763a8",
+    "https://github.com/DoctorMcKay/node-steamcommunity",
+    "https://github.com/qingdog/Steamcommunity_302",
+    "https://github.com/DoctorMcKay/node-steam-user",
+    "https://gist.github.com/Larkenx/3d9b8ff0eda68c43ee6edfd176c06172",
+    "https://gist.github.com/zekesonxx/bb2e417952a1504707aa",
+    "https://github.com/TechnologicNick/SteamChangePreview",
+    "https://github.com/Zetrith/Prepatcher"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:x.com 東京発条製作所 工場/静岡営業所",
+   "results": [
+    "https://www.reddit.com/r/shitposting/comments/mw2jeg/_/",
+    "https://www.reddit.com/r/nosurf/comments/18xdj3w/im_about_to_give_in_and_download_tiktok_is_it_all/",
+    "https://www.reddit.com/r/tiktokthots/comments/zlgd1p/tiktok_baddie/",
+    "https://www.reddit.com/r/TikTok/comments/15te1np/discord_audio_while_streaming_on_tik_tok_live/",
+    "https://www.reddit.com/r/obs/comments/1ajdcig/i_need_a_stream_key_for_tiktok_to_plug_into_obs/",
+    "https://www.zhihu.com/question/398565359",
+    "https://www.zhihu.com/question/388374181",
+    "https://www.reddit.com/r/recoil_tiktok/about/",
+    "https://www.reddit.com/r/VideoEditing/comments/zxbzk8/quality_loss_when_uploading_to_tiktok/",
+    "https://www.reddit.com/user/RedGIFsOfficial/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com 東京発条製作所 工場/静岡営業所",
+   "results": [
+    "https://jp.linkedin.com/in/hiroki-nonoyama-b94450200",
+    "https://jp.linkedin.com/in/katsunori-doi-52a7111ab",
+    "https://www.mundodeportivo.com/futbol/real-sociedad/20260615/1004195126/atletico-ofrece-lenglet-real.html",
+    "https://www.mundodeportivo.com/futbol/fichajes/20260203/1002613914/mercado-fichajes-invierno-directo-ultima-hora-movimientos-real-madrid-fc-barcelona-atletico-vivo.html",
+    "https://www.mundodeportivo.com/futbol/atletico-madrid",
+    "https://www.mundodeportivo.com/",
+    "https://www.mundodeportivo.com/futbol/athletic-bilbao",
+    "https://www.mundodeportivo.com/futbol/atletico-madrid/club",
+    "https://www.mundodeportivo.com/futbol/atletico-madrid/cantera",
+    "https://www.mundodeportivo.com/videos/atletico-madrid"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:facebook.com 東京発条製作所 工場/静岡営業所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "東京発条製作所 工場/静岡営業所 note 社長",
+   "results": [
+    "https://mono.ipros.com/company/detail/405651/",
+    "https://www.tohatsu-springs.com/company/outline.php",
+    "https://www.pio-ota.jp/techno-plaza/blog/exhibition/techno-frontier-tohatsu/",
+    "https://metoree.com/companies/21209/",
+    "https://note.com/factory_lab_jp/archives",
+    "https://www.jdmia.or.jp/srvchg/search/member.php?C_ID=241",
+    "https://jp.indeed.com/q-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%9D%B1%E4%BA%AC%E7%99%BA%E6%9D%A1%E8%A3%BD%E4%BD%9C%E6%89%80-l-%E9%9D%99%E5%B2%A1%E7%9C%8C-%E9%A7%BF%E6%9D%B1%E9%83%A1-%E9%95%B7%E6%B3%89%E7%94%BA-%E9%95%B7%E6%B3%89%E3%81%AA%E3%82%81%E3%82%8A%E9%A7%85-%E6%B1%82%E4%BA%BA.html",
+    "http://shonan-sp.com/",
+    "https://wagasyade-saiyo.jp/tohatsu-springs/",
+    "https://play.google.com/store/apps/details?id=com.einnovation.temu&hl=es"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 29
+  },
+  {
+   "query": "東京発条製作所 工場/静岡営業所 X 投稿",
+   "results": [
+    "https://mono.ipros.com/company/detail/405651/",
+    "https://www.tohatsu-springs.com/company/outline.php",
+    "https://www.pio-ota.jp/techno-plaza/blog/exhibition/techno-frontier-tohatsu/",
+    "https://x.com/KOITO_PR_JP",
+    "https://wagasyade-saiyo.jp/tohatsu-springs/recruitment/detail/4205496/",
+    "https://www.jdmia.or.jp/srvchg/search/member.php?C_ID=241",
+    "https://www.youtube.com/watch?v=wKa2YGYtxsk",
+    "https://www.facebook.com/220335601454246/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=5396"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式15頁／PDF・画像20件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式15頁／PDF・画像20件／外部7頁・検索9回）"
+ }
+}

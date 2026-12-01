@@ -1,0 +1,1428 @@
+{
+ "name": "株式会社いけうち（霧のいけうち）",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T04:38:29.406574+00:00",
+ "official_url": "https://www.dry-fog.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社住所",
+    "value": "〒550-0011　日本　大阪府大阪市西区阿波座1-15-15第一協業ビル",
+    "url": "https://www.dry-fog.com/jp/corporate/outline/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒550-0011 大阪府大阪市西区阿波座1-15-15第一協業ビル",
+    "url": "https://www.atengineer.com/pr/dry-fog/company",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表Mail",
+    "value": "mist@kirinoikeuchi.co.jp",
+    "url": "https://www.dry-fog.com/jp/corporate/outline/",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役",
+    "value": "岩村 高治",
+    "url": "https://www.dry-fog.com/jp/corporate/outline/",
+    "pass": 1
+   },
+   {
+    "label": "取締役 執行役員社長",
+    "value": "中井 志郎",
+    "url": "https://www.dry-fog.com/jp/corporate/outline/",
+    "pass": 1
+   },
+   {
+    "label": "代表",
+    "value": "+1-513-942-3060 – sales@ikeuchi.us",
+    "url": "https://www.dry-fog.com/jp/corporate/location/",
+    "pass": 1
+   },
+   {
+    "label": "代表",
+    "value": "+86-21-6140-9731 – mist@kirinoikeuchi.com 中国語、日本語（内線:220）",
+    "url": "https://www.dry-fog.com/jp/corporate/location/",
+    "pass": 1
+   },
+   {
+    "label": "代表",
+    "value": "+86-22-2320-1676 – mist@kirinoikeuchi.com 中国語、日本語",
+    "url": "https://www.dry-fog.com/jp/corporate/location/",
+    "pass": 1
+   },
+   {
+    "label": "代表",
+    "value": "+86-755-8525-2221 – mist@kirinoikeuchi.com 中国語、日本語",
+    "url": "https://www.dry-fog.com/jp/corporate/location/",
+    "pass": 1
+   },
+   {
+    "label": "代表",
+    "value": "+86-27-8558-8299 – mist@kirinoikeuchi.com 中国語、日本語",
+    "url": "https://www.dry-fog.com/jp/corporate/location/",
+    "pass": 1
+   },
+   {
+    "label": "代表",
+    "value": "+62-21-8938-4201 – marketing@ikeuchi.id japanese@ikeuchi.id インドネシア語、 英語、日本語",
+    "url": "https://www.dry-fog.com/jp/corporate/location/",
+    "pass": 1
+   },
+   {
+    "label": "代表",
+    "value": "+66-2348-3801 +66-2348-3802 thai@ikeuchi.co.th タイ語、英語、日本語",
+    "url": "https://www.dry-fog.com/jp/corporate/location/",
+    "pass": 1
+   },
+   {
+    "label": "代表",
+    "value": "+31-20-820-2175 – info@ikeuchi.eu",
+    "url": "https://www.dry-fog.com/jp/corporate/location/",
+    "pass": 1
+   },
+   {
+    "label": "代表",
+    "value": "+91-124-4918215 – p-dhara@kirinoikeuchi.co.jp 英語、ヒンディー語",
+    "url": "https://www.dry-fog.com/jp/corporate/location/",
+    "pass": 1
+   },
+   {
+    "label": "代表者名",
+    "value": "代表取締役　岩村 高治",
+    "url": "https://www.atengineer.com/pr/dry-fog/company",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "産業用スプレーノズル・工業用加湿器ならびに応用機器・システムの製造販売および輸出入",
+    "url": "https://www.dry-fog.com/jp/corporate/outline/",
+    "pass": 1
+   },
+   {
+    "label": "適格請求書発行事業者登録番号",
+    "value": "T5120001041225",
+    "url": "https://www.dry-fog.com/jp/corporate/outline/",
+    "pass": 1
+   },
+   {
+    "label": "執行役員ノズル事業部長",
+    "value": "宮川 勝",
+    "url": "https://www.dry-fog.com/jp/corporate/outline/",
+    "pass": 1
+   },
+   {
+    "label": "ノズル事業部",
+    "value": "06-6538-1086 06-6538-4021 mist@kirinoikeuchi.co.jp 日本語",
+    "url": "https://www.dry-fog.com/jp/corporate/location/",
+    "pass": 1
+   },
+   {
+    "label": "空調事業部",
+    "value": "06-6538-1277 06-6538-4023",
+    "url": "https://www.dry-fog.com/jp/corporate/location/",
+    "pass": 1
+   },
+   {
+    "label": "アグロ事業部",
+    "value": "06-7655-9384 06-6538-4021",
+    "url": "https://www.dry-fog.com/jp/corporate/location/",
+    "pass": 1
+   },
+   {
+    "label": "海外事業部",
+    "value": "06-6538-4015 06-6538-4022 overseas@kirinoikeuchi.co.jp 日本語、英語",
+    "url": "https://www.dry-fog.com/jp/corporate/location/",
+    "pass": 1
+   },
+   {
+    "label": "ノズル事業部",
+    "value": "03-6400-1970 03-3452-6151 mist@kirinoikeuchi.co.jp 日本語",
+    "url": "https://www.dry-fog.com/jp/corporate/location/",
+    "pass": 1
+   },
+   {
+    "label": "空調事業部",
+    "value": "03-6400-1973 03-3452-6155",
+    "url": "https://www.dry-fog.com/jp/corporate/location/",
+    "pass": 1
+   },
+   {
+    "label": "アグロ事業部",
+    "value": "03-6400-1978 03-3452-6155",
+    "url": "https://www.dry-fog.com/jp/corporate/location/",
+    "pass": 1
+   },
+   {
+    "label": "ノズル事業部",
+    "value": "048-621-1571 048-622-9261 mist@kirinoikeuchi.co.jp 日本語",
+    "url": "https://www.dry-fog.com/jp/corporate/location/",
+    "pass": 1
+   },
+   {
+    "label": "ノズル事業部",
+    "value": "045-313-1637 045-313-1910 mist@kirinoikeuchi.co.jp 日本語",
+    "url": "https://www.dry-fog.com/jp/corporate/location/",
+    "pass": 1
+   },
+   {
+    "label": "ノズル事業部",
+    "value": "052-709-3579 052-709-3585 mist@kirinoikeuchi.co.jp 日本語",
+    "url": "https://www.dry-fog.com/jp/corporate/location/",
+    "pass": 1
+   },
+   {
+    "label": "ノズル事業部",
+    "value": "082-263-3987 082-263-8176 mist@kirinoikeuchi.co.jp 日本語",
+    "url": "https://www.dry-fog.com/jp/corporate/location/",
+    "pass": 1
+   },
+   {
+    "label": "ノズル事業部",
+    "value": "092-482-0090 092-482-0058 mist@kirinoikeuchi.co.jp 日本語",
+    "url": "https://www.dry-fog.com/jp/corporate/location/",
+    "pass": 1
+   },
+   {
+    "label": "アグロ事業部",
+    "value": "050-5784-3337",
+    "url": "https://www.dry-fog.com/jp/corporate/location/",
+    "pass": 1
+   },
+   {
+    "label": "ノズル事業部",
+    "value": "022-716-8655 022-265-3666 mist@kirinoikeuchi.co.jp 日本語",
+    "url": "https://www.dry-fog.com/jp/corporate/location/",
+    "pass": 1
+   },
+   {
+    "label": "アグロ事業部",
+    "value": "099-250-5091 099-250-5092 mist@kirinoikeuchi.co.jp 日本語",
+    "url": "https://www.dry-fog.com/jp/corporate/location/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "製造拠点",
+    "value": "西脇市堀工場 西脇市上比延工場 呉工場 ハノイ工場",
+    "url": "https://www.dry-fog.com/jp/corporate/outline/",
+    "pass": 1
+   },
+   {
+    "label": "グループ会社",
+    "value": "IKEUCHI (SHANGHAI) CO., LTD. IKEUCHI USA, INC. IKEUCHI EUROPE B.V. PT. IKEUCHI INDONESIA SIAM IKEUCHI CO., LTD. IKEUCHI VIETNAM CO., LTD. IKEUCHI TAIWAN CO., LTD.",
+    "url": "https://www.dry-fog.com/jp/corporate/outline/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "600名（グループ全体）",
+    "url": "https://www.dry-fog.com/jp/corporate/outline/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "テスト用製品の無料貸し出しサービスを行っています",
+    "url": "https://www.dry-fog.com/jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ミスト冷房製品を快適に長くご使用いただくために",
+    "url": "https://www.dry-fog.com/jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ソリューションシステムはスプレーノズルと付帯設備（制御機器、温湿度センサー、ポンプなど）を適切に組み合わせ、自動制御運転を可能にしたパッケージ製品です",
+    "url": "https://www.dry-fog.com/jp/",
+    "pass": 1
+   },
+   {
+    "quote": "霧のいけうちが扱う各種製品に関する資料をご確認いただけます",
+    "url": "https://www.dry-fog.com/jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のご要望に応えるため数多くの製品をご用意しております",
+    "url": "https://www.dry-fog.com/jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "主材料とは、複数パーツから構成される製品の場合に製品に占める割合が最も高い材質を指します",
+    "url": "https://www.dry-fog.com/jp/cat_product/discontinued/",
+    "pass": 1
+   },
+   {
+    "quote": "供給エアー種類とは、製品シリーズごとに設定されている適切な供給エアー（使用するエアー）種類を指します",
+    "url": "https://www.dry-fog.com/jp/cat_product/discontinued/",
+    "pass": 1
+   },
+   {
+    "quote": "金型/製品冷却・吸気冷却 | 製品一覧 | フォグエンジニア霧のいけうち",
+    "url": "https://www.dry-fog.com/jp/product-info/usage_07/",
+    "pass": 1
+   },
+   {
+    "quote": "ドライフォグやセミドライフォグ®を噴霧し、ダイカスト製品や鋳造製品、塗装品や樹脂成型品を濡らさず、均一に素早く効率的に冷却することが可能",
+    "url": "https://www.dry-fog.com/jp/product-info/usage_07/",
+    "pass": 1
+   },
+   {
+    "quote": "食品加工 | 製品一覧 | フォグエンジニア霧のいけうち",
+    "url": "https://www.dry-fog.com/jp/product-info/industry_02/",
+    "pass": 1
+   },
+   {
+    "quote": "また標準仕様の製品を使用するのではなく、お客さま要望に対応した特注製品の開発を行いご提供することもあります",
+    "url": "https://www.dry-fog.com/jp/business/nozzle/",
+    "pass": 1
+   },
+   {
+    "quote": "加湿事業というとわかりにくいかも知れませんが、ものづくりの現場では湿度環境と製造製品の歩留まりや品質などが密接に関係しており、私たちは湿度をその現場に最適な状態まで加湿・維持して各種トラブルが発生しない環境を構築することを目的としています",
+    "url": "https://www.dry-fog.com/jp/business/air-conditioning/",
+    "pass": 1
+   },
+   {
+    "quote": "またユーザーの課題に触れ、ドライフォグ加湿システムを実際のフィールドで運用していく中で、製品の強みや弱み、ユーザーの抱える真の課題など見えてきたものが沢山あります",
+    "url": "https://www.dry-fog.com/jp/business/air-conditioning/",
+    "pass": 1
+   },
+   {
+    "quote": "こうして得た知見やノウハウをユーザーや製品開発にフィードバックすることで、ドライフォグ加湿システムはより高度に、使いやすく便利な加湿方法として現在世界88カ国で広く使用されるようになっています",
+    "url": "https://www.dry-fog.com/jp/business/air-conditioning/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちのドライフォグを活用することで、製品の品質向上と不良率低下だけでなく、製造コストや環境負荷も低減することが可能となります",
+    "url": "https://www.dry-fog.com/jp/business/air-conditioning/",
+    "pass": 1
+   },
+   {
+    "quote": "ある農業機器メーカー様から「現在農薬散布をしているノズルは摩耗により寿命が短い」というお話を伺ったことから、耐摩耗性に優れたセラミック製スプレーノズルを開発し、私たち最初の製品としてご提供したのが出発点です",
+    "url": "https://www.dry-fog.com/jp/business/agro/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちが開発した製品はすでに多くのフィールドで利用されており、そこから得られた評価とフィードバックをもとに、より良い製品作り、施設園芸や農業の未来作りが出来るよう取り組んでいきます",
+    "url": "https://www.dry-fog.com/jp/business/agro/",
+    "pass": 1
+   },
+   {
+    "quote": "1980年代には細霧冷房装置用のスプレーノズルを開発し（KBシリーズ、現在も同分野に販売されるロングセラー製品です）、その後も車輌消毒用システムや対人消毒システム、屋根散水装置などさまざまな製品をリリースしました",
+    "url": "https://www.dry-fog.com/jp/business/livestock/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちはこのスプレーノズルが人だけでなく畜産業界にも必要だと考え、水質や粉塵の影響、耐久性やメンテナンス性など畜産業界特有の課題に対応した製品を開発しました",
+    "url": "https://www.dry-fog.com/jp/business/livestock/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の製品へのこだわりに対し、霧へのこだわりをもって応えてきました",
+    "url": "https://www.dry-fog.com/jp/corporate/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "ノズルを中心としたシステム製品として、加湿、冷却、冷房システムは、多くの実績があります",
+    "url": "https://www.dry-fog.com/jp/corporate/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "印刷、電気電子、電力、農畜産、食品、医療など様々な業界で、ユニット製品やシステム製品が活躍しています",
+    "url": "https://www.dry-fog.com/jp/corporate/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちはこの方針を原動力に、独創性の高い製品を開発・製造し、70年以上にわたって社会に提供してきました",
+    "url": "https://www.dry-fog.com/jp/corporate/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "これからもこの精神を大きく掲げ、どこにもない製品、誰もやったことのない事業を進めることで最高の社会貢献を成してまいります",
+    "url": "https://www.dry-fog.com/jp/corporate/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "これを契機として、世界初のセラミックチップ入りのスプレーノズル、しかも精度保証付きという条件もあって、霧のいけうち®の製品は農用のみならず、各種金属製やプラスチック製のノズルも加え、幅広い業界、即ち、鉄鋼・自動車・運輸車両・エレクトロニクス・製紙・印刷・繊維・食品・温室農業・水産・畜産・エネルギー・医療・福祉・景観・公害防止・などなどの各種業界で広く広く世界に貢献しています",
+    "url": "https://www.dry-fog.com/jp/corporate/history/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社への製品やサービスご提案・取材などのご連絡",
+    "url": "https://www.dry-fog.com/jp/corporate/location/",
+    "pass": 1
+   },
+   {
+    "quote": "製品一覧 | フォグエンジニア霧のいけうち",
+    "url": "https://www.dry-fog.com/jp/products-list/",
+    "pass": 1
+   },
+   {
+    "quote": "各種製品やソリューションの導入事例を紹介します",
+    "url": "https://www.dry-fog.com/jp/products-list/",
+    "pass": 1
+   },
+   {
+    "quote": "各種製品やソリューションに関する基礎知識を紹介します",
+    "url": "https://www.dry-fog.com/jp/products-list/",
+    "pass": 1
+   },
+   {
+    "quote": "2流体ノズルを簡単に利用するための各種製品です",
+    "url": "https://www.dry-fog.com/jp/products-list/",
+    "pass": 1
+   },
+   {
+    "quote": "ソリューションシステムはスプレーノズルと付帯設備（制御機器、温湿度センサー、ポンプなど）を適切に組み合わせ、自動制御運転を可能にしたパッケージ製品です",
+    "url": "https://www.dry-fog.com/jp/cat_product/solution_01/",
+    "pass": 1
+   },
+   {
+    "quote": "各種製品やソリューションの導入事例を紹介します",
+    "url": "https://www.dry-fog.com/jp/cat_product/solution_01/",
+    "pass": 1
+   },
+   {
+    "quote": "各種製品やソリューションに関する基礎知識を紹介します",
+    "url": "https://www.dry-fog.com/jp/cat_product/solution_01/",
+    "pass": 1
+   },
+   {
+    "quote": "ソリューションシステムはスプレーノズルと付帯設備（制御機器、温湿度センサー、ポンプなど）を適切に組み合わせ、自動制御運転を可能にしたパッケージ製品です",
+    "url": "https://www.dry-fog.com/jp/cat_product/solution_02/",
+    "pass": 1
+   },
+   {
+    "quote": "各種製品やソリューションの導入事例を紹介します",
+    "url": "https://www.dry-fog.com/jp/cat_product/solution_02/",
+    "pass": 1
+   },
+   {
+    "quote": "各種製品やソリューションに関する基礎知識を紹介します",
+    "url": "https://www.dry-fog.com/jp/cat_product/solution_02/",
+    "pass": 1
+   },
+   {
+    "quote": "ソリューションシステムはスプレーノズルと付帯設備（制御機器、温湿度センサー、ポンプなど）を適切に組み合わせ、自動制御運転を可能にしたパッケージ製品です",
+    "url": "https://www.dry-fog.com/jp/cat_product/solution_03/",
+    "pass": 1
+   },
+   {
+    "quote": "各種製品やソリューションの導入事例を紹介します",
+    "url": "https://www.dry-fog.com/jp/cat_product/solution_03/",
+    "pass": 1
+   },
+   {
+    "quote": "各種製品やソリューションに関する基礎知識を紹介します",
+    "url": "https://www.dry-fog.com/jp/cat_product/solution_03/",
+    "pass": 1
+   },
+   {
+    "quote": "・配管工事が不要、お手軽・安価に設置できるD.I.Y.製品",
+    "url": "https://www.dry-fog.com/jp/cat_product/solution_03/",
+    "pass": 1
+   },
+   {
+    "quote": "ソリューションシステムはスプレーノズルと付帯設備（制御機器、温湿度センサー、ポンプなど）を適切に組み合わせ、自動制御運転を可能にしたパッケージ製品です",
+    "url": "https://www.dry-fog.com/jp/cat_product/solution_04/",
+    "pass": 1
+   },
+   {
+    "quote": "各種製品やソリューションの導入事例を紹介します",
+    "url": "https://www.dry-fog.com/jp/cat_product/solution_04/",
+    "pass": 1
+   },
+   {
+    "quote": "各種製品やソリューションに関する基礎知識を紹介します",
+    "url": "https://www.dry-fog.com/jp/cat_product/solution_04/",
+    "pass": 1
+   },
+   {
+    "quote": "ソリューションシステムはスプレーノズルと付帯設備（制御機器、温湿度センサー、ポンプなど）を適切に組み合わせ、自動制御運転を可能にしたパッケージ製品です",
+    "url": "https://www.dry-fog.com/jp/cat_product/solution_05/",
+    "pass": 1
+   },
+   {
+    "quote": "各種製品やソリューションの導入事例を紹介します",
+    "url": "https://www.dry-fog.com/jp/cat_product/solution_05/",
+    "pass": 1
+   },
+   {
+    "quote": "各種製品やソリューションに関する基礎知識を紹介します",
+    "url": "https://www.dry-fog.com/jp/cat_product/solution_05/",
+    "pass": 1
+   },
+   {
+    "quote": "ソリューションシステムはスプレーノズルと付帯設備（制御機器、温湿度センサー、ポンプなど）を適切に組み合わせ、自動制御運転を可能にしたパッケージ製品です",
+    "url": "https://www.dry-fog.com/jp/cat_product/solution_06/",
+    "pass": 1
+   },
+   {
+    "quote": "各種製品やソリューションの導入事例を紹介します",
+    "url": "https://www.dry-fog.com/jp/cat_product/solution_06/",
+    "pass": 1
+   },
+   {
+    "quote": "各種製品やソリューションに関する基礎知識を紹介します",
+    "url": "https://www.dry-fog.com/jp/cat_product/solution_06/",
+    "pass": 1
+   },
+   {
+    "quote": "ソリューションシステムはスプレーノズルと付帯設備（制御機器、温湿度センサー、ポンプなど）を適切に組み合わせ、自動制御運転を可能にしたパッケージ製品です",
+    "url": "https://www.dry-fog.com/jp/cat_product/solution_07/",
+    "pass": 1
+   },
+   {
+    "quote": "各種製品やソリューションの導入事例を紹介します",
+    "url": "https://www.dry-fog.com/jp/cat_product/solution_07/",
+    "pass": 1
+   },
+   {
+    "quote": "各種製品やソリューションに関する基礎知識を紹介します",
+    "url": "https://www.dry-fog.com/jp/cat_product/solution_07/",
+    "pass": 1
+   },
+   {
+    "quote": "ますます小型化、高機能化する電子製品の生産現場",
+    "url": "https://www.kirinoikeuchi.co.jp/lp/summary/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス（241件）",
+    "url": "https://pr.mono.ipros.com/kirinoikeuchi/",
+    "pass": 3
+   },
+   {
+    "quote": "静電気トラブルを根絶し、製品不良を大幅に改善",
+    "url": "https://www.atengineer.com/pr/dry-fog/company",
+    "pass": 3
+   },
+   {
+    "quote": "ノズル、ポンプ、タンク、配管、架台などをまとめ、設置・導入しやすい形にした製品",
+    "url": "https://www.atengineer.com/pr/dry-fog/company",
+    "pass": 3
+   },
+   {
+    "quote": "システム製品・ユニット製品への組み込みに対応した加湿器本体です",
+    "url": "https://www.atengineer.com/pr/dry-fog/company",
+    "pass": 3
+   },
+   {
+    "quote": "経済産業省の補助金制度において、対象設備として認証登録されている製品もあり、導入にあたりご活用いただくことが可能です",
+    "url": "https://www.atengineer.com/pr/dry-fog/company",
+    "pass": 3
+   },
+   {
+    "quote": "【排水管洗浄】カメラを使えば詰まり抜きの効率爆上がり！カンツールの排水管カメラの性能がエグすぎた！＜最強の4製品を一挙紹介＞",
+    "url": "https://www.youtube.com/watch?v=CcRRtYl0L6c",
+    "pass": 3
+   },
+   {
+    "quote": "製品の仕様・外観・作業手順などは、品質向上のため予告なく変更する場合があります",
+    "url": "https://www.youtube.com/watch?v=CcRRtYl0L6c",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "主材料とは、複数パーツから構成される製品の場合に製品に占める割合が最も高い材質を指します",
+    "url": "https://www.dry-fog.com/jp/cat_product/discontinued/",
+    "pass": 1
+   },
+   {
+    "quote": "ノズルチップ（噴孔部）やストレーナーなどの材質ではありませんのでご注意ください",
+    "url": "https://www.dry-fog.com/jp/cat_product/discontinued/",
+    "pass": 1
+   },
+   {
+    "quote": "ドライフォグやセミドライフォグ®を噴霧し、ダイカスト製品や鋳造製品、塗装品や樹脂成型品を濡らさず、均一に素早く効率的に冷却することが可能",
+    "url": "https://www.dry-fog.com/jp/product-info/usage_07/",
+    "pass": 1
+   },
+   {
+    "quote": "1961年に世界初となるセラミックチップ入りスプレーノズルを開発し、業界で唯一“精度保証”を設けている当社",
+    "url": "https://www.dry-fog.com/jp/business/nozzle/",
+    "pass": 1
+   },
+   {
+    "quote": "ある農業機器メーカー様から「現在農薬散布をしているノズルは摩耗により寿命が短い」というお話を伺ったことから、耐摩耗性に優れたセラミック製スプレーノズルを開発し、私たち最初の製品としてご提供したのが出発点です",
+    "url": "https://www.dry-fog.com/jp/business/agro/",
+    "pass": 1
+   },
+   {
+    "quote": "その取り扱い品の中の一つにセラミック製（磁製）紡糸口金（Ceramic Spinneret）がありました",
+    "url": "https://www.dry-fog.com/jp/corporate/history/",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、この磁製口金の素晴らしい技術を消滅させたくない池内は、苦心惨憺の末、セラミックスプレーノズルの生産に世界で初めて成功し、1961年彼の出身地である広島県呉市に小さな工場を開設しました",
+    "url": "https://www.dry-fog.com/jp/corporate/history/",
+    "pass": 1
+   },
+   {
+    "quote": "当時の農用防除剤は石灰ボルドー液で、スプレーノズルはアッという間に損耗していましたので、新しい耐摩耗性の高いセラミックノズルは大手農薬散布機メーカーに歓喜して受け入れられました",
+    "url": "https://www.dry-fog.com/jp/corporate/history/",
+    "pass": 1
+   },
+   {
+    "quote": "これを契機として、世界初のセラミックチップ入りのスプレーノズル、しかも精度保証付きという条件もあって、霧のいけうち®の製品は農用のみならず、各種金属製やプラスチック製のノズルも加え、幅広い業界、即ち、鉄鋼・自動車・運輸車両・エレクトロニクス・製紙・印刷・繊維・食品・温室農業・水産・畜産・エネルギー・医療・福祉・景観・公害防止・などなどの各種業界で広く広く世界に貢献しています",
+    "url": "https://www.dry-fog.com/jp/corporate/history/",
+    "pass": 1
+   },
+   {
+    "quote": "世界初セラミック製スプレーノズルCERJET®を開発",
+    "url": "https://www.dry-fog.com/jp/corporate/history/",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックと樹脂の一体射出成形ノズルセルティーム®を開発",
+    "url": "https://www.dry-fog.com/jp/corporate/history/",
+    "pass": 1
+   },
+   {
+    "quote": "印刷・電子部品実装・樹脂成形・繊維・食品など、霧のいけうちが手がけた加湿対策の事例集と技術資料です",
+    "url": "https://pr.mono.ipros.com/kirinoikeuchi/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "金型/製品冷却・吸気冷却 | 製品一覧 | フォグエンジニア霧のいけうち",
+    "url": "https://www.dry-fog.com/jp/product-info/usage_07/",
+    "pass": 1
+   },
+   {
+    "quote": "金型形状に合わせて自動スプレー装置を小型ユニット化",
+    "url": "https://www.dry-fog.com/jp/product-info/usage_07/",
+    "pass": 1
+   },
+   {
+    "quote": "将来的には砂漠地帯や宇宙空間などでの作物栽培にも大きく貢献できると考えています",
+    "url": "https://www.dry-fog.com/jp/business/agro/",
+    "pass": 1
+   },
+   {
+    "quote": "また、大学、NPO研究会、JAXA（宇宙航空研究開発機構）、農業参入の企業などと栽培技術や環境制御技術を共同研究し、霧を活用し年間で温湿度制御や飽差制御を行い、周年安定生産の実現と、更なる高収益性を追求しています",
+    "url": "https://www.dry-fog.com/jp/business/agro/",
+    "pass": 1
+   },
+   {
+    "quote": "印刷、電気電子、電力、農畜産、食品、医療など様々な業界で、ユニット製品やシステム製品が活躍しています",
+    "url": "https://www.dry-fog.com/jp/corporate/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "これを契機として、世界初のセラミックチップ入りのスプレーノズル、しかも精度保証付きという条件もあって、霧のいけうち®の製品は農用のみならず、各種金属製やプラスチック製のノズルも加え、幅広い業界、即ち、鉄鋼・自動車・運輸車両・エレクトロニクス・製紙・印刷・繊維・食品・温室農業・水産・畜産・エネルギー・医療・福祉・景観・公害防止・などなどの各種業界で広く広く世界に貢献しています",
+    "url": "https://www.dry-fog.com/jp/corporate/history/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体ウェハー洗浄、プリント基板精密洗浄、ウェットプロセスにおける純水洗浄、現像、エッチング、剥離、研磨剤噴霧",
+    "url": "https://www.kirinoikeuchi.co.jp/lp/summary/",
+    "pass": 3
+   },
+   {
+    "quote": "【医療・製薬】衛生管理、加湿、除菌、クリーンルームの湿度管理",
+    "url": "https://pr.mono.ipros.com/kirinoikeuchi/",
+    "pass": 3
+   },
+   {
+    "quote": "【医療・製薬】衛生管理、加湿、除菌、クリーンルームの湿度管理",
+    "url": "https://www.atengineer.com/pr/dry-fog/company",
+    "pass": 3
+   },
+   {
+    "quote": "研究室から食卓、そして「宇宙」へ",
+    "url": "https://note.com/kobeufood/n/n5d55cc2e46c4",
+    "pass": 3
+   },
+   {
+    "quote": "現在は施設園芸における持続可能な生産技術としての活用だけでなく、将来的には宇宙空間での食料生産も視野に入れ、研究開発が進められています",
+    "url": "https://note.com/kobeufood/n/n5d55cc2e46c4",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "潤滑剤、オイルの少量塗布",
+    "url": "https://www.dry-fog.com/jp/product-info/industry_02/",
+    "pass": 1
+   },
+   {
+    "quote": "また当社標準品や既存のスプレーノズルで対応が困難な案件に対しては、特注対応や、制御稼働を行うスプレーユニットの開発などのご提案も行っています",
+    "url": "https://www.dry-fog.com/jp/business/nozzle/",
+    "pass": 1
+   },
+   {
+    "quote": "また標準仕様の製品を使用するのではなく、お客さま要望に対応した特注製品の開発を行いご提供することもあります",
+    "url": "https://www.dry-fog.com/jp/business/nozzle/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "SIAM IKEUCHI CO., LTD.",
+    "url": "https://www.dry-fog.com/jp/corporate/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "IKEUCHI VIETNAM CO., LTD.",
+    "url": "https://www.dry-fog.com/jp/corporate/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "その取り扱い品の中の一つにセラミック製（磁製）紡糸口金（Ceramic Spinneret）がありました",
+    "url": "https://www.dry-fog.com/jp/corporate/history/",
+    "pass": 1
+   },
+   {
+    "quote": "ベトナム／ハノイ市に工場IKEUCHI VIETNAM CO., LTD.を設立",
+    "url": "https://www.dry-fog.com/jp/corporate/history/",
+    "pass": 1
+   },
+   {
+    "quote": "タイ/バンコクにSIAM IKEUCHI CO., LTD.を設立",
+    "url": "https://www.dry-fog.com/jp/corporate/history/",
+    "pass": 1
+   },
+   {
+    "quote": "SIAM IKEUCHI CO., LTD.",
+    "url": "https://www.dry-fog.com/jp/corporate/location/",
+    "pass": 1
+   },
+   {
+    "quote": "909 Ample Tower Bldg. 8FL, Unit 8/2, 8/3, Debaratana Road, Bangna Nuea, Bangna, Bangkok 10260, Thailand",
+    "url": "https://www.dry-fog.com/jp/corporate/location/",
+    "pass": 1
+   },
+   {
+    "quote": "IKEUCHI VIETNAM CO.,LTD.",
+    "url": "https://www.dry-fog.com/jp/corporate/location/",
+    "pass": 1
+   },
+   {
+    "quote": "K-1, Thang Long Industrial Park, Thien Loc Commune, Hanoi, Vietnam",
+    "url": "https://www.dry-fog.com/jp/corporate/location/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お試し品貸出・レンタルサービス | お問い合わせ | フォグエンジニア霧のいけうち",
+    "url": "https://www.dry-fog.com:443/jp/contact/lending/",
+    "pass": 1
+   },
+   {
+    "quote": "＠engineerにログインしておくと、あなた様のご連絡先は自動的に表示され、お問い合わせ時に便利です",
+    "url": "https://www.atengineer.com/pr/dry-fog/inquiry",
+    "pass": 3
+   },
+   {
+    "quote": "電話番号：0120-997-084（お問い合わせ窓口）",
+    "url": "https://www.youtube.com/watch?v=CcRRtYl0L6c",
+    "pass": 3
+   },
+   {
+    "quote": "メール ：mist@kirinoikeuchi.co.jp",
+    "url": "https://www.youtube.com/watch?v=CcRRtYl0L6c",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "フォグエンジニア 霧のいけうち | 業界や用途ごとのノズル使用例 — スプレーノズルの国内トップメーカー「霧のいけうち」。 洗浄・塗布・散布・消毒・鎮塵用スプレーノズルや、ミスト冷房、静電気対策のための加湿システムをあらゆる業種にご提案します。",
+    "url": "https://www.kirinoikeuchi.co.jp/lp/summary/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社いけうち（霧のいけうち） H. IKEUCHI & CO., LTD. - Powered... — 静電気トラブルは湿度が下がる冬に集中します。 まずは事例集で、同じ悩みを解決した現場をご覧ください。 印刷・電子部品実装・樹脂成形・繊維・食品など、霧のいけうちが手がけた加湿対策の事例集と技術資料です。",
+    "url": "https://pr.mono.ipros.com/kirinoikeuchi/",
+    "pass": 3
+   },
+   {
+    "quote": "【霧のいけうち】のおすすめ人気ランキング - モノタロウ — 2 days ago · MonotaROの取扱商品の中から霧のいけうちに関連するおすすめ商品をピックアップしています。 【83.1万点を当日出荷】【3,500円（税別）以上で配送料無料】モノタロウには、製造業、工事業、自動車整備業の現場で必要な工具、部品、消耗品、文具があります。",
+    "url": "https://www.monotaro.com/k/store/霧のいけうち/",
+    "pass": 3
+   },
+   {
+    "quote": "製品 | フォグエンジニア霧のいけうち — ダクト洗浄ノズル 泡洗浄ノズル ノズルアクセサリー 継手類（液・エアー兼用） 継手類（液） 継手類（エアー） その他アクセサリー 販売終了製品 これまでの多くのお客様とのプロジェクトを通じて培った実績を基に、現場に最適なユニットをご提供しています。",
+    "url": "https://www.dry-fog.com/jp/product/",
+    "pass": 3
+   },
+   {
+    "quote": "製品一覧 | フォグエンジニア霧のいけうち — 福岡会場 ｜ ご希望の日程を調整して開催 噴霧制御 噴霧のための色々な製品を用意しています 2流体スプレーノズルのお手軽噴霧 2流体ノズルを簡単に利用するための各種製品です。 ・間欠スプレー可能 ・配管工事不要 ・エアーと電源のみで稼働 金属材質",
+    "url": "https://www.dry-fog.com/jp/products-list/",
+    "pass": 3
+   },
+   {
+    "quote": "いけうち - Wikipedia — 口金に使用されていたセラミックの技術に着目した池内は、試行錯誤を繰り返した結果、セラミックスプレーノズルの生産に世界で初めて成功し、1961年に出身地である 広島県 呉市 に工場を開設した。",
+    "url": "https://ja.wikipedia.org/wiki/いけうち",
+    "pass": 3
+   },
+   {
+    "quote": "企業概要 | 企業情報 | フォグエンジニア霧のいけうち企業情報 | フォグエンジニア霧のいけうちいけうち - Wikipedia株式会社いけうち - 会社概要企業情報 | いけうち（霧のいけうち） H. IKEUCHI & CO., LTD. - Powe...いけうち（霧のいけうち） H. IKEUCHI & CO., LTD. | 企業情報 | イプ...(株)いけうち (霧のいけうち)の会社概要 | マイナビ2028 — 霧は人々の生活に潤いをあたえてきました。 そのノウハウを活かし、これからは霧の領域にとどまらない革新技術を通して、地域社会、世界、やがては地球全体を豊かにします。 特に、海外での環境問題や食糧問題の解決への貢献に力を入れていきます。 肥沃な土壌を作るのも霧。 また、機織りの技術が川の流域で 発達してきたのは、繊維に必要な 適度な湿り気が得られるからです。 現在では",
+    "url": "https://www.dry-fog.com/jp/corporate/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社いけうち - 会社概要 — 会社概要 株式会社いけうち 企業プロフィール ... 事業概要 産業用スプレーノズルと周辺機器の設計から、システム構築まで、あらゆる業界ニーズに応えるスプレー技術の専門家です。",
+    "url": "https://www.atengineer.com/pr/dry-fog/company",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 | いけうち（霧のいけうち） H. IKEUCHI & CO., LTD. - Powe... — いけうち（霧のいけうち） H. IKEUCHI & CO., LTD. の企業情報や製品・サービス、関連カタログをご紹介。 産業用スプレーノズルと周辺機器の設計から、システム構築まで、あらゆる業界ニーズに応えるスプレー技術の専門家です。",
+    "url": "https://pr.mono.ipros.com/kirinoikeuchi/information/",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 | フォグエンジニア霧のいけうち — 肥沃な土壌を作るのも霧。 また、機織りの技術が川の流域で 発達してきたのは、繊維に必要な 適度な湿り気が得られるからです。 現在では電子機器や印刷の品質向上に、 また地球温暖化や粉塵対策など地球環境の改善に 霧は大きな役割を担っています。",
+    "url": "https://www.dry-fog.com/jp/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | フォグエンジニア霧のいけうち — 図面や写真などの添付ファイルがある場合は、本お問い合わせフォームではなく、下記メールアドレスへ直接お送りください。 メールアドレス： mist@kirinoikeuchi.co.jp ※お客様のご住所・お名前・ご連絡先を必ずご記載ください。",
+    "url": "https://www.dry-fog.com/jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社いけうち - お問い合わせ — メンバー同士の意見交換や情報共有を可能にし、未来を担うソリューションサービスを提供しております。 ＠engineerにログインしておくと、あなた様のご連絡先は自動的に表示され、お問い合わせ時に便利です。 ＠engineerはこんなサイトです ⇒ ＠engineerとは？",
+    "url": "https://www.atengineer.com/pr/dry-fog/inquiry",
+    "pass": 3
+   },
+   {
+    "quote": "【メンテナンス】ノズルチップの目詰まり解消！～AKIMist®“E”～【霧の...フォグエンジニア 霧のいけうち | 業界や用途ごとのノズル使用例なつみ通信 | blog_Blog | 霧のいけうちブログ | スプレーノズルメー...【霧で育てる！】セミドライフォグ®栽培とは？【霧のいけうち】 - You... — Jan 19, 2021 · [お問い合わせはこちらまで] 企業名 ：株式会社いけうち 電話番号：0120-997-084（お問い合わせ窓口） メール ：mist@kirinoikeuchi.co.jp 製品情報： https ... スプレーノズルの国内トップメーカー「霧のいけうち」。 洗浄・塗布・散布・消毒・鎮塵用スプレーノズルや、ミスト冷房、静電気対策のための加湿システムをあらゆる業種にご提案します。 May 27, 2026 · スプレーノズルメーカー「霧のいけうち」（",
+    "url": "https://www.youtube.com/watch?v=CcRRtYl0L6c",
+    "pass": 3
+   },
+   {
+    "quote": "なつみ通信 | blog_Blog | 霧のいけうちブログ | スプレーノズルメー... — May 27, 2026 · スプレーノズルメーカー「霧のいけうち」（株式会社いけうち）のブログです。 スプレーノズルのおもしろ動画やメンテナンス動画、熱中症対策や静電気対策の情報など、ざっくばらんに方法発信します。",
+    "url": "https://www.kirinoikeuchi.co.jp/blog/articles/_back_natsumi.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "いけうちしゅうへい｜note Jul 7, 2025 · いけうちしゅうへい 田舎でデジタル人材として地域おこし協力隊をしたり、小さなエンジニアをしていたり、お米作づくりをしています。 目標は田舎で新たな生き方を見つけて、確立することです。",
+    "url": "https://note.com/honest_fox9234",
+    "pass": 3
+   },
+   {
+    "quote": "【商品紹介】世界初の霧栽培技術。神戸大学×いけうちが創る「霧のトマ... Sep 1, 2026 · 「限られた資源の中でも、安定して作物を育てることはできないか」 そんな問いからスタートし、神戸大学農学部との共同研究によって生まれたのが、世界初の霧栽培技術「IKEUCHIPonics（イケウチポニックス）」です。",
+    "url": "https://note.com/kobeufood/n/n5d55cc2e46c4",
+    "pass": 3
+   },
+   {
+    "quote": "Learning Design Room 5: Golf - Golf is a State of Mind! From ... 今は room.rakuten.co.jp 新装版 ゴルフは気持ち 夢のゴルフ 編 （ニチブンコミックス） いけうち 誠一 | 2017年11月09日頃発売 | アマチュアゴルファーの喜怒哀楽を描き続けて23年以上。 常に人気ナンバ books.rakuten.co.jp It is not a technical book on golf.",
+    "url": "https://note.com/nihongo8/n/n956af2599d26?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【半農×半X 田舎だからできる新たな暮らし方】",
+    "url": "https://note.com/honest_fox9234",
+    "pass": 3
+   },
+   {
+    "quote": "【久米南町の地域おこし協力隊になったきっかけと着任後に分かったこと】",
+    "url": "https://note.com/honest_fox9234",
+    "pass": 3
+   },
+   {
+    "quote": "【地域おこし協力隊として久米南町に来たら人が変わったおはなし】",
+    "url": "https://note.com/honest_fox9234",
+    "pass": 3
+   },
+   {
+    "quote": "【IT活用分野で活動している地域おこし協力隊の将来像】",
+    "url": "https://note.com/honest_fox9234",
+    "pass": 3
+   },
+   {
+    "quote": "【商品紹介】世界初の霧栽培技術。神戸大学×いけうちが創る「霧のトマト」｜神戸大学フードコミュニティ",
+    "url": "https://note.com/kobeufood/n/n5d55cc2e46c4",
+    "pass": 3
+   },
+   {
+    "quote": "【商品紹介】世界初の霧栽培技術。神戸大学×いけうちが創る「霧のトマト」",
+    "url": "https://note.com/kobeufood/n/n5d55cc2e46c4",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、神戸大学マルシェの人気商品「霧のトマト」をご紹介します。",
+    "url": "https://note.com/kobeufood/n/n5d55cc2e46c4",
+    "pass": 3
+   },
+   {
+    "quote": "「霧のトマト」を生み出した、霧のプロフェッショナル",
+    "url": "https://note.com/kobeufood/n/n5d55cc2e46c4",
+    "pass": 3
+   },
+   {
+    "quote": "生産しているのは、大阪市西区に本社を構えるスプレーノズルメーカー「株式会社いけうち」です。近年、農業の現場では、気候変動や水資源の制約、資材価格の高騰など、さまざまな課題への対応が求められています。",
+    "url": "https://note.com/kobeufood/n/n5d55cc2e46c4",
+    "pass": 3
+   },
+   {
+    "quote": "「限られた資源の中でも、安定して作物を育てることはできないか」",
+    "url": "https://note.com/kobeufood/n/n5d55cc2e46c4",
+    "pass": 3
+   },
+   {
+    "quote": "そんな問いからスタートし、神戸大学農学部との共同研究によって生まれたのが、世界初の霧栽培技術「IKEUCHIPonics（イケウチポニックス）」です。",
+    "url": "https://note.com/kobeufood/n/n5d55cc2e46c4",
+    "pass": 3
+   },
+   {
+    "quote": "この技術は、養液を特殊なノズルで微細な霧（ミスト）に変え、植物の根へ直接届ける栽培方法です。",
+    "url": "https://note.com/kobeufood/n/n5d55cc2e46c4",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "霧のいけうち【公式】 on X: \"ワハハ！ き～り～のことなら、いけうち... 🌫️霧のいけうちのミストが ⬅️ある時〜 ない時〜 ️ JR河内永和駅前 霧のいけうちのミスト2026 今年も涼ませてくれました！ 携帯片手に歩いても画面は曇らず、流石です😆🙌",
+    "url": "https://x.com/Kirino_Ikeuchi/status/2093211314227487016",
+    "pass": 3
+   },
+   {
+    "quote": "霧のいけうちx畜産 (@Kirinoikeuchic1) / X 霧を販売する会社の畜産チーム #フォグエンジニア #霧のいけうち #ミスト装置 #暑熱対策 #霧で世の中を笑顔に #アニマルウェルフェア 霧の技術 x 畜産 の可能性を日々追求！",
+    "url": "https://x.com/kirinoikeuchic1",
+    "pass": 3
+   },
+   {
+    "quote": "霧のいけうち＠空調事業部 (@IKEUCHI_Humid) / Posts / X 霧のソリューション企業「霧のいけうち」の空調加湿チームです。 ”濡れない霧”ドライフォグを用いた加湿システムを、国内外多数の実績から培われた加湿のノウハウを活かして省エネ加湿をご提案しております。",
+    "url": "https://x.com/IKEUCHI_Humid",
+    "pass": 3
+   },
+   {
+    "quote": "片岡アキ@霧のいけうち広報チーム (@IKEUCHI_Mist_PR) / X ノズルと霧のソリューション企業「霧のいけうち」販促係長／世の中のミストは大体弊社／業務の悩みを共有したい／週末は@六甲山・金剛山・比良山界隈で登山だったけれど最近暑すぎて夏の低山はもう無理な模様",
+    "url": "https://x.com/IKEUCHI_Mist_PR",
+    "pass": 3
+   },
+   {
+    "quote": "霧のいけうち【公式】 on X: \"ワハハ！ き～り～のことなら、いけうち... Aug 28, 2026 · 🌫️霧のいけうちのミストが ⬅️ある時〜 ない時〜 ️ JR河内永和駅前 霧のいけうちのミスト2026 今年も涼ませてくれました！ 携帯片手に歩いても画面は曇らず、流石です😆🙌",
+    "url": "https://x.com/Kirino_Ikeuchi/status/2093211314227487016",
+    "pass": 3
+   },
+   {
+    "quote": "\"#霧のいけうち\" - Results on X | Live Posts & Updates Results for \"#霧のいけうち\" on X (Twitter). Find the latest posts, discussions, and updates about #霧のいけうち. 2 results found.",
+    "url": "https://x.com/hashtag/霧のいけうち",
+    "pass": 3
+   },
+   {
+    "quote": "霧のいけうち【公式】 (@Kirino_Ikeuchi) / X 【パートナー決定のお知らせ】 りそなグループ B.LEAGUE 2026-27シーズンでの、広島ドラゴンフライズのゴールドパートナーとして以下の皆さまが決定いたしましたので、お知らせいたします。",
+    "url": "https://x.com/Kirino_Ikeuchi",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "霧のいけうち | Osaka Osaka - Facebook霧のいけうち - こんにちは！霧のいけうちです！ ... | Facebook霧のいけうち - こんにちは！霧のいけうちの落合です。 これから迎え...霧のいけうち added a new photo. - Facebook霧のいけうち - はじめまして。霧のいけうちの落合と申します！... | ...霧のいけうち - こんにちは！霧のいけうちです。... | Facebook霧のいけうち - 今日は10月19日！ 毎月19日は #トゥンクトゥンクの日 ... Oct 16, 2025 · 半年間、多くの方に“霧”を体験いただき、心より感謝申 し上げます😌 そして、Instagram・Xで開催した #霧のEXPO2025 フォトコンテスト にも、 たくさんのご応募を本当にありがとうございました📸 前期・後期を通じて、どの作品も霧",
+    "url": "https://www.facebook.com/kirinoikeuchi/",
+    "pass": 3
+   },
+   {
+    "quote": "霧のいけうち - こんにちは！霧のいけうちです！ ... | Facebook Jan 20, 2020 · 霧のいけうちです！ JAXA（宇宙航空研究開発機構）様から取材を受けており、公式HPならびにYoutubeで公開されたのでご紹介します。 「スプレーノズルのメーカーと宇宙って関係あるの？ 」と思われるかもしれませんが実は意外に関係深いんです。 ...",
+    "url": "https://www.facebook.com/kirinoikeuchi/posts/こんにちは霧のいけうちです-jaxa宇宙航空研究開発機構様から取材を受けており公式hpならびにyoutubeで公開されたのでご紹介します-スプレーノズルのメーカ/4528774667148591/",
+    "pass": 3
+   },
+   {
+    "quote": "霧のいけうち - こんにちは！霧のいけうちの落合です。 これから迎え... May 15, 2022 · 霧のいけうちの落合です。 これから迎える夏に向けて、熱中症撲滅セミナーを開催します！ 今回のウェビナーでは「値上げ対策」、「脱炭素経営」の各観点から、省エネに大空間を冷房できる「ミスト冷房」について短時間で分かりやすく解説いたします！",
+    "url": "https://www.facebook.com/kirinoikeuchi/posts/8689410787751604/",
+    "pass": 3
+   },
+   {
+    "quote": "霧のいけうち - はじめまして。霧のいけうちの落合と申します！... | ... Mar 6, 2022 · はじめまして。 霧のいけうちの落合と申します！ 早くも前任の張本からFacebook投稿の座を奪ってしまいました！ これからどうぞよろしくお願いします 😌😌 近頃、値上げラッシュが相次いでいますね。 いけうちも値上げします…",
+    "url": "https://www.facebook.com/kirinoikeuchi/posts/はじめまして霧のいけうちの落合と申します早くも前任の張本からfacebook投稿の座を奪ってしまいましたこれからどうぞよろしくお願いします-近頃値上げラッシュが/8364952790197407/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.dry-fog.com/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/cat_product/discontinued/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/corporate/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/product-info/usage_07/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/product-info/industry_02/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/business/nozzle/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/business/air-conditioning/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/business/air-cooling/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/business/cooling/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/business/agro/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/business/livestock/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/business/townscape/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/business/dust-suppression/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/corporate/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/corporate/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/corporate/location/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/products-list/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/cat_product/solution_01/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/cat_product/solution_02/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/cat_product/solution_03/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/cat_product/solution_04/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/cat_product/solution_05/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/cat_product/solution_06/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/cat_product/solution_07/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/projects-technology/cases/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dry-fog.com:443/jp/contact/lending/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/projects-technology/cases/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/projects-technology/cases/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.dry-fog.com/dldocuments/jp/news-notice/shuttle-bus.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.dry-fog.com/assets/images/product/products_main_pic01_pc.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.dry-fog.com/assets/images/product/products_main_pic01_sp.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.dry-fog.com/assets/images/product/products_main_pic02_pc.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.dry-fog.com/assets/images/product/products_main_pic02_sp.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/wp-content/uploads/sites/2/2023/09/product-info_search_use_pic01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/wp-content/uploads/sites/2/2023/09/product-info_search_use_pic02.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/wp-content/uploads/sites/2/2023/09/product-info_search_use_pic03.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/wp-content/uploads/sites/2/2023/09/product-info_search_use_pic04.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/wp-content/uploads/sites/2/2023/09/product-info_search_use_pic05.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/wp-content/uploads/sites/2/2023/09/product-info_search_use_pic06.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/wp-content/uploads/sites/2/2023/09/product-info_search_use_pic07.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.dry-fog.com/jp/wp-content/uploads/sites/2/2023/09/product-info_search_use_pic08.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.kirinoikeuchi.co.jp/lp/summary/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pr.mono.ipros.com/kirinoikeuchi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.monotaro.com/k/store/%E9%9C%A7%E3%81%AE%E3%81%84%E3%81%91%E3%81%86%E3%81%A1/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%84%E3%81%91%E3%81%86%E3%81%A1",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/dry-fog/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/dry-fog/inquiry",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=CcRRtYl0L6c",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/honest_fox9234",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kobeufood/n/n5d55cc2e46c4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/nihongo8/n/n956af2599d26?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Kirino_Ikeuchi/status/2093211314227487016",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kirinoikeuchic1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/IKEUCHI_Humid",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/IKEUCHI_Mist_PR",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kirinoikeuchi/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kirinoikeuchi/posts/こんにちは霧のいけうちです-jaxa宇宙航空研究開発機構様から取材を受けており公式hpならびにyoutubeで公開されたのでご紹介します-スプレーノズルのメーカ/4528774667148591/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kirinoikeuchi/posts/8689410787751604/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kirinoikeuchi/posts/はじめまして霧のいけうちの落合と申します早くも前任の張本からfacebook投稿の座を奪ってしまいましたこれからどうぞよろしくお願いします-近頃値上げラッシュが/8364952790197407/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Kirino_Ikeuchi/status/2093211314227487016",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/IKEUCHI_Mist_PR",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/霧のいけうち",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Kirino_Ikeuchi",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "いけうち(霧のいけうち) 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.kirinoikeuchi.co.jp/lp/summary/",
+    "https://pr.mono.ipros.com/kirinoikeuchi/",
+    "https://www.monotaro.com/k/store/霧のいけうち/",
+    "https://www.dry-fog.com/jp/product/",
+    "https://www.dry-fog.com/jp/products-list/",
+    "https://pr.mono.ipros.com/kirinoikeuchi/product/category/",
+    "https://www.fa-mart.co.jp/kigyou.php?mdir=kirinoikeuchi&ptype=1&indication=2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "いけうち(霧のいけうち) 会社概要 事業内容",
+   "results": [
+    "https://ja.wikipedia.org/wiki/いけうち",
+    "https://www.dry-fog.com/jp/corporate/outline/",
+    "https://www.atengineer.com/pr/dry-fog/company",
+    "https://pr.mono.ipros.com/kirinoikeuchi/information/",
+    "https://www.dry-fog.com/jp/corporate/",
+    "https://mono.ipros.com/company/detail/2931/",
+    "https://job.mynavi.jp/28/pc/search/corp61682/outline.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "いけうち(霧のいけうち) お問い合わせ メール",
+   "results": [
+    "https://www.dry-fog.com/jp/contact/",
+    "https://www.atengineer.com/pr/dry-fog/inquiry",
+    "https://www.youtube.com/watch?v=CcRRtYl0L6c",
+    "https://www.kirinoikeuchi.co.jp/lp/summary/",
+    "https://www.kirinoikeuchi.co.jp/blog/articles/_back_natsumi.html",
+    "https://www.youtube.com/watch?v=ozwKrMB6oeU",
+    "https://www.dry-fog.com/jp/contact/online/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com いけうち(霧のいけうち)",
+   "results": [
+    "https://note.com/honest_fox9234",
+    "https://note.com/kobeufood/n/n5d55cc2e46c4",
+    "https://note.com/nihongo8/n/n956af2599d26?hl=en",
+    "https://note.com/cuudesign/n/nb56cea3389ab",
+    "https://note.com/gacchiri/n/na6ad5df886b5",
+    "https://note.com/nihongo8/n/n956af2599d26",
+    "https://note.com/3233400r/n/nca6824a1b828"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com いけうち(霧のいけうち)",
+   "results": [
+    "https://x.com/Kirino_Ikeuchi/status/2093211314227487016",
+    "https://x.com/kirinoikeuchic1",
+    "https://x.com/IKEUCHI_Humid",
+    "https://x.com/IKEUCHI_Mist_PR",
+    "https://x.com/Kirino_Ikeuchi/article/2060175300731064652",
+    "https://x.com/Kirino_Ikeuchi",
+    "https://x.com/Kirino_Ikeuchi/status/2112098406634315962"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com いけうち(霧のいけうち)",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com いけうち(霧のいけうち)",
+   "results": [
+    "https://www.facebook.com/kirinoikeuchi/",
+    "https://www.facebook.com/kirinoikeuchi/posts/こんにちは霧のいけうちです-jaxa宇宙航空研究開発機構様から取材を受けており公式hpならびにyoutubeで公開されたのでご紹介します-スプレーノズルのメーカ/4528774667148591/",
+    "https://www.facebook.com/kirinoikeuchi/posts/8689410787751604/",
+    "https://www.facebook.com/kirinoikeuchi/posts/はじめまして霧のいけうちの落合と申します早くも前任の張本からfacebook投稿の座を奪ってしまいましたこれからどうぞよろしくお願いします-近頃値上げラッシュが/8364952790197407/",
+    "https://www.facebook.com/kirinoikeuchi/posts/こんにちは霧のいけうちです本日77は七夕ですが実は冷やし中華の日でもあることをご存知ですか暑い日に食べる冷やし中華は本当に美味しいですよね私はこれでもかというほ/458832742912592/",
+    "https://www.facebook.com/kirinoikeuchi/photos/1398276775634846/",
+    "https://www.facebook.com/kirinoikeuchi/posts/今日は10月19日毎月19日は-トゥンクトゥンクの日-ということでミストでお祝いしてみましたミャクミャクとふたり仲良く霧に包まれて記念撮影2027年3月19日に/1739451418184045/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "いけうち(霧のいけうち) note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/いけうち",
+    "https://www.dry-fog.com/jp/corporate/outline/",
+    "https://www.kirinoikeuchi.co.jp/lp/summary/",
+    "https://www.atengineer.com/pr/dry-fog/company",
+    "https://www.kirinoikeuchi.co.jp/blog/articles/_back_natsumi.html",
+    "https://www.dry-fog.com/jp/corporate/",
+    "https://www.wantedly.com/companies/fog-engineers"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "いけうち(霧のいけうち) X 投稿",
+   "results": [
+    "https://x.com/Kirino_Ikeuchi/status/2093211314227487016",
+    "https://x.com/IKEUCHI_Mist_PR",
+    "https://x.com/hashtag/霧のいけうち",
+    "https://x.com/Kirino_Ikeuchi",
+    "https://x.com/IKEUCHI_Humid",
+    "https://x.com/Kirino_Ikeuchi/status/2112098406634315962",
+    "https://www.youtube.com/channel/UCdeO8eJBQe78COwJVXT4mPg"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像13件／外部22頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式30頁／PDF・画像13件／外部22頁・検索9回）"
+ }
+}

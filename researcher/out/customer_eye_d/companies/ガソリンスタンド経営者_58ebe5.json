@@ -1,0 +1,2340 @@
+{
+ "name": "ガソリンスタンド経営者",
+ "en": "gas station owner Japan",
+ "aliases": [
+  "SS",
+  "給油所",
+  "全石連"
+ ],
+ "context": "D本体。SS数・経営課題・設備投資・補助金",
+ "kind": "market",
+ "researched_at": "2026-12-01T05:22:26.711031+00:00",
+ "evidence": {
+  "項目1_分母": [
+   {
+    "quote": "令和6年度末揮発油販売業者数及び給油所数を取りまとめました｜資源エネルギー庁",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/250730.html",
+    "pass": 3
+   },
+   {
+    "quote": "令和6年度末揮発油販売業者数及び給油所数を取りまとめました",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/250730.html",
+    "pass": 3
+   },
+   {
+    "quote": "事業者数：1２,１１３",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/250730.html",
+    "pass": 3
+   },
+   {
+    "quote": "（2）給油所数について",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/250730.html",
+    "pass": 3
+   },
+   {
+    "quote": "2．揮発油販売業者数及び給油所数の推移",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/250730.html",
+    "pass": 3
+   },
+   {
+    "quote": "「揮発油販売業者数及び給油所数の推移（登録ベース）」（PDF形式：472KB）",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/250730.html",
+    "pass": 3
+   },
+   {
+    "quote": "令和7年度末揮発油販売業者数及び給油所数を取りまとめました｜資源エネルギー庁",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/260824.html",
+    "pass": 3
+   },
+   {
+    "quote": "令和7年度末揮発油販売業者数及び給油所数を取りまとめました",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/260824.html",
+    "pass": 3
+   },
+   {
+    "quote": "事業者数：１１，８３２事業者",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/260824.html",
+    "pass": 3
+   },
+   {
+    "quote": "（2）給油所数について",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/260824.html",
+    "pass": 3
+   },
+   {
+    "quote": "2．揮発油販売業者数及び給油所数の推移",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/260824.html",
+    "pass": 3
+   },
+   {
+    "quote": "令和４年度末揮発油販売業者数及び給油所数を取りまとめました｜資源エネルギー庁",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/230728a.html",
+    "pass": 3
+   },
+   {
+    "quote": "令和４年度末揮発油販売業者数及び給油所数を取りまとめました",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/230728a.html",
+    "pass": 3
+   },
+   {
+    "quote": "事業者数：1２,７５４事業者",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/230728a.html",
+    "pass": 3
+   },
+   {
+    "quote": "（2）給油所数について",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/230728a.html",
+    "pass": 3
+   },
+   {
+    "quote": "2．揮発油販売業者数及び給油所数の推移",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/230728a.html",
+    "pass": 3
+   },
+   {
+    "quote": "「揮発油販売業者数及び給油所数の推移（登録ベース）」（PDF形式：483KB）",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/230728a.html",
+    "pass": 3
+   },
+   {
+    "quote": "令和５年度末揮発油販売業者数及び給油所数を取りまとめました｜資源エネルギー庁",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/240729.html",
+    "pass": 3
+   },
+   {
+    "quote": "令和５年度末揮発油販売業者数及び給油所数を取りまとめました",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/240729.html",
+    "pass": 3
+   },
+   {
+    "quote": "事業者数：1２,４０７",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/240729.html",
+    "pass": 3
+   },
+   {
+    "quote": "（2）給油所数について",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/240729.html",
+    "pass": 3
+   },
+   {
+    "quote": "2．揮発油販売業者数及び給油所数の推移",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/240729.html",
+    "pass": 3
+   },
+   {
+    "quote": "「揮発油販売業者数及び給油所数の推移（登録ベース）」（PDF形式：476KB）",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/240729.html",
+    "pass": 3
+   },
+   {
+    "quote": "１．揮発油販売業者数及び給油所数の推移 ・ ・ ・ ・ ・ １",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/data/20250730.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "２．揮発油販売業者数の推移 ・ ・ ・ ・ ・ ・ ・ ・ ・ ２",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/data/20250730.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "５．都道府県（所在地）別給油所数の推移 ・ ・ ・ ・ ・ ５",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/data/20250730.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "１．揮発油販売業者数及び給油所数の推移",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/data/20250730.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "給油所数 32,333 31,467 30,747 30,070 29,637 29,005 28,475 27,963 27,414 27,00 9",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/data/20250730.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "２．揮発油販売業者数の推移",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/data/20250730.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "注）１．「増加」は新規登録事業者数",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/data/20250730.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "２．「減少」については、事業から撤退した事業者数だけでなく、",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/data/20250730.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "３．給油所数の推移",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/data/20250730.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "５．都道府県（所在地）別給油所数の推移",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/data/20250730.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "指定工場数（2024年度3.0万工場） 3.02万工場 3.04万工場 3.1万工場 3.2万工場",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "認証工場数：約 9.2 万工場",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "図 整備要員１人当たりの年間売上高の推移",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "統計によれば、整備専門学校への入学者数は過去20年で半減し、わずか5,653人にまで落ち込んでいます",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "指定工場数：2024年度3.0万工場→2029年度3.1万工場",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "資源エネルギー庁の集計では、登録ベースの給油所数は令和7年度末（2026年3月31日）時点で26,412か所です",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "pass": 3
+   }
+  ],
+  "項目5_選ばれない理由": [
+   {
+    "quote": "令和５度末に比べて２９４事業者の減少",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/250730.html",
+    "pass": 3
+   },
+   {
+    "quote": "令和５年度末に比べて４０５給油所の減少",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/250730.html",
+    "pass": 3
+   },
+   {
+    "quote": "令和６年度末に比べて２８１事業者の減少",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/260824.html",
+    "pass": 3
+   },
+   {
+    "quote": "令和６年度末に比べて５９７給油所の減少",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/260824.html",
+    "pass": 3
+   },
+   {
+    "quote": "令和３度末に比べて254事業者の減少",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/230728a.html",
+    "pass": 3
+   },
+   {
+    "quote": "令和３年度末に比べて512給油所の減少",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/230728a.html",
+    "pass": 3
+   },
+   {
+    "quote": "令和４度末に比べて３４７事業者の減少",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/240729.html",
+    "pass": 3
+   },
+   {
+    "quote": "令和４年度末に比べて5４９給油所の減少",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/240729.html",
+    "pass": 3
+   },
+   {
+    "quote": "すでに揮発油販売業を廃業し登録事実が失効しているにもかかわらず、廃止届を行わない",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/data/20250730.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "２．「減少」については、事業から撤退した事業者数だけでなく、",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/data/20250730.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "年度 増加 減少 揮発油販売業者（年度末）",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/data/20250730.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "倒産・廃業数は2008年がピーク",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "①倒産・廃業数は2008年がピーク",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "最新の調査データによると、ガソリンスタンドの倒産・廃業数は長期的には減少していましたが、2025年以降は燃料需要の減退や人件費の高騰、さらに施設老朽化による改修費用の増大が重なり、再び増加の兆しを見せています",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "従来は低燃費車の普及が主な売上減少の要因でしたが、現在はEV（電気自動車）の普及加速がガソリンスタンドの収益構造を根本から揺るがしています",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "倒産や廃業の数を減らそうとする動きがあるため",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "①倒産や廃業の数を減らそうとする動きがある",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "ガソリンスタンドの倒産・廃業数が増えると生活基盤を揺るがす事態になりかねない",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "特に地方都市は自動車への依存度が高く、ガソリンスタンドの減少で受ける影響が大きい特徴があります",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "2026年現在の現場では、親族内承継が困難なケースが過半数を超えており、後継者不在が廃業の主要因となっています",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "低燃費化の影響から、ガソリンスタンドの国内需要は減少傾向にあります",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、会社は赤字だからといって、必ず倒産する訳ではありません",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "○ 背景として、自動車整備士を志す若者が減少",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・ 2000年代は、「前検査」の解禁、６カ月点検の廃止等の規制緩和により１台あたりの整備単価が減少すると",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ともに、事故車修理の売上減少も重なり、整備業界の総売上高が減少",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "④自動検査装置を導入による、検査結果や記録簿作成の手書き工程やミスの減少",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "⑤OSSシステム導入による検査・登録申請窓口の待機時間減少、記録事務代行システム導入による国の窓口に行か",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "成７年をピークに減少傾向に ありましたがここ数年では増加傾向となっています",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "要員１人当たりの年間売上高は減少から増加傾向へ転じています",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "人口減少の構造変化に加え、働き方改革や被用者保険の適用拡大、賃上げ、イン",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "事業承継 前は売上の減少によ り事業の存続 へ不安がありま",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "また、検査精度の向上と記録ミスの減少により、品質向上と顧客満足度アップにも貢献します",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "人口減少に伴いSSの廃業が進む地方部で深刻な問題となっています",
+    "url": "https://hojokin-agent.jp/subsidy/990",
+    "pass": 3
+   },
+   {
+    "quote": "人口減少やEV普及によりSSの廃業が進む中、地域の燃料供給インフラを守るための重要な施策です",
+    "url": "https://hojokin-agent.jp/subsidy/990",
+    "pass": 3
+   },
+   {
+    "quote": "：SSが減少する地域において、住民の燃料アクセスを確保するための設備導入を重点的に支援",
+    "url": "https://hojokin-agent.jp/subsidy/990",
+    "pass": 3
+   }
+  ],
+  "項目D_業界の数字": [
+   {
+    "quote": "令和6年度末揮発油販売業者数及び給油所数を取りまとめました｜資源エネルギー庁",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/250730.html",
+    "pass": 3
+   },
+   {
+    "quote": "令和7年度末揮発油販売業者数及び給油所数を取りまとめました｜資源エネルギー庁",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/260824.html",
+    "pass": 3
+   },
+   {
+    "quote": "令和４年度末揮発油販売業者数及び給油所数を取りまとめました｜資源エネルギー庁",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/230728a.html",
+    "pass": 3
+   },
+   {
+    "quote": "令和５年度末揮発油販売業者数及び給油所数を取りまとめました｜資源エネルギー庁",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/240729.html",
+    "pass": 3
+   },
+   {
+    "quote": "認証事業場および指定事業場の推移 | 一般社団法人 日本自動車整備振興会連合会（JASPA）",
+    "url": "https://www.jaspa.or.jp/member/data/num_change.html",
+    "pass": 3
+   },
+   {
+    "quote": "自動車整備白書（令和7年度版）",
+    "url": "https://www.jaspa.or.jp/member/data/num_change.html",
+    "pass": 3
+   },
+   {
+    "quote": "図で見る自動車整備白書（令和7年度版）",
+    "url": "https://www.jaspa.or.jp/member/data/num_change.html",
+    "pass": 3
+   },
+   {
+    "quote": "都道府県別認証、指定事業場数 および検査員、整備主任者数 | 一般社団法人 日本自動車整備振興会連合会（JASPA）",
+    "url": "https://www.jaspa.or.jp/member/data/number.html",
+    "pass": 3
+   },
+   {
+    "quote": "自動車整備白書（令和7年度版）",
+    "url": "https://www.jaspa.or.jp/member/data/number.html",
+    "pass": 3
+   },
+   {
+    "quote": "図で見る自動車整備白書（令和7年度版）",
+    "url": "https://www.jaspa.or.jp/member/data/number.html",
+    "pass": 3
+   },
+   {
+    "quote": "● 各都道府県に自動車整備振興会があり、全国団体は（一社）日本自動車整備振興会連合会",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（出所） 自動車整備白書（（一社）日本自動車整備振興会連合会編）",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "出所：厚生労働省「職業安定業務統計」 出所：自動車整備白書",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（一社）日本自動車整備振興会連合会（日整連）が組織されている",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "出所：（一社）日本自動車整備振興会連合会ホームページ",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・日本自動車整備振興会連合会 (整備工場約92000工場）",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "自動車整備にかかわる関係業界日本自動車整備振興会連合会（日整連）",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "●日本自動車整備振興会連合会※（３人）",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・ 日本自動車整備振興会連合会へ報告を行う",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（出典：(一財)日本自動車整備振興会連合会 「自動車特定整備業実態調査結果概要」（平成 21 年以前は 国土交通",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（出典：(一財)日本自動車整備振興会連合会「自動車特定整備業実態調査結果概要」 ）",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "今後、各助成金の具体的適用事例や申請のポイントをとりまとめ、日本自動車整備振興会連合会を通じて周知される予定です",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "日本自動車整備振興会連合会（日整連）に3名のアドバイザーを配置",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "資源エネルギー庁燃料流通政策室への事前相談を推奨します",
+    "url": "https://hojokin-agent.jp/subsidy/990",
+    "pass": 3
+   },
+   {
+    "quote": "資源エネルギー庁の補助事業の仕組みと令和8年度・令和7年度補正の主な内容、充電器を併設するときの考え方が分かります",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "pass": 3
+   },
+   {
+    "quote": "資源エネルギー庁の集計では、登録ベースの給油所数は令和7年度末（2026年3月31日）時点で26,412か所です",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "pass": 3
+   },
+   {
+    "quote": "資源エネルギー庁「揮発油販売業者数及び給油所数の推移（登録ベース）」より作成",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "pass": 3
+   },
+   {
+    "quote": "資源エネルギー庁のSS向け補助事業は、国がまず公募で執行団体を選び、その執行団体がSS事業者向けの公募を行う二段階の仕組みです",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "pass": 3
+   },
+   {
+    "quote": "SS事業者は国ではなく、一般社団法人全国石油協会や全国石油商業組合連合会（全石連）などの執行団体に申請します",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "pass": 3
+   },
+   {
+    "quote": "令和7年度補正予算の「石油製品販売業環境保全対策事業費補助金（SSネットワーク維持・強化支援事業）」は、設備導入等支援事業（執行団体は全国石油協会）と経営再建支援事業（同・全石連）に分かれています",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "pass": 3
+   },
+   {
+    "quote": "（執行団体は全石連）：SSの総合エネルギー拠点化・多機能化に関する取り組み",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "pass": 3
+   },
+   {
+    "quote": "揮発油販売業者数及び給油所数の推移（登録ベース）｜資源エネルギー庁",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "pass": 3
+   },
+   {
+    "quote": "令和7年度補正 石油製品販売業環境保全対策事業費補助金（SSネットワーク維持・強化支援事業）公募結果（設備導入等支援事業）｜資源エネルギー庁",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "pass": 3
+   },
+   {
+    "quote": "同 公募結果（経営再建支援事業）｜資源エネルギー庁",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "pass": 3
+   },
+   {
+    "quote": "令和8年度 災害対応能力強化事業等 公募結果｜資源エネルギー庁",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "pass": 3
+   },
+   {
+    "quote": "令和8年度 過疎地等における石油製品の流通体制整備事業 公募結果｜資源エネルギー庁",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "pass": 3
+   }
+  ],
+  "項目2_払う困りごと": [
+   {
+    "quote": "すでに揮発油販売業を廃業し登録事実が失効しているにもかかわらず、廃止届を行わない",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/data/20250730.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "脱炭素化の加速や深刻な後継者不足を背景に、今まさに業界再編が急加速しています",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "倒産・廃業数は2008年がピーク",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "①倒産・廃業数は2008年がピーク",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "最新の調査データによると、ガソリンスタンドの倒産・廃業数は長期的には減少していましたが、2025年以降は燃料需要の減退や人件費の高騰、さらに施設老朽化による改修費用の増大が重なり、再び増加の兆しを見せています",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "倒産や廃業の数を減らそうとする動きがあるため",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "①倒産や廃業の数を減らそうとする動きがある",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "ガソリンスタンドの倒産・廃業数が増えると生活基盤を揺るがす事態になりかねない",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "2026年現在の現場では、親族内承継が困難なケースが過半数を超えており、後継者不在が廃業の主要因となっています",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "中小企業の後継者不足問題については下記の記事で詳しく紹介しています",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "【関連】中小企業の後継者不足の実態とは？解決策を紹介",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "1.1 人手不足の状況把握",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "人手不足と高齢化が進展（有効求人倍率4.99倍）",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 自動車整備業では、有効求人倍率が4.99（令和5年度）となる等、人手不足が顕在化",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "人口減少に伴いSSの廃業が進む地方部で深刻な問題となっています",
+    "url": "https://hojokin-agent.jp/subsidy/990",
+    "pass": 3
+   },
+   {
+    "quote": "人口減少やEV普及によりSSの廃業が進む中、地域の燃料供給インフラを守るための重要な施策です",
+    "url": "https://hojokin-agent.jp/subsidy/990",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "令和6年度末揮発油販売業者数及び 給油所数 を取りまとめました — 令和6年度末揮発油販売業者数及び 給油所数 を取りまとめました 資源エネルギー庁 https://www.enecho.meti.go.jp > category > hinnkakuhou",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/250730.html",
+    "pass": 3
+   },
+   {
+    "quote": "令和7年度末揮発油販売業者数及び 給油所数 を取りまとめました — 令和7年度末揮発油販売業者数及び 給油所数 を取りまとめました 資源エネルギー庁 https://www.enecho.meti.go.jp > category > hinnkakuhou",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/260824.html",
+    "pass": 3
+   },
+   {
+    "quote": "令和4年度末揮発油販売業者数及び 給油所数 を取りまとめました — 令和4年度末揮発油販売業者数及び 給油所数 を取りまとめました 資源エネルギー庁 https://www.enecho.meti.go.jp > category > hinnkakuhou",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/230728a.html",
+    "pass": 3
+   },
+   {
+    "quote": "令和5年度末揮発油販売業者数及び 給油所数 を取りまとめました — 令和5年度末揮発油販売業者数及び 給油所数 を取りまとめました 資源エネルギー庁 https://www.enecho.meti.go.jp > category > hinnkakuhou",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/240729.html",
+    "pass": 3
+   },
+   {
+    "quote": "令和6年度 石油製品販売業環境保全対策事業費 補助金 （SS ... — 令和6年度 石油製品販売業環境保全対策事業費 補助金 （SS ... 補助金エージェント https://hojokin-agent.jp > 補助金・給付金一覧",
+    "url": "https://hojokin-agent.jp/subsidy/990",
+    "pass": 3
+   },
+   {
+    "quote": "Gas Stations in Japan Nearly Halved in the Last 20 Years — Gas Stations in Japan Nearly Halved in the Last 20 Years Nippon.com https://www.nippon.com > articles",
+    "url": "https://www.nippon.com/en/articles/-/18587",
+    "pass": 3
+   }
+  ],
+  "項目6_聞いてくること": [
+   {
+    "quote": "相談無料・秘密厳守！お気軽にご相談ください",
+    "url": "https://forval-shoukei.jp/ss_lp/column/ss-haigyou-kaihi.html",
+    "pass": 3
+   },
+   {
+    "quote": "ガソリンスタンドのM&A・事業承継におすすめの相談先",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "専門家が仲介に入れば、匿名のまま交渉を進めることができますので、M&A・事業承継の専門家に相談することをおすすめします",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "譲受企業様は中間金がかかります）無料相談は随時お受けしています",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "独自にタイミングを見計らうこともできますが、早期から専門家に相談しておくと万全の体制で臨むことができます",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "その際は、必要に応じて専門家への相談を検討してみることをおすすめします",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "M&A・事業承継のご相談なら24時間対応のM&A総合研究所",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "M&A・事業承継のご相談は成約するまで無料の「譲渡企業様完全成功報酬制」のM&A総合研究所にご相談ください",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "M&A総合研究所は、M&Aに関する知識・経験が豊富なM&Aアドバイザーによって、相談から成約に至るまで丁寧なサポートを提供しています",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "相談も無料ですので、",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "② 省力化設備を導入する整備工場の工員数要件の見直し",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "スキャンツール導入率（2024年度67％） 74％ 80％ 100％ 100％",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "業務支援システム導入率（2024年度70％） 76％ 82％ 100％ 100％",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 自動車整備業における省力化投資は 、①システム導入による入庫 ・作業管理、②スキャンツールによる故障探求の",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "②スキャンツール導入による故障箇所特定時間の短縮化",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "③電動リフト、門型洗浄機等の導入による車両整備時間の短縮、作業環境の向上",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "④自動検査装置を導入による、検査結果や記録簿作成の手書き工程やミスの減少",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "⑤OSSシステム導入による検査・登録申請窓口の待機時間減少、記録事務代行システム導入による国の窓口に行か",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "→ 自動検査機器（ライトテスター等）の導入",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ これに対して、今後導入したい設備・機器は、「リフト」「工具類」「自動検査機器」の順に多い",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "→ 「スキャンツール」は、導入した事業者による省力化効果の実感と、今後導入したい事業者の意識にギャップ",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "省力化の「効果があった」設備・機器 「今後導入したい」省力化設備・機器",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 「総務・人事・労務・給与」、「会計・財務・経営」、「入庫・作業管理」におけるシステム導入及び行政手続における",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 「整備工場向け統合管理システム」（注１）の導入により、整備工場における管理業務を一元的にシステム化可能",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ その他、故障探求、整備業務、検査業務、行政手続においても、機器やシステムの導入による省力化が重要",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "に対応した設備や機器の導入が必要とされています",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "高度化に対応した設備や機器の導入が必要となっています",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "の導入による 作業環境の 改善等魅力ある職場環境づくりを心掛けて いくことが 必",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": " 老朽化した設備の更新や整備技術の高度化、作業の効率化に対応した設備の導入",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": " 省エネルギー設備の導入等によるコストの削減",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "4．省エネルギー設備の導入等によるコストの削減",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "＜支援措置を活用して導入された設備と効果の例＞",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・最新機器の導入により、検査の精度が",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "· 新型の複合試験機の導入により、 生産性向上を図り更なる売上高",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "取組内容 · 従来使用していた自動車検査用機器に代えて 新型の機器を導入した",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "· 新たな複合試験機の導入により、検査の精度が向上した",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "· 複合試験機やヘッドライトテスターの導入により作業を内製化",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "取組内容 · OSS 対応ソフトウェアを新たに導入した",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "取組内容 · 三次元車両計測装置、 ホイールアライメントテスターを新たに導入した",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "· 三次元車両計測装置の導入により、 車体の損傷が数値で確認でき",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "入庫・作業管理ソフトを導入すると、予約から作業完了までを一元管理できます",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "業界の調査事例では、管理システム導入により見積時間が2〜3日から即時対応へと大幅に短縮され、作業管理の効率も高まっています",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "スキャンツール（車両のコンピューターに接続して故障診断ができる機器）を導入することで、車両の電子制御システムにアクセスし、効率的に故障箇所を特定できます",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "リフトやタイヤチェンジャーなどの作業支援機器、門型洗浄機、そして適切な空調設備の導入が効果的です",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "これらの設備導入により、作業効率が向上するだけでなく、従業員の身体的負担が軽減され、長期的な健康維持と定着率向上につながります",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "特に門型洗浄機の導入は、手作業で行っていた洗車時間を大幅に削減できます",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "ライトテスター、サイドスリップテスター、ブレーキテスターなどの自動検査機器と、検査結果を自動記録するソフトウェアの導入が効果的です",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "業界の調査によれば、自動検査機器と記録ソフトの導入により、検査時間が3時間から2時間半程度へと約20％短縮された事例が報告されています",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "OSS（ワンストップサービス）申請システムと記録事務代行システムの導入により、オンラインでの手続きが可能になります",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "通常枠：整備工場向け統合管理システムの導入 例えば、顧客・車両管理、伝票発行、申請書類作成、車検業務管理などの機能を持つソフトウェアが対象となります",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "インボイス枠：受発注システムなどの導入 インターネットブラウザ上で受発注ができ、顧客・車両管理等の機能を持つソフトウェアなどが対象です",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "省力化設備を導入する整備工場の工員数要件の見直し",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "スキャンツール導入率：2024年度67%→2029年度100%",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "業務支援システム導入率：2024年度70%→2029年度100%",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "スキャンツールメーカーや業務システムベンダーに相談する",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "令和６年度 石油製品販売業環境保全対策事業費補助金（ＳＳネットワーク維持・強化支援事業のうち設備導入等支援事業に係るもの）（執行団体公募）【最大111.4億円】 | 補助金エージェント",
+    "url": "https://hojokin-agent.jp/subsidy/990",
+    "pass": 3
+   },
+   {
+    "quote": "令和６年度 石油製品販売業環境保全対策事業費補助金（ＳＳネットワーク維持・強化支援事業のうち設備導入等支援事業に係るもの）（執行団体公募）",
+    "url": "https://hojokin-agent.jp/subsidy/990",
+    "pass": 3
+   },
+   {
+    "quote": "石油製品販売業環境保全対策事業費補助金（SSネットワーク維持・強化支援事業のうち設備導入等支援事業）は、全国のガソリンスタンド（SS）ネットワークの維持・強化を目的とした経済産業省の大型補助金です",
+    "url": "https://hojokin-agent.jp/subsidy/990",
+    "pass": 3
+   },
+   {
+    "quote": "揮発油販売業者や油槽所運営事業者等に対し、災害対応能力の強化、経営力の強化、SS過疎地の重点支援に資する設備の導入等を支援します",
+    "url": "https://hojokin-agent.jp/subsidy/990",
+    "pass": 3
+   },
+   {
+    "quote": "災害対応能力強化（非常用電源・タンクの耐震化等）、経営力強化（業務効率化設備等）、SS過疎地重点支援の3つの柱で、設備導入を中心とした実効性の高い支援を行います",
+    "url": "https://hojokin-agent.jp/subsidy/990",
+    "pass": 3
+   }
+  ],
+  "項目3_目の高さ": [
+   {
+    "quote": "2026年現在の現場では、親族内承継が困難なケースが過半数を超えており、後継者不在が廃業の主要因となっています",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "#148： 【対談後記｜月刊ガソリンスタンド】僕のハードランディング承継と、長谷部社長のソフトランディング承継 ── その対比に見る、リーダーシップの本質｜Booster nobu｜泥臭く挑むPh.D.ガソスタ経営者",
+    "url": "https://note.com/booster_nobu/n/n4f9ffdee7698",
+    "pass": 3
+   },
+   {
+    "quote": "#148： 【対談後記｜月刊ガソリンスタンド】僕のハードランディング承継と、長谷部社長のソフトランディング承継 ── その対比に見る、リーダーシップの本質",
+    "url": "https://note.com/booster_nobu/n/n4f9ffdee7698",
+    "pass": 3
+   },
+   {
+    "quote": "✅ 僕が選んだ『0日事業承継』と、対談相手である長谷部社長の承継スタイルの違いから、自社に合ったやり方を考えるヒントが得られます",
+    "url": "https://note.com/booster_nobu/n/n4f9ffdee7698",
+    "pass": 3
+   },
+   {
+    "quote": "2. 長谷部社長の歩む道 ── 権限移譲のグラデーション",
+    "url": "https://note.com/booster_nobu/n/n4f9ffdee7698",
+    "pass": 3
+   },
+   {
+    "quote": "対談相手の長谷部社長の道のりは、僕とは対照的だ",
+    "url": "https://note.com/booster_nobu/n/n4f9ffdee7698",
+    "pass": 3
+   },
+   {
+    "quote": "30代の記憶がないほど多忙を極め 、今も「名実ともに社長かと言われると、そんな気はしていない」と語る",
+    "url": "https://note.com/booster_nobu/n/n4f9ffdee7698",
+    "pass": 3
+   },
+   {
+    "quote": "僕のやり方はインパルス的な方法なのでハードランディングだが、そう考えると、長谷部社長が進めているのは、対話と時間をかけたソフトランディングなのだろう",
+    "url": "https://note.com/booster_nobu/n/n4f9ffdee7698",
+    "pass": 3
+   },
+   {
+    "quote": "長谷部さんのケースでは、僕は先代社長である現会長のこともよく存じ上げている",
+    "url": "https://note.com/booster_nobu/n/n4f9ffdee7698",
+    "pass": 3
+   },
+   {
+    "quote": "実効的に考えるべきは、長谷部社長が行なっているソフトランディングのやり方である",
+    "url": "https://note.com/booster_nobu/n/n4f9ffdee7698",
+    "pass": 3
+   },
+   {
+    "quote": "長谷部社長の例をベンチマークに改善策を用意し、打っていくことで、承継する側もされる側も全員が幸せになる道が見えてくるのだと思う",
+    "url": "https://note.com/booster_nobu/n/n4f9ffdee7698",
+    "pass": 3
+   },
+   {
+    "quote": "今回の対談で、僕が心を揺さぶられたのは、長谷部社長が持つ「新しいタイプのリーダーシップ」だ",
+    "url": "https://note.com/booster_nobu/n/n4f9ffdee7698",
+    "pass": 3
+   },
+   {
+    "quote": "僕の「Boost X project」が富山というエリアを超えて動き出すきっかけをくれたのは、長谷部社長との出会いだった",
+    "url": "https://note.com/booster_nobu/n/n4f9ffdee7698",
+    "pass": 3
+   },
+   {
+    "quote": "おそらく、長谷部社長にとっては特に何かしたつもりもないくらい日常なんだと思う",
+    "url": "https://note.com/booster_nobu/n/n4f9ffdee7698",
+    "pass": 3
+   },
+   {
+    "quote": "今回は「事業承継」というテーマで書き始めたつもりが、気づけば長谷部社長の話に多くの文字数を ──",
+    "url": "https://note.com/booster_nobu/n/n4f9ffdee7698",
+    "pass": 3
+   },
+   {
+    "quote": "今回、その歴史ある媒体の中で大きな社会課題とも言える「事業承継」というお題で僕に声をかけてくださり、また、対談相手として長谷部社長と引き合わせてくれたことに、心から感謝したいです",
+    "url": "https://note.com/booster_nobu/n/n4f9ffdee7698",
+    "pass": 3
+   },
+   {
+    "quote": "業務管理 社長指示 社員で共有 業務平準化",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "小規模事業者への徹底普及と現場支援のための工程表",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "先代の社長の高齢化により事業承継に至りました",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "事業承継は以前より検討していましたが、 先代社長が病で倒",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "省力化投資の成否は、現場の従業員の理解と協力にかかっています",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   }
+  ],
+  "項目4_比較相手": [
+   {
+    "quote": "近年はセルフ給油タイプのガソリンスタンドも増えていますが、使い方が分からない利用者への対応や不意の事態の備えとして常駐スタッフは必須です",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   }
+  ],
+  "項目7_払う額": [
+   {
+    "quote": "最新の調査データによると、ガソリンスタンドの倒産・廃業数は長期的には減少していましたが、2025年以降は燃料需要の減退や人件費の高騰、さらに施設老朽化による改修費用の増大が重なり、再び増加の兆しを見せています",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "省力化の設備投資の効果（令和５年度調査）",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 生産性向上の事例調査（令和５年度）において、実際に設備投資した事業者における省力化効果を確認",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "‐ 上限額： １事業場当たり１５万円",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "●補助率1/2以内、2/3以内･･･ 補助額5万円～150万円未満",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "補助額150万円以上～400万円以下 ※条件により変化",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "150万円 → 75万円 (75万円補助）",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "58.8万円 → 14.7万円 (44.1万円補助）",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "５．４以外の自動車整備業向けの税制措置、補助金 .............................................................. 16",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "400～500 万円",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "200～300 万円",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "1,000～2,000 万円",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "200～300 万円 （トリプルテスター）",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "500～600 万円",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "400 万円",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "※各設備の「価格例」は令和元年 8 月～令和 2 年 7 月時点の価格",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "もしも資本金 1,000 万円の中小企業が設備を 500 万円で購入した場合、経営",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "10%＝50 万円（※）法人税額が軽減されます",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "※当該事業年度の法人税額の 20％が 50 万円以上だった場合",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "の用に供した場合、即時償却又は取得価格の 10％（資本金 3,000 万円超１億円",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "補助率：購入費用の1/3以内",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "上限額：1事業場当たり15万円",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "通常枠では、費用に応じて補助率1/2〜2/3（条件により変動）、インボイス枠では小規模事業者で4/5以内、中小企業で3/4以内の補助が受けられます",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "令和６年度 石油製品販売業環境保全対策事業費補助金（ＳＳネットワーク維持・強化支援事業のうち設備導入等支援事業に係るもの）（執行団体公募）【最大111.4億円】 | 補助金エージェント",
+    "url": "https://hojokin-agent.jp/subsidy/990",
+    "pass": 3
+   },
+   {
+    "quote": "令和６年度 石油製品販売業環境保全対策事業費補助金（ＳＳネットワーク維持・強化支援事業のうち設備導入等支援事業に係るもの）（執行団体公募）",
+    "url": "https://hojokin-agent.jp/subsidy/990",
+    "pass": 3
+   },
+   {
+    "quote": "本補助金は約111.4億円という大規模予算で全国のSSネットワーク維持を支援する点が最大の特徴です",
+    "url": "https://hojokin-agent.jp/subsidy/990",
+    "pass": 3
+   },
+   {
+    "quote": "執行団体への補助率は定額（10/10）で、執行団体が間接補助事業者（揮発油販売業者・油槽所運営事業者等）に対して設備導入費用を助成します",
+    "url": "https://hojokin-agent.jp/subsidy/990",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、ガソリンスタンド（SS：サービスステーション）の事業者が使える国の補助金を、「SSの設備を守り地域の燃料供給拠点として強くする支援」と「EV充電器を置く支援」の2つに分けて整理します",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "pass": 3
+   },
+   {
+    "quote": "令和7年度補正予算の「石油製品販売業環境保全対策事業費補助金（SSネットワーク維持・強化支援事業）」は、設備導入等支援事業（執行団体は全国石油協会）と経営再建支援事業（同・全石連）に分かれています",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "pass": 3
+   },
+   {
+    "quote": "ガソリン税の「当分の間税率」廃止の影響を受けるSSを対象に、小規模事業者の法定検査・備品・研修（1SSあたり合計100万円以下）や、中小企業者等が油外収益（燃料以外の収益）を伸ばすための設備投資（補助率2/3、SS過疎地等は3/4）を支援する内容です",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "pass": 3
+   },
+   {
+    "quote": "地下タンクの効率化は3/4または2/3で上限3,000万円、簡易計量機は3/4または2/3で上限2,000万円",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "pass": 3
+   },
+   {
+    "quote": "令和7年度補正 石油製品販売業環境保全対策事業費補助金（SSネットワーク維持・強化支援事業）公募結果（設備導入等支援事業）｜資源エネルギー庁",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "pass": 3
+   },
+   {
+    "quote": "令和7年度補正 充電・充てん設備等導入促進補助金｜経済産業省",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "pass": 3
+   }
+  ],
+  "項目8_導入後の変化": [
+   {
+    "quote": "従来は低燃費車の普及が主な売上減少の要因でしたが、現在はEV（電気自動車）の普及加速がガソリンスタンドの収益構造を根本から揺るがしています",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "水素ステーションの併設やCNG供給拠点の確保",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "燃料販売の利益率低下を補うため、カーリース、車検、カフェ併設、コインランドリーといった非燃料事業（サイドビジネス）に強みを持つ店舗への買収意欲が高まっています",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "ガソリンスタンドのM&Aにおいては、店舗の「集客力」と「多角化の可能性」が重要な評価基準となっています",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "M&Aは経営の多角化や事業承継の有効な手段です",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "売上高5.9兆円",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 業界売上高は、約5.9兆円",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 自動車整備業の売上は、車検・法定点検など法定需要の影響を大きく受ける",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・ 1990年代は、車両保有台数の伸びにより総売上高が増加",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ともに、事故車修理の売上減少も重なり、整備業界の総売上高が減少",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "効率化、③整備士の身体的負担軽減、④検査の一部自動化、⑤行政手続のオンライン化 が柱",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "①作業管理のIT化により手作業を減らすことでの効率化",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "自動車整備業界の実態についてみてみると、 年間整備売上高は約 5.6 兆円で、平",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "作業内容別に見ると、車検・定期点検・その他整備の売上が増加しており、整備",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "要員１人当たりの年間売上高は減少から増加傾向へ転じています",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "図 整備要員１人当たりの年間売上高の推移",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": " 老朽化した設備の更新や整備技術の高度化、作業の効率化に対応した設備の導入",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "4.売上高が伸びた",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "· 新型の複合試験機の導入により、 生産性向上を図り更なる売上高",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "· 機器の作業スペックが向上し、作業が効率化されたことでコスト",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "題としていた事務処理に関わる作業時間の効率化や誤記入の防",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "· 現在の人員体制 ・ 作業方法では工数面が制約となり、 売上を大幅",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "に増やすことは難しいため、 生産性を高めることで売上を増やし",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "· 新たな設備投資を行うことができ、 作業が効率化し、 納期短縮と",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "· 本店と支店との業務の効率化を図るため、 新たに整備事業と自動",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "事業承継 前は売上の減少によ り事業の存続 へ不安がありま",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "全国9.2万工場、売上高5.9兆円を誇る自動車整備業界",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "この5年間の集中投資期間を有効に活用し、自社の業務効率化と従業員の働きやすさを両立させることで、人材確保と収益性向上の好循環を生み出しましょう",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "災害対応能力強化（非常用電源・タンクの耐震化等）、経営力強化（業務効率化設備等）、SS過疎地重点支援の3つの柱で、設備導入を中心とした実効性の高い支援を行います",
+    "url": "https://hojokin-agent.jp/subsidy/990",
+    "pass": 3
+   },
+   {
+    "quote": "災害対応能力強化に資する設備（非常用電源、耐震化設備等）、経営力強化に資する設備（業務効率化設備等）、SS過疎地の維持に必要な設備等が対象です",
+    "url": "https://hojokin-agent.jp/subsidy/990",
+    "pass": 3
+   },
+   {
+    "quote": "：SS経営の効率化・多角化に資する設備導入を支援し、持続可能な経営基盤を構築",
+    "url": "https://hojokin-agent.jp/subsidy/990",
+    "pass": 3
+   },
+   {
+    "quote": "資源エネルギー庁の補助事業の仕組みと令和8年度・令和7年度補正の主な内容、充電器を併設するときの考え方が分かります",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "pass": 3
+   },
+   {
+    "quote": "地下タンクの効率化は3/4または2/3で上限3,000万円、簡易計量機は3/4または2/3で上限2,000万円",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "pass": 3
+   }
+  ],
+  "項目9_決め方": [
+   {
+    "quote": "【関連】事業承継とは？M&A・継承との違い、読み方やメリット、手続きの流れ、税金・補助金も紹介",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "燃料販売の利益率低下を補うため、カーリース、車検、カフェ併設、コインランドリーといった非燃料事業（サイドビジネス）に強みを持つ店舗への買収意欲が高まっています",
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "① スキャンツール補助金（国土交通省） → 補助制度の見直しを検討",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "② 中小企業省力化投資補助金（中小企業庁） → 「カタログ注文型」の拡充",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "③ 「賃上げ」支援助成金パッケージ（厚生労働省） → 適用事例、申請ポイント等をとりまとめ、周知",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 中小企業省力化投資補助金の 「カタログ注文型」においては、自動車整備業界が活用可能な製品カテゴリが登録",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 国土交通省としては 、日本自動車機械器具工業会による製品カテゴリの登録を支援し 、同時に補助金についての",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "あわせて、補助金の周知を実施",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金では業務のIT化やインボイス制度に対応したソフトウェアの導入に対して経費の一部を補助",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "業務改善助成金 生産性向上・労働能率の増進に資する設備投資等",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "働き方改革推進支援助成金 取組の実施に要した経費の一部",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "人材開発支援助成金 訓練経費や訓練期間中の賃金の一部",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "人材確保等支援助成金 対象事業費用の２/３支給対象経費の１/２（上限57万円）",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "キャリアアップ助成金 労働者一人につき最大50万円",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "早期再就職支援等助成金 労働者一人につき 15万円～50万円等",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "特定求職者雇用開発助成金 対象労働者種別と企業規模に応じ、一人あたり60万～360万",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "産業雇用安定助成金 出向労働者の出向中の賃金の2/3など※上限額一人一日8,635円 23",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "際の行政による税制措置や補助金等の施策を紹介しますので、 併せてご活用くださ",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "５．４以外の自動車整備業向けの税制措置、補助金 .............................................................. 16",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "５．４以外の自動車整備業向けの税制措置、補助金",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": " ものづくり・商業・サービス高度連携促進補助金",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": " ものづくり・商業・サービス生産性向上促進補助金",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "したが、補助金を活用しプロモーションを強化したことで、",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "補助金を活用し、 新事業 （板金・塗装業）を開始することが",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "省力化投資を強力にバックアップ！活用すべき補助金・支援制度",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "自動車整備業の省力化投資を後押しするため、様々な補助金や支援制度が用意されています",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "「カタログ注文型」の補助金では、自動車整備業界が活用可能な設備・機器の製品カテゴリが登録されています",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "「賃上げ」支援助成金パッケージ（厚生労働省）",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "自動車整備業でも活用できる主な助成金には以下のようなものがあります：",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "業務改善助成金：生産性向上・労働能率の増進に資する設備投資等を支援",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "働き方改革推進支援助成金：働き方改革の取組実施に要した経費の一部を補助",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "人材開発支援助成金：従業員の訓練経費や訓練期間中の賃金の一部を補助",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "人材確保等支援助成金：人材確保や定着に関する取組費用を補助",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "今後、各助成金の具体的適用事例や申請のポイントをとりまとめ、日本自動車整備振興会連合会を通じて周知される予定です",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "特に補助金申請は初めての場合、手続きに戸惑うことも多いため、専門家のアドバイスを受けると安心です",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "省力化カタログ補助金への自動車整備製品登録追加",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、前例のない規模の補助金や専門家によるサポート体制も整備されつつあります",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "令和６年度 石油製品販売業環境保全対策事業費補助金（ＳＳネットワーク維持・強化支援事業のうち設備導入等支援事業に係るもの）（執行団体公募）【最大111.4億円】 | 補助金エージェント",
+    "url": "https://hojokin-agent.jp/subsidy/990",
+    "pass": 3
+   },
+   {
+    "quote": "令和６年度 石油製品販売業環境保全対策事業費補助金（ＳＳネットワーク維持・強化支援事業のうち設備導入等支援事業に係るもの）（執行団体公募）",
+    "url": "https://hojokin-agent.jp/subsidy/990",
+    "pass": 3
+   },
+   {
+    "quote": "石油製品販売業環境保全対策事業費補助金（ＳＳ等の地域配送拠点における災害対応能力強化事業）",
+    "url": "https://hojokin-agent.jp/subsidy/990",
+    "pass": 3
+   },
+   {
+    "quote": "石油製品販売業環境保全対策事業費補助金（SSネットワーク維持・強化支援事業のうち設備導入等支援事業）は、全国のガソリンスタンド（SS）ネットワークの維持・強化を目的とした経済産業省の大型補助金です",
+    "url": "https://hojokin-agent.jp/subsidy/990",
+    "pass": 3
+   },
+   {
+    "quote": "本補助金は約111.4億円という大規模予算で全国のSSネットワーク維持を支援する点が最大の特徴です",
+    "url": "https://hojokin-agent.jp/subsidy/990",
+    "pass": 3
+   },
+   {
+    "quote": "問の質問に答えるだけで、この補助金の対象かどうかを簡易診断できます",
+    "url": "https://hojokin-agent.jp/subsidy/990",
+    "pass": 3
+   },
+   {
+    "quote": "この補助金の対象となる設備導入とはどのようなものですか？",
+    "url": "https://hojokin-agent.jp/subsidy/990",
+    "pass": 3
+   },
+   {
+    "quote": "災害対応能力の強化には「災害時に備えた社会的重要インフラへの自衛的な燃料備蓄の推進事業費補助金」との組み合わせが効果的です",
+    "url": "https://hojokin-agent.jp/subsidy/990",
+    "pass": 3
+   },
+   {
+    "quote": "経営力強化には「IT導入補助金」でのPOS・在庫管理システム導入も検討できます",
+    "url": "https://hojokin-agent.jp/subsidy/990",
+    "pass": 3
+   },
+   {
+    "quote": "省エネ設備の導入には「省エネルギー投資促進支援事業費補助金」も活用可能です",
+    "url": "https://hojokin-agent.jp/subsidy/990",
+    "pass": 3
+   },
+   {
+    "quote": "本補助金は、全国のガソリンスタンド（サービスステーション：SS）ネットワークの維持・強化を目的とした経済産業省の大型支援事業です",
+    "url": "https://hojokin-agent.jp/subsidy/990",
+    "pass": 3
+   },
+   {
+    "quote": "ガソリンスタンド（SS）で使える補助金 EV充電と地域のエネルギー拠点化 - 株式会社タンソーマンGX-脱炭素スタートアップ",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、ガソリンスタンド（SS：サービスステーション）の事業者が使える国の補助金を、「SSの設備を守り地域の燃料供給拠点として強くする支援」と「EV充電器を置く支援」の2つに分けて整理します",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "pass": 3
+   },
+   {
+    "quote": "SS向け補助金の仕組み 執行団体を通じて申請する",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "pass": 3
+   },
+   {
+    "quote": "令和7年度補正予算の「石油製品販売業環境保全対策事業費補助金（SSネットワーク維持・強化支援事業）」は、設備導入等支援事業（執行団体は全国石油協会）と経営再建支援事業（同・全石連）に分かれています",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "pass": 3
+   },
+   {
+    "quote": "SSに急速充電器を設置する場合は、経済産業省の「クリーンエネルギー自動車の普及促進に向けた充電・充てん設備等導入促進補助金」が中心になります",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "pass": 3
+   },
+   {
+    "quote": "補助金を使っても基本料金が収支を左右するため、利用台数の見込みとあわせて検討します（",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "pass": 3
+   },
+   {
+    "quote": "タンソーマンGXでは、EV充電器の補助金の制度選定から申請書類の作成、実績報告までを支援しています",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "pass": 3
+   },
+   {
+    "quote": "令和7年度補正 石油製品販売業環境保全対策事業費補助金（SSネットワーク維持・強化支援事業）公募結果（設備導入等支援事業）｜資源エネルギー庁",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "pass": 3
+   },
+   {
+    "quote": "令和7年度補正 充電・充てん設備等導入促進補助金｜経済産業省",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "全国の ガソリンスタンド経営者 の皆さんと意見交換。 地域の ... 全国の ガソリンスタンド経営者 の皆さんと意見交換。 地域の ... Facebook https://www.facebook.com > shinjiro.koizumi > posts > 全...",
+    "url": "https://www.facebook.com/shinjiro.koizumi/posts/%E5%85%A8%E5%9B%BD%E3%81%AE%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%AE%E7%9A%86%E3%81%95%E3%82%93%E3%81%A8%E6%84%8F%E8%A6%8B%E4%BA%A4%E6%8F%9B%E5%9C%B0%E5%9F%9F%E3%81%AE%E3%83%A9%E3%82%A4%E3%83%95%E3%83%A9%E3%82%A4%E3%83%B3%E3%82%92%E5%AE%88%E3%82%8A%E7%B6%9A%E3%81%91%E7%81%BD%E5%AE%B3%E6%99%82%E3%81%AB%E3%81%AF%E7%87%83%E6%96%99%E4%BE%9B%E7%B5%A6%E3%81%AE%E8%B2%AC%E4%BB%BB%E3%82%92%E6%9E%9C%E3%81%9F%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%81%AE%E3%81%AB%E5%B9%B3%E6%99%82%E3%81%AF%E5%AE%89%E3%81%8F%E5%8F%A9%E3%81%8B%E3%82%8C%E3%82%8B%E3%81%9D%E3%82%93%E3%81%AA%E7%8A%B6%E6%B3%81%E3%82%92%E5%A4%89%E3%81%88%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AB%E7%A7%81/1221878535973643/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "7-Eleven's Japanese Success: Adapting Convenience to ... 7-Eleven's Japanese Success: Adapting Convenience to ... LinkedIn https://www.linkedin.com > posts > c...",
+    "url": "https://www.linkedin.com/posts/cherif-bel-hadj-ali_japan-has-turned-a-convenience-store-into-activity-7504541213207937024-0txW",
+    "pass": 3
+   },
+   {
+    "quote": "3 Retail Lessons From the Man Who Built 7-Eleven Japan 3 Retail Lessons From the Man Who Built 7-Eleven Japan LinkedIn https://www.linkedin.com > pulse > 3...",
+    "url": "https://www.linkedin.com/pulse/3-retail-lessons-from-man-who-built-7-eleven-gapsf",
+    "pass": 3
+   },
+   {
+    "quote": "Japan barely has gas stations the way we know them. I run ... Japan barely has gas stations the way we know them. I run ... LinkedIn https://www.linkedin.com > posts > b...",
+    "url": "https://www.linkedin.com/posts/babirsultan_japan-barely-has-gas-stations-the-way-we-activity-7526633850668732416-0o_T",
+    "pass": 3
+   }
+  ]
+ },
+ "figures": {
+  "給油所数": [
+   {
+    "value": "472",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/250730.html",
+    "quote": "「揮発油販売業者数及び給油所数の推移（登録ベース）」（PDF形式：472KB）"
+   },
+   {
+    "value": "483",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/230728a.html",
+    "quote": "「揮発油販売業者数及び給油所数の推移（登録ベース）」（PDF形式：483KB）"
+   },
+   {
+    "value": "476",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/240729.html",
+    "quote": "「揮発油販売業者数及び給油所数の推移（登録ベース）」（PDF形式：476KB）"
+   },
+   {
+    "value": "１",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/data/20250730.pdf",
+    "quote": "１．揮発油販売業者数及び給油所数の推移 ・ ・ ・ ・ ・ １"
+   },
+   {
+    "value": "５",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/data/20250730.pdf",
+    "quote": "５．都道府県（所在地）別給油所数の推移 ・ ・ ・ ・ ・ ５"
+   },
+   {
+    "value": "32,333",
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/data/20250730.pdf",
+    "quote": "給油所数 32,333 31,467 30,747 30,070 29,637 29,005 28,475 27,963 27,414 27,00 9"
+   },
+   {
+    "value": "7",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "quote": "資源エネルギー庁の集計では、登録ベースの給油所数は令和7年度末（2026年3月31日）時点で26,412か所です"
+   }
+  ],
+  "工場数": [
+   {
+    "value": "2024",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "quote": "指定工場数（2024年度3.0万工場） 3.02万工場 3.04万工場 3.1万工場 3.2万工場"
+   },
+   {
+    "value": "9",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "quote": "認証工場数：約 9.2 万工場"
+   },
+   {
+    "value": "2024",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "quote": "指定工場数：2024年度3.0万工場→2029年度3.1万工場"
+   }
+  ],
+  "金額_万円": [
+   {
+    "value": "１５",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "quote": "‐ 上限額： １事業場当たり１５万円"
+   },
+   {
+    "value": "5",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "quote": "●補助率1/2以内、2/3以内･･･ 補助額5万円～150万円未満"
+   },
+   {
+    "value": "150",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "quote": "●補助率1/2以内、2/3以内･･･ 補助額5万円～150万円未満"
+   },
+   {
+    "value": "400",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "quote": "補助額150万円以上～400万円以下 ※条件により変化"
+   },
+   {
+    "value": "75",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "quote": "150万円 → 75万円 (75万円補助）"
+   },
+   {
+    "value": "8",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "quote": "58.8万円 → 14.7万円 (44.1万円補助）"
+   },
+   {
+    "value": "7",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "quote": "58.8万円 → 14.7万円 (44.1万円補助）"
+   },
+   {
+    "value": "1",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "quote": "58.8万円 → 14.7万円 (44.1万円補助）"
+   },
+   {
+    "value": "500",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "quote": "400～500 万円"
+   },
+   {
+    "value": "300",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "quote": "200～300 万円"
+   },
+   {
+    "value": "2,000",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "quote": "1,000～2,000 万円"
+   },
+   {
+    "value": "600",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "quote": "500～600 万円"
+   },
+   {
+    "value": "400",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "quote": "400 万円"
+   },
+   {
+    "value": "1,000",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "quote": "もしも資本金 1,000 万円の中小企業が設備を 500 万円で購入した場合、経営"
+   },
+   {
+    "value": "50",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "quote": "10%＝50 万円（※）法人税額が軽減されます"
+   },
+   {
+    "value": "3,000",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "quote": "の用に供した場合、即時償却又は取得価格の 10％（資本金 3,000 万円超１億円"
+   },
+   {
+    "value": "15",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "quote": "上限額：1事業場当たり15万円"
+   },
+   {
+    "value": "100",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "quote": "ガソリン税の「当分の間税率」廃止の影響を受けるSSを対象に、小規模事業者の法定検査・備品・研修（1SSあたり合計100万円以下）や、中小企業者等が油外収益（燃料以外の収益）を伸ばすための設備投資（補助率2/3、SS過疎地等は3/4）を支援する内容です"
+   },
+   {
+    "value": "3,000",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "quote": "地下タンクの効率化は3/4または2/3で上限3,000万円、簡易計量機は3/4または2/3で上限2,000万円"
+   },
+   {
+    "value": "2,000",
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "quote": "地下タンクの効率化は3/4または2/3で上限3,000万円、簡易計量機は3/4または2/3で上限2,000万円"
+   }
+  ]
+ },
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/250730.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/260824.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/230728a.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/240729.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/data/20250730.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jaspa.or.jp/member/data/num_change.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jaspa.or.jp/member/data/number.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wwwtb.mlit.go.jp/kyushu/content/000321849.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://kizuna-group.jp/nestlab/industry-automotive.html",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://forval-shoukei.jp/ss_lp/column/ss-haigyou-kaihi.html",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/booster_nobu/n/n4f9ffdee7698",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mrace.co.jp/story/story05/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mobinowa.com/column/293/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enecho.meti.go.jp/appli/public_offer/2025/0204_02.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://hojokin-agent.jp/subsidy/990",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enecho.meti.go.jp/appli/public_offer/2025/0227_02.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.enecho.meti.go.jp/appli/public_offer/2024/0124_02.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://medium.com/japancurious/a-shining-example-of-japans-customer-service-e9c22e95a7d7",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.nippon.com/en/articles/-/18587",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finance.biggo.com/news/efc15c80-d936-4e8e-adae-6022f3a2bfe2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/zz08/n/n2317fd8d61f7?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shop.advanceautoparts.com/r/car-culture/community/will-the-neighborhood-service-station-cease-to-exist",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.facebook.com/shinjiro.koizumi/posts/%E5%85%A8%E5%9B%BD%E3%81%AE%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%AE%E7%9A%86%E3%81%95%E3%82%93%E3%81%A8%E6%84%8F%E8%A6%8B%E4%BA%A4%E6%8F%9B%E5%9C%B0%E5%9F%9F%E3%81%AE%E3%83%A9%E3%82%A4%E3%83%95%E3%83%A9%E3%82%A4%E3%83%B3%E3%82%92%E5%AE%88%E3%82%8A%E7%B6%9A%E3%81%91%E7%81%BD%E5%AE%B3%E6%99%82%E3%81%AB%E3%81%AF%E7%87%83%E6%96%99%E4%BE%9B%E7%B5%A6%E3%81%AE%E8%B2%AC%E4%BB%BB%E3%82%92%E6%9E%9C%E3%81%9F%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%81%AE%E3%81%AB%E5%B9%B3%E6%99%82%E3%81%AF%E5%AE%89%E3%81%8F%E5%8F%A9%E3%81%8B%E3%82%8C%E3%82%8B%E3%81%9D%E3%82%93%E3%81%AA%E7%8A%B6%E6%B3%81%E3%82%92%E5%A4%89%E3%81%88%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AB%E7%A7%81/1221878535973643/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/cherif-bel-hadj-ali_japan-has-turned-a-convenience-store-into-activity-7504541213207937024-0txW",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pulse/3-retail-lessons-from-man-who-built-7-eleven-gapsf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/babirsultan_japan-barely-has-gas-stations-the-way-we-activity-7526633850668732416-0o_T",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "給油所数 推移 資源エネルギー庁 統計 SS数",
+   "results": [
+    "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/250730.html",
+    "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/260824.html",
+    "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/230728a.html",
+    "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/240729.html",
+    "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/data/20250730.pdf",
+    "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/sskasochi/",
+    "http://www.paj.gr.jp/statis/about",
+    "https://sanosemi.info/archives/214",
+    "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/data/230728-2.pdf",
+    "https://www.paj.gr.jp/statis/1013"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "自動車整備工場数 認証工場 指定工場 統計 整備振興会",
+   "results": [
+    "https://www.jaspa.or.jp/member/data/num_change.html",
+    "https://www.jaspa.or.jp/member/data/number.html",
+    "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "https://wwwtb.mlit.go.jp/kyushu/content/000321849.pdf",
+    "https://kizuna-group.jp/nestlab/industry-automotive.html",
+    "https://www.banzai.co.jp/media/category02/a56",
+    "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/kaigi/dai34/shiryou16-5-1.pdf",
+    "https://www.dekiteru.jp/report/hp_research/competition.html",
+    "https://www.g-oasis.jp/pdf/spec_cert/spec_cert_02.pdf",
+    "https://wwwtb.mlit.go.jp/shikoku/content/000344869.pdf"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ガソリンスタンド 経営者 インタビュー 後継者 廃業 課題",
+   "results": [
+    "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "https://forval-shoukei.jp/ss_lp/column/ss-haigyou-kaihi.html",
+    "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "https://note.com/booster_nobu/n/n4f9ffdee7698",
+    "https://mrace.co.jp/story/story05/",
+    "https://equitybank.jp/column/1202/",
+    "https://www.diamondv.jp/article/ahdSyK48V7Uuk43kf3VzEf?",
+    "https://relay.town/entrustments/kurakinennryou",
+    "https://lenker.co.jp/case-ma-04",
+    "https://forval-shoukei.jp/ss_lp/column/ss-atotsugi-nashi.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "整備工場 経営 課題 整備士不足 設備投資 補助金",
+   "results": [
+    "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "https://mobinowa.com/column/293/",
+    "https://www.tokyo-kst.jp/shoryokuka-k09.html?srsltid=AY6E963x1HccVJT22lf_1MTsewcD8tSiJF8yn02Pe0DAdL8eNRqR_EEB",
+    "https://inu-llc.co.jp/monohojo-automobile/",
+    "https://www.subsidyassociation.com/blog/categories/hojokin_syoryokuka",
+    "https://willshineoffice.com/4792/",
+    "https://rigid-consulting.com/column/【2026年最新】自動車整備工場の省力化に使える補/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ガソリンスタンド 設備 補助金 助成金 経産省",
+   "results": [
+    "https://www.enecho.meti.go.jp/appli/public_offer/2025/0204_02.html",
+    "https://hojokin-agent.jp/subsidy/990",
+    "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "https://www.enecho.meti.go.jp/appli/public_offer/2025/0227_02.html",
+    "https://www.enecho.meti.go.jp/appli/public_offer/2024/0124_02.html",
+    "https://www.hkd.meti.go.jp/hokno/20260520/index.htm",
+    "https://hojokin-agent.jp/subsidy/969",
+    "https://www.asahi.com/articles/ASV8R13HGV8RULFA00FM.html",
+    "https://www.enecho.meti.go.jp/appli/public_offer/2024/data/0207_09_01.pdf",
+    "https://shouene-hojokin.jp/articles/gasoline-shouene-hojokin/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "gas station owner Japan Japan gas stations decline statistics auto repair shops number",
+   "results": [
+    "https://medium.com/japancurious/a-shining-example-of-japans-customer-service-e9c22e95a7d7",
+    "https://www.youtube.com/watch?v=tefUgMFnxdY",
+    "https://www.nippon.com/en/articles/-/18587",
+    "https://finance.biggo.com/news/efc15c80-d936-4e8e-adae-6022f3a2bfe2",
+    "https://note.com/zz08/n/n2317fd8d61f7?hl=en",
+    "https://shop.advanceautoparts.com/r/car-culture/community/will-the-neighborhood-service-station-cease-to-exist",
+    "https://japannews.yomiuri.co.jp/business/companies/20210818-39734/",
+    "https://www.facebook.com/OnlyClassy/videos/japanese-fuel-stations-are-the-best-in-the-world-where-attention-to-detail-care-/1616829999273920/",
+    "https://www.youtube.com/watch?v=UfkZNS2rk10",
+    "https://www.nippon.com/en/japan-data/h01830/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com ガソリンスタンド経営者",
+   "results": [
+    "https://note.com/michelle33/n/n3d9482c31faa",
+    "https://note.com/booster_nobu/n/n4f9ffdee7698",
+    "https://note.com/booster_nobu",
+    "https://note.com/ncg_2025/n/ned23316bf3f2",
+    "https://note.com/booster_nobu/n/nb6d261c97814",
+    "https://note.com/booster_nobu/n/n15f6d97fe00f",
+    "https://note.com/booster_nobu/n/nd8bb857f1f85",
+    "https://note.com/booster_nobu/n/n4be7e2dfdd49",
+    "https://note.com/booster_nobu/n/n26e9f0576973",
+    "https://note.com/booster_nobu/n/n6a601e054a09"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com ガソリンスタンド経営者",
+   "results": [
+    "https://x.com/booster_nobu",
+    "https://x.com/booster_nobu/status/1934768840208249090",
+    "https://x.com/koichi_mikami",
+    "https://x.com/TSR_NEWS/status/2077188880579846431",
+    "https://x.com/michikof_ai/status/2120138630241173859",
+    "https://x.com/hirooishii6/status/2120379667937136988",
+    "https://x.com/urahoromuseum/status/2106904889779777791",
+    "https://x.com/kyushusanba/status/2126288217892917628",
+    "https://x.com/shimotsuke_np/status/2025103680895398227",
+    "https://x.com/kazuy1929/status/2065360705013141621"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:linkedin.com ガソリンスタンド経営者",
+   "results": [
+    "https://jp.linkedin.com/in/%E5%BA%B7%E4%B8%80-%E4%B8%89%E4%B8%8A-608179167",
+    "https://jp.linkedin.com/in/taiji-yamamoto-50907323a",
+    "https://jp.linkedin.com/posts/michikofuruya_%E6%8A%95%E8%B3%87%E5%AE%B6%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%AE%E4%BA%8C%E4%BA%BA%E4%B8%89%E8%84%9A%E3%81%A7%E7%94%9F%E3%81%BF%E5%87%BA%E3%81%99%E6%96%B0%E3%81%97%E3%81%84%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AE%E6%B4%BB%E7%94%A8%E6%B3%95%E5%B2%A1%E7%BE%8E%E6%99%BA%E5%AD%90-activity-7525905570458021888-YnVM",
+    "https://jp.linkedin.com/posts/funaisoken_%E3%83%88%E3%83%83%E3%83%97%E3%83%9A%E3%83%BC%E3%82%B8-activity-7174222106279235584-gv51",
+    "https://jp.linkedin.com/in/koichi-mikami-08817b167",
+    "https://jp.linkedin.com/in/yoshimura-kazuhiko-b94a065b",
+    "https://jp.linkedin.com/in/mamoru-kaneko-4583b553",
+    "https://jp.linkedin.com/in/hideki-kamimura-09120934",
+    "https://jp.linkedin.com/posts/chikara-hirosaki_%E8%87%AA%E5%AE%85%E3%81%AE1%E5%AE%A4%E3%81%A7%E8%B5%B7%E6%A5%AD%E3%81%97%E3%81%A6%E6%97%A5%E6%9C%AC%E6%9C%80%E5%A4%A7%E6%89%8B%E4%BC%81%E6%A5%AD%E3%81%AB%E5%8F%82%E7%94%BB%E3%81%97%E3%81%9F%E7%A4%BE%E9%95%B7-%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E5%A4%A7%E9%98%AA%E3%81%AB%E3%81%82%E3%82%8B%E5%AE%9F-activity-7447901168644562944-3nF4",
+    "https://ro.linkedin.com/company/musat-&-asociatii"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com ガソリンスタンド経営者",
+   "results": [
+    "https://www.facebook.com/shinjiro.koizumi/posts/%E5%85%A8%E5%9B%BD%E3%81%AE%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%AE%E7%9A%86%E3%81%95%E3%82%93%E3%81%A8%E6%84%8F%E8%A6%8B%E4%BA%A4%E6%8F%9B%E5%9C%B0%E5%9F%9F%E3%81%AE%E3%83%A9%E3%82%A4%E3%83%95%E3%83%A9%E3%82%A4%E3%83%B3%E3%82%92%E5%AE%88%E3%82%8A%E7%B6%9A%E3%81%91%E7%81%BD%E5%AE%B3%E6%99%82%E3%81%AB%E3%81%AF%E7%87%83%E6%96%99%E4%BE%9B%E7%B5%A6%E3%81%AE%E8%B2%AC%E4%BB%BB%E3%82%92%E6%9E%9C%E3%81%9F%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%81%AE%E3%81%AB%E5%B9%B3%E6%99%82%E3%81%AF%E5%AE%89%E3%81%8F%E5%8F%A9%E3%81%8B%E3%82%8C%E3%82%8B%E3%81%9D%E3%82%93%E3%81%AA%E7%8A%B6%E6%B3%81%E3%82%92%E5%A4%89%E3%81%88%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AB%E7%A7%81/1221878535973643/",
+    "https://www.facebook.com/matsuo.akihito/posts/%E4%B8%8D%E5%99%A8%E7%94%A8%E3%81%AA%E3%81%84%E3%81%84%E4%BA%BA%E3%81%8C%E4%BC%9A%E7%A4%BE%E3%82%92%E6%94%AF%E3%81%88%E3%82%8B50%E4%BB%A3%E5%A5%B3%E6%80%A7%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%8B%E3%82%89%E8%81%9E%E3%81%84%E3%81%9F%E6%84%8F%E5%A4%96%E3%81%AA%E6%8E%A1%E7%94%A8%E8%AB%96%E5%85%88%E6%97%A5%E5%9C%B0%E6%96%B9%E3%81%A7%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%82%92%E7%B5%8C%E5%96%B6%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B50%E4%BB%A3%E3%81%AE%E5%A5%B3%E6%80%A7%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%8B%E3%82%89%E6%8E%A1%E7%94%A8%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E9%9D%A2%E7%99%BD%E3%81%84%E8%A9%B1%E3%82%92%E8%81%9E%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F/28621560777464084/",
+    "https://www.facebook.com/RoadsideManegment/",
+    "https://www.facebook.com/waraokoshi/posts/%E5%92%8C%E8%89%AF%E3%81%AE%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%8C%E9%96%89%E5%BA%97-%E5%92%8C%E8%89%AF%E7%94%BA%E3%81%AE%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%8C%E6%96%BD%E8%A8%AD%E3%81%AE%E8%80%81%E6%9C%BD%E5%8C%96%E3%81%A8%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%AE%E9%AB%98%E9%BD%A2%E5%8C%96%E3%82%92%E7%90%86%E7%94%B1%E3%81%AB%E9%96%89%E5%BA%97%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E5%89%B5%E6%A5%AD%E4%BB%A5%E6%9D%A53%E4%BB%A375%E5%B9%B4%E3%81%AB%E3%82%8F%E3%81%9F%E3%81%A3%E3%81%A6%E9%87%91%E7%89%A9%E5%BA%97%E3%81%A8%E5%85%B1%E3%81%AB%E7%87%83%E6%96%99%E3%81%AE%E4%BE%9B%E7%B5%A6%E3%81%8C%E8%A1%8C/813449117489857/",
+    "https://www.facebook.com/SkillPath.JP/",
+    "https://www.facebook.com/aoyamasyouji/posts/%E7%AC%B9%E5%B7%9D%E3%83%9E%E3%82%A4%E3%82%AB%E3%83%BC%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%81%A7%E3%81%99%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AF%E3%81%BC%E3%81%A3%E3%81%9F%E3%81%8F%E3%82%8A%E9%9D%92%E5%B1%B1%E7%A4%BE%E9%95%B7%E3%81%8C%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E7%B5%8C%E5%96%B6%E3%81%AE%E5%AE%9F%E6%85%8B%E3%82%92%E6%98%8E%E3%81%8B%E3%81%97%E3%81%BE%E3%81%99youtube%E6%9B%B4%E6%96%B0%E3%81%97%E3%81%A6%E3%81%BE%E3%81%99%E3%81%AE%E3%81%A7%E6%98%AF%E9%9D%9E%E3%81%94%E8%A6%A7%E3%81%84%E3%81%9F%E3%81%A0%E3%81%91%E3%82%8B%E3%81%A8%E5%AC%89%E3%81%97%E3%81%84%E3%81%A7%E3%81%99%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D/1785892422629956/",
+    "https://www.facebook.com/hakatarinri/posts/%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%E4%BB%8A%E9%80%B1%E3%82%82%E9%87%91%E6%9B%9C%E6%97%A5%E3%82%82%E3%82%82%E3%81%A1%E3%82%8D%E3%82%93%E5%BF%83%E3%81%AE%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E5%8D%9A%E5%A4%9A%E3%81%AE%E7%B5%8C%E5%96%B6%E8%80%85%E3%83%A2%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E3%81%B8%E3%83%8F%E3%82%A4%E3%82%AA%E3%82%AF%E6%BA%80%E3%82%BF%E3%83%B3%E3%81%AB%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%82%87%E3%81%86%E4%BB%8A%E9%80%B1%E3%81%AE%E8%AC%9B%E5%B8%AB%E3%81%AF%E6%B2%96%E7%B8%84%E3%81%8B%E3%82%89%E6%B3%95%E4%BA%BA%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%90%E3%82%A4%E3%82%B6/4997975240226286/",
+    "https://www.facebook.com/chiikizukan/posts/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%8B%E3%82%89%E6%AC%A1%E4%B8%96%E4%BB%A3%E3%81%AE%E3%82%AB%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%95%E4%BD%93%E9%A8%93%E3%81%B8%E5%9C%B0%E5%9F%9F%E7%99%BA%E6%96%B0%E8%A6%8F%E4%BA%8B%E6%A5%AD%E3%82%B0%E3%83%AD%E3%83%BC%E3%82%B9%E3%81%AE%E8%A9%B1%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%B8%E3%83%A3%E3%82%B9%E3%83%88%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%83%8D%E3%83%83%E3%83%88%E3%81%AF%E5%9C%B0%E5%9F%9F%E3%81%AB%E6%A0%B9%E3%81%96%E3%81%97%E3%81%9F%E3%82%AB%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%95%E7%B7%8F%E5%90%88%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E4%BC%81%E6%A5%AD%E3%81%A8%E3%81%97%E3%81%A6%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF/795685423571576/",
+    "https://www.facebook.com/photo.php?fbid=1043414248712899&set=a.117118758009124&type=3",
+    "https://www.facebook.com/denfaminicogamer/videos/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E7%B5%8C%E5%96%B6%E3%82%B7%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3the-last-gas-station4%E6%9C%8828%E6%97%A5%E3%81%AB%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E6%B1%BA%E5%AE%9Ahttpsnewsdenfaminicogamerjpnew/4404831399751354/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ガソリンスタンド経営者 note 社長",
+   "results": [
+    "https://note.com/booster_nobu/n/n15f6d97fe00f",
+    "https://note.com/booster_nobu/n/nfc03ccb4b34e",
+    "https://note.com/booster_nobu/n/n4f9ffdee7698",
+    "https://note.com/magosin2000/n/n6458864ea951",
+    "https://note.com/booster_nobu/n/n90b27d2df8cc",
+    "https://bikalabo.com/fchq/news_post_bb/OhHWpeAK",
+    "https://note.com/booster_nobu/n/nd8bb857f1f85",
+    "https://note.com/booster_nobu/n/n4dd2eceac77c",
+    "https://g-stand.com/about.html",
+    "https://note.com/booster_nobu"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ガソリンスタンド経営者 X 投稿",
+   "results": [
+    "https://note.com/booster_nobu/n/n18c48d677b6e",
+    "https://www.roadsidekeiei.com/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%8C%E5%8A%B9%E6%9E%9C%E7%9A%84%E3%81%ABsns%E3%81%A8%E3%83%96%E3%83%AD%E3%82%B0%E3%82%92%E6%B4%BB%E7%94%A8%E3%81%99/",
+    "https://x.com/booster_nobu",
+    "https://www.youtube.com/watch?v=as6eNc_b6Z8",
+    "https://www.reddit.com/r/Entrepreneurship/comments/1o8cqyv/do_gas_station_owners_make_a_lot_of_money/?tl=ja",
+    "https://www.bbc.com/japanese/features-and-analysis-58715653",
+    "https://gigazine.net/news/20160915-chevrolet-positivity-pump/",
+    "https://www.e-aidem.com/ch/jimocoro/entry/asano06/",
+    "https://x.com/quyi_k/status/2118706879211929913",
+    "https://x.com/cheeeese9d/status/2126311691592057174"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "gas station owner Japan site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/posts/cherif-bel-hadj-ali_japan-has-turned-a-convenience-store-into-activity-7504541213207937024-0txW",
+    "https://www.linkedin.com/pulse/3-retail-lessons-from-man-who-built-7-eleven-gapsf",
+    "https://www.linkedin.com/posts/babirsultan_japan-barely-has-gas-stations-the-way-we-activity-7526633850668732416-0o_T",
+    "https://www.linkedin.com/in/keita-enjoji-986b70248",
+    "https://jp.linkedin.com/in/daisuke-shinozuka-06716a107",
+    "https://www.linkedin.com/in/kazuhiro-nishimoto-44182958",
+    "https://sg.linkedin.com/in/keigo-miyata-b4746313a",
+    "https://au.linkedin.com/company/eneosgroup?trk=public_profile_topcard-current-company",
+    "https://au.linkedin.com/in/andrew-tan-77048852",
+    "https://jp.linkedin.com/in/haruo-watanabe-3794b037"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {}
+}

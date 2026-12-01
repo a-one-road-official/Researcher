@@ -1,0 +1,1644 @@
+{
+ "name": "Dealhub",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Technology / B2B Infrastructure｜リマイン1",
+ "researched_at": "2026-12-01T05:01:58.514151+00:00",
+ "official_url": "https://dealhub.io/",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$84.5M",
+    "url": "https://getlatka.com/companies/dealhubio",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "DealHub AI turns customer conversations into configured quotes, commercial context into approved deals, and signed contracts into subscription billing. AI agents execute the work, governed by your business rules across the revenue lifecycle.",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 1000s of AI-native and global enterprises",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "DealHub AI connects CPQ, contracts, subscriptions, and billing in one platform. Commercial context guides sellers and agents; built-in governance applies your business rules for predictable execution.",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Prompt. Price. Quote.",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Agents turn buyer needs into optimized pricing and ready-to-send quotes, working autonomously from call to proposal within your pricing and approval rules and governance.",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Run deals in a shared space that helps buyers decide faster, with AI surfacing risk, mapping stakeholders, creating content, updating quotes in real time, and recommending next actions.",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Understand. Predict. Adapt.",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Drive continuous revenue optimization with AI insights, predictions, and A/B testing, modelling how consumption and pricing decisions impact revenue and forecasts.",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing, approvals, terms, billing rules, and revenue controls are enforced across the lifecycle.",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Every recommendation, approval, change, and output can be traced.",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Keep the agreed terms connected from the first proposal through the customer lifecycle.",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Sell any pricing model",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Subscription, consumption and hybrid deals with usage credits, minimum commits and overages. Sellers and agents quote under the same pricing rules.",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Applies price books and discount guardrails.",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Checking discount against price policy",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Routes exceptions to the right approver.",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Proposes counter-terms within policy.",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Prepares renewals before the term ends.",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Preparing the renewal quote",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "“Pricing agility has been extremely, extremely important… DealHub AI allows us to think about the changes we need to make without ever having to question, Can we do this in our system? Are we going to break something?”",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "“Now sellers can see within their DealRoom exactly where approvals sit, improving SLAs and reducing friction.”",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "“The Netherlands team won the prize for the DealHub CPQ project because, ultimately, we went live on time, within budget, and in scope.”",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Global Product Manager Pricing",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Everything you need to know about moving your quote-to-revenue process onto DealHub AI. Can't find your answer? Talk to our team.",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "DealHub AI is the Agentic Quote-to-Revenue platform. It connects CPQ, DealRoom, Contract Management, Subscription Management, Billing and Revenue Recognition on one governed execution layer. Your pricing rules, approvals and deal terms apply from the first quote through to recognized revenue. You keep your CRM and retire legacy CPQ, spreadsheets and disconnected billing tools.",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Partner Program for Consultants and Resellers - DealHub AI",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Expand your solution portfolio with a unified Revenue Platform, CPQ, CLM, Digital Sales Room, and Subscription Billing, built to scale with mid-market and enterprise businesses and adopted by sales teams.",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Leverage the #1-rated CPQ platform, co-marketing opportunities, and expert support to drive success.",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Empower your customers with a CPQ-centered revenue platform that accelerates deal cycles, ensures predictable revenue, and streamlines SaaS sales workflows.",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Automate quoting and approvals to enhance efficiency and close deals faster.",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Maximize Your Growth with the DealHub Partner Program",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock exclusive partner benefits including competitive commissions, co-marketing, and sales enablement, to drive revenue and scale your business faster.",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Get priority access to training, certification, and revenue enablement.",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Sales & Marketing Materials",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Gain exclusive access to high-converting sales collateral and joint marketing campaigns.",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Use premium branding and promotional content to position your business",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "DealHub partners include system integrators, VARs, consulting firms, and technology providers focused on revenue operations, CPQ, and subscription management.",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Partner Program Benefits",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Partners gain access to referral commissions, exclusive enablement resources, co-branded sales and marketing materials, media kits, and certification programs to enhance their knowledge and expertise.",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Is there a cost to join the partner program?",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "There is no upfront cost to join the referral program. However, implementation and reseller partners may need to complete certification and training to qualify for deployments.",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Will DealHub provide sales and marketing support?",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes! Partners receive sales enablement resources, marketing materials, and co-branding opportunities to help generate leads and close deals.",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Certified implementation partners receive access to technical resources, API documentation, training, and DealHub’s support team to ensure smooth deployments.",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "While technical expertise is helpful, it’s not required for referral and reseller partners. Implementation partners should have experience in CRM integrations and revenue operations best practices.",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "DealHub seamlessly integrates with Salesforce, HubSpot, Microsoft Dynamics, NetSuite, and other leading CRMs, PRMs, and ERPs to enable connected revenue operations.",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Partners can leverage DealHub’s robust API to embed CPQ, automate revenue workflows, and create custom integrations that enhance sales and billing processes.",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes! DealHub’s headless CPQ and API-first approach make it easy to embed into any sales motion, whether self-service, e-commerce, or partner-led quoting.",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Certification timelines vary based on the partner track, but most partners complete sales or implementation training within a few weeks.",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Once you submit your application, the DealHub team will review it and schedule an onboarding call to discuss partnership opportunities and requirements.",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": ", Product Designer · Product",
+    "url": "https://dealhub.io/company/",
+    "pass": 1
+   },
+   {
+    "quote": ", Presales Solution Expert · Sales",
+    "url": "https://dealhub.io/company/",
+    "pass": 1
+   },
+   {
+    "quote": ", Business Development Representative · Sales",
+    "url": "https://dealhub.io/company/",
+    "pass": 1
+   },
+   {
+    "quote": ", Head of social media · Marketing",
+    "url": "https://dealhub.io/company/",
+    "pass": 1
+   },
+   {
+    "quote": ", Creative Design & UX/UI Team Lead · Marketing",
+    "url": "https://dealhub.io/company/",
+    "pass": 1
+   },
+   {
+    "quote": ", Organic Growth Manager · Marketing",
+    "url": "https://dealhub.io/company/",
+    "pass": 1
+   },
+   {
+    "quote": ", Inbound Sales Representative · Sales",
+    "url": "https://dealhub.io/company/",
+    "pass": 1
+   },
+   {
+    "quote": ", Product Manager (DealRoom) · Product",
+    "url": "https://dealhub.io/company/",
+    "pass": 1
+   },
+   {
+    "quote": ", Marketing Data & BI Analyst · Marketing",
+    "url": "https://dealhub.io/company/",
+    "pass": 1
+   },
+   {
+    "quote": ", Chief Marketing Officer · C-Suite",
+    "url": "https://dealhub.io/company/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by 1000s of AI-native and global enterprises",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "WorldVue reprices hardware components in about five minutes as manufacturer costs shift",
+    "url": "https://dealhub.io/customers/case-study-worldvue/",
+    "pass": 1
+   },
+   {
+    "quote": "“There is a lot of volatility in the market right now. You have RAM shortages, you are having pricing fluctuations from pretty much every major manufacturer… The ability for us to ensure that our pricing and our cost bases are up to date is crucial.”",
+    "url": "https://dealhub.io/customers/case-study-worldvue/",
+    "pass": 1
+   },
+   {
+    "quote": "DealHub AI gave WorldVue cost and pricing rules that live inside the quoting process rather than beside it. Previously, manufacturer price changes reached quotes only when someone remembered to carry them across, and the margin exposure from that lag went unmeasured. Now a cost change lands once and applies to every quote after it, with component repricing taking about 5 minutes.",
+    "url": "https://dealhub.io/customers/case-study-worldvue/",
+    "pass": 1
+   },
+   {
+    "quote": "MedixSafe's team was fully productive within a day of go-live, after about two weeks of hands-on training. Month-end close dropped from 20 hours to 2 within that first cycle, the fastest-moving metric in this case study.",
+    "url": "https://dealhub.io/customers/case-study-medixsafe/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 1000s of AI-native and global enterprises",
+    "url": "https://dealhub.io/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Deals & Discounts",
+    "url": "https://www.dealhub.sale/deals/japan",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "DealHub AI turns customer conversations into configured quotes, commercial context into approved deals, and signed contracts into subscription billing. AI agents execute the work, governed by your business rules across the revenue lifecycle.",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Automate invoicing and RevRec across recurring, usage, & hybrid revenue models, with AI agents driving collections, reconciliation, and anomaly detection, and recommending next-best actions when exceptions arise.",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Drive continuous revenue optimization with AI insights, predictions, and A/B testing, modelling how consumption and pricing decisions impact revenue and forecasts.",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Every quote, contract, subscription, invoice, and revenue event runs from a shared commercial record.",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing, approvals, terms, billing rules, and revenue controls are enforced across the lifecycle.",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Your sellers and agents know the deal at every stage of the revenue lifecycle.",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Custom revenue motions",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "The quoted commit carries into the order form, each amendment and the billing schedule. Usage returns to your meter and ERP without re-keying.",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Run revenue from wherever work happens. Connect your AI tools and agents through MCP and APIs to execute revenue actions through DealHub AI.",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Build agents on revenue skills, with the commercial context to act.",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "VP Revenue Operations",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Everything you need to know about moving your quote-to-revenue process onto DealHub AI. Can't find your answer? Talk to our team.",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "DealHub AI is the Agentic Quote-to-Revenue platform. It connects CPQ, DealRoom, Contract Management, Subscription Management, Billing and Revenue Recognition on one governed execution layer. Your pricing rules, approvals and deal terms apply from the first quote through to recognized revenue. You keep your CRM and retire legacy CPQ, spreadsheets and disconnected billing tools.",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Your AI tools and agents connect to DealHub AI through MCP and headless APIs, so they can quote and execute revenue actions with the same products, pricing, policies and permissions your sellers use. The same governance applies whether a rep or an agent takes the action.",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. With DealHub AI, your RevOps or sales ops admins own pricing rules, bundles, discounts and approval logic within clearly stated system boundaries. Price changes, new products and rule updates are admin work, not developer tickets. Admin training is part of implementation, so your team owns the system after go-live.",
+    "url": "https://dealhub.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Partner with DealHub, Unlock New Revenue.",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Expand your solution portfolio with a unified Revenue Platform, CPQ, CLM, Digital Sales Room, and Subscription Billing, built to scale with mid-market and enterprise businesses and adopted by sales teams.",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Empower your customers with a CPQ-centered revenue platform that accelerates deal cycles, ensures predictable revenue, and streamlines SaaS sales workflows.",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Companies are looking for faster, frictionless sales execution. DealHub gives you the tools to deliver it, while unlocking new revenue for your business.",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock New Revenue Streams",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock exclusive partner benefits including competitive commissions, co-marketing, and sales enablement, to drive revenue and scale your business faster.",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Get priority access to training, certification, and revenue enablement.",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "DealHub partners include system integrators, VARs, consulting firms, and technology providers focused on revenue operations, CPQ, and subscription management.",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "While technical expertise is helpful, it’s not required for referral and reseller partners. Implementation partners should have experience in CRM integrations and revenue operations best practices.",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "DealHub seamlessly integrates with Salesforce, HubSpot, Microsoft Dynamics, NetSuite, and other leading CRMs, PRMs, and ERPs to enable connected revenue operations.",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Partners can leverage DealHub’s robust API to embed CPQ, automate revenue workflows, and create custom integrations that enhance sales and billing processes.",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": ", REVENUE HUB VP Engineering · Billing Solution",
+    "url": "https://dealhub.io/company/",
+    "pass": 1
+   },
+   {
+    "quote": ", VP Revenue Marketing · Marketing",
+    "url": "https://dealhub.io/company/",
+    "pass": 1
+   },
+   {
+    "quote": ", Senior Director of Revenue Operations · Sales",
+    "url": "https://dealhub.io/company/",
+    "pass": 1
+   },
+   {
+    "quote": ", Chief Revenue Officer · C-Suite",
+    "url": "https://dealhub.io/company/",
+    "pass": 1
+   },
+   {
+    "quote": "From the very beginning, we understood how technology can change the game for revenue teams. It’s what led us to believe in the power of software to improve sales efficiency and productivity when channeled through innovation. We have changed the way sales teams sell, and the experience buyers gain from this.",
+    "url": "https://dealhub.io/company/",
+    "pass": 1
+   },
+   {
+    "quote": "2 ICs held flat while ARR and the sales organization grew.",
+    "url": "https://dealhub.io/customers/case-study-writer/",
+    "pass": 1
+   },
+   {
+    "quote": "VP Revenue Operations",
+    "url": "https://dealhub.io/customers/case-study-writer/",
+    "pass": 1
+   },
+   {
+    "quote": "WRITER’s RevOps team captures usage entitlements on the front end in DealHub CPQ and passes them to Orb, the marriage of data that unlocks downstream, usage-based expansion.",
+    "url": "https://dealhub.io/customers/case-study-writer/",
+    "pass": 1
+   },
+   {
+    "quote": "The marriage of data that unlocks downstream expansion",
+    "url": "https://dealhub.io/customers/case-study-writer/",
+    "pass": 1
+   },
+   {
+    "quote": "“What DealHub is capturing on the front end is the entitlements that Orb is going to allow the customer to have… which we hope is gonna be the vast majority of the ARR that our business is running off of.”",
+    "url": "https://dealhub.io/customers/case-study-writer/",
+    "pass": 1
+   },
+   {
+    "quote": "DealHub AI won WRITER's evaluation on the two criteria its RevOps team weighted above the rest, ease of administration and the quoting experience for reps. Previously, no tool in the evaluation had to prove it could keep pace with a pricing model still being rewritten. Now those same two criteria carry the consumption pricing motion.",
+    "url": "https://dealhub.io/customers/case-study-writer/",
+    "pass": 1
+   },
+   {
+    "quote": "WRITER’s RevOps team owns CPQ administration, the full rollout, and every pricing and packaging change, investing more in administration upfront so the rest of the revenue organization can move faster.",
+    "url": "https://dealhub.io/customers/case-study-writer/",
+    "pass": 1
+   },
+   {
+    "quote": "WRITER’s Deal Desk owns renewals, using DealHub DealRoom to generate and send renewal quotes automatically, and held at 2 ICs, with zero hires added, as ARR and the sales org grew.",
+    "url": "https://dealhub.io/customers/case-study-writer/",
+    "pass": 1
+   },
+   {
+    "quote": "Everything you need to know about moving your quote-to-revenue process onto DealHub AI. Can't find your answer? Talk to our team.",
+    "url": "https://dealhub.io/customers/case-study-writer/",
+    "pass": 1
+   },
+   {
+    "quote": "What kind of revenue organization is this approach best suited for?",
+    "url": "https://dealhub.io/customers/case-study-writer/",
+    "pass": 1
+   },
+   {
+    "quote": "Director of Revenue Operations",
+    "url": "https://dealhub.io/customers/case-study-worldvue/",
+    "pass": 1
+   },
+   {
+    "quote": "RevOps and revenue leaders at enterprise property-technology and hospitality-services companies still running pricing through a shared spreadsheet with executive-only sign-off.",
+    "url": "https://dealhub.io/customers/case-study-worldvue/",
+    "pass": 1
+   },
+   {
+    "quote": "The team carries a single opportunity record from CRM into quoting, without manual re-entry.",
+    "url": "https://dealhub.io/customers/case-study-worldvue/",
+    "pass": 1
+   },
+   {
+    "quote": "DealHub AI gave WorldVue cost and pricing rules that live inside the quoting process rather than beside it. Previously, manufacturer price changes reached quotes only when someone remembered to carry them across, and the margin exposure from that lag went unmeasured. Now a cost change lands once and applies to every quote after it, with component repricing taking about 5 minutes.",
+    "url": "https://dealhub.io/customers/case-study-worldvue/",
+    "pass": 1
+   },
+   {
+    "quote": "Native Microsoft Dynamics 365, with a single opportunity record carried from CRM into quoting and no manual re-entry.",
+    "url": "https://dealhub.io/customers/case-study-worldvue/",
+    "pass": 1
+   },
+   {
+    "quote": "Everything you need to know about moving your quote-to-revenue process onto DealHub AI. Can't find your answer? Talk to our team.",
+    "url": "https://dealhub.io/customers/case-study-worldvue/",
+    "pass": 1
+   },
+   {
+    "quote": "Approvers decide on one notification that already carries the deal's P&L.",
+    "url": "https://dealhub.io/customers/case-study-allot/",
+    "pass": 1
+   },
+   {
+    "quote": "Margin and Guardrails Arrive Together",
+    "url": "https://dealhub.io/customers/case-study-allot/",
+    "pass": 1
+   },
+   {
+    "quote": "An IT or business applications manager who owns CPQ at a global hardware and software vendor, where a single quote can carry a bill of materials, a CapEx or OpEx model, a regional currency and a finance approval.",
+    "url": "https://dealhub.io/customers/case-study-allot/",
+    "pass": 1
+   },
+   {
+    "quote": "Our supply chain and planning teams keep stopping to fix quotes that were already approved. Why is a configuration error ours to catch after the purchase order arrives?",
+    "url": "https://dealhub.io/customers/case-study-allot/",
+    "pass": 1
+   },
+   {
+    "quote": "Allot's approvers decide on one notification that already carries the deal's margin and its approval path.",
+    "url": "https://dealhub.io/customers/case-study-allot/",
+    "pass": 1
+   },
+   {
+    "quote": "Encoded Commercial Logic, Owned by the Business",
+    "url": "https://dealhub.io/customers/case-study-allot/",
+    "pass": 1
+   },
+   {
+    "quote": "DealHub AI put the whole deal, margin included, into the approval request itself. Previously, Allot's approvers left the request to search Salesforce or ask the deal team before they could sign off, and a cycle stretched out while they waited. Now the rules and templates carry every figure an approver needs, and approvals run 50% faster.",
+    "url": "https://dealhub.io/customers/case-study-allot/",
+    "pass": 1
+   },
+   {
+    "quote": "Everything you need to know about moving your quote-to-revenue process onto DealHub AI. Can't find your answer? Talk to our team.",
+    "url": "https://dealhub.io/customers/case-study-allot/",
+    "pass": 1
+   },
+   {
+    "quote": "Lean revenue and sales operations teams running subscription pricing across more than one price book on HubSpot, without a dedicated CPQ admin on staff.",
+    "url": "https://dealhub.io/customers/case-study-medixsafe/",
+    "pass": 1
+   },
+   {
+    "quote": "Ops carried the base price book and the partner price book with no system enforcing either.",
+    "url": "https://dealhub.io/customers/case-study-medixsafe/",
+    "pass": 1
+   },
+   {
+    "quote": "MedixSafe operates with a lean operations team focused on building scalable processes that support business growth without increasing administrative overhead. . Scaling without adding headcount is an explicit priority: Leonie Christiani, Chief Operating Officer , says \"A big part of my role is figuring out how we continue to scale the business without adding headcount. “ .\"",
+    "url": "https://dealhub.io/customers/case-study-medixsafe/",
+    "pass": 1
+   },
+   {
+    "quote": "Everything you need to know about moving your quote-to-revenue process onto DealHub AI. Can't find your answer? Talk to our team.",
+    "url": "https://dealhub.io/customers/case-study-medixsafe/",
+    "pass": 1
+   },
+   {
+    "quote": "Hear it from the teams who run revenue",
+    "url": "https://dealhub.io/customers/",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Partner Program for Consultants and Resellers - DealHub AI",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Maximize Your Growth with the DealHub Partner Program",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "How do I apply to become a partner?",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Partner Program Benefits",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Is there a cost to join the partner program?",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "There is no upfront cost to join the referral program. However, implementation and reseller partners may need to complete certification and training to qualify for deployments.",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "While technical expertise is helpful, it’s not required for referral and reseller partners. Implementation partners should have experience in CRM integrations and revenue operations best practices.",
+    "url": "https://dealhub.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Camunda's accounting team reviews closed-won product and pricing detail that arrives in NetSuite already, by SKU, with reseller commissions attached.",
+    "url": "https://dealhub.io/customers/case-study-camunda/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": ", Email Marketing Manager · Marketing",
+    "url": "https://dealhub.io/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Quote approvals ran through email threads.",
+    "url": "https://dealhub.io/customers/case-study-writer/",
+    "pass": 1
+   },
+   {
+    "quote": "Every approval routes through Slack, with email notifications off.",
+    "url": "https://dealhub.io/customers/case-study-writer/",
+    "pass": 1
+   },
+   {
+    "quote": "Approvers clear every quote in Slack, with email notifications off. WRITER's Deal Desk uses DealHub DealRoom to generate and send renewal quotes automatically.",
+    "url": "https://dealhub.io/customers/case-study-writer/",
+    "pass": 1
+   },
+   {
+    "quote": "Every approval in Slack, no more email notifications",
+    "url": "https://dealhub.io/customers/case-study-writer/",
+    "pass": 1
+   },
+   {
+    "quote": "WRITER clears every quote approval in Slack, with email notifications turned off",
+    "url": "https://dealhub.io/customers/case-study-writer/",
+    "pass": 1
+   },
+   {
+    "quote": "“We don’t even have email notifications on. We’re doing all of our quote approvals in Slack, and that’s working very well because we’re able to structure those messages to make sure we’re giving the right information to the approvers.”",
+    "url": "https://dealhub.io/customers/case-study-writer/",
+    "pass": 1
+   },
+   {
+    "quote": "DealHub AI gave WRITER quote approvals that route through Slack, structured so each approver sees only what that discount type requires. Previously, approvals ran through email threads inside an organization where a full day can pass without anyone opening email. Now every approval clears in the channel the team already works in.",
+    "url": "https://dealhub.io/customers/case-study-writer/",
+    "pass": 1
+   },
+   {
+    "quote": "Approvers read the P&L in the notification and decide without leaving the email",
+    "url": "https://dealhub.io/customers/case-study-allot/",
+    "pass": 1
+   },
+   {
+    "quote": "“DealHub approval allows us to approve, I think even 50% faster than what they did in the past. In the past, they needed to chase for additional information… And today… they can have everything they need at the first email…”",
+    "url": "https://dealhub.io/customers/case-study-allot/",
+    "pass": 1
+   },
+   {
+    "quote": "Email and Slack Notifications",
+    "url": "https://dealhub.io/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Our legal team edits every non-standard quote in a PDF and emails it back. Who is tracking what changed between the version we sent and the version we signed?",
+    "url": "https://dealhub.io/customers/case-study-appgate/",
+    "pass": 1
+   },
+   {
+    "quote": "Legal held the only editable copy, working on PDFs pulled out of the system and returned by email.",
+    "url": "https://dealhub.io/customers/case-study-appgate/",
+    "pass": 1
+   },
+   {
+    "quote": "Excel pricing and email approvals replaced by guardrails and an audit trail the business sets.",
+    "url": "https://dealhub.io/customers/case-study-braze/",
+    "pass": 1
+   },
+   {
+    "quote": "A Deal Desk leader at a public company who owns pricing, approvals and the sales team's daily deal structure, and whose spreadsheet-and-email process no longer stands up to an auditor. At Braze, that leader ran the CPQ selection.",
+    "url": "https://dealhub.io/customers/case-study-braze/",
+    "pass": 1
+   },
+   {
+    "quote": "DealHub CPQ replaced an Excel pricing calculator and email approvals. Pricing guidelines, discount approvals and audit trails now sit in one system connected to Salesforce, and Deal Desk administers it without a partner.",
+    "url": "https://dealhub.io/customers/case-study-braze/",
+    "pass": 1
+   },
+   {
+    "quote": "Our approvals run over email. Where is the audit trail when Legal or Revenue Accounting asks for it?",
+    "url": "https://dealhub.io/customers/case-study-braze/",
+    "pass": 1
+   },
+   {
+    "quote": "Approvals ran over email, with stakeholders chasing contract versions and updates.",
+    "url": "https://dealhub.io/customers/case-study-braze/",
+    "pass": 1
+   },
+   {
+    "quote": "Every approval carries an audit trail Finance and Legal can report on, instead of an email thread.",
+    "url": "https://dealhub.io/customers/case-study-braze/",
+    "pass": 1
+   },
+   {
+    "quote": "Braze moved pricing and approvals out of Excel and email into one audited system",
+    "url": "https://dealhub.io/customers/case-study-braze/",
+    "pass": 1
+   },
+   {
+    "quote": "DealHub AI gave Braze's Deal Desk one system for pricing, discounts and approvals, with an audit trail. Previously, pricing ran in an Excel calculator, approvals ran over email, and the only discount data was what reps reported about themselves. Now discount by rep and by team is reported from the system, and every approval can be shown to an auditor.",
+    "url": "https://dealhub.io/customers/case-study-braze/",
+    "pass": 1
+   },
+   {
+    "quote": "How Camunda Cut Approvals From a Week to 2 Days by Taking Order Forms Out of Email - DealHub AI",
+    "url": "https://dealhub.io/customers/case-study-camunda/",
+    "pass": 1
+   },
+   {
+    "quote": "Camunda's deal desk moved SKU-level pricing, discount limits and stacked approvals out of email, Slack and Word documents into DealHub CPQ, with quotes, approvals and closed-won product detail landing in Salesforce and then NetSuite.",
+    "url": "https://dealhub.io/customers/case-study-camunda/",
+    "pass": 1
+   },
+   {
+    "quote": "Our order forms go out as emailed Word documents and nobody knows which version is final. Where is the record when an auditor asks how we got to a number?",
+    "url": "https://dealhub.io/customers/case-study-camunda/",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing and discounts were settled in email and Slack, so accountability for a deal structure sat in documents and tribal knowledge rather than in a system.",
+    "url": "https://dealhub.io/customers/case-study-camunda/",
+    "pass": 1
+   },
+   {
+    "quote": "Approvals ran across Salesforce, email and Slack, so a leader decided without the prior context and deal desk chased each layer by hand.",
+    "url": "https://dealhub.io/customers/case-study-camunda/",
+    "pass": 1
+   },
+   {
+    "quote": "“Before DealHub, our approvals took at least a week between everybody via email or Slack messages… average approval is two business days, and that’s with multiple approvers globally… My CRO gets to see comments and additional context all the way down the chain.”",
+    "url": "https://dealhub.io/customers/case-study-camunda/",
+    "pass": 1
+   },
+   {
+    "quote": "Camunda's deal desk got stacked approvals it configures itself, routing a deal through each leadership layer before the CRO. Previously approvals ran through forwarded email and Slack, so leaders read commercials out of context and deal desk checked on every approver daily. Now an approval takes two business days with approvers across time zones.",
+    "url": "https://dealhub.io/customers/case-study-camunda/",
+    "pass": 1
+   },
+   {
+    "quote": "HP moved 500+ SKUs, their compatibility rules, and discount approvals out of Excel files and email chains into DealHub CPQ, running against Microsoft Dynamics. Operations configures all of it without code.",
+    "url": "https://dealhub.io/customers/case-study-hp-3d-print/",
+    "pass": 1
+   },
+   {
+    "quote": "Reps assembled 500+ SKU configurations in Excel files and email chains, and wrong configurations and orders reached customers.",
+    "url": "https://dealhub.io/customers/case-study-hp-3d-print/",
+    "pass": 1
+   },
+   {
+    "quote": "A discount could be approved on a single email, and approvals went missing between inboxes.",
+    "url": "https://dealhub.io/customers/case-study-hp-3d-print/",
+    "pass": 1
+   },
+   {
+    "quote": "Every discount request follows a defined approval path instead of one email. | Finance approves inside the quote and management sees where each deal sits. | Reps can no longer get a discount approved by emailing the right person.",
+    "url": "https://dealhub.io/customers/case-study-hp-3d-print/",
+    "pass": 1
+   },
+   {
+    "quote": "“The impact of DealHub on our quoting process is huge. Before, it was a jungle of Excel files and email chains. Configurations and orders were often wrong and approvals got lost. Now everything sits in one place, runs smoothly, and we have end-to-end traceability from quote to cash.”",
+    "url": "https://dealhub.io/customers/case-study-hp-3d-print/",
+    "pass": 1
+   },
+   {
+    "quote": "HP's 3D Print division put every quote, configuration and approval into one system. Previously reps assembled 500+ SKU configurations across Excel files and email threads, where a wrong component combination or a lost approval surfaced only after a customer saw it. Now every deal carries one record from quote through to cash.",
+    "url": "https://dealhub.io/customers/case-study-hp-3d-print/",
+    "pass": 1
+   },
+   {
+    "quote": "It makes them stricter, and HP says so directly. A discount that used to move on one email now follows a defined approval path with finance in it. Reps feel the extra step. In exchange, approvals stop disappearing between inboxes and management can see where every deal sits.",
+    "url": "https://dealhub.io/customers/case-study-hp-3d-print/",
+    "pass": 1
+   },
+   {
+    "quote": "Deal discussions ran through Slack, email and Chatter, so approvals could not be traced and past decisions could not be revisited.",
+    "url": "https://dealhub.io/customers/case-study-redis/",
+    "pass": 1
+   },
+   {
+    "quote": "“That led to a pretty stagnant system. And a lot of the workarounds that we would need to establish would all need to be taken on manually by the deal desk team… a lot of back and forth… either through Slack or email or Chatter…”",
+    "url": "https://dealhub.io/customers/case-study-redis/",
+    "pass": 1
+   },
+   {
+    "quote": "Redis's deal desk got a quoting system it could change instead of one it had to work around. Previously, every new rule arrived as a manual workaround the team carried by hand, and the deal conversation scattered across Slack, email and Chatter with no audit trail. Now the rule lives in DealHub CPQ and the conversation lives in the quote.",
+    "url": "https://dealhub.io/customers/case-study-redis/",
+    "pass": 1
+   },
+   {
+    "quote": "Approval status lives in Slack threads and email chains. Why is the Deal Desk chasing each approver by hand?",
+    "url": "https://dealhub.io/customers/case-study-intuit/",
+    "pass": 1
+   },
+   {
+    "quote": "Approval status lived in Slack threads and email chains, and the Deal Desk chased each approver by hand.",
+    "url": "https://dealhub.io/customers/case-study-intuit/",
+    "pass": 1
+   },
+   {
+    "quote": "Approval routing runs on encoded rules instead of Slack threads and email chains.",
+    "url": "https://dealhub.io/customers/case-study-intuit/",
+    "pass": 1
+   },
+   {
+    "quote": "DealHub AI put the approval chain in front of the seller who submitted the proposal. Previously, approval status lived in Slack threads and email chains and the Deal Desk chased each approver by hand. Now the seller sees the route, the holder and the usual duration without asking anyone.",
+    "url": "https://dealhub.io/customers/case-study-intuit/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Dealhubの特徴・導入事例など製品情報を紹介！【ITreview】IT製品のレビュー・比較サイト",
+    "url": "https://www.itreview.jp/products/dealhub/profile",
+    "pass": 3
+   },
+   {
+    "quote": "Dealhubの製品情報（特徴・導入事例）",
+    "url": "https://www.itreview.jp/products/dealhub/profile",
+    "pass": 3
+   },
+   {
+    "quote": "Dealhub CLM（契約ライフサイクルマネジメント）の導入事例一覧｜ITトレンド",
+    "url": "https://it-trend.jp/clm/20786/case",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Deals, Coupons & Discounts | DealHub.sale",
+    "url": "https://www.dealhub.sale/deals/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Deals & Coupons",
+    "url": "https://www.dealhub.sale/deals/japan",
+    "pass": 3
+   },
+   {
+    "quote": "DealHub.sale shows active deals relevant to Japan, including marketplace products and merchant promotions with prices and discount percentages.",
+    "url": "https://www.dealhub.sale/deals/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Shoppers looking for savings in Japan can use this page to scan live discounts, then open any deal for store details and the merchant link. Japan-region and cross-border marketplace deals.",
+    "url": "https://www.dealhub.sale/deals/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Does DealHub cover Japan?",
+    "url": "https://www.dealhub.sale/deals/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Yes. DealHub includes deals tagged for the Japan market when retailers or merchants list region-specific offers, plus many global online marketplace products.",
+    "url": "https://www.dealhub.sale/deals/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Can I compare prices for Japan online stores?",
+    "url": "https://www.dealhub.sale/deals/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Use the Price Comparison AI for cross-store product searches, and use this Japan deals page for discounted items currently listed for that region.",
+    "url": "https://www.dealhub.sale/deals/japan",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "DealHubとは？ | 機能や料金、導入事例をご紹介【キャプテラ】 — DealHubを実際に使用したユーザーのレビューから、製品の機能や価格、メリットデメリットをご覧いただけます。類似製品との比較も簡単、ぴったりのSaaSが見つかるはず！",
+    "url": "https://www.capterra.jp/software/172031/dealhub",
+    "pass": 3
+   },
+   {
+    "quote": "Dealhubの製品情報（特徴・導入事例） - ITreview — Jan 16, 2025 · Dealhubの特徴や導入事例、メリットや解決できた課題など製品情報を掲載中！ 製品担当者のイチオシのポイントや特徴的な機能といったベンダーからの製品紹介のほか、動画の閲覧や資料請求、トライアルも含めたお問い合わせも可能。",
+    "url": "https://www.itreview.jp/products/dealhub/profile",
+    "pass": 3
+   },
+   {
+    "quote": "Dealhub CLM（契約ライフサイクルマネジメント）の導入事例一覧｜ITト... — Dealhub CLM（契約ライフサイクルマネジメント）の導入事例の一覧を紹介します。導入企業による成功事例や導入効果、選定ポイントのインタビューを紹介します。業界や従業員規模など自社に合う事例を見てみましょう。",
+    "url": "https://it-trend.jp/clm/20786/case",
+    "pass": 3
+   },
+   {
+    "quote": "DealHub AI | Agentic CPQ Governed by Your Business Rules — DealHub AI turns customer conversations into configured quotes, commercial context into approved deals, and signed contracts into subscription billing. AI agents execute the work, governed by your business rules across the revenue lifecycle.",
+    "url": "https://dealhub.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Dealhubとは？価格・機能・使い方を解説｜ITトレンド — Dealhubの紹介ページです。（提供元：DealHub Ltd.）価格（料金プラン）や機能・満足度を掲載しています。ITトレンドでは他社が提供するCLM（契約ライフサイクルマネジメント）と比較ができ、自社にあった製品を見つけることができます。",
+    "url": "https://it-trend.jp/clm/20786",
+    "pass": 3
+   },
+   {
+    "quote": "About Our Company, Vision and Leadership - DealHub AI — Learn about DealHub, the agentic quote-to-revenue platform. Meet the leadership team behind it and the sales expertise the company was built on.",
+    "url": "https://dealhub.io/company/",
+    "pass": 3
+   },
+   {
+    "quote": "NipponDealHub – Japanese & English Deals and Reviews — NipponDealHub • 発見 あなたにぴったりの発見を。 役立つガイド、比較記事、おすすめ情報を探そう。",
+    "url": "https://nippondealhub.com/?lang=ja",
+    "pass": 3
+   },
+   {
+    "quote": "NipponDealHub – Japanese & English Deals and Reviews — NipponDealHub • Discover Find your next discovery. Explore useful guides, comparisons and selected offers.",
+    "url": "https://nippondealhub.com/?lang=en",
+    "pass": 3
+   },
+   {
+    "quote": "CPQ Software for Accurate Sales Quoting - DealHub AI — DealHub's CPQ software helps sales teams generate accurate quotes faster with automated workflows, real-time pricing rules, and seamless CRM integration.",
+    "url": "https://dealhub.io/platform/cpq/?region=japan",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Deals, Coupons & Discounts | DealHub — Quick answer: DealHub shows active deals relevant to Japan, including marketplace products and merchant promotions with prices and discount percentages. Shoppers looking for savings in Japan can use this page to scan live discounts, then open any deal for store details and the merchant link. Japan-region and cross-border marketplace deals.",
+    "url": "https://www.dealhub.sale/deals/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Case Studies - DealHub AI — Customer success stories across CPQ, contract management, digital sales rooms, subscriptions and billing. See how teams close deals faster with DealHub AI.",
+    "url": "https://dealhub.io/customers/",
+    "pass": 3
+   },
+   {
+    "quote": "How Deel Replaced Spreadsheet Quotes and Cut ... - DealHub — How Deel's RevOps team went live on DealHub CPQ in one quarter, cut average deal processing time by 80%, and closes a simple deal end to end in 10 minutes.",
+    "url": "https://dealhub.io/customers/case-study-deel/",
+    "pass": 3
+   },
+   {
+    "quote": "DealHub B2B Case Studies & Customer Successes — Case Studies Showing 57 DealHub Customer Success Stories Company Size Small Business Mid-Market Enterprise Industry Clear selections Advertising Services Appliances, Electrical, and Electronics Manufacturing Computer and Network Security Financial Services Hospitality Human Resources Services IT Services and IT Consulting Machinery ...",
+    "url": "https://www.casestudies.com/company/dealhub",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: BDR Thermea Group achieves 99% faster quoting ... — BDR Thermea Group (Appliances, Electrical, and Electronics Manufacturing) partnered with DealHub (Software Development) to solve key challenges. \"BDR Reduces Time to Quote by 99%\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/dealhub/case-study/bdr-reduces-time-to-quote-by-99",
+    "pass": 3
+   },
+   {
+    "quote": "57 DealHub Case Studies, Success Stories, & Customer Stories — DealHub has a 4.8/5 star rating. Learn what their customers think, get 57 free case studies and more.",
+    "url": "https://www.featuredcustomers.com/vendor/dealhub/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "DealHub Revenue 2024: $61.6M Est., $84.5M Raised - LATKA — Oct 30, 2026 · DealHub 2024 estimated revenue: $61.6M (up from $39.9M in 2023). Total funding: $84.5M across 4 rounds. 247 employees. Founded 2014. Updated Oct 30, 2026.",
+    "url": "https://getlatka.com/companies/dealhubio",
+    "pass": 3
+   },
+   {
+    "quote": "DealHub 2026 Company Profile: Valuation, Funding & Investors ...DealHub - 2026 Company Profile, Team, Funding & Competitors ...DealHub.io Funding History, Valuation and Investors - aVentureDealHub.io – Estimated Net Worth, Growth & Competitor Overview…DealHub360 Revenue, Funding & Valuation - prospeo.ioDealHub - Overview, News & Similar companies | ZoomInfo.com — Information on valuation, funding,",
+    "url": "https://pitchbook.com/profiles/company/98947-63",
+    "pass": 3
+   },
+   {
+    "quote": "DealHub - 2026 Company Profile, Team, Funding & Competitors ...DealHub.io Funding History, Valuation and Investors - aVentureDealHub.io – Estimated Net Worth, Growth & Competitor Overview…DealHub360 Revenue, Funding & Valuation - prospeo.ioDealHub - Overview, News & Similar companies | ZoomInfo.com — Mar 15, 2026 · DealHub is a series D company based in Tel Aviv (Israel), founded in 2014 by Eyal O",
+    "url": "https://tracxn.com/d/companies/dealhub/__AKqZeMDKuP7M-35TRtiispfWOH-qXJlHLk5B6Mv6GVc",
+    "pass": 3
+   },
+   {
+    "quote": "DealHub.io Funding History, Valuation and Investors - aVenture — Oct 18, 2026 · Funding rounds, valuation history, and investor coverage across 4 investors for DealHub.io.",
+    "url": "https://aventure.vc/companies/dealhub-io-austin-tx-us/fundraising",
+    "pass": 3
+   },
+   {
+    "quote": "DealHub.io – Estimated Net Worth, Growth & Competitor Overview… — DealHub.io, known for estimated revenue of $45.4M, team of around 200+ employees, is based in Austin, and continues to gain visibility.",
+    "url": "https://compworth.com/company/dealhub-io",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "DealHub (@DealHub) / Posts / X DealHub DealHub Aug 24 Markit to Acquire DealHub \"We are excited about joining Markit since our businesses are so complementary.\" lnkd.in/ds6Nr8F",
+    "url": "https://x.com/dealhub",
+    "pass": 3
+   },
+   {
+    "quote": "DealHub.io (@DealHubIO) / Posts / X DealHub.io DealHubIO May 7 \"End to end quote creation through customer signature in 10 minutes\" Learn how Austin Kiessig, Sr. Director of RevOps at Deel was able to deliver on his promise to the sales organization with @DealHubIO See the full success story > okt.to/siJfob",
+    "url": "https://x.com/dealhubio",
+    "pass": 3
+   },
+   {
+    "quote": "Dealhub on X: \" 3 QR CODES pour 3 BOÎTES GRATUITES sur BRAWL ... 🎁 3 QR CODES pour 3 BOÎTES GRATUITES sur BRAWL STARS Tu peux les récupérer dès maintenant 👀🔥 Fonce tout est dispo ici ⏳👇 dealhub.fr/sous-categorie… #BrawlStars",
+    "url": "https://x.com/DealhubFR/status/2060381262506852713",
+    "pass": 3
+   },
+   {
+    "quote": "Dealhub on X: \" N’OUBLIE PAS LES CODES HALLOWEEN STEAL THE ... 🎃 N’OUBLIE PAS LES CODES HALLOWEEN STEAL THE BRAINROT ! Ils vont bientôt disparaître ⏳ Fonce les utiliser avant qu’il ne soit trop tard 👇 https://t.co ...",
+    "url": "https://x.com/DealhubFR/status/2106751694856204664",
+    "pass": 3
+   },
+   {
+    "quote": "DealHub (@DealHub) / Posts / X DealHub (@DealHub) - Posts - The Leading Foreign Exchange STP, Integration, Overview, Trading Connectivity and eFX Price Distribu... | X (formerly Twitter)",
+    "url": "https://x.com/dealhub",
+    "pass": 3
+   },
+   {
+    "quote": "DealHub.io (@DealHubIO) / Posts / X BIG NEWS from @HubSpot >> DealHub.io have been named an Essential App for Sales 2024. We've have a built a really tight product partnership with HubSpot, to make the user experience for every sales rep & RevOps admin super intuitive.",
+    "url": "https://x.com/dealhubio",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "DealHub.ai - LinkedIn DealHub.ai | 34,283 followers on LinkedIn. Agentic Quote-to-Revenue | The Agentic Quote-to-Revenue Platform designed for evolving GTM motions DealHub empowers modern enterprises to own their ...",
+    "url": "https://www.linkedin.com/company/dealhub-ai",
+    "pass": 3
+   },
+   {
+    "quote": "DealHub360 - LinkedIn DealHub360 | 149 followers on LinkedIn. A cost-effective loan origination software designed to support businesses across all industries. | DealHub360 is a cost-effective, Fintech SaaS Platform for ...",
+    "url": "https://www.linkedin.com/company/dealhub360",
+    "pass": 3
+   },
+   {
+    "quote": "DealHub.ai | LinkedIn DealHub.ai | The Highest-Rated CPQ on G2. Generate error-free quotes and contracts, engage buyers, and get real-time buyer insights throughout your sales process ...",
+    "url": "https://in.linkedin.com/products/dealhubio/",
+    "pass": 3
+   },
+   {
+    "quote": "DealHub.ai - LinkedIn DealHub.ai | 34,422 עוקבים על לינקדאין. Agentic Quote-to-Revenue | The Agentic Quote-to-Revenue Platform designed for evolving GTM motions DealHub empowers modern enterprises to own their revenue with greater autonomy, intelligence, and flexibility. The DealHub Agentic Platform combines CPQ, DealRoom, Subscription & Usage Billing into a single revenue orchestration that ...",
+    "url": "https://il.linkedin.com/company/dealhub-ai",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "DealHub.pk | Karachi - FacebookDeal Hub | Raritan NJ - FacebookDealhub Lk (@DealhubLK9) • Facebook, Connect with friendsDealHub360 | Las Vegas NV - FacebookDEALhub.lk - FacebookDealhub.pk - Facebook Mar 5, 2026 · DealHub.pk, Karachi. 40,893 likes · 2 talking about this. Dealhub.pk has emerged as Pakistan's Growing Shopping Website for Salon, Spa & Beauty Deals for the popular cities of Karachi, La",
+    "url": "https://www.facebook.com/dealhub.pk/",
+    "pass": 3
+   },
+   {
+    "quote": "Deal Hub | Raritan NJ - Facebook Mar 20, 2026 · Sneak peak for tomorrow #dealhub Sneak peak for tomorrow #dealhub $10 DAY at Deal Hub – Friday, Jan 23 🔥 Doors open at 9AM 📺 TVs for $10 🛍️ Everything you see = $10 All NEW merchandise from your favorite stores First come, first served 👀",
+    "url": "https://www.facebook.com/profile.php/?id=100091514049314",
+    "pass": 3
+   },
+   {
+    "quote": "Dealhub Lk (@DealhubLK9) • Facebook, Connect with friends Dealhub Lk is on Facebook. Join Facebook to connect with Dealhub Lk and others you may know. Facebook gives people the power to share and makes the world...",
+    "url": "https://www.facebook.com/DealhubLK9/",
+    "pass": 3
+   },
+   {
+    "quote": "DealHub360 | Las Vegas NV - Facebook Jan 15, 2026 · DealHub360, Las Vegas. 286 followers. DealHub360® is a cost-effective, all-in-one Loan Origination and Deal Management Platform built to empower Brokers, Lessors, Lenders, MCA Originators, Vendors,...",
+    "url": "https://www.facebook.com/DealHub360/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://dealhub.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dealhub.io/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dealhub.io/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dealhub.io/customers/case-study-writer/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dealhub.io/customers/case-study-worldvue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dealhub.io/customers/case-study-allot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dealhub.io/customers/case-study-medixsafe/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dealhub.io/customers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dealhub.io/pricing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dealhub.io/news/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dealhub.io/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dealhub.io/partner-directory/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dealhub.io/customers/case-study-appgate/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dealhub.io/customers/case-study-asure/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dealhub.io/customers/case-study-braze/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dealhub.io/customers/case-study-camunda/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dealhub.io/customers/case-study-hp-3d-print/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dealhub.io/customers/case-study-redis/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dealhub.io/customers/case-study-intuit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dealhub.io/customers/case-study-digitate/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://dealhub.io/logos/teal-logo.svg?dpl=dpl_X5pffWSKWiUqXoSQj2a7ApcTKcyq",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://dealhub.io/images/customers-before-and-after/bloom-mobile.svg?dpl=dpl_X5pffWSKWiUqXoSQj2a7ApcTKcyq",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://dealhub.io/images/customers-before-and-after/bloom-laptop.svg?dpl=dpl_X5pffWSKWiUqXoSQj2a7ApcTKcyq",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://dealhub.io/images/customers-before-and-after/bloom-desktop.svg?dpl=dpl_X5pffWSKWiUqXoSQj2a7ApcTKcyq",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.capterra.jp/software/172031/dealhub",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.itreview.jp/products/dealhub/profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://it-trend.jp/clm/20786/case",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nippondealhub.com/?lang=ja",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://nippondealhub.com/?lang=en",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dealhub.sale/deals/japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/dealhub",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/dealhub/case-study/bdr-reduces-time-to-quote-by-99",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://getlatka.com/companies/dealhubio",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/98947-63",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/dealhub/__AKqZeMDKuP7M-35TRtiispfWOH-qXJlHLk5B6Mv6GVc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://aventure.vc/companies/dealhub-io-austin-tx-us/fundraising",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/dealhub",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/dealhubio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/DealhubFR/status/2060381262506852713",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/DealhubFR/status/2106751694856204664",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/dealhub-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/dealhub360",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/products/dealhubio/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://il.linkedin.com/company/dealhub-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dealhub.pk/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/profile.php/?id=100091514049314",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DealhubLK9/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DealHub360/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/dealhub",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/dealhubio",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Dealhub 日本 導入",
+   "results": [
+    "https://www.capterra.jp/software/172031/dealhub",
+    "https://www.itreview.jp/products/dealhub/profile",
+    "https://it-trend.jp/clm/20786/case",
+    "https://dealhub.io/",
+    "https://it-trend.jp/clm/20786",
+    "https://fitgap.com/jp/products/dealhub-cpq",
+    "https://ooligo.com/ja/tools/dealhub/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dealhub 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://dealhub.io/company/",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://saleshub.jp/info/company",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dealhub Japan",
+   "results": [
+    "https://nippondealhub.com/?lang=ja",
+    "https://nippondealhub.com/?lang=en",
+    "https://dealhub.io/platform/cpq/?region=japan",
+    "https://www.dealhub.sale/deals/japan",
+    "https://dealhub.io/",
+    "https://www.dealhubapp.com/",
+    "https://asiadealhub.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dealhub manufacturing customer case study",
+   "results": [
+    "https://dealhub.io/customers/",
+    "https://dealhub.io/customers/case-study-deel/",
+    "https://www.casestudies.com/company/dealhub",
+    "https://www.casestudies.com/company/dealhub/case-study/bdr-reduces-time-to-quote-by-99",
+    "https://www.featuredcustomers.com/vendor/dealhub/case-studies",
+    "https://business.linkedin.com/content/dam/lem/business/en/advertise/customer-stories/pdf/dealhub.pdf?mcid=7442569581883383809",
+    "https://www.cuspera.com/products/dealhub-x-2633/customer-story"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dealhub white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://partners.spectrum.com/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dealhub founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/dealhubio",
+    "https://pitchbook.com/profiles/company/98947-63",
+    "https://tracxn.com/d/companies/dealhub/__AKqZeMDKuP7M-35TRtiispfWOH-qXJlHLk5B6Mv6GVc",
+    "https://aventure.vc/companies/dealhub-io-austin-tx-us/fundraising",
+    "https://compworth.com/company/dealhub-io",
+    "https://prospeo.io/c/dealhub360-revenue",
+    "https://www.zoominfo.com/c/dealhub-ltd/451329573"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Dealhub",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/winracingclub",
+    "https://tales.note.com/menmennovel2/works",
+    "https://note.com/suzukan01/n/n03dd42e7794c",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/math_translator/n/n5d2600a29405"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Dealhub",
+   "results": [
+    "https://x.com/dealhub",
+    "https://x.com/dealhubio",
+    "https://x.com/DealhubFR/status/2060381262506852713",
+    "https://x.com/DealhubFR/status/2106751694856204664",
+    "https://x.com/DealhubFR/status/2091771182030749886",
+    "https://x.com/DealhubFR/status/2090725597911638076",
+    "https://x.com/DealhubFR/status/2053490493737107683"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Dealhub",
+   "results": [
+    "https://www.linkedin.com/company/dealhub-ai",
+    "https://www.linkedin.com/company/dealhub360",
+    "https://in.linkedin.com/products/dealhubio/",
+    "https://il.linkedin.com/company/dealhub-ai",
+    "https://ss.linkedin.com/company/dealhubio/",
+    "https://ky.linkedin.com/products/dealhubio-dealhub-cpq/",
+    "https://il.linkedin.com/in/alonlubin"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Dealhub",
+   "results": [
+    "https://www.facebook.com/dealhub.pk/",
+    "https://www.facebook.com/profile.php/?id=100091514049314",
+    "https://www.facebook.com/DealhubLK9/",
+    "https://www.facebook.com/DealHub360/",
+    "https://www.facebook.com/www.DEALhub.lk/",
+    "https://www.facebook.com/dealhub.pak/",
+    "https://www.facebook.com/DealHubSXM/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dealhub note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://dealhub.io/company/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://dealhub.io/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.theofficialboard.com/org-chart/dealhub"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dealhub X 投稿",
+   "results": [
+    "https://x.com/dealhub",
+    "https://x.com/dealhubio",
+    "https://dealhub.io/",
+    "https://www.instagram.com/dealhub.x/",
+    "https://www.dealhubapp.com/",
+    "https://dealhub.io/customer-portal/",
+    "https://service-us2.dealhub.io/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部33頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部33頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部33頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部33頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部33頁・検索12回）"
+ }
+}

@@ -1,0 +1,650 @@
+{
+ "name": "有限会社美岳製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T04:28:16.343123+00:00",
+ "official_url": "https://www.bigaku-mfg.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "〒410-3625 静岡県賀茂郡松崎町桜田478 TEL. 0558-42-0657 FAX. 0558-42-2601",
+    "url": "https://www.bigaku-mfg.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "日本 静岡県 賀茂郡松崎町 [地図を見る] 担当者 山田　学",
+    "url": "https://ja.nc-net.or.jp/company/92069/",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "〒410-3625 静岡県賀茂郡松崎町桜田478 TEL. 0558-42-0657 FAX. 0558-42-2601",
+    "url": "https://p-compass.com/bigaku/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "山田 学",
+    "url": "https://www.bigaku-mfg.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "7名",
+    "url": "https://www.bigaku-mfg.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "金型部品加工製作（プレス金型、プラスチック成形金型） 機械加工部品製作（大型船舶用燃料ポンプ部品、機械部品）",
+    "url": "https://www.bigaku-mfg.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "金型部品加工製作（プレス金型、プラスチック成形金型） 機械加工部品製作（大型船舶用燃料ポンプ部品、機械部品）",
+    "url": "https://p-compass.com/bigaku/",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "自動車メーカー様 産業機器メーカー様 液晶製造装置メーカー様 自動車部品メーカー様 ゴム部品メーカー様",
+    "url": "https://ja.nc-net.or.jp/company/92069/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "完成品は3次元測定器による高精度測定を実施し、製品品質を担保しています",
+    "url": "https://www.bigaku-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "コストダウンはしたいが製品品質は落としたくない",
+    "url": "https://www.bigaku-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "既存の取引先から納品された製品の精度に満足できない",
+    "url": "https://www.bigaku-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの仕事は、設計図をもとに素材を加工して、製品を作ることです",
+    "url": "https://www.bigaku-mfg.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "例え同じ設計図と同じ設備があっても、職人の技術によって、完成する製品の品質は大きく異なります",
+    "url": "https://www.bigaku-mfg.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "同時5軸と多面割り出し加工による、工程数の削減、工具への負荷の軽減によってより高精度な製品の加工を実現できます",
+    "url": "https://www.bigaku-mfg.co.jp/processing/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "鉄、アルミ、ステンレス、樹脂、鋳物の加工に対応し、素材の特性や形状に合わせて最適な加工方法を決定します",
+    "url": "https://www.bigaku-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "鉄、アルミ、銅、真鍮、ステンレスといった一般的な金属に加え、樹脂や焼入れ鋼、鋳物にも精通し、幅広い素材加工が可能です",
+    "url": "https://www.bigaku-mfg.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "材質S45C 三次元形状 溝きり加工 CAM",
+    "url": "https://ja.nc-net.or.jp/company/92069/",
+    "pass": 3
+   },
+   {
+    "quote": "材質SUS304 最小R0.4 アンダーカットOリング 5軸加工 旋盤加工",
+    "url": "https://ja.nc-net.or.jp/company/92069/",
+    "pass": 3
+   },
+   {
+    "quote": "材質SUS304 Φ4ミリ小物 旋盤加工とフライス加工 SUS小物部品加工",
+    "url": "https://ja.nc-net.or.jp/company/92069/",
+    "pass": 3
+   },
+   {
+    "quote": "材質S45C 三次元形状...",
+    "url": "https://ja.nc-net.or.jp/company/92069/",
+    "pass": 3
+   },
+   {
+    "quote": "材質SUS304 最小...",
+    "url": "https://ja.nc-net.or.jp/company/92069/",
+    "pass": 3
+   },
+   {
+    "quote": "材質SUS304 Φ4ミ...",
+    "url": "https://ja.nc-net.or.jp/company/92069/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車・半導体・医療・航空など、様々な分野へ、様々な材質の部品を供給しております",
+    "url": "https://ja.nc-net.or.jp/company/92069/",
+    "pass": 3
+   },
+   {
+    "quote": "対応材質：アルミ・鉄・SUS・銅・SKD・樹脂など",
+    "url": "https://ja.nc-net.or.jp/company/92069/",
+    "pass": 3
+   },
+   {
+    "quote": "真鍮やアルミニウム等の非鉄金属や各種樹脂の高精度加工も可能です",
+    "url": "https://ja.nc-net.or.jp/company/92069/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "美岳製作所｜静岡県伊豆の試作屋/５軸加工/精密部品加工/短納期",
+    "url": "https://www.bigaku-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度かつ短納期、幅広い素材に精通した加工技術で、試作品から量産まで対応します",
+    "url": "https://www.bigaku-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作部品から中小ロット、量産まで",
+    "url": "https://www.bigaku-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品など1個からでも引き受けてくれる請負先を探している",
+    "url": "https://www.bigaku-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品1個から、スピード対応",
+    "url": "https://www.bigaku-mfg.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品1個のご依頼から、中小ロット、量産まで対応します",
+    "url": "https://www.bigaku-mfg.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工／小ロット（1個から）対応",
+    "url": "https://ja.nc-net.or.jp/company/92069/",
+    "pass": 3
+   },
+   {
+    "quote": "（ 試作開発・少量生産 / ＮＣ機械加工 ）",
+    "url": "https://ja.nc-net.or.jp/company/92069/",
+    "pass": 3
+   },
+   {
+    "quote": "（ 試作開発・少量生産 / 試作品加工 ）",
+    "url": "https://ja.nc-net.or.jp/company/92069/",
+    "pass": 3
+   },
+   {
+    "quote": "高精度かつ短納期、幅広い素材に精通した加工技術で、試作品から量産まで対応します",
+    "url": "https://ja.nc-net.or.jp/company/92069/",
+    "pass": 3
+   },
+   {
+    "quote": "■一般工業部品・精密部品製作 / 試作開発品製作",
+    "url": "https://ja.nc-net.or.jp/company/92069/",
+    "pass": 3
+   },
+   {
+    "quote": "多品種少量生産で、ご注文は1個からでもお気軽にお問合せ下さい",
+    "url": "https://ja.nc-net.or.jp/company/92069/",
+    "pass": 3
+   },
+   {
+    "quote": "・試作・難加工・一点ものを得意としております",
+    "url": "https://ja.nc-net.or.jp/company/92069/",
+    "pass": 3
+   },
+   {
+    "quote": "・小ロット（1個から）対応です",
+    "url": "https://ja.nc-net.or.jp/company/92069/",
+    "pass": 3
+   },
+   {
+    "quote": "高精度かつ短納期、幅広い素材に精通した加工技術で、試作品から量産まで対応します",
+    "url": "https://p-compass.com/bigaku/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "美岳製作所は、金型部品加工から始まり、医療関係部品、半導体部品など企業様に選ばれ続ける工場として、CAD/CAMを駆使した同時5軸加工、マシニングセンタ加工、NC旋盤加工を中心に、技術に磨きをかけてきました",
+    "url": "https://www.bigaku-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、自社で治具の設計・製作を行うことで、要求精度を確保しつつ、工程数や段取り替え作業の時間を削減し、量産のコストを抑えます",
+    "url": "https://www.bigaku-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型部品加工製作（プレス金型、プラスチック成形金型） 機械加工部品製作（大型船舶用燃料ポンプ部品、機械部品）",
+    "url": "https://www.bigaku-mfg.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "40年の金属加工ノウハウを集結し、加工治具の自社設計、生産を行っています",
+    "url": "https://www.bigaku-mfg.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車・半導体・医療・航空など、様々な分野へ、様々な材質の部品を供給しております",
+    "url": "https://ja.nc-net.or.jp/company/92069/",
+    "pass": 3
+   },
+   {
+    "quote": "06.金型・治工具",
+    "url": "https://p-compass.com/bigaku/",
+    "pass": 3
+   },
+   {
+    "quote": "金型部品加工製作（プレス金型、プラスチック成形金型） 機械加工部品製作（大型船舶用燃料ポンプ部品、機械部品）",
+    "url": "https://p-compass.com/bigaku/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "美岳製作所は、金型部品加工から始まり、医療関係部品、半導体部品など企業様に選ばれ続ける工場として、CAD/CAMを駆使した同時5軸加工、マシニングセンタ加工、NC旋盤加工を中心に、技術に磨きをかけてきました",
+    "url": "https://www.bigaku-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3次元CAMを導入",
+    "url": "https://www.bigaku-mfg.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "CAM-TOOL C3（3次元CAD、3次元CAM）",
+    "url": "https://www.bigaku-mfg.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "FeatureCAM（2次元用CAM）",
+    "url": "https://www.bigaku-mfg.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "PowerMill（3次元CAM）",
+    "url": "https://www.bigaku-mfg.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "TOOLS（2次元用CAD、2次元用CAM）",
+    "url": "https://www.bigaku-mfg.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "材質S45C 三次元形状 溝きり加工 CAM",
+    "url": "https://ja.nc-net.or.jp/company/92069/",
+    "pass": 3
+   },
+   {
+    "quote": "美岳製作所は、企業様に選ばれ続ける工場として、CAD/CAMを駆使した5軸加工、マシニングセンタ加工、NC旋盤加工を中心に、技術に磨きをかけてきました",
+    "url": "https://ja.nc-net.or.jp/company/92069/",
+    "pass": 3
+   },
+   {
+    "quote": "美岳製作所は、企業様に選ばれ続ける工場として、CAD/CAMを駆使した5軸加工、マシニングセンタ加工、NC旋盤加工を中心に、技術に磨きをかけてきました",
+    "url": "https://p-compass.com/bigaku/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "美岳製作所 ｜静岡県伊豆の 試作 屋/5軸加工/精密部品加工/短納期 — 美岳製作所 ｜静岡県伊豆の 試作 屋/5軸加工/精密部品加工/短納期 美岳製作所 https://www.bigaku-mfg.co.jp",
+    "url": "https://www.bigaku-mfg.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "試作 なら 美岳製作所 - NCネットワーク — 試作 なら 美岳製作所 - NCネットワーク エミダス https://ja.nc-net.or.jp > company",
+    "url": "https://ja.nc-net.or.jp/company/92069/",
+    "pass": 3
+   },
+   {
+    "quote": "企業 情報 - 美岳製作所 — 企業 情報 - 美岳製作所 美岳製作所 https://www.bigaku-mfg.co.jp > company",
+    "url": "https://www.bigaku-mfg.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "試作なら 美岳製作所 - NCネットワーク — 試作なら 美岳製作所 - NCネットワーク エミダス https://ja.nc-net.or.jp > company",
+    "url": "https://ja.nc-net.or.jp/company/92069/",
+    "pass": 3
+   },
+   {
+    "quote": "有限 会社美岳製作所 - 製造業マッチングサイト — 有限 会社美岳製作所 - 製造業マッチングサイト p-compass.com https://p-compass.com > bigaku",
+    "url": "https://p-compass.com/bigaku/",
+    "pass": 3
+   },
+   {
+    "quote": "制作実績：有限 会社美岳製作所 オフィシャルサイト | 静岡県の ... — 制作実績：有限 会社美岳製作所 オフィシャルサイト | 静岡県の ... 6666666（セブンシックス） https://www.6666666.jp > 実績",
+    "url": "https://www.6666666.jp/works/bigaku/",
+    "pass": 3
+   },
+   {
+    "quote": "美岳製作所 (@bigakumfg) / X — 美岳製作所 (@bigakumfg) / X X https://x.com > bigakumfg",
+    "url": "https://x.com/bigakumfg",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 美岳製作所 — お問い合わせ | 美岳製作所 美岳製作所 https://www.bigaku-mfg.co.jp > contact",
+    "url": "https://www.bigaku-mfg.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "品質管理 | 美岳製作所 — 品質管理 | 美岳製作所 美岳製作所 https://www.bigaku-mfg.co.jp > quality",
+    "url": "https://www.bigaku-mfg.co.jp/quality/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "美岳製作所 (@bigakumfg) / X 美岳製作所 (@bigakumfg) / X X https://x.com > bigakumfg",
+    "url": "https://x.com/bigakumfg",
+    "pass": 3
+   },
+   {
+    "quote": "みつ on X: \"宮ニキさんプロデュース、 美岳製作所 さんの牽引 ... みつ on X: \"宮ニキさんプロデュース、 美岳製作所 さんの牽引 ... X https://x.com > @mitsuzn8",
+    "url": "https://x.com/mitsuzn8/status/1872535391804457133",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "金属加工の 美岳製作所 (@bigakumfg) - Facebook 金属加工の 美岳製作所 (@bigakumfg) - Facebook Facebook https://www.facebook.com > bigakumfg",
+    "url": "https://www.facebook.com/bigakumfg/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.bigaku-mfg.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bigaku-mfg.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bigaku-mfg.co.jp/processing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bigaku-mfg.co.jp/facility/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/92069/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://p-compass.com/bigaku/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/92069/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/bigakumfg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/mitsuzn8/status/1872535391804457133",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/bigakumfg/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/bigakumfg",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "美岳製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://www.bigaku-mfg.co.jp/",
+    "https://ja.nc-net.or.jp/company/92069/",
+    "https://www.zen.co.jp/",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://www.sumidabyora.co.jp/blog/%E6%A8%B9%E8%84%82%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A9%A6%E4%BD%9C%E3%83%BB%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E8%A3%BD%E4%BD%9C%EF%BD%9Cpom%E3%83%BBpeek%E3%83%BBptfe%E3%81%AE%E7%89%B9/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://ja.nc-net.or.jp/company/92069/product/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "美岳製作所 会社概要 事業内容",
+   "results": [
+    "https://www.bigaku-mfg.co.jp/company/",
+    "https://ja.nc-net.or.jp/company/92069/",
+    "https://p-compass.com/bigaku/",
+    "https://www.6666666.jp/works/bigaku/",
+    "https://x.com/bigakumfg",
+    "https://www.bigaku-mfg.co.jp/",
+    "https://eigyo-mfg.com/service/navi/company/TGN1SrWSbHkN",
+    "https://www.facebook.com/bigakumfg/",
+    "https://ja.nc-net.or.jp/company/92069/product/detail/72718/",
+    "https://companydata.tsujigawa.com/company2/8080102021747/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "美岳製作所 お問い合わせ メール",
+   "results": [
+    "https://www.bigaku-mfg.co.jp/contact/",
+    "https://ja.nc-net.or.jp/company/92069/",
+    "https://www.bigaku-mfg.co.jp/quality/",
+    "https://www.miyama-seiko.co.jp/contact/form/index.html",
+    "https://www.miyama-ss8185.com/contact",
+    "https://www.minebeamitsumi.com/contact/",
+    "https://www.kimuchi-miyama.co.jp/contact/front.php",
+    "https://www.bikenss.co.jp/contact/",
+    "https://www.miroku-mfg.co.jp/inquiry/",
+    "https://www.miwass.co.jp/contact-us/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 美岳製作所",
+   "results": [
+    "https://note.com/tag/%E7%B2%BE%E5%AF%86%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93",
+    "https://note.com/honno_hitotoki/n/n1ee7d58fb666",
+    "https://note.com/tebaichiro/n/nfcaa0b710ae9",
+    "https://note.com/team_mirai_jp/n/n2ff485d986d6",
+    "https://note.com/designship_jp/n/n5497dfb651ef",
+    "https://note.com/exportcontrol/n/n3544a0983f29",
+    "https://note.com/tag/%E8%B5%B7%E6%A5%AD%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC",
+    "https://note.com/koboshisan/n/n6e9e312d8518",
+    "https://note.com/iichi/m/mce0fe0c24b89/hashtag/iichi",
+    "https://note.com/rapportcycling/n/n2949788d9f25"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 美岳製作所",
+   "results": [
+    "https://x.com/bigakumfg",
+    "https://x.com/mitsuzn8/status/1872535391804457133",
+    "https://x.com/wataya_ss",
+    "https://x.com/welovebed",
+    "https://x.com/hohohotake",
+    "https://x.com/ipusoccer2007/status/1586240642858250240",
+    "https://x.com/SUBARUbbt",
+    "https://x.com/nankatsu_staff",
+    "https://x.com/ike1984official",
+    "https://x.com/hariconoinu_mfg"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com 美岳製作所",
+   "results": [
+    "https://www.linkedin.com/pub/dir/+/%E9%87%BC%E6%8C%81",
+    "https://jp.linkedin.com/pub/dir/%E3%81%B5%E3%81%BF/%E5%8A%A0%E8%97%A4/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/directory/people/x-4",
+    "https://jp.linkedin.com/in/%E7%BE%8E%E4%BA%88-%E9%9D%92%E6%9C%A8-41811518b",
+    "https://jp.linkedin.com/in/mika-oh-865358344",
+    "https://jp.linkedin.com/pub/dir/+/%E5%B2%A9%E5%B4%8E/jp-7675-%E5%9F%BC%E7%8E%89%E7%9C%8C",
+    "https://jp.linkedin.com/in/chisato-fukuda-89951925",
+    "https://jp.linkedin.com/in/takehito-nishiyama-497b7110b",
+    "https://www.linkedin.com/pub/dir/Houmei/+",
+    "https://jp.linkedin.com/pub/dir/+/Yamauchi/jp-7675-%E5%9F%BC%E7%8E%89%E7%9C%8C"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com 美岳製作所",
+   "results": [
+    "https://www.facebook.com/bigakumfg/",
+    "https://www.facebook.com/bigakumfg/videos/%E3%82%B9%E3%83%86%E3%83%B3%E3%83%AC%E3%82%B9%E6%9D%90%E3%81%AE%E3%82%B6%E3%82%B0%E3%83%AA%E7%A9%B4%E5%8A%A0%E5%B7%A5%E4%B8%AD-%E3%83%95%E3%83%A9%E3%82%A4%E3%82%B9%E5%8A%A0%E5%B7%A5-%E3%83%9E%E3%82%B7%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%BB%E3%83%B3%E3%82%BF-%E3%83%89%E3%83%AA%E3%83%AB%E5%8A%A0%E5%B7%A5-sus/564948357642894/",
+    "https://www.facebook.com/Towadacity.Mayor/posts/10%E6%9C%882%E6%97%A5%E3%81%A8%E3%82%8F%E3%81%A0%E3%82%92%E3%83%94%E3%83%B3%E3%82%AF%E3%81%AB%E3%81%9D%E3%82%81%E3%82%8B%E4%BC%9A%E3%81%8B%E3%82%89%E4%BB%A4%E5%92%8C7%E5%B9%B4%E5%BA%A6%E3%81%82%E3%81%8A%E3%82%82%E3%82%8A%E5%81%A5%E5%BA%B7%E3%81%A5%E3%81%8F%E3%82%8A%E5%A5%A8%E5%8A%B1%E8%B3%9E%E5%8F%8A%E3%81%B3%E9%9D%92%E6%A3%AE%E7%9C%8C%E5%81%A5%E5%BA%B7%E3%81%A5%E3%81%8F%E3%82%8A%E4%BA%8B%E6%A5%AD%E5%8A%9F%E5%8A%B4%E8%80%85%E7%AD%89%E8%A1%A8%E5%BD%B0%E3%81%AE%E5%8F%97%E8%B3%9E%E5%A0%B1%E5%91%8A%E3%81%BE%E3%81%9F%E3%81%8B%E3%82%8F%E3%82%80%E3%82%89%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%E5%B7%9D%E6%9D%91%E9%82%A6%E6%98%8E-%E6%B0%8F%E3%81%AF%E9%9D%92%E6%A3%AE%E7%9C%8C/122159261336774306/",
+    "https://www.facebook.com/groups/709578812780828/posts/2539185403153484/",
+    "https://www.facebook.com/Stonebeetles/posts/%E6%97%A5%E6%9C%AC%E3%81%AE%E3%82%AB%E3%83%96%E3%83%88%E3%83%A0%E3%82%B7%E3%82%92%E8%85%B9%E9%9D%A2%E3%81%8B%E3%82%89-%E6%9D%B1%E4%BA%AC%E3%81%AE%E9%8A%80%E5%BA%A7%E3%81%A7%E5%B1%95%E7%A4%BA%E4%B8%AD%E3%81%A7%E3%81%99-ginza-six-6%E9%9A%8E-%E8%94%A6%E5%B1%8B%E6%9B%B8%E5%BA%97-%E3%82%AB%E3%83%96%E3%83%88%E3%83%A0%E3%82%B7-exhibition-art-status-stonescu/1626080619132697/",
+    "https://www.facebook.com/oigawakinoko/",
+    "https://www.facebook.com/nakagawafactory/posts/%E4%BB%96%E3%81%AE%E6%8A%95%E7%A8%BF%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89nakagawaseisakusho%EF%B8%8F%E7%99%BB%E5%B1%B1%E9%83%A8%E8%B3%A4%E3%83%B6%E5%B2%B3%E4%BB%8A%E5%9B%9E%E3%81%AE%E7%99%BB%E5%B1%B1%E9%83%A8%E3%81%AF%E8%B3%A4%E3%83%B6%E5%B2%B3%E3%81%97%E3%81%9A%E3%81%8C%E3%81%9F%E3%81%91%E3%81%B8%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%EF%B8%8F%E5%B1%B1%E3%82%92%E7%99%BB%E3%81%A3%E3%81%9F%E5%85%88%E3%81%AB%E3%81%AF%E7%B5%B6%E6%99%AF%E3%81%8C%E5%BE%85%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F%E3%81%9D%E3%81%97%E3%81%A6%E4%BB%8A%E5%9B%9E/1751818103615883/",
+    "https://www.facebook.com/100006013383705/posts/2026%E5%B9%B49%E6%9C%887%E6%97%A5%E7%81%AB9%E6%99%82%E3%81%8B%E3%82%8917%E6%99%8230%E5%88%86%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6%E5%9B%BD%E9%9A%9B%E4%BC%9A%E8%AD%B0%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%84%E3%81%A6%E6%9C%AC%E5%AD%A6%E5%AD%A6%E7%94%9F%E6%95%99%E8%81%B7%E5%93%A1%E3%82%92%E4%B8%BB%E5%AF%BE%E8%B1%A1%E3%81%A8%E3%81%97%E3%81%9Fw-springw-spring-ai%E5%8D%9A%E5%A3%AB%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0%E3%81%8C%E9%96%8B%E5%82%AC%E3%81%97%E6%9C%9F%E5%BE%85/3209144559295959/",
+    "https://www.facebook.com/100063110267502/posts/%E7%B4%8D%E8%BB%8Akr80h-f2-%E3%81%9F%E3%81%91%E3%81%AF%E3%82%89%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E6%A7%98%E6%96%B0%E8%BB%8A%E3%81%8A%E8%B2%B7%E3%81%84%E4%B8%8A%E3%81%92%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%E7%AB%B9%E5%8E%9F%E5%B8%82%E3%81%A0%E3%81%91%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E5%BA%83%E5%B3%B6%E3%81%A7%E5%B9%85%E5%BA%83%E3%81%8F%E3%81%AE%E6%B4%BB%E8%BA%8D%E6%9C%9F%E5%BE%85%E3%81%97%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99%E4%BB%8A%E5%B9%B4%E3%81%A7%E6%9C%80%E5%BE%8C%E3%81%AE%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E7%84%A1%E4%BA%8B%E3%81%AB%E7%B4%8D%E8%BB%8A%E3%81%A7%E3%81%8D/1169810891799242/",
+    "https://www.facebook.com/bigakumfg/posts/アルミ-精密加工-旋盤-マシニングセンタ/979757688868175/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "美岳製作所 note 社長",
+   "results": [
+    "https://www.bigaku-mfg.co.jp/post-640/",
+    "https://ja.nc-net.or.jp/company/92069/",
+    "https://note.com/machipro_town/n/n239b4c454b8d",
+    "https://note.com/monojirei/n/n6109154d588b",
+    "https://www.buffett-code.com/company/8gl2wsmr1k/",
+    "https://note.com/monojirei/n/nd01f21a37d2c",
+    "https://shachomeikan.jp/industry_article/5902",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/koga0701/n/nd89e5498eb0f",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "美岳製作所 X 投稿",
+   "results": [
+    "https://x.com/bigakumfg",
+    "https://www.bigaku-mfg.co.jp/news/page/5/",
+    "https://ja.nc-net.or.jp/company/92069/product/detail/72718/",
+    "https://www.instagram.com/bigaku5238/",
+    "https://www.bigaku-mfg.co.jp/post-901/",
+    "https://x.com/_MITAKE_",
+    "https://ja.nc-net.or.jp/company/92069/product/detail/78218/",
+    "https://www.bigaku-mfg.co.jp/post-553/",
+    "https://www.instagram.com/reel/DW5GJjEiN3n/",
+    "https://www.bigaku-mfg.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部10頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部10頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部10頁・検索9回）"
+ }
+}

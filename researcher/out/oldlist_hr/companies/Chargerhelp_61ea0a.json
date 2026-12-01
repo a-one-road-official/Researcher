@@ -1,0 +1,1310 @@
+{
+ "name": "Chargerhelp",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Technology / B2B Infrastructure｜未接触",
+ "researched_at": "2026-12-01T05:42:57.617026+00:00",
+ "official_url": "https://chargerhelp.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Charging networks are fragmented by design. EMPWR connects the hardware, software and protocols, turning fragmented data into one intelligent system.",
+    "url": "https://www.chargerhelp.com/",
+    "pass": 1
+   },
+   {
+    "quote": "EMPWR Platform unifies every charger, network, and protocol, so your whole network reads as one.",
+    "url": "https://www.chargerhelp.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A Proprietary Data Asset",
+    "url": "https://www.chargerhelp.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Now a proprietary data asset.",
+    "url": "https://www.chargerhelp.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Practitioner research and engineering perspectives on EV charging reliability, diagnosis, and the operating models behind the network.",
+    "url": "https://www.chargerhelp.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The Technician Can't Fix a Coordination Problem",
+    "url": "https://www.chargerhelp.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Leading EV Charging Networks and Charger Manufacturers partner with ChargerHelp to provide our platform and services to their customers — solving the #1 barrier to EV growth: charger downtime. As a true partnership, ChargerHelp Partners enjoy:",
+    "url": "https://www.chargerhelp.com/partnerships.html",
+    "pass": 1
+   },
+   {
+    "quote": "Including pricing and sales materials.",
+    "url": "https://www.chargerhelp.com/partnerships.html",
+    "pass": 1
+   },
+   {
+    "quote": "Partnerships are built on trust and trust must be earned. Our track record demonstrates that we have earned the trust of clients, staff, and industry colleagues who rely on our principled and sincere approach to business.",
+    "url": "https://www.chargerhelp.com/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "We prioritize quality service and safety.",
+    "url": "https://www.chargerhelp.com/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "Quality, safety, and providing good service are non-negotiables at CH! For any EVSE Technician to grow in experience and skillset and to perform at the highest level, it's important that the work is reviewed, that training is ongoing, and that we cultivate an environment of improvement and betterment.",
+    "url": "https://www.chargerhelp.com/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "We are obsessed with leveraging technology to remove barriers and enable economic development within all communities. We believe a good business invests in people, provides ongoing training, removes barriers, cultivates an energetic and fun culture, and strives to better people's lives and our environment.",
+    "url": "https://www.chargerhelp.com/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Product Officer",
+    "url": "https://www.chargerhelp.com/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "We're building a more reliable, inclusive, sustainable future that starts with investing in our people. We believe great companies are powered by diverse teams, authentic voices, and careers that create both personal and professional growth.",
+    "url": "https://www.chargerhelp.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Be part of the team redefining reliable EV charging. At ChargerHelp, you'll work with cutting-edge technology, support a sustainable future, and grow in a company that invests in you. We value your voice, prioritize your growth, and make sure your work drives real impact.",
+    "url": "https://www.chargerhelp.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "At ChargerHelp, we live what we preach. We've built a workplace where growth, inclusion, and shared success are our foundation.",
+    "url": "https://www.chargerhelp.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Growth and Professional Development",
+    "url": "https://www.chargerhelp.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Through our \"Our Say\" program, non-management employees meet directly with our Founders each month to share ideas and concerns.",
+    "url": "https://www.chargerhelp.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Join our field team inspecting, troubleshooting, and repairing EV charging stations to keep them clean, functional, and performing within spec. You'll be the face of ChargerHelp on-site, using our proprietary mobile app to document repairs and preventative maintenance. Hybrid, multiple regions · $30/hour",
+    "url": "https://www.chargerhelp.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Partnerships are built on trust and trust must be earned. Our track record demonstrates that we have earned the trust of clients, staff, and industry colleagues who rely on our principled and sincere approach to business.",
+    "url": "https://www.chargerhelp.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "We prioritize quality service and safety.",
+    "url": "https://www.chargerhelp.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Quality, safety, and providing good service are non-negotiables at CH! For any EVSE Technician to grow in experience and skillset and to perform at the highest level, it's important that the work is reviewed, that training is ongoing, and that we cultivate an environment of improvement and betterment.",
+    "url": "https://www.chargerhelp.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "We are obsessed with leveraging technology to remove barriers and enable economic development within all communities. We believe a good business invests in people, provides ongoing training, removes barriers, cultivates an energetic and fun culture, and strives to better people's lives and our environment.",
+    "url": "https://www.chargerhelp.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Straight answers to the questions we hear most from charger owners, operators, fleets, and utilities about uptime, maintenance, pricing, SLAs, and public funding requirements.",
+    "url": "https://content.chargerhelp.com/faq",
+    "pass": 3
+   },
+   {
+    "quote": "RaaS runs on EMPWR, ChargerHelp's reliability platform. It works across charger brands and charging software (CMS) providers, so you can see every Level 2 and DC fast charger on your network in one place.",
+    "url": "https://content.chargerhelp.com/faq",
+    "pass": 3
+   },
+   {
+    "quote": "Pricing and contracts.",
+    "url": "https://content.chargerhelp.com/faq",
+    "pass": 3
+   },
+   {
+    "quote": "How is EV charger maintenance priced?",
+    "url": "https://content.chargerhelp.com/faq",
+    "pass": 3
+   },
+   {
+    "quote": "What SLA should I require from an EV charger maintenance provider?",
+    "url": "https://content.chargerhelp.com/faq",
+    "pass": 3
+   },
+   {
+    "quote": "How do I verify a maintenance provider actually met its SLA?",
+    "url": "https://content.chargerhelp.com/faq",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise Software & Services",
+    "url": "https://seachangetalent.com/case-study/chargerhelp/",
+    "pass": 3
+   },
+   {
+    "quote": "a Candidate Exploring",
+    "url": "https://seachangetalent.com/case-study/chargerhelp/",
+    "pass": 3
+   },
+   {
+    "quote": "A woman-owned company with strong diversity at its core, ChargerHelp! was right up our alley. We helped build out their Sales and Customer Success teams and strengthened Engineering to support rapid growth. With founder Kameale Terry’s high visibility in the EV sector, the company’s market presence is strong and expanding.",
+    "url": "https://seachangetalent.com/case-study/chargerhelp/",
+    "pass": 3
+   },
+   {
+    "quote": "The EV sector hit a funding wall—grant dependence, policy pushback, and market uncertainty made candidates risk-averse. Convincing top talent to leave stable roles for a startup required reframing the value: working with Kameale Terry, gaining outsized network access, and earning career-defining experience—advantages that hold whether the industry surges or stalls.",
+    "url": "https://seachangetalent.com/case-study/chargerhelp/",
+    "pass": 3
+   },
+   {
+    "quote": "Product Manager, Reliability Management",
+    "url": "https://seachangetalent.com/case-study/chargerhelp/",
+    "pass": 3
+   },
+   {
+    "quote": "Product Manager, Technician App",
+    "url": "https://seachangetalent.com/case-study/chargerhelp/",
+    "pass": 3
+   },
+   {
+    "quote": "Account Executive, Enterprise",
+    "url": "https://seachangetalent.com/case-study/chargerhelp/",
+    "pass": 3
+   },
+   {
+    "quote": "“Every candidate Sea Change presented came with comprehensive, thoughtful documentation – context, motivation, compensation, and cultural fit clearly laid out. It made decision-making faster and far more informed.”",
+    "url": "https://seachangetalent.com/case-study/chargerhelp/",
+    "pass": 3
+   },
+   {
+    "quote": "Director, Product Data Science, and Operations",
+    "url": "https://seachangetalent.com/case-study/chargerhelp/",
+    "pass": 3
+   },
+   {
+    "quote": "“Sea Change is a true business partner who intimately understands our industry and stage of growth, helping us hire talent with the right grit and risk profile for our organization. The experience is far from transactional, it’s transformational.”",
+    "url": "https://seachangetalent.com/case-study/chargerhelp/",
+    "pass": 3
+   },
+   {
+    "quote": "Company seeking to Hire Talent",
+    "url": "https://seachangetalent.com/case-study/chargerhelp/",
+    "pass": 3
+   },
+   {
+    "quote": "Candidate exploring Opportunities",
+    "url": "https://seachangetalent.com/case-study/chargerhelp/",
+    "pass": 3
+   },
+   {
+    "quote": "CA Consumer Privacy Act",
+    "url": "https://seachangetalent.com/case-study/chargerhelp/",
+    "pass": 3
+   },
+   {
+    "quote": "ChargerHelp! engaged C\\R Strategy Partners to close that gap. Working with the company's leadership team, C\\R conducted market research, refreshed the brand, developed a new growth strategy, and designed and built a new website; giving ChargerHelp! the positioning and digital presence it needed to communicate its mission, attract customers, and support its next stage of growth.",
+    "url": "https://www.crstrategypartners.com/work-chargerhelp-growth-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "ChargerHelp! had outgrown its brand and its go-to-market approach. Getting it right meant working through four distinct challenges:",
+    "url": "https://www.crstrategypartners.com/work-chargerhelp-growth-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Unclear differentiation in a competitive market: The EV charging services market was growing rapidly, and ChargerHelp! needed a sharply defined selling proposition that set it apart from competitors and was grounded in what customers actually valued and what ChargerHelp! could uniquely deliver.",
+    "url": "https://www.crstrategypartners.com/work-chargerhelp-growth-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Website failing to communicate the full platform: The existing website did not clearly convey ChargerHelp!'s technology-first approach, its RaaS offering, or its workforce development model. Potential customers and investors couldn't quickly understand what made ChargerHelp! different or why it mattered.",
+    "url": "https://www.crstrategypartners.com/work-chargerhelp-growth-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Positioning – Develop a new brand and market strategy around ChargerHelp!'s unique selling proposition, including distinct positioning for the Reliability as a Service (RaaS) offering.",
+    "url": "https://www.crstrategypartners.com/work-chargerhelp-growth-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Build – Refresh ChargerHelp!'s visual identity and design and build a modern, mobile-responsive website with clear service messaging, easy navigation, and customer stories that brought the company's workforce development mission to life.",
+    "url": "https://www.crstrategypartners.com/work-chargerhelp-growth-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Refreshed brand identity: A modern visual identity aligned with ChargerHelp!'s technology-first positioning and expanded service offering, replacing a brand that had outgrown the company it represented.",
+    "url": "https://www.crstrategypartners.com/work-chargerhelp-growth-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Sharpened market positioning: A clearly defined unique selling proposition centered on personalized customer experiences and technology-driven reliability.",
+    "url": "https://www.crstrategypartners.com/work-chargerhelp-growth-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Reliability-as-a-Service launch: A clear brand and marketing strategy for ChargerHelp!'s RaaS offering gave the company a powerful product story for customers seeking predictable EV charging uptime.",
+    "url": "https://www.crstrategypartners.com/work-chargerhelp-growth-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "New website: A mobile-responsive, modern website with clear service messaging, easy navigation, and customer stories that brought ChargerHelp!'s workforce development model and personalized approach to life for visitors.",
+    "url": "https://www.crstrategypartners.com/work-chargerhelp-growth-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Go-to-market strategy: A customer acquisition and growth strategy aligned with ChargerHelp!'s expanded platform—giving the company a structured path to communicate its value proposition and grow its customer base.",
+    "url": "https://www.crstrategypartners.com/work-chargerhelp-growth-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "New brand and growth strategy delivered: A refreshed visual identity, sharpened market positioning, and go-to-market strategy gave ChargerHelp! a clear, compelling way to communicate its technology-first approach across every customer and investor touchpoint.",
+    "url": "https://www.crstrategypartners.com/work-chargerhelp-growth-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "New website launched: A modern, mobile-responsive website went live with clear messaging about ChargerHelp!'s services, unique market position, and workforce development model.",
+    "url": "https://www.crstrategypartners.com/work-chargerhelp-growth-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "A merging of workforce development and making sense of the electric vehicle repair industry is at the heart of ChargerHelp! an on-demand EV repair company based in Los Angeles, CA.",
+    "url": "https://www.chargerhelp.com/posts/case-study-chargerhelp-is-making-sense-of-electric-vehicle-repair-and-meeting-the-future-of-work.html",
+    "pass": 3
+   },
+   {
+    "quote": "EV chargers down? ChargerHelp is training a diverse workforce to fix them - Canary Media",
+    "url": "https://www.chargerhelp.com/posts/case-study-chargerhelp-is-making-sense-of-electric-vehicle-repair-and-meeting-the-future-of-work.html",
+    "pass": 3
+   },
+   {
+    "quote": "of EVs comprising half of all new car sales by 2030.",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "EV impractical, if not impossible.",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "is just one aspect of a much bigger problem. The",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by operators across the network",
+    "url": "https://www.chargerhelp.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Certified technicians available with the right fix the first time.",
+    "url": "https://www.chargerhelp.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by operators across the network",
+    "url": "https://www.chargerhelp.com/partnerships.html",
+    "pass": 1
+   },
+   {
+    "quote": "Leading EV Charging Networks and Charger Manufacturers partner with ChargerHelp to provide our platform and services to their customers — solving the #1 barrier to EV growth: charger downtime. As a true partnership, ChargerHelp Partners enjoy:",
+    "url": "https://www.chargerhelp.com/partnerships.html",
+    "pass": 1
+   },
+   {
+    "quote": "As the first company dedicated to EVSE Operations & Maintenance, we support the entire value chain: utilities, OEMs, network operators, installers, and resellers.",
+    "url": "https://www.chargerhelp.com/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by operators across the network",
+    "url": "https://www.chargerhelp.com/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by operators across the network",
+    "url": "https://www.chargerhelp.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Manage real-time issue response, dispatch coordination, and technical troubleshooting across our customers' EV charging portfolios. This role goes beyond dispatch, turning fragmented technical information into clear next steps for technicians, OEMs, and customers. Remote · $75,000–$95,000/year",
+    "url": "https://www.chargerhelp.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Straight answers to the questions we hear most from charger owners, operators, fleets, and utilities about uptime, maintenance, pricing, SLAs, and public funding requirements.",
+    "url": "https://content.chargerhelp.com/faq",
+    "pass": 3
+   },
+   {
+    "quote": "Reliability as a Service (RaaS) is ChargerHelp's managed EV charger operations and maintenance (O&M) service. We monitor your chargers, diagnose what actually went wrong, fix what we can remotely, and dispatch EVSE-trained field technicians when a repair needs someone on site.",
+    "url": "https://content.chargerhelp.com/faq",
+    "pass": 3
+   },
+   {
+    "quote": "Are ChargerHelp's technicians employees or subcontractors?",
+    "url": "https://content.chargerhelp.com/faq",
+    "pass": 3
+   },
+   {
+    "quote": "ChargerHelp!, Case Study | Sea Change Talent Partners",
+    "url": "https://seachangetalent.com/case-study/chargerhelp/",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive & Mobility",
+    "url": "https://seachangetalent.com/case-study/chargerhelp/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Technology",
+    "url": "https://seachangetalent.com/case-study/chargerhelp/",
+    "pass": 3
+   },
+   {
+    "quote": "If your organization is building for the future in critical sectors like software, infrastructure, clean energy, manufacturing, or mobility, Sea Change Talent Partners is ready to partner with you. We connect you directly to the exceptional executive leaders and technical builders who make innovation and scale possible.",
+    "url": "https://seachangetalent.com/case-study/chargerhelp/",
+    "pass": 3
+   },
+   {
+    "quote": "ChargerHelp! Case Study | C\\R StrategyPartners",
+    "url": "https://www.crstrategypartners.com/work-chargerhelp-growth-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: ChargerHelp Is Making Sense Of Electric Vehicle Repair And Meeting The Future of Work | ChargerHelp",
+    "url": "https://www.chargerhelp.com/posts/case-study-chargerhelp-is-making-sense-of-electric-vehicle-repair-and-meeting-the-future-of-work.html",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: ChargerHelp Is Making Sense Of Electric Vehicle Repair And Meeting The Future of Work",
+    "url": "https://www.chargerhelp.com/posts/case-study-chargerhelp-is-making-sense-of-electric-vehicle-repair-and-meeting-the-future-of-work.html",
+    "pass": 3
+   },
+   {
+    "quote": "Founders Kameale C. Terry and Evette Ellis founded the company in 2020 and have a cohort of 20 trained technicians that service 15,000 EV charging stations across the country.",
+    "url": "https://www.chargerhelp.com/posts/case-study-chargerhelp-is-making-sense-of-electric-vehicle-repair-and-meeting-the-future-of-work.html",
+    "pass": 3
+   },
+   {
+    "quote": "station: Is it the manufacturer or is it the network",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "on-demand repair app and a team of technicians",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Because the sector in which the technicians are",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "identify talent, paying technicians a living wage plus",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "experience, working directly with manufacturers of",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the gap with technicians trained to fix the common",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Tellus Power, an EV infrastructure manufacturing",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "training the first cohort of technicians.",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "and manufacturers including EV Connect, ABB",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "and SparkCharge. Twenty technicians provide",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "network of technicians, along with",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The company’s role, and their technicians’,",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "communities they serve. Many of the technicians",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "“Most of the technicians can’t get enough. They’re",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ChargerHelp!’s technicians with a code would",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "OEMs supported nationwide, across every major network.",
+    "url": "https://www.chargerhelp.com/",
+    "pass": 1
+   },
+   {
+    "quote": "As the first company dedicated to EVSE Operations & Maintenance, we support the entire value chain: utilities, OEMs, network operators, installers, and resellers.",
+    "url": "https://www.chargerhelp.com/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "At the core is EMPWR™, the platform built to streamline diagnostics, dispatch, and performance tracking across every OEM.",
+    "url": "https://www.chargerhelp.com/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "Manage real-time issue response, dispatch coordination, and technical troubleshooting across our customers' EV charging portfolios. This role goes beyond dispatch, turning fragmented technical information into clear next steps for technicians, OEMs, and customers. Remote · $75,000–$95,000/year",
+    "url": "https://www.chargerhelp.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Director, Reseller Partnerships",
+    "url": "https://seachangetalent.com/case-study/chargerhelp/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Diagnose Chargers Before the Technician Arrives",
+    "url": "https://www.chargerhelp.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Leading EV Charging Networks and Charger Manufacturers partner with ChargerHelp to provide our platform and services to their customers — solving the #1 barrier to EV growth: charger downtime. As a true partnership, ChargerHelp Partners enjoy:",
+    "url": "https://www.chargerhelp.com/partnerships.html",
+    "pass": 1
+   },
+   {
+    "quote": "We are obsessed with leveraging technology to remove barriers and enable economic development within all communities. We believe a good business invests in people, provides ongoing training, removes barriers, cultivates an energetic and fun culture, and strives to better people's lives and our environment.",
+    "url": "https://www.chargerhelp.com/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "Be part of the team redefining reliable EV charging. At ChargerHelp, you'll work with cutting-edge technology, support a sustainable future, and grow in a company that invests in you. We value your voice, prioritize your growth, and make sure your work drives real impact.",
+    "url": "https://www.chargerhelp.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Through our \"Our Say\" program, non-management employees meet directly with our Founders each month to share ideas and concerns.",
+    "url": "https://www.chargerhelp.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "We believe in ownership. That's why vested employees receive equity in ChargerHelp, so when we win, you win too.",
+    "url": "https://www.chargerhelp.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "We are obsessed with leveraging technology to remove barriers and enable economic development within all communities. We believe a good business invests in people, provides ongoing training, removes barriers, cultivates an energetic and fun culture, and strives to better people's lives and our environment.",
+    "url": "https://www.chargerhelp.com/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "Are ChargerHelp's technicians employees or subcontractors?",
+    "url": "https://content.chargerhelp.com/faq",
+    "pass": 3
+   },
+   {
+    "quote": "What happens when my chargers are out of warranty or parts are discontinued?",
+    "url": "https://content.chargerhelp.com/faq",
+    "pass": 3
+   },
+   {
+    "quote": "Growth strategy needed to support scale: ChargerHelp! needed a go-to-market and customer acquisition strategy aligned with its expanded platform that could support month-over-month growth and position the company to raise its Series A funding round.",
+    "url": "https://www.crstrategypartners.com/work-chargerhelp-growth-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Launch – Launch the new brand, website, and go-to-market strategy, giving ChargerHelp! the tools to communicate its unique positioning to customers and investors and drive month-over-month revenue growth and customer traction.",
+    "url": "https://www.crstrategypartners.com/work-chargerhelp-growth-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Go-to-market strategy: A customer acquisition and growth strategy aligned with ChargerHelp!'s expanded platform—giving the company a structured path to communicate its value proposition and grow its customer base.",
+    "url": "https://www.crstrategypartners.com/work-chargerhelp-growth-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Investor-ready positioning: A refined brand narrative and growth strategy that gave ChargerHelp! the credibility and clarity needed to pursue and close a Series A funding round.",
+    "url": "https://www.crstrategypartners.com/work-chargerhelp-growth-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Month-over-month revenue growth and customer traction: ChargerHelp! saw immediate results following the launch of its new brand and growth strategy—with growing revenue and increasing customer traction validating the new positioning in the market.",
+    "url": "https://www.crstrategypartners.com/work-chargerhelp-growth-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "employees learn to troubleshoot manually by",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "shares in the startup and seeking employees who",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Fortune 500 company and be able to get a 401K and",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "barriers,” Terry, whose parents moved to the U.S.",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "but in that industry Terry also encountered barriers",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "companies on specialized programs for employees",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "or prospective employees. It’s not usually a place",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "committed to removing the barriers for people in the",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "barriers to tech companies adopting it more widely.",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "perks: employees get shares, we do fun stuff, we pay",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "hired a core team of seven employees, along with",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "a charging station is the third-most cited barrier",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "for employees to test drive.",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "that Terry had written to train employees, Ellis said.",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "employees more range, it adds value and gives them",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "“It is not up to my employees to make me do things",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "and still treat employees well.”",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "EV充電ステーションの稼働を支援するChargerHelp!が約3億円を調達 | TechCrunch Japan Archive",
+    "url": "https://techcrunchjapan.com/2021/03/31/2021-03-29-chargerhelp-raises-2-75m-to-keep-ev-chargers-working/",
+    "pass": 3
+   },
+   {
+    "quote": "レポートが示すデータの中身と、拡大が続く日本の充電網がこれから向き合うことになるであろう課題を、あわせて整理してみたい",
+    "url": "https://note.com/agile_iris8985/n/n1e25a1b4e460?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ChargerHelp | Reliability as a Service for EV Charging — ChargerHelp delivers Reliability as a Service (RaaS) for EV charging networks, pairing expert field technicians with the EMPWR Platform to reduce downtime and improve driver experience.",
+    "url": "https://www.chargerhelp.com/",
+    "pass": 3
+   },
+   {
+    "quote": "EV充電ステーションの稼働を支援するChargerHelp!が約3億円を調達 — Mar 31, 2021 · すべての従業員はフルタイムで、時給30ドル（約3300円）が保証されており、会社の株式も与えられる。 ChargerHelp!は、同社が技術者を必要とする地域の労働力開発センターと直接連携している。 関連記事： 次世代のEV充電ネットワーク構築を目指すSparkCharge",
+    "url": "https://techcrunchjapan.com/2021/03/31/2021-03-29-chargerhelp-raises-2-75m-to-keep-ev-chargers-working/",
+    "pass": 3
+   },
+   {
+    "quote": "ChargerHelp!の革新：EV充電スタンドの迅速な修理対応 — Sep 15, 2024 · ChargerHelp!の革新：EV充電スタンドの迅速な修理対応 ChargerHelp! は電気自動車の充電ステーションを迅速に修理し、ドライバーが再び道路に出られるようにサポートし、より多くの人が電気自動車を利用できるよう支援しています。",
+    "url": "https://www.newsworld.app/ja/solving-ev-charging-woes-one-companys-innovative-approach-20240915",
+    "pass": 3
+   },
+   {
+    "quote": "ChargerHelp - LinkedIn 日本 — ChargerHelp | LinkedInのフォロワー数7,215人。A Smarter Way to Keep Your EV Chargers Online | ChargerHelp! pioneers the future of EV charging with our innovative Reliability as a Service (RaaS) solution. Addressing core challenges in EVSE Operation & Maintenance (O&M), our data-driven approach maximizes charger uptime.",
+    "url": "https://jp.linkedin.com/company/chargerhelp",
+    "pass": 3
+   },
+   {
+    "quote": "ChargerHelp! – an Unreasonable company — ChargerHelp is an EV charging reliability management company. We offer an agnostic technology solution to bring transparency, efficiency, and reliability to a fragmented EV charging industry. The ChargerHelp platform, EMPWR, is the only platform that brings together asset, network, and in-field observations for efficient and effective O&M. Additionally, Cha",
+    "url": "https://unreasonablegroup.com/ventures/chargerhelp/",
+    "pass": 3
+   },
+   {
+    "quote": "About ChargerHelp | EV Charging Reliability Experts — ChargerHelp is the first company dedicated to EVSE operations and maintenance, supporting utilities, OEMs, network operators, and installers across the EV charging value chain.",
+    "url": "https://www.chargerhelp.com/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "EV Charger Maintenance & Reliability FAQ | ChargerHelp — Answers to common questions about EV charger maintenance, uptime, repair times, and Reliability as a Service (RaaS) from ChargerHelp.",
+    "url": "https://content.chargerhelp.com/faq",
+    "pass": 3
+   },
+   {
+    "quote": "ChargerHelp!, Case Study | Sea Change Talent Partners — A woman-owned company with strong diversity at its core, ChargerHelp! was right up our alley. We helped build out their Sales and Customer Success teams and strengthened Engineering to support rapid growth. With founder Kameale Terry’s high visibility in the EV sector, the company’s market presence is strong and expanding.",
+    "url": "https://seachangetalent.com/case-study/chargerhelp/",
+    "pass": 3
+   },
+   {
+    "quote": "ChargerHelp! Case Study | C\\R StrategyPartners — See how C\\\\R helped ChargerHelp! strengthen its growth strategy and position the company to scale its EV charging infrastructure services and market impact.",
+    "url": "https://www.crstrategypartners.com/work-chargerhelp-growth-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: ChargerHelp Is Making Sense Of Electric Vehicle ... — Oct 27, 2021 · A merging of workforce development and making sense of the electric vehicle repair industry is at the heart of ChargerHelp! an on-demand EV repair company based in Los Angeles, CA.",
+    "url": "https://www.chargerhelp.com/posts/case-study-chargerhelp-is-making-sense-of-electric-vehicle-repair-and-meeting-the-future-of-work.html",
+    "pass": 3
+   },
+   {
+    "quote": "How ChargerHelp! Is Disrupting Cleantech — How ChargerHelp! Is Disrupting Cleantech CASE STUDY 2 L OCATED IN GAS STATIONS,parking lots and parking garages, America’s roughly 49,000 public all-electric vehicle (EV) charging stations are a mere fraction of what is needed if the country is to meet the Biden Administration’s target of EVs comprising half of all new car sales by 2030.",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ChargerHelp!: Reliable & Cost-Effective EV Charger ... — ChargerHelp! (“CH!”) was founded in 2020 by Kameale Terry (CEO) and Evette Ellis (Chief Workforce Officer) to address exactly this issue. The company provides dispatch software to accelerate charger repair and maintenance and has an on-demand technician platform. ChargerHelp! deploys its platform within one day, connecting service requests t",
+    "url": "https://www.energyimpactpartners.com/wp-content/uploads/2022/10/CH-Case-Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ChargerHelp! – Estimated Net Worth, Growth & Competitor Overvi… — ChargerHelp!’s profile includes estimated revenue of $7.6M, team of around 50+ employees, from Los Angeles, showing consistency and resilience.",
+    "url": "https://compworth.com/company/chargerhelp",
+    "pass": 3
+   },
+   {
+    "quote": "ChargerHelp! - 2026 Company Profile, Team, Funding ... - TracxnChargerHelp! 2026 Company Profile: Valuation, Funding ...ChargerHelp revenue, results and funding - alion.ioChargerHelp! — Company Profile | The Company CheckChargerHelp!: Revenue, Competitors, Alternatives - GrowjoChargerHelp! - Products, Competitors, Financials, Employees ... — Feb 3, 2026 · ChargerHelp! is a series A company based i",
+    "url": "https://tracxn.com/d/companies/chargerhelp/__iMEvmCNw3uoqPoFHwhn6XuEeq-AvIACW6PccEnrzdro",
+    "pass": 3
+   },
+   {
+    "quote": "ChargerHelp! 2026 Company Profile: Valuation, Funding ...ChargerHelp revenue, results and funding - alion.ioChargerHelp! — Company Profile | The Company CheckChargerHelp!: Revenue, Competitors, Alternatives - GrowjoChargerHelp! - Products, Competitors, Financials, Employees ... — ChargerHelp! FAQs When was ChargerHelp! founded? ChargerHelp! was founded in 2020. Where is ChargerHelp! headquartered?",
+    "url": "https://pitchbook.com/profiles/company/452740-15",
+    "pass": 3
+   },
+   {
+    "quote": "ChargerHelp revenue, results and funding - alion.io — 3 days ago · ChargerHelp has raised $2.8M on record.",
+    "url": "https://alion.io/company/chargerhelp/financials",
+    "pass": 3
+   },
+   {
+    "quote": "ChargerHelp! — Company Profile | The Company Check — ChargerHelp! is a company based in Los Angeles (United States) founded in 2020 by Evette Ellis and Kameale C Terry. ChargerHelp! has raised $20.25 million across 2 funding rounds from investors including Exelon, Jobs for the Future and Energy Impact Partners. ChargerHelp! offers products and services including Reliability as a Service and Learni",
+    "url": "https://www.thecompanycheck.com/company/b/chargerhelp/zy7nyzc5wpun3s79x",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "In December 2020, Ellis got an email saying an",
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "The EV Charging Battle Shifts from 'Quantity' to 'Speed of ... Sep 21, 2026 · Discussions surrounding EV charging infrastructure have long been skewed toward quantitative metrics, such as 'how many units can we add' and 'what is the utilization rate.' However, in September 2026, the U.S.-based company ChargerHelp published a report analyzing a massive dataset of approximately ...",
+    "url": "https://note.com/agile_iris8985/n/n1e25a1b4e460?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "EV充電の勝負は「基数」から「復旧の速さ」へ ― 5億件データが暴いた業界の死角｜プラグイン",
+    "url": "https://note.com/agile_iris8985/n/n1e25a1b4e460?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "EV充電の勝負は「基数」から「復旧の速さ」へ ― 5億件データが暴いた業界の死角",
+    "url": "https://note.com/agile_iris8985/n/n1e25a1b4e460?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "EV充電インフラをめぐる議論は、長らく「基数をどれだけ増やせるか」「稼働率は何%か」という量的な指標に偏ってきた。ところが2026年9月、米国のChargerHelpが約5億件という膨大な保守データを分析したレポートを公表し、業界がこれまで見過ごしてきた死角を浮き彫りにした。壊れた充電器が実際に直るまで何日かかるのかという、地味だが切実な復旧速度の問題である。日々の充電体験を左右するのはむしろこちらではないか。台数をひたすら積み上げる局面から、運用の質そのものが問われる局面へ。レポートが示すデータの中身と、拡大が続く日本の充電網がこれから向き合うことになるであろう課題を、あわせて整理してみたい。",
+    "url": "https://note.com/agile_iris8985/n/n1e25a1b4e460?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Reposts by ChargerHelp! (@ChargerHelp) / X Last chance to apply for our first-ever all-women EV Supply Equipment Technician Training course w/ @ ChargerHelp! The free 4-week program includes internship opportunities, a stipend during training, career coaching & more. Apps due Weds: laci.la/evse-training ♀🧰 #capandtrade 2 2 ChargerHelp! reposted Envoy Technologies @envoythere Aug 18 ...",
+    "url": "https://x.com/ChargerHelp/reposts",
+    "pass": 3
+   },
+   {
+    "quote": "CHARGED EVs Magazine on X: \"ChargerHelp! raises $17.5 million ... ChargerHelp! raises $17.5 million in Series A financing for its EV charging reliability platform zurl.co/YzdX - @ChargerHelp #EV #charging 8:12 PM · Feb 22, 2023 ·",
+    "url": "https://x.com/ChargedEVs/status/1628487970948005888",
+    "pass": 3
+   },
+   {
+    "quote": "ChargerHelp! is training people to maintain EV charging stations. Motherboard (@motherboard). 8 likes. ChargerHelp! is training people to maintain EV charging stations.",
+    "url": "https://x.com/motherboard/status/1580392637504589824",
+    "pass": 3
+   },
+   {
+    "quote": "ChargerHelp! (@ChargerHelp) / X we’re here to help. we partner with all of the really cool evse manufacturers, evse networks, and ev fleet operators. ⚡️#chargedup",
+    "url": "https://x.com/chargerhelp",
+    "pass": 3
+   },
+   {
+    "quote": "ChargerHelp! (@ChargerHelp) / X FLO & @ChargerHelp work with @AsmReyes47 and @PhilTing to introduce bill to disclose reliability data for all publicly funded #EVCharging stations in #California.",
+    "url": "https://x.com/chargerhelp",
+    "pass": 3
+   },
+   {
+    "quote": "Reposts by ChargerHelp! (@ChargerHelp) / X Feb 28, 2020 · Our #cleanenergyspotlight this week is Dr. Jessica Hutcheson — VP of Learning and Development at @ ChargerHelp with 2 decades of experience serving young people as a school administrator.",
+    "url": "https://x.com/ChargerHelp/reposts",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ChargerHelp - LinkedIn ChargerHelp is a data-first EV charging O&M company focused on reliability through intelligence rather than just technicians on the ground. Its Reliability as a Service (RaaS) powered by the EMPWR ...",
+    "url": "https://www.linkedin.com/company/chargerhelp",
+    "pass": 3
+   },
+   {
+    "quote": "Kameale C. Terry - ChargerHelp! | LinkedInKameale C. Terry on LinkedIn: Our investment in ChargerHelp ...Chargerhelp Jobs in Worldwide (25,000+ Open Roles) | LinkedInKianna Scott - Minister | Servant Leader | CEO, SmarterHelp ...Clyde Ellis Jr - ChargerHelp! Field Service Manager | LinkedInJoin us as we Discuss Charger Reliability and Driver ... Driving EV Charging Reliability with AI, Machine Lea",
+    "url": "https://www.linkedin.com/in/kamealecterry",
+    "pass": 3
+   },
+   {
+    "quote": "Kameale C. Terry on LinkedIn: Our investment in ChargerHelp ... We're excited to announce our investment in ChargerHelp!, a startup on a mission to increase the uptime of electric vehicle charging stations while training the next generation of EV supply equipment technicians. 🚗 🔋 “ChargerHelp! is overcoming the existing skills gap by recruiting quality, underutilized, reliable, high-performing pro",
+    "url": "https://mw.linkedin.com/posts/kamealecterry_our-investment-in-chargerhelp-autodesk-activity-7049409173641461760-9Gp6",
+    "pass": 3
+   },
+   {
+    "quote": "Chargerhelp Jobs in Worldwide (25,000+ Open Roles) | LinkedIn Today’s top 25,000+ Chargerhelp jobs in Worldwide. Leverage your professional network, and get hired. New Chargerhelp jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/chargerhelp-jobs-worldwide",
+    "pass": 3
+   },
+   {
+    "quote": "Kameale C. Terry - ChargerHelp! | LinkedInChargerHelp! – an Unreasonable companyKameale Terry — Unreasonable EntrepreneurLA500 2026: Kameale Terry - Los Angeles Business JournalKameale Terry | ITIFAbout ChargerHelp | EV Charging Reliability Experts Driving EV Charging Reliability with AI, Machine Learning, and Big Data | Clean Energy… · Experience: ChargerHelp! · Education: Azusa Pacific Universit",
+    "url": "https://www.linkedin.com/in/kamealecterry",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "LACI startup ChargerHelp! recently welcomed their first ... Jul 27, 2021 · LACI startup ChargerHelp! recently welcomed their first cohort of EVSE Maintenance Technicians. Check out how they've prepared their team to take care of the electric vehicle infrastructure across the United States.",
+    "url": "https://www.facebook.com/LACIncubator/videos/laci-startup-chargerhelp-recently-welcomed-their-first-cohort-of-evse-maintenanc/213129380729204/",
+    "pass": 3
+   },
+   {
+    "quote": "Resonate.Store - ChargerHelp raises $2.75M to keep EV ... Mar 29, 2021 · ChargerHelp raises $2.75M to keep EV chargers working The coming wave of electric vehicles will require more than thousands of charging stations. In...",
+    "url": "https://www.facebook.com/100064221814357/posts/chargerhelp-raises-275m-to-keep-ev-chargers-workingthe-coming-wave-of-electric-v/284638163111395/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.chargerhelp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chargerhelp.com/partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chargerhelp.com/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chargerhelp.com/careers.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.chargerhelp.com/assets/partnerships-hero.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.chargerhelp.com/assets/logos/autel-black.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.chargerhelp.com/assets/logos/chargelab-black.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.chargerhelp.com/assets/logos/fractalev-black.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.chargerhelp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techcrunchjapan.com/2021/03/31/2021-03-29-chargerhelp-raises-2-75m-to-keep-ev-chargers-working/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.newsworld.app/ja/solving-ev-charging-woes-one-companys-innovative-approach-20240915",
+    "status": "http_502",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/chargerhelp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/ChargeSPOT",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chargerhelp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chargerhelp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chargerhelp.com/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://content.chargerhelp.com/faq",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://real-japan-guide.com/japan-power-adapters-charger-guide-2026/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://seachangetalent.com/case-study/chargerhelp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crstrategypartners.com/work-chargerhelp-growth-strategy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chargerhelp.com/posts/case-study-chargerhelp-is-making-sense-of-electric-vehicle-repair-and-meeting-the-future-of-work.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://upcloud.com/global/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/chargerhelp",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/chargerhelp/__iMEvmCNw3uoqPoFHwhn6XuEeq-AvIACW6PccEnrzdro",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/452740-15",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://alion.io/company/chargerhelp/financials",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/agile_iris8985/n/n1e25a1b4e460?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ChargerHelp/reposts",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ChargedEVs/status/1628487970948005888",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/motherboard/status/1580392637504589824",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/chargerhelp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/chargerhelp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/kamealecterry",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mw.linkedin.com/posts/kamealecterry_our-investment-in-chargerhelp-autodesk-activity-7049409173641461760-9Gp6",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/chargerhelp-jobs-worldwide",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/LACIncubator/videos/laci-startup-chargerhelp-recently-welcomed-their-first-cohort-of-evse-maintenanc/213129380729204/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100064221814357/posts/chargerhelp-raises-275m-to-keep-ev-chargers-workingthe-coming-wave-of-electric-v/284638163111395/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/kamealecterry",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/chargerhelp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ChargerHelp/reposts",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Chargerhelp 日本 導入",
+   "results": [
+    "https://www.chargerhelp.com/",
+    "https://techcrunchjapan.com/2021/03/31/2021-03-29-chargerhelp-raises-2-75m-to-keep-ev-chargers-working/",
+    "https://www.newsworld.app/ja/solving-ev-charging-woes-one-companys-innovative-approach-20240915",
+    "https://jp.linkedin.com/company/chargerhelp",
+    "https://unreasonablegroup.com/ventures/chargerhelp/",
+    "https://www.chargerhelp.com/news-events.html",
+    "https://chargespot.jp/topics/3054/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chargerhelp 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ChargeSPOT",
+    "https://www.chargerhelp.com/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chargerhelp Japan",
+   "results": [
+    "https://www.chargerhelp.com/",
+    "https://www.chargerhelp.com/about.html",
+    "https://content.chargerhelp.com/faq",
+    "https://real-japan-guide.com/japan-power-adapters-charger-guide-2026/",
+    "https://unreasonablegroup.com/ventures/chargerhelp/",
+    "https://www.linkedin.com/company/chargerhelp",
+    "https://govtribe.com/vendors/chargerhelp-inc-dot-8p6l3"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chargerhelp manufacturing customer case study",
+   "results": [
+    "https://seachangetalent.com/case-study/chargerhelp/",
+    "https://www.crstrategypartners.com/work-chargerhelp-growth-strategy",
+    "https://www.chargerhelp.com/posts/case-study-chargerhelp-is-making-sense-of-electric-vehicle-repair-and-meeting-the-future-of-work.html",
+    "https://assets-global.website-files.com/6109fff2a93e615c11ec9333/6177f4f88b00843a7b41149c_Charger+Help_Case+Study_Final+V2.pdf",
+    "https://www.energyimpactpartners.com/wp-content/uploads/2022/10/CH-Case-Study.pdf",
+    "https://tpinsights.com/case-study-chargerhelp-is-making-sense-of-electric-vehicle-repair-and-meeting-the-future-of-work-headon/",
+    "https://www.chargerhelp.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chargerhelp white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.spectrum.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chargerhelp founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/chargerhelp",
+    "https://tracxn.com/d/companies/chargerhelp/__iMEvmCNw3uoqPoFHwhn6XuEeq-AvIACW6PccEnrzdro",
+    "https://pitchbook.com/profiles/company/452740-15",
+    "https://alion.io/company/chargerhelp/financials",
+    "https://www.thecompanycheck.com/company/b/chargerhelp/zy7nyzc5wpun3s79x",
+    "https://growjo.com/company/ChargerHelp!",
+    "https://www.cbinsights.com/company/chargerhelp"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Chargerhelp",
+   "results": [
+    "https://note.com/gadget123note/n/n3f5f283d8c13?hl=en",
+    "https://note.com/haruharu_loveli/n/n7acd7ea63713?hl=en",
+    "https://note.com/agile_iris8985/n/n1e25a1b4e460?hl=en",
+    "https://tales.note.com/menmennovel2/works",
+    "https://note.com/agile_iris8985/n/n1e25a1b4e460",
+    "https://note.com/sekalab/n/n432adfcbcfde?hl=en",
+    "https://note.com/taishon/n/na3c6264ef4b7?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Chargerhelp",
+   "results": [
+    "https://x.com/ChargerHelp/reposts",
+    "https://x.com/ChargedEVs/status/1628487970948005888",
+    "https://x.com/motherboard/status/1580392637504589824",
+    "https://x.com/chargerhelp",
+    "https://x.com/ChargerHelp/status/1387902900018450434",
+    "https://x.com/Evetteology",
+    "https://x.com/kameale_c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Chargerhelp",
+   "results": [
+    "https://www.linkedin.com/company/chargerhelp",
+    "https://www.linkedin.com/in/kamealecterry",
+    "https://mw.linkedin.com/posts/kamealecterry_our-investment-in-chargerhelp-autodesk-activity-7049409173641461760-9Gp6",
+    "https://www.linkedin.com/jobs/chargerhelp-jobs-worldwide",
+    "https://www.linkedin.com/in/kianna-scott-559870",
+    "https://www.linkedin.com/in/clyde-ellis-jr-77331b118",
+    "https://www.linkedin.com/posts/chargerhelp_join-us-as-we-discuss-charger-reliability-activity-7265439897312763905-S7Vh"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Chargerhelp",
+   "results": [
+    "https://www.facebook.com/LACIncubator/videos/laci-startup-chargerhelp-recently-welcomed-their-first-cohort-of-evse-maintenanc/213129380729204/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/100064221814357/posts/chargerhelp-raises-275m-to-keep-ev-chargers-workingthe-coming-wave-of-electric-v/284638163111395/",
+    "https://www.facebook.com/NationalCarCharging/posts/chargerhelp-takes-a-technology-first-approach-standing-out-as-the-only-national-/1034531448234477/",
+    "https://www.facebook.com/LACIncubator/posts/laci-startup-chargerhelp-announced-recently-that-it-raised-175m-in-series-a-fina/568110262016117/",
+    "https://www.facebook.com/ChargerHelp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chargerhelp note 社長",
+   "results": [
+    "https://www.chargerhelp.com/",
+    "https://www.linkedin.com/in/kamealecterry",
+    "https://unreasonablegroup.com/ventures/chargerhelp/",
+    "https://www.chargerhelp.com/about.html",
+    "https://unreasonablegroup.com/people/kameale-terry",
+    "https://labusinessjournal.com/la500-2026/technology-2026/la500-2026-kameale-terry/",
+    "https://itif.org/person/kameale-terry/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Chargerhelp X 投稿",
+   "results": [
+    "https://x.com/chargerhelp",
+    "https://x.com/ChargerHelp/reposts",
+    "https://www.chargerhelp.com/",
+    "https://www.instagram.com/chargerhelptech/",
+    "https://www.youtube.com/channel/UC4dNtbqYBusF355ZfQMA9mg",
+    "https://www.chargerhelp.com/raas.html",
+    "https://www.instagram.com/chargerhelp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部38頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部38頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部38頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部38頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部38頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部38頁・検索12回）"
+ }
+}

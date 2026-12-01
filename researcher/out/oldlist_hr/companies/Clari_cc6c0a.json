@@ -1,0 +1,1612 @@
+{
+ "name": "Clari",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Technology / B2B Infrastructure｜日本進出済",
+ "researched_at": "2026-12-01T05:38:52.464101+00:00",
+ "official_url": "https://www.clari.com",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$363,000",
+    "url": "https://prospeo.io/c/clari-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$225,000,000",
+    "url": "https://prospeo.io/c/clari-revenue",
+    "pass": 3
+   },
+   {
+    "label": "Total raised",
+    "value": "$496M",
+    "url": "https://getlatka.com/companies/clari",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "1154 Sonora Court, Sunnyvale, CA 94086, US",
+    "url": "https://prospeo.io/c/clari-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2012",
+    "url": "https://prospeo.io/c/clari-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "The Leading Predictive Revenue System | Salesloft",
+    "url": "https://www.salesloft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "THE PREDICTIVE REVENUE SYSTEM",
+    "url": "https://www.salesloft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prioritize seller actions",
+    "url": "https://www.salesloft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Drive predictable revenue",
+    "url": "https://www.salesloft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"What it means to have a single source of truth to a RevOps person is essentially priceless. The data is the foundation for all decisions afterwards.\"",
+    "url": "https://www.salesloft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“The ability to standardize and automate processes across our teams delivers value to current sellers and brings new employees up to speed fast.”",
+    "url": "https://www.salesloft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“The number you take the board is a promise. And your credibility is when you keep that promise. The business is dependent upon the predictability of your revenue.\"",
+    "url": "https://www.salesloft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Signals from account activity flow through a Data and AI engine that interprets data, prioritizes signals, triggers agents, and pushes next steps to revenue teams.",
+    "url": "https://www.salesloft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise · Stage 4",
+    "url": "https://www.salesloft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Review human vs AI projection",
+    "url": "https://www.salesloft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Claris FileMaker Pro を 45 日間お試しいただけます",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "命名規則（例：ai.prompt、webviewer.library）を最初から設定しておくことも強く推奨されます",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "FileMaker WebDirect に対してWCAG ( Web Content Accessibility Guidelines ) 2.1 準拠に向けた大規模改善が実施されました",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "FileMaker Server 2026 に接続可能なクライアントは Claris FileMaker Pro / Go 2026（v26）と 2025（v22） のみです",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "すべてのクライアントを FileMaker Pro 2026 および FileMaker Go 2026 に更新",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "現場に FileMaker Pro 19 / FileMaker Go 19 が残っているケースでは特に注意が必要です",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "FileMaker Pro / FileMaker Pro Advanced のシステム条件一覧",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "ITreview Grid Award 2025 Spring 5 部門で Leader 連続受賞！",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "Claris FileMaker Pro を語る",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "ITreview Grid Award 2024 Spring で Claris FileMaker が 5 部門で Leader 連続受賞",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "ITreview Grid Award 2023 Spring で Claris FileMaker が 5 部門で Leader 連続受賞",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "FileMaker Pro から Excel 形式でエクスポートする",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "外部認証を利用して Claris FileMaker Pro でシングルサインオンを実現してみよう",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "ITreview Grid Award 2022 Spring で Claris FileMaker が 5 部門で 6 期連続 Leader 受賞",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "アドオン登場！Claris FileMaker Pro 19.1.2 で、高度な機能を素早く実装",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "FileMaker Pro 11 画期的な新機能を搭載して新発売",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "タッチ対応MacBook Proレビュー - Apple Creator Studioの新・AI機能も試した",
+    "url": "https://news.mynavi.jp/article/20261112-claris/",
+    "pass": 3
+   },
+   {
+    "quote": "A20 Pro搭載iPad miniレビュー - 手放せないデジタルノートがもっと軽く、高画質に！",
+    "url": "https://news.mynavi.jp/article/20261112-claris/",
+    "pass": 3
+   },
+   {
+    "quote": "OLEDなのに新MacBook Proのロゴはなぜ光る? iFixitが仕組みを解明",
+    "url": "https://news.mynavi.jp/article/20261112-claris/",
+    "pass": 3
+   },
+   {
+    "quote": "2025–present: Elly and Anna's debut",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "Toggle the table of contents",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "2009–present",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "(2017–present)",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "On April 24, 2010, the publisher",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "video game,",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "on April 11.",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "\", composed by Kz, was released on April 17, 2013, which was used for the opening theme to the 2013 anime television series",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "\", again composed by Kz, was released on April 16, which was used for the second opening theme to",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "on April 15.",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "ClariS released their 13th single \"Prism\" on November 25; the song was used to promote the 40th anniversary of",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "Spring Tracks: Haru no Uta",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "ClariS released their 15th single \"Again\" on November 30, which was used for the theme song of the video game",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "They then moved to the Sacra Music record label under Sony Music Entertainment Japan in April.",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "on April 26, which was used for the opening theme to the 2017 anime series",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "On January 20, 2018, their 18th single \"Primalove\" was released digitally, receiving a physical release on February 28; the song became the ending theme of the 2018 anime series",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "\", featuring an arrangement nearly identical to the original. The music video is structured as a segment on the 1980s music countdown television show",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": ", complete with presenters resembling",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "This marks ClariS's first single as a trio. On April 12, 2026, ClariS released \"Revive\", their 30th single, for the anime adaptation of",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "On October 24, 2026, Claris released the music video for their 32nd single,",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "Their original anonymity was also emphasized for this reason in order to place priority on their school work, with the two preserving such with pseudonyms, as well as donning masks whilst performing. Additionally, to further preserve said anonymity, the two had not told anyone they knew (aside from their families) that they had debuted as music artists.",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": ", and Alice is shown wearing blue items with a sun motif, stemming from their personal preferences.",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "Karen was depicted wearing pastel green items, and images of stars were used to represent her.",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "Following the debuts of Elly and Anna, the two were represented with the colors blue and orange.",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "(2009–present)",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "Premium technology outsourcing solutions for securities firms. We deliver cutting-edge systems",
+    "url": "https://www.clarifi.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Comprehensive Technology Services",
+    "url": "https://www.clarifi.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise solutions for complex trading and",
+    "url": "https://www.clarifi.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Let's Discuss Your Project",
+    "url": "https://www.clarifi.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Claris FileMaker Pro を 45 日間お試しいただけます",
+    "url": "https://www.claris.com/ja/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Lucy Chen (ルーシー チェン) は FileMaker Pro、FileMaker Server、FileMaker Cloud エンジニアリング、品質保証、世界各国のローカリゼーションチームのほか、中国の研究開発チームを統括しています",
+    "url": "https://www.claris.com/ja/company/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "The Leading Predictive Revenue System | Salesloft",
+    "url": "https://www.salesloft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "THE PREDICTIVE REVENUE SYSTEM",
+    "url": "https://www.salesloft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Drive predictable revenue",
+    "url": "https://www.salesloft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“The ability to standardize and automate processes across our teams delivers value to current sellers and brings new employees up to speed fast.”",
+    "url": "https://www.salesloft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Use the left and right arrow keys to change customer stories. Use Home for the first story and End for the last story.",
+    "url": "https://www.salesloft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“The number you take the board is a promise. And your credibility is when you keep that promise. The business is dependent upon the predictability of your revenue.\"",
+    "url": "https://www.salesloft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Officer",
+    "url": "https://www.salesloft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Salesloft captures every revenue signal across your stack, separates the ones that drive outcomes from the noise, and turns them into your next move — grounded in your data, not guesswork.",
+    "url": "https://www.salesloft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Signals from account activity flow through a Data and AI engine that interprets data, prioritizes signals, triggers agents, and pushes next steps to revenue teams.",
+    "url": "https://www.salesloft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Customized to your specific revenue motion and data",
+    "url": "https://www.salesloft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See How Signals Become Revenue",
+    "url": "https://www.salesloft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "現在の表示: Research vessel with a crane and antenna array cutting through open water at sunset, featured on the Claris homepage.",
+    "url": "https://www.claris.com/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Apple の子会社 Claris の CEO",
+    "url": "https://www.claris.com/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "As listed on their website, \"ClariS\" can also carry the meaning of the",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "\", featuring an arrangement nearly identical to the original. The music video is structured as a segment on the 1980s music countdown television show",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "After 10 years, in 2024, Karen left the group, citing her desire to get married and raise a family.",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue Orchestration for the whole team",
+    "url": "https://prod.clari.com/resources/customer-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "AI Action Hub for Revenue Strategy",
+    "url": "https://prod.clari.com/resources/customer-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue Database (RevDB)",
+    "url": "https://prod.clari.com/resources/customer-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "The #1 Revenue Platform for Your Go-To-Market Team",
+    "url": "https://prod.clari.com/resources/customer-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Forecasting & Revenue Insights",
+    "url": "https://prod.clari.com/resources/customer-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Complete Revenue Platform",
+    "url": "https://prod.clari.com/resources/customer-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Meet the pros who saved millions in revenue",
+    "url": "https://prod.clari.com/resources/customer-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue Orchestration",
+    "url": "https://prod.clari.com/resources/customer-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "To support its aggressive growth plans and impending IPO, Okta needed to establish a rigorous forecasting and pipeline management process.",
+    "url": "https://pages.clari.com/okta-cs-reg.html",
+    "pass": 3
+   },
+   {
+    "quote": "Clari Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/clari-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Clari",
+    "url": "https://prospeo.io/c/clari-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/clari-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Analytics, Sales, Sales Operations, CRO, Data Science, CRM, Predictive Analytics, Mobile, Enterprise Software, Pipeline Management, AI, Sales Productivity, Marketing Operations, Revenue Operations, Sales Forecsating",
+    "url": "https://prospeo.io/c/clari-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Clari is the only Enterprise Revenue Orchestration leader that delivers Revenue Context™ to Run Revenue – running AI and agents at enterprise scale.",
+    "url": "https://prospeo.io/c/clari-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "The Clari Revenue Orchestration Platform leverages all structured and unstructured data from every human- and machine-generated revenue interaction into a single, time-series data model, the world’s largest of its kind — managing over $5 trillion in revenue for global enterprises.",
+    "url": "https://prospeo.io/c/clari-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "More than 1,500 organizations – including Adobe, HPE, Cisco, Okta, Thermo Fisher Scientific, and Zoom – run revenue on Clari to improve win rates, prevent slipped deals, forecast with accuracy, and boost the productivity of all revenue-critical employees.",
+    "url": "https://prospeo.io/c/clari-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Clari: Run Revenue® with AI + Revenue Context.",
+    "url": "https://prospeo.io/c/clari-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/clari-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/clari-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Clari?",
+    "url": "https://prospeo.io/c/clari-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Clari generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/clari-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/clari-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/clari-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Clari have?",
+    "url": "https://prospeo.io/c/clari-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/clari-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Clari Revenue 2025: $450M Est., $496M Raised",
+    "url": "https://getlatka.com/companies/clari",
+    "pass": 3
+   },
+   {
+    "quote": "revenue, valuation & funding",
+    "url": "https://getlatka.com/companies/clari",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue Operations & Intelligence (RO&I) Software",
+    "url": "https://getlatka.com/companies/clari",
+    "pass": 3
+   },
+   {
+    "quote": "Clari is a revenue operations platform that helps B2B organizations increase win rates, shorten sales cycles, and improve forecast accuracy.",
+    "url": "https://getlatka.com/companies/clari",
+    "pass": 3
+   },
+   {
+    "quote": "Clari's last reported revenue was $97.5M in October 2023 (Confirmed by CEO). forrester.com puts it at about $450M a year (December 2025).",
+    "url": "https://getlatka.com/companies/clari",
+    "pass": 3
+   },
+   {
+    "quote": "All 6 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/clari",
+    "pass": 3
+   },
+   {
+    "quote": "combined Clari + Salesloft ARR",
+    "url": "https://getlatka.com/companies/clari",
+    "pass": 3
+   },
+   {
+    "quote": "Clari CEO, founders & employees",
+    "url": "https://getlatka.com/companies/clari",
+    "pass": 3
+   },
+   {
+    "quote": "Andy Byrne and Venkat Rangan founded Clari in 2013. Steve Cox is CEO. Clari has 950 employees (February 2026, interviewpal.com estimate).",
+    "url": "https://getlatka.com/companies/clari",
+    "pass": 3
+   },
+   {
+    "quote": "What is Clari's revenue?",
+    "url": "https://getlatka.com/companies/clari",
+    "pass": 3
+   },
+   {
+    "quote": "Forrester.com estimates Clari's revenue at about",
+    "url": "https://getlatka.com/companies/clari",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Clari have?",
+    "url": "https://getlatka.com/companies/clari",
+    "pass": 3
+   },
+   {
+    "quote": "Browse Revenue Operations & Intelligence (RO&I) Software",
+    "url": "https://getlatka.com/companies/clari",
+    "pass": 3
+   },
+   {
+    "quote": "All Revenue Operations & Intelligence (RO&I) Software companies, ranked",
+    "url": "https://getlatka.com/companies/clari",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/clari",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/clari",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "選ばれ続ける理由を、実際の導入事例でご覧ください",
+    "url": "https://www.claris.com/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "11月11日〜13日 東京・虎ノ門ヒルズフォーラム／参加無料（事前登録制）",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "Claris FileMaker 2026 深掘り特集: 永続データ保存: 株式会社寿商会 ブログ 2026年6月10日",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "日本においても公共機関・医療・福祉分野でのアクセシビリティ要件への関心が高まっており、競争優位性の向上に直結するポイントです",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "Claris FileMaker Go の改善：FileMaker 26 の新機能が FileMaker Go でも利用可能、和暦の日本語カレンダー表示のバグも修正",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "世界の最先端技術を支える北海道のイノベーター、株式会社FJコンポジットの飛躍",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "東京文化財研究所が FileMaker で築く文化財継承の基盤",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "1/1000ミリの技術を継承する「職人の経験と勘」を現場主導でデジタル化 - 山岸製作所 導入事例 | Claris",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "Claris パートナーの技術支援のもと、東京都立墨東病院が実現した内製開発基盤",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "「日本DX大賞2026」応募のご案内 ― あなたの DX の成果を社会へ",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "Claris Japan Excellence Award 2025 受賞者発表！",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "Claris FileMaker 採用プロジェクトが「日本DX大賞 地域DX部門 大賞」受賞",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社寿商会と Osaka Metro、業務提携契約を締結",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "幅広いスキルレベルを対象とした Claris の日本独自の技術者試験、新たに 2 つの試験を配信開始",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "Claris Japan Excellence Award 2024 受賞者発表！",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "Claris が日本独自の技術者試験をピアソン VUE で提供開始",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "日本原燃が iPad とローコード開発プラットフォームで再処理工場の設備点検・記録をデジタル化",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "今年も 11 月に東京で開催決定！Claris カンファレンス 2024",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "7 月大阪開催「Claris Road Show 2024 OSAKA」の事前登録を開始",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "Claris Road Show 2024 OSAKA、7 月に開催決定！",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "公募！Claris Road Show 2024 OSAKA セッションスピーカー",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "Claris Engage Japan 2023 を支えたカスタム App - 抽選アプリ",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "Claris Japan Excellence Award 2023 受賞者発表！",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "ローコード開発の導入事例 5 選！成功の秘密を解説",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "4 年ぶりのリアル開催！Claris Engage Japan 2023 事前登録を開始",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "Claris Engage Japan 2023 の最新情報を先取りしよう！",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "2026年11月11日から13日の3日間、虎ノ門ヒルズフォーラム（東京都港区）で、毎年恒例のClarisの総合イベント「Clarisカンファレンス2026」が開催されている",
+    "url": "https://news.mynavi.jp/article/20261112-claris/",
+    "pass": 3
+   },
+   {
+    "quote": "これはClarisが日本で開催する最大のカンファレンスで、多彩なテーマのセッションやワークショップに加え、今年は新たにポスター展示やポスターセッションも実施されている",
+    "url": "https://news.mynavi.jp/article/20261112-claris/",
+    "pass": 3
+   },
+   {
+    "quote": "この発表を日本でできたことを我々はたいへん喜んでいます",
+    "url": "https://news.mynavi.jp/article/20261112-claris/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の企業ではWindows PCを使っているところも多いかと思いますが、その環境でもHarborでローカルAIを導入できます",
+    "url": "https://news.mynavi.jp/article/20261112-claris/",
+    "pass": 3
+   },
+   {
+    "quote": "日本のセールスでは、医療関係が全体の4分の1を占めています",
+    "url": "https://news.mynavi.jp/article/20261112-claris/",
+    "pass": 3
+   },
+   {
+    "quote": "Claris、公式LINEアカウントを開設 - 無料イベントや導入事例などの最新情報を配信",
+    "url": "https://news.mynavi.jp/article/20261112-claris/",
+    "pass": 3
+   },
+   {
+    "quote": "and submitting them to Japanese",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "Recording Industry Association of Japan",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "(2014). ClariS moved to the Sacra Music record label under Sony Music Entertainment Japan in 2017.",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": ", and at anime music events in Japan such as Animax Musix and",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "Sony Music Entertainment Japan",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "They then moved to the Sacra Music record label under Sony Music Entertainment Japan in April.",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "(in Japanese). Ota Suke. March 15, 2012",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "(in Japanese). IT Media. October 9, 2010",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "(in Japanese). Su-gomori. April 26, 2010. Archived from",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "(in Japanese). Sony Magazines. Archived from",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "(in Japanese). Plantech. September 10, 2010. Archived from",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "(in Japanese). Plantech. p.",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "(in Japanese). M-ON! Entertainment.",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "(in Japanese). Entameclip. February 11, 2017",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "(in Japanese). LisAni. June 3, 2017",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "(in Japanese). Apple. August 13, 2019. Archived from",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "(in Japanese). 2025-06-26",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "(in Japanese). NEC Biglobe. Archived from",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "(in Japanese). Asianbeat. December 27, 2010. Archived from",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "(in Japanese). RunTime Music Entertainment",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "2009 establishments in Japan",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese musical duos",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese pop music groups",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese electropop groups",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "Sony Music Entertainment Japan artists",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "ClariFi Japan | Securities Technology Solutions",
+    "url": "https://www.clarifi.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Founded in 2025, ClariFi Japan is a next-generation technology company redefining securities",
+    "url": "https://www.clarifi.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Our team of experts understands the unique challenges of Japan's financial markets and",
+    "url": "https://www.clarifi.jp/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "FitGap | Clariとは？強み、注意点を専門家がレビュー — Clariはエンタープライズ向けソリューションであるため、本格導入には数週間から数ヶ月の設定・展開期間を要します。 Clari側も標準的な実装完了まで約8週間を想定しており、社内データの統合やユーザートレーニングに相応の時間が必要となります。",
+    "url": "https://fitgap.com/jp/products/clari",
+    "pass": 3
+   },
+   {
+    "quote": "Claris | カスタム App を構築し、作業を自動化し、システムを統合 — Claris 製品は、日々真摯にビジネスへ向き合う皆様を、確かな力で支えます。 業務に即したカスタム App を構築し、基盤となるシステム同士をスムーズに連携。ツールの制約に煩わされる時間を減らし、本来取り組むべき本質的な業務に集中していただけます。",
+    "url": "https://www.claris.com/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Claris FileMaker 2026 へアップグレードする理由 — Nov 24, 2026 · 2021/6/10 事例 日本山岳会が選んだアジャイル開発での会員管理システム 2021/6/8 事例 コロナ禍でも働きやすい環境へと変化 2021/6/1 CLARIS CONNECT Claris Connect を使用して Google フォームのデータを Claris FileMaker に保存する 2021/5/25 事例 特殊車両メーカーが業務改善を ...",
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "pass": 3
+   },
+   {
+    "quote": "Clarisの新プロダクト、AI、セキュリティの現在地 - 「Clarisカンファ... — Nov 12, 2026 · 2026年11月11日から13日の3日間、虎ノ門ヒルズフォーラム（東京都港区）で、毎年恒例のClarisの総合イベント「Clarisカンファレンス2026」が開催され ...",
+    "url": "https://news.mynavi.jp/article/20261112-claris/",
+    "pass": 3
+   },
+   {
+    "quote": "AIが“答え”を導く次世代サイト内検索｜Clari-View AI Search導入支援... — Q Clari-View AI Searchを導入する費用はいくらかかりますか？ A お客様のWebサイトへ既にサイト内検索が実装されている場合、当社へお支払いいただく料金体系は 「スタンダード」 と 「カスタマイズ」 の2種類からお選びいただけます。",
+    "url": "https://www.i-cept.jp/service/tool/ai-search/",
+    "pass": 3
+   },
+   {
+    "quote": "ClariS - Wikipedia — ClariS is a Japanese pop music group formed in 2009, originally composed of Hokkaido junior high schoolers Clara and Alice. Once a duo, the lineup consisted of the two before Alice's departure in mid-2014, with Karen joining later that year.",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "ClariFi Japan | Securities Technology Solutions — ClariFi Japan - Premium securities technology outsourcing services. Empowering financial institutions with cutting-edge solutions.",
+    "url": "https://www.clarifi.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 — ClarisClaris | カスタム App を構築し、作業を自動化し、システムを統合Enterprise Revenue Orchestration | ClariClariS - WikipediaClari - Japan, 〒417-0051 Shizuoka, Fuji, Yoshiwara, 5 Chome−6 ..... — Apple company の一員である Claris は、「パワフルなテクノロジーをすべての人へ」というビジョンから生まれました。 Claris 製品は、日々真摯にビジネスへ向き合う皆様を、確かな力で支えます。 業務に即したカスタム App を構築し、基盤となるシステム同士をスムーズに連携。ツールの制約に煩わされる時間を減らし、本来取り組むべき本質的な業務に集中していただけます。 AI for Enterprise Revenue. T",
+    "url": "https://www.claris.com/ja/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Why Customers Love Clari | Clari — Read stories from our customers and learn how Clari has helped their revenue teams produce real results.",
+    "url": "https://prod.clari.com/resources/customer-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies Featuring Clari Forecast as the Customer — Explore case studies featuring Clari Forecast as the customer — learn how vendors and partners helped Clari Forecast solve real business challenges. Clari’s Revenue Operations Platform improves efficiency, predictability, and growth across the entire revenue process.",
+    "url": "https://www.casestudies.com/customer/clari-forecast",
+    "pass": 3
+   },
+   {
+    "quote": "Clari Forecast — case studies & results · Case Study Desk — Customer case studies that used Clari Forecast, documented from their original published sources.",
+    "url": "https://www.casestudydesk.com/product/clari-forecast",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Okta Forecasting and Pipeline Management | Clari — Download this case study to learn: Okta’s “balanced pipeline” approach for achieving quota in current and future quarters. What key metrics and meeting cadence they use to drive equal priority and visibility for forecast management and pipeline generation. How Okta uses Clari to automate and scale their newly designed sales process.",
+    "url": "https://pages.clari.com/okta-cs-reg.html",
+    "pass": 3
+   },
+   {
+    "quote": "clari lsi customer case studies : Free Download, Borrow, and ... — Jan 13, 2021 · clari lsi customer case studies Publication date 2021-01-13 Collection mrspdfbot; additional_collections Contributor Marley R. Sexton, MRS.PDFbot Item Size 1.1M Addeddate 2022-05-30 21:36:36 Identifier clari-lsi-customer-case-studies Identifier-ark ark:/13960/s27ttt48svx Ocr tesseract 5.0.0-1-g862e Ocr_autonomous tru",
+    "url": "https://archive.org/details/clari-lsi-customer-case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Clari - 2026 Company Profile, Team, Funding & Competitors ...Clari Revenue, Funding & Valuation - prospeo.ioClari Revenue 2025: $450M Est., $496M Raised - LATKAClari — Company Profile | The Company CheckClari — Company Profile & Funding | Indexed.vcClari 2026 Company Profile: Valuation, Investors, Acquisition ...Clari – Market Position & Workforce Comparison – 2026 — Apr 10, 2026 · Clari is a seri",
+    "url": "https://tracxn.com/d/companies/clari/__Ieang_bshF6ZM_EyCblLchgYsT5CUH5HWpWxahmNPW4",
+    "pass": 3
+   },
+   {
+    "quote": "Clari Revenue, Funding & Valuation - prospeo.io — Clari has revenue of $300,000,000, estimated valuation of $960,000,000, $225,000,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/clari-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Clari Revenue 2025: $450M Est., $496M Raised - LATKA — Oct 8, 2026 · Clari 2025 estimated revenue: $450M (up from $158.5M in 2024). Valuation (2022): $2.6B. Total funding: $496M across 6 rounds. Updated Oct 8, 2026.",
+    "url": "https://getlatka.com/companies/clari",
+    "pass": 3
+   },
+   {
+    "quote": "Clari — Company Profile | The Company Check — About Clari Clari is a company based in Sunnyvale (United States) founded in 2013 by Venkat Rangan and Andy Byrne. Clari has raised $496 million across 7 funding rounds from investors including Workday, Blackstone and Khosla Ventures. The company has 134 employees as of April 05, 2024.",
+    "url": "https://www.thecompanycheck.com/company/b/clari/33iqj2qwwdhnjz70r",
+    "pass": 3
+   },
+   {
+    "quote": "Clari — Company Profile & Funding | Indexed.vc — Aug 23, 2026 · Clari provides an AI-powered revenue orchestration platform that… Founded 2012. 501–1000 employees. Sunnyvale, United States. $496.0M raised across 6 rounds.",
+    "url": "https://indexed.vc/companies/clari",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "(in Japanese). Plantech. September 10, 2010. Archived from",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "(in Japanese). Plantech. p.",
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "pass": 3
+   },
+   {
+    "quote": "Clari Forecast — case studies & results · Case Study Desk",
+    "url": "https://www.casestudydesk.com/product/clari-forecast",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Okta Forecasting and Pipeline Management | Clari",
+    "url": "https://pages.clari.com/okta-cs-reg.html",
+    "pass": 3
+   },
+   {
+    "quote": "Download this case study to learn a three-step process for how to formalize and mature your own sales forecasting process.",
+    "url": "https://pages.clari.com/okta-cs-reg.html",
+    "pass": 3
+   },
+   {
+    "quote": "Download this case study to learn:",
+    "url": "https://pages.clari.com/okta-cs-reg.html",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Customer Referral Program",
+    "url": "https://prod.clari.com/resources/customer-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Clari rebranded and is now Salesloft.",
+    "url": "https://getlatka.com/companies/clari",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/clari-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "KEMPERって何者？アンシミュとの違い｜いっちー＠Studio Clari Oct 3, 2026 · こんにちは、Studio Clariのいっちーです。 KEMPERやTONEX、NAMのRIG（サウンドデータ）を制作・販売しています。 Studio Clariの商品一覧はこちら https://studio-clari.stores.jp/ ところで、皆さんは、KEMPERが何者なのか、アンプシミュレーター（アンシミュ）と何が違うのか、説明できますか？ 「デジタルで ...",
+    "url": "https://note.com/studio_clari/n/n2156cd6fdd52",
+    "pass": 3
+   },
+   {
+    "quote": "小説 「taboo」｜CLARI / 平岡眩 - note（ノート） 手動運転税が導入され、僕らは普通なら払わなくてもいい税金を払うことになった。道路の管制設備が更新された。その道路沿いに、手動運転撲滅運動のポスターが貼られた。高速道路のSAでラーメンで身体を温めているとき、綺麗に生成されたそのポスターのタイトルが目に刺さった。",
+    "url": "https://note.com/hiraokaclari/n/n47b1b97927aa",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "KEMPERって何者？アンシミュとの違い｜いっちー＠Studio Clari",
+    "url": "https://note.com/studio_clari/n/n2156cd6fdd52",
+    "pass": 3
+   },
+   {
+    "quote": "こんにちは、Studio Clariのいっちーです。",
+    "url": "https://note.com/studio_clari/n/n2156cd6fdd52",
+    "pass": 3
+   },
+   {
+    "quote": "KEMPERやTONEX、NAMのRIG（サウンドデータ）を制作・販売しています。",
+    "url": "https://note.com/studio_clari/n/n2156cd6fdd52",
+    "pass": 3
+   },
+   {
+    "quote": "▶ Studio Clariの商品一覧はこちら",
+    "url": "https://note.com/studio_clari/n/n2156cd6fdd52",
+    "pass": 3
+   },
+   {
+    "quote": "https://studio-clari.stores.jp/",
+    "url": "https://note.com/studio_clari/n/n2156cd6fdd52",
+    "pass": 3
+   },
+   {
+    "quote": "KEMPERが何者なのか、アンプシミュレーター（アンシミュ）と何が違うのか",
+    "url": "https://note.com/studio_clari/n/n2156cd6fdd52",
+    "pass": 3
+   },
+   {
+    "quote": "「デジタルでアンプの音が出るやつ」という意味では、どちらも同じに見えます。でも、中身の考え方は大きく違います。意外と知られていないこの違いを、今回はできるだけ噛み砕いて書いてみます。",
+    "url": "https://note.com/studio_clari/n/n2156cd6fdd52",
+    "pass": 3
+   },
+   {
+    "quote": "アンプシミュレーター（アンシミュ、モデリングアンプとも呼ばれます）は、一言でいうと「アンプの“振る舞い”を再現したもの」です。",
+    "url": "https://note.com/studio_clari/n/n2156cd6fdd52",
+    "pass": 3
+   },
+   {
+    "quote": "小説 「taboo」｜CLARI / 平岡眩",
+    "url": "https://note.com/hiraokaclari/n/n47b1b97927aa",
+    "pass": 3
+   },
+   {
+    "quote": "ずっとSFのようなものを書きたくて、ふとドライブ中に",
+    "url": "https://note.com/hiraokaclari/n/n47b1b97927aa",
+    "pass": 3
+   },
+   {
+    "quote": "「車の運転の扱いが \"あれ\" と同じになる話、ちょっと面白いかも……」",
+    "url": "https://note.com/hiraokaclari/n/n47b1b97927aa",
+    "pass": 3
+   },
+   {
+    "quote": "と思って生まれたのがこちらです。 初めてXの記事の機能を使ってみたくなって、出してみます。",
+    "url": "https://note.com/hiraokaclari/n/n47b1b97927aa",
+    "pass": 3
+   },
+   {
+    "quote": "※ 強調したいこと：特定行為の推奨／非推奨、政治的意図を持った文章ではありません（まじで）。",
+    "url": "https://note.com/hiraokaclari/n/n47b1b97927aa",
+    "pass": 3
+   },
+   {
+    "quote": "「今や、手動運転も肩身が狭くなりましたからねえ」",
+    "url": "https://note.com/hiraokaclari/n/n47b1b97927aa",
+    "pass": 3
+   },
+   {
+    "quote": "保険会社の担当者は僕を慰めるように言ったけれど、それが純度百パーセントの寄り添いの気持ちからきているものではないことは、普段人の心の機微に鈍感な僕にもわかった。とかく、去年のほとんど倍の金額が表示された画面を見て息を呑む僕の機嫌をとりたいだけなのだろう。その証拠に、その次に僕に投げかけられた声は、とても硬質な響きをしていた。",
+    "url": "https://note.com/hiraokaclari/n/n47b1b97927aa",
+    "pass": 3
+   },
+   {
+    "quote": "その先は言わなかった。言わなくてもわかるでしょう、という程度には、僕たちは常識を共有していた。",
+    "url": "https://note.com/hiraokaclari/n/n47b1b97927aa",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Clari ⭐️ (@clar1ssacantu) / X 60 2.9K 81K Clari ⭐️ @clar1ssacantu Mar 27, 2025 Salata so good but why I’m paying $20 for a salad 😒",
+    "url": "https://x.com/clar1ssacantu",
+    "pass": 3
+   },
+   {
+    "quote": "clari (@cleriweri) / X Oct 20, 2024 necesito mil abrazos, estoy devastada 125 clari @cleriweri Oct 6, 2024 que gratitud volver a ser yo, volver a brillar, gracias gracias gracias universo 🫀",
+    "url": "https://x.com/cleriweri",
+    "pass": 3
+   },
+   {
+    "quote": "clari (@iluvvvvmarie) / X 4 47 3.3K clari @iluvvvvmarie Nov 17 omfg i need the new coach drop on the 25th😭😭 the fucking pink and black crystal is plaza?!! are u kiddinggggg",
+    "url": "https://x.com/iluvvvvmarie",
+    "pass": 3
+   },
+   {
+    "quote": "clari☕︎︎ (@clarirdzz) / X 7569 followers · 1779 following. Joined Aug 2015. See the latest conversations with @clarirdzz",
+    "url": "https://x.com/clarirdzz",
+    "pass": 3
+   },
+   {
+    "quote": "Clari (*´×д×)°• (@clarixkawaii) / X Aug 20, 2022 Everything happy makes me sad 2 Clari (*´×д×)°• @clarixkawaii Jul 30, 2022 He’s a 3 but he can play Paranoia on Heavy mode 🥵 #10 #notanordinaryfella",
+    "url": "https://x.com/clarixkawaii",
+    "pass": 3
+   },
+   {
+    "quote": "裏燦々 on X: \"ClariSの投稿動画を楽しみましょう！#TikTok https://t... ClariSの投稿動画を楽しみましょう！#TikTok https://t.co/KpIf2aoKhq 30 Nov 2026 16:57:34",
+    "url": "https://x.com/35Wau9mJZ0gEgVT/status/2127446952744988781",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Mistress Clari - Facebook Mistress Clari. 14,907 followers · 9,383 talking about this. Dominant Energy • Fashion • Luxury Elegance with authority. Welcome to Clari's world.",
+    "url": "https://www.facebook.com/MistressClari/",
+    "pass": 3
+   },
+   {
+    "quote": "Clari - FacebookCLARI - FacebookClari - FacebookClari | Sunnyvale CA - FacebookCTDistri Inc. - FacebookClari McGougan - Facebook Clari. 853 followers · 66 talking about this. Discover real beauty with Clari Cosmetics, your go-to source for authentic skincare products. Jan 24, 2024 · CLARI. 575 followers. Manchester musician Sep 1, 2021 · Clari is a clothing brand for women based in the Philippines",
+    "url": "https://www.facebook.com/Claricosmetics/",
+    "pass": 3
+   },
+   {
+    "quote": "CLARI - FacebookClari - FacebookClari | Sunnyvale CA - FacebookCTDistri Inc. - FacebookClari McGougan - Facebook Jan 24, 2024 · CLARI. 575 followers. Manchester musician Sep 1, 2021 · Clari is a clothing brand for women based in the Philippines. We offer quality and affordable clothing for you go-to outfits. Wear Clari, wear better. Clari emphasizes women empowerment. Our advocacy is to show a sub",
+    "url": "https://www.facebook.com/OFFICIALCLARI/",
+    "pass": 3
+   },
+   {
+    "quote": "Clari - FacebookClari | Sunnyvale CA - FacebookCTDistri Inc. - FacebookClari McGougan - Facebook Sep 1, 2021 · Clari is a clothing brand for women based in the Philippines. We offer quality and affordable clothing for you go-to outfits. Wear Clari, wear better. Clari emphasizes women empowerment. Our advocacy is to show a subtle femininity and confidence to every woman. These lovely pieces are mad",
+    "url": "https://www.facebook.com/wearclari/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.salesloft.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://fitgap.com/jp/products/clari",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.claris.com/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.mynavi.jp/article/20261112-claris/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/ClariS",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.clarifi.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.clair-japan.com/en/home",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.claris.com/ja/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prod.clari.com/resources/customer-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/clari-forecast",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudydesk.com/product/clari-forecast",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pages.clari.com/okta-cs-reg.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/clari/__Ieang_bshF6ZM_EyCblLchgYsT5CUH5HWpWxahmNPW4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://prospeo.io/c/clari-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/clari",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/clari/33iqj2qwwdhnjz70r",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/studio_clari/n/n2156cd6fdd52",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hiraokaclari/n/n47b1b97927aa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/clar1ssacantu",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/cleriweri",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/iluvvvvmarie",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/clarirdzz",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MistressClari/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Claricosmetics/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/OFFICIALCLARI/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/wearclari/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/clarixkawaii",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/35Wau9mJZ0gEgVT/status/2127446952744988781",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Clari 日本 導入",
+   "results": [
+    "https://fitgap.com/jp/products/clari",
+    "https://www.claris.com/ja/",
+    "https://www.claris.com/ja/blog/2026/filemaker2026-whats-new",
+    "https://news.mynavi.jp/article/20261112-claris/",
+    "https://www.i-cept.jp/service/tool/ai-search/",
+    "https://www.navgood.com/ja/tool-details/clari-49901",
+    "https://prod.clari.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Clari 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://biz.toyokeizai.net/data/service/detail/id=418"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Clari Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/ClariS",
+    "https://www.clarifi.jp/",
+    "https://www.clair-japan.com/en/home",
+    "https://www.claris.com/ja/company/",
+    "https://www.claris.com/ja/",
+    "https://wanderboat.ai/local-businesses/japan/fuji/clari/rN3NXluVRSaerYFy7hdP2w",
+    "https://prod.clari.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Clari manufacturing customer case study",
+   "results": [
+    "https://prod.clari.com/resources/customer-stories/",
+    "https://www.casestudies.com/customer/clari-forecast",
+    "https://www.casestudydesk.com/product/clari-forecast",
+    "https://pages.clari.com/okta-cs-reg.html",
+    "https://archive.org/details/clari-lsi-customer-case-studies",
+    "https://www.refinelabs.com/success-stories/clari",
+    "https://www.featuredcustomers.com/vendor/clari-forecast/case-studies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Clari white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.spectrum.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Clari founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/clari/__Ieang_bshF6ZM_EyCblLchgYsT5CUH5HWpWxahmNPW4",
+    "https://prospeo.io/c/clari-revenue",
+    "https://getlatka.com/companies/clari",
+    "https://www.thecompanycheck.com/company/b/clari/33iqj2qwwdhnjz70r",
+    "https://indexed.vc/companies/clari",
+    "https://pitchbook.com/profiles/company/56923-75",
+    "https://compworth.com/company/clari"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Clari",
+   "results": [
+    "https://note.com/studio_clari/n/n2156cd6fdd52",
+    "https://note.com/hiraokaclari/n/n47b1b97927aa",
+    "https://note.com/clariken365/n/n5e60a626902b?hl=en",
+    "https://note.com/clariken365/n/ncb1abb880b2a?hl=en",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/clariken365/n/nab138e665580",
+    "https://note.com/shinsuke510/n/n383a2d993990"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Clari",
+   "results": [
+    "https://x.com/clar1ssacantu",
+    "https://x.com/cleriweri",
+    "https://x.com/iluvvvvmarie",
+    "https://x.com/clarirdzz",
+    "https://x.com/claristidbits",
+    "https://x.com/clarixkawaii",
+    "https://x.com/Clari_Draws"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Clari",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Clari",
+   "results": [
+    "https://www.facebook.com/MistressClari/",
+    "https://www.facebook.com/Claricosmetics/",
+    "https://www.facebook.com/OFFICIALCLARI/",
+    "https://www.facebook.com/wearclari/",
+    "https://www.facebook.com/ClariPlatform/",
+    "https://www.facebook.com/ClariTradePH/",
+    "https://www.facebook.com/clari.mcgougan/followers/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Clari note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/sadaaki",
+    "https://shachojp.com/p/note/",
+    "http://clari-note.com/",
+    "https://note.com/claudeceo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Clari X 投稿",
+   "results": [
+    "https://x.com/clarixkawaii",
+    "https://x.com/35Wau9mJZ0gEgVT/status/2127446952744988781",
+    "https://www.tiktok.com/@noturclari",
+    "https://www.instagram.com/____clari.x/",
+    "https://x.com/clarilari108/status/2098777957364027696",
+    "https://x.com/clari_jnt/status/2094780015611367657",
+    "https://x.com/Clari13Cl/status/2125931699926397411"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）"
+ }
+}

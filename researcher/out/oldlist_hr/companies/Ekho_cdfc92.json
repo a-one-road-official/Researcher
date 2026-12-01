@@ -1,0 +1,1986 @@
+{
+ "name": "Ekho",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Logistics / SCM｜未接触",
+ "researched_at": "2026-12-01T05:18:58.429539+00:00",
+ "official_url": "https://www.ekho.com",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2022",
+    "url": "https://www.ekho.com/about",
+    "pass": 1
+   },
+   {
+    "label": "Founded",
+    "value": "Founded：2022",
+    "url": "https://prospeo.io/c/ekho-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "New York, NY",
+    "url": "https://www.ekho.com/about",
+    "pass": 1
+   },
+   {
+    "label": "Headquarters",
+    "value": "Manhattan, New York, United States",
+    "url": "https://prospeo.io/c/ekho-revenue",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$1,072,000",
+    "url": "https://prospeo.io/c/ekho-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$500,000",
+    "url": "https://prospeo.io/c/ekho-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "A proprietary transaction engine that takes a deal from financing",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Finance from 0.99% APR for 36 months",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Privately owned and operated for personal, non-commercial use",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our detailing process is to picture every blemish, scuff and",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "encourage our customers to visit our store and pre-inspect the",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "vehicle or ask for a video walk around with our sales staff",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "*Est. at 7.99% APR for 60 months, $0 down, with approved credit. Price excludes tax, title, registration, and state inspection fees.",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Pre-qualify today with zero effect on your credit.",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "2 financing promos available",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "You’re pre-qualified!",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Select your preferred terms",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Order now for delivery as early as Apr 16, 2026.",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ready for pickup as early as Apr 16, 2026.",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "You received 3 offers - select one to proceed.",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "6.29% APR · 72 months",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "4.90% APR · 60 months",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "7.15% APR · 48 months",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Estimated with 60-month financing at 4.90% APR",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Tire and wheel protection",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Paint and fabric protection",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Roadside assistance, unlimited miles",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive and collision",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Signed live with a notary, on video",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Apr 8 - 2:15 PM",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Apr 11 - 8:40 AM",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Leads who speak to the agent are 2.4X more likely to convert, and they spend 19% more per order. Of the leads it captures, 51% arrive outside working hours.",
+    "url": "https://www.ekho.com/case-studies?filter=buyer-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Client & Product Success",
+    "url": "https://www.ekho.com/case-studies?filter=buyer-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Apr 20, 2025",
+    "url": "https://www.ekho.com/case-studies?filter=buyer-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Nationwide preorders for an electric motorcycle — before a single dealer was signed.",
+    "url": "https://www.ekho.com/case-studies?filter=buyer-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Apr 9, 2025",
+    "url": "https://www.ekho.com/case-studies?filter=buyer-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Why Marlon Now Prioritizes Brands That Sell with Ekho",
+    "url": "https://www.ekho.com/case-studies?filter=buyer-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Leads route themselves",
+    "url": "https://www.ekho.com/case-studies?filter=buyer-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "We're committed to your privacy. Ekho uses the information you provide to",
+    "url": "https://www.ekho.com/case-studies?filter=buyer-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "us to contact you about our relevant content, products, and services. You",
+    "url": "https://www.ekho.com/case-studies?filter=buyer-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Results vary by dealership size, market, and product mix. The case studies represent real outcomes from early adopters who were committed to the transition. We share specific metrics with permission from each partner.",
+    "url": "https://www.ekho.com/case-studies?filter=buyer-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Most dealers see measurable impact within the first 30 days — increased lead response rates, more qualified appointments, and faster deal processing. Full ROI typically materializes within 60–90 days.",
+    "url": "https://www.ekho.com/case-studies?filter=buyer-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Your previous conversations, in one place.",
+    "url": "https://www.ekho.com/case-studies?filter=buyer-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Provide some basic details, and then book a time to get a",
+    "url": "https://www.ekho.com/case-studies?filter=buyer-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Stay up to date with Ekho's product team",
+    "url": "https://www.ekho.com/case-studies?filter=buyer-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Product updates straight to your inbox, every other week",
+    "url": "https://www.ekho.com/case-studies?filter=buyer-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Stark Varg motorcycles on the production line.",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Stark Future Achieves Record Profitability for All-Electric Motorcycle Manufacturer",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Problem — Standing up a compliant, optimized online channel that complemented Stark’s physical dealer channel",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Figuring out how to deal with strict state laws across the US that make it legally prohibitive for certain entities to consummate vehicle sales",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Understanding and complying with the complicated regulatory requirements involved with processing new vehicle sales across all 50 states, at scale (tax, fees, signature workflows, DMVs, etc.)",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Making sure that the online channel provided local physical retailers a way to participate in the upside of the revenue expansion that online sales would bring",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "By utilizing Ekho’s comprehensive suite of API endpoints, Stark was able to automate operational tasks, such as VIN assignment andcreation of dealership pick up locations, allowing them to seamlessly integrate their nationwide dealership network into Ekho’s Checkout and ensure dealers get paid for network participation.",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "close unprecedented volume",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Ekho's platform handled massive volumes that came in over launch weekend, processing millions of dollars of sales over just a few days.",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Ekho's API suite allowed Stark to automate many of the cumbersome parts of processing a new vehicle sale",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Stark's Ekho Admin portal, where every online sale lands in one place for processing.",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "“Ekho not only powered our initial success but has also laid the foundation for our future growth in the US. We’re excited about this partnership as we continue to grow our US presence, bringing our cutting-edge electric bikes to riders across the nation.”",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Ekho's platform is built to handle massive sales volumes, including processing millions of dollars in transactions over just a few days during launch events. The system scales automatically to meet demand spikes without compromising the buyer experience.",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Ekho navigates strict state franchise laws that make it legally complex for certain entities to consummate vehicle sales. The platform also manages per-sale regulatory requirements including tax calculation, signature workflows, and state-specific DMV processes across all 50 states.",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Leads route themselves",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "We're committed to your privacy. Ekho uses the information you provide to",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "us to contact you about our relevant content, products, and services. You",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Stay up to date with Ekho's product team",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Product updates straight to your inbox, every other week",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Your previous conversations, in one place.",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Repairs after the factory warranty are yours to cover",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Powering modern buying experiences for the most forward-thinking dealerships, manufacturers, and their dealer networks",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Stark Varg motorcycles on the production line.",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Stark Future Achieves Record Profitability for All-Electric Motorcycle Manufacturer",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "What compliance challenges does Ekho solve for vehicle manufacturers?",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Maeving is a British electric motorcycle manufacturer. They are recognized as the maker of the best-selling electric motorcycle in the UK. On the back of their success in Europe, they set their sights on U.S. expansion and partnered with Ekho to make their market entrance in 2024.",
+    "url": "https://www.ekho.com/case-studies/maeving-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Maintaining their focus on manufacturing and international distribution",
+    "url": "https://www.ekho.com/case-studies/maeving-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Ekho enables OEMs to go from a signed contract to their first processed sale in as little as one month. The platform handles the regulatory, compliance, and operational complexity so manufacturers can focus on their core business.",
+    "url": "https://www.ekho.com/case-studies/maeving-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Ekho provides transparent pricing with estimated monthly payments shown at checkout, and financing decisions are returned within minutes. Both vehicles in this case study were financed directly through the platform without any issues.",
+    "url": "https://www.ekho.com/case-studies/johnson-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Triumph Cleveland is Ohio’s flagship Triumph dealer, established in 2018 and based in Cleveland. The store sells new and used Triumph motorcycles, runs factory service, and ships parts and gear to riders across the country. That last part is where the story starts: a showroom keeps hours, but an ecommerce business never closes.",
+    "url": "https://www.ekho.com/case-studies/how-triumph-cleveland-put-an-ai-sales-team-to-work-247",
+    "pass": 1
+   },
+   {
+    "quote": "Warehouse or dealer inventory",
+    "url": "https://www.ekho.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Powering modern buying experiences for the most forward-thinking dealerships, manufacturers, and their dealer networks",
+    "url": "https://www.ekho.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Read the online channel case study",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports-ai-sales-agent",
+    "pass": 1
+   },
+   {
+    "quote": "At the current run rate Max carries about 8,900 hours of lead nurturing a year. That is the equivalent of 4.6 full-time hires, at a manufacturer rather than a single store.",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports-ai-sales-agent",
+    "pass": 1
+   },
+   {
+    "quote": "Ekho is purpose-built to handle state-specific title, tax, and franchise law complexity across all 50 states. The platform enables dealers to financially participate in online sales, preserving channel harmony while giving manufacturers a compliant e-commerce channel.",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports-ai-sales-agent",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Ekho's model is designed to keep dealers financially involved in online transactions within their market areas. Dealers serve as physical touchpoints and earn from online sales, preserving the relationship between manufacturers and their retail partners.",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports-ai-sales-agent",
+    "pass": 1
+   },
+   {
+    "quote": "Generic platforms lack the infrastructure for state-by-state franchise law compliance, vehicle titling, real retail financing, and insurance integration. They also exclude dealers from transactions, which creates compliance issues and channel conflict for manufacturers with existing retail networks.",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports-ai-sales-agent",
+    "pass": 1
+   },
+   {
+    "quote": "Ekho invests heavily in legal compliance, working with leading automotive counsel to ensure every transaction meets state-by-state and county-by-county requirements. The platform automatically enforces the correct tax, title, registration, insurance, KYC, and documentation workflows for each jurisdiction.",
+    "url": "https://www.ekho.com/case-studies/how-the-evinmotors-dealer-group-unlocked-revenue-with-ekho",
+    "pass": 1
+   },
+   {
+    "quote": "Read the AI Sales Agent case study",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports",
+    "pass": 1
+   },
+   {
+    "quote": "Ekho is purpose-built to handle state-specific title, tax, and franchise law complexity across all 50 states. The platform enables dealers to financially participate in online sales, preserving channel harmony while giving manufacturers a compliant e-commerce channel.",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Ekho's model is designed to keep dealers financially involved in online transactions within their market areas. Dealers serve as physical touchpoints and earn from online sales, preserving the relationship between manufacturers and their retail partners.",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports",
+    "pass": 1
+   },
+   {
+    "quote": "Generic platforms lack the infrastructure for state-by-state franchise law compliance, vehicle titling, real retail financing, and insurance integration. They also exclude dealers from transactions, which creates compliance issues and channel conflict for manufacturers with existing retail networks.",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports",
+    "pass": 1
+   },
+   {
+    "quote": "Dealers, groups and manufacturers that sell with Ekho",
+    "url": "https://www.ekho.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Dealer and manufacturer offers are priced into the deal rather than mentioned beside it, so the total already reflects everything the buyer qualifies for.",
+    "url": "https://www.ekho.com/out-the-door-pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Everyone who has control over the advertising. The FAQs say dealers must give the actual price to third parties and take the steps within their control to have it shown most prominently, third-party advertisers must display it that way, and manufacturers should make sure none of their policies or practices conflict with the requirement.",
+    "url": "https://www.ekho.com/out-the-door-pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Does this apply to powersports, marine and RV dealers as well as automotive?",
+    "url": "https://www.ekho.com/out-the-door-pricing",
+    "pass": 1
+   },
+   {
+    "quote": "By using Ekho to ship bikes to order from a central U.S. warehouse, Naxeon maintains a leaner, more capital-efficient model that avoids the overhead of traditional wholesale distribution.",
+    "url": "https://www.ekho.com/case-studies/naxeon-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "By enabling OEMs to ship vehicles to order from a central warehouse, Ekho supports a leaner, more capital-efficient distribution model. This avoids the overhead of traditional wholesale distribution and helps protect margins in high-tariff environments.",
+    "url": "https://www.ekho.com/case-studies/naxeon-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Transfer from another warehouse",
+    "url": "https://www.ekholabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing, retail and logistics",
+    "url": "https://www.ekholabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturers & retailers",
+    "url": "https://www.ekholabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "18 March → 12 April · Published case study",
+    "url": "https://www.ekholabs.com/",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "OEM with dealer network",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "on your inventory and your brand, checked before anything goes live",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "OEM with dealer network",
+    "url": "https://www.ekho.com/case-studies?filter=buyer-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "A NASDAQ-listed OEM sells titled vehicles online in all 50 states, at 10X+ return on ad spend, with order volume more than doubled year over year.",
+    "url": "https://www.ekho.com/case-studies?filter=buyer-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Ekho works with powersports dealers, motorcycle shops, marine dealers, RV dealerships, and specialty vehicle retailers — from single-location independents to multi-rooftop groups and OEM partner networks.",
+    "url": "https://www.ekho.com/case-studies?filter=buyer-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "OEM with dealer network",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "How quickly can an OEM launch online vehicle sales across all 50 states with Ekho?",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "OEMs can go live with online sales in all 50 states in as little as two weeks after signing a contract with Ekho. The platform handles the regulatory, compliance, and operational complexity that would otherwise take months to set up independently.",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Ekho's API suite allows OEMs to automate operational tasks like VIN assignment and creation of dealership pickup locations. Dealers are seamlessly integrated into the checkout flow and receive financial participation in online sales within their market areas.",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Does Ekho support both online and in-person sales for the same OEM?",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "OEM with dealer network",
+    "url": "https://www.ekho.com/case-studies/maeving-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "As a foreign OEM, Maeving encountered several challenges in scaling its sales in the US, including:",
+    "url": "https://www.ekho.com/case-studies/maeving-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "By leveraging Ekho's comprehensive Checkout and associated sales processing engine (end-to-end functionality, covering payments, financing, insurance, titling, and registration), Maeving was able to remain focused on their core competencies as an OEM.",
+    "url": "https://www.ekho.com/case-studies/maeving-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "How quickly can a foreign OEM launch online vehicle sales in the U.S. with Ekho?",
+    "url": "https://www.ekho.com/case-studies/maeving-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Ekho enables OEMs to go from a signed contract to their first processed sale in as little as one month. The platform handles the regulatory, compliance, and operational complexity so manufacturers can focus on their core business.",
+    "url": "https://www.ekho.com/case-studies/maeving-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "What does Ekho handle for OEMs entering the U.S. market?",
+    "url": "https://www.ekho.com/case-studies/maeving-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Ekho provides end-to-end functionality covering payments, financing, insurance, titling, and registration across all 50 states. This allows OEMs to maintain a lean team and avoid building out costly sales operations infrastructure from scratch.",
+    "url": "https://www.ekho.com/case-studies/maeving-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Can Ekho scale with a growing OEM's product lineup?",
+    "url": "https://www.ekho.com/case-studies/maeving-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Ekho's platform is built to handle increasing sales volume seamlessly. OEMs can confidently launch new models using the same preorder, checkout, and buyer portal infrastructure that powered their initial products.",
+    "url": "https://www.ekho.com/case-studies/maeving-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Ekho serves as a unified sales platform that can power both online purchases and in-person showroom transactions. This gives OEMs a consistent, optimized buying experience regardless of the retail context.",
+    "url": "https://www.ekho.com/case-studies/maeving-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "OEM with dealer network",
+    "url": "https://www.ekho.com/blog/national-powersports-distributors-partners-with-ekho",
+    "pass": 1
+   },
+   {
+    "quote": "OEM with dealer network",
+    "url": "https://www.ekho.com/case-studies/marlon-richardson-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "OEM with dealer network",
+    "url": "https://www.ekho.com/case-studies/johnson-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "OEM with dealer network",
+    "url": "https://www.ekho.com/case-studies/how-eurocycle-found-the-holy-grail-of-dealer-tech",
+    "pass": 1
+   },
+   {
+    "quote": "OEM with dealer network",
+    "url": "https://www.ekho.com/case-studies/how-triumph-cleveland-put-an-ai-sales-team-to-work-247",
+    "pass": 1
+   },
+   {
+    "quote": "OEM with dealer network",
+    "url": "https://www.ekho.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "A NASDAQ-listed OEM sells titled vehicles online in all 50 states, at 10X+ return on ad spend, with order volume more than doubled year over year.",
+    "url": "https://www.ekho.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Ekho works with powersports dealers, motorcycle shops, marine dealers, RV dealerships, and specialty vehicle retailers — from single-location independents to multi-rooftop groups and OEM partner networks.",
+    "url": "https://www.ekho.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "OEM with dealer network",
+    "url": "https://www.ekho.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "OEMs, dealers, buyers, each other — we only win if every stakeholder trusts we act with integrity and competence. Trust is our license to innovate.",
+    "url": "https://www.ekho.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "OEM with dealer network",
+    "url": "https://www.ekho.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Dealership websites on your inventory and your brand, edited by asking, checked for compliance on every publish, and readable by search engines and AI assistants.",
+    "url": "https://www.ekho.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "The place your AI learns your dealership. Upload your own documents — OEM materials, financing guidelines, service policies, warranty terms — and author smart replies for the questions you answer every day. The agent draws on all of it, so it speaks with your dealership's knowledge and in your voice, not from generic training data or whatever it can scrape off your website.",
+    "url": "https://www.ekho.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "AI-native dealership websites built for speed, mobile, and search, including AI assistants. Change your site by asking in plain words, with no code and no support ticket. Includes OEM promotions, pre-qualification, SEO and AI search visibility, AI image enhancement, and inventory merchandising, with every publish checked for compliance.",
+    "url": "https://www.ekho.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "OEM promo integration",
+    "url": "https://www.ekho.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "A white-label tool that lets buyers seamlessly customize vehicles with dynamic options, conditional logic, and real-time pricing. Integrated with Ekho Checkout and Preorder, it delivers a personalized, high-conversion shopping experience tailored to your brand.",
+    "url": "https://www.ekho.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "A high-converting, white-label solution that closes vehicle sales in minutes. Embed natively, integrate via API, or share purchase links to streamline deals with built-in financing, tax calculations, and full 50-state compliance–while syncing to your DMS.",
+    "url": "https://www.ekho.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "A high-converting, white-label vehicle order form designed for preorder campaigns. Accept deposits nationwide, gauge regional demand ahead of production, and convert preorders into full purchases when units are ready to ship—all while staying compliant.",
+    "url": "https://www.ekho.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "A full-stack financing layer embedded directly into your checkout. Buyers apply for credit, compare rates across multiple lenders, and select terms — all without leaving your site. Supports captive OEM lenders, third-party partners, and automated stipulation clearance to get deals funded faster.",
+    "url": "https://www.ekho.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Rule-based dealer and OEM promotions that cover future inventory automatically.",
+    "url": "https://www.ekho.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "White-label control over how every Ekho surface looks and sounds.",
+    "url": "https://www.ekho.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Every Ekho surface a buyer touches carries your brand, not ours. Control colors, logo, typography, and imagery across chat, checkout, and the buyer portal, and set your agent's name, personality, and tone. Buyers experience one continuous brand from first message to delivery, which is the point: Ekho is infrastructure behind your dealership, not a third party in front of it.",
+    "url": "https://www.ekho.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "OEM with dealer network",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports-ai-sales-agent",
+    "pass": 1
+   },
+   {
+    "quote": "How does Ekho help OEMs sell vehicles online while staying compliant with franchise laws?",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports-ai-sales-agent",
+    "pass": 1
+   },
+   {
+    "quote": "What kind of return on ad spend can OEMs expect with Ekho's online sales channel?",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports-ai-sales-agent",
+    "pass": 1
+   },
+   {
+    "quote": "OEMs using Ekho have achieved ROAS that started at 7X and climbed above 10X as they refined their targeting and spend allocation. The platform provides full-funnel visibility from abandoned carts to reengagement tools, helping brands optimize marketing efficiency over time.",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports-ai-sales-agent",
+    "pass": 1
+   },
+   {
+    "quote": "What does an AI Sales Agent do for an OEM?",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports-ai-sales-agent",
+    "pass": 1
+   },
+   {
+    "quote": "How quickly can an OEM launch online sales with Ekho?",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports-ai-sales-agent",
+    "pass": 1
+   },
+   {
+    "quote": "OEMs can launch a fully compliant, nationwide online sales channel in weeks. Ekho handles financing, titling and registration automation, dealer alignment, and marketing insights out of the box, minimizing the operational overhead of going live.",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports-ai-sales-agent",
+    "pass": 1
+   },
+   {
+    "quote": "OEM with dealer network",
+    "url": "https://www.ekho.com/blog/used-bikes-direct-friendly-powersports-partner-with-ekho",
+    "pass": 1
+   },
+   {
+    "quote": "The platform supports the full spectrum of powersports inventory, including new and used motorcycles, ATVs, UTVs, personal watercraft, and off-road vehicles. It handles both pre-owned transactions with their additional complexity and new vehicle sales with OEM brand requirements.",
+    "url": "https://www.ekho.com/blog/used-bikes-direct-friendly-powersports-partner-with-ekho",
+    "pass": 1
+   },
+   {
+    "quote": "OEM with dealer network",
+    "url": "https://www.ekho.com/case-studies/how-the-evinmotors-dealer-group-unlocked-revenue-with-ekho",
+    "pass": 1
+   },
+   {
+    "quote": "Legal Compliance, Dealer Success, and OEM Alignment",
+    "url": "https://www.ekho.com/case-studies/how-the-evinmotors-dealer-group-unlocked-revenue-with-ekho",
+    "pass": 1
+   },
+   {
+    "quote": "Ekho is built on a foundation of legal compliance, dealer success, and deep alignment with OEM expectations.",
+    "url": "https://www.ekho.com/case-studies/how-the-evinmotors-dealer-group-unlocked-revenue-with-ekho",
+    "pass": 1
+   },
+   {
+    "quote": "OEM alignment and franchise-level obligations.",
+    "url": "https://www.ekho.com/case-studies/how-the-evinmotors-dealer-group-unlocked-revenue-with-ekho",
+    "pass": 1
+   },
+   {
+    "quote": "Is Ekho aligned with OEM dealer agreements and MAP policies?",
+    "url": "https://www.ekho.com/case-studies/how-the-evinmotors-dealer-group-unlocked-revenue-with-ekho",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Ekho's platform is built with configurable controls that respect OEM dealer agreements and minimum advertised pricing policies. Dealers can enforce MAP constraints on new inventory and conditionally enable or disable online sales for specific units to stay within OEM expectations.",
+    "url": "https://www.ekho.com/case-studies/how-the-evinmotors-dealer-group-unlocked-revenue-with-ekho",
+    "pass": 1
+   },
+   {
+    "quote": "OEM with dealer network",
+    "url": "https://www.ekho.com/case-studies/how-livewire-reopened-its-online-channel-and-pointed-it-at-its-dealers",
+    "pass": 1
+   },
+   {
+    "quote": "OEM with dealer network",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports",
+    "pass": 1
+   },
+   {
+    "quote": "A NASDAQ-listed OEM sells titled vehicles online in all 50 states, at 10X+ return on ad spend, with order volume more than doubled year over year.",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Finance your purchase and authorize a credit review as part of",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Extended warranty and GAP cover for added financial security.",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Repairs after the factory warranty are yours to cover",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Warranty registration",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Q2 2026 revenue",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Ekho supports embedded F&I directly in the checkout flow — including extended warranties, GAP insurance, tire and wheel protection, and other aftermarket products. Buyers can compare coverage tiers and add protection during checkout, with the cost rolled into their financing terms. Dealers retain full control over which products are offered and at what margin.",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ekho integrates with multiple lenders and supports lender-specific rate sheets, reserve structures, and dealer participation. Your existing lender relationships carry over — Ekho surfaces offers from your lender panel and lets buyers compare terms. Dealer points and reserve income are managed through your standard lender agreements, not through Ekho.",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Leads who speak to the agent are 2.4X more likely to convert, and they spend 19% more per order. Of the leads it captures, 51% arrive outside working hours.",
+    "url": "https://www.ekho.com/case-studies?filter=buyer-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "A NASDAQ-listed OEM sells titled vehicles online in all 50 states, at 10X+ return on ad spend, with order volume more than doubled year over year.",
+    "url": "https://www.ekho.com/case-studies?filter=buyer-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "How Evinmotors Unlocked Revenue with Ekho",
+    "url": "https://www.ekho.com/case-studies?filter=buyer-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "How Naxeon Scaled Revenue and Dealer Strategy with Ekho",
+    "url": "https://www.ekho.com/case-studies?filter=buyer-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Making sure that the online channel provided local physical retailers a way to participate in the upside of the revenue expansion that online sales would bring",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "\"They've helped us grow the population of Stark buyers, solve a critical revenue bottleneck, and enhance our customer experience.\"",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Selling everywhere means the questions never stop. Leads arrive around the clock and from every time zone, across the website, inbound texts, and third-party listings, and they used to scatter across disconnected systems. An earlier AI agent was meant to help, but it created more headaches than it solved: weak responses and mismanaged expectations the team constantly had to step in and correct.",
+    "url": "https://www.ekho.com/blog/national-powersports-distributors-partners-with-ekho",
+    "pass": 1
+   },
+   {
+    "quote": "Leads arrive at every hour and from every time zone. The agent responds right away, answers the buyer’s questions, and books the call onto the calendar, so a buyer who texts in after hours gets a complete answer without anyone on the dealership’s team lifting a finger.",
+    "url": "https://www.ekho.com/blog/national-powersports-distributors-partners-with-ekho",
+    "pass": 1
+   },
+   {
+    "quote": "\"The financing process was smoother than my Rivian purchase. I felt in control the whole time... and I didn’t step foot in a DMV. The paperwork and plates arrived completed and on time. That saved me hours.\"",
+    "url": "https://www.ekho.com/case-studies/marlon-richardson-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Financing is built directly into the checkout flow with clear terms and fast approvals. Buyers see transparent pricing and can complete their financing application as a seamless part of the purchase process.",
+    "url": "https://www.ekho.com/case-studies/marlon-richardson-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Ekho kept the Johnsons informed throughout the delivery process. The second bike arrived just in time for their planned overlanding trip—right on schedule.",
+    "url": "https://www.ekho.com/case-studies/johnson-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "\"We wanted to arrive before our competitors — and meet the customers where they're going to be now and in the years to come.\"",
+    "url": "https://www.ekho.com/case-studies/how-eurocycle-found-the-holy-grail-of-dealer-tech",
+    "pass": 1
+   },
+   {
+    "quote": "— extended warranties, GAP, tire-and-wheel presented at the right moment in checkout, intelligently bundled to maximize the advance on the offer without increasing the down payment",
+    "url": "https://www.ekho.com/case-studies/how-eurocycle-found-the-holy-grail-of-dealer-tech",
+    "pass": 1
+   },
+   {
+    "quote": "Worth holding onto while reading the numbers that follow: only a slice of the floor has ever carried that button. About 15% of units were enabled for Buy Now at the soft launch and roughly 30% are today, so every result here comes from under a third of the inventory. The ceiling on this channel has never been demand. It has been how much of the catalog was switched on.",
+    "url": "https://www.ekho.com/case-studies/how-eurocycle-found-the-holy-grail-of-dealer-tech",
+    "pass": 1
+   },
+   {
+    "quote": "The homepage now leads with the promise instead of burying it. A rider arriving from anywhere in the country is told immediately what is on offer: buy the bike online, with purchasing, financing, titling, registration and shipping all handled, delivered to the door. Next to it sits a shop-by-payment entry point for the buyers who start from a monthly budget rather than a model name.",
+    "url": "https://www.ekho.com/case-studies/how-eurocycle-found-the-holy-grail-of-dealer-tech",
+    "pass": 1
+   },
+   {
+    "quote": "The rollout was deliberately staged. At the February soft launch, roughly 15% of EuroCycle's units carried a Buy Now path, and nothing else changed: the website was untouched and the marketing ran as it always had. That was the control. Once the orders came in anyway, EuroCycle doubled the enabled inventory to about 30% and put the brand behind it, and the sales curve turned up.",
+    "url": "https://www.ekho.com/case-studies/how-eurocycle-found-the-holy-grail-of-dealer-tech",
+    "pass": 1
+   },
+   {
+    "quote": "The checkout where EuroCycle buyers begin the purchase, carrying the dealership's own branding.",
+    "url": "https://www.ekho.com/case-studies/how-eurocycle-found-the-holy-grail-of-dealer-tech",
+    "pass": 1
+   },
+   {
+    "quote": "EuroCycle's first order arrived within minutes of the platform going live in early 2026. Since the February soft launch the dealership has placed more than $1M in order volume through Ekho, over $600K of it in the three months following site-wide launch, with completed online sales growing from roughly one a month to one a week.",
+    "url": "https://www.ekho.com/case-studies/how-eurocycle-found-the-holy-grail-of-dealer-tech",
+    "pass": 1
+   },
+   {
+    "quote": "Since the rollout went site-wide, more than 1,000 conversations have come through the agent. Mick closed out about 785 of them on his own. The remaining 260 or so reached a person, but they arrived with the question already identified, the context already gathered and the contact already captured, which Scott estimates resolves them about three times faster than starting cold the next morning.",
+    "url": "https://www.ekho.com/case-studies/how-triumph-cleveland-put-an-ai-sales-team-to-work-247",
+    "pass": 1
+   },
+   {
+    "quote": "of the leads he captures, arrive when the showroom is shut. That is two closed days a week, Monday and Sunday, plus every evening and every night the store is dark.",
+    "url": "https://www.ekho.com/case-studies/how-triumph-cleveland-put-an-ai-sales-team-to-work-247",
+    "pass": 1
+   },
+   {
+    "quote": "A dealership has hours. An ecommerce business does not. Orders, shipping questions, returns, part fitment: the messages arrive at all hours, often from riders on their phones late at night, because that is when they finally sit down.",
+    "url": "https://www.ekho.com/case-studies/how-triumph-cleveland-put-an-ai-sales-team-to-work-247",
+    "pass": 1
+   },
+   {
+    "quote": "Ekho also reads the store’s own website, so parts, service, warranty and trade-in answers stay in step with what Triumph Cleveland publishes.",
+    "url": "https://www.ekho.com/case-studies/how-triumph-cleveland-put-an-ai-sales-team-to-work-247",
+    "pass": 1
+   },
+   {
+    "quote": "“The point isn’t to hide that it’s an AI agent. It’s to make it part of your team, a tool that serves your riders when they need it, on their time, not yours.”",
+    "url": "https://www.ekho.com/case-studies/how-triumph-cleveland-put-an-ai-sales-team-to-work-247",
+    "pass": 1
+   },
+   {
+    "quote": "Leads who speak to the agent are 2.4X more likely to convert, and they spend 19% more per order. Of the leads it captures, 51% arrive outside working hours.",
+    "url": "https://www.ekho.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "A NASDAQ-listed OEM sells titled vehicles online in all 50 states, at 10X+ return on ad spend, with order volume more than doubled year over year.",
+    "url": "https://www.ekho.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How Evinmotors Unlocked Revenue with Ekho",
+    "url": "https://www.ekho.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How Naxeon Scaled Revenue and Dealer Strategy with Ekho",
+    "url": "https://www.ekho.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "The place your AI learns your dealership. Upload your own documents — OEM materials, financing guidelines, service policies, warranty terms — and author smart replies for the questions you answer every day. The agent draws on all of it, so it speaks with your dealership's knowledge and in your voice, not from generic training data or whatever it can scrape off your website.",
+    "url": "https://www.ekho.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Accept deposits and manage preorder queues before inventory arrives.",
+    "url": "https://www.ekho.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Aftermarket product packages — warranties, GAP, and protection plans.",
+    "url": "https://www.ekho.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Nationwide carrier network at rates negotiated for Ekho dealers, quoted in the deal.",
+    "url": "https://www.ekho.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Selling out of state means moving the vehicle, and sourcing transport one deal at a time is slow and expensive. Ekho brings a nationwide carrier network with rates negotiated for Ekho dealers, quoted inside the deal so the buyer sees a real delivery cost at checkout rather than a placeholder. Pickup is scheduled, the shipment is tracked, and the status stays visible next to the order.",
+    "url": "https://www.ekho.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Nationwide carrier network",
+    "url": "https://www.ekho.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Every Ekho surface a buyer touches carries your brand, not ours. Control colors, logo, typography, and imagery across chat, checkout, and the buyer portal, and set your agent's name, personality, and tone. Buyers experience one continuous brand from first message to delivery, which is the point: Ekho is infrastructure behind your dealership, not a third party in front of it.",
+    "url": "https://www.ekho.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Savings are the point-solution spend Ekho replaces, before your Ekho subscription. They do not include incremental bookings, incremental sales, or any other revenue lift.",
+    "url": "https://www.ekho.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Ekho supports embedded F&I directly in the checkout flow — including extended warranties, GAP insurance, tire and wheel protection, and other aftermarket products. Buyers can compare coverage tiers and add protection during checkout, with the cost rolled into their financing terms. Dealers retain full control over which products are offered and at what margin.",
+    "url": "https://www.ekho.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Ekho integrates with multiple lenders and supports lender-specific rate sheets, reserve structures, and dealer participation. Your existing lender relationships carry over — Ekho surfaces offers from your lender panel and lets buyers compare terms. Dealer points and reserve income are managed through your standard lender agreements, not through Ekho.",
+    "url": "https://www.ekho.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Leads who speak to the agent are 2.4X more likely to convert, and they spend 19% more per order. Of the leads it captures, 51% arrive outside working hours.",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports-ai-sales-agent",
+    "pass": 1
+   },
+   {
+    "quote": "Massimo Motor Sports (NASDAQ: MAMO) builds UTVs, ATVs, golf carts and mini bikes, and sells them through a dealer network and big-box retail across the United States. Its online channel is the brand-owned side of that business: buyers configure, finance and buy a titled vehicle without leaving the site, and the dealer in their market area still takes part in the sale.",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports-ai-sales-agent",
+    "pass": 1
+   },
+   {
+    "quote": "Massimo’s marketing brings a lot of people to the site. Not all of them arrive ready to buy, and most of them arrive when nobody is at a desk. More than half of the shoppers who reach out do it outside store hours.",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports-ai-sales-agent",
+    "pass": 1
+   },
+   {
+    "quote": "At the current run rate Max carries about 8,900 hours of lead nurturing a year. That is the equivalent of 4.6 full-time hires, at a manufacturer rather than a single store.",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports-ai-sales-agent",
+    "pass": 1
+   },
+   {
+    "quote": "Handles the questions buyers actually ask, like whether the warranty registers automatically at purchase and whether shipping covers the lower 48",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports-ai-sales-agent",
+    "pass": 1
+   },
+   {
+    "quote": "Works the whole funnel around the clock, carrying a conversation from web chat to text without dropping it, and following up on quiet leads, abandoned carts and financing that fell through",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports-ai-sales-agent",
+    "pass": 1
+   },
+   {
+    "quote": "The same conversation carried onto the Sentinel 770 page. Asked “what’s the towing capacity on this one”, Max resolves",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports-ai-sales-agent",
+    "pass": 1
+   },
+   {
+    "quote": "Conversations that identify a buyer become leads, typed by what actually happened: pre-qualified, abandoned cart, financing declined. That typing is what lets the team work the list by intent rather than in arrival order. Buyer details and deal values are redacted here.",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports-ai-sales-agent",
+    "pass": 1
+   },
+   {
+    "quote": "Follow-up and routing already run themselves. Next for Max is a wider set of tools, so it can carry more of the sale end to end.",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports-ai-sales-agent",
+    "pass": 1
+   },
+   {
+    "quote": "The two compound. The Sales Agent engages and pre-qualifies every visitor, then hands ready buyers to the online checkout that completes the compliant purchase, so more of the brand's traffic converts rather than only the buyers who already arrived ready.",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports-ai-sales-agent",
+    "pass": 1
+   },
+   {
+    "quote": ", a legacy off-road dealer carrying top brands like Honda, Yamaha, Kawasaki, and Polaris, today announced a partnership with Ekho, the AI-native vehicle commerce platform that helps dealers scale their proven online buying experience to riders nationwide.",
+    "url": "https://www.ekho.com/blog/used-bikes-direct-friendly-powersports-partner-with-ekho",
+    "pass": 1
+   },
+   {
+    "quote": "How Evinmotors Unlocked Revenue with Ekho",
+    "url": "https://www.ekho.com/case-studies/how-the-evinmotors-dealer-group-unlocked-revenue-with-ekho",
+    "pass": 1
+   },
+   {
+    "quote": "Online sales don’t mean lost F&I revenue for Evinmotors. Buyers see an intelligently packaged F&I menu built around their approved offer. Products are priced to fit within the available advance, so customers can add protection without increasing their down payment.",
+    "url": "https://www.ekho.com/case-studies/how-the-evinmotors-dealer-group-unlocked-revenue-with-ekho",
+    "pass": 1
+   },
+   {
+    "quote": "could configure a motorcycle and place a deposit. From there, a LiveWire Guru, a member of LiveWire’s own inside sales team, picked up the conversation and carried the buyer to a completed sale - inclusive of handling paperwork and registration. At its peak, the channel’s deposit-to-purchase conversion rate was better than 50%.",
+    "url": "https://www.ekho.com/case-studies/how-livewire-reopened-its-online-channel-and-pointed-it-at-its-dealers",
+    "pass": 1
+   },
+   {
+    "quote": "Second, and the reason LiveWire’s dealer network benefits, Ekho was designed so that the completed order goes to a dealer. Not a lead. Not a name to chase. A finished, paid, financed, titled order, with a dealer performing the delivery, earning margin on it, and owning the customer relationship from there, including any future service, parts, and accessories revenue that comes from it.",
+    "url": "https://www.ekho.com/case-studies/how-livewire-reopened-its-online-channel-and-pointed-it-at-its-dealers",
+    "pass": 1
+   },
+   {
+    "quote": ". The dealer performs the delivery and earns on the unit, with no acquisition cost against it.",
+    "url": "https://www.ekho.com/case-studies/how-livewire-reopened-its-online-channel-and-pointed-it-at-its-dealers",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "One email every other week. Unsubscribe any time. See our",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us where to reach you and someone will follow up by email.",
+    "url": "https://www.ekho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us where to reach you and someone will follow up by email.",
+    "url": "https://www.ekho.com/case-studies?filter=buyer-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "One email every other week. Unsubscribe any time. See our",
+    "url": "https://www.ekho.com/case-studies?filter=buyer-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "One email every other week. Unsubscribe any time. See our",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us where to reach you and someone will follow up by email.",
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "One email every other week. Unsubscribe any time. See our",
+    "url": "https://www.ekho.com/case-studies/maeving-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us where to reach you and someone will follow up by email.",
+    "url": "https://www.ekho.com/case-studies/maeving-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "One email every other week. Unsubscribe any time. See our",
+    "url": "https://www.ekho.com/blog/national-powersports-distributors-partners-with-ekho",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us where to reach you and someone will follow up by email.",
+    "url": "https://www.ekho.com/blog/national-powersports-distributors-partners-with-ekho",
+    "pass": 1
+   },
+   {
+    "quote": "One email every other week. Unsubscribe any time. See our",
+    "url": "https://www.ekho.com/case-studies/marlon-richardson-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us where to reach you and someone will follow up by email.",
+    "url": "https://www.ekho.com/case-studies/marlon-richardson-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "One email every other week. Unsubscribe any time. See our",
+    "url": "https://www.ekho.com/case-studies/johnson-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us where to reach you and someone will follow up by email.",
+    "url": "https://www.ekho.com/case-studies/johnson-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "The platform was built for the fully online buyer, but it lifted the experience for phone, email, and walk-in customers too — \"it's solving problems it wasn't even designed to solve\"",
+    "url": "https://www.ekho.com/case-studies/how-eurocycle-found-the-holy-grail-of-dealer-tech",
+    "pass": 1
+   },
+   {
+    "quote": "One email every other week. Unsubscribe any time. See our",
+    "url": "https://www.ekho.com/case-studies/how-eurocycle-found-the-holy-grail-of-dealer-tech",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us where to reach you and someone will follow up by email.",
+    "url": "https://www.ekho.com/case-studies/how-eurocycle-found-the-holy-grail-of-dealer-tech",
+    "pass": 1
+   },
+   {
+    "quote": "One email every other week. Unsubscribe any time. See our",
+    "url": "https://www.ekho.com/case-studies/how-triumph-cleveland-put-an-ai-sales-team-to-work-247",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us where to reach you and someone will follow up by email.",
+    "url": "https://www.ekho.com/case-studies/how-triumph-cleveland-put-an-ai-sales-team-to-work-247",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us where to reach you and someone will follow up by email.",
+    "url": "https://www.ekho.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "One email every other week. Unsubscribe any time. See our",
+    "url": "https://www.ekho.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us where to reach you and someone will follow up by email.",
+    "url": "https://www.ekho.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "One email every other week. Unsubscribe any time. See our",
+    "url": "https://www.ekho.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us where to reach you and someone will follow up by email.",
+    "url": "https://www.ekho.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "One email every other week. Unsubscribe any time. See our",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports-ai-sales-agent",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us where to reach you and someone will follow up by email.",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports-ai-sales-agent",
+    "pass": 1
+   },
+   {
+    "quote": "One email every other week. Unsubscribe any time. See our",
+    "url": "https://www.ekho.com/blog/used-bikes-direct-friendly-powersports-partner-with-ekho",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us where to reach you and someone will follow up by email.",
+    "url": "https://www.ekho.com/blog/used-bikes-direct-friendly-powersports-partner-with-ekho",
+    "pass": 1
+   },
+   {
+    "quote": "One email every other week. Unsubscribe any time. See our",
+    "url": "https://www.ekho.com/case-studies/how-the-evinmotors-dealer-group-unlocked-revenue-with-ekho",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us where to reach you and someone will follow up by email.",
+    "url": "https://www.ekho.com/case-studies/how-the-evinmotors-dealer-group-unlocked-revenue-with-ekho",
+    "pass": 1
+   },
+   {
+    "quote": "One email every other week. Unsubscribe any time. See our",
+    "url": "https://www.ekho.com/case-studies/how-livewire-reopened-its-online-channel-and-pointed-it-at-its-dealers",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us where to reach you and someone will follow up by email.",
+    "url": "https://www.ekho.com/case-studies/how-livewire-reopened-its-online-channel-and-pointed-it-at-its-dealers",
+    "pass": 1
+   },
+   {
+    "quote": "One email every other week. Unsubscribe any time. See our",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us where to reach you and someone will follow up by email.",
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us where to reach you and someone will follow up by email.",
+    "url": "https://www.ekho.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "One email every other week. Unsubscribe any time. See our",
+    "url": "https://www.ekho.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "One email every other week. Unsubscribe any time. See our",
+    "url": "https://www.ekho.com/out-the-door-pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us where to reach you and someone will follow up by email.",
+    "url": "https://www.ekho.com/out-the-door-pricing",
+    "pass": 1
+   },
+   {
+    "quote": "One email every other week. Unsubscribe any time. See our",
+    "url": "https://www.ekho.com/case-studies/naxeon-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us where to reach you and someone will follow up by email.",
+    "url": "https://www.ekho.com/case-studies/naxeon-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/ekho-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/87614-02",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/1462288-78",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/ekho-infrastructure-solutions-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "デジタルマーケティング代理店との連携を提供します",
+    "url": "https://huntscreens.com/ja/products/ekho",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Ekho: オンライン自動車販売を自動化し、収益を拡大 — Ekhoのライセンス取得済みホワイトラベル統合は、ディーラーがオンラインで車両販売を自動化し、顧客のチェックアウトからファイナンス、保険までをスムーズに行うことを可能にします。 DMVへの訪問は不要です。",
+    "url": "https://huntscreens.com/ja/products/ekho",
+    "pass": 3
+   },
+   {
+    "quote": "Ekho — The Modern Vehicle Commerce Platform — “Setting up a fully compliant online channel in the US is near impossible, but Ekho made it easy. Their platform let us spin up a Tesla-like checkout in a few weeks.”",
+    "url": "https://www.ekho.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Engineered Noise Barriers, Precast Concrete & Retaining Wall ... — EKHO Infrastructure Solutions designs and delivers engineered noise barriers, precast concrete, and retaining wall systems built to last. Discover infrastructure for what's next.",
+    "url": "https://ekhois.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Ekho — The Modern Vehicle Commerce Platform — Ekho integrates with multiple lenders and supports lender-specific rate sheets, reserve structures, and dealer participation. Your existing lender relationships carry over — Ekho surfaces offers from your lender panel and lets buyers compare terms.",
+    "url": "https://www.ekho.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Ekho · Own the music you play · Ekho — Got an invite from an artist? Ekho is invite only. Enter the code an artist sent you. A little each time you listen. A hundred plays and the record is yours, free from then on. 75% of every play goes to the artist.",
+    "url": "https://ekho.music/",
+    "pass": 3
+   },
+   {
+    "quote": "AI Website — Ekho — It is built from the inventory, prices, promotions, and business details already in Ekho, edited by asking Ask Ekho or with simple section controls, checked automatically on every publish, and readable by search engines and AI assistants.",
+    "url": "https://www.ekho.com/website",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies — Ekho — See how dealers, OEMs, and new entrants are using Ekho to transform how they sell vehicles.",
+    "url": "https://www.ekho.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "How Naxeon Scaled Revenue and Dealer Strategy with Ekho — Apr 9, 2025 · Using Ekho’s compliant checkout and dealer-friendly fulfillment model, Naxeon began selling across all 50 states while gathering real-time buyer and regional data to guide marketing and dealer development.",
+    "url": "https://www.ekho.com/case-studies/naxeon-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Ekho Labs | Managed inventory planning and replenishment — Ekho built a platform that does what I have always needed as a supply chain executive. It connects dots across weather, social sentiment, congressional voting, union communications, and everything that actually predicts disruption.",
+    "url": "https://www.ekholabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Exactly: Ekho + Evinmotors case study: | Dealernews - LinkedIn — Good - then you can sell motorcycles through Ekho. Ekho is the future. You can either join it or get run over by it.” — Justin Massey, GM at Evinmotors NC. Link to full case study in the ...",
+    "url": "https://www.linkedin.com/posts/activity-7428160834838843393-aJsr",
+    "pass": 3
+   },
+   {
+    "quote": "Ekho Revenue, Funding & Valuation — Ekho has revenue of $37,500,000, estimated valuation of $120,000,000, $500,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/ekho-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Ekho. 2026 Company Profile: Valuation, Funding & Investors ...Ekho Labs 2026 Company Profile: Valuation, Funding ...EKHO Infrastructure Solutions Revenue, Funding & ValuationEkho - Crunchbase Company Profile & FundingEKHO FOUNDATION - 2026 Company Profile & Financials - TracxnEkho - Crunchbase Company Profile & Funding — Information on valuation, funding, cap tables, investors, and executives for ",
+    "url": "https://pitchbook.com/profiles/company/87614-02",
+    "pass": 3
+   },
+   {
+    "quote": "Ekho Labs 2026 Company Profile: Valuation, Funding ... — Information on valuation, funding, cap tables, investors, and executives for Ekho Labs. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/1462288-78",
+    "pass": 3
+   },
+   {
+    "quote": "EKHO Infrastructure Solutions Revenue, Funding & ValuationEkho - Crunchbase Company Profile & FundingEKHO FOUNDATION - 2026 Company Profile & Financials - TracxnEkho - Crunchbase Company Profile & Funding — EKHO Infrastructure Solutions was founded in 2022, making it 4 years old. The company has established itself as a significant player in its industry over this time. Ekho is a digital advertisin",
+    "url": "https://prospeo.io/c/ekho-infrastructure-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Ekho - Crunchbase Company Profile & Funding — Ekho is a digital advertising development platform designed to simplify, extend and enhance native advertising opportunities for brands. The Ekho product suite leverages “activated data” to provide a suite of Sales + Marketing tools across industries.",
+    "url": "https://www.crunchbase.com/organization/ekho-inc",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【スリランカ】EKHO sigiriya宿泊記｜mamiko Jul 27, 2026 · その際に宿泊したEKHO sigiriyaの 宿泊記になります。 EKHO sigiriya EKHO sigiriyaはシギリヤロックから約700mの場所に位置するホテルです。 全室ヴィラタイプになります。 シギリヤロックはホテル前の道を歩いていくと すぐ見えました！",
+    "url": "https://note.com/mari_5445_travel/n/n05a0e96dfaf4",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【スリランカ】EKHO sigiriya宿泊記｜mamiko",
+    "url": "https://note.com/mari_5445_travel/n/n05a0e96dfaf4",
+    "pass": 3
+   },
+   {
+    "quote": "【スリランカ】EKHO sigiriya宿泊記",
+    "url": "https://note.com/mari_5445_travel/n/n05a0e96dfaf4",
+    "pass": 3
+   },
+   {
+    "quote": "2025年11月末にスリランカへ旅行しました。",
+    "url": "https://note.com/mari_5445_travel/n/n05a0e96dfaf4",
+    "pass": 3
+   },
+   {
+    "quote": "その際に宿泊したEKHO sigiriyaの",
+    "url": "https://note.com/mari_5445_travel/n/n05a0e96dfaf4",
+    "pass": 3
+   },
+   {
+    "quote": "EKHO sigiriyaはシギリヤロックから約700mの場所に位置するホテルです。",
+    "url": "https://note.com/mari_5445_travel/n/n05a0e96dfaf4",
+    "pass": 3
+   },
+   {
+    "quote": "シギリヤロックはホテル前の道を歩いていくと",
+    "url": "https://note.com/mari_5445_travel/n/n05a0e96dfaf4",
+    "pass": 3
+   },
+   {
+    "quote": "今回予約はbooking.comを通して予約しました。",
+    "url": "https://note.com/mari_5445_travel/n/n05a0e96dfaf4",
+    "pass": 3
+   },
+   {
+    "quote": "最初は公式サイトで予約しようとしたのですが、",
+    "url": "https://note.com/mari_5445_travel/n/n05a0e96dfaf4",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Ekho - LinkedIn Ekho | 1,892 followers on LinkedIn. The AI native vehicle commerce platform that closes deals 24/7. | Ekho is the commerce infrastructure for titled vehicle dealerships, OEMs, and dealer...",
+    "url": "https://www.linkedin.com/company/ekho-dot-com",
+    "pass": 3
+   },
+   {
+    "quote": "EKHO Infrastructure Solutions - LinkedIn Discover what's possible. | EKHO delivers market-leading infrastructure solutions designed to evolve with the demands of today’s construction industry.",
+    "url": "https://www.linkedin.com/company/ekho-infrastructure-solutions",
+    "pass": 3
+   },
+   {
+    "quote": "EKHO Infrastructure Solutions - LinkedIn Discover what's possible. | EKHO delivers market-leading infrastructure solutions designed to evolve with the demands of today’s construction industry. By combining technical expertise,...",
+    "url": "https://ca.linkedin.com/company/ekho-infrastructure-solutions",
+    "pass": 3
+   },
+   {
+    "quote": "Ekho Family Office | LinkedIn Ekho Family Office | 1.093 seguidores no LinkedIn. Retorno além do financeiro | Gestão de patrimônio e acesso que melhora decisões, vida e legado.",
+    "url": "https://br.linkedin.com/company/ekho-family-office",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "EKHO - FacebookEkho - FacebookKristna regnbågsrörelsen - Riksförbundet EKHO - FacebookEKHO Hotels & Resorts | Colombo - FacebookEkho Duo - FacebookEkho Club Madrid - FacebookEkho - Facebook Apr 3, 2025 · Weaving artist Jarupatcha Achavasmit and musician EvaCeez (from EKHO) are joining forces for a unique collaboration. Tune in to their live stream on Facebook and Instagram on June 20th at 8:00 PM.",
+    "url": "https://www.facebook.com/EKHO1world/",
+    "pass": 3
+   },
+   {
+    "quote": "Ekho - Facebook We are sad to announce that Erez and Tomshi are leaving the band and will not be a part of the Ekho family anymore. We think it is important for everyone to know that they left on good terms and only for personal reasons of their own.",
+    "url": "https://www.facebook.com/officialekho/",
+    "pass": 3
+   },
+   {
+    "quote": "Kristna regnbågsrörelsen - Riksförbundet EKHO - FacebookEKHO Hotels & Resorts | Colombo - FacebookEkho Duo - FacebookEkho Club Madrid - FacebookEkho - Facebook Domprost Dan Fredriksson invigningstalade och Anders Josefsson, kommunikatör och verksamhetsutvecklare på EKHO, berättade om Kristna Regnbågsrörelsens historia. May 18, 2026 · Across EKHO Hotels, Queen’s Hotel, Hotel Suisse and the Heritage",
+    "url": "https://www.facebook.com/kristnaregnbagsrorelsen/",
+    "pass": 3
+   },
+   {
+    "quote": "EKHO Hotels & Resorts | Colombo - FacebookEkho Duo - FacebookEkho Club Madrid - FacebookEkho - Facebook May 18, 2026 · Across EKHO Hotels, Queen’s Hotel, Hotel Suisse and the Heritage Collection, we are proud to share the places, people and experiences that make this island feel unforgettable. Oct 23, 2025 · Ekho Duo. 948 followers · 1 talking about this. Shane Borth/Ben Muñoz, modern rock violin ",
+    "url": "https://www.facebook.com/ekhohotels/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Ekho (@ekhohq) / X After 36 years in the motorcycle business, Chris Clovis says Ekho was the first platform that truly solved the online retail problem his team had been trying to crack.",
+    "url": "https://x.com/ekhohq",
+    "pass": 3
+   },
+   {
+    "quote": "EKHO (@ekho__music) / X Warner Music has sued Luxottica, the owner of Ray-Ban and Oakley, over 427 songs it says were used in brand videos without a license. MBW puts the theoretical ceiling at $64.05M. A different path: when music sells a product, the people who made it say yes first. 7 EKHO @ekho__music Oct 1",
+    "url": "https://x.com/ekho__music",
+    "pass": 3
+   },
+   {
+    "quote": "ekho (@EkhoForest) / Posts / X Jan 10, 2024 · The forest expanding, from one plant to many. We will ekho throughout the forest, the world and time. 🌱",
+    "url": "https://x.com/EkhoForest",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ekho.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ekho.com/case-studies?filter=buyer-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ekho.com/case-studies/stark-future-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ekho.com/case-studies/maeving-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ekho.com/blog/national-powersports-distributors-partners-with-ekho",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ekho.com/case-studies/marlon-richardson-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ekho.com/case-studies/johnson-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ekho.com/case-studies/how-eurocycle-found-the-holy-grail-of-dealer-tech",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ekho.com/case-studies/how-triumph-cleveland-put-an-ai-sales-team-to-work-247",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ekho.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ekho.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ekho.com/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports-ai-sales-agent",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ekho.com/blog/used-bikes-direct-friendly-powersports-partner-with-ekho",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ekho.com/case-studies/how-the-evinmotors-dealer-group-unlocked-revenue-with-ekho",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ekho.com/case-studies/how-livewire-reopened-its-online-channel-and-pointed-it-at-its-dealers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ekho.com/case-studies/massimo-motor-sports",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ekho.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ekho.com/out-the-door-pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ekho.com/case-studies/naxeon-case-study",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.ekho.com/images/partners/eurocycle_white.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ekho.com/images/partners/triumph_cleveland_white.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ekho.com/images/partners/stark-future.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ekho.com/images/partners/maeving.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://huntscreens.com/ja/products/ekho",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smartroomlab.com/smart-speaker-ja/alexa-plus-taiou-kiki-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aiteller.jp/blog/alexa-plus-nihon-itsu",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%AF%E3%82%B7%E3%82%AA%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Japan_Echo",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://japanecho.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ekho.music/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ekholabs.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/ekho-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/87614-02",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/1462288-78",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/ekho-infrastructure-solutions-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mari_5445_travel/n/n05a0e96dfaf4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/ekho-dot-com",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/ekho-infrastructure-solutions",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/ekho-infrastructure-solutions",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://br.linkedin.com/company/ekho-family-office",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/EKHO1world/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/officialekho/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kristnaregnbagsrorelsen/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ekhohotels/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ekhohq",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ekho__music",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/EkhoForest",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Ekho 日本 導入",
+   "results": [
+    "https://huntscreens.com/ja/products/ekho",
+    "https://www.ekho.com/",
+    "https://smartroomlab.com/smart-speaker-ja/alexa-plus-taiou-kiki-2026",
+    "https://aiteller.jp/blog/alexa-plus-nihon-itsu",
+    "https://car.watch.impress.co.jp/docs/news/impression/2157014.html",
+    "https://kakakumag.com/av-kaden/?id=11369",
+    "https://product.metamoji.com/gemba/eyacho/user/e-nexco_nikkei.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ekho 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/エクシオグループ",
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://ekhois.com/",
+    "https://www.exeo.co.jp/company/gaiyou.html",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ekho Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Japan_Echo",
+    "https://www.ekho.com/",
+    "https://japanecho.com/",
+    "https://ekho.music/",
+    "https://www.ekho.com/website",
+    "https://eggs.mu/artist/ekho",
+    "https://www.ekhoforest.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ekho manufacturing customer case study",
+   "results": [
+    "https://www.ekho.com/case-studies",
+    "https://www.ekho.com/case-studies/naxeon-case-study/",
+    "https://www.ekholabs.com/",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.linkedin.com/posts/activity-7428160834838843393-aJsr",
+    "https://ekho-agency.com/portfolio_group/case-study/",
+    "https://www.analyticsinsight.net/case-study/bmw-north-america-and-accenture-use-generative-ai-to-revolutionize-decision-making"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ekho white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Ekho founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/ekho-revenue",
+    "https://pitchbook.com/profiles/company/87614-02",
+    "https://pitchbook.com/profiles/company/1462288-78",
+    "https://prospeo.io/c/ekho-infrastructure-solutions-revenue",
+    "https://www.crunchbase.com/organization/ekho-inc",
+    "https://tracxn.com/d/legal-entities/india/ekho-foundation/__OiR5oReyapWFU0K-D-8LC3mJd8oNhGjdeaJeiNaCBQY",
+    "https://www.crunchbase.com/organization/ekho"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Ekho",
+   "results": [
+    "https://note.com/mari_5445_travel/n/n05a0e96dfaf4",
+    "https://note.com/fab_kanano",
+    "https://note.com/seigo77",
+    "https://note.com/dashboard",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/tsukune64__/n/ncd50947830b8"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Ekho",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Ekho",
+   "results": [
+    "https://www.linkedin.com/company/ekho-dot-com",
+    "https://www.linkedin.com/company/ekho-infrastructure-solutions",
+    "https://ca.linkedin.com/company/ekho-infrastructure-solutions",
+    "https://br.linkedin.com/company/ekho-family-office",
+    "https://uk.linkedin.com/company/ekhofoods",
+    "https://uy.linkedin.com/company/ekho-cards",
+    "https://za.linkedin.com/company/ekho-wellbeing"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Ekho",
+   "results": [
+    "https://www.facebook.com/EKHO1world/",
+    "https://www.facebook.com/officialekho/",
+    "https://www.facebook.com/kristnaregnbagsrorelsen/",
+    "https://www.facebook.com/ekhohotels/",
+    "https://www.facebook.com/ekhoduo/",
+    "https://www.facebook.com/EkhoClubMadrid/",
+    "https://www.facebook.com/whoisekho/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ekho note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://www.ch-files.net/note/",
+    "https://note.jp/n/ncc37a1d4aa0b",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ekho X 投稿",
+   "results": [
+    "https://x.com/ekhohq",
+    "https://x.com/ekho__music",
+    "https://x.com/EkhoForest",
+    "https://www.ekho.com/",
+    "https://www.youtube.com/@EKHO-X",
+    "https://app.ekhopost.com/login",
+    "https://ekho.music/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部28頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部28頁・検索12回）"
+ }
+}

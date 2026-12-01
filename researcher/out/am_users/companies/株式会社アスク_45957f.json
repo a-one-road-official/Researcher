@@ -1,0 +1,2200 @@
+{
+ "name": "株式会社アスク",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T05:04:53.446371+00:00",
+ "official_url": "https://www.askk.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "金属・樹脂の試作部品加工、多品種少量部品加工",
+    "url": "https://www.askk.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "長倉 健太郎",
+    "url": "https://www.askk.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "成分（代表値）",
+    "value": "SKD11 DC53",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "40名",
+    "url": "https://www.askk.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "ロボット・半導体、医療機器、バルブ、自動車、 ＡＶ機器メーカー様や、研究機関様など",
+    "url": "https://www.askk.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場",
+    "value": "400坪 / 工作機械:40台",
+    "url": "https://www.askk.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "精密板金・曲げ加工・レーザー加工・溶接など、様々な製品で使われている板金部品も、ブレーキプレス・レーザー加工機を使い社内で加工しています",
+    "url": "https://www.askk.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "競争がグローバル化している現代において如何に早く製品を世の中に発表するかはとても重要なことです",
+    "url": "https://www.askk.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "我社は社会的な視野に立ち、優秀な製品の生産と共に人を愛し、",
+    "url": "https://www.askk.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "また、1日も早く製品を届けるために当社ではスピードに特化し、通常なら2・3日程度かかるお見積りの回答を最短1時間",
+    "url": "https://www.askk.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "精密板金・曲げ加工・レーザー加工・溶接など、様々な製品で使われている板金部品も、ブレーキプレス・レーザー加工機を使い社内で加工しています",
+    "url": "https://www.askk.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "精密板金・曲げ加工・レーザー加工・溶接など、様々な製品で使われている板金部品も、ブレーキプレス・レーザー加工機を使い社内で加工しています",
+    "url": "https://www.askk.co.jp/processing/weak.php",
+    "pass": 1
+   },
+   {
+    "quote": "家電製品や自動車部品等の精度の要求される加工を得意としています",
+    "url": "https://www.askk.co.jp/processing/laser.php",
+    "pass": 1
+   },
+   {
+    "quote": "この技術は、機械部品や自動車部品、医療機器など、さまざまな製品の製造に欠かせない要素となっています",
+    "url": "https://www.askk.co.jp/contents/course/what-lathe-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "国家検定1級技能士が多数在籍し、一日でも早く製品をお届けするためお見積りの回答は最短1時間！",
+    "url": "https://www.askk.co.jp/contents/course/what-lathe-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "一方、同じ製品を大量に、かつ高精度で加工する必要がある場合は、NC旋盤やCNC旋盤が圧倒的に有利です",
+    "url": "https://www.askk.co.jp/contents/course/what-lathe-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "テーパ加工では、角度の微調整が製品のはめ合い精度に大きく関わるため、仕上げには慎重さが求められます",
+    "url": "https://www.askk.co.jp/contents/course/what-lathe-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "ほんのわずかな誤差が、製品の機能や組み立て精度に大きな影響を及ぼすため、加工後の検査は欠かせません",
+    "url": "https://www.askk.co.jp/contents/course/what-lathe-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "検査結果は記録として残し、製品のトレーサビリティ（追跡可能性）を担保する役割も果たします",
+    "url": "https://www.askk.co.jp/contents/course/what-lathe-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品がどのような工程で、どの材料・機械・工具を使って作られたのか、いつ誰が加工・検査したのかを記録として残すことで、不具合発生時の原因追跡や責任の明確化が可能になります",
+    "url": "https://www.askk.co.jp/contents/course/what-lathe-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "特に自動車や航空機、医療機器などの分野では、トレーサビリティの有無が製品採用の可否を左右することもあります",
+    "url": "https://www.askk.co.jp/contents/course/what-lathe-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "国家検定1級技能士が多数在籍し、一日でも早く製品をお届けするためお見積りの回答は最短1時間！",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "このように、SKD11は日本国内にとどまらず、世界中で標準的な冷間工具鋼として認識されており、各国規格との互換性も高いため、グローバルな製品設計や金型製造においても非常に取り扱いやすい材料です",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工やせん断加工では、工具の一部に瞬間的な高温が発生することがありますが、SKD11はその温度変化に対しても安定した物性を維持するため、形状保持力が高く、製品精度が落ちにくいのです",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品の耐久性を損なわないためには、仕上げ加工や研磨で白層を除去することが必須です",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "PVD処理は400〜500℃程度の比較的低温で行われるため、SKD11の機械的性質を変化させにくく、熱処理済みの製品にも適用可能です",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "材料そのものの性能と、表面技術を掛け合わせることで、さらなる高寿命・高精度の製品製造が可能になるのです",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "適切な材質選定により、工具や金型の寿命と製品の品質を大きく左右することになります",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "設計変更や修正加工が事実上できないことも多いため、量産型や長期運用前提の製品で慎重に採用されます",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "国家検定1級技能士が多数在籍し、一日でも早く製品をお届けするためお見積りの回答は最短1時間！",
+    "url": "https://www.askk.co.jp/contents/course/quenching.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、工具や金型においては高硬度化によって摩耗が抑えられ、製品寿命の延長や加工精度の向上に直結します",
+    "url": "https://www.askk.co.jp/contents/course/quenching.html",
+    "pass": 1
+   },
+   {
+    "quote": "適切な焼き入れ設計により、鋼の物理的特性を自在に制御でき、耐久性の高い製品の製造や品質向上に貢献します",
+    "url": "https://www.askk.co.jp/contents/course/quenching.html",
+    "pass": 1
+   },
+   {
+    "quote": "現代の製造現場では、焼き入れ工程の精密制御により、部品の耐久性や寿命、性能が大きく向上し、従来の経験則だけに頼る方法に比べて、製品の信頼性や品質を飛躍的に向上させることが可能となりました",
+    "url": "https://www.askk.co.jp/contents/course/quenching.html",
+    "pass": 1
+   },
+   {
+    "quote": "焼き入れの適切な実施は、製品寿命や性能向上、加工精度の維持、さらには製造コストの削減にも直結するため、現代製造業において最も重要な工程の一つです",
+    "url": "https://www.askk.co.jp/contents/course/quenching.html",
+    "pass": 1
+   },
+   {
+    "quote": "これらを適切に実施することで、鋼材の持つ性能を最大限に引き出し、長寿命で信頼性の高い製品を生み出すことが可能となるのです",
+    "url": "https://www.askk.co.jp/contents/course/quenching.html",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、同じプログラムで複数の部品を高精度に繰り返し加工できるため、量産や高精度な製品の製造において不可欠な存在となっています",
+    "url": "https://www.askk.co.jp/contents/blog/types-of-nc-lathes.html",
+    "pass": 1
+   },
+   {
+    "quote": "国家検定1級技能士が多数在籍し、一日でも早く製品をお届けするためお見積りの回答は最短1時間！",
+    "url": "https://www.askk.co.jp/contents/blog/types-of-nc-lathes.html",
+    "pass": 1
+   },
+   {
+    "quote": "このため、同じプログラムで何十個、何百個といった製品を同じ精度で繰り返し加工することができます",
+    "url": "https://www.askk.co.jp/contents/blog/types-of-nc-lathes.html",
+    "pass": 1
+   },
+   {
+    "quote": "多品種とは、製品バリエーションが多く、1品目あたりの生産数量が少ないことを意味します",
+    "url": "https://www.askk.co.jp/contents/blog/types-of-nc-lathes.html",
+    "pass": 1
+   },
+   {
+    "quote": "近年の製造現場では、製品の小型化や高機能化に伴い、より複雑な形状や高精度が求められる部品の加工が増えています",
+    "url": "https://www.askk.co.jp/contents/blog/types-of-nc-lathes.html",
+    "pass": 1
+   },
+   {
+    "quote": "無人運転を実現するためにまず必要なのが、材料の自動供給と製品の自動取り出しです",
+    "url": "https://www.askk.co.jp/contents/blog/types-of-nc-lathes.html",
+    "pass": 1
+   },
+   {
+    "quote": "国家検定1級技能士が多数在籍し、一日でも早く製品をお届けするためお見積りの回答は最短1時間！",
+    "url": "https://www.askk.co.jp/contents/course/lathe-tool.html",
+    "pass": 1
+   },
+   {
+    "quote": "特に多品種少量生産や高精度部品の製作現場では、バイトの性能が製品品質に直結します",
+    "url": "https://www.askk.co.jp/contents/course/lathe-tool.html",
+    "pass": 1
+   },
+   {
+    "quote": "加工の目的は「材料の切り離し」であり、例えば長い丸棒から製品を1個ずつ切り出す際に使用されます",
+    "url": "https://www.askk.co.jp/contents/course/lathe-tool.html",
+    "pass": 1
+   },
+   {
+    "quote": "突切りバイトは製品を切り離す最終工程に使われることが多いため、加工ミスがそのまま不良品につながるリスクも高く、特に慎重な取り扱いが求められます",
+    "url": "https://www.askk.co.jp/contents/course/lathe-tool.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、刃形も荒削り向き・仕上げ向き・断続切削向きなど幅広くラインナップされており、複雑な加工ニーズにも柔軟に対応できます",
+    "url": "https://www.askk.co.jp/contents/course/lathe-tool.html",
+    "pass": 1
+   },
+   {
+    "quote": "・豊富なラインナップで幅広い材料・工程に対応",
+    "url": "https://www.askk.co.jp/contents/course/lathe-tool.html",
+    "pass": 1
+   },
+   {
+    "quote": "国家検定1級技能士が多数在籍し、一日でも早く製品をお届けするためお見積りの回答は最短1時間！",
+    "url": "https://www.askk.co.jp/contents/course/multi-tasking-machine.html",
+    "pass": 1
+   },
+   {
+    "quote": "ワークを一度固定すれば、複数の面や角度の加工を連続して行えるため、工程の削減や製品精度の向上が可能です",
+    "url": "https://www.askk.co.jp/contents/course/multi-tasking-machine.html",
+    "pass": 1
+   },
+   {
+    "quote": "特に高精度加工や長時間の連続運転を行うCNC旋盤では、これらの機能が十分に整備されているかどうかで製品の品質が大きく左右されます",
+    "url": "https://www.askk.co.jp/contents/course/multi-tasking-machine.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様がお求めになる製品の品質管理や工場監査の対応をすることでお客様のビジネスのサポートをいたします",
+    "url": "https://www.ask-corp.jp/company/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "最新のPCパーツや周辺機器など魅力的な製品を迅速に市場に供給いたします",
+    "url": "https://www.ask-corp.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "部材から仮想化のご提案まで幅広いソリューションと共に最適な製品をご提案いたします",
+    "url": "https://www.ask-corp.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "すべてのお客さまへ最適な付加価値とサービスを合わせて製品供給をいたします",
+    "url": "https://www.ask-corp.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本国内のお客さまの細かなニーズに対応するために、日本向け独自製品の企画立案も行い、その経験とノウハウをお客さまへの製品提供後のカスタマーサポートの質の向上に生かしております",
+    "url": "https://www.ask-corp.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社ではパソコン周辺機器、PC部品からサーバー・ストレージ関連機器や業務用映像機器、文教向け機器に至るまで、さまざまな製品を取り扱っております",
+    "url": "https://www.ask-corp.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "業界トップクラスのメーカー各社との強いパートナーシップに基づき、製品情報や最新の技術動向をお届けいたします",
+    "url": "https://www.ask-corp.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "最新製品のご提供はもちろん、弊社が持つ技術経験やメーカーからの技術支援、情報に基づき、お客さまのビジネスチャンスへのご助言や提案も対応させていただきます",
+    "url": "https://www.ask-corp.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "目的・用途に合わせてカスタマイズが行える各種サーバー製品をご紹介",
+    "url": "https://www.ask-corp.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "GIGABYTE 2026年製品レビューキャンペーン開催のお知らせ",
+    "url": "https://www.ask-corp.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Synology製品における「PHP2Shell」脆弱性の影響について",
+    "url": "https://www.ask-corp.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "「Vizrt」 「Kiloview」 「SKAARHOJ」製品販売窓口の移管について",
+    "url": "https://www.ask-corp.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "12月末、アスクの英検ラインナップに新しいシリーズが登場します！",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "米粒大から手のひらサイズ、金属から樹脂、切削から板金まで自社で加工し、材料手配、加工後の焼き入れ、メッキも協力工場様で手配させていただいております",
+    "url": "https://www.askk.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "鉄、SUS、アルミ、銅、真ちゅうなどの一般的な金属から、チタンなど一部の難削材、樹脂",
+    "url": "https://www.askk.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：S45C",
+    "url": "https://www.askk.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SUS630（ステンレス）",
+    "url": "https://www.askk.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤・マシニング・5軸・板金・放電加工や金属・樹脂加工などで発注先を分けておられる場合は見積もり・発注・納期管理業務で多くの時間と手間がとられますが、弊社ならほぼ全て自社保有設備でお見積りから加工対応が可能です",
+    "url": "https://www.askk.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "材質・数量・ご希望納期を伺ったうえで、最適な加工方法をご提案します",
+    "url": "https://www.askk.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "なお、セラミック・カーボン・マグネシウム・ハステロイ・ジルコニア・ゴムなどは対応が難しい材質となります",
+    "url": "https://www.askk.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤・マシニング・5軸・板金・放電加工や金属・樹脂加工などで発注先を分けておられる場合は見積もり・発注・納期管理業務で多くの時間と手間がとられますが、弊社ならほぼ全て自社保有設備でお見積りから加工対応が可能です",
+    "url": "https://www.askk.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "金属・樹脂の試作部品加工、多品種少量部品加工",
+    "url": "https://www.askk.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ・ステンレス・チタン・樹脂など幅広い素材に対応",
+    "url": "https://www.askk.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "鉄系（SS400, S45C, SKD11 等）／ステンレス（SUS303, SUS304, SUS316 等）／アルミ（A2017, A5052, A7075 等）／銅系（無酸素銅, 真鍮, ベリリウム銅 等）／難削材（チタン, タングステン, インコネル 等）／樹脂（POM, PEEK, MCナイロン, ポリカーボネート 等）",
+    "url": "https://www.askk.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤・マシニング・5軸・板金・放電加工や金属・樹脂加工などで発注先を分けておられる場合は見積もり・発注・納期管理業務で多くの時間と手間がとられますが、弊社ならほぼ全て自社保有設備でお見積りから加工対応が可能です",
+    "url": "https://www.askk.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤・マシニング・5軸・板金・放電加工や金属・樹脂加工などで発注先を分けておられる場合は見積もり・発注・納期管理業務で多くの時間と手間がとられますが、弊社ならほぼ全て自社保有設備でお見積りから加工対応が可能です",
+    "url": "https://www.askk.co.jp/processing/weak.php",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ・ステンレス・鉄・銅・真鍮・樹脂・難削材（チタンなど）",
+    "url": "https://www.askk.co.jp/processing/cut.php",
+    "pass": 1
+   },
+   {
+    "quote": "材質：A6061（アルミ）",
+    "url": "https://www.askk.co.jp/processing/cut.php",
+    "pass": 1
+   },
+   {
+    "quote": "材質：A2017（アルミ）",
+    "url": "https://www.askk.co.jp/processing/cut.php",
+    "pass": 1
+   },
+   {
+    "quote": "材質：A5052（アルミ）",
+    "url": "https://www.askk.co.jp/processing/cut.php",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤・マシニング・5軸・板金・放電加工や金属・樹脂加工などで発注先を分けておられる場合は見積もり・発注・納期管理業務で多くの時間と手間がとられますが、弊社ならほぼ全て自社保有設備でお見積りから加工対応が可能です",
+    "url": "https://www.askk.co.jp/processing/cut.php",
+    "pass": 1
+   },
+   {
+    "quote": "下のボタンから「加工」「材質」「業界」を選ぶと、条件に合った事例だけを表示します",
+    "url": "https://www.askk.co.jp/contents/case/",
+    "pass": 1
+   },
+   {
+    "quote": "当社ではチタンやインコネルなどの/宇宙航空のチタンやインコネルなどの旋盤・マシニング加工の実績も豊富にございます",
+    "url": "https://www.askk.co.jp/contents/case/",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤・マシニング・5軸・板金・放電加工や金属・樹脂加工などで発注先を分けておられる場合は見積もり・発注・納期管理業務で多くの時間と手間がとられますが、弊社ならほぼ全て自社保有設備でお見積りから加工対応が可能です",
+    "url": "https://www.askk.co.jp/contents/case/",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤・マシニング・5軸・板金・放電加工や金属・樹脂加工などで発注先を分けておられる場合は見積もり・発注・納期管理業務で多くの時間と手間がとられますが、弊社ならほぼ全て自社保有設備でお見積りから加工対応が可能です",
+    "url": "https://www.askk.co.jp/processing/laser.php",
+    "pass": 1
+   },
+   {
+    "quote": "◎材質:SKD-11",
+    "url": "https://www.askk.co.jp/contents/prototype/4581.html",
+    "pass": 1
+   },
+   {
+    "quote": "SKD-11の硬い材質で、端面から中にくい込ませての先端が作りあげられております！先端はR0.2です！",
+    "url": "https://www.askk.co.jp/contents/prototype/4581.html",
+    "pass": 1
+   },
+   {
+    "quote": "鉄・ステンレス・アルミ・銅・真鍮・各種樹脂・難削材（チタンなど）",
+    "url": "https://www.askk.co.jp/processing/turning.php",
+    "pass": 1
+   },
+   {
+    "quote": "材質：A7075（アルミ）",
+    "url": "https://www.askk.co.jp/processing/turning.php",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SUS304（ステンレス）",
+    "url": "https://www.askk.co.jp/processing/turning.php",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SS400（鉄）",
+    "url": "https://www.askk.co.jp/processing/turning.php",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤・マシニング・5軸・板金・放電加工や金属・樹脂加工などで発注先を分けておられる場合は見積もり・発注・納期管理業務で多くの時間と手間がとられますが、弊社ならほぼ全て自社保有設備でお見積りから加工対応が可能です",
+    "url": "https://www.askk.co.jp/processing/turning.php",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤加工は、金属や樹脂などの素材を回転させながら切削工具で削ることで、円筒形や円錐形、ねじ山などの精密な形状を作り出す加工方法です",
+    "url": "https://www.askk.co.jp/contents/course/what-lathe-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、使用するバイトの種類や形状も、加工対象の材質や形状に応じて選定する必要があります",
+    "url": "https://www.askk.co.jp/contents/course/what-lathe-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "対応材質：鉄、SUS、アルミ、銅、真ちゅうなどの一般的な金属から、チタン、インコネル、など一部の難削材、樹脂などもお任せください",
+    "url": "https://www.askk.co.jp/contents/course/what-lathe-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "高硬度化されたSKD11の加工には、超硬工具やCBN（立方晶窒化ホウ素）工具、セラミック工具などが使用されます",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "・TiCN（炭窒化チタン）：TiNよりも耐摩耗性が高く、摩擦係数が低い",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "とりわけ、精密パンチやプレス金型、樹脂成形金型のピン・ブッシュ類では、表面の滑り性・耐摩耗性が大幅に向上するため、メンテナンス頻度を抑える効果があります",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "・樹脂との滑りを良くしたい → DLC（ダイヤモンドライクカーボン）",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、母材が高硬度であるほど表面処理の効果が活きるため、SKD11は表面処理との親和性が極めて高い材質といえます",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "適切な材質選定により、工具や金型の寿命と製品の品質を大きく左右することになります",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "現代の製造現場では、コンピュータ制御炉や温度センサー、シミュレーション技術を活用し、部品の形状や材質に応じて最適な焼き入れ条件を設計することが可能です",
+    "url": "https://www.askk.co.jp/contents/course/quenching.html",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、最新の制御装置や温度センサー、シミュレーション技術を併用し、部品形状や材質に応じた最適条件を設計することが不可欠です",
+    "url": "https://www.askk.co.jp/contents/course/quenching.html",
+    "pass": 1
+   },
+   {
+    "quote": "したがって、材質に応じた適切な加熱温度を守ることが大前提となります",
+    "url": "https://www.askk.co.jp/contents/course/quenching.html",
+    "pass": 1
+   },
+   {
+    "quote": "鉄、ステンレス、アルミ、真鍮、チタン、樹脂など、あらゆる素材に対して適切な切削条件を設定することで高品質な加工が可能です",
+    "url": "https://www.askk.co.jp/contents/blog/types-of-nc-lathes.html",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤バイトの使用においては、加工する材質に応じた刃物の選定や、切削条件（切削速度、送り量、切込み深さ）の最適化が求められます",
+    "url": "https://www.askk.co.jp/contents/course/lathe-tool.html",
+    "pass": 1
+   },
+   {
+    "quote": "これらの条件はワーク材質や加工深さ、切削速度に応じて変更されます",
+    "url": "https://www.askk.co.jp/contents/course/multi-tasking-machine.html",
+    "pass": 1
+   },
+   {
+    "quote": "過剰な熱は工具の摩耗を加速させ、加工精度の低下やワーク材質の変質を引き起こす要因となります",
+    "url": "https://www.askk.co.jp/contents/course/multi-tasking-machine.html",
+    "pass": 1
+   },
+   {
+    "quote": "航空機や宇宙機器に使用される部品は、極めて高い強度・耐熱性・耐腐食性が求められるため、チタン合金やニッケル基超合金など、加工が難しい材料が多く使用されます",
+    "url": "https://www.askk.co.jp/contents/course/multi-tasking-machine.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、航空機の燃料系統や油圧系統部品に使われるチタン合金の加工も、複合加工機の高剛性と最適化された切削条件によって、工具摩耗を抑えつつ効率的に加工できます",
+    "url": "https://www.askk.co.jp/contents/course/multi-tasking-machine.html",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、自動車の軽量化や燃費向上の観点から、アルミニウムやチタン合金などの難削材を使用した部品の加工が増えています",
+    "url": "https://www.askk.co.jp/contents/course/multi-tasking-machine.html",
+    "pass": 1
+   },
+   {
+    "quote": "材質、形状、寸法、品質は勿論、納期等におきましても万全の体制にて対応させていただきます",
+    "url": "https://ask.gr.jp/industry/product/metal",
+    "pass": 3
+   },
+   {
+    "quote": "1つは「形」として認識する、もう1つは「材質・性質」として認識する、です",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "そうかと思えば「材質・性質」としてモノを認識している場合もあります",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "時吉 そうです、形ではなく「氷や砂糖という材質・性質のもの」として認識しているわけです",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "材質の大きな特徴は、どこを取ってみても同じ、という「同質性」です",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "✅ 人間はモノを「形の仲間」「材質・性質」の仲間の2つに分けて認識している",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "ところが、「材質・性質」で認識するモノは、氷や砂糖のようにいくら崩しても氷は氷、砂糖は砂糖、という同質性を示し、「それ以上崩してはいけない」という形が存在しないから、「1個」も存在しない、つまり、それが「数えられない」ということなのですね？",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "つまり、私たちはパンやチョコレート、チョークやクレヨンを形ではなく材質だと認識しているということですね",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "ところが卵を割って、スクランブルエッグとかにすると、形が崩れて、どんなに分けても卵、という同質の材質のみがそこにあるわけですから、不可算名詞、つまり（some） eggとなります",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "可算名詞と不可算名詞の基本的な考えは、人間なら誰でも理解できるのですが、それでも、母語に可算不可算の区別がある言語の話者は、それがない言語の話者に比べて、普段から「形」と「材質・性質」の区別に敏感なのです",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "——じゃぁ、英語らしい英語をマスターするためには、「形」のあるなしや材質の「同質性」を意識しながら名詞を使う練習をするべきだ、ということなのですね",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "大阪の試作品、部品加工の依頼なら株式会社アスク",
+    "url": "https://www.askk.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "にて弊社必達試作人が5名受賞！",
+    "url": "https://www.askk.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "100%オーダーメイドパーツを「真」の短納期でお届けするモノ作り企業です",
+    "url": "https://www.askk.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "なぜなら、スピードが要求される開発試作の世界において",
+    "url": "https://www.askk.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "背面加工や同時5軸制御に対応した設備もあるため、工程を分けずに短納期で、細かく精度の求められる試作部品まで対応できます",
+    "url": "https://www.askk.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "短尺から長尺まで幅広い丸物部品を安定した精度で加工し、試作のスピード立ち上げを支えます",
+    "url": "https://www.askk.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "細い丸物部品を正面・背面まとめて自動で削り出せるため、小径の小ロット試作を効率よく進められます",
+    "url": "https://www.askk.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "φ32までの丸物を一度の段取りで仕上げられ、量産前の試作部品もスピーディーに対応します",
+    "url": "https://www.askk.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "複雑な形状でも段取り替えを減らして一度に削り出せるため、加工時間を短縮しながら、高い精度が必要な試作部品もスピーディーに仕上げます",
+    "url": "https://www.askk.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "平面や穴あけなど角物部品の基本加工を安定した精度でこなし、試作から少量生産まで幅広く対応します",
+    "url": "https://www.askk.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミの切断や薄板の溶接にも対応できるため、板金部品の試作もまとめてお任せいただけます",
+    "url": "https://www.askk.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "複雑な外形や細かな抜き穴も型を使わず加工できるため、板金試作の立ち上げを素早く進められます",
+    "url": "https://www.askk.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "5軸対応 試作・多品種少量加工向け",
+    "url": "https://www.askk.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "試作1個だけの小ロットもお願いできますか？",
+    "url": "https://www.askk.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、あらゆる業界の研究・開発を支える試作部品や多品種少量生産パーツを完全オーダーメイドで、しかも「真」の短納期で加工するモノ作り企業です",
+    "url": "https://www.askk.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "当社のキャラクターである“必達試作人”は、お客様のご希望の品を経験豊富な国家検定1級技能士「試作人」たちが素早く加工し、「必ず」短納期を「達成」するという納期・スピードに対する強い決意を込めています",
+    "url": "https://www.askk.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "また、多品種少量生産に素早く対応すべく国家検定1級技能士だけでなく「多能工」の製造スタッフも多く在籍し、みなさまからの短納期、複雑形状の図面をお待ちしておりますので、短納期の試作部品やオーダーメイドの小ロットパーツをお求めの際は、ぜひ私たち必達試作人におまかせ下さい！",
+    "url": "https://www.askk.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "金属・樹脂の試作部品加工、多品種少量部品加工",
+    "url": "https://www.askk.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "2023年切削加工ドリームコンテスト 試作・テスト加工部品部門",
+    "url": "https://www.askk.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は創業当初から小ロット・小物部品の製作を手掛けてきましたので、手のひらサイズの部品製作を得意としています",
+    "url": "https://www.askk.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "急ぎの試作品や開発品を業界最速クラスでお届けします",
+    "url": "https://www.askk.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "年間約13,000件の実績で多品種の同時依頼もスムーズに管理・納品します",
+    "url": "https://www.askk.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "年間約1万3,000件の部品加工製作を行っている試作人衆",
+    "url": "https://www.askk.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "加工内容や数量に応じて最適なマシンをチョイスし、単品から小ロット、米粒大から手のひらサイズ、多工程品や曲面加工を短納期でお届けします",
+    "url": "https://www.askk.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "単品1個〜小ロット（試作・開発品中心）",
+    "url": "https://www.askk.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "加工内容や数量に応じて最適なマシンをチョイスし、単品から小ロット、米粒大から手のひらサイズ、多工程品や曲面加工を短納期でお届けします",
+    "url": "https://www.askk.co.jp/processing/weak.php",
+    "pass": 1
+   },
+   {
+    "quote": "圧倒的な設備力で、多品種加工も短納期でお請けできます",
+    "url": "https://www.askk.co.jp/processing/cut.php",
+    "pass": 1
+   },
+   {
+    "quote": "マシニング・5軸加工・CAD/CAMに関する試作人のつぶやきはこちら！",
+    "url": "https://www.askk.co.jp/processing/cut.php",
+    "pass": 1
+   },
+   {
+    "quote": "過去に手がけた試作品の製作事例｜株式会社アスク",
+    "url": "https://www.askk.co.jp/contents/case/",
+    "pass": 1
+   },
+   {
+    "quote": "5軸加工機を使った複雑な形状の試作には対応していますか？",
+    "url": "https://www.askk.co.jp/contents/case/",
+    "pass": 1
+   },
+   {
+    "quote": "5軸加工、旋盤・複合旋盤加工、マシニング加工、板金加工、ワイヤー放電加工など、幅広い設備を自社で保有しており、様々な試作ニーズに一社で対応可能です",
+    "url": "https://www.askk.co.jp/contents/case/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品1個からの小ロットでも依頼できますか？",
+    "url": "https://www.askk.co.jp/contents/case/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は試作品製作に特化しており、1個からの小ロット・短納期でのご依頼を最も得意としております",
+    "url": "https://www.askk.co.jp/contents/case/",
+    "pass": 1
+   },
+   {
+    "quote": "試作部品や多品種少量オーダーメイドパーツの製造を超短納期で行っています",
+    "url": "https://www.askk.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "社内に最新鋭の多種多様な加工設備を約60台保有し、多品種少量オーダーメイドパーツの製造を超短納期で行っています",
+    "url": "https://www.askk.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "レーザー・板金・溶接に関する試作人のつぶやきはこちら！",
+    "url": "https://www.askk.co.jp/processing/laser.php",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工の匠技：アスクの試作品事例集｜株式会社アスク",
+    "url": "https://www.askk.co.jp/contents/prototype/4581.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社アスクでは、国家検定1級技能士が多数在籍し、旋盤・マシニング・板金・放電加工などの最新鋭設備を駆使して、小ロット・小物部品の製作を手掛けています",
+    "url": "https://www.askk.co.jp/contents/prototype/4581.html",
+    "pass": 1
+   },
+   {
+    "quote": "本記事では、アスクが手掛けた精密な試作品の数々をご紹介し、加工技術の高さと品質へのこだわりをお伝えします",
+    "url": "https://www.askk.co.jp/contents/prototype/4581.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社アスクでは、国家検定1級技能士が多数在籍し、旋盤・マシニング・板金・放電加工などの最新鋭設備を駆使して、小ロット・小物部品の製作を手掛け…",
+    "url": "https://www.askk.co.jp/contents/prototype/4581.html",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤・複合旋盤に関する試作人のつぶやきはこちら！",
+    "url": "https://www.askk.co.jp/processing/turning.php",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット・小物部品の製作を手掛け、手のひらサイズの部品製作を得意としています",
+    "url": "https://www.askk.co.jp/contents/course/what-lathe-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "汎用旋盤のメリットは、細かな微調整が手動でできることや、少量多品種の加工に向いている点です",
+    "url": "https://www.askk.co.jp/contents/course/what-lathe-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作や修理など、柔軟性が求められる作業に適しています",
+    "url": "https://www.askk.co.jp/contents/course/what-lathe-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "たとえば、少量の試作やメンテナンスを主に行う場合は、汎用旋盤の方がコストパフォーマンスが高く、柔軟性にも優れています",
+    "url": "https://www.askk.co.jp/contents/course/what-lathe-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "逆に、小ロットや複雑な加工ではハイスの扱いやすさが有利に働くこともあります",
+    "url": "https://www.askk.co.jp/contents/course/what-lathe-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "アスクなら、試作品のお見積もりが最短１時間で可能！！",
+    "url": "https://www.askk.co.jp/contents/course/what-lathe-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット・小物部品の製作を手掛け、手のひらサイズの部品製作を得意としています",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "これにより複雑形状や小ロット対応、現場での微調整がしやすいという利点があります",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット・小物部品の製作を手掛け、手のひらサイズの部品製作を得意としています",
+    "url": "https://www.askk.co.jp/contents/course/quenching.html",
+    "pass": 1
+   },
+   {
+    "quote": "アスクなら、試作品のお見積もりが最短１時間で可能！！",
+    "url": "https://www.askk.co.jp/contents/course/quenching.html",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット・小物部品の製作を手掛け、手のひらサイズの部品製作を得意としています",
+    "url": "https://www.askk.co.jp/contents/blog/types-of-nc-lathes.html",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、試作品の製作や少量生産、単純な形状の加工などには向いていますが、寸法の再現性や量産性には限界があります",
+    "url": "https://www.askk.co.jp/contents/blog/types-of-nc-lathes.html",
+    "pass": 1
+   },
+   {
+    "quote": "少量多品種の加工では汎用旋盤が活躍し、量産・高精度加工が求められる場面ではNC旋盤の導入が不可欠です",
+    "url": "https://www.askk.co.jp/contents/blog/types-of-nc-lathes.html",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、試作から量産まで幅広い加工ニーズに対応できるほか、他の加工機と連携した自動化ラインにも組み込むことが可能です",
+    "url": "https://www.askk.co.jp/contents/blog/types-of-nc-lathes.html",
+    "pass": 1
+   },
+   {
+    "quote": "加工プログラムも比較的単純で、主軸回転・送り速度・切込み量などを数値で制御する程度で済むため、NCの基礎的な知識を学びたい現場や、少量生産を効率的に行いたい工場に適しています",
+    "url": "https://www.askk.co.jp/contents/blog/types-of-nc-lathes.html",
+    "pass": 1
+   },
+   {
+    "quote": "特に多品種少量生産が求められる現場では、段取りの迅速化とプログラムの再利用性が大きな武器となります",
+    "url": "https://www.askk.co.jp/contents/blog/types-of-nc-lathes.html",
+    "pass": 1
+   },
+   {
+    "quote": "特に多品種少量の生産にも強く、段取り時間が短縮されることで、生産効率を大きく向上させることが可能です",
+    "url": "https://www.askk.co.jp/contents/blog/types-of-nc-lathes.html",
+    "pass": 1
+   },
+   {
+    "quote": "近年、特に中小企業を中心に需要が高まっているのが「少量多品種生産」です",
+    "url": "https://www.askk.co.jp/contents/blog/types-of-nc-lathes.html",
+    "pass": 1
+   },
+   {
+    "quote": "多品種とは、製品バリエーションが多く、1品目あたりの生産数量が少ないことを意味します",
+    "url": "https://www.askk.co.jp/contents/blog/types-of-nc-lathes.html",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "CAD/CAM / 研削盤 / ホブ盤 / 溶接機 / 面取機 / 研磨機",
+    "url": "https://www.askk.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "マシニング・5軸加工・CAD/CAM",
+    "url": "https://www.askk.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "研削盤やホブ盤、レーザーマーカー、各種CAD/CAMまで幅広くそろえています",
+    "url": "https://www.askk.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "3D CAD・CAM",
+    "url": "https://www.askk.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "5軸同時制御対応 3D CAD・CAM",
+    "url": "https://www.askk.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "マシニング・5軸加工・CAD/CAM",
+    "url": "https://www.askk.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "マシニング・5軸加工・CAD/CAM",
+    "url": "https://www.askk.co.jp/processing/weak.php",
+    "pass": 1
+   },
+   {
+    "quote": "マシニング・5軸加工・CAD/CAMの製作事例",
+    "url": "https://www.askk.co.jp/processing/cut.php",
+    "pass": 1
+   },
+   {
+    "quote": "マシニング・5軸加工・CAD/CAMに関する試作人のつぶやきはこちら！",
+    "url": "https://www.askk.co.jp/processing/cut.php",
+    "pass": 1
+   },
+   {
+    "quote": "マシニング・5軸加工・CAD/CAM",
+    "url": "https://www.askk.co.jp/contents/prototype/4581.html",
+    "pass": 1
+   },
+   {
+    "quote": "マシニング・5軸加工・CAD/CAM",
+    "url": "https://www.askk.co.jp/contents/course/what-lathe-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAMとの連携により、図面から直接加工プログラムを生成することも可能で、開発スピードが格段にアップします",
+    "url": "https://www.askk.co.jp/contents/course/what-lathe-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "マシニング・5軸加工・CAD/CAM",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "アメリカのAISI（American Iron and Steel Institute）では、SKD11に相当する鋼材は「D2」と呼ばれています",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "マシニング・5軸加工・CAD/CAM",
+    "url": "https://www.askk.co.jp/contents/course/quenching.html",
+    "pass": 1
+   },
+   {
+    "quote": "浸炭工程では、ガス浸炭、液体浸炭、粉末浸炭など複数の方法があり、炭素の拡散深さや濃度を精密に制御できます",
+    "url": "https://www.askk.co.jp/contents/course/quenching.html",
+    "pass": 1
+   },
+   {
+    "quote": "マシニング・5軸加工・CAD/CAM",
+    "url": "https://www.askk.co.jp/contents/blog/types-of-nc-lathes.html",
+    "pass": 1
+   },
+   {
+    "quote": "加えて、CAD/CAMとの連携によって、3Dデータから直接加工データを生成することも一般化しつつあります",
+    "url": "https://www.askk.co.jp/contents/blog/types-of-nc-lathes.html",
+    "pass": 1
+   },
+   {
+    "quote": "操作においては、従来のGコードによるプログラミングに加え、対話式プログラムやCAD/CAMとの連携によって、より柔軟かつ効率的な加工が可能になっています",
+    "url": "https://www.askk.co.jp/contents/blog/types-of-nc-lathes.html",
+    "pass": 1
+   },
+   {
+    "quote": "特に多軸制御を活用するには、3D CAD/CAMとの連携や高度な加工知識が必要になるため、導入後の教育・トレーニング体制をしっかり整えることが重要です",
+    "url": "https://www.askk.co.jp/contents/blog/types-of-nc-lathes.html",
+    "pass": 1
+   },
+   {
+    "quote": "マシニング・5軸加工・CAD/CAM",
+    "url": "https://www.askk.co.jp/contents/course/lathe-tool.html",
+    "pass": 1
+   },
+   {
+    "quote": "マシニング・5軸加工・CAD/CAM",
+    "url": "https://www.askk.co.jp/contents/course/multi-tasking-machine.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、CAD/CAMデータとの連携により、設計通りの高精度加工を短時間で行える点も航空宇宙産業にとって大きなメリットです",
+    "url": "https://www.askk.co.jp/contents/course/multi-tasking-machine.html",
+    "pass": 1
+   },
+   {
+    "quote": "AMD 年末大感謝祭2026開催のお知らせ",
+    "url": "https://www.ask-corp.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "AMDフォトグランプリ2026開催のお知らせ",
+    "url": "https://www.ask-corp.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Thermal Camp 2026 開催のお知らせ",
+    "url": "https://www.ask-corp.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "PULSE Powered by AMD 開催のお知らせ",
+    "url": "https://www.ask-corp.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "AMDゲームの祭典直前キャンペーン2026開催のお知らせ",
+    "url": "https://www.ask-corp.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "AMD ゲームがもらえるキャンペーン 2026 第2弾開催のお知らせ",
+    "url": "https://www.ask-corp.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "私が選んだAMDキャンペーン開催のお知らせ",
+    "url": "https://www.ask-corp.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "プロeスポーツチーム、Team Liquidとの販売代理店契約締結のお知らせ",
+    "url": "https://www.ask-corp.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "アスク出版 日本語編集部 Instagram",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "【訳文】ペンネーム I am a cat.",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "(1パラ-6文目) Biden visited the family home in Brooklyn to pay his respects.",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "シートン動物記で学ぶ英文法 – アスク出版www.ask-books.com [音声DL] シートン動物記で学ぶ英文法www.amazon.co.jp 2,310円(2023年01月03日 15:53時点詳しくはこちら) Amazon.co.jpで購入する",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "最後に『シートン動物記で学ぶ英文法』のAmazonリンク貼っておきますね",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "[音声DL] シートン動物記で学ぶ英文法amzn.to 2,310円(2022年12月12日 10:35時点詳しくはこちら) Amazon.co.jpで購入する",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "[音声DL] 英検2級 単熟語 フレーズシステムwww.amazon.co.jp 1,650円(2022年12月21日 19:36時点詳しくはこちら) Amazon.co.jpで購入する 英検2級 単熟語 フレーズシステム霜康司 | 2023年01月発売books.rakuten.co.jp [音声DL] 英検準2級 単熟語 フレーズシステムwww.amazon.co.jp 1,540円(2022年12月21日 19:37時点詳しくはこちら) Amazon.co.jpで購入する 英検準2級 単熟語 フレーズシステム霜康司 | 2023年01月発売books.rakuten.co.jp 各書店には、年末から年始にかけて納品される予定です",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "[音声DL] 話すための思考が身につく! 中国語文法講義www.amazon.co.jp 2,200円(2022年06月29日 20:08時点詳しくはこちら) Amazon.co.jpで購入する 話すための思考が身につく！中国語文法講義林松涛 | 2022年06月発売books.rakuten.co.jp",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "面A：My name is Yusuke Akiyama. Can you hear me clearly?",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "面接委員B：And my name is Mary Smith. May I have your name, please?",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "受：My name is Nao Watanabe.",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "[音声DL・動画配信] 英検1級 面接・攻略ポイント20www.amazon.co.jp 2,090円(2022年06月14日 17:48時点詳しくはこちら) Amazon.co.jpで購入する 英検1級 面接・攻略ポイント20アスク 英語編集部 | 2022年06月発売books.rakuten.co.jp ＊ ＊ ＊ ＊ ＊",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "上級英単語 LOGOPHILIA ロゴフィリアwww.amazon.co.jp 2,420円(2022年04月18日 15:55時点詳しくはこちら) Amazon.co.jpで購入する ・Rakuten ブックス",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "https://twitter.com/Kazuma_Kitamura",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "北村先生（@Kazuma_Kitamura）の当時のツイート",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "アスク出版 日本語編集部 Instagram",
+    "url": "https://note.com/askpub/n/nae9f74feae72",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "ロボット・半導体、医療機器、バルブ、自動車、",
+    "url": "https://www.askk.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置関連、自動車、ロボット、ドローン、バルブ、研究機関、宇宙航空、電子部品、省力化機械、食品、医療機器、大学研究室など",
+    "url": "https://www.askk.co.jp/processing/cut.php",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット・半導体関連のアルミ部品は最短何日で納品可能ですか？",
+    "url": "https://www.askk.co.jp/contents/case/",
+    "pass": 1
+   },
+   {
+    "quote": "当社ではチタンやインコネルなどの/宇宙航空のチタンやインコネルなどの旋盤・マシニング加工の実績も豊富にございます",
+    "url": "https://www.askk.co.jp/contents/case/",
+    "pass": 1
+   },
+   {
+    "quote": "国家検定1級技能士が多数在籍しており、自動車やロボット向けの複雑なアルミ部品など、高難度な5軸加工を数多く手がけています",
+    "url": "https://www.askk.co.jp/contents/case/",
+    "pass": 1
+   },
+   {
+    "quote": "日本全国の超有名大手企業からベンチャー企業まで幅広い取引先、ロボットから医療機器、宇宙、自動車、半導体、など様々な業界向けにまだ世の中にない部品を作る夢とやりがいのあるお仕事です",
+    "url": "https://www.askk.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "家電製品や自動車部品等の精度の要求される加工を得意としています",
+    "url": "https://www.askk.co.jp/processing/laser.php",
+    "pass": 1
+   },
+   {
+    "quote": "T1.0mm以下の溶接も可能なので、半導体・ロボット・電子部品等、様々な小型部品の作成も可能です",
+    "url": "https://www.askk.co.jp/processing/laser.php",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置関連、自動車、ロボット、ドローン、バルブ、研究機関、宇宙航空、電子部品、省力化機械、食品、医療機器、大学研究室など",
+    "url": "https://www.askk.co.jp/processing/laser.php",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置関連、自動車、ロボット、ドローン、バルブ、研究機関、宇宙航空、電子部品、省力化機械、食品、医療機器、大学研究室など",
+    "url": "https://www.askk.co.jp/processing/turning.php",
+    "pass": 1
+   },
+   {
+    "quote": "この技術は、機械部品や自動車部品、医療機器など、さまざまな製品の製造に欠かせない要素となっています",
+    "url": "https://www.askk.co.jp/contents/course/what-lathe-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "これにより、量産性や再現性が飛躍的に向上し、自動車部品、航空機部品、医療機器など精密性を要求される分野で活躍しています",
+    "url": "https://www.askk.co.jp/contents/course/what-lathe-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "それでも、高い品質と効率を両立できる点から、航空・自動車・医療分野などでは欠かせない存在となっています",
+    "url": "https://www.askk.co.jp/contents/course/what-lathe-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "特に自動車や航空機、医療機器などの分野では、トレーサビリティの有無が製品採用の可否を左右することもあります",
+    "url": "https://www.askk.co.jp/contents/course/what-lathe-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "SKD11は、日本工業規格で定められた高炭素・高クロム工具鋼で、冷間金型の材料として世界的に広く用いられています",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "さらに熱処理によってHRC60前後の高硬度を得ることができ、寸法安定性にも優れるため、精密な金型や刃物部品の製作に最適です",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "SKD11の特性を理解することは、金型設計や材料選定の基礎を押さえる上で欠かせません",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "SKD11は、JIS（日本工業規格）において「冷間金型用鋼」に分類される工具鋼の一種であり、特に高い耐摩耗性と硬度を兼ね備えた材料として知られています",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "SKD11の名称は「Steel for cold working Dies」の頭文字に由来し、主に打ち抜き金型やプレス金型など、低温（室温）で材料を成形する用途で使用されます",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "SKD11は焼入れ後も寸法安定性に優れており、加工後のひずみが比較的小さいため、精密金型部品や刃物部品にも多用されます",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、靭性（割れにくさ）も一定程度確保されており、繰り返し応力のかかる金型用途でも長寿命を発揮します",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "加工品の精度が求められる現場や、過酷な摩耗環境下での使用において、長期間の性能維持が期待できる優れた鋼材として、金型業界を中心に広く支持されています",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "冷間成形における金型用途での長寿命と寸法安定性は、このような精密な成分設計によって実現されているのです",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "JIS規格の中でも、SKD11は特に高硬度・高耐摩耗性・焼入性に優れる鋼材として位置づけられており、冷間加工の金型において最も標準的な材料とされています",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "特にアジア圏では、日本・中国・韓国の金型部品の共通仕様としてSKD11系鋼材が広く流通しています",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "このように、SKD11は日本国内にとどまらず、世界中で標準的な冷間工具鋼として認識されており、各国規格との互換性も高いため、グローバルな製品設計や金型製造においても非常に取り扱いやすい材料です",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "SKD11が冷間金型用鋼として広く使用される最大の理由の一つが、その優れた高硬度および耐摩耗性です",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "摩擦や繰り返しの衝撃によって金型表面が削られる状況下において、硬い炭化物は摩耗の進行を抑え、結果として金型の寿命を大幅に向上させることができます",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "これにより、金型や切削工具としての過酷な環境下でも、高い性能を長期間維持できるのです",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "特に高硬度状態では、脆性破壊（割れ）が起こりやすくなるため、工具や金型としての実使用環境ではひび割れやチッピング（欠け）に対する配慮が必要です",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "次に重要なのが、金型設計における応力集中の回避です",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "これは、金型部品が連続稼働や高負荷条件下で使用される際に、長期間安定した性能を維持できるという利点になります",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "この処理は、特に高精度を求められる金型部品などで採用されることが多くなっています",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "特に焼入れ後の金型部品や精密金属部品では、ワイヤーカット放電加工（WEDM）や型彫り放電加工（Sinker EDM）がよく使われます",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "1回目で内部応力を大きく除去し、2回目でさらに安定化させることで、寸法変化のリスクが大きく減少し、精密な金型やパンチ部品でも安心して使用できる状態に仕上がります",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "このように、焼戻し温度が高くなると多少の硬度低下があるものの、同時に靭性と寸法安定性が大きく向上するため、金型や工具の寿命を延ばす上で非常に重要な工程です",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密パンチや高耐久を要求される金型に対して、非常に有効な方法です",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "SKD11は高硬度・高耐摩耗性に優れた材料ですが、金型や工具として長期間にわたって安定して使用するためには、さらに耐摩耗性や耐食性を高めるための表面処理が重要になります",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "とりわけ、精密パンチやプレス金型、樹脂成形金型のピン・ブッシュ類では、表面の滑り性・耐摩耗性が大幅に向上するため、メンテナンス頻度を抑える効果があります",
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車や航空機のギアやシャフト、軸受など、高負荷や長時間運転が想定される部品では、表面の硬化による摩耗防止と内部の靭性維持のバランスが極めて重要です",
+    "url": "https://www.askk.co.jp/contents/course/quenching.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、工具や金型においては高硬度化によって摩耗が抑えられ、製品寿命の延長や加工精度の向上に直結します",
+    "url": "https://www.askk.co.jp/contents/course/quenching.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車や航空機、精密機械、工具など、多くの分野で高性能部品の製造に不可欠な工程として、焼き入れ技術は進化を続けています",
+    "url": "https://www.askk.co.jp/contents/course/quenching.html",
+    "pass": 1
+   },
+   {
+    "quote": "特に自動車部品や航空機部品では、表面硬化により摩耗を防ぎつつ、内部は靭性を維持することで高い耐久性を実現します",
+    "url": "https://www.askk.co.jp/contents/course/quenching.html",
+    "pass": 1
+   },
+   {
+    "quote": "工具や金型においては、高硬度化により加工精度の維持と寿命延長が可能で、長期間の安定した運用が期待できます",
+    "url": "https://www.askk.co.jp/contents/course/quenching.html",
+    "pass": 1
+   },
+   {
+    "quote": "総じて、焼き入れは単に硬さを増す工程ではなく、部品性能を総合的に向上させる重要な熱処理技術であり、材料科学と製造技術を融合させることで、現代の精密機械、自動車、航空機、工具、建築部品など、幅広い分野で不可欠な工程となっています",
+    "url": "https://www.askk.co.jp/contents/course/quenching.html",
+    "pass": 1
+   },
+   {
+    "quote": "空気・ガス冷却や特殊媒体冷却は、高度な制御が可能で、割れや歪みを最小限に抑えつつ均一な硬化を実現できるため、航空機部品や高精度機械部品で利用されることがあります",
+    "url": "https://www.askk.co.jp/contents/course/quenching.html",
+    "pass": 1
+   },
+   {
+    "quote": "適切な冷却条件を設計することで、割れや歪みを防ぎつつ、摩耗に強く耐久性の高い部品を実現でき、現代の精密機械、自動車、航空機産業などで不可欠な工程となっています",
+    "url": "https://www.askk.co.jp/contents/course/quenching.html",
+    "pass": 1
+   },
+   {
+    "quote": "特殊焼き入れ技術の導入により、部品の耐摩耗性、耐久性、精度を従来より大幅に向上させることができ、現代の自動車、航空機、精密機械、工具製造において、部品性能の向上や製造効率改善に直結しています",
+    "url": "https://www.askk.co.jp/contents/course/quenching.html",
+    "pass": 1
+   },
+   {
+    "quote": "特に自動車や航空機、精密機械など高信頼性が求められる分野では、焼き入れ工程の管理が部品性能の保証に直結しており、現代製造業における最重要工程の一つとして位置付けられています",
+    "url": "https://www.askk.co.jp/contents/course/quenching.html",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、加工前に予め歪みを見越した設計を行ったり、治具を用いて部品を固定した状態で処理することもあります",
+    "url": "https://www.askk.co.jp/contents/course/quenching.html",
+    "pass": 1
+   },
+   {
+    "quote": "特に精密部品や金型などでは、表面のわずかな不具合が寿命に直結するため、雰囲気制御は極めて重要です",
+    "url": "https://www.askk.co.jp/contents/course/quenching.html",
+    "pass": 1
+   },
+   {
+    "quote": "このように、NC旋盤は、精度・効率・再現性を兼ね備えた現代の工作機械として、金属加工や精密機械産業、航空宇宙、医療機器分野など、さまざまな製造現場で利用されています",
+    "url": "https://www.askk.co.jp/contents/blog/types-of-nc-lathes.html",
+    "pass": 1
+   },
+   {
+    "quote": "NC旋盤は、自動車・航空機・医療機器・半導体・電子部品など、あらゆる産業分野で活用されており、その加工範囲の広さが大きな魅力です",
+    "url": "https://www.askk.co.jp/contents/blog/types-of-nc-lathes.html",
+    "pass": 1
+   },
+   {
+    "quote": "用途の面では、例えば自動車産業ではエンジン部品、ブレーキ部品、シャフト、ネジなど、形状・精度ともに要求の高い部品の加工に使われます",
+    "url": "https://www.askk.co.jp/contents/blog/types-of-nc-lathes.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療分野では、インプラントや特殊工具の精密加工に使われることも多く、バリのない清浄な仕上がりが求められます",
+    "url": "https://www.askk.co.jp/contents/blog/types-of-nc-lathes.html",
+    "pass": 1
+   },
+   {
+    "quote": "タレット型NC旋盤は、生産性の高さから中量～大量生産に適しており、自動車や機械部品業界など、同一形状の部品を連続して作る現場で特に重宝されています",
+    "url": "https://www.askk.co.jp/contents/blog/types-of-nc-lathes.html",
+    "pass": 1
+   },
+   {
+    "quote": "代表的な例としては、メカニカルシール部品、タービンシャフト、航空機部品など、工程が多く精度の高い部品の加工があります",
+    "url": "https://www.askk.co.jp/contents/blog/types-of-nc-lathes.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、医療や精密機器分野でも、複雑な3D形状や微細加工が要求される場面で力を発揮します",
+    "url": "https://www.askk.co.jp/contents/blog/types-of-nc-lathes.html",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットによる自動ワーク搬送や、バー材供給装置との連携により、24時間無人運転も現実のものとなっています",
+    "url": "https://www.askk.co.jp/contents/blog/types-of-nc-lathes.html",
+    "pass": 1
+   },
+   {
+    "quote": "小径部品や精密部品の量産に特化した構造を持ち、自動車・医療・電子部品業界などで広く使用されています",
+    "url": "https://www.askk.co.jp/contents/blog/types-of-nc-lathes.html",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "電話またはメールで連絡の上、履歴書（写真貼付）をご送付ください",
+    "url": "https://www.askk.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社へのお問い合わせはこちらからご連絡ください",
+    "url": "https://askk-recycle.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "なので、ずっとZoomでの打ち合わせ、メール、共有フォルダのやりとりで、企画を進めていった感じでしたね",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "contagious：contact（接触）と同じ語源で、主に接触によって伝染する病気に対して使われる",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "メールの受信トレイをご確認いただき、メールが届いていないようでしたら、お手数ですがinfo@ask-digital.co.jpまでご連絡くださいませ",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "お申し込みくださった方には、開催2日前までに参加用URLをメールでお送りします",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "2日前以降に申し込みをされた方には、イベント当日までにメールをお送りいたします",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "※参加用URLをお知らせするメールが迷惑メールと認識されないように「ask-digital.co.jp」からのメールを受信可能にしておいてください",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "※開催日までに参加用URLをお知らせするメールが届かない場合は、info@ask-digital.co.jp までご連絡ください",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "帰社したら、訪問した日本語学校の先生にお礼メールを書いたり、他の学校にアポ取りの連絡をしたり",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社アスクとは短納期の部品加工屋です — 株式会社アスクは小ロット、手のひらサイズの部品加工を得意としています。スピード重視でお見積りのご回答は最短で1時間！出荷は最短当日で平均4日でお届けしております。短納期の試作ならお任せください。",
+    "url": "https://www.askk.co.jp/processing/",
+    "pass": 3
+   },
+   {
+    "quote": "大阪の試作品、部品加工の依頼なら株式会社アスク — 一級技能士達が、最新鋭加工設備を駆使し、短納期をお約束します。試作部品加工、小物部品加工、多品種少量精密加工ならお任せください。どこよりも速いお見積り1時間！大阪の試作部品加工メーカー株式会社アスク",
+    "url": "https://www.askk.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "金属加工品 – アスクホールディングス株式会社 — 高精度、高品質な精密部品加工、素材等に関するご相談にお応えいたします。 試作段階から、部品加工、組み立てまでのユニット化、アフターフォローまで対応をいたします。 試作 お打合せ後、最適条件をご提案いたします 少量・小ロット 1個より対応します アッセンブリー お客様とのご ...",
+    "url": "https://ask.gr.jp/industry/product/metal",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アスクの板金加工 試作の特徴と製作事例｜比較ハブ — Oct 1, 2026 · 大阪・枚方の短納期部品加工。板金は 3〜 500mm・t0.01〜6mm、見積回答は最短1時間 公式サイト情報の確認日 2026年10月1日 株式会社アスクの公式サイトへ 比較ハブ経由でこの会社に相談 対応材質 鉄・SUS・アルミ・銅・真ちゅう 板厚の記載 0.01〜6mm 最小ロット 1個 納期の目安 記載なし（見積最短1 ...",
+    "url": "https://hikaku-hub.com/sheet-metal-prototype/list/askk/",
+    "pass": 3
+   },
+   {
+    "quote": "金属・樹脂 試作部品加工サービス アスク | イプロスものづくり — 当社は、創業当初から小ロット・小物部品の製作を手掛けてきましたので、 手のひらサイズの部品製作を得意としています。 また、1日も早く製品を届けるためにスピードに特化し、通常なら2・3日程度 かかるお見積りの回答を最速1時間。",
+    "url": "https://mono.ipros.com/product/detail/2000592023/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社アスク株式会社アスク | 目的に応じたソリューションとサービスを提供する総...会社概要 | 株式会社アスク事業・サービス | アスクル株式会社 企業サイト会社概要 | 株式会社アスク会社概要 | 株式会社アスク会社概要 | 導入・開発・運用なら株式会社アスク — 関連会社（Global ASK Group） ドーフィールドインターナショナル お客様がお求めになる製品の品質管理や工場監査の対応をすることでお客様のビジネスのサポートをいたします。 株式会社アスク(ASK Corporation)の製品情報サイトです。PCパーツやパソコン周辺機器をはじめ、携帯電話周辺機器、アウトドア関連製品、VR関連製品、サーバ・ストレージ関連機器、業務用映像機器など、さまざまな製品を輸入・販売しております。 会社名 株式会社アスク 郵便番号 573-0128 本社住所 大阪府枚方市津田",
+    "url": "https://www.ask-corp.jp/company/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アスク | 目的に応じたソリューションとサービスを提供する総... — 株式会社アスク(ASK Corporation)の製品情報サイトです。PCパーツやパソコン周辺機器をはじめ、携帯電話周辺機器、アウトドア関連製品、VR関連製品、サーバ・ストレージ関連機器、業務用映像機器など、さまざまな製品を輸入・販売しております。",
+    "url": "https://www.ask-corp.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社アスク — 会社名 株式会社アスク 郵便番号 573-0128 本社住所 大阪府枚方市津田山手2－18－1 電話番号 072-808-5555 代表者名 長倉 健太郎 事業内容 金属部品加工事業・金属リサイクル事業・障がい者福祉事業 設立年月日 1989年 10月2日 従業員数 40名 資本金 9,900万円 取引銀行 日本政策金融公庫 / 商工中金 本社 ...",
+    "url": "https://askk-recycle.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "事業・サービス | アスクル株式会社 企業サイト — 企業情報 社長メッセージ ASKUL WAY 会社概要 数字で見るアスクル 沿革 主要事業所 映像ギャラリー 受賞歴・外部評価 ASKUL 2050 Vision 事業・サービス 事業・サービス紹介 アスクルのサイバーセキュリティ ビジネスモデル アスクルの強み 株主・投資家情報",
+    "url": "https://www.askul.co.jp/corp/business/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社アスク — 商号：株式会社アスク 代表取締役：鍋田幸範 専務取締役：前川洋巳 所在地：静岡県静岡市清水区袖師町510-11 電話番号：054-371-9570 FAX番号：054-367-9866 主要取引銀行：静岡銀行・清水銀行",
+    "url": "https://jp-asc.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "アスク｜note アスク 日本語・英語・中国語・韓国語・ベトナム語の教材を作っています。 本の紹介や語学に役立つ情報はもちろん、たまには雑談も…。 複数のメンバーで自由に運営しています。 https://ask-books.com/",
+    "url": "https://note.com/askpub",
+    "pass": 3
+   },
+   {
+    "quote": "アスクのマガジン一覧｜note アスク 22本 完璧な英文解釈などといったものは存在しない。完璧な誤訳が存在しないようにね。 （英文解釈の魅力を紹介している記事や、大修館書店発行の月刊『英語教育』に掲載されている、「英文解釈演習室」についての記事をまとめています。）",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "アスクの記事一覧｜note（ノート） アスクさんの記事一覧です。 完璧な英文解釈などといったものは存在しない。完璧な誤訳が存在しないようにね。 （英文解釈の魅力を紹介している記事や、大修館書店発行の月刊『英語教育』に掲載されている、「英文解釈演習室」についての記事をまとめています。）",
+    "url": "https://note.com/askpub/all",
+    "pass": 3
+   },
+   {
+    "quote": "アスク出版note再始動 Jun 18, 2025 · とある昼下がり… 英語編集部NK 「そういえば、アスクにnoteあるの知ってた？ 洋楽のマニアックな曲を使って英文法の解説してたり、「行者ニンニク？」やら「ひなびた温泉」やら、社員の趣味の話とかしてて、面白い記事がたくさんあるんだけど。」 日本語編集部Y 「あ～、知ってるよ。うち ...",
+    "url": "https://note.com/askpub/n/nae9f74feae72",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【新刊の内容を一部ご紹介】TOEIC®L&Rテスト Part 3に挑戦！聞き取りの「コツ」をつかもう💡",
+    "url": "https://note.com/askpub",
+    "pass": 3
+   },
+   {
+    "quote": "語学編集者、ガチョウに乗って、いざパチンコに",
+    "url": "https://note.com/askpub",
+    "pass": 3
+   },
+   {
+    "quote": "【制作の裏側を語る】『中学英語からやり直す TOEIC®L&Rテスト リスニング編』",
+    "url": "https://note.com/askpub",
+    "pass": 3
+   },
+   {
+    "quote": "『超入門HONGKONG広東語』はこうして始まった？【後編】",
+    "url": "https://note.com/askpub",
+    "pass": 3
+   },
+   {
+    "quote": "『超入門HONGKONG広東語』はこうして始まった？【前編】",
+    "url": "https://note.com/askpub",
+    "pass": 3
+   },
+   {
+    "quote": "胡興智先生の「ちょこっと中国語リスニング」",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "胡興智先生の「ちょこっと中国語リスニング」（第３回）",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "またまたお待たせいたしました。胡興智先生の「中国語ちょこっとリスニング」、第３回をお送りします🤗",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "父と子の軽妙なほのぼととした会話を楽しんでいただけたでしょうか。",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "タイトルの“自知之明zì zhī zhī míng”は、「自分で自分の“明”＝能力を知る」という意味の成語で、「身の程をわきまえる」ことを表します。“小淘气”は「ヤンチャ坊主」。つまり「身の程を知っているヤンチャ坊主」、もうすこしくだけると「ちゃっかり者のやんちゃ坊主」でしょうか。",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "「ちゃっかり者」の息子が、どう機転をきかせてお父さんの質問に返していくかが、この物語の魅力です。",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "子：だって、子どもって、あれ買ってこれ買ってって言うでしょ。",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "子：それに、子どもだったらパパに抱っこしてもらえるし、一緒に遊んでもらえるし。",
+    "url": "https://note.com/askpub/magazines",
+    "pass": 3
+   },
+   {
+    "quote": "【新刊の内容を一部ご紹介】TOEIC®L&Rテスト Part 3に挑戦！聞き取りの「コツ」をつかもう💡",
+    "url": "https://note.com/askpub/all",
+    "pass": 3
+   },
+   {
+    "quote": "語学編集者、ガチョウに乗って、いざパチンコに",
+    "url": "https://note.com/askpub/all",
+    "pass": 3
+   },
+   {
+    "quote": "【制作の裏側を語る】『中学英語からやり直す TOEIC®L&Rテスト リスニング編』",
+    "url": "https://note.com/askpub/all",
+    "pass": 3
+   },
+   {
+    "quote": "『超入門HONGKONG広東語』はこうして始まった？【後編】",
+    "url": "https://note.com/askpub/all",
+    "pass": 3
+   },
+   {
+    "quote": "『超入門HONGKONG広東語』はこうして始まった？【前編】",
+    "url": "https://note.com/askpub/all",
+    "pass": 3
+   },
+   {
+    "quote": "『超入門HONGKONG広東語』を使った、おすすめ学習法3選！！",
+    "url": "https://note.com/askpub/all",
+    "pass": 3
+   },
+   {
+    "quote": "胡興智先生の「ちょこっと中国語リスニング」（第３回）",
+    "url": "https://note.com/askpub/all",
+    "pass": 3
+   },
+   {
+    "quote": "胡興智先生の「ちょこっと中国語リスニング」（第２回）",
+    "url": "https://note.com/askpub/all",
+    "pass": 3
+   },
+   {
+    "quote": "「そういえば、アスクにnoteあるの知ってた？ 洋楽のマニアックな曲を使って英文法の解説してたり、「行者ニンニク？」やら「ひなびた温泉」やら、社員の趣味の話とかしてて、面白い記事がたくさんあるんだけど。」",
+    "url": "https://note.com/askpub/n/nae9f74feae72",
+    "pass": 3
+   },
+   {
+    "quote": "「あ～、知ってるよ。うちの部署の先輩も記事書いてた気がする。」",
+    "url": "https://note.com/askpub/n/nae9f74feae72",
+    "pass": 3
+   },
+   {
+    "quote": "「確かに～。止まってるね。さてと仕事仕事…」",
+    "url": "https://note.com/askpub/n/nae9f74feae72",
+    "pass": 3
+   },
+   {
+    "quote": "「…でもほら。仕事忙しいし。私たち新人だし…」",
+    "url": "https://note.com/askpub/n/nae9f74feae72",
+    "pass": 3
+   },
+   {
+    "quote": "タイトルにもありますが、この度、アスク出版の新人が中心となって、noteの投稿を再開することになりました🎉",
+    "url": "https://note.com/askpub/n/nae9f74feae72",
+    "pass": 3
+   },
+   {
+    "quote": "などなど、皆さまに楽しんでいただけるような情報を発信予定です👀",
+    "url": "https://note.com/askpub/n/nae9f74feae72",
+    "pass": 3
+   },
+   {
+    "quote": "「こんな情報が知りたい」「こんな記事が読みたい」",
+    "url": "https://note.com/askpub/n/nae9f74feae72",
+    "pass": 3
+   },
+   {
+    "quote": "などありましたら、ぜひコメントしてください！",
+    "url": "https://note.com/askpub/n/nae9f74feae72",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "株式会社アスク (@askcorp_info) / X 株式会社アスクの公式アカウントです。新製品やイベント等の最新情報、人気の記事などをお届けいたします。リプライやDMなどでいただいたコメントおよびご連絡へのご返信は原則として行っておりません。弊社へのお問い合わせにつきましては ask-corp.jp/inquiry/ をご確認ください。",
+    "url": "https://x.com/askcorp_info",
+    "pass": 3
+   },
+   {
+    "quote": "アスク出版 日本語／ASK Nihongo (@japan_askbooks) / X アスク出版の編集🐿と営業🦉が日本語教育の情報や新刊・イベント情報、アスクの日本語教材について発信していきます！ ASK PUBLISHING Co., Ltd. (publisher of Japanese learning materials) 教材のリクエスト x.gd/8YuH6",
+    "url": "https://x.com/japan_askbooks",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アスク (@askk_shisaku) / X 1日も早く製品を届けるために当社ではスピードに特化し、通常なら2・3日程度かかるお見積りの回答を最速1時間。最短当日出荷・平均リードタイム4日と、業界で最速を目指し安心の品質を最短納期でお届けします。 #試作品 #部品加工 #金属加工 #短納期",
+    "url": "https://x.com/askk_shisaku",
+    "pass": 3
+   },
+   {
+    "quote": "Reposts by ASK (アスク） (@ultimatezone) / X 感情投稿キャンペーン ⋆⁎˙ 全8つの感情から投票しよう！ みんなの感情をリアルタイムで可視化👀 参加方法はツリーをチェック #まどかマギカ #みんなの感情観測チャート 1 65 363 50K ASK (アスク） reposted T @T509050995 Aug 28",
+    "url": "https://x.com/ultimatezone/reposts",
+    "pass": 3
+   },
+   {
+    "quote": "アスク 介護事業部 (@ask_kaigo) / Posts / X May 28, 2024 · アスク 介護事業部 ask_kaigo Dec 4 ⭐\\新刊発売記念 プレゼント企画/⭐ ① @ask_kaigo をフォロー ②この投稿に欲しい書籍を番号でコメント ③後日、当選者にDMでご連絡 皆様の応募をお待ちしております🎅 #家庭の介護 #プレゼント企画 #アスク出版 💬 6 🔄 2 🤍 8",
+    "url": "https://x.com/ask_kaigo",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "株式会社アスク | LinkedIn 株式会社アスク 技術・情報・インターネット Chiyoda-Ku、Tokyo 84人のフォロワー 快適な環境を提供し人を豊かにする世界一の会社を目指す。",
+    "url": "https://jp.linkedin.com/company/kk-ask",
+    "pass": 3
+   },
+   {
+    "quote": "（株）アスク出版 | LinkedIn （株）アスク出版 書籍・定期刊行物出版 新宿区、東京都 5人のフォロワー",
+    "url": "https://jp.linkedin.com/company/（株）アスク出版",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社アスク - Facebook株式会社アスク - FacebookFacebook株式会社アスク | Yamagata-shi Yamagata - Facebook株式会社アスク - Facebookアスク出版 / Ask Publishing - Facebook株式会社 アスク | Hirosaki-shi Aomori - Facebook 株式会社アスク. 1,180 followers · 7 talking about this. PCパーツやパソコン周辺機器をはじめ、Apple関連製品、アウトドア関連製品、ビジネス用途向け機器まで、さまざまな製品を輸入・販売している株式会社アスクのFacebookページです。 株式会社アスク. 39 followers · 3 talking about this · 115 were here. 当社は創業当初から小ロット・小物部品",
+    "url": "https://www.facebook.com/askcorp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アスク - Facebook 株式会社アスク. 39 followers · 3 talking about this · 115 were here. 当社は創業当初から小ロット・小物部品の製作を手掛けてきましたので、",
+    "url": "https://www.facebook.com/askk.tannouki/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アスク | Yamagata-shi Yamagata - Facebook株式会社アスク - Facebookアスク出版 / Ask Publishing - Facebook株式会社 アスク | Hirosaki-shi Aomori - Facebook 株式会社アスク, Yamagata-shi. 965 followers · 1 talking about this · 15 were here. アスクは山形の“米屋”お米の専門商社です。 Jul 12, 2022 · 株式会社アスク. 248 likes · 1 talking about this · 73 were here. 新型コロナウイルスやインフルエンザウイルス感染予防で様々な業界から高い評価を頂いているジョキナールの発売元です。 Nov 1, 2026 · Posts アスク出版 / Ask Publi",
+    "url": "https://www.facebook.com/ask.yamagata/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.askk.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.askk.co.jp/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.askk.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.askk.co.jp/processing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.askk.co.jp/processing/weak.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.askk.co.jp/processing/cut.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.askk.co.jp/contents/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.askk.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.askk.co.jp/processing/laser.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.askk.co.jp/404.php",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.askk.co.jp/404.php",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.askk.co.jp/404.php",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.askk.co.jp/contents/prototype/4581.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.askk.co.jp/processing/turning.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.askk.co.jp/404.php",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.askk.co.jp/404.php",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.askk.co.jp/404.php",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.askk.co.jp/contents/course/what-lathe-manufacturing.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.askk.co.jp/contents/course/skd11.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.askk.co.jp/contents/course/quenching.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.askk.co.jp/404.php",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.askk.co.jp/404.php",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.askk.co.jp/404.php",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.askk.co.jp/contents/blog/types-of-nc-lathes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.askk.co.jp/contents/course/lathe-tool.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.askk.co.jp/contents/course/multi-tasking-machine.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.askk.co.jp/common/pdf/pamphlet_2023.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.askk.co.jp/topics/wp-content/uploads/2025/02/Hardened-product-of-SKD11-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.askk.co.jp/topics/wp-content/uploads/2025/02/Hardened-product-of-SKD11-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ask.gr.jp/industry/product/metal",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ask-corp.jp/company/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ask-corp.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://askk-recycle.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/askpub",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/askpub/magazines",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/askpub/all",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/askpub/n/nae9f74feae72",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/askcorp_info",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/japan_askbooks",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/askk_shisaku",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/kk-ask",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/（株）アスク出版",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/askcorp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/askk.tannouki/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ask.yamagata/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/askcorp_info",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ultimatezone/reposts",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ask_kaigo",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アスク 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.askk.co.jp/processing/",
+    "https://www.askk.co.jp/",
+    "https://ask.gr.jp/industry/product/metal",
+    "https://hikaku-hub.com/sheet-metal-prototype/list/askk/",
+    "https://mono.ipros.com/product/detail/2000592023/",
+    "https://mono.ipros.com/company/detail/2092411/category/",
+    "https://www.anxa.co.jp/service/production"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アスク 会社概要 事業内容",
+   "results": [
+    "https://www.ask-corp.jp/company/outline.html",
+    "https://www.ask-corp.jp/",
+    "https://askk-recycle.co.jp/company/",
+    "https://www.askul.co.jp/corp/business/",
+    "https://jp-asc.co.jp/company/",
+    "https://www.asc.co.jp/company/",
+    "https://www.ascnet.co.jp/about/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アスク お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com アスク",
+   "results": [
+    "https://note.com/askpub",
+    "https://note.com/askpub/magazines",
+    "https://note.com/askpub/all",
+    "https://note.com/askpub/n/nae9f74feae72",
+    "https://note.com/askpub/m/mf671f413adb7",
+    "https://note.com/major_viper7159/n/ne44331df3041",
+    "https://note.com/askpub/n/n83c1f2c7228b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com アスク",
+   "results": [
+    "https://x.com/askcorp_info",
+    "https://x.com/japan_askbooks",
+    "https://x.com/askk_shisaku",
+    "https://help.x.com/",
+    "https://x.com/Ask45559937",
+    "https://x.com/ask_t",
+    "https://x.com/Ask1185_"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com アスク",
+   "results": [
+    "https://jp.linkedin.com/company/kk-ask",
+    "https://jp.linkedin.com/company/（株）アスク出版",
+    "https://www.linkedin.com/company/ask-com",
+    "https://in.linkedin.com/company/ask-automotive-limited",
+    "https://uk.linkedin.com/company/ask-pro-engineering-consultants",
+    "https://pk.linkedin.com/company/ask-pvt-ltd",
+    "https://www.linkedin.com/company/ask"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com アスク",
+   "results": [
+    "https://www.facebook.com/askcorp/",
+    "https://www.facebook.com/askk.tannouki/",
+    "https://l.facebook.com/",
+    "https://www.facebook.com/ask.yamagata/",
+    "https://www.facebook.com/ask.jokin.syousyuu/",
+    "https://www.facebook.com/askpub/",
+    "https://www.facebook.com/askhokenhirosaki/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アスク note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://shachojp.com/p/note/",
+    "https://note.com/sadaaki",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アスク X 投稿",
+   "results": [
+    "https://x.com/askcorp_info",
+    "https://x.com/ultimatezone/reposts",
+    "https://x.com/ask_kaigo",
+    "https://search.yahoo.co.jp/realtime/search/アスク/",
+    "https://x.com/ultimatezone/status/2127207036559802871",
+    "https://x.com/xvvjttoq4e66260",
+    "https://x.com/AskAskouv/status/2116533944317624569"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式26頁／PDF・画像3件／外部19頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式26頁／PDF・画像3件／外部19頁・検索9回）"
+ }
+}

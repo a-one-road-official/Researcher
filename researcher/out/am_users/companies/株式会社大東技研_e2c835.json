@@ -1,0 +1,585 @@
+{
+ "name": "株式会社大東技研",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T04:56:57.577709+00:00",
+ "official_url": "https://www.daito-engineers.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役社長",
+    "value": "岡本 珠希",
+    "url": "https://daito-engineers.co.jp/about/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "16名",
+    "url": "https://daito-engineers.co.jp/about/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "半導体自動製造装置用高精度部品の試作・製作・量産 各種装置および機器用高精度部品の試作・製作・量産 開発試作の設計および加工相談・製作 金型および治具の製作等",
+    "url": "https://daito-engineers.co.jp/about/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "株式会社村田製作所 株式会社福井村田製作所 株式会社富山村田製作所 株式会社村田製作所 みなとみらいイノベーションセンター ローム株式会社 その他",
+    "url": "https://daito-engineers.co.jp/about/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "複雑かつ高精度な金属部品を、多品種・小ロットで製作しています",
+    "url": "https://daito-engineers.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置などの心臓部となるパーツや、開発段階の試作品（設計・加工相談を含む）などを",
+    "url": "https://daito-engineers.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体自動製造装置用高精度部品の試作・製作・量産",
+    "url": "https://daito-engineers.co.jp/about/company/",
+    "pass": 1
+   },
+   {
+    "quote": "各種装置および機器用高精度部品の試作・製作・量産",
+    "url": "https://daito-engineers.co.jp/about/company/",
+    "pass": 1
+   },
+   {
+    "quote": "今回のように、初めての条件であっても、これまでの加工経験を応用し、試作や条件調整を重ねることで実現方法を探ります",
+    "url": "https://daito-engineers.co.jp/blog/jirei02/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "半導体製造装置などの心臓部となるパーツや、開発段階の試作品（設計・加工相談を含む）などを",
+    "url": "https://daito-engineers.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体自動製造装置用高精度部品の試作・製作・量産",
+    "url": "https://daito-engineers.co.jp/about/company/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置の部品を真直度5μm以内で製作",
+    "url": "https://daito-engineers.co.jp/works/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "このサンプルがあることで、お客様から「どのくらい細かな加工ができますか？」とお問い合わせいただいたときの説明材料になります",
+    "url": "https://daito-engineers.co.jp/works/019/",
+    "pass": 1
+   },
+   {
+    "quote": "問い合わせフォームに、",
+    "url": "https://daito-engineers.co.jp/service/estimate/",
+    "pass": 1
+   },
+   {
+    "quote": "問い合わせフォームに出来るだけご記入ください",
+    "url": "https://daito-engineers.co.jp/service/estimate/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "今回お客様からご依頼いただきました大型かつ極薄で鉄材質の鏡面加工Raを実現した事例を紹介いたします",
+    "url": "https://daito-engineers.co.jp/blog/jirei04/",
+    "pass": 1
+   },
+   {
+    "quote": "今回ご依頼いただいたのは鉄材質で比較的大型の240mm角ではありましたが、厚みが0.5mmの鉄材質加工という、一般的なクレジットカード（厚み約0.76mm）よりも薄い加工対象でした",
+    "url": "https://daito-engineers.co.jp/blog/jirei04/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、本番製品にいきなり加工条件を当てるのではなく、事前に本番と同じ種類の材質を使って加工テストを行います",
+    "url": "https://daito-engineers.co.jp/blog/jirei03/",
+    "pass": 1
+   },
+   {
+    "quote": "材質によって工具寿命やバリの出方は変わるため、過去の実績だけで判断せず、その都度テストを行いながら条件を決めています",
+    "url": "https://daito-engineers.co.jp/blog/jirei03/",
+    "pass": 1
+   },
+   {
+    "quote": "そのような案件も、図面や材質、穴径、数量、求められる精度を確認しながら、適切な加工方法を検討します",
+    "url": "https://daito-engineers.co.jp/blog/jirei03/",
+    "pass": 1
+   },
+   {
+    "quote": "切削工具を直接当てることなく加工できるため、硬い材質や複雑な形状、細かな部分の加工に適しています",
+    "url": "https://daito-engineers.co.jp/blog/jirei02/",
+    "pass": 1
+   },
+   {
+    "quote": "放電加工では、同じような設定値を使用しても、材質や加工面積、電極、加工する深さなどによって仕上がりが変わります",
+    "url": "https://daito-engineers.co.jp/blog/jirei02/",
+    "pass": 1
+   },
+   {
+    "quote": "「切削加工では難しい形状や材質を加工したい」",
+    "url": "https://daito-engineers.co.jp/blog/jirei02/",
+    "pass": 1
+   },
+   {
+    "quote": "材質に鉄を使用すると、時間の経過によって錆が生じる恐れがあるため、できるだけ短時間で仕上げています",
+    "url": "https://daito-engineers.co.jp/works/003/",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "今回は、通常の面取り工具だと製品と干渉するため、ドリルで面取りを検討しました",
+    "url": "https://daito-engineers.co.jp/blog/jirei03/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、本番製品にいきなり加工条件を当てるのではなく、事前に本番と同じ種類の材質を使って加工テストを行います",
+    "url": "https://daito-engineers.co.jp/blog/jirei03/",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、製品の用途によっては、あえて表面を粗くしたいというご要望をいただくこともあります",
+    "url": "https://daito-engineers.co.jp/blog/jirei02/",
+    "pass": 1
+   },
+   {
+    "quote": "しかし今回は、形彫放電加工によって生じる独特のざらつきを、製品に必要な表面状態として残したいというご要望でした",
+    "url": "https://daito-engineers.co.jp/blog/jirei02/",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工のご相談では、寸法や公差だけでなく、表面の状態や手触り、摩擦、部品同士の接触具合などが製品の機能に関わることがあります",
+    "url": "https://daito-engineers.co.jp/blog/jirei02/",
+    "pass": 1
+   },
+   {
+    "quote": "数値だけでは伝わりにくい表面の状態や、製品の機能に関わるご要望についても、現場の技術者が内容を確認しながら対応方法を考えます",
+    "url": "https://daito-engineers.co.jp/blog/jirei02/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは創業以来、品質管理と精度追求を大切にしながら製品づくりに取り組んできました",
+    "url": "https://daito-engineers.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "微調整要らずの組み立て易さ、製品寿命の長さに感動いただける",
+    "url": "https://daito-engineers.co.jp/service/craftsmanship/",
+    "pass": 1
+   },
+   {
+    "quote": "加工経験・知識豊富なエンジニアが直接設計者とお打ち合わせし、製品の特徴・ポイントを踏まえ、ご要望の精度確保や、納期・コストに合わせたきめの細かい提案をさせていただきます",
+    "url": "https://daito-engineers.co.jp/service/craftsmanship/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では通常、製品と工具に水ベースの切削液をかけながらマシニング加工を行っています",
+    "url": "https://daito-engineers.co.jp/works/021/",
+    "pass": 1
+   },
+   {
+    "quote": "ご依頼いただいた製品の加工・組み立ては、当初、別の企業が行っていました",
+    "url": "https://daito-engineers.co.jp/works/018/",
+    "pass": 1
+   },
+   {
+    "quote": "今回製作した電極は、放電加工機によって製品を加工する際に用いる工具です",
+    "url": "https://daito-engineers.co.jp/works/018/",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、電極の面を高精度に加工しておくことが、最終的に出来上がる製品の面を美しく高品質に仕上げることにつながります",
+    "url": "https://daito-engineers.co.jp/works/018/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の高度化する製品に、当社の高い加工技術がどのように役立つのかをお伝えするためのサンプル部品です",
+    "url": "https://daito-engineers.co.jp/works/003/",
+    "pass": 1
+   },
+   {
+    "quote": "破損した刃物が材料に刺さって傷がつくと、製品不良につながるため、当社では高精度な機械を用いて下穴加工を行いました",
+    "url": "https://daito-engineers.co.jp/works/003/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社大東技研｜切削・研削・放電を組み合わせた加工で高精度な金... — 株式会社大東技研は切削・研削・放電の3つの加工技術を組み合わせた複合加工により、複雑かつ高精度な金属部品を多品種・小ロットで製作。半導体製造装置などの心臓部となるパーツや開発段階の試作品などをオーダーメイドで製造することが可能です。",
+    "url": "https://daito-engineers.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "設備・材料・処理 - 株式会社大東技研 — DAÎTÔのド定番、クセになる極上品質。短納期の高精度・複合金属加工に特化。ミッションは「技術 X アイデア X センス」。見積・試作のご相談、1営業日以内回答。",
+    "url": "https://daito-engineers.co.jp/service/equipment/",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 - 株式会社大東技研 — 資本金 4,000万円 役員 代表取締役社長 岡本 珠希 専務取締役 岡本 美代子 従業員数 16名 事業内容 半導体自動製造装置用高精度部品の試作・製作・量産 各種装置および機器用高精度部品の試作・製作・量産 開発試作の設計および加工相談・製作 金型および ...",
+    "url": "https://daito-engineers.co.jp/about/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Contact – お問い合わせありがとうございます。 | 株式会社大東技研 — お問い合わせを受け付けました 内容確認後、担当よりご連絡いたしますので、恐れ⼊りますがしばらくお待ちください。 ご⼊⼒いただいたメールアドレス宛に受付完了メールを配信しております。 完了メールが届かない、また、送信後3⽇以上経っても回答・返",
+    "url": "https://daito-engineers.co.jp/contact/thanks/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "石川 五ェ門 - 大東技研 - 泥棒 | LinkedIn 大東技研 - 泥棒 · 職歴: 大東技研 · 場所: 東京。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで石川 五ェ門さんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/五ェ門-石川-643b761a6",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Deep people - はじめまして。私たち6班は大東技研のインターンシップ... Sep 7, 2020 · はじめまして。私たち6班は大東技研のインターンシップに取り組んでいます。大東技研は切削・研削・放電チームによる複合加工、そして品質管理チームをあわせた4チームの結集により、多品種小ロット製作を得意とする会社です烙 今回のインターンシップでは、「産業廃棄物を、デザインに ...",
+    "url": "https://www.facebook.com/npodeeppeople/posts/はじめまして私たち6班は大東技研のインターンシップに取り組んでいます大東技研は切削研削放電チームによる複合加工そして品質管理チームをあわせた4チームの結集により/3237827729634443/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://daito-engineers.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daito-engineers.co.jp/about/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daito-engineers.co.jp/service/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daito-engineers.co.jp/works/020/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daito-engineers.co.jp/works/019/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daito-engineers.co.jp/blog/jirei04/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daito-engineers.co.jp/blog/jirei03/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daito-engineers.co.jp/blog/jirei02/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daito-engineers.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daito-engineers.co.jp/about/daito_way/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daito-engineers.co.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daito-engineers.co.jp/service/craftsmanship/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daito-engineers.co.jp/service/estimate/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daito-engineers.co.jp/works/021/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daito-engineers.co.jp/works/018/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daito-engineers.co.jp/about/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daito-engineers.co.jp/works/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daito-engineers.co.jp/works/sample_17/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daito-engineers.co.jp/works/001/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daito-engineers.co.jp/works/003/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://daito-engineers.co.jp/wp/wp-content/themes/daito-new/assets/pdf/company/calender_2604-2703.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://daito-engineers.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://denken-ec.com/trial/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daito-engineers.co.jp/about/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daito-engineers.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taiyogiken.co.jp/company/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daitogiken.com/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://greaseeco.co.jp/inq.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daito-inc.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/五ェ門-石川-643b761a6",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/npodeeppeople/posts/はじめまして私たち6班は大東技研のインターンシップに取り組んでいます大東技研は切削研削放電チームによる複合加工そして品質管理チームをあわせた4チームの結集により/3237827729634443/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "大東技研 取扱製品 試作 小ロット",
+   "results": [
+    "https://daito-engineers.co.jp/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://denken-ec.com/trial/",
+    "https://daito-engineers.co.jp/service/equipment/",
+    "https://a-giken.jp/prototype/",
+    "https://daito-spinning.jp/service/prototype/",
+    "https://daito-spinning.jp/alternative-to-press-forming/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大東技研 会社概要 事業内容",
+   "results": [
+    "https://daito-engineers.co.jp/about/company/",
+    "https://daito-engineers.co.jp/",
+    "https://www.taiyogiken.co.jp/company/outline/",
+    "https://www.daitogiken.com/company/profile.html",
+    "https://www.daitotech.co.jp/company/company-profile/",
+    "https://www.daito-pr.co.jp/company/outline/",
+    "https://www.daitogiken.com/company/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大東技研 お問い合わせ メール",
+   "results": [
+    "https://www.daitogiken.com/inquiry/",
+    "https://greaseeco.co.jp/inq.html",
+    "https://www.daito-inc.co.jp/contact/",
+    "https://daito-engineers.co.jp/contact/thanks/",
+    "http://daito.co.jp/hanbai/contact/",
+    "https://daito-group.com/contact/",
+    "https://daito-engineers.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 大東技研",
+   "results": [
+    "https://note.com/tag/大都技研",
+    "https://note.com/shugiken/n/naef930f066cb",
+    "https://note.com/techuch777/n/n81b462b869fc",
+    "https://note.com/asukax/n/n03d8c40883f1",
+    "https://note.com/bright_bee861/n/na28dbef040fe",
+    "https://note.com/solanin_slot/n/n4f322379a97e",
+    "https://note.com/tallulah0056/n/n56178fc3867a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 大東技研",
+   "results": [
+    "https://x.com/DAITOGIKEN_JP",
+    "https://x.com/YoshimuneCity",
+    "https://x.com/higalabo6201",
+    "https://x.com/DAITOGIKEN_JP/status/2103288392561938434",
+    "https://x.com/DAITOGIKEN_JP/status/2090272632289833064",
+    "https://x.com/DAITOGIKEN_JP/status/2091691982464987404",
+    "https://x.com/DAITOGIKEN_JP/status/2114522412591223291"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 大東技研",
+   "results": [
+    "https://jp.linkedin.com/in/五ェ門-石川-643b761a6",
+    "https://jp.linkedin.com/in/hideki-suda-b3ba3b99",
+    "https://www.linkedin.com/pub/dir/ごえ/石川",
+    "https://jp.linkedin.com/in/茂-吉沼-810b511b0",
+    "https://www.linkedin.com/company/（株）大都技研",
+    "https://tw.linkedin.com/in/great-eastern-resins-industrial-co-ltd-大東樹脂化學股份有限公司-0b92471a9",
+    "https://bm.linkedin.com/in/slottimore"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 大東技研",
+   "results": [
+    "https://www.facebook.com/profile.php/?id=100083045463749",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/npodeeppeople/posts/はじめまして私たち6班は大東技研のインターンシップに取り組んでいます大東技研は切削研削放電チームによる複合加工そして品質管理チームをあわせた4チームの結集により/3237827729634443/",
+    "https://www.facebook.com/大東コア技研-131113987055386/",
+    "https://www.facebook.com/DaitoFactory/",
+    "https://www.facebook.com/people/大日本技研/100063654547804/",
+    "https://www.facebook.com/GIKENLTD/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大東技研 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://daito-engineers.co.jp/about/",
+    "https://daito-engineers.co.jp/about/company/",
+    "https://www.daitotech.co.jp/company/",
+    "https://kino-search.com/株式会社大都技研の代表取締役社長・木原海俊氏/",
+    "https://www.daitogiken.com/company/",
+    "https://www.daitogiken.com/company/profile.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大東技研 X 投稿",
+   "results": [
+    "https://daito-engineers.co.jp/",
+    "https://x.com/DAITOGIKEN_JP",
+    "https://x.com/DAITOGIKEN_JP/status/2094621277713735952",
+    "https://search.yahoo.co.jp/realtime/search/#daito/",
+    "https://www.daitogiken.com/",
+    "https://posfie.com/@JamboreeBunchan/p/BshjwIa",
+    "https://twstalker.com/DAITOGIKEN_JP"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部11頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部11頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部11頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部11頁・検索9回）"
+ }
+}

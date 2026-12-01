@@ -1,0 +1,979 @@
+{
+ "name": "Reformhq",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Logistics / SCM｜AI送信済み",
+ "researched_at": "2026-12-01T04:50:12.531711+00:00",
+ "official_url": "https://www.reformhq.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "ReformHQ",
+    "value": "AI-Powered Logistics Document Automation | Creati.ai",
+    "url": "https://creati.ai/ai-tools/reform/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Upload your existing procedures and context for processes you want to automate.",
+    "url": "https://www.reformhq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Agents automate work based on your existing procedures and learn from patterns.",
+    "url": "https://www.reformhq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Configure custom dashboards to provide your team and customers with the data they need.",
+    "url": "https://www.reformhq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AP invoices processed",
+    "url": "https://www.reformhq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Reform reduces human error, accelerates financial workflows, and provides real-time insights by automating key accounting processes from day one.",
+    "url": "https://www.reformhq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Reform allows your team to focus on the complexities of customs regulations by automating customs declaration preparation and leveraging AI to process all the commercial invoices, packing lists, and forms.",
+    "url": "https://www.reformhq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From booking to shipment consolidation, Reform ensures smooth coordination of your processes and accelerates the shipment lifecycle.",
+    "url": "https://www.reformhq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Automated workflows, like data extraction and requesting updated rates, mean you can have one-off quotes prepped and ready in a matter of minutes.",
+    "url": "https://www.reformhq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prepare spreadsheets for declaration with data extracted from your documents and data pool. A team member review is the final step before submission.",
+    "url": "https://www.reformhq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Automate the most tedious duty drawback processes and see thousands of hours in time saved, freeing your team to handle other intuitive tasks like exception handling.",
+    "url": "https://www.reformhq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Reform has become a true force multiplier for our business, turning our biggest operational bottleneck into a competitive advantage. The speed and accuracy the product delivers have fundamentally elevated how we serve our clients.",
+    "url": "https://www.reformhq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Reform truly understands the freight forwarding industry and the challenges we face. Their collaborative approach made the AP automation implementation smooth and effective. We've reduced manual work, improved billing accuracy, and can now catch discrepancies much faster — a smart solution that's made a real impact on our operations.",
+    "url": "https://www.reformhq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "average bill processing time",
+    "url": "https://www.reformhq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Reform’s document automation tech has been exceptional, fast, accurate, and built for scale. It has been foundational to building Lean’s automation ecosystem. Their flexibility and precision have helped us push automation beyond logistics and into new territory for our customers.",
+    "url": "https://www.reformhq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "time savings in data processing",
+    "url": "https://www.reformhq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "It’s rare to find companies that share our philosophy of making things happen no matter what. Both our teams have the same DNA—always seeking solutions and figuring out how to make them work in any situation. They’ve assembled an exceptional team, and we consider them a true partner than a tech provider.",
+    "url": "https://www.reformhq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Reform has not only saved us countless hours but also significantly improved our accuracy and data quality. We've been able to reallocate our staff to more value-added tasks, enhancing our overall efficiency and service quality.",
+    "url": "https://www.reformhq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "invoices processed daily",
+    "url": "https://www.reformhq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "As a US brokerage firm working with thousands of lines of data daily, I am thrilled with the Reform product and team. Reform will allow us to ingest and queue up most of our lineage using their API, making our operation run smoother than ever before.",
+    "url": "https://www.reformhq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Reform understands our challenges, adapts to our workflows, and delivers real solutions—fast. Their support is invaluable and feels like a natural extension of our own. Reform is so dynamic and easy to work with, and best of all, you genuinely enjoy the process.",
+    "url": "https://www.reformhq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "increase in data processing efficiency",
+    "url": "https://www.reformhq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Interlink Accelerates Customs Entry Processing Amidst Regulatory Uncertainty",
+    "url": "https://www.reformhq.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Frederic Schad Deploys Reform to Improve Operational Efficiency",
+    "url": "https://www.reformhq.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Reform seamlessly integrates with your systems, learning and improving every step of the way.",
+    "url": "https://www.reformhq.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "AP invoices processed",
+    "url": "https://www.reformhq.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President of Sales",
+    "url": "https://www.reformhq.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Reform has become a true force multiplier for our business, turning our biggest operational bottleneck into a competitive advantage. The speed and accuracy the product delivers have fundamentally elevated how we serve our clients.",
+    "url": "https://www.reformhq.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "time savings in data processing",
+    "url": "https://www.reformhq.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "invoices processed daily",
+    "url": "https://www.reformhq.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Reform has not only saved us countless hours but also significantly improved our accuracy and data quality. We've been able to reallocate our staff to more value-added tasks, enhancing our overall efficiency and service quality.",
+    "url": "https://www.reformhq.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "As a US brokerage firm working with thousands of lines of data daily, I am thrilled with the Reform product and team. Reform will allow us to ingest and queue up most of our lineage using their API, making our operation run smoother than ever before.",
+    "url": "https://www.reformhq.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "KCE Logistics, a mid-size freight forwarder with a warehousing and distribution arm based in South Florida, cut invoice posting time by 2/3 and document processing backlog by 5x using Reform.",
+    "url": "https://www.reformhq.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "increase in processing capacity",
+    "url": "https://www.reformhq.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Interlink reduced entry processing time by 75%+ using Reform. By automating document data extraction and proactively eliminating corrections, Interlink increased processing capacity more than 4x for higher-value compliance and advisory work.",
+    "url": "https://www.reformhq.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "CEO, President, Interlink Trade Services",
+    "url": "https://www.reformhq.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing | AI Agents for High-Stakes Work",
+    "url": "https://www.reformhq.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Process any data format",
+    "url": "https://www.reformhq.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Access Reform programmatically",
+    "url": "https://www.reformhq.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Priority automation queuing",
+    "url": "https://www.reformhq.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Set custom data retention policies",
+    "url": "https://www.reformhq.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Exceptional service for enterprises",
+    "url": "https://www.reformhq.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Reform has become a true force multiplier for our business, turning our biggest operational bottleneck into a competitive advantage. The speed and accuracy the product delivers have fundamentally elevated how we serve our clients.",
+    "url": "https://www.reformhq.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "time savings in data processing",
+    "url": "https://www.reformhq.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "invoices processed daily",
+    "url": "https://www.reformhq.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Reform has not only saved us countless hours but also significantly improved our accuracy and data quality. We've been able to reallocate our staff to more value-added tasks, enhancing our overall efficiency and service quality.",
+    "url": "https://www.reformhq.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "As a US brokerage firm working with thousands of lines of data daily, I am thrilled with the Reform product and team. Reform will allow us to ingest and queue up most of our lineage using their API, making our operation run smoother than ever before.",
+    "url": "https://www.reformhq.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "KCE Logistics, a mid-size freight forwarder with a warehousing and distribution arm based in South Florida, cut invoice posting time by 2/3 and document processing backlog by 5x using Reform.",
+    "url": "https://www.reformhq.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "increase in processing capacity",
+    "url": "https://www.reformhq.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Interlink reduced entry processing time by 75%+ using Reform. By automating document data extraction and proactively eliminating corrections, Interlink increased processing capacity more than 4x for higher-value compliance and advisory work.",
+    "url": "https://www.reformhq.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "CEO, President, Interlink Trade Services",
+    "url": "https://www.reformhq.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Pages processed simultaneously",
+    "url": "https://www.reformhq.com/case-studies/citta-brokerage-deploys-reform-to-accelerate-duty-drawback-turnaround",
+    "pass": 1
+   },
+   {
+    "quote": "The Problem: Processing Bottlenecks Threatened Revenue",
+    "url": "https://www.reformhq.com/case-studies/citta-brokerage-deploys-reform-to-accelerate-duty-drawback-turnaround",
+    "pass": 1
+   },
+   {
+    "quote": "For CITTA Brokerage, a customs brokerage focused exclusively on duty drawback, speed isn’t just a metric—it’s money. Duty drawback allows companies to recover 99% of duties paid on imported goods, but with a strict five-year lookback window, time can be quite an obstacle. Every delay in processing historical data means potential refunds “age out” and are lost forever.",
+    "url": "https://www.reformhq.com/case-studies/citta-brokerage-deploys-reform-to-accelerate-duty-drawback-turnaround",
+    "pass": 1
+   },
+   {
+    "quote": "“The input documents are not always normalized,” explains Jerry Cunningham, Process Improvement Manager at CITTA. “Plus, there’s an extensive amount of post-extraction work required to get the output we need. It was our biggest bottleneck.”",
+    "url": "https://www.reformhq.com/case-studies/citta-brokerage-deploys-reform-to-accelerate-duty-drawback-turnaround",
+    "pass": 1
+   },
+   {
+    "quote": "CITTA needed more than a super-charged document processing tool, they needed an AI partner that could handle the nuance of customs data. Reform collaborated directly with Jerry and the team at CITTA to configure automations that could handle the logic of their complex import processing.",
+    "url": "https://www.reformhq.com/case-studies/citta-brokerage-deploys-reform-to-accelerate-duty-drawback-turnaround",
+    "pass": 1
+   },
+   {
+    "quote": "with Reform, compared to a week or more of manual setup and training.",
+    "url": "https://www.reformhq.com/case-studies/citta-brokerage-deploys-reform-to-accelerate-duty-drawback-turnaround",
+    "pass": 1
+   },
+   {
+    "quote": "The system now processes",
+    "url": "https://www.reformhq.com/case-studies/citta-brokerage-deploys-reform-to-accelerate-duty-drawback-turnaround",
+    "pass": 1
+   },
+   {
+    "quote": "Client data validation is now completed in days instead of weeks. “That faster feedback on completeness has made onboarding smoother,” notes Jerry. “The bottleneck of processing documents is pretty much negated thanks to Reform.”",
+    "url": "https://www.reformhq.com/case-studies/citta-brokerage-deploys-reform-to-accelerate-duty-drawback-turnaround",
+    "pass": 1
+   },
+   {
+    "quote": "- Jerry Cunningham, Process Improvement Manager at CITTA Brokerage",
+    "url": "https://www.reformhq.com/case-studies/citta-brokerage-deploys-reform-to-accelerate-duty-drawback-turnaround",
+    "pass": 1
+   },
+   {
+    "quote": "\"Reform has become a true force multiplier for our business. The speed and accuracy the product delivers have fundamentally elevated how we serve our clients.”",
+    "url": "https://www.reformhq.com/case-studies/citta-brokerage-deploys-reform-to-accelerate-duty-drawback-turnaround",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "CargoTrans Breaks the Headcount Barrier in Customs Brokerage with Reform",
+    "url": "https://www.reformhq.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "are designed to automate the repetitive, simplify the complex, and bring real-time insights to every part of your business.",
+    "url": "https://www.reformhq.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "The Problem: Processing Bottlenecks Threatened Revenue",
+    "url": "https://www.reformhq.com/case-studies/citta-brokerage-deploys-reform-to-accelerate-duty-drawback-turnaround",
+    "pass": 1
+   },
+   {
+    "quote": "CargoTrans Breaks the Headcount Barrier in Customs Brokerage with Reform",
+    "url": "https://www.reformhq.com/case-studies/citta-brokerage-deploys-reform-to-accelerate-duty-drawback-turnaround",
+    "pass": 1
+   },
+   {
+    "quote": "CargoTrans Breaks the Headcount Barrier in Customs Brokerage with Reform",
+    "url": "https://www.reformhq.com/case-studies/joffroy-global-automates-customs-and-forwarding-with-reform",
+    "pass": 1
+   },
+   {
+    "quote": "CargoTrans Breaks the Headcount Barrier in Customs Brokerage with Reform",
+    "url": "https://www.reformhq.com/case-studies/frederic-schad-deploys-reform-to-improve-operational-efficiency",
+    "pass": 1
+   },
+   {
+    "quote": "Customs Direct, a US customs broker, is using Reform to streamline customs clearance processing, capture previously missed revenue, and enhance scalability without increasing headcount.",
+    "url": "https://www.reformhq.com/case-studies/customs-direct-increases-clearance-throughput-with-reform",
+    "pass": 1
+   },
+   {
+    "quote": "Customs Direct plans to expand its use of Reform into additional areas and the company is confident that Reform will continue to be a vital part of their strategy to scale operations while keeping accuracy and compliance at high levels.",
+    "url": "https://www.reformhq.com/case-studies/customs-direct-increases-clearance-throughput-with-reform",
+    "pass": 1
+   },
+   {
+    "quote": "CargoTrans Breaks the Headcount Barrier in Customs Brokerage with Reform",
+    "url": "https://www.reformhq.com/case-studies/customs-direct-increases-clearance-throughput-with-reform",
+    "pass": 1
+   },
+   {
+    "quote": "That user focus starts with Reform’s product interface. Document ingestion only needs a plain language description that outlines all the relevant data elements; regardless of the document length or format. This simplicity is what allows non-technical employees to define business logic without the need for coding skills.",
+    "url": "https://www.reformhq.com/case-studies/kce-logistics-automates-accounts-payable-with-reform",
+    "pass": 1
+   },
+   {
+    "quote": "CargoTrans Breaks the Headcount Barrier in Customs Brokerage with Reform",
+    "url": "https://www.reformhq.com/case-studies/kce-logistics-automates-accounts-payable-with-reform",
+    "pass": 1
+   },
+   {
+    "quote": "Today, the longest part of the process is often simply waiting a couple of minutes for Reform to read and structure the documents, after which the specialist audits and approves before transmission to ABI.",
+    "url": "https://www.reformhq.com/case-studies/interlink-accelerates-customs-entry-processing-amidst-regulatory-uncertainty",
+    "pass": 1
+   },
+   {
+    "quote": "CargoTrans Breaks the Headcount Barrier in Customs Brokerage with Reform",
+    "url": "https://www.reformhq.com/case-studies/interlink-accelerates-customs-entry-processing-amidst-regulatory-uncertainty",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study | Cargotrans Breaks the Headcount Barrier in Customs Brokerage with Reform",
+    "url": "https://www.reformhq.com/case-studies/cargotrans-breaks-the-headcount-barrier-in-customs-brokerage-with-reform",
+    "pass": 1
+   },
+   {
+    "quote": "CargoTrans Breaks the Headcount Barrier in Customs Brokerage with Reform",
+    "url": "https://www.reformhq.com/case-studies/cargotrans-breaks-the-headcount-barrier-in-customs-brokerage-with-reform",
+    "pass": 1
+   },
+   {
+    "quote": "By deploying Reform, Cargotrans didn’t just improve efficiency, they changed the economics. For the first time, growth was no longer tied to hiring, fundamentally shifting unit economics so revenue can scale without a corresponding increase in cost.",
+    "url": "https://www.reformhq.com/case-studies/cargotrans-breaks-the-headcount-barrier-in-customs-brokerage-with-reform",
+    "pass": 1
+   },
+   {
+    "quote": "With automation handling document processing, Cargotrans can absorb significantly more volume without adding staff. Existing teams handle higher throughput, reducing cost per entry, accelerating billing cycles, and improving margins as revenue grows faster than costs.",
+    "url": "https://www.reformhq.com/case-studies/cargotrans-breaks-the-headcount-barrier-in-customs-brokerage-with-reform",
+    "pass": 1
+   },
+   {
+    "quote": "Reform Revenue 2024: $1M Est.",
+    "url": "https://getlatka.com/companies/reformhq.com",
+    "pass": 3
+   },
+   {
+    "quote": "Reform has not published its revenue. GetLatka estimates it at about $1M a year (June 2024).",
+    "url": "https://getlatka.com/companies/reformhq.com",
+    "pass": 3
+   },
+   {
+    "quote": "Reform CEO, founders & employees",
+    "url": "https://getlatka.com/companies/reformhq.com",
+    "pass": 3
+   },
+   {
+    "quote": "Saif Abuhashish founded Reform in 2023 and runs it as CEO. Reform had 3–5 employees (June 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/reformhq.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is Reform's revenue?",
+    "url": "https://getlatka.com/companies/reformhq.com",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Reform's revenue at about",
+    "url": "https://getlatka.com/companies/reformhq.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Reform have?",
+    "url": "https://getlatka.com/companies/reformhq.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/reformhq.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/reformhq.com",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Case Study | CITTA Brokerage Accelerates Duty Drawback with Reform",
+    "url": "https://www.reformhq.com/case-studies/citta-brokerage-deploys-reform-to-accelerate-duty-drawback-turnaround",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study | Joffroy Global Automates Customs & Forwarding",
+    "url": "https://www.reformhq.com/case-studies/joffroy-global-automates-customs-and-forwarding-with-reform",
+    "pass": 1
+   },
+   {
+    "quote": "were connected directly with Joffroy’s internal warehouse management and customs systems.",
+    "url": "https://www.reformhq.com/case-studies/joffroy-global-automates-customs-and-forwarding-with-reform",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study | Frederic Schad Improves Efficiency with Reform",
+    "url": "https://www.reformhq.com/case-studies/frederic-schad-deploys-reform-to-improve-operational-efficiency",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study | KCE Logistics Saves Labor Costs with Reform Automation",
+    "url": "https://www.reformhq.com/case-studies/kce-logistics-automates-accounts-payable-with-reform",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study | Interlink Accelerates Customs Entry Processing Amidst Regulatory Uncertainty",
+    "url": "https://www.reformhq.com/case-studies/interlink-accelerates-customs-entry-processing-amidst-regulatory-uncertainty",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study | Cargotrans Breaks the Headcount Barrier in Customs Brokerage with Reform",
+    "url": "https://www.reformhq.com/case-studies/cargotrans-breaks-the-headcount-barrier-in-customs-brokerage-with-reform",
+    "pass": 1
+   },
+   {
+    "quote": "Non-Technical Operators",
+    "url": "https://creati.ai/ai-tools/reform/",
+    "pass": 3
+   },
+   {
+    "quote": "Can non-technical operators configure workflows in Reform?",
+    "url": "https://creati.ai/ai-tools/reform/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "According to Young, the first pain point they turned to Reform for help with was their accounts payable (AP) process. It was totally manual and relied heavily on individual follow-ups across (often unnecessarily) involved teams. Invoices were handled via email-based exchanges with Operations, followed by manual data entry and posting.",
+    "url": "https://www.reformhq.com/case-studies/kce-logistics-automates-accounts-payable-with-reform",
+    "pass": 1
+   },
+   {
+    "quote": "A significant portion of each day was spent toggling between emails, invoices, packing lists, BOLs, spreadsheets, and ABI screens, cross-checking details to ensure everything matched before submission. That production workload dominated the day and limited the time available for structured auditing, proactive compliance guidance, and client consulting.",
+    "url": "https://www.reformhq.com/case-studies/interlink-accelerates-customs-entry-processing-amidst-regulatory-uncertainty",
+    "pass": 1
+   },
+   {
+    "quote": "For Cargotrans, demand for customs brokerage was accelerating, but their workflow wasn’t built to scale with it. Every shipment required brokers to manually review commercial invoices, packing lists, bills of lading, and customer emails, then key that data into CargoWise. While manageable at lower volumes, this process became a bottleneck as tariff complexity increased and shipment volume grew.",
+    "url": "https://www.reformhq.com/case-studies/cargotrans-breaks-the-headcount-barrier-in-customs-brokerage-with-reform",
+    "pass": 1
+   },
+   {
+    "quote": "Ingests full shipment packets (emails, invoices, packing lists, BOLs)",
+    "url": "https://www.reformhq.com/case-studies/cargotrans-breaks-the-headcount-barrier-in-customs-brokerage-with-reform",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Case Studies | Reform Success Stories - reformhq.com — Discover real-world success stories showing how Reform’s AI automation boosts efficiency for companies in the most critical industries.",
+    "url": "https://www.reformhq.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "ReformHQ: AI-Powered Logistics Document Automation | Creati.ai — Jun 16, 2026 · Reform automates data capture from logistics documents like invoices and bills of lading, integrating seamlessly with any TMS for improved efficiency.",
+    "url": "https://creati.ai/ai-tools/reform/",
+    "pass": 3
+   },
+   {
+    "quote": "REFORM JAPAN, INC. Company Profile | KITA-KU, TOKYO ...AI for Customs Brokers | Reform - reformhq.comPricing | AI Agents for High-Stakes Work - reformhq.comCase Studies | Reform Success Stories - reformhq.com — Find company research, competitor information, contact details & financial data for REFORM JAPAN, INC. of KITA-KU, TOKYO. Get the latest business insights from Dun & Bradstreet. Automate cu",
+    "url": "https://www.dnb.com/business-directory/company-profiles.reform_japan_inc.7bcdb29c1943508e50db3bf25c2146ef.html",
+    "pass": 3
+   },
+   {
+    "quote": "About Reform | AI Agents for High-Stakes Work - reformhq.com — Learn how enterprises use Reform to build agents that streamline some of their most high-stakes work.",
+    "url": "https://www.reformhq.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "AI for Customs Brokers | Reform - reformhq.com — Automate customs entries with AI. Turn commercial invoices and packing lists into ABI/ACE-ready filings in minutes, and allow your team to focus on exceptions.",
+    "url": "https://www.reformhq.com/customs-brokers",
+    "pass": 3
+   },
+   {
+    "quote": "Pricing | AI Agents for High-Stakes Work - reformhq.com — Explore flexible pricing plans for Reform’s AI agents tailored to your business.",
+    "url": "https://www.reformhq.com/pricing",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "ReformHQ (@ReformHQTeam) / X 0 followers · 0 following. Joined Nov 2012. See the latest conversations with @ReformHQTeam",
+    "url": "https://x.com/ReformHQTeam",
+    "pass": 3
+   },
+   {
+    "quote": "Replies by ReformHQ (@ReformHQTeam) / X 0 followers · 0 following. Joined Nov 2012. See the latest conversations with @ReformHQTeam",
+    "url": "https://x.com/ReformHQTeam/with_replies",
+    "pass": 3
+   },
+   {
+    "quote": "HealthReform (@HealthReformHQ) / Posts / X HealthReform (@HealthReformHQ) - Posts - The Western Health Reform Institute BRINGING YOU HEALTH TRAINING THROUGH THE BIBLE AN... | X (formerly Twitter)",
+    "url": "https://x.com/HealthReformHQ",
+    "pass": 3
+   },
+   {
+    "quote": "The Raven on X: \"@Khaledhzakariah @RupertLowe10 You come off ... @Khaledhzakariah @RupertLowe10 You come off as unhinged when you make posts like that. This is not a game, and you should respect those of us who consider this our home and who wish to treasure it. ReformHQ's counter offer is childish & is meant to be rejected. It is meant to demonize Charlie and fool voters",
+    "url": "https://x.com/ABritishCorvid/status/2086733804773818564",
+    "pass": 3
+   },
+   {
+    "quote": "omar (@abuhasho) / Posts / X Dec 14, 2021 · . @abuhasho, @_pradhit, and Saif are building reformhq.com to help the freight industry easily and accurately process shipping documents by automating workflows like invoice intake & customs clearance filing at any scale.",
+    "url": "https://x.com/abuhasho",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "William@reformhq Jobs in United States (11,000+ Open Roles ... Today's top 11,000+ William@reformhq jobs in United States. Leverage your professional network, and get hired. New William@reformhq jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/william@reformhq-jobs",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.reformhq.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reformhq.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reformhq.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reformhq.com/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reformhq.com/case-studies/citta-brokerage-deploys-reform-to-accelerate-duty-drawback-turnaround",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reformhq.com/case-studies/joffroy-global-automates-customs-and-forwarding-with-reform",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reformhq.com/case-studies/frederic-schad-deploys-reform-to-improve-operational-efficiency",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reformhq.com/case-studies/customs-direct-increases-clearance-throughput-with-reform",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reformhq.com/case-studies/kce-logistics-automates-accounts-payable-with-reform",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reformhq.com/case-studies/interlink-accelerates-customs-entry-processing-amidst-regulatory-uncertainty",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reformhq.com/case-studies/cargotrans-breaks-the-headcount-barrier-in-customs-brokerage-with-reform",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.firstcvc.jp/global/reformhq.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.proofpoint.com/jp/blog/cyberthreats/dmarc-adoption-industry-japan-us-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://creati.ai/ai-tools/reform/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reformjapan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.reform_japan_inc.7bcdb29c1943508e50db3bf25c2146ef.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/reform-digital/case-study/offroad-industries-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.datatobiz.com/case-studies/revamping-operations-in-manufacturing-firm/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/reformhq.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.extruct.ai/hub/reformhq-com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/588786-94",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/reform-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ReformHQTeam",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ReformHQTeam/with_replies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/HealthReformHQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ABritishCorvid/status/2086733804773818564",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/william@reformhq-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ReformHQTeam",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ReformHQTeam/with_replies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/abuhasho",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Reformhq 日本 導入",
+   "results": [
+    "https://www.reformhq.com/case-studies",
+    "https://www.reformhq.com/",
+    "https://en.firstcvc.jp/global/reformhq.com",
+    "https://www.proofpoint.com/jp/blog/cyberthreats/dmarc-adoption-industry-japan-us-2026",
+    "https://suitup.jp/blog/14614/",
+    "https://sheepdog.co.jp/erp/reforma-psa/",
+    "https://www.oro.com/reforma-psa/casestudy/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Reformhq 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://creati.ai/ai-tools/reform/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.reformhq.com/",
+    "https://www.reformhq.com/about",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Reformhq Japan",
+   "results": [
+    "https://www.reformjapan.com/",
+    "https://www.dnb.com/business-directory/company-profiles.reform_japan_inc.7bcdb29c1943508e50db3bf25c2146ef.html",
+    "https://www.reformhq.com/about",
+    "https://www.reformhq.com/customs-brokers",
+    "https://www.reformhq.com/pricing",
+    "https://www.reformhq.com/case-studies",
+    "https://www.reformhq.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Reformhq manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/reform-digital/case-study/offroad-industries-customer-case-study",
+    "https://www.datatobiz.com/case-studies/revamping-operations-in-manufacturing-firm/",
+    "https://www.reformhq.com/case-studies",
+    "https://www.reformhq.com/case-studies/citta-brokerage-deploys-reform-to-accelerate-duty-drawback-turnaround",
+    "https://presentofai.com/spotlight/reformhq.com",
+    "https://www.reformhq.com/",
+    "https://www.reformhq.com/case-studies/customs-direct-increases-clearance-throughput-with-reform"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Reformhq white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.spectrum.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Reformhq founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/reformhq.com",
+    "https://www.extruct.ai/hub/reformhq-com/",
+    "https://pitchbook.com/profiles/company/588786-94",
+    "https://prospeo.io/c/reform-revenue",
+    "https://tracxn.com/d/companies/reform/__ZbU-1NhgpIsD017EaRmKCmkQq5ZmbR_e2LyyKxgeNXw",
+    "https://fundediq.co/reform-reformhq-com-funding/",
+    "https://pitchbook.com/profiles/company/155798-92"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Reformhq",
+   "results": [
+    "https://note.com/winekabuki/n/nde698c446b6c?hl=en",
+    "https://note.com/fab_kanano",
+    "https://note.com/topic/language_learning",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/winracingclub",
+    "https://note.com/matsuda_mdfarm/n/n579f66efa982"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Reformhq",
+   "results": [
+    "https://x.com/ReformHQTeam",
+    "https://x.com/ReformHQTeam/with_replies",
+    "https://x.com/HealthReformHQ",
+    "https://x.com/ABritishCorvid/status/2086733804773818564",
+    "https://x.com/abuhasho",
+    "https://x.com/i/broadcasts/1BRJjmgwdapGw",
+    "https://x.com/ERP_HQ"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Reformhq",
+   "results": [
+    "https://www.linkedin.com/company/reformhq",
+    "https://www.linkedin.com/jobs/william@reformhq-jobs",
+    "https://www.linkedin.com/company/reformbeautyhq",
+    "https://www.linkedin.com/in/omarabuhashish",
+    "https://www.linkedin.com/jobs/reform-hq-jobs",
+    "https://www.linkedin.com/company/ad-reform",
+    "https://pe.linkedin.com/posts/reformhq_our-ceo-and-co-founder-omar-abuhashish-joined-activity-7322997086277292033-Zkp5"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Reformhq",
+   "results": [
+    "https://www.facebook.com/ReformHQ/videos/the-new-reform-fitness-hq-is-here-our-roots-are-stronger-than-ever-the-same-trai/1118899760786358/",
+    "https://www.facebook.com/ReformHQ/posts/open-weekend-at-reform-fitness-hqwere-opening-our-doors-for-two-days-packed-with/1911727189721917/",
+    "https://www.facebook.com/ReformHQ/",
+    "https://www.facebook.com/ReformFitnessHQ/",
+    "https://www.facebook.com/RFFCMalta/",
+    "https://www.facebook.com/ReformHQ/videos/4-days-piece-by-piece-the-new-reform-is-taking-shapeyouve-seen-the-parts-on-mond/2163480597575370/",
+    "https://www.facebook.com/ReformHQ/posts/-holiday-mode-on-training-mode-still-onto-help-you-plan-ahead-here-are-our-openi/1929421891285780/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Reformhq note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://www.reformhq.com/about",
+    "https://note.com/koala_president/all",
+    "https://note.com/koala_president",
+    "https://www.reformhq.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Reformhq X 投稿",
+   "results": [
+    "https://x.com/ReformHQTeam",
+    "https://x.com/ReformHQTeam/with_replies",
+    "https://x.com/abuhasho",
+    "https://www.reformhq.com/",
+    "https://x.com/ReformHubUK",
+    "https://x.com/reform_hq",
+    "https://x.com/reformparty_uk"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

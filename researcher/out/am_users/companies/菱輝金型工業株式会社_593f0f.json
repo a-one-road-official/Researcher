@@ -1,0 +1,885 @@
+{
+ "name": "菱輝金型工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:単品",
+ "researched_at": "2026-12-01T04:55:57.764662+00:00",
+ "official_url": "http://www.ryoki.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社工場　　愛知県一宮市多加木 2-8-21 稲沢工場　　愛知県稲沢市赤池広畑町 1 関東営業所　栃木県宇都宮市江曽島町 1462-5",
+    "url": "https://www.ryoki.co.jp/company-profile/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "航空機部品事業 航空宇宙治具工具事業 受託測定･ツーリングMRO事業 産業機器部品事業",
+    "url": "https://www.ryoki.co.jp/company-profile/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　原 康裕",
+    "url": "https://www.ryoki.co.jp/company-profile/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "さまざまな加工ニーズに対応する設備環境や、当社が保有する各種設備のラインナップ・特長についてご紹介します",
+    "url": "https://www.ryoki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "菱輝金型工業の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2045056/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(6)",
+    "url": "https://mono.ipros.com/company/detail/2045056/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■3D形状製品は幅広いデータフォーマットに対応可能",
+    "url": "https://mono.ipros.com/company/detail/2045056/category/",
+    "pass": 3
+   },
+   {
+    "quote": "、製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/ryoki/company",
+    "pass": 3
+   },
+   {
+    "quote": "菱輝金型工業株式会社の製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/ryoki/company",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "菱輝グローバルツーリング株式会社｜航空・産業分野を支える精密加工技術",
+    "url": "https://www.ryoki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙分野の治工具の設計・製作を主力に、産業機器部品など幅広い分野でのモノづくりを展開",
+    "url": "https://www.ryoki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「菱輝金型工業」から「菱輝グローバルツーリング」へ",
+    "url": "https://www.ryoki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "事業領域 | 菱輝グローバルツーリング株式会社｜航空・産業分野を支える精密加工技術",
+    "url": "https://www.ryoki.co.jp/business-domain/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙で培った技術は、受託測定、ツーリングMRO、そして産業機器へと展開し、",
+    "url": "https://www.ryoki.co.jp/business-domain/",
+    "pass": 1
+   },
+   {
+    "quote": "巨大な航空機の生産に欠かせない、組立・成形・穴開け・板金などの各種治工具を設計・製作",
+    "url": "https://www.ryoki.co.jp/business-domain/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミからCFRP（炭素繊維複合材）への機体構造転換にもいち早く適応し、特にインバー（invar/低熱膨張合金）製CFRP成形治具では国内トップシェアを誇り、世界トップレベルの技術力を確立しています",
+    "url": "https://www.ryoki.co.jp/business-domain/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度・大型対応の治工具は国内外の航空機メーカーから高い評価を得ており、極めて厳しい基準をクリアし続けている事実が、世界に通用する品質の証です",
+    "url": "https://www.ryoki.co.jp/business-domain/",
+    "pass": 1
+   },
+   {
+    "quote": "厳格な品質管理体制のもと、数十万点に及ぶ航空機部品の中でも骨幹を担う機体構造部品を量産",
+    "url": "https://www.ryoki.co.jp/business-domain/",
+    "pass": 1
+   },
+   {
+    "quote": "民間航空機をはじめ、商用ロケット向け部品の加工にも対応しています",
+    "url": "https://www.ryoki.co.jp/business-domain/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙産業向けのJISQ9100認証も取得しています",
+    "url": "https://www.ryoki.co.jp/business-domain/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度化が加速する航空機部品分野において、技術開発を強化し、構造部品を中心とした高品質な部品を安定供給していきます",
+    "url": "https://www.ryoki.co.jp/business-domain/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙分野で培った測定技術を活かし、社外向けに受託測定サービスを展開",
+    "url": "https://www.ryoki.co.jp/business-domain/",
+    "pass": 1
+   },
+   {
+    "quote": "ロケット機体や発射設備など持ち出しができない大型設備の高精度測定に対応します",
+    "url": "https://www.ryoki.co.jp/business-domain/",
+    "pass": 1
+   },
+   {
+    "quote": "宇宙・航空をはじめ、自動車産業や研究機関にも対応し、今後はエネルギー分野への領域拡大も目指しています",
+    "url": "https://www.ryoki.co.jp/business-domain/",
+    "pass": 1
+   },
+   {
+    "quote": "ツーリングMROでは、航空宇宙向け金型・治工具のメンテナンス・修理・オーバーホールを実施",
+    "url": "https://www.ryoki.co.jp/business-domain/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車・航空宇宙産業で培った技術を活かし、レーザー加工機向け部品、高速道路橋梁の免震支承、鉄道車両部品、核融合分野など社会インフラを支える部品製造を手がけています",
+    "url": "https://www.ryoki.co.jp/business-domain/",
+    "pass": 1
+   },
+   {
+    "quote": "設備紹介 | 菱輝グローバルツーリング株式会社｜航空・産業分野を支える精密加工技術",
+    "url": "https://www.ryoki.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "会社情報 | 菱輝グローバルツーリング株式会社｜航空・産業分野を支える精密加工技術",
+    "url": "https://www.ryoki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 | 菱輝グローバルツーリング株式会社｜航空・産業分野を支える精密加工技術",
+    "url": "https://www.ryoki.co.jp/company-profile/",
+    "pass": 1
+   },
+   {
+    "quote": "金型部を分離し、愛知県一宮市に菱輝金型工業株式会社を設立",
+    "url": "https://www.ryoki.co.jp/company-profile/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙産業へ参入 航空機部品及び治工具の製造開始",
+    "url": "https://www.ryoki.co.jp/company-profile/",
+    "pass": 1
+   },
+   {
+    "quote": "航空機部品製造事業拡大により、同時5軸マシニングセンターを2台増設",
+    "url": "https://www.ryoki.co.jp/company-profile/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙向け治工具の仕上・測定工場を愛知県稲沢市に建設",
+    "url": "https://www.ryoki.co.jp/company-profile/",
+    "pass": 1
+   },
+   {
+    "quote": "民間航空機向けの炭素繊維複合材成形型を重工各社へ供給開始",
+    "url": "https://www.ryoki.co.jp/company-profile/",
+    "pass": 1
+   },
+   {
+    "quote": "菱輝金型工業株式会社を存続会社として有限会社原鉄工所を吸収合併",
+    "url": "https://www.ryoki.co.jp/company-profile/",
+    "pass": 1
+   },
+   {
+    "quote": "稲沢工場に産業機械部品向け自動溶接ロボット導入",
+    "url": "https://www.ryoki.co.jp/company-profile/",
+    "pass": 1
+   },
+   {
+    "quote": "菱輝金型工業の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2045056/category/",
+    "pass": 3
+   },
+   {
+    "quote": "測定対象物の輸送が不要！約70mの大きさまで測定可能！航空宇宙での実績がある三次元レーザー出張測定サービス！",
+    "url": "https://mono.ipros.com/company/detail/2045056/category/",
+    "pass": 3
+   },
+   {
+    "quote": "菱輝金型工業では、三次元レーザー測定機で、高度な精度保証が必要な",
+    "url": "https://mono.ipros.com/company/detail/2045056/category/",
+    "pass": 3
+   },
+   {
+    "quote": "研究機関や航空宇宙機器、原子力機器などの出張測定を行っています",
+    "url": "https://mono.ipros.com/company/detail/2045056/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■航空宇宙機器、自動車生産ラインなど精度が求められる現場で",
+    "url": "https://mono.ipros.com/company/detail/2045056/category/",
+    "pass": 3
+   },
+   {
+    "quote": "菱輝金型工業株式会社は1954年に自動車用プレス金型の製造を目的に設立され、現在では航空宇宙用治工具を中心に事業活動を行っています",
+    "url": "https://mono.ipros.com/company/detail/2045056/category/",
+    "pass": 3
+   },
+   {
+    "quote": "特にボーイング787向けにおいては国内重工メーカーヘ主要部品となる胴体・中央翼等の積層成形型・接着成形型を供給しており、菱輝金型工業株式会社の技術・品質は国内のみならず海外でも高い評価を得ています",
+    "url": "https://mono.ipros.com/company/detail/2045056/category/",
+    "pass": 3
+   },
+   {
+    "quote": "菱輝金型工業株式会社の製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/ryoki/company",
+    "pass": 3
+   },
+   {
+    "quote": "皆様からお問い合わせフォームにていただく個人情報は「氏名・住所・電話番号・メールアドレス」になり、菱輝金型工業株式会社(以下当法人と呼ぶ)が扱い、目的の範囲内でのみ利用します",
+    "url": "https://recruit.ryoki.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "9月には、航空・自動車向けの大型精密加工を手掛ける菱輝金型工業と、ブランケット加工で連携",
+    "url": "https://note.com/maecheck/n/n7e81d2fbf129",
+    "pass": 3
+   },
+   {
+    "quote": "には、大型金属精密加工を手掛ける菱輝金型工業との協業により、最終実証装置「Helix HARUKA」向けの重要コンポーネント製作も進めています",
+    "url": "https://note.com/kigyo_navi/n/ndc4cf2f3c1d9",
+    "pass": 3
+   },
+   {
+    "quote": "Helical Fusion公式サイト・会社概要 Fusion公式採用ページ Fusion「シリーズB 1stクローズ約27億円」発表 DB「2026年4月 資金調達ランキング」 核融合技術・Helical Fusionに関する報道 1位はサカナAI、宇宙も好調 上半期スタートアップ調達ランキング」（2026年7月）",
+    "url": "https://note.com/kigyo_navi/n/ndc4cf2f3c1d9",
+    "pass": 3
+   },
+   {
+    "quote": "Helical Fusion（ヘリカルフュージョン）は2026年3月17日、愛知県の菱輝金型工業と協業し、最終実証装置「Helix HARUKA」向けの重要部品の試作を完了したと発表した",
+    "url": "https://note.com/fusion_watch/n/n4ec6ff87bbce",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.helicalfusion.com/post/フュージョンエネルギー実用化を進める-helical-fusion、大型金属精密加工の菱輝金型工業と協業、最終実証装置「helix-haruka」向け重要コンポーネントを完成）",
+    "url": "https://note.com/fusion_watch/n/n4ec6ff87bbce",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "アルミからCFRP（炭素繊維複合材）への機体構造転換にもいち早く適応し、特にインバー（invar/低熱膨張合金）製CFRP成形治具では国内トップシェアを誇り、世界トップレベルの技術力を確立しています",
+    "url": "https://www.ryoki.co.jp/business-domain/",
+    "pass": 1
+   },
+   {
+    "quote": "最新鋭の超高速加工設備と、複雑形状を高精度に仕上げる同時5軸加工技術を駆使し、アルミ製の大型部品からチタンなどの難削材まで幅広く対応",
+    "url": "https://www.ryoki.co.jp/business-domain/",
+    "pass": 1
+   },
+   {
+    "quote": "民間航空機向けの炭素繊維複合材成形型を重工各社へ供給開始",
+    "url": "https://www.ryoki.co.jp/company-profile/",
+    "pass": 1
+   },
+   {
+    "quote": "炭素繊維複合材成形用インバー&スチール成形型の製造",
+    "url": "https://mono.ipros.com/company/detail/2045056/category/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3次元CAM",
+    "url": "https://www.ryoki.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "CADCAM設備・門型マシニングセンター3台を導入",
+    "url": "https://www.ryoki.co.jp/company-profile/",
+    "pass": 1
+   },
+   {
+    "quote": "実際、Helical Fusion自身も現在、Helix Programの基盤の一つとして、幅広い技術分野を横断して「オーケストレーション」する能力を掲げている",
+    "url": "https://note.com/maecheck/n/n7e81d2fbf129",
+    "pass": 3
+   },
+   {
+    "quote": "同社が掲げている基幹計画が、**「Helix Program（ヘリックス計画）」**です",
+    "url": "https://note.com/kigyo_navi/n/ndc4cf2f3c1d9",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "詳しくはお問い合わせ、またはカタログをダウンロードしてください",
+    "url": "https://mono.ipros.com/company/detail/2045056/category/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 菱輝グローバルツーリング株式会社",
+    "url": "https://recruit.ryoki.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "皆様からお問い合わせフォームにていただく個人情報は「氏名・住所・電話番号・メールアドレス」になり、菱輝金型工業株式会社(以下当法人と呼ぶ)が扱い、目的の範囲内でのみ利用します",
+    "url": "https://recruit.ryoki.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせいただいたご本人様から事前の同意・承諾を得ない限り、原則として個人情報を第三者に提供することはありません",
+    "url": "https://recruit.ryoki.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "菱輝金型工業の製品・サービス一覧｜イプロスものづくり — 菱輝金型工業では、三次元レーザー測定機で、高度な精度保証が必要な 研究機関や航空宇宙機器、原子力機器などの出張測定を行っています。 測定対象物にレーザーを照射し、レーザーの波長と角度より 被測定物の精度を計測します。",
+    "url": "https://mono.ipros.com/company/detail/2045056/category/",
+    "pass": 3
+   },
+   {
+    "quote": "菱輝金型工業株式会社 - 会社概要 — 企業プロフィール 企業名 菱輝金型工業株式会社 企業名かな りょうきかながたこうぎょう 住所 〒491-0837 愛知県一宮市多加木二丁目8番21 代表者名 原 輝道 ホームページ 菱輝金型工業株式会社のホームページ",
+    "url": "https://www.atengineer.com/pr/ryoki/company",
+    "pass": 3
+   },
+   {
+    "quote": "菱輝金型工業のカタログ一覧 | イプロスものづくり — 菱輝金型工業は、レーザートラッカー出張測定承ります。 大物加工でお困りでしたら ここしかない。 自動車産業：航空機産業：宇宙産業：新エネルギー産業、そして、新しい時代のニーズにチャレンジして行きたいと考えています。",
+    "url": "https://mono.ipros.com/company/detail/2045056/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "菱輝金型工業株式会社 | 加工会社ナビ — 菱輝金型工業株式会社の 概要 同社は、自動車、航空機、宇宙産業向けの大型・高精度機械加工を手がけています。 特に、大物プレス金型の設計製作、航空機本機部品の5軸加工、航空宇宙用治工具の設計製作に強みを持っています。",
+    "url": "https://eigyo-mfg.com/service/navi/company/M7THbIMh5Ish",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社明輝 - meiki web site株式会社明輝会社概要｜菱輝金型工業株式会社 — 会社概要 株式会社明輝 | 明輝は「納期正しい迅速精密金型」をコンセプトに、最新の設備と長い歴史で培ってきた技術を駆使し、小型精密金型から超大型金型までお客様のニーズを満たす鉄の芸術『金型』づくりに全力を尽くしています。 株式会社明輝 | 明輝は「納期正しい迅速精密金型」をコンセプトに、最新の設備と長い歴史で培ってきた技術を駆使し、小型精密金型から超大型金型までお客様のニーズを満たす鉄の芸術『金型』づくりに全力を尽くしています。 菱輝金型工業株式会社 愛知県一宮市多加木2-8-21 TEL：0586-71-6792",
+    "url": "https://www.meiki.co.jp/company/overview/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜菱輝金型工業株式会社 — 菱輝金型工業株式会社 愛知県一宮市多加木2-8-21 TEL：0586-71-6792",
+    "url": "https://www.kensetumap.com/company/308207/profile.php",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 菱輝金型工業 株式会社 愛知県 一宮市 — Jan 28, 2026 · 当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること その他、必要に応じて当社の定める入会に関する規約・規則に従うこと 第6条 (契約申込の承諾)",
+    "url": "https://ja.nc-net.or.jp/company/5534/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "菱輝金型工業株式会社 「飛び込んでいく精神」で自動車から航空機、核...航空機やロケットなどをつくる金型/治工具の設計・生産技術 | 菱輝グ...株式会社明輝 — Feb 18, 2026 · 自動車向けプレス金型の会社として創業。 自動車関係が売上の8割を占めた時代もあったが、金型の付加価値が認められにくく、価格低減要請の渦に巻き込まれることや、部品共通化による需要減少に危機感を抱き、徐々に新規事業分野を開拓。 当社は国内すべての航空機メーカーと取引があり、炭素繊維部品を成形する金型は国内で50％以上のシェアを占めています。 当社の技術は海外でも高く評価され、台湾・ベトナム・タイ・マレーシア・中国・韓国など海外メーカーにも金型を提供。 株式会社明輝 | 明輝は「納期正しい迅速精密金型」をコンセプトに、最新の設備と長い歴史で培ってきた技術を駆使し、小型精密金型から超大型金型までお客様のニー",
+    "url": "https://www.chubu.meti.go.jp/c31seizo/jirei/2025fy/case-02.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Helical Fusionは『核融合を研究する会社』から何に変わったのか Sep 22, 2026 · 9月には、航空・自動車向けの大型精密加工を手掛ける菱輝金型工業と、ブランケット加工で連携。 さらに富士電機とは、高温超伝導マグネット用電源装置の供給契約を結んでいる。",
+    "url": "https://note.com/maecheck/n/n7e81d2fbf129",
+    "pass": 3
+   },
+   {
+    "quote": "Helical Fusionとは？核融合発電の実用化を目指す日本発スタートアッ... Oct 22, 2021 · には、大型金属精密加工を手掛ける菱輝金型工業との協業により、最終実証装置「Helix HARUKA」向けの重要コンポーネント製作も進めています。 究者中心のプロジェクトに見えますが、実際に発電所をつくるためには、 超伝導 金属加工 素材 建設 電力 輸送",
+    "url": "https://note.com/kigyo_navi/n/ndc4cf2f3c1d9",
+    "pass": 3
+   },
+   {
+    "quote": "核融合ニュース（2026年3月21〜27日）｜核融合／ビジネスウォッチ Helical Fusion、Helix HARUKA向け重要部品の試作を完了 Helical Fusion（ヘリカルフュージョン）は2026年3月17日、愛知県の菱輝金型工業と協業し、最終実証装置「Helix HARUKA」向けの重要部品の試作を完了したと発表した。",
+    "url": "https://note.com/fusion_watch/n/n4ec6ff87bbce",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Helical Fusionは『核融合を研究する会社』から何に変わったのか｜最新動向まとめるマン",
+    "url": "https://note.com/maecheck/n/n7e81d2fbf129",
+    "pass": 3
+   },
+   {
+    "quote": "Helical Fusionは『核融合を研究する会社』から何に変わったのか",
+    "url": "https://note.com/maecheck/n/n7e81d2fbf129",
+    "pass": 3
+   },
+   {
+    "quote": "核融合スタートアップのニュースを追っていると、「○○億円を調達」「大手企業と提携」「2030年代に発電」といった言葉が並ぶ。",
+    "url": "https://note.com/maecheck/n/n7e81d2fbf129",
+    "pass": 3
+   },
+   {
+    "quote": "ただ、それだけを追っていても、その会社が実際にどこまで事業化へ進んでいるのかは意外と分かりにくい。",
+    "url": "https://note.com/maecheck/n/n7e81d2fbf129",
+    "pass": 3
+   },
+   {
+    "quote": "そこで今回は、核融合スタートアップのHelical Fusionについて、「技術の現在地」で収集しているMovementを時系列に並べてみた。",
+    "url": "https://note.com/maecheck/n/n7e81d2fbf129",
+    "pass": 3
+   },
+   {
+    "quote": "見えてきたのは、単なるニュース件数の増加ではない。",
+    "url": "https://note.com/maecheck/n/n7e81d2fbf129",
+    "pass": 3
+   },
+   {
+    "quote": "2025年ごろを境に、会社の動きの「種類」が変わっている。",
+    "url": "https://note.com/maecheck/n/n7e81d2fbf129",
+    "pass": 3
+   },
+   {
+    "quote": "研究成果を事業化するスタートアップから、材料、加工、電源、建設、電力需要家までを接続し、一つの発電システムとして成立させようとする会社へ。",
+    "url": "https://note.com/maecheck/n/n7e81d2fbf129",
+    "pass": 3
+   },
+   {
+    "quote": "Helical Fusionとは？核融合発電の実用化を目指す日本発スタートアップを解説｜注目企業ナビ｜ニュースで見つけた注目企業を深掘り",
+    "url": "https://note.com/kigyo_navi/n/ndc4cf2f3c1d9",
+    "pass": 3
+   },
+   {
+    "quote": "Helical Fusionとは？核融合発電の実用化を目指す日本発スタートアップを解説",
+    "url": "https://note.com/kigyo_navi/n/ndc4cf2f3c1d9",
+    "pass": 3
+   },
+   {
+    "quote": "注目企業ナビ｜ニュースで見つけた注目企業を深掘り",
+    "url": "https://note.com/kigyo_navi/n/ndc4cf2f3c1d9",
+    "pass": 3
+   },
+   {
+    "quote": "Helical Fusionは、日本で長年研究さ、核融合による発電の実用化を目指すスタートアップです。",
+    "url": "https://note.com/kigyo_navi/n/ndc4cf2f3c1d9",
+    "pass": 3
+   },
+   {
+    "quote": "2026年4月にはシリーズBラウンドの1stクローズで約27億円を調達。東京都の補助事業などを含めると、補助金・融資を含む累計調達額は約98億円に達しています。くる」とも表現される核融合発電。その実用化に挑むHelical Fusionとは、どのような会社なのでしょうか。",
+    "url": "https://note.com/kigyo_navi/n/ndc4cf2f3c1d9",
+    "pass": 3
+   },
+   {
+    "quote": "会社名：株式会社Helical Fusion",
+    "url": "https://note.com/kigyo_navi/n/ndc4cf2f3c1d9",
+    "pass": 3
+   },
+   {
+    "quote": "英文名：Helical Fusion Co., Ltd.",
+    "url": "https://note.com/kigyo_navi/n/ndc4cf2f3c1d9",
+    "pass": 3
+   },
+   {
+    "quote": "本店所在地：東京都中央区銀座1-12-4 N&E BLD. 6F",
+    "url": "https://note.com/kigyo_navi/n/ndc4cf2f3c1d9",
+    "pass": 3
+   },
+   {
+    "quote": "核融合ニュース（2026年3月21〜27日）｜核融合／ビジネスウォッチ",
+    "url": "https://note.com/fusion_watch/n/n4ec6ff87bbce",
+    "pass": 3
+   },
+   {
+    "quote": "核融合ニュース（2026年3月21〜27日）",
+    "url": "https://note.com/fusion_watch/n/n4ec6ff87bbce",
+    "pass": 3
+   },
+   {
+    "quote": "直近1週間（2026年3月21〜27日）に報じられた「核融合」の注目ニュースを紹介します。",
+    "url": "https://note.com/fusion_watch/n/n4ec6ff87bbce",
+    "pass": 3
+   },
+   {
+    "quote": "➀ OpenAI、核融合スタートアップHelionから大規模電力調達を交渉中",
+    "url": "https://note.com/fusion_watch/n/n4ec6ff87bbce",
+    "pass": 3
+   },
+   {
+    "quote": "OpenAIは、同社CEOのサム・アルトマン氏が出資する核融合スタートアップHelion Energyから電力を購入する交渉を進めていると報じられた。情報筋によれば、合意により2030年までに最大5GW、2035年までに最大50GWの電力供給が保証される見込みで、OpenAIは初期段階としてHelionの発電量の12.5%を確保する可能性がある。Helionはすでにマイクロソフトや鉄鋼メーカーNucorとの電力購入契約を締結しており、AIインフラの急拡大に伴う電力需要への対応として核融合発電の早期実現を目指している。",
+    "url": "https://note.com/fusion_watch/n/n4ec6ff87bbce",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.powermag.com/openai-in-talks-with-helion-to-secure-fusion-energy/）",
+    "url": "https://note.com/fusion_watch/n/n4ec6ff87bbce",
+    "pass": 3
+   },
+   {
+    "quote": "➁ Helical Fusion、Helix HARUKA向け重要部品の試作を完了",
+    "url": "https://note.com/fusion_watch/n/n4ec6ff87bbce",
+    "pass": 3
+   },
+   {
+    "quote": "Helical Fusion（ヘリカルフュージョン）は2026年3月17日、愛知県の菱輝金型工業と協業し、最終実証装置「Helix HARUKA」向けの重要部品の試作を完了したと発表した。今回完成したのはコイルケースパーツ10点と増殖ブランケットパーツ1点で、いずれも高精度な加工に成功した試作品である。本試作は愛知県の「Aichi Deeptech Launchpad」に採択され、約4,000万円の支援を受けて実施された。完成したコイルケースは岐阜県土岐市の核融合科学研究所敷地内での組立が計画されており、2030年代の核融合エネルギー商業化を目指す「ヘリックスプログラム」の重要マイルストーンとなる。",
+    "url": "https://note.com/fusion_watch/n/n4ec6ff87bbce",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "➁ Helical Fusion、Helix HARUKA向け重要部品の試作を完了",
+    "url": "https://note.com/fusion_watch/n/n4ec6ff87bbce",
+    "pass": 3
+   },
+   {
+    "quote": "Helical Fusion（ヘリカルフュージョン）は2026年3月17日、愛知県の菱輝金型工業と協業し、最終実証装置「Helix HARUKA」向けの重要部品の試作を完了したと発表した",
+    "url": "https://note.com/fusion_watch/n/n4ec6ff87bbce",
+    "pass": 3
+   },
+   {
+    "quote": "今回完成したのはコイルケースパーツ10点と増殖ブランケットパーツ1点で、いずれも高精度な加工に成功した試作品である",
+    "url": "https://note.com/fusion_watch/n/n4ec6ff87bbce",
+    "pass": 3
+   },
+   {
+    "quote": "本試作は愛知県の「Aichi Deeptech Launchpad」に採択され、約4,000万円の支援を受けて実施された",
+    "url": "https://note.com/fusion_watch/n/n4ec6ff87bbce",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "#菱輝金型工業 - Search / X See posts about #菱輝金型工業 on X. See what people are saying and join the conversation.",
+    "url": "https://x.com/hashtag/菱輝金型工業",
+    "pass": 3
+   },
+   {
+    "quote": "中野正康 (なかの まさやす) 一宮市長 on X: \"トップクラスの技術をも... トップクラスの技術をもつ市内の菱輝金型工業㈱さんが核融合発電「コイルケース」を完成！ させて、ヘリカルフュージョン社の田口CEOが一宮市で記者会見を行った、というニュース。 市内の企業、活躍してます！",
+    "url": "https://x.com/MassaNakano/status/2034235743850405909",
+    "pass": 3
+   },
+   {
+    "quote": "7/15 (水)放映のテレビ東京「ワールドビジネスサテライト」 (WBS）で... 協力企業の様子もご覧ください。 #ヘリカル方式 #核融合 #戦略17項目 #地域創生 #ものづくり #スギノマシン #菱輝金型工業 見逃し配信はこちらのサイトよりご覧になれます。 Tver： x.gd/2ZyXJ テレ東BIZ： x.gd/03HGH 💬1 🔄1 🤍1 📊72 📎",
+    "url": "https://x.com/HelicalFusionJP/status/2077608174904127625",
+    "pass": 3
+   },
+   {
+    "quote": "7/15 (水)放映のテレビ東京「ワールドビジネスサテライト」 (WBS）で... 協力企業の様子もご覧ください。 #ヘリカル方式 #核融合 #戦略17項目 #地域創生 #ものづくり #スギノマシン #菱輝金型工業 見逃し配信はこちらのサイトよりご覧になれます。 Tver： x.gd/2ZyXJ テレ東BIZ： x.gd/03HGH 💬0 🔄0 🤍1 📊35 📎",
+    "url": "https://x.com/HelicalFusionJP/status/2077602652746313811",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "D Hara - 菱輝金型工業株式会社 | LinkedIn 菱輝金型工業株式会社 · 菱輝金型工業株式会社で営業を担当しています。 当社は14m級の大型5軸加工設備を活かし、航空宇宙や産業機械向けの大物加工を得意としています。",
+    "url": "https://jp.linkedin.com/in/d-hara-aa6a1a342",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "菱輝金型工業 - Facebook 菱輝金型工業",
+    "url": "https://www.facebook.com/菱輝金型工業-618554331564590/",
+    "pass": 3
+   },
+   {
+    "quote": "菱輝金型工業株式会社 - Facebook 菱輝金型工業株式会社",
+    "url": "https://www.facebook.com/菱輝金型工業株式会社-531194186896641/",
+    "pass": 3
+   },
+   {
+    "quote": "Helical Fusion - 自動車や航空部品切削の老舗... | Facebook Sep 11, 2025 · 🤝自動車や航空部品切削の老舗 菱輝金型工業と、核融合炉の基幹部品ブランケットの 加工に向けた事業連携を発表しました 昨日9月11日、愛知県一宮市の菱輝金型工業さんの本 工場にて、業務提携の発表記者会見を行いました。",
+    "url": "https://www.facebook.com/helicalfusion/posts/自動車や航空部品切削の老舗-菱輝金型工業と核融合炉の基幹部品ブランケットの加工に向けた事業連携を発表しました昨日9月11日愛知県一宮市の菱輝金型工業さんの本工場/122247859286080682/",
+    "pass": 3
+   },
+   {
+    "quote": "Helical Fusion - 2025年 ご報告と御礼 今年はHelical... | Facebook Dec 28, 2025 · ・菱輝金型工業株式会社と、ブランケットの加工に向 けた事業連携開始を発表 12月 株式会社アオキスーパーと、日本初のフュージョンエ ネルギーによる電力売買契約を締結 🌟愛知、福岡、沖縄でパートナリングイベントを開催 🏢Company 2月",
+    "url": "https://www.facebook.com/helicalfusion/posts/-2025年-ご報告と御礼-今年はhelical-fusionにとってこれまで以上に多くの挑戦と前進があった１年でした年の瀬に少しだけ私たちの歩みを振り返らせて/122261847338080682/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ryoki.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ryoki.co.jp/business-domain/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ryoki.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ryoki.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ryoki.co.jp/company-profile/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.ryoki.co.jp/wp_dxw4/wp-content/themes/ryoki/images/company/company-profile@2x.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2045056/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.miyoshi-mf.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/ryoki/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eigyo-mfg.com/service/navi/company/M7THbIMh5Ish",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/5534/inquiry/input/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://recruit.ryoki.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/maecheck/n/n7e81d2fbf129",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kigyo_navi/n/ndc4cf2f3c1d9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/fusion_watch/n/n4ec6ff87bbce",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hashtag/菱輝金型工業",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/MassaNakano/status/2034235743850405909",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/HelicalFusionJP/status/2077608174904127625",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/HelicalFusionJP/status/2077602652746313811",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/d-hara-aa6a1a342",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/菱輝金型工業-618554331564590/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/菱輝金型工業株式会社-531194186896641/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/helicalfusion/posts/自動車や航空部品切削の老舗-菱輝金型工業と核融合炉の基幹部品ブランケットの加工に向けた事業連携を発表しました昨日9月11日愛知県一宮市の菱輝金型工業さんの本工場/122247859286080682/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/helicalfusion/posts/-2025年-ご報告と御礼-今年はhelical-fusionにとってこれまで以上に多くの挑戦と前進があった１年でした年の瀬に少しだけ私たちの歩みを振り返らせて/122261847338080682/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/菱輝金型工業",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "菱輝金型工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/2045056/category/",
+    "https://www.miyoshi-mf.co.jp/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.atengineer.com/pr/ryoki/company",
+    "https://mono.ipros.com/company/detail/2045056/catalog/",
+    "https://www.ryoki.co.jp/news-release/news-release-679/",
+    "https://www.ryoki.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "菱輝金型工業 会社概要 事業内容",
+   "results": [
+    "https://www.ryoki.co.jp/company-profile/",
+    "https://www.atengineer.com/pr/ryoki/company",
+    "https://eigyo-mfg.com/service/navi/company/M7THbIMh5Ish",
+    "https://www.meiki.co.jp/company/overview/",
+    "https://www.kensetumap.com/company/308207/profile.php",
+    "https://www.ryoki.co.jp/",
+    "https://www.meiki.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "菱輝金型工業 お問い合わせ メール",
+   "results": [
+    "https://www.ryoki.co.jp/contact/",
+    "https://ja.nc-net.or.jp/company/5534/inquiry/input/",
+    "https://recruit.ryoki.co.jp/contact/",
+    "https://www.chubu.meti.go.jp/c31seizo/jirei/2025fy/case-02.html",
+    "https://www.ryoki.co.jp/",
+    "https://recruit.ryoki.co.jp/requirement/r3291/",
+    "https://www.meiki.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 菱輝金型工業",
+   "results": [
+    "https://note.com/",
+    "https://note.com/maecheck/n/n7e81d2fbf129",
+    "https://note.com/kigyo_navi/n/ndc4cf2f3c1d9",
+    "https://note.com/fusion_watch/n/n4ec6ff87bbce",
+    "https://note.com/kyoto_gonchan/n/n041518d635bd",
+    "https://note.com/fusion_watch/n/n4ec6ff87bbce?hl=en",
+    "https://note.com/cgbeginner/n/n5856d402f125"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 菱輝金型工業",
+   "results": [
+    "https://x.com/hashtag/菱輝金型工業",
+    "https://x.com/MassaNakano/status/2034235743850405909",
+    "https://x.com/HelicalFusionJP/status/2077608174904127625",
+    "https://x.com/HelicalFusionJP/status/2077602652746313811",
+    "https://x.com/PRTIMES_BIZ/status/2033802573229244658",
+    "https://x.com/Nathan9983/status/2040963125852459056",
+    "https://x.com/MassaNakano/status/2029523027298578616"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 菱輝金型工業",
+   "results": [
+    "https://jp.linkedin.com/in/d-hara-aa6a1a342",
+    "https://www.linkedin.com/company/菱機工業（株）",
+    "https://uk.linkedin.com/in/michael-cole-6b6965369",
+    "https://tw.linkedin.com/in/福進-ㄓㄤ-22084b105",
+    "https://www.linkedin.com/",
+    "https://tw.linkedin.com/company/菱生精密工業股份有限公司",
+    "https://jp.linkedin.com/posts/helical-fusion_ヘリカル方式-核融合-戦略17項目-activity-7483383689167638529-mbx-"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 菱輝金型工業",
+   "results": [
+    "https://www.facebook.com/菱輝金型工業-618554331564590/",
+    "https://www.facebook.com/菱輝金型工業株式会社-531194186896641/",
+    "https://www.facebook.com/helicalfusion/posts/自動車や航空部品切削の老舗-菱輝金型工業と核融合炉の基幹部品ブランケットの加工に向けた事業連携を発表しました昨日9月11日愛知県一宮市の菱輝金型工業さんの本工場/122247859286080682/",
+    "https://www.facebook.com/helicalfusion/posts/-2025年-ご報告と御礼-今年はhelical-fusionにとってこれまで以上に多くの挑戦と前進があった１年でした年の瀬に少しだけ私たちの歩みを振り返らせて/122261847338080682/",
+    "https://www.facebook.com/helicalfusion/photos/122254023782080682/",
+    "https://www.facebook.com/helicalfusion/photos/-2025年-ご報告と御礼-今年はhelical-fusionにとってこれまで以上に多くの挑戦と前進があった１年でした年の瀬に少しだけ私たちの歩みを振り返らせて/122261847296080682/",
+    "https://www.facebook.com/helicalfusion/posts/プレスリリース世界初の商用利用可能な核融合炉実現を目指すhelical-fusion2030年代に実用発電を達成するhelix-programおよび資金調達を発/122238039824080682/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "菱輝金型工業 note 社長",
+   "results": [
+    "https://www.helicalfusion.com/post/自動車や航空部品切削の老舗-菱輝金型工業と、核融合炉の基幹部品ブランケットの加工に向けた事業連携を発表しました",
+    "https://www.atengineer.com/pr/ryoki/company",
+    "https://www.ryoki.co.jp/news-release/news-release-679/",
+    "https://www.chubu.meti.go.jp/c31seizo/jirei/2025fy/pdf/02_ryokikanagatakogyo.pdf",
+    "https://www.chubu.meti.go.jp/c31seizo/jirei/2025fy/case-02.html",
+    "https://compalyze.co.jp/company/2180001084015",
+    "https://www.ryoki.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "菱輝金型工業 X 投稿",
+   "results": [
+    "https://x.com/hashtag/菱輝金型工業",
+    "https://linktr.ee/RyokiGlobalTooling",
+    "https://en-hyouban.com/company/10007386860/user_kuchikomi/3834801/",
+    "https://www.ryoki.co.jp/news-release/news-release-679/",
+    "https://x.com/MassaNakano/status/2034235743850405909",
+    "https://www.ryoki.co.jp/",
+    "https://www.meiki.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部20頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部20頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部20頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部20頁・検索9回）"
+ }
+}

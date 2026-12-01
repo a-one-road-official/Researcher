@@ -1,0 +1,645 @@
+{
+ "name": "アルコニックス・三高株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T05:00:40.530838+00:00",
+ "official_url": "https://alconix-mitaka.com",
+ "identified_by": "given",
+ "profile": {
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "60名",
+    "url": "https://alconix-mitaka.com/company/profile/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "銅及び銅合金、アルミニウム、マグネシウム、その他非鉄金属、及び合成樹脂等の製品並びに地金の販売 ステンレス及びアルミニウム製のオフィス家具・什器並びに半導体輸送用治具等の加工品の設計、製造、販売 工業ガス及び化学品の販売 建築資材及び関連商品の販売 不動産賃貸業 倉庫業",
+    "url": "https://alconix-mitaka.com/company/profile/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役社長",
+    "value": "山森 茂",
+    "url": "https://alconix-mitaka.com/company/profile/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "は、温暖化防止に寄与する製品群を多く取り扱っています",
+    "url": "https://alconix-mitaka.com/",
+    "pass": 1
+   },
+   {
+    "quote": "冷媒に使用される専用銅合金管や環境配慮型製品に使われる",
+    "url": "https://alconix-mitaka.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ミタカが提供する次世代の製品群は、",
+    "url": "https://alconix-mitaka.com/",
+    "pass": 1
+   },
+   {
+    "quote": "提供する材料や部品は皆様の身近な製品に使用されています",
+    "url": "https://alconix-mitaka.com/",
+    "pass": 1
+   },
+   {
+    "quote": "製品やサービスに関するお問い合わせはこちら",
+    "url": "https://alconix-mitaka.com/",
+    "pass": 1
+   },
+   {
+    "quote": "事業製品・サービス | アルコニックス・三高株式会社",
+    "url": "https://alconix-mitaka.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "アルコニックス三高は、優れた技術・品質を有するメーカー各社の製品を幅広く取扱っています",
+    "url": "https://alconix-mitaka.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "銅管、アルミ、その他非鉄金属の製品、加工品の販売",
+    "url": "https://alconix-mitaka.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "取扱製品 | アルコニックス・三高株式会社",
+    "url": "https://alconix-mitaka.com/service/product/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは長年、大手オフィス家具の販売店様へOEMによる製品供給を行ってまいりました",
+    "url": "https://alconix-mitaka.com/service/product/",
+    "pass": 1
+   },
+   {
+    "quote": "オリジナル商品も開発し、材料選定（調達）から設計、加工まで、当社の強みを最大限に活かした製品群を提供しています",
+    "url": "https://alconix-mitaka.com/service/product/",
+    "pass": 1
+   },
+   {
+    "quote": "様々な素材を扱う会社として素材の特徴を生かした製品を開発しています",
+    "url": "https://alconix-mitaka.com/service/product/",
+    "pass": 1
+   },
+   {
+    "quote": "企画からデザイン設計までを自社で行い、加工、組立、品質管理までを協力工場で生産し高品質な製品を製造しています",
+    "url": "https://alconix-mitaka.com/service/product/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社が得意とするアルミ材を使用した製品を中心に大手オフィス家具メーカーにOEM製品として採用されております",
+    "url": "https://alconix-mitaka.com/service/product/",
+    "pass": 1
+   },
+   {
+    "quote": "銅及び銅合金、アルミニウム、マグネシウム、その他非鉄金属、及び合成樹脂等の製品並びに地金の販売",
+    "url": "https://alconix-mitaka.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "都築 博幸（アルコニックス株式会社 執行役員 軽金属・銅製品・チタン本部長)",
+    "url": "https://alconix-mitaka.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "福谷 和久（アルコニックス株式会社 軽金属・銅製品・チタン本部",
+    "url": "https://alconix-mitaka.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "2021年にアルコニックス三伸株式会社と事業統合した新生アルコニックス・三高株式会社は、アルコニックスグループの総合力を活かし、製品サービスのラインナップの拡充を図ることで、より皆様のおカになれることをお約束いたします",
+    "url": "https://alconix-mitaka.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は非鉄金属の提供を通じ社会インフラ・生活インフラ・サービスの充実により生活の質の向上に貢献できるように製品・サービスを供給します",
+    "url": "https://alconix-mitaka.com/company/sustainability/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体リードフレーム / 端子 / 電子部品 / 家電製品 / 自動車部品",
+    "url": "https://alconix-mitaka.com/service/material/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製造 / 金属プレス / 家電製品 / 重電ブレーカー / 木工機械",
+    "url": "https://alconix-mitaka.com/service/material/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体 / 端子 / 家電製品 / 自動車部品",
+    "url": "https://alconix-mitaka.com/service/material/",
+    "pass": 1
+   },
+   {
+    "quote": "IT装置部品 / 搬送治具 / 自動車・オートバイ部品 / 家電製品 / スキー",
+    "url": "https://alconix-mitaka.com/service/material/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "電気自動車部品やそれに伴う急速充電器や、",
+    "url": "https://alconix-mitaka.com/",
+    "pass": 1
+   },
+   {
+    "quote": "次世代高速通信５Gなどの基地局に利用される半導体部品をお届けします",
+    "url": "https://alconix-mitaka.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ステンレス及びアルミニウム製のオフィス家具・什器並びに半導体輸送用治具等の加工品の設計、製造、販売",
+    "url": "https://alconix-mitaka.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "端子レール / フック / 自動車部品 / 機械部品 / 電器部品 / 農機具部品 / システムキッチン / 事務机 / フィルター枠 / 椅子 / 街頭 / 灰皿 / 建築金物 / バイク部品",
+    "url": "https://alconix-mitaka.com/service/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "機械用 / 建材用 / 道路資材用 / 砂型鋳造 / フリー鋳造 / 金型鋳鍛造",
+    "url": "https://alconix-mitaka.com/service/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "二酸化炭素等の温室効果ガスの「排出量」削減に貢献する材料の提供を通じて、半導体や電子部品・環境対応自動車の生産に寄与します",
+    "url": "https://alconix-mitaka.com/company/philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では活動に必要な半導体・電子部品や、製造装置、環境配慮型自動車などの普及に必要な充電設備や燃料補給ステーションの設置に必要な非鉄金属材料を提供致します",
+    "url": "https://alconix-mitaka.com/company/sustainability/",
+    "pass": 1
+   },
+   {
+    "quote": "都市インフラ・施設・運営業務の最適化、企業や生活者の利便性・快適性向上を目指し、省人化、自動機、ロボット、自動運転やこれを可能にする５Ｇなどの高速度通信に必要な半導体・電子部品材料の供給を支援します",
+    "url": "https://alconix-mitaka.com/company/sustainability/",
+    "pass": 1
+   },
+   {
+    "quote": "ブスバー / ヒートシンク / 太陽電池 / プラント / 金型製造 / 管板",
+    "url": "https://alconix-mitaka.com/service/material/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体リードフレーム / 端子 / 電子部品 / 家電製品 / 自動車部品",
+    "url": "https://alconix-mitaka.com/service/material/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製造 / 金属プレス / 家電製品 / 重電ブレーカー / 木工機械",
+    "url": "https://alconix-mitaka.com/service/material/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品 / 端子・コネクター / 安全ピン / 水栓金具",
+    "url": "https://alconix-mitaka.com/service/material/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体 / 端子 / 家電製品 / 自動車部品",
+    "url": "https://alconix-mitaka.com/service/material/",
+    "pass": 1
+   },
+   {
+    "quote": "建材 / 店舗 / 建築金物 / キッチン / 車椅子 / 搬送治具 / オートバイ部品 / 車輛 / 工業ミシン / 制御部品 / 空圧機器 / 空調部品 / カーエアコン / スキー / LED照明 / 太陽電池関連 / ヒートシンク / 電力金具",
+    "url": "https://alconix-mitaka.com/service/material/",
+    "pass": 1
+   },
+   {
+    "quote": "IT装置部品 / 搬送治具 / 自動車・オートバイ部品 / 家電製品 / スキー",
+    "url": "https://alconix-mitaka.com/service/material/",
+    "pass": 1
+   },
+   {
+    "quote": "エアコン / 自動車部品 / 金属プレス / 剃刀",
+    "url": "https://alconix-mitaka.com/service/material/",
+    "pass": 1
+   },
+   {
+    "quote": "車椅子 / 店舗 / 看板 / 医療機器 / エアーシューター / 機械部品 / 建築金物",
+    "url": "https://alconix-mitaka.com/service/material/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器 / 機械部品 / 機械加工 / カーエアコン / 鍛造",
+    "url": "https://alconix-mitaka.com/service/material/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "製品やサービスに関するお問い合わせはこちら",
+    "url": "https://alconix-mitaka.com/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "銅(管、棒、条、異形条)、真鍮、アルミニウム(押出、棒、管、板)、ステンレス(板、 棒)、チタン等の金属材料及び加工品の販売",
+    "url": "https://alconix-mitaka.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "銅及び銅合金、アルミニウム、マグネシウム、その他非鉄金属、及び合成樹脂等の製品並びに地金の販売",
+    "url": "https://alconix-mitaka.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "都築 博幸（アルコニックス株式会社 執行役員 軽金属・銅製品・チタン本部長)",
+    "url": "https://alconix-mitaka.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "福谷 和久（アルコニックス株式会社 軽金属・銅製品・チタン本部",
+    "url": "https://alconix-mitaka.com/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "ステンレス / チタン / モリブデン / タングステン / マグネシウム / ベリリウム銅 / 亜鉛 / 鉄など",
+    "url": "https://alconix-mitaka.com/service/material/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "また、設計から試作、量産に至るまでご相談ください",
+    "url": "https://alconix-mitaka.com/service/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "図面作成（CAD、CAM）",
+    "url": "https://alconix-mitaka.com/service/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://alconix-mitaka.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alconix-mitaka.com/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alconix-mitaka.com/service/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alconix-mitaka.com/company/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alconix-mitaka.com/service/processing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alconix-mitaka.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alconix-mitaka.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alconix-mitaka.com/company/philosophy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alconix-mitaka.com/company/sustainability/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alconix-mitaka.com/company/counterparty/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alconix-mitaka.com/service/material/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alconix-mitaka.com/company/sustainability/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alconix-mitaka.com/service/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://alconix-mitaka.com/mtk/wp-content/uploads/2024/10/%E3%83%9E%E3%82%AF%E3%82%A2%E3%82%B1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://alconix-mitaka.com/mtk/wp-content/uploads/2023/12/%E3%83%AC%E3%82%BF%E3%82%B9%E3%82%AF%E3%83%A9%E3%83%96%E6%8E%B2%E8%BC%89%E3%83%9A%E3%83%BC%E3%82%B8.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://alconix-mitaka.com/mtk/wp-content/uploads/2023/11/WEDGE%EF%BC%8823%E5%B9%B412%E6%9C%88%E5%8F%B7%EF%BC%89.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://alconix-mitaka.com/mtk/wp-content/themes/OriginalTheme/images/service/product/img_product01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://alconix-mitaka.com/mtk/wp-content/themes/OriginalTheme/images/service/product/img_product02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://alconix-mitaka.com/mtk/wp-content/themes/OriginalTheme/images/service/product/img_product03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://alconix-mitaka.com/mtk/wp-content/themes/OriginalTheme/images/service/product/img_product04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://alconix-mitaka.com/mtk/wp-content/themes/OriginalTheme/images/service/product/img_product05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://alconix-mitaka.com/mtk/wp-content/themes/OriginalTheme/images/service/product/img_product06.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://alconix-mitaka.com/mtk/wp-content/themes/OriginalTheme/images/service/product/img_product07.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://alconix-mitaka.com/mtk/wp-content/themes/OriginalTheme/images/service/product/img_product08.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://alconix-mitaka.com/mtk/wp-content/themes/OriginalTheme/images/service/product/img_product09.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://alconix-mitaka.com/mtk/wp-content/uploads/2022/04/img_7-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://alconix-mitaka.com/mtk/wp-content/uploads/2022/04/img_8-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.vrcat.club/threads/how-to-make-a-gun-shoot-bullets.2297/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mail.yahoo.com/;_ylt=A2RRRcvSVA5r3qUKv.ZXNyoA;_ylu=Y29sbwN1cy1lYXN0LTEEcG9zAzEEdnRpZAMEc2VjA3Ny",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://apps.apple.com/us/app/yahoo-mail-your-email-inbox/id577586159",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/YahooMail/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.xvideos.com/tags/sex",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.xnxx.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.xnxx.com/hits",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アルコニックス・三高 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.vrcat.club/threads/how-to-make-a-gun-shoot-bullets.2297/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 1
+  },
+  {
+   "query": "アルコニックス・三高 会社概要 事業内容",
+   "results": [
+    "https://mail.yahoo.com/;_ylt=A2RRRcvSVA5r3qUKv.ZXNyoA;_ylu=Y29sbwN1cy1lYXN0LTEEcG9zAzEEdnRpZAMEc2VjA3Ny",
+    "https://apps.apple.com/us/app/yahoo-mail-your-email-inbox/id577586159",
+    "https://www.facebook.com/YahooMail/",
+    "https://help.yahoo.com/kb/SLN36709.html;_ylt=A2RRRcvSVA5r3qUKwuZXNyoA;_ylu=Y29sbwN1cy1lYXN0LTEEcG9zAzQEdnRpZAMEc2VjA3Ny",
+    "https://login.yahoo.com/;_ylt=A2RRRcvSVA5r3qUKw.ZXNyoA;_ylu=Y29sbwN1cy1lYXN0LTEEcG9zAzUEdnRpZAMEc2VjA3Ny",
+    "https://play.google.com/store/apps/details?id=com.yahoo.mobile.client.android.mail&hl=en_US",
+    "https://www.yahoo.com/",
+    "https://login.yahoo.com/account/create;_ylt=A2RRRcvSVA5r3qUKxuZXNyoA;_ylu=Y29sbwN1cy1lYXN0LTEEcG9zAzgEdnRpZAMEc2VjA3Ny",
+    "https://mobile.yahoo.com/mail",
+    "https://uk.yahoo.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "アルコニックス・三高 お問い合わせ メール",
+   "results": [
+    "https://www.xvideos.com/tags/sex",
+    "https://www.xnxx.com/",
+    "https://www.xnxx.com/hits",
+    "https://www.worldsex.com/videos/",
+    "https://www.xvideos.com/",
+    "https://www.qorno.com/",
+    "https://poki.com/",
+    "https://poki.com/en/g/build-league",
+    "https://poki.com/en/action",
+    "https://poki.com/en/g/penalty-shooters-2"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com アルコニックス・三高",
+   "results": [
+    "https://veterusa.com/guides/dog-ate-ibuprofen/",
+    "https://vcahospitals.com/know-your-pet/ibuprofen-poisoning-in-dogs",
+    "https://pawsandprevent.com/dog/ibuprofen-poisoning",
+    "https://www.dogster.com/ask-the-vet/dog-ate-ibuprofen/",
+    "https://dogpoisoncheck.com/dog-ate/ibuprofen",
+    "https://wagwalking.com/condition/ibuprofen-poisoning",
+    "https://www.petmd.com/dog/conditions/poisoning-toxicity/ibuprofen-toxicity-in-dogs",
+    "https://vetexplainspets.com/what-to-do-if-my-dog-ate-ibuprofen/",
+    "https://pawsandprevent.com/symptoms/dog-ate-ibuprofen",
+    "https://www.petco.com/pet-education/dog/vet-qa/dog-ate-ibuprofen-toxic"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "site:x.com アルコニックス・三高",
+   "results": [
+    "https://ysph.yale.edu/",
+    "https://ysph.yale.edu/about-school-of-public-health/who-we-are/leadership-council/",
+    "https://ysph.yale.edu/about-school-of-public-health/who-we-are/administrative-teams/",
+    "https://ysph.yale.edu/school-of-public-health/graduate-programs/online-mph-program/",
+    "https://ysph.yale.edu/news/",
+    "https://ysph.yale.edu/about-school-of-public-health/who-we-are/leadership/",
+    "https://ysph.yale.edu/school-of-public-health-faculty/social-behavioral-sciences/",
+    "https://ysph.yale.edu/school-of-public-health/special-programs/",
+    "https://ysph.yale.edu/admissions-financial-aid/financial-aid/",
+    "https://ysph.yale.edu/school-of-public-health/graduate-programs/phd-degree/epidemiology-microbial-diseases/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:linkedin.com アルコニックス・三高",
+   "results": [
+    "https://www.youtube.com/channel/UCF2VLGZZ373M51ghFx7hKjw",
+    "https://www.youtube.com/playlist?list=UUF2VLGZZ373M51ghFx7hKjw",
+    "https://www.youtube.com/watch?v=5WvCSUdlsU8",
+    "https://www.youtube.com/playlist?list=PLj7RaKCj1Y85uXHz2zpAzbFYW-sBLoVEH",
+    "https://www.youtube.com/watch?v=h3BnVNmPYHc",
+    "https://www.youtube.com/watch?v=6_pm-Y5hqPE",
+    "https://www.youtube.com/watch?v=U_W60YT_p8g",
+    "https://www.facebook.com/CrazyLampLadyJ/",
+    "https://music.youtube.com/channel/UCF2VLGZZ373M51ghFx7hKjw",
+    "https://www.ebay.com/str/crazylamplady"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com アルコニックス・三高",
+   "results": [
+    "https://www.dealdrop.com/wayfair-us",
+    "https://www.wayfair.com/daily-sales/way-day",
+    "https://top.coupert.com/coupons/wayfair-coupons",
+    "https://clean.coupons/wayfair.com",
+    "https://couponsearch.net/stores/wayfair",
+    "https://www.tranpen.com/store/wayfair-3101.html",
+    "https://www.goodsearch.com/coupons/wayfair-supply"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アルコニックス・三高 note 社長",
+   "results": [
+    "https://bbs.scol.com.cn/thread-15289628-1-1.html",
+    "https://bbs.scol.com.cn/blog-609294-57315.html",
+    "https://bbs.scol.com.cn/thread-15305461-11-1.html",
+    "https://bbs.scol.com.cn/forum.php?mod=forumdisplay&fid=1280&orderby=dateline&filter=author&orderby=dateline&page=2",
+    "https://bbs.scol.com.cn/thread-15243920-1-1.html",
+    "https://bbs.scol.com.cn/thread-15286530-1-1.html",
+    "https://bbs.scol.com.cn/thread-15254597-1-1.html",
+    "https://bbs.scol.com.cn/thread-15299280-2-1.html",
+    "https://bbs.scol.com.cn/blog-259540-86671.html",
+    "https://bbs.scol.com.cn/blog-1296853-139647.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "アルコニックス・三高 X 投稿",
+   "results": [
+    "https://www.purehockey.com/",
+    "https://www.purehockey.com/support/peranis-is-now-pure-hockey/pg_id/55",
+    "https://goalie.purehockey.com/product/bauer-konekt-ice-hockey-goalie-skates-senior/itm/47420-41/",
+    "https://goalie.purehockey.com/c/custom-hockey-equipment",
+    "https://customskates.purehockey.com/",
+    "https://rewards.purehockey.com/",
+    "https://www.purehockey.com/support.aspx?pg_id=225",
+    "https://www.purehockey.com/support/Shipping/pg_id/4",
+    "https://www.purehockey.com/support/About_Us/pg_id/1/",
+    "https://www.purehockey.com/giftcards.aspx"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 19
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式13頁／PDF・画像14件／外部7頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像14件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式13頁／PDF・画像14件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式13頁／PDF・画像14件／外部7頁・検索9回）"
+ }
+}

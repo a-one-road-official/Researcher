@@ -1,0 +1,618 @@
+{
+ "name": "Enerbrain",
+ "aliases": [],
+ "context": "旧営業リスト｜Education / Childcare｜AI送信済み",
+ "researched_at": "2026-12-01T04:44:00.781774+00:00",
+ "official_url": "https://www.enerbrain.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Scopri i macchinari e processi più energivori e riduci gli sprechi consapevolmente.",
+    "url": "https://www.enerbrain.com/",
+    "pass": 1
+   },
+   {
+    "quote": "rientra tra gli interventi finanziabili dal piano, fissa un appuntamento per approfondire.",
+    "url": "https://www.enerbrain.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Alcuni esempi dei nostri progetti di efficientamento energetico",
+    "url": "https://www.enerbrain.com/",
+    "pass": 1
+   },
+   {
+    "quote": "16-17 Aprile",
+    "url": "https://www.enerbrain.com/",
+    "pass": 1
+   },
+   {
+    "quote": "15-17 Aprile",
+    "url": "https://www.enerbrain.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Registro delle Imprese di Torino",
+    "url": "https://www.enerbrain.com/",
+    "pass": 1
+   },
+   {
+    "quote": "By offering a simple installation process and compatibility with existing building management systems, Enerbrain helps property managers reduce both operating costs and environmental impact.",
+    "url": "https://soracom.io/customer-story/enerbrain-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "For data integration, Enerbrain relies on Soracom Beam to transmit sensor data directly into AWS IoT. Soracom Canal provides secure VPC peering with AWS, while Soracom Gate ensures private bidirectional communication for device administration and troubleshooting.",
+    "url": "https://soracom.io/customer-story/enerbrain-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "As a data-driven company, Enerbrain needed a partner that could deliver both connectivity and a suite of cloud-integrated services. Soracom provided exactly that, enabling secure communication, real-time device management, and efficient data visualization.",
+    "url": "https://soracom.io/customer-story/enerbrain-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "The pay-as-you-go model made it easy to scale operations efficiently, while Soracom’s platform simplified SIM and device management across multiple countries. With Harvest’s fast visualization capabilities, Enerbrain significantly improved its operational efficiency, reducing time spent on troubleshooting and device oversight.",
+    "url": "https://soracom.io/customer-story/enerbrain-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Improved operational efficiency with cross-data mapping",
+    "url": "https://soracom.io/customer-story/enerbrain-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "As Enerbrain continues to expand into new regions, improving operational efficiency remains a top priority. Currently, device states are monitored through Soracom APIs, and the company plans to integrate Harvest APIs for deeper cross-data mapping between products, providers, and business systems.",
+    "url": "https://soracom.io/customer-story/enerbrain-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "The next step is closer integration with Soracom Funnel, which will further streamline data processing and simplify code requirements for large-scale deployments. This will allow Enerbrain to scale its data pipeline without adding operational complexity.",
+    "url": "https://soracom.io/customer-story/enerbrain-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "believes that buildings are central to sustainable development and is on a mission to make them smarter, healthier and more energy efficient. The company’s products are designed to remotely manage heating, ventilation, and cooling (HVAC) systems in large buildings, which can significantly decrease energy consumption.",
+    "url": "https://blog.balena.io/enerbrain-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "and 3G connectivity architecture, to securely connect into a building’s HVAC system. These devices give its users more granular control of their building systems. By reporting back to the cloud, Enerbrain also gives users a precise picture of the building environment and enables them to optimize for comfort and energy efficiency.",
+    "url": "https://blog.balena.io/enerbrain-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "On the development side, Enerbrain uses balena to automate the process of pushing and testing software updates. “With our iterative development model, it’s imperative that we have access to quickly prototype features on our devices,” says Alexis. “Balena enables us to maintain our fast pace of innovation while achieving operational excellence.”",
+    "url": "https://blog.balena.io/enerbrain-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "The Enerbrain team is looking forward to continue growing with balena. With the upcoming production release of balenaOS 2.0, Enerbrain is particularly excited about upgrading their device communication model, which will allow for deeper network integration towards their cloud computing capabilities.",
+    "url": "https://blog.balena.io/enerbrain-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "IMI collaborated with Enerbrain to identify the best solution ensuring minimum energy consumption and comfort optimisation; ≈45% of energy was saved during the month-long test and improved user comfort from 43% to 67%.",
+    "url": "https://climatecontrol.imiplc.com/about-us/case-studies/imi-plant-erwitte-germany",
+    "pass": 3
+   },
+   {
+    "quote": "Given the COVID pandemic, site production has continuously been adjusted to match demands and team availability. This led to complications in setting the correct heating cycles as needs were continuously changing.",
+    "url": "https://climatecontrol.imiplc.com/about-us/case-studies/imi-plant-erwitte-germany",
+    "pass": 3
+   },
+   {
+    "quote": "The system update and pipework had to be carried out in a short period of time to ensure production was not disturbed for a long period of time.",
+    "url": "https://climatecontrol.imiplc.com/about-us/case-studies/imi-plant-erwitte-germany",
+    "pass": 3
+   },
+   {
+    "quote": "To ensure that the solution worked properly, the installation and commissioning process was vital:",
+    "url": "https://climatecontrol.imiplc.com/about-us/case-studies/imi-plant-erwitte-germany",
+    "pass": 3
+   },
+   {
+    "quote": "*All performance figures and other data referenced in this case were provided by the customer. IMI has not independently verified this information, and actual results may vary depending on system design and operating conditions.",
+    "url": "https://climatecontrol.imiplc.com/about-us/case-studies/imi-plant-erwitte-germany",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Enerbrain : Home — Enerbrain : Home Enerbrain https://www.enerbrain.com > ...",
+    "url": "https://www.enerbrain.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Enerbrain Web App — Enerbrain Web App Enerbrain https://www.enerbrain.com > products",
+    "url": "https://www.enerbrain.com/en/products/web-app-enerbrain/",
+    "pass": 3
+   },
+   {
+    "quote": "Enerbrain .com - Instagram — Enerbrain .com - Instagram Instagram https://www.instagram.com > enerbrain",
+    "url": "https://www.instagram.com/enerbrain/",
+    "pass": 3
+   },
+   {
+    "quote": "Enerbrain | Turin - Facebook — Enerbrain | Turin - Facebook Facebook https://www.facebook.com > enerbrain",
+    "url": "https://www.facebook.com/enerbrain/",
+    "pass": 3
+   },
+   {
+    "quote": "Enerbrain - LinkedIn — Enerbrain - LinkedIn LinkedIn Italia https://it.linkedin.com > enerbrain",
+    "url": "https://it.linkedin.com/company/enerbrain",
+    "pass": 3
+   },
+   {
+    "quote": "Enerbrain - Soracom — Enerbrain - Soracom Soracom.io https://soracom.io > customer-story",
+    "url": "https://soracom.io/customer-story/enerbrain-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Enerbrain s.r.l. - Start Up Energy Transition — Enerbrain s.r.l. - Start Up Energy Transition Start Up Energy Transition https://www.startup-energy-transition.com > ...",
+    "url": "https://www.startup-energy-transition.com/set100-database/enerbrain/",
+    "pass": 3
+   },
+   {
+    "quote": "Enerbrain | Foro Económico Mundial — Enerbrain | Foro Económico Mundial World Economic Forum https://es.weforum.org > enerbrain",
+    "url": "https://es.weforum.org/organizations/enerbrain/",
+    "pass": 3
+   },
+   {
+    "quote": "Enerbrain | LinkedIn — Enerbrain | LinkedIn LinkedIn https://www.linkedin.com > enerbrain",
+    "url": "https://www.linkedin.com/company/enerbrain",
+    "pass": 3
+   },
+   {
+    "quote": "Our case studies - Enerbrain — Our case studies - Enerbrain Enerbrain https://www.enerbrain.com > case-stu...",
+    "url": "https://www.enerbrain.com/en/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Enerbrain Case Study — Enerbrain Case Study balena Blog https://blog.balena.io > enerbrain-case...",
+    "url": "https://blog.balena.io/enerbrain-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "How Enerbrain Promotes An Intelligent Use of Energy — How Enerbrain Promotes An Intelligent Use of Energy StartupTV https://startuptv.io > story > enerbrain...",
+    "url": "https://startuptv.io/story/enerbrain-energy-transition-hvac/",
+    "pass": 3
+   },
+   {
+    "quote": "Enerbrain S.r.l. | Tech Portal - EPRI — Enerbrain S.r.l. | Tech Portal - EPRI EPRI https://techportal.epri.com > developers",
+    "url": "https://techportal.epri.com/developers/6KSQAF7v9jLPCSsbppPnqb",
+    "pass": 3
+   },
+   {
+    "quote": "Enerbrain - 2026 Company Profile & Team - Tracxn — Enerbrain - 2026 Company Profile & Team - Tracxn Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/enerbrain/__B8f26-BxiRRt5RR0sv5irnV3vp1XK7FTvdooel3Xrhk",
+    "pass": 3
+   },
+   {
+    "quote": "Enerbrain announces a new investment round of EUR ... - EDF — Enerbrain announces a new investment round of EUR ... - EDF EDF France PDF https://www.edf.fr > espaces-dedies > espace-medias",
+    "url": "https://www.edf.fr/sites/default/files/contrib/groupe-edf/espaces-dedies/espace-medias/cp/2021/2021-07-30-pr-enerbrain-investment-round-eur-5-2-million.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "R&D - Enerbrain — R&D - Enerbrain Enerbrain https://www.enerbrain.com > about-us",
+    "url": "https://www.enerbrain.com/en/about-us/research-and-development/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Since adopting Soracom, Enerbrain has grown from serving customers in Italy and France to operating across Europe, the Americas, India, the Emirates, and Japan, where it opened a subsidiary in 2018. With Soracom as a long-term partner, Enerbrain is confident in its ability to expand globally while continuing to deliver smarter, more sustainable building solutions.",
+    "url": "https://soracom.io/customer-story/enerbrain-case-study/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "IMI Plant Erwitte Germany | HVAC Case Study | IMI",
+    "url": "https://climatecontrol.imiplc.com/about-us/case-studies/imi-plant-erwitte-germany",
+    "pass": 3
+   },
+   {
+    "quote": "IMI Plant Erwitte, Germany*",
+    "url": "https://climatecontrol.imiplc.com/about-us/case-studies/imi-plant-erwitte-germany",
+    "pass": 3
+   },
+   {
+    "quote": "IMI, in collaboration with Enerbrain, worked to identify the best solution to ensuring minimum energy consumption and comfort optimisation by implementing a TA-Smart based solution at one of its manufacturing sites.",
+    "url": "https://climatecontrol.imiplc.com/about-us/case-studies/imi-plant-erwitte-germany",
+    "pass": 3
+   },
+   {
+    "quote": "the field device. The complete installation took one day and was performed by the maintenance team from the factory.",
+    "url": "https://climatecontrol.imiplc.com/about-us/case-studies/imi-plant-erwitte-germany",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "The system update and pipework had to be carried out in a short period of time to ensure production was not disturbed for a long period of time.",
+    "url": "https://climatecontrol.imiplc.com/about-us/case-studies/imi-plant-erwitte-germany",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Enerbrain (@EnerbrainLive) / X Enerbrain (@EnerbrainLive) / X X https://x.com > EnerbrainLive",
+    "url": "https://x.com/EnerbrainLive",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Enerbrain | LinkedIn Enerbrain | LinkedIn LinkedIn https://www.linkedin.com > enerbrain",
+    "url": "https://www.linkedin.com/company/enerbrain",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Enerbrain | Turin - Facebook Enerbrain | Turin - Facebook Facebook https://www.facebook.com > enerbrain",
+    "url": "https://www.facebook.com/enerbrain/",
+    "pass": 3
+   },
+   {
+    "quote": "Ogni idea ha un padre fondatore! <<Come posso rendere la ... Ogni idea ha un padre fondatore! <<Come posso rendere la ... Facebook https://www.facebook.com > enerbrain > posts > ogni-ide...",
+    "url": "https://www.facebook.com/enerbrain/posts/ogni-idea-ha-un-padre-fondatorecome-posso-rendere-la-mia-casa-pi%C3%B9-confortevole-e/2897298247181000/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.enerbrain.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.instagram.com/enerbrain/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/enerbrain/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.engeniustech.com/jp/where-to-buy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nj-e.jp/agency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://soracom.io/customer-story/enerbrain-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.startup-energy-transition.com/set100-database/enerbrain/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://es.weforum.org/organizations/enerbrain",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://soracom.io/customer-story/enerbrain-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blog.balena.io/enerbrain-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://climatecontrol.imiplc.com/about-us/case-studies/imi-plant-erwitte-germany",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.advangrid.com/en/partner/whitelabel/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://soracom.io/customer-story/enerbrain-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/enerbrain/__B8f26-BxiRRt5RR0sv5irnV3vp1XK7FTvdooel3Xrhk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.edf.fr/sites/default/files/contrib/groupe-edf/espaces-dedies/espace-medias/cp/2021/2021-07-30-pr-enerbrain-investment-round-eur-5-2-million.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.startup-energy-transition.com/set100-database/enerbrain/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/EnerbrainLive",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/enerbrain",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/enerbrain/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/enerbrain/posts/ogni-idea-ha-un-padre-fondatorecome-posso-rendere-la-mia-casa-pi%C3%B9-confortevole-e/2897298247181000/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Enerbrain 日本 導入",
+   "results": [
+    "https://www.enerbrain.com/en/",
+    "https://www.enerbrain.com/en/products/web-app-enerbrain/",
+    "https://www.instagram.com/enerbrain/",
+    "https://www.facebook.com/enerbrain/",
+    "https://it.linkedin.com/company/enerbrain",
+    "https://www.sce.com/ja/node/215291",
+    "https://www.gruppoiren.it/it/everyday/ispirazioni/2022/enerbrain-startup-ottimizzare-consumi-edifici.html",
+    "https://www.economyup.it/energia/enerbrain-come-un-startup-dellenergy-tech-e-diventata-una-scaleup-che-piace-alleuropa/",
+    "https://www.esg360.it/energy-transformation/enerbrain-con-la-digitalizzazione-tutti-gli-edifici-possono-diventare-smart-building/",
+    "https://ja.wikipedia.org/wiki/エンターブレイン"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Enerbrain 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.enerbrain.com/en/",
+    "https://www.enerbrain.com/en/products/web-app-enerbrain/",
+    "https://www.engeniustech.com/jp/where-to-buy/",
+    "https://nj-e.jp/agency/",
+    "https://metoree.com/companies/852/distributors/",
+    "https://doubleaone.com/database.html",
+    "https://bizresearch.net/prod/428",
+    "https://en-grow.com/partners/",
+    "https://www.gruppoiren.it/it/everyday/ispirazioni/2022/enerbrain-startup-ottimizzare-consumi-edifici.html",
+    "https://dolphin-s.co.jp.siteindices.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Enerbrain Japan",
+   "results": [
+    "https://www.enerbrain.com/en/",
+    "https://soracom.io/customer-story/enerbrain-case-study/",
+    "https://www.startup-energy-transition.com/set100-database/enerbrain/",
+    "https://es.weforum.org/organizations/enerbrain/",
+    "https://www.linkedin.com/company/enerbrain",
+    "https://www.youtube.com/channel/UCYhjv-5VUh24KH0CWCqByng",
+    "https://www.enerbrain.com/en/enerbrain-decarbonization-industrial-sector/",
+    "https://eneken.ieej.or.jp/en/",
+    "https://ember-energy.org/countries-and-regions/japan/",
+    "https://en.wikipedia.org/wiki/Enterbrain"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Enerbrain manufacturing customer case study",
+   "results": [
+    "https://www.enerbrain.com/en/case-studies/",
+    "https://soracom.io/customer-story/enerbrain-case-study/",
+    "https://blog.balena.io/enerbrain-case-study/",
+    "https://climatecontrol.imiplc.com/about-us/case-studies/imi-plant-erwitte-germany",
+    "https://startuptv.io/story/enerbrain-energy-transition-hvac/",
+    "https://msarr.magnascientiapub.com/sites/default/files/fulltext_pdf/MSARR-2021-0060.pdf",
+    "https://www.enerbrain.com/en/enerbrain_services/energy_consulting/",
+    "https://smart2b-project.eu/wp-content/uploads/2024/01/D3.2-User_Building-Knowledge-Extraction-AI4EU-based-Algorithms-and-Orchestration.pdf",
+    "https://www.startup-energy-transition.com/set-award/current-award/",
+    "https://www.casestudies.com/customer/enerbrain"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Enerbrain white label OR reseller OR partner program",
+   "results": [
+    "https://www.advangrid.com/en/partner/whitelabel/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://soracom.io/customer-story/enerbrain-case-study/",
+    "https://www.enerbrain.com/en/",
+    "https://techportal.epri.com/developers/6KSQAF7v9jLPCSsbppPnqb",
+    "https://oxoia.com/en/white-labeling-partner/",
+    "https://eniris.com/services/whitelabeling",
+    "https://whitelabelitsolutions.com/about-us-colocation/agent-partner-program/",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Enerbrain founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/enerbrain/__B8f26-BxiRRt5RR0sv5irnV3vp1XK7FTvdooel3Xrhk",
+    "https://www.edf.fr/sites/default/files/contrib/groupe-edf/espaces-dedies/espace-medias/cp/2021/2021-07-30-pr-enerbrain-investment-round-eur-5-2-million.pdf",
+    "https://www.enerbrain.com/en/about-us/research-and-development/",
+    "https://www.startup-energy-transition.com/set100-database/enerbrain/",
+    "https://pitchbook.com/profiles/company/548134-57",
+    "https://dealroom.co/lists/energy-startups-europe/",
+    "https://growjo.com/company/EnerVenue",
+    "https://www.startbase.com/news/intergrid-erhaelt-235-millionen-euro-fuer-ki-gesteuerte-energiesysteme/",
+    "https://innoenergy.com/news-resources/suena-energy-secures-e8-million-in-series-a/",
+    "https://pitchbook.com/profiles/company/173612-80"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Enerbrain",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/toinomori",
+    "https://note.com/usagu_oji/n/n8e9093885f67?hl=en",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/taida_reizi/n/nce434b91bd49"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Enerbrain",
+   "results": [
+    "https://x.com/EnerbrainLive",
+    "https://x.com/mstpc_m"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 2
+  },
+  {
+   "query": "site:linkedin.com Enerbrain",
+   "results": [
+    "https://www.linkedin.com/company/enerbrain",
+    "https://it.linkedin.com/in/gcg84",
+    "https://it.linkedin.com/in/melissapace/en",
+    "https://it.linkedin.com/in/marco-martellacci",
+    "https://it.linkedin.com/in/laura-rossin-9b964055",
+    "https://it.linkedin.com/in/andrea-tramontana-57150a235",
+    "https://it.linkedin.com/in/andrea-vassia-a2bb3a20",
+    "https://in.linkedin.com/in/arunraju-2020",
+    "https://it.linkedin.com/in/jacopotoniolo",
+    "https://mx.linkedin.com/in/andres-ramos-b300a1368"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Enerbrain",
+   "results": [
+    "https://www.facebook.com/enerbrain/",
+    "https://www.facebook.com/enerbrain/posts/ogni-idea-ha-un-padre-fondatorecome-posso-rendere-la-mia-casa-pi%C3%B9-confortevole-e/2897298247181000/",
+    "https://www.facebook.com/matteo.belfiore/",
+    "https://www.facebook.com/starslidersystem/posts/if-you-happen-to-be-in-milan-italy-dont-miss-out-on-this-event-and-yes-youll-get/1430916933606326/?locale=pa_IN",
+    "https://www.facebook.com/StartupTV.io/photos/three-simple-steps-to-become-a-youtube-star-youtube-streetart-dont-piss/820612504739021/",
+    "https://www.facebook.com/AnAlphaBetaStudio/",
+    "https://www.facebook.com/nxthompson/posts/the-most-interesting-thing-in-tech-to-counter-climate-change-were-going-to-need/637454041077056/",
+    "https://www.facebook.com/matteo.madeddu/",
+    "https://www.facebook.com/paolo.magni/photos/buongiorno-a-tutti-si-%C3%A8-aperta-la-eit-digital-challenge-2019-cerchiamo-le-pi%C3%B9-in/10219708299396778/",
+    "https://www.facebook.com/Enerbrain.Solar/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Enerbrain note 社長",
+   "results": [
+    "https://www.enerbrain.com/en/",
+    "https://note.com/enerbank",
+    "https://note.com/merry_hawk8363",
+    "https://energy-note.jpn.panasonic.com/",
+    "https://note.com/efalcon_ceo",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://www.enerbrain.com/en/about-us/",
+    "https://note.com/enerbank/n/ne09d5fda306c",
+    "https://note.renovainc.com/m/m4249ca73a415/hashtag/CEO",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Enerbrain X 投稿",
+   "results": [
+    "https://www.enerbrain.com/en/",
+    "https://www.startup-energy-transition.com/set100-database/enerbrain/",
+    "https://www.youtube.com/channel/UCYhjv-5VUh24KH0CWCqByng",
+    "https://x.com/Energy4Europe",
+    "https://www.enerbrain.com/en/products/web-app-enerbrain/",
+    "https://startuptv.io/story/enerbrain-energy-transition-hvac/",
+    "https://www.facebook.com/enerbrain/",
+    "https://www.rethinkx.com/energy/reports",
+    "https://www.gruppoiren.it/it/everyday/ispirazioni/2022/enerbrain-startup-ottimizzare-consumi-edifici.html",
+    "https://x.com/EnerBrain"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）"
+ }
+}

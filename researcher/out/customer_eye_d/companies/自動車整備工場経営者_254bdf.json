@@ -1,0 +1,2718 @@
+{
+ "name": "自動車整備工場経営者",
+ "en": "auto repair shop owner Japan",
+ "aliases": [
+  "整備工場",
+  "認証工場",
+  "指定工場"
+ ],
+ "context": "D本体。工場数・人手不足・設備・車検",
+ "kind": "market",
+ "researched_at": "2026-12-01T05:24:39.128195+00:00",
+ "evidence": {
+  "項目D_業界の数字": [
+   {
+    "quote": "認証事業場および指定事業場の推移 | 一般社団法人 日本自動車整備振興会連合会（JASPA）",
+    "url": "https://www.jaspa.or.jp/member/data/num_change.html",
+    "pass": 3
+   },
+   {
+    "quote": "自動車整備白書（令和7年度版）",
+    "url": "https://www.jaspa.or.jp/member/data/num_change.html",
+    "pass": 3
+   },
+   {
+    "quote": "図で見る自動車整備白書（令和7年度版）",
+    "url": "https://www.jaspa.or.jp/member/data/num_change.html",
+    "pass": 3
+   },
+   {
+    "quote": "都道府県別認証、指定事業場数 および検査員、整備主任者数 | 一般社団法人 日本自動車整備振興会連合会（JASPA）",
+    "url": "https://www.jaspa.or.jp/member/data/number.html",
+    "pass": 3
+   },
+   {
+    "quote": "自動車整備白書（令和7年度版）",
+    "url": "https://www.jaspa.or.jp/member/data/number.html",
+    "pass": 3
+   },
+   {
+    "quote": "図で見る自動車整備白書（令和7年度版）",
+    "url": "https://www.jaspa.or.jp/member/data/number.html",
+    "pass": 3
+   },
+   {
+    "quote": "上記のリンク先は（一社）日本自動車整備振興会連合会のサイトへ移動します",
+    "url": "https://www.saspa.or.jp/statistics",
+    "pass": 3
+   },
+   {
+    "quote": "● 各都道府県に自動車整備振興会があり、全国団体は（一社）日本自動車整備振興会連合会",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（出所） 自動車整備白書（（一社）日本自動車整備振興会連合会編）",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "出所：厚生労働省「職業安定業務統計」 出所：自動車整備白書",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（一社）日本自動車整備振興会連合会（日整連）が組織されている",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "出所：（一社）日本自動車整備振興会連合会ホームページ",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・日本自動車整備振興会連合会 (整備工場約92000工場）",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "自動車整備にかかわる関係業界日本自動車整備振興会連合会（日整連）",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "●日本自動車整備振興会連合会※（３人）",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・ 日本自動車整備振興会連合会へ報告を行う",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（出典：(一財)日本自動車整備振興会連合会 「自動車特定整備業実態調査結果概要」（平成 21 年以前は 国土交通",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（出典：(一財)日本自動車整備振興会連合会「自動車特定整備業実態調査結果概要」 ）",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "今後、各助成金の具体的適用事例や申請のポイントをとりまとめ、日本自動車整備振興会連合会を通じて周知される予定です",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "日本自動車整備振興会連合会（日整連）に3名のアドバイザーを配置",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "日本自動車整備振興会連合会が2026年2月に公表した令和7年度自動車特定整備業実態調査では、総整備売上高は6兆6,592億円となり、4年連続で増加しました",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "日本自動車整備振興会連合会の自動車整備白書では、「生産性および付加価値の動向」が独立した分析項目となっており、レバーレートについても調査されています",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   }
+  ],
+  "項目1_分母": [
+   {
+    "quote": "この記事では、最新統計（2023年）の工場数、従事者数、整備士平均年齢の観点から自動車整備産業の外観を整理していきます",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "pass": 3
+   },
+   {
+    "quote": "整備工場数と推移（2005-2023年）",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "pass": 3
+   },
+   {
+    "quote": "これから、その外観を最新統計（2023年）をもとに整理していきます",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "pass": 3
+   },
+   {
+    "quote": "車の整備工場数：91,849工場",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "pass": 3
+   },
+   {
+    "quote": "統計データを入手可能な2005年から最新2022年のデータを基に、整備工場数の推移やそこから読み取れる事象を整理していきます",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "pass": 3
+   },
+   {
+    "quote": "全国の整備工場数は、2015年まで毎年微増を続けていました",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "pass": 3
+   },
+   {
+    "quote": "「過去15年」「過去10年」に期間を分け、整備工場の種類別工場数推移を紐解いていきます",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "pass": 3
+   },
+   {
+    "quote": "2022年の最新の統計によると、業態別の整備士平均年齢は以下の通りとなりました",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "pass": 3
+   },
+   {
+    "quote": "統計データーを入手可能な2005年から最新の2023年の平均年齢の推移を具グラフにしてみました",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "pass": 3
+   },
+   {
+    "quote": "(4) 自動車特定整備事業の工場数の推移（全国）",
+    "url": "https://wwwtb.mlit.go.jp/kyushu/content/000321849.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "(5) 指定整備率等の推移（全国）",
+    "url": "https://wwwtb.mlit.go.jp/kyushu/content/000321849.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "(6) 自動車整備工場の推移（九州） 令和５年３月末現在",
+    "url": "https://wwwtb.mlit.go.jp/kyushu/content/000321849.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "(7) 県別自動車整備工場数 令和５年３月末現在",
+    "url": "https://wwwtb.mlit.go.jp/kyushu/content/000321849.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "指定工場数（2024年度3.0万工場） 3.02万工場 3.04万工場 3.1万工場 3.2万工場",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "認証工場数：約 9.2 万工場",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "図 整備要員１人当たりの年間売上高の推移",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "統計によれば、整備専門学校への入学者数は過去20年で半減し、わずか5,653人にまで落ち込んでいます",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "指定工場数：2024年度3.0万工場→2029年度3.1万工場",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   }
+  ],
+  "項目2_払う困りごと": [
+   {
+    "quote": "独立系の整備工場：過当競争と後継者不足で減少",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "pass": 3
+   },
+   {
+    "quote": "いわゆる街の整備工場・モータスは、もともと過当競争であったことに加え、後継者不足を理由に廃業する整備工場が増えています",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "pass": 3
+   },
+   {
+    "quote": "そもそもガソリンスタンドM&Aとは？ 廃業の危機から地域インフラと雇用を守る経営戦略",
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "ガソリンスタンド業界の動向：需要減と後継者不足による深刻な統廃合",
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "エコカーの普及や人口減少による需要の低下に加え、経営者の高齢化による後継者不足が業界に重くのしかかっています",
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "廃業かM&Aか？ 撤退コストの負担を回避する選択肢",
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "後継者がいない場合、多くの経営者が「店を畳む（廃業）」ことを頭に浮かべます",
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、ガソリンスタンドの廃業には想像を絶するコストが伴います",
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "廃業を決断した場合の最大の障壁が「油庫（地下タンク）」の撤去費用です",
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "1.1 人手不足の状況把握",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "人手不足と高齢化が進展（有効求人倍率4.99倍）",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 自動車整備業では、有効求人倍率が4.99（令和5年度）となる等、人手不足が顕在化",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "自動車整備業界は今、EV・先進安全技術への対応、OBD検査の義務化、人手不足、設備の老朽化など、多くの経営課題を抱えています",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "人手不足対応のための省力化設備導入を支援する補助金です",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "人手不足解消や業務効率化のための幅広い設備投資に活用できます",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "人材不足で悩む整備士業界で、しかも新潟県という人手不足に悩む地域・・・",
+    "url": "https://note.com/masaoshima/n/n7233c992f30b",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、人手不足が深刻になった現在の自動車整備業では、台数だけでは経営の実態を捉えられなくなっています",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "人手不足時代の整備工場が生き残るための、経営の考え方そのものの転換です",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "人手不足時代の自動車整備業では、経営資源の中でも特に重要なものがあります",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "その結果、これまで100人のお客様を支えていた工場が廃業すれば、本当に顧客のためになったと言えるでしょうか",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "むしろ人手不足時代には、",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "人手不足時代には「仕事を選ぶ力」が経営力になる",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "これが、人手不足時代の自動車整備業が最初に行うべき経営管理の転換だと私は考えています",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "後継者不足や経営に悩む整備工場の経営を引き継ぐ形で事業を拡大している",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "都内では廃業が相次ぎ、お客様が行き場を失う「整備難民」が増えています",
+    "url": "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "pass": 3
+   },
+   {
+    "quote": "廃業は増えていますが、仕事はたくさんあります",
+    "url": "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "pass": 3
+   },
+   {
+    "quote": "後継者不足や経営に悩む整備工場の経営を引き継ぐ形で事業を拡大している",
+    "url": "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "pass": 3
+   }
+  ],
+  "項目4_比較相手": [
+   {
+    "quote": "独立系の整備工場：過当競争と後継者不足で減少",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "pass": 3
+   },
+   {
+    "quote": "ただし、街の整備工場（独立系専業）に限って言えば、高齢化が平均以上に進んでいる一方で、ディーラーで働く整備士の平均年齢は35.5才とIT業界のように若いことが分かります",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "pass": 3
+   }
+  ],
+  "項目5_選ばれない理由": [
+   {
+    "quote": "全体 : 年率0.03%減少",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "pass": 3
+   },
+   {
+    "quote": "専業整備工場 : 年率0.08%減少",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "pass": 3
+   },
+   {
+    "quote": "兼業整備工場 : 年率0.08%減少",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "pass": 3
+   },
+   {
+    "quote": "自家整備工場 ： 年率0.70%減少",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "pass": 3
+   },
+   {
+    "quote": "独立系の整備工場：過当競争と後継者不足で減少",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "pass": 3
+   },
+   {
+    "quote": "いわゆる街の整備工場・モータスは、もともと過当競争であったことに加え、後継者不足を理由に廃業する整備工場が増えています",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "pass": 3
+   },
+   {
+    "quote": "整備士数は年率0.37%減少中",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "pass": 3
+   },
+   {
+    "quote": "実際に整備士の数は減少しているのでしょうか？",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "pass": 3
+   },
+   {
+    "quote": "年率換算すると毎年0.37%減少していることが分かりました",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、ガソリンスタンドのM&Aにおけるリアルな相場や多額の撤退コスト、高く譲渡するための絶対条件について、業界の裏側を知る実務家の視点で解説します",
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "そもそもガソリンスタンドM&Aとは？ 廃業の危機から地域インフラと雇用を守る経営戦略",
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "エコカーの普及や人口減少による需要の低下に加え、経営者の高齢化による後継者不足が業界に重くのしかかっています",
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "廃業かM&Aか？ 撤退コストの負担を回避する選択肢",
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "後継者がいない場合、多くの経営者が「店を畳む（廃業）」ことを頭に浮かべます",
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、ガソリンスタンドの廃業には想像を絶するコストが伴います",
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "M&Aによって事業を第三者へ譲渡できれば、これらの重い撤退コストを回避しつつ、創業者としての利益を確保できます",
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "廃業を決断した場合の最大の障壁が「油庫（地下タンク）」の撤去費用です",
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "この撤退障壁の高さを逆手に取り、早期に事業を譲渡することが、経営者の財務的負担をなくす唯一の道といえます",
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "○ 背景として、自動車整備士を志す若者が減少",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・ 2000年代は、「前検査」の解禁、６カ月点検の廃止等の規制緩和により１台あたりの整備単価が減少すると",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ともに、事故車修理の売上減少も重なり、整備業界の総売上高が減少",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "④自動検査装置を導入による、検査結果や記録簿作成の手書き工程やミスの減少",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "⑤OSSシステム導入による検査・登録申請窓口の待機時間減少、記録事務代行システム導入による国の窓口に行か",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "成７年をピークに減少傾向に ありましたがここ数年では増加傾向となっています",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "要員１人当たりの年間売上高は減少から増加傾向へ転じています",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "人口減少の構造変化に加え、働き方改革や被用者保険の適用拡大、賃上げ、イン",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "事業承継 前は売上の減少によ り事業の存続 へ不安がありま",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "また、検査精度の向上と記録ミスの減少により、品質向上と顧客満足度アップにも貢献します",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "その結果、これまで100人のお客様を支えていた工場が廃業すれば、本当に顧客のためになったと言えるでしょうか",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "もちろん、単純に値上げすればよいという話ではありません",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "現場がついてこず、結局1年ほどで撤退しました",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "従業員からは売れない不満ばかりが出てきてしまい、売る努力よりFC本部への文句に力が入る始末でした",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "そんな中コロナ禍が始まり、撤退を決断しました",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "都内では廃業が相次ぎ、お客様が行き場を失う「整備難民」が増えています",
+    "url": "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "pass": 3
+   },
+   {
+    "quote": "廃業は増えていますが、仕事はたくさんあります",
+    "url": "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "pass": 3
+   }
+  ],
+  "項目7_払う額": [
+   {
+    "quote": "専業整備工場 : 年率0.86%増加、378万円",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "pass": 3
+   },
+   {
+    "quote": "兼業整備工場 ： 年率1.17%増加、406万円",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "pass": 3
+   },
+   {
+    "quote": "ディーラー整備工場 ： 年率1.35%増加、490万円",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "pass": 3
+   },
+   {
+    "quote": "1基1800万〜2000万円？ 地下タンク撤去費用のリアル",
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "現場の実態として、タンクの撤去には1基あたり1800万円から2000万円もの費用がかかります",
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "A. 時価純資産に営業利益の数年分を足した金額がベースですが、実務では「指定工場の有無」や「有効顧客リスト（1人1.5万円）」で大きく跳ね上がります",
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "ただし、タンク撤去には1基1800万円〜2000万円かかるため、老朽化が進む前に同業他社や異業種へ事業ごと譲渡（M&A）する方が圧倒的に有利です",
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "省力化の設備投資の効果（令和５年度調査）",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 生産性向上の事例調査（令和５年度）において、実際に設備投資した事業者における省力化効果を確認",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "‐ 上限額： １事業場当たり１５万円",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "●補助率1/2以内、2/3以内･･･ 補助額5万円～150万円未満",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "補助額150万円以上～400万円以下 ※条件により変化",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "150万円 → 75万円 (75万円補助）",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "58.8万円 → 14.7万円 (44.1万円補助）",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年最新】自動車整備工場が活用できる補助金7選｜採択事例付きで解説",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "補助金を活用すれば、設備投資にかかる費用の1/2〜2/3が補助されます",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車整備工場が活用できる補助金7選",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "補助金の対象になるか、5つのチェック",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "例えば、営業利益率5%の整備工場が500万円の補助金を受給した場合、同等の利益を売上で稼ごうとすると",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "５．４以外の自動車整備業向けの税制措置、補助金 .............................................................. 16",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "400～500 万円",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "200～300 万円",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "1,000～2,000 万円",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "200～300 万円 （トリプルテスター）",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "500～600 万円",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "400 万円",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "※各設備の「価格例」は令和元年 8 月～令和 2 年 7 月時点の価格",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "もしも資本金 1,000 万円の中小企業が設備を 500 万円で購入した場合、経営",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "10%＝50 万円（※）法人税額が軽減されます",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "※当該事業年度の法人税額の 20％が 50 万円以上だった場合",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "の用に供した場合、即時償却又は取得価格の 10％（資本金 3,000 万円超１億円",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "補助率：購入費用の1/3以内",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "上限額：1事業場当たり15万円",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "通常枠では、費用に応じて補助率1/2〜2/3（条件により変動）、インボイス枠では小規模事業者で4/5以内、中小企業で3/4以内の補助が受けられます",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "例えば、昨年の月商が500万円だった工場が、今年は550万円になったとします",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "550万円の売上をつくるために、会社が使った「時間」と「負荷」が大幅に増えているかもしれません",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "時間がかかる割に価格を上げられない仕事が10台なのか",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "例えば、ある作業に2時間かかり、部品代や外注費などを差し引いた粗利益が2万円残ったとします",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "単純化すれば、1時間当たり粗利益は1万円です",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "別の作業では、5時間かかったにもかかわらず、粗利益が2万円だったとします",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "どちらも粗利益は2万円です",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "最初の仕事なら5時間で理論上5万円の粗利益を生み出せます",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "後の仕事なら5時間使って2万円です",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "もう一つ、台数経営と密接につながっているのが価格です",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、考えなければならないのは、工賃には現在の作業代だけでなく、将来の整備能力を維持するための費用も含まれているということです",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "国土交通省も、自動車車体整備分野について、労務費の適切な価格転嫁を人材確保・育成の原資という観点から重要課題として位置付けています",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "これが分からなければ、賃上げできるのか、採用できるのか、設備投資できるのかも判断できません",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "例えば来月の売上目標を600万円と決めたとします",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "その時間から600万円の売上と必要利益を生み出せるのか",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "その利益は、さらなる人材教育や設備投資に使い、より良い循環を生み出しています",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   }
+  ],
+  "項目8_導入後の変化": [
+   {
+    "quote": "専 業 ： 自動車整備業の売上高が総売上高の50%をこえる事業場",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "pass": 3
+   },
+   {
+    "quote": "兼 業 ： 「自動車・部品用品・保険・石油販売等」の売上高が50%以上を占める事業場",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "pass": 3
+   },
+   {
+    "quote": "例えばディーラーであれば、車両販売での利益率を落とし、その後の整備売上で回収するといったビジネスモデルに少しづつ変化しています",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "pass": 3
+   },
+   {
+    "quote": "売上高5.9兆円",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 業界売上高は、約5.9兆円",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 自動車整備業の売上は、車検・法定点検など法定需要の影響を大きく受ける",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・ 1990年代は、車両保有台数の伸びにより総売上高が増加",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ともに、事故車修理の売上減少も重なり、整備業界の総売上高が減少",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "効率化、③整備士の身体的負担軽減、④検査の一部自動化、⑤行政手続のオンライン化 が柱",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "①作業管理のIT化により手作業を減らすことでの効率化",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "例えば、営業利益率5%の整備工場が500万円の補助金を受給した場合、同等の利益を売上で稼ごうとすると",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "1億円の売上",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "人手不足解消や業務効率化のための幅広い設備投資に活用できます",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車整備業界の実態についてみてみると、 年間整備売上高は約 5.6 兆円で、平",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "作業内容別に見ると、車検・定期点検・その他整備の売上が増加しており、整備",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "要員１人当たりの年間売上高は減少から増加傾向へ転じています",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "図 整備要員１人当たりの年間売上高の推移",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": " 老朽化した設備の更新や整備技術の高度化、作業の効率化に対応した設備の導入",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "4.売上高が伸びた",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "· 新型の複合試験機の導入により、 生産性向上を図り更なる売上高",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "· 機器の作業スペックが向上し、作業が効率化されたことでコスト",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "題としていた事務処理に関わる作業時間の効率化や誤記入の防",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "· 現在の人員体制 ・ 作業方法では工数面が制約となり、 売上を大幅",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "に増やすことは難しいため、 生産性を高めることで売上を増やし",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "· 新たな設備投資を行うことができ、 作業が効率化し、 納期短縮と",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "· 本店と支店との業務の効率化を図るため、 新たに整備事業と自動",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "事業承継 前は売上の減少によ り事業の存続 へ不安がありま",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "全国9.2万工場、売上高5.9兆円を誇る自動車整備業界",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "この5年間の集中投資期間を有効に活用し、自社の業務効率化と従業員の働きやすさを両立させることで、人材確保と収益性向上の好循環を生み出しましょう",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "売上が増えても、忙しさも増えているなら安心できない",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "日本自動車整備振興会連合会が2026年2月に公表した令和7年度自動車特定整備業実態調査では、総整備売上高は6兆6,592億円となり、4年連続で増加しました",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "ここで経営者が注意しなければならないのが、「売上が増えたから経営が良くなった」と単純に判断してしまうことです",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "売上だけを見れば10％増です",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "550万円の売上をつくるために、会社が使った「時間」と「負荷」が大幅に増えているかもしれません",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "その売上をつくるために、何時間使ったのか",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "売上だけ見ても、大きな違いが見えないことがあります",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "売上最大化より、安全と継続を含めた供給能力の管理が必要になっています",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "これからの整備業経営では、単純な売上総額だけでなく、一人の整備要員がどれだけの付加価値を生み出しているかを見る必要があるからです",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "専業工場とディーラーでは、整備要員一人当たりの年間整備売上高に大きな差があります",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "自社の整備士一人が現在いくらの売上と粗利益を生み出しているのかを把握し、それを前年、自社目標、業界データと比較すること",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "例えば来月の売上目標を600万円と決めたとします",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "その時間から600万円の売上と必要利益を生み出せるのか",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "仮に現在の人員と設備では500万円までしか安全に処理できないのであれば、売上600万円という目標そのものを考え直す必要があります",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "売上目標から人を酷使するのではなく、整備能力から売上と利益を設計する",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   }
+  ],
+  "項目3_目の高さ": [
+   {
+    "quote": "しかし、ガソリンスタンドの実務現場では、机上の計算だけでは測れない独自の相場観が存在します",
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "現場の実態として、タンクの撤去には1基あたり1800万円から2000万円もの費用がかかります",
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、実務現場での盲点となるのが「労働環境の設備投資」です",
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "レンタカーM&Aで事業を成功に導く戦略と現場の実態",
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "業務管理 社長指示 社員で共有 業務平準化",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "小規模事業者への徹底普及と現場支援のための工程表",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "先代の社長の高齢化により事業承継に至りました",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "事業承継は以前より検討していましたが、 先代社長が病で倒",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "省力化投資の成否は、現場の従業員の理解と協力にかかっています",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "と、まではいきませんが、現場スタッフのためにもイイ人に来てもらいたいという気持ちは強いです",
+    "url": "https://note.com/masaoshima/n/n7233c992f30b",
+    "pass": 3
+   },
+   {
+    "quote": "ということで、現場のスタッフにも聞いてみました",
+    "url": "https://note.com/masaoshima/n/n7233c992f30b",
+    "pass": 3
+   },
+   {
+    "quote": "現場の声② 資格がなくても成長意欲がある！",
+    "url": "https://note.com/masaoshima/n/n7233c992f30b",
+    "pass": 3
+   },
+   {
+    "quote": "現場の声③ 整備工場の勤務経験が３年あるとイイなー！（転職の場合）",
+    "url": "https://note.com/masaoshima/n/n7233c992f30b",
+    "pass": 3
+   },
+   {
+    "quote": "現場の声④ ディーラー勤務の経験無くてもOK！",
+    "url": "https://note.com/masaoshima/n/n7233c992f30b",
+    "pass": 3
+   },
+   {
+    "quote": "現場の声⑤ 経験浅い年上に教えるのはやりづらいです…",
+    "url": "https://note.com/masaoshima/n/n7233c992f30b",
+    "pass": 3
+   },
+   {
+    "quote": "現場の声⑥ 欲を言うなら整備士２級以上",
+    "url": "https://note.com/masaoshima/n/n7233c992f30b",
+    "pass": 3
+   },
+   {
+    "quote": "現場の声⑦ できれば40歳以下くらい（当整備工場の工場長がそのくらいの年齢です）",
+    "url": "https://note.com/masaoshima/n/n7233c992f30b",
+    "pass": 3
+   },
+   {
+    "quote": "経営者の希望よりも、こういう現場の意見を尊重してそれを求人広告に反映させるべきだと私たちは考えます",
+    "url": "https://note.com/masaoshima/n/n7233c992f30b",
+    "pass": 3
+   },
+   {
+    "quote": "新たに雇用することになっても現場スタッフと上手く馴染めないと辛い思いをさせてしまいます",
+    "url": "https://note.com/masaoshima/n/n7233c992f30b",
+    "pass": 3
+   },
+   {
+    "quote": "それを防ぐためには現場の声を尊重し、それに応えてくれる人材を見つけることが経営者の役割だと考えます",
+    "url": "https://note.com/masaoshima/n/n7233c992f30b",
+    "pass": 3
+   },
+   {
+    "quote": "会社経営者も、一緒に働く現場のスタッフも意欲ある人をサポートして共に成長したいと考えているはずです",
+    "url": "https://note.com/masaoshima/n/n7233c992f30b",
+    "pass": 3
+   },
+   {
+    "quote": "社長は毎日現場に入り、整備士も忙しく働いている",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、そのために整備士の残業が増え、社長も毎日現場に入り、休日出勤まで発生していたらどうでしょうか",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "一方、朝から晩まで働いているのに利益が残らず、残業が増え、社長も現場から抜けられず、整備士の給与も上げられないのであれば、それは繁盛ではありません",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "だから、忙しいときほど経営者は現場の感覚から少し離れて、数字を見る必要があります",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "昭和5年創業、四代目整備工場社長が犯した3つの大失敗",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "復活の鍵は「現場コミュニケーション｜後継者の為の事業承継マガジン",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "四代目として事業を率いる田中克昌社長（1969年生まれの55歳 ）は、M&Aによって既に3つの整備工場（指定工場）や板金工場を買収",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "整備実務経験がなく、別業種から4代目整備工場経営者に転身し「車のことは今でも分からない」と語る社長",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、田中社長が事業承継後に経験した",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "本日は、社長が事業を引き継がれてから経験された「3大失敗」について、お伺いしたいと思います",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "そして三つ目は、これら二つの失敗に共通するのですが、「現場の整備士との致命的なコミュニケーション不足」ですね",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "【失敗1】現場無視のトップダウン「ハイエース専門店計画」",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "現場がついてこず、結局1年ほどで撤退しました",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "社長になる前の話ですが、外から来た人間がいきなり始めた新規事業に、現場は戸惑うばかりだったと思います",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "そして三つ目の失敗が、整備現場とのコミュニケーションですね",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "現場の反応は違った、と",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "「うちでは整備できない」と現場から強い反発を受けました",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "始める前に現場としっかり話し合うことを怠ってしまった",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "社長ご自身が、ですか？",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "【整備工場経営者必見】社歴100年・70年の四代目経営者2人が語る \"アトツギ社長の苦悩と未来\"｜後継者の為の事業承継マガジン",
+    "url": "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "pass": 3
+   },
+   {
+    "quote": "【整備工場経営者必見】社歴100年・70年の四代目経営者2人が語る \"アトツギ社長の苦悩と未来\"",
+    "url": "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "pass": 3
+   },
+   {
+    "quote": "1930年創業のサンタクスグループ4代目・田中社長と、同じく4代目として社長を承継予定の1953年創業小川自動車・小川専務（4代目）",
+    "url": "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "pass": 3
+   },
+   {
+    "quote": "小学校の卒業文集に「小川自動車の社長」と書くほど、漠然とですが、意識はしていました",
+    "url": "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "pass": 3
+   },
+   {
+    "quote": "家業に戻る前はディーラーで働いていたのですが、自社に戻る（＝次期社長になる）と決まった時、最も不安だったのは",
+    "url": "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、実際に社長になると、不安を考える暇もなくなり、",
+    "url": "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "pass": 3
+   },
+   {
+    "quote": "サンタックスグループ・田中社長（左）、小川自動車・小川専務（右）",
+    "url": "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "pass": 3
+   },
+   {
+    "quote": "同じ言葉でも「社長が言ったか」「専務（私）が言ったか」で、受け止められ方が全く違います",
+    "url": "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "pass": 3
+   },
+   {
+    "quote": "「専務」と「社長」では、社員の反応はガラッと変わりますよ",
+    "url": "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "pass": 3
+   },
+   {
+    "quote": "小川自動車・小川専務（左）、サンタックスグループ・田中社長（右）",
+    "url": "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "pass": 3
+   },
+   {
+    "quote": "「社長の孤独」と社員との「対話」のジレンマ",
+    "url": "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "pass": 3
+   },
+   {
+    "quote": "社長になるまで待っていても仕方ないのですが…",
+    "url": "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "pass": 3
+   },
+   {
+    "quote": "現場の人は時間にルーズで、会議の時間に来ないこともあります",
+    "url": "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "pass": 3
+   },
+   {
+    "quote": "私より年上の彼から「この時間」と言われれば、現場も時間を作るようになりますから",
+    "url": "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "pass": 3
+   },
+   {
+    "quote": "今はまだ専務なのでそこまでではありませんが、社長の背中を見たり、自分が社長になった時を考えると、相当な「孤独感」があるだろうと想像しています",
+    "url": "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "pass": 3
+   }
+  ],
+  "項目6_聞いてくること": [
+   {
+    "quote": "【まとめ】ガソリンスタンドの事業承継は実績豊富な専門家への早期相談が鉄則",
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "自社の価値を毀損する前に、ガソリンスタンド業界の商流とM&A実務の双方を熟知した専門家へ相談することが鉄則です",
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "② 省力化設備を導入する整備工場の工員数要件の見直し",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "スキャンツール導入率（2024年度67％） 74％ 80％ 100％ 100％",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "業務支援システム導入率（2024年度70％） 76％ 82％ 100％ 100％",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 自動車整備業における省力化投資は 、①システム導入による入庫 ・作業管理、②スキャンツールによる故障探求の",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "②スキャンツール導入による故障箇所特定時間の短縮化",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "③電動リフト、門型洗浄機等の導入による車両整備時間の短縮、作業環境の向上",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "④自動検査装置を導入による、検査結果や記録簿作成の手書き工程やミスの減少",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "⑤OSSシステム導入による検査・登録申請窓口の待機時間減少、記録事務代行システム導入による国の窓口に行か",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "→ 自動検査機器（ライトテスター等）の導入",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ これに対して、今後導入したい設備・機器は、「リフト」「工具類」「自動検査機器」の順に多い",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "→ 「スキャンツール」は、導入した事業者による省力化効果の実感と、今後導入したい事業者の意識にギャップ",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "省力化の「効果があった」設備・機器 「今後導入したい」省力化設備・機器",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 「総務・人事・労務・給与」、「会計・財務・経営」、「入庫・作業管理」におけるシステム導入及び行政手続における",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 「整備工場向け統合管理システム」（注１）の導入により、整備工場における管理業務を一元的にシステム化可能",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ その他、故障探求、整備業務、検査業務、行政手続においても、機器やシステムの導入による省力化が重要",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "最新設備の導入やサービスの拡充を図りたいものの、高額な設備投資に踏み切れないという声を、弊社にも多くいただきます",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "返済不要のため、実質的に半額以下で設備を導入することが可能です",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "導入したい設備が補助金の対象になるか、",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "電話で相談（03-6820-1073）",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "機械装置費、システム構築費、技術導入費、運搬費、外注費、専門家経費など",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "事例①：アライメントリフト・タイヤチェンジャーの導入",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "事例①：指定工場用設備一式の導入（一般整備→車検整備への新事業）",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "事例③：整備機器一式の導入（中古車販売→自動車整備への新事業）",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "人手不足対応のための省力化設備導入を支援する補助金です",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "対象設備の導入を検討している場合は、まずカタログを確認してみてください",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "機械装置費、ソフトウェア導入費など",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "先進安全自動車（ASV）対応のスキャンツール導入",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "導入費用の1/3（上限あり）",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "OBD検査の義務化に対応するためにスキャンツールの導入は今後ますます重要になります",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "職場環境の改善費用、安全対策設備の導入費用、専門家によるリスクアセスメント費用など",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "に対応した設備や機器の導入が必要とされています",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "高度化に対応した設備や機器の導入が必要となっています",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "の導入による 作業環境の 改善等魅力ある職場環境づくりを心掛けて いくことが 必",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": " 老朽化した設備の更新や整備技術の高度化、作業の効率化に対応した設備の導入",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": " 省エネルギー設備の導入等によるコストの削減",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "4．省エネルギー設備の導入等によるコストの削減",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "＜支援措置を活用して導入された設備と効果の例＞",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・最新機器の導入により、検査の精度が",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "· 新型の複合試験機の導入により、 生産性向上を図り更なる売上高",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "取組内容 · 従来使用していた自動車検査用機器に代えて 新型の機器を導入した",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "· 新たな複合試験機の導入により、検査の精度が向上した",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "· 複合試験機やヘッドライトテスターの導入により作業を内製化",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "取組内容 · OSS 対応ソフトウェアを新たに導入した",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "取組内容 · 三次元車両計測装置、 ホイールアライメントテスターを新たに導入した",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "· 三次元車両計測装置の導入により、 車体の損傷が数値で確認でき",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "入庫・作業管理ソフトを導入すると、予約から作業完了までを一元管理できます",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "業界の調査事例では、管理システム導入により見積時間が2〜3日から即時対応へと大幅に短縮され、作業管理の効率も高まっています",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "スキャンツール（車両のコンピューターに接続して故障診断ができる機器）を導入することで、車両の電子制御システムにアクセスし、効率的に故障箇所を特定できます",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "リフトやタイヤチェンジャーなどの作業支援機器、門型洗浄機、そして適切な空調設備の導入が効果的です",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "これらの設備導入により、作業効率が向上するだけでなく、従業員の身体的負担が軽減され、長期的な健康維持と定着率向上につながります",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "特に門型洗浄機の導入は、手作業で行っていた洗車時間を大幅に削減できます",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "ライトテスター、サイドスリップテスター、ブレーキテスターなどの自動検査機器と、検査結果を自動記録するソフトウェアの導入が効果的です",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "業界の調査によれば、自動検査機器と記録ソフトの導入により、検査時間が3時間から2時間半程度へと約20％短縮された事例が報告されています",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "OSS（ワンストップサービス）申請システムと記録事務代行システムの導入により、オンラインでの手続きが可能になります",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "通常枠：整備工場向け統合管理システムの導入 例えば、顧客・車両管理、伝票発行、申請書類作成、車検業務管理などの機能を持つソフトウェアが対象となります",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "インボイス枠：受発注システムなどの導入 インターネットブラウザ上で受発注ができ、顧客・車両管理等の機能を持つソフトウェアなどが対象です",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "省力化設備を導入する整備工場の工員数要件の見直し",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "スキャンツール導入率：2024年度67%→2029年度100%",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   }
+  ],
+  "項目9_決め方": [
+   {
+    "quote": "かつては手厚い補助金がありましたが、現在は制度が縮小傾向にあります",
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "カーリースM&Aで事業を高く譲渡する戦略とリアルな査定基準",
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "① スキャンツール補助金（国土交通省） → 補助制度の見直しを検討",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "② 中小企業省力化投資補助金（中小企業庁） → 「カタログ注文型」の拡充",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "③ 「賃上げ」支援助成金パッケージ（厚生労働省） → 適用事例、申請ポイント等をとりまとめ、周知",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 中小企業省力化投資補助金の 「カタログ注文型」においては、自動車整備業界が活用可能な製品カテゴリが登録",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 国土交通省としては 、日本自動車機械器具工業会による製品カテゴリの登録を支援し 、同時に補助金についての",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "あわせて、補助金の周知を実施",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金では業務のIT化やインボイス制度に対応したソフトウェアの導入に対して経費の一部を補助",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "業務改善助成金 生産性向上・労働能率の増進に資する設備投資等",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "働き方改革推進支援助成金 取組の実施に要した経費の一部",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "人材開発支援助成金 訓練経費や訓練期間中の賃金の一部",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "人材確保等支援助成金 対象事業費用の２/３支給対象経費の１/２（上限57万円）",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "キャリアアップ助成金 労働者一人につき最大50万円",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "早期再就職支援等助成金 労働者一人につき 15万円～50万円等",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "特定求職者雇用開発助成金 対象労働者種別と企業規模に応じ、一人あたり60万～360万",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "産業雇用安定助成金 出向労働者の出向中の賃金の2/3など※上限額一人一日8,635円 23",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年最新】自動車整備工場が活用できる補助金7選｜採択事例付きで解説",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "「自動車整備工場・板金工場」が活用できる補助金",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "補助金を活用すれば、設備投資にかかる費用の1/2〜2/3が補助されます",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "「自分の工場でも使えるのか分からない」「どの補助金が合っているか分からない」という方は、ぜひ最後までお読みください",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車整備工場の補助金申請は、",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "導入したい設備が補助金の対象になるか、",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "どの補助金がいちばん有利かを、",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車整備工場が活用できる補助金7選",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "② 新事業進出補助金（旧：事業再構築補助金）",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社の採択事例（事業再構築補助金での実績）",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "補助金の対象になるか、5つのチェック",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車整備工場の補助金申請はRIGIDにお任せください",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "補助金は営業外収益として計上されるため、利益にほぼ直接影響します",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "例えば、営業利益率5%の整備工場が500万円の補助金を受給した場合、同等の利益を売上で稼ごうとすると",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "補助金の活用は、設備投資のハードルを下げるだけでなく、経営に大きなインパクトを与えます",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "際の行政による税制措置や補助金等の施策を紹介しますので、 併せてご活用くださ",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "５．４以外の自動車整備業向けの税制措置、補助金 .............................................................. 16",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "５．４以外の自動車整備業向けの税制措置、補助金",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": " ものづくり・商業・サービス高度連携促進補助金",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": " ものづくり・商業・サービス生産性向上促進補助金",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "したが、補助金を活用しプロモーションを強化したことで、",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "補助金を活用し、 新事業 （板金・塗装業）を開始することが",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "省力化投資を強力にバックアップ！活用すべき補助金・支援制度",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "自動車整備業の省力化投資を後押しするため、様々な補助金や支援制度が用意されています",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "「カタログ注文型」の補助金では、自動車整備業界が活用可能な設備・機器の製品カテゴリが登録されています",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "「賃上げ」支援助成金パッケージ（厚生労働省）",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "自動車整備業でも活用できる主な助成金には以下のようなものがあります：",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "業務改善助成金：生産性向上・労働能率の増進に資する設備投資等を支援",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "働き方改革推進支援助成金：働き方改革の取組実施に要した経費の一部を補助",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "人材開発支援助成金：従業員の訓練経費や訓練期間中の賃金の一部を補助",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "人材確保等支援助成金：人材確保や定着に関する取組費用を補助",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "今後、各助成金の具体的適用事例や申請のポイントをとりまとめ、日本自動車整備振興会連合会を通じて周知される予定です",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "特に補助金申請は初めての場合、手続きに戸惑うことも多いため、専門家のアドバイスを受けると安心です",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "省力化カタログ補助金への自動車整備製品登録追加",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、前例のない規模の補助金や専門家によるサポート体制も整備されつつあります",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "pass": 3
+   },
+   {
+    "quote": "当時、うちはリース事業が中心でした",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "ホームページもしっかり作り、プレスリリースも打ちました",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "私は「 いつもと変わり映えのしないリース車の整備だけでは飽きが来るので、高級輸入車やハイエースなど多種多様な車を整備できれば、メカニックたちの技術向上ややりがいにも繋がるはずだ」と、良かれと思っていました",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "1社では小さくても、複数社がまとまって台数が集まれば、リース会社などとの",
+    "url": "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "【2026年最新】自動車 整備工場 が活用できる 補助金 7選 — 【2026年最新】自動車 整備工場 が活用できる 補助金 7選 中小企業診断士事務所rigid https://rigid-consulting.com > jidoushaseibikoujyou",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年版】 整備工場 で使える 補助金 一覧と申請のポイント — 【2026年版】 整備工場 で使える 補助金 一覧と申請のポイント モビノワ https://mobinowa.com > column",
+    "url": "https://mobinowa.com/column/293/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【 自動車整備 士の転職】ド田舎の整備 工場経営者 が求める人材 ... 【 自動車整備 士の転職】ド田舎の整備 工場経営者 が求める人材 ... note https://note.com > キャリア > 転職・キャリアチェンジ",
+    "url": "https://note.com/masaoshima/n/n7233c992f30b",
+    "pass": 3
+   },
+   {
+    "quote": "第2回 予約が埋まっていても儲からない―― 整備工場 が「台数 ... 第2回 予約が埋まっていても儲からない―― 整備工場 が「台数 ... note https://note.com > ビジネス > 経営・マネジメント",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "昭和5年創業、四代目 整備工場 社長が犯した3つの大失敗。復活 ... 昭和5年創業、四代目 整備工場 社長が犯した3つの大失敗。復活 ... note https://note.com > ... > その他人物インタビュー",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "昭和5年創業、四代目 整備工場社長 が犯した3つの大失敗。復活 ... 昭和5年創業、四代目 整備工場社長 が犯した3つの大失敗。復活 ... note https://note.com > ... > その他人物インタビュー",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "【 整備工場経営者 必見】社歴100年・70年の四代目 経営者 2人 ... 【 整備工場経営者 必見】社歴100年・70年の四代目 経営者 2人 ... note https://note.com > ... > その他人物インタビュー",
+    "url": "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【自動車整備士の転職】ド田舎の整備工場経営者が求める人材とはどんな人物像・・・！？｜大島 真之",
+    "url": "https://note.com/masaoshima/n/n7233c992f30b",
+    "pass": 3
+   },
+   {
+    "quote": "【自動車整備士の転職】ド田舎の整備工場経営者が求める人材とはどんな人物像・・・！？",
+    "url": "https://note.com/masaoshima/n/n7233c992f30b",
+    "pass": 3
+   },
+   {
+    "quote": "新潟県長岡市で家業を継ぎ、車に関わる仕事をして10年！",
+    "url": "https://note.com/masaoshima/n/n7233c992f30b",
+    "pass": 3
+   },
+   {
+    "quote": "自動車整備工場/車の買取/新車・中古車販売の仕事をしています！",
+    "url": "https://note.com/masaoshima/n/n7233c992f30b",
+    "pass": 3
+   },
+   {
+    "quote": "この記事は転職を検討中の自動車整備士の方、またはこれから自動車整備士を目指そうという方へ向けて書きます。",
+    "url": "https://note.com/masaoshima/n/n7233c992f30b",
+    "pass": 3
+   },
+   {
+    "quote": "新潟県長岡市周辺地域の方に向けて書いていますが、お住まいの地域限らず整備の仕事に興味があればぜひ読んでみてください。",
+    "url": "https://note.com/masaoshima/n/n7233c992f30b",
+    "pass": 3
+   },
+   {
+    "quote": "自動車整備工場・自動車販売店の経営者がどんな人材を必要としているのか気になりませんか？",
+    "url": "https://note.com/masaoshima/n/n7233c992f30b",
+    "pass": 3
+   },
+   {
+    "quote": "人材不足で悩む整備士業界で、しかも新潟県という人手不足に悩む地域・・・",
+    "url": "https://note.com/masaoshima/n/n7233c992f30b",
+    "pass": 3
+   },
+   {
+    "quote": "第2回 予約が埋まっていても儲からない――整備工場が「台数経営」から脱却すべき理由｜木津俊彦",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "第2回 予約が埋まっていても儲からない――整備工場が「台数経営」から脱却すべき理由",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "こう聞けば、その整備工場は順調に経営できているように思えます。",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "ところが、決算書を見てみると利益がほとんど残っていない。",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "社長は毎日現場に入り、整備士も忙しく働いている。それでも賃上げする余裕がない。新しい設備を導入したくても資金が足りない。賞与を増やしたくても難しい。",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "自動車整備業では、こうした状態が決して珍しくありません。",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "なぜ、仕事があるのに儲からないのでしょうか。",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "私は、その原因の一つが、経営を「台数」で見ていることにあると考えています。",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "pass": 3
+   },
+   {
+    "quote": "昭和5年創業、四代目整備工場社長が犯した3つの大失敗。復活の鍵は「現場コミュニケーション｜後継者の為の事業承継マガジン",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "昭和5年創業、四代目整備工場社長が犯した3つの大失敗。復活の鍵は「現場コミュニケーション",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "1930年（昭和5年）創業、95年の歴史を誇る自動車整備工場「サンタックス」。四代目として事業を率いる田中克昌社長（1969年生まれの55歳 ）は、M&Aによって既に3つの整備工場（指定工場）や板金工場を買収。新興でもファンドでも業界外アウトサイダーでもなく、",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "経営者の思いと歴史を引き継ぐロールアップ戦略",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "」で事業を拡大し、業界でも注目を集める存在です。",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、その道のりは決して平坦なものではありませんでした。整備実務経験がなく、別業種から4代目整備工場経営者に転身し「車のことは今でも分からない」と語る社長。100年続く家業の歴史を背負って飛び込んだ世界で、「会社の更なる発展」を想うがゆえに犯した、痛い失敗がありました。",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "を赤裸々に語っていただきます。その苦い経験が、なぜ現在の",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "となったのか。すべての後継者、経営者に読んでいただきたいストーリーです。",
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "pass": 3
+   },
+   {
+    "quote": "【整備工場経営者必見】社歴100年・70年の四代目経営者2人が語る \"アトツギ社長の苦悩と未来\"｜後継者の為の事業承継マガジン",
+    "url": "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "pass": 3
+   },
+   {
+    "quote": "【整備工場経営者必見】社歴100年・70年の四代目経営者2人が語る \"アトツギ社長の苦悩と未来\"",
+    "url": "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "pass": 3
+   },
+   {
+    "quote": "1930年創業のサンタクスグループ4代目・田中社長と、同じく4代目として社長を承継予定の1953年創業小川自動車・小川専務（4代目）。歴史ある自動車整備工場の「アトツギ」であるお二人に、事業承継のリアルな不安、年上の従業員との壁、そしてDXやM&A戦略まで、赤裸々に語っていただきました。",
+    "url": "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "pass": 3
+   },
+   {
+    "quote": "-- 本日はよろしくお願い致します。お二人は四代目経営者ということで、まずは事業承継が決まった当時の「不安」についてお聞かせください。",
+    "url": "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "pass": 3
+   },
+   {
+    "quote": "よろしくお願いします。代表になって7年目になります。元々は、会社を承継するつもりはなかったのですが、ある時から「どうせやるならしっかりやりたい」と思うようになりました。当時、一番不安だったのは「株」の問題です。4代目ともなると株が分散してしまっており、自分が会社を大きくしようと思った時に、オーナーシップが自分にないと難しいと感じていました。また、従業員が本当についてきてくれるかという不安も大きかったです。",
+    "url": "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "pass": 3
+   },
+   {
+    "quote": "小川自動車の小川です。私は四代目の社長になる予定です。小学校の卒業文集に「小川自動車の社長」と書くほど、漠然とですが、意識はしていました。家業に戻る前はディーラーで働いていたのですが、自社に戻る（＝次期社長になる）と決まった時、最も不安だったのは",
+    "url": "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "pass": 3
+   },
+   {
+    "quote": "でした社員とその家族、ステークホルダーの人生を背負うことに、強烈な不安を感じました。「守りつつ、さらに拡大していかなければならない」というプレッシャーもありました。",
+    "url": "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "pass": 3
+   },
+   {
+    "quote": "その不安は私も同じでした。しかし、実際に社長になると、不安を考える暇もなくなり、",
+    "url": "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "pass": 3
+   }
+  ]
+ },
+ "figures": {
+  "工場数": [
+   {
+    "value": "2005",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "quote": "整備工場数と推移（2005-2023年）"
+   },
+   {
+    "value": "91,849",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "quote": "車の整備工場数：91,849工場"
+   },
+   {
+    "value": "2015",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "quote": "全国の整備工場数は、2015年まで毎年微増を続けていました"
+   },
+   {
+    "value": "５",
+    "url": "https://wwwtb.mlit.go.jp/kyushu/content/000321849.pdf",
+    "quote": "(7) 県別自動車整備工場数 令和５年３月末現在"
+   },
+   {
+    "value": "2024",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "quote": "指定工場数（2024年度3.0万工場） 3.02万工場 3.04万工場 3.1万工場 3.2万工場"
+   },
+   {
+    "value": "9",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "quote": "認証工場数：約 9.2 万工場"
+   },
+   {
+    "value": "2024",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "quote": "指定工場数：2024年度3.0万工場→2029年度3.1万工場"
+   }
+  ],
+  "金額_万円": [
+   {
+    "value": "378",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "quote": "専業整備工場 : 年率0.86%増加、378万円"
+   },
+   {
+    "value": "406",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "quote": "兼業整備工場 ： 年率1.17%増加、406万円"
+   },
+   {
+    "value": "490",
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "quote": "ディーラー整備工場 ： 年率1.35%増加、490万円"
+   },
+   {
+    "value": "2000",
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "quote": "1基1800万〜2000万円？ 地下タンク撤去費用のリアル"
+   },
+   {
+    "value": "1800",
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "quote": "現場の実態として、タンクの撤去には1基あたり1800万円から2000万円もの費用がかかります"
+   },
+   {
+    "value": "5",
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "quote": "A. 時価純資産に営業利益の数年分を足した金額がベースですが、実務では「指定工場の有無」や「有効顧客リスト（1人1.5万円）」で大きく跳ね上がります"
+   },
+   {
+    "value": "１５",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "quote": "‐ 上限額： １事業場当たり１５万円"
+   },
+   {
+    "value": "5",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "quote": "●補助率1/2以内、2/3以内･･･ 補助額5万円～150万円未満"
+   },
+   {
+    "value": "150",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "quote": "●補助率1/2以内、2/3以内･･･ 補助額5万円～150万円未満"
+   },
+   {
+    "value": "400",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "quote": "補助額150万円以上～400万円以下 ※条件により変化"
+   },
+   {
+    "value": "75",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "quote": "150万円 → 75万円 (75万円補助）"
+   },
+   {
+    "value": "8",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "quote": "58.8万円 → 14.7万円 (44.1万円補助）"
+   },
+   {
+    "value": "7",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "quote": "58.8万円 → 14.7万円 (44.1万円補助）"
+   },
+   {
+    "value": "1",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "quote": "58.8万円 → 14.7万円 (44.1万円補助）"
+   },
+   {
+    "value": "500",
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "quote": "例えば、営業利益率5%の整備工場が500万円の補助金を受給した場合、同等の利益を売上で稼ごうとすると"
+   },
+   {
+    "value": "500",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "quote": "400～500 万円"
+   },
+   {
+    "value": "300",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "quote": "200～300 万円"
+   },
+   {
+    "value": "2,000",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "quote": "1,000～2,000 万円"
+   },
+   {
+    "value": "600",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "quote": "500～600 万円"
+   },
+   {
+    "value": "400",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "quote": "400 万円"
+   },
+   {
+    "value": "1,000",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "quote": "もしも資本金 1,000 万円の中小企業が設備を 500 万円で購入した場合、経営"
+   },
+   {
+    "value": "50",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "quote": "10%＝50 万円（※）法人税額が軽減されます"
+   },
+   {
+    "value": "3,000",
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "quote": "の用に供した場合、即時償却又は取得価格の 10％（資本金 3,000 万円超１億円"
+   },
+   {
+    "value": "15",
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "quote": "上限額：1事業場当たり15万円"
+   },
+   {
+    "value": "500",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "quote": "例えば、昨年の月商が500万円だった工場が、今年は550万円になったとします"
+   },
+   {
+    "value": "550",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "quote": "例えば、昨年の月商が500万円だった工場が、今年は550万円になったとします"
+   },
+   {
+    "value": "2",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "quote": "例えば、ある作業に2時間かかり、部品代や外注費などを差し引いた粗利益が2万円残ったとします"
+   },
+   {
+    "value": "1",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "quote": "単純化すれば、1時間当たり粗利益は1万円です"
+   },
+   {
+    "value": "5",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "quote": "最初の仕事なら5時間で理論上5万円の粗利益を生み出せます"
+   },
+   {
+    "value": "600",
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "quote": "例えば来月の売上目標を600万円と決めたとします"
+   }
+  ]
+ },
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/250730.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/260824.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/230728a.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/240729.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/data/20250730.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jaspa.or.jp/member/data/num_change.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jaspa.or.jp/member/data/number.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wwwtb.mlit.go.jp/kyushu/content/000321849.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.saspa.or.jp/statistics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://forval-shoukei.jp/ss_lp/column/ss-haigyou-kaihi.html",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/booster_nobu/n/n4f9ffdee7698",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mrace.co.jp/story/story05/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mobinowa.com/column/293/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enecho.meti.go.jp/appli/public_offer/2025/0209_03.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://hojokin-agent.jp/subsidy/536",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enecho.meti.go.jp/appli/public_offer/2024/0124_02.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www8.cao.go.jp/kisei-kaikaku/suishin/meeting/bukai/20181127/181127bukai03.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finance.biggo.com/news/efc15c80-d936-4e8e-adae-6022f3a2bfe2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/zz08/n/n2317fd8d61f7?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nippon.com/en/articles/-/18587",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vocal.media/wheel/gasoline-just-lost-the-majority-the-repair-shop-already-knew",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/japandailydotjp/posts/japan-is-facing-a-deepening-shortage-of-auto-mechanics-with-more-than-five-job-o/1304812958355022/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/masaoshima/n/n7233c992f30b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "給油所数 推移 資源エネルギー庁 統計 SS数",
+   "results": [
+    "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/250730.html",
+    "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/260824.html",
+    "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/230728a.html",
+    "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/240729.html",
+    "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/data/20250730.pdf",
+    "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/sskasochi/",
+    "http://www.paj.gr.jp/statis/about",
+    "https://sanosemi.info/archives/214",
+    "https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/data/230728-2.pdf",
+    "https://www.paj.gr.jp/statis/faq/854"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "自動車整備工場数 認証工場 指定工場 統計 整備振興会",
+   "results": [
+    "https://www.jaspa.or.jp/member/data/num_change.html",
+    "https://www.jaspa.or.jp/member/data/number.html",
+    "https://seibii.co.jp/blog/contents/car_maintenance_industry_overview",
+    "https://wwwtb.mlit.go.jp/kyushu/content/000321849.pdf",
+    "https://www.saspa.or.jp/statistics",
+    "https://www.gaspa.or.jp/pdf/auth/auth_ichiran.pdf",
+    "https://mieaspa.or.jp/factory/",
+    "https://car.ttc.ac.jp/columns/car-maintenance-shop-difference/",
+    "https://ams.or.jp/?p=3877",
+    "https://wwwtb.mlit.go.jp/shikoku/content/000344869.pdf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ガソリンスタンド 経営者 インタビュー 後継者 廃業 課題",
+   "results": [
+    "https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy",
+    "https://forval-shoukei.jp/ss_lp/column/ss-haigyou-kaihi.html",
+    "https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "https://note.com/booster_nobu/n/n4f9ffdee7698",
+    "https://mrace.co.jp/story/story05/",
+    "https://equitybank.jp/column/1202/",
+    "https://www.diamondv.jp/article/ahdSyK48V7Uuk43kf3VzEf?",
+    "https://relay.town/entrustments/kurakinennryou",
+    "https://lenker.co.jp/case-ma-04",
+    "https://forval-shoukei.jp/ss_lp/column/ss-atotsugi-nashi.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "整備工場 経営 課題 整備士不足 設備投資 補助金",
+   "results": [
+    "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf",
+    "https://rigid-consulting.com/column/jidoushaseibikoujyou/",
+    "https://www.mlit.go.jp/jidosha/content/001473357.pdf",
+    "https://note.com/chic_deer1160/n/nd4649d5cbca7",
+    "https://mobinowa.com/column/293/",
+    "https://www.tokyo-kst.jp/shoryokuka-k09.html?srsltid=AY6E961GanSpnxDN7lECBacDAWt_6bDTOwjgM8zjjCX_jLNdDYPl33oR",
+    "https://inu-llc.co.jp/monohojo-automobile/",
+    "https://www.subsidyassociation.com/blog/categories/hojokin_syoryokuka",
+    "https://willshineoffice.com/4792/",
+    "https://rigid-consulting.com/column/【2026年最新】自動車整備工場の省力化に使える補/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ガソリンスタンド 設備 補助金 助成金 経産省",
+   "results": [
+    "https://www.enecho.meti.go.jp/appli/public_offer/2025/0209_03.html",
+    "https://hojokin-agent.jp/subsidy/536",
+    "https://www.enecho.meti.go.jp/appli/public_offer/2024/0124_02.html",
+    "https://www8.cao.go.jp/kisei-kaikaku/suishin/meeting/bukai/20181127/181127bukai03.pdf",
+    "https://corp.tanso-man.com/subsidy-blog/subsidies-for-gas-stations/",
+    "https://www.asahi.com/articles/ASV8R13HGV8RULFA00FM.html",
+    "https://www.enecho.meti.go.jp/appli/public_offer/2025/0204_02.html",
+    "https://x.com/meti_NIPPON/status/2032486876788171148",
+    "https://www.southagency.co.jp/subsidies/subsidy/a0WJ200000CDGzMMAX",
+    "https://shouene-hojokin.jp/articles/gasoline-shouene-hojokin/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "auto repair shop owner Japan Japan gas stations decline statistics auto repair shops number",
+   "results": [
+    "https://finance.biggo.com/news/efc15c80-d936-4e8e-adae-6022f3a2bfe2",
+    "https://note.com/zz08/n/n2317fd8d61f7?hl=en",
+    "https://www.nippon.com/en/articles/-/18587",
+    "https://vocal.media/wheel/gasoline-just-lost-the-majority-the-repair-shop-already-knew",
+    "https://www.facebook.com/japandailydotjp/posts/japan-is-facing-a-deepening-shortage-of-auto-mechanics-with-more-than-five-job-o/1304812958355022/",
+    "https://newsonjapan.com/article/150789.php",
+    "https://www.ibisworld.com/united-states/number-of-businesses/auto-mechanics/1689/",
+    "https://www.reddit.com/r/Justrolledintotheshop/comments/1p6dnaj/is_anybody_elses_shop_scarily_slow_right_now/",
+    "https://itif.org/publications/2026/04/20/explaining-the-relative-competitive-decline-of-americas-automotive-industry/",
+    "https://www.statista.com/statistics/1249258/japan-auto-repair-shop-number/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 自動車整備工場経営者",
+   "results": [
+    "https://note.com/masaoshima/n/n7233c992f30b",
+    "https://note.com/joyous_swift3677/n/nf4d4feb32aee",
+    "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "https://note.com/joyous_swift3677/n/n6361844a80c9",
+    "https://note.com/naopon1988/n/n6bfba1be7fa2",
+    "https://note.com/yosshiiii_9999/n/n11435a96a7a2",
+    "https://note.com/kamigakihiroyasu/n/ne008f3497e9f",
+    "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "https://note.com/joyous_condor298/n/n3095996730e4"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com 自動車整備工場経営者",
+   "results": [
+    "https://x.com/nalnet_official/status/2113442424706183295",
+    "https://x.com/JARWA1010025",
+    "https://x.com/nalnet_official/status/1921760994227028009",
+    "https://x.com/kenitiONO",
+    "https://x.com/nalnet_official/status/2113442190907322724",
+    "https://x.com/takuya_carride",
+    "https://x.com/aru_aru_iita_i",
+    "https://x.com/kurumaya_net",
+    "https://x.com/SUNTACS_Tanaka",
+    "https://x.com/Mukai_A_W"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com 自動車整備工場経営者",
+   "results": [
+    "https://cz.linkedin.com/jobs/view/%E5%96%B6%E6%A5%AD%EF%BC%8F%E8%87%AA%E5%8B%95%E8%BB%8A%E3%82%A2%E3%83%95%E3%82%BF%E3%83%BC%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88%E6%A5%AD%E7%95%8C%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%EF%BC%88%E9%9D%99%E5%B2%A1%EF%BC%89-at-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%95%E3%82%A1%E3%83%96%E3%83%AA%E3%82%AB%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%BA-4488102353",
+    "https://id.linkedin.com/jobs/view/%E5%96%B6%E6%A5%AD%EF%BC%8F%E8%87%AA%E5%8B%95%E8%BB%8A%E3%82%A2%E3%83%95%E3%82%BF%E3%83%BC%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88%E6%A5%AD%E7%95%8C%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%EF%BC%88%E4%BB%99%E5%8F%B0%EF%BC%89-at-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%95%E3%82%A1%E3%83%96%E3%83%AA%E3%82%AB%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%BA-4485284326",
+    "https://id.linkedin.com/jobs/view/%E5%96%B6%E6%A5%AD%EF%BC%8F%E8%87%AA%E5%8B%95%E8%BB%8A%E3%82%A2%E3%83%95%E3%82%BF%E3%83%BC%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88%E6%A5%AD%E7%95%8C%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%EF%BC%88%E9%AB%98%E5%B4%8E%EF%BC%89-at-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%95%E3%82%A1%E3%83%96%E3%83%AA%E3%82%AB%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%BA-4485289098",
+    "https://id.linkedin.com/jobs/view/%E5%96%B6%E6%A5%AD%EF%BC%8F%E8%87%AA%E5%8B%95%E8%BB%8A%E3%82%A2%E3%83%95%E3%82%BF%E3%83%BC%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88%E6%A5%AD%E7%95%8C%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%EF%BC%88%E5%9F%BC%E7%8E%89%EF%BC%89-at-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%95%E3%82%A1%E3%83%96%E3%83%AA%E3%82%AB%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%BA-4485354503",
+    "https://jp.linkedin.com/jobs/view/%E6%9D%B1%E9%9B%B2%EF%BC%88%E6%9D%B1%E4%BA%AC%EF%BC%89%EF%BD%9C%E9%9B%BB%E6%B0%97%E8%87%AA%E5%8B%95%E8%BB%8A%E6%95%B4%E5%82%99%E5%A3%AB-at-tesla-4475594330",
+    "https://jp.linkedin.com/jobs/view/%E3%80%90%E6%B9%98%E5%8D%97-%E8%87%AA%E5%8B%95%E8%BB%8A%E6%95%B4%E5%82%99%E5%A3%AB%E8%81%B7%E3%80%91%E3%82%B8%E3%83%A3%E3%82%AC%E3%83%BC%E3%83%A9%E3%83%B3%E3%83%89%E3%83%AD%E3%83%BC%E3%83%90%E3%83%BC%E3%83%87%E3%82%A3%E3%83%BC%E3%83%A9%E3%83%BC%E2%97%86%E5%B9%B4%E9%96%93%E4%BC%91%E6%97%A5120%E6%97%A5-%E8%BB%A2%E5%8B%A4%E3%81%AA%E3%81%97-at-doda-%E3%83%87%E3%83%A5%E3%83%BC%E3%83%80-4489103429",
+    "https://jp.linkedin.com/jobs/view/%E2%89%AA%E2%80%BB%E5%A4%9C%E5%8B%A4%E3%81%AA%E3%81%97%E2%89%AB%E3%83%A9%E3%82%A4%E3%83%89%E3%83%BB%E3%82%A2%E3%83%88%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%A1%E3%83%B3%E3%83%86%E3%83%8A%E3%83%B3%E3%82%B9%E3%80%90%E8%A4%87%E6%95%B0%E5%90%8D%E6%8E%A1%E7%94%A8-%E2%80%BB%E6%A5%AD%E7%95%8C%E4%B8%8D%E5%95%8F%E3%80%91-at-universal-studios-japan-usj-llc-4378279314",
+    "https://jp.linkedin.com/in/maki-chimura",
+    "https://za.linkedin.com/jobs/view/%E5%96%B6%E6%A5%AD%EF%BC%8F%E8%87%AA%E5%8B%95%E8%BB%8A%E3%82%A2%E3%83%95%E3%82%BF%E3%83%BC%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88%E6%A5%AD%E7%95%8C%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%EF%BC%88%E5%90%8D%E5%8F%A4%E5%B1%8B%EF%BC%89-at-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%95%E3%82%A1%E3%83%96%E3%83%AA%E3%82%AB%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%BA-4487590622",
+    "https://jp.linkedin.com/company/株式会社パーツワン"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com 自動車整備工場経営者",
+   "results": [
+    "https://www.facebook.com/jcitokyo/videos/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E8%81%B7%E5%A0%B4%E3%81%AB%E3%81%8A%E9%82%AA%E9%AD%94%E3%81%97%E3%81%BE%E3%81%99-%E6%9D%B1%E4%BA%ACjc%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E3%81%AE%E8%81%B7%E5%A0%B4%E3%81%B8%E8%A8%AA%E5%95%8F-%E7%A4%BE%E9%95%B7%E3%81%95%E3%82%93%E3%81%AE%E4%BA%BA%E6%9F%84-%E4%BB%95%E4%BA%8B%E3%81%AE%E3%82%84%E3%82%8A%E3%81%8C%E3%81%84-jc%E3%81%AB%E5%85%A5%E3%81%A3%E3%81%9F%E7%90%86%E7%94%B1-%E4%BB%8A%E5%9B%9E%E8%A8%AA%E5%95%8F%E3%81%97%E3%81%9F%E3%81%AE%E3%81%AF-%E6%98%AD%E5%92%8C32%E5%B9%B4%E5%89%B5%E6%A5%AD%E3%81%AE%E8%87%AA%E5%8B%95%E8%BB%8A%E6%95%B4%E5%82%99%E5%B7%A5%E5%A0%B4-%E6%9C%89/1032886495945670/",
+    "https://www.facebook.com/shien.newbiz/posts/%E7%B5%8C%E5%96%B6-ai-%E7%AC%AC3%E5%9B%9E-%E5%BF%99%E3%81%97%E3%81%84%E3%81%AE%E3%81%AB%E5%84%B2%E3%81%8B%E3%82%89%E3%81%AA%E3%81%84%E3%81%AE%E6%AD%A3%E4%BD%93-%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E6%96%B0%E4%BA%8B%E6%A5%AD%E6%94%AF%E6%8F%B4%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC-nabi%E7%99%BD%E9%87%91%E6%8B%85%E5%BD%93-%E5%89%B5%E6%A5%AD%E7%B5%8C%E5%96%B6%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%BC%E3%81%AE-%E6%B8%A9%E4%BA%95%E3%81%A7%E3%81%99-%E6%95%B4%E5%82%99%E5%A3%AB%E3%81%8C%E5%83%8D%E3%81%8F%E6%99%82%E9%96%93%E3%81%AE%E3%81%86%E3%81%A1/1598681522294874/",
+    "https://www.facebook.com/jarwa.or/posts/%E6%A5%AD%E7%95%8C%E6%83%85%E5%A0%B1%E8%87%AA%E5%8B%95%E8%BB%8A%E6%95%B4%E5%82%99%E4%BA%8B%E6%A5%AD%E8%80%85%E3%81%AE%E5%80%92%E7%94%A3%E4%BC%91%E5%BB%83%E6%A5%AD%E8%A7%A3%E6%95%A3%E5%8B%95%E5%90%91%E8%87%AA%E5%8B%95%E8%BB%8A%E6%95%B4%E5%82%99%E4%BA%8B%E6%A5%AD%E8%80%85%E3%81%AE%E5%B8%82%E5%A0%B4%E3%81%8B%E3%82%89%E3%81%AE%E9%80%80%E5%A0%B4%E3%81%8C%E9%81%8E%E5%8E%BB%E6%9C%80%E5%A4%9A%E3%83%9A%E3%83%BC%E3%82%B9-%E6%B7%B1%E5%88%BB%E3%81%AA%E6%95%B4%E5%82%99%E5%A3%AB%E4%B8%8D%E8%B6%B3%E8%8B%A5%E5%B9%B4%E5%B1%A4%E3%82%92%E3%81%A9%E3%81%86%E5%8F%96%E3%82%8A%E8%BE%BC%E3%82%80%E3%81%8B%E3%81%8C%E8%AA%B2%E9%A1%8C-%E5%80%92%E7%94%A3%E3%81%BE%E3%81%9F%E3%81%AF%E4%BC%91%E5%BB%83%E6%A5%AD%E8%A7%A3%E6%95%A3/1019852133479276/",
+    "https://www.facebook.com/jcitokyo/videos/%E6%9D%B1%E4%BA%ACjc%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E3%81%AE-%E4%BE%A1%E5%80%A4%E8%A6%B3%E3%82%84%E3%81%93%E3%81%A0%E3%82%8F%E3%82%8A%E3%81%AE%E3%83%9E%E3%82%A4%E3%83%AB%E3%83%BC%E3%83%AB%E3%82%92-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC-%E8%87%AA%E8%BA%AB%E3%81%A7%E5%A4%A7%E5%88%87%E3%81%AB%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%83%9E%E3%82%A4%E3%83%AB%E3%83%BC%E3%83%AB%E4%BE%A1%E5%80%A4%E8%A6%B3-%E3%83%9E%E3%82%A4%E3%83%AB%E3%83%BC%E3%83%AB%E3%82%92%E5%AE%88%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AB%E5%BF%83%E3%81%8C%E3%81%91%E3%81%A6%E3%81%84%E3%82%8B%E3%81%93%E3%81%A8-%E4%BB%8A%E5%9B%9E%E8%A8%AA%E5%95%8F%E3%81%97%E3%81%9F%E3%81%AE%E3%81%AF/2965006540539183/",
+    "https://www.facebook.com/HKTDC.Japan/posts/%E9%A6%99%E6%B8%AF%E3%81%AE%E8%B5%B7%E6%A5%AD%E5%AE%B6%E3%83%80%E3%83%8B%E3%83%BC%E3%83%81%E3%83%A3%E3%83%B3%E6%B0%8F%E3%81%AF%E3%83%89%E3%83%A9%E3%82%A4%E3%83%90%E3%83%BC%E3%81%A8%E8%87%AA%E5%8B%95%E8%BB%8A%E4%BF%AE%E7%90%86%E5%B7%A5%E5%A0%B4%E3%82%92%E3%81%A4%E3%81%AA%E3%81%90%E3%82%A2%E3%83%97%E3%83%AA%E3%82%92%E9%96%8B%E7%99%BA%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AAautomate%E3%81%AF%E8%87%AA%E5%8B%95%E8%BB%8A%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%BC%E3%81%A8%E5%B9%85%E5%BA%83%E3%81%84%E3%82%AB%E3%83%BC%E3%83%A1%E3%83%B3%E3%83%86%E3%83%8A%E3%83%B3%E3%82%B9%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97/1242089406228750/",
+    "https://www.facebook.com/jcitokyo/posts/%E6%9D%B1%E4%BA%ACjc%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E3%81%AE%E4%BE%A1%E5%80%A4%E8%A6%B3%E3%82%84%E3%81%93%E3%81%A0%E3%82%8F%E3%82%8A%E3%81%AE%E3%83%9E%E3%82%A4%E3%83%AB%E3%83%BC%E3%83%AB%E3%82%92%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%EF%B8%8F%E8%87%AA%E8%BA%AB%E3%81%A7%E5%A4%A7%E5%88%87%E3%81%AB%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%83%9E%E3%82%A4%E3%83%AB%E3%83%BC%E3%83%AB%E4%BE%A1%E5%80%A4%E8%A6%B3%E3%83%9E%E3%82%A4%E3%83%AB%E3%83%BC%E3%83%AB%E3%82%92%E5%AE%88%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AB%E5%BF%83%E3%81%8C%E3%81%91%E3%81%A6%E3%81%84%E3%82%8B%E3%81%93%E3%81%A8%E4%BB%8A%E5%9B%9E%E8%A8%AA%E5%95%8F%E3%81%97%E3%81%9F%E3%81%AE%E3%81%AF%E6%98%AD%E5%92%8C32/1584675763688942/",
+    "https://www.facebook.com/jcitokyo/posts/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E8%81%B7%E5%A0%B4%E3%81%AB%E3%81%8A%E9%82%AA%E9%AD%94%E3%81%97%E3%81%BE%E3%81%99%E6%9D%B1%E4%BA%ACjc%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E3%81%AE%E8%81%B7%E5%A0%B4%E3%81%B8%E8%A8%AA%E5%95%8F%EF%B8%8F%E7%A4%BE%E9%95%B7%E3%81%95%E3%82%93%E3%81%AE%E4%BA%BA%E6%9F%84%E4%BB%95%E4%BA%8B%E3%81%AE%E3%82%84%E3%82%8A%E3%81%8C%E3%81%84jc%E3%81%AB%E5%85%A5%E3%81%A3%E3%81%9F%E7%90%86%E7%94%B1%E4%BB%8A%E5%9B%9E%E8%A8%AA%E5%95%8F%E3%81%97%E3%81%9F%E3%81%AE%E3%81%AF%E6%98%AD%E5%92%8C32%E5%B9%B4%E5%89%B5%E6%A5%AD%E3%81%AE%E8%87%AA%E5%8B%95%E8%BB%8A%E6%95%B4%E5%82%99%E5%B7%A5%E5%A0%B4%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E6%9D%B1%E4%BA%AC%E3%83%AD/1579079260915259/",
+    "https://www.facebook.com/matsushimahd/posts/%E7%B5%B5%E6%9C%AC%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86-%E3%81%8F%E3%82%8B%E3%81%BE%E3%81%AE%E3%81%8A%E3%81%84%E3%81%97%E3%82%83%E3%81%95%E3%82%93%E4%BA%AC%E9%83%BD%E7%94%A3%E6%A5%AD%E5%A4%A7%E5%AD%A6-%E7%B5%8C%E5%96%B6%E5%AD%A6%E9%83%A8-%E4%BC%8A%E5%90%B9%E3%82%BC%E3%83%9F%E3%83%8A%E3%83%BC%E3%83%AB10%E6%9C%9F%E7%94%9F%E3%81%AF%E8%87%AA%E5%8B%95%E8%BB%8A%E6%95%B4%E5%82%99%E5%A3%AB%E3%81%AE%E4%BB%95%E4%BA%8B%E3%82%92%E3%83%86%E3%83%BC%E3%83%9E%E3%81%A8%E3%81%97%E3%81%9F%E7%B5%B5%E6%9C%AC%E3%82%92%E5%88%B6%E4%BD%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E8%AA%B2%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%82%92%E5%AE%9F%E6%96%BD%E3%81%99%E3%82%8B%E3%82%BC%E3%83%9F%E6%B4%BB%E5%8B%95/2621277014650164/?locale=ja_JP",
+    "https://www.facebook.com/isumirinnri/posts/1%E6%9C%8815%E6%97%A5%E6%9C%A8%E3%81%AE%E3%83%A2%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E3%81%AF%E5%8D%83%E5%8E%9F%E5%80%AB%E7%90%86%E6%B3%95%E4%BA%BA%E4%BC%9A-%E5%B0%82%E4%BB%BB%E5%B9%B9%E4%BA%8B%E6%9C%89-%E5%B1%B1%E5%80%89%E8%87%AA%E5%8B%95%E8%BB%8A%E6%95%B4%E5%82%99%E5%B7%A5%E5%A0%B4%E5%BE%A1%E5%9C%92%E7%94%9F%E5%B9%B8%E9%9B%84%E3%81%BF%E3%81%9D%E3%81%AE%E3%81%86%E3%82%86%E3%81%8D%E3%81%8A%E6%B0%8F%E3%81%AB%E3%82%88%E3%82%8A%E4%B8%96%E3%81%AE%E3%81%9F%E3%82%81%E5%BE%8C%E3%81%AE%E3%81%9F%E3%82%81%E4%BB%8A%E3%81%AE%E7%A7%81%E3%81%9F%E3%81%A1%E3%81%AB%E4%BD%95%E3%81%8C%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%AE%E3%81%8B%E3%81%A8%E3%81%84%E3%81%86/1194694859534479/",
+    "https://www.facebook.com/shu.takahashi.750/posts/%E5%BD%93%E9%99%A2%E3%81%AF%E7%A7%81%E3%81%AE%E7%88%B6%E3%81%8C%E5%96%B6%E3%82%93%E3%81%A7%E3%81%84%E3%81%9F%E8%87%AA%E5%8B%95%E8%BB%8A%E6%95%B4%E5%82%99%E5%B7%A5%E5%A0%B4%E7%8F%BE%E5%9C%A8%E3%81%AF%E9%96%89%E6%A5%AD%E3%81%AE%E8%A3%8F%E6%89%8B%E3%81%AB%E3%81%82%E3%82%8B%E3%81%AE%E3%81%A7%E3%81%99%E3%81%8C%E3%81%9D%E3%81%AE%E5%B7%A5%E5%A0%B4%E3%81%AB%E3%81%82%E3%82%8B%E6%A9%9F%E6%A2%B0%E3%82%84%E5%B7%A5%E5%85%B7%E3%81%AF%E5%8F%A4%E3%81%84%E3%81%91%E3%81%A9%E3%81%9D%E3%81%AE%E3%81%BE%E3%81%BE%E3%81%82%E3%82%8A%E4%BD%BF%E3%81%88%E3%82%8B%E3%81%AE%E3%81%A7%E4%BB%8A%E3%81%A0%E3%81%A8%E3%82%BF%E3%82%A4%E3%83%A4%E4%BA%A4%E6%8F%9B%E3%81%A8%E3%81%8B%E3%81%A7%E6%9C%89%E5%8A%B9%E3%81%AB%E4%BD%BF%E3%81%88%E3%81%AF%E8%89%AF/3320191224834678/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "自動車整備工場経営者 note 社長",
+   "results": [
+    "https://note.com/joyous_swift3677/n/nf4d4feb32aee",
+    "https://note.com/jigyo_shokei/n/n0bea21bfe72b",
+    "https://note.com/joyous_swift3677/n/n0cba80cb5b82",
+    "https://note.com/jigyo_shokei/n/nfc6346596f58",
+    "https://note.com/seibii_official/n/naf25b6b32d44",
+    "https://note.com/joyous_condor298/n/n3095996730e4",
+    "https://forval-shoukei.jp/car_lp/column/seibi-kazoku-genkai.html",
+    "https://www.youtube.com/watch?v=wBwV5yheOzU",
+    "https://note.com/naopon1988/n/n6bfba1be7fa2",
+    "https://note.com/jigyo_shokei/n/n323e6a675288"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "自動車整備工場経営者 X 投稿",
+   "results": [
+    "https://www.youtube.com/watch?v=eokiQWjwhwc",
+    "https://x.com/kenitiONO",
+    "https://www.car-musou.net/",
+    "https://lb-creation.co.jp/car_maintenance/",
+    "https://www.aba-j.or.jp/info/industry/24636/",
+    "https://www.youtube.com/watch?v=UozjNMSFOcs",
+    "https://mobinowa.com/column/",
+    "https://nal-mt.co.jp/category/info/",
+    "https://onemove.co.jp/posts/onelab-141-tire-car-shop-sns-quality",
+    "https://x.com/Flow_Factory_JP"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "auto repair shop owner Japan site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/in/david-waits-a1aba515",
+    "https://jp.linkedin.com/in/abraham-akinwale-ojo-1020a1b",
+    "https://www.linkedin.com/in/daniel-schrier-38138b128",
+    "https://www.linkedin.com/in/tom-potter-82908a55",
+    "https://www.linkedin.com/in/philip-poe-443a5215b",
+    "https://jp.linkedin.com/in/naoki-kawaguchi-7b80921a5",
+    "https://fj.linkedin.com/in/vinit-chand-115ab8292",
+    "https://jp.linkedin.com/in/jun-haruki",
+    "https://jp.linkedin.com/in/knightpontus",
+    "https://jp.linkedin.com/in/toshiyuki-shimegi-96876934"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {}
+}

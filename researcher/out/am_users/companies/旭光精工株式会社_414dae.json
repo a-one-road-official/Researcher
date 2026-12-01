@@ -1,0 +1,1048 @@
+{
+ "name": "旭光精工株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T04:47:22.470030+00:00",
+ "official_url": "https://www.kyokko-seiko.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社 〒601-8205 京都市南区久世殿城町88番地 Tel. 075-932-2141（代表）　Fax. 075-933-0787",
+    "url": "https://www.kyokko-seiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "〒601-8205 京都市南区久世殿城町88番地 Tel. 075-932-2141（代表）　Fax. 075-933-0787",
+    "url": "https://www.kyokko-seiko.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "自動省力化機器、事務機器、電子機器、医療用機器等の設計・製造および販売​",
+    "url": "https://www.kyokko-seiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "【関連事業所",
+    "value": "京都工場】",
+    "url": "https://www.kyokko-seiko.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "120名（本社42名・野洲33名・豊川45名）",
+    "url": "https://www.kyokko-seiko.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主たる納入先",
+    "value": "株式会社村田製作所 コニカミノルタ株式会社 コニカミノルタジャパン株式会社 グラフテック株式会社 三菱重工機械システム株式会社 パナソニック株式会社 ダイニック株式会社 株式会社松風 株式会社コーナン・メディカル 株式会社SCREENホールディングス PSi Laser GmbH（ドイツ） Covergold Limited（英国）",
+    "url": "https://www.kyokko-seiko.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "関連会社",
+    "value": "高知旭光精工株式会社（機械加工専門会社）",
+    "url": "https://www.kyokko-seiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "京都工場",
+    "value": "〒601-8205 京都市南区久世殿城町88番地 Tel. 075-932-2591（代表）　Fax. 075-932-2592",
+    "url": "https://www.kyokko-seiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "野洲工場",
+    "value": "〒520-2313 滋賀県野洲市大篠原1736 Tel. 077-587-5011（代表）　Fax. 077-587-5013",
+    "url": "https://www.kyokko-seiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "豊川工場",
+    "value": "〒442-0844 愛知県豊川市小田渕町3丁目34 Tel. 0533-95-7660（代表）　Fax. 0533-95-7662",
+    "url": "https://www.kyokko-seiko.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役社長",
+    "value": "瀬川 晋弘",
+    "url": "https://www.kyokko-seiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役副社長",
+    "value": "渡邉 拓也",
+    "url": "https://www.kyokko-seiko.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "お客様に満足いただける製品をご提案・ご提供いたします",
+    "url": "https://www.kyokko-seiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「自慢のできるものづくりに取り組み、自信のある製品を提供する」",
+    "url": "https://www.kyokko-seiko.co.jp/service/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様に喜んでいただける製品を製作し、ご提供して参ります",
+    "url": "https://www.kyokko-seiko.co.jp/service/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "高知旭光精工では、アルミやステンレス等の金属素材における精密機械加工の専門集団として製造、測定検査、表面処理対応まで一貫し、お客様のニーズに合った様々な製品づくりに貢献しています",
+    "url": "https://www.kyokko-seiko.co.jp/service/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "各種製品づくりにおいて、お客様が必要とされる部品の加工を設計段階から承っています",
+    "url": "https://www.kyokko-seiko.co.jp/service/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "工程内検査を経て、製品の最終検査を行います",
+    "url": "https://www.kyokko-seiko.co.jp/service/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "製品を梱包し、お客様のもとへ発送",
+    "url": "https://www.kyokko-seiko.co.jp/service/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "製品が完成したらお客様のもとへ納品いたします",
+    "url": "https://www.kyokko-seiko.co.jp/service/fa/",
+    "pass": 1
+   },
+   {
+    "quote": "anufacturing）、お客様のブランドで製品を生産を行うOEM（",
+    "url": "https://www.kyokko-seiko.co.jp/service/os/",
+    "pass": 1
+   },
+   {
+    "quote": "オーダーメイドの開発設計からオリジナルブランド製品や量産品の生産まで、お客様のニーズに合わせて対応いたします",
+    "url": "https://www.kyokko-seiko.co.jp/service/os/",
+    "pass": 1
+   },
+   {
+    "quote": "長年の経験で獲得した「紙搬送技術」「画像処理技術」を応用し、オフィスや医療現場を効率化する情報機器や医療機器等のオーダーメイド製品の開発設計・製造に取り組みます",
+    "url": "https://www.kyokko-seiko.co.jp/service/os/",
+    "pass": 1
+   },
+   {
+    "quote": "紙だけでなくフィルム・合成シートなどにも搬送技術を応用しオフィス機器業界に限らず様々な業界で役立つ製品を開発・製造します",
+    "url": "https://www.kyokko-seiko.co.jp/service/os/",
+    "pass": 1
+   },
+   {
+    "quote": "コストダウンを可能にしながら性能もしっかり確保する製品をお届けできるよう尽力しています",
+    "url": "https://www.kyokko-seiko.co.jp/service/os/",
+    "pass": 1
+   },
+   {
+    "quote": "旭光精工では自社製品の開発にも積極的に取り組んでいます",
+    "url": "https://www.kyokko-seiko.co.jp/service/os/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のニッチな要求に応えられる製品、市場に求められる製品の開発のため、徹底的に課題と向き合い、地道な努力を欠かしません",
+    "url": "https://www.kyokko-seiko.co.jp/service/os/",
+    "pass": 1
+   },
+   {
+    "quote": "旭光精工では製品の開発設計から量産、品質保証までONE-STOPでご対応いたします",
+    "url": "https://www.kyokko-seiko.co.jp/service/os/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の望んでいる製品・仕様を完成品まで具現化するため、「こんな製品が欲しい」とご相談をいただきましたらまず既存の製品を拝見し、その製品に対する課題をヒアリング",
+    "url": "https://www.kyokko-seiko.co.jp/service/os/",
+    "pass": 1
+   },
+   {
+    "quote": "これまでの量産化経験をもとに、低価格高品質な製品にするための設計を行います",
+    "url": "https://www.kyokko-seiko.co.jp/service/os/",
+    "pass": 1
+   },
+   {
+    "quote": "求められている規格を満たしているか、お客様の要望に応えられているか、製品の検査・評価を行います",
+    "url": "https://www.kyokko-seiko.co.jp/service/os/",
+    "pass": 1
+   },
+   {
+    "quote": "品質規格に基づき、当社が生産した製品の品質を保証します",
+    "url": "https://www.kyokko-seiko.co.jp/service/os/",
+    "pass": 1
+   },
+   {
+    "quote": "製品に傷や汚れがつかないように、また精密機器が壊れないように適切に梱包し、発送します",
+    "url": "https://www.kyokko-seiko.co.jp/service/os/",
+    "pass": 1
+   },
+   {
+    "quote": "納入・製造実績-OEM/ODM製品 | 旭光精工株式会社",
+    "url": "https://www.kyokko-seiko.co.jp/works/product/oem_odm/",
+    "pass": 1
+   },
+   {
+    "quote": "納入・製造実績-自社製品 | 旭光精工株式会社",
+    "url": "https://www.kyokko-seiko.co.jp/works/product/own_products/",
+    "pass": 1
+   },
+   {
+    "quote": "製品名 O MSP821H ブラックトナ - A Nw",
+    "url": "https://www.kyokko-seiko.co.jp/assets/img/service/os/file_sds.PDF",
+    "pass": 2
+   },
+   {
+    "quote": "10 製品についての情報』 1 情報無",
+    "url": "https://www.kyokko-seiko.co.jp/assets/img/service/os/file_sds.PDF",
+    "pass": 2
+   },
+   {
+    "quote": "10 製品についての情報! 1 情報無",
+    "url": "https://www.kyokko-seiko.co.jp/assets/img/service/os/file_sds.PDF",
+    "pass": 2
+   },
+   {
+    "quote": "00 製品についての情報』 In DODD AAR ,4 時間 半閉鎖貼付試験 OECD404) 1刺激性な",
+    "url": "https://www.kyokko-seiko.co.jp/assets/img/service/os/file_sds.PDF",
+    "pass": 2
+   },
+   {
+    "quote": "10 製品についての情報』 1 {] LocallLymphINodelAssayl(LLNAIOECD429)思陰性I",
+    "url": "https://www.kyokko-seiko.co.jp/assets/img/service/os/file_sds.PDF",
+    "pass": 2
+   },
+   {
+    "quote": "製品についての情報』 0 Ames試験(TA98TA100TA1535TA1537TA1538IWP2uvrA)H 陰性1",
+    "url": "https://www.kyokko-seiko.co.jp/assets/img/service/os/file_sds.PDF",
+    "pass": 2
+   },
+   {
+    "quote": "10 製品についての情報I 情報無",
+    "url": "https://www.kyokko-seiko.co.jp/assets/img/service/os/file_sds.PDF",
+    "pass": 2
+   },
+   {
+    "quote": "旭光精工の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2055281/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(17)",
+    "url": "https://mono.ipros.com/company/detail/2055281/category/",
+    "pass": 3
+   },
+   {
+    "quote": "ニーズに合った様々な製品づくりに貢献しています",
+    "url": "https://mono.ipros.com/company/detail/2055281/category/",
+    "pass": 3
+   },
+   {
+    "quote": "蔵書デジタル化事業に弊社製品２７０台採択されました！情報機器・医療機器等のOEM・ODMなら旭光精工へ",
+    "url": "https://mono.ipros.com/company/detail/2055281/category/",
+    "pass": 3
+   },
+   {
+    "quote": "オーダーメイド製品の開発設計・製造を行っております",
+    "url": "https://mono.ipros.com/company/detail/2055281/category/",
+    "pass": 3
+   },
+   {
+    "quote": "オーダーメイドの開発設計からオリジナルブランド製品や量産品の生産まで",
+    "url": "https://mono.ipros.com/company/detail/2055281/category/",
+    "pass": 3
+   },
+   {
+    "quote": "自動省力化機械で生産性向上・品質向上・省人化等による製造コスト低減を実現！※図説付き製品事例集・効果資料進呈中",
+    "url": "https://mono.ipros.com/company/detail/2055281/category/",
+    "pass": 3
+   },
+   {
+    "quote": "写真やイラスト付きでわかりやすい製品事例集です",
+    "url": "https://mono.ipros.com/company/detail/2055281/category/",
+    "pass": 3
+   },
+   {
+    "quote": "また、自社のオリジナル製品も開発",
+    "url": "https://mono.ipros.com/company/detail/2055281/category/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "オーダーメイドの自動省力化機械を提供します",
+    "url": "https://www.kyokko-seiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のご要望に合わせ​オーダーメイドで自動化装置を作ります",
+    "url": "https://www.kyokko-seiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "中量生産から多品種少量生産に対応した調達を得意とします",
+    "url": "https://www.kyokko-seiko.co.jp/service/fa/",
+    "pass": 1
+   },
+   {
+    "quote": "オーダーメイドの開発設計からオリジナルブランド製品や量産品の生産まで、お客様のニーズに合わせて対応いたします",
+    "url": "https://www.kyokko-seiko.co.jp/service/os/",
+    "pass": 1
+   },
+   {
+    "quote": "長年の経験で獲得した「紙搬送技術」「画像処理技術」を応用し、オフィスや医療現場を効率化する情報機器や医療機器等のオーダーメイド製品の開発設計・製造に取り組みます",
+    "url": "https://www.kyokko-seiko.co.jp/service/os/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種小ロットに対応するため、セル生産方式及びバッチ生産方式を導入しています",
+    "url": "https://www.kyokko-seiko.co.jp/service/os/",
+    "pass": 1
+   },
+   {
+    "quote": "旭光精工では、多品種少量の人手によるユニット等の組立業務も承っております",
+    "url": "https://www.kyokko-seiko.co.jp/service/maintenance/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社島津製作所の「光電式分光光度計焔光装置」の共同試作成功",
+    "url": "https://www.kyokko-seiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "通商産業省より「自記干渉平面度計」の試作に関し、",
+    "url": "https://www.kyokko-seiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "昭和40年度機械設備など試作研究助成金を受ける",
+    "url": "https://www.kyokko-seiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "オーダーメイド製品の開発設計・製造を行っております",
+    "url": "https://mono.ipros.com/company/detail/2055281/category/",
+    "pass": 3
+   },
+   {
+    "quote": "オーダーメイドの開発設計からオリジナルブランド製品や量産品の生産まで",
+    "url": "https://mono.ipros.com/company/detail/2055281/category/",
+    "pass": 3
+   },
+   {
+    "quote": "様々な場所で使われる精密機器を、オーダーメイドで小ロットからお作りします！",
+    "url": "https://mono.ipros.com/company/detail/2055281/category/",
+    "pass": 3
+   },
+   {
+    "quote": "精密機器を、オーダーメイドで小ロットからお作りします",
+    "url": "https://mono.ipros.com/company/detail/2055281/category/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "工場の自動省力化機械や情報機器・医療機器の製造を中心に、",
+    "url": "https://www.kyokko-seiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "情報機器、自動車、医療、食品、文具等の​あらゆる業種のお客様のご要望に沿った​自動省力化機械を提供しています",
+    "url": "https://www.kyokko-seiko.co.jp/service/fa/",
+    "pass": 1
+   },
+   {
+    "quote": "長年培った生産技術やノウハウにより、照明関連・医療機器・食品関連・電子機器製造など幅広い分野の製造設備設計に対応可能です",
+    "url": "https://www.kyokko-seiko.co.jp/service/fa/",
+    "pass": 1
+   },
+   {
+    "quote": "長年の経験で獲得した「紙搬送技術」「画像処理技術」を応用し、オフィスや医療現場を効率化する情報機器や医療機器等のオーダーメイド製品の開発設計・製造に取り組みます",
+    "url": "https://www.kyokko-seiko.co.jp/service/os/",
+    "pass": 1
+   },
+   {
+    "quote": "情報機器・医療機器等の機構設計、シート状（紙・フィルム等）の搬送設計を得意としています",
+    "url": "https://www.kyokko-seiko.co.jp/service/os/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器製造業：登録NO.23BZ200280",
+    "url": "https://www.kyokko-seiko.co.jp/service/os/",
+    "pass": 1
+   },
+   {
+    "quote": "自動省力化機器、事務機器、電子機器、医療用機器等の設計・製造および販売​",
+    "url": "https://www.kyokko-seiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器製造業 ： 登録No.23BZ200280（豊川工場）",
+    "url": "https://www.kyokko-seiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "・ワールドワイドに医療関連機器を提供します",
+    "url": "https://www.kyokko-seiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "1944年精密金型製造から創業した当社は、2024年創業80年を迎えることができました",
+    "url": "https://www.kyokko-seiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器製造業：登録No.23BZ200280",
+    "url": "https://www.kyokko-seiko.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "６軸ロボット",
+    "url": "https://www.kyokko-seiko.co.jp/works/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器製造業：登録No.23BZ200280",
+    "url": "https://www.kyokko-seiko.co.jp/works/",
+    "pass": 1
+   },
+   {
+    "quote": "#６軸ロボット",
+    "url": "https://www.kyokko-seiko.co.jp/works/product/oem_odm/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器製造業：登録No.23BZ200280",
+    "url": "https://www.kyokko-seiko.co.jp/works/product/oem_odm/",
+    "pass": 1
+   },
+   {
+    "quote": "#６軸ロボット",
+    "url": "https://www.kyokko-seiko.co.jp/works/product/own_products/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器製造業：登録No.23BZ200280",
+    "url": "https://www.kyokko-seiko.co.jp/works/product/own_products/",
+    "pass": 1
+   },
+   {
+    "quote": "#６軸ロボット",
+    "url": "https://www.kyokko-seiko.co.jp/works/product/factory_automation/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器製造業：登録No.23BZ200280",
+    "url": "https://www.kyokko-seiko.co.jp/works/product/factory_automation/",
+    "pass": 1
+   },
+   {
+    "quote": "#６軸ロボット",
+    "url": "https://www.kyokko-seiko.co.jp/works/tag/%E3%83%AA%E3%83%8D%E3%83%B3%E6%A5%AD%E7%95%8C%E8%A8%AD%E5%82%99/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器製造業：登録No.23BZ200280",
+    "url": "https://www.kyokko-seiko.co.jp/works/tag/%E3%83%AA%E3%83%8D%E3%83%B3%E6%A5%AD%E7%95%8C%E8%A8%AD%E5%82%99/",
+    "pass": 1
+   },
+   {
+    "quote": "蔵書デジタル化事業に弊社製品２７０台採択されました！情報機器・医療機器等のOEM・ODMなら旭光精工へ",
+    "url": "https://mono.ipros.com/company/detail/2055281/category/",
+    "pass": 3
+   },
+   {
+    "quote": "オフィスや医療現場を効率化する情報機器や医療機器等の",
+    "url": "https://mono.ipros.com/company/detail/2055281/category/",
+    "pass": 3
+   },
+   {
+    "quote": "事務機器・医療機器等のオーダー製作承ります！★大企業との共同開発実績あり★",
+    "url": "https://mono.ipros.com/company/detail/2055281/category/",
+    "pass": 3
+   },
+   {
+    "quote": "オフィスや店舗、医療現場など、あらゆる場所で使われる精密機器をオーダー製作いたします",
+    "url": "https://mono.ipros.com/company/detail/2055281/category/",
+    "pass": 3
+   },
+   {
+    "quote": "事務機器・医療機器等のオーダー製作承ります★大企業との共同開発実績あり★",
+    "url": "https://mono.ipros.com/company/detail/2055281/category/",
+    "pass": 3
+   },
+   {
+    "quote": "オフィスや店舗、医療現場など、様々な場所で使われる精密機器をオーダー製作いたします",
+    "url": "https://mono.ipros.com/company/detail/2055281/category/",
+    "pass": 3
+   },
+   {
+    "quote": "旭光精工は、オフィスや店舗、医療現場など、様々な場所で使われる",
+    "url": "https://mono.ipros.com/company/detail/2055281/category/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車業界を中心に、医療、事務用品、食品メーカー等、さまざまな",
+    "url": "https://mono.ipros.com/company/detail/2055281/category/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "設計・製造のご依頼、お問い合わせ",
+    "url": "https://www.kyokko-seiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "設計・製造のご依頼、お問い合わせ",
+    "url": "https://www.kyokko-seiko.co.jp/service/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "設計・製造のご依頼、お問い合わせ",
+    "url": "https://www.kyokko-seiko.co.jp/service/fa/",
+    "pass": 1
+   },
+   {
+    "quote": "設計・製造のご依頼、お問い合わせ",
+    "url": "https://www.kyokko-seiko.co.jp/service/os/",
+    "pass": 1
+   },
+   {
+    "quote": "営業・製造担当者より、WEB 面談、メールまたはお電話などで、案件のヒアリングを実施させていただきます",
+    "url": "https://www.kyokko-seiko.co.jp/service/maintenance/",
+    "pass": 1
+   },
+   {
+    "quote": "設計・製造のご依頼、お問い合わせ",
+    "url": "https://www.kyokko-seiko.co.jp/service/maintenance/",
+    "pass": 1
+   },
+   {
+    "quote": "設計・製造のご依頼、お問い合わせ",
+    "url": "https://www.kyokko-seiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "設計・製造のご依頼、お問い合わせ",
+    "url": "https://www.kyokko-seiko.co.jp/factory/",
+    "pass": 1
+   },
+   {
+    "quote": "設計・製造のご依頼、お問い合わせ",
+    "url": "https://www.kyokko-seiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "設計・製造のご依頼、お問い合わせ",
+    "url": "https://www.kyokko-seiko.co.jp/news/30206/",
+    "pass": 1
+   },
+   {
+    "quote": "設計・製造のご依頼、お問い合わせ",
+    "url": "https://www.kyokko-seiko.co.jp/news/30104/",
+    "pass": 1
+   },
+   {
+    "quote": "設計・製造のご依頼、お問い合わせ",
+    "url": "https://www.kyokko-seiko.co.jp/news/30065/",
+    "pass": 1
+   },
+   {
+    "quote": "設計・製造のご依頼、お問い合わせ",
+    "url": "https://www.kyokko-seiko.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "設計・製造のご依頼、お問い合わせ",
+    "url": "https://www.kyokko-seiko.co.jp/works/",
+    "pass": 1
+   },
+   {
+    "quote": "設計・製造のご依頼、お問い合わせ",
+    "url": "https://www.kyokko-seiko.co.jp/works/product/oem_odm/",
+    "pass": 1
+   },
+   {
+    "quote": "設計・製造のご依頼、お問い合わせ",
+    "url": "https://www.kyokko-seiko.co.jp/works/product/own_products/",
+    "pass": 1
+   },
+   {
+    "quote": "設計・製造のご依頼、お問い合わせ",
+    "url": "https://www.kyokko-seiko.co.jp/works/product/factory_automation/",
+    "pass": 1
+   },
+   {
+    "quote": "設計・製造のご依頼、お問い合わせ",
+    "url": "https://www.kyokko-seiko.co.jp/works/tag/%E3%83%AA%E3%83%8D%E3%83%B3%E6%A5%AD%E7%95%8C%E8%A8%AD%E5%82%99/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "2.0次元CAD CAM×2台",
+    "url": "https://www.kyokko-seiko.co.jp/service/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "2.5次元CAD CAM×3台",
+    "url": "https://www.kyokko-seiko.co.jp/service/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "3次元CAD CAM",
+    "url": "https://www.kyokko-seiko.co.jp/service/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "Mastercam ミルレベル3",
+    "url": "https://www.kyokko-seiko.co.jp/service/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "ARIAL 0 1 7K. PYARIA AM",
+    "url": "https://www.kyokko-seiko.co.jp/assets/img/service/os/file_sds.PDF",
+    "pass": 2
+   },
+   {
+    "quote": "0 U 0 oo 第 FEN) OUR AMER) EEO 2mg/m3 ,I 4%} EE] 8mg/m31",
+    "url": "https://www.kyokko-seiko.co.jp/assets/img/service/os/file_sds.PDF",
+    "pass": 2
+   },
+   {
+    "quote": "00 物理的状態ノ形状』 1 粉末",
+    "url": "https://www.kyokko-seiko.co.jp/assets/img/service/os/file_sds.PDF",
+    "pass": 2
+   },
+   {
+    "quote": "製品についての情報』 0 Ames試験(TA98TA100TA1535TA1537TA1538IWP2uvrA)H 陰性1",
+    "url": "https://www.kyokko-seiko.co.jp/assets/img/service/os/file_sds.PDF",
+    "pass": 2
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "0 0 ポリエステル樹脂 80 (901 三公開I",
+    "url": "https://www.kyokko-seiko.co.jp/assets/img/service/os/file_sds.PDF",
+    "pass": 2
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "旭光精工株式会社 — 弊社では、製造ラインのFA化のご提案やOA機器電子部品などの設計・試作・量産まで、ワンストップでご提供させていただいております。精密機器・OA機器・自動化省力化機械のことなら旭光精工(きょっこうせいこう)にお任せください。",
+    "url": "http://www.kyokko-seiko.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "受託設計／製造 | 事業紹介 | 旭光精工株式会社 — 弊社では、製造ラインのFA化のご提案やOA機器電子部品などの設計・試作・量産まで、ワンストップでご提供させていただいております。精密機器・OA機器・自動化省力化機械のことなら旭光精工(きょっこうせいこう)にお任せください。",
+    "url": "https://www.kyokko-seiko.co.jp/service/os/",
+    "pass": 3
+   },
+   {
+    "quote": "旭光精工の製品・サービス一覧｜イプロスものづくり — May 8, 2025 · 旭光精工 の製品・サービス一覧です。 製造ラインのFA化のご提案やオフィス機器電子部品などの設計・試作・量産まで、3拠点独立生産体制でワンストップでご提供します。 創業80年。",
+    "url": "https://mono.ipros.com/company/detail/2055281/category/",
+    "pass": 3
+   },
+   {
+    "quote": "旭光精工のカタログ一覧 | イプロスものづくり — May 8, 2025 · 旭光精工のカタログ一覧です。無料でダウンロードできます。旭光精工は、製造ラインのFA化のご提案やオフィス機器電子部品などの設計・試作・量産まで、3拠点独立生産体制でワンストップでご提供します。創業80年。精密金型と治具、ゲージ類の試作を始まりに、独自のオプト ...",
+    "url": "https://mono.ipros.com/company/detail/2055281/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "旭光精工の製品・サービス一覧｜イプロス — 旭光精工 の製品・サービス一覧です。 製造ラインのFA化のご提案やオフィス機器電子部品などの設計・試作・量産まで、3拠点独立生産体制でワンストップでご提供します。 創業80周年。",
+    "url": "https://www.ipros.com/company/detail/2055281/category/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要・経営理念・代表挨拶・沿革 | 旭光精工株式会社 — 社名 旭光精工株式会社（キョッコウセイコウ） 所在地 本社 〒601-8205 京都市南区久世殿城町88番地 Tel. 075-932-2141（代表） Fax. 075-933-0787 京都工場 〒601-8205 京都市南区久世殿城町88番地 Tel. 075-932-2591（代表） Fax. 075-932-2592 野洲工場 〒520-2313 滋賀県野洲市大篠原1736 Tel. 077-587-5011（代表） Fax. 077-587 ...",
+    "url": "https://www.kyokko-seiko.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "旭光精工株式会社 — 弊社では、製造ラインのFA化のご提案やOA機器電子部品などの設計・試作・量産まで、ワンストップでご提供させていただいております。精密機器・OA機器・自動化省力化機械のことなら旭光精工(きょっこうせいこう)にお任せください。",
+    "url": "https://www.kyokko-seiko.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "サポート（代理店様向け） | 旭光精工株式会社 — 高知県宿毛市平田町戸内字扇3433-18 法人番号：T6130001010566 旭光精工について - 会社案内 - 事業拠点 事業紹介 - FA事業 - OS事業 - 金属部品加工事業 - メンテナンス事業 納入・製造実績 新着情報 お問い合わせ 採用情報 / 社員紹介 カタログダウンロード サポート ...",
+    "url": "https://www.kyokko-seiko.co.jp/support/",
+    "pass": 3
+   },
+   {
+    "quote": "旭光精工株式会社 へのお問い合わせ — 京都にて創業77年。 電子部品製造関連・照明設備関連・事務用品製造関連・食品製造関連・医療関連など、あらゆる分野の自動化、省力化設備製作事業並びに精密部品加工事業を行っています。 ロボット制御技術・サーボモータ制御技術等のメカトロ制御技術を基にした、企画・構想～設計 ...",
+    "url": "https://form.evort.jp/kksk/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "【高知県立地企業合同企業説明会 参加企業紹介 】 【機械加工の専門集... 【機械加工の専門集団】高知旭光精工株式会社 高知県立地企業合同企業説明会の四万十市会場に参加します ️ ぜひ、会場にお越しください💁🏻♀️ pref.kochi.lg.jp/soshiki/150201… #高知県立地企業合同企業説明会 #高知就職",
+    "url": "https://x.com/kochi_rich/status/1570645182315630594",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "旭光精工（株） | LinkedIn 旭光精工（株） 機械製造業 京都市南区、京都府 4人のフォロワー",
+    "url": "https://jp.linkedin.com/company/旭光精工（株）",
+    "pass": 3
+   },
+   {
+    "quote": "藤井 隆 - 旭光精工株式会社 - 京都工場営業部 | LinkedIn旭光 (上海)精密模具有限公司 - LinkedIn朱旭光 - 经理 - 银川精工有限公司 - 领英洪梁 - Chief Executive Officer - 无锡市藤本旭光精工科技有限公司 |...平野＠旭光精工さま hirano - 旭光精工㈱ - 嘱託 | LinkedIn 旭光精工株式会社 - 京都工場営業部 · 貴社の困り事をご相談ください。当社の生産技術・設備を利用していただき、 当社の技術者と解決へ、共に進めて行きましょう。 · 職歴: 旭光精工（株） · 学歴: 京都工芸繊維大学工業短期大学部 · 場所: 日本 · LinkedInのつながり500人以上。10億人の ... 旭光 (上海)精密模具有限公司 Machinery Manufacturing 上海市, 上海市 14 followers 经理",
+    "url": "https://jp.linkedin.com/in/隆-藤井-a5780b118",
+    "pass": 3
+   },
+   {
+    "quote": "洪梁 - Chief Executive Officer - 无锡市藤本旭光精工科技有限公司 |... Chief Executive Officer - 无锡市藤本旭光精工科技有限公司 · 工作经历: 无锡市藤本旭光精工科技有限公司 · 教育经历: 瑞士洛桑国际管理发展学院 (IMD) - 商学院 · 地点: 无锡 · 85 位领英好友。在领英 (一个拥有 10 亿会员的职业社区) 查看洪梁的职业档案。",
+    "url": "https://cn.linkedin.com/in/梁-洪-43961514a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "旭光精工株式会社 | Kyoto-shi Kyoto - Facebook 旭光精工株式会社, Kyoto, Japan. Local business",
+    "url": "https://www.facebook.com/100066660614168/",
+    "pass": 3
+   },
+   {
+    "quote": "旭光精工株式会社 - Facebook May 17, 2014 · Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/旭光精工株式会社-631661150253016/",
+    "pass": 3
+   },
+   {
+    "quote": "高知旭光精工株式会社 - Facebook 高知旭光精工株式会社",
+    "url": "https://www.facebook.com/高知旭光精工株式会社-109354693839308/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kyokko-seiko.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyokko-seiko.co.jp/service/metal/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyokko-seiko.co.jp/service/fa/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyokko-seiko.co.jp/service/os/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyokko-seiko.co.jp/service/maintenance/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyokko-seiko.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyokko-seiko.co.jp/factory/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyokko-seiko.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyokko-seiko.co.jp/news/30206/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyokko-seiko.co.jp/news/30104/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyokko-seiko.co.jp/news/30065/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyokko-seiko.co.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyokko-seiko.co.jp/works/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyokko-seiko.co.jp/works/product/oem_odm/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyokko-seiko.co.jp/works/product/own_products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyokko-seiko.co.jp/works/product/factory_automation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyokko-seiko.co.jp/works/tag/%E3%83%AA%E3%83%8D%E3%83%B3%E6%A5%AD%E7%95%8C%E8%A8%AD%E5%82%99/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.kyokko-seiko.co.jp/assets/img/service/os/file_sds.PDF",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.kyokko-seiko.co.jp/assets/img/company/img_kv.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kyokko-seiko.co.jp/assets/img/index/img_company.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2055281/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asahiseiko.co.jp/corporate/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-kyokko.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/kochi_rich/status/1570645182315630594",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/旭光精工（株）",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/隆-藤井-a5780b118",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/in/梁-洪-43961514a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100066660614168/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/旭光精工株式会社-631661150253016/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/高知旭光精工株式会社-109354693839308/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "旭光精工 取扱製品 試作 小ロット",
+   "results": [
+    "http://www.kyokko-seiko.co.jp/",
+    "https://www.kyokko-seiko.co.jp/service/os/",
+    "https://mono.ipros.com/company/detail/2055281/category/",
+    "https://mono.ipros.com/company/detail/2055281/catalog/",
+    "https://www.ipros.com/company/detail/2055281/category/",
+    "https://www.ipros.com/company/detail/2055281/category/66421/",
+    "https://asakura-seiko.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "旭光精工 会社概要 事業内容",
+   "results": [
+    "https://www.kyokko-seiko.co.jp/company/",
+    "http://www.kyokko-seiko.co.jp/",
+    "https://www.asahiseiko.co.jp/corporate/outline/",
+    "https://asahisk-mfg.com/aboutus/company_profile/",
+    "https://k-kyokko.co.jp/service/",
+    "https://k-kyokko.co.jp/company/",
+    "https://www.asahiseiko.co.jp/corporate/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "旭光精工 お問い合わせ メール",
+   "results": [
+    "https://k-kyokko.co.jp/contact/",
+    "https://www.kyokko-seiko.co.jp/",
+    "https://www.kyokko-seiko.co.jp/support/",
+    "https://www.asahiseiko.co.jp/contact/",
+    "https://form.evort.jp/kksk/contact",
+    "https://www.asahiseiko.com/contact/",
+    "https://asahisk-mfg.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 旭光精工",
+   "results": [
+    "https://note.com/kyokko_sensor",
+    "https://note.com/kyokko_sensor/n/ne6f243658e2a",
+    "https://note.com/peetaro_room/n/na6f083228433",
+    "https://note.com/eringi6234/n/n74c40b82758f",
+    "https://note.com/paul1211/n/nffe9c9af75b7",
+    "https://note.com/ru_114514/n/n0dfe863f307c",
+    "https://note.com/unknown01/n/n61bbfa457beb"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 旭光精工",
+   "results": [
+    "https://jf.x.com/images/media-preview/2124030073296859516",
+    "https://jf.x.com/images/media-preview/2121848515911413821",
+    "https://x.com/",
+    "https://x.com/kochi_rich/status/1570645182315630594",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/KyokkoBussan",
+    "https://x.com/kyokko_recruit"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 旭光精工",
+   "results": [
+    "https://jp.linkedin.com/company/旭光精工（株）",
+    "https://www.linkedin.com/pub/dir/masakazu/hirano",
+    "https://jp.linkedin.com/in/隆-藤井-a5780b118",
+    "https://cn.linkedin.com/in/梁-洪-43961514a",
+    "https://jp.linkedin.com/in/hirano-平野＠旭光精工さま-05083aa4",
+    "https://www.linkedin.com/company/旭光-上海-精密模具有限公司",
+    "https://cn.linkedin.com/in/旭光-朱-a03782155"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 旭光精工",
+   "results": [
+    "https://www.facebook.com/100066660614168/",
+    "https://www.facebook.com/旭光精工株式会社-631661150253016/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/高知旭光精工株式会社-109354693839308/",
+    "https://www.facebook.com/tl1954/",
+    "https://www.facebook.com/sankyo.seiki/videos/旭光精工さんのセミナーが始まりました旭光精工-fif未来工業展/358907964677682/",
+    "https://www.facebook.com/saleseasahi/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "旭光精工 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "http://www.kyokko-seiko.co.jp/",
+    "https://www.kyokko-seiko.co.jp/company/",
+    "https://news.3rd-in.co.jp/article/9c0bfdb0-685d-11f1-b80a-9ca3ba09c411",
+    "https://prtimes.jp/main/html/rd/p/000000005.000167384.html",
+    "https://aeo.idaeo.ai/ai/旭光精工株式会社/ja/news/2026-06-15-代表取締役-副社長の就任-および新経営体制決定のお知らせ",
+    "https://www.asahiseiko.co.jp/corporate/ir/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "旭光精工 X 投稿",
+   "results": [
+    "https://www.kyokko-seiko.co.jp/",
+    "https://www.instagram.com/p/DOxmV2BD-mz/",
+    "https://www.instagram.com/p/DRRRrAID7lG/",
+    "https://www.youtube.com/channel/UCKpKCLOvXB521KnDQhO2dWA",
+    "https://www.kyokko-seiko.co.jp/en/",
+    "https://x.com/HiHi_0930/status/2106722071808192731",
+    "https://www.asahiseiko.co.jp/corporate/ir/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式17頁／PDF・画像3件／外部10頁・検索9回）"
+ }
+}

@@ -1,0 +1,1530 @@
+{
+ "name": "Ensoconnect",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜状態なし",
+ "researched_at": "2026-12-01T04:50:27.053999+00:00",
+ "official_url": "https://ensoconnect.com",
+ "identified_by": "given",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "Emails",
+    "value": "1 email 2 emails Unlimited",
+    "url": "https://ensoconnect.com/pricing",
+    "pass": 1
+   }
+  ],
+  "株主": [
+   {
+    "label": "4. Seed Round",
+    "value": "10-Nov-2021 $1.61M   Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/463000-24",
+    "pass": 3
+   },
+   {
+    "label": "3. Seed Round",
+    "value": "31-Aug-2020    Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/463000-24",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Write a reply... press / for quick actions",
+    "url": "https://ensoconnect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ask, edit, or import content…",
+    "url": "https://ensoconnect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Compare to previous checkout",
+    "url": "https://ensoconnect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Missing variables: opconvert, reservations, opprice, listings, exconvert, exprice, petconvert, petprice",
+    "url": "https://ensoconnect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Operational Upsells Price",
+    "url": "https://ensoconnect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Missing variables: opprice",
+    "url": "https://ensoconnect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "experiences & activities Price",
+    "url": "https://ensoconnect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Missing variables: exprice",
+    "url": "https://ensoconnect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Missing variables: petprice",
+    "url": "https://ensoconnect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Enso Connect is used by boutique hotels, aparthotels and serviced apartments, hostels, resorts and multi-property hotel groups, as well as short-term and vacation rental managers. It integrates with hotel systems such as Mews and Cloudbeds and with vacation rental PMSs such as Guesty, Hostaway, Hostfully, Lodgify, OwnerRez, Streamline, and Track.",
+    "url": "https://ensoconnect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Workflows let you trigger messages and actions on real guest events, branch on your own conditions, and reach guests on the right channel. The Boarding Pass is fully branded and configured per property, so every brand in your portfolio gets its own guest journey.",
+    "url": "https://ensoconnect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How long does onboarding take?",
+    "url": "https://ensoconnect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Most operators are live in under a week. A dedicated onboarding manager connects your PMS, imports your listings, sets up your knowledge base and workflows, and trains your team.",
+    "url": "https://ensoconnect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We improve our products and advertising by using Microsoft Clarity to see how you use our website. By using our site, you agree that we and Microsoft can collect and use this data.",
+    "url": "https://ensoconnect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our privacy statement has more details.",
+    "url": "https://ensoconnect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Omega Rentals grew from 2 to 19 UK properties and a 12-bedroom hotel in three years, and earned five figures with Enso Connect's Boarding Pass, signed house rules and damage waivers.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Goldnest, a 240+ property manager in Dallas-Fort Worth and Houston, adds an average of $30K a month in upsells and damage waivers with Enso Connect on Guesty.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "See how Smart BNB, a 130-unit property manager in Nice, unified guest messaging, automated 68% of communications, and earned $8K in monthly upsells with Enso Connect.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Upgraded Property Management: 50% Growth, 3.83x ROI",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how Upgraded Property Management a tech-enabled short-term rental start-up in Bristol grew listings 50% and hit 3.83x cash ROI using Enso Connect.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how a 30-property STR concierge on the French Riviera automated upsells and fees with Enso Connect - generating €1,821 in new revenue in under two weeks, with zero manual outreach. They chose Enso Connect over SuiteOp in the software assessment process.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How Upstay, a 400-property vacation rental and boutique hotel operator on Guesty PMS, uses Enso Connect to run two brands on one platform, maintain Airbnb Superhost status across accounts, and drive $130K in guest upsell revenue across five markets.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How a 112-property ski operator unified six Airbnb accounts, added $48/listing in monthly upsells, and boosted guest satisfaction with Enso Connect.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "April 22, 2026",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "A 115-property concierge on the Brittany coast layered Enso Connect on top of Guesty PMS, consolidated its portfolio, freed up its team, and built an AI teammate called Julie.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Managing 27 Vacation Rental Properties Solo, With 73% Messages Automated",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "One founder. 27 properties. A 300-kilometer radius. See how Homely Stay uses Enso Connect to automate guest communication, streamline operations, and deliver hotel-level hospitality without a hotel-sized team.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Operator of 14 luxury floating short-term rentals across U.S. marinas uses Enso Connect to turn every booking into a full guest experience - romance packages, private chefs, spa. Their target: $50+ in upsell revenue per stay. They consistently beat it. Here's how.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How a Parisian boutique aparthotel added €50 per stay with upsells while scaling to 170 properties through digital guest experience, AI and automation.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "1 Month to ROI: Scaling Premium Guest Experience in Vacation Rentals",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "See how Spanish STR company scaled 250+ vacation properties, generated extra €15K in month one and cut operations time 75% with AI-powered upsells and guest messaging.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "A boutique Australian short-term rental brand centralized guest communication, automated key pre-arrival steps, and boosted revenue with upsells, with Enso Connect and Guesty integration.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "See how Pinarello Villa Services, a vacation rental concierge based in Pinarello and Porto-Vecchio, Corse-du-Sud, France, used Enso Connect and Avantio to automate guest messaging, improve the guest experience, and grow revenue across 40 luxury villas.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how Casago Highland Lakes is scaling from 12 to 180 properties in a year with Enso Connect’s AI-powered guest messaging, remote access, and automated upsells - all in one place.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how unified guest messaging in vacation rentals, smart automation, and upsells improved guest experience, team efficiency, and revenue.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "April 1, 2025",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how removing guest friction with unified AI-powered communication and comprehensive guest app lead to 61% growth in upsell revenue.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Vacation Rental Property Damage Protection & Revenue",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how vacation rental property damage protection tools help Heimby elevate guest experience, beat the competition and drive revenue.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Cut Pre-Arrival Communications by 40 hours per week",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Enso Connect Inc. (“Enso Connect”) offers new Clients the opportunity to participate in its ROI Guarantee Program (“the ROI Program”). Enso Connect reserves the right to terminate the ROI Program at any time for any reason. The ROI Program is administered by Enso Connect.",
+    "url": "https://ensoconnect.com/company/enso-connect-roi-guarantee-terms-and-conditions",
+    "pass": 1
+   },
+   {
+    "quote": "1.1. By participating in the ROI Program, Clients agree to these Terms and Conditions in their entirety. If Clients do not agree, they are not authorized to participate in the ROI Program. Participation in the ROI Program may not be possible where prohibited by law.",
+    "url": "https://ensoconnect.com/company/enso-connect-roi-guarantee-terms-and-conditions",
+    "pass": 1
+   },
+   {
+    "quote": "1.2. Enso Connect reserves the right to modify or amend these Terms and Conditions or the methods through which guarantee credits are earned at any time. Enso Connect also reserves the right to disqualify any Client from participation in the ROI Program at its sole discretion, including without limitation, if the Client does not comply with these Terms and Conditions or applicable laws.",
+    "url": "https://ensoconnect.com/company/enso-connect-roi-guarantee-terms-and-conditions",
+    "pass": 1
+   },
+   {
+    "quote": "ROI Program Participation",
+    "url": "https://ensoconnect.com/company/enso-connect-roi-guarantee-terms-and-conditions",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing guidance for these upsells is listed below. The contracting party must follow these recommendations.",
+    "url": "https://ensoconnect.com/company/enso-connect-roi-guarantee-terms-and-conditions",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing Minimums for Early Check-in and Late Checkout:",
+    "url": "https://ensoconnect.com/company/enso-connect-roi-guarantee-terms-and-conditions",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing for Extended Stays:",
+    "url": "https://ensoconnect.com/company/enso-connect-roi-guarantee-terms-and-conditions",
+    "pass": 1
+   },
+   {
+    "quote": "The contracted number of listings in the service agreement represents the minimum number of listings that must remain active through the 12-month term that listings are active.",
+    "url": "https://ensoconnect.com/company/enso-connect-roi-guarantee-terms-and-conditions",
+    "pass": 1
+   },
+   {
+    "quote": "Performance is reviewed in the quarter preceding the 12 months that all contracted listings are live.",
+    "url": "https://ensoconnect.com/company/enso-connect-roi-guarantee-terms-and-conditions",
+    "pass": 1
+   },
+   {
+    "quote": "The contracting party can only opt into this offer if the payment processing platform Stripe is available in their country.",
+    "url": "https://ensoconnect.com/company/enso-connect-roi-guarantee-terms-and-conditions",
+    "pass": 1
+   },
+   {
+    "quote": "Clients may enter the promotion up until December 31, 2026. Enso Connect reserves the right to cancel the promotion at any time for any reason, including but not limited to suspected gamification.",
+    "url": "https://ensoconnect.com/company/enso-connect-roi-guarantee-terms-and-conditions",
+    "pass": 1
+   },
+   {
+    "quote": "Credits may not be redeemed for cash, are not transferable, and may not be auctioned, traded, bartered, or sold. Upon termination of the ROI Program or any portion thereof for any reason, or upon cancellation of a Client’s Enso Connect account for any reason, any unredeemed Credits that have not yet been delivered to the Client are forfeited.",
+    "url": "https://ensoconnect.com/company/enso-connect-roi-guarantee-terms-and-conditions",
+    "pass": 1
+   },
+   {
+    "quote": "7.1. The personal information will be collected, processed, and used in accordance with Enso Connect’s Privacy Statement, which can be found at",
+    "url": "https://ensoconnect.com/company/enso-connect-roi-guarantee-terms-and-conditions",
+    "pass": 1
+   },
+   {
+    "quote": "https://ensoconnect.com/privacy-policy/",
+    "url": "https://ensoconnect.com/company/enso-connect-roi-guarantee-terms-and-conditions",
+    "pass": 1
+   },
+   {
+    "quote": ". Clients understand that Enso Connect may use their personal information to contact Clients regarding their participation in the ROI Program.",
+    "url": "https://ensoconnect.com/company/enso-connect-roi-guarantee-terms-and-conditions",
+    "pass": 1
+   },
+   {
+    "quote": "Content Ownership and Use",
+    "url": "https://ensoconnect.com/company/enso-connect-roi-guarantee-terms-and-conditions",
+    "pass": 1
+   },
+   {
+    "quote": "8.3. The registered or unregistered logos, products, and service names contained in Enso Connect’s online platform or the ROI Program are or may be trademarks of Enso Connect or its licensors (“Marks”). Without Enso Connect’s prior written permission, Clients agree not to display or use the Marks.",
+    "url": "https://ensoconnect.com/company/enso-connect-roi-guarantee-terms-and-conditions",
+    "pass": 1
+   },
+   {
+    "quote": "9.1. By participating in the ROI Program, Clients agree to:",
+    "url": "https://ensoconnect.com/company/enso-connect-roi-guarantee-terms-and-conditions",
+    "pass": 1
+   },
+   {
+    "quote": "Be bound by these Terms and Conditions, the decisions of Enso Connect, and its Privacy Policy;",
+    "url": "https://ensoconnect.com/company/enso-connect-roi-guarantee-terms-and-conditions",
+    "pass": 1
+   },
+   {
+    "quote": "Defend, indemnify, release, and hold harmless Enso Connect, its affiliates, subsidiaries, employees, directors, officers, and agents from any and all claims, actions, demands, damages, losses, liabilities, costs or expenses arising from participation in the ROI Program.",
+    "url": "https://ensoconnect.com/company/enso-connect-roi-guarantee-terms-and-conditions",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by 1,000+ hospitality brands",
+    "url": "https://ensoconnect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Hundreds of operators already do it. Join the Enso $100K Club.",
+    "url": "https://ensoconnect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Operators growing with Enso Connect",
+    "url": "https://ensoconnect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "guest portal, automating up to 80% of guest communication and generating over $50M in upsell revenue for operators to date. It connects to",
+    "url": "https://ensoconnect.com/",
+    "pass": 1
+   },
+   {
+    "quote": ". Trusted by 1000+ hospitality brands across 70,000+ doors, Enso Connect is a",
+    "url": "https://ensoconnect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Enso Connect is used by boutique hotels, aparthotels and serviced apartments, hostels, resorts and multi-property hotel groups, as well as short-term and vacation rental managers. It integrates with hotel systems such as Mews and Cloudbeds and with vacation rental PMSs such as Guesty, Hostaway, Hostfully, Lodgify, OwnerRez, Streamline, and Track.",
+    "url": "https://ensoconnect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Most operators are live in under a week. A dedicated onboarding manager connects your PMS, imports your listings, sets up your knowledge base and workflows, and trains your team.",
+    "url": "https://ensoconnect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Messaging, check-in, verification, upsells and operations, run by agents that follow your rules. Trusted by 1000+ hospitality brands.",
+    "url": "https://ensoconnect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Read our luxury hospitality remote management case study, where Rove Travel shares how they manage multi million dollar houses at scale.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Dive in the case study of Chalets Hygge, a boutique vacation rental with unique vision on guest communications, experience and local ties.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how Jetstream transformed business in this detailed case study ⚡ Learn strategies & outcomes that led to success in the competitive market.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Read the short-term rental Urban Stay case study, getting 7X cash ROI on the guest experience tech and driving upsell revenue with Enso Connect.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "We create a tech powered hospitality experience that guests love and operators thrive on, homed in an organization where talented people are proud to work.",
+    "url": "https://ensoconnect.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "in upsell revenue generated for operators",
+    "url": "https://ensoconnect.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Operators growing with Enso Connect",
+    "url": "https://ensoconnect.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": ", trusted by professional operators and independent hosts worldwide. Our platform integrates directly with Airbnb to automate guest communication, access instructions, and personalized experiences - safely and reliably.",
+    "url": "https://ensoconnect.com/solutions/airbnb-hosts",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 1,000+ hospitality brands",
+    "url": "https://ensoconnect.com/solutions/vacation-rentals",
+    "pass": 1
+   },
+   {
+    "quote": "What vacation rental operators say",
+    "url": "https://ensoconnect.com/solutions/vacation-rentals",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 1,000+ hospitality brands",
+    "url": "https://ensoconnect.com/solutions/boutique-hotels",
+    "pass": 1
+   },
+   {
+    "quote": "Operators growing with Enso Connect",
+    "url": "https://ensoconnect.com/solutions/boutique-hotels",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 1,000+ hospitality brands",
+    "url": "https://ensoconnect.com/solutions/aparthotels",
+    "pass": 1
+   },
+   {
+    "quote": "What aparthotel operators say",
+    "url": "https://ensoconnect.com/solutions/aparthotels",
+    "pass": 1
+   },
+   {
+    "quote": "Operators growing with Enso Connect",
+    "url": "https://ensoconnect.com/solutions/aparthotels",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise Operators (200+)",
+    "url": "https://ensoconnect.com/company/what-is-enso-connect",
+    "pass": 1
+   },
+   {
+    "quote": "Why Operators Choose Enso Connect",
+    "url": "https://ensoconnect.com/company/what-is-enso-connect",
+    "pass": 1
+   },
+   {
+    "quote": "Role-based access, auditability, and best-practice data handling - built for professional operators.",
+    "url": "https://ensoconnect.com/company/what-is-enso-connect",
+    "pass": 1
+   },
+   {
+    "quote": "When we arrived at the Airbnb the key was frozen under the doormat. We had to use lighters to unfreeze it and get in! Once we got in, we were immediately confused by the heating system, and the host was not responding to any of our questions. When we checked out, we asked the landlord for further instructions and still no answers.",
+    "url": "https://ensoconnect.com/company/our-story",
+    "pass": 1
+   },
+   {
+    "quote": "Company’s mission is to create a tech powered hospitality experience that guests love and operators thrive on, homed in an organization where talented people are proud to work.",
+    "url": "https://ensoconnect.com/company/our-story",
+    "pass": 1
+   },
+   {
+    "quote": "” means the software used by ENSO Connect to provide the Service, including any and all changes, modifications, improvements, enhancements, additions, new features or functionality.",
+    "url": "https://ensoconnect.com/company/terms-of-use",
+    "pass": 1
+   },
+   {
+    "quote": "Enso Connect is an official Airbnb partner for digital guest experience management, which means messages route through Airbnb's official messaging API rather than email proxies. Operators with multiple Airbnb host accounts and co-hosting relationships can run all accounts through one unified inbox, with replies landing in the correct Airbnb thread every time.",
+    "url": "https://ensoconnect.com/resources/centralize-guest-messages-ai-automation-boost-upsells-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Brittany has been under short-term rental regulation longer than most of France. Saint-Malo began tightening rules four to five years ago, and Rennes has followed with stricter restrictions that slowed growth for local operators.",
+    "url": "https://ensoconnect.com/resources/vacation-rental-upsells-ai-guest-automation-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Read the short-term rental Urban Stay case study, getting 7X cash ROI on the guest experience tech and driving upsell revenue with Enso Connect.",
+    "url": "https://ensoconnect.com/resources/urban-stay-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Governance and process changes centralized message routing and instituted automated upsell triggers and verification checks as part of standard guest communication workflows. Tangible results reported in the case study include approximately 47 percent reduction in message volume and €1,000 in upsell revenue in the first month following Enso Connect deployment.",
+    "url": "https://www.appsruntheworld.com/customers-database/products/view/enso-connect",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Enso Connect is the AI-powered operating layer for guest experiences, automating operations end to end while growing revenue, and helping hospitality teams deliver more with less.",
+    "url": "https://ensoconnect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Upsell Revenue Earned",
+    "url": "https://ensoconnect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Five Figures in New Revenue, One Link for Every Guest: How Omega Rentals Runs UK Serviced Accommodation with Enso Connect",
+    "url": "https://ensoconnect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "$300K+ a Year in New Revenue: How Goldnest Runs 240+ Luxury Texas Rentals with Enso Connect",
+    "url": "https://ensoconnect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Monthly Additional Revenue",
+    "url": "https://ensoconnect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "guest portal, automating up to 80% of guest communication and generating over $50M in upsell revenue for operators to date. It connects to",
+    "url": "https://ensoconnect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Luxa, Glories, Carrer de Tànger",
+    "url": "https://ensoconnect.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Five Figures in New Revenue, One Link for Every Guest: How Omega Rentals Runs UK Serviced Accommodation with Enso Connect",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "$300K+ a Year in New Revenue: How Goldnest Runs 240+ Luxury Texas Rentals with Enso Connect",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "See how Séjourneur centralized guest communication, automated 75% of messages, and generated €54K in ancillary revenue with Enso Connect.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Triad Vacation Rentals scaled from 25 to 300 listings in one year, 10X'd ancillary revenue to $12+ per reservation, and 4X'd five-star reviews with Enso Connect on Hostaway.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How a manager of 91 urban apartments in Grenoble elevated his guest experience and turned upsells into automated revenue source",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "A 19-apartment Manchester aparthotel reduced manual guest emails by 94% and achieved a 20% increase in revenue with Enso Connect's AI Autopilot and upsells",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How Conciergerie Le Coq Generated €1,821 in Upsell and Fees Revenue in 11 Days",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how a 30-property STR concierge on the French Riviera automated upsells and fees with Enso Connect - generating €1,821 in new revenue in under two weeks, with zero manual outreach. They chose Enso Connect over SuiteOp in the software assessment process.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How Upstay, a 400-property vacation rental and boutique hotel operator on Guesty PMS, uses Enso Connect to run two brands on one platform, maintain Airbnb Superhost status across accounts, and drive $130K in guest upsell revenue across five markets.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How FLOHOM Makes RevPAR Exceed ADR With $100K+ in Upsell Revenue Across 14 Vacation Rental Listings",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Operator of 14 luxury floating short-term rentals across U.S. marinas uses Enso Connect to turn every booking into a full guest experience - romance packages, private chefs, spa. Their target: $50+ in upsell revenue per stay. They consistently beat it. Here's how.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Scaling Aparthotel Brand: Efficiency, Revenue and Hotel-Level Guest Experience",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "A boutique Australian short-term rental brand centralized guest communication, automated key pre-arrival steps, and boosted revenue with upsells, with Enso Connect and Guesty integration.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How Simplissimo streamlined messaging across 200 listings, earned a 4.89 Airbnb Superhost rating and added $47 in monthly new revenue per listing.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "See how Pinarello Villa Services, a vacation rental concierge based in Pinarello and Porto-Vecchio, Corse-du-Sud, France, used Enso Connect and Avantio to automate guest messaging, improve the guest experience, and grow revenue across 40 luxury villas.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Missed Messages to 5-Star Stays: Better Communication, Higher Revenue",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how unified guest messaging in vacation rentals, smart automation, and upsells improved guest experience, team efficiency, and revenue.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how removing guest friction with unified AI-powered communication and comprehensive guest app lead to 61% growth in upsell revenue.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Vacation Rental Property Damage Protection & Revenue",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how vacation rental property damage protection tools help Heimby elevate guest experience, beat the competition and drive revenue.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "From doubt to revenue with upsells: See how Keytoko earned €1,000 in their first month using Enso's automated upselling system.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "$250,000 in upsell revenue within 6 months",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how GoodNight Stay streamlined operations and boosted revenue with AI-powered guest experience and upselling tools.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Cut Pre-Arrival Communications by 40 hours per week",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how Pillo Rooms a tech-enabled short-term rental management team saved 40 hours per week on pre-arrival communication.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "If a customer pays a monthly subscription of $1,000, or $12,000 per year, and only generates $10,000 worth of new revenue through the Enso Connect platform in the first 12 months that all listings are active, Enso Connect will offer a $2,000 credit to be applied to future bills.",
+    "url": "https://ensoconnect.com/company/enso-connect-roi-guarantee-terms-and-conditions",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing guidance for these upsells is listed below. The contracting party must follow these recommendations.",
+    "url": "https://ensoconnect.com/company/enso-connect-roi-guarantee-terms-and-conditions",
+    "pass": 1
+   },
+   {
+    "quote": "The total revenue generated by the Enso Connect platform includes fees charged through Enso Connect. The revenue figure does not include taxes.",
+    "url": "https://ensoconnect.com/company/enso-connect-roi-guarantee-terms-and-conditions",
+    "pass": 1
+   },
+   {
+    "quote": "If the contracting party generates revenue equivalent to 12 months of Enso Connect’s core subscription cost through the Enso Connect platform, the ROI guarantee becomes invalid.",
+    "url": "https://ensoconnect.com/company/enso-connect-roi-guarantee-terms-and-conditions",
+    "pass": 1
+   },
+   {
+    "quote": "Defend, indemnify, release, and hold harmless Enso Connect, its affiliates, subsidiaries, employees, directors, officers, and agents from any and all claims, actions, demands, damages, losses, liabilities, costs or expenses arising from participation in the ROI Program.",
+    "url": "https://ensoconnect.com/company/enso-connect-roi-guarantee-terms-and-conditions",
+    "pass": 1
+   },
+   {
+    "quote": "Disclaimer of Warranties",
+    "url": "https://ensoconnect.com/company/enso-connect-roi-guarantee-terms-and-conditions",
+    "pass": 1
+   },
+   {
+    "quote": "10.1. Clients use the ROI Program at their own risk. The ROI Program is provided “as is” and “as available.” Enso Connect disclaims all warranties, express or implied, including but not limited to implied warranties of merchantability and fitness for a particular purpose.",
+    "url": "https://ensoconnect.com/company/enso-connect-roi-guarantee-terms-and-conditions",
+    "pass": 1
+   },
+   {
+    "quote": "Luxa, Glories, Carrer de Tànger",
+    "url": "https://ensoconnect.com/company/enso-connect-roi-guarantee-terms-and-conditions",
+    "pass": 1
+   },
+   {
+    "quote": "From individual Airbnb hosts to Fortune 500 hotels, Enso’s vision is to build the future of guest interactions, allowing everyone to build a brand, generate more revenue, and know their guests.",
+    "url": "https://ensoconnect.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We focus on what we achieve and not the number of hours we clock. We trust our employees and empower them to shape their work themselves so that they can achieve the best possible results.",
+    "url": "https://ensoconnect.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "To ensure a comfortable remote workspace, we provide our employees with an allowance that could be used for enhancing your WFH setup.",
+    "url": "https://ensoconnect.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Our employees can take what they want, when they want it – as long as they get their work done, get the time approved and get things covered while they’re away. One of our core values is trusting and respecting each other, and this policy is just one of the ways we show it.",
+    "url": "https://ensoconnect.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Luxa, Glories, Carrer de Tànger",
+    "url": "https://ensoconnect.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "revenue per reservation from upsells",
+    "url": "https://ensoconnect.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "in upsell revenue generated for operators",
+    "url": "https://ensoconnect.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "\"We earn over $100,000 in upsell revenue alone with 14 listings in our portfolio. And there's probably the same amount to be unlocked with curated experiences.\"",
+    "url": "https://ensoconnect.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue and protection",
+    "url": "https://ensoconnect.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Five Figures in New Revenue, One Link for Every Guest: How Omega Rentals Runs UK Serviced Accommodation with Enso Connect",
+    "url": "https://ensoconnect.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "$300K+ a Year in New Revenue: How Goldnest Runs 240+ Luxury Texas Rentals with Enso Connect",
+    "url": "https://ensoconnect.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Monthly Additional Revenue",
+    "url": "https://ensoconnect.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Luxa, Glories, Carrer de Tànger",
+    "url": "https://ensoconnect.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Enso Connect adds an AI agent layer to Hostfully accounts, automating guest messaging, digital check-in, and upsells, boosting revenue from every stay.",
+    "url": "https://ensoconnect.com/integrations/property-management-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Luxa, Glories, Carrer de Tànger",
+    "url": "https://ensoconnect.com/integrations/property-management-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Increase revenue from existing guests with automated upsells",
+    "url": "https://ensoconnect.com/solutions/airbnb-hosts",
+    "pass": 1
+   },
+   {
+    "quote": "Capture revenue you don’t have time to chase",
+    "url": "https://ensoconnect.com/solutions/airbnb-hosts",
+    "pass": 1
+   },
+   {
+    "quote": "Luxa, Glories, Carrer de Tànger",
+    "url": "https://ensoconnect.com/solutions/airbnb-hosts",
+    "pass": 1
+   },
+   {
+    "quote": "Pet fees and extra guest fees paid before arrival",
+    "url": "https://ensoconnect.com/solutions/vacation-rentals",
+    "pass": 1
+   },
+   {
+    "quote": "See how to grow revenue with upsells and fees →",
+    "url": "https://ensoconnect.com/solutions/vacation-rentals",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "94% Less Manual Emails: How High Street Town House Automated Guest Communication with AI",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "A 19-apartment Manchester aparthotel reduced manual guest emails by 94% and achieved a 20% increase in revenue with Enso Connect's AI Autopilot and upsells",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "13.2. Bulk email distribution or spam related to the ROI Program is prohibited. Enso Connect has a no-tolerance spam policy.",
+    "url": "https://ensoconnect.com/company/enso-connect-roi-guarantee-terms-and-conditions",
+    "pass": 1
+   },
+   {
+    "quote": "1 email",
+    "url": "https://ensoconnect.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "2 emails",
+    "url": "https://ensoconnect.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Enso Connect is an AI guest experience platform for short-term rental and vacation rental managers. It unifies messages from Airbnb, Booking.com, VRBO, WhatsApp, SMS, email and the website widget in one",
+    "url": "https://ensoconnect.com/solutions/vacation-rentals",
+    "pass": 1
+   },
+   {
+    "quote": "Airbnb, Booking.com, VRBO, WhatsApp, SMS, email and direct booking website messages land in one inbox, so nobody juggles four apps to find a reply. One number for guests, one view for the team.",
+    "url": "https://ensoconnect.com/solutions/vacation-rentals",
+    "pass": 1
+   },
+   {
+    "quote": "Airbnb, Booking.com, VRBO, WhatsApp, SMS, email and website chat, all in one inbox with one guest history.",
+    "url": "https://ensoconnect.com/solutions/vacation-rentals",
+    "pass": 1
+   },
+   {
+    "quote": "Registration, ID and card on file are done on the guest’s phone. Text messages, email, WhatsApp and OTA messages land in one inbox, and EnsoAI answers them day and night from the hotel’s own information, so the front desk can focus on the welcome.",
+    "url": "https://ensoconnect.com/solutions/boutique-hotels",
+    "pass": 1
+   },
+   {
+    "quote": "Enso Connect is an AI guest experience platform for independent and boutique hotels. Text messages, email, WhatsApp, OTA messages and website chat land in one",
+    "url": "https://ensoconnect.com/solutions/boutique-hotels",
+    "pass": 1
+   },
+   {
+    "quote": "Text messages, email, WhatsApp, Booking.com and website chat land in one inbox, connected to Mews or Cloudbeds. It replaces tools instead of adding one more. Every shift sees the same conversation, room and notes.",
+    "url": "https://ensoconnect.com/solutions/boutique-hotels",
+    "pass": 1
+   },
+   {
+    "quote": "\"Before Enso we were taking our standard text, modifying it for the guest’s room number and key code, then sending it on WhatsApp, SMS and email, because you never know which platform the guests are going to be reading. Now it's all in one place.\"",
+    "url": "https://ensoconnect.com/solutions/boutique-hotels",
+    "pass": 1
+   },
+   {
+    "quote": "Text messages (SMS), email, WhatsApp, Booking.com and other OTAs, and website chat, all in one inbox with one guest history.",
+    "url": "https://ensoconnect.com/solutions/boutique-hotels",
+    "pass": 1
+   },
+   {
+    "quote": "\"We've seen the amount of emails that need to be touched manually drop from 50 a day down to no more than three a day.\"",
+    "url": "https://ensoconnect.com/solutions/aparthotels",
+    "pass": 1
+   },
+   {
+    "quote": ", payments, and messaging channels (email, SMS, WhatsApp, Airbnb, and more) to create a single source of truth for your data.",
+    "url": "https://ensoconnect.com/company/what-is-enso-connect",
+    "pass": 1
+   },
+   {
+    "quote": "Email, SMS, WhatsApp, Airbnb, VRBO, Booking.com messaging, and more. Side-by-side, searchable, assignable.",
+    "url": "https://ensoconnect.com/company/what-is-enso-connect",
+    "pass": 1
+   },
+   {
+    "quote": "Email, SMS, WhatsApp, Airbnb, VRBO, Booking.com messaging, and more - centralized in one inbox with assignments, history and AI capabilities.",
+    "url": "https://ensoconnect.com/company/what-is-enso-connect",
+    "pass": 1
+   },
+   {
+    "quote": "That reality shaped what Simple Vacation Rentals needed from a guest experience platform: predictable behavior, configurable logic per channel and per stay length, and an underlying integration with Airbnb that didn't depend on email proxies that could fail silently.",
+    "url": "https://ensoconnect.com/resources/centralize-guest-messages-ai-automation-boost-upsells-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "The team's biggest operational challenge before Enso was making sure messages actually reached guests. Across six host accounts and overlapping co-hosting relationships, replies sent from the wrong email address would silently fail to land in Airbnb threads, forcing the team to constantly cross-check Airbnb directly to confirm whether their messages had gone through.",
+    "url": "https://ensoconnect.com/resources/centralize-guest-messages-ai-automation-boost-upsells-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Enso's direct integration with Airbnb's messaging API solved the problem at the source. As an official Airbnb partner for direct digital experience management, Enso routes messages through Airbnb's official API rather than email proxies. All six host accounts now run through one inbox, with replies landing in the correct Airbnb thread every time.",
+    "url": "https://ensoconnect.com/resources/centralize-guest-messages-ai-automation-boost-upsells-case-study",
+    "pass": 1
+   },
+   {
+    "quote": ", with replies routed through Airbnb's direct messaging API. SMS, email, VRBO, and Booking.com all flow into the same view.",
+    "url": "https://ensoconnect.com/resources/centralize-guest-messages-ai-automation-boost-upsells-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Enso Connect is an official Airbnb partner for digital guest experience management, which means messages route through Airbnb's official messaging API rather than email proxies. Operators with multiple Airbnb host accounts and co-hosting relationships can run all accounts through one unified inbox, with replies landing in the correct Airbnb thread every time.",
+    "url": "https://ensoconnect.com/resources/centralize-guest-messages-ai-automation-boost-upsells-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us if you need a completed and verified list of companies using Enso Connect, including the breakdown by industry (21 Verticals), Geography (Region, Country, State, City), Company Size (Revenue, Employees, Asset) and related IT Decision Makers, Key Stakeholders, business and technology executives responsible for the software purchases.",
+    "url": "https://www.appsruntheworld.com/customers-database/products/view/enso-connect",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/463000-24",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": ", Online travel agencies (OTAs),",
+    "url": "https://ensoconnect.com/company/what-is-enso-connect",
+    "pass": 1
+   },
+   {
+    "quote": ", and more - configured to your brand and SOPs.",
+    "url": "https://ensoconnect.com/company/what-is-enso-connect",
+    "pass": 1
+   },
+   {
+    "quote": ": unify every guest touchpoint, automate the journey, and capture revenue you’re currently leaving on the table - while protecting the 5-star experience your brand promises.",
+    "url": "https://ensoconnect.com/company/what-is-enso-connect",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Enso Connect - AIゲスト対応とチェックイン — Oct 29, 2026 · ワークフロー無制限でも、全プランのAI実行が同一とは限らない。 導入、PMS接続、研修に初期設定料はない。 全プランに専任の導入支援、24/7サポート、カスタマーサクセス担当、コミュニティを含み、Maxには専用AI研修もある。",
+    "url": "https://toolso.ai/ja/tool/ensoconnect",
+    "pass": 3
+   },
+   {
+    "quote": "Enso Connect : バケーションレンタルとブティックホテル向けのAIゲス... — 問い合わせからチェックアウト後まで、ゲストコミュニケーション、オペレーション、収益創出を統合します。 このプラットフォームは主要なPMSシステム上に重ねて導入され、Airbnbと連携してゲストジャーニー全体をデジタル化し、収益化します。",
+    "url": "https://hootool.ai/ja/product/ensoconnect-com",
+    "pass": 3
+   },
+   {
+    "quote": "Enso Connect:バケーションレンタルやブティックホテル向けのAIゲスト... — Enso Connectは、バケーションレンタルやブティックホテル、サービスアパートメント向けに設計された包括的なAIプラットフォームです。 Eメール、SMS、WhatsApp、OTAなど複数チャネルのコミュニケーションをAI搭載の統合インボックスで一元管理します。",
+    "url": "https://moge.ai/ja/product/enso-connect",
+    "pass": 3
+   },
+   {
+    "quote": "Enso Connect: AI搭載の宿泊施設向けゲスト体験管理プラットフォーム — Enso Connectについてもっと知る Enso Connect Enso Connectは、短期賃貸物件の運営を最適化するAIプラットフォームです。 メッセージング、運用、収益化を自動化することで、予約からチェックアウトまでのゲスト体験をデジタル化します。",
+    "url": "https://huntscreens.com/ja/products/enso-connect",
+    "pass": 3
+   },
+   {
+    "quote": "Enso Connect - AIツールレビューと代替案 | Goze.tools — Oct 26, 2026 · Enso Connectについて Enso Connect は短期賃貸アパートとホテルに向けたAIゲスト体験プラットフォームで、ゲストコミュニケーション、運営、収益を同一のシステムに統合しています。",
+    "url": "https://goze.tools/ja/tools/enso-connect",
+    "pass": 3
+   },
+   {
+    "quote": "AI Guest Experience for Short Term Rentals and Hotels | Enso ... — Enso Connect’s AI agents run guest experience end-to-end for vacation rentals and boutique hotels: messaging, check-in and upsells in one place. Book a demo.",
+    "url": "https://ensoconnect.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Enso Connect Inc. - AI Guest Experience for Short Term ... — Enso Connect is used by boutique hotels, aparthotels and serviced apartments, hostels, resorts and multi-property hotel groups, as well as short-term and vacation rental managers.",
+    "url": "https://ensoconnect.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Enso Connect — “We're now 6 months in to our new tech stack and sigh of relief, the leap of faith has proven to be worth it. We have managed to automate 70% of our tasks and have also created new revenue streams with Enso Connect.”",
+    "url": "https://app.ensoconnect.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Enso Connect | Our Story — Enso Connect is a guest experience platform that empowers hospitality businesses to know their guests. Using AI, smart home integrations, and data analytics, Enso Connect personalizes and simplifies guest interactions at all stages of their customer journey.",
+    "url": "https://ensoconnect.com/company/our-story",
+    "pass": 3
+   },
+   {
+    "quote": "Enso Connect — Enso Connect ... Enso Connect",
+    "url": "https://app.ensoconnect.com/auth/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Enso Connect closes 15% more deals 40% faster ... — This gave Enso Connect's leadership much-needed visibility into deal progress. As a result, Enso Connect closed 15% more deals and did so 40% quicker, reducing their average sales cycle from 30 days to just 18 days. View this case study…",
+    "url": "https://www.casestudies.com/company/glyphic/case-study/how-glyphic-helped-enso-connect-close-15-more-deals-40-quicker-than-before",
+    "pass": 3
+   },
+   {
+    "quote": "List of Enso Connect Customers - Apps Run The World — Nov 4, 2025 · Discover companies using or evaluating Enso Connect for Customer Experience with firmographics, technographics and decision-maker insights",
+    "url": "https://www.appsruntheworld.com/customers-database/products/view/enso-connect",
+    "pass": 3
+   },
+   {
+    "quote": "Discover our Case Studies - Enso Connect Inc. — How Upstay, a 400-property vacation rental and boutique hotel operator on Guesty PMS, uses Enso Connect to run two brands on one platform, maintain Airbnb Superhost status across accounts, and drive $130K in guest upsell revenue across five markets.",
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Enso Connect Case Study: 40% Faster Sales | Airspeed — Feb 3, 2026 · Enso Connect put Airspeed to work capturing call insights, drafting follow-ups, and syncing structured data to the CRM. The manual work went away, and leaders got the visibility they were missing. \"It took me 15 minutes to implement Airspeed.\"",
+    "url": "https://www.goairspeed.com/customer-stories/how-enso-connect-closed-more-deals-faster-with-airspeed",
+    "pass": 3
+   },
+   {
+    "quote": "Enso Connect 2026 Company Profile: Valuation, Funding ...Enso Connect - 2026 Company Profile, Funding - The Company CheckEnso Connect – Financials, Industry Trends & Funding Info – 2026Enso Connect Inc. Revenue 2024: $3.2M Est. - getlatka.comenso Revenue, Funding & ValuationEnso Connect - 2025 Company Profile, Team, Funding ... - TracxnEnso Connect Valuation & Funding History | Caplight — Informat",
+    "url": "https://pitchbook.com/profiles/company/463000-24",
+    "pass": 3
+   },
+   {
+    "quote": "Enso Connect - 2026 Company Profile, Funding - The Company Check — Oct 15, 2026 · Enso Connect is a company based in Toronto (Canada) founded in 2019 by Francois Gouelo and Peter Sorbo. Enso Connect has raised $1.61 million across 2 funding rounds from investors including Founders Factory, Cowie Capital and Andrew Kitchell.",
+    "url": "https://www.thecompanycheck.com/company/b/enso-connect/z54qsu1s8wnogq70l",
+    "pass": 3
+   },
+   {
+    "quote": "Enso Connect – Financials, Industry Trends & Funding Info – 2026 — Discover Enso Connect's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/enso-connect",
+    "pass": 3
+   },
+   {
+    "quote": "Enso Connect Inc. Revenue 2024: $3.2M Est. - getlatka.com — Oct 17, 2024 · Enso Connect Inc. is an AI Chatbots Software company based in Toronto, founded in 2018.",
+    "url": "https://getlatka.com/companies/enso-connect-inc",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Enso Connect (@EnsoConnect) / X 🚀 #HospitalityProfessionals and #ShortTermRental leaders in the Phoenix and Nashville markets, @ goodnight_stay, are using #EnsoConnect to deliver seamless, personalized experiences at every stage of the #GuestJourney.",
+    "url": "https://x.com/ensoconnect",
+    "pass": 3
+   },
+   {
+    "quote": "At #EnsoConnect, we’re so confident in our product and our ... Enso Connect (@EnsoConnect). 76 views. At #EnsoConnect, we’re so confident in our product and our users’ ability to thrive that we back it up with our #ROIGuarantee program. 💪 #HospitalityRevenue #HospitalityROI #RevenueManagement #PropertyManagement",
+    "url": "https://x.com/EnsoConnect/status/1882518898966438017",
+    "pass": 3
+   },
+   {
+    "quote": "The #EnsoConnect team is at the @vrma International ... Enso Connect (@EnsoConnect). 92 views. The #EnsoConnect team is at the @vrma International Conference! Come say hi and see our groundbreaking #AgenticAI for #Hospitality! #VacationRentals #ShortTermRentals #GuestExperience #VRMA25 #VRMA #HospitalityAI",
+    "url": "https://x.com/EnsoConnect/status/1978130920969245051",
+    "pass": 3
+   },
+   {
+    "quote": "Come meet the Enso team at @vrma's Annual Conference 2026 ... Come meet the Enso team at @vrma's Annual Conference 2026! Booth 1305 #VacationRentals #HospitalityTechnology #GuestExperience #VRMA2026 https://t.co/1pb3xquWKV Enso Connect@EnsoConnect",
+    "url": "https://x.com/EnsoConnect/status/2107300135088656803",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Enso Connect - FacebookEnso Connect - Hey #EnsoConnect community! We ... - FacebookEnso Connect - FacebookEnso Connect - New Revenue, Zero Effort - FacebookMulti-Stripe Account Integration is Here! Property ...Enso Connect - The AI system that's handled millions of ...Enso Connect - Introducing Enso AutoPilot - Reliable AI ... If you manage holiday rentals in Australia and want elevated guest expe",
+    "url": "https://www.facebook.com/ensoconnect/",
+    "pass": 3
+   },
+   {
+    "quote": "Enso Connect - Hey #EnsoConnect community! We ... - Facebook Aug 1, 2024 · 👋 Hey #EnsoConnect community! We're excited to present something that's going to make your life as a property manager so much easier! 🎉 Introducing our...",
+    "url": "https://www.facebook.com/ensoconnect/posts/1194445381946467/",
+    "pass": 3
+   },
+   {
+    "quote": "Enso Connect - Facebook Enso Connect - Facebook ... Enso Connect",
+    "url": "https://www.facebook.com/ensoconnect/events/",
+    "pass": 3
+   },
+   {
+    "quote": "Enso Connect - New Revenue, Zero Effort - Facebook Jan 30, 2025 · Sophia Beatrice 1 1 Enso Connect Learn more about Enso Experiences: https: //ensoconnect.com/enso-experiences/ ensoconnect.com Unlock vacation rental passive income with unique experiences 1y",
+    "url": "https://www.facebook.com/ensoconnect/posts/-new-revenue-zero-effort-enso-experiences-is-hereour-power-users-are-already-see/1320080009383003/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://ensoconnect.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ensoconnect.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ensoconnect.com/company/enso-connect-roi-guarantee-terms-and-conditions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ensoconnect.com/company/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ensoconnect.com/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ensoconnect.com/integrations/property-management-solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ensoconnect.com/solutions/airbnb-hosts",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ensoconnect.com/solutions/vacation-rentals",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ensoconnect.com/solutions/boutique-hotels",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ensoconnect.com/solutions/aparthotels",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ensoconnect.com/company/newsletter-subscription",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ensoconnect.com/company/what-is-enso-connect",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ensoconnect.com/company/our-story",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ensoconnect.com/company/team",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ensoconnect.com/company/media-kit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ensoconnect.com/company/terms-of-use",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ensoconnect.com/resources/centralize-guest-messages-ai-automation-boost-upsells-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ensoconnect.com/resources/vacation-rental-upsells-ai-guest-automation-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ensoconnect.com/resources/streamlining-guest-messaging-in-vacation-rentals-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ensoconnect.com/resources/urban-stay-case-study",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://framerusercontent.com/images/Fk6jo27RBLCFqNzqXb3OVgwxvE.png?width=1672&height=941",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://toolso.ai/ja/tool/ensoconnect",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hootool.ai/ja/youtube",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://moge.ai/ja/product/enso-connect",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://huntscreens.com/ja/products/enso-connect",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%B3%E3%82%BD%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toshin-dental.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ensojapan.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://app.ensoconnect.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/enso-collaborative/case-study/barbie-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/glyphic/case-study/how-glyphic-helped-enso-connect-close-15-more-deals-40-quicker-than-before",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.appsruntheworld.com/customers-database/products/view/enso-connect",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/463000-24",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/enso-connect/z54qsu1s8wnogq70l",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/enso-connect",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/enso-connect-inc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ensoconnect",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/EnsoConnect/status/1882518898966438017",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/EnsoConnect/status/1978130920969245051",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/EnsoConnect/status/2107300135088656803",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ensoconnect/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ensoconnect/posts/1194445381946467/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ensoconnect/events/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ensoconnect/posts/-new-revenue-zero-effort-enso-experiences-is-hereour-power-users-are-already-see/1320080009383003/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ensoconnect",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Ensoconnect 日本 導入",
+   "results": [
+    "https://toolso.ai/ja/tool/ensoconnect",
+    "https://hootool.ai/ja/product/ensoconnect-com",
+    "https://moge.ai/ja/product/enso-connect",
+    "https://huntscreens.com/ja/products/enso-connect",
+    "https://goze.tools/ja/tools/enso-connect",
+    "https://ensoconnect.com/",
+    "https://toolpotion.ai/ja/ai-apps/enso-connect"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ensoconnect 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/デンソー",
+    "https://www.toshin-dental.com/",
+    "https://ensoconnect.com/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki",
+    "https://www.tensojapan.com/ja"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ensoconnect Japan",
+   "results": [
+    "https://www.ensojapan.com/en",
+    "https://ensoconnect.com/",
+    "https://app.ensoconnect.com/",
+    "https://ensoconnect.com/company/our-story",
+    "https://app.ensoconnect.com/auth/",
+    "https://ensoconnect.com/features/smart-locks",
+    "https://ensoconnect.com/company/what-is-enso-connect"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ensoconnect manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/enso-collaborative/case-study/barbie-customer-case-study",
+    "https://www.casestudies.com/company/glyphic/case-study/how-glyphic-helped-enso-connect-close-15-more-deals-40-quicker-than-before",
+    "https://www.appsruntheworld.com/customers-database/products/view/enso-connect",
+    "https://ensoconnect.com/resources/case-studies",
+    "https://www.goairspeed.com/customer-stories/how-enso-connect-closed-more-deals-faster-with-airspeed",
+    "https://ensoconnect.com/resources/luxury-guest-automation",
+    "https://app.ensoconnect.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ensoconnect white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.spectrum.com/",
+    "https://www.thenationalcouncil.org/get-involved/partner-with-us/partnership-program/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ensoconnect founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/463000-24",
+    "https://www.thecompanycheck.com/company/b/enso-connect/z54qsu1s8wnogq70l",
+    "https://compworth.com/company/enso-connect",
+    "https://getlatka.com/companies/enso-connect-inc",
+    "https://prospeo.io/c/enso-revenue",
+    "https://tracxn.com/d/companies/enso-connect/__E-sRvDRTUzWc3pcME7chnrkn-eCmzAwSHmoH-uFgSWY",
+    "https://www.caplight.com/company/ensoconnect"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Ensoconnect",
+   "results": [
+    "https://note.com/eager_tiger5557",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/minam_oto/n/n6e436359bf96",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/tsukune64__/n/ncd50947830b8"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Ensoconnect",
+   "results": [
+    "https://x.com/ensoconnect",
+    "https://x.com/EnsoConnect/status/1882518898966438017",
+    "https://x.com/EnsoConnect/status/1978130920969245051",
+    "https://x.com/EnsoConnect/status/2107300135088656803",
+    "https://x.com/EnsoConnect/status/1983935502420967669",
+    "https://x.com/EnsoConnect/status/1829872518003638392",
+    "https://x.com/EnsoConnect/status/1985458308103450835"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Ensoconnect",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Ensoconnect",
+   "results": [
+    "https://www.facebook.com/ensoconnect/",
+    "https://www.facebook.com/ensoconnect/posts/1194445381946467/",
+    "https://www.facebook.com/ensoconnect/events/",
+    "https://www.facebook.com/ensoconnect/posts/-new-revenue-zero-effort-enso-experiences-is-hereour-power-users-are-already-see/1320080009383003/",
+    "https://www.facebook.com/ensoconnect/videos/collecting-guest-payments-with-multiple-stripe-accounts/514050594545015/",
+    "https://www.facebook.com/ensoconnect/posts/the-ai-system-thats-handled-millions-of-guest-conversations-is-now-free-for-airb/1601557821235219/",
+    "https://www.facebook.com/ensoconnect/posts/-introducing-enso-autopilot-reliable-ai-that-thinks-like-a-hostmeet-the-first-mu/1528281838562818/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ensoconnect note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://ensoconnect.com/company/team",
+    "https://ensoconnect.com/",
+    "https://app.ensoconnect.com/",
+    "https://www.cbinsights.com/company/enso-connect/people",
+    "https://www.zoominfo.com/pic/enso-connect-inc/476018350"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ensoconnect X 投稿",
+   "results": [
+    "https://x.com/ensoconnect",
+    "https://x.com/enso_org",
+    "https://ensoconnect.com/",
+    "https://app.ensoconnect.com/",
+    "https://app.ensoconnect.com/auth/",
+    "https://x.com/enso6393/status/2125202925907767721",
+    "https://x.com/WatcherGuru/status/2126707472790700350"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部29頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部29頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部29頁・検索12回）"
+ }
+}

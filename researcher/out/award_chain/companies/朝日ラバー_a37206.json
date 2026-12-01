@@ -1,0 +1,2074 @@
+{
+ "name": "朝日ラバー",
+ "aliases": [],
+ "context": "埼玉県・資本金51687万円・東京都 ものづくり企業データベース;彩の国工場;埼玉ものづくり",
+ "researched_at": "2026-12-01T05:13:08.586168+00:00",
+ "official_url": "https://www.asahi-rubber.co.jp/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "創業",
+    "value": "創業：1970年5月",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "label": "設立",
+    "value": "設立：1976年6月",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "label": "創業",
+    "value": "創業：1970年5月",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "label": "設立",
+    "value": "設立：2010年6月",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "label": "創業",
+    "value": "創業：1970年5月",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "設立",
+    "value": "設立：1976年6月",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "設立年月日",
+    "value": "設立年月日：1976年6月22日",
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=5162",
+    "pass": 3
+   },
+   {
+    "label": "創立",
+    "value": "創立：1976年（昭和51年）6月",
+    "url": "https://www.jqa.jp/about_jqa/case/measure/case07/",
+    "pass": 3
+   }
+  ],
+  "資本金": [
+   {
+    "label": "資本金",
+    "value": "516,870,000円（2026年3月31日現在）",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "label": "資本金",
+    "value": "5億1,687万円",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "資本金",
+    "value": "516(百万円) \n                                            (2026/3現在) \n                                            日本基準",
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=5162",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "埼玉県さいたま市大宮区土手町二丁目7番2",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒330-0801 埼玉県さいたま市大宮区土手町2丁目7番2",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒541-0056 大阪府大阪市中央区久太郎町3丁目1番29号 本町武田ビル4階",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒450-0003 愛知県名古屋市中村区名駅南1丁目16番25号 第3森ビル6階",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒969-0101 福島県西白河郡泉崎村大字泉崎字坊頭窪1番地",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒969-0101 福島県西白河郡泉崎村大字泉崎字山崎山1番地3",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒961-0004 福島県白河市萱根月ノ入1番地21",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒330-0801 埼玉県さいたま市大宮区土手町二丁目7番2",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒103-0025 東京都中央区日本橋茅場町二丁目1番11号 ビルックス茅場町301号室",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "701 Lee Street, Suite 920A, Des Plaines IL 60016 USA",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "Unit 1, 23/F., 69 Jervois Street, Sheung Wan, HONG KONG .",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "中国東莞市横瀝鎮西聚路1号5号楼101室",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒200052 中国上海市長寧区延安西路1088号長峰中心818室",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "label": "株式会社朝日ラバー（本社",
+    "value": "埼玉県さいたま市、代表取締役社長：渡邉 陽一郎、以下「当社」）は、生産工場を保有する中国の連結子会社である東莞朝日精密橡胶制品有限公司（以下「東莞朝日」）において、新工場（賃貸物件）の賃貸借契約を締結いたしましたのでお知らせいたします",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "埼玉県さいたま市大宮区土手町二丁目7番2",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "広東省東莞市横瀝鎮西聚路1号5号楼101室",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "label": "本社郵便番号",
+    "value": "330-0801",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社所在地",
+    "value": "埼玉県さいたま市大宮区土手町二丁目７番２",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社電話番号",
+    "value": "048-650-6051",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "第二本社郵便番号",
+    "value": "969-0101",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "第二本社所在地",
+    "value": "福島県西白河郡泉崎村大字泉崎字坊頭窪1番地",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "第二本社電話番号",
+    "value": "0248-54-1618",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "福島県、埼玉県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "埼玉県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "大阪府",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "石川県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "東京都、岐阜県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "京都府",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "香川県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "熊本県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "東京都、愛媛県",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "さいたま市",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社住所",
+    "value": "〒330-0801 さいたま市大宮区土手町２－７－２ 地図",
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=5162",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "埼玉県さいたま市",
+    "url": "https://www.jqa.jp/about_jqa/case/measure/case07/",
+    "pass": 3
+   },
+   {
+    "label": "株式会社朝日ラバー（本社",
+    "value": "埼玉県さいたま市）は、創業以来約50年にわたり、工業用ゴム製品の製造・販売を事業としている",
+    "url": "https://www.jqa.jp/about_jqa/case/measure/case07/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　渡邉 陽一郎",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役社長 渡邉 陽一郎",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "董事長兼総経理 小林 由幸",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "label": "代表者氏名",
+    "value": "渡邉　陽一郎",
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=5162",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "正社員335名（2026年3月31日現在）",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "label": "従業員",
+    "value": "単体：335名 連結：506名（海外含む）",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "従業員",
+    "value": "単体：335名\n連結：506名（海外含む）",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "335 人",
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=5162",
+    "pass": 3
+   },
+   {
+    "label": "従業員",
+    "value": "320名（2023年3月）",
+    "url": "https://www.jqa.jp/about_jqa/case/measure/case07/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "工業用ゴム製品の製造・販売",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "工業用ゴム製品、医療用ゴム製品等の製造・販売",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "工業用ゴム製品の製造・販売",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "工業用ゴム製品の製造・販売",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "事業内容",
+    "value": "工業用ゴム製品の製造・販売",
+    "url": "https://www.jqa.jp/about_jqa/case/measure/case07/",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "2025年度売上高",
+    "value": "58,823千元（1,228百万円）",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "label": "売上高",
+    "value": "76億3,900万円（2025年3月31日実績）",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "売上高",
+    "value": "76億3,900万円",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "売上の柱（何で稼ぐか）": [
+   {
+    "quote": "株式会社朝日ラバー | 株式会社朝日ラバーは、埼玉県さいたま市大宮区に本社を置き、工業用ゴム製品の製造・販売をするメーカーです",
+    "url": "https://www.asahi-rubber.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "大阪府大阪市城東区に大阪営業所を開設、中部日本以西の販売強化を図る",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "quote": "工業用ゴム製品の販売・来料加工工場の管理のため、香港に子会社「朝日橡膠（香港）有限公司」を設立",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "quote": "中国上海市に販売子会社「朝日科技（上海）有限公司」を設立",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "quote": "東京都中央区に販売会社「株式会社朝日フロントメディック」を設立",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "quote": "その思いが込められた朝日ラバーの強みや私たちの歩みをご紹介いたします",
+    "url": "https://www.asahi-rubber.co.jp/about",
+    "pass": 1
+   },
+   {
+    "quote": "創業以来、工業用ゴム部品の製造を中心に進化を続けてきました",
+    "url": "https://www.asahi-rubber.co.jp/about/1minute",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器が販売できる強みを生かし海外現地で拡売する",
+    "url": "https://www.asahi-rubber.co.jp/about/strategy",
+    "pass": 1
+   },
+   {
+    "quote": "※2025年 医療機器販売業の認可を取得",
+    "url": "https://www.asahi-rubber.co.jp/about/strategy",
+    "pass": 1
+   },
+   {
+    "quote": "資本コストの指標であるWACCと、投下した資本に対しどれだけ収益をあげているかの指標であるROICを比較しています",
+    "url": "https://www.asahi-rubber.co.jp/about/strategy",
+    "pass": 1
+   },
+   {
+    "quote": "さらに各事業に対する資本収益性を算出を行うことで現状を把握し、各事業の特色に合った事業拡大を目指します",
+    "url": "https://www.asahi-rubber.co.jp/about/strategy",
+    "pass": 1
+   },
+   {
+    "quote": "売上高の増加と生産性の向上により営業利益率を高めることで、ROEの構成要素である売上高当期純利益の向上につながります",
+    "url": "https://www.asahi-rubber.co.jp/about/strategy",
+    "pass": 1
+   },
+   {
+    "quote": "資本コストを意識しつつ収益性をより高めることが企業価値向上につながると考えております",
+    "url": "https://www.asahi-rubber.co.jp/about/strategy",
+    "pass": 1
+   },
+   {
+    "quote": "私達朝日ラバーは、「売上げは、市場での共感の表れ、利益は、お客様や社会に奉仕した結果として、お客様や社会から認めていただいた、与えていただいた未来」と考え、目標を高く掲げて、懸命に努力していきます",
+    "url": "https://www.asahi-rubber.co.jp/about/philosophy",
+    "pass": 1
+   },
+   {
+    "quote": "2. 自動化・省人化による収益構造改革",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "quote": "人に頼る製造工程から脱却し、積極的に自動化設備を導入して生産性と品質を向上させます",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "quote": "当社グループ連結「売上高100億円・営業利益率5％以上」の達成に向け、東莞朝日の中期目標（2030年売上高1億元・営業利益500万元）の達成を目指します",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "quote": "東莞朝日は従来のものづくりからの変革を加速させ、人件費上昇や価格競争に左右されない強固な収益体質を築いてまいります",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "quote": "既存事業の拡大に加えて、中国現地での高付加価値製品・複合製品の新規顧客開拓と開発設計機能を強化するため開発部門を設け、事業展開を拡大させていくことで、2030年に中期目標の売上高1億元・営業利益500万元の達成を目指し、当社グループ連結「売上高100億円・営業利益率5％以上」の達成に向けて貢献してまいります",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "quote": "なお、本件に伴う当社2027年3月期の連結業績に与える影響は軽微ですが、中長期的な収益基盤強化に大きく資するものと考えております",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "quote": "事業内容：工業用ゴム製品、医療用ゴム製品等の製造・販売",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "quote": "2025年度売上高：58,823千元（1,228百万円）",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "quote": "The Rubber Magic!!【創業56年 国内外から支持される安定企業】自動車、医療、通信など多岐にわたる製品を製造",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "2017年には主力生産拠点である白河工場の敷地内に医療分野に特化した白河第二工場を新設",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "売上高： 76億3,900万円",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "大阪府大阪市城東区に大阪営業所を開設、中部日本以西の販売を強化",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "販売子会社「朝日科技（上海）有限公司」を設立",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "新人研修、入社3年目研修、入社5年目研修、通信教育、外部研修への派遣など多数",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "※１円の変動による、営業利益など本業収益へのプラス効果を示す",
+    "url": "https://www.nikkei.com/nkd/company/kessan/?scode=5162",
+    "pass": 3
+   },
+   {
+    "quote": "直近５期の売上高",
+    "url": "https://www.nikkei.com/nkd/company/kessan/?scode=5162",
+    "pass": 3
+   },
+   {
+    "quote": "朝日ラバー【5162】の事業内容 - キタイシホン",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "※セグメントの売上や利益は、企業毎にその定義が異なる場合があります",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "当企業集団は、親会社である株式会社朝日ラバーおよび子会社６社より構成されており、工業用ゴム製品および医療・衛生用ゴム製品の製造・販売事業ならびにこれらに付帯する事業を営んでおります",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容と各社の当該事業にかかる位置付けは、次のとおりであります",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "当社および東莞朝日精密橡膠制品有限公司で製造し、販売は当社、子会社朝日橡膠（香港）有限公司が国内および中国を除くアジア諸国へ販 売し、東莞朝日精密橡膠制品有限公司は中国へ販売し、欧米向けには子会社Asahi Crosslink Corporationが販売しております",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "朝日科技（上海）有限公司は主にLED関連製品、ゴム製品の開発・設計を行い、中国へ販売しております",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "当社が製造し、当社および子会社㈱朝日フロントメディックが国内およびアジア諸国へ販売しております",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容と各社の当該事業に係る位置付けは、次のとおりであります",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "当連結会計年度の業績は、連結売上高は工業用ゴム事業、医療衛生用ゴム事業とも販売が増加したことから連結売上高は78億５千２百万円（前期比2.8％増）となりました",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "工業用ゴム事業では、自動車向け製品の受注は、自動車内装照明用のASA COLOR LEDが採用車種の販売状況の影響により減少しましたが、Oリングやスイッチ用などの操作系精密ゴム製品の受注が増加いたしました",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "また、卓球ラケット用ラバーも受注増加傾向が続き売上高は増加しました",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "自動認識機器に使用されるRFIDタグ用ゴム製品は、経済環境や生産調整影響により売上高が減少しました",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "この結果、工業用ゴム事業の連結売上高は59億４千７百万円（前期比1.2％増）となりました",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "この結果、医療・衛生用ゴム事業の連結売上高は19億５百万円（前期比7.9％増）となりました",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "セグメント利益は販売製品構成変化の影響により１億３千１百万円（前期比24.4％減）となりました",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "これは主に、棚卸資産の増加２億２千４百万円（前期は８千４百万円の減少）、仕入債務の減少額１億７千３百万円（前期は１億１千万円の減少）等があったものの、税金等調整前当期純利益２億１千１百万円（前期は２億７千２百万円の損失）、減価償却費４億９千４百万円（前期は５億１千３百万円）、売上債権の減少額３億２千万円（前期は５千万円の減少）によるものであります",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "④生産、受注及び販売の実績",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "当連結会計年度の販売実績をセグメントごとに示すと、次のとおりであります",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "（注）最近２連結会計年度の主な相手先別の販売実績及び当該販売実績の総販売実績に対する割合は次のとおりであります",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "スポーツ分野は、需要拡大により受注増加が続き通期で過去最高の売上を更新しました",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "当連結会計年度は、主力製品である診断・治療用の採血および薬液混注用ゴム栓の受注が好調に推移しました",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、自社開発の医療用逆止弁の採用件数が増加し、医療手技シミュレータ分野の新製品も貢献した結果、過去最高の売上高を達成いたしました",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "販売面では、前連結会計年度に設立した販売子会社が医療機器販売業の許可を取得し、医療現場との連携を強化しています",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "今後も、OEM製品の製造・販売に他社部材の調達や組立・セット販売といった工程を加味し、製品単体の提供にとどまらない、付加価値の極めて高いソリューション提案を推し進めてまいる所存です",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "その必要資金については財政状態の良化を考慮し、主に売上代金及び金融機関からの長期借入金による調達を基本としております",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "商社機能を持った新たな販売子会社を設立しました",
+    "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250605/20250603579444.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "を生かしたデバイスを販売するなど、お客様一人ひとりに寄り添った販売活",
+    "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250605/20250603579444.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "この結果、当連結会計年度の業績は、連結売上高は工業用ゴム事業、医療",
+    "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250605/20250603579444.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "衛生用ゴム事業とも販売が増加 したことから連結売上高は76 億３千９百万",
+    "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250605/20250603579444.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "工業用ゴム事業では、自動車向け製品の受注は、当社採用車種の販売低迷",
+    "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250605/20250603579444.pdf",
+    "pass": 3
+   }
+  ],
+  "客の産業（導入事例・取引先）": [
+   {
+    "quote": "株式会社朝日ラバー | 株式会社朝日ラバーは、埼玉県さいたま市大宮区に本社を置き、工業用ゴム製品の製造・販売をするメーカーです",
+    "url": "https://www.asahi-rubber.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "中国子会社（東莞朝日）の新工場賃貸借契約を締結",
+    "url": "https://www.asahi-rubber.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "建設DXソフト最大手のKENTEMとコラボ！朝日ラバー...",
+    "url": "https://www.asahi-rubber.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "埼玉りそな銀行／武蔵野銀行／東邦銀行／三菱UFJ銀行／みずほ銀行／常陽銀行",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "quote": "公益財団法人福島県産業振興センターエネルギー・エージェンシーふくしまコーディネーター",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "quote": "米国の安全規格（UL）4点を取得し、UL認定工場となる",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "quote": "本社工場を埼玉県川口市赤井283番地に移転",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "quote": "福島県西白河郡泉崎村に福島工場を建設し、操業を開始する",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "quote": "福島工場に生産能力を拡大するため第2工場を建設する",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "quote": "福島工場に生産能力を拡大するため第3工場を建設する",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "quote": "本社・工場のうち工場部門を福島工場に移転する",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "quote": "福島工場近接地に医療工場として第二福島工場を新設し、操業を開始する",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "quote": "工業用ゴム製品の販売・来料加工工場の管理のため、香港に子会社「朝日橡膠（香港）有限公司」を設立",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "quote": "中国広東省東莞市に来料加工工場として、東莞塘厦朝日橡膠廠を設立し、操業を開始する",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "quote": "福島県白河市に彩色用ゴム製品を生産する白河工場を新設し、操業を開始する",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "quote": "朝日橡膠（香港）有限公司が、中国広東省に生産工場を持つ子会社「東莞朝日精密橡膠制品有限公司」を設立",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "quote": "白河工場の敷地内に医療・ライフサイエンス分野の製品を生産する白河第二工場を新設し、操業開始",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "quote": "白河工場でIATF16949認証取得",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "quote": "白河第二工場でISO13485認証取得",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "quote": "2025年度は、医療ライフサイエンス事業と機能事業が好調でした",
+    "url": "https://www.asahi-rubber.co.jp/about/1minute",
+    "pass": 1
+   },
+   {
+    "quote": "事業が大きく変革を遂げる中で、従来の「3ヵ年」では事業の構想や設計に対する進捗が見えにくいことから、開発期間の長い医療などの領域に対し、より迅速にかつ解像度高く変化へ対応できるよう「5ヵ年」の計画としました",
+    "url": "https://www.asahi-rubber.co.jp/about/strategy",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器が販売できる強みを生かし海外現地で拡売する",
+    "url": "https://www.asahi-rubber.co.jp/about/strategy",
+    "pass": 1
+   },
+   {
+    "quote": "※2025年 医療機器販売業の認可を取得",
+    "url": "https://www.asahi-rubber.co.jp/about/strategy",
+    "pass": 1
+   },
+   {
+    "quote": "透析や人工呼吸器といった医療用ゴム栓、独自のコーティング技術を駆使したバイオ・創薬向け注射器用ガスケット、医療安全に関わる閉鎖式回路製品向けのゴム製品の展開を強化する",
+    "url": "https://www.asahi-rubber.co.jp/about/strategy",
+    "pass": 1
+   },
+   {
+    "quote": "第二福島工場の増築や新工場建設も視野に入れ、生産体制の拡充を推進する",
+    "url": "https://www.asahi-rubber.co.jp/about/strategy",
+    "pass": 1
+   },
+   {
+    "quote": "自然環境にさらされる条件下での使用に競争力を発揮できる製品群が多いことから、屋外向けとなる農業やインフラ分野のDX化に貢献する",
+    "url": "https://www.asahi-rubber.co.jp/about/strategy",
+    "pass": 1
+   },
+   {
+    "quote": "ゴムで封止したRFIDタグ製品を軸として、部品単体のビジネスからソリューションビジネスへ進化し、インフラや農業分野の現場DXに貢献する",
+    "url": "https://www.asahi-rubber.co.jp/about/strategy",
+    "pass": 1
+   },
+   {
+    "quote": "を基盤としながら、新たに医療分野への参入を目指す",
+    "url": "https://www.asahi-rubber.co.jp/about/strategy",
+    "pass": 1
+   },
+   {
+    "quote": "当社は今後5年間、医療領域等への成長投資と 将来の資本政策を見据えた増配等の株主還元を両輪として進めてまいります",
+    "url": "https://www.asahi-rubber.co.jp/about/strategy",
+    "pass": 1
+   },
+   {
+    "quote": "従来の自動車・照明領域への依存から脱却し、成長市場である医療やウェルネス領域への「選択と集中」を強力に進めます",
+    "url": "https://www.asahi-rubber.co.jp/about/strategy",
+    "pass": 1
+   },
+   {
+    "quote": "一方、賃上げや教育訓練など必要な人的資本投資を継続して行います",
+    "url": "https://www.asahi-rubber.co.jp/about/strategy",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、医療のウェルネス領域に向けた新製品開発の技術開発も視野に、第二福島工場の増築や新工場建設を含めた生産能力の拡充に向けた投資を判断します",
+    "url": "https://www.asahi-rubber.co.jp/about/strategy",
+    "pass": 1
+   },
+   {
+    "quote": "顧客との契約を遵守しつつ、できる限り新製品・開発製品の発表や事業の取り組みを開示してまいります",
+    "url": "https://www.asahi-rubber.co.jp/about/strategy",
+    "pass": 1
+   },
+   {
+    "quote": "社員有志による夢育活動では、近隣の幼稚園や小学校を訪問し、ゴムに関する勉強会やゴムに触れてもらうワークショップを開催しています（花壇の整備などを通じ地域住民との接点を強化します）",
+    "url": "https://www.asahi-rubber.co.jp/about/strategy",
+    "pass": 1
+   },
+   {
+    "quote": "朝日ラバーで働く一人ひとりが社会人としての良識や判断力を持ち、人間として成長する努力を続け、朝日ラバーが作り出す製品やサービスは社会の人々に直接、間接的な形で快適さや便利性、そして健康や介護に役立つもので、多くの方々に満足いただけるものである必要があります",
+    "url": "https://www.asahi-rubber.co.jp/about/philosophy",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、朝日ラバーの事業活動についての開示と説明責任を果たすことの大切さを認識し、株主の皆様との会話、地域住民との対話や工場見学、ホームページでの事業活動報告、企業理念、基本方針、行動指針等の公開等を行っていきます",
+    "url": "https://www.asahi-rubber.co.jp/about/philosophy",
+    "pass": 1
+   },
+   {
+    "quote": "朝日ラバーは、地球温暖化問題、資源・エネルギーの有効活用、廃棄物の削減等による循環型社会の形成が、企業活動を展開していくうえで大変に重要かつ責任のあるものと認識し、良好な大気環境・健全な水循環の確保、あるいは化学物質の環境リスクの低減等のために真剣に取り組んでいきます",
+    "url": "https://www.asahi-rubber.co.jp/about/philosophy",
+    "pass": 1
+   },
+   {
+    "quote": "中国子会社（東莞朝日）の新工場賃貸借契約を締結 | お知らせ | 株式会社朝日ラバー",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "quote": "中国子会社（東莞朝日）の新工場賃貸借契約を締結",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社朝日ラバー（本社：埼玉県さいたま市、代表取締役社長：渡邉 陽一郎、以下「当社」）は、生産工場を保有する中国の連結子会社である東莞朝日精密橡胶制品有限公司（以下「東莞朝日」）において、新工場（賃貸物件）の賃貸借契約を締結いたしましたのでお知らせいたします",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "quote": "今回の新工場確保により、東莞朝日では、グループの第15次中期経営計画に掲げる成長戦略に連動し、既存の自動車向け精密ゴム製品の増産対応にとどまらず、徹底した自動化・省人化への移行によるコスト競争力強化、ならびに将来的に自動車分野以外への事業領域拡大を推進してまいります",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "quote": "新工場（総面積5,400㎡）を確保し、現有工場（本社工場と第二工場）の生産・保管スペースを大幅拡張",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "quote": "将来的に現第二工場を統合・閉鎖することで拠点集約と固定費削減を図ります",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "quote": "しかしながら、現有の工場は年間生産能力の上限（本社工場と隣接の第二工場をあわせて生産エリアの面積約4,000㎡）に近づき、保管スペースの不足から通路への製品滞留が生じるなど、安全面・物流面での改善が急務でした",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "quote": "こうした課題を解決し、主要顧客からの新規案件に確実に応えるとともに、将来の成長分野への参入基盤を確立するため、新工場の賃貸借契約を決定いたしました",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "quote": "新工場は内装工事と設備搬入を整え、2027年度後半の稼働を予定しています",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "quote": "既存事業の拡大に加えて、中国現地での高付加価値製品・複合製品の新規顧客開拓と開発設計機能を強化するため開発部門を設け、事業展開を拡大させていくことで、2030年に中期目標の売上高1億元・営業利益500万元の達成を目指し、当社グループ連結「売上高100億円・営業利益率5％以上」の達成に向けて貢献してまいります",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "quote": "事業内容：工業用ゴム製品、医療用ゴム製品等の製造・販売",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "quote": "The Rubber Magic!!【創業56年 国内外から支持される安定企業】自動車、医療、通信など多岐にわたる製品を製造",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "国内4工場と海外工場で、それぞれの特徴を活かしたものづくりを進めています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "2017年には主力生産拠点である白河工場の敷地内に医療分野に特化した白河第二工場を新設",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "工場：福島県白河市（2カ所）、福島県泉崎村（2カ所）",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "米国の安全規格（UL）4 点を取得、UL 認定工場に",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "本社工場を埼玉県川口市赤井2 丁目に移転",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "福島県西白河郡泉崎村に福島工場を建設、操業開始",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "生産能力拡大のため、福島工場に第二工場を建設",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "生産能力拡大のため、福島工場に第三工場を建設",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "福島工場近接地に医療工場として第二福島工場を新設し、操業を開始",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "福島県白河市に彩色用ゴム製品を生産する白河工場を新設し、操業開始",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "白河工場の敷地内に医療・ライフサイエンス分野の製品を生産する白河第二工場を新設し、操業開始",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   }
+  ],
+  "資本金・株主": [
+   {
+    "quote": "中国子会社（東莞朝日）の新工場賃貸借契約を締結",
+    "url": "https://www.asahi-rubber.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "東証スタンダード市場上場 証券コード：5162",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "quote": "研究開発部門を独立させ、子会社「株式会社ファインラバー研究所（現株式会社朝日FR研究所）」を設立、研究開発体制の強化を図る",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "quote": "北米連絡事務所を海外拡販のため独立させ、米国イリノイ州に子会社「ARI INTERNATIONAL CORPORATION」を設立",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "quote": "日本証券業協会への店頭登録を取消し、ジャスダック証券取引所に株式を上場",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "quote": "工業用ゴム製品の販売・来料加工工場の管理のため、香港に子会社「朝日橡膠（香港）有限公司」を設立",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "quote": "ジャスダック証券取引所と大阪証券取引所の合併に伴い、大阪証券取引所JASDAQに上場",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "quote": "朝日橡膠（香港）有限公司が、中国広東省に生産工場を持つ子会社「東莞朝日精密橡膠制品有限公司」を設立",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "quote": "中国上海市に販売子会社「朝日科技（上海）有限公司」を設立",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "quote": "東京証券取引所と大阪証券取引所の統合に伴い、東京証券取引所JASDAQ（スタンダード）に上場",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "quote": "株主資本コストの算定にあたっては、資本資産評価モデル（CAPM）による試算を行っていますが、統計的信頼性の低さや算定期間による不確実性を考慮し、当社の長期的な事業リスク等を勘案した結果、“7%”としています",
+    "url": "https://www.asahi-rubber.co.jp/about/strategy",
+    "pass": 1
+   },
+   {
+    "quote": "当社は今後5年間、医療領域等への成長投資と 将来の資本政策を見据えた増配等の株主還元を両輪として進めてまいります",
+    "url": "https://www.asahi-rubber.co.jp/about/strategy",
+    "pass": 1
+   },
+   {
+    "quote": "成長分野への投資と株主還元のバランスを取りつつ、営業キャッシュフローを増やしながら政策保有株式の売却も視野に入れ、生産量拡大のための量産投資や新製品開発に向けた先行投資を行います",
+    "url": "https://www.asahi-rubber.co.jp/about/strategy",
+    "pass": 1
+   },
+   {
+    "quote": "財務基盤の安定性と将来の成長投資のバランスを考慮しつつ、中長期的な視点に立った安定的な配当の維持、および利益成長に応じて、株主の皆様への継続的な還元の拡充を目指します",
+    "url": "https://www.asahi-rubber.co.jp/about/strategy",
+    "pass": 1
+   },
+   {
+    "quote": "大切な資源の浪費、地球環境の破壊に終始し、利益が生まれなくては会社の成長や発展、そして、社員の生活の安定、社会への還元、株主への配当は叶いません",
+    "url": "https://www.asahi-rubber.co.jp/about/philosophy",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、朝日ラバーの事業活動についての開示と説明責任を果たすことの大切さを認識し、株主の皆様との会話、地域住民との対話や工場見学、ホームページでの事業活動報告、企業理念、基本方針、行動指針等の公開等を行っていきます",
+    "url": "https://www.asahi-rubber.co.jp/about/philosophy",
+    "pass": 1
+   },
+   {
+    "quote": "中国子会社（東莞朝日）の新工場賃貸借契約を締結 | お知らせ | 株式会社朝日ラバー",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "quote": "中国子会社（東莞朝日）の新工場賃貸借契約を締結",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社朝日ラバー（本社：埼玉県さいたま市、代表取締役社長：渡邉 陽一郎、以下「当社」）は、生産工場を保有する中国の連結子会社である東莞朝日精密橡胶制品有限公司（以下「東莞朝日」）において、新工場（賃貸物件）の賃貸借契約を締結いたしましたのでお知らせいたします",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "quote": "上場市場：東京証券取引所 スタンダード市場（証券コード：5162）",
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "pass": 1
+   },
+   {
+    "quote": "(株)朝日ラバー【東証スタンダード市場上場】の新卒採用・会社概要 | マイナビ2027",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "(株)朝日ラバー【東証スタンダード市場上場】",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "研究開発部門を独立させ、子会社として (株)ファインラバー研究所（現：朝日FR研究所）を設立、研究開発体制を強化",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "子会社「東莞朝日精密橡膠制品有限公司」を設立",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "販売子会社「朝日科技（上海）有限公司」を設立",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "(株)朝日ラバー【東証スタンダード市場上場】の画像と似た雰囲気の画像から企業をおすすめしています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "フジボウホールディングス（株）【東証プライム上場】〈旧社名：富士紡ホールディングス（株）〉",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "(株)朝日ラバー【東証スタンダード市場上場】の会社概要",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "【朝日ラバー】[5162]企業概要 社員数や役員報酬・資本金 | 日経電子版",
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=5162",
+    "pass": 3
+   },
+   {
+    "quote": "上場企業の決算発表日程や株主総会の日程を事前に確認することができます",
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=5162",
+    "pass": 3
+   },
+   {
+    "quote": "上場企業の決算発表日程や株主総会の日程を事前に確認することができます",
+    "url": "https://www.nikkei.com/nkd/company/kessan/?scode=5162",
+    "pass": 3
+   },
+   {
+    "quote": "当企業集団は、親会社である株式会社朝日ラバーおよび子会社６社より構成されており、工業用ゴム製品および医療・衛生用ゴム製品の製造・販売事業ならびにこれらに付帯する事業を営んでおります",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "当社および東莞朝日精密橡膠制品有限公司で製造し、販売は当社、子会社朝日橡膠（香港）有限公司が国内および中国を除くアジア諸国へ販 売し、東莞朝日精密橡膠制品有限公司は中国へ販売し、欧米向けには子会社Asahi Crosslink Corporationが販売しております",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "当社が製造し、当社および子会社㈱朝日フロントメディックが国内およびアジア諸国へ販売しております",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "また、子会社㈱朝日ＦＲ研究所は、各事業の素材開発、新製品開発等を行っております",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "利益面においては、連結営業利益は１億９千７百万円（前期は営業利益２百万円）、連結経常利益は１億８千９百万円（前期比507.7％増）、親会社株主に帰属する当期純利益は１億５千８百万円（前期は親会社株主に帰属する当期純損失２億３千６百万円）となりました",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "販売面では、前連結会計年度に設立した販売子会社が医療機器販売業の許可を取得し、医療現場との連携を強化しています",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "また、資金調達の機動性確保及び資金効率の改善等を目的に、主要取引金融機関と10億円のコミットメントライン契約を締結しております",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "東京証券取引所ウェブサイト（東証上場会社情報サービス）",
+    "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250605/20250603579444.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "第55回定時株主総会招集ご通知",
+    "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250605/20250603579444.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "さて、当社第55回定時株主総会を下記 のとおり開催いたしますので、ご出席",
+    "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250605/20250603579444.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "本株主総会の招集に際しては、株主総会参考書類等の内容である情報（電子提",
+    "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250605/20250603579444.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（上記ウェブサイトにアクセスいただき、メニューより「ＩＲ情報」「株主の皆",
+    "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250605/20250603579444.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "様へ」「株主総会」を順に選択いただき、ご確認ください",
+    "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250605/20250603579444.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "情報」「縦覧書類/PR情報」を順に選択して、「 縦覧書類」にある「株主総会招",
+    "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250605/20250603579444.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "集通知/株主総会資料」欄よりご確認ください",
+    "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250605/20250603579444.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "議決権を行使することができますので、お手数ながら株主総会参考書類をご検討",
+    "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250605/20250603579444.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "本年の株主懇親会は中止とさせていただきます",
+    "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250605/20250603579444.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "株主の皆様には、ご理解を賜りますようお願い申しあげます",
+    "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250605/20250603579444.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "書面交付請求をいただいた株主様には、電子提供措置事項を記載した書面をあ",
+    "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250605/20250603579444.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "株主総会における議決権は、株主の皆さまの大切な権利です",
+    "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250605/20250603579444.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "株主総会参考書類をご検討 のうえ、議決権を行使 してください",
+    "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250605/20250603579444.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "商社機能を持った新たな販売子会社を設立しました",
+    "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250605/20250603579444.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "し減損損失を特別損失に計上したことから、親会社株主に帰属する当期純損",
+    "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250605/20250603579444.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "失は２億３千６百万円（前期は親会社株主に帰属する当期純利益１億３千３",
+    "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250605/20250603579444.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "また、資金調達の機動性確保及び資金効率の改善等を目的に、主要取引",
+    "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250605/20250603579444.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（注）１. 議決権比率は子会社による間接所有を含んでおります",
+    "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250605/20250603579444.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "２. 医療・ライフサイエンス事業拡大のため医療機器・医療機器用製品の販売子会社と",
+    "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250605/20250603579444.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "株主の皆様におかれましては、今後もより一層のご支援を賜りますようお",
+    "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250605/20250603579444.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "⑶ 株主数 3,091名",
+    "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250605/20250603579444.pdf",
+    "pass": 3
+   }
+  ],
+  "表彰・認定の記録": [
+   {
+    "quote": "ふくしまゼロカーボンアワード2026で優良賞を受賞しま...",
+    "url": "https://www.asahi-rubber.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "米国の安全規格（UL）4点を取得し、UL認定工場となる",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 1
+   },
+   {
+    "quote": "ふくしまゼロカーボンアワード2026で優良賞を受賞しました！ | お知らせ | 株式会社朝日ラバー",
+    "url": "https://www.asahi-rubber.co.jp/news/2373",
+    "pass": 1
+   },
+   {
+    "quote": "ふくしまゼロカーボンアワード2026で優良賞を受賞しました！",
+    "url": "https://www.asahi-rubber.co.jp/news/2373",
+    "pass": 1
+   },
+   {
+    "quote": "このたび、「ふくしまゼロカーボンアワード2026（事業所版）」において、産業部門の「優良賞」を受賞いたしました",
+    "url": "https://www.asahi-rubber.co.jp/news/2373",
+    "pass": 1
+   },
+   {
+    "quote": "今回の受賞を励みに、今後も持続可能な社会の実現に向け、多角的な視点から脱炭素・環境保全活動に継続して取り組んでまいります",
+    "url": "https://www.asahi-rubber.co.jp/news/2373",
+    "pass": 1
+   },
+   {
+    "quote": "2050年のカーボンニュートラル実現に向け、福島県内でモデルとなる気候変動対策に率先して取り組む事業所を表彰する制度です",
+    "url": "https://www.asahi-rubber.co.jp/news/2373",
+    "pass": 1
+   },
+   {
+    "quote": "米国の安全規格（UL）4 点を取得、UL 認定工場に",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "が選定した監査等委員は、解任後最初に招集される株主総会において、解任",
+    "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250605/20250603579444.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "社内規定を設け、認定員が計測器の管理・校正を実施",
+    "url": "https://www.jqa.jp/about_jqa/case/measure/case07/",
+    "pass": 3
+   },
+   {
+    "quote": "同社の校正担当者は、計測器校正の社内講習を受講し、先輩社員からOJTで学んだスタッフが“認定員”として、計測器の管理や社内校正、外部校正の発注などを担当",
+    "url": "https://www.jqa.jp/about_jqa/case/measure/case07/",
+    "pass": 3
+   },
+   {
+    "quote": "白河工場では現在3名の認定員が運用にあたっている",
+    "url": "https://www.jqa.jp/about_jqa/case/measure/case07/",
+    "pass": 3
+   },
+   {
+    "quote": "白河工場の認定員として活動中の五十井田氏にもお聞きした",
+    "url": "https://www.jqa.jp/about_jqa/case/measure/case07/",
+    "pass": 3
+   },
+   {
+    "quote": "その要求事項に沿って、車載製品の製造にかかわる計測器は外部機関にて認定校正を行っている",
+    "url": "https://www.jqa.jp/about_jqa/case/measure/case07/",
+    "pass": 3
+   },
+   {
+    "quote": "数ある校正機関のなかから、JQAを選定いただいた",
+    "url": "https://www.jqa.jp/about_jqa/case/measure/case07/",
+    "pass": 3
+   },
+   {
+    "quote": "「これまで外部校正は商社にお任せしていたので、こちらで校正機関を選定する必要はありませんでした",
+    "url": "https://www.jqa.jp/about_jqa/case/measure/case07/",
+    "pass": 3
+   },
+   {
+    "quote": "それが商社を挟まず、直接依頼するとなった際、JQAなら取扱品目が幅広く、認定校正が可能な計測器も多いので、JQAにお願いすれば、計測器ごとに業者を選定しなくても大丈夫なのではないかと思い、相談したのが依頼することになったきっかけです",
+    "url": "https://www.jqa.jp/about_jqa/case/measure/case07/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社情報 | 私たちについて | 株式会社 朝日ラバー — 会社情報 | 私たちについて | 株式会社 朝日ラバー 株式会社朝日ラバー https://www.asahi-rubber.co.jp > 私たちについて",
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "pass": 3
+   },
+   {
+    "quote": "(株) 朝日ラバー 【東証スタンダード市場上場】 - マイナビ — (株) 朝日ラバー 【東証スタンダード市場上場】 - マイナビ マイナビ https://job.mynavi.jp > search > corp65229 > outline",
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "【 朝日ラバー 】[5162]企業 概要 社員数や役員報酬・ 資本金 — 【 朝日ラバー 】[5162]企業 概要 社員数や役員報酬・ 資本金 日本経済新聞 https://www.nikkei.com > nkd > company > gaiyo",
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=5162",
+    "pass": 3
+   },
+   {
+    "quote": "朝日ラバー - Wikipedia — 朝日ラバー - Wikipedia Wikipedia https://ja.wikipedia.org > wiki > 朝日ラバー",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9C%9D%E6%97%A5%E3%83%A9%E3%83%90%E3%83%BC",
+    "pass": 3
+   },
+   {
+    "quote": "朝日ラバー 【5162】のストーリー・沿革 - キタイシホン — 朝日ラバー 【5162】のストーリー・沿革 - キタイシホン キタイシホン https://kitaishihon.com > company > story",
+    "url": "https://kitaishihon.com/company/5162/story",
+    "pass": 3
+   },
+   {
+    "quote": "1分でわかる 朝日ラバー | 株式会社 朝日ラバー — 1分でわかる 朝日ラバー | 株式会社 朝日ラバー 株式会社朝日ラバー https://www.asahi-rubber.co.jp > 私たちについて",
+    "url": "https://www.asahi-rubber.co.jp/about/1minute",
+    "pass": 3
+   },
+   {
+    "quote": "【 朝日ラバー 】[5162]決算発表や業務・財務情報 | 日経電子版 — 【 朝日ラバー 】[5162]決算発表や業務・財務情報 | 日経電子版 日本経済新聞 https://www.nikkei.com > nkd > company > kessan",
+    "url": "https://www.nikkei.com/nkd/company/kessan/?scode=5162",
+    "pass": 3
+   },
+   {
+    "quote": "朝日ラバー 【5162】の 事業内容 - キタイシホン — 朝日ラバー 【5162】の 事業内容 - キタイシホン キタイシホン https://kitaishihon.com > company > business",
+    "url": "https://kitaishihon.com/company/5162/business",
+    "pass": 3
+   },
+   {
+    "quote": "朝日ラバー 、工業用ゴム 事業 は増収大幅増益 — 朝日ラバー 、工業用ゴム 事業 は増収大幅増益 ゴム報知新聞ＮＥＸＴ https://gomuhouchi.com > 業績・統計",
+    "url": "https://gomuhouchi.com/performance/75789/",
+    "pass": 3
+   },
+   {
+    "quote": "IR情報 | 株式会社 朝日ラバー — IR情報 | 株式会社 朝日ラバー 株式会社朝日ラバー https://www.asahi-rubber.co.jp > ...",
+    "url": "https://www.asahi-rubber.co.jp/ir",
+    "pass": 3
+   },
+   {
+    "quote": "朝日ラバー 【5162】の大 株主 情報 - 株探 — 朝日ラバー 【5162】の大 株主 情報 - 株探 株探 https://kabutan.jp > stock > holder",
+    "url": "https://kabutan.jp/stock/holder?code=5162",
+    "pass": 3
+   },
+   {
+    "quote": "ブリッジレポート：（5162） 朝日ラバー 2025年3月期決算 — ブリッジレポート：（5162） 朝日ラバー 2025年3月期決算 ブリッジサロン http://www.bridge-salon.jp > archives > 2025/06",
+    "url": "http://www.bridge-salon.jp/report_bridge/archives/2025/06/250625_5162.html",
+    "pass": 3
+   },
+   {
+    "quote": "朝日ラバー [5162]：コーポレート・ガバナンスに関する報告書 ... — 朝日ラバー [5162]：コーポレート・ガバナンスに関する報告書 ... 日本経済新聞 https://www.nikkei.com > nkd > disclosure > tdnr",
+    "url": "https://www.nikkei.com/nkd/disclosure/tdnr/20240614528784/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 朝日ラバー 様 - JQA — 株式会社 朝日ラバー 様 - JQA 一般財団法人日本品質保証機構（JQA） https://www.jqa.jp > about_jqa > case > measure > case07",
+    "url": "https://www.jqa.jp/about_jqa/case/measure/case07/",
+    "pass": 3
+   },
+   {
+    "quote": "朝日ラバー — 朝日ラバー 株式会社朝日ラバー https://www.asahi-rubber.co.jp",
+    "url": "https://www.asahi-rubber.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株主の皆様へ | IR情報 | 株式会社 朝日ラバー — 株主の皆様へ | IR情報 | 株式会社 朝日ラバー 株式会社朝日ラバー https://www.asahi-rubber.co.jp > IR情報",
+    "url": "https://www.asahi-rubber.co.jp/ir/stock",
+    "pass": 3
+   },
+   {
+    "quote": "【 朝日ラバー 】[5162]企業概要 社員数や役員報酬・資本金 — 【 朝日ラバー 】[5162]企業概要 社員数や役員報酬・資本金 日本経済新聞 https://www.nikkei.com > nkd > company > gaiyo",
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=5162",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 朝日ラバー 白河工場 - 白河商工会議所 — 株式会社 朝日ラバー 白河工場 - 白河商工会議所 白河商工会議所 https://shirakawa-cci.or.jp > 会員紹介",
+    "url": "https://shirakawa-cci.or.jp/members/4369/",
+    "pass": 3
+   }
+  ],
+  "客は誰か": [
+   {
+    "quote": "中堅・中小企業とスタートアップの連携事例 ネコ用トイレの高機能化も | ツギノジダイ",
+    "url": "https://smbiz.asahi.com/article/15918401",
+    "pass": 3
+   },
+   {
+    "quote": "中堅・中小企業とスタートアップの連携事例 ネコ用トイレの高機能化も",
+    "url": "https://smbiz.asahi.com/article/15918401",
+    "pass": 3
+   },
+   {
+    "quote": "防水・高機能な藍色LEDデバイスの開発や培地開発・細胞製造のDX、ネコ用トイレの高機能化など、中堅・中小企業とスタートアップの連携事例を経済産業省の関東経済産業局が公表しました",
+    "url": "https://smbiz.asahi.com/article/15918401",
+    "pass": 3
+   },
+   {
+    "quote": "中堅・中小企業とスタートアップの連携の目的",
+    "url": "https://smbiz.asahi.com/article/15918401",
+    "pass": 3
+   },
+   {
+    "quote": "中堅・中小企業とスタートアップの連携その後",
+    "url": "https://smbiz.asahi.com/article/15918401",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、これまで中堅・中小企業を支援する自治体や産業支援機関、金融機関においては、中堅・中小企業とスタートアップとの連携の有効性やその手法が十分に浸透していませんでした",
+    "url": "https://smbiz.asahi.com/article/15918401",
+    "pass": 3
+   },
+   {
+    "quote": "やサポイン事業を活用する成長意欲の高い中堅・中小企業に対し、異分野・新領域で革新的な技術やアイデアを持つスタートアップとのマッチング機会を提供する事業を続けています",
+    "url": "https://smbiz.asahi.com/article/15918401",
+    "pass": 3
+   },
+   {
+    "quote": "「中堅・中小企業とスタートアップの連携による価値創造チャレンジ事業」から生まれた具体的な連携事例を紹介します",
+    "url": "https://smbiz.asahi.com/article/15918401",
+    "pass": 3
+   },
+   {
+    "quote": "中小企業のリアルな経営事例や、日々の大量のニュースで埋もれがちな法改正・制度改正の情報など厳選した記事を、メールマガジンでタイムリーにお届けします",
+    "url": "https://smbiz.asahi.com/article/15918401",
+    "pass": 3
+   },
+   {
+    "quote": "町工場の工場長を父に持ち、ライフワークとして数々の中小企業も取材を続けてきた",
+    "url": "https://smbiz.asahi.com/article/15918401",
+    "pass": 3
+   },
+   {
+    "quote": "中小企業向けの補助金・助成金の情報や法改正・制度改正なども広く執筆している",
+    "url": "https://smbiz.asahi.com/article/15918401",
+    "pass": 3
+   },
+   {
+    "quote": "朝日新聞社が運営する「ツギノジダイ」は、中小企業の経営者や後継者、後を継ごうか迷っている人たちに寄り添うメディアです",
+    "url": "https://smbiz.asahi.com/article/15918401",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "朝日ラバー 、中国・東莞に5400㎡の新工場――自動化・省人 ... 朝日ラバー 、中国・東莞に5400㎡の新工場――自動化・省人 ... note https://note.com > ビジネス > ビジネス全般",
+    "url": "https://note.com/china_case/n/n0b500a2692ad",
+    "pass": 3
+   },
+   {
+    "quote": "朝日ラバー （5162）株価・今後の見通し・予想｜noteマネー 朝日ラバー （5162）株価・今後の見通し・予想｜noteマネー note https://note.com > noteマネー",
+    "url": "https://note.com/tag/vm/investment_money/company-5162",
+    "pass": 3
+   },
+   {
+    "quote": "朝日ラバー （5162） 2.7 光・医療・卓球を支える小さな技術 ... 朝日ラバー （5162） 2.7 光・医療・卓球を支える小さな技術 ... note https://note.com > 投資・マネー > 日本株",
+    "url": "https://note.com/pocoa_420/n/n12f7b50e160f",
+    "pass": 3
+   },
+   {
+    "quote": "朝日ラバー （5162）株価・今後の見通し・予想｜ note マネー 朝日ラバー （5162）株価・今後の見通し・予想｜ note マネー note https://note.com > noteマネー",
+    "url": "https://note.com/tag/vm/investment_money/company-5162",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "朝日ラバー、中国・東莞に5400㎡の新工場――自動化・省人化で2030年売上高1億元へ｜CHINA CASE",
+    "url": "https://note.com/china_case/n/n0b500a2692ad",
+    "pass": 3
+   },
+   {
+    "quote": "朝日ラバー、中国・東莞に5400㎡の新工場――自動化・省人化で2030年売上高1億元へ",
+    "url": "https://note.com/china_case/n/n0b500a2692ad",
+    "pass": 3
+   },
+   {
+    "quote": "］日本の工業用ゴム製品メーカー、朝日ラバー（5162.T）は2026年11月20日、中国・広東省東莞市の連結子会社、東莞朝日精密橡胶制品有限公司（東莞朝日）が新工場の賃貸借契約を締結したと発表した。",
+    "url": "https://note.com/china_case/n/n0b500a2692ad",
+    "pass": 3
+   },
+   {
+    "quote": "新工場の総面積は5400㎡で、2027年度後半の稼働を予定する。既存の自動車向け精密ゴム製品の増産に対応するとともに、製造工程の自動化・省人化を進め、中国事業のコスト競争力を高める。",
+    "url": "https://note.com/china_case/n/n0b500a2692ad",
+    "pass": 3
+   },
+   {
+    "quote": "東莞朝日の2025年度売上高は5882万元（約12億2800万円）で、2030年には1億元、営業利益500万元（約1億2000万円）の達成を目指す。売上高は2025年度比で約70％の拡大を計画している。",
+    "url": "https://note.com/china_case/n/n0b500a2692ad",
+    "pass": 3
+   },
+   {
+    "quote": "今回の新工場確保は、単なる生産能力の増強にとどまらない。中国の人件費上昇に対応した製造工程の自動化、既存工場の集約による固定費削減、現地開発機能の強化を一体的に進めるものである。",
+    "url": "https://note.com/china_case/n/n0b500a2692ad",
+    "pass": 3
+   },
+   {
+    "quote": "中国市場向けの現地生産を維持・拡大しながら、労働集約型の生産体制から脱却する。日本の精密部品メーカーが中国事業の収益構造を再構築する取り組みとして注目される。",
+    "url": "https://note.com/china_case/n/n0b500a2692ad",
+    "pass": 3
+   },
+   {
+    "quote": "東莞に5400㎡の新工場、2027年度後半に稼働",
+    "url": "https://note.com/china_case/n/n0b500a2692ad",
+    "pass": 3
+   },
+   {
+    "quote": "朝日ラバー（5162）株価・今後の見通し・予想｜noteマネー",
+    "url": "https://note.com/tag/vm/investment_money/company-5162",
+    "pass": 3
+   },
+   {
+    "quote": "朝日ラバー（5162） ★2.7 光・医療・卓球を支える小さな技術企業の次の一手｜AIによる個別株情報分析室",
+    "url": "https://note.com/pocoa_420/n/n12f7b50e160f",
+    "pass": 3
+   },
+   {
+    "quote": "朝日ラバー（5162） ★2.7 光・医療・卓球を支える小さな技術企業の次の一手",
+    "url": "https://note.com/pocoa_420/n/n12f7b50e160f",
+    "pass": 3
+   },
+   {
+    "quote": "本稿は 有償の生成AIを活用して作成したレポートです。掲載データは企業 IR 資料などをもとにまとめました。必ず元データもご確認ください。10年以上の長期投資を前提に評価するよう、2026年6月に評価基準を見直しております。",
+    "url": "https://note.com/pocoa_420/n/n12f7b50e160f",
+    "pass": 3
+   },
+   {
+    "quote": "朝日ラバーは、自動車内装照明向け部品、精密ゴム、卓球ラケット用ラバー、医療用ゴムなどを手掛ける小型のゴム製品メーカーです。2026年3月期は営業利益が約1.97億円まで回復しましたが、最新の2027年3月期第1四半期は増収ながら営業・経常・最終利益が減益となりました。独自技術や医療分野の成長余地は評価できますが、過去10年では売上拡大が安定した利益成長につながっておらず、EPSも長期の右肩上がりではありません。2030年度を視野に営業利益率5％以上を目指していますが、達成には収益構造の改善が必要です。現在価格では安全余裕も十分とは判断しにくく、初級者が急いで買う銘柄ではありません。",
+    "url": "https://note.com/pocoa_420/n/n12f7b50e160f",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社朝日ラバーは1970年創業、1976年設立のゴム製品メーカーで、東証スタンダード市場に上場しています。証券コードは5162です。主力は工業用ゴム事業と医療・衛生用ゴム事業で、自動車内装照明用のASA COLOR LED、各種精密ゴム部品、卓球ラケット用ラバー、採血・薬液混注などで使われる医療用ゴム製品を扱っています。2026年3月期の連結売上高は約78.5億円です。2026年8月24日終値772円と発行済株式数4,618,520株を基準にすると時価総額は約35.7億円です。企業規模が小さく、特定顧客や用途の需要変化が業績へ響きやすい点には注意が必要です。",
+    "url": "https://note.com/pocoa_420/n/n12f7b50e160f",
+    "pass": 3
+   },
+   {
+    "quote": "2017年3月期から2026年3月期までの売上高は約65.1億円から78.5億円へ増えています。しかし営業利益は2018年3月期の約5.61億円をピークに縮小し、2021年3月期には赤字、2025年3月期にはほぼ損益ゼロまで落ち込みました。2026年3月期は約1.97億円へ回復しましたが、営業利益率は約2.5％にとどまり、過去の高収益期には届いていません。2027年3月期の会社計画は売上高81.72億円、営業利益1.48億円で、増収ながら営業減益を見込んでいます。長期投資では一株当たり利益や現金を継続的に増やせるかが重要で、現状は回復途上です。",
+    "url": "https://note.com/pocoa_420/n/n12f7b50e160f",
+    "pass": 3
+   },
+   {
+    "quote": "2026年3月期は工業用ゴム事業が売上高約59.5億円と全体の約4分の3を占め、朝日ラバーの収益基盤になっています。自動車向けの操作系精密ゴムや卓球ラケット用ラバーなどが業績を支えました。医療・衛生用ゴム事業は売上高約19.1億円で、規模は工業用より小さいものの成長余地があります。最新の2027年3月期第1四半期では医療・衛生用ゴム事業が増収となった一方、工業用ゴム事業は弱含みました。医療分野を第二の収益柱へ育てられれば、景気変動への耐性向上が期待できます。ただし医療分野も製品構成によって利益率が変わるため、売上成長だけではなくセグメント利益の伸びも確認する必要があります。",
+    "url": "https://note.com/pocoa_420/n/n12f7b50e160f",
+    "pass": 3
+   },
+   {
+    "quote": "売上高は2017年3月期の約65.1億円から2026年3月期の約78.5億円まで緩やかに増えています。一方、営業利益は2018年3月期の約5.61億円を頂点に大きく低下し、2021年3月期には赤字、2025年3月期にはほぼ利益が出ない水準となりました。2026年3月期には約1.97億円まで戻したものの、売上高の伸びに利益の伸びが追いついていません。これは原材料、人件費、生産体制の変更、製品構成などの影響を受けやすい収益構造を示します。長期投資では、売上100億円という目標よりも営業利益率を安定的に5％前後へ戻せるかが重要です。売上増が企業価値の増加につながるかを今後確認したいところです。",
+    "url": "https://note.com/pocoa_420/n/n12f7b50e160f",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "朝日ラバー 営業本部 (@AsahiR_Mktg) / X 朝日ラバー 営業本部 (@AsahiR_Mktg) / X X https://x.com > AsahiR_Mktg",
+    "url": "https://x.com/AsahiR_Mktg",
+    "pass": 3
+   },
+   {
+    "quote": "朝日ラバー 広報 (@AsahiRubber) / X 朝日ラバー 広報 (@AsahiRubber) / X X https://x.com > AsahiRubber",
+    "url": "https://x.com/AsahiRubber",
+    "pass": 3
+   },
+   {
+    "quote": "LOGISTICS TODAY on X: \" 朝日ラバー 、中国で精密ゴム製品の ... LOGISTICS TODAY on X: \" 朝日ラバー 、中国で精密ゴム製品の ... X https://x.com > @logi_today",
+    "url": "https://x.com/logi_today/status/2125388755024674926",
+    "pass": 3
+   },
+   {
+    "quote": "レスポンス on X: \"自動車用精密ゴムの 朝日ラバー 、中国・東莞 ... レスポンス on X: \"自動車用精密ゴムの 朝日ラバー 、中国・東莞 ... X https://x.com > @responsejp",
+    "url": "https://x.com/responsejp/status/2125865916059746665",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "熊谷 智憲 - （株） 朝日ラバー - 営業担当者 | LinkedIn 熊谷 智憲 - （株） 朝日ラバー - 営業担当者 | LinkedIn LinkedIn https://jp.linkedin.com > 智憲-熊谷-163497299",
+    "url": "https://jp.linkedin.com/in/%E6%99%BA%E6%86%B2-%E7%86%8A%E8%B0%B7-163497299",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.asahi-rubber.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asahi-rubber.co.jp/about/overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asahi-rubber.co.jp/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asahi-rubber.co.jp/about/message",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asahi-rubber.co.jp/about/1minute",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asahi-rubber.co.jp/about/strategy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asahi-rubber.co.jp/about/philosophy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asahi-rubber.co.jp/news/2380",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asahi-rubber.co.jp/news/2373",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=5162",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikkei.com/nkd/company/kessan/?scode=5162",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kitaishihon.com/company/5162/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kabutan.jp/stock/holder?code=5162",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250605/20250603579444.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jqa.jp/about_jqa/case/measure/case07/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smbiz.asahi.com/article/15918401",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=5162",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shirakawa-cci.or.jp/members/4369/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/china_case/n/n0b500a2692ad",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/vm/investment_money/company-5162",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/pocoa_420/n/n12f7b50e160f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/AsahiR_Mktg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AsahiRubber",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/logi_today/status/2125388755024674926",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/responsejp/status/2125865916059746665",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/%E6%99%BA%E6%86%B2-%E7%86%8A%E8%B0%B7-163497299",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/tag/vm/investment_money/company-5162",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/china_case/n/n0b500a2692ad",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/AsahiR_Mktg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AsahiRubber",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "朝日ラバー 会社概要 資本金 設立",
+   "results": [
+    "https://www.asahi-rubber.co.jp/about/overview",
+    "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "https://www.nikkei.com/nkd/company/gaiyo/?scode=5162",
+    "https://ja.wikipedia.org/wiki/%E6%9C%9D%E6%97%A5%E3%83%A9%E3%83%90%E3%83%BC",
+    "https://kitaishihon.com/company/5162/story",
+    "https://www.yakuji-fukushima.jp/memberlist/asahi",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=9030001000319",
+    "https://doda.jp/DodaFront/View/Company/j_id__10000918242/",
+    "https://jigyou-v2.kabu-trendpro.com/company/5162/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "朝日ラバー 事業内容 売上",
+   "results": [
+    "https://www.asahi-rubber.co.jp/about/1minute",
+    "https://www.nikkei.com/nkd/company/kessan/?scode=5162",
+    "https://kitaishihon.com/company/5162/business",
+    "https://gomuhouchi.com/performance/75789/",
+    "https://ja.wikipedia.org/wiki/%E6%9C%9D%E6%97%A5%E3%83%A9%E3%83%90%E3%83%BC",
+    "https://kabutan.jp/stock/finance?code=5162",
+    "https://finance.logmi.jp/articles/328471",
+    "https://edinetdb.jp/company/E01115",
+    "https://ja.wikipedia.org/wiki/朝日ラバー",
+    "https://zukaikeizai.com/kaisha/5162/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "朝日ラバー 資金調達 株主",
+   "results": [
+    "https://www.asahi-rubber.co.jp/ir",
+    "https://kabutan.jp/stock/holder?code=5162",
+    "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250605/20250603579444.pdf",
+    "http://www.bridge-salon.jp/report_bridge/archives/2025/06/250625_5162.html",
+    "https://www.nikkei.com/nkd/disclosure/tdnr/20240614528784/",
+    "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W7N4.pdf",
+    "https://kitaishihon.com/company/5162/business",
+    "https://x.com/AsahiRubber",
+    "https://minkabu.jp/stock/5162/settlement",
+    "https://finance.yahoo.co.jp/quote/5162.T/profile"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "朝日ラバー 導入事例",
+   "results": [
+    "https://www.jqa.jp/about_jqa/case/measure/case07/",
+    "https://smbiz.asahi.com/article/15918401",
+    "https://www.asahi-rubber.co.jp/",
+    "https://www.youtube.com/watch?v=4r-OhxBPnqE",
+    "https://job.mynavi.jp/27/pc/search/corp65229/outline.html",
+    "https://typoless.asahi.com/case",
+    "https://www.youtube.com/channel/UCvHbCaFpL1lKoLLCpdw4-sA",
+    "https://prtimes.jp/main/html/searchrlp/company_id/36950",
+    "https://www.asahi-rubber.co.jp/sustainability/environment",
+    "https://www.asahi-rubber.co.jp/solution"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "朝日ラバー 主要取引先",
+   "results": [
+    "https://www.asahi-rubber.co.jp/ir/stock",
+    "https://www.nikkei.com/nkd/company/gaiyo/?scode=5162",
+    "https://shirakawa-cci.or.jp/members/4369/",
+    "https://ja.wikipedia.org/wiki/%E6%9C%9D%E6%97%A5%E3%83%A9%E3%83%90%E3%83%BC",
+    "https://www.youtube.com/watch?v=4r-OhxBPnqE",
+    "https://mono.ipros.com/company/detail/296970/",
+    "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W7N4.pdf",
+    "https://shachomeikan.jp/corporations/24925",
+    "https://ja.wikipedia.org/wiki/朝日ラバー",
+    "https://edinetdb.jp/company/E01115/main-customers"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:note.com 朝日ラバー",
+   "results": [
+    "https://note.com/china_case/n/n0b500a2692ad",
+    "https://note.com/tag/vm/investment_money/company-5162",
+    "https://note.com/pocoa_420/n/n12f7b50e160f",
+    "https://note.com/recomm/n/nbf0e59a6f3a3",
+    "https://note.com/tag/vm/investment_money/company-5103",
+    "https://money.note.com/rankings/%E5%B7%A5%E6%A5%AD%E7%94%A8%E3%82%B4%E3%83%A0/market_cap_desc",
+    "https://note.com/tag/vm/investment_money/company-5108",
+    "https://note.com/sankituushin/m/m4eb55de65605/archive/2026-11",
+    "https://note.com/tag/vm/investment_money/company-5199",
+    "https://note.com/tag/vm/investment_money/company-5195"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com 朝日ラバー",
+   "results": [
+    "https://x.com/AsahiR_Mktg",
+    "https://x.com/AsahiRubber",
+    "https://x.com/logi_today/status/2125388755024674926",
+    "https://x.com/responsejp/status/2125865916059746665",
+    "https://x.com/logi_today/status/2123649661923987897",
+    "https://x.com/AsahiR_Mktg/status/2009090125561778491",
+    "https://x.com/AsahiRubber/status/2122181943546859678",
+    "https://x.com/kessan_db/status/2120321340083519995",
+    "https://x.com/AsahiRubber/status/2121091835917656426"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com 朝日ラバー",
+   "results": [
+    "https://www.linkedin.com/jobs/view/entry-at-asahi-rubber-inc-4442365699",
+    "https://www.linkedin.com/jobs/view/entry-at-asahi-rubber-inc-4442372647",
+    "https://jp.linkedin.com/in/%E6%99%BA%E6%86%B2-%E7%86%8A%E8%B0%B7-163497299",
+    "https://jp.linkedin.com/in/yoshiyuki-kubota-52b445154",
+    "https://www.linkedin.com/pub/dir/Yoshiyuki/Kubota",
+    "https://www.linkedin.com/pub/dir/Akihiro/Ichikawa",
+    "https://jp.linkedin.com/pub/dir/%E5%81%A5%E5%A4%AA%E9%83%8E/%E9%87%8E%E6%9D%91/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/in/hajime-miyane-takahashi-6a978455",
+    "https://jp.linkedin.com/pub/dir/Masashi/Nemoto/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://www.linkedin.com/company/（株）朝日ラバー"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com 朝日ラバー",
+   "results": [
+    "https://www.facebook.com/Response.since1999/posts/%E6%9C%9D%E6%97%A5%E3%83%A9%E3%83%90%E3%83%BC%E3%81%AF%E4%B8%AD%E5%9B%BD%E3%81%AE%E9%80%A3%E7%B5%90%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%A7%E3%81%82%E3%82%8B%E6%9D%B1%E8%8E%9E%E6%9C%9D%E6%97%A5%E7%B2%BE%E5%AF%86%E6%A9%A1%E8%83%B6%E5%88%B6%E5%93%81%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E4%BB%A5%E4%B8%8B%E6%9D%B1%E8%8E%9E%E6%9C%9D%E6%97%A5%E3%81%AB%E3%81%8A%E3%81%84%E3%81%A6%E6%96%B0%E5%B7%A5%E5%A0%B4%E8%B3%83%E8%B2%B8%E7%89%A9%E4%BB%B6%E3%81%AE%E8%B3%83%E8%B2%B8%E5%80%9F%E5%A5%91%E7%B4%84%E3%82%92%E7%B7%A0%E7%B5%90%E3%81%97%E3%81%9F%E3%81%A8%E7%99%BA%E8%A1%A8%E3%81%97%E3%81%9F/1555065556652470/",
+    "https://www.facebook.com/saitama.leadingedge/",
+    "https://www.facebook.com/saitama.leadingedge/posts/%E4%BB%A4%E5%92%8C%EF%BC%93%E5%B9%B4%E5%BA%A6%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%E3%83%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%A8%E3%83%83%E3%82%B8%E4%BC%81%E6%A5%AD%EF%BC%91%EF%BC%95%E7%A4%BE%E3%82%92%E8%AA%8D%E8%A8%BC%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%E3%81%A7%E3%81%AF%E7%8B%AC%E5%89%B5%E6%80%A7%E3%82%84%E9%9D%A9%E6%96%B0%E6%80%A7%E3%81%AB%E5%84%AA%E3%82%8C%E3%81%9F%E6%8A%80%E8%A1%93%E3%82%92%E6%8C%81%E3%81%A4%E5%B8%82%E5%86%85%E3%81%AE%E7%A0%94%E7%A9%B6%E9%96%8B%E7%99%BA%E5%9E%8B%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E4%BC%81%E6%A5%AD%E3%82%92%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%E3%83%AA%E3%83%BC%E3%83%87%E3%82%A3/3162192830703597/",
+    "https://www.facebook.com/Response.since1999/posts/keba-japan%E3%81%AF2026%E5%B9%B412%E6%9C%881%E6%97%A5%E3%81%8B%E3%82%895%E6%97%A5%E3%81%BE%E3%81%A7%E5%8D%83%E8%91%89%E7%9C%8C%E5%B9%95%E5%BC%B5%E3%83%A1%E3%83%83%E3%82%BB%E3%81%A7%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E3%82%8Bipf-japan-2026%E5%9B%BD%E9%9A%9B%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E3%83%95%E3%82%A7%E3%82%A2%E7%AC%AC11%E5%9B%9E%E3%81%AB%E5%87%BA%E5%B1%95%E3%81%99%E3%82%8B/1554940306664995/",
+    "https://www.facebook.com/Response.since1999/posts/%E3%81%93%E3%81%AE%E5%85%A8%E6%96%87pdf%E3%81%AF%E8%A8%98%E8%80%85%E4%BC%9A%E8%A6%8B%E3%82%84%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E8%AC%9B%E6%BC%94%E3%81%AE%E5%8F%96%E6%9D%90%E9%9F%B3%E5%A3%B0%E3%82%92%E3%82%82%E3%81%A8%E3%81%AB%E6%96%87%E5%AD%97%E8%B5%B7%E3%81%93%E3%81%97%E3%82%92%E8%A1%8C%E3%81%84%E7%B7%A8%E9%9B%86%E8%80%85%E3%81%8C%E7%A2%BA%E8%AA%8D%E3%81%A8%E4%BF%AE%E6%AD%A3%E3%82%92%E5%85%A5%E3%82%8C%E3%81%9F%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%81%A7%E3%81%99/1545457290946630/",
+    "https://www.facebook.com/besthitusa/posts/%E4%BB%8A%E5%A4%9C101%E6%9C%A82330-%E3%81%AFbs%E6%9C%9D%E6%97%A5%E3%81%A7%E3%83%99%E3%82%B9%E3%83%88%E3%83%92%E3%83%83%E3%83%88usa-%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%AA%E3%83%96%E3%82%B6%E3%82%A6%E3%82%A3%E3%83%BC%E3%82%AF%E3%81%AF%E3%82%B6%E3%83%93%E3%83%BC%E3%83%88%E3%83%AB%E3%82%BA-1965%E5%B9%B4%E3%81%AB%E7%99%BA%E5%A3%B2%E3%81%95%E3%82%8C%E3%81%9F%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%E3%83%A9%E3%83%90%E3%83%BC%E3%82%BD%E3%82%A6%E3%83%AB%E3%81%AE%E6%8B%A1%E5%BC%B5%E7%89%88%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%AB%E3%82%A8%E3%83%87%E3%82%A3%E3%82%B7%E3%83%A7/1740583598066680/",
+    "https://www.facebook.com/61559799270820/posts/%E3%82%B8%E3%83%A7%E3%83%96%E3%83%95%E3%82%A7%E3%82%A2-in-%E3%81%97%E3%82%89%E3%81%8B%E3%82%8F-2024-2024%E5%B9%B411%E6%9C%8823%E6%97%A5%E5%9C%9F%E7%A5%9D1030-%E9%96%8B%E5%82%AC-%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E6%98%8E%E6%97%A5%E3%81%8C%E5%A4%89%E3%82%8F%E3%82%8B%E3%81%8B%E3%82%82%E3%81%97%E3%82%8C%E3%81%AA%E3%81%84-%E5%A5%B3%E6%80%A7%E3%81%AE%E5%83%8D%E3%81%8D%E6%96%B9%E3%81%AB%E7%90%86%E8%A7%A3%E3%81%AE%E3%81%82%E3%82%8B%E6%A7%98%E3%80%85%E3%81%AA%E6%A5%AD%E7%A8%AE%E3%81%AE%E4%BC%81%E6%A5%AD%E3%81%8C%E5%8F%82/122148178706326642/",
+    "https://www.facebook.com/FukushimaKizunakai/",
+    "https://www.facebook.com/yokachin/",
+    "https://www.facebook.com/Response.since1999/posts/%E6%97%A5%E6%9C%AC%E7%B2%BE%E5%B7%A5nsk%E3%81%AF5%E5%B9%B4%E9%96%93%E3%82%B0%E3%83%AA%E3%83%BC%E3%82%B9%E7%84%A1%E8%A3%9C%E7%B5%A6%E3%82%92%E5%AE%9F%E7%8F%BE%E3%81%99%E3%82%8B%E9%AB%98%E8%B2%A0%E8%8D%B7%E9%A7%86%E5%8B%95%E7%94%A8%E3%83%9C%E3%83%BC%E3%83%AB%E3%81%AD%E3%81%98%E3%82%92%E9%96%8B%E7%99%BA%E3%81%97%E3%81%9F%E3%81%A8%E7%99%BA%E8%A1%A8%E3%81%97%E3%81%9F/1547420554083637/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "朝日ラバー note 社長",
+   "results": [
+    "https://note.com/tag/vm/investment_money/company-5162",
+    "https://note.com/china_case/n/n0b500a2692ad",
+    "https://shachomeikan.jp/industry_article/4749",
+    "https://www.asahi-rubber.co.jp/about/message",
+    "https://www.nikkei.com/nkd/company/gaiyo/?scode=5162",
+    "https://www.youtube.com/watch?v=4r-OhxBPnqE",
+    "https://kitaishihon.com/company/5162/board-of-director",
+    "https://x.com/AsahiRubber",
+    "https://shachojp.com/p/asahi-rubber",
+    "https://the-shashi.com/tse/5162/executives/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "朝日ラバー X 投稿",
+   "results": [
+    "https://x.com/AsahiR_Mktg",
+    "https://www.asahi-rubber.co.jp/socialmedia",
+    "https://x.com/AsahiRubber",
+    "https://www.youtube.com/watch?v=4r-OhxBPnqE",
+    "https://www.youtube.com/channel/UCvHbCaFpL1lKoLLCpdw4-sA",
+    "https://www.asahi.com/corporate/info/16420198",
+    "https://www.asahi-rubber.co.jp/topics/110926.html",
+    "https://careerconnection.jp/review/8420/whiteblack/",
+    "https://search.yahoo.co.jp/realtime/search/朝日ラバー/",
+    "https://www.asahi-rubber.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部22頁・検索11回）",
+  "主要取引先": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部22頁・検索11回）"
+ }
+}

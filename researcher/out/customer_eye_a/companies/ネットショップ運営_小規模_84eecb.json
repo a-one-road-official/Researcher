@@ -1,0 +1,1986 @@
+{
+ "name": "ネットショップ運営（小規模）",
+ "en": "small e-commerce seller",
+ "aliases": [
+  "EC事業者",
+  "ネットショップ"
+ ],
+ "context": "A条件。受注・在庫ソフトと手数料を払う層",
+ "kind": "market",
+ "researched_at": "2026-12-01T05:31:18.663390+00:00",
+ "evidence": {
+  "項目1_分母": [
+   {
+    "quote": "都道府県・大都市別企業数、常用雇用者数、従業者総数(22KB)",
+    "url": "https://www.chusho.meti.go.jp/koukai/chousa/chu_kigyocnt/",
+    "pass": 3
+   },
+   {
+    "quote": "市区町村別企業数(100KB)",
+    "url": "https://www.chusho.meti.go.jp/koukai/chousa/chu_kigyocnt/",
+    "pass": 3
+   },
+   {
+    "quote": "産業別規模別企業数(21KB)",
+    "url": "https://www.chusho.meti.go.jp/koukai/chousa/chu_kigyocnt/",
+    "pass": 3
+   },
+   {
+    "quote": "令和3年経済センサス‐活動調査",
+    "url": "https://www.net-bizs.jp/dataguide/28300/",
+    "pass": 3
+   },
+   {
+    "quote": "○ 小売業の事業所数は全国に約88万事業所が存在（うち中小企業は、約52.7万社存在）し、あまねく支援策を周知する必要",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・業界団体等を通じた情報発信回数：年５回程度開催するほか、",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "業界団体（のべ約4,300社）",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（出所）地域の経営支援力強化に向けたよろず支援拠点のあり方検討会（令和７年３月31日、中小企業庁）、「産業別規模別企業数（民営、非一次産業、2012年、2014年、2016年、2021年）」（中小企業庁）",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 小売業の事業所数は全国に約 88万事業所が存在",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "企業数では 、小規模企業42.7万社を含む中小企業が約",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "全国の小売業の事業所数77万5196",
+    "url": "https://blog.kurofunefc.com/%E5%B0%8F%E5%A3%B2%E6%A5%AD%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%83%81%E3%82%A7%E3%83%BC%E3%83%B3%E5%8A%A0%E7%9B%9F%E6%95%B0/",
+    "pass": 3
+   },
+   {
+    "quote": "商業統計調査によると、全国の商業事業所数は103万9079事業所とされます",
+    "url": "https://blog.kurofunefc.com/%E5%B0%8F%E5%A3%B2%E6%A5%AD%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%83%81%E3%82%A7%E3%83%BC%E3%83%B3%E5%8A%A0%E7%9B%9F%E6%95%B0/",
+    "pass": 3
+   },
+   {
+    "quote": "フランチャイズチェーンの加盟事業所数は4万9860、ボランタリーチェーンは1万5485",
+    "url": "https://blog.kurofunefc.com/%E5%B0%8F%E5%A3%B2%E6%A5%AD%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%83%81%E3%82%A7%E3%83%BC%E3%83%B3%E5%8A%A0%E7%9B%9F%E6%95%B0/",
+    "pass": 3
+   },
+   {
+    "quote": "大手企業から個人事業主まで、幅広い規模のネットショップ運営を支援",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   }
+  ],
+  "項目2_払う困りごと": [
+   {
+    "quote": "QRコードとは？個別の情報を埋め込んで、アナログ営業・マーケティングを進化させよう",
+    "url": "https://www.net-bizs.jp/dataguide/28300/",
+    "pass": 3
+   },
+   {
+    "quote": "個店経営の課題を解決する、具体的かつ実用的なメリットをご用意しています",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "pass": 3
+   },
+   {
+    "quote": "1.1 人手不足の状況把握",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 特に小売業では、バックヤードでの業務のほか、レジでの精算、店内清掃等の店舗運営に大きく人手を要し ており、DXによる効率",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 特に小売業では、接客対応やレジでの精算 、店内清掃等の店舗運営に大きく人手を要しており 、DXによる効率化",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "業種ごとに業務プロセスの課題を特定し、効果的な省力化投資を推進",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 業種ごとの省力化課題を業務プロセスに分けて深掘りを行ったのち 、それぞれのプロセスの効率化に資する省力化投資を特",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（参考）現場における課題の要因と解決の方向性",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ さらに、ヒアリング等をもとに、課題の整理、解決の方向性を検討すると以下のとおり",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "特定課題 課題の要因 解決の方向性 先進事例",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（出所）令和５年度流通・物流の効率化・付加価値創出に係る基盤構築事業（流通テックの拡大に向けた課題調査・コンテスト実施）",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 加えて、整理した各特定課題について 、デジタル等を用いた解決の方向性と解決による定量的 ・定性的なインパクト",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "投資利益率を適切に見極めた上で、自社の状況に合わせていくつかの業務課題を複合的に解決する等の視点を持",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "特定課題 解決の方向性 解決によるインパクト",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "理に伴う手作業の削減による業務負担の軽減が見込まれ、他業務への注",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 小売店舗の店頭では、レジ業務や店内清掃等の店舗運営に大きく人手 ・時間を要しており、DXを通じた省力化",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 令和５年度補正で措置した中小企業省力化投資補助金 「カタログ注文型」では、人手不足解消に効果がある汎",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "第2部 深刻化する人手不足と中小企業の生産性革命",
+    "url": "https://www.chusho.meti.go.jp/pamflet/hakusyo/H30/h30/html/b2_6_1_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "中小企業の景況は緩やかな改善傾向にあるものの、市場の成熟化や国内人口の減少、グローバル化といった構造的な課題に直面し、従来に比べて経営判断は更に難しくなっているといえる",
+    "url": "https://www.chusho.meti.go.jp/pamflet/hakusyo/H30/h30/html/b2_6_1_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "加えて、中小企業においては人手不足といった経営資源の制約も大きい",
+    "url": "https://www.chusho.meti.go.jp/pamflet/hakusyo/H30/h30/html/b2_6_1_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "成長を目指す中小企業と、後継者不在の中小企業を結び付けていくことが我が国経済全体の生産性向上のためにも重要な課題といえよう",
+    "url": "https://www.chusho.meti.go.jp/pamflet/hakusyo/H30/h30/html/b2_6_1_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "本章では、中小企業のM＆Aを中心に、事業再編・統合の現状を概観し、実施の効果や課題を明らかにしていく",
+    "url": "https://www.chusho.meti.go.jp/pamflet/hakusyo/H30/h30/html/b2_6_1_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "本節では、はじめに、中小企業のM＆Aの背景にある経営課題を概観する",
+    "url": "https://www.chusho.meti.go.jp/pamflet/hakusyo/H30/h30/html/b2_6_1_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "その上で、特に大きな課題となっている経営者の高齢化と事業承継について概観し、M＆Aの実施背景を見ていく",
+    "url": "https://www.chusho.meti.go.jp/pamflet/hakusyo/H30/h30/html/b2_6_1_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "1 中小企業の経営課題",
+    "url": "https://www.chusho.meti.go.jp/pamflet/hakusyo/H30/h30/html/b2_6_1_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "前章までで見てきたとおり、中小企業では人手不足が深刻化しており、設備の老朽化が進んでいるといった課題を抱えている",
+    "url": "https://www.chusho.meti.go.jp/pamflet/hakusyo/H30/h30/html/b2_6_1_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "また、我が国の人口の減少はこうした人手不足の深刻化のみならず、国内需要の縮小にもつながる",
+    "url": "https://www.chusho.meti.go.jp/pamflet/hakusyo/H30/h30/html/b2_6_1_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "、そうした地域に立地する企業では既存商圏内の顧客の減少という課題に直面している",
+    "url": "https://www.chusho.meti.go.jp/pamflet/hakusyo/H30/h30/html/b2_6_1_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金は、中小企業・小規模事業者等のみなさまが自社の課題やニーズに合ったITツール（ソフトウエア、サービス等）を導入する経費の一部を補助することで、みなさまの業務効率化・売上アップをサポートするものです",
+    "url": "https://cross-mall.jp/information/itsubsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "自社の置かれた環境から強み・弱みを認識、分析し、把握した経営課題や需要に合ったITツールを導入することで、業務効率化・売上アップといった経営力の向上・強化を図っていただくことを目的としています",
+    "url": "https://cross-mall.jp/information/itsubsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "カウネット、プラスなどに学ぶ法人向けBtoBビジネスのDX化、EC化の成功ポイント【懇親会あり7/29リアル開催】",
+    "url": "https://netshop.impress.co.jp/node/3936",
+    "pass": 3
+   },
+   {
+    "quote": "対象となるITツールには、ECサイト構築支援、ECサイト集客支援、受注管理システム、WEB接客など多くのEC関連サービスも採択されている",
+    "url": "https://netshop.impress.co.jp/node/3936",
+    "pass": 3
+   },
+   {
+    "quote": "LINEヤフーが秋田市と「AX・DXを通じた地域活性化に関する包括連携協定」締結、コマース領域ではショッピングを活用した地域産品の紹介など",
+    "url": "https://netshop.impress.co.jp/node/3936",
+    "pass": 3
+   },
+   {
+    "quote": "ため、採択されればバックオフィス全体のDX化を一気に進めることができます",
+    "url": "https://baie-amalfi.com/ec-website-it-subsidy-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "AI検索でECの集客はどう変わる？5つの対策",
+    "url": "https://note.com/tag/%E5%B0%8F%E8%A6%8F%E6%A8%A1EC",
+    "pass": 3
+   },
+   {
+    "quote": "AIでネットショップ運営はどこまで効率化できる？2026年、EC業界で起きている変化 〜商品登録から集客まで",
+    "url": "https://note.com/rihitoaizawa_qn/n/naa92a2010f11",
+    "pass": 3
+   },
+   {
+    "quote": "そして、最も重要なのが売上を生み出すための集客です",
+    "url": "https://note.com/rihitoaizawa_qn/n/naa92a2010f11",
+    "pass": 3
+   },
+   {
+    "quote": "結局、ECサイトの売上には、商品力、集客、価格、購入体験、顧客対応など、多くの要素が関わっています",
+    "url": "https://note.com/rihitoaizawa_qn/n/naa92a2010f11",
+    "pass": 3
+   },
+   {
+    "quote": "ネットショップ運営代行を選ぶなら、料金の安さだけでなく、自社の課題やフェーズに合ったおすすめの会社を見極めることが大切です",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "また、完全カスタマイズ型のサービス設計により、企業ごとの課題やフェーズに応じた柔軟な支援が可能です",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "Amazon集客プラン：25万円〜",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "強みは、単なる翻訳や広告出稿に留まらず、海外市場調査から戦略立案、サイト改善、集客施策、効果検証までを一気通貫で支援できる点にあります",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "更新作業や受注対応のような日常業務に強い会社もあれば、集客やCRMまで含めて全体を設計する会社もあります",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "集客をコントロールする「広告・流入チャネル設計」",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "ネットショップ運営代行では、広告運用やSEO、SNSなどの集客施策も含まれます",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "だからこそここでは、実際に起こりやすい課題や見落とされやすいリスクを先に押さえておきましょう",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "ネットショップ運営代行を検討する際は、サービス内容だけでなく「どのような課題がどう変わったのか」を事例で見ることが判断材料になります",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "課題の構造、そこへの打ち手",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "トレンド性が高く、流入自体はSNSや広告で確保できている状態でしたが、購入率の低さが課題となっていました",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "実績豊富な総合支援会社、モール特化型、越境に強い会社、小規模事業者向けの低コスト型など、それぞれ得意領域が異なるため、自社の課題と成長フェーズに合った選定が欠かせません",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   }
+  ],
+  "項目5_選ばれない理由": [
+   {
+    "quote": "日本に店舗はいくつ存在する？店舗数とその店舗を運営する企業の数を予測！ | NBS：ネットビジネスサポート株式会社",
+    "url": "https://www.net-bizs.jp/dataguide/28300/",
+    "pass": 3
+   },
+   {
+    "quote": "「”待ち”のデジタルマーケティングはもう終わり！」非効率的なループ営業より「確度の高い順にアプローチする効率的な”攻め”の営業を！ 」",
+    "url": "https://www.net-bizs.jp/dataguide/28300/",
+    "pass": 3
+   },
+   {
+    "quote": "特定技能申請サポート【外国人雇用まるっとサポート】",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "pass": 3
+   },
+   {
+    "quote": "３ サポート体制の整備・周知広報",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "3.1 政府・自治体・関係団体等のサポート体制の構築",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 全国的なサポート体制の整備として、中小企業支援機関等によるデジタルツール等も活用したプッシュ型支援と 、アドバイザーの伴",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ビス提供・セルフレジのサポートなどの接客・販売促進等を実施",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "⚫ 清掃ロボット、バックヤード業務サポート",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "清掃・配膳ロボット、バックヤード業務サポート",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "導入サポートにも補助金を活用して、スムーズなIT導入を実現",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "プッシュ型支援と、アドバイザーの伴走による専門的支援の組み合わせによる、全国的なサポート体制を整備する",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "■ サポート体制のイメージ 【凡例】 青：業種別の取組 ／ 赤：業種横断的な取組",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "と非常に高額で、粉末材料の管理や熟練オペレーターも必要なため、多くの企業にとって自社導入のハードルは高いのが現状です",
+    "url": "https://steelsale.jp/casestudy/3dp/a113",
+    "pass": 3
+   },
+   {
+    "quote": "インコネル718やTi64は多くの受託事業者が対応していますが、粉末価格が高く造形難易度も高いため、単価はSUSの2〜3倍になるのが一般的です",
+    "url": "https://steelsale.jp/casestudy/3dp/a113",
+    "pass": 3
+   },
+   {
+    "quote": "造形速度がPBFの数倍〜十数倍と非常に速く、量産用途でのコスト競争力が高いことから、2024年以降急速に注目されています",
+    "url": "https://steelsale.jp/casestudy/3dp/a113",
+    "pass": 3
+   },
+   {
+    "quote": "結論として、材料・精度・数量・納期・後加工の5項目を事前に整理し、STLデータの品質と設計ルール（肉厚下限、サポート、公差）を確認しておくことで、見積もりの精度と納品品質が大きく向上します",
+    "url": "https://steelsale.jp/casestudy/3dp/a113",
+    "pass": 3
+   },
+   {
+    "quote": "金属AM特有の設計ルールとして、最小肉厚は0.5〜1.0mm程度、オーバーハング角度は45度以下を推奨、サポート材が必要な部位は後加工での除去性を考慮する、といったポイントがあります",
+    "url": "https://steelsale.jp/casestudy/3dp/a113",
+    "pass": 3
+   },
+   {
+    "quote": "一般的な後加工には熱処理（応力除去、時効処理）、サポート材除去、機械加工による高精度仕上げ、研磨・バフ研磨、ショットピーニング、表面処理（アルマイト、めっき）などがあります",
+    "url": "https://steelsale.jp/casestudy/3dp/a113",
+    "pass": 3
+   },
+   {
+    "quote": "：熱処理、サポート除去、機械加工、研磨等",
+    "url": "https://steelsale.jp/casestudy/3dp/a113",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金は、中小企業・小規模事業者等のみなさまが自社の課題やニーズに合ったITツール（ソフトウエア、サービス等）を導入する経費の一部を補助することで、みなさまの業務効率化・売上アップをサポートするものです",
+    "url": "https://cross-mall.jp/information/itsubsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "サポートが充実しており、困ったときに安心",
+    "url": "https://baie-amalfi.com/ec-website-it-subsidy-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "ShopServeでは、電話やメール、チャットによるサポートが用意されています",
+    "url": "https://baie-amalfi.com/ec-website-it-subsidy-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "そのため、困ったときにすぐにサポートを受けることができます",
+    "url": "https://baie-amalfi.com/ec-website-it-subsidy-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "【カスタマーサポートのサポート：蟹チャーハン】",
+    "url": "https://note.com/tag/%E5%B0%8F%E8%A6%8F%E6%A8%A1EC",
+    "pass": 3
+   },
+   {
+    "quote": "福岡で倉庫・発送代行を探している方へ完全ガイド｜失敗しない選び方とおすすめポイント",
+    "url": "https://note.com/tag/%E5%B0%8F%E8%A6%8F%E6%A8%A1EC",
+    "pass": 3
+   },
+   {
+    "quote": "2026年1月に公表されたIBMと全米小売業協会の調査では、調査対象となった世界の消費者の41％が商品調査にAIアシスタントを利用し、33％がレビュー探し、31％がお得な商品探しに利用していると報告されています",
+    "url": "https://note.com/rihitoaizawa_qn/n/naa92a2010f11",
+    "pass": 3
+   },
+   {
+    "quote": "EC事業者向けカスタマーサポート：個別見積もり",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "トリンプ・インターナショナル・ジャパン株式会社のランジェリーECカスタマーサポートを担当",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "サプリメントEC企業では、解約理由のヒアリングや分析、解約阻止スクリプトの構築を実施し、LTV向上を実現",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "アパレルEC企業では、属人化していたカスタマーサポート業務をマニュアル化し、業務の効率化と安定した運営体制を構築",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "見せ方の最適化、広告の調整、レビュー対策",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "サポートストア数4,000店舗以上",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "越境EC運営サポート：月額5万円〜",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "※構築費用・月額サポート費用はEC事業者紹介ポータルに掲載されている料金目安です",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "越境ECの構築から多言語対応、海外物流、決済、運用改善まで一貫してサポート",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "同社は30ヵ国以上・1000社以上の支援実績をもとに、精度の高い仮説設計を行い、海外ユーザーのニーズに基づいたマーケティングを展開",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "フルサポートプラン：月額437,800円（税込）〜",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "SEO対策、広告運用、SNS、LP制作、メルマガ、商品ページ改善など、売上向上に必要な施策を実行までサポート",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "また、親会社との連携により受注処理やカスタマーサポートまで含めた一括支援も可能",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "商品登録、サイト更新、広告運用、SNS運用、カスタマーサポートなど：業務範囲に応じて個別見積もり",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "食品メーカーでは、楽天市場・Yahoo!ショッピングへの出店から広告運用・メルマガ配信まで一貫してサポート",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   }
+  ],
+  "項目8_導入後の変化": [
+   {
+    "quote": "共通のブランド、経営方針、商品構成、販売促進戦略のもと、集中化された管理体制で運営され、大量仕入れによるコスト削減や、標準化されたオペレーションによる効率化、広範なマーケティングによるブランド認知度の向上といったメリットがあります",
+    "url": "https://www.net-bizs.jp/dataguide/28300/",
+    "pass": 3
+   },
+   {
+    "quote": "小売業全体の効率化・標準化・集約化の流れの一環とも言えるでしょう",
+    "url": "https://www.net-bizs.jp/dataguide/28300/",
+    "pass": 3
+   },
+   {
+    "quote": "食団連のオフィシャルパートナー企業からの特別割引や優遇サービスを利用でき、コストの削減に役立ちます",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "pass": 3
+   },
+   {
+    "quote": "○ 特に小売業では、接客対応やレジでの精算 、店内清掃等の店舗運営に大きく人手を要しており 、DXによる効率化",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 業種ごとの省力化課題を業務プロセスに分けて深掘りを行ったのち 、それぞれのプロセスの効率化に資する省力化投資を特",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（出所）令和５年度流通・物流の効率化・付加価値創出に係る基盤構築事業（流通テックの拡大に向けた課題調査・コンテスト実施）",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "実現することで大幅な人件費削減が期待できる",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "徹底やデジタル技術の導入により大幅な工数削減・棚卸し業務自体の縮",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "理に伴う手作業の削減による業務負担の軽減が見込まれ、他業務への注",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "➢ 惣菜の受発注に係る工場・店舗双方の業務を効率化すべく、",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "率が向上、清掃コストが削減",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "の削減、業務の効率化等",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "体も含めた経営資源の効率化を図る取組に加えて、顧客に提供する付加価値の向上等を通じ、その経営体質",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・物流情報の共有・活用によりサプライチェーン上の無駄を省き、コストを削減",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "各業種でKPI（コスト削減率、リードタイム短縮率、軽量化率など）が明確化されており、投資対効果を数値で示せる段階に入っています",
+    "url": "https://steelsale.jp/casestudy/3dp/a113",
+    "pass": 3
+   },
+   {
+    "quote": "素材はTi64とインコネル718が中心で、軽量化とトポロジー最適化により部品重量を30〜50%削減した事例も報告されています",
+    "url": "https://steelsale.jp/casestudy/3dp/a113",
+    "pass": 3
+   },
+   {
+    "quote": "部品メーカーの成功事例*6",
+    "url": "https://steelsale.jp/casestudy/3dp/a113",
+    "pass": 3
+   },
+   {
+    "quote": "後加工まで一貫対応する事業者（東レ・プレシジョンなど）を選ぶことで、複数業者を跨ぐ手間とリスクを削減できます",
+    "url": "https://steelsale.jp/casestudy/3dp/a113",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金は、中小企業・小規模事業者等のみなさまが自社の課題やニーズに合ったITツール（ソフトウエア、サービス等）を導入する経費の一部を補助することで、みなさまの業務効率化・売上アップをサポートするものです",
+    "url": "https://cross-mall.jp/information/itsubsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "自社の置かれた環境から強み・弱みを認識、分析し、把握した経営課題や需要に合ったITツールを導入することで、業務効率化・売上アップといった経営力の向上・強化を図っていただくことを目的としています",
+    "url": "https://cross-mall.jp/information/itsubsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "ECの業務効率化・満足度を高める顧客対応などの秘訣を大公開するセミナー2/15開催",
+    "url": "https://netshop.impress.co.jp/node/3936",
+    "pass": 3
+   },
+   {
+    "quote": "市場トレンドからひも解くAMCの具体運用と成功事例、EC企業が「1人ひとり専用のEC」に舵を切るワケ【11/5・6 リアルセミナー開催】",
+    "url": "https://netshop.impress.co.jp/node/3936",
+    "pass": 3
+   },
+   {
+    "quote": "ITツールやシステムを導入することで、業務効率化や生産性向上、経営改善を図ることを目的",
+    "url": "https://baie-amalfi.com/ec-website-it-subsidy-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "「デジタル化基盤導入類型」は、従来の業務効率化や生産性向上に加えて、新たなビジネスモデルの構築・展開に資するITツールやシステムを導入する事業者を支援する枠です",
+    "url": "https://baie-amalfi.com/ec-website-it-subsidy-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "小規模ECサイトのAI活用法｜売上向上と運営効率化を実現する実践的導入ガイド",
+    "url": "https://note.com/tag/%E5%B0%8F%E8%A6%8F%E6%A8%A1EC",
+    "pass": 3
+   },
+   {
+    "quote": "AIでネットショップ運営はどこまで効率化できる？2026年、EC業界で起きている変化 〜商品登録から集客まで",
+    "url": "https://note.com/rihitoaizawa_qn/n/naa92a2010f11",
+    "pass": 3
+   },
+   {
+    "quote": "2. 商品登録はAIでどこまで効率化できるのか？",
+    "url": "https://note.com/rihitoaizawa_qn/n/naa92a2010f11",
+    "pass": 3
+   },
+   {
+    "quote": "こうした作業は、一定の条件を整えればAIで効率化できる可能性があります",
+    "url": "https://note.com/rihitoaizawa_qn/n/naa92a2010f11",
+    "pass": 3
+   },
+   {
+    "quote": "商品登録の効率化と、商品情報の正確性は両立させなければなりません",
+    "url": "https://note.com/rihitoaizawa_qn/n/naa92a2010f11",
+    "pass": 3
+   },
+   {
+    "quote": "ここまでは、ショップを運営する側の業務効率化について考えてきました",
+    "url": "https://note.com/rihitoaizawa_qn/n/naa92a2010f11",
+    "pass": 3
+   },
+   {
+    "quote": "AIによって、多くの作業が効率化できるようになりつつあります",
+    "url": "https://note.com/rihitoaizawa_qn/n/naa92a2010f11",
+    "pass": 3
+   },
+   {
+    "quote": "ネットショップ運営代行は、売上アップに必要な実務や改善を任せられる一方で、得意分野は会社ごとに大きく異なります",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "そのため、売上アップだけでなくコストや利益まで踏み込んだ改善が可能",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "効率化だけで終わらない支援、その点が他社との差別化ポイントです",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "アパレルEC企業では、属人化していたカスタマーサポート業務をマニュアル化し、業務の効率化と安定した運営体制を構築",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "スギ製菓株式会社では、SEO対策・ECブランディング・アクセス解析・目標設定などを月額15万円で支援し、前期より125％の売上アップを達成",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、自社開発ツールを活用した順位調査や効率化支援も特徴",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   }
+  ],
+  "項目6_聞いてくること": [
+   {
+    "quote": "無料トライアル期間を3ヶ月間→6ヶ月間に延長",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "pass": 3
+   },
+   {
+    "quote": "広告・イベント共催などについてのお問い合わせ先",
+    "url": "https://netshop.impress.co.jp/node/3936",
+    "pass": 3
+   },
+   {
+    "quote": "年末の問い合わせ増に備える——AIで返信テンプレートからHPのFAQページを作る",
+    "url": "https://note.com/tag/%E5%B0%8F%E8%A6%8F%E6%A8%A1EC",
+    "pass": 3
+   },
+   {
+    "quote": "※公式料金ページでは月額30万円〜と掲載されていますが、同ページのFAQには月額50万円〜との記載もあるため、具体的な支援範囲を確認したうえで見積もりを取得する必要があります",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   }
+  ],
+  "項目7_払う額": [
+   {
+    "quote": "月額利用料：半額 （利用開始から2ヵ月間）",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "pass": 3
+   },
+   {
+    "quote": "月額費用6ヶ月間無料",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "pass": 3
+   },
+   {
+    "quote": "月額費用3ヶ月間無料",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "pass": 3
+   },
+   {
+    "quote": "初期費用無料＆月額料金5,500円（税込）OFF（初回契約時/初年度）",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "pass": 3
+   },
+   {
+    "quote": "月額費用3,300円→1,100円",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "pass": 3
+   },
+   {
+    "quote": "月額料金33,000円（税込）※初回契約時/6か月間",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "pass": 3
+   },
+   {
+    "quote": "表示価格から30％OFF",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "pass": 3
+   },
+   {
+    "quote": "月額0円（利用開始から2か月間）",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "pass": 3
+   },
+   {
+    "quote": "基本料金63,000円（税込）OFF（初回契約時/初年度）",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "pass": 3
+   },
+   {
+    "quote": "月額支援管理費が入社月から3か月間無料（82,500円OFF）",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "pass": 3
+   },
+   {
+    "quote": "月額費用2ヶ月間無料",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "pass": 3
+   },
+   {
+    "quote": "• 店舗の規模によって年間330万円～数千万円程度の人件費の発生が見",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "業省力化投資補助金」で、導入費用の1/2を補",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "「金属3Dプリンタで試作品を作りたいけれど、装置導入には数千万円もかかる」「小ロットだけ外注したいが、どの業者に頼めばいいのか分からない」——こうした悩みを抱える製造業の担当者は少なくありません",
+    "url": "https://steelsale.jp/casestudy/3dp/a113",
+    "pass": 3
+   },
+   {
+    "quote": "500万円〜3億円*1",
+    "url": "https://steelsale.jp/casestudy/3dp/a113",
+    "pass": 3
+   },
+   {
+    "quote": "装置導入には本体だけでなく粉末材料の初期在庫、造形室の環境整備、オペレーター育成が必要で、初年度の総投資額は装置本体価格の1.5〜2倍に達するケースもあります",
+    "url": "https://steelsale.jp/casestudy/3dp/a113",
+    "pass": 3
+   },
+   {
+    "quote": "500万円〜3億円の装置投資、粉末材料の在庫リスク、専用オペレーターの人件費が一切かからず、必要な時に必要な分だけ発注できます",
+    "url": "https://steelsale.jp/casestudy/3dp/a113",
+    "pass": 3
+   },
+   {
+    "quote": "金型を作らず1個から製造できるため、金型製作費（一般的に数十万〜数百万円）が不要になります",
+    "url": "https://steelsale.jp/casestudy/3dp/a113",
+    "pass": 3
+   },
+   {
+    "quote": "DMM.makeやKabuku Connectなどのオンライン見積もりサービスは、STLデータをアップロードするだけで数秒〜1分程度で概算価格を提示してくれます",
+    "url": "https://steelsale.jp/casestudy/3dp/a113",
+    "pass": 3
+   },
+   {
+    "quote": "インコネル718やTi64は多くの受託事業者が対応していますが、粉末価格が高く造形難易度も高いため、単価はSUSの2〜3倍になるのが一般的です",
+    "url": "https://steelsale.jp/casestudy/3dp/a113",
+    "pass": 3
+   },
+   {
+    "quote": "短納期対応可能な事業者では最短3〜5営業日での納品事例もありますが、割増料金が発生する場合が多いため事前確認が必要です",
+    "url": "https://steelsale.jp/casestudy/3dp/a113",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年版】金属3Dプリンタ完全ガイド｜価格・造形方式・メーカー比較",
+    "url": "https://steelsale.jp/casestudy/3dp/a113",
+    "pass": 3
+   },
+   {
+    "quote": "補助上限額：50万円",
+    "url": "https://cross-mall.jp/information/itsubsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "補助下限額：15万円",
+    "url": "https://cross-mall.jp/information/itsubsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "※月額サービスの場合、1年間の金額を基に算出されます",
+    "url": "https://cross-mall.jp/information/itsubsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "本来なら月額27,000円×12か月となるのですが、IT導入補助金の審査に通れば1/2がお客様に還元され、月々13,500円・年間で162,000円のお得となります",
+    "url": "https://cross-mall.jp/information/itsubsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "サイト構築、受注管理システムなどの導入に最大100万円を補助",
+    "url": "https://netshop.impress.co.jp/node/3936",
+    "pass": 3
+   },
+   {
+    "quote": "国内に事業所を持つ中小企業・小規模事業者はすでに選定されているITベンダーやサービス事業者の中から、導入したいITツールを選択すると、上限100万円の補助金を受けることができる",
+    "url": "https://netshop.impress.co.jp/node/3936",
+    "pass": 3
+   },
+   {
+    "quote": "補助金上限が450万円に拡大したITツール導入制度、支援事業者の登録申請4/15スタート",
+    "url": "https://netshop.impress.co.jp/node/3936",
+    "pass": 3
+   },
+   {
+    "quote": "ECサイト構築などに最大450万円の補助などが受けられる「IT導入補助金2023」",
+    "url": "https://netshop.impress.co.jp/node/3936",
+    "pass": 3
+   },
+   {
+    "quote": "「事業再開枠」で最大50万円 持続化補助金は新型コロナ対策の投資が対象",
+    "url": "https://netshop.impress.co.jp/node/3936",
+    "pass": 3
+   },
+   {
+    "quote": "約600アイテムを期間限定価格で販売",
+    "url": "https://netshop.impress.co.jp/node/3936",
+    "pass": 3
+   },
+   {
+    "quote": "リピストクロスの月額料金は、初期費用無料で、月額5,500円から利用できます",
+    "url": "https://baie-amalfi.com/ec-website-it-subsidy-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "初期費用無料で、月額料金は販売金額の10%",
+    "url": "https://baie-amalfi.com/ec-website-it-subsidy-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "リピート通販ツールは月額いくらから？— 小規模 EC の LTV が見えてこなかった理由と、料金構造の分解（2026 年版）",
+    "url": "https://note.com/tag/%E5%B0%8F%E8%A6%8F%E6%A8%A1EC",
+    "pass": 3
+   },
+   {
+    "quote": "月商20万円だった小さなECショップを、300万円台まで育てた話",
+    "url": "https://note.com/tag/%E5%B0%8F%E8%A6%8F%E6%A8%A1EC",
+    "pass": 3
+   },
+   {
+    "quote": "もう「物販業」では生き残れない →検索されない店になる！検索される＝価格比較される",
+    "url": "https://note.com/tag/%E5%B0%8F%E8%A6%8F%E6%A8%A1EC",
+    "pass": 3
+   },
+   {
+    "quote": "商品情報の整理、商品画像の加工、説明文の作成、在庫管理、価格設定、顧客対応、SNSでの情報発信",
+    "url": "https://note.com/rihitoaizawa_qn/n/naa92a2010f11",
+    "pass": 3
+   },
+   {
+    "quote": "新しい商品を10点掲載する場合、それぞれの商品について、商品名、素材、カラー、サイズ、価格、商品説明文、画像などを準備する必要があります",
+    "url": "https://note.com/rihitoaizawa_qn/n/naa92a2010f11",
+    "pass": 3
+   },
+   {
+    "quote": "「予算1万円以内で、仕事にも使えるバッグを探して」",
+    "url": "https://note.com/rihitoaizawa_qn/n/naa92a2010f11",
+    "pass": 3
+   },
+   {
+    "quote": "商品情報が不十分だったり、価格や在庫情報が古かったりすれば、AIが商品を適切に紹介できない可能性もあります",
+    "url": "https://note.com/rihitoaizawa_qn/n/naa92a2010f11",
+    "pass": 3
+   },
+   {
+    "quote": "商品価格が適切でなければ購入されませんし、在庫がなければ販売することもできません",
+    "url": "https://note.com/rihitoaizawa_qn/n/naa92a2010f11",
+    "pass": 3
+   },
+   {
+    "quote": "結局、ECサイトの売上には、商品力、集客、価格、購入体験、顧客対応など、多くの要素が関わっています",
+    "url": "https://note.com/rihitoaizawa_qn/n/naa92a2010f11",
+    "pass": 3
+   },
+   {
+    "quote": "4. 素材・サイズ・価格を勝手に変更しない",
+    "url": "https://note.com/rihitoaizawa_qn/n/naa92a2010f11",
+    "pass": 3
+   },
+   {
+    "quote": "ネットショップ運営代行を選ぶなら、料金の安さだけでなく、自社の課題やフェーズに合ったおすすめの会社を見極めることが大切です",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "EC運営代行：月額30万円（税抜）〜",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "EC事業部丸ごとサービス：初期費用100万円、月額15万円＋売上の15％〜",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "同自動車メーカーの案件では、サービス開始2ヶ月目に月商880万円、4ヶ月目に1,190万円、6ヶ月目に1,400万円を達成",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "平常時でも月商約500万円、新商品入荷時には月商1,000万円を超える売上を維持",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "サプリメントEC企業の導入例：初期費用5万円〜、月額3万円〜",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "対応件数や電話・メール・LINEなどのチャネル、専任チームの有無によって料金が変動",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "ECコンサルティング：月額3万円〜",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "サイト更新代行：月額3万円〜",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "ECブランディング：月額4万円〜",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "分析・解析：月額3万円〜",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "スギ製菓株式会社では、SEO対策・ECブランディング・アクセス解析・目標設定などを月額15万円で支援し、前期より125％の売上アップを達成",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社井上商店では、SEO対策・ECブランディング・アクセス解析を月額9万円で支援",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社Departuresでは、月額3万円のSEO対策を1年間継続し、アクセス数150％増を獲得",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "Amazonセラー向け運用代行：月額7万8,000円〜",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   }
+  ],
+  "項目4_比較相手": [
+   {
+    "quote": "○ また、国内小売業では、企業数ベースでは大多数を占める中小企業が、売上高の市場シェアでは約半分を占めている",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 国内小売業では、企業数ベースでは大多数を占める中小企業が、売上高の市場シェアでは約半分を占めている",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ また、欧米と比較すると、売上高上位５社が占める市場シェアは低く、上位寡占化は進んでいない",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "上位５社に占める売上高シェア率就業者数の将来見通し",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "なぜマーケットプレイスはAIに選ばれるのか",
+    "url": "https://netshop.impress.co.jp/node/3936",
+    "pass": 3
+   }
+  ],
+  "項目9_決め方": [
+   {
+    "quote": "○ 小売業で活用可能な中小企業省力化投資補助金 、IT導入補助金や、生産性向上への支援を含む 「賃上げ」支援助成金パッ",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 中小企業省力化投資補助金やIT導入補助金等を活用した機械・システム",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "※）中小企業省力化投資補助金、IT導入補助金等、中小企業の中小",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金制度|複数ネットショップ・ECの一元管理ASPソフト「CROSS MALL(クロスモール)」",
+    "url": "https://cross-mall.jp/information/itsubsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "複数ネットショップ・ECの一元管理ASPソフト「CROSS MALL」は「平成29年度補正サービス等生産性向上ＩＴ導入支援事業（以下 IT導入補助金）」の適用対象サービスに認定されました",
+    "url": "https://cross-mall.jp/information/itsubsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金は、中小企業・小規模事業者等のみなさまが自社の課題やニーズに合ったITツール（ソフトウエア、サービス等）を導入する経費の一部を補助することで、みなさまの業務効率化・売上アップをサポートするものです",
+    "url": "https://cross-mall.jp/information/itsubsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金の予算は500億円",
+    "url": "https://cross-mall.jp/information/itsubsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "本来なら月額27,000円×12か月となるのですが、IT導入補助金の審査に通れば1/2がお客様に還元され、月々13,500円・年間で162,000円のお得となります",
+    "url": "https://cross-mall.jp/information/itsubsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金の特別枠（C類型）概要を公表",
+    "url": "https://netshop.impress.co.jp/node/3936",
+    "pass": 3
+   },
+   {
+    "quote": "ECサイト構築などに最大450万円の補助などが受けられる「IT導入補助金2023」",
+    "url": "https://netshop.impress.co.jp/node/3936",
+    "pass": 3
+   },
+   {
+    "quote": "ECビジネスやデジタル化など支援の「IT導入補助金2021」1次公募の締切は5/14まで",
+    "url": "https://netshop.impress.co.jp/node/3936",
+    "pass": 3
+   },
+   {
+    "quote": "ユーザーに嫌がられないセキュリティ強化の頼み方──ハードオフの告知リリースに学ぶ4つの工夫",
+    "url": "https://netshop.impress.co.jp/node/3936",
+    "pass": 3
+   },
+   {
+    "quote": "ECサイトを構築するなら、IT導入補助金がおすすめ！その理由とは？ – 補助金・資金調達ガイド",
+    "url": "https://baie-amalfi.com/ec-website-it-subsidy-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "ECサイト構築がIT導入補助金の対象となる条件",
+    "url": "https://baie-amalfi.com/ec-website-it-subsidy-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金を活用したECサイト構築のメリット",
+    "url": "https://baie-amalfi.com/ec-website-it-subsidy-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金が活用できるECサイトツールと企業",
+    "url": "https://baie-amalfi.com/ec-website-it-subsidy-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金は、中小企業・小規模事業者がITツールやシステムを導入する際に、国から補助金を交付する制度です",
+    "url": "https://baie-amalfi.com/ec-website-it-subsidy-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金は、中小企業・小規模事業者がITツールやシステムを導入する際に、導入費用の一部を国が補助する制度です",
+    "url": "https://baie-amalfi.com/ec-website-it-subsidy-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金の対象となるITツールやシステムは、以下のとおりです",
+    "url": "https://baie-amalfi.com/ec-website-it-subsidy-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金について詳細は別途記事を作成しています",
+    "url": "https://baie-amalfi.com/ec-website-it-subsidy-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "2023年10月 全国 IT導入補助金制度一覧",
+    "url": "https://baie-amalfi.com/ec-website-it-subsidy-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "ECサイト構築に活用できるIT導入補助金は「デジタル化基盤導入類型」のみ",
+    "url": "https://baie-amalfi.com/ec-website-it-subsidy-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "この条件を満たすECサイトであれば、IT導入補助金の利用で制作が可能になります",
+    "url": "https://baie-amalfi.com/ec-website-it-subsidy-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金は、",
+    "url": "https://baie-amalfi.com/ec-website-it-subsidy-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金は、一度不採択になっても、",
+    "url": "https://baie-amalfi.com/ec-website-it-subsidy-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金は事業計画に則って採択されるため、導入後の事業実績報告を適正に行っていれば、",
+    "url": "https://baie-amalfi.com/ec-website-it-subsidy-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金の対象企業は、中小企業・小規模事業者に限られていますが、対象業種が幅広く、ほぼ全ての中小企業・小規模事業者が活用できます",
+    "url": "https://baie-amalfi.com/ec-website-it-subsidy-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "大手企業から個人事業主まで、幅広い規模のネットショップ運営を支援",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   }
+  ],
+  "項目A_買っている道具": [
+   {
+    "quote": "喫茶サービス）におけるPOSレジ、シフト管理の活用",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "金属3Dプリンタ受託造形とは、依頼者が3D CADデータを提出し、造形サービス事業者が保有する金属3Dプリンタで部品を製作・納品するサービスを指します",
+    "url": "https://steelsale.jp/casestudy/3dp/a113",
+    "pass": 3
+   },
+   {
+    "quote": "3D CADデータ（STL）、素材指定、数量、要求精度、必要な後加工、希望納期、検査・書類要件、用途と使用環境です",
+    "url": "https://steelsale.jp/casestudy/3dp/a113",
+    "pass": 3
+   },
+   {
+    "quote": "一般的にSTL形式の3D CADデータが必要です",
+    "url": "https://steelsale.jp/casestudy/3dp/a113",
+    "pass": 3
+   },
+   {
+    "quote": "3D CADデータがない場合でも、2D図面やスケッチ、現物のリバースエンジニアリング（3Dスキャン）から3Dデータを作成してくれる事業者があります",
+    "url": "https://steelsale.jp/casestudy/3dp/a113",
+    "pass": 3
+   },
+   {
+    "quote": "データ作成費用が別途発生しますが、CADのない企業でも金属AMを活用できる仕組みが整っています",
+    "url": "https://steelsale.jp/casestudy/3dp/a113",
+    "pass": 3
+   },
+   {
+    "quote": "3D-CAD歴 半年",
+    "url": "https://steelsale.jp/casestudy/3dp/a113",
+    "pass": 3
+   },
+   {
+    "quote": "POSレジシステムと併せて導入するPC・タブレット（いわゆるモバイルPOSレジ）についてはPOSレジ機器の扱いとなるため、大分類Ⅳカテゴリー9 POSレジ・モバイルPOSレジ・券売機に申請をする必要があります",
+    "url": "https://it-shien.smrj.go.jp/itvendor/procedure/ittool/",
+    "pass": 3
+   },
+   {
+    "quote": "大分類Ⅰカテゴリー1ソフトウェア（\"会計・受発注・決済\"のうち“決済”に該当）で登録されたPOSレジシステムをインストールし利用するためのPOS専用機、PC・タブレット（いわゆるモバイルPOSレジとして利用する為の汎用PC機器）、券売機の費用が対象となります",
+    "url": "https://it-shien.smrj.go.jp/itvendor/procedure/ittool/",
+    "pass": 3
+   },
+   {
+    "quote": "POSレジ・モバイルPOSレジ・券売機の付属品として、（a）キャッシュドロワ、（b）カスタマーディスプレイ、（c）レシートプリンタ、（d）自動釣銭機、（e）カードリーダ、（f）バーコード・QRコードリーダ、（g）Wi-Fiルータ、（h）運搬費（POSレジ運搬に関わる費用",
+    "url": "https://it-shien.smrj.go.jp/itvendor/procedure/ittool/",
+    "pass": 3
+   },
+   {
+    "quote": "Wixには、ブログ、ECサイト、予約システム、会員制サイトなど、さまざまな機能を搭載しています",
+    "url": "https://baie-amalfi.com/ec-website-it-subsidy-tool/",
+    "pass": 3
+   },
+   {
+    "quote": "Over the last two decades, small firms have brought nearly",
+    "url": "https://www.cin7.com/blog/small-business-statistics/",
+    "pass": 3
+   }
+  ],
+  "項目3_目の高さ": [
+   {
+    "quote": "Wixには、ブログ、ECサイト、予約システム、会員制サイトなど、さまざまな機能を搭載しています",
+    "url": "https://baie-amalfi.com/ec-website-it-subsidy-tool/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "小規模 ECの人気・新着記事まとめ - note 小規模 ECの人気・新着記事まとめ - note note https://note.com > tag > 小規模EC",
+    "url": "https://note.com/tag/%E5%B0%8F%E8%A6%8F%E6%A8%A1EC",
+    "pass": 3
+   },
+   {
+    "quote": "AIで ネットショップ運営 はどこまで効率化できる？2026 ... - note AIで ネットショップ運営 はどこまで効率化できる？2026 ... - note note https://note.com > 相沢 理人",
+    "url": "https://note.com/rihitoaizawa_qn/n/naa92a2010f11",
+    "pass": 3
+   },
+   {
+    "quote": "おすすめの ネットショップ運営 代行12選！選び方までご紹介！ おすすめの ネットショップ運営 代行12選！選び方までご紹介！ note https://note.com > ビジネス > マーケティング",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "小規模ECの人気・新着記事まとめ｜note",
+    "url": "https://note.com/tag/%E5%B0%8F%E8%A6%8F%E6%A8%A1EC",
+    "pass": 3
+   },
+   {
+    "quote": "AIに買い物をさせる時代・ワンオペしょぼい店のShigezoneの取り組み",
+    "url": "https://note.com/tag/%E5%B0%8F%E8%A6%8F%E6%A8%A1EC",
+    "pass": 3
+   },
+   {
+    "quote": "[Shigezone]秋葉原・東京ラジオデパート1階",
+    "url": "https://note.com/tag/%E5%B0%8F%E8%A6%8F%E6%A8%A1EC",
+    "pass": 3
+   },
+   {
+    "quote": "年末の問い合わせ増に備える——AIで返信テンプレートからHPのFAQページを作る",
+    "url": "https://note.com/tag/%E5%B0%8F%E8%A6%8F%E6%A8%A1EC",
+    "pass": 3
+   },
+   {
+    "quote": "AI検索でECの集客はどう変わる？5つの対策",
+    "url": "https://note.com/tag/%E5%B0%8F%E8%A6%8F%E6%A8%A1EC",
+    "pass": 3
+   },
+   {
+    "quote": "ニッチ副業の実践書 第9冊 小規模ECの作業自動化 ―「売る力」で負けていない。「雑務」で負けている」",
+    "url": "https://note.com/tag/%E5%B0%8F%E8%A6%8F%E6%A8%A1EC",
+    "pass": 3
+   },
+   {
+    "quote": "やすとし｜AIデザイナー | フォロバ100%",
+    "url": "https://note.com/tag/%E5%B0%8F%E8%A6%8F%E6%A8%A1EC",
+    "pass": 3
+   },
+   {
+    "quote": "AIでネットショップ運営はどこまで効率化できる？2026年、EC業界で起きている変化 〜商品登録から集客まで。小さなECサイトこそAIを活用するべき理由〜｜相沢 理人",
+    "url": "https://note.com/rihitoaizawa_qn/n/naa92a2010f11",
+    "pass": 3
+   },
+   {
+    "quote": "AIでネットショップ運営はどこまで効率化できる？2026年、EC業界で起きている変化 〜商品登録から集客まで。小さなECサイトこそAIを活用するべき理由〜",
+    "url": "https://note.com/rihitoaizawa_qn/n/naa92a2010f11",
+    "pass": 3
+   },
+   {
+    "quote": "ネットショップは、想像以上にやることが多い",
+    "url": "https://note.com/rihitoaizawa_qn/n/naa92a2010f11",
+    "pass": 3
+   },
+   {
+    "quote": "そう聞くと、商品を掲載して、注文が入れば発送する。",
+    "url": "https://note.com/rihitoaizawa_qn/n/naa92a2010f11",
+    "pass": 3
+   },
+   {
+    "quote": "そんなイメージを持つ方も多いのではないでしょうか。",
+    "url": "https://note.com/rihitoaizawa_qn/n/naa92a2010f11",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、実際のECサイト運営には、想像以上に多くの作業があります。",
+    "url": "https://note.com/rihitoaizawa_qn/n/naa92a2010f11",
+    "pass": 3
+   },
+   {
+    "quote": "商品情報の整理、商品画像の加工、説明文の作成、在庫管理、価格設定、顧客対応、SNSでの情報発信。",
+    "url": "https://note.com/rihitoaizawa_qn/n/naa92a2010f11",
+    "pass": 3
+   },
+   {
+    "quote": "そして、最も重要なのが売上を生み出すための集客です。",
+    "url": "https://note.com/rihitoaizawa_qn/n/naa92a2010f11",
+    "pass": 3
+   },
+   {
+    "quote": "おすすめのネットショップ運営代行12選！選び方までご紹介！｜ECハカセ",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "おすすめのネットショップ運営代行12選！選び方までご紹介！",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "ネットショップ運営代行を選ぶなら、料金の安さだけでなく、自社の課題やフェーズに合ったおすすめの会社を見極めることが大切です。",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "ネットショップ運営代行は、売上アップに必要な実務や改善を任せられる一方で、得意分野は会社ごとに大きく異なります。自社サイトに強いネットショップ運営代行、モールに強いおすすめ企業、越境に対応したおすすめ会社、小規模事業者向けに柔軟な支援を行うネットショップ運営代行などさまざまです。",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、実績豊富でおすすめのネットショップ運営代行を比較しながら、選び方や費用相場、サービス内容までわかりやすく解説していきます。",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "実績豊富でおすすめのネットショップ運営代行",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "実績豊富でおすすめのネットショップ運営代行として下記が挙げられます。",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   },
+   {
+    "quote": "実績豊富でおすすめのネットショップ運営代行として挙げられるのがアートトレーディング株式会社です。単なる運用代行にとどまらず、ネットショップ事業そのものを伸ばすパートナーとして機能する点が大きな特徴といえます。",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "ネットショップ運営 代行なら_ワンプルーフ - X ネットショップ運営 代行なら_ワンプルーフ - X X https://x.com > oneproof_ec_web",
+    "url": "https://x.com/oneproof_ec_web",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "2026年に始めるべき10の 小規模 ビジネスのアイデア - LinkedIn 2026年に始めるべき10の 小規模 ビジネスのアイデア - LinkedIn LinkedIn https://jp.linkedin.com > pulse > 10-small-business-ideas-s...",
+    "url": "https://jp.linkedin.com/pulse/10-small-business-ideas-start-2026-mostly-online-practical-low-cost-dqyff?tl=ja",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "本セミナーでは、BASEを使った ネットショップ運営 のリアル ... 本セミナーでは、BASEを使った ネットショップ運営 のリアル ... Facebook https://www.facebook.com > ... > Videos",
+    "url": "https://www.facebook.com/chibayorozu/videos/%E7%A4%BE%E9%95%B7%E3%81%AA%E3%82%893%E7%A7%92%E3%81%A7%E7%AD%94%E3%81%88%E3%81%A6%E5%85%AC%E9%96%8B%E5%A3%B2%E3%82%8C%E3%82%8B%E3%83%8D%E3%83%83%E3%83%88%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E9%81%8B%E5%96%B6%E6%B3%95%EF%BC%92/781754114919851/",
+    "pass": 3
+   },
+   {
+    "quote": "ネットショップ 研究会(留辺蘂商工会議所） | Kitami-shi Hokkaido ネットショップ 研究会(留辺蘂商工会議所） | Kitami-shi Hokkaido Facebook https://www.facebook.com > ... > Community Organization",
+    "url": "https://www.facebook.com/netshop.studygroup/",
+    "pass": 3
+   }
+  ]
+ },
+ "figures": {
+  "金額_万円": [
+   {
+    "value": "330",
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "quote": "• 店舗の規模によって年間330万円～数千万円程度の人件費の発生が見"
+   },
+   {
+    "value": "500",
+    "url": "https://steelsale.jp/casestudy/3dp/a113",
+    "quote": "500万円〜3億円*1"
+   },
+   {
+    "value": "50",
+    "url": "https://cross-mall.jp/information/itsubsidy.html",
+    "quote": "補助上限額：50万円"
+   },
+   {
+    "value": "15",
+    "url": "https://cross-mall.jp/information/itsubsidy.html",
+    "quote": "補助下限額：15万円"
+   },
+   {
+    "value": "100",
+    "url": "https://netshop.impress.co.jp/node/3936",
+    "quote": "サイト構築、受注管理システムなどの導入に最大100万円を補助"
+   },
+   {
+    "value": "450",
+    "url": "https://netshop.impress.co.jp/node/3936",
+    "quote": "補助金上限が450万円に拡大したITツール導入制度、支援事業者の登録申請4/15スタート"
+   },
+   {
+    "value": "50",
+    "url": "https://netshop.impress.co.jp/node/3936",
+    "quote": "「事業再開枠」で最大50万円 持続化補助金は新型コロナ対策の投資が対象"
+   },
+   {
+    "value": "20",
+    "url": "https://note.com/tag/%E5%B0%8F%E8%A6%8F%E6%A8%A1EC",
+    "quote": "月商20万円だった小さなECショップを、300万円台まで育てた話"
+   },
+   {
+    "value": "300",
+    "url": "https://note.com/tag/%E5%B0%8F%E8%A6%8F%E6%A8%A1EC",
+    "quote": "月商20万円だった小さなECショップを、300万円台まで育てた話"
+   },
+   {
+    "value": "1",
+    "url": "https://note.com/rihitoaizawa_qn/n/naa92a2010f11",
+    "quote": "「予算1万円以内で、仕事にも使えるバッグを探して」"
+   },
+   {
+    "value": "30",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "quote": "EC運営代行：月額30万円（税抜）〜"
+   },
+   {
+    "value": "100",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "quote": "EC事業部丸ごとサービス：初期費用100万円、月額15万円＋売上の15％〜"
+   },
+   {
+    "value": "15",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "quote": "EC事業部丸ごとサービス：初期費用100万円、月額15万円＋売上の15％〜"
+   },
+   {
+    "value": "880",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "quote": "同自動車メーカーの案件では、サービス開始2ヶ月目に月商880万円、4ヶ月目に1,190万円、6ヶ月目に1,400万円を達成"
+   },
+   {
+    "value": "1,190",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "quote": "同自動車メーカーの案件では、サービス開始2ヶ月目に月商880万円、4ヶ月目に1,190万円、6ヶ月目に1,400万円を達成"
+   },
+   {
+    "value": "1,400",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "quote": "同自動車メーカーの案件では、サービス開始2ヶ月目に月商880万円、4ヶ月目に1,190万円、6ヶ月目に1,400万円を達成"
+   },
+   {
+    "value": "500",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "quote": "平常時でも月商約500万円、新商品入荷時には月商1,000万円を超える売上を維持"
+   },
+   {
+    "value": "1,000",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "quote": "平常時でも月商約500万円、新商品入荷時には月商1,000万円を超える売上を維持"
+   },
+   {
+    "value": "5",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "quote": "サプリメントEC企業の導入例：初期費用5万円〜、月額3万円〜"
+   },
+   {
+    "value": "3",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "quote": "サプリメントEC企業の導入例：初期費用5万円〜、月額3万円〜"
+   },
+   {
+    "value": "4",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "quote": "ECブランディング：月額4万円〜"
+   },
+   {
+    "value": "9",
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "quote": "株式会社井上商店では、SEO対策・ECブランディング・アクセス解析を月額9万円で支援"
+   }
+  ],
+  "月額_円": [
+   {
+    "value": "5,500",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "quote": "初期費用無料＆月額料金5,500円（税込）OFF（初回契約時/初年度）"
+   },
+   {
+    "value": "3,300",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "quote": "月額費用3,300円→1,100円"
+   },
+   {
+    "value": "33,000",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "quote": "月額料金33,000円（税込）※初回契約時/6か月間"
+   },
+   {
+    "value": "0",
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "quote": "月額0円（利用開始から2か月間）"
+   },
+   {
+    "value": "27,000",
+    "url": "https://cross-mall.jp/information/itsubsidy.html",
+    "quote": "本来なら月額27,000円×12か月となるのですが、IT導入補助金の審査に通れば1/2がお客様に還元され、月々13,500円・年間で162,000円のお得となります"
+   },
+   {
+    "value": "5,500",
+    "url": "https://baie-amalfi.com/ec-website-it-subsidy-tool/",
+    "quote": "リピストクロスの月額料金は、初期費用無料で、月額5,500円から利用できます"
+   }
+  ]
+ },
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://www.e-stat.go.jp/stat-search/database?page=1&layout=dataset&toukei=00200552&tstat=000001223942&lid=000001061498&statdisp_id=0004040088",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/data/e-census/2021/kekka/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004040081",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chusho.meti.go.jp/koukai/chousa/chu_kigyocnt/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-census-st.go.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.net-bizs.jp/dataguide/28300/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shokudanren.jp/subcommittee/independentrestaurant",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jftc.go.jp/houdou/pressrelease/2020/sep/kitori0902/200902_02.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://blog.kurofunefc.com/%E5%B0%8F%E5%A3%B2%E6%A5%AD%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%83%81%E3%82%A7%E3%83%BC%E3%83%B3%E5%8A%A0%E7%9B%9F%E6%95%B0/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsr-net.co.jp/data/detail/1201982_1527.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://comtri.jp/122-founders-labor-shortage/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://100years-company.jp/column/article-000707/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chusho.meti.go.jp/pamflet/hakusyo/H30/h30/html/b2_6_1_1.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.miraic.jp/online/8tips/category/tip01/12709.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ricoh.co.jp/3dp/lineup/reasonable",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.sharelab.jp/study/3dpriner-hikaku-230209/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.solize.com/3dp-sales",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://steelsale.jp/casestudy/3dp/a113",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cross-mall.jp/information/itsubsidy.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hojyokin-portal.jp/columns/ec_hojo_matome",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://netshop.impress.co.jp/node/3936",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://it-shien.smrj.go.jp/itvendor/procedure/ittool/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://baie-amalfi.com/ec-website-it-subsidy-tool/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.uschamber.com/small-business/small-business-by-the-numbers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cin7.com/blog/small-business-statistics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sba.gov/counseling/manage-your-business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.forbes.com/advisor/business/small-business-statistics/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.business.com/categories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/%E5%B0%8F%E8%A6%8F%E6%A8%A1EC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/rihitoaizawa_qn/n/naa92a2010f11",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/oneproof_ec_web",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/pulse/10-small-business-ideas-start-2026-mostly-online-practical-low-cost-dqyff?tl=ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/chibayorozu/videos/%E7%A4%BE%E9%95%B7%E3%81%AA%E3%82%893%E7%A7%92%E3%81%A7%E7%AD%94%E3%81%88%E3%81%A6%E5%85%AC%E9%96%8B%E5%A3%B2%E3%82%8C%E3%82%8B%E3%83%8D%E3%83%83%E3%83%88%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E9%81%8B%E5%96%B6%E6%B3%95%EF%BC%92/781754114919851/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/netshop.studygroup/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ネットショップ運営（小規模） 事業所数 経済センサス 従業者数 統計",
+   "results": [
+    "https://www.e-stat.go.jp/stat-search/database?page=1&layout=dataset&toukei=00200552&tstat=000001223942&lid=000001061498&statdisp_id=0004040088",
+    "https://www.stat.go.jp/data/e-census/2021/kekka/index.html",
+    "https://www.e-stat.go.jp/dbview?sid=0004040081",
+    "https://www.chusho.meti.go.jp/koukai/chousa/chu_kigyocnt/",
+    "https://www.e-census-st.go.jp/",
+    "https://www.stat.go.jp/library/faq/faq13/faq13a01.html",
+    "https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215422",
+    "https://www.sangyo-rodo.metro.tokyo.lg.jp/toukei/ee4ca90851f3aa9bc80048786af269a8.pdf",
+    "https://www.chusho.meti.go.jp/koukai/chousa/chu_kigyocnt/2023/231213chukigyocnt.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ネットショップ運営（小規模） 業界団体 会員数 加盟店数",
+   "results": [
+    "https://www.net-bizs.jp/dataguide/28300/",
+    "https://shokudanren.jp/subcommittee/Independentrestaurant",
+    "https://www.jftc.go.jp/houdou/pressrelease/2020/sep/kitori0902/200902_02.pdf",
+    "https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf",
+    "https://blog.kurofunefc.com/%E5%B0%8F%E5%A3%B2%E6%A5%AD%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%83%81%E3%82%A7%E3%83%BC%E3%83%B3%E5%8A%A0%E7%9B%9F%E6%95%B0/",
+    "https://ecclab.empowershop.co.jp/archives/68872",
+    "https://binc.jp/ja/press-room/news/press-release/pr_20211124",
+    "https://japan.eb.com/rg/article-02675500",
+    "https://web-repo.jp/articles/1665"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ネットショップ運営（小規模） 社長 インタビュー 人手不足 後継者 課題",
+   "results": [
+    "https://www.youtube.com/watch?v=ykWIZiW-ip0",
+    "https://www.tsr-net.co.jp/data/detail/1201982_1527.html",
+    "https://comtri.jp/122-founders-labor-shortage/",
+    "https://100years-company.jp/column/article-000707/",
+    "https://www.chusho.meti.go.jp/pamflet/hakusyo/H30/h30/html/b2_6_1_1.html",
+    "https://www.miraic.jp/online/8tips/category/tip01/12709.html",
+    "https://www.cloud-erp-guide.com/blog/challenges-for-sme",
+    "https://shoukeinews.jp/media/",
+    "https://business.nikkei.com/atcl/gen/19/00925/090300002/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ネットショップ運営（小規模） 3Dプリンター 導入事例 価格 小規模",
+   "results": [
+    "https://www.ricoh.co.jp/3dp/lineup/reasonable",
+    "https://news.sharelab.jp/study/3dpriner-hikaku-230209/",
+    "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "https://partners.solize.com/3dp-sales",
+    "https://steelsale.jp/casestudy/3dp/a113",
+    "https://3dprinter.co.jp/",
+    "https://3day-printer.com/media/column/3d-printer-price/",
+    "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "https://www.raise3d.jp/case"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ネットショップ運営（小規模） ソフト 月額 導入 IT導入補助金",
+   "results": [
+    "https://cross-mall.jp/information/itsubsidy.html",
+    "https://hojyokin-portal.jp/columns/ec_hojo_matome",
+    "https://netshop.impress.co.jp/node/3936",
+    "https://it-shien.smrj.go.jp/itvendor/procedure/ittool/",
+    "https://baie-amalfi.com/ec-website-it-subsidy-tool/",
+    "https://next-engine.net/ec-blog/subsidy-for-ec-website/",
+    "https://fishripple.jp/it-hojo-ec-shopify-15/",
+    "https://www.it-seibishi.or.jp/4289/",
+    "https://baseu.jp/19688"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "small e-commerce seller small business owners statistics establishments employees spending software",
+   "results": [
+    "https://www.uschamber.com/small-business/small-business-by-the-numbers",
+    "https://www.cin7.com/blog/small-business-statistics/",
+    "https://www.sba.gov/counseling/manage-your-business/",
+    "https://www.forbes.com/advisor/business/small-business-statistics/",
+    "https://www.business.com/categories/",
+    "https://www.netsuite.com/portal/resource/articles/financial-management/small-business-payroll-statistics.shtml",
+    "https://sbecouncil.org/about-us/facts-and-data/",
+    "https://www.shopify.com/blog/small-business-statistics",
+    "https://business.bankofamerica.com/en/resources/benefits-of-ecommerce-for-small-business"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com ネットショップ運営（小規模）",
+   "results": [
+    "https://note.com/tag/%E5%B0%8F%E8%A6%8F%E6%A8%A1EC",
+    "https://note.com/rihitoaizawa_qn/n/naa92a2010f11",
+    "https://note.com/inuinu1297/n/neff59f0d9ca5",
+    "https://note.com/envelope/n/nf476cae2a319",
+    "https://note.com/chuoh/n/ncb488aa1ae71",
+    "https://note.com/charm_gibbon831/n/na8b0358a22ce",
+    "https://note.com/urerunetshop/n/nda8d5febca7b",
+    "https://note.com/shopify_miura/n/nfa58a10e2561",
+    "https://note.com/tag/%E3%83%8D%E3%83%83%E3%83%88%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E9%81%8B%E5%96%B6",
+    "https://note.com/hirokoosumi/n/n895c5f3f478a"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com ネットショップ運営（小規模）",
+   "results": [
+    "https://x.com/ec32138935",
+    "https://x.com/oneproof_ec_web",
+    "http://x.com/systemteamtokyo",
+    "https://x.com/braintrustosaka",
+    "https://x.com/revonet_sakai",
+    "https://x.com/Se8_LINE",
+    "https://x.com/stores_jp/reposts",
+    "https://x.com/marcellilipore",
+    "https://x.com/stores_jp"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com ネットショップ運営（小規模）",
+   "results": [
+    "https://jp.linkedin.com/posts/nagai-kei-79a72349_ec%E6%B1%BA%E6%B8%88%E9%87%91%E8%9E%8D%E3%81%AE%E5%88%86%E9%87%8E%E3%81%A7%E5%80%8B%E4%BA%BA%E3%82%84%E5%B0%8F%E8%A6%8F%E6%A8%A1%E4%BA%8B%E6%A5%AD%E8%80%85%E3%82%92%E6%94%AF%E6%8F%B4%E3%81%99%E3%82%8B-base%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E3%81%AF%E8%B3%BC%E5%85%A5%E8%80%85%E5%90%91-activity-7372123213268439040-403u",
+    "https://jp.linkedin.com/pulse/10-small-business-ideas-start-2026-mostly-online-practical-low-cost-dqyff?tl=ja",
+    "https://jp.linkedin.com/jobs/view/%E3%80%90%E5%A4%A7%E9%98%AA%E5%B8%82%E3%80%91ec%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%BB%E4%BA%8B%E6%A5%AD%E9%81%8B%E5%96%B6%EF%BC%88%E8%B2%AC%E4%BB%BB%E8%80%85%E5%80%99%E8%A3%9C%EF%BC%89%E4%BF%9D%E8%82%B2%E5%9C%92%E5%90%91%E3%81%91%E9%A3%9F%E5%99%A8%E3%83%BB%E7%B5%A6%E9%A3%9F%E7%94%A8%E5%93%81%E3%81%AA%E3%81%A9%E5%B1%95%E9%96%8B%EF%BC%8F%E5%AE%89%E5%AE%9A%E5%9F%BA%E7%9B%A4-at-doda-%E3%83%87%E3%83%A5%E3%83%BC%E3%83%80-4495537037",
+    "https://www.linkedin.com/news/story/zara-1200%E5%BA%97%E3%82%92%E9%96%89%E5%BA%97-ec%E3%81%B8%E3%82%B7%E3%83%95%E3%83%88-4867076/",
+    "https://jp.linkedin.com/company/leap-site-inc",
+    "https://jp.linkedin.com/jobs/view/ec%E3%83%97%E3%83%A9%E3%83%B3%E3%83%8A%E3%83%BC%E3%80%80%E3%80%80%E5%AE%B6%E5%85%B7%E3%83%BB%E5%AE%B6%E5%BA%AD%E7%94%A8%E5%93%81%E3%83%BB%E6%9C%8D%E9%A3%BE%E9%9B%91%E8%B2%A8%E3%83%BB%E5%B0%8F%E5%9E%8B%E5%AE%B6%E9%9B%BB%E3%81%AA%E3%81%A9%E3%82%92%E5%B9%85%E5%BA%83%E3%81%8F%E6%89%B1%E3%81%86%E5%B0%82%E9%96%80%E5%95%86%E7%A4%BE%E3%81%A7ec%E3%83%97%E3%83%A9%E3%83%B3%E3%83%8B%E3%83%B3%E3%82%B0%E3%81%AE%E3%81%8A%E4%BB%95%E4%BA%8B-aq-25970-at-aquent-4487165115",
+    "https://jp.linkedin.com/pulse/shopify-vs-plus-how-automation-taking-stores-moon-impact-tech-lab-innpc?tl=ja",
+    "https://jp.linkedin.com/jobs/view/%E3%80%90%E3%83%90%E3%82%A4%E3%83%AA%E3%83%B3%E3%82%AC%E3%83%AB%E3%80%91customer-support-operations-specialist%EF%BC%88%E7%AE%A1%E7%90%86%E8%80%85%E5%80%99%E8%A3%9C%EF%BC%89-%E8%8B%B1%E8%AA%9E%E5%8A%9B%E3%82%92%E6%B4%BB%E3%81%8B%E3%81%97%E3%81%A6%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E9%81%8B%E5%96%B6%E3%82%92%E6%94%AF%E3%81%88%E3%82%8B%E3%83%90%E3%83%83%E3%82%AF%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B9%E3%83%9D%E3%82%B8%E3%82%B7%E3%83%A7%E3%83%B3-at-%E6%97%A5%E6%9C%AC%E3%82%B3%E3%83%B3%E3%82%BB%E3%83%B3%E3%83%88%E3%83%AA%E3%82%AF%E3%82%B9%EF%BC%88%E6%A0%AA%EF%BC%89-4452564833",
+    "https://jp.linkedin.com/in/114514",
+    "https://jp.linkedin.com/pulse/%E5%B0%8F%E8%A6%8F%E6%A8%A1%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9pos%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E5%B8%82%E5%A0%B4%E3%81%AE%E3%83%88%E3%83%AC%E3%83%B3%E3%83%89%E3%81%A82026%E5%B9%B4%E3%81%8B%E3%82%892033%E5%B9%B4%E3%81%BE%E3%81%A7%E3%81%AE%E4%BA%88%E6%B8%ACcagr14-7480031737796882432-qohle"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com ネットショップ運営（小規模）",
+   "results": [
+    "https://www.facebook.com/chibayorozu/videos/%E7%A4%BE%E9%95%B7%E3%81%AA%E3%82%893%E7%A7%92%E3%81%A7%E7%AD%94%E3%81%88%E3%81%A6%E5%85%AC%E9%96%8B%E5%A3%B2%E3%82%8C%E3%82%8B%E3%83%8D%E3%83%83%E3%83%88%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E9%81%8B%E5%96%B6%E6%B3%95%EF%BC%92/781754114919851/",
+    "https://www.facebook.com/netshop.studygroup/",
+    "https://www.facebook.com/p/%E4%B8%AD%E5%B0%8F%E6%A9%9F%E6%A7%8B%E8%AA%8D%E5%AE%9Aec%E6%B4%BB%E7%94%A8%E6%94%AF%E6%8F%B4%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88%E3%83%97%E3%83%AD%E3%83%A2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-61555301567200/",
+    "https://www.facebook.com/jobprojectinc/",
+    "https://www.facebook.com/sakai.kyoto/",
+    "https://www.facebook.com/aichi.yorozu/posts/%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%82%88%E3%82%8D%E3%81%9A%E5%90%8D%E5%8F%A4%E5%B1%8B%E3%81%A7%E3%81%AF%E5%89%8D%E5%9B%9E%E5%A5%BD%E8%A9%95%E3%81%A0%E3%81%A3%E3%81%9F%E5%8C%97%E9%87%8E%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%8D%E3%83%BC%E3%82%BF%E3%83%BC%E3%81%AB%E3%82%88%E3%82%8B%E3%83%8D%E3%83%83%E3%83%88%E9%80%9A%E8%B2%A9%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E3%82%92%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%99%E3%83%8D%E3%83%83%E3%83%88%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E3%82%92%E5%A7%8B%E3%82%81%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86%E3%81%A8%E6%80%9D%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E6%96%B9%E3%81%99%E3%81%A7%E3%81%AB%E8%B2%A9%E5%A3%B2%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E6%96%B9/1344511814528516/",
+    "https://ja-jp.facebook.com/business/tools/commerce-manager",
+    "https://www.facebook.com/kochikenyorozu/posts/%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF-%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%8D%E3%83%BC%E3%82%BF%E3%83%BC%E5%8B%9F%E9%9B%86%E3%82%92%E9%96%8B%E5%A7%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A6-%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E5%B0%8F%E8%A6%8F%E6%A8%A1%E4%BA%8B%E6%A5%AD%E8%80%85%E3%83%AF%E3%83%B3%E3%82%B9%E3%83%88%E3%83%83%E3%83%97%E7%B7%8F%E5%90%88%E6%94%AF%E6%8F%B4%E4%BA%8B%E6%A5%AD%E3%82%88%E3%82%8D%E3%81%9A%E6%94%AF%E6%8F%B4%E6%8B%A0%E7%82%B9-%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E5%B0%82%E9%96%80%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%A7%E9%AB%98%E7%9F%A5%E3%81%AE%E4%BC%81%E6%A5%AD%E3%82%92%E6%94%AF%E3%81%88%E3%81%BE%E3%81%9B/1189204586533037/",
+    "https://www.facebook.com/acir.jp/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ネットショップ運営（小規模） note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ネットショップ運営（小規模） X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "small e-commerce seller site:linkedin.com",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {}
+}

@@ -1,0 +1,2211 @@
+{
+ "name": "不動産賃貸管理（小規模）",
+ "en": "small property management",
+ "aliases": [
+  "大家",
+  "賃貸管理"
+ ],
+ "context": "A条件。管理ソフトに月額を払う層",
+ "kind": "market",
+ "researched_at": "2026-12-01T05:29:04.928557+00:00",
+ "evidence": {
+  "項目1_分母": [
+   {
+    "quote": "（２）不動産業の事業所数",
+    "url": "https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "①事業所数の推移・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・[1]-4",
+    "url": "https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "②各産業事業所数の全産業事業所数に占める割合・・・・・・・・・・・・・・・・[1]-4",
+    "url": "https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "③産業別事業所数の指数・・・・・・・・・・・・・・・・・・・・・・・・・・・[1]-5",
+    "url": "https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "④従業者規模別事業所数とその割合・・・・・・・・・・・・・・・・・・・・・・[1]-6",
+    "url": "https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（３）不動産業の従業者数",
+    "url": "https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "①従業者数の推移・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・[1]-7",
+    "url": "https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "②各産業従業者数の全産業従業者数に占める割合・・・・・・・・・・・・・・・・[1]-7",
+    "url": "https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "③産業別従業者数の指数・・・・・・・・・・・・・・・・・・・・・・・・・・・[1]-8",
+    "url": "https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "④業態別民営従業者数の推移・・・・・・・・・・・・・・・・・・・・・・・・・[1]-9",
+    "url": "https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "⑤民営の一事業所あたり平均従業者数・・・・・・・・・・・・・・・・・・・・・[1]-10",
+    "url": "https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（２） 不動産業の事業所数",
+    "url": "https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "注１：「経済センサス」と「事業所・企業統計調査」は調査の対象は同様だが、調査手法が異なる",
+    "url": "https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "注１：「事業所・企業統計調査」と「経済センサス」は調査の対象は同様だが、調査手法が異なる",
+    "url": "https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "対象とした団体会員数の合計を配布数とすると、配布44,203 件",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・中小企業：資本金の額が5千万円以下または従業員数が100人以下の会社や個人事業主",
+    "url": "https://f-mikata.jp/kanri-it-hojokin/",
+    "pass": 3
+   }
+  ],
+  "項目7_払う額": [
+   {
+    "quote": "ｄマンションの地域別平均分譲価格の推移・・・・・・・・・・・・・・・・・・[2]-13 ★",
+    "url": "https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ｅ首都圏・近畿圏の最近の新築マンション平均価格の推移・・・・・・・・・・・[2]-14 ★",
+    "url": "https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "①首都圏の住宅価格の年収に対する倍率の推移・・・・・・・・・・・・・・・・・[2]-21",
+    "url": "https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "①首都圏中古マンション成約物件平均価格の推移・・・・・・・・・・・・・・・・[3]-5 ★",
+    "url": "https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "②近畿圏中古マンション成約物件平均価格の推移・・・・・・・・・・・・・・・・[3]-6 ★",
+    "url": "https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "③首都圏戸建成約物件平均価格の推移・・・・・・・・・・・・・・・・・・・・・[3]-7 ★",
+    "url": "https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "④近畿圏戸建成約物件平均価格の推移（土地面積40～200㎡） ・・・・・・・・・・[3]-8 ★",
+    "url": "https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "⑦マンションの価格指数の推移・・・・・・・・・・・・・・・・・・・・・・・・[3]-25",
+    "url": "https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ｈ人口10万人以上の地方都市の住宅地の平均価格・・・・・・・・・・・・・・・[6]-15 ★",
+    "url": "https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ａ市街地価格指数・・・・・・・・・・・・・・・・・・・・・・・・・・・・・[6]-21",
+    "url": "https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "②企業向けサービス価格指数の推移・・・・・・・・・・・・・・・・・・・・・・[8]-8 ★",
+    "url": "https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "１千万円未満 1千～5千",
+    "url": "https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "年度 １千万円未満 １千万円～１億円未満 １億円～１０億円未満 １０億円以上",
+    "url": "https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "１千万円未満 １千万円～",
+    "url": "https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "管理報酬率については、「3～5％未満」を中心に、「3～10％未満」で 8～9 割を占めており、市場価格帯は安定的に",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "体の産業構造にあり、管理報酬率は 3～5％未満を中心とする価格帯に収斂していることが明らかとなっ",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "報酬形態については、「月額家賃に比例する方式（家賃の〇％）」が 78.2％と大宗を占め、受託管理業",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ね５割前後）を占め、「３～10％未満」が各年度で８～９割を占めるなど、市場の中心価格帯が安定的に",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "受託管理業務に対する報酬形態については、「月額家賃に比例する方式（家賃の〇％）」が693件（78.2％）",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "受託管理業務に対する報酬額（月額家賃に対する割合）については、「4～5％未満」が 282 件（38.0％）",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "図表 3-1-1-12 受託管理業務の報酬割合（月額家賃比）",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "とも8～9割を占めており、管理報酬率の中心的な価格帯がこの範囲に集中していることが確認される",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "月額家賃に比例する方式（n＝693） 定額制（1戸・1棟ごとに固定額）（n＝118）",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "金額水準についてみると、1 戸あたり（月額）の回答は 91 件で、中央値は 0、最小値は 0、最大値は",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "1 棟あたり（月額）の回答は 64 件で、中央値は 4、最小値は 0、最大値は 100 であった",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "図表 3-1-1-15 定額制の設定金額（単位：万円/月）",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "契約期間別に管理報酬率の分布をみると、全体として「3～5％未満」が中心的な価格帯である点は共",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "初期費用0円セキュリティパッケージ",
+    "url": "https://space-core.jp/media/35626/",
+    "pass": 3
+   },
+   {
+    "quote": "約5000万円",
+    "url": "https://masouken.com/interviews/161",
+    "pass": 3
+   },
+   {
+    "quote": "2026年11月更新：販売終了したCreality K1Cの紹介をBambu Lab A2Lに差し替え、機種の仕様・価格表記（税込・2026年11月時点）を商品ページの記載に合わせて修正しました",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026",
+    "pass": 3
+   },
+   {
+    "quote": "掲載価格は2026年11月時点の税込価格です",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026",
+    "pass": 3
+   },
+   {
+    "quote": "最大450万円",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "補助額 5万〜150万円未満、",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "導⼊にかかる費⽤が10万円以上で申請可能です",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "費⽤が300万円を超える場合でも、こちらにて申請することができます",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "補助額 150万〜450万円以下、",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "導⼊にかかる費⽤が300万円を超え、なおかつ採択後3年間毎年給与総額を1.5%以上向上、地域の最低賃⾦＋30円を達成する必要があります",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "5万～150万円",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "150万～450万円",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "補助額 5万円〜350万円",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "内5万円〜50万円以下部分は補助率3/4以内、内50万円超〜350万円部分は補助率2/3以内となります",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "5万円～350万円",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "内、5万円～",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "50万円以下部分",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "内、50万円超～",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "業務効率化のためのソフトウェアは「ウェブサイト関連費」の枠（申請額の1/4・最大50万円まで）",
+    "url": "https://secretmedicine.jp/owner-link/column/hojokin.html",
+    "pass": 3
+   },
+   {
+    "quote": "通常枠の補助率は1/2以内（条件により2/3以内）、補助額は1プロセス以上で5万円以上150万円未満、4プロセス以上で150万円以上450万円以下",
+    "url": "https://secretmedicine.jp/owner-link/column/hojokin.html",
+    "pass": 3
+   },
+   {
+    "quote": "補助上限50万円、補助率2/3（インボイス特例・賃金引上げ特例で上乗せ）",
+    "url": "https://secretmedicine.jp/owner-link/column/hojokin.html",
+    "pass": 3
+   },
+   {
+    "quote": "ウェブサイトやシステム開発に関連する経費、業務効率化のためのソフトウェアは「ウェブサイト関連費」に入り、交付申請額の1/4（最大50万円）が上限",
+    "url": "https://secretmedicine.jp/owner-link/column/hojokin.html",
+    "pass": 3
+   },
+   {
+    "quote": "料金は導入費150,000円・月額50,000円から（ともに税別）です",
+    "url": "https://secretmedicine.jp/owner-link/column/hojokin.html",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金は中小企業等におけるサービス業務の生産性向上を目的とし、IT活用を図ろうとする事業所に対して、導入費用の最低でも5割を補助するものです",
+    "url": "https://f-mikata.jp/kanri-it-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "1. A類型：補助金申請額が30万円～150万円未満",
+    "url": "https://f-mikata.jp/kanri-it-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "2. B類型：補助金申請額が150万円～450万円以内",
+    "url": "https://f-mikata.jp/kanri-it-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "・中小企業：資本金の額が5千万円以下または従業員数が100人以下の会社や個人事業主",
+    "url": "https://f-mikata.jp/kanri-it-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "業務プロセスは1以上で対象となり、申請額は30万円～450万円以内と通常枠と同様ですが、300万円以上の申請では「賃上げ」に関する施策が必須要件になっています",
+    "url": "https://f-mikata.jp/kanri-it-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "導入費用が40万円であれば補助金は30万円となり、10万円の自己負担",
+    "url": "https://f-mikata.jp/kanri-it-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "でもCRMを入れると月額数万円、初期費用も含めると100万円を超える",
+    "url": "https://www.salesdock.jp/blog/it-subsidy-2026-real-estate",
+    "pass": 3
+   },
+   {
+    "quote": "業務プロセス1つ以上：5万円以上150万円未満 / 4つ以上：150万円以上450万円以下",
+    "url": "https://www.salesdock.jp/blog/it-subsidy-2026-real-estate",
+    "pass": 3
+   },
+   {
+    "quote": "なお、「50万円以下の部分は3/4、小規模事業者は4/5」という補助率をよく見かけるが、これは",
+    "url": "https://www.salesdock.jp/blog/it-subsidy-2026-real-estate",
+    "pass": 3
+   },
+   {
+    "quote": "通常枠で10万円のツールを導入する場合、自己負担は5万円になる",
+    "url": "https://www.salesdock.jp/blog/it-subsidy-2026-real-estate",
+    "pass": 3
+   }
+  ],
+  "項目2_払う困りごと": [
+   {
+    "quote": "者の保護や良好な居住環境を確保する観点から、現状や課題等について把握を行い、管理業務の更なる",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "つの老い」が進行し、建物・設備の老朽化、管理組合の担い手不足等の課題が顕著になっていることか",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "各調査結果から得られた実態、課題を分析し、業法改正につながる課題等を検証し、報告書を取りま",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "説明会の開催状況については、「説明実績がない」が 44.2％で最も高く、導入時説明の実施にはなお課題がある",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "あるいは分譲業者による説明状況が把握できていない事業者が多く、導入時の情報提供にはなお課題が",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "賃貸業界でも頻繁に話題に上る「人材不足」という課題",
+    "url": "https://chintai.procall24.com/column/voice003/",
+    "pass": 3
+   },
+   {
+    "quote": "これは以前からの問題でもありますが、昨今は優秀な人材を組織に留めておくのが難しい、という課題がいっそう鮮明になってきた感覚があります",
+    "url": "https://chintai.procall24.com/column/voice003/",
+    "pass": 3
+   },
+   {
+    "quote": "かつては店舗の立地が集客のカギであったため、駅前の一等地を押さえられる大きな組織に所属することに魅力がありました",
+    "url": "https://chintai.procall24.com/column/voice003/",
+    "pass": 3
+   },
+   {
+    "quote": "しかしWEB集客がメインになった昨今では、（都市部は特に）路面店でなくても集客が可能となったため、優秀な人材がノウハウを学んで早くに独立してしまう傾向が強くなっているようです",
+    "url": "https://chintai.procall24.com/column/voice003/",
+    "pass": 3
+   },
+   {
+    "quote": "アナログ業務、いつまでやる!? ダメダメ管理会社の経験者が語る、できる賃貸管理会社の条件③",
+    "url": "https://chintai.procall24.com/column/voice003/",
+    "pass": 3
+   },
+   {
+    "quote": "賃貸管理の人手不足をどう乗り越える？少人数でも現場を回す具体策 - SpaceCore（スペースコア）",
+    "url": "https://space-core.jp/media/35626/",
+    "pass": 3
+   },
+   {
+    "quote": "賃貸管理の人手不足をどう乗り越える？少人数でも現場を回す具体策",
+    "url": "https://space-core.jp/media/35626/",
+    "pass": 3
+   },
+   {
+    "quote": "人手不足が常態化する中で、少人数でも管理品質を落とさずに現場を回す方法を整理していきます",
+    "url": "https://space-core.jp/media/35626/",
+    "pass": 3
+   },
+   {
+    "quote": "賃貸管理業界で人手不足が深刻化している背景",
+    "url": "https://space-core.jp/media/35626/",
+    "pass": 3
+   },
+   {
+    "quote": "慢性的な長時間労働が続くことで、せっかく育成した人材が離職してしまい、結果的にさらなる人手不足を招くという悪循環に陥りやすくなります",
+    "url": "https://space-core.jp/media/35626/",
+    "pass": 3
+   },
+   {
+    "quote": "このような繁忙期の負荷集中に加えて、業務の進め方そのものが個人の経験や判断に依存している点も、人手不足を深刻化させる要因の一つです",
+    "url": "https://space-core.jp/media/35626/",
+    "pass": 3
+   },
+   {
+    "quote": "人手不足は単に「忙しくなる」という問題にとどまらず、管理品質やオーナーとの信頼関係にも直接影響を及ぼします",
+    "url": "https://space-core.jp/media/35626/",
+    "pass": 3
+   },
+   {
+    "quote": "ここでは、人手不足が招く具体的なリスクを見ていきます",
+    "url": "https://space-core.jp/media/35626/",
+    "pass": 3
+   },
+   {
+    "quote": "人手不足によって報告が滞ると、オーナーの不信感が高まり、最悪の場合は他社への管理替えという経営上の損失につながりかねません",
+    "url": "https://space-core.jp/media/35626/",
+    "pass": 3
+   },
+   {
+    "quote": "新たに採用した人材が定着する前に辞めてしまうケースも多く、教育コストばかりが膨らみ、現場には常に人手不足の状態が続くという悪循環が生まれます",
+    "url": "https://space-core.jp/media/35626/",
+    "pass": 3
+   },
+   {
+    "quote": "離職者数が入職者数を上回るこの傾向は、業界全体が抱える課題を示しています",
+    "url": "https://space-core.jp/media/35626/",
+    "pass": 3
+   },
+   {
+    "quote": "人手不足によって対応の質が下がると、入居率の低下や空室期間の長期化につながり、管理会社・オーナー双方にとって収益機会の損失となります",
+    "url": "https://space-core.jp/media/35626/",
+    "pass": 3
+   },
+   {
+    "quote": "人手不足の解決策を検討する前に、どの業務に負荷が集中しているのかを具体的に洗い出すことが欠かせません",
+    "url": "https://space-core.jp/media/35626/",
+    "pass": 3
+   },
+   {
+    "quote": "スタッフのスケジュールが内見対応に縛られてしまう点も課題です",
+    "url": "https://space-core.jp/media/35626/",
+    "pass": 3
+   },
+   {
+    "quote": "賃貸管理の人手不足を解決する5つの方法",
+    "url": "https://space-core.jp/media/35626/",
+    "pass": 3
+   },
+   {
+    "quote": "金融機関との調整など、初めて直面する複雑な課題もありましたが、不明点があればすぐに相談でき、迅速に不安を解消してくださったおかげで、安心して手続きを進めることができました",
+    "url": "https://masouken.com/interviews/161",
+    "pass": 3
+   },
+   {
+    "quote": "人材不足でも賃貸ビジネスは成長可能か？！ 生産性向上の鍵はDXにあり【動画】 :: 全国賃貸住宅新聞",
+    "url": "https://www.zenchin.com/news/content-4755.php",
+    "pass": 3
+   },
+   {
+    "quote": "人材不足でも賃貸ビジネスは成長可能か？！ 生産性向上の鍵はDXにあり【動画】",
+    "url": "https://www.zenchin.com/news/content-4755.php",
+    "pass": 3
+   },
+   {
+    "quote": "「なぜDXが浸透していかないのか」「何から始めればいいのか」などを議論する",
+    "url": "https://www.zenchin.com/news/content-4755.php",
+    "pass": 3
+   },
+   {
+    "quote": "不動産業界のDX化を推進し、業界全体の生産性向上と働きがいのある環境づくりに尽力する",
+    "url": "https://www.zenchin.com/news/content-4755.php",
+    "pass": 3
+   },
+   {
+    "quote": "建設現場の担い手不足、施工の自動化、住宅供給や災害復興といった社会課題を背景に注目される3Dプリント建築について、期待だけでなく、実用化の段階や残る課題も含めて読み解きます",
+    "url": "https://mbp-japan.com/tokyo/officetrueone/column/5230408/",
+    "pass": 3
+   },
+   {
+    "quote": "AIと共に自治会やPTAなど小規模団体のDXを支える専門家",
+    "url": "https://mbp-japan.com/tokyo/officetrueone/column/5230408/",
+    "pass": 3
+   },
+   {
+    "quote": "自社の課題やニーズに合ったITツールの導入経費の一部を補助する制度です",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "最新のAIツールやITシステムの導入により、「業務効率化」と「売上アップ（DX推進）」の両立を強力にバックアップします",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "中小企業・小規模事業者が自社の課題やニーズに合ったITツールを導入する際に、経費の一部を補助する国の制度です",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "経済産業省が推進しており、業務効率化とDX推進による売上アップを強力にバックアップします",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "賃貸業界においてもIT化は急がれる課題といえるでしょう",
+    "url": "https://f-mikata.jp/kanri-it-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "賃料上昇・空室減少時代の賃貸仲介戦略―物件不足でも勝ち続ける集客設計とは",
+    "url": "https://f-mikata.jp/kanri-it-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "営業ノウハウ・集客・マーケティング手法はもちろん、査定実務、重要事項説明、トラブル対応といった契約実務まで、現場で即活用できるノウハウを網羅！",
+    "url": "https://f-mikata.jp/kanri-it-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "不動産会社の集客方法10選｜おすすめ度・予算感・具体的な施策も解説",
+    "url": "https://f-mikata.jp/kanri-it-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "自社の課題に合ったITツールの導入を支援する、最もスタンダードな枠",
+    "url": "https://www.salesdock.jp/blog/it-subsidy-2026-real-estate",
+    "pass": 3
+   },
+   {
+    "quote": "仲介手数料や管理料の請求書をまだ手作業で作っている会社には特に使える",
+    "url": "https://www.salesdock.jp/blog/it-subsidy-2026-real-estate",
+    "pass": 3
+   },
+   {
+    "quote": "デットモ | 不動産業務に詳しいDX屋さん",
+    "url": "https://note.com/tag/%E4%B8%8D%E5%8B%95%E7%94%A3%E8%B3%83%E8%B2%B8%E7%AE%A1%E7%90%86%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "M&Aで不動産業界にDXを活用した改革といい会社マインドを拡げる",
+    "url": "https://note.com/tag/%E4%B8%8D%E5%8B%95%E7%94%A3%E8%B3%83%E8%B2%B8%E7%AE%A1%E7%90%86%E6%A5%AD",
+    "pass": 3
+   }
+  ],
+  "項目5_選ばれない理由": [
+   {
+    "quote": "掃・法定点検・長期修繕計画等はオプション化または非実施の割合が相対的に高い",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "報酬率が高い区分ほど基本業務数が多い傾向がみられるが、オプション業務数との明確な連動は確認されない",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "拠点所在地については、東京都が 24.5％で最も高く、主要都市圏や観光需要の高い地域に集積している",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "本人確認方法については、「対面」が 42.1％で最も高いが、遠隔確認や情報一致確認のみも一定程度みられる",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "宿泊者とのトラブルについては、「発生していない」が 54.0％で最も高いが、発生する場合は設備・備品の破損・汚損が",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "外国人宿泊者数の傾向については、「増えている」が 51.4％で最も高い",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "旅券等の提示を求めるタイミングについては、「本人確認時」が 47.1％で最も高い",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "外国人宿泊者とのトラブルについては、「発生していない」が 57.3％で最も高いが、発生する場合は設備・備品の破損・",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "苦情対応については、「貴社の判断で宿泊者に注意する」が 75.2％で最も高い",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（77.6％）である一方、サブリース方式ではアパートの割合が 85.4％と一段と高い",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "また、過年度推移でみても「３～５％未満」が各年度で最も高い割合（概",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "明実績がない」が 44.2％と最も高い",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "都をはじめとする大都市圏や観光需要の高い地域に集積していることが確認された",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "住宅宿泊管理業者の管理状況をみると、宿泊者の本人確認方法は「対面」が 42.1％で最も高いが、「テ",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "宿泊者とのトラブルについては、「トラブルは発生していない」が 54.0％と最も高いものの、発生し",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "法律実務支援をはじめ、会員に向けた万全のサポート体制を整えています",
+    "url": "https://www.jpm.jp/branch/map.html",
+    "pass": 3
+   },
+   {
+    "quote": "賃貸住宅で孤独死等が起きてしまった場合にサポートする保険です(会員限定)",
+    "url": "https://www.jpm.jp/branch/map.html",
+    "pass": 3
+   },
+   {
+    "quote": "累計200万人が利用した入居者の快適な生活をサポートするためのしおりです",
+    "url": "https://www.jpm.jp/branch/map.html",
+    "pass": 3
+   },
+   {
+    "quote": "外国人のお部屋探し対応でお悩みの不動産会社をサポートします",
+    "url": "https://www.jpm.jp/branch/map.html",
+    "pass": 3
+   },
+   {
+    "quote": "もっと高い率の業界もあるようですし、13.7という数字がものすごく悪いわけではないですが…、現場の感覚からすると、本当の離職率はもう少し高いのでは？と思わされる部分があるのも事実です(笑)",
+    "url": "https://chintai.procall24.com/column/voice003/",
+    "pass": 3
+   },
+   {
+    "quote": "個人としても組織としても、今以上の成果を出したいなら、より生産性の高い業務に集中しなくてはなりません",
+    "url": "https://chintai.procall24.com/column/voice003/",
+    "pass": 3
+   },
+   {
+    "quote": "できる管理会社の大前提、それは「解像度の高い現場把握」から始まります",
+    "url": "https://chintai.procall24.com/column/voice003/",
+    "pass": 3
+   },
+   {
+    "quote": "対応の遅れが続くと、入居者の不満が募り、クレームの増加や入居者満足度の低下を招きます",
+    "url": "https://space-core.jp/media/35626/",
+    "pass": 3
+   },
+   {
+    "quote": "水回りや給湯設備のトラブルなど、入居者からの修繕依頼は緊急性が高いものも多く、現地確認や業者手配といった一次対応に多くの時間が割かれます",
+    "url": "https://space-core.jp/media/35626/",
+    "pass": 3
+   },
+   {
+    "quote": "専門性の高い業務や定型的な業務は、外部のパートナーに任せることも検討に値します",
+    "url": "https://space-core.jp/media/35626/",
+    "pass": 3
+   },
+   {
+    "quote": "定型業務や専門性の高い業務を外部化することで、社内スタッフは本来注力すべきオーナーとの関係構築や収益改善といった業務に時間を割けるようになります",
+    "url": "https://space-core.jp/media/35626/",
+    "pass": 3
+   },
+   {
+    "quote": "一方、広島県を拠点とし、新たな不動産事業の拡大を目指す株式会社エヌ・ケイ商事は、資産価値の高い物件と一括承継のメリットを高く評価し、譲り受けを決定しました",
+    "url": "https://masouken.com/interviews/161",
+    "pass": 3
+   },
+   {
+    "quote": "物件の維持管理においても、常にお客様の視点に立って細やかな対応を心がけ、高い入居率を維持してまいりました",
+    "url": "https://masouken.com/interviews/161",
+    "pass": 3
+   },
+   {
+    "quote": "物件がいずれも非常に資産価値の高いものだったため、通常の不動産売買ではなく、企業ごと譲り受ける不動産M&Aの手法が最適であると判断し、検討を開始いたしました",
+    "url": "https://masouken.com/interviews/161",
+    "pass": 3
+   },
+   {
+    "quote": "担当アドバイザーには非常に丁寧かつ専門的なサポートを提供していただきました",
+    "url": "https://masouken.com/interviews/161",
+    "pass": 3
+   },
+   {
+    "quote": "最新の家庭用機にはサーミスタ異常検知、Power Loss Recovery、AI失敗検出（Bambu Lab・Creality等）が搭載されています",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026",
+    "pass": 3
+   },
+   {
+    "quote": "VAT底の液・紙類・失敗造形物を1つの容器へ",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026",
+    "pass": 3
+   },
+   {
+    "quote": "レジンVAT底に残った液、ペーパータオル、フィルター紙、失敗造形物などを耐溶剤の容器に集約",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026",
+    "pass": 3
+   },
+   {
+    "quote": "最新機種の安全機能（サーミスタ異常検知、AI失敗検出、Power Loss Recovery）＋自動消火ボール＋煙感知器の組み合わせがあれば、リスクは大幅に下がります",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026",
+    "pass": 3
+   },
+   {
+    "quote": "それでも改善できない場合は、より静音性の高い機種への買い替えも選択肢に",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026",
+    "pass": 3
+   },
+   {
+    "quote": "小規模大家さんをAIサポート「大家One」のご紹介",
+    "url": "https://mbp-japan.com/tokyo/officetrueone/column/5230408/",
+    "pass": 3
+   },
+   {
+    "quote": "これまでの働き方改革に加え、現在はAI活用による劇的な生産性向上が制度の大きな背景となっており、その方針に沿った最適な申請をサポートいたします",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "不動産SaaSの「いい生活」がサポートいたします",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "「不動産SaaSのいい生活」は2017年のIT導入補助金開始時からIT導入支援事業者として参加しており、これまでに約600社以上の採択をサポートしてきました",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "経験豊富な提携会計事務所による申請⼊⼒の補助により、平均を大きく上回る高い採択率を実現しています",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "インボイス枠（インボイス対応類型）は会計・受発注・決済・ECのいずれかの機能を持つツールが対象で、補助率が高い分、機能要件があります",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "いい生活のサービスは、補助率の高いインボイス枠での申請も可能です",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "いい生活に申請サポートを依頼した場合の採択率はどのくらいですか？",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "いい生活では経験豊富な提携公認会計士が申請入力をサポートし、平均を大きく上回る高い採択率を実現しています",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "約600社以上の採択サポート実績があります",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "いい生活と提携公認会計士が申請をサポートします",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "まずいい生活の補助金申請サポートにお申し込みください",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "対象の経費はソフトウェア購入費・クラウド利用料（最大2年分）と、機能拡張・データ連携・セキュリティ、導入の設定や研修・保守サポートなど",
+    "url": "https://secretmedicine.jp/owner-link/column/hojokin.html",
+    "pass": 3
+   },
+   {
+    "quote": "失敗例から学ぶ！マーケティングオートメーションを導入する際の注意点④",
+    "url": "https://f-mikata.jp/kanri-it-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "ソフトウェア購入費・クラウド利用料（最大2年分）、機能拡張・データ連携ツール・セキュリティ、導入・活用コンサルティング、導入設定・研修、保守サポート",
+    "url": "https://www.salesdock.jp/blog/it-subsidy-2026-real-estate",
+    "pass": 3
+   },
+   {
+    "quote": "申請や報告については、ギガプライズにてサポートいたします",
+    "url": "https://fv.gigaprize.co.jp/air/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "初めての不動産投資は区分所有マンション！成功！？失敗！？：リスクを抑えて着実に資産を増やす方法【体験談】♯12",
+    "url": "https://note.com/tag/%E4%B8%8D%E5%8B%95%E7%94%A3%E8%B3%83%E8%B2%B8%E7%AE%A1%E7%90%86%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "【注意喚起】(株)小総※弁護士を悪用した詐欺に十分ご注意下さい（代表:小森秀人 住所:神戸市須磨区平田町3丁目2-15 関連事業:居住支援法人、お家くん、神戸老人ホーム紹介サポートセンター）",
+    "url": "https://note.com/tag/%E4%B8%8D%E5%8B%95%E7%94%A3%E8%B3%83%E8%B2%B8%E7%AE%A1%E7%90%86%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "【20万円】三重県北牟婁郡紀北町島 アクセス良好！賃貸で高い利回りも期待できる戸建て物件！",
+    "url": "https://note.com/tag/%E4%B8%8D%E5%8B%95%E7%94%A3%E8%B3%83%E8%B2%B8%E7%AE%A1%E7%90%86%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "この金額を「高い」と感じるか、「その金額で手間が減るなら安い」と感じるかは、大家さんそれぞれです",
+    "url": "https://note.com/ryoma_komiya99/n/n66dfd9cd36b4",
+    "pass": 3
+   }
+  ],
+  "項目8_導入後の変化": [
+   {
+    "quote": "25. 賃貸経営に関する収益向上提案（経費削減・収益改善等） 68.5% 11.1% 20.4%",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "25. 賃貸経営に関する収益向上提案（経費削減・収益改善等） 68.5%",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "25. 賃貸経営に関する収益向上提案（経費削減・収益改善等） 11.1%",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "25. 賃貸経営に関する収益向上提案（経費削減・収益改善等） 20.4%",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "管理業界の最新情報入手、専用コンテンツ利用で業務効率化を図れます",
+    "url": "https://www.jpm.jp/branch/map.html",
+    "pass": 3
+   },
+   {
+    "quote": "プロコール24導入によって業務効率化とコスト削減が実現し、主力業務への集中が利益に直結します",
+    "url": "https://chintai.procall24.com/column/voice003/",
+    "pass": 3
+   },
+   {
+    "quote": "プロコール24で業務効率化とオーナー満足度向上を実現",
+    "url": "https://chintai.procall24.com/column/voice003/",
+    "pass": 3
+   },
+   {
+    "quote": "属人化 を排して効率化を叶えるにはオペレーションの単純化がカギ！",
+    "url": "https://chintai.procall24.com/column/voice003/",
+    "pass": 3
+   },
+   {
+    "quote": "問い合わせ窓口をデジタル化することで、対応の効率化と漏れの防止を同時に実現できます",
+    "url": "https://space-core.jp/media/35626/",
+    "pass": 3
+   },
+   {
+    "quote": "空室にスマートロックを設置しておくことで、内見希望者ごとに鍵を持って現地に向かう必要がなくなり、移動時間そのものを削減できます",
+    "url": "https://space-core.jp/media/35626/",
+    "pass": 3
+   },
+   {
+    "quote": "鍵管理の省人化に加えて、設備トラブルへの対応を効率化する手段としてIoT機器の活用も挙げられます",
+    "url": "https://space-core.jp/media/35626/",
+    "pass": 3
+   },
+   {
+    "quote": "4. IoT設備でトラブル対応を効率化する",
+    "url": "https://space-core.jp/media/35626/",
+    "pass": 3
+   },
+   {
+    "quote": "業務効率化のための技術活用と並んで、社内のコア業務に集中するための外部リソース活用も欠かせない視点です",
+    "url": "https://space-core.jp/media/35626/",
+    "pass": 3
+   },
+   {
+    "quote": "専門業者に任せることで、対応の精度を保ちながら社内の工数を削減できます",
+    "url": "https://space-core.jp/media/35626/",
+    "pass": 3
+   },
+   {
+    "quote": "賃貸管理DXとは？業務効率化・人手不足解消・入居者満足度向上を実現する進め方",
+    "url": "https://space-core.jp/media/35626/",
+    "pass": 3
+   },
+   {
+    "quote": "最新のAIツールやITシステムの導入により、「業務効率化」と「売上アップ（DX推進）」の両立を強力にバックアップします",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "経済産業省が推進しており、業務効率化とDX推進による売上アップを強力にバックアップします",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "販路開拓と、あわせて行う業務効率化",
+    "url": "https://secretmedicine.jp/owner-link/column/hojokin.html",
+    "pass": 3
+   },
+   {
+    "quote": "業務効率化のためのソフトウェアは「ウェブサイト関連費」の枠（申請額の1/4・最大50万円まで）",
+    "url": "https://secretmedicine.jp/owner-link/column/hojokin.html",
+    "pass": 3
+   },
+   {
+    "quote": "小規模事業者が、経営計画をもとに行う販路開拓等の取組と、それとあわせて行う業務効率化（生産性向上）の取組を支える補助金です",
+    "url": "https://secretmedicine.jp/owner-link/column/hojokin.html",
+    "pass": 3
+   },
+   {
+    "quote": "ウェブサイトやシステム開発に関連する経費、業務効率化のためのソフトウェアは「ウェブサイト関連費」に入り、交付申請額の1/4（最大50万円）が上限",
+    "url": "https://secretmedicine.jp/owner-link/column/hojokin.html",
+    "pass": 3
+   },
+   {
+    "quote": "特に賃貸仲介の分野では、AI導入による効率化と",
+    "url": "https://f-mikata.jp/kanri-it-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "「業務を効率化したいけど、システム導入にお金をかける余裕がない」—不動産会社の経営者からよく聞く言葉だ",
+    "url": "https://www.salesdock.jp/blog/it-subsidy-2026-real-estate",
+    "pass": 3
+   },
+   {
+    "quote": "不動産会社の業務効率化は、最初から大きなシステムを入れる必要はない",
+    "url": "https://www.salesdock.jp/blog/it-subsidy-2026-real-estate",
+    "pass": 3
+   },
+   {
+    "quote": "賃貸管理会社の業務効率化—入居者対応・オーナー報告・家賃管理を仕組み化する方法",
+    "url": "https://www.salesdock.jp/blog/it-subsidy-2026-real-estate",
+    "pass": 3
+   },
+   {
+    "quote": "totono成功事例発表会を開催しました！",
+    "url": "https://note.com/tag/%E4%B8%8D%E5%8B%95%E7%94%A3%E8%B3%83%E8%B2%B8%E7%AE%A1%E7%90%86%E6%A5%AD",
+    "pass": 3
+   }
+  ],
+  "項目9_決め方": [
+   {
+    "quote": "（77.6％）である一方、サブリース方式ではアパートの割合が 85.4％と一段と高い",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "しても、サブリース方式はアパートへの集中傾向が一貫しており、戸建住宅はいずれの方式でも低水準",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "最も多く、次いで「受託管理とサブリース方式の両方を実施している」が149 件（16.8％）、「サブリー",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "受託管理のみ実施し、サブリースは実施していない 受託管理とサブリースの両方を実施している",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "サブリースのみ実施し、受託管理は実施していない",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "一方、サブリース方式では令和７年度において「アパート・マンション」の合計が 85.4％と",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "過年度と比較しても、サブリース方式におけるアパートの割合は一貫して高水準で",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "は、サブリース・受託管理のいずれにおいても全体として低水準で推移している",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "受託管理とサブリース方式の両方を実施している事業者（n=137）にお",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "一方、サブリース方式のみを実施している事業者（n=8）では、「5～10％未満」が50.0％、「10％以上」",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "受託管理とサブリース方式の両方を実施（n=137）",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "サブリース方式のみ実施（n=8）",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "サブリース方式における管理報酬率を物件種類別にみると、アパート・マンション（n=123）では「3",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "図表 3-1-2-4 管理物件種類別管理報酬率の分布（サブリース）",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "び受託管理とサブリース方式の両方を実施している事業者の区分において「16～20 件」が最も高い割合",
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "サブリース業の健全な発展や資質向上を目指して組織する事業者団体です",
+    "url": "https://www.jpm.jp/branch/map.html",
+    "pass": 3
+   },
+   {
+    "quote": "S-FIT 代表取締役社長 紫原 友規さん",
+    "url": "https://www.zenchin.com/news/content-4755.php",
+    "pass": 3
+   },
+   {
+    "quote": "Enpathy 代表取締役 高柳 裕司さん",
+    "url": "https://www.zenchin.com/news/content-4755.php",
+    "pass": 3
+   },
+   {
+    "quote": "イタンジ 代表取締役 社⻑執⾏役員 CEO 永嶋 章弘さん",
+    "url": "https://www.zenchin.com/news/content-4755.php",
+    "pass": 3
+   },
+   {
+    "quote": "常口アトム 代表取締役社長 清河 智英さん",
+    "url": "https://www.zenchin.com/news/content-4755.php",
+    "pass": 3
+   },
+   {
+    "quote": "S-FIT 代表取締役社長・賃貸管理リーシング推進事業者協議会 副会長",
+    "url": "https://www.zenchin.com/news/content-4755.php",
+    "pass": 3
+   },
+   {
+    "quote": "公益財団法人日本賃貸住宅管理協会 会長 ・ 株式会社明和住販流通センター 代表取締役",
+    "url": "https://www.zenchin.com/news/content-4755.php",
+    "pass": 3
+   },
+   {
+    "quote": "1987年、現・明和住販流通センターを設立し、代表取締役社長を務める",
+    "url": "https://www.zenchin.com/news/content-4755.php",
+    "pass": 3
+   },
+   {
+    "quote": "23年、代表取締役社長執行役員CEOに就任",
+    "url": "https://www.zenchin.com/news/content-4755.php",
+    "pass": 3
+   },
+   {
+    "quote": "同年、代表取締役社長に就任",
+    "url": "https://www.zenchin.com/news/content-4755.php",
+    "pass": 3
+   },
+   {
+    "quote": "チルトリリース構造のため完全に密閉されたプリントエリアにはならない（商品ページ記載）ので、換気と水洗いレジンの併用が前提です",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧：IT導入補助金）活用のご案内 | いい生活 サービスサイト",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧：IT導入補助金）活用のご案内",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧：IT導入補助金）の認定企業です",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧：IT導入補助金）とは？",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "経済産業省が推進する「デジタル化・AI導入補助金（旧：IT導入補助金）」は、中小企業・小規模事業者の労働生産性の向上を目的とした制度です",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "「不動産SaaSのいい生活」は2017年のIT導入補助金開始時からIT導入支援事業者として参加しており、これまでに約600社以上の採択をサポートしてきました",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "いい生活は2017年のIT導入補助金開始時からIT導入支援事業者として認定されており、通常枠とインボイス枠のいずれかでいい生活の不動産SaaSを申請できます",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "申請にはGビズプライム（国が提供する法人・個人事業主向け認証ID）が必要です",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "吉村 貴成（株式会社SECRET MEDICINE 代表取締役）",
+    "url": "https://secretmedicine.jp/owner-link/column/hojokin.html",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）・小規模事業者持続化補助金・業務改善助成金",
+    "url": "https://secretmedicine.jp/owner-link/column/hojokin.html",
+    "pass": 3
+   },
+   {
+    "quote": "小規模事業者持続化補助金（一般型 通常枠）",
+    "url": "https://secretmedicine.jp/owner-link/column/hojokin.html",
+    "pass": 3
+   },
+   {
+    "quote": "2026年度から、IT導入補助金は「デジタル化・AI導入補助金」になりました",
+    "url": "https://secretmedicine.jp/owner-link/column/hojokin.html",
+    "pass": 3
+   },
+   {
+    "quote": "出典：小規模事業者持続化補助金〈一般型 通常枠〉第19回 公募要領／事務局「申請・公募要領」",
+    "url": "https://secretmedicine.jp/owner-link/column/hojokin.html",
+    "pass": 3
+   },
+   {
+    "quote": "OWNER LINK はIT導入補助金（デジタル化・AI導入補助金）で買えますか？",
+    "url": "https://secretmedicine.jp/owner-link/column/hojokin.html",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金は中小企業等におけるサービス業務の生産性向上を目的とし、IT活用を図ろうとする事業所に対して、導入費用の最低でも5割を補助するものです",
+    "url": "https://f-mikata.jp/kanri-it-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "ここではIT導入補助金の概要について解説します",
+    "url": "https://f-mikata.jp/kanri-it-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "・中小企業：資本金の額が5千万円以下または従業員数が100人以下の会社や個人事業主",
+    "url": "https://f-mikata.jp/kanri-it-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金が対象となるITツールはどんなものでもよいわけではありません",
+    "url": "https://f-mikata.jp/kanri-it-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金「IT導入支援事業者検索サイト」",
+    "url": "https://f-mikata.jp/kanri-it-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金は2019年度補正予算により実現した施策であり、中小企業と小規模事業者のIT化を推進することが目的でした",
+    "url": "https://f-mikata.jp/kanri-it-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金は令和元年度補正予算で組まれたもので、新型コロナウィルス感染症が大きなキッカケでした",
+    "url": "https://f-mikata.jp/kanri-it-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金2020は12月末までの申請受付です",
+    "url": "https://f-mikata.jp/kanri-it-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "不動産会社が使えるIT導入補助金 2026年版 — 申請の手順と対象ツールまとめ | SalesDock ブログ",
+    "url": "https://www.salesdock.jp/blog/it-subsidy-2026-real-estate",
+    "pass": 3
+   },
+   {
+    "quote": "（株式会社SalesDock 代表取締役）",
+    "url": "https://www.salesdock.jp/blog/it-subsidy-2026-real-estate",
+    "pass": 3
+   },
+   {
+    "quote": "そんな会社が最初に確認したいのが、国のIT導入補助金だ",
+    "url": "https://www.salesdock.jp/blog/it-subsidy-2026-real-estate",
+    "pass": 3
+   },
+   {
+    "quote": "2026年、IT導入補助金は「デジタル化・AI導入補助金」に変わった",
+    "url": "https://www.salesdock.jp/blog/it-subsidy-2026-real-estate",
+    "pass": 3
+   },
+   {
+    "quote": "2025年度まで「IT導入補助金」と呼ばれていた制度が、2026年度から「デジタル化・AI導入補助金」に名称変更された",
+    "url": "https://www.salesdock.jp/blog/it-subsidy-2026-real-estate",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金2026（旧：IT導入補助金）公式サイト（独立行政法人中小企業基盤整備機構）",
+    "url": "https://www.salesdock.jp/blog/it-subsidy-2026-real-estate",
+    "pass": 3
+   },
+   {
+    "quote": "不動産会社でもIT導入補助金は使えますか？",
+    "url": "https://www.salesdock.jp/blog/it-subsidy-2026-real-estate",
+    "pass": 3
+   },
+   {
+    "quote": "賃貸管理会社でもIT導入補助金の対象になりますか？",
+    "url": "https://www.salesdock.jp/blog/it-subsidy-2026-real-estate",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金2026の次の締切はいつですか？",
+    "url": "https://www.salesdock.jp/blog/it-subsidy-2026-real-estate",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金のご案内 - 不動産賃貸管理システム（ソフト）【FutureVision Air】",
+    "url": "https://fv.gigaprize.co.jp/air/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社の不動産賃貸管理システム「FutureVision Air」が、経済産業省が主導する「IT導入補助金」の交付対象サービスとして登録されました",
+    "url": "https://fv.gigaprize.co.jp/air/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "条件につきましては、必ずIT導入補助金公式ページも併せてご確認下さい",
+    "url": "https://fv.gigaprize.co.jp/air/subsidy.html",
+    "pass": 3
+   }
+  ],
+  "項目4_比較相手": [
+   {
+    "quote": "IT及びシェアリングエコノミー事業の健全な発展と普及を目指す事業者団体です",
+    "url": "https://www.jpm.jp/branch/map.html",
+    "pass": 3
+   },
+   {
+    "quote": "今は賃貸管理ビジネスのニーズが堅調で、オーナー様から新規や乗り換えなどの管理依頼はむしろ増え続けている状態です",
+    "url": "https://chintai.procall24.com/column/voice003/",
+    "pass": 3
+   }
+  ],
+  "項目6_聞いてくること": [
+   {
+    "quote": "協会への加入・提携、その他お問い合わせはDMまでお気軽に！",
+    "url": "https://www.pbn.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "マニュアルやFAQを整備し、判断基準を明文化しておくことで、経験の浅いスタッフでも一定水準の対応ができるようになります",
+    "url": "https://space-core.jp/media/35626/",
+    "pass": 3
+   },
+   {
+    "quote": "よくある質問・修繕依頼・お知らせ配信を自動化する",
+    "url": "https://space-core.jp/media/35626/",
+    "pass": 3
+   },
+   {
+    "quote": "FAQ 10問＋まとめ＋CTA",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026",
+    "pass": 3
+   },
+   {
+    "quote": "12. FAQ 10問＋まとめ＋CTA",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026",
+    "pass": 3
+   },
+   {
+    "quote": "12-1. よくある質問 10問",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "LivEQuality大家さん、アフォーダブル住宅提供開始 11月23日 ... — LivEQuality大家さん、アフォーダブル住宅提供開始 11月23日 ... 全国賃貸住宅新聞 https://www.zenchin.com > news",
+    "url": "https://www.zenchin.com/news/1-417.php",
+    "pass": 3
+   }
+  ],
+  "項目3_目の高さ": [
+   {
+    "quote": "賃貸営業（賃貸仲介）、賃貸管理、売買営業を3本柱とし、木更津市などで約1400戸を管理する地域密着型企業",
+    "url": "https://chintai.procall24.com/column/voice003/",
+    "pass": 3
+   },
+   {
+    "quote": "老舗洋菓子店×地域密着スーパー三世代の伝統と技術を未来へ繋ぐM&A",
+    "url": "https://masouken.com/interviews/161",
+    "pass": 3
+   },
+   {
+    "quote": "不動産会社が使えるIT導入補助金 2026年版 — 申請の手順と対象ツールまとめ | SalesDock ブログ",
+    "url": "https://www.salesdock.jp/blog/it-subsidy-2026-real-estate",
+    "pass": 3
+   }
+  ],
+  "項目A_買っている道具": [
+   {
+    "quote": "集合住宅・賃貸マンションで3Dプリンターを使うための完全ガイド｜騒音・臭気・火災対策【2026年版】",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026",
+    "pass": 3
+   },
+   {
+    "quote": "集合住宅・賃貸マンションで3Dプリンターを使うための騒音・臭気・火災対策を解説します",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026",
+    "pass": 3
+   },
+   {
+    "quote": "FDMは静音エンクロージャ＋活性炭フィルタ、光造形はドラフトチャンバーか密閉ケースが有効です",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026",
+    "pass": 3
+   },
+   {
+    "quote": "集合住宅・賃貸マンションで3Dプリンターを使うための完全ガイド｜騒音・臭気・火災対策",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026",
+    "pass": 3
+   },
+   {
+    "quote": "「マンションで3Dプリンターを置いていいのか不安」「光造形の臭いで近隣に迷惑をかけたくない」「賃貸契約に違反しないか心配」── 集合住宅で3Dプリンターを安全・快適に使うための判断基準と具体的対策を、機種選定からレイアウトまで体系的にまとめました",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026",
+    "pass": 3
+   },
+   {
+    "quote": "集合住宅・賃貸マンションでも3Dプリンターは「使える」",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026",
+    "pass": 3
+   },
+   {
+    "quote": "集合住宅で3Dプリンターは使えるのか",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026",
+    "pass": 3
+   },
+   {
+    "quote": "廃液処理｜光造形レジン・洗浄液の正しい捨て方",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026",
+    "pass": 3
+   },
+   {
+    "quote": "1. 集合住宅で3Dプリンターは使えるのか",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター 選び方ガイド（全機種比較）",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026",
+    "pass": 3
+   },
+   {
+    "quote": "結論から述べると、賃貸マンション・分譲マンション・アパートのいずれにおいても、3Dプリンターは「家庭用家電」と同じ位置づけで使用可能です",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターは家庭用家電と比べて以下のような特殊性があり、対策を講じないままでは近隣トラブル・契約違反・最悪の場合は火災事故に発展する可能性があります",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026",
+    "pass": 3
+   },
+   {
+    "quote": "FDMはノズル200〜300℃",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026",
+    "pass": 3
+   },
+   {
+    "quote": "賃貸マンション・アパートに住んでいて、これから3Dプリンターを買う方",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026",
+    "pass": 3
+   },
+   {
+    "quote": "分譲マンションに住んでいて、すでに3Dプリンターを使っているが、近隣からの苦情が心配な方",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026",
+    "pass": 3
+   },
+   {
+    "quote": "AIによる建設3Dプリンター業界ビジネスレポートサイトを運用しています｜野口真一",
+    "url": "https://mbp-japan.com/tokyo/officetrueone/column/5230408/",
+    "pass": 3
+   },
+   {
+    "quote": "AIによる建設3Dプリンター業界ビジネスレポートサイトを運用しています",
+    "url": "https://mbp-japan.com/tokyo/officetrueone/column/5230408/",
+    "pass": 3
+   },
+   {
+    "quote": "「3Dプリント住宅レポート」は、建設3Dプリンターを用いた住宅・建築の現状を、技術、制度、市場、実装事例の面から整理する情報サイトです",
+    "url": "https://mbp-japan.com/tokyo/officetrueone/column/5230408/",
+    "pass": 3
+   },
+   {
+    "quote": "会計ソフト・受発注ソフト・決済ソフト・ECソフトのいずれかで",
+    "url": "https://www.es-service.net/subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "It handles bulk leasing, room assignments, and academic-year turnover, reducing chaos during move-ins and move-outs.",
+    "url": "https://propertyautomate.com/blog/property-management-software-worth-investment-small-businesses/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "不動産賃貸管理 業の人気・新着記事まとめ - note 不動産賃貸管理 業の人気・新着記事まとめ - note note https://note.com > tag > 不動産賃貸管理業",
+    "url": "https://note.com/tag/%E4%B8%8D%E5%8B%95%E7%94%A3%E8%B3%83%E8%B2%B8%E7%AE%A1%E7%90%86%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "自主 管理 は本当にできる？大家さんが知っておきたい4つの ... 自主 管理 は本当にできる？大家さんが知っておきたい4つの ... note https://note.com > ライフスタイル > 住宅",
+    "url": "https://note.com/ryoma_komiya99/n/n66dfd9cd36b4",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "不動産賃貸管理業の人気・新着記事まとめ｜note",
+    "url": "https://note.com/tag/%E4%B8%8D%E5%8B%95%E7%94%A3%E8%B3%83%E8%B2%B8%E7%AE%A1%E7%90%86%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "マンションは建替えできませんシリーズ①自己紹介と区分所有法の歴史について",
+    "url": "https://note.com/tag/%E4%B8%8D%E5%8B%95%E7%94%A3%E8%B3%83%E8%B2%B8%E7%AE%A1%E7%90%86%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "修理を頼んだのに、なぜ進まない？——「確認中」の裏側。不動産おっさんが届ける『不動産の裏側』｜第10号",
+    "url": "https://note.com/tag/%E4%B8%8D%E5%8B%95%E7%94%A3%E8%B3%83%E8%B2%B8%E7%AE%A1%E7%90%86%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "第2章 賃貸不動産管理の実務｜Section 1 借主の募集・広告等",
+    "url": "https://note.com/tag/%E4%B8%8D%E5%8B%95%E7%94%A3%E8%B3%83%E8%B2%B8%E7%AE%A1%E7%90%86%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "ペット飼いさん・推し活民は全員これにして！突然給湯器が壊れた私が「推しの声でお風呂が沸く神給湯器」に辿り着いた話",
+    "url": "https://note.com/tag/%E4%B8%8D%E5%8B%95%E7%94%A3%E8%B3%83%E8%B2%B8%E7%AE%A1%E7%90%86%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "65歳以上の入居を受け入れる大家さんへ。不動産管理会社従業員が保証会社をおすすめする理由",
+    "url": "https://note.com/tag/%E4%B8%8D%E5%8B%95%E7%94%A3%E8%B3%83%E8%B2%B8%E7%AE%A1%E7%90%86%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "通帳の「ｶ)ﾔﾏﾀﾞｼｮｳｼﾞ」が、請求書の「山田商事株式会社」と結びつかない",
+    "url": "https://note.com/tag/%E4%B8%8D%E5%8B%95%E7%94%A3%E8%B3%83%E8%B2%B8%E7%AE%A1%E7%90%86%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "今、不動産を買うべきか？家を買う時代は終わった？【インフレと金利上昇】",
+    "url": "https://note.com/tag/%E4%B8%8D%E5%8B%95%E7%94%A3%E8%B3%83%E8%B2%B8%E7%AE%A1%E7%90%86%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "自主管理は本当にできる？大家さんが知っておきたい4つのポイント｜ちはや不動産 古宮竜馬",
+    "url": "https://note.com/ryoma_komiya99/n/n66dfd9cd36b4",
+    "pass": 3
+   },
+   {
+    "quote": "自主管理は本当にできる？大家さんが知っておきたい4つのポイント",
+    "url": "https://note.com/ryoma_komiya99/n/n66dfd9cd36b4",
+    "pass": 3
+   },
+   {
+    "quote": "賃貸経営を始めるとき、多くの大家さんが一度は悩むのが「自主管理にするか、それとも管理会社に任せるか」という問題です。",
+    "url": "https://note.com/ryoma_komiya99/n/n66dfd9cd36b4",
+    "pass": 3
+   },
+   {
+    "quote": "管理会社に委託すれば手間は減りますが、そのぶん管理料がかかります。",
+    "url": "https://note.com/ryoma_komiya99/n/n66dfd9cd36b4",
+    "pass": 3
+   },
+   {
+    "quote": "一方で、自主管理ならコストを抑えやすい反面、募集や契約、修繕対応などを自分でこなさなければなりません。",
+    "url": "https://note.com/ryoma_komiya99/n/n66dfd9cd36b4",
+    "pass": 3
+   },
+   {
+    "quote": "では、自主管理をする場合、最低限どんなことが必要なのでしょうか。",
+    "url": "https://note.com/ryoma_komiya99/n/n66dfd9cd36b4",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、賃貸物件を自主管理するうえで押さえておきたい4つのポイントを、大家さん目線でわかりやすく解説します。",
+    "url": "https://note.com/ryoma_komiya99/n/n66dfd9cd36b4",
+    "pass": 3
+   },
+   {
+    "quote": "まず前提として、自主管理といってもやり方はひとつではありません。",
+    "url": "https://note.com/ryoma_komiya99/n/n66dfd9cd36b4",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "0円 賃貸管理 アブレイズパートナーズ (@chintaikanri_ab) / X 0円 賃貸管理 アブレイズパートナーズ (@chintaikanri_ab) / X X https://x.com > chintaikanri_ab",
+    "url": "https://x.com/chintaikanri_ab",
+    "pass": 3
+   },
+   {
+    "quote": "零の賃貸管理 神楽 零 on X: \"賃貸管理は、書く仕事がとても多い仕事... 賃貸管理は、書く仕事がとても多い仕事です。入居者への返信、退去精算の説明、点検の報告書、募集の紹介文。AIに下書きを任せ、人は確認に集中する。新しい長尺動画で、場面ごとの頼み方の例を紹介しました。 #賃貸管理 #AI 28 Nov 2026 01:05:00",
+    "url": "https://x.com/rei_kanrishitsu/status/2126482456618430549",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "賃貸管理 の相談室 | Setagaya-ku Tokyo - Facebook 賃貸管理 の相談室 | Setagaya-ku Tokyo - Facebook Facebook https://www.facebook.com > ... > Real Estate Company",
+    "url": "https://www.facebook.com/chintaikanrinosodanshitsu/",
+    "pass": 3
+   },
+   {
+    "quote": "産廃回収、 賃貸管理 まで、 不動産 に関わるさまざまな事業を ... 産廃回収、 賃貸管理 まで、 不動産 に関わるさまざまな事業を ... Facebook https://www.facebook.com > photo",
+    "url": "https://www.facebook.com/photo.php?fbid=1806614454799146&set=a.375307827929823&type=3",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "278 Small Property Management Companies jobs in United States Today's top 278 Small Property Management Companies jobs in United States. Leverage your professional network, and get hired. New Small Property Management Companies jobs added...",
+    "url": "https://www.linkedin.com/jobs/small-property-management-companies-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Carmen Small - Property Management Firm | LinkedInSVP, Multi-Family - Property & Asset Management at JLL ...Associate Director – Property & Asset Management - LinkedInMRI Property Management X | LinkedInProperty Management Platform | LinkedInSenior Property Management Specialist. at Bureau of Land ... View Carmen Small’s profile on LinkedIn, a professional community of 1 billion members. Nov 6, 20",
+    "url": "https://www.linkedin.com/in/carmen-small-7a051848",
+    "pass": 3
+   }
+  ]
+ },
+ "figures": {
+  "従業者数": [
+   {
+    "value": "100",
+    "url": "https://f-mikata.jp/kanri-it-hojokin/",
+    "quote": "・中小企業：資本金の額が5千万円以下または従業員数が100人以下の会社や個人事業主"
+   }
+  ],
+  "金額_万円": [
+   {
+    "value": "5000",
+    "url": "https://masouken.com/interviews/161",
+    "quote": "約5000万円"
+   },
+   {
+    "value": "450",
+    "url": "https://www.es-service.net/subsidy/",
+    "quote": "最大450万円"
+   },
+   {
+    "value": "150",
+    "url": "https://www.es-service.net/subsidy/",
+    "quote": "補助額 5万〜150万円未満、"
+   },
+   {
+    "value": "10",
+    "url": "https://www.es-service.net/subsidy/",
+    "quote": "導⼊にかかる費⽤が10万円以上で申請可能です"
+   },
+   {
+    "value": "300",
+    "url": "https://www.es-service.net/subsidy/",
+    "quote": "費⽤が300万円を超える場合でも、こちらにて申請することができます"
+   },
+   {
+    "value": "5",
+    "url": "https://www.es-service.net/subsidy/",
+    "quote": "補助額 5万円〜350万円"
+   },
+   {
+    "value": "350",
+    "url": "https://www.es-service.net/subsidy/",
+    "quote": "補助額 5万円〜350万円"
+   },
+   {
+    "value": "50",
+    "url": "https://www.es-service.net/subsidy/",
+    "quote": "内5万円〜50万円以下部分は補助率3/4以内、内50万円超〜350万円部分は補助率2/3以内となります"
+   },
+   {
+    "value": "50",
+    "url": "https://secretmedicine.jp/owner-link/column/hojokin.html",
+    "quote": "業務効率化のためのソフトウェアは「ウェブサイト関連費」の枠（申請額の1/4・最大50万円まで）"
+   },
+   {
+    "value": "5",
+    "url": "https://secretmedicine.jp/owner-link/column/hojokin.html",
+    "quote": "通常枠の補助率は1/2以内（条件により2/3以内）、補助額は1プロセス以上で5万円以上150万円未満、4プロセス以上で150万円以上450万円以下"
+   },
+   {
+    "value": "150",
+    "url": "https://secretmedicine.jp/owner-link/column/hojokin.html",
+    "quote": "通常枠の補助率は1/2以内（条件により2/3以内）、補助額は1プロセス以上で5万円以上150万円未満、4プロセス以上で150万円以上450万円以下"
+   },
+   {
+    "value": "450",
+    "url": "https://secretmedicine.jp/owner-link/column/hojokin.html",
+    "quote": "通常枠の補助率は1/2以内（条件により2/3以内）、補助額は1プロセス以上で5万円以上150万円未満、4プロセス以上で150万円以上450万円以下"
+   },
+   {
+    "value": "30",
+    "url": "https://f-mikata.jp/kanri-it-hojokin/",
+    "quote": "1. A類型：補助金申請額が30万円～150万円未満"
+   },
+   {
+    "value": "150",
+    "url": "https://f-mikata.jp/kanri-it-hojokin/",
+    "quote": "1. A類型：補助金申請額が30万円～150万円未満"
+   },
+   {
+    "value": "450",
+    "url": "https://f-mikata.jp/kanri-it-hojokin/",
+    "quote": "2. B類型：補助金申請額が150万円～450万円以内"
+   },
+   {
+    "value": "300",
+    "url": "https://f-mikata.jp/kanri-it-hojokin/",
+    "quote": "業務プロセスは1以上で対象となり、申請額は30万円～450万円以内と通常枠と同様ですが、300万円以上の申請では「賃上げ」に関する施策が必須要件になっています"
+   },
+   {
+    "value": "40",
+    "url": "https://f-mikata.jp/kanri-it-hojokin/",
+    "quote": "導入費用が40万円であれば補助金は30万円となり、10万円の自己負担"
+   },
+   {
+    "value": "10",
+    "url": "https://f-mikata.jp/kanri-it-hojokin/",
+    "quote": "導入費用が40万円であれば補助金は30万円となり、10万円の自己負担"
+   },
+   {
+    "value": "100",
+    "url": "https://www.salesdock.jp/blog/it-subsidy-2026-real-estate",
+    "quote": "でもCRMを入れると月額数万円、初期費用も含めると100万円を超える"
+   },
+   {
+    "value": "5",
+    "url": "https://www.salesdock.jp/blog/it-subsidy-2026-real-estate",
+    "quote": "業務プロセス1つ以上：5万円以上150万円未満 / 4つ以上：150万円以上450万円以下"
+   },
+   {
+    "value": "150",
+    "url": "https://www.salesdock.jp/blog/it-subsidy-2026-real-estate",
+    "quote": "業務プロセス1つ以上：5万円以上150万円未満 / 4つ以上：150万円以上450万円以下"
+   },
+   {
+    "value": "450",
+    "url": "https://www.salesdock.jp/blog/it-subsidy-2026-real-estate",
+    "quote": "業務プロセス1つ以上：5万円以上150万円未満 / 4つ以上：150万円以上450万円以下"
+   },
+   {
+    "value": "50",
+    "url": "https://www.salesdock.jp/blog/it-subsidy-2026-real-estate",
+    "quote": "なお、「50万円以下の部分は3/4、小規模事業者は4/5」という補助率をよく見かけるが、これは"
+   },
+   {
+    "value": "10",
+    "url": "https://www.salesdock.jp/blog/it-subsidy-2026-real-estate",
+    "quote": "通常枠で10万円のツールを導入する場合、自己負担は5万円になる"
+   }
+  ],
+  "月額_円": [
+   {
+    "value": "50,000",
+    "url": "https://secretmedicine.jp/owner-link/column/hojokin.html",
+    "quote": "料金は導入費150,000円・月額50,000円から（ともに税別）です"
+   }
+  ]
+ },
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004005673",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-census2026.go.jp/document/pdf/howto_06.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.stat.go.jp/data/e-census/2021/pdf/shikata_06.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.toukei.metro.tokyo.lg.jp/ecensus/kzsensuska/2021/ka21t10001.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://chinkan.jp/shop/area_search",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yamada-cg.co.jp/learning/industry/real_estate/property_rental/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jpm.jp/branch/map.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pbn.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://chintai.procall24.com/column/voice003/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://space-core.jp/media/35626/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://masouken.com/interviews/161",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://chintaidx.com/media/20250502/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.zenchin.com/news/content-4755.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-price/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ricoh.co.jp/3dp/case/unitek",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mbp-japan.com/tokyo/officetrueone/column/5230408/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.es-service.net/subsidy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://secretmedicine.jp/owner-link/column/hojokin.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://f-mikata.jp/kanri-it-hojokin/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.salesdock.jp/blog/it-subsidy-2026-real-estate",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fv.gigaprize.co.jp/air/subsidy.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sba.gov/counseling/manage-your-business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://propertyautomate.com/blog/property-management-software-worth-investment-small-businesses/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.netsuite.com/portal/resource/articles/financial-management/small-business-payroll-statistics.shtml",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.forbes.com/advisor/business/small-business-statistics/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.uschamber.com/small-business/small-business-by-the-numbers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/%E4%B8%8D%E5%8B%95%E7%94%A3%E8%B3%83%E8%B2%B8%E7%AE%A1%E7%90%86%E6%A5%AD",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ryoma_komiya99/n/n66dfd9cd36b4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/chintaikanri_ab",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/chintaikanrinosodanshitsu/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/photo.php?fbid=1806614454799146&set=a.375307827929823&type=3",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/rei_kanrishitsu/status/2126482456618430549",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/small-property-management-companies-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/carmen-small-7a051848",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "不動産賃貸管理（小規模） 事業所数 経済センサス 従業者数 統計",
+   "results": [
+    "https://www.e-stat.go.jp/dbview?sid=0004005673",
+    "https://www.e-census2026.go.jp/document/pdf/howto_06.pdf",
+    "https://www.stat.go.jp/data/e-census/2021/pdf/shikata_06.pdf",
+    "https://www.toukei.metro.tokyo.lg.jp/ecensus/kzsensuska/2021/ka21t10001.htm",
+    "https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf",
+    "https://www.e-stat.go.jp/stat-search/database?page=1&statdisp_id=0004003270",
+    "https://trend.zenchin-fair.com/wp-content/uploads/2024/10/2fbe2f1ba3a95d7a464146734e9a1ede.pdf",
+    "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "https://ir-i.jp/realestate/?p=2428",
+    "https://www.e-stat.go.jp/stat-search/database?statdisp_id=0004025781"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "不動産賃貸管理（小規模） 業界団体 会員数 加盟店数",
+   "results": [
+    "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf",
+    "https://chinkan.jp/shop/info",
+    "https://www.yamada-cg.co.jp/learning/industry/real_estate/property_rental/",
+    "https://www.jpm.jp/branch/map.html",
+    "https://www.pbn.jp/",
+    "https://www.zenchin.com/news/1-417.php",
+    "https://matsudafudousan.co.jp/kyoukai/",
+    "http://www.chintai-seiren.jp/link.html",
+    "https://rockedge.jp/sumai-soudan/chintai/chintai-kanri-gyokai-dantai/",
+    "https://www.zenchin.com/news/content-725.php"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "不動産賃貸管理（小規模） 社長 インタビュー 人手不足 後継者 課題",
+   "results": [
+    "https://chintai.procall24.com/column/voice003/",
+    "https://space-core.jp/media/35626/",
+    "https://masouken.com/interviews/161",
+    "https://chintaidx.com/media/20250502/",
+    "https://www.zenchin.com/news/content-4755.php",
+    "https://www.instagram.com/p/DfldyyQD7ON/",
+    "https://owners-age.com/blog/column20230131",
+    "https://www.jutaku-s.com/newsp/id/62353",
+    "https://f-mikata.jp/kanri-shokibo-kanrisha/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "不動産賃貸管理（小規模） 3Dプリンター 導入事例 価格 小規模",
+   "results": [
+    "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026",
+    "https://3dprinter.be-full.jp/column/3d-printer-price/",
+    "https://www.ricoh.co.jp/3dp/case/unitek",
+    "https://www.youtube.com/watch?v=0vUUQlCaFTw",
+    "https://mbp-japan.com/tokyo/officetrueone/column/5230408/",
+    "https://suumo.jp/journal/2021/06/24/180708/",
+    "https://3day-printer.com/media/column/3d-printer-price/",
+    "https://www.homes.co.jp/cont/press/opinion/opinion_00363/",
+    "https://www.ricoh.co.jp/3dp/case"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "不動産賃貸管理（小規模） ソフト 月額 導入 IT導入補助金",
+   "results": [
+    "https://www.es-service.net/subsidy/",
+    "https://secretmedicine.jp/owner-link/column/hojokin.html",
+    "https://f-mikata.jp/kanri-it-hojokin/",
+    "https://www.salesdock.jp/blog/it-subsidy-2026-real-estate",
+    "https://fv.gigaprize.co.jp/air/subsidy.html",
+    "https://chintaidx.com/media/20250606-2/",
+    "https://it-shien.smrj.go.jp/applicant/subsidy/normal/",
+    "https://theredocs.com/features/it_shien",
+    "https://www.n-create.co.jp/pr/column/category/it-hojo/",
+    "https://carearc.co.jp/blog/4066/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "small property management small business owners statistics establishments employees spending software",
+   "results": [
+    "https://www.sba.gov/counseling/manage-your-business/",
+    "https://propertyautomate.com/blog/property-management-software-worth-investment-small-businesses/",
+    "https://www.netsuite.com/portal/resource/articles/financial-management/small-business-payroll-statistics.shtml",
+    "https://www.forbes.com/advisor/business/small-business-statistics/",
+    "https://www.uschamber.com/small-business/small-business-by-the-numbers",
+    "https://www.appfolio.com/blog/best-property-management-softwares-compared-2026",
+    "https://propertese.com/blog/best-real-estate-management-software-for-small-business/",
+    "https://www.shukrentals.com/learn/property-management-software-for-small-landlords",
+    "https://www.cin7.com/blog/small-business-statistics/",
+    "https://www.revenuememo.com/p/property-management-industry-statistics"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 不動産賃貸管理（小規模）",
+   "results": [
+    "https://note.com/tag/%E4%B8%8D%E5%8B%95%E7%94%A3%E8%B3%83%E8%B2%B8%E7%AE%A1%E7%90%86%E6%A5%AD",
+    "https://note.com/fine_crab9812/n/ndcec7ecbe823",
+    "https://note.com/sho_yanushi/n/n541564ddab0c",
+    "https://note.com/ryoma_komiya99/n/n66dfd9cd36b4",
+    "https://note.com/ripla_business/n/ndbf9673f5a20",
+    "https://note.com/apismhumanitellc/n/n26850bf73b79",
+    "https://note.com/minamisouken01/n/necb8f4dc59c9",
+    "https://note.com/little_id/n/n2f79ddcc16b8",
+    "https://note.com/ryoma_komiya99/n/n48c901243a3b",
+    "https://note.com/mizukara_chintai/n/nb40c62da22a0"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com 不動産賃貸管理（小規模）",
+   "results": [
+    "https://x.com/yamariku1223/status/1949756837412438036",
+    "https://x.com/chintaikanri_ab",
+    "https://x.com/MIJtatekan",
+    "https://x.com/ewg__official",
+    "https://x.com/hyuga2333/status/2127551960815649006",
+    "https://x.com/fujitsu_realty",
+    "https://x.com/trent_cc",
+    "https://x.com/jojo_felicity/status/2125523391356535034",
+    "https://x.com/hayakawa_TX",
+    "https://x.com/kanrishiouen"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com 不動産賃貸管理（小規模）",
+   "results": [
+    "https://jp.linkedin.com/pulse/what-commercial-property-management-who-needs-magicdoorinc-88uvf?tl=ja",
+    "https://www.linkedin.com/in/susankwokannoura/ja",
+    "https://jp.linkedin.com/in/tkoizumi",
+    "https://jp.linkedin.com/pulse/%E4%B8%8D%E5%8B%95%E7%94%A3%E7%AE%A1%E7%90%86%E3%81%8A%E3%82%88%E3%81%B3%E4%B8%8D%E5%8B%95%E7%94%A3%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%81%AE%E5%A4%A7%E6%89%8B10%E7%A4%BE%E3%81%A8%E5%90%84%E7%A4%BE%E3%81%AE%E7%89%B9%E5%BE%B4-burin-brand-lxt2e",
+    "https://jp.linkedin.com/in/tomonorihirano789",
+    "https://jp.linkedin.com/pulse/%E6%97%A5%E6%9C%AC%E3%81%AE%E3%83%90%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%AC%E3%83%B3%E3%82%BF%E3%83%AB%E7%89%A9%E4%BB%B6%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E5%B8%82%E5%A0%B4%E8%A6%8F%E6%A8%A1%E3%81%A8%E5%8B%95%E5%90%91-mindmap-market-intelligence-yye1e",
+    "https://jp.linkedin.com/pulse/evolution-lease-abstraction-from-manual-automated-processes-q3wyf?tl=ja",
+    "https://www.linkedin.com/company/nisso-building-co-ltd-",
+    "https://jp.linkedin.com/in/%E6%98%9F%E6%9D%A5-%E5%90%89%E6%B3%89-5b53842a8",
+    "https://jp.linkedin.com/in/tsutomu-shiraki"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com 不動産賃貸管理（小規模）",
+   "results": [
+    "https://www.facebook.com/chintaikanrinosodanshitsu/",
+    "https://www.facebook.com/connectestate.fledom/",
+    "https://www.facebook.com/photo.php?fbid=1806614454799146&set=a.375307827929823&type=3",
+    "https://www.facebook.com/chikako.hashimo/posts/729%E6%B0%B4-%E8%B3%83%E8%B2%B8%E4%BD%8F%E5%AE%85%E3%83%95%E3%82%A7%E3%82%A22026%E6%9D%B1%E4%BA%AC%E6%9D%B1%E4%BA%AC%E3%83%93%E3%83%83%E3%82%B0%E3%82%B5%E3%82%A4%E3%83%88%E3%81%A7%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E3%81%BE%E3%81%99%E8%B3%83%E8%B2%B8%E4%BD%8F%E5%AE%85%E3%83%95%E3%82%A7%E3%82%A2%E3%81%AB13201410-%E3%81%A7%E7%99%BB%E5%A3%87%E3%81%95%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%99%E3%82%BB%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%BF%E3%82%A4%E3%83%88%E3%83%AB%E3%81%8C%E3%81%99%E3%81%94%E3%81%84%E6%84%9F%E3%81%98%E3%81%AB%E3%81%AA%E3%81%A3/3673664896143087/",
+    "https://www.facebook.com/housecom.co.jp/posts/%E5%85%A8%E5%9B%BD%E3%81%AE94%E5%BA%97%E8%88%97%E3%81%A7%E3%82%B9%E3%83%A2%E3%83%BC%E3%83%AB%E5%AE%B6%E4%B8%BB%E6%A7%98%E4%BC%9A%E3%82%92%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%83%8F%E3%82%A6%E3%82%B9%E3%82%B3%E3%83%A0%E3%81%AF2025%E5%B9%B4%E5%BA%A65%E6%9C%88%E3%81%8B%E3%82%8912%E6%9C%88%E3%81%AB%E3%81%8B%E3%81%91%E3%81%A6%E6%97%A5%E6%9C%AC%E5%90%84%E5%9C%B0%E3%81%AE%E8%87%AA%E4%B8%BB%E7%AE%A1%E7%90%86%E5%AE%B6%E4%B8%BB%E6%A7%98%E3%82%92%E5%AF%BE%E8%B1%A1%E3%81%A8%E3%81%97%E3%81%9F%E3%82%B9%E3%83%A2%E3%83%BC%E3%83%AB%E5%AE%B6%E4%B8%BB%E6%A7%98%E4%BC%9A%E3%82%92%E5%85%A8%E5%9B%BD%E3%81%AE94%E5%BA%97%E8%88%97/1307932511364128/",
+    "https://www.facebook.com/nihonjyohocreate/posts/-%E7%A9%BA%E5%AE%A4%E3%81%8C%E5%9F%8B%E3%81%BE%E3%82%89%E3%81%AA%E3%81%84%E3%81%AE%E3%81%AF%E5%8A%AA%E5%8A%9B%E3%81%8C%E8%B6%B3%E3%82%8A%E3%81%AA%E3%81%84%E3%81%8B%E3%82%89%E3%81%A7%E3%81%AF%E3%81%82%E3%82%8A%E3%81%BE%E3%81%9B%E3%82%93-%E3%81%AA%E3%81%8B%E3%81%AA%E3%81%8B%E7%A9%BA%E5%AE%A4%E3%81%8C%E6%B1%BA%E3%81%BE%E3%82%89%E3%81%AA%E3%81%84-%E5%8B%9F%E9%9B%86%E6%9D%A1%E4%BB%B6%E3%82%92%E5%A4%89%E3%81%88%E3%81%A6%E3%82%82%E6%AD%A3%E7%9B%B4%E3%81%82%E3%81%BE%E3%82%8A%E5%8A%B9%E6%9E%9C%E3%81%8C%E3%81%AA%E3%81%84-%E3%81%9D%E3%82%93%E3%81%AA%E5%A3%B0%E3%82%92%E7%8F%BE%E5%A0%B4%E3%81%A7%E3%82%88%E3%81%8F%E8%80%B3%E3%81%AB%E3%81%97%E3%81%BE%E3%81%99%E7%89%A9%E4%BB%B6%E3%81%8C%E6%BA%A2/1531402782324489/",
+    "https://www.facebook.com/100087589840971/posts/line%E7%9B%B8%E8%AB%87%E7%AA%93%E5%8F%A3%E5%A4%A7%E5%AE%B6%E3%81%95%E3%82%93%E3%82%B3%E3%83%B3%E3%82%B7%E3%82%A7%E3%83%AB%E3%82%B8%E3%83%A5%E3%82%92%E9%96%8B%E8%A8%AD%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E3%82%A2%E3%83%AB%E3%83%97%E3%82%B9%E4%BD%8F%E5%AE%85%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%A7%E3%81%AF%E3%81%93%E3%81%AE%E3%81%9F%E3%81%B3%E8%B3%83%E8%B2%B8%E7%89%A9%E4%BB%B6%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%BC%E6%A7%98%E5%90%91%E3%81%91%E3%81%AEline%E7%9B%B8%E8%AB%87%E7%AA%93%E5%8F%A3%E5%A4%A7%E5%AE%B6%E3%81%95%E3%82%93%E3%82%B3%E3%83%B3%E3%82%B7%E3%82%A7%E3%83%AB%E3%82%B8%E3%83%A5%E3%82%92%E9%96%8B%E8%A8%AD%E3%81%84%E3%81%9F%E3%81%97/1147235498206101/",
+    "https://www.facebook.com/aiesjisho/",
+    "https://www.facebook.com/photo.php?fbid=1804205998373325&set=a.375307827929823&type=3",
+    "https://www.facebook.com/hyuga.kohatsu/posts/%E6%96%BD%E5%B7%A5%E4%BA%8B%E4%BE%8B%E3%81%AE%E3%81%94%E7%B4%B9%E4%BB%8B%E6%B8%8B%E8%B0%B7%E5%8C%BA%E5%B9%A1%E3%83%B6%E8%B0%B7%E9%89%84%E7%AD%8B%E3%82%B3%E3%83%B3%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%88%E9%80%A0%E5%9C%B0%E4%B8%8A5%E9%9A%8E%E5%BB%BA%E3%81%A6%E5%85%B1%E5%90%8C%E4%BD%8F%E5%AE%8514%E6%88%B8%E7%B7%8F%E5%B7%A5%E8%B2%BB%EF%BC%93%E5%84%84%E5%86%86%E6%9C%AA%E6%BA%80%E3%81%AE%E6%AF%94%E8%BC%83%E7%9A%84%E5%B0%8F%E8%A6%8F%E6%A8%A1%E3%81%AA%E3%83%9E%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%BB%BA%E8%A8%AD%E3%81%AF%E5%BC%8A%E7%A4%BE%E3%81%8C%E5%BE%97%E6%84%8F%E3%81%A8%E3%81%99%E3%82%8B%E5%88%86%E9%87%8E%E3%81%AE%EF%BC%91%E3%81%A4%E3%81%A7%E3%81%99%E4%B8%8D%E5%8B%95%E7%94%A3%E4%BA%8B/1769172058543386/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "不動産賃貸管理（小規模） note 社長",
+   "results": [
+    "https://www.amazon.co.jp/-/en/不動産賃貸管理ノート（一戸建て住宅用）１軒分-個人事業主ならこれ一冊-日口伍/dp/B0D5WN4F6P",
+    "https://www.amazon.co.jp/不動産賃貸管理ノート（一戸建て住宅用）１軒分-個人事業主ならこれ一冊-日口伍/dp/B0D5WN4F6P",
+    "https://www.amazon.sg/不動産賃貸管理ノート（一戸建て住宅用）１軒分-個人事業主ならこれ一冊-Japanese-日口伍/dp/B0D5WN4F6P",
+    "https://owner-note.com/",
+    "https://note.com/fudousan_ooyasan",
+    "https://note.com/fudousan_ooyasan/n/nf4f33dc776c0",
+    "https://fudosan-sikaku.com/profile/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "不動産賃貸管理（小規模） X 投稿",
+   "results": [
+    "https://x.com/rei_kanrishitsu/status/2126482456618430549",
+    "https://x.com/kanrishiouen",
+    "https://ielove-cloud.jp/blog/entry-02058/",
+    "https://snsschool.net/column/industry-realestate/x",
+    "https://srem-corp.com/rental-business-start/",
+    "https://kensetsu.gemba-tech.jp/list/realestate-management/",
+    "https://e-pace.co.jp/column/realestate_x/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "small property management site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/jobs/small-property-management-companies-jobs",
+    "https://www.linkedin.com/in/carmen-small-7a051848",
+    "https://ca.linkedin.com/jobs/view/svp-multi-family-property-asset-management-at-jll-4488081567",
+    "https://ae.linkedin.com/jobs/view/associate-director-–-property-asset-management-at-aldar-estates-4495080437",
+    "https://oa.linkedin.com/products/mri-software-llc-mri-property-management-x/",
+    "https://uz.linkedin.com/products/saichandaconsultation-property-management-platform/",
+    "https://ke.linkedin.com/jobs/view/senior-property-management-specialist-at-bureau-of-land-management-4495589995"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {}
+}

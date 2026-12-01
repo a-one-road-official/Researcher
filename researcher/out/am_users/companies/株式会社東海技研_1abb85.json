@@ -1,0 +1,855 @@
+{
+ "name": "株式会社東海技研",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T04:53:21.682179+00:00",
+ "official_url": "http://www.tokaigiken.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒509-7204 岐阜県恵那市長島町永田307-54 TEL:0573-59-8110 FAX:0573-25-0345 e-mail:info@tokaigiken.com",
+    "url": "https://tokaigiken.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒509-7204 岐阜県恵那市長島町永田307-54 TEL:0573-59-8110 FAX:0573-25-0345 e-mail:info@tokaigiken.com",
+    "url": "https://tokaigiken.com/print/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "加藤　規久",
+    "url": "https://tokaigiken.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役",
+    "value": "加藤　規久",
+    "url": "https://tokaigiken.com/print/",
+    "pass": 3
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場規模",
+    "value": "土地14,000m2（4,200坪） 工場8,000m2（2,400坪）",
+    "url": "https://tokaigiken.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "工場規模",
+    "value": "土地14,000m2（4,200坪） 工場8,000m2（2,400坪）",
+    "url": "https://tokaigiken.com/print/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "68名",
+    "url": "https://mono.ipros.com/company/detail/2064620/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "研究開発中の製品を製作するとき、その材質や、形状は従来品と大きく異なることがあり、従前と同じ製法では思うような結果が出ないことが多いものです",
+    "url": "http://tokaigiken.com/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社ではほとんどの製品が設計段階で高精度を要求されています",
+    "url": "http://tokaigiken.com/",
+    "pass": 1
+   },
+   {
+    "quote": "研究開発中の製品を製作するとき、その材質や、形状は従来品と大きく異なることがあり、従前と同じ製法では思うような結果が出ないことが多いものです",
+    "url": "https://tokaigiken.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社ではほとんどの製品が設計段階で高精度を要求されています",
+    "url": "https://tokaigiken.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "量産加工では、同一製品、同一品質が求められますが、これを実現する為、製造ライン内でロボットを利用した自動検査を行い、人ではばらつきがちな品質の安定を図っています",
+    "url": "https://tokaigiken.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "まだ世の中に存在しない製品をお客様とともに生み出すことを使命としております",
+    "url": "https://tokaigiken.com/print/",
+    "pass": 3
+   },
+   {
+    "quote": "マイクロメーターからＮＣ３次元測定機まで幅広い精密測定機器と、専用の検査室をそなえて高精度部品の要求品質を満たし、クライアント様 のご希望があれば製品一つ一つの検査データをご提供いたしております",
+    "url": "https://tokaigiken.com/print/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2064620/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2064620/",
+    "pass": 3
+   },
+   {
+    "quote": "これにより、お客様のご指示される仕様に合わせた高品質な製品を提供いたします",
+    "url": "https://tokaigikenkogyo.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "分電盤や防災盤他、多種多様な製品を迅速に製造するために、最新の設備を完備",
+    "url": "https://tokaigikenkogyo.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "抜き、曲げ、溶接、塗装、組立、梱包まで一貫した製造により一品一様の製品を作り上げています",
+    "url": "https://tokaigikenkogyo.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "多彩な溶接技術を組み合わせ部品を結合、製品へと仕上げる",
+    "url": "https://tokaigikenkogyo.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "「こんな製品を作りたい」「こんな動きが必要だ」「こんな色で」等、必要条件をお伝えください",
+    "url": "https://tokaigikenkogyo.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちの経験と実績をもとにお客様とのミーティングを重ねながら、完成までの最適なプロセスを考え、最高の製品を製作いたします",
+    "url": "https://tokaigikenkogyo.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "「こんな製品を作りたい」「こんな動きが必要だ」「こんな色で」等、必要条件をお伝えください",
+    "url": "https://tokaigikenkogyo.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちの経験と実績をもとにお客様とのミーティングを重ねながら、完成までの最適なプロセスを考え、最高の製品を製作いたします",
+    "url": "https://tokaigikenkogyo.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "研究開発中の製品を製作するとき、その材質や、形状は従来品と大きく異なることがあり、従前と同じ製法では思うような結果が出ないことが多いものです",
+    "url": "http://tokaigiken.com/",
+    "pass": 1
+   },
+   {
+    "quote": "またチタン・マグネシウム・ニッケル超合金等の難削材およびＣＦＲＰ・エンジニアリングプラスティック・ＭＣナイロン・ＰＯＭ・アクリル材（磨き加工含む）など樹脂の切削加工も承ります",
+    "url": "https://tokaigiken.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "研究開発中の製品を製作するとき、その材質や、形状は従来品と大きく異なることがあり、従前と同じ製法では思うような結果が出ないことが多いものです",
+    "url": "https://tokaigiken.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "またチタン・マグネシウム・ニッケル超合金等の難削材およびCFRP・エンジニアリングプラスティ",
+    "url": "https://tokaigiken.com/wp/wp-content/themes/tokaigiken/images/print/company2026.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ック・MCナイロン・P OM・アクリル材 (磨き加工含む) など樹脂の切削加工も承ります",
+    "url": "https://tokaigiken.com/wp/wp-content/themes/tokaigiken/images/print/company2026.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "またチタン・マグネシウム・ニッケル超合金等の難削材およびＣＦＲＰ・エンジニアリングプラスティック・ＭＣナイロン・ＰＯＭ・アクリル材（磨き加工含む）など樹脂の切削加工も承ります",
+    "url": "https://tokaigiken.com/print/",
+    "pass": 3
+   },
+   {
+    "quote": "鉄、アルミ、マグネシウム、ステンレス、チタン、",
+    "url": "https://mono.ipros.com/company/detail/2064620/",
+    "pass": 3
+   },
+   {
+    "quote": "プラスチック（樹脂）、真鍮、銅 etc.",
+    "url": "https://mono.ipros.com/company/detail/2064620/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "弊社では長年の試作へ携わってきた経験をもとに、お客様のご要望にお応えしています",
+    "url": "http://tokaigiken.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ターボチャージャー関連部品をはじめとして各種自動車用精密切削部品の大量生産から多品種・小ロット生産まで柔軟に対応いたします",
+    "url": "https://tokaigiken.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では長年の試作へ携わってきた経験をもとに、お客様のご要望にお応えしています",
+    "url": "https://tokaigiken.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "@ ターボチャージャー 産から多品種・小ロット生産まで柔軟に",
+    "url": "https://tokaigiken.com/wp/wp-content/themes/tokaigiken/images/print/company2026.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "冒頭に掲げております、「人の嫌がる仕事をせよ』を社是として、難しW、 少量である、短納期といった敬遠さ",
+    "url": "https://tokaigiken.com/wp/wp-content/themes/tokaigiken/images/print/company2026.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "どの試作品の宿命的ともいえるイレギュラー発",
+    "url": "https://tokaigiken.com/wp/wp-content/themes/tokaigiken/images/print/company2026.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ターボチャージャー関連部品をはじめとして各種自動車用精密切削部品の大量生産から多品種・小ロット生産まで柔軟に対応いたします",
+    "url": "https://tokaigiken.com/print/",
+    "pass": 3
+   },
+   {
+    "quote": "「ヒトの嫌がる事をやる」を創業以来の理念とし「高難易度」・「短納期」・「１ヶよりの少数」といった試作加工から精密量産加工まで積極的に取り組んでおります",
+    "url": "https://tokaigiken.com/print/",
+    "pass": 3
+   },
+   {
+    "quote": "冒頭に掲げております、「人の嫌がる仕事をせよ」を社是として、難しい、少量である、短納期といった敬遠されがちな案件にソリューションを提供し、すべてのお客様に満足していただくことで、企業の社会的責任にこたえることが出来るのではないかと考えております",
+    "url": "https://tokaigiken.com/print/",
+    "pass": 3
+   },
+   {
+    "quote": "これにより、追加発注・設計変更などの試作品の宿命的ともいえるイレギュラー発生にも、柔軟な対応ができる体制を敷いております",
+    "url": "https://tokaigiken.com/print/",
+    "pass": 3
+   },
+   {
+    "quote": "短納期、少量生産、高難易度といった「人の嫌がる仕事をせよ」を社是として、独創性のある事業に取り組んでいます",
+    "url": "https://tokaigiken.com/print/",
+    "pass": 3
+   },
+   {
+    "quote": "環境意識の高まりにより、世界的にも生産数量が増加しているターボチャージャー関連部品やＥＧＲバルブ等の試作及び量産を行っています",
+    "url": "https://tokaigiken.com/print/",
+    "pass": 3
+   },
+   {
+    "quote": "2輪車・4輪車用ショックアブソーバー、電動パワーステアリング関連部品の試作及びレース向けの特別仕様部品の製造を行っています",
+    "url": "https://tokaigiken.com/print/",
+    "pass": 3
+   },
+   {
+    "quote": "試作品におきましては、すべての受注案件に対し個別のバーコードを発行して生産管理を行っており、リアルタイムでの進捗状況の把握と生産 工程のコントロールを行っています",
+    "url": "https://tokaigiken.com/print/",
+    "pass": 3
+   },
+   {
+    "quote": "バーコードを用いた生産管理体制により追加発注・設計変更など試作品特有の突発的事象にも柔軟に対応させていただきます",
+    "url": "https://tokaigiken.com/print/",
+    "pass": 3
+   },
+   {
+    "quote": "試作加工においては、ショックアブソーバー、パワーステアリング、",
+    "url": "https://mono.ipros.com/company/detail/2064620/",
+    "pass": 3
+   },
+   {
+    "quote": "急ぎの単品加工も対応しておりますので、",
+    "url": "https://mono.ipros.com/company/detail/2064620/",
+    "pass": 3
+   },
+   {
+    "quote": "・ターボチャージャー関連部品をはじめとして各種自動車用精密切削部品の大量生産から多品種・小ロット生産まで柔軟に対応",
+    "url": "https://mono.ipros.com/company/detail/2064620/",
+    "pass": 3
+   },
+   {
+    "quote": "分電盤等をはじめ、各種筐体の加工を得意とし、その他板金加工での大/中/小規模の多品種小ロット生産に対応",
+    "url": "https://tokaigikenkogyo.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "東海技研工業では試作品製造からご依頼いただくことが可能です",
+    "url": "https://tokaigikenkogyo.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社では、長年の試作品〜量産品製造の知見を活かし、材料・購入部品・加工方法・形状・塗装仕様の全工程における研究開発、クオリティを維持してコストを抑える構造提案が可能です",
+    "url": "https://tokaigikenkogyo.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "東海技研工業では、生産管理システムを活用した一元管理により、多品種小ロットの生産が可能です",
+    "url": "https://tokaigikenkogyo.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "東海技研工業は、各種筐体の加工を得意とし、その他板金加工での大/中/小規模の多品種小ロット生産に対応",
+    "url": "https://tokaigikenkogyo.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "試作品の立ち上げ、製作のご相談",
+    "url": "https://tokaigikenkogyo.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "ターボチャージャー関連部品をはじめとして各種自動車用精密切削部品の大量生産から多品種・小ロット生産まで柔軟に対応いたします",
+    "url": "https://tokaigiken.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "多関節ロボットとの組み合わせにより自動化を進め、量産品の生産効率向上と品質安定化を図っています",
+    "url": "https://tokaigiken.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "量産加工では、同一製品、同一品質が求められますが、これを実現する為、製造ライン内でロボットを利用した自動検査を行い、人ではばらつきがちな品質の安定を図っています",
+    "url": "https://tokaigiken.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "介 パワーステアリング して各種自動車用精密切削部品の大量生",
+    "url": "https://tokaigiken.com/wp/wp-content/themes/tokaigiken/images/print/company2026.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ターボチャージャー関連部品をはじめとして各種自動車用精密切削部品の大量生産から多品種・小ロット生産まで柔軟に対応いたします",
+    "url": "https://tokaigiken.com/print/",
+    "pass": 3
+   },
+   {
+    "quote": "量産品においてはヒューマンエラーを極限まで低減すべく、多 軸ロボット、ガントリーロボット等を用いた自動測定装置による検査体制を整えております",
+    "url": "https://tokaigiken.com/print/",
+    "pass": 3
+   },
+   {
+    "quote": "多関節ロボットとの組み合わせにより自動化を進め、量産品の生産効率向上と品質安定化を図っています",
+    "url": "https://tokaigiken.com/print/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社東海技研は、切削加工業者として自動車精密部品の",
+    "url": "https://mono.ipros.com/company/detail/2064620/",
+    "pass": 3
+   },
+   {
+    "quote": "・ターボチャージャー関連部品をはじめとして各種自動車用精密切削部品の大量生産から多品種・小ロット生産まで柔軟に対応",
+    "url": "https://mono.ipros.com/company/detail/2064620/",
+    "pass": 3
+   },
+   {
+    "quote": "ディスクレーザー、ロボット溶接機、スポット溶接機、スタッド溶接機 等",
+    "url": "https://tokaigikenkogyo.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "駐輪場機器/駐車場機器/自動ドア/シール剥離機/各種医療周辺機器/新聞包装機",
+    "url": "https://www.tokaigiken.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "e-mail:info@tokaigiken.com",
+    "url": "https://tokaigiken.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "e-mail:info@tokaigiken.com",
+    "url": "https://tokaigiken.com/wp/wp-content/themes/tokaigiken/images/print/company2026.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "e-mail:info@tokaigiken.com",
+    "url": "https://tokaigiken.com/print/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせやご依頼、",
+    "url": "https://tokaigikenkogyo.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせやご依頼、",
+    "url": "https://tokaigikenkogyo.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "※お問い合わせ後数日以内に担当者よりご連絡させていただきます",
+    "url": "https://www.tokaigiken.co.jp/contact__/thanks/",
+    "pass": 3
+   },
+   {
+    "quote": "メールが届かない場合、下記へご連絡ください",
+    "url": "https://www.tokaigiken.co.jp/contact__/thanks/",
+    "pass": 3
+   },
+   {
+    "quote": "※なお、迷惑メール防止機能を設定されている場合、返信メールが届かない事がありますので、ご了承ください",
+    "url": "https://www.tokaigiken.co.jp/contact__/thanks/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "DURAMAX5/5/5",
+    "url": "https://tokaigiken.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "DURAMAX5/5/5",
+    "url": "https://tokaigiken.com/print/",
+    "pass": 3
+   },
+   {
+    "quote": "Meta CAM、SheetWorks、Dr.ABE 等",
+    "url": "https://tokaigikenkogyo.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "CAD/CAMで作成した加工データを使用し、材料を切断",
+    "url": "https://tokaigikenkogyo.co.jp/service/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "印刷用ページ - 株式会社東海技研 — 印刷用ページ - 株式会社東海技研 株式会社東海技研 https://tokaigiken.com > print",
+    "url": "https://tokaigiken.com/print/",
+    "pass": 3
+   },
+   {
+    "quote": "東海技研 | 企業情報 | イプロスものづくり — 東海技研 | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2064620/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容｜筐体製作・板金加工・塗装 - 東海技研工業 — 事業内容｜筐体製作・板金加工・塗装 - 東海技研工業 東海技研工業 https://tokaigikenkogyo.co.jp > service",
+    "url": "https://tokaigikenkogyo.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 東海技研 工業（岐阜県）の会社概要・役員 | Compalyze — 株式会社 東海技研 工業（岐阜県）の会社概要・役員 | Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 鉄鋼・金属",
+    "url": "https://compalyze.co.jp/company/3200001023448",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 東海技研 – 小さな町から世界へ 高度な技術が走る — 株式会社 東海技研 – 小さな町から世界へ 高度な技術が走る 株式会社東海技研 https://tokaigiken.com",
+    "url": "https://tokaigiken.com/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社東海技研 — 会社概要 - 株式会社東海技研 株式会社東海技研 https://tokaigiken.com > company",
+    "url": "https://tokaigiken.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 - 駐輪場システムの事ならお任せ 東海技研 株式会社 — 会社情報 - 駐輪場システムの事ならお任せ 東海技研 株式会社 tokaigiken.co.jp https://www.tokaigiken.co.jp > company",
+    "url": "https://www.tokaigiken.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "東海技研 | 企業 情報 | イプロスものづくり — 東海技研 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2064620/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社 東海技研 - ジョブナビ恵那 — 株式 会社 東海技研 - ジョブナビ恵那 ジョブナビ恵那 https://jobnavi-ena.jp > company > 株式会社-東海技研",
+    "url": "https://jobnavi-ena.jp/company/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E6%9D%B1%E6%B5%B7%E6%8A%80%E7%A0%94/",
+    "pass": 3
+   },
+   {
+    "quote": "企業 情報 ｜筐体製作・板金加工・塗装｜株式 会社東海技研 工業 — 企業 情報 ｜筐体製作・板金加工・塗装｜株式 会社東海技研 工業 東海技研工業 https://tokaigikenkogyo.co.jp > about",
+    "url": "https://tokaigikenkogyo.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ - 株式会社東海技研 — お問合せ - 株式会社東海技研 株式会社東海技研 https://tokaigiken.com > contact",
+    "url": "https://tokaigiken.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "CONTACT お問い合わせ - 東海技研工業 — CONTACT お問い合わせ - 東海技研工業 東海技研工業 https://tokaigikenkogyo.co.jp > contact",
+    "url": "https://tokaigikenkogyo.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "送信完了 - 駐輪場システムの事ならお任せ 東海技研 株式会社 — 送信完了 - 駐輪場システムの事ならお任せ 東海技研 株式会社 tokaigiken.co.jp https://www.tokaigiken.co.jp > contact__ > thanks",
+    "url": "https://www.tokaigiken.co.jp/contact__/thanks/",
+    "pass": 3
+   },
+   {
+    "quote": "東海技研 お問い合わせ — 東海技研 お問い合わせ toukaigiken.co.jp http://www.toukaigiken.co.jp > toiawase > toiawase",
+    "url": "http://www.toukaigiken.co.jp/toiawase/toiawase.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "#147 「 東海技研 事件」大阪地裁｜会社にケンカを売っ ... - note #147 「 東海技研 事件」大阪地裁｜会社にケンカを売っ ... - note note https://note.com > 人物・社会 > 法律",
+    "url": "https://note.com/legal_literacy/n/n51eafac47403",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "#147 「東海技研事件」大阪地裁｜会社にケンカを売った社員たち by LL-inc",
+    "url": "https://note.com/legal_literacy/n/n51eafac47403",
+    "pass": 3
+   },
+   {
+    "quote": "会社にケンカを売った社員たち by LL-inc",
+    "url": "https://note.com/legal_literacy/n/n51eafac47403",
+    "pass": 3
+   },
+   {
+    "quote": "」第147号で取り上げた労働判例を紹介します。",
+    "url": "https://note.com/legal_literacy/n/n51eafac47403",
+    "pass": 3
+   },
+   {
+    "quote": "■ 【東海技研（以下、Ｔ社）事件・大阪地裁判決】（2003年8月1日）",
+    "url": "https://note.com/legal_literacy/n/n51eafac47403",
+    "pass": 3
+   },
+   {
+    "quote": "本件は、業務委託契約の下で、Ｔ社の工事勧誘および募集業務に従事していたＸが、同社が委託契約を解除したのに対し、契約は雇用契約であり、ＸはＴ社の従業員であったと主張して、労働契約に基づき、未払い賃金、未払い賞与および解雇予告手当の支払い等を求めたもの。",
+    "url": "https://note.com/legal_literacy/n/n51eafac47403",
+    "pass": 3
+   },
+   {
+    "quote": "★ Ｔ社は、住宅設備機器の卸販売、取付工事、屋根工事および瓦・スレート等の販売を業とする会社である。",
+    "url": "https://note.com/legal_literacy/n/n51eafac47403",
+    "pass": 3
+   },
+   {
+    "quote": "★ Ｘは平成10年９月、Ｔ社と業務委託契約書を交わし、同社大阪支店の委託販売員として従事していたが、14年６月、Ｔ社はＸに対し、業務委託契約を解除する旨の意思表示をした。",
+    "url": "https://note.com/legal_literacy/n/n51eafac47403",
+    "pass": 3
+   },
+   {
+    "quote": "--------------------------------------------------------------------------",
+    "url": "https://note.com/legal_literacy/n/n51eafac47403",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://tokaigiken.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tokaigiken.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tokaigiken.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tokaigiken.com/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tokaigiken.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tokaigiken.com/facility/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://tokaigiken.com/wp/wp-content/uploads/2025/06/cb744a4910b028528b3da07b6ee53e55.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://tokaigiken.com/wp/wp-content/uploads/2025/06/84105435a10027f6c8f82d2d7734c650.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://tokaigiken.com/wp/wp-content/uploads/2024/10/9345f0da7b94afc73e913646fbb41f5b.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://tokaigiken.com/wp/wp-content/uploads/2024/09/f6d397ba6fab09742c4e18025ed4aac3.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://tokaigiken.com/wp/wp-content/themes/tokaigiken/images/print/company2026.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://tokaigiken.com/print/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2064620/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tokaigikenkogyo.co.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tokaigiken.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokaigiken.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2064620/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tokaigiken.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tokaigikenkogyo.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokaigiken.co.jp/contact__/thanks/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/legal_literacy/n/n51eafac47403",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "東海技研 取扱製品 試作 小ロット",
+   "results": [
+    "https://tokaigiken.com/print/",
+    "https://mono.ipros.com/company/detail/2064620/",
+    "https://tokaigikenkogyo.co.jp/service/",
+    "https://compalyze.co.jp/company/3200001023448",
+    "https://tokaigiken.com/",
+    "https://mono.ipros.com/product/detail/2000347907/",
+    "https://www.tokaimodel.com/news/390/",
+    "https://www.zen.co.jp/area/tokai/",
+    "https://tokaigiken.com/about/",
+    "https://tokaigikenkogyo.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "東海技研 会社概要 事業内容",
+   "results": [
+    "https://tokaigiken.com/company/",
+    "https://www.tokaigiken.co.jp/company/",
+    "https://mono.ipros.com/company/detail/2064620/",
+    "https://jobnavi-ena.jp/company/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E6%9D%B1%E6%B5%B7%E6%8A%80%E7%A0%94/",
+    "https://tokaigikenkogyo.co.jp/about/",
+    "https://jobtalk.jp/companies/202452",
+    "https://compalyze.co.jp/company/7020001066750",
+    "https://arwrk.net/recruit/tokaigikensaiyo/",
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/03621-00.pdf",
+    "https://tokaigiken.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "東海技研 お問い合わせ メール",
+   "results": [
+    "https://tokaigiken.com/contact/",
+    "https://tokaigikenkogyo.co.jp/contact/",
+    "https://www.tokaigiken.co.jp/contact__/thanks/",
+    "http://www.toukaigiken.co.jp/toiawase/toiawase.html",
+    "https://www.tokyogiken.jp/pages/70/",
+    "https://mono.ipros.com/company/detail/2064620/",
+    "https://jobnavi-ena.jp/company/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E6%9D%B1%E6%B5%B7%E6%8A%80%E7%A0%94/",
+    "https://tokaigikenkogyo.co.jp/complete/",
+    "https://arwrk.net/recruit/tokaigikensaiyo/",
+    "https://tokaigiken.co.jp/contact/index.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com 東海技研",
+   "results": [
+    "https://note.com/legal_literacy/n/n51eafac47403",
+    "https://note.com/kabutabi2000/n/n545a81ce2eda",
+    "https://note.com/legal_literacy/m/m7d3d8339f509/hashtag/%E5%B0%B1%E6%A5%AD%E8%A6%8F%E5%89%87",
+    "https://money.note.com/companies/7218",
+    "https://note.com/seodoa_academy/n/n539f194c33af",
+    "https://note.com/company_scope/n/n9371d535cc1c",
+    "https://note.com/norio_sakaoka/n/n4b9766f99b1b",
+    "https://note.com/farmbiz/n/n9870a7b9e8cb",
+    "https://note.com/stai/n/n71d8553aa1f1",
+    "https://note.com/kabutabi2000/n/ndd9d0edaa437?hl=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com 東海技研",
+   "results": [
+    "https://x.com/TOKAIRIKA/status/1909595165414899857?lang=ca",
+    "https://x.com/Kankyo_H2",
+    "https://x.com/syukatsukaigi/status/2117195129681596443",
+    "https://x.com/t_hitoshigoto",
+    "https://x.com/company_meikan/status/2093588218642129022?ref_src=twsrc%5Etfw",
+    "https://x.com/kabu9984/status/2126804829766918295",
+    "https://x.com/HondaJP_Live/status/2124407209505517829",
+    "https://x.com/syukatsukaigi/status/1919965436587999515",
+    "https://x.com/Honda_suzukabb/status/2066736294718550511",
+    "https://x.com/kabukiti1000/status/2126647306317365634"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com 東海技研",
+   "results": [
+    "https://jp.linkedin.com/in/%E7%A7%80%E6%A8%B9-%E9%87%8E%E6%9D%91-8a903759",
+    "https://id.linkedin.com/in/achmad-kabir-rifa-i-839139170",
+    "https://jp.linkedin.com/in/hiroaki-tokai-738411288",
+    "https://jp.linkedin.com/in/yuya-tanaka-6743b5122/ja",
+    "https://jp.linkedin.com/in/tomoki-tsubouchi-b3500810",
+    "https://www.linkedin.com/pub/dir/Takeshi/Saito",
+    "https://jp.linkedin.com/in/kenji-narumi-79669237",
+    "https://www.linkedin.com/pub/dir/+/Yoshimatsu",
+    "https://www.linkedin.com/pub/dir/Takeshi/Saitou",
+    "https://jp.linkedin.com/company/東海技研（株）"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com 東海技研",
+   "results": [
+    "https://www.facebook.com/toru.ibe/",
+    "https://www.facebook.com/starters.ena/posts/%E5%8D%94%E8%B3%9B%E4%BC%81%E6%A5%AD%E3%81%94%E7%B4%B9%E4%BB%8B-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E6%9D%B1%E6%B5%B7%E6%8A%80%E7%A0%94%E6%A7%98-%E5%B0%8F%E3%81%95%E3%81%AA%E7%94%BA%E3%81%8B%E3%82%89%E4%B8%96%E7%95%8C%E3%81%B8-%E9%AB%98%E5%BA%A6%E3%81%AA%E6%8A%80%E8%A1%93%E3%81%8C%E8%B5%B0%E3%82%8B-%E6%81%B5%E9%82%A3%E5%B8%82%E3%81%A7%E8%87%AA%E5%8B%95%E8%BB%8A%E9%83%A8%E5%93%81%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%82%92%E5%B1%95%E9%96%8B%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E6%9D%B1%E6%B5%B7%E6%8A%80%E7%A0%94%E6%A7%98%E3%81%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E6%A5%AD%E8%80%85%E3%81%A8%E3%81%97%E3%81%A6%E8%87%AA%E5%8B%95%E8%BB%8A%E7%B2%BE%E5%AF%86%E9%83%A8%E5%93%81/465950940835856/",
+    "https://www.facebook.com/shakyo/posts/%E6%A0%AA%E6%9D%B1%E6%B5%B7%E6%8A%80%E7%A0%94%E5%B7%A5%E6%A5%AD%E6%A7%98%E3%81%8B%E3%82%89%E5%AF%84%E4%BB%98%E3%82%92%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-%E9%85%8D%E9%9B%BB%E7%9B%A4%E3%81%AE%E3%82%AD%E3%83%A3%E3%83%93%E3%83%8D%E3%83%83%E3%83%88%E7%AD%89%E3%82%92%E8%A3%BD%E9%80%A0%E3%81%99%E3%82%8B%E6%9D%BF%E9%87%91%E5%8A%A0%E5%B7%A5%E5%B7%A5%E5%A0%B4%E3%81%AE%E6%A0%AA%E6%9D%B1%E6%B5%B7%E6%8A%80%E7%A0%94%E5%B7%A5%E6%A5%AD%E6%A7%98%E4%BB%A3%E8%A1%A8%E5%8F%96%E7%B7%A0%E5%BD%B9%E7%A4%BE%E9%95%B7-%E5%AE%89%E6%B1%9F%E5%AE%8F%E6%A7%98%E3%81%8B%E3%82%89%E4%BB%8B%E8%AD%B7%E7%94%A8%E5%93%81%E3%81%AE%E8%87%AA%E7%AB%8B%E8%B5%B7%E7%AB%8B%E7%A7%BB%E4%B9%97%E8%A3%9C%E5%8A%A9%E5%85%B7/3626247154103962/?locale=pl_PL",
+    "https://www.facebook.com/cyclecitykitakata/posts/%E5%B0%86%E6%9D%A5%E3%81%AE%E5%85%AC%E5%85%B1%E4%BA%A4%E9%80%9A%E6%A9%9F%E9%96%A2%E3%81%A8%E3%81%97%E3%81%A6-%E4%BA%8C%E6%AC%A1%E4%BA%A4%E9%80%9A%E3%81%AE%E5%85%85%E5%AE%9F%E3%82%92%E5%9B%B3%E3%81%A3%E3%81%A6%E3%81%84%E3%81%8D%E3%81%BE%E3%81%99-%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E3%83%84%E3%83%BC%E3%83%AA%E3%82%BA%E3%83%A0-%E3%81%AE%E8%81%96%E5%9C%B0%E3%81%B8-%E9%9B%86%E6%A5%BD%E5%89%B5%E6%88%90%E5%8D%94%E4%BC%9A-%E5%B7%9D%E4%B8%8A%E3%81%95%E3%81%BE-npo-%E8%87%AA%E8%BB%A2%E8%BB%8A%E6%B4%BB%E7%94%A8%E6%8E%A8%E9%80%B2%E5%8D%94%E4%BC%9A-%E7%90%86%E4%BA%8B%E9%95%B7-%E3%81%AE-%E5%B0%8F%E6%9E%97%E6%88%90%E5%9F%BA/1912634608785345/",
+    "https://www.facebook.com/womens.rallyinena/",
+    "https://www.facebook.com/p/%E9%95%B7%E8%B0%B7%E5%B7%9D%E7%BF%94-100002909133499/",
+    "https://www.facebook.com/100009376006948/posts/%E4%BB%8A%E6%97%A5%E3%81%AE%E6%AD%B4%E5%8F%B2%E3%81%AE%E4%B8%80%E5%B9%95-1948%E5%B9%B4%E6%9C%AC%E7%94%B0%E6%8A%80%E7%A0%94%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%8C%E8%A8%AD%E7%AB%8B%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F-%E5%89%B5%E6%A5%AD%E8%80%85%E3%81%AE%E6%9C%AC%E7%94%B0%E5%AE%97%E4%B8%80%E9%83%8E%E3%81%AF%E3%81%9D%E3%82%8C%E4%BB%A5%E5%89%8D%E3%81%AB%E8%87%AA%E5%8B%95%E8%BB%8A%E9%83%A8%E5%93%81%E3%81%AA%E3%81%A9%E3%82%92%E8%A3%BD%E9%80%A0%E3%81%99%E3%82%8B%E6%9D%B1%E6%B5%B7%E7%B2%BE%E6%A9%9F%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%92%E7%B5%8C%E5%96%B6%E3%81%97%E3%81%9D%E3%81%AE%E5%BE%8C%E8%B1%8A%E7%94%B0%E8%87%AA%E5%8B%95%E7%B9%94/4618365641819257/",
+    "https://www.facebook.com/machibusevn/posts/%E9%AB%98%E6%A9%8B%E9%87%8C%E5%A5%88-takahashi-rina-jr%E6%9D%B1%E6%B5%B7-xmas-express-1990-cm-takami-yoshimotos-version-riho-mak/1186856853841469/",
+    "https://www.facebook.com/東海技研-141876022583689/",
+    "https://www.facebook.com/株東海技研-192376157476577/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "東海技研 note 社長",
+   "results": [
+    "https://tokaigiken.com/message/",
+    "https://note.com/sadaaki",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://note.com/kabutabi2000/n/n545a81ce2eda",
+    "https://www.chubu.meti.go.jp/b23healthcare/linkchubu/jirei/2021/2021-05.html",
+    "https://note.com/legal_literacy/n/n51eafac47403",
+    "https://arwrk.net/recruit/tokaigikensaiyo/13681570/",
+    "https://note.com/hayato_kumemura/n/n8919b3031e2c",
+    "https://www.tokaigiken.co.jp/message",
+    "https://tokaigiken.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "東海技研 X 投稿",
+   "results": [
+    "https://tokaigikenkogyo.co.jp/equipment/",
+    "https://www.tokaigiken.co.jp/",
+    "https://x.com/TOKAIRIKA",
+    "https://syukatsu-kaigi.jp/companies/71082/word_mouths",
+    "https://xtox.co.jp/kakouba/company/c25e07c8a0/",
+    "https://tmcweb.net/lq-project-category/x/",
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/03621-00.pdf",
+    "https://www.instagram.com/tokaigiken_official/",
+    "https://note.com/legal_literacy/n/n51eafac47403",
+    "https://x.com/hashtag/東海技研工業"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式6頁／PDF・画像5件／外部10頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像5件／外部10頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像5件／外部10頁・検索9回）"
+ }
+}

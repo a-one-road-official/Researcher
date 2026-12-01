@@ -1,0 +1,592 @@
+{
+ "name": "フィリール・マテリアル株式会社",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T04:32:42.527978+00:00",
+ "official_url": "https://fi-real-material.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "河野 良太",
+    "url": "https://fi-real-material.com/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒576-0041 大阪府交野市私部西2丁目16番13号",
+    "url": "https://fi-real-material.com/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "フッ素樹脂材料販売　フッ素樹脂切削加工",
+    "url": "https://fi-real-material.com/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "取引先銀行",
+    "value": "京都信用金庫　門真支店",
+    "url": "https://fi-real-material.com/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "当社はフッ素樹脂材料の販売に特化しており、高品質な製品と専門知識を提供しています",
+    "url": "https://fi-real-material.com/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、お客様のニーズに合った適切な材料を提案し、製品の選定から納品までをサポートします",
+    "url": "https://fi-real-material.com/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の要求に応じてカスタマイズされたソリューションを提供し、製品の品質と効率性を確保します",
+    "url": "https://fi-real-material.com/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、お客様のニーズに合わせた最適なフッ素樹脂材料を提供し、製品の選定から納品までをサポートします",
+    "url": "https://fi-real-material.com/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、お客様のニーズに合わせた最適なフッ素樹脂材料を提供し、製品の選定から納品までをサポートします",
+    "url": "https://fi-real-material.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の品質に関しても、厳格な品質管理体制を構築し、高品質な製品を提供することに努めています",
+    "url": "https://fi-real-material.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、市場動向や技術の進展に常に注目し、最新の情報や製品を提供することで、お客様の競争力向上に貢献しています",
+    "url": "https://fi-real-material.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "当社はフッ素樹脂材料の検査に厳格な基準を設けており、製品の品質を確保しています",
+    "url": "https://fi-real-material.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "また、製品の寸法や外観に至るまで細部にわたって検査を行い、お客様に安心してご利用いただける製品を提供します",
+    "url": "https://fi-real-material.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "品質管理の徹底により、当社の製品は信頼性が高く、幅広い産業で重宝されています",
+    "url": "https://fi-real-material.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "道具類や刃物などが広がっている状態では効率的な作業ができず、完成した製品に汚れや傷がつく、または紛失などのリスクも高まります",
+    "url": "https://fi-real-material.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "清掃を徹底し、異物の混入や製品への傷や汚れの付着を防ぎます",
+    "url": "https://fi-real-material.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "高品質な製品を製造する為に、職場や工具類・機械設備の清掃やメンテナンスを徹底するとともに、スタッフ一人ひとりが責任とプライドを持って高品質な製品づくりに取り組める指導も怠りません",
+    "url": "https://fi-real-material.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "当製品は一般産業用ですので、医療用途の原料としての適性や安全性について保証できません",
+    "url": "https://fi-real-material.com/facility/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "フィリール・マテリアル | フッ素樹脂×材料販売専門",
+    "url": "https://fi-real-material.com/",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素樹脂についての素材調達にお困りではありませんか？",
+    "url": "https://fi-real-material.com/",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素樹脂素材はあまり一般的ではなく、入手するのが難しいですが",
+    "url": "https://fi-real-material.com/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、フッ素樹脂素材に特化して取り扱っているため、幅広いフッ素樹脂素材を取り揃えており、お客様のニーズに合わせた選択肢を提供しています",
+    "url": "https://fi-real-material.com/",
+    "pass": 1
+   },
+   {
+    "quote": "『フッ素樹脂専門店：品質と専門知識でお客様のニーズに応えます』",
+    "url": "https://fi-real-material.com/",
+    "pass": 1
+   },
+   {
+    "quote": "当社はフッ素樹脂材料の販売に特化しており、高品質な製品と専門知識を提供しています",
+    "url": "https://fi-real-material.com/",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素樹脂は耐熱性、耐薬品性、非粘着性などの優れた特性を持ち、化学工業、医療機器、食品加工など幅広い産業で重宝されています",
+    "url": "https://fi-real-material.com/",
+    "pass": 1
+   },
+   {
+    "quote": "また、フッ素樹脂に関する豊富な知識と経験を持つ専門家が、お客様のプロジェクトに関する助言やサポートを提供します",
+    "url": "https://fi-real-material.com/",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素樹脂材料は化学工業、医療機器、食品加工、半導体製造など、さまざまな分野で重要な役割を果たしています",
+    "url": "https://fi-real-material.com/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、お客様のニーズに合わせた最適なフッ素樹脂材料を提供し、製品の選定から納品までをサポートします",
+    "url": "https://fi-real-material.com/",
+    "pass": 1
+   },
+   {
+    "quote": "会社案内 - フィリール・マテリアル | フッ素樹脂×材料販売専門",
+    "url": "https://fi-real-material.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "事業案内 - フィリール・マテリアル | フッ素樹脂×材料販売専門",
+    "url": "https://fi-real-material.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "当社はフッ素樹脂材料の販売に特化した企業です",
+    "url": "https://fi-real-material.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素樹脂はその耐熱性、耐薬品性、非粘着性などの特性から、さまざまな産業で幅広く利用されています",
+    "url": "https://fi-real-material.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、お客様のニーズに合わせた最適なフッ素樹脂材料を提供し、製品の選定から納品までをサポートします",
+    "url": "https://fi-real-material.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "厳格な品質管理下でのフッ素樹脂材料の検査をお約束します",
+    "url": "https://fi-real-material.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "当社はフッ素樹脂材料の検査に厳格な基準を設けており、製品の品質を確保しています",
+    "url": "https://fi-real-material.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "取扱材料 - フィリール・マテリアル | フッ素樹脂×材料販売専門",
+    "url": "https://fi-real-material.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "ネオフロンPFA AP-230は溶融流動性に優れ、押出成形に適したフッ素樹脂です",
+    "url": "https://fi-real-material.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "が良く、熱可塑性樹脂として押出成形、トランスファー成形、圧縮成形などの溶融成形ができるフッ素樹脂です",
+    "url": "https://fi-real-material.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "が良く、熱可塑性樹脂として押出成形などの溶融成形ができるフッ素樹脂です",
+    "url": "https://fi-real-material.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "ポリフロンPTFE M-18は機械特性に優れた大物成形体に適したフッ素樹脂です",
+    "url": "https://fi-real-material.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "ネオフロンPCTFE M-300Hはガスバリア性の優れた高硬度のフッ素樹脂です",
+    "url": "https://fi-real-material.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "最もガスバリア性の優れた高硬度のフッ素樹脂で、PFAやFEPよりも耐熱性、耐薬品性は若干劣りますが機械特性に優れたフッ素樹脂です",
+    "url": "https://fi-real-material.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "PTFEにガラス繊維を均一に分散させることで、機械的強度と耐摩耗性を大幅に向上させたフッ素樹脂複合材です",
+    "url": "https://fi-real-material.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "PTFEにカーボンフィラーを均一に分散させることで、耐摩耗性・耐クリープ性・寸法安定性を大幅に向上させたフッ素樹脂複合材です",
+    "url": "https://fi-real-material.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "PVDFは優れた耐薬品性・耐候性・機械的強度を兼ね備えた半結晶性のフッ素系熱可塑性樹脂です",
+    "url": "https://fi-real-material.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "PVDFはフッ化ビニリデン（VDF）の重合によって得られる熱可塑性樹脂です",
+    "url": "https://fi-real-material.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "ECTFEは優れた耐薬品性と機械的強度、さらに高い耐透過性を兼ね備えたフッ素系熱可塑性樹脂です",
+    "url": "https://fi-real-material.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "エチレンとクロロトリフルオロエチレン（CTFE）の共重合によって得られる半結晶性の熱可塑性樹脂です",
+    "url": "https://fi-real-material.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ - フィリール・マテリアル｜フッ素樹脂の材料販売、切削加工",
+    "url": "https://fireal-material.com/ja/contact/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "フッ素樹脂は耐熱性、耐薬品性、非粘着性などの優れた特性を持ち、化学工業、医療機器、食品加工など幅広い産業で重宝されています",
+    "url": "https://fi-real-material.com/",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素樹脂材料は化学工業、医療機器、食品加工、半導体製造など、さまざまな分野で重要な役割を果たしています",
+    "url": "https://fi-real-material.com/",
+    "pass": 1
+   },
+   {
+    "quote": "化学工業、医療機器、食品加工、半導体製造など、さまざまな分野で重要な役割を果たしています",
+    "url": "https://fi-real-material.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "当製品は一般産業用ですので、医療用途の原料としての適性や安全性について保証できません",
+    "url": "https://fi-real-material.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体工場の薬液供給配管に使用されています",
+    "url": "https://fi-real-material.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "M-300Hは、粒状で肉厚成型品の圧縮成形に際して金型容積を小さくできます",
+    "url": "https://fi-real-material.com/facility/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "ポリフロンPTFE M-18 は白色粉末形状のポリテトラフルオロエチレンモールディングパウダー （細粒タイプ）です",
+    "url": "https://fi-real-material.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "溶融粘度が高いことから粉末を圧縮して、加熱焼結する方法がとられます",
+    "url": "https://fi-real-material.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "PTFE-Cはポリテトラフルオロエチレン（PTFE）に約15～35％のカーボン粉末（グラファイトを含む場合もあり）を配合したコンパウンド材料です",
+    "url": "https://fi-real-material.com/facility/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "フッ素樹脂の加工ならフィリール・マテリアル株式会社 | 安定した供給 — 当社フィリール・マテリアル株式会社は、フッ素樹脂材料の販売・加工の専門企業として「高品質」と「迅速対応」を徹底しています。 お客様のご要望を丁寧にヒアリングし、納期・発注ロット・用途に応じた最適なご提案を行っております。",
+    "url": "https://fi-real-material.net/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 - フィリール・マテリアル | フッ素樹脂×材料販売専門 — 電話番号 06-7493-8864 FAX 06-7493-8871 事業内容 フッ素樹脂材料販売 フッ素樹脂切削加工 樹脂材料取り扱い PCTFE 【NEOFLON PCTFE M-300H】 PFA 【NEOFLON PFA AP-231SH】 PFA 【NEOFLON PFA AP-230】 PTFE 【ポリフロン PTFE M-18】 その他樹脂 取引先銀行 京都信用金庫 門真支店",
+    "url": "https://fi-real-material.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "フィリール・マテリアル | フッ素樹脂×材料販売専門 — フィリール・マテリアル株式会社への お問い合わせ ご相談・無料お見積もりなど フィリール・マテリアル株式会社に関するご質問は お気軽にどうぞ TEL. 06-7493-8864 受付時間／9:00～18:00（土日祝定休）",
+    "url": "https://fi-real-material.com/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - フィリール・マテリアル｜フッ素樹脂の材料販売、切削... — お気軽にお問い合わせ ください フィリール・マテリアルへのお問い合わせはお気軽にどうぞ。 お問い合わせ内容によってはご回答が遅れる場合がございますので、予めご了承ください。",
+    "url": "https://fireal-material.com/ja/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "フッ素樹脂の加工ならフィリール・マテリアル株式会社 | 安定した供給 — 製品に関するご質問や納品までの期間など、ご利用に関するご質問は電話やメールで承っています。 お客様のニーズに合わせ、製品の提案から納品まで丁寧にお手伝いしています。",
+    "url": "https://fi-real-material.net/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせフォーム - フィリール・マテリアル | フッ素樹脂×材料販... — 特に特殊な用途に対応した素材もご用意しており、お客様の要求にお応えすることができます。 ぜひ一度私たちのフッ素樹脂専門材料販売を試してみてください。 高品質な素材を提供し、お客様のニーズに対応することをお約束します。",
+    "url": "https://fi-real-material.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "フィリール・マテリアル | フッ素樹脂×材料販売専門 — 当社では、お客様のニーズに合った適切な材料を提案し、製品の選定から納品までをサポートします。 また、フッ素樹脂に関する豊富な知識と経験を持つ専門家が、お客様のプロジェクトに関する助言やサポートを提供します。",
+    "url": "https://fi-real-material.com/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ - フィリール・マテリアル｜フッ素樹脂の材料販売、切削加工",
+    "url": "https://fireal-material.com/ja/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "フィリール・マテリアルへのお問い合わせはお気軽にどうぞ",
+    "url": "https://fireal-material.com/ja/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ内容によってはご回答が遅れる場合がございますので、予めご了承ください",
+    "url": "https://fireal-material.com/ja/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせは、以下のフォームをご利用ください",
+    "url": "https://fireal-material.com/ja/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせフォームをご利用の際は、必ず \"",
+    "url": "https://fireal-material.com/ja/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "佐藤 慎一 - フィリール・マテリアル株式会社 - フッ素樹脂、営業本部... フィリール・マテリアル株式会社 - フッ素樹脂、営業本部長 · 職歴: フィリール・マテリアル株式会社 · 場所: 5730031 · LinkedInのつながり1人。",
+    "url": "https://jp.linkedin.com/in/慎一-佐藤-178a4a365",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://fi-real-material.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fi-real-material.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fi-real-material.com/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fi-real-material.com/facility/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://fi-real.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fi-real.net/metal-parts-small-lot-order/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fi-real.com/blog/small-lot-prototype-machining-quote/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fi-real-material.net/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://fireal-material.com/ja/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fi-real-material.net/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://fi-real.net/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/慎一-佐藤-178a4a365",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "フィリール・マテリアル 取扱製品 試作 小ロット",
+   "results": [
+    "https://fi-real.net/",
+    "https://fi-real.net/metal-parts-small-lot-order/",
+    "https://fi-real.com/blog/small-lot-prototype-machining-quote/",
+    "https://fi-real.com/",
+    "https://fi-real-material.net/",
+    "https://fi-real-material-column.com/pfa-sheet-order/",
+    "https://fi-real-material.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フィリール・マテリアル 会社概要 事業内容",
+   "results": [
+    "https://fi-real-material.com/company/",
+    "https://fi-real-material.com/",
+    "https://fi-real-material.net/",
+    "https://fi-real.net/",
+    "https://fi-real.com/",
+    "https://fireal-material.com/ja/about-us/",
+    "https://fireal-material.com/ja/business/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フィリール・マテリアル お問い合わせ メール",
+   "results": [
+    "https://fireal-material.com/ja/contact/",
+    "https://fi-real-material.net/",
+    "https://fi-real.net/contact/",
+    "https://fi-real-material.com/contact/",
+    "https://fi-real-material.com/",
+    "https://fireal-material.com/contact/",
+    "https://fi-real-material.net/faq/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com フィリール・マテリアル",
+   "results": [
+    "https://note.com/materialnote/n/n0d97b52cfb28",
+    "https://note.com/materialnote/n/ndee34714fcb2?hl=en",
+    "https://note.com/materialnote/n/n577d95c09ff4",
+    "https://note.com/materialnote/n/ne08d90d91862",
+    "https://note.com/materialnote/n/n308f73e8b813",
+    "https://note.com/materialnote/n/n320d2d0a902a",
+    "https://note.com/materialnote/n/ndee34714fcb2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com フィリール・マテリアル",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com フィリール・マテリアル",
+   "results": [
+    "https://jp.linkedin.com/in/慎一-佐藤-178a4a365",
+    "https://jp.linkedin.com/company/三菱マテリアル（株）",
+    "https://admincenter.linkedin.com/",
+    "https://in.linkedin.com/company/bounteous-accolite",
+    "https://www.linkedin.com/company/materialgrowth",
+    "https://www.linkedin.com/company/materialhybridmanufacturing",
+    "https://cr.linkedin.com/in/rcordero97"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com フィリール・マテリアル",
+   "results": [
+    "https://www.facebook.com/フィリール株式会社-3478174798874861/",
+    "https://www.facebook.com/p/フィリール株式会社-100054266811019/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/people/フィリール株式会社/100054266811019/",
+    "https://www.facebook.com/people/フィリール-Fi-Real/100012281866267/",
+    "https://www.facebook.com/material.filly/",
+    "https://business.facebook.com/groups/custom.fabric.printing/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フィリール・マテリアル note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "フィリール・マテリアル X 投稿",
+   "results": [
+    "https://fi-real-material.com/",
+    "https://fi-real.com/",
+    "https://fi-real-material.net/",
+    "https://fi-real.net/",
+    "https://fi-real-material.com/company/",
+    "https://fireal-material.com/ja/",
+    "https://fireal-material.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部8頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部8頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部8頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部8頁・検索9回）"
+ }
+}

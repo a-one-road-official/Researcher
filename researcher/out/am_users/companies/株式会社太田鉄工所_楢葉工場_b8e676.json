@@ -1,0 +1,455 @@
+{
+ "name": "株式会社太田鉄工所 楢葉工場",
+ "aliases": [],
+ "context": "ipros_all:単品",
+ "researched_at": "2026-12-01T04:38:25.277191+00:00",
+ "official_url": "http://www.ota-smile.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒599-8252 大阪府 堺市中区 楢葉162-4",
+    "url": "https://www.ota-smile.com/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　太田 勝久",
+    "url": "https://www.ota-smile.com/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "部品の機械加工。難削材（鉄鋼系・非鉄鋼系）の加工が得意、樹脂の加工も行う。",
+    "url": "https://www.ota-smile.com/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "16名",
+    "url": "https://www.ota-smile.com/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "ベテランから若手まで、ひとつひとつの製品に対する熱意は誰にも負けません",
+    "url": "https://www.ota-smile.com/",
+    "pass": 1
+   },
+   {
+    "quote": "かならず御社に満足いただける製品をお届けします",
+    "url": "https://www.ota-smile.com/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の85％は1ヶの注文で、各種樹脂・非鉄金属・アルミ・SS・ステンレス、各種工具網・SKS・ダイス鋼・各種ハイス・チタン等、当社の機械で加工できるものは何でも加工しております",
+    "url": "https://www.ota-smile.com/servise/",
+    "pass": 1
+   },
+   {
+    "quote": "協力会社との連携もございますので、柔軟性対応で製品をお作りいたします",
+    "url": "https://www.ota-smile.com/servise/",
+    "pass": 1
+   },
+   {
+    "quote": "高い精度を求められる製品の検品も、確実な“目”で行います",
+    "url": "https://www.ota-smile.com/servise/",
+    "pass": 1
+   },
+   {
+    "quote": "専門の知識をもとに行った検品により、安心してお使いいただける製品が完成します",
+    "url": "https://www.ota-smile.com/servise/",
+    "pass": 1
+   },
+   {
+    "quote": "御社のオンリーワンの製品を責任をもってお届けします",
+    "url": "https://www.ota-smile.com/servise/",
+    "pass": 1
+   },
+   {
+    "quote": "製品を通して、お客様の業務発展のお役に立てる瞬間です",
+    "url": "https://www.ota-smile.com/servise/",
+    "pass": 1
+   },
+   {
+    "quote": "太田鉄工所の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2034704/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(2)",
+    "url": "https://mono.ipros.com/company/detail/2034704/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(2)",
+    "url": "https://mono.ipros.com/company/detail/2034704/catalog/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "各種樹脂・非鉄金属・アルミ・SS・ステンレスなど様々な素材に複雑で特殊な加工を行います",
+    "url": "https://www.ota-smile.com/",
+    "pass": 1
+   },
+   {
+    "quote": "難削材（鉄鋼系・非鉄鋼系）の加工が得意、樹脂の加工も行う",
+    "url": "https://www.ota-smile.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "各種金属・SKD・SKH・粉末ハイス・SKS・SNCM・チタン・ハステロイ etc.",
+    "url": "https://www.ota-smile.com/product/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の85％は1ヶの注文で、各種樹脂・非鉄金属・アルミ・SS・ステンレス、各種工具網・SKS・ダイス鋼・各種ハイス・チタン等、当社の機械で加工できるものは何でも加工しております",
+    "url": "https://www.ota-smile.com/servise/",
+    "pass": 1
+   },
+   {
+    "quote": "1個～対応可！難削材の切削加工（チタン・ニッケル合金など）",
+    "url": "https://mono.ipros.com/company/detail/2034704/category/",
+    "pass": 3
+   },
+   {
+    "quote": "材質もアルミや銅、樹脂等の柔らかいものから、",
+    "url": "https://mono.ipros.com/company/detail/2034704/category/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "単品制作を主としていますが、機械で加工できるものならなんでも挑戦しており、",
+    "url": "https://www.ota-smile.com/",
+    "pass": 1
+   },
+   {
+    "quote": "また、各種サイズのNC旋盤4台、NC複合機2台、汎用旋盤１台を持ちマシニング、NC旋盤による単品加工を主としております",
+    "url": "https://www.ota-smile.com/servise/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットや超硬、インコネル加工でお困りではないでしょうか！昭和から始めた単品加工で対応します",
+    "url": "https://mono.ipros.com/company/detail/2034704/category/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットや超硬、インコネル加工でお困りではないでしょうか",
+    "url": "https://mono.ipros.com/company/detail/2034704/category/",
+    "pass": 3
+   },
+   {
+    "quote": "昭和から始めた単品加工、令和の今、たくさんのノウハウがあります",
+    "url": "https://mono.ipros.com/company/detail/2034704/category/",
+    "pass": 3
+   },
+   {
+    "quote": "太田鉄工所は単品、小ロットの切削加工を得意としており、",
+    "url": "https://mono.ipros.com/company/detail/2034704/category/",
+    "pass": 3
+   },
+   {
+    "quote": "試作単品加工が多く、図面での打ち合わせ等が多く発生しがちですが、",
+    "url": "https://mono.ipros.com/company/detail/2034704/category/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "メーカー様による半導体調達の事情により導入が遅れています",
+    "url": "https://www.ota-smile.com/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "新5軸機・CAD・CAM導入",
+    "url": "https://www.ota-smile.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "各種金属・SKD・SKH・粉末ハイス・SKS・SNCM・チタン・ハステロイ etc.",
+    "url": "https://www.ota-smile.com/product/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAM TOP Solid （2～5軸・ターニング）",
+    "url": "https://www.ota-smile.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "＊5軸加工機（CAD・CAM対応）・3次元測定器を利用した高精度な難削材の切削加工ならお任せください！",
+    "url": "https://mono.ipros.com/company/detail/2034704/category/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "＊詳しくはお問い合わせ、またはカタログをご覧ください",
+    "url": "https://mono.ipros.com/company/detail/2034704/category/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ota-smile.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ota-smile.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ota-smile.com/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ota-smile.com/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ota-smile.com/servise/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ota-smile.com/equipment/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.ota-smile.com/assets/images/product/img-01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ota-smile.com/assets/images/product/img-02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ota-smile.com/assets/images/product/img-03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ota-smile.com/assets/images/product/img-04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ota-smile.com/assets/images/product/img-05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ota-smile.com/assets/images/product/img-06.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ota-smile.com/assets/images/product/img-07.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ota-smile.com/assets/images/product/img-08.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ota-smile.com/assets/images/product/img-09.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ota-smile.com/assets/images/product/img-10.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ota-smile.com/assets/images/product/img-11.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ota-smile.com/assets/images/product/img-12.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2034704/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2034704/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://itp.ne.jp/zenkoku/osaka/sakaishi-nakaku/naraba/genryo-zairyomeka-oroshi-hambai/hitetsukinzoku-hitetsukinzokuseihinkanremmeka/hitetsukinzokuseihinseizo-kako/kanagatabuhinseizou/270763251143940580",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://ohta-tekkou.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "太田鉄工所 楢葉工場 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/2034704/category/",
+    "https://mono.ipros.com/company/detail/2034704/catalog/",
+    "https://itp.ne.jp/zenkoku/osaka/sakaishi-nakaku/naraba/genryo-zairyomeka-oroshi-hambai/hitetsukinzoku-hitetsukinzokuseihinkanremmeka/hitetsukinzokuseihinseizo-kako/kanagatabuhinseizou/270763251143940580",
+    "https://www.ota-smile.com/product/",
+    "https://www.ota-smile.com/servise/",
+    "https://itp.ne.jp/info/270763251143940580/",
+    "https://ja.nc-net.or.jp/company/73065/product/1/class/3/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "太田鉄工所 楢葉工場 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "太田鉄工所 楢葉工場 お問い合わせ メール",
+   "results": [
+    "https://www.ota-smile.com/contact/",
+    "https://www.ota-smile.com/",
+    "https://ohta-tekkou.com/",
+    "https://ota-tekkosyo.com/contact/",
+    "https://mono.ipros.com/company/detail/2034704/",
+    "https://ohta-tekkou.com/contactus/",
+    "https://ohtatekko.co.jp/form/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 太田鉄工所 楢葉工場",
+   "results": [
+    "https://note.com/inoue_iron_works",
+    "https://note.com/ryoko_ohta",
+    "https://note.com/china_case/n/nc4dca66ae9a5",
+    "https://note.com/sankituushin/n/n681ac238935e",
+    "https://note.com/shugiken/n/n0ac83f96dcb3",
+    "https://note.com/sanyo_industry/n/necb782a39979",
+    "https://note.com/monojirei/n/nd84443578e64"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 太田鉄工所 楢葉工場",
+   "results": [
+    "https://jf.x.com/images/media-preview/2121617062561005856",
+    "https://x.com/inatyan_ohta/status/2118607100771459336",
+    "https://x.com/ohta_hazumi/status/2064135387807973710",
+    "https://x.com/ohta_hazumi",
+    "https://x.com/wishstar_Hope/status/2126255164185292852",
+    "https://help.x.com/en/using-x/create-x-account",
+    "https://x.com/sho_tada/status/1704451378759028976"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 太田鉄工所 楢葉工場",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 太田鉄工所 楢葉工場",
+   "results": [
+    "https://www.facebook.com/株太田鉄工所-108284529311269/",
+    "https://www.facebook.com/太田鉄工-490376807733702/",
+    "https://www.facebook.com/株太田鉄工所-107064101680042/",
+    "https://www.facebook.com/太田鉄工株式会社-276161092477511/",
+    "https://www.facebook.com/brewrockhill/",
+    "https://www.facebook.com/ohtawana/",
+    "https://www.facebook.com/otahanabi/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "太田鉄工所 楢葉工場 note 社長",
+   "results": [
+    "https://www.ota-smile.com/company/",
+    "https://www.ota-smile.com/",
+    "https://ohta-tekkou.com/",
+    "https://mono.ipros.com/company/detail/2034704/",
+    "https://doyukai.net/interview/1634/",
+    "https://www.ohta-works.co.jp/housin.html",
+    "https://ohta-tekkou.com/company/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "太田鉄工所 楢葉工場 X 投稿",
+   "results": [
+    "https://www.ota-smile.com/",
+    "https://x.com/inatyan_ohta/status/2118607100771459336",
+    "https://www.ota-smile.com/company/",
+    "https://ohta-tekkou.com/",
+    "https://mono.ipros.com/company/detail/2034704/",
+    "https://x.com/ta_toshiyuki/status/2127008872665846143",
+    "https://ota-tekkosyo.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部4頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部4頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部4頁・検索9回）"
+ }
+}

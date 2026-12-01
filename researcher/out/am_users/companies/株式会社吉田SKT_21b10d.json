@@ -1,0 +1,1589 @@
+{
+ "name": "株式会社吉田ＳＫＴ",
+ "aliases": [],
+ "context": "ipros_all:特注",
+ "researched_at": "2026-12-01T04:47:09.408898+00:00",
+ "official_url": "https://www.y-skt.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒451-0062　名古屋市西区花の木一丁目12番20号 TEL：052-524-5211（代表） FAX：052-524-5287",
+    "url": "https://www.y-skt.co.jp/company-outline.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "[本社] 愛知県名古屋市西区花の木一丁目12番20号 [名古屋事業所] 愛知県名古屋市港区新茶屋三丁目1238番地 [東京事業所] 東京都荒川区町屋五丁目4番6号 [横浜営業所] 神奈川県横浜市神奈川区神奈川本町3-1 弘中ビル302号 [山口事業所] 山口県美祢市大嶺町東分字池尻3058番45 [大阪営業所] 大阪府大阪市城東区成育四丁目9番14号 [広島営業所] 広島県東広島市西条町下見4343番地10 フィリア下見101号",
+    "url": "https://www.y-skt.co.jp/company-quality.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役会長",
+    "value": "吉田 由孝",
+    "url": "https://www.y-skt.co.jp/company-outline.html",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役社長",
+    "value": "垣内 和也",
+    "url": "https://www.y-skt.co.jp/company-outline.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業所 (工場)",
+    "value": "東京 / 名古屋 / 中川 / 山口",
+    "url": "https://www.y-skt.co.jp/company-outline.html",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "テフロン™（フッ素樹脂）コーティングを始めとした表面処理加工、関連材料の販売 コーティング・表面処理・関連製品一覧はこちら",
+    "url": "https://www.y-skt.co.jp/company-outline.html",
+    "pass": 1
+   },
+   {
+    "label": "事業拠点",
+    "value": "一覧はこちら",
+    "url": "https://mono.ipros.com/company/detail/1260/",
+    "pass": 3
+   }
+  ],
+  "拠点": [
+   {
+    "label": "営業所",
+    "value": "横浜 / 大阪 / 広島 / 香港",
+    "url": "https://www.y-skt.co.jp/company-outline.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "200名",
+    "url": "https://mono.ipros.com/company/detail/1260/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "生産性アップを叶えるオリジナル処理もラインナップしています",
+    "url": "https://www.y-skt.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】エラストマー製品の押出成形型の成形不良を改善",
+    "url": "https://www.y-skt.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】製品の品質安定、コストダウンを実現する電子基板用メッキ治具のコーティング",
+    "url": "https://www.y-skt.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "日刊工業新聞の“ニーズに応える注目の企業と製品”に「どうする？PFAS代替への備え」広告が掲載されました",
+    "url": "https://www.y-skt.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "吉田SKTではテフロン™フッ素樹脂コーティングをはじめ、お客様の現場のお悩みを改善するオリジナルコーティングを多数ラインナップしております",
+    "url": "https://www.y-skt.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "各種表面処理やフッ素樹脂/シリコーン製品など",
+    "url": "https://www.y-skt.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "PFASを使用せず、フッ素樹脂コーティングと同等またはそれ以上のすべり性を与え、設備部品や製品の動きをスムーズにしエネルギーロスを低減します",
+    "url": "https://www.y-skt.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "台湾のフッ素樹脂製品製造メーカーAllied社の、PFA高純度グレードを使用したチューブおよびパイプを取り扱っています",
+    "url": "https://www.y-skt.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "台湾のフッ素樹脂製品製造メーカーAllied社の、種類豊富なフッ素樹脂シートを取り扱っています",
+    "url": "https://www.y-skt.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "台湾のフッ素樹脂製品製造メーカーAllied社の、PFA高純度グレードを使用した厚肉シートおよびロッドを取り扱っています",
+    "url": "https://www.y-skt.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "台湾のフッ素樹脂製品製造メーカーAllied社の、変性PTFEで特殊成形されたパイプライナーを取り扱っています",
+    "url": "https://www.y-skt.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】エラストマー製品の押出成形型の成形不良を改善｜吉田SKT",
+    "url": "https://www.y-skt.co.jp/archives/699",
+    "pass": 1
+   },
+   {
+    "quote": "＞ 【事例】エラストマー製品の押出成形型の成形不良を改善",
+    "url": "https://www.y-skt.co.jp/archives/699",
+    "pass": 1
+   },
+   {
+    "quote": "＞【事例】エラストマー製品の押出成形型の成形不良を改善",
+    "url": "https://www.y-skt.co.jp/archives/699",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】エラストマー製品の押出成形型の成形不良を改善",
+    "url": "https://www.y-skt.co.jp/archives/699",
+    "pass": 1
+   },
+   {
+    "quote": "お客様では、新たに受注したエラストマー製品を押出成形によって生産することになり、試作生産を開始しました",
+    "url": "https://www.y-skt.co.jp/archives/699",
+    "pass": 1
+   },
+   {
+    "quote": "ところが、高温のエラストマーが金型にくっついてしまい、押し出しの際に製品不良となっていました",
+    "url": "https://www.y-skt.co.jp/archives/699",
+    "pass": 1
+   },
+   {
+    "quote": "エラストマーをスムーズに金型から押出成形するためには、型の製品面に非粘着性を与えるコーティングが必要でした",
+    "url": "https://www.y-skt.co.jp/archives/699",
+    "pass": 1
+   },
+   {
+    "quote": "試作時のコーティングで製品不良が発生する期間はわかっていましたので、それ以上の期間で使用してもコーティングの効果が続く寿命を目指して、テストを開始しました",
+    "url": "https://www.y-skt.co.jp/archives/699",
+    "pass": 1
+   },
+   {
+    "quote": "「MRSコーティング」では、目ヤニの発生は定期的にありましたが、非粘着効果が高いため金型に付着することなく製品不良を防ぐことに成功しました",
+    "url": "https://www.y-skt.co.jp/archives/699",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】樹脂製品溶着板へのフッ素コーティングの｢はがれ｣｢ふくれ｣問題を解決",
+    "url": "https://www.y-skt.co.jp/archives/699",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】製品の品質安定、コストダウンを実現する電子基板用メッキ治具のコーティング｜吉田SKT",
+    "url": "https://www.y-skt.co.jp/archives/1362",
+    "pass": 1
+   },
+   {
+    "quote": "＞ 【事例】製品の品質安定、コストダウンを実現する電子基板用メッキ治具のコーティング",
+    "url": "https://www.y-skt.co.jp/archives/1362",
+    "pass": 1
+   },
+   {
+    "quote": "＞【事例】製品の品質安定、コストダウンを実現する電子基板用メッキ治具のコーティング",
+    "url": "https://www.y-skt.co.jp/archives/1362",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】製品の品質安定、コストダウンを実現する電子基板用メッキ治具のコーティング",
+    "url": "https://www.y-skt.co.jp/archives/1362",
+    "pass": 1
+   },
+   {
+    "quote": "メッキのしくみは、製品をメッキ液槽に入れ電気を通し、その反応を利用して製品にメッキ剤となる金属を付着させ、被膜とします",
+    "url": "https://www.y-skt.co.jp/archives/1362",
+    "pass": 1
+   },
+   {
+    "quote": "このとき、製品に付随する治具にまでメッキされることは望ましくないため、治具には絶縁性を持たせる目的で塩ビコーティングを加工されていました",
+    "url": "https://www.y-skt.co.jp/archives/1362",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】樹脂製品溶着板へのフッ素コーティングの｢はがれ｣｢ふくれ｣問題を解決",
+    "url": "https://www.y-skt.co.jp/archives/1362",
+    "pass": 1
+   },
+   {
+    "quote": "開発品・新製品情報 | コーティングマガジン | 吉田SKT",
+    "url": "https://www.y-skt.co.jp/magazine/category/product/",
+    "pass": 1
+   },
+   {
+    "quote": "【新製品】食品衛生法PL制度適合のMRSコーティング新登場！粘着物への離型性と安全性を両立",
+    "url": "https://www.y-skt.co.jp/magazine/category/product/",
+    "pass": 1
+   },
+   {
+    "quote": "【新製品】ゴム用低摩擦コーティングGLCシリーズのご紹介",
+    "url": "https://www.y-skt.co.jp/magazine/category/product/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の技術とは、表面処理のもつ科学的･物理的な性能を、お客様の目指す生産ラインの実現や効率化、製品革新といった実用レベルのメリットへと、お客様といっしょに進化させること",
+    "url": "https://www.y-skt.co.jp/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】製品の品質安定、コストダウンを実現する電子基板用メッキ治具のコーティング",
+    "url": "https://www.y-skt.co.jp/pickup",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】エラストマー製品の押出成形型の成形不良を改善",
+    "url": "https://www.y-skt.co.jp/pickup",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】樹脂製品溶着板へのフッ素コーティングの｢はがれ｣｢ふくれ｣問題を解決",
+    "url": "https://www.y-skt.co.jp/pickup",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】ゴム製品の打ち抜き刃への付着を解決した薄膜・非粘着コーティング",
+    "url": "https://www.y-skt.co.jp/pickup",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】ホットメルト接着剤を塗布した製品の搬送で、ロール巻き込みを防止",
+    "url": "https://www.y-skt.co.jp/pickup",
+    "pass": 1
+   },
+   {
+    "quote": "各種表面処理やフッ素樹脂/シリコーン製品など",
+    "url": "https://www.y-skt.co.jp/company-outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "コーティング・表面処理・関連製品一覧はこちら",
+    "url": "https://www.y-skt.co.jp/company-outline.html",
+    "pass": 1
+   },
+   {
+    "quote": "企業活動及び製品による環境負担を低減し、豊かで明るい地球と住みやすい地域社会の実現を目指すことを目的として、下記の基本方針を定めます",
+    "url": "https://www.y-skt.co.jp/company-environment.html",
+    "pass": 1
+   },
+   {
+    "quote": "企業活動および当社の製品が環境に与える影響を考慮し、次にあげる項目をテーマとし、環境管理活動を推進します",
+    "url": "https://www.y-skt.co.jp/company-environment.html",
+    "pass": 1
+   },
+   {
+    "quote": "仮に代替品の開発が可能であるとしても、数年から数十年かかるため、フッ素樹脂の廃止は、イノベーション、製品および産業に大きな影響を与える可能性があります",
+    "url": "https://www.y-skt.co.jp/company-pfas.html",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素樹脂・製品・コーティングの有用性・重要性",
+    "url": "https://www.y-skt.co.jp/company-pfas.html",
+    "pass": 1
+   },
+   {
+    "quote": "被害状況の把握に努め製品供給の継続、又は早期再開を通じてお客様への影響を最小限に抑えることで危機を乗り越えサプライチェーンを維持します",
+    "url": "https://www.y-skt.co.jp/company-bousai.html",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】ゴム製品の打ち抜き刃への付着を解決した薄膜・非粘着コーティング",
+    "url": "https://www.y-skt.co.jp/products-mrs.html",
+    "pass": 1
+   },
+   {
+    "quote": "高い潤滑性能により、設備部品や製品の動きをスムーズにし、エネルギーロスを低減、生産効率を改善します",
+    "url": "https://www.y-skt.co.jp/products-fflc.html",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】樹脂製品溶着板へのフッ素コーティングの｢はがれ｣｢ふくれ｣問題を解決｜吉田SKT",
+    "url": "https://www.y-skt.co.jp/archives/546",
+    "pass": 1
+   },
+   {
+    "quote": "＞ 【事例】樹脂製品溶着板へのフッ素コーティングの｢はがれ｣｢ふくれ｣問題を解決",
+    "url": "https://www.y-skt.co.jp/archives/546",
+    "pass": 1
+   },
+   {
+    "quote": "＞【事例】樹脂製品溶着板へのフッ素コーティングの｢はがれ｣｢ふくれ｣問題を解決",
+    "url": "https://www.y-skt.co.jp/archives/546",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】樹脂製品溶着板へのフッ素コーティングの｢はがれ｣｢ふくれ｣問題を解決",
+    "url": "https://www.y-skt.co.jp/archives/546",
+    "pass": 1
+   },
+   {
+    "quote": "シリーズのうち、代表的なラインナップの物性を下表にてご紹介します",
+    "url": "https://www.y-skt.co.jp/magazine/product/safelon-lf/",
+    "pass": 1
+   },
+   {
+    "quote": "シリーズなど、帯電防止フッ素樹脂コーティングでもお客様のご要望に沿える製品の開発に力をいれております",
+    "url": "https://www.y-skt.co.jp/magazine/product/safelon-lf/",
+    "pass": 1
+   },
+   {
+    "quote": "「実験が何よりも好き」という探求心を武器に、日々新たな技術や製品の可能性を追求している",
+    "url": "https://www.y-skt.co.jp/magazine/product/safelon-lf/",
+    "pass": 1
+   },
+   {
+    "quote": "【新製品】食品衛生法PL制度適合のMRSコーティング新登場！粘着物への離型性と安全性を両立 | コーティングマガジン | 吉田SKT",
+    "url": "https://www.y-skt.co.jp/magazine/product/mrs-plcompliant/",
+    "pass": 1
+   },
+   {
+    "quote": "【新製品】食品衛生法PL制度適合のMRSコーティング新登場！粘着物への離型性と安全性を両立",
+    "url": "https://www.y-skt.co.jp/magazine/product/mrs-plcompliant/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに2024年にはPFASフリーコーティングを開発するなど、次世代製品の開発にも注力",
+    "url": "https://pr.mono.ipros.com/y-skt/product/detail/2001656738/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (635)",
+    "url": "https://pr.mono.ipros.com/y-skt/product/detail/2001656738/",
+    "pass": 3
+   },
+   {
+    "quote": "当社の技術とは、表面処理のもつ科学的・物理的な性能を、お客様の目指す生産ラインの実現や効率化、製品革新といった実用レベルのメリットへと、お客様といっしょに進化させること",
+    "url": "https://job.mynavi.jp/27/pc/search/corp283583/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "※製品を製造販売するのではなく、当社が持つ多様な技術により、お客様の課題を解決します",
+    "url": "https://job.mynavi.jp/27/pc/search/corp283583/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "■塗装の際に製品を保持する治具への塗料付着を防止し、清掃時間を短縮",
+    "url": "https://job.mynavi.jp/27/pc/search/corp283583/outline.html",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "吉田SKT｜テフロンTMフッ素樹脂コーティングと表面処理の開発提案メーカー",
+    "url": "https://www.y-skt.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "非粘着性、すべり性、耐薬品性、耐熱･耐寒性、電気特性などの優れた特性を備えたフッ素樹脂を、目的に合った最適な設計でコーティングします",
+    "url": "https://www.y-skt.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "比重とは？密度との違い・計算方法・金属・樹脂・液体の比重一覧",
+    "url": "https://www.y-skt.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "融点とは？金属・樹脂の融点一覧と耐熱温度・Tgとの違い",
+    "url": "https://www.y-skt.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンとは？特徴・種類・用途と加工の注意点、チタンコーティングとの違いを解説",
+    "url": "https://www.y-skt.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "吉田SKTではテフロン™フッ素樹脂コーティングをはじめ、お客様の現場のお悩みを改善するオリジナルコーティングを多数ラインナップしております",
+    "url": "https://www.y-skt.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、フッ素樹脂やシリコーン製のシートやパイプ、チューブも取り扱っております",
+    "url": "https://www.y-skt.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "各種表面処理やフッ素樹脂/シリコーン製品など",
+    "url": "https://www.y-skt.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素樹脂コーティング（テフロン™コーティング)",
+    "url": "https://www.y-skt.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "非粘着性、すべり性、耐薬品性、耐熱･耐寒性、電気特性などの優れた特性を備えたフッ素樹脂を、目的に合った最適な設計でコーティングします",
+    "url": "https://www.y-skt.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素樹脂に、金属やセラミックスなど強度の高い無機材料を組み合わせて加工処理する、複合有機系コーティングです",
+    "url": "https://www.y-skt.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックコーティング（SGNコーティング）",
+    "url": "https://www.y-skt.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "耐熱性や硬度に優れたセラミックと有機系材料の複合コーティングです",
+    "url": "https://www.y-skt.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "PFASを使用せず、フッ素樹脂コーティングと同等またはそれ以上のすべり性を与え、設備部品や製品の動きをスムーズにしエネルギーロスを低減します",
+    "url": "https://www.y-skt.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素樹脂の優れた特性を損なうことなく、帯電しにくい性質を付加したコーティングです",
+    "url": "https://www.y-skt.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "溶融樹脂への離型性に優れ、高温での使用においても離型効果と塗膜硬度を維持するフッ素系コーティングです",
+    "url": "https://www.y-skt.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "台湾のフッ素樹脂製品製造メーカーAllied社の、PFA高純度グレードを使用したチューブおよびパイプを取り扱っています",
+    "url": "https://www.y-skt.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "台湾のフッ素樹脂製品製造メーカーAllied社の、種類豊富なフッ素樹脂シートを取り扱っています",
+    "url": "https://www.y-skt.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "台湾のフッ素樹脂製品製造メーカーAllied社の、PFA高純度グレードを使用した厚肉シートおよびロッドを取り扱っています",
+    "url": "https://www.y-skt.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "台湾のフッ素樹脂製品製造メーカーAllied社の、変性PTFEで特殊成形されたパイプライナーを取り扱っています",
+    "url": "https://www.y-skt.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素樹脂ｺｰﾃｨﾝｸﾞを施したコンベアベルトです｡すべりが良く､蛇行や騒音も抑えられます｡",
+    "url": "https://www.y-skt.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "ロールやパイプ、棒状の物に、フッ素樹脂をお客様の手で被覆させることができる商品です",
+    "url": "https://www.y-skt.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "私たち吉田SKTは、表面処理、テフロン™フッ素樹脂コーティングの専門メーカーとして、多様な材料・加工技術から、ものづくりを変え収益性アップを最大化するコーティングならびにお客様満足度の高い問題解決をご提供してまいります",
+    "url": "https://www.y-skt.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素樹脂コーティング(テフロン™コーティング)",
+    "url": "https://www.y-skt.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックコーティング(SGNコーティング)",
+    "url": "https://www.y-skt.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "名古屋市西区押切町にて日本では新しく、ふっ素樹脂塗装工場を開設",
+    "url": "https://www.y-skt.co.jp/company-history.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京工場及び松本工場は、ふっ素樹脂塗装及びグリットブラスト加工に転業",
+    "url": "https://www.y-skt.co.jp/company-history.html",
+    "pass": 1
+   },
+   {
+    "quote": "テフロン™フッ素樹脂コーティング、表面処理で生産設備の効率をアップ",
+    "url": "https://www.y-skt.co.jp/archives/699",
+    "pass": 1
+   },
+   {
+    "quote": "解決方法：溶融樹脂に対する離型性が高く、長く使用しても効果が続くコーティングを提案",
+    "url": "https://www.y-skt.co.jp/archives/699",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、試作が終わり量産化の段階になると、生産中に溶融樹脂のカスである目ヤニが発生",
+    "url": "https://www.y-skt.co.jp/archives/699",
+    "pass": 1
+   },
+   {
+    "quote": "高温で押し出されるエラストマーは、付着性が高く、フッ素樹脂の非粘着性でも付着が防ぎきれないことがわかりました",
+    "url": "https://www.y-skt.co.jp/archives/699",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】搬送シュートへの樹脂ボトル張りつき防止でメンテ減、無人化実現",
+    "url": "https://www.y-skt.co.jp/archives/699",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】樹脂製品溶着板へのフッ素コーティングの｢はがれ｣｢ふくれ｣問題を解決",
+    "url": "https://www.y-skt.co.jp/archives/699",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】包装袋の溶着に使うヒーターブロックへの樹脂付着を防ぎ、耐用期間も延ばす表面処理",
+    "url": "https://www.y-skt.co.jp/archives/699",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素樹脂コーティング(テフロン™コーティング)",
+    "url": "https://www.y-skt.co.jp/archives/699",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックコーティング(SGNコーティング)",
+    "url": "https://www.y-skt.co.jp/archives/699",
+    "pass": 1
+   },
+   {
+    "quote": "テフロン™フッ素樹脂コーティング、表面処理で生産設備の効率をアップ",
+    "url": "https://www.y-skt.co.jp/archives/1362",
+    "pass": 1
+   },
+   {
+    "quote": "解決方法：厚膜のフッ素樹脂コーティングにより長寿命化、メッキの持ち出しを軽減",
+    "url": "https://www.y-skt.co.jp/archives/1362",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素樹脂コーティングのなかでもPFAコーティングは耐薬品性が高く、メッキ治具への採用実績もあります",
+    "url": "https://www.y-skt.co.jp/archives/1362",
+    "pass": 1
+   },
+   {
+    "quote": "吉田SKTでは、一般的なPFAコーティングに比べて加工性に優れ、厚膜加工が可能なフッ素樹脂コーティングをご提案",
+    "url": "https://www.y-skt.co.jp/archives/1362",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】包装袋の溶着に使うヒーターブロックへの樹脂付着を防ぎ、耐用期間も延ばす表面処理",
+    "url": "https://www.y-skt.co.jp/archives/1362",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】樹脂製品溶着板へのフッ素コーティングの｢はがれ｣｢ふくれ｣問題を解決",
+    "url": "https://www.y-skt.co.jp/archives/1362",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素樹脂コーティング(テフロン™コーティング)",
+    "url": "https://www.y-skt.co.jp/archives/1362",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックコーティング(SGNコーティング)",
+    "url": "https://www.y-skt.co.jp/archives/1362",
+    "pass": 1
+   },
+   {
+    "quote": "【開発品】凸面化技術で進化したフッ素樹脂コーティング ―TPコーティングのご紹介",
+    "url": "https://www.y-skt.co.jp/magazine/category/product/",
+    "pass": 1
+   },
+   {
+    "quote": "【新開発】離型性を向上させ、耐久性も抜群！CAS（セラミックアロイシステム）コーティング技術のご紹介",
+    "url": "https://www.y-skt.co.jp/magazine/category/product/",
+    "pass": 1
+   },
+   {
+    "quote": "【開発品】薄膜フッ素樹脂コーティング 10under のご紹介",
+    "url": "https://www.y-skt.co.jp/magazine/category/product/",
+    "pass": 1
+   },
+   {
+    "quote": "【新開発】表面処理CHC（セラミックハードコート）のご紹介",
+    "url": "https://www.y-skt.co.jp/magazine/category/product/",
+    "pass": 1
+   },
+   {
+    "quote": "の作業が必要な場合は、できるだけ柔らかい材質の",
+    "url": "https://www.y-skt.co.jp/products-note.html",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素樹脂コーティング(テフロン™コーティング)",
+    "url": "https://www.y-skt.co.jp/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックコーティング(SGNコーティング)",
+    "url": "https://www.y-skt.co.jp/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "溶融した樹脂シートとコーティング面の剥離力を測定し、コーティングへのはがれ具合を確認できます",
+    "url": "https://www.y-skt.co.jp/measure.html",
+    "pass": 1
+   },
+   {
+    "quote": "──溶融樹脂シート離型・剥離力からわかること──",
+    "url": "https://www.y-skt.co.jp/measure.html",
+    "pass": 1
+   },
+   {
+    "quote": "熱溶融のシーラーやヒータープレートなどの樹脂を溶着させる作業で樹脂の付着防止性を良くしたい、ヒーター温度をもっと高くしたいなどの場合、希望温度で剥離力を測定することで最適なコーティングを選択できます",
+    "url": "https://www.y-skt.co.jp/measure.html",
+    "pass": 1
+   },
+   {
+    "quote": "溶融した樹脂ペレットとコーティング面の離型力を測定し、コーティングへのはがれ具合を確認できます",
+    "url": "https://www.y-skt.co.jp/measure.html",
+    "pass": 1
+   },
+   {
+    "quote": "──溶融樹脂ペレット離型力からわかること──",
+    "url": "https://www.y-skt.co.jp/measure.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様がお使いのペレットで成形温度条件での離型性を確認することにより、樹脂の種類、添加材の種類、溶融温度、金型取り出し温度など複雑な成形条件での最適なコーティングを選択できます",
+    "url": "https://www.y-skt.co.jp/measure.html",
+    "pass": 1
+   },
+   {
+    "quote": "コーティングやフッ素樹脂コーティングの機能である「非粘着・離型性、摺動･滑り性、防錆･耐食性、電気特性、耐熱･耐寒性、耐摩耗性」はもちろんのこと、その機能をさらに追求したオリジナル表面処理もご選択いただけます",
+    "url": "https://www.y-skt.co.jp/products-ability.html",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素樹脂コーティング(テフロン™コーティング)",
+    "url": "https://www.y-skt.co.jp/products-ability.html",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックコーティング(SGNコーティング)",
+    "url": "https://www.y-skt.co.jp/products-ability.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "【事例】製品の品質安定、コストダウンを実現する電子基板用メッキ治具のコーティング",
+    "url": "https://www.y-skt.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ところが、高温のエラストマーが金型にくっついてしまい、押し出しの際に製品不良となっていました",
+    "url": "https://www.y-skt.co.jp/archives/699",
+    "pass": 1
+   },
+   {
+    "quote": "エラストマーをスムーズに金型から押出成形するためには、型の製品面に非粘着性を与えるコーティングが必要でした",
+    "url": "https://www.y-skt.co.jp/archives/699",
+    "pass": 1
+   },
+   {
+    "quote": "「MRSコーティング」では、目ヤニの発生は定期的にありましたが、非粘着効果が高いため金型に付着することなく製品不良を防ぐことに成功しました",
+    "url": "https://www.y-skt.co.jp/archives/699",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】交換頻度とコストを大幅削減！ホース成形治具の非粘着コーティングの寿命を3倍に向上",
+    "url": "https://www.y-skt.co.jp/archives/699",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】製品の品質安定、コストダウンを実現する電子基板用メッキ治具のコーティング｜吉田SKT",
+    "url": "https://www.y-skt.co.jp/archives/1362",
+    "pass": 1
+   },
+   {
+    "quote": "＞ 【事例】製品の品質安定、コストダウンを実現する電子基板用メッキ治具のコーティング",
+    "url": "https://www.y-skt.co.jp/archives/1362",
+    "pass": 1
+   },
+   {
+    "quote": "＞【事例】製品の品質安定、コストダウンを実現する電子基板用メッキ治具のコーティング",
+    "url": "https://www.y-skt.co.jp/archives/1362",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】製品の品質安定、コストダウンを実現する電子基板用メッキ治具のコーティング",
+    "url": "https://www.y-skt.co.jp/archives/1362",
+    "pass": 1
+   },
+   {
+    "quote": "電子基板用メッキ治具とは、おもにメッキ液槽のなかで基板を固定したり、レールで搬送したりするための部材のことです",
+    "url": "https://www.y-skt.co.jp/archives/1362",
+    "pass": 1
+   },
+   {
+    "quote": "このとき、製品に付随する治具にまでメッキされることは望ましくないため、治具には絶縁性を持たせる目的で塩ビコーティングを加工されていました",
+    "url": "https://www.y-skt.co.jp/archives/1362",
+    "pass": 1
+   },
+   {
+    "quote": "またこの塩ビコーティングには、撥水性によってメッキ液を弾き、治具から次工程にメッキ液が持ち出されるのを防ぐ効果もありました",
+    "url": "https://www.y-skt.co.jp/archives/1362",
+    "pass": 1
+   },
+   {
+    "quote": "さらに治具と被膜が密着していないため、温度サイクルで膨張収縮を繰り返すことでクラックが発生、隙間にメッキ液が入り込んでしまいます",
+    "url": "https://www.y-skt.co.jp/archives/1362",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素樹脂コーティングのなかでもPFAコーティングは耐薬品性が高く、メッキ治具への採用実績もあります",
+    "url": "https://www.y-skt.co.jp/archives/1362",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】交換頻度とコストを大幅削減！ホース成形治具の非粘着コーティングの寿命を3倍に向上",
+    "url": "https://www.y-skt.co.jp/archives/1362",
+    "pass": 1
+   },
+   {
+    "quote": "お客様がお使いのペレットで成形温度条件での離型性を確認することにより、樹脂の種類、添加材の種類、溶融温度、金型取り出し温度など複雑な成形条件での最適なコーティングを選択できます",
+    "url": "https://www.y-skt.co.jp/measure.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品、半導体･電子、化学工業、医療、食品、一般工業分野といった生産分野の違いから、よく選ばれている表面処理を探していただけます",
+    "url": "https://www.y-skt.co.jp/products-field.html",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】交換頻度とコストを大幅削減！ホース成形治具の非粘着コーティングの寿命を3倍に向上",
+    "url": "https://www.y-skt.co.jp/pickup",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】自動車モーター部品製造における金型表面処理の耐久性を2倍に向上",
+    "url": "https://www.y-skt.co.jp/pickup",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】製品の品質安定、コストダウンを実現する電子基板用メッキ治具のコーティング",
+    "url": "https://www.y-skt.co.jp/pickup",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】真空成形金型の離型性とエアー抜け不良を解決する表面処理",
+    "url": "https://www.y-skt.co.jp/pickup",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】航空機部品の成形工程でシリコーンフリーによるエポキシ接着剤の付着防止",
+    "url": "https://www.y-skt.co.jp/pickup",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】ラベル糊面の台へのくっつきを解消 、ロボットで吸着・搬送が可能に",
+    "url": "https://www.y-skt.co.jp/pickup",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】ペットボトルのブロー成形で使われる金型内面への離型コーティング",
+    "url": "https://www.y-skt.co.jp/pickup",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】樹脂の熱溶着工程でアイロン治具と樹脂の貼りつきを防止",
+    "url": "https://www.y-skt.co.jp/pickup",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】加飾シート転写時の金型への貼りつきを解消",
+    "url": "https://www.y-skt.co.jp/pickup",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】電子部品の電気メッキ工程で治具へのメッキ付着を防止",
+    "url": "https://www.y-skt.co.jp/pickup",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】自動車部品の塗装ラインで、マスキング治具の洗浄作業を軽減",
+    "url": "https://www.y-skt.co.jp/pickup",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】搬送治具のすべりを良くし､カメラセンサー視認性も確保",
+    "url": "https://www.y-skt.co.jp/pickup",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素樹脂が規制されることで、EU圏では自動車、半導体、化学工業、航空宇宙、医療医薬などさまざまな業界で使用できなくなります",
+    "url": "https://www.y-skt.co.jp/company-pfas.html",
+    "pass": 1
+   },
+   {
+    "quote": "攪拌機／遠心分離機／ヒートシーラ／成形用金型／ロール類など",
+    "url": "https://www.y-skt.co.jp/products-husso.html",
+    "pass": 1
+   },
+   {
+    "quote": "めっき治具関係／はんだ治具／半導体製造ライン等など",
+    "url": "https://www.y-skt.co.jp/products-husso.html",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】電子部品の電気メッキ工程で治具へのメッキ付着を防止",
+    "url": "https://www.y-skt.co.jp/products-husso.html",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】自動車部品の塗装ラインで、マスキング治具の洗浄作業を軽減",
+    "url": "https://www.y-skt.co.jp/products-husso.html",
+    "pass": 1
+   },
+   {
+    "quote": "【事例】自動車モーター部品製造における金型表面処理の耐久性を2倍に向上",
+    "url": "https://www.y-skt.co.jp/archives/546",
+    "pass": 1
+   },
+   {
+    "quote": "半導体装置に使用される薄肉のアルミ部品へ帯電防止コーティングをしたいとご相談をいただきました",
+    "url": "https://www.y-skt.co.jp/magazine/product/safelon-lf/",
+    "pass": 1
+   },
+   {
+    "quote": "新分野の表面処理 ロボットの導入 ・ CFRPの活用に！",
+    "url": "https://pr.mono.ipros.com/y-skt/product/detail/2001656738/",
+    "pass": 3
+   },
+   {
+    "quote": "医療機器・医薬品製造装置部品のコーティング受託",
+    "url": "https://pr.mono.ipros.com/y-skt/product/detail/2001656738/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車から医療、航空宇宙まで、2,000社を超えるお客様の製造革新をサポートしています",
+    "url": "https://pr.mono.ipros.com/y-skt/product/detail/2001656738/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車や半導体など、日本のモノづくりを支えている",
+    "url": "https://job.mynavi.jp/27/pc/search/corp283583/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "最近では純粋性の高さが着目され、多くの半導体メーカーと取引しています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp283583/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "■自動車の加飾転写シートを金型で型抜きする際の、金型への貼りつきを解消",
+    "url": "https://job.mynavi.jp/27/pc/search/corp283583/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "■塗装の際に製品を保持する治具への塗料付着を防止し、清掃時間を短縮",
+    "url": "https://job.mynavi.jp/27/pc/search/corp283583/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "現場OJT、ロボット操作研修、塗装研修、ビジネスマナー研修",
+    "url": "https://job.mynavi.jp/27/pc/search/corp283583/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "自動車から医療、航空宇宙まで、2,000社を超えるお客様の製造革新をサポートしています",
+    "url": "https://mono.ipros.com/company/detail/1260/",
+    "pass": 3
+   },
+   {
+    "quote": "【半導体製造向け】フッ素樹脂コーティング受託サービス",
+    "url": "https://mono.ipros.com/company/detail/1260/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "メールアドレス（半角英数）の入力は必須です",
+    "url": "https://www.y-skt.co.jp/dl-corporateguide.html",
+    "pass": 1
+   },
+   {
+    "quote": "A.(1)お問い合わせ(TEL:052-524-5211/Webフォーム)→(2)使用環境・課題のヒアリング→(3)仕様・お見積りのご提案→(4)基材お預かり→(5)加工(下地処理→塗装→焼成)→(6)検査(外観・膜厚・ピンホール等)→(7)納品",
+    "url": "https://pr.mono.ipros.com/y-skt/product/detail/2001656738/",
+    "pass": 3
+   },
+   {
+    "quote": "メーカーの対応が遅い場合、メトリーがお客様に代わって催促のメール・電話を実施します",
+    "url": "https://metoree.com/companies/3661/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様にメーカーからメールにて回答が届き、お客様とメーカーで直接やり取りを行います",
+    "url": "https://metoree.com/companies/3661/",
+    "pass": 3
+   },
+   {
+    "quote": "あらかじめ「@aichi-biz.com」からのメールを受信できるように設定をお願いいたします",
+    "url": "https://www.aichi-biz.com/search/companies/186/inquiry/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "お客様では、新たに受注したエラストマー製品を押出成形によって生産することになり、試作生産を開始しました",
+    "url": "https://www.y-skt.co.jp/archives/699",
+    "pass": 1
+   },
+   {
+    "quote": "試作品の生産は成功し、いったんは「バイコート",
+    "url": "https://www.y-skt.co.jp/archives/699",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、試作が終わり量産化の段階になると、生産中に溶融樹脂のカスである目ヤニが発生",
+    "url": "https://www.y-skt.co.jp/archives/699",
+    "pass": 1
+   },
+   {
+    "quote": "試作時のコーティングで製品不良が発生する期間はわかっていましたので、それ以上の期間で使用してもコーティングの効果が続く寿命を目指して、テストを開始しました",
+    "url": "https://www.y-skt.co.jp/archives/699",
+    "pass": 1
+   },
+   {
+    "quote": "また、効果も半年ほど持続し、試作時のコーティングの約6倍の寿命を実現しました",
+    "url": "https://www.y-skt.co.jp/archives/699",
+    "pass": 1
+   },
+   {
+    "quote": "テスト、実機での試作にて帯電防止性能の付与、ひずみ問題の解決が確認できたため、ご採用いただきました",
+    "url": "https://www.y-skt.co.jp/magazine/product/safelon-lf/",
+    "pass": 1
+   },
+   {
+    "quote": "試作1個・小ロットからのフッ素樹脂コーティング受託 | 吉田ＳＫＴ - Powered by イプロスものづくり",
+    "url": "https://pr.mono.ipros.com/y-skt/product/detail/2001656738/",
+    "pass": 3
+   },
+   {
+    "quote": "試作1個・小ロットからのフッ素樹脂コーティング受託",
+    "url": "https://pr.mono.ipros.com/y-skt/product/detail/2001656738/",
+    "pass": 3
+   },
+   {
+    "quote": "試作から量産まで全国3工場体制",
+    "url": "https://pr.mono.ipros.com/y-skt/product/detail/2001656738/",
+    "pass": 3
+   },
+   {
+    "quote": "「1個だけコーティングを頼めるのか」「まず試作で効果を確かめたい」——",
+    "url": "https://pr.mono.ipros.com/y-skt/product/detail/2001656738/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社吉田SKTは、試作1個・小ロットからのフッ素樹脂コーティング受託に対応しています",
+    "url": "https://pr.mono.ipros.com/y-skt/product/detail/2001656738/",
+    "pass": 3
+   },
+   {
+    "quote": "試作で効果を確認してから量産へ進められます",
+    "url": "https://pr.mono.ipros.com/y-skt/product/detail/2001656738/",
+    "pass": 3
+   },
+   {
+    "quote": "試作品・開発品の機能評価/工場に1台しかない設備部品の改善/既存設備の部分的なコーティング更新/量産前のテスト加工 など",
+    "url": "https://pr.mono.ipros.com/y-skt/product/detail/2001656738/",
+    "pass": 3
+   },
+   {
+    "quote": "名古屋・東京・山口の3拠点体制で、量産から特注品まで柔軟に対応",
+    "url": "https://pr.mono.ipros.com/y-skt/product/detail/2001656738/",
+    "pass": 3
+   },
+   {
+    "quote": "名古屋・東京・山口の3拠点体制で、量産から特注品まで柔軟に対応",
+    "url": "https://mono.ipros.com/company/detail/1260/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "処理・ 製品 をさがす｜ 吉田SKT — 処理・ 製品 をさがす｜ 吉田SKT 吉田SKT https://www.y-skt.co.jp > products",
+    "url": "https://www.y-skt.co.jp/products.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 吉田SKT — 会社概要 - 吉田SKT 吉田SKT https://www.y-skt.co.jp > company-outline",
+    "url": "https://www.y-skt.co.jp/company-outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 吉田SKT のカタログ・ 会社概要 ・製品情報 | Metoree — 株式会社 吉田SKT のカタログ・ 会社概要 ・製品情報 | Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/3661/",
+    "pass": 3
+   },
+   {
+    "quote": "吉田SKT | 企業 情報 | イプロスものづくり — 吉田SKT | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/1260/",
+    "pass": 3
+   },
+   {
+    "quote": "事業 者の紹介・株式 会社吉田SKT 山口 事業 所 - 山口県 — 事業 者の紹介・株式 会社吉田SKT 山口 事業 所 - 山口県 山口県ホームページ トップページ https://www.pref.yamaguchi.lg.jp > soshiki",
+    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/37/224722.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ ｜ 吉田SKT — お問い合わせ ｜ 吉田SKT 吉田SKT https://www.y-skt.co.jp > contact",
+    "url": "https://www.y-skt.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 吉田SKT - 愛知ビジネスポータルサイト「いざ検索!」 — 株式会社 吉田SKT - 愛知ビジネスポータルサイト「いざ検索!」 いざ検索 https://www.aichi-biz.com > search > companies > inquiry",
+    "url": "https://www.aichi-biz.com/search/companies/186/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "吉田SKT | 企業情報 | イプロスものづくり — 吉田SKT | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/1260/",
+    "pass": 3
+   },
+   {
+    "quote": "「 吉田SKT 」の代理店5社 注目ランキング【2026年】 - Metoree — 「 吉田SKT 」の代理店5社 注目ランキング【2026年】 - Metoree Metoree https://metoree.com > 会社一覧 > 株式会社吉田SKT",
+    "url": "https://metoree.com/companies/3661/distributors/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "吉田SKT 【公式】 (@yoshida_skt) / X 吉田SKT 【公式】 (@yoshida_skt) / X X https://x.com > yoshida_skt",
+    "url": "https://x.com/yoshida_skt",
+    "pass": 3
+   },
+   {
+    "quote": "吉田SKT 【公式】 on X 吉田SKT 【公式】 on X X https://x.com > @yoshida_skt",
+    "url": "https://x.com/yoshida_skt/status/1909027082992300222",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "田畑 毅 - 吉田SKT - なし | LinkedIn 田畑 毅 - 吉田SKT - なし | LinkedIn LinkedIn https://jp.linkedin.com > 毅-田畑-0ab220147",
+    "url": "https://jp.linkedin.com/in/%E6%AF%85-%E7%94%B0%E7%95%91-0ab220147",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "吉田SKT | Nagoya-shi Aichi - Facebook 吉田SKT | Nagoya-shi Aichi - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/p/%E5%90%89%E7%94%B0SKT-100092357001694/",
+    "pass": 3
+   },
+   {
+    "quote": "（株） 吉田SKT に会社見学に行きました   留学生たちにとても ... （株） 吉田SKT に会社見学に行きました   留学生たちにとても ... Facebook https://www.facebook.com > ishGLOBALAICHI > posts",
+    "url": "https://www.facebook.com/ishGLOBALAICHI/posts/%E6%A0%AA%E5%90%89%E7%94%B0skt%E3%81%AB%E4%BC%9A%E7%A4%BE%E8%A6%8B%E5%AD%A6%E3%81%AB%E8%A1%8C%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E7%95%99%E5%AD%A6%E7%94%9F%E3%81%9F%E3%81%A1%E3%81%AB%E3%81%A8%E3%81%A6%E3%82%82%E3%81%84%E3%81%84%E7%B5%8C%E9%A8%93%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%E3%82%8F%E3%81%8B%E3%82%8A%E3%82%84%E3%81%99%E3%81%8F%E4%B8%81%E5%AF%A7%E3%81%AB%E8%AA%AC%E6%98%8E%E3%81%97%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%A6%E4%BC%9A%E7%A4%BE%E3%81%B8%E3%81%AE%E7%90%86%E8%A7%A3%E4%BB%95%E4%BA%8B%E3%81%AE%E5%86%85%E5%AE%B9%E3%82%92%E6%B7%B1%E3%82%81%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8C%E3%81%A7%E3%81%8D%E3%81%A8%E3%81%A6%E3%82%82%E9%AD%85%E5%8A%9B%E7%9A%84/960018968027844/",
+    "pass": 3
+   },
+   {
+    "quote": "テフロンコーティングってどうやって塗装して ... - Facebook テフロンコーティングってどうやって塗装して ... - Facebook Facebook https://www.facebook.com > ... > 吉田SKT > Videos",
+    "url": "https://www.facebook.com/100092357001694/videos/%E3%83%86%E3%83%95%E3%83%AD%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%A3%E3%81%A6%E3%81%A9%E3%81%86%E3%82%84%E3%81%A3%E3%81%A6%E5%A1%97%E8%A3%85%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%81%AE%E3%81%A8%E3%82%88%E3%81%8F%E8%81%9E%E3%81%8B%E3%82%8C%E3%81%BE%E3%81%99%E5%BC%8A%E7%A4%BE%E3%81%A7%E3%81%AF%E5%A4%9A%E3%81%8F%E3%81%8C%E5%90%B9%E3%81%8D%E4%BB%98%E3%81%91%E5%A1%97%E8%A3%85%E3%82%92%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E5%93%81%E7%89%A9%E3%81%AE%E7%BD%AE%E3%81%8D%E6%96%B9%E3%81%B2%E3%81%A8%E3%81%A4%E3%81%A8%E3%81%A3%E3%81%A6%E3%82%82%E4%BD%9C%E6%A5%AD%E5%8A%B9%E7%8E%87%E3%81%AA%E3%81%A9%E5%A4%89%E3%82%8F%E3%81%A3%E3%81%A6%E3%81%8F%E3%82%8B%E3%81%AE%E3%81%A7%E7%8F%BE/1061041581930044/",
+    "pass": 3
+   },
+   {
+    "quote": "年に一度の #いい樹脂の日 ↑これがやりたかったけど、超絶 ... 年に一度の #いい樹脂の日 ↑これがやりたかったけど、超絶 ... Facebook https://www.facebook.com > ... > 吉田SKT > Videos",
+    "url": "https://www.facebook.com/100092357001694/videos/%E6%98%A8%E6%97%A5%E3%81%AF%E5%B9%B4%E3%81%AB%E4%B8%80%E5%BA%A6%E3%81%AE%E3%81%84%E3%81%84%E6%A8%B9%E8%84%82%E3%81%AE%E6%97%A5-%E3%81%93%E3%82%8C%E3%81%8C%E3%82%84%E3%82%8A%E3%81%9F%E3%81%8B%E3%81%A3%E3%81%9F%E3%81%91%E3%81%A9%E8%B6%85%E7%B5%B6%E3%81%86%E3%81%A3%E3%81%8B%E3%82%8A%E5%86%99%E7%9C%9F%E3%81%AF%E3%83%95%E3%83%83%E7%B4%A0%E6%A8%B9%E8%84%82-%E8%A1%A8%E9%9D%A2%E5%87%A6%E7%90%86%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8A%E6%B0%97%E8%BB%BD%E3%81%AB%E3%81%94%E7%9B%B8%E8%AB%87%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E6%9C%AC%E6%97%A5%E3%82%82%E3%81%8A%E7%96%B2%E3%82%8C%E6%A7%98%E3%81%A7%E3%81%97%E3%81%9F%E6%97%A9%E3%81%84-%E3%81%8A%E6%82%A9%E3%81%BF%E3%82%92%E8%A1%A8/848763536780325/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.y-skt.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/products.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/company-history.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/company-office.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/dl-corporateguide.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/archives/699",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/archives/1362",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/magazine/category/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/products-note.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/recruit.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/measure.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/products-ability.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/products-field.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/products-process.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/products-pfasfree.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/pickup",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/pickup-equipment.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/company-outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/company-quality.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/company-environment.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/company-pfas.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/company-bousai.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/company-safety.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/products-husso.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/products-mrs.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/products-fflc.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/archives/546",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/magazine/product/safelon-lf/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/magazine/product/mrs-plcompliant/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.y-skt.co.jp/yskt-admin/wp-content/uploads/2022/04/case2022-20.jpg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.y-skt.co.jp/yskt-admin/wp-content/uploads/2022/02/case2022-11-300x162.jpg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.y-skt.co.jp/magazine/wp-content/uploads/2026/05/eyecatch_141.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/image/product-caution1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/image/product-caution2.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/image/product-caution3.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/image/product-caution4.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/image/product-caution5.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/image/product-caution6.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/image/product-caution7.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/image/product-caution8.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.y-skt.co.jp/yskt-admin/wp-content/uploads/2022/02/case2022-11.jpg",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://pr.mono.ipros.com/y-skt/product/detail/2001656738/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp283583/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/3661/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aichi-biz.com/search/companies/186/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/1260/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/yoshida_skt",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/yoshida_skt/status/1909027082992300222",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/%E6%AF%85-%E7%94%B0%E7%95%91-0ab220147",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/%E5%90%89%E7%94%B0SKT-100092357001694/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ishGLOBALAICHI/posts/%E6%A0%AA%E5%90%89%E7%94%B0skt%E3%81%AB%E4%BC%9A%E7%A4%BE%E8%A6%8B%E5%AD%A6%E3%81%AB%E8%A1%8C%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E7%95%99%E5%AD%A6%E7%94%9F%E3%81%9F%E3%81%A1%E3%81%AB%E3%81%A8%E3%81%A6%E3%82%82%E3%81%84%E3%81%84%E7%B5%8C%E9%A8%93%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%E3%82%8F%E3%81%8B%E3%82%8A%E3%82%84%E3%81%99%E3%81%8F%E4%B8%81%E5%AF%A7%E3%81%AB%E8%AA%AC%E6%98%8E%E3%81%97%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%A6%E4%BC%9A%E7%A4%BE%E3%81%B8%E3%81%AE%E7%90%86%E8%A7%A3%E4%BB%95%E4%BA%8B%E3%81%AE%E5%86%85%E5%AE%B9%E3%82%92%E6%B7%B1%E3%82%81%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8C%E3%81%A7%E3%81%8D%E3%81%A8%E3%81%A6%E3%82%82%E9%AD%85%E5%8A%9B%E7%9A%84/960018968027844/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100092357001694/videos/%E3%83%86%E3%83%95%E3%83%AD%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%A3%E3%81%A6%E3%81%A9%E3%81%86%E3%82%84%E3%81%A3%E3%81%A6%E5%A1%97%E8%A3%85%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%81%AE%E3%81%A8%E3%82%88%E3%81%8F%E8%81%9E%E3%81%8B%E3%82%8C%E3%81%BE%E3%81%99%E5%BC%8A%E7%A4%BE%E3%81%A7%E3%81%AF%E5%A4%9A%E3%81%8F%E3%81%8C%E5%90%B9%E3%81%8D%E4%BB%98%E3%81%91%E5%A1%97%E8%A3%85%E3%82%92%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E5%93%81%E7%89%A9%E3%81%AE%E7%BD%AE%E3%81%8D%E6%96%B9%E3%81%B2%E3%81%A8%E3%81%A4%E3%81%A8%E3%81%A3%E3%81%A6%E3%82%82%E4%BD%9C%E6%A5%AD%E5%8A%B9%E7%8E%87%E3%81%AA%E3%81%A9%E5%A4%89%E3%82%8F%E3%81%A3%E3%81%A6%E3%81%8F%E3%82%8B%E3%81%AE%E3%81%A7%E7%8F%BE/1061041581930044/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100092357001694/videos/%E6%98%A8%E6%97%A5%E3%81%AF%E5%B9%B4%E3%81%AB%E4%B8%80%E5%BA%A6%E3%81%AE%E3%81%84%E3%81%84%E6%A8%B9%E8%84%82%E3%81%AE%E6%97%A5-%E3%81%93%E3%82%8C%E3%81%8C%E3%82%84%E3%82%8A%E3%81%9F%E3%81%8B%E3%81%A3%E3%81%9F%E3%81%91%E3%81%A9%E8%B6%85%E7%B5%B6%E3%81%86%E3%81%A3%E3%81%8B%E3%82%8A%E5%86%99%E7%9C%9F%E3%81%AF%E3%83%95%E3%83%83%E7%B4%A0%E6%A8%B9%E8%84%82-%E8%A1%A8%E9%9D%A2%E5%87%A6%E7%90%86%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8A%E6%B0%97%E8%BB%BD%E3%81%AB%E3%81%94%E7%9B%B8%E8%AB%87%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E6%9C%AC%E6%97%A5%E3%82%82%E3%81%8A%E7%96%B2%E3%82%8C%E6%A7%98%E3%81%A7%E3%81%97%E3%81%9F%E6%97%A9%E3%81%84-%E3%81%8A%E6%82%A9%E3%81%BF%E3%82%92%E8%A1%A8/848763536780325/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/yoshida_skt",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "吉田SKT 取扱製品 試作 小ロット",
+   "results": [
+    "https://pr.mono.ipros.com/y-skt/product/detail/2001656738/",
+    "https://www.y-skt.co.jp/products.html",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=hUn4tT9VgWU",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.hotty.co.jp/product/shasyutsuseikei/",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://www.xeffect.com/small/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://en.wikipedia.org/wiki/Hemoglobin"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 29
+  },
+  {
+   "query": "吉田SKT 会社概要 事業内容",
+   "results": [
+    "https://www.y-skt.co.jp/company-outline.html",
+    "https://job.mynavi.jp/27/pc/search/corp283583/outline.html",
+    "https://metoree.com/companies/3661/",
+    "https://mono.ipros.com/company/detail/1260/",
+    "https://www.pref.yamaguchi.lg.jp/soshiki/37/224722.html",
+    "https://nexta.press/archives/20967/",
+    "https://www.youtube.com/watch?v=f5P-RrI7ebk",
+    "https://en-gage.net/y-skt/",
+    "https://jgoodtech.smrj.go.jp/corp/info/JC0000000041034?preview=false&createdLocale=ja_JP",
+    "https://stackoverflow.com/questions/49784191/what-does-none-remove-mean-in-csproj"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "吉田SKT お問い合わせ メール",
+   "results": [
+    "https://www.y-skt.co.jp/contact.html",
+    "https://www.aichi-biz.com/search/companies/186/inquiry/",
+    "https://mono.ipros.com/company/detail/1260/",
+    "https://metoree.com/companies/3661/distributors/",
+    "https://sktgroup.co.jp/inquiry/",
+    "https://www.ccnet21.ne.jp/database/database.cgi?cmd=j&DataNum=2156",
+    "https://www.pref.yamaguchi.lg.jp/soshiki/37/224722.html",
+    "https://biznova.nikkan.co.jp/category/company_detail/booth779",
+    "https://www.y-skt.co.jp/flow.html",
+    "https://robinhood.com/us/en/stocks/DXYZ/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 39
+  },
+  {
+   "query": "site:note.com 吉田SKT",
+   "results": [
+    "https://note.com/na_n_ka/n/n797cac21d563",
+    "https://note.com/mihoharaya/n/n5c872172a814",
+    "https://note.com/mihoharaya/n/n8830446979f6",
+    "https://note.com/littlelights/n/n54b628aaf719",
+    "https://note.com/fanfun_audio/n/n29d5a81f9eb6",
+    "https://note.com/shikenkan_kun/n/n3b7f27a20a2f",
+    "https://note.com/uranus_xii_jp/n/nd6c83334a401",
+    "https://note.com/noted_jacana411/n/n05993081d751",
+    "https://note.com/sasakitory/n/n44b74bcf0446",
+    "https://note.com/hirokimiyano/n/ne9f9a2c71d12"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "site:x.com 吉田SKT",
+   "results": [
+    "https://x.com/yoshida_skt",
+    "https://x.com/yoshida_skt/status/1909027082992300222",
+    "https://x.com/hu_skt/status/2092004762204155929",
+    "https://x.com/hu_skt/status/1467089013035368448",
+    "https://x.com/hu_skt/status/1969886530732012010",
+    "https://x.com/hu_skt",
+    "https://x.com/sktGT1016/status/2122999885003964909",
+    "https://x.com/yosida_udon",
+    "https://x.com/TheFuudo/status/2122178283903349182",
+    "https://x.com/ss_kt0123"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 40
+  },
+  {
+   "query": "site:linkedin.com 吉田SKT",
+   "results": [
+    "https://jp.linkedin.com/in/%E6%AF%85-%E7%94%B0%E7%95%91-0ab220147",
+    "https://www.linkedin.com/pub/dir/Akira/Ozaki",
+    "https://www.linkedin.com/pub/dir/Akira/Ozaki/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/pub/dir/Akira/Ozaki/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/pub/dir/Akira/Ozaki",
+    "https://jp.linkedin.com/in/akira-ozaki-2855a8163",
+    "https://www.linkedin.com/in/warren-won-cho",
+    "https://jp.linkedin.com/in/akira-ozaki-737583186",
+    "https://jp.linkedin.com/in/akira-ozaki-a293b884",
+    "https://community.cbr.com/threads/list-all-who-were-killed-on-battleworld.45903/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 28
+  },
+  {
+   "query": "site:facebook.com 吉田SKT",
+   "results": [
+    "https://www.facebook.com/p/%E5%90%89%E7%94%B0SKT-100092357001694/",
+    "https://www.facebook.com/ishGLOBALAICHI/posts/%E6%A0%AA%E5%90%89%E7%94%B0skt%E3%81%AB%E4%BC%9A%E7%A4%BE%E8%A6%8B%E5%AD%A6%E3%81%AB%E8%A1%8C%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E7%95%99%E5%AD%A6%E7%94%9F%E3%81%9F%E3%81%A1%E3%81%AB%E3%81%A8%E3%81%A6%E3%82%82%E3%81%84%E3%81%84%E7%B5%8C%E9%A8%93%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%E3%82%8F%E3%81%8B%E3%82%8A%E3%82%84%E3%81%99%E3%81%8F%E4%B8%81%E5%AF%A7%E3%81%AB%E8%AA%AC%E6%98%8E%E3%81%97%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%A6%E4%BC%9A%E7%A4%BE%E3%81%B8%E3%81%AE%E7%90%86%E8%A7%A3%E4%BB%95%E4%BA%8B%E3%81%AE%E5%86%85%E5%AE%B9%E3%82%92%E6%B7%B1%E3%82%81%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8C%E3%81%A7%E3%81%8D%E3%81%A8%E3%81%A6%E3%82%82%E9%AD%85%E5%8A%9B%E7%9A%84/960018968027844/",
+    "https://www.facebook.com/100092357001694/videos/%E3%83%86%E3%83%95%E3%83%AD%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%A3%E3%81%A6%E3%81%A9%E3%81%86%E3%82%84%E3%81%A3%E3%81%A6%E5%A1%97%E8%A3%85%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%81%AE%E3%81%A8%E3%82%88%E3%81%8F%E8%81%9E%E3%81%8B%E3%82%8C%E3%81%BE%E3%81%99%E5%BC%8A%E7%A4%BE%E3%81%A7%E3%81%AF%E5%A4%9A%E3%81%8F%E3%81%8C%E5%90%B9%E3%81%8D%E4%BB%98%E3%81%91%E5%A1%97%E8%A3%85%E3%82%92%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E5%93%81%E7%89%A9%E3%81%AE%E7%BD%AE%E3%81%8D%E6%96%B9%E3%81%B2%E3%81%A8%E3%81%A4%E3%81%A8%E3%81%A3%E3%81%A6%E3%82%82%E4%BD%9C%E6%A5%AD%E5%8A%B9%E7%8E%87%E3%81%AA%E3%81%A9%E5%A4%89%E3%82%8F%E3%81%A3%E3%81%A6%E3%81%8F%E3%82%8B%E3%81%AE%E3%81%A7%E7%8F%BE/1061041581930044/",
+    "https://www.facebook.com/100092357001694/videos/%E6%98%A8%E6%97%A5%E3%81%AF%E5%B9%B4%E3%81%AB%E4%B8%80%E5%BA%A6%E3%81%AE%E3%81%84%E3%81%84%E6%A8%B9%E8%84%82%E3%81%AE%E6%97%A5-%E3%81%93%E3%82%8C%E3%81%8C%E3%82%84%E3%82%8A%E3%81%9F%E3%81%8B%E3%81%A3%E3%81%9F%E3%81%91%E3%81%A9%E8%B6%85%E7%B5%B6%E3%81%86%E3%81%A3%E3%81%8B%E3%82%8A%E5%86%99%E7%9C%9F%E3%81%AF%E3%83%95%E3%83%83%E7%B4%A0%E6%A8%B9%E8%84%82-%E8%A1%A8%E9%9D%A2%E5%87%A6%E7%90%86%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8A%E6%B0%97%E8%BB%BD%E3%81%AB%E3%81%94%E7%9B%B8%E8%AB%87%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E6%9C%AC%E6%97%A5%E3%82%82%E3%81%8A%E7%96%B2%E3%82%8C%E6%A7%98%E3%81%A7%E3%81%97%E3%81%9F%E6%97%A9%E3%81%84-%E3%81%8A%E6%82%A9%E3%81%BF%E3%82%92%E8%A1%A8/848763536780325/",
+    "https://www.facebook.com/endli.skt.mirror.t.shikari/",
+    "https://www.facebook.com/groups/Indonesia.Japan.Recrutement/posts/2914269322211987/",
+    "https://www.facebook.com/hideo.yoshida.165/",
+    "https://www.facebook.com/hideo.yoshida.165/posts/basser-allstar-classic-2026%E3%81%93%E3%81%AE%E8%88%9E%E5%8F%B0%E3%81%AB%E7%AB%8B%E3%81%A4%E3%81%9F%E3%82%81%E3%81%AB%E3%82%81%E3%81%A1%E3%82%83%E3%81%8F%E3%81%A1%E3%82%83%E7%B7%B4%E7%BF%92%E3%81%97%E3%81%A6%E3%81%8D%E3%81%9F%E5%9D%82%E7%94%B0%E9%81%B8%E6%89%8B%E7%B7%B4%E7%BF%92%E3%81%99%E3%82%8B%E3%81%AE%E3%81%AF%E5%BD%93%E3%81%9F%E3%82%8A%E5%89%8D%E3%81%8B%E3%82%82%E3%81%97%E3%82%8C%E3%81%AA%E3%81%84%E3%81%91%E3%81%A9%E5%9D%82%E7%94%B0%E9%81%B8%E6%89%8B%E3%81%AF%E9%9C%9E%E3%83%B6%E6%B5%A6%E3%81%AB/28944048218577598/",
+    "https://www.facebook.com/hideo.yoshida.165/posts/%EF%B8%8F%E5%B0%91%E3%81%97%E3%81%9A%E3%81%A4%E6%98%94%E3%81%B8%E6%88%BB%E3%82%8Btechnics/26199029413079506/",
+    "https://en.m.wikipedia.org/wiki/Midhope_Castle"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "吉田SKT note 社長",
+   "results": [
+    "https://note.com/na_n_ka/n/n797cac21d563",
+    "https://www.y-skt.co.jp/",
+    "https://www.atpress.ne.jp/news/398149",
+    "https://newscast.jp/news/2525755",
+    "https://www.nikkan.co.jp/articles/view/714095",
+    "https://metoree.com/companies/3661/",
+    "https://pr.mono.ipros.com/y-skt/information/",
+    "https://x.com/yoshida_skt",
+    "https://www.microsoft.com/en-us/",
+    "https://www.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 28
+  },
+  {
+   "query": "吉田SKT X 投稿",
+   "results": [
+    "https://x.com/yoshida_skt",
+    "https://www.y-skt.co.jp/",
+    "https://pr.mono.ipros.com/en/y-skt/news/detail/117696/",
+    "https://www.youtube.com/watch?v=f5P-RrI7ebk",
+    "https://metoree.com/companies/3661/",
+    "https://www.instagram.com/yoshidaskt_recruit/",
+    "https://emidas-magazine.nc-net.com/industry/9546/",
+    "https://www.atpress.ne.jp/news/398149",
+    "https://www.microsoft.com/en-us/",
+    "https://www.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 38
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部14頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部14頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部14頁・検索9回）"
+ }
+}

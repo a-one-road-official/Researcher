@@ -8,9 +8,99 @@
  ],
  "context": "手法・出どころ",
  "kind": "market",
- "researched_at": "2026-11-09T17:43:50.303609+00:00",
+ "researched_at": "2026-12-01T04:40:14.001763+00:00",
  "evidence": {
   "手順・やり方": [
+   {
+    "quote": "そして相手方が、情報源または作成の方法・状況が信頼性の欠如を示すことを明らかにしないことである[8]",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "議論学者のウォルトンらは、日常的な推論の型を「議論のスキーム」として整理し、各スキームに、その推論を受け入れる前に確かめるべき「批判的問い」を付している",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "また、この判決は、記事がどの文書類型に当たるかという分類によってではなく、記事が作られた条件の評価によって採否を決めた",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "同じ方法による独立な反復は、偶然の誤りを減らすが、その方法に共通する系統的な誤りを減らさない",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "系統的な誤りを検査するのは、誤りの原因が異なる方法による一致である",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "紹介文が主因として挙げた検証体制の不在は、報告を受けた側が独立の方法で照合する段階がなかったことを意味する",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2016年には、ギルバートらが、追試の条件の違いや再現率の推定方法に統計上の誤りがあり、データはむしろ高い再現性と整合すると論じるコメントを発表し、元の研究グループは、そのコメントの推定にも問題があり、楽観的な結論も悲観的な結論もまだ正当化されないと応答した[33][34]",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2025年の研究は、参照文献の数しか報告していない研究について引用の数を補完する方法を採っており、2015年の28件をその方法で計算し直すと全体の誤りの割合は17.0%になる",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "出典を気にしていなかった読み手が、原典を確認する習慣を身につけ、誤引用をいくつか発見すると、情報の正しさを見分ける方法を得たと感じる",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "能力の低い者ほど自己評価を過大にするという元の知見について、ギニャックとザイェンコフスキは、従来の分析方法の多くが統計的な人工物を含みうることを指摘し、個人差のデータで仮説を検定する適切な方法を示している[44]",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "9.7 ある分野の経歴は、別の課題での検証手順を保証しない",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "示されているのは、ある分野で身につけた知識や経歴が、別の課題で適切な検証手順を用いることを保証しないことである",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "経歴が手順の使用を保証しないことは、経験の程度が判断の質を予測しないことを意味しない",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "経験は、手順の習得を通じて判断に影響しうる",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "その場合、「にわか」という分類は、検証手順を使っているかどうかの粗い代理指標になる",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "しかし、多くの人はこの「情報の信頼性を見極める方法」について体系的に学ぶ機会がありません",
     "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
@@ -228,7 +318,593 @@
     "first_seen": "2026-11-09"
    }
   ],
+  "突き合わせ・推定": [
+   {
+    "quote": "原典との照合で引用の誤りを見つけた経験から、原文に書かれたことは正しいという規則を導くこと",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "これらは関連研究から立てた仮説であり、仮説ごとに、検証に必要な観察を特定できる",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "第二と第三の問いについては、関連する研究から検証可能な仮説を立てるところまでが根拠の届く範囲であり、特定の集団でこの言い方がどれだけ用いられるか、ある個人がなぜそれを用いたかは、対象となる判断と発話を直接調べなければ確定しない",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この区別に従うと、真正な虚偽報告という組み合わせは矛盾なく成立する",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "日本の民事訴訟法228条1項は、文書の成立が真正であることを証明しなければならないと定め、同条4項は、私文書に本人または代理人の署名または押印があるときは、真正に成立したものと推定すると定めている",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "しかし228条4項は、文書の真正な成立を推定するにとどまり、文書に示された内容が信用できるかどうか、すなわち実質的証拠力については何も規定していない[4]",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "誤りの頻度を推定するには、別の標本と調査設計が必要である",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2.4 一次資料同士が矛盾するとき",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "規則が矛盾を生むため、二つの資料を選別するには、観察条件、作成の事情、他の証拠との関係など、一次性以外の基準を導入しなければならない",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この矛盾を避けるために、「誤った記述を含む資料は本当の一次資料ではない」と規則を修正すると、ある資料が一次資料かどうかを判定するために、先に記述の真偽を判定しなければならなくなる",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ヒュームは『人間知性研究』第10節「奇跡について」で、証言一般について、証言への信頼は、報告と事実が一致してきたという経験に由来し、証人同士の矛盾、証人の少なさや人柄への疑い、証人の利害、ためらいや過度の断言によって弱められると論じた[16]",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "シュームとケリーは1973年、複数の信頼性の不完全な情報源からの一致する報告や矛盾する報告の推論上の効果を表す式を、独立性と条件付き独立性についての明示的な仮定のもとで導いた[19]",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "二人はさらに、引用者が既存の引用から書誌情報を写すか原論文を確認するかの確率モデルを立て、原論文を確認した引用者は約20%と推定した",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ただし、このモデルでいう原論文の確認には、信頼できる書誌データベースを確認することも含まれており、推定値は本文を読んだ人の割合を直接観察したものではない[21]",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "7.2 公式の戦果報告が、検証されないまま伝達された事例",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば、政治的な報道において、政権交代や支持率の変動に関わらず、同じ基準で批判的検証を行っているメディアは信頼性が高いと言えます",
+    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "3. 最新の関連情報との整合性：その後に発表された研究や情報と矛盾していないか確認する",
+    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ステップ2：複数の独立した情報源による交差検証",
+    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "例えば、ある企業の業績に関する情報を調査する場合、その企業の公式発表だけでなく、独立したアナリストのレポート、業界団体の統計、競合他社との比較データなど、異なる視点からの情報を収集して検証することで、より正確な全体像を把握できます",
+    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "3. 当初の予測や分析がどの程度的中したかを検証する",
+    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "4. 技術的検証：可能であれば、メタデータの確認やフォレンジック分析を行う",
+    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "1. 強い感情反応を引き起こす情報に対しては特に慎重に検証する",
+    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "情報の統合と批判的分析：「三角測量」アプローチ",
+    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "複数の情報源から得られた情報を効果的に統合し、より信頼性の高い結論を導き出すための「三角測量」アプローチを紹介します",
+    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "8. 他の信頼できる情報源でも確認できるか？：複数の独立した情報源による交差検証",
+    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "4. 複数の独立した情報源による交差検証を行う",
+    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "8. 情報の事後検証（フォローアップ）を習慣づける",
+    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "掲載日、更新日、元資料の日付を照合する",
+    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ただし、発表側の主張を別の媒体が繰り返しただけなら、独立した検証が加わったとは数えません",
+    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "公表側の説明であり、実使用の独立検証とは限らない",
+    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "リストを見直して「発売後の独自検証をまだ読めていない」などの不足が残ったら、私たちのFoneClawカスタムニュースで、そのテーマを継続して追う方法があります",
+    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "依頼の例は「ワイヤレススピーカーの新製品について、発表以外の独自検証と、公開された技術資料の更新を朝に確認したい」です",
+    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "資料や検証記事が必ず見つかる保証もありません",
+    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "この補講では、発信元・時期・対象・数値を照合する方法を、具体例と独自の確認問題で練習します",
+    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "情報の信頼性はサイト全体の雰囲気ではなく、検証したい主張ごとに、誰が・いつ・何を根拠に述べたかを確かめます",
+    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "検索したいテーマを、検証可能な一つの主張へ分ける",
+    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "偽・誤情報を拡散しないための検証順序を並べる",
+    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "同省の情報モラル教育の実践例でも、生成映像を扱う際に、出典や公式発表を照合してから共有する学習が紹介されています",
+    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "自分が最初に信じた結論に合う資料だけを選ばず、食い違いの理由を言えるかを確認してください",
+    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "記事全体へ一つの信頼度を付けるのではなく、検証したい文を一つずつ取り出し、その文を支えるデータや原文があるかを確認します",
+    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "順位を決める仕組みと、内容の検証を分けます",
+    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "第三は、採用された証拠がどれだけの重みをもつかの問題であり、104条(e)は、証拠の採否を裁判官が判断する手続が、他の証拠の重みや信用性に関する証拠を陪審の前に提出する当事者の権利を制限しないと定めている[7]",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "真正性が認証されても、陳述内容の真実を証明するための採用が認められるとは限らず、採用されても、その重みは事実認定者が判断する",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "1961年のDallas County v. Commercial Union Assurance Co.事件で、第5巡回区控訴裁判所は、郡庁舎の塔の崩壊原因をめぐる争いにおいて、58年前の地方紙に掲載された、建設中の庁舎で火災があったという記事を証拠として採用した原審の判断を支持した",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "判決は、この記事が業務記録にも古文書にも、その他の既存の伝聞例外にも当たらないことを明示したうえで、二つの事情を合わせて採用を認めた",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "また、この推論規則を無条件に採用する受け手に対しては、真正な文書を発行できる立場にある者が、現実を変えずに、文書に書く内容を選ぶだけで、受け手に命題を真と判定させることができる",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "業務記録や公的記録に事項が記載されていないことを、その事項が起きなかったことの証拠として用いるには、その種の事項について記録が定常的に作成・保管されていたことが要件とされる[8]",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "元の研究の97%が統計的に有意な結果を報告していたのに対し、追試で有意な結果が得られたのは36%であり、追試の効果量の平均は元の研究のおよそ半分だった[32]",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2016年には、ギルバートらが、追試の条件の違いや再現率の推定方法に統計上の誤りがあり、データはむしろ高い再現性と整合すると論じるコメントを発表し、元の研究グループは、そのコメントの推定にも問題があり、楽観的な結論も悲観的な結論もまだ正当化されないと応答した[33][34]",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "能力の低い者ほど自己評価を過大にするという元の知見について、ギニャックとザイェンコフスキは、従来の分析方法の多くが統計的な人工物を含みうることを指摘し、個人差のデータで仮説を検定する適切な方法を示している[44]",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "後者の規則を採用した読み手は、調査を終える操作と、命題を真と判定する操作を、一度に行える",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この言い方を用いると、話し手は、結論を通す場面では自分の読み方を相手に採用させ、読み方を問われた場面では「自分の意見ではない」と答えることができる",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "話し手がなぜこの言い方を用いるのかを実証的に調べるには、話し手の私的な確信と、話し手の公的な発言とを別々に測る必要がある",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "[1] Yale University Library, \"Find & Discover,\" Primary Sources at Yale.",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "https://www.interpares.org/display_file/ip3_intellectual_framework.pdf",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "[3] Binghamton University Libraries, \"Evaluating Primary Sources,\" Subject Guides: History.",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "同様に、特定の政治団体や業界団体から資金提供を受けている研究機関は、その支援者に有利な結論を導き出す傾向があるかもしれません",
+    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "2. 引用されている研究や統計の年代：古いデータに基づいた結論は現在の状況を正確に反映していない可能性がある",
+    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ステップ1：一次情報へのさかのぼり",
+    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "信頼性を確認するためには、可能な限り「一次情報」まで遡ることが重要です",
+    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "4. 統計データの場合は、政府機関や研究機関の公式発表を参照",
+    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "例えば、ある企業の業績に関する情報を調査する場合、その企業の公式発表だけでなく、独立したアナリストのレポート、業界団体の統計、競合他社との比較データなど、異なる視点からの情報を収集して検証することで、より正確な全体像を把握できます",
+    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "1. 情報源同士が独立していることを確認（同じ一次情報を引用しているだけではない）",
+    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "6. 記述的リサーチ：統計データ、市場調査レポート、アンケート結果",
+    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "例えば、ある業界の将来性を評価する場合、市場調査レポートの統計データ（定量）、業界リーダーへのインタビュー（定性）、学術研究の予測（理論）など、異なる種類の情報を組み合わせることで、より立体的な理解が可能になります",
+    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "7. 一次情報源は何か？： 可能であれば元の情報源まで遡れるか",
+    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "3. 可能な限り一次情報源まで遡る",
+    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "主張を一文に分け、発信者・根拠・日付・一次情報・別資料との一致を確認し、確認できないときは『不明』のまま拡散しないことが情報評価の基本です",
+    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "一次情報でも発信者の利害や調査方法を確認し、二次情報は元資料までたどります",
+    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "URLの末尾や見た目だけで公的機関のページだと判断する",
+    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "同じ一次情報を転載した複数記事を、独立した複数根拠として数える",
+    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "古い統計や切り取られたグラフを、現在や別の集団へそのまま当てはめる",
+    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "一次情報と二次情報、事実と意見、相関と因果を区別する",
+    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "賛成側の語だけでなく反対側の語、正式名称、旧名称、統計名、PDF、調査主体名でも探すと、同じ主張を別方向から確かめられます",
+    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "画像は逆画像検索や撮影時期・場所の手掛かり、統計は分母・定義・欠測、グラフは軸・切断・比較期間まで確認します",
+    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "① 報告書が一次情報、ニュース記事が二次情報である",
+    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "② ニュース記事が一次情報、報告書が二次情報である",
+    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "当事者・制度所管機関・原研究が直接公表したものが一次情報、それを報道・解説・要約したものが二次情報です",
+    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "二次情報を読んだら元資料までたどるのが原則で、一次情報であっても発信者の利害や調査方法の確認は必要です",
+    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "共通テスト・情報関係基礎・私大の問題と正解 64本のPDF",
+    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "このページの内容を1つのPDFにまとめました",
+    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "このページの問題・解答解説（PDF・7ページ）",
+    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
   "実例": [
+   {
+    "quote": "一次性という条件を満たしても排除されない誤りの経路が現実に存在するかどうかは、事例と実証研究によって確かめられる",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "実質的証拠力は、同法247条により、裁判所が口頭弁論の全趣旨と証拠調べの結果を考慮して、自由な心証によって判断する[5]",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "結論の強さは、記録の生成・保存・発見の条件を評価した結果に応じて決まる",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "検査の結果を左右するのは前提と推論規則であり、著者が誰かではない",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "次の五つの事例は、一次性という条件を満たしても排除されない誤りの経路が、現実に存在することを示す",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "事例が示すのは誤りの経路が存在することであり、一次資料一般がどの程度誤っているかではない",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この結果から、すべての目撃証言が不正確だと結論することはできない",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "また、この結果だけからは、参加者の記憶そのものが変わったのか、回答の基準が変わったのかを区別できず、参加者の誠実さも測定されていない",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "7.2 公式の戦果報告が、検証されないまま伝達された事例",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この事例は、それ自体が、命題ごとに必要な証拠が異なることを示している",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "7.3 原著論文に、元の実験と対応しない提示が含まれていた事例",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この事例で誤りを特定した作業は、論文の記述を読み返すことではなかった",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "論文は実験結果の一次報告であり、その著者がその雑誌に投稿した論文であるという意味での真正性は争われていない",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この事例が示すのは、公刊された原著論文に、報告内容と実験的根拠との対応を欠く箇所が存在しうることであり、その箇所を特定する作業は論文の外にある資料を必要としたということである",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "7.4 公表された一次研究だけを集めると、全体の推定が偏る事例",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "例えば、医療情報を調べる場合、医師や医学研究者による情報と、特定の商品を販売するためのマーケティングサイトによる情報では、信頼性に大きな差があります",
     "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
@@ -446,165 +1122,97 @@
     "first_seen": "2026-11-09"
    }
   ],
-  "一次情報の探し方": [
-   {
-    "quote": "同様に、特定の政治団体や業界団体から資金提供を受けている研究機関は、その支援者に有利な結論を導き出す傾向があるかもしれません",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "2. 引用されている研究や統計の年代：古いデータに基づいた結論は現在の状況を正確に反映していない可能性がある",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ステップ1：一次情報へのさかのぼり",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "信頼性を確認するためには、可能な限り「一次情報」まで遡ることが重要です",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "4. 統計データの場合は、政府機関や研究機関の公式発表を参照",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "例えば、ある企業の業績に関する情報を調査する場合、その企業の公式発表だけでなく、独立したアナリストのレポート、業界団体の統計、競合他社との比較データなど、異なる視点からの情報を収集して検証することで、より正確な全体像を把握できます",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "1. 情報源同士が独立していることを確認（同じ一次情報を引用しているだけではない）",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "6. 記述的リサーチ：統計データ、市場調査レポート、アンケート結果",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "例えば、ある業界の将来性を評価する場合、市場調査レポートの統計データ（定量）、業界リーダーへのインタビュー（定性）、学術研究の予測（理論）など、異なる種類の情報を組み合わせることで、より立体的な理解が可能になります",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "7. 一次情報源は何か？： 可能であれば元の情報源まで遡れるか",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "3. 可能な限り一次情報源まで遡る",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "主張を一文に分け、発信者・根拠・日付・一次情報・別資料との一致を確認し、確認できないときは『不明』のまま拡散しないことが情報評価の基本です",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "一次情報でも発信者の利害や調査方法を確認し、二次情報は元資料までたどります",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "URLの末尾や見た目だけで公的機関のページだと判断する",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "同じ一次情報を転載した複数記事を、独立した複数根拠として数える",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "古い統計や切り取られたグラフを、現在や別の集団へそのまま当てはめる",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "一次情報と二次情報、事実と意見、相関と因果を区別する",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "賛成側の語だけでなく反対側の語、正式名称、旧名称、統計名、PDF、調査主体名でも探すと、同じ主張を別方向から確かめられます",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "画像は逆画像検索や撮影時期・場所の手掛かり、統計は分母・定義・欠測、グラフは軸・切断・比較期間まで確認します",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "① 報告書が一次情報、ニュース記事が二次情報である",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "② ニュース記事が一次情報、報告書が二次情報である",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "当事者・制度所管機関・原研究が直接公表したものが一次情報、それを報道・解説・要約したものが二次情報です",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "二次情報を読んだら元資料までたどるのが原則で、一次情報であっても発信者の利害や調査方法の確認は必要です",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "共通テスト・情報関係基礎・私大の問題と正解 64本のPDF",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "このページの内容を1つのPDFにまとめました",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "このページの問題・解答解説（PDF・7ページ）",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
   "失敗・落とし穴": [
+   {
+    "quote": "台湾沖航空戦の戦果報告、STAP細胞の原著論文、公表されなかった抗うつ薬の臨床試験、心理学研究の追試は、一次性という条件を満たしても排除されない誤りの経路が現実に存在することを示している",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "原典との照合で引用の誤りを見つけた経験から、原文に書かれたことは正しいという規則を導くこと",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "一次性という条件を満たしても排除されない誤りの経路が現実に存在するかどうかは、事例と実証研究によって確かめられる",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "正確性とは、データや記録が精密で、正しく、真実に即し、誤りや歪みを含まない程度である[2]",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ある機関が正規の手続で発行した報告書に誤りがあれば、その報告書はその機関の報告書として真正であり、記述は不正確である",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "誤りの頻度を推定するには、別の標本と調査設計が必要である",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "誤った観測を一字一句正確に保存すれば、誤りが一字一句正確に残る",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "第二に、資料が互いに独立であっても、誤りうる資料を有限個集めることは、結論の確実性を保証しない",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "独立に作成された資料であっても、同じ測定装置の欠陥、同じ分類基準の誤り、同じ噂を情報源として共有していれば、資料同士の一致は共通の誤りから生じうる",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "同じ方法による独立な反復は、偶然の誤りを減らすが、その方法に共通する系統的な誤りを減らさない",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "系統的な誤りを検査するのは、誤りの原因が異なる方法による一致である",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "7 一次性では排除できない誤りの経路",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "次の五つの事例は、一次性という条件を満たしても排除されない誤りの経路が、現実に存在することを示す",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "事例が示すのは誤りの経路が存在することであり、一次資料一般がどの程度誤っているかではない",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "誤りが記憶の段階で生じたのか、報告の段階で生じたのかという区別に対しても、「一次資料である」という判定は何の情報も加えない",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "過去に誤った情報を訂正せずに放置しているメディアや、センセーショナルな見出しで内容を歪めて伝える傾向のある情報源には注意が必要です",
     "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
@@ -745,164 +1353,6 @@
    },
    {
     "quote": "政府広報オンライン インターネット上の偽情報や誤情報にご注意",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "例えば、政治的な報道において、政権交代や支持率の変動に関わらず、同じ基準で批判的検証を行っているメディアは信頼性が高いと言えます",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "3. 最新の関連情報との整合性：その後に発表された研究や情報と矛盾していないか確認する",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ステップ2：複数の独立した情報源による交差検証",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "例えば、ある企業の業績に関する情報を調査する場合、その企業の公式発表だけでなく、独立したアナリストのレポート、業界団体の統計、競合他社との比較データなど、異なる視点からの情報を収集して検証することで、より正確な全体像を把握できます",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "3. 当初の予測や分析がどの程度的中したかを検証する",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "4. 技術的検証：可能であれば、メタデータの確認やフォレンジック分析を行う",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "1. 強い感情反応を引き起こす情報に対しては特に慎重に検証する",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "情報の統合と批判的分析：「三角測量」アプローチ",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "複数の情報源から得られた情報を効果的に統合し、より信頼性の高い結論を導き出すための「三角測量」アプローチを紹介します",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "8. 他の信頼できる情報源でも確認できるか？：複数の独立した情報源による交差検証",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "4. 複数の独立した情報源による交差検証を行う",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "8. 情報の事後検証（フォローアップ）を習慣づける",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "掲載日、更新日、元資料の日付を照合する",
-    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ただし、発表側の主張を別の媒体が繰り返しただけなら、独立した検証が加わったとは数えません",
-    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "公表側の説明であり、実使用の独立検証とは限らない",
-    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "リストを見直して「発売後の独自検証をまだ読めていない」などの不足が残ったら、私たちのFoneClawカスタムニュースで、そのテーマを継続して追う方法があります",
-    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "依頼の例は「ワイヤレススピーカーの新製品について、発表以外の独自検証と、公開された技術資料の更新を朝に確認したい」です",
-    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "資料や検証記事が必ず見つかる保証もありません",
-    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "この補講では、発信元・時期・対象・数値を照合する方法を、具体例と独自の確認問題で練習します",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "情報の信頼性はサイト全体の雰囲気ではなく、検証したい主張ごとに、誰が・いつ・何を根拠に述べたかを確かめます",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "検索したいテーマを、検証可能な一つの主張へ分ける",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "偽・誤情報を拡散しないための検証順序を並べる",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "同省の情報モラル教育の実践例でも、生成映像を扱う際に、出典や公式発表を照合してから共有する学習が紹介されています",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "自分が最初に信じた結論に合う資料だけを選ばず、食い違いの理由を言えるかを確認してください",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "記事全体へ一つの信頼度を付けるのではなく、検証したい文を一つずつ取り出し、その文を支えるデータや原文があるかを確認します",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "順位を決める仕組みと、内容の検証を分けます",
     "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
     "pass": 3,
     "first_seen": "2026-11-09"
@@ -923,17 +1373,7 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/you_829_koji/n/n87d6e0d8c273",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/tanabata_lab/n/n426e18637415",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/44310_morikawa/n/n94e83d3320b7",
     "status": "ok",
     "method": "http"
    },
@@ -943,17 +1383,67 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/egao_it/n/n371643a25ab6",
+    "url": "https://note.com/uta__kuma/n/n93500934fb8e",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "url": "https://note.com/owlet_notes/n/n7f496a91a541",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/expwakui/n/n2655f8188777",
+    "url": "https://note.com/ttec_cvc/n/n0121bf93fe63",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.weforum.org/stories/education-and-skills/whats-the-most-effective-way-to-take-notes",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/omoi0kane/n/n5ac5834f318c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/note_ir/n/nde9f6a4188c6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://moneyworld.jp/news/detail?id=198575",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/source+of+information",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gapinc.service-now.com/erc?id=kb_article&sysparm_article=KB0115471",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://support.google.com/websearch/answer/10106608?hl=ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://u-site.jp/alertbox/information-foraging",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.qualtrics.com/ja/node/358151/",
     "status": "ok",
     "method": "http"
    },
@@ -963,47 +1453,17 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/fumika_pen7/n/n2bab96eaaf42",
+    "url": "https://note.com/egao_it/n/n371643a25ab6",
     "status": "ok",
     "method": "http"
    },
    {
     "url": "https://kotobank.jp/word/%E6%83%85%E5%A0%B1%E6%BA%90-533297",
     "status": "ok",
-    "method": "http"
+    "method": "browser"
    },
    {
-    "url": "https://jp.weforum.org/stories/health-and-healthcare-systems/tackling-covid-19-misinformation-who",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.reddit.com/r/Journalism/comments/17hhtbz/how_to_verify_sources/?tl=ja",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.soumu.go.jp/hakusho-kids/safety/point/information/information_02.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://eleschool-compass.com/school-matching/shinbun/words/rieki-sohan.php",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.josai.ac.jp/josai_lab/1469/",
+    "url": "https://www.weblio.jp/content/%E6%83%85%E5%A0%B1%E6%BA%90",
     "status": "ok",
     "method": "http"
    },
@@ -1013,24 +1473,14 @@
     "method": "http"
    },
    {
-    "url": "https://www.weblio.jp/content/%E6%83%85%E5%A0%B1%E6%BA%90",
-    "status": "http_500",
-    "method": "http"
-   },
-   {
-    "url": "https://www.obc.co.jp/360/list/post277",
+    "url": "https://lib.edutown.jp/joho/research/reliability/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ja.wikipedia.org/wiki/%E6%83%85%E5%A0%B1%E6%BA%90",
+    "url": "https://wa3.i-3-i.info/word111736.html",
     "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://netliteracy.jp/reliable-source-guide-for-high-school/",
-    "status": "ok",
-    "method": "http"
+    "method": "browser"
    },
    {
     "url": "https://www.sciencedirect.com/science/article/pii/S1059056025008949",
@@ -1038,29 +1488,29 @@
     "method": "http"
    },
    {
+    "url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=5807643",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
     "url": "https://www.mdpi.com/1911-8074/18/10/585",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "http://www.columbia.edu/~hh2679/analysts-Jf.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://jwgfvr.github.io/forecastverification/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.horizonsolutions.ai/supply-chain-planning/what-is-forecast-bias",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8764190/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.ecmwf.int/sites/default/files/elibrary/052025/81662-forecast-verification-using-information-and-noise.pdf",
+    "url": "https://corpgov.law.harvard.edu/2020/07/22/behavioral-biases-of-analysts-and-investors/",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
+   },
+   {
+    "url": "https://ideas.repec.org/a/bla/jfinan/v56y2001i1p369-385.html",
+    "status": "ok",
+    "method": "http"
    }
   ]
  },
@@ -1070,17 +1520,17 @@
    "results": [
     "https://note.com/hanseatic_league/n/nac30a2f038e5",
     "https://note.com/kagawatomo/n/n9c0f3f62dcfa",
-    "https://note.com/you_829_koji/n/n87d6e0d8c273",
     "https://note.com/tanabata_lab/n/n426e18637415",
-    "https://note.com/44310_morikawa/n/n94e83d3320b7",
     "https://note.com/sayurusky/n/nef69c22ccff7",
     "https://note.com/uta__kuma/n/n93500934fb8e",
     "https://note.com/owlet_notes/n/n7f496a91a541",
-    "https://note.com/ailibrary/n/nad0f102a30b2",
-    "https://note.com/ma_strategynews/n/n3c816d3b4b67"
+    "https://note.com/kei_shinozaki/n/nd5d3fee46691",
+    "https://note.com/kazu_note_1987/n/nde8bc330226b",
+    "https://note.com/ma_strategynews/n/n88a545803daf",
+    "https://note.com/y4k7q1v5z8/n/n4dc2965334e7"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -1088,19 +1538,18 @@
   {
    "query": "情報源の利害を問う読み方（利害当事者の予測・監視団体や調査会社の事業上の動機・4-131） note",
    "results": [
-    "https://note.com/egao_it/n/n371643a25ab6",
-    "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "https://note.com/expwakui/n/n2655f8188777",
-    "https://e-words.jp/w/%E6%83%85%E5%A0%B1%E6%BA%90.html",
-    "https://note.com/fumika_pen7/n/n2bab96eaaf42",
-    "https://kotobank.jp/word/%E6%83%85%E5%A0%B1%E6%BA%90-533297",
+    "https://note.com/ttec_cvc/n/n0121bf93fe63",
+    "https://note.com/reading_monkey/n/nc163a82be160",
+    "https://note.com/tanabata_lab/n/n426e18637415",
+    "https://jp.weforum.org/stories/education-and-skills/whats-the-most-effective-way-to-take-notes",
     "https://note.com/omoi0kane/n/n5ac5834f318c",
-    "https://www-cycle.nies.go.jp/magazine/kenkyu/201606.html",
-    "https://ja.wikipedia.org/wiki/情報源",
-    "https://report.prism-ai.jp/thesis-writing-note-citation/"
+    "https://note.com/note_ir/n/nde9f6a4188c6",
+    "https://moneyworld.jp/news/detail?id=198575",
+    "https://note.shiftinc.jp/n/nef3ba99e320a",
+    "https://note.com/think_for_myself/n/nc4ed677e4c3b",
+    "https://note.com/shiny_magpie4504/n/n44e2b1fb4962"
    ],
    "engines": [
-    "ddgs:bing",
     "ddgs:google",
     "yahoo_jp"
    ],
@@ -1109,16 +1558,16 @@
   {
    "query": "情報源の利害を問う読み方（利害当事者の予測・監視団体や調査会社の事業上の動機・4-131） やり方",
    "results": [
-    "https://jp.weforum.org/stories/health-and-healthcare-systems/tackling-covid-19-misinformation-who",
-    "https://www.reddit.com/r/Journalism/comments/17hhtbz/how_to_verify_sources/?tl=ja",
-    "https://www.foneclaw.ai/ja/diversify-news-sources.html",
-    "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "https://www.soumu.go.jp/hakusho-kids/safety/point/information/information_02.html",
-    "https://eleschool-compass.com/school-matching/shinbun/words/rieki-sohan.php",
-    "https://www.asahi.com/asagakuplus/article/asachuko/16897878",
-    "https://www-cycle.nies.go.jp/magazine/kenkyu/201606.html",
-    "https://biz.moneyforward.com/work-efficiency/basic/1925/",
-    "https://ja.wikipedia.org/wiki/情報源"
+    "https://ejje.weblio.jp/content/source+of+information",
+    "https://gapinc.service-now.com/erc?id=kb_article&sysparm_article=KB0115471",
+    "https://support.google.com/websearch/answer/10106608?hl=ja",
+    "https://u-site.jp/alertbox/information-foraging",
+    "https://www.qualtrics.com/ja/node/358151/",
+    "https://e-words.jp/w/%E6%83%85%E5%A0%B1%E6%BA%90.html",
+    "https://promo.digital.ricoh.com/chatbot/column/detail44/",
+    "https://www.tsr-net.co.jp/service/detail/national.html",
+    "https://www.obc.co.jp/360/list/post277",
+    "https://netliteracy.jp/reliable-source-guide-for-high-school/"
    ],
    "engines": [
     "ddgs:google",
@@ -1130,35 +1579,15 @@
    "query": "情報源の利害を問う読み方（利害当事者の予測・監視団体や調査会社の事業上の動機・4-131） 事例",
    "results": [
     "https://e-words.jp/w/%E6%83%85%E5%A0%B1%E6%BA%90.html",
-    "https://kotobank.jp/word/%E6%83%85%E5%A0%B1%E6%BA%90-533297",
     "https://note.com/egao_it/n/n371643a25ab6",
-    "https://www.josai.ac.jp/josai_lab/1469/",
-    "https://www-cycle.nies.go.jp/magazine/kenkyu/201606.html",
+    "https://kotobank.jp/word/%E6%83%85%E5%A0%B1%E6%BA%90-533297",
     "https://www.weblio.jp/content/%E6%83%85%E5%A0%B1%E6%BA%90",
-    "https://www.soumu.go.jp/hakusho-kids/safety/point/information/information_02.html",
-    "https://www.obc.co.jp/360/list/post277",
-    "https://ja.wikipedia.org/wiki/情報源",
-    "https://netliteracy.jp/reliable-source-guide-for-high-school/"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
-   "query": "source interest bias stakeholder forecast verification analyst",
-   "results": [
-    "https://www.sciencedirect.com/science/article/pii/S1059056025008949",
-    "https://www.mdpi.com/1911-8074/18/10/585",
-    "http://www.columbia.edu/~hh2679/analysts-Jf.pdf",
-    "https://jwgfvr.github.io/forecastverification/",
-    "https://www.horizonsolutions.ai/supply-chain-planning/what-is-forecast-bias",
-    "https://www.ecmwf.int/sites/default/files/elibrary/052025/81662-forecast-verification-using-information-and-noise.pdf",
-    "https://www.researchgate.net/publication/228320963_Nonfinancial_Disclosure_and_Analyst_Forecast_Accuracy_International_Evidence_on_Corporate_Social_Responsibility_Disclosure",
-    "https://www.hyperbots.com/glossary/forecast-bias-detection",
-    "https://safiosolutions.com/forecast-bias-what-it-is-why-it-matters-and-how-to-reduce-it/",
-    "https://www.sciencedirect.com/science/article/pii/S0929119926001550"
+    "https://www-cycle.nies.go.jp/magazine/kenkyu/201606.html",
+    "https://lib.edutown.jp/joho/research/reliability/",
+    "https://wa3.i-3-i.info/word111736.html",
+    "https://allweb-consulting.co.jp/information/eeat-aio-implementation/",
+    "https://jp.linkshare.com/knowledge/column/eeat-seo-guide",
+    "https://ja.wikipedia.org/wiki/学術出版における利益相反"
    ],
    "engines": [
     "ddgs:google",
@@ -1167,18 +1596,38 @@
    "n_hits": 16
   },
   {
+   "query": "source interest bias stakeholder forecast verification analyst",
+   "results": [
+    "https://www.sciencedirect.com/science/article/pii/S1059056025008949",
+    "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=5807643",
+    "https://www.mdpi.com/1911-8074/18/10/585",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8764190/",
+    "https://corpgov.law.harvard.edu/2020/07/22/behavioral-biases-of-analysts-and-investors/",
+    "https://ideas.repec.org/a/bla/jfinan/v56y2001i1p369-385.html",
+    "http://www.columbia.edu/~hh2679/analysts-Jf.pdf",
+    "https://jwgfvr.github.io/forecastverification/",
+    "https://www.horizonsolutions.ai/supply-chain-planning/what-is-forecast-bias",
+    "https://www.sciencedirect.com/science/article/pii/S0929119926001550"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
    "query": "site:note.com 情報源の利害を問う読み方（利害当事者の予測・監視団体や調査会社の事業上の動機・4-131）",
    "results": [
     "https://note.com/tanabata_lab/n/n426e18637415",
     "https://note.com/reading_monkey/n/nc163a82be160",
     "https://note.com/kiyo_ai_note/n/n0a9ac673d208",
+    "https://note.com/gifted_viola8806/n/ndb1b70b0d9b2",
     "https://note.com/hirokimiyano/n/nc1f97dc2fd1b",
     "https://note.com/zz08/n/na6632360cf2b",
-    "https://note.com/hirokimiyano/n/n002e379eec4e",
-    "https://note.com/ichi_twnovel/n/n02363dc0f2b9",
-    "https://note.com/gyokuto15/n/nc027d22004ff",
-    "https://note.com/jkmf/n/na9710c4ab33d",
-    "https://note.com/takashi_asa_wip/n/n528d669e391d"
+    "https://note.com/ikedanoriyuki/n/n1931e876fde3",
+    "https://note.com/journalism_2023/n/n52df7ef4aa38",
+    "https://note.com/takashi_asa_wip/n/n528d669e391d",
+    "https://note.com/pure_shrew4975/n/n373dadf6c691"
    ],
    "engines": [
     "ddgs:google",
@@ -1190,18 +1639,18 @@
    "query": "site:x.com 情報源の利害を問う読み方（利害当事者の予測・監視団体や調査会社の事業上の動機・4-131）",
    "results": [
     "https://x.com/tatsuki_nowave/article/2069242190740783575",
-    "https://x.com/searched_press/status/2068127572219842770?lang=bg",
+    "https://x.com/ai_ai_ailover/article/2076637573493993626?lang=ca",
+    "https://x.com/teikyoup",
+    "https://x.com/KagawaTomo/status/2099963510407221586",
     "https://x.com/KagawaTomo/status/2118268204300767441",
-    "https://x.com/mimizuku_tutor",
-    "https://x.com/HeyheyShonana",
-    "https://x.com/searched_press/article/2074766735941738592",
-    "https://x.com/searched_press/article/2064865179310174338",
-    "https://x.com/cm3",
-    "https://x.com/iidatetsunari/status/2095768343340855372",
-    "https://x.com/OcciDentArs"
+    "https://x.com/luigi_jpn/status/2126905335772553409",
+    "https://x.com/searched_press/status/2068127572219842770?lang=bg",
+    "https://x.com/uru_larav/status/2126833052903248021",
+    "https://x.com/_akitom",
+    "https://x.com/1xblackstar"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -1210,48 +1659,35 @@
    "query": "site:linkedin.com 情報源の利害を問う読み方（利害当事者の予測・監視団体や調査会社の事業上の動機・4-131）",
    "results": [
     "https://jp.linkedin.com/pulse/reading-room-actually-skill-nobody-teaches-everyone-needs-magady-mmlvc?tl=ja",
-    "https://jp.linkedin.com/pulse/distribution-trust-reach-dr-petri-i-salonen-9ecpc?tl=ja",
+    "https://jp.linkedin.com/in/nobuaki-taguchi-5ab3b9321",
     "https://jp.linkedin.com/in/jugglertakyu",
-    "https://jp.linkedin.com/in/%E7%BF%BC-%E9%AB%98%E7%95%91-11836b315"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 4
-  },
-  {
-   "query": "site:facebook.com 情報源の利害を問う読み方（利害当事者の予測・監視団体や調査会社の事業上の動機・4-131）",
-   "results": [
-    "https://www.facebook.com/groups/487715464667256/",
-    "https://m.facebook.com/100057613173304",
-    "https://www.facebook.com/nomitomo/posts/%E6%9C%AC%E6%97%A5%E3%81%AE%E8%AA%AD%E6%9B%B810%E6%9C%8831%E6%97%A5%E3%81%AF2%E5%86%8A%E8%AA%AD%E4%BA%861%E5%86%8A%E7%9B%AE-%E3%82%A4%E3%83%B3%E3%83%86%E3%83%B3%E3%83%88%E3%82%BB%E3%83%BC%E3%83%AB%E3%82%B9%E5%B0%8F%E7%AC%A0%E5%8E%9F%E7%BE%BD%E6%81%AD%E8%91%97-%E3%81%93%E3%81%AE%E6%9C%AC%E3%82%92%E4%B8%80%E8%A8%80%E3%81%A7%E8%A8%80%E3%81%86%E3%81%A8-%E9%A1%A7%E5%AE%A2%E3%81%8C%E4%BB%8A%E8%AA%BF%E3%81%B9%E3%81%A6%E3%81%84%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8B%E3%82%89%E5%96%B6%E6%A5%AD%E3%81%AE%E9%A0%86%E7%95%AA%E3%82%92%E7%B5%84%E3%81%BF%E7%AB%8B%E3%81%A6%E7%9B%B4%E3%81%99%E6%9C%AC-%E5%96%B6%E6%A5%AD%E3%81%8C%E3%81%86%E3%81%BE%E3%81%8F/29001930406100673/",
-    "https://www.facebook.com/kaoru.morishita.1291/",
-    "https://www.facebook.com/nikkan.gendai/posts/%E9%AB%98%E5%B8%82%E6%94%BF%E6%A8%A9%E3%81%AE%E3%83%80%E3%83%96%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%80%E3%83%BC%E3%83%89%E7%B1%B3%E5%9B%BD%E3%81%AE%E8%9B%AE%E8%A1%8C%E3%81%AB%E6%B2%88%E9%BB%99%E3%81%A7%E3%81%84%E3%81%84%E3%81%AE%E3%81%8B%E5%9B%BD%E9%9A%9B%E6%B3%95%E3%82%92%E7%84%A1%E8%A6%96%E3%81%97%E3%81%9F%E7%B1%B3%E5%9B%BD%E3%81%AE%E3%83%99%E3%83%8D%E3%82%BA%E3%82%A8%E3%83%A9%E3%81%B8%E3%81%AE%E6%AD%A6%E5%8A%9B%E8%A1%8C%E4%BD%BF%E6%94%BF%E6%A8%A9%E8%BB%A2%E8%A6%86%E3%81%AB%E6%B2%88%E9%BB%99%E3%81%AE%E8%A5%BF%E5%81%B4%E8%AB%B8%E5%9B%BD%E3%81%AE%E6%83%85%E3%81%91%E3%81%AA%E3%81%95%E4%B8%AD%E3%81%A7%E3%82%82%E9%AB%98%E5%B8%82%E6%94%BF%E6%A8%A9%E3%81%AF%E4%BB%8A%E5%BE%8C%E3%82%82%E3%83%88%E3%83%A9%E3%83%B3/1458315772961049/",
-    "https://www.facebook.com/nihonjintoyudayajin/",
-    "https://www.facebook.com/100015127804576/posts/boeing%E5%8E%9F%E7%88%86%E7%A9%BA%E8%A5%B2%E5%A3%B2%E5%9B%BD%E5%A5%B4%E6%AD%A3%E4%BD%93%E3%81%A8%E3%81%AF%E3%83%93%E3%83%AB%E3%83%80%E3%83%BC%E3%83%90%E3%83%BC%E3%82%B0%E4%BC%9A%E8%AD%B0wiki%E6%8B%BE%E3%81%84%E8%AA%AD%E3%81%BFmra%E9%81%93%E5%BE%B3%E5%86%8D%E6%AD%A6%E8%A3%85%E8%A8%AD%E7%AB%8B%E3%83%96%E3%83%83%E3%82%AF%E3%83%9E%E3%83%B3%E9%80%A3%E5%90%88%E5%9B%BD%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E4%BA%BA%E3%81%A8%E6%88%A6%E6%99%82%E4%B8%AD%E9%80%A3%E7%B5%A1%E7%B6%B2%E6%B8%8B%E6%B2%A2%E9%9B%85%E8%8B%B1%E4%B8%89%E5%9B%BD%E5%90%8C%E7%9B%9F%E9%99%B8%E8%BB%8D%E5%B0%91%E5%B0%89%E9%80%9A%E4%BF%A1%E5%85%B5m/1679367679244143/",
-    "https://www.facebook.com/hidenori.yanagida.5/",
-    "https://www.facebook.com/groups/661768685599819/",
-    "https://www.facebook.com/groups/379436797253303/"
+    "https://au.linkedin.com/in/emanuel-bria-3217b918",
+    "https://in.linkedin.com/company/testbook-com",
+    "https://www.linkedin.com/news/story/利害関係のない人の意見を聞く-6147826/",
+    "https://jp.linkedin.com/posts/toshiyuki-warashina-6550a92aa_利害とは何か人間存在を縛る見えない軸についての哲学的考察-利害とは人間-activity-7400800706326257664-X-Ec",
+    "https://jp.linkedin.com/pulse/comprehensive-guide-stakeholder-analysis-ai-part1-lye-jia-jun-aphgc?tl=ja",
+    "https://www.linkedin.com/pulse/ソーシャルイノベーション自社の利害と社会課題が重なるとき-tomoyuki-shindo-layqc/",
+    "https://uk.linkedin.com/in/dr-hussayn-shinwari-mbbs-009115377"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 10
   },
   {
-   "query": "情報源の利害を問う読み方（利害当事者の予測・監視団体や調査会社の事業上の動機・4-131） note 社長",
+   "query": "site:facebook.com 情報源の利害を問う読み方（利害当事者の予測・監視団体や調査会社の事業上の動機・4-131）",
    "results": [
-    "https://note.com/egao_it/n/n371643a25ab6",
-    "https://note.com/long_holly4382/n/naad374be5edd",
-    "https://note.com/tatsuya_sabato/n/n3a66832bfd04",
-    "https://irnote.com/",
-    "https://note.com/note_ir/n/nde9f6a4188c6",
-    "https://e-words.jp/w/%E6%83%85%E5%A0%B1%E6%BA%90.html",
-    "https://www.xserver.ne.jp/blog/introduction-of-note-and-difference-blog/",
-    "https://note.com/take/n/neb875b49fa99",
-    "https://note.com/polistride/n/nc7905a223703",
-    "https://note.com/takamo8/n/n243b27184120"
+    "https://www.facebook.com/ryuei.fujii/posts/-%E6%88%A6%E4%BA%89%E3%81%AF%E6%88%A6%E4%BA%89%E3%82%92%E3%81%84%E3%81%8B%E3%81%AB%E6%AD%A3%E5%BD%93%E5%8C%96%E3%81%99%E3%82%8B%E3%81%8B%E3%81%8B%E3%82%89%E5%A7%8B%E3%81%BE%E3%82%8B-%E6%88%A6%E4%BA%89%E3%81%A8%E5%90%8D%E4%BB%98%E3%81%91%E3%82%89%E3%82%8C%E3%81%A6%E3%81%84%E3%81%AA%E3%81%84%E5%85%A5%E5%A0%B4%E8%80%85%E3%81%AE%E5%A4%9A%E3%81%842%E3%81%A4%E3%81%AE%E6%88%A6%E4%BA%89%E3%81%AB%E3%81%BE%E3%81%A4%E3%82%8F%E3%82%8B%E5%B1%95%E8%A6%A7%E4%BC%9A%E3%82%92%E9%91%91%E8%B3%9E%E3%81%97%E3%81%A6%E5%85%88%E6%97%A5%E6%9D%B1%E4%BA%AC%E9%A7%85%E3%81%AB%E3%81%BB%E3%81%A9%E8%BF%91%E3%81%84%E3%82%A2%E3%83%BC%E3%83%86%E3%82%A3%E3%82%BE%E3%83%B3%E7%BE%8E%E8%A1%93%E9%A4%A8%E6%97%A7%E3%83%96%E3%83%AA/28851408414528613/",
+    "https://www.facebook.com/groups/487715464667256/",
+    "https://m.facebook.com/100057613173304",
+    "https://www.facebook.com/hidenori.yanagida.5/",
+    "https://www.facebook.com/groups/661768685599819/",
+    "https://www.facebook.com/kaoru.morishita.1291/",
+    "https://www.facebook.com/groups/240696874851473/",
+    "https://www.facebook.com/61588497154880",
+    "https://www.facebook.com/kharagucih/videos/発信者の良心を問う誤情報を流した責任/1538742274096573/",
+    "https://www.facebook.com/akira.morikawa/"
    ],
    "engines": [
     "ddgs:google",
@@ -1260,18 +1696,38 @@
    "n_hits": 15
   },
   {
+   "query": "情報源の利害を問う読み方（利害当事者の予測・監視団体や調査会社の事業上の動機・4-131） note 社長",
+   "results": [
+    "https://note.com/egao_it/n/n371643a25ab6",
+    "https://note.com/hanseatic_league/n/nac30a2f038e5",
+    "https://note.com/uta__kuma/n/n93500934fb8e",
+    "https://note.com/tanabata_lab/n/n426e18637415",
+    "https://moneyworld.jp/news/detail?id=198575",
+    "https://navi.funda.jp/article/note",
+    "https://note.com/ttec_cvc/n/n0121bf93fe63",
+    "https://jp.weforum.org/stories/education-and-skills/whats-the-most-effective-way-to-take-notes",
+    "https://sites.google.com/a/otonomori2012.com/kanaconomori/blog/jiezaiqingbaowebmagajinnokurashi",
+    "https://www.comnico.jp/we-love-social/note_matome"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
    "query": "情報源の利害を問う読み方（利害当事者の予測・監視団体や調査会社の事業上の動機・4-131） X 投稿",
    "results": [
     "https://help.x.com/ja/resources/addressing-misleading-info",
-    "https://www.kalanchoe-law.com/post/%E7%99%BA%E4%BF%A1%E8%80%85%E6%83%85%E5%A0%B1%E9%96%8B%E7%A4%BA%E8%AB%8B%E6%B1%82%E3%81%AE%E6%89%8B%E9%A0%86%EF%BC%88twitter%E3%81%AE%E5%A0%B4%E5%90%88%EF%BC%89",
-    "https://ds-b.jp/dsmagazine/what-is-twitter/",
     "https://www.youtube.com/watch?v=t4zElltiKTM",
-    "https://www.koukoku.jp/service/suketto/marketer/sns/%E3%80%902025%E5%B9%B4%E6%9C%80%E6%96%B0%E3%80%91x%EF%BC%88%E6%97%A7twitter%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E5%A7%8B%E3%82%81%E6%96%B9%E3%81%8B%E3%82%89%E6%B4%BB%E7%94%A8%E6%96%B9%E6%B3%95/",
-    "https://d-m-f.jp/blog/0035-2/",
-    "https://cyberarts.tokyo/archives/8669",
-    "https://www.humancentrix.com/columns/x-btob-marketing",
-    "https://kanji.reader.bz/情報源",
-    "https://kotobank.jp/word/情報源-533297"
+    "https://curve.co.jp/column/x-content-plan/",
+    "https://www.quocard.com/business/column/article/x_marketing/",
+    "https://www.gov-online.go.jp/article/202403/entry-5920.html",
+    "https://eic.law/it/x-twitter_toraburu/x-sender-information-disclosure/",
+    "https://ds-b.jp/dsmagazine/what-is-twitter/",
+    "https://www.authense.jp/defamation/column/disclosure-request/28/",
+    "https://kotobank.jp/word/情報源-533297",
+    "https://kanji.reader.bz/情報源"
    ],
    "engines": [
     "ddgs:bing",
@@ -1283,18 +1739,18 @@
    "query": "source interest bias stakeholder forecast verification analyst site:linkedin.com",
    "results": [
     "https://www.linkedin.com/in/ojasphansekar",
-    "https://gh.linkedin.com/in/justice-hanson",
-    "https://www.linkedin.com/in/enriquerosero",
-    "https://uk.linkedin.com/in/fiona-spuler-0812a6159",
-    "https://de.linkedin.com/in/yukta-pai",
-    "https://www.linkedin.com/in/oliviagyapong32116",
-    "https://www.linkedin.com/in/khem-raj-bhatt",
-    "https://www.linkedin.com/in/williamchiu",
-    "https://www.linkedin.com/in/svetoslav-gasharov-95249540",
-    "https://www.linkedin.com/in/shaneausleybutler"
+    "https://www.linkedin.com/in/sathvik-yerragolla-4184ab191",
+    "https://in.linkedin.com/in/diksha-rana-5484a2212",
+    "https://ng.linkedin.com/in/dnokafor",
+    "https://www.linkedin.com/in/neelima-verma-data-science",
+    "https://ng.linkedin.com/in/oyindamola-popoola",
+    "https://www.linkedin.com/in/jonathan-cohodas-8958158",
+    "https://www.linkedin.com/in/asvitha-vibeeshanan-566479185",
+    "https://www.linkedin.com/in/leonardo-salim-saker-chaves-82406a3a/pt",
+    "https://www.linkedin.com/in/svetoslav-gasharov-95249540"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -1304,903 +1760,465 @@
  "new_this_run": {
   "手順・やり方": [
    {
-    "quote": "しかし、多くの人はこの「情報の信頼性を見極める方法」について体系的に学ぶ機会がありません",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "quote": "そして相手方が、情報源または作成の方法・状況が信頼性の欠如を示すことを明らかにしないことである[8]",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "この記事では、情報の信頼性を判断するための具体的な基準と方法について、一般的には語られないポイントも含めて詳しく解説します",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "quote": "議論学者のウォルトンらは、日常的な推論の型を「議論のスキーム」として整理し、各スキームに、その推論を受け入れる前に確かめるべき「批判的問い」を付している",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "2. 透明性: 情報の出所と方法論の開示",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "quote": "また、この判決は、記事がどの文書類型に当たるかという分類によってではなく、記事が作られた条件の評価によって採否を決めた",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "信頼できる情報源は、情報の出所や収集方法、分析手法などを明確に開示しています",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "quote": "同じ方法による独立な反復は、偶然の誤りを減らすが、その方法に共通する系統的な誤りを減らさない",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "例えば、調査結果を報告する際には、サンプルサイズ、調査方法、調査期間、誤差範囲などの基本的な情報が明記されているべきです",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "quote": "系統的な誤りを検査するのは、誤りの原因が異なる方法による一致である",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "情報のファクトチェック：プロが実践する3ステップ",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "quote": "紹介文が主因として挙げた検証体制の不在は、報告を受けた側が独立の方法で照合する段階がなかったことを意味する",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "情報の信頼性を確認するための実践的な方法として、プロのジャーナリストや研究者が日常的に行っているファクトチェックの手法を紹介します",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "quote": "2016年には、ギルバートらが、追試の条件の違いや再現率の推定方法に統計上の誤りがあり、データはむしろ高い再現性と整合すると論じるコメントを発表し、元の研究グループは、そのコメントの推定にも問題があり、楽観的な結論も悲観的な結論もまだ正当化されないと応答した[33][34]",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "ステップ1：一次情報へのさかのぼり",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "quote": "2025年の研究は、参照文献の数しか報告していない研究について引用の数を補完する方法を採っており、2015年の28件をその方法で計算し直すと全体の誤りの割合は17.0%になる",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "ステップ2：複数の独立した情報源による交差検証",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "quote": "出典を気にしていなかった読み手が、原典を確認する習慣を身につけ、誤引用をいくつか発見すると、情報の正しさを見分ける方法を得たと感じる",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "ステップ3：批判的思考による分析",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "quote": "能力の低い者ほど自己評価を過大にするという元の知見について、ギニャックとザイェンコフスキは、従来の分析方法の多くが統計的な人工物を含みうることを指摘し、個人差のデータで仮説を検定する適切な方法を示している[44]",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "3. サンプルサイズや研究方法は適切か",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "quote": "9.7 ある分野の経歴は、別の課題での検証手順を保証しない",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "ここでは、情報リテラシーを効果的に高めるための具体的な方法を紹介します",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "quote": "示されているのは、ある分野で身につけた知識や経歴が、別の課題で適切な検証手順を用いることを保証しないことである",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "デジタル技術の発展により、情報の生成・拡散の方法は劇的に変化しています",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "quote": "経歴が手順の使用を保証しないことは、経験の程度が判断の質を予測しないことを意味しない",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "特にAIの発達により、従来の情報評価の方法だけでは不十分になりつつあります",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "quote": "経験は、手順の習得を通じて判断に影響しうる",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "ここでは、デジタル時代特有の「情報の罠」とその回避方法について解説します",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "quote": "その場合、「にわか」という分類は、検証手順を使っているかどうかの粗い代理指標になる",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ニュース情報源を増やす方法：情報の出どころで整理するリストの作り方 - FoneClaw",
-    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "方法、対象、条件、限界を見る",
-    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "一方、記事Eには、接続方法、音量設定、試した環境、観察の限界を明示した独自テストがあるとします",
-    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "代表の記事から関連リンクとして残し、読む頻度だけ下げる方法があります",
-    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "例えば週に一度15分を取り、一つのテーマと直近の数項目だけを点検する方法を提案します",
-    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "リストを見直して「発売後の独自検証をまだ読めていない」などの不足が残ったら、私たちのFoneClawカスタムニュースで、そのテーマを継続して追う方法があります",
-    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "2. 判断・実行の手順",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "この補講では、発信元・時期・対象・数値を照合する方法を、具体例と独自の確認問題で練習します",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "このページは、検索した情報の根拠を確認する手順を扱います",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "一次情報でも発信者の利害や調査方法を確認し、二次情報は元資料までたどります",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "発信者、更新日、根拠、対象範囲、調査方法、訂正履歴を確認する",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "検索語を追加・除外し、目的の情報源へ絞る方法を選ぶ",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "選択肢を読むときは、用語だけでなく、目的に合う行動、条件を満たす手順、誤りの原因を確認します",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "提出期限が近い場合は、確かめられた別の資料に絞り、調べた範囲を明記する方法があります",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "二つの割合を比べる際には、質問文や回答方法、対象学年、調査期間が同じかも確認します",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "グラフの色や大きな文字よりも、注記や集計方法へ戻る作業が先です",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "別々の調査が同じ結果でも、双方の方法に似た偏りがあるかもしれません",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "元の調査票と集計条件を確かめ、必要なら別の方法で集められた資料を探します",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "資料の数を誇張せず、分かった範囲と調査方法の限界を説明するのが適切です",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "学習上の相談なら、個人を特定する情報を載せず、確認したい論点だけを先生や保護者に説明する方法を考えてください",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "調査方法、対象範囲、更新日、利害、誤りや訂正の有無を確認します",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "例えば、医療情報を調べる場合、医師や医学研究者による情報と、特定の商品を販売するためのマーケティングサイトによる情報では、信頼性に大きな差があります",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "例えば、調査結果を報告する際には、サンプルサイズ、調査方法、調査期間、誤差範囲などの基本的な情報が明記されているべきです",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "例えば、特定の製品についての情報を調べる場合、その製品のメーカーが直接提供している情報と、独立した消費者団体や第三者機関による評価では、客観性に大きな違いがあります",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "例えば、政治的な報道において、政権交代や支持率の変動に関わらず、同じ基準で批判的検証を行っているメディアは信頼性が高いと言えます",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "例えば、社会問題についての報道では、様々な利害関係者や専門家の意見を幅広く取り上げ、読者が多角的に問題を理解できるよう配慮しているかどうかが重要です",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "例えば、AIや機械学習の分野では、数ヶ月で新たな手法やモデルが登場し、従来の「ベストプラクティス」が書き換えられることがあります",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "例えば、「ある研究によると〜」という記事を読んだ場合、その研究論文自体を確認することで、記事の解釈が正確かどうかを判断できます",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "例えば、ある企業の業績に関する情報を調査する場合、その企業の公式発表だけでなく、独立したアナリストのレポート、業界団体の統計、競合他社との比較データなど、異なる視点からの情報を収集して検証することで、より正確な全体像を把握できます",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "例えば、「製品Aを使用した100人中95人が効果を実感！」という広告を見た場合、サンプルの選び方、「効果」の定義、比較対象（プラセボ効果の考慮）などを検討することで、この主張の信頼性をより適切に評価できます",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "例えば、経済ニュースを追う場合、保守系と革新系のメディア、国内と海外のメディア、そして専門家のコラムや学術的な経済分析など、複数の視点から情報を収集することで、より立体的な理解が可能になります",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "例えば、テクノロジー分野であれば、速報性に優れたニュースサイト、詳細な分析を提供する専門メディア、実務者の知見が得られる技術ブログ、学術的裏付けのある研究論文など、目的に応じた情報源のポートフォリオを構築しておくと効率的です",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "1. プライベートブラウジングや異なるブラウザを使用して検索結果を比較する",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "例えば、ある社会問題について調査する場合、自分の普段使用するアカウントでの検索結果と、プライベートブラウジングモードでの検索結果を比較することで、パーソナライズの影響を把握できます",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "例えば、SNSで大量のシェアを集めている衝撃的なニュースに接した場合、即座に反応する前に、複数の信頼できる情報源でその内容を確認し、全体の文脈を理解することが重要です",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "6. 記述的リサーチ：統計データ、市場調査レポート、アンケート結果",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "FoneClawカスタムニュースは、残った疑問を追う補助として使い、結果の出典を実際に開いて確認してください",
-    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "例えば「ワイヤレススピーカーについて、発表内容と実際の使用条件の違いを追いたい」という目的を仮に置きます",
-    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "挙げた確認先は役割の例であり、特定の媒体を調査して評価した結果ではありません",
-    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "例えば週に一度15分を取り、一つのテーマと直近の数項目だけを点検する方法を提案します",
-    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "「この記述は発表からの引用か、独自に確認した結果か」と追加質問し、判明した情報をリストへ戻します",
-    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "通信やAndroidのバックグラウンド制限で遅れる場合があるため、指定時刻の結果を前提にしないでください",
-    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "練習ケース1：去年の延期案内が今日届いた",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "練習ケース2：回答者の8割は、全員の8割か",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "練習ケース3：三つの記事と一つの調査",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "検索結果の順位だけで信用せず、根拠までたどる",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "この講の問い：検索結果の一番上に表示されたページは、最も正しい情報なのか",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "検索結果やAIの回答を見つけたら、内容を読んで終わらず、その主張を支える資料までたどります",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "記事が調査結果を紹介しているなら、記事同士を数えるのではなく同じ調査票・集計表へ戻ります",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "本稿のケースは、その授業の転載ではなく、家庭でも判断の理由を言葉にするために作った練習です",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "元資料が調査予定を告知しているだけなら、実施済みの結果として書くこともできません",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ケース1の判断過程を見る",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ケース2の計算と、言える範囲を見る",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "別々の調査が同じ結果でも、双方の方法に似た偏りがあるかもしれません",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "反対に結果が違う場合には、直ちにどちらかを誤りとせず、時期・地域・対象者・質問の意味を比べます",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ケース3の理由と次の行動を見る",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "表現が一致するのは、同じ資料を使った結果かもしれません",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "同様に、特定の政治団体や業界団体から資金提供を受けている研究機関は、その支援者に有利な結論を導き出す傾向があるかもしれません",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "2. 引用されている研究や統計の年代：古いデータに基づいた結論は現在の状況を正確に反映していない可能性がある",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ステップ1：一次情報へのさかのぼり",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "信頼性を確認するためには、可能な限り「一次情報」まで遡ることが重要です",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "4. 統計データの場合は、政府機関や研究機関の公式発表を参照",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "例えば、ある企業の業績に関する情報を調査する場合、その企業の公式発表だけでなく、独立したアナリストのレポート、業界団体の統計、競合他社との比較データなど、異なる視点からの情報を収集して検証することで、より正確な全体像を把握できます",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "1. 情報源同士が独立していることを確認（同じ一次情報を引用しているだけではない）",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "6. 記述的リサーチ：統計データ、市場調査レポート、アンケート結果",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "例えば、ある業界の将来性を評価する場合、市場調査レポートの統計データ（定量）、業界リーダーへのインタビュー（定性）、学術研究の予測（理論）など、異なる種類の情報を組み合わせることで、より立体的な理解が可能になります",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "7. 一次情報源は何か？： 可能であれば元の情報源まで遡れるか",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "3. 可能な限り一次情報源まで遡る",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "主張を一文に分け、発信者・根拠・日付・一次情報・別資料との一致を確認し、確認できないときは『不明』のまま拡散しないことが情報評価の基本です",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "一次情報でも発信者の利害や調査方法を確認し、二次情報は元資料までたどります",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "URLの末尾や見た目だけで公的機関のページだと判断する",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "同じ一次情報を転載した複数記事を、独立した複数根拠として数える",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "古い統計や切り取られたグラフを、現在や別の集団へそのまま当てはめる",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "一次情報と二次情報、事実と意見、相関と因果を区別する",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "賛成側の語だけでなく反対側の語、正式名称、旧名称、統計名、PDF、調査主体名でも探すと、同じ主張を別方向から確かめられます",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "画像は逆画像検索や撮影時期・場所の手掛かり、統計は分母・定義・欠測、グラフは軸・切断・比較期間まで確認します",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "① 報告書が一次情報、ニュース記事が二次情報である",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "② ニュース記事が一次情報、報告書が二次情報である",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "当事者・制度所管機関・原研究が直接公表したものが一次情報、それを報道・解説・要約したものが二次情報です",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "二次情報を読んだら元資料までたどるのが原則で、一次情報であっても発信者の利害や調査方法の確認は必要です",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "共通テスト・情報関係基礎・私大の問題と正解 64本のPDF",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "このページの内容を1つのPDFにまとめました",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "このページの問題・解答解説（PDF・7ページ）",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "過去に誤った情報を訂正せずに放置しているメディアや、センセーショナルな見出しで内容を歪めて伝える傾向のある情報源には注意が必要です",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "3. 独立性と利益相反: 隠れたバイアスを見抜く",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "逆に、その時々の「人気のある意見」に合わせて論調を変えるような情報源は注意が必要です",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "また、過去の誤りに対する対応も重要な指標です",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "また、自分の既存の信念や価値観に合致する情報だけを選択的に受け入れる「確証バイアス」に陥らないよう、意識的に多様な情報源からの情報を取り入れることも大切です",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "収集した情報を鵜呑みにせず、批判的思考を用いて分析することが重要です",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "2. 各情報源の特性（強み・弱み・バイアスの傾向）を記録する",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ここでは、デジタル時代特有の「情報の罠」とその回避方法について解説します",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "アルゴリズムバイアス：「パーソナライズされた真実」の危険性",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "4. 相違点については、その理由を分析する（情報源のバイアス、時間的変化、文脈の違いなど）",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "それぞれの情報源が持つ限界やバイアスを相互に補完することで、単一の情報源に依存するよりも信頼性の高い結論を導き出せます",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "4. 情報源に利益相反はないか？：経済的インセンティブやイデオロギー的バイアスの可能性",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "9. デジタル時代特有の情報の罠（ディープフェイク、アルゴリズムバイアス、情報のゲーミフィケーション）に注意する",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "発表文を使っていること自体は、情報が誤りだという意味ではありません",
-    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "4. 間違いやすいポイント",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "正しいか誤りかの二択を急ぎ、未確認という結論を避ける",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "選択肢を読むときは、用語だけでなく、目的に合う行動、条件を満たす手順、誤りの原因を確認します",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "誤りの有無を、文章の丁寧さや回答の自信で決めないようにします",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "反対に結果が違う場合には、直ちにどちらかを誤りとせず、時期・地域・対象者・質問の意味を比べます",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ただし「元資料が一つだから内容は誤り」とも言えません",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "調査方法、対象範囲、更新日、利害、誤りや訂正の有無を確認します",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "訂正履歴が公開されていることは、誤りがない証明ではなく、修正可能性を示す材料です",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "② 正しいか誤りかの二択で無理にでも判断を下す",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "政府広報オンライン インターネット上の偽情報や誤情報にご注意",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    }
   ],
   "突き合わせ・推定": [
    {
-    "quote": "例えば、政治的な報道において、政権交代や支持率の変動に関わらず、同じ基準で批判的検証を行っているメディアは信頼性が高いと言えます",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "quote": "原典との照合で引用の誤りを見つけた経験から、原文に書かれたことは正しいという規則を導くこと",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "3. 最新の関連情報との整合性：その後に発表された研究や情報と矛盾していないか確認する",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "quote": "これらは関連研究から立てた仮説であり、仮説ごとに、検証に必要な観察を特定できる",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "ステップ2：複数の独立した情報源による交差検証",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "quote": "第二と第三の問いについては、関連する研究から検証可能な仮説を立てるところまでが根拠の届く範囲であり、特定の集団でこの言い方がどれだけ用いられるか、ある個人がなぜそれを用いたかは、対象となる判断と発話を直接調べなければ確定しない",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "例えば、ある企業の業績に関する情報を調査する場合、その企業の公式発表だけでなく、独立したアナリストのレポート、業界団体の統計、競合他社との比較データなど、異なる視点からの情報を収集して検証することで、より正確な全体像を把握できます",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "quote": "この区別に従うと、真正な虚偽報告という組み合わせは矛盾なく成立する",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "3. 当初の予測や分析がどの程度的中したかを検証する",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "quote": "日本の民事訴訟法228条1項は、文書の成立が真正であることを証明しなければならないと定め、同条4項は、私文書に本人または代理人の署名または押印があるときは、真正に成立したものと推定すると定めている",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "4. 技術的検証：可能であれば、メタデータの確認やフォレンジック分析を行う",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "quote": "しかし228条4項は、文書の真正な成立を推定するにとどまり、文書に示された内容が信用できるかどうか、すなわち実質的証拠力については何も規定していない[4]",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "1. 強い感情反応を引き起こす情報に対しては特に慎重に検証する",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "quote": "誤りの頻度を推定するには、別の標本と調査設計が必要である",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "情報の統合と批判的分析：「三角測量」アプローチ",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "quote": "2.4 一次資料同士が矛盾するとき",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "複数の情報源から得られた情報を効果的に統合し、より信頼性の高い結論を導き出すための「三角測量」アプローチを紹介します",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "quote": "規則が矛盾を生むため、二つの資料を選別するには、観察条件、作成の事情、他の証拠との関係など、一次性以外の基準を導入しなければならない",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "8. 他の信頼できる情報源でも確認できるか？：複数の独立した情報源による交差検証",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "quote": "この矛盾を避けるために、「誤った記述を含む資料は本当の一次資料ではない」と規則を修正すると、ある資料が一次資料かどうかを判定するために、先に記述の真偽を判定しなければならなくなる",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "4. 複数の独立した情報源による交差検証を行う",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "quote": "ヒュームは『人間知性研究』第10節「奇跡について」で、証言一般について、証言への信頼は、報告と事実が一致してきたという経験に由来し、証人同士の矛盾、証人の少なさや人柄への疑い、証人の利害、ためらいや過度の断言によって弱められると論じた[16]",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "8. 情報の事後検証（フォローアップ）を習慣づける",
-    "url": "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "quote": "シュームとケリーは1973年、複数の信頼性の不完全な情報源からの一致する報告や矛盾する報告の推論上の効果を表す式を、独立性と条件付き独立性についての明示的な仮定のもとで導いた[19]",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "掲載日、更新日、元資料の日付を照合する",
-    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
+    "quote": "二人はさらに、引用者が既存の引用から書誌情報を写すか原論文を確認するかの確率モデルを立て、原論文を確認した引用者は約20%と推定した",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "ただし、発表側の主張を別の媒体が繰り返しただけなら、独立した検証が加わったとは数えません",
-    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
+    "quote": "ただし、このモデルでいう原論文の確認には、信頼できる書誌データベースを確認することも含まれており、推定値は本文を読んだ人の割合を直接観察したものではない[21]",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "公表側の説明であり、実使用の独立検証とは限らない",
-    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
+    "quote": "7.2 公式の戦果報告が、検証されないまま伝達された事例",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "第三は、採用された証拠がどれだけの重みをもつかの問題であり、104条(e)は、証拠の採否を裁判官が判断する手続が、他の証拠の重みや信用性に関する証拠を陪審の前に提出する当事者の権利を制限しないと定めている[7]",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "リストを見直して「発売後の独自検証をまだ読めていない」などの不足が残ったら、私たちのFoneClawカスタムニュースで、そのテーマを継続して追う方法があります",
-    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
+    "quote": "真正性が認証されても、陳述内容の真実を証明するための採用が認められるとは限らず、採用されても、その重みは事実認定者が判断する",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "依頼の例は「ワイヤレススピーカーの新製品について、発表以外の独自検証と、公開された技術資料の更新を朝に確認したい」です",
-    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
+    "quote": "1961年のDallas County v. Commercial Union Assurance Co.事件で、第5巡回区控訴裁判所は、郡庁舎の塔の崩壊原因をめぐる争いにおいて、58年前の地方紙に掲載された、建設中の庁舎で火災があったという記事を証拠として採用した原審の判断を支持した",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "資料や検証記事が必ず見つかる保証もありません",
-    "url": "https://www.foneclaw.ai/ja/diversify-news-sources.html",
+    "quote": "判決は、この記事が業務記録にも古文書にも、その他の既存の伝聞例外にも当たらないことを明示したうえで、二つの事情を合わせて採用を認めた",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "この補講では、発信元・時期・対象・数値を照合する方法を、具体例と独自の確認問題で練習します",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
+    "quote": "また、この推論規則を無条件に採用する受け手に対しては、真正な文書を発行できる立場にある者が、現実を変えずに、文書に書く内容を選ぶだけで、受け手に命題を真と判定させることができる",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "情報の信頼性はサイト全体の雰囲気ではなく、検証したい主張ごとに、誰が・いつ・何を根拠に述べたかを確かめます",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
+    "quote": "業務記録や公的記録に事項が記載されていないことを、その事項が起きなかったことの証拠として用いるには、その種の事項について記録が定常的に作成・保管されていたことが要件とされる[8]",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "検索したいテーマを、検証可能な一つの主張へ分ける",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
+    "quote": "元の研究の97%が統計的に有意な結果を報告していたのに対し、追試で有意な結果が得られたのは36%であり、追試の効果量の平均は元の研究のおよそ半分だった[32]",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "偽・誤情報を拡散しないための検証順序を並べる",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
+    "quote": "2016年には、ギルバートらが、追試の条件の違いや再現率の推定方法に統計上の誤りがあり、データはむしろ高い再現性と整合すると論じるコメントを発表し、元の研究グループは、そのコメントの推定にも問題があり、楽観的な結論も悲観的な結論もまだ正当化されないと応答した[33][34]",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "同省の情報モラル教育の実践例でも、生成映像を扱う際に、出典や公式発表を照合してから共有する学習が紹介されています",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
+    "quote": "能力の低い者ほど自己評価を過大にするという元の知見について、ギニャックとザイェンコフスキは、従来の分析方法の多くが統計的な人工物を含みうることを指摘し、個人差のデータで仮説を検定する適切な方法を示している[44]",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "自分が最初に信じた結論に合う資料だけを選ばず、食い違いの理由を言えるかを確認してください",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
+    "quote": "後者の規則を採用した読み手は、調査を終える操作と、命題を真と判定する操作を、一度に行える",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "記事全体へ一つの信頼度を付けるのではなく、検証したい文を一つずつ取り出し、その文を支えるデータや原文があるかを確認します",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
+    "quote": "この言い方を用いると、話し手は、結論を通す場面では自分の読み方を相手に採用させ、読み方を問われた場面では「自分の意見ではない」と答えることができる",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "順位を決める仕組みと、内容の検証を分けます",
-    "url": "https://sukyojuku.com/joho1-information-search-fact-check/",
+    "quote": "話し手がなぜこの言い方を用いるのかを実証的に調べるには、話し手の私的な確信と、話し手の公的な発言とを別々に測る必要がある",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "[1] Yale University Library, \"Find & Discover,\" Primary Sources at Yale.",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "https://www.interpares.org/display_file/ip3_intellectual_framework.pdf",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "[3] Binghamton University Libraries, \"Evaluating Primary Sources,\" Subject Guides: History.",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "一次性という条件を満たしても排除されない誤りの経路が現実に存在するかどうかは、事例と実証研究によって確かめられる",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "実質的証拠力は、同法247条により、裁判所が口頭弁論の全趣旨と証拠調べの結果を考慮して、自由な心証によって判断する[5]",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "結論の強さは、記録の生成・保存・発見の条件を評価した結果に応じて決まる",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "検査の結果を左右するのは前提と推論規則であり、著者が誰かではない",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "次の五つの事例は、一次性という条件を満たしても排除されない誤りの経路が、現実に存在することを示す",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "事例が示すのは誤りの経路が存在することであり、一次資料一般がどの程度誤っているかではない",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この結果から、すべての目撃証言が不正確だと結論することはできない",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "また、この結果だけからは、参加者の記憶そのものが変わったのか、回答の基準が変わったのかを区別できず、参加者の誠実さも測定されていない",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "7.2 公式の戦果報告が、検証されないまま伝達された事例",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この事例は、それ自体が、命題ごとに必要な証拠が異なることを示している",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "7.3 原著論文に、元の実験と対応しない提示が含まれていた事例",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この事例で誤りを特定した作業は、論文の記述を読み返すことではなかった",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "論文は実験結果の一次報告であり、その著者がその雑誌に投稿した論文であるという意味での真正性は争われていない",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この事例が示すのは、公刊された原著論文に、報告内容と実験的根拠との対応を欠く箇所が存在しうることであり、その箇所を特定する作業は論文の外にある資料を必要としたということである",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "7.4 公表された一次研究だけを集めると、全体の推定が偏る事例",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "台湾沖航空戦の戦果報告、STAP細胞の原著論文、公表されなかった抗うつ薬の臨床試験、心理学研究の追試は、一次性という条件を満たしても排除されない誤りの経路が現実に存在することを示している",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "原典との照合で引用の誤りを見つけた経験から、原文に書かれたことは正しいという規則を導くこと",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "一次性という条件を満たしても排除されない誤りの経路が現実に存在するかどうかは、事例と実証研究によって確かめられる",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "正確性とは、データや記録が精密で、正しく、真実に即し、誤りや歪みを含まない程度である[2]",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ある機関が正規の手続で発行した報告書に誤りがあれば、その報告書はその機関の報告書として真正であり、記述は不正確である",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "誤りの頻度を推定するには、別の標本と調査設計が必要である",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "誤った観測を一字一句正確に保存すれば、誤りが一字一句正確に残る",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "第二に、資料が互いに独立であっても、誤りうる資料を有限個集めることは、結論の確実性を保証しない",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "独立に作成された資料であっても、同じ測定装置の欠陥、同じ分類基準の誤り、同じ噂を情報源として共有していれば、資料同士の一致は共通の誤りから生じうる",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "同じ方法による独立な反復は、偶然の誤りを減らすが、その方法に共通する系統的な誤りを減らさない",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "系統的な誤りを検査するのは、誤りの原因が異なる方法による一致である",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "7 一次性では排除できない誤りの経路",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "次の五つの事例は、一次性という条件を満たしても排除されない誤りの経路が、現実に存在することを示す",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "事例が示すのは誤りの経路が存在することであり、一次資料一般がどの程度誤っているかではない",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "誤りが記憶の段階で生じたのか、報告の段階で生じたのかという区別に対しても、「一次資料である」という判定は何の情報も加えない",
+    "url": "https://note.com/reading_monkey/n/nc163a82be160",
+    "pass": 3,
+    "first_seen": "2026-12-01"
    }
   ]
  },
- "runs": 1,
+ "runs": 2,
  "first_researched_at": "2026-11-09T17:43:50.303609+00:00"
 }

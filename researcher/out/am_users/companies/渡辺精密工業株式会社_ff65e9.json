@@ -1,0 +1,1969 @@
+{
+ "name": "渡辺精密工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T04:29:15.794422+00:00",
+ "official_url": "http://www.wsl-g.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "従業員数": [
+   {
+    "label": "社員数",
+    "value": "４０名 (2026年7月7日現在)",
+    "url": "https://wsl-g.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "40名 (2026年7月7日現在)",
+    "url": "https://tenshoku.mynavi.jp/company/463730/",
+    "pass": 3
+   },
+   {
+    "label": "社員数",
+    "value": "42名",
+    "url": "https://toiku-shukatsu.net/search/company/TC0362/index.html",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "名古屋市港区十一屋一丁目59-1",
+    "url": "https://wsl-g.co.jp/problem/20260903/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "名古屋市港区十一屋一丁目59-1",
+    "url": "https://wsl-g.co.jp/problem/20260603/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "名古屋市港区十一屋一丁目59-1",
+    "url": "https://wsl-g.co.jp/problem/20260228/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "名古屋市港区十一屋一丁目59-1",
+    "url": "https://wsl-g.co.jp/problem/20260124/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "名古屋市港区十一屋一丁目59-1",
+    "url": "https://wsl-g.co.jp/problem/20260116/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "名古屋市港区十一屋一丁目59-1",
+    "url": "https://wsl-g.co.jp/problem/20260831/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "名古屋市港区十一屋一丁目59-1",
+    "url": "https://wsl-g.co.jp/problem/20260318/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "名古屋市港区十一屋一丁目59-1",
+    "url": "https://wsl-g.co.jp/problem/20260304/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "名古屋市港区十一屋一丁目59-1",
+    "url": "https://wsl-g.co.jp/problem/20261125/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "名古屋市港区十一屋一丁目59-1",
+    "url": "https://wsl-g.co.jp/problem/20261123/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "名古屋市港区十一屋一丁目59-1",
+    "url": "https://wsl-g.co.jp/problem/20260826/",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "愛知県名古屋市港区十一屋一丁目59-1",
+    "url": "https://tenshoku.mynavi.jp/company/463730/",
+    "pass": 3
+   },
+   {
+    "label": "住所",
+    "value": "名古屋市港区十一屋一丁目59番地の1",
+    "url": "https://toiku-shukatsu.net/search/company/TC0362/index.html",
+    "pass": 3
+   },
+   {
+    "label": "所在地",
+    "value": "愛知県名古屋市港区十一屋一丁目59番地の1",
+    "url": "https://toiku-shukatsu.net/search/company/TC0362/index.html",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "航空宇宙部品、ゲージ、治工具、加工部品等の設計・製作 JISQ9100、ISO9001（BSKA0328)） 認証範囲「航空・宇宙用の機械加工部品・ゲージ・治工具の製造（一般産業用も含む） MSJ4000（MHIY-7075）",
+    "url": "https://tenshoku.mynavi.jp/company/463730/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　寺西 正明",
+    "url": "https://tenshoku.mynavi.jp/company/463730/",
+    "pass": 3
+   },
+   {
+    "label": "代表者名",
+    "value": "代表取締役社長 寺西正明",
+    "url": "https://toiku-shukatsu.net/search/company/TC0362/index.html",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "渡辺精密工業の製品、課題解決はこちら",
+    "url": "https://wsl-g.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品を目的に合わせて固定するための受け治具のうち、球面で受ける形状のご相談にお応えしました",
+    "url": "https://wsl-g.co.jp/products/sphere/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "ミツトヨなどで販売されている既製品の球面測定子では対応できない寸法に、OBDゲージ用などの特注球面測定子で対応します",
+    "url": "https://wsl-g.co.jp/products/sphere/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の穴位置度、面位置度、穴径や深さなど複数項目をまとめて判定するゲージ",
+    "url": "https://wsl-g.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "球面にブリューペーストを塗布して製品に当て、ペーストが製品に写った量で合否を判定するゲージ",
+    "url": "https://wsl-g.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "テーパー部にブリューペーストを塗布して製品に当て、ペーストが製品に写った量で合否を判定するゲージ",
+    "url": "https://wsl-g.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "また、精度が外れた製品や",
+    "url": "https://wsl-g.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "製品のスプライン部を測定したいがどう進めればよいか分からない、というお悩みにお応えした事例を紹介します",
+    "url": "https://wsl-g.co.jp/products/spline-serration/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "R付きの異形状リングで4ミクロン公差と耐摩耗性を両立し、製品以上の精度と長期安定性を持つマスターゲージを実現しました",
+    "url": "https://wsl-g.co.jp/products/ringgauge/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "製品にある溝の深さを測定したいというご要望に対し、溝深さゲージのゼロ合わせに使う原器を製作しました",
+    "url": "https://wsl-g.co.jp/products/master/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "位置合わせ・芯出し確認を高精度・高耐久で標準化し、摩耗しにくく長寿命な専用測定工具として、既製品では難しい精度と操作性を実現しました",
+    "url": "https://wsl-g.co.jp/products/non-jis/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "軽量・低摩耗・熱変位対策を両立し、樹脂製品の検査に最適な限界プラグゲージを設計しました",
+    "url": "https://wsl-g.co.jp/products/non-jis/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "製品に入る通り側の摩耗が早いというお悩みに対し、通り側のみにTINコートを施して寿命を伸ばしました",
+    "url": "https://wsl-g.co.jp/products/non-jis/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "働きやすい、仕事が楽しい＝＞良い製品＝＞お客様の信頼 の好循環！",
+    "url": "https://wsl-g.co.jp/recruits/",
+    "pass": 1
+   },
+   {
+    "quote": "仕事内容： ”誇り”を持てる唯一無二の製品づくり",
+    "url": "https://wsl-g.co.jp/recruits/",
+    "pass": 1
+   },
+   {
+    "quote": "クルマや飛行機の新製品生産やモデルチェンジ・マイナーチェンジのたびに必要になるゲージは、",
+    "url": "https://wsl-g.co.jp/recruits/",
+    "pass": 1
+   },
+   {
+    "quote": "■「製品もつくるが人もつくる」それが渡辺精密",
+    "url": "https://wsl-g.co.jp/recruits/",
+    "pass": 1
+   },
+   {
+    "quote": "本製品では、",
+    "url": "https://wsl-g.co.jp/problem/20260903/",
+    "pass": 1
+   },
+   {
+    "quote": "このレベルの製品を製作できる企業は、日本でも限られています",
+    "url": "https://wsl-g.co.jp/problem/20260903/",
+    "pass": 1
+   },
+   {
+    "quote": "渡辺精密工業の製品例は、こちら ＝＝＞",
+    "url": "https://wsl-g.co.jp/problem/20260903/",
+    "pass": 1
+   },
+   {
+    "quote": "製品名、寸法、材質、数量、用途、業界、写真、図面、納入先などについては、実際の案件が特定されないよう事実とは異なる内容に変更している場合があります",
+    "url": "https://wsl-g.co.jp/problem/20260903/",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、実際に当社が納入した製品や現物写真とは一致しない場合があります",
+    "url": "https://wsl-g.co.jp/problem/20260903/",
+    "pass": 1
+   },
+   {
+    "quote": "本製品は、お客様の測定工程において使用される『基準台』です",
+    "url": "https://wsl-g.co.jp/problem/20260603/",
+    "pass": 1
+   },
+   {
+    "quote": "本製品の最大の特徴は、複数の精度要素が連動している点です",
+    "url": "https://wsl-g.co.jp/problem/20260603/",
+    "pass": 1
+   },
+   {
+    "quote": "渡辺精密工業の製品例は、こちら ＝＝＞",
+    "url": "https://wsl-g.co.jp/problem/20260603/",
+    "pass": 1
+   },
+   {
+    "quote": "製品名、寸法、材質、数量、用途、業界、写真、図面、納入先などについては、実際の案件が特定されないよう事実とは異なる内容に変更している場合があります",
+    "url": "https://wsl-g.co.jp/problem/20260603/",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、実際に当社が納入した製品や現物写真とは一致しない場合があります",
+    "url": "https://wsl-g.co.jp/problem/20260603/",
+    "pass": 1
+   },
+   {
+    "quote": "本製品では、",
+    "url": "https://wsl-g.co.jp/problem/20260228/",
+    "pass": 1
+   },
+   {
+    "quote": "渡辺精密工業の製品例は、こちら ＝＝＞",
+    "url": "https://wsl-g.co.jp/problem/20260228/",
+    "pass": 1
+   },
+   {
+    "quote": "製品名、寸法、材質、数量、用途、業界、写真、図面、納入先などについては、実際の案件が特定されないよう事実とは異なる内容に変更している場合があります",
+    "url": "https://wsl-g.co.jp/problem/20260228/",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、実際に当社が納入した製品や現物写真とは一致しない場合があります",
+    "url": "https://wsl-g.co.jp/problem/20260228/",
+    "pass": 1
+   },
+   {
+    "quote": "渡辺精密工業の製品例は、こちら ＝＝＞",
+    "url": "https://wsl-g.co.jp/problem/20260124/",
+    "pass": 1
+   },
+   {
+    "quote": "製品名、寸法、材質、数量、用途、業界、写真、図面、納入先などについては、実際の案件が特定されないよう事実とは異なる内容に変更している場合があります",
+    "url": "https://wsl-g.co.jp/problem/20260124/",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、実際に当社が納入した製品や現物写真とは一致しない場合があります",
+    "url": "https://wsl-g.co.jp/problem/20260124/",
+    "pass": 1
+   },
+   {
+    "quote": "品名：製品受けピン（3点セット）",
+    "url": "https://wsl-g.co.jp/problem/20260116/",
+    "pass": 1
+   },
+   {
+    "quote": "用途：球面3点で製品を支持し、測定基準（データム）を構築する治具用ピン",
+    "url": "https://wsl-g.co.jp/problem/20260116/",
+    "pass": 1
+   },
+   {
+    "quote": "本製品は、長期使用で発生する摩耗・精度低下の課題に対し、段階的な改良を実施してきました",
+    "url": "https://wsl-g.co.jp/problem/20260116/",
+    "pass": 1
+   },
+   {
+    "quote": "渡辺精密工業の製品例は、こちら ＝＝＞",
+    "url": "https://wsl-g.co.jp/problem/20260116/",
+    "pass": 1
+   },
+   {
+    "quote": "製品名、寸法、材質、数量、用途、業界、写真、図面、納入先などについては、実際の案件が特定されないよう事実とは異なる内容に変更している場合があります",
+    "url": "https://wsl-g.co.jp/problem/20260116/",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、実際に当社が納入した製品や現物写真とは一致しない場合があります",
+    "url": "https://wsl-g.co.jp/problem/20260116/",
+    "pass": 1
+   },
+   {
+    "quote": "渡辺精密工業の製品例は、こちら ＝＝＞",
+    "url": "https://wsl-g.co.jp/problem/20260831/",
+    "pass": 1
+   },
+   {
+    "quote": "製品名、寸法、材質、数量、用途、業界、写真、図面、納入先などについては、実際の案件が特定されないよう事実とは異なる内容に変更している場合があります",
+    "url": "https://wsl-g.co.jp/problem/20260831/",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、実際に当社が納入した製品や現物写真とは一致しない場合があります",
+    "url": "https://wsl-g.co.jp/problem/20260831/",
+    "pass": 1
+   },
+   {
+    "quote": "渡辺精密工業の製品例は、こちら ＝＝＞",
+    "url": "https://wsl-g.co.jp/problem/20260318/",
+    "pass": 1
+   },
+   {
+    "quote": "製品名、寸法、材質、数量、用途、業界、写真、図面、納入先などについては、実際の案件が特定されないよう事実とは異なる内容に変更している場合があります",
+    "url": "https://wsl-g.co.jp/problem/20260318/",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、実際に当社が納入した製品や現物写真とは一致しない場合があります",
+    "url": "https://wsl-g.co.jp/problem/20260318/",
+    "pass": 1
+   },
+   {
+    "quote": "渡辺精密工業の製品例は、こちら ＝＝＞",
+    "url": "https://wsl-g.co.jp/problem/20260304/",
+    "pass": 1
+   },
+   {
+    "quote": "製品名、寸法、材質、数量、用途、業界、写真、図面、納入先などについては、実際の案件が特定されないよう事実とは異なる内容に変更している場合があります",
+    "url": "https://wsl-g.co.jp/problem/20260304/",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、実際に当社が納入した製品や現物写真とは一致しない場合があります",
+    "url": "https://wsl-g.co.jp/problem/20260304/",
+    "pass": 1
+   },
+   {
+    "quote": "サービス／製品一覧 - 渡辺精密工業株式会社",
+    "url": "https://www.wsl-g.co.jp/old/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社の製品は、金属を削り（切削、研削、放電、手仕上）、０．００１ｍｍ単位で調整した形状にしております",
+    "url": "https://www.wsl-g.co.jp/old/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社の製作する工業製品には”見栄えは関係ない”とのご意見を受けることもあります",
+    "url": "https://www.wsl-g.co.jp/old/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、経験的に「見栄え」がよいと使う方が自然と丁寧に製品を扱うようになるようです",
+    "url": "https://www.wsl-g.co.jp/old/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "結果、製品寿命が延びることに繋がります",
+    "url": "https://www.wsl-g.co.jp/old/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社製ゲージ、測定機類など製品品質保証目的で当社製品をお使いいただく場合は、最低１年毎にお客様ご自身で点検校正をしていただくことを前提とさせていただきます",
+    "url": "https://www.wsl-g.co.jp/old/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "インスタグラムにも製品写真を沢山載せています",
+    "url": "https://www.wsl-g.co.jp/old/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "創意工夫し製品を作り上げる心を養っています",
+    "url": "https://www.wsl-g.co.jp/old/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "全て、測定対象製品（量産品）に合わせて専用設計し製作しています",
+    "url": "https://wsl-g.co.jp/products/fixture/",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、製品の品質管理、品質保証をするためには、どうしても、このような総合ゲージ（総型ゲージ）が必要になります",
+    "url": "https://wsl-g.co.jp/products/fixture/",
+    "pass": 1
+   },
+   {
+    "quote": "・製品図面または３Dモデル",
+    "url": "https://wsl-g.co.jp/products/fixture/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "７９年の歴史を持ち、総型ゲージ・計測ゲージ・検査ゲージ・検査具・治工具・試作加工の設計製作が得意です",
+    "url": "https://wsl-g.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "設計部門を持ち、極少量から数千個までの加工対応が可能です",
+    "url": "https://wsl-g.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「これ、作れますか？」特注ゲージ・治具のよくあるご質問",
+    "url": "https://wsl-g.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "【ものづくり中小企業・小規模事業者試作開発等支援補助金】採択決定",
+    "url": "https://wsl-g.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "産業用部品、試作部品、航空宇宙部品など",
+    "url": "https://wsl-g.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "測定器、専用機、試験機、三次元加工、小穴加工、超硬加工、セラミクス加工、ガラス加工、樹脂加工、鏡面加工、ラップ加工、ラッピング加工、クラウニング加工、特殊プロファイル加工、面粗度加工、ドリル折損除去、試作部品、試験片、引張試験片、ねじり試験片、熱処理試験片、腐食試験片、メッキ試験片、圧縮試験片、校正用マスター、校正基準器、校正器具、点検具、ANSI規格、DIN規格対応品 等",
+    "url": "https://wsl-g.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "球面受けピン（TINコート）｜高精度球面加工と耐摩耗性を両立した測定治具用オーダーメイドピン製作事例",
+    "url": "https://wsl-g.co.jp/products/sphere/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "測定治具の3点支持に使うオーダーメイドピンで、高精度な球面加工と耐摩耗性を両立",
+    "url": "https://wsl-g.co.jp/products/sphere/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "D20.84球深さ測定器の校正事例｜特注シリンダーゲージによる球面深さ測定と校正対応",
+    "url": "https://wsl-g.co.jp/products/sphere/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "特注シリンダーゲージによる球面深さ測定の原理、校正方法、精度維持のポイントを解説します",
+    "url": "https://wsl-g.co.jp/products/sphere/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "球付きシリンダーゲージなど特注測定ゲージの設計・校正に対応しています",
+    "url": "https://wsl-g.co.jp/products/sphere/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "ミツトヨなどで販売されている既製品の球面測定子では対応できない寸法に、OBDゲージ用などの特注球面測定子で対応します",
+    "url": "https://wsl-g.co.jp/products/sphere/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "ゲージ・治工具・試作品・部品調達 | 航空宇宙部品、ゲージ、治工具、加工部品の設計製作なら渡辺精密工業株式会社 |愛知県名古屋市",
+    "url": "https://wsl-g.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "オーダーメイド、ワンオフ、特注、特殊、別作、標準品など、さまざまなゲージ、治工具、治具、検査具、原器、マスター、試作品、特注部品などを取り扱っております",
+    "url": "https://wsl-g.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "JIS規格から外れたゲージ（特注ゲージ・別作ゲージ、特殊品）の設計・製作が得意です",
+    "url": "https://wsl-g.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "カタログに載っていない部品も特注で製作します",
+    "url": "https://wsl-g.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "渡辺精密工業はゲージ屋、治具屋、精密加工屋、試作屋、お困り事解決屋です",
+    "url": "https://wsl-g.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "JIS規格外のゲージなど「特注ゲージ」への対応が得意です",
+    "url": "https://wsl-g.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "ゲージ設計製作、特注ゲージ設計製作",
+    "url": "https://wsl-g.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "測定器、専用機、試験機、三次元加工、小穴加工、超硬加工、セラミクス加工、ガラス加工、樹脂加工、鏡面加工、ラップ加工、ラッピング加工、クラウニング加工、特殊プロファイル加工、面粗度加工、ドリル折損除去、試作部品、試験片、引張試験片、ねじり試験片、熱処理試験片、腐食試験片、メッキ試験片、圧縮試験片、校正用マスター、校正基準器、校正器具、点検具、等",
+    "url": "https://wsl-g.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "７９年の歴史を持ち、総型ゲージ・計測ゲージ・検査ゲージ・検査具・治工具・試作加工の設計製作が得意です",
+    "url": "https://wsl-g.co.jp/problem/",
+    "pass": 1
+   },
+   {
+    "quote": "設計部門を持ち、極少量から数千個までの加工対応が可能です",
+    "url": "https://wsl-g.co.jp/problem/",
+    "pass": 1
+   },
+   {
+    "quote": "「これ、作れますか？」特注ゲージ・治具のよくあるご質問",
+    "url": "https://wsl-g.co.jp/problem/",
+    "pass": 1
+   },
+   {
+    "quote": "工作機械のコレット着座確認治具をオーダーメイド製作",
+    "url": "https://wsl-g.co.jp/problem/",
+    "pass": 1
+   },
+   {
+    "quote": "オス・メスどちらの形状も自社設備で製作し、ANSI規格・DIN規格のスプラインや、奇数歯・特殊品・1個からの特注にも対応しています",
+    "url": "https://wsl-g.co.jp/products/spline-serration/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "23歯のメススプラインでも2歯だけでアンダーピン径をキャリブレーションできる単品ゲージを設計し、低コストと高精度を両立しました",
+    "url": "https://wsl-g.co.jp/products/spline-serration/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "偏芯ゲージとは？｜セレーション×テーパー孔の同軸測定を1本で実現した特注設計事例",
+    "url": "https://wsl-g.co.jp/products/spline-serration/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "歯車の欠歯部分を測定する特注ゲージを製作し、欠歯の長さを確認できるようにしました",
+    "url": "https://wsl-g.co.jp/products/spline-serration/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "リングゲージの製作事例一覧｜特注・超硬・マスターリング｜渡辺精密工業",
+    "url": "https://wsl-g.co.jp/products/ringgauge/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "深さ指定付きの円周溝に対応し、角度・深さ・位置を同時に成立させるという難題を特注テーパーゲージで解決しました",
+    "url": "https://wsl-g.co.jp/products/ringgauge/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "どの基準でテーパーを測るかという課題を、大端径・角度・距離精度に対応する特注ゲージで解決しました",
+    "url": "https://wsl-g.co.jp/products/ringgauge/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "特注・超硬・特殊リングゲージ（8件）",
+    "url": "https://wsl-g.co.jp/products/ringgauge/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "通り・止まりを1本に一体化し、リングゲージ1本で通止判定したいという要望を、特注設計と加工技術で実現しました",
+    "url": "https://wsl-g.co.jp/products/ringgauge/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "軸形状の直径が規格通りかを確認するリングゲージのうち、JIS規格にない特注リングゲージの製作を紹介します",
+    "url": "https://wsl-g.co.jp/products/ringgauge/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "コレット確認治具をオーダーメイドで製作しました",
+    "url": "https://wsl-g.co.jp/products/master/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "複雑なR形状にも対応し、高さ32.7±0.003mm・13.48±0.003mmを1ミクロン精度で実現した、総型ゲージに最適化した特注マスターです",
+    "url": "https://wsl-g.co.jp/products/master/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "高さマスター再製作｜21.1±0.003mm精度を単品で復元・既存ゲージを延命",
+    "url": "https://wsl-g.co.jp/products/master/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "ブレーキドラム用外径マスターとは？３段外径・Ｒ形状を高精度に再現した特注原器の製作事例",
+    "url": "https://wsl-g.co.jp/products/master/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "3段外径とR形状を高精度に再現した特注原器です",
+    "url": "https://wsl-g.co.jp/products/master/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "ホイルステーター測定ゲージ用原器の設計・製作事例｜総型ゲージ専用の特注原器を高精度で実現",
+    "url": "https://wsl-g.co.jp/products/master/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "側面位置ゲージ原器とは？±0.01精度の階段形状ゲージを単品製作する方法と技術ポイント",
+    "url": "https://wsl-g.co.jp/products/master/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "深さ指定付きの円周溝に対応し、角度・深さ・位置を同時に成立させるという難題を特注テーパーゲージで解決しました",
+    "url": "https://wsl-g.co.jp/products/taper/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "どの基準でテーパーを測るかという課題を、大端径・角度・距離精度に対応する特注ゲージで解決しました",
+    "url": "https://wsl-g.co.jp/products/taper/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "工具研削業者様向けに、5.5°±0.01°の高精度テーパーを持つ角度基準用マスター（原器）をオーダーメイドで製作しました",
+    "url": "https://wsl-g.co.jp/products/taper/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "測定機器向けテーパーゲージを最適な工程設計で単品から製作した課題解決事例です",
+    "url": "https://wsl-g.co.jp/products/taper/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "テーパーゲージの特注製作なら角度・精度にこだわる現合対応の渡辺精密工業株式会社",
+    "url": "https://wsl-g.co.jp/products/taper/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "テーパーゲージの特注製作なら渡辺精密工業へ",
+    "url": "https://wsl-g.co.jp/products/taper/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "渡辺精密工業株式会社（愛知県名古屋市港区）は、栓ゲージ（プラグゲージ）、ピンゲージ、ハサミゲージ（スナップゲージ）、幅ゲージなどの限界ゲージを、JIS規格外の特注品・特殊品として1個から設計・製作しています",
+    "url": "https://wsl-g.co.jp/products/non-jis/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "JIS規格外ゲージ 特注ゲージ 特殊ゲージ",
+    "url": "https://wsl-g.co.jp/products/non-jis/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "ミスミ部品に追加工を施し、低コストで高精度な単品の穴検査ゲージを実現しました",
+    "url": "https://wsl-g.co.jp/products/non-jis/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "特殊ピッチ・位相ゲージ（栓ゲージタイプ）｜位置度・ピッチ・角度（位相）を同時測定できるオーダーメイド精密ゲージ事例",
+    "url": "https://wsl-g.co.jp/products/non-jis/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "刻印なしピンゲージとは？｜通止栓ゲージに最適化した特注製作事例",
+    "url": "https://wsl-g.co.jp/products/non-jis/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "穴の直径だけでなく、真直度・穴深さ・テーパー形状などを測定する特注栓ゲージの製作を紹介します",
+    "url": "https://wsl-g.co.jp/products/non-jis/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "ロックピン穴測定用ピンゲージの製作事例｜穴径選別と穴深さ確認を１本で実現する特注ゲージ設計",
+    "url": "https://wsl-g.co.jp/products/non-jis/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "組立品質を高めるための特注ピンゲージ設計です",
+    "url": "https://wsl-g.co.jp/products/non-jis/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "市販品では手に入らない規格外サイズのピンゲージを、真円度・円筒度までミクロン精度で保証して特注製作",
+    "url": "https://wsl-g.co.jp/products/non-jis/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "特注スナップゲージ呼び寸法44製作事例",
+    "url": "https://wsl-g.co.jp/products/non-jis/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "呼び寸法44の特注スナップゲージ製作事例です",
+    "url": "https://wsl-g.co.jp/products/non-jis/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "JIS準拠の設計で特注公差に対応し、1個から製作できる限界ゲージです",
+    "url": "https://wsl-g.co.jp/products/non-jis/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "0.6mm端子幅を高精度測定極狭幅ハサミゲージ（端子幅確認具）の特注製作事例",
+    "url": "https://wsl-g.co.jp/products/non-jis/cases/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "ホーム | 航空宇宙部品、ゲージ、治工具、加工部品の設計製作なら渡辺精密工業株式会社 |愛知県名古屋市",
+    "url": "https://wsl-g.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙部品、ゲージ、治工具、加工部品の設計製作なら渡辺精密工業株式会社 |愛知県名古屋市",
+    "url": "https://wsl-g.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "渡辺精密工業は、愛知県名古屋市に本社・工場を構え、航空宇宙部品やゲージ設計製作（ゲージメーカー）が得意です",
+    "url": "https://wsl-g.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「これ、作れますか？」特注ゲージ・治具のよくあるご質問",
+    "url": "https://wsl-g.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 | 航空宇宙部品、ゲージ、治工具、加工部品の設計製作なら渡辺精密工業株式会社 |愛知県名古屋市",
+    "url": "https://wsl-g.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙・自動車・産業分野の大手企業との取引拡大、",
+    "url": "https://wsl-g.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "アジアＮｏ．１航空宇宙産業クラスタ形成特区指定（２０１３年～）",
+    "url": "https://wsl-g.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "認証範囲「航空・宇宙用の機械加工部品・ゲージ・治工具の製造（一般産業用も含む）」",
+    "url": "https://wsl-g.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "アジアNo.1航空宇宙産業クラスター形成特区（国際戦略総合特区）指定",
+    "url": "https://wsl-g.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙、自動車業界、半導体製造業界、電機業界、大学および研究機関 など 各社",
+    "url": "https://wsl-g.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工治具、検査治具、検具、総型ゲージ、総合ゲージ、LFゲージ、MLFゲージ、計測ゲージ、測定ゲージ、自動機用ワーク固定治具、無人化対応用治具、パレット、コレット、コレットチャック、CMMホルダー、三次元測定器固定治具、かしめ治具、かしめ爪、位置決め治具、固定治具 等",
+    "url": "https://wsl-g.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "精密金型部品（プレス用、射出成型用など）、セレーションパンチ",
+    "url": "https://wsl-g.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "産業用部品、試作部品、航空宇宙部品など",
+    "url": "https://wsl-g.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙部品、防衛部品、産業用設備部品など",
+    "url": "https://wsl-g.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ゲージ設計、測定治具設計、総型ゲージ設計、総合ゲージ設計、測定ゲージ設計、検査治具設計、機械加工治具設計 、省力化・自動化治具設計",
+    "url": "https://wsl-g.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "超硬球3点受け治具｜点接触で測定基準を安定化｜摩耗に強い高耐久3点支持測定台",
+    "url": "https://wsl-g.co.jp/products/sphere/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "超硬球3点受け治具の製作事例",
+    "url": "https://wsl-g.co.jp/products/sphere/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "球面と円筒の複合形状をミクロン精度で加工し、球面接触で角度ズレを吸収して治具の芯出し精度を高めます",
+    "url": "https://wsl-g.co.jp/products/sphere/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "測定精度を左右する基準治具の設計と加工技術を紹介します",
+    "url": "https://wsl-g.co.jp/products/sphere/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "球面受けピン（TINコート）｜高精度球面加工と耐摩耗性を両立した測定治具用オーダーメイドピン製作事例",
+    "url": "https://wsl-g.co.jp/products/sphere/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "測定治具の3点支持に使うオーダーメイドピンで、高精度な球面加工と耐摩耗性を両立",
+    "url": "https://wsl-g.co.jp/products/sphere/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "製品を目的に合わせて固定するための受け治具のうち、球面で受ける形状のご相談にお応えしました",
+    "url": "https://wsl-g.co.jp/products/sphere/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品の球面精度を接触で評価できる専用ゲージです",
+    "url": "https://wsl-g.co.jp/products/sphere/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "ゲージ・治工具・試作品・部品調達 | 航空宇宙部品、ゲージ、治工具、加工部品の設計製作なら渡辺精密工業株式会社 |愛知県名古屋市",
+    "url": "https://wsl-g.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "オーダーメイド、ワンオフ、特注、特殊、別作、標準品など、さまざまなゲージ、治工具、治具、検査具、原器、マスター、試作品、特注部品などを取り扱っております",
+    "url": "https://wsl-g.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "ゲージ・治具・部品の修理・再生の事例一覧はこちら（全36件）",
+    "url": "https://wsl-g.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "検査治具、測定ゲージとも呼ばれます",
+    "url": "https://wsl-g.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "ゲージや治具という枠に囚われず、",
+    "url": "https://wsl-g.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "渡辺精密工業はゲージ屋、治具屋、精密加工屋、試作屋、お困り事解決屋です",
+    "url": "https://wsl-g.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "１９４７年の創業時から精密加工を行い、航空宇宙、自動車などの量産部品の精度検査、測定に使用される測定ゲージや加工補助具（加工治具）、そして、精密加工・精密部品などを手掛けてきました",
+    "url": "https://wsl-g.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "ゲージや加工治具、金型部品の精度は１ミクロンレベルであり、他社では不可能だと言われるような高難度の課題にも取り組んできました",
+    "url": "https://wsl-g.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "当社が設計製作するゲージは、総型ゲージ、総合ゲージ、計測ゲージ、測定ゲージ、検査ゲージ、検査治具、検具、LFゲージ、品質確認ゲージなど、様々な名称で呼ばれています",
+    "url": "https://wsl-g.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工治具、検査治具、検具、総型ゲージ、総合ゲージ、LFゲージ、MLFゲージ、計測ゲージ、測定ゲージ、自動機用ワーク固定治具、無人化対応用治具、パレット、コレット、コレットチャック 等",
+    "url": "https://wsl-g.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "精密金型部品（プレス用、射出成型用など）",
+    "url": "https://wsl-g.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "ゲージ設計、測定治具設計、総型ゲージ設計、総合ゲージ設計、測定ゲージ設計、検査治具設計、機械加工治具設計 、省力化・自動化治具設計",
+    "url": "https://wsl-g.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "お悩み解決！ アーカイブ | 航空宇宙部品、ゲージ、治工具、加工部品の設計製作なら渡辺精密工業株式会社 |愛知県名古屋市",
+    "url": "https://wsl-g.co.jp/problem/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙部品、ゲージ、治工具、加工部品の設計製作なら渡辺精密工業株式会社 |愛知県名古屋市",
+    "url": "https://wsl-g.co.jp/problem/",
+    "pass": 1
+   },
+   {
+    "quote": "渡辺精密工業は、愛知県名古屋市に本社・工場を構え、航空宇宙部品やゲージ設計製作（ゲージメーカー）が得意です",
+    "url": "https://wsl-g.co.jp/problem/",
+    "pass": 1
+   },
+   {
+    "quote": "「これ、作れますか？」特注ゲージ・治具のよくあるご質問",
+    "url": "https://wsl-g.co.jp/problem/",
+    "pass": 1
+   },
+   {
+    "quote": "『カム形状測定用シャフト』製作事例｜同軸度０．００５を実現した高精度測定基準シャフト【自動車部品測定治具】",
+    "url": "https://wsl-g.co.jp/problem/",
+    "pass": 1
+   },
+   {
+    "quote": "『カム測定用基準シャフト』『同軸度０．００５』『測定治具』『…",
+    "url": "https://wsl-g.co.jp/problem/",
+    "pass": 1
+   },
+   {
+    "quote": "『テーパーゲージ・干渉確認ゲージ・逃がし確認治具・専用検査ゲ…",
+    "url": "https://wsl-g.co.jp/problem/",
+    "pass": 1
+   },
+   {
+    "quote": "工作機械のコレット着座確認治具をオーダーメイド製作",
+    "url": "https://wsl-g.co.jp/problem/",
+    "pass": 1
+   },
+   {
+    "quote": "スプラインゲージ・原器・測定治具に一貫対応しています",
+    "url": "https://wsl-g.co.jp/products/spline-serration/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "スプライン軸（歯切り治具用）製作事例｜ワイヤーカット不可形状を研削加工で実現した高精度シャフト",
+    "url": "https://wsl-g.co.jp/products/spline-serration/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車業界向けの六角スプラインゲージ製作事例を紹介します",
+    "url": "https://wsl-g.co.jp/products/spline-serration/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙向けスプライン形状放電加工用電極を製作｜銅タングステン電極の高精度研削仕上げ事例",
+    "url": "https://wsl-g.co.jp/products/spline-serration/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙向けスプライン形状放電加工用の銅タングステン電極製作事例",
+    "url": "https://wsl-g.co.jp/products/spline-serration/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "コレット確認治具をオーダーメイドで製作しました",
+    "url": "https://wsl-g.co.jp/products/master/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "測定が難しい片側R形状をR120±0.002で実現し、2ミクロン精度の基準穴と治具研削で解決しました",
+    "url": "https://wsl-g.co.jp/products/master/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "振れ確認用マスター製作事例｜内径チャッキング時の振れを高精度評価する検査治具",
+    "url": "https://wsl-g.co.jp/products/master/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "内径チャッキング時の振れを高精度に評価する検査治具として、同軸度・直角度・平行度をミクロン単位で管理",
+    "url": "https://wsl-g.co.jp/products/master/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "マスターワーク製作事例｜同軸度0.005・直角度0.005対応の高精度校正用基準治具",
+    "url": "https://wsl-g.co.jp/products/master/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "自動測定の精度を支える校正用基準治具を紹介します",
+    "url": "https://wsl-g.co.jp/products/master/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "コンパレータ用受け治具原器の製作ならお任せください｜比較測定の精度を支える高精度原器",
+    "url": "https://wsl-g.co.jp/products/master/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度の検査治具を作りたいというご相談に対し、大範マスターと小範マスターを製作しました",
+    "url": "https://wsl-g.co.jp/products/master/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙業界向けテーパープラグゲージ（テーパー栓ゲージ）の設計・製作事例",
+    "url": "https://wsl-g.co.jp/products/taper/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "大端径・小端径・油穴まで一貫対応し、自動車部品の高精度測定に使う専用ゲージを製作しました",
+    "url": "https://wsl-g.co.jp/products/taper/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "重くて扱いづらい検査治具を肉抜き構造で改善し、作業負担を軽くしながら高い精度を維持しました",
+    "url": "https://wsl-g.co.jp/products/taper/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "渡辺精密工業株式会社（愛知県名古屋市港区）は、量産部品の複数箇所を一度に測定できる総型ゲージ（総合ゲージ・LFゲージ・検査治具）や、深さ・位置度・同軸度・振れなどを現場ですばやく判定する専用ゲージを、1ミクロン単位の加工技術で設計・製作しています",
+    "url": "https://wsl-g.co.jp/products/sougatagage/cases/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "測定器、専用機、試験機、三次元加工、小穴加工、超硬加工、セラミクス加工、ガラス加工、樹脂加工、鏡面加工、ラップ加工、ラッピング加工、クラウニング加工、特殊プロファイル加工、面粗度加工、ドリル折損除去、試作部品、試験片、引張試験片、ねじり試験片、熱処理試験片、腐食試験片、メッキ試験片、圧縮試験片、校正用マスター、校正基準器、校正器具、点検具、ANSI規格、DIN規格対応品 等",
+    "url": "https://wsl-g.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "※掲載している事例は、お客様の機密保持のため、寸法・材質・用途などを一部変更している場合があります",
+    "url": "https://wsl-g.co.jp/products/sphere/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "金属に限らず樹脂、木材も",
+    "url": "https://wsl-g.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "測定器、専用機、試験機、三次元加工、小穴加工、超硬加工、セラミクス加工、ガラス加工、樹脂加工、鏡面加工、ラップ加工、ラッピング加工、クラウニング加工、特殊プロファイル加工、面粗度加工、ドリル折損除去、試作部品、試験片、引張試験片、ねじり試験片、熱処理試験片、腐食試験片、メッキ試験片、圧縮試験片、校正用マスター、校正基準器、校正器具、点検具、等",
+    "url": "https://wsl-g.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "モジュール1以下のインボリュートスプラインにも対応し、材質指定もOKです",
+    "url": "https://wsl-g.co.jp/products/spline-serration/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "※掲載している事例は、お客様の機密保持のため、寸法・材質・用途などを一部変更している場合があります",
+    "url": "https://wsl-g.co.jp/products/spline-serration/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "劣悪な環境で使われることが分かっている場合に、耐食性のあるリングゲージにするための材質の工夫を紹介します",
+    "url": "https://wsl-g.co.jp/products/ringgauge/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "※掲載している事例は、お客様の機密保持のため、寸法・材質・用途などを一部変更している場合があります",
+    "url": "https://wsl-g.co.jp/products/ringgauge/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "※掲載している事例は、お客様の機密保持のため、寸法・材質・用途などを一部変更している場合があります",
+    "url": "https://wsl-g.co.jp/products/master/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "※掲載している事例は、お客様の機密保持のため、寸法・材質・用途などを一部変更している場合があります",
+    "url": "https://wsl-g.co.jp/products/taper/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "軽量・低摩耗・熱変位対策を両立し、樹脂製品の検査に最適な限界プラグゲージを設計しました",
+    "url": "https://wsl-g.co.jp/products/non-jis/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "※掲載している事例は、お客様の機密保持のため、寸法・材質・用途などを一部変更している場合があります",
+    "url": "https://wsl-g.co.jp/products/non-jis/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "※掲載している事例は、お客様の機密保持のため、寸法・材質・用途などを一部変更している場合があります",
+    "url": "https://wsl-g.co.jp/products/sougatagage/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "※掲載している事例は、お客様の機密保持のため、寸法・材質・用途などを一部変更している場合があります",
+    "url": "https://wsl-g.co.jp/products/repair-cases/",
+    "pass": 1
+   },
+   {
+    "quote": "・材質：SKS3",
+    "url": "https://wsl-g.co.jp/problem/20260903/",
+    "pass": 1
+   },
+   {
+    "quote": "製品名、寸法、材質、数量、用途、業界、写真、図面、納入先などについては、実際の案件が特定されないよう事実とは異なる内容に変更している場合があります",
+    "url": "https://wsl-g.co.jp/problem/20260903/",
+    "pass": 1
+   },
+   {
+    "quote": "測定器、専用機、試験機、三次元加工、小穴加工、超硬加工、セラミクス加工、ガラス加工、樹脂加工、鏡面加工、ラップ加工、ラッピング加工、クラウニング加工、特殊プロファイル加工、面粗度加工、ドリル折損除去、試作部品、試験片、引張試験片、ねじり試験片、熱処理試験片、腐食試験片、メッキ試験片、圧縮試験片、校正用マスター、校正基準器、校正器具、点検具、等",
+    "url": "https://wsl-g.co.jp/problem/20260903/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SKS3",
+    "url": "https://wsl-g.co.jp/problem/20260603/",
+    "pass": 1
+   },
+   {
+    "quote": "製品名、寸法、材質、数量、用途、業界、写真、図面、納入先などについては、実際の案件が特定されないよう事実とは異なる内容に変更している場合があります",
+    "url": "https://wsl-g.co.jp/problem/20260603/",
+    "pass": 1
+   },
+   {
+    "quote": "測定器、専用機、試験機、三次元加工、小穴加工、超硬加工、セラミクス加工、ガラス加工、樹脂加工、鏡面加工、ラップ加工、ラッピング加工、クラウニング加工、特殊プロファイル加工、面粗度加工、ドリル折損除去、試作部品、試験片、引張試験片、ねじり試験片、熱処理試験片、腐食試験片、メッキ試験片、圧縮試験片、校正用マスター、校正基準器、校正器具、点検具、等",
+    "url": "https://wsl-g.co.jp/problem/20260603/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SKS31",
+    "url": "https://wsl-g.co.jp/problem/20260228/",
+    "pass": 1
+   },
+   {
+    "quote": "製品名、寸法、材質、数量、用途、業界、写真、図面、納入先などについては、実際の案件が特定されないよう事実とは異なる内容に変更している場合があります",
+    "url": "https://wsl-g.co.jp/problem/20260228/",
+    "pass": 1
+   },
+   {
+    "quote": "測定器、専用機、試験機、三次元加工、小穴加工、超硬加工、セラミクス加工、ガラス加工、樹脂加工、鏡面加工、ラップ加工、ラッピング加工、クラウニング加工、特殊プロファイル加工、面粗度加工、ドリル折損除去、試作部品、試験片、引張試験片、ねじり試験片、熱処理試験片、腐食試験片、メッキ試験片、圧縮試験片、校正用マスター、校正基準器、校正器具、点検具、等",
+    "url": "https://wsl-g.co.jp/problem/20260228/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SKS3",
+    "url": "https://wsl-g.co.jp/problem/20260124/",
+    "pass": 1
+   },
+   {
+    "quote": "製品名、寸法、材質、数量、用途、業界、写真、図面、納入先などについては、実際の案件が特定されないよう事実とは異なる内容に変更している場合があります",
+    "url": "https://wsl-g.co.jp/problem/20260124/",
+    "pass": 1
+   },
+   {
+    "quote": "測定器、専用機、試験機、三次元加工、小穴加工、超硬加工、セラミクス加工、ガラス加工、樹脂加工、鏡面加工、ラップ加工、ラッピング加工、クラウニング加工、特殊プロファイル加工、面粗度加工、ドリル折損除去、試作部品、試験片、引張試験片、ねじり試験片、熱処理試験片、腐食試験片、メッキ試験片、圧縮試験片、校正用マスター、校正基準器、校正器具、点検具、等",
+    "url": "https://wsl-g.co.jp/problem/20260124/",
+    "pass": 1
+   },
+   {
+    "quote": "用途に応じて、形状・材質・表面処理を最適化可能です",
+    "url": "https://wsl-g.co.jp/problem/20260116/",
+    "pass": 1
+   },
+   {
+    "quote": "使用環境に応じて材質変更やコーティング追加などの改善提案も行います",
+    "url": "https://wsl-g.co.jp/problem/20260116/",
+    "pass": 1
+   },
+   {
+    "quote": "製品名、寸法、材質、数量、用途、業界、写真、図面、納入先などについては、実際の案件が特定されないよう事実とは異なる内容に変更している場合があります",
+    "url": "https://wsl-g.co.jp/problem/20260116/",
+    "pass": 1
+   },
+   {
+    "quote": "測定器、専用機、試験機、三次元加工、小穴加工、超硬加工、セラミクス加工、ガラス加工、樹脂加工、鏡面加工、ラップ加工、ラッピング加工、クラウニング加工、特殊プロファイル加工、面粗度加工、ドリル折損除去、試作部品、試験片、引張試験片、ねじり試験片、熱処理試験片、腐食試験片、メッキ試験片、圧縮試験片、校正用マスター、校正基準器、校正器具、点検具、等",
+    "url": "https://wsl-g.co.jp/problem/20260116/",
+    "pass": 1
+   },
+   {
+    "quote": "・材質：SK5",
+    "url": "https://wsl-g.co.jp/problem/20260831/",
+    "pass": 1
+   },
+   {
+    "quote": "Ｑ４．測定子の材質は何が適していますか？",
+    "url": "https://wsl-g.co.jp/problem/20260831/",
+    "pass": 1
+   },
+   {
+    "quote": "製品名、寸法、材質、数量、用途、業界、写真、図面、納入先などについては、実際の案件が特定されないよう事実とは異なる内容に変更している場合があります",
+    "url": "https://wsl-g.co.jp/problem/20260831/",
+    "pass": 1
+   },
+   {
+    "quote": "測定器、専用機、試験機、三次元加工、小穴加工、超硬加工、セラミクス加工、ガラス加工、樹脂加工、鏡面加工、ラップ加工、ラッピング加工、クラウニング加工、特殊プロファイル加工、面粗度加工、ドリル折損除去、試作部品、試験片、引張試験片、ねじり試験片、熱処理試験片、腐食試験片、メッキ試験片、圧縮試験片、校正用マスター、校正基準器、校正器具、点検具、等",
+    "url": "https://wsl-g.co.jp/problem/20260831/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SKH51、S45C",
+    "url": "https://wsl-g.co.jp/problem/20260318/",
+    "pass": 1
+   },
+   {
+    "quote": "一般的なゲージ材質はSKS3ですが、本事例では",
+    "url": "https://wsl-g.co.jp/problem/20260318/",
+    "pass": 1
+   },
+   {
+    "quote": "球径、深さ、材質、使用環境に応じて最適設計で製作可能です",
+    "url": "https://wsl-g.co.jp/problem/20260318/",
+    "pass": 1
+   },
+   {
+    "quote": "製品名、寸法、材質、数量、用途、業界、写真、図面、納入先などについては、実際の案件が特定されないよう事実とは異なる内容に変更している場合があります",
+    "url": "https://wsl-g.co.jp/problem/20260318/",
+    "pass": 1
+   },
+   {
+    "quote": "測定器、専用機、試験機、三次元加工、小穴加工、超硬加工、セラミクス加工、ガラス加工、樹脂加工、鏡面加工、ラップ加工、ラッピング加工、クラウニング加工、特殊プロファイル加工、面粗度加工、ドリル折損除去、試作部品、試験片、引張試験片、ねじり試験片、熱処理試験片、腐食試験片、メッキ試験片、圧縮試験片、校正用マスター、校正基準器、校正器具、点検具、等",
+    "url": "https://wsl-g.co.jp/problem/20260318/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SKS3",
+    "url": "https://wsl-g.co.jp/problem/20260304/",
+    "pass": 1
+   },
+   {
+    "quote": "製品名、寸法、材質、数量、用途、業界、写真、図面、納入先などについては、実際の案件が特定されないよう事実とは異なる内容に変更している場合があります",
+    "url": "https://wsl-g.co.jp/problem/20260304/",
+    "pass": 1
+   },
+   {
+    "quote": "測定器、専用機、試験機、三次元加工、小穴加工、超硬加工、セラミクス加工、ガラス加工、樹脂加工、鏡面加工、ラップ加工、ラッピング加工、クラウニング加工、特殊プロファイル加工、面粗度加工、ドリル折損除去、試作部品、試験片、引張試験片、ねじり試験片、熱処理試験片、腐食試験片、メッキ試験片、圧縮試験片、校正用マスター、校正基準器、校正器具、点検具、等",
+    "url": "https://wsl-g.co.jp/problem/20260304/",
+    "pass": 1
+   },
+   {
+    "quote": "製品名、寸法、材質、数量、用途、業界、写真、図面、納入先などについては、実際の案件が特定されないよう事実とは異なる内容に変更している場合があります",
+    "url": "https://wsl-g.co.jp/problem/20261125/",
+    "pass": 1
+   },
+   {
+    "quote": "測定器、専用機、試験機、三次元加工、小穴加工、超硬加工、セラミクス加工、ガラス加工、樹脂加工、鏡面加工、ラップ加工、ラッピング加工、クラウニング加工、特殊プロファイル加工、面粗度加工、ドリル折損除去、試作部品、試験片、引張試験片、ねじり試験片、熱処理試験片、腐食試験片、メッキ試験片、圧縮試験片、校正用マスター、校正基準器、校正器具、点検具、等",
+    "url": "https://wsl-g.co.jp/problem/20261125/",
+    "pass": 1
+   },
+   {
+    "quote": "製品名、寸法、材質、数量、用途、業界、写真、図面、納入先などについては、実際の案件が特定されないよう事実とは異なる内容に変更している場合があります",
+    "url": "https://wsl-g.co.jp/problem/20261123/",
+    "pass": 1
+   },
+   {
+    "quote": "測定器、専用機、試験機、三次元加工、小穴加工、超硬加工、セラミクス加工、ガラス加工、樹脂加工、鏡面加工、ラップ加工、ラッピング加工、クラウニング加工、特殊プロファイル加工、面粗度加工、ドリル折損除去、試作部品、試験片、引張試験片、ねじり試験片、熱処理試験片、腐食試験片、メッキ試験片、圧縮試験片、校正用マスター、校正基準器、校正器具、点検具、等",
+    "url": "https://wsl-g.co.jp/problem/20261123/",
+    "pass": 1
+   },
+   {
+    "quote": "・材質：SKS3",
+    "url": "https://wsl-g.co.jp/problem/20260826/",
+    "pass": 1
+   },
+   {
+    "quote": "製品名、寸法、材質、数量、用途、業界、写真、図面、納入先などについては、実際の案件が特定されないよう事実とは異なる内容に変更している場合があります",
+    "url": "https://wsl-g.co.jp/problem/20260826/",
+    "pass": 1
+   },
+   {
+    "quote": "測定器、専用機、試験機、三次元加工、小穴加工、超硬加工、セラミクス加工、ガラス加工、樹脂加工、鏡面加工、ラップ加工、ラッピング加工、クラウニング加工、特殊プロファイル加工、面粗度加工、ドリル折損除去、試作部品、試験片、引張試験片、ねじり試験片、熱処理試験片、腐食試験片、メッキ試験片、圧縮試験片、校正用マスター、校正基準器、校正器具、点検具、等",
+    "url": "https://wsl-g.co.jp/problem/20260826/",
+    "pass": 1
+   },
+   {
+    "quote": "製品名、寸法、材質、数量、用途、業界、写真、図面、納入先などについては、実際の案件が特定されないよう事実とは異なる内容に変更している場合があります",
+    "url": "https://wsl-g.co.jp/problem/20230829-2/",
+    "pass": 3
+   },
+   {
+    "quote": "測定器、専用機、試験機、三次元加工、小穴加工、超硬加工、セラミクス加工、ガラス加工、樹脂加工、鏡面加工、ラップ加工、ラッピング加工、クラウニング加工、特殊プロファイル加工、面粗度加工、ドリル折損除去、試作部品、試験片、引張試験片、ねじり試験片、熱処理試験片、腐食試験片、メッキ試験片、圧縮試験片、校正用マスター、校正基準器、校正器具、点検具、等",
+    "url": "https://wsl-g.co.jp/problem/20230829-2/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "ANSI規格、DIN規格のお問い合わせも増えております",
+    "url": "https://wsl-g.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "毎日スプラインゲージを出荷している渡辺精密工業には、スプラインに関するお悩みのお問い合わせが特に多く寄せられます",
+    "url": "https://wsl-g.co.jp/products/spline-serration/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "渡辺精密工業へのお問い合わせで多いスプラインゲージについて解説します",
+    "url": "https://wsl-g.co.jp/products/spline-serration/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "面取測定の課題を抱えるお客様からのお問い合わせが増えています",
+    "url": "https://wsl-g.co.jp/products/sougatagage/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "もしくは、メールもしくはTELにて、当社総務部門へご連絡願います",
+    "url": "https://wsl-g.co.jp/recruits/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail : info アットマーク WSL-G.co.jp （メール送信時は、アットマーク部を@に変えて送信願います）",
+    "url": "https://wsl-g.co.jp/recruits/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail：info アットマーク WSL-G.co.jp （メール送信時はアットマーク部を@に変えて送信願います）",
+    "url": "https://www.wsl-g.co.jp/old/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "https://wsl-g.co.jp/contact/",
+    "url": "https://wsl-g.co.jp/products/fixture/",
+    "pass": 1
+   },
+   {
+    "quote": "https://wsl-g.co.jp/contact/",
+    "url": "https://wsl-g.co.jp/products/sougatagage/",
+    "pass": 1
+   },
+   {
+    "quote": "https://wsl-g.co.jp/contact/",
+    "url": "https://wsl-g.co.jp/products/sphere/",
+    "pass": 1
+   },
+   {
+    "quote": "https://wsl-g.co.jp/contact/",
+    "url": "https://wsl-g.co.jp/products/taper/",
+    "pass": 1
+   },
+   {
+    "quote": "https://wsl-g.co.jp/contact/",
+    "url": "https://wsl-g.co.jp/problem/20230829-2/",
+    "pass": 3
+   },
+   {
+    "quote": "メールアドレス： tobai0096@wsl-g.co.jp",
+    "url": "https://toiku-shukatsu.net/search/company/TC0362/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "担当者よりメールまたはお電話でご連絡します",
+    "url": "https://wsl-g.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "ウイルス感染対策のため、添付ファイルを開くまえに、当方からお問い合わせさせていただく場合があります",
+    "url": "https://wsl-g.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "電話・FAX・E-mailでのお問い合わせ先",
+    "url": "https://wsl-g.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "E-mail (営業関係): eigyo アットマーク WSL-g.co.jp",
+    "url": "https://wsl-g.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "E-mail (会社全般): info アットマーク WSL-g.co.jp",
+    "url": "https://wsl-g.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "苦情や相談は下記の宛先にメールでご連絡をお願いいたします",
+    "url": "https://wsl-g.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "E-mail (苦情・相談): tobai0096 アットマーク WSL-G.co.jp",
+    "url": "https://wsl-g.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "OPDはOver Pin Diameter、OBDはOver Ball Diameterの略で、ギヤの大きさを定義する数値です",
+    "url": "https://wsl-g.co.jp/products/spline-serration/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "PCD（Pitch Circle Diameter）とは、中心点から描いた円の円周上に穴などの構造物が並ぶときの円の直径です",
+    "url": "https://wsl-g.co.jp/products/sougatagage/cases/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "渡辺精密工業 | 企業情報 | イプロスものづくり — 渡辺精密工業 | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 機械要素・部品",
+    "url": "https://mono.ipros.com/company/detail/2059539/",
+    "pass": 3
+   },
+   {
+    "quote": "渡辺精密工業 株式会社の 会社概要 ・製品情報 | Metoree — 渡辺精密工業 株式会社の 会社概要 ・製品情報 | Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/43996/",
+    "pass": 3
+   },
+   {
+    "quote": "渡辺精密工業 株式会社の 会社概要 - マイナビ転職 — 渡辺精密工業 株式会社の 会社概要 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > company",
+    "url": "https://tenshoku.mynavi.jp/company/463730/",
+    "pass": 3
+   },
+   {
+    "quote": "渡辺精密工業 株式 会社 - トーイク就活 — 渡辺精密工業 株式 会社 - トーイク就活 トーイク就活 https://toiku-shukatsu.net > search > company",
+    "url": "https://toiku-shukatsu.net/search/company/TC0362/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "渡辺精密工業 | 企業 情報 | イプロスものづくり — 渡辺精密工業 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 機械要素・部品",
+    "url": "https://mono.ipros.com/company/detail/2059539/",
+    "pass": 3
+   },
+   {
+    "quote": "渡辺精密工業 株式会社 - トーイク就活 — 渡辺精密工業 株式会社 - トーイク就活 トーイク就活 https://toiku-shukatsu.net > search > company",
+    "url": "https://toiku-shukatsu.net/search/company/TC0362/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "91_ 渡辺精密工業 株式会社 様 発注品 — 91_ 渡辺精密工業 株式会社 様 発注品 公益財団法人滋賀県産業支援プラザ PDF https://www.shigaplaza.or.jp > uploads > 2024/07",
+    "url": "https://www.shigaplaza.or.jp/wp-content/uploads/2024/07/241205-1220-91.pdf",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "寺西 正明 - 渡辺精密工業 株式会社 - 代表取締役社長 - LinkedIn 寺西 正明 - 渡辺精密工業 株式会社 - 代表取締役社長 - LinkedIn LinkedIn https://jp.linkedin.com > 正明-寺西-8874ab117",
+    "url": "https://jp.linkedin.com/in/%E6%AD%A3%E6%98%8E-%E5%AF%BA%E8%A5%BF-8874ab117",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "渡辺精密工業 株式会社 (@wsl.gauge) - Facebook 渡辺精密工業 株式会社 (@wsl.gauge) - Facebook Facebook https://www.facebook.com > ... > Business service",
+    "url": "https://www.facebook.com/wsl.gauge/",
+    "pass": 3
+   },
+   {
+    "quote": "渡辺精密工業 株式会社 (@wsl.gauge) - Facebook 渡辺精密工業 株式会社 (@wsl.gauge) - Facebook Facebook https://it-it.facebook.com > ... > Servizi per le aziende",
+    "url": "https://it-it.facebook.com/wsl.gauge",
+    "pass": 3
+   },
+   {
+    "quote": "渡辺精密工業 は2月1日から61期に入ります。 16日は経営 ... 渡辺精密工業 は2月1日から61期に入ります。 16日は経営 ... Facebook https://www.facebook.com > wsl.gauge > posts > 渡辺精...",
+    "url": "https://www.facebook.com/wsl.gauge/posts/%E6%B8%A1%E8%BE%BA%E7%B2%BE%E5%AF%86%E5%B7%A5%E6%A5%AD%E3%81%AF2%E6%9C%881%E6%97%A5%E3%81%8B%E3%82%8961%E6%9C%9F%E3%81%AB%E5%85%A5%E3%82%8A%E3%81%BE%E3%81%99-16%E6%97%A5%E3%81%AF%E7%B5%8C%E5%96%B6%E6%8C%87%E9%87%9D%E7%99%BA%E8%A1%A8%E4%BC%9A%E3%82%92%E9%96%8B%E5%82%AC%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E5%AF%BA%E8%A5%BF%E7%A4%BE%E9%95%B7%E3%81%8B%E3%82%89%E7%B5%8C%E5%96%B6%E6%8C%87%E9%87%9D%E3%81%AE%E5%85%A8%E7%A4%BE%E7%9A%84%E3%81%AA%E8%A9%B1%E3%81%AE%E5%BE%8C%E5%90%84%E9%83%A8%E9%96%80%E3%81%8C60%E6%9C%9F%E3%81%AE%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8A%E3%81%A861%E6%9C%9F%E3%81%AE%E8%A8%88%E7%94%BB/1409574000870864/",
+    "pass": 3
+   },
+   {
+    "quote": "渡辺精密工業 株式会社 added a new photo. - Facebook 渡辺精密工業 株式会社 added a new photo. - Facebook Facebook https://www.facebook.com > wsl.gauge > photos",
+    "url": "https://www.facebook.com/wsl.gauge/photos/1578290807332515/",
+    "pass": 3
+   },
+   {
+    "quote": "渡辺精密工業 株式会社 (@wsl.gauge) - Facebook 渡辺精密工業 株式会社 (@wsl.gauge) - Facebook Facebook https://www.facebook.com > ... > Business service",
+    "url": "https://www.facebook.com/wsl.gauge/?locale=ja_JP",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://wsl-g.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wsl-g.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wsl-g.co.jp/products/sphere/cases/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wsl-g.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wsl-g.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wsl-g.co.jp/problem/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wsl-g.co.jp/products/spline-serration/cases/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wsl-g.co.jp/products/ringgauge/cases/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wsl-g.co.jp/products/master/cases/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wsl-g.co.jp/products/taper/cases/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wsl-g.co.jp/products/non-jis/cases/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wsl-g.co.jp/products/sougatagage/cases/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wsl-g.co.jp/products/repair-cases/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wsl-g.co.jp/recruits/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wsl-g.co.jp/problem/20260903/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wsl-g.co.jp/problem/20260603/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wsl-g.co.jp/problem/20260228/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wsl-g.co.jp/problem/20260124/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wsl-g.co.jp/problem/20260116/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wsl-g.co.jp/problem/20260831/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wsl-g.co.jp/problem/20260318/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wsl-g.co.jp/problem/20260304/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wsl-g.co.jp/old/service.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wsl-g.co.jp/products/fixture/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wsl-g.co.jp/products/sougatagage/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wsl-g.co.jp/products/sphere/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wsl-g.co.jp/products/taper/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wsl-g.co.jp/problem/20261125/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wsl-g.co.jp/problem/20261123/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wsl-g.co.jp/problem/20260826/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://wsl-g.co.jp/wp-content/uploads/2023/03/product00-052-1-150x150.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://wsl-g.co.jp/wp-content/uploads/2023/03/product00-01-1-150x150.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://wsl-g.co.jp/wp-content/uploads/2023/03/product00-07-2-150x150.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://wsl-g.co.jp/wp-content/uploads/2023/04/product08-01-150x150.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://wsl-g.co.jp/wp-content/uploads/2023/03/product08-04-150x150.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.wsl-g.co.jp/old/service02.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.wsl-g.co.jp/old/product00-01.JPG",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.wsl-g.co.jp/old/product00-03.JPG",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.wsl-g.co.jp/old/product01-01.JPG",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.wsl-g.co.jp/old/product01-02.JPG",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.wsl-g.co.jp/old/product01-03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.wsl-g.co.jp/old/product08-01.JPG",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://wsl-g.co.jp/problem/20230829-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wsl-g.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/43996/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tenshoku.mynavi.jp/company/463730/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toiku-shukatsu.net/search/company/TC0362/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wsl-g.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.musashi.co.jp/inquiry.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/%E6%AD%A3%E6%98%8E-%E5%AF%BA%E8%A5%BF-8874ab117",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/wsl.gauge/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it-it.facebook.com/wsl.gauge",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/wsl.gauge/posts/%E6%B8%A1%E8%BE%BA%E7%B2%BE%E5%AF%86%E5%B7%A5%E6%A5%AD%E3%81%AF2%E6%9C%881%E6%97%A5%E3%81%8B%E3%82%8961%E6%9C%9F%E3%81%AB%E5%85%A5%E3%82%8A%E3%81%BE%E3%81%99-16%E6%97%A5%E3%81%AF%E7%B5%8C%E5%96%B6%E6%8C%87%E9%87%9D%E7%99%BA%E8%A1%A8%E4%BC%9A%E3%82%92%E9%96%8B%E5%82%AC%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E5%AF%BA%E8%A5%BF%E7%A4%BE%E9%95%B7%E3%81%8B%E3%82%89%E7%B5%8C%E5%96%B6%E6%8C%87%E9%87%9D%E3%81%AE%E5%85%A8%E7%A4%BE%E7%9A%84%E3%81%AA%E8%A9%B1%E3%81%AE%E5%BE%8C%E5%90%84%E9%83%A8%E9%96%80%E3%81%8C60%E6%9C%9F%E3%81%AE%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8A%E3%81%A861%E6%9C%9F%E3%81%AE%E8%A8%88%E7%94%BB/1409574000870864/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/wsl.gauge/photos/1578290807332515/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/wsl.gauge/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/wsl.gauge/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "渡辺精密工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://wsl-g.co.jp/problem/20230829-2/",
+    "https://www.watanabe-mfg.co.jp/",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://mono.ipros.com/company/detail/2059539/",
+    "https://www.zen.co.jp/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://3d-moroto.com/prototype/",
+    "https://www.aichi-brand.jp/corporate/auth-1901/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "渡辺精密工業 会社概要 事業内容",
+   "results": [
+    "https://wsl-g.co.jp/company/",
+    "https://metoree.com/companies/43996/",
+    "https://tenshoku.mynavi.jp/company/463730/",
+    "https://toiku-shukatsu.net/search/company/TC0362/index.html",
+    "https://mono.ipros.com/company/detail/2059539/",
+    "https://www.uij-aichi.jp/introduction/WSL/entry-9629.html",
+    "https://www.wsl-g.co.jp/old/sp2020/company.html",
+    "https://ko-kr.facebook.com/wsl.gauge",
+    "https://www.aichi-brand.jp/corporate/auth-1901/",
+    "https://watanabe-kg.co.jp/company"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "渡辺精密工業 お問い合わせ メール",
+   "results": [
+    "https://toiku-shukatsu.net/search/company/TC0362/index.html",
+    "https://wsl-g.co.jp/contact/",
+    "https://www.musashi.co.jp/inquiry.html",
+    "https://www.shigaplaza.or.jp/wp-content/uploads/2024/07/241205-1220-91.pdf",
+    "https://mono.ipros.com/company/detail/2059539/",
+    "https://ru-ru.facebook.com/wsl.gauge",
+    "https://www.uij-aichi.jp/introduction/WSL/entry-9629.html",
+    "https://wsl-g.co.jp/troubleshooting-faq/",
+    "https://www.aichi-brand.jp/corporate/auth-1901/",
+    "https://www.wsl-g.co.jp/old/sp2020/contact.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 渡辺精密工業",
+   "results": [
+    "https://note.com/nycinc/n/n8911a1297a09",
+    "https://note.com/watanabe_pjc/n/n6d9ead357057",
+    "https://note.com/watanabe_pjc/n/ne90824afb98e",
+    "https://note.com/1p_semicon/n/ncb0a90a94c6a",
+    "https://note.com/clipcorporation/n/n265f7fe4f42f",
+    "https://note.com/tag/%E7%90%86%E5%BF%B5%E7%AD%96%E5%AE%9A",
+    "https://note.com/yutowatanabeiese/n/nd0b1d3fd9a7b",
+    "https://note.com/exportcontrol/n/n7b77427bd23a",
+    "https://note.com/kikai_seigyo/n/n89c66fd29300"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:x.com 渡辺精密工業",
+   "results": [
+    "https://x.com/tgk_takimoto",
+    "https://x.com/watanabeseiki_o",
+    "https://x.com/financial_lens/status/2120241379721048488",
+    "https://x.com/kabudev_gc/status/2115825141049635052",
+    "https://x.com/sabonon/status/2119922031202537649",
+    "https://x.com/jspe_jp",
+    "https://x.com/miraietj/status/2119690643383689565",
+    "https://x.com/exceed2008tom/status/2126162024229110045",
+    "https://x.com/financial_lens/status/2120241423471788173",
+    "https://x.com/tgk_takimoto/status/2114649211186848100"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com 渡辺精密工業",
+   "results": [
+    "https://jp.linkedin.com/in/%E6%AD%A3%E6%98%8E-%E5%AF%BA%E8%A5%BF-8874ab117",
+    "https://www.linkedin.com/pub/dir/%E3%81%91%E3%82%93/%E6%B8%A1%E8%BE%BA",
+    "https://jp.linkedin.com/in/%E5%93%B2%E4%B9%9F-%E6%B8%A1%E8%BE%BA-7a45a4189",
+    "https://jp.linkedin.com/in/shun-enomoto-046b36130",
+    "https://www.linkedin.com/pub/dir/%E8%A3%95%E6%96%87/+",
+    "https://www.linkedin.com/pub/dir/%E6%99%BA%E4%BB%81/+",
+    "https://jp.linkedin.com/in/maiko-watanabe-15073129a/ja",
+    "https://jp.linkedin.com/in/%E7%A7%80%E6%B2%BB-%E6%B8%A1%E8%BE%BA-3b9a17121",
+    "https://www.linkedin.com/pub/dir/%E7%9B%B4%E5%96%9C/+",
+    "https://jp.linkedin.com/in/正明-寺西-8874ab117"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com 渡辺精密工業",
+   "results": [
+    "https://www.facebook.com/wsl.gauge/",
+    "https://it-it.facebook.com/wsl.gauge",
+    "https://www.facebook.com/wsl.gauge/posts/%E6%B8%A1%E8%BE%BA%E7%B2%BE%E5%AF%86%E5%B7%A5%E6%A5%AD%E3%81%AF2%E6%9C%881%E6%97%A5%E3%81%8B%E3%82%8961%E6%9C%9F%E3%81%AB%E5%85%A5%E3%82%8A%E3%81%BE%E3%81%99-16%E6%97%A5%E3%81%AF%E7%B5%8C%E5%96%B6%E6%8C%87%E9%87%9D%E7%99%BA%E8%A1%A8%E4%BC%9A%E3%82%92%E9%96%8B%E5%82%AC%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E5%AF%BA%E8%A5%BF%E7%A4%BE%E9%95%B7%E3%81%8B%E3%82%89%E7%B5%8C%E5%96%B6%E6%8C%87%E9%87%9D%E3%81%AE%E5%85%A8%E7%A4%BE%E7%9A%84%E3%81%AA%E8%A9%B1%E3%81%AE%E5%BE%8C%E5%90%84%E9%83%A8%E9%96%80%E3%81%8C60%E6%9C%9F%E3%81%AE%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8A%E3%81%A861%E6%9C%9F%E3%81%AE%E8%A8%88%E7%94%BB/1409574000870864/",
+    "https://www.facebook.com/wsl.gauge/photos/1578290807332515/",
+    "https://www.facebook.com/wsl.gauge/posts/4%E6%9C%886%E6%97%A5%E5%BD%93%E7%A4%BE%E3%81%AB%E3%81%A6%E7%A4%BE%E9%95%B7%E8%B3%9E%E7%89%B9%E5%88%A5%E8%B3%9E%E6%B0%B8%E5%B9%B4%E5%8B%A4%E7%B6%9A%E8%A1%A8%E5%BD%B0%E3%82%92%E5%AE%9F%E6%96%BD%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E7%A4%BE%E9%95%B7%E8%B3%9E%E3%81%AF4%E5%90%8D%E7%89%B9%E5%88%A5%E8%B3%9E%E3%81%AF2%E5%90%8D%E3%81%8C%E5%8F%97%E8%B3%9E-%E3%81%93%E3%81%AE%E8%A1%A8%E5%BD%B0%E5%88%B6%E5%BA%A6%E3%81%AF2005%E5%B9%B4%E3%81%8B%E3%82%89%E7%B6%9A%E3%81%84%E3%81%A6%E3%81%8A%E3%82%8A%E3%83%AA%E3%83%BC%E3%83%9E%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%82%AF%E6%99%82%E3%81%AB%E3%81%AF%E4%B8%80%E6%99%82%E4%B8%AD%E6%96%AD%E3%82%82%E3%81%82/1473521554476108/",
+    "https://www.facebook.com/wsl.gauge/posts/2026%E5%B9%B45%E6%9C%889%E6%97%A5%E5%BD%93%E7%A4%BE%E3%81%A7%E3%81%AF%E6%81%92%E4%BE%8B%E3%81%AE%E5%9C%9F%E6%9B%9C%E5%AD%A6%E7%BF%92%E4%BC%9A%E3%82%92%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E4%BB%8A%E5%9B%9E%E3%81%AE%E5%AD%A6%E7%BF%92%E4%BC%9A%E3%81%A7%E3%81%AF%E6%B3%95%E8%A6%8F%E5%88%B6%E3%81%B8%E3%81%AE%E5%AF%BE%E5%BF%9C%E5%8D%B1%E9%99%BA%E7%AE%A1%E7%90%86%E5%AE%89%E5%85%A8%E5%AF%BE%E7%AD%96%E6%94%B9%E5%96%84%E4%BA%8B%E4%BE%8B%E3%81%AE%E5%85%B1%E6%9C%89dx%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B9%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E4%BA%8B%E4%BE%8B%E5%90%84%E9%83%A8/1500366871791576/",
+    "https://www.facebook.com/wsl.gauge/posts/%E4%BB%8A%E5%B9%B4%E3%82%82%E6%81%92%E4%BE%8B%E3%81%AE%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%AD%E3%82%92%E5%85%A8%E7%A4%BE%E5%93%A1%E3%81%AB%E9%85%8D%E5%B8%83%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%81%84%E3%81%A4%E3%82%82%E3%81%AE%E3%82%88%E3%81%86%E3%81%AB%E4%BA%80%E5%B1%8B%E8%8A%B3%E5%BA%83%E3%81%95%E3%82%93%E3%81%AE%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%AD%E3%81%A7%E3%81%99%E5%AE%B6%E6%97%8F%E3%81%A7%E6%A5%BD%E3%81%97%E3%82%93%E3%81%A7%E3%82%82%E3%82%89%E3%81%88%E3%82%8B%E3%81%A8%E5%AC%89%E3%81%97%E3%81%84%E3%81%AA/885615446600058/",
+    "https://www.facebook.com/wsl.gauge/posts/%E6%84%9B%E7%9F%A5%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6%E7%B5%8C%E5%96%B6%E5%AD%A6%E9%83%A8%E7%B5%8C%E5%96%B6%E5%AD%A6%E7%A7%91%E3%81%AE%E7%89%B9%E5%88%A5%E7%B5%8C%E5%96%B6%E8%AC%9B%E5%BA%A7a%E6%8B%85%E5%BD%93%E6%95%99%E6%8E%88%E9%B5%9C%E9%A3%BC%E5%AE%8F%E6%88%90%E5%85%88%E7%94%9F%E3%81%AB%E3%81%8A%E3%81%84%E3%81%A6%E5%BD%93%E7%A4%BE%E7%A4%BE%E9%95%B7%E3%81%AE%E5%AF%BA%E8%A5%BF%E6%AD%A3%E6%98%8E%E3%81%8C%E8%AC%9B%E5%B8%AB%E3%82%92%E5%8B%99%E3%82%81%E3%81%BE%E3%81%97%E3%81%9F%E5%AF%BA%E8%A5%BF%E3%81%8C%E7%B5%8C%E9%A8%93%E3%81%97%E3%81%A6%E3%81%8D%E3%81%9F%E5%AE%9F%E5%8B%99%E7%B5%8C%E5%96%B6%E3%81%AB%E3%81%8A%E3%81%84%E3%81%A6-1%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%A8%E3%81%97%E3%81%A6%E5%A4%A7/1406827622731449/?locale=ja_JP",
+    "https://www.facebook.com/public/%E5%AE%AE%E4%B8%8B-%E5%8D%9A/?locale=ja_JP",
+    "https://www.facebook.com/100069551813497/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "渡辺精密工業 note 社長",
+   "results": [
+    "https://note.com/nycinc/n/n8911a1297a09",
+    "https://wsl-g.co.jp/company/",
+    "https://www.facebook.com/wsl.gauge/?locale=ja_JP",
+    "https://note.com/witty_rabbit6280/n/nebc3ca078a3f",
+    "https://toiku-shukatsu.net/search/company/TC0362/index.html",
+    "https://www.uij-aichi.jp/introduction/WSL/entry-9629.html",
+    "http://www.souisha.com/pdf/wsl.pdf",
+    "https://note.com/witty_rabbit6280/n/nd0c3116d6063",
+    "https://www.aichi-brand.jp/corporate/auth-1901/",
+    "https://jp.linkedin.com/in/正明-寺西-8874ab117"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "渡辺精密工業 X 投稿",
+   "results": [
+    "https://www.facebook.com/wsl.gauge/?locale=ja_JP",
+    "https://wsl-g.co.jp/blog/",
+    "https://www.instagram.com/reel/DfKPPoJz7Yj/",
+    "https://x.com/tgk_takimoto",
+    "https://wsl-g.co.jp/news/",
+    "https://syukatsu-kaigi.jp/companies/162437/word_mouths",
+    "https://metoree.com/categories/3333/",
+    "https://ms-my.facebook.com/wsl.gauge",
+    "https://wsl-g.co.jp/",
+    "https://x.com/tgk_takimoto/status/2114649211186848100"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部16頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部16頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部16頁・検索9回）"
+ }
+}

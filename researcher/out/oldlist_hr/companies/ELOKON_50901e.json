@@ -1,0 +1,989 @@
+{
+ "name": "ELOKON",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Logistics / SCM｜未接触",
+ "researched_at": "2026-12-01T04:55:59.346573+00:00",
+ "official_url": "https://www.elokon.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "ELOKON schützt Menschen, Fahrzeuge und Prozesse in der Intralogistik. Unsere Assistenzsysteme helfen dabei, Kollisionen zu vermeiden. Sie erkennen Fußgänger und Hindernisse und sorgen dafür, Geschwindigkeiten im Lager automatisch und individuell an Situationen anzupassen.",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "ELOKON. Für ein sicheres und produktives Lager.",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir beraten Sie gerne damit ein Mehr an Sicherheit auch wirtschaftliche Chancen mit sich bringt. Gemeinsam mit unseren Kunden wollen wir die Intralogistik von morgen sicher und produktiv gestalten.",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Kontaktieren Sie uns jetzt für ein Beratungsgespräch!",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Auswahl der richtigen Telematiklösung für Gabelstapler: Ein Leitfaden für Sicherheit, Effizienz und Produktivität",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "\" beschreiben wir auf knapp 20 Seiten herstellernneutral welche Funktionen State of the Art sind, welche Fehler es zu vermeiden gilt, wie Sie eine Kosten-/Nutzenrechnung für Ihr Projekt erstellen und wie Sie Ihre Staplerfahrer erfolgreich einbinden.",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "ELOKON gewinnt den Preis „New Product of the Year 2025”",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "ELOKON gewinnt den Preis „New Product of the Year 2025” von Occupational Safety & Health.",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Die Datenschutzerklärung gilt für die Website der ELOKON GROUP und die dort angebotenen Funktionen, insbesondere das Kontaktformular, Bewerbungsfunktionen, den Newsletter sowie Analyse-, Marketing- und externe Mediendienste, soweit diese auf unserer Website eingesetzt werden.",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail: datenschutzbeauftragter@proliance.ai",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir verarbeiten Ihre personenbezogenen Daten zur technischen Bereitstellung und Sicherheit unserer Website, zur Bearbeitung von Anfragen und Bewerbungen, zum Versand unseres Newsletters sowie zu Analyse- und Marketingzwecken, soweit dies rechtlich zulässig ist.",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Nähere Informationen zu den jeweiligen Zwecken, Rechtsgrundlagen, Empfängern und Speicherdauern finden Sie in den entsprechenden Abschnitten dieser Datenschutzerklärung.",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Soweit die Verarbeitung auf Ihrer Einwilligung beruht, können Sie diese jederzeit mit Wirkung für die Zukunft widerrufen. Sie haben außerdem das Recht, aus den gesetzlichen Gründen Widerspruch gegen die Verarbeitung Ihrer personenbezogenen Daten einzulegen, insbesondere gegen die Verarbeitung zu Zwecken der Direktwerbung.",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Nicht notwendige Analyse- und Marketingdienste setzen wir nur ein, soweit hierfür eine wirksame Einwilligung vorliegt oder eine andere gesetzliche Grundlage dies erlaubt. Ihre Einwilligung können Sie jederzeit mit Wirkung für die Zukunft widerrufen.",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Nähere Informationen zu den einzelnen Diensten, den jeweiligen Zwecken, Rechtsgrundlagen, Empfängern, Speicherdauern sowie den verfügbaren Widerspruchs- und Widerrufsmöglichkeiten finden Sie in den folgenden Abschnitten dieser Datenschutzerklärung.",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Unter den gesetzlichen Voraussetzungen können Sie die Löschung Ihrer personenbezogenen Daten oder die Einschränkung der Verarbeitung verlangen. Eine Löschung oder Einschränkung kann insbesondere ausgeschlossen sein, wenn die Verarbeitung zur Erfüllung einer rechtlichen Verpflichtung oder zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen erforderlich ist.",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Widerspruch gegen Werbe-E-Mails",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Sie haben das Recht, jederzeit Widerspruch gegen die Verarbeitung Ihrer personenbezogenen Daten zu Zwecken der Direktwerbung einzulegen. Dies gilt auch für ein damit verbundenes Profiling.",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Nach Ihrem Widerspruch werden Ihre personenbezogenen Daten nicht mehr für Zwecke der Direktwerbung verarbeitet.",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Zur Ausübung Ihres Widerspruchsrechts genügt eine formlose Mitteilung per E-Mail an",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Der Nutzung der im Rahmen der gesetzlichen Anbieterkennzeichnung veröffentlichten Kontaktdaten zur Übersendung von nicht ausdrücklich angeforderter Werbung und Informationsmaterialien wird hiermit widersprochen. Die ELOKON GmbH behält sich rechtliche Schritte gegen die unverlangte Zusendung von Werbeinformationen, insbesondere durch Spam-E-Mails, vor.",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Speicherung von Spracheinstellungen oder sonstigen von Ihnen ausgewählten Einstellungen",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir verarbeiten die personenbezogenen Daten, die Sie uns im Rahmen Ihrer Bewerbung übermitteln, zum Zweck der Durchführung des Bewerbungsverfahrens und zur Prüfung Ihrer Eignung für die ausgeschriebene Stelle.",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Soweit für die Einbindung eines sozialen Netzwerks oder eines externen Inhalts eine Einwilligung erforderlich ist, wird die entsprechende Funktion erst nach Ihrer Einwilligung aktiviert. Die Einzelheiten zur jeweiligen Verarbeitung, zu den Empfängern, den Rechtsgrundlagen und den verfügbaren Widerspruchs- oder Widerrufsmöglichkeiten finden Sie in den folgenden Abschnitten.",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "https://www.linkedin.com/legal/privacy-policy",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Folgen Sie uns auf Social Media!",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Die Datenschutzerklärung gilt für die Website der ELOKON GROUP und die dort angebotenen Funktionen, insbesondere das Kontaktformular, Bewerbungsfunktionen, den Newsletter sowie Analyse-, Marketing- und externe Mediendienste, soweit diese auf unserer Website eingesetzt werden.",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "E-Mail: datenschutzbeauftragter@proliance.ai",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Wir verarbeiten Ihre personenbezogenen Daten zur technischen Bereitstellung und Sicherheit unserer Website, zur Bearbeitung von Anfragen und Bewerbungen, zum Versand unseres Newsletters sowie zu Analyse- und Marketingzwecken, soweit dies rechtlich zulässig ist.",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Nähere Informationen zu den jeweiligen Zwecken, Rechtsgrundlagen, Empfängern und Speicherdauern finden Sie in den entsprechenden Abschnitten dieser Datenschutzerklärung.",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Soweit die Verarbeitung auf Ihrer Einwilligung beruht, können Sie diese jederzeit mit Wirkung für die Zukunft widerrufen. Sie haben außerdem das Recht, aus den gesetzlichen Gründen Widerspruch gegen die Verarbeitung Ihrer personenbezogenen Daten einzulegen, insbesondere gegen die Verarbeitung zu Zwecken der Direktwerbung.",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Nicht notwendige Analyse- und Marketingdienste setzen wir nur ein, soweit hierfür eine wirksame Einwilligung vorliegt oder eine andere gesetzliche Grundlage dies erlaubt. Ihre Einwilligung können Sie jederzeit mit Wirkung für die Zukunft widerrufen.",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Nähere Informationen zu den einzelnen Diensten, den jeweiligen Zwecken, Rechtsgrundlagen, Empfängern, Speicherdauern sowie den verfügbaren Widerspruchs- und Widerrufsmöglichkeiten finden Sie in den folgenden Abschnitten dieser Datenschutzerklärung.",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Unter den gesetzlichen Voraussetzungen können Sie die Löschung Ihrer personenbezogenen Daten oder die Einschränkung der Verarbeitung verlangen. Eine Löschung oder Einschränkung kann insbesondere ausgeschlossen sein, wenn die Verarbeitung zur Erfüllung einer rechtlichen Verpflichtung oder zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen erforderlich ist.",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Widerspruch gegen Werbe-E-Mails",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Sie haben das Recht, jederzeit Widerspruch gegen die Verarbeitung Ihrer personenbezogenen Daten zu Zwecken der Direktwerbung einzulegen. Dies gilt auch für ein damit verbundenes Profiling.",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Nach Ihrem Widerspruch werden Ihre personenbezogenen Daten nicht mehr für Zwecke der Direktwerbung verarbeitet.",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Zur Ausübung Ihres Widerspruchsrechts genügt eine formlose Mitteilung per E-Mail an",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Der Nutzung der im Rahmen der gesetzlichen Anbieterkennzeichnung veröffentlichten Kontaktdaten zur Übersendung von nicht ausdrücklich angeforderter Werbung und Informationsmaterialien wird hiermit widersprochen. Die ELOKON GmbH behält sich rechtliche Schritte gegen die unverlangte Zusendung von Werbeinformationen, insbesondere durch Spam-E-Mails, vor.",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Speicherung von Spracheinstellungen oder sonstigen von Ihnen ausgewählten Einstellungen",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Wir verarbeiten die personenbezogenen Daten, die Sie uns im Rahmen Ihrer Bewerbung übermitteln, zum Zweck der Durchführung des Bewerbungsverfahrens und zur Prüfung Ihrer Eignung für die ausgeschriebene Stelle.",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Soweit für die Einbindung eines sozialen Netzwerks oder eines externen Inhalts eine Einwilligung erforderlich ist, wird die entsprechende Funktion erst nach Ihrer Einwilligung aktiviert. Die Einzelheiten zur jeweiligen Verarbeitung, zu den Empfängern, den Rechtsgrundlagen und den verfügbaren Widerspruchs- oder Widerrufsmöglichkeiten finden Sie in den folgenden Abschnitten.",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "https://www.linkedin.com/legal/privacy-policy",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Informationen zu den Einstellungsmöglichkeiten für Gastnutzer und zum Widerspruch gegen bestimmte Verarbeitungen finden Sie unter:",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "https://privacy.xing.com/datenschutzerklaerung",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "https://dev.xing.com/plugins/share_button/privacy_policy",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Auf unserer Website können Videos des Dienstes YouTube eingebunden sein. YouTube ist ein Dienst von Google.",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Soweit Sie Ihre Einwilligung erteilen, wird beim Aufruf einer Seite mit einem eingebetteten YouTube-Video eine Verbindung zu den Servern von YouTube beziehungsweise Google hergestellt. Dabei können insbesondere Ihre IP-Adresse, die aufgerufene Seite, der Zeitpunkt des Zugriffs sowie weitere technische Informationen an YouTube beziehungsweise Google übermittelt werden.",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "https://policies.google.com/privacy?hl=de",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Wir setzen Google Analytics nur ein, wenn Sie zuvor in die Verwendung von Analyse- und Marketingtechnologien eingewilligt haben. Rechtsgrundlage für die Speicherung von Informationen auf Ihrem Endgerät oder den Zugriff auf bereits gespeicherte Informationen ist § 25 Abs. 1 TDDDG. Rechtsgrundlage für die anschließende Verarbeitung personenbezogener Daten ist Art. 6 Abs. 1 lit. a DSGVO.",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Read ELOKON reviews and testimonials from customers, explore case studies and customer success stories, and watch customer videos to see why companies chose ELOKON as their Fleet Management Software",
+    "url": "https://www.featuredcustomers.com/vendor/elokon",
+    "pass": 3
+   },
+   {
+    "quote": "Rate This Customer Video",
+    "url": "https://www.featuredcustomers.com/vendor/elokon",
+    "pass": 3
+   },
+   {
+    "quote": "Let potential prospects find you on the world's only",
+    "url": "https://www.featuredcustomers.com/vendor/elokon",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/elokon",
+    "pass": 3
+   },
+   {
+    "quote": "FREE and learn about our upgraded profile options to",
+    "url": "https://www.featuredcustomers.com/vendor/elokon",
+    "pass": 3
+   },
+   {
+    "quote": "unlock all of your customer references for prospects",
+    "url": "https://www.featuredcustomers.com/vendor/elokon",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/elokon",
+    "pass": 3
+   },
+   {
+    "quote": "Elokon Group financials data including stock price, CreditSafe score, and balance sheet.",
+    "url": "https://craft.co/elokon/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Premium Content only available in Craft’s Intelligence Portal",
+    "url": "https://craft.co/elokon/financials",
+    "pass": 3
+   },
+   {
+    "quote": "View 30+ financial ratio metrics including price-to-earnings ratio, debt-to-assets ratio, gross profit margin, and more.",
+    "url": "https://craft.co/elokon/financials",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Google Ireland Ltd., Gordon House, Barrow Street, Dublin 4, Ireland, Fax: +353 (1) 436 1001",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Google Ireland Ltd., Gordon House, Barrow Street, Dublin 4, Ireland, Fax: +353 (1) 436 1001",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/elokon",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Personenbezogene Daten sind alle Informationen, die sich auf eine identifizierte oder identifizierbare natürliche Person beziehen. Dazu gehören beispielsweise Ihr Name, Ihre E-Mail-Adresse, Ihre Telefonnummer, Ihre IP-Adresse sowie Informationen über Ihre Nutzung unserer Website.",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Die verantwortliche Partei ist die natürliche oder juristische Person, die allein oder gemeinsam mit anderen über die Zwecke und Mittel der Verarbeitung personenbezogener Daten (Namen, E-Mail-Adressen usw.) entscheidet.",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail: datenschutzbeauftragter@proliance.ai",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "sind alle Informationen, die sich auf eine identifizierte oder identifizierbare natürliche Person beziehen. Dazu gehören beispielsweise der Name, die E-Mail-Adresse, die Telefonnummer, die IP-Adresse oder Informationen über das Nutzungsverhalten.",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Bitte beachten Sie, dass über das Internet übertragene Daten (z. B. per E-Mail) Sicherheitsverletzungen unterliegen können. Ein vollständiger Schutz Ihrer Daten vor Zugriff durch Dritte ist nicht möglich.",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Viele Datenverarbeitungsoperationen sind nur mit Ihrer ausdrücklichen Zustimmung möglich. Sie können Ihre Zustimmung jederzeit mit zukünftiger Wirkung widerrufen. Eine informelle E-Mail mit dieser Anfrage reicht aus (",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Widerspruch gegen Werbe-E-Mails",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Zur Ausübung Ihres Widerspruchsrechts genügt eine formlose Mitteilung per E-Mail an",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": ". Wenn Sie einen Newsletter erhalten, können Sie sich außerdem über den Abmeldelink in jeder Newsletter-E-Mail abmelden.",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Der Nutzung der im Rahmen der gesetzlichen Anbieterkennzeichnung veröffentlichten Kontaktdaten zur Übersendung von nicht ausdrücklich angeforderter Werbung und Informationsmaterialien wird hiermit widersprochen. Die ELOKON GmbH behält sich rechtliche Schritte gegen die unverlangte Zusendung von Werbeinformationen, insbesondere durch Spam-E-Mails, vor.",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir werden daher alle von Ihnen in das Kontaktformular eingegebenen Daten nur mit Ihrer Zustimmung gemäß Art. 6 (1)(a) DSGVO verarbeiten. Sie können Ihre Zustimmung jederzeit widerrufen. Eine informelle E-Mail mit dieser Anfrage reicht aus. Die Daten, die vor Erhalt Ihrer Anfrage verarbeitet wurden, können weiterhin rechtlich bearbeitet werden.",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Die bei der Newsletteranmeldung bereitgestellten Daten werden verwendet, um den Newsletter zu verteilen, bis Sie Ihr Abonnement kündigen, dann werden diese Daten gelöscht. Daten, die wir für andere Zwecke gespeichert haben (z. B. E-Mail-Adressen des Mitgliederbereichs), bleiben unbeeinflusst.",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Zum Zwecke der Analyse enthalten die mit Rapidmail versandten E-Mails ein sog. „Tracking-Pixel“, das sich beim Öffnen der E-Mail mit den Servern von Rapidmail verbindet. Auf diese Weise kann festgestellt werden, ob eine Newsletter-Nachricht geöffnet wurde.",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Des Weiteren können wir mit Hilfe von Rapidmail ermitteln, ob und welche Links in der Newsletternachricht angeklickt werden. Bei allen Links in der E-Mail handelt es sich um sogenannte Tracking-Links, mit denen Ihre Klicks gezählt werden können.",
+    "url": "https://www.elokon.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Personenbezogene Daten sind alle Informationen, die sich auf eine identifizierte oder identifizierbare natürliche Person beziehen. Dazu gehören beispielsweise Ihr Name, Ihre E-Mail-Adresse, Ihre Telefonnummer, Ihre IP-Adresse sowie Informationen über Ihre Nutzung unserer Website.",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Die verantwortliche Partei ist die natürliche oder juristische Person, die allein oder gemeinsam mit anderen über die Zwecke und Mittel der Verarbeitung personenbezogener Daten (Namen, E-Mail-Adressen usw.) entscheidet.",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "E-Mail: datenschutzbeauftragter@proliance.ai",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "sind alle Informationen, die sich auf eine identifizierte oder identifizierbare natürliche Person beziehen. Dazu gehören beispielsweise der Name, die E-Mail-Adresse, die Telefonnummer, die IP-Adresse oder Informationen über das Nutzungsverhalten.",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Bitte beachten Sie, dass über das Internet übertragene Daten (z. B. per E-Mail) Sicherheitsverletzungen unterliegen können. Ein vollständiger Schutz Ihrer Daten vor Zugriff durch Dritte ist nicht möglich.",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Viele Datenverarbeitungsoperationen sind nur mit Ihrer ausdrücklichen Zustimmung möglich. Sie können Ihre Zustimmung jederzeit mit zukünftiger Wirkung widerrufen. Eine informelle E-Mail mit dieser Anfrage reicht aus (",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Widerspruch gegen Werbe-E-Mails",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Zur Ausübung Ihres Widerspruchsrechts genügt eine formlose Mitteilung per E-Mail an",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": ". Wenn Sie einen Newsletter erhalten, können Sie sich außerdem über den Abmeldelink in jeder Newsletter-E-Mail abmelden.",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Der Nutzung der im Rahmen der gesetzlichen Anbieterkennzeichnung veröffentlichten Kontaktdaten zur Übersendung von nicht ausdrücklich angeforderter Werbung und Informationsmaterialien wird hiermit widersprochen. Die ELOKON GmbH behält sich rechtliche Schritte gegen die unverlangte Zusendung von Werbeinformationen, insbesondere durch Spam-E-Mails, vor.",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Wir werden daher alle von Ihnen in das Kontaktformular eingegebenen Daten nur mit Ihrer Zustimmung gemäß Art. 6 (1)(a) DSGVO verarbeiten. Sie können Ihre Zustimmung jederzeit widerrufen. Eine informelle E-Mail mit dieser Anfrage reicht aus. Die Daten, die vor Erhalt Ihrer Anfrage verarbeitet wurden, können weiterhin rechtlich bearbeitet werden.",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Die bei der Newsletteranmeldung bereitgestellten Daten werden verwendet, um den Newsletter zu verteilen, bis Sie Ihr Abonnement kündigen, dann werden diese Daten gelöscht. Daten, die wir für andere Zwecke gespeichert haben (z. B. E-Mail-Adressen des Mitgliederbereichs), bleiben unbeeinflusst.",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Zum Zwecke der Analyse enthalten die mit Rapidmail versandten E-Mails ein sog. „Tracking-Pixel“, das sich beim Öffnen der E-Mail mit den Servern von Rapidmail verbindet. Auf diese Weise kann festgestellt werden, ob eine Newsletter-Nachricht geöffnet wurde.",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Des Weiteren können wir mit Hilfe von Rapidmail ermitteln, ob und welche Links in der Newsletternachricht angeklickt werden. Bei allen Links in der E-Mail handelt es sich um sogenannte Tracking-Links, mit denen Ihre Klicks gezählt werden können.",
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "pass": 2
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/elokon",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/elokon",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ELOKON GmbHのすべてのカタログと技術パンフレット — ELOKON GmbHのすべてのカタログと技術パンフレット Mobile safety and assistance systems 7 ページ ELOshield 7 ページ ELOKON Company Brochure 7 ページ ELOfleet - cloud-based forklift fleet management 10 ページ",
+    "url": "https://pdf.directindustry.com/ja/pdf/elokon-gmbh-241878.html",
+    "pass": 3
+   },
+   {
+    "quote": "ELOKON Group - LinkedIn 日本 — ELOKON builds smart safety and fleet management technologies designed for the most demanding material-handling environments. Our competitive advantage lies in our advanced sensor technology,...",
+    "url": "https://jp.linkedin.com/company/elokongroup",
+    "pass": 3
+   },
+   {
+    "quote": "Forklift Safety Systems USA - ELOKON Inc. — Protect people, forklifts, and productivity with ELOKON safety systems for U.S. warehouses—collision avoidance, pedestrian detection, and fleet management.",
+    "url": "https://www.elokon.com/en-US/",
+    "pass": 3
+   },
+   {
+    "quote": "ELOKON – eksperci od bezpieczeństwa maszyn, procesów itd ... — ELOKON to grupa oferująca unikatowe rozwiązania dla przemysłu. Naszą domeną jest bezpieczeństwo maszyn i procesów oraz intralogistyki. Pełna oferta na stronie.",
+    "url": "https://www.elokon.com/pl/",
+    "pass": 3
+   },
+   {
+    "quote": "ELOKON Group. A Safe Success. - ELOKON — ELOKON develops and implements innovative safety and assistance systems for the intralogistics sector in line with the technological advancements of Industry 4.0. Over 4,250 customers around the world benefit from our solutions which improve workplace safety and increase MHE productivity.",
+    "url": "https://www.elokon.com/en-EN/company",
+    "pass": 3
+   },
+   {
+    "quote": "The ELOKON Group. A Safe Success. - ELOKON Inc. — At ELOKON, we develop and implement automated safety and driver-assistance systems for forklifts and other material handling equipment. Our innovative technologies align with the cutting-edge advancements of Industry 4.0.",
+    "url": "https://www.elokon.com/en-US/company",
+    "pass": 3
+   },
+   {
+    "quote": "The ELOKON Group. — Whether it’s news, technical articles or expert opinions on the latest developments in the industry, editors and journalists from the leading trade media regularly feature information about the ELOKON Group, its products and activities.",
+    "url": "https://www.elokon.com/en-EN/press-en",
+    "pass": 3
+   },
+   {
+    "quote": "Forklift Safety Systems UK | Warehouse Safety - ELOKON — In the machinery safety sector, ELOKON engineers offer a range of services to machinery and plant engineers to guarantee the optimum safety, functionality and quality of complex technical machinery systems.",
+    "url": "https://www.elokon.com/en-EN/",
+    "pass": 3
+   },
+   {
+    "quote": "Our References - 4,250 + Customers. Worldwide. - ELOKON Inc. — For over 38 years, we’ve acquired deep technical expertise and developed broad industrial experience. Our innovative solutions for material handling and machinery safety are deployed in more than 46 countries. You can judge the quality and effectiveness of our products and services by our customers.",
+    "url": "https://www.elokon.com/en-US/references",
+    "pass": 3
+   },
+   {
+    "quote": "Our References - 3,000 + Customers. Worldwide. - ELOKON — You can see an extract of our customer list below. If you would like to contact one of our customers from your industry, we would be pleased to put you in contact with them.",
+    "url": "https://www.elokon.com/en-EN/references",
+    "pass": 3
+   },
+   {
+    "quote": "ELOKON Customer Reviews & References | FeaturedCustomers — Read ELOKON Customer Reviews & Customer References. These use cases, approaches and end results from real customers include testimonials, case studies and customer success stories, and testimonial videos.",
+    "url": "https://www.featuredcustomers.com/vendor/elokon",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: ELOKON Proximity Devices — Audubon Metals sought a reliable solution to enhance operator awareness and minimize the risk of accidents involving both people and equipment. The answer came in the form of advanced proximity detection systems from ELOKON, provided by Carroll Technologies.",
+    "url": "https://www.carrolltechnologiesgroup.com/case-study-enhancing-safety-and-efficiency-at-audubon-metals-with-elokon-proximity-devices/",
+    "pass": 3
+   },
+   {
+    "quote": "ELOKON - Overview, News & Similar companies | ZoomInfo.com — View ELOKON (www.elokon.com) location in Georgia, Germany , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/elokon-inc/346440881",
+    "pass": 3
+   },
+   {
+    "quote": "ELOKON Group Information - RocketReachElokon Group Financials - Craft.coThe ELOKON Group. A Safe Success. - ELOKON Inc.Elokon Ventures - Crunchbase Company Profile & FundingElokon Sp. z o.o. Company Profile - Poland | Financials & Key ...Elokon Group Company Profile - Office Locations, Competitors ... — ELOKON Group is an Industrial Machinery Manufacturing, Industrial Machinery & Equipment, and Ma",
+    "url": "https://rocketreach.co/elokon-group-profile_b44d67b6fd24273b",
+    "pass": 3
+   },
+   {
+    "quote": "Elokon Group Financials - Craft.co — Nov 24, 2026 · Elokon Group financials data including stock price, CreditSafe score, and balance sheet. View 30+ financial ratio metrics including price-to-earnings ratio, debt-to-assets ratio, gross profit margin, and more.",
+    "url": "https://craft.co/elokon/financials",
+    "pass": 3
+   },
+   {
+    "quote": "The ELOKON Group. A Safe Success. - ELOKON Inc. — We have a responsibility to develop our employees’ talents, encourage their professional growth, and motivate them to achieve results. We strive to build powerful teams that improve company performance, with the safety and security of our workforce always our top priority.",
+    "url": "https://www.elokon.com/en-US/company",
+    "pass": 3
+   },
+   {
+    "quote": "Elokon Ventures - Crunchbase Company Profile & Funding — Elokon is a leading full-range supplier of safety and automation technology as well as assistance systems for intralogistics.",
+    "url": "https://www.crunchbase.com/organization/elokon-ventures",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrial Safety Software",
+    "url": "https://www.featuredcustomers.com/vendor/elokon",
+    "pass": 3
+   },
+   {
+    "quote": "Warehouse Safety Software",
+    "url": "https://www.featuredcustomers.com/vendor/elokon",
+    "pass": 3
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/elokon",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://craft.co/elokon/financials",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "ELOKON Group (@elokon_group) / X Visit the #ELOKON booth 849 and meet our team of experts! We're showcasing our innovative forklift safety system #ELOshield and our fleet management system #ELOfleet.",
+    "url": "https://x.com/elokon_group",
+    "pass": 3
+   },
+   {
+    "quote": "Material Handling Insider on X: \"ELOKON, a global leader in ... Material Handling Insider on X: \"ELOKON, a global leader in industrial safety technology, has announced the official opening of its U.S. subsidiary, ELOKON Inc in Atlanta https://t.co/kyXLjhKFji #modernmaterialshandling #mhinsider #materialhandling #forklift #safety\"",
+    "url": "https://x.com/MatHandInsider/status/1118624142167818240",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ELOKON Group - LinkedIn ELOKON makes that floor safer and gives you the data to run it better. Since 1986, we've helped industrial companies protect their people, run more productive operations and modernize how they...",
+    "url": "https://www.linkedin.com/company/elokongroup",
+    "pass": 3
+   },
+   {
+    "quote": "ELOKON Group | LinkedIn ELOKON ist ein international führender Anbieter von cloud-basierten Lösungen für das Flottenmanagement von Gabelstaplern, von Warn- und Sicherheitssystemen für Gabelstapler sowie für das digitale...",
+    "url": "https://de.linkedin.com/company/elokongroup",
+    "pass": 3
+   },
+   {
+    "quote": "ELOKON Group | LinkedIn ELOKON makes that floor safer and gives you the data to run it better. Since 1986, we've helped industrial companies protect their people, run more productive operations and modernize how they...",
+    "url": "https://pl.linkedin.com/company/elokongroup",
+    "pass": 3
+   },
+   {
+    "quote": "ELOKON Poland | LinkedIn Established in 1992, ELOKON Poland can help you to automate your production processes and reduce the risk of occupational accidents. Your benefits are higher manufacturing productivity and...",
+    "url": "https://pl.linkedin.com/company/elokonautomation",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ELOKON GmbH | Tornesch - FacebookELOKON GmbH - Meet Michael Blum, one of our Key Account ...Facebook - log in or sign upELOKON GmbH - As ELOKON continues to grow, we are also ...ELOfleet – ELOKON’s innovative fleet management system offers ...The US ELOKON Team is growing. We have... - FacebookELOKON GmbH - Worried about forklift accidents in your... Oct 11, 2023 · Pedestrians and forklift trucks ",
+    "url": "https://www.facebook.com/elokongmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "ELOKON GmbH - Meet Michael Blum, one of our Key Account ... Dec 6, 2022 · This ultra- precise system allows you to track and locate all movements within the warehouse to increase safe mobility as well as productivity: https://www.youtube. com/watch?v=PZS00dNfFuY If you are interested in ELOcate or one of ELOKON’s other products, contact Michael Blum and his international colleagues for more inform",
+    "url": "https://www.facebook.com/elokongmbh/posts/meet-michael-blum-one-of-our-key-account-managers-for-germanyin-this-video-micha/601398698654385/",
+    "pass": 3
+   },
+   {
+    "quote": "ELOKON GmbH - As ELOKON continues to grow, we are also ... May 25, 2022 · As ELOKON continues to grow, we are also recruiting new employees, and we’d like to welcome two new account managers to our team: Falk Dominic Weimar and Michael Blum! They joined us in April & May and will be part of the international sales team.",
+    "url": "https://www.facebook.com/elokongmbh/posts/5857703607579511/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.elokon.com/de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elokon.com/de/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.elokon.com/de/files/theme/img/logos/elokon-logo.svg",
+    "status": "http_404",
+    "method": "http"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://pdf.directindustry.com/ja/pdf/elokon-gmbh-241878.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/elokongroup",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koaglobal.com/corporate/offices/distributors1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oleon.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/elokon",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.fueledbypunch.com/our-work/elokon",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/elokon-inc/346440881",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/elokon-group-profile_b44d67b6fd24273b",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://craft.co/elokon/financials",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/elokon_group",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/MatHandInsider/status/1118624142167818240",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/elokongroup",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/elokongroup",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pl.linkedin.com/company/elokongroup",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pl.linkedin.com/company/elokonautomation",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/elokongmbh/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/elokongmbh/posts/meet-michael-blum-one-of-our-key-account-managers-for-germanyin-this-video-micha/601398698654385/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/elokongmbh/posts/5857703607579511/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ELOKON 日本 導入",
+   "results": [
+    "https://pdf.directindustry.com/ja/pdf/elokon-gmbh-241878.html",
+    "https://jp.linkedin.com/company/elokongroup",
+    "https://www.elokon.com/en-US/",
+    "https://www.elokon.com/pl/",
+    "https://car.watch.impress.co.jp/docs/news/impression/2159046.html",
+    "https://www.elecom.co.jp/solution/example/",
+    "https://prtimes.jp/main/html/rd/p/000000003.000183458.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ELOKON 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.oleon.com/",
+    "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.m-elenext.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ELOKON Japan",
+   "results": [
+    "https://www.elokon.com/en-EN/company",
+    "https://www.elokon.com/en-US/company",
+    "https://www.elokon.com/en-EN/press-en",
+    "https://www.elokon.com/en-EN/",
+    "https://www.elokon.com/en-US/",
+    "https://www.elokon.com/en-US/press",
+    "https://www.elokon.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ELOKON manufacturing customer case study",
+   "results": [
+    "https://www.elokon.com/en-US/references",
+    "https://www.elokon.com/en-EN/references",
+    "https://www.featuredcustomers.com/vendor/elokon",
+    "https://www.fueledbypunch.com/our-work/elokon",
+    "https://www.carrolltechnologiesgroup.com/case-study-enhancing-safety-and-efficiency-at-audubon-metals-with-elokon-proximity-devices/",
+    "https://www.linkedin.com/posts/elokongroup_our-references-4250-customers-worldwide-activity-7110993708061188096-ai9x",
+    "https://www.manufacturing.net/safety/news/22912245/glencore-improves-recycling-plant-safety-with-elokon-automated-forklift-system"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ELOKON white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.spectrum.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ELOKON founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/elokon-inc/346440881",
+    "https://rocketreach.co/elokon-group-profile_b44d67b6fd24273b",
+    "https://craft.co/elokon/financials",
+    "https://www.elokon.com/en-US/company",
+    "https://www.crunchbase.com/organization/elokon-ventures",
+    "https://www.emis.com/php/company-profile/PL/Elokon_Sp_z_oo_en_3369372.html",
+    "https://craft.co/elokon"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ELOKON",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/tag/Intelligent+UI",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/tag/秋冬ファッション",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ELOKON",
+   "results": [
+    "https://x.com/elokon_group",
+    "https://x.com/MatHandInsider/status/1118624142167818240",
+    "https://x.com/",
+    "https://x.com/JesseRogersESPN/status/2126779497932579082",
+    "https://x.com/ByRobertMurray/status/2126423613406691718",
+    "https://x.com/ErikaCA47/status/2116385710554960028",
+    "https://x.com/uejf/status/2114389383629406675"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ELOKON",
+   "results": [
+    "https://www.linkedin.com/company/elokongroup",
+    "https://de.linkedin.com/company/elokongroup",
+    "https://pl.linkedin.com/company/elokongroup",
+    "https://pl.linkedin.com/company/elokonautomation",
+    "https://www.linkedin.com/showcase/elokon-ventures/",
+    "https://www.linkedin.com/in/alex-johns-630305b1",
+    "https://de.linkedin.com/in/alexander-glasmacher"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ELOKON",
+   "results": [
+    "https://www.facebook.com/elokongmbh/",
+    "https://www.facebook.com/elokongmbh/posts/meet-michael-blum-one-of-our-key-account-managers-for-germanyin-this-video-micha/601398698654385/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/elokongmbh/posts/5857703607579511/",
+    "https://www.facebook.com/watch/?v=2040462556159039",
+    "https://www.facebook.com/elokongmbh/posts/the-us-elokon-team-is-growing-we-have-witnessed-strong-revenue-and-order-income-/629973732463548/",
+    "https://www.facebook.com/elokongmbh/posts/-worried-about-forklift-accidents-in-your-warehouse-keep-your-team-safe-and-oper/815983233862596/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ELOKON note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/",
+    "https://diamond.jp/articles/-/388572"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ELOKON X 投稿",
+   "results": [
+    "https://www.elokon.com/en-US/",
+    "https://www.elokon.com/en-EN/",
+    "https://x.com/inaba_shin_/article/2071883073160147029",
+    "https://x.com/Xcorpjp",
+    "https://lifrell-tech.com/950/",
+    "https://note.com/aoashi_xlab/n/n4eba2bcad559",
+    "https://photo-tools.tech/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部24頁・検索12回）"
+ }
+}

@@ -1,0 +1,1337 @@
+{
+ "name": "株式会社エイト工業",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T04:28:43.285107+00:00",
+ "official_url": "http://eito-industry.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "日比野　秀年",
+    "url": "https://eito-industry.jp/profile/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒484-0085　愛知県犬山市西古券５４５",
+    "url": "https://eito-industry.jp/profile/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "試作品の製作・各種精密機械部品の製作・自動車関連部品の製作・特殊材料部品の製作",
+    "url": "https://eito-industry.jp/profile/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "納入先",
+    "value": "詳細はコチラまで→ 納入実績",
+    "url": "https://eito-industry.jp/profile/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "写真の製品はステンレスとチタンのネジ試験片です",
+    "url": "https://eito-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品は加工者の心を映します！生半可な志では、お客様の心に伝わるモノづくりは出来ません！",
+    "url": "https://eito-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちはNCマシニング加工を強みとした試作開発製品の切削加工工場です",
+    "url": "https://eito-industry.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介 | 株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県",
+    "url": "https://eito-industry.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "また通常、製品完成までは「試作から量産試作そして量産」となります",
+    "url": "https://eito-industry.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "エイト工業で試作した製品はロット数に応じて、そのまま量産へと展開ができます",
+    "url": "https://eito-industry.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "②図面の確認とヒアリング（場合によっては製品の確認）",
+    "url": "https://eito-industry.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "チャッキングのチカラが強すぎると、製品が潰れてしまい形状が崩れて しまします",
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E8%96%84%E8%82%89%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "写真の製品はステンレスとチタンのネジ試験片です",
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E9%9B%A3%E5%89%8A%E6%9D%90%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "エイト工業の看板技術である「超薄肉加工」は各業界試作で応用でき試作品から部品まで多くの製品に活躍しています",
+    "url": "https://eito-industry.jp/development/",
+    "pass": 1
+   },
+   {
+    "quote": "図面通りの製品ができて契約完了し報酬をいただきます",
+    "url": "https://eito-industry.jp/pdf/",
+    "pass": 1
+   },
+   {
+    "quote": "何でもご相談ください！NC複合旋盤で仕上げる切削目や多面体加工を駆使してお客様のご要望に合った製品をご提供します",
+    "url": "https://eito-industry.jp/part/",
+    "pass": 1
+   },
+   {
+    "quote": "「当社について詳しく知りたい」 「実際の製品を見てみたい」",
+    "url": "https://job.mynavi.jp/27/pc/search/corp50466/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "「世の中にないモノづくり」をコンセプトに、毎年新製品を発表しています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp50466/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "現在手掛けている製品数は約7000種類",
+    "url": "https://job.mynavi.jp/27/pc/search/corp50466/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "実はスマホや自動車など、生活の身近なところでも当社製品が活躍しています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp50466/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "エイト工業JAXA認定（宇宙航空研究開発機構より製品群：宇宙開発用信頼性保証プリント配線板）取得",
+    "url": "https://job.mynavi.jp/27/pc/search/corp50466/outline.html",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "精密NC複合旋盤加工で難削材 ( インコネル チタン ステンレス ) の試作開発から量産試作 ~ 量産までお任せ | 株式会社エイト工業",
+    "url": "https://eito-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "その他の得意素材：樹 脂・アルミ・銅・ステンレス・チタン・ヘビーメタル・SKS・SKD＆ハイス・タングステン 素材別で加工事例をご用意しました、お気軽にクリックして下さい！",
+    "url": "https://eito-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "写真の製品はステンレスとチタンのネジ試験片です",
+    "url": "https://eito-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 | 株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県",
+    "url": "https://eito-industry.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県 TOP",
+    "url": "https://eito-industry.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介 | 株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県",
+    "url": "https://eito-industry.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県 TOP",
+    "url": "https://eito-industry.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "サービスの流れ | 株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県",
+    "url": "https://eito-industry.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県 TOP",
+    "url": "https://eito-industry.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "NC複合旋盤で加工事例 | 薄肉加工 | 株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県",
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E8%96%84%E8%82%89%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県 TOP",
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E8%96%84%E8%82%89%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "NC複合旋盤で加工事例 | 焼入れ素材仕上げ加工 | 株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県",
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E7%84%BC%E5%85%A5%E3%82%8C%E7%B4%A0%E6%9D%90%E4%BB%95%E4%B8%8A%E3%81%92%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県 TOP",
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E7%84%BC%E5%85%A5%E3%82%8C%E7%B4%A0%E6%9D%90%E4%BB%95%E4%B8%8A%E3%81%92%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "NC複合旋盤で加工事例 | 細穴 / リード加工 | 株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県",
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E3%83%AA%E3%83%BC%E3%83%89%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県 TOP",
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E3%83%AA%E3%83%BC%E3%83%89%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "NC複合旋盤で加工事例 | 薄肉部品加工 | 株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県",
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E8%96%84%E8%82%89%E9%83%A8%E5%93%81%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県 TOP",
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E8%96%84%E8%82%89%E9%83%A8%E5%93%81%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "NC複合旋盤で加工事例 | 難削材加工 | 株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県",
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E9%9B%A3%E5%89%8A%E6%9D%90%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県 TOP",
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E9%9B%A3%E5%89%8A%E6%9D%90%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "写真の製品はステンレスとチタンのネジ試験片です",
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E9%9B%A3%E5%89%8A%E6%9D%90%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "NC複合旋盤で加工事例 | 極小球面加工 | 株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県",
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E6%A5%B5%E5%B0%8F%E7%90%83%E9%9D%A2%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県 TOP",
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E6%A5%B5%E5%B0%8F%E7%90%83%E9%9D%A2%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "対象業種 | プレス試作開発関連 | 自動車メーカー様 ( BtoB ) | 株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県",
+    "url": "https://eito-industry.jp/development/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県 TOP",
+    "url": "https://eito-industry.jp/development/",
+    "pass": 1
+   },
+   {
+    "quote": "注文専用PDFファイル | 株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県",
+    "url": "https://eito-industry.jp/pdf/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県 TOP",
+    "url": "https://eito-industry.jp/pdf/",
+    "pass": 1
+   },
+   {
+    "quote": "②ご相談内容の材質・数量・希望納期・希望単価をご記入ください",
+    "url": "https://eito-industry.jp/pdf/",
+    "pass": 1
+   },
+   {
+    "quote": "Mazak INTEGREX j-200 500U 加工技術集 | 株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県",
+    "url": "https://eito-industry.jp/integrex/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県 TOP",
+    "url": "https://eito-industry.jp/integrex/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ、銅、ステンレス、チタン、インコネル、ヘビーメタル、SKD＆ハイス等の焼入鋼の加工、薄物加工、超硬の切削 etc. １ロットから中ロット（500個位）まで対応しています",
+    "url": "https://eito-industry.jp/integrex/",
+    "pass": 1
+   },
+   {
+    "quote": "対象業種 | 単品部品加工関連 | 個人様 ( BtoC ) | 株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県",
+    "url": "https://eito-industry.jp/part/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県 TOP",
+    "url": "https://eito-industry.jp/part/",
+    "pass": 1
+   },
+   {
+    "quote": "NC複合旋盤加工 | 各種対応難削材紹介 | 株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県",
+    "url": "https://eito-industry.jp/zai/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県 TOP",
+    "url": "https://eito-industry.jp/zai/",
+    "pass": 1
+   },
+   {
+    "quote": "64チタン Ti-6AL-4V",
+    "url": "https://eito-industry.jp/zai/",
+    "pass": 1
+   },
+   {
+    "quote": "セラミック配線板をはじめ、世の中にないモノづくりで業界をリードしてきました",
+    "url": "https://job.mynavi.jp/27/pc/search/corp50466/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "エイト工業では、薄膜アルミナセラミックスルーホール基板の開発に成功",
+    "url": "https://job.mynavi.jp/27/pc/search/corp50466/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "1988年より本格的にセラミック薄膜基板 の製造を開始",
+    "url": "https://job.mynavi.jp/27/pc/search/corp50466/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "薄膜セラミックスルーホール基板の製造・販売を開始",
+    "url": "https://www.eightkougyou.com/companytop/about/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "精密NC複合旋盤加工で難削材 ( インコネル チタン ステンレス ) の試作開発から量産試作 ~ 量産までお任せ | 株式会社エイト工業",
+    "url": "https://eito-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車航空機部品試作開発から量産試作まで、医療機器 / 機械部品",
+    "url": "https://eito-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "エイト工業は、自動車部品試作開発 / 医療機器試作 / 工作機械部品試作 / 宇宙航空機部品など、多くの試作案件を得意としています",
+    "url": "https://eito-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、試作から量産試作まで柔軟に対応します",
+    "url": "https://eito-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "気になる業種試作がございましたらグリックして下さい",
+    "url": "https://eito-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "最新NC工作機械を駆使して難削材 / 難形状 / 難素材の難加工試作部品を仕上げます",
+    "url": "https://eito-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "NC加工機と汎用加工を必要とする試作品から量産試作まで対応できます",
+    "url": "https://eito-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、エイト工業では全ての仕上げ加工と出荷検査を社内で管理していますので、お客様も安心して試作の相談ができると好評いただいています",
+    "url": "https://eito-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "エイト工業は、多くの試作案件に開発から携わっています",
+    "url": "https://eito-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "全ての試作開発量産には、お客様の大変苦労した想いや汗と涙があります",
+    "url": "https://eito-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ほんの一部ではありますが、試作事例を図面でご説明していますのでお気軽に御覧ください",
+    "url": "https://eito-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "これら、日本を代表するメーカー様のご指導を受け試作から量産までの経験を積むことができ今のエイト工業があるのかもしれません",
+    "url": "https://eito-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 | 株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県",
+    "url": "https://eito-industry.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県 TOP",
+    "url": "https://eito-industry.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちはNCマシニング加工を強みとした試作開発製品の切削加工工場です",
+    "url": "https://eito-industry.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "これまで不便で困難だった試作品をお客様のニーズに合わせてお届けする",
+    "url": "https://eito-industry.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は経験と実績・最新の設備・製作工程を想定したプログラミングを用いて、お客様の試作開発から量産試作・量産までをスムーズかつ的確に解決します",
+    "url": "https://eito-industry.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "受注生産だけではなく、試作開発後を見据え、発生するであろう問題を部品試作段階でご提案もします",
+    "url": "https://eito-industry.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "早期段階で問題解決することで、お客様の試作開発がスムーズに進むことを考えております",
+    "url": "https://eito-industry.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品の製作・各種精密機械部品の製作・自動車関連部品の製作・特殊材料部品の製作",
+    "url": "https://eito-industry.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介 | 株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県",
+    "url": "https://eito-industry.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県 TOP",
+    "url": "https://eito-industry.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "サービスの流れ | 株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県",
+    "url": "https://eito-industry.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県 TOP",
+    "url": "https://eito-industry.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "エイト工業は、試作開発事業を主力事業としています",
+    "url": "https://eito-industry.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "それだけ、お客様と向き合って取り組む試作は、お互いの想いがいっぱい詰まった品物となります",
+    "url": "https://eito-industry.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "我々は「お客様と一緒に」っを、心掛けて毎日試作に取り組んでいますので、特に製作前のヒアリング時間にチカラを注ぎます",
+    "url": "https://eito-industry.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品を製造する加工機も駆使しますので品質は安定し量産・量産試作と変わらないそれ以上の品質でご提案できます",
+    "url": "https://eito-industry.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "また通常、製品完成までは「試作から量産試作そして量産」となります",
+    "url": "https://eito-industry.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "エイト工業で試作した製品はロット数に応じて、そのまま量産へと展開ができます",
+    "url": "https://eito-industry.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "エイト工業では、お客様のご予算に合せた試作が可能です",
+    "url": "https://eito-industry.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "コストに合わせて加工工程を工夫しベストな価格で試作費用をご提案します",
+    "url": "https://eito-industry.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "NC複合旋盤で加工事例 | 薄肉加工 | 株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県",
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E8%96%84%E8%82%89%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県 TOP",
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E8%96%84%E8%82%89%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "NC複合旋盤で加工事例 | 焼入れ素材仕上げ加工 | 株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県",
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E7%84%BC%E5%85%A5%E3%82%8C%E7%B4%A0%E6%9D%90%E4%BB%95%E4%B8%8A%E3%81%92%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県 TOP",
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E7%84%BC%E5%85%A5%E3%82%8C%E7%B4%A0%E6%9D%90%E4%BB%95%E4%B8%8A%E3%81%92%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "NC複合旋盤で加工事例 | 細穴 / リード加工 | 株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県",
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E3%83%AA%E3%83%BC%E3%83%89%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県 TOP",
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E3%83%AA%E3%83%BC%E3%83%89%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "NC複合旋盤で加工事例 | 薄肉部品加工 | 株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県",
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E8%96%84%E8%82%89%E9%83%A8%E5%93%81%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県 TOP",
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E8%96%84%E8%82%89%E9%83%A8%E5%93%81%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "NC複合旋盤で加工事例 | 難削材加工 | 株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県",
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E9%9B%A3%E5%89%8A%E6%9D%90%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県 TOP",
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E9%9B%A3%E5%89%8A%E6%9D%90%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "NC複合旋盤で加工事例 | 極小球面加工 | 株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県",
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E6%A5%B5%E5%B0%8F%E7%90%83%E9%9D%A2%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県 TOP",
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E6%A5%B5%E5%B0%8F%E7%90%83%E9%9D%A2%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "対象業種 | プレス試作開発関連 | 自動車メーカー様 ( BtoB ) | 株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県",
+    "url": "https://eito-industry.jp/development/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県 TOP",
+    "url": "https://eito-industry.jp/development/",
+    "pass": 1
+   },
+   {
+    "quote": "対象業種 | プレス試作開発関連 | 自動車メーカー様 ( BtoB )",
+    "url": "https://eito-industry.jp/development/",
+    "pass": 1
+   },
+   {
+    "quote": "エイト工業の看板技術である「超薄肉加工」は各業界試作で応用でき試作品から部品まで多くの製品に活躍しています",
+    "url": "https://eito-industry.jp/development/",
+    "pass": 1
+   },
+   {
+    "quote": "その中で今回は特に評価いただいているプレス品試作加工をご紹介します",
+    "url": "https://eito-industry.jp/development/",
+    "pass": 1
+   },
+   {
+    "quote": "そんな、薄くて精密な部品をエイト工業は複合旋盤を用いて単品切削加工で仕上げていきます",
+    "url": "https://eito-industry.jp/development/",
+    "pass": 1
+   },
+   {
+    "quote": "単品加工ですから、試作品の製作にもってこいで、今では多くのプレス品の試作を手がけています",
+    "url": "https://eito-industry.jp/development/",
+    "pass": 1
+   },
+   {
+    "quote": "試作事例 | 宇宙航空関連試作図面→https://eito-industry.jp/university/",
+    "url": "https://eito-industry.jp/development/",
+    "pass": 1
+   },
+   {
+    "quote": "試作事例 | 工作機械関連試作図面→https://eito-industry.jp/mass/",
+    "url": "https://eito-industry.jp/development/",
+    "pass": 1
+   },
+   {
+    "quote": "試作事例 | 医療機器関連試作図面→https://eito-industry.jp/medical/",
+    "url": "https://eito-industry.jp/development/",
+    "pass": 1
+   },
+   {
+    "quote": "試作事例 | 個人様関連試作→https://eito-industry.jp/part/",
+    "url": "https://eito-industry.jp/development/",
+    "pass": 1
+   },
+   {
+    "quote": "エイト工業では、多くの試作案件を日々お客様との交渉を経て製作 しています",
+    "url": "https://eito-industry.jp/development/",
+    "pass": 1
+   },
+   {
+    "quote": "もちろん、試作品は次工程への日程的負担を考え進めますので納期は当然短くなります",
+    "url": "https://eito-industry.jp/development/",
+    "pass": 1
+   },
+   {
+    "quote": "注文専用PDFファイル | 株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県",
+    "url": "https://eito-industry.jp/pdf/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県 TOP",
+    "url": "https://eito-industry.jp/pdf/",
+    "pass": 1
+   },
+   {
+    "quote": "Mazak INTEGREX j-200 500U 加工技術集 | 株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県",
+    "url": "https://eito-industry.jp/integrex/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "自動車航空機部品試作開発から量産試作まで、医療機器 / 機械部品",
+    "url": "https://eito-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "エイト工業は、自動車部品試作開発 / 医療機器試作 / 工作機械部品試作 / 宇宙航空機部品など、多くの試作案件を得意としています",
+    "url": "https://eito-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "最新の多軸複合ＮＣ旋盤 加工による精密切削加工から、金型精密切削加工、ワンチャッキング同時複合加工、B軸斜め加工、三次元切削加工、多軸複合細穴加工、薄肉複合加工、高硬度仕上げ加工などといった職人のノウハウが必要な技術も兼ね備えています",
+    "url": "https://eito-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、自動車産業も盛んでトヨタ自動車様・本田技研工業様も多くを勉強させていただきました",
+    "url": "https://eito-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プログラム・工具・治具・環境・・・全てのモノの状態を把握していないと機械は想った通りの品物を創ってはくれません！",
+    "url": "https://eito-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品の製作・各種精密機械部品の製作・自動車関連部品の製作・特殊材料部品の製作",
+    "url": "https://eito-industry.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品の測定用ゲージのR仕上げ加工です",
+    "url": "https://eito-industry.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品の測定用ゲージのR仕上げ加工です",
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E7%84%BC%E5%85%A5%E3%82%8C%E7%B4%A0%E6%9D%90%E4%BB%95%E4%B8%8A%E3%81%92%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "対象業種 | プレス試作開発関連 | 自動車メーカー様 ( BtoB ) | 株式会社エイト工業 | 精密NC複合旋盤加工で難削材 ( チタン ステンレス ) の試作開発で愛知県",
+    "url": "https://eito-industry.jp/development/",
+    "pass": 1
+   },
+   {
+    "quote": "対象業種 | プレス試作開発関連 | 自動車メーカー様 ( BtoB )",
+    "url": "https://eito-industry.jp/development/",
+    "pass": 1
+   },
+   {
+    "quote": "試作事例 | 宇宙航空関連試作図面→https://eito-industry.jp/university/",
+    "url": "https://eito-industry.jp/development/",
+    "pass": 1
+   },
+   {
+    "quote": "試作事例 | 医療機器関連試作図面→https://eito-industry.jp/medical/",
+    "url": "https://eito-industry.jp/development/",
+    "pass": 1
+   },
+   {
+    "quote": "試作事例 | 自動車関連試作図面→https://eito-industry.jp/development/",
+    "url": "https://eito-industry.jp/part/",
+    "pass": 1
+   },
+   {
+    "quote": "試作事例 | 宇宙航空関連試作図面→https://eito-industry.jp/university/",
+    "url": "https://eito-industry.jp/part/",
+    "pass": 1
+   },
+   {
+    "quote": "試作事例 | 医療機器関連試作図面→https://eito-industry.jp/medical/",
+    "url": "https://eito-industry.jp/part/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体・自動車・医療メーカー等を支える電子部品メーカー横浜勤務確約/年間休日120日以上/手当が充実/第二新卒積極採用中",
+    "url": "https://job.mynavi.jp/27/pc/search/corp50466/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "まずは、半導体業界・当社について知っていただければと思います",
+    "url": "https://job.mynavi.jp/27/pc/search/corp50466/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "半導体・自動車・医療メーカー等を支える電子部品について先進技術を保有しています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp50466/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "宇宙・航空・防衛関連の無線機器から5G基地局の通信機器、AIによる顔認証システム、信号機、新幹線の表示版まで、幅広い分野で私たちの技術が活用されています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp50466/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "防衛省やJAXAの厳しい規格認定を取得している事実も当社の技術力の高さを証明しています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp50466/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "実はスマホや自動車など、生活の身近なところでも当社製品が活躍しています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp50466/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "また大手メーカーの開発試作や生産に伴う、試験機や治具等の設計・製作を受託しています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp50466/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "半導体、医療、航空・宇宙、自動車、産業機器と幅広く展開しています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp50466/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "エイト工業JAXA認定（宇宙航空研究開発機構より製品群：宇宙開発用信頼性保証プリント配線板）取得",
+    "url": "https://job.mynavi.jp/27/pc/search/corp50466/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "エイト工業 JIS Q 9100を取得（航空宇宙防衛産業向けプリント基板の製造）",
+    "url": "https://job.mynavi.jp/27/pc/search/corp50466/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "JAXA(宇宙航空研究開発機構)の認定を取得",
+    "url": "https://www.eightkougyou.com/companytop/about/",
+    "pass": 3
+   },
+   {
+    "quote": "JISQ 9100(航空宇宙産業規格)の認証を取得",
+    "url": "https://www.eightkougyou.com/companytop/about/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "エイト工業日比野より内容を確認後、お電話またはメールでお返事いたします",
+    "url": "https://eito-industry.jp/pdf/",
+    "pass": 1
+   },
+   {
+    "quote": "ご希望の返信方法がございましたら、電話番号・FAX番号・メールアドレスいずれかにチェックをお願いします",
+    "url": "https://eito-industry.jp/pdf/",
+    "pass": 1
+   },
+   {
+    "quote": "Email Protection | Cloudflare",
+    "url": "https://eito-industry.jp/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "You are unable to access this email address",
+    "url": "https://eito-industry.jp/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "The website from which you got to this page is protected by Cloudflare. Email addresses on that page have been hidden in order to keep them from being accessed by malicious bots.",
+    "url": "https://eito-industry.jp/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "You must enable Javascript in your browser in order to decode the e-mail address",
+    "url": "https://eito-industry.jp/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "How does Cloudflare protect email addresses on website from spammers?",
+    "url": "https://eito-industry.jp/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "メールでのお問合せは下記フォームより承っております",
+    "url": "http://eightkogyo.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "「送信する」ボタンを押すと、自動受付メールが返信されます",
+    "url": "http://eightkogyo.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "携帯メールなどの場合、弊社からのメールが迷惑メールとして振り分けられる場合がございます",
+    "url": "http://eightkogyo.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "迷惑メールフィルターやアドレス拒否設定をしている方は、「@eightkogyo.co.jp」を受信できるようご設定ください",
+    "url": "http://eightkogyo.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "ビジネスパートナーについてのお問い合わせは",
+    "url": "https://eito-industry2002.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "ご相談、お問い合わせは",
+    "url": "https://eito-industry2002.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "またビジネスパートナー募集へのお問い合わせは、",
+    "url": "https://eito-industry2002.com/contact",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "How does Cloudflare protect email addresses on website from spammers?",
+    "url": "https://eito-industry.jp/cdn-cgi/l/email-protection",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "サイトマップ | 株式会社 エイト工業 | 精密NC複合旋盤加工で難 ... — サイトマップ | 株式会社 エイト工業 | 精密NC複合旋盤加工で難 ... eito-industry.jp https://eito-industry.jp > sitemaps",
+    "url": "https://eito-industry.jp/sitemaps/",
+    "pass": 3
+   },
+   {
+    "quote": "エイトグループ【(株) エイト工業 ／(株)マックエイト】の新卒 ... — エイトグループ【(株) エイト工業 ／(株)マックエイト】の新卒 ... マイナビ https://job.mynavi.jp > search > corp50466 > outline",
+    "url": "https://job.mynavi.jp/27/pc/search/corp50466/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 ・沿革 - 株式会社 エイト工業 — 会社概要 ・沿革 - 株式会社 エイト工業 株式会社エイト工業 https://www.eightkougyou.com > 会社情報",
+    "url": "https://www.eightkougyou.com/companytop/about/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社エイト工業 — 会社概要 - 株式会社エイト工業 eight-44.co.jp https://eight-44.co.jp > company-profile",
+    "url": "https://eight-44.co.jp/company-profile/",
+    "pass": 3
+   },
+   {
+    "quote": "COMPANY | エイト工業 株式 会社 — COMPANY | エイト工業 株式 会社 eito-industry2002.com https://eito-industry2002.com > about",
+    "url": "https://eito-industry2002.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社エイト工業 — 会社概要 - 株式会社エイト工業 eight-k.jp https://www.eight-k.jp > company",
+    "url": "https://www.eight-k.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ - エイト工業 — お問合せ - エイト工業 eightkogyo.co.jp http://eightkogyo.co.jp > contact",
+    "url": "http://eightkogyo.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社エイト工業 — お問い合わせ - 株式会社エイト工業 eight-44.co.jp https://eight-44.co.jp > contact",
+    "url": "https://eight-44.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "CONTACT | エイト工業 株式会社 — CONTACT | エイト工業 株式会社 eito-industry2002.com https://eito-industry2002.com > contact",
+    "url": "https://eito-industry2002.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 エイト工業 — お問い合わせ - 株式会社 エイト工業 株式会社エイト工業 https://www.eightkougyou.com > contact",
+    "url": "https://www.eightkougyou.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 深礎掘削の無人化施工 エイト工業株式会社 — お問い合わせ - 深礎掘削の無人化施工 エイト工業株式会社 8kogyo.co.jp http://www.8kogyo.co.jp > contact",
+    "url": "http://www.8kogyo.co.jp/contact.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 エイト工業 〜福井県坂井市〜 (@eitocougyou) 株式会社 エイト工業 〜福井県坂井市〜 (@eitocougyou) Facebook https://www.facebook.com > ... > Construction Company",
+    "url": "https://www.facebook.com/eitocougyou/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 エイト工業 (@eito.industry) - Facebook 株式会社 エイト工業 (@eito.industry) - Facebook Facebook https://www.facebook.com > ... > 株式会社 エイト工業",
+    "url": "https://www.facebook.com/eito.industry/albums/732674948863122/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 エイト工業 (@eito.industry) - Facebook 株式会社 エイト工業 (@eito.industry) - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/eito.industry/",
+    "pass": 3
+   },
+   {
+    "quote": "Diamond Project by エイト工業 (@DIAMONDPROJECT8) Diamond Project by エイト工業 (@DIAMONDPROJECT8) Facebook https://www.facebook.com > ... > Brand > Jewelry/watches",
+    "url": "https://www.facebook.com/DIAMONDPROJECT8/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://eito-industry.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eito-industry.jp/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eito-industry.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eito-industry.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E8%96%84%E8%82%89%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E7%84%BC%E5%85%A5%E3%82%8C%E7%B4%A0%E6%9D%90%E4%BB%95%E4%B8%8A%E3%81%92%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E3%83%AA%E3%83%BC%E3%83%89%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E8%96%84%E8%82%89%E9%83%A8%E5%93%81%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E9%9B%A3%E5%89%8A%E6%9D%90%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E6%A5%B5%E5%B0%8F%E7%90%83%E9%9D%A2%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E6%A5%B5%E5%B0%8F%E7%90%83%E9%9D%A2%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E7%84%BC%E5%85%A5%E3%82%8C%E7%B4%A0%E6%9D%90%E4%BB%95%E4%B8%8A%E3%81%92%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E3%83%AA%E3%83%BC%E3%83%89%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E8%96%84%E8%82%89%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E8%96%84%E8%82%89%E9%83%A8%E5%93%81%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E9%9B%A3%E5%89%8A%E6%9D%90%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eito-industry.jp/development/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eito-industry.jp/wp-content/uploads/2014/10/NC%E8%96%84%E8%82%89%E5%8A%A0%E5%B7%A5.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eito-industry.jp/wp-content/uploads/2014/10/NC%E7%84%BC%E5%85%A5%E3%82%8C%E5%BE%8C%E5%8A%A0%E5%B7%A5.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eito-industry.jp/wp-content/uploads/2014/10/NC%E8%96%84%E8%82%89%E9%83%A8%E5%93%81%E5%8A%A0%E5%B7%A5.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eito-industry.jp/wp-content/uploads/2014/10/NC%E8%A9%A6%E9%A8%93%E5%8A%A0%E5%B7%A5.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eito-industry.jp/wp-content/uploads/2014/10/NC%E7%90%83%E9%9D%A2%E5%8A%A0%E5%B7%A5.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eito-industry.jp/pdf/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eito-industry.jp/integrex/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eito-industry.jp/part/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eito-industry.jp/zai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eito-industry.jp/cdn-cgi/l/email-protection",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E8%96%84%E8%82%89%E9%83%A8%E5%93%81%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E3%83%AA%E3%83%BC%E3%83%89%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eito-industry.jp/nc%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4%E3%81%A7%E5%8A%A0%E5%B7%A5%E4%BA%8B%E4%BE%8B-%E6%A5%B5%E5%B0%8F%E7%90%83%E9%9D%A2%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://eito-industry.jp/wp-content/uploads/2015/02/top1-2.gif",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://shinko56.com/plastic.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp50466/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eightkougyou.com/companytop/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eight-44.co.jp/company-profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://eightkogyo.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eight-44.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eito-industry2002.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/eitocougyou/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/eito.industry/albums/732674948863122/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/eito.industry/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DIAMONDPROJECT8/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "エイト工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://shinko56.com/plastic.html",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://eito-industry.jp/sitemaps/",
+    "https://kishimotokogyo.co.jp/archives/plastic-small-lot/",
+    "https://www.zen.co.jp/",
+    "https://mono.ipros.com/company/detail/2071850/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.eightkougyou.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "エイト工業 会社概要 事業内容",
+   "results": [
+    "https://job.mynavi.jp/27/pc/search/corp50466/outline.html",
+    "https://www.eightkougyou.com/companytop/about/",
+    "https://eight-44.co.jp/company-profile/",
+    "https://eito-industry2002.com/about/",
+    "https://www.eight-k.jp/company.html",
+    "http://eightkogyo.co.jp/company",
+    "https://syukatsu-kaigi.jp/companies/70772",
+    "https://www.eightkougyou.com/company/recruit/company/",
+    "https://www.buffett-code.com/company/de7wct09eh/",
+    "https://www.eightkougyou.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "エイト工業 お問い合わせ メール",
+   "results": [
+    "http://eightkogyo.co.jp/contact",
+    "https://eight-44.co.jp/contact/",
+    "https://eito-industry2002.com/contact",
+    "https://www.eightkougyou.com/contact/",
+    "http://www.8kogyo.co.jp/contact.html",
+    "https://www.eight8-kogyo.com/contact/index.html",
+    "https://www.eito-8.biz/%E3%81%8A%E5%95%8F%E5%90%88%E3%81%9B",
+    "https://www.fujieda-wakamon.com/company/c181/",
+    "https://eight-44.co.jp/company-profile/",
+    "https://www.eito-8.biz/お問合せ"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:note.com エイト工業",
+   "results": [
+    "https://note.com/tatsuya_sabato/n/nd102f47610da",
+    "https://note.com/atled_tunagari/n/ne9064176913b",
+    "https://note.com/8brandingdesign/n/n2c2171048c8e",
+    "https://note.com/kabutabi2000/n/n80ab62be46e0",
+    "https://note.com/atled_tunagari/n/n328b126ce97c",
+    "https://note.com/8brandingdesign/n/n0040f95288ac",
+    "https://note.com/decn_note/n/n7c9e83967003",
+    "https://note.com/8brandingdesign/n/n3a16d75868c9",
+    "https://note.com/8brandingdesign/n/nefd1b6d5f843",
+    "https://note.com/tag/vm/investment_money/company-4097"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com エイト工業",
+   "results": [
+    "https://x.com/eightballshokai/status/2120802639365746923",
+    "https://x.com/WRC_RallyJapan/status/1848900994316538153",
+    "https://x.com/HelloDaihatsu/status/2062368743972548773",
+    "https://x.com/FORUM8JP/status/2123370709879501007",
+    "https://x.com/PRTIMES_STUP/status/2113135400248357281",
+    "https://x.com/eightballshokai/status/1815959787861074206",
+    "https://x.com/ralliart_jp/status/2059582947011735780",
+    "https://x.com/8ktjp",
+    "https://x.com/HelloDaihatsu/status/2057680513972973742",
+    "https://x.com/eightballshokai/status/1811928109631045863"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com エイト工業",
+   "results": [
+    "https://jp.linkedin.com/in/%E6%85%A7-%E9%81%A0%E8%97%A4-7b07a9187",
+    "https://jp.linkedin.com/in/noriyoshi-agui-109032214",
+    "https://jp.linkedin.com/in/yasuhito-sugawara-18008b160",
+    "https://jp.linkedin.com/in/%E5%A4%A7%E8%BC%94-%E7%9F%B3%E4%BA%95-30434a15b",
+    "https://www.linkedin.com/pub/dir/+/Tamatani",
+    "https://jp.linkedin.com/in/%E4%BF%9D%E5%BC%98-%E6%B8%85%E6%B0%B4-33628b214",
+    "https://www.linkedin.com/pub/dir/Seizo/+/jp-0-Japan",
+    "https://www.linkedin.com/pub/dir/Tomo/K.",
+    "https://www.linkedin.com/pub/dir/%E5%AE%8F%E6%98%AD/+",
+    "https://jp.linkedin.com/company/8grp"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com エイト工業",
+   "results": [
+    "https://www.facebook.com/eitocougyou/",
+    "https://www.facebook.com/eito.industry/albums/732674948863122/",
+    "https://www.facebook.com/eito.industry/",
+    "https://www.facebook.com/DIAMONDPROJECT8/",
+    "https://www.facebook.com/pages/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%A8%E3%82%A4%E3%83%88%E5%B7%A5%E6%A5%AD/128480597306635",
+    "https://www.facebook.com/174859605987265",
+    "https://www.facebook.com/tanac.co.ltd/posts/%E4%BB%8B%E8%AD%B7%E7%94%A8%E6%B4%97%E9%AB%AA%E6%A7%BDcaregear%E3%81%8C%E3%82%B0%E3%83%83%E3%83%89%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E8%B3%9E2025%E3%82%92%E5%8F%97%E8%B3%9E%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F20251015-%E3%81%93%E3%81%AE%E3%81%9F%E3%81%B3%E5%BC%8A%E7%A4%BE%E3%81%AE%E4%BB%8B%E8%AD%B7%E7%94%A8%E6%B4%97%E9%AB%AA%E6%A7%BD%E4%BB%8B%E8%AD%B7%E7%94%A8%E6%B4%97%E9%AB%AA%E6%A7%BD-caregear%E3%81%8C2025%E5%B9%B4%E5%BA%A6%E3%82%B0%E3%83%83/1394148646048079/",
+    "https://www.facebook.com/photo.php?fbid=1691396709653919&set=a.473288391464763&type=3",
+    "https://www.facebook.com/eito.industry/videos/%E3%82%A6%E3%83%89%E3%81%A1%E3%82%83%E3%82%93%E3%81%AE%E6%97%85%E3%81%97%E3%81%A6%E3%82%B4%E3%83%A1%E3%83%B3%E3%81%A8%E3%83%80%E3%82%A4%E3%83%A4%E3%83%A2%E3%83%B3%E3%83%89%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88/1345044562255190/",
+    "https://www.facebook.com/株式会社エイト工業-128480597306635/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "エイト工業 note 社長",
+   "results": [
+    "https://note.com/eighthundred",
+    "https://note.com/8kt",
+    "https://note.com/eightsequence",
+    "https://www.eightkougyou.com/companytop/about/",
+    "https://note.com/ejec",
+    "https://note.com/mobio_osaka/n/n81a7e683ffe2",
+    "https://eightnote.co.jp/aboutus/",
+    "https://diamond.jp/articles/-/388572"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "エイト工業 X 投稿",
+   "results": [
+    "https://kabueight.com/%E3%83%86%E3%82%B9%E3%83%88%E6%8A%95%E7%A8%BF/",
+    "https://www.eightkougyou.com/",
+    "https://syukatsu-kaigi.jp/companies/70772/jobhunt_prompt_reports",
+    "https://apmc-mwe.org/mwe2025/kigyo/data/A01600.html",
+    "https://eight-44.co.jp/company-profile/",
+    "https://eito-industry2002.com/recruit/",
+    "https://www.facebook.com/eito.industry/?locale=ja_JP",
+    "https://en-hyouban.com/company/00002395729/",
+    "https://x.com/Eight_figure078/status/2125772167375917346",
+    "https://www.tiktok.com/tag/エイト工業"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式30頁／PDF・画像1件／外部13頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像1件／外部13頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式30頁／PDF・画像1件／外部13頁・検索9回）"
+ }
+}

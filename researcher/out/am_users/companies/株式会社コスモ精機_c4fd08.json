@@ -1,0 +1,772 @@
+{
+ "name": "株式会社コスモ精機",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T04:56:51.974763+00:00",
+ "official_url": "http://www.c-cosmo.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表",
+    "value": "松原正幸",
+    "url": "http://www.c-cosmo.co.jp/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "愛媛県東温市則之内甲1470-5",
+    "url": "http://www.c-cosmo.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "愛媛県東温市則之内甲1470-5",
+    "url": "https://www.c-cosmo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "愛媛県東温市則之内甲1470-5",
+    "url": "http://www.c-cosmo.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "超精密プラスチック金型製造事業 プラスチック射出成形事業 アミューズメント事業 機器輸入販売・レンタル事業 農業事業・特起事業",
+    "url": "https://www.c-cosmo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "営業品目",
+    "value": "超精密プラスチック金型製造事業 プラスチック射出成形事業 アミューズメント事業 機器輸入販売・レンタル事業 農業事業・特起事業",
+    "url": "http://www.c-cosmo.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "自社ブランド「Cosmodarts」「FitFlight」など独自技術を採用した高性能ダーツ製品を世界中にお届けしています",
+    "url": "http://www.c-cosmo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、製品化のアイデアはあるが、製造ノウハウの少ないお客様には、製品設計や試作からの受託も可能です",
+    "url": "https://www.c-cosmo.co.jp/jigyou",
+    "pass": 1
+   },
+   {
+    "quote": "また、製品化のアイデアはあるが、製造ノウハウの少ないお客様には、製品設計や試作からの受託も可能です",
+    "url": "https://www.c-cosmo.co.jp/jigyou/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社はプラスチック金型の製作からプラスチック製品製造を一貫して行っております",
+    "url": "https://www.c-cosmo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自社製品の海外販売に関わる業務など（通訳・翻訳・交渉・など海外出張有り）",
+    "url": "https://www.c-cosmo.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "本製品は、マスク内に適度な空間を作るマスクフレームです",
+    "url": "https://www.c-cosmo.co.jp/dekiruchan/mask/",
+    "pass": 1
+   },
+   {
+    "quote": "※本製品を装着した状態で全体を隙間なく覆えるマスクをご使用ください",
+    "url": "https://www.c-cosmo.co.jp/dekiruchan/mask/",
+    "pass": 1
+   },
+   {
+    "quote": "※ご使用するマスクサイズ、顔の大きさに合わせて本製品のサイズをお選びください",
+    "url": "https://www.c-cosmo.co.jp/dekiruchan/mask/",
+    "pass": 1
+   },
+   {
+    "quote": "食品、衛生用品、医療用途などの製品で実績のあるエラストマー樹脂を採用しています",
+    "url": "https://www.c-cosmo.co.jp/dekiruchan/mask/",
+    "pass": 1
+   },
+   {
+    "quote": "本製品はウイルスの侵入を防ぐものではありません",
+    "url": "https://www.c-cosmo.co.jp/dekiruchan/mask/",
+    "pass": 1
+   },
+   {
+    "quote": "本製品は抗菌ではないため、定期的に洗浄し清潔にご使用ください",
+    "url": "https://www.c-cosmo.co.jp/dekiruchan/mask/",
+    "pass": 1
+   },
+   {
+    "quote": "本製品と他のゴム製品とを接触させたままにすると密着する恐れがございます",
+    "url": "https://www.c-cosmo.co.jp/dekiruchan/mask/",
+    "pass": 1
+   },
+   {
+    "quote": "本製品は、マスクの耳紐に装着する耳紐調整バンドです",
+    "url": "https://www.c-cosmo.co.jp/dekiruchan/mask/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック金型、射出成型、プラスチック成形、生分解性プラスチック、プラスチック製品",
+    "url": "https://www.c-cosmo.co.jp/post-6730/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社はプラスチック金型の製作からプラスチック製品製造を一貫して行っております",
+    "url": "http://www.c-cosmo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介 - 金型製造｜株式会社コスモ精機",
+    "url": "https://www.mold.c-cosmo.co.jp/introduction/",
+    "pass": 3
+   },
+   {
+    "quote": "検査方法は、特殊な蛍光塗料を含んだ浸透液を製品表面に塗布し、傷の内部にまで浸透させた後、余分な浸透液を除去します",
+    "url": "https://cosmoseiki.com/technology/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "金型（型枠）・金属部品の加工・プラスチックの成形量産などを設計~成形量産まで一貫生産体制でご支援いたします",
+    "url": "http://www.c-cosmo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型・成形事業では、企画・設計から成形量産まで、一貫体制を整えております",
+    "url": "https://www.c-cosmo.co.jp/jigyou",
+    "pass": 1
+   },
+   {
+    "quote": "金型のみ、部品加工のみなどの一部受託から全工程の受託までお客様の需要に合わせてのご提案が可能です",
+    "url": "https://www.c-cosmo.co.jp/jigyou",
+    "pass": 1
+   },
+   {
+    "quote": "COSMO DARTSは、超精密プラスチック金型メーカーである当社が生み出した、類稀なダーツ・ブランドです",
+    "url": "https://www.c-cosmo.co.jp/jigyou",
+    "pass": 1
+   },
+   {
+    "quote": "金型・成形事業では、企画・設計から成形量産まで、一貫体制を整えております",
+    "url": "https://www.c-cosmo.co.jp/jigyou/",
+    "pass": 1
+   },
+   {
+    "quote": "金型のみ、部品加工のみなどの一部受託から全工程の受託までお客様の需要に合わせてのご提案が可能です",
+    "url": "https://www.c-cosmo.co.jp/jigyou/",
+    "pass": 1
+   },
+   {
+    "quote": "COSMO DARTSは、超精密プラスチック金型メーカーである当社が生み出した、類稀なダーツ・ブランドです",
+    "url": "https://www.c-cosmo.co.jp/jigyou/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社はプラスチック金型の製作からプラスチック製品製造を一貫して行っております",
+    "url": "https://www.c-cosmo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "食品、衛生用品、医療用途などの製品で実績のあるエラストマー樹脂を採用しています",
+    "url": "https://www.c-cosmo.co.jp/dekiruchan/mask/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック金型、射出成型、プラスチック成形、生分解性プラスチック、プラスチック製品",
+    "url": "https://www.c-cosmo.co.jp/post-6730/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社はプラスチック金型の製作からプラスチック製品製造を一貫して行っております",
+    "url": "http://www.c-cosmo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "コスモ精機株式会社 | 航空・宇宙・半導体製造装置の部品製造",
+    "url": "https://cosmoseiki.com/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は航空機用ジェットエンジン部品、",
+    "url": "https://cosmoseiki.com/",
+    "pass": 3
+   },
+   {
+    "quote": "60年におよぶ航空機のジェットエンジン部品製造に携わってきた豊富な経験と知識を生かし、難削材で、且つ、高い精度が要求されるニッケル合金、チタン合金の機械加工を得意とし、三次元測定機、蛍光浸透探傷検査で最終品質を保証できる技術力を有しています",
+    "url": "https://cosmoseiki.com/",
+    "pass": 3
+   },
+   {
+    "quote": "航空・宇宙の未来を支える、ものづくりの力",
+    "url": "https://cosmoseiki.com/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは、精密な金属加工技術を駆使し、世界を翔る航空機や宇宙へ挑むロケットの部品を製造しています",
+    "url": "https://cosmoseiki.com/",
+    "pass": 3
+   },
+   {
+    "quote": "2025年10月 JIS Q 9100 : 2016 「品質マネジメントシステム―航空，宇宙及び防衛分野の組織に対する要求事項」再認証取得",
+    "url": "https://cosmoseiki.com/",
+    "pass": 3
+   },
+   {
+    "quote": "製品紹介 - 金型製造｜株式会社コスモ精機",
+    "url": "https://www.mold.c-cosmo.co.jp/introduction/",
+    "pass": 3
+   },
+   {
+    "quote": "超精密金型の製造技術を基に、半導体・医療機器・光学部品・プレス部品などあらゆる部品を高精度に加工します",
+    "url": "https://www.mold.c-cosmo.co.jp/introduction/",
+    "pass": 3
+   },
+   {
+    "quote": "精密機器・半導体・医療機器・光学部品・メネジ部品の他、さまざまな分野向けへの金型製作及び射出成形品の製造が可能です",
+    "url": "https://www.mold.c-cosmo.co.jp/introduction/",
+    "pass": 3
+   },
+   {
+    "quote": "航空機エンジン部品の製造実績を通じて、",
+    "url": "https://cosmoseiki.com/technology/",
+    "pass": 3
+   },
+   {
+    "quote": "特に航空宇宙や半導体業界で求められるような、厳しい品質基準に適合する部品製造においては、高い満足度をご提供できると自負しております",
+    "url": "https://cosmoseiki.com/technology/",
+    "pass": 3
+   },
+   {
+    "quote": "部品を壊すことなく、非常に小さな表面欠陥を高い精度で検出することができるため、高い安全性が要求される航空機部品の検査においては重要な役割を果たしています",
+    "url": "https://cosmoseiki.com/technology/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は1947年(昭和22年)に設立し、株式会社IHI 航空・宇宙・防衛事業領域様、株式会社IHIエアロスペース 宇宙航空事業本部様、日本発条株式会社 産機生産本部様を主要取引先とし、ジェットエンジン部品やロケット部品、半導体製造装置の部品の製造を担当しております",
+    "url": "https://cosmoseiki.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "特に近年は、航空宇宙で培った技術と経験をもとに、半導体関連へ積極的に参入させていただき 品質等に関し高評価を頂いております",
+    "url": "https://cosmoseiki.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "航空宇宙部品および半導体製造装置の部品はその性質上、非常に高い品質が求められ、常にシビアな仕上がりが要求されます",
+    "url": "https://cosmoseiki.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "と定め、1999年(平成11年)にISO9002を取得致し、2002年（平成14年）には、JIS Q 9001と 航空宇宙・防衛産業に特化したJIS Q 9100を取得しました",
+    "url": "https://cosmoseiki.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "石川島播磨重工株式会社航空宇宙事業本部の協力工場となり、ジェットエンジン部品の製造を開始",
+    "url": "https://cosmoseiki.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "日産自動車（株）宇宙航空事業部のロケット部品の生産･直納開始",
+    "url": "https://cosmoseiki.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "石川島播磨重工業（株）航空宇宙事業本部より加工部門の「優良賞」受賞",
+    "url": "https://cosmoseiki.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "石川島播磨重工業（株）航空宇宙事業本部より「品質管理優良賞」受賞",
+    "url": "https://cosmoseiki.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "宇宙航空研究開発機構（ＪＡＸＡ）より「大型無人宇宙船宇宙ステーション補給機（ＨＴＶ）」の開発に貢献し感謝状を授受",
+    "url": "https://cosmoseiki.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "H3ロケット開発及び、試験機2号機打ち上げ成功に貢献したことによりJAXAより感謝状授与",
+    "url": "https://cosmoseiki.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 金型製造｜株式会社コスモ精機",
+    "url": "https://www.mold.c-cosmo.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "また、製品化のアイデアはあるが、製造ノウハウの少ないお客様には、製品設計や試作からの受託も可能です",
+    "url": "https://www.c-cosmo.co.jp/jigyou",
+    "pass": 1
+   },
+   {
+    "quote": "また、製品化のアイデアはあるが、製造ノウハウの少ないお客様には、製品設計や試作からの受託も可能です",
+    "url": "https://www.c-cosmo.co.jp/jigyou/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック射出成形機の試作量産および生産管理など",
+    "url": "https://www.c-cosmo.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3次元CAD・CAMを使用したNC加工データ作成など",
+    "url": "https://www.c-cosmo.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "3Dデザインで軟質なエラストマー樹脂使用で抜群の着け心地",
+    "url": "https://www.c-cosmo.co.jp/dekiruchan/mask/",
+    "pass": 1
+   },
+   {
+    "quote": "食品、衛生用品、医療用途などの製品で実績のあるエラストマー樹脂を採用しています",
+    "url": "https://www.c-cosmo.co.jp/dekiruchan/mask/",
+    "pass": 1
+   },
+   {
+    "quote": "●食品衛生法・食品、添加物等の規格基準（厚生省告示第595号）個別規格に規定された以外の合成樹脂製の器具又は容器包装に適合",
+    "url": "https://www.c-cosmo.co.jp/dekiruchan/mask/",
+    "pass": 1
+   },
+   {
+    "quote": "軟質なエラストマー樹脂だから着脱も容易で快適な着け心地",
+    "url": "https://www.c-cosmo.co.jp/dekiruchan/mask/",
+    "pass": 1
+   },
+   {
+    "quote": "軽量な樹脂製で厚みを薄くする事で軽量に仕上げました",
+    "url": "https://www.c-cosmo.co.jp/dekiruchan/mask/",
+    "pass": 1
+   },
+   {
+    "quote": "60年におよぶ航空機のジェットエンジン部品製造に携わってきた豊富な経験と知識を生かし、難削材で、且つ、高い精度が要求されるニッケル合金、チタン合金の機械加工を得意とし、三次元測定機、蛍光浸透探傷検査で最終品質を保証できる技術力を有しています",
+    "url": "https://cosmoseiki.com/",
+    "pass": 3
+   },
+   {
+    "quote": "難削材であるニッケル合金、チタン合金、コバルト合金、ステンレス、超ジュラルミンなどの加工を得意としており、複雑薄肉リング形状（1mm～1.5mm）の加工も、変形対策を含め寸法どおりに加工することが可能です",
+    "url": "https://cosmoseiki.com/technology/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "コスモ精機株式会社 | 航空・宇宙・半導体製造装置の部品製造 — コスモ精機は航空機用ジェットエンジン部品、ロケット構成部品、半導体製造装置部品を中心とした精密機械加工部品製造メーカーです。 高い品質や技術を必要とする部品製造なら我々にお任せ下さい。",
+    "url": "https://cosmoseiki.com/",
+    "pass": 3
+   },
+   {
+    "quote": "製品紹介 - 金型製造｜株式会社コスモ精機 — 小ロットから大ロットまで短納期でのご対応も可能ですのでお気軽にお問い合わせください。 精密機器・半導体・医療機器・光学部品・メネジ部品の他、さまざまな分野向けへの金型製作及び射出成形品の製造が可能です。",
+    "url": "https://www.mold.c-cosmo.co.jp/introduction/",
+    "pass": 3
+   },
+   {
+    "quote": "技術情報 | コスモ精機株式会社 — 本検査を実施するために、特別な資格が必要であり、筆記試験、実技試験、視力検査等にパスした検査員が担当しています。 検査方法は、特殊な蛍光塗料を含んだ浸透液を製品表面に塗布し、傷の内部にまで浸透させた後、余分な浸透液を除去します。",
+    "url": "https://cosmoseiki.com/technology/",
+    "pass": 3
+   },
+   {
+    "quote": "試作品・量産対応 - 金型製造｜株式会社コスモ精機 — 当社では、高精度で生産性の良い金型から成形量産までご提供可能です。 試作品の作成について 社内立ち上げ型の試作、製品測定を行っています。 製品製造を一貫して頼みたいと思われている方は、是非、弊社にご相談ください。",
+    "url": "https://www.mold.c-cosmo.co.jp/business/prototype/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 | コスモ精機株式会社 — コスモ精機は航空機用ジェットエンジン部品、ロケット構成部品、半導体製造装置部品を中心とした精密機械加工部品製造メーカーです。 高い品質や技術を必要とする部品製造なら我々にお任せ下さい。",
+    "url": "https://cosmoseiki.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "コスモ精機株式会社 | 航空・宇宙・半導体製造装置の部品製造 — COMPANY 会社情報 航空・宇宙の未来を支える、ものづくりの力。 私たちは、精密な金属加工技術を駆使し、世界を翔る航空機や宇宙へ挑むロケットの部品を製造しています。 代表メッセージ、会社概要、沿革については、こちらのページで詳しくご紹介します。",
+    "url": "https://cosmoseiki.com/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社コスモ精機会社概要 | 株式会社コスモ精機会社概要 - Fit Flight会社概要 - COSMO DARTS -コスモダーツ-会社情報｜コスモ工機株式会社 - cosmo-koki.co.jp — アミューズメント事業 自社ブランド「Cosmodarts」「FitFlight」など独自技術を採用した高性能ダーツ製品を世界中にお届けしています。 特起事業 自社のノウハウと既存の人材を活用し時代のニーズにマッチした多種多様な商品を創出します。 常に、お客様にご満足いただけるように努力しております。 企業情報 株式会社コスモ精機は、愛媛県東温市で、豊かな自然に囲まれた生産・仕事に最適な環境の中で、独創的な技術をもって社会に貢献しています。 運営会社 会社名 株式会社コスモ精機 代表 松原 正廣 住所 愛媛県東温市則之内甲1470-5 TE 会社名：株式会社コスモ精機、住所：愛媛県東温",
+    "url": "https://www.c-cosmo.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社コスモ精機会社概要 - Fit Flight会社概要 - COSMO DARTS -コスモダーツ-会社情報｜コスモ工機株式会社 - cosmo-koki.co.jp — 常に、お客様にご満足いただけるように努力しております。 企業情報 株式会社コスモ精機は、愛媛県東温市で、豊かな自然に囲まれた生産・仕事に最適な環境の中で、独創的な技術をもって社会に貢献しています。 運営会社 会社名 株式会社コスモ精機 代表 松原 正廣 住所 愛媛県東温市則之内甲1470-5 TE 会社名：株式会社コスモ精機、住所：愛媛県東温市則之内甲1470-5、電話番号：089-960-6388、事業内容：金型事業・超精密プラスティック金型の製作及び成形量産・生分解製品の企画+アドバイス・生分解用金型製作、アミューズメント事業・ダーツ部品製造 ... 会社概要・組織図・ ISO9001認証 社長挨",
+    "url": "https://www.c-cosmo.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - Fit Flight会社概要 - COSMO DARTS -コスモダーツ-会社情報｜コスモ工機株式会社 - cosmo-koki.co.jp — 運営会社 会社名 株式会社コスモ精機 代表 松原 正廣 住所 愛媛県東温市則之内甲1470-5 TE 会社名：株式会社コスモ精機、住所：愛媛県東温市則之内甲1470-5、電話番号：089-960-6388、事業内容：金型事業・超精密プラスティック金型の製作及び成形量産・生分解製品の企画+アドバイス・生分解用金型製作、アミューズメント事業・ダーツ部品製造 ... 会社概要・組織図・ ISO9001認証 社長挨拶・経営理念・品質方針 沿革 全国事業所マップ・グループ会社一覧 私たちについて 数字で見るコスモ 事業展開 社会を支えるコスモ製品 国内トップの不断水工事 秋田工場について 3D研究開発棟について CTBCについて ...",
+    "url": "https://www.fitflight.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ | 株式会社コスモ精機お問い合わせ | コスモ精機株式会社お問い合わせ - 金型製造｜株式会社コスモ精機お問い合わせ 確認 | コスモ精機株式会社お問い合わせ - JDM - Japan Darts Machinery【アラクニッド社製ダー...お問い合わせ｜コスモ工機株式会社お問い合わせ｜コスモ株式会社｜心が伝わるモノづくりを目指して。 — 当社の事業に興味を持たれた方、お見積をご希望の方、求人に関して、その他各種ご質問は、下記メールフォームからご連絡頂くか、お電話にてご連絡ください。 以下のフォームに入力の上、 [確認]ボタンをクリックしてください。 コスモ精機は航空機用ジェットエンジン部品、ロケット構成部品、半導体製造装置部品を中心とした精密機械加工部品製造メーカーです。 高い品質や技術を必要とする部品製造なら我々にお任せ下さい。 お問い合わせ コスモ精機へのお問い合わせは",
+    "url": "https://www.c-cosmo.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | コスモ精機株式会社 — コスモ精機は航空機用ジェットエンジン部品、ロケット構成部品、半導体製造装置部品を中心とした精密機械加工部品製造メーカーです。 高い品質や技術を必要とする部品製造なら我々にお任せ下さい。",
+    "url": "https://cosmoseiki.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 金型製造｜株式会社コスモ精機お問い合わせ 確認 | コスモ精機株式会社お問い合わせ - JDM - Japan Darts Machinery【アラクニッド社製ダー...お問い合わせ｜コスモ工機株式会社お問い合わせ｜コスモ株式会社｜心が伝わるモノづくりを目指して。 — お問い合わせ コスモ精機へのお問い合わせはこちら CONTACT 当社の事業に興味を持たれた方、お見積をご希望の方、求人に関して、その他各種ご質問は、下記メールフォームからご連絡頂くか、お電話にてご連絡ください。 コスモ精機は航空機用ジェットエンジン部品、ロケット構成部品、半導体製造装置部品を中心とした精密機械加工部品製造メーカーです。 高い品質や技術を必要とする部品製造なら我々にお任せ下さい。 ダーツマシン等に対するご質問、ご相談はこちらのお問い合わせフォームをご利用下さい。 ※ 印の項目は入力必須項目で",
+    "url": "https://www.mold.c-cosmo.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ 確認 | コスモ精機株式会社 — コスモ精機は航空機用ジェットエンジン部品、ロケット構成部品、半導体製造装置部品を中心とした精密機械加工部品製造メーカーです。 高い品質や技術を必要とする部品製造なら我々にお任せ下さい。",
+    "url": "https://cosmoseiki.com/contact/confirm/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ - 金型製造｜株式会社コスモ精機",
+    "url": "https://www.mold.c-cosmo.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "当社の事業に興味を持たれた方、お見積をご希望の方、求人に関して、その他各種ご質問は、下記メールフォームからご連絡頂くか、お電話にてご連絡ください",
+    "url": "https://www.mold.c-cosmo.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "カラオケZERO三木志染店 on X: \"株式会社コスモ精機に寄り道 @CosmoDa... 株式会社コスモ精機に寄り道🤭🎯 @CosmoDarts あのCOSMO DARTSやFit Flightを生み出しているメーカー！ ダーツのバレルやフライトは、こうした場所で作られているんですね👀 普段使っているダーツ用品の製造現場、気になります！",
+    "url": "https://x.com/zeromikishijimi/status/2110266493359526202",
+    "pass": 3
+   },
+   {
+    "quote": "Cosmo Darts on X: \"【COSMO DARTS ECサイト運営一時休止のお知らせ】... 日頃よりご利用いただいているお客様には、ご不便とご迷惑をおかけいたしますことを、心よりお詫び申し上げます。 何卒ご理解賜りますよう、よろしくお願い申し上げます。 株式会社コスモ精機 COSMO DARTS 23 Oct 2026 10:08:47",
+    "url": "https://x.com/CosmoDarts/status/2113573341508600317",
+    "pass": 3
+   },
+   {
+    "quote": "Cosmo Darts on X: \"【重要】お問い合わせフォームの不具合について ... お問い合わせ先 ・COSMO DARTS・Fit Flight 各公式SNSのダイレクトメッセージ（DM） ・株式会社コスモ精機 お問い合わせフォーム c-cosmo.co.jp/contact/ 皆様にはご不便とご迷惑をおかけいたしますが、何卒ご理解とご協力を賜りますよう、よろしくお願い申し上げます。",
+    "url": "https://x.com/CosmoDarts/status/2114538561559277971",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社コスモ精機 - Facebook Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/株式会社コスモ精機-209701686383897/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社コスモ精機 - Facebook 株式会社コスモ精機",
+    "url": "https://www.facebook.com/株式会社コスモ精機-108044568019694/",
+    "pass": 3
+   },
+   {
+    "quote": "コスモ精機 - Facebook コスモ精機 - Facebook ... コスモ精機",
+    "url": "https://www.facebook.com/コスモ精機-604499219684381/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.c-cosmo.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.c-cosmo.co.jp/jigyou",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.c-cosmo.co.jp/jigyou/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.c-cosmo.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.c-cosmo.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.c-cosmo.co.jp/post-7640/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.c-cosmo.co.jp/dekiruchan/mask/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.c-cosmo.co.jp/post-6732/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.c-cosmo.co.jp/post-6730/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.c-cosmo.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.c-cosmo.co.jp/dekiruchan/assets/images/cosmo/kokyuu/pic_05.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.c-cosmo.co.jp/dekiruchan/assets/images/cosmo/kokyuu/pic_16.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.c-cosmo.co.jp/dekiruchan/assets/images/cosmo/tyousetsu/pic_03.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.c-cosmo.co.jp/dekiruchan/assets/images/cosmo/tyousetsu/pic_13.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://cosmoseiki.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mold.c-cosmo.co.jp/introduction/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cosmoseiki.com/technology/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cosmoseiki.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cosmoseiki.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cosmoseiki.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mold.c-cosmo.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/zeromikishijimi/status/2110266493359526202",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CosmoDarts/status/2113573341508600317",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CosmoDarts/status/2114538561559277971",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株式会社コスモ精機-209701686383897/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株式会社コスモ精機-108044568019694/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/コスモ精機-604499219684381/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "コスモ精機 取扱製品 試作 小ロット",
+   "results": [
+    "https://cosmoseiki.com/",
+    "https://www.mold.c-cosmo.co.jp/introduction/",
+    "https://cosmoseiki.com/technology/",
+    "https://www.pioneer-j.co.jp/products/",
+    "https://www.mold.c-cosmo.co.jp/business/prototype/",
+    "https://www.komoriseiki.com/",
+    "https://www.kinzoku-sisaku.co.jp/pc/index.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "コスモ精機 会社概要 事業内容",
+   "results": [
+    "https://cosmoseiki.com/company/",
+    "https://cosmoseiki.com/",
+    "https://www.c-cosmo.co.jp/",
+    "https://www.c-cosmo.co.jp/company/",
+    "https://www.fitflight.jp/company/",
+    "https://www.cosmodarts.jp/company/",
+    "https://www.cosmo-koki.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "コスモ精機 お問い合わせ メール",
+   "results": [
+    "https://www.c-cosmo.co.jp/contact/",
+    "https://cosmoseiki.com/contact/",
+    "https://www.mold.c-cosmo.co.jp/contact/",
+    "https://cosmoseiki.com/contact/confirm/",
+    "https://www.jdm-cos.com/contact/index.html",
+    "https://www.csm.co.jp/contact/",
+    "https://www.cosmo-koki.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com コスモ精機",
+   "results": [
+    "https://note.com/cosmotech",
+    "https://note.com/kosmo_keibi",
+    "https://note.com/crescent_bd/n/nf5ccdc0b3ccd",
+    "https://tales.note.com/",
+    "https://note.com/good_dill292/n/n821ba1e539f8",
+    "https://note.com/cosmotech/n/n9ba9db88167a",
+    "https://note.com/cosmojapan/n/nc793618722f5"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com コスモ精機",
+   "results": [
+    "https://x.com/zeromikishijimi/status/2110266493359526202",
+    "https://x.com/CosmoDarts/status/2113573341508600317",
+    "https://x.com/CosmoDarts/status/2114538561559277971",
+    "https://x.com/presidentcosmo",
+    "https://x.com/cosmo_asahi1997",
+    "https://x.com/cosmo_saiyo",
+    "https://x.com/Cosmoprints"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com コスモ精機",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com コスモ精機",
+   "results": [
+    "https://www.facebook.com/株式会社コスモ精機-209701686383897/",
+    "https://www.facebook.com/株式会社コスモ精機-108044568019694/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/コスモ精機-604499219684381/",
+    "https://www.facebook.com/cosmo.niigata/",
+    "https://www.facebook.com/cosmo.darts/",
+    "https://www.facebook.com/p/Cosmo-Darts-Fit-Flight-100064731217069/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "コスモ精機 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://cosmoseiki.com/company/",
+    "https://cosmoseiki.com/",
+    "https://www.c-cosmo.co.jp/company/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.c-cosmo.co.jp/7319-2/",
+    "https://cosmotec.com/util/file_download.php?id=189"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "コスモ精機 X 投稿",
+   "results": [
+    "https://cosmoseiki.com/",
+    "https://cosmoseiki.com/blog/",
+    "https://www.c-cosmo.co.jp/",
+    "https://x.com/seishinjo",
+    "https://x.com/ABEMAX6/status/2113623537688965572",
+    "https://note.com/cosmotech/n/n3cc307fabb3b",
+    "https://www.cosmodarts.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部13頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部13頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部13頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部13頁・検索9回）"
+ }
+}

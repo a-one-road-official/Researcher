@@ -1,0 +1,973 @@
+{
+ "name": "株式会社LSI",
+ "aliases": [],
+ "context": "ipros_all:単品",
+ "researched_at": "2026-12-01T04:52:36.913461+00:00",
+ "official_url": "http://www.lsi-lap.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "取引先": [
+   {
+    "label": "取引先",
+    "value": "300社",
+    "url": "https://www.lsi-lap.co.jp/blank-2",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "2. 精密研磨技術を活かし、高品質な(金型)部品を製造・販売",
+    "url": "https://www.lsi-lap.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "加工(金型部)品販売事業+機械設計 | 株式会社LSI",
+    "url": "https://www.lsi-lap.co.jp/blank-2",
+    "pass": 1
+   },
+   {
+    "quote": "試作品や設備部品、治工具、金型など",
+    "url": "https://www.lsi-lap.co.jp/blank-2",
+    "pass": 1
+   },
+   {
+    "quote": "生産現場の治具・ゲージ、金型部品の設計・製作",
+    "url": "https://www.lsi-lap.co.jp/blank-2",
+    "pass": 1
+   },
+   {
+    "quote": "生産現場の省力化装置、専用機、治具の設計・製作",
+    "url": "https://www.lsi-lap.co.jp/blank-2",
+    "pass": 1
+   },
+   {
+    "quote": "多彩な表面改質を提案することで金型の長寿命化を実現し",
+    "url": "https://www.lsi-lap.co.jp/blank-1",
+    "pass": 1
+   },
+   {
+    "quote": "金型の故障原因の多くは表面の凹凸にあります",
+    "url": "https://www.lsi-lap.co.jp/blank-1",
+    "pass": 1
+   },
+   {
+    "quote": "金型の主な摩耗原因は、表面の微細な凸部に発生する",
+    "url": "https://www.lsi-lap.co.jp/blank-1",
+    "pass": 1
+   },
+   {
+    "quote": "金型R部（右→箇所）にチッピングが発生し、2次せん断が散発",
+    "url": "https://www.lsi-lap.co.jp/blank-4",
+    "pass": 1
+   },
+   {
+    "quote": "多彩な表面改質を提案することで金型の長寿命化を実現し",
+    "url": "https://www.lsi-lap.co.jp/blank-4-1",
+    "pass": 1
+   },
+   {
+    "quote": "金型（冷間鍛造型、FB型、プレス板金型、板鍛造型、樹脂型）磨き加工",
+    "url": "https://www.lsi-lap.co.jp/blank",
+    "pass": 1
+   },
+   {
+    "quote": "医療とビジネスの現場を、橋渡しする",
+    "url": "https://www.life-si.com/",
+    "pass": 3
+   },
+   {
+    "quote": "医療機関、百貨店、企業、自治体——立場の異なる組織のあいだには、単独では動かしにくい課題があります",
+    "url": "https://www.life-si.com/",
+    "pass": 3
+   },
+   {
+    "quote": "医療と流通をつなぐ、LSIの実装基盤",
+    "url": "https://www.life-si.com/",
+    "pass": 3
+   },
+   {
+    "quote": "LSIは、医療専門家・医療機関、百貨店・流通領域、産業保健・栄養・運動などの専門人材とのネットワークを活かし、医療・ヘルスケア領域の課題を実務として動かせる形に変えていきます",
+    "url": "https://www.life-si.com/",
+    "pass": 3
+   },
+   {
+    "quote": "肝臓領域をはじめとする専門医、クリニック、提携医療機関との連携を通じて、検査後の受診支援、医療監修、専門知見に基づくサービス設計を支援します.",
+    "url": "https://www.life-si.com/",
+    "pass": 3
+   },
+   {
+    "quote": "健康経営、予防医療、生活習慣改善などのテーマに応じて、産業医・管理栄養士・理学療法士等の専門人材と連携し、実践につながる支援体制を構築します",
+    "url": "https://www.life-si.com/",
+    "pass": 3
+   },
+   {
+    "quote": "検査後の受診導線を、適切な医師・医療機関へつなぐ",
+    "url": "https://www.life-si.com/",
+    "pass": 3
+   },
+   {
+    "quote": "社会的ニーズと最先端医療を橋渡しし、",
+    "url": "https://www.life-si.com/",
+    "pass": 3
+   },
+   {
+    "quote": "医療・流通・テクノロジーを横断する専門家集団として、法人・個人・自治体の課題解決を現場から、確実に推進する",
+    "url": "https://www.life-si.com/",
+    "pass": 3
+   },
+   {
+    "quote": "LSIは、医療・流通・予防医療の社会実装を共に推進する",
+    "url": "https://www.life-si.com/",
+    "pass": 3
+   },
+   {
+    "quote": "【初心者向け】LSIとは？半導体でよく聞く言葉をやさしく解説｜Monari(モナリ)",
+    "url": "https://note.com/semi_python/n/n741ca2620710",
+    "pass": 3
+   },
+   {
+    "quote": "【初心者向け】LSIとは？半導体でよく聞く言葉をやさしく解説",
+    "url": "https://note.com/semi_python/n/n741ca2620710",
+    "pass": 3
+   },
+   {
+    "quote": "最近、半導体関連のニュースで多く耳にする「LSI」とは？について、現役半導体材料メーカー勤務の筆者が簡単に解説します！",
+    "url": "https://note.com/semi_python/n/n741ca2620710",
+    "pass": 3
+   },
+   {
+    "quote": "■第2章：半導体の世界でのLSI",
+    "url": "https://note.com/semi_python/n/n741ca2620710",
+    "pass": 3
+   },
+   {
+    "quote": "半導体の分野では、LSIは「完成した頭脳」に近い存在です",
+    "url": "https://note.com/semi_python/n/n741ca2620710",
+    "pass": 3
+   },
+   {
+    "quote": "文系の方は「半導体＝材料の話」と思いがちですが、LSIは“",
+    "url": "https://note.com/semi_python/n/n741ca2620710",
+    "pass": 3
+   },
+   {
+    "quote": "図2：半導体とLSIの関係",
+    "url": "https://note.com/semi_python/n/n741ca2620710",
+    "pass": 3
+   },
+   {
+    "quote": "よくある誤解は「LSI＝半導体そのもの」という考え方です",
+    "url": "https://note.com/semi_python/n/n741ca2620710",
+    "pass": 3
+   },
+   {
+    "quote": "正しくは、半導体技術を使って作られた“完成品の回路”がLSIです",
+    "url": "https://note.com/semi_python/n/n741ca2620710",
+    "pass": 3
+   },
+   {
+    "quote": "半導体キーワード辞典｜ゼロから理解する基礎知識",
+    "url": "https://note.com/semi_python/n/n741ca2620710",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "あらゆる材質、形状",
+    "url": "https://www.lsi-lap.co.jp/blank-2",
+    "pass": 1
+   },
+   {
+    "quote": "ダイキャスト型、樹脂成型型、押出型",
+    "url": "https://www.lsi-lap.co.jp/blank-1",
+    "pass": 1
+   },
+   {
+    "quote": "セラミック / 精度等級0級を3セット保有",
+    "url": "https://www.lsi-lap.co.jp/blank-3",
+    "pass": 1
+   },
+   {
+    "quote": "材質・・・SAPH-440-OD",
+    "url": "https://www.lsi-lap.co.jp/blank-4",
+    "pass": 1
+   },
+   {
+    "quote": "材質 ：SKD11",
+    "url": "https://www.lsi-lap.co.jp/blank-4",
+    "pass": 1
+   },
+   {
+    "quote": "金型（冷間鍛造型、FB型、プレス板金型、板鍛造型、樹脂型）磨き加工",
+    "url": "https://www.lsi-lap.co.jp/blank",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作品や設備部品、治工具、金型など",
+    "url": "https://www.lsi-lap.co.jp/blank-2",
+    "pass": 1
+   },
+   {
+    "quote": "改善前状況：製品のワレが多発 （試作段階）",
+    "url": "https://www.lsi-lap.co.jp/blank-4",
+    "pass": 1
+   },
+   {
+    "quote": "コーティング脱膜（超硬丸形状） 単品部品販売",
+    "url": "https://www.lsi-lap.co.jp/blank",
+    "pass": 1
+   },
+   {
+    "quote": "LSI試作 - メーカー・企業と業務用製品 | イプロスものづくり",
+    "url": "https://mono.ipros.com/cg2/LSI%E8%A9%A6%E4%BD%9C/",
+    "pass": 3
+   },
+   {
+    "quote": "シリコンソーシアム MOSIS LSI試作サービス",
+    "url": "https://mono.ipros.com/cg2/LSI%E8%A9%A6%E4%BD%9C/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様が設計されたLSIをMOSISパートナーのFabで少量製造するサービスです",
+    "url": "https://mono.ipros.com/cg2/LSI%E8%A9%A6%E4%BD%9C/",
+    "pass": 3
+   },
+   {
+    "quote": "シリコンソーシアム TSMCサイバーシャトルLSI試作サービス",
+    "url": "https://mono.ipros.com/cg2/LSI%E8%A9%A6%E4%BD%9C/",
+    "pass": 3
+   },
+   {
+    "quote": "TSMCサイバー シャトルLSI試作サービスに加え、設計、その他の付加価値的サービスがご利用いただけます",
+    "url": "https://mono.ipros.com/cg2/LSI%E8%A9%A6%E4%BD%9C/",
+    "pass": 3
+   },
+   {
+    "quote": "TSMC 先端テクノロジーによるLSI試作が容易にでき、量産移行もスムーズです",
+    "url": "https://mono.ipros.com/cg2/LSI%E8%A9%A6%E4%BD%9C/",
+    "pass": 3
+   },
+   {
+    "quote": "LSI試作サービス | ソリューション-LSI試作サービス | TOPPANテクニカル・デザインセンター株式会社",
+    "url": "https://www.toptdc.toppan.com/solution/lsipro/detail.html",
+    "pass": 3
+   },
+   {
+    "quote": "量産向けプロセスでLSIの試作を行うサービスです",
+    "url": "https://www.toptdc.toppan.com/solution/lsipro/detail.html",
+    "pass": 3
+   },
+   {
+    "quote": "・LSI試作サービス専用に特別価格でご利用いただけるIPプログラムを用意しています",
+    "url": "https://www.toptdc.toppan.com/solution/lsipro/detail.html",
+    "pass": 3
+   },
+   {
+    "quote": "一枚のウェハを複数のユーザーでシェアすることによって、フルマスクに比べ手軽に試作いただけるサービスです",
+    "url": "https://www.toptdc.toppan.com/solution/lsipro/detail.html",
+    "pass": 3
+   },
+   {
+    "quote": "同じグレードのレイヤーを一枚のマスクにまとめることにより、フルマスクに比べマスク枚数を減らし試作費用を抑えたサービスです",
+    "url": "https://www.toptdc.toppan.com/solution/lsipro/detail.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "下記は、メールでのお問い合わせフォームとなっております",
+    "url": "https://www.lsi-lap.co.jp/blank-5",
+    "pass": 1
+   },
+   {
+    "quote": "なお、メールでご連絡いただいてから返信まで、数日かかる場合もご��ざいます",
+    "url": "https://www.lsi-lap.co.jp/blank-5",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせの際は をお読みになり、同意のうえご記入ください",
+    "url": "https://www.lsi-lap.co.jp/blank-5",
+    "pass": 1
+   },
+   {
+    "quote": "弊社へのお問い合わせ電話番号をご案内いたします",
+    "url": "https://www.medience.co.jp/contact/form.html",
+    "pass": 3
+   },
+   {
+    "quote": "なお、患者様ご本人や個人の立場からの臨床検査の結果に関するお問い合わせにつきましては、法令により対応できませんので、あらかじめご了承ください",
+    "url": "https://www.medience.co.jp/contact/form.html",
+    "pass": 3
+   },
+   {
+    "quote": "弊社へのお問い合わせ、資料請求を電子メールでお受けいたします",
+    "url": "https://www.medience.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "なお、患者様ご本人や個人の立場からの臨床検査の結果に関するお問い合わせにつきましては、法令により対応できませんので、あらかじめご了承ください",
+    "url": "https://www.medience.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "測定精度が、製品品質を決める",
+    "url": "https://www.lsi-lap.co.jp/blank-3",
+    "pass": 1
+   },
+   {
+    "quote": "改善前状況：製品のワレが多発 （試作段階）",
+    "url": "https://www.lsi-lap.co.jp/blank-4",
+    "pass": 1
+   },
+   {
+    "quote": "改善結果 ：弊社LAPにて面粗さ向上を実施し、製品のワレが解消できた",
+    "url": "https://www.lsi-lap.co.jp/blank-4",
+    "pass": 1
+   },
+   {
+    "quote": "LSI試作 - メーカー・企業と業務用製品 | イプロスものづくり",
+    "url": "https://mono.ipros.com/cg2/LSI%E8%A9%A6%E4%BD%9C/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "ZEISS DuraMax / X500×Y500×Z500",
+    "url": "https://www.lsi-lap.co.jp/blank-3",
+    "pass": 1
+   },
+   {
+    "quote": "AMS MPW Shuttle Service",
+    "url": "https://www.toptdc.toppan.com/solution/lsipro/detail.html",
+    "pass": 3
+   },
+   {
+    "quote": "became this, and the IT mode conversion was completed.",
+    "url": "https://note.com/sane_mink364/n/nd4c1c2c66502?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "* Rename Shell_Full.efi to BOOTX64.EFI",
+    "url": "https://note.com/sane_mink364/n/nd4c1c2c66502?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Amazon Associates (affiliate links)",
+    "url": "https://note.com/sane_mink364/n/nd4c1c2c66502?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "LSI試作 - メーカー・企業と業務用製品 | イプロスものづくり — LSI試作のメーカーや取扱い企業、製品情報、参考価格をまとめています。技術資料のダウンロードも可能です。イプロスものづくりではLSI試作の製造業向けの情報を多数掲載。",
+    "url": "https://mono.ipros.com/cg2/LSI試作/",
+    "pass": 3
+   },
+   {
+    "quote": "LSI試作サービス | ソリューション-LSI試作サービス | TOPPANテクニカ... — ・LSI試作サービス専用に特別価格でご利用いただけるIPプログラムを用意しています。 ・回路デザイン、レイアウトデザイン、およびデータ検証も対応可能です。 ・量産移行についてもサポートいたします。",
+    "url": "https://www.toptdc.toppan.com/solution/lsipro/detail.html",
+    "pass": 3
+   },
+   {
+    "quote": "製品のご案内 | 【カスタムLSI】有限会社クエストセブン — 製品のご案内 最新のフルカスタムLSI開発環境を整え、アナログ回路を中心とした デジタル・アナログ混在LSIの試作開発から量産まで行っています。 特に、総合半導体メーカーでは、困難な試作や、小ロット（100～1000個程度）の開発対応が可能です。",
+    "url": "https://www.q-seven.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "プリント基板 (lsi) - メーカー・企業と業務用製品 | イプロスものづ... — プリント基板(lsi)のメーカーや取扱い企業、製品情報をまとめています。技術資料のダウンロードも可能です。イプロスものづくりではプリント基板(lsi)の製造業向けの情報を多数掲載。",
+    "url": "https://mono.ipros.com/cg2/プリント基板/lsi/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - LSIメディエンス — LSIメディエンスは、日本を代表する総合臨床検査センターとして長年培ったノウハウと最先端のテクノロジーを駆使し、世界水準の高精度かつ迅速な臨床検査サービスを提供しています。当社は、臨床検査事業を通じて21世紀医療の発展をお手伝いするのはもちろん、多彩 な医療関連サービスを ...",
+    "url": "https://www.medience.co.jp/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "LSI / Life Science Institute — Bridging Medical & Business. — LSI Life Science Institute 株式会社ライフサイエンス研究所 本社 〒107-0052 東京都港区赤坂2-14-5 Daiwa赤坂ビル7階 広尾オフィス 〒150-0012 東京都渋谷区広尾5-4-12 大成鋼機ビル4階 事業内容 百貨店流通支援機構（DSRO） MFR / 医療連携 予防医療アプリ 専門支援領域 各 ...",
+    "url": "https://www.life-si.com/",
+    "pass": 3
+   },
+   {
+    "quote": "グループ企業情報｜会社概要｜LSIメディエンス — LSIメディエンスは、日本を代表する総合臨床検査センターとして長年培ったノウハウと最先端のテクノロジーを駆使し、世界水準の高精度かつ迅速な臨床検査サービスを提供しています。当社は、臨床検査事業を通じて21世紀医療の発展をお手伝いするのはもちろん、多彩 な医療関連サービスを ...",
+    "url": "https://www.medience.co.jp/profile/group/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社LSI — 精密磨きと部品製作のトータルソリューション 長寿命化提案 品質向上提案 納期短縮提案 コストダウン提案 LSIは「精密磨き × 加工技術 × 設計力」でお客様の課題を解決し、ものづくりの未来を支えます。",
+    "url": "https://www.lsi-lap.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - LSI JAPAN — CONTACTお問い合わせフォーム 弊社へのお問い合わせをご検討いただき誠にありがとうございます。製品のご購入、ご相談、受託開発依頼など、目的に応じた各種フォームをご用意しております。ご希望の内容に該当するフォームよりお問い合わせください。",
+    "url": "https://www.lsi-j.co.jp/official/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせフォーム｜LSIメディエンス — 電話番号 WEBによるお問い合わせ /資料請求 弊社へのお問い合わせ電話番号をご案内いたします。 なお、患者様ご本人や個人の立場からの臨床検査の結果に関するお問い合わせにつきましては、法令により対応できませんので、あらかじめご了承ください。",
+    "url": "https://www.medience.co.jp/contact/form.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせフォーム｜LSIメディエンス — お問い合わせ事項／ご意見 プライバシーポリシー 必須 お問い合わせ、資料請求に際しましては、当サイトでの「個人情報の取り扱い」についてご同意いただきました上で、お名前、勤務先等とご依頼内容を入力して送信くださいますようお願いいたします。",
+    "url": "https://www.medience.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | LSI株式会社 — サポート用ファイル 楽天ペイ リモート レノボアドオン 電話 スマートフォンの場合、番号をタップで発信できます。 TEL： 019-656-1177 FAX：019-687-6660 メール お問い合わせフォーム 必須項目 * は必ずご入力ください。",
+    "url": "https://www.happypoint.jp/company/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社LSI — LSI お問い合わせ 〒459-8001 愛知県名古屋市緑区大高町字上塩田46-1 TEL：052-680-9368 FAX：052-680-9369 株式会社 LSI Company Limited",
+    "url": "https://www.lsi-lap.co.jp/blank-5",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【5分でわかる】「システムLSI」とは？スマホや家電の進化を支える「... Jan 27, 2026 · その秘密を握っているのが、**「システムLSI（エルエスアイ）」**と呼ばれる小さな部品です。 今回は、現代のデジタル社会を支えるこの「魔法のチップ」について、5分でサクッと理解できるように解説します。",
+    "url": "https://note.com/brisk_swan6534/n/n65253f014179",
+    "pass": 3
+   },
+   {
+    "quote": "[2026 Edition] LSI SAS2008 / 9211-8i IT Mode Conversion ... Mar 13, 2026 · Note that converting LSI SAS2008 / 9211-8i to IT mode is a standard task for home servers and ZFS environments but older procedures may not work as-is on recent UEFI motherboards.",
+    "url": "https://note.com/sane_mink364/n/nd4c1c2c66502?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "【初心者向け】LSIとは？半導体でよく聞く言葉をやさしく解説 Jan 6, 2026 · 最近、半導体関連のニュースで多く耳にする「LSI」とは？について、現役半導体材料メーカー勤務の筆者が簡単に解説します！ 第1章：LSIとは？ LSIとは「たくさんの電子回路を1つにまとめた部品」のことです。正式には Large Scale Integration（大規模集積回路）と呼ばれます。 イメージしやすく ...",
+    "url": "https://note.com/semi_python/n/n741ca2620710",
+    "pass": 3
+   },
+   {
+    "quote": "ソシオニクス LSI（Logical Sensing Introvert／管理者タイプ）とは？ Apr 4, 2025 · LSIは、ソシオニクスにおける16タイプのひとつで、「管理者タイプ」として知られています。 LSIは、論理的な思考と現実的な感覚を兼ね備え、内向的ながらも着実に物事を進め、秩序や安定を大切にする性格です。彼らは ...",
+    "url": "https://note.com/cecil_gourmet/n/n378e10f5994b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【5分でわかる】「システムLSI」とは？スマホや家電の進化を支える「縁の下の力持ち」｜coco",
+    "url": "https://note.com/brisk_swan6534/n/n65253f014179",
+    "pass": 3
+   },
+   {
+    "quote": "【5分でわかる】「システムLSI」とは？スマホや家電の進化を支える「縁の下の力持ち」",
+    "url": "https://note.com/brisk_swan6534/n/n65253f014179",
+    "pass": 3
+   },
+   {
+    "quote": "私たちが毎日使っているスマートフォン。 電話、カメラ、ゲーム、インターネット…これだけの機能が詰まっているのに、なぜあんなに薄くて軽いのでしょうか？",
+    "url": "https://note.com/brisk_swan6534/n/n65253f014179",
+    "pass": 3
+   },
+   {
+    "quote": "その秘密を握っているのが、**「システムLSI（エルエスアイ）」**と呼ばれる小さな部品です。",
+    "url": "https://note.com/brisk_swan6534/n/n65253f014179",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、現代のデジタル社会を支えるこの「魔法のチップ」について、5分でサクッと理解できるように解説します。",
+    "url": "https://note.com/brisk_swan6534/n/n65253f014179",
+    "pass": 3
+   },
+   {
+    "quote": "1. システムLSIってなに？イメージは「幕の内弁当」",
+    "url": "https://note.com/brisk_swan6534/n/n65253f014179",
+    "pass": 3
+   },
+   {
+    "quote": "まず言葉の意味ですが、「LSI」は「たくさんの回路をギュッと詰め込んだチップ」のこと。それに「システム」がつくと、どうなるのでしょうか？",
+    "url": "https://note.com/brisk_swan6534/n/n65253f014179",
+    "pass": 3
+   },
+   {
+    "quote": "これを食事に例えると非常にわかりやすくなります。",
+    "url": "https://note.com/brisk_swan6534/n/n65253f014179",
+    "pass": 3
+   },
+   {
+    "quote": "[2026 Edition] LSI SAS2008 / 9211-8i IT Mode Conversion: Summary of Pitfalls in UEFI Environments｜アリさん",
+    "url": "https://note.com/sane_mink364/n/nd4c1c2c66502?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[2026 Edition] LSI SAS2008 / 9211-8i IT Mode Conversion: Summary of Pitfalls in UEFI Environments",
+    "url": "https://note.com/sane_mink364/n/nd4c1c2c66502?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "SAS2008 / 9211-8i series HBAs to IT mode",
+    "url": "https://note.com/sane_mink364/n/nd4c1c2c66502?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "on recent UEFI machines, the following combination was the smoothest.",
+    "url": "https://note.com/sane_mink364/n/nd4c1c2c66502?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "P19 firmware (2118it.bin)",
+    "url": "https://note.com/sane_mink364/n/nd4c1c2c66502?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "With this configuration, it finally",
+    "url": "https://note.com/sane_mink364/n/nd4c1c2c66502?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Firmware Product ID : 0x2213 (IT)",
+    "url": "https://note.com/sane_mink364/n/nd4c1c2c66502?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Firmware Version : 19.00.00.00",
+    "url": "https://note.com/sane_mink364/n/nd4c1c2c66502?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "【初心者向け】LSIとは？半導体でよく聞く言葉をやさしく解説｜Monari(モナリ)",
+    "url": "https://note.com/semi_python/n/n741ca2620710",
+    "pass": 3
+   },
+   {
+    "quote": "【初心者向け】LSIとは？半導体でよく聞く言葉をやさしく解説",
+    "url": "https://note.com/semi_python/n/n741ca2620710",
+    "pass": 3
+   },
+   {
+    "quote": "最近、半導体関連のニュースで多く耳にする「LSI」とは？について、現役半導体材料メーカー勤務の筆者が簡単に解説します！",
+    "url": "https://note.com/semi_python/n/n741ca2620710",
+    "pass": 3
+   },
+   {
+    "quote": "LSIとは「たくさんの電子回路を1つにまとめた部品」のことです。正式には Large Scale Integration（大規模集積回路）と呼ばれます。",
+    "url": "https://note.com/semi_python/n/n741ca2620710",
+    "pass": 3
+   },
+   {
+    "quote": "イメージしやすく例えると、LSIは「機能がぎゅっと詰まったお弁当箱」のような存在です。昔は、おかず（回路）を1つずつ別のお皿（部品）に分けていましたが、LSIでは1つの箱の中にまとめて入れられるようになりました。その結果、小さくて高性能、しかも効率が良くなったのです。",
+    "url": "https://note.com/semi_python/n/n741ca2620710",
+    "pass": 3
+   },
+   {
+    "quote": "図1：LSI(大規模集積回路)の基本イメージ",
+    "url": "https://note.com/semi_python/n/n741ca2620710",
+    "pass": 3
+   },
+   {
+    "quote": "半導体の分野では、LSIは「完成した頭脳」に近い存在です。材料（シリコンなど）→ 微細な加工（プロセス）→ 回路として動く形（デバイス）",
+    "url": "https://note.com/semi_python/n/n741ca2620710",
+    "pass": 3
+   },
+   {
+    "quote": "LSIの中には、計算をする部分、記憶する部分、信号をやりとりする部分などが一体化されています。文系の方は「半導体＝材料の話」と思いがちですが、LSIは“",
+    "url": "https://note.com/semi_python/n/n741ca2620710",
+    "pass": 3
+   },
+   {
+    "quote": "ソシオニクス LSI（Logical Sensing Introvert／管理者タイプ）とは？｜Cecil｜40代SEの仕事と生活",
+    "url": "https://note.com/cecil_gourmet/n/n378e10f5994b",
+    "pass": 3
+   },
+   {
+    "quote": "ソシオニクス LSI（Logical Sensing Introvert／管理者タイプ）とは？",
+    "url": "https://note.com/cecil_gourmet/n/n378e10f5994b",
+    "pass": 3
+   },
+   {
+    "quote": "LSIは、ソシオニクスにおける16タイプのひとつで、「管理者タイプ」として知られています。",
+    "url": "https://note.com/cecil_gourmet/n/n378e10f5994b",
+    "pass": 3
+   },
+   {
+    "quote": "LSIは、論理的な思考と現実的な感覚を兼ね備え、内向的ながらも着実に物事を進め、秩序や安定を大切にする性格です。彼らは、組織やチーム内でルールや効率を重んじ、計画的に物事を進める頼れる存在として評価されます。",
+    "url": "https://note.com/cecil_gourmet/n/n378e10f5994b",
+    "pass": 3
+   },
+   {
+    "quote": "LSIは、事実やデータに基づいた合理的な判断を好みます。",
+    "url": "https://note.com/cecil_gourmet/n/n378e10f5994b",
+    "pass": 3
+   },
+   {
+    "quote": "：明確な基準や手順を重んじ、計画に基づいて行動する。",
+    "url": "https://note.com/cecil_gourmet/n/n378e10f5994b",
+    "pass": 3
+   },
+   {
+    "quote": "：論理的に問題を分析し、効率的な解決策を提示する。",
+    "url": "https://note.com/cecil_gourmet/n/n378e10f5994b",
+    "pass": 3
+   },
+   {
+    "quote": "LSIは内向的な性質があり、深く物事を考える傾向があります。",
+    "url": "https://note.com/cecil_gourmet/n/n378e10f5994b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "LSI - Life Science Intelligence™ (@lsintelligence) / X LSI Europe ‘25 Signature Series with @HarryStebbings, Founder of @20vcFund, is now live. Harry has built the world's largest media brand operating at the intersection of venture capital and media.",
+    "url": "https://x.com/lsintelligence",
+    "pass": 3
+   },
+   {
+    "quote": "LSI Industries (@LSI_Industries) / X LSI is a proud supporter of veterans and contributes to organizations that help with their physical, mental, and emotional well-being— like The Independence Fund or The Veterans Airlift Command. Take the time to thank a veteran or donate to a fund if you are able ...",
+    "url": "https://x.com/LSI_Industries",
+    "pass": 3
+   },
+   {
+    "quote": "LSI Computer Systems (LSI/CSI) (@lsicsi) / X Dec 12, 2019 · Explore LSI/CSI's full range of custom and standard integrated circuits products, including motor controls, LED drivers, counters, and more. Find solutions for your IC design needs.",
+    "url": "https://x.com/lsicsi",
+    "pass": 3
+   },
+   {
+    "quote": "Logical Systems, Inc. (LSI) (@logicalsysinc) / X Logical Systems, Inc. (LSI) is a leading global systems integrator. • Automation • Electrical Engineering • Process Optimization • Digital Transformation •",
+    "url": "https://x.com/logicalsysinc",
+    "pass": 3
+   },
+   {
+    "quote": "エル・エス・アイ ジャパン株式会社＠東京 (@lsijapan_mktg) / X Jun 4, 2018 · /／ 📣YouTubeショート2本100回再生突破 \\\\ ご視聴いただいた皆さま、本当にありがとうございます🐾 初投稿から小さな一歩ですが、多くの方にご覧いただけたことを励みに、これからもコンテンツを届けられるように頑張ります🌟 youtube.com/@lsi-japan #YouTube ...",
+    "url": "https://x.com/lsijapan_mktg",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Lutheran Services in Iowa | Des Moines IA - FacebookLSI - Landscape Services, Inc. | Nashville TN - FacebookLSI Industries | Cincinnati OH - FacebookLSI Global Greens | Des Moines IA - FacebookLighting Services Inc | Stony Point NY - FacebookLSI | Elgin IL - FacebookLSI - Facebook 5 days ago · Lutheran Services in Iowa, Des Moines. 9,413 followers · 102 talking about this · 342 were here. LSI is o",
+    "url": "https://www.facebook.com/LSI.iowa/",
+    "pass": 3
+   },
+   {
+    "quote": "LSI - Landscape Services, Inc. | Nashville TN - FacebookLSI Industries | Cincinnati OH - FacebookLSI Global Greens | Des Moines IA - FacebookLighting Services Inc | Stony Point NY - FacebookLSI | Elgin IL - FacebookLSI - Facebook Nov 19, 2026 · LSI is a national leader in the landscape and exterior facility services industry, and we are committed to providing our team with an innovative, stable an",
+    "url": "https://www.facebook.com/LSIpros/",
+    "pass": 3
+   },
+   {
+    "quote": "LSI Industries | Cincinnati OH - FacebookLSI Global Greens | Des Moines IA - FacebookLighting Services Inc | Stony Point NY - FacebookLSI | Elgin IL - FacebookLSI - Facebook Feb 14, 2025 · LSI Industries, Cincinnati. 1,695 followers · 1 talking about this · 1,072 were here. Lighting and lighting accessories Oct 9, 2026 · LSI Global Greens, Des Moines. 2,576 followers · 2 talking about this · 79 we",
+    "url": "https://www.facebook.com/LSIIndustries/",
+    "pass": 3
+   },
+   {
+    "quote": "LSI Global Greens | Des Moines IA - FacebookLighting Services Inc | Stony Point NY - FacebookLSI | Elgin IL - FacebookLSI - Facebook Oct 9, 2026 · LSI Global Greens, Des Moines. 2,576 followers · 2 talking about this · 79 were here. Global Greens reconnects former refugee farmers with the land as they build their new life in the U.S. We help... Oct 21, 2026 · Lighting plays an important role in br",
+    "url": "https://www.facebook.com/LSIGlobalGreens/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.lsi-lap.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lsi-lap.co.jp/blank-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lsi-lap.co.jp/blank-5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lsi-lap.co.jp/blank-1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lsi-lap.co.jp/blank-3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lsi-lap.co.jp/blank-4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lsi-lap.co.jp/blank-4-1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lsi-lap.co.jp/blank",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/cg2/LSI%E8%A9%A6%E4%BD%9C/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toptdc.toppan.com/solution/lsipro/detail.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.medience.co.jp/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lsi-j.co.jp/official/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.life-si.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lsi-j.co.jp/official/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.medience.co.jp/contact/form.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.medience.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/brisk_swan6534/n/n65253f014179",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sane_mink364/n/nd4c1c2c66502?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/semi_python/n/n741ca2620710",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/cecil_gourmet/n/n378e10f5994b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/lsintelligence",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/LSI_Industries",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/lsicsi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/logicalsysinc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/LSI.iowa/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/LSIpros/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/LSIIndustries/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/LSIGlobalGreens/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/lsintelligence",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/lsijapan_mktg",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "LSI 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/cg2/LSI試作/",
+    "https://www.toptdc.toppan.com/solution/lsipro/detail.html",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://www.q-seven.jp/products/",
+    "https://mono.ipros.com/cg2/プリント基板/lsi/",
+    "https://www.dnp.co.jp/group/dnp-lsidesign/business_04/index.html",
+    "https://si-cons.co.jp/cmp/cmp_001.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LSI 会社概要 事業内容",
+   "results": [
+    "https://www.medience.co.jp/profile/",
+    "https://www.lsi-j.co.jp/official/company/",
+    "https://www.life-si.com/",
+    "https://www.medience.co.jp/profile/group/",
+    "https://www.lsi-lap.co.jp/",
+    "https://www.life-si.com/about",
+    "https://www.lsi-j.co.jp/official/business/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LSI お問い合わせ メール",
+   "results": [
+    "https://www.lsi-j.co.jp/official/contact/",
+    "https://www.medience.co.jp/contact/form.html",
+    "https://www.medience.co.jp/contact/",
+    "https://www.happypoint.jp/company/contact",
+    "https://www.lsi-lap.co.jp/blank-5",
+    "https://www.lsi-j.co.jp/official/product-service/",
+    "https://www.e-lsi.jp/postmail-01/postmail.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com LSI",
+   "results": [
+    "https://note.com/brisk_swan6534/n/n65253f014179",
+    "https://note.com/sane_mink364/n/nd4c1c2c66502?hl=en",
+    "https://note.com/semi_python/n/n741ca2620710",
+    "https://note.com/cecil_gourmet/n/n378e10f5994b",
+    "https://note.com/kohei008jp/n/n6b5b2d9173fa?hl=en",
+    "https://note.com/socionics_16love/n/n49a4741a3fab",
+    "https://note.com/switchonlab/n/n3eae7a6e3937"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com LSI",
+   "results": [
+    "https://x.com/lsintelligence",
+    "https://x.com/LSI_Industries",
+    "https://x.com/lsicsi",
+    "https://x.com/logicalsysinc",
+    "https://x.com/lsiwins",
+    "https://x.com/lsifsu",
+    "https://x.com/LSIpros"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com LSI",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com LSI",
+   "results": [
+    "https://www.facebook.com/LSI.iowa/",
+    "https://www.facebook.com/LSIpros/",
+    "https://www.facebook.com/LSIIndustries/",
+    "https://www.facebook.com/LSIGlobalGreens/",
+    "https://www.facebook.com/p/Lighting-Services-Inc-100057381351048/",
+    "https://www.facebook.com/BeLiveLSI/",
+    "https://www.facebook.com/lsiwins/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LSI note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/藤原岳史",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/lsi_staff/n/ndf9116896ea1",
+    "https://note.com/lsi_staff/n/n54d7d1a44d7c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LSI X 投稿",
+   "results": [
+    "https://x.com/lsintelligence",
+    "https://x.com/lsijapan_mktg",
+    "https://www.vlsisymposium.org/",
+    "https://www.medience.co.jp/clinical/",
+    "https://lsi-contest.com/",
+    "https://www.medience.co.jp/clinical/information/01.html",
+    "https://portal.lsidigital.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部23頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部23頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部23頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部23頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部23頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部23頁・検索9回）"
+ }
+}

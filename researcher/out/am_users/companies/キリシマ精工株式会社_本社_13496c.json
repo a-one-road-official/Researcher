@@ -1,0 +1,373 @@
+{
+ "name": "キリシマ精工株式会社 本社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T04:54:43.371342+00:00",
+ "official_url": "http://kirishima-seiko.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "西重　潤一",
+    "url": "https://kirishima-seiko.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒899-4303 鹿児島県霧島市国分川原918番地7",
+    "url": "https://kirishima-seiko.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "49名",
+    "url": "https://kirishima-seiko.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "キリシマ精工株式会社 | キリシマ精工株式会社は、精密金属加工（光通信、半導体、医療、衛星関連部品）として難削材、微細加工を得意する企業です",
+    "url": "https://kirishima-seiko.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "キリシマ精工株式会社は、精密金属加工（光通信、半導体、医療、衛星関連部品）として難削材、微細加工を得意する企業です",
+    "url": "https://kirishima-seiko.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "キリシマ精工株式会社は、精密金属加工（光通信、半導体、医療、衛星関連部品）として難削材、微細加工を得意する企業です",
+    "url": "https://kirishima-seiko.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "キリシマ精工株式会社は、精密金属加工（光通信、半導体、医療、衛星関連部品）として難削材、微細加工を得意する企業です",
+    "url": "https://kirishima-seiko.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "霧島市は、薩摩半島、大隈半島の鹿児島県中央部に位置する市で、鹿児島県で２番目の人口規模を有する市であり又、鹿児島空港、九州自動車道その地理的好条件の交通手段が発達している為、ソニー様や京セラ様などのハイテク産業が発展、周辺地域の中核的役割を担ています",
+    "url": "https://kirishima-seiko.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "その中で、私共キリシマ精工株式会社は、精密金属加工（光通信、半導体、その他）として難削材、微細加工を得意としており、これまで培ってきた技術で、経営革新計画の認定、又 メーカーの「工場認定」も頂き品質管理力を、活かし信頼、信用をテーマに掲げて、日々努力しております",
+    "url": "https://kirishima-seiko.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "鹿児島県より『医療機器製造業』取得 医療関連で特許出願",
+    "url": "https://kirishima-seiko.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "キリシマ精工株式会社は、精密金属加工（光通信、半導体、医療、衛星関連部品）として難削材、微細加工を得意する企業です",
+    "url": "https://kirishima-seiko.jp/company/access/",
+    "pass": 1
+   },
+   {
+    "quote": "キリシマ精工株式会社は、精密金属加工（光通信、半導体、医療、衛星関連部品）として難削材、微細加工を得意する企業です",
+    "url": "https://kirishima-seiko.jp/technique/",
+    "pass": 1
+   },
+   {
+    "quote": "キリシマ精工株式会社は、精密金属加工（光通信、半導体、医療、衛星関連部品）として難削材、微細加工を得意する企業です",
+    "url": "https://kirishima-seiko.jp/machine/",
+    "pass": 1
+   },
+   {
+    "quote": "キリシマ精工株式会社は、精密金属加工（光通信、半導体、医療、衛星関連部品）として難削材、微細加工を得意する企業です",
+    "url": "https://kirishima-seiko.jp/machine/machine2/",
+    "pass": 1
+   },
+   {
+    "quote": "キリシマ精工株式会社は、精密金属加工（光通信、半導体、医療、衛星関連部品）として難削材、微細加工を得意する企業です",
+    "url": "https://kirishima-seiko.jp/news/%E4%B8%80%E8%88%AC%E4%BA%8B%E6%A5%AD%E4%B8%BB%E8%A1%8C%E5%8B%95%E8%A8%88%E7%94%BB%E3%82%92%E7%AD%96%E5%AE%9A%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82/",
+    "pass": 1
+   },
+   {
+    "quote": "キリシマ精工株式会社は、精密金属加工（光通信、半導体、医療、衛星関連部品）として難削材、微細加工を得意する企業です",
+    "url": "https://kirishima-seiko.jp/5854-2/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "【注意喚起】弊社代表を語るなりすましメールにご注意ください!",
+    "url": "https://kirishima-seiko.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "【注意喚起】弊社代表を語るなりすましメールにご注意ください!",
+    "url": "https://kirishima-seiko.jp/news/%E4%B8%80%E8%88%AC%E4%BA%8B%E6%A5%AD%E4%B8%BB%E8%A1%8C%E5%8B%95%E8%A8%88%E7%94%BB%E3%82%92%E7%AD%96%E5%AE%9A%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82/",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "第32回中小企業優秀新技術・新製品賞｢ZERO EGG BRACKTS｣優秀賞受賞",
+    "url": "https://kirishima-seiko.jp/company/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "DMG MORI第10回ドリームコンテスト2014試作加工部品部門 技能賞 受賞",
+    "url": "https://kirishima-seiko.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ユーザー様のご希望内容でオーダーメイドの設備開発、既存設備の改良、保守を行いユーザー様の生産がスムーズにできる環境を提供致します",
+    "url": "https://kirishima-seiko.jp/technique/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://kirishima-seiko.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kirishima-seiko.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kirishima-seiko.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kirishima-seiko.jp/company/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kirishima-seiko.jp/technique/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kirishima-seiko.jp/machine/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kirishima-seiko.jp/machine/machine2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kirishima-seiko.jp/news/%E4%B8%80%E8%88%AC%E4%BA%8B%E6%A5%AD%E4%B8%BB%E8%A1%8C%E5%8B%95%E8%A8%88%E7%94%BB%E3%82%92%E7%AD%96%E5%AE%9A%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kirishima-seiko.jp/5854-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kirishima-seiko.jp/company/access/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2069631/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/8340001008199",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2069631/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.parts-seiko.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.murakoshiseikou.com/inquiry/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "キリシマ精工 本社 取扱製品 試作 小ロット",
+   "results": [
+    "http://kirishima-seiko.jp/",
+    "https://kirishima-seiko.jp/products/",
+    "https://mono.ipros.com/company/detail/2069631/category/",
+    "https://ja.nc-net.or.jp/company/83388/product/",
+    "https://mono.ipros.com/company/detail/2069631/catalog/",
+    "https://shima-seikou.co.jp/",
+    "https://www.kagosima.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "キリシマ精工 本社 会社概要 事業内容",
+   "results": [
+    "https://kirishima-seiko.jp/company/",
+    "https://compalyze.co.jp/company/8340001008199",
+    "https://mono.ipros.com/company/detail/2069631/",
+    "https://kk-techno.org/member/キリシマ精工株式会社/",
+    "http://kirishima-seiko.jp/",
+    "https://www.hikariseiko.com/company/outline.html",
+    "https://j-kirishima.com/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "キリシマ精工 本社 お問い合わせ メール",
+   "results": [
+    "https://kirishima-seiko.jp/contact_us/",
+    "https://www.parts-seiko.com/contact/",
+    "https://www.murakoshiseikou.com/inquiry/",
+    "https://www.kirishima.co.jp/customer/contact/",
+    "https://www.gifuseiko.jp/contact/",
+    "http://kirishima-seiko.jp/",
+    "https://ja.nc-net.or.jp/company/83388/inquiry/",
+    "https://shimizuseiko.securesite.jp/contact.html",
+    "https://kmseiko.co.jp/mail.htm"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com キリシマ精工 本社",
+   "results": [
+    "https://note.com/reina_kirishima/n/n4d09a65c6758",
+    "https://note.com/paul1211/n/nffe9c9af75b7",
+    "https://note.com/reina_kirishima/n/n3f9346de1b37",
+    "https://note.com/kyoei_seiko/n/n980e40331edd",
+    "https://note.com/ayumi_719/n/n39c98bafbbcf",
+    "https://note.com/daikidomon/n/n238268ba8967",
+    "https://note.com/aoyadokari/n/n491250c4d348"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com キリシマ精工 本社",
+   "results": [
+    "https://x.com/kirishima_seiko/status/2028334630609563938",
+    "https://x.com/hashtag/キリシマ精工",
+    "https://x.com/kirishima_seiko/status/1643413821254688769",
+    "https://help.x.com/en/using-x/about-grok",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/kirishima_seiko/status/1792820778985226353",
+    "https://x.com/innokirishima"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com キリシマ精工 本社",
+   "results": [
+    "https://jp.linkedin.com/company/top-seiko-co-ltd",
+    "https://uk.linkedin.com/in/michael-cole-6b6965369",
+    "https://www.linkedin.com/jobs/キリシマ精工（株）-jobs-worldwide",
+    "https://ar.linkedin.com/in/delfina-lanusse-5a225b237",
+    "https://jp.linkedin.com/company/第一精工（株）",
+    "https://www.linkedin.com/in/ramonanee",
+    "https://hu.linkedin.com/in/judit-csenge-vizi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com キリシマ精工 本社",
+   "results": [
+    "https://www.facebook.com/excellentJapaneseCompanies/posts/2715603125187819/",
+    "https://www.facebook.com/kardia.inc/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/login.php/",
+    "https://www.facebook.com/kajimaya.asako/photos/技術を磨き人を育て未来へつなぐ-dxと人材育成で挑戦を続けるサステナビリティ経営サステナビリティ経営は中小企業にも浸透しつつありますが必要性が分からない何から始/1612210414251624/",
+    "https://www.facebook.com/nittoseiko/posts/文化の日皆さんいかがお過ごしですか-明日11月4日水はα-station-エフエム京都one-fine-dayの-月1コーナーayabe-connects毎月第/1840701277492465/",
+    "https://www.facebook.com/nittoseiko/posts/11月4日水-α-station-エフエム京都one-fine-dayの月一コーナーayabe-connects毎月第１水曜日-10時35分ごろoa予定に日東精/1841719734057286/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "キリシマ精工 本社 note 社長",
+   "results": [
+    "https://kirishima-seiko.jp/company/",
+    "https://compalyze.co.jp/company/8340001008199",
+    "http://kirishima-seiko.jp/",
+    "https://www.kago-match.com/kirishimaseiko/",
+    "https://www.pref.kagoshima.jp/af04/sangyo-rodo/rodo/hatarakikata/documents/66011_20250204133142-1.pdf",
+    "https://takumi-force.jp/case-study/kirishima-seiko",
+    "https://www.kisc.or.jp/wp/wp-content/uploads/00308d42da3eeb1be00f196ce40307bf.pdf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "キリシマ精工 本社 X 投稿",
+   "results": [
+    "https://x.com/hashtag/キリシマ精工",
+    "https://mobile.twstalker.com/kirishima_seiko",
+    "https://kirishima-seiko.jp/company/",
+    "http://kirishima-seiko.jp/",
+    "https://www.instagram.com/kirishima_seiko/",
+    "https://x.com/kirishima_seiko/status/1985961774735376879",
+    "https://kirishima-seikou.stores.jp/about"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部5頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部5頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部5頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部5頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部5頁・検索9回）"
+ }
+}

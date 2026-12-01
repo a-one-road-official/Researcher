@@ -1,0 +1,1329 @@
+{
+ "name": "Cosine",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Software / AI｜未接触",
+ "researched_at": "2026-12-01T05:40:10.159302+00:00",
+ "official_url": "https://cosine.sh",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Training the UK’s first frontier LLM,",
+    "url": "https://cosine.sh/",
+    "pass": 1
+   },
+   {
+    "quote": "Designed for highly regulated industries, Lumen Sovereign will specialise in UK and EU regulatory frameworks, legacy programming languages, and mission-critical workflows.",
+    "url": "https://cosine.sh/",
+    "pass": 1
+   },
+   {
+    "quote": "Watch a video from James, our CCO",
+    "url": "https://cosine.sh/",
+    "pass": 1
+   },
+   {
+    "quote": "Help healthcare providers and researchers harness frontier AI to accelerate clinical workflows, advance medical research and ultimately improve patient outcomes.",
+    "url": "https://cosine.sh/",
+    "pass": 1
+   },
+   {
+    "quote": "A dedicated, privately managed AI environment with enterprise-grade security, governance and isolation.",
+    "url": "https://cosine.sh/",
+    "pass": 1
+   },
+   {
+    "quote": "All while keeping sensitive data and intellectual property within your control.",
+    "url": "https://cosine.sh/",
+    "pass": 1
+   },
+   {
+    "quote": "Bring autonomous AI into your everyday workflows. Research complex topics, analyse documents and spreadsheets, and coordinate tasks across local files and tools, all from a single desktop workspace.",
+    "url": "https://cosine.sh/",
+    "pass": 1
+   },
+   {
+    "quote": "Deliver autonomous software engineering to the world's most security-sensitive and tightly regulated enterprises, on-prem, in VPCs, or fully air-gapped.",
+    "url": "https://cosine.sh/partner",
+    "pass": 1
+   },
+   {
+    "quote": "We work with trusted partners who sit at the heart of enterprise technology outcomes:",
+    "url": "https://cosine.sh/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Infrastructure, cloud, security and platform providers embedding Cosine into enterprise stacks.",
+    "url": "https://cosine.sh/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Firms leading digital transformation, software modernisation, and developer productivity initiatives in regulated environments.",
+    "url": "https://cosine.sh/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Partners with strong enterprise relationships who support procurement, commercial access and regional expansion.",
+    "url": "https://cosine.sh/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Many enterprises reject cloud-based AI coding tools. They fail to meet security standards, risk data egress, and perform poorly with legacy, complex, and mission-critical codebases.",
+    "url": "https://cosine.sh/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Cosine can be deployed directly within any enterprise environment, including a VPC or a fully air-gapped setup, ensuring complete control over data, access, and governance.",
+    "url": "https://cosine.sh/partner",
+    "pass": 1
+   },
+   {
+    "quote": "As a Cosine partner, you can deploy coding agents into the world’s most highly regulated environments, delivering the benefits of AI-driven development without compromising security, control, or code quality.",
+    "url": "https://cosine.sh/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Our partner programme provides platform access, technical enablement, and close collaboration to help customers deploy Cosine with confidence.",
+    "url": "https://cosine.sh/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Advance Verilog/VHDL FPGA and embedded C/C++ firmware tied to production hardware.",
+    "url": "https://cosine.sh/partner",
+    "pass": 1
+   },
+   {
+    "quote": "We work with partners who value quality, security, and delivering lasting enterprise outcomes. If you’re interested, register to become a Cosine partner.",
+    "url": "https://cosine.sh/partner",
+    "pass": 1
+   },
+   {
+    "quote": "pricing for every team",
+    "url": "https://cosine.sh/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "For solo developers and side projects",
+    "url": "https://cosine.sh/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "For highly-regulated industries that prioritise data privacy",
+    "url": "https://cosine.sh/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Credits represent usage across agent work, model calls, and cloud execution. Actual usage depends on task size, model choice, and runtime.",
+    "url": "https://cosine.sh/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Do enterprise deployments use standard pricing?",
+    "url": "https://cosine.sh/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise and private deployment pricing is scoped with sales because infrastructure, support, and security requirements vary.",
+    "url": "https://cosine.sh/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Cosine is a UK-based AI research lab building autonomous, reasoning AI that works alongside human engineers to solve the most critical software problems.",
+    "url": "https://cosine.sh/about",
+    "pass": 1
+   },
+   {
+    "quote": "After experiencing the early capabilities of GPT-3, we saw the potential to revolutionise how software is built. A pivotal YC interview changed our trajectory: rather than building greenfield tools, we decided to tackle the ultimate challenge of an AI software engineer that could operate in messy, existing codebases.",
+    "url": "https://cosine.sh/about",
+    "pass": 1
+   },
+   {
+    "quote": "As Alpha design partners for GPT-4 Turbo, we trained our proprietary dataset and achieved a historic 30% on SWE-bench, surpassing the previous record.",
+    "url": "https://cosine.sh/about",
+    "pass": 1
+   },
+   {
+    "quote": "Shipped his first app at age nine and later served as the first technical hire at Fancy (YC S21), leading to its $100M acquisition by GoPuff. Building AI products since 2018, now leading Cosine’s ML team, driving the company’s research direction, synthetic data curation, and model fine-tuning.",
+    "url": "https://cosine.sh/about",
+    "pass": 1
+   },
+   {
+    "quote": "Spent seven years as a management consultant at Bain & Company, focusing on M&A and AI tooling advisory. Previously an economist at HM Treasury, a Downing Street advisor, and Private Secretary to Chancellor of the Exchequer. Leads Cosine's go-to-market team and is responsible for sales, revenue growth, commercial partnerships, and expanding the company's market presence.",
+    "url": "https://cosine.sh/about",
+    "pass": 1
+   },
+   {
+    "quote": "Pioneers training and data curation techniques that give our models state-of-the-art reasoning capabilities. By focusing on human-expert data and reinforcement learning, they train AI that can genuinely navigate and solve problems in complex, real-world codebases.",
+    "url": "https://cosine.sh/about",
+    "pass": 1
+   },
+   {
+    "quote": "Transforms raw model intelligence into a suite of secure products, bringing our coding agent to developers across CLI, Desktop, and Cloud. Through thoughtful design, they ensure every surface we build is exceptionally capable and integrates seamlessly into the world's most secure developer workflows.",
+    "url": "https://cosine.sh/about",
+    "pass": 1
+   },
+   {
+    "quote": "Drives Cosine’s growth by connecting our cutting-edge AI capabilities with the enterprise and government partners who need them most. Through targeted sales, strategic marketing, and high-impact events, they are defining the narrative around the future of autonomous software engineering.",
+    "url": "https://cosine.sh/about",
+    "pass": 1
+   },
+   {
+    "quote": "Looking to build the future of AI reasoning for enterprise?",
+    "url": "https://cosine.sh/about",
+    "pass": 1
+   },
+   {
+    "quote": "Join us in empowering teams to make better decisions without sacrificing privacy or control.",
+    "url": "https://cosine.sh/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Shape the models, agent infrastructure, evaluation harnesses, product surfaces, and deployment systems that make Cosine work. We build deeply in-house, so your work directly influences what the product can become.",
+    "url": "https://cosine.sh/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Build AI that serious teams can rely on in secure, high-trust environments. Your work will help defence, finance, government, healthcare, and enterprise teams use AI where reliability, privacy, and control matter most.",
+    "url": "https://cosine.sh/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Our compensation, benefits, and working practices are designed to reward contribution fairly, support wellbeing, and align the team with Cosine’s long-term success.",
+    "url": "https://cosine.sh/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Employees may request to work from another location for up to one month per calendar year, subject to manager approval. This is designed to support flexibility and wellbeing while keeping Cosine’s in-office working model intact.",
+    "url": "https://cosine.sh/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Cosine is committed to creating an inclusive workplace. We respect different working styles, communication preferences, and ways of thinking, and we want people to do excellent work without masking who they are.",
+    "url": "https://cosine.sh/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Cosine provides a workplace pension through NEST, in line with UK pension requirements with a salary sacrifice pension arrangement available.",
+    "url": "https://cosine.sh/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Cosine is primarily an in-office company because the work benefits from close collaboration, fast feedback, and shared context. Office attendance is about focus and momentum, not longer working hours.",
+    "url": "https://cosine.sh/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Cosine sits at the intersection of models, agents, infrastructure, product, and enterprise deployment. We stay curious across all of it, because the best ideas often come from people who understand more than their own lane.",
+    "url": "https://cosine.sh/careers",
+    "pass": 1
+   },
+   {
+    "quote": "The future of AI engineering will not be built by taking the easy path. We choose the work that matters, stay with difficult problems, and take responsibility for building systems that can stand up to real-world use.",
+    "url": "https://cosine.sh/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Our customers work in environments where reliability, privacy, and control matter. We take their problems seriously, understand their world deeply, and build technology that earns trust through performance.",
+    "url": "https://cosine.sh/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Expression of Interest",
+    "url": "https://cosine.sh/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Cosine is always hiring exceptional people, please do check out our Expression of Interest Form for more.",
+    "url": "https://cosine.sh/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Product & Engineering",
+    "url": "https://cosine.sh/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Build and lead Cosine's deployment organisation from the ground up, taking frontier AI from complex customer requirements into secure, production-ready systems.",
+    "url": "https://cosine.sh/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Cosine is situated in the Asahikawa woodworking Park, which is about 20 minutes by car from Asahikawa Station, attracted by numerous furniture manufacturers and wood processing plants.",
+    "url": "https://muku-store.com/en/category/brand/cosine",
+    "pass": 3
+   },
+   {
+    "quote": "After working as a instructor at a vocational training school,",
+    "url": "https://muku-store.com/en/category/brand/cosine",
+    "pass": 3
+   },
+   {
+    "quote": "Cosine's products mainly consist of maple wood from North America, and are mostly tree species, and oil.",
+    "url": "https://muku-store.com/en/category/brand/cosine",
+    "pass": 3
+   },
+   {
+    "quote": "The soft impression gives the living room a sense of serenity. A shelf with a scent of wood.",
+    "url": "https://muku-store.com/en/category/brand/cosine",
+    "pass": 3
+   },
+   {
+    "quote": "Simple yet refined, this mirror lets you truly appreciate its excellent balance and high level of craftsmanship—perfectly suited for an entrance space.",
+    "url": "https://muku-store.com/en/category/brand/cosine",
+    "pass": 3
+   },
+   {
+    "quote": "It can take the fallen water droplets and also allow the folding umbrella to hang directly. The design is simple but has the practical function of high performance.",
+    "url": "https://muku-store.com/en/category/brand/cosine",
+    "pass": 3
+   },
+   {
+    "quote": "No matter what kind of VIP space, you can stand up without fear and prestige.",
+    "url": "https://muku-store.com/en/category/brand/cosine",
+    "pass": 3
+   },
+   {
+    "quote": "It’s great in theory, but how does it work in practice? Our case studies demonstrate the Cosine approach in action, giving you real-life insight into exactly how we work.",
+    "url": "https://www.cosine-group.com/en/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Here’s where you’ll find the inside perspective on Cosine and how we work. Explore our case studies to see how Cosine’s insight-led approach has transformed our clients’ businesses.",
+    "url": "https://www.cosine-group.com/en/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Discover how Cosine Group helped AMEX Predict",
+    "url": "https://www.cosine-group.com/en/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Catch up on everything going on in the world of sales and marketing. The Cosine blog offers a unique perspective that is as entertaining as it is useful.",
+    "url": "https://www.cosine-group.com/en/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Supermarket Staff Shortages Impact Product Availability and Compliance",
+    "url": "https://www.cosine-group.com/en/case-studies",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Update SCADA and industrial-control software within segmented OT environments.",
+    "url": "https://cosine.sh/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing & Semiconductors",
+    "url": "https://cosine.sh/partner",
+    "pass": 1
+   },
+   {
+    "quote": "FACTORY OUTLET OPEN[コサイン旭川本店]",
+    "url": "https://www.cosine.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Cosine is situated in the Asahikawa woodworking Park, which is about 20 minutes by car from Asahikawa Station, attracted by numerous furniture manufacturers and wood processing plants.",
+    "url": "https://muku-store.com/en/category/brand/cosine",
+    "pass": 3
+   },
+   {
+    "quote": "Koichi Hoshi, the founder and CEO of the company, worked as a major furniture manufacturer in Asahikawa.",
+    "url": "https://muku-store.com/en/category/brand/cosine",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Our partner programme provides platform access, technical enablement, and close collaboration to help customers deploy Cosine with confidence.",
+    "url": "https://cosine.sh/partner",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Shipped his first app at age nine and later served as the first technical hire at Fancy (YC S21), leading to its $100M acquisition by GoPuff. Building AI products since 2018, now leading Cosine’s ML team, driving the company’s research direction, synthetic data curation, and model fine-tuning.",
+    "url": "https://cosine.sh/about",
+    "pass": 1
+   },
+   {
+    "quote": "Specialises in scaling companies within complex, highly regulated markets. Drove Mobike’s global expansion to 220M users ahead of its $5.5B acquisition. At Cosine, oversees internal infrastructure, regulatory strategy, and strategic financing.",
+    "url": "https://cosine.sh/about",
+    "pass": 1
+   },
+   {
+    "quote": "Spent seven years as a management consultant at Bain & Company, focusing on M&A and AI tooling advisory. Previously an economist at HM Treasury, a Downing Street advisor, and Private Secretary to Chancellor of the Exchequer. Leads Cosine's go-to-market team and is responsible for sales, revenue growth, commercial partnerships, and expanding the company's market presence.",
+    "url": "https://cosine.sh/about",
+    "pass": 1
+   },
+   {
+    "quote": "Drives Cosine’s growth by connecting our cutting-edge AI capabilities with the enterprise and government partners who need them most. Through targeted sales, strategic marketing, and high-impact events, they are defining the narrative around the future of autonomous software engineering.",
+    "url": "https://cosine.sh/about",
+    "pass": 1
+   },
+   {
+    "quote": "Employees may request to work from another location for up to one month per calendar year, subject to manager approval. This is designed to support flexibility and wellbeing while keeping Cosine’s in-office working model intact.",
+    "url": "https://cosine.sh/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We offer competitive salaries, paid monthly. Eligible employees may also receive share options, giving the team a direct stake in the long-term value they help create.",
+    "url": "https://cosine.sh/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Cosine provides a workplace pension through NEST, in line with UK pension requirements with a salary sacrifice pension arrangement available.",
+    "url": "https://cosine.sh/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Jun 26, 2026, 2:24:03 PM | Tim Harris",
+    "url": "https://www.cosine-group.com/en/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "The Cosine Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/the-cosine-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At The Cosine",
+    "url": "https://prospeo.io/c/the-cosine-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/the-cosine-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/the-cosine-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/the-cosine-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of The Cosine?",
+    "url": "https://prospeo.io/c/the-cosine-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "The Cosine generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/the-cosine-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/the-cosine-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/the-cosine-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does The Cosine have?",
+    "url": "https://prospeo.io/c/the-cosine-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/the-cosine-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "It had \"Corrupted Blood cannot be inflicted on you\" along with a max-roll avoid shock, and the other mods weren't useless either, so I listed it with quite a premium, but it sold cleanly, leaving me thrilled.",
+    "url": "https://note.com/cosine1016/n/nfc4fadfa6f9e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Part of me wants to craft a new one myself, though.",
+    "url": "https://note.com/cosine1016/n/nfc4fadfa6f9e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "It is listed under Beastcrafting on poedb, but naturally, you can't find it anywhere in-game.",
+    "url": "https://note.com/cosine1016/n/nfc4fadfa6f9e?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "直営・販売店 | cosine │ 株式会社コサイン | HOME",
+    "url": "https://www.cosine.com/shop.html",
+    "pass": 3
+   },
+   {
+    "quote": "〒161-0034 東京都新宿区上落合3丁目19-4 岡本ビル101 Phone : 03-3470-7733 Fax : 03-6804-2611",
+    "url": "https://www.cosine.com/shop.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京メトロ 東西線 落合駅 2a出口より徒歩5分",
+    "url": "https://www.cosine.com/shop.html",
+    "pass": 3
+   },
+   {
+    "quote": "コサイン東京営業所 兼 ショールームの営業日カレンダーはこちら",
+    "url": "https://www.cosine.com/shop.html",
+    "pass": 3
+   },
+   {
+    "quote": "コサイン東京営業所 兼 ショールーム営業日カレンダー",
+    "url": "https://www.cosine.com/shop.html",
+    "pass": 3
+   },
+   {
+    "quote": "※コサイン東京営業所 兼 ショールームは水曜日定休です",
+    "url": "https://www.cosine.com/shop.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京都八王子市左入町787",
+    "url": "https://www.cosine.com/shop.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京都新宿区上落合3丁目19-4 岡本ビル101",
+    "url": "https://www.cosine.com/shop.html",
+    "pass": 3
+   },
+   {
+    "quote": "本サイト内における画像・文章をはじめとしたコンテンツの権利は株式会社フライミーに帰属します",
+    "url": "https://flymee.jp/brand-shop/cosine/",
+    "pass": 3
+   },
+   {
+    "quote": "cosine │ 株式会社コサイン | HOME",
+    "url": "https://www.cosine.com/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年11月14日(土)、11月15日(日) コサイン東京営業所 兼 シ…",
+    "url": "https://www.cosine.com/",
+    "pass": 3
+   },
+   {
+    "quote": "コサイン製品を全品20%OFF[旭川本店・東京営業所兼ショールーム]",
+    "url": "https://www.cosine.com/",
+    "pass": 3
+   },
+   {
+    "quote": "tokono POPUP STORE「暮らしを彩る、日本の木の家具と道具」開…",
+    "url": "https://www.cosine.com/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都新宿区上落合3丁目19-4 岡本ビル101",
+    "url": "https://www.cosine.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Asahikawa furniture・cosine",
+    "url": "https://muku-store.com/en/category/brand/cosine",
+    "pass": 3
+   },
+   {
+    "quote": "While low living suits Japanese lifestyles, sitting on chairs is comfortable—this sofa satisfies both ways of living.",
+    "url": "https://muku-store.com/en/category/brand/cosine",
+    "pass": 3
+   },
+   {
+    "quote": "The design, finished with utmost simplicity, seamlessly blends into any space, whether Japanese or Western style.",
+    "url": "https://muku-store.com/en/category/brand/cosine",
+    "pass": 3
+   },
+   {
+    "quote": "（日本語で遊んでいる方はpoedbでマップ名照らし合わせてください）",
+    "url": "https://note.com/cosine1016/n/n8f5ebbb74ce5",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Sovereign AI for Regulated Environments | Cosine — Cosine trains AI models and specialised coding agents for regulated organisations that need frontier capability within secure environments.",
+    "url": "https://cosine.sh/",
+    "pass": 3
+   },
+   {
+    "quote": "直営・販売店 | cosine │ 株式会社コサイン | HOME — cosine Shop List お近くの直営店、販売店をご覧いただけます。 コサイン直営店 コサイン旭川本店 コサイン東京営業所 兼 ショールーム 全国の販売店 コサイン旭川本店",
+    "url": "https://www.cosine.com/shop.html",
+    "pass": 3
+   },
+   {
+    "quote": "【楽天市場】コサイン cosine 子ども時計 （子どもが読める時計） CW-... — インテリア 寝具 こども 収納 時計 置き時計 ひとりでよめたよ！ 。コサイン cosine 子ども時計 （子どもが読める時計） CW-14CM （木製 とけい ウッドクロック 新築祝い 壁掛け時計 ギフト インテリア 日本製 国産）",
+    "url": "https://item.rakuten.co.jp/depot-netshop/0505010010/",
+    "pass": 3
+   },
+   {
+    "quote": "cosine / コサイン - インテリア・家具通販【FLYMEe】 — 日本最大級の家具・インテリア通販サイト「FLYMEe（フライミー）」で取り扱う「cosine（コサイン）」一覧。深く豊かな森林が豊富な北海道旭川市で木の生活道具をつくる家具メーカー。「木」「作り手」「使い手」が共にあるような、長く暮らしに寄り添う生活道具を通して、木の素材感が ...",
+    "url": "https://flymee.jp/brand-shop/cosine/",
+    "pass": 3
+   },
+   {
+    "quote": "cosine │ 株式会社コサイン | HOME — tokono POPUP STORE「暮らしを彩る、日本の木の家具と道具」開… 2026/09/09 shop news 大雨によるお荷物のお届け遅延に関するお知らせ 2026/09/09 shop news FACTORY OUTLET OPEN [コサイン旭川本店] 2026/08/21 shop news 【重要】自然災害で被害を受けたコサイン製品の修理相談について",
+    "url": "https://www.cosine.com/",
+    "pass": 3
+   },
+   {
+    "quote": "cosine │ 株式会社コサイン | HOME — コサインは北海道旭川市にある家具メーカー [コサイン/cosine]です。家具産地であり、そして良質な木材の集散地としても ...",
+    "url": "https://www.cosine.com/",
+    "pass": 3
+   },
+   {
+    "quote": "cosine | MUKU工房 — 66,000 - 82,500 yen cosine Tepee Corner rack The design, finished with utmost simplicity, seamlessly blends into any space, whether Japanese or Western style. 29,700 - 39,600 yen cosine Shoehorn Just standing still in the entrance, it will shine. The shoelaces of this unpainted log have such a strong sense of existence. 8,800 - 12,100 yen ...",
+    "url": "https://muku-store.com/en/category/brand/cosine",
+    "pass": 3
+   },
+   {
+    "quote": "コサイン公式通販 cosine-online — 「コサイン」がある暮らし、 「だんらん」のある暮らし。 木のぬくもりには、家族の笑顔が良く似合います。帰りたくなる家づくり。 コサインの木の生活道具がお手伝いします。 私たちは、北海道・旭川で 木のものづくりをしています。 株式会社コサインは「木」「作り手」「使い手」が共 ...",
+    "url": "https://cosine-online.myshopify.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Cosine | Case Studies — Explore real-life case studies showcasing how Cosine Group's insight-led approach transformed businesses.",
+    "url": "https://www.cosine-group.com/en/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Cosine Lighting - Customer Case Study — Cosine Lighting partnered with Logo Design NYC (Graphic Design) to solve key challenges. \"Cosine Lighting - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/logo-design-nyc/case-study/cosine-lighting-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies Featuring Cosine Lighting as the Customer — Explore case studies featuring Cosine Lighting as the customer — learn how vendors and partners helped Cosine Lighting solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/cosine-lighting",
+    "pass": 3
+   },
+   {
+    "quote": "COSINE ADDITIVE, INC. ADVANCING LARGE-FORMAT ... - SOLIDWORKS — Case Study Cosine Additive relied on SOLIDWORKS design solutions to develop the AM1, the first large-format 3D printer with a big enough build envelope to fabricate highly functional components like kayaks and aircraft wings.",
+    "url": "https://www.solidworks.com/sites/default/files/solidworks-cosineadditive-casestudy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Cosine | Case Study | Brown Foreman — The results Even amidst the challenges of 2021, the Flex merchandising and auditing team provided 95% UK coverage, visited 5787 stores, merchandised 19,439 cases of product and increased promotional compliance by 4% vs 2020.",
+    "url": "https://www.cosine-group.com/en/case-study/brown-foreman",
+    "pass": 3
+   },
+   {
+    "quote": "Cosine 2026 Company Profile: Valuation, Funding & Investors ...The Cosine Revenue, Funding & Valuation - prospeo.ioCosine - 2026 Company Profile, Team, Funding & Competitors ...Cosine – Company Insights & Financial Strength – 2026Cosine Partners Revenue, Funding & Valuation - prospeo.ioCosine AI - 2026 Company Profile, Funding & Investors | The ...COS – Financials, Industry Trends & Funding Info –",
+    "url": "https://pitchbook.com/profiles/company/510262-03",
+    "pass": 3
+   },
+   {
+    "quote": "The Cosine Revenue, Funding & Valuation - prospeo.io — The Cosine has revenue of $1,539,990, estimated valuation of $5,000,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/the-cosine-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Cosine - 2026 Company Profile, Team, Funding & Competitors ...Cosine – Company Insights & Financial Strength – 2026Cosine Partners Revenue, Funding & Valuation - prospeo.ioCosine AI - 2026 Company Profile, Funding & Investors | The ...COS – Financials, Industry Trends & Funding Info – 2026 — Mar 8, 2026 · Cosine is a seed company based in San Francisco (United States), founded in 2022 by Alistair ",
+    "url": "https://tracxn.com/d/companies/cosine/__w1AjaCo2ZY_5pvU-OZOJvdIqrfs3qZvLzenTWiB3QNU",
+    "pass": 3
+   },
+   {
+    "quote": "Cosine – Company Insights & Financial Strength – 2026 — Discover Cosine's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/cosine",
+    "pass": 3
+   },
+   {
+    "quote": "Cosine Partners Revenue, Funding & Valuation - prospeo.io — Cosine Partners has revenue of $171,110, estimated valuation of $547,552. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/cosine-partners-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/the-cosine-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【PoE 3.29】Scrying Orb + Elder Guardianファーム｜Cosine Jul 29, 2026 · いい感じのファームが見つかったので紹介の記事です。 概要として、今期nameless seerの代替として追加されたScrying Orbを狙いながら、Elder GaurdianマップでDestructive Playを回してElder / Mavenフラグとチゼル、アストロラーベを集めるファームになります。 透視のオーブ アトラス上のマップを透視する ...",
+    "url": "https://note.com/cosine1016/n/n8f5ebbb74ce5",
+    "pass": 3
+   },
+   {
+    "quote": "[PoE 3.30] Viper Strike of Mamba Pathfinder Notes Vol. 4｜Cosine I decided to set my next upgrade goal on Sublime Vision and started farming. However, buying Sublime usually means needing to upgrade most of the surrounding gear as well, so I'd like to earn a bit extra. For farms like this where you enter with specific entry tickets (in this case, Nightmare maps ...",
+    "url": "https://note.com/cosine1016/n/nfc4fadfa6f9e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "【PoE】3.27 DarkPact of Trarthus雑記vol.1｜Cosine Nov 14, 2025 · やっっっっっっと2ndビルドが形になった。 witchのレベリングに慣れていない癖に適当にガイドを見ずに進めたため本当に苦労する羽目になってしまった。 ということでこのビルドの主役はコイツ。DarkPact of Trarthus。 トラーサスのダークパクト このスペルはプレイヤーの周囲の範囲に混沌 ...",
+    "url": "https://note.com/cosine1016/n/nacbfbe884f7a",
+    "pass": 3
+   },
+   {
+    "quote": "【PoE 3.28】Ward Loop Saboteor雑記vol.2（終）｜Cosine Mar 30, 2026 · バカみたいに稼げて面白かったけどビルドの関係上突然死するので正しい選択ではなかった。flask charge siphonが悪い。 まあ突然死を込々にしても十分収支はあったので楽しかった。 なお、日に日に下がっていくカタリストの価格が怖くなってやめました。 ということで、稼いできた金で更新し ...",
+    "url": "https://note.com/cosine1016/n/ndad4db2b3204",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【PoE 3.29】Scrying Orb + Elder Guardianファーム｜Cosine",
+    "url": "https://note.com/cosine1016/n/n8f5ebbb74ce5",
+    "pass": 3
+   },
+   {
+    "quote": "【PoE 3.29】Scrying Orb + Elder Guardianファーム",
+    "url": "https://note.com/cosine1016/n/n8f5ebbb74ce5",
+    "pass": 3
+   },
+   {
+    "quote": "いい感じのファームが見つかったので紹介の記事です。",
+    "url": "https://note.com/cosine1016/n/n8f5ebbb74ce5",
+    "pass": 3
+   },
+   {
+    "quote": "概要として、今期nameless seerの代替として追加された",
+    "url": "https://note.com/cosine1016/n/n8f5ebbb74ce5",
+    "pass": 3
+   },
+   {
+    "quote": "ながら、Elder GaurdianマップでDestructive Playを回して",
+    "url": "https://note.com/cosine1016/n/n8f5ebbb74ce5",
+    "pass": 3
+   },
+   {
+    "quote": "Elder / Mavenフラグとチゼル、アストロラーベ",
+    "url": "https://note.com/cosine1016/n/n8f5ebbb74ce5",
+    "pass": 3
+   },
+   {
+    "quote": "で、アトラスの特定パッシブを取得するとマップ完了時にドロップするようになります。",
+    "url": "https://note.com/cosine1016/n/n8f5ebbb74ce5",
+    "pass": 3
+   },
+   {
+    "quote": "ちなみに初期設定だと光らないのでフィルターを弄っている",
+    "url": "https://note.com/cosine1016/n/n8f5ebbb74ce5",
+    "pass": 3
+   },
+   {
+    "quote": "[PoE 3.30] Viper Strike of Mamba Pathfinder Notes Vol. 4｜Cosine",
+    "url": "https://note.com/cosine1016/n/nfc4fadfa6f9e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[PoE 3.30] Viper Strike of Mamba Pathfinder Notes Vol. 4",
+    "url": "https://note.com/cosine1016/n/nfc4fadfa6f9e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I decided to set my next upgrade goal on Sublime Vision and started farming.",
+    "url": "https://note.com/cosine1016/n/nfc4fadfa6f9e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "However, buying Sublime usually means needing to upgrade most of the surrounding gear as well, so I'd like to earn a bit extra.",
+    "url": "https://note.com/cosine1016/n/nfc4fadfa6f9e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "So, the farm I chose this time was Ziggurat.",
+    "url": "https://note.com/cosine1016/n/nfc4fadfa6f9e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "It's an easy farm where you simply collect invitation fragments for the Uber Red and Blue bosses.",
+    "url": "https://note.com/cosine1016/n/nfc4fadfa6f9e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Anyone who can defeat the bootleg Catarina deep in the map can do it, and it's popular because anyone who does it turns a profit.",
+    "url": "https://note.com/cosine1016/n/nfc4fadfa6f9e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Though I haven't written about it on the blog, I've actually done it",
+    "url": "https://note.com/cosine1016/n/nfc4fadfa6f9e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "【PoE】3.27 DarkPact of Trarthus雑記vol.1｜Cosine",
+    "url": "https://note.com/cosine1016/n/nacbfbe884f7a",
+    "pass": 3
+   },
+   {
+    "quote": "【PoE】3.27 DarkPact of Trarthus雑記vol.1",
+    "url": "https://note.com/cosine1016/n/nacbfbe884f7a",
+    "pass": 3
+   },
+   {
+    "quote": "やっっっっっっと2ndビルドが形になった。",
+    "url": "https://note.com/cosine1016/n/nacbfbe884f7a",
+    "pass": 3
+   },
+   {
+    "quote": "witchのレベリングに慣れていない癖に適当にガイドを見ずに進めたため本当に苦労する羽目になってしまった。",
+    "url": "https://note.com/cosine1016/n/nacbfbe884f7a",
+    "pass": 3
+   },
+   {
+    "quote": "つえええええええ！！！このまま全員爆破して回ろうぜ！！",
+    "url": "https://note.com/cosine1016/n/nacbfbe884f7a",
+    "pass": 3
+   },
+   {
+    "quote": "ビルドの方針だがコイツのスケール上Life Stackingしかない。",
+    "url": "https://note.com/cosine1016/n/nacbfbe884f7a",
+    "pass": 3
+   },
+   {
+    "quote": "ということでLifeをとにかく盛る方法を追加していく。",
+    "url": "https://note.com/cosine1016/n/nacbfbe884f7a",
+    "pass": 3
+   },
+   {
+    "quote": "BloodMagicとLifeMastery。",
+    "url": "https://note.com/cosine1016/n/nacbfbe884f7a",
+    "pass": 3
+   },
+   {
+    "quote": "【PoE 3.28】Ward Loop Saboteor雑記vol.2（終）｜Cosine",
+    "url": "https://note.com/cosine1016/n/ndad4db2b3204",
+    "pass": 3
+   },
+   {
+    "quote": "【PoE 3.28】Ward Loop Saboteor雑記vol.2（終）",
+    "url": "https://note.com/cosine1016/n/ndad4db2b3204",
+    "pass": 3
+   },
+   {
+    "quote": "かなり時間が空いてしまったが続きをやっていくぞ～。",
+    "url": "https://note.com/cosine1016/n/ndad4db2b3204",
+    "pass": 3
+   },
+   {
+    "quote": "時間が空いた原因は主にお金稼ぎが遠かったせい、更新先の装備がどれもこれも高いんじゃ。",
+    "url": "https://note.com/cosine1016/n/ndad4db2b3204",
+    "pass": 3
+   },
+   {
+    "quote": "やってたファームはこちら、カタリストult。",
+    "url": "https://note.com/cosine1016/n/ndad4db2b3204",
+    "pass": 3
+   },
+   {
+    "quote": "バカみたいに稼げて面白かったけどビルドの関係上突然死するので正しい選択ではなかった。flask charge siphonが悪い。",
+    "url": "https://note.com/cosine1016/n/ndad4db2b3204",
+    "pass": 3
+   },
+   {
+    "quote": "まあ突然死を込々にしても十分収支はあったので楽しかった。",
+    "url": "https://note.com/cosine1016/n/ndad4db2b3204",
+    "pass": 3
+   },
+   {
+    "quote": "なお、日に日に下がっていくカタリストの価格が怖くなってやめました。",
+    "url": "https://note.com/cosine1016/n/ndad4db2b3204",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "cosine | (@cosineBV) / X cosine develops and builds optical and in-situ measurement systems for space, air and ground use. Our customers range from small high-tech companies to ESA.",
+    "url": "https://x.com/cosinebv",
+    "pass": 3
+   },
+   {
+    "quote": "Cosine (@cosine1016) / X 0 followers · 0 following. Joined May 2013. See the latest conversations with @cosine1016",
+    "url": "https://x.com/cosine1016",
+    "pass": 3
+   },
+   {
+    "quote": "COSiNE (@COSiNE13) / X Follow PostsPosts RepliesReplies RepostsReposts MediaMedia Pinned COSiNE @COSiNE13 Jun 27, 2019 Parody account",
+    "url": "https://x.com/COSiNE13",
+    "pass": 3
+   },
+   {
+    "quote": "喻闲_环指性倒错派 (@YX_cosine) / X 20+ || = 喻闲_cosine = 黑星白鹰 || 简体中文 || 英语&日语会使用翻译器 || 蜘蛛巢相关全肯定 || ️ =🧂🎒🚬🥄 || 🚫AI || 空白 ...",
+    "url": "https://x.com/YX_cosine",
+    "pass": 3
+   },
+   {
+    "quote": "COSiNE (@COSiNE13) / X 那珂ちゃんだったりするCOSiNEちゃんです ほしいものリスト：https://t.co/UVSVhihi2y つべ：https://t.co/Ja1Nck7XgB… しぶ：https://t.co ...",
+    "url": "https://x.com/COSiNE13",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Cosine - LinkedIn Cosine | 14,407 followers on LinkedIn. Building frontier AI for sovereign environments | Cosine is building frontier model intelligence. Our models have topped benchmarks for two consecutive years ...",
+    "url": "https://www.linkedin.com/company/cosine-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Cosine - LinkedIn Cosine | 102 followers on LinkedIn. Rebuilding high-temperature industrial heat | Spun out of research at Stanford, Cosine is building state-of-the-art electrified chemical reactors to deliver ...",
+    "url": "https://www.linkedin.com/company/cosine-energy",
+    "pass": 3
+   },
+   {
+    "quote": "Cosine | LinkedIn Cosine | 4,092 followers on LinkedIn. INTELLIGENT INSIGHT, BRILLIANT PEOPLE, MAXIMISING SALES Our smart approach to lasting growth We take a joined-up approach to maximising sales, combining your objectives, with hard data and inspired people to deliver creative solutions that drive the best return for you. Data is the key. So we start with what you know.",
+    "url": "https://in.linkedin.com/company/cosine",
+    "pass": 3
+   },
+   {
+    "quote": "cosine solutions - LinkedIn cosine solutions | 1,448 followers on LinkedIn. We make 3E Shiny. | Cosine provides both a range of cost effective, easy to deploy modules for 3E that complement existing 3E platform capabilities, and a team of consulting and support ninjas to help you better leverage the 3E platform. With a proven history in 3E design and deployment and a long association with Thomson ",
+    "url": "https://jm.linkedin.com/company/cosine-solutions/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Cosine Industries Incorporated | Quezon City - FacebookCosine Shop - FacebookFacebook - log in or sign upCosine Additive | Houston TX - Facebookコサイン | Asahikawa-shi Hokkaido - FacebookCOSine Convention | Colorado Springs CO - FacebookCan you spot all 3 COSINE... - Cosine Industries Incorporated ... Cosine Industries Incorporated, Quezon City. 2,552 followers · 17 talking about this · 364 were here",
+    "url": "https://www.facebook.com/CosineIndustries/",
+    "pass": 3
+   },
+   {
+    "quote": "Cosine Shop - FacebookFacebook - log in or sign upCosine Additive | Houston TX - Facebookコサイン | Asahikawa-shi Hokkaido - FacebookCOSine Convention | Colorado Springs CO - FacebookCan you spot all 3 COSINE... - Cosine Industries Incorporated ... Nov 16, 2026 · Cosine Shop. 12,037 followers · 458 talking about this. Co-sayn Shop Bookstore DTI and BIR Registered Authorized Reseller of: Precious Pages",
+    "url": "https://www.facebook.com/cosine.us.ph/",
+    "pass": 3
+   },
+   {
+    "quote": "Cosine Additive | Houston TX - Facebookコサイン | Asahikawa-shi Hokkaido - FacebookCOSine Convention | Colorado Springs CO - FacebookCan you spot all 3 COSINE... - Cosine Industries Incorporated ... Nov 2, 2026 · Cosine Additive, Houston. 441 followers · 77 were here. A 3D printing and additive manufacturing company focused on pairing proprietary materials with our open platform, industrial grade, hig",
+    "url": "https://www.facebook.com/cosineadditive/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://cosine.sh/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cosine.sh/partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cosine.sh/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cosine.sh/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cosine.sh/careers",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.cosine.com/shop.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://item.rakuten.co.jp/depot-netshop/0505010010/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://flymee.jp/brand-shop/cosine/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cosine.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kosecosmeport.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://koseholdings.co.jp/ja/kose/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kose-usa.com/our-brands/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cosine.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://muku-store.com/en/category/brand/cosine",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.cosine.com/shop.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cosjapanstore.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.cosine-group.com/en/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/logo-design-nyc/case-study/cosine-lighting-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/cosine-lighting",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.solidworks.com/sites/default/files/solidworks-cosineadditive-casestudy.pdf",
+    "status": "network_error:ReadTimeout",
+    "method": "pdf"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/510262-03",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/the-cosine-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/cosine/__w1AjaCo2ZY_5pvU-OZOJvdIqrfs3qZvLzenTWiB3QNU",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://compworth.com/company/cosine",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/cosine1016/n/n8f5ebbb74ce5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/cosine1016/n/nfc4fadfa6f9e?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/cosine1016/n/nacbfbe884f7a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/cosine1016/n/ndad4db2b3204",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/cosinebv",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/cosine1016",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/COSiNE13",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/YX_cosine",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/cosine-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/cosine-energy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/cosine",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jm.linkedin.com/company/cosine-solutions/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CosineIndustries/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/cosine.us.ph/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/cosineadditive/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/COSiNE13",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Cosine 日本 導入",
+   "results": [
+    "https://cosine.sh/",
+    "https://www.cosine.com/shop.html",
+    "https://item.rakuten.co.jp/depot-netshop/0505010010/",
+    "https://flymee.jp/brand-shop/cosine/",
+    "https://www.cosine.com/",
+    "https://fukuri-invest.com/blog/cos-2026/",
+    "https://www.nli-research.co.jp/report/detail/id=65715"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cosine 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.cosine.com/",
+    "https://www.kosecosmeport.co.jp/en/",
+    "https://koseholdings.co.jp/ja/kose/",
+    "https://kose-usa.com/our-brands/",
+    "https://www.konoe.co.jp/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cosine Japan",
+   "results": [
+    "https://www.cosine.com/",
+    "https://muku-store.com/en/category/brand/cosine",
+    "https://www.cosine.com/shop.html",
+    "https://www.cosjapanstore.com/",
+    "https://cosine-online.myshopify.com/",
+    "https://store.cosine.com/",
+    "https://www.cos.com/ja-jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cosine manufacturing customer case study",
+   "results": [
+    "https://www.cosine-group.com/en/case-studies",
+    "https://www.casestudies.com/company/logo-design-nyc/case-study/cosine-lighting-customer-case-study",
+    "https://www.casestudies.com/customer/cosine-lighting",
+    "https://www.solidworks.com/sites/default/files/solidworks-cosineadditive-casestudy.pdf",
+    "https://www.cosine-group.com/en/case-study/brown-foreman",
+    "https://www.cosinechips.com/case-study-robotics-servo-drive",
+    "https://www.cosinechips.com/case-studies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cosine white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.samsung.com/us/business/partners/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cosine founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/510262-03",
+    "https://prospeo.io/c/the-cosine-revenue",
+    "https://tracxn.com/d/companies/cosine/__w1AjaCo2ZY_5pvU-OZOJvdIqrfs3qZvLzenTWiB3QNU",
+    "https://compworth.com/company/cosine",
+    "https://prospeo.io/c/cosine-partners-revenue",
+    "https://www.thecompanycheck.com/company/b/cosine-ai/nmkgmi0u44ae08eej",
+    "https://compworth.com/company/cos"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Cosine",
+   "results": [
+    "https://note.com/cosine1016/n/n8f5ebbb74ce5",
+    "https://note.com/cosine1016/n/nfc4fadfa6f9e?hl=en",
+    "https://note.com/cosine1016/n/nacbfbe884f7a",
+    "https://note.com/cosine1016/n/ndad4db2b3204",
+    "https://note.com/cosine1016/n/nd7af822be99a",
+    "https://note.com/nike_tech_life/n/n67459aeeb906?hl=en",
+    "https://note.com/kikaben/n/nc09eb341e943"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Cosine",
+   "results": [
+    "https://x.com/cosinebv",
+    "https://x.com/cosine1016",
+    "https://x.com/COSiNE13",
+    "https://x.com/YX_cosine",
+    "https://x.com/Cosine000/status/2119694525664825377",
+    "https://x.com/cosine1016/status/2123746111479534047",
+    "https://help.x.com/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Cosine",
+   "results": [
+    "https://www.linkedin.com/company/cosine-ai",
+    "https://www.linkedin.com/company/cosine-energy",
+    "https://in.linkedin.com/company/cosine",
+    "https://jm.linkedin.com/company/cosine-solutions/",
+    "https://uk.linkedin.com/in/alistair-pullen-616129226",
+    "https://uk.linkedin.com/in/yangli92",
+    "https://it.linkedin.com/company/cosine-italy"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Cosine",
+   "results": [
+    "https://www.facebook.com/CosineIndustries/",
+    "https://www.facebook.com/cosine.us.ph/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/cosineadditive/",
+    "https://www.facebook.com/cosine1988/",
+    "https://www.facebook.com/COSineConvention/",
+    "https://www.facebook.com/CosineIndustries/posts/can-you-spot-all-3-cosine-products-in-this-puzzle-comment-the-first-one-you-find/1569408478538566/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cosine note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://shachojp.com/p/note/",
+    "https://www.cosine.com/aboutus.html",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/n51b6ea4b0bd6"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cosine X 投稿",
+   "results": [
+    "https://en.wikipedia.org/wiki/Cis_(mathematics)",
+    "https://x.com/COSiNE13",
+    "https://www.pixiv.net/users/44358950",
+    "https://koharu.cosine.ren/ja/categories",
+    "https://x.com/CosterOtoiShozi/status/2127391616109559964",
+    "https://note.com/mgane/n/n1c0d7384c8a0",
+    "https://note.com/sasamoto_akito/n/nba8dbec3772b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部39頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部39頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部39頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部39頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部39頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部39頁・検索12回）"
+ }
+}

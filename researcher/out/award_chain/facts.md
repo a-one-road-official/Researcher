@@ -1,4 +1,4 @@
-# 一都三県 表彰・認定リスト起点の芋づる式リスト（資本金1億円以上・自動車除く）— 事業内容・資本金・設立・株主・取引先（事実のみ・68社）
+# 一都三県 表彰・認定リスト起点の芋づる式リスト（資本金1億円以上・自動車除く）— 事業内容・資本金・設立・株主・取引先（事実のみ・74社）
 
 ## Ashirase
 - 公式URL：https://www.ashirase.com/（given）
@@ -613,6 +613,86 @@ SF内神田ビル６階（https://prtimes.jp/main/html/rd/p/000000001.000080967.
 - 従業員数：記載なし（3回確認済み：公式14頁／PDF・画像0件／外部19頁・検索11回）
 - 売上高：記載なし（3回確認済み：公式14頁／PDF・画像0件／外部19頁・検索11回）
 - 主要取引先：記載なし（3回確認済み：公式14頁／PDF・画像0件／外部19頁・検索11回）
+
+## KH
+- 公式URL：https://www.khneochem.co.jp/（given）
+- 事業内容：各種石油化学製品の研究・製造・販売（https://www.khneochem.co.jp/company/outline/・1回目）
+- 資本金：8,855百万円（2025年12月末現在）（https://www.khneochem.co.jp/company/outline/・1回目）
+- 創業年度：設立：2010年12月8日（前身の協和油化（株）は1966年11月設立）（https://www.khneochem.co.jp/company/outline/・1回目）
+- 創業年度：設立：2010年12月（https://www.wanbishi.co.jp/datasolution/case/dxai-ocr.html・3回目）
+- 従業員数：863名（連結、2025年12月末現在） 組織図を見る（https://www.khneochem.co.jp/company/outline/・1回目）
+- 所在地：〒103-0022 東京都中央区日本橋室町二丁目３番１号 室町古河三井ビルディング　13階 TEL: 03-3510-3550 FAX: 03-3510-3571 地図を見る（https://www.khneochem.co.jp/company/outline/・1回目）
+- 所在地：東京都中央区日本橋室町2-3-1（https://www.wanbishi.co.jp/datasolution/case/dxai-ocr.html・3回目）
+- 売上の柱（何で稼ぐか）：
+  - 「基幹技術であるオキソ反応やエステル、グリコールエーテル製造技術を通して、高品質かつ様々な特性を有するアルコール群や、含酸素系溶剤群を世界の市場に供給しています」（https://www.khneochem.co.jp/company/about/・1回目）
+  - 「国内では、わたしたちにしか製造できない製品があります」（https://www.khneochem.co.jp/company/about/・1回目）
+  - 「世界有数の製造設備を有し、高度な技術力で製品を製造する工場をご紹介します」（https://www.khneochem.co.jp/company/network/・1回目）
+  - 「革新的な技術開発や製品の品質向上に向けた研究拠点をご紹介します」（https://www.khneochem.co.jp/company/network/・1回目）
+  - 「大協和石油化学（株）四日市工場午起製造所完成」（https://www.khneochem.co.jp/company/outline/history/・1回目）
+  - 「協和油化（株）設立（協和発酵工業（株）の化学品製造子会社」（https://www.khneochem.co.jp/company/outline/history/・1回目）
+  - 「日本オキソコール（株）設立（協和発酵工業（株）の化学品製造子会社）千葉・四日市の二工場体制となる」（https://www.khneochem.co.jp/company/outline/history/・1回目）
+  - 「通産大臣表彰（高圧ガス保安表彰：午起製造所）受賞」（https://www.khneochem.co.jp/company/outline/history/・1回目）
+  - 「四日市工場が無災害記録の業種別最長記録を樹立（有機化学工業製品製造業）」（https://www.khneochem.co.jp/company/outline/history/・1回目）
+  - 「四日市工場が業種別無災害最長記録を更新（有機化学工業製品製造業）」（https://www.khneochem.co.jp/company/outline/history/・1回目）
+  - 「不動産の販売、仲介、管理、不動産開発事業、トリートメントサウナSteaaMs.の運営」（https://k-h.co/company/・3回目）
+  - 「ＫＨ株式会社は、人材派遣を中心に企業と働く人をつなぐ総合サービスを提供することを目的として設立いたしました」（https://www.kh-jp.com/company・3回目）
+- 客の産業（導入事例・取引先）：
+  - 「”を企業使命とし、様々な産業分野に特色ある高品質な製品を提供する化学素材メーカーです」（https://www.khneochem.co.jp/company/message/・1回目）
+  - 「また、石油化学メーカーとして、当社は安全を最優先課題とし、工場設備の維持・更新といったハード面での対策と、従業員による安全点検や教育実施といったソフト面からの対応を、引き続き進めてまいります」（https://www.khneochem.co.jp/company/message/・1回目）
+  - 「世界有数の製造設備を有し、高度な技術力で製品を製造する工場をご紹介します」（https://www.khneochem.co.jp/company/network/・1回目）
+  - 「大協和石油化学（株）四日市工場午起製造所完成」（https://www.khneochem.co.jp/company/outline/history/・1回目）
+  - 「日本オキソコール（株）設立（協和発酵工業（株）の化学品製造子会社）千葉・四日市の二工場体制となる」（https://www.khneochem.co.jp/company/outline/history/・1回目）
+  - 「四日市工場 エネルギー管理優良工場として通商産業（現経済産業） 大臣賞受賞」（https://www.khneochem.co.jp/company/outline/history/・1回目）
+  - 「千葉工場ISO9002認証取得」（https://www.khneochem.co.jp/company/outline/history/・1回目）
+  - 「四日市工場ISO9002認証取得」（https://www.khneochem.co.jp/company/outline/history/・1回目）
+  - 「四日市工場、千葉工場ISO14001認証取得」（https://www.khneochem.co.jp/company/outline/history/・1回目）
+  - 「四日市工場が無災害記録の業種別最長記録を樹立（有機化学工業製品製造業）」（https://www.khneochem.co.jp/company/outline/history/・1回目）
+  - 「四日市工場、千葉工場ISO9002の認証を2000年版ISO9001に切り替え」（https://www.khneochem.co.jp/company/outline/history/・1回目）
+  - 「千葉工場が「海の日」海事関係功労者 国土交通大臣表彰受賞」（https://www.khneochem.co.jp/company/outline/history/・1回目）
+- 資本金・株主：
+  - 「当社子会社における個人情報の漏えいまたはそのおそれに関するお知らせ(続報）」（https://www.khneochem.co.jp/・1回目）
+  - 「当社子会社サーバーへの不正アクセスに関するお知らせ」（https://www.khneochem.co.jp/・1回目）
+  - 「株主及び投資家の皆様へ向けて、投資判断に必要な各種情報をご提供しています」（https://www.khneochem.co.jp/・1回目）
+  - 「協和油化（株）設立（協和発酵工業（株）の化学品製造子会社」（https://www.khneochem.co.jp/company/outline/history/・1回目）
+  - 「日本オキソコール（株）設立（協和発酵工業（株）の化学品製造子会社）千葉・四日市の二工場体制となる」（https://www.khneochem.co.jp/company/outline/history/・1回目）
+  - 「私たちは、株主・投資家の皆様との建設的な対話に努め、財務情報・非財務情報を適正に管理し、適時・適切に情報開示を行います」（https://www.khneochem.co.jp/company/philosophy/principles/compliance.html・1回目）
+  - 「株式会社基陽 子会社、製造部門 有限会社安琳は2021年1月18日『ホワイト企業大賞 特別賞』を受賞いたしました」（https://www.kh-kiyo.com/recruit/company/・3回目）
+  - 「当社グループ（当社及び当社の関係会社）は、当社（ＫＨネオケム株式会社）、子会社４社及び関連会社１社（2025年12月31日現在）により構成されており、各種石油化学製品の製造・販売を主たる業務としています」（https://kitaishihon.com/company/4189/business・3回目）
+  - 「黒金化成㈱の子会社として健康食品原料、医薬原料、工業薬品等の販売を行っています」（https://kitaishihon.com/company/4189/business・3回目）
+  - 「※１ 非連結子会社で持分法非適用会社」（https://kitaishihon.com/company/4189/business・3回目）
+  - 「それらの結果、当連結会計年度の当社グループの売上高は1,150億98百万円（前連結会計年度比3.9%減）、営業利益は112億48百万円（同7.8%減）、経常利益は107億93百万円（同10.5%減）、親会社株主に帰属する当期純利益は77億99百万円（同6.7%減）となりました」（https://kitaishihon.com/company/4189/business・3回目）
+  - 「半導体市場において生成AI向けなどの需要好調が続くなか、当社高純度溶剤の販売が増加し、子会社の最先端半導体材料も堅調に推移しました」（https://kitaishihon.com/company/4189/business・3回目）
+- 表彰・認定の記録：
+  - 「四日市工場 エネルギー管理優良工場として通商産業（現経済産業） 大臣賞受賞」（https://www.khneochem.co.jp/company/outline/history/・1回目）
+  - 「通産大臣表彰（高圧ガス保安表彰：午起製造所）受賞」（https://www.khneochem.co.jp/company/outline/history/・1回目）
+  - 「千葉工場が「海の日」海事関係功労者 国土交通大臣表彰受賞」（https://www.khneochem.co.jp/company/outline/history/・1回目）
+  - 「Forbes 30 under 30 ASIA 2021 (アジアを代表する30歳未満の30人) Enterprise Technology 部門受賞」（https://k-h.co/company/・3回目）
+  - 「プレスリリース【4月10日 女性の日】株式会社 基陽 地域初、ミモザ企業認定4年継続」（https://www.kh-kiyo.com/recruit/company/・3回目）
+  - 「ホワイト企業大賞 『 継続賞 』 受賞致しました」（https://www.kh-kiyo.com/recruit/company/・3回目）
+  - 「【スタッフブログ】1月14日にホワイト企業大賞特別賞『命を守り、つなぎ、広げる経営賞』を受賞しました！」（https://www.kh-kiyo.com/recruit/company/・3回目）
+  - 「【受賞】女性用フルハーネス「ノングラプロミネ」がグッドデザイン賞を受賞しました」（https://www.kh-kiyo.com/recruit/company/・3回目）
+  - 「ホワイト企業大賞 特別賞を受賞致しました！」（https://www.kh-kiyo.com/recruit/company/・3回目）
+  - 「【メディア掲載】神戸新聞に『ホワイト企業大賞特別賞受賞』の記事が掲載されました」（https://www.kh-kiyo.com/recruit/company/・3回目）
+  - 「【メディア掲載】日刊建設産業新聞にて『ホワイト企業大賞特別賞受賞』の記事が掲載されました」（https://www.kh-kiyo.com/recruit/company/・3回目）
+  - 「【スタッフブログ】1月17日に『 ホワイト企業 大賞特別賞 助け合い社風賞』を受賞しました！」（https://www.kh-kiyo.com/recruit/company/・3回目）
+- 検索結果の抜粋：
+  - 「会社情報 - KH株式会社 — 会社情報 - KH株式会社 k-h.co https://k-h.co > company」（https://k-h.co/company/・3回目）
+  - 「COMPANY 会社概要 — COMPANY 会社概要 kh-jp.com https://www.kh-jp.com > company」（https://www.kh-jp.com/company・3回目）
+  - 「会社概要 | KH リクルートサイト - 基陽 — 会社概要 | KH リクルートサイト - 基陽 基陽 https://www.kh-kiyo.com > recruit > company」（https://www.kh-kiyo.com/recruit/company/・3回目）
+  - 「会社概要 | 埼玉県八潮市｜一般貨物・軽自動車運送事業の株式 ... — 会社概要 | 埼玉県八潮市｜一般貨物・軽自動車運送事業の株式 ... kh-inc.jp https://kh-inc.jp > company」（https://kh-inc.jp/company/・3回目）
+  - 「会社 案内 - 株式会社KH — 会社 案内 - 株式会社KH 株式会社 K・H http://www.kind-heart.jp > company」（http://www.kind-heart.jp/company・3回目）
+  - 「財務ハイライト | 株主・投資家情報 - KHネオケム株式会社 — 財務ハイライト | 株主・投資家情報 - KHネオケム株式会社 ＫＨネオケム株式会社 http://www.khneochem.co.jp > financial > highlight」（http://www.khneochem.co.jp/ir/financial/highlight/・3回目）
+  - 「KH ネオケム【4189】の 事業内容 - キタイシホン — KH ネオケム【4189】の 事業内容 - キタイシホン キタイシホン https://kitaishihon.com > company > business」（https://kitaishihon.com/company/4189/business・3回目）
+  - 「【 KH ネオケム】[4189]決算発表や業務・財務情報 | 日経電子版 — 【 KH ネオケム】[4189]決算発表や業務・財務情報 | 日経電子版 日本経済新聞 https://www.nikkei.com > nkd > company > kessan」（https://www.nikkei.com/nkd/company/kessan/?scode=4189・3回目）
+  - 「KH ネオケム株式会社（41890）の財務分析 - EDINET DB — KH ネオケム株式会社（41890）の財務分析 - EDINET DB EDINET DB https://edinetdb.jp > 化学」（https://edinetdb.jp/company/E32642・3回目）
+  - 「KH ネオケムの企業情報 - 4189 / プライム / 化学 — KH ネオケムの企業情報 - 4189 / プライム / 化学 バフェット・コード https://www.buffett-code.com > company」（https://www.buffett-code.com/company/4189/・3回目）
+  - 「株式情報 | 株主 ・投資家情報 - KHネオケム株式会社 — 株式情報 | 株主 ・投資家情報 - KHネオケム株式会社 ＫＨネオケム株式会社 http://www.khneochem.co.jp > stock-information > stock」（http://www.khneochem.co.jp/ir/stock-information/stock/・3回目）
+  - 「KH ネオケム<4189>、主要 株主 の異動を発表 ストラテジック ... — KH ネオケム<4189>、主要 株主 の異動を発表 ストラテジック ... マールオンライン https://www.marr.jp > news > entry」（https://www.marr.jp/news/entry/68001・3回目）
+- 売上高：記載なし（3回確認済み：公式12頁／PDF・画像0件／外部27頁・検索11回）
+- 株主：記載なし（3回確認済み：公式12頁／PDF・画像0件／外部27頁・検索11回）
+- 代表者：記載なし（3回確認済み：公式12頁／PDF・画像0件／外部27頁・検索11回）
+- 主要取引先：記載なし（3回確認済み：公式12頁／PDF・画像0件／外部27頁・検索11回）
+- 客は誰か：記載なし（3回確認済み：公式12頁／PDF・画像0件／外部27頁・検索11回）
 
 ## MoriX
 - 公式URL：https://morixjp.com/（given）
@@ -1708,6 +1788,161 @@ NTTエレクトロニクステクノ株式会社
   - 「株式会社 アプティ の求人・企業情報 - Daijob.com — 株式会社 アプティ の求人・企業情報 - Daijob.com Daijob.com https://www.daijob.com > jobs > company」（https://www.daijob.com/jobs/company/8271・3回目）
 - 株主：記載なし（3回確認済み：公式13頁／PDF・画像0件／外部21頁・検索11回）
 
+## アポロ技研
+- 公式URL：https://www.apollo-g.co.jp/（given）
+- 事業内容：■電子機器開発に関する総合的な技術支援/開発
+■プリント基板におけるCAD設計/製造/販売　■オリジナル製品の開発/製造/販売
+【主要取引先】キヤノン・ソニー・パナソニック・エプソン　等（https://www.r-agent.com/company/b8068/・3回目）
+- 資本金：311百万円（https://www.r-agent.com/company/b8068/・3回目）
+- 創業年度：設立：1978年08月02日（https://www.r-agent.com/company/b8068/・3回目）
+- 従業員数：85人（https://www.r-agent.com/company/b8068/・3回目）
+- 所在地：224-0037神奈川県横浜市都筑区茅ケ崎南２－６－２５（https://www.r-agent.com/company/b8068/・3回目）
+- 代表者：荒井　勇輝（https://www.r-agent.com/company/b8068/・3回目）
+- 売上の柱（何で稼ぐか）：
+  - 「仕様作成から回路設計、ソフトウェア設計、機構設計、プリント基板実装設計、 基板製造、部品実装、部品調達、評価まで一貫した電子機器開発を行ないます」（https://www.apollo-g.co.jp/・1回目）
+  - 「基板に合わせて筐体の設計/製造または筐体に合わせて基板の設計/製造が可能です」（https://www.apollo-g.co.jp/case/・1回目）
+  - 「試作品の仕様が決まっていなくても、ご相談いただければ製造可能な提案ができます」（https://www.apollo-g.co.jp/case/・1回目）
+  - 「フレキ、リジットフレキ基板の設計、製造」（https://www.apollo-g.co.jp/case/caseboard/・1回目）
+  - 「「プラスチックフィルム」「ポリイミド」「PET」「液晶ポリマ」の材料を考慮した基板の設計、製造を行うことが可能です」（https://www.apollo-g.co.jp/case/caseboard/・1回目）
+  - 「LED照明用として使用する高反射FPC基板の対応も可能で、リジット基板でいうところのレジストに白色カバーレイフィルム、または白色レジストを使用し製造いたします」（https://www.apollo-g.co.jp/case/caseboard/・1回目）
+  - 「片面～多層FPCに関しては多数の設計～製造実績がありますので、製造1枚からの対応もいたします」（https://www.apollo-g.co.jp/case/caseboard/・1回目）
+  - 「また、リジット基板に実装出来る部品を実装することも出来るため、フレキ基板ではなく、リジットフレキ基板として製造する場合もあります」（https://www.apollo-g.co.jp/case/caseboard/・1回目）
+  - 「弊社はファブレスですので、基板の製造は全て外部に委託をしています」（https://www.apollo-g.co.jp/case/caseboard/・1回目）
+  - 「案件に応じて、製造の可否、納期、コストに合わせて製造メーカーを選定し、最適な提案をすることが可能です」（https://www.apollo-g.co.jp/case/caseboard/・1回目）
+  - 「国内外に、製造ネットワークがありますので、多種多様の対応が可能です」（https://www.apollo-g.co.jp/case/caseboard/・1回目）
+  - 「ビアのインピーダンスを狙った値にコントロールするには、シミュレーション技術を用いて、ビア径やビア配置位置の検討が不可欠でありますが、製造制約を満たしつつ狙いのインピーダンス値に設計するには、基板設計テクニックと製造ノウハウ、そしてシミュレーションの協調設計が重要となってきます」（https://www.apollo-g.co.jp/case/casesim/・1回目）
+- 客は誰か：
+  - 「創業40年の歴史の中で、大手企業から信頼を得てきたアポロ技研株式会社をはじめとする、7社の協業体制からなるフジプリグループ」（https://type.jp/job-company/4147/・3回目）
+- 客の産業（導入事例・取引先）：
+  - 「実績/お客様の声│基板設計・シミュレーション・FPGA設計のアポロ技研」（https://www.apollo-g.co.jp/case/・1回目）
+  - 「脳波計のデジタルフィルタを実装し、FPGA・CPLD・CPUを1チップに統合した医療機器開発」（https://www.apollo-g.co.jp/case/casedevlop/・1回目）
+  - 「上流の仕様提案から担う、医療機器向け制御システム開発（センサ・バルブ・ポンプ制御）」（https://www.apollo-g.co.jp/case/casedevlop/・1回目）
+  - 「低誘導率で、高速伝送が出来るのが特長であり、通信システム、音響システム、医療機器などで使用されています」（https://www.apollo-g.co.jp/case/caseboard/・1回目）
+  - 「案件に応じて、製造の可否、納期、コストに合わせて製造メーカーを選定し、最適な提案をすることが可能です」（https://www.apollo-g.co.jp/case/caseboard/・1回目）
+  - 「国内においては、PCI Express Gen5が普及するまでには、まだ時間がありそうですが、Gen4については多くのメーカーで採用が進んできております」（https://www.apollo-g.co.jp/case/casesim/・1回目）
+  - 「石油化学、食品メーカー、半導体メーカーなどその製造工程で利用される流量計や液面計の開発メーカーです」（https://www.apollo-g.co.jp/case/tokyokeiso/・1回目）
+  - 「当社は流量計の総合メーカーとして、流量計や液面レベル計などの製品をメインに扱っています」（https://www.apollo-g.co.jp/case/tokyokeiso/・1回目）
+  - 「顕微鏡と光検出器について、日本には世界的に有名なメーカーがありますので、私たちでも手に入れられます」（https://www.apollo-g.co.jp/case/hokudai/・1回目）
+  - 「海外の装置メーカーの開発した相関器は十分な性能があるのに、私たちのつくるFPGAのコントローラの性能がまったく足りず、開発は頓挫したのです」（https://www.apollo-g.co.jp/case/hokudai/・1回目）
+  - 「2～3年ほど悩み、光検出器メーカーに相談したところ、FPGAで優れた技術を有す会社があると紹介されました」（https://www.apollo-g.co.jp/case/hokudai/・1回目）
+  - 「こうしたことに悩んでいる研究者がいたら、「FPGAの分野で、こんなによい装置とメーカーがある」とアポロ技研を紹介したいですね」（https://www.apollo-g.co.jp/case/hokudai/・1回目）
+- 資本金・株主：
+  - 「資本金6000万円に増資」（https://www.apollo-g.co.jp/company/・1回目）
+  - 「資本金118,084,000円に増資」（https://www.apollo-g.co.jp/company/・1回目）
+  - 「資本金163,084,000円に増資」（https://www.apollo-g.co.jp/company/・1回目）
+  - 「資本金311,734,000円に増」（https://www.apollo-g.co.jp/company/・1回目）
+  - 「株式会社ユリ電気商会の全株式を取得し完全子会社とする」（https://www.apollo-g.co.jp/company/・1回目）
+  - 「・私たちは、株主への責務を果たします」（https://www.apollo-g.co.jp/company/message/・1回目）
+  - 「大丸エナウィン(株)【東証スタンダード上場】」（https://job.mynavi.jp/28/pc/search/corp80275/outline.html・3回目）
+- 表彰・認定の記録：
+  - 「案件に応じて、製造の可否、納期、コストに合わせて製造メーカーを選定し、最適な提案をすることが可能です」（https://www.apollo-g.co.jp/case/caseboard/・1回目）
+  - 「などの理由で、ビルドアップ基板を選定される場合もあります」（https://www.apollo-g.co.jp/case/caseboard/・1回目）
+  - 「ISO27001認定取得」（https://www.apollo-g.co.jp/company/・1回目）
+  - 「現場を統括する部長候補として顧客の新製品開発に伴う部品選定や電子回路図作成等の実務の担当,組織のマネジメント業務をお任せします」（https://www.r-agent.com/company/b8068/・3回目）
+- 検索結果の抜粋：
+  - 「会社概要 基板設計・シミュレーション・FPGA設計の アポロ技研 — 会社概要 基板設計・シミュレーション・FPGA設計の アポロ技研 アポロ技研 https://www.apollo-g.co.jp > company」（https://www.apollo-g.co.jp/company/・3回目）
+  - 「アポロ技研 - フジプリグループ株式 会社 — アポロ技研 - フジプリグループ株式 会社 フジプリグループ https://recruit.fujiprix.com > apollo」（https://recruit.fujiprix.com/apollo.html・3回目）
+  - 「会社 情報 | アポロ技研 について | 株式 会社アポロ技研 — 会社 情報 | アポロ技研 について | 株式 会社アポロ技研 株式会社アポロ技研 https://www.apollo-eng.co.jp > アポロ技研について」（https://www.apollo-eng.co.jp/company/outline/・3回目）
+  - 「(株) アポロ技研 の 会社概要 | マイナビ2028 — (株) アポロ技研 の 会社概要 | マイナビ2028 マイナビ https://job.mynavi.jp > search > corp80275 > outline」（https://job.mynavi.jp/28/pc/search/corp80275/outline.html・3回目）
+  - 「アポロ技研 株式会社の 会社概要 ・製品情報 - Metoree — アポロ技研 株式会社の 会社概要 ・製品情報 - Metoree Metoree https://metoree.com > 会社一覧」（https://metoree.com/companies/47201/・3回目）
+  - 「(株) アポロ技研 の新卒採用・会社概要 | マイナビ2027 — (株) アポロ技研 の新卒採用・会社概要 | マイナビ2027 マイナビ https://job.mynavi.jp > search > corp80275 > outline」（https://job.mynavi.jp/27/pc/search/corp80275/outline.html・3回目）
+  - 「会社概要  基板設計・シミュレーション・FPGA設計の アポロ技研 — 会社概要  基板設計・シミュレーション・FPGA設計の アポロ技研 アポロ技研 https://www.apollo-g.co.jp > company」（https://www.apollo-g.co.jp/company/・3回目）
+  - 「(株) アポロ技研 の会社概要 | マイナビ2028 — (株) アポロ技研 の会社概要 | マイナビ2028 マイナビ https://job.mynavi.jp > search > corp80275 > outline」（https://job.mynavi.jp/28/pc/search/corp80275/outline.html・3回目）
+  - 「アポロ技研 株式会社の中途採用・転職・求人情報 — アポロ技研 株式会社の中途採用・転職・求人情報 リクルートエージェント https://www.r-agent.com > company」（https://www.r-agent.com/company/b8068/・3回目）
+  - 「アポロ技研 の 新卒採用・就職・企業情報 - 就活会議 — アポロ技研 の 新卒採用・就職・企業情報 - 就活会議 就活会議 https://syukatsu-kaigi.jp > companies」（https://syukatsu-kaigi.jp/companies/52669・3回目）
+  - 「基板設計・シミュレーション・FPGA設計の アポロ技研 — 基板設計・シミュレーション・FPGA設計の アポロ技研 アポロ技研株式会社 https://www.apollo-g.co.jp」（https://www.apollo-g.co.jp/・3回目）
+  - 「会社情報 | アポロ技研 について | 株式 会社 アポロ技研 — 会社情報 | アポロ技研 について | 株式 会社 アポロ技研 株式会社アポロ技研 https://www.apollo-eng.co.jp > アポロ技研について」（https://www.apollo-eng.co.jp/company/outline/・3回目）
+- 売上高：記載なし（3回確認済み：公式14頁／PDF・画像0件／外部11頁・検索11回）
+- 株主：記載なし（3回確認済み：公式14頁／PDF・画像0件／外部11頁・検索11回）
+- 主要取引先：記載なし（3回確認済み：公式14頁／PDF・画像0件／外部11頁・検索11回）
+
+## アマノ
+- 公式URL：https://www.amano.co.jp/（given）
+- 事業内容：企画・設計・製造・販売・施工・メンテナンス 時間情報事業 時間管理機器事業 パーキングシステム事業 環境システム事業 クリーン・ロボットソリューション事業 アウトソーシング事業（ 情報システム 、 駐車場運営受諾 、 清掃受諾 ） 時刻配信・認証サービス事業（https://www.amano.co.jp/corp/outline/・1回目）
+- 資本金：182億3958万円 （2026年3月末現在）（https://www.amano.co.jp/corp/outline/・1回目）
+- 資本金：18,239(百万円) 
+                                            (2026/3現在) 
+                                            日本基準（https://www.nikkei.com/nkd/company/gaiyo/?scode=6436・3回目）
+- 創業年度：創業：1931年 （昭和6年） 11月3日（https://www.amano.co.jp/corp/outline/・1回目）
+- 創業年度：設立：1945年 （昭和20年） 11月22日（https://www.amano.co.jp/corp/outline/・1回目）
+- 創業年度：設立年月日：1945年11月22日（https://www.nikkei.com/nkd/company/gaiyo/?scode=6436・3回目）
+- 従業員数：連結 5,532名／単独 1,945名 （2026年3月末現在）（https://www.amano.co.jp/corp/outline/・1回目）
+- 従業員数：1,945 人（https://www.nikkei.com/nkd/company/gaiyo/?scode=6436・3回目）
+- 売上高：連結 176,467百万円／単独 76,689百万円 （2026年3月期末）（https://www.amano.co.jp/corp/outline/・1回目）
+- 所在地：〒222-8558 神奈川県横浜市港北区大豆戸町275番地 [ 地図を表示 ] 電話：（045）401-1441 （代表） お車でお越しの場合 (595KB) 電車でお越しの場合 (490KB)（https://www.amano.co.jp/corp/outline/・1回目）
+- 所在地：20.9％減（https://www.amano.co.jp/sustainability/goal/・1回目）
+- 所在地：2.1％減（https://www.amano.co.jp/sustainability/goal/・1回目）
+- 代表者：代表取締役会長　津田 博之 （つだ ひろゆき）（https://www.amano.co.jp/corp/outline/・1回目）
+- 代表者：山崎　学（https://www.nikkei.com/nkd/company/gaiyo/?scode=6436・3回目）
+- 売上の柱（何で稼ぐか）：
+  - 「物流効率化とセキュリティ強化を両立する「ASAS（エイサス）」販売開始」（https://www.amano.co.jp/・1回目）
+  - 「「AI×勤怠管理」新勤怠管理システム紹介 ×「特別講演」労働問題の裁判では何が行われるのか」（https://www.amano.co.jp/・1回目）
+  - 「キャッシュレス専用精算機・GT-4200 販売開始」（https://www.amano.co.jp/・1回目）
+  - 「ナンバープレート認識入退管理システム 販売開始」（https://www.amano.co.jp/・1回目）
+  - 「駐車場・駐輪場機器やクラウドサービスの提供から駐車場の管理運営まで請け負い、車と人の快適な街づくりを目指しています」（https://www.amano.co.jp/・1回目）
+  - 「企画・設計・製造・販売・施工・メンテナンス」（https://www.amano.co.jp/corp/outline/・1回目）
+  - 「創業者天野修一が、日本で初めての時刻記録機（タイムレコーダー）の製造を目的として、東京都大田区南六郷の地に「天野製作所」を創立」（https://www.amano.co.jp/corp/history/・1回目）
+  - 「「横浜機器株式会社」を設立し、タイムレコーダーの製造を再開」（https://www.amano.co.jp/corp/history/・1回目）
+  - 「駐車券発行機「パーキングマスター」販売開始（パーキング事業のはじまり）」（https://www.amano.co.jp/corp/history/・1回目）
+  - 「西独HAKO WERKE社と清掃機器販売において業務提携」（https://www.amano.co.jp/corp/history/・1回目）
+  - 「マイクローダー「MRシリーズ」、給与計算・労務管理専用マルチコンピュータ「ARECOM 3000」の製造・販売開始」（https://www.amano.co.jp/corp/history/・1回目）
+  - 「「A.A.M.」（生産拠点）と「A.A.I.」（販売拠点）を統合し、「AMANO ELECTRONICS OF AMERICA, INC. (A.E.A.)」設立」（https://www.amano.co.jp/corp/history/・1回目）
+- 客の産業（導入事例・取引先）：
+  - 「物流効率化とセキュリティ強化を両立する「ASAS（エイサス）」販売開始」（https://www.amano.co.jp/・1回目）
+  - 「7月17日開催 「病院・老健施設向けロボット活用WEBセミナー」のお知らせ」（https://www.amano.co.jp/・1回目）
+  - 「アジア・シームレス物流フォーラム2025 出展のお知らせ」（https://www.amano.co.jp/・1回目）
+  - 「アジア・シームレス物流フォーラム2024 出展のお知らせ」（https://www.amano.co.jp/・1回目）
+  - 「新しい健康経営Rの普及と健康保険組合の健全化を目指す「健康経営アライアンス」に参画しました」（https://www.amano.co.jp/・1回目）
+  - 「工場で発生する粉塵を捕集する集塵機やミストコレクターなど提供し、働く現場のきれいな環境・空気を追求し続けています」（https://www.amano.co.jp/・1回目）
+  - 「（細江工場を分離独立、生産委託）公害事業部発足」（https://www.amano.co.jp/corp/history/・1回目）
+  - 「アマノ本館ビル建設（創業50周年記念事業）」（https://www.amano.co.jp/corp/history/・1回目）
+  - 「「AMANO ELECTRONICS EUROPE N.V. (A.E.E.)」建設（ベルギー・リンバーグ州）」（https://www.amano.co.jp/corp/history/・1回目）
+  - 「強酸性電解水生成装置「FW-1000M」が医療用具として承認」（https://www.amano.co.jp/corp/history/・1回目）
+  - 「ACIのオハイオ工場がISO9001認証取得」（https://www.amano.co.jp/corp/history/・1回目）
+  - 「エネルギー消費原単位を前年度より1% 以上削減（改正省エネ法） （アマノ単体）」（https://www.amano.co.jp/sustainability/goal/・1回目）
+- 資本金・株主：
+  - 「第110回定時株主総会開催のご報告」（https://www.amano.co.jp/・1回目）
+  - 「第110回定時株主総会招集ご通知」（https://www.amano.co.jp/・1回目）
+  - 「株主還元方針の変更および剰余金の配当に関するお知らせ」（https://www.amano.co.jp/・1回目）
+  - 「第109回定時株主総会開催のご報告」（https://www.amano.co.jp/・1回目）
+  - 「第109回定時株主総会招集ご通知」（https://www.amano.co.jp/・1回目）
+  - 「第108回定時株主総会開催のご報告」（https://www.amano.co.jp/・1回目）
+  - 「第108回定時株主総会招集ご通知」（https://www.amano.co.jp/・1回目）
+  - 「アマノ、韓国子会社が駐車管制ソリューションを提供する企業を買収」（https://www.amano.co.jp/・1回目）
+  - 「第107回定時株主総会開催のご報告」（https://www.amano.co.jp/・1回目）
+  - 「第107回定時株主総会招集ご通知」（https://www.amano.co.jp/・1回目）
+  - 「米国デラウェア州に子会社株式保有を目的とした持株会社アマノインターナショナル USA Inc.を設立」（https://www.amano.co.jp/corp/history/・1回目）
+  - 「「株式会社武蔵電機製作所」の株式を取得（連結子会社化）」（https://www.amano.co.jp/corp/history/・1回目）
+- 表彰・認定の記録：
+  - 「「健康経営優良法人2024（大規模法人部門（ホワイト５００））」に２年連続で認定」（https://www.amano.co.jp/・1回目）
+  - 「「健康経営優良法人2023（大規模法人部門（ホワイト５００））」に認定」（https://www.amano.co.jp/・1回目）
+  - 「『タイムスタンプの総務大臣による認定制度』アマノ株式会社が制度施行後初の認定を取得しました」（https://www.amano.co.jp/・1回目）
+  - 「品質優秀の国際的栄誉賞ゴールドマーキュリー賞を受賞（ユーゴスラビア）」（https://www.amano.co.jp/corp/history/・1回目）
+  - 「8月：細江事業所ISO14001-1996 認証取得（認定機関：UKAS及びJAB）」（https://www.amano.co.jp/sustainability/environment/history/・1回目）
+  - 「1月：津久井事業所ISO14001-1996 認証取得（認定機関：UKAS及びJAB）」（https://www.amano.co.jp/sustainability/environment/history/・1回目）
+  - 「8月：細江事業所ISO14001:2004 認証取得・更新（認定機関：UKAS及びJAB）」（https://www.amano.co.jp/sustainability/environment/history/・1回目）
+  - 「1月：津久井事業所ISO14001：2004認証取得・更新（認定機関：UKAS及びJAB）」（https://www.amano.co.jp/sustainability/environment/history/・1回目）
+  - 「3月：厚生労働省より｢快適職場推進事業場｣認定を受ける（細江事業所）」（https://www.amano.co.jp/sustainability/environment/history/・1回目）
+  - 「4月：都田事業所及び（株）環境衛生研究所、ISO14001：2004認証を同時取得（認定機関：UKAS及びJAB）」（https://www.amano.co.jp/sustainability/environment/history/・1回目）
+  - 「6月：神奈川県県央地域県政センターより公害防止活動と環境保全推進活動が評価され表彰受賞（津久井事業所）」（https://www.amano.co.jp/sustainability/environment/history/・1回目）
+  - 「7月：“ゼオライト濃縮プラズマ触媒酸化式ＶＯＣ装置”が第36回優秀環境装置表彰で「（社）日本産業機械工業会会長賞」を受賞」（https://www.amano.co.jp/sustainability/environment/history/・1回目）
+- 検索結果の抜粋：
+  - 「会社概要 | アマノ について | アマノ 株式会社 — 会社概要 | アマノ について | アマノ 株式会社 アマノ株式会社 https://www.amano.co.jp > アマノについて」（https://www.amano.co.jp/corp/outline/・3回目）
+  - 「企業案内 Company Profile - 株式会社アマノ — 企業案内 Company Profile - 株式会社アマノ amano-ltd.co.jp https://www.amano-ltd.co.jp > 企業情報」（https://www.amano-ltd.co.jp/about/company/・3回目）
+  - 「【 アマノ 】[6436]企業 概要 社員数や役員報酬・ 資本金 | 日経 ... — 【 アマノ 】[6436]企業 概要 社員数や役員報酬・ 資本金 | 日経 ... 日本経済新聞 https://www.nikkei.com > nkd > company > gaiyo」（https://www.nikkei.com/nkd/company/gaiyo/?scode=6436・3回目）
+  - 「アマノ (株)（東証プライム上場）の 会社概要 | マイナビ2028 — アマノ (株)（東証プライム上場）の 会社概要 | マイナビ2028 マイナビ https://job.mynavi.jp > search > corp222557 > outline」（https://job.mynavi.jp/28/pc/search/corp222557/outline.html・3回目）
+  - 「概要 | 会社概要 | 株式会社 アマノ の入浴機器（特殊入浴装置 ... — 概要 | 会社概要 | 株式会社 アマノ の入浴機器（特殊入浴装置 ... amano-grp.co.jp https://www.amano-grp.co.jp > company > profile」（https://www.amano-grp.co.jp/company/profile/・3回目）
+  - 「業績ハイライト | 株主・投資家の皆様へ | アマノ 株式会社 — 業績ハイライト | 株主・投資家の皆様へ | アマノ 株式会社 アマノ株式会社 https://www.amano.co.jp > financial > highlight」（https://www.amano.co.jp/ir/financial/highlight/・3回目）
+  - 「業績予想 | 株主・投資家の皆様へ | アマノ 株式会社 — 業績予想 | 株主・投資家の皆様へ | アマノ 株式会社 アマノ株式会社 https://www.amano.co.jp > financial > forecast」（https://www.amano.co.jp/ir/financial/forecast/・3回目）
+  - 「【 アマノ 】[6436]決算発表や業務・財務情報 | 日経電子版 — 【 アマノ 】[6436]決算発表や業務・財務情報 | 日経電子版 日本経済新聞 https://www.nikkei.com > nkd > company > kessan」（https://www.nikkei.com/nkd/company/kessan/?scode=6436・3回目）
+  - 「事業 別セグメント情報 | 株主・投資家の皆様へ | アマノ 株式会社 — 事業 別セグメント情報 | 株主・投資家の皆様へ | アマノ 株式会社 アマノ株式会社 https://www.amano.co.jp > financial > business_segment」（https://www.amano.co.jp/ir/financial/business_segment/・3回目）
+  - 「株主 ・投資家の皆様へ | アマノ 株式会社 — 株主 ・投資家の皆様へ | アマノ 株式会社 アマノ株式会社 https://www.amano.co.jp > ...」（https://www.amano.co.jp/ir/・3回目）
+  - 「株式状況 | 株主 ・投資家の皆様へ | アマノ 株式会社 — 株式状況 | 株主 ・投資家の皆様へ | アマノ 株式会社 アマノ株式会社 https://www.amano.co.jp > stock > holders」（https://www.amano.co.jp/ir/stock/holders/・3回目）
+  - 「トップメッセージ | 株主 ・投資家の皆様へ | アマノ 株式会社 — トップメッセージ | 株主 ・投資家の皆様へ | アマノ 株式会社 アマノ株式会社 https://www.amano.co.jp > managementpolicy > message」（https://www.amano.co.jp/ir/managementpolicy/message/・3回目）
+- 株主：記載なし（3回確認済み：公式8頁／PDF・画像1件／外部21頁・検索11回）
+- 主要取引先：記載なし（3回確認済み：公式8頁／PDF・画像1件／外部21頁・検索11回）
+- 客は誰か：記載なし（3回確認済み：公式8頁／PDF・画像1件／外部21頁・検索11回）
+
 ## アルカディアソフト開発
 - 公式URL：https://www.arcadia-soft.co.jp/（given）
 - 事業内容：１.貿易システム　"HarborWrite ® " の開発・販売・保守 ２.在庫管理システムの開発・販売・保守 ３.販売管理システムの開発・販売・保守 ４.自社パッケージソフトウェアのクラウドサービス ５.システムの受託開発 ６.海外オフショア開発の受託 ７.海外日系企業向けシステム開発及びサポート ８.その他全各号に付帯する一切の業務（https://www.arcadia-soft.co.jp/about/・1回目）
@@ -1786,6 +2021,80 @@ NTTエレクトロニクステクノ株式会社
   - 「株式 会社 アルカディアソフト開発 | キャリアマップ — 株式 会社 アルカディアソフト開発 | キャリアマップ Careermap https://www.careermap.jp > corporations」（https://www.careermap.jp/corporations/24352・3回目）
   - 「株式 会社 アルカディアソフト開発 （東京都）の会社概要・役員 — 株式 会社 アルカディアソフト開発 （東京都）の会社概要・役員 Compalyze https://compalyze.co.jp > 企業検索 > パッケージソフトウェア」（https://compalyze.co.jp/company/6010001010322・3回目）
 - 主要取引先：記載なし（3回確認済み：公式7頁／PDF・画像2件／外部12頁・検索11回）
+
+## アルファフォルム
+- 公式URL：https://www.kk-alpha.com/（given）
+- 事業内容：キー＆ロックを中心とした自動車部品・住宅製品・コインロッカー製品の開発・製造・販売およびサービス・リース・オペレーション（https://www.kk-alpha.com/cp/about/・1回目）
+- 事業内容：生産（https://www.kk-alpha.com/cp/about/office.html・1回目）
+- 事業内容：販売（https://www.kk-alpha.com/cp/about/office.html・1回目）
+- 資本金：2,760百万円（https://www.kk-alpha.com/cp/about/・1回目）
+- 創業年度：創業：1923年4月（https://www.kk-alpha.com/cp/about/・1回目）
+- 従業員数：単体 403名　連結 4,069名 （2026年3月31日現在）（https://www.kk-alpha.com/cp/about/・1回目）
+- 売上高：72,699百万円（2026年3月期）（https://www.kk-alpha.com/cp/about/・1回目）
+- 所在地：〒236-0004 神奈川県横浜市金沢区福浦1-6-8 TEL　045-787-8400 ◆住宅・産業用ロック　営業窓口 TEL　045-787-8431 ◆住宅・産業用ロック アフターサービスコールセンター TEL　045-787-7422 住宅の電気錠について お問合せはこちら 各種お問合せはこちら 本社への地図 (103KB) Google Map で地図を見る（https://www.kk-alpha.com/cp/about/・1回目）
+- 売上の柱（何で稼ぐか）：
+  - 「キー＆ロックを中心とした自動車部品・住宅製品・コインロッカー製品の開発・製造・販売およびサービス・リース・オペレーション」（https://www.kk-alpha.com/cp/about/・1回目）
+  - 「事業所紹介｜会社概要｜企業情報｜株式会社アルファ」（https://www.kk-alpha.com/cp/about/office.html・1回目）
+  - 「創業、建築金物およびシリンダー錠の製造販売を開始」（https://www.kk-alpha.com/cp/history.html・1回目）
+  - 「日産自動車株式会社、トヨタ自動車工業株式会社向けの自動車キーセットの製造を開始」（https://www.kk-alpha.com/cp/history.html・1回目）
+  - 「米国フレキシブル社と技術提携し、コインロッカーの製造・販売を開始」（https://www.kk-alpha.com/cp/history.html・1回目）
+  - 「キーレス玄関錠「デジタロック」の製造・販売を開始」（https://www.kk-alpha.com/cp/history.html・1回目）
+  - 「宅配ボックスの製造・販売を開始 グッドデザイン賞（通産省）を受賞」（https://www.kk-alpha.com/cp/history.html・1回目）
+  - 「ピッキング防止性能の高い住宅用取替錠（FBロック）の製造・販売を開始」（https://www.kk-alpha.com/cp/history.html・1回目）
+  - 「指静脈認証式「フリーボックス」の製造・販売を開始」（https://www.kk-alpha.com/cp/history.html・1回目）
+  - 「新型「フリーボックスFBSシリーズ」の製造・販売を開始」（https://www.kk-alpha.com/cp/history.html・1回目）
+  - 「YKK AP株式会社との共同開発で良品廉価な電気錠「スマートコントロールキー」の製造・販売を開始」（https://www.kk-alpha.com/cp/history.html・1回目）
+  - 「交通系ICカード専用ロッカー「AELシリーズ」の製造・販売を開始」（https://www.kk-alpha.com/cp/history.html・1回目）
+- 客の産業（導入事例・取引先）：
+  - 「横浜市金沢区に自動車用キーセット専門工場として横浜工場を建設」（https://www.kk-alpha.com/cp/history.html・1回目）
+  - 「山梨工場を山梨県中巨摩郡甲西町（現 南アルプス市）に移転」（https://www.kk-alpha.com/cp/history.html・1回目）
+  - 「九州工場を分社化し、九州アルファ株式会社を設立」（https://www.kk-alpha.com/cp/history.html・1回目）
+  - 「メキシコ・ケレタロ州にALPHA HI-LEX, S.A. DE C.V. （ALPHA QERETARO, S.A. DE C.V.）の新工場を建設」（https://www.kk-alpha.com/cp/history.html・1回目）
+  - 「山梨県南アルプス市に太陽光発電設備を建設、売電を開始」（https://www.kk-alpha.com/cp/history.html・1回目）
+  - 「群馬工場敷地内に太陽光発電設備を建設、売電を開始」（https://www.kk-alpha.com/cp/history.html・1回目）
+  - 「ALPHA (GUANGZHO) AUTOMOTIVE PARTS CO., LTD.で第二成型工場の稼働開始」（https://www.kk-alpha.com/cp/history.html・1回目）
+  - 「ALPHA HOUSING HARDWARE (THAILAND) CO., LTD.にて太陽光発電設備を建設、発電を開始」（https://www.kk-alpha.com/cp/history.html・1回目）
+  - 「ALPHA ADVANCED AUTOMOTIVE PARTS CO., LTD.にて太陽光発電設備を建設、発電を開始」（https://www.kk-alpha.com/cp/history.html・1回目）
+  - 「当社は、社員に対する教育啓蒙活動を実施するほか、個人情報を取り扱う部門ごとに管理責任者を置き、個人情報の適切な管理に努めます」（https://www.kk-alpha.com/cp/about_kojin.html・1回目）
+  - 「神戸工場：神戸市東灘区住吉浜町17」（https://www.seibu-recycle.co.jp/company/・3回目）
+  - 「南港工場：大阪市住之江区南港南1-1-175」（https://www.seibu-recycle.co.jp/company/・3回目）
+- 資本金・株主：
+  - 「フランス及びスロバキアの自動車用内外装塗装部品製造会社を子会社化」（https://www.kk-alpha.com/cp/history.html・1回目）
+  - 「フランスにおいて欧州事業開拓活動（戦略立案、営業・マーケティング、技術等に関する業務支援）を手掛けるAlpha France SAS（出資比率100％）を設立」（https://www.kk-alpha.com/cp/history.html・1回目）
+  - 「また、当社は、お客様からご提供いただいた個人情報の取扱いを当社の子会社または外部委託先に委託する場合があります」（https://www.kk-alpha.com/cp/about_kojin.html・1回目）
+  - 「当社は、お客様からご提供いただいた個人情報を、個人情報の保護に関する法律（平成十五年法律第五十七号）等の法令において定める正当な理由があるときを除き、利用目的の達成のために個人情報を取り扱う必要がある当社の子会社、業務の委託先および提携先以外の第三者には、お客様の承諾なく、提供いたしません」（https://www.kk-alpha.com/cp/about_kojin.html・1回目）
+  - 「なお、子会社および提携先と共同利用する場合には、共同利用者の範囲、利用項目、利用目的等をあらかじめお客様にご連絡するか、ホームページ等で公表いたします」（https://www.kk-alpha.com/cp/about_kojin.html・1回目）
+  - 「阪和興業株式会社（100％出資）」（https://www.seibu-recycle.co.jp/company/・3回目）
+  - 「・新エネルギー(RPF)の製造・販売（東証一部上場・阪和興業株式会社のグループ企業）」（https://dorapita.com/%E6%8E%B2%E8%BC%89%E4%BC%81%E6%A5%AD/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%95%E3%82%A9%E3%83%AB%E3%83%A0・3回目）
+  - 「上場グループで長く働く安定職◎経験活かして安定収入を★」（https://dorapita.com/%E6%8E%B2%E8%BC%89%E4%BC%81%E6%A5%AD/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%95%E3%82%A9%E3%83%AB%E3%83%A0・3回目）
+- 表彰・認定の記録：
+  - 「フリーボックス（多目的保管ボックス）でグッドデザイン賞（通産省）を受賞」（https://www.kk-alpha.com/cp/history.html・1回目）
+  - 「宅配ボックスの製造・販売を開始 グッドデザイン賞（通産省）を受賞」（https://www.kk-alpha.com/cp/history.html・1回目）
+  - 「赤外線式バックドアセンサーが日産グローバルイノベーション賞を受賞」（https://www.kk-alpha.com/cp/history.html・1回目）
+  - 「委託にあたっては、個人情報を適切に取り扱っている委託先を選定し、委託先で適切な管理ができるような事項を取り決め、お客様の個人情報保護に努めます」（https://www.kk-alpha.com/cp/about_kojin.html・1回目）
+  - 「西部サービス（株）神戸市処分、収集･運搬優良認定取得」（https://www.seibu-recycle.co.jp/company/・3回目）
+  - 「西部サービス（株）大阪府収集･運搬優良認定取得」（https://www.seibu-recycle.co.jp/company/・3回目）
+  - 「（有）アルファフォルム エコアクション21認定取得」（https://www.seibu-recycle.co.jp/company/・3回目）
+  - 「西部サービス（株） エコアクション21認定取得」（https://www.seibu-recycle.co.jp/company/・3回目）
+  - 「西部サービス（株）大阪市収集･運搬優良認定取得」（https://www.seibu-recycle.co.jp/company/・3回目）
+  - 「（有）アルファフォルム大阪市処分優良認定取得」（https://www.seibu-recycle.co.jp/company/・3回目）
+  - 「西部サービス（株）神戸工場 「ひょうご仕事と生活の調和推進企業」の認定取得」（https://www.seibu-recycle.co.jp/company/・3回目）
+  - 「平成23年4月1日より運用が開始され、都道府県・政令市が審査を行い、通常の許可基準よりも厳しい基準をクリアした 優良な産廃処理業者に与えられる優良産廃処理業者認定に必要な情報を公開しております」（https://www.seibu-recycle.co.jp/company/・3回目）
+- 検索結果の抜粋：
+  - 「有限 会社アルファフォルム の企業情報 - ドラピタ — 有限 会社アルファフォルム の企業情報 - ドラピタ ドラピタ https://dorapita.com > 大阪府 > 有限会社アルファフォルム」（https://dorapita.com/%E6%8E%B2%E8%BC%89%E4%BC%81%E6%A5%AD/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%95%E3%82%A9%E3%83%AB%E3%83%A0・3回目）
+  - 「有限会社 アルファフォルム （大阪府）の 会社概要 ・役員 — 有限会社 アルファフォルム （大阪府）の 会社概要 ・役員 Compalyze https://compalyze.co.jp > ... > 廃棄物処理・リサイクル」（https://compalyze.co.jp/company/4120002046711・3回目）
+  - 「有限 会社アルファフォルム の求人・中途採用情報 - doda — 有限 会社アルファフォルム の求人・中途採用情報 - doda doda https://doda.jp > CompanyJobs > j_id__10033659815」（https://doda.jp/DodaFront/View/CompanyJobs/j_id__10033659815/・3回目）
+  - 「有限会社 アルファフォルム の求人・中途採用情報 - doda — 有限会社 アルファフォルム の求人・中途採用情報 - doda doda https://doda.jp > CompanyJobs > j_id__10033659815」（https://doda.jp/DodaFront/View/CompanyJobs/j_id__10033659815/・3回目）
+  - 「有限会社 アルファフォルム の企業情報 - ドラピタ — 有限会社 アルファフォルム の企業情報 - ドラピタ ドラピタ https://dorapita.com > 大阪府 > 有限会社アルファフォルム」（https://dorapita.com/%E6%8E%B2%E8%BC%89%E4%BC%81%E6%A5%AD/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%95%E3%82%A9%E3%83%AB%E3%83%A0・3回目）
+  - 「有限会社 アルファフォルム （大阪府）の会社概要・役員 — 有限会社 アルファフォルム （大阪府）の会社概要・役員 Compalyze https://compalyze.co.jp > ... > 廃棄物処理・リサイクル」（https://compalyze.co.jp/company/4120002046711・3回目）
+  - 「製造職 【(有) アルファフォルム 南港工場】 - エンゲージ — 製造職 【(有) アルファフォルム 南港工場】 - エンゲージ エンゲージ https://en-gage.net > user > search > desc」（https://en-gage.net/user/search/desc/394918/・3回目）
+  - 「西部サービス アルファフォルム - Facebook — 西部サービス アルファフォルム - Facebook Facebook https://www.facebook.com > 西部サービス-アルファフォ...」（https://www.facebook.com/p/%E8%A5%BF%E9%83%A8%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9-%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%95%E3%82%A9%E3%83%AB%E3%83%A0-100066822819594/・3回目）
+  - 「先日、弊社系列工場の アルファフォルム 従業員の懇親会が開催 ... — 先日、弊社系列工場の アルファフォルム 従業員の懇親会が開催 ... Instagram https://www.instagram.com > ...」（https://www.instagram.com/p/C8_B4b6SbpW/・3回目）
+  - 「西部サービス アルファフォルム - YouTube — 西部サービス アルファフォルム - YouTube YouTube https://www.youtube.com > channel」（https://www.youtube.com/channel/UCgu9FsZVuIKRMDAtPCf_AXQ・3回目）
+- 株主：記載なし（3回確認済み：公式8頁／PDF・画像2件／外部19頁・検索11回）
+- 代表者：記載なし（3回確認済み：公式8頁／PDF・画像2件／外部19頁・検索11回）
+- 主要取引先：記載なし（3回確認済み：公式8頁／PDF・画像2件／外部19頁・検索11回）
+- 客は誰か：記載なし（3回確認済み：公式8頁／PDF・画像2件／外部19頁・検索11回）
 
 ## インターワイヤード
 - 公式URL：https://www.interwired.co.jp/（given）
@@ -3901,6 +4210,92 @@ NTTエレクトロニクステクノ株式会社
   - 「ヨシモトポール株式 会社（東京都）の会社概要・役員 — ヨシモトポール株式 会社（東京都）の会社概要・役員 Compalyze https://compalyze.co.jp > 企業検索 > 鉄鋼・金属」（https://compalyze.co.jp/company/9010001031753・3回目）
 - 客は誰か：記載なし（3回確認済み：公式13頁／PDF・画像1件／外部26頁・検索11回）
 
+## 三共製作所
+- 公式URL：https://sankyo-seisakusho.co.jp/（given）
+- 事業内容：自動化技術サービスメーカー （カムをコア技術とした自動化機器メーカーとして お客様が使い易い商品を幅広く品揃えする機械要素メーカーを目指しています） 自動化、省力化機器 FA向け精密位置決め機器 工作機械用精密位置決め機器 プレス周辺機器 （材料送り装置・リコイラー・ループコントローラー・金型転積装置・スクラップカッター等） 溶接ロボット用ポジショナー 各種自働機（https://sankyo-seisakusho.co.jp/company/outline/・1回目）
+- 事業内容：◆生産設備向け各種自動化装置の開発・製造・販売 ◆産業用各種自動機械の開発・製造・販売 ◆自動車業界向け加工設備機器の開発・製造・販売 ◆工作機械用搭載機器の開発・製造・販売（https://sankyorecruit.com/company/topmessage/・3回目）
+- 資本金：7,670百万円（https://sankyo-seisakusho.co.jp/company/outline/・1回目）
+- 創業年度：創業：昭和13年（https://sankyo-seisakusho.co.jp/company/outline/・1回目）
+- 創業年度：会社設立：昭和26年5月（https://sankyo-seisakusho.co.jp/company/outline/・1回目）
+- 創業年度：設立：1951年5月1日（https://sankyorecruit.com/company/topmessage/・3回目）
+- 従業員数：650名（国内355名、海外295名）（https://sankyo-seisakusho.co.jp/company/outline/・1回目）
+- 従業員数：765名（国内396名、海外369名）（https://sankyorecruit.com/company/topmessage/・3回目）
+- 所在地：〒114-8538 東京都北区田端新町3-37-3 TEL :（03）3800-3305（代表） FAX :（03）3800-3378 Google Mapsで見る（https://sankyo-seisakusho.co.jp/company/outline/・1回目）
+- 所在地：本社　〒114-8538 東京都北区田端新町3-37-3（https://sankyorecruit.com/company/topmessage/・3回目）
+- 代表者：代表取締役 会長兼社長　小川 廣海（https://sankyo-seisakusho.co.jp/company/outline/・1回目）
+- 代表者：代表取締役 会長兼社長　小川 廣海（https://sankyorecruit.com/company/topmessage/・3回目）
+- 売上の柱（何で稼ぐか）：
+  - 「社会貢献活動のポリシーと活動についてご紹介します」（https://sankyo-seisakusho.co.jp/・1回目）
+  - 「代表取締役 会長兼社長の小川 廣海より皆様へのメッセージをご紹介します」（https://sankyo-seisakusho.co.jp/company/・1回目）
+  - 「カム技術で人類の夢をカタチにする三共製作所のビジョンをご紹介します」（https://sankyo-seisakusho.co.jp/company/・1回目）
+  - 「設立年、資本金、事業内容、所在地などはこちらからご確認ください」（https://sankyo-seisakusho.co.jp/company/・1回目）
+  - 「前身である小川製作所の設立から現在までの軌跡をご紹介します」（https://sankyo-seisakusho.co.jp/company/・1回目）
+  - 「キャタピラー部品の製造を目的に、前身の小川製作所を創業」（https://sankyo-seisakusho.co.jp/company/history/・1回目）
+  - 「自動車部品、家庭用電気部品の製造を開始」（https://sankyo-seisakusho.co.jp/company/history/・1回目）
+  - 「（自社製造したカム加工機に関する特許を出願）」（https://sankyo-seisakusho.co.jp/company/history/・1回目）
+  - 「出力がシャフトタイプのベースモデル、Dシリーズの販売を開始」（https://sankyo-seisakusho.co.jp/company/history/・1回目）
+  - 「韓国、台湾に販売・サービス拠点を設置」（https://sankyo-seisakusho.co.jp/company/history/・1回目）
+  - 「グローバル体制 | 販売・サービス拠点 | 三共製作所」（https://sankyo-seisakusho.co.jp/global/sales_service/・1回目）
+  - 「製造業を取り巻く環境が急速に変化する中、当社は従来の「機器メーカー」の枠を超え、研究開発と価値創造を軸とした「開発型企業」へと進化しています」（https://sankyo-seisakusho.co.jp/company/message/・1回目）
+- 客は誰か：
+  - 「◆自動車業界向け加工設備機器の開発・製造・販売」（https://sankyorecruit.com/company/topmessage/・3回目）
+  - 「3．自動車業界向け加工設備機器」（https://job.mynavi.jp/27/pc/search/corp245363/outline.html・3回目）
+  - 「経済産業省「はばたく中小企業300社」に選ばれる」（http://www.sankyo-mfg.co.jp/aboutus/・3回目）
+- 客の産業（導入事例・取引先）：
+  - 「（カムをコア技術とした自動化機器メーカーとして」（https://sankyo-seisakusho.co.jp/company/outline/・1回目）
+  - 「お客様が使い易い商品を幅広く品揃えする機械要素メーカーを目指しています）」（https://sankyo-seisakusho.co.jp/company/outline/・1回目）
+  - 「当社のインデックス装置が大手高速実装器メーカーの」（https://sankyo-seisakusho.co.jp/company/history/・1回目）
+  - 「静岡県菊川町（現 菊川市）に静岡工場を新設」（https://sankyo-seisakusho.co.jp/company/history/・1回目）
+  - 「静岡第二工場増築棟が第24回中部建築賞入選」（https://sankyo-seisakusho.co.jp/company/history/・1回目）
+  - 「静岡工場が第12回日本緑化センター会長賞受賞」（https://sankyo-seisakusho.co.jp/company/history/・1回目）
+  - 「静岡第二工場が第6回県都市景観賞優秀賞受賞」（https://sankyo-seisakusho.co.jp/company/history/・1回目）
+  - 「宮城県栗原郡志波姫町（現 栗原市）に宮城工場竣工」（https://sankyo-seisakusho.co.jp/company/history/・1回目）
+  - 「静岡工場が緑化優良工場等経済産業大臣賞を受賞」（https://sankyo-seisakusho.co.jp/company/history/・1回目）
+  - 「製造業を取り巻く環境が急速に変化する中、当社は従来の「機器メーカー」の枠を超え、研究開発と価値創造を軸とした「開発型企業」へと進化しています」（https://sankyo-seisakusho.co.jp/company/message/・1回目）
+  - 「私たちが何よりも大切にしているのは、「顧客ファースト」の姿勢です」（https://sankyo-seisakusho.co.jp/company/message/・1回目）
+  - 「お客様の声に耳を傾け、共に課題を解決し、共に成長する―」（https://sankyo-seisakusho.co.jp/company/message/・1回目）
+- 資本金・株主：
+  - 「設立年、資本金、事業内容、所在地などはこちらからご確認ください」（https://sankyo-seisakusho.co.jp/company/・1回目）
+  - 「さらに、世界経済の変化に柔軟に対応するため、アメリカ・中国・韓国・ベトナムをはじめとする海外子会社の力を結集し、グローバルな製品供給と現地サポート体制を強化しています」（https://sankyo-seisakusho.co.jp/company/message/・1回目）
+  - 「非上場の為、非公開」（https://job.mynavi.jp/27/pc/search/corp245363/outline.html・3回目）
+  - 「資本金 （百万円） 14,840 14,840 14,840 14,840 14,840」（https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf・3回目）
+  - 「株主総利回り （％） 119.2 197.1 307.5 409.7 385.3」（https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf・3回目）
+  - 「1992年３月 三共化成株式会社(現株式会社三共エクセル(現連結子会社))を買収」（https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf・3回目）
+  - 「1992年４月 株式会社ダイワ電機製作所(現株式会社三共エクセル(現連結子会社))を買収」（https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf・3回目）
+  - 「1995年８月 東京証券取引所市場第二部に株式を上場」（https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf・3回目）
+  - 「1996年３月 株式会社大同(現株式会社ビスティ(現連結子会社))を買収」（https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf・3回目）
+  - 「2012年３月 株式会社ジェイビー(現連結子会社)を買収」（https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf・3回目）
+  - 「(1) 当社の企業集団は株式会社ＳＡＮＫＹＯ（当社）及び子会社６社（当連結会計年度末現在）並びに関連会社１社」（https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf・3回目）
+  - 「２ 特定子会社に該当しております」（https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf・3回目）
+- 表彰・認定の記録：
+  - 「静岡工場が第12回日本緑化センター会長賞受賞」（https://sankyo-seisakusho.co.jp/company/history/・1回目）
+  - 「静岡第二工場が第6回県都市景観賞優秀賞受賞」（https://sankyo-seisakusho.co.jp/company/history/・1回目）
+  - 「静岡工場が緑化優良工場等経済産業大臣賞を受賞」（https://sankyo-seisakusho.co.jp/company/history/・1回目）
+  - 「ローラドライブRAシリーズがグッドデザイン賞を受賞」（https://sankyo-seisakusho.co.jp/company/history/・1回目）
+  - 「静岡工場が第12回日本緑化センター会長賞受賞」（https://job.mynavi.jp/27/pc/search/corp245363/outline.html・3回目）
+  - 「静岡第二工場が第6回県都市景観賞優秀賞受賞」（https://job.mynavi.jp/27/pc/search/corp245363/outline.html・3回目）
+  - 「静岡工場が緑化優良工場等経済産業大臣賞を受賞」（https://job.mynavi.jp/27/pc/search/corp245363/outline.html・3回目）
+  - 「ローラドライブRAシリーズがグッドデザイン賞を受賞」（https://job.mynavi.jp/27/pc/search/corp245363/outline.html・3回目）
+  - 「て、パーラーにおいては、パチンコ市場の稼働状況が回復しない中、新機種導入時の機種選定や導入台数の見極め」（https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf・3回目）
+  - 「酬の合理性及び妥当性を勘案し、会計監査人を総合的に評価し、選定について判断しております」（https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf・3回目）
+  - 「この場合、監査等委員会が選定した監査等委員は、解任後最初に招集される株主総会において、会計監査」（https://www.sankyo-fever.co.jp/corporate/modify/IR/Library_Report/files/report_20260625.pdf・3回目）
+- 検索結果の抜粋：
+  - 「代表挨拶・ 会社概要 - 株式会社三共製作所の求人・採用サイト — 代表挨拶・ 会社概要 - 株式会社三共製作所の求人・採用サイト sankyorecruit.com https://sankyorecruit.com > company > topmessage」（https://sankyorecruit.com/company/topmessage/・3回目）
+  - 「企業情報 | 会社概要 - 三共製作所 — 企業情報 | 会社概要 - 三共製作所 三共製作所 https://sankyo-seisakusho.co.jp > 企業情報」（https://sankyo-seisakusho.co.jp/company/outline/・3回目）
+  - 「(株) 三共製作所 の新卒採用・ 会社概要 | マイナビ2027 — (株) 三共製作所 の新卒採用・ 会社概要 | マイナビ2027 マイナビ https://job.mynavi.jp > search > corp245363 > outline」（https://job.mynavi.jp/27/pc/search/corp245363/outline.html・3回目）
+  - 「会社 案内 - 大阪で精密切削加工なら 三共製作所 — 会社 案内 - 大阪で精密切削加工なら 三共製作所 sankyo-mfg.co.jp http://www.sankyo-mfg.co.jp > aboutus」（http://www.sankyo-mfg.co.jp/aboutus/・3回目）
+  - 「株式 会社三共製作所 の求人・採用 情報 - ビズリーチ — 株式 会社三共製作所 の求人・採用 情報 - ビズリーチ ビズリーチ https://www.bizreach.jp > companies」（https://www.bizreach.jp/companies/11945/・3回目）
+  - 「(株) 三共製作所 の新卒採用・会社 概要 | マイナビ2027 — (株) 三共製作所 の新卒採用・会社 概要 | マイナビ2027 マイナビ https://job.mynavi.jp > search > corp245363 > outline」（https://job.mynavi.jp/27/pc/search/corp245363/outline.html・3回目）
+  - 「代表挨拶・会社 概要 - 株式会社三共製作所の求人・採用サイト — 代表挨拶・会社 概要 - 株式会社三共製作所の求人・採用サイト sankyorecruit.com https://sankyorecruit.com > company > topmessage」（https://sankyorecruit.com/company/topmessage/・3回目）
+  - 「株式会社 三共製作所 （製造業） - 100億企業成長ポータル — 株式会社 三共製作所 （製造業） - 100億企業成長ポータル １００億企業成長ポータル PDF https://growth-100-oku.smrj.go.jp > companies > pdf」（https://growth-100-oku.smrj.go.jp/companies/pdf/02000-00.pdf・3回目）
+  - 「三共製作所 ｜夢をカタチにする三共のカム技術 — 三共製作所 ｜夢をカタチにする三共のカム技術 三共製作所 https://sankyo-seisakusho.co.jp」（https://sankyo-seisakusho.co.jp/・3回目）
+  - 「三共製作所 の 将来性・業績・ 売上 に関する評判・口コミ一覧 ... — 三共製作所 の 将来性・業績・ 売上 に関する評判・口コミ一覧 ... 就活会議 https://syukatsu-kaigi.jp > post_items > word_mouths」（https://syukatsu-kaigi.jp/companies/124619/post_items/6/word_mouths・3回目）
+  - 「お客様による価値創造 事例 - 三共製作所 — お客様による価値創造 事例 - 三共製作所 三共製作所 https://www.sankyo-seisakusho.co.jp > creation」（https://www.sankyo-seisakusho.co.jp/creation/index.html・3回目）
+  - 「(株) 三共製作所 の新卒採用・会社概要 | マイナビ2027 — (株) 三共製作所 の新卒採用・会社概要 | マイナビ2027 マイナビ https://job.mynavi.jp > search > corp245363 > outline」（https://job.mynavi.jp/27/pc/search/corp245363/outline.html・3回目）
+- 売上高：記載なし（3回確認済み：公式11頁／PDF・画像1件／外部24頁・検索11回）
+- 株主：記載なし（3回確認済み：公式11頁／PDF・画像1件／外部24頁・検索11回）
+- 主要取引先：記載なし（3回確認済み：公式11頁／PDF・画像1件／外部24頁・検索11回）
+
 ## 中央エンジニアリング
 - 公式URL：https://www.chuo-eng.co.jp/（given）
 - 事業内容：航空宇宙・防衛・自動車・産業機械・情報通信分野における設計開発、モノづくり、ソフトウェア開発を中心としたワンストップエンジニアリングサービスの提供 解析・設計支援ツールの代理販売および技術サポートを通じた開発現場の課題解決支援（https://www.chuo-eng.co.jp/company/profile/・1回目）
@@ -4734,6 +5129,113 @@ NTTエレクトロニクステクノ株式会社
 - 株主：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部14頁・検索11回）
 - 主要取引先：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部14頁・検索11回）
 - 客は誰か：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部14頁・検索11回）
+
+## 朝日ラバー
+- 公式URL：https://www.asahi-rubber.co.jp/（given）
+- 事業内容：工業用ゴム製品の製造・販売（https://www.asahi-rubber.co.jp/about/overview・1回目）
+- 事業内容：工業用ゴム製品、医療用ゴム製品等の製造・販売（https://www.asahi-rubber.co.jp/news/2380・1回目）
+- 事業内容：工業用ゴム製品の製造・販売（https://www.asahi-rubber.co.jp/news/2380・1回目）
+- 資本金：516,870,000円（2026年3月31日現在）（https://www.asahi-rubber.co.jp/about/overview・1回目）
+- 資本金：5億1,687万円（https://job.mynavi.jp/27/pc/search/corp65229/outline.html・3回目）
+- 資本金：516(百万円) 
+                                            (2026/3現在) 
+                                            日本基準（https://www.nikkei.com/nkd/company/gaiyo/?scode=5162・3回目）
+- 創業年度：創業：1970年5月（https://www.asahi-rubber.co.jp/about/overview・1回目）
+- 創業年度：設立：1976年6月（https://www.asahi-rubber.co.jp/about/overview・1回目）
+- 創業年度：創業：1970年5月（https://www.asahi-rubber.co.jp/news/2380・1回目）
+- 従業員数：正社員335名（2026年3月31日現在）（https://www.asahi-rubber.co.jp/about/overview・1回目）
+- 従業員数：単体：335名 連結：506名（海外含む）（https://job.mynavi.jp/27/pc/search/corp65229/outline.html・3回目）
+- 従業員数：単体：335名
+連結：506名（海外含む）（https://job.mynavi.jp/27/pc/search/corp65229/outline.html・3回目）
+- 売上高：58,823千元（1,228百万円）（https://www.asahi-rubber.co.jp/news/2380・1回目）
+- 売上高：76億3,900万円（2025年3月31日実績）（https://job.mynavi.jp/27/pc/search/corp65229/outline.html・3回目）
+- 売上高：76億3,900万円（https://job.mynavi.jp/27/pc/search/corp65229/outline.html・3回目）
+- 所在地：埼玉県さいたま市大宮区土手町二丁目7番2（https://www.asahi-rubber.co.jp/about/overview・1回目）
+- 所在地：〒330-0801 埼玉県さいたま市大宮区土手町2丁目7番2（https://www.asahi-rubber.co.jp/about/overview・1回目）
+- 所在地：〒541-0056 大阪府大阪市中央区久太郎町3丁目1番29号 本町武田ビル4階（https://www.asahi-rubber.co.jp/about/overview・1回目）
+- 代表者：代表取締役社長　渡邉 陽一郎（https://www.asahi-rubber.co.jp/about/overview・1回目）
+- 代表者：代表取締役社長 渡邉 陽一郎（https://www.asahi-rubber.co.jp/news/2380・1回目）
+- 代表者：董事長兼総経理 小林 由幸（https://www.asahi-rubber.co.jp/news/2380・1回目）
+- 売上の柱（何で稼ぐか）：
+  - 「株式会社朝日ラバー | 株式会社朝日ラバーは、埼玉県さいたま市大宮区に本社を置き、工業用ゴム製品の製造・販売をするメーカーです」（https://www.asahi-rubber.co.jp/・1回目）
+  - 「大阪府大阪市城東区に大阪営業所を開設、中部日本以西の販売強化を図る」（https://www.asahi-rubber.co.jp/about/overview・1回目）
+  - 「工業用ゴム製品の販売・来料加工工場の管理のため、香港に子会社「朝日橡膠（香港）有限公司」を設立」（https://www.asahi-rubber.co.jp/about/overview・1回目）
+  - 「中国上海市に販売子会社「朝日科技（上海）有限公司」を設立」（https://www.asahi-rubber.co.jp/about/overview・1回目）
+  - 「東京都中央区に販売会社「株式会社朝日フロントメディック」を設立」（https://www.asahi-rubber.co.jp/about/overview・1回目）
+  - 「その思いが込められた朝日ラバーの強みや私たちの歩みをご紹介いたします」（https://www.asahi-rubber.co.jp/about・1回目）
+  - 「創業以来、工業用ゴム部品の製造を中心に進化を続けてきました」（https://www.asahi-rubber.co.jp/about/1minute・1回目）
+  - 「医療機器が販売できる強みを生かし海外現地で拡売する」（https://www.asahi-rubber.co.jp/about/strategy・1回目）
+  - 「※2025年 医療機器販売業の認可を取得」（https://www.asahi-rubber.co.jp/about/strategy・1回目）
+  - 「資本コストの指標であるWACCと、投下した資本に対しどれだけ収益をあげているかの指標であるROICを比較しています」（https://www.asahi-rubber.co.jp/about/strategy・1回目）
+  - 「さらに各事業に対する資本収益性を算出を行うことで現状を把握し、各事業の特色に合った事業拡大を目指します」（https://www.asahi-rubber.co.jp/about/strategy・1回目）
+  - 「売上高の増加と生産性の向上により営業利益率を高めることで、ROEの構成要素である売上高当期純利益の向上につながります」（https://www.asahi-rubber.co.jp/about/strategy・1回目）
+- 客は誰か：
+  - 「中堅・中小企業とスタートアップの連携事例 ネコ用トイレの高機能化も | ツギノジダイ」（https://smbiz.asahi.com/article/15918401・3回目）
+  - 「中堅・中小企業とスタートアップの連携事例 ネコ用トイレの高機能化も」（https://smbiz.asahi.com/article/15918401・3回目）
+  - 「防水・高機能な藍色LEDデバイスの開発や培地開発・細胞製造のDX、ネコ用トイレの高機能化など、中堅・中小企業とスタートアップの連携事例を経済産業省の関東経済産業局が公表しました」（https://smbiz.asahi.com/article/15918401・3回目）
+  - 「中堅・中小企業とスタートアップの連携の目的」（https://smbiz.asahi.com/article/15918401・3回目）
+  - 「中堅・中小企業とスタートアップの連携その後」（https://smbiz.asahi.com/article/15918401・3回目）
+  - 「しかし、これまで中堅・中小企業を支援する自治体や産業支援機関、金融機関においては、中堅・中小企業とスタートアップとの連携の有効性やその手法が十分に浸透していませんでした」（https://smbiz.asahi.com/article/15918401・3回目）
+  - 「やサポイン事業を活用する成長意欲の高い中堅・中小企業に対し、異分野・新領域で革新的な技術やアイデアを持つスタートアップとのマッチング機会を提供する事業を続けています」（https://smbiz.asahi.com/article/15918401・3回目）
+  - 「「中堅・中小企業とスタートアップの連携による価値創造チャレンジ事業」から生まれた具体的な連携事例を紹介します」（https://smbiz.asahi.com/article/15918401・3回目）
+  - 「中小企業のリアルな経営事例や、日々の大量のニュースで埋もれがちな法改正・制度改正の情報など厳選した記事を、メールマガジンでタイムリーにお届けします」（https://smbiz.asahi.com/article/15918401・3回目）
+  - 「町工場の工場長を父に持ち、ライフワークとして数々の中小企業も取材を続けてきた」（https://smbiz.asahi.com/article/15918401・3回目）
+  - 「中小企業向けの補助金・助成金の情報や法改正・制度改正なども広く執筆している」（https://smbiz.asahi.com/article/15918401・3回目）
+  - 「朝日新聞社が運営する「ツギノジダイ」は、中小企業の経営者や後継者、後を継ごうか迷っている人たちに寄り添うメディアです」（https://smbiz.asahi.com/article/15918401・3回目）
+- 客の産業（導入事例・取引先）：
+  - 「株式会社朝日ラバー | 株式会社朝日ラバーは、埼玉県さいたま市大宮区に本社を置き、工業用ゴム製品の製造・販売をするメーカーです」（https://www.asahi-rubber.co.jp/・1回目）
+  - 「中国子会社（東莞朝日）の新工場賃貸借契約を締結」（https://www.asahi-rubber.co.jp/・1回目）
+  - 「建設DXソフト最大手のKENTEMとコラボ！朝日ラバー...」（https://www.asahi-rubber.co.jp/・1回目）
+  - 「埼玉りそな銀行／武蔵野銀行／東邦銀行／三菱UFJ銀行／みずほ銀行／常陽銀行」（https://www.asahi-rubber.co.jp/about/overview・1回目）
+  - 「公益財団法人福島県産業振興センターエネルギー・エージェンシーふくしまコーディネーター」（https://www.asahi-rubber.co.jp/about/overview・1回目）
+  - 「米国の安全規格（UL）4点を取得し、UL認定工場となる」（https://www.asahi-rubber.co.jp/about/overview・1回目）
+  - 「本社工場を埼玉県川口市赤井283番地に移転」（https://www.asahi-rubber.co.jp/about/overview・1回目）
+  - 「福島県西白河郡泉崎村に福島工場を建設し、操業を開始する」（https://www.asahi-rubber.co.jp/about/overview・1回目）
+  - 「福島工場に生産能力を拡大するため第2工場を建設する」（https://www.asahi-rubber.co.jp/about/overview・1回目）
+  - 「福島工場に生産能力を拡大するため第3工場を建設する」（https://www.asahi-rubber.co.jp/about/overview・1回目）
+  - 「本社・工場のうち工場部門を福島工場に移転する」（https://www.asahi-rubber.co.jp/about/overview・1回目）
+  - 「福島工場近接地に医療工場として第二福島工場を新設し、操業を開始する」（https://www.asahi-rubber.co.jp/about/overview・1回目）
+- 資本金・株主：
+  - 「中国子会社（東莞朝日）の新工場賃貸借契約を締結」（https://www.asahi-rubber.co.jp/・1回目）
+  - 「東証スタンダード市場上場 証券コード：5162」（https://www.asahi-rubber.co.jp/about/overview・1回目）
+  - 「研究開発部門を独立させ、子会社「株式会社ファインラバー研究所（現株式会社朝日FR研究所）」を設立、研究開発体制の強化を図る」（https://www.asahi-rubber.co.jp/about/overview・1回目）
+  - 「北米連絡事務所を海外拡販のため独立させ、米国イリノイ州に子会社「ARI INTERNATIONAL CORPORATION」を設立」（https://www.asahi-rubber.co.jp/about/overview・1回目）
+  - 「日本証券業協会への店頭登録を取消し、ジャスダック証券取引所に株式を上場」（https://www.asahi-rubber.co.jp/about/overview・1回目）
+  - 「工業用ゴム製品の販売・来料加工工場の管理のため、香港に子会社「朝日橡膠（香港）有限公司」を設立」（https://www.asahi-rubber.co.jp/about/overview・1回目）
+  - 「ジャスダック証券取引所と大阪証券取引所の合併に伴い、大阪証券取引所JASDAQに上場」（https://www.asahi-rubber.co.jp/about/overview・1回目）
+  - 「朝日橡膠（香港）有限公司が、中国広東省に生産工場を持つ子会社「東莞朝日精密橡膠制品有限公司」を設立」（https://www.asahi-rubber.co.jp/about/overview・1回目）
+  - 「中国上海市に販売子会社「朝日科技（上海）有限公司」を設立」（https://www.asahi-rubber.co.jp/about/overview・1回目）
+  - 「東京証券取引所と大阪証券取引所の統合に伴い、東京証券取引所JASDAQ（スタンダード）に上場」（https://www.asahi-rubber.co.jp/about/overview・1回目）
+  - 「株主資本コストの算定にあたっては、資本資産評価モデル（CAPM）による試算を行っていますが、統計的信頼性の低さや算定期間による不確実性を考慮し、当社の長期的な事業リスク等を勘案した結果、“7%”としています」（https://www.asahi-rubber.co.jp/about/strategy・1回目）
+  - 「当社は今後5年間、医療領域等への成長投資と 将来の資本政策を見据えた増配等の株主還元を両輪として進めてまいります」（https://www.asahi-rubber.co.jp/about/strategy・1回目）
+- 表彰・認定の記録：
+  - 「ふくしまゼロカーボンアワード2026で優良賞を受賞しま...」（https://www.asahi-rubber.co.jp/・1回目）
+  - 「米国の安全規格（UL）4点を取得し、UL認定工場となる」（https://www.asahi-rubber.co.jp/about/overview・1回目）
+  - 「ふくしまゼロカーボンアワード2026で優良賞を受賞しました！ | お知らせ | 株式会社朝日ラバー」（https://www.asahi-rubber.co.jp/news/2373・1回目）
+  - 「ふくしまゼロカーボンアワード2026で優良賞を受賞しました！」（https://www.asahi-rubber.co.jp/news/2373・1回目）
+  - 「このたび、「ふくしまゼロカーボンアワード2026（事業所版）」において、産業部門の「優良賞」を受賞いたしました」（https://www.asahi-rubber.co.jp/news/2373・1回目）
+  - 「今回の受賞を励みに、今後も持続可能な社会の実現に向け、多角的な視点から脱炭素・環境保全活動に継続して取り組んでまいります」（https://www.asahi-rubber.co.jp/news/2373・1回目）
+  - 「2050年のカーボンニュートラル実現に向け、福島県内でモデルとなる気候変動対策に率先して取り組む事業所を表彰する制度です」（https://www.asahi-rubber.co.jp/news/2373・1回目）
+  - 「米国の安全規格（UL）4 点を取得、UL 認定工場に」（https://job.mynavi.jp/27/pc/search/corp65229/outline.html・3回目）
+  - 「が選定した監査等委員は、解任後最初に招集される株主総会において、解任」（https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250605/20250603579444.pdf・3回目）
+  - 「社内規定を設け、認定員が計測器の管理・校正を実施」（https://www.jqa.jp/about_jqa/case/measure/case07/・3回目）
+  - 「同社の校正担当者は、計測器校正の社内講習を受講し、先輩社員からOJTで学んだスタッフが“認定員”として、計測器の管理や社内校正、外部校正の発注などを担当」（https://www.jqa.jp/about_jqa/case/measure/case07/・3回目）
+  - 「白河工場では現在3名の認定員が運用にあたっている」（https://www.jqa.jp/about_jqa/case/measure/case07/・3回目）
+- 検索結果の抜粋：
+  - 「会社情報 | 私たちについて | 株式会社 朝日ラバー — 会社情報 | 私たちについて | 株式会社 朝日ラバー 株式会社朝日ラバー https://www.asahi-rubber.co.jp > 私たちについて」（https://www.asahi-rubber.co.jp/about/overview・3回目）
+  - 「(株) 朝日ラバー 【東証スタンダード市場上場】 - マイナビ — (株) 朝日ラバー 【東証スタンダード市場上場】 - マイナビ マイナビ https://job.mynavi.jp > search > corp65229 > outline」（https://job.mynavi.jp/27/pc/search/corp65229/outline.html・3回目）
+  - 「【 朝日ラバー 】[5162]企業 概要 社員数や役員報酬・ 資本金 — 【 朝日ラバー 】[5162]企業 概要 社員数や役員報酬・ 資本金 日本経済新聞 https://www.nikkei.com > nkd > company > gaiyo」（https://www.nikkei.com/nkd/company/gaiyo/?scode=5162・3回目）
+  - 「朝日ラバー - Wikipedia — 朝日ラバー - Wikipedia Wikipedia https://ja.wikipedia.org > wiki > 朝日ラバー」（https://ja.wikipedia.org/wiki/%E6%9C%9D%E6%97%A5%E3%83%A9%E3%83%90%E3%83%BC・3回目）
+  - 「朝日ラバー 【5162】のストーリー・沿革 - キタイシホン — 朝日ラバー 【5162】のストーリー・沿革 - キタイシホン キタイシホン https://kitaishihon.com > company > story」（https://kitaishihon.com/company/5162/story・3回目）
+  - 「1分でわかる 朝日ラバー | 株式会社 朝日ラバー — 1分でわかる 朝日ラバー | 株式会社 朝日ラバー 株式会社朝日ラバー https://www.asahi-rubber.co.jp > 私たちについて」（https://www.asahi-rubber.co.jp/about/1minute・3回目）
+  - 「【 朝日ラバー 】[5162]決算発表や業務・財務情報 | 日経電子版 — 【 朝日ラバー 】[5162]決算発表や業務・財務情報 | 日経電子版 日本経済新聞 https://www.nikkei.com > nkd > company > kessan」（https://www.nikkei.com/nkd/company/kessan/?scode=5162・3回目）
+  - 「朝日ラバー 【5162】の 事業内容 - キタイシホン — 朝日ラバー 【5162】の 事業内容 - キタイシホン キタイシホン https://kitaishihon.com > company > business」（https://kitaishihon.com/company/5162/business・3回目）
+  - 「朝日ラバー 、工業用ゴム 事業 は増収大幅増益 — 朝日ラバー 、工業用ゴム 事業 は増収大幅増益 ゴム報知新聞ＮＥＸＴ https://gomuhouchi.com > 業績・統計」（https://gomuhouchi.com/performance/75789/・3回目）
+  - 「IR情報 | 株式会社 朝日ラバー — IR情報 | 株式会社 朝日ラバー 株式会社朝日ラバー https://www.asahi-rubber.co.jp > ...」（https://www.asahi-rubber.co.jp/ir・3回目）
+  - 「朝日ラバー 【5162】の大 株主 情報 - 株探 — 朝日ラバー 【5162】の大 株主 情報 - 株探 株探 https://kabutan.jp > stock > holder」（https://kabutan.jp/stock/holder?code=5162・3回目）
+  - 「ブリッジレポート：（5162） 朝日ラバー 2025年3月期決算 — ブリッジレポート：（5162） 朝日ラバー 2025年3月期決算 ブリッジサロン http://www.bridge-salon.jp > archives > 2025/06」（http://www.bridge-salon.jp/report_bridge/archives/2025/06/250625_5162.html・3回目）
+- 株主：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部22頁・検索11回）
+- 主要取引先：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部22頁・検索11回）
 
 ## 村井
 - 公式URL：https://e-murai.jp/（given）

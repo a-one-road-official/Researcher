@@ -1,0 +1,3158 @@
+{
+ "name": "美容室（個人経営）",
+ "en": "hair salon owner",
+ "aliases": [
+  "美容院",
+  "理容"
+ ],
+ "context": "A条件。予約・POSソフトに月額を払う層",
+ "kind": "market",
+ "researched_at": "2026-12-01T05:22:51.163173+00:00",
+ "evidence": {
+  "項目1_分母": [
+   {
+    "quote": "経済センサス‐基礎調査 令和６年経済センサス‐基礎調査 甲調査（民営事業所） 事業所に関する集計 事業所数、従業者数4-3 産業(小分類)、経営組織(4区分)、従業者規模(7区分)別民営事業所数、従業者数及び常用雇用者数(雇用者のいない個人経営の事業所を除く)－全国、都道府県、市区町村 | 統計表・グラフ表示 | 政府統計の総合窓口",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004040081",
+    "pass": 3
+   },
+   {
+    "quote": "経済センサス‐基礎調査 令和６年経済センサス‐基礎調査 甲調査（民営事業所） 事業所に関する集計 事業所数、従業者数",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004040081",
+    "pass": 3
+   },
+   {
+    "quote": "産業(小分類)、経営組織(4区分)、従業者規模(7区分)別民営事業所数、従業者数及び常用雇用者数(雇用者のいない個人経営の事業所を除く)－全国、都道府県、市区町村",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004040081",
+    "pass": 3
+   },
+   {
+    "quote": "令和６年経済センサス‐基礎調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004040081",
+    "pass": 3
+   },
+   {
+    "quote": "＜問い合わせ先＞ 総務省統計局統計調査部経済センサス室審査発表係 TEL：03-5273-1389（直通）",
+    "url": "https://www.stat.go.jp/library/faq/faq06/faq06b10.html",
+    "pass": 3
+   },
+   {
+    "quote": "平成26年以前の結果は、「経済センサス−基礎調査」により調べることができます",
+    "url": "https://www.stat.go.jp/library/faq/faq06/faq06b10.html",
+    "pass": 3
+   },
+   {
+    "quote": "※「事業所・企業統計調査」は、平成18年の調査を最後とし、平成21年から経済センサスに統合しました",
+    "url": "https://www.stat.go.jp/library/faq/faq06/faq06b10.html",
+    "pass": 3
+   },
+   {
+    "quote": "令和3年経済センサス活動調査",
+    "url": "https://ribiyo-news.jp/?p=38942",
+    "pass": 3
+   },
+   {
+    "quote": "総務省は2023年6月27日、令和3年経済センサス活動調査結果を発表した",
+    "url": "https://ribiyo-news.jp/?p=38942",
+    "pass": 3
+   },
+   {
+    "quote": "理容事業所数は8万7048店、美容事業所数は16万2431店、従業者は理容業16万8442人、美容業は40万8707人で、美容業は理容業の2倍の規模になる",
+    "url": "https://ribiyo-news.jp/?p=38942",
+    "pass": 3
+   },
+   {
+    "quote": "1店舗当たりの従業者数は理容業1.94人、美容業2.52人",
+    "url": "https://ribiyo-news.jp/?p=38942",
+    "pass": 3
+   },
+   {
+    "quote": "経済センサスの調査時は2021年6月",
+    "url": "https://ribiyo-news.jp/?p=38942",
+    "pass": 3
+   },
+   {
+    "quote": "また2020年国勢調査は、理容従業者15万2740人、美容従業者数38万7410人となっている",
+    "url": "https://ribiyo-news.jp/?p=38942",
+    "pass": 3
+   },
+   {
+    "quote": "＜47都道府県＞ 理容室数、理容師数、1店舗当たり従業者数",
+    "url": "https://ribiyo-news.jp/?p=38942",
+    "pass": 3
+   },
+   {
+    "quote": "＜47都道府県＞ 美容室数、美容師数、1店舗当たり従業者数",
+    "url": "https://ribiyo-news.jp/?p=38942",
+    "pass": 3
+   },
+   {
+    "quote": "経済センサス活動調査（2016年）細分類",
+    "url": "https://ribiyo-news.jp/?p=38942",
+    "pass": 3
+   },
+   {
+    "quote": "経済センサス活動調査（2021年）",
+    "url": "https://ribiyo-news.jp/?p=38942",
+    "pass": 3
+   },
+   {
+    "quote": "経済センサス基礎調査（2019年）",
+    "url": "https://ribiyo-news.jp/?p=38942",
+    "pass": 3
+   },
+   {
+    "quote": "対象：美容室／データの年：事業所数は2021年6月、売上は2020年、家計の支出は2025年、広告費の割合は2024年、人口の見込みは2040年／作成：株式会社ルミエール",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "pass": 3
+   },
+   {
+    "quote": "出典：総務省・経済産業省「令和3年経済センサス‐活動調査」（2021年調査、売上は2020年の1年間）",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "pass": 3
+   },
+   {
+    "quote": "経済センサスでとらえた美容業の事業所の数（2021年6月）は、2020年度末の届出の美容所の施設数（257,890施設）の63%にあたります",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "pass": 3
+   },
+   {
+    "quote": "出典：総務省・経済産業省「令和3年経済センサス‐活動調査」（2021年6月時点）",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "pass": 3
+   },
+   {
+    "quote": "事業所数（2021年）",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "pass": 3
+   },
+   {
+    "quote": "出所：総務省・経済産業省「令和3年経済センサス‐活動調査」、国立社会保障・人口問題研究所「日本の地域別将来推計人口（令和5年推計）」の2020年の人口（令和2年国勢調査に基づく値）（株式会社ルミエール集計）",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "pass": 3
+   },
+   {
+    "quote": "2021年6月の事業所数を2020年の人口で割っています",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "pass": 3
+   },
+   {
+    "quote": "人口1万人あたりの事業所数",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "pass": 3
+   },
+   {
+    "quote": "従業者数（2021年）",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "pass": 3
+   },
+   {
+    "quote": "1事業所あたりの従業者数",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "pass": 3
+   },
+   {
+    "quote": "人口1万人あたりの従業者数",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "pass": 3
+   },
+   {
+    "quote": "出所：総務省・経済産業省「令和3年経済センサス‐活動調査」（2021年6月の事業所数）、国立社会保障・人口問題研究所「日本の地域別将来推計人口（令和5年推計）」（2020年の人口と2040年の見込み）（株式会社ルミエール集計）",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "pass": 3
+   },
+   {
+    "quote": "割合の分母は全国の事業所数（162,431事業所）と全国の人口です",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "pass": 3
+   },
+   {
+    "quote": "1,890市区町村の事業所数、従業者数、人口あたりの数、2020年の人口と2030年・2040年の見込み、2040年に人口が2割以上減る見込み",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "pass": 3
+   },
+   {
+    "quote": "というのも厚生労働省の衛生行政報告とは別に、総務省と経済産業省による「経済センサス」*7という全数調査が行われています",
+    "url": "https://kokusaibunka.ac.jp/job/industry_salon.html",
+    "pass": 3
+   },
+   {
+    "quote": "経済センサス調査で美容業は事業所数第1位に",
+    "url": "https://kokusaibunka.ac.jp/job/industry_salon.html",
+    "pass": 3
+   },
+   {
+    "quote": "「平成28年経済センサス‐活動調査（確報）」*9によれば、平成28年6月1日現在の事業所数は557万8975事業所、従業者数は5687万3千人となっています",
+    "url": "https://kokusaibunka.ac.jp/job/industry_salon.html",
+    "pass": 3
+   },
+   {
+    "quote": "産業小分類別ランキングで、事業所数上位100産業小分類において、平成28年の順位が第1位となったのは美容業です",
+    "url": "https://kokusaibunka.ac.jp/job/industry_salon.html",
+    "pass": 3
+   },
+   {
+    "quote": "下表に*10示される通り、平成24年順位の第2位から飲食業の専門料理店を逆転し、産業計に占める割合が3.2%と並び事業所数で上回った結果でした",
+    "url": "https://kokusaibunka.ac.jp/job/industry_salon.html",
+    "pass": 3
+   },
+   {
+    "quote": "美容業の事業所数は172,304で他方、理容業は、8位と平成24年調査より順位を1つ落としていますが、それでも事業所数は、99,704で1.9％を占めており、美容と理容を足すと272,008事業所と報告されています",
+    "url": "https://kokusaibunka.ac.jp/job/industry_salon.html",
+    "pass": 3
+   },
+   {
+    "quote": "前述の厚生労働省による衛生行政報告の38万軒と経済センサス調査の事業所数には、約10万の差があり、これは理美容所と事業所に対する調査方法の違いが背景にあると思われ、統計の正確さも含めて、理美容ともに高い回廃業率もありどちらが実態に近いかは議論が分かれるところでしょう",
+    "url": "https://kokusaibunka.ac.jp/job/industry_salon.html",
+    "pass": 3
+   },
+   {
+    "quote": "いずれにしても減少傾向が続く理容室に対し、産業省分類別の順位で第1位の事業所数を誇り27万軒に迫る美容院の競争をどのように切り拓いていくのか",
+    "url": "https://kokusaibunka.ac.jp/job/industry_salon.html",
+    "pass": 3
+   },
+   {
+    "quote": "*7 経済産業省「経済センサス」",
+    "url": "https://kokusaibunka.ac.jp/job/industry_salon.html",
+    "pass": 3
+   },
+   {
+    "quote": "*8 総省統計局「経済センサス総合ガイド」",
+    "url": "https://kokusaibunka.ac.jp/job/industry_salon.html",
+    "pass": 3
+   },
+   {
+    "quote": "*9 総省統計局ホーム統計データ＞経済センサス＞平成28年経済センサス‐活動調査平成28年経済センサス-活動調査＞調査の結果",
+    "url": "https://kokusaibunka.ac.jp/job/industry_salon.html",
+    "pass": 3
+   },
+   {
+    "quote": "*10 結果の概要（追加参考資料）「平成28年経済センサス‐活動調査（確報） 産業小分類、市町村、都道府県のランキング）P.1",
+    "url": "https://kokusaibunka.ac.jp/job/industry_salon.html",
+    "pass": 3
+   },
+   {
+    "quote": "美容医療オンラインサービス「シェアクリ」、会員数25万人・加盟店3,000店舗を突破 | 株式会社CCHのプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000106.000136651.html",
+    "pass": 3
+   },
+   {
+    "quote": "美容医療オンラインサービス「シェアクリ」、会員数25万人・加盟店3,000店舗を突破",
+    "url": "https://prtimes.jp/main/html/rd/p/000000106.000136651.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社CCH（本社：東京都板橋区、代表取締役社長：高鍬仁一、以下「CCH」）は、美容医療オンラインサービス「シェアクリ」の会員数が25万人、加盟店数が3,000店舗を突破したことをお知らせいたします",
+    "url": "https://prtimes.jp/main/html/rd/p/000000106.000136651.html",
+    "pass": 3
+   },
+   {
+    "quote": "2026年3月時点の会員数53,037名・加盟店651店舗から、半年余りで会員数は約4.7倍、加盟店数は約4.6倍に拡大しました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000106.000136651.html",
+    "pass": 3
+   },
+   {
+    "quote": "この営業基盤とBtoBtoCモデルの両方があるからこそ、半年余りで会員数25万人・加盟店3,000店舗という成長を実現できました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000106.000136651.html",
+    "pass": 3
+   }
+  ],
+  "項目6_聞いてくること": [
+   {
+    "quote": "各機関のホームページには該当する政府統計の「調査概要」「調査結果」「利用上の注意」「公表予定」「お問い合わせ先」等の情報が掲載されております",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004040081",
+    "pass": 3
+   },
+   {
+    "quote": "統計局ホームページ/統計FAQ 06B-Q10 個人企業の数",
+    "url": "https://www.stat.go.jp/library/faq/faq06/faq06b10.html",
+    "pass": 3
+   },
+   {
+    "quote": "〈 システム導入に関するお問い合わせは 〉",
+    "url": "https://ex.salonanswer.com/column/it-hojo-2/",
+    "pass": 3
+   }
+  ],
+  "項目9_決め方": [
+   {
+    "quote": "潤滑油・グリース製造業（石油精製によらないもの）",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004040081",
+    "pass": 3
+   },
+   {
+    "quote": "公的機関（団体・法人）の公開情報、ニュースリリース、一般報道などの情報によります",
+    "url": "https://ribiyo-news.jp/?p=38942",
+    "pass": 3
+   },
+   {
+    "quote": "美容医療オンラインサービス「シェアクリ」、会員数25万人・加盟店3,000店舗を突破 | 株式会社CCHのプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000106.000136651.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社CCH（本社：東京都板橋区、代表取締役社長：高鍬仁一、以下「CCH」）は、美容医療オンラインサービス「シェアクリ」の会員数が25万人、加盟店数が3,000店舗を突破したことをお知らせいたします",
+    "url": "https://prtimes.jp/main/html/rd/p/000000106.000136651.html",
+    "pass": 3
+   },
+   {
+    "quote": "このプレスリリース内で使われている画像ファイルがダウンロードできます",
+    "url": "https://prtimes.jp/main/html/rd/p/000000106.000136651.html",
+    "pass": 3
+   },
+   {
+    "quote": "従来のIT導入補助金の後継として整備された制度で、",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "小規模事業者持続化補助金は従業員5名以下の事業者を主対象としており、上限50万円〜200万円の補助で、HP制作・SNS広告・店内改装・チラシ・看板といった日常的な販促経費に充てられます",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "小規模事業者持続化補助金、ものづくり補助金、新事業進出補助金、省力化投資補助金、デジタル化・AI導入補助金、業務改善助成金など、美容室で活用可能な制度を経営課題に応じて",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "個人事業主が事業承継するための手続きの流れを徹底解説！気になる税金や後継者探しの方法とは",
+    "url": "https://mastory.jp/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "そのお悩み、デジタル化・AI導入補助金（旧IT導入補助金）を活用したITツールの導入で解決できるかもしれません",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、美容室・美容サロンなど美容業界の方がデジタル化・AI導入補助金（旧IT導入補助金）を活用して導入できるITツールの例や、それらのITツールを導入するメリットなどを解説します",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "そのような方にご利用いただきたいのがデジタル化・AI導入補助金（旧IT導入補助金）です",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "ここからは、デジタル化・AI導入補助金（旧IT導入補助金）の概要や利用するメリットを解説していきます",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）は、中小企業・小規模事業者の方が、生産性向上を図るにあたっての課題やニーズに合ったITツール（ソフトウェア、サービス）を導入する際の、経費の一部に補助が受けられる制度です",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）を活用する大きなメリットとして「ITツール導入における自己負担額を軽減できる」というものがあります",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）の特徴の一つが、「IT導入支援事業者と共同で手続きを進める」という点です",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入支援事業者とは、申請する申請者（中小企業・小規模事業者）に対して、ITツールの販売や導入したITツールの運用相談等のサポート、及びデジタル化・AI導入補助金（旧IT導入補助金）の申請や実績報告等の事務局に提出する各種申請・手続きのサポートを行う事業者です",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）は他の補助金とは異なり、IT導入支援事業者と共同で手続きを進める必要があり、申請者単独で応募をすることはできません",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "そのため、ITベンダー・サービス事業者やITツールの選定にあたっては、デジタル化・AI導入補助金（旧IT導入補助金）事務局への登録があるかを事前に確認することが大切です",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "しかしデジタル化・AI導入補助金（旧IT導入補助金）は他の補助金に比べると必要な書類も少なく、基本的にオンライン入力で申請などの手続きが完結するようになっています",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）を活用して業務の効率化や労働生産性の向上に成功した事業者が多数いらっしゃいますので、「どんな規模の、どんなお店が申請しているのかな」と気になった方は、当法人の",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "今回は美容業界の方に向けて、デジタル化・AI導入補助金（旧IT導入補助金）で導入できるITツールや活用するメリットを解説しました",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "そのためにも是非デジタル化・AI導入補助金（旧IT導入補助金）の活用をご検討ください",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "また、実績報告や効果報告、各種手続きについても多数の経験があり、採択後のアフターフォローも可能ですので、デジタル化・AI導入補助金（旧IT導入補助金）の申請を希望される事業者の方や、ITベンダー・サービス事業者の方は当法人まで",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "美容室のPOSシステム導入時に申請しやすい補助金・助成金とは？ IT導入補助金の申請事業者として、お伝えしておきたいこと",
+    "url": "https://ex.salonanswer.com/column/it-hojo-2/",
+    "pass": 3
+   },
+   {
+    "quote": "2022年度「IT導入補助金」は終了致しました",
+    "url": "https://ex.salonanswer.com/column/it-hojo-2/",
+    "pass": 3
+   },
+   {
+    "quote": "2023年度「IT導入補助金」についてはこちら",
+    "url": "https://ex.salonanswer.com/column/it-hojo-2/",
+    "pass": 3
+   },
+   {
+    "quote": "2022年度IT導入補助金の申し込みがスタートしております",
+    "url": "https://ex.salonanswer.com/column/it-hojo-2/",
+    "pass": 3
+   },
+   {
+    "quote": "詳細な諸条件については、以下IT導入補助金の公式サイトをご覧いただくか、弊社にご相談ください",
+    "url": "https://ex.salonanswer.com/column/it-hojo-2/",
+    "pass": 3
+   },
+   {
+    "quote": "2021年IT導入補助金事業概要",
+    "url": "https://ex.salonanswer.com/column/it-hojo-2/",
+    "pass": 3
+   },
+   {
+    "quote": "③美容室事業で検討したいIT導入補助金とは？",
+    "url": "https://ex.salonanswer.com/column/it-hojo-2/",
+    "pass": 3
+   },
+   {
+    "quote": "今回のIT導入補助金の場合、申請するサロンオーナー本人が、弊社のような申請対象製品となっている事業者を介して経済産業省に申請します",
+    "url": "https://ex.salonanswer.com/column/it-hojo-2/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社が取り扱うサロン専門POSシステムの導入検討時に申請対象となっているこのIT導入補助金は、2017年から始まっています",
+    "url": "https://ex.salonanswer.com/column/it-hojo-2/",
+    "pass": 3
+   },
+   {
+    "quote": "そして、社労士を通さずに、弊社のようなIT導入支援事業者の仲介により、個人事業主でも法人でも申請できます",
+    "url": "https://ex.salonanswer.com/column/it-hojo-2/",
+    "pass": 3
+   },
+   {
+    "quote": "尚、このIT導入補助金の申請による弊社製品の導入実績はこれまで約250社になります",
+    "url": "https://ex.salonanswer.com/column/it-hojo-2/",
+    "pass": 3
+   },
+   {
+    "quote": "・250社以上がIT導入補助金の申請による導入",
+    "url": "https://ex.salonanswer.com/column/it-hojo-2/",
+    "pass": 3
+   },
+   {
+    "quote": "2017年から始まったIT導入補助金",
+    "url": "https://ex.salonanswer.com/column/it-hojo-2/",
+    "pass": 3
+   },
+   {
+    "quote": "・月額利用料の1年分前払い（一部は2年分先払いも可能）",
+    "url": "https://ex.salonanswer.com/column/it-hojo-2/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金に申請し「アロンアンサー」を導入する方法は弊社にお任せください",
+    "url": "https://ex.salonanswer.com/column/it-hojo-2/",
+    "pass": 3
+   },
+   {
+    "quote": "飲食店・美容院のオーナーが活用できるデジタル化・AI導入補助金2026（旧：IT導入補助金） | 店舗設計施工.com",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "飲食店・美容院のオーナーが活用できるデジタル化・AI導入補助金2026（旧：IT導入補助金）",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧：IT導入補助金）はデジタル化を促進し、中小企業の競争力強化を支援する注目度の高い制度です",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "この補助金をうまく活用することで、中小企業や個人事業主の皆さまは経済的負担を軽減しつつ、業務効率化や人手不足の解消、顧客サービスの向上を実現できるかもしれません",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "飲食・美容などの個人事業主、中小企業",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金2025とデジタル化・AI導入補助金2026の変更点は？",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "個人事業主を含む中小企業・小規模事業者が対象となり、大企業は申請できません",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "2022年のIT導入補助金",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "2023年のIT導入補助金",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "2024年のIT導入補助金",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "2025年のIT導入補助金",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）を解説！ 飲食店・美容室が活用するメリットと手続きのポイント｜お役立ち情報",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）を解説！ 飲食店・美容室が活用するメリットと手続きのポイント",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）は、店舗経営者にとって有用な支援制度です",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "では、デジタル化・AI導入補助金（旧IT導入補助金）の基本概要をわかりやすく説明します",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "1. デジタル化・AI導入補助金（旧IT導入補助金）の基本概要",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "2. デジタル化・AI導入補助金（旧IT導入補助金）を活用して導入できるサービスの具体例",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "4. デジタル化・AI導入補助金（旧IT導入補助金）活用のメリットとは",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "5. デジタル化・AI導入補助金（旧IT導入補助金）の申請条件と要件",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）の基本概要",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "まず、デジタル化・AI導入補助金（旧IT導入補助金）は、中小企業庁が中小企業や個人事業主に対して提供している補助金です",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   }
+  ],
+  "項目7_払う額": [
+   {
+    "quote": "＜市場規模＞理美容業の売上は2兆0968億49百万円",
+    "url": "https://ribiyo-news.jp/?p=38942",
+    "pass": 3
+   },
+   {
+    "quote": "＜規模別売上＞20－29人規模の理容は７百万円超",
+    "url": "https://ribiyo-news.jp/?p=38942",
+    "pass": 3
+   },
+   {
+    "quote": "【美容系料金／2025年】",
+    "url": "https://ribiyo-news.jp/?p=38942",
+    "pass": 3
+   },
+   {
+    "quote": "エステティック料金／13,040(＋776)",
+    "url": "https://ribiyo-news.jp/?p=38942",
+    "pass": 3
+   },
+   {
+    "quote": "エステティック料金：114.7(＋8.0)",
+    "url": "https://ribiyo-news.jp/?p=38942",
+    "pass": 3
+   },
+   {
+    "quote": "10月のエステティック料金、横浜市が最高の2万7060円",
+    "url": "https://ribiyo-news.jp/?p=38942",
+    "pass": 3
+   },
+   {
+    "quote": "◆市場規模推計（円） ＝人口（人）※2×1年以内の各アイテム購入率（％）×アイテム1個あたり購入価格代表値（円） ※3 ×各アイ",
+    "url": "https://hba.beauty.hotpepper.jp/search_sp/",
+    "pass": 3
+   },
+   {
+    "quote": "個人で営む事業者（生活関連サービス業）が挙げる経営上の問題点は、「需要の停滞（売上の停滞・減少）」28.4%、「原材料価格・仕入価格の上昇」13.9%、「建物・設備の狭小・老朽化」9.4%の順です（2025年、対象の業種の個人企業に占める割合）",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "pass": 3
+   },
+   {
+    "quote": "7,421万円（1.5%）",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "pass": 3
+   },
+   {
+    "quote": "区分「美容業」の1事業所あたりの年間売上高は約1,106万円、従業者1人あたりは約467万円です（2020年、売上を把握できた事業所の平均）",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "pass": 3
+   },
+   {
+    "quote": "区分「美容業」の1事業所あたりの年間売上高は約1,106万円です（2020年、売上を把握できた事業所の平均）",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "pass": 3
+   },
+   {
+    "quote": "資本金：8,400万円",
+    "url": "https://prtimes.jp/main/html/rd/p/000000106.000136651.html",
+    "pass": 3
+   },
+   {
+    "quote": "8400万円",
+    "url": "https://prtimes.jp/main/html/rd/p/000000106.000136651.html",
+    "pass": 3
+   },
+   {
+    "quote": "美容室の倒産（負債1000万円以上、法的整理）は、2025年に235件発生した",
+    "url": "https://www.wwdjapan.com/articles/2296468",
+    "pass": 3
+   },
+   {
+    "quote": "倒産となった美容室のうち、9割超が資本金1000万円未満の小規模経営で、設立から数年で退場を余儀なくされるケースも目立った",
+    "url": "https://www.wwdjapan.com/articles/2296468",
+    "pass": 3
+   },
+   {
+    "quote": "倒産した美容室の9割超は資本金1,000万円未満の小規模経営であり、設立から倒産までの平均期間も",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "倒産した美容室のうち約9割が資本金1,000万円未満の小規模経営事業者であり、業歴別では",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "資本金1,000万円未満",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、その恩恵を享受しているのは資金力で福利厚生を整えられる大手チェーン、SNSで自発的に集客できるパーソナルブランド型サロン、そして低価格カット専門店の3者に偏っており、",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "シェアサロンの登場により、美容師は店舗を持たずに月額固定料金や売上歩合（フリーランス側の取り分が60〜80％というケースも）で独立できるようになりました",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "これに対して同期間の美容資材コストは14〜16％上昇しており、明らかに価格転嫁が追いついていません",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "1回あたり利用料金",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "譲渡金額は2,000万円で、",
+    "url": "https://mastory.jp/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "悩み6——客単価が上がらない・価格競争に巻き込まれる",
+    "url": "https://kuroco.team/blog-business-salonnayamitop10/",
+    "pass": 3
+   },
+   {
+    "quote": "EC・D2C事業のオーナーにとって、売却の時期と価格は、早めに考え始めるほど選択肢が広がるテーマです",
+    "url": "https://kuroco.team/blog-business-salonnayamitop10/",
+    "pass": 3
+   },
+   {
+    "quote": "1〜2年前から、買い手が評価するPL（損益計算書）に向けて準備しておくことが、売却価格を左右します",
+    "url": "https://kuroco.team/blog-business-salonnayamitop10/",
+    "pass": 3
+   },
+   {
+    "quote": "補助額・補助率・対象経費（対象ツール）は申請枠・類型によって異なりますが、全体で補助額は最大450万円、補助率は1/2～4/5になっています",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "は、初期導入費用・月額利用料の1年分に対して最大3分の2が補助されます",
+    "url": "https://ex.salonanswer.com/column/it-hojo-2/",
+    "pass": 3
+   },
+   {
+    "quote": "仮に60万円の設備投資なら、そのうち40万円が後で国から返ってくることになります",
+    "url": "https://ex.salonanswer.com/column/it-hojo-2/",
+    "pass": 3
+   },
+   {
+    "quote": "・月額利用料の1年分前払い（一部は2年分先払いも可能）",
+    "url": "https://ex.salonanswer.com/column/it-hojo-2/",
+    "pass": 3
+   },
+   {
+    "quote": "「IT導入補助金」は初期導入費用・月額利用料の1年分に対して最大4分の3を補助",
+    "url": "https://ex.salonanswer.com/column/it-hojo-2/",
+    "pass": 3
+   },
+   {
+    "quote": "インボイス枠での申請で本来なら80万円以上かかる費用が、補助金の活用で約1/3の費用で導入",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "19.5万円",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "59.5万円",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "26.5万円",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "39.2万円",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "21.8万円",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "17.4万円",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "合計150万円以上の補助金交付",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "12.5万円",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "152.5万円",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "96.5万円",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "補助率と補助金額については、メインのデジタル化基盤導入類型では、ITツールの補助率が3/4（50万円以下）、2/3（50万円超～350万円）と高めに設定されていました",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "通常枠では補助金額が5万円～450万円、デジタル化基盤導入枠では小規模事業者を対象に上限50万円から350万円が設定されています",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "2022年から比べると補助額下限が5万円～と緩和されるなど、",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "また、ソフトウェア本体だけでなく導入後の保守・活用支援まで補助対象が広がり、セキュリティ対策推進枠の上限も150万円に拡充されるなど、運用面でのサポートが一段と手厚くなった年です",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "月6万円の広告費をゼロにして、新規客が1.5倍になった",
+    "url": "https://note.com/ken_hakodate/n/nda2269bc7a3c",
+    "pass": 3
+   },
+   {
+    "quote": "「3ヶ月で新規客が1.5倍になったって本当ですか？ しかも月6万円かけてたホットペッパーを解約して？」",
+    "url": "https://note.com/ken_hakodate/n/nda2269bc7a3c",
+    "pass": 3
+   },
+   {
+    "quote": "業界大手リクルートが運営するホットペッパービューティーへの掲載料は、エリアや掲載ランクによって月3万〜10万円台が相場",
+    "url": "https://note.com/ken_hakodate/n/nda2269bc7a3c",
+    "pass": 3
+   },
+   {
+    "quote": "集客力はあるが、月3〜7万円のコストと、クーポン競争の消耗がついてくる",
+    "url": "https://note.com/ken_hakodate/n/nda2269bc7a3c",
+    "pass": 3
+   },
+   {
+    "quote": "美容室経営の貯金はいくら必要？100万円では足りないとコロナで気づいた話",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E7%B5%8C%E5%96%B6",
+    "pass": 3
+   },
+   {
+    "quote": "月商300万円なのにお金が残らない？美容サロンが売上より利益を見るべき理由【経営改善編 第1弾】",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E7%B5%8C%E5%96%B6",
+    "pass": 3
+   },
+   {
+    "quote": "約1,000万円の借金から始まった美容室経営",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E7%B5%8C%E5%96%B6",
+    "pass": 3
+   },
+   {
+    "quote": "実は、価格も見直しました",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E7%B5%8C%E5%96%B6",
+    "pass": 3
+   },
+   {
+    "quote": "ベトナムで会社を作るのに「300万円」と言われた",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E9%96%8B%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "実際は30万円だった ― 会社設立の実務、全部書く",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E9%96%8B%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "手持ち0円で始めた美容室を閉めたら、300万円かかった",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E9%96%8B%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "第2話｜900万円を使って美容室を作った 内装工事編",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E9%96%8B%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "元時給600円の貧乏美容師だった僕が、SNS投稿ゼロで開業2年目に1,300万円を売り上げた話",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E9%96%8B%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "業務委託と独立、売上100万円なら私は独立を勧めます",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E9%96%8B%E6%A5%AD",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "法人比率は理容業8.6％、 美容 業24.7％ 個人経営 が多い理 美容 業 — 法人比率は理容業8.6％、 美容 業24.7％ 個人経営 が多い理 美容 業 理美容ニュース https://ribiyo-news.jp > ...",
+    "url": "https://ribiyo-news.jp/?p=38942",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年】 美容室 ・サロン 経営 の5大 課題 と対応策｜倒産過去 ... — 【2026年】 美容室 ・サロン 経営 の5大 課題 と対応策｜倒産過去 ... 壱市コンサルティング https://www.11consul.com > 業種別補助金・経営課題",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "美容室経営 者の悩みTOP10！「スタッフが辞める」「集客が ... — 美容室経営 者の悩みTOP10！「スタッフが辞める」「集客が ... kuroco.team https://kuroco.team > blog-business-salonnayamitop10",
+    "url": "https://kuroco.team/blog-business-salonnayamitop10/",
+    "pass": 3
+   },
+   {
+    "quote": "【 美容室 】デジタル化・AI 導入補助金 で 導入 できる IT ツールと ... — 【 美容室 】デジタル化・AI 導入補助金 で 導入 できる IT ツールと ... G1info https://g1info.jp > 分野別ITツール活用例 > サービス業",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   }
+  ],
+  "項目2_払う困りごと": [
+   {
+    "quote": "新規集客からリピートまで！「予約サイト」と「口コミ」がリラクサロンで重視される理由",
+    "url": "https://hba.beauty.hotpepper.jp/search_sp/",
+    "pass": 3
+   },
+   {
+    "quote": "自社の地域で、競合が多いか少ないか・集客で先にやることを、無料で診断します",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "pass": 3
+   },
+   {
+    "quote": "AB&Companyの「Agu.」が直営とフランチャイズを合わせて国内1,100店舗を展開し（2025年10月末）、集客の約8割をWEB予約が占めています",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "pass": 3
+   },
+   {
+    "quote": "データの読み方や、集客・広告費の見直しについてのご相談も",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "pass": 3
+   },
+   {
+    "quote": "AB&Companyは、集客の約8割をWEB予約が占めており（2025年10月期）、HOT PEPPER Beautyへの依存度の高さをリスクに挙げています",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "pass": 3
+   },
+   {
+    "quote": "市場のデータをもとに、集客の進め方を決めたいとき",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "pass": 3
+   },
+   {
+    "quote": "業種の数字を、集客に生かしたいとき",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "pass": 3
+   },
+   {
+    "quote": "資料に載っていない地域や条件の数字、データの読み方、集客や広告費の見直しについても、ご相談を受け付けています",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "pass": 3
+   },
+   {
+    "quote": "美容室に関わる上場企業や個人事業者が挙げる課題は何ですか？",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "pass": 3
+   },
+   {
+    "quote": "美容室の集客・広告費のご相談を受け付けています",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "pass": 3
+   },
+   {
+    "quote": "掲載しているデータを自社の集客にどう生かすか、検索・AI検索や広告をどう使うかなど、お気軽にご相談ください",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "pass": 3
+   },
+   {
+    "quote": "一方で、利用者と店舗の双方に次のような課題があります",
+    "url": "https://prtimes.jp/main/html/rd/p/000000106.000136651.html",
+    "pass": 3
+   },
+   {
+    "quote": "・美容院やサロンなどの店舗は、本業の施術以外で売上を伸ばす手段が限られ、売上の確保が課題となっている",
+    "url": "https://prtimes.jp/main/html/rd/p/000000106.000136651.html",
+    "pass": 3
+   },
+   {
+    "quote": "・広告コストを抑えた価格設計：加盟店の店舗内広告を集客の接点とすることで広告コストを抑え、利用しやすい価格での提供を実現しています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000106.000136651.html",
+    "pass": 3
+   },
+   {
+    "quote": "利用者にとっては美容医療をより身近に、加盟店にとっては売上課題の解決につながるサービスとして、さらなる拡大を目指してまいります",
+    "url": "https://prtimes.jp/main/html/rd/p/000000106.000136651.html",
+    "pass": 3
+   },
+   {
+    "quote": "進化が著しい生成AI（人工知能）、国内産業の命運を握る先端半導体といったテクノロジーへの対応は、日本企業やビジネスパーソンが抱える課題解決に不可欠です",
+    "url": "https://bizgate.nikkei.com/article/DGXZQOLM088KP008102025000000?page=2",
+    "pass": 3
+   },
+   {
+    "quote": "日本企業やビジネスパーソンが抱える中長期的な課題を解決するためには、個々のビジネスパーソンが読書などを通じてリベラルアーツ（教養）を高めることも必要です",
+    "url": "https://bizgate.nikkei.com/article/DGXZQOLM088KP008102025000000?page=2",
+    "pass": 3
+   },
+   {
+    "quote": "様々なマネジメント手法やマーケティング戦略、税法務、知的財産活用は、日本企業やビジネスパーソンが直面する課題解決におけるいわば「インフラ」です",
+    "url": "https://bizgate.nikkei.com/article/DGXZQOLM088KP008102025000000?page=2",
+    "pass": 3
+   },
+   {
+    "quote": "スタッフの離職は人手不足を引き起こすだけではない",
+    "url": "https://bizgate.nikkei.com/article/DGXZQOLM088KP008102025000000?page=2",
+    "pass": 3
+   },
+   {
+    "quote": "業界最大の課題である「採用難」 “成功事例の共有”が打開の鍵となるか【26年ヘアサロンの展望】 - WWDJAPAN ‐ 最新ファッション＆ビューティニュース情報",
+    "url": "https://www.wwdjapan.com/articles/2296468",
+    "pass": 3
+   },
+   {
+    "quote": "業界最大の課題である「採用難」 “成功事例の共有”が打開の鍵となるか【26年ヘアサロンの展望】",
+    "url": "https://www.wwdjapan.com/articles/2296468",
+    "pass": 3
+   },
+   {
+    "quote": "特に美容師の取り合いによる人手不足が要因となった倒産が目立ったという",
+    "url": "https://www.wwdjapan.com/articles/2296468",
+    "pass": 3
+   },
+   {
+    "quote": "26年もやはり、業界最大の課題は人手不足による採用難",
+    "url": "https://www.wwdjapan.com/articles/2296468",
+    "pass": 3
+   },
+   {
+    "quote": "そうした事例の共有から、課題解決への道筋を探る1年になりそうだ",
+    "url": "https://www.wwdjapan.com/articles/2296468",
+    "pass": 3
+   },
+   {
+    "quote": "大手チェーン店や低価格カット専門店、新規の美容室開業などによる競争激化に加え、コスト高や人手不足も重なり、経営体力に乏しい小さな美容室の淘汰が相次いだ（以上、帝国データバンク調べ）",
+    "url": "https://www.wwdjapan.com/articles/2296468",
+    "pass": 3
+   },
+   {
+    "quote": "美容室・サロン経営の5大課題と対応策｜倒産過去最多時代の戦略｜壱市コンサルティング",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "資金力のある大手と、SNSで集客力を持つ高単価パーソナルサロンが市場を二分し、その中間に位置する中小サロンが最も厳しい局面に立たされています",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "本記事では、令和8年（2026年）時点で美容室・サロン経営者が直面している5つの構造的経営課題を整理し、それぞれに対する具体的な対応策と活用すべき公的支援制度を網羅的に解説します",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "経営課題｜美容師の確保困難とフリーランス化の進行",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "経営課題｜「コスト高・値上げ難」の三重苦と利益圧迫",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "経営課題｜店舗数増加による過当競争と顧客獲得難",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "経営課題｜広告依存の集客構造とポータルサイト手数料負担",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "経営課題｜事業承継の遅れと美容室経営者の高齢化",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "対応策｜DXによる顧客管理・予約管理の自動化と客単価向上",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "美容室・サロン経営の課題解決なら壱市コンサルティング",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "中小サロンの「人・金・客」の三重課題に伴走する経営支援",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、その恩恵を享受しているのは資金力で福利厚生を整えられる大手チェーン、SNSで自発的に集客できるパーソナルブランド型サロン、そして低価格カット専門店の3者に偏っており、",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "美容室経営における最大の構造課題は、",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "帝国データバンクが2025年に発生した美容室倒産のうち「人手不足」が直接的要因となった件数を11件と発表しており、これは2013年以降で最多の水準です",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "第二の課題は、",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "美容室の事業承継とは？課題や注意点を解説！ | M&A・事業承継の理解を深める",
+    "url": "https://mastory.jp/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "美容室の事業承継とは？課題や注意点を解説！",
+    "url": "https://mastory.jp/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では美容室における事業承継の課題やメリット、さらに注意点について徹底解説していきます",
+    "url": "https://mastory.jp/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "美容室の事業承継は、個人経営という点や後継者不足により、難しい経営体制であると考えられています",
+    "url": "https://mastory.jp/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "事業承継の課題は美容室だけでなく、",
+    "url": "https://mastory.jp/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "ところが多く、今後の経営課題ともいえます",
+    "url": "https://mastory.jp/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "経済産業省「事業承継に関する現状と課題について」（平成28年）",
+    "url": "https://mastory.jp/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、少人数で運営している店の場合は、後継者不足を重要な問題とすることが少ない傾向にあります",
+    "url": "https://mastory.jp/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "個人経営で規模が小さい美容室の場合は、廃業を考えることが多いですが、集客力があり",
+    "url": "https://mastory.jp/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "→経営者の高齢化と後継者不足により、事業承継に消極的",
+    "url": "https://mastory.jp/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "美容室経営者の悩みTOP10！「スタッフが辞める」「集客が安定しない」解決策も解説 - 中小企業のデータ分析・活用支援ならKUROCO",
+    "url": "https://kuroco.team/blog-business-salonnayamitop10/",
+    "pass": 3
+   },
+   {
+    "quote": "美容室経営者の悩みTOP10！「スタッフが辞める」「集客が安定しない」解決策も解説",
+    "url": "https://kuroco.team/blog-business-salonnayamitop10/",
+    "pass": 3
+   },
+   {
+    "quote": "「スタッフが辞める」「集客できない」を改善する5つの具体策",
+    "url": "https://kuroco.team/blog-business-salonnayamitop10/",
+    "pass": 3
+   },
+   {
+    "quote": "悩み1——新規集客が安定しない・競合が多すぎる",
+    "url": "https://kuroco.team/blog-business-salonnayamitop10/",
+    "pass": 3
+   },
+   {
+    "quote": "「スタッフが辞める」「集客ができない」を解決する5つの具体策",
+    "url": "https://kuroco.team/blog-business-salonnayamitop10/",
+    "pass": 3
+   },
+   {
+    "quote": "現状の課題を分析し、できることから改善を始めよう",
+    "url": "https://kuroco.team/blog-business-salonnayamitop10/",
+    "pass": 3
+   },
+   {
+    "quote": "倒産の背景には、集客難・人材不足・資金管理の甘さなど、複合的な経営課題が絡み合っています",
+    "url": "https://kuroco.team/blog-business-salonnayamitop10/",
+    "pass": 3
+   },
+   {
+    "quote": "美容室の店舗数は全国的に増加を続けており、新規集客の競争は年々厳しくなっています",
+    "url": "https://kuroco.team/blog-business-salonnayamitop10/",
+    "pass": 3
+   },
+   {
+    "quote": "SNS、クーポンサイト、MEO対策……集客手段が多様化するなか、「何から手をつければいいかわからない」という声は後を絶ちません",
+    "url": "https://kuroco.team/blog-business-salonnayamitop10/",
+    "pass": 3
+   },
+   {
+    "quote": "意図的・継続的な集客施策なくして、安定した新規来店は見込めません",
+    "url": "https://kuroco.team/blog-business-salonnayamitop10/",
+    "pass": 3
+   }
+  ],
+  "項目4_比較相手": [
+   {
+    "quote": "男性客は「タイパ（タイムパフォーマンス）」を強く意識しており、店内で長く待たされるストレスや、ネット予約がしづらいといった「利便性の悪さ」が、他店へ乗り換える大きな原因となっています",
+    "url": "https://hba.beauty.hotpepper.jp/search_sp/",
+    "pass": 3
+   },
+   {
+    "quote": "今のサロンに不満がなくても、「ネットで条件の良い他店を見つけた」「予約が面倒」という理由で他店へ乗り換えるシビアな傾向があります",
+    "url": "https://hba.beauty.hotpepper.jp/search_sp/",
+    "pass": 3
+   },
+   {
+    "quote": "美容医療オンラインサービス「シェアクリ」、会員数25万人・加盟店3,000店舗を突破 | 株式会社CCHのプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000106.000136651.html",
+    "pass": 3
+   },
+   {
+    "quote": "美容医療オンラインサービス「シェアクリ」、会員数25万人・加盟店3,000店舗を突破",
+    "url": "https://prtimes.jp/main/html/rd/p/000000106.000136651.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社CCH（本社：東京都板橋区、代表取締役社長：高鍬仁一、以下「CCH」）は、美容医療オンラインサービス「シェアクリ」の会員数が25万人、加盟店数が3,000店舗を突破したことをお知らせいたします",
+    "url": "https://prtimes.jp/main/html/rd/p/000000106.000136651.html",
+    "pass": 3
+   },
+   {
+    "quote": "こうした市場環境を踏まえ、当社は「美容医療を日常に」を掲げ、利用者が日頃から通う美容院やサロンを接点にサービスを届ける「シェアクリ」を展開しています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000106.000136651.html",
+    "pass": 3
+   },
+   {
+    "quote": "フリーの美容師が集まる「シェアサロン」は独立系スタッフが支持を集める流れを象徴するかのようだ",
+    "url": "https://bizgate.nikkei.com/article/DGXZQOLM088KP008102025000000?page=2",
+    "pass": 3
+   },
+   {
+    "quote": "差別化要素の多角化と「選ばれる理由」の構築",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "離職した美容師の受け皿として急成長しているのが、業務委託サロン、面貸し、シェアサロンといった",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "シェアサロンの登場により、美容師は店舗を持たずに月額固定料金や売上歩合（フリーランス側の取り分が60〜80％というケースも）で独立できるようになりました",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "スキルや集客力のあるスタイリストを引き留めるには、業務委託・シェアサロン並みの実質的な収入を提供する必要があり、",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "この中で、ある一つの要素が突出していなければ「選ばれる理由」を顧客に提示できません",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "を提供できる業態が顧客から選ばれる傾向にあります",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "これは単なる集客手段ではなく、過当競争下で「選ばれる理由」を作る経営戦略の中核です",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "美容室がエステ・ネイル・まつエクとの複合店舗化、シェアサロン業態への参入、訪問美容サービスの立ち上げ、男性専門サロンへの業態転換といった本格的な事業領域拡大を行う際に活用可能です",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "すべての顧客層を狙う「平均的に良いサロン」ではなく、特定のターゲット顧客に深く刺さる「選ばれる理由」を持つサロンを目指す必要があります",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "Q6．シェアサロンや業務委託サロンへの業態転換は検討すべきでしょうか",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "シェアサロン業態は、スタッフ教育・福利厚生・社会保険といった負担から解放される一方で、サロンとしてのブランド構築・顧客資産の蓄積が難しくなります",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "✅ 業態転換（シェアサロン化、複合店舗化）の事業性を専門家に相談したい",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "M&A総合研究所が全国で選ばれる４つの特徴をご紹介します",
+    "url": "https://mastory.jp/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "M&A総合研究所が全国で選ばれる４つの特徴",
+    "url": "https://mastory.jp/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "技術だけでなく「経営力」で選ばれるサロンへ",
+    "url": "https://kuroco.team/blog-business-salonnayamitop10/",
+    "pass": 3
+   },
+   {
+    "quote": "客単価を上げるには、価格競争から脱却できる「選ばれる理由」の設計が不可欠です",
+    "url": "https://kuroco.team/blog-business-salonnayamitop10/",
+    "pass": 3
+   },
+   {
+    "quote": "「誰にでも愛されるサロン」を目指すより、「特定の誰かに深く選ばれるサロン」を目指すほうが、集客も価格設定も安定します",
+    "url": "https://kuroco.team/blog-business-salonnayamitop10/",
+    "pass": 3
+   },
+   {
+    "quote": "昨日まで「みんなでシェア」していたはずの家賃が、いきなり自分の肩にずしっとのしかかってくる",
+    "url": "https://note.com/hitori_kaigyo/n/nb0a46082abe8",
+    "pass": 3
+   },
+   {
+    "quote": "一人美容室で長く選ばれる美容師になるために",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E7%B5%8C%E5%96%B6",
+    "pass": 3
+   },
+   {
+    "quote": "koto｜美容室が多い街で、選ばれるお店を目指して",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E7%B5%8C%E5%96%B6",
+    "pass": 3
+   },
+   {
+    "quote": "koto｜美容室が多い街で、選ばれるお店を目指して",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E9%96%8B%E6%A5%AD",
+    "pass": 3
+   }
+  ],
+  "項目5_選ばれない理由": [
+   {
+    "quote": "お客さまがサロンで感じる「満足」や「不満」を、MOT（Moment of Truth※）の視点で探ってみましょう",
+    "url": "https://hba.beauty.hotpepper.jp/search_sp/",
+    "pass": 3
+   },
+   {
+    "quote": "男性のトップは「サロンを知る」であり、次いで「事前に口コミで確認」「電話、サイトで予約」と続きます",
+    "url": "https://hba.beauty.hotpepper.jp/search_sp/",
+    "pass": 3
+   },
+   {
+    "quote": "口コミ確認やネット予約といった「来店前」のフェーズも上位",
+    "url": "https://hba.beauty.hotpepper.jp/search_sp/",
+    "pass": 3
+   },
+   {
+    "quote": "【女性：確かな技術力と口コミによる「安心感」】",
+    "url": "https://hba.beauty.hotpepper.jp/search_sp/",
+    "pass": 3
+   },
+   {
+    "quote": "女性は「施術」「仕上がり確認」が圧倒的ですが、「事前に口コミで確認」や「カウンセリング」も上位に入ります",
+    "url": "https://hba.beauty.hotpepper.jp/search_sp/",
+    "pass": 3
+   },
+   {
+    "quote": "女性は「施術」「仕上がり確認」がいずれも非常に高いスコアです",
+    "url": "https://hba.beauty.hotpepper.jp/search_sp/",
+    "pass": 3
+   },
+   {
+    "quote": "希望のスタイルにならない技術的な不満や、要望を汲み取ってもらえないミスマッチが失客へ直結します",
+    "url": "https://hba.beauty.hotpepper.jp/search_sp/",
+    "pass": 3
+   },
+   {
+    "quote": "【男性：技術不満よりも「他店の発見」や「利便性」で心変わり】",
+    "url": "https://hba.beauty.hotpepper.jp/search_sp/",
+    "pass": 3
+   },
+   {
+    "quote": "男性は「施術」への不満を抑え、",
+    "url": "https://hba.beauty.hotpepper.jp/search_sp/",
+    "pass": 3
+   },
+   {
+    "quote": "「事前に口コミで確認」「電話、サイトで予約」も上位",
+    "url": "https://hba.beauty.hotpepper.jp/search_sp/",
+    "pass": 3
+   },
+   {
+    "quote": "今のサロンに不満がなくても、「ネットで条件の良い他店を見つけた」「予約が面倒」という理由でサロンを変更するシビアな傾向があるでしょう",
+    "url": "https://hba.beauty.hotpepper.jp/search_sp/",
+    "pass": 3
+   },
+   {
+    "quote": "【男性：技術への不満と「待ち時間の長さ」などタイパの悪化が致命傷】",
+    "url": "https://hba.beauty.hotpepper.jp/search_sp/",
+    "pass": 3
+   },
+   {
+    "quote": "技術的な不満（施術）が1位ですが、特筆すべきは他ジャンルにはない",
+    "url": "https://hba.beauty.hotpepper.jp/search_sp/",
+    "pass": 3
+   },
+   {
+    "quote": "希望のデザインにならない技術的な不満や、要望を汲み取ってもらえないミスマッチが失客へ直結します",
+    "url": "https://hba.beauty.hotpepper.jp/search_sp/",
+    "pass": 3
+   },
+   {
+    "quote": "男性は「カウンセリング」や「仕上がり確認」への不満を抑え、",
+    "url": "https://hba.beauty.hotpepper.jp/search_sp/",
+    "pass": 3
+   },
+   {
+    "quote": "前述の厚生労働省による衛生行政報告の38万軒と経済センサス調査の事業所数には、約10万の差があり、これは理美容所と事業所に対する調査方法の違いが背景にあると思われ、統計の正確さも含めて、理美容ともに高い回廃業率もありどちらが実態に近いかは議論が分かれるところでしょう",
+    "url": "https://kokusaibunka.ac.jp/job/industry_salon.html",
+    "pass": 3
+   },
+   {
+    "quote": "技術専門の教員が中心に授業や就職面をサポートします",
+    "url": "https://kokusaibunka.ac.jp/job/industry_salon.html",
+    "pass": 3
+   },
+   {
+    "quote": "知識や発想力、観察力を使いながら気軽に取り組めるコンテンツを通じて、毎日の脳トレ習慣をサポートします",
+    "url": "https://bizgate.nikkei.com/article/DGXZQOLM088KP008102025000000?page=2",
+    "pass": 3
+   },
+   {
+    "quote": "美容師の高い離職率と「短命化するキャリア」",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "雇用契約のサロンと比較して、自由な働き方・高い手取り収入・初期投資の少なさという3つのメリットを提供できるため、",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "サロン向けの業務用カラー剤・トリートメント剤・パーマ液はさらに高い上昇率を示しており、円安と原材料価格の高騰が継続的に経営を圧迫しています",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "前述の通り令和6年度末の美容所数は27万7,752施設まで増加しており、人口当たりの店舗密度は世界でも突出して高い水準にあります",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "顧客が美容室を選ぶ基準は、価格・技術・立地・接客・店舗デザイン・口コミ・SNS発信力など極めて多岐にわたります",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "ロイヤルカスタマー（売上貢献度の高い顧客）が総売上に占める比率は年々高まっている",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "大手ポータルサイトへの集客依存と、それに伴う高い広告費・手数料負担",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "最も優先順位が高いのは、人材定着の基盤となる",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "これにより、客単価の高い顧客（カラー・パーマ・トリートメントを併用する層）の負担感を抑えつつ、来店頻度の高いカット顧客の単価を引き上げられます",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "タカラベルモントの調査が示す通り、消費者は「家庭では再現できない特別な体験」に高い価値を感じており、特に40〜60代のロイヤルカスタマー層に強く訴求します",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "しかも店販粗利率は施術売上より高い場合が多く、",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "Googleビジネスプロフィールの情報を充実させ、口コミに丁寧に返信し、定期的に投稿を更新することで、ホットペッパー以上の新規集客チャネルとして機能させられます",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "「店舗情報の網羅性」「写真の質と量」「口コミ件数と返信率」「投稿の更新頻度」",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "商工会・商工会議所の経営指導員のサポートを受けながら申請する仕組みになっており、初めて補助金に挑戦するサロンにも比較的取り組みやすい制度です",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "A2．いきなりの解約ではなく、依存度を段階的に下げる戦略が現実的です",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "また、親族以外への承継・従業員への事業承継が26.4%となっており、社外の第三者への引継ぎが39.3%と年々高い割合へと変化しています",
+    "url": "https://mastory.jp/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "会計士や税理士のアドバイスやサポートを受けると、解決する",
+    "url": "https://mastory.jp/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "M&Aの知識・支援実績豊富なアドバイザーがフルサポート",
+    "url": "https://mastory.jp/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "M&A総合研究所は、M&Aに関する知識・経験が豊富なM&Aアドバイザーによって、相談から成約に至るまで丁寧なサポートを提供しています",
+    "url": "https://mastory.jp/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "「技術があれば口コミで広がる」という考えは、今の市場では通用しにくくなっています",
+    "url": "https://kuroco.team/blog-business-salonnayamitop10/",
+    "pass": 3
+   },
+   {
+    "quote": "コンセプトが曖昧なサロンは自店の強みが伝わらず、集客の失敗に直結します",
+    "url": "https://kuroco.team/blog-business-salonnayamitop10/",
+    "pass": 3
+   },
+   {
+    "quote": "スパやトリートメントなど、短時間でも満足度の高いメニューを加えることで、売上効率は大きく改善できます",
+    "url": "https://kuroco.team/blog-business-salonnayamitop10/",
+    "pass": 3
+   },
+   {
+    "quote": "美容業界の抱える問題としてまず挙げられるのが「離職率が高い」という点です",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "美容業界で離職率が高い理由は一概には言えませんが、「待遇面が従業員の希望に合わない」「体力を要する仕事で負担が大きい」「休日数が少なく、拘束時間も長いため、仕事とプライベートの両立が難しい」といった要因が挙げられます",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "申請作業はIT導入支援事業者がサポートするので安心",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入支援事業者とは、申請する申請者（中小企業・小規模事業者）に対して、ITツールの販売や導入したITツールの運用相談等のサポート、及びデジタル化・AI導入補助金（旧IT導入補助金）の申請や実績報告等の事務局に提出する各種申請・手続きのサポートを行う事業者です",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "当法人では、美容業界の方はもちろん、多岐にわたる業種のお客様の申請サポートに携わらせていただいており、累計4,500件以上のサポート実績があります",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧：IT導入補助金）はデジタル化を促進し、中小企業の競争力強化を支援する注目度の高い制度です",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "事業場内最低賃金を地域別最低賃金より高い水準に設定すること",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "最も多い失敗が、交付決定が出る前に契約してしまうケースです",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "導入サービス：陣屋コネクト ゴールドサポートプラン【インボイス枠（インボイス対応類型）】",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "【インボイス枠】ソフトウェア、オプション、役務（導入費、ライセンス費、サポート費）",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "また、ソフトウェア本体だけでなく導入後の保守・活用支援まで補助対象が広がり、セキュリティ対策推進枠の上限も150万円に拡充されるなど、運用面でのサポートが一段と手厚くなった年です",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "当サイトでは店舗開業・改装の一括見積もりの依頼登録をスタッフが無料でサポートいたします！",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "また、申請手続きには、ベンダーのサポートが不可欠となります",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）の対象サービスか、また申請サポートを行なっているかなど、事前に聞いておくとスムーズでしょう",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "ITツールによってはこれらの申請手続きをサポートするサービスをしているベンダーもあるようです",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、全国150拠点のサービス網があり、導入時のサポートから利用の定着までお客さまにしっかりと寄り添いながらサポートできる点も安心いただける魅力の一つです",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）の申請サポート",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）の申請サポートについて",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "失敗しない選び方がたった3分でわかる",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "理想の演出をAIのサポートで彩る 店舗BGM",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   }
+  ],
+  "項目A_買っている道具": [
+   {
+    "quote": "ネット予約の市場は経済産業省の調査で、理容室・美容室向けの予約システムを提供するサインドの有価証券報告書が引用する数値です",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "pass": 3
+   },
+   {
+    "quote": "「ポータルサイトは新規集客の入り口、既存顧客はLINE公式アカウントや自社予約システムへ誘導する」",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "リザービア・ホットペッパービューティー（サロンボード）・カミングスーン・ビューティーメリット・STORES予約・RE:RE・KAKERUなど、美容室特化型の予約システムは多数存在します",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "POSレジ・予約システム・顧客管理システムを連携させることで、サロン経営の意思決定を「経験と勘」から「データに基づく判断」へと進化させられます",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "サブスク管理機能を持つ予約システム（ビューティーメリット、サブスクペイforエステなど）を活用すれば、運用負担も最小化できます",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "美容室では、自動シャンプー機、予約管理・顧客管理システム、POSレジシステム、勤怠管理システムといった省力化につながる投資が対象となります",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "会計ソフト・受発注ソフト・予約管理システム・顧客管理システム・POSレジ",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "A8．優先順位は「予約システム→顧客管理→キャッシュレス決済→SNS発信」の順です",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "まず予約システムを導入し、24時間予約受付とポータルサイト・LINE・自社サイトの一元管理を実現します",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "予約システム・顧客管理・POS・キャッシュレス決済・SNS集客を統合した",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "POSレジとは、お客様と金銭の授受が発生した時点で商品の販売情報を収集、管理する機能を備えたレジのことを言います",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "POSレジに関しては別記事にも解説がありますので、よろしければ併せてご覧ください",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "労働生産性の向上には、マネーフォワードやfreeeといった会計ソフトの利用も有効です",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "会計ソフトの導入により、単に記録がデジタル化するだけでなく、帳簿やレポートの自動作成や会計事務所との連携が効率的に行えるようになるなど、経理業務・売上分析の効率化を図ることができます",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "会計ソフトによっては、POSレジやECサイトとのデータ連携機能もあり、実店舗とECサイトでの売上状況管理を一元化することが可能です",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "【経理・会計】デジタル化・AI導入補助金で導入できる「会計ソフト」とは",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "なお予約ソフトによっては、POSレジや会計ソフト等と連携できるものもあるため、相乗的な生産性の向上も見込めます",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "正しく理解できてる？美容室のPOSレジトラブル時などに役立つIT基本用語「ネットにつながらない編」",
+    "url": "https://ex.salonanswer.com/column/it-hojo-2/",
+    "pass": 3
+   },
+   {
+    "quote": "PC・タブレット・POSレジ・券売機等のハードウェアも補助対象",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "最近はタブレットやiPadにPOSレジアプリをインストールして使用でき、キャッシュレス決済にも対応しているスマレジやAirレジ、USENレジなどのクラウド型のPOSレジが主流となっています",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "クラウド型POSレジを導入する際には、",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "ソフトウェアであるPOSレジアプリの導入費とハードウェアであるタブレットやiPadが補助対象経費",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "代表的なサービスでは、業種を問わず利用しやすいAirリザーブやSquare予約、ホテルや旅館などの宿泊施設に特化した予約番などの予約システムがあります",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "オンライン予約システムの導入で電話対応時間を削減し、",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "オンライン予約システムの導入により、",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "顧客管理システムや予約システムなどの導入が補助される場合があります",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "オンライン予約システムや顧客管理システムを活用することで、顧客とのやり取りが円滑化し、迅速かつ正確な対応が可能となります",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "例えば、予約管理システムや在庫管理システム、POSレジシステムなどが該当します",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "例えば飲食店ではテーブルに設置するタブレット端末からのオーダー、お客さまのスマホから注文できるモバイルオーダー、デジタル券売機、そしてそれと連携可能なクラウドPOSレジで店舗オペレーションの効率化を実現しています",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "また、美容サロン向けには予約システム「",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "この補助金を利用してのクラウドPOSレジやオーダーシステム導入のご要望がありましたらいつでもお気軽にご相談ください",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "端末レベルから独自に設計・開発 高性能なPOSレジとオーダーシステム",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "正確には「オンライン予約システム＋一部の自動応答機能」を指すことが多い",
+    "url": "https://note.com/ken_hakodate/n/nda2269bc7a3c",
+    "pass": 3
+   },
+   {
+    "quote": "：無料のネット予約システムを導入し、初回限定キャンペーンをInstagramで展開",
+    "url": "https://note.com/7_jafc/n/n779de888138c",
+    "pass": 3
+   }
+  ],
+  "項目8_導入後の変化": [
+   {
+    "quote": "業界最大の課題である「採用難」 “成功事例の共有”が打開の鍵となるか【26年ヘアサロンの展望】 - WWDJAPAN ‐ 最新ファッション＆ビューティニュース情報",
+    "url": "https://www.wwdjapan.com/articles/2296468",
+    "pass": 3
+   },
+   {
+    "quote": "業界最大の課題である「採用難」 “成功事例の共有”が打開の鍵となるか【26年ヘアサロンの展望】",
+    "url": "https://www.wwdjapan.com/articles/2296468",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、最近では新たな発想による成功事例も出始めている",
+    "url": "https://www.wwdjapan.com/articles/2296468",
+    "pass": 3
+   },
+   {
+    "quote": "メルカリが代官山で「グリーンフライデー」イベント開催 古着交換やAIでCO2削減効果を可視化",
+    "url": "https://www.wwdjapan.com/articles/2296468",
+    "pass": 3
+   },
+   {
+    "quote": "LINE公式アカウントは予約受付・クーポン配信・キャンペーン情報発信・個別メッセージのやり取りまで一元的に行えるため、ポータルサイトに支払う手数料を削減しながら、顧客との関係性を深める接点として機能します",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタルツールを活用した業務効率化と顧客体験の高度化",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "これにより、ポータルサイトに払う手数料を削減しながら、自社チャネルの集客力を強化できます",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "販路開拓・業務効率化に係る経費の3分の2、上限50万円〜200万円",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "美容師の給与水準引き上げと、それを支える業務効率化設備の導入を同時に進める場合に活用できます",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "pass": 3
+   },
+   {
+    "quote": "美容エステサロンの事業承継マニュアル！相談先や成功事例を解説！",
+    "url": "https://mastory.jp/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "pass": 3
+   },
+   {
+    "quote": "解決策3——ITツールを活用してリピート率向上と業務効率化を図る",
+    "url": "https://kuroco.team/blog-business-salonnayamitop10/",
+    "pass": 3
+   },
+   {
+    "quote": "「頑張っているのに結果が出ない」と感じたら、業務の棚卸しと効率化が先決です",
+    "url": "https://kuroco.team/blog-business-salonnayamitop10/",
+    "pass": 3
+   },
+   {
+    "quote": "「無駄な人件費を削減したいけど、何からしたらいいんだろう」",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "どのようにして、限られた人員で業務をこなせるよう、業務を効率化するか",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "「経費削減できる部分は無いか細かく見直す」「新サービスや新商品を開発するなど新たな方法で売上を増やし、経費を補填する」といった取り組みをされていることを、事業者の方からお聞きします",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "それまで人的コストを割いていた部分を削減し、その時間をお客様対応に充当することで顧客満足度の向上に繋げることができる",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "従来、人の手がかかる作業の多い業種だからこそ、ITツールの利用が業務の効率化に資する余地も大きいと言えるでしょう",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "在庫管理や売上分析、顧客管理や売上報告書の作成などが可能であり、それまで人力で行っていた作業をシステム化や自動化することで、人手不足解消や業務の効率化に繋げることができます",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "確認したい情報を見つけやすくなり、それまで調べるのに要していた時間を削減できる",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "スタッフ間でのデータの共有が容易になり、業務効率化に繋がる",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "会計ソフトの導入により、単に記録がデジタル化するだけでなく、帳簿やレポートの自動作成や会計事務所との連携が効率的に行えるようになるなど、経理業務・売上分析の効率化を図ることができます",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "そこで、予約受付や管理を自動で行えるシステムを導入することで、24時間365日いつでも予約を受け付けることができるようになり、それまで電話予約で対応していた時間も削減することが可能となります",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "業務効率化にはデジタル化・AI導入補助金の活用がおすすめ",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "申請が採択され補助金が交付されれば、自己負担額を抑えた投資が可能になりますので、業務の効率化や労働生産性の向上を目指したい事業者の方にぜひ活用していただきたい制度となっています",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）を活用して業務の効率化や労働生産性の向上に成功した事業者が多数いらっしゃいますので、「どんな規模の、どんなお店が申請しているのかな」と気になった方は、当法人の",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "pass": 3
+   },
+   {
+    "quote": "以下は、経済産業省・中国経済産業局に掲載されている導入事例です",
+    "url": "https://ex.salonanswer.com/column/it-hojo-2/",
+    "pass": 3
+   },
+   {
+    "quote": "業務効率化や収益向上が期待できるPOSシステムが補助金でお得に利用できます",
+    "url": "https://ex.salonanswer.com/column/it-hojo-2/",
+    "pass": 3
+   },
+   {
+    "quote": "上記の通り、主に弊社では今回ご案内した、IT導入補助金の申請による美容サロンでのPOSシステム導入事例が増えています",
+    "url": "https://ex.salonanswer.com/column/it-hojo-2/",
+    "pass": 3
+   },
+   {
+    "quote": "新機能のお知らせ、サロン経営に役立つコラム、導入事例のインタビューなどを更新中です",
+    "url": "https://ex.salonanswer.com/column/it-hojo-2/",
+    "pass": 3
+   },
+   {
+    "quote": "LINE公式アカウント×POS連携 小規模サロンは「関係性強化」と「業務効率向上」でコスト削減！",
+    "url": "https://ex.salonanswer.com/column/it-hojo-2/",
+    "pass": 3
+   },
+   {
+    "quote": "この補助金をうまく活用することで、中小企業や個人事業主の皆さまは経済的負担を軽減しつつ、業務効率化や人手不足の解消、顧客サービスの向上を実現できるかもしれません",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "本記事ではIT補助金を活用して導入できるツールや、飲食店や美容サロン、ホテルなどの宿泊施設での導入事例、デジタル化・AI導入補助金を活用するメリットなどを分かりやすく解説していきます",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "【事例①】飲食店の導入事例【インボイス枠（インボイス対応類型）】",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "【事例②】美容室の導入事例【インボイス枠（インボイス対応類型）】",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "【事例③】旅館の導入事例【インボイス枠（インボイス対応類型）/通常枠】",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "この補助金は、内装検討段階からシステム導入を計画することで、店舗オペレーションの自動化とコスト削減を同時に実現できる、開業時の強力な味方です",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "名称が「デジタル化・AI導入補助金」へと刷新され、AI活用による業務効率化がより重視されるようになりました",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "ロスの少ない在庫管理の実現や、棚卸の負担軽減による人件費の削減",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "人的ミスやオーダーの機会損失、人件費の削減",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "本補助金を活用することで、事業者は最小限の自己負担でITツールを導入し、業務効率化や生産性向上を図ることができます",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "業務の効率化が実現できると、従業員のスキルアップやサービスの向上にもつながり、それが顧客満足度や新規顧客の獲得にもつながっていきます",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "業務の効率化、省人化、売上アップ",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "、ホールスタッフの削減もでき",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "オンライン予約システムの導入で電話対応時間を削減し、",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "ITツールを活用し施術以外の対応時間を削減することで、",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "pass": 3
+   },
+   {
+    "quote": "この制度を活用することで、オンライン予約への対応や顧客対応のデジタル化・省力化など、店舗経営の効率化や経営改善につながるツール導入が可能になります",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "これらのツールは、業務の効率化や顧客サービスの向上に役立つものです",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "商品の在庫管理を効率化し、適切な発注や在庫調整を行えます",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "レジや会計業務を効率化し、売上データの集計や分析ができます",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "上記は一例ではありますが、どれも少人数で経営する店舗であるほど、労力削減の効果性も高く、店舗経営の効率化に直接つながるものが多いため、デジタル化・AI導入補助金（旧IT導入補助金）は有用な制度として活用されています",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "POSシステムとは？仕組みや種類を導入事例とともにわかりやすく解説",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "在庫管理システムや販売支援ツールの導入が補助されることで、業務の効率化や売り上げの向上が期待できます",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）を活用することによって、店舗経営の効率化や業績向上を図ることができます",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "ITツールの導入により、業務プロセスの効率化が可能となります",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "自動化された予約管理や在庫管理システムなどを活用することで、手作業や繁雑なタスクを削減し、時間と手間を節約できます",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "例えば飲食店ではテーブルに設置するタブレット端末からのオーダー、お客さまのスマホから注文できるモバイルオーダー、デジタル券売機、そしてそれと連携可能なクラウドPOSレジで店舗オペレーションの効率化を実現しています",
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "pass": 3
+   },
+   {
+    "quote": "AIを活用した業務効率化や、利益率を高めるための具体的な施策に関する記事が集まっています",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E7%B5%8C%E5%96%B6",
+    "pass": 3
+   },
+   {
+    "quote": "1. 最新技術による業務効率化",
+    "url": "https://note.com/7_jafc/n/n779de888138c",
+    "pass": 3
+   },
+   {
+    "quote": "予約管理、顧客データ分析、在庫管理、SNSマーケティングなど、美容室の日常業務の多くは最新のツールで効率化できます",
+    "url": "https://note.com/7_jafc/n/n779de888138c",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "40代からの働き方と“一人 美容室 ” - note 40代からの働き方と“一人 美容室 ” - note note https://note.com > キャリア > 起業・独立",
+    "url": "https://note.com/maruu0703/n/n78e6c6a414a8",
+    "pass": 3
+   },
+   {
+    "quote": "美容室経営 で一番大変なことは｜はやし まさゆき - note 美容室経営 で一番大変なことは｜はやし まさゆき - note note https://note.com > ビジネス > 人事・労務・採用",
+    "url": "https://note.com/hitori_kaigyo/n/nb0a46082abe8",
+    "pass": 3
+   },
+   {
+    "quote": "個人経営 の 美容室 がAI予約とSNS集客で新規客を3ヶ月で1.5倍 ... 個人経営 の 美容室 がAI予約とSNS集客で新規客を3ヶ月で1.5倍 ... note https://note.com > ビジネス > マーケティング",
+    "url": "https://note.com/ken_hakodate/n/nda2269bc7a3c",
+    "pass": 3
+   },
+   {
+    "quote": "美容室経営 の人気・新着記事まとめ - note 美容室経営 の人気・新着記事まとめ - note note https://note.com > ビジネス > ビジネス全般",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E7%B5%8C%E5%96%B6",
+    "pass": 3
+   },
+   {
+    "quote": "美容室 開業の人気・新着記事まとめ - note 美容室 開業の人気・新着記事まとめ - note note https://note.com > tag > 美容室開業",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E9%96%8B%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "自己紹介～どん底から這い上がった男が教える、 美容室経営 自己紹介～どん底から這い上がった男が教える、 美容室経営 note https://note.com > ビジネス > 経営・マネジメント",
+    "url": "https://note.com/7_jafc/n/n779de888138c",
+    "pass": 3
+   },
+   {
+    "quote": "1人 美容室 を11年続けて、やって良かったと思う3つのこと - note 1人 美容室 を11年続けて、やって良かったと思う3つのこと - note note https://note.com > 美容 > 美容全般",
+    "url": "https://note.com/ample_lemur6481/n/na40a510afa0a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "「４０代からの働き方と“一人美容室”」｜hoshie_étru🌱𓂃 大人のためのプライベートサロン🌿.∘1人美容室",
+    "url": "https://note.com/maruu0703/n/n78e6c6a414a8",
+    "pass": 3
+   },
+   {
+    "quote": "hoshie_étru🌱𓂃 大人のためのプライベートサロン🌿.∘1人美容室",
+    "url": "https://note.com/maruu0703/n/n78e6c6a414a8",
+    "pass": 3
+   },
+   {
+    "quote": "「４０代で独立、なぜ“ひとり美容室”という選択をしたか」",
+    "url": "https://note.com/maruu0703/n/n78e6c6a414a8",
+    "pass": 3
+   },
+   {
+    "quote": "40代を目前としたある時期、悶々とする日が増え、好きだった美容の仕事が",
+    "url": "https://note.com/maruu0703/n/n78e6c6a414a8",
+    "pass": 3
+   },
+   {
+    "quote": "急に楽しさや、やりがいを見出せない日々が続くようになり、",
+    "url": "https://note.com/maruu0703/n/n78e6c6a414a8",
+    "pass": 3
+   },
+   {
+    "quote": "この業界で昔から言われている“４０歳定年説”が脳裏によぎりました。",
+    "url": "https://note.com/maruu0703/n/n78e6c6a414a8",
+    "pass": 3
+   },
+   {
+    "quote": "２０代は朝から深夜まで「とにかくがむしゃらに頑張る」",
+    "url": "https://note.com/maruu0703/n/n78e6c6a414a8",
+    "pass": 3
+   },
+   {
+    "quote": "３０代はライフステージの変化と仕事のバランス、やりがいについて考える。",
+    "url": "https://note.com/maruu0703/n/n78e6c6a414a8",
+    "pass": 3
+   },
+   {
+    "quote": "美容室経営で一番大変なことは｜はやし まさゆき",
+    "url": "https://note.com/hitori_kaigyo/n/nb0a46082abe8",
+    "pass": 3
+   },
+   {
+    "quote": "美容室を経営してて「一番大変なことって何ですか？」って聞かれたら、僕は迷わずこう答えます。",
+    "url": "https://note.com/hitori_kaigyo/n/nb0a46082abe8",
+    "pass": 3
+   },
+   {
+    "quote": "集客？もちろん大事です。でも集客は工夫すればある程度は返ってきます。",
+    "url": "https://note.com/hitori_kaigyo/n/nb0a46082abe8",
+    "pass": 3
+   },
+   {
+    "quote": "一方で採用は、本当に読めない。お金をかけても来ないときは来ないし、せっかく来ても「ずっといてくれるかどうか」は最後までわからない。これが経営者として一番しんどいところだと思ってます。",
+    "url": "https://note.com/hitori_kaigyo/n/nb0a46082abe8",
+    "pass": 3
+   },
+   {
+    "quote": "例えば駅前に家賃50万の物件を借りて、5人でスタートしたとします。",
+    "url": "https://note.com/hitori_kaigyo/n/nb0a46082abe8",
+    "pass": 3
+   },
+   {
+    "quote": "最初は1人あたり10万の負担だから「まあなんとかなるかな」って思う。",
+    "url": "https://note.com/hitori_kaigyo/n/nb0a46082abe8",
+    "pass": 3
+   },
+   {
+    "quote": "残った2人で50万を背負わないといけなくなるんですよ。",
+    "url": "https://note.com/hitori_kaigyo/n/nb0a46082abe8",
+    "pass": 3
+   },
+   {
+    "quote": "昨日まで「みんなでシェア」していたはずの家賃が、いきなり自分の肩にずしっとのしかかってくる。",
+    "url": "https://note.com/hitori_kaigyo/n/nb0a46082abe8",
+    "pass": 3
+   },
+   {
+    "quote": "個人経営の美容室がAI予約とSNS集客で新規客を3ヶ月で1.5倍にした実話：40代オーナーがほぼ無料ツールだけで回した具体手順と数字｜KEN@DX/AI布教したい",
+    "url": "https://note.com/ken_hakodate/n/nda2269bc7a3c",
+    "pass": 3
+   },
+   {
+    "quote": "個人経営の美容室がAI予約とSNS集客で新規客を3ヶ月で1.5倍にした実話：40代オーナーがほぼ無料ツールだけで回した具体手順と数字",
+    "url": "https://note.com/ken_hakodate/n/nda2269bc7a3c",
+    "pass": 3
+   },
+   {
+    "quote": "月6万円の広告費をゼロにして、新規客が1.5倍になった",
+    "url": "https://note.com/ken_hakodate/n/nda2269bc7a3c",
+    "pass": 3
+   },
+   {
+    "quote": "「3ヶ月で新規客が1.5倍になったって本当ですか？ しかも月6万円かけてたホットペッパーを解約して？」",
+    "url": "https://note.com/ken_hakodate/n/nda2269bc7a3c",
+    "pass": 3
+   },
+   {
+    "quote": "最初にこれを聞いたとき、正直信じなかった。美容室の話ならなおさら。",
+    "url": "https://note.com/ken_hakodate/n/nda2269bc7a3c",
+    "pass": 3
+   },
+   {
+    "quote": "私は38歳、IT会社員（江東区在住）。元々BI（ビジネスインテリジェンス）エンジニアとして5年間データを掘り続け、その後は広告運用、PM、そしてここ2年はAI導入支援という何でも屋みたいなキャリアをたどってきた。「AIで仕事が変わる」という話なら週に何度も聞いているし、自分でもそれなりの実例を見てきたつもりだった。",
+    "url": "https://note.com/ken_hakodate/n/nda2269bc7a3c",
+    "pass": 3
+   },
+   {
+    "quote": "でも美容室は別格だと思っていた。技術職で、リピートが命で、口コミと立地で全部決まるビジネス。AIが入る余地なんてあるのか、と。",
+    "url": "https://note.com/ken_hakodate/n/nda2269bc7a3c",
+    "pass": 3
+   },
+   {
+    "quote": "![スマートフォンで予約確認画面を操作している40代の女性オーナー、3席だけの小さな個人美容室の内観、カット台の鏡にホワイトボードの予約表が映り込んでいる]()",
+    "url": "https://note.com/ken_hakodate/n/nda2269bc7a3c",
+    "pass": 3
+   },
+   {
+    "quote": "美容室経営の人気・新着記事まとめ｜note",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E7%B5%8C%E5%96%B6",
+    "pass": 3
+   },
+   {
+    "quote": "集客やスタッフ育成、数値管理など美容室経営における実務的な課題が扱われています。",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E7%B5%8C%E5%96%B6",
+    "pass": 3
+   },
+   {
+    "quote": "AIを活用した業務効率化や、利益率を高めるための具体的な施策に関する記事が集まっています。",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E7%B5%8C%E5%96%B6",
+    "pass": 3
+   },
+   {
+    "quote": "集客やスタッフ育成、数値管理など美容室経営における実務的な課題が扱われていま…",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E7%B5%8C%E5%96%B6",
+    "pass": 3
+   },
+   {
+    "quote": "美容室を夫婦で15年経営する私が、Webの勉強を始めたワケ",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E7%B5%8C%E5%96%B6",
+    "pass": 3
+   },
+   {
+    "quote": "【自己紹介】頑張っているのに、お金が残らない。そんな毎日を見直すために｜Ouri Works",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E7%B5%8C%E5%96%B6",
+    "pass": 3
+   },
+   {
+    "quote": "「わたし、ずっとアシスタントでいいんです」その言葉を受け止められる美容室ですか？",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E7%B5%8C%E5%96%B6",
+    "pass": 3
+   },
+   {
+    "quote": "美容室のしくじらない先生｜うつのみやの美材屋",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E7%B5%8C%E5%96%B6",
+    "pass": 3
+   },
+   {
+    "quote": "美容室開業の人気・新着記事まとめ｜note",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E9%96%8B%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "美容師が独立してサロンを運営するための、資金計画や物件選び、保健所への届出といった実務を扱います。",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E9%96%8B%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "開業準備の具体的な手順や、集客・経営における成功と失敗の体験談が集まっています。",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E9%96%8B%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "美容師が独立してサロンを運営するための、資金計画や物件選び、保健所への届出と…",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E9%96%8B%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "創業計画書の数字、どうやって決める？｜売上・経費の根拠を自分で作る方法",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E9%96%8B%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "美容師の働き方、全部やってみた。｜第4回 42歳で一人美容室を開業。売上よりも大切にしたかったこと",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E9%96%8B%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "美容師の働き方、全部やってみた💰〜それぞれの働き方と、お金の話〜",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E9%96%8B%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "自己紹介～どん底から這い上がった男が教える、美容室経営～｜渡邊耕太│美容室の経営概論",
+    "url": "https://note.com/7_jafc/n/n779de888138c",
+    "pass": 3
+   },
+   {
+    "quote": "自己紹介～どん底から這い上がった男が教える、美容室経営～",
+    "url": "https://note.com/7_jafc/n/n779de888138c",
+    "pass": 3
+   },
+   {
+    "quote": "多くの美容室オーナーさんが日々、こんな不安と向き合っています。",
+    "url": "https://note.com/7_jafc/n/n779de888138c",
+    "pass": 3
+   },
+   {
+    "quote": "「このまま赤字が続いたら店を閉めるしかない…」",
+    "url": "https://note.com/7_jafc/n/n779de888138c",
+    "pass": 3
+   },
+   {
+    "quote": "「新しい美容室がまた近くにオープンする…」",
+    "url": "https://note.com/7_jafc/n/n779de888138c",
+    "pass": 3
+   },
+   {
+    "quote": "そんな孤独な戦いを続ける姿を、私はこれまで数多く見てきました。その苦しみ、不安、そして希望を失いかけている気持ち—私にはよく分かります。なぜなら、私自身もどん底からの再生を経験してきたからです。",
+    "url": "https://note.com/7_jafc/n/n779de888138c",
+    "pass": 3
+   },
+   {
+    "quote": "私の幼い頃の記憶は、「貧しさ」との戦いの連続でした。",
+    "url": "https://note.com/7_jafc/n/n779de888138c",
+    "pass": 3
+   },
+   {
+    "quote": "父が事業に失敗し、夜逃げ同然で引っ越した古いアパート。電気が止められた夜、ろうそくの光で宿題をした日々。冬は水道が凍り、冷たい水で震えながら体を洗った記憶。",
+    "url": "https://note.com/7_jafc/n/n779de888138c",
+    "pass": 3
+   },
+   {
+    "quote": "1人美容室を11年続けて、やって良かったと思う3つのこと｜hitorisalon_real",
+    "url": "https://note.com/ample_lemur6481/n/na40a510afa0a",
+    "pass": 3
+   },
+   {
+    "quote": "1人美容室を11年続けて、やって良かったと思う3つのこと",
+    "url": "https://note.com/ample_lemur6481/n/na40a510afa0a",
+    "pass": 3
+   },
+   {
+    "quote": "「これはやっておいて良かったな」と思うことがあります。",
+    "url": "https://note.com/ample_lemur6481/n/na40a510afa0a",
+    "pass": 3
+   },
+   {
+    "quote": "売上を一気に上げるような方法でもありません。",
+    "url": "https://note.com/ample_lemur6481/n/na40a510afa0a",
+    "pass": 3
+   },
+   {
+    "quote": "ただ、すべてのお客様に同じ接客をしているわけではありません。",
+    "url": "https://note.com/ample_lemur6481/n/na40a510afa0a",
+    "pass": 3
+   },
+   {
+    "quote": "自分のことをあまり話したくない人もいます。",
+    "url": "https://note.com/ample_lemur6481/n/na40a510afa0a",
+    "pass": 3
+   },
+   {
+    "quote": "だから私は、その人がどんなタイプなのかを見ながら、",
+    "url": "https://note.com/ample_lemur6481/n/na40a510afa0a",
+    "pass": 3
+   },
+   {
+    "quote": "話す内容や距離感を変えるようにしています。",
+    "url": "https://note.com/ample_lemur6481/n/na40a510afa0a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "なぜ今、異業種の 経営 者に「 美容室経営 」なのか なぜ今、異業種の 経営 者に「 美容室経営 」なのか X https://x.com > @sakanori1011",
+    "url": "https://x.com/sakanori1011/article/2089119109179117718",
+    "pass": 3
+   },
+   {
+    "quote": "個室 美容室経営 のごもさん (@gomosan_) / X 個室 美容室経営 のごもさん (@gomosan_) / X X https://x.com > gomosan_",
+    "url": "https://x.com/gomosan_",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "中谷 仁彦 - 美容室 グループ向け 経営 顧問 - LinkedIn 中谷 仁彦 - 美容室 グループ向け 経営 顧問 - LinkedIn LinkedIn https://jp.linkedin.com > 仁彦-中谷-183b273a6",
+    "url": "https://jp.linkedin.com/in/%E4%BB%81%E5%BD%A6-%E4%B8%AD%E8%B0%B7-183b273a6",
+    "pass": 3
+   },
+   {
+    "quote": "小川 Ogawa 敏輝 Toshiki - 理容室勤務0からバーバーを開業 ... 小川 Ogawa 敏輝 Toshiki - 理容室勤務0からバーバーを開業 ... LinkedIn https://jp.linkedin.com > 敏輝-toshiki-小川-ogawa-590a5...",
+    "url": "https://jp.linkedin.com/in/%E6%95%8F%E8%BC%9D-toshiki-%E5%B0%8F%E5%B7%9D-ogawa-590a52175",
+    "pass": 3
+   },
+   {
+    "quote": "Mark Steven Lewis is owner of Sanctuary Hair Salon | LinkedIn Mark Steven Lewis is owner of Sanctuary Hair Salon | LinkedIn LinkedIn https://www.linkedin.com > markstev...",
+    "url": "https://www.linkedin.com/in/markstevenlewis",
+    "pass": 3
+   },
+   {
+    "quote": "Jennifer Donnellan - Salon Owner - Hair Stylist - LinkedIn Jennifer Donnellan - Salon Owner - Hair Stylist - LinkedIn LinkedIn https://www.linkedin.com > jendonne...",
+    "url": "https://www.linkedin.com/in/jendonnellan",
+    "pass": 3
+   },
+   {
+    "quote": "Kristina Cirasunda - Salon Owner at Euphoria Color and Hair ... Kristina Cirasunda - Salon Owner at Euphoria Color and Hair ... LinkedIn https://www.linkedin.com > euphoria...",
+    "url": "https://www.linkedin.com/in/euphoriacolorsalon",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "美容室 独立を考え始めると、多くの方が技術や集客のことを ... 美容室 独立を考え始めると、多くの方が技術や集客のことを ... Facebook https://www.facebook.com > nagaoka.tax > posts > 美容...",
+    "url": "https://www.facebook.com/nagaoka.tax/posts/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E7%8B%AC%E7%AB%8B%E3%82%92%E8%80%83%E3%81%88%E5%A7%8B%E3%82%81%E3%82%8B%E3%81%A8%E5%A4%9A%E3%81%8F%E3%81%AE%E6%96%B9%E3%81%8C%E6%8A%80%E8%A1%93%E3%82%84%E9%9B%86%E5%AE%A2%E3%81%AE%E3%81%93%E3%81%A8%E3%82%92%E8%80%83%E3%81%88%E3%81%BE%E3%81%99%E3%81%A7%E3%82%82%E5%AE%9F%E3%81%AF%E3%81%A9%E3%82%93%E3%81%AA%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%92%E4%BD%9C%E3%82%8B%E3%81%8B%E3%82%82%E3%82%B5%E3%83%AD%E3%83%B3%E7%B5%8C%E5%96%B6%E3%81%A7%E3%81%AF%E3%81%A8%E3%81%A6%E3%82%82%E5%A4%A7%E5%88%87%E3%81%AA%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E3%81%A7%E3%81%99%E4%BE%A1%E6%A0%BC%E3%82%92%E6%B1%BA%E3%82%81%E3%82%8B%E5%89%8D%E3%81%AB%E8%80%83%E3%81%88%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%E3%81%8A/122244186134280698/",
+    "pass": 3
+   },
+   {
+    "quote": "美容室 の独立・開業を目指す皆様へ向けた「失敗 ... - Facebook 美容室 の独立・開業を目指す皆様へ向けた「失敗 ... - Facebook Facebook https://www.facebook.com > ... > Videos",
+    "url": "https://www.facebook.com/100080353583874/videos/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%81%AE%E7%8B%AC%E7%AB%8B%E9%96%8B%E6%A5%AD%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%99%E7%9A%86%E6%A7%98%E3%81%B8%E5%90%91%E3%81%91%E3%81%9F%E5%A4%B1%E6%95%97%E3%81%97%E3%81%AA%E3%81%84%E7%BE%8E%E5%AE%B9%E5%AE%A4%E9%96%8B%E6%A5%AD%E7%B5%8C%E5%96%B6%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB%E7%AC%AC5%E5%9B%9E%E3%81%AE%E3%83%86%E3%83%BC%E3%83%9E%E3%81%AF%E5%8F%8E%E6%94%AF%E8%A8%88%E7%94%BB%EF%B8%8F%E9%9B%A3%E3%81%97%E3%81%9D%E3%81%86%E3%81%A7%E3%81%99%E3%81%8C%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%82%92%E9%96%8B%E6%A5%AD%E3%81%97%E3%81%A6%E7%A2%BA%E5%AE%9F%E3%81%AB%E9%BB%92%E5%AD%97%E5%8C%96%E3%81%95%E3%81%9B%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AB%E3%81%AF%E9%81%BF%E3%81%91%E3%81%A6%E9%80%9A/2858272944572617/",
+    "pass": 3
+   }
+  ],
+  "項目3_目の高さ": [
+   {
+    "quote": "このブログでは、以下のようなテーマで実践的な情報をお届けしていきます",
+    "url": "https://note.com/7_jafc/n/n779de888138c",
+    "pass": 3
+   },
+   {
+    "quote": ": 低予算で効果を出す、地域密着型SNS戦略の実例",
+    "url": "https://note.com/7_jafc/n/n779de888138c",
+    "pass": 3
+   }
+  ]
+ },
+ "figures": {
+  "事業所数": [
+   {
+    "value": "162,431",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "quote": "割合の分母は全国の事業所数（162,431事業所）と全国の人口です"
+   }
+  ],
+  "金額_万円": [
+   {
+    "value": "7,421",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "quote": "7,421万円（1.5%）"
+   },
+   {
+    "value": "1,106",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "quote": "区分「美容業」の1事業所あたりの年間売上高は約1,106万円、従業者1人あたりは約467万円です（2020年、売上を把握できた事業所の平均）"
+   },
+   {
+    "value": "467",
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "quote": "区分「美容業」の1事業所あたりの年間売上高は約1,106万円、従業者1人あたりは約467万円です（2020年、売上を把握できた事業所の平均）"
+   },
+   {
+    "value": "8,400",
+    "url": "https://prtimes.jp/main/html/rd/p/000000106.000136651.html",
+    "quote": "資本金：8,400万円"
+   },
+   {
+    "value": "8400",
+    "url": "https://prtimes.jp/main/html/rd/p/000000106.000136651.html",
+    "quote": "8400万円"
+   },
+   {
+    "value": "1000",
+    "url": "https://www.wwdjapan.com/articles/2296468",
+    "quote": "美容室の倒産（負債1000万円以上、法的整理）は、2025年に235件発生した"
+   },
+   {
+    "value": "1,000",
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "quote": "倒産した美容室の9割超は資本金1,000万円未満の小規模経営であり、設立から倒産までの平均期間も"
+   },
+   {
+    "value": "2,000",
+    "url": "https://mastory.jp/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "quote": "譲渡金額は2,000万円で、"
+   },
+   {
+    "value": "450",
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "quote": "補助額・補助率・対象経費（対象ツール）は申請枠・類型によって異なりますが、全体で補助額は最大450万円、補助率は1/2～4/5になっています"
+   },
+   {
+    "value": "60",
+    "url": "https://ex.salonanswer.com/column/it-hojo-2/",
+    "quote": "仮に60万円の設備投資なら、そのうち40万円が後で国から返ってくることになります"
+   },
+   {
+    "value": "40",
+    "url": "https://ex.salonanswer.com/column/it-hojo-2/",
+    "quote": "仮に60万円の設備投資なら、そのうち40万円が後で国から返ってくることになります"
+   },
+   {
+    "value": "80",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "quote": "インボイス枠での申請で本来なら80万円以上かかる費用が、補助金の活用で約1/3の費用で導入"
+   },
+   {
+    "value": "5",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "quote": "19.5万円"
+   },
+   {
+    "value": "2",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "quote": "39.2万円"
+   },
+   {
+    "value": "8",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "quote": "21.8万円"
+   },
+   {
+    "value": "4",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "quote": "17.4万円"
+   },
+   {
+    "value": "150",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "quote": "合計150万円以上の補助金交付"
+   },
+   {
+    "value": "50",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "quote": "補助率と補助金額については、メインのデジタル化基盤導入類型では、ITツールの補助率が3/4（50万円以下）、2/3（50万円超～350万円）と高めに設定されていました"
+   },
+   {
+    "value": "350",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "quote": "補助率と補助金額については、メインのデジタル化基盤導入類型では、ITツールの補助率が3/4（50万円以下）、2/3（50万円超～350万円）と高めに設定されていました"
+   },
+   {
+    "value": "450",
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "quote": "通常枠では補助金額が5万円～450万円、デジタル化基盤導入枠では小規模事業者を対象に上限50万円から350万円が設定されています"
+   },
+   {
+    "value": "6",
+    "url": "https://note.com/ken_hakodate/n/nda2269bc7a3c",
+    "quote": "月6万円の広告費をゼロにして、新規客が1.5倍になった"
+   },
+   {
+    "value": "10",
+    "url": "https://note.com/ken_hakodate/n/nda2269bc7a3c",
+    "quote": "業界大手リクルートが運営するホットペッパービューティーへの掲載料は、エリアや掲載ランクによって月3万〜10万円台が相場"
+   },
+   {
+    "value": "7",
+    "url": "https://note.com/ken_hakodate/n/nda2269bc7a3c",
+    "quote": "集客力はあるが、月3〜7万円のコストと、クーポン競争の消耗がついてくる"
+   },
+   {
+    "value": "100",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E7%B5%8C%E5%96%B6",
+    "quote": "美容室経営の貯金はいくら必要？100万円では足りないとコロナで気づいた話"
+   },
+   {
+    "value": "300",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E7%B5%8C%E5%96%B6",
+    "quote": "月商300万円なのにお金が残らない？美容サロンが売上より利益を見るべき理由【経営改善編 第1弾】"
+   },
+   {
+    "value": "1,000",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E7%B5%8C%E5%96%B6",
+    "quote": "約1,000万円の借金から始まった美容室経営"
+   },
+   {
+    "value": "300",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E9%96%8B%E6%A5%AD",
+    "quote": "ベトナムで会社を作るのに「300万円」と言われた"
+   },
+   {
+    "value": "30",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E9%96%8B%E6%A5%AD",
+    "quote": "実際は30万円だった ― 会社設立の実務、全部書く"
+   },
+   {
+    "value": "900",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E9%96%8B%E6%A5%AD",
+    "quote": "第2話｜900万円を使って美容室を作った 内装工事編"
+   },
+   {
+    "value": "1,300",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E9%96%8B%E6%A5%AD",
+    "quote": "元時給600円の貧乏美容師だった僕が、SNS投稿ゼロで開業2年目に1,300万円を売り上げた話"
+   },
+   {
+    "value": "100",
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E9%96%8B%E6%A5%AD",
+    "quote": "業務委託と独立、売上100万円なら私は独立を勧めます"
+   }
+  ]
+ },
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004040081",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/library/faq/faq06/faq06b10.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crex-data.com/industry/education/beauty-salon/salon-count-structure",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.e-census2026.go.jp/document/pdf/howto_12.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ribiyo-news.jp/?p=38942",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hba.beauty.hotpepper.jp/search_sp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/chainonsakaguchi/n/n489a96e52c08",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lumierre.jp/research/market/biyo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kokusaibunka.ac.jp/job/industry_salon.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000106.000136651.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bizgate.nikkei.com/article/DGXZQOLM088KP008102025000000?page=2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wwdjapan.com/articles/2296468",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mastory.jp/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kuroco.team/blog-business-salonnayamitop10/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3day-printer.com/media/purchase-implementation/request-individual/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.sharelab.jp/study/price/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-side-business-guide-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ex.salonanswer.com/column/it-hojo-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://samurai-law.com/hojokin/it13/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://usen.com/column/pos/ithojo-merit.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bookedin.com/blog/hair-salon-industry-statistics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sbdcnet.org/small-business-research-reports/beauty-salon/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://scholarworks.waldenu.edu/cgi/viewcontent.cgi?article=14235&context=dissertations",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.uschamber.com/co/run/technology/salon-software-options",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://startbusinessbystate.com/salon-industry-statistics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/maruu0703/n/n78e6c6a414a8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hitori_kaigyo/n/nb0a46082abe8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ken_hakodate/n/nda2269bc7a3c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/sakanori1011/article/2089119109179117718",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/gomosan_",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/%E4%BB%81%E5%BD%A6-%E4%B8%AD%E8%B0%B7-183b273a6",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/%E6%95%8F%E8%BC%9D-toshiki-%E5%B0%8F%E5%B7%9D-ogawa-590a52175",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nagaoka.tax/posts/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E7%8B%AC%E7%AB%8B%E3%82%92%E8%80%83%E3%81%88%E5%A7%8B%E3%82%81%E3%82%8B%E3%81%A8%E5%A4%9A%E3%81%8F%E3%81%AE%E6%96%B9%E3%81%8C%E6%8A%80%E8%A1%93%E3%82%84%E9%9B%86%E5%AE%A2%E3%81%AE%E3%81%93%E3%81%A8%E3%82%92%E8%80%83%E3%81%88%E3%81%BE%E3%81%99%E3%81%A7%E3%82%82%E5%AE%9F%E3%81%AF%E3%81%A9%E3%82%93%E3%81%AA%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%92%E4%BD%9C%E3%82%8B%E3%81%8B%E3%82%82%E3%82%B5%E3%83%AD%E3%83%B3%E7%B5%8C%E5%96%B6%E3%81%A7%E3%81%AF%E3%81%A8%E3%81%A6%E3%82%82%E5%A4%A7%E5%88%87%E3%81%AA%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E3%81%A7%E3%81%99%E4%BE%A1%E6%A0%BC%E3%82%92%E6%B1%BA%E3%82%81%E3%82%8B%E5%89%8D%E3%81%AB%E8%80%83%E3%81%88%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%E3%81%8A/122244186134280698/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100080353583874/videos/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%81%AE%E7%8B%AC%E7%AB%8B%E9%96%8B%E6%A5%AD%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%99%E7%9A%86%E6%A7%98%E3%81%B8%E5%90%91%E3%81%91%E3%81%9F%E5%A4%B1%E6%95%97%E3%81%97%E3%81%AA%E3%81%84%E7%BE%8E%E5%AE%B9%E5%AE%A4%E9%96%8B%E6%A5%AD%E7%B5%8C%E5%96%B6%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB%E7%AC%AC5%E5%9B%9E%E3%81%AE%E3%83%86%E3%83%BC%E3%83%9E%E3%81%AF%E5%8F%8E%E6%94%AF%E8%A8%88%E7%94%BB%EF%B8%8F%E9%9B%A3%E3%81%97%E3%81%9D%E3%81%86%E3%81%A7%E3%81%99%E3%81%8C%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%82%92%E9%96%8B%E6%A5%AD%E3%81%97%E3%81%A6%E7%A2%BA%E5%AE%9F%E3%81%AB%E9%BB%92%E5%AD%97%E5%8C%96%E3%81%95%E3%81%9B%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AB%E3%81%AF%E9%81%BF%E3%81%91%E3%81%A6%E9%80%9A/2858272944572617/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E7%B5%8C%E5%96%B6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E9%96%8B%E6%A5%AD",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/7_jafc/n/n779de888138c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ample_lemur6481/n/na40a510afa0a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/in/markstevenlewis",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/jendonnellan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/euphoriacolorsalon",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "美容室（個人経営） 事業所数 経済センサス 従業者数 統計",
+   "results": [
+    "https://www.e-stat.go.jp/dbview?sid=0004040081",
+    "https://www.stat.go.jp/library/faq/faq06/faq06b10.html",
+    "https://www.crex-data.com/industry/education/beauty-salon/salon-count-structure",
+    "https://www.e-census2026.go.jp/document/pdf/howto_12.pdf",
+    "https://ribiyo-news.jp/?p=38942",
+    "https://www.intage-research.co.jp/ongoing-research/single---id-59.html",
+    "https://lumierre.jp/research/market/biyo/",
+    "https://kokusaibunka.ac.jp/job/industry_salon.html",
+    "https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/betsu/rodo/keisen28/documents/keisen28-3-riyou.pdf",
+    "https://www.e-stat.go.jp/stat-search/database?layout=dataset&statdisp_id=0004003966"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "美容室（個人経営） 業界団体 会員数 加盟店数",
+   "results": [
+    "https://www.crex-data.com/industry/education/beauty-salon/salon-count-structure",
+    "https://hba.beauty.hotpepper.jp/search_sp/",
+    "https://note.com/chainonsakaguchi/n/n489a96e52c08",
+    "https://lumierre.jp/research/market/biyo/",
+    "https://kokusaibunka.ac.jp/job/industry_salon.html",
+    "https://prtimes.jp/main/html/rd/p/000000106.000136651.html",
+    "https://jabs.or.jp/wp-content/uploads/2020/05/youbou.pdf",
+    "https://www.mhlw.go.jp/bunya/kenkou/seikatsu-eisei22/14-02.html",
+    "https://ppc-master.jp/autohp/guide/beauty-keiei/",
+    "https://ai.netoco.jp/美容室業界の市場規模/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "美容室（個人経営） 社長 インタビュー 人手不足 後継者 課題",
+   "results": [
+    "https://bizgate.nikkei.com/article/DGXZQOLM088KP008102025000000?page=2",
+    "https://www.wwdjapan.com/articles/2296468",
+    "https://www.11consul.com/2026/05/02/biyogyogyoukadai/",
+    "https://mastory.jp/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "https://kuroco.team/blog-business-salonnayamitop10/",
+    "https://www.ondeck.jp/sector/beautysalon",
+    "https://note.com/revol_hirai/n/n8a7c0627b96d",
+    "https://canaeru.usen.com/interview/funds/p28/",
+    "https://kaigyo.beautygarage.jp/archives/5211",
+    "https://salog.jp/2026/07/04/美容室の人手不足の原因と対策｜辞めない組織の/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "美容室（個人経営） 3Dプリンター 導入事例 価格 小規模",
+   "results": [
+    "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "https://www.youtube.com/watch?v=yEDFh7XUl3Y",
+    "https://3day-printer.com/media/purchase-implementation/request-individual/",
+    "https://news.sharelab.jp/study/price/",
+    "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-side-business-guide-2026",
+    "https://i-maker.jp/blog/business-use-3dprinter-price-22052.html?srsltid=AY6E962Tu1hXa2PWV1Cp7HaK7ovSDRnIwz4yDNVzNMFjglBRpP5-oTML",
+    "https://monoto.co.jp/sp-3dprinter-knowledge/",
+    "https://make.dmm.com/print/case/biz/",
+    "https://www.ricoh.co.jp/3dp/case"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "美容室（個人経営） ソフト 月額 導入 IT導入補助金",
+   "results": [
+    "https://g1info.jp/2024/02/09/it-hojokin-beautysalon/",
+    "https://ex.salonanswer.com/column/it-hojo-2/",
+    "https://www.shop-reform.com/owner/subsidy/ithojyo",
+    "https://www.instagram.com/p/DVzgv-rAZe_/",
+    "https://samurai-law.com/hojokin/it48/",
+    "https://usen.com/column/pos/ithojo-merit.html",
+    "https://it-shien.smrj.go.jp/applicant/subsidy/normal/",
+    "https://bionly.jp/tag/post_tag-222/",
+    "http://www.salondenet.tokyo/service/smooth_ithojo.html",
+    "https://carearc.co.jp/blog/4528/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "hair salon owner small business owners statistics establishments employees spending software",
+   "results": [
+    "https://bookedin.com/blog/hair-salon-industry-statistics/",
+    "https://www.sbdcnet.org/small-business-research-reports/beauty-salon/",
+    "https://scholarworks.waldenu.edu/cgi/viewcontent.cgi?article=14235&context=dissertations",
+    "https://www.uschamber.com/co/run/technology/salon-software-options",
+    "https://startbusinessbystate.com/salon-industry-statistics/",
+    "https://salontarget.com/affordable-salon-software-solutions-for-small-businesses/",
+    "https://www.vagaro.com/learn/how-much-do-salon-owners-make",
+    "https://iahd.net/wp-content/uploads/2021/04/2020economicsnapshotofthesalonindustry.pdf",
+    "https://chairlyo.com/blogs/salon-management-system-guide",
+    "https://worldmetrics.org/professional-salon-industry-statistics/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 美容室（個人経営）",
+   "results": [
+    "https://note.com/maruu0703/n/n78e6c6a414a8",
+    "https://note.com/hitori_kaigyo/n/nb0a46082abe8",
+    "https://note.com/ken_hakodate/n/nda2269bc7a3c",
+    "https://note.com/apt_tiger1293/n/nb8f3a387a67b",
+    "https://note.com/lorong_tatsu/n/na7380582d05f",
+    "https://note.com/lorong_tatsu/n/n22ea2699828a",
+    "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E9%96%8B%E6%A5%AD",
+    "https://note.com/royal_raven6764/n/n3ab23b19e30a",
+    "https://note.com/7_jafc/n/n779de888138c",
+    "https://note.com/note_mashup/n/ndc475b6663f7"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 美容室（個人経営）",
+   "results": [
+    "https://x.com/sakanori1011/article/2089119109179117718",
+    "https://x.com/shimada_info",
+    "https://x.com/gomosan_",
+    "https://x.com/SALONstarter_BG",
+    "https://x.com/KEN_G0828/status/2109814632705839345",
+    "https://x.com/lorong_tatsu",
+    "https://x.com/limehair_kazuma",
+    "https://x.com/BlueOceanTFM/status/1664438432050057217",
+    "https://x.com/salon_madoguchi?lang=de",
+    "https://x.com/Junkuwabara/status/2036680680189686105"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com 美容室（個人経営）",
+   "results": [
+    "https://jp.linkedin.com/in/%E4%BB%81%E5%BD%A6-%E4%B8%AD%E8%B0%B7-183b273a6",
+    "https://jp.linkedin.com/in/%E6%95%8F%E8%BC%9D-toshiki-%E5%B0%8F%E5%B7%9D-ogawa-590a52175",
+    "https://jp.linkedin.com/in/tominari",
+    "https://jp.linkedin.com/in/%E7%91%9E%E5%B7%B1-%E4%B8%8A%E7%94%B0-b80664296",
+    "https://jp.linkedin.com/in/%E5%8B%87%E8%BC%94-%E5%B0%8F%E6%B1%A0-57346a163",
+    "https://jp.linkedin.com/in/%E8%8B%B1%E6%B2%BB-%E5%B2%A1%E6%9C%AC-562aaa42",
+    "https://jp.linkedin.com/in/rich-wellbeing",
+    "https://jp.linkedin.com/in/%E6%B8%85%E8%B2%B4-%E5%85%A5%E6%B1%9F-82005b3a3",
+    "https://jp.linkedin.com/jobs/view/%E3%80%90%E5%A4%A7%E9%98%AA%E3%80%91%E5%A3%B2%E3%82%8B%E3%81%A0%E3%81%91%E3%81%98%E3%82%83%E3%81%AA%E3%81%84%E3%80%81%E8%B2%A9%E4%BF%83%E3%83%BB%E3%83%9E%E3%83%BC%E3%82%B1%E8%A6%96%E7%82%B9%E3%81%A7%E6%94%BB%E3%82%81%E3%82%8B%E7%BE%8E%E5%AE%B9%E3%82%B5%E3%83%AD%E3%83%B3%E5%90%91%E3%81%91%E5%96%B6%E6%A5%AD%E2%97%87%E3%83%98%E3%82%A2%E3%82%B1%E3%82%A2%E5%95%86%E6%9D%90%E4%B8%96%E7%95%8C%E3%83%88%E3%83%83%E3%83%97%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89-at-doda-%E3%83%87%E3%83%A5%E3%83%BC%E3%83%80-4487797918",
+    "https://jp.linkedin.com/in/%E5%B4%87-%E5%A2%97%E6%88%90-58a5122a8"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com 美容室（個人経営）",
+   "results": [
+    "https://www.facebook.com/nagaoka.tax/posts/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E7%8B%AC%E7%AB%8B%E3%82%92%E8%80%83%E3%81%88%E5%A7%8B%E3%82%81%E3%82%8B%E3%81%A8%E5%A4%9A%E3%81%8F%E3%81%AE%E6%96%B9%E3%81%8C%E6%8A%80%E8%A1%93%E3%82%84%E9%9B%86%E5%AE%A2%E3%81%AE%E3%81%93%E3%81%A8%E3%82%92%E8%80%83%E3%81%88%E3%81%BE%E3%81%99%E3%81%A7%E3%82%82%E5%AE%9F%E3%81%AF%E3%81%A9%E3%82%93%E3%81%AA%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%92%E4%BD%9C%E3%82%8B%E3%81%8B%E3%82%82%E3%82%B5%E3%83%AD%E3%83%B3%E7%B5%8C%E5%96%B6%E3%81%A7%E3%81%AF%E3%81%A8%E3%81%A6%E3%82%82%E5%A4%A7%E5%88%87%E3%81%AA%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E3%81%A7%E3%81%99%E4%BE%A1%E6%A0%BC%E3%82%92%E6%B1%BA%E3%82%81%E3%82%8B%E5%89%8D%E3%81%AB%E8%80%83%E3%81%88%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%E3%81%8A/122244186134280698/",
+    "https://www.facebook.com/100080353583874/videos/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%81%AE%E7%8B%AC%E7%AB%8B%E9%96%8B%E6%A5%AD%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%99%E7%9A%86%E6%A7%98%E3%81%B8%E5%90%91%E3%81%91%E3%81%9F%E5%A4%B1%E6%95%97%E3%81%97%E3%81%AA%E3%81%84%E7%BE%8E%E5%AE%B9%E5%AE%A4%E9%96%8B%E6%A5%AD%E7%B5%8C%E5%96%B6%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB%E7%AC%AC5%E5%9B%9E%E3%81%AE%E3%83%86%E3%83%BC%E3%83%9E%E3%81%AF%E5%8F%8E%E6%94%AF%E8%A8%88%E7%94%BB%EF%B8%8F%E9%9B%A3%E3%81%97%E3%81%9D%E3%81%86%E3%81%A7%E3%81%99%E3%81%8C%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%82%92%E9%96%8B%E6%A5%AD%E3%81%97%E3%81%A6%E7%A2%BA%E5%AE%9F%E3%81%AB%E9%BB%92%E5%AD%97%E5%8C%96%E3%81%95%E3%81%9B%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AB%E3%81%AF%E9%81%BF%E3%81%91%E3%81%A6%E9%80%9A/2858272944572617/",
+    "https://www.facebook.com/Hairsalon.Kaigyo.Academy/",
+    "https://www.facebook.com/mamafamilygroup/videos/%E3%82%AB%E3%83%83%E3%83%88%E3%81%8C%E4%B8%8A%E6%89%8B%E3%81%84%E3%82%B5%E3%83%AD%E3%83%B3%E7%B5%8C%E5%96%B6%E3%81%A7%E5%8B%9D%E3%81%A6%E3%82%8B%E3%82%8F%E3%81%91%E3%81%98%E3%82%83%E3%81%AA%E3%81%84%E3%81%AE%E3%81%8C%E7%8F%BE%E5%AE%9F%E3%81%AE%E3%82%B7%E3%83%93%E3%82%A2%E3%81%AA%E3%81%A8%E3%81%93%E3%82%8D%E3%81%84%E3%81%A4%E3%81%8B%E3%81%AF%E8%87%AA%E5%88%86%E3%81%AE%E5%BA%97%E3%82%92%E6%8C%81%E3%81%A1%E3%81%9F%E3%81%84%E3%81%A7%E3%82%82%E9%9B%86%E5%AE%A2%E3%82%84%E7%B5%8C%E5%96%B6%E3%81%AF%E3%81%A9%E3%81%86%E5%AD%A6%E3%81%B9%E3%81%B0%E3%81%84%E3%81%84%E3%81%A8%E6%82%A9%E3%82%8020%E4%BB%A3%E5%BE%8C%E5%8D%8A30%E4%BB%A3%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AA%E3%82%B9%E3%83%88%E3%81%95/2326964451487093/",
+    "https://www.facebook.com/select2008/videos/%E7%BE%8E%E5%AE%B9%E3%81%AE%E3%81%8A%E4%BB%95%E4%BA%8B%E3%82%92%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E6%96%B9%E3%81%B8-%E3%81%84%E3%81%A4%E3%81%8B%E7%8B%AC%E7%AB%8B%E3%81%97%E3%81%9F%E3%81%84-%E8%87%AA%E5%AE%85%E3%81%A7%E3%82%B5%E3%83%AD%E3%83%B3%E3%82%92%E9%96%8B%E3%81%8D%E3%81%9F%E3%81%84-%E3%81%9D%E3%81%97%E3%81%A6%E5%AE%B6%E3%81%A5%E3%81%8F%E3%82%8A%E3%82%82%E8%80%83%E3%81%88%E3%81%A6%E3%81%84%E3%82%8B-%E3%81%9D%E3%82%93%E3%81%AA%E6%96%B9%E3%81%AB%E7%9F%A5%E3%81%A3%E3%81%A6%E3%81%BB%E3%81%97%E3%81%84-%E5%AE%B6%E3%81%A8%E4%BB%95%E4%BA%8B%E3%82%92%E4%B8%80%E7%B7%92%E3%81%AB%E8%80%83%E3%81%88%E3%82%8B%E3%81%A8%E3%81%84%E3%81%86%E9%81%B8%E6%8A%9E%E8%82%A2/2236570860227816/",
+    "https://www.facebook.com/nagaoka.tax/posts/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%81%8C%E5%84%B2%E3%81%8B%E3%82%89%E3%81%AA%E3%81%84%E6%9C%AC%E5%BD%93%E3%81%AE%E7%90%86%E7%94%B1%E5%B8%82%E5%A0%B4%E8%A6%8F%E6%A8%A1%E3%81%AF%E7%B4%845000%E5%84%84%E5%86%86%E3%81%A7%E3%82%82%E5%88%A9%E7%9B%8A%E3%81%8C%E6%AE%8B%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%82%B5%E3%83%AD%E3%83%B3%E3%81%AF%E4%B8%80%E9%83%A8%E3%81%A7%E3%81%99%E5%84%B2%E3%81%8B%E3%82%8B%E3%82%B5%E3%83%AD%E3%83%B3%E3%81%AE%E7%89%B9%E5%BE%B4%E3%81%AF%E6%98%8E%E7%A2%BA%E3%81%A7%E3%81%99-%E5%AE%A2%E5%8D%98%E4%BE%A1%E3%81%8C%E9%AB%98%E3%81%84-%E3%83%AA%E3%83%94%E3%83%BC%E3%83%88%E7%8E%87%E3%81%8C%E9%AB%98%E3%81%84-%E5%BA%83%E5%91%8A%E8%B2%BB%E3%82%92%E7%AE%A1/122226443012280698/",
+    "https://www.facebook.com/hiroki.saito.148/videos/20%E5%9D%AA%E3%81%A7%E8%B6%B3%E3%82%8A%E3%81%BE%E3%81%99%E3%82%AB%E3%83%83%E3%83%88%E3%82%92%E3%81%97%E3%81%AA%E3%81%84%E3%81%8B%E3%82%89%E3%81%A7%E3%81%99%E6%A0%B9%E5%85%83%E3%81%A0%E3%81%91%E3%81%AE%E7%99%BD%E9%AB%AA%E6%9F%93%E3%82%81%E5%B0%82%E9%96%80%E5%BA%97%E3%82%925%E5%BA%97%E8%88%97%E7%B5%8C%E5%96%B6%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E9%96%8B%E6%A5%AD%E8%B2%BB%E7%94%A8%E3%82%82%E5%A3%B2%E4%B8%8A%E3%82%82%E5%85%A8%E9%83%A8youtube%E3%81%A7%E5%85%AC%E9%96%8B%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E6%9C%AC%E7%B7%A8%E3%81%AF%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%81%AE%E3%83%AA%E3%83%B3%E3%82%AF/1714114503025371/",
+    "https://www.facebook.com/mamafamilygroup/videos/%E3%82%AB%E3%83%83%E3%83%88%E3%81%AF%E4%B8%8A%E6%89%8B%E3%81%84%E3%81%91%E3%81%A9%E7%B5%8C%E5%96%B6%E3%81%AF%E3%82%B5%E3%83%83%E3%83%91%E3%83%AA%E3%81%A7%E7%8B%AC%E7%AB%8B%E3%81%A1%E3%82%87%E3%81%A3%E3%81%A8%E5%BE%85%E3%81%A3%E3%81%9F%E3%83%BC-20%E4%BB%A3%E5%BE%8C%E5%8D%8A%E3%81%9D%E3%82%8D%E3%81%9D%E3%82%8D%E8%A6%8B%E6%8D%AE%E3%81%88%E3%82%8B%E8%87%AA%E5%88%86%E3%81%AE%E5%9F%8E%E7%8B%AC%E7%AB%8B%E3%81%AE%E5%A4%A2-%E3%81%84%E3%81%A4%E3%81%8B%E3%81%AF%E8%87%AA%E5%88%86%E3%81%AE%E3%82%B5%E3%83%AD%E3%83%B3%E3%82%92%E6%8C%81%E3%81%A1%E3%81%9F%E3%81%84-%E3%81%A7%E3%82%82%E6%8A%80%E8%A1%93%E4%BB%A5%E5%A4%96%E3%81%AE%E3%81%93%E3%81%A8%E9%9B%86%E5%AE%A2%E3%81%A8%E3%81%8B%E6%95%B0/1088656653968509/",
+    "https://www.facebook.com/nagaoka.tax/posts/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%81%AE%E9%96%8B%E6%A5%AD%E8%9E%8D%E8%B3%87%E3%81%8C%E9%80%9A%E3%82%89%E3%81%AA%E3%81%84%E7%90%86%E7%94%B1%E3%81%9D%E3%82%8C%E3%81%AF%E6%83%85%E7%86%B1%E4%B8%8D%E8%B6%B3%E3%81%A7%E3%81%AF%E3%81%82%E3%82%8A%E3%81%BE%E3%81%9B%E3%82%93-%E6%95%B0%E5%AD%97%E8%A8%AD%E8%A8%88%E3%81%8C%E5%BC%B1%E3%81%84-%E8%BF%94%E6%B8%88%E8%A8%88%E7%94%BB%E3%81%8C%E6%9B%96%E6%98%A7-%E5%88%A9%E7%9B%8A%E6%A7%8B%E9%80%A0%E3%81%8C%E8%AA%AC%E6%98%8E%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84%E9%87%91%E8%9E%8D%E6%A9%9F%E9%96%A2%E3%81%AF%E5%A4%A2%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E5%86%8D%E7%8F%BE%E6%80%A7%E3%82%92%E8%A6%8B%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E7%BE%8E%E5%AE%B9%E5%AE%A4%E7%B5%8C/122226695498280698/",
+    "https://www.facebook.com/minori.fujii1/videos/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%81%AF1%E9%9A%8E%E3%81%AE%E8%B7%AF%E9%9D%A2%E5%BA%97%E3%81%A7%E3%81%AA%E3%81%91%E3%82%8C%E3%81%B0%E9%9B%86%E5%AE%A2%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84%E3%81%A8%E3%81%84%E3%81%86%E3%82%8F%E3%81%91%E3%81%A7%E3%81%AF%E3%81%82%E3%82%8A%E3%81%BE%E3%81%9B%E3%82%93%E8%B7%AF%E9%9D%A2%E5%BA%97%E3%81%AB%E3%81%AF%E8%A6%96%E8%AA%8D%E6%80%A7%E3%81%8C%E9%AB%98%E3%81%84%E3%81%A8%E3%81%84%E3%81%86%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88%E3%81%8C%E3%81%82%E3%82%8B%E4%B8%80%E6%96%B92%E9%9A%8E%E4%BB%A5%E4%B8%8A%E3%81%AE%E7%89%A9%E4%BB%B6%E3%81%AB%E3%81%AF%E5%AE%B6%E8%B3%83%E3%82%92%E6%8A%91%E3%81%88%E3%82%89%E3%82%8C%E3%82%8B%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE/2175998129977602/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "美容室（個人経営） note 社長",
+   "results": [
+    "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E7%B5%8C%E5%96%B6",
+    "https://note.com/tag/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E9%96%8B%E6%A5%AD",
+    "https://note.com/7_jafc/n/n779de888138c",
+    "https://note.com/ample_lemur6481/n/na40a510afa0a",
+    "https://note.com/real_aster7434/n/nf2d8f0dd7f34",
+    "https://note.com/tag/1%E4%BA%BA%E7%BE%8E%E5%AE%B9%E5%AE%A4",
+    "https://note.com/hassy_mo/n/na73966890f05",
+    "https://www.youtube.com/watch?v=MUjweyiFHjE",
+    "https://note.com/lorong_tatsu/n/nf2cf075350c7",
+    "https://rsvia.co.jp/column/beauty_salon_owner/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "美容室（個人経営） X 投稿",
+   "results": [
+    "https://note.com/whatsinc_design/n/n117586a6e09f",
+    "https://salowin.jp/note/archives/4493",
+    "https://www.instagram.com/reel/DI2uxAiP4aT/",
+    "https://www.b-merit.jp/magazine/twitterxbeautysalonfangrowth3steps/",
+    "https://shimada.info/2023/02/03/attraction-customer/",
+    "https://prtimes.jp/main/html/rd/p/000000019.000190071.html",
+    "https://ex.salonanswer.com/column/salon-sns-attract-customers/",
+    "https://haircamp.jp/magazines/hoshie_etru_260526",
+    "https://onemove.co.jp/posts/UUHScTrX",
+    "https://salowin.jp/note/archives/4164"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "hair salon owner site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/in/markstevenlewis",
+    "https://www.linkedin.com/pulse/heres-why-i-want-buy-hair-salon-matthew-baker",
+    "https://www.linkedin.com/in/jendonnellan",
+    "https://www.linkedin.com/in/euphoriacolorsalon",
+    "https://www.linkedin.com/pulse/salon-owners-blueprint-mastering-executive-responsibilities-booth-hskge",
+    "https://www.linkedin.com/in/jessica-fedalen-83a3381a4",
+    "https://www.linkedin.com/in/nikki-corzine-400b04134",
+    "https://www.linkedin.com/in/mike-van-den-abbeel-13500520",
+    "https://www.linkedin.com/in/sterling-arnold-4a861094",
+    "https://www.linkedin.com/in/pam-decharo-4736b415"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {}
+}

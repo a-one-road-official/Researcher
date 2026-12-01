@@ -1,0 +1,1224 @@
+{
+ "name": "Eigen Innovations",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T05:04:51.788302+00:00",
+ "official_url": "https://eigeninnovations.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Most defects and equipment failures show up in thermal patterns before they show up anywhere else. We apply AI thermal vision to the two problems where it matters most.",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Detect defects in products that traditional vision misses: voids, adhesion issues, and material inconsistencies. Using thermal patterns and AI that learns from variation. Catch issues earlier, reduce scrap and rework, and get process data that wasn't possible before.",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Track equipment and process temperatures continuously. Catch anomalies before they cause downtime or quality issues. Less unplanned downtime, fewer manual checks, and visibility you couldn't get with spot inspections.",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Breaks when products or processes vary",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Models improve over time, with less maintenance",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Plastics covers high-stakes processes like injection molding, thermoforming, and blow molding. Eigen’s AI uses thermal imaging to detect \"hidden\" defects like short-shots, flash, and internal voids, ensuring 100% inline quality verification.",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "AI-powered thermal imaging for parison monitoring, molded part inspection, and preform temperature uniformity, to ensure process stability improving both quality and yield.",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time thermal inspection system that identifies weld defects as they form, ensuring stronger bonds and consistent product quality.",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time AI thermal inspection that reveals weld integrity at every joint, ensuring stronger bonds, fewer failures, and consistent product quality.",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time thermal inspection that captures the full temperature profile of extruded sheet and film, enabling early detection of defects and more stable thermoforming performance.",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time AI thermal and optical inspection that helps manufacturers detect surface defects early, understand their root causes, and protect Class A quality across every molded part.",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Metals solutions monitor heat-critical processes, including steel grating weld inspection and furnace wall/refractory health. By analyzing real-time thermal signatures, the system identifies weak joints and wear that traditional vision systems miss.",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time thermal monitoring system that estimates charge height and alerts operators before refill thresholds are missed, improving melt stability and reducing charging disruptions.",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time thermal monitoring system that detects abnormal furnace wall heating early to reduce breakout risk, protect equipment, and improve operator safety.",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time thermal monitoring system that verifies molten iron flow presence, stability, and temperature to prevent casting defects, downtime, and safety risks.",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Adhesives solutions focus on the structural integrity of bonds, this includes urethane and hot melt paste inspection. It detects gaps or uneven distribution in beads to prevent long-term leaks or structural failures.",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Integrating AI-enabled thermal inspections into adhesive application process to help prevent product damage, reduce complaints, and maintain quality.",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "This allows manufacturers to \"see inside\" products like drywall and extrusions during production. It identifies internal voids or delamination, allowing for real-time machine adjustments to reduce scrap.",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time monitoring and quality data help teams minimize or eliminate destructive testing, ensuring every product's structural integrity.",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Improve bread yield, optimize line speed, flag potential underbaking, and catch warm product before packaging with Eigen thermal inspection.",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time thermal insight to optimize line speed, reduce unnecessary cook and freeze time, and guide smarter QC sampling for cooked potato products.",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time thermal insight across 100% of product to dial in cook and freeze times for max line speed and quality.",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Monitor moisture and temperature for baked goods to prevent moldy and soggy product.",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time thermal inspection system that detects weak or defective package seals immediately after sealing to prevent leaks, contamination, and shelf-life failures.",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time thermal inspection system that verifies product temperature and cooling consistency before packaging to protect shelf life and prevent quality escapes.",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Select your preferred country and language from the options below to access the appropriate version of our website.",
+    "url": "https://www.flir.com/ja-jp/discover/instruments/process-quality/software-that-writes-itself-eigen-innovations-uses-flir-infrared-cameras-to-simplify-automation-solutions/",
+    "pass": 3
+   },
+   {
+    "quote": "Scalefast stores the identifiers of the products contained in the cart",
+    "url": "https://www.flir.com/ja-jp/discover/instruments/process-quality/software-that-writes-itself-eigen-innovations-uses-flir-infrared-cameras-to-simplify-automation-solutions/",
+    "pass": 3
+   },
+   {
+    "quote": ".flirb2cprod.b2clogin.com",
+    "url": "https://www.flir.com/ja-jp/discover/instruments/process-quality/software-that-writes-itself-eigen-innovations-uses-flir-infrared-cameras-to-simplify-automation-solutions/",
+    "pass": 3
+   },
+   {
+    "quote": "x-ms-cpim-sso:flirb2cprod.onmicrosoft.com_0",
+    "url": "https://www.flir.com/ja-jp/discover/instruments/process-quality/software-that-writes-itself-eigen-innovations-uses-flir-infrared-cameras-to-simplify-automation-solutions/",
+    "pass": 3
+   },
+   {
+    "quote": "Used by Google AdSense for experimenting with advertisement efficiency across websites using their services.",
+    "url": "https://www.flir.com/ja-jp/discover/instruments/process-quality/software-that-writes-itself-eigen-innovations-uses-flir-infrared-cameras-to-simplify-automation-solutions/",
+    "pass": 3
+   },
+   {
+    "quote": "Used by Facebook /Meta to deliver a series of advertisement products such as real time bidding from third party advertisers.",
+    "url": "https://www.flir.com/ja-jp/discover/instruments/process-quality/software-that-writes-itself-eigen-innovations-uses-flir-infrared-cameras-to-simplify-automation-solutions/",
+    "pass": 3
+   },
+   {
+    "quote": "VISITOR_PRIVACY_METADATA",
+    "url": "https://www.flir.com/ja-jp/discover/instruments/process-quality/software-that-writes-itself-eigen-innovations-uses-flir-infrared-cameras-to-simplify-automation-solutions/",
+    "pass": 3
+   },
+   {
+    "quote": "Eigen Innovations combines machine vision expertise with AI innovation to reshape industrial quality. Our team's mission goes beyond building software - dedicated to fundamentally changing how factories approach quality inspection.",
+    "url": "https://eigen.io/about",
+    "pass": 3
+   },
+   {
+    "quote": "We believe intelligence belongs on the factory floor, and every production line deserves advanced vision capabilities that go beyond defect detection. This philosophy drives everything we do at Eigen, from our technology decisions to our customer partnerships.",
+    "url": "https://eigen.io/about",
+    "pass": 3
+   },
+   {
+    "quote": "As CEO of Eigen Innovations, Erin is at the forefront of transforming manufacturing through cutting-edge AI vision software and solutions. With a strong entrepreneurial DNA and a unique blend of technical expertise and strategic leadership, she has been instrumental in scaling Eigen from a startup to a leading player in machine vision.",
+    "url": "https://eigen.io/about",
+    "pass": 3
+   },
+   {
+    "quote": "Under her leadership, Eigen partners with some of the world’s largest enterprises to accelerate digital transformation, streamline processes, and reduce operational costs. Passionate about the future of AI in manufacturing, Erin is dedicated to advancing cloud-edge intelligence to drive measurable outcomes.",
+    "url": "https://eigen.io/about",
+    "pass": 3
+   },
+   {
+    "quote": "Senior Director Product & Innovation",
+    "url": "https://eigen.io/about",
+    "pass": 3
+   },
+   {
+    "quote": "Catlin joined Eigen Innovations in June 2017 as a backend software developer and has since worked on a broad range of software applications and cloud infrastructure. Over the years, he has taken on increasing responsibilities, first as a Platform Architect and now as the Director of Software Engineering for the product engineering team.",
+    "url": "https://eigen.io/about",
+    "pass": 3
+   },
+   {
+    "quote": "Catlin is passionate about working at the intersection of technical challenges and customer empowerment, ensuring that the tools Eigen builds enable users to solve their own problems effectively.",
+    "url": "https://eigen.io/about",
+    "pass": 3
+   },
+   {
+    "quote": "Intel® Roadmap & Products",
+    "url": "https://builders.intel.com/solutionslibrary/eigen-innovations-oneview-machine-vision-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Intel® Processors and Microprocessors",
+    "url": "https://builders.intel.com/solutionslibrary/eigen-innovations-oneview-machine-vision-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise Networks Insights",
+    "url": "https://builders.intel.com/solutionslibrary/eigen-innovations-oneview-machine-vision-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Communication Service Providers",
+    "url": "https://builders.intel.com/solutionslibrary/eigen-innovations-oneview-machine-vision-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "to access restricted content",
+    "url": "https://builders.intel.com/solutionslibrary/eigen-innovations-oneview-machine-vision-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Videos, Document, Webinars, University",
+    "url": "https://builders.intel.com/solutionslibrary/eigen-innovations-oneview-machine-vision-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Documents in Products",
+    "url": "https://builders.intel.com/solutionslibrary/eigen-innovations-oneview-machine-vision-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "5th Gen Intel® Xeon® Scalable Processor",
+    "url": "https://builders.intel.com/solutionslibrary/eigen-innovations-oneview-machine-vision-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Intel® Core™ Processor",
+    "url": "https://builders.intel.com/solutionslibrary/eigen-innovations-oneview-machine-vision-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Intel® Infrastructure Processing Unit (Intel® IPU)",
+    "url": "https://builders.intel.com/solutionslibrary/eigen-innovations-oneview-machine-vision-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Intel® Xeon® Scalable Processors",
+    "url": "https://builders.intel.com/solutionslibrary/eigen-innovations-oneview-machine-vision-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Cloud Service Providers",
+    "url": "https://builders.intel.com/solutionslibrary/eigen-innovations-oneview-machine-vision-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Communications Service Providers",
+    "url": "https://builders.intel.com/solutionslibrary/eigen-innovations-oneview-machine-vision-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Eigen Innovations’ OneView solution helps manufacturers unlock the value of image and process data to minimize product variability and defects.",
+    "url": "https://builders.intel.com/solutionslibrary/eigen-innovations-oneview-machine-vision-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Communications Service Providers and Telco Cloud",
+    "url": "https://builders.intel.com/solutionslibrary/eigen-innovations-oneview-machine-vision-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Disrupt-X: Masdar City Project Implementation Report",
+    "url": "https://builders.intel.com/solutionslibrary/eigen-innovations-oneview-machine-vision-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Guideline for operating resilient and flexible production facilities using runtime risk management",
+    "url": "https://builders.intel.com/solutionslibrary/eigen-innovations-oneview-machine-vision-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Intel’s Partners may contact me for marketing-related communications. To learn about our Partner’s practices, you can visit their website by using the links on",
+    "url": "https://builders.intel.com/solutionslibrary/eigen-innovations-oneview-machine-vision-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "California Consumer Privacy Act (CCPA) Opt-Out Icon",
+    "url": "https://builders.intel.com/solutionslibrary/eigen-innovations-oneview-machine-vision-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "product or component can be absolutely secure. // Your costs and results may vary. // Intel",
+    "url": "https://builders.intel.com/solutionslibrary/eigen-innovations-oneview-machine-vision-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Eigen Innovations 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/107599-78",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "defects in manufacturing.",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time AI thermal and optical inspection that helps manufacturers detect surface defects early, understand their root causes, and protect Class A quality across every molded part.",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time thermal monitoring system that estimates charge height and alerts operators before refill thresholds are missed, improving melt stability and reducing charging disruptions.",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Our real-time inspections lets operators fix issues instantly, ensuring weld safety and durability while reducing rework and waste.",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "This allows manufacturers to \"see inside\" products like drywall and extrusions during production. It identifies internal voids or delamination, allowing for real-time machine adjustments to reduce scrap.",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by Industry Leaders",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Used by Google AdSense for experimenting with advertisement efficiency across websites using their services.",
+    "url": "https://www.flir.com/ja-jp/discover/instruments/process-quality/software-that-writes-itself-eigen-innovations-uses-flir-infrared-cameras-to-simplify-automation-solutions/",
+    "pass": 3
+   },
+   {
+    "quote": "Used by Facebook /Meta to deliver a series of advertisement products such as real time bidding from third party advertisers.",
+    "url": "https://www.flir.com/ja-jp/discover/instruments/process-quality/software-that-writes-itself-eigen-innovations-uses-flir-infrared-cameras-to-simplify-automation-solutions/",
+    "pass": 3
+   },
+   {
+    "quote": "Eigen Innovations combines machine vision expertise with AI innovation to reshape industrial quality. Our team's mission goes beyond building software - dedicated to fundamentally changing how factories approach quality inspection.",
+    "url": "https://eigen.io/about",
+    "pass": 3
+   },
+   {
+    "quote": "We believe intelligence belongs on the factory floor, and every production line deserves advanced vision capabilities that go beyond defect detection. This philosophy drives everything we do at Eigen, from our technology decisions to our customer partnerships.",
+    "url": "https://eigen.io/about",
+    "pass": 3
+   },
+   {
+    "quote": "As CEO of Eigen Innovations, Erin is at the forefront of transforming manufacturing through cutting-edge AI vision software and solutions. With a strong entrepreneurial DNA and a unique blend of technical expertise and strategic leadership, she has been instrumental in scaling Eigen from a startup to a leading player in machine vision.",
+    "url": "https://eigen.io/about",
+    "pass": 3
+   },
+   {
+    "quote": "Under her leadership, Eigen partners with some of the world’s largest enterprises to accelerate digital transformation, streamline processes, and reduce operational costs. Passionate about the future of AI in manufacturing, Erin is dedicated to advancing cloud-edge intelligence to drive measurable outcomes.",
+    "url": "https://eigen.io/about",
+    "pass": 3
+   },
+   {
+    "quote": "Injection Molding: Automotive Lighting",
+    "url": "https://eigen.io/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Eigen Innovations OneView Machine Vision Case Study",
+    "url": "https://builders.intel.com/solutionslibrary/eigen-innovations-oneview-machine-vision-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "2023 Manufacturing",
+    "url": "https://builders.intel.com/solutionslibrary/eigen-innovations-oneview-machine-vision-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Eigen Innovations’ OneView solution helps manufacturers unlock the value of image and process data to minimize product variability and defects.",
+    "url": "https://builders.intel.com/solutionslibrary/eigen-innovations-oneview-machine-vision-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Constems-AI BoVi- Visual Inspection with Industrial AI 1-pager",
+    "url": "https://builders.intel.com/solutionslibrary/eigen-innovations-oneview-machine-vision-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Constems-AI BoVi- Visual Inspection with Industrial AI Solution Brief",
+    "url": "https://builders.intel.com/solutionslibrary/eigen-innovations-oneview-machine-vision-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Edge AI & Industrial Computing Solutions with Intel",
+    "url": "https://builders.intel.com/solutionslibrary/eigen-innovations-oneview-machine-vision-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Edge Servers for Industrial",
+    "url": "https://builders.intel.com/solutionslibrary/eigen-innovations-oneview-machine-vision-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of an artificial intelligence-based Internet of Things system designed to overcome challenges related to deploying and managing quality inspection. The company's system uses industrial internet algorithms that help to refine manufacturing processes and predict outcomes, enabling companies to prevent defects and reduce risk across operations.",
+    "url": "https://pitchbook.com/profiles/company/107599-78",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced Manufacturing",
+    "url": "https://pitchbook.com/profiles/company/107599-78",
+    "pass": 3
+   },
+   {
+    "quote": "Interactive visualizations for industrial inspections",
+    "url": "https://pitchbook.com/profiles/company/107599-78",
+    "pass": 3
+   },
+   {
+    "quote": "On October 13, 2026, it was reported that Omron would acquire the US industrial PC manufacturer OnLogic.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "For starters, Omron already sells industrial PCs.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "It is a company that provides a wide range of FA equipment, including PLCs, sensors, image processing devices, robots, and industrial PCs.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Even so, why is there a need to acquire a US industrial PC manufacturer on a 100 billion yen scale?",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The keys are edge AI, an overseas customer base, a direct sales model, and technology that integrates manufacturing floor control with AI.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "1. Omron is trying to break away from being an 'FA equipment manufacturer'",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The company explains that the purpose of this acquisition is to evolve its control equipment business from a traditional FA equipment manufacturer into a 'GEMBA DX x Physical AI company'.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Accelerate the development of a next-generation physical AI platform by combining OnLogic's industrial PCs with Omron's high-precision control technology.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Deploy DX and physical AI solutions for manufacturing floors by combining Omron's sensing and robotics equipment with OnLogic's industrial PCs.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What is important here is that Omron is not simply trying to increase sales of industrial PCs.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Traditional FA equipment manufacturers have earned revenue by selling PLCs, sensors, robots, and the like.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "However, the value that factories demand is changing.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "For example, let's assume that defective products are occurring on a certain production line.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "OnLogic is an industrial computer manufacturer based in Vermont, USA, founded in 2003.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Its main products are computers that can operate in environments where general office PCs cannot, such as factories and outdoor facilities.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "By integrating thermal inspection into windshield adhesive applications, OEMs can ensure vehicle safety and reduce the likelihood of costly repairs and warranty claims.",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Global OEM: Plastic Welding & Injection Molding",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Global OEM: Plastic Welding & Injection Molding",
+    "url": "https://eigen.io/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Typical FA equipment manufacturers often sell their products through distributors, sales agencies, and system integrators.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "By integrating thermal inspection into windshield adhesive applications, OEMs can ensure vehicle safety and reduce the likelihood of costly repairs and warranty claims.",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/107599-78",
+    "pass": 3
+   },
+   {
+    "quote": "Eigen Innovations has 18 total employees.",
+    "url": "https://pitchbook.com/profiles/company/107599-78",
+    "pass": 3
+   },
+   {
+    "quote": "What is Eigen Innovations’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/107599-78",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Eigen Innovations is",
+    "url": "https://pitchbook.com/profiles/company/107599-78",
+    "pass": 3
+   },
+   {
+    "quote": "Eigen Innovations: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/Eigen_Innovations",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/Eigen_Innovations",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/Eigen_Innovations",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/Eigen_Innovations",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/Eigen_Innovations",
+    "pass": 3
+   },
+   {
+    "quote": "The acquisition targets OnLogic and its parent company, Interlogic. The acquisition price reaches 675 million dollars on an enterprise value basis, which is approximately 104.6 billion Japanese yen.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The acquisition agreement was signed on October 10, and completion is scheduled for around January 2027.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "After examining official domestic and international documents, it has become clear that this acquisition cannot be explained simply by the expansion of the product lineup.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In this article, I would like to consider the management strategy implications of this acquisition.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The company explains that the purpose of this acquisition is to evolve its control equipment business from a traditional FA equipment manufacturer into a 'GEMBA DX x Physical AI company'.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Traditional FA equipment manufacturers have earned revenue by selling PLCs, sensors, robots, and the like.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Of course, there are technical barriers to entry for control equipment, and long-standing track records and reliability are also important competitive advantages.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This acquisition is considered an investment to accelerate that transformation.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In fact, it is a company with about 300 employees.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "According to Omron's announcement, OnLogic has 301 employees and 7 locations (as of March 24, 2026).",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Also, the Interlogic Group's 2025 revenue was 154.2 million dollars. Converted to Japanese yen, this is equivalent to approximately 23.9 billion yen (calculated at 155 yen to the dollar).",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "It is by no means a huge company to be acquired at an enterprise value of 100 billion yen.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In this acquisition, what I consider particularly important is OnLogic's sales model.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The question is whether sales collaboration after the acquisition will lead to actual orders.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "However, it is unclear how much revenue OnLogic earns from individual cases.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us for more information & get started",
+    "url": "https://eigen.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/107599-78",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/Eigen_Innovations",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/Eigen_Innovations",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Home | Eigen Innovations — Eigen combines imaging and AI to detect issues traditional vision systems miss, revolutionizing quality inspection.",
+    "url": "https://eigen.io/",
+    "pass": 3
+   },
+   {
+    "quote": "自動で書き込みを行うソフトウェア: Eigen Innovations社は、オートメ... — Eigen Innovations社は、現場からリアルタイムで得たデータを高度に分析して、作業工程を自動的に向上させることができるソリューションによって、工場のスマート化を図っています。 これにより営業コストを削減しながら、工場の生産性を高め、一定品質が保証できます。 Eigen InnovationsのCTO ...",
+    "url": "https://www.flir.com/ja-jp/discover/instruments/process-quality/software-that-writes-itself-eigen-innovations-uses-flir-infrared-cameras-to-simplify-automation-solutions/",
+    "pass": 3
+   },
+   {
+    "quote": "Blog | Eigen Innovations — Apr 10, 2026 · Eigen specializes in combining thermal imaging with advanced AI to detect issues that traditional systems miss, enabling a new era of quality inspection for heat-critical manufacturing processes.",
+    "url": "https://eigen.io/blog",
+    "pass": 3
+   },
+   {
+    "quote": "About | Eigen Innovations — About Us Eigen Innovations combines machine vision expertise with AI innovation to reshape industrial quality. Our team's mission goes beyond building software - dedicated to fundamentally changing how factories approach quality inspection.",
+    "url": "https://eigen.io/about",
+    "pass": 3
+   },
+   {
+    "quote": "Eigen Innovations Inc. - LinkedIn — Eigen Innovations is focused on helping manufacturers use machine vision to automate quality inspections. Our integrated solutions - often featuring thermal cameras - capture all the data factory ...",
+    "url": "https://www.linkedin.com/company/eigen-innovations-inc-",
+    "pass": 3
+   },
+   {
+    "quote": "Eigen Innovations – EMVA — Founded in 2012, Eigen Innovations is shaping vision for the smart factory. We develop tools and software that help manufacturers unlock the full potential of machine vision beyond quality inspection. Our software makes it easier to design, deploy and scale vision systems that collect and standardize quality and process intelligence on all products and introduce AI/ML to",
+    "url": "https://www.emva.org/members/eigen-innovations/",
+    "pass": 3
+   },
+   {
+    "quote": "Eigen Innovations Inc - Company Profile and News - Bloomberg ... — May 9, 2012 · Company profile page for Eigen Innovations Inc including stock price, company news, executives, board members, and contact information",
+    "url": "https://www.bloomberg.com/profile/company/1398757D:CN",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies | Eigen Innovations — Eigen specializes in combining thermal imaging with advanced AI to detect issues that traditional systems miss, enabling a new era of quality inspection for heat-critical manufacturing processes.",
+    "url": "https://eigen.io/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Eigen Innovations OneView Machine Vision Case Study — Jul 16, 2024 · Eigen Innovations’ OneView solution helps manufacturers unlock the value of image and process data to minimize product variability and defects.",
+    "url": "https://builders.intel.com/solutionslibrary/eigen-innovations-oneview-machine-vision-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Eigen Innovations – Estimated Net Worth, Growth & Competitor O… — Eigen Innovations Revenue & Valuation Eigen Innovations's operations are expected to yield yearly revenues near $6.7M. At Eigen Innovations, each employee is estimated to contribute about $247.1K in annual revenue. Eigen Innovations has secured approximately $15M through various funding rounds.",
+    "url": "https://compworth.com/company/eigen-innovations",
+    "pass": 3
+   },
+   {
+    "quote": "Eigen Innovations 2026 Company Profile: Valuation, Funding ...Eigen Innovations - Overview, News & Similar companies ...Eigen Innovations: Revenue, Competitors, Alternatives - GrowjoEigen – Financials, Industry Trends & Funding Info – 2026Eigen Technologies Revenue, Funding & ValuationEigen Revenue, Funding & Valuation — Information on valuation, funding, cap tables, investors, and executives for ",
+    "url": "https://pitchbook.com/profiles/company/107599-78",
+    "pass": 3
+   },
+   {
+    "quote": "Eigen Innovations - Overview, News & Similar companies ... — View Eigen Innovations (www.eigen.io) location in New Brunswick, Canada , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/eigen-innovations-inc/358352785",
+    "pass": 3
+   },
+   {
+    "quote": "Eigen Innovations: Revenue, Competitors, Alternatives - Growjo — Eigen Innovations top competitors are Masitek, Smart Robotics and Wonderware Benelux and they have annual revenue of $6.7M and 27 employees.",
+    "url": "https://growjo.com/company/Eigen_Innovations",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Why is Omron acquiring US-based OnLogic for 100 billion yen ... Oct 13, 2026 · For example, there is a company called Eigen Innovations. The company handles technology that uses thermal imaging and AI to detect quality issues in manufacturing processes. OnLogic provides the industrial computers that support this company's AI-powered quality inspection.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "The acquisition targets OnLogic and its parent company, Interlogic. The acquisition price reaches 675 million dollars on an enterprise value basis, which is approximately 104.6 billion Japanese yen.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Also, the Interlogic Group's 2025 revenue was 154.2 million dollars. Converted to Japanese yen, this is equivalent to approximately 23.9 billion yen (calculated at 155 yen to the dollar).",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This article is based on primary Japanese and English sources published as of October 13, 2026. Corporate facts and the author's analysis and future outlook are presented separately.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Why is Omron acquiring US-based OnLogic for 100 billion yen? From PLC to Physical AI, the FA competition is changing｜FA・産業機械 生産管理 Thomas Red （トーマス・レッド）",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Why is Omron acquiring US-based OnLogic for 100 billion yen? From PLC to Physical AI, the FA competition is changing",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "FA・産業機械 生産管理 Thomas Red （トーマス・レッド）",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On October 13, 2026, it was reported that Omron would acquire the US industrial PC manufacturer OnLogic.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The acquisition targets OnLogic and its parent company, Interlogic. The acquisition price reaches 675 million dollars on an enterprise value basis, which is approximately 104.6 billion Japanese yen.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The acquisition agreement was signed on October 10, and completion is scheduled for around January 2027.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "While the 100 billion yen figure is significant, I focused on a different point.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "For starters, Omron already sells industrial PCs.",
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Eigen Innovations on X: \"We are excited and honored to be a ... Oct 6, 2015 · Eigen Innovations @EigenInnovation We are excited and honored to be a semi-finalist in Cisco's global Innovation Grand Challenge! bit.ly/1FQusov 1:30 PM · Oct 6, 2015 · 5 7",
+    "url": "https://x.com/EigenInnovation/status/651389175917375488",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Eigen Innovations Inc. - LinkedIn Eigen Innovations is focused on helping manufacturers use machine vision to automate quality inspections. Our integrated solutions - often featuring thermal cameras - capture all the data factory ...",
+    "url": "https://www.linkedin.com/company/eigen-innovations-inc-",
+    "pass": 3
+   },
+   {
+    "quote": "Home | Eigen Innovations | Eigen Innovations Inc. - LinkedIn 🔍 Eigen is Taking In-Line Thermal Inspection to the Next Level! We are at the forefront of advanced AI-powered thermal inspection solutions that go beyond simple temperature measurement. Our ...",
+    "url": "https://www.linkedin.com/posts/eigen-innovations-inc-_home-eigen-innovations-activity-7222320530073296898-9p3q",
+    "pass": 3
+   },
+   {
+    "quote": "Erin Barrett - Eigen Innovations Inc. | LinkedInJames Finch - COO | Manufacturing | AI-Powered Thermal Vision ...Eigen Ventures Ltd - LinkedInOneView - End-to-End Machine Vision Management Software for ...Eigen Innovations Secures $2.6M in Latest Funding Round ... As the President & CEO of Eigen Innovations, I lead a team of talented professionals who… · Experience: Eigen Innovations Inc. · Educat",
+    "url": "https://ca.linkedin.com/in/erin-barrett-7642967",
+    "pass": 3
+   },
+   {
+    "quote": "James Finch - COO | Manufacturing | AI-Powered Thermal Vision ...Eigen Ventures Ltd - LinkedInOneView - End-to-End Machine Vision Management Software for ...Eigen Innovations Secures $2.6M in Latest Funding Round ... Dec 21, 2012 · COO | Manufacturing | AI-Powered Thermal Vision · Experience: Eigen Innovations Inc. · Location: Quispamsis · 500+ connections on LinkedIn. View James Finch’s profile o",
+    "url": "https://ca.linkedin.com/in/finchjames",
+    "pass": 3
+   },
+   {
+    "quote": "Erin Barrett - Eigen Innovations Inc. | LinkedInErin Barrett, Eigen Innovations Inc: Profile and BiographyEigen Innovations Inc. Management Team | Org Chart - RocketReachEigen Innovations CEO, Founder, Key Executive Team, Board of ...Eigen Innovations - Executive Bio, Top Executies, and ... As the President & CEO of Eigen Innovations, I lead a team of talented professionals who… · Experience: Eige",
+    "url": "https://ca.linkedin.com/in/erin-barrett-7642967",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Eigen Innovations Inc. - Facebook Eigen Innovations Inc.",
+    "url": "https://www.facebook.com/Eigen-Innovations-Inc-998599456867232/",
+    "pass": 3
+   },
+   {
+    "quote": "TechImpact - Welcome to our newest member, Eigen Innovations ... Feb 13, 2026 · TechImpact - Welcome to our newest member, Eigen Innovations 🚀 We are proud to welcome Eigen Innovations to the TechImpact community and to highlight the work they are doing to transform manufacturing through advanced AI-powered vision. Led by President and CEO Erin Barrett, Eigen has grown into a recognized leader in ",
+    "url": "https://www.facebook.com/TechImpact.IT/photos/welcome-to-our-newest-member-eigen-innovations-we-are-proud-to-welcome-eigen-inn/1370838024847565/",
+    "pass": 3
+   },
+   {
+    "quote": "TechImpact - Welcome to our newest member, Eigen... | Facebook Feb 13, 2026 · Welcome to our newest member, Eigen Innovations We are proud to welcome Eigen Innovations to the TechImpact community and to highlight the work they are doing to transform manufacturing through...",
+    "url": "https://www.facebook.com/TechImpact.IT/posts/welcome-to-our-newest-member-eigen-innovations-we-are-proud-to-welcome-eigen-inn/1370838051514229/",
+    "pass": 3
+   },
+   {
+    "quote": "Optimizing Manufacturing Processes - Erin Barrett, Eigen ... Eigen Innovations is doing something in a manufacturing context, and Erin, you've figured out ways to improve the manufacturing process using Internet of Things. How does the Eigen platform do that? - We like to call it solving very specific problems for customers that are producing parts within repeatable processes.",
+    "url": "https://www.facebook.com/GlobaliveMedia/videos/optimizing-manufacturing-processes-erin-barrett-eigen-innovations/2230553250544686/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://eigen.io/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://eigen.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://career-survival.com/columns/siemens-eigen-industrial-ai-case-2026/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flir.com/ja-jp/discover/instruments/process-quality/software-that-writes-itself-eigen-innovations-uses-flir-infrared-cameras-to-simplify-automation-solutions/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://press.siemens.com/jp/ja/pressrelease/pr-20260420-1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eigen.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eigen.io/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/eigen-innovations-inc-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.emva.org/members/eigen-innovations/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eigen.io/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eigenx.com/case-studies/category/Manufacture+&+Industrial",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eigen.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://builders.intel.com/solutionslibrary/eigen-innovations-oneview-machine-vision-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/eigen-innovations",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/107599-78",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/eigen-innovations-inc/358352785",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Eigen_Innovations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/EigenInnovation/status/651389175917375488",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/eigen-innovations-inc-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/eigen-innovations-inc-_home-eigen-innovations-activity-7222320530073296898-9p3q",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/in/erin-barrett-7642967",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/in/finchjames",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Eigen-Innovations-Inc-998599456867232/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TechImpact.IT/photos/welcome-to-our-newest-member-eigen-innovations-we-are-proud-to-welcome-eigen-inn/1370838024847565/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TechImpact.IT/posts/welcome-to-our-newest-member-eigen-innovations-we-are-proud-to-welcome-eigen-inn/1370838051514229/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/GlobaliveMedia/videos/optimizing-manufacturing-processes-erin-barrett-eigen-innovations/2230553250544686/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/in/erin-barrett-7642967",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Eigen Innovations 日本 導入",
+   "results": [
+    "https://eigen.io/",
+    "https://career-survival.com/columns/siemens-eigen-industrial-ai-case-2026/",
+    "https://www.flir.com/ja-jp/discover/instruments/process-quality/software-that-writes-itself-eigen-innovations-uses-flir-infrared-cameras-to-simplify-automation-solutions/",
+    "https://press.siemens.com/jp/ja/pressrelease/pr-20260420-1",
+    "https://eigen.io/blog",
+    "https://www.intel.co.jp/content/www/jp/ja/content-details/832524/eigen-innovations-oneview-machine-vision-case-study.html",
+    "https://www.intel.co.jp/content/www/jp/ja/content-details/792185/eigen-innovations-oneview-machine-vision-software-1-pager.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Eigen Innovations 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Eigen Innovations Japan",
+   "results": [
+    "https://eigen.io/",
+    "https://eigen.io/about",
+    "https://www.linkedin.com/company/eigen-innovations-inc-",
+    "https://www.emva.org/members/eigen-innovations/",
+    "https://www.bloomberg.com/profile/company/1398757D:CN",
+    "https://www.cbinsights.com/company/eigen-innovations",
+    "https://eigen.co/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Eigen Innovations manufacturing customer case study",
+   "results": [
+    "https://eigen.io/case-studies",
+    "https://www.eigenx.com/case-studies/category/Manufacture+&+Industrial",
+    "https://eigen.io/",
+    "https://builders.intel.com/solutionslibrary/eigen-innovations-oneview-machine-vision-case-study",
+    "https://www.eigenx.com/case-studies/",
+    "https://eigen.co/case-study/",
+    "https://www.casestudies.com/company/onlogic/case-study/eigen-innovations-saves-over-1m-per-year-with-onlogic"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Eigen Innovations white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://partner.vw.com/partner",
+    "https://elevenlabs.io/blog/partner-program",
+    "https://www.seoreseller.com/",
+    "https://www.sap.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Eigen Innovations founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/eigen-innovations",
+    "https://pitchbook.com/profiles/company/107599-78",
+    "https://www.zoominfo.com/c/eigen-innovations-inc/358352785",
+    "https://growjo.com/company/Eigen_Innovations",
+    "https://compworth.com/company/eigen",
+    "https://prospeo.io/c/eigen-technologies-revenue",
+    "https://prospeo.io/c/eigen-revenue"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Eigen Innovations",
+   "results": [
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/thomasfa/n/n7f59db38b7af?hl=en",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/tsukune64__/n/ncd50947830b8",
+    "https://note.com/taida_reizi/n/ncf7255a9db72",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Eigen Innovations",
+   "results": [
+    "https://x.com/EigenInnovation/status/651389175917375488",
+    "https://x.com/Eigen_AI_Labs",
+    "https://x.com/eigenlabs",
+    "https://x.com/EigenHQ",
+    "https://x.com/eigencloud",
+    "https://x.com/e1genqq",
+    "https://x.com/eigenfoundation"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Eigen Innovations",
+   "results": [
+    "https://www.linkedin.com/company/eigen-innovations-inc-",
+    "https://www.linkedin.com/posts/eigen-innovations-inc-_home-eigen-innovations-activity-7222320530073296898-9p3q",
+    "https://ca.linkedin.com/in/erin-barrett-7642967",
+    "https://ca.linkedin.com/in/finchjames",
+    "https://uk.linkedin.com/company/eigen-ventures-ltd",
+    "https://www.linkedin.com/posts/eigen-innovations-inc-_eigen-innovations-secures-26m-in-latest-activity-7249076198624915458-4aYg",
+    "https://www.linkedin.com/products/eigen-innovations-inc--oneview/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Eigen Innovations",
+   "results": [
+    "https://www.facebook.com/Eigen-Innovations-Inc-998599456867232/",
+    "https://www.facebook.com/TechImpact.IT/photos/welcome-to-our-newest-member-eigen-innovations-we-are-proud-to-welcome-eigen-inn/1370838024847565/",
+    "https://www.facebook.com/TechImpact.IT/posts/welcome-to-our-newest-member-eigen-innovations-we-are-proud-to-welcome-eigen-inn/1370838051514229/",
+    "https://www.facebook.com/GlobaliveMedia/videos/optimizing-manufacturing-processes-erin-barrett-eigen-innovations/2230553250544686/",
+    "https://www.facebook.com/eigenengineeringindia/posts/efficiency-precision-and-innovationprogressive-stamping-is-evolving-to-meet-the-/1035510285252932/",
+    "https://www.facebook.com/a3automate/videos/is-ai-powered-vision-about-to-reshape-manufacturingerin-barrett-of-eigen-innovat/1093049559685970/",
+    "https://www.facebook.com/advancedmanufacturingexpo/posts/the-advanced-manufacturing-expo-welcomes-eigen-innovations-to-the-2024-showsince/937610811500864/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Eigen Innovations note 社長",
+   "results": [
+    "https://eigen.io/",
+    "https://eigen.io/about",
+    "https://ca.linkedin.com/in/erin-barrett-7642967",
+    "https://www.bloomberg.com/profile/person/25702199",
+    "https://rocketreach.co/eigen-innovations-inc-management_b5f3c3bff66d98ca",
+    "https://www.cbinsights.com/company/eigen-innovations-1/people",
+    "https://people.equilar.com/bio/org/eigen-innovations/5124552"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Eigen Innovations X 投稿",
+   "results": [
+    "https://eigen.io/",
+    "https://x.com/eigentimes",
+    "https://x.com/eigencloud",
+    "https://eigen.io/blog",
+    "https://www.linkedin.com/company/eigen-innovations-inc-",
+    "https://portal.eigenx.com/",
+    "https://www.emva.org/members/eigen-innovations/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）"
+ }
+}

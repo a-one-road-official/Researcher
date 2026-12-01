@@ -1,0 +1,1657 @@
+{
+ "name": "Extend",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Technology / B2B Infrastructure｜状態なし",
+ "researched_at": "2026-12-01T05:04:33.954408+00:00",
+ "official_url": "https://www.extend.ai",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Extend: Document Processing Infrastructure for AI Agents",
+    "url": "https://www.extend.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Processing millions of pages every day.",
+    "url": "https://www.extend.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "State of the art parsing on the hardest production documents.",
+    "url": "https://www.extend.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "RealDoc-Bench tests production documents where layout, reading order, and field relationships determine downstream answer quality.",
+    "url": "https://www.extend.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Field-level answer accuracy from parsed markdown across 1,359 prompts and 581 documents.",
+    "url": "https://www.extend.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "document processing takes more than models.",
+    "url": "https://www.extend.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "A batteries-included toolkit to go from PDFs to production, fast.",
+    "url": "https://www.extend.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Flag uncertainty before production.",
+    "url": "https://www.extend.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Toggle between multiple processing modes.",
+    "url": "https://www.extend.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Low latency for real-time use cases, cost optimized for bulk jobs, or maximum accuracy when precision matters.",
+    "url": "https://www.extend.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Skip manual prompt trial-and-error with an optimization agent.",
+    "url": "https://www.extend.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Upload examples and let Composer identify issues, automatically refine your schemas, and improve accuracy in the background.",
+    "url": "https://www.extend.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "We did a bakeoff, and Extend had the best results of any solution on the market. It eliminates an entire class of engineering problems around accuracy that we don't want to worry about.",
+    "url": "https://www.extend.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "SOC 2, HIPAA, & GDPR",
+    "url": "https://www.extend.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "About Extend | The Team Building Document Processing Infrastructure",
+    "url": "https://www.extend.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Documents are the system of record for trillions of dollars in healthcare, real estate, insurance, and finance, but they're messy, inconsistent, and hard to process at scale. We're building the infrastructure that makes them usable.",
+    "url": "https://www.extend.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "We have a product loved by users and used by startups (Brex, Mercury, Checkr) & F500s (Square, Zillow, Chime) in every industry.",
+    "url": "https://www.extend.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "document processing team",
+    "url": "https://www.extend.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Extend sets the bar for what all vendors should be - a best in class product and a world class team. We couldn't be happier and are deeply grateful for our relationship with them.",
+    "url": "https://www.extend.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Extend outperformed 15 other vendors, including all major providers, on real-world docs. Their platform gives us the tooling to adapt fast, improve accuracy, and stay ahead as models evolve.",
+    "url": "https://www.extend.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "We went to production after only a couple of days, and the impact was felt within 24 hours. We could immediately see a meaningful reduction in our team's workload.",
+    "url": "https://www.extend.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Extend enabled our dev team to efficiently automate document-heavy workflows that we were previously doing manually. The API integration was straightforward, and it really modernized our capabilities.",
+    "url": "https://www.extend.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "We did a bakeoff, and Extend had the best results of any solution on the market. It eliminates an entire class of engineering problems around accuracy that we don't want to worry about.",
+    "url": "https://www.extend.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Your browser does not support the video tag.",
+    "url": "https://www.extend.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Extend's technology helped us turn an area of weakness into a strength in just weeks, ultimately letting Providers continue to live in the messy world of unstructured data they're used to, with the clarity of near-perfect extraction in our user experience.",
+    "url": "https://www.extend.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Extend enabled us to scale our operations efficiently. Their team jumps on issues immediately and provides excellent support.",
+    "url": "https://www.extend.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Extend gives us a reliable foundation for automating document processing in really complex workflows. It helps us move faster without sacrificing control over our processes.",
+    "url": "https://www.extend.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "We tested Extend against a bunch of other options, and it blew them away in every test we ran—especially on long documents, tricky tables, and complex layouts. The product is so much more comprehensive and exceptionally accurate.",
+    "url": "https://www.extend.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "We've seen such a significant competitive advantage from Extend that we'd prefer to keep it under wraps for now.",
+    "url": "https://www.extend.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Setup time reduced from a week to 30 minutes. The developer experience, UI, ease of use, and products are all incredible.",
+    "url": "https://www.extend.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Extend Pricing | Free Self-Serve Pay As You Go, No Contract",
+    "url": "https://www.extend.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Private Slack Channel support",
+    "url": "https://www.extend.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Custom data retention",
+    "url": "https://www.extend.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Custom per-credit pricing",
+    "url": "https://www.extend.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Custom & Zero-data retention policies",
+    "url": "https://www.extend.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "BYOC (private VPC) and Hybrid deployments",
+    "url": "https://www.extend.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Credits are Extend's universal billing unit. Each API (Parse, Extract, Split, Classify, or Edit) consumes a base number of credits per page, so you only pay for what you process. Learn more about how credits work",
+    "url": "https://www.extend.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "How is pricing calculated?",
+    "url": "https://www.extend.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "No. Pay As You Go is free to start with 10,000 credits and has no contract, monthly platform fee, or sales conversation. Sign up, create an API key, and pay only for what you process. Growth is an optional volume tier with custom per-credit pricing, and Enterprise is for teams that need BYOC or Hybrid deployment and custom agreements.",
+    "url": "https://www.extend.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Document Processing Blog & Case Studies | Extend",
+    "url": "https://www.extend.ai/resources?filter=customers",
+    "pass": 1
+   },
+   {
+    "quote": "Extend 2.5: better, faster, cheaper document processing",
+    "url": "https://www.extend.ai/resources?filter=customers",
+    "pass": 1
+   },
+   {
+    "quote": "Operator-1 extracts long tables and complex document packets into structured data, validates results with code, and reuses successful approaches through runbooks.",
+    "url": "https://www.extend.ai/resources?filter=customers",
+    "pass": 1
+   },
+   {
+    "quote": "Introducing Edit with improved PDF form detection and filling",
+    "url": "https://www.extend.ai/resources?filter=customers",
+    "pass": 1
+   },
+   {
+    "quote": "Edit helps AI teams automate PDF form filling with less manual field mapping, improved detection on scans, and more consistent field labels.",
+    "url": "https://www.extend.ai/resources?filter=customers",
+    "pass": 1
+   },
+   {
+    "quote": "Light Parse delivers high-accuracy document parsing for straightforward documents at 50%+ lower cost than other providers.",
+    "url": "https://www.extend.ai/resources?filter=customers",
+    "pass": 1
+   },
+   {
+    "quote": "Zero data retention should be table stakes, not a premium add-on. Extend lets every customer enable ZDR without annual contracts or additional fees.",
+    "url": "https://www.extend.ai/resources?filter=customers",
+    "pass": 1
+   },
+   {
+    "quote": "Introducing: new agent-first onboarding for Extend",
+    "url": "https://www.extend.ai/resources?filter=customers",
+    "pass": 1
+   },
+   {
+    "quote": "Onboarding rebuilt for agent-first development: API key at signup, a ready-to-use agent skill, and templates matched to your use case.",
+    "url": "https://www.extend.ai/resources?filter=customers",
+    "pass": 1
+   },
+   {
+    "quote": "Introducing Extend Templates: ready-made document processing recipes for agents",
+    "url": "https://www.extend.ai/resources?filter=customers",
+    "pass": 1
+   },
+   {
+    "quote": "Extend Templates is a library of ready-made recipes for agents to build production-ready document pipelines. Choose a recipe, adapt it, and keep control of every artifact it creates.",
+    "url": "https://www.extend.ai/resources?filter=customers",
+    "pass": 1
+   },
+   {
+    "quote": "How Opendoor processes millions of pages to accelerate homeownership | Extend",
+    "url": "https://www.extend.ai/resources/opendoor-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "How Opendoor processes millions of pages to accelerate homeownership",
+    "url": "https://www.extend.ai/resources/opendoor-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Your browser does not support the video tag.",
+    "url": "https://www.extend.ai/resources/opendoor-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "At this point, in even just a few months' time, it has put hundreds of thousands of dollars into our bottom line. And it's prevented us from making mistakes that, if a human had been looking at those documents, it's very likely they would have made a mistake.",
+    "url": "https://www.extend.ai/resources/opendoor-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Yan Lhert is a Staff Engineer on Opendoor's title and escrow team. We spoke with him about why Opendoor stopped trying to build document processing in-house, how his team reached near-production in days, and what it looks like to run millions of pages per month through Extend.",
+    "url": "https://www.extend.ai/resources/opendoor-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Buying and selling homes is one of the most document-heavy processes in the economy, and almost none of that data arrives structured.",
+    "url": "https://www.extend.ai/resources/opendoor-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Opendoor historically closed that gap with manual labor. Teams spent most of their document processing time manually typing out fields from PDFs and comparing documents against each other by hand, which was a cumbersome process rife with errors. And in title and escrow, an error is not a negligible mistake.",
+    "url": "https://www.extend.ai/resources/opendoor-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "The stakes are extremely high. [A mistake could result in] as much as the full loss of a property or very serious litigation.",
+    "url": "https://www.extend.ai/resources/opendoor-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Opendoor has the engineering talent to build almost anything, so the team's first instinct was to build document processing themselves. That instinct didn't survive production contact with the frequently encountered edge cases like bounding boxes, eval sets, splitting documents, and tables that span multiple pages.",
+    "url": "https://www.extend.ai/resources/opendoor-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "The solution: accurate, scalable document processing with Extend",
+    "url": "https://www.extend.ai/resources/opendoor-case-study",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Certified with regular third-party penetration testing, and trusted by F500s in every industry.",
+    "url": "https://www.extend.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "We have a product loved by users and used by startups (Brex, Mercury, Checkr) & F500s (Square, Zillow, Chime) in every industry.",
+    "url": "https://www.extend.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "is the AI verification platform that decodes messy, fragmented, hard-to-verify information about people, and delivers clear answers about a person's identity, background, and credentials. Trusted by more than 140,000 customers globally across employment screening, income verification, and tenant screening, Checkr helps businesses and individuals make high-stakes decisions with confidence.",
+    "url": "https://www.extend.ai/resources/checkr-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Selected for FY2026 Promotion Strategy Enhancement Support Program “PROMOTE” by Saga Industrial Promotion Foundation",
+    "url": "https://www.extend-dia.com/",
+    "pass": 3
+   },
+   {
+    "quote": "A startup company originating from the National Institute of Advanced Industrial Science and Technology, creating a world only achievable with diamonds and pioneering new industries for the next 100 years.",
+    "url": "https://www.extend-dia.com/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "We're a Series A company with hundreds of customers and millions in ARR, but there's tremendous upside ahead. Now's the perfect time to join.",
+    "url": "https://www.extend.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced array extraction strategies",
+    "url": "https://www.extend.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Buying and selling homes is one of the most document-heavy processes in the economy, and almost none of that data arrives structured.",
+    "url": "https://www.extend.ai/resources/opendoor-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "There were moments when it felt like Extend was part of our team. You would forget that they were not even working here.",
+    "url": "https://www.extend.ai/resources/opendoor-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "is radically different banking*: it merges premium software with banking to help 300K+ entrepreneurs accomplish everything they want with their money. In 2025, the company hit $650M in annualized revenue and more than $20 billion in monthly transaction volume.",
+    "url": "https://www.extend.ai/resources/mercury-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "For years, one document type eluded the Flatiron team: next-generation sequencing (NGS) reports. NGS reports show which genetic alterations a tumor carries, making them some of the most valuable documents in the chart for oncology research.",
+    "url": "https://www.extend.ai/resources/flatiron-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "NGS reports include tables, diagrams, visual markers, and layout patterns that all carry clinical meaning. Extend's",
+    "url": "https://www.extend.ai/resources/flatiron-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Background screening is one of the few domains where both false positives and false negatives carry severe real-world consequences. That tension is what sets the engineering bar.",
+    "url": "https://www.extend.ai/resources/checkr-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "現在、海外や日本でSaaSの大型資金調達やIPOが続出しており大きなトレンドとなっていますね",
+    "url": "https://angelbridge.jp/insight/column-insight/extend/",
+    "pass": 3
+   },
+   {
+    "quote": "Affirmとは2012年創業の「後払い」に特化したフィンテック企業で、これまでに累計10億ドル以上を調達した後、2021年1月に上場を果たしました",
+    "url": "https://angelbridge.jp/insight/column-insight/extend/",
+    "pass": 3
+   },
+   {
+    "quote": "上場時の評価額は236億ドル（約2兆4500億円）となっています",
+    "url": "https://angelbridge.jp/insight/column-insight/extend/",
+    "pass": 3
+   },
+   {
+    "quote": "The new extended family : the experience of parents and children after remarriage.",
+    "url": "https://dictionary.cambridge.org/ja/dictionary/english-japanese/extend",
+    "pass": 3
+   },
+   {
+    "quote": "Sending Employees to Japan",
+    "url": "https://www.juridique.jp/visa/renew.php",
+    "pass": 3
+   },
+   {
+    "quote": "Extend Revenue 2024: $43.4M Est., $1.4B Valuation",
+    "url": "https://getlatka.com/companies/extend",
+    "pass": 3
+   },
+   {
+    "quote": "revenue, valuation & funding",
+    "url": "https://getlatka.com/companies/extend",
+    "pass": 3
+   },
+   {
+    "quote": "Extend provides extended warranties as a service to merchants and innovates the broken customer experience associated with them.",
+    "url": "https://getlatka.com/companies/extend",
+    "pass": 3
+   },
+   {
+    "quote": "Extend has not published its revenue. GetLatka estimates it at about $43.4M a year (October 2024).",
+    "url": "https://getlatka.com/companies/extend",
+    "pass": 3
+   },
+   {
+    "quote": "All 2 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/extend",
+    "pass": 3
+   },
+   {
+    "quote": "Extend CEO, founders & employees",
+    "url": "https://getlatka.com/companies/extend",
+    "pass": 3
+   },
+   {
+    "quote": "Woodrow Levin founded Extend in 2019 and runs it as CEO. Extend has 287 employees (November 2025, LinkedIn), up from 273 a year earlier.",
+    "url": "https://getlatka.com/companies/extend",
+    "pass": 3
+   },
+   {
+    "quote": "What is Extend's revenue?",
+    "url": "https://getlatka.com/companies/extend",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Extend's revenue at about",
+    "url": "https://getlatka.com/companies/extend",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Extend have?",
+    "url": "https://getlatka.com/companies/extend",
+    "pass": 3
+   },
+   {
+    "quote": "employees as of November 2025, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/extend",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/extend",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/extend",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/527650-57",
+    "pass": 3
+   },
+   {
+    "quote": "Extend has 34 total employees.",
+    "url": "https://pitchbook.com/profiles/company/527650-57",
+    "pass": 3
+   },
+   {
+    "quote": "What is Extend’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/527650-57",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Extend is",
+    "url": "https://pitchbook.com/profiles/company/527650-57",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Messy inputs (scanned PDFs, email attachments, even WhatsApp screenshots)",
+    "url": "https://www.extend.ai/resources/nuvocargo-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Nuvocargo’s R&D team rapidly designed and shipped a robust document pipeline built on top of Extend's APIs. When a document comes in through email, Zendesk, or WhatsApp:",
+    "url": "https://www.extend.ai/resources/nuvocargo-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ先：info@extend-dia.co.jp",
+    "url": "https://prtimes.jp/main/html/rd/p/000000021.000133548.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ先:info@extend-dia.co.jp",
+    "url": "https://www.nishinippon.co.jp/item/1566560/",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/527650-57",
+    "pass": 3
+   },
+   {
+    "quote": "#Radio Avengers \"Extend Podcast\" #9 / Listener Email Special / Reactions from college students - Turning what you love into a career / InterBEE / Career worries｜内田浩之",
+    "url": "https://note.com/uchida_hiextend/n/n6bcb4fb1b8c7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "#Radio Avengers \"Extend Podcast\" #9 / Listener Email Special / Reactions from college students - Turning what you love into a career / InterBEE / Career worries",
+    "url": "https://note.com/uchida_hiextend/n/n6bcb4fb1b8c7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "We have released the 9th episode of \"Extend Podcast.\" This time, we are introducing emails sent in by our listeners!",
+    "url": "https://note.com/uchida_hiextend/n/n6bcb4fb1b8c7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "We invite all radio industry professionals and listeners to send us your opinions, feedback, questions, and concerns via email.",
+    "url": "https://note.com/uchida_hiextend/n/n6bcb4fb1b8c7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Email address: extendp@exqr.net",
+    "url": "https://note.com/uchida_hiextend/n/n6bcb4fb1b8c7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "※ If you are an industry professional, it is perfectly fine to request that your email remain anonymous or not be shared on the broadcast; please just include a note to that effect when you send it. Let's work together to make radio even more exciting. Thank you for your support!",
+    "url": "https://note.com/uchida_hiextend/n/n6bcb4fb1b8c7?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Workday Extend の一般提供を開始 | Workday 日本",
+    "url": "https://blog.workday.com/ja-jp/workday-extend-now-available-to-customers.html",
+    "pass": 3
+   },
+   {
+    "quote": "この調査は、日本、アメリカ、オーストラリアの情報システム・情報セキュリティ担当者を対象としたもので、2002年の開始以来19回目となります",
+    "url": "https://www.nri-secure.co.jp/blog/extend",
+    "pass": 3
+   },
+   {
+    "quote": "※有効回答数：日本 1,616社、アメリカ 511社、オーストラリア 526社",
+    "url": "https://www.nri-secure.co.jp/blog/extend",
+    "pass": 3
+   },
+   {
+    "quote": "ゼロトラストセキュリティを実現するソリューションの導入で日本企業は遅れている",
+    "url": "https://www.nri-secure.co.jp/blog/extend",
+    "pass": 3
+   },
+   {
+    "quote": "調査の目的は、日本、アメリカ、オーストラリアの企業における情報セキュリティに対する取り組みを明らかにすること、そして、アメリカやオーストラリアの企業から学べることは何かを明らかにすることです",
+    "url": "https://www.nri-secure.co.jp/blog/extend",
+    "pass": 3
+   },
+   {
+    "quote": "DXの取り組み状況に関する設問では、「コーポレートITとビジネスITに取り組んでいる」「コーポレートITのDXに取り組んでいる」「ビジネスITのDXに取り組んでいる」「DXの検討を進めている」と回答した企業を合わせると、日本で73.3%、アメリカで94.7%、オーストラリアでは95.6%にのぼりました",
+    "url": "https://www.nri-secure.co.jp/blog/extend",
+    "pass": 3
+   },
+   {
+    "quote": "中でも、テレワークとオフィス出社を組み合わせるハイブリッド型に移行する予定と回答した企業が最も多く、日本においては50%ほどとなりました",
+    "url": "https://www.nri-secure.co.jp/blog/extend",
+    "pass": 3
+   },
+   {
+    "quote": "セキュリティの導入は、日本ではまだ進んでいないことも明らかになりました",
+    "url": "https://www.nri-secure.co.jp/blog/extend",
+    "pass": 3
+   },
+   {
+    "quote": "新規セキュリティ対策の投資額をみると、前年度より予算が増加している企業は、アメリカ、オーストラリアでは50％以上だったのに対し、日本では30％未満でした",
+    "url": "https://www.nri-secure.co.jp/blog/extend",
+    "pass": 3
+   },
+   {
+    "quote": "日本でセキュリティ投資額が伸びない理由の1つは、CISO（Chief Information Security Officer：最高情報セキュリティ責任者）の設置が少ないことが関係していると思われます",
+    "url": "https://www.nri-secure.co.jp/blog/extend",
+    "pass": 3
+   },
+   {
+    "quote": "事実、アメリカとオーストラリアでは90%前後の企業がCISOを設置しているのに対し、日本では40%程度にとどまっています",
+    "url": "https://www.nri-secure.co.jp/blog/extend",
+    "pass": 3
+   },
+   {
+    "quote": "日本においても、DX時代にふさわしいセキュリティを確保するために、CISOの設置が求められると言えます",
+    "url": "https://www.nri-secure.co.jp/blog/extend",
+    "pass": 3
+   },
+   {
+    "quote": "調査で明らかになった日本企業の現状は、DXの検討は進んでいるものの、それにふさわしい新規セキュリティソリューションの導入が遅れており、アンバランスさが際立ちます",
+    "url": "https://www.nri-secure.co.jp/blog/extend",
+    "pass": 3
+   },
+   {
+    "quote": "現在、海外や日本でSaaSの大型資金調達やIPOが続出しており大きなトレンドとなっていますね",
+    "url": "https://angelbridge.jp/insight/column-insight/extend/",
+    "pass": 3
+   },
+   {
+    "quote": "そうした背景からアメリカのEC領域特化SaaSの成功事例を調査し、それが日本でも応用できないか?日本とアメリカの注意すべき市場の違いは何か?などの観点から考察していきたいと思います",
+    "url": "https://angelbridge.jp/insight/column-insight/extend/",
+    "pass": 3
+   },
+   {
+    "quote": "7 日本の延長保証市場",
+    "url": "https://angelbridge.jp/insight/column-insight/extend/",
+    "pass": 3
+   },
+   {
+    "quote": "2021年9月に、日本でBNPLサービスを手掛ける株式会社PaidyがPayPalに3000億円で買収されたことでも話題になりました",
+    "url": "https://angelbridge.jp/insight/column-insight/extend/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の消費者はアメリカと比較して、D2C企業よりも楽天などのモール型サイトの出品者からの購入が多いという違いがあります（Extendはモール型サイトへのAPI提供は行なっていません）",
+    "url": "https://angelbridge.jp/insight/column-insight/extend/",
+    "pass": 3
+   },
+   {
+    "quote": "実際に、日本でも数社が延長保証をAPIで提供するサービスを手掛けており、日本の延長保証業界は今後更に盛り上がると考えられます",
+    "url": "https://angelbridge.jp/insight/column-insight/extend/",
+    "pass": 3
+   },
+   {
+    "quote": "延長保証をAPIの形でECサイトに実装しUX向上を図ることは、アメリカでは既に主流となっており、日本にもその流れが着々と来ています",
+    "url": "https://angelbridge.jp/insight/column-insight/extend/",
+    "pass": 3
+   },
+   {
+    "quote": "これからも、アメリカのEC領域特化SaaSの事例をもとに、日本で現在起こっている、もしくは今後起こりうるトレンドを紹介していきたいと思います",
+    "url": "https://angelbridge.jp/insight/column-insight/extend/",
+    "pass": 3
+   },
+   {
+    "quote": "EXTEND | Cambridge 英語-日本語辞典での定義 - Cambridge Dictionary",
+    "url": "https://dictionary.cambridge.org/ja/dictionary/english-japanese/extend",
+    "pass": 3
+   },
+   {
+    "quote": "Cambridge English–Japanese Dictionary",
+    "url": "https://dictionary.cambridge.org/ja/dictionary/english-japanese/extend",
+    "pass": 3
+   },
+   {
+    "quote": "| GLOBAL English–Japanese Dictionary",
+    "url": "https://dictionary.cambridge.org/ja/dictionary/english-japanese/extend",
+    "pass": 3
+   },
+   {
+    "quote": "GLOBAL English–Japanese",
+    "url": "https://dictionary.cambridge.org/ja/dictionary/english-japanese/extend",
+    "pass": 3
+   },
+   {
+    "quote": "ExtenD 、アルバック販売株式会社とダイヤモンド成膜装置の国内販売代理店契約を締結 | 株式会社ExtenDのプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000021.000133548.html",
+    "pass": 3
+   },
+   {
+    "quote": "ExtenD 、アルバック販売株式会社とダイヤモンド成膜装置の国内販売代理店契約を締結",
+    "url": "https://prtimes.jp/main/html/rd/p/000000021.000133548.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ExtenD（本社：佐賀県鳥栖市、代表取締役：北市 充、以下「ExtenD」）は、株式会社アルバック（本社：神奈川県茅ヶ崎市、代表取締役社長執行役員：清田淳也）のグループ会社であるアルバック販売株式会社（本社：東京都港区、代表取締役社長：岩井隆弥、以下「アルバック販売」）と国内販売代理店契約を締結し、2027年1月より、同社の国内営業基盤およびアルバック販売のネットワークを活用した熱フィラメントCVD装置および関連製品の販売を開始します",
+    "url": "https://prtimes.jp/main/html/rd/p/000000021.000133548.html",
+    "pass": 3
+   },
+   {
+    "quote": "所在地：東京都港区港南2-3-13 品川フロントビル5F",
+    "url": "https://prtimes.jp/main/html/rd/p/000000021.000133548.html",
+    "pass": 3
+   },
+   {
+    "quote": "ExtenD 、アルバック販売株式会社とダイヤモンド成膜装置の国内販売代理店契約を締結｜【西日本新聞me】",
+    "url": "https://www.nishinippon.co.jp/item/1566560/",
+    "pass": 3
+   },
+   {
+    "quote": "配信会社提供のプレスリリースを原文のまま掲載しており、西日本新聞社が取材・執筆した記事ではありません",
+    "url": "https://www.nishinippon.co.jp/item/1566560/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ExtenD（本社:佐賀県鳥栖市、代表取締役:北市 充、以下「ExtenD」）は、株式会社アルバック（本社:神奈川県茅ヶ崎市、代表取締役社長執行役員:清田淳也）のグループ会社であるアルバック販売株式会社（本社:東京都港区、代表取締役社長:岩井隆弥、以下「アルバック販売」）と国内販売代理店契約を締結し、2027年1月より、同社の国内営業基盤およびアルバック販売のネットワークを活用した熱フィラメントCVD装置および関連製品の販売を開始します",
+    "url": "https://www.nishinippon.co.jp/item/1566560/",
+    "pass": 3
+   },
+   {
+    "quote": "所在地:東京都港区港南2-3-13 品川フロントビル5F",
+    "url": "https://www.nishinippon.co.jp/item/1566560/",
+    "pass": 3
+   },
+   {
+    "quote": "本ウェブサイトは株式会社文化放送エクステンドが運営しています",
+    "url": "https://extendshop.jp/pages/terms-of-service-extend-shop?srsltid=AY6E961aOCOQBSsCeE5a-L7k_Mqhy13yAzgvpXiEvsl7uw0G-Bo4Ua2L",
+    "pass": 3
+   },
+   {
+    "quote": "サイト全体を通して、「当社」や「私たち」という用語は株式会社文化放送エクステンドを指します",
+    "url": "https://extendshop.jp/pages/terms-of-service-extend-shop?srsltid=AY6E961aOCOQBSsCeE5a-L7k_Mqhy13yAzgvpXiEvsl7uw0G-Bo4Ua2L",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社文化放送エクステンドは、ここに記載されているすべての規約、条件、ポリシー、および通知に利用者が同意することを条件として本ウェブサイトを提供しています",
+    "url": "https://extendshop.jp/pages/terms-of-service-extend-shop?srsltid=AY6E961aOCOQBSsCeE5a-L7k_Mqhy13yAzgvpXiEvsl7uw0G-Bo4Ua2L",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、独自の判断において、販売業者、再販業者、または販売代理店によると思われる注文を制限または禁止する権利を留保します",
+    "url": "https://extendshop.jp/pages/terms-of-service-extend-shop?srsltid=AY6E961aOCOQBSsCeE5a-L7k_Mqhy13yAzgvpXiEvsl7uw0G-Bo4Ua2L",
+    "pass": 3
+   },
+   {
+    "quote": "いかなる場合においても、株式会社文化放送エクステンド、当社の取締役、役員、従業員、関連会社、代理店、請負業者、インターン、サプライヤー、サービスプロバイダーまたはライセンサーは、契約、不法行為（過失を含む）に基づいているかどうかにかかわらず、逸失利益、逸失収益、逸失貯蓄、データの損失、交換費用、または同様の損害を含むがこれらに限定されない、いかなる種類の傷害、損失、請求、直接的または間接的、偶発的、懲罰的、または結果的な損害に対して責任を負うものではありません",
+    "url": "https://extendshop.jp/pages/terms-of-service-extend-shop?srsltid=AY6E961aOCOQBSsCeE5a-L7k_Mqhy13yAzgvpXiEvsl7uw0G-Bo4Ua2L",
+    "pass": 3
+   },
+   {
+    "quote": "[Exhibition Announcement] ExtenD to Demonstrate Its Liquid AI Sommelier at Drink JAPAN 2026",
+    "url": "https://www.extend-dia.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ExtenD Opens New Umeda Satellite Office at Osaka Innovation Hub (OIH)",
+    "url": "https://www.extend-dia.com/",
+    "pass": 3
+   },
+   {
+    "quote": "A Stronger-Than-Expected Response at Our First Exhibition! Liquid AI Sommelier® Receives Strong Interest from Food Industry Professionals at FOOMA JAPAN 2026",
+    "url": "https://www.extend-dia.com/",
+    "pass": 3
+   },
+   {
+    "quote": "[Exhibition Announcement] FOOMA JAPAN 2026",
+    "url": "https://www.extend-dia.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Visa Renewal in Japan : requirements & timeline to extend visa",
+    "url": "https://www.juridique.jp/visa/renew.php",
+    "pass": 3
+   },
+   {
+    "quote": "Visa Renewal in Japan",
+    "url": "https://www.juridique.jp/visa/renew.php",
+    "pass": 3
+   },
+   {
+    "quote": "Visa & Immigration Procedure in Japan",
+    "url": "https://www.juridique.jp/visa/renew.php",
+    "pass": 3
+   },
+   {
+    "quote": "All the visas (status of residence) except for Permanent Resident visa have a certain time period of stay, and need therefore to be extended if you wish to stay in Japan longer.",
+    "url": "https://www.juridique.jp/visa/renew.php",
+    "pass": 3
+   },
+   {
+    "quote": "The application for the Japanese Visa renewal can be submitted at the nearest",
+    "url": "https://www.juridique.jp/visa/renew.php",
+    "pass": 3
+   },
+   {
+    "quote": "It is possible to travel outside of Japan while the application for the visa renewal is being processed as long as you will come back to Japan before the end of this 2 months' extension.",
+    "url": "https://www.juridique.jp/visa/renew.php",
+    "pass": 3
+   },
+   {
+    "quote": "If you return to Japan after the 2 months extension period, your visa will be cancelled even if the renewal application is in process.",
+    "url": "https://www.juridique.jp/visa/renew.php",
+    "pass": 3
+   },
+   {
+    "quote": "Different types of visa in Japan",
+    "url": "https://www.juridique.jp/visa/renew.php",
+    "pass": 3
+   },
+   {
+    "quote": "Required documents for visa applications in Japan",
+    "url": "https://www.juridique.jp/visa/renew.php",
+    "pass": 3
+   },
+   {
+    "quote": "We are certified as Immigration Lawyers by the Japan Immigration Office, we can help you with obtaining an appropriate visa and with other Immigration procedures and services.",
+    "url": "https://www.juridique.jp/visa/renew.php",
+    "pass": 3
+   },
+   {
+    "quote": "Visa and Immigration Procedure in Japan",
+    "url": "https://www.juridique.jp/visa/renew.php",
+    "pass": 3
+   },
+   {
+    "quote": "Visa Categories and Requirements in Japan",
+    "url": "https://www.juridique.jp/visa/renew.php",
+    "pass": 3
+   },
+   {
+    "quote": "How to Obtain a Visa for Japan",
+    "url": "https://www.juridique.jp/visa/renew.php",
+    "pass": 3
+   },
+   {
+    "quote": "Where to Apply for a Visa to Japan",
+    "url": "https://www.juridique.jp/visa/renew.php",
+    "pass": 3
+   },
+   {
+    "quote": "Changing Jobs in Japan",
+    "url": "https://www.juridique.jp/visa/renew.php",
+    "pass": 3
+   },
+   {
+    "quote": "Sending Employees to Japan",
+    "url": "https://www.juridique.jp/visa/renew.php",
+    "pass": 3
+   },
+   {
+    "quote": "Working Holiday Visa in Japan",
+    "url": "https://www.juridique.jp/visa/renew.php",
+    "pass": 3
+   },
+   {
+    "quote": "Running Your Own business and Visa in Japan",
+    "url": "https://www.juridique.jp/visa/renew.php",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Workday Extend の一般提供を開始 — Workday Extend の一般提供を開始 Workday Blog https://blog.workday.com > ja-jp > workday-extend-now-...",
+    "url": "https://blog.workday.com/ja-jp/workday-extend-now-available-to-customers.html",
+    "pass": 3
+   },
+   {
+    "quote": "DX時代のセキュリティに求められる3つの「 eXtend 」 — DX時代のセキュリティに求められる3つの「 eXtend 」 nri-secure.co.jp https://www.nri-secure.co.jp > NRIセキュア ブログ",
+    "url": "https://www.nri-secure.co.jp/blog/extend",
+    "pass": 3
+   },
+   {
+    "quote": "延長保証をAPIで提供する「 Extend 」の事例 - Angel Bridge — 延長保証をAPIで提供する「 Extend 」の事例 - Angel Bridge Angel Bridge https://angelbridge.jp > INSIGHT_whole > COLUMN",
+    "url": "https://angelbridge.jp/insight/column-insight/extend/",
+    "pass": 3
+   },
+   {
+    "quote": "EXTEND | Cambridge 英語- 日本 語辞典での定義 — EXTEND | Cambridge 英語- 日本 語辞典での定義 Cambridge Dictionary https://dictionary.cambridge.org > dictionary > extend",
+    "url": "https://dictionary.cambridge.org/ja/dictionary/english-japanese/extend",
+    "pass": 3
+   },
+   {
+    "quote": "DX時代のセキュリティに求められる3つの「 eXtend 」 — DX時代のセキュリティに求められる3つの「 eXtend 」 Nomura Research Institute (NRI) https://www.nri.com > media > journal",
+    "url": "https://www.nri.com/jp/media/journal/20220516.html",
+    "pass": 3
+   },
+   {
+    "quote": "ExtenD 、アルバック販売株式会社とダイヤモンド成膜装置の ... — ExtenD 、アルバック販売株式会社とダイヤモンド成膜装置の ... PR TIMES https://prtimes.jp > 経営情報",
+    "url": "https://prtimes.jp/main/html/rd/p/000000021.000133548.html",
+    "pass": 3
+   },
+   {
+    "quote": "ExtenD 、アルバック販売株式会社とダイヤモンド成膜装置の ... — ExtenD 、アルバック販売株式会社とダイヤモンド成膜装置の ... 西日本新聞me https://www.nishinippon.co.jp > ... > ニュースリリース",
+    "url": "https://www.nishinippon.co.jp/item/1566560/",
+    "pass": 3
+   },
+   {
+    "quote": "EXTEND SHOP（ エクステンド ショップ）利用規約 — EXTEND SHOP（ エクステンド ショップ）利用規約 エクステンドショップ https://extendshop.jp > terms-of-service-extend-shop",
+    "url": "https://extendshop.jp/pages/terms-of-service-extend-shop?srsltid=AY6E961aOCOQBSsCeE5a-L7k_Mqhy13yAzgvpXiEvsl7uw0G-Bo4Ua2L",
+    "pass": 3
+   },
+   {
+    "quote": "Extended Access Management（XAM） — Extended Access Management（XAM） DXable https://1password.dxable.com > products-extended_access...",
+    "url": "https://1password.dxable.com/products-extended_access_management/",
+    "pass": 3
+   },
+   {
+    "quote": "ExtenD Corporation: Top Page — ExtenD Corporation: Top Page ExtenD Corporation https://www.extend-dia.com",
+    "url": "https://www.extend-dia.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Visa Renewal in Japan : requirements & timeline to extend visa — Visa Renewal in Japan : requirements & timeline to extend visa juridique.jp https://www.juridique.jp > visa > renew",
+    "url": "https://www.juridique.jp/visa/renew.php",
+    "pass": 3
+   },
+   {
+    "quote": "Extend - 2026 Company Profile, Team, Funding & Competitors — Extend - 2026 Company Profile, Team, Funding & Competitors Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/extend/__UYtJUwGcN8CcR9J4d4xJj1RIjSSoZxCwLo8W8Uzstvw",
+    "pass": 3
+   },
+   {
+    "quote": "Extend Revenue 2024: $43.4M Est., $1.4B Valuation - GetLatka — Extend Revenue 2024: $43.4M Est., $1.4B Valuation - GetLatka GetLatka https://getlatka.com > extend",
+    "url": "https://getlatka.com/companies/extend",
+    "pass": 3
+   },
+   {
+    "quote": "Extend Enterprises - Crunchbase Company Profile & Funding — Extend Enterprises - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > extend...",
+    "url": "https://www.crunchbase.com/organization/extend-enterprises-inc",
+    "pass": 3
+   },
+   {
+    "quote": "Extend 2026 Company Profile: Valuation, Funding & Investors — Extend 2026 Company Profile: Valuation, Funding & Investors PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/527650-57",
+    "pass": 3
+   },
+   {
+    "quote": "Extend Raises $386.0M - Signalbase — Extend Raises $386.0M - Signalbase Signalbase https://www.trysignalbase.com > news",
+    "url": "https://www.trysignalbase.com/news/funding/extend-raises-3860m",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Why does 'stretch' mean 'to extend '? - note Why does 'stretch' mean 'to extend '? - note note https://note.com > 語学 > 英語学習",
+    "url": "https://note.com/kaketani/n/n08cfe3bb5414?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Suno v5｜既存曲の Extend 活用方法｜Koichiro Miyoshi - note Suno v5｜既存曲の Extend 活用方法｜Koichiro Miyoshi - note note https://note.com > コンピュータ・IT > DTM・ボカロ",
+    "url": "https://note.com/jellybelly/n/nefc4c26360e5",
+    "pass": 3
+   },
+   {
+    "quote": "#Radio Avengers \" Extend Podcast\" #9 / Listener Email ... - note #Radio Avengers \" Extend Podcast\" #9 / Listener Email ... - note note https://note.com > インタビュー・対談 > インタビュー・対談",
+    "url": "https://note.com/uchida_hiextend/n/n6bcb4fb1b8c7?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Why does 'stretch' mean 'to extend'? — A complete understanding of etymology and polysemy to compete in medical school English —｜掛谷拓也",
+    "url": "https://note.com/kaketani/n/n08cfe3bb5414?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Why does 'stretch' mean 'to extend'? — A complete understanding of etymology and polysemy to compete in medical school English —",
+    "url": "https://note.com/kaketani/n/n08cfe3bb5414?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "■ Conclusion: The core image of 'stretch'",
+    "url": "https://note.com/kaketani/n/n08cfe3bb5414?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "stretch = 'to pull and extend'",
+    "url": "https://note.com/kaketani/n/n08cfe3bb5414?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "extending length or range",
+    "url": "https://note.com/kaketani/n/n08cfe3bb5414?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "All meanings are derived from this 'sense of physically pulling and extending'.",
+    "url": "https://note.com/kaketani/n/n08cfe3bb5414?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "■ First, basic example sentences (B1 level)",
+    "url": "https://note.com/kaketani/n/n08cfe3bb5414?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I stretch my arms every morning.",
+    "url": "https://note.com/kaketani/n/n08cfe3bb5414?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Suno v5｜既存曲のExtend活用方法｜Koichiro Miyoshi",
+    "url": "https://note.com/jellybelly/n/nefc4c26360e5",
+    "pass": 3
+   },
+   {
+    "quote": "Suno v5｜既存曲のExtend活用方法",
+    "url": "https://note.com/jellybelly/n/nefc4c26360e5",
+    "pass": 3
+   },
+   {
+    "quote": "Suno v5で既存曲をExtendするには？",
+    "url": "https://note.com/jellybelly/n/nefc4c26360e5",
+    "pass": 3
+   },
+   {
+    "quote": "本記事は、Suno v5 の既存曲（短いMP3）からのExtend自分用のメモとして整理した記事です。",
+    "url": "https://note.com/jellybelly/n/nefc4c26360e5",
+    "pass": 3
+   },
+   {
+    "quote": "どこからExtendを始めると安定するか（入口の選び方）",
+    "url": "https://note.com/jellybelly/n/nefc4c26360e5",
+    "pass": 3
+   },
+   {
+    "quote": "参照音（Audio Influence）やDAW併用で精度を上げる方法",
+    "url": "https://note.com/jellybelly/n/nefc4c26360e5",
+    "pass": 3
+   },
+   {
+    "quote": "コピペOKのExtend/Replace用プロンプト",
+    "url": "https://note.com/jellybelly/n/nefc4c26360e5",
+    "pass": 3
+   },
+   {
+    "quote": "：フレーズ途中や拍の途中から継ぎ足すと、伴奏や声色が“別物”に化けやすい。",
+    "url": "https://note.com/jellybelly/n/nefc4c26360e5",
+    "pass": 3
+   },
+   {
+    "quote": "#Radio Avengers \"Extend Podcast\" #9 / Listener Email Special / Reactions from college students - Turning what you love into a career / InterBEE / Career worries｜内田浩之",
+    "url": "https://note.com/uchida_hiextend/n/n6bcb4fb1b8c7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "#Radio Avengers \"Extend Podcast\" #9 / Listener Email Special / Reactions from college students - Turning what you love into a career / InterBEE / Career worries",
+    "url": "https://note.com/uchida_hiextend/n/n6bcb4fb1b8c7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This is a podcast brought to you by former TBS Radio's Yoshifumi Hashimoto, former Nippon Broadcasting System's Gen Ishii, and myself, formerly of Nippon Cultural Broadcasting. Through this program, we aim to expand the possibilities of audio media by connecting with people in the radio and podcast industries and by connecting people with one another.",
+    "url": "https://note.com/uchida_hiextend/n/n6bcb4fb1b8c7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "We have released the 9th episode of \"Extend Podcast.\" This time, we are introducing emails sent in by our listeners!",
+    "url": "https://note.com/uchida_hiextend/n/n6bcb4fb1b8c7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Please check the official website below for information on InterBEE, which we introduced in this episode.",
+    "url": "https://note.com/uchida_hiextend/n/n6bcb4fb1b8c7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Also, the article on Minpo Online that Uchida mentioned during the program can be found below.",
+    "url": "https://note.com/uchida_hiextend/n/n6bcb4fb1b8c7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "We invite all radio industry professionals and listeners to send us your opinions, feedback, questions, and concerns via email.",
+    "url": "https://note.com/uchida_hiextend/n/n6bcb4fb1b8c7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Email address: extendp@exqr.net",
+    "url": "https://note.com/uchida_hiextend/n/n6bcb4fb1b8c7?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Extend (@ExtendHQ) / X Extend (@ExtendHQ) / X X https://x.com > ExtendHQ",
+    "url": "https://x.com/ExtendHQ",
+    "pass": 3
+   },
+   {
+    "quote": "Extend (@PayWithExtend) / X Extend (@PayWithExtend) / X X https://x.com > PayWithExtend",
+    "url": "https://x.com/PayWithExtend",
+    "pass": 3
+   },
+   {
+    "quote": "Time Extend Revo (@time_extend) / X Time Extend Revo (@time_extend) / X X https://x.com > time_extend",
+    "url": "https://x.com/time_extend",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Extend - LinkedIn Extend - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/paywithextend",
+    "pass": 3
+   },
+   {
+    "quote": "Extend - LinkedIn Extend - LinkedIn LinkedIn https://www.linkedin.com > helloextend",
+    "url": "https://www.linkedin.com/company/helloextend",
+    "pass": 3
+   },
+   {
+    "quote": "Extend - LinkedIn Extend - LinkedIn LinkedIn https://www.linkedin.com > extend-app",
+    "url": "https://www.linkedin.com/company/extend-app",
+    "pass": 3
+   },
+   {
+    "quote": "Extend | LinkedIn Extend | LinkedIn LinkedIn https://www.linkedin.com > products",
+    "url": "https://www.linkedin.com/products/extend-app-extend/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Extend (@paywithextend) - Facebook Extend (@paywithextend) - Facebook Facebook https://www.facebook.com > paywithextend",
+    "url": "https://www.facebook.com/paywithextend/",
+    "pass": 3
+   },
+   {
+    "quote": "Extend vs. Expand: Two words that sound similar, but have ... Extend vs. Expand: Two words that sound similar, but have ... Facebook https://www.facebook.com > ... > PapiEnglish > Videos",
+    "url": "https://www.facebook.com/PapiEnglish/videos/extend-vs-expand-two-words-that-sound-similar-but-have-different-meanings-lets-l/1545707072811973/",
+    "pass": 3
+   },
+   {
+    "quote": "Extend Fertility | New York NY - Facebook Extend Fertility | New York NY - Facebook Facebook https://www.facebook.com > ... > Doctor > Fertility Doctor",
+    "url": "https://www.facebook.com/ExtendFertility/",
+    "pass": 3
+   },
+   {
+    "quote": "Extend (@helloextend) - Facebook Extend (@helloextend) - Facebook Facebook https://www.facebook.com > ... > Financial service",
+    "url": "https://www.facebook.com/helloextend/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.extend.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.extend.ai/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.extend.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.extend.ai/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.extend.ai/resources?filter=customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jobs.ashbyhq.com/extend",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.extend.ai/resources/opendoor-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.extend.ai/resources/nuvocargo-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.extend.ai/resources/mercury-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.extend.ai/resources/flatiron-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.extend.ai/resources/checkr-case-study",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.extend.ai/images/benchmarks/vendor-logos/extend-white.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.extend.ai/images/benchmarks/vendor-logos/gemini.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.extend.ai/images/benchmarks/vendor-logos/azure.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.extend.ai/images/benchmarks/vendor-logos/aws.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://blog.workday.com/ja-jp/workday-extend-now-available-to-customers.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nri-secure.co.jp/blog/extend",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://angelbridge.jp/insight/column-insight/extend/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dictionary.cambridge.org/ja/dictionary/english-japanese/extend",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ucb.california-esl.info/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000021.000133548.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nishinippon.co.jp/item/1566560/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://extendshop.jp/pages/terms-of-service-extend-shop?srsltid=AY6E961aOCOQBSsCeE5a-L7k_Mqhy13yAzgvpXiEvsl7uw0G-Bo4Ua2L",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.extend-dia.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mofa.go.jp/j_info/visit/visa/index.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/en/invest/setting_up/section2/page10.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.juridique.jp/visa/renew.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963-pzqO0rrRiANp_8RfNE8js8-wr3u3vmforJNCYhrVu8q1Fuer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.solidworks.com/story/delmiaworks/erp-success/",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://wayfront.com/blog/white-label-reseller-programs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/extend/__UYtJUwGcN8CcR9J4d4xJj1RIjSSoZxCwLo8W8Uzstvw",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://getlatka.com/companies/extend",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/extend-enterprises-inc",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/527650-57",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/kaketani/n/n08cfe3bb5414?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/jellybelly/n/nefc4c26360e5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ExtendHQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/PayWithExtend",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/time_extend",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/paywithextend",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/helloextend",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/extend-app",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/extend-app-extend/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/paywithextend/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/PapiEnglish/videos/extend-vs-expand-two-words-that-sound-similar-but-have-different-meanings-lets-l/1545707072811973/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ExtendFertility/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/helloextend/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/uchida_hiextend/n/n6bcb4fb1b8c7?hl=en",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Extend 日本 導入",
+   "results": [
+    "https://blog.workday.com/ja-jp/workday-extend-now-available-to-customers.html",
+    "https://www.nri-secure.co.jp/blog/extend",
+    "https://angelbridge.jp/insight/column-insight/extend/",
+    "https://dictionary.cambridge.org/ja/dictionary/english-japanese/extend",
+    "https://www.nri.com/jp/media/journal/20220516.html",
+    "https://www.medtronic.com/content/dam/medtronic-wide/public/asia-pacific/japan/products/diabetes/minimed-extended-infusion-set-launch-2026-09-ja.pdf",
+    "https://www.jmtc.co.jp/webinar/interview/extend/",
+    "https://initial.inc/companies/A-44139",
+    "https://www.facebook.com/english.arekore/videos/extend-%E6%84%8F%E5%91%B3%E3%81%AF/493361504815194/",
+    "https://www.extend-dia.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Extend 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ucb.california-esl.info/",
+    "https://prtimes.jp/main/html/rd/p/000000021.000133548.html",
+    "https://www.nishinippon.co.jp/item/1566560/",
+    "https://extendshop.jp/pages/terms-of-service-extend-shop?srsltid=AY6E961aOCOQBSsCeE5a-L7k_Mqhy13yAzgvpXiEvsl7uw0G-Bo4Ua2L",
+    "https://1password.dxable.com/products-extended_access_management/",
+    "https://growth-dx.com/column/agency_system_column/",
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://www.jiji.com/jc/article?k=000000021.000133548&g=prt",
+    "https://www.extend-dia.co.jp/business/consulting_services/",
+    "https://ejje.weblio.jp/content/extend"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Extend Japan",
+   "results": [
+    "https://www.extend-dia.com/",
+    "https://www.mofa.go.jp/j_info/visit/visa/index.html",
+    "https://www.jetro.go.jp/en/invest/setting_up/section2/page10.html",
+    "https://www.juridique.jp/visa/renew.php",
+    "https://www.fi.emb-japan.go.jp/itpr_fi/re-entry_extension.html",
+    "https://www.u-tokyo.ac.jp/adm/inbound/en/life-visa-ex.html",
+    "https://hr.visajapan.jp/koushin.html",
+    "https://eng.daikou-office.com/intro-2/renewal/",
+    "https://www.facebook.com/fb-answers/how-to-extend-stay-in-japan-for-us-citizens/",
+    "https://www.extend-dia.com/information/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Extend manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963-pzqO0rrRiANp_8RfNE8js8-wr3u3vmforJNCYhrVu8q1Fuer",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.factbird.com/resources/case-studies",
+    "https://www.solidworks.com/story/delmiaworks/erp-success/",
+    "https://f7i.ai/blog/beyond-the-hype-successful-case-studies-of-data-science-in-manufacturing-how-to-replicate-them",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://goamplifi.com/knowledge-base/case-study-6-case-studies-of-data-management-success-in-manufacturing",
+    "https://www.sdcexec.com/software-technology/whitepaper/22353122/edge-impulse-case-study-increase-manufacturing-productivity",
+    "https://www.3pillar.ai/insights/blog/customer-experience-case-studies/",
+    "https://www.paywithextend.com/resources/case-studies"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Extend white label OR reseller OR partner program",
+   "results": [
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://www.cookieyes.com/partners/blog/top-saas-reseller-programs-for-agencies/",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://content.platfio.com/blog/software-reseller-programs-worth-joining-2026",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Extend founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/extend/__UYtJUwGcN8CcR9J4d4xJj1RIjSSoZxCwLo8W8Uzstvw",
+    "https://getlatka.com/companies/extend",
+    "https://www.crunchbase.com/organization/extend-enterprises-inc",
+    "https://pitchbook.com/profiles/company/527650-57",
+    "https://www.trysignalbase.com/news/funding/extend-raises-3860m",
+    "https://growjo.com/company/Extend",
+    "https://www.zoominfo.com/c/extend-enterprises-inc/436181255",
+    "https://www.linkedin.com/posts/acremades_extend-has-raised-70m-to-build-an-ai-powered-activity-7415401346016665600-m9--",
+    "https://tracxn.com/d/companies/extend/__2cwOc4lJhIjghMoZI4Dc14BRchpJ6n8wuRy-dM4rW-Q",
+    "https://prospeo.io/c/extend-revenue"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com Extend",
+   "results": [
+    "https://note.com/kaketani/n/n08cfe3bb5414?hl=en",
+    "https://note.com/jellybelly/n/nefc4c26360e5",
+    "https://note.com/owlowl44/n/n4a5ad950ca3b?hl=en",
+    "https://note.com/k3works/n/n8c3abefa1fa3?hl=en",
+    "https://note.com/chujo/n/n947e80315242?hl=en",
+    "https://note.com/lovely_hyena1697/n/nd8310fccf8e7?hl=en",
+    "https://note.com/momi_ao_commune/n/n69799b383e2c?hl=en",
+    "https://note.com/gaibushikin/n/n602a86a3c088?hl=en",
+    "https://note.com/autocad_tools/n/nbe8cf6540a0e?hl=en",
+    "https://note.com/ccnenglish/n/n5020677b0716?hl=en"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com Extend",
+   "results": [
+    "https://x.com/ExtendHQ",
+    "https://x.com/PayWithExtend",
+    "https://x.com/kushalbyatnal",
+    "https://x.com/time_extend",
+    "https://x.com/PayWithExtend/status/2125674221078511733",
+    "https://x.com/LucFrieden/status/2115474480940339637",
+    "https://x.com/InspectorateRw/status/1848328561070866655",
+    "https://x.com/MKBHD/status/2065477207267381481",
+    "https://devcommunity.x.com/t/how-can-i-extend-width-of-twitter-timeline-to-100-page-size/46101",
+    "https://x.com/HelloExtend"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com Extend",
+   "results": [
+    "https://www.linkedin.com/company/paywithextend",
+    "https://www.linkedin.com/company/helloextend",
+    "https://www.linkedin.com/company/extend-app",
+    "https://www.linkedin.com/products/extend-app-extend/",
+    "https://www.linkedin.com/posts/y-combinator_extend-just-raised-17m-to-build-the-modern-activity-7340777764679008257-htuv",
+    "https://www.linkedin.com/help/sales-navigator/answer/a107021",
+    "https://www.linkedin.com/in/woodrowlevin",
+    "https://www.linkedin.com/in/kushal-byatnal-92a33085",
+    "https://www.linkedin.com/posts/ishaan-agrawal_90-of-the-code-i-ship-at-extend-is-written-activity-7307823881510092801--PYb",
+    "https://www.linkedin.com/company/extendinfosys"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Extend",
+   "results": [
+    "https://www.facebook.com/paywithextend/",
+    "https://www.facebook.com/PapiEnglish/videos/extend-vs-expand-two-words-that-sound-similar-but-have-different-meanings-lets-l/1545707072811973/",
+    "https://www.facebook.com/ExtendFertility/",
+    "https://www.facebook.com/helloextend/",
+    "https://www.facebook.com/business/news/introducing-ads-in-threads",
+    "https://www.facebook.com/extendprotection/",
+    "https://www.facebook.com/groups/englishquestionsanswered/posts/3095950374024966/",
+    "https://www.facebook.com/groups/lovenestconversation/posts/2824070127950815/",
+    "https://www.facebook.com/groups/englishquestionsanswered/posts/2571882053098470/",
+    "https://www.facebook.com/groups/CarnivalCruiseLines/posts/9011921732178247/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Extend note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://note.com/uchida_hiextend/n/n6bcb4fb1b8c7?hl=en",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://note.com/tag/%E7%A4%BE%E9%95%B7%E3%83%96%E3%83%AD%E3%82%B0",
+    "https://plus-note.jp/en/message.html",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Extend X 投稿",
+   "results": [
+    "https://help.x.com/en/using-x/types-of-posts",
+    "https://www.sharecoto.co.jp/twitterlab/know-how/readmore_update/",
+    "https://note.com/slowbreath/n/na42a2ee2e207",
+    "https://chromewebstore.google.com/detail/twitter-post-exporter-dow/jdegdcamkndlebppmdlkgolkknkbjcne?hl=ja",
+    "https://www.wikihow.com/Post-a-Tweet-Longer-Than-280-Characters",
+    "https://extend-corp.com/",
+    "https://zenn.dev/fuzzz/articles/f3a083caa2d27b",
+    "https://publish.x.com/",
+    "https://x.com/ExtendHQ",
+    "https://www.linkedin.com/company/extendx"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部38頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部38頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部38頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部38頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部38頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部38頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部38頁・検索12回）"
+ }
+}

@@ -1,0 +1,2032 @@
+{
+ "name": "Empathy",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Technology / B2B Infrastructure｜未接触",
+ "researched_at": "2026-12-01T05:01:42.733382+00:00",
+ "official_url": "https://www.empathy.co",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "163 W 23rd Street, New York, NY 10011",
+    "url": "https://www.sumitomolife.co.jp/news/news_file/file/240509.pdf",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "1. Seed Round",
+    "value": "06-Apr-2021 $13M $13M  Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/463986-01",
+    "pass": 3
+   },
+   {
+    "label": "Seed Preferred",
+    "value": "1,740,935   $7.47 $7.47 1x $7.47 25.66%",
+    "url": "https://pitchbook.com/profiles/company/463986-01",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Enterprise AI Search made for Commerce | empathy.co",
+    "url": "https://www.empathy.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Empathy Platform lets you apply your commercial rules, fine-tune your search to your industry's language, and maintain control of your own data. Built on Empathy AI's large-hosted, sustainable private AI cloud for maximum control and ownership.",
+    "url": "https://www.empathy.co/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Pharma search that translates everyday symptom language to the right OTC, branded or generic product — with formulary logic and substitution rules applied.",
+    "url": "https://www.empathy.co/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Fashion and lifestyle search that understands occasion to display the right products, in the right size, at the right moment in the season - every time.",
+    "url": "https://www.empathy.co/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Beauty search that understands ingredients, shades and sensitivities to return the exact products",
+    "url": "https://www.empathy.co/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Ingredient, shade, sensitivity — beauty shoppers search with precision. Miss the match and they don't browse for an alternative. They buy it from whoever gets it right.",
+    "url": "https://www.empathy.co/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "A weekly shop. A recipe. A dietary need. Make it easy to buikd a coherent basket with merchandising and promotions applied.",
+    "url": "https://www.empathy.co/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Grocery search that understands a weekly shop, a recipe or a dietary need to build coherent baskets with real availability and this week's promotions included.",
+    "url": "https://www.empathy.co/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Spec, use-case and compatibility search that returns precise product sets — with your margin and brand agreements intact.",
+    "url": "https://www.empathy.co/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "laptop for video editing under $1,200",
+    "url": "https://www.empathy.co/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Electronics and technology search that reads specs, use cases, compatibility and comparisons as constraints, ranks with your commercial logic, and keeps demand signals inside your business.",
+    "url": "https://www.empathy.co/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Empathy's approach to commerce search",
+    "url": "https://www.empathy.co/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Empathy Platform supports four search approaches, each designed to address different shopper behaviors and business needs. From fast, exact keyword matching to fully conversational discovery, you can adopt the approach — or combination of approaches — that best meets your commerce strategy and your shoppers' expectations.",
+    "url": "https://www.empathy.co/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Matches what a shopper types against your catalog's indexed terms. Fast and precise — the baseline every other approach builds on.",
+    "url": "https://www.empathy.co/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Reads the intent behind a query — \"accent chair\" also surfaces decorative chair, patio chair, armchair. Trained only on your shoppers' behaviour and your catalog, never shared across retailers.",
+    "url": "https://www.empathy.co/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Empathy's approach to AI",
+    "url": "https://www.empathy.co/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Empathy AI runs on self-hosted GPUs and open-source LLMs on proprietary infrastructure. No AWS, no OpenAI tax, no data leaving the building.",
+    "url": "https://www.empathy.co/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Your documents and prompts are processed locally. Nothing is sent to third-party AI providers.",
+    "url": "https://www.empathy.co/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Your private cloud or data centre, with Empathy support. Your data fully inside your perimeter.",
+    "url": "https://www.empathy.co/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Your shoppers' intent and preferences are yours. Keep them that way.",
+    "url": "https://www.empathy.co/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Millions of queries reveal exactly what your shoppers want and prefer, query after query. Keep that intelligence on your side of the table, not inside someone else's model.",
+    "url": "https://www.empathy.co/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Promotions, margins, seasonal strategy, brand agreements — commercial decisions applied to every result, configured by your teams, not a generic algorithm.",
+    "url": "https://www.empathy.co/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Partners Programme at Empathy.co - empathy.co | empathy.co",
+    "url": "https://www.empathy.co/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "The Empathy Partner Programme is a collaborative community of multidisciplinary companies with shared values and a passion for serving best-in-class commerce Search & Discovery products and services.",
+    "url": "https://www.empathy.co/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Aligned both culturally and in their capabilities, Certified Empathy Partners gain deep product know-how on the Empathy Platform sharing their unique insights and guiding Empathy Platform’s evolution.",
+    "url": "https://www.empathy.co/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Gain long-term, consistent and predictable work streams",
+    "url": "https://www.empathy.co/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "We select partners who add value to our client proposition and who bring insights and experiences from their own enterprise-level client base.",
+    "url": "https://www.empathy.co/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Making ethical, expressive and human-centred digital commerce solutions since 2012.",
+    "url": "https://www.empathy.co/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Since he was a child, our rebellious founder Ángel’s dream was to build technology that expressed itself in a way that we could all relate to, and that helped to guide us towards our collective progress and individual fulfilment.",
+    "url": "https://www.empathy.co/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "In 2012, his dream became Empathy, and a large family of brands and teammates have grown with us ever since. These collaborations have taught us how human-centred design principles can bring trust and joy to every Search and Discovery experience.",
+    "url": "https://www.empathy.co/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "In retail, the ease of finding, discovering and sharing products is crucial to success. Frictionless and joyful experiences give brands the edge over those who merely display products in lifeless grids.",
+    "url": "https://www.empathy.co/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Putting values into action, we’ve extended the pillars of Digital Empathy beyond company boundaries to found the Ethical Commerce Alliance. A rapidly growing industry network of experts committed to protecting privacy and putting ethical values atop business’ agendas.",
+    "url": "https://www.empathy.co/company/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "At Empathy Holdings, we don’t just build innovative technologies; we build an inclusive, collaborative environment where empathy is at the heart of everything we do. We strive to create solutions that protect privacy and support global retailers, while fostering a work culture that values transparency, respect, and growth.",
+    "url": "https://www.empathy.co/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Join a diverse, passionate team shaping the future of technology with a human-first approach.",
+    "url": "https://www.empathy.co/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "We are committed to fostering a culture where people feel safe to be themselves, challenge assumptions, and collaborate across teams and products. Our companies are built on shared values of trust, ethical innovation, and respect for privacy and people.",
+    "url": "https://www.empathy.co/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Your Candidate Journey",
+    "url": "https://www.empathy.co/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "At Empathy Holdings, we approach recruitment with the same empathy and transparency that define our culture. We want you to feel confident, respected, and informed at every step. Here’s what you can expect:",
+    "url": "https://www.empathy.co/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Once you’ve applied, our People team will review your application and contact you within seven days if we believe you’re a good fit. We value your time, so if we don’t proceed, we’ll let you know promptly.",
+    "url": "https://www.empathy.co/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "2. First Interview",
+    "url": "https://www.empathy.co/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "In this interview, you’ll meet a member of our People team. We’ll talk about your experience, motivations, and the role, while giving you a deeper look into our culture and values.",
+    "url": "https://www.empathy.co/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "3. Technical Exercise & Second Interview",
+    "url": "https://www.empathy.co/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Depending on the role, you may be asked to complete a technical exercise. Don’t worry — we design these exercises to be fair, interesting, and relevant. Afterward, you’ll meet with team members to discuss how you approach problems and work within a team.",
+    "url": "https://www.empathy.co/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "4. Final Interview",
+    "url": "https://www.empathy.co/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "We’ll notify you of our decision and, if all goes well, make you an offer. You’ll receive a contract proposal to review, and the ball will be in your court to decide if Empathy Holdings is the right place for you.",
+    "url": "https://www.empathy.co/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "6. Onboarding",
+    "url": "https://www.empathy.co/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Welcome aboard! Once you accept our offer, we’ll agree on a start date and guide you through the pre-onboarding and onboarding journey. A buddy will be assigned to help you navigate your first weeks, and you’ll receive all the resources you need to succeed.",
+    "url": "https://www.empathy.co/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "€2,500 Annual Training",
+    "url": "https://www.empathy.co/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Private Health Insurance",
+    "url": "https://www.empathy.co/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Access online training sessions or use our Gijón gym to stay healthy.",
+    "url": "https://www.empathy.co/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Empathy Platform understands symptom-first, colloquial queries and maps them to the right OTC, branded and generic products. Regulatory guardrails, formulary logic and generic substitution are built in — running on your infrastructure, with your pharmacy in control of every result.",
+    "url": "https://www.empathy.co/industries/commerce-search-for-pharmacy",
+    "pass": 1
+   },
+   {
+    "quote": "protein supplement for seniors",
+    "url": "https://www.empathy.co/industries/commerce-search-for-pharmacy",
+    "pass": 1
+   },
+   {
+    "quote": "omeprazole 20mg capsules",
+    "url": "https://www.empathy.co/industries/commerce-search-for-pharmacy",
+    "pass": 1
+   },
+   {
+    "quote": "generic ibuprofen 400mg",
+    "url": "https://www.empathy.co/industries/commerce-search-for-pharmacy",
+    "pass": 1
+   },
+   {
+    "quote": "Only exact keyword matches work. One character off — “omeprazol” vs “omeprazole” — returns zero results.",
+    "url": "https://www.empathy.co/industries/commerce-search-for-pharmacy",
+    "pass": 1
+   },
+   {
+    "quote": "When a searched product is out of stock, the system doesn't suggest therapeutic alternatives or equivalent generics — and prescription-only items aren't handled automatically either.",
+    "url": "https://www.empathy.co/industries/commerce-search-for-pharmacy",
+    "pass": 1
+   },
+   {
+    "quote": "The search doesn't rank results with commercial logic: it ignores active promotions, stock availability, sales volume or new arrivals. Shoppers see what doesn't convert first.",
+    "url": "https://www.empathy.co/industries/commerce-search-for-pharmacy",
+    "pass": 1
+   },
+   {
+    "quote": "The AI reads “something for a cough” as a treatment need — not a keyword to match — and returns cough products across OTC, branded and generic, even when the catalogue uses clinical names.",
+    "url": "https://www.empathy.co/industries/commerce-search-for-pharmacy",
+    "pass": 1
+   },
+   {
+    "quote": "After “something for a headache”, Related Tags suggest one-click refinements like “without caffeine” or “extra strength”, while Related Prompts offer more natural next questions — guiding shoppers toward the right product without forcing them to filter their way there.",
+    "url": "https://www.empathy.co/industries/commerce-search-for-pharmacy",
+    "pass": 1
+   },
+   {
+    "quote": "Next Queries predicts what a shopper is likely to need next from the mission behind their first search — not a random “you may also like” — growing basket size without extra clicks.",
+    "url": "https://www.empathy.co/industries/commerce-search-for-pharmacy",
+    "pass": 1
+   },
+   {
+    "quote": "Generic AI can generate an answer. Commerce AI has to create a commercially appropriate one — so your pharmacy, not a model trained on someone else's catalogue, decides what ranks.",
+    "url": "https://www.empathy.co/industries/commerce-search-for-pharmacy",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Conversion. Discovery. Add-to-cart. Revenue assisted by search. Empathy Platform is built to move those numbers.",
+    "url": "https://www.empathy.co/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "The search doesn't rank results with commercial logic: it ignores active promotions, stock availability, sales volume or new arrivals. Shoppers see what doesn't convert first.",
+    "url": "https://www.empathy.co/industries/commerce-search-for-pharmacy",
+    "pass": 1
+   },
+   {
+    "quote": "Shoppers refine naturally — “without drowsiness”, “for a child” — and the AI narrows results like a good pharmacist would.",
+    "url": "https://www.empathy.co/industries/commerce-search-for-pharmacy",
+    "pass": 1
+   },
+   {
+    "quote": "Empathy Platform puts AI where shopper intent already becomes revenue: the search bar. It understands occasion, style and attribute queries — “something for a summer wedding” — and returns curated, size-aware product sets. Merchandising rules apply to every result, on your infrastructure, with your team in control of what ranks.",
+    "url": "https://www.empathy.co/industries/commerce-search-for-fashion",
+    "pass": 1
+   },
+   {
+    "quote": "Reads “beach holiday” as a styling brief rather than a word to match, and assembles a coherent set across categories — even when product titles don't carry the fabric, cut or occasion the shopper typed.",
+    "url": "https://www.empathy.co/industries/commerce-search-for-fashion",
+    "pass": 1
+   },
+   {
+    "quote": "Beauty search carries your brand relationships and placement agreements. Ranking, launches and selective-distribution rules are yours to set — not a model trained on someone else's catalogue.",
+    "url": "https://www.empathy.co/industries/commerce-search-for-beauty",
+    "pass": 1
+   },
+   {
+    "quote": "Empathy Platform puts AI where shopper intent already becomes revenue: the search bar. Spec, use-case, compatibility and comparison queries return precise product sets — with your launch priority, brand placements and margin rules applied on your infrastructure.",
+    "url": "https://www.empathy.co/industries/commerce-search-for-electronics-technology",
+    "pass": 1
+   },
+   {
+    "quote": "Related Prompts turn catalogue navigation into a conversation: instead of asking shoppers to decode filters or guess at a more specific search term, the system asks a simple question — and each answer either narrows what’s in front of them or opens the next products worth exploring.",
+    "url": "https://www.empathy.co/industries/commerce-search-for-electronics-technology",
+    "pass": 1
+   },
+   {
+    "quote": "Electronics and technology search carries thin hardware margins, accessory attach and brand-funded placements. Ranking, launches and attach strategy are yours to set — not a model trained on someone else's catalogue.",
+    "url": "https://www.empathy.co/industries/commerce-search-for-electronics-technology",
+    "pass": 1
+   },
+   {
+    "quote": "After migrating from Endeca (Oracle) to Empathy Platform, Carrefour achieved +49% in search sessions and a −48% drop in bounce rate.",
+    "url": "https://www.empathy.co/industries/commerce-search-for-electronics-technology",
+    "pass": 1
+   },
+   {
+    "quote": "Read the Carrefour case study",
+    "url": "https://www.empathy.co/industries/commerce-search-for-electronics-technology",
+    "pass": 1
+   },
+   {
+    "quote": "How can AI search increase accessory and warranty attach rates?",
+    "url": "https://www.empathy.co/industries/commerce-search-for-electronics-technology",
+    "pass": 1
+   },
+   {
+    "quote": "“Since working with Empathy, we’ve seen increased customer engagement, loyalty, and happiness, and huge improvements in site performance, sales and revenue.”",
+    "url": "https://www.empathy.co/customers/?filter=customer",
+    "pass": 1
+   },
+   {
+    "quote": "Carrefour Case Study - Search Migration",
+    "url": "https://www.empathy.co/customers/?filter=customer",
+    "pass": 1
+   },
+   {
+    "quote": "and guide the behaviour of Empathy employees.",
+    "url": "https://www.empathy.co/company/ethical-codes/",
+    "pass": 1
+   },
+   {
+    "quote": "Carrefour Case Study - Search Migration",
+    "url": "https://www.empathy.co/resources/endeca-oracle-empathy-platform-migration-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "platform, has completely revolutionized Carrefour’s Search performance (+49%",
+    "url": "https://www.empathy.co/resources/endeca-oracle-empathy-platform-migration-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "エンパシーのサービスを住友生命の米国子会社であるSymetra Life Insurance",
+    "url": "https://www.sumitomolife.co.jp/news/news_file/file/240509.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "販売・物流・品質・収支・人材育成まで横断し、台湾子会社の単年度黒字化と3期連続黒字の維持に貢献しました",
+    "url": "https://emique.co/",
+    "pass": 3
+   },
+   {
+    "quote": "YOU’VE ARRIVED! EMPATHY JAPAN",
+    "url": "https://jpnempathy.wixsite.com/empathy-japan",
+    "pass": 3
+   },
+   {
+    "quote": "“At Dow, our purpose is finding solutions to the world’s toughest challenges – which requires collaboration with customers and other stakeholders,” says Riccardo Porta, Dow Global Director of Customer Experience. “With that also comes a leap of faith and a fundamental belief that if we do good by our customers, it will be good for Dow, our employees and our stakeholders.”",
+    "url": "https://www.ey.com/en_us/insights/consulting/dow-bold-approach-to-customer-experience",
+    "pass": 3
+   },
+   {
+    "quote": "Dow employees can now connect customer experience to financial performance.",
+    "url": "https://www.ey.com/en_us/insights/consulting/dow-bold-approach-to-customer-experience",
+    "pass": 3
+   },
+   {
+    "quote": "Finally, to help put the methodology into everyone’s hands, Dow also launched a customer-experience website where employees can learn more about the program and have access to the tools required to improve the customer experience at every touchpoint.",
+    "url": "https://www.ey.com/en_us/insights/consulting/dow-bold-approach-to-customer-experience",
+    "pass": 3
+   },
+   {
+    "quote": "\"Customer Experience Drives Revenue Growth, 2016,\"",
+    "url": "https://www.ey.com/en_us/insights/consulting/dow-bold-approach-to-customer-experience",
+    "pass": 3
+   },
+   {
+    "quote": ", https://www.forrester.com/blogs/16-06-21-customer_experience_drives_revenue_growth_2016/, 21 June 2016.",
+    "url": "https://www.ey.com/en_us/insights/consulting/dow-bold-approach-to-customer-experience",
+    "pass": 3
+   },
+   {
+    "quote": ", https://www.forrester.com/blogs/16-06-21-customer_experience_drives_revenue_growth_2016/, 27 September 2017.",
+    "url": "https://www.ey.com/en_us/insights/consulting/dow-bold-approach-to-customer-experience",
+    "pass": 3
+   },
+   {
+    "quote": "ChatGPT isn’t replacing onsite search. Shoppers are just arriving more prepared to buy",
+    "url": "https://empathy.co/resources",
+    "pass": 3
+   },
+   {
+    "quote": "Sign up to see data on 350K+ funding rounds and disclosed revenue and EBITDA valuation multiples, from seed, through growth stage, to pre-IPO.",
+    "url": "https://multiples.vc/private-comps/empathy",
+    "pass": 3
+   },
+   {
+    "quote": "Empathy competitors include listed companies like Cogstate, TaiDoc Technology and Evolent Health, and private ones like PicnicHealth, MediBuddy and Hazel Health.",
+    "url": "https://multiples.vc/private-comps/empathy",
+    "pass": 3
+   },
+   {
+    "quote": "Is Empathy publicly listed?",
+    "url": "https://multiples.vc/private-comps/empathy",
+    "pass": 3
+   },
+   {
+    "quote": "Glooko is a remote patient monitoring platform for diabetes management. It syncs data from devices like Dexcom continuous glucose monitors, Omnipod pumps, and Fitbit trackers into a cloud dashboard for clinicians. Available on iOS and Android, Glooko generates reports shared via telehealth. Launched in 2010, it partners with insurers like UnitedHealthcare.",
+    "url": "https://multiples.vc/private-comps/empathy",
+    "pass": 3
+   },
+   {
+    "quote": "Empathy: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/Empathy",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/Empathy",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/Empathy",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/Empathy",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/Empathy",
+    "pass": 3
+   },
+   {
+    "quote": "Zoos in Milwaukee, Racine and Madison are part of a network of zoos that focus on empathy with animals in their programming to encourage...",
+    "url": "https://growjo.com/company/Empathy",
+    "pass": 3
+   },
+   {
+    "quote": "It's not enough for CEOs to empathize with employees",
+    "url": "https://growjo.com/company/Empathy",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/463986-01",
+    "pass": 3
+   },
+   {
+    "quote": "Empathy has 160 total employees.",
+    "url": "https://pitchbook.com/profiles/company/463986-01",
+    "pass": 3
+   },
+   {
+    "quote": "What is Empathy’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/463986-01",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Empathy is",
+    "url": "https://pitchbook.com/profiles/company/463986-01",
+    "pass": 3
+   },
+   {
+    "quote": "For example, if there is a protagonist who does not rely on others, does not show their emotions, and carries problems alone, many people see them as a \"solitary protagonist.\"",
+    "url": "https://note.com/kiseru_saw/n/nd94159c9f5b5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"Could these seemingly problematic words and actions actually be unavoidable defense mechanisms acquired to survive past emotional wounds, regrets, or harsh environments?\"",
+    "url": "https://note.com/mute_laelia7919/n/nc8235ccbf366?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Anyone might be carrying \"past wounds\" invisible from the outside.",
+    "url": "https://note.com/mute_laelia7919/n/nc8235ccbf366?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "That is why it is essential not to settle for superficial sympathy that merely parrots the other person's words, but to understand the stance of genuine caring that constitutes true \"empathy.\"",
+    "url": "https://note.com/mute_laelia7919/n/nc8235ccbf366?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When someone is carrying emotional wounds and acting defensively, attempting to abruptly offer \"meaning\" or \"alternative perspectives\" will make them feel dismissed or manipulated: \"You're just trying to talk me into it,\" or \"Don't act like you understand.\"",
+    "url": "https://note.com/mute_laelia7919/n/nc8235ccbf366?hl=en",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "The Empathy Partner Programme is a collaborative community of multidisciplinary companies with shared values and a passion for serving best-in-class commerce Search & Discovery products and services.",
+    "url": "https://www.empathy.co/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Beauty search carries your brand relationships and placement agreements. Ranking, launches and selective-distribution rules are yours to set — not a model trained on someone else's catalogue.",
+    "url": "https://www.empathy.co/industries/commerce-search-for-beauty",
+    "pass": 1
+   },
+   {
+    "quote": "Web, counter and support give the same advice — your brand's knowledge, everywhere at once.",
+    "url": "https://www.empathy.co/industries/commerce-search-for-beauty",
+    "pass": 1
+   },
+   {
+    "quote": "Trust is a two way street. That goes for your brand and Empathy.co, as well as your brand and your customers.",
+    "url": "https://www.empathy.co/customers/?filter=customer",
+    "pass": 1
+   },
+   {
+    "quote": "The key to trust? Transparency. Which is precisely why we’ve got a collection of Customer Success Stories to share with you — and we look forward to including your brand here, too!",
+    "url": "https://www.empathy.co/customers/?filter=customer",
+    "pass": 1
+   },
+   {
+    "quote": "By being open and honest with your customers about the technology you use to make their experience with your brand a joyful one, the base of understanding and trustworthiness grows.",
+    "url": "https://www.empathy.co/customers/?filter=customer",
+    "pass": 1
+   },
+   {
+    "quote": "We organize events in cooperation with governmental agencies, educational institutions, NGOs, etc., to convey the voices of refugees and expand the network of support.",
+    "url": "https://welcomejpn.org/en/activity/empathyjapanbridgerefugee.html",
+    "pass": 3
+   },
+   {
+    "quote": "Distinguish your brand by providing Search & Discovery that respects your customers’ privacy",
+    "url": "https://empathy.co/resources",
+    "pass": 3
+   },
+   {
+    "quote": "Experience-Led Marketing: Making Customer Experience Your Brand Strategy",
+    "url": "https://note.com/tag/Empathy",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "“Navy blazer, 38 slim” — associates search by occasion or attribute and see stock across stores in a few keystrokes. Same AI logic as the website, on the shop floor.",
+    "url": "https://www.empathy.co/industries/commerce-search-for-fashion",
+    "pass": 1
+   },
+   {
+    "quote": "The same query gets the same constrained, ranked answer whether a shopper asks online, a colleague asks on the shop floor, or support asks after purchase.",
+    "url": "https://www.empathy.co/industries/commerce-search-for-electronics-technology",
+    "pass": 1
+   },
+   {
+    "quote": "Colleagues search by spec, use case or compatibility and check stock across stores mid-conversation. Same logic as the website, on the shop floor.",
+    "url": "https://www.empathy.co/industries/commerce-search-for-electronics-technology",
+    "pass": 1
+   },
+   {
+    "quote": "Read the Carrefour case study",
+    "url": "https://www.empathy.co/industries/commerce-search-for-electronics-technology",
+    "pass": 1
+   },
+   {
+    "quote": "Read the BSH case study",
+    "url": "https://www.empathy.co/industries/commerce-search-for-electronics-technology",
+    "pass": 1
+   },
+   {
+    "quote": "Read the Kroger case study",
+    "url": "https://www.empathy.co/industries/commerce-search-for-electronics-technology",
+    "pass": 1
+   },
+   {
+    "quote": "Farmacias del Ahorro Case Study",
+    "url": "https://www.empathy.co/customers/?filter=customer",
+    "pass": 1
+   },
+   {
+    "quote": "Casa del Libro Case Study",
+    "url": "https://www.empathy.co/customers/?filter=customer",
+    "pass": 1
+   },
+   {
+    "quote": "An Open-Innovation Case Study",
+    "url": "https://www.empathy.co/customers/?filter=customer",
+    "pass": 1
+   },
+   {
+    "quote": "Carrefour Case Study - Search Migration",
+    "url": "https://www.empathy.co/customers/?filter=customer",
+    "pass": 1
+   },
+   {
+    "quote": "Health & Beauty Commerce Case Study",
+    "url": "https://www.empathy.co/customers/?filter=customer",
+    "pass": 1
+   },
+   {
+    "quote": "Perfume's Club Search Case Study",
+    "url": "https://www.empathy.co/customers/?filter=customer",
+    "pass": 1
+   },
+   {
+    "quote": "Carrefour Case Study - Search Migration",
+    "url": "https://www.empathy.co/resources/endeca-oracle-empathy-platform-migration-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Case study: Dow pioneers a customer experience program | EY - US",
+    "url": "https://www.ey.com/en_us/insights/consulting/dow-bold-approach-to-customer-experience",
+    "pass": 3
+   },
+   {
+    "quote": "Download the full case study",
+    "url": "https://www.ey.com/en_us/insights/consulting/dow-bold-approach-to-customer-experience",
+    "pass": 3
+   },
+   {
+    "quote": "Customer experience work was unfamiliar territory for Dow. Typically, customer satisfaction scores (CSAT) and net promoter scores (NPS) are the domain of business-to-consumer (B2C) organizations. Still, Dow wanted to explore customer experience in a new way — one that would eventually have tremendous significance across many B2B organizations within advanced manufacturing.",
+    "url": "https://www.ey.com/en_us/insights/consulting/dow-bold-approach-to-customer-experience",
+    "pass": 3
+   },
+   {
+    "quote": "Dow’s best-in-class customer experience program helps shape the future of advanced manufacturing.",
+    "url": "https://www.ey.com/en_us/insights/consulting/dow-bold-approach-to-customer-experience",
+    "pass": 3
+   },
+   {
+    "quote": "Dow and the EY teams have set their sights even higher, realizing many manufacturing companies are dealing with similar challenges. The two are now working to make the CX methodology available for all advanced manufacturing businesses to adopt.",
+    "url": "https://www.ey.com/en_us/insights/consulting/dow-bold-approach-to-customer-experience",
+    "pass": 3
+   },
+   {
+    "quote": "Future of manufacturing",
+    "url": "https://www.ey.com/en_us/insights/consulting/dow-bold-approach-to-customer-experience",
+    "pass": 3
+   },
+   {
+    "quote": "An Open-Innovation Case Study",
+    "url": "https://empathy.co/resources",
+    "pass": 3
+   },
+   {
+    "quote": "InBody Co Ltd is a Korea-based company engaged in the manufacturing and distribution of body composition analyzers. The company mainly produces body composition analyzers under the brand name InBody and Lookin'Body. It's InBody series products include InBody720, InBody570, InBody230, InBody J30, and InBody S10.",
+    "url": "https://multiples.vc/private-comps/empathy",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Your university has signed up to collaborate. So far, Spanish universities in Oviedo, A Coruña and Valencia have signed up. Contact us to get yours involved.",
+    "url": "https://www.empathy.co/company/academy/",
+    "pass": 1
+   },
+   {
+    "quote": "Email address (required)",
+    "url": "https://www.empathy.co.jp/contact-en",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/Empathy",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/Empathy",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/463986-01",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "（本プレスリリース時点では、エンパシーは日本でのサービスを提供しておりません",
+    "url": "https://www.sumitomolife.co.jp/news/news_file/file/240509.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社シーエーシー（CAC）が提供する音声感情解析AI『",
+    "url": "https://innovationhub.cac.co.jp/n/n357763ab3dfc?gs=71d5e33ee605a591b29aab481bef6cec",
+    "pass": 3
+   },
+   {
+    "quote": "早稲田大学卒業後、コンテンツライティングやシステムエンジニアとしての経験を積み、その後、スマートメディカル株式会社で現在の『Empath』の技術を開発",
+    "url": "https://innovationhub.cac.co.jp/n/n357763ab3dfc?gs=71d5e33ee605a591b29aab481bef6cec",
+    "pass": 3
+   },
+   {
+    "quote": "2017年に株式会社Empathを設立し、2023年にCACに『Empath』事業を譲渡するとともに、自身も同社に籍を移した",
+    "url": "https://innovationhub.cac.co.jp/n/n357763ab3dfc?gs=71d5e33ee605a591b29aab481bef6cec",
+    "pass": 3
+   },
+   {
+    "quote": "そこからスピンオフして2017年に株式会社Empathを立ち上げ、6年間、代表を務めました",
+    "url": "https://innovationhub.cac.co.jp/n/n357763ab3dfc?gs=71d5e33ee605a591b29aab481bef6cec",
+    "pass": 3
+   },
+   {
+    "quote": "人間の声から日本語の喜怒哀楽に近い喜び、平常、怒り、悲しみと、元気かどうかという五つの感情指標が解析できるプロダクトです",
+    "url": "https://innovationhub.cac.co.jp/n/n357763ab3dfc?gs=71d5e33ee605a591b29aab481bef6cec",
+    "pass": 3
+   },
+   {
+    "quote": "似たような技術では海外の企業が開発しているものがあり、そちらはパラメーターの種類が多いのですが、海外の言語の学習データセットを使っているため、日本人の音声に対する解析の精度はそれほど高くありません",
+    "url": "https://innovationhub.cac.co.jp/n/n357763ab3dfc?gs=71d5e33ee605a591b29aab481bef6cec",
+    "pass": 3
+   },
+   {
+    "quote": "また、日本国内でも音声感情解析AIの技術を提供している企業はありますが、大きな違いは、『Empath』はクラウド型のAPIで技術を提供しているところと、過去の実績と照らし合わせながら取得したデータをもとに感情の意図を解釈することができるところで、その技術の活用方法を各所に提案しています",
+    "url": "https://innovationhub.cac.co.jp/n/n357763ab3dfc?gs=71d5e33ee605a591b29aab481bef6cec",
+    "pass": 3
+   },
+   {
+    "quote": "『Empath』は2013年頃に、東日本大震災の復興支援をされているボランティアスタッフの方に使っていただいたのが最初なんです",
+    "url": "https://innovationhub.cac.co.jp/n/n357763ab3dfc?gs=71d5e33ee605a591b29aab481bef6cec",
+    "pass": 3
+   },
+   {
+    "quote": "優秀なプレイヤーは多いものの、リーダー人材は不足していると言われる日本のビジネスパーソン",
+    "url": "https://souken.shikigaku.jp/853/",
+    "pass": 3
+   },
+   {
+    "quote": "近年の日本ではリーダーシップを養うセミナーに参加する人や、研修を実施する企業などが増えています",
+    "url": "https://souken.shikigaku.jp/853/",
+    "pass": 3
+   },
+   {
+    "quote": "NTT株式会社（本社：東京都千代田区、代表取締役社長：島田 明、以下「NTT」）はAIの対話中のプロセスをEQ",
+    "url": "https://group.ntt/jp/newsrelease/2026/10/27/261027a.html",
+    "pass": 3
+   },
+   {
+    "quote": "handling of personal information (Japanese)",
+    "url": "https://www.empathy.co.jp/contact-en",
+    "pass": 3
+   },
+   {
+    "quote": "privacy policy (Japanese)",
+    "url": "https://www.empathy.co.jp/contact-en",
+    "pass": 3
+   },
+   {
+    "quote": "Privacy policy (Japanese)",
+    "url": "https://www.empathy.co.jp/contact-en",
+    "pass": 3
+   },
+   {
+    "quote": "Handling of personal information (Japanese)",
+    "url": "https://www.empathy.co.jp/contact-en",
+    "pass": 3
+   },
+   {
+    "quote": "販売代理店募集 - Myempathy（マイエンパシー） | 一歩進んだメンタルヘルスケア",
+    "url": "https://myempathy.jp/pages/agency/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様への提案時に活用できる代理店様専用の操作デモ環境を提供します",
+    "url": "https://myempathy.jp/pages/agency/",
+    "pass": 3
+   },
+   {
+    "quote": "〈お客様〉お電話・代理店募集フォームからお申し込み",
+    "url": "https://myempathy.jp/pages/agency/",
+    "pass": 3
+   },
+   {
+    "quote": "〈弊社〉弊社より代理店申込書・規約等書類送付",
+    "url": "https://myempathy.jp/pages/agency/",
+    "pass": 3
+   },
+   {
+    "quote": "長期インターン求人サービス「Infraインターン」の正規代理店として、成長意欲の高い学生と企業をつなぎます",
+    "url": "https://www.empowerthy.com/",
+    "pass": 3
+   },
+   {
+    "quote": "SNS運用代行・コンサルティング／営業代行／求人代理店（Infraインターン）",
+    "url": "https://www.empowerthy.com/",
+    "pass": 3
+   },
+   {
+    "quote": "広告代理店の営業として通販企業の課題に向き合い、その後、化粧品会社で宣伝・新規事業・海外事業を担当",
+    "url": "https://emique.co/",
+    "pass": 3
+   },
+   {
+    "quote": "2004—2007 広告代理店",
+    "url": "https://emique.co/",
+    "pass": 3
+   },
+   {
+    "quote": "広告代理店と事業会社、両方の立場で20年超の実務経験",
+    "url": "https://emique.co/",
+    "pass": 3
+   },
+   {
+    "quote": "広告代理店の営業と、事業会社の宣伝責任者の両側を経験",
+    "url": "https://emique.co/",
+    "pass": 3
+   },
+   {
+    "quote": "YOU’VE ARRIVED! EMPATHY JAPAN",
+    "url": "https://jpnempathy.wixsite.com/empathy-japan",
+    "pass": 3
+   },
+   {
+    "quote": "日本で難民支援活動をするYouth UNHCR×難民の背景を持つユース",
+    "url": "https://jpnempathy.wixsite.com/empathy-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Youth UNHCR & youth with refugee backgrounds in Japan",
+    "url": "https://jpnempathy.wixsite.com/empathy-japan",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは、日本にいる難民と日本の若者を結びつけ、変化という共通の目標に向かって活動しています",
+    "url": "https://jpnempathy.wixsite.com/empathy-japan",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは、日本にいる難民が直面している苦難についての認識を高め、新しく日本に来た人や既存の難民へのサポートを提供することを目的としています",
+    "url": "https://jpnempathy.wixsite.com/empathy-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Japan, Tokyo",
+    "url": "https://jpnempathy.wixsite.com/empathy-japan",
+    "pass": 3
+   },
+   {
+    "quote": "EmPATHy, Japan Bridge & Refugee Consultation Sub Working Group｜Welcome Japan",
+    "url": "https://welcomejpn.org/en/activity/empathyjapanbridgerefugee.html",
+    "pass": 3
+   },
+   {
+    "quote": "EmPATHy, Japan Bridge & Refugee Consultation Sub Working Group",
+    "url": "https://welcomejpn.org/en/activity/empathyjapanbridgerefugee.html",
+    "pass": 3
+   },
+   {
+    "quote": "EmPATHy, Japan Bridge, and Welcome Japan are launching various initiatives, including the \"Refugee Consultation Initiatives,\" to reflect the voices of refugees in multiple decision-making processes and aim for further social inclusion. By leveraging Japan-led platforms, we promote mutual benefits for refugees and host communities.",
+    "url": "https://welcomejpn.org/en/activity/empathyjapanbridgerefugee.html",
+    "pass": 3
+   },
+   {
+    "quote": "Collaborative Refugee Consultation Initiatives for Inclusive Decision-Making in Japan",
+    "url": "https://welcomejpn.org/en/activity/empathyjapanbridgerefugee.html",
+    "pass": 3
+   },
+   {
+    "quote": "A bright future for both refugees and Japan.",
+    "url": "https://welcomejpn.org/en/activity/empathyjapanbridgerefugee.html",
+    "pass": 3
+   },
+   {
+    "quote": "Learning for Empathy*: Videos from Japanese partners | UNESCO",
+    "url": "https://www.unesco.org/en/articles/learning-empathy-videos-japanese-partners",
+    "pass": 3
+   },
+   {
+    "quote": "Learning for Empathy*: Videos from Japanese partners",
+    "url": "https://www.unesco.org/en/articles/learning-empathy-videos-japanese-partners",
+    "pass": 3
+   },
+   {
+    "quote": "Efforts by Japanese partners for teachers and education officials from Bangladesh, Indonesia, Pakistan and Sri Lanka in the Learning for Empathy* project.",
+    "url": "https://www.unesco.org/en/articles/learning-empathy-videos-japanese-partners",
+    "pass": 3
+   },
+   {
+    "quote": "Overview of Basic Education in Japan, by ACCU",
+    "url": "https://www.unesco.org/en/articles/learning-empathy-videos-japanese-partners",
+    "pass": 3
+   },
+   {
+    "quote": "Learning support volunteer and community school committee, by Hasune Dai-ni Elementary School, Japan",
+    "url": "https://www.unesco.org/en/articles/learning-empathy-videos-japanese-partners",
+    "pass": 3
+   },
+   {
+    "quote": "School Educational Initiatives to achieve SDGs, by Omori Dai-roku Junior High School, Japan",
+    "url": "https://www.unesco.org/en/articles/learning-empathy-videos-japanese-partners",
+    "pass": 3
+   },
+   {
+    "quote": "Due to the pandemic of COVID-19, the 2020 study visit has been postponed, hence the Japanese partners prepared the videos to share their efforts and approaches with the teachers and education officials from Bangladesh, Indonesia, Pakistan and Sri Lanka and are looking forward to maintaining dialogue and exchange.",
+    "url": "https://www.unesco.org/en/articles/learning-empathy-videos-japanese-partners",
+    "pass": 3
+   },
+   {
+    "quote": "by Hasune Dai-ni Elementary School, Japan",
+    "url": "https://www.unesco.org/en/articles/learning-empathy-videos-japanese-partners",
+    "pass": 3
+   },
+   {
+    "quote": "Hasune Dai-ni Elementary School, Japan",
+    "url": "https://www.unesco.org/en/articles/learning-empathy-videos-japanese-partners",
+    "pass": 3
+   },
+   {
+    "quote": "by Omori Dai-roku Junior High School, Japan",
+    "url": "https://www.unesco.org/en/articles/learning-empathy-videos-japanese-partners",
+    "pass": 3
+   },
+   {
+    "quote": "Omori Dai-roku Junior High School, Japan",
+    "url": "https://www.unesco.org/en/articles/learning-empathy-videos-japanese-partners",
+    "pass": 3
+   },
+   {
+    "quote": "Partners: Government of Japan",
+    "url": "https://www.unesco.org/en/articles/learning-empathy-videos-japanese-partners",
+    "pass": 3
+   },
+   {
+    "quote": "(3-10-20 Sanno, Nishinari-ku, Osaka City, Osaka Prefecture)",
+    "url": "https://note.com/hydroblast_asia/n/ncc7e526d9d49?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "*Performance language: Japanese",
+    "url": "https://note.com/hydroblast_asia/n/ncc7e526d9d49?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Day69 「かわいそう」を優しさだと思い込んでいる日本人たち",
+    "url": "https://note.com/tag/Empathy",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年版】Slack Japan面接対策 想定質問100選｜中途採用で聞かれる質問と模範回答を徹底解説",
+    "url": "https://note.com/tag/Empathy",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "The Empathy Project Ltd.へ出資 包括的なグリーフケアの ... — The Empathy Project Ltd.へ出資 包括的なグリーフケアの ... 住友生命 PDF https://www.sumitomolife.co.jp > news_file > file",
+    "url": "https://www.sumitomolife.co.jp/news/news_file/file/240509.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "empathy 教育とは？リーダーシップに必要な共感力 ... - 識学総研 — empathy 教育とは？リーダーシップに必要な共感力 ... - 識学総研 識学総研 https://souken.shikigaku.jp > ...",
+    "url": "https://souken.shikigaku.jp/853/",
+    "pass": 3
+   },
+   {
+    "quote": "テクノロジーと共感の融合によるエンディングビジネスの ... — テクノロジーと共感の融合によるエンディングビジネスの ... EXA Innovation Studio https://insight.eisnetwork.co > 202105-empathy",
+    "url": "https://insight.eisnetwork.co/202105-empathy/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社エンパシ | 販売 代理店 様募集 — 株式会社エンパシ | 販売 代理店 様募集 エンパシ https://www.empathy.co.jp > eng > partner > partner",
+    "url": "https://www.empathy.co.jp/eng/partner/partner.php",
+    "pass": 3
+   },
+   {
+    "quote": "販売 代理店 募集 | 一歩進んだメンタルヘルスケア — 販売 代理店 募集 | 一歩進んだメンタルヘルスケア Myempathy https://myempathy.jp > pages > agency",
+    "url": "https://myempathy.jp/pages/agency/",
+    "pass": 3
+   },
+   {
+    "quote": "Emique | Empathy × Unique — Emique | Empathy × Unique emique.co https://emique.co",
+    "url": "https://emique.co/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社エンパシ / Empathy Co., Ltd. | Setagaya-ku Tokyo — 株式会社エンパシ / Empathy Co., Ltd. | Setagaya-ku Tokyo Facebook https://www.facebook.com > ... > Consulting agency",
+    "url": "https://www.facebook.com/empathyjp/",
+    "pass": 3
+   },
+   {
+    "quote": "Home | Empathy Japan - Wix.com — Home | Empathy Japan - Wix.com Wix.com https://jpnempathy.wixsite.com > empathy-japan",
+    "url": "https://jpnempathy.wixsite.com/empathy-japan",
+    "pass": 3
+   },
+   {
+    "quote": "EmPATHy , Japan Bridge & Refugee Consultation Sub ... — EmPATHy , Japan Bridge & Refugee Consultation Sub ... welcomejpn.org https://welcomejpn.org > activity > e...",
+    "url": "https://welcomejpn.org/en/activity/empathyjapanbridgerefugee.html",
+    "pass": 3
+   },
+   {
+    "quote": "Learning for Empathy *: Videos from Japanese partners — Learning for Empathy *: Videos from Japanese partners UNESCO https://www.unesco.org > articles > le...",
+    "url": "https://www.unesco.org/en/articles/learning-empathy-videos-japanese-partners",
+    "pass": 3
+   },
+   {
+    "quote": "非認知能力を育む | 株式会社エンパシー ジャパン — 非認知能力を育む | 株式会社エンパシー ジャパン エンパシージャパン https://www.empathyjapan.co.jp",
+    "url": "https://www.empathyjapan.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Compassion, Empathy , and Japanese Culture : r/AskAJapanese — Compassion, Empathy , and Japanese Culture : r/AskAJapanese Reddit https://www.reddit.com > tuzvsc > co...",
+    "url": "https://www.reddit.com/r/AskAJapanese/comments/tuzvsc/compassion_empathy_and_japanese_culture/",
+    "pass": 3
+   },
+   {
+    "quote": "Empathy in Customer Service: Case Studies That Inspire — Empathy in Customer Service: Case Studies That Inspire LinkedIn https://www.linkedin.com > top-content",
+    "url": "https://www.linkedin.com/top-content/corporate-social-responsibility/importance-of-empathy-in-business/empathy-in-customer-service-case-studies-that-inspire/",
+    "pass": 3
+   },
+   {
+    "quote": "Innovation empathy : a framework for customer -oriented lean ... — Innovation empathy : a framework for customer -oriented lean ... ResearchGate https://www.researchgate.net > 38192...",
+    "url": "https://www.researchgate.net/publication/381926521_Innovation_empathy_a_framework_for_customer-oriented_lean_innovation",
+    "pass": 3
+   },
+   {
+    "quote": "Empathy .co Resources - Case Studies , Guides, Blog post... — Empathy .co Resources - Case Studies , Guides, Blog post... Empathy.co https://empathy.co > resources",
+    "url": "https://empathy.co/resources",
+    "pass": 3
+   },
+   {
+    "quote": "A business case for empathy — A business case for empathy empathylab.com https://www.empathylab.com > a-busi...",
+    "url": "https://www.empathylab.com/en/news-and-insights/a-business-case-for-empathy",
+    "pass": 3
+   },
+   {
+    "quote": "Empathy Valuation, Funding & Investors - Multiples.vc — Empathy Valuation, Funding & Investors - Multiples.vc Multiples.vc https://multiples.vc > Companies",
+    "url": "https://multiples.vc/private-comps/empathy",
+    "pass": 3
+   },
+   {
+    "quote": "Empathy : Revenue , Competitors, Alternatives - Growjo — Empathy : Revenue , Competitors, Alternatives - Growjo Growjo https://growjo.com > Empathy",
+    "url": "https://growjo.com/company/Empathy",
+    "pass": 3
+   },
+   {
+    "quote": "Empathy - 2026 Company Profile, Team, Funding & Competitors — Empathy - 2026 Company Profile, Team, Funding & Competitors Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/empathy/__gsc8coobRqBB3JQNOnnUr7miRwHaqUQlFcyDNpCfkt0",
+    "pass": 3
+   },
+   {
+    "quote": "Empathy 2026 Company Profile: Valuation, Funding & Investors — Empathy 2026 Company Profile: Valuation, Funding & Investors PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/463986-01",
+    "pass": 3
+   },
+   {
+    "quote": "empathy .com Revenue 2025: $25.2M Est. - GetLatka — empathy .com Revenue 2025: $25.2M Est. - GetLatka GetLatka https://getlatka.com > empathy",
+    "url": "https://getlatka.com/companies/empathy.com",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "The difference between \" empathy \" and \"self-projection,\" which ... The difference between \" empathy \" and \"self-projection,\" which ... note https://note.com > 人文・思想 > 心理学",
+    "url": "https://note.com/kiseru_saw/n/nd94159c9f5b5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\" Empathy ,\" \"Porous Self,\" and \"Androgyny\" - note \" Empathy ,\" \"Porous Self,\" and \"Androgyny\" - note note https://note.com > ... > アート・デザイン",
+    "url": "https://note.com/hydroblast_asia/n/ncc7e526d9d49?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The True Meaning of Empathy and \"Selfishness\"｜武田恒平 The True Meaning of Empathy and \"Selfishness\"｜武田恒平 note https://note.com > mute_laelia7919",
+    "url": "https://note.com/mute_laelia7919/n/nc8235ccbf366?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Thinking about \" Empathy \"｜岸川珪花 - note Thinking about \" Empathy \"｜岸川珪花 - note note https://note.com > 人文・思想 > 心理学",
+    "url": "https://note.com/keika_kishikawa/n/nd35ed069f9ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Empathy の人気・新着記事まとめ - note Empathy の人気・新着記事まとめ - note note https://note.com > tag > Empathy",
+    "url": "https://note.com/tag/Empathy",
+    "pass": 3
+   },
+   {
+    "quote": "Structure（仕組み）と Empathy （共感）そして「S＆E ... - note Structure（仕組み）と Empathy （共感）そして「S＆E ... - note note https://note.com > ビジネス > マーケティング",
+    "url": "https://note.com/takuya_yamamotoo/n/n541071f8396a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "The difference between \"empathy\" and \"self-projection,\" which seem similar but are completely different｜キセルソウ",
+    "url": "https://note.com/kiseru_saw/n/nd94159c9f5b5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The difference between \"empathy\" and \"self-projection,\" which seem similar but are completely different",
+    "url": "https://note.com/kiseru_saw/n/nd94159c9f5b5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Lately, I have been feeling something strongly while looking at reviews and articles about movies, anime, and games. It is that many people have lost the line between \"empathy\" and \"self-projection.\"",
+    "url": "https://note.com/kiseru_saw/n/nd94159c9f5b5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Of course, projecting yourself onto a work is not inherently bad.",
+    "url": "https://note.com/kiseru_saw/n/nd94159c9f5b5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Rather, stories exist fundamentally to \"connect\" somewhere with \"your own life.\"",
+    "url": "https://note.com/kiseru_saw/n/nd94159c9f5b5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "there are many cases where it becomes an \"overwrite\" rather than a rumination on that connection point.",
+    "url": "https://note.com/kiseru_saw/n/nd94159c9f5b5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I believe that characters have a \"line\" drawn for them, and whether or not I like them depends on whether they follow it.",
+    "url": "https://note.com/kiseru_saw/n/nd94159c9f5b5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "However, depending on the person, there are many ways of looking at things where they draw conclusions first, such as",
+    "url": "https://note.com/kiseru_saw/n/nd94159c9f5b5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Exploring \"Care and Performance\" through three keywords: \"Empathy,\" \"Porous Self,\" and \"Androgyny\"｜一般社団法人ハイドロブラスト",
+    "url": "https://note.com/hydroblast_asia/n/ncc7e526d9d49?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Exploring \"Care and Performance\" through three keywords: \"Empathy,\" \"Porous Self,\" and \"Androgyny\"",
+    "url": "https://note.com/hydroblast_asia/n/ncc7e526d9d49?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"Care and Performance\" is a documentary performance born from my experience of residency at a nursing care facility, starting with the care and end-of-life support of my father.",
+    "url": "https://note.com/hydroblast_asia/n/ncc7e526d9d49?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "For me, this work is not just a \"performance\" on stage, but a practice that re-examines the creative process of the rehearsal studio itself. How can thoughts on care and theatrical methods intersect? Here, I introduce three keywords that support this exploration.",
+    "url": "https://note.com/hydroblast_asia/n/ncc7e526d9d49?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "cf. Michael Slote, \"The Ethics of Care and Empathy\"",
+    "url": "https://note.com/hydroblast_asia/n/ncc7e526d9d49?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Michael Slote, \"The Ethics of Care and Empathy\"",
+    "url": "https://note.com/hydroblast_asia/n/ncc7e526d9d49?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Michael Slote explored the ethics of care from the perspective of \"empathy.\" He explained that \"care has an aspect as a motive/feeling behind an action,\" through which we \"reach out\" to a specific individual. He further noted that the compassion generated toward the other in such moments is \"based on our human capacity to empathize with others, and is also maintained by that capacity for empathy,\"",
+    "url": "https://note.com/hydroblast_asia/n/ncc7e526d9d49?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "There are two very compelling points in Slote's approach to empathy.",
+    "url": "https://note.com/hydroblast_asia/n/ncc7e526d9d49?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The True Meaning of Empathy and \"Selfishness\"｜武田恒平",
+    "url": "https://note.com/mute_laelia7919/n/nc8235ccbf366?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The True Meaning of Empathy and \"Selfishness\"",
+    "url": "https://note.com/mute_laelia7919/n/nc8235ccbf366?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Lately, we often hear the words \"empathy\" and \"being there for someone.\" The growing awareness of striving to be kind to others is wonderful in itself.",
+    "url": "https://note.com/mute_laelia7919/n/nc8235ccbf366?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Yet at the same time, because people put too much pressure on themselves thinking \"I have to understand how they feel\" or \"I must feel the exact same way,\" not a few end up feeling that their relationships have become cramped and stifling.",
+    "url": "https://note.com/mute_laelia7919/n/nc8235ccbf366?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "So far, through the three themes of \"The Difference Between Consideration and Restraint,\" \"Individuality Is a Gift from Others,\" and \"A Childlike Mind Is Vital Preparation for Becoming an Adult,\" I have shared thoughts on how we relate to others and nurture ourselves.",
+    "url": "https://note.com/mute_laelia7919/n/nc8235ccbf366?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In fact, there is an important underlying perspective shared by all three of these articles.",
+    "url": "https://note.com/mute_laelia7919/n/nc8235ccbf366?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "when we hold someone dear, \"doing it for them\" and \"my own sense of self\" naturally intertwine within our hearts",
+    "url": "https://note.com/mute_laelia7919/n/nc8235ccbf366?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Precisely now, when the word \"empathy\" is taking on a life of its own, we need to turn our attention to the process behind it.",
+    "url": "https://note.com/mute_laelia7919/n/nc8235ccbf366?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Thinking about \"Empathy\"｜岸川珪花",
+    "url": "https://note.com/keika_kishikawa/n/nd35ed069f9ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Thinking about \"Empathy\"",
+    "url": "https://note.com/keika_kishikawa/n/nd35ed069f9ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The day before yesterday and yesterday, I talked to death with Tsukumo-san while glamping. Thank you, Tsukumo-san. We talked about various topics, but since it was a good opportunity, I decided to record one of them.",
+    "url": "https://note.com/keika_kishikawa/n/nd35ed069f9ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The theme was \"empathy.\" I previously mentioned that I am a loner in fandoms, but I believe that in fan interactions, it is important to empathize with the emotions each other received from a work and amplify those feelings. Tsukumo-san agreed with me on that point.",
+    "url": "https://note.com/keika_kishikawa/n/nd35ed069f9ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Tsukumo-san said that empathy might be the blurring of the boundaries between self and others, so it might not necessarily be a good thing, but I imagined that the joy of that activity might lie in sharing the same feelings as others and feeling as if you were one person.",
+    "url": "https://note.com/keika_kishikawa/n/nd35ed069f9ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I realized while talking that... I might not actually empathize that much in my daily life. Even when I watch movies or read manga, I don't seem to empathize with the characters. Rather, I might place more importance on the discovery of \"Oh, this person thinks this way!\" Tsukumo-san says that when watching movies, she wants to \"experience emotions I've never felt before,\" but when I think about it",
+    "url": "https://note.com/keika_kishikawa/n/nd35ed069f9ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I often share what I have noticed or thought about, but rather than wanting people to read it, agree with the content, and accept me as a person (though I would be happy if they did), I write with the feeling that it would be nice if they found it interesting as a perspective or way of thinking. Perhaps neither being empathized with nor empathizing with others is a premise for me. Since my curiosi",
+    "url": "https://note.com/keika_kishikawa/n/nd35ed069f9ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What is difficult for me regarding empathy is that people who are too different from me are not objects of empathy, and people who are similar to my past self are also not objects of empathy. For example, when reading a manga and a scene appears where a middle school boy struggles with good, evil, and justice, I think, \"I also worried about such themes when I was in middle and high school; some pe",
+    "url": "https://note.com/keika_kishikawa/n/nd35ed069f9ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Empathyの人気・新着記事まとめ｜note",
+    "url": "https://note.com/tag/Empathy",
+    "pass": 3
+   },
+   {
+    "quote": "相手の感情や視点を理解し、尊重しながら寄り添う共感の概念について解説しています。",
+    "url": "https://note.com/tag/Empathy",
+    "pass": 3
+   },
+   {
+    "quote": "ビジネスや育児、AIとの共生における活用法や、心の境界線の守り方に関する記事が集まっています。",
+    "url": "https://note.com/tag/Empathy",
+    "pass": 3
+   },
+   {
+    "quote": "相手の感情や視点を理解し、尊重しながら寄り添う共感の概念について解説していま…",
+    "url": "https://note.com/tag/Empathy",
+    "pass": 3
+   },
+   {
+    "quote": "第04話｜セブ英会話短期留学｜英語より大切だったもの。先生たちの「Empathy」❤️🎤",
+    "url": "https://note.com/tag/Empathy",
+    "pass": 3
+   },
+   {
+    "quote": "vol.29 DJ TASAKA「PLANET OF EMPATHY」――Lauryn HillからSalt-N-Pepaまで 音楽の記憶をつなぐリリック解説",
+    "url": "https://note.com/tag/Empathy",
+    "pass": 3
+   },
+   {
+    "quote": "Sitara ✣ IN PRINCIPIO",
+    "url": "https://note.com/tag/Empathy",
+    "pass": 3
+   },
+   {
+    "quote": "Structure（仕組み）と Empathy（共感）そして「S＆E」に込めた意味｜S＆Eパートナーズ・クイックマン代表取締役 山本託也",
+    "url": "https://note.com/takuya_yamamotoo/n/n541071f8396a",
+    "pass": 3
+   },
+   {
+    "quote": "Structure（仕組み）と Empathy（共感）そして「S＆E」に込めた意味",
+    "url": "https://note.com/takuya_yamamotoo/n/n541071f8396a",
+    "pass": 3
+   },
+   {
+    "quote": "S＆Eパートナーズ・クイックマン代表取締役 山本託也",
+    "url": "https://note.com/takuya_yamamotoo/n/n541071f8396a",
+    "pass": 3
+   },
+   {
+    "quote": "今日は、私たちS＆Eパートナーズという会社に込めた想い、",
+    "url": "https://note.com/takuya_yamamotoo/n/n541071f8396a",
+    "pass": 3
+   },
+   {
+    "quote": "「Structure（仕組み）」と「Empathy（共感）」という2つの価値観についてお話ししたいと思います。",
+    "url": "https://note.com/takuya_yamamotoo/n/n541071f8396a",
+    "pass": 3
+   },
+   {
+    "quote": "テクノロジーが進化し、すべてがオンラインで完結できる時代になりました。しかし私たちは創業時からずっと、「対面～会って話す」リアルを何よりも大切にしてきました。",
+    "url": "https://note.com/takuya_yamamotoo/n/n541071f8396a",
+    "pass": 3
+   },
+   {
+    "quote": "そういえば、創業当時、来店できるSEO対策の窓口オープン！とアピールしていたりもしました。",
+    "url": "https://note.com/takuya_yamamotoo/n/n541071f8396a",
+    "pass": 3
+   },
+   {
+    "quote": "顔を合わせて、目を見て話すことでしか伝わらないことがあります。",
+    "url": "https://note.com/takuya_yamamotoo/n/n541071f8396a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Albert Mohler on X: \"\"It's not so much that I think empathy is ... Albert Mohler on X: \"\"It's not so much that I think empathy is ... X https://x.com > @albertmohler",
+    "url": "https://x.com/albertmohler/status/2018806756676096037",
+    "pass": 3
+   },
+   {
+    "quote": "Empathy - X Empathy - X X https://x.com > empathy",
+    "url": "https://x.com/empathy",
+    "pass": 3
+   },
+   {
+    "quote": "LEIWAN／ EMPATHY ／KAZALIN のLIVEは 撮影・録音【原則 ... LEIWAN／ EMPATHY ／KAZALIN のLIVEは 撮影・録音【原則 ... X https://x.com > @EMPATHY_jp",
+    "url": "https://x.com/EMPATHY_jp/status/1970656332106867050",
+    "pass": 3
+   },
+   {
+    "quote": "望月しの【 EMPATHY 】 on X : \"＼⋱    踊ってみた 投稿 しました ... 望月しの【 EMPATHY 】 on X : \"＼⋱    踊ってみた 投稿 しました ... X https://x.com > @mczk____",
+    "url": "https://x.com/mczk____/status/2115399955670266331",
+    "pass": 3
+   },
+   {
+    "quote": "EMPATHY 【公式】TOKYO JAPAN - X EMPATHY 【公式】TOKYO JAPAN - X X https://x.com > @EMPATHY_jp",
+    "url": "https://x.com/EMPATHY_jp/status/1904454869152682297",
+    "pass": 3
+   },
+   {
+    "quote": "望月しの【 EMPATHY 】 on X : \"あまりダンス上手じゃないのに ... 望月しの【 EMPATHY 】 on X : \"あまりダンス上手じゃないのに ... X https://x.com > @mczk____",
+    "url": "https://x.com/mczk____/status/2115372610649522492",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "4. Understanding empathy and kindness- Dr Jamil Zaki 4. Understanding empathy and kindness- Dr Jamil Zaki LinkedIn https://www.linkedin.com > pulse > 4...",
+    "url": "https://www.linkedin.com/pulse/4-understanding-empathy-kindness-dr-jamil-zaki-krish-shankar-og8rc",
+    "pass": 3
+   },
+   {
+    "quote": "5. Develop and Use Empathy (Part 1) - LinkedIn 5. Develop and Use Empathy (Part 1) - LinkedIn LinkedIn https://www.linkedin.com > pulse > 5...",
+    "url": "https://www.linkedin.com/pulse/5-develop-use-empathy-part-1-carolyn-hirst-zqqyc",
+    "pass": 3
+   },
+   {
+    "quote": "Empathy - LinkedIn Empathy - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/empathy-com",
+    "pass": 3
+   },
+   {
+    "quote": "The Real Meaning of Empathy - LinkedIn The Real Meaning of Empathy - LinkedIn LinkedIn https://www.linkedin.com > pulse > re...",
+    "url": "https://www.linkedin.com/pulse/real-meaning-empathy-dr-kristin-moody",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Do you know the differences between sympathy, empathy ... Do you know the differences between sympathy, empathy ... Facebook https://www.facebook.com > susandavidphd > posts > do-...",
+    "url": "https://www.facebook.com/susandavidphd/posts/do-you-know-the-differences-between-sympathy-empathy-and-compassion-the-psycholo/1635318157960197/",
+    "pass": 3
+   },
+   {
+    "quote": "What does empathy mean to you? - Facebook What does empathy mean to you? - Facebook Facebook https://www.facebook.com > cosschoolsd11 > posts > wha...",
+    "url": "https://www.facebook.com/cosschoolsd11/posts/what-does-empathy-mean-to-you/122284213058159387/",
+    "pass": 3
+   },
+   {
+    "quote": "Empathy feels noble, but it's incomplete. True compassion ... Empathy feels noble, but it's incomplete. True compassion ... Facebook https://www.facebook.com > ... > Arthur Brooks > Videos",
+    "url": "https://www.facebook.com/ArthurBrooks/videos/empathy-feels-noble-but-its-incomplete-true-compassion-goes-further-it-combines/1214555337176281/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.empathy.co/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.empathy.co/industries/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.empathy.co/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.empathy.co/company/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.empathy.co/company/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.empathy.co/industries/commerce-search-for-pharmacy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.empathy.co/industries/commerce-search-for-grocery",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.empathy.co/industries/commerce-search-for-fashion",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.empathy.co/industries/commerce-search-for-beauty",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.empathy.co/industries/commerce-search-for-electronics-technology",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.empathy.co/customers/?filter=customer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.empathy.co/company/academy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.empathy.co/company/ethical-codes/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.empathy.co/resources/endeca-oracle-empathy-platform-migration-case-study",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.empathy.co/assets/media/uploads/resources/20230620_bsh-case-study.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.empathy.co/assets/media/partners/background-intro.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.empathy.co/assets/media/external-logos/foryouandyourcustomers.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.empathy.co/assets/media/partners/logos/op2.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.empathy.co/assets/media/partners/logos/op3.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.sumitomolife.co.jp/news/news_file/file/240509.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://innovationhub.cac.co.jp/n/n357763ab3dfc?gs=71d5e33ee605a591b29aab481bef6cec",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://souken.shikigaku.jp/853/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://group.ntt/jp/newsrelease/2026/10/27/261027a.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.empathy.co.jp/contact-en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://myempathy.jp/pages/agency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.empowerthy.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://emique.co/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jpnempathy.wixsite.com/empathy-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://welcomejpn.org/en/activity/empathyjapanbridgerefugee.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unesco.org/en/articles/learning-empathy-videos-japanese-partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.empathyjapan.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/top-content/corporate-social-responsibility/importance-of-empathy-in-business/empathy-in-customer-service-case-studies-that-inspire/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.ey.com/en_us/insights/consulting/dow-bold-approach-to-customer-experience",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.researchgate.net/publication/381926521_Innovation_empathy_a_framework_for_customer-oriented_lean_innovation",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://empathy.co/resources",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.embedmyreviews.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.agentz.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://multiples.vc/private-comps/empathy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Empathy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/empathy/__gsc8coobRqBB3JQNOnnUr7miRwHaqUQlFcyDNpCfkt0",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/463986-01",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/kiseru_saw/n/nd94159c9f5b5?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hydroblast_asia/n/ncc7e526d9d49?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mute_laelia7919/n/nc8235ccbf366?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/keika_kishikawa/n/nd35ed069f9ca?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/albertmohler/status/2018806756676096037",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/empathy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pulse/4-understanding-empathy-kindness-dr-jamil-zaki-krish-shankar-og8rc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pulse/5-develop-use-empathy-part-1-carolyn-hirst-zqqyc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/empathy-com",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pulse/real-meaning-empathy-dr-kristin-moody",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/susandavidphd/posts/do-you-know-the-differences-between-sympathy-empathy-and-compassion-the-psycholo/1635318157960197/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/cosschoolsd11/posts/what-does-empathy-mean-to-you/122284213058159387/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ArthurBrooks/videos/empathy-feels-noble-but-its-incomplete-true-compassion-goes-further-it-combines/1214555337176281/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/tag/Empathy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/takuya_yamamotoo/n/n541071f8396a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/EMPATHY_jp/status/1970656332106867050",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/mczk____/status/2115399955670266331",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/EMPATHY_jp/status/1904454869152682297",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/mczk____/status/2115372610649522492",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Empathy 日本 導入",
+   "results": [
+    "https://www.sumitomolife.co.jp/news/news_file/file/240509.pdf",
+    "https://innovationhub.cac.co.jp/n/n357763ab3dfc",
+    "https://souken.shikigaku.jp/853/",
+    "https://group.ntt/jp/newsrelease/2026/10/27/261027a.html",
+    "https://insight.eisnetwork.co/202105-empathy/",
+    "https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-24K13315/",
+    "https://note.com/mayu_tanaka0730/n/na5eb99459186",
+    "https://www.intel.com/content/dam/www/public/ijkk/jp/ja/documents/case-studies/atom-tablet-multi-payment-solution-empathy-study.pdf",
+    "https://www.jstage.jst.go.jp/article/mededjapan/41/3/41_3_175/_article/-char/ja/",
+    "https://jpnempathy.wixsite.com/empathy-japan"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Empathy 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.empathy.co.jp/eng/partner/partner.php",
+    "https://myempathy.jp/pages/agency/",
+    "https://www.empowerthy.com/",
+    "https://emique.co/",
+    "https://www.facebook.com/empathyjp/",
+    "https://compalyze.co.jp/company/3010001199497",
+    "https://www.empac.co.jp/",
+    "https://ecnomikata.com/blog/51120/",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=8430003014814",
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Empathy Japan",
+   "results": [
+    "https://jpnempathy.wixsite.com/empathy-japan",
+    "https://welcomejpn.org/en/activity/empathyjapanbridgerefugee.html",
+    "https://www.unesco.org/en/articles/learning-empathy-videos-japanese-partners",
+    "https://www.empathyjapan.co.jp/",
+    "https://www.reddit.com/r/AskAJapanese/comments/tuzvsc/compassion_empathy_and_japanese_culture/",
+    "https://www.swarthmore.edu/social-innovation-lab/message-ashoka-japan-0",
+    "https://univ-journal.net/250863/",
+    "https://jref.com/threads/a-japanese-word-or-phrase-that-means-empathy-not-sympathy.518299/",
+    "https://grokipedia.com/page/Expressions_of_Empathy_in_Japanese",
+    "https://jpnempathy.wixsite.com/empathy-japan/general-8"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Empathy manufacturing customer case study",
+   "results": [
+    "https://www.linkedin.com/top-content/corporate-social-responsibility/importance-of-empathy-in-business/empathy-in-customer-service-case-studies-that-inspire/",
+    "https://www.ey.com/en_us/insights/consulting/dow-bold-approach-to-customer-experience",
+    "https://www.researchgate.net/publication/381926521_Innovation_empathy_a_framework_for_customer-oriented_lean_innovation",
+    "https://empathy.co/resources",
+    "https://www.empathylab.com/en/news-and-insights/a-business-case-for-empathy",
+    "https://www.deempathischeorganisatie.nl/wp-content/uploads/2020/02/Anaza-2018-empathie-en-sales-performance-2018.pdf",
+    "https://www.delve.com/insights/why-is-empathy-essential-for-design",
+    "https://www.genesys.com/blog/post/empathy-meets-scale-a-leadership-blueprint-for-the-experience-economy",
+    "https://triangility.com/design-thinking-examples-3-case-studies/",
+    "https://www.casestudies.com/company/empathy"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Empathy white label OR reseller OR partner program",
+   "results": [
+    "https://www.embedmyreviews.com/partners/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://www.agentz.ai/partners",
+    "https://webinone.com/reseller-program",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://wayfront.com/features/resellers",
+    "https://www.reddit.com/r/startups/comments/w857z8/b2b_white_label_saas_reselling/",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Empathy founded funding employees revenue",
+   "results": [
+    "https://multiples.vc/private-comps/empathy",
+    "https://growjo.com/company/Empathy",
+    "https://tracxn.com/d/companies/empathy/__gsc8coobRqBB3JQNOnnUr7miRwHaqUQlFcyDNpCfkt0",
+    "https://pitchbook.com/profiles/company/463986-01",
+    "https://getlatka.com/companies/empathy.com",
+    "https://www.calcalistech.com/ctechnews/article/42w333g67",
+    "https://www.linkedin.com/posts/zellprogram_he-raised-over-160m-to-help-families-navigate-activity-7431633913388711937-POvw",
+    "https://www.zoominfo.com/c/the-empathy-project-inc/96340011",
+    "https://techcrunch.com/2024/03/12/empathy-berevement-death-ai/",
+    "https://prospeo.io/c/empathy-revenue"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com Empathy",
+   "results": [
+    "https://note.com/kiseru_saw/n/nd94159c9f5b5?hl=en",
+    "https://note.com/hydroblast_asia/n/ncc7e526d9d49?hl=en",
+    "https://note.com/mute_laelia7919/n/nc8235ccbf366?hl=en",
+    "https://note.com/keika_kishikawa/n/nd35ed069f9ca?hl=en",
+    "https://note.com/sg_kaliya/n/n7e6e58c2ce12?hl=en",
+    "https://note.com/cotarosuga/n/n486e5cc3b621?hl=en",
+    "https://note.com/sansanjapan/n/n9ae263743fa8?hl=en",
+    "https://note.com/takashi838/n/nd8ead04578f6?hl=en",
+    "https://note.com/grand_acacia2387/n/na89afaeb5e8d?hl=en",
+    "https://note.com/39less_is_more/n/ne8f4f732bc82?hl=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com Empathy",
+   "results": [
+    "https://x.com/AdamMGrant/status/1661377095736389640",
+    "https://x.com/albertmohler/status/2018806756676096037",
+    "https://x.com/empathy",
+    "https://x.com/SusanDavid_PhD/status/2120177218760380688",
+    "https://x.com/EMPATHY_jp",
+    "https://x.com/austeni/status/2097524846078861412",
+    "https://x.com/spotlightindy/status/1915782979697410414",
+    "https://x.com/DrMarioRGarcia/status/2000550272624381975?lang=bg",
+    "https://x.com/search/%23empathy",
+    "https://x.com/sapinker/status/2052378297607020815"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com Empathy",
+   "results": [
+    "https://www.linkedin.com/pulse/4-understanding-empathy-kindness-dr-jamil-zaki-krish-shankar-og8rc",
+    "https://www.linkedin.com/pulse/5-develop-use-empathy-part-1-carolyn-hirst-zqqyc",
+    "https://www.linkedin.com/company/empathy-com",
+    "https://www.linkedin.com/pulse/real-meaning-empathy-dr-kristin-moody",
+    "https://www.linkedin.com/top-content/leadership/soft-skills-for-leadership/how-to-lead-with-empathy-and-self-sacrifice/",
+    "https://www.linkedin.com/pulse/empathy-key-effective-leadership-daniel-goleman",
+    "https://www.linkedin.com/pulse/speak-clarity-empathy-leaders-balancing-act-rob-bernshteyn-9gtqc",
+    "https://www.linkedin.com/pulse/what-empathy-truly-looks-like-practice-5-essential-elements-caprino-f5dwe",
+    "https://www.linkedin.com/pulse/what-does-empathy-mean-you-tony-mcmichael-c-m-",
+    "https://www.linkedin.com/pulse/empathy-emotional-intelligence-understanding-patricia-pouncey"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Empathy",
+   "results": [
+    "https://www.facebook.com/susandavidphd/posts/do-you-know-the-differences-between-sympathy-empathy-and-compassion-the-psycholo/1635318157960197/",
+    "https://www.facebook.com/cosschoolsd11/posts/what-does-empathy-mean-to-you/122284213058159387/",
+    "https://www.facebook.com/ArthurBrooks/videos/empathy-feels-noble-but-its-incomplete-true-compassion-goes-further-it-combines/1214555337176281/",
+    "https://www.facebook.com/thelanguagenerds/posts/empathy-means-sharing-someones-emotional-experience-you-feel-their-pain-as-if-it/1217500413896106/",
+    "https://www.facebook.com/groups/SBCpdg/posts/1585067214962717/",
+    "https://www.facebook.com/empathyforfamilies/",
+    "https://www.facebook.com/2ndStepProgram/videos/empathy-is-the-ability-to-understand-and-share-the-feelings-of-another-and-is-a/496600127496418/",
+    "https://www.facebook.com/groups/1215686978446877/",
+    "https://www.facebook.com/HiddenBrain/posts/empathy-at-a-deep-level-is-the-understanding-that-someone-elses-world-is-just-as/1612378260894429/",
+    "https://www.facebook.com/becomingsanjay/posts/empathy-isnt-just-agreeing-with-someone-its-trying-to-understand-the-gravity-of/1675488590605229/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Empathy note 社長",
+   "results": [
+    "https://note.com/iamwhatichose/n/n987ad764170b",
+    "https://note.com/tag/Empathy",
+    "https://x.com/sadaaki",
+    "https://note.com/takuya_yamamotoo/n/n541071f8396a",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://agenda-note.com/global/detail/id=1435&pno=1",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://note.com/takuya_yamamotoo",
+    "https://www.wantedly.com/companies/company_1284824/members",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Empathy X 投稿",
+   "results": [
+    "https://x.com/EMPATHY_jp/status/1970656332106867050",
+    "https://x.com/mczk____/status/2115399955670266331",
+    "https://x.com/EMPATHY_jp/status/1904454869152682297",
+    "https://x.com/mczk____/status/2115372610649522492",
+    "https://x.com/sukawa_t/status/2124169128613470348",
+    "https://ive-official.jp/mob/news/newsShw.php?site=DIVE&cd=OF10246&aff=ROBO004",
+    "https://x.com/mczk____/status/2117165369878261811",
+    "https://x.com/search?q=%23empathy"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式14頁／PDF・画像5件／外部43頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式14頁／PDF・画像5件／外部43頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式14頁／PDF・画像5件／外部43頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式14頁／PDF・画像5件／外部43頁・検索12回）"
+ }
+}

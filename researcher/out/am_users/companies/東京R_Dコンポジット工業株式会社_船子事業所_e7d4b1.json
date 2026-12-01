@@ -1,0 +1,226 @@
+{
+ "name": "東京R＆Dコンポジット工業株式会社 船子事業所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T04:47:44.238228+00:00",
+ "official_url": "https://www.trdc.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.trdc.co.jp",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.jhi.co.jp/download/img/docs/JHI%E3%81%8A%E3%82%88%E3%81%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E4%BC%9A%E7%A4%BE%E3%81%AE%E3%81%94%E7%B4%B9%E4%BB%8Bver2_20231124.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tr-d.co.jp/uploads/download/2022/TokyoR%26D_Group_Company_Guide.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2046503/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jhi.co.jp/news/22040109/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2046503/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tr-d.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jhi.co.jp/news/22040109/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tr-d.co.jp/news/2013/0116-composite.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2046503/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "東京R&Dコンポジット工業 船子事業所 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.jhi.co.jp/download/img/docs/JHI%E3%81%8A%E3%82%88%E3%81%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E4%BC%9A%E7%A4%BE%E3%81%AE%E3%81%94%E7%B4%B9%E4%BB%8Bver2_20231124.pdf",
+    "https://www.tr-d.co.jp/uploads/download/2022/TokyoR%26D_Group_Company_Guide.pdf",
+    "https://mono.ipros.com/company/detail/2046503/",
+    "https://www.jhi.co.jp/news/22040109/",
+    "https://mono.ipros.com/product/detail/2000529182/",
+    "https://www.tr-d.co.jp/news/2013/0116-composite.html",
+    "https://injection-lab.com/download/1955-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://www.carbonmagic.com/brochure/bro_02.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "東京R&Dコンポジット工業 船子事業所 会社概要 事業内容",
+   "results": [
+    "https://www.jhi.co.jp/news/22040109/",
+    "https://mono.ipros.com/company/detail/2046503/",
+    "https://www.tr-d.co.jp/about/",
+    "https://prtimes.com/finance/8010001142659",
+    "https://www.tr-d.co.jp/uploads/download/2022/TokyoR%26D_Group_Company_Guide.pdf",
+    "https://www.businesswire.com/news/home/20211117005611/ja",
+    "https://compalyze.co.jp/company/6010001140251",
+    "https://www.jhi.co.jp/download/img/docs/JHI%E3%81%8A%E3%82%88%E3%81%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E4%BC%9A%E7%A4%BE%E3%81%AE%E3%81%94%E7%B4%B9%E4%BB%8Bver2_20231124.pdf",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=8010001142659",
+    "https://www.navitime.co.jp/poi?spot=01376-B2001070007"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "東京R&Dコンポジット工業 船子事業所 お問い合わせ メール",
+   "results": [
+    "https://www.jhi.co.jp/news/22040109/",
+    "https://www.tr-d.co.jp/news/2013/0116-composite.html",
+    "https://mono.ipros.com/company/detail/2046503/",
+    "https://www.tr-d.co.jp/uploads/download/2022/TokyoR%26D_Group_Company_Guide.pdf",
+    "https://mono.ipros.com/product/detail/2000215941/",
+    "https://prtimes.com/finance/8010001142659",
+    "https://www.jhi.co.jp/download/img/docs/JHI%E3%81%8A%E3%82%88%E3%81%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E4%BC%9A%E7%A4%BE%E3%81%AE%E3%81%94%E7%B4%B9%E4%BB%8Bver2_20231124.pdf",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=8010001142659",
+    "https://kawasaki-corporate.spiral-site.com/ctd_rda_JP",
+    "https://www.ipros.jp/company/detail/2046503/category/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 東京R&Dコンポジット工業 船子事業所",
+   "results": [
+    "https://note.com/tomorin_lab/n/na46aee43d651",
+    "https://note.com/honmanomemo/n/ne7eb5854cc24",
+    "https://note.com/exportcontrol/n/n25e3e45a7f75",
+    "https://note.com/asahikigyou/n/n344a380eb034",
+    "https://note.com/33mddt/n/nfe762c3c8e14",
+    "https://note.com/luckhappysmile/n/n67e12d173f17",
+    "https://note.com/shi_z67/n/n6f04633c87c0"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 東京R&Dコンポジット工業 船子事業所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com 東京R&Dコンポジット工業 船子事業所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 東京R&Dコンポジット工業 船子事業所",
+   "results": [
+    "https://www.facebook.com/pages/It%E3%83%97%E3%83%AD%E3%83%9E%E3%83%83%E3%83%81%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0/987854894580882/",
+    "https://www.facebook.com/pages/東京rdコンポジット工業/453352778119762/",
+    "https://www.facebook.com/東京rdコンポジット工業-453352778119762/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/TokyoRandD/",
+    "https://www.facebook.com/p/コンポジットテクノ株式会社-100057596583056/",
+    "https://www.facebook.com/NipponAltech/posts/ものづくり企業で働こう新規掲載企業のお知らせcfrpのプロ集団としてレース二輪gtや航空宇宙自転車など様々なところで東京rdコンポジット工業のcfrpが使われて/810277005697698/",
+    "https://www.facebook.com/TokyoRandD/posts/事業所紹介①当社の厚木事業所を紹介しますここは主に設計試作評価製造が行われる場所です愛甲石田駅から徒歩５分という好立地な場所にあります１階はトラックやバスも入る/165905125165540/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "東京R&Dコンポジット工業 船子事業所 note 社長",
+   "results": [
+    "https://www.jhi.co.jp/news/22040109/",
+    "https://www.tr-d.co.jp/uploads/download/2022/TokyoR%26D_Group_Company_Guide.pdf",
+    "https://mono.ipros.com/company/detail/2046503/",
+    "https://www.tr-d.co.jp/news/2013/0116-composite.html",
+    "https://www.businesswire.com/news/home/20210926005001/ja",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=8010001142659",
+    "https://prtimes.com/finance/8010001142659",
+    "https://www.jhi.co.jp/download/img/docs/JHI%E3%81%8A%E3%82%88%E3%81%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E4%BC%9A%E7%A4%BE%E3%81%AE%E3%81%94%E7%B4%B9%E4%BB%8Bver2_20231124.pdf",
+    "https://compalyze.co.jp/company/6010001140251"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "東京R&Dコンポジット工業 船子事業所 X 投稿",
+   "results": [
+    "https://www.jhi.co.jp/news/22040109/",
+    "https://mono.ipros.com/company/detail/2046503/",
+    "https://www.tr-d.co.jp/news/2013/0116-composite.html",
+    "https://x.com/TOKYORandD",
+    "https://www.businesswire.com/news/home/20211117005611/ja",
+    "https://www.tr-d.co.jp/news/2010/1102-composite.html",
+    "https://prtimes.com/finance/8010001142659",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=8010001142659",
+    "https://www.jhi.co.jp/download/img/docs/JHI%E3%81%8A%E3%82%88%E3%81%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E4%BC%9A%E7%A4%BE%E3%81%AE%E3%81%94%E7%B4%B9%E4%BB%8Bver2_20231124.pdf",
+    "https://www.ipros.jp/company/detail/2046503/category/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

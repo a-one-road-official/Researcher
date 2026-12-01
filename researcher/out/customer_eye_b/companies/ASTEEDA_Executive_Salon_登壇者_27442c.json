@@ -1,0 +1,2114 @@
+{
+ "name": "ASTEEDA Executive Salon 登壇者",
+ "en": "ASTEEDA Executive Salon speakers",
+ "aliases": [
+  "アスティダ",
+  "登壇者"
+ ],
+ "context": "Bの母集団の一部。公式ページの登壇者プロフィール（所属・役職・事業）から取る",
+ "kind": "market",
+ "researched_at": "2026-12-01T05:16:00.962408+00:00",
+ "evidence": {
+  "項目1_分母": [
+   {
+    "quote": "1000名の経営者が熱狂！",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "登壇者唯一の「プロ芸人」が2日目の夜を最高潮に盛り上げます！",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "セッション：60セッション以上/登壇150名以上（予定）",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "定員：会場 2,000名 限定",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "国内最大級の福利厚生サービス「ベネフィット・ステーション」の会員数を1,000万人超にまで拡大させた実績を持つ",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "プロダクト開発の内製化を推し進め、2018年の1人から現在は100名規模へ組織を拡大",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "各会場 300名限定",
+    "url": "https://satellite.ryukyuasteeda.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "定員：300名限定",
+    "url": "https://satellite.ryukyuasteeda.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "【登壇者発表】一般社団法人企業Xふるさと推進機構 理事長・吉川 浩民氏の登壇が決定しました – アスティーダエグゼクティブサロン2026",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/2026/11/24/%E3%80%90%E7%99%BB%E5%A3%87%E8%80%85%E7%99%BA%E8%A1%A8%E3%80%91%E4%B8%80%E8%88%AC%E7%A4%BE%E5%9B%A3%E6%B3%95%E4%BA%BA%E4%BC%81%E6%A5%ADx%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E6%8E%A8%E9%80%B2%E6%A9%9F/",
+    "pass": 3
+   },
+   {
+    "quote": "セッション：30セッション以上／登壇100名以上（予定）",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/2026/11/24/%E3%80%90%E7%99%BB%E5%A3%87%E8%80%85%E7%99%BA%E8%A1%A8%E3%80%91%E4%B8%80%E8%88%AC%E7%A4%BE%E5%9B%A3%E6%B3%95%E4%BA%BA%E4%BC%81%E6%A5%ADx%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E6%8E%A8%E9%80%B2%E6%A9%9F/",
+    "pass": 3
+   },
+   {
+    "quote": "定員：会場 2,000社 限定",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/2026/11/24/%E3%80%90%E7%99%BB%E5%A3%87%E8%80%85%E7%99%BA%E8%A1%A8%E3%80%91%E4%B8%80%E8%88%AC%E7%A4%BE%E5%9B%A3%E6%B3%95%E4%BA%BA%E4%BC%81%E6%A5%ADx%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E6%8E%A8%E9%80%B2%E6%A9%9F/",
+    "pass": 3
+   },
+   {
+    "quote": "【 📣 アスティーダサロン会員様 1社3名まで無料ご招待‼️ 】",
+    "url": "https://asteedasalon.commmune.com/view/event/25419",
+    "pass": 3
+   },
+   {
+    "quote": "資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アスティーダエグゼクティブサロン2026」に冠協賛 | FINCHI",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "会期中は基調講演、ブース出展のほか、主催者との共催を含む5つのサイドイベントを開催いたします",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年は沖縄コンベンションセンターを会場に、60を超えるセッションと150名以上の登壇者を予定しており、定員2,000名の規模で開催されます",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "出資からM&Aまで1つのサービスで検討でき、ネームクリアまで社名を匿名にしたまま、動画やテキストで事業を発信できます",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アスティーダエグゼクティブサロン2026」に冠協賛 | 株式会社FINCHIのプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アス��ティーダエグゼクティブサロン2026」に冠協賛",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "60超のセッションに150名以上が登壇予定",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "会期中は基調講演、ブース出展のほか、主催者との共催を含む5つのサイドイベントを開催いたします",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "2026年は沖縄コンベンションセンターを会場に、60を超えるセッションと150名以上の登壇者を予定しており、定員2,000名の規模で開催されます",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "出資からM&Aまで1つのサービスで検討でき、ネームクリアまで社名を匿名にしたまま、動画やテキストで事業を発信できます",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "起業家は無料登録するだけで厳正な審査を通過した800名以上の投資家からコンタクトオファーを受けることができ、マッチングすることが可能です",
+    "url": "https://www.startuplist.jp/alliance_posts/101",
+    "pass": 3
+   },
+   {
+    "quote": "現在、登録済のベンチャー企業は8,500社以上、投資家数は3700名以上",
+    "url": "https://www.startuplist.jp/alliance_posts/101",
+    "pass": 3
+   },
+   {
+    "quote": "本イベントでは、最先端のテクノロジーと過去の英知を組み合わせたセッションが30以上用意され、登壇者は100名を超える予定です",
+    "url": "https://prtimes.jp/main/html/rd/p/000000287.000037540.html",
+    "pass": 3
+   },
+   {
+    "quote": "名称：アスティーダ エグゼクティブ サロン2024",
+    "url": "https://prtimes.jp/main/html/rd/p/000000287.000037540.html",
+    "pass": 3
+   },
+   {
+    "quote": "参加者数：会場1,200名限定・オンライン500社限定",
+    "url": "https://prtimes.jp/main/html/rd/p/000000287.000037540.html",
+    "pass": 3
+   },
+   {
+    "quote": "アスティーダエグゼクティブサロン2024参加申込フォーム",
+    "url": "https://prtimes.jp/main/html/rd/p/000000287.000037540.html",
+    "pass": 3
+   },
+   {
+    "quote": "名称：アスティーダ エグゼクティブ サロン2024",
+    "url": "https://asteedasalon.commmune.com/view/event/11166",
+    "pass": 3
+   },
+   {
+    "quote": "参加者数：会場1,200名限定・オンライン500社限定",
+    "url": "https://asteedasalon.commmune.com/view/event/11166",
+    "pass": 3
+   },
+   {
+    "quote": "セッション 全30セッション以上/登壇100名以上",
+    "url": "https://asteedasalon.commmune.com/view/event/11166",
+    "pass": 3
+   },
+   {
+    "quote": "【登壇者紹介 第1弾】はじまりは、僕自身から",
+    "url": "https://note.com/shusakuhayakawa/n/ne41693e6edad",
+    "pass": 3
+   },
+   {
+    "quote": "もう、名刺や肩書きなんて関係ない！",
+    "url": "https://note.com/shusakuhayakawa/n/ne41693e6edad",
+    "pass": 3
+   },
+   {
+    "quote": "次回は、僕が本気でリスペクトしている、激アツな2人目の登壇者をご紹介します！",
+    "url": "https://note.com/shusakuhayakawa/n/ne41693e6edad",
+    "pass": 3
+   },
+   {
+    "quote": "アスティーダエグゼクティブサロン沖縄 登壇者紹介 第2弾｜早川周作 ｜ 琉球アスティーダ代表",
+    "url": "https://note.com/shusakuhayakawa/n/nf3e7f078afa1",
+    "pass": 3
+   },
+   {
+    "quote": "アスティーダエグゼクティブサロン沖縄 登壇者紹介 第2弾",
+    "url": "https://note.com/shusakuhayakawa/n/nf3e7f078afa1",
+    "pass": 3
+   },
+   {
+    "quote": "そんな舞台にふさわしい、豪華登壇者のひとりをご紹介します",
+    "url": "https://note.com/shusakuhayakawa/n/nf3e7f078afa1",
+    "pass": 3
+   },
+   {
+    "quote": "👉 アスティーダエグゼクティブサロン in沖縄参加申込みフォーム",
+    "url": "https://note.com/shusakuhayakawa/n/nf3e7f078afa1",
+    "pass": 3
+   },
+   {
+    "quote": "👇登壇者第1弾の記事は以下",
+    "url": "https://note.com/shusakuhayakawa/n/nf3e7f078afa1",
+    "pass": 3
+   }
+  ],
+  "項目2_払う困りごと": [
+   {
+    "quote": "海外進出・大型資金調達ベンチャー、VC、CVC、上場準備",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "FINCHIは、資金調達やM&Aを検討する企業(資金需要者)と出資やM&Aで事業拡大を目指す企業(資金提供者)をダイレクトにつなぐファイナンスプラットフォームです",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "資金提供者には審査制を採用し、資金需要者は動画やテキストで事業の魅力や経営者の想いを発信できるほか、資金調達とM&Aの両方を一つの環境で確認・検討できる仕組みを提供しています",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "IPOか、M&Aか、それとも売らないか",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "〜 資金調達・IPO・M&Aを当事者として経験した二人が明かす、決断の裏側 〜",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "M&Aで成長する会社、失敗する会社",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "〜 M&A実践企業・売却経験者・投資家が語る、企業価値を高める成長戦略 〜",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "〜 M&A・地域金融・人材でつくる“地方企業の成長戦略” 〜",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "〜 新規事業・CVC・オープンイノベーションのリアル 〜",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "〜投資家・上場企業・証券取引所が語る、資金調達と企業価値を高める成長戦略〜",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "サイドイベントでは、ワークショップ、セミナー、展示会、交流パーティーなどを通じて、",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "・大手企業の幹部・新規事業担当者（登壇者・参加者が繋がりたい事業会社他）",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "楽天グループ株式会社、KDDI 株式会社等、上場企業の資金調達にも携わる",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "1988年4月 富士銀行（現みずほ銀行）入行、営業店長や本部業務に従事する中でM&A・MBOなど法人業務を歴任",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "プロスポーツリーグ・クラブ、中央競技団体の経営・マーケティング支援、企業スポーツ改革、スポーツを活用した新規事業開発、スタジアム・アリーナの構想策定・ICT計画など、スポーツ産業における全ステークホルダーをターゲットとし、資金循環を生み出すための課題解決に取り組んでいる",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "1日まるごと、大交流会",
+    "url": "https://satellite.ryukyuasteeda.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "セッションの合間も、懇親会も、1日を通して交流できます",
+    "url": "https://satellite.ryukyuasteeda.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "忘年会シーズンの前に、学びと人脈を一気に広げる場としておすすめです",
+    "url": "https://satellite.ryukyuasteeda.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "“学び・挑戦・交流”の新しいカンファレンスを創り上げます！",
+    "url": "https://asteedasalon.commmune.com/view/event/25419",
+    "pass": 3
+   },
+   {
+    "quote": "海外進出・大型資金調達ベンチャー、VC、CVC",
+    "url": "https://asteedasalon.commmune.com/view/event/25419",
+    "pass": 3
+   },
+   {
+    "quote": "⭐️大手企業の幹部・新規事業担当者(登壇者・参加者が繋がりたい事業会社他)",
+    "url": "https://asteedasalon.commmune.com/view/event/25419",
+    "pass": 3
+   },
+   {
+    "quote": "・三宅 卓 様（株式会社日本M&Aセンターホールディングス 代表取締役社長）",
+    "url": "https://asteedasalon.commmune.com/view/event/25419",
+    "pass": 3
+   },
+   {
+    "quote": "資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アスティーダエグゼクティブサロン2026」に冠協賛 | FINCHI",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社FINCHI（フィンチ、本社：東京都新宿区、代表取締役：井上健）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCなどを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」を運営しています",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "資金調達やM&Aをご検討中の方はもちろん、情報収集が目的の方も、ぜひお気軽にお立ち寄りください",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "〜 資金調達・IPO・M&Aを当事者として経験した二人が明かす、決断の裏側 〜",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "資金調達・IPO・M&Aをこれから考える経営者が、自社の次の一手を考えるヒントを持ち帰れるセッションです",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "長洲弘毅氏（オープンワーク株式会社 Chief of Staff / M&A責任者）",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "「ASTEEDA Executive Salon 2026 in OKINAWA by FINCHI」は、琉球アスティーダスポーツクラブ株式会社が主催する、経営者・CXO・経営幹部、大手企業の幹部・新規事業担当者、VC・金融機関、行政関係者などが集うカンファレンス＆マッチングイベントです",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "FINCHI（フィンチ）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォームです",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "出資からM&Aまで1つのサービスで検討でき、ネームクリアまで社名を匿名にしたまま、動画やテキストで事業を発信できます",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社FINCHIは、「ファイナンスを進化のはじまりに」をビジョンに掲げ、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」の開発・運営をしています",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アスティーダエグゼクティブサロン2026」に冠協賛 | 株式会社FINCHIのプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アス��ティーダエグゼクティブサロン2026」に冠協賛",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社FINCHI（フィンチ、本社：東京都新宿区、代表取締役：井上健）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCなどを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」を運営しています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "資金調達やM&Aをご検討中の方はもちろん、情報収集が目的の方も、ぜひお気軽にお立ち寄りください",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "〜 資金調達・IPO・M&Aを当事者として経験した二人が明かす、決断の裏側 〜",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "資金調達・IPO・M&Aをこれから考える経営者が、自社の次の一手を考えるヒントを持ち帰れるセッションです",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "長洲弘毅氏（オープンワーク株式会社 Chief of Staff / M&A責任者）",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "「ASTEEDA Executive Salon 2026 in OKINAWA by FINCHI」は、琉球アスティーダスポーツクラブ株式会社が主催する、経営者・CXO・経営幹部、大手企業の幹部・新規事業担当者、VC・金融機関、行政関係者などが集うカンファレンス＆マッチングイベントです",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "FINCHI（フィンチ）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォームです",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "出資からM&Aまで1つのサービスで検討でき、ネームクリアまで社名を匿名にしたまま、動画やテキストで事業を発信できます",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社FINCHIは、「ファイナンスを進化のはじまりに」をビジョンに掲げ、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」の開発・運営をしています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "出資先の若手起業家に対して経営のアドバイスや広い人脈の紹介など資金援助以外の支援もしてくれる",
+    "url": "https://www.startuplist.jp/alliance_posts/101",
+    "pass": 3
+   },
+   {
+    "quote": "※資金調達の全体像やVCの基礎については、",
+    "url": "https://www.startuplist.jp/alliance_posts/101",
+    "pass": 3
+   },
+   {
+    "quote": "『VC（ベンチャーキャピタル）とは？元VCが教える「仕組み」と「資金調達」の全知識』",
+    "url": "https://www.startuplist.jp/alliance_posts/101",
+    "pass": 3
+   },
+   {
+    "quote": "資金調達を目指す起業家におすすめの資金調達マッチングサービスを5つ紹介します",
+    "url": "https://www.startuplist.jp/alliance_posts/101",
+    "pass": 3
+   },
+   {
+    "quote": "資金調達ナビは、資金調達を成功に導くための情報サイトです",
+    "url": "https://www.startuplist.jp/alliance_posts/101",
+    "pass": 3
+   },
+   {
+    "quote": "資金調達方法の検索や補助金・助成金・融資の一括検索、専門家への相談ができます",
+    "url": "https://www.startuplist.jp/alliance_posts/101",
+    "pass": 3
+   },
+   {
+    "quote": "投資家とのマッチングサービスではありませんが、資金調達の方法に関する知識を一から学びなおしたいというときや、初めての資金調達の際に便利です",
+    "url": "https://www.startuplist.jp/alliance_posts/101",
+    "pass": 3
+   },
+   {
+    "quote": "また、資金調達に関するコンテンツの配信も行っているため、「とりあえず勉強したい」「投資家融資か悩んでいる」といった方にも適しています",
+    "url": "https://www.startuplist.jp/alliance_posts/101",
+    "pass": 3
+   },
+   {
+    "quote": "BATONZは、M&Aを目指す起業家におすすめのマッチングサービスです",
+    "url": "https://www.startuplist.jp/alliance_posts/101",
+    "pass": 3
+   },
+   {
+    "quote": "エンジェル投資家よりも、積極的な投資を行っている企業が数多く登録しているため、エクイティによる資金調達に向いています",
+    "url": "https://www.startuplist.jp/alliance_posts/101",
+    "pass": 3
+   },
+   {
+    "quote": "資金調達にマッチングサイトを利用する一番のメリットは、自分とシナジーのある投資家に出会える確率が格段に上がることでしょう",
+    "url": "https://www.startuplist.jp/alliance_posts/101",
+    "pass": 3
+   },
+   {
+    "quote": "資金調達の全体像については、基礎をまとめたこちらの記事もご覧ください",
+    "url": "https://www.startuplist.jp/alliance_posts/101",
+    "pass": 3
+   },
+   {
+    "quote": "資金調達とは？初心者でもわかる7つの方法とフェーズ別戦略",
+    "url": "https://www.startuplist.jp/alliance_posts/101",
+    "pass": 3
+   },
+   {
+    "quote": "出資と融資の根本的な違いとは？初心者でもわかる資金調達の基本とメリット・デメリットを徹底比較",
+    "url": "https://www.startuplist.jp/alliance_posts/101",
+    "pass": 3
+   },
+   {
+    "quote": "福祉×決済領域のスタートアップKAERUの資金調達とは",
+    "url": "https://www.startuplist.jp/alliance_posts/101",
+    "pass": 3
+   },
+   {
+    "quote": "【アスティーダエグゼクティブサロン2024の開催決定】沖縄で開催されるビジネスリーダーのための“明⽇への希望”となる交流と学びの祭典",
+    "url": "https://prtimes.jp/main/html/rd/p/000000287.000037540.html",
+    "pass": 3
+   },
+   {
+    "quote": "このイベントは、ビジネスリーダーたちが未来への希望と機会を探求する場として設計されており、「同じ視座を持った仲間作りにより経営をアップデートさせる」をテーマに、経営者、CXO、大手企業の幹部などが集うプレミアムなビジネス交流の機会を提供します",
+    "url": "https://prtimes.jp/main/html/rd/p/000000287.000037540.html",
+    "pass": 3
+   }
+  ],
+  "項目3_目の高さ": [
+   {
+    "quote": "【登壇者発表】シンバホールディングス株式会社 代表取締役会長CEO・安里 繁信氏の登壇が決定しました",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "会場限定・オフレコ】45分で完全マスター！社長の仕事をAIに任せる実践術",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "1997年株式会社光通信入社、2004年取締役、2007年常務取締役、2017年取締役副社長を経て2019年より現職",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "1998年、株式会社ファーストリテイリングに入社、2002年に同社代表取締役社長 兼 COOに就任",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "2005年9月に企業再生・事業の成長を手掛ける企業、株式会社リヴァンプを創業し、代表取締役社長に就任",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "同社取締役代表執行役員COO経て、2014年5月より代表取締役社長、2016年6月に代表取締役会長CEOに就任",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "2017年6月、株式会社デジタルハーツホールディングス代表取締役社長CEOに就任",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "2021年6月株式会社ロッテホールディングス代表取締役社長CEOに就任",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "法人営業から経営戦略、グループ経営まで幅広い分野で経験を重ね、2020年りそな銀行代表取締役社長に就任",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "現在は取締役会長として、次世代の経営人材育成や地域社会の発展に向けた活動に加え、「日本経済はスタートアップ企業なしには成長できない」との考えのもと、スタートアップ支援や新たな産業創出に向けた取り組みを推進している",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "現在、自由民主党 経済産業部会長として、経済産業・中小企業・スタートアップ・通商・エネルギー分野の政策を統括し、日本の産業競争力強化に向けた政策立案を主導している",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "コミュニケーションやデモンストレーションといった分野での講演や執筆活動も行い、製造業、金融業、官公庁、教育機関などでのプレゼンテーション講座を幅広く手がける",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "EC事業責任者等を歴任後、2012年米国へ赴任し米州本社社長、2014年シンガポールを拠点とするアジア本社社長を歴任",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "2023年3月、ZVC JAPAN 株式会社(Zoom VideoCommunications, Inc.の日本法人)の代表取締役会長兼社長に就任",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "ZVC JAPAN に入社以前は、ブランド管理支援のクラウドプラットフォームを提供するYextで社長兼COOとして、過去2年間の間、日本市場向けの新しいテクノロジーの発展と、ビジネス拡大に貢献",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "最寄りの会場で、同じ講演を同じ時間に",
+    "url": "https://satellite.ryukyuasteeda.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "【登壇者発表】シンバホールディングス株式会社 代表取締役会長CEO・安里 繁信氏の登壇が決定しました",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/news/",
+    "pass": 3
+   },
+   {
+    "quote": "※上場企業の社長・役員が300社以上参加",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/2026/11/24/%E3%80%90%E7%99%BB%E5%A3%87%E8%80%85%E7%99%BA%E8%A1%A8%E3%80%91%E4%B8%80%E8%88%AC%E7%A4%BE%E5%9B%A3%E6%B3%95%E4%BA%BA%E4%BC%81%E6%A5%ADx%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E6%8E%A8%E9%80%B2%E6%A9%9F/",
+    "pass": 3
+   },
+   {
+    "quote": "・玉塚 元一 様（株式会社ロッテホールディングス 代表取締役社長CEO）",
+    "url": "https://asteedasalon.commmune.com/view/event/25419",
+    "pass": 3
+   },
+   {
+    "quote": "・三木谷 浩史 様（楽天グループ株式会社 代表取締役会長兼社長）",
+    "url": "https://asteedasalon.commmune.com/view/event/25419",
+    "pass": 3
+   },
+   {
+    "quote": "・三宅 卓 様（株式会社日本M&Aセンターホールディングス 代表取締役社長）",
+    "url": "https://asteedasalon.commmune.com/view/event/25419",
+    "pass": 3
+   },
+   {
+    "quote": "・出雲 充 様（株式会社ユーグレナ 代表取締役社長）",
+    "url": "https://asteedasalon.commmune.com/view/event/25419",
+    "pass": 3
+   },
+   {
+    "quote": "・河野 貴輝 様（株式会社ティーケーピー 代表取締役社長）",
+    "url": "https://asteedasalon.commmune.com/view/event/25419",
+    "pass": 3
+   },
+   {
+    "quote": "・佐野 健一 様（株式会社ビジョン 代表取締役会長CEO）",
+    "url": "https://asteedasalon.commmune.com/view/event/25419",
+    "pass": 3
+   },
+   {
+    "quote": "・山本 正喜 様（株式会社Kubell（旧Chatwork） 代表取締役社長CEO）",
+    "url": "https://asteedasalon.commmune.com/view/event/25419",
+    "pass": 3
+   },
+   {
+    "quote": "・田中 邦裕 様（さくらインターネット株式会社 代表取締役社長）",
+    "url": "https://asteedasalon.commmune.com/view/event/25419",
+    "pass": 3
+   },
+   {
+    "quote": "・下垣 典弘 様（ZVC JAPAN株式会社（Zoom） 代表取締役社長）",
+    "url": "https://asteedasalon.commmune.com/view/event/25419",
+    "pass": 3
+   },
+   {
+    "quote": "会期中は基調講演、ブース出展のほか、主催者との共催を含む5つのサイドイベントを開催いたします",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "琉球アスティーダスポーツクラブ株式会社 代表取締役会長兼社長 早川周作氏よりコメント",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "琉球アスティーダスポーツクラブ株式会社代表取締役会長兼社長",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "早川周作氏（琉球アスティーダスポーツクラブ株式会社 代表取締役会長兼社長）",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "佐橋宏隆氏（STATION Ai株式会社 取締役社長兼CEO）",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "会期中は基調講演、ブース出展のほか、主催者との共催を含む5つのサイドイベントを開催いたします",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "琉球アスティーダスポーツクラブ株式会社 代表取締役会長兼社長 早川周作氏よりコメント",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "琉球アスティーダスポーツクラブ株式会社代表取締役会長兼社長",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "早川周作氏（琉球アスティーダスポーツクラブ株式会社 代表取締役会長兼社長）",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "佐橋宏隆氏（STATION Ai株式会社 取締役社長兼CEO）",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "前回大成功を収めたイベントに続き、今年も日本のビジネス界を代表する多数の著名人が参加を予定しており、特別講演や懇親会も予定されています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000287.000037540.html",
+    "pass": 3
+   },
+   {
+    "quote": "ビーイング代表取締役社長 津田誠が「ASTEEDA Executive Salon 2026 in OKINAWA by FINCHI」にゲストスピーカーとして登壇決定 | ビーイング",
+    "url": "https://www.beingcorp.co.jp/corporate/announce/news/20261026/",
+    "pass": 3
+   },
+   {
+    "quote": "ビーイング代表取締役社長 津田誠が「ASTEEDA Executive Salon 2026 in OKINAWA by FINCHI」にゲストスピーカーとして登壇決定",
+    "url": "https://www.beingcorp.co.jp/corporate/announce/news/20261026/",
+    "pass": 3
+   },
+   {
+    "quote": "ビーイングは、2026年11月26日（木）～ 11月28日（土）に沖縄コンベンションセンターにて開催されるビジネスカンファレンス「ASTEEDA Executive Salon 2026 in OKINAWA by FINCHI」に、代表取締役社長の津田誠がゲストスピーカーとして登壇することをお知らせいたします",
+    "url": "https://www.beingcorp.co.jp/corporate/announce/news/20261026/",
+    "pass": 3
+   },
+   {
+    "quote": "当日は、津田が「アトツギ社長の変革が成長を加速する」と題したセッションに登壇し、自社の経営革新や事業成長に向けた具体的な取り組み、ならびに未来を切り拓くリーダーシップについて講演いたします",
+    "url": "https://www.beingcorp.co.jp/corporate/announce/news/20261026/",
+    "pass": 3
+   },
+   {
+    "quote": "特別講演のほか、前夜祭、懇親会なども開催され大変盛り上がりました！",
+    "url": "https://asteedasalon.commmune.com/view/event/11166",
+    "pass": 3
+   },
+   {
+    "quote": "・株式会社ビジョン 代表取締役会長 CEO 佐野 健一氏",
+    "url": "https://asteedasalon.commmune.com/view/event/11166",
+    "pass": 3
+   },
+   {
+    "quote": "・株式会社 ユーグレナ 代表取締役社長 出雲 充氏",
+    "url": "https://asteedasalon.commmune.com/view/event/11166",
+    "pass": 3
+   },
+   {
+    "quote": "・メドピア株式会社 代表取締役社長 CEO 石見 陽氏",
+    "url": "https://asteedasalon.commmune.com/view/event/11166",
+    "pass": 3
+   },
+   {
+    "quote": "・株式会社マイネット 取締役会長 上原 仁氏 など",
+    "url": "https://asteedasalon.commmune.com/view/event/11166",
+    "pass": 3
+   },
+   {
+    "quote": "琉球アスティーダスポーツクラブ株式会社 代表取締役会長兼社長",
+    "url": "https://note.com/shusakuhayakawa/n/ne41693e6edad",
+    "pass": 3
+   },
+   {
+    "quote": "── 株式会社ロッテホールディングス 代表取締役社長CEO 玉塚元一氏",
+    "url": "https://note.com/shusakuhayakawa/n/nf3e7f078afa1",
+    "pass": 3
+   },
+   {
+    "quote": "2002年には同社代表取締役社長兼COOとして、ユニクロの世界展開を牽引しました",
+    "url": "https://note.com/shusakuhayakawa/n/nf3e7f078afa1",
+    "pass": 3
+   },
+   {
+    "quote": "その後、ローソンの代表取締役社長・会長CEOを務め、「コンビニの未来」を再定義",
+    "url": "https://note.com/shusakuhayakawa/n/nf3e7f078afa1",
+    "pass": 3
+   },
+   {
+    "quote": "デジタルハーツホールディングス、そして現在はロッテホールディングス代表取締役社長CEOとして、日本を代表するグローバル企業をリードしています",
+    "url": "https://note.com/shusakuhayakawa/n/nf3e7f078afa1",
+    "pass": 3
+   }
+  ],
+  "項目4_比較相手": [
+   {
+    "quote": "サイドイベントでは、ワークショップ、セミナー、展示会、交流パーティーなどを通じて、",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "現在はIPOを目指す経営者コミュニティ「Nマイナス」、Youtube「上場の法則」の運営、上場・非上場企業の社外役員や顧問として、成長戦略、IPO、M&A等を支援",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "2001年の株式上場（現・東証スタンダード市場）当時より営業の最前線に立ち、全国の大手企業から地場の優良企業まで、幅広いクライアントに向けた営業セミナーやソリューション提案を牽引",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "2000社以上が集う、日本最大級の経営者サロンが沖縄にやってきます",
+    "url": "https://note.com/shusakuhayakawa/n/nf3e7f078afa1",
+    "pass": 3
+   }
+  ],
+  "項目7_払う額": [
+   {
+    "quote": "アスリート応援プロジェクト「AthTAG」や「AthTAG GENKIDAMA AWARD」を運営し、2025年度は総額1,250万円の活動応援費を世界に挑むアスリートへ届けている",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "⭐️一般ご参加者様：定価20万円 → 【5月後半限定早期割】25％OFF／150,000円（税別）",
+    "url": "https://asteedasalon.commmune.com/view/event/25419",
+    "pass": 3
+   },
+   {
+    "quote": "資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アスティーダエグゼクティブサロン2026」に冠協賛 | FINCHI",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "このたびFINCHIは、2026年11月26日（木）から28日（土）までの3日間、沖縄コンベンションセンター（沖縄県宜野湾市）で開催される「ASTEEDA Executive Salon 2026 in OKINAWA by FINCHI」（主催：琉球アスティーダスポーツクラブ株式会社）に、冠スポンサーとして協賛いたします",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "参加費：事前決済 6,000円／当日決済 7,000円",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "参加費：事前決済 7,000円",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "参加費：2,000円",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アスティーダエグゼクティブサロン2026」に冠協賛 | 株式会社FINCHIのプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アス��ティーダエグゼクティブサロン2026」に冠協賛",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "このたびFINCHIは、2026年11月26日（木）から28日（土）までの3日間、沖縄コンベンションセンター（沖縄県宜野湾市）で開催される「ASTEEDA Executive Salon 2026 in OKINAWA by FINCHI」（主催：琉球アスティーダスポーツクラブ株式会社）に、冠スポンサーとして協賛いたします",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "参加費：事前決済 6,000円／当日決済 7,000円",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "参加費：事前決済 7,000円",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "参加費：2,000円",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "1000万円",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "参加費：会場参加22万円▶︎超早割11万円（2/20まで）",
+    "url": "https://prtimes.jp/main/html/rd/p/000000287.000037540.html",
+    "pass": 3
+   },
+   {
+    "quote": "オンライン参加11万円▶︎超早割5万円",
+    "url": "https://prtimes.jp/main/html/rd/p/000000287.000037540.html",
+    "pass": 3
+   },
+   {
+    "quote": "資本金及び資本準備金の合計額：3億1,348万円",
+    "url": "https://prtimes.jp/main/html/rd/p/000000287.000037540.html",
+    "pass": 3
+   },
+   {
+    "quote": "3億1348万円",
+    "url": "https://prtimes.jp/main/html/rd/p/000000287.000037540.html",
+    "pass": 3
+   },
+   {
+    "quote": "参加費：会場参加22万円▶︎スーパー早割15万円（5/31まで）",
+    "url": "https://asteedasalon.commmune.com/view/event/11166",
+    "pass": 3
+   },
+   {
+    "quote": "オンライン参加11万円▶︎スーパー早割7万円（5/31まで）",
+    "url": "https://asteedasalon.commmune.com/view/event/11166",
+    "pass": 3
+   }
+  ],
+  "項目8_導入後の変化": [
+   {
+    "quote": "〜 ビッグテック・スタートアップとの出資・提携・買収の最適解 〜",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "直近までみずほフィナンシャルグループ兼みずほ銀行エグゼクティブアドバイザーとして実績をおさめた",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "国内最大級の福利厚生サービス「ベネフィット・ステーション」の会員数を1,000万人超にまで拡大させた実績を持つ",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "前々職では、360度画像を使ったインタラクティブなバナー広告「360度バナー広告」をオープンイノベーションにて開発し、複写機メーカーを広告事業への参入を実現させた実績を持つ",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "経営企画部門では、グループ会社再編、資本政策、経営計画、新規事業や提携事業に携わる",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "経営コンサルタントとして1000社以上の支援実績がある他、「中小企業診断士&行政書士Youtuberマキノヤ先生」として、政府の中小企業支援策、補助金情報をYouTubeで配信",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "センシング関連企業との資本業務提携と、民間企業や行政機関のIoTDXなどデータ事業の開発実装に従事",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "2023年、投資・提携・M&Aを行うインキュベーション推進室を立ち上げ、室長に就任",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "年間200件以上の登壇実績があり、そのうち約50本は省庁との連携によるものです",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "KDDI∞LaboとCVCに初期から携わり、Google AI Futures Fundとの協調プログラムを手がけるKDDIの舘林俊平氏と、シンガポールのデータ企業の買収・統合など、M&AからPMIまでを自ら率いてきたユーザベース代表の稲垣裕介氏が、出資・提携・買収の使い分けから見切りの判断まで、アライアンスの最適解を語る",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社FINCHI（フィンチ、本社：東京都新宿区、代表取締役：井上健）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCなどを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」を運営しています",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "FINCHI（フィンチ）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォームです",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社FINCHIは、「ファイナンスを進化のはじまりに」をビジョンに掲げ、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」の開発・運営をしています",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社FINCHI（フィンチ、本社：東京都新宿区、代表取締役：井上健）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCなどを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」を運営しています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "FINCHI（フィンチ）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォームです",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社FINCHIは、「ファイナンスを進化のはじまりに」をビジョンに掲げ、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」の開発・運営をしています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   }
+  ],
+  "項目9_決め方": [
+   {
+    "quote": "資金提供者には審査制を採用し、資金需要者は動画やテキストで事業の魅力や経営者の想いを発信できるほか、資金調達とM&Aの両方を一つの環境で確認・検討できる仕組みを提供しています",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "・総務省ICTスタートアップリーグ 審査委員",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "国内最大規模、審査通過済み7,000人の決裁者マッチングプラットフォーム運営",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "経営者・経営幹部・CXOを対象とした招待制です",
+    "url": "https://satellite.ryukyuasteeda.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "経営者・経営幹部・CXOの方を対象とした招待制です",
+    "url": "https://satellite.ryukyuasteeda.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社FINCHI（フィンチ、本社：東京都新宿区、代表取締役：井上健）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCなどを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」を運営しています",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "FINCHI（フィンチ）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォームです",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社FINCHIは、「ファイナンスを進化のはじまりに」をビジョンに掲げ、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」の開発・運営をしています",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社FINCHI（フィンチ、本社：東京都新宿区、代表取締役：井上健）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCなどを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」を運営しています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "FINCHI（フィンチ）は、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォームです",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社FINCHIは、「ファイナンスを進化のはじまりに」をビジョンに掲げ、資金調達／出資・資本業務提携・M&Aを検討するスタートアップ・成長企業と、出資・協業・買収を検討する事業会社・CVCを直接つなぐ、完全審査制のファイナンスプラットフォーム「FINCHI」の開発・運営をしています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "他にサイトビジット社外監査役、経済産業省 先進的IoTプロジェクト選考会議 審査委員・支援機関代表等を歴任",
+    "url": "https://www.startuplist.jp/alliance_posts/101",
+    "pass": 3
+   },
+   {
+    "quote": "ホロラボ社外監査役、東京都 政策目的随意契約認定審査会 外部審査委員、青山学院大学「アントレプレナーシップ概論」非常勤教師、グローバルビジネス研究所プロジェクト研究員",
+    "url": "https://www.startuplist.jp/alliance_posts/101",
+    "pass": 3
+   },
+   {
+    "quote": "起業家は厳しい審査を通過した優良な投資家（ベンチャーキャピタル）を調べることができます",
+    "url": "https://www.startuplist.jp/alliance_posts/101",
+    "pass": 3
+   },
+   {
+    "quote": "起業家は無料登録するだけで厳正な審査を通過した800名以上の投資家からコンタクトオファーを受けることができ、マッチングすることが可能です",
+    "url": "https://www.startuplist.jp/alliance_posts/101",
+    "pass": 3
+   },
+   {
+    "quote": "審査基準が甘く、怪しい投資家がいる場合があります",
+    "url": "https://www.startuplist.jp/alliance_posts/101",
+    "pass": 3
+   },
+   {
+    "quote": "審査基準が厳しく、信頼度の高いマッチングサイトを利用する",
+    "url": "https://www.startuplist.jp/alliance_posts/101",
+    "pass": 3
+   },
+   {
+    "quote": "彼らはマッチングサイトの審査基準の甘さや情報の非対称性、",
+    "url": "https://www.startuplist.jp/alliance_posts/101",
+    "pass": 3
+   },
+   {
+    "quote": "マッチングサイトを通さない『密室のやり取り』は極力避け、審査機能のあるプラットフォームを利用することが最大のリスクヘッジです",
+    "url": "https://www.startuplist.jp/alliance_posts/101",
+    "pass": 3
+   },
+   {
+    "quote": "ビジネスコンテストやピッチに登壇者・審査員として参加している方も多いです",
+    "url": "https://www.startuplist.jp/alliance_posts/101",
+    "pass": 3
+   },
+   {
+    "quote": "アスティーダエグゼクティブサロン2024参加申込フォーム",
+    "url": "https://prtimes.jp/main/html/rd/p/000000287.000037540.html",
+    "pass": 3
+   },
+   {
+    "quote": "👉 アスティーダエグゼクティブサロン in沖縄参加申込みフォーム",
+    "url": "https://note.com/shusakuhayakawa/n/nf3e7f078afa1",
+    "pass": 3
+   }
+  ],
+  "項目B_参加の形": [
+   {
+    "quote": "アスティーダエグゼクティブサロン2026 in 沖縄コンベンションセンター",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "【登壇者発表】宜野湾市役所 市長・佐喜眞 淳氏の登壇が決定しました",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "【登壇者発表】ソニー・ミュージックアーティスツ 所属 ピン芸人・小仲くん氏の登壇が決定しました",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "【登壇者発表】シンバホールディングス株式会社 代表取締役会長CEO・安里 繁信氏の登壇が決定しました",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "【登壇者発表】株式会社XLOCAL 代表取締役・坂本 大典氏の登壇が決定しました",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "【登壇者発表】有限会社インターリンクス 代表取締役・島田 大介氏の登壇が決定しました",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "登壇者唯一の「プロ芸人」が2日目の夜を最高潮に盛り上げます！",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "エグゼクティブサロン 前夜祭（FISH TAIL@宜野湾マリーナ）",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "いきなり！ネットワーキング大集合（会場A）",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "セッション：60セッション以上/登壇150名以上（予定）",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "・大手企業の幹部・新規事業担当者（登壇者・参加者が繋がりたい事業会社他）",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "2018年、日本初「トークンエコノミー」のセッションを慶應大・日吉キャンパスにて開催",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "毎夏開催されるアジア最大のブロックチェーンイベント「WebX」にて初回から『最先端技術と未来の決済』のセッションを継続開催している",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "また、三井住友海上キャピタルのパートナーを兼務し、投資開発、ビジネスマッチング、オープンイノベーションを活用した投資先のバリューアップにも取り組む",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "銀行と経営者、双方の視点からこの問いを語り合うオープニングセッションです",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "全セッションをLIVE配信×地域経営者との懇親会",
+    "url": "https://satellite.ryukyuasteeda.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "沖縄メイン会場Aの全セッションを、3日間フルであなたの街へLIVE配信",
+    "url": "https://satellite.ryukyuasteeda.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "そしてセッションの後は、地域の経営者とのリアルな懇親会",
+    "url": "https://satellite.ryukyuasteeda.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "あなたの街で開催する、もうひとつの「エグゼクティブサロン」です",
+    "url": "https://satellite.ryukyuasteeda.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "沖縄メイン会場Aの全セッションをリアルタイム配信",
+    "url": "https://satellite.ryukyuasteeda.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "大型スクリーンで沖縄メイン会場Aの全セッションを3日間リアルタイム配信",
+    "url": "https://satellite.ryukyuasteeda.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "セッションの合間も、懇親会も、1日を通して交流できます",
+    "url": "https://satellite.ryukyuasteeda.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "沖縄メイン会場AのセッションをLIVE配信",
+    "url": "https://satellite.ryukyuasteeda.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お好きなタイミングで、ご興味のあるセッションだけのご参加も可能です",
+    "url": "https://satellite.ryukyuasteeda.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "全日程のLIVE配信／地域限定セッション／懇親会3回 込み",
+    "url": "https://satellite.ryukyuasteeda.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "希望日のLIVE配信／地域限定セッション／懇親会 込み",
+    "url": "https://satellite.ryukyuasteeda.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ご興味のあるセッションだけのご参加も可能です",
+    "url": "https://satellite.ryukyuasteeda.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お知らせ – アスティーダエグゼクティブサロン2026",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/news/",
+    "pass": 3
+   },
+   {
+    "quote": "【登壇者発表】宜野湾市役所 市長・佐喜眞 淳氏の登壇が決定しました",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/news/",
+    "pass": 3
+   },
+   {
+    "quote": "【登壇者発表】ソニー・ミュージックアーティスツ 所属 ピン芸人・小仲くん氏の登壇が決定しました",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/news/",
+    "pass": 3
+   },
+   {
+    "quote": "【登壇者発表】シンバホールディングス株式会社 代表取締役会長CEO・安里 繁信氏の登壇が決定しました",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/news/",
+    "pass": 3
+   },
+   {
+    "quote": "【登壇者発表】株式会社XLOCAL 代表取締役・坂本 大典氏の登壇が決定しました",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/news/",
+    "pass": 3
+   },
+   {
+    "quote": "【登壇者発表】有限会社インターリンクス 代表取締役・島田 大介氏の登壇が決定しました",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/news/",
+    "pass": 3
+   },
+   {
+    "quote": "【登壇者発表】AthReebo株式会社 代表取締役・金沢 景敏氏の登壇が決定しました",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/news/",
+    "pass": 3
+   },
+   {
+    "quote": "【登壇者発表】一般社団法人企業Xふるさと推進機構 理事長・吉川 浩民氏の登壇が決定しました",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/news/",
+    "pass": 3
+   },
+   {
+    "quote": "【登壇者発表】日本政策学校 学長、JD Ventures 代表取締役・金野 索一氏の登壇が決定しました",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/news/",
+    "pass": 3
+   },
+   {
+    "quote": "【登壇者発表】イノベーターズ・プラットフォーム協会/三井住友海上/三井住友海上キャピタル シニアフェロー / パートナー / 代表理事・藤田 健司氏の登壇が決定しました",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/news/",
+    "pass": 3
+   },
+   {
+    "quote": "【登壇者発表】税理士法人琉球会計 代表社員・松茂良 昇氏の登壇が決定しました",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/news/",
+    "pass": 3
+   },
+   {
+    "quote": "【登壇者発表】一般社団法人企業Xふるさと推進機構 理事長・吉川 浩民氏の登壇が決定しました – アスティーダエグゼクティブサロン2026",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/2026/11/24/%E3%80%90%E7%99%BB%E5%A3%87%E8%80%85%E7%99%BA%E8%A1%A8%E3%80%91%E4%B8%80%E8%88%AC%E7%A4%BE%E5%9B%A3%E6%B3%95%E4%BA%BA%E4%BC%81%E6%A5%ADx%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E6%8E%A8%E9%80%B2%E6%A9%9F/",
+    "pass": 3
+   },
+   {
+    "quote": "▼アスティーダエグゼクティブサロン2026 in 沖縄",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/2026/11/24/%E3%80%90%E7%99%BB%E5%A3%87%E8%80%85%E7%99%BA%E8%A1%A8%E3%80%91%E4%B8%80%E8%88%AC%E7%A4%BE%E5%9B%A3%E6%B3%95%E4%BA%BA%E4%BC%81%E6%A5%ADx%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E6%8E%A8%E9%80%B2%E6%A9%9F/",
+    "pass": 3
+   },
+   {
+    "quote": "セッション：30セッション以上／登壇100名以上（予定）",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/2026/11/24/%E3%80%90%E7%99%BB%E5%A3%87%E8%80%85%E7%99%BA%E8%A1%A8%E3%80%91%E4%B8%80%E8%88%AC%E7%A4%BE%E5%9B%A3%E6%B3%95%E4%BA%BA%E4%BC%81%E6%A5%ADx%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E6%8E%A8%E9%80%B2%E6%A9%9F/",
+    "pass": 3
+   },
+   {
+    "quote": "アスティーダエグゼクティブサロン2026 in 野沢温泉村 | ASTEEDA SALON COMMUNITY",
+    "url": "https://asteedasalon.commmune.com/view/event/25419",
+    "pass": 3
+   },
+   {
+    "quote": "アスティーダエグゼクティブサロン2026 in 野沢温泉村",
+    "url": "https://asteedasalon.commmune.com/view/event/25419",
+    "pass": 3
+   },
+   {
+    "quote": "この度、伝説のビジネスサミット【アスティーダエグゼクティブサロン】を何と！人口約3,000人の村・野沢温泉村で開催します！",
+    "url": "https://asteedasalon.commmune.com/view/event/25419",
+    "pass": 3
+   },
+   {
+    "quote": "⭐️大手企業の幹部・新規事業担当者(登壇者・参加者が繋がりたい事業会社他)",
+    "url": "https://asteedasalon.commmune.com/view/event/25419",
+    "pass": 3
+   },
+   {
+    "quote": "資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アスティーダエグゼクティブサロン2026」に冠協賛 | FINCHI",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "セッション名：上場か、売却か",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "資金調達・IPO・M&Aをこれから考える経営者が、自社の次の一手を考えるヒントを持ち帰れるセッションです",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年は沖縄コンベンションセンターを会場に、60を超えるセッションと150名以上の登壇者を予定しており、定員2,000名の規模で開催されます",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "pass": 3
+   },
+   {
+    "quote": "資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アスティーダエグゼクティブサロン2026」に冠協賛 | 株式会社FINCHIのプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アス��ティーダエグゼクティブサロン2026」に冠協賛",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "60超のセッションに150名以上が登壇予定",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "セッション名：上場か、売却か",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "資金調達・IPO・M&Aをこれから考える経営者が、自社の次の一手を考えるヒントを持ち帰れるセッションです",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "2026年は沖縄コンベンションセンターを会場に、60を超えるセッションと150名以上の登壇者を予定しており、定員2,000名の規模で開催されます",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "pass": 3
+   },
+   {
+    "quote": "ビジネスコンテストやピッチに登壇者・審査員として参加している方も多いです",
+    "url": "https://www.startuplist.jp/alliance_posts/101",
+    "pass": 3
+   },
+   {
+    "quote": "【アスティーダエグゼクティブサロン2024の開催決定】沖縄で開催されるビジネスリーダーのための“明⽇への希望”となる交流と学びの祭典",
+    "url": "https://prtimes.jp/main/html/rd/p/000000287.000037540.html",
+    "pass": 3
+   },
+   {
+    "quote": "2024年1月26日（金）、琉球アスティーダスポーツクラブ株式会社は、2024年12月に沖縄で「アスティーダエグゼクティブサロン2024」を開催することを発表しました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000287.000037540.html",
+    "pass": 3
+   },
+   {
+    "quote": "本イベントでは、最先端のテクノロジーと過去の英知を組み合わせたセッションが30以上用意され、登壇者は100名を超える予定です",
+    "url": "https://prtimes.jp/main/html/rd/p/000000287.000037540.html",
+    "pass": 3
+   },
+   {
+    "quote": "これは、業界の垣根を超えたネットワーキングの機会として、参加者にとって貴重な体験となるでしょう",
+    "url": "https://prtimes.jp/main/html/rd/p/000000287.000037540.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "【 登壇 者発表】一般社団法人企業Xふるさと推進機構 理事長 ... — 【 登壇 者発表】一般社団法人企業Xふるさと推進機構 理事長 ... 琉球アスティーダ https://ryukyuasteeda.jp > 2026/11/24 > 【登壇者発表】...",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/2026/11/24/%E3%80%90%E7%99%BB%E5%A3%87%E8%80%85%E7%99%BA%E8%A1%A8%E3%80%91%E4%B8%80%E8%88%AC%E7%A4%BE%E5%9B%A3%E6%B3%95%E4%BA%BA%E4%BC%81%E6%A5%ADx%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E6%8E%A8%E9%80%B2%E6%A9%9F/",
+    "pass": 3
+   },
+   {
+    "quote": "【 登壇 者発表】株式会社カスタメディア CEO・浦坂 周氏の ... — 【 登壇 者発表】株式会社カスタメディア CEO・浦坂 周氏の ... 琉球アスティーダ https://ryukyuasteeda.jp > 2026/11/10 > 【登壇者発表】...",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/2026/11/10/%E3%80%90%E7%99%BB%E5%A3%87%E8%80%85%E7%99%BA%E8%A1%A8%E3%80%91%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2-ceo%E3%83%BB%E6%B5%A6%E5%9D%82/",
+    "pass": 3
+   }
+  ],
+  "項目6_聞いてくること": [
+   {
+    "quote": "上記の起業家・経営層を中心に一定の参加条件を満たした企業をご招待し、会場600社限定で開催",
+    "url": "https://asteedasalon.commmune.com/view/event/25419",
+    "pass": 3
+   }
+  ],
+  "項目5_選ばれない理由": [
+   {
+    "quote": "ビジネスコンテストやピッチに登壇者・審査員として参加している方も多いです",
+    "url": "https://www.startuplist.jp/alliance_posts/101",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【 登壇者 紹介 第1弾】はじまりは、僕自身から。｜早川周作 【 登壇者 紹介 第1弾】はじまりは、僕自身から。｜早川周作 note https://note.com > ... > その他人物インタビュー",
+    "url": "https://note.com/shusakuhayakawa/n/ne41693e6edad",
+    "pass": 3
+   },
+   {
+    "quote": "アスティーダ エグゼクティブサロン 沖縄 登壇者 紹介 第2弾 - note アスティーダ エグゼクティブサロン 沖縄 登壇者 紹介 第2弾 - note note https://note.com > ... > その他人物インタビュー",
+    "url": "https://note.com/shusakuhayakawa/n/nf3e7f078afa1",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【登壇者紹介 第1弾】はじまりは、僕自身から。｜早川周作 ｜ 琉球アスティーダ代表",
+    "url": "https://note.com/shusakuhayakawa/n/ne41693e6edad",
+    "pass": 3
+   },
+   {
+    "quote": "【登壇者紹介 第1弾】はじまりは、僕自身から。",
+    "url": "https://note.com/shusakuhayakawa/n/ne41693e6edad",
+    "pass": 3
+   },
+   {
+    "quote": "早川 周作（Shusaku Hayakawa）",
+    "url": "https://note.com/shusakuhayakawa/n/ne41693e6edad",
+    "pass": 3
+   },
+   {
+    "quote": "琉球アスティーダスポーツクラブ株式会社 代表取締役会長兼社長",
+    "url": "https://note.com/shusakuhayakawa/n/ne41693e6edad",
+    "pass": 3
+   },
+   {
+    "quote": "僕の人生、決して順風満帆じゃなかったんです。",
+    "url": "https://note.com/shusakuhayakawa/n/ne41693e6edad",
+    "pass": 3
+   },
+   {
+    "quote": "19歳、父親の会社が倒産して蒸発。家も家財道具も失い、新聞配達で学費を稼ぎながら明治大学に進学。",
+    "url": "https://note.com/shusakuhayakawa/n/ne41693e6edad",
+    "pass": 3
+   },
+   {
+    "quote": "そこからベンチャー起業、国政選挙への挑戦、沖縄での再スタート——まさに“泥水をすするような日々”でした。",
+    "url": "https://note.com/shusakuhayakawa/n/ne41693e6edad",
+    "pass": 3
+   },
+   {
+    "quote": "でもね、そのすべての経験が今の僕を作っています。",
+    "url": "https://note.com/shusakuhayakawa/n/ne41693e6edad",
+    "pass": 3
+   },
+   {
+    "quote": "アスティーダエグゼクティブサロン沖縄 登壇者紹介 第2弾｜早川周作 ｜ 琉球アスティーダ代表",
+    "url": "https://note.com/shusakuhayakawa/n/nf3e7f078afa1",
+    "pass": 3
+   },
+   {
+    "quote": "アスティーダエグゼクティブサロン沖縄 登壇者紹介 第2弾",
+    "url": "https://note.com/shusakuhayakawa/n/nf3e7f078afa1",
+    "pass": 3
+   },
+   {
+    "quote": "── 株式会社ロッテホールディングス 代表取締役社長CEO 玉塚元一氏",
+    "url": "https://note.com/shusakuhayakawa/n/nf3e7f078afa1",
+    "pass": 3
+   },
+   {
+    "quote": "2025年12月4日〜6日、沖縄・宜野湾コンベンションセンターにて開催される 「アスティーダエグゼクティブサロン in 沖縄」。",
+    "url": "https://note.com/shusakuhayakawa/n/nf3e7f078afa1",
+    "pass": 3
+   },
+   {
+    "quote": "今年のテーマは 「ゲームチェンジャー ～革新と共創～」。",
+    "url": "https://note.com/shusakuhayakawa/n/nf3e7f078afa1",
+    "pass": 3
+   },
+   {
+    "quote": "日本全国、そして世界で挑戦を続ける経営者・リーダーが一堂に会し、",
+    "url": "https://note.com/shusakuhayakawa/n/nf3e7f078afa1",
+    "pass": 3
+   },
+   {
+    "quote": "「地方創生×スポーツビジネス」を軸に、イノベーション・経営戦略・未来の社会構想を語り合う——。",
+    "url": "https://note.com/shusakuhayakawa/n/nf3e7f078afa1",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "#アスティーダ エグゼクティブサロン #沖縄 # 登壇者 紹介 | 早川 ... #アスティーダ エグゼクティブサロン #沖縄 # 登壇者 紹介 | 早川 ... LinkedIn https://jp.linkedin.com > posts > 周作-早川-1090281b8_...",
+    "url": "https://jp.linkedin.com/posts/%E5%91%A8%E4%BD%9C-%E6%97%A9%E5%B7%9D-1090281b8_%E3%82%A2%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%83%80%E3%82%A8%E3%82%B0%E3%82%BC%E3%82%AF%E3%83%86%E3%82%A3%E3%83%96%E3%82%B5%E3%83%AD%E3%83%B3-%E6%B2%96%E7%B8%84-%E7%99%BB%E5%A3%87%E8%80%85%E7%B4%B9%E4%BB%8B-activity-7523017594656735232-1HSm",
+    "pass": 3
+   }
+  ]
+ },
+ "figures": {
+  "人数": [
+   {
+    "value": "1000",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "quote": "1000名の経営者が熱狂！"
+   },
+   {
+    "value": "150",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "quote": "セッション：60セッション以上/登壇150名以上（予定）"
+   },
+   {
+    "value": "2,000",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "quote": "定員：会場 2,000名 限定"
+   },
+   {
+    "value": "1",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "quote": "プロダクト開発の内製化を推し進め、2018年の1人から現在は100名規模へ組織を拡大"
+   },
+   {
+    "value": "100",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "quote": "プロダクト開発の内製化を推し進め、2018年の1人から現在は100名規模へ組織を拡大"
+   },
+   {
+    "value": "300",
+    "url": "https://satellite.ryukyuasteeda.jp/",
+    "quote": "各会場 300名限定"
+   },
+   {
+    "value": "100",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/2026/11/24/%E3%80%90%E7%99%BB%E5%A3%87%E8%80%85%E7%99%BA%E8%A1%A8%E3%80%91%E4%B8%80%E8%88%AC%E7%A4%BE%E5%9B%A3%E6%B3%95%E4%BA%BA%E4%BC%81%E6%A5%ADx%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E6%8E%A8%E9%80%B2%E6%A9%9F/",
+    "quote": "セッション：30セッション以上／登壇100名以上（予定）"
+   },
+   {
+    "value": "3",
+    "url": "https://asteedasalon.commmune.com/view/event/25419",
+    "quote": "【 📣 アスティーダサロン会員様 1社3名まで無料ご招待‼️ 】"
+   },
+   {
+    "value": "2,000",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "quote": "資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アスティーダエグゼクティブサロン2026」に冠協賛 | FINCHI"
+   },
+   {
+    "value": "150",
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "quote": "2026年は沖縄コンベンションセンターを会場に、60を超えるセッションと150名以上の登壇者を予定しており、定員2,000名の規模で開催されます"
+   },
+   {
+    "value": "2,000",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "quote": "資金調達・M&Aのダイレクトマッチング『FINCHI』、経営者を中心に最大2,000名が集う「アスティーダエグゼクティブサロン2026」に冠協賛 | 株式会社FINCHIのプレスリリース"
+   },
+   {
+    "value": "150",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "quote": "60超のセッションに150名以上が登壇予定"
+   },
+   {
+    "value": "800",
+    "url": "https://www.startuplist.jp/alliance_posts/101",
+    "quote": "起業家は無料登録するだけで厳正な審査を通過した800名以上の投資家からコンタクトオファーを受けることができ、マッチングすることが可能です"
+   },
+   {
+    "value": "3700",
+    "url": "https://www.startuplist.jp/alliance_posts/101",
+    "quote": "現在、登録済のベンチャー企業は8,500社以上、投資家数は3700名以上"
+   },
+   {
+    "value": "100",
+    "url": "https://prtimes.jp/main/html/rd/p/000000287.000037540.html",
+    "quote": "本イベントでは、最先端のテクノロジーと過去の英知を組み合わせたセッションが30以上用意され、登壇者は100名を超える予定です"
+   },
+   {
+    "value": "1,200",
+    "url": "https://prtimes.jp/main/html/rd/p/000000287.000037540.html",
+    "quote": "参加者数：会場1,200名限定・オンライン500社限定"
+   },
+   {
+    "value": "1,200",
+    "url": "https://asteedasalon.commmune.com/view/event/11166",
+    "quote": "参加者数：会場1,200名限定・オンライン500社限定"
+   },
+   {
+    "value": "100",
+    "url": "https://asteedasalon.commmune.com/view/event/11166",
+    "quote": "セッション 全30セッション以上/登壇100名以上"
+   },
+   {
+    "value": "2",
+    "url": "https://note.com/shusakuhayakawa/n/ne41693e6edad",
+    "quote": "次回は、僕が本気でリスペクトしている、激アツな2人目の登壇者をご紹介します！"
+   }
+  ],
+  "金額_万円": [
+   {
+    "value": "1,250",
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "quote": "アスリート応援プロジェクト「AthTAG」や「AthTAG GENKIDAMA AWARD」を運営し、2025年度は総額1,250万円の活動応援費を世界に挑むアスリートへ届けている"
+   },
+   {
+    "value": "20",
+    "url": "https://asteedasalon.commmune.com/view/event/25419",
+    "quote": "⭐️一般ご参加者様：定価20万円 → 【5月後半限定早期割】25％OFF／150,000円（税別）"
+   },
+   {
+    "value": "1000",
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "quote": "1000万円"
+   },
+   {
+    "value": "22",
+    "url": "https://prtimes.jp/main/html/rd/p/000000287.000037540.html",
+    "quote": "参加費：会場参加22万円▶︎超早割11万円（2/20まで）"
+   },
+   {
+    "value": "11",
+    "url": "https://prtimes.jp/main/html/rd/p/000000287.000037540.html",
+    "quote": "参加費：会場参加22万円▶︎超早割11万円（2/20まで）"
+   },
+   {
+    "value": "5",
+    "url": "https://prtimes.jp/main/html/rd/p/000000287.000037540.html",
+    "quote": "オンライン参加11万円▶︎超早割5万円"
+   },
+   {
+    "value": "1,348",
+    "url": "https://prtimes.jp/main/html/rd/p/000000287.000037540.html",
+    "quote": "資本金及び資本準備金の合計額：3億1,348万円"
+   },
+   {
+    "value": "1348",
+    "url": "https://prtimes.jp/main/html/rd/p/000000287.000037540.html",
+    "quote": "3億1348万円"
+   },
+   {
+    "value": "22",
+    "url": "https://asteedasalon.commmune.com/view/event/11166",
+    "quote": "参加費：会場参加22万円▶︎スーパー早割15万円（5/31まで）"
+   },
+   {
+    "value": "15",
+    "url": "https://asteedasalon.commmune.com/view/event/11166",
+    "quote": "参加費：会場参加22万円▶︎スーパー早割15万円（5/31まで）"
+   },
+   {
+    "value": "11",
+    "url": "https://asteedasalon.commmune.com/view/event/11166",
+    "quote": "オンライン参加11万円▶︎スーパー早割7万円（5/31まで）"
+   },
+   {
+    "value": "7",
+    "url": "https://asteedasalon.commmune.com/view/event/11166",
+    "quote": "オンライン参加11万円▶︎スーパー早割7万円（5/31まで）"
+   }
+  ]
+ },
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://satellite.ryukyuasteeda.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/news/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.ryukyuasteeda.jp/salon/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ryukyuasteeda.jp/asteedafes2026-okinawa/2026/11/24/%E3%80%90%E7%99%BB%E5%A3%87%E8%80%85%E7%99%BA%E8%A1%A8%E3%80%91%E4%B8%80%E8%88%AC%E7%A4%BE%E5%9B%A3%E6%B3%95%E4%BA%BA%E4%BC%81%E6%A5%ADx%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E6%8E%A8%E9%80%B2%E6%A9%9F/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://asteedasalon.commmune.com/view/event/25419",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://finchi.co.jp/news/event-asteeda2026/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/GeorgeTeruya/status/2125145688883511501",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61584910077754/mentions/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.businessinsider.jp/article/2511-asteeda-executivesalon-okinawa-tabletennins/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/p/%E3%82%A2%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%83%80%E3%82%A8%E3%82%B0%E3%82%BC%E3%82%AF%E3%83%86%E3%82%A3%E3%83%96%E3%82%B5%E3%83%AD%E3%83%B3-61584910077754/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mix-matsue.jp/events/asteeda-executive-salon-2026-in-okinawa/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://luma.com/asteedafesokinawa2026",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/yumehayakawa/status/2084240547435458844",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finchi.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://apps.apple.com/jp/app/finchi-for-%E8%B3%87%E9%87%91%E6%8F%90%E4%BE%9B%E8%80%85/id6746834430",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finchi.co.jp/media/finchi-overview-how-it-works/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://univasec.com/matching",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.startuplist.jp/alliance_posts/101",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/shusakuhayakawa/posts/%E3%81%84%E3%82%88%E3%81%84%E3%82%88%E3%82%A2%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%83%80%E3%82%A8%E3%82%B0%E3%82%BC%E3%82%AF%E3%83%86%E3%82%A3%E3%83%96%E3%82%B5%E3%83%AD%E3%83%B3%E3%81%BE%E3%81%A7%EF%BC%93%E9%80%B1%E9%96%93%E3%81%94%E5%8F%82%E5%8A%A0%E4%BC%81%E6%A5%AD%E6%A7%98%E3%81%8C%E6%80%A5%E6%BF%80%E3%81%AB%E5%A2%97%E3%81%88%E7%B6%9A%E3%81%91%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99%E5%A4%A7%E5%B0%8F%E5%95%8F%E3%82%8F%E3%81%9A40%E7%A8%8B%E3%81%AE%E3%83%91%E3%83%8D%E3%83%AB%E3%83%87%E3%82%A3%E3%82%B9%E3%82%AB%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%84%E5%8B%89%E5%BC%B7%E4%BC%9A%E5%AE%9F%E8%B7%B5%E3%81%AE%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E3%81%9F%E3%81%8F/9316357651707861/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://asteedasalon.commmune.com/view/event/19539",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000287.000037540.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rashisa123.com/193/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://okinawa-ric.jp/news/info/71121.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.beingcorp.co.jp/corporate/announce/news/20261026/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://asteedasalon.commmune.com/view/event/11166",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://izan.co.jp/asteeda-executive-salon-2026/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/waki/status/2126478137152442818/photo/1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AsteedaExecutiveSalon/posts/122197481192842599/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/shusakuhayakawa/n/ne41693e6edad",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/shusakuhayakawa/n/nf3e7f078afa1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/posts/%E5%91%A8%E4%BD%9C-%E6%97%A9%E5%B7%9D-1090281b8_%E3%82%A2%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%83%80%E3%82%A8%E3%82%B0%E3%82%BC%E3%82%AF%E3%83%86%E3%82%A3%E3%83%96%E3%82%B5%E3%83%AD%E3%83%B3-%E6%B2%96%E7%B8%84-%E7%99%BB%E5%A3%87%E8%80%85%E7%B4%B9%E4%BB%8B-activity-7523017594656735232-1HSm",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/shusakuhayakawa/n/ne41693e6edad",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "site:ryukyuasteeda.jp ASTEEDA Executive Salon 2026 登壇 参加",
+   "results": [
+    "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "https://satellite.ryukyuasteeda.jp/",
+    "https://ryukyuasteeda.jp/asteedafes2026-okinawa/news/",
+    "https://partners.ryukyuasteeda.jp/salon/",
+    "https://ryukyuasteeda.jp/asteedafes2026-okinawa/2026/11/24/%E3%80%90%E7%99%BB%E5%A3%87%E8%80%85%E7%99%BA%E8%A1%A8%E3%80%91%E4%B8%80%E8%88%AC%E7%A4%BE%E5%9B%A3%E6%B3%95%E4%BA%BA%E4%BC%81%E6%A5%ADx%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E6%8E%A8%E9%80%B2%E6%A9%9F/",
+    "https://ryukyuasteeda.jp/asteedafes2026-okinawa/2026/11/10/%E3%80%90%E7%99%BB%E5%A3%87%E8%80%85%E7%99%BA%E8%A1%A8%E3%80%91%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2-ceo%E3%83%BB%E6%B5%A6%E5%9D%82/",
+    "https://ryukyuasteeda.jp/asteedafes2026-okinawa/2026/11/19/%E3%80%90%E7%99%BB%E5%A3%87%E8%80%85%E7%99%BA%E8%A1%A8%E3%80%91%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEsarah-%E4%BB%A3%E8%A1%A8%E5%8F%96%E7%B7%A0%E5%BD%B9ceo%E3%83%BB%E9%AB%99%E6%A9%8B-%E6%B4%8B%E5%A4%AA/",
+    "https://ryukyuasteeda.jp/asteedafes2026-okinawa/2026/11/24/%E3%80%90%E7%99%BB%E5%A3%87%E8%80%85%E7%99%BA%E8%A1%A8%E3%80%91athreebo%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E4%BB%A3%E8%A1%A8%E5%8F%96%E7%B7%A0%E5%BD%B9%E3%83%BB%E9%87%91%E6%B2%A2-%E6%99%AF%E6%95%8F/",
+    "https://ryukyuasteeda.jp/asteedafes2026-okinawa/2026/11/19/%E3%80%90%E7%99%BB%E5%A3%87%E8%80%85%E7%99%BA%E8%A1%A8%E3%80%91%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEcs%E3%82%B3%E3%83%BC%E3%83%9D%E3%83%AC%E3%82%A4%E3%82%B7%E3%83%A7%E3%83%B3-%E4%BB%A3%E8%A1%A8/",
+    "https://ryukyuasteeda.jp/asteedafes2026-okinawa/news/page/2/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "琉球アスティーダ エグゼクティブサロン 参加費 会費 推薦制 定員",
+   "results": [
+    "https://partners.ryukyuasteeda.jp/salon/",
+    "https://www.instagram.com/p/DZv0D8ogVA2/",
+    "https://asteedasalon.commmune.com/view/event/25419",
+    "https://finchi.co.jp/news/event-asteeda2026/",
+    "https://x.com/GeorgeTeruya/status/2125145688883511501",
+    "https://www.facebook.com/61584910077754/mentions/",
+    "https://www.businessinsider.jp/article/2511-asteeda-executivesalon-okinawa-tabletennins/",
+    "https://prtimes.jp/main/html/rd/p/000000124.000144252.html",
+    "https://va.apollon.nta.co.jp/salonokinawa2026/",
+    "https://ryukyuasteeda.jp/asteedafes2025-okinawa/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ASTEEDA Executive Salon 沖縄 経営者 マッチング 実績",
+   "results": [
+    "https://partners.ryukyuasteeda.jp/salon/",
+    "https://finchi.co.jp/news/event-asteeda2026/",
+    "https://www.youtube.com/shorts/_NSc79-R-a8",
+    "https://www.facebook.com/p/%E3%82%A2%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%83%80%E3%82%A8%E3%82%B0%E3%82%BC%E3%82%AF%E3%83%86%E3%82%A3%E3%83%96%E3%82%B5%E3%83%AD%E3%83%B3-61584910077754/",
+    "https://mix-matsue.jp/events/asteeda-executive-salon-2026-in-okinawa/",
+    "https://www.instagram.com/reel/DgOcuJHSy8E/",
+    "https://luma.com/asteedafesokinawa2026",
+    "https://x.com/yumehayakawa/status/2084240547435458844",
+    "https://www.youtube.com/shorts/kpA5lkCKZWU",
+    "https://satellite.ryukyuasteeda.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "FINCHI 資金調達 マッチング 経営者 利用 仕組み",
+   "results": [
+    "https://finchi.co.jp/",
+    "https://apps.apple.com/jp/app/finchi-for-%E8%B3%87%E9%87%91%E6%8F%90%E4%BE%9B%E8%80%85/id6746834430",
+    "https://prtimes.jp/main/html/rd/p/000000009.000183852.html",
+    "https://finchi.co.jp/media/finchi-overview-how-it-works/",
+    "https://univasec.com/matching",
+    "https://www.startuplist.jp/alliance_posts/101",
+    "https://www.jiji.com/jc/article?k=000000009.000183852&g=prt",
+    "https://stea.jp/archives/2638",
+    "https://compalyze.co.jp/company/5011101110153",
+    "https://prtimes.jp/main/html/rd/p/000000006.000183852.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "沖縄 経営者 サロン 交流会 会費 参加",
+   "results": [
+    "https://partners.ryukyuasteeda.jp/salon/",
+    "https://www.facebook.com/shusakuhayakawa/posts/%E3%81%84%E3%82%88%E3%81%84%E3%82%88%E3%82%A2%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%83%80%E3%82%A8%E3%82%B0%E3%82%BC%E3%82%AF%E3%83%86%E3%82%A3%E3%83%96%E3%82%B5%E3%83%AD%E3%83%B3%E3%81%BE%E3%81%A7%EF%BC%93%E9%80%B1%E9%96%93%E3%81%94%E5%8F%82%E5%8A%A0%E4%BC%81%E6%A5%AD%E6%A7%98%E3%81%8C%E6%80%A5%E6%BF%80%E3%81%AB%E5%A2%97%E3%81%88%E7%B6%9A%E3%81%91%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99%E5%A4%A7%E5%B0%8F%E5%95%8F%E3%82%8F%E3%81%9A40%E7%A8%8B%E3%81%AE%E3%83%91%E3%83%8D%E3%83%AB%E3%83%87%E3%82%A3%E3%82%B9%E3%82%AB%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%84%E5%8B%89%E5%BC%B7%E4%BC%9A%E5%AE%9F%E8%B7%B5%E3%81%AE%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E3%81%9F%E3%81%8F/9316357651707861/",
+    "https://asteedasalon.commmune.com/view/event/19539",
+    "https://prtimes.jp/main/html/rd/p/000000287.000037540.html",
+    "https://rashisa123.com/193/",
+    "https://okinawa-ric.jp/news/info/71121.html",
+    "https://morich-to.com/events/event/event-7792/",
+    "https://www.rebcs.net/saron/",
+    "https://ros-cms-data.s3.ap-northeast-1.amazonaws.com/_file/6606/14478f2557.pdf",
+    "https://cn-guild.jp/events/okinawa/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ASTEEDA Executive Salon speakers ASTEEDA executive salon Okinawa business matching",
+   "results": [
+    "https://luma.com/asteedafesokinawa2026",
+    "https://www.beingcorp.co.jp/corporate/announce/news/20261026/",
+    "https://satellite.ryukyuasteeda.jp/",
+    "https://asteedasalon.commmune.com/view/event/11166",
+    "https://izan.co.jp/asteeda-executive-salon-2026/",
+    "https://x.com/waki/status/2126478137152442818/photo/1",
+    "https://www.facebook.com/AsteedaExecutiveSalon/posts/122197481192842599/",
+    "https://prtimes.jp/main/html/rd/p/000000013.000118292.html",
+    "https://www.youtube.com/shorts/X01UNptEIO8",
+    "https://www.youtube.com/watch?v=52oWGBx05-E"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com ASTEEDA Executive Salon 登壇者",
+   "results": [
+    "https://note.com/shusakuhayakawa/n/ne41693e6edad",
+    "https://note.com/shusakuhayakawa/n/nf3e7f078afa1",
+    "https://note.com/shusakuhayakawa/n/n4e75312fbc82",
+    "https://note.com/shusakuhayakawa/n/nb44dff70dab9",
+    "https://note.com/shusakuhayakawa/n/na5d46d6c3b25",
+    "https://note.com/shusakuhayakawa/n/n658725708795",
+    "https://note.com/shusakuhayakawa/n/ne389e1019a2d",
+    "https://note.com/shusakuhayakawa/n/nacc7e9e0fa26",
+    "https://note.com/shusakuhayakawa/n/n82463e567dde",
+    "https://note.com/shusakuhayakawa/n/ne188a3d07f18"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com ASTEEDA Executive Salon 登壇者",
+   "results": [
+    "https://x.com/yumehayakawa/status/2117988930444546557",
+    "https://x.com/yumehayakawa/status/2120161417764749532",
+    "https://x.com/yumehayakawa/status/2121237190537863405",
+    "https://x.com/yumehayakawa/status/2117564229243015509",
+    "https://x.com/yumehayakawa/status/2125429868737499614",
+    "https://x.com/yumehayakawa/status/2117250003395842545",
+    "https://x.com/yumehayakawa/status/2115096612611735903",
+    "https://x.com/yumehayakawa/status/2123036583750447118",
+    "https://x.com/yumehayakawa/status/2122662645090374019",
+    "https://x.com/yumehayakawa/status/2125591215278280792"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com ASTEEDA Executive Salon 登壇者",
+   "results": [
+    "https://jp.linkedin.com/posts/%E5%91%A8%E4%BD%9C-%E6%97%A9%E5%B7%9D-1090281b8_%E3%82%A2%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%83%80%E3%82%A8%E3%82%B0%E3%82%BC%E3%82%AF%E3%83%86%E3%82%A3%E3%83%96%E3%82%B5%E3%83%AD%E3%83%B3-%E6%B2%96%E7%B8%84-%E7%99%BB%E5%A3%87%E8%80%85%E7%B4%B9%E4%BB%8B-activity-7524138696569249792-XeGI",
+    "https://jp.linkedin.com/posts/%E5%91%A8%E4%BD%9C-%E6%97%A9%E5%B7%9D-1090281b8_%E3%82%A2%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%83%80%E3%82%A8%E3%82%B0%E3%82%BC%E3%82%AF%E3%83%86%E3%82%A3%E3%83%96%E3%82%B5%E3%83%AD%E3%83%B3-%E6%B2%96%E7%B8%84-%E7%99%BB%E5%A3%87%E8%80%85%E7%B4%B9%E4%BB%8B-activity-7523017594656735232-1HSm",
+    "https://jp.linkedin.com/posts/%E5%91%A8%E4%BD%9C-%E6%97%A9%E5%B7%9D-1090281b8_%E3%82%A2%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%83%80%E3%82%A8%E3%82%B0%E3%82%BC%E3%82%AF%E3%83%86%E3%82%A3%E3%83%96%E3%82%B5%E3%83%AD%E3%83%B3-%E6%B2%96%E7%B8%84-%E7%99%BB%E5%A3%87%E8%80%85%E7%B4%B9%E4%BB%8B-activity-7524512732885417984-8C5n",
+    "https://jp.linkedin.com/posts/%E5%91%A8%E4%BD%9C-%E6%97%A9%E5%B7%9D-1090281b8_%E3%82%A2%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%83%80%E3%82%A8%E3%82%B0%E3%82%BC%E3%82%AF%E3%83%86%E3%82%A3%E3%83%96%E3%82%B5%E3%83%AD%E3%83%B3-%E6%B2%96%E7%B8%84-%E7%99%BB%E5%A3%87%E8%80%85%E7%B4%B9%E4%BB%8B-activity-7525928965891416065-qfwV",
+    "https://jp.linkedin.com/posts/%E5%91%A8%E4%BD%9C-%E6%97%A9%E5%B7%9D-1090281b8_%E3%82%A2%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%83%80%E3%82%A8%E3%82%B0%E3%82%BC%E3%82%AF%E3%83%86%E3%82%A3%E3%83%96%E3%82%B5%E3%83%AD%E3%83%B3-%E6%B2%96%E7%B8%84-%E7%99%BB%E5%A3%87%E8%80%85%E7%B4%B9%E4%BB%8B-activity-7527004992180862976-UNR6",
+    "https://jp.linkedin.com/posts/%E5%91%A8%E4%BD%9C-%E6%97%A9%E5%B7%9D-1090281b8_%E3%82%A2%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%83%80%E3%82%A8%E3%82%B0%E3%82%BC%E3%82%AF%E3%83%86%E3%82%A3%E3%83%96%E3%82%B5%E3%83%AD%E3%83%B3-%E6%B2%96%E7%B8%84-%E7%99%BB%E5%A3%87%E8%80%85%E7%B4%B9%E4%BB%8B-activity-7523330746657202177-4Kfj",
+    "https://jp.linkedin.com/posts/%E5%91%A8%E4%BD%9C-%E6%97%A9%E5%B7%9D-1090281b8_%E3%82%A2%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%83%80%E3%82%A8%E3%82%B0%E3%82%BC%E3%82%AF%E3%83%86%E3%82%A3%E3%83%96%E3%82%B5%E3%83%AD%E3%83%B3-%E6%B2%96%E7%B8%84-%E7%99%BB%E5%A3%87%E8%80%85%E7%B4%B9%E4%BB%8B-activity-7523756984555356160-NJTT",
+    "https://jp.linkedin.com/posts/%E5%91%A8%E4%BD%9C-%E6%97%A9%E5%B7%9D-1090281b8_%E3%82%A2%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%83%80%E3%82%A8%E3%82%B0%E3%82%BC%E3%82%AF%E3%83%86%E3%82%A3%E3%83%96%E3%82%B5%E3%83%AD%E3%83%B3-%E6%B2%96%E7%B8%84-%E7%99%BB%E5%A3%87%E8%80%85%E7%B4%B9%E4%BB%8B-activity-7526292251979853824-TpHe",
+    "https://jp.linkedin.com/posts/hidetoshitakano_11%E6%9C%8826%E6%97%A5%E6%9C%A8%E6%B2%96%E7%B8%84%E3%81%A7%E7%99%BB%E5%A3%87%E3%81%97%E3%81%BE%E3%81%99-asteeda-executive-salon-activity-7526922675307474944-iXYj",
+    "https://jp.linkedin.com/posts/hidetoshitakano_11月26日木沖縄で登壇します-asteeda-executive-salon-activity-7526922675307474944-iXYj"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com ASTEEDA Executive Salon 登壇者",
+   "results": [
+    "https://www.facebook.com/AsteedaExecutiveSalon/posts/122197481714842599/",
+    "https://www.facebook.com/AsteedaExecutiveSalon/posts/122194876652842599/",
+    "https://www.facebook.com/sakuichi.konno/posts/%E7%99%BB%E5%A3%87%E3%81%97%E3%81%BE%E3%81%99%E3%83%AA%E3%82%A2%E3%83%AB%E3%81%A7%E3%82%82%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E3%81%A7%E3%82%82%E3%81%A9%E3%81%86%E3%81%9E/29210254425306700/",
+    "https://www.facebook.com/AsteedaExecutiveSalon/posts/122197982690842599/",
+    "https://www.facebook.com/AsteedaExecutiveSalon/posts/122197481546842599/",
+    "https://www.facebook.com/p/%E3%82%A2%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%83%80%E3%82%A8%E3%82%B0%E3%82%BC%E3%82%AF%E3%83%86%E3%82%A3%E3%83%96%E3%82%B5%E3%83%AD%E3%83%B3-61584910077754/",
+    "https://www.facebook.com/61584910077754/posts/%E9%96%8B%E5%82%AC%E3%81%BE%E3%81%A7%E3%81%82%E3%81%A812%E6%97%A5-asteeda-executive-salon-2026-in-%E6%B2%96%E7%B8%84-%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AB%E7%99%BB%E5%A3%87%E3%81%95%E3%82%8C%E3%82%8B%E6%96%B9%E3%80%85%E3%82%92%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%BE%E3%81%99-o-ltd%E5%90%88%E5%90%8C%E4%BC%9A%E7%A4%BEoceo-%E5%A4%A7/122150816031163669/",
+    "https://www.facebook.com/61584910077754/posts/%E9%96%8B%E5%82%AC%E3%81%BE%E3%81%A7%E3%81%82%E3%81%A823%E6%97%A5asteeda-executive-salon-2026-in-%E6%B2%96%E7%B8%84%E7%99%BB%E5%A3%87%E8%80%85%E3%82%92%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%BE%E3%81%99%E6%B2%96%E7%B8%84%E7%9C%8C%E5%8C%BB%E5%B8%AB%E4%BC%9A-%E4%BC%9A%E9%95%B7%E7%94%B0%E5%90%8D-%E6%AF%85%E6%B0%8F%E5%9C%B0%E5%9F%9F%E5%89%B5%E7%94%9Fco%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E7%A0%94%E7%A9%B6%E6%89%80/122149572171163669/",
+    "https://www.facebook.com/61584910077754/posts/%E9%96%8B%E5%82%AC%E3%81%BE%E3%81%A7%E3%81%82%E3%81%A89%E6%97%A5asteeda-executive-salon-2026-in-%E6%B2%96%E7%B8%84%E3%81%AB%E3%81%94%E7%99%BB%E5%A3%87%E3%81%95%E3%82%8C%E3%82%8B%E7%9A%86%E3%81%95%E3%81%BE%E3%82%92%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%BE%E3%81%99%E5%B7%9D%E5%90%8D%E5%BB%A3%E5%AD%A3%E6%B0%8F%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEjob-up-%E4%BB%A3%E8%A1%A8%E5%8F%96%E7%B7%A0%E5%BD%B9/122151132117163669/",
+    "https://www.facebook.com/61584910077754/posts/%E9%96%8B%E5%82%AC%E3%81%BE%E3%81%A7%E3%81%82%E3%81%A817%E6%97%A5asteeda-executive-salon-2026-in-%E6%B2%96%E7%B8%84%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AB%E7%99%BB%E5%A3%87%E3%81%95%E3%82%8C%E3%82%8B%E6%96%B9%E3%80%85%E3%82%92%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%BE%E3%81%99%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEark-%E4%BB%A3%E8%A1%A8%E5%8F%96%E7%B7%A0%E5%BD%B9ceo%E3%82%B0%E3%83%AB/122150237889163669/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "ASTEEDA Executive Salon 登壇者 note 社長",
+   "results": [
+    "https://note.com/shusakuhayakawa/n/n4e75312fbc82",
+    "https://note.com/shusakuhayakawa/n/nb03e5d555b9d",
+    "https://www.facebook.com/Cyberbuzz.Inc/posts/%E4%BB%A3%E8%A1%A8-%E9%AB%99%E6%9D%91%E5%BD%B0%E5%85%B8%E3%81%AEnote%E6%9B%B4%E6%96%B0%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-%E5%BC%8A%E7%A4%BE%E4%BB%A3%E8%A1%A8%E5%8F%96%E7%B7%A0%E5%BD%B9%E7%A4%BE%E9%95%B7%E3%81%AE%E9%AB%99%E6%9D%91-%E5%BD%B0%E5%85%B8%E3%81%AB%E3%82%88%E3%82%8Bnote%E3%81%AE%E6%96%B0%E8%A8%98%E4%BA%8B%E3%81%8C%E5%85%AC%E9%96%8B%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F-%E7%B5%8C%E5%96%B6%E3%82%92%E3%81%99%E3%82%8B%E4%B8%AD%E3%81%A7%E9%9B%A3%E3%81%97%E3%81%84%E3%81%A8%E6%84%9F%E3%81%98%E3%82%8B%E3%81%AE%E3%81%8C%E7%AD%94%E3%81%88%E3%82%92%E6%95%99%E3%81%88%E3%82%8B%E3%81%8B%E3%81%A9%E3%81%86/1585502866934756/",
+    "https://note.com/shusakuhayakawa/n/ne41693e6edad",
+    "https://note.com/shusakuhayakawa/n/ne8a202925092",
+    "https://note.com/shusakuhayakawa/n/na5d46d6c3b25",
+    "https://note.com/shusakuhayakawa/n/n34b257a2d0a1",
+    "https://note.com/shusakuhayakawa/n/ncc7f7b786902",
+    "https://note.com/shusakuhayakawa/n/n658725708795",
+    "https://www.youtube.com/watch?v=dQ8xt7jgFiQ"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ASTEEDA Executive Salon 登壇者 X 投稿",
+   "results": [
+    "https://x.com/yumehayakawa/status/2125429868737499614",
+    "https://ryukyuasteeda.jp/asteedafes2026-okinawa/",
+    "https://www.facebook.com/AsteedaExecutiveSalon/posts/122197481714842599/",
+    "https://www.youtube.com/shorts/_NSc79-R-a8",
+    "https://www.macnica.co.jp/public-relations/news/2026/150742/",
+    "https://news.nicovideo.jp/watch/nw19977519?news_ref=top_newComments",
+    "https://prtimes.jp/main/html/rd/p/000000124.000144252.html",
+    "https://asteedasalon.commmune.com/view/event/25419",
+    "https://x.com/thedeck_jp/status/2125845142620012669",
+    "https://rebfleet.com/2025/12/15/【登壇報告】asteeda-executive-salon-2025-in-okinawa/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ASTEEDA Executive Salon speakers site:linkedin.com",
+   "results": [
+    "https://jp.linkedin.com/posts/ohmurakazuhiko_the-deck%E3%81%AB%E3%81%A6-%E3%82%A2%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%83%80%E3%82%A8%E3%82%B0%E3%82%BC%E3%82%AF%E3%83%86%E3%82%A3%E3%83%96%E3%82%B5%E3%83%AD%E3%83%B32026-%E5%A4%A7%E9%98%AA%E3%82%B5%E3%83%86%E3%83%A9%E3%82%A4%E3%83%88%E4%BC%9A%E5%A0%B4-activity-7531635031472160768-jyYE",
+    "https://jp.linkedin.com/in/%E8%B2%9E%E5%B9%B8-%E8%90%A9%E5%8E%9F-11b2844a",
+    "https://jp.linkedin.com/in/kazuyoshi-shiokawa-111070119",
+    "https://jp.linkedin.com/in/rick1963",
+    "https://jp.linkedin.com/in/sports-kekubota",
+    "https://jp.linkedin.com/in/fumiha",
+    "https://jp.linkedin.com/in/%E4%BD%B3%E4%BD%91-%E6%B5%B7%E7%94%B0-7949b025b/en",
+    "https://jp.linkedin.com/in/toshitakakido",
+    "https://jp.linkedin.com/in/akira-makinoya-37859434",
+    "https://jp.linkedin.com/in/%E6%AD%A3%E5%A4%AA-%E5%B2%A1%E6%9C%AC-951468237"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  }
+ ],
+ "missing": {}
+}

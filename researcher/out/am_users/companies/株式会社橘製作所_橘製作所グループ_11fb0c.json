@@ -1,0 +1,263 @@
+{
+ "name": "株式会社橘製作所 橘製作所グループ",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T05:14:16.713526+00:00",
+ "official_url": "http://www.tachibana-mold.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "橘製作所の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2036491/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(4)",
+    "url": "https://mono.ipros.com/company/detail/2036491/category/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "成形メーカー様・腐食加工メーカー様との共同により複合材の利点を生かした２色成形部品(フェイクステッチ)を製作致しました",
+    "url": "https://mono.ipros.com/company/detail/2036491/category/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "従来では難しかったステッチ加工を金型で製作、よりリアルは加飾技術の導入により一見アンダーカットと思われるような深溝処理成形を可能に致しました",
+    "url": "https://mono.ipros.com/company/detail/2036491/category/",
+    "pass": 3
+   },
+   {
+    "quote": "特許工法２色成形金型",
+    "url": "https://mono.ipros.com/company/detail/2036491/category/",
+    "pass": 3
+   },
+   {
+    "quote": "自社保有の特許工法における２色成形金型",
+    "url": "https://mono.ipros.com/company/detail/2036491/category/",
+    "pass": 3
+   },
+   {
+    "quote": "2色成形金型",
+    "url": "https://mono.ipros.com/company/detail/2036491/category/",
+    "pass": 3
+   },
+   {
+    "quote": "トグル式成形機など、型厚に規制のある場合でもコンパクトな金型製作が可能です",
+    "url": "https://mono.ipros.com/company/detail/2036491/category/",
+    "pass": 3
+   },
+   {
+    "quote": "５０t～８５０t成形用金型には随時対応しています",
+    "url": "https://mono.ipros.com/company/detail/2036491/category/",
+    "pass": 3
+   },
+   {
+    "quote": "もちろん１０tを超える金型製作実績もあり、九州地区でも有数の設備によって",
+    "url": "https://mono.ipros.com/company/detail/2036491/category/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "参考動画：https://www.youtube.com/watch?v=6amieAzIZH8",
+    "url": "https://mono.ipros.com/company/detail/2036491/category/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.tachibana-mold.com",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://tachibana-mold.com/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2036491/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tachibana-ss.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eigyo-mfg.com/service/navi/company/13khr7vXkD00",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tachibana-adspot.com/company/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tachibana-mak.com/contact",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "橘製作所 橘製作所グループ 取扱製品 試作 小ロット",
+   "results": [
+    "http://tachibana-mold.com/",
+    "http://www.tachibana-mold.com/product.php",
+    "https://mono.ipros.com/company/detail/2036491/category/",
+    "https://mono.ipros.com/company/detail/2036491/",
+    "https://www.tachibana-ss.com/",
+    "https://eigyo-mfg.com/service/navi/company/13khr7vXkD00",
+    "https://ja.nc-net.or.jp/company/89429/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "橘製作所 橘製作所グループ 会社概要 事業内容",
+   "results": [
+    "https://tachibana-ss.com/company/",
+    "https://eigyo-mfg.com/service/navi/company/13khr7vXkD00",
+    "http://www.tachibana-mold.com/company.php",
+    "https://www.tachibana-ss.com/",
+    "https://mono.ipros.com/company/detail/2036491/",
+    "http://tachibana-mold.com/",
+    "https://www.tachibana-corp.co.jp/about"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "橘製作所 橘製作所グループ お問い合わせ メール",
+   "results": [
+    "http://www.tachibana-mold.com/contact.php",
+    "https://tachibana-adspot.com/company/inquiry/",
+    "https://tachibana-mak.com/contact",
+    "https://ja.nc-net.or.jp/company/89429/inquiry/input/",
+    "https://tachibana-metal.co.jp/contact/",
+    "https://tachibana-ss.com/contact/",
+    "https://www.tachibana-kogyo.co.jp/contact"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 橘製作所 橘製作所グループ",
+   "results": [
+    "https://note.com/transact",
+    "https://note.com/bostoncareer/n/n54daa7e9a352",
+    "https://note.com/t_ryoma1985/n/n0045bfbdd264",
+    "https://note.com/ptw_note/n/n95dcbcaf2973",
+    "https://note.com/harumaki_ya720/n/nc4b9996459df",
+    "https://note.com/semicontimes/n/n0ec8962447d2",
+    "https://note.com/dohdoh/n/n4542622da8dc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 橘製作所 橘製作所グループ",
+   "results": [
+    "https://x.com/t_ryoma1985",
+    "https://x.com/lemon_nekoneko/status/2100540278893363468",
+    "https://x.com/lemon_nekoneko/status/2092960335170855065",
+    "https://x.com/t_ryoma1985/status/2115332632590360755",
+    "https://x.com/t_ryoma1985/status/2069334315423736246",
+    "https://x.com/t_ryoma1985/status/2070091861327524251",
+    "https://x.com/t_ryoma1985/status/2109533980055806216"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 橘製作所 橘製作所グループ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 橘製作所 橘製作所グループ",
+   "results": [
+    "https://www.facebook.com/有限会社橘製作所-186188914868563/",
+    "https://www.facebook.com/鹿児島橘製作所-276166035750986/",
+    "https://www.facebook.com/naguri.co.jp/",
+    "https://www.facebook.com/people/橘亜希人/100005818446342/",
+    "https://www.facebook.com/people/橘菓子製作/100083690933160/",
+    "https://www.facebook.com/Orangelaii/",
+    "https://www.facebook.com/p/橘フィナンシャルグループ-100068274893568/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "橘製作所 橘製作所グループ note 社長",
+   "results": [
+    "http://tachibana-mold.com/",
+    "https://tachibana-ss.com/greeting/",
+    "https://the-shashi.com/tse/4684/executives/ceo/tachibana-shoichi/",
+    "https://the-shashi.com/tse/4684/ceo/",
+    "https://xtech.nikkei.com/atcl/nxt/column/18/00001/05958/",
+    "https://www.nikkan.co.jp/articles/view/00741812",
+    "https://tskeightkun.blog.fc2.com/blog-entry-17481.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "橘製作所 橘製作所グループ X 投稿",
+   "results": [
+    "http://tachibana-mold.com/",
+    "http://www.tachibana-mold.com/company.php",
+    "https://www.tachibana-ss.com/",
+    "https://x.com/Tekito06375155/status/1529507377414033408",
+    "https://x.com/sxyanx/status/2126109834521231654",
+    "https://search.yahoo.co.jp/realtime/search/橘/?ei=UTF-8&mtype=image",
+    "https://tachibana-metal.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）"
+ }
+}

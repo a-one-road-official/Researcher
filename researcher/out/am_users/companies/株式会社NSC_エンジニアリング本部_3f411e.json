@@ -1,0 +1,274 @@
+{
+ "name": "株式会社NSC エンジニアリング本部",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T04:41:59.947179+00:00",
+ "official_url": "https://nsceng.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "液晶基板やOLED基板のエッチングや、すりガラス製品の製造工程にも使用されます",
+    "url": "https://nsceng.co.jp/chemical-plant/",
+    "pass": 1
+   },
+   {
+    "quote": "ディスプレイとの干渉によるギラツキ（スパークリング）の低減が求められる車載向け、外光の反射抑える（防眩性）ことが求められる産業機械向けのガラス製品",
+    "url": "https://nsceng.co.jp/ag%E5%8A%A0%E5%B7%A5%E8%A3%85%E7%BD%AE%EF%BC%88%E3%82%AC%E3%83%A9%E3%82%B9%E5%90%91%E3%81%91%EF%BC%89/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質はステンレス製タンクに内面テフロンコーティングしたものや、オール樹脂製タンクなど様々です",
+    "url": "https://nsceng.co.jp/chemical-plant/",
+    "pass": 1
+   },
+   {
+    "quote": "スクラバーや排気ダクトの材質や施工方法にも、当社経験則より安全ノウハウがあります",
+    "url": "https://nsceng.co.jp/chemical-plant/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "HFは半導体産業でシリコンウェハーのウェットエッチングおよびウェット洗浄工程で使用されます",
+    "url": "https://nsceng.co.jp/chemical-plant/",
+    "pass": 1
+   },
+   {
+    "quote": "HFは歯科診療において、接着などの特定の工程の前に歯を洗浄したりエッチングしたりする等、さまざまな用途で使用されます",
+    "url": "https://nsceng.co.jp/chemical-plant/",
+    "pass": 1
+   },
+   {
+    "quote": "4. 金型用途(応用)",
+    "url": "https://nsceng.co.jp/ag%E5%8A%A0%E5%B7%A5%E8%A3%85%E7%BD%AE%EF%BC%88%E3%82%AC%E3%83%A9%E3%82%B9%E5%90%91%E3%81%91%EF%BC%89/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "NSCエンジニアリング本部｜お問合せフォーム | NSCエンジニアリング — 株式会社NSCエンジニアリングのウェブサイトにご来訪頂きましてありがとうございます。 弊社の事業・サービスに関するご質問、ご要望等ございましたらお気軽にお問い合わせ下さい。",
+    "url": "https://nsceng.co.jp/お問い合わせ/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://nsceng.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nsceng.co.jp/chemical-plant/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nsceng.co.jp/ag%E5%8A%A0%E5%B7%A5%E8%A3%85%E7%BD%AE%EF%BC%88%E3%82%AC%E3%83%A9%E3%82%B9%E5%90%91%E3%81%91%EF%BC%89/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nsceng.co.jp/news/3275/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nsceng.co.jp/ag%E5%8A%A0%E5%B7%A5%E8%A3%85%E7%BD%AE%EF%BC%88%E3%82%AC%E3%83%A9%E3%82%B9%E5%90%91%E3%81%91%EF%BC%89/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://nsc-net.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nsc-e.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nsc-net.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nsc-e.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nsc-kk.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "NSC エンジニアリング本部 取扱製品 試作 小ロット",
+   "results": [
+    "https://nsceng.co.jp/",
+    "https://nsc-net.co.jp/",
+    "https://nsceng.co.jp/en/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://mono.ipros.com/company/detail/2079101/category/53182/",
+    "https://mono.ipros.com/company/detail/2079101/catalog/",
+    "https://www.n-kc.jp/precision-parts"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NSC エンジニアリング本部 会社概要 事業内容",
+   "results": [
+    "https://www.nsc-e.co.jp/company/",
+    "https://nsceng.co.jp/",
+    "https://nsc-net.co.jp/",
+    "https://nsc-frp.jp/https-nsc-frp-jp-recruit/company-profile/",
+    "https://nsceng.co.jp/en/",
+    "https://www.nsc-e.co.jp/business/",
+    "https://nsc-net.co.jp/kaisyagaiyou/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NSC エンジニアリング本部 お問い合わせ メール",
+   "results": [
+    "https://nsceng.co.jp/お問い合わせ/",
+    "https://www.nsc-e.co.jp/contact/",
+    "https://www.nsc-kk.co.jp/contact/",
+    "https://nsceng.co.jp/en/contact-us/",
+    "https://nsc-frp.jp/contact/",
+    "http://www.nscgroup.co.jp/contact/",
+    "https://nsc-net.co.jp/otoiawase/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com NSC エンジニアリング本部",
+   "results": [
+    "https://note.com/note_ns4520/n/n73e8d53af9ab",
+    "https://note.com/marthay/n/n17fcace172e8",
+    "https://note.com/good_clover2228/n/nd054c61d7f80",
+    "https://note.com/nulab/n/n064165c6d3e7",
+    "https://note.com/fukunishidenki/n/ned38ded65617",
+    "https://note.com/cybernext/n/nb92bfc6c5a3e",
+    "https://note.com/takeshio/n/n92c27003ceac"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com NSC エンジニアリング本部",
+   "results": [
+    "https://x.com/kessan_db/status/1562335226281414656",
+    "https://x.com/nscsafety",
+    "https://x.com/nsctokyo",
+    "https://x.com/nscosaka",
+    "https://x.com/TIC_customer/status/2127222569338323372",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/aeontechhub/status/2125864383431553048"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com NSC エンジニアリング本部",
+   "results": [
+    "https://www.linkedin.com/company/nscstaffing",
+    "https://in.linkedin.com/company/nscglobal",
+    "https://www.linkedin.com/company/new-style-contractors-inc-nsc",
+    "https://sg.linkedin.com/company/nscglobal",
+    "https://vn.linkedin.com/company/nscsoftware",
+    "https://sg.linkedin.com/company/new-silicon-corp",
+    "https://jp.linkedin.com/in/yuto-okada-a442ab264"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com NSC エンジニアリング本部",
+   "results": [
+    "https://www.facebook.com/nssol.it.engineering/",
+    "https://www.facebook.com/nscglobal/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/nscstaffing/",
+    "https://www.facebook.com/nssol.it.engineering/posts/nsslcサービス株式会社社名変更のご案内日鉄ソリューションズ株式会社は当社のグループ会社であるnsslcサービス株式会社本社東京都中央区代表取締役社長石榑-和/573778189052797/",
+    "https://www.facebook.com/d3eng/posts/走行装置もやっと組み立ての段階に-1人工場でやってたけど気がついたら日を跨いでた笑-どっかのテレビ局の記者会見みたいやなー笑/1134674408448587/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NSC エンジニアリング本部 note 社長",
+   "results": [
+    "https://nsceng.co.jp/",
+    "https://nsc-net.co.jp/",
+    "https://nsceng.co.jp/news/3275/",
+    "https://nsc-net.co.jp/kaisyagaiyou/",
+    "https://www.nsc-e.co.jp/company/",
+    "http://www.nsc-e.co.jp/",
+    "https://www.nxeng.co.jp/corporate/profile/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NSC エンジニアリング本部 X 投稿",
+   "results": [
+    "https://nsceng.co.jp/",
+    "https://nsc-net.co.jp/",
+    "https://x.com/nsctokyo",
+    "https://nsceng.co.jp/お問い合わせ/",
+    "https://x.com/nsctokyo/with_replies",
+    "https://nsc-net.co.jp/category/oshirase/",
+    "http://www.nsc-e.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部5頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部5頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部5頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部5頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部5頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部5頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部5頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部5頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部5頁・検索9回）"
+ }
+}

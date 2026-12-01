@@ -1,0 +1,1341 @@
+{
+ "name": "Datafold",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T05:16:29.281597+00:00",
+ "official_url": "https://datafold.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Our product expert will guide you through our demo to show you how to automate testing",
+    "url": "https://www.datafold.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Discuss pricing and features",
+    "url": "https://www.datafold.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Guaranteed price, timeline & quality",
+    "url": "https://www.datafold.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Transparent pricing based on # of objects, timeline and quality",
+    "url": "https://www.datafold.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The Datafold process — translating with the right LLM, validating the",
+    "url": "https://www.datafold.com/",
+    "pass": 1
+   },
+   {
+    "quote": "best agents produce unreliable output.",
+    "url": "https://www.datafold.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Datafold can be deployed in your Virtual Private Cloud inside AWS, GCP or Azure to",
+    "url": "https://www.datafold.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Datafold can use the LLM inference endpoints approved by your Security & IT,",
+    "url": "https://www.datafold.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Lead Product Analyst, Rocket Money",
+    "url": "https://www.datafold.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our product expert will guide you through our demo to show you how to automate testing",
+    "url": "https://www.datafold.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Discuss pricing and features",
+    "url": "https://www.datafold.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Large US Nonprofit Health System",
+    "url": "https://www.datafold.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "How a large US nonprofit health system moved 960 Alteryx and Tableau assets off Teradata in 19 weeks, without touching the tools its analysts use",
+    "url": "https://www.datafold.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "How the Linux Foundation improved data quality with Datafold to accelerate open source community building",
+    "url": "https://www.datafold.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "How Petal leveraged Datafold to transform its data quality practices",
+    "url": "https://www.datafold.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Thumbtack leverages Datafold to save hundreds of hours and improve data quality peace of mind",
+    "url": "https://www.datafold.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Eventbrite saved hours validating each model during their migration from Presto to Snowflake using Datafold",
+    "url": "https://www.datafold.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Rocket Money exceeds data accuracy KPIs through consistent proactive data testing with Datafold",
+    "url": "https://www.datafold.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Dutchie eliminates data outages and improves data confidence with Datafold",
+    "url": "https://www.datafold.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Snapcommerce accelerated QA process for updating critical dbt models from 4 to 1 day",
+    "url": "https://www.datafold.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Data Engineering in 2026: 12 Predictions",
+    "url": "https://www.datafold.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Migrate in weeks, not years with guaranteed price, timeline and",
+    "url": "https://www.datafold.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "precision at any scale",
+    "url": "https://www.datafold.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "GDPR, HIPAA, and SOC 2 compliance",
+    "url": "https://www.datafold.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Agreements, data processing and security terms",
+    "url": "https://www.datafold.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Our product expert will guide you through our demo to show you how to automate testing",
+    "url": "https://www.datafold.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Discuss pricing and features",
+    "url": "https://www.datafold.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "By providing this information, you agree to be kept informed about Datafold's products and services.",
+    "url": "https://www.datafold.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Our product expert will guide you through our demo to show you how to automate testing",
+    "url": "https://www.datafold.com/case-study/chg-healthcare-mysql-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "Discuss pricing and features",
+    "url": "https://www.datafold.com/case-study/chg-healthcare-mysql-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "The migration presented several complexities:",
+    "url": "https://www.datafold.com/case-study/chg-healthcare-mysql-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "Reports had to produce identical results in both environments to maintain data parity",
+    "url": "https://www.datafold.com/case-study/chg-healthcare-mysql-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "Initially, the data team considered a traditional approach, using contractors for manual SQL translation and validation. They estimated that the contractor approach would take up to 18 months to complete. But given the critical nature of these reports and the resource and timeline required by contractors, this approach simply didn’t align with their business objectives and timelines.",
+    "url": "https://www.datafold.com/case-study/chg-healthcare-mysql-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "Cross-database diffing for comprehensive validation",
+    "url": "https://www.datafold.com/case-study/chg-healthcare-mysql-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "Datafold delivered translations in batches through pull requests to the company’s GitHub repositories, allowing for continuous integration and testing throughout the project. Continuous delivery allowed for fast feedback loops and quickly built confidence among executive stakeholders that the migration was significantly accelerated.",
+    "url": "https://www.datafold.com/case-study/chg-healthcare-mysql-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "“The Datafold process — translating with the right LLM, validating the results, and letting humans review what falls out — is how I’d recommend every migration be done. It’s faster, more accurate, and eliminates many sources of human error, especially in the complex final reporting layer where mistakes matter most.”",
+    "url": "https://www.datafold.com/case-study/chg-healthcare-mysql-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "According to the team, Datafold compressed what would have been an 18-month project into just 3 months. The automated approach allowed the team to parallelize work that would have been sequential if they’d instead used contractors, dramatically accelerating their timeline while maintaining quality.",
+    "url": "https://www.datafold.com/case-study/chg-healthcare-mysql-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "The team reported that automated cross-database validation provided a level of confidence that simply wasn’t possible with a manual validation process. With Datafold, they could verify that every value matched perfectly between systems, eliminating the possibility of subtle data discrepancies that could impact critical decisions.",
+    "url": "https://www.datafold.com/case-study/chg-healthcare-mysql-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": ": Automatically testing dbt model changes to predict downstream impacts before deployment",
+    "url": "https://www.datafold.com/case-study/chg-healthcare-mysql-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "Our product expert will guide you through our demo to show you how to automate testing",
+    "url": "https://www.datafold.com/case-study/faire-redshift-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "Discuss pricing and features",
+    "url": "https://www.datafold.com/case-study/faire-redshift-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "while having minimal impact on their end-user analytic tools provided by",
+    "url": "https://www.datafold.com/case-study/faire-redshift-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "During the planning phase, Faire considered the level of effort to develop validation tooling which would allow them to compare the data in Redshift and Snowflake. They determined that developing that tooling would have put even more pressure on an already aggressive timeline, and it would have left their engineers stuck in a manual process involving unrewarding work.",
+    "url": "https://www.datafold.com/case-study/faire-redshift-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "The process for applying Datafold’s Data Diff capability on the data models was heavily based on ownership, collaboration, and accountability. Faire followed a series of steps to provide consistent data deliverables at a high level of accuracy.",
+    "url": "https://www.datafold.com/case-study/faire-redshift-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "Data models were identified and categorized by their business group. This enabled a “divide and conquer” approach to the migration while also providing a clear set of data deliverables.",
+    "url": "https://www.datafold.com/case-study/faire-redshift-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "Each business group chose a business owner to represent their needs with the data engineering team. Likewise, the data engineering team assigned a data engineer responsible for one or several business groups. Together, they would agree on a target level of accuracy and provide detailed explanations for any discrepancies.",
+    "url": "https://www.datafold.com/case-study/faire-redshift-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "After the business group iterated enough times to reach the agreed-upon level of accuracy, the business owner would sign off on the migration, indicating that a satisfactory level of correctness was achieved through the process.",
+    "url": "https://www.datafold.com/case-study/faire-redshift-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "Post migration, Faire continues to use Datafold for further migration projects as well as refactoring projects centered around data models and integrity. Their plans include incorporating Datafold into their continuous integration pipeline. That way, they can validate and interrogate models as changes are made before graduating the models to higher environments.",
+    "url": "https://www.datafold.com/case-study/faire-redshift-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "Our product expert will guide you through our demo to show you how to automate testing",
+    "url": "https://www.datafold.com/case-study/eventbrite-presto-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "Discuss pricing and features",
+    "url": "https://www.datafold.com/case-study/eventbrite-presto-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "Eventbrite saved hours validating each model during their migration from Presto to Snowflake using Datafold",
+    "url": "https://www.datafold.com/case-study/eventbrite-presto-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "Eventbrite is a global self-service ticketing, marketing, and experience technology platform that serves a community of hundreds of thousands of event creators in nearly 180 countries. In 2021, Eventbrite distributed over 290 million tickets for over 5 million total events. Their data team consists of approximately 50 people across several core pillars within the company.",
+    "url": "https://www.datafold.com/case-study/eventbrite-presto-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "Eventbrite is currently running two parallel data tech stacks, with the legacy stack based on self-managed Hive/Spark/Presto, and the future stack based on fully-managed services such as Snowflake, Airflow, dbt, and Datafold.",
+    "url": "https://www.datafold.com/case-study/eventbrite-presto-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "One of the primary challenges in moving from Presto to Snowflake is that the existing SQL can’t simply be copied over. Each model needed to be rebuilt in Snowflake using dbt.",
+    "url": "https://www.datafold.com/case-study/eventbrite-presto-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "With roughly 300 models across 20-30 data sources, Eventbrite needed to validate that the models rebuilt in Snowflake produced the same data transformations as the original models. This raised two concerns.",
+    "url": "https://www.datafold.com/case-study/eventbrite-presto-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "First, manual validation that each migrated model produced the same transformations would be inefficient and increase the risk of human error.",
+    "url": "https://www.datafold.com/case-study/eventbrite-presto-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "Eventbrite decided it wanted a tool that could give its data team and stakeholders confidence that the migrated models were correct, and provide metrics to help the data team meet its stakeholders’ SLAs.",
+    "url": "https://www.datafold.com/case-study/eventbrite-presto-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "Early in the migration process, Eventbrite integrated Data Diff to help automatically validate that the migrated models were achieving parity with the pre-migration models.",
+    "url": "https://www.datafold.com/case-study/eventbrite-presto-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "For any particular model or set of models, Eventbrite would determine an agreed-upon SLA with stakeholders. For example, an acceptable result might be 99.5% of column values and 98% of rows matching between pre-migration and post-migration models. With an agreement in place, they could begin migrating models to Snowflake by copying over the model and the data from Presto.",
+    "url": "https://www.datafold.com/case-study/eventbrite-presto-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "The data team used two primary operations to ensure quality during the migration: nightly builds and ad hoc builds. After a model build occurred, the data team would use Data Diff to spot-check the specific values and see any differences in distributions.",
+    "url": "https://www.datafold.com/case-study/eventbrite-presto-to-snowflake-migration/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "for every part of your workflow.",
+    "url": "https://www.datafold.com/",
+    "pass": 1
+   },
+   {
+    "quote": "for every part of your workflow.",
+    "url": "https://www.datafold.com/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "for every part of your workflow.",
+    "url": "https://www.datafold.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "for every part of your workflow.",
+    "url": "https://www.datafold.com/case-study/chg-healthcare-mysql-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "for every part of your workflow.",
+    "url": "https://www.datafold.com/case-study/faire-redshift-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "is an online wholesale marketplace for retail and brands. Faire is located in San Francisco, California, and falls into the mid-sized company category with 1000+ employees. At the time of writing, Faire operates with around $1 billion in funding with a valuation near $10 billion.",
+    "url": "https://www.datafold.com/case-study/faire-redshift-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "They needed to move thousands of tables and seamlessly reconnect hundreds of dashboards that hundreds of Faire employees use. The team supporting the data stacks consisted of roughly 35 data scientists and ML engineers, along with about 80 data and infrastructure engineers.",
+    "url": "https://www.datafold.com/case-study/faire-redshift-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "for every part of your workflow.",
+    "url": "https://www.datafold.com/case-study/eventbrite-presto-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "for every part of your workflow.",
+    "url": "https://www.datafold.com/case-study/rocket-money-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Datafold offered a way for Rocket Money to precisely compare data outputs between development and production stages of their dbt models for their Quote-to-Cash process. This function was more than just a useful feature; it eventually formed a key part of Rocket Money’s strategy for SOX compliance.",
+    "url": "https://www.datafold.com/case-study/rocket-money-2/",
+    "pass": 1
+   },
+   {
+    "quote": "for every part of your workflow.",
+    "url": "https://www.datafold.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "our team at least as important as whatever you do as part of your role.",
+    "url": "https://www.datafold.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "for every part of your workflow.",
+    "url": "https://www.datafold.com/case-study/nextbite/",
+    "pass": 1
+   },
+   {
+    "quote": "Their conclusion: If the change hadn’t been caught, then it would have modified the way that orders were linked between data providers. This, of course, would have had a major impact on a critical part of Nextbite’s data.",
+    "url": "https://www.datafold.com/case-study/nextbite/",
+    "pass": 1
+   },
+   {
+    "quote": "for every part of your workflow.",
+    "url": "https://www.datafold.com/case-study/qventus-snowflake-to-databricks-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "Doing it in-house meant standing up an LLM translation pipeline, a validation harness, and a rollout process from scratch, then running all three for the better part of a year with no guarantee of finishing in time.",
+    "url": "https://www.datafold.com/case-study/qventus-snowflake-to-databricks-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "for every part of your workflow.",
+    "url": "https://www.datafold.com/case-study/health-system-teradata-to-redshift-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "The customer is a large nonprofit health system in the United States with tens of thousands of employees. Its enterprise data warehouse ran on Teradata, and much of the business logic around it lived as Teradata SQL embedded in Alteryx workflows and Tableau workbooks.",
+    "url": "https://www.datafold.com/case-study/health-system-teradata-to-redshift-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "for every part of your workflow.",
+    "url": "https://www.datafold.com/case-study/state-public-health-department-snowflake-to-databricks-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "for every part of your workflow.",
+    "url": "https://www.datafold.com/case-study/astrazeneca-informatica-to-dbt-cloud-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "Chad Barrett, Senior Manager, Information Management at AstraZeneca",
+    "url": "https://www.datafold.com/case-study/astrazeneca-informatica-to-dbt-cloud-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "Over 80% carried complex incremental behavior, calls to custom scripts, data quality gates, and ETL metadata logging.",
+    "url": "https://www.datafold.com/case-study/astrazeneca-informatica-to-dbt-cloud-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "— Chad Barrett, Senior Manager, Information Management",
+    "url": "https://www.datafold.com/case-study/astrazeneca-informatica-to-dbt-cloud-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "for every part of your workflow.",
+    "url": "https://www.datafold.com/case-study/evri-sap-hana-and-talend-to-databricks-migration/",
+    "pass": 1
+   },
+   {
+    "quote": ": Both SAP HANA and Talend carried hard contractual commitments with no viable extension path.",
+    "url": "https://www.datafold.com/case-study/evri-sap-hana-and-talend-to-databricks-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "The successful HANA and Talend migration immediately opened the door to Evri’s next phase. Following Evri’s acquisition of DHL UK, the team kicked off the fourth Datafold engagement to migrate DHL’s Microsoft SQL Server data warehouse, including adjacent SSIS, SSRS, and SSAS services, to Databricks.",
+    "url": "https://www.datafold.com/case-study/evri-sap-hana-and-talend-to-databricks-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "Post-migration, Evri’s data engineers are using Datafold’s MCP integration with Knowledge Graph and data diffs as part of their ongoing development workflow. Engineers query column-level lineage directly from their AI-assisted development environment, enabling them to trace upstream dependencies and run data diffs without leaving their IDE.",
+    "url": "https://www.datafold.com/case-study/evri-sap-hana-and-talend-to-databricks-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "for every part of your workflow.",
+    "url": "https://www.datafold.com/case-study/typeform-redshift-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "for every part of your workflow.",
+    "url": "https://www.datafold.com/blog/datafold-joins-databricks-delivery-provider-program/",
+    "pass": 1
+   },
+   {
+    "quote": "Databricks just crossed $5.4 billion in annualized revenue, growing 65% year over year. At a $134 billion valuation, it has become one of the defining infrastructure companies of this era — and it’s still early. Databricks aims to win the $149B total addressable market spanning data engineering, analytics, machine learning, and AI.",
+    "url": "https://www.datafold.com/blog/datafold-joins-databricks-delivery-provider-program/",
+    "pass": 1
+   },
+   {
+    "quote": "for every part of your workflow.",
+    "url": "https://www.datafold.com/blog/sis-datafold-better-partners-than-competitors/",
+    "pass": 1
+   },
+   {
+    "quote": "At Datafold, we’ve automated the most labor-intensive part of migrations: code translation and validation. Our AI Migration Agent can handle any SQL dialect,",
+    "url": "https://www.datafold.com/blog/sis-datafold-better-partners-than-competitors/",
+    "pass": 1
+   },
+   {
+    "quote": "(now part of Databricks). These tools work reasonably well for straightforward SQL translation, but they struggle with the complexity of modern enterprise environments—especially when you’re dealing with stacked systems that combine multiple ETL platforms, legacy warehouses, and decades of accumulated business logic embedded in stored procedures and workflows.",
+    "url": "https://www.datafold.com/blog/sis-datafold-better-partners-than-competitors/",
+    "pass": 1
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/datafold/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "for every part of your workflow.",
+    "url": "https://www.datafold.com/case-study/finn/",
+    "pass": 3
+   },
+   {
+    "quote": "FINN faced significant challenges during their high-growth phase, including the task of scaling their data operations team to keep pace with their rapid expansion. In just three years, FINN saw its ARR increase by a factor of 40. The team grew to 400 people, while all of them interacted with the data in some fashion, with their dbt project powering most of this data.",
+    "url": "https://www.datafold.com/case-study/finn/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "CHG Healthcare | Datafold Case Study",
+    "url": "https://www.datafold.com/case-study/chg-healthcare-mysql-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "Faire | Datafold Case Study",
+    "url": "https://www.datafold.com/case-study/faire-redshift-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "After the business group iterated enough times to reach the agreed-upon level of accuracy, the business owner would sign off on the migration, indicating that a satisfactory level of correctness was achieved through the process.",
+    "url": "https://www.datafold.com/case-study/faire-redshift-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "Eventbrite | Datafold Case Study",
+    "url": "https://www.datafold.com/case-study/eventbrite-presto-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "Rocket Money | Datafold Case Study",
+    "url": "https://www.datafold.com/case-study/rocket-money-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Datafold is used by data teams at Patreon, Thumbtack, Substack, Angellist, among",
+    "url": "https://www.datafold.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Nextbite | Datafold Case Study",
+    "url": "https://www.datafold.com/case-study/nextbite/",
+    "pass": 1
+   },
+   {
+    "quote": "Qventus | Datafold Case Study",
+    "url": "https://www.datafold.com/case-study/qventus-snowflake-to-databricks-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "Qventus chose Databricks because its workload was never a warehouse workload. EHR ingestion, per-client derived pipelines, ML models, and now agents all needed one substrate. Snowflake had become a second platform with a second copy of the data, a second governance model, and a second bill.",
+    "url": "https://www.datafold.com/case-study/qventus-snowflake-to-databricks-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "Every hop between the lake, the warehouse, and the ML environment was a networking bill and a copy to keep consistent. Collapsing to one platform removed most of that traffic.",
+    "url": "https://www.datafold.com/case-study/qventus-snowflake-to-databricks-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "Qventus wanted to reprocess history whenever a model, a metric definition, or a client config changed. A warehouse-first design pushes teams to curate early and discard the raw layer. The lakehouse keeps Bronze intact and lets Silver and Gold evolve on top of it.",
+    "url": "https://www.datafold.com/case-study/qventus-snowflake-to-databricks-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "Large US Nonprofit Health System | Datafold Case Study",
+    "url": "https://www.datafold.com/case-study/health-system-teradata-to-redshift-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "The customer is a large nonprofit health system in the United States with tens of thousands of employees. Its enterprise data warehouse ran on Teradata, and much of the business logic around it lived as Teradata SQL embedded in Alteryx workflows and Tableau workbooks.",
+    "url": "https://www.datafold.com/case-study/health-system-teradata-to-redshift-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "State Public Health Department | Datafold Case Study",
+    "url": "https://www.datafold.com/case-study/state-public-health-department-snowflake-to-databricks-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "The customer is the public health department of a US state. Its infectious disease data warehouse takes in case reports and lab results from across the state, standardizes them, and distributes disease data to internal programs and to the local health agencies that respond on the ground. Two disease surveillance pipelines were in scope for this project.",
+    "url": "https://www.datafold.com/case-study/state-public-health-department-snowflake-to-databricks-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "The department has standardized on Databricks as its enterprise data platform. The infectious disease warehouse was the natural next step: the team behind it ran a mature data warehouse on Snowflake, and the department wanted that expertise and that product represented on the enterprise platform alongside its other programs.",
+    "url": "https://www.datafold.com/case-study/state-public-health-department-snowflake-to-databricks-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "The department set out to show that a mature, high-stakes public health data warehouse could be brought onto its enterprise Databricks platform without compromising the data that programs and local health agencies depend on. It now has both pipelines running on Databricks, every object validated against the source, and a codebase and runbook that its own team owns.",
+    "url": "https://www.datafold.com/case-study/state-public-health-department-snowflake-to-databricks-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "AstraZeneca | Datafold Case Study",
+    "url": "https://www.datafold.com/case-study/astrazeneca-informatica-to-dbt-cloud-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "A Regional Data Warehouse (RDW) built on AWS Redshift is the operational heart of AstraZeneca Canada’s entire sales team. The 100+ person team relies on the RDW for planning, execution, and tracking across a complex business.",
+    "url": "https://www.datafold.com/case-study/astrazeneca-informatica-to-dbt-cloud-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "to map Informatica’s lineage across the in-scope Redshift warehouse. That graph became the backbone for the",
+    "url": "https://www.datafold.com/case-study/astrazeneca-informatica-to-dbt-cloud-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "Evri | Datafold Case Study",
+    "url": "https://www.datafold.com/case-study/evri-sap-hana-and-talend-to-databricks-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "“Every company has a data warehouse, which absolutely everyone is relying on, that was created 10 or 15 years ago. Most of the people who understood it long since left the company, and very little is properly documented.”",
+    "url": "https://www.datafold.com/case-study/evri-sap-hana-and-talend-to-databricks-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "The successful HANA and Talend migration immediately opened the door to Evri’s next phase. Following Evri’s acquisition of DHL UK, the team kicked off the fourth Datafold engagement to migrate DHL’s Microsoft SQL Server data warehouse, including adjacent SSIS, SSRS, and SSAS services, to Databricks.",
+    "url": "https://www.datafold.com/case-study/evri-sap-hana-and-talend-to-databricks-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "Typeform | Datafold Case Study",
+    "url": "https://www.datafold.com/case-study/typeform-redshift-to-snowflake-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "(now part of Databricks). These tools work reasonably well for straightforward SQL translation, but they struggle with the complexity of modern enterprise environments—especially when you’re dealing with stacked systems that combine multiple ETL platforms, legacy warehouses, and decades of accumulated business logic embedded in stored procedures and workflows.",
+    "url": "https://www.datafold.com/blog/sis-datafold-better-partners-than-competitors/",
+    "pass": 1
+   },
+   {
+    "quote": "open source data warehouse",
+    "url": "https://www.toolmage.com/ja/tool/datafold/",
+    "pass": 3
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/datafold/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "FINN | Datafold Case Study",
+    "url": "https://www.datafold.com/case-study/finn/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "With Datafold, we're not just adding trust to our Snowflake instance, we're adding trust to our most important data that is getting activated via Hightouch. Data that's directly driving decisions, sending emails, and interfacing with our customers.",
+    "url": "https://www.datafold.com/case-study/nextbite/",
+    "pass": 1
+   },
+   {
+    "quote": "With Datafold, we’re not just adding trust to our Snowflake instance, we’re adding trust to our most important data that is getting activated via Hightouch. Data that’s directly driving decisions, sending emails, and interfacing with our customers.",
+    "url": "https://www.datafold.com/case-study/nextbite/",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/datafold/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/datafold/case-studies",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "The customer is the public health department of a US state. Its infectious disease data warehouse takes in case reports and lab results from across the state, standardizes them, and distributes disease data to internal programs and to the local health agencies that respond on the ground. Two disease surveillance pipelines were in scope for this project.",
+    "url": "https://www.datafold.com/case-study/state-public-health-department-snowflake-to-databricks-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "These pipelines feed disease case data to programs and local health agencies that act on it. The project’s sponsors were explicit at kickoff: any data loss or integrity issue would mean the project had failed. Every object had to be proven equivalent, not spot-checked.",
+    "url": "https://www.datafold.com/case-study/state-public-health-department-snowflake-to-databricks-migration/",
+    "pass": 1
+   },
+   {
+    "quote": "The department set out to show that a mature, high-stakes public health data warehouse could be brought onto its enterprise Databricks platform without compromising the data that programs and local health agencies depend on. It now has both pipelines running on Databricks, every object validated against the source, and a codebase and runbook that its own team owns.",
+    "url": "https://www.datafold.com/case-study/state-public-health-department-snowflake-to-databricks-migration/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "【1/21（木）東京】Claude ハンズオンセミナー ビジネス職向け初級編｜日常業務をAIで自動化する「正しい始め方」※AIの最前線を体験できる展示見学会つき",
+    "url": "https://dev.classmethod.jp/articles/dive-deep-into-modern-data-saas-about-datafold/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Datafold | Automate Data Engineering — AI-Powered Migrations ... — Datafold is the data engineering automation platform. AI-powered migrations delivered in weeks with guaranteed outcomes, plus data quality tools for CI/CD testing, monitoring, and AI agent integrations via MCP.",
+    "url": "https://www.datafold.com/",
+    "pass": 3
+   },
+   {
+    "quote": "データの信頼性を向上させるためのプラットフォーム「Datafold」を触...Datafold | AI搭載のデータ移行および品質テストプラットフォーム - T...Datafoldとは？機能や特徴・製品の概要まとめDatafold:データ移行を加速し、テストを自動化し、データスタック全体...Datafold利用企業のレビューまとめ - findy-tools.io — Datafoldは2020年にサンフランシスコで創業されたスタートアップです。創業からわずか1年でシリーズAに到達し、$20Mの資金調達に成功した実績から分かる通り、今注目を集めているデータ関連のSaaSカンパニーです。 Datafold Raises $20M Series A To Help Data Teams Deliver Reliable Products Faster | Business Wire Dat",
+    "url": "https://dev.classmethod.jp/articles/dive-deep-into-modern-data-saas-about-datafold/",
+    "pass": 3
+   },
+   {
+    "quote": "Datafold | AI搭載のデータ移行および品質テストプラットフォーム - T... — 自動化されたデータ移行と品質テストのためのAIプラットフォーム、Datafoldをご覧ください。 プロアクティブなCI/CDテストにより、6倍高速な移行と100%のデータパリティを実現します。 現代のデータエンジニアリングチーム向けです。",
+    "url": "https://www.toolmage.com/ja/tool/datafold/",
+    "pass": 3
+   },
+   {
+    "quote": "Datafoldとは？機能や特徴・製品の概要まとめ — Datafoldの特徴・機能について紹介。 Datafoldの製品概要やよく比較されるサービス、サポート範囲、コミュニティなど、Datafoldのおすすめポイントを解説します。",
+    "url": "https://findy-tools.io/products/datafold/689",
+    "pass": 3
+   },
+   {
+    "quote": "Datafold:データ移行を加速し、テストを自動化し、データスタック全体... — Datafoldは、データ移行、コードテスト、モニタリングを自動化することで重要なデータエンジニアリングワークフローを合理化し、高いデータ品質と信頼性を確保します。",
+    "url": "https://moge.ai/ja/product/datafold",
+    "pass": 3
+   },
+   {
+    "quote": "About Us | Datafold — Automate Data Engineering — At Datafold, we build specialized AI agents and tools that automate the most complex parts of data engineering: migrations, optimization, CI/CD, and data quality.",
+    "url": "https://www.datafold.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Services - DataFold — Get started DataFold All services Data Analytics AI Integration About Jose Blog Company Terms of service Privacy policy © 2026 DataFold Inc.",
+    "url": "https://datafold.co/en/products",
+    "pass": 3
+   },
+   {
+    "quote": "Datafold - Datafold — How a Datafold migration works, how to connect your systems, and how Datafold keeps your data secure.",
+    "url": "https://docs.datafold.com/welcome",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies | Real Results & Success Stories with Datafold — See how data teams use Datafold to improve data quality and streamline workflows with real-world case studies.",
+    "url": "https://www.datafold.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Datafold B2B Case Studies & Customer Successes — See how Datafold solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/datafold",
+    "pass": 3
+   },
+   {
+    "quote": "25 Datafold Case Studies, Success Stories, & Customer Stories — Narrow down 25 case studies by company size & industry to find out how Datafold works for a business like yours.",
+    "url": "https://www.featuredcustomers.com/vendor/datafold/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "FINN | Datafold Case Study — Using Datafold’s data diff within an automated CI setup, FINN’s data team was able to maintain high data quality without sacrificing model development and deployment speed.",
+    "url": "https://www.datafold.com/case-study/finn/",
+    "pass": 3
+   },
+   {
+    "quote": "Datafold Datafold Migration Agent — case studies & results ... — Customer case studies that used Datafold Datafold Migration Agent, documented from their original published sources.",
+    "url": "https://www.casestudydesk.com/product/datafold-datafold-migration-agent",
+    "pass": 3
+   },
+   {
+    "quote": "Datafold - Overview, News & Similar companies | ZoomInfo.com — Gather financial insights about Datafold, including details on funding rounds, investors, total funding, and acquisitions, to gain a comprehensive understanding of their financial strategy.",
+    "url": "https://www.zoominfo.com/c/datafold-inc/22105251",
+    "pass": 3
+   },
+   {
+    "quote": "Datafold 2026 Company Profile: Valuation, Funding & Investors ...Datafold – Company Insights & Financial Strength – 2026Datafold Information - RocketReachDatafold Revenue 2024: $2.2M Est. - getlatka.comDatafold - Company Profile - TracxnDatafold Stock Price, Funding, Valuation, Revenue & Financial ... — Sep 25, 2020 · Information on valuation, funding, cap tables, investors, and executives for Dat",
+    "url": "https://pitchbook.com/profiles/company/438322-24",
+    "pass": 3
+   },
+   {
+    "quote": "Datafold – Company Insights & Financial Strength – 2026 — Discover Datafold's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/datafold",
+    "pass": 3
+   },
+   {
+    "quote": "Datafold Information - RocketReachDatafold Revenue 2024: $2.2M Est. - getlatka.comDatafold - Company Profile - TracxnDatafold Stock Price, Funding, Valuation, Revenue & Financial ... — Datafold is a Data Infrastructure and Analytics, Software Development & Design, and Business/Productivity Software company located in New York, New York with $2.2 million in revenue and 36 employees. Sep 2, 2026 · H",
+    "url": "https://rocketreach.co/datafold-profile_b42a3dc4fe34c789",
+    "pass": 3
+   },
+   {
+    "quote": "Datafold Revenue 2024: $2.2M Est. - getlatka.com — Sep 2, 2026 · How many employees does Datafold have? Datafold had 32 employees in December 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/datafold.com",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Datafold (@datafoldcom) / Posts / X In October, we launched Datafold Monitors to help data teams catch and resolve data quality issues faster. Today, we have some big updates to the Datafold Monitor experience: REST API, recovery alerts, failed records CSVs, & more.",
+    "url": "https://x.com/datafoldcom",
+    "pass": 3
+   },
+   {
+    "quote": "Techmeme on X: \"Datafold, a data reliability startup that ... Datafold, a data reliability startup that automates the most tedious parts of data engineering workflows, raises a $20M Series A led by NEA and Amplify Partners (@techjournalist / SearchDataManagement) https://t.co/bXbDIRojTA https://t.co/MoAlkoqD4h",
+    "url": "https://x.com/Techmeme/status/1458335109497589760",
+    "pass": 3
+   },
+   {
+    "quote": "The next big data trend? @Datafold is building out data ... @Datafold is building out data reliability engineering and hopes it will become as popular as Site Reliability Engineering https://t.co/0x9VAsvIVF via @TTBusinessTech",
+    "url": "https://x.com/techjournalist/status/1458192972026155016",
+    "pass": 3
+   },
+   {
+    "quote": "Datafold (@datafoldcom) / Posts / X Nov 9, 2020 · With Datafold, neither has to be painful. Watch us walk through the new file diffing & MongoDB integration, enabling data teams to automate comparisons—no matter the format.",
+    "url": "https://x.com/datafoldcom",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Datafold - LinkedIn Datafold | 7,098 followers on LinkedIn. The fastest data platform migrations & data engineering automation | Datafold is the data engineering automation platform.",
+    "url": "https://www.linkedin.com/company/datafold",
+    "pass": 3
+   },
+   {
+    "quote": "Gleb Mezhanskiy - Datafold | LinkedInRichard Smith - Datafold | LinkedInLeo Folsom - Datafold | LinkedInClay Moeller - Datafold | LinkedInAlex Morozov - Datafold | LinkedInLisa Mezhanskaia - Operations @ Datafold – a data ... CEO & Founder of Datafold – the AI-powered modernization platform for data engineering… Experience: Datafold · Education: College of Law, New Zealand · Location: Greater Lond",
+    "url": "https://www.linkedin.com/in/glebmezh",
+    "pass": 3
+   },
+   {
+    "quote": "Richard Smith - Datafold | LinkedInLeo Folsom - Datafold | LinkedInClay Moeller - Datafold | LinkedInAlex Morozov - Datafold | LinkedInLisa Mezhanskaia - Operations @ Datafold – a data ... Experience: Datafold · Education: College of Law, New Zealand · Location: Greater London · 500+ connections on LinkedIn. View Richard Smith’s profile on LinkedIn, a professional community of... Oct 23, 2015 · So",
+    "url": "https://uk.linkedin.com/in/rsmith1989",
+    "pass": 3
+   },
+   {
+    "quote": "Leo Folsom - Datafold | LinkedInClay Moeller - Datafold | LinkedInAlex Morozov - Datafold | LinkedInLisa Mezhanskaia - Operations @ Datafold – a data ... Oct 23, 2015 · Solutions Engineer @ Datafold · Experience: Datafold · Education: Harvard School of Public Health · Location: Eugene · 500+ connections on LinkedIn. · Experience: Datafold · Education: Clemson University · Location: Charleston · 50",
+    "url": "https://www.linkedin.com/in/leo-folsom-97565736",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Datafold | San Francisco CA - FacebookDatafold - Datafold is proudly SOC 2 compliance. What does ...Datafold - Build your ideal data stack, all with... - FacebookDatafold - While good data is invaluable, bad data can...The New Stack - Data platform software provider Datafold...Datafold - We raised our Series A in 2021 to expand the...Facebook Dec 29, 2021 · What a year 2021 has been! From new feat",
+    "url": "https://www.facebook.com/datafoldcom/",
+    "pass": 3
+   },
+   {
+    "quote": "Datafold - Datafold is proudly SOC 2 compliance. What does ... Sep 2, 2021 · Datafold is proudly SOC 2 compliance. What does that mean? How does it benefit you? What did we learn? Let us tell you!",
+    "url": "https://www.facebook.com/datafoldcom/posts/datafold-is-proudly-soc-2-compliance-what-does-that-mean-how-does-it-benefit-you/895549917741825/",
+    "pass": 3
+   },
+   {
+    "quote": "Datafold - Build your ideal data stack, all with... - Facebook Dec 14, 2021 · Build your ideal data stack, all with open-source software. (An update is definitely planned for this one - stay tuned for 2022) https://www.datafold.com/.../the-modern-data-stack-open...",
+    "url": "https://www.facebook.com/datafoldcom/posts/build-your-ideal-data-stack-all-with-open-source-software-an-update-is-definitel/959705367992946/",
+    "pass": 3
+   },
+   {
+    "quote": "Datafold - While good data is invaluable, bad data can... Oct 7, 2021 · While good data is invaluable, bad data can cost ridiculous amounts. Don't learn that lesson the hard way. Instead, see how others paid the price for their bad data and set a course to not repeat those mistakes! https://www.datafold.com/.../enterprises-whose-bad-data...",
+    "url": "https://www.facebook.com/datafoldcom/posts/while-good-data-is-invaluable-bad-data-can-cost-ridiculous-amounts-dont-learn-th/917482612215222/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.datafold.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datafold.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datafold.com/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datafold.com/case-study/chg-healthcare-mysql-to-snowflake-migration/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datafold.com/case-study/faire-redshift-to-snowflake-migration/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datafold.com/case-study/eventbrite-presto-to-snowflake-migration/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datafold.com/case-study/rocket-money-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datafold.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datafold.com/case-study/nextbite/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datafold.com/case-study/qventus-snowflake-to-databricks-migration/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datafold.com/case-study/health-system-teradata-to-redshift-migration/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datafold.com/case-study/state-public-health-department-snowflake-to-databricks-migration/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datafold.com/case-study/astrazeneca-informatica-to-dbt-cloud-migration/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datafold.com/case-study/evri-sap-hana-and-talend-to-databricks-migration/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datafold.com/case-study/chg-healthcare-mysql-to-snowflake-migration/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datafold.com/case-study/typeform-redshift-to-snowflake-migration/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datafold.com/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datafold.com/blog/datafold-joins-databricks-delivery-provider-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datafold.com/blog/sis-datafold-better-partners-than-competitors/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datafold.com/case-study/evri-sap-hana-and-talend-to-databricks-migration/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.datafold.com/images/logos/qventus.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.datafold.com/images/logos/astrazeneca.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.datafold.com/images/logos/evri.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.datafold.com/images/logos/moodys.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.datafold.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dev.classmethod.jp/articles/dive-deep-into-modern-data-saas-about-datafold/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toolmage.com/ja/tool/datafold/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://findy-tools.io/products/datafold/689",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datadoghq.com/ja/newsroom/press-releases/datadog-country-manager-2024-02/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.mynavi.jp/techplus/article/20261008-5094951/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databusiness.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datacentermap.com/japan/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.datafold.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datafold.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://findy-tools.io/products/datafold/689",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://datafold.co/en/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datafold.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/datafold",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/datafold/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.datafold.com/case-study/finn/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/datafold-inc/22105251",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/438322-24",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/datafold",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/datafold-profile_b42a3dc4fe34c789",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/datafoldcom",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Techmeme/status/1458335109497589760",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/techjournalist/status/1458192972026155016",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/datafold",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/glebmezh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/rsmith1989",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/leo-folsom-97565736",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/datafoldcom/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/datafoldcom/posts/datafold-is-proudly-soc-2-compliance-what-does-that-mean-how-does-it-benefit-you/895549917741825/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/datafoldcom/posts/build-your-ideal-data-stack-all-with-open-source-software-an-update-is-definitel/959705367992946/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/datafoldcom/posts/while-good-data-is-invaluable-bad-data-can-cost-ridiculous-amounts-dont-learn-th/917482612215222/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/datafoldcom",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Datafold 日本 導入",
+   "results": [
+    "https://www.datafold.com/",
+    "https://dev.classmethod.jp/articles/dive-deep-into-modern-data-saas-about-datafold/",
+    "https://www.toolmage.com/ja/tool/datafold/",
+    "https://findy-tools.io/products/datafold/689",
+    "https://moge.ai/ja/product/datafold",
+    "https://findy-tools.io/products/datafold/689/reviews",
+    "https://ainiche.net/ja/tools/datafold"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Datafold 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.datadoghq.com/ja/newsroom/press-releases/datadog-country-manager-2024-02/",
+    "https://news.mynavi.jp/techplus/article/20261008-5094951/",
+    "https://www.databusiness.co.jp/",
+    "https://www.datacentermap.com/japan/",
+    "https://job.mynavi.jp/28/pc/search/corp77451/outline.html",
+    "https://www.netapp.com/ja/company/",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Datafold Japan",
+   "results": [
+    "https://www.datafold.com/",
+    "https://www.datafold.com/about/",
+    "https://findy-tools.io/products/datafold/689",
+    "https://datafold.co/en/products",
+    "https://docs.datafold.com/welcome",
+    "http://datafold.org/",
+    "https://ainiche.net/ja/tools/datafold"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Datafold manufacturing customer case study",
+   "results": [
+    "https://www.datafold.com/case-studies/",
+    "https://www.casestudies.com/company/datafold",
+    "https://www.featuredcustomers.com/vendor/datafold/case-studies",
+    "https://www.datafold.com/case-study/finn/",
+    "https://www.casestudydesk.com/product/datafold-datafold-migration-agent",
+    "https://www.casestudies.com/company/datafold/case-study/nutrafol-saves-100-hours-per-month-with-datafold",
+    "https://www.casestudydesk.com/case-study/fanduel-datafold-6-months-saved"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Datafold white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.databricks.com/partners",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Datafold founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/datafold-inc/22105251",
+    "https://pitchbook.com/profiles/company/438322-24",
+    "https://compworth.com/company/datafold",
+    "https://rocketreach.co/datafold-profile_b42a3dc4fe34c789",
+    "https://getlatka.com/companies/datafold.com",
+    "https://tracxn.com/d/companies/datafold/__MBJhFQ_35uAj6NGOiVPlS_b-6Ei4z2CiQ2ossxk28pk",
+    "https://www.cbinsights.com/company/datafold/financials"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Datafold",
+   "results": [
+    "https://note.com/beloved_tomoka",
+    "https://note.com/tag/オデュッセイア",
+    "https://note.com/tag/フランスデモ",
+    "https://note.com/winracingclub",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/araratsan/n/n1c8ff4156c80",
+    "https://note.com/tsukune64__/n/ncd50947830b8"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Datafold",
+   "results": [
+    "https://x.com/datafoldcom",
+    "https://x.com/Techmeme/status/1458335109497589760",
+    "https://x.com/techjournalist/status/1458192972026155016",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://x.com/philoaftermath",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x/download-the-x-app"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Datafold",
+   "results": [
+    "https://www.linkedin.com/company/datafold",
+    "https://www.linkedin.com/in/glebmezh",
+    "https://uk.linkedin.com/in/rsmith1989",
+    "https://www.linkedin.com/in/leo-folsom-97565736",
+    "https://www.linkedin.com/in/claymoeller",
+    "https://www.linkedin.com/in/alex-morozov-54b5081aa",
+    "https://www.linkedin.com/in/lisamezh"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Datafold",
+   "results": [
+    "https://www.facebook.com/datafoldcom/",
+    "https://www.facebook.com/datafoldcom/posts/datafold-is-proudly-soc-2-compliance-what-does-that-mean-how-does-it-benefit-you/895549917741825/",
+    "https://www.facebook.com/datafoldcom/posts/build-your-ideal-data-stack-all-with-open-source-software-an-update-is-definitel/959705367992946/",
+    "https://www.facebook.com/datafoldcom/posts/while-good-data-is-invaluable-bad-data-can-cost-ridiculous-amounts-dont-learn-th/917482612215222/",
+    "https://www.facebook.com/thenewstack/posts/data-platform-software-provider-datafold-recently-launched-an-open-source-data-p/5128977977215617/",
+    "https://www.facebook.com/datafoldcom/posts/we-raised-our-series-a-in-2021-to-expand-the-proactive-approach-to-data-quality-/968509487112534/",
+    "https://www.facebook.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Datafold note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Datafold X 投稿",
+   "results": [
+    "https://x.com/datafoldcom",
+    "https://www.datafold.com/",
+    "https://docs.datafold.com/welcome",
+    "http://datafold.org/",
+    "https://docs.datafold.com/classic/welcome",
+    "https://www.datafold.com/data-quality-platform/",
+    "https://x.com/i/trending/2123016034932465962"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部36頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部36頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部36頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部36頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部36頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部36頁・検索12回）"
+ }
+}

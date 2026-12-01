@@ -1,0 +1,466 @@
+{
+ "name": "GREEN FUNDINGの3Dプリンター支援者",
+ "en": "GREEN FUNDING 3D printer backers",
+ "aliases": [
+  "グリーンファンディング"
+ ],
+ "context": "C。同上",
+ "kind": "market",
+ "researched_at": "2026-12-01T05:22:14.360113+00:00",
+ "evidence": {
+  "項目6_聞いてくること": [
+   {
+    "quote": "FAQ about these campaigns",
+    "url": "https://www.gizmocrowd.com/post/3-best-3d-printers-for-small-business-on-kickstarter-this-week",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "GREEN FUNDING （グリーンファンディング） - X GREEN FUNDING （グリーンファンディング） - X X https://x.com > GREENFUNDING_JP > all",
+    "url": "https://x.com/GREENFUNDING_JP/all",
+    "pass": 3
+   },
+   {
+    "quote": "GREEN FUNDING （グリーンファンディング） on X ... GREEN FUNDING （グリーンファンディング） on X ... X https://x.com > @GREENFUNDING_JP",
+    "url": "https://x.com/GREENFUNDING_JP/status/2096877734878461985",
+    "pass": 3
+   }
+  ]
+ },
+ "figures": {},
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://www.makuake.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000053.000116374.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makuake.com/project/nexus-3d/sct/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2205/11/news019.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makuake.co.jp/news/archives/365",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E962tH313c2BgUo5owPtBm7lWWbG6DJVuDEhWiPLIJrIJLsb-sWU1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://camp-fire.jp/projects/429755/view?srsltid=AY6E962vV81Zx_o9Q46gHDMyDbc5wybXI_mBXcyULZZ5e-MQQjF9LY3q",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://camp-fire.jp/projects/776305/view/backers?srsltid=AY6E962mf0elpvZNt5pxrE80dg_FsnegtRsFwF-tiQ9t3sin4PYNhNeu",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://camp-fire.jp/projects/585276/view?srsltid=AY6E9617Q1kDRPRygg0YQYdJ4XgfXyq0iANygNFv7b9B1WwQqUH11zBG",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://campfire.co.jp/press/2020/04/01/princube-bestever/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://greenfunding.jp/skhonpo/projects/search?category_id=27",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000010.000063922.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://greenfunding.jp/skhonpo/projects/8730/activities/37950",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://greenfunding.jp/portals/pages/EasyThreedK9_7159_C",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://greenfunding.jp/portals/ranking?page=13",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.kickstarter.com/projects/1763117873/fibreseeker-3-the-first-personal-continuous-fibre-3d-printer/description?comment=Q29tbWVudC00NjgzMTcxNw%3D%3D",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kickstarter.com/projects/longer3d/longer-eprint-the-worlds-1st-dual-head-personal-uv-printer/community?category_id=334&ref=discovery_category_popular&total_hits=56280",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kickstarter.com/projects/clura/enclosure",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kickstarter.com/projects/taigaminiatures/planet-shark/rewards",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kickstarter.com/projects/3dprinteracademy/3d-printable-pinball-machine-2-by-3d-printer-academy",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://nomolk.hatenablog.com/entry/2025/06/08/230607",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.sharelab.jp/tag/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%83%95%E3%82%A1%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://idarts.co.jp/3dp/tiko-3d-printer-down/?srsltid=AY6E96266S2WsHABD4V7Hd9oUnDbF1vn99kDRIabHTa2hVFFbyKPqaXJ",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/eufyMakeOfficial/comments/1kss3rk/should_i_back_the_kickstarter_or_wait_for_retail/?tl=ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2205/19/news038.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/groups/1758455178152535/posts/1931215244209860/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.3dprintingjournal.com/p/02-22-2017-the-creators-of-the-kickstarter",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dprint.com/334287/kickstarter-is-testing-the-next-wave-of-desktop-3d-printing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gizmocrowd.com/post/3-best-3d-printers-for-small-business-on-kickstarter-this-week",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://all3dp.com/4/3d-printing-kickstarter-the-good-the-bad-and-the-ugly/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/GREENFUNDING_JP/all",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/GREENFUNDING_JP/status/2096877734878461985",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Makuake 3Dプリンター プロジェクト 支援総額 支援者数",
+   "results": [
+    "https://www.makuake.com/",
+    "https://prtimes.jp/main/html/rd/p/000000053.000116374.html",
+    "https://www.makuake.com/project/nexus-3d/sct/",
+    "https://monoist.itmedia.co.jp/mn/articles/2205/11/news019.html",
+    "https://www.makuake.co.jp/news/archives/365",
+    "https://bottleship-consulting.com/blogs/ecoperation/makuake-crowdfunding-ec-guide?srsltid=AY6E960ovnitZARRMeNme02vR1fLyaOksgRaYtUN5Lsn-GAQi30spkej",
+    "https://www.youtube.com/watch?v=nFV3Ufa-G58",
+    "https://lp-mk-2.makuake.com/article/065",
+    "https://note.com/poco_c/n/nd2288d9ca0b1",
+    "https://prtimes.jp/main/html/rd/p/000000326.000036381.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "CAMPFIRE 3Dプリンター 支援総額 支援者",
+   "results": [
+    "https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E962tH313c2BgUo5owPtBm7lWWbG6DJVuDEhWiPLIJrIJLsb-sWU1",
+    "https://camp-fire.jp/projects/429755/view?srsltid=AY6E962vV81Zx_o9Q46gHDMyDbc5wybXI_mBXcyULZZ5e-MQQjF9LY3q",
+    "https://camp-fire.jp/projects/776305/view/backers?srsltid=AY6E962mf0elpvZNt5pxrE80dg_FsnegtRsFwF-tiQ9t3sin4PYNhNeu",
+    "https://camp-fire.jp/projects/585276/view?srsltid=AY6E9617Q1kDRPRygg0YQYdJ4XgfXyq0iANygNFv7b9B1WwQqUH11zBG",
+    "https://campfire.co.jp/press/2020/04/01/princube-bestever/",
+    "https://camp-fire.jp/projects/569435/view?srsltid=AY6E960vANQv_F_LbVfJubBuURNNHU6ykcqumS25mHIz8hBh2cHGO-jR",
+    "https://idarts.co.jp/3dp/phrozen-make-campfire/?srsltid=AY6E962AE9E8bJ_w4nj2oaw9SPAipCCdv38MbTmzNOqoG9R7KvNC5yxk",
+    "https://camp-fire.jp/projects/844986/view?srsltid=AY6E9620y_dTNKzYd1ssDlfA0g3Y-WfOJyrKuVLHMt8SiwswDxq-Xgcj",
+    "https://news.sharelab.jp/tag/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%83%95%E3%82%A1%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "GREEN FUNDING 3Dプリンター 支援総額",
+   "results": [
+    "https://greenfunding.jp/skhonpo/projects/search?category_id=27",
+    "https://prtimes.jp/main/html/rd/p/000000010.000063922.html",
+    "https://greenfunding.jp/skhonpo/projects/8730/activities/37950",
+    "https://greenfunding.jp/portals/pages/EasyThreedK9_7159_C",
+    "https://greenfunding.jp/portals/ranking?page=13",
+    "https://greenfunding.jp/skhonpo/projects/8710/activities/37871",
+    "https://greenfunding.jp/portals/pages/GREENAWARD_2025",
+    "https://greenfunding.jp/about",
+    "https://greenfunding.jp/skhonpo",
+    "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-subsidy-guide-2026"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:kickstarter.com 3D printer backers pledged",
+   "results": [
+    "https://www.kickstarter.com/projects/1763117873/fibreseeker-3-the-first-personal-continuous-fibre-3d-printer/description?comment=Q29tbWVudC00NjgzMTcxNw%3D%3D",
+    "https://www.kickstarter.com/projects/longer3d/longer-eprint-the-worlds-1st-dual-head-personal-uv-printer/community?category_id=334&ref=discovery_category_popular&total_hits=56280",
+    "https://www.kickstarter.com/projects/clura/enclosure",
+    "https://www.kickstarter.com/projects/taigaminiatures/planet-shark/rewards",
+    "https://www.kickstarter.com/projects/3dprinteracademy/3d-printable-pinball-machine-2-by-3d-printer-academy",
+    "https://www.kickstarter.com/projects/3dprinteracademy/design-for-3d-printing-useful-things-with-blender",
+    "https://www.kickstarter.com/projects/printrbot/printrbot-your-first-3d-printer",
+    "https://www.kickstarter.com/projects/sculptify/david-the-next-step-in-3d-printing",
+    "https://www.kickstarter.com/projects/proforge-3d-printer/proforge5/comments",
+    "https://www.kickstarter.com/projects/coprint3d/co-print-multi-filament-module-for-all-bowden-3d-printer"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "卓上3Dプリンター クラウドファンディング 遅延 不満 コメント",
+   "results": [
+    "https://nomolk.hatenablog.com/entry/2025/06/08/230607",
+    "https://news.sharelab.jp/tag/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%83%95%E3%82%A1%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0/",
+    "https://idarts.co.jp/3dp/tiko-3d-printer-down/?srsltid=AY6E96266S2WsHABD4V7Hd9oUnDbF1vn99kDRIabHTa2hVFFbyKPqaXJ",
+    "https://www.youtube.com/watch?v=XOCeOdFFUSs",
+    "https://www.reddit.com/r/eufyMakeOfficial/comments/1kss3rk/should_i_back_the_kickstarter_or_wait_for_retail/?tl=ja",
+    "https://monoist.itmedia.co.jp/mn/articles/2205/19/news038.html",
+    "https://fabscene.com/tag/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%83%95%E3%82%A1%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0/",
+    "https://3druck.com/ja/%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E3%81%A8%E8%A3%BD%E5%93%81/3d%E3%83%8F%E3%83%96-%E3%83%88%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88-10%E6%9C%88%E5%8F%B7-4024274/",
+    "https://www.reddit.com/r/3DDruck/comments/1qxsbwe/der_vielversprechendste_3ddrucker_den_niemand/?tl=ja",
+    "https://little-link.jp/crowdfunding-failure-examples/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "GREEN FUNDING 3D printer backers desktop 3D printer crowdfunding backers pledged delay complaints reviews",
+   "results": [
+    "https://www.youtube.com/watch?v=s9deNcysgts",
+    "https://www.facebook.com/groups/1758455178152535/posts/1931215244209860/",
+    "https://www.3dprintingjournal.com/p/02-22-2017-the-creators-of-the-kickstarter",
+    "https://3dprint.com/334287/kickstarter-is-testing-the-next-wave-of-desktop-3d-printing/",
+    "https://www.gizmocrowd.com/post/3-best-3d-printers-for-small-business-on-kickstarter-this-week",
+    "https://all3dp.com/4/3d-printing-kickstarter-the-good-the-bad-and-the-ugly/",
+    "https://www.reddit.com/r/3Dprinting/comments/3oq6c4/a_15m_kickstarter_project_fails_leaving_most/",
+    "https://www.youtube.com/watch?v=xlmN164P6xw",
+    "https://3dprintingspace.com/t/what-are-your-thoughts-on-crowd-funded-3d-printers/1478",
+    "https://3dprint.com/321431/snapmaker-u1-becomes-kickstarters-most-funded-3d-printer-project/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com GREEN FUNDINGの3Dプリンター支援者",
+   "results": [
+    "https://note.com/sunstella_3d/n/n907f925ef7b5",
+    "https://note.com/tokyomakers/n/n392f48b2152a",
+    "https://note.com/tatsuki_sp/n/n6ff342779095",
+    "https://note.com/nagoya_ura/n/n2258ad34aaeb",
+    "https://note.com/anri_vc/n/n8b747d4a3b22",
+    "https://note.com/7seaspasta/n/necc9382b5cda",
+    "https://note.com/bunguo/n/nf0bc7f0e55c0",
+    "https://note.com/overseabusiness/n/n94592eb6f421",
+    "https://note.com/tenten2021/n/n6c9e5216b9d4",
+    "https://note.com/global_bizz/n/nf5a3de168692"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com GREEN FUNDINGの3Dプリンター支援者",
+   "results": [
+    "https://x.com/numapond_Green",
+    "https://x.com/GREENFUNDING_JP/all",
+    "https://x.com/scantech_japan",
+    "https://x.com/rim_corp",
+    "https://x.com/tokyomakers/with_replies?lang=cs",
+    "https://x.com/latticeandlife",
+    "https://x.com/flashforge_jp",
+    "https://x.com/seikid1",
+    "https://x.com/XTJPOfficial/all",
+    "https://x.com/MAKERA_JP/status/2123710443629723899"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com GREEN FUNDINGの3Dプリンター支援者",
+   "results": [
+    "https://jp.linkedin.com/pulse/meshys-nearly-400m-funding-brings-15b-i7h4e?tl=ja",
+    "https://sg.linkedin.com/in/chevykok",
+    "https://www.linkedin.com/in/xiaoyue-cathy-liu-b4a5819",
+    "https://jp.linkedin.com/company/visionpathtech",
+    "https://jp.linkedin.com/in/sanjeevkmall",
+    "https://jp.linkedin.com/in/gaku-sagara-186248415/ja",
+    "https://jp.linkedin.com/in/redion",
+    "https://jp.linkedin.com/in/sunil-sharma-78172267",
+    "https://jp.linkedin.com/in/dilapsky-xiahan-li/ja",
+    "https://jp.linkedin.com/company/madehere-mro"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com GREEN FUNDINGの3Dプリンター支援者",
+   "results": [
+    "https://www.facebook.com/100064795626576/videos/%E3%82%B3%E3%82%B9%E3%83%91%E3%81%AE3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BCeasythreed-k9%E3%81%A7%E6%89%8B%E8%BB%BD%E3%81%AB%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E3%82%92%E6%A5%BD%E3%81%97%E3%82%82%E3%81%86/933621977863406/",
+    "https://www.facebook.com/greenfunding.jp/mentions/",
+    "https://www.facebook.com/greenfunding.jp/videos/%E3%82%A2%E3%83%AB%E3%83%9F%E7%9C%9F%E9%8D%AE%E3%82%92%E5%89%8A%E3%82%8A%E3%82%B0%E3%83%83%E3%82%BA%E5%88%B6%E4%BD%9C%E3%81%8B%E3%82%89%E5%BB%83%E7%9B%A4%E9%83%A8%E5%93%81%E3%81%AE%E4%BF%AE%E7%90%86%E3%81%BE%E3%81%A7%E3%81%93%E3%81%AA%E3%81%99-%E6%AC%A1%E4%B8%96%E4%BB%A3%E3%83%87%E3%82%B9%E3%82%AF%E3%83%88%E3%83%83%E3%83%97cncmakera-z1/3489427951252915/",
+    "https://www.facebook.com/xToolJP/posts/-%E6%94%AF%E6%8F%B4%E7%B7%8F%E9%A1%8D3%E5%84%84%E5%86%86%E7%AA%81%E7%A0%B4%E6%8E%A8%E3%81%97%E6%B4%BBexpo%E3%81%A7xtool%E3%81%AE%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E3%82%92%E4%BD%93%E9%A8%93green-funding%E3%81%A7%E5%AE%9F%E6%96%BD%E4%B8%AD%E3%81%AExtool-o1-omni-printer%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%8C%E6%94%AF%E6%8F%B4/1004390006005315/",
+    "https://www.facebook.com/100064795626576/videos/%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%B3%E7%B2%BE%E5%BA%A6002mm%E3%81%AE%E5%AE%B6%E5%BA%AD%E7%94%A83d%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%8A%E3%83%BCcr-scan-otter/822720976515960/",
+    "https://www.facebook.com/greenfunding.jp/videos/%E3%82%A2%E3%83%AB%E3%83%9F%E7%9C%9F%E9%8D%AE%E3%82%92%E5%89%8A%E3%82%8A%E3%82%B0%E3%83%83%E3%82%BA%E5%88%B6%E4%BD%9C%E3%81%8B%E3%82%89%E5%BB%83%E7%9B%A4%E9%83%A8%E5%93%81%E3%81%AE%E4%BF%AE%E7%90%86%E3%81%BE%E3%81%A7%E3%81%93%E3%81%AA%E3%81%99-%E6%AC%A1%E4%B8%96%E4%BB%A3%E3%83%87%E3%82%B9%E3%82%AF%E3%83%88%E3%83%83%E3%83%97cncmakera-z1/1659141329168255/",
+    "https://www.facebook.com/100064795626576/videos/%E6%9B%B2%E7%B7%9A%E3%82%84%E7%89%B9%E6%AE%8A%E3%81%AA%E5%BD%A2%E7%8A%B6%E3%82%82%E6%B8%AC%E3%82%8C%E3%82%8B-%E3%82%B3%E3%83%AD%E3%82%B3%E3%83%AD%E8%BB%A2%E3%81%8C%E3%81%99%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%83%A1%E3%82%B8%E3%83%A3%E3%83%BCneorulergo/431500116048419/",
+    "https://www.facebook.com/100064795626576/videos/%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%B3%E7%B2%BE%E5%BA%A6002mm%E7%B2%BE%E5%BA%A6%E3%81%A8%E3%82%B9%E3%83%94%E3%83%BC%E3%83%89%E3%82%92%E5%85%BC%E3%81%AD%E5%82%99%E3%81%88%E3%81%9F3d%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%8A%E3%83%BCcr-scan-raptor/1204527510578644/",
+    "https://www.facebook.com/100064795626576/videos/%E5%86%8D%E6%8E%B2%E8%BC%89%E9%87%8D%E3%81%9514kg%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%E3%82%84%E3%82%B9%E3%83%9E%E3%83%9B%E3%81%A8%E9%80%A3%E5%8B%95%E3%81%99%E3%82%8B%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC%E5%BD%AB%E5%88%BB%E6%A9%9Frunmecy-d4-%E5%87%BA%E5%85%B8yy-store-%E3%82%B9%E3%83%9E%E3%83%9B%E3%82%84%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%E3%81%AB%E7%B9%8B%E3%81%92%E3%82%8B%E3%81%A0%E3%81%91%E3%81%A7%E6%96%87%E5%AD%97%E3%82%84%E7%94%BB%E5%83%8F%E3%82%92%E7%B0%A1%E5%8D%98%E3%81%AB%E5%BD%AB%E5%88%BB%E3%81%97%E3%81%9F%E3%82%8A/1945014840017721/",
+    "https://www.facebook.com/greenfunding.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "GREEN FUNDINGの3Dプリンター支援者 note 社長",
+   "results": [
+    "https://greenfunding.jp/about",
+    "https://greenfunding.jp/skhonpo/projects/search?category_id=27",
+    "https://note.com/sunstella_3d/n/n907f925ef7b5",
+    "https://prtimes.jp/main/html/rd/p/000000010.000063922.html",
+    "https://greenfunding.jp/portals/pages/GREENAWARD_2025",
+    "https://note.com/shibababa0827/n/n60e80a67448d",
+    "https://note.com/cfnews_league/n/n188f63314847",
+    "https://mmdlabo.jp/interview/detail_1415.html",
+    "https://greenfunding.jp/portals/ranking?page=13",
+    "https://greenfunding.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "GREEN FUNDINGの3Dプリンター支援者 X 投稿",
+   "results": [
+    "https://greenfunding.jp/portals/pages/EasyThreedK9_7159_C",
+    "https://x.com/GREENFUNDING_JP/status/2096877734878461985",
+    "https://prtimes.jp/main/html/rd/p/000000010.000063922.html",
+    "https://greenfunding.jp/skhonpo/projects/search?category_id=27",
+    "https://www.instagram.com/p/DeeHsiwjx65/",
+    "https://greenfunding.jp/portals/pages/GREENAWARD_2025",
+    "https://camp-fire.jp/projects/569435/view?srsltid=AY6E962jTmS9szi6CKmzNndt9y5ihxmBJkMaDsHfVyj1rYXPQWaob4EK",
+    "https://greenfunding.jp/portals/touch_and_try",
+    "https://ascii.jp/elem/000/004/436/4436664/",
+    "https://x.com/GREENFUNDING_JP/status/2097260960201539662"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "GREEN FUNDING 3D printer backers site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/posts/graham-frank_icon-construction-constructiontech-activity-7515799682489683969-T13S",
+    "https://www.linkedin.com/posts/aulium_additivedrives-3dprinting-electricmotors-activity-7424413995454869504-6Kxh",
+    "https://www.linkedin.com/in/mark-peng-724ab05",
+    "https://www.linkedin.com/in/marahitner",
+    "https://www.linkedin.com/posts/autonomousevent_atomic-machines-has-emerged-from-6-years-activity-7514312503150100480-KFmN",
+    "https://www.linkedin.com/in/verdugod",
+    "https://www.linkedin.com/top-content/finance/venture-capital-funding/venture-funding-for-robotics-and-space-technology/",
+    "https://www.linkedin.com/pulse/meshys-nearly-400m-funding-brings-15b-i7h4e",
+    "https://www.linkedin.com/in/dimastar",
+    "https://www.linkedin.com/in/cameron-huggins-2417a3131"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "項目1_分母": "記載なし（読んだ32頁・検索13回）",
+  "項目2_払う困りごと": "記載なし（読んだ32頁・検索13回）",
+  "項目3_目の高さ": "記載なし（読んだ32頁・検索13回）",
+  "項目4_比較相手": "記載なし（読んだ32頁・検索13回）",
+  "項目5_選ばれない理由": "記載なし（読んだ32頁・検索13回）",
+  "項目7_払う額": "記載なし（読んだ32頁・検索13回）",
+  "項目8_導入後の変化": "記載なし（読んだ32頁・検索13回）",
+  "項目9_決め方": "記載なし（読んだ32頁・検索13回）",
+  "項目C_支援の形": "記載なし（読んだ32頁・検索13回）"
+ }
+}

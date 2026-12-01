@@ -1,0 +1,424 @@
+{
+ "name": "Datanitro",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Technology / B2B Infrastructure｜未接触",
+ "researched_at": "2026-12-01T05:10:41.284923+00:00",
+ "official_url": "http://datanitro.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "It's the easiest way to get data in to and out of Excel, to automate your workflow, and to run sophisticated mathematical, statistical, or financial calculations in your spreadsheet.",
+    "url": "https://www.ycombinator.com/companies/datanitro",
+    "pass": 3
+   },
+   {
+    "quote": "Founder at Espresso AI. We use ML to optimize compute, starting with Snowflake bills.",
+    "url": "https://www.ycombinator.com/companies/datanitro",
+    "pass": 3
+   },
+   {
+    "quote": "4.CheckTrial中可以发现通过读取注册表中相应项的vsetting和firstsetting值，分别对10取模后，计算两者的最大值，结果等于4就判定版本为ENTERPRISE",
+    "url": "http://hunao.vip/?id=32",
+    "pass": 3
+   },
+   {
+    "quote": "7.修改后再打开DataNitro Diagnostic来看看，发现Trial处变为False，版本已经是ENTERPRISE",
+    "url": "http://hunao.vip/?id=32",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "DataNitro : We speed up Excel. - Y Combinator — DataNitro : We speed up Excel. - Y Combinator Y Combinator https://www.ycombinator.com > data...",
+    "url": "https://www.ycombinator.com/companies/datanitro",
+    "pass": 3
+   },
+   {
+    "quote": "DataNitro 插件介绍 - 别跟我这儿胡闹 — DataNitro 插件介绍 - 别跟我这儿胡闹 hunao.vip http://hunao.vip > ...",
+    "url": "http://hunao.vip/?id=32",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://datanitro.com",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.denodo.com/ja/press-release/2022-08-31/denodo-japan-momentum.html2022-08-31/denodo-japan-momentum.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japan.zdnet.com/article/35243349/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hitachi-solutions.co.jp/datavirtualization/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datarobot.com/jp/resources/suntory-use-cases/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://products.sint.co.jp/siob/price/distributor",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.infinicloud.com/agencypartner.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=168",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/datanitro",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tanita.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://hunao.vip/?id=32",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://internationaldataspaces.org/the-next-generation-data-infrastructure-in-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://f7i.ai/blog/beyond-the-hype-successful-case-studies-of-data-science-in-manufacturing-how-to-replicate-them",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://goamplifi.com/knowledge-base/case-study-6-case-studies-of-data-management-success-in-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.usadata.com/data/reseller-solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.totalum.app/blog/white-label-ai-app-builder-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/datanet_IT",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/340769-80",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://techcrunch.com/2025/03/19/analytics-company-dataminr-secures-85m-to-fund-growth/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/datamicron/__2vGTP6gPhmuRkxNKJFZH7ez4mPvkoidu5iQc849tuuo",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Datanitro 日本 導入",
+   "results": [
+    "https://www.denodo.com/ja/press-release/2022-08-31/denodo-japan-momentum.html2022-08-31/denodo-japan-momentum.html",
+    "https://japan.zdnet.com/article/35243349/",
+    "https://www.hitachi-solutions.co.jp/datavirtualization/",
+    "https://www.datarobot.com/jp/resources/suntory-use-cases/",
+    "https://www.marketing.nssol.nipponsteel.com/solution/predictive-ai/datarobot/",
+    "https://www.datadoghq.com/ja/",
+    "https://www.nttdata.com/jp/ja/lineup/datarobot/",
+    "https://www.dataiku.com/ja",
+    "https://www.nttdata-kansai.co.jp/DataRobot/",
+    "https://www.loot-drop.io/startup/1587-datanitro"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Datanitro 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://products.sint.co.jp/siob/price/distributor",
+    "https://partner.infinicloud.com/agencypartner.html",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=168",
+    "https://b-seeds.com/",
+    "https://www.bizhawkeye.ne.jp/agency/",
+    "https://www.wadax.ne.jp/company/agent/",
+    "https://dairitenboshu.com/search/category_1",
+    "https://www.dynamic-g.jp/partner/",
+    "https://www.koaglobal.com/corporate/offices/distributors1"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Datanitro Japan",
+   "results": [
+    "https://www.ycombinator.com/companies/datanitro",
+    "https://www.tanita.co.jp/",
+    "http://hunao.vip/?id=32",
+    "https://internationaldataspaces.org/the-next-generation-data-infrastructure-in-japan/",
+    "https://stackoverflow.com/questions/37533131/getting-ask-price-on-bloomberg-using-python-api",
+    "https://aimotive.com/w/ai-powered-data-virtualization-comes-to-japan",
+    "https://www.jetro.go.jp/en/jgc/interviews/2023/9332d4b05c389301.html",
+    "https://www.morethantokyo.com/",
+    "https://asia.nikkei.com/politics/defense/japan-in-talks-to-use-nato-s-defense-tech-accelerator",
+    "https://www.loot-drop.io/startup/1587-datanitro"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Datanitro manufacturing customer case study",
+   "results": [
+    "https://www.factbird.com/resources/case-studies",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://f7i.ai/blog/beyond-the-hype-successful-case-studies-of-data-science-in-manufacturing-how-to-replicate-them",
+    "https://goamplifi.com/knowledge-base/case-study-6-case-studies-of-data-management-success-in-manufacturing",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962Pz9Kyw0CThpmPVcAFchhQ35yXlm_yARpunZnsnoOBkz-D0x4u",
+    "https://www.sciencedirect.com/science/article/pii/S1877050922023134",
+    "https://c3.ai/customers",
+    "https://www.insightsoftware.com/resources/case-studies",
+    "https://www.scitepress.org/Papers/2019/81162/81162.pdf",
+    "https://www.loot-drop.io/startup/1587-datanitro"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Datanitro white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.usadata.com/data/reseller-solutions",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://www.totalum.app/blog/white-label-ai-app-builder-2026",
+    "https://www.synchub.io/partner",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://intandem.vcita.com/partner-program",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://webinone.com/reseller-program",
+    "https://www.nutanix.com/partners/resellers"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Datanitro founded funding employees revenue",
+   "results": [
+    "https://growjo.com/company/datanet_IT",
+    "https://pitchbook.com/profiles/company/340769-80",
+    "https://techcrunch.com/2025/03/19/analytics-company-dataminr-secures-85m-to-fund-growth/",
+    "https://tracxn.com/d/companies/datamicron/__2vGTP6gPhmuRkxNKJFZH7ez4mPvkoidu5iQc849tuuo",
+    "https://www.zoominfo.com/pic/dataminr-inc/347570651",
+    "https://pitchbook.com/profiles/company/1414727-74",
+    "https://multiples.vc/private-comps/dataminr",
+    "https://getlatka.com/companies/dataminr",
+    "https://www.forbes.com/sites/annatong/2026/09/22/this-25-year-old-raised-over-100-million-for-his-ai-data-startup-at-a-4-billion-valuation/",
+    "https://pitchbook.com/profiles/company/61698-25"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Datanitro",
+   "results": [
+    "https://note.com/tag/vm/investment_money/index-NASDAQ",
+    "https://note.com/fab_kanano",
+    "https://note.com/winracingclub",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/taida_reizi/n/ncf7255a9db72"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Datanitro",
+   "results": [
+    "https://x.com/KIRNEILL/status/1993414963818643911",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://jf.x.com/images/media-preview/2095828865230979258",
+    "https://x.com/",
+    "https://x.com/G23F",
+    "https://help.x.com/en",
+    "https://x.com/ironspread",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com Datanitro",
+   "results": [
+    "https://uk.linkedin.com/in/matt-wilcock-439a6480",
+    "https://www.linkedin.com/in/espressoben",
+    "https://www.linkedin.com/in/jinaiah",
+    "https://www.linkedin.com/in/brian-prasun",
+    "https://www.linkedin.com/in/atifzafar",
+    "https://ca.linkedin.com/in/hky404",
+    "https://in.linkedin.com/in/sreedevi-nagendran-240173197",
+    "https://www.linkedin.com/in/jodieadolfson",
+    "https://www.linkedin.com/in/rbirky1"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com Datanitro",
+   "results": [
+    "https://www.facebook.com/nitronetcom/",
+    "https://www.facebook.com/capnhatkienthucykhoa/posts/strategies-in-2017-esc-guidelines-for-management-of-acute-myocardial-infarction-/183537482194794/",
+    "https://www.facebook.com/Tabib.Alb/posts/received-a-patient-with-chest-pain-in-the-emergency-while-on-duty-ecg-showed-st/1469504648521884/",
+    "https://www.facebook.com/EmergencyMedicine/posts/have-you-read-the-latest-on-post-rosc-cardiac-catheterization-has-your-cath-tea/1605389078299509/",
+    "https://www.facebook.com/groups/169395881709974/posts/1276716117644606/",
+    "https://www.facebook.com/sincitymedic/posts/repost-theprehospitalisttraditionally-weve-been-taught-that-patients-experiencin/6051479871553606/",
+    "https://www.facebook.com/photo.php?fbid=2703260643470400&set=gm.1844223089947410&type=3",
+    "https://www.facebook.com/groups/nextgenerationnclex/posts/1357948828032159/",
+    "https://www.facebook.com/groups/1609840850030269/posts/1747871259560560/",
+    "https://www.facebook.com/groups/208611426549908/posts/1429939897750382/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "Datanitro note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://note.com/sadaaki",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://diamond.jp/articles/-/388572",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://note.com/note_ir/n/n4a9098319c3c",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Datanitro X 投稿",
+   "results": [
+    "https://x.com/Data_Annotation",
+    "https://www.ycombinator.com/companies/datanitro",
+    "https://dataannotation.tech/",
+    "https://xdatanet.com/en/",
+    "https://x.com/XData",
+    "https://vimeo.com/d4t4x",
+    "https://data-x.co.jp/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2692489/",
+    "https://vimeo.com/56329639",
+    "https://x.com/datanitro"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

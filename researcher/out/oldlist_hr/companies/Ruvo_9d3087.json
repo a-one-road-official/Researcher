@@ -1,0 +1,757 @@
+{
+ "name": "Ruvo",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Technology / B2B Infrastructure｜未接触",
+ "researched_at": "2026-12-01T04:36:22.142726+00:00",
+ "official_url": "https://ruvo.com/",
+ "identified_by": "given",
+ "profile": {
+  "料金": [
+   {
+    "label": "Pricing",
+    "value": "Fees from 0.3% and 0% IOF | Ruvo",
+    "url": "https://ruvo.com/pricing",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Brazilian bank cards charge 3.5% IOF plus a 2% to 7% spread. With Ruvo: 0% IOF, the real commercial rate, and fees from 0.3%.",
+    "url": "https://ruvo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "3.5% IOF + 2–7% spread",
+    "url": "https://ruvo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "They're always listening to user feedback and releasing new features frequently, which shows they really care about improving the product.",
+    "url": "https://ruvo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "When you're building a company, you want to focus on your customers, on building your product.",
+    "url": "https://ruvo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "No lock-up · no approval",
+    "url": "https://ruvo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fees from 0.3%, no surprises",
+    "url": "https://ruvo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing: Fees from 0.3% and 0% IOF | Ruvo",
+    "url": "https://ruvo.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "No maintenance fee. No hidden markup. You see everything before you confirm, with your money available instantly, no surprises.",
+    "url": "https://ruvo.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "In minutes, no surprises, under your control",
+    "url": "https://ruvo.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Starting limits per transaction: $10,000 for personal accounts and $30,000 for business accounts. Per day: $50,000. Per month: $100,000. Limits are flexible and can vary per customer. Personal and business accounts can request higher limits in the app or through support channels. Approval depends on the customer's profile, transactions and the documents sent.",
+    "url": "https://ruvo.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Request it in the app or through our support channels. Approval depends on your profile, your transactions and the documents you send.",
+    "url": "https://ruvo.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "An international bank transfer costs 4% to 8% in fees and spread, plus 3.5% IOF, and can take up to 5 days. Wise charges from 0.4% plus IOF. Nomad, 1% to 2% plus IOF. Ruvo does it all in digital dollars, which aren't subject to IOF, and charges one clear fee.",
+    "url": "https://ruvo.com/iof",
+    "pass": 1
+   },
+   {
+    "quote": "Banks charge 4% to 8% in fees and spread, plus IOF. Ruvo: fees from 0.3%, 0% IOF and money in your account in minutes.",
+    "url": "https://ruvo.com/iof",
+    "pass": 1
+   },
+   {
+    "quote": "At Nomad, the fee depends on your program level and IOF is 3.5%. At Ruvo, one clear fee and 0% IOF.",
+    "url": "https://ruvo.com/iof",
+    "pass": 1
+   },
+   {
+    "quote": "BTG runs on SWIFT, with 3.5% IOF plus spread. Ruvo removes IOF by using digital dollars.",
+    "url": "https://ruvo.com/iof",
+    "pass": 1
+   },
+   {
+    "quote": "Transfer funds across borders quickly and securely without complex banking processes",
+    "url": "https://ruvo.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Prohibited activities",
+    "url": "https://ruvo.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Ruvo is a global technology platform. Financial services are provided by regulated third parties. Ruvo does not custody funds or perform regulated activities in Brazil.",
+    "url": "https://ruvo.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "LatamList Espresso ☕️",
+    "url": "https://latamlist.com/ruvo-raises-4-6m-seed-round/",
+    "pass": 3
+   },
+   {
+    "quote": "Katie joined LatamList during her year abroad in Latin America and quickly became passionate about the emerging startup ecosystem. She now has 5+ years experience as a Content Writer and Strategist for entrepreneurs and companies across the technology, climate, healthcare, government and finance sectors across the globe.",
+    "url": "https://latamlist.com/ruvo-raises-4-6m-seed-round/",
+    "pass": 3
+   },
+   {
+    "quote": "IPSUM is streamlining construction projects across Latin America. In a story originally reported by El Mercurio, this Chilean startup,…",
+    "url": "https://latamlist.com/ruvo-raises-4-6m-seed-round/",
+    "pass": 3
+   },
+   {
+    "quote": "Hire industry-ready AI talent",
+    "url": "https://latamlist.com/ruvo-raises-4-6m-seed-round/",
+    "pass": 3
+   },
+   {
+    "quote": "LatamList is the premier English language source for the latest startup, venture capital, and tech news in Latin America.",
+    "url": "https://latamlist.com/ruvo-raises-4-6m-seed-round/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "I can receive my payments from the US easily with very little bureaucracy. Once the money arrives, I can transfer it instantly to my bank account via Pix. Super simple.",
+    "url": "https://ruvo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, it arrived 2 minutes ago. Anything else I can help with?",
+    "url": "https://ruvo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "At Wise, sending money abroad carries 3.5% IOF. At Ruvo, transfers run on digital dollars: 0% IOF and fees from 0.3%.",
+    "url": "https://ruvo.com/iof",
+    "pass": 1
+   },
+   {
+    "quote": "We started with a simple mission. Break down barriers between",
+    "url": "https://ruvo.com/about-us",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Agencies paying suppliers abroad every month",
+    "url": "https://ruvo.com/pricing",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "株式会社ＲＵＶＯ(法人番号：8240001065812)の法人情報｜GVA 法人検索",
+    "url": "https://toukibo.ai-con.lawyer/search-service/result/8240001065812",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社 RUVO (法人番号：8240001065812)の法人情報 — 株式会社 RUVO (法人番号：8240001065812)の法人情報 GVA 登記簿取得 https://toukibo.ai-con.lawyer > search-service > result",
+    "url": "https://toukibo.ai-con.lawyer/search-service/result/8240001065812",
+    "pass": 3
+   },
+   {
+    "quote": "Ruvo - Port Jefferson, NY - Yelp — Ruvo - Port Jefferson, NY - Yelp Yelp https://www.yelp.com > ... > Italian",
+    "url": "https://www.yelp.com/biz/ruvo-port-jefferson-2",
+    "pass": 3
+   },
+   {
+    "quote": "Ruvo : Global Dollar Account for Brazilians — Ruvo : Global Dollar Account for Brazilians ruvo.com https://ruvo.com",
+    "url": "https://ruvo.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Sign In | RUVO — Sign In | RUVO ruvo.co https://ruvo.co > sign_in",
+    "url": "https://ruvo.co/sign_in",
+    "pass": 3
+   },
+   {
+    "quote": "Ruvo di Puglia - Wikipedia — Ruvo di Puglia - Wikipedia Wikipedia https://en.wikipedia.org > wiki > Ruv...",
+    "url": "https://en.wikipedia.org/wiki/Ruvo_di_Puglia",
+    "pass": 3
+   },
+   {
+    "quote": "Ruvo – Global Dollar Account - App Store - Apple — Ruvo – Global Dollar Account - App Store - Apple Apple https://apps.apple.com > app > ruvo-g...",
+    "url": "https://apps.apple.com/us/app/ruvo-global-dollar-account/id6748152521",
+    "pass": 3
+   },
+   {
+    "quote": "Ruvo 2026 Company Profile: Valuation, Funding & Investors — Ruvo 2026 Company Profile: Valuation, Funding & Investors PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/938615-32",
+    "pass": 3
+   },
+   {
+    "quote": "Ruvo - 2026 Company Profile, Team, Funding & Competitors — Ruvo - 2026 Company Profile, Team, Funding & Competitors Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/ruvo/__tJnJEG3ZL15aC8LiPQSlDZ4jjriQaa6CXO8yudTvFZk",
+    "pass": 3
+   },
+   {
+    "quote": "Ruvo - Crunchbase Company Profile & Funding — Ruvo - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > organi...",
+    "url": "https://www.crunchbase.com/organization/cacao-1d6c",
+    "pass": 3
+   },
+   {
+    "quote": "Ruvo raises $4.6M seed round - LatamList — Ruvo raises $4.6M seed round - LatamList LatamList https://latamlist.com > ruvo-raises-4-6...",
+    "url": "https://latamlist.com/ruvo-raises-4-6m-seed-round/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Bryce Ruvo (@bryce_ruvo) / X Bryce Ruvo (@bryce_ruvo) / X X https://x.com > bryce_ruvo",
+    "url": "https://x.com/bryce_ruvo",
+    "pass": 3
+   },
+   {
+    "quote": "chris ruvo - Search / X chris ruvo - Search / X X https://x.com > search > q=chris ruvo",
+    "url": "https://x.com/search?q=chris%20ruvo&src=typd",
+    "pass": 3
+   },
+   {
+    "quote": "ナポリで活動したチェリストGiulio de Ruvo との共通点を ... - X ナポリで活動したチェリストGiulio de Ruvo との共通点を ... - X X https://x.com > @Porporanicola",
+    "url": "https://x.com/Porporanicola/status/2004760700896616467",
+    "pass": 3
+   },
+   {
+    "quote": "jesper de ruvo (@JesperRuvo) / X jesper de ruvo (@JesperRuvo) / X X https://x.com > JesperRuvo",
+    "url": "https://x.com/JesperRuvo",
+    "pass": 3
+   },
+   {
+    "quote": "# ruvo - Search / X # ruvo - Search / X X https://x.com > Search",
+    "url": "https://x.com/hashtag/ruvo?src=hashtag_click",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "RUVO - LinkedIn RUVO - LinkedIn LinkedIn https://uk.linkedin.com > company",
+    "url": "https://uk.linkedin.com/company/ruvocommunity",
+    "pass": 3
+   },
+   {
+    "quote": "Ruvo - LinkedIn Ruvo - LinkedIn LinkedIn https://www.linkedin.com > ruvohq",
+    "url": "https://www.linkedin.com/company/ruvohq",
+    "pass": 3
+   },
+   {
+    "quote": "Dionea Ruvo - Account Management | Data Analyst - LinkedIn Dionea Ruvo - Account Management | Data Analyst - LinkedIn LinkedIn https://es.linkedin.com > dionea-ruvo",
+    "url": "https://es.linkedin.com/in/dionea-ruvo",
+    "pass": 3
+   },
+   {
+    "quote": "Eric Ruvo - GTM at Forgepoint - LinkedIn Eric Ruvo - GTM at Forgepoint - LinkedIn LinkedIn https://www.linkedin.com > eric-ruvo...",
+    "url": "https://www.linkedin.com/in/eric-ruvo-87b748126",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Ruvo's Italian Restaurant | Connellsville PA - Facebook Ruvo's Italian Restaurant | Connellsville PA - Facebook Facebook https://www.facebook.com > ... > Italian Restaurant",
+    "url": "https://www.facebook.com/RuvosItalianRestaurant/",
+    "pass": 3
+   },
+   {
+    "quote": "Ruvo Kitchen and Wine Bar | Greenlawn NY - Facebook Ruvo Kitchen and Wine Bar | Greenlawn NY - Facebook Facebook https://www.facebook.com > ... > Italian Restaurant",
+    "url": "https://www.facebook.com/Ruvo.Greenlawn/",
+    "pass": 3
+   },
+   {
+    "quote": "Ruvo Kitchen and Wine Bar | Port Jefferson NY - Facebook Ruvo Kitchen and Wine Bar | Port Jefferson NY - Facebook Facebook https://www.facebook.com > ... > Italian Restaurant",
+    "url": "https://www.facebook.com/Ruvo.PortJefferson/",
+    "pass": 3
+   },
+   {
+    "quote": "Is Ruvo Italian restaurant in Greenlawn under new ownership? Is Ruvo Italian restaurant in Greenlawn under new ownership? Facebook https://www.facebook.com > Huntingtonmatters > posts",
+    "url": "https://www.facebook.com/groups/Huntingtonmatters/posts/8844863315524878/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://ruvo.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ruvo.com/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ruvo.com/iof",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ruvo.com/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ruvo.com/careers",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.levo.or.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hacobu.jp/news/19877/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=JG52uyxnVbQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://jp.akuvox.com/newsDisp?aid=8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://delfin.co.jp/40/?bmode=view&idx=17333464",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toukibo.ai-con.lawyer/search-service/result/8240001065812",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://recolution.jp/agency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.provej.jp/service/developing-overseas-business-partners/distributor/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yelp.com/biz/ruvo-port-jefferson-2",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ruvo.co/sign_in",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ruvo_di_Puglia",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963xJA7H2gBqedGP1QX43lA0xvlQJwtHnh1myvAuuLCdiNwfnEcC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rhombus.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.redwood.com/resources/type/customer-story/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intermedia.com/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/938615-32",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/ruvo/__tJnJEG3ZL15aC8LiPQSlDZ4jjriQaa6CXO8yudTvFZk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/cacao-1d6c",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://latamlist.com/ruvo-raises-4-6m-seed-round/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/bryce_ruvo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/search?q=chris%20ruvo&src=typd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Porporanicola/status/2004760700896616467",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/JesperRuvo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/ruvocommunity",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/ruvohq",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://es.linkedin.com/in/dionea-ruvo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/eric-ruvo-87b748126",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/RuvosItalianRestaurant/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Ruvo.Greenlawn/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Ruvo.PortJefferson/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/Huntingtonmatters/posts/8844863315524878/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/ruvo?src=hashtag_click",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Ruvo 日本 導入",
+   "results": [
+    "https://www.levo.or.jp/",
+    "https://hacobu.jp/news/19877/",
+    "https://www.youtube.com/watch?v=JG52uyxnVbQ",
+    "https://jp.akuvox.com/newsDisp?aid=8",
+    "https://diamond.jp/articles/-/400566",
+    "https://www.city.yokkaichi.lg.jp/www/contents/1670381313600/files/0810_6.pdf",
+    "https://online.logi-biz.com/133668/",
+    "https://cog-evo.com/cases",
+    "https://www.env.go.jp/press/press_02957.html",
+    "https://ruvologistics.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Ruvo 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "http://delfin.co.jp/40/?bmode=view&idx=17333464",
+    "https://toukibo.ai-con.lawyer/search-service/result/8240001065812",
+    "https://recolution.jp/agency/",
+    "https://www.provej.jp/service/developing-overseas-business-partners/distributor/",
+    "https://jirei.r-rental.co.jp/partner/",
+    "https://robooperator.jp/partner/",
+    "https://www.broadlink.co.jp/partnership/furniture-subscription-agcy/",
+    "https://www.youtube.com/watch?v=RJgCqiSOwgs",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://biz.moneyforward.com/contract/basic/8378/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Ruvo Japan",
+   "results": [
+    "https://www.yelp.com/biz/ruvo-port-jefferson-2",
+    "https://ruvo.com/",
+    "https://ruvo.co/sign_in",
+    "https://en.wikipedia.org/wiki/Ruvo_di_Puglia",
+    "https://apps.apple.com/us/app/ruvo-global-dollar-account/id6748152521",
+    "https://postmates.com/brand-city/greenlawn-ny/ruvo-restaurant",
+    "https://www.ubereats.com/brand-city/port-jefferson-ny/ruvo-restaurant?srsltid=AY6E963ZvlQ3yX026II1C2mQyUsORVcxCp33YDLbXUFOQ9Md3n7dxmd-",
+    "https://open.spotify.com/track/15KDoG4B3h2T3sWsZbqT70",
+    "https://nunc.design/collection/ruvo/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Ruvo manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963xJA7H2gBqedGP1QX43lA0xvlQJwtHnh1myvAuuLCdiNwfnEcC",
+    "https://www.rhombus.com/case-studies/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.redwood.com/resources/type/customer-story/",
+    "https://rugomachineshop.com/rmss-machining-case-studies/",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.hpe.com/us/en/customer-case-studies.html",
+    "https://www.3ds.com/insights/customer-stories",
+    "https://www.universal-robots.com/case-stories/",
+    "https://www.casestudies.com/company/philips-lighting/case-study/luo-ruvo-center-for-brain-health-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Ruvo white label OR reseller OR partner program",
+   "results": [
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.intermedia.com/resellers",
+    "https://webinone.com/reseller-program",
+    "https://wayfront.com/features/resellers",
+    "https://www.restolabs.com/restolabs-white-label-reseller-program",
+    "https://www.preferredpatron.com/reseller-loyalty-programs",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://www.bluip.com/partners/authorized-reseller",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Ruvo founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/938615-32",
+    "https://tracxn.com/d/companies/ruvo/__tJnJEG3ZL15aC8LiPQSlDZ4jjriQaa6CXO8yudTvFZk",
+    "https://www.crunchbase.com/organization/cacao-1d6c",
+    "https://latamlist.com/ruvo-raises-4-6m-seed-round/",
+    "https://ruvo.com/",
+    "https://www.latamrepublic.com/ruvo-expands-cross-border-financial-services-for-brazilian-users-with-eyes-on-growth/",
+    "https://www.youtube.com/watch?v=GeWohHNkgVc",
+    "https://www.ycombinator.com/companies/ruvo",
+    "https://www.linkedin.com/in/mason-michael",
+    "https://pitchbook.com/profiles/company/1274668-66"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com Ruvo",
+   "results": [
+    "https://note.com/otonotile/n/n245a66a31413",
+    "https://note.com/ruvo22875/n/n378d10247ee0",
+    "https://note.com/tag/%E3%83%95%E3%82%A1%E3%83%B3%E3%82%AB%E3%83%87%E3%83%AA%E3%83%83%E3%82%AF",
+    "https://note.com/tag/Sly%20%26%20The%20Family%20Stone",
+    "https://note.com/tag/%E5%AE%AE%E5%9F%8E%E9%81%93%E9%9B%84",
+    "https://note.com/tag/Latte",
+    "https://note.com/tag/%E7%BE%A9%E5%A4%AA%E5%A4%AB%E7%AF%80",
+    "https://note.com/tag/G%E3%83%95%E3%82%A1%E3%83%B3%E3%82%AF",
+    "https://note.com/tag/%E3%83%90%E3%83%87%E3%82%A3%E3%83%BB%E3%82%AC%E3%82%A4",
+    "https://note.com/fab_kanano"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com Ruvo",
+   "results": [
+    "https://x.com/bryce_ruvo",
+    "https://x.com/search?q=chris%20ruvo&src=typd",
+    "https://x.com/Porporanicola/status/2004760700896616467",
+    "https://x.com/JesperRuvo",
+    "https://x.com/hashtag/ruvo?src=hashtag_click",
+    "https://x.com/sscalciobari/status/2126661631472005571",
+    "https://x.com/RaAkerlund/status/724120711523143680",
+    "https://x.com/Dr_TheHistories/status/1873812682542854435",
+    "https://x.com/GrecianGirly/status/1490691820006907906",
+    "https://x.com/RuvoMarket"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com Ruvo",
+   "results": [
+    "https://uk.linkedin.com/company/ruvocommunity",
+    "https://www.linkedin.com/company/ruvohq",
+    "https://es.linkedin.com/in/dionea-ruvo",
+    "https://www.linkedin.com/in/eric-ruvo-87b748126",
+    "https://www.linkedin.com/in/patrick-ruvo",
+    "https://www.linkedin.com/in/hollyruvo",
+    "https://www.linkedin.com/company/ruvo-com",
+    "https://www.linkedin.com/in/michael-ruvo-3238671",
+    "https://www.linkedin.com/in/christopher-ruvo-59611b30",
+    "https://www.linkedin.com/company/ruvocommunity"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Ruvo",
+   "results": [
+    "https://www.facebook.com/RuvosItalianRestaurant/",
+    "https://www.facebook.com/Ruvo.Greenlawn/",
+    "https://www.facebook.com/Ruvo.PortJefferson/",
+    "https://www.facebook.com/groups/Huntingtonmatters/posts/8844863315524878/",
+    "https://www.facebook.com/groups/1477760448979322/posts/26464988586496496/",
+    "https://www.facebook.com/DeNicolaGroup/",
+    "https://www.facebook.com/p/Ruvo-Eood-61593059363717/",
+    "https://www.facebook.com/ruvo.pro/",
+    "https://www.facebook.com/phil.degorter/videos/my-visit-to-ruvo-restaurant-here-in-port-jefferson-is-always-a-great-experiencet/1450289133672509/",
+    "https://www.facebook.com/ruvobrand/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Ruvo note 社長",
+   "results": [
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://x.com/sadaaki",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://diamond.jp/articles/-/388572",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://note.com/sadaaki",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Ruvo X 投稿",
+   "results": [
+    "https://ruvo.com/",
+    "https://ruvo.co/sign_in",
+    "https://www.ruvo-tech.com/",
+    "https://x.com/hashtag/ruvo?src=hashtag_click",
+    "https://www.reddit.com/r/Warframe/comments/1bp4tyd/ruvox_stance/?tl=ja",
+    "https://apps.apple.com/us/app/ruvo-global-dollar-account/id6748152521",
+    "https://play.google.com/store/apps/details?id=com.ruvotechnology.ruvo",
+    "https://www.instagram.com/ruvoent/",
+    "https://ruvo.com/privacy",
+    "https://x.com/RuvoMarket"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部36頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部36頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部36頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部36頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部36頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部36頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部36頁・検索12回）"
+ }
+}

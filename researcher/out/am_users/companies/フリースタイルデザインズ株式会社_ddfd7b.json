@@ -1,0 +1,547 @@
+{
+ "name": "フリースタイルデザインズ株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T04:40:25.776186+00:00",
+ "official_url": "http://www.fs-designs.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役社長",
+    "value": "鈴木 一輝",
+    "url": "https://www.fs-designs.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒410-0873\n静岡県沼津市大諏訪796-1",
+    "url": "https://www.fs-designs.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "「このような製品・装置が欲しい」というお客様のアイデアをカタチに、システムの検討から設置・操作まで全て一貫してお手伝いいたしますのでお困りごとやご要望がございましたら、ぜひ当社までご依頼ください",
+    "url": "https://www.fs-designs.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「このような製品・装置が欲しい」というお客様のご要望にお応えいたします！",
+    "url": "https://www.fs-designs.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3次元データ編集、3Dプリンタでの製品は製作が出来ますか？",
+    "url": "https://www.fs-designs.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品、製品モックアップ等には最適です",
+    "url": "https://www.fs-designs.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "また、製品がありましたら、スキャニングにて3Dデータへの変換・編集も可能です",
+    "url": "https://www.fs-designs.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品や製品模型の設計製作、ワンオフ部品などさまざまな設計を担当していただきます",
+    "url": "https://www.fs-designs.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック製品製造業用設備（他の号に掲げるものを除く）",
+    "url": "https://www.fs-designs.jp/news/583907.html",
+    "pass": 1
+   },
+   {
+    "quote": "：どの業種用の設備として使っているかは、その設備に係る製品のうち、最終的な製品（中間の工程で生じる製品以外のもの）にもとづいて判定します",
+    "url": "https://www.fs-designs.jp/news/583907.html",
+    "pass": 1
+   },
+   {
+    "quote": "最終製品に係る設備がどの業種用の設備に当たるかは、原則として日本標準産業分類によるとされています（1-4-3）",
+    "url": "https://www.fs-designs.jp/news/583907.html",
+    "pass": 1
+   },
+   {
+    "quote": "中間製品に係る設備には別の取り扱い（1-4-4など）もあるため、詳しくは通達の原文をご確認ください",
+    "url": "https://www.fs-designs.jp/news/583907.html",
+    "pass": 1
+   },
+   {
+    "quote": "どの業種の設備に当たるかは、原則として、使い方と最終製品をもとに判定する",
+    "url": "https://www.fs-designs.jp/news/583907.html",
+    "pass": 1
+   },
+   {
+    "quote": "富士電機「MES（製造実行システム）とは？｜富士電機製品コラム」：",
+    "url": "https://www.fs-designs.jp/news/583899.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "静岡県（全国対応）の自動化設備・AMR制作・ロボットSIer「フリースタイルデザインズ株式会社」にお任せ",
+    "url": "https://www.fs-designs.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は静岡県を拠点に、3次元CADで自動化設備・ロボット設備の機械設計・製作・制御を行いお客様のお困りごとを”ものづくり”でトータルサポートしております",
+    "url": "https://www.fs-designs.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "設計からロボット操作、据え付け工事など",
+    "url": "https://www.fs-designs.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "機械装置の耐用年数とは？別表第二の見方と、ロボットや自動化設備の業種の判定をロボットSIerが解説",
+    "url": "https://www.fs-designs.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "MES（製造実行システム）とは？生産管理の中での役割と11の機能、設備とのつなぎ方をロボットSIerが解説",
+    "url": "https://www.fs-designs.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "RFIDとは？仕組みとバーコードとの違い、工場での使い方をロボットSIerが解説",
+    "url": "https://www.fs-designs.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "事業案内 | 静岡県（全国対応）の自動化設備・AMR制作・ロボットSIer「フリースタイルデザインズ株式会社」にお任せ",
+    "url": "https://www.fs-designs.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "3次元CADで自動化設備・ロボット設備の機械設計・製作・制御を行い",
+    "url": "https://www.fs-designs.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "製作事例 | 静岡県（全国対応）の自動化設備・AMR制作・ロボットSIer「フリースタイルデザインズ株式会社」にお任せ",
+    "url": "https://www.fs-designs.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 | 静岡県（全国対応）の自動化設備・AMR制作・ロボットSIer「フリースタイルデザインズ株式会社」にお任せ",
+    "url": "https://www.fs-designs.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "FANUCロボットシステムインテグレーター認定取得",
+    "url": "https://www.fs-designs.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報 | 静岡県（全国対応）の自動化設備・AMR制作・ロボットSIer「フリースタイルデザインズ株式会社」にお任せ",
+    "url": "https://www.fs-designs.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "また、3次元データ上でシミュレーションを行うロボットシミュレーションもお任せいたします",
+    "url": "https://www.fs-designs.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "本人の希望次第では、現場でのロボット操作なども可能です",
+    "url": "https://www.fs-designs.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "また、本人の希望次第では現場でのロボット操作などに従事していただく事も可能です",
+    "url": "https://www.fs-designs.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "機械装置の耐用年数とは？別表第二の見方と、ロボットや自動化設備の業種の判定をロボットSIerが解説 | 静岡県（全国対応）の自動化設備・AMR制作・ロボットSIer「フリースタイルデザインズ株式会社」にお任せ",
+    "url": "https://www.fs-designs.jp/news/583907.html",
+    "pass": 1
+   },
+   {
+    "quote": "機械装置の耐用年数とは？別表第二の見方と、ロボットや自動化設備の業種の判定をロボットSIerが解説",
+    "url": "https://www.fs-designs.jp/news/583907.html",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットや自動化設備を導入するとき、経理の面で気になるのが「耐用年数」です",
+    "url": "https://www.fs-designs.jp/news/583907.html",
+    "pass": 1
+   },
+   {
+    "quote": "フラットパネルディスプレイ、半導体集積回路又は半導体素子製造設備",
+    "url": "https://www.fs-designs.jp/news/583907.html",
+    "pass": 1
+   },
+   {
+    "quote": "別表第二は「ロボット」「コンベヤ」といった機械の名前ではなく、主に「どの業種の設備か」で分かれています",
+    "url": "https://www.fs-designs.jp/news/583907.html",
+    "pass": 1
+   },
+   {
+    "quote": "たとえば同じ産業用ロボットでも、",
+    "url": "https://www.fs-designs.jp/news/583907.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、3DCADによる機械設計から電気設計（ハード・ソフト）、機械装置の組み立て・据え付けまでを一貫して行うロボットSIerです",
+    "url": "https://www.fs-designs.jp/news/583907.html",
+    "pass": 1
+   },
+   {
+    "quote": "MES（製造実行システム）とは？生産管理の中での役割と11の機能、設備とのつなぎ方をロボットSIerが解説 | 静岡県（全国対応）の自動化設備・AMR制作・ロボットSIer「フリースタイルデザインズ株式会社」にお任せ",
+    "url": "https://www.fs-designs.jp/news/583899.html",
+    "pass": 1
+   },
+   {
+    "quote": "MES（製造実行システム）とは？生産管理の中での役割と11の機能、設備とのつなぎ方をロボットSIerが解説",
+    "url": "https://www.fs-designs.jp/news/583899.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、3DCADによる機械設計から電気設計（ハード・ソフト）、機械装置の組み立て・据え付けまでを一貫して行うロボットSIerです",
+    "url": "https://www.fs-designs.jp/news/583899.html",
+    "pass": 1
+   },
+   {
+    "quote": "静岡県ロボット導入支援プラットフォームの当社紹介ページでは、得意な業務のひとつとして「システム制御（PLC・PC）」が掲載されています",
+    "url": "https://www.fs-designs.jp/news/583899.html",
+    "pass": 1
+   },
+   {
+    "quote": "静岡県ロボット導入支援プラットフォーム「フリースタイルデザインズ株式会社」：",
+    "url": "https://www.fs-designs.jp/news/583899.html",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "静岡県（全国対応）の自動化設備・AMR制作・ロボットSIer「フリースタイルデザインズ株式会社」にお任せ",
+    "url": "https://www.fs-designs.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "事業案内 | 静岡県（全国対応）の自動化設備・AMR制作・ロボットSIer「フリースタイルデザインズ株式会社」にお任せ",
+    "url": "https://www.fs-designs.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "製作事例 | 静岡県（全国対応）の自動化設備・AMR制作・ロボットSIer「フリースタイルデザインズ株式会社」にお任せ",
+    "url": "https://www.fs-designs.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 | 静岡県（全国対応）の自動化設備・AMR制作・ロボットSIer「フリースタイルデザインズ株式会社」にお任せ",
+    "url": "https://www.fs-designs.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "工場での自動倉庫もAMRを使用した構築とすることで、安全柵・エリア分けする必要がございません",
+    "url": "https://www.fs-designs.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "また、複数台のAMRを使用した制御も弊社で対応出来ますので、ご提案も可能です",
+    "url": "https://www.fs-designs.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "3次元データ編集、3Dプリンタでの製品は製作が出来ますか？",
+    "url": "https://www.fs-designs.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報 | 静岡県（全国対応）の自動化設備・AMR制作・ロボットSIer「フリースタイルデザインズ株式会社」にお任せ",
+    "url": "https://www.fs-designs.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "機械装置の耐用年数とは？別表第二の見方と、ロボットや自動化設備の業種の判定をロボットSIerが解説 | 静岡県（全国対応）の自動化設備・AMR制作・ロボットSIer「フリースタイルデザインズ株式会社」にお任せ",
+    "url": "https://www.fs-designs.jp/news/583907.html",
+    "pass": 1
+   },
+   {
+    "quote": "MES（製造実行システム）とは？生産管理の中での役割と11の機能、設備とのつなぎ方をロボットSIerが解説 | 静岡県（全国対応）の自動化設備・AMR制作・ロボットSIer「フリースタイルデザインズ株式会社」にお任せ",
+    "url": "https://www.fs-designs.jp/news/583899.html",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作品、製品モックアップ等には最適です",
+    "url": "https://www.fs-designs.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品や製品模型の設計製作、ワンオフ部品などさまざまな設計を担当していただきます",
+    "url": "https://www.fs-designs.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "弊社カタログリニューアル「送付希望はお問い合わせにて」",
+    "url": "https://www.fs-designs.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "https://www.fs-designs.jp/contact/",
+    "url": "https://www.fs-designs.jp/news/583907.html",
+    "pass": 1
+   },
+   {
+    "quote": "https://www.fs-designs.jp/contact/",
+    "url": "https://www.fs-designs.jp/news/583899.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 | 静岡県（全国対応）の自動化設備・AMR制作・ロボットSIer...株式会社フリースタイル事業案内｜株式会社 フリースタイル会社概要 - 株式会社フリースタイル会社概要｜株式会社フリースタイル会社概要｜株式会社フリースタイル（FREE STYLE） — 2015年1月 静岡県沼津市にて設計会社「Freestyle Designs（フリースタイル デザインズ）」設立 2016年7月 法人化および、社名を「フリースタイルデザインズ株式会社」に変更 2020年 FANUCロボットシステムインテグレーター認定取得 2024年 HIKROBOTシステムインテグレーター認定取得 2025年 80坪の工場から ... 愛知県名古屋市ITものづくり企業フリースタイル公式サイト。システム開発、インフラ、サーバネットワーク、ゲーム・アプリ開発、SEO対策、ホームページ制作等アウトソーシング、外注の",
+    "url": "https://www.fs-designs.jp/company",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.fs-designs.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fs-designs.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fs-designs.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fs-designs.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fs-designs.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fs-designs.jp/news/583907.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fs-designs.jp/news/583899.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.fs-designs.jp/img/common/header-logo.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.frizdesign.com/apparel-oem",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoeidesign.co.jp/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://freestyle-jp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://freestylecorporation.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://freestyle.ne.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://freestyle-f.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fstyle-inc.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://freestylecorporation.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "フリースタイルデザインズ 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.frizdesign.com/apparel-oem",
+    "https://kyoeidesign.co.jp/",
+    "https://freestyle-jp.com/",
+    "https://freestyle-jp.com/オーダーの流れ/",
+    "https://www.fs-designs.jp/",
+    "https://www.fs-designs.jp/product/",
+    "https://freestyles.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フリースタイルデザインズ 会社概要 事業内容",
+   "results": [
+    "https://www.fs-designs.jp/company",
+    "https://freestylecorporation.jp/company.html",
+    "https://freestyle.ne.jp/company/",
+    "https://freestyle55.com/company.php",
+    "https://www.fs-designs.jp/",
+    "http://freestyles.jp/",
+    "https://www.freestyle-net.co.jp/business/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フリースタイルデザインズ お問い合わせ メール",
+   "results": [
+    "https://freestyle-f.jp/お問い合わせ/",
+    "https://fstyle-inc.jp/contact/",
+    "https://freestylecorporation.jp/contact.html",
+    "https://www.freestyle-net.co.jp/info/",
+    "https://free-style-japan.com/contact/",
+    "https://freestyles.jp/inquiry/",
+    "https://www.freestyle-inc.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com フリースタイルデザインズ",
+   "results": [
+    "https://note.com/freestyle_nagoya",
+    "https://note.com/_amane_design/n/nc38620d0fdaf",
+    "https://note.com/_amane_design/n/n8b9f4ec54092",
+    "https://note.com/kki_design_/n/nea119fb697f9",
+    "https://note.com/mahorobooks/n/n35a2a66c0cd8",
+    "https://note.com/mahorobooks/n/n0a296e64f7e7",
+    "https://note.com/kki_design_/n/n9f07adaa5c19"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com フリースタイルデザインズ",
+   "results": [
+    "https://x.com/love_FREESTYLE",
+    "https://x.com/freestyleteez",
+    "https://x.com/freestyle_llc",
+    "https://x.com/FreestyleBath",
+    "https://x.com/freestylesplash",
+    "https://x.com/_reakku",
+    "https://x.com/hs_frst"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com フリースタイルデザインズ",
+   "results": [
+    "https://www.linkedin.com/company/freestyle-designs",
+    "https://www.linkedin.com/company/freestyledotworld",
+    "https://uk.linkedin.com/in/freestyledesignsbath",
+    "https://uk.linkedin.com/company/freestyle-design_2",
+    "https://jp.linkedin.com/company/freestyle-jp",
+    "https://jp.linkedin.com/company/（株）フリースタイル",
+    "https://pk.linkedin.com/in/hamza-saeed"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com フリースタイルデザインズ",
+   "results": [
+    "https://www.facebook.com/FreestyleDesigns/",
+    "https://www.facebook.com/freehstylecreation/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/freestyleteez/",
+    "https://www.facebook.com/designsfreestyle/",
+    "https://www.facebook.com/100067782273359/",
+    "https://www.facebook.com/freestyledesignsllc/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フリースタイルデザインズ note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "フリースタイルデザインズ X 投稿",
+   "results": [
+    "https://www.fs-designs.jp/company",
+    "https://www.instagram.com/free_styledesigns/",
+    "https://www.instagram.com/p/DNxUEYaZgTo/",
+    "https://www.fs-designs.jp/",
+    "https://x.com/hs_frst",
+    "https://freestyles.jp/",
+    "https://freestyle-design.net/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部8頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部8頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部8頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部8頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部8頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部8頁・検索9回）"
+ }
+}

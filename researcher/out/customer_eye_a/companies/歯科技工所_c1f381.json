@@ -1,0 +1,2742 @@
+{
+ "name": "歯科技工所",
+ "en": "dental laboratory",
+ "aliases": [
+  "歯科技工",
+  "デンタルラボ"
+ ],
+ "context": "A条件の業種。卓上3Dプリンター等の導入が進む小規模事業所。所長が一人で決裁",
+ "kind": "market",
+ "researched_at": "2026-12-01T05:21:58.613077+00:00",
+ "evidence": {
+  "項目6_聞いてくること": [
+   {
+    "quote": "各機関のホームページには該当する政府統計の「調査概要」「調査結果」「利用上の注意」「公表予定」「お問い合わせ先」等の情報が掲載されております",
+    "url": "https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&cycle=7&toukei=00450027&tstat=000001031469&tclass1=000001161547&tclass2=000001161548&tclass3=000001161550&tclass4val=0&stat_infid=000032156319",
+    "pass": 3
+   },
+   {
+    "quote": "各機関のホームページには該当する政府統計の「調査概要」「調査結果」「利用上の注意」「公表予定」「お問い合わせ先」等の情報が掲載されております",
+    "url": "https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215500",
+    "pass": 3
+   },
+   {
+    "quote": "各機関のホームページには該当する政府統計の「調査概要」「調査結果」「利用上の注意」「公表予定」「お問い合わせ先」等の情報が掲載されております",
+    "url": "https://www.e-stat.go.jp/index.php/stat-search/database?page=1&layout=dataset&iroha=9&toukei=00200553&statdisp_id=0004005689",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ対応業務を効率化・自動化して、受電件数を減らしたい",
+    "url": "https://www.jbsvc.co.jp/products/3d/cat/3d1/case2.html",
+    "pass": 3
+   },
+   {
+    "quote": "MC LINK会計事務所へのお問い合わせはこちら",
+    "url": "https://blog.mclink.co.jp/dental-lab-digitalization/",
+    "pass": 3
+   },
+   {
+    "quote": "Frequently Asked Questions (FAQs):",
+    "url": "https://www.gminsights.com/industry-analysis/dental-practice-management-software-market",
+    "pass": 3
+   }
+  ],
+  "項目1_分母": [
+   {
+    "quote": "経済センサス‐活動調査 1-1 産業（細分類），単独・本所・支所（３区分）別民営事業所数，従業者数，売上（収入）金額，医療，福祉の事業区分別収入額及び医療，福祉の相手先別収入額―全国，都道府県 | データベース | 統計データを探す | 政府統計の総合窓口",
+    "url": "https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215500",
+    "pass": 3
+   },
+   {
+    "quote": "経済センサス‐活動調査 / 平成28年経済センサス‐活動調査 / 事業所に関する集計 産業別集計 医療，福祉に関する集計",
+    "url": "https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215500",
+    "pass": 3
+   },
+   {
+    "quote": "経済センサス‐活動調査は、全産業分野の経済活動を同一時点で把握するため、日本国内に所在する全ての事業所・企業を対象として、５年ごとに実施されます",
+    "url": "https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215500",
+    "pass": 3
+   },
+   {
+    "quote": "平成28年経済センサス‐活動調査",
+    "url": "https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215500",
+    "pass": 3
+   },
+   {
+    "quote": "産業（細分類），単独・本所・支所（３区分）別民営事業所数，従業者数，売上（収入）金額，医療，福祉の事業区分別収入額及び医療，福祉の相手先別収入額―全国，都道府県",
+    "url": "https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215500",
+    "pass": 3
+   },
+   {
+    "quote": "令和８年経済センサス‐活動調査 試験調査 調査票一覧",
+    "url": "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "４ この事業所の従業者数 ● 10月１日現在の従業者数を記入してください",
+    "url": "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（１）この事業所に所属する従業者数 （２）受入者",
+    "url": "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "20製造品在庫額、半製品、仕掛品の価額及び原材料、燃料の在庫額 ※第１面４欄「この事業所の従業者数」の(3)が10人以上29人以下の事業所は、製造品①、半製品及び仕掛品②のみ記入してください",
+    "url": "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "● 第1面４欄「この事業所の従業者数」の（3）が30人以上の場合は全項目を記入し、29人以下の場合は★印の欄（黄色）のみ記入してください",
+    "url": "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "※第１面４欄「この事業所の従業者数」の(3)が10人以上29人以下の事業所は、有形固定資産の内訳については記入不要です",
+    "url": "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "この事業所の従業者数 ● 10月１日現在の従業者数を記入してください",
+    "url": "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（１）この事業所に所属する従業者数 ⑤ 小売の商品販売額",
+    "url": "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "４ この事業所の従業者数 ④ 卸売の商品販売額（代理・仲立手数料を含む）",
+    "url": "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "● 10月１日現在の従業者数を記入してください",
+    "url": "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "※第１面4欄「この事業所の従業者数」の（３）が10人以上29人以下の事業所は、製造品①、半製品及び仕掛品②のみ記入してください",
+    "url": "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "11 有形固定資産 ※第１面４欄「この事業所の従業者数」の（３）が10人以上29人以下の事業所は、有形固定資産の内訳については記入不要です",
+    "url": "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "●第１面４欄「この事業所の従業者数」の（３）が30人以上の場合は全項目を記入してください",
+    "url": "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "経済センサス‐活動調査 9-2 産業(小分類)、経営組織(5区分)別全事業所数、男女別従業者数及び常用雇用者数－全国、都道府県、市区町村 | データベース | 統計データを探す | 政府統計の総合窓口",
+    "url": "https://www.e-stat.go.jp/index.php/stat-search/database?page=1&layout=dataset&iroha=9&toukei=00200553&statdisp_id=0004005689",
+    "pass": 3
+   },
+   {
+    "quote": "経済センサス‐活動調査 / 令和３年経済センサス‐活動調査 / 事業所に関する集計 産業横断的集計 事業所数、従業者数",
+    "url": "https://www.e-stat.go.jp/index.php/stat-search/database?page=1&layout=dataset&iroha=9&toukei=00200553&statdisp_id=0004005689",
+    "pass": 3
+   },
+   {
+    "quote": "経済センサス‐活動調査は、全産業分野の経済活動を同一時点で把握するため、日本国内に所在する全ての事業所・企業を対象として、５年ごとに実施されます",
+    "url": "https://www.e-stat.go.jp/index.php/stat-search/database?page=1&layout=dataset&iroha=9&toukei=00200553&statdisp_id=0004005689",
+    "pass": 3
+   },
+   {
+    "quote": "令和３年経済センサス‐活動調査",
+    "url": "https://www.e-stat.go.jp/index.php/stat-search/database?page=1&layout=dataset&iroha=9&toukei=00200553&statdisp_id=0004005689",
+    "pass": 3
+   },
+   {
+    "quote": "産業(小分類)、経営組織(5区分)別全事業所数、男女別従業者数及び常用雇用者数－全国、都道府県、市区町村",
+    "url": "https://www.e-stat.go.jp/index.php/stat-search/database?page=1&layout=dataset&iroha=9&toukei=00200553&statdisp_id=0004005689",
+    "pass": 3
+   },
+   {
+    "quote": "あなたの自治体にも、あるかもしれません|個人事業主が見落としがちな支援金の探し方",
+    "url": "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80",
+    "pass": 3
+   },
+   {
+    "quote": "各数値は公的調査研究および業界団体調査に基づき、本文中に出典を示しています",
+    "url": "https://note.com/wagenheim/n/nb3336336acd2",
+    "pass": 3
+   }
+  ],
+  "項目7_払う額": [
+   {
+    "quote": "千億 百億 十億 億 千万 百万 十万 万 円●金額は万円未満を四捨五入で記入し、金額で記入できない場合は、第1面の11欄「④卸売の商品販売額（代理・仲立手数料を含む）」と「⑤小売の",
+    "url": "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "４ 均一価格店",
+    "url": "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（万円未満四捨五入）19 商品売上原価",
+    "url": "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "金額は万円未満を四捨五入で記入し、金額で記入できない場合は、第１面の８欄「④卸売の商品販売額（代理・仲立手数料を含",
+    "url": "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "一方、100％患者負担の自由診療は歯科技工物製作の仕事数は少ないものの、製作に時間を費やしたり高い料金を設定したりすることが可能です",
+    "url": "https://www.guppy.jp/dt/og/dt-future",
+    "pass": 3
+   },
+   {
+    "quote": "歯科技工士の給与水準は概ね300万円台後半から500万円弱とされており、長時間労働が常態化しています",
+    "url": "https://www.whitecross.co.jp/articles/view/3541",
+    "pass": 3
+   },
+   {
+    "quote": "導入費用：約200〜320万円",
+    "url": "https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/",
+    "pass": 3
+   },
+   {
+    "quote": "導入費用：約500〜700万円",
+    "url": "https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/",
+    "pass": 3
+   },
+   {
+    "quote": "導入費用：約1,000〜1,500万円",
+    "url": "https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/",
+    "pass": 3
+   },
+   {
+    "quote": "・3Dプリンター（DLPタイプ）：120～300万円",
+    "url": "https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/",
+    "pass": 3
+   },
+   {
+    "quote": "・CADソフト（モデル、テック、サージカルガイドなど）：無料～100万前後 ※目的により価格は異なる",
+    "url": "https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/",
+    "pass": 3
+   },
+   {
+    "quote": "・洗浄・重合装置：30～50万円",
+    "url": "https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/",
+    "pass": 3
+   },
+   {
+    "quote": "・ミリングマシン（3軸）：250～350万円",
+    "url": "https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/",
+    "pass": 3
+   },
+   {
+    "quote": "・ミリングマシン（5軸）：500～900万円",
+    "url": "https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/",
+    "pass": 3
+   },
+   {
+    "quote": "・シンタリングファーネス：100～200万円 ※ジルコニアの場合",
+    "url": "https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/",
+    "pass": 3
+   },
+   {
+    "quote": "・パソコン（PC）：30～50万円",
+    "url": "https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/",
+    "pass": 3
+   },
+   {
+    "quote": "昨今では３Dプリンターの低価格化や高性能化が進み、購入を検討したり導入されるラボも増えています",
+    "url": "https://3dp.alid.co.jp/for-laboratory/",
+    "pass": 3
+   },
+   {
+    "quote": "・補助額：5万円～150万円未満",
+    "url": "https://fine-system.co.jp/topics/post/202504071412/",
+    "pass": 3
+   },
+   {
+    "quote": "補助額：～50万円",
+    "url": "https://fine-system.co.jp/topics/post/202504071412/",
+    "pass": 3
+   },
+   {
+    "quote": "補助額:～10万円",
+    "url": "https://fine-system.co.jp/topics/post/202504071412/",
+    "pass": 3
+   },
+   {
+    "quote": "補助上限：2,500万円等",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "pass": 3
+   },
+   {
+    "quote": "補助上限：1,000万円",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "pass": 3
+   },
+   {
+    "quote": "補助上限：800万円等",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "pass": 3
+   },
+   {
+    "quote": "補助上限：200万円等",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "pass": 3
+   },
+   {
+    "quote": "従業員が0人の場合は補助対象経費が50万円となります",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "pass": 3
+   },
+   {
+    "quote": "補助上限：150万円等",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "pass": 3
+   },
+   {
+    "quote": "補助金 １，０００万円",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "pass": 3
+   },
+   {
+    "quote": "補助金 ９００万円",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "pass": 3
+   },
+   {
+    "quote": "本事業再構築を通し、２０２１年７月までに新規事業を開始し売上を伸ばし、２０２５年には新規事業の本格的な拡大により、法人全体での売上高３億円、経常利益１億２６００万円を目指す",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "pass": 3
+   },
+   {
+    "quote": "すべてを揃えると約600万円かかる計画を、ソフトだけなら約100万円から始められる形に組み直しています",
+    "url": "https://blog.mclink.co.jp/dental-lab-digitalization/",
+    "pass": 3
+   },
+   {
+    "quote": "設備投資の計画が、すべてを揃える約600万円の案から、ソフトと機器を段階的に入れる案に組み直されました",
+    "url": "https://blog.mclink.co.jp/dental-lab-digitalization/",
+    "pass": 3
+   },
+   {
+    "quote": "年商300万円〜200億円まで165社の顧問先を支援し、資金調達の支援は1件あたり最大60億円です",
+    "url": "https://blog.mclink.co.jp/dental-lab-digitalization/",
+    "pass": 3
+   },
+   {
+    "quote": "数百万円～1億円",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "5人以下 750万円",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "6～20人 1,500万円",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "21～50人 3,000万円",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "51～100人 5,000万円",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "101人以上 8,000万円",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "1～5人 750万円",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "6～20人 1,000万円",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "21～50人 1,500万円",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "51人以上 2,500万円",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "1000万円",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "補助上限額：5万円～450万円程度（申請枠により異なります）",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "【歯科技工所サプライ業界レポート】石膏を届けて屑を持ち帰り営業利益月58万円の技工所定期便",
+    "url": "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80",
+    "pass": 3
+   },
+   {
+    "quote": "世界口腔内スキャナー主要メーカー調査：価格戦略、販売量、市場ポジション2026-2032",
+    "url": "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80",
+    "pass": 3
+   },
+   {
+    "quote": "特に、技工の良しあしを判断する力が衰えた結果、価格だけで技工の委託先を判断する傾向が強まっているとされます",
+    "url": "https://note.com/shikashinbun/n/n7642d06fb0ae",
+    "pass": 3
+   },
+   {
+    "quote": "狭い技工室で、深夜まで光を浴び、目を疲弊させ、月100時間以上の残業をしながら、それでも年収400万円に届くか届かないかの賃金で、その被せ物を削り出した職人——歯科技工士という、国家資格を持つ専門職だ",
+    "url": "https://note.com/wagenheim/n/nb3336336acd2",
+    "pass": 3
+   },
+   {
+    "quote": "概ね300万円台後半から500万円弱",
+    "url": "https://note.com/wagenheim/n/nb3336336acd2",
+    "pass": 3
+   },
+   {
+    "quote": "そして残っている者の半数前後が月80時間以上の残業に追い込まれ、年収は400万円前後に張り付いている",
+    "url": "https://note.com/wagenheim/n/nb3336336acd2",
+    "pass": 3
+   },
+   {
+    "quote": "2年間で約300万〜400万円の学費を払って国家資格を取得しても、待っているのは月80時間残業・年収400万円の世界だ",
+    "url": "https://note.com/wagenheim/n/nb3336336acd2",
+    "pass": 3
+   },
+   {
+    "quote": "労働市場における価格シグナルが、合理的に「この職業を選ぶな」と発信している結果",
+    "url": "https://note.com/wagenheim/n/nb3336336acd2",
+    "pass": 3
+   },
+   {
+    "quote": "クラウンやブリッジ、義歯——これらの製作料金は、診療報酬という国が定める価格体系の中に組み込まれている",
+    "url": "https://note.com/wagenheim/n/nb3336336acd2",
+    "pass": 3
+   },
+   {
+    "quote": "歯科医師が請求するのは数万円から数十万円の自費料金",
+    "url": "https://note.com/wagenheim/n/nb3336336acd2",
+    "pass": 3
+   },
+   {
+    "quote": "その料金の中から、技工料として技工所に支払われる金額は、患者の支払額の極めて一部に過ぎない",
+    "url": "https://note.com/wagenheim/n/nb3336336acd2",
+    "pass": 3
+   },
+   {
+    "quote": "問題は、この経済的非対称が——歯科医師は1本のジルコニアで数万円〜十数万円の利益を得る一方で、それを作った技工士は1本数千円〜1万円台の単価で深夜まで作業している——患者にも、しばしば歯科医師自身にも、十分に認識されていないという点だ",
+    "url": "https://note.com/wagenheim/n/nb3336336acd2",
+    "pass": 3
+   },
+   {
+    "quote": "その「腕」を持つ技工士が、過労死ラインで働きながら年収400万円で疲弊し、若手が参入せず、養成校が閉じ続けている",
+    "url": "https://note.com/wagenheim/n/nb3336336acd2",
+    "pass": 3
+   },
+   {
+    "quote": "医療MaaS・デジタルデンチャーを展開するオーガイホールディングス株式会社が総額5,110万円の資金調達を実施",
+    "url": "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5",
+    "pass": 3
+   }
+  ],
+  "項目9_決め方": [
+   {
+    "quote": "潤滑油・グリース製造業（石油精製業によらないもの）",
+    "url": "https://www.e-stat.go.jp/index.php/stat-search/database?page=1&layout=dataset&iroha=9&toukei=00200553&statdisp_id=0004005689",
+    "pass": 3
+   },
+   {
+    "quote": "今後、さらにDX推進・AI導入により歯科技工のデジタル化をさらに加速させるための新サービスを続々リリース予定",
+    "url": "https://acl-jp.com/%E6%97%A5%E6%9C%AC%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E5%8D%94%E4%BC%9A-%E5%88%86%E7%A7%91%E4%BC%9A-%E6%AC%A1%E4%B8%96%E4%BB%A3%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%AE%E4%BC%9A%E3%83%AC/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ファインシステム :: IT導入補助金2025「IT導入支援事業者」および「ITツール」採択のお知らせ",
+    "url": "https://fine-system.co.jp/topics/post/202504071412/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金2025「IT導入支援事業者」および「ITツール」採択のお知らせ",
+    "url": "https://fine-system.co.jp/topics/post/202504071412/",
+    "pass": 3
+   },
+   {
+    "quote": "この度、弊社は「IT導入補助金2025（サービス等生産性向上IT導入支援事業）」の「IT導入支援事業者」に採択されました",
+    "url": "https://fine-system.co.jp/topics/post/202504071412/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金の申請についてもサポートいたしますので、この機会にぜひ導入をご検討ください",
+    "url": "https://fine-system.co.jp/topics/post/202504071412/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金2025については、下記の公式サイトからご確認いただけます",
+    "url": "https://fine-system.co.jp/topics/post/202504071412/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金2025の詳細はこちら",
+    "url": "https://fine-system.co.jp/topics/post/202504071412/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、事業再構築補助金、ものづくり補助金、IT導入補助金において、",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "pass": 3
+   },
+   {
+    "quote": "本サイト監修： 代表取締役 内木盛人（中小企業診断士）",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）",
+    "url": "https://blog.mclink.co.jp/dental-lab-digitalization/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年度から、IT導入補助金は「デジタル化・AI導入補助金」に名称が変わりました",
+    "url": "https://blog.mclink.co.jp/dental-lab-digitalization/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧：IT導入補助金）",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金は、従来のIT導入補助金の流れを引き継ぎつつ、より高度なデジタル活用やAI導入まで対象を広げた制度です",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "トップページ｜デジタル化・AI導入補助金（旧IT導入補助金）",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（IT導入補助金）は、業務効率化やDX推進を目的としたITツールの導入を支援する制度です",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "あなたの自治体にも、あるかもしれません|個人事業主が見落としがちな支援金の探し方",
+    "url": "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "2 就業歯科衛生士・歯科技工士及び 歯科技工所 — 2 就業歯科衛生士・歯科技工士及び 歯科技工所 厚生労働省 PDF https://www.mhlw.go.jp > saikin > eisei > kekka2",
+    "url": "https://www.mhlw.go.jp/toukei/saikin/hw/eisei/20/dl/kekka2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "2024年末現在の就業 歯科技工 士は3万1733人で — 2024年末現在の就業 歯科技工 士は3万1733人で 技工士ドットコム https://giko4.com > ニュース&コラム",
+    "url": "https://giko4.com/%E8%A1%9B%E7%94%9F%E8%A1%8C%E6%94%BF%E5%A0%B1%E5%91%8A%E4%BE%8B%E3%81%AE%E6%A6%82%E6%B3%812023/",
+    "pass": 3
+   },
+   {
+    "quote": "【基礎項目】 回答者の 76.2％が個人立、60％が 歯科技工 士 1 ... — 【基礎項目】 回答者の 76.2％が個人立、60％が 歯科技工 士 1 ... 全国保険医団体連合会 PDF https://hodanren.doc-net.or.jp > uploads > 2019/09",
+    "url": "https://hodanren.doc-net.or.jp/wp-content/uploads/2019/09/250424gikou.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "歯科技工所 様はこちら - Alid3DP 矯正・小児歯科専門 3D ... — 歯科技工所 様はこちら - Alid3DP 矯正・小児歯科専門 3D ... アリッド株式会社 https://3dp.alid.co.jp > for-laboratory",
+    "url": "https://3dp.alid.co.jp/for-laboratory/",
+    "pass": 3
+   },
+   {
+    "quote": "歯科技工所 におすすめ 補助金 TOP6 - 東京経営サポーター — 歯科技工所 におすすめ 補助金 TOP6 - 東京経営サポーター 東京経営サポーター https://www.tokyo-kst.jp > ものづくり補助金",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "pass": 3
+   },
+   {
+    "quote": "歯科技工所 のデジタル化｜ 補助金 を使い分ける3つの判断 — 歯科技工所 のデジタル化｜ 補助金 を使い分ける3つの判断 blog.mclink.co.jp https://blog.mclink.co.jp > dental-lab-digitalization",
+    "url": "https://blog.mclink.co.jp/dental-lab-digitalization/",
+    "pass": 3
+   },
+   {
+    "quote": "歯科医院・ 歯科技工所 の設備投資支援制度【2026年最新版 ... — 歯科医院・ 歯科技工所 の設備投資支援制度【2026年最新版 ... procon-hojyokin.com https://procon-hojyokin.com > ブログ",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "歯科技工所 ！歯科医院！最大450万円！かなりの確率で ... — 歯科技工所 ！歯科医院！最大450万円！かなりの確率で ... YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=AyfVDv-swbE",
+    "pass": 3
+   }
+  ],
+  "項目2_払う困りごと": [
+   {
+    "quote": "その目的は、歯科技工業界の直面する内外の重要課題の解決を図るとともに歯科技工界並びに歯科界全体の健全な発展に寄与することです",
+    "url": "https://www.jdla.gr.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "② デジタル歯科技工指示書など歯科技工関連DXの推進",
+    "url": "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "弊社では、DX化を通じた業務プロセス改革を導入中",
+    "url": "https://acl-jp.com/%E6%97%A5%E6%9C%AC%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E5%8D%94%E4%BC%9A-%E5%88%86%E7%A7%91%E4%BC%9A-%E6%AC%A1%E4%B8%96%E4%BB%A3%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%AE%E4%BC%9A%E3%83%AC/",
+    "pass": 3
+   },
+   {
+    "quote": "今後、さらにDX推進・AI導入により歯科技工のデジタル化をさらに加速させるための新サービスを続々リリース予定",
+    "url": "https://acl-jp.com/%E6%97%A5%E6%9C%AC%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E5%8D%94%E4%BC%9A-%E5%88%86%E7%A7%91%E4%BC%9A-%E6%AC%A1%E4%B8%96%E4%BB%A3%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%AE%E4%BC%9A%E3%83%AC/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、重要な経営課題の一つともなっている情報セキュリティに関し「独立行政法人情報処理推進機構（IPA)」が創設した制度である「SECURITY ACTION」の趣旨に賛同し、「情報セキュリティ基本方針」を定め「SECURITY ACTION 二つ星」を宣言いたしました",
+    "url": "https://acl-jp.com/%E6%97%A5%E6%9C%AC%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E5%8D%94%E4%BC%9A-%E5%88%86%E7%A7%91%E4%BC%9A-%E6%AC%A1%E4%B8%96%E4%BB%A3%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%AE%E4%BC%9A%E3%83%AC/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の歯科業界において、歯科技工士の高齢化と後継者不足は長らく叫ばれてきた重大な課題です",
+    "url": "https://giko4.com/%E3%82%B3%E3%83%A9%E3%83%A0%EF%BC%9A%E3%80%8C%E5%85%A5%E3%82%8C%E6%AD%AF%E9%9B%A3%E6%B0%91%E3%80%8D%E3%80%80%E6%97%A5%E6%9C%AC%E3%81%A0%E3%81%91%E3%81%AE%E5%95%8F%E9%A1%8C%E3%81%A7%E3%81%AF%E3%81%AA/",
+    "pass": 3
+   },
+   {
+    "quote": "歯科先進国と呼ばれるアメリカやヨーロッパ主要国でも、同様の、あるいはそれ以上に深刻な「歯科技工士不足」が共通の課題として浮き彫りになっています",
+    "url": "https://giko4.com/%E3%82%B3%E3%83%A9%E3%83%A0%EF%BC%9A%E3%80%8C%E5%85%A5%E3%82%8C%E6%AD%AF%E9%9B%A3%E6%B0%91%E3%80%8D%E3%80%80%E6%97%A5%E6%9C%AC%E3%81%A0%E3%81%91%E3%81%AE%E5%95%8F%E9%A1%8C%E3%81%A7%E3%81%AF%E3%81%AA/",
+    "pass": 3
+   },
+   {
+    "quote": "この背景には、ヘルスケアやITといった他の業種と比較して職業的な魅力が低下していることや、人手不足が現役技工士の過重労働や燃え尽き症候群を招いているという悪循環も指摘されています",
+    "url": "https://giko4.com/%E3%82%B3%E3%83%A9%E3%83%A0%EF%BC%9A%E3%80%8C%E5%85%A5%E3%82%8C%E6%AD%AF%E9%9B%A3%E6%B0%91%E3%80%8D%E3%80%80%E6%97%A5%E6%9C%AC%E3%81%A0%E3%81%91%E3%81%AE%E5%95%8F%E9%A1%8C%E3%81%A7%E3%81%AF%E3%81%AA/",
+    "pass": 3
+   },
+   {
+    "quote": "さらにイギリス政府は2025年7月、人手不足にもかかわらず移民法を改正し歯科技工士を「熟練労働者ビザ」の対象から除外する、という政策を打ち出しました",
+    "url": "https://giko4.com/%E3%82%B3%E3%83%A9%E3%83%A0%EF%BC%9A%E3%80%8C%E5%85%A5%E3%82%8C%E6%AD%AF%E9%9B%A3%E6%B0%91%E3%80%8D%E3%80%80%E6%97%A5%E6%9C%AC%E3%81%A0%E3%81%91%E3%81%AE%E5%95%8F%E9%A1%8C%E3%81%A7%E3%81%AF%E3%81%AA/",
+    "pass": 3
+   },
+   {
+    "quote": "この世界的な課題に対し、各国はどのような対策を講じているのでしょうか",
+    "url": "https://giko4.com/%E3%82%B3%E3%83%A9%E3%83%A0%EF%BC%9A%E3%80%8C%E5%85%A5%E3%82%8C%E6%AD%AF%E9%9B%A3%E6%B0%91%E3%80%8D%E3%80%80%E6%97%A5%E6%9C%AC%E3%81%A0%E3%81%91%E3%81%AE%E5%95%8F%E9%A1%8C%E3%81%A7%E3%81%AF%E3%81%AA/",
+    "pass": 3
+   },
+   {
+    "quote": "令和7年7月29日に厚生労働省から発表された「衛生行政報告例の概要」に基づき、本記事では歯科技工士の現状と課題について解説します",
+    "url": "https://giko4.com/%E3%82%B3%E3%83%A9%E3%83%A0%EF%BC%9A%E3%80%8C%E5%85%A5%E3%82%8C%E6%AD%AF%E9%9B%A3%E6%B0%91%E3%80%8D%E3%80%80%E6%97%A5%E6%9C%AC%E3%81%A0%E3%81%91%E3%81%AE%E5%95%8F%E9%A1%8C%E3%81%A7%E3%81%AF%E3%81%AA/",
+    "pass": 3
+   },
+   {
+    "quote": "「あなたも『入れ歯難民』になる恐れ つくり手の歯科技工士が不足する見通し 高齢化に後継者不足… その理由は」（ネット記事版）",
+    "url": "https://giko4.com/%E3%82%B3%E3%83%A9%E3%83%A0%EF%BC%9A%E3%80%8C%E5%85%A5%E3%82%8C%E6%AD%AF%E9%9B%A3%E6%B0%91%E3%80%8D%E3%80%80%E6%97%A5%E6%9C%AC%E3%81%A0%E3%81%91%E3%81%AE%E5%95%8F%E9%A1%8C%E3%81%A7%E3%81%AF%E3%81%AA/",
+    "pass": 3
+   },
+   {
+    "quote": "歯科技工士の不足は、業界内で長く語られてきた課題です",
+    "url": "https://www.e-dentist.co.jp/contents/dental-technician-shortage-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "歯科技工は手作業の精度が問われる領域が広く、一人前になるまでに数年を要すると言われます",
+    "url": "https://www.e-dentist.co.jp/contents/dental-technician-shortage-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "歯科技工士の減少は、歯科医院にとって次の三つの形で経営課題として現れます",
+    "url": "https://www.e-dentist.co.jp/contents/dental-technician-shortage-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "つまり歯科技工士の不足は、遠い業界課題ではなく、自院の診療体制とコスト構造に直接効いてくる問題です",
+    "url": "https://www.e-dentist.co.jp/contents/dental-technician-shortage-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "人手不足に対する現実的な打ち手として、デジタル技術の活用が進んでいます",
+    "url": "https://www.e-dentist.co.jp/contents/dental-technician-shortage-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "口腔内スキャナーによる光学印象、CAD（設計）ソフトによる補綴物のデザイン、ミリングマシンや3Dプリンターによる加工という一連の流れは、従来の手作業の工程を大きく置き換えつつあります",
+    "url": "https://www.e-dentist.co.jp/contents/dental-technician-shortage-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "手作業に依存する工程が減れば、深夜まで作業を続ける必要性は下がります",
+    "url": "https://www.e-dentist.co.jp/contents/dental-technician-shortage-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "それは、これからの歯科医院経営における現実的な課題の一つです",
+    "url": "https://www.e-dentist.co.jp/contents/dental-technician-shortage-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "従来の歯科技工士は、歯の型取りや模型作り、被せ物の製作など、ほとんどの作業を手作業で行っていましたが、近年はIT化が進んで、専用システムを採用して模型をスキャニングしたり、口腔内を機械で読み取ったデータを使いコンピューター上で技工物の設計を行ったりする歯科医院が増えています",
+    "url": "https://www.guppy.jp/dt/og/dt-future",
+    "pass": 3
+   },
+   {
+    "quote": "従来の手作業と比べてデジタル技術を使用することで、より精密な製品を迅速に作成することを可能にしました",
+    "url": "https://www.guppy.jp/dt/og/dt-future",
+    "pass": 3
+   },
+   {
+    "quote": "例えば、従来の手作業では困難な細部の再現が容易になり、より高い適合性の良い製品が可能となっています",
+    "url": "https://www.guppy.jp/dt/og/dt-future",
+    "pass": 3
+   },
+   {
+    "quote": "しかしこれらの課題に対して適切に対応することが重要で、デジタル技術の活用や専門性の向上、教育と研修の充実、労働環境の改善を通じて、歯科技工士は今後もより一層重要な役割を果たし続けることでしょう",
+    "url": "https://www.guppy.jp/dt/og/dt-future",
+    "pass": 3
+   },
+   {
+    "quote": "その歯科技工所が、いま後継者不足という大きな課題に直面しています",
+    "url": "https://note.com/mitsuhiro_wada/n/nf254e43f91d9",
+    "pass": 3
+   },
+   {
+    "quote": "私は、この問題を単なる一業界の人手不足だとは考えていません",
+    "url": "https://note.com/mitsuhiro_wada/n/nf254e43f91d9",
+    "pass": 3
+   },
+   {
+    "quote": "いまから6年前に歯科技工所を辞めましたが、現役で働いていた当時から、業界の人手不足は肌で感じていました",
+    "url": "https://note.com/mitsuhiro_wada/n/nf254e43f91d9",
+    "pass": 3
+   },
+   {
+    "quote": "歯科技工士を辞めたあと、全国ネットのニュースなどでも、歯科技工所の後継者不足や、引き継ぎ手が見つからないまま廃業していくケースが取り上げられるようになりました",
+    "url": "https://note.com/mitsuhiro_wada/n/nf254e43f91d9",
+    "pass": 3
+   },
+   {
+    "quote": "歯科技工士 今後の需要は？人手不足と業界の現状を解説",
+    "url": "https://www.whitecross.co.jp/articles/view/3541",
+    "pass": 3
+   },
+   {
+    "quote": "今後これらの層の引退が進むことで、さらなる人手不足が懸念されます",
+    "url": "https://www.whitecross.co.jp/articles/view/3541",
+    "pass": 3
+   },
+   {
+    "quote": "離職理由の上位も同様であり、これらの課題が産業全体の持続可能性を脅かしています",
+    "url": "https://www.whitecross.co.jp/articles/view/3541",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル & アナログの最適バランスで業務効率化 医療法人社団未来会",
+    "url": "https://www.whitecross.co.jp/articles/view/3541",
+    "pass": 3
+   },
+   {
+    "quote": "日本では未だ従来の手作業で義歯を作成する方法が一般的である中、3DCAD/CAMシステムの導入を業界に先立って行い、2011年には3DSystems社製デンタル向け3Dプリンター「ProJet DP3000」を導入",
+    "url": "https://www.jbsvc.co.jp/products/3d/cat/3d1/case2.html",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル全国の技工所や歯医者をネットワークで繋げることで、技工所ごとの課題や技工士不足を解消、それぞれが持つ最新技術の活用により、業界全体の発展実現",
+    "url": "https://www.jbsvc.co.jp/products/3d/cat/3d1/case2.html",
+    "pass": 3
+   },
+   {
+    "quote": "ご関心のある製品・サービスやお困りごとがございましたらお気軽にご相談ください",
+    "url": "https://www.jbsvc.co.jp/products/3d/cat/3d1/case2.html",
+    "pass": 3
+   },
+   {
+    "quote": "ＪＢＣＣグループの新しいDXソリューション体系 「HARMONIZE」",
+    "url": "https://www.jbsvc.co.jp/products/3d/cat/3d1/case2.html",
+    "pass": 3
+   },
+   {
+    "quote": "近年、歯科技工業界では「アナログ作業からデジタル作業へ」「手作業から自動生産へ」「国内生産から海外協業へ」といった構造転換が進んでいます",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "pass": 3
+   },
+   {
+    "quote": "今後は、デジタル化への投資を積極的に進めて生産効率や付加価値を高める技工所と、従来型のアナログ作業を維持する技工所との二極化が一層進むと見込まれます",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "pass": 3
+   },
+   {
+    "quote": "アナログ歯科技工からデジタル歯科技工への革新的転換と生産性革命",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "pass": 3
+   },
+   {
+    "quote": "歯科技工所は技工士の高齢化と人手不足が進み、スキャナや設計ソフトによるデジタル化が経営の中心的な課題になっています",
+    "url": "https://blog.mclink.co.jp/dental-lab-digitalization/",
+    "pass": 3
+   },
+   {
+    "quote": "業界の最大の課題は、担い手の減少です",
+    "url": "https://blog.mclink.co.jp/dental-lab-digitalization/",
+    "pass": 3
+   },
+   {
+    "quote": "歯科技工所は技工士の高齢化と人手不足が進み、デジタル化が経営の中心的な課題になっています",
+    "url": "https://blog.mclink.co.jp/dental-lab-digitalization/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の歯科業界では、人材確保の難化により診療体制の維持が課題となる一方、CAD/CAMシステムや口腔内スキャナー等のデジタル歯科機器の導入ニーズが高まり、設備投資負担が経営を圧迫しています",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "その結果、DXや生産性向上が進みにくい構造となっています",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "中小企業省力化投資補助金（一般型）は、人手不足の解消と生産性向上を目的に、IoT・AI・ロボット等を活用した設備投資を支援する制度です",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "あらかじめ登録された製品を導入する「カタログ型」とは異なり、自院・自社の業務フローや課題に応じて設計する、オーダーメイド性の高い設備投資が特徴です",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "中小企業省力化投資補助金（一般型）では、人手不足の解消や生産性向上につながる設備投資が対象となります",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "当歯科技工所では、手作業中心の歯科技工工程において、複雑形状の補綴物製作時に生じる精度ばらつきや再製作の発生、製作時間の長期化といった課題を解決するため、",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "物価高騰や人手不足など、厳しさを増す経営環境に対応する都内中小企業等を支援する東京都の助成金制度です",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "経営力強化に向けた創意工夫チャレンジ促進事業（東京都）は、人手不足や患者ニーズの高度化、競争環境の変化といった外部環境の変化に対応し、経営基盤の強化を図る設備投資を支援する制度です",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "本事業は保険診療・自由診療の区分による制約がないため、経営課題に応じた柔軟な設備選定が可能です",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "当歯科医院では、来院患者の増加に伴い、診断精度のばらつきや検査・説明に時間を要することによる診療効率の低下が課題となっていました",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金|DX推進のためのシステム導入",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "単なるシステム導入にとどまらず、業務全体の見直しと生産性向上を伴うDX推進を後押しする制度です",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（IT導入補助金）は、業務効率化やDX推進を目的としたITツールの導入を支援する制度です",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "歯科医院・歯科技工所が補助金を活用する際は、自院・自社の課題に応じて適切な制度を選択することが重要です",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "省力化・高付加価値化・DXといった投資目的ごとに補助金を使い分けるとともに、歯科医院では自由診療か保険診療かによって対象設備が異なる点に留意が必要です",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "臨床と技工をつなぐ歯科DX｜令和8年度改定と口腔内スキャナーの最新動向",
+    "url": "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80",
+    "pass": 3
+   },
+   {
+    "quote": "アナログの方が、天然歯質の切削量が少ない利点がある",
+    "url": "https://note.com/shikashinbun/n/n7642d06fb0ae",
+    "pass": 3
+   },
+   {
+    "quote": "- クインテッセンス出版「歯科技工士不足を解決する根本的課題」",
+    "url": "https://note.com/wagenheim/n/nb3336336acd2",
+    "pass": 3
+   }
+  ],
+  "項目5_選ばれない理由": [
+   {
+    "quote": "高いコンプライアンス意識を持ち、",
+    "url": "https://www.jdla.gr.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の歯科技工技術は世界的にもレベルが高いとされています",
+    "url": "https://www.jdla.gr.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "数値だけで見ると、かなり高い割合で歯科技工所に委託し",
+    "url": "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "さらには1年上級課程として、インプラントなどの専門性の高い人材育成を目指すカリキュラムを組んでいるとのことでした",
+    "url": "https://acl-jp.com/%E6%97%A5%E6%9C%AC%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E5%8D%94%E4%BC%9A-%E5%88%86%E7%A7%91%E4%BC%9A-%E6%AC%A1%E4%B8%96%E4%BB%A3%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%AE%E4%BC%9A%E3%83%AC/",
+    "pass": 3
+   },
+   {
+    "quote": "そのため、この研修科では、ラボで働きながら研修できるような時間設定の見直しや、学費のサポート制度など、より習得しやすい環境を思案中であるとの事でした",
+    "url": "https://acl-jp.com/%E6%97%A5%E6%9C%AC%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E5%8D%94%E4%BC%9A-%E5%88%86%E7%A7%91%E4%BC%9A-%E6%AC%A1%E4%B8%96%E4%BB%A3%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%AE%E4%BC%9A%E3%83%AC/",
+    "pass": 3
+   },
+   {
+    "quote": "院内技工と外注を組み合わせ、日常的な調整や修理は院内で、専門性の高い補綴物は外部の技工所に委託するというハイブリッドの体制を採る医院もあります",
+    "url": "https://www.e-dentist.co.jp/contents/dental-technician-shortage-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "歯科医師・歯科衛生士をはじめとする歯科医療職の転職支援に約10年携わり、年間100件以上の転職・採用をサポート",
+    "url": "https://www.e-dentist.co.jp/contents/dental-technician-shortage-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "離職の原因としては、給与・待遇の不満や仕事内容への不安が挙げられました",
+    "url": "https://www.guppy.jp/dt/og/dt-future",
+    "pass": 3
+   },
+   {
+    "quote": "例えば、従来の手作業では困難な細部の再現が容易になり、より高い適合性の良い製品が可能となっています",
+    "url": "https://www.guppy.jp/dt/og/dt-future",
+    "pass": 3
+   },
+   {
+    "quote": "今後も歯科医院の減少が続くと、歯科技工士の働く場が減るため、生き残るには高いスキルが求められるでしょう",
+    "url": "https://www.guppy.jp/dt/og/dt-future",
+    "pass": 3
+   },
+   {
+    "quote": "一方、100％患者負担の自由診療は歯科技工物製作の仕事数は少ないものの、製作に時間を費やしたり高い料金を設定したりすることが可能です",
+    "url": "https://www.guppy.jp/dt/og/dt-future",
+    "pass": 3
+   },
+   {
+    "quote": "多くの歯科技工所は両方をかけもち、会社経営の歯科技工所は自由診療の割合が高い傾向となっています",
+    "url": "https://www.guppy.jp/dt/og/dt-future",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、若年層の離職率も高いことがわかっています",
+    "url": "https://www.whitecross.co.jp/articles/view/3541",
+    "pass": 3
+   },
+   {
+    "quote": "• 最終補綴物や難易度が高いものは歯科技工所で対応",
+    "url": "https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/",
+    "pass": 3
+   },
+   {
+    "quote": "メーカーサポート終了を迎えるが、保守延長してくれる会社を探している",
+    "url": "https://www.jbsvc.co.jp/products/3d/cat/3d1/case2.html",
+    "pass": 3
+   },
+   {
+    "quote": "サポート窓口がバラバラで煩わしいため、店舗の機器をまとめて点検してほしい",
+    "url": "https://www.jbsvc.co.jp/products/3d/cat/3d1/case2.html",
+    "pass": 3
+   },
+   {
+    "quote": "操作方法や修理受付等ITサポートに強い業者にコールセンター業務を任せたい",
+    "url": "https://www.jbsvc.co.jp/products/3d/cat/3d1/case2.html",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリントが可能なデータへの編集加工やエラー修復、サポート除去から洗浄や二次重合まで、３Dプリントの",
+    "url": "https://3dp.alid.co.jp/for-laboratory/",
+    "pass": 3
+   },
+   {
+    "quote": "３Dデータでの歯科技工に対応するラボは年々増えてきていますが、実はドクターの本音を聞くと「適合が良くない」「ラボが不慣れで全く時短にならない」等の不満を持たれています",
+    "url": "https://3dp.alid.co.jp/for-laboratory/",
+    "pass": 3
+   },
+   {
+    "quote": "データ加工修正までコミコミトータルサポート！",
+    "url": "https://3dp.alid.co.jp/for-laboratory/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金の申請についてもサポートいたしますので、この機会にぜひ導入をご検討ください",
+    "url": "https://fine-system.co.jp/topics/post/202504071412/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ファインシステム 技工ソフトサポートセンター",
+    "url": "https://fine-system.co.jp/topics/post/202504071412/",
+    "pass": 3
+   },
+   {
+    "quote": "白く丈夫な歯を再現できる審美性が高い歯科技工物提供サービスの立上げ",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "pass": 3
+   },
+   {
+    "quote": "患者の負担を軽減し、審美性の高いジルコニア製歯科技工物の加工内製化計画",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社東京経営サポーターものづくり補助金サポート案内 ⇒",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "pass": 3
+   },
+   {
+    "quote": "自由診療事業の市場規模が急激に縮小する中、当歯科医院の強みを活かして収益源の多角化を図り、収益性の高い歯科技工の分野へ進出したい",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "pass": 3
+   },
+   {
+    "quote": "材料費や外注費、設備投資の比率が高い技工所では、実際の仕入の消費税で計算する本則課税のほうが、納税額が少なくなりやすい構造です",
+    "url": "https://blog.mclink.co.jp/dental-lab-digitalization/",
+    "pass": 3
+   },
+   {
+    "quote": "技工士の技術が最も表れる工程で、自社で持つ価値が高い",
+    "url": "https://blog.mclink.co.jp/dental-lab-digitalization/",
+    "pass": 3
+   },
+   {
+    "quote": "あらかじめ登録された製品を導入する「カタログ型」とは異なり、自院・自社の業務フローや課題に応じて設計する、オーダーメイド性の高い設備投資が特徴です",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "製造工程の効率化を実現し、高精度かつ付加価値の高い技工サービスの提供につなげる取組",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "一方、歯科技工所は製造業として対象範囲が広く、設備選定の自由度が高い点が特徴です",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "補助金コンサル「プロコン補助金.com」は、これまで数多くの機械設備やシステム開発の導入に活用できる補助金の申請サポートした実績があります",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "ものづくり補助金を始めとした様々な補助金サポートの採択実績は90％以上です",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "また、単にサポートした補助金の採択率が高いだけでなく、機械設備、システム構築、建物のいずれの設備投資においても難易度が高い補助金の採択実績が豊富なことも特徴です",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "申請サポートの実績が豊富なため、複数の補助事業から最適な補助事業を選定することが可能です",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "③実績豊富なコンサルタントが全力でサポートします",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "このようなトップコンサルタントが、事業計画書の作成支援、提出書類の準備、加点ポイントの取得、電子申請までをトータルサポートします",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "採択時は交付決定までを責任を持ってサポート致します",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "当グループのコンサルタントは全員、経営コンサルティングの経験も豊富であり、補助金のサポートを通じで経営改善や成長・発展に繋がるアドバイス（コンサルティング）を行います",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "補助金申請支援では、機械設備導入、アプリ・システム開発など多くの支援実績があり、国の難易度の高い助成金申請支援においても高採択率を誇る",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "「失敗しても死なない」を信じて突き進んできた僕の営業マインド",
+    "url": "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80",
+    "pass": 3
+   },
+   {
+    "quote": "《資産5億円の某哲也さんが厳選！増収増益増配続く“大化け期待”4銘柄》グッと上がるはず！ 中古カー用品店、医療機器・玩具メーカーなど「5年先に向け株価上昇の期待値が高い」株を一挙公開",
+    "url": "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80",
+    "pass": 3
+   },
+   {
+    "quote": "厚生労働科学研究でも「歯科技工士の業務内容の見直しに向けた調査研究」が進行中で、歯科技工士の長時間労働・低賃金、養成施設の減少、高い離職率、就業者数の減少が「歯科保健医療の根幹を揺るがす状況」として正面から認識されている",
+    "url": "https://note.com/wagenheim/n/nb3336336acd2",
+    "pass": 3
+   },
+   {
+    "quote": "前稿で論じた通り、材料の性能と臨床成績は別物であり、材料が良くても作り手の技術が伴わなければ補綴物は早期に失敗する",
+    "url": "https://note.com/wagenheim/n/nb3336336acd2",
+    "pass": 3
+   },
+   {
+    "quote": "ココナラで「歯科技工AI活用サポート」を始めました",
+    "url": "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5",
+    "pass": 3
+   },
+   {
+    "quote": "大企業のサポートは通常9時から17時までで、それ以外の時間は対応できません",
+    "url": "https://note.com/ohtakidl/n/n1f6ad6556f4e",
+    "pass": 3
+   },
+   {
+    "quote": "このような相互サポートの仕組みは、ウィンウィンの関係を生み出し、業界全体の底上げにもつながります",
+    "url": "https://note.com/ohtakidl/n/n1f6ad6556f4e",
+    "pass": 3
+   }
+  ],
+  "項目8_導入後の変化": [
+   {
+    "quote": "⚫ デジタル化が進み、歯科技工業務の効率化進むと、歯科技工士の必要数はどんどん変わってくると思う",
+    "url": "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（１）歯科技工士の業務削減につながると考えられる変化",
+    "url": "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "歯科医療技術の進展 ・光学印象等のデジタルを活用した歯科医療技術の普及・業務効率化につながる有効な歯科医療機器の導入",
+    "url": "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "歯科医療機関の機能分化・大規模化 ・歯科医療機関の機能分化・大規模化による業務の効率化・歯科医師を始め歯科医療関係者の多様な働き方の実現、それに伴う歯科医療関係者の効果的な活用",
+    "url": "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ デジタル技術を用いた歯科治療（CAD/CAM冠や光学印象）は、作業時間の短縮（歯科治療の効率化）や業務負担軽減が報",
+    "url": "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・CAD/CAM冠は全部鋳造(金属)冠と比較して、製作時間が約15分短く、技工業務の効率化・負担軽減を感じる者が多かった",
+    "url": "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 歯科技工士の需要推計について、歯科技工が効率化されることに鑑み、需要推計の考え方（案）により推計を行うと、",
+    "url": "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "2035 年の就業歯科技工士数は、 ５％効率化される場合約２万７千人、 10％効率化される場合約２万６千人、 20％効率化され",
+    "url": "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "が５％効率化されると",
+    "url": "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "が10％効率化されると",
+    "url": "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "が20％効率化されると",
+    "url": "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "科技工の拡大など一定の効率化が進むことを前提に就業歯科技工士の需要推計を行った",
+    "url": "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "就業率の向上や歯科医療需要の変化、業務効率化の程度により幅があると考えられる",
+    "url": "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "短期的なコスト削減が、中長期的には自院の診療体制を損なう可能性があるという認識が必要です",
+    "url": "https://www.e-dentist.co.jp/contents/dental-technician-shortage-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル技工の意義は、単なる効率化にとどまりません",
+    "url": "https://www.e-dentist.co.jp/contents/dental-technician-shortage-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "さらにデジタル技術はデータの保存・再利用も容易にして作業の効率化を推進",
+    "url": "https://www.guppy.jp/dt/og/dt-future",
+    "pass": 3
+   },
+   {
+    "quote": "歯科技工所は生産性を向上はもとよりコストも削減し、より高品質なサービスを提供することが可能です",
+    "url": "https://www.guppy.jp/dt/og/dt-future",
+    "pass": 3
+   },
+   {
+    "quote": "80%の業務効率化を実現したデジタル指示書「技工くん」 医療法人幸雅会中西歯科クリニック",
+    "url": "https://www.whitecross.co.jp/articles/view/3541",
+    "pass": 3
+   },
+   {
+    "quote": "「技工くん」× iPad = 院内業務効率化の方程式 医療法人社団S.H.M.K.",
+    "url": "https://www.whitecross.co.jp/articles/view/3541",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル & アナログの最適バランスで業務効率化 医療法人社団未来会",
+    "url": "https://www.whitecross.co.jp/articles/view/3541",
+    "pass": 3
+   },
+   {
+    "quote": "診療効率の向上、技工所との連携強化やコスト削減と",
+    "url": "https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/",
+    "pass": 3
+   },
+   {
+    "quote": "社内からの問い合わせ対応（OSやOfficeなど）を効率化したい",
+    "url": "https://www.jbsvc.co.jp/products/3d/cat/3d1/case2.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ対応業務を効率化・自動化して、受電件数を減らしたい",
+    "url": "https://www.jbsvc.co.jp/products/3d/cat/3d1/case2.html",
+    "pass": 3
+   },
+   {
+    "quote": "５軸加工ＣＡＤ／ＣＡＭ導入による地域初ジルコニア修復物の提供と作業効率化の実現",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "pass": 3
+   },
+   {
+    "quote": "ＣＡＤ／ＣＡＭシステムとマルチＣＡＤの導入による分業化・効率化と革新的生産システムの構築",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "pass": 3
+   },
+   {
+    "quote": "設備投資負担の軽減、業務プロセスの効率化・省人化、さらに自由診療領域の高度化による収益力の向上といった効果が期待でき、歯科医院などの経営改善に大きく寄与",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "歯科分野では、特に歯科技工所を中心に、デジタル技工設備を活用した省力化・効率化の取組が評価される傾向にあります",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "歯科技工所では、ラボスキャナーやCADソフトによる設計業務の効率化、3Dプリンターや焼成炉による工程の省力化、技工管理システムによる業務の一元管理",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル機器を活用した歯科技工の効率化と生産能力の向上（歯科技工所）",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "製造工程の効率化を実現し、高精度かつ付加価値の高い技工サービスの提供につなげる取組",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "歯科技工所では、CAD/CAMシステムやミリングマシン等の導入により、製作工程の効率化や品質の安定化を図る取組",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "実際の支援事例においても、こうした診断精度向上や業務効率化を目的とした設備投資が成果につながっています",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（IT導入補助金）は、業務効率化やDX推進を目的としたITツールの導入を支援する制度です",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "歯科分野では、診療・受付・会計といった日常業務のデジタル化や、情報管理の効率化に資するシステム導入が評価される傾向にあります",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "受付から診療、会計までの業務効率化と患者対応力の向上を図る取組",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "本補助金は、設備投資ではなくITツール導入が中心であるため、日常業務の効率化や情報連携の強化といった「業務プロセスの改善」に直結する取組が適しています",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル機器は「簡単な仕事」を効率化するが、「難しい仕事」を完全に代替するには至っていない",
+    "url": "https://note.com/wagenheim/n/nb3336336acd2",
+    "pass": 3
+   }
+  ],
+  "項目A_買っている道具": [
+   {
+    "quote": "• CAD/CAMなど、デジタル技術を用いた歯科技工の拡大、新たな歯科材料の開発等、歯科技工が関",
+    "url": "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "⚫ 例えば、1日に義歯を数個作る人と、CAD/CAMを使って1日に100個のクラウンを作る人がおり、製作する歯科技工物の",
+    "url": "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "仮床試適、ブリッジの試適、金属歯冠修復、チタン冠、接着冠、根面被覆（根面板）、レジン前装冠、非金属歯冠修復、CAD／CAM冠、CAD／CAMインレー、",
+    "url": "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ CAD/CAM冠及びCAD/CAMインレーは増加傾向、その他は減少傾向である",
+    "url": "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "＜CAD/CAM冠、全部金属冠（小臼歯）の算定回数＞",
+    "url": "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CAD/CAM冠 全部金属冠（金銀パラジウム合金） CAD/CAM冠の割合",
+    "url": "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 全部金属冠（金銀パラジウム合金）は減少傾向にある一方で、CAD/CAM冠は大きく増加しており、令和６年",
+    "url": "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "にはCAD/CAM冠の算定回数が、約59％を占めている",
+    "url": "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "＜CAD/CAM冠、全部金属冠（大臼歯）の算定回数＞",
+    "url": "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "○ 全部金属冠（金銀パラジウム合金）は減少傾向である一方で、CAD/CAM冠は増加しており、令和６年は約28％",
+    "url": "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・ CAD／CAMをはじめとした、歯科技工のデジタル化",
+    "url": "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "出典：「CAD/CAM冠の製作に要する時間および業務状況の評価 タイムスタディ調査による分析」",
+    "url": "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "＜CAD/CAM冠と全部鋳造冠の製作時間(分) ＞ ＜従来の印象と光学印象の作業時間(秒)＞",
+    "url": "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CAD/CAM冠製作時間 全部鋳造冠製作時間",
+    "url": "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "＜CAD/CAM システム導入による日常の歯科技工業務への変化＞（複数回答）",
+    "url": "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "暗い意見も多かったのですが、長期的に見ると労働人口の減少や人材不足は他の業種でも同じように言われ、デジタル化が難しい業種もある中で、歯科技工業界は積極的なデジタル化を図るためにもCAD/CAMなどの機器を導入し更なる進化を目指せる職業であると考えれば、明るい兆しも見えるように思いました",
+    "url": "https://acl-jp.com/%E6%97%A5%E6%9C%AC%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E5%8D%94%E4%BC%9A-%E5%88%86%E7%A7%91%E4%BC%9A-%E6%AC%A1%E4%B8%96%E4%BB%A3%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%AE%E4%BC%9A%E3%83%AC/",
+    "pass": 3
+   },
+   {
+    "quote": "また、急速なデジタル化の進展に対し、高度なCAD/CAMスキルを持つ技工士の育成が追いついていないというスキルのギャップも問題となっています",
+    "url": "https://giko4.com/%E3%82%B3%E3%83%A9%E3%83%A0%EF%BC%9A%E3%80%8C%E5%85%A5%E3%82%8C%E6%AD%AF%E9%9B%A3%E6%B0%91%E3%80%8D%E3%80%80%E6%97%A5%E6%9C%AC%E3%81%A0%E3%81%91%E3%81%AE%E5%95%8F%E9%A1%8C%E3%81%A7%E3%81%AF%E3%81%AA/",
+    "pass": 3
+   },
+   {
+    "quote": "口腔内スキャナーによる光学印象、CAD（設計）ソフトによる補綴物のデザイン、ミリングマシンや3Dプリンターによる加工という一連の流れは、従来の手作業の工程を大きく置き換えつつあります",
+    "url": "https://www.e-dentist.co.jp/contents/dental-technician-shortage-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "例えばデジタルスキャナーを使えば患者の歯型を高精度で取り込め、それを基にCADソフトで自動的に歯科補綴物の設計が行われます",
+    "url": "https://www.guppy.jp/dt/og/dt-future",
+    "pass": 3
+   },
+   {
+    "quote": "上記は歯科技工所のCAD/CAM冠の作成状況を示したグラフです",
+    "url": "https://www.guppy.jp/dt/og/dt-future",
+    "pass": 3
+   },
+   {
+    "quote": "さらにCADデータの設計業務は、一定条件を満たせばリモートワークが可能のため、働き方の選択肢が増えれば離職防止にもなります",
+    "url": "https://www.guppy.jp/dt/og/dt-future",
+    "pass": 3
+   },
+   {
+    "quote": "歯科技工士が診療に参加することも議論が進められているので、幅広い治療道具の作成や、CAD/CAM技術の手術シミュレーションでの活用など、歯科医科と歯科技工の連携が広がる可能性もあります",
+    "url": "https://www.guppy.jp/dt/og/dt-future",
+    "pass": 3
+   },
+   {
+    "quote": "最新の3Dプリンターやミリングマシンを使えば、歯科医院内で以下のような内製化が可能になります",
+    "url": "https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/",
+    "pass": 3
+   },
+   {
+    "quote": "機器構成：3Dプリンター、CADソフト、後処理装置、PC",
+    "url": "https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/",
+    "pass": 3
+   },
+   {
+    "quote": "機器構成：小型ミリングマシン、3Dプリンター、CADソフト、後処理装置、PC",
+    "url": "https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/",
+    "pass": 3
+   },
+   {
+    "quote": "機器構成：中型〜大型ミリングマシン（ジルコニア対応）＋シンタリングファーネス、3Dプリンター、CADソフト、後処理装置、PC",
+    "url": "https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/",
+    "pass": 3
+   },
+   {
+    "quote": "・3Dプリンター（DLPタイプ）：120～300万円",
+    "url": "https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/",
+    "pass": 3
+   },
+   {
+    "quote": "・CADソフト（モデル、テック、サージカルガイドなど）：無料～100万前後 ※目的により価格は異なる",
+    "url": "https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化を推進し最先端技工所を目指したお客様事例｜製品・サービス｜3Dプリンティング｜3Dプリンターを導入・活用されているお客様事例｜情報セキュリティ対策・ITシステム運用のＪＢサービス株式会社(ＪＢＳ)",
+    "url": "https://www.jbsvc.co.jp/products/3d/cat/3d1/case2.html",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターマルチベンダー保守サービス",
+    "url": "https://www.jbsvc.co.jp/products/3d/cat/3d1/case2.html",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター製品",
+    "url": "https://www.jbsvc.co.jp/products/3d/cat/3d1/case2.html",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターを導入・活用されているお客様事例",
+    "url": "https://www.jbsvc.co.jp/products/3d/cat/3d1/case2.html",
+    "pass": 3
+   },
+   {
+    "quote": "新しい3Dプリンターの販売や取り扱い予定で、早急にサービス体制を整えたい",
+    "url": "https://www.jbsvc.co.jp/products/3d/cat/3d1/case2.html",
+    "pass": 3
+   },
+   {
+    "quote": "歯科用3Dプリンターやミリングマシン、スキャナー等の修理・点検を任せたい",
+    "url": "https://www.jbsvc.co.jp/products/3d/cat/3d1/case2.html",
+    "pass": 3
+   },
+   {
+    "quote": "歯科技工所とデンタル業界向けのCADCAMアカデミー運営 株式会社ケイテックス 様",
+    "url": "https://www.jbsvc.co.jp/products/3d/cat/3d1/case2.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本では未だ従来の手作業で義歯を作成する方法が一般的である中、3DCAD/CAMシステムの導入を業界に先立って行い、2011年には3DSystems社製デンタル向け3Dプリンター「ProJet DP3000」を導入",
+    "url": "https://www.jbsvc.co.jp/products/3d/cat/3d1/case2.html",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの活用によるメリット",
+    "url": "https://www.jbsvc.co.jp/products/3d/cat/3d1/case2.html",
+    "pass": 3
+   },
+   {
+    "quote": "従来手法で3時間かかっていた入れ歯のフレーム作成が、3Dプリンターにより30分に短縮可能",
+    "url": "https://www.jbsvc.co.jp/products/3d/cat/3d1/case2.html",
+    "pass": 3
+   },
+   {
+    "quote": "作業はすべて3Dプリンターにより自動化されるので工数はほぼ0時間",
+    "url": "https://www.jbsvc.co.jp/products/3d/cat/3d1/case2.html",
+    "pass": 3
+   },
+   {
+    "quote": "歯科技工士の一部作業を3Dプリンターで代用できるため、技工士不足をカバーできる",
+    "url": "https://www.jbsvc.co.jp/products/3d/cat/3d1/case2.html",
+    "pass": 3
+   },
+   {
+    "quote": "CAD/CAMや3Dプリンターなどの歯科業界のデジタル化推進",
+    "url": "https://www.jbsvc.co.jp/products/3d/cat/3d1/case2.html",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターを導入・活用されているお客様事例をご紹介いたします",
+    "url": "https://www.jbsvc.co.jp/products/3d/cat/3d1/case2.html",
+    "pass": 3
+   },
+   {
+    "quote": "歯科技工所とデンタル業界向けのCADCAMアカデミーを運営している（株）ケイテックス様",
+    "url": "https://www.jbsvc.co.jp/products/3d/cat/3d1/case2.html",
+    "pass": 3
+   },
+   {
+    "quote": "補助金の対象となるITツールとして、歯科技工所専用販売管理ソフト「",
+    "url": "https://fine-system.co.jp/topics/post/202504071412/",
+    "pass": 3
+   },
+   {
+    "quote": "ミリングマシン、CAD/CAM、3Dスキャナー、3Dプリンター、金属3Dプリンター、口腔内スキャン、ファーネス、真空成型機",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "pass": 3
+   },
+   {
+    "quote": "歯科技工所のM&Aは、後継者不在・人材不足、材料費や人件費の上昇、CAD/CAM・3Dプリンタ等の投資負担を背景に増加",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "pass": 3
+   },
+   {
+    "quote": "スキャナや設計ソフトを入れたいが、3Dプリンターまで買うべきなのか",
+    "url": "https://blog.mclink.co.jp/dental-lab-digitalization/",
+    "pass": 3
+   },
+   {
+    "quote": "切削機（ミリング）や3Dプリンターで出力し、仕上げる",
+    "url": "https://blog.mclink.co.jp/dental-lab-digitalization/",
+    "pass": 3
+   },
+   {
+    "quote": "一方で、スキャナ、設計ソフト、切削機、3Dプリンターまで揃えると、投資額は大きくなります",
+    "url": "https://blog.mclink.co.jp/dental-lab-digitalization/",
+    "pass": 3
+   },
+   {
+    "quote": "切削機・3Dプリンター",
+    "url": "https://blog.mclink.co.jp/dental-lab-digitalization/",
+    "pass": 3
+   },
+   {
+    "quote": "自社で切削機や3Dプリンターを持つと、本体の購入費に加え、材料、保守、置き場所の費用がかかります",
+    "url": "https://blog.mclink.co.jp/dental-lab-digitalization/",
+    "pass": 3
+   },
+   {
+    "quote": "MC LINK会計事務所の支援事例でも、3Dプリンター本体は購入せず、スキャナ・PC・設計ソフトを導入して、出力は提携先の技工所に依頼する形を選びました",
+    "url": "https://blog.mclink.co.jp/dental-lab-digitalization/",
+    "pass": 3
+   },
+   {
+    "quote": "請求のシステムから請求先別のデータを取り込み、銀行やカードの明細も会計ソフトに連携しておけば、毎月の数字がすぐに出せます",
+    "url": "https://blog.mclink.co.jp/dental-lab-digitalization/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター本体は購入せず、スキャナ・PC・設計ソフトを導入し、出力は提携先の技工所に依頼する形を選びました",
+    "url": "https://blog.mclink.co.jp/dental-lab-digitalization/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の歯科業界では、人材確保の難化により診療体制の維持が課題となる一方、CAD/CAMシステムや口腔内スキャナー等のデジタル歯科機器の導入ニーズが高まり、設備投資負担が経営を圧迫しています",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "CAD/CAMシステムやデジタル歯科機器等の高額設備を導入しやすくなり、投資判断の迅速化と設備更新の遅れ防止につながる",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "省力化設備（CADソフト、3Dプリンター等）",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "高性能な診療機器（歯科用CT、CAD/CAM、口腔内スキャナー等）",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "歯科技工所では、ラボスキャナーやCADソフトによる設計業務の効率化、3Dプリンターや焼成炉による工程の省力化、技工管理システムによる業務の一元管理",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   },
+   {
+    "quote": "となり、歯科医院で導入するAI診断支援システム、予約システム、受付システム、CT・口腔内スキャナー・CAD/CAM設備・滅菌設備などについても、",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "pass": 3
+   }
+  ],
+  "項目4_比較相手": [
+   {
+    "quote": "給与水準だけでなく、労働環境や技術習得の機会、キャリアの展望を示せるかどうかが選ばれる条件になります",
+    "url": "https://www.e-dentist.co.jp/contents/dental-technician-shortage-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "選ばれる発注者になれるかどうかが、安定した補綴物供給を左右するようになるためです",
+    "url": "https://www.e-dentist.co.jp/contents/dental-technician-shortage-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "どんな会社の資金調達を支えているかを、選ばれる理由のページにまとめました",
+    "url": "https://blog.mclink.co.jp/dental-lab-digitalization/",
+    "pass": 3
+   },
+   {
+    "quote": "前稿で論じた通り、すでに発注先の84.6%が中国であり、海外技工物のシェアは過去6年で減少したとはいえ依然存在する",
+    "url": "https://note.com/wagenheim/n/nb3336336acd2",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "歯科技工所 の人気・新着記事まとめ - note 歯科技工所 の人気・新着記事まとめ - note note https://note.com > tag > 歯科技工所",
+    "url": "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80",
+    "pass": 3
+   },
+   {
+    "quote": "日本の 歯科 医師が「後まわし」になる？― 歯科技工 の国際化と ... 日本の 歯科 医師が「後まわし」になる？― 歯科技工 の国際化と ... note https://note.com > ビジネス > 戦略・組織論",
+    "url": "https://note.com/shikashinbun/n/n7642d06fb0ae",
+    "pass": 3
+   },
+   {
+    "quote": "消えていく職人たち 歯科技工 士という、もうすぐ存在し ... 消えていく職人たち 歯科技工 士という、もうすぐ存在し ... note https://note.com > 健康・医療 > 歯科学",
+    "url": "https://note.com/wagenheim/n/nb3336336acd2",
+    "pass": 3
+   },
+   {
+    "quote": "技工所 番号とは 歯科技工 士法改正 注意すべきポイント - note 技工所 番号とは 歯科技工 士法改正 注意すべきポイント - note note https://note.com > 健康・医療 > 歯科学",
+    "url": "https://note.com/wise_gecko5071/n/n00da6c7675e6",
+    "pass": 3
+   },
+   {
+    "quote": "歯科技工 の人気・新着記事まとめ - note 歯科技工 の人気・新着記事まとめ - note note https://note.com > tag > 歯科技工",
+    "url": "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5",
+    "pass": 3
+   },
+   {
+    "quote": "歯科技工所 ：大企業と小規模事業者の違いとは - note 歯科技工所 ：大企業と小規模事業者の違いとは - note note https://note.com > ビジネス > 経営・マネジメント",
+    "url": "https://note.com/ohtakidl/n/n1f6ad6556f4e",
+    "pass": 3
+   }
+  ],
+  "項目3_目の高さ": [
+   {
+    "quote": "南部 竜二 | HANOWA inc.のブログ",
+    "url": "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "歯科技工所の人気・新着記事まとめ｜note",
+    "url": "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80",
+    "pass": 3
+   },
+   {
+    "quote": "【職種分析】歯科技工士は未経験・資格なしからなれる？「歯をつくる仕事」の年収・国家資格・CADとAI時代の将来性、職務経歴書の書き方",
+    "url": "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80",
+    "pass": 3
+   },
+   {
+    "quote": "応募書類ナビ | 転職・キャリアチェンジの教科書",
+    "url": "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80",
+    "pass": 3
+   },
+   {
+    "quote": "11月の求人、その裏にある【本音】を探る技工士さんの転職術",
+    "url": "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80",
+    "pass": 3
+   },
+   {
+    "quote": "【歯科技工士・歯科医院・歯科技工所・転職】就職面接の想定問答120問｜志望動機・逆質問・現場の場面",
+    "url": "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80",
+    "pass": 3
+   },
+   {
+    "quote": "夜中2時まで段取り。小さな歯科技工所が人を増やさない理由",
+    "url": "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80",
+    "pass": 3
+   },
+   {
+    "quote": "【歯科技工士】の全て〜どこよりも詳細な企業解説〜｜和田精密歯研・シケン・全国の歯科技工所・歯科医院・GC・松風などデンタル企業で働く歯科技工士の仕事内容・年収・なるには・国家試験の合格率・デジタル化と将来性",
+    "url": "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80",
+    "pass": 3
+   },
+   {
+    "quote": "日本の歯科医師が「後まわし」になる？―歯科技工の国際化とその影響Globalisation of Dental Laboratories【⑬Another view 医療システムの過去・未来・海外】｜日本歯科新聞社 WEBマガジン",
+    "url": "https://note.com/shikashinbun/n/n7642d06fb0ae",
+    "pass": 3
+   },
+   {
+    "quote": "日本の歯科医師が「後まわし」になる？―歯科技工の国際化とその影響Globalisation of Dental Laboratories【⑬Another view 医療システムの過去・未来・海外】",
+    "url": "https://note.com/shikashinbun/n/n7642d06fb0ae",
+    "pass": 3
+   },
+   {
+    "quote": "1. 「歯科医師」「歯科技工士」の力関係が変化⁉",
+    "url": "https://note.com/shikashinbun/n/n7642d06fb0ae",
+    "pass": 3
+   },
+   {
+    "quote": "歯科医師の仕事が、「摂食嚥下の分野」「全身疾患とのかかわりが深い歯周病の管理」など高度化、多様化している反面、",
+    "url": "https://note.com/shikashinbun/n/n7642d06fb0ae",
+    "pass": 3
+   },
+   {
+    "quote": "など、歯科技工の技術、知識を習得していない歯科医師が大半になってきました。",
+    "url": "https://note.com/shikashinbun/n/n7642d06fb0ae",
+    "pass": 3
+   },
+   {
+    "quote": "その結果、歯科技工を自分の仕事の領域とは考えない若手歯科医師が増加。",
+    "url": "https://note.com/shikashinbun/n/n7642d06fb0ae",
+    "pass": 3
+   },
+   {
+    "quote": "仕上がった技工物を患者さんの口の中で調整できない",
+    "url": "https://note.com/shikashinbun/n/n7642d06fb0ae",
+    "pass": 3
+   },
+   {
+    "quote": "特に、技工の良しあしを判断する力が衰えた結果、価格だけで技工の委託先を判断する傾向が強まっているとされます。",
+    "url": "https://note.com/shikashinbun/n/n7642d06fb0ae",
+    "pass": 3
+   },
+   {
+    "quote": "消えていく職人たち──歯科技工士という、もうすぐ存在しなくなる職業について──｜Dr.N/歯科医の生存戦略",
+    "url": "https://note.com/wagenheim/n/nb3336336acd2",
+    "pass": 3
+   },
+   {
+    "quote": "消えていく職人たち──歯科技工士という、もうすぐ存在しなくなる職業について──",
+    "url": "https://note.com/wagenheim/n/nb3336336acd2",
+    "pass": 3
+   },
+   {
+    "quote": "自費のジルコニアクラウンを患者に装着するとき、歯科医師は鏡を渡して聞く。「いかがですか、よく咬めますか」。患者は笑顔で頷く。歯科医師は満足そうに「素材も最高峰のものを使っていますから、長持ちしますよ」と説明する。",
+    "url": "https://note.com/wagenheim/n/nb3336336acd2",
+    "pass": 3
+   },
+   {
+    "quote": "その白い被せ物が、どこで、誰の手で、どんな環境で作られたのか。多くの場合、その「誰か」は、画面の向こうにすらいない。狭い技工室で、深夜まで光を浴び、目を疲弊させ、月100時間以上の残業をしながら、それでも年収400万円に届くか届かないかの賃金で、その被せ物を削り出した職人——歯科技工士という、国家資格を持つ専門職だ。",
+    "url": "https://note.com/wagenheim/n/nb3336336acd2",
+    "pass": 3
+   },
+   {
+    "quote": "そして、その職業は、いま静かに消えていこうとしている。",
+    "url": "https://note.com/wagenheim/n/nb3336336acd2",
+    "pass": 3
+   },
+   {
+    "quote": "本稿は、歯科業界という生態系の中で、最も光が当たらず、最も先に消える運命にある職人たちの構造分析だ。「白い歯」を売る歯科医院の繁栄の裏側で、誰がそれを作っているのか——",
+    "url": "https://note.com/wagenheim/n/nb3336336acd2",
+    "pass": 3
+   },
+   {
+    "quote": "そして、その誰かが、もうすぐいなくなるかもしれないという話だ。",
+    "url": "https://note.com/wagenheim/n/nb3336336acd2",
+    "pass": 3
+   },
+   {
+    "quote": "まず数字を並べる。これは感傷ではなく、事実の話だ。",
+    "url": "https://note.com/wagenheim/n/nb3336336acd2",
+    "pass": 3
+   },
+   {
+    "quote": "技工所番号とは │ 歯科技工士法改正 │ 注意すべきポイント｜歯科算定ラボ",
+    "url": "https://note.com/wise_gecko5071/n/n00da6c7675e6",
+    "pass": 3
+   },
+   {
+    "quote": "技工所番号とは │ 歯科技工士法改正 │ 注意すべきポイント",
+    "url": "https://note.com/wise_gecko5071/n/n00da6c7675e6",
+    "pass": 3
+   },
+   {
+    "quote": "歯科の医療保険で、審査に長く携わってきた経験をもとに、若手の先生やスタッフさんにもわかりやすいよう発信していきます。",
+    "url": "https://note.com/wise_gecko5071/n/n00da6c7675e6",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.youtube.com/@shikasanteilab",
+    "url": "https://note.com/wise_gecko5071/n/n00da6c7675e6",
+    "pass": 3
+   },
+   {
+    "quote": "令和8年3月に歯科技工士法施行規則の改正が行われて、すべての歯科技工所に技工所番号がわりふられて、技工指示書に番号の記載が必要となります。",
+    "url": "https://note.com/wise_gecko5071/n/n00da6c7675e6",
+    "pass": 3
+   },
+   {
+    "quote": "これが、令和8年10月1日から始まります。",
+    "url": "https://note.com/wise_gecko5071/n/n00da6c7675e6",
+    "pass": 3
+   },
+   {
+    "quote": "医療機関でいうところの医療機関コードですね。",
+    "url": "https://note.com/wise_gecko5071/n/n00da6c7675e6",
+    "pass": 3
+   },
+   {
+    "quote": "技工士免許を持っているけど、技工所の開設届をしていない。そんなラボを炙り出して、把握・管理するのが目的の一つにあるようです。建物が要件を満たしていないとか、継承したまま開設者を変更していないとか、そんな事例がとうも散見されるようですね。",
+    "url": "https://note.com/wise_gecko5071/n/n00da6c7675e6",
+    "pass": 3
+   },
+   {
+    "quote": "【「めっちゃ楽しかった～！」その一言が、何よりうれしい。】",
+    "url": "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5",
+    "pass": 3
+   },
+   {
+    "quote": "【歯科技工士国家試験】試験対策問題集500問 解答解説付き",
+    "url": "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5",
+    "pass": 3
+   },
+   {
+    "quote": "ココナラで「歯科技工AI活用サポート」を始めました",
+    "url": "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5",
+    "pass": 3
+   },
+   {
+    "quote": "【職種分析】歯科技工士は未経験・資格なしからなれる？「歯をつくる仕事」の年収・国家資格・CADとAI時代の将来性、職務経歴書の書き方",
+    "url": "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5",
+    "pass": 3
+   },
+   {
+    "quote": "応募書類ナビ | 転職・キャリアチェンジの教科書",
+    "url": "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5",
+    "pass": 3
+   },
+   {
+    "quote": "【企業調査レポート】アソインターナショナル：矯正歯科技工物に特化した唯一の上場歯科技工所。業績拡大続く",
+    "url": "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5",
+    "pass": 3
+   },
+   {
+    "quote": "歯科技工 コンタクト盛りについて ポイントをまとめてみた",
+    "url": "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5",
+    "pass": 3
+   },
+   {
+    "quote": "歯科技工所：大企業と小規模事業者の違いとは｜おおたき D.T",
+    "url": "https://note.com/ohtakidl/n/n1f6ad6556f4e",
+    "pass": 3
+   },
+   {
+    "quote": "歯科技工所：大企業と小規模事業者の違いとは",
+    "url": "https://note.com/ohtakidl/n/n1f6ad6556f4e",
+    "pass": 3
+   },
+   {
+    "quote": "こんにちは。歯科技工士歴30年、独立開業10年の50歳男性です。今日は、大企業と小規模事業者の違いについて、私の経験から得た洞察を共有したいと思います。",
+    "url": "https://note.com/ohtakidl/n/n1f6ad6556f4e",
+    "pass": 3
+   },
+   {
+    "quote": "小規模事業者が大企業と競争するためには、明確な差別化が必要です。私が最近気づいたのは、それが「24時間365日サービスを提供する覚悟」ではないかということです。",
+    "url": "https://note.com/ohtakidl/n/n1f6ad6556f4e",
+    "pass": 3
+   },
+   {
+    "quote": "大企業のサポートは通常9時から17時までで、それ以外の時間は対応できません。休憩時間もあり、混雑時は待たされることもあります。対照的に、小規模事業者である私たちは、いつでも対応する覚悟があれば、顧客にとって大きな価値を提供できます。",
+    "url": "https://note.com/ohtakidl/n/n1f6ad6556f4e",
+    "pass": 3
+   },
+   {
+    "quote": "大企業では、電話対応が機械化され、顧客を長時間待たせることがあります。一方、小規模事業者では、経営者自身が直接対応することができます。これは顧客にとって大きなメリットですが、経営者側には負担が大きいのも事実です。",
+    "url": "https://note.com/ohtakidl/n/n1f6ad6556f4e",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、この「覚悟」こそが、小規模事業者の強みになり得るのです。家族の理解を得ながら、この覚悟を持って事業に臨むことが重要です。",
+    "url": "https://note.com/ohtakidl/n/n1f6ad6556f4e",
+    "pass": 3
+   },
+   {
+    "quote": "最近、コーチングについて学ぶ機会がありました。顧客と「並走」し、共に問題解決を図るという考え方です。歯科技工の分野でも、単にサービスを提供するだけでなく、歯科医師と並走し、新たなサービスを提供していく姿勢が大切だと気づきました。",
+    "url": "https://note.com/ohtakidl/n/n1f6ad6556f4e",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "（株）シケン【共に成長できる 歯科技工所 】 - X （株）シケン【共に成長できる 歯科技工所 】 - X X https://x.com > shiken_sikagiko",
+    "url": "https://x.com/shiken_sikagiko",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社わん（ 歯科技工所 ） (@wanlabo) / X 有限会社わん（ 歯科技工所 ） (@wanlabo) / X X https://x.com > wanlabo",
+    "url": "https://x.com/wanlabo",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社コアデンタルラボ横浜（ 歯科技工 ） 株式会社コアデンタルラボ横浜（ 歯科技工 ） X https://x.com > coredentallab",
+    "url": "https://x.com/coredentallab",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "歯科技工所 キャビネット日本企業と海外勢の比較 - LinkedIn 歯科技工所 キャビネット日本企業と海外勢の比較 - LinkedIn LinkedIn https://jp.linkedin.com > pulse > 歯科技工所キャビネット...",
+    "url": "https://jp.linkedin.com/pulse/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E3%82%AD%E3%83%A3%E3%83%93%E3%83%8D%E3%83%83%E3%83%88%E6%97%A5%E6%9C%AC%E4%BC%81%E6%A5%AD%E3%81%A8%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%81%AE%E6%AF%94%E8%BC%83-drafter-drive-kuxwe",
+    "pass": 3
+   },
+   {
+    "quote": "日本における 歯科技工所 キャビネットの市場動向 - LinkedIn 日本における 歯科技工所 キャビネットの市場動向 - LinkedIn LinkedIn https://jp.linkedin.com > pulse > 日本における歯科技工...",
+    "url": "https://jp.linkedin.com/pulse/%E6%97%A5%E6%9C%AC%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E3%82%AD%E3%83%A3%E3%83%93%E3%83%8D%E3%83%83%E3%83%88%E3%81%AE%E5%B8%82%E5%A0%B4%E5%8B%95%E5%90%91-tessera-track-f7vje",
+    "pass": 3
+   },
+   {
+    "quote": "歯科技工所 市場レポート：製品タイプ別 - LinkedIn 歯科技工所 市場レポート：製品タイプ別 - LinkedIn LinkedIn https://jp.linkedin.com > pulse > 歯科技工所市場レポート...",
+    "url": "https://jp.linkedin.com/pulse/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E5%B8%82%E5%A0%B4%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E8%A3%BD%E5%93%81%E3%82%BF%E3%82%A4%E3%83%97%E5%88%A5%E3%82%A8%E3%83%B3%E3%83%89%E3%83%A6%E3%83%BC%E3%82%B9%E5%B8%82%E5%A0%B4%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E5%88%A5%E5%9C%B0%E5%9F%9F%E5%88%A5-2026-2033-sypmf",
+    "pass": 3
+   },
+   {
+    "quote": "徹 渡井 - 歯科技工所 の社長 - LinkedIn 徹 渡井 - 歯科技工所 の社長 - LinkedIn LinkedIn https://jp.linkedin.com > 渡井-徹-22326a374",
+    "url": "https://jp.linkedin.com/in/%E6%B8%A1%E4%BA%95-%E5%BE%B9-22326a374",
+    "pass": 3
+   },
+   {
+    "quote": "Dental Laboratory Group Inc. - LinkedIn Dental Laboratory Group Inc. - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/dental-laboratory-group-inc",
+    "pass": 3
+   },
+   {
+    "quote": "Modern Dental Laboratory USA - LinkedIn Modern Dental Laboratory USA - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/modern-dental-laboratory-usa",
+    "pass": 3
+   },
+   {
+    "quote": "American Dental Laboratory | LinkedIn American Dental Laboratory | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/american-dental-laboratory",
+    "pass": 3
+   },
+   {
+    "quote": "D&S Dental Laboratory , Inc. | LinkedIn D&S Dental Laboratory , Inc. | LinkedIn LinkedIn Luxembourg https://lu.linkedin.com > d&s-dental-lab",
+    "url": "https://lu.linkedin.com/company/d&s-dental-lab",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "日本 歯科技工所 協会 東支部 - Facebook 日本 歯科技工所 協会 東支部 - Facebook Facebook https://www.facebook.com > 日本歯科技工所協会-東支...",
+    "url": "https://www.facebook.com/p/%E6%97%A5%E6%9C%AC%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E5%8D%94%E4%BC%9A-%E6%9D%B1%E6%94%AF%E9%83%A8-100064820630592/",
+    "pass": 3
+   },
+   {
+    "quote": "たけうち 歯科技工所 (@Takeuchi.D.L) - Facebook たけうち 歯科技工所 (@Takeuchi.D.L) - Facebook Facebook https://www.facebook.com > ... > Businesses > Local service",
+    "url": "https://www.facebook.com/Takeuchi.D.L/",
+    "pass": 3
+   },
+   {
+    "quote": "歯科技工所 ができました。 個人クリニック - Facebook 歯科技工所 ができました。 個人クリニック - Facebook Facebook https://www.facebook.com > nakamuraacom > posts > 歯...",
+    "url": "https://www.facebook.com/nakamuraacom/posts/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E3%81%8C%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E5%80%8B%E4%BA%BA%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%E6%AD%AF%E7%A7%91%E5%A4%A7%E5%AD%A6%E7%97%85%E9%99%A2%E3%81%A8%E7%B6%9A%E3%81%8D%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E3%81%A7%E3%81%99%E3%81%82%E3%81%A8%E4%BD%95%E3%81%8C%E3%81%82%E3%82%8B%E3%81%8B%E3%81%AA%E5%BB%BA%E7%AF%89%E7%94%A8%E9%80%94%E3%81%AF%E6%B3%95%E7%9A%84%E3%81%AB%E3%81%AF%E5%B7%A5%E5%A0%B4%E3%81%A7%E3%81%99%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%E3%81%A8%E3%81%AF%E6%AF%94%E3%81%AB%E3%81%AA%E3%82%89%E3%81%AA%E3%81%84%E5%A4%A7%E8%A6%8F%E6%A8%A1%E3%81%A7%E8%A4%87%E9%9B%91%E3%81%AA%E8%A8%AD%E5%82%99%E9%85%8D%E7%AE%A1%E3%82%92/1044200544359270/",
+    "pass": 3
+   }
+  ]
+ },
+ "figures": {
+  "従業者数": [
+   {
+    "value": "10",
+    "url": "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf",
+    "quote": "※第１面4欄「この事業所の従業者数」の（３）が10人以上29人以下の事業所は、製造品①、半製品及び仕掛品②のみ記入してください"
+   },
+   {
+    "value": "30",
+    "url": "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf",
+    "quote": "●第１面４欄「この事業所の従業者数」の（３）が30人以上の場合は全項目を記入してください"
+   }
+  ],
+  "金額_万円": [
+   {
+    "value": "300",
+    "url": "https://www.whitecross.co.jp/articles/view/3541",
+    "quote": "歯科技工士の給与水準は概ね300万円台後半から500万円弱とされており、長時間労働が常態化しています"
+   },
+   {
+    "value": "500",
+    "url": "https://www.whitecross.co.jp/articles/view/3541",
+    "quote": "歯科技工士の給与水準は概ね300万円台後半から500万円弱とされており、長時間労働が常態化しています"
+   },
+   {
+    "value": "320",
+    "url": "https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/",
+    "quote": "導入費用：約200〜320万円"
+   },
+   {
+    "value": "700",
+    "url": "https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/",
+    "quote": "導入費用：約500〜700万円"
+   },
+   {
+    "value": "1,500",
+    "url": "https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/",
+    "quote": "導入費用：約1,000〜1,500万円"
+   },
+   {
+    "value": "300",
+    "url": "https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/",
+    "quote": "・3Dプリンター（DLPタイプ）：120～300万円"
+   },
+   {
+    "value": "50",
+    "url": "https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/",
+    "quote": "・洗浄・重合装置：30～50万円"
+   },
+   {
+    "value": "350",
+    "url": "https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/",
+    "quote": "・ミリングマシン（3軸）：250～350万円"
+   },
+   {
+    "value": "900",
+    "url": "https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/",
+    "quote": "・ミリングマシン（5軸）：500～900万円"
+   },
+   {
+    "value": "200",
+    "url": "https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/",
+    "quote": "・シンタリングファーネス：100～200万円 ※ジルコニアの場合"
+   },
+   {
+    "value": "5",
+    "url": "https://fine-system.co.jp/topics/post/202504071412/",
+    "quote": "・補助額：5万円～150万円未満"
+   },
+   {
+    "value": "150",
+    "url": "https://fine-system.co.jp/topics/post/202504071412/",
+    "quote": "・補助額：5万円～150万円未満"
+   },
+   {
+    "value": "50",
+    "url": "https://fine-system.co.jp/topics/post/202504071412/",
+    "quote": "補助額：～50万円"
+   },
+   {
+    "value": "10",
+    "url": "https://fine-system.co.jp/topics/post/202504071412/",
+    "quote": "補助額:～10万円"
+   },
+   {
+    "value": "2,500",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "quote": "補助上限：2,500万円等"
+   },
+   {
+    "value": "1,000",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "quote": "補助上限：1,000万円"
+   },
+   {
+    "value": "800",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "quote": "補助上限：800万円等"
+   },
+   {
+    "value": "200",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "quote": "補助上限：200万円等"
+   },
+   {
+    "value": "50",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "quote": "従業員が0人の場合は補助対象経費が50万円となります"
+   },
+   {
+    "value": "150",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "quote": "補助上限：150万円等"
+   },
+   {
+    "value": "０００",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "quote": "補助金 １，０００万円"
+   },
+   {
+    "value": "９００",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "quote": "補助金 ９００万円"
+   },
+   {
+    "value": "２６００",
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "quote": "本事業再構築を通し、２０２１年７月までに新規事業を開始し売上を伸ばし、２０２５年には新規事業の本格的な拡大により、法人全体での売上高３億円、経常利益１億２６００万円を目指す"
+   },
+   {
+    "value": "600",
+    "url": "https://blog.mclink.co.jp/dental-lab-digitalization/",
+    "quote": "すべてを揃えると約600万円かかる計画を、ソフトだけなら約100万円から始められる形に組み直しています"
+   },
+   {
+    "value": "100",
+    "url": "https://blog.mclink.co.jp/dental-lab-digitalization/",
+    "quote": "すべてを揃えると約600万円かかる計画を、ソフトだけなら約100万円から始められる形に組み直しています"
+   },
+   {
+    "value": "300",
+    "url": "https://blog.mclink.co.jp/dental-lab-digitalization/",
+    "quote": "年商300万円〜200億円まで165社の顧問先を支援し、資金調達の支援は1件あたり最大60億円です"
+   },
+   {
+    "value": "750",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "quote": "5人以下 750万円"
+   },
+   {
+    "value": "1,500",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "quote": "6～20人 1,500万円"
+   },
+   {
+    "value": "3,000",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "quote": "21～50人 3,000万円"
+   },
+   {
+    "value": "5,000",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "quote": "51～100人 5,000万円"
+   },
+   {
+    "value": "8,000",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "quote": "101人以上 8,000万円"
+   },
+   {
+    "value": "1,000",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "quote": "6～20人 1,000万円"
+   },
+   {
+    "value": "2,500",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "quote": "51人以上 2,500万円"
+   },
+   {
+    "value": "1000",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "quote": "1000万円"
+   },
+   {
+    "value": "5",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "quote": "補助上限額：5万円～450万円程度（申請枠により異なります）"
+   },
+   {
+    "value": "450",
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "quote": "補助上限額：5万円～450万円程度（申請枠により異なります）"
+   },
+   {
+    "value": "58",
+    "url": "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80",
+    "quote": "【歯科技工所サプライ業界レポート】石膏を届けて屑を持ち帰り営業利益月58万円の技工所定期便"
+   },
+   {
+    "value": "400",
+    "url": "https://note.com/wagenheim/n/nb3336336acd2",
+    "quote": "狭い技工室で、深夜まで光を浴び、目を疲弊させ、月100時間以上の残業をしながら、それでも年収400万円に届くか届かないかの賃金で、その被せ物を削り出した職人——歯科技工士という、国家資格を持つ専門職だ"
+   },
+   {
+    "value": "300",
+    "url": "https://note.com/wagenheim/n/nb3336336acd2",
+    "quote": "概ね300万円台後半から500万円弱"
+   },
+   {
+    "value": "500",
+    "url": "https://note.com/wagenheim/n/nb3336336acd2",
+    "quote": "概ね300万円台後半から500万円弱"
+   },
+   {
+    "value": "1",
+    "url": "https://note.com/wagenheim/n/nb3336336acd2",
+    "quote": "問題は、この経済的非対称が——歯科医師は1本のジルコニアで数万円〜十数万円の利益を得る一方で、それを作った技工士は1本数千円〜1万円台の単価で深夜まで作業している——患者にも、しばしば歯科医師自身にも、十分に認識されていないという点だ"
+   },
+   {
+    "value": "5,110",
+    "url": "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5",
+    "quote": "医療MaaS・デジタルデンチャーを展開するオーガイホールディングス株式会社が総額5,110万円の資金調達を実施"
+   }
+  ]
+ },
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&cycle=7&toukei=00450027&tstat=000001031469&tclass1=000001161547&tclass2=000001161548&tclass3=000001161550&tclass4val=0&stat_infid=000032156319",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215500",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.e-stat.go.jp/index.php/stat-search/database?page=1&layout=dataset&iroha=9&toukei=00200553&statdisp_id=0004005689",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mhlw.go.jp/toukei/saikin/hw/eisei/20/dl/kekka2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jdla.gr.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://acl-jp.com/%E6%97%A5%E6%9C%AC%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E5%8D%94%E4%BC%9A-%E5%88%86%E7%A7%91%E4%BC%9A-%E6%AC%A1%E4%B8%96%E4%BB%A3%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%AE%E4%BC%9A%E3%83%AC/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nichigi.or.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nadt.jp/links.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://giko4.com/%E3%82%B3%E3%83%A9%E3%83%A0%EF%BC%9A%E3%80%8C%E5%85%A5%E3%82%8C%E6%AD%AF%E9%9B%A3%E6%B0%91%E3%80%8D%E3%80%80%E6%97%A5%E6%9C%AC%E3%81%A0%E3%81%91%E3%81%AE%E5%95%8F%E9%A1%8C%E3%81%A7%E3%81%AF%E3%81%AA/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-dentist.co.jp/contents/dental-technician-shortage-guide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guppy.jp/dt/og/dt-future",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mitsuhiro_wada/n/nf254e43f91d9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.whitecross.co.jp/articles/view/3541",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dent3d-navi.com/knowledge/cost.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fortunebusinessinsights.com/jp/%E6%AD%AF%E7%A7%91%E7%94%A83d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E5%B8%82%E5%A0%B4-110140",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jbsvc.co.jp/products/3d/cat/3d1/case2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dp.alid.co.jp/for-laboratory/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fine-system.co.jp/topics/post/202504071412/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.labolabosoft.com/it%E8%A3%9C%E5%8A%A9%E9%87%912025",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blog.mclink.co.jp/dental-lab-digitalization/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://procon-hojyokin.com/shika2026/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.grandviewresearch.com/industry-analysis/dental-practice-management-software-market",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dentallabguru.com/features/dental-lab-reporting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/pulse/us-dental-laboratory-market-comprehensive-analysis-industry-vzgmc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.avadent.com/dental-lab-case-management-software/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gminsights.com/industry-analysis/dental-practice-management-software-market",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/shikashinbun/n/n7642d06fb0ae",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/wagenheim/n/nb3336336acd2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/wise_gecko5071/n/n00da6c7675e6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/shiken_sikagiko",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/wanlabo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/coredentallab",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/pulse/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E3%82%AD%E3%83%A3%E3%83%93%E3%83%8D%E3%83%83%E3%83%88%E6%97%A5%E6%9C%AC%E4%BC%81%E6%A5%AD%E3%81%A8%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%81%AE%E6%AF%94%E8%BC%83-drafter-drive-kuxwe",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/pulse/%E6%97%A5%E6%9C%AC%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E3%82%AD%E3%83%A3%E3%83%93%E3%83%8D%E3%83%83%E3%83%88%E3%81%AE%E5%B8%82%E5%A0%B4%E5%8B%95%E5%90%91-tessera-track-f7vje",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/pulse/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E5%B8%82%E5%A0%B4%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E8%A3%BD%E5%93%81%E3%82%BF%E3%82%A4%E3%83%97%E5%88%A5%E3%82%A8%E3%83%B3%E3%83%89%E3%83%A6%E3%83%BC%E3%82%B9%E5%B8%82%E5%A0%B4%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E5%88%A5%E5%9C%B0%E5%9F%9F%E5%88%A5-2026-2033-sypmf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/%E6%B8%A1%E4%BA%95-%E5%BE%B9-22326a374",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/%E6%97%A5%E6%9C%AC%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E5%8D%94%E4%BC%9A-%E6%9D%B1%E6%94%AF%E9%83%A8-100064820630592/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Takeuchi.D.L/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nakamuraacom/posts/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E3%81%8C%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E5%80%8B%E4%BA%BA%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%E6%AD%AF%E7%A7%91%E5%A4%A7%E5%AD%A6%E7%97%85%E9%99%A2%E3%81%A8%E7%B6%9A%E3%81%8D%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E3%81%A7%E3%81%99%E3%81%82%E3%81%A8%E4%BD%95%E3%81%8C%E3%81%82%E3%82%8B%E3%81%8B%E3%81%AA%E5%BB%BA%E7%AF%89%E7%94%A8%E9%80%94%E3%81%AF%E6%B3%95%E7%9A%84%E3%81%AB%E3%81%AF%E5%B7%A5%E5%A0%B4%E3%81%A7%E3%81%99%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%E3%81%A8%E3%81%AF%E6%AF%94%E3%81%AB%E3%81%AA%E3%82%89%E3%81%AA%E3%81%84%E5%A4%A7%E8%A6%8F%E6%A8%A1%E3%81%A7%E8%A4%87%E9%9B%91%E3%81%AA%E8%A8%AD%E5%82%99%E9%85%8D%E7%AE%A1%E3%82%92/1044200544359270/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ohtakidl/n/n1f6ad6556f4e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/shiken_sikagiko",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/dental-laboratory-group-inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/modern-dental-laboratory-usa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/american-dental-laboratory",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://lu.linkedin.com/company/d&s-dental-lab",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "歯科技工所 事業所数 経済センサス 従業者数 統計",
+   "results": [
+    "https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&cycle=7&toukei=00450027&tstat=000001031469&tclass1=000001161547&tclass2=000001161548&tclass3=000001161550&tclass4val=0&stat_infid=000032156319",
+    "https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215500",
+    "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf",
+    "https://www.e-stat.go.jp/index.php/stat-search/database?page=1&layout=dataset&iroha=9&toukei=00200553&statdisp_id=0004005689",
+    "https://www.mhlw.go.jp/toukei/saikin/hw/eisei/20/dl/kekka2.pdf",
+    "https://giko4.com/%E8%A1%9B%E7%94%9F%E8%A1%8C%E6%94%BF%E5%A0%B1%E5%91%8A%E4%BE%8B%E3%81%AE%E6%A6%82%E6%B3%812023/",
+    "https://www.masahiro-ishida.com/post-20786/",
+    "https://www.e-stat.go.jp/dbview?sid=0004005664",
+    "https://lumierre.jp/research/market/shika/",
+    "https://www.stat.go.jp/data/e-census/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "歯科技工所 業界団体 会員数 加盟店数",
+   "results": [
+    "https://www.jdla.gr.jp/about/",
+    "https://www.mhlw.go.jp/content/10804000/001663579.pdf",
+    "https://acl-jp.com/%E6%97%A5%E6%9C%AC%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E5%8D%94%E4%BC%9A-%E5%88%86%E7%A7%91%E4%BC%9A-%E6%AC%A1%E4%B8%96%E4%BB%A3%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%AE%E4%BC%9A%E3%83%AC/",
+    "https://www.nichigi.or.jp/",
+    "https://www.nadt.jp/links.html",
+    "https://hodanren.doc-net.or.jp/wp-content/uploads/2019/09/250424gikou.pdf",
+    "https://www.whitecross.co.jp/articles/view/3541",
+    "https://giko4.com/%E7%B1%B3%E5%9B%BD%E3%81%AE%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E3%82%92%E3%83%AA%E3%83%BC%E3%83%89%E3%81%99%E3%82%8B%E3%80%8C%E3%83%A1%E3%82%AC%E3%83%A9%E3%83%9C%E3%80%8D/",
+    "https://kashigi.org/pdf/qa.pdf",
+    "https://ja.wikipedia.org/wiki/日本歯科技工士会"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "歯科技工所 社長 インタビュー 人手不足 後継者 課題",
+   "results": [
+    "https://giko4.com/%E3%82%B3%E3%83%A9%E3%83%A0%EF%BC%9A%E3%80%8C%E5%85%A5%E3%82%8C%E6%AD%AF%E9%9B%A3%E6%B0%91%E3%80%8D%E3%80%80%E6%97%A5%E6%9C%AC%E3%81%A0%E3%81%91%E3%81%AE%E5%95%8F%E9%A1%8C%E3%81%A7%E3%81%AF%E3%81%AA/",
+    "https://www.e-dentist.co.jp/contents/dental-technician-shortage-guide/",
+    "https://www.guppy.jp/dt/og/dt-future",
+    "https://note.com/mitsuhiro_wada/n/nf254e43f91d9",
+    "https://www.whitecross.co.jp/articles/view/3541",
+    "https://www.quint-j.co.jp/articles/series/2/5866",
+    "https://www.youtube.com/watch?v=JvZ_ZVuTuUw",
+    "https://www.yomiuri.co.jp/medical/20251017-OYT1T50210/",
+    "https://www.mhlw.go.jp/content/10804000/001364286.pdf",
+    "https://www.fnn.jp/articles/-/1075078"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "歯科技工所 3Dプリンター 導入事例 価格 小規模",
+   "results": [
+    "https://www.dent3d-navi.com/knowledge/cost.html",
+    "https://www.fortunebusinessinsights.com/jp/%E6%AD%AF%E7%A7%91%E7%94%A83d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E5%B8%82%E5%A0%B4-110140",
+    "https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/",
+    "https://www.jbsvc.co.jp/products/3d/cat/3d1/case2.html",
+    "https://3dp.alid.co.jp/for-laboratory/",
+    "https://www.businessresearchinsights.com/jp/market-reports/dental-3d-printing-market-119522?srsltid=AY6E961rMnLLaGqxnB4TSZ8zFrPHYVD6gELXllSoFpy04lFgzReei1SE",
+    "https://www.medicalexpo.com/ja/seizomoto-iryo/kiwado-26323.html",
+    "https://note.com/ohtakidl/n/n487f06d5c019",
+    "https://www.iguazu-3d.jp/case_study/medical/k-tecs/",
+    "https://rigid-consulting.com/column/shika-gikousho-hojokin/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "歯科技工所 ソフト 月額 導入 IT導入補助金",
+   "results": [
+    "https://fine-system.co.jp/topics/post/202504071412/",
+    "https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N",
+    "https://www.labolabosoft.com/it%E8%A3%9C%E5%8A%A9%E9%87%912025",
+    "https://blog.mclink.co.jp/dental-lab-digitalization/",
+    "https://procon-hojyokin.com/shika2026/",
+    "https://www.youtube.com/watch?v=AyfVDv-swbE",
+    "https://v-spirits.com/%E8%A3%9C%E5%8A%A9%E9%87%91%E3%83%BB%E5%8A%A9%E6%88%90%E9%87%91/dental-lab-cadcam-subsidy",
+    "https://it-shien.smrj.go.jp/",
+    "https://digital-ai-hojokin.jp/articles/shika-ai-hojokin/",
+    "https://rigid-consulting.com/column/shika-gikousho-hojokin/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "dental laboratory small business owners statistics establishments employees spending software",
+   "results": [
+    "https://www.grandviewresearch.com/industry-analysis/dental-practice-management-software-market",
+    "https://www.dentallabguru.com/features/dental-lab-reporting",
+    "https://www.linkedin.com/pulse/us-dental-laboratory-market-comprehensive-analysis-industry-vzgmc",
+    "https://www.avadent.com/dental-lab-case-management-software/",
+    "https://www.gminsights.com/industry-analysis/dental-practice-management-software-market",
+    "https://thedentallab.net/dental-laboratories-market-overview/",
+    "https://www.fortunebusinessinsights.com/u-s-dental-services-market-109200",
+    "https://dentimax.com/average-dental-office-revenue-2026-data-benchmarks/",
+    "https://www.leasepoint.com/industries/dental",
+    "https://www.researchandmarkets.com/report/united-states-dental-lab-market"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 歯科技工所",
+   "results": [
+    "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80",
+    "https://note.com/shikashinbun/n/n7642d06fb0ae",
+    "https://note.com/wagenheim/n/nb3336336acd2",
+    "https://note.com/wise_gecko5071/n/n00da6c7675e6",
+    "https://note.com/wise_gecko5071/n/nef53d5659570",
+    "https://note.com/mitsuhiro_wada/n/nf254e43f91d9",
+    "https://note.com/thewhitedental/n/nbd674041d1ae",
+    "https://note.com/natty_heron8482/n/n05dd42e489c6",
+    "https://note.com/honest_prawn6337/n/nebf4019ba083",
+    "https://note.com/ohtakidl/n/neab1c9786dfe"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com 歯科技工所",
+   "results": [
+    "https://x.com/shiken_sikagiko",
+    "https://x.com/wanlabo",
+    "https://x.com/coredentallab",
+    "https://x.com/NEWDENTAL35",
+    "https://x.com/fujidental_labo",
+    "https://x.com/TDS__corp",
+    "https://x.com/scoble_sales",
+    "https://x.com/KouseiShiken",
+    "https://x.com/idc_lab",
+    "https://x.com/CZvwn5NVWz817LG"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:linkedin.com 歯科技工所",
+   "results": [
+    "https://jp.linkedin.com/pulse/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E3%82%AD%E3%83%A3%E3%83%93%E3%83%8D%E3%83%83%E3%83%88%E6%97%A5%E6%9C%AC%E4%BC%81%E6%A5%AD%E3%81%A8%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%81%AE%E6%AF%94%E8%BC%83-drafter-drive-kuxwe",
+    "https://jp.linkedin.com/pulse/%E6%97%A5%E6%9C%AC%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E3%82%AD%E3%83%A3%E3%83%93%E3%83%8D%E3%83%83%E3%83%88%E3%81%AE%E5%B8%82%E5%A0%B4%E5%8B%95%E5%90%91-tessera-track-f7vje",
+    "https://jp.linkedin.com/pulse/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E5%B8%82%E5%A0%B4%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E8%A3%BD%E5%93%81%E3%82%BF%E3%82%A4%E3%83%97%E5%88%A5%E3%82%A8%E3%83%B3%E3%83%89%E3%83%A6%E3%83%BC%E3%82%B9%E5%B8%82%E5%A0%B4%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E5%88%A5%E5%9C%B0%E5%9F%9F%E5%88%A5-2026-2033-sypmf",
+    "https://jp.linkedin.com/in/%E6%B8%A1%E4%BA%95-%E5%BE%B9-22326a374",
+    "https://jp.linkedin.com/in/toshihiro-torii",
+    "https://jp.linkedin.com/in/%E6%B4%8B-%E8%B2%A1%E9%83%A8-54a520194",
+    "https://jp.linkedin.com/in/yoshihiro-takagaki-788063a7",
+    "https://jp.linkedin.com/pulse/%E6%97%A5%E6%9C%AC%E3%81%AE%E6%AD%AF%E7%A7%91%E6%B2%BB%E7%99%82%E3%83%A6%E3%83%8B%E3%83%83%E3%83%88%E5%B8%82%E5%A0%B4%E3%81%AE%E6%88%90%E9%95%B7%E8%A6%81%E5%9B%A0-medhorizon-analytics-nxbnf",
+    "https://jp.linkedin.com/in/%E5%9B%BD%E5%AE%8F-%E8%8D%92%E7%94%BA-42a471142",
+    "https://jp.linkedin.com/in/清和-前川-33136b226"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com 歯科技工所",
+   "results": [
+    "https://www.facebook.com/p/%E6%97%A5%E6%9C%AC%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E5%8D%94%E4%BC%9A-%E6%9D%B1%E6%94%AF%E9%83%A8-100064820630592/",
+    "https://www.facebook.com/Takeuchi.D.L/",
+    "https://www.facebook.com/giko4com/",
+    "https://www.facebook.com/nakamuraacom/posts/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E3%81%8C%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E5%80%8B%E4%BA%BA%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%E6%AD%AF%E7%A7%91%E5%A4%A7%E5%AD%A6%E7%97%85%E9%99%A2%E3%81%A8%E7%B6%9A%E3%81%8D%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E3%81%A7%E3%81%99%E3%81%82%E3%81%A8%E4%BD%95%E3%81%8C%E3%81%82%E3%82%8B%E3%81%8B%E3%81%AA%E5%BB%BA%E7%AF%89%E7%94%A8%E9%80%94%E3%81%AF%E6%B3%95%E7%9A%84%E3%81%AB%E3%81%AF%E5%B7%A5%E5%A0%B4%E3%81%A7%E3%81%99%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%E3%81%A8%E3%81%AF%E6%AF%94%E3%81%AB%E3%81%AA%E3%82%89%E3%81%AA%E3%81%84%E5%A4%A7%E8%A6%8F%E6%A8%A1%E3%81%A7%E8%A4%87%E9%9B%91%E3%81%AA%E8%A8%AD%E5%82%99%E9%85%8D%E7%AE%A1%E3%82%92/1044200544359270/",
+    "https://www.facebook.com/p/%E4%B8%80%E8%88%AC%E7%A4%BE%E5%9B%A3%E6%B3%95%E4%BA%BA-%E6%97%A5%E6%9C%AC%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E5%8D%94%E4%BC%9A-%E6%9C%AC%E9%83%A8-100057087803667/",
+    "https://www.facebook.com/shiken.shikagiko/posts/%E8%AA%8D%E5%AE%9A%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E5%A3%AB%E3%81%AE%E3%81%94%E7%B4%B9%E4%BB%8B%E2%91%A2%E5%BC%8A%E7%A4%BE%E3%81%A7%E3%81%AF%E5%90%84%E7%A8%AE%E5%AD%A6%E4%BC%9A%E3%81%AB%E6%89%80%E5%B1%9E%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E6%8A%80%E5%B7%A5%E5%A3%AB%E3%81%8C53%E5%90%8D%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99%E3%81%9D%E3%81%AE%E5%86%8518%E5%90%8D%E3%81%8C%E8%AA%8D%E5%AE%9A%E6%8A%80%E5%B7%A5%E5%A3%AB%E3%81%A7%E3%81%99%E4%BB%8A%E5%9B%9E%E3%81%AF%E6%97%A5%E6%9C%AC%E9%A1%8E%E5%92%AC%E5%90%88%E5%AD%A6%E4%BC%9A%E8%AA%8D%E5%AE%9A%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E5%A3%AB%E3%82%92%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%BE%E3%81%99%E5%BE%B3%E5%B3%B6%E7%AC%AC%E4%BA%8C%E6%8A%80/1205742741554048/",
+    "https://www.facebook.com/DENTEASE1/",
+    "https://www.facebook.com/100022752767029/posts/-%E6%8A%80%E5%B7%A5%E6%89%80%E3%81%AE%E4%BD%9C%E6%A5%AD%E3%82%92%E3%81%94%E7%B4%B9%E4%BB%8B%E3%82%B8%E3%83%AB%E3%82%B3%E3%83%8B%E3%82%A2%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8%E8%87%AA%E8%B2%BB%E3%81%AE%E8%89%B2%E4%BB%98%E3%81%91%E6%82%A3%E8%80%85%E3%81%95%E3%81%BE%E4%B8%80%E4%BA%BA%E3%81%B2%E3%81%A8%E3%82%8A%E3%81%AB%E5%90%88%E3%81%A3%E3%81%9F%E6%8A%80%E5%B7%A5%E7%89%A9%E3%82%92%E4%B8%81%E5%AF%A7%E3%81%AB%E7%B2%BE%E5%AF%86%E3%81%AB%E4%BD%9C%E3%82%8A%E4%B8%8A%E3%81%92%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E5%B0%8F%E3%81%95%E3%81%AA%E3%81%93%E3%81%A0%E3%82%8F%E3%82%8A%E3%81%8C%E5%A4%A7%E3%81%8D%E3%81%AA%E7%AC%91%E9%A1%94%E3%81%AB%E3%81%A4%E3%81%AA%E3%81%8C%E3%82%8B%E3%82%88%E3%81%86%E6%97%A5%E3%80%85%E7%9C%9F/1619759488792461/",
+    "https://www.facebook.com/labosaicompany/",
+    "https://www.facebook.com/gikoushi/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "歯科技工所 note 社長",
+   "results": [
+    "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80",
+    "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5",
+    "https://note.com/ohtakidl/n/n1f6ad6556f4e",
+    "https://mouthpiece-lowcost.com/news/2739/",
+    "https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E5%A3%AB",
+    "https://note.com/natty_heron8482/n/n05dd42e489c6",
+    "https://note.com/wise_gecko5071/n/n0764d1fb6443",
+    "https://note.com/nifty_ibis6947/n/na5611ba00ecc",
+    "https://www.yayoi-kk.co.jp/kigyo/interview/detail02/",
+    "https://www.instagram.com/p/DdFwNYGzLpR/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "歯科技工所 X 投稿",
+   "results": [
+    "https://x.com/shiken_sikagiko",
+    "https://www.careerkoumei.jp/articles/x-shika-gikoushi-account-nobashikata",
+    "https://ken-dentalx.com/",
+    "https://ken-dentalx-recruit.com/work/stylist/",
+    "https://dt-fan.com/",
+    "https://www.jdla.gr.jp/",
+    "https://www.nichigi.or.jp/",
+    "https://note.com/tanabata_lab/n/n649d66ea9bf3",
+    "https://www.instagram.com/p/DN4gBenDaef/",
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000158505_00005.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "dental laboratory site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/company/dental-laboratory-group-inc",
+    "https://www.linkedin.com/company/modern-dental-laboratory-usa",
+    "https://www.linkedin.com/company/american-dental-laboratory",
+    "https://lu.linkedin.com/company/d&s-dental-lab",
+    "https://www.linkedin.com/pulse/us-dental-laboratory-market-comprehensive-analysis-industry-vzgmc",
+    "https://in.linkedin.com/company/leixir",
+    "https://www.linkedin.com/company/associated-dental-laboratory-inc",
+    "https://www.linkedin.com/company/dental-lab-products-magazine",
+    "https://www.linkedin.com/company/ceramics-dental-lab"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {}
+}

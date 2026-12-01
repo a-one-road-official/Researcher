@@ -9,9 +9,909 @@
  ],
  "context": "一次・経産省・NEDO",
  "kind": "market",
- "researched_at": "2026-11-06T16:44:00.321308+00:00",
+ "researched_at": "2026-12-01T05:03:44.276296+00:00",
  "evidence": {
+  "期間・審査": [
+   {
+    "quote": "経産省直執行 NEDO事業 全期間 研究開発内容",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "造形条件におけるプロセスマップを機械学習法に依り短期間で作",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2019年4月3日 日本産業技術大賞 審査委員会特別賞 超高速砂型積層造形装置 日刊工業新聞（１４面）",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2019年4月 3日 日本産業技術大賞 審査員特別賞（日刊工業新聞社）",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・日本産業技術大賞 審査員特別賞（日刊工業新聞社）",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "③日刊工業新聞社 日本産業技術大賞 審査員特別賞 受賞(2019年4月3日）",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "事業期間：2022年度～2031年度",
+    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "国プロが終わると資金が途絶えますが、国プロで生まれた成果に関する特許出願の審査請",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "あるため、将来スタートアップに特許を移管することを想定し、FIRSTの期間中に開発された特許は大学",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ェクト期間中の有機デバイスの開発動向を見据え、 人体の外側から生体情報をモニターする「ウェアラブ",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "しかし、プロジェクト期間中に、ウェアラブルデバイスに必要な小型バッテリーやデータ解析",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "を捉え、当初の想定を早めてプロジェクト期間中の2015年にXenoma社を設立しました",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "その後もプロジェクト期間中に、世界最軽量、世界最薄の柔らかい有機ＬＥＤ、",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "当初は9年というプロジェクト期間を長く感じましたが実際にスタートするとあっという間",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "審査により、AI 技術の社会実装の実現可能性を多角的に評価し、採択が行われた",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "で、積層造形部品の開発期間が1/5に短縮されることを目指す",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "期間：2019～2023年度（5年間）",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "た金属部品の開発期間を1/5に短縮することにより、我が国における積層造形技術の普及",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "知財基本方針：「本プロジェクト（委託研究）の範囲内及びプロジェクトの期間内で得られた知的財産（職務発明）は、技術研究組合",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "積層造形部品の開発期間を1/5に",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "3Dプリンタを用いて造形条件等の最適化をするために必要な期間を母数とした開発",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "期間を1/5（1-2週間）に短縮する",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "開発期間を1/5",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "いても開発期間を1/5に短縮できる見込み",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "• 積層造形部品の開発期間を1/5に短縮",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "• 採択審査委員会（２０１９年５月１８日）",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "• 採択審査項目；NEDOの標準的採択審査項目を基に、各項目の重要度に応じた重み付け係数（重要度に応じて",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "• 採択条件；採択審査委員会での、採択条件は特になし",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "AM・3Dプリンタ": [
+   {
+    "quote": "３Ｄプリンタに代表される三次元積層造形技術の進歩は、これまでにない高機能製品の",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "少量多品種で高付加価値の製品・部品の製造に適した 三次元積層造形技術や金属",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "科学技術イノベーション総合戦略2016 「3Dプリンタ等の革新的な生産技術の開発」",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Industrie 4.0とAMは強く関連付け",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・Fraunhofer研究所、Paderborn大学 拠点で金属3D技術開発",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "3Dプリンタ技術産業連盟",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2025）の⼀部としてAMを強調",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "レーザー積層造形産業クラスター ・3次元積層造形向けのレーザー技術、積層造形産業用アプリケー",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・電子ビーム方式粉末床溶融結合法、レーザーデポ法等",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "三次元積層造形技術の適用が広がることにより、金属加工ものづくり工程が短縮され、",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・ 三次元積層造形条件・材料データベース構築",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・ 組合員ユーザーの試作部品を作成し、製品特性と再現性の評価",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・高付加価値の製品製造に適した三次元積層造形技術の基盤技術、および装置を開発する",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "積層造形を普及させるには装置・材料に対応し",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "平成30 年度までに 、 積層造形速度が 平成",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "平成29年度までに、積層造形速度が 平成",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「経済安全保障重要技術育成プログラム」で高度な金属積層造形システム技術の開発・実証に着手します | ニュース | NEDO",
+    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "「経済安全保障重要技術育成プログラム」で高度な金属積層造形システム技術の開発・実証に着手します",
+    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "NEDOは、経済安全保障を強化・推進する観点から支援対象とすべき先端的な重要技術の研究開発を進める「経済安全保障重要技術育成プログラム（通称“K Program”）」（以下、本プログラム）の一環で実施する研究開発として、「高度な金属積層造形システム技術の開発・実証」（以下、本事業）に着手します",
+    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "本事業では、造形技術、金属粉末、設計技術などの要素技術を一体的に開発し、統合型金属積層造形システムとして確立させるとともに、実機による実証を行い、品質保証の規格化、認証基準の策定などを行うことで、最適地であるオンサイトで高機能な部品を製造し、納期短縮を実現する生産プロセスの確立を目指します",
+    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "本事業の成果が基盤技術となり、統合型金属積層造形システムとしてより幅広い産業分野で活用され、製品・部品が製造されることを目指します",
+    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "本事業では、統合型積層造形システムを実現するために必要となる造形技術、金属粉末、設計技術などの要素技術を開発し、さらに、実機に搭載して実際の製品・部品を製造する実証を行います",
+    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "経済安全保障重要技術育成プログラム／高度な金属積層造形システム技術の開発・実証",
+    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Spiber等と、「デュアルユーズを含めた製品化試作・評価」を行う用途開発に興味を示した",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "（※） 正式名称 IO2076 Textiles — Man-made fibres — Generic names",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "• 構造タンパク質繊維を用いた紡績糸及びテキスタイルを開発し、アパレル最終製品の試作品",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "かいタッチセンサーシステムを試作、これがNature誌に掲載され、注目を集めた",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "試作し、この技術のフレキシブルエレクトロニクスへの有用性を明らかにすることが",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "COI STREAM 真の社会イノベーションを実現する革新的「健やか力」創造事業",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "COI STREAM 真の社会イノベーションを実現する革新的「健やか力」創造事業（MEXT/JST）",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "方式を導入、スタートアップ企業のサービスや製品、試作品のデモンストレーションによるパフォーマンス",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "（※）本プロジェクトでは、当該研究開発に係る技術を活用した試作品・サービス等の関連事業者 により実証・利用が開始されることを実用化、",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "局所クリーン化された超小型半導体製造システムを用いてデバイスを実際に試作することで、そのシステ",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "試作機を含めミニマル装置を105台製作",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Wafer Level Package）の試作サービスを開始している",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "• 開発した製造装置のみを使用したフルミニマルプロセスでCMOSを試作、正常動作を実現",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "「積層造形部品開発の効率化のための基盤技術開発事業」",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "・積層造形部品作製のための開発手法・評価手法の開発",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "確保とともに、積層造形部品作製のための開発・評価手法が確立されること",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "で、積層造形部品の開発期間が1/5に短縮されることを目指す",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "より2030年度における本システムを搭載した金属3Dプリンタの国内素形材企",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "積層造形部品開発の効率化のための基盤技術開発",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "・素形材部品のものづくりに導入がはじまりつつある、金属積層造形において、現状",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "属の積層造形技術は、そもそもの現象解明の研究さえも十分には進んでいないた",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "・本事業は、金属積層造形における品質の確保と部品開発の効率化を目指して、",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "③ 積層造形部品製作のための開発・評価手法の開発",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "技術戦略次世代製造法積層造形プロセスVer.2.1",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "• ものづくりの付加価値を高めていくためには、複雑形状等が実現できる積層造形技術を積極",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "• 世界市場が積層造形技術の活用が進む中、我が国も早期に積層造形技術を活用した金",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "• 一方、金属の積層造形技術では、現象解明さえ十分には進んでおらず、品質の再現性確",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "目的 • 積層造形における金属の溶融凝固現象を解明するとともに、高度な計測・機械制御技術を開発し、金属積層造形部品等における開発の効率化及び高品質の確保を目指す",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "• 高度な計測・機械制御により、高品質化・効率化を実現することで、積層造形技術を活用し",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "た金属部品の開発期間を1/5に短縮することにより、我が国における積層造形技術の普及",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "それにより2030年度における本システムを搭載した金属3Dプリンタの国内素形",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "データ連携やIoT、3Dプリンタ等を活用して、顧客の多様なニーズに対応する多品種少量生産等が可能とな",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "出展：次世代製造法（積層造形プロセス）分野の技術戦略Ver2.1",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "主に3Dプリンタ・金属材料の開発を実施",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "◼ 2021年時点でのグローバル市場でのAM関連製品・サービス（装置、ソフトウェア、造形サービス等）の市場規模は約45億ドル",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "米国 America Makes、EU Horizon2020 等の関連プロジェクト調査を実施",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "◼ NEDOでは、2017年度から金属の積層造形技術関連プロジェクトを推進",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "推移": [
+   {
+    "quote": "2019年12月18日",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "（2017年度～2018年度 ２年間）",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2013年度～2015年度 2016年度 2017年度 2018年度",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "日本再興戦略2016 中短期工程表 「中堅企業・中小企業・小規模事業者の革新⑨」",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "平成26年度予算において、技術研究組合を設立し、",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "次世代産業用３Dプリンタ技術等の開発を開始",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "(2014年4月)",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2013年経済産業省立上げのプロジェクトを 2017年よりNEDOが継続した",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2025年5月9日",
+    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "2024年度～2028年度（予定）",
+    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "事業期間：2022年度～2031年度",
+    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "本基金は、経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律（令和4年法律第43号）第63条第1項における「特定重要技術の研究開発の促進及びその成果の適切な活用を目的するもの」として指定基金に指定されています",
+    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "プロジェクト開始前 プロジェクト実施中 プロジェクト終了後",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "SUCCESS [JST] 2016・2018",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "2009~2013",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "[METI] 2012",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "2015-2016",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "2002 20212015",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "A-STEP [JST] 2017~2019",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "（2016年02月25日）やヒアリングを基にADL作成",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "独占的ライセンス 2016",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "光材料を世界初出荷2020",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "たディスプレイを発表 2019研究開発成果の",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "2012年に富士フイルム株式会社、2016年にBASF社から特許権を取得して、2020年2",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "2012年以降のステージでは、安達教授の強いリーダーシップで、全てのサブテーマを最も有",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "を福岡から世界へ向けて実用化開発へ」2016年2月25日",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "2015年に、これら技術の実用化を担うスタートアップ企業Kyulux（株）が設立された",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "2016年にはハーバード大学から人工知能（AI）を用いたディープラーニングシステムの独占的ライセンス",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "2019年には、台湾WiseChip社がKyuluxのHyperfluorescence™を用いたディスプレイを発表",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "2020年に",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "は、Kyuluxが世界で初めて、究極のOLED発光材料TADF/Hyperfluorescence™の量産出荷を開始した",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "その後、Kyuluxにおいて事業化に向けた進展があり、2020年12月には、Hyperfluorescence™の基本特許",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "2002~2007年度実施時期",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "2009～2013年度実施時期",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "2015年3月9日設立",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "出典： JST 革新的研究開発推進プログラム（ImPACT） HP、Spiber HP、内閣官房 日本経済再生総合事務局「 「ベンチャー・チャレンジ2020」にかかる 政府関係機関コンソーシアム及びアドバイザリーボード （第1回） 事務",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "2024年9月26日",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "2019年度～2023年度 ５年間",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "2019 2020 2021 2022 2023 2024",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "より2030年度における本システムを搭載した金属3Dプリンタの国内素形材企",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "期間：2019～2023年度（5年間）",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "（2017年度～2018年度）",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "それにより2030年度における本システムを搭載した金属3Dプリンタの国内素形",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "◼ 未来投資会議2018",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "◼ 科学技術イノベーション総合戦略2017",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "2014-2018年度に",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "2021 年 2022 年 2023 年 2024 年 2025 年 2026 年 2027 年 2028 年 2029 年",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "グローバル市場でのアプリケーション別の市場規模の推移",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "◼ 2021年時点でのグローバル市場でのAM関連製品・サービス（装置、ソフトウェア、造形サービス等）の市場規模は約45億ドル",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "2022年度調査事業報告より",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "【2022-2023年度実施の調査に基づく市場/技術の最新動向】",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "米国 America Makes、EU Horizon2020 等の関連プロジェクト調査を実施",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "◼ NEDOでは、2017年度から金属の積層造形技術関連プロジェクトを推進",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "2015 2020",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "(2016)",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "(2013-2016)",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "(2017-2018)",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "(2019-2023)",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "(2017)",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "2014 2019 2023 2030 波及効果",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
   "主体": [
+   {
+    "quote": "Ⅰ．事業の位置づけ・必要性 (1)事業の目的の妥当性(2)NEDOの事業としての妥当性",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "「経済安全保障重要技術育成プログラム」で高度な金属積層造形システム技術の開発・実証に着手します | ニュース | NEDO",
     "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
@@ -369,6 +1269,144 @@
   ],
   "金額の推移": [
    {
+    "quote": "平成26年度予算において、技術研究組合を設立し、",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "RIE2020計画 約30億円",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "他、500億円/5年",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2015年 5000億円 800億円（808台）伸び率 年30%",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2021年 2.6兆円 4000億円（4000台）",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2021年 装置＋金属材料で 8000億円",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2030年 2021年の2倍と見積もって 1.6兆円",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "台数シェア50%として 装置＋金属材料で 8000億円",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "（2030年も市場規模が同じとして）",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "金型・工具 7.8兆円 8050億円",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "補修部品 4兆円 200億円 建機・航空機",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "医療用 5.9兆円(2020) 5600億円 整形外科インプラント",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "自動車（部品） 3.4兆円 600億円 ターボ、シリンダーヘッド",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "発電(火力全体) 24兆円 200億円 タービンブレード、ノズル",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "航空(エンジン) 5.7兆円(2020) 1100億円 タービンブレード、ノズル",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ロボット 1.9兆円 1000億円",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2030年造形部品市場規模合計 1.67兆円",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2017年度～2018年度事業費合計： 22.7億円",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2013年度～2018年度事業費合計： 91.2億円 （内、NEDO負担額 22.7億円）",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2030年 装置＋金属材料 8000億円",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・価格：5000 万円",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "25 年時点の既存欧米装置の10 倍、製品精",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "度が同 5 倍となる３Ｄプリンタ装置が求められ",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
     "quote": "築、これにより材料開発のスピードが従来の10倍に向上した",
     "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
     "pass": 3,
@@ -579,93 +1617,75 @@
     "first_seen": "2026-11-06"
    }
   ],
-  "推移": [
+  "件数の推移": [
    {
-    "quote": "2025年5月9日",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "quote": "第5期科学技術基本計画（2016-2020） 超スマート社会（Society 5.0）実現のための12のシステム・課題 「新たなものづくりシステム」",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "2024年度～2028年度（予定）",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "quote": "３．研究成果も活用し、新会社を通して、造形レシピや各種物性データ、シミュレーション等を提供",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "事業期間：2022年度～2031年度",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "quote": "デポジション用複層対応5軸CAMソフト、熱変形シミュレータ、材料・造形条件・品質データベースを",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "本基金は、経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律（令和4年法律第43号）第63条第1項における「特定重要技術の研究開発の促進及びその成果の適切な活用を目的するもの」として指定基金に指定されています",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "quote": "２．実証件数",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "プロジェクト開始前 プロジェクト実施中 プロジェクト終了後",
+    "quote": "・目標１０件に対して１９件の検証を実施",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "＜基調講演・招待講演（全１２件）の例＞",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・2019年9月5日 第５回シンポジウム@パシフィコ横浜アネックスホール 共催：ＮＥＤＯ、モノづくり日本会議 実行委員会（日刊工業新聞社）",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2019年4月 3日 日本産業技術大賞 審査員特別賞（日刊工業新聞社）",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "事例④ 健康長寿社会 ・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・ p.31",
     "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "SUCCESS [JST] 2016・2018",
+    "quote": "事例⑧ 社会課題対応センサー ・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・ p.62",
     "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "2009~2013",
+    "quote": "（参考） ナショプロ成果を社会実装するにあたってのポイントと対応策・・・・・・・・・・・・・ p.78",
     "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "[METI] 2012",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2015-2016",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2002 20212015",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "A-STEP [JST] 2017~2019",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "（2016年02月25日）やヒアリングを基にADL作成",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "独占的ライセンス 2016",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "光材料を世界初出荷2020",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "たディスプレイを発表 2019研究開発成果の",
+    "quote": "（※） 1994年に設立されたUDC社は、今ではOLEDのグローバルリーダーに成長",
     "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
@@ -677,223 +1697,291 @@
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "2012年以降のステージでは、安達教授の強いリーダーシップで、全てのサブテーマを最も有",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "を福岡から世界へ向けて実用化開発へ」2016年2月25日",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2015年に、これら技術の実用化を担うスタートアップ企業Kyulux（株）が設立された",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2016年にはハーバード大学から人工知能（AI）を用いたディープラーニングシステムの独占的ライセンス",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
     "quote": "2019年には、台湾WiseChip社がKyuluxのHyperfluorescence™を用いたディスプレイを発表",
     "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "2020年に",
+    "quote": "1．意義・アウトカム（社会実装）達成までの道筋",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "＜評価項目１＞意義・アウトカム（社会実装）達成までの道筋",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "1. 意義・アウトカム（社会実装）までの道筋 ※ 本事業の位置づけ・意義（終了時評価においては評価対象外）",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "1. 意義・アウトカム（社会実装）までの道筋 (1)アウトカム達成までの道筋",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "1. 意義・アウトカム（社会実装）までの道筋 (2) 知的財産・標準化戦略",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "3Dプリンタを用いて造形条件等の最適化をするために必要な期間を母数とした開発",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "【５】社会実装する主体がどこになるのか明確で",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "トビジットを3件実施",
+    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "場面・目的": [
+   {
+    "quote": "・ 組合員ユーザーの試作部品を作成し、製品特性と再現性の評価",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "要素技術研究機 一次試作機 二次試作機 製品",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "(試作機5万cc/h) (試作機10万cc/h)",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "(量産試作機10万cc/h)",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "海外製３Ｄプリンタ AM試作",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "当該研究開発に係る試作品、サービス等の社会的利用（顧",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "工業技術総合センター内に開設された「高度モノづくり試作開発センター」に設置され、三菱重工工作機械",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "①2017年5月 試作機ZK-T2010 発表",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "図3.モノづくり事例 （左からCADモデル、造形まま、加工後）図2.試作機ZK-T2010とサンプル",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Spiber等と、「デュアルユーズを含めた製品化試作・評価」を行う用途開発に興味を示した",
     "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "は、Kyuluxが世界で初めて、究極のOLED発光材料TADF/Hyperfluorescence™の量産出荷を開始した",
+    "quote": "• 構造タンパク質繊維を用いた紡績糸及びテキスタイルを開発し、アパレル最終製品の試作品",
     "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "その後、Kyuluxにおいて事業化に向けた進展があり、2020年12月には、Hyperfluorescence™の基本特許",
+    "quote": "かいタッチセンサーシステムを試作、これがNature誌に掲載され、注目を集めた",
     "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "2002~2007年度実施時期",
+    "quote": "試作し、この技術のフレキシブルエレクトロニクスへの有用性を明らかにすることが",
     "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "2009～2013年度実施時期",
+    "quote": "方式を導入、スタートアップ企業のサービスや製品、試作品のデモンストレーションによるパフォーマンス",
     "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "2015年3月9日設立",
+    "quote": "上等、日本社会の諸課題に対する有効なアプローチとして、人間の代替、または、人間以上の能",
     "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "出典： JST 革新的研究開発推進プログラム（ImPACT） HP、Spiber HP、内閣官房 日本経済再生総合事務局「 「ベンチャー・チャレンジ2020」にかかる 政府関係機関コンソーシアム及びアドバイザリーボード （第1回） 事務",
+    "quote": "（※）本プロジェクトでは、当該研究開発に係る技術を活用した試作品・サービス等の関連事業者 により実証・利用が開始されることを実用化、",
     "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "2024年9月26日",
+    "quote": "局所クリーン化された超小型半導体製造システムを用いてデバイスを実際に試作することで、そのシステ",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "試作機を含めミニマル装置を105台製作",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Wafer Level Package）の試作サービスを開始している",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "• 開発した製造装置のみを使用したフルミニマルプロセスでCMOSを試作、正常動作を実現",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "レーザービーム式及び電子ビーム式の積層造形機により、造形サンプルの試作",
     "url": "https://www.nedo.go.jp/content/100982091.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "2019年度～2023年度 ５年間",
+    "quote": "ソフトウェアを試作し、欠陥予測システムの",
     "url": "https://www.nedo.go.jp/content/100982091.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "2019 2020 2021 2022 2023 2024",
+    "quote": "サイトビジット(東北大) 電子ビーム 2019/10月 • 進捗報告、確認、今後の予定等確認• 要素技術研究機、日本電子2次試作機確認",
     "url": "https://www.nedo.go.jp/content/100982091.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "より2030年度における本システムを搭載した金属3Dプリンタの国内素形材企",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "期間：2019～2023年度（5年間）",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "（2017年度～2018年度）",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "それにより2030年度における本システムを搭載した金属3Dプリンタの国内素形",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "◼ 未来投資会議2018",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "◼ 科学技術イノベーション総合戦略2017",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2014-2018年度に",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2021 年 2022 年 2023 年 2024 年 2025 年 2026 年 2027 年 2028 年 2029 年",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "グローバル市場でのアプリケーション別の市場規模の推移",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "◼ 2021年時点でのグローバル市場でのAM関連製品・サービス（装置、ソフトウェア、造形サービス等）の市場規模は約45億ドル",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2022年度調査事業報告より",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "【2022-2023年度実施の調査に基づく市場/技術の最新動向】",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "米国 America Makes、EU Horizon2020 等の関連プロジェクト調査を実施",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "◼ NEDOでは、2017年度から金属の積層造形技術関連プロジェクトを推進",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2015 2020",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "(2016)",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "(2013-2016)",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "(2017-2018)",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "(2019-2023)",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "(2017)",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2014 2019 2023 2030 波及効果",
+    "quote": "１．汎用型モニタリング装置の試作",
     "url": "https://www.nedo.go.jp/content/100982091.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    }
   ],
   "素材の内訳": [
+   {
+    "quote": "少量多品種で高付加価値の製品・部品の製造に適した 三次元積層造形技術や金属",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・Fraunhofer研究所、Paderborn大学 拠点で金属3D技術開発",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "本事業：金属・砂型の３D造形技術、 SIP：スーパーエンプラ、ゲル、ラバー、セラミックスの３D造形",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・装置、金属粉末製造、制御ソフトウェア等、技術を持つ企業が連携し、一体的に開発",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "樹脂を含む３Dプリンタ全体 金属３Dプリンター",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2021年 装置＋金属材料で 8000億円",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "台数シェア50%として 装置＋金属材料で 8000億円",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ニッケル合金、 チタン合金、",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "アルミ合金、銅、",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2030年 装置＋金属材料 8000億円",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "三次元積層造形技術の適用が広がることにより、金属加工ものづくり工程が短縮され、",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "鉄鋼業、金属製品製造業、輸送用機械器具製造業でのエネルギー消費量よりMETIにて試算",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "①基盤技術の研究開発（委託） ・ 金属粉体の溶解・凝固プロセス解明",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・ 耐熱積層鋳型による高融点金属鋳造への対応",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "「経済安全保障重要技術育成プログラム」で高度な金属積層造形システム技術の開発・実証に着手します | ニュース | NEDO",
     "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
@@ -1166,584 +2254,6 @@
    },
    {
     "quote": "類の金属種でのデータ蓄積も重要であるため、最終目標として",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "AM・3Dプリンタ": [
-   {
-    "quote": "「経済安全保障重要技術育成プログラム」で高度な金属積層造形システム技術の開発・実証に着手します | ニュース | NEDO",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "「経済安全保障重要技術育成プログラム」で高度な金属積層造形システム技術の開発・実証に着手します",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "NEDOは、経済安全保障を強化・推進する観点から支援対象とすべき先端的な重要技術の研究開発を進める「経済安全保障重要技術育成プログラム（通称“K Program”）」（以下、本プログラム）の一環で実施する研究開発として、「高度な金属積層造形システム技術の開発・実証」（以下、本事業）に着手します",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "本事業では、造形技術、金属粉末、設計技術などの要素技術を一体的に開発し、統合型金属積層造形システムとして確立させるとともに、実機による実証を行い、品質保証の規格化、認証基準の策定などを行うことで、最適地であるオンサイトで高機能な部品を製造し、納期短縮を実現する生産プロセスの確立を目指します",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "本事業の成果が基盤技術となり、統合型金属積層造形システムとしてより幅広い産業分野で活用され、製品・部品が製造されることを目指します",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "本事業では、統合型積層造形システムを実現するために必要となる造形技術、金属粉末、設計技術などの要素技術を開発し、さらに、実機に搭載して実際の製品・部品を製造する実証を行います",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "経済安全保障重要技術育成プログラム／高度な金属積層造形システム技術の開発・実証",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Spiber等と、「デュアルユーズを含めた製品化試作・評価」を行う用途開発に興味を示した",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "（※） 正式名称 IO2076 Textiles — Man-made fibres — Generic names",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• 構造タンパク質繊維を用いた紡績糸及びテキスタイルを開発し、アパレル最終製品の試作品",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "かいタッチセンサーシステムを試作、これがNature誌に掲載され、注目を集めた",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "試作し、この技術のフレキシブルエレクトロニクスへの有用性を明らかにすることが",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "COI STREAM 真の社会イノベーションを実現する革新的「健やか力」創造事業",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "COI STREAM 真の社会イノベーションを実現する革新的「健やか力」創造事業（MEXT/JST）",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "方式を導入、スタートアップ企業のサービスや製品、試作品のデモンストレーションによるパフォーマンス",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "（※）本プロジェクトでは、当該研究開発に係る技術を活用した試作品・サービス等の関連事業者 により実証・利用が開始されることを実用化、",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "局所クリーン化された超小型半導体製造システムを用いてデバイスを実際に試作することで、そのシステ",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "試作機を含めミニマル装置を105台製作",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Wafer Level Package）の試作サービスを開始している",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• 開発した製造装置のみを使用したフルミニマルプロセスでCMOSを試作、正常動作を実現",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "「積層造形部品開発の効率化のための基盤技術開発事業」",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "・積層造形部品作製のための開発手法・評価手法の開発",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "確保とともに、積層造形部品作製のための開発・評価手法が確立されること",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "で、積層造形部品の開発期間が1/5に短縮されることを目指す",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "より2030年度における本システムを搭載した金属3Dプリンタの国内素形材企",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "積層造形部品開発の効率化のための基盤技術開発",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "・素形材部品のものづくりに導入がはじまりつつある、金属積層造形において、現状",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "属の積層造形技術は、そもそもの現象解明の研究さえも十分には進んでいないた",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "・本事業は、金属積層造形における品質の確保と部品開発の効率化を目指して、",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "③ 積層造形部品製作のための開発・評価手法の開発",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "技術戦略次世代製造法積層造形プロセスVer.2.1",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• ものづくりの付加価値を高めていくためには、複雑形状等が実現できる積層造形技術を積極",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• 世界市場が積層造形技術の活用が進む中、我が国も早期に積層造形技術を活用した金",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• 一方、金属の積層造形技術では、現象解明さえ十分には進んでおらず、品質の再現性確",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "目的 • 積層造形における金属の溶融凝固現象を解明するとともに、高度な計測・機械制御技術を開発し、金属積層造形部品等における開発の効率化及び高品質の確保を目指す",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• 高度な計測・機械制御により、高品質化・効率化を実現することで、積層造形技術を活用し",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "た金属部品の開発期間を1/5に短縮することにより、我が国における積層造形技術の普及",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "それにより2030年度における本システムを搭載した金属3Dプリンタの国内素形",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "データ連携やIoT、3Dプリンタ等を活用して、顧客の多様なニーズに対応する多品種少量生産等が可能とな",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "出展：次世代製造法（積層造形プロセス）分野の技術戦略Ver2.1",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "主に3Dプリンタ・金属材料の開発を実施",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "◼ 2021年時点でのグローバル市場でのAM関連製品・サービス（装置、ソフトウェア、造形サービス等）の市場規模は約45億ドル",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "米国 America Makes、EU Horizon2020 等の関連プロジェクト調査を実施",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "◼ NEDOでは、2017年度から金属の積層造形技術関連プロジェクトを推進",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "件数の推移": [
-   {
-    "quote": "事例④ 健康長寿社会 ・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・ p.31",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "事例⑧ 社会課題対応センサー ・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・ p.62",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "（参考） ナショプロ成果を社会実装するにあたってのポイントと対応策・・・・・・・・・・・・・ p.78",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "（※） 1994年に設立されたUDC社は、今ではOLEDのグローバルリーダーに成長",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2012年に富士フイルム株式会社、2016年にBASF社から特許権を取得して、2020年2",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2019年には、台湾WiseChip社がKyuluxのHyperfluorescence™を用いたディスプレイを発表",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "1．意義・アウトカム（社会実装）達成までの道筋",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "＜評価項目１＞意義・アウトカム（社会実装）達成までの道筋",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "1. 意義・アウトカム（社会実装）までの道筋 ※ 本事業の位置づけ・意義（終了時評価においては評価対象外）",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "1. 意義・アウトカム（社会実装）までの道筋 (1)アウトカム達成までの道筋",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "1. 意義・アウトカム（社会実装）までの道筋 (2) 知的財産・標準化戦略",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "3Dプリンタを用いて造形条件等の最適化をするために必要な期間を母数とした開発",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "【５】社会実装する主体がどこになるのか明確で",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "トビジットを3件実施",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "場面・目的": [
-   {
-    "quote": "Spiber等と、「デュアルユーズを含めた製品化試作・評価」を行う用途開発に興味を示した",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• 構造タンパク質繊維を用いた紡績糸及びテキスタイルを開発し、アパレル最終製品の試作品",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "かいタッチセンサーシステムを試作、これがNature誌に掲載され、注目を集めた",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "試作し、この技術のフレキシブルエレクトロニクスへの有用性を明らかにすることが",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "方式を導入、スタートアップ企業のサービスや製品、試作品のデモンストレーションによるパフォーマンス",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "上等、日本社会の諸課題に対する有効なアプローチとして、人間の代替、または、人間以上の能",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "（※）本プロジェクトでは、当該研究開発に係る技術を活用した試作品・サービス等の関連事業者 により実証・利用が開始されることを実用化、",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "局所クリーン化された超小型半導体製造システムを用いてデバイスを実際に試作することで、そのシステ",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "試作機を含めミニマル装置を105台製作",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Wafer Level Package）の試作サービスを開始している",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• 開発した製造装置のみを使用したフルミニマルプロセスでCMOSを試作、正常動作を実現",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "レーザービーム式及び電子ビーム式の積層造形機により、造形サンプルの試作",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ソフトウェアを試作し、欠陥予測システムの",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "サイトビジット(東北大) 電子ビーム 2019/10月 • 進捗報告、確認、今後の予定等確認• 要素技術研究機、日本電子2次試作機確認",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "１．汎用型モニタリング装置の試作",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "期間・審査": [
-   {
-    "quote": "事業期間：2022年度～2031年度",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "国プロが終わると資金が途絶えますが、国プロで生まれた成果に関する特許出願の審査請",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "あるため、将来スタートアップに特許を移管することを想定し、FIRSTの期間中に開発された特許は大学",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ェクト期間中の有機デバイスの開発動向を見据え、 人体の外側から生体情報をモニターする「ウェアラブ",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "しかし、プロジェクト期間中に、ウェアラブルデバイスに必要な小型バッテリーやデータ解析",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "を捉え、当初の想定を早めてプロジェクト期間中の2015年にXenoma社を設立しました",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "その後もプロジェクト期間中に、世界最軽量、世界最薄の柔らかい有機ＬＥＤ、",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "当初は9年というプロジェクト期間を長く感じましたが実際にスタートするとあっという間",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "審査により、AI 技術の社会実装の実現可能性を多角的に評価し、採択が行われた",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "で、積層造形部品の開発期間が1/5に短縮されることを目指す",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "期間：2019～2023年度（5年間）",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "た金属部品の開発期間を1/5に短縮することにより、我が国における積層造形技術の普及",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "知財基本方針：「本プロジェクト（委託研究）の範囲内及びプロジェクトの期間内で得られた知的財産（職務発明）は、技術研究組合",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "積層造形部品の開発期間を1/5に",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "3Dプリンタを用いて造形条件等の最適化をするために必要な期間を母数とした開発",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "期間を1/5（1-2週間）に短縮する",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "開発期間を1/5",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "いても開発期間を1/5に短縮できる見込み",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• 積層造形部品の開発期間を1/5に短縮",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• 採択審査委員会（２０１９年５月１８日）",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• 採択審査項目；NEDOの標準的採択審査項目を基に、各項目の重要度に応じた重み付け係数（重要度に応じて",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• 採択条件；採択審査委員会での、採択条件は特になし",
     "url": "https://www.nedo.go.jp/content/100982091.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
@@ -1764,12 +2274,12 @@
     "method": "http"
    },
    {
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "url": "https://www.nistep.go.jp/sti_indicator/2025/RM349_12.html",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    },
    {
-    "url": "https://www.meti.go.jp/policy/mono_info_service/mono/sokeizai/pdf/am-houkokusyo.pdf",
+    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -1784,33 +2294,28 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.nistep.go.jp/sti_indicator/2014/RM229_12.html",
+    "url": "https://www.nistep.go.jp/sti_indicator/2023/RM328_12.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/all_zero/n/n5047442c5618",
+    "url": "https://www.meti.go.jp/main/yosan/yosan_past/index.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.mofa.go.jp/mofaj/gaiko/oda/shiryo/yosan.html",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.nedo.go.jp/activities/ZZJP_100100.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.nedo.go.jp/content/100928863.pdf",
+    "url": "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/kenkyu_innovation/pdf/022_03_00.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.ieice.org/jpn_r/activities/kikakusenryakushitsuevent/assets/pdf/20240913_04.pdf",
-    "status": "http_202",
+    "url": "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2015pdf/20150302127.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.gyoukaku.go.jp/sanyo/dai6/6siryou2.pdf",
+    "status": "ok",
     "method": "pdf"
    },
    {
@@ -1819,23 +2324,28 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.semiconportal.com/en/archive/news/news-by-sin/1400801-sin-3d-printer-market.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.metal-am.com/articles/the-current-status-and-outlook-for-metal-additive-manufacturing-in-japan/",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.nedo.go.jp/content/100957298.pdf",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.meti.go.jp/english/press/2026/0514_001.html",
+    "url": "https://www.ieice.org/jpn_r/activities/kikakusenryakushitsuevent/assets/pdf/20240913_04.pdf",
+    "status": "http_405",
+    "method": "pdf"
+   },
+   {
+    "url": "https://note.com/all_zero/n/n5047442c5618",
     "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aist.go.jp/pdf/aist_j/synthesiology/vol08_02/vol08_02_p70_p88.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.metal-am.com/articles/the-current-status-and-outlook-for-metal-additive-manufacturing-in-japan/",
+    "status": "http_403",
     "method": "http"
    },
    {
@@ -1844,7 +2354,22 @@
     "method": "http"
    },
    {
+    "url": "https://green-innovation.nedo.go.jp/en/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://www.meti.go.jp/english/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meti.go.jp/english/policy/energy_environment/global_warming/gifund/index.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.rapidus.inc/en/news_topics/information/nedo-fy2025-approval/",
     "status": "ok",
     "method": "http"
    }
@@ -1856,28 +2381,36 @@
    "results": [
     "https://www.nedo.go.jp/content/800026065.pdf",
     "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "https://www.nistep.go.jp/sti_indicator/2025/RM349_12.html",
     "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "https://www.meti.go.jp/policy/mono_info_service/mono/sokeizai/pdf/am-houkokusyo.pdf",
     "https://www.nedo.go.jp/content/100982091.pdf",
     "https://www8.cao.go.jp/cstp/kihonkeikaku/5review/siryo1-3.pdf",
+    "https://www.meti.go.jp/main/yosan/yosan_fy2024/pr/pdf/pr_ippan.pdf",
     "https://www.mofa.go.jp/mofaj/gaiko/oda/shiryo/yosan.html",
-    "https://www.nedo.go.jp/content/100928863.pdf",
-    "https://www.nistep.go.jp/sti_indicator/2025/RM349_12.html"
-   ]
+    "https://www.nedo.go.jp/content/100902508.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "経済産業省・NEDO・TRAFAMのAM国家プロジェクト予算の推移（2014年〜） 年度別",
    "results": [
     "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "https://www.nistep.go.jp/sti_indicator/2023/RM328_12.html",
+    "https://www.meti.go.jp/main/yosan/yosan_past/index.html",
     "https://www.nedo.go.jp/content/800026065.pdf",
-    "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/kenkyu_innovation/pdf/022_03_00.pdf",
     "https://www.nedo.go.jp/content/100982091.pdf",
-    "https://www.nistep.go.jp/sti_indicator/2014/RM229_12.html",
-    "https://www.meti.go.jp/policy/mono_info_service/mono/sokeizai/pdf/am-houkokusyo.pdf",
-    "https://note.com/all_zero/n/n5047442c5618",
-    "https://www.mofa.go.jp/mofaj/gaiko/oda/shiryo/yosan.html",
-    "https://www.nedo.go.jp/activities/ZZJP_100100.html"
-   ]
+    "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2015pdf/20150302127.pdf",
+    "https://www.gyoukaku.go.jp/sanyo/dai6/6siryou2.pdf",
+    "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "経済産業省・NEDO・TRAFAMのAM国家プロジェクト予算の推移（2014年〜） 件数 pdf",
@@ -1885,40 +2418,53 @@
     "https://www.nedo.go.jp/content/800026065.pdf",
     "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
     "https://www.nedo.go.jp/news/press/AA5_101845.html",
-    "https://www.meti.go.jp/policy/mono_info_service/mono/sokeizai/pdf/am-houkokusyo.pdf",
-    "https://note.com/all_zero/n/n5047442c5618",
-    "https://www.nedo.go.jp/content/100928863.pdf",
-    "https://www.ieice.org/jpn_r/activities/kikakusenryakushitsuevent/assets/pdf/20240913_04.pdf",
     "https://www.meti.go.jp/main/yosan/yosan_fy2024/pr/pdf/pr_ippan.pdf",
-    "https://www.nedo.go.jp/content/100982091.pdf"
-   ]
+    "https://www.nedo.go.jp/content/100902508.pdf",
+    "https://www.ieice.org/jpn_r/activities/kikakusenryakushitsuevent/assets/pdf/20240913_04.pdf",
+    "https://www.nedo.go.jp/content/100982091.pdf",
+    "https://note.com/all_zero/n/n5047442c5618",
+    "https://www.aist.go.jp/pdf/aist_j/synthesiology/vol08_02/vol08_02_p70_p88.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "Japan METI NEDO TRAFAM additive manufacturing national project budget by year",
    "results": [
-    "https://www.semiconportal.com/en/archive/news/news-by-sin/1400801-sin-3d-printer-market.html",
     "https://www.metal-am.com/articles/the-current-status-and-outlook-for-metal-additive-manufacturing-in-japan/",
-    "https://www.nedo.go.jp/content/100957298.pdf",
-    "https://www.meti.go.jp/english/press/2026/0514_001.html",
     "https://geminigr.com/en/media/blog/japans-new-energy-and-industrial-technology-development-organization-nedo/",
-    "https://www.meti.go.jp/english/",
     "https://green-innovation.nedo.go.jp/en/about/",
-    "https://www.shimadzu.com/news/2025/3fuuovwxpldhgl-0.html",
+    "https://www.meti.go.jp/english/",
     "https://www.meti.go.jp/english/policy/energy_environment/global_warming/gifund/index.html",
+    "https://www.rapidus.inc/en/news_topics/information/nedo-fy2025-approval/",
+    "https://finance.biggo.com/news/ktE4fJ0BDPbb-ItThf1p",
+    "https://www.nedo.go.jp/english/activities/activities_ZZJP_100212.html",
+    "https://medium.com/@jinchannel6/japan-just-committed-1-23-trillion-to-ai-but-only-8-of-its-workers-have-used-it-3ce50ba7e2c3",
     "https://www.nedo.go.jp/english/activities/activities_ZZJP_100155.html"
-   ]
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
   },
   {
    "query": "site:note.com 経済産業省・NEDO・TRAFAMのAM国家プロジェクト予算の推移（2014年〜）",
    "results": [
     "https://note.com/toyama_tetsuo/n/n0c06a2303907",
-    "https://note.com/rocky0224/n/nad601fc2ab41",
-    "https://note.com/all_zero/n/n78f60283e169",
     "https://note.com/all_zero/n/n5047442c5618",
-    "https://note.com/kagawatomo/n/n29b6c068376b",
+    "https://note.com/y44901726/n/n846653b0a0aa",
     "https://note.com/ohba_artlife/n/n6647fabf29e2",
-    "https://note.com/mimir_38/n/n0c63c46d61c5"
-   ]
+    "https://note.com/cheeky_plover632/n/n4a53792a8c1c",
+    "https://note.com/akippo_channel/n/nf46154680ef5",
+    "https://note.com/cute_coot7178/n/nb06fb65c536a"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
   },
   {
    "query": "site:x.com 経済産業省・NEDO・TRAFAMのAM国家プロジェクト予算の推移（2014年〜）",
@@ -1926,23 +2472,21 @@
     "https://x.com/nedo_info",
     "https://x.com/mihofurue/status/2057927426270023922",
     "https://x.com/meti_NIPPON/status/2061418596484726960",
+    "https://x.com/NMO1091690/status/2124322668078108786",
     "https://x.com/KagawaTomo/article/2072596828244398491",
-    "https://x.com/gelmitsu/status/1169810451993104384",
-    "https://x.com/nipponbynumbers/status/2094372606476681726",
-    "https://x.com/i/trending/2083631420191445204"
-   ]
+    "https://x.com/i/trending/2083631420191445204",
+    "https://x.com/gelmitsu/status/1169810451993104384"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
   },
   {
    "query": "site:linkedin.com 経済産業省・NEDO・TRAFAMのAM国家プロジェクト予算の推移（2014年〜）",
-   "results": [
-    "https://jp.linkedin.com/in/明孝-山田-0ab710157",
-    "https://am.linkedin.com/posts/takashi-murakami_洋上風力発電の低コスト化-nedo-グリーンイノベーション基金-activity-7022727908108505088-TKD7",
-    "https://about.linkedin.com/ja-jp",
-    "https://www.linkedin.com/posts/atsushi-ogura-49934a102_as-part-of-the-k-program-economic-security-activity-7428325311567634432-pcRx",
-    "https://am.linkedin.com/company/nedo/",
-    "https://www.linkedin.com/posts/ryuma-ogawa-a595b5158_経済安全保障重要技術育成プログラムで海洋領域と宇宙航空領域の3事業に着手-activity-7046140761720926209-dTAA",
-    "https://jp.linkedin.com/pulse/crafting-effective-budget-narratives-grant-success-yilmaz-ozmen-lhspf?tl=ja"
-   ]
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:facebook.com 経済産業省・NEDO・TRAFAMのAM国家プロジェクト予算の推移（2014年〜）",
@@ -1952,1792 +2496,596 @@
     "https://www.facebook.com/DRN.jp/posts/4836492606426107/",
     "https://www.facebook.com/soft3dconsortium/posts/当初目標をおおむねクリアしたものが開発できたさらにｔｒａｆａｍは１９年度から５年間総額７億５０００万円の予算で制御を高度化する研究を始めるより高品質で安定した生/2348149725408168/",
     "https://www.facebook.com/lpicbook/posts/当初目標をおおむねクリアしたものが開発できたさらにｔｒａｆａｍは１９年度から５年間総額７億５０００万円の予算で制御を高度化する研究を始めるより高品質で安定した生/2441287945906236/",
-    "https://www.facebook.com/jouta.nakatsuma/videos/ai実験室紹介-国家予算50年の推移日本の国家予算過去50年でどう変わってきたかご存じですかこちら私のホームページai実験室の中でぶっちぎりの一番人気コンテンツ/1333787658671751/",
-    "https://www.facebook.com/HidemitsuFR/posts/当初目標をおおむねクリアしたものが開発できたさらにｔｒａｆａｍは１９年度から５年間総額７億５０００万円の予算で制御を高度化する研究を始めるより高品質で安定した生/888218654897072/"
-   ]
+    "https://www.facebook.com/HidemitsuFR/posts/当初目標をおおむねクリアしたものが開発できたさらにｔｒａｆａｍは１９年度から５年間総額７億５０００万円の予算で制御を高度化する研究を始めるより高品質で安定した生/888218654897072/",
+    "https://www.facebook.com/jouta.nakatsuma/videos/ai実験室紹介-国家予算50年の推移日本の国家予算過去50年でどう変わってきたかご存じですかこちら私のホームページai実験室の中でぶっちぎりの一番人気コンテンツ/1333787658671751/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
   },
   {
    "query": "経済産業省・NEDO・TRAFAMのAM国家プロジェクト予算の推移（2014年〜） note 社長",
    "results": [
-    "https://note.com/all_zero/n/n5047442c5618",
     "https://www.nedo.go.jp/news/press/AA5_101845.html",
-    "https://www.nedo.go.jp/content/100928863.pdf",
+    "https://note.com/all_zero/n/n5047442c5618",
     "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
     "https://www.nedo.go.jp/content/800026065.pdf",
-    "https://www.meti.go.jp/main/yosan/yosan_fy2023/hosei/pdf/pr.pdf",
-    "https://www.aec.go.jp/kaigi/teirei/2014/siryo23/1-2_haifu.pdf",
-    "https://www.nedo.go.jp/content/100975271.pdf",
-    "https://www.nistep.go.jp/sti_indicator/2014/RM229_12.html"
-   ]
+    "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/innovation/pdf/014_gijiroku.pdf",
+    "https://www.nedo.go.jp/content/100928863.pdf",
+    "https://note.com/ccre1018/n/n3982ea099470",
+    "https://www.meti.go.jp/main/yosan/yosan_fy2024/pr/pdf/pr_ippan.pdf",
+    "https://www.aist.go.jp/pdf/aist_j/synthesiology/vol08_02/vol08_02_p70_p88.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "経済産業省・NEDO・TRAFAMのAM国家プロジェクト予算の推移（2014年〜） X 投稿",
    "results": [
-    "https://www.nedo.go.jp/content/800026065.pdf",
     "https://www.nedo.go.jp/news/press/AA5_101845.html",
-    "https://news.sharelab.jp/3dp-news/metal-3dprinter/3dprintermaker-japan-201023/",
+    "https://www.nedo.go.jp/content/800026065.pdf",
     "https://www.nedo.go.jp/content/100982091.pdf",
-    "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "https://www.meti.go.jp/policy/mono_info_service/mono/sokeizai/pdf/am-houkokusyo.pdf",
+    "https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/kenkyu_innovation/pdf/022_03_00.pdf",
+    "https://www.nistep.go.jp/sti_indicator/2014/RM229_12.html",
+    "https://shokokaikan.or.jp/jouhoukoukai/pdf/sangyo25.pdf",
     "https://www.nedo.go.jp/content/100925848.pdf",
-    "https://note.com/all_zero/n/n5047442c5618",
-    "https://www.ieice.org/jpn_r/activities/kikakusenryakushitsuevent/assets/pdf/20240913_04.pdf"
-   ]
+    "https://www.aist.go.jp/pdf/aist_j/synthesiology/vol08_02/vol08_02_p70_p88.pdf",
+    "https://note.com/all_zero/n/n5047442c5618"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "Japan METI NEDO TRAFAM additive manufacturing national project budget by year site:linkedin.com",
    "results": [
     "https://www.linkedin.com/posts/nodi3d_nodi3d-metalam-additivemanufacturing-activity-7483020360527859712-LuKg",
-    "https://pe.linkedin.com/pulse/japan-industrial-additive-manufacturing-market-2026-qkmne",
+    "https://in.linkedin.com/showcase/national-centre-additive-manufacturing",
+    "https://jp.linkedin.com/in/hiroyuki-hiro-hatada-a4b4b550",
+    "https://sg.linkedin.com/in/donald-koh-8666403",
     "https://www.linkedin.com/posts/american-bureau-of-shipping_additivemanufacturing-3dprinting-activity-7427926245184634880-twzm",
-    "https://www.linkedin.com/pulse/japan-sla-additive-manufacturing-marketboom-digital-xifne",
-    "https://www.linkedin.com/pulse/japan-metal-materials-additive-manufacturing-gpxne",
-    "https://www.linkedin.com/pulse/driving-innovation-manufacturing-japans-cgcwc",
-    "https://www.linkedin.com/posts/atsushi-ogura_as-part-of-the-k-program-economic-security-activity-7428325311567634432-kjLh"
-   ]
+    "https://www.linkedin.com/posts/additive-manufacturing-center-of-excellence_additivemanufacturing-advancedmanufacturing-activity-7109167498071052288-Kk8I",
+    "https://jp.linkedin.com/in/mika-takagi-4344143"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
   }
  ],
  "missing": {},
  "new_this_run": {
-  "主体": [
+  "期間・審査": [
    {
-    "quote": "「経済安全保障重要技術育成プログラム」で高度な金属積層造形システム技術の開発・実証に着手します | ニュース | NEDO",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "quote": "経産省直執行 NEDO事業 全期間 研究開発内容",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "NEDO（国立研究開発法人新エネルギー・産業技術総合開発機構）",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "quote": "造形条件におけるプロセスマップを機械学習法に依り短期間で作",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "NEDOは、経済安全保障を強化・推進する観点から支援対象とすべき先端的な重要技術の研究開発を進める「経済安全保障重要技術育成プログラム（通称“K Program”）」（以下、本プログラム）の一環で実施する研究開発として、「高度な金属積層造形システム技術の開発・実証」（以下、本事業）に着手します",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "quote": "2019年4月3日 日本産業技術大賞 審査委員会特別賞 超高速砂型積層造形装置 日刊工業新聞（１４面）",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "そこで、経済安全保障を強化・推進するため、内閣府や経済産業省、その他の関係府省が連携し、先端的な重要技術の研究開発から技術実証までを迅速かつ柔軟に推進するため、本プログラム",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "quote": "2019年4月 3日 日本産業技術大賞 審査員特別賞（日刊工業新聞社）",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "本プログラムでは、NEDOに造成された基金",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "quote": "・日本産業技術大賞 審査員特別賞（日刊工業新聞社）",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "※2 NEDOに造成された基金",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "quote": "③日刊工業新聞社 日本産業技術大賞 審査員特別賞 受賞(2019年4月3日）",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "「研究開発構想」とは、研究開発ビジョンをもとに内閣府および経済産業省が具体的な研究開発の構想を示すために策定するものです",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "最新の資料は、内閣府ホームページ（",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "NEDO バイオ・材料部 E-mail：kpro_koubo_3dprint1[*]nedo.go.jp",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "NEDO 事業統括部 経済安全保障室 E-mail：economic-security[*]ml.nedo.go.jp",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "（その他NEDO事業についての一般的な問い合わせ先）",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "NEDO 経営企画部 広報企画・報道課 TEL：044-520-5151 E-mail：nedo_press[*]ml.nedo.go.jp",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "※新聞、TVなどで弊機構の名称をご紹介いただく際は、“NEDO（国立研究開発法人新エネルギー・産業技術総合開発機構）”または“NEDO”のご使用をお願いいたします",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "FIRST「スーパー有機ＥＬデバイスとその革新的材料への挑戦」（内閣府）に採択され、スタートアップによる",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "出典：内閣府「最先端研究開発支援プログラムの事後評価結果について」、「最先端研究開発支援プログラムのフォローアップについて」",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "FIRSTスーパー有機ＥＬデバイスとその革新的材料への挑戦（内閣府）",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "局説明資料」、NEDO 実用化ドキュメント「構造タンパク質の人工合成で、持続可能性の高い社会に向けた新素材を開発」等を基にADL作成",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "［内閣府］2014~2018",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "［NEDO］2013,2014",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "［NEDO］2017-2018",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "出典：JST 革新的研究開発推進プログラム（ImPACT） HP、内閣府「終了時評価報告書（平成30年度） 「超高機能構造タンパク質による素材産業革命」 」",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "超高機能構造タンパク質による素材産業革命（内閣府：ImPACT）",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "出典：Spiber HP、NEDO実用化ドキュメント「構造タンパク質の人工合成で、持続可能性の高い社会に向けた新素材を開発」",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "支援により、,e-skin® DKを開発 SCA [NEDO]2018-2019",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "出典：技術研究組合懇談会ホームページ、NEDO 低炭素社会を実現するナノ炭素材料実用化プロジェクト「基本計画」、ニュースリリース「世界初 スーパーグロース・カーボンナノチューブの量産工場が稼働」、「SGCNTと",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "NEDO）の中で産総研の畠賢治博士らにより、従来の合成法より約1000倍の生産効率の炭層CNTの合",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "パシタ開発プロジェクト」（NEDO）において量産技術開発が進められた",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "出典：NEDO 低炭素社会を実現するナノ炭素材料実用化プロジェクト「基本計画」、「事後評価報告書」及び「プロジェクトの概要」",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "出典：NEDO 低炭素社会を実現するナノ炭素材料実用化プロジェクト事後評価分科会 資料5 プロジェクトの概要説明資料（公開）",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "出典：NEDO 低炭素社会を実現するナノ炭素材料実用化プロジェクト「プロジェクトの概要」",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "出典：NEDOニュースリリース「長寿命・高耐熱・高耐圧Oリングを開発、販売開始へ」2018年9月13日",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "44出典：NEDO 低炭素社会を実現するナノ炭素材料実用化プロジェクト「基本計画」、「事後評価報告書」及び「プロジェクトの概要」",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2010~2016年度 （2010年度は経済産業省事業「低炭素社会を実現する超軽量・高強度革新的",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "低炭素社会を実現するナノ炭素材料実用化プロジェクト（METI・NEDO）",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "出所：NEDO 「次世代人工知能・ロボット中核技術開発」 事後評価報告書を基にADL作成",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "実現［NEDO］2018~2022",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "［NEDO］2020~2024",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "◼ NEDOでは、2017年度から金属の積層造形技術関連プロジェクトを推進",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "TRAFAMのもとで複数の装置メーカーが参画し、国産金属３Dプリンタを製品化している",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "また、NEDOプロジェクトにおける知財マネジメント基本方針を適用する",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• 2030年に本システム搭載金属3Dプリンタは、国内の791事業所に導入されると予測（経済産業省が平成29年度工業統計をもとに算定）",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• 2030年の金属積層造形関連の世界市場予測（NEDO-TSC）では、造形装置6,500億円、造形品2兆円となっている",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• 「新ものづくり研究会 報告書」（平成26年 経済産業省）では、3Dプリンタ等（金属以外も含む）による経済波及効果（2020年）を21.8兆円と予測",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "NEDOが持つこれまでの知識、実績を活かして推進すべき事業",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "技術研究組合次世代３Ｄ積層造形技術総合開発機構（TRAFAM）",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• 採択審査項目；NEDOの標準的採択審査項目を基に、各項目の重要度に応じた重み付け係数（重要度に応じて",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "のがあれば、国の予算措置や NEDO財源等",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "【３】NEDO財源を積極的に活用するとともに、経済産業",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "TRAFAM技術報告会での海外報告、",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "【７】NEDO財源を積極的に活用するとともに、経",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "◼ NEDOは、2021年度の概算要求の状況を踏まえ、タイムリーな開発促進財源等の投入を行いユーザー検証の",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "出典：令和３年度経済産業省予算のPR資料",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "で委託先だけでの解決が困難であったため、NEDOが自らナショプロ向けリースサービスを探し出し、委託先とリー",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• ＮEDO出展ブース内にて、TRAFAMも展示",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• TRAFAMと日本電子の説明員が来場者に対応",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "TRAFAM展示ブース(2023年 Nano-tech)",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• 2021,2023,2024年 nano-tech NEDOブース内にてパネル展示及びビデオ紹介",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• 2022年JIMTOF TRAFAMブースにて成果を展示",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "TRAFAM展示ブース(2022年 JIMTOF)",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "金額の推移": [
-   {
-    "quote": "築、これにより材料開発のスピードが従来の10倍に向上した",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "このKyumatic™により、従来の材料開発手法に比べ10倍以上のスピードで有望なTADF材料を見いだす",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "色においても開発当初と比べて100倍以上の寿命を実現した",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "約2.5億円予算",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "約34億円予算",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "「クモの糸」に代表される構造タンパク質は、鋼鉄の約340倍のタフネスを有するなど既存材料に比べ高",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "30億円予算",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "糸」（重さあたりの強靱性が鋼鉄の約340倍を誇る）に代表される構造タンパク質素材の設計・加",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "約12億円予算",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "1～10億円/年予算",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "単層CNTは、多層CNTに比べ、軽量、高強度で、熱伝導性は銅の10倍、電気伝導",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "性は銅の1000倍という優れた新機能材料であるが、2000年代初期は生産技術が確立しておらず、量産",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "NEDO）の中で産総研の畠賢治博士らにより、従来の合成法より約1000倍の生産効率の炭層CNTの合",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ッ素ゴム材料の3.5倍の耐久時間を有し、髙耐熱、髙",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "約122億円予算",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "（※） 2016 年 4 月の第５回「未来投資に向けた官民対話」における安倍総理の指示を受け設置された会議",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "163億円予算",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "約38億円予算",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "（億円） 1.5 1.2 ２.0 3.5 3.6",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "これにより年間500億円",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "事業予算総額：１１.８億円(委託)",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "これにより年間500億円の開発コ",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "◼ 2021年時点でのグローバル市場でのAM関連製品・サービス（装置、ソフトウェア、造形サービス等）の市場規模は約45億ドル",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "事業予算総額 １１.８億円",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• 造形装置：632億円",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• 造形品：1,900億円",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "格は0.8億円／台と仮定",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "791事業所×0.8億円／台＝632億円",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• 2030年の金属積層造形関連の世界市場予測（NEDO-TSC）では、造形装置6,500億円、造形品2兆円となっている",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "また、国内造形装置市場は上記より632億円",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• 2兆円（造形品市場）×632／6,500（造形装置市場の比率）≒1,900億円",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2,532億円",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "予算（億円） 1.5 1.2 2.0 3.5 3.6",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ため加速予算を2021年、",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "出典：令和３年度経済産業省予算のPR資料",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "推移": [
-   {
-    "quote": "2025年5月9日",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2024年度～2028年度（予定）",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "事業期間：2022年度～2031年度",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "本基金は、経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律（令和4年法律第43号）第63条第1項における「特定重要技術の研究開発の促進及びその成果の適切な活用を目的するもの」として指定基金に指定されています",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "プロジェクト開始前 プロジェクト実施中 プロジェクト終了後",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "SUCCESS [JST] 2016・2018",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2009~2013",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "[METI] 2012",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2015-2016",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2002 20212015",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "A-STEP [JST] 2017~2019",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "（2016年02月25日）やヒアリングを基にADL作成",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "独占的ライセンス 2016",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "光材料を世界初出荷2020",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "たディスプレイを発表 2019研究開発成果の",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2012年に富士フイルム株式会社、2016年にBASF社から特許権を取得して、2020年2",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2012年以降のステージでは、安達教授の強いリーダーシップで、全てのサブテーマを最も有",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "を福岡から世界へ向けて実用化開発へ」2016年2月25日",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2015年に、これら技術の実用化を担うスタートアップ企業Kyulux（株）が設立された",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2016年にはハーバード大学から人工知能（AI）を用いたディープラーニングシステムの独占的ライセンス",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2019年には、台湾WiseChip社がKyuluxのHyperfluorescence™を用いたディスプレイを発表",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2020年に",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "は、Kyuluxが世界で初めて、究極のOLED発光材料TADF/Hyperfluorescence™の量産出荷を開始した",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "その後、Kyuluxにおいて事業化に向けた進展があり、2020年12月には、Hyperfluorescence™の基本特許",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2002~2007年度実施時期",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2009～2013年度実施時期",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2015年3月9日設立",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "出典： JST 革新的研究開発推進プログラム（ImPACT） HP、Spiber HP、内閣官房 日本経済再生総合事務局「 「ベンチャー・チャレンジ2020」にかかる 政府関係機関コンソーシアム及びアドバイザリーボード （第1回） 事務",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2024年9月26日",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2019年度～2023年度 ５年間",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2019 2020 2021 2022 2023 2024",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "より2030年度における本システムを搭載した金属3Dプリンタの国内素形材企",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "期間：2019～2023年度（5年間）",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "（2017年度～2018年度）",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "それにより2030年度における本システムを搭載した金属3Dプリンタの国内素形",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "◼ 未来投資会議2018",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "◼ 科学技術イノベーション総合戦略2017",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2014-2018年度に",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2021 年 2022 年 2023 年 2024 年 2025 年 2026 年 2027 年 2028 年 2029 年",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "グローバル市場でのアプリケーション別の市場規模の推移",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "◼ 2021年時点でのグローバル市場でのAM関連製品・サービス（装置、ソフトウェア、造形サービス等）の市場規模は約45億ドル",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2022年度調査事業報告より",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "【2022-2023年度実施の調査に基づく市場/技術の最新動向】",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "米国 America Makes、EU Horizon2020 等の関連プロジェクト調査を実施",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "◼ NEDOでは、2017年度から金属の積層造形技術関連プロジェクトを推進",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2015 2020",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "(2016)",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "(2013-2016)",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "(2017-2018)",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "(2019-2023)",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "(2017)",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2014 2019 2023 2030 波及効果",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "素材の内訳": [
-   {
-    "quote": "「経済安全保障重要技術育成プログラム」で高度な金属積層造形システム技術の開発・実証に着手します | ニュース | NEDO",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "「経済安全保障重要技術育成プログラム」で高度な金属積層造形システム技術の開発・実証に着手します",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "NEDOは、経済安全保障を強化・推進する観点から支援対象とすべき先端的な重要技術の研究開発を進める「経済安全保障重要技術育成プログラム（通称“K Program”）」（以下、本プログラム）の一環で実施する研究開発として、「高度な金属積層造形システム技術の開発・実証」（以下、本事業）に着手します",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "本事業では、造形技術、金属粉末、設計技術などの要素技術を一体的に開発し、統合型金属積層造形システムとして確立させるとともに、実機による実証を行い、品質保証の規格化、認証基準の策定などを行うことで、最適地であるオンサイトで高機能な部品を製造し、納期短縮を実現する生産プロセスの確立を目指します",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "本事業の成果が基盤技術となり、統合型金属積層造形システムとしてより幅広い産業分野で活用され、製品・部品が製造されることを目指します",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "本事業では、統合型積層造形システムを実現するために必要となる造形技術、金属粉末、設計技術などの要素技術を開発し、さらに、実機に搭載して実際の製品・部品を製造する実証を行います",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "経済安全保障重要技術育成プログラム／高度な金属積層造形システム技術の開発・実証",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "事例⑤ カーボンナノチューブ ・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・ p.38",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "これにより、従来の金属酸化物では難しかったプラスチック基板な",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "カーボンナノチューブ：ナショナルプロジェクトから研究開発成果の社会実装へ向けた道のり",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "出典：技術研究組合懇談会ホームページ、NEDO 低炭素社会を実現するナノ炭素材料実用化プロジェクト「基本計画」、ニュースリリース「世界初 スーパーグロース・カーボンナノチューブの量産工場が稼働」、「SGCNTと",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "飯島博士、カーボン",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "1991年、飯島澄男博士により発見されたカーボンナノチューブ（以下、CNT）は、複数層の多層CNTと単",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "単層CNTは、多層CNTに比べ、軽量、高強度で、熱伝導性は銅の10倍、電気伝導",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "性は銅の1000倍という優れた新機能材料であるが、2000年代初期は生産技術が確立しておらず、量産",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "そのような中、 2002～2005年度の「ナノカーボン応用製品創製プロジェクト」（",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "成法であるスーパーグロース法の基盤技術が開発され、2006～2010年度の「カーボンナノチューブキャ",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2010年に、単層CNT及びナノカーボン複合新材料の実用化を目指し、技術研究組合 単層CNT融合新材",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "出典：TIAホームページ、産総研ニュースリリース「「日本ゼオン-産総研 カーボンナノチューブ実用化連携研究ラボ」を設立」",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "単層CNT融合新材料研究開発機構（ＴＡＳＣ）、 日信工業、東洋樹脂、住友電気工業、日本電気、帝人、",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "日本で発見された単層カーボンナノチューブ（単層CNT）は、高強度、熱伝導度、電気伝導率等の",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "組合委員の協同による単層カーボンナノ チューブ及びナノカーボン複合新材料の実用化に関す",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "より2030年度における本システムを搭載した金属3Dプリンタの国内素形材企",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "・素形材部品のものづくりに導入がはじまりつつある、金属積層造形において、現状",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "・本事業は、金属積層造形における品質の確保と部品開発の効率化を目指して、",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• 一方、金属の積層造形技術では、現象解明さえ十分には進んでおらず、品質の再現性確",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "目的 • 積層造形における金属の溶融凝固現象を解明するとともに、高度な計測・機械制御技術を開発し、金属積層造形部品等における開発の効率化及び高品質の確保を目指す",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "た金属部品の開発期間を1/5に短縮することにより、我が国における積層造形技術の普及",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "それにより2030年度における本システムを搭載した金属3Dプリンタの国内素形",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "・技術としては、装置/金属粉末材料/プロセス（レシピ）の3要素に大別",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "主に3Dプリンタ・金属材料の開発を実施",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "◼ NEDOでは、2017年度から金属の積層造形技術関連プロジェクトを推進",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "主に3Dプリンタ・金属材料の開発 製造プロセスの基盤技術の開発",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "TRAFAMのもとで複数の装置メーカーが参画し、国産金属３Dプリンタを製品化している",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "た金属3Dプリンタ",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "積層造形部品において、（2019年提案時）の金属",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "した金属3Dプリンタの国内素形材企",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "金属3Dプリンタの",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• 本システム搭載金属3Dプリンタの国内素形材企業への導入割合10%",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• 2030年に本システム搭載金属3Dプリンタは、国内の791事業所に導入されると予測（経済産業省が平成29年度工業統計をもとに算定）",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• 2030年の金属積層造形関連の世界市場予測（NEDO-TSC）では、造形装置6,500億円、造形品2兆円となっている",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• 「新ものづくり研究会 報告書」（平成26年 経済産業省）では、3Dプリンタ等（金属以外も含む）による経済波及効果（2020年）を21.8兆円と予測",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "積層造形技術を活用した金属部品開発などを効率的に行うための開発・評",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "物に関する評価データを、金属材料4種類以上に",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "実際に多様な金属部品開発にも応用できるように、複数の種",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "類の金属種でのデータ蓄積も重要であるため、最終目標として",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    }
   ],
   "AM・3Dプリンタ": [
    {
-    "quote": "「経済安全保障重要技術育成プログラム」で高度な金属積層造形システム技術の開発・実証に着手します | ニュース | NEDO",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "quote": "３Ｄプリンタに代表される三次元積層造形技術の進歩は、これまでにない高機能製品の",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "「経済安全保障重要技術育成プログラム」で高度な金属積層造形システム技術の開発・実証に着手します",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "quote": "少量多品種で高付加価値の製品・部品の製造に適した 三次元積層造形技術や金属",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "NEDOは、経済安全保障を強化・推進する観点から支援対象とすべき先端的な重要技術の研究開発を進める「経済安全保障重要技術育成プログラム（通称“K Program”）」（以下、本プログラム）の一環で実施する研究開発として、「高度な金属積層造形システム技術の開発・実証」（以下、本事業）に着手します",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "quote": "科学技術イノベーション総合戦略2016 「3Dプリンタ等の革新的な生産技術の開発」",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "本事業では、造形技術、金属粉末、設計技術などの要素技術を一体的に開発し、統合型金属積層造形システムとして確立させるとともに、実機による実証を行い、品質保証の規格化、認証基準の策定などを行うことで、最適地であるオンサイトで高機能な部品を製造し、納期短縮を実現する生産プロセスの確立を目指します",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "quote": "Industrie 4.0とAMは強く関連付け",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "本事業の成果が基盤技術となり、統合型金属積層造形システムとしてより幅広い産業分野で活用され、製品・部品が製造されることを目指します",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "quote": "・Fraunhofer研究所、Paderborn大学 拠点で金属3D技術開発",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "本事業では、統合型積層造形システムを実現するために必要となる造形技術、金属粉末、設計技術などの要素技術を開発し、さらに、実機に搭載して実際の製品・部品を製造する実証を行います",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "quote": "3Dプリンタ技術産業連盟",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "経済安全保障重要技術育成プログラム／高度な金属積層造形システム技術の開発・実証",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "quote": "2025）の⼀部としてAMを強調",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "Spiber等と、「デュアルユーズを含めた製品化試作・評価」を行う用途開発に興味を示した",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "レーザー積層造形産業クラスター ・3次元積層造形向けのレーザー技術、積層造形産業用アプリケー",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "（※） 正式名称 IO2076 Textiles — Man-made fibres — Generic names",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "・電子ビーム方式粉末床溶融結合法、レーザーデポ法等",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "• 構造タンパク質繊維を用いた紡績糸及びテキスタイルを開発し、アパレル最終製品の試作品",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "三次元積層造形技術の適用が広がることにより、金属加工ものづくり工程が短縮され、",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "かいタッチセンサーシステムを試作、これがNature誌に掲載され、注目を集めた",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "・ 三次元積層造形条件・材料データベース構築",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "試作し、この技術のフレキシブルエレクトロニクスへの有用性を明らかにすることが",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "・ 組合員ユーザーの試作部品を作成し、製品特性と再現性の評価",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "COI STREAM 真の社会イノベーションを実現する革新的「健やか力」創造事業",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "・高付加価値の製品製造に適した三次元積層造形技術の基盤技術、および装置を開発する",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "COI STREAM 真の社会イノベーションを実現する革新的「健やか力」創造事業（MEXT/JST）",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "積層造形を普及させるには装置・材料に対応し",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "方式を導入、スタートアップ企業のサービスや製品、試作品のデモンストレーションによるパフォーマンス",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "平成30 年度までに 、 積層造形速度が 平成",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "（※）本プロジェクトでは、当該研究開発に係る技術を活用した試作品・サービス等の関連事業者 により実証・利用が開始されることを実用化、",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "平成29年度までに、積層造形速度が 平成",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "推移": [
+   {
+    "quote": "2019年12月18日",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "局所クリーン化された超小型半導体製造システムを用いてデバイスを実際に試作することで、そのシステ",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "（2017年度～2018年度 ２年間）",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "試作機を含めミニマル装置を105台製作",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "2013年度～2015年度 2016年度 2017年度 2018年度",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "Wafer Level Package）の試作サービスを開始している",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "日本再興戦略2016 中短期工程表 「中堅企業・中小企業・小規模事業者の革新⑨」",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "• 開発した製造装置のみを使用したフルミニマルプロセスでCMOSを試作、正常動作を実現",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "平成26年度予算において、技術研究組合を設立し、",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "「積層造形部品開発の効率化のための基盤技術開発事業」",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "quote": "次世代産業用３Dプリンタ技術等の開発を開始",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "・積層造形部品作製のための開発手法・評価手法の開発",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "quote": "(2014年4月)",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "確保とともに、積層造形部品作製のための開発・評価手法が確立されること",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "quote": "2013年経済産業省立上げのプロジェクトを 2017年よりNEDOが継続した",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "主体": [
+   {
+    "quote": "Ⅰ．事業の位置づけ・必要性 (1)事業の目的の妥当性(2)NEDOの事業としての妥当性",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "金額の推移": [
+   {
+    "quote": "平成26年度予算において、技術研究組合を設立し、",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "で、積層造形部品の開発期間が1/5に短縮されることを目指す",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "quote": "RIE2020計画 約30億円",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "より2030年度における本システムを搭載した金属3Dプリンタの国内素形材企",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "quote": "他、500億円/5年",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "積層造形部品開発の効率化のための基盤技術開発",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "quote": "2015年 5000億円 800億円（808台）伸び率 年30%",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "・素形材部品のものづくりに導入がはじまりつつある、金属積層造形において、現状",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "quote": "2021年 2.6兆円 4000億円（4000台）",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "属の積層造形技術は、そもそもの現象解明の研究さえも十分には進んでいないた",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "quote": "2021年 装置＋金属材料で 8000億円",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "・本事業は、金属積層造形における品質の確保と部品開発の効率化を目指して、",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "quote": "2030年 2021年の2倍と見積もって 1.6兆円",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "③ 積層造形部品製作のための開発・評価手法の開発",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "quote": "台数シェア50%として 装置＋金属材料で 8000億円",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "技術戦略次世代製造法積層造形プロセスVer.2.1",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "quote": "（2030年も市場規模が同じとして）",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "• ものづくりの付加価値を高めていくためには、複雑形状等が実現できる積層造形技術を積極",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "quote": "金型・工具 7.8兆円 8050億円",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "• 世界市場が積層造形技術の活用が進む中、我が国も早期に積層造形技術を活用した金",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "quote": "補修部品 4兆円 200億円 建機・航空機",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "• 一方、金属の積層造形技術では、現象解明さえ十分には進んでおらず、品質の再現性確",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "quote": "医療用 5.9兆円(2020) 5600億円 整形外科インプラント",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "目的 • 積層造形における金属の溶融凝固現象を解明するとともに、高度な計測・機械制御技術を開発し、金属積層造形部品等における開発の効率化及び高品質の確保を目指す",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "quote": "自動車（部品） 3.4兆円 600億円 ターボ、シリンダーヘッド",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "• 高度な計測・機械制御により、高品質化・効率化を実現することで、積層造形技術を活用し",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "quote": "発電(火力全体) 24兆円 200億円 タービンブレード、ノズル",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "た金属部品の開発期間を1/5に短縮することにより、我が国における積層造形技術の普及",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "quote": "航空(エンジン) 5.7兆円(2020) 1100億円 タービンブレード、ノズル",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "それにより2030年度における本システムを搭載した金属3Dプリンタの国内素形",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "quote": "ロボット 1.9兆円 1000億円",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "データ連携やIoT、3Dプリンタ等を活用して、顧客の多様なニーズに対応する多品種少量生産等が可能とな",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "quote": "2030年造形部品市場規模合計 1.67兆円",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "出展：次世代製造法（積層造形プロセス）分野の技術戦略Ver2.1",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "quote": "2017年度～2018年度事業費合計： 22.7億円",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "主に3Dプリンタ・金属材料の開発を実施",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "quote": "2013年度～2018年度事業費合計： 91.2億円 （内、NEDO負担額 22.7億円）",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "◼ 2021年時点でのグローバル市場でのAM関連製品・サービス（装置、ソフトウェア、造形サービス等）の市場規模は約45億ドル",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "quote": "2030年 装置＋金属材料 8000億円",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "米国 America Makes、EU Horizon2020 等の関連プロジェクト調査を実施",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "quote": "・価格：5000 万円",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "◼ NEDOでは、2017年度から金属の積層造形技術関連プロジェクトを推進",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "quote": "25 年時点の既存欧米装置の10 倍、製品精",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "度が同 5 倍となる３Ｄプリンタ装置が求められ",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
    }
   ],
   "件数の推移": [
    {
-    "quote": "事例④ 健康長寿社会 ・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・ p.31",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "第5期科学技術基本計画（2016-2020） 超スマート社会（Society 5.0）実現のための12のシステム・課題 「新たなものづくりシステム」",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "事例⑧ 社会課題対応センサー ・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・ p.62",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "３．研究成果も活用し、新会社を通して、造形レシピや各種物性データ、シミュレーション等を提供",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "（参考） ナショプロ成果を社会実装するにあたってのポイントと対応策・・・・・・・・・・・・・ p.78",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "デポジション用複層対応5軸CAMソフト、熱変形シミュレータ、材料・造形条件・品質データベースを",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "（※） 1994年に設立されたUDC社は、今ではOLEDのグローバルリーダーに成長",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "２．実証件数",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "2012年に富士フイルム株式会社、2016年にBASF社から特許権を取得して、2020年2",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "・目標１０件に対して１９件の検証を実施",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "2019年には、台湾WiseChip社がKyuluxのHyperfluorescence™を用いたディスプレイを発表",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "＜基調講演・招待講演（全１２件）の例＞",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "1．意義・アウトカム（社会実装）達成までの道筋",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "quote": "・2019年9月5日 第５回シンポジウム@パシフィコ横浜アネックスホール 共催：ＮＥＤＯ、モノづくり日本会議 実行委員会（日刊工業新聞社）",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "＜評価項目１＞意義・アウトカム（社会実装）達成までの道筋",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "quote": "2019年4月 3日 日本産業技術大賞 審査員特別賞（日刊工業新聞社）",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "1. 意義・アウトカム（社会実装）までの道筋 ※ 本事業の位置づけ・意義（終了時評価においては評価対象外）",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "1. 意義・アウトカム（社会実装）までの道筋 (1)アウトカム達成までの道筋",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "1. 意義・アウトカム（社会実装）までの道筋 (2) 知的財産・標準化戦略",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "3Dプリンタを用いて造形条件等の最適化をするために必要な期間を母数とした開発",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "【５】社会実装する主体がどこになるのか明確で",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "トビジットを3件実施",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    }
   ],
   "場面・目的": [
    {
-    "quote": "Spiber等と、「デュアルユーズを含めた製品化試作・評価」を行う用途開発に興味を示した",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "・ 組合員ユーザーの試作部品を作成し、製品特性と再現性の評価",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "• 構造タンパク質繊維を用いた紡績糸及びテキスタイルを開発し、アパレル最終製品の試作品",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "要素技術研究機 一次試作機 二次試作機 製品",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "かいタッチセンサーシステムを試作、これがNature誌に掲載され、注目を集めた",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "(試作機5万cc/h) (試作機10万cc/h)",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "試作し、この技術のフレキシブルエレクトロニクスへの有用性を明らかにすることが",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "(量産試作機10万cc/h)",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "方式を導入、スタートアップ企業のサービスや製品、試作品のデモンストレーションによるパフォーマンス",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "海外製３Ｄプリンタ AM試作",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "上等、日本社会の諸課題に対する有効なアプローチとして、人間の代替、または、人間以上の能",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "当該研究開発に係る試作品、サービス等の社会的利用（顧",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "（※）本プロジェクトでは、当該研究開発に係る技術を活用した試作品・サービス等の関連事業者 により実証・利用が開始されることを実用化、",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "工業技術総合センター内に開設された「高度モノづくり試作開発センター」に設置され、三菱重工工作機械",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "局所クリーン化された超小型半導体製造システムを用いてデバイスを実際に試作することで、そのシステ",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "①2017年5月 試作機ZK-T2010 発表",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "試作機を含めミニマル装置を105台製作",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "図3.モノづくり事例 （左からCADモデル、造形まま、加工後）図2.試作機ZK-T2010とサンプル",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Wafer Level Package）の試作サービスを開始している",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• 開発した製造装置のみを使用したフルミニマルプロセスでCMOSを試作、正常動作を実現",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "レーザービーム式及び電子ビーム式の積層造形機により、造形サンプルの試作",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ソフトウェアを試作し、欠陥予測システムの",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "サイトビジット(東北大) 電子ビーム 2019/10月 • 進捗報告、確認、今後の予定等確認• 要素技術研究機、日本電子2次試作機確認",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "１．汎用型モニタリング装置の試作",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    }
   ],
-  "期間・審査": [
+  "素材の内訳": [
    {
-    "quote": "事業期間：2022年度～2031年度",
-    "url": "https://www.nedo.go.jp/news/press/AA5_101845.html",
+    "quote": "少量多品種で高付加価値の製品・部品の製造に適した 三次元積層造形技術や金属",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "国プロが終わると資金が途絶えますが、国プロで生まれた成果に関する特許出願の審査請",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "・Fraunhofer研究所、Paderborn大学 拠点で金属3D技術開発",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "あるため、将来スタートアップに特許を移管することを想定し、FIRSTの期間中に開発された特許は大学",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "本事業：金属・砂型の３D造形技術、 SIP：スーパーエンプラ、ゲル、ラバー、セラミックスの３D造形",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "ェクト期間中の有機デバイスの開発動向を見据え、 人体の外側から生体情報をモニターする「ウェアラブ",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "・装置、金属粉末製造、制御ソフトウェア等、技術を持つ企業が連携し、一体的に開発",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "しかし、プロジェクト期間中に、ウェアラブルデバイスに必要な小型バッテリーやデータ解析",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "樹脂を含む３Dプリンタ全体 金属３Dプリンター",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "を捉え、当初の想定を早めてプロジェクト期間中の2015年にXenoma社を設立しました",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "2021年 装置＋金属材料で 8000億円",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "その後もプロジェクト期間中に、世界最軽量、世界最薄の柔らかい有機ＬＥＤ、",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "台数シェア50%として 装置＋金属材料で 8000億円",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "当初は9年というプロジェクト期間を長く感じましたが実際にスタートするとあっという間",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "ニッケル合金、 チタン合金、",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "審査により、AI 技術の社会実装の実現可能性を多角的に評価し、採択が行われた",
-    "url": "https://www.meti.go.jp/policy/economy/gijutsu_kakushin/innovation_policy/IP_Strategy_Case_Studies.pdf",
+    "quote": "アルミ合金、銅、",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "で、積層造形部品の開発期間が1/5に短縮されることを目指す",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "quote": "2030年 装置＋金属材料 8000億円",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "期間：2019～2023年度（5年間）",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "quote": "三次元積層造形技術の適用が広がることにより、金属加工ものづくり工程が短縮され、",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "た金属部品の開発期間を1/5に短縮することにより、我が国における積層造形技術の普及",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "quote": "鉄鋼業、金属製品製造業、輸送用機械器具製造業でのエネルギー消費量よりMETIにて試算",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "知財基本方針：「本プロジェクト（委託研究）の範囲内及びプロジェクトの期間内で得られた知的財産（職務発明）は、技術研究組合",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "quote": "①基盤技術の研究開発（委託） ・ 金属粉体の溶解・凝固プロセス解明",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "積層造形部品の開発期間を1/5に",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
+    "quote": "・ 耐熱積層鋳型による高融点金属鋳造への対応",
+    "url": "https://www.nedo.go.jp/content/100902508.pdf",
     "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "3Dプリンタを用いて造形条件等の最適化をするために必要な期間を母数とした開発",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "期間を1/5（1-2週間）に短縮する",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "開発期間を1/5",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "いても開発期間を1/5に短縮できる見込み",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• 積層造形部品の開発期間を1/5に短縮",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• 採択審査委員会（２０１９年５月１８日）",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• 採択審査項目；NEDOの標準的採択審査項目を基に、各項目の重要度に応じた重み付け係数（重要度に応じて",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "• 採択条件；採択審査委員会での、採択条件は特になし",
-    "url": "https://www.nedo.go.jp/content/100982091.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-01"
    }
   ]
  },
- "runs": 1,
+ "runs": 2,
  "first_researched_at": "2026-11-06T16:44:00.321308+00:00"
 }

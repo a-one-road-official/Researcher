@@ -1,0 +1,1538 @@
+{
+ "name": "CloudNC",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T05:33:14.747822+00:00",
+ "official_url": "https://www.cloudnc.com/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue (turnover)",
+    "value": "£3M $3.9M",
+    "url": "https://getlatka.com/companies/cloudnc.com",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "NVIDIA RTX または AMD FirePro™/Radeon Pro カード（4 GB 以上専用メモリ搭載）",
+    "url": "https://www.cloudnc.com/ja",
+    "pass": 1
+   },
+   {
+    "quote": "Precision manufacturing is fundamental to every aspect of modern life. In the modern world there is virtually nothing that can be made without precision parts. The manufacturing industry has been slow to modernise and adopt the innovations that are shaping our future.",
+    "url": "https://www.cloudnc.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "We hire visionary people to work collectively to solve the most complex problems in manufacturing - to rethink, invent, optimise and automate at every level.",
+    "url": "https://www.cloudnc.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "CloudNC can support you through every stage of production, from expert design for manufacture advice to prototyping, to high volume production.",
+    "url": "https://www.cloudnc.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Our tech team is developing cutting-edge machining science and AI to enable production efficiency and reliability never before seen in precision manufacturing.",
+    "url": "https://www.cloudnc.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "EROWA automated feeder systems streamline and de-risk production for superhuman turnaround times and consistency – whether it’s an order of 1 or 1000s. We have inbuilt quality and inspection processes, with full AS9100D traceability, to ensure your parts arrive perfectly, on time, and in full.",
+    "url": "https://www.cloudnc.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "CloudNC’s CNC turning capability produces precise parts from one-of-a-kind prototypes through to full-scale production.",
+    "url": "https://www.cloudnc.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "We consider a full suite of finishing options to ensure your products meet your requirements.",
+    "url": "https://www.cloudnc.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Post-processing can change a surface finish, improve longevity and reduce costs. We will work with you to identify the right solution to suit your needs, using our supply partners where required.",
+    "url": "https://www.cloudnc.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "At CloudNC we believe that quality is more than a process – it’s woven into our culture.",
+    "url": "https://www.cloudnc.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Our air-conditioned quality assurance department employs a complete range of measurement and gauging equipment from globally recognised suppliers including Hexagon, Mitutoyo, and Bowers and we have recently acquired an Absolute 85 Arm, which enables reverse engineering capabilities and also allows for laser scanning of profile surfaces and other details.",
+    "url": "https://www.cloudnc.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "We’re highly skilled and we use global and industry best practices. We work closely with our customers to achieve the highest standards they require.",
+    "url": "https://www.cloudnc.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "We can provide full inspection reports, material certificates, process and control capability studies, and project-specific quality planning APOP, PPAP, and PFMEA.",
+    "url": "https://www.cloudnc.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Trimos V5 digital and motorised height gauge full probing kits",
+    "url": "https://www.cloudnc.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Precision parts are a foundation of modern life, essential to everything from laptops to life-support machines, from sofas to satellites. We’re driving a revolution in this industry, developing autonomous software to power the next generation of precision factories.",
+    "url": "https://www.cloudnc.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Our field is incredibly complex. Every component is a unique combination of processes, tools, geometries, materials…..",
+    "url": "https://www.cloudnc.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Our team compromises of people that are naturally curious, thrive in problem solving, collaborate together to solve complex problems and most importantly believe in our mission.",
+    "url": "https://www.cloudnc.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We acknowledge that typically the technology industry has been under represented by minority groups, and we focus on shifting the bias, by hiring the best talent and ensure that everyone has a voice and can reach their full potential.",
+    "url": "https://www.cloudnc.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "The hardest problems can’t be solved with money alone – you need a great company, designed specifically to solve the challenge at hand.",
+    "url": "https://www.cloudnc.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Our values define our culture, guide decisions, and propel our mission to disrupt and reshape the future of manufacturing.",
+    "url": "https://www.cloudnc.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We take risks, fail fast, and prioritise simplicity.",
+    "url": "https://www.cloudnc.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We hire from the top 10%",
+    "url": "https://www.cloudnc.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We dig relentlessly into problems to determine the true pain, and solve for that.",
+    "url": "https://www.cloudnc.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We’re always looking for curious, collaborative and progressive people to be part of our mission. If you’d like to know more about working together, drop us an email:",
+    "url": "https://www.cloudnc.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Onboarding & Support Manager",
+    "url": "https://www.cloudnc.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Business Development Representative",
+    "url": "https://www.cloudnc.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "CAM Programmer EMEA (German & English Speaker)",
+    "url": "https://www.cloudnc.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "CloudNCアカデミー Tutorial Videos",
+    "url": "https://cloudncsupport.zendesk.com/hc/ja/articles/4844889029791-CloudNC%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6",
+    "pass": 3
+   },
+   {
+    "quote": "CloudNC raises $20M to automate manufacturing’s most pressing bottlenecks",
+    "url": "https://worker-fts.info/%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%81%AE%E8%A9%B0%E3%81%BE%E3%82%8A%E3%82%92ai%E3%81%A7%E8%A7%A3%E3%81%8F%EF%BC%9A%E8%8B%B1cloudnc%E3%81%8C%E7%B4%8430%E5%84%84%E5%86%86%E8%AA%BF%E9%81%94/",
+    "pass": 3
+   },
+   {
+    "quote": "CAM Assist Service v2.5.2 is now in Production This update installs automatic...",
+    "url": "https://cloudncsupport.zendesk.com/hc/ja",
+    "pass": 3
+   },
+   {
+    "quote": "CAM Assist Service v2.5.0 is now in Production This is an automatic update an...",
+    "url": "https://cloudncsupport.zendesk.com/hc/ja",
+    "pass": 3
+   },
+   {
+    "quote": "CloudNC’s CAM Assist solution helps manufacturers program CNC machines more quickly, addressing a major efficiency bottleneck.",
+    "url": "https://knoxsystems.com/case-studies/helping-u-s-machine-shops-become-more-efficient-with-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Of most CAM programs completed in minutes.",
+    "url": "https://knoxsystems.com/case-studies/helping-u-s-machine-shops-become-more-efficient-with-ai",
+    "pass": 3
+   },
+   {
+    "quote": "AI programs up to 80% of the part in minutes.",
+    "url": "https://knoxsystems.com/case-studies/helping-u-s-machine-shops-become-more-efficient-with-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Machinists refine, approve and stay in control.",
+    "url": "https://knoxsystems.com/case-studies/helping-u-s-machine-shops-become-more-efficient-with-ai",
+    "pass": 3
+   },
+   {
+    "quote": "With CloudNC, programming that took hours now takes minutes. Across 1,000+ machine shops in aerospace, defense, medical, and energy, CAM Assist delivers 5x efficiency gains and frees skilled machinists for higher-value work.",
+    "url": "https://knoxsystems.com/case-studies/helping-u-s-machine-shops-become-more-efficient-with-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Collaboration, Productivity & Learning",
+    "url": "https://knoxsystems.com/case-studies/helping-u-s-machine-shops-become-more-efficient-with-ai",
+    "pass": 3
+   },
+   {
+    "quote": "MBC builds AGORA, a neuro-symbolic multi-agent framework for high-consequence defense work. AGORA pairs neural language reasoning with a deterministic Prolog validation layer, so every output is source-grounded, auditable, and bounded by the controlling rules. A human holds the commit boundary on every consequential decision.",
+    "url": "https://knoxsystems.com/case-studies/helping-u-s-machine-shops-become-more-efficient-with-ai",
+    "pass": 3
+   },
+   {
+    "quote": "In just 62 days, Presage's FDA-cleared vital signs infrastructure became FedRAMP certified.",
+    "url": "https://knoxsystems.com/case-studies/helping-u-s-machine-shops-become-more-efficient-with-ai",
+    "pass": 3
+   },
+   {
+    "quote": "How Sweetspot partnered with Knox to pursue FedRAMP Moderate Authorization and bring its AI platform to federal customers, without slowing product delivery.",
+    "url": "https://knoxsystems.com/case-studies/helping-u-s-machine-shops-become-more-efficient-with-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Outcomes matter. We protect trillions and recover billions in profits, annually.",
+    "url": "https://knoxsystems.com/case-studies/helping-u-s-machine-shops-become-more-efficient-with-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Sequoia-backed Sierra builds AI-powered customer operations platforms that help organizations automate service interactions, improve responsiveness, and deliver better user experiences.",
+    "url": "https://knoxsystems.com/case-studies/helping-u-s-machine-shops-become-more-efficient-with-ai",
+    "pass": 3
+   },
+   {
+    "quote": "How a fortune 15 health insurer transformed customer identity recovery from a weeks-long process into a business recovery objectives measured in minutes.",
+    "url": "https://knoxsystems.com/case-studies/helping-u-s-machine-shops-become-more-efficient-with-ai",
+    "pass": 3
+   },
+   {
+    "quote": "How Procurement Sciences brought AI-powered acquisition intelligence to the federal ecosystem.",
+    "url": "https://knoxsystems.com/case-studies/helping-u-s-machine-shops-become-more-efficient-with-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Celonis helps organizations transform and continuously improve operations with Process Intelligence",
+    "url": "https://knoxsystems.com/case-studies/helping-u-s-machine-shops-become-more-efficient-with-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Tovuti is an AI-powered learning management system (LMS) for building, delivering, and managing online training at scale.",
+    "url": "https://knoxsystems.com/case-studies/helping-u-s-machine-shops-become-more-efficient-with-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Another company owns CloudNC. The date and price of the deal are not on record.",
+    "url": "https://getlatka.com/companies/cloudnc.com",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing and social media tools",
+    "url": "https://getlatka.com/companies/cloudnc.com",
+    "pass": 3
+   },
+   {
+    "quote": "公式の会社概要は「2006年（平成18）8月」、沿革は2007年の法人設立、PR TIMESの企業情報欄は「2007年08月」となっている",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "アルム／日本マイクロソフト TTMC Origin 発表（PR TIMES、2026年1月28日）：",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "https://prtimes.jp/main/html/rd/p/000000013.000071586.html",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "https://prtimes.jp/main/html/searchrlp/company_id/71586",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.siemens.com/global/en/products/software/nx.html",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.autodesk.com/products/fusion-360/",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "MMOPは、 Massively Multiplayer Online Production の略称",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "アルム 総額7.6億円 資金調達（PR TIMES、2024年5月20日）：",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "https://prtimes.jp/main/html/rd/p/000000009.000071586.html",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "https://news.microsoft.com/source/asia/features/apans-arum-turns-craftsmanship-into-scalable-ai-for-precision-manufacturing/?lang=ja",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "設立年は公式会社概要が2006年8月、沿革上の法人設立が2007年、PR TIMES企業情報欄が2007年8月と表記が分かれている",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "MSP ManufacturingCAM で航空宇宙生産を変革する方法",
+    "url": "https://www.cloudnc.com/ja/case-studies/how-msp-manufacturing-is-transforming-aerospace-production-with-cam-assist",
+    "pass": 1
+   },
+   {
+    "quote": "私たちのfactory、顧客が必要とするものは何でもサポートする、ビルド・トゥ・プリントの仕事を扱っています",
+    "url": "https://www.cloudnc.com/ja/case-studies/how-msp-manufacturing-is-transforming-aerospace-production-with-cam-assist",
+    "pass": 1
+   },
+   {
+    "quote": "間接費はfactory コストの約3分の2を占めるため、これは非常に重要なことです",
+    "url": "https://www.cloudnc.com/ja/case-studies/how-msp-manufacturing-is-transforming-aerospace-production-with-cam-assist",
+    "pass": 1
+   },
+   {
+    "quote": "ネバダ州リノに本社を置き、スイスやルーマニアなど世界各地で事業を展開、リノfactory 年間500万個以上の部品を製造している",
+    "url": "https://www.cloudnc.com/ja/case-studies/cloudnc-cam-assist-at-hamilton-company",
+    "pass": 1
+   },
+   {
+    "quote": "MSP ManufacturingCAM で航空宇宙生産を変革する方法",
+    "url": "https://www.cloudnc.com/ja/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "社のオーナーであり、インディアナ州ラポートに拠点を置き、航空宇宙、自動車、防衛、医療分野の部品factory 専門としている",
+    "url": "https://www.cloudnc.com/ja/case-studies/maki-precision-machining-applying-cam-assist",
+    "pass": 1
+   },
+   {
+    "quote": "CloudNC | Manufacturing",
+    "url": "https://www.cloudnc.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Cutting-edge manufacturing",
+    "url": "https://www.cloudnc.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Precision manufacturing is fundamental to every aspect of modern life. In the modern world there is virtually nothing that can be made without precision parts. The manufacturing industry has been slow to modernise and adopt the innovations that are shaping our future.",
+    "url": "https://www.cloudnc.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "We’re on a mission to automate manufacturing and create a clean and sustainable industrial revolution. We have built a factory of the future to make manufacturing more efficient, sustainable and faster than anything out there today.",
+    "url": "https://www.cloudnc.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "We hire visionary people to work collectively to solve the most complex problems in manufacturing - to rethink, invent, optimise and automate at every level.",
+    "url": "https://www.cloudnc.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Our tech team is developing cutting-edge machining science and AI to enable production efficiency and reliability never before seen in precision manufacturing.",
+    "url": "https://www.cloudnc.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "5 machines coming soon - see our full plant list",
+    "url": "https://www.cloudnc.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Coming soon - see full plant list",
+    "url": "https://www.cloudnc.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Join our team of committed, caring people to help deliver manufacturing autonomy and bring about the next industrial revolution",
+    "url": "https://www.cloudnc.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Precision parts are a foundation of modern life, essential to everything from laptops to life-support machines, from sofas to satellites. We’re driving a revolution in this industry, developing autonomous software to power the next generation of precision factories.",
+    "url": "https://www.cloudnc.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "The success of CloudNC is a result of diversity of thought. We recognise this comes from people truly belonging. We encourage different perspectives and skills to collaborate towards our mission - disrupting the manufacturing industry.",
+    "url": "https://www.cloudnc.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Our values define our culture, guide decisions, and propel our mission to disrupt and reshape the future of manufacturing.",
+    "url": "https://www.cloudnc.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Total Manufacturing Solutions",
+    "url": "https://www.cloudnc.com/ja/case-studies/total-manufacturing-solutions-cutting-programming-time-with-cam-assist",
+    "pass": 1
+   },
+   {
+    "quote": "CloudNC raises $20M to automate manufacturing’s most pressing bottlenecks",
+    "url": "https://worker-fts.info/%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%81%AE%E8%A9%B0%E3%81%BE%E3%82%8A%E3%82%92ai%E3%81%A7%E8%A7%A3%E3%81%8F%EF%BC%9A%E8%8B%B1cloudnc%E3%81%8C%E7%B4%8430%E5%84%84%E5%86%86%E8%AA%BF%E9%81%94/",
+    "pass": 3
+   },
+   {
+    "quote": "CloudNC’s CAM Assist solution helps manufacturers program CNC machines more quickly, addressing a major efficiency bottleneck.",
+    "url": "https://knoxsystems.com/case-studies/helping-u-s-machine-shops-become-more-efficient-with-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Knox's expert assistance meant we can bring the benefits of our AI to the entire U.S. manufacturing sector - including companies with the highest security requirements, like aerospace and defense.",
+    "url": "https://knoxsystems.com/case-studies/helping-u-s-machine-shops-become-more-efficient-with-ai",
+    "pass": 3
+   },
+   {
+    "quote": "To support U.S. factories making parts for sectors such as aerospace and defense, CloudNC needed to demonstrate that its solution can be used securely by companies with stringent requirements.",
+    "url": "https://knoxsystems.com/case-studies/helping-u-s-machine-shops-become-more-efficient-with-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Machinists refine, approve and stay in control.",
+    "url": "https://knoxsystems.com/case-studies/helping-u-s-machine-shops-become-more-efficient-with-ai",
+    "pass": 3
+   },
+   {
+    "quote": "With CloudNC, programming that took hours now takes minutes. Across 1,000+ machine shops in aerospace, defense, medical, and energy, CAM Assist delivers 5x efficiency gains and frees skilled machinists for higher-value work.",
+    "url": "https://knoxsystems.com/case-studies/helping-u-s-machine-shops-become-more-efficient-with-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Supply Chain & Manufacturing",
+    "url": "https://knoxsystems.com/case-studies/helping-u-s-machine-shops-become-more-efficient-with-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Computer-Aided Manufacturing (CAM) Software",
+    "url": "https://getlatka.com/companies/cloudnc.com",
+    "pass": 3
+   },
+   {
+    "quote": "CloudNC is a Computer-Aided Manufacturing (CAM) Software company based in London, founded in 2015.",
+    "url": "https://getlatka.com/companies/cloudnc.com",
+    "pass": 3
+   },
+   {
+    "quote": "Browse Computer-Aided Manufacturing (CAM) Software",
+    "url": "https://getlatka.com/companies/cloudnc.com",
+    "pass": 3
+   },
+   {
+    "quote": "All Computer-Aided Manufacturing (CAM) Software companies, ranked",
+    "url": "https://getlatka.com/companies/cloudnc.com",
+    "pass": 3
+   },
+   {
+    "quote": "ARUMCODE、ARUM Factory365、TTMC Brain、TTMC、TTMC Origin",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "ARUM Factory365：",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "https://arumcode.com/arumfactory365/",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "同社はクラウド型サービス「ARUM Factory365」も展開している",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "なおARUM Factory365のセキュリティ基盤にもMicrosoft Azureが使われている",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens NX Manufacturing：",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "2025年9月10日、アルムは田中精密工業と、AM（Additive Manufacturing）＋TTMCの新型機開発を視野に入れた協力合意を発表した",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "【1．ARUMCODE1 / ARUM Factory365は2026年6月まで継続更新】",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "アルム公式サイトでは、2026年2月、3月、4月、6月とARUMCODE1 / ARUM Factory365の機能更新が公開されている",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "アルム ARUMCODE1 / ARUM Factory365 更新情報：",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "TTMC OriginのKAYAはAzure上の各種AIサービスと連携し、ARUM Factory365のセキュリティ基盤にもAzureが使われている",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "ARUM Factory365（料金プラン・対応マシン・対応材質）：",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "https://news.microsoft.com/source/asia/features/apans-arum-turns-craftsmanship-into-scalable-ai-for-precision-manufacturing/?lang=ja",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "ARUM Factory365は月額19,800円のスタンダードと39,800円のプレミアムの2プラン制で、データ使用料とライブラリ利用料の従量課金が別途かかる",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "CloudNC CAMアシスト レビューと導入事例",
+    "url": "https://www.cloudnc.com/ja/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "深セン・テル精密製造株式会社：中国におけるCAM の加速",
+    "url": "https://www.cloudnc.com/ja/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "深セン・テル精密製造株式会社：中国におけるCAM の加速",
+    "url": "https://www.cloudnc.com/ja/case-studies/shenzhen-ter-precision-manufacturing-co-accelerating-cam-programming-in-china",
+    "pass": 1
+   },
+   {
+    "quote": "深セン・ター精密製造株式会社の総経理である賈宇氏は、同社が既存のCAM を活用し、CAM を加速させ、中国のロボット産業およびエネルギー分野の顧客ニーズに迅速に対応する方法を共有した",
+    "url": "https://www.cloudnc.com/ja/case-studies/shenzhen-ter-precision-manufacturing-co-accelerating-cam-programming-in-china",
+    "pass": 1
+   },
+   {
+    "quote": "2025年4月CAM 中国での販売が開始され、私たちは直ちに中国の正規販売代理店に連絡を取り、入手しました",
+    "url": "https://www.cloudnc.com/ja/case-studies/shenzhen-ter-precision-manufacturing-co-accelerating-cam-programming-in-china",
+    "pass": 1
+   },
+   {
+    "quote": "CloudNCについて – CloudNC Japan",
+    "url": "https://cloudncsupport.zendesk.com/hc/ja/articles/4844889029791-CloudNC%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6",
+    "pass": 3
+   },
+   {
+    "quote": "製造業の“詰まり”をAIで解く：英CloudNCが約30億円調達、日本の町工場にも迫る自動化の波 – FTS/CREATORS",
+    "url": "https://worker-fts.info/%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%81%AE%E8%A9%B0%E3%81%BE%E3%82%8A%E3%82%92ai%E3%81%A7%E8%A7%A3%E3%81%8F%EF%BC%9A%E8%8B%B1cloudnc%E3%81%8C%E7%B4%8430%E5%84%84%E5%86%86%E8%AA%BF%E9%81%94/",
+    "pass": 3
+   },
+   {
+    "quote": "製造業の“詰まり”をAIで解く：英CloudNCが約30億円調達、日本の町工場にも迫る自動化の波",
+    "url": "https://worker-fts.info/%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%81%AE%E8%A9%B0%E3%81%BE%E3%82%8A%E3%82%92ai%E3%81%A7%E8%A7%A3%E3%81%8F%EF%BC%9A%E8%8B%B1cloudnc%E3%81%8C%E7%B4%8430%E5%84%84%E5%86%86%E8%AA%BF%E9%81%94/",
+    "pass": 3
+   },
+   {
+    "quote": "今回のニュースは、日本の製造業にとっても無関係ではありません",
+    "url": "https://worker-fts.info/%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%81%AE%E8%A9%B0%E3%81%BE%E3%82%8A%E3%82%92ai%E3%81%A7%E8%A7%A3%E3%81%8F%EF%BC%9A%E8%8B%B1cloudnc%E3%81%8C%E7%B4%8430%E5%84%84%E5%86%86%E8%AA%BF%E9%81%94/",
+    "pass": 3
+   },
+   {
+    "quote": "ところが欧米でも日本でも、熟練工の高齢化と人材不足は深刻です",
+    "url": "https://worker-fts.info/%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%81%AE%E8%A9%B0%E3%81%BE%E3%82%8A%E3%82%92ai%E3%81%A7%E8%A7%A3%E3%81%8F%EF%BC%9A%E8%8B%B1cloudnc%E3%81%8C%E7%B4%8430%E5%84%84%E5%86%86%E8%AA%BF%E9%81%94/",
+    "pass": 3
+   },
+   {
+    "quote": "今回の2,000万ドル、日本円でおよそ30億円規模の追加調達は、CloudNCがすでに一定の評価を得ていることを示しています",
+    "url": "https://worker-fts.info/%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%81%AE%E8%A9%B0%E3%81%BE%E3%82%8A%E3%82%92ai%E3%81%A7%E8%A7%A3%E3%81%8F%EF%BC%9A%E8%8B%B1cloudnc%E3%81%8C%E7%B4%8430%E5%84%84%E5%86%86%E8%AA%BF%E9%81%94/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の製造業にとっての意味：町工場こそ恩恵を受ける可能性",
+    "url": "https://worker-fts.info/%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%81%AE%E8%A9%B0%E3%81%BE%E3%82%8A%E3%82%92ai%E3%81%A7%E8%A7%A3%E3%81%8F%EF%BC%9A%E8%8B%B1cloudnc%E3%81%8C%E7%B4%8430%E5%84%84%E5%86%86%E8%AA%BF%E9%81%94/",
+    "pass": 3
+   },
+   {
+    "quote": "日本には高い加工技術を持つ中小製造業が数多く存在します",
+    "url": "https://worker-fts.info/%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%81%AE%E8%A9%B0%E3%81%BE%E3%82%8A%E3%82%92ai%E3%81%A7%E8%A7%A3%E3%81%8F%EF%BC%9A%E8%8B%B1cloudnc%E3%81%8C%E7%B4%8430%E5%84%84%E5%86%86%E8%AA%BF%E9%81%94/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の現場では、機械ごとの癖、材料ごとの違い、取引先ごとの要求仕様など、標準化しにくい知識が多く存在します",
+    "url": "https://worker-fts.info/%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%81%AE%E8%A9%B0%E3%81%BE%E3%82%8A%E3%82%92ai%E3%81%A7%E8%A7%A3%E3%81%8F%EF%BC%9A%E8%8B%B1cloudnc%E3%81%8C%E7%B4%8430%E5%84%84%E5%86%86%E8%AA%BF%E9%81%94/",
+    "pass": 3
+   },
+   {
+    "quote": "CloudNCのような企業の動きは、日本企業にとっても「製造ノウハウをどのようにデジタル資産化するか」を考えるきっかけになります",
+    "url": "https://worker-fts.info/%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%81%AE%E8%A9%B0%E3%81%BE%E3%82%8A%E3%82%92ai%E3%81%A7%E8%A7%A3%E3%81%8F%EF%BC%9A%E8%8B%B1cloudnc%E3%81%8C%E7%B4%8430%E5%84%84%E5%86%86%E8%AA%BF%E9%81%94/",
+    "pass": 3
+   },
+   {
+    "quote": "これまで日本で語られてきた製造DXは、受発注管理、在庫管理、生産計画、設備稼働の見える化など、管理領域が中心でした",
+    "url": "https://worker-fts.info/%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%81%AE%E8%A9%B0%E3%81%BE%E3%82%8A%E3%82%92ai%E3%81%A7%E8%A7%A3%E3%81%8F%EF%BC%9A%E8%8B%B1cloudnc%E3%81%8C%E7%B4%8430%E5%84%84%E5%86%86%E8%AA%BF%E9%81%94/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の製造業も、熟練技術を守るだけでなく、それをソフトウェア化し、次世代へ継承する段階に入っています",
+    "url": "https://worker-fts.info/%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%81%AE%E8%A9%B0%E3%81%BE%E3%82%8A%E3%82%92ai%E3%81%A7%E8%A7%A3%E3%81%8F%EF%BC%9A%E8%8B%B1cloudnc%E3%81%8C%E7%B4%8430%E5%84%84%E5%86%86%E8%AA%BF%E9%81%94/",
+    "pass": 3
+   },
+   {
+    "quote": "今後、日本国内でも同様の製造AI、CAM自動化、加工見積もり自動化ツールへの関心は高まるでしょう",
+    "url": "https://worker-fts.info/%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%81%AE%E8%A9%B0%E3%81%BE%E3%82%8A%E3%82%92ai%E3%81%A7%E8%A7%A3%E3%81%8F%EF%BC%9A%E8%8B%B1cloudnc%E3%81%8C%E7%B4%8430%E5%84%84%E5%86%86%E8%AA%BF%E9%81%94/",
+    "pass": 3
+   },
+   {
+    "quote": "海外スタートアップの動向を追うことは、日本の現場が次に備えるべき技術トレンドを知るうえで重要です",
+    "url": "https://worker-fts.info/%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%81%AE%E8%A9%B0%E3%81%BE%E3%82%8A%E3%82%92ai%E3%81%A7%E8%A7%A3%E3%81%8F%EF%BC%9A%E8%8B%B1cloudnc%E3%81%8C%E7%B4%8430%E5%84%84%E5%86%86%E8%AA%BF%E9%81%94/",
+    "pass": 3
+   },
+   {
+    "quote": "職人1時間→AI1分、工作機械を「自律製造ノード」に変える日本発フィジカルAI",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "石川県金沢市のアルム株式会社が挑んでいるのは、まさにそこにある",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "本稿では、アルムの成り立ちから技術、競争力、事業モデル、競合、そして日本製造業にとっての意味まで詳しく整理する",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "日本が勝ちやすいPhysical AIという可能性",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "アルム株式会社は、石川県金沢市に本社を置く製造AI・製造自動化企業である",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "自動車・半導体関連の生産ライン自動化を手がけ、2017年に金沢市戸水へ本社を移転すると同時に、現在の「アルム株式会社」へ社名変更した",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "アルムはそうした現場に深く入り込むことで、「日本の町工場がなぜ強いのか」を理解していった",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "同社は2026年7月1日付でMMOP株式会社へ社名変更している",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "Microsoftの導入事例によれば、従来のCAMによるNCプログラミングには合計177の工程がある",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "対して日本の製造業は、ほとんどの企業が1人当たり3,000万円ほど",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "ジーネット、東京センチュリー、DG Daiwa Ventures、新生企業投資、ケイエスピー、ほくほくキャピタル、みずほキャピタルらが参加した",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "アルム／日本マイクロソフト TTMC Origin 発表（PR TIMES、2026年1月28日）：",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "Microsoftの導入事例では、基盤となるAzure AIが「100を超える言語に対応」と表現されている",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "例えば、 日本人 → 日本語 中国人 → 中国語 ベトナム人 → ベトナム語 インド人 → 英語・ヒンディー語 でAIに指示しても、最終的には同じ機械制御命令へ変換できる",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "TTMC Originでは、日本マイクロソフトとの協力も重要である",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "EROWA automated feeder systems streamline and de-risk production for superhuman turnaround times and consistency – whether it’s an order of 1 or 1000s. We have inbuilt quality and inspection processes, with full AS9100D traceability, to ensure your parts arrive perfectly, on time, and in full.",
+    "url": "https://www.cloudnc.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Our air-conditioned quality assurance department employs a complete range of measurement and gauging equipment from globally recognised suppliers including Hexagon, Mitutoyo, and Bowers and we have recently acquired an Absolute 85 Arm, which enables reverse engineering capabilities and also allows for laser scanning of profile surfaces and other details.",
+    "url": "https://www.cloudnc.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "We believe the way to do this is to assemble teams of smart, kind, committed people around a mission of consequence, and to remove all barriers to getting great work done.",
+    "url": "https://www.cloudnc.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We’re always looking for curious, collaborative and progressive people to be part of our mission. If you’d like to know more about working together, drop us an email:",
+    "url": "https://www.cloudnc.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "AnthropicがIPOへ前進か──「Claude」企業の...",
+    "url": "https://worker-fts.info/%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%81%AE%E8%A9%B0%E3%81%BE%E3%82%8A%E3%82%92ai%E3%81%A7%E8%A7%A3%E3%81%8F%EF%BC%9A%E8%8B%B1cloudnc%E3%81%8C%E7%B4%8430%E5%84%84%E5%86%86%E8%AA%BF%E9%81%94/",
+    "pass": 3
+   },
+   {
+    "quote": "米TechCrunchは、生成AI企業AnthropicがIPO（新規株式公開）計画を進める見通しだと報じました",
+    "url": "https://worker-fts.info/%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%81%AE%E8%A9%B0%E3%81%BE%E3%82%8A%E3%82%92ai%E3%81%A7%E8%A7%A3%E3%81%8F%EF%BC%9A%E8%8B%B1cloudnc%E3%81%8C%E7%B4%8430%E5%84%84%E5%86%86%E8%AA%BF%E9%81%94/",
+    "pass": 3
+   },
+   {
+    "quote": "How LeapXpert delivers governed, compliant communications across the modern messaging channels federal employees actually use.",
+    "url": "https://knoxsystems.com/case-studies/helping-u-s-machine-shops-become-more-efficient-with-ai",
+    "pass": 3
+   },
+   {
+    "quote": "How Procurement Sciences brought AI-powered acquisition intelligence to the federal ecosystem.",
+    "url": "https://knoxsystems.com/case-studies/helping-u-s-machine-shops-become-more-efficient-with-ai",
+    "pass": 3
+   },
+   {
+    "quote": "CloudNC Revenue 2025: $3.9M",
+    "url": "https://getlatka.com/companies/cloudnc.com",
+    "pass": 3
+   },
+   {
+    "quote": "revenue & acquisition",
+    "url": "https://getlatka.com/companies/cloudnc.com",
+    "pass": 3
+   },
+   {
+    "quote": "CloudNC was acquired.",
+    "url": "https://getlatka.com/companies/cloudnc.com",
+    "pass": 3
+   },
+   {
+    "quote": "CloudNC's annual revenue was $3.9M in December 2025, its last figure before its buyer bought it (UK Companies House; converted from pounds).",
+    "url": "https://getlatka.com/companies/cloudnc.com",
+    "pass": 3
+   },
+   {
+    "quote": "All 4 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/cloudnc.com",
+    "pass": 3
+   },
+   {
+    "quote": "Filed revenue, fiscal year ending Dec 2025: $3.9M (source:",
+    "url": "https://getlatka.com/companies/cloudnc.com",
+    "pass": 3
+   },
+   {
+    "quote": "). CloudNC's group accounts for that year report revenue of £3M, up 26% from £2.4M the year before; they were filed in May 2026.",
+    "url": "https://getlatka.com/companies/cloudnc.com",
+    "pass": 3
+   },
+   {
+    "quote": "CloudNC CEO, founders & employees",
+    "url": "https://getlatka.com/companies/cloudnc.com",
+    "pass": 3
+   },
+   {
+    "quote": "Theo Saville founded CloudNC in 2015 and led it as CEO. CloudNC had 136 employees (December 2023, Growjo estimate).",
+    "url": "https://getlatka.com/companies/cloudnc.com",
+    "pass": 3
+   },
+   {
+    "quote": "What was CloudNC's revenue?",
+    "url": "https://getlatka.com/companies/cloudnc.com",
+    "pass": 3
+   },
+   {
+    "quote": "Before it was acquired, CloudNC's annual revenue was",
+    "url": "https://getlatka.com/companies/cloudnc.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does CloudNC have?",
+    "url": "https://getlatka.com/companies/cloudnc.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/cloudnc.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/cloudnc.com",
+    "pass": 3
+   },
+   {
+    "quote": "2015年、アルムは秋田県の精密加工会社オーエスイーへ出資し、子会社化した",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "現在はアルムの100%子会社で、秋田市飯島に拠点を置く超精密部品加工会社だ",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "子会社名と構想名が同じ綴りなので、文脈で読み分ける必要がある",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "この子会社が抱えていた生産の実態が、そのまま製造AIの必要性を裏づけている",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "上場については、海外展開を見据えた人材確保を目的に2031年ごろを目指しているという",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "なお上場については2031年ごろを目標としている",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "MMOPは部品調達プラットフォーム構想の名称であると同時に、2026年7月1日に社名変更した子会社の社名でもある",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "To contact us, please fill out the form below,",
+    "url": "https://www.cloudnc.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "We’re always looking for curious, collaborative and progressive people to be part of our mission. If you’d like to know more about working together, drop us an email:",
+    "url": "https://www.cloudnc.com/careers",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "CloudNCのCAM Assist - AI CAMプログラミング — CloudNC ファクトリーで開発、実証済み 部品の製造方法を知らなければ、AI 構築することはできません。 CAM Assist 、当社の工場において航空宇宙、宇宙、石油・ガス、原子力、自動車、防衛など、多岐にわたる分野の部品を毎日製造するためにAssist 。",
+    "url": "https://www.cloudnc.com/ja",
+    "pass": 3
+   },
+   {
+    "quote": "CloudNC CAMアシスト レビューと導入事例 — CAMアシスト ケーススタディ CloudNCのCAM Assist AIに関する最新のレビューを読む",
+    "url": "https://www.cloudnc.com/ja/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "CloudNCについて – CloudNC Japan — CloudNCは、CAMプログラミングを加速し、工場の生産性を最大化し、技術者がもっと多くを提供できるよう支援するAIで、グローバルな製造業を変革しています。私たちのコア製品であるCAM Assistは、加工戦略からツールパス生成まで、プロセスの最も時間がかかる反復作業に取り組むことで、CNC ...",
+    "url": "https://cloudncsupport.zendesk.com/hc/ja/articles/4844889029791-CloudNCについて",
+    "pass": 3
+   },
+   {
+    "quote": "製造業の“詰まり”をAIで解く：英CloudNCが約30億円調達、日本の町工場... — Sep 9, 2026 · 資金調達額が示す、製造AIへの期待 今回の2,000万ドル、日本円でおよそ30億円規模の追加調達は、CloudNCがすでに一定の評価を得ていることを示しています。累計調達額は1億2,800万ドルに達しており、製造業向けソフトウェアが投資対象として本格化していることも読み取れます。",
+    "url": "https://worker-fts.info/製造業の詰まりをaiで解く：英cloudncが約30億円調達/",
+    "pass": 3
+   },
+   {
+    "quote": "はじめに – CloudNC Japan — SolidCAMでCAM Assistにアクセスする方法 GibbsCAM用CAM Assistのインストール方法 MyMastercam 認証 for CAM Assist 共有サーバー上にMastercam用のCAM Assistをインストールする方法 サーバーの共有フォルダにMastercam用のCAM Assistをインストールする方法 Siemens NX用のCAM Assistのインストール方法は？ Autodesk Fusion（macOS ...",
+    "url": "https://cloudncsupport.zendesk.com/hc/ja/categories/5081111323679-はじめに",
+    "pass": 3
+   },
+   {
+    "quote": "CloudNC — We are building the world's most intelligent CNC factory, powered by groundbreaking AI.",
+    "url": "https://frontend.cloudnc.com/",
+    "pass": 3
+   },
+   {
+    "quote": "CloudNC ｜クラCloudNC — CloudNCについて CloudNCは 、「AI 」を通じて世界の製造業に変革をもたらしています。このソリューションは、CAM のプログラミングを加速させ、工場の生産量を最大化し、工作機械オペレーターがより多くの成果を上げられるよう支援します。当社のソリューションは、加工戦略の策定から ...",
+    "url": "https://www.cloudnc.com/ja/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "CloudNC Japan — CloudNC Academy Welcome to the home of our tutorials, courses and documentation to accelerate your learning and understanding of CAM Assist!",
+    "url": "https://cloudncsupport.zendesk.com/hc/ja",
+    "pass": 3
+   },
+   {
+    "quote": "CloudNCのCAM Assist - AI CAMプログラミング — CAM Assist は、お使いのCAMソフトウェアと連携し、AIを使用して加工戦略とツールパスを生成します。サイクルタイムを見積もり、部品のプログラミングを高速化します。",
+    "url": "https://www.cloudnc.com/ja",
+    "pass": 3
+   },
+   {
+    "quote": "CloudNC CAM Assist Reviews & Case Studies — Auxilium Manufacturing: shooting for the stars with CAM Assist Auxilium Manufacturing",
+    "url": "https://www.cloudnc.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "CloudNC | Customer Stories | Knox Systems — CloudNC is transforming global manufacturing with AI that accelerates CAM (Computer-Aided Manufacturing) programming, maximizes factory output, and empowers machinists to deliver more. Its CAM Assist solution speeds up CNC (Computer Numerical Control) machining by tackling the most time-consuming and repetitive parts of the process, while keeping humans ",
+    "url": "https://knoxsystems.com/case-studies/helping-u-s-machine-shops-become-more-efficient-with-ai",
+    "pass": 3
+   },
+   {
+    "quote": "How MSP Manufacturing is transforming aerospace ... - CloudNC — Johnny Goode is the president of MSP Manufacturing, a manufacturer based in Bloomington, IN, that primarily serves the commercial aerospace and defense aerospace markets. He sat down with us to share how the business is applying CAM Assist in its operations.",
+    "url": "https://www.cloudnc.com/case-studies/how-msp-manufacturing-is-transforming-aerospace-production-with-cam-assist",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: CloudNC achieves faster CNC programming and 5x ... — CloudNC speeds CNC programming by 5x with Knox CloudNC, a UK-based AI company transforming manufacturing, faced the challenge of securely offering its CAM Assist solution to U.S. machine shops serving the aerospace and defense sectors with stringent security requirements. To unlock this market, they partnered with the vendor Knox to ",
+    "url": "https://www.casestudies.com/company/knoxsystems/case-study/cloudnc-speeds-cnc-programming-by-5x-with-knox",
+    "pass": 3
+   },
+   {
+    "quote": "Engineering efficiency with automated ML – Quix Case Studies — CloudNC, a London-based manufacturing-technology company named by the World Economic Forum as one of 2021's 100 most promising technology pioneers, set out to make manufacturing 10x more efficient, sustainable and fast — powered by high-frequency time-series data.",
+    "url": "https://quix.io/case-studies/cloudnc/",
+    "pass": 3
+   },
+   {
+    "quote": "CloudNC 2026 Company Profile: Valuation, Funding & Investors ...CloudNC – Growth Analysis & Alternative Companies – 2026CloudNC - 2026 Company Profile, Team, Funding, Competitors ...CloudNC Revenue 2025: $3.9M - getlatka.comCloudNC - Overview, News & Similar companies | ZoomInfo.comCloudNC - Products, Competitors, Financials, Employees ...CloudNC revenue, results and funding - alion.io — Informati",
+    "url": "https://pitchbook.com/profiles/company/155189-98",
+    "pass": 3
+   },
+   {
+    "quote": "CloudNC – Growth Analysis & Alternative Companies – 2026 — About This Data Revenue, valuation, and funding figures for CloudNC are estimates based on publicly available information, industry analysis, regulatory filings, company-provided profile updates, and proprietary data aggregation methods. Employee counts are derived from professional networks and company disclosures. Data Accuracy: While we",
+    "url": "https://compworth.com/company/cloudnc",
+    "pass": 3
+   },
+   {
+    "quote": "CloudNC - 2026 Company Profile, Team, Funding, Competitors ...CloudNC Revenue 2025: $3.9M - getlatka.comCloudNC - Overview, News & Similar companies | ZoomInfo.comCloudNC - Products, Competitors, Financials, Employees ...CloudNC revenue, results and funding - alion.io — Mar 14, 2026 · CloudNC is a series B company based in London (United Kingdom), founded in 2015 by Theo Saville and Chris Emery. I",
+    "url": "https://tracxn.com/d/companies/cloudnc/__P7pB3p7dAcJSVre3T84JsxNBUUQjmJcnkeTWo-2GpD0",
+    "pass": 3
+   },
+   {
+    "quote": "CloudNC Revenue 2025: $3.9M - getlatka.com — Nov 20, 2026 · CloudNC 2025 revenue: $3.9M. 136 employees. Industry: Computer-Aided Manufacturing (CAM) Software. Founded 2015. HQ: United Kingdom. Updated Nov 20, 2026.",
+    "url": "https://getlatka.com/companies/cloudnc.com",
+    "pass": 3
+   },
+   {
+    "quote": "CloudNC - Overview, News & Similar companies | ZoomInfo.com — View CloudNC (www.cloudnc.com) location in Greater London, United Kingdom , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/cloudnc-ltd/470628622",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "BigID helps agencies discover, classify, and govern sensitive data with accuracy at scale.",
+    "url": "https://knoxsystems.com/case-studies/helping-u-s-machine-shops-become-more-efficient-with-ai",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "なぜ3.3億円でも売れるのか――町工場発「製造AI」アルムの正体 Aug 29, 2026 · CloudNC、Siemens、Autodeskなど世界競合との違い MMOP――製造業版AWSを目指す構想 PAIが仕事を世界中の工場へ割り振る未来 経済安全保障との接点 神戸製鋼所とARUMCODE4――素材メーカーとの共同開発 金属3Dプリンター＋TTMCという次の展開",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "なぜ3.3億円でも売れるのか――町工場発「製造AI」アルムの正体｜香川友志",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "なぜ3.3億円でも売れるのか――町工場発「製造AI」アルムの正体",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "職人1時間→AI1分、工作機械を「自律製造ノード」に変える日本発フィジカルAI",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "AIが文章を書く時代の次に来るのは、AIが「物を作る」時代だ。 石川県金沢市のアルム株式会社が挑んでいるのは、まさにそこにある。 3D CADデータを読み、加工方法を考え、工具を選び、加工条件を決め、NCプログラムを生成し、さらに材料の段取りから加工、洗浄まで自動化する。 熟練工が約1時間かけていた加工準備を、AIが約1分で処理する。",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "しかも同社が目指しているのは、単なる「AI搭載工作機械」ではない。 全国、そして将来的には世界中の工作機械をネットワークでつなぎ、AIが最適な工場へ仕事を割り振る「製造業版クラウド」の構築だ。 3.3億円級の設備であっても導入が進むのはなぜなのか。 TTMC、TTMC Brain、ARUMCODE、TTMC Origin、AIキャラクター「KAYA」、そしてMMOPとは何なのか。",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "本稿では、アルムの成り立ちから技術、競争力、事業モデル、競合、そして日本製造業にとっての意味まで詳しく整理する。",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "1人当たり売上3億円を目標――38人で73億円を見込む経営",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   },
+   {
+    "quote": "TTMC Origin――約3,000万円の普及型戦略",
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "CloudNC (@TeamCloudNC) / X CloudNC is transforming global manufacturing with AI that accelerates CAM programming, maximizes factory output, and empowers machinists to deliver more.",
+    "url": "https://x.com/teamcloudnc",
+    "pass": 3
+   },
+   {
+    "quote": "Dark Cloud (@darkcloudncx) / Posts / X Dark Cloud (@darkcloudncx) - Posts - NEW ACCOUNT | Over 6 Million accumulated views on YouTube and counting! Click the link and follow al... | X (formerly Twitter)",
+    "url": "https://x.com/darkcloudncx",
+    "pass": 3
+   },
+   {
+    "quote": "Z & C (@papercloudnc) / Posts / X Jr Developer job posting: “7-32 years of experience, mastery of HTML, Sass, JavaScript, typescript, scriptscrapt, whickwhack, paddywhack, need to have invented React.js and own multiple server rooms. Salary estimate 34k.” #programming #coding #developer #jobhunt ...",
+    "url": "https://x.com/papercloudnc",
+    "pass": 3
+   },
+   {
+    "quote": "Milling a robot head Credit: Sandvik Coromant AI-powered ... Milling a robot head 🤖 Credit: Sandvik Coromant AI-powered CAM programming is here... Check out cloudnc.com/cam-assist to find out more! ㅤ #cloudnc #camassist #sandvikcoromant",
+    "url": "https://x.com/TeamCloudNC/status/1824793371421872212",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "CloudNC - LinkedIn CloudNC is transforming global manufacturing with AI that accelerates CAM programming, maximizes factory output, and empowers machinists to deliver more. Our solutions speed up CNC machining by ...",
+    "url": "https://www.linkedin.com/company/cloudnc",
+    "pass": 3
+   },
+   {
+    "quote": "Theo Saville - CEO at CloudNC - Making manufacturing ...Justin Ely - CloudNC | LinkedInChris Emery - Co-founder of CloudNC | LinkedInZak Henry - CloudNC | LinkedInCloudNC aims to accelerate AI supply chain machining - LinkedInDaniel Soderlund - CloudNC Senior Account Executive / AI ... Jun 26, 2025 · CEO at CloudNC - Making manufacturing autonomous · I've spent ten years dedicated to making CNC ma",
+    "url": "https://uk.linkedin.com/in/theosaville",
+    "pass": 3
+   },
+   {
+    "quote": "Justin Ely - CloudNC | LinkedInChris Emery - Co-founder of CloudNC | LinkedInZak Henry - CloudNC | LinkedInCloudNC aims to accelerate AI supply chain machining - LinkedInDaniel Soderlund - CloudNC Senior Account Executive / AI ... I sell technology to people who don't have time for a sales pitch. Most of my day… · Experience: CloudNC · Education: Campbell University · Location: Raleigh-Durham-Chap",
+    "url": "https://www.linkedin.com/in/justinely2021",
+    "pass": 3
+   },
+   {
+    "quote": "Chris Emery - Co-founder of CloudNC | LinkedInZak Henry - CloudNC | LinkedInCloudNC aims to accelerate AI supply chain machining - LinkedInDaniel Soderlund - CloudNC Senior Account Executive / AI ... Co-founder of CloudNC · I'm a founder, coder and scientist with an edge in Computational Geometry, Machining, and Solving Hard Problems. I've been programming since I was 12, and still love it! · Expe",
+    "url": "https://uk.linkedin.com/in/chris-emery-27059455",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "CloudNC - FacebookCloudNC - \"CAM Assist is like having an extra person ...Real or Ai? This was done at our CloudNC CNC ... - FacebookThin walls are especially vulnerable to cutting forces ...\"CAM Assist gets us 80% of a finished program right out of ...CloudNC CAM Assist Booth at IMTS 2026 with Kylie GrannoWe're live at #IMTS 2026! Come and see us at booth 133259 to ... CloudNC. 56,980 followers ·",
+    "url": "https://www.facebook.com/TeamCloudNC/",
+    "pass": 3
+   },
+   {
+    "quote": "Real or Ai? This was done at our CloudNC CNC ... - Facebook Oct 3, 2026 · Real or Ai? This was done at our CloudNC CNC machine shop in Chelmsford. #cncmachining #machinist #machining #cncmilling #cncmachine",
+    "url": "https://www.facebook.com/TeamCloudNC/videos/real-or-aithis-was-done-at-our-cloudnc-cnc-machine-shop-in-chelmsfordcncmachinin/1080858407868261/",
+    "pass": 3
+   },
+   {
+    "quote": "CloudNC CAM Assist Booth at IMTS 2026 with Kylie Granno Sep 16, 2026 · CloudNC CAM Assist Booth at IMTS 2026 with Kylie Granno Listen to @kyliegranno from Titans of CNC Machining - if you're at #IMTS2026 in Chicago, come down to booth 133259 and see our CAM Assist #AI in action!",
+    "url": "https://www.facebook.com/TeamCloudNC/videos/cloudnc-cam-assist-booth-at-imts-2026-with-kylie-granno/4498506787079331/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.cloudnc.com/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cloudnc.com/ja/case-studies/auxilium-manufacturing-shooting-for-the-stars-with-cam-assist",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cloudnc.com/ja/case-studies/how-msp-manufacturing-is-transforming-aerospace-production-with-cam-assist",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cloudnc.com/ja/case-studies/cloudnc-cam-assist-at-hamilton-company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cloudnc.com/ja/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cloudnc.com/ja/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cloudnc.com/ja/case-studies/andy-soos-cam-assist",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cloudnc.com/ja/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cloudnc.com/ja/case-studies/dreamz-machining-going-into-the-stratosphere-with-cam-assist",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cloudnc.com/ja/case-studies/align-precision-accelerating-defence-and-aerospace-machining-with-cam-assist",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cloudnc.com/ja/case-studies/avalanche-energy-going-nuclear-with-cam-assist",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cloudnc.com/ja/case-studies/maki-precision-machining-applying-cam-assist",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cloudnc.com/ja/case-studies/arcamed-applying-cam-assist-to-accelerate-surgical-case-and-tray-production",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cloudnc.com/ja/case-studies/xeon-nc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cloudnc.com/ja/case-studies/fjh-group-accelerating-the-quoting-process",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cloudnc.com/manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cloudnc.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cloudnc.com/ja/case-studies/total-manufacturing-solutions-cutting-programming-time-with-cam-assist",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cloudnc.com/ja/case-studies/paragon-space-development-increasing-throughput-in-space-manufacturing-with-cam-assist",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cloudnc.com/ja/case-studies/shenzhen-ter-precision-manufacturing-co-accelerating-cam-programming-in-china",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/64469eee6b650128e44442f8/678a4ee952edc01e8a168341_MSP-Manufacturing-Logo-White.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/64469eee6b650128e44442f8/67d9883dee4e2bbe59295427_6798adeed9076d4a72225c6a_msp-manufacturing-800.avif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/64246cfb160f6643a8080605/6437cfa245ccd0861ac96ce2_Partner-logos-mobile.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/64246cfb160f6643a8080605/6437cb5e4e5a5d7d9586e034_partner-logos.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://cloudncsupport.zendesk.com/hc/ja/articles/4844889029791-CloudNC%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://worker-fts.info/%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%81%AE%E8%A9%B0%E3%81%BE%E3%82%8A%E3%82%92ai%E3%81%A7%E8%A7%A3%E3%81%8F%EF%BC%9A%E8%8B%B1cloudnc%E3%81%8C%E7%B4%8430%E5%84%84%E5%86%86%E8%AA%BF%E9%81%94/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://frontend.cloudnc.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://spiralware.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shoda.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cloudncsupport.zendesk.com/hc/ja/articles/4844889029791-CloudNC%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://cloudncsupport.zendesk.com/hc/ja",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://knoxsystems.com/case-studies/helping-u-s-machine-shops-become-more-efficient-with-ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/knoxsystems/case-study/cloudnc-speeds-cnc-programming-by-5x-with-knox",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/155189-98",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/cloudnc",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/cloudnc/__P7pB3p7dAcJSVre3T84JsxNBUUQjmJcnkeTWo-2GpD0",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://getlatka.com/companies/cloudnc.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/teamcloudnc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/darkcloudncx",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/papercloudnc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/TeamCloudNC/status/1824793371421872212",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/cloudnc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/theosaville",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/justinely2021",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/chris-emery-27059455",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TeamCloudNC/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TeamCloudNC/videos/real-or-aithis-was-done-at-our-cloudnc-cnc-machine-shop-in-chelmsfordcncmachinin/1080858407868261/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TeamCloudNC/videos/cloudnc-cam-assist-booth-at-imts-2026-with-kylie-granno/4498506787079331/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/teamcloudnc",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "CloudNC 日本 導入",
+   "results": [
+    "https://www.cloudnc.com/ja",
+    "https://www.cloudnc.com/ja/case-studies",
+    "https://cloudncsupport.zendesk.com/hc/ja/articles/4844889029791-CloudNCについて",
+    "https://worker-fts.info/製造業の詰まりをaiで解く：英cloudncが約30億円調達/",
+    "https://cloudncsupport.zendesk.com/hc/ja/categories/5081111323679-はじめに",
+    "https://www.datadesign.co.jp/cloudnc/casestudy/",
+    "https://www.datadesign.co.jp/cloudnc/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CloudNC 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://frontend.cloudnc.com/",
+    "https://spiralware.jp/",
+    "https://www.shoda.com/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "https://www.netapp.com/ja/company/",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CloudNC Japan",
+   "results": [
+    "https://www.cloudnc.com/ja/about-us",
+    "https://cloudncsupport.zendesk.com/hc/ja/articles/4844889029791-CloudNCについて",
+    "https://cloudncsupport.zendesk.com/hc/ja",
+    "https://www.cloudnc.com/ja",
+    "https://www.on.com/en-jp/shop/shoes/cloud",
+    "https://www.datadesign.co.jp/cloudnc/",
+    "https://www.on.com/en-jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CloudNC manufacturing customer case study",
+   "results": [
+    "https://www.cloudnc.com/case-studies",
+    "https://knoxsystems.com/case-studies/helping-u-s-machine-shops-become-more-efficient-with-ai",
+    "https://www.cloudnc.com/case-studies/how-msp-manufacturing-is-transforming-aerospace-production-with-cam-assist",
+    "https://www.casestudies.com/company/knoxsystems/case-study/cloudnc-speeds-cnc-programming-by-5x-with-knox",
+    "https://quix.io/case-studies/cloudnc/",
+    "https://www.casestudies.com/company/benchmark-studios/case-study/cloud-nc-customer-case-study",
+    "https://bootstrap-europe.com/cloudnc-bootstrap-europe-case-study/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CloudNC white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "CloudNC founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/155189-98",
+    "https://compworth.com/company/cloudnc",
+    "https://tracxn.com/d/companies/cloudnc/__P7pB3p7dAcJSVre3T84JsxNBUUQjmJcnkeTWo-2GpD0",
+    "https://getlatka.com/companies/cloudnc.com",
+    "https://www.zoominfo.com/c/cloudnc-ltd/470628622",
+    "https://www.cbinsights.com/company/cloudnc",
+    "https://alion.io/company/cloudnc-com/financials"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com CloudNC",
+   "results": [
+    "https://note.com/contest/創作大賞2026",
+    "https://note.com/fab_kanano",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/kagawatomo/n/ndb06a6b0c405",
+    "https://note.com/glad_auklet4142/n/n8ac623dfc9c3",
+    "https://note.com/tac_life/n/nc7936fc571d0",
+    "https://note.com/r_h_shino/n/nc556887a9ddd?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com CloudNC",
+   "results": [
+    "https://x.com/teamcloudnc",
+    "https://x.com/darkcloudncx",
+    "https://x.com/papercloudnc",
+    "https://x.com/TeamCloudNC/status/1824793371421872212",
+    "https://x.com/TeamCloudNC/status/1829866747056336906",
+    "https://x.com:8443/norval_scott",
+    "https://x.com/prac_machinist/status/2123567190825677197"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com CloudNC",
+   "results": [
+    "https://www.linkedin.com/company/cloudnc",
+    "https://uk.linkedin.com/in/theosaville",
+    "https://www.linkedin.com/in/justinely2021",
+    "https://uk.linkedin.com/in/chris-emery-27059455",
+    "https://nz.linkedin.com/in/zakhenry",
+    "https://www.linkedin.com/pulse/cloudnc-aims-accelerate-ai-supply-chain-machining-mrx5c",
+    "https://www.linkedin.com/in/daniel-soderlund-112b27180"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com CloudNC",
+   "results": [
+    "https://www.facebook.com/TeamCloudNC/",
+    "https://www.facebook.com/TeamCloudNC/videos/real-or-aithis-was-done-at-our-cloudnc-cnc-machine-shop-in-chelmsfordcncmachinin/1080858407868261/",
+    "https://www.facebook.com/TeamCloudNC/videos/cloudnc-cam-assist-booth-at-imts-2026-with-kylie-granno/4498506787079331/",
+    "https://www.facebook.com/TeamCloudNC/videos/cloudnc-at-imts-cam-assist-quote-agent-demo/1621238056457977/",
+    "https://www.facebook.com/TeamCloudNC/posts/cam-assist-is-like-having-an-extra-person-sitting-there-helping-you-out-spend-le/913534558449130/",
+    "https://www.facebook.com/TeamCloudNC/videos/thin-walls-are-especially-vulnerable-to-cutting-forces-reducing-radial-engagemen/1567839018436705/",
+    "https://www.facebook.com/TeamCloudNC/videos/complete-up-to-80-of-your-cam-program-in-minutes/999688879753443/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CloudNC note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.cloudnc.com/ja/about-us",
+    "https://www.cloudnc.com/ja/blog",
+    "https://uk.linkedin.com/in/theosaville",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/claudeceo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CloudNC X 投稿",
+   "results": [
+    "https://x.com/teamcloudnc",
+    "https://www.instagram.com/team_cloudnc/",
+    "https://auth.cloudnc.com/docs",
+    "https://www.cloudnc.com/",
+    "https://frontend.cloudnc.com/",
+    "https://www.cloudnc.com/zh",
+    "https://note.com/ai_bunshin_lab/n/nd5c67b23843f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部27頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部27頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部27頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部27頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部27頁・検索12回）"
+ }
+}

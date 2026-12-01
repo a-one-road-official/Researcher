@@ -1,0 +1,1295 @@
+{
+ "name": "株式会社ダイセキ 本社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T04:49:42.700036+00:00",
+ "official_url": "http://www.dai-seki.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "神戸本社 兵庫県神戸市中央区浜辺通5丁目1番14号神戸商工貿易センタービル16階 東京事業所 東京都千代田区九段南1丁目6番5号　九段会館テラス（ミスミ本社内） 名古屋事業所 愛知県名古屋市中区栄2丁目3番6号　NBF名古屋広小路ビル7階",
+    "url": "https://www.dai-seki.co.jp/company/about/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "神戸本社 〒651-0083 兵庫県神戸市中央区浜辺通5丁目1番14号 神戸商工貿易センタービル16階 TEL ：（代表） 078-891-3401 TEL ：（技術部門） 078-891-3434 FAX ： 078-891-3402 ※ JR三ノ宮駅より徒歩12分 ポートライナー貿易センター駅より徒歩1分 東京事業所 〒102-8583 東京都千代田区九段南1丁目6番5号 九段会館テラス（ミスミ本社内） ※ 地下鉄九段下駅より徒歩3分 名古屋事業所 〒460-0008 愛知県名古屋市中区栄2丁目3番6号 NBF名古屋広小路ビル7階 TEL：03-6778-7800（Teams電話） ※ 地下鉄伏見駅より徒歩3分",
+    "url": "https://www.dai-seki.co.jp/recruit/rookie/company/about/",
+    "pass": 1
+   },
+   {
+    "label": "現住所 必須",
+    "value": "（半角英数字）",
+    "url": "https://www.dai-seki.co.jp/recruit/rookie/entry/form/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "機械設計（設備/製品）、製作、解析、リバースエンジニアリング",
+    "url": "https://www.dai-seki.co.jp/company/about/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "専門技術サービス業 主に産業用ロボット、AGV/AMR、自動車関係、半導体、家電、 医療機器の計画・設計（製品／FA設備）。 機械設計を行う過程での解析、試験、設計。 リバースエンジニアリング。 アイデア提案・検討から試作・製作までの一貫した開発請負。",
+    "url": "https://www.dai-seki.co.jp/company/facility/",
+    "pass": 1
+   },
+   {
+    "label": "営業品目",
+    "value": "機械設計・製作 機械の構造や形状・寸法や材料を選定し、組み立て方法やシステムを決定する設計業務。 小型機器や装置の設計・製作。 ロボット利用技術 樹脂製品デザイン設計 技術者派遣（許可番号 派28-301002）",
+    "url": "https://www.dai-seki.co.jp/company/facility/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "専門技術サービス業 主に産業用ロボット、AGV/AMR、自動車関係、半導体、家電、医療機器の計画・設計（製品／FA設備） 機械設計を行う過程での解析、試験、設計。 リバースエンジニアリング。 アイデア提案・検討から試作・製作までの一貫した開発請負。",
+    "url": "https://www.dai-seki.co.jp/recruit/rookie/company/about/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "177名（2026年6月現在）",
+    "url": "https://www.dai-seki.co.jp/company/about/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "177名（2026年6月現在）",
+    "url": "https://www.dai-seki.co.jp/recruit/rookie/company/about/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "設備設計・製品設計を中心に、",
+    "url": "https://www.dai-seki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品設計・設備設計を中心に製作・解析・REまで幅広く対応",
+    "url": "https://www.dai-seki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "意匠を踏まえた自動車部品、駆動源が含まれる医療機器、その他生活用品など、幅広い業界の製品設計を案出しからご提案いたします",
+    "url": "https://www.dai-seki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "機械設計（設備/製品）、製作、解析、リバースエンジニアリング",
+    "url": "https://www.dai-seki.co.jp/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "製品設計 | サービス | 機械設計の株式会社ダイセキ",
+    "url": "https://www.dai-seki.co.jp/service/product/",
+    "pass": 1
+   },
+   {
+    "quote": "幅広い業界の製品設計を案出しからご提案いたします",
+    "url": "https://www.dai-seki.co.jp/service/product/",
+    "pass": 1
+   },
+   {
+    "quote": "「○○のターゲットに向けて、○○な製品を作りたい」というお客様のイメージをうかがい、その実現に向けてサポートしていきます",
+    "url": "https://www.dai-seki.co.jp/service/product/",
+    "pass": 1
+   },
+   {
+    "quote": "たとえば製品の機構を具現化する際にはお客様の必要スペックを満たす複数の機能をご提案",
+    "url": "https://www.dai-seki.co.jp/service/product/",
+    "pass": 1
+   },
+   {
+    "quote": "材質についても、コストと強度等を踏まえてご提案することにより、スムーズな製品開発へと導きます",
+    "url": "https://www.dai-seki.co.jp/service/product/",
+    "pass": 1
+   },
+   {
+    "quote": "バイク、電車、大型重機の製品開発",
+    "url": "https://www.dai-seki.co.jp/service/product/",
+    "pass": 1
+   },
+   {
+    "quote": "溶接器具/工具や事務用品などの製品開発 など",
+    "url": "https://www.dai-seki.co.jp/service/product/",
+    "pass": 1
+   },
+   {
+    "quote": "線形静解析（応力解析・変位解析・固有値解析）を用いた製品設計",
+    "url": "https://www.dai-seki.co.jp/company/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "最適なロボット製品の選定から、生産ラインにおけるロボットの配置、各種ワークに対応したロボットハンドの設計まできめ細かにご提案します",
+    "url": "https://www.dai-seki.co.jp/service/fa/",
+    "pass": 1
+   },
+   {
+    "quote": "製品設計同様、近年は設備設計においても3D化が進んでいます",
+    "url": "https://www.dai-seki.co.jp/service/fa/",
+    "pass": 1
+   },
+   {
+    "quote": "製品設計 | 事例紹介 | 機械設計の株式会社ダイセキ",
+    "url": "https://www.dai-seki.co.jp/casestudy/product/",
+    "pass": 1
+   },
+   {
+    "quote": "医療メーカーY社様より、新規製品開発についての協力のご相談をいただきました",
+    "url": "https://www.dai-seki.co.jp/casestudy/product/",
+    "pass": 1
+   },
+   {
+    "quote": "製品仕様を満足する機構案出しから内蔵部を考慮したデザイン筐体をご提案",
+    "url": "https://www.dai-seki.co.jp/casestudy/product/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイセキは、自動車・半導体・物流等の産業における、ロボット活用も含めたFA自動機などの「設備設計」、そして自動車・医療・生活用品など幅広い分野の「製品設計」を中心に、製作、解析、リバースエンジニアリングまで幅広く担う機械設計会社です",
+    "url": "https://www.dai-seki.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "また、短期間の派遣も可能なので、お客様固有のルールや製品を理解する期間のみお客様構内で一緒に作業し、",
+    "url": "https://www.dai-seki.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "ミスミ製品の選定・通販 | MISUMI-VONA【ミスミ】",
+    "url": "https://www.dai-seki.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "複雑な形状が求められる製品の製作については、どのタイミングでどのような試作を行うかが重要です",
+    "url": "https://www.dai-seki.co.jp/service/make/",
+    "pass": 1
+   },
+   {
+    "quote": "リバースエンジニアリングの活用によって、図面データが無い製品や部品をデータ化/モデルチェンジするといった事も可能です",
+    "url": "https://www.dai-seki.co.jp/service/reverse/",
+    "pass": 1
+   },
+   {
+    "quote": "本格的に請負をスタートする前に、請負リーダーが短期派遣により集中的にお客様の設計ルールや製品特性を理解することにより、請負スタート後のやり取りが極めてスムーズ",
+    "url": "https://www.dai-seki.co.jp/service/form/",
+    "pass": 1
+   },
+   {
+    "quote": "薬品メーカーX社様より製品加工設備の設計製作のご相談をいただきました",
+    "url": "https://www.dai-seki.co.jp/casestudy/fa/",
+    "pass": 1
+   },
+   {
+    "quote": "設備設計・製品設計を中心とするダイセキの仕事について、ご紹介します",
+    "url": "https://www.dai-seki.co.jp/recruit/rookie/",
+    "pass": 1
+   },
+   {
+    "quote": "設備設計・製品設計を中心とするダイセキの仕事について、ご紹介します",
+    "url": "https://www.dai-seki.co.jp/recruit/career/",
+    "pass": 1
+   },
+   {
+    "quote": "主に産業用ロボット、AGV/AMR、自動車関係、半導体、家電、医療機器の計画・設計（製品／FA設備）",
+    "url": "https://www.dai-seki.co.jp/recruit/rookie/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "意匠を踏まえた自動車部品、駆動源が含まれる医療機器など、幅広い業界の製品開発に伴う設計",
+    "url": "https://www.dai-seki.co.jp/recruit/rookie/company/3min/",
+    "pass": 1
+   },
+   {
+    "quote": "設備/装置・製品試作・治具など幅広い分野の製作に対応",
+    "url": "https://www.dai-seki.co.jp/recruit/rookie/company/3min/",
+    "pass": 1
+   },
+   {
+    "quote": "意匠を踏まえた自動車部品、駆動源が含まれる医療機器、その他生活用品など、幅広い業界の製品設計に案出しから携わることができます",
+    "url": "https://www.dai-seki.co.jp/recruit/rookie/company/works/",
+    "pass": 1
+   },
+   {
+    "quote": "設備/装置・製品試作・治具など幅広い分野の製作に対応",
+    "url": "https://www.dai-seki.co.jp/recruit/rookie/company/works/",
+    "pass": 1
+   },
+   {
+    "quote": "製品設計、設備設計に関するひと通りの実務を経験するなかで、自分のやりたい分野や方向性を定めていきます",
+    "url": "https://www.dai-seki.co.jp/recruit/rookie/company/works/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "意匠デザイン/機構から試作までをダイセキにて完遂",
+    "url": "https://www.dai-seki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "量産設計時に起こりがちな問題を未然に防ぐため、試作設計フェーズではさまざまな観点から検討を行います",
+    "url": "https://www.dai-seki.co.jp/service/product/",
+    "pass": 1
+   },
+   {
+    "quote": "アイデア提案・検討から試作・製作までの一貫した開発請負",
+    "url": "https://www.dai-seki.co.jp/company/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産への落とし込みまでサポートしてほしい",
+    "url": "https://www.dai-seki.co.jp/casestudy/product/",
+    "pass": 1
+   },
+   {
+    "quote": "機能試作/プロトタイプ/量試タイプのフェーズごとに何度も意見交換を行いながら、最終的には量試タイプを合わせて4号機まで試作を繰り返しました",
+    "url": "https://www.dai-seki.co.jp/casestudy/product/",
+    "pass": 1
+   },
+   {
+    "quote": "Y社様からは、機構/デザイン/試作までのワンストップ対応を高く評価いただき、引き続きバリエーション展開に向けてのご依頼をいただきました",
+    "url": "https://www.dai-seki.co.jp/casestudy/product/",
+    "pass": 1
+   },
+   {
+    "quote": "自転車フレーム搬送ハンド(段替え無し多品種対応)",
+    "url": "https://www.dai-seki.co.jp/service/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "専用装置・治具・量産部品試作など、大小さまざまな設計製作を請負っています",
+    "url": "https://www.dai-seki.co.jp/service/make/",
+    "pass": 1
+   },
+   {
+    "quote": "複雑な形状が求められる製品の製作については、どのタイミングでどのような試作を行うかが重要です",
+    "url": "https://www.dai-seki.co.jp/service/make/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイセキでは設計完了後、機構部（動き）/筐体部（デザイン）のサイズ感や動作イメージを3Dプリンタ試作により即座に確認することができます",
+    "url": "https://www.dai-seki.co.jp/service/make/",
+    "pass": 1
+   },
+   {
+    "quote": "また、プロトタイプではマシニングを用いた高精度な試作によって機構部品の精度を確保",
+    "url": "https://www.dai-seki.co.jp/service/make/",
+    "pass": 1
+   },
+   {
+    "quote": "筐体部については、量産を考慮した注型試作も可能です",
+    "url": "https://www.dai-seki.co.jp/service/make/",
+    "pass": 1
+   },
+   {
+    "quote": "試作方法も切削/板金/注型/簡易型/造形など一品～小ロットまで対応可能です",
+    "url": "https://www.dai-seki.co.jp/service/make/",
+    "pass": 1
+   },
+   {
+    "quote": "基本的に単品ごとに測定およびモデル化を実施します",
+    "url": "https://www.dai-seki.co.jp/service/reverse/",
+    "pass": 1
+   },
+   {
+    "quote": "また、設計完了後は部品図作成/試作も実施可能です",
+    "url": "https://www.dai-seki.co.jp/service/reverse/",
+    "pass": 1
+   },
+   {
+    "quote": "手動操作による少量生産品に適しており、トグルクランプにより加圧します",
+    "url": "https://www.dai-seki.co.jp/service/handpress/",
+    "pass": 1
+   },
+   {
+    "quote": "アイデア提案・検討から試作・製作までの一貫した開発請負",
+    "url": "https://www.dai-seki.co.jp/recruit/rookie/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "設備/装置・製品試作・治具など幅広い分野の製作に対応",
+    "url": "https://www.dai-seki.co.jp/recruit/rookie/company/3min/",
+    "pass": 1
+   },
+   {
+    "quote": "ユーザー目線に立ち、設計から試作を通してお客様のイメージを具現化していきます",
+    "url": "https://www.dai-seki.co.jp/recruit/rookie/company/works/",
+    "pass": 1
+   },
+   {
+    "quote": "設備/装置・製品試作・治具など幅広い分野の製作に対応",
+    "url": "https://www.dai-seki.co.jp/recruit/rookie/company/works/",
+    "pass": 1
+   },
+   {
+    "quote": "製作（お客様の要望に応じて試作、組立／動作確認）",
+    "url": "https://www.dai-seki.co.jp/recruit/rookie/company/works/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "自動車・半導体産業をはじめとする多様な分野における経験を活かし、ロボット活用も含めたFA自動機設計の最適なソリューションをご提案いたします",
+    "url": "https://www.dai-seki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "意匠を踏まえた自動車部品、駆動源が含まれる医療機器、その他生活用品など、幅広い業界の製品設計を案出しからご提案いたします",
+    "url": "https://www.dai-seki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット本体設計・ロボット適用設計、油圧装置設計を主業務とする",
+    "url": "https://www.dai-seki.co.jp/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車・医療・生活用品など幅広い分野において",
+    "url": "https://www.dai-seki.co.jp/service/product/",
+    "pass": 1
+   },
+   {
+    "quote": "意匠を踏まえた自動車部品、駆動源が含まれる医療機器、その他生活用品など、",
+    "url": "https://www.dai-seki.co.jp/service/product/",
+    "pass": 1
+   },
+   {
+    "quote": "また、成形部品では金型から取り出した際のPLや成形性も視野に入れながら設計を行います",
+    "url": "https://www.dai-seki.co.jp/service/product/",
+    "pass": 1
+   },
+   {
+    "quote": "主に産業用ロボット、AGV/AMR、自動車関係、半導体、家電、",
+    "url": "https://www.dai-seki.co.jp/company/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "医療用支援ロボット 開発設計、製作",
+    "url": "https://www.dai-seki.co.jp/company/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "産業用ロボットを使用したパレタイズシステム 開発設計",
+    "url": "https://www.dai-seki.co.jp/company/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "協働ロボットを使用した組み立てネジ締システム 開発設計",
+    "url": "https://www.dai-seki.co.jp/company/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "マシンテンディング用ロボットハンド設計 製作",
+    "url": "https://www.dai-seki.co.jp/company/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車 塗装ロボット用架台 設計 強度解析",
+    "url": "https://www.dai-seki.co.jp/company/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットシミュレーションソフトを使用した溶接姿勢検討 動作確認 タクト算出",
+    "url": "https://www.dai-seki.co.jp/company/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "各種研究用設備機器 検査装置 試験治具等の開発設計製作",
+    "url": "https://www.dai-seki.co.jp/company/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "医療業界向 成形品3Dスキャン 偏差解析",
+    "url": "https://www.dai-seki.co.jp/company/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車・半導体産業をはじめとする、ロボット活用も含めたFA自動機設計など",
+    "url": "https://www.dai-seki.co.jp/service/fa/",
+    "pass": 1
+   },
+   {
+    "quote": "創業当初よりロボットを扱った設備設計を行ってきたダイセキは、多様な業種・分野のロボット適用設計を経験しており、現在も多くの設計者がロボットシステムに深く携わっています",
+    "url": "https://www.dai-seki.co.jp/service/fa/",
+    "pass": 1
+   },
+   {
+    "quote": "生産性向上および省人化を念頭に、さまざまな状況下でのロボット導入をサポート",
+    "url": "https://www.dai-seki.co.jp/service/fa/",
+    "pass": 1
+   },
+   {
+    "quote": "最適なロボット製品の選定から、生産ラインにおけるロボットの配置、各種ワークに対応したロボットハンドの設計まできめ細かにご提案します",
+    "url": "https://www.dai-seki.co.jp/service/fa/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車関連の加工/組み立てラインの計画設計",
+    "url": "https://www.dai-seki.co.jp/service/fa/",
+    "pass": 1
+   },
+   {
+    "quote": "医療メーカーY社様より、新規製品開発についての協力のご相談をいただきました",
+    "url": "https://www.dai-seki.co.jp/casestudy/product/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイセキは、自動車・半導体・物流等の産業における、ロボット活用も含めたFA自動機などの「設備設計」、そして自動車・医療・生活用品など幅広い分野の「製品設計」を中心に、製作、解析、リバースエンジニアリングまで幅広く担う機械設計会社です",
+    "url": "https://www.dai-seki.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットシステムソリューション | サービス | 機械設計の株式会社ダイセキ",
+    "url": "https://www.dai-seki.co.jp/service/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "3DCADを活用したロボット設備や専用装置の設計を請負っております",
+    "url": "https://www.dai-seki.co.jp/service/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットによる省人化・自動化のシステム提案",
+    "url": "https://www.dai-seki.co.jp/service/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "ワーク形状・用途に合わせた最適なロボットハンド",
+    "url": "https://www.dai-seki.co.jp/service/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットの動作や設置スペースを考慮した安全柵",
+    "url": "https://www.dai-seki.co.jp/service/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットシミュレーション活用による事前検証",
+    "url": "https://www.dai-seki.co.jp/service/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットシステムに最適な周辺機器/装置設計",
+    "url": "https://www.dai-seki.co.jp/service/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットの能力を最大限に引き出すには最適なシステム設計が必要です",
+    "url": "https://www.dai-seki.co.jp/service/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "ワークやサイクルタイム・周辺環境などのさまざまな条件に応じて、ロボットの選定から設備の構成・配置まで設計いたします",
+    "url": "https://www.dai-seki.co.jp/service/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "製造メーカーより提供される標準のロボットハンド(エンドエフェクタ)では、対応可能なワークや作業内容が限られてきます",
+    "url": "https://www.dai-seki.co.jp/service/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "ワーク特性や周辺機器/装置の情報、ロボット手首負荷などロボットならではのポイントも考慮したハンドを設計いたします",
+    "url": "https://www.dai-seki.co.jp/service/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "また、実際のワークをお借りすることが出来れば事前にハンドリング検証を実施し、より確実なロボットハンドをご提案いたします",
+    "url": "https://www.dai-seki.co.jp/service/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットを使用した設備にはさまざまな危険が存在しており、設置スペースや作業条件にあった安全柵が必要になってきます",
+    "url": "https://www.dai-seki.co.jp/service/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットの動作範囲や作業スペース・人の動線、周辺にある機器/装置などさまざまな状況を考慮して設計いたします",
+    "url": "https://www.dai-seki.co.jp/service/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット設置後に、設備との干渉やサイクルタイムが間に合わないなどの問題が発覚して大規模な変更をしなくてはならないことがあります",
+    "url": "https://www.dai-seki.co.jp/service/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "シミュレーターでロボットの動作・姿勢と周辺設備を再現することで事前に確認し、未然に防ぐことが可能です",
+    "url": "https://www.dai-seki.co.jp/service/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "高速で動作するロボットを取り付ける架台部品などには、十分な強度(剛性)を有した構造が求められます",
+    "url": "https://www.dai-seki.co.jp/service/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "適切なロボット負荷条件での解析を行うことで強度不足を発見するだけでなく、無駄な構造を削減しコストダウンも可能です",
+    "url": "https://www.dai-seki.co.jp/service/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "協働ロボット用アルミフレーム台車(強度確認)",
+    "url": "https://www.dai-seki.co.jp/service/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "パラレルリンクロボット用製缶架台(固有値確認)",
+    "url": "https://www.dai-seki.co.jp/service/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット設備を効率よく運用するには、まとめる・並べる・散らすなどロボットを補助する周辺機器/装置が必要となります",
+    "url": "https://www.dai-seki.co.jp/service/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "また、メーカー標準機器に機構を付加したり、ご所有設備を改良してロボットシステムに活用したりなど設計専門会社ならではのご対応もいたします",
+    "url": "https://www.dai-seki.co.jp/service/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットを使用した自動化ではワークの形状や材質、周辺環境により工程ごとで補助する治具が異なってきます",
+    "url": "https://www.dai-seki.co.jp/service/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "また、ロボットが上手くつかめない・品質がバラつくなどのトラブルをなくすためにもさまざまな条件を考慮した治具設計が必要になってきます",
+    "url": "https://www.dai-seki.co.jp/service/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "ワークデータが用意できない場合でも実際のワークをお借りできれば、必要な箇所を測定・データ化した上でより良い治具を設計いたします",
+    "url": "https://www.dai-seki.co.jp/service/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "専用装置・治具・量産部品試作など、大小さまざまな設計製作を請負っています",
+    "url": "https://www.dai-seki.co.jp/service/make/",
+    "pass": 1
+   },
+   {
+    "quote": "3D-CADによる設計でタクトに合わせた動作検証、ロボットの動きを確認するロボットシミュレーション、架台強度を確認する解析などを行うことで組立/調整現場で発生する不具合を大幅に削減します",
+    "url": "https://www.dai-seki.co.jp/service/make/",
+    "pass": 1
+   },
+   {
+    "quote": "また、ロボットを使用した省人化設備もご提案します",
+    "url": "https://www.dai-seki.co.jp/service/make/",
+    "pass": 1
+   },
+   {
+    "quote": "組立工程、加工工程、検査工程などで都度必要となる治具について、アイデア段階から構想し設計製作いたします",
+    "url": "https://www.dai-seki.co.jp/service/make/",
+    "pass": 1
+   },
+   {
+    "quote": "位置固定/調整治具、挿入/圧入治具、溶接治具、溶着治具、曲げ加工治具、測定/検査治具、安全BOXなど",
+    "url": "https://www.dai-seki.co.jp/service/make/",
+    "pass": 1
+   },
+   {
+    "quote": "卓上で使用する手動治具や動力を用いた溶接治具など、大小さまざまな治具を提案、設計いたします",
+    "url": "https://www.dai-seki.co.jp/service/make/",
+    "pass": 1
+   },
+   {
+    "quote": "また金型による成形品との精度も設計データとの照合によって確認可能です",
+    "url": "https://www.dai-seki.co.jp/service/reverse/",
+    "pass": 1
+   },
+   {
+    "quote": "セミオーダーハンドプレス治具製作 | サービス | 機械設計の株式会社ダイセキ",
+    "url": "https://www.dai-seki.co.jp/service/handpress/",
+    "pass": 1
+   },
+   {
+    "quote": "セミオーダーハンドプレス治具 サービスの特徴",
+    "url": "https://www.dai-seki.co.jp/service/handpress/",
+    "pass": 1
+   },
+   {
+    "quote": "簡易なオーダーシートに記入するだけで、ご希望の仕様にあった治具をご提案",
+    "url": "https://www.dai-seki.co.jp/service/handpress/",
+    "pass": 1
+   },
+   {
+    "quote": "セミオーダーハンドプレス治具のサービスフロー",
+    "url": "https://www.dai-seki.co.jp/service/handpress/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車・半導体・物流等におけるFA自動機設計の経験や実績をもとに、より最適なワーク搬送機構と装置システムを構築/提案",
+    "url": "https://www.dai-seki.co.jp/casestudy/fa/",
+    "pass": 1
+   },
+   {
+    "quote": "主に産業用ロボット、AGV/AMR、自動車関係、半導体、家電、医療機器の計画・設計（製品／FA設備）",
+    "url": "https://www.dai-seki.co.jp/recruit/rookie/company/about/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "メールでお問い合わせをご希望の方は、",
+    "url": "https://www.dai-seki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "メールでお問い合わせをご希望の方は、",
+    "url": "https://www.dai-seki.co.jp/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "メールでお問い合わせをご希望の方は、",
+    "url": "https://www.dai-seki.co.jp/service/product/",
+    "pass": 1
+   },
+   {
+    "quote": "メールでお問い合わせをご希望の方は、",
+    "url": "https://www.dai-seki.co.jp/company/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "メールでお問い合わせをご希望の方は、",
+    "url": "https://www.dai-seki.co.jp/service/fa/",
+    "pass": 1
+   },
+   {
+    "quote": "メールでお問い合わせをご希望の方は、",
+    "url": "https://www.dai-seki.co.jp/casestudy/product/",
+    "pass": 1
+   },
+   {
+    "quote": "メールでお問い合わせをご希望の方は、",
+    "url": "https://www.dai-seki.co.jp/company/office/",
+    "pass": 1
+   },
+   {
+    "quote": "メールでお問い合わせをご希望の方は、",
+    "url": "https://www.dai-seki.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "メールでお問い合わせをご希望の方は、",
+    "url": "https://www.dai-seki.co.jp/service/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "メールでお問い合わせをご希望の方は、",
+    "url": "https://www.dai-seki.co.jp/service/make/",
+    "pass": 1
+   },
+   {
+    "quote": "メールでお問い合わせをご希望の方は、",
+    "url": "https://www.dai-seki.co.jp/service/analysis/",
+    "pass": 1
+   },
+   {
+    "quote": "メールでお問い合わせをご希望の方は、",
+    "url": "https://www.dai-seki.co.jp/service/reverse/",
+    "pass": 1
+   },
+   {
+    "quote": "メールでお問い合わせをご希望の方は、",
+    "url": "https://www.dai-seki.co.jp/service/translation/",
+    "pass": 1
+   },
+   {
+    "quote": "メールでお問い合わせをご希望の方は、",
+    "url": "https://www.dai-seki.co.jp/service/form/",
+    "pass": 1
+   },
+   {
+    "quote": "：オーダーシート（HPよりDL）に必要事項を記入して頂きメールにてご連絡下さい",
+    "url": "https://www.dai-seki.co.jp/service/handpress/",
+    "pass": 1
+   },
+   {
+    "quote": "以下メールアドレス宛にオーダーシートを添付して",
+    "url": "https://www.dai-seki.co.jp/service/handpress/",
+    "pass": 1
+   },
+   {
+    "quote": "メールでお問い合わせをご希望の方は、",
+    "url": "https://www.dai-seki.co.jp/service/handpress/",
+    "pass": 1
+   },
+   {
+    "quote": "メールでお問い合わせをご希望の方は、",
+    "url": "https://www.dai-seki.co.jp/casestudy/fa/",
+    "pass": 1
+   },
+   {
+    "quote": "エントリー・問い合わせフォーム | 株式会社ダイセキ 新卒採用サイト",
+    "url": "https://www.dai-seki.co.jp/recruit/rookie/entry/form/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3Dプリンタ・3Dスキャナ導入",
+    "url": "https://www.dai-seki.co.jp/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "切削／3Dプリンタによる機構モックをご確認いただいたうえで仕様を固めていきます",
+    "url": "https://www.dai-seki.co.jp/service/product/",
+    "pass": 1
+   },
+   {
+    "quote": "主に産業用ロボット、AGV/AMR、自動車関係、半導体、家電、",
+    "url": "https://www.dai-seki.co.jp/company/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ",
+    "url": "https://www.dai-seki.co.jp/company/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "03-6778-7800（Teams電話）",
+    "url": "https://www.dai-seki.co.jp/company/office/",
+    "pass": 1
+   },
+   {
+    "quote": "また、3Dプリンタやリバースエンジニアリング用の測定カメラ「ATOS」など、各種設備を揃えています",
+    "url": "https://www.dai-seki.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "MicroCADAM Helix：12台",
+    "url": "https://www.dai-seki.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイセキでは設計完了後、機構部（動き）/筐体部（デザイン）のサイズ感や動作イメージを3Dプリンタ試作により即座に確認することができます",
+    "url": "https://www.dai-seki.co.jp/service/make/",
+    "pass": 1
+   },
+   {
+    "quote": "試作方法も切削/板金/注型/簡易型/造形など一品～小ロットまで対応可能です",
+    "url": "https://www.dai-seki.co.jp/service/make/",
+    "pass": 1
+   },
+   {
+    "quote": "主に産業用ロボット、AGV/AMR、自動車関係、半導体、家電、医療機器の計画・設計（製品／FA設備）",
+    "url": "https://www.dai-seki.co.jp/recruit/rookie/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "TEL：03-6778-7800（Teams電話）",
+    "url": "https://www.dai-seki.co.jp/recruit/rookie/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ・3Dスキャナ導入",
+    "url": "https://www.dai-seki.co.jp/recruit/rookie/company/about/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質についても、コストと強度等を踏まえてご提案することにより、スムーズな製品開発へと導きます",
+    "url": "https://www.dai-seki.co.jp/service/product/",
+    "pass": 1
+   },
+   {
+    "quote": "ワークの材質・形状などの特性や、サイクルタイム・品質など生産に関わるさまざまな仕様を考慮して最適な設計をいたします",
+    "url": "https://www.dai-seki.co.jp/service/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットを使用した自動化ではワークの形状や材質、周辺環境により工程ごとで補助する治具が異なってきます",
+    "url": "https://www.dai-seki.co.jp/service/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "線形静解析（応力解析・変位解析・固有値解析）をはじめ、樹脂流動解析、非線形解析(動解析含む)にも実施可能",
+    "url": "https://www.dai-seki.co.jp/service/analysis/",
+    "pass": 1
+   },
+   {
+    "quote": "線形静解析（応力解析・変位解析・固有値解析）をはじめ、協力会社との連携のもと樹脂流動解析、非線形解析(動解析含む)などの高度な解析も実施可能です",
+    "url": "https://www.dai-seki.co.jp/service/analysis/",
+    "pass": 1
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "株式会社ダイセキ（9793）2027年2月期 第1四半期決算 7月2日発表 Jul 5, 2026 · 株式会社ダイセキは、名古屋市港区に本社を置く環境関連企業です。 創業は1945年11月、設立は1958年10月で、東証プライム市場・名証プレミア市場に上場しています。 2026年2月末時点の資本金は63.82億円、2026年2月期の連結売上高は718.45億円です。",
+    "url": "https://note.com/maron04/n/na78a4f15a3fa",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "株式会社ダイセキ（9793）2027年2月期 第1四半期決算 7月2日発表｜マロン04",
+    "url": "https://note.com/maron04/n/na78a4f15a3fa",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ダイセキ（9793）2027年2月期 第1四半期決算 7月2日発表",
+    "url": "https://note.com/maron04/n/na78a4f15a3fa",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ダイセキは、名古屋市港区に本社を置く環境関連企業です。創業は1945年11月、設立は1958年10月で、東証プライム市場・名証プレミア市場に上場しています。2026年2月末時点の資本金は63.82億円、2026年2月期の連結売上高は718.45億円です。",
+    "url": "https://note.com/maron04/n/na78a4f15a3fa",
+    "pass": 3
+   },
+   {
+    "quote": "廃油・廃液・汚泥などの産業廃棄物処理とリサイクル",
+    "url": "https://note.com/maron04/n/na78a4f15a3fa",
+    "pass": 3
+   },
+   {
+    "quote": "です。ものづくりの生産過程で発生する産業廃棄物を有用資源として活かすことを使命としており、廃棄物の約9割をリサイクルしています。",
+    "url": "https://note.com/maron04/n/na78a4f15a3fa",
+    "pass": 3
+   },
+   {
+    "quote": "グループとしては、主力の産業廃棄物処理に加えて、土壌汚染処理、鉛リサイクル、大型タンク洗浄なども手掛けています。",
+    "url": "https://note.com/maron04/n/na78a4f15a3fa",
+    "pass": 3
+   },
+   {
+    "quote": "環境規制、資源循環、カーボンニュートラル、工場の環境対策といったテーマに関わる企業であり、景気循環の影響は受けつつも、社会的な必要性が高い事業を展開している会社です。",
+    "url": "https://note.com/maron04/n/na78a4f15a3fa",
+    "pass": 3
+   },
+   {
+    "quote": "結論から言うと、ダイセキの2027年2月期1Qは、",
+    "url": "https://note.com/maron04/n/na78a4f15a3fa",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "株式会社ダイセキは、愛知県名古屋市港区に本社を置く産業廃棄物処理... Jul 28, 2026 · 上場企業・インクレディブル (@listedcorp_inc). 69 views. 💡株式会社ダイセキは、愛知県名古屋市港区に本社を置く産業廃棄物処理会社である。",
+    "url": "https://x.com/listedcorp_inc/status/2082222523547365662",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.dai-seki.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/company/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/service/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/company/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/service/fa/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/casestudy/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/company/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/company/office/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/company/photo_nagoya/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/service/robot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/service/make/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/service/analysis/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/service/reverse/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/service/translation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/service/form/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/service/handpress/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/casestudy/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/casestudy/fa/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/company/photo/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/recruit/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/recruit/rookie/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/recruit/career/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/recruit/rookie/company/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/recruit/rookie/company/3min/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/recruit/rookie/company/works/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/recruit/rookie/company/career/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/recruit/rookie/environment/photo_nagoya/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/recruit/rookie/entry/form/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.dai-seki.co.jp/service/product/img/ph_main.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/img/service_products.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/img/service_production.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/img/icon_products.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/casestudy/img/img_achievement_product.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/products/img/img_section01_main.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/products/img/img_section01_sub.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/products/img/img_section02_main.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/products/img/img_section02_sub.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/products/img/img_section03_main.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/products/img/img_section04_main.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.dai-seki.co.jp/products/img/img_section04_sub.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://daiseki-mfg.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiseki.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiseki.co.jp/profile/profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiseki.co.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiseki.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiseki-mfg.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/maron04/n/na78a4f15a3fa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/listedcorp_inc/status/2082222523547365662",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ダイセキ 本社 取扱製品 試作 小ロット",
+   "results": [
+    "http://daiseki-mfg.co.jp/",
+    "http://www.daiseki.co.jp/",
+    "https://www.dai-seki.co.jp/service/product/",
+    "http://dai-seki.co.jp/",
+    "https://ja.nc-net.or.jp/company/47504/product/detail/253631/",
+    "https://daiseki-mfg.co.jp/plan/",
+    "https://daisei-kk.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ダイセキ 本社 会社概要 事業内容",
+   "results": [
+    "http://www.daiseki.co.jp/profile/profile.html",
+    "https://www.daiseki.co.jp/business/",
+    "https://www.dai-seki.co.jp/company/about/",
+    "https://www.daiseki-eco.co.jp/profile/office/main.html",
+    "https://job.mynavi.jp/28/pc/search/corp104264/outline.html",
+    "https://www.daiseki-eco.co.jp/profile/summary.html",
+    "http://dai-seki.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ダイセキ 本社 お問い合わせ メール",
+   "results": [
+    "https://www.daiseki.co.jp/contact/",
+    "https://www.dai-seki.co.jp/contact/",
+    "https://daiseki-mfg.co.jp/contact/",
+    "http://dai-seki.co.jp/",
+    "https://www.daiseki-eco.co.jp/contact",
+    "https://syncmof.com/contact/",
+    "https://www.daiseki-mcr.com/mail.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ダイセキ 本社",
+   "results": [
+    "https://note.com/maron04/n/na78a4f15a3fa",
+    "https://note.com/cadiracm/n/nc7d9bd49cddc",
+    "https://money.note.com/companies/9793",
+    "https://note.com/asahikokura0805/n/nbe9561d5ad50",
+    "https://note.com/pocoa_420/n/n4d6e6b003b23",
+    "https://note.com/dhkabukishibe/n/n44beed45ea04",
+    "https://note.com/capital_democra/n/ncae0d39d34e1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ダイセキ 本社",
+   "results": [
+    "https://x.com/DaisekiMCR",
+    "https://x.com/listedcorp_inc/status/2082222523547365662",
+    "https://x.com/che4305/status/2054894148726186457",
+    "https://x.com/chukei_news/status/2055027171127922716",
+    "https://x.com/daiseki_saiyou",
+    "https://x.com/daiseki_saiyou/with_replies",
+    "https://about.x.com/ja"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ダイセキ 本社",
+   "results": [
+    "https://jp.linkedin.com/company/（株）ダイセキ",
+    "https://jp.linkedin.com/company/（株）ダイセキ環境ソリューション",
+    "https://www.linkedin.com/company/nikken-sekkei-ltd",
+    "https://www.linkedin.com/company/eisaiglobal/",
+    "https://jp.linkedin.com/in/秀貴-柱-160072135",
+    "https://jp.linkedin.com/in/耀太朗-瀧上-4a2b6438a",
+    "https://jp.linkedin.com/in/公彦-廣瀬-b564a4354"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ダイセキ 本社",
+   "results": [
+    "https://www.facebook.com/61550548197156/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/pages/株式会社ダイセキ/198347950345156/",
+    "https://www.facebook.com/public/株式会社ダイセキ環境ソリューション/",
+    "https://www.facebook.com/daiseki.reed/",
+    "https://www.facebook.com/Dai-Seki-Co-Ltd-484195931782364/",
+    "https://www.facebook.com/reel/350919257318899/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ダイセキ 本社 note 社長",
+   "results": [
+    "https://the-shashi.com/tse/9793/ceo/",
+    "https://kigyo-scope.jp/company/9793/ceo/",
+    "http://www.daiseki.co.jp/profile/profile.html",
+    "https://shachojp.com/p/daiseki",
+    "https://the-shashi.com/tse/9793/executives/ceo/yamamoto-tetsuya/",
+    "https://open-keieisha-db.com/executives/yamamoto-tetsuya",
+    "https://www.japanmetal.com/news-to20260602149227.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ダイセキ 本社 X 投稿",
+   "results": [
+    "https://x.com/DaisekiMCR",
+    "https://x.com/yaritsudaiseki",
+    "http://www.daiseki.co.jp/",
+    "https://search.yahoo.co.jp/realtime/search/ダイセキ/",
+    "https://www.daiseki.co.jp/profile/index.html",
+    "http://dai-seki.co.jp/",
+    "http://daiseiko.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部8頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部8頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部8頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部8頁・検索9回）"
+ }
+}

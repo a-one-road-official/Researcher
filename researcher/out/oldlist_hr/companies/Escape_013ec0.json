@@ -1,0 +1,1774 @@
+{
+ "name": "Escape",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Software / SaaS｜未接触",
+ "researched_at": "2026-12-01T05:08:01.373528+00:00",
+ "official_url": "https://escape.tech",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$23,000",
+    "url": "https://prospeo.io/c/escape-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$3,900,000",
+    "url": "https://prospeo.io/c/escape-revenue",
+    "pass": 3
+   },
+   {
+    "label": "Total raised",
+    "value": "$6M",
+    "url": "https://getlatka.com/companies/escape.tech",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "1524 Fell St, San Francisco, California 94117, US",
+    "url": "https://prospeo.io/c/escape-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Replace legacy scanners and manual offensive security processes with AI agents that discover, test, and remediate directly in your engineering workflows.",
+    "url": "https://escape.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Replace legacy DAST with business-logic-aware testing that improves over time and helps your team remediate real, exploitable vulnerabilities.",
+    "url": "https://escape.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Replace manual pentest and bug bounty programs with a solution that scales.",
+    "url": "https://escape.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "80% SECURITY REVIEW CYCLE IMPROVEMENT",
+    "url": "https://escape.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "3900% Coverage improvement over legacy solutions",
+    "url": "https://escape.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Security isn't a checklist. It's a continuous program.",
+    "url": "https://escape.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Business logic testing: We test workflows, access control, and multi-step processes, not just payloads",
+    "url": "https://escape.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "PROVE EXPLOITABILITY AT SCALE",
+    "url": "https://escape.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Proof of exploitability: Screenshots, execution logs, and attack path validation",
+    "url": "https://escape.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Regression testing: Ingest bug bounty findings; AI reproduces them to prevent recurrence",
+    "url": "https://escape.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Not \"use input validation.\" Real code suggestions tailored to React, Django, Spring Boot; whatever they are using.",
+    "url": "https://escape.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Visual Proof: Screenshots & graphs showing the exploit path. Engineers see how it's vulnerable, not just that it's vulnerable.",
+    "url": "https://escape.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Automate your security program, not just your SCANS",
+    "url": "https://escape.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Fully programmable: Public API, CLI, and MCP Server. If the platform can do it, your scripts can too.",
+    "url": "https://escape.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Audit-ready reports with proof of testing in one click",
+    "url": "https://escape.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "“The time-to-value ratio is just 100% there. While most DAST scanners on the market are built for Web Applications, Escape DAST is purpose-built to protect APIs on top of Web Applications.”",
+    "url": "https://escape.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "of a security testing process for a Head of AppSec & Offensive security team",
+    "url": "https://escape.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Escape's IDOR scanning and multi-tenant capabilities set it apart from other security testing solutions and allow us to test multiple scenarios. AI-based authentication and project-scoped permissions significantly reduce the onboarding time and efforts.\"",
+    "url": "https://escape.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "“Escape addressed a gap in our AppSec program which couldn't be addressed with our current AppSec tool”",
+    "url": "https://escape.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Replacement of manual pentesting process that previously took five days",
+    "url": "https://escape.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Coverage improvement over legacy solutions",
+    "url": "https://escape.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Replace legacy scanners and manual offensive security processes with AI agents that discover, test, and remediate directly in your engineering workflows.",
+    "url": "https://escape.tech/blog/tag/case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Run continuous AI-powered pentesting that learns your business, proves exploitability, and delivers reports that auditors and engineers can act on.",
+    "url": "https://escape.tech/blog/tag/case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Listen to other practitioners’ stories",
+    "url": "https://escape.tech/blog/tag/case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Compliance was in the product from day one, which meant a pentest in year one. Here is how they scoped it, ran it in hours with Escape, and made sure they're ready for their SOC 2 Type II audit.",
+    "url": "https://escape.tech/blog/tag/case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Practitioners share their thoughts",
+    "url": "https://escape.tech/blog/tag/case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Amp is building the AI hiring team for frontline employers. Compliance was in the product from day one, which meant a pentest in year one. Here is how they scoped it, ran it in hours with Escape, and made sure they're ready for their SOC 2 Type II audit.",
+    "url": "https://escape.tech/blog/tag/case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Security scanning that doesn't feel like going to the dentist. See how Bridgetech Group uses Escape for authenticated security testing and API scanning, replacing costly manual pentests with customer-ready security evidence for ISO 27001 and enterprise procurement.",
+    "url": "https://escape.tech/blog/tag/case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "In a recent webinar on \"From Business Logic Vulnerabilities to Actionable Insights: AI-powered Pentesting + ASM in Action,\" Andrew Orr Erwing, Manager of Security Engineering (AppSec) at Applied Systems, shared his team's journey in modernizing their application security approach.",
+    "url": "https://escape.tech/blog/tag/case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "For organizations that have grown rapidly through acquisitions, application security can become a labyrinth of complexity. Applied Systems found themselves facing this exact challenge—a sprawling tech infrastructure w",
+    "url": "https://escape.tech/blog/tag/case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "AI is now deeply embedded in software development workflows, and the implications for application security teams are profound. Gone are the days when engineers wrote every line of code themselves, fully understanding the rationale and risks behind each implementation. Today, developers are working side-by-side with tools l",
+    "url": "https://escape.tech/blog/tag/case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "April 25, 2025",
+    "url": "https://escape.tech/blog/tag/case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: How Sungage Financial improved their application security within 1 week",
+    "url": "https://escape.tech/blog/tag/case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Sungage Financial chose Escape's API security solution to secure their new GraphQL APIs. Escape’s easy setup, actionable remediation, and GraphQL support enabled comprehensive risk evaluation and swift vulnerability fixes, enhancing security and efficiency.",
+    "url": "https://escape.tech/blog/tag/case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: How Thinkific has achieved enterprise-grade GraphQL security with Escape",
+    "url": "https://escape.tech/blog/tag/case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Proprietary Business Logic Security Testing Algorithm",
+    "url": "https://escape.tech/blog/tag/case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Replace legacy scanners and manual offensive security processes with AI agents that discover, test, and remediate directly in your engineering workflows.",
+    "url": "https://escape.tech/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Run continuous AI-powered pentesting that learns your business, proves exploitability, and delivers reports that auditors and engineers can act on.",
+    "url": "https://escape.tech/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Listen to other practitioners’ stories",
+    "url": "https://escape.tech/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Compliance was in the product from day one, which meant a pentest in year one. Here is how they scoped it, ran it in hours with Escape, and made sure they're ready for their SOC 2 Type II audit.",
+    "url": "https://escape.tech/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Practitioners share their thoughts",
+    "url": "https://escape.tech/partners",
+    "pass": 1
+   },
+   {
+    "quote": "From CI/CD pipelines to security platforms to AI-assisted IDEs, Escape slots into the tools teams already live in. Our technology partners get a production-ready integration that makes their platform more complete — and more indispensable.",
+    "url": "https://escape.tech/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Escape has a unique approach that discovers application’s execution context and understands business logic. Built internally by our Security and AI Research teams.",
+    "url": "https://escape.tech/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Replace legacy DAST with business-logic-aware testing that improves over time and helps your team remediate real, exploitable vulnerabilities.",
+    "url": "https://escape.tech/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Replace manual pentest and bug bounty programs with a solution that scales. Find and fix complex web security issues while reducing costs.",
+    "url": "https://escape.tech/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Proprietary Business Logic Security Testing Algorithm",
+    "url": "https://escape.tech/partners",
+    "pass": 1
+   },
+   {
+    "quote": "We're not a scanner that runs once a quarter. We want to empower security teams to run a program that",
+    "url": "https://escape.tech/about",
+    "pass": 1
+   },
+   {
+    "quote": "Hard problems. Real impact.",
+    "url": "https://escape.tech/about",
+    "pass": 1
+   },
+   {
+    "quote": "Offensive security is one of the fastest-moving areas in tech. The problems we're solving don't have textbook answers yet.",
+    "url": "https://escape.tech/about",
+    "pass": 1
+   },
+   {
+    "quote": "No one waits to be told what to build. If you see a problem, you fix it. If you see an opportunity, you take it.",
+    "url": "https://escape.tech/about",
+    "pass": 1
+   },
+   {
+    "quote": "We're based across Europe and the US — close enough to the security teams we protect, wherever they are.",
+    "url": "https://escape.tech/about",
+    "pass": 1
+   },
+   {
+    "quote": "We care about the product and the people using it",
+    "url": "https://escape.tech/about",
+    "pass": 1
+   },
+   {
+    "quote": "Premier startup accelerator",
+    "url": "https://escape.tech/about",
+    "pass": 1
+   },
+   {
+    "quote": "Former CPO & President, Datadog General Partner at ICONIQ Capital",
+    "url": "https://escape.tech/about",
+    "pass": 1
+   },
+   {
+    "quote": "Irregular Expressions",
+    "url": "https://escape.tech/about",
+    "pass": 1
+   },
+   {
+    "quote": "VP Marketing at Strapi",
+    "url": "https://escape.tech/about",
+    "pass": 1
+   },
+   {
+    "quote": "We're looking for people who want to work on hard security problems and ship things that matter to the teams using them every day.",
+    "url": "https://escape.tech/about",
+    "pass": 1
+   },
+   {
+    "quote": "Replace legacy scanners and manual offensive security processes with AI agents that discover, test, and remediate directly in your engineering workflows.",
+    "url": "https://escape.tech/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Run continuous AI-powered pentesting that learns your business, proves exploitability, and delivers reports that auditors and engineers can act on.",
+    "url": "https://escape.tech/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Listen to other practitioners’ stories",
+    "url": "https://escape.tech/careers",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by 2000+ security teams worldwide",
+    "url": "https://escape.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study - Escape - Application Security & Offensive Security Blog (Page 1)",
+    "url": "https://escape.tech/blog/tag/case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore posts about Case Study.",
+    "url": "https://escape.tech/blog/tag/case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: How Escape helps the French Football Federation secure the development of its online services",
+    "url": "https://escape.tech/blog/tag/case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: How Sungage Financial improved their application security within 1 week",
+    "url": "https://escape.tech/blog/tag/case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: How Lightspeed ensures full security compliance with Escape",
+    "url": "https://escape.tech/blog/tag/case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: How Escape enhanced Shine's application security",
+    "url": "https://escape.tech/blog/tag/case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: How Thinkific has achieved enterprise-grade GraphQL security with Escape",
+    "url": "https://escape.tech/blog/tag/case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the teams that take security seriously",
+    "url": "https://escape.tech/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 2000+ security teams worldwide",
+    "url": "https://escape.tech/solutions/api-security",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 2000+ security teams worldwide",
+    "url": "https://escape.tech/solutions/graphql-security-testing",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 2000+ security teams worldwide",
+    "url": "https://escape.tech/solutions/external-pentesting",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by security leaders worldwide",
+    "url": "https://escape.tech/solutions/role/cisos",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by financial services companies all over the world",
+    "url": "https://escape.tech/solutions/industry/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by healthcare companies all over the world",
+    "url": "https://escape.tech/solutions/industry/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by engineering and security teams",
+    "url": "https://escape.tech/solutions/industry/tech",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: How Thinkific has achieved enterprise-grade GraphQL security with Escape",
+    "url": "https://escape.tech/blog/tag/application-security-case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Case study: Achieving Enterprise-Grade GraphQL Security",
+    "url": "https://escape.tech/blog/case-study-thinkific/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: How Thinkific has achieved enterprise-grade GraphQL security with Escape",
+    "url": "https://escape.tech/blog/case-study-thinkific/",
+    "pass": 1
+   },
+   {
+    "quote": "For companies handling large volumes of sensitive user data, this case study emphasizes the need for robust security measures, regular vulnerability assessments, and prompt patching of known flaws. It also highlights the importance of having an effective incident response plan that includes clear communication with affected users.",
+    "url": "https://escape.tech/blog/4-lessons-from-application-security-case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: How Lightspeed ensures full security compliance with Escape",
+    "url": "https://escape.tech/blog/4-lessons-from-application-security-case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: How Escape enhanced Shine's application security",
+    "url": "https://escape.tech/blog/4-lessons-from-application-security-case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: How Thinkific has achieved enterprise-grade GraphQL security with Escape",
+    "url": "https://escape.tech/blog/4-lessons-from-application-security-case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: How Lightspeed ensures full security compliance with Escape",
+    "url": "https://escape.tech/blog/case-study-how-lightspeed-ensures-full-security-compliance-with-escape/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: How Escape enhanced Shine's application security",
+    "url": "https://escape.tech/blog/case-study-shine/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: How Escape helps the French Football Federation secure the development of its online services",
+    "url": "https://escape.tech/blog/case-study-shine/",
+    "pass": 1
+   },
+   {
+    "quote": "This is the escape hatch exactly as imagined and often seen in movies and the like. It is mandatory to install this in 'emergency elevators' used by fire departments, especially during disasters.",
+    "url": "https://note.com/tonton_security/n/n5b248eabf1cc?hl=en",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "For organizations that have grown rapidly through acquisitions, application security can become a labyrinth of complexity. Applied Systems found themselves facing this exact challenge—a sprawling tech infrastructure w",
+    "url": "https://escape.tech/blog/tag/case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Escape runs continuous AI pentesting against your REST and GraphQL APIs. Every finding arrives with the request chain that proved it and a fix written for your framework.",
+    "url": "https://escape.tech/solutions/api-security",
+    "pass": 1
+   },
+   {
+    "quote": "Each finding carries the request chain, a screenshot, and an exploration graph, so an engineer can see how it was exploited without reproducing it themselves.",
+    "url": "https://escape.tech/solutions/api-security",
+    "pass": 1
+   },
+   {
+    "quote": "Remediation becomes part of the process, not an afterthought.",
+    "url": "https://escape.tech/solutions/graphql-security-testing",
+    "pass": 1
+   },
+   {
+    "quote": "An external network pentest answers one question. What could someone outside your network, with no credentials and no internal access, get through? Escape answers it continuously, and carries every finding through to a confirmed fix.",
+    "url": "https://escape.tech/solutions/external-pentesting",
+    "pass": 1
+   },
+   {
+    "quote": "This is the part that decides whether anything gets fixed. So every exposed asset carries the context that settles it: where it was found, which region and business unit owns it, what environment it lives in, whether it should be public at all.",
+    "url": "https://escape.tech/solutions/external-pentesting",
+    "pass": 1
+   },
+   {
+    "quote": "New acquisition, new product line, new team onboarded next quarter, sound familiar? Through powerful integrations, public API, command line tooling, and custom reporting you can automate the security onboarding and risk reduction that used to take months.",
+    "url": "https://escape.tech/solutions/external-pentesting",
+    "pass": 1
+   },
+   {
+    "quote": "Proof arrives in a PDF, weeks after the test.",
+    "url": "https://escape.tech/solutions/external-pentesting",
+    "pass": 1
+   },
+   {
+    "quote": "Every issue carries a first-seen date, the proof, the remediation and the confirmed retest that closed it.",
+    "url": "https://escape.tech/solutions/external-pentesting",
+    "pass": 1
+   },
+   {
+    "quote": "Escape is part of making sure we have some good penetration testing against our GraphQL APIs. We found it to be very helpful.",
+    "url": "https://escape.tech/solutions/industry/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "For organizations that have grown rapidly through acquisitions, application security can become a labyrinth of complexity. Applied Systems found themselves facing this exact challenge—a sprawling tech infrastructure w",
+    "url": "https://escape.tech/blog/tag/application-security-case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": ", a fast-scaling SaaS company known for its document automation platform. Nick oversees everything from infrastructure to AppSec, guiding the org through growth, compliance, and IPO readiness. With his dual lens on IT operations and application security, he’s particularly tuned in to how AI is transforming development teams and the tools they rely on.",
+    "url": "https://escape.tech/blog/webinar-recap-securing-ai-driven-applications-with-dast/",
+    "pass": 1
+   },
+   {
+    "quote": "With their current collaboration's success, Aleksandr looks forward to continuing his partnership with Escape. He found Escape to be a crucial part of their GraphQL security efforts.",
+    "url": "https://escape.tech/blog/case-study-thinkific/",
+    "pass": 1
+   },
+   {
+    "quote": "(General Data Protection Regulation). Non-compliance with these regulations can carry severe penalties.",
+    "url": "https://escape.tech/blog/case-study-how-lightspeed-ensures-full-security-compliance-with-escape/",
+    "pass": 1
+   },
+   {
+    "quote": "is the online banking subsidiary of",
+    "url": "https://escape.tech/blog/case-study-shine/",
+    "pass": 1
+   },
+   {
+    "quote": "His poetry, including this collection, often merges spiritual inquiry with personal narrative and attention to the ordinary.",
+    "url": "https://grokipedia.com/page/escape_this_crazy_life_of_tears_japan_july_2010_(book)",
+    "pass": 3
+   },
+   {
+    "quote": "His work often carries a tone of uncertainty, wonder, and warmth, unintentionally tracing intimate religious experience through its focus on words as they sound and appear on the page.",
+    "url": "https://grokipedia.com/page/escape_this_crazy_life_of_tears_japan_july_2010_(book)",
+    "pass": 3
+   },
+   {
+    "quote": "The Narrow Roads of Japan",
+    "url": "https://grokipedia.com/page/escape_this_crazy_life_of_tears_japan_july_2010_(book)",
+    "pass": 3
+   },
+   {
+    "quote": "It shares strong affinities with his earlier The Narrow Roads of Japan (1998), a book-length travel poem loosely modeled on Matsuo Bashō's Oku no Hosomichi, as both use poetic sequences to record journeys through Japan while blending vivid daily details with spiritual and existential reflection.",
+    "url": "https://grokipedia.com/page/escape_this_crazy_life_of_tears_japan_july_2010_(book)",
+    "pass": 3
+   },
+   {
+    "quote": "normanfischer.org/books-poetry/the-narrow-roads-of-japan",
+    "url": "https://grokipedia.com/page/escape_this_crazy_life_of_tears_japan_july_2010_(book)",
+    "pass": 3
+   },
+   {
+    "quote": "Escape Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/escape-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Escape",
+    "url": "https://prospeo.io/c/escape-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/escape-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/escape-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/escape-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Escape?",
+    "url": "https://prospeo.io/c/escape-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Escape generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/escape-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/escape-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/escape-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Escape have?",
+    "url": "https://prospeo.io/c/escape-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/escape-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Escape Revenue 2025: $4.4M Est., $6M Raised",
+    "url": "https://getlatka.com/companies/escape.tech",
+    "pass": 3
+   },
+   {
+    "quote": "Escape has not published its revenue. GetLatka estimates it at about $4.4M a year (July 2025).",
+    "url": "https://getlatka.com/companies/escape.tech",
+    "pass": 3
+   },
+   {
+    "quote": "Escape CEO & employees",
+    "url": "https://getlatka.com/companies/escape.tech",
+    "pass": 3
+   },
+   {
+    "quote": "Tristan Kalos is CEO of Escape. Escape has 40 employees (July 2025, LinkedIn).",
+    "url": "https://getlatka.com/companies/escape.tech",
+    "pass": 3
+   },
+   {
+    "quote": "What is Escape's revenue?",
+    "url": "https://getlatka.com/companies/escape.tech",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Escape's revenue at about",
+    "url": "https://getlatka.com/companies/escape.tech",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Escape have?",
+    "url": "https://getlatka.com/companies/escape.tech",
+    "pass": 3
+   },
+   {
+    "quote": "employees as of July 2025, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/escape.tech",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/escape.tech",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/escape.tech",
+    "pass": 3
+   },
+   {
+    "quote": "It was listed for next-day delivery, but since I ordered in the evening, the arrival was pushed back by a day.",
+    "url": "https://note.com/tomajp_1973/n/nf728679a0dbd?hl=en",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Email the Escape team",
+    "url": "https://escape.tech/partners",
+    "pass": 1
+   },
+   {
+    "quote": ", a social platform that gained popularity after Elon Musk's takeover of Twitter. This vulnerability allowed hackers to access extensive user data, including names, usernames, bios, email addresses, IP addresses, and phone numbers. More alarmingly, the exploit could also reveal hashed passwords and 2FA codes, potentially enabling account hijacking.",
+    "url": "https://escape.tech/blog/4-lessons-from-application-security-case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Spoutible responded by confirming that no decrypted passwords or direct messages were leaked. However, they acknowledged that email addresses and some phone numbers were scraped. The platform has since rectified the vulnerability and advised users to change their passwords and reset two-factor authentication (2FA) settings.",
+    "url": "https://escape.tech/blog/4-lessons-from-application-security-case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "and was being sold on a dark web hacker forum. The data included emails, usernames, full names, and other account information. Atlassian, Trello's parent company, confirmed that there was no unauthorized access to Trello’s systems. Instead, the data was obtained by exploiting a",
+    "url": "https://escape.tech/blog/4-lessons-from-application-security-case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": ", using email addresses from previous breach corpuses to query public profile information.",
+    "url": "https://escape.tech/blog/4-lessons-from-application-security-case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": ". A hacker, known as 'dawnofdevil,' exploited a vulnerability in Hathway's Laravel framework application to access sensitive user data. The leaked database was initially claimed to include details of over 41 million customers, comprising names, email addresses, phone numbers, home addresses, customer registration forms, Aadhaar card copies, and KYC data. However, upon",
+    "url": "https://escape.tech/blog/4-lessons-from-application-security-case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "In a rare move, the hacker developed a dark web search engine, allowing individuals to check if their data, including emails and phone numbers, was exposed. This tool represents an unusual level of engagement by a hacker with the consequences of their actions, providing potential victims a means to assess their exposure.",
+    "url": "https://escape.tech/blog/4-lessons-from-application-security-case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/escape-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "株式会社小学館ミュージック＆デジタルエンタテイメントとともに設立した体験開発アライアンス",
+    "url": "https://escape.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "8番出口 x 東京メトロ 脱出ゲーム",
+    "url": "https://escape.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "二宮和也主演・カンヌ映画祭選出映画『8番出口』と東京メトロのコラボによる広域屋内周遊型謎解きゲーム",
+    "url": "https://escape.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "東京メトロ駅構内を舞台に「異変」を見つけ出す没入型体験",
+    "url": "https://escape.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "代表作にColorfuls、映画『８番出口』東京メトロ脱出ゲームなど",
+    "url": "https://escape.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "〒140-0001 東京都品川区北品川4丁目8番33号 FRONT",
+    "url": "https://escape.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本最安値の実質手数料宣言で加盟事業者を支援！ | ESCAPE株式会社のプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000186.000148619.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本最安値の実質手数料宣言で加盟事業者を支援！",
+    "url": "https://prtimes.jp/main/html/rd/p/000000186.000148619.html",
+    "pass": 3
+   },
+   {
+    "quote": "ESCAPE株式会社（所在地：東京都品川区、統括プロデューサー 佐々木 翼）が運営する体験型コンテンツの統合プラットフォーム「ESCAPE.ID」は、会員数が19万人を突破したことをお知らせします",
+    "url": "https://prtimes.jp/main/html/rd/p/000000186.000148619.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本最安値の実質手数料宣言！／ESCAPE.IDのご利用・導入について",
+    "url": "https://prtimes.jp/main/html/rd/p/000000186.000148619.html",
+    "pass": 3
+   },
+   {
+    "quote": "体験業界の、体験業界による、体験業界のためのチケットサービスであるESCAPE.IDは、電子チケット実質手数料の日本最安値を維持することを目指す宣言を行っております",
+    "url": "https://prtimes.jp/main/html/rd/p/000000186.000148619.html",
+    "pass": 3
+   },
+   {
+    "quote": "所在地：東京都品川区北品川3丁目6丁目6号",
+    "url": "https://prtimes.jp/main/html/rd/p/000000186.000148619.html",
+    "pass": 3
+   },
+   {
+    "quote": "ESCAPE それは誘拐のはずだった｜日本テレビ",
+    "url": "https://www.ntv.co.jp/escape/",
+    "pass": 3
+   },
+   {
+    "quote": "Escape This Crazy Life of Tears: Japan, July 2010 (book) — Grokipedia",
+    "url": "https://grokipedia.com/page/escape_this_crazy_life_of_tears_japan_july_2010_(book)",
+    "pass": 3
+   },
+   {
+    "quote": "Escape This Crazy Life of Tears: Japan, July 2010",
+    "url": "https://grokipedia.com/page/escape_this_crazy_life_of_tears_japan_july_2010_(book)",
+    "pass": 3
+   },
+   {
+    "quote": "A trip to Japan in July 2010 inspired the poetic journal Escape This Crazy Life of Tears: Japan, July 2010, published in 2014.",
+    "url": "https://grokipedia.com/page/escape_this_crazy_life_of_tears_japan_july_2010_(book)",
+    "pass": 3
+   },
+   {
+    "quote": "In July 2010, poet and Zen priest Norman Fischer traveled to Kyoto, Japan, to visit temples and meet with fellow practitioners.",
+    "url": "https://grokipedia.com/page/escape_this_crazy_life_of_tears_japan_july_2010_(book)",
+    "pass": 3
+   },
+   {
+    "quote": "The visit reflected Fischer's ongoing connection to Japanese Zen traditions, including a brief prior engagement seen in his 1998 work",
+    "url": "https://grokipedia.com/page/escape_this_crazy_life_of_tears_japan_july_2010_(book)",
+    "pass": 3
+   },
+   {
+    "quote": "The Narrow Roads of Japan",
+    "url": "https://grokipedia.com/page/escape_this_crazy_life_of_tears_japan_july_2010_(book)",
+    "pass": 3
+   },
+   {
+    "quote": "Escape This Crazy Life of Tears: Japan, July 2010 continues Norman Fischer's practice of travel-inspired poetry, taking the form of a poetic journal from his 2010 Kyoto trip.",
+    "url": "https://grokipedia.com/page/escape_this_crazy_life_of_tears_japan_july_2010_(book)",
+    "pass": 3
+   },
+   {
+    "quote": "It shares strong affinities with his earlier The Narrow Roads of Japan (1998), a book-length travel poem loosely modeled on Matsuo Bashō's Oku no Hosomichi, as both use poetic sequences to record journeys through Japan while blending vivid daily details with spiritual and existential reflection.",
+    "url": "https://grokipedia.com/page/escape_this_crazy_life_of_tears_japan_july_2010_(book)",
+    "pass": 3
+   },
+   {
+    "quote": "Escape This Crazy Life of Tears: Japan, July 2010 is a poetic journal documenting poet and Zen priest Norman Fischer's travels to Kyoto in July 2010, during which he visited temples and met with fellow practitioners.",
+    "url": "https://grokipedia.com/page/escape_this_crazy_life_of_tears_japan_july_2010_(book)",
+    "pass": 3
+   },
+   {
+    "quote": "The work reflects his position as a Western Zen practitioner engaging directly with Japanese temple settings and fellow practitioners during his July 2010 Kyoto visit, allowing the poems to juxtapose traditional Eastern temple culture against a contemporary Western interpretive lens.",
+    "url": "https://grokipedia.com/page/escape_this_crazy_life_of_tears_japan_july_2010_(book)",
+    "pass": 3
+   },
+   {
+    "quote": "The book Escape This Crazy Life of Tears: Japan, July 2010 was published in paperback format by Tinfish Press on August 1, 2014.",
+    "url": "https://grokipedia.com/page/escape_this_crazy_life_of_tears_japan_july_2010_(book)",
+    "pass": 3
+   },
+   {
+    "quote": "normanfischer.org/books-poetry/the-narrow-roads-of-japan",
+    "url": "https://grokipedia.com/page/escape_this_crazy_life_of_tears_japan_july_2010_(book)",
+    "pass": 3
+   },
+   {
+    "quote": "amazon.com/Escape-Crazy-Life-Tears-Japan/dp/098918613X",
+    "url": "https://grokipedia.com/page/escape_this_crazy_life_of_tears_japan_july_2010_(book)",
+    "pass": 3
+   },
+   {
+    "quote": "books.google.com/books/about/Escape_this_Crazy_Life_of_Tears_Japan_Ju.html?id=hFjNoQEACAAJ",
+    "url": "https://grokipedia.com/page/escape_this_crazy_life_of_tears_japan_july_2010_(book)",
+    "pass": 3
+   },
+   {
+    "quote": "bookalley.com/products/escape-this-crazy-life-of-tears-japan-july-2010",
+    "url": "https://grokipedia.com/page/escape_this_crazy_life_of_tears_japan_july_2010_(book)",
+    "pass": 3
+   },
+   {
+    "quote": "The focus and endurance forged in Japan's exam wars only realize their true value outside the walls. The experience of devoting one's youth to the single metric of偏差値 (hensachi, standardized test deviation score) is not baggage to be discarded, but rather the starter equipment for establishing your own evaluation criteria in a market with no graders.",
+    "url": "https://note.com/natto1919/n/nbb11618b2df9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Do you remember the elevator entrapment incident that occurred this February (February 2026) at Tokyo Skytree?",
+    "url": "https://note.com/tonton_security/n/n5b248eabf1cc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "To briefly summarize the news, around 8:15 PM on February 22, 2026, an elevator at the Tokyo Skytree observation deck made an emergency stop while in operation. Twenty passengers were trapped about 30 meters above ground for approximately five and a half hours, and all were safely rescued around 2:02 AM the following day, the 23rd.",
+    "url": "https://note.com/tonton_security/n/n5b248eabf1cc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This 'side exit' is exactly what was used in the rescue operation at Tokyo Skytree.",
+    "url": "https://note.com/tonton_security/n/n5b248eabf1cc?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ESCAPE それは誘拐のはずだった - Wikipedia — ESCAPE それは誘拐のはずだった ... 『ESCAPE それは誘拐のはずだった』（エスケイプ それはゆうかいのはずだった）は、2025年10月8日から12月10日まで 日本テレビ系 「水曜ドラマ」枠にて放送された テレビドラマ [2]。 主演は 桜田ひより と 佐野勇斗 [2]。",
+    "url": "https://ja.wikipedia.org/wiki/ESCAPE_それは誘拐のはずだった",
+    "pass": 3
+   },
+   {
+    "quote": "ESCAPE合同会社 — 私たちは、脱出ゲームをつくる会社ではありません。 謎解きとテクノロジーで、人々の日常を塗り替える。 ESCAPEは、リアル体験のインフラを構築し、 新しいエンターテインメントの形を提案します。",
+    "url": "https://escape.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ESCAPE.IDの会員数が19万人を突破。謎解き・脱出ゲーム・イマーシブな... — Oct 14, 2026 · 体験業界の、体験業界による、体験業界のためのチケットサービスであるESCAPE.IDは、電子チケット実質手数料の日本最安値を維持することを ...",
+    "url": "https://prtimes.jp/main/html/rd/p/000000186.000148619.html",
+    "pass": 3
+   },
+   {
+    "quote": "ESCAPE それは誘拐のはずだった｜日本テレビ — 「ESCAPE それは誘拐のはずだった」志田未来・影山優佳が共にクランクアップ！ 2人が演じたガンと莉里はなぜ一緒にいる!? その謎は最終回で明らかに STORY 2025.12.03",
+    "url": "https://www.ntv.co.jp/escape/",
+    "pass": 3
+   },
+   {
+    "quote": "ESCAPE.IDの会員数が19万人を突破。謎解き・脱出ゲーム・イマーシブな... — Oct 14, 2026 · 謎解き・脱出ゲーム・体験型コンテンツの統合プラットフォーム「ESCAPE.ID」のユーザー登録者数が、2026年10月14日現在190,000人を突破しました！",
+    "url": "https://www.asahi.com/and/pressrelease/16962648",
+    "pass": 3
+   },
+   {
+    "quote": "ESCAPE それは誘拐のはずだった - Wikipedia — 『ESCAPE それは誘拐のはずだった』（エスケイプ それはゆうかいのはずだった）は、2025年10月8日から12月10日まで 日本テレビ系 「水曜ドラマ」枠にて放送された テレビドラマ [2]。 主演は 桜田ひより と 佐野勇斗 [2]。 誘拐事件を契機に出会った2人を描くサスペンスドラマ [2]。 20歳の誕生日を迎えた八神製薬の社長令嬢・ 八神結以 は、バースデーパーティーを開くが、終了後に控室に戻ると主犯格の 斎藤丈治 が率いる誘拐犯グループの3人に誘拐される。",
+    "url": "https://ja.wikipedia.org/wiki/ESCAPE_それは誘拐のはずだった",
+    "pass": 3
+   },
+   {
+    "quote": "Escape This Crazy Life of Tears: Japan, July 2010 (book) — Escape This Crazy Life of Tears: Japan, July 2010 is a poetry collection by American poet and Zen priest Norman Fischer, published by Tinfish Press on August 1, 2014. The book functions as a poetic journal of Fischer's July 2010 trip to Kyoto, where…",
+    "url": "https://grokipedia.com/page/escape_this_crazy_life_of_tears_japan_july_2010_(book)",
+    "pass": 3
+   },
+   {
+    "quote": "THE 15 BEST Japan Escape Rooms (2026) - Tripadvisor — Sep 7, 2017 · As an avid fan of escape room games, I'm always on the hunt for new experiences — even in a foreign land like Japan. After hours of online research, I found several venues offering unique and challenging puzzles.",
+    "url": "https://www.tripadvisor.com/Attractions-g294232-Activities-c56-t208-Japan.html",
+    "pass": 3
+   },
+   {
+    "quote": "Real Escape Game in Japan | Created by SCRAP — Real Escape Game in the largest escape room concept of its kind in Japan, and owns the most content and escape outlets country-wide!",
+    "url": "https://realescapegame.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Escape - Customer Case Study — Escape partnered with Highly Persuasive (Marketing & Advertising) to solve key challenges. \"Escape - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/highly-persuasive/case-study/escape-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Escape - Customer Case Study — Escape partnered with ThinkPR (Public Relations and Communications) to solve key challenges. \"Escape - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/thinkpr/case-study/escape-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study - Escape - Application Security & Offensive ... — Jul 30, 2026 · See how Bridgetech Group uses Escape for authenticated security testing and API scanning, replacing costly manual pentests with customer-ready security evidence for ISO 27001 and enterprise procurement.",
+    "url": "https://escape.tech/blog/tag/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "41 The Escape Case Studies, Success Stories, & Customer ... — The Escape has a 4.8/5 star rating. Learn what their customers think, get 41 free case studies and more.",
+    "url": "https://www.featuredcustomers.com/vendor/escape-co/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Escape 2026 Company Profile: Valuation, Funding & Investors ...Escape Revenue, Funding & Valuation - prospeo.ioEscape Revenue 2025: $4.4M Est., $6M Raised - getlatka.comEscape – Competitor List & Expansion Signals – 2026 – ParisEscape Mail Revenue, Funding & Valuation - prospeo.ioEscape Technologies: $23.84M Funding & 77 Employees | MandosEscape Technologies 2026 Company Profile: Valuation, Fundin",
+    "url": "https://pitchbook.com/profiles/company/442610-29",
+    "pass": 3
+   },
+   {
+    "quote": "Escape Revenue, Funding & Valuation - prospeo.io — Escape has revenue of $1,000,000, estimated valuation of $3,200,000, $3,900,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/escape-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Escape Revenue 2025: $4.4M Est., $6M Raised - getlatka.com — Oct 30, 2026 · Escape 2025 estimated revenue: $4.4M. Total funding: $6M across 3 rounds. 40 employees. HQ: United States. Updated Oct 30, 2026.",
+    "url": "https://getlatka.com/companies/escape.tech",
+    "pass": 3
+   },
+   {
+    "quote": "Escape – Competitor List & Expansion Signals – 2026 – Paris — Escape is driven by estimated revenue of $6.9M, team of around 40+ employees, active in Paris, with a strong focus on scaling operations.",
+    "url": "https://compworth.com/company/escape",
+    "pass": 3
+   },
+   {
+    "quote": "Escape Mail Revenue, Funding & Valuation - prospeo.io — What are the revenues of Escape Mail? Escape Mail generates an estimated annual revenue of $513,330. This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/escape-mail-revenue",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "is composed as a poetic journal that documents Norman Fischer's experiences during his July 2010 trip to Kyoto through a series of poems.",
+    "url": "https://grokipedia.com/page/escape_this_crazy_life_of_tears_japan_july_2010_(book)",
+    "pass": 3
+   },
+   {
+    "quote": "It shares strong affinities with his earlier The Narrow Roads of Japan (1998), a book-length travel poem loosely modeled on Matsuo Bashō's Oku no Hosomichi, as both use poetic sequences to record journeys through Japan while blending vivid daily details with spiritual and existential reflection.",
+    "url": "https://grokipedia.com/page/escape_this_crazy_life_of_tears_japan_july_2010_(book)",
+    "pass": 3
+   },
+   {
+    "quote": "The book presents a series of poems that record the trip, blending inner reflections with vivid observations of daily life encountered along the way.",
+    "url": "https://grokipedia.com/page/escape_this_crazy_life_of_tears_japan_july_2010_(book)",
+    "pass": 3
+   },
+   {
+    "quote": "Fischer's poems actively link historical Buddhist traditions with immediate experiences, creating a sense of temporal blending that underscores continuity amid change.",
+    "url": "https://grokipedia.com/page/escape_this_crazy_life_of_tears_japan_july_2010_(book)",
+    "pass": 3
+   },
+   {
+    "quote": "The work reflects his position as a Western Zen practitioner engaging directly with Japanese temple settings and fellow practitioners during his July 2010 Kyoto visit, allowing the poems to juxtapose traditional Eastern temple culture against a contemporary Western interpretive lens.",
+    "url": "https://grokipedia.com/page/escape_this_crazy_life_of_tears_japan_july_2010_(book)",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Escape \"Within-the-Walls Optimization\"｜納豆 @Z世代上京上昇エリサ... What People Who Escape Within-the-Walls Optimization Gain The moment you step outside the walls, the currency of hensachi becomes non-convertible. In the real market, test papers with pre-prepared correct answers simply do not exist. This is precisely where the assets of exam preparation come into play. The experience of riding emotional hig",
+    "url": "https://note.com/natto1919/n/nbb11618b2df9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Do the 'Elevator Ceiling Escape Hatches' Seen in Movies ... Nov 21, 2026 · This is the escape hatch exactly as imagined and often seen in movies and the like. It is mandatory to install this in 'emergency elevators' used by fire departments, especially during disasters.",
+    "url": "https://note.com/tonton_security/n/n5b248eabf1cc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Lv.5｜note 【本日の一作】魔女が処刑されるまで、あと5分 【本日の一作】Point & Click Test - Godot Edition 【本日の一作】Puzzle Parking Escape",
+    "url": "https://note.com/lv5escape",
+    "pass": 3
+   },
+   {
+    "quote": "A Cat's Escape｜とむ／両親と同居始めました Between the cat I brought with me 🐱 and the cat my mother brought with her 🐱, we have a total of four cats.Except for my cat, the other three are always on the lookout for a chance to slip outside, so the humans are constantly careful about opening and closing windows and doors.Even so, they s",
+    "url": "https://note.com/tomajp_1973/n/nf728679a0dbd?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Escape \"Within-the-Walls Optimization\"｜納豆🔩@Z世代上京上昇エリサラの憂鬱",
+    "url": "https://note.com/natto1919/n/nbb11618b2df9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Escape \"Within-the-Walls Optimization\"",
+    "url": "https://note.com/natto1919/n/nbb11618b2df9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The focus and endurance forged in Japan's exam wars only realize their true value outside the walls. The experience of devoting one's youth to the single metric of偏差値 (hensachi, standardized test deviation score) is not baggage to be discarded, but rather the starter equipment for establishing your own evaluation criteria in a market with no graders.",
+    "url": "https://note.com/natto1919/n/nbb11618b2df9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The essence of the entrance exam game lies in \"within-the-walls optimization\"—processing the single correct answer prepared by the test maker as quickly as possible within a time limit. Inside the walls, the absolute currency of hensachi circulates, creating the illusion that as that number rises, your worth as a human being rises along with it. Yet look at the flip side: the processing capacity h",
+    "url": "https://note.com/natto1919/n/nbb11618b2df9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What People Who Escape Within-the-Walls Optimization Gain",
+    "url": "https://note.com/natto1919/n/nbb11618b2df9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The moment you step outside the walls, the currency of hensachi becomes non-convertible. In the real market, test papers with pre-prepared correct answers simply do not exist. This is precisely where the assets of exam preparation come into play. The experience of riding emotional highs and lows over practice exam score evaluations turns into resilience in situations where appraisals fluctuate. Th",
+    "url": "https://note.com/natto1919/n/nbb11618b2df9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Advantage People with Their Own Evaluation Framework Gain in the Market",
+    "url": "https://note.com/natto1919/n/nbb11618b2df9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The only thing to discard is the subordinate operating system that assumes, \"If I just guess the right answer someone else prepared, I'll be praised.\" The past receipt that is hensachi is not something to cling to, but something to spend completely. In a wilderness without graders, victory goes to those who use their own desires and strategies to build the new game itself. A place where the hierar",
+    "url": "https://note.com/natto1919/n/nbb11618b2df9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Do the 'Elevator Ceiling Escape Hatches' Seen in Movies Actually Exist? ── Four Emergency Rescue Exits Investigated Following News Reports｜施設警備員とんとん｜オフィスビルの設備用語事典",
+    "url": "https://note.com/tonton_security/n/n5b248eabf1cc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Do the 'Elevator Ceiling Escape Hatches' Seen in Movies Actually Exist? ── Four Emergency Rescue Exits Investigated Following News Reports",
+    "url": "https://note.com/tonton_security/n/n5b248eabf1cc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "施設警備員とんとん｜オフィスビルの設備用語事典",
+    "url": "https://note.com/tonton_security/n/n5b248eabf1cc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "1. The 'Side-by-Side Board Crossing' Rescue Method Learned from the News",
+    "url": "https://note.com/tonton_security/n/n5b248eabf1cc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Do you remember the elevator entrapment incident that occurred this February (February 2026) at Tokyo Skytree?",
+    "url": "https://note.com/tonton_security/n/n5b248eabf1cc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "To briefly summarize the news, around 8:15 PM on February 22, 2026, an elevator at the Tokyo Skytree observation deck made an emergency stop while in operation. Twenty passengers were trapped about 30 meters above ground for approximately five and a half hours, and all were safely rescued around 2:02 AM the following day, the 23rd.",
+    "url": "https://note.com/tonton_security/n/n5b248eabf1cc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The method used for this rescue was to 'pull an adjacent elevator alongside, and bridge the gap between the emergency doors of both cars with a board to allow passengers to transfer.'",
+    "url": "https://note.com/tonton_security/n/n5b248eabf1cc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "It was reported that it took about five and a half hours to complete the rescue due to factors such as the time required to restore the adjacent car (which had also experienced an emergency stop but was empty) and the failure of the intercom system.",
+    "url": "https://note.com/tonton_security/n/n5b248eabf1cc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "【本日の一作】魔女が処刑されるまで、あと５分",
+    "url": "https://note.com/lv5escape",
+    "pass": 3
+   },
+   {
+    "quote": "【本日の一作】Point & Click Test - Godot Edition",
+    "url": "https://note.com/lv5escape",
+    "pass": 3
+   },
+   {
+    "quote": "【本日の一作】Puzzle Parking Escape",
+    "url": "https://note.com/lv5escape",
+    "pass": 3
+   },
+   {
+    "quote": "「おい、ゲーム制作への意欲はどうなったんだ？」の巻",
+    "url": "https://note.com/lv5escape",
+    "pass": 3
+   },
+   {
+    "quote": "【本日の一作】BurrowsHotelの回転ドア",
+    "url": "https://note.com/lv5escape",
+    "pass": 3
+   },
+   {
+    "quote": "A Cat's Escape｜とむ／両親と同居始めました",
+    "url": "https://note.com/tomajp_1973/n/nf728679a0dbd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Between the cat I brought with me 🐱 and the cat my mother brought with her 🐱, we have a total of four cats.",
+    "url": "https://note.com/tomajp_1973/n/nf728679a0dbd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Except for my cat, the other three are always on the lookout for a chance to slip outside, so the humans are constantly careful about opening and closing windows and doors.",
+    "url": "https://note.com/tomajp_1973/n/nf728679a0dbd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Even so, they still manage to take advantage of any lapse and escape.",
+    "url": "https://note.com/tomajp_1973/n/nf728679a0dbd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In the midst of all that, two of them escaped last week.",
+    "url": "https://note.com/tomajp_1973/n/nf728679a0dbd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "One came back after about two hours and was waiting at the front door.",
+    "url": "https://note.com/tomajp_1973/n/nf728679a0dbd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The problem was the other one.",
+    "url": "https://note.com/tomajp_1973/n/nf728679a0dbd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Even before I moved in, I had heard stories about how it would escape and not return for several days.",
+    "url": "https://note.com/tomajp_1973/n/nf728679a0dbd?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "ESCAPE® (@escape) / X The legendary @_paulrodgers joined us at ESCAPE to shoot an episode of @HardRock 's show @thesong_tv! The full episode is out now - check out thesong.tv to watch!",
+    "url": "https://x.com/Escape",
+    "pass": 3
+   },
+   {
+    "quote": "Escape (@EscapeHalloween) / X The circus is calling, and your next Escape starts TOMORROW! 🎪🔪 Secure your #EscapeHalloween 2027 passes with just a $10 deposit. 🩸 See you next Halloween Weekend!",
+    "url": "https://x.com/escapehalloween",
+    "pass": 3
+   },
+   {
+    "quote": "EscapeTheFate (@EscapeTheFate) / X 📣 ANNOUNCEMENT 📣 We are going on tour with our friends @TheWordAlive @eyessettokillofficial @WeAreTheHaunt @SETTOSTUNband & @renesansband ! GA Tickets on sale Friday! VIP on sale now escapethefate.com",
+    "url": "https://x.com/EscapeTheFate",
+    "pass": 3
+   },
+   {
+    "quote": "Abyssal Escape (@AbyssalEscape) / X You can keep up with the game in the community discord, with more frequent sneaks and updates! Join the Abyssal Escape Discord Server!",
+    "url": "https://x.com/AbyssalEscape",
+    "pass": 3
+   },
+   {
+    "quote": "ESCAPE.ID ️謎解き ️脱出ゲーム on X: \" [警視庁x謎解き]官民連携PJ ... Nov 10, 2026 · 制作の舞台裏を語る対談も！ escape.id/guide/articles… SNSから始まる物語で、犯罪の手口を疑似体験。 全9エンディング！ 🎁リリース記念！ Amazonギフト券を抽選で 🔁この投稿をリポスト：1,100円分×10名様 🎮全クリポスト：1,100円分×110名様 締切：2027年1月10日23:59",
+    "url": "https://x.com/EscapeID/status/2120022431553511562",
+    "pass": 3
+   },
+   {
+    "quote": "ESCAPE.ID ️謎解き ️脱出ゲーム on X: \" https://t.co/l5RpyFLTcS会員... Oct 28, 2026 · 🎊 ESCAPE.ID 会員20万人突破記念 \\20日連続プレゼント祭り！ ／ #ESCAPE20万人祭り iPhone Duo、Switch 2、お寿司ペアお食事券など、 ツウな賞品が続々🎁11/1〜11/20毎日新しい企画を公開！",
+    "url": "https://x.com/EscapeID/status/2115398171060773278",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Escape - LinkedIn Escape is the only DAST that works with your modern stack and tests business logic instead of missing headers. It fits right into your modern stack, supporting modern web frameworks, APIs, CI/CD...",
+    "url": "https://www.linkedin.com/company/escapetech",
+    "pass": 3
+   },
+   {
+    "quote": "Aescape - LinkedIn Aescape | 19,520 followers on LinkedIn. Listen. Release. Repeat. | Aescape is a body intelligence company delivering Adaptive Body Therapy, powered by physical AI, robotics and leading operating ...",
+    "url": "https://www.linkedin.com/company/aescape",
+    "pass": 3
+   },
+   {
+    "quote": "Escape | LinkedIn Escape | Escape is the only DAST that works with your modern stack and tests business logic instead of missing headers. It fits right into your modern stack, supporting modern web frameworks, APIs, CI/CD, and Wiz without hassle. With Escape, you can: 1.",
+    "url": "https://qa.linkedin.com/products/escapetech-escape/",
+    "pass": 3
+   },
+   {
+    "quote": "Escape 60’ | LinkedIn Descubra pistas, decifre enigmas, teste suas habilidades, mas, acima de tudo, divirta-se com sua equipe! | O Escape 60 é uma empresa especializada em Escape Game, uma experiência indoor que traz...",
+    "url": "https://br.linkedin.com/company/escape60",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Escape Chambers | Des Moines IA - FacebookESCAPE, Centro de Fortalecimiento Familiar | San JuanEscape Room Secrets for Owners and Enthusiasts | FacebookEscape Room Operators - FacebookNew and used Mercury Mariner for sale | Facebook MarketplaceE 5 C 4 P 3 - Escape - The Journey Tribute - FacebookEscapology Escape Rooms | Clive IA - Facebook Aug 17, 2025 · Will the Seido-Kai shift the balance or wi",
+    "url": "https://www.facebook.com/escapechambers/",
+    "pass": 3
+   },
+   {
+    "quote": "ESCAPE, Centro de Fortalecimiento Familiar | San JuanEscape Room Secrets for Owners and Enthusiasts | FacebookEscape Room Operators - FacebookNew and used Mercury Mariner for sale | Facebook MarketplaceE 5 C 4 P 3 - Escape - The Journey Tribute - FacebookEscapology Escape Rooms | Clive IA - Facebook Nov 6, 2026 · Y lo más importante: mientras corres o caminas, apoyas a ESCAPE en su misión de preve",
+    "url": "https://www.facebook.com/escapeorg/",
+    "pass": 3
+   },
+   {
+    "quote": "Escape Room Secrets for Owners and Enthusiasts | Facebook 3 days ago · Featuring three unique, immersive escape room experiences, Escapades delivers unforgettable adventures filled with creative puzzles, challenging riddles, and engaging storylines designed for families, friends, corporate groups, and visitors of all ages. Our recent marketing initiatives are driving measurable results.",
+    "url": "https://business.facebook.com/groups/escaperoomexperts/",
+    "pass": 3
+   },
+   {
+    "quote": "Escape Room Operators - Facebook A private group for Escape Room Operators to discuss ideas, share stories from the field, or ask questions of other operators. This group is invite only.",
+    "url": "https://business.facebook.com/groups/EscapeRoomOperators/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://escape.tech/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://escape.tech/blog/tag/case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://escape.tech/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://escape.tech/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://escape.tech/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://escape.tech/solutions/api-security",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://escape.tech/solutions/graphql-security-testing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://escape.tech/solutions/external-pentesting",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://escape.tech/solutions/role/cisos",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://escape.tech/solutions/industry/financial-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://escape.tech/solutions/industry/healthcare",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://escape.tech/solutions/industry/tech",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://escape.tech/blog/tag/application-security-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://escape.tech/blog/webinar-recap-securing-ai-driven-applications-with-dast/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://escape.tech/blog/case-study-thinkific/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://escape.tech/blog/4-lessons-from-application-security-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://escape.tech/blog/case-study-how-lightspeed-ensures-full-security-compliance-with-escape/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://escape.tech/blog/case-study-shine/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://escape.tech/blog/content/images/size/w600/format/webp/2025/06/webinar-recap-securing-ai-driven-applications--1-.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://escape.tech/blog/content/images/2025/06/webinar-recap-securing-ai-driven-applications--1-.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/ESCAPE_%E3%81%9D%E3%82%8C%E3%81%AF%E8%AA%98%E6%8B%90%E3%81%AE%E3%81%AF%E3%81%9A%E3%81%A0%E3%81%A3%E3%81%9F",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://escape.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000186.000148619.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ntv.co.jp/escape/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acnnewswire.com/press-release/japanese/101731/%E7%B1%B3%E3%82%A2%E3%83%B3%E3%82%BD%E3%83%AD%E3%83%94%E3%83%83%E3%82%AF%E3%80%81%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA%E3%81%AE%E4%BB%A3%E8%A1%A8%E5%9F%B7%E8%A1%8C%E5%BD%B9%E7%A4%BE%E9%95%B7%E3%81%AB%E6%9D%B1%E6%A2%9D%E8%8B%B1%E4%BF%8A%E3%82%92%E4%BB%BB%E5%91%BD",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.kkhashi.com/blogs/detail/145/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/ESCAPE_%E3%81%9D%E3%82%8C%E3%81%AF%E8%AA%98%E6%8B%90%E3%81%AE%E3%81%AF%E3%81%9A%E3%81%A0%E3%81%A3%E3%81%9F",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://grokipedia.com/page/escape_this_crazy_life_of_tears_japan_july_2010_(book)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tripadvisor.com/Attractions-g294232-Activities-c56-t208-Japan.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ntv.co.jp/escape/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/highly-persuasive/case-study/escape-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/thinkpr/case-study/escape-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.salesforce.com/partners/become-a-partner/?bc=OTH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/442610-29",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/escape-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/escape.tech",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/escape",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/natto1919/n/nbb11618b2df9?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tonton_security/n/n5b248eabf1cc?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/lv5escape",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tomajp_1973/n/nf728679a0dbd?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Escape",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/escapehalloween",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/EscapeTheFate",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AbyssalEscape",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/escapetech",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/aescape",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://qa.linkedin.com/products/escapetech-escape/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://br.linkedin.com/company/escape60",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/escapechambers/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/escapeorg/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://business.facebook.com/groups/escaperoomexperts/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://business.facebook.com/groups/EscapeRoomOperators/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/EscapeID/status/2120022431553511562",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/EscapeID/status/2115398171060773278",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Escape 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ESCAPE_それは誘拐のはずだった",
+    "https://escape.jp/",
+    "https://prtimes.jp/main/html/rd/p/000000186.000148619.html",
+    "https://www.ntv.co.jp/escape/",
+    "https://www.asahi.com/and/pressrelease/16962648",
+    "https://www.giant-bicycles.com/jp/escape-rx-1-2027",
+    "https://www.giant-bicycles.com/jp/escape-r3-2027"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Escape 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://acnnewswire.com/press-release/japanese/101731/米アンソロピック、日本法人の代表執行役社長に東條英俊を任命",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Escape Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ESCAPE_それは誘拐のはずだった",
+    "https://grokipedia.com/page/escape_this_crazy_life_of_tears_japan_july_2010_(book)",
+    "https://www.tripadvisor.com/Attractions-g294232-Activities-c56-t208-Japan.html",
+    "https://www.ntv.co.jp/escape/",
+    "https://realescapegame.jp/",
+    "https://sweetescapejapan.com/",
+    "https://jp.escapenavigator.com/en",
+    "https://mydramalist.com/799952-escape-sore-wa-yukai-no-hazudatta"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Escape manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/highly-persuasive/case-study/escape-customer-case-study",
+    "https://www.casestudies.com/company/thinkpr/case-study/escape-customer-case-study",
+    "https://escape.tech/blog/tag/case-study/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.featuredcustomers.com/vendor/escape-co/case-studies",
+    "https://www.salesforce.com/customer-stories/",
+    "https://www.escapevelocityx.com/CaseStudies/Manufacturing"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Escape white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://aws.amazon.com/partners/programs/",
+    "https://www.seoreseller.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Escape founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/442610-29",
+    "https://prospeo.io/c/escape-revenue",
+    "https://getlatka.com/companies/escape.tech",
+    "https://compworth.com/company/escape",
+    "https://prospeo.io/c/escape-mail-revenue",
+    "https://mandos.io/data/companies/escape-technologies",
+    "https://pitchbook.com/profiles/company/268527-07"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Escape",
+   "results": [
+    "https://note.com/natto1919/n/nbb11618b2df9?hl=en",
+    "https://note.com/tonton_security/n/n5b248eabf1cc?hl=en",
+    "https://note.com/lv5escape",
+    "https://note.com/tomajp_1973/n/nf728679a0dbd?hl=en",
+    "https://tales.note.com/major_colt3687/wsth2inf9rrdp",
+    "https://note.com/ssss_starnight/n/nb08161c2a648?hl=en",
+    "https://note.com/consuloji_ch/n/nfc1fbf166fd3?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Escape",
+   "results": [
+    "https://x.com/Escape",
+    "https://x.com/escapehalloween",
+    "https://x.com/EscapeTheFate",
+    "https://x.com/AbyssalEscape",
+    "https://x.com/EscapeRoomETH",
+    "https://x.com/EscapeSpa2000",
+    "https://x.com/theescapegame"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Escape",
+   "results": [
+    "https://www.linkedin.com/company/escapetech",
+    "https://www.linkedin.com/company/aescape",
+    "https://qa.linkedin.com/products/escapetech-escape/",
+    "https://br.linkedin.com/company/escape60",
+    "https://za.linkedin.com/in/the-escape",
+    "https://in.linkedin.com/company/your-escape-story",
+    "https://in.linkedin.com/in/abhinav-zutshi-7213618"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Escape",
+   "results": [
+    "https://www.facebook.com/escapechambers/",
+    "https://www.facebook.com/escapeorg/",
+    "https://business.facebook.com/groups/escaperoomexperts/",
+    "https://business.facebook.com/groups/EscapeRoomOperators/",
+    "https://l.facebook.com/marketplace/category/search/?query=Mercury+Mariner",
+    "https://www.facebook.com/E5C4P3JourneyTribute/",
+    "https://www.facebook.com/escapologyclive/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Escape note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.instagram.com/escape_note/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.instagram.com/escape_note/reels/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://compalyze.co.jp/company/8010703006987",
+    "https://www.active-note.jp/nagasehayumi/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Escape X 投稿",
+   "results": [
+    "https://x.com/EscapeID/status/2120022431553511562",
+    "https://x.com/EscapeID/status/2115398171060773278",
+    "https://www.giant-bicycles.com/jp/escape-x",
+    "https://www.giant-bicycles.com/jp/escape-x-2027",
+    "https://bikeport.bike/【余裕のある走り】クロスバイクnewモデル　escape-x　入/",
+    "https://labomipost.com/",
+    "https://note.com/mgane/n/n1c0d7384c8a0"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式18頁／PDF・画像2件／外部41頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式18頁／PDF・画像2件／外部41頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式18頁／PDF・画像2件／外部41頁・検索12回）"
+ }
+}

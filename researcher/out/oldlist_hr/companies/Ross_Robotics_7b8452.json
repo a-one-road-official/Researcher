@@ -1,0 +1,921 @@
+{
+ "name": "Ross Robotics",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜返信あり",
+ "researched_at": "2026-12-01T04:39:17.680650+00:00",
+ "official_url": "https://www.ross-robotics.co.uk/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Optical, thermal, acoustic, UV, environmental data; everything, fused and analysed, giving operators real-time visibility, data analysis, and advanced insights, helping them move beyond traditional reactive interventions to efficient predictive maintenance.",
+    "url": "https://www.ross-robotics.co.uk/",
+    "pass": 1
+   },
+   {
+    "quote": "Our backgrounds span artificial intelligence, high-energy particle physics, signal processing, nuclear decommissioning, mechatronics, electronic engineering, software engineering, and user experience. And we have more than ten years’ experience delivering robots in scenarios as diverse as the Large Hadron Collider, Fukushima, Sellafield, and of course many HVDC installations.",
+    "url": "https://www.ross-robotics.co.uk/",
+    "pass": 1
+   },
+   {
+    "quote": "HVDC converter halls – up to 100m long, 60m wide, and 15m high – are inaccessible to humans during live operations 24/7/365. They contain sensitive equipment, and generate electromagnetic fields damaging to unprotected electronics.",
+    "url": "https://www.ross-robotics.co.uk/hvdc-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Purpose-built for the most demanding high-voltage environments. EXTRM operates autonomously, with manual control when operators want it, intelligent obstacle avoidance, EMF hardened, and a low profile designed to minimise arcing and flashover risk.",
+    "url": "https://www.ross-robotics.co.uk/hvdc-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Nine other formal technical certifications for predictable reliability and safety",
+    "url": "https://www.ross-robotics.co.uk/hvdc-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Environmental sensors for temperature, humidity and pressure",
+    "url": "https://www.ross-robotics.co.uk/hvdc-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Full documentation, operator training and certification.",
+    "url": "https://www.ross-robotics.co.uk/hvdc-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "The same expertise that put the only autonomous robot inside live HVDC converter halls is now being applied to HVAC infrastructure and substations, built around your specific assets, environment and commercial priorities.",
+    "url": "https://www.ross-robotics.co.uk/hvac-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "We’ve done this before. Our HVDC platform, EXTRM, began exactly this way: a specific customer need, developed into a proven, repeatable product.",
+    "url": "https://www.ross-robotics.co.uk/hvac-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Continuous, autonomous inspection changes the nature of the problem. Instead of discovering a fault when it causes an outage, operators know about it in advance: what the issue is, where it is, and what needs attention.",
+    "url": "https://www.ross-robotics.co.uk/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "That shifts maintenance from reactive to planned: a targeted intervention, scheduled and resourced in advance, with operators back up and running faster because the problem was identified in advance rather than diagnosed from scratch after the fact.",
+    "url": "https://www.ross-robotics.co.uk/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "The benefits compound. Greater predictability means:",
+    "url": "https://www.ross-robotics.co.uk/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Proactive, planned, managed intervention",
+    "url": "https://www.ross-robotics.co.uk/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Proven in the most demanding environments",
+    "url": "https://www.ross-robotics.co.uk/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Every deployment adds to a real-world dataset that no simulation can replicate, increasingly powering our predictive maintenance capability through AIDA.",
+    "url": "https://www.ross-robotics.co.uk/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Engineers solving a problem nobody else has solved",
+    "url": "https://www.ross-robotics.co.uk/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Join the only team in the world putting autonomous robots inside live, energised HVDC converter halls, solving problems in AI, robotics and data that don’t have existing playbooks.",
+    "url": "https://www.ross-robotics.co.uk/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We’re an engineering-led company: 85% of our team are engineers. If you want to work on hard, unsolved problems in real environments, this is that kind of place.",
+    "url": "https://www.ross-robotics.co.uk/careers",
+    "pass": 1
+   },
+   {
+    "quote": "You’ll be working alongside people with backgrounds spanning critical engineering, nuclear decommissioning, high-energy particle detection and enterprise-scale technology leadership: a small team solving problems most companies don’t even attempt.",
+    "url": "https://www.ross-robotics.co.uk/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We’re a productive, hands-on team. We deliver real solutions for real customers, and grid operators across the world depend on those systems to keep critical energy infrastructure running.",
+    "url": "https://www.ross-robotics.co.uk/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Models trained on real-world data nobody else has access to, from computer vision and component tracking to the predictive maintenance roadmap.",
+    "url": "https://www.ross-robotics.co.uk/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Particularly PCB design, PCB prototyping and assembly, production transfer, testing, documentation and ISO 9001.",
+    "url": "https://www.ross-robotics.co.uk/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Embedded, full stack, and cloud systems. Building AIDA, our platform for fleet management, data fusion and automated monitoring, alongside edge processing that makes real-time decisions possible on-site.",
+    "url": "https://www.ross-robotics.co.uk/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Product design from concept to production, rapid prototyping, hands-on skills (3D printing, laser cutting, metals and plastics fabrication), assembly and PDM.",
+    "url": "https://www.ross-robotics.co.uk/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Production engineering",
+    "url": "https://www.ross-robotics.co.uk/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Build optimisation, production at volume, scheduling, procurement, supply chain management, quality control, unit testing, certification and logistics.",
+    "url": "https://www.ross-robotics.co.uk/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Engineering to ISO 9001 and ISO 27001 standards, and process management that scales as we grow.",
+    "url": "https://www.ross-robotics.co.uk/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Studio Robotic Control | Centralized Camera Automation — Ross Video",
+    "url": "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Hyperconverged Routing & Signal Processing",
+    "url": "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Looking for a specific product?",
+    "url": "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Hyperconverged live production platform",
+    "url": "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Standalone production switchers",
+    "url": "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "pass": 3
+   },
+   {
+    "quote": "On-prem & cloud, all-in-one production systems",
+    "url": "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Multi-screen video processor",
+    "url": "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "pass": 3
+   },
+   {
+    "quote": "XPression Data Server",
+    "url": "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Multi-screen video display control",
+    "url": "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Virtual production control",
+    "url": "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Hyperconverged routing & processing",
+    "url": "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Modular signal processing platform",
+    "url": "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Profanity protection for live events",
+    "url": "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "pass": 3
+   },
+   {
+    "quote": "AES67 & ST 2110 gateways, HDMI converters, bypass protection",
+    "url": "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Master control, keyer, egress processor",
+    "url": "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Video Servers & Replay",
+    "url": "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Automated production control",
+    "url": "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Software audio patchbay & protocol conversion",
+    "url": "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Professional Audio Interface",
+    "url": "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Media server production suite",
+    "url": "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Ross Production Services",
+    "url": "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "pass": 3
+   },
+   {
+    "quote": "With our fleet of cost-effective, full service, remote-production vehicles, Ross Production Services (RPS) delivers consistent, high-quality video and audio content of sports and other live events.",
+    "url": "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Ross Creative and Professional Services",
+    "url": "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "pass": 3
+   },
+   {
+    "quote": "For XPression and Voyager customers in video, broadcast, and venue production, Rocket Surgery offers unmatched design, workflow, and data integration expertise.",
+    "url": "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "pass": 3
+   },
+   {
+    "quote": "spidercam broadcast-quality robotic camera solutions are suspended from a cable-driven system to provide exceptional and immersive video.",
+    "url": "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Ross Robotics is a privately owned UK company specializing in modular robotics.",
+    "url": "https://www.rpworld.com/en/resources/case-study/robot-case-from-concept-to-reality.html",
+    "pass": 3
+   },
+   {
+    "quote": "robotics platform. These technologies are applicable both to robotics and beyond, and are protected by",
+    "url": "https://www.rpworld.com/en/resources/case-study/robot-case-from-concept-to-reality.html",
+    "pass": 3
+   },
+   {
+    "quote": "conventionally a product is developed from concept to finished exploitable item via a number of",
+    "url": "https://www.rpworld.com/en/resources/case-study/robot-case-from-concept-to-reality.html",
+    "pass": 3
+   },
+   {
+    "quote": "iterative steps, modularity uses generic building blocks which can be recombined. By using proven system",
+    "url": "https://www.rpworld.com/en/resources/case-study/robot-case-from-concept-to-reality.html",
+    "pass": 3
+   },
+   {
+    "quote": "elements linked by robust modular systems engineering, the product integration process becomes a",
+    "url": "https://www.rpworld.com/en/resources/case-study/robot-case-from-concept-to-reality.html",
+    "pass": 3
+   },
+   {
+    "quote": "product-assembly process. Cost, complexity and business-risk are dramatically reduced. Many tasks",
+    "url": "https://www.rpworld.com/en/resources/case-study/robot-case-from-concept-to-reality.html",
+    "pass": 3
+   },
+   {
+    "quote": "in 2009, the company came to RPWORLD for assistance in developing customized products. The product",
+    "url": "https://www.rpworld.com/en/resources/case-study/robot-case-from-concept-to-reality.html",
+    "pass": 3
+   },
+   {
+    "quote": "specific mechanical performance characteristics. The parts initially produced as prototypes will also be",
+    "url": "https://www.rpworld.com/en/resources/case-study/robot-case-from-concept-to-reality.html",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Ross Robotics gives grid operators continuous, autonomous visibility and condition insights & analysis inside live HVDC, HVAC and other high-voltage environments, 24/7/365, without the need for shutdowns.",
+    "url": "https://www.ross-robotics.co.uk/",
+    "pass": 1
+   },
+   {
+    "quote": "A single unplanned outage can cost an operator millions per day. Fixed sensors offer limited coverage, manual inspection is often impossible, so operators are left to make maintenance decisions with a fraction of the data they need.",
+    "url": "https://www.ross-robotics.co.uk/",
+    "pass": 1
+   },
+   {
+    "quote": "Optical, thermal, acoustic, UV, environmental data; everything, fused and analysed, giving operators real-time visibility, data analysis, and advanced insights, helping them move beyond traditional reactive interventions to efficient predictive maintenance.",
+    "url": "https://www.ross-robotics.co.uk/",
+    "pass": 1
+   },
+   {
+    "quote": "EXTRM, our fourth-generation autonomous platform, gives operators continuous visibility inside environments that are otherwise inaccessible during operation.",
+    "url": "https://www.ross-robotics.co.uk/hvdc-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Operators plan maintenance windows around just a handful of scheduled days a year, with limited real-time knowledge of actual component condition, and little or no early warning of potential failures. Fixed sensors offer only partial coverage and limited data, yet a single unplanned outage can cost millions per day and put regulatory compliance at risk.",
+    "url": "https://www.ross-robotics.co.uk/hvdc-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Purpose-built for the most demanding high-voltage environments. EXTRM operates autonomously, with manual control when operators want it, intelligent obstacle avoidance, EMF hardened, and a low profile designed to minimise arcing and flashover risk.",
+    "url": "https://www.ross-robotics.co.uk/hvdc-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Every deployment feeds directly into AIDA, our AI-powered analytics platform, turning raw sensor data into component-level insight operators can act on.",
+    "url": "https://www.ross-robotics.co.uk/hvdc-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by operators across the world",
+    "url": "https://www.ross-robotics.co.uk/hvdc-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "More than 20 live deployments with grid operators across the UK, France, Belgium and Germany, with repeat customers and platforms operating across multiple HVDC facilities.",
+    "url": "https://www.ross-robotics.co.uk/hvdc-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "A growing gap between what operators need to know and what fixed sensors can tell them",
+    "url": "https://www.ross-robotics.co.uk/hvac-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Ross Robotics operates autonomous platforms inside live, energised HVDC converter halls, working with some of the largest grid operators and energy technology companies in the world.",
+    "url": "https://www.ross-robotics.co.uk/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by operators across the world",
+    "url": "https://www.ross-robotics.co.uk/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Continuous, autonomous inspection changes the nature of the problem. Instead of discovering a fault when it causes an outage, operators know about it in advance: what the issue is, where it is, and what needs attention.",
+    "url": "https://www.ross-robotics.co.uk/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "That shifts maintenance from reactive to planned: a targeted intervention, scheduled and resourced in advance, with operators back up and running faster because the problem was identified in advance rather than diagnosed from scratch after the fact.",
+    "url": "https://www.ross-robotics.co.uk/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "To support global clean operators by enabling safe, continuous and detailed monitoring of high-voltage transmission infrastructure that traditional inspection cannot reach. Reducing risk, increasing capacity, saving cost, and extending infrastructure lifetimes.",
+    "url": "https://www.ross-robotics.co.uk/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We are recognised for innovation in autonomous industrial inspection and artificial intelligence for high-voltage assets through real deployments operating in real-world conditions.",
+    "url": "https://www.ross-robotics.co.uk/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Since 2015, we’ve deployed autonomous robotic and data solutions in some of the most demanding environments in the industry, from HVDC converter halls across Europe to challenging industrial sites.",
+    "url": "https://www.ross-robotics.co.uk/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We operate formal information security and quality management systems, certified to ISO 27001 and ISO 9001 respectively, giving operators confidence that we meet the demanding standards their infrastructure requires.",
+    "url": "https://www.ross-robotics.co.uk/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We’re a productive, hands-on team. We deliver real solutions for real customers, and grid operators across the world depend on those systems to keep critical energy infrastructure running.",
+    "url": "https://www.ross-robotics.co.uk/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Operators can create an unlimited library of shots, each of which can be instantly recalled from any control system with a TCP connection to the robot. With our",
+    "url": "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "pass": 3
+   },
+   {
+    "quote": "technology, operators also have the ability to create signature beauty shots by simply dragging and dropping keyframes into a timeline – or recording manual movements that can be perfectly reproduced, at the press of a button.",
+    "url": "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "pass": 3
+   },
+   {
+    "quote": "1. How to select the most suitable manufacturing process to meet the",
+    "url": "https://www.rpworld.com/en/resources/case-study/robot-case-from-concept-to-reality.html",
+    "pass": 3
+   },
+   {
+    "quote": "● With RPWORLD combined manufacturing solution, production time was",
+    "url": "https://www.rpworld.com/en/resources/case-study/robot-case-from-concept-to-reality.html",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Unplanned outages in high-voltage transmission infrastructure carry severe commercial and regulatory consequences, from multi-million euro daily losses to regulatory penalties tied to customer impact.",
+    "url": "https://www.ross-robotics.co.uk/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Even if a specific role isn’t listed, tell us what interests you and what you can do, and let’s start a conversation.",
+    "url": "https://www.ross-robotics.co.uk/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Warranties & RossCare",
+    "url": "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Yes, I wish to receive future email communication from Ross Video.",
+    "url": "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Ross Robotics | Autonomous HVDC, HVAC & SMR inspection — Ross Robotics | Autonomous HVDC, HVAC & SMR inspection Ross Robotics https://www.ross-robotics.co.uk",
+    "url": "https://www.ross-robotics.co.uk/",
+    "pass": 3
+   },
+   {
+    "quote": "Ross Robotics Limited (@rossrobotics) - Instagram — Ross Robotics Limited (@rossrobotics) - Instagram Instagram https://www.instagram.com > rossrob...",
+    "url": "https://www.instagram.com/rossrobotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Ross Robotics Ltd | LinkedIn — Ross Robotics Ltd | LinkedIn LinkedIn https://uk.linkedin.com > company",
+    "url": "https://uk.linkedin.com/company/ross-robotics-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "ross robotics limited - Companies House - GOV.UK — ross robotics limited - Companies House - GOV.UK Find and update company information https://find-and-update.company-information.service.gov.uk > ...",
+    "url": "https://find-and-update.company-information.service.gov.uk/company/09617215/officers",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Ross Robotics Ltd | LinkedIn Ross Robotics Ltd | LinkedIn LinkedIn https://uk.linkedin.com > company",
+    "url": "https://uk.linkedin.com/company/ross-robotics-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Ross Knepper - Technical Leader in Robotics and ... - LinkedIn Ross Knepper - Technical Leader in Robotics and ... - LinkedIn LinkedIn https://www.linkedin.com > raknepper",
+    "url": "https://www.linkedin.com/in/raknepper",
+    "pass": 3
+   },
+   {
+    "quote": "Ross Barnard - Chief Technology Officer at Chang Robotics Ross Barnard - Chief Technology Officer at Chang Robotics LinkedIn https://www.linkedin.com > ross-barn...",
+    "url": "https://www.linkedin.com/in/ross-barnard-8485438a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Ross School Cyber Ravens Advance to VEX Robotics ... Ross School Cyber Ravens Advance to VEX Robotics ... Facebook https://www.facebook.com > rossschool > posts > building...",
+    "url": "https://www.facebook.com/rossschool/posts/building-the-future-one-robot-at-a-time-meet-the-cyber-ravens-upper-school-robo/1798732412259157/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ross-robotics.co.uk/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ross-robotics.co.uk/hvdc-solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ross-robotics.co.uk/hvac-solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ross-robotics.co.uk/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ross-robotics.co.uk/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ross-robotics.co.uk/careers",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.robot-digest.com/contents/?id=1674458804-726262",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nri.com/content/900034292.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.rapyuta-robotics.com/ja/2020/12/23/logistics-and-robots-003/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=vrA7HC9Rz08",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/rossrobotics/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://xelarobotics.jp/distributors/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rossvideo.com/products/camera-motion-systems/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.u-tokyo.ac.jp/focus/en/features/entrepreneurs13.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://uk.linkedin.com/company/ross-robotics-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://roscon.ros.org/jp/2027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rossvideo.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://roscon.ros.org/2013/wp-content/uploads/2013/05/ROSCon-ROS-Industrial-Open-Source-Case-Study-Rev-0.04.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.rpworld.com/en/resources/case-study/robot-case-from-concept-to-reality.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mdpi.com/1424-8220/24/17/5680",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smprobotics.com/products_autonomous_ugv/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rosindustrial.org/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bluestarinc.com/en-us/manufacturers/bear-robotics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://robotics.ff.com/us/eai-authorized-partner-program/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.businesstimes.com.sg/startups-tech/startups/singapore-robotics-startup-raises-s42m-investors-including-fn-razer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.newscaststudio.com/2024/11/26/ross-video-targets-1b-revenue-shifts-from-ipo-plans/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Ross_Group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rossvideo.com/our-team/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://uk.linkedin.com/company/ross-robotics-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/raknepper",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/ross-barnard-8485438a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/rossschool/posts/building-the-future-one-robot-at-a-time-meet-the-cyber-ravens-upper-school-robo/1798732412259157/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Ross Robotics 日本 導入",
+   "results": [
+    "https://www.robot-digest.com/contents/?id=1674458804-726262",
+    "https://www.nri.com/content/900034292.pdf",
+    "https://www.rapyuta-robotics.com/ja/2020/12/23/logistics-and-robots-003/",
+    "https://www.youtube.com/watch?v=vrA7HC9Rz08",
+    "https://www.facebook.com/shitarakousan/videos/%E7%92%B0%E5%A2%83%E5%85%88%E9%80%B2%E5%9B%BD%E3%81%A7%E3%81%82%E3%82%8B%E3%82%B9%E3%82%A6%E3%82%A7%E3%83%BC%E3%83%87%E3%83%B3%E3%81%AE%E3%82%BC%E3%83%B3%E3%83%AD%E3%83%9C%E3%83%86%E3%82%A3%E3%82%AF%E3%82%B9%E5%B0%8E%E5%85%A5%E5%B7%A5%E5%A0%B4%E3%82%92%E8%A6%96%E5%AF%9F%E3%81%95%E3%81%9B%E3%81%A6%E9%A0%82%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-%E3%81%93%E3%81%A1%E3%82%89%E3%81%AE%E3%83%A9%E3%82%A4%E3%83%B3%E3%81%AF%E5%BB%83%E6%A3%84%E7%89%A9%E9%81%B8%E5%88%A5%E3%81%AE%E3%81%BF%E3%81%A7%E3%81%99%E3%81%8C%E5%AE%8C%E5%85%A8%E3%81%AA%E7%84%A1%E4%BA%BA%E3%81%A7%E7%A8%BC%E5%83%8D%E3%81%97%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F-%E5%8A%B4%E5%83%8D%E5%8A%9B%E3%82%B3%E3%82%B9%E3%83%88%E3%81%AE/468202717171631/?locale=pt_BR",
+    "https://robot.digirise.ai/ja/cases",
+    "https://www.meti.go.jp/policy/mono_info_service/mono/robot/161019handbook.pdf",
+    "https://new.abb.com/products/robotics/ja",
+    "https://global.canon/ja/news/2026/20260420.html",
+    "https://www.rossasia.co.jp/ja"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Ross Robotics 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "https://www.ross-robotics.co.uk/",
+    "https://www.instagram.com/rossrobotics/",
+    "https://xelarobotics.jp/distributors/",
+    "https://www.elsa-jp.co.jp/newsrelease/olo-robotics/",
+    "https://e-shop.robotis.co.jp/news_87.php",
+    "https://www.tohasen-robotics.com/company/profile/",
+    "https://www.rossvideo.com/products/camera-motion-systems/",
+    "https://www.universal-robots.com/ja/about-us/offices/",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Ross Robotics Japan",
+   "results": [
+    "https://www.rossvideo.com/products/camera-motion-systems/",
+    "https://www.u-tokyo.ac.jp/focus/en/features/entrepreneurs13.html",
+    "https://uk.linkedin.com/company/ross-robotics-ltd",
+    "https://roscon.ros.org/jp/2027/",
+    "https://mujin-europe.com/company",
+    "https://www.rossvideo.com/products/camera-motion-systems/studio-robotic-control/",
+    "https://www.rossasia.co.jp/ja",
+    "https://ja.wikipedia.org/wiki/Robot_Operating_System",
+    "https://www.ross-robotics.co.uk/",
+    "https://www.rossasia.co.jp/en/ross-global"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Ross Robotics manufacturing customer case study",
+   "results": [
+    "https://www.rossvideo.com/case-studies/",
+    "https://roscon.ros.org/2013/wp-content/uploads/2013/05/ROSCon-ROS-Industrial-Open-Source-Case-Study-Rev-0.04.pdf",
+    "https://www.rpworld.com/en/resources/case-study/robot-case-from-concept-to-reality.html",
+    "https://www.mdpi.com/1424-8220/24/17/5680",
+    "https://discourse.openrobotics.org/t/ros-additive-manufacturing-ram/3170",
+    "https://www.reddit.com/r/robotics/comments/17bvmor/does_anyone_use_ros_in_manufacturing/",
+    "https://ethz.ch/content/dam/ethz/special-interest/mavt/robotics-n-intelligent-systems/rsl-dam/ROS2019/case_study_2018_anymal.pdf",
+    "https://www.automate.org/robotics/industry-insights/ros-industrial-for-real-world-solutions",
+    "https://oneplm.com/wp-content/uploads/2019/06/Ross-Robotics-Case-Study.pdf",
+    "https://www.casestudies.com/customer/ross-robotics"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Ross Robotics white label OR reseller OR partner program",
+   "results": [
+    "https://smprobotics.com/products_autonomous_ugv/",
+    "https://rosindustrial.org/",
+    "https://www.bluestarinc.com/en-us/manufacturers/bear-robotics",
+    "https://www.ff.com/us/robotics/eai-authorized-partner-program/",
+    "https://www.rob.co/company/partner",
+    "https://www.youtube.com/watch?v=BllUJLtAcgc",
+    "https://www.revrobotics.com/distribution/",
+    "https://www.fruitcore-robotics.com/en/whitelabel",
+    "https://www.robotsinternational.com/Robot-Resellers.htm"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Ross Robotics founded funding employees revenue",
+   "results": [
+    "https://www.businesstimes.com.sg/startups-tech/startups/singapore-robotics-startup-raises-s42m-investors-including-fn-razer",
+    "https://www.newscaststudio.com/2024/11/26/ross-video-targets-1b-revenue-shifts-from-ipo-plans/",
+    "https://growjo.com/company/Ross_Group",
+    "https://www.rossvideo.com/our-team/",
+    "https://find-and-update.company-information.service.gov.uk/company/09617215/officers",
+    "https://www.reddit.com/r/ROS/comments/1twiixq/robotics_feels_stuck_between_hype_and_reality/",
+    "https://joinerservices.io/industrial-robot-companies/",
+    "https://techcrunch.com/2022/08/02/ros-co-founder-is-leaving-the-company-last-valued-at-7-billion/",
+    "https://github.com/vmayoral/ros-robotics-companies",
+    "https://pitchbook.com/profiles/company/501530-68"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Ross Robotics",
+   "results": [
+    "https://note.com/npaka/n/n14a5d3d365cf?hl=en",
+    "https://note.com/npaka/n/n6cd4d79f22c2?hl=en",
+    "https://note.com/npaka/n/nf87a7359b7ef?hl=en",
+    "https://note.com/npaka/n/n66d56a26dad9?hl=en",
+    "https://note.com/npaka/n/n7910aa0ceb7f?hl=en",
+    "https://note.com/npaka/n/n242052a8f138?hl=en",
+    "https://note.com/tomohiro2866/n/n8266597d5eed?hl=en",
+    "https://note.com/mertcooking/n/ndd7b132fec04?hl=en",
+    "https://note.com/masayamori/n/n311671f5572a",
+    "https://note.com/npaka/n/ne4084eba5917?hl=en"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com Ross Robotics",
+   "results": [
+    "https://x.com/rosorg",
+    "https://x.com/ROSIndustrial",
+    "https://x.com/OpenRoboticsOrg",
+    "https://x.com/i/broadcasts/2nQVrbyPLkBXvY",
+    "https://x.com/make_robot_go",
+    "https://x.com/DeRonin_/article/2095180126359105955",
+    "https://x.com/SwRI/status/2120971198620180707",
+    "https://x.com/oprydai/status/2026268363174158539",
+    "https://x.com/NISDRoss/status/2036555299557904545",
+    "https://x.com/roboticsross"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com Ross Robotics",
+   "results": [
+    "https://uk.linkedin.com/company/ross-robotics-ltd",
+    "https://www.linkedin.com/in/ross-blum-51a34214",
+    "https://www.linkedin.com/in/raknepper",
+    "https://www.linkedin.com/in/ross-barnard-8485438a",
+    "https://uk.linkedin.com/in/joseluisesp",
+    "https://www.linkedin.com/in/rossmelbourne",
+    "https://www.linkedin.com/newsletters/ros-next-gen-robotics-7373620373151653888",
+    "https://www.linkedin.com/in/ross-harvey-a8050594",
+    "https://www.linkedin.com/in/jon-ross-929ab49",
+    "https://uk.linkedin.com/company/ross-innovation"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com Ross Robotics",
+   "results": [
+    "https://www.facebook.com/Rambotics3201/",
+    "https://www.facebook.com/fb-answers/ros-for-robotics-course/?locale=pt_BR",
+    "https://www.facebook.com/rosbeginner/",
+    "https://www.facebook.com/rossschool/posts/building-the-future-one-robot-at-a-time-meet-the-cyber-ravens-upper-school-robo/1798732412259157/",
+    "https://www.facebook.com/yahboomcar/videos/upgrade-to-v30-ros-robot-control-board-v30-with-stm32f103rct6-support-raspberry/1092702398685680/",
+    "https://www.facebook.com/groups/RoboCommunity/posts/6955545151169592/",
+    "https://www.facebook.com/rossvideo/videos/looking-into-robotic-camera-systems-for-your-production-heres-what-you-should-kn/626869236890947/",
+    "https://www.facebook.com/xrobotsuk/posts/its-an-rplidar-a2-on-my-really-useful-ros-robot-sent-to-me-by-robosavvy-the-robo/3794396950594157/",
+    "https://www.facebook.com/rajarajeshwarreddypaturi/videos/-stop-just-learning-ros-2-start-building-real-robots-this-is-kushi-a-real-robot-/2078289162774428/",
+    "https://www.facebook.com/p/Ross-Robotics-Limited-100064067733726/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Ross Robotics note 社長",
+   "results": [
+    "https://www.rossvideo.com/support/product-documentation/ross-robotics/",
+    "https://www.theconstruct.ai/rdp-023-ros-foundations-robotics-ross-knepper/",
+    "https://resources.sw.siemens.com/en-US/case-study-ross-robotics-solid-edge/",
+    "https://www.youtube.com/watch?v=mjrxf8EFSb8",
+    "https://www.linkedin.com/in/ross-blum-51a34214",
+    "https://en.wikipedia.org/wiki/Robot_Operating_System",
+    "https://developer.nvidia.com/isaac/ros",
+    "https://robotics-notes.fandom.com/wiki/Toshiyuki_Sawada",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.ross-robotics.co.uk/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Ross Robotics X 投稿",
+   "results": [
+    "https://www.rossvideo.com/cameras-and-robotic-systems/robotic-systems/ross-robotics-u/",
+    "https://botblox.com/resources/case-studies/ross-robotics",
+    "https://www.youtube.com/watch?v=CMz1ATM6Ba4",
+    "https://www.facebook.com/rossvideo/videos/looking-into-robotic-camera-systems-for-your-production-heres-what-you-should-kn/626869236890947/",
+    "https://www.pantalha.pt/en/news/15/183/ross-robotics/",
+    "https://www.cs.cmu.edu/~sross1/",
+    "https://www.instagram.com/rossrobotics/",
+    "https://github.com/Ross-Robotics",
+    "https://www.youtube.com/watch?v=ZPNLmt20tD0",
+    "https://x.com/roboticsross"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部27頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部27頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部27頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部27頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部27頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部27頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部27頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部27頁・検索12回）"
+ }
+}

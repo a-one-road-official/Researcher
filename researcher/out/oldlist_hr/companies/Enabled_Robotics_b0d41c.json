@@ -1,0 +1,850 @@
+{
+ "name": "Enabled Robotics",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Logistics / SCM｜AI送信済み",
+ "researched_at": "2026-12-01T05:13:38.689727+00:00",
+ "official_url": "https://www.enabled-robotics.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Automate your production & logistics with",
+    "url": "https://www.enabled-robotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "base paired with the strength and precision of Universal Robots' heavy-duty",
+    "url": "https://www.enabled-robotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The robot is easily programmed. Creating predefined workcycles can support multiple workflows.",
+    "url": "https://www.enabled-robotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A robot doesn't forget. It is a stable workforce and it can work longer hours than human workers. Even 24/7.",
+    "url": "https://www.enabled-robotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The robot can support traceability by continuously providing feedback to the IT management system.",
+    "url": "https://www.enabled-robotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The robot can take care of tasks unhealthy to humans, heavy payloads and repetitive movements.",
+    "url": "https://www.enabled-robotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Local ER integrators and distributors worldwide are ready to demonstrate value with a Proof of Concept - right at your site.",
+    "url": "https://www.enabled-robotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Need for stable workforce",
+    "url": "https://www.enabled-robotics.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "provide a stable, reliable workforce, capable of continuous, non-stop operations.",
+    "url": "https://www.enabled-robotics.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Agile and flexible production",
+    "url": "https://www.enabled-robotics.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "The factory of the future thrives on mobility and flexibility in production and logistics to meet market and customer demands. Fast, autonomous adjustments are key to success.",
+    "url": "https://www.enabled-robotics.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "are a durable, sustainable investment, capable of adapting to countless tasks and workflows. Once programmed, they are ready to work endlessly.",
+    "url": "https://www.enabled-robotics.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "perform tasks with the same accuracy, speed, and consistency every time without breaks or errors. For workflows requiring precision and transport between stations,",
+    "url": "https://www.enabled-robotics.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Easy to deploy and program",
+    "url": "https://www.enabled-robotics.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "perform within hours. For an integrated production workflow, testing and programming is required. Our local technicians provide service and assistance in setting up, adjusting and reprogramming entire workflows.",
+    "url": "https://www.enabled-robotics.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "The components manufacturing industry requires flexibility and rapid production adjustments, especially in high-mix, low-volume environments. With fast-changing customer demands and competitive delivery times, our",
+    "url": "https://www.enabled-robotics.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "offers highly flexible logistics automation without compromising precision or reliability.",
+    "url": "https://www.enabled-robotics.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "'s versatility, the end-of-arm tool can be swapped in seconds. The tool changer can be placed at the robot’s front module or at the workstation. The multi-tool option enables the robot to handle an entire production workflow with endless task combinations.",
+    "url": "https://www.enabled-robotics.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "— autonomous mobile robots (AMRs) integrated with collaborative robotic arms. Our portfolio includes a range of configurations tailored to industries such as manufacturing, logistics, automotive, aerospace, pharmaceuticals, and warehouse operations. We proudly serve market-leading manufacturers.",
+    "url": "https://www.enabled-robotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "From optimizing workflows to developing new applications, we help our customers improve efficiency and safety through advanced, user-friendly automation. We prioritize discretion, reliable support, and long-term collaboration.",
+    "url": "https://www.enabled-robotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "are applied, we enable companies to boost productivity, enhance quality, and adapt to the demands of a rapidly changing global market.",
+    "url": "https://www.enabled-robotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "The result: improved and consistent product quality, dependable operations, and the agility to adapt as your business and demands evolve.",
+    "url": "https://www.enabled-robotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Based in Odense - one of the world's leading robot hot spots - we are a part of the robotics ecosystem consisting of companies, educational institutions and private and public funding.",
+    "url": "https://www.enabled-robotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "integrate advanced hardware and software from UR, MiR, and Enabled Robotics — delivering proven, safe, and reliable solutions trusted by customers worldwide.",
+    "url": "https://www.enabled-robotics.com/partnernetwork",
+    "pass": 1
+   },
+   {
+    "quote": "Robot programming: Customer",
+    "url": "https://www.enabled-robotics.com/case-study-machine-tending",
+    "pass": 1
+   },
+   {
+    "quote": "Momentum Manufacturing Group aims to automate CNC-related workflows to meet demand and achieve lights-out manufacturing. As a proof of concept, they’ve selected a workflow where a metal part is picked from a CNC lathe, cleaned in an air cleaner, then checked for tolerances and tool wear in a Coordinate Measuring Machine. Finally, accepted parts are neatly packed into pigeonhole boxes.",
+    "url": "https://www.enabled-robotics.com/case-study-machine-tending",
+    "pass": 1
+   },
+   {
+    "quote": "charges while working. By strategically placing machines in the production layout, the robot can serve three workstations from one location, ensuring continuous operation.",
+    "url": "https://www.enabled-robotics.com/case-study-machine-tending",
+    "pass": 1
+   },
+   {
+    "quote": "The robot’s programming was handled by engineers at Momentum Manufacturing Group, with integration managed by Gibson Engineering.",
+    "url": "https://www.enabled-robotics.com/case-study-machine-tending",
+    "pass": 1
+   },
+   {
+    "quote": "Project Integration Engineer,",
+    "url": "https://www.enabled-robotics.com/case-study-machine-tending",
+    "pass": 1
+   },
+   {
+    "quote": "本サイトには A8.net 等のアフィリエイト広告が含まれます（該当箇所に「PR」と表示）",
+    "url": "https://physicalainews.jp/companies/enabled-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Enabled Robotics 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/181155-88",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of flexible collaborative robots intended to address the labor shortage and reduce the cost of automation. The company's robots offer the flexibility of a robot arm and mobility of an autonomous robot with integrated software for developing smart applications, enabling clients to automate internal logistics processes efficiently.",
+    "url": "https://pitchbook.com/profiles/company/181155-88",
+    "pass": 3
+   },
+   {
+    "quote": "Privately Held (backing)",
+    "url": "https://pitchbook.com/profiles/company/181155-88",
+    "pass": 3
+   },
+   {
+    "quote": "Business/Productivity Software",
+    "url": "https://pitchbook.com/profiles/company/181155-88",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/181155-88",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/181155-88",
+    "pass": 3
+   },
+   {
+    "quote": "Calculated using Exit Type probabilities, the company’s stage, and PitchBook’s historical returns data.",
+    "url": "https://pitchbook.com/profiles/company/181155-88",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/181155-88",
+    "pass": 3
+   },
+   {
+    "quote": "Enabled Robotics’s primary industry is Other Hardware.",
+    "url": "https://pitchbook.com/profiles/company/181155-88",
+    "pass": 3
+   },
+   {
+    "quote": "Is Enabled Robotics a private or public company?",
+    "url": "https://pitchbook.com/profiles/company/181155-88",
+    "pass": 3
+   },
+   {
+    "quote": "Enabled Robotics is a Private company.",
+    "url": "https://pitchbook.com/profiles/company/181155-88",
+    "pass": 3
+   },
+   {
+    "quote": "Opt out of sale of personal data and targeted advertising",
+    "url": "https://pitchbook.com/profiles/company/181155-88",
+    "pass": 3
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://pitchbook.com/profiles/company/181155-88",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/181155-88",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "to global market leaders in the industries of aerospace, automotive, semiconductors and pharmaceuticals.",
+    "url": "https://www.enabled-robotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The manufacturing industry faces a major challenge with the shortage of loyal, skilled labor. Workers are often lured by better offers or worn out by repetitive tasks.",
+    "url": "https://www.enabled-robotics.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "The factory of the future thrives on mobility and flexibility in production and logistics to meet market and customer demands. Fast, autonomous adjustments are key to success.",
+    "url": "https://www.enabled-robotics.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "are able to manage entire manufacturing workflows. This includes loading and unloading machines, sample testing, packaging, and delivering cargo.",
+    "url": "https://www.enabled-robotics.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "perform within hours. For an integrated production workflow, testing and programming is required. Our local technicians provide service and assistance in setting up, adjusting and reprogramming entire workflows.",
+    "url": "https://www.enabled-robotics.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "CNC & Manufacturing Mobile Cobots | Enabled Robotics",
+    "url": "https://www.enabled-robotics.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "The components manufacturing industry requires flexibility and rapid production adjustments, especially in high-mix, low-volume environments. With fast-changing customer demands and competitive delivery times, our",
+    "url": "https://www.enabled-robotics.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Picture a robot handling the night shift, manufacturing large, low-variability batches. During the day, human workers focus on more complex tasks, development, and smaller batches.",
+    "url": "https://www.enabled-robotics.com/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "— autonomous mobile robots (AMRs) integrated with collaborative robotic arms. Our portfolio includes a range of configurations tailored to industries such as manufacturing, logistics, automotive, aerospace, pharmaceuticals, and warehouse operations. We proudly serve market-leading manufacturers.",
+    "url": "https://www.enabled-robotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "combine Enabled Robotics hardware and software with autonomous mobile robots from Mobile Industrial Robots and robot arms from Universal Robots.",
+    "url": "https://www.enabled-robotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "MOBILE INDUSTRIAL ROBOTS",
+    "url": "https://www.enabled-robotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "integrate advanced hardware and software from UR, MiR, and Enabled Robotics — delivering proven, safe, and reliable solutions trusted by customers worldwide.",
+    "url": "https://www.enabled-robotics.com/partnernetwork",
+    "pass": 1
+   },
+   {
+    "quote": "MOBILE INDUSTRIAL ROBOTS",
+    "url": "https://www.enabled-robotics.com/partnernetwork",
+    "pass": 1
+   },
+   {
+    "quote": "Metal Parts Manufacturing",
+    "url": "https://www.enabled-robotics.com/case-study-machine-tending",
+    "pass": 1
+   },
+   {
+    "quote": "Momentum Manufacturing Group, USA",
+    "url": "https://www.enabled-robotics.com/case-study-machine-tending",
+    "pass": 1
+   },
+   {
+    "quote": "Momentum Manufacturing Group aims to automate CNC-related workflows to meet demand and achieve lights-out manufacturing. As a proof of concept, they’ve selected a workflow where a metal part is picked from a CNC lathe, cleaned in an air cleaner, then checked for tolerances and tool wear in a Coordinate Measuring Machine. Finally, accepted parts are neatly packed into pigeonhole boxes.",
+    "url": "https://www.enabled-robotics.com/case-study-machine-tending",
+    "pass": 1
+   },
+   {
+    "quote": "The robot’s programming was handled by engineers at Momentum Manufacturing Group, with integration managed by Gibson Engineering.",
+    "url": "https://www.enabled-robotics.com/case-study-machine-tending",
+    "pass": 1
+   },
+   {
+    "quote": "The goal is to scale this setup across other MMG sites, with workers and operators collaborating with the robot to reschedule machines for new metal part batches.",
+    "url": "https://www.enabled-robotics.com/case-study-machine-tending",
+    "pass": 1
+   },
+   {
+    "quote": "Momentum Manufacturing Group",
+    "url": "https://www.enabled-robotics.com/case-study-machine-tending",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "is flexible and versatile. The arm carries a maximum of 17,5 kg / 38.6 lbs, and the base carries a maximum of 186 kg / 410 lbs.",
+    "url": "https://www.enabled-robotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The arm carries a maximum of 35 kg / 77 lbs, while the base carries a maximum of 380 kg / 838 lbs.",
+    "url": "https://www.enabled-robotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Based in Odense - one of the world's leading robot hot spots - we are a part of the robotics ecosystem consisting of companies, educational institutions and private and public funding.",
+    "url": "https://www.enabled-robotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/181155-88",
+    "pass": 3
+   },
+   {
+    "quote": "Enabled Robotics has 14 total employees.",
+    "url": "https://pitchbook.com/profiles/company/181155-88",
+    "pass": 3
+   },
+   {
+    "quote": "What is Enabled Robotics’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/181155-88",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Enabled Robotics is",
+    "url": "https://pitchbook.com/profiles/company/181155-88",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "エイブルド・ロボティクス | 日本フィジカルAI新聞",
+    "url": "https://physicalainews.jp/companies/enabled-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "世界のフィジカルAIを、日本語で",
+    "url": "https://physicalainews.jp/companies/enabled-robotics",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Enabled Robotics | Mobile Cobots & Mobile Manipulators — Benefit from the mobility of the slim MiR250 base and the versatile flexibility of the Universal Robots arm, available in UR7e, UR12e, UR16e, UR15 and UR8 Long models to suit your specific requirements. ER-FLEX is available with ESD coating.",
+    "url": "https://www.enabled-robotics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "エイブルド・ロボティクス | 日本フィジカルAI新聞 — シェア: X Threads Facebook LINE はてブ Bluesky リンクをコピー Enabled Robotics ・ デンマーク デンマークを拠点とする協働ロボット (cobot)企業。 移動マニピュレータ型の協働ロボットを開発し、移動ロボットとロボットアームを組み合わせたシステムを提供している。",
+    "url": "https://physicalainews.jp/companies/enabled-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Enabled Robotics | LinkedIn — Since 2016 Enabled Robotics has been on a mission to address labor shortage and reduce the cost of automation for companies by letting robots take care of strenuous, meticulous and repetitive...",
+    "url": "https://jp.linkedin.com/company/enabled-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "24/7 Mobile Cobot Machine Tending Case | Enabled Robotics — See how Momentum Manufacturing Group automated 24/7 lights-out machine tending and MES-integrated material handling using ER-FLEX mobile cobots.",
+    "url": "https://www.enabled-robotics.com/case-study-machine-tending",
+    "pass": 3
+   },
+   {
+    "quote": "Multi-Floor Lab Sample Automation Case | Enabled Robotics — This case study shows how the ER-FLEX transports test samples across building floors, retracts samples from machines, inserts into other test machines. A repeatable work cycle over longer distances, each time with precision and stability.",
+    "url": "https://www.enabled-robotics.com/case-study-lab-automation",
+    "pass": 3
+   },
+   {
+    "quote": "Enabled Robotics 2026 Company Profile: Valuation, Funding ... — Information on valuation, funding, cap tables, investors, and executives for Enabled Robotics. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/181155-88",
+    "pass": 3
+   },
+   {
+    "quote": "Enabled Robotics - 2026 Company Profile, Team, Funding ... — Mar 10, 2026 · Enabled Robotics is a seed company based in Odense (Denmark), founded in 2016 by Lars-Peter Ellekilde. It operates as a Provider of robotic arms for multi-industry applications.",
+    "url": "https://tracxn.com/d/companies/enabledrobotics/__krCcbnj2iWENzN1pNp1YktQx7NWsZwIyTzjRDXQURnQ",
+    "pass": 3
+   },
+   {
+    "quote": "Enabled Robotics - 2026 Company Profile, Funding & Team | The ... — Oct 17, 2026 · Enabled Robotics is an Industrial Goods & Manufacturing company based in Odense (Denmark) founded in 2016 by Lars-Peter Ellekilde. Robotic arms for multi-industry applications are provided. Enabled Robotics has raised $759.64 thousand across 4 funding rounds. Enabled Robotics was last valued at $3.71 million in Dece",
+    "url": "https://www.thecompanycheck.com/company/b/enabled-robotics/tm498j5mnnfpqs65i",
+    "pass": 3
+   },
+   {
+    "quote": "Enabled Robotics - Crunchbase Company Profile & FundingEnabled Robotics company profile: firmographics, business ...Enabled Robotics — Company Profile, Funding & InvestorsEnabled Robotics Revenue, Funding, Alternatives & Headcount ... — Enabled Robotics ApS was founded in 2016 by Science Ventures Denmark and Lars-Peter Ellekilde as a spin-out of the University of Southern Denmark. In 2017 Per Ibse",
+    "url": "https://www.crunchbase.com/organization/enabled-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Enabled Robotics company profile: firmographics, business ... — Enabled Robotics has no disclosed parent company, no recent institutional funding beyond a 2016 seed round from Science Ventures, and remains at 11–50 employees, indicating a small but globally distributed operation rather than a venture-backed scale-up.",
+    "url": "https://akta.pro/company-profiles/000asje/enabled-robotics",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/181155-88",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Human-Enabled RObotic technology lab (@hero_utaustin) / X We are excited to present our latest two works during IROS 2023 workshops on October 1st. Join the discussion if you are interested in novel gripper design and non-rigid material manipulation. #IROS2023 #Robotics",
+    "url": "https://x.com/hero_utaustin",
+    "pass": 3
+   },
+   {
+    "quote": "PhD Position (Graduate Research Assistant) - Al-enabled ... Jul 1, 2026 · Cosmos Scholarship Network (@ObengCosmos). 463 views. PhD Position (Graduate Research Assistant) - Al-enabled Robotics for Agriculture",
+    "url": "https://x.com/ObengCosmos/status/2072187976466252165",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Enabled Robotics - LinkedIn Since 2016 Enabled Robotics has been on a mission to address labor shortage and reduce the cost of automation for companies by letting robots take care of strenuous, meticulous and repetitive...",
+    "url": "https://www.linkedin.com/company/enabled-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Enabled Robotics Jobs in United States (11,000+ Open Roles ... Today’s top 11,000+ Enabled Robotics jobs in United States. Leverage your professional network, and get hired. New Enabled Robotics jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/enabled-robotics-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Niels Hvid - Tech Lead at Enabled Robotics | LinkedInThomas Iversen - Enabled Robotics | LinkedInAbility 2.0.0 release | Enabled Robotics - LinkedInrobot-support-engineer | Enabled Robotics | Enabled RoboticsEnabled Robotics’ Post - LinkedIn Tech Lead at Enabled Robotics · Erfaring: Enabled Robotics · Uddannelse: University of Southern Denmark · Beliggenhed: Odense · 312 forbindelser på LinkedIn. ",
+    "url": "https://dk.linkedin.com/in/nielshvid",
+    "pass": 3
+   },
+   {
+    "quote": "Thomas Iversen - Enabled Robotics | LinkedInAbility 2.0.0 release | Enabled Robotics - LinkedInrobot-support-engineer | Enabled Robotics | Enabled RoboticsEnabled Robotics’ Post - LinkedIn We enable robots. We challenge complexity. · Erfaring: Enabled Robotics · Uddannelse: Det Tekniske Fakultet, Syddansk Universitet · Beliggenhed: Region Syddanmark · 500+ forbindelser på... Manually teach the rob",
+    "url": "https://dk.linkedin.com/in/thomas-iversen",
+    "pass": 3
+   },
+   {
+    "quote": "Enabled Robotics | LinkedIn Since 2016 Enabled Robotics has been on a mission to address labor shortage and reduce the cost of automation for companies by letting robots take care of strenuous, meticulous and repetitive...",
+    "url": "https://jp.linkedin.com/company/enabled-robotics",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Enabled - FacebookThe AI-Enabled Executive - FacebookEnabot Philippines - FacebookE-NABLE Robotics - France | FacebookEnable Robotics - Enable Robotics updated their cover photo.From AI-enabled data analysis and underwater robotics to ... Dec 2, 2024 · Enabled. 1,821 followers. Your website deserves a stunningly beautiful and fast loading Mobile Page Although the technology is advancing rapidly, e",
+    "url": "https://www.facebook.com/enabled.labs/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.enabled-robotics.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enabled-robotics.com/industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enabled-robotics.com/manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enabled-robotics.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enabled-robotics.com/partnernetwork",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enabled-robotics.com/case-study-machine-tending",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://static.wixstatic.com/media/6f0e70_5e78c2015f2646999be5c0e7a4eae138~mv2.jpg/v1/fill/w_330,h_330,al_c,q_80,usm_1.20_1.00_0.01,enc_avif,quality_auto/Transport%20manufacturing_edited_edited_jp.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://static.wixstatic.com/media/6f0e70_3ec73d296ce44886b6242573c4e4c3bd~mv2.jpg/v1/fill/w_122,h_69,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/6f0e70_3ec73d296ce44886b6242573c4e4c3bd~mv2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://physicalainews.jp/companies/enabled-robotics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://36kr.jp/502923/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.icom-giken.com/blog/ai-robotics-strategy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pfrobotics.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.toyorobotics.co/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.densorobotics.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Japanese_robotics",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/enabled-robotics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.qualcomm.com/news/releases/2026/08/qualcomm-launches-comprehensive-robotics-investment-initiative-i",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.nature.com/articles/d42473-025-00226-3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.universal-robots.com/case-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mobile-industrial-robots.com/cases",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/181155-88",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/enabledrobotics/__krCcbnj2iWENzN1pNp1YktQx7NWsZwIyTzjRDXQURnQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/enabled-robotics/tm498j5mnnfpqs65i",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/enabled-robotics",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hero_utaustin",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ObengCosmos/status/2072187976466252165",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/enabled-robotics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/enabled-robotics-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://dk.linkedin.com/in/nielshvid",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://dk.linkedin.com/in/thomas-iversen",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/enabled.labs/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/enabled-robotics",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Enabled Robotics 日本 導入",
+   "results": [
+    "https://www.enabled-robotics.com/",
+    "https://physicalainews.jp/companies/enabled-robotics",
+    "https://36kr.jp/502923/",
+    "https://www.icom-giken.com/blog/ai-robotics-strategy/",
+    "https://terraise.co.jp/physical-ai/guide/japan-physical-ai-cases/",
+    "https://humanoidapac.ai/article-japan-robotics-strategy-2026-jp.html",
+    "https://www.universal-robots.com/ja/case-stories/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Enabled Robotics 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.pfrobotics.jp/",
+    "https://www.toyorobotics.co/",
+    "https://www.densorobotics.com/",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Enabled Robotics Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Japanese_robotics",
+    "https://jp.linkedin.com/company/enabled-robotics",
+    "https://www.qualcomm.com/news/releases/2026/08/qualcomm-launches-comprehensive-robotics-investment-initiative-i",
+    "https://www.nature.com/articles/d42473-025-00226-3",
+    "https://www.f6s.com/companies/robotics/japan/co",
+    "https://www.enabled-robotics.com/",
+    "https://www.enabled-robotics.com/er-max"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Enabled Robotics manufacturing customer case study",
+   "results": [
+    "https://www.enabled-robotics.com/case-study-machine-tending",
+    "https://www.enabled-robotics.com/case-study-lab-automation",
+    "https://www.universal-robots.com/case-stories/",
+    "https://mobile-industrial-robots.com/cases",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://ifr.org/case-studies/industry-robots-case-studies",
+    "https://onrobot.com/en/case-studies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Enabled Robotics white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Enabled Robotics founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/181155-88",
+    "https://tracxn.com/d/companies/enabledrobotics/__krCcbnj2iWENzN1pNp1YktQx7NWsZwIyTzjRDXQURnQ",
+    "https://www.thecompanycheck.com/company/b/enabled-robotics/tm498j5mnnfpqs65i",
+    "https://www.crunchbase.com/organization/enabled-robotics",
+    "https://akta.pro/company-profiles/000asje/enabled-robotics",
+    "https://acquirezy.com/organization/enabled-robotics",
+    "https://dealigence.vc/company/enabled-robotics"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Enabled Robotics",
+   "results": [
+    "https://note.com/flexiv/n/naba3807852dd?hl=en",
+    "https://note.com/kai_xx/n/ne24076342eb6?hl=en",
+    "https://note.com/kawamura_akihiro/n/nccab2a60431b?hl=en",
+    "https://note.com/kenkeninvest/n/na11c04795927",
+    "https://note.com/resiliax2026/n/nc10dd7d139c2?hl=en",
+    "https://note.com/lovely_camel67/n/n5650033a2d57?hl=en",
+    "https://note.com/robonikki/n/nb7666647379f?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Enabled Robotics",
+   "results": [
+    "https://x.com/hero_utaustin",
+    "https://x.com/ObengCosmos/status/2072187976466252165",
+    "https://help.x.com/en/x-for-websites-ads-info-and-privacy",
+    "https://x.com/ace_robotics",
+    "https://x.com/intrinsicai",
+    "https://x.com/spaceandtech_/status/2127479820556869959",
+    "https://docs.x.com/overview"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Enabled Robotics",
+   "results": [
+    "https://www.linkedin.com/company/enabled-robotics",
+    "https://www.linkedin.com/jobs/enabled-robotics-jobs",
+    "https://dk.linkedin.com/in/nielshvid",
+    "https://dk.linkedin.com/in/thomas-iversen",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7114931633849278466/?origin=SHARED_BY_YOUR_PAGES",
+    "https://www.linkedin.com/posts/enabled-robotics_ur-universalrobots-mir-activity-7265457283688509440-N5tv",
+    "https://www.linkedin.com/posts/enabled-robotics_ability-200-release-activity-7072520142508679168-E3p1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Enabled Robotics",
+   "results": [
+    "https://www.facebook.com/enablerobotics/",
+    "https://www.facebook.com/enabled.labs/",
+    "https://www.facebook.com/AI-Enabled/",
+    "https://www.facebook.com/enablerobotics/photos/356512267892021/",
+    "https://www.facebook.com/AMPPorg/videos/from-ai-enabled-data-analysis-and-underwater-robotics-to-virtual-reality-based-c/2869591150143263/",
+    "https://www.facebook.com/enabot.ph/",
+    "https://www.facebook.com/groups/eNable.robotics.France/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Enabled Robotics note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://jp.linkedin.com/company/enabled-robotics",
+    "https://www.thecompanycheck.com/company/b/enabled-robotics/tm498j5mnnfpqs65i",
+    "https://www.enabled-robotics.com/resources",
+    "https://www.cbinsights.com/company/enabled-robotics/people",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.enabled-robotics.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Enabled Robotics X 投稿",
+   "results": [
+    "https://www.enabled-robotics.com/",
+    "https://www.cie.org.cn/list_43/17057.html",
+    "https://ur.tencent.com/article/1533",
+    "https://www.enabled-robotics.com/downloadcenter",
+    "https://www.cie.org.cn/list_43/15498.html",
+    "https://github.com/enabled-robotics",
+    "https://www.manuscripts.com.cn/jqr"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部25頁・検索12回）"
+ }
+}

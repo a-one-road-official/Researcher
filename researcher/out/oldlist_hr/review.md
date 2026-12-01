@@ -2018,6 +2018,12 @@
 ## Returngo（https://returngo.ai）
 - 「この開発者は日本語での直接的なサポートを提供していません」（https://apps.shopify.com/returngo/?locale=ja）
 
+## Respan（https://www.respan.ai）
+- 「日本語のサポート情報がもう少し充実していると安心です」（https://my-best.ai/ai-tools/respan/）
+- 「AIツールの情報を、日本のユーザーに向けて紹介しませんか」（https://my-best.ai/ai-tools/respan/）
+- 「Respan レスパンとは AIアプリの動作確認のAI｜使い方・料金・日本語対応」（https://iiai.tv/tools/respan）
+- 「Don't miss out on having your company listed on the world's」（https://www.featuredcustomers.com/vendor/respan/case-studies）
+
 ## Rescuetime（https://www.rescuetime.com）
 - 「**日本語環境では引っかかる場所があります」（https://note.com/t_furuta/n/n8bd4f3a28d66）
 - 「**ウィンドウタイトルに日本語が含まれる場合の文字列マッチングでつまずいたという報告があり、設定に正規表現が必要な場面もあります」（https://note.com/t_furuta/n/n8bd4f3a28d66）
@@ -2027,6 +2033,12 @@
 - 「.Aiエージェントを手掛けるカスタマークラウドは、日本初となる企業AI脳「LBAI」やAIがAIを進化させる「AI2AI」の概念を提唱し、 数百社におよぶレガシー産業のDX化・AI導入を成功に導いてきました」（https://note.com/hiroshikinoshita/n/n75a31a11615e）
 - 「✅ 日本初のLLMO特化サービス「.Ai SEO」でPRを革新」（https://note.com/hiroshikinoshita/n/n75a31a11615e）
 - 「But accuracy and speed is just the foundation. Reducto provides granular control: it can extract only handwritten portions, summarize specific tables, or parse complex multilingual technical documents – all through simple prompts. Whether it’s a Japanese algebra textbook or handwritten notes, Reduct」（https://a16z.com/announcement/investing-in-reducto/）
+
+## Realtime Robotics（https://rtr.ai/）
+- 「Realtime RoboticsがiREX 2025にてResolverを日本市場デビュ」（https://rtr.ai/）
+- 「iREX RTRブース (W4-61) でResolverの体験型デモを展示 BOSTON & TOKYO–（ビジネスワイヤ） — iREX 2025 — 産業用ロボットの自動動作計画、リアルタイム制御、最適化のトップランナーであるRealtime Roboticsは本日、iREX 2025でのResolver日本市場デビューをアナウンスしました」（https://rtr.ai/）
+- 「Peter has also been integral in the creation and launch of hundreds of innovative products as an industry leader in outsourced R&D and manufacturing services businesses based in the US, Japan, France, the Netherlands, Singapore, and China. Peter holds an MS degree from MIT in Management, and a Profe」（https://rtr.ai/about/）
+- 「Don't miss out on having your company listed on the world's」（https://www.featuredcustomers.com/vendor/realtime-robotics）
 
 ## Readily（https://readily.co）
 - 「日本語WordNet(英和)での「readily」の意味」（https://ejje.weblio.jp/content/readily）
@@ -2278,10 +2290,20 @@
 ## Heycharge（https://heycharge.com/）
 - 「I’mbesideyou (Minatoku, Japan)」（https://note.com/noto15/n/n43e94701a6d8?hl=en）
 
+## Heroiclabs（https://heroiclabs.com）
+- 「Nakama is Japanese for ‘friend’. So, not only are friendships integral to how Nakama works, but they’re also quick to implement.」（https://heroiclabs.com/nakama/）
+- 「Wooster Games, a subsidiary of Spatial, turned speed, timing, and community-first design into a standout success in VR's latest growth wave. With Heroic Labs powering their backend, they've scaled social-first multiplayer gameplay to half-a-million daily active users while delivering weekly updates.」（https://heroiclabs.com/blog/spatial-case-study/）
+
 ## Helionenergy（https://www.helionenergy.com）
 - 「日本でも核融合研究に関心がある読者なら、ITERやJT-60SA、KSTARなどの名前を聞いたことがあるかもしれません」（https://koriscience.com/helion-energy-fusion-startup-ai-power-jp/）
 - 「FRCとは、Field-Reversed Configurationの略で、日本語では「磁場反転配位」と訳されます」（https://koriscience.com/helion-energy-fusion-startup-ai-power-jp/）
 - 「日本の読者に置き換えるなら、大都市の外側に巨大なデータセンターが増え、そのすべてが24時間安定した電力を必要とするイメージです」（https://koriscience.com/helion-energy-fusion-startup-ai-power-jp/）
+
+## Hebbia（https://www.hebbia.com/）
+- 「先日発表された、資金調達で3000万ドル（日本円で約43億円）を調達したと発表し、投資家の名前の中にはYahoo!のファウンダーでJerry Yang氏と、Uberの元AI研究責任者であるRaquel Urtasun氏の名前が連なっていたことで注目されています」（https://www.paloaltoinsight.com/2023/01/06/hebbia/）
+- 「AIの活用提案から、ビジネスモデルの構築、AI開発と導入まで一貫した支援を日本企業へ提供する、石角友愛氏（CEO）が2017年に創業したシリコンバレー発のAI企業」（https://www.paloaltoinsight.com/2023/01/06/hebbia/）
+- 「東急ホテルズ&リゾーツのDXアドバイザーとして中長期DX戦略への助言を行うなど、多くの日本企業に対して最新のDX戦略提案からAI開発まで一貫したAI・DX支援を提供する」（https://www.paloaltoinsight.com/2023/01/06/hebbia/）
+- 「2026-08-17 · USD · NYSE」（https://www.hebbia.com/）
 
 ## Handle（https://www.handle.com）
 - 「Japanese Knife Handles vs. Western Knife Handles – What’s the Differen」（https://sharpedgeshop.com/blogs/knives-101/japanese-knife-handles-vs-western-knife-handles?srsltid=AYCX9vImozM4VGOj2DP2Ls0vdX7kqd-XhZHzpHAngvYEsYb6sIfS_FIz）
@@ -2308,6 +2330,10 @@
 - 「With respect to funds managed by a16z that are registered in Japan, a16z will provide to any member of the Japanese public a copy of such documents as are required to be made publicly available pursuant to Article 63 of the Financial Instruments and Exchange Act of Japan. Please contact」（https://a16z.com/announcement/investing-in-furtherai/）
 - 「A mid-sized insurer with over 1,500 employees and $1 billion in annual revenue partnered with FurtherAI.」（https://www.furtherai.com/）
 
+## Frontnow（https://www.frontnow.com）
+- 「日本語表示が自然で、抵抗なく使えました」（https://my-best.ai/ai-tools/frontnow/）
+- 「AIツールの情報を、日本のユーザーに向けて紹介しませんか」（https://my-best.ai/ai-tools/frontnow/）
+
 ## Flu（https://flu.ke/）
 - 「日本などの温帯では、」（https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%83%95%E3%83%AB%E3%82%A8%E3%83%B3%E3%82%B6）
 - 「や筋肉注射であるが、日本・米国では鼻噴霧式のものも認可されている」（https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%83%95%E3%83%AB%E3%82%A8%E3%83%B3%E3%82%B6）
@@ -2327,15 +2353,95 @@
 - 「Immerse yourself in the culture, history and natural beauty of Japan with our personalized and immersive experiences.」（https://explorajapon.com/en/）
 - 「How can I get my company listed on CaseStudies.com?」（https://www.casestudies.com/）
 
+## Everguard（https://everguard.ai/）
+- 「[Kyoto Head Office] 94 Nishida-cho, Nishiin, Ukyo-ku, Kyoto, 615-0055, Japan」（https://www.sugitec.net/en/everguard）
+- 「[Tokyo Branch] 7F, Shinagawa East One Tower, 2-16-1 Konan, Minato-ku, Tokyo 108-0075, Japan」（https://www.sugitec.net/en/everguard）
+- 「[Mie Office] Harima Bldg. 1F-A, 308-23 Daikuroda-cho, Matsusaka-shi, Mie 515-0063, Japan」（https://www.sugitec.net/en/everguard）
+
+## Estoca（https://www.estoca.com.br/）
+- 「Forum is available only in Japanese.」（https://en.netkeiba.com/db/horse/000a01d9c3/）
+- 「only cards issued in Japan」（https://en.netkeiba.com/db/horse/000a01d9c3/）
+
+## Enerbrain（https://www.enerbrain.com/）
+- 「Since adopting Soracom, Enerbrain has grown from serving customers in Italy and France to operating across Europe, the Americas, India, the Emirates, and Japan, where it opened a subsidiary in 2018. With Soracom as a long-term partner, Enerbrain is confident in its ability to expand globally while c」（https://soracom.io/customer-story/enerbrain-case-study/）
+
+## Enabled Robotics（https://www.enabled-robotics.com）
+- 「エイブルド・ロボティクス | 日本フィジカルAI新聞」（https://physicalainews.jp/companies/enabled-robotics）
+- 「世界のフィジカルAIを、日本語で」（https://physicalainews.jp/companies/enabled-robotics）
+
 ## Embrace（https://embrace.io）
 - 「EMBRACEJAPAN｜日本の魅力を世界に発信」（https://embracejp.com/）
 - 「あなたのお気に入りの日本を探してみませんか」（https://embracejp.com/）
 - 「「日本の文化・体験・アート・食」などの「旅人の素材」を世界の旅人に届けることが「Embrace japan」の使命です」（https://embracejp.com/）
 
+## Element Analytics（https://www.elementanalytics.com/）
+- 「日本企業とのコラボレーションもぜひ始めたいです」（https://techblitz.com/startup-interview/element-analytics/）
+- 「日本市場だけではなく世界中で問題解決を図るグローバル企業をサポートしたいと考えています」（https://techblitz.com/startup-interview/element-analytics/）
+
+## Eigen Innovations（https://eigeninnovations.com）
+- 「The acquisition targets OnLogic and its parent company, Interlogic. The acquisition price reaches 675 million dollars on an enterprise value basis, which is approximately 104.6 billion Japanese yen.」（https://note.com/thomasfa/n/n7f59db38b7af?hl=en）
+- 「Also, the Interlogic Group's 2025 revenue was 154.2 million dollars. Converted to Japanese yen, this is equivalent to approximately 23.9 billion yen (calculated at 155 yen to the dollar).」（https://note.com/thomasfa/n/n7f59db38b7af?hl=en）
+- 「This article is based on primary Japanese and English sources published as of October 13, 2026. Corporate facts and the author's analysis and future outlook are presented separately.」（https://note.com/thomasfa/n/n7f59db38b7af?hl=en）
+
+## Doppler（https://doppler.com）
+- 「Japan Meteorological Agency | Weather Radar」（https://www.jma.go.jp/jma/en/Activities/radar/radar.html）
+- 「The Japan Meteorological Agency (JMA) started updating its weather radars」（https://www.jma.go.jp/jma/en/Activities/radar/radar.html）
+- 「As Japan is a mountainous country, radar observation ranges depend on geographic location.」（https://www.jma.go.jp/jma/en/Activities/radar/radar.html）
+
+## Doofinder（https://www.doofinder.com）
+- 「この開発者は日本語での直接的なサポートを提供していません」（https://apps.shopify.com/doofinder?locale=ja）
+- 「体験期間のうちに日本語の検索結果の精度を確かめておくと」（https://ecsanbou.jp/services/search-recommend/doofinder.html）
+- 「日本のカートへの対応は問い合わせで確かめるのが」（https://ecsanbou.jp/services/search-recommend/doofinder.html）
+- 「Don't miss out on having your company listed on the world's」（https://www.featuredcustomers.com/vendor/doofinder/case-studies）
+
+## Distro（https://distro.app）
+- 「FuguIta is an OpenBSD live operating system featuring portable workplace, low hardware requirements, additional software, and partial support for Japanese. It strives to provide a live environment which is as close to an installed OpenBSD system as possible. The live environment can be saved to stor」（https://distrowatch.com/search.php?origin=Japan）
+- 「Plamo Linux is a Japanese Linux distribution based on Slackware Linux. The installer, and many text-based and graphical tools have been updated to include Japanese language support.」（https://distrowatch.com/search.php?origin=Japan）
+- 「Plamo Linux は，Slackware をベースに '97 年夏，こじまみつひろ氏によって開発が開始された，日本語 Linux ディストリビューションです．当初は，「初心者でも簡単に日本語環境を構築できる」ことを目指して開発されてきましたが，現在では初心者向けの部分は商用ディストリビューションに任せ，過度なブラックボックス化や自動化を施さず，極力シンプルで見通しの良い環境の保持に努め，あわせて，Linux の持つボビー性を大切に，という考えの基に開発が続いています．また Plamo Linux は古くから NEC PC-9801/9821 シリーズに対応しており，Plamo 2.2 以」（https://distrowatch.com/table.php?distribution=plamo）
+- 「Philip Bauer founded DistroKid in 2013 and runs it as CEO. DistroKid has 1,749 employees (November 2025, LinkedIn), up from 1,411 a year earlier.」（https://getlatka.com/companies/distrokid）
+
+## Depict（https://depict.ai/）
+- 「日本語訳：1625〜35年に初めて記録された」（https://www.kodack.net/english-depict/）
+- 「日本語WordNet(英和)での「Depict」の意味」（https://ejje.weblio.jp/content/Depict）
+- 「DEPICT | Cambridge 英語-日本語辞典での定義 - Cambridge Dictionary」（https://dictionary.cambridge.org/ja/dictionary/english-japanese/depict）
+
+## Demodesk（https://demodesk.com）
+- 「日本語UI、日本語入力・出力の品質、日本国内での請求と実運用は未検証です」（https://www.chinouken.com/tools/demodesk）
+- 「Demodeskの公式サイトに日本語ページはありますか？」（https://www.chinouken.com/tools/demodesk）
+- 「公式サイトを取得しましたが、日本語ページは確認できていません」（https://www.chinouken.com/tools/demodesk）
+
 ## Delineate（https://delineate.pro/）
 - 「日本では、農地の管理や補助金の配分に行政データが使われており、Delineate Anything v2の手法を活用することで、より正確な境界線のマッピングが可能になります」（https://smartagri.jp/p/6575/）
 - 「本記事は以下のarXiv論文を参考に、日本語に解説したものです」（https://smartagri.jp/p/6575/）
 - 「日本語WordNet(英和)での「delineate」の意味」（https://ejje.weblio.jp/content/delineate）
+
+## Dealhub（https://dealhub.io/）
+- 「Japan Deals, Coupons & Discounts | DealHub.sale」（https://www.dealhub.sale/deals/japan）
+- 「Japan Deals & Coupons」（https://www.dealhub.sale/deals/japan）
+- 「DealHub.sale shows active deals relevant to Japan, including marketplace products and merchant promotions with prices and discount percentages.」（https://www.dealhub.sale/deals/japan）
+
+## Cynomi（https://cynomi.com）
+- 「バーチャル「最高情報セキュリティ責任者」を提供するCynomiが約4億円調達、中小企業のセキュリティ自動化を支援 | TechCrunch Japan Archive」（https://techcrunchjapan.com/2022/02/06/2022-02-03-cynomi-virtual-ciso-cyber-talent/）
+
+## Cyngn（https://www.cyngn.com/）
+- 「Cyngn、牽引車の月額制導入プログラム「DriveMod EasyLaunch」を開始 | 日本フィジカルAI新聞」（https://physicalainews.jp/news/cyngn-ken-insha-no-getsugaku-seidounyuu-puroguramu-drivemod-eead31）
+- 「日立とファナックのAIロボットアーム開発を日本経済新聞が報道」（https://physicalainews.jp/news/cyngn-ken-insha-no-getsugaku-seidounyuu-puroguramu-drivemod-eead31）
+- 「本記事の収集・日本語化・構成にはAIを使用しています」（https://physicalainews.jp/news/cyngn-ken-insha-no-getsugaku-seidounyuu-puroguramu-drivemod-eead31）
+- 「As a public company listed on the NASDAQ (」（https://www.cyngn.com/about）
+
+## Crossmint（https://www.crossmint.com）
+- 「「日本円を払ったら、クレカ（stripe）から日本円を引き出してDefiでSOLに変換して、変換したSOLを使ってNFTを購入してくれて、さらにCrossmintが財布を用意してくれてNFTをそこに突っ込んでくれる」」（https://penpen-dev.com/blog/corssmint-candy-solana/）
+- 「実証1と実証2は、Japan Inflation Nowcall（JIN）を販売する仕組みの実証である」（https://note.com/x402inc/n/n832fe623f599?hl=en）
+- 「日本の居住者が使えるかは、2点を確認する必要がある」（https://note.com/x402inc/n/n832fe623f599?hl=en）
+
+## Corti（https://www.corti.ai）
+- 「全員ルールガン無視のOne Bite Challenge【CORTIS/日本語字幕】」（https://www.youtube.com/watch?v=_k0mhOl5zOc）
+- 「気を抜くとパンツが消えるCORTIS宿舎集【CORTIS/日本語字幕】」（https://www.youtube.com/watch?v=_k0mhOl5zOc）
+- 「Don't miss out on having your company listed on the world's」（https://www.featuredcustomers.com/vendor/corti/case-studies）
+
+## Chargerhelp（https://chargerhelp.com）
+- 「EV充電ステーションの稼働を支援するChargerHelp!が約3億円を調達 | TechCrunch Japan Archive」（https://techcrunchjapan.com/2021/03/31/2021-03-29-chargerhelp-raises-2-75m-to-keep-ev-chargers-working/）
+- 「レポートが示すデータの中身と、拡大が続く日本の充電網がこれから向き合うことになるであろう課題を、あわせて整理してみたい」（https://note.com/agile_iris8985/n/n1e25a1b4e460?hl=en）
 
 ## Metalpine GmbH（https://www.metalpine.at）
 - 「METALPINE is part of the internationally represented htm Group (hightech metal invest) with locations in Germany, Austria, Bahrain and Japan.」（https://metalpine.at/）

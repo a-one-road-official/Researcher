@@ -1,0 +1,1124 @@
+{
+ "name": "看板・サイン製作",
+ "en": "sign making shop",
+ "aliases": [
+  "看板製作",
+  "サインディスプレイ"
+ ],
+ "context": "A条件。プリンター・カッティング機を使う製作所",
+ "kind": "market",
+ "researched_at": "2026-12-01T05:23:40.106188+00:00",
+ "evidence": {
+  "項目1_分母": [
+   {
+    "quote": "さまざまな業界団体や関連する学校、200自治体を超える景観行政団体の担当部署にもお届けし、サイン・ディスプレイに関わる全領域の産学官に読んでいただいております",
+    "url": "https://kanbankeiei.com/media_materials/",
+    "pass": 3
+   }
+  ],
+  "項目2_払う困りごと": [
+   {
+    "quote": "素材対応力の課題を解決し高付加価値のビジネスを提案 ミマキエン…",
+    "url": "https://kanbankeiei.com/media_materials/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様それぞれのご要望をしっかりとデザインへ反映させていただき、集客や認知など目的に合った看板デザイン制作を経験豊富なデザイナーチームが形へいたします",
+    "url": "https://cuvic-sign.com/signboard-design/",
+    "pass": 3
+   },
+   {
+    "quote": "空中店舗と呼ばれる2階以上の店舗様は集客が難しい",
+    "url": "https://cuvic-sign.com/signboard-design/",
+    "pass": 3
+   },
+   {
+    "quote": "DXFデータを頂き集成材に文字加工をしました",
+    "url": "https://www.ipros.com/cg2/%E7%9C%8B%E6%9D%BF%E8%A3%BD%E4%BD%9C%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "商談管理の効率化、営業のDX化でお困りの方はお気軽にご相談ください",
+    "url": "https://www.ipros.com/cg2/%E7%9C%8B%E6%9D%BF%E8%A3%BD%E4%BD%9C%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "図1 「業界の課題意識」 読者アンケート 弊誌「看板経営」 調べ",
+    "url": "https://www.u-nexus.co.jp/assets/files/kanbankeiei_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "も、ダントツの 16%が「人手不足に悩",
+    "url": "https://www.u-nexus.co.jp/assets/files/kanbankeiei_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "このような事業承継問題、後継者不足を解決する一手として、昨今企業のM&Aニーズが高まりを見せています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000023.000075467.html",
+    "pass": 3
+   },
+   {
+    "quote": "※1：中小企業庁「中小企業・小規模事業者におけるM&Aの現状と課題」（2019年11月7日）",
+    "url": "https://prtimes.jp/main/html/rd/p/000000023.000075467.html",
+    "pass": 3
+   },
+   {
+    "quote": "後継者不在・事業の再生等の様々な経営課題の解決のためには「M&A」は非常に有効的な手法です",
+    "url": "https://prtimes.jp/main/html/rd/p/000000023.000075467.html",
+    "pass": 3
+   },
+   {
+    "quote": "強度とコストの課題を解消する「Form 4」の導入",
+    "url": "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "pass": 3
+   },
+   {
+    "quote": "最初に導入したフルカラーの3Dプリンターは、デザイン提案やワンポイント活用で大きな役割を果たしていましたが、実用面での課題も見えてきたんです",
+    "url": "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "pass": 3
+   },
+   {
+    "quote": "——「3Dプリントで課題を解決できる」という実績が、新しい依頼を呼び込んでいるのですね",
+    "url": "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "pass": 3
+   },
+   {
+    "quote": "DXF・SVGカット図面・LEDの手動編集",
+    "url": "https://signforge.signlinker.co.kr/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "SVGアップロードとSTL・3MFの製作ファイルはBasic以上、カット用のDXF・SVGはPro以上で提供します",
+    "url": "https://signforge.signlinker.co.kr/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "STL・3MFはBasic以上、DXF・SVGのカット図面はPro以上です",
+    "url": "https://signforge.signlinker.co.kr/ja/",
+    "pass": 3
+   }
+  ],
+  "項目7_払う額": [
+   {
+    "quote": "基本となるカラー1ページの定価は25万円に抑えることで、1リーチあたりの単価は【",
+    "url": "https://kanbankeiei.com/media_materials/",
+    "pass": 3
+   },
+   {
+    "quote": "価格：1万円 ~ 10万円",
+    "url": "https://www.ipros.com/cg2/%E7%9C%8B%E6%9D%BF%E8%A3%BD%E4%BD%9C%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "価格：~ 1万円",
+    "url": "https://www.ipros.com/cg2/%E7%9C%8B%E6%9D%BF%E8%A3%BD%E4%BD%9C%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "資本金：1,000万円（資本準備金含む）",
+    "url": "https://prtimes.jp/main/html/rd/p/000000023.000075467.html",
+    "pass": 3
+   },
+   {
+    "quote": "1件あたりの販売価格",
+    "url": "https://signforge.signlinker.co.kr/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "「¥33,000」は設備予算の仮定であり、特定のプリンターの販売価格や互換性を確認した値ではありません",
+    "url": "https://signforge.signlinker.co.kr/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "年払いの月額換算（実際のお支払いは年1回の一括請求）",
+    "url": "https://signforge.signlinker.co.kr/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "年額¥45,600を一括請求",
+    "url": "https://signforge.signlinker.co.kr/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "年額¥105,600を一括請求",
+    "url": "https://signforge.signlinker.co.kr/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "年額¥201,600を一括請求",
+    "url": "https://signforge.signlinker.co.kr/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "機種価格帯にもよりますが、半年〜1 年で投資回収が見える計算",
+    "url": "https://skhonpo.com/pages/usecase-signage",
+    "pass": 3
+   },
+   {
+    "quote": "1 案件あたり制作期間 5-7 営業日、急ぎ案件は受注を断っており、競合との価格・納期競争で苦戦している状況",
+    "url": "https://skhonpo.com/pages/usecase-signage",
+    "pass": 3
+   }
+  ],
+  "項目8_導入後の変化": [
+   {
+    "quote": "高付加価値印刷をより効率化し、ワンパスで最大5層ま…",
+    "url": "https://kanbankeiei.com/media_materials/",
+    "pass": 3
+   },
+   {
+    "quote": "【業務効率化】”顧客管理””スケジュール管理”など営業が求める機能を搭載！管理でなく人を育てるツールとして働き方改革をサポート",
+    "url": "https://www.ipros.com/cg2/%E7%9C%8B%E6%9D%BF%E8%A3%BD%E4%BD%9C%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "商談管理の効率化、営業のDX化でお困りの方はお気軽にご相談ください",
+    "url": "https://www.ipros.com/cg2/%E7%9C%8B%E6%9D%BF%E8%A3%BD%E4%BD%9C%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "報を共有して業務効率化を図るアプリも導入しまし",
+    "url": "https://www.u-nexus.co.jp/assets/files/kanbankeiei_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "運用面では、専用ソフト「PreForm」によるサポート生成の自動化が便利で、データ作成の工数が大幅に削減されました",
+    "url": "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "pass": 3
+   },
+   {
+    "quote": "既存工法と3Dプリントの強みを組み合わせながら、さらなる短納期化とコスト削減を追求していきたいです",
+    "url": "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "pass": 3
+   },
+   {
+    "quote": "【導入事例公開】株式会社エムトピアのFuse 1+/Form 4活用事例を公開",
+    "url": "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "pass": 3
+   },
+   {
+    "quote": "「看板内製化の本当の価値はコスト削減ではなく、『明日までに看板が欲しい』に応えられる短納期と、デザインを何度でも試せる自由度",
+    "url": "https://skhonpo.com/pages/usecase-signage",
+    "pass": 3
+   }
+  ],
+  "項目9_決め方": [
+   {
+    "quote": "SC-S60650の後継機にあたる新商品「SC-S8150」を2025年9月5日にリリース",
+    "url": "https://kanbankeiei.com/media_materials/",
+    "pass": 3
+   },
+   {
+    "quote": "M&A仲介のペアキャピタル、後継者不在に悩む看板製作企業のM&Aを支援 社長の持病による先行き不安を同業種への事業承継で解消、事業運営を安定化 | 株式会社HCフィナンシャル・アドバイザーのプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000023.000075467.html",
+    "pass": 3
+   },
+   {
+    "quote": "M&A仲介事業を展開する株式会社ペアキャピタル(本社:東京都渋谷区、代表取締役:田中哲、以下｢当社｣)は、看板製作を行う株式会社未来社（本社:群馬県高崎市、代表取締役:阿部慎也、以下「未来社」）と、デジタルサイネージをはじめとしたソリューションサービスを提供する株式会社セイビ堂(本社:茨城県鹿嶋市、代表取締役:阿部慎也、以下「セイビ堂」)とのM&Aを支援したことを発表します",
+    "url": "https://prtimes.jp/main/html/rd/p/000000023.000075467.html",
+    "pass": 3
+   },
+   {
+    "quote": "このプレスリリース内で使われている画像ファイルがダウンロードできます",
+    "url": "https://prtimes.jp/main/html/rd/p/000000023.000075467.html",
+    "pass": 3
+   }
+  ],
+  "項目5_選ばれない理由": [
+   {
+    "quote": "ウィンドウサインは路面に面した店舗様から、空中店舗と呼ばれます店舗様の看板としても非常に人気が高いです",
+    "url": "https://cuvic-sign.com/signboard-design/",
+    "pass": 3
+   },
+   {
+    "quote": "実際、看板も設置できる箇所が少なく周囲の方へまず店舗の存在を認知していただくのは路面店舗様よりもハードルが高いです",
+    "url": "https://cuvic-sign.com/signboard-design/",
+    "pass": 3
+   },
+   {
+    "quote": "時代とともに配られるノベルティグッズも変化し、安価な商品を大量に配る時代は終わり、クオリティの高い商品を提供する企業が増えています",
+    "url": "https://www.ipros.com/cg2/%E7%9C%8B%E6%9D%BF%E8%A3%BD%E4%BD%9C%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "スマホ/タブレット/PC対応！様々な職種やポジションを超えて包括的にサポートできる機能をご用意",
+    "url": "https://www.ipros.com/cg2/%E7%9C%8B%E6%9D%BF%E8%A3%BD%E4%BD%9C%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "『​BizLib』は、貴社の営業活動や管理業務を包括的にサポートする",
+    "url": "https://www.ipros.com/cg2/%E7%9C%8B%E6%9D%BF%E8%A3%BD%E4%BD%9C%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "【業務効率化】”顧客管理””スケジュール管理”など営業が求める機能を搭載！管理でなく人を育てるツールとして働き方改革をサポート",
+    "url": "https://www.ipros.com/cg2/%E7%9C%8B%E6%9D%BF%E8%A3%BD%E4%BD%9C%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "りがいを感じ、満足度も高いのがわか",
+    "url": "https://www.u-nexus.co.jp/assets/files/kanbankeiei_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "〜テクノロジー活用に強みを持つ成長性の高いグループに参画し、事業の更なる発展を目指す〜",
+    "url": "https://prtimes.jp/main/html/rd/p/000000023.000075467.html",
+    "pass": 3
+   },
+   {
+    "quote": "事業存続及び業績改善に向けた解決策を講じる中で、同業種で成長性の高い他社グループに参画することが、従業員の雇用や取引先へのサービス提供を継続していくためにも最良な手段であると考え、M&Aを選択しました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000023.000075467.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社ではM&Aのプロが初期相談から候補企業の探索・選定、諸条件調整、資料作成に至るまで一貫してフルサポートいたします",
+    "url": "https://prtimes.jp/main/html/rd/p/000000023.000075467.html",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター保証・サポート",
+    "url": "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "pass": 3
+   },
+   {
+    "quote": "デザインから試作まで、開発のサイクルが早くなり、新しい表現や付加価値の高い提案にもつながっています」",
+    "url": "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "pass": 3
+   },
+   {
+    "quote": "業務範囲は幅広く、建物の顔である商業施設の看板や案内・ホテル、病院や学校といった公共性の高い施設など、多種多様な空間のサインを担っています",
+    "url": "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "pass": 3
+   },
+   {
+    "quote": "最初に導入したのは、透明度の高い造形やフルカラー表現が可能な大型機です",
+    "url": "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "pass": 3
+   },
+   {
+    "quote": "——素材の物性や、サポート体制についてはいかがでしょうか？",
+    "url": "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "pass": 3
+   },
+   {
+    "quote": "他社にも同等の性能をうたう材料はありますが、材料供給の安定性やサポート面で不安が残るケースもあります",
+    "url": "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "pass": 3
+   },
+   {
+    "quote": "その点、国内に技術拠点を持つYAMのサポート体制があることは、継続的に運用していく上での安心材料になりました",
+    "url": "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "pass": 3
+   },
+   {
+    "quote": "運用面では、専用ソフト「PreForm」によるサポート生成の自動化が便利で、データ作成の工数が大幅に削減されました",
+    "url": "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "pass": 3
+   },
+   {
+    "quote": "その点、3Dプリントでは規格や加工難度の制約にとらわれず、自由度の高い造形ができるんです",
+    "url": "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプレビュー",
+    "url": "https://signforge.signlinker.co.kr/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "リアルタイムの3Dプレビューで、形・色・発光の雰囲気を比べられます",
+    "url": "https://signforge.signlinker.co.kr/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "基本スタイル・3Dプレビュー",
+    "url": "https://signforge.signlinker.co.kr/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "基本の設計とスタイルから始めて、3Dプレビューで形を確認できます",
+    "url": "https://signforge.signlinker.co.kr/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "半透明アクリルのエッジライト看板、3D 立体文字へ LED テープを仕込んだ光るサイン、夜間も視認性の高い店舗ファサード",
+    "url": "https://skhonpo.com/pages/usecase-signage",
+    "pass": 3
+   },
+   {
+    "quote": "看板業者・サイン工房・店舗装飾会社・チェーン店本部様の複数台一括導入、保守サポート、量産体制構築をご検討の法人様向け窓口です",
+    "url": "https://skhonpo.com/pages/usecase-signage",
+    "pass": 3
+   },
+   {
+    "quote": "立体文字付きの付加価値の高い案件も内製で受注できるため、平均単価の引き上げも期待できる試算",
+    "url": "https://skhonpo.com/pages/usecase-signage",
+    "pass": 3
+   },
+   {
+    "quote": "看板特有の 4 失敗パターン",
+    "url": "https://skhonpo.com/pages/usecase-signage",
+    "pass": 3
+   },
+   {
+    "quote": "看板は「離れて見たときに読める」精度が重要なので、近距離での美しさだけで判断すると失敗します",
+    "url": "https://skhonpo.com/pages/usecase-signage",
+    "pass": 3
+   },
+   {
+    "quote": "月 5 件以上の小〜中型案件があり、デザイン差し替えやお試し制作の頻度が高い事業者なら、内製化で半年〜1 年の投資回収が見える計算になります",
+    "url": "https://skhonpo.com/pages/usecase-signage",
+    "pass": 3
+   }
+  ],
+  "項目6_聞いてくること": [
+   {
+    "quote": "詳しくはお問い合わせ、またはカタログをダウンロードしてください",
+    "url": "https://www.ipros.com/cg2/%E7%9C%8B%E6%9D%BF%E8%A3%BD%E4%BD%9C%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "※詳しくはお問い合わせいただくかPDFをダウンロードしてご覧ください",
+    "url": "https://www.ipros.com/cg2/%E7%9C%8B%E6%9D%BF%E8%A3%BD%E4%BD%9C%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせから 1on1 相談を予約できます",
+    "url": "https://skhonpo.com/pages/usecase-signage",
+    "pass": 3
+   },
+   {
+    "quote": "看板・サイネージ × 3D × レーザー FAQ",
+    "url": "https://skhonpo.com/pages/usecase-signage",
+    "pass": 3
+   },
+   {
+    "quote": "さらに具体的なご相談は、お問い合わせ窓口から個別にお答えします",
+    "url": "https://skhonpo.com/pages/usecase-signage",
+    "pass": 3
+   },
+   {
+    "quote": "ご検討中の用途・予算感のご相談は、お問い合わせフォームの「topic=laser-machine」からどうぞ",
+    "url": "https://skhonpo.com/pages/usecase-signage",
+    "pass": 3
+   },
+   {
+    "quote": "Data from 2023 SBA Office of Advocacy FAQ on Small Business.",
+    "url": "https://www.uschamber.com/small-business/small-business-by-the-numbers",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "看板 デザイン 制作 ・年間1000件以上の 制作 実績！ - 看板製作 — 看板 デザイン 制作 ・年間1000件以上の 制作 実績！ - 看板製作 cuvic-sign.com https://cuvic-sign.com > signboard-design",
+    "url": "https://cuvic-sign.com/signboard-design/",
+    "pass": 3
+   },
+   {
+    "quote": "汎用 3Dプリンター で始める 看板製作 - SIGNForge — 汎用 3Dプリンター で始める 看板製作 - SIGNForge signforge.signlinker.co.kr https://signforge.signlinker.co.kr > ...",
+    "url": "https://signforge.signlinker.co.kr/ja/",
+    "pass": 3
+   }
+  ],
+  "項目A_買っている道具": [
+   {
+    "quote": "Formlabs 歴代3Dプリンター完全ガイド",
+    "url": "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター保証・サポート",
+    "url": "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "pass": 3
+   },
+   {
+    "quote": "3DCAD講習サービス",
+    "url": "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社YOKOITO運営のYokoito Additive Manufacturing（YAM）が導入支援を行う光造形方式3Dプリンター「Form 4」",
+    "url": "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "pass": 3
+   },
+   {
+    "quote": "同社では、3Dプリンターを活用したサイン開発のラインアップに、新たに「Form 4」を導入しました",
+    "url": "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "pass": 3
+   },
+   {
+    "quote": "次世代の光造形技術により、造形速度と材料選択の幅が大きく向上した点が、導入の決め手となりました",
+    "url": "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "pass": 3
+   },
+   {
+    "quote": "——3Dプリンターを導入したきっかけは何だったのでしょうか",
+    "url": "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "pass": 3
+   },
+   {
+    "quote": "弊社が初めて3Dプリンターを導入したのは2019年です",
+    "url": "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "pass": 3
+   },
+   {
+    "quote": "——3Dプリンターを活用した",
+    "url": "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターならではの表現を追求するために「3DOMI」を立ち上げました",
+    "url": "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "pass": 3
+   },
+   {
+    "quote": "最初に導入したフルカラーの3Dプリンターは、デザイン提案やワンポイント活用で大きな役割を果たしていましたが、実用面での課題も見えてきたんです",
+    "url": "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "pass": 3
+   },
+   {
+    "quote": "以前から展示会などでFormlabsの光造形機には注目していました",
+    "url": "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "pass": 3
+   },
+   {
+    "quote": "「3Dプリンターは極小ロット向け」というこれまでの前提にとらわれず、中量産までカバーできる実務的な選択肢として、活用の幅を広げていけると考えています",
+    "url": "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターを活用すれば、外注して数日待つのではなく、その場でトライアンドエラーを回すことができます",
+    "url": "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "pass": 3
+   },
+   {
+    "quote": "Form 4Lは何がすごい？インクジェット3Dプリンターと比較してわかった強み",
+    "url": "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "pass": 3
+   },
+   {
+    "quote": "汎用3Dプリンターで始める看板製作 | SIGNForge",
+    "url": "https://signforge.signlinker.co.kr/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター",
+    "url": "https://signforge.signlinker.co.kr/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "高価な看板専用3Dプリンターを、最初に買う必要はありません",
+    "url": "https://signforge.signlinker.co.kr/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "の汎用3Dプリンターで始めましょう",
+    "url": "https://signforge.signlinker.co.kr/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "普及型から産業用の3Dプリンターまで",
+    "url": "https://signforge.signlinker.co.kr/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターで",
+    "url": "https://signforge.signlinker.co.kr/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "看板製作向け3Dプリンター評価",
+    "url": "https://signforge.signlinker.co.kr/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "看板用3Dプリンター",
+    "url": "https://signforge.signlinker.co.kr/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "看板用3Dプリンター1台",
+    "url": "https://signforge.signlinker.co.kr/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "看板も3Dプリンターでつくれる？",
+    "url": "https://signforge.signlinker.co.kr/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "一般的なFDMプリンターと小さな試し出力から始められます",
+    "url": "https://signforge.signlinker.co.kr/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "看板専用の3Dプリンターは必ず必要ですか？",
+    "url": "https://signforge.signlinker.co.kr/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "一般的なFDM 3Dプリンターも活用できます",
+    "url": "https://signforge.signlinker.co.kr/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "次は3Dプリンターでつくれる看板を加えましょう",
+    "url": "https://signforge.signlinker.co.kr/ja/",
+    "pass": 3
+   }
+  ],
+  "項目3_目の高さ": [
+   {
+    "quote": "製作事例はブログで、",
+    "url": "https://signforge.signlinker.co.kr/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "実際の作例は SK本舗ブログ・X 公式アカウントで順次ご紹介予定",
+    "url": "https://skhonpo.com/pages/usecase-signage",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "LIFULL Fab - レーザーカッターでオリジナル 看板製作 ！ - note LIFULL Fab - レーザーカッターでオリジナル 看板製作 ！ - note note https://note.com > DIY > DIY全般",
+    "url": "https://note.com/lifullfab/n/n8554ed3a6bdd",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "レーザーカッターでオリジナル看板製作！｜LIFULL Fab製作事例｜LIFULL Fab",
+    "url": "https://note.com/lifullfab/n/n8554ed3a6bdd",
+    "pass": 3
+   },
+   {
+    "quote": "レーザーカッターでオリジナル看板製作！｜LIFULL Fab製作事例",
+    "url": "https://note.com/lifullfab/n/n8554ed3a6bdd",
+    "pass": 3
+   },
+   {
+    "quote": "LIFULL Fabで一番人気のある機材、レーザーカッター。",
+    "url": "https://note.com/lifullfab/n/n8554ed3a6bdd",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、ロゴデータを刻印することでオリジナリティ溢れる素敵な看板を製作されたお客様の作品をご紹介します！",
+    "url": "https://note.com/lifullfab/n/n8554ed3a6bdd",
+    "pass": 3
+   },
+   {
+    "quote": "お持ち込みいただいたのは長さ70cmほどの迫力のある古材。",
+    "url": "https://note.com/lifullfab/n/n8554ed3a6bdd",
+    "pass": 3
+   },
+   {
+    "quote": "このままでもカッコイイ材料に、レーザーカッターで刻印を入れていきます。",
+    "url": "https://note.com/lifullfab/n/n8554ed3a6bdd",
+    "pass": 3
+   },
+   {
+    "quote": "元々の材料が良いだけに、とてもカッコイイ仕上がりになりました！",
+    "url": "https://note.com/lifullfab/n/n8554ed3a6bdd",
+    "pass": 3
+   },
+   {
+    "quote": "出力の設定もバッチリで、ロゴも文字もくっきりした仕上がりになりました。",
+    "url": "https://note.com/lifullfab/n/n8554ed3a6bdd",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "看板製作 のライトビコー (@writebiko) / X 看板製作 のライトビコー (@writebiko) / X X https://x.com > writebiko",
+    "url": "https://x.com/writebiko",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "看板 ・ サイン製作 の、ブンカ巧芸社 added a new photo 看板 ・ サイン製作 の、ブンカ巧芸社 added a new photo Facebook https://www.facebook.com > bunkakougeisya > photos",
+    "url": "https://www.facebook.com/bunkakougeisya/photos/1386135956226747/",
+    "pass": 3
+   },
+   {
+    "quote": "看板 ・ サイン製作 の、ブンカ巧芸社 added a new photo. 看板 ・ サイン製作 の、ブンカ巧芸社 added a new photo. Facebook https://www.facebook.com > bunkakougeisya > photos",
+    "url": "https://www.facebook.com/bunkakougeisya/photos/1408593633980979/",
+    "pass": 3
+   },
+   {
+    "quote": "看板 ・ サイン製作 の、ブンカ巧芸社 - Facebook 看板 ・ サイン製作 の、ブンカ巧芸社 - Facebook Facebook https://www.facebook.com > ... > ビジネス > 商業・工業",
+    "url": "https://www.facebook.com/bunkakougeisya/?locale=ja_JP",
+    "pass": 3
+   }
+  ]
+ },
+ "figures": {
+  "金額_万円": [
+   {
+    "value": "25",
+    "url": "https://kanbankeiei.com/media_materials/",
+    "quote": "基本となるカラー1ページの定価は25万円に抑えることで、1リーチあたりの単価は【"
+   },
+   {
+    "value": "1",
+    "url": "https://www.ipros.com/cg2/%E7%9C%8B%E6%9D%BF%E8%A3%BD%E4%BD%9C%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "quote": "価格：1万円 ~ 10万円"
+   },
+   {
+    "value": "10",
+    "url": "https://www.ipros.com/cg2/%E7%9C%8B%E6%9D%BF%E8%A3%BD%E4%BD%9C%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "quote": "価格：1万円 ~ 10万円"
+   },
+   {
+    "value": "1,000",
+    "url": "https://prtimes.jp/main/html/rd/p/000000023.000075467.html",
+    "quote": "資本金：1,000万円（資本準備金含む）"
+   }
+  ]
+ },
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://www.e-census2026.go.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200553",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/data/e-census/2026/gaiyo.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meti.go.jp/press/2023/06/20230627001/20230627001.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.city.nagoya.jp/shisei/toukei/1003703/1003773/1003900/1034263/1003907.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kuma-digi.jp/%E7%9C%8B%E6%9D%BF%E3%83%BB%E6%A8%99%E8%AD%98%E5%88%B6%E4%BD%9C%E6%A5%AD%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E8%AA%BF%E6%9F%BB%E3%83%BB%E5%88%86%E6%9E%90%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanbankeiei.com/media_materials/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cuvic-sign.com/signboard-design/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/cg2/%E7%9C%8B%E6%9D%BF%E8%A3%BD%E4%BD%9C%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/344",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.u-nexus.co.jp/assets/files/kanbankeiei_6.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000023.000075467.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mori-sign.jp/column/sign-craftsman-shortage-skill-succession-guide",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://comtri.jp/122-founders-labor-shortage/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kensetsu-engine-media.jp/interview/11795",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://signforge.signlinker.co.kr/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://skhonpo.com/pages/usecase-signage",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yamaichi-hagane.jp/wp/?p=5352",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.labori-sign.jp/products/work-data/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.comnet-network.co.jp/blog/signjobz-it-hojo/?srsltid=AY6E963tr7ZdQbw80BhMmAgjEhi7VRJe8dwdh7h4M6MWpQPMWFB-nMs_",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://it-shien.smrj.go.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chusho.meti.go.jp/koukai/yosan/r7/r6_it.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ittoollist.com/ittools/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.census.gov/newsroom/stories/small-business-saturday.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sba.gov/counseling/manage-your-business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cin7.com/blog/small-business-statistics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.uschamber.com/small-business/small-business-by-the-numbers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sbecouncil.org/about-us/facts-and-data/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/lifullfab/n/n8554ed3a6bdd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/writebiko",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/bunkakougeisya/photos/1386135956226747/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/bunkakougeisya/photos/1408593633980979/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/bunkakougeisya/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "看板・サイン製作 事業所数 経済センサス 従業者数 統計",
+   "results": [
+    "https://www.e-census2026.go.jp/",
+    "https://www.e-stat.go.jp/stat-search?toukei=00200553",
+    "https://www.stat.go.jp/data/e-census/2026/gaiyo.html",
+    "https://www.meti.go.jp/press/2023/06/20230627001/20230627001.html",
+    "https://www.city.nagoya.jp/shisei/toukei/1003703/1003773/1003900/1034263/1003907.html",
+    "https://www.toukei.metro.tokyo.lg.jp/ecensus/kzsensuska/2021/ka21t10001-29.htm",
+    "https://www.city.odawara.kanagawa.jp/about/statistics/tyosakekka/economy/r3keisen.html",
+    "https://www.jagat.or.jp/archives/278818",
+    "https://www.e-census-st.go.jp/",
+    "https://www.e-stat.go.jp/stat-search/database?layout=dataset&statdisp_id=0004003966"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "看板・サイン製作 業界団体 会員数 加盟店数",
+   "results": [
+    "https://kuma-digi.jp/%E7%9C%8B%E6%9D%BF%E3%83%BB%E6%A8%99%E8%AD%98%E5%88%B6%E4%BD%9C%E6%A5%AD%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E8%AA%BF%E6%9F%BB%E3%83%BB%E5%88%86%E6%9E%90%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88/",
+    "https://kanbankeiei.com/media_materials/",
+    "https://cuvic-sign.com/signboard-design/",
+    "https://www.ipros.com/cg2/%E7%9C%8B%E6%9D%BF%E8%A3%BD%E4%BD%9C%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "https://shigoto.mhlw.go.jp/User/Occupation/Detail/344",
+    "https://sign-jp.org/",
+    "https://www.tojikogei.com/news/622",
+    "https://www.hakueisha-web.co.jp/service/sign.html",
+    "https://www.green-cross.co.jp/product/sign/",
+    "https://www.sign.or.jp/members"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "看板・サイン製作 社長 インタビュー 人手不足 後継者 課題",
+   "results": [
+    "https://www.u-nexus.co.jp/assets/files/kanbankeiei_6.pdf",
+    "https://prtimes.jp/main/html/rd/p/000000023.000075467.html",
+    "https://www.youtube.com/watch?v=ykWIZiW-ip0",
+    "https://www.mori-sign.jp/column/sign-craftsman-shortage-skill-succession-guide",
+    "https://comtri.jp/122-founders-labor-shortage/",
+    "https://kensetsu-engine-media.jp/interview/11795",
+    "https://100years-company.jp/column/article-040041/",
+    "https://www.tv-tokyo.co.jp/plus/external-pr/entry/319501.html",
+    "https://www.miraic.jp/online/8tips/category/tip01/12709.html",
+    "https://www.asahi.com/articles/ASV722BYHV72ULFA00ZM.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "看板・サイン製作 3Dプリンター 導入事例 価格 小規模",
+   "results": [
+    "https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i",
+    "https://signforge.signlinker.co.kr/ja/",
+    "https://skhonpo.com/pages/usecase-signage",
+    "https://yamaichi-hagane.jp/wp/?p=5352",
+    "https://www.labori-sign.jp/products/work-data/",
+    "https://www.kanbanitsuki.com/news/1115/",
+    "https://madeinlocal.jp/area/saitama/companies/news/011",
+    "https://leon-strategy.com/jirei/mono/2530210274",
+    "https://www.mori-sign.jp/column/3d-printer-sign-making-guide",
+    "https://www.ricoh.co.jp/3dp/case"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "看板・サイン製作 ソフト 月額 導入 IT導入補助金",
+   "results": [
+    "https://www.comnet-network.co.jp/blog/signjobz-it-hojo/?srsltid=AY6E963tr7ZdQbw80BhMmAgjEhi7VRJe8dwdh7h4M6MWpQPMWFB-nMs_",
+    "https://it-shien.smrj.go.jp/",
+    "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "https://www.chusho.meti.go.jp/koukai/yosan/r7/r6_it.pdf",
+    "https://ittoollist.com/ittools/",
+    "https://www.cloudsign.jp/journal/it-hojokin-guide-2025/",
+    "https://www.optim.co.jp/it-hojo/",
+    "https://www.analogengine.jp/support/subsidy/it-hojo/",
+    "https://www.ipros.com/product/detail/2001577875/",
+    "https://catalog.monex.co.jp/article/?p=91464"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "sign making shop small business owners statistics establishments employees spending software",
+   "results": [
+    "https://www.census.gov/newsroom/stories/small-business-saturday.html",
+    "https://www.sba.gov/counseling/manage-your-business/",
+    "https://www.cin7.com/blog/small-business-statistics/",
+    "https://www.uschamber.com/small-business/small-business-by-the-numbers",
+    "https://www.youtube.com/watch?v=XeCDcreOSkQ",
+    "https://sbecouncil.org/about-us/facts-and-data/",
+    "https://www.pewresearch.org/short-reads/2024/04/22/a-look-at-small-businesses-in-the-us/",
+    "https://www.forbes.com/advisor/business/small-business-statistics/",
+    "https://www.signs.com/blog/the-small-business-landscape-infographic/?srsltid=AY6E960sGXrI6Mkgc5WK2KZ4YJz37t25QbJMnr0B2tXAUEFurdGg1GwJ",
+    "https://www.census.gov/data/data-tools/cbb/help/sm-bus.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 看板・サイン製作",
+   "results": [
+    "https://note.com/lifullfab/n/n8554ed3a6bdd",
+    "https://note.com/0101_engineer/n/nd6542f881204",
+    "https://note.com/daimaru_studio/n/naf343a4f51ef",
+    "https://note.com/signstar/n/n9f24ddbba7a4",
+    "https://note.com/serigraphie/n/nd54f005c81e8",
+    "https://note.com/signlabo/n/n8cc7b6c4f210",
+    "https://note.com/signpro_jp/n/n3308d6956670",
+    "https://note.com/sakai_innovation/n/nc684a33773a5",
+    "https://note.com/analab/n/nae1777b7fe0d",
+    "https://note.com/graphicco_0916/n/n8e5fc2975621"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com 看板・サイン製作",
+   "results": [
+    "https://x.com/signnetnet",
+    "https://x.com/writebiko",
+    "https://x.com/GSTAFF16",
+    "https://x.com/signspro_kanban",
+    "https://x.com/cuviccity",
+    "https://x.com/signvictory",
+    "https://x.com/fujiworldplan",
+    "https://x.com/FIGHTBACK_CC/status/2062439392036393419",
+    "https://x.com/kinseido1sign",
+    "https://x.com/takasyou_01"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:linkedin.com 看板・サイン製作",
+   "results": [
+    "https://jp.linkedin.com/in/%E8%81%A1-%E8%A5%BF%E5%B7%9D-06368133a",
+    "https://jp.linkedin.com/in/hiroaki-nagashima",
+    "https://jp.linkedin.com/in/takemasa-toshima-a7367241",
+    "https://jp.linkedin.com/company/sanyok",
+    "https://jp.linkedin.com/company/t-kobisha",
+    "https://jp.linkedin.com/in/%E5%96%84%E5%BA%83-%E6%9E%97-1649182ab",
+    "https://jp.linkedin.com/jobs/view/%E3%80%90%E6%9D%B1%E4%BA%AC%E3%80%91%E5%86%85%E8%A3%85%E5%B7%A5%E4%BA%8B%E6%96%BD%E5%B7%A5%E7%AE%A1%E7%90%86-%E2%97%86%E5%A4%A7%E6%89%8B%E5%95%86%E6%A5%AD%E6%96%BD%E8%A8%AD%E3%81%AE%E5%AE%9F%E7%B8%BE%E5%A4%9A%E6%95%B0%EF%BC%8F%E8%BB%A2%E5%8B%A4%E3%81%AA%E3%81%97%EF%BC%8F%E6%AE%8B%E6%A5%AD%E5%B9%B3%E5%9D%8720%E6%99%82%E9%96%93%EF%BC%8F%E4%BD%8F%E5%AE%85%E6%89%8B%E5%BD%93%E3%81%82%E3%82%8A%E2%97%86-at-doda-%E3%83%87%E3%83%A5%E3%83%BC%E3%83%80-4488006527",
+    "https://jp.linkedin.com/jobs/view/%EF%BC%9C%E5%BA%83%E5%B3%B6%E5%B8%82%E5%AE%89%E4%BD%90%E5%8C%97%E5%8C%BA%EF%BC%9E%E7%9C%8B%E6%9D%BF%E3%83%BB%E3%83%8D%E3%82%AA%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%B3%E3%81%AE%E9%83%A8%E5%93%81%E5%8F%96%E4%BB%98%E3%81%91%E3%83%BB%E9%85%8D%E7%B7%9A-%E6%97%A5%E6%89%95%E3%81%84ok%E3%80%90%E6%9C%AA%E7%B5%8C%E9%A8%93%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E5%A4%A7%E6%AD%93%E8%BF%8E%E2%99%AA%E3%80%91%E5%9C%9F%E6%97%A5%E7%A5%9D%E4%BC%91%E3%81%BF%EF%BC%81%E3%82%AC%E3%83%83%E3%83%84%E3%83%AA%E7%A8%BC%E3%81%92%E3%82%8B%E6%AE%8B%E6%A5%AD%E6%9C%8820h%E4%BB%A5%E4%B8%8A%EF%BC%81-at-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E7%B6%9C%E5%90%88%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2%E3%82%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3-4494114201",
+    "https://jp.linkedin.com/in/%E6%AD%A3%E5%89%9B-%E8%88%98-44508b100",
+    "https://be.linkedin.com/in/rocio-lorenzo-1936841b1"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com 看板・サイン製作",
+   "results": [
+    "https://www.facebook.com/bunkakougeisya/photos/1386135956226747/",
+    "https://www.facebook.com/bunkakougeisya/photos/1408593633980979/",
+    "https://www.facebook.com/bunkakougeisya/posts/%E3%82%B7%E3%83%BC%E3%83%88%E8%AA%B2%E3%81%AB%E6%BD%9C%E5%85%A5-%E4%BB%8A%E5%9B%9E%E3%81%AF%E7%9C%8B%E6%9D%BF%E3%81%A5%E3%81%8F%E3%82%8A%E3%81%AB%E6%AC%A0%E3%81%8B%E3%81%9B%E3%81%AA%E3%81%84%E3%82%B7%E3%83%BC%E3%83%88%E8%AA%B2%E3%81%AE%E3%83%AA%E3%82%A2%E3%83%AB%E3%81%AA%E4%BD%9C%E6%A5%AD%E9%A2%A8%E6%99%AF%E3%82%92%E3%83%AA%E3%83%BC%E3%83%AB%E5%8B%95%E7%94%BB%E3%81%A7%E3%81%8A%E5%B1%8A%E3%81%91%E3%81%97%E3%81%BE%E3%81%99-%E7%9C%8B%E6%9D%BF%E3%81%AB%E4%BD%BF%E3%82%8F%E3%82%8C%E3%82%8B%E6%96%87%E5%AD%97%E3%82%84%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3-%E5%AE%9F%E3%81%AF%E3%81%9D%E3%81%AE%E4%BB%95%E4%B8%8A%E3%81%8C%E3%82%8A%E3%82%92%E6%94%AF%E3%81%88%E3%81%A6%E3%81%84%E3%82%8B%E3%81%AE%E3%81%8C/1655617005945306/",
+    "https://www.facebook.com/bunkakougeisya/?locale=ja_JP",
+    "https://www.facebook.com/media/set/?vanity&set=a.129696247711680",
+    "https://www.facebook.com/bunkakougeisya/videos/1669551198183562/",
+    "https://www.facebook.com/kk0282221272/videos/%E6%96%BD%E5%B7%A5%E4%BA%8B%E4%BE%8B%E6%97%85%E8%A1%8C%E4%BC%9A%E7%A4%BE%E6%A7%98%E3%81%AE%E5%A3%81%E9%9D%A2%E7%9C%8B%E6%9D%BF%E3%82%92%E6%96%BD%E5%B7%A5%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E4%BB%8A%E5%9B%9E%E3%81%AF%E9%81%93%E8%B7%AF%E3%82%84%E6%AD%A9%E9%81%93%E3%81%8B%E3%82%89%E3%81%AE%E8%A6%8B%E3%81%88%E6%96%B9%E3%82%92%E6%84%8F%E8%AD%98%E3%81%97%E8%B5%A4%E7%99%BD%E3%81%AE%E8%A6%96%E8%AA%8D%E6%80%A7%E3%81%AE%E9%AB%98%E3%81%84%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E3%81%A7%E8%A3%BD%E4%BD%9Cled%E5%86%85%E7%85%A7%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%B3%E3%81%AA%E3%81%AE%E3%81%A7%E6%98%BC%E9%96%93%E3%81%A0%E3%81%91%E3%81%A7%E3%81%AA%E3%81%8F%E5%A4%9C%E9%96%93%E3%81%AE%E8%A6%96%E8%AA%8D%E6%80%A7/848117098285065/?locale=ja_JP",
+    "https://www.facebook.com/61583700428016/videos/%E7%9C%8B%E6%9D%BF%E8%A3%BD%E4%BD%9C-%E5%B7%A5%E5%A0%B4%E3%81%B8%E7%9B%B4%E6%8E%A5%E4%BE%9D%E9%A0%BC-%E6%A1%88%E4%BB%B6%E3%81%AF%E3%81%82%E3%82%8B%E3%81%AE%E3%81%AB%E7%B6%99%E7%B6%9A%E3%81%97%E3%81%A6%E4%BB%BB%E3%81%9B%E3%82%89%E3%82%8C%E3%82%8B%E8%A3%BD%E4%BD%9C%E5%85%88%E3%81%8C%E8%A6%8B%E3%81%A4%E3%81%8B%E3%82%89%E3%81%AA%E3%81%84-%E3%81%9D%E3%82%93%E3%81%AA%E3%81%8A%E6%82%A9%E3%81%BF%E3%81%AF%E3%81%82%E3%82%8A%E3%81%BE%E3%81%9B%E3%82%93%E3%81%8B-%E7%9C%8B%E6%9D%BF%E3%82%B5%E3%82%A4%E3%83%B3%E3%81%AE%E8%A3%BD%E4%BD%9C%E3%82%92%E5%B7%A5%E5%A0%B4%E3%81%B8%E7%9B%B4%E6%8E%A5%E3%81%94%E4%BE%9D%E9%A0%BC%E3%81%84%E3%81%9F%E3%81%A0%E3%81%91%E3%81%BE%E3%81%99-%E3%83%87%E3%82%B6/2143513559866964/",
+    "https://www.facebook.com/bunkakougeisya/",
+    "https://www.facebook.com/signworksjp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "看板・サイン製作 note 社長",
+   "results": [
+    "https://note.com/huckster001",
+    "https://note.com/tag/%E7%9C%8B%E6%9D%BF%E5%88%B6%E4%BD%9C",
+    "https://note.com/jinsei_buchiage/n/nf09ef16b0821",
+    "https://jacscreen.com/signcolumn1/",
+    "https://note.com/signpark/n/n92c91ef305a2",
+    "https://www.youtube.com/watch?v=zdp7r4JYXks",
+    "https://miraisya.com/",
+    "https://note.com/root33/n/n3e6ccf085574",
+    "https://www.g-sign.jp/",
+    "https://exwrite.net/article/17s017_edit/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "看板・サイン製作 X 投稿",
+   "results": [
+    "https://www.signmall.jp/blog/x-banner-stand/",
+    "https://x.com/signnetnet",
+    "https://www.green-cross.co.jp/product/sign/",
+    "https://lat994.co.jp/media/recommend/35/",
+    "https://sign-net.net/",
+    "https://www.matsuriya-g.com/print-q",
+    "https://uravation.com/media/signage-sign-industry-ai-guide-2026/",
+    "https://www.kanbaninsatsu.com/1801/",
+    "https://www.instagram.com/signpost8/",
+    "https://www.canva.com/ja_jp/create/signs/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "sign making shop site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/company/sarasota-sign-shop",
+    "https://www.linkedin.com/company/sign-bracket-store",
+    "https://www.linkedin.com/in/ray-parden-01356736",
+    "https://www.linkedin.com/in/michaelfross",
+    "https://www.linkedin.com/company/international-sign-association",
+    "https://www.linkedin.com/in/frankbmurch",
+    "https://ca.linkedin.com/in/tad-davinci-a49ab62b",
+    "https://www.linkedin.com/in/marcus-poston-8a704332",
+    "https://www.linkedin.com/posts/sc-department-of-transportation_the-scdot-sign-shop-makes-the-informational-activity-7337877733202427905-Q2uG",
+    "https://www.linkedin.com/company/rising-sign-llc"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "項目4_比較相手": "記載なし（読んだ35頁・検索13回）"
+ }
+}

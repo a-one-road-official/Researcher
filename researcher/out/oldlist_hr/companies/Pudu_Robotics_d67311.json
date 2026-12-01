@@ -1,0 +1,945 @@
+{
+ "name": "Pudu Robotics",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Logistics / SCM｜日本進出済",
+ "researched_at": "2026-12-01T05:03:43.557247+00:00",
+ "official_url": "https://www.pudurobotics.com/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "東京都中央区入船2丁目2-2\nPMO八丁堀V10階",
+    "url": "https://prtimes.jp/main/html/rd/p/000000017.000158245.html",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "https://www.pudurobotics.com/jp/products/et1",
+    "url": "https://prtimes.jp/main/html/rd/p/000000017.000158245.html",
+    "pass": 3
+   },
+   {
+    "quote": "少人数で回せる現場へ 対外向けにDXをPR！",
+    "url": "https://nihonaicenter.co.jp/archives/1181",
+    "pass": 3
+   },
+   {
+    "quote": "In Roswell, Georgia, El Portón Mexican Restaurant has been a beloved local destination, known for its sizzling fajitas, inviting atmosphere, and exceptional service. However, behind the scenes, owner Jose Perez faced an increasing challenge within the food and beverage industry: the difficulty of recruiting and retaining reliable staff to uphold their high service standards.",
+    "url": "https://www.novadynamic.ca/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "As turnover rates rose and operational demands intensified, Jose sought a solution to support his team without sacrificing the cherished guest experience. This led him to partner with ToDo Robotics, which provided a tailored, innovative solution designed to digitally transform their workflows.",
+    "url": "https://www.novadynamic.ca/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "The newly established Food Bayana dining center in Bayan Lepas, Penang, Malaysia, has announced a collaboration with Pudu Robotics and Pentamaster to drive digital transformation within the center. This partnership signifies a significant step for Food Bayana in integrating automation technology with culinary experiences, aiming to deliver an unprecedented dining experience for customers.",
+    "url": "https://www.novadynamic.ca/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "PUDU CC1 Pro",
+    "url": "https://www.novadynamic.ca/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Pudu Robotics Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/pudu-technology/financials",
+    "pass": 3
+   },
+   {
+    "quote": "April 23, 2026",
+    "url": "https://www.cbinsights.com/company/pudu-technology/financials",
+    "pass": 3
+   },
+   {
+    "quote": "April 2026",
+    "url": "https://www.cbinsights.com/company/pudu-technology/financials",
+    "pass": 3
+   },
+   {
+    "quote": "to see Pudu Robotics's valuations in April 2026 and more.",
+    "url": "https://www.cbinsights.com/company/pudu-technology/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Valuations are submitted by companies, mined from state filings or news, provided by VentureSource, or based on a comparables valuation model.",
+    "url": "https://www.cbinsights.com/company/pudu-technology/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Liquidation Preferences",
+    "url": "https://www.cbinsights.com/company/pudu-technology/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Keenon Robotics focuses on service robotics in various sectors. The company provides autonomous delivery, cleaning, guiding, and disinfection robots for catering, hospitality, healthcare, and retail environments, catering to industries that require automation for these tasks. It was founded in 2010 and is based in Shanghai, China.",
+    "url": "https://www.cbinsights.com/company/pudu-technology/financials",
+    "pass": 3
+   },
+   {
+    "quote": "permits us to improve and customize your experience. You can read more about your",
+    "url": "https://www.cbinsights.com/company/pudu-technology/financials",
+    "pass": 3
+   },
+   {
+    "quote": "第18回DeepRoute.aiでは、自動運転ソフトウェアを見ました",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "PUDU D9 product page",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.pudurobotics.com/jp/products/d9",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "Pudu Robotics products",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.pudurobotics.com/en/products",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "https://kyodonewsprwire.jp/release/202507152185",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.pudurobotics.com/news/pudu-robotics-unveils-breakthroughs-four-product-lines-2026-partner-summit",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.prnewswire.com/news-releases/pudu-robotics-announces-strategic-partnership-with-gom-schoonhouden-bv-at-interclean-amsterdam-2026-marking-europes-first-deployment-of-the-ai-native-pudu-bg1-series-302745753.html",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "(出典)https://prtimes.jp/main/html/rd/p/000000051.000087027.html",
+    "url": "https://note.com/d1_techlab/n/n74eca395e9cf",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Pudu Robotics（本社：中国深セン、日本法人Pudu Robotics Japan 株式会社 代表取締役社長：張涛、以下、PUDU）はPUDU ET1、AI搭載オールインワン小型掃除ロボットを小規模商業空間向けに発表しました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000017.000158245.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京都中央区入船2丁目2-2",
+    "url": "https://prtimes.jp/main/html/rd/p/000000017.000158245.html",
+    "pass": 3
+   },
+   {
+    "quote": "業務用ロボット掃除機 PUDU MT1｜特徴・仕様・導入について | 工場・倉庫のフィジカルDXなら日本AIセンター",
+    "url": "https://nihonaicenter.co.jp/archives/1181",
+    "pass": 3
+   },
+   {
+    "quote": "PUDU MT1は、Pudu Robotics Japan 株式会社が提供しているAIを搭載した自律走行が可能な業務用ロボット掃除機です",
+    "url": "https://nihonaicenter.co.jp/archives/1181",
+    "pass": 3
+   },
+   {
+    "quote": "日本AIセンターHD、開発連携を強化",
+    "url": "https://nihonaicenter.co.jp/archives/1181",
+    "pass": 3
+   },
+   {
+    "quote": "日本AIセンターホールディングス×Doog 経営企画室 プロロジスが提供するインキュベーション施設 inno-base発 『サウザー特別モデル』を提供開始",
+    "url": "https://nihonaicenter.co.jp/archives/1181",
+    "pass": 3
+   },
+   {
+    "quote": "©2025 日本AIセンターホールディングス株式会社",
+    "url": "https://nihonaicenter.co.jp/archives/1181",
+    "pass": 3
+   },
+   {
+    "quote": "BellaBot Enhances Efficiency at Smile Park Elderly Care Home in Japan",
+    "url": "https://www.novadynamic.ca/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "資金調達、評価額、出荷台数、製品仕様、導入国数、商用化状況は、会社発表・販売代理店情報・報道時点によって変動します",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "中国サービスロボットの世界展開から、日本企業が何を学べるのか",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "先に、日本の読者に一番刺さる話をします",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "日本で「配膳ロボット＝ネコ型」というイメージが定着したのは、ほぼこの一社のおかげと言っていいほどです",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "しかも張涛CEO自身が「日本はPuduにとって最大の市場」と語っています",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "つまり、あなたが日本で見かけたあのロボットは、世界最大級のロボット市場・日本を制した、中国発フィジカルAI企業の顔なのです",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "第12章 日本企業がPudu Roboticsから学ぶべきこと",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "4-1 日本市場――Puduにとって最大の市場、主役は配膳ロボット",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "Puduを語るうえで、日本は外せません",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "張涛CEO自身が「日本はPuduにとって最大の市場」と述べています",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "そして日本での主役は、はっきり配膳ロボットです",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "BellaBotはPudu全10製品の売上のうち、グローバルで4割超、日本一国では5割超を占めるとされ、累計販売は世界で2万台超",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "つまり日本では、「Pudu＝ネコ型配膳ロボット」という認識が中心です",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "日本は、Puduが「配膳から商用フィジカルAIへ」という本連載のテーマを、最も早く体現している市場だと言えます",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "中核にあるのが、2021年7月設立の日本法人Pudu Robotics Japan株式会社（東京都中央区、代表取締役社長は張涛）です",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "日本では、すかいらーくグループが全国2300店舗に3000台を導入しました",
+    "url": "https://note.com/d1_techlab/n/n74eca395e9cf",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Pudu Robotics｜業務用清掃、サービス配送、産業配送、ヒューマノイド... — Shenzhen Pudu Technology Co., Ltd.は、配膳サービスロボットの研究開発、設計、製造、販売事業を統合する国際ハイテク企業です。",
+    "url": "https://www.pudurobotics.com/jp",
+    "pass": 3
+   },
+   {
+    "quote": "Pudu Robotics、小規模商業空間向けAI搭載オールインワン小型掃除ロボ... — Aug 17, 2026 · Pudu Robotics（本社：中国深セン、日本法人Pudu Robotics Japan 株式会社 代表取締役社長：張涛、以下、PUDU）はPUDU ET1、AI搭載オールインワン小型掃除 ...",
+    "url": "https://prtimes.jp/main/html/rd/p/000000017.000158245.html",
+    "pass": 3
+   },
+   {
+    "quote": "PUDU、新たに日本市場の清掃領域へ参入 — Jul 31, 2023 · Pudu Robotics Japan 株式会社（本社：中国深セン、日本法人Pudu Robotics Japan 株式会社 代表取締役社長：張涛、以下、PUDU）は、この度、商業清掃ロボット「CC1」「SH1」の販売を日本で開始し、新たに日本市場の清掃領域へ参入します。",
+    "url": "https://www.pudurobotics.com/about/news/64c77724b54672004427e37c",
+    "pass": 3
+   },
+   {
+    "quote": "業務用ロボット掃除機 PUDU MT1｜特徴・仕様・導入について | 工場・...PUDU、商用清掃ロボット「SH1」を改良し日本で新発売配膳ロボでシェア日本一の「Pudu Robotics」、清掃ロボ分野に参入 高...Pudu Robotics、積載600kgの産業用ロボット「T600」シリーズを日本で... — Jul 13, 2025 · 基本情報 PUDU MT1とは？ PUDU MT1は、Pudu Robotics Japan 株式会社が提供しているAIを搭載した自律走行が可能な業務用ロボット掃除機です。 主に大規模な施設での利用を想定しており、効率的な清掃作業を実現するために開発されました。 Aug 29, 2024 · Pudu Roboticsは、商用サービスロボットの設計、研究開発、生産、販売の世界的メーカーであり、60か国以上で約80,000台のロボットを出荷していま",
+    "url": "https://nihonaicenter.co.jp/archives/1181",
+    "pass": 3
+   },
+   {
+    "quote": "PUDU、商用清掃ロボット「SH1」を改良し日本で新発売 — Aug 29, 2024 · Pudu Roboticsは、商用サービスロボットの設計、研究開発、生産、販売の世界的メーカーであり、60か国以上で約80,000台のロボットを出荷しています。",
+    "url": "https://prtimes.jp/main/html/rd/p/000000044.000087027.html",
+    "pass": 3
+   },
+   {
+    "quote": "Pudu Robotics | AI-driven Service Robotics for Industrial ... — Pudu Robotics leads the industry in professional service robot engineering with groundbreaking AI & Navigation Technologies. Discover intelligent serving robots and cleaning robotics solutions for hospitality, retail, healthcare, industrial sectors, and more.",
+    "url": "http://www.pudurobotics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Pudu Robotics Japan【公式】 (@Pudu__Japan) / X — Enter 𝐏𝐔𝐃𝐔 𝐂𝐂𝟏 𝐏𝐫𝐨, the latest innovation from Pudu Robotics. This next-generation 𝐀𝐈-𝐩𝐨𝐰𝐞𝐫𝐞𝐝 𝐀𝐮𝐭𝐨𝐧𝐨𝐦𝐨𝐮𝐬 𝐂𝐥𝐞𝐚𝐧𝐢𝐧𝐠 𝐑𝐨𝐛𝐨𝐭 doesn’t just perform tasks—it makes decisions.",
+    "url": "https://x.com/pudu__japan",
+    "pass": 3
+   },
+   {
+    "quote": "Pudu Robotics Case Studies | Flexible Delivery and Cleaning ... — Pudu Robotics offers flexible delivery and cleaning solutions that effectively tackle real-world challenges, adding value in the F&B, hospitality, healthcare, entertainment, industrial manufacturing sectors, and others.",
+    "url": "https://www.pudurobotics.com/en/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "20250516 Pudu Robotics Case Study — The Pudu Robotics Story Since its founding in 2016, Pudu Robotics has transformed into a commanding leader in commercial service robotics, capturing 23% of the global market according to Frost & Sullivan's 2023 research. With its distinctive cat-shaped BellaBot and cutting-edge delivery robots becoming familiar sights in restaurants and commercial spaces across ",
+    "url": "https://sf16-resources.bytepluscdn.com/obj/byteplus-public-aiso/onebyte/20250516-pudu-robotics-case-study-0f7457a1-9296-42f6-a5de-73a6b4968864.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "From Startup to Global Leader: The Pudu Robotics Story — As a global leader in service robotics, Pudu faced growing complexity in managing real-time data across its international fleet. Fragmented systems made it difficult to respond quickly to issues, optimize robot performance, and adapt to regional needs.",
+    "url": "https://www.byteplus.com/en/case-study/Pudu+Robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Pudu Robotics Raises $150M, Valuation Exceeds $1.5B — Apr 23, 2026 · SHENZHEN, April 23, 2026 – Pudu Robotics, a global leader in commercial service robotics, today announced that it has raised nearly USD 150 million in a new funding round. Following this round, the company’s valuation has exceeded USD 1.5 billion, reflecting the capital market’s strong confidence in Pudu’s technical barriers, com",
+    "url": "https://www.pudurobotics.com/en/news/pudu-robotics-raises-150-million-exceeds-1-5-billion-valuation",
+    "pass": 3
+   },
+   {
+    "quote": "Pudu Robotics – Strategic Position & Company Metrics – 2026 — Discover Pudu Robotics's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/pudu-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Pudu Robotics Stock Price, Funding, Valuation, Revenue ... — Apr 23, 2026 · See Pudu Robotics funding rounds, investors, investments, exits and more. Evaluate their financials based on Pudu Robotics's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/pudu-technology/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Pudu Robotics - 2026 Company Profile, Team, Funding ... - Tracxn — Mar 7, 2026 · Pudu Robotics is a series C company based in Shenzhen (China), founded in 2016 by Felix Zhang. It operates as a Provider of delivery robots for restaurants. Pudu Robotics has raised $192M in funding from investors like Sequoia Capital, Sierra Ventures and Meituan. The company has 18 active competitors, including 6 fun",
+    "url": "https://tracxn.com/d/companies/pudurobotics/__sc2NjqSTANByfhHN3wgKxFkE0XbWPWzw80QXQH0aN0A",
+    "pass": 3
+   },
+   {
+    "quote": "Pudu Robotics: Revenue, Competitors, Alternatives - Growjo — Pudu Robotics top competitors are wecotek, Sarcos Robotics and Prodomax Automation and they have annual revenue of $92.4M and 238 employees.",
+    "url": "https://growjo.com/company/Pudu_Robotics",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "adding value in the F&B, hospitality, healthcare, entertainment, industrial manufacturing sectors, and others.",
+    "url": "https://www.novadynamic.ca/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Pudu's Tri-Robot Team: Collaborative Delivery & Cleaning in Lithium-Ion Battery Manufacturing",
+    "url": "https://www.novadynamic.ca/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "PUDU D7 industrial semi-humanoid announcement",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.pudurobotics.com/en/news/pudu-d7-industrial-humanoid-robot-launch",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Pudu Robotics Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/pudu-technology/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/pudu-technology/financials",
+    "pass": 3
+   },
+   {
+    "quote": "2022 revenue",
+    "url": "https://www.cbinsights.com/company/pudu-technology/financials",
+    "pass": 3
+   },
+   {
+    "quote": "to see revenue data from 2022 and more.",
+    "url": "https://www.cbinsights.com/company/pudu-technology/financials",
+    "pass": 3
+   },
+   {
+    "quote": "IPOについては、2026年6月の日経アジアの取材で、張涛CEOが香港上場の準備を進めていると述べたと報じられています（累計調達は20億元超）",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "ただし2026年7月4日時点で正式上場した事実は確認できないため、本稿では「準備・観測報道ベース」として扱います",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "創業者張涛（HKUST修士・雷鋒網・EZ Robotics・350特許）、累計出荷13万台超・85か国・4万社・一脳多形・1,800特許、香港IPO準備（日経2026年6月）：OFweek/机器人世界、Pudu公式サイト、網易",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "2-20.Pudu Roboticsの商用フィジカルAIを読む｜香川友志 Jul 5, 2026 · Puduは、この考え方を示しています。 結論――Puduは商用サービスロボットの運用網を、フィジカルAIの入口へ変えられるか Pudu Roboticsは、派手なヒューマノイド研究企業ではありません。 しかし、フィジカルAIの商用化を考えるうえで非常に重要な企業です。",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "二足歩行型ヒューマノイドロボット「PUDU D9」｜D1テックラボ Feb 19, 2025 · Pudu Roboticsは、これまで配膳ロボットを主力製品としてきましたが、2024年12月19日に二足歩行型ヒューマノイドロボット「PUDU D9」を発表しました。 今後、人型ロボットが広く社会に浸透するかどうかは、「不気味の谷」を乗り越えることにかかっています。",
+    "url": "https://note.com/d1_techlab/n/n74eca395e9cf",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "2-20.Pudu Roboticsの商用フィジカルAIを読む｜香川友志",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "2-20.Pudu Roboticsの商用フィジカルAIを読む",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "Pudu Roboticsは配膳ロボットから商用フィジカルAIへ進化できるか――サービスロボット戦略",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "中国フィジカルAI 2026 完全版 第20回",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "シリーズ：中国フィジカルAI 2026 完全版",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "副題：ヒューマノイドロボット・自動運転・産業ロボット・ロボット基盤モデルで見る“中国AI企業TOP20＋番外編”",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "第20回：Pudu Robotics / 普渡科技",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "評価軸：AI部門の有名度 / 資本力 / 技術力 / 収益度 / AI部門価値",
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "pass": 3
+   },
+   {
+    "quote": "二足歩行型ヒューマノイドロボット「PUDU D9」｜D1テックラボ",
+    "url": "https://note.com/d1_techlab/n/n74eca395e9cf",
+    "pass": 3
+   },
+   {
+    "quote": "二足歩行型ヒューマノイドロボット「PUDU D9」",
+    "url": "https://note.com/d1_techlab/n/n74eca395e9cf",
+    "pass": 3
+   },
+   {
+    "quote": "小学生の時、テレビで放送されていた「ターミネーター」「ターミネーター2」を見て、衝撃を受けました。ワクワクすると同時に、「絶対に実現できるはずがない」と思っていました。",
+    "url": "https://note.com/d1_techlab/n/n74eca395e9cf",
+    "pass": 3
+   },
+   {
+    "quote": "Pudu Roboticsは2024年12月19日に二足歩行型ヒューマノイドロボット「PUDU D9」を発表しました。見た目はターミネーターからまだ程遠いですが、SF映画の世界の一部が実現しつつあるということで今回取り上げたいと思います。",
+    "url": "https://note.com/d1_techlab/n/n74eca395e9cf",
+    "pass": 3
+   },
+   {
+    "quote": "人型ロボットと言えば、ボストン・ダイナミクス社の「アトラス」が有名ですが、油圧式モーターのため使用環境を選ぶ必要があり、長時間安定的に動作させるには課題がありました。",
+    "url": "https://note.com/d1_techlab/n/n74eca395e9cf",
+    "pass": 3
+   },
+   {
+    "quote": "今回発表された「PUDU D9」は「アトラス」に比べより人間に近い外観となり、かつ実用的な人型ロボットとして進化しました。",
+    "url": "https://note.com/d1_techlab/n/n74eca395e9cf",
+    "pass": 3
+   },
+   {
+    "quote": "(出典)https://prtimes.jp/main/html/rd/p/000000051.000087027.html",
+    "url": "https://note.com/d1_techlab/n/n74eca395e9cf",
+    "pass": 3
+   },
+   {
+    "quote": "(出典) https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%BC%E3%83%89%E3%82%A5%E3%83%BB%E3%83%AD%E3%83%9C%E3%83%86%E3%82%A3%E3%82%AF%E3%82%B9",
+    "url": "https://note.com/d1_techlab/n/n74eca395e9cf",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Pudu Robotics (@PuduRobotics) / X The Official X of Pudu Robotics. We’re a global leader in the commercial robotics sector.",
+    "url": "https://x.com/PuduRobotics",
+    "pass": 3
+   },
+   {
+    "quote": "Innovation has a new address. Pudu Robotics is moving to ... Mar 26, 2026 · Pudu Robotics (@PuduRobotics). 41 likes. Innovation has a new address. 📍 Pudu Robotics is moving to our new global HQ in Shenzhen! 🏙️ More than an office, it’s a living manifesto for human-robot symbiosis. 🤖 Experience the world’s 1st comprehensive service robot center before we officially power up. 🔑 #PuduRobotics # ...",
+    "url": "https://x.com/PuduRobotics/status/2037077095931687267",
+    "pass": 3
+   },
+   {
+    "quote": "Pudu Robotics on X: \"We're bringing the future of smart ... 5 days ago · We're bringing the future of smart retail and robotics to Dubai!🤩 Join Pudu Robotics at @GITEX_GLOBAL and experience Pudu's 𝐒𝐦𝐚𝐫𝐭 𝐌𝐚𝐥𝐥, featuring the international debut of #PUDUD9, our full-sized humanoid robot, alongside semi-humanoid robot #PUDUD7 and our latest innovations across service delivery, commercial ...",
+    "url": "https://x.com/PuduRobotics/status/2125939171865043310",
+    "pass": 3
+   },
+   {
+    "quote": "Pudu Robotics Japan【公式】 (@Pudu__Japan) / X 皆さん、PUDU MT1の強力な実力をぜひご覧ください！👀🤖 ️ 低いスペースでも簡単にゴミを掃除できます！ #PUDUMT1#掃除ロボット#強力な実力#ゴミ掃除#便利な道具#業務清掃ロボット ...",
+    "url": "https://x.com/pudu__japan",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Pudu Robotics - LinkedIn Pudu Robotics is a global leader in commercial robotics and the industry's first company to offer a full portfolio spanning specialized, semi-humanoid, and humanoid robots. According to Frost ...",
+    "url": "https://www.linkedin.com/company/pudurobotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Pudu Robotics Jobs in Worldwide (23,000+ Open Roles) | LinkedIn Today’s top 23,000+ Pudu Robotics jobs in Worldwide. Leverage your professional network, and get hired. New Pudu Robotics jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/pudu-robotics-jobs-worldwide",
+    "pass": 3
+   },
+   {
+    "quote": "Felix Zhang - Pudu Robotics | 领英 - 领英 (中国)Pudu Industrial | 领英 - 领英 (中国)Pudu Robotics Philippines - Official Distributor - LinkedInHelen Z. - Pudu Robotics | LinkedInPetros Papasotiriou - Sales Director PUDU Robotics AUS ... AI and Robotics for 10 billion people · 工作经历: Pudu Robotics · 地点: 深圳 · 500 多位领英好友。在领英 (一个拥有 10 亿会员的职业社区) 查看Felix Zhang的职业档案。 Pudu Industrial | 在领英上有 744 位关注者。Welcome to the of",
+    "url": "https://cn.linkedin.com/in/felixzhangtao",
+    "pass": 3
+   },
+   {
+    "quote": "Pudu Industrial | 领英 - 领英 (中国) Pudu Industrial | 在领英上有 744 位关注者。Welcome to the official LinkedIn page of Pudu Industrial. We're a global leader in service robotics. | Pudu industrial delivery robots are designed to build flexible intralogistics systems for manufacturing and warehousing environments. Powered by fusion-based navigation, intelligent scheduling, and an open ecosystem, they enable rapi",
+    "url": "https://cn.linkedin.com/showcase/pudu-industrial/",
+    "pass": 3
+   },
+   {
+    "quote": "Felix Zhang - Pudu Robotics | 领英 - 领英 (中国)Zhang Tao（Founder and CEO of Pudu Technology）_BaiduwikiUnicorn Day - Biography - Felix ZHANG | Entrepreneurship ...Pudu Robotics Founder & CEO Felix Zhang at BEYOND Expo 2026 ... AI and Robotics for 10 billion people · 工作经历: Pudu Robotics · 地点: 深圳 · 500 多位领英好友。在领英 (一个拥有 10 亿会员的职业社区) 查看Felix Zhang的职业档案。 In July 2026, Pudu Robot made its first offline showca",
+    "url": "https://cn.linkedin.com/in/felixzhangtao",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Pudu Robotics | Shenzhen - FacebookPudu Robotics | Shenzhen - FacebookPudu Robotics | Hong Kong Hong Kong - FacebookPudu Robotics - FacebookPudu Robotics Global - FacebookPudu Robot | Brisbane QLD - FacebookPudu Robotics PH | Quezon City - Facebook Nov 18, 2026 · Pudu Robotics, Shenzhen. 20,452 followers · 204 talking about this · 15 were here. This is Official Pudu Robotics Facebook Page. Our mis",
+    "url": "https://www.facebook.com/PuduRobotics.cn/",
+    "pass": 3
+   },
+   {
+    "quote": "Pudu Robotics | Shenzhen - Facebook Discover how Pudu Robotics Singapore is revolutionizing industrial automation and facility management. Don’t miss out on experiencing the future of robotics firsthand! 📅 Date: October 14-16, 2024 📍 Venue: Singapore EXPO, Booth Hall 3 and 4, 3G03 We look forward to seeing you today!",
+    "url": "https://www.facebook.com/pudurobotics.sg/",
+    "pass": 3
+   },
+   {
+    "quote": "Pudu Robotics | Hong Kong Hong Kong - Facebook Jun 17, 2026 · Pudu Robotics, Hong Kong. 360 followers · 2 talking about this. Robotics Company",
+    "url": "https://www.facebook.com/p/Pudu-Robotics-61590797138596/",
+    "pass": 3
+   },
+   {
+    "quote": "Pudu Robotics - Facebook Sep 27, 2022 · Pudu Robotics. 89 followers. Pudu Robotics offers smart delivery solutions to various clients globally. Serving in more than 60 countries. NOW IS AVAILABLE IN UAE",
+    "url": "https://www.facebook.com/p/Pudu-Robotics-100070865675669/",
+    "pass": 3
+   },
+   {
+    "quote": "Pudu Robotics | Shenzhen - Facebook Nov 18, 2026 · Pudu Robotics, Shenzhen. 20,452 followers · 204 talking about this · 15 were here. This is Official Pudu Robotics Facebook Page. Our mission is to use AI and robotics",
+    "url": "https://www.facebook.com/PuduRobotics.cn/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.pudurobotics.com/jp",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000017.000158245.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nihonaicenter.co.jp/archives/1181",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://withrobo.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://hci-robotics.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/pudu__japan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://withrobo.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://sf16-resources.bytepluscdn.com/obj/byteplus-public-aiso/onebyte/20250516-pudu-robotics-case-study-0f7457a1-9296-42f6-a5de-73a6b4968864.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.novadynamic.ca/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/pudu-robotics",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/pudu-technology/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/pudurobotics/__sc2NjqSTANByfhHN3wgKxFkE0XbWPWzw80QXQH0aN0A",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/d1_techlab/n/n74eca395e9cf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/PuduRobotics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/PuduRobotics/status/2037077095931687267",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/PuduRobotics/status/2125939171865043310",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/pudu__japan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/pudurobotics/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/pudu-robotics-jobs-worldwide",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/in/felixzhangtao",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/showcase/pudu-industrial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/PuduRobotics.cn/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pudurobotics.sg/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Pudu-Robotics-61590797138596/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Pudu-Robotics-100070865675669/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/in/felixzhangtao",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/PuduRobotics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/pudu__japan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/PuduRobotics.cn/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Pudu Robotics 日本 導入",
+   "results": [
+    "https://www.pudurobotics.com/jp",
+    "https://prtimes.jp/main/html/rd/p/000000017.000158245.html",
+    "https://www.pudurobotics.com/about/news/64c77724b54672004427e37c",
+    "https://nihonaicenter.co.jp/archives/1181",
+    "https://prtimes.jp/main/html/rd/p/000000044.000087027.html",
+    "https://36kr.jp/245733/",
+    "https://robotstart.info/article/2026/01/07/381542.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pudu Robotics 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://withrobo.co.jp/",
+    "https://www.pudurobotics.com/jp/authorized-dealer",
+    "https://www.pudurobotics.com/jp",
+    "https://hci-robotics.jp/",
+    "https://skg-node.co.jp/",
+    "https://prtimes.jp/main/html/rd/p/000000003.000189891.html",
+    "https://www.seiko-se.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pudu Robotics Japan",
+   "results": [
+    "https://www.pudurobotics.com/jp",
+    "http://www.pudurobotics.com/",
+    "https://x.com/pudu__japan",
+    "https://withrobo.co.jp/",
+    "https://hci-robotics.jp/",
+    "https://skg-node.co.jp/",
+    "https://www.pudutech.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pudu Robotics manufacturing customer case study",
+   "results": [
+    "https://www.pudurobotics.com/en/case-studies",
+    "https://www.pudurobotics.com/en/case-studies/pudu-tri-robot-battery",
+    "https://sf16-resources.bytepluscdn.com/obj/byteplus-public-aiso/onebyte/20250516-pudu-robotics-case-study-0f7457a1-9296-42f6-a5de-73a6b4968864.pdf",
+    "https://www.novadynamic.ca/case-studies",
+    "https://www.byteplus.com/en/case-study/Pudu+Robotics",
+    "https://iwsrobotics.com/case-study-robots-in-manufacturing/",
+    "https://www.forbes.com/sites/bensin/2026/11/08/how-robotics-firm-pudu-built-a-robot-ecosystem-for-consumers-and-businesses/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pudu Robotics white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partners.wiz.io/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pudu Robotics founded funding employees revenue",
+   "results": [
+    "https://www.pudurobotics.com/en/news/pudu-robotics-raises-150-million-exceeds-1-5-billion-valuation",
+    "https://compworth.com/company/pudu-robotics",
+    "https://www.cbinsights.com/company/pudu-technology/financials",
+    "https://tracxn.com/d/companies/pudurobotics/__sc2NjqSTANByfhHN3wgKxFkE0XbWPWzw80QXQH0aN0A",
+    "https://growjo.com/company/Pudu_Robotics",
+    "https://pitchbook.com/profiles/company/266917-60",
+    "https://www.cbinsights.com/company/pudu-technology"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Pudu Robotics",
+   "results": [
+    "https://note.com/zhenren63/n/n3ea0f79afa0a?hl=en",
+    "https://note.com/pudu2026/n/nf302137145f8",
+    "https://note.com/kagawatomo/n/n8ee92d391ff7",
+    "https://note.com/d1_techlab/n/n74eca395e9cf",
+    "https://note.com/robizy/n/nae0e1d6eef08",
+    "https://note.com/zhenren63/n/n3f87d324e941",
+    "https://note.com/globeship_pr/n/nc4fe72153e0e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Pudu Robotics",
+   "results": [
+    "https://x.com/PuduRobotics",
+    "https://x.com/PuduRobotics/status/2037077095931687267",
+    "https://x.com/PuduRobotics/status/2125939171865043310",
+    "https://x.com/pudu__japan",
+    "https://x.com/PuduRobotics/status/1836706809416995215",
+    "https://x.com/iotguide/status/2122673657776353596",
+    "https://x.com/CyberRobooo/status/2062040465462235231"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Pudu Robotics",
+   "results": [
+    "https://www.linkedin.com/company/pudurobotics/",
+    "https://www.linkedin.com/jobs/pudu-robotics-jobs-worldwide",
+    "https://cn.linkedin.com/in/felixzhangtao",
+    "https://cn.linkedin.com/showcase/pudu-industrial/",
+    "https://ph.linkedin.com/showcase/pudurobotics-mec",
+    "https://sg.linkedin.com/in/helen-z-638390128",
+    "https://au.linkedin.com/in/petros-papasotiriou-0a33091b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Pudu Robotics",
+   "results": [
+    "https://www.facebook.com/PuduRobotics.cn/",
+    "https://www.facebook.com/pudurobotics.sg/",
+    "https://www.facebook.com/p/Pudu-Robotics-61590797138596/",
+    "https://www.facebook.com/p/Pudu-Robotics-100070865675669/",
+    "https://www.facebook.com/p/Pudu-Robotics-Global-61591647657388/",
+    "https://www.facebook.com/pudurobot/",
+    "https://www.facebook.com/puduroboticsphilippines/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pudu Robotics note 社長",
+   "results": [
+    "https://www.pudurobotics.com/jp/news/pudu-robotics-unveils-gt-series",
+    "https://www.pudurobotics.com/",
+    "https://cn.linkedin.com/in/felixzhangtao",
+    "https://baike.baidu.com/en/item/Zhang+Tao/3286189",
+    "https://www.etnet.com.hk/www/tc/news/news-article.php?section=index&category=prnewswire&newsid=4970136_AE70136_0",
+    "https://ec.hkust.edu.hk/founders-club/our-fellows/felix-zhang",
+    "https://ec.hkust.edu.hk/unicorn-day/2024/biography-felixzhang"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pudu Robotics X 投稿",
+   "results": [
+    "https://x.com/PuduRobotics",
+    "https://x.com/pudu__japan",
+    "http://www.pudurobotics.com/",
+    "https://www.facebook.com/PuduRobotics.cn/",
+    "https://www.pudutech.com/",
+    "https://www.pudutech.com/zh-CN/download",
+    "https://open.pudutech.com/zh"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）"
+ }
+}

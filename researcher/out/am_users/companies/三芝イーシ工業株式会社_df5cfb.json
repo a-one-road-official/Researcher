@@ -1,0 +1,918 @@
+{
+ "name": "三芝イーシ工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T04:42:22.967430+00:00",
+ "official_url": "https://www.mishiba-ec.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "【本社】",
+    "value": "〒555-0033　大阪府大阪市西淀川区姫島3丁目2番17号 TEL： 06-6471-1528 FAX：06-6473-4343",
+    "url": "https://www.mishiba-ec.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "【本社】",
+    "value": "〒555-0033　大阪府大阪市西淀川区姫島3丁目2番17号 TEL： 06-6471-1528 FAX：06-6473-4343",
+    "url": "https://www.mishiba-ec.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "label": "【本社】",
+    "value": "〒555-0033　大阪府大阪市西淀川区姫島3丁目2番17号 TEL： 06-6471-1528 FAX：06-6473-4343",
+    "url": "https://www.mishiba-ec.co.jp/products/%EF%BD%92%E5%BD%A2%E7%8A%B6%E7%AD%90%E4%BD%93%E6%89%89/",
+    "pass": 1
+   },
+   {
+    "label": "本社工場:",
+    "value": "〒555-0033 大阪府大阪市西淀川区姫島3丁目2番17号 TEL: 06-6471-1528 FAX: 06-6473-4343",
+    "url": "https://www.mishiba-ec.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "label": "【本社】",
+    "value": "〒555-0033　大阪府大阪市西淀川区姫島3丁目2番17号 TEL： 06-6471-1528 FAX：06-6473-4343",
+    "url": "https://www.mishiba-ec.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "label": "【本社】",
+    "value": "〒555-0033　大阪府大阪市西淀川区姫島3丁目2番17号 TEL： 06-6471-1528 FAX：06-6473-4343",
+    "url": "https://www.mishiba-ec.co.jp/topics/post-4976/",
+    "pass": 1
+   },
+   {
+    "label": "【本社】",
+    "value": "〒555-0033　大阪府大阪市西淀川区姫島3丁目2番17号 TEL： 06-6471-1528 FAX：06-6473-4343",
+    "url": "https://www.mishiba-ec.co.jp/products/%E8%88%AA%E7%A9%BA%E6%A9%9F%E7%94%A8%E9%83%A8%E5%93%81/",
+    "pass": 1
+   },
+   {
+    "label": "【本社】",
+    "value": "〒555-0033　大阪府大阪市西淀川区姫島3丁目2番17号 TEL： 06-6471-1528 FAX：06-6473-4343",
+    "url": "https://www.mishiba-ec.co.jp/products/vme%E3%83%A9%E3%83%83%E3%82%AF/",
+    "pass": 1
+   },
+   {
+    "label": "【本社】",
+    "value": "〒555-0033　大阪府大阪市西淀川区姫島3丁目2番17号 TEL： 06-6471-1528 FAX：06-6473-4343",
+    "url": "https://www.mishiba-ec.co.jp/products/%E3%82%A2%E3%83%AB%E3%83%9F%E3%82%B9%E3%83%9D%E3%83%83%E3%83%88%E6%BA%B6%E6%8E%A5%E7%AD%90%E4%BD%93%E3%83%BB%E9%83%A8%E5%93%81%EF%BC%88%E5%AE%98%E5%85%AC%E5%BA%81%E5%90%91%EF%BC%89/",
+    "pass": 1
+   },
+   {
+    "label": "【本社】",
+    "value": "〒555-0033　大阪府大阪市西淀川区姫島3丁目2番17号 TEL： 06-6471-1528 FAX：06-6473-4343",
+    "url": "https://www.mishiba-ec.co.jp/products/%E3%82%B5%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%EF%BC%88%E9%89%84%E9%81%93%E6%A5%AD%E7%95%8C%E5%90%91%EF%BC%89/",
+    "pass": 1
+   },
+   {
+    "label": "【本社】",
+    "value": "〒555-0033　大阪府大阪市西淀川区姫島3丁目2番17号 TEL： 06-6471-1528 FAX：06-6473-4343",
+    "url": "https://www.mishiba-ec.co.jp/products/jyouhou/",
+    "pass": 1
+   },
+   {
+    "label": "【本社】",
+    "value": "〒555-0033　大阪府大阪市西淀川区姫島3丁目2番17号 TEL： 06-6471-1528 FAX：06-6473-4343",
+    "url": "https://www.mishiba-ec.co.jp/products/denshi/",
+    "pass": 1
+   },
+   {
+    "label": "【本社】",
+    "value": "〒555-0033　大阪府大阪市西淀川区姫島3丁目2番17号 TEL： 06-6471-1528 FAX：06-6473-4343",
+    "url": "https://www.mishiba-ec.co.jp/products/yousetu/",
+    "pass": 1
+   },
+   {
+    "label": "【本社】",
+    "value": "〒555-0033　大阪府大阪市西淀川区姫島3丁目2番17号 TEL： 06-6471-1528 FAX：06-6473-4343",
+    "url": "https://www.mishiba-ec.co.jp/products/hyoumen/",
+    "pass": 1
+   },
+   {
+    "label": "【本社】",
+    "value": "〒555-0033　大阪府大阪市西淀川区姫島3丁目2番17号 TEL： 06-6471-1528 FAX：06-6473-4343",
+    "url": "https://www.mishiba-ec.co.jp/products/inch/",
+    "pass": 1
+   },
+   {
+    "label": "【本社】",
+    "value": "〒555-0033　大阪府大阪市西淀川区姫島3丁目2番17号 TEL： 06-6471-1528 FAX：06-6473-4343",
+    "url": "https://www.mishiba-ec.co.jp/sheet-metal-process/",
+    "pass": 1
+   },
+   {
+    "label": "【本社】",
+    "value": "〒555-0033　大阪府大阪市西淀川区姫島3丁目2番17号 TEL： 06-6471-1528 FAX：06-6473-4343",
+    "url": "https://www.mishiba-ec.co.jp/facilities/",
+    "pass": 1
+   },
+   {
+    "label": "【本社】",
+    "value": "〒555-0033　大阪府大阪市西淀川区姫島3丁目2番17号 TEL： 06-6471-1528 FAX：06-6473-4343",
+    "url": "https://www.mishiba-ec.co.jp/facilities/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%90%E3%83%BC%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC%E8%A4%87%E5%90%88%E5%8A%A0%E5%B7%A5%E6%A9%9F/",
+    "pass": 1
+   },
+   {
+    "label": "【本社】",
+    "value": "〒555-0033　大阪府大阪市西淀川区姫島3丁目2番17号 TEL： 06-6471-1528 FAX：06-6473-4343",
+    "url": "https://www.mishiba-ec.co.jp/facilities/%E3%81%9D%E3%81%AE%E4%BB%96%E3%81%AE%E8%A8%AD%E5%82%99/",
+    "pass": 1
+   },
+   {
+    "label": "【本社】",
+    "value": "〒555-0033　大阪府大阪市西淀川区姫島3丁目2番17号 TEL： 06-6471-1528 FAX：06-6473-4343",
+    "url": "https://www.mishiba-ec.co.jp/trivia/",
+    "pass": 1
+   },
+   {
+    "label": "【本社】",
+    "value": "〒555-0033　大阪府大阪市西淀川区姫島3丁目2番17号 TEL： 06-6471-1528 FAX：06-6473-4343",
+    "url": "https://www.mishiba-ec.co.jp/topics/post-4980/",
+    "pass": 1
+   },
+   {
+    "label": "【本社】",
+    "value": "〒555-0033　大阪府大阪市西淀川区姫島3丁目2番17号 TEL： 06-6471-1528 FAX：06-6473-4343",
+    "url": "https://www.mishiba-ec.co.jp/trivia/vendor/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業年度:",
+    "value": "1月1日～12月31日",
+    "url": "https://www.mishiba-ec.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "label": "業務内容:",
+    "value": "精密板金加工一式 通信機器用ユニット・ケース 中継機用ラック等の製作 塗装及びシルク印刷一式",
+    "url": "https://www.mishiba-ec.co.jp/profile/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役:",
+    "value": "稗田 晴彦",
+    "url": "https://www.mishiba-ec.co.jp/profile/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員:",
+    "value": "35名",
+    "url": "https://www.mishiba-ec.co.jp/profile/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "精密板金加工による製品の製造やアルミのスポット溶接・TIG溶接等が得意です",
+    "url": "https://www.mishiba-ec.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "世界最速レベルのファイバーレーザー複合加工機、EML2512AJやファイバーレーザー溶接機をはじめ、最新鋭の設備導入と社員の教育訓練、充実した品質保証体制と生産管理システムの統合により、QCDを兼ね備えた製品を日本全国に供給いたします",
+    "url": "https://www.mishiba-ec.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社製品はすべて有害6物質対応（6価クロムフリー）です",
+    "url": "https://www.mishiba-ec.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "メッキも有害6物質対応（6価クロムフリー）しており、ミシバは環境を意識した製品作りに励んでおります",
+    "url": "https://www.mishiba-ec.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "精密板金加工製品紹介｜精密板金加工の三芝イーシ工業｜通信機器筐体製造、アルミスポット溶接｜大阪",
+    "url": "https://www.mishiba-ec.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "ZAM材とアルミを組み合わせ、弊社にてリベット組立にて完成された製品になります",
+    "url": "https://www.mishiba-ec.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "Ｒ形状筐体扉・成型加工｜精密板金加工製品紹介｜精密板金加工の三芝イーシ工業｜通信機器筐体製造、アルミスポット溶接｜大阪",
+    "url": "https://www.mishiba-ec.co.jp/products/%EF%BD%92%E5%BD%A2%E7%8A%B6%E7%AD%90%E4%BD%93%E6%89%89/",
+    "pass": 1
+   },
+   {
+    "quote": "時代の急激な変化に応えるべく高品質・高精度な製品作りに、当社の豊富な実績と高度な技術を駆使し、お客様から業界屈指の評価を戴いております",
+    "url": "https://www.mishiba-ec.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "通信機器用ユニット・筐体・ケース、中継器用ラック等、外観基準・精度の厳しい精密板金製品の製造やアルミのスポット溶接・TIG溶接等を得意としており、表面処理（メッキ、塗装、シルク印刷）・組立等まで一括でご注文を承っております",
+    "url": "https://www.mishiba-ec.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "航空機用部品｜精密板金加工製品紹介｜精密板金加工の三芝イーシ工業｜通信機器筐体製造、アルミスポット溶接｜大阪",
+    "url": "https://www.mishiba-ec.co.jp/products/%E8%88%AA%E7%A9%BA%E6%A9%9F%E7%94%A8%E9%83%A8%E5%93%81/",
+    "pass": 1
+   },
+   {
+    "quote": "そのほか、外観精度など総合的な高品質が要求される精密板金製品を得意としております",
+    "url": "https://www.mishiba-ec.co.jp/products/%E8%88%AA%E7%A9%BA%E6%A9%9F%E7%94%A8%E9%83%A8%E5%93%81/",
+    "pass": 1
+   },
+   {
+    "quote": "VMEラック｜精密板金加工製品紹介｜精密板金加工の三芝イーシ工業｜通信機器筐体製造、アルミスポット溶接｜大阪",
+    "url": "https://www.mishiba-ec.co.jp/products/vme%E3%83%A9%E3%83%83%E3%82%AF/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミスポット溶接筐体（官公庁向）｜精密板金加工製品紹介｜精密板金加工の三芝イーシ工業｜通信機器筐体製造、アルミスポット溶接｜大阪",
+    "url": "https://www.mishiba-ec.co.jp/products/%E3%82%A2%E3%83%AB%E3%83%9F%E3%82%B9%E3%83%9D%E3%83%83%E3%83%88%E6%BA%B6%E6%8E%A5%E7%AD%90%E4%BD%93%E3%83%BB%E9%83%A8%E5%93%81%EF%BC%88%E5%AE%98%E5%85%AC%E5%BA%81%E5%90%91%EF%BC%89/",
+    "pass": 1
+   },
+   {
+    "quote": "このアル ミスポット溶接によって組み立てられたオールアルミ筐体は防衛省等、非常に信頼性の高い製品が必要とされている分野で使用されています",
+    "url": "https://www.mishiba-ec.co.jp/products/%E3%82%A2%E3%83%AB%E3%83%9F%E3%82%B9%E3%83%9D%E3%83%83%E3%83%88%E6%BA%B6%E6%8E%A5%E7%AD%90%E4%BD%93%E3%83%BB%E9%83%A8%E5%93%81%EF%BC%88%E5%AE%98%E5%85%AC%E5%BA%81%E5%90%91%EF%BC%89/",
+    "pass": 1
+   },
+   {
+    "quote": "サブラック（鉄道業界向）｜精密板金加工製品紹介｜精密板金加工の三芝イーシ工業｜通信機器筐体製造、アルミスポット溶接｜大阪",
+    "url": "https://www.mishiba-ec.co.jp/products/%E3%82%B5%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%EF%BC%88%E9%89%84%E9%81%93%E6%A5%AD%E7%95%8C%E5%90%91%EF%BC%89/",
+    "pass": 1
+   },
+   {
+    "quote": "情報通信機器用規格筐体｜精密板金加工製品紹介｜精密板金加工の三芝イーシ工業｜通信機器筐体製造、アルミスポット溶接｜大阪",
+    "url": "https://www.mishiba-ec.co.jp/products/jyouhou/",
+    "pass": 1
+   },
+   {
+    "quote": "ＺＡＭ筐体（半導体業界向）｜精密板金加工製品紹介｜精密板金加工の三芝イーシ工業｜通信機器筐体製造、アルミスポット溶接｜大阪",
+    "url": "https://www.mishiba-ec.co.jp/products/denshi/",
+    "pass": 1
+   },
+   {
+    "quote": "ZAM材とアルミを組み合わせ、弊社にてリベット組立にて完成された製品になります",
+    "url": "https://www.mishiba-ec.co.jp/products/denshi/",
+    "pass": 1
+   },
+   {
+    "quote": "屋外防水筐体（通信業界向）｜精密板金加工製品紹介｜精密板金加工の三芝イーシ工業｜通信機器筐体製造、アルミスポット溶接｜大阪",
+    "url": "https://www.mishiba-ec.co.jp/products/yousetu/",
+    "pass": 1
+   },
+   {
+    "quote": "表面処理・アロジン処理｜精密板金加工製品紹介｜精密板金加工の三芝イーシ工業｜通信機器筐体製造、アルミスポット溶接｜大阪",
+    "url": "https://www.mishiba-ec.co.jp/products/hyoumen/",
+    "pass": 1
+   },
+   {
+    "quote": "ミシバ製標準19インチラック｜精密板金加工製品紹介｜精密板金加工の三芝イーシ工業｜通信機器筐体製造、アルミスポット溶接｜大阪",
+    "url": "https://www.mishiba-ec.co.jp/products/inch/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに最終製品の見栄え、表面処理の美しさも精密板金の重要な要素となります",
+    "url": "https://www.mishiba-ec.co.jp/sheet-metal-process/",
+    "pass": 1
+   },
+   {
+    "quote": "世界最速レベルのファイバーレーザー複合加工機、EML2512AJやファイバーレーザー溶接機をはじめ、最新鋭の設備導入と社員の教育訓練、充実した品質保証体制と生産管理システムの統合により、QCD を兼ね備えた精密板金製品を日本全国に供給いたします",
+    "url": "https://www.mishiba-ec.co.jp/sheet-metal-process/",
+    "pass": 1
+   },
+   {
+    "quote": "作業者の熟練度や環境の違いなどによる仕上がりにムラをなくし、安定した製品を供給できます",
+    "url": "https://www.mishiba-ec.co.jp/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2105026/catalog/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "なかでも特に航空・宇宙機器、防衛機器、通信機器の精密板金、筐体を得意としております",
+    "url": "https://www.mishiba-ec.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "航空機用部品｜精密板金加工製品紹介｜精密板金加工の三芝イーシ工業｜通信機器筐体製造、アルミスポット溶接｜大阪",
+    "url": "https://www.mishiba-ec.co.jp/products/%E8%88%AA%E7%A9%BA%E6%A9%9F%E7%94%A8%E9%83%A8%E5%93%81/",
+    "pass": 1
+   },
+   {
+    "quote": "このアル ミスポット溶接によって組み立てられたオールアルミ筐体は防衛省等、非常に信頼性の高い製品が必要とされている分野で使用されています",
+    "url": "https://www.mishiba-ec.co.jp/products/%E3%82%A2%E3%83%AB%E3%83%9F%E3%82%B9%E3%83%9D%E3%83%83%E3%83%88%E6%BA%B6%E6%8E%A5%E7%AD%90%E4%BD%93%E3%83%BB%E9%83%A8%E5%93%81%EF%BC%88%E5%AE%98%E5%85%AC%E5%BA%81%E5%90%91%EF%BC%89/",
+    "pass": 1
+   },
+   {
+    "quote": "ＺＡＭ筐体（半導体業界向）｜精密板金加工製品紹介｜精密板金加工の三芝イーシ工業｜通信機器筐体製造、アルミスポット溶接｜大阪",
+    "url": "https://www.mishiba-ec.co.jp/products/denshi/",
+    "pass": 1
+   },
+   {
+    "quote": "「板金加工」って自動車修理などで聞く板金とは違うの？",
+    "url": "https://www.mishiba-ec.co.jp/sheet-metal-process/",
+    "pass": 1
+   },
+   {
+    "quote": "一般的に「板金加工」というと製缶板金や自動車用の板金といったもの指すこともあります",
+    "url": "https://www.mishiba-ec.co.jp/sheet-metal-process/",
+    "pass": 1
+   },
+   {
+    "quote": "実際自動車の凹みなどを修理する板金加工を思い浮かべる方も多いのではないでしょうか",
+    "url": "https://www.mishiba-ec.co.jp/sheet-metal-process/",
+    "pass": 1
+   },
+   {
+    "quote": "また自動車の板金加工は自動車のボディの凹みをたたいて修理したりするものです",
+    "url": "https://www.mishiba-ec.co.jp/sheet-metal-process/",
+    "pass": 1
+   },
+   {
+    "quote": "汎用の小型の金型の活用でイニシャルコストも大幅ダウン",
+    "url": "https://www.mishiba-ec.co.jp/sheet-metal-process/",
+    "pass": 1
+   },
+   {
+    "quote": "ロット数千ほどの大量生産になると高価な金型を使用したプレス加工による板金加工も行われますが、精密板金加工においては、汎用の小型の金型を組み合わせて加工を行いますので、特別に金型を製作する必要がないためです",
+    "url": "https://www.mishiba-ec.co.jp/sheet-metal-process/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度、高信頼性、外観も美しい、航空・宇宙・防衛分野等で使用されるMIL規格に準じたアルミのスポット溶接を行います",
+    "url": "https://www.mishiba-ec.co.jp/sheet-metal-process/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度、高信頼性、外観も美しい、航空・宇宙・防衛分野等で使用されるMIL規格に準じたアルミのスポット溶接を行います",
+    "url": "https://www.mishiba-ec.co.jp/trivia/",
+    "pass": 1
+   },
+   {
+    "quote": "これはCAD/CAMにおいて事前に曲げ加工のシミュレーションを行うことができ、ベンダーの作業者はこのシミュレーションの結果に従って金型をセットするだけで",
+    "url": "https://www.mishiba-ec.co.jp/trivia/vendor/",
+    "pass": 1
+   },
+   {
+    "quote": "現場の作業者はマシンに付いている画面を見ながら金型の段取り等をしていきます",
+    "url": "https://www.mishiba-ec.co.jp/trivia/vendor/",
+    "pass": 1
+   },
+   {
+    "quote": "従来はベンダー作業者は図面を見ながら、曲げる寸法や使用する金型等を考えて作業をしておりましたが、これでは実際に曲げ加工を行うまでに非常に時間がかかってしまいます",
+    "url": "https://www.mishiba-ec.co.jp/trivia/vendor/",
+    "pass": 1
+   },
+   {
+    "quote": "ベンダーの金型もタレパン同様、あらゆる形状に対応するため、さまざまのものを保有しております",
+    "url": "https://www.mishiba-ec.co.jp/trivia/vendor/",
+    "pass": 1
+   },
+   {
+    "quote": "ベンダーにもタレパンと同じように金型というものを使用して曲げ加工を行います",
+    "url": "https://www.mishiba-ec.co.jp/trivia/vendor/",
+    "pass": 1
+   },
+   {
+    "quote": "パンチと呼ばれる金型とダイと呼ばれる金型をセットにして使用します",
+    "url": "https://www.mishiba-ec.co.jp/trivia/vendor/",
+    "pass": 1
+   },
+   {
+    "quote": "このようにすきっ歯のように金型をセットすることもあります",
+    "url": "https://www.mishiba-ec.co.jp/trivia/vendor/",
+    "pass": 1
+   },
+   {
+    "quote": "これはステップベンドと呼ばれ、一回の金型段取りで、複数の曲げ工程が可能になるやり方です",
+    "url": "https://www.mishiba-ec.co.jp/trivia/vendor/",
+    "pass": 1
+   },
+   {
+    "quote": "これにより、曲げの種類によって何度も金型の段取りをやり直す必要がなくなり、生産性の向上、短納期化に寄与します",
+    "url": "https://www.mishiba-ec.co.jp/trivia/vendor/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "鋼板、アルミ、ステンレスをはじめ、ZAM材やガルバニウム鋼板等、新世代の表面処理鋼板もご利用いただけます",
+    "url": "https://www.mishiba-ec.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "鋼板、アルミ、ステンレスをはじめ、ZAM 材やガルバニウム鋼板等、新世代の表面処理鋼板もご利用いただけます",
+    "url": "https://www.mishiba-ec.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "AMS-W-6858A等のMIL規格に準じます",
+    "url": "https://www.mishiba-ec.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "ZAM材とアルミを組み合わせ、弊社にてリベット組立にて完成された製品になります",
+    "url": "https://www.mishiba-ec.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、AMS-W-6858A等のMIL規格に準じたアルミスポット溶接を行っております",
+    "url": "https://www.mishiba-ec.co.jp/products/%E3%82%A2%E3%83%AB%E3%83%9F%E3%82%B9%E3%83%9D%E3%83%83%E3%83%88%E6%BA%B6%E6%8E%A5%E7%AD%90%E4%BD%93%E3%83%BB%E9%83%A8%E5%93%81%EF%BC%88%E5%AE%98%E5%85%AC%E5%BA%81%E5%90%91%EF%BC%89/",
+    "pass": 1
+   },
+   {
+    "quote": "これまではボンデ鋼板に塗装をする仕様が多かったのですが、最近は弊社でも使用しているZAM材といわれる特殊な亜鉛メッキ鋼板を使用することが多くなってきました",
+    "url": "https://www.mishiba-ec.co.jp/products/jyouhou/",
+    "pass": 1
+   },
+   {
+    "quote": "ZAM材がそこそこの外観を持っていることと、ボンデ鋼板と比較し、かなりの耐食性能を持っていることさらにステンレス材と比較し、材料費も安く済むということからZAM材を使用し、塗装工程を省きコストダウンを行っていくことも多くなってきました",
+    "url": "https://www.mishiba-ec.co.jp/products/jyouhou/",
+    "pass": 1
+   },
+   {
+    "quote": "ZAM(t=1.0)",
+    "url": "https://www.mishiba-ec.co.jp/products/jyouhou/",
+    "pass": 1
+   },
+   {
+    "quote": "ZAM材とアルミを組み合わせ、弊社にてリベット組立にて完成された製品になります",
+    "url": "https://www.mishiba-ec.co.jp/products/denshi/",
+    "pass": 1
+   },
+   {
+    "quote": "ZAM(t=1.6)+AL(t=2.0)",
+    "url": "https://www.mishiba-ec.co.jp/products/denshi/",
+    "pass": 1
+   },
+   {
+    "quote": "鋼板、アルミ、ステンレスをはじめ、ZAM 材やガルバニウム鋼板等、新世代の表面処理鋼板もご利用いただけます",
+    "url": "https://www.mishiba-ec.co.jp/sheet-metal-process/",
+    "pass": 1
+   },
+   {
+    "quote": "全方位3次元受けCADや紙ベースの図面データからの展開作業を行うCAM、CAD/CAM上でのバーチャル試作で段取り時間を大幅に削減し、短納期試作に対応できるBEND/CAMを保有しています",
+    "url": "https://www.mishiba-ec.co.jp/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAM上でのバーチャル試作で、段取り時間を大幅に削減し、全自動バックゲージにより迅速かつ正確な試作を実現します",
+    "url": "https://www.mishiba-ec.co.jp/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の技術情報では、ZAM材を使い塗装工程を見直した事例も紹介しています",
+    "url": "https://www.mishiba-ec.co.jp/topics/post-4980/",
+    "pass": 1
+   },
+   {
+    "quote": "これはCAD/CAMにおいて事前に曲げ加工のシミュレーションを行うことができ、ベンダーの作業者はこのシミュレーションの結果に従って金型をセットするだけで",
+    "url": "https://www.mishiba-ec.co.jp/trivia/vendor/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAM工程にてベンダーの曲げ加工シミュレーション中です",
+    "url": "https://www.mishiba-ec.co.jp/trivia/vendor/",
+    "pass": 1
+   },
+   {
+    "quote": "ネットワーク接続型のベンダーでは事前にCAD/CAM工程でこれをコンピューターが考えてくれているので作業者はすぐに",
+    "url": "https://www.mishiba-ec.co.jp/trivia/vendor/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "遠方からのお引き合いに対しましても、試作や図面のお打ち合わせなど、WEB打ち合わせやメールでのご対応はもちろん、弊社営業部門が迅速にお打ち合わせにお伺いすることも可能です",
+    "url": "https://www.mishiba-ec.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "全方位3次元受けCADや紙ベースの図面データからの展開作業を行うCAM、CAD/CAM上でのバーチャル試作で段取り時間を大幅に削減し、短納期試作に対応できるBEND/CAMを保有しています",
+    "url": "https://www.mishiba-ec.co.jp/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAM上でのバーチャル試作で、段取り時間を大幅に削減し、全自動バックゲージにより迅速かつ正確な試作を実現します",
+    "url": "https://www.mishiba-ec.co.jp/facilities/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "遠方からのお引き合いに対しましても、試作や図面のお打ち合わせなど、WEB打ち合わせやメールでのご対応はもちろん、弊社営業部門が迅速にお打ち合わせにお伺いすることも可能です",
+    "url": "https://www.mishiba-ec.co.jp/profile/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質・板厚・数量・用途を添えて、",
+    "url": "https://www.mishiba-ec.co.jp/topics/post-4980/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "精密板金加工の三芝イーシ工業｜通信機器筐体製造、アルミスポット溶... — 精密板金は大阪の三芝イーシ工業にお任せください。 通信機器筐体製造・アルミスポット溶接。 試作、小ロットから大量生産まで幅広い加工に対応しております。 お気軽にご相談下さい。",
+    "url": "https://www.mishiba-ec.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "精密板金加工製品紹介｜精密板金加工の三芝イーシ工業｜通信機器筐体... — アルミのスポット溶接やアルミのTIG溶接による高精度の精密板金加工を得意としている三芝イーシ工業では、精度や外観品質にお困りの方へのご相談・お見積もり依頼を随時受け付けています。",
+    "url": "https://www.mishiba-ec.co.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "三芝イーシ工業のカタログ一覧 | イプロスものづくり — Nov 9, 2022 · 充実した品質保証体制と生産管理システムの統合により、QCDを兼ね備えた製品を日本全国に供給いたします。 試作から小ロット、中・大量生産まで、板金加工、精密板金加工のことなら日本全国なんでも当社にお気軽にご相談下さい。",
+    "url": "https://mono.ipros.com/company/detail/2105026/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "三芝イーシ工業のカタログ一覧 | イプロス — 充実した品質保証体制と生産管理システムの統合により、QCDを兼ね備えた製品を日本全国に供給いたします。 試作から小ロット、中・大量生産まで、板金加工、精密板金加工のことなら日本全国なんでも当社にお気軽にご相談下さい。",
+    "url": "https://www.ipros.com/company/detail/2105026/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "三芝イーシ工業 株式会社 大阪府 大阪市西淀川区 — Feb 3, 2022 · 曲げ加工、溶接加工、組立等などの精密板金加工をしております。 又、表面処理（鍍金加工、塗装、シルク印刷）まで一式で対応させていただきます。 試作から小ロット、中・大量生産まで、お気軽にご相談下さい。",
+    "url": "https://ja.nc-net.or.jp/company/78300/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内｜精密板金加工の三芝イーシ工業｜通信機器筐体製造、アルミ...精密板金加工の三芝イーシ工業｜通信機器筐体製造、アルミスポット溶...三芝イーシ工業株式会社 | 加工会社ナビ三芝工業について/会社案内 - 三芝工業株式会社三芝イーシ工業株式会社（大阪府）の会社概要 | Compalyze三芝イーシ工業株式会社の会社概要・製品情報 | Metoree三芝イーシ工業 | 企業情報 | イプロスものづくり — 会社案内のページです。 精密板金は大阪の三芝イーシ工業にお任せください。 通信機器筐体製造・アルミスポット溶接。 試作、小ロットから大量生産まで幅広い加工に対応しております。 お気軽にご相談下さい。 精密板金加工による製品の製造やアルミのスポット溶接・TIG溶接等が得意です。 私たち三芝イーシ工業は大阪市内にて鉄、SUS、アルミ等の精密板金加工をしております。 また表面処理（メッキ、",
+    "url": "https://www.mishiba-ec.co.jp/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "精密板金加工の三芝イーシ工業｜通信機器筐体製造、アルミスポット溶... — 精密板金加工による製品の製造やアルミのスポット溶接・TIG溶接等が得意です。 私たち三芝イーシ工業は大阪市内にて鉄、SUS、アルミ等の精密板金加工をしております。 また表面処理（メッキ、塗装、シルク印刷）・組立等まで一括でご注文を承ります。",
+    "url": "https://www.mishiba-ec.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "三芝イーシ工業株式会社 | 加工会社ナビ — 三芝イーシ工業株式会社の 概要 主に鉄、ステンレス、アルミの精密板金加工を手がけています。 通信機器用ユニット・ケースや中継器用ラックなど、高精度な精密板金製品の製造を得意としています。",
+    "url": "https://eigyo-mfg.com/service/navi/company/iuExd4tBZuUi",
+    "pass": 3
+   },
+   {
+    "quote": "三芝イーシ工業株式会社（大阪府）の会社概要 | Compalyze — 〒555-0033 大阪府大阪市西淀川区に本社を置く三芝イーシ工業株式会社の企業情報。 三芝イーシ工業株式会社は、1952年に大阪市で創業した精密板金加工会社です。 MFG (MFG-05)、1954年設立、従業員（被保険者）17名。 登記1件。",
+    "url": "https://compalyze.co.jp/company/7120001050752",
+    "pass": 3
+   },
+   {
+    "quote": "三芝イーシ工業株式会社の会社概要・製品情報 | Metoree — 三芝イーシ工業株式会社は1952年に設立された大阪府大阪市西淀川区姫島3丁目2番17号に本社が所在する会社です。 板金加工、板金検査、タレパン加工、ノンクロム処理等を取り扱っています。",
+    "url": "https://metoree.com/companies/45319/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ/ご相談｜精密板金加工の三芝イーシ工業｜通信機器筐体製... — アルミのスポット溶接やアルミのTIG溶接による高精度の精密板金加工を得意としている三芝イーシ工業では、精度や外観品質にお困りの方へのご相談・お見積もり依頼を随時受け付けています。",
+    "url": "https://www.mishiba-ec.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 三芝イーシ工業 株式会社 大阪府 大阪市西淀川区 — 三芝イーシ工業 株式会社へのお問い合わせ 会員の方はこちら ログイン後、お問い合わせ頂けます。 電話でお問合せ メールでのお問い合わせ お問い合わせ内容 区分 (必須) 資料請求 お見積り依頼 お問い合わせ その他 件名 (必須) 本文 (必須) 添付ファイル",
+    "url": "https://ja.nc-net.or.jp/company/78300/inquiry/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "三宅奈緒子 on X: \"8月27日 (木)17時〜19時は「しゃちょーずのラジオ... 8月27日 (木)17時〜19時は「しゃちょーずのラジオミーティング！ 」生放送 今日は三芝イーシ工業の稗田しゃちょーをゲストにお迎えします♥ (写真は先月の放送です)メッセージお待ちしてます！ #FMBLOOM #しゃちょーずのラジオミーティング #尼崎工業会",
+    "url": "https://x.com/naokobai/status/2092753270490222645",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Haruhiko Hieda - Facebook Haruhiko Hieda Nishinomiya-shi, Hyogo · 三芝イーシ工業株式会社 Lives in Nishinomiya, Hyogo",
+    "url": "https://www.facebook.com/haruhiko.hieda/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.mishiba-ec.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mishiba-ec.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mishiba-ec.co.jp/products/%EF%BD%92%E5%BD%A2%E7%8A%B6%E7%AD%90%E4%BD%93%E6%89%89/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mishiba-ec.co.jp/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mishiba-ec.co.jp/topics/post-4976/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mishiba-ec.co.jp/products/%E8%88%AA%E7%A9%BA%E6%A9%9F%E7%94%A8%E9%83%A8%E5%93%81/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mishiba-ec.co.jp/products/vme%E3%83%A9%E3%83%83%E3%82%AF/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mishiba-ec.co.jp/products/%E3%82%A2%E3%83%AB%E3%83%9F%E3%82%B9%E3%83%9D%E3%83%83%E3%83%88%E6%BA%B6%E6%8E%A5%E7%AD%90%E4%BD%93%E3%83%BB%E9%83%A8%E5%93%81%EF%BC%88%E5%AE%98%E5%85%AC%E5%BA%81%E5%90%91%EF%BC%89/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mishiba-ec.co.jp/products/%E3%82%B5%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%EF%BC%88%E9%89%84%E9%81%93%E6%A5%AD%E7%95%8C%E5%90%91%EF%BC%89/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mishiba-ec.co.jp/products/jyouhou/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mishiba-ec.co.jp/products/denshi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mishiba-ec.co.jp/products/yousetu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mishiba-ec.co.jp/products/hyoumen/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mishiba-ec.co.jp/products/inch/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mishiba-ec.co.jp/sheet-metal-process/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mishiba-ec.co.jp/facilities/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mishiba-ec.co.jp/facilities/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%90%E3%83%BC%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC%E8%A4%87%E5%90%88%E5%8A%A0%E5%B7%A5%E6%A9%9F/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mishiba-ec.co.jp/facilities/%E3%81%9D%E3%81%AE%E4%BB%96%E3%81%AE%E8%A8%AD%E5%82%99/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mishiba-ec.co.jp/trivia/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mishiba-ec.co.jp/topics/post-4980/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mishiba-ec.co.jp/trivia/vendor/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.mishiba-ec.co.jp/cms/wp-content/uploads/2015/03/products-img05.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.mishiba-ec.co.jp/cms/wp-content/uploads/2015/01/products-img08.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.mishiba-ec.co.jp/cms/wp-content/uploads/2024/02/product_detail-img01-1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.mishiba-ec.co.jp/cms/wp-content/uploads/2024/02/product_detail-img01-2.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.mishiba-ec.co.jp/cms/wp-content/uploads/2024/04/product02-tb_img06.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2105026/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eigyo-mfg.com/service/navi/company/iuExd4tBZuUi",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mishiba.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/naokobai/status/2092753270490222645",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/haruhiko.hieda/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "三芝イーシ工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.mishiba-ec.co.jp/",
+    "https://www.mishiba-ec.co.jp/products/",
+    "https://mono.ipros.com/company/detail/2105026/catalog/",
+    "https://www.ipros.com/company/detail/2105026/catalog/",
+    "https://ja.nc-net.or.jp/company/78300/",
+    "https://mono.ipros.com/company/detail/2105026/category/",
+    "https://ja.nc-net.or.jp/company/78300/product/1/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三芝イーシ工業 会社概要 事業内容",
+   "results": [
+    "https://www.mishiba-ec.co.jp/profile/",
+    "https://www.mishiba-ec.co.jp/",
+    "https://eigyo-mfg.com/service/navi/company/iuExd4tBZuUi",
+    "https://compalyze.co.jp/company/7120001050752",
+    "https://metoree.com/companies/45319/",
+    "https://mono.ipros.com/company/detail/2105026/",
+    "https://mishiba.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三芝イーシ工業 お問い合わせ メール",
+   "results": [
+    "https://www.mishiba-ec.co.jp/contact/",
+    "https://www.mishiba-ec.co.jp/",
+    "https://mishiba.co.jp/contact/",
+    "https://ja.nc-net.or.jp/company/78300/inquiry/",
+    "https://www.seisho.co.jp/toiawase/index.php",
+    "https://www.shoei-intl.co.jp/Home/Contact",
+    "https://mishiba.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 三芝イーシ工業",
+   "results": [
+    "https://note.com/sankituushin/n/n9bb4a99d9187",
+    "https://note.com/kabu_bunsekiman/n/nf15a9373eb3d",
+    "https://note.com/butamarukabu/n/n5da80f7288e6",
+    "https://note.com/team_hori/n/n649f4b09744b",
+    "https://note.com/hirokimiyano/n/n3a67c0e2402c",
+    "https://note.com/naisanankuru/n/nd4aaa6a33c52",
+    "https://note.com/keiba5/n/ne3c09998905e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 三芝イーシ工業",
+   "results": [
+    "https://x.com/naokobai/status/2092753270490222645",
+    "https://x.com/shibakougyo",
+    "https://x.com/eshizai",
+    "https://x.com/press_yamashin/status/2092779063345831975",
+    "https://x.com/DokushibaMusic",
+    "https://x.com/sanoh_pr",
+    "https://x.com/sanshiba0829"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 三芝イーシ工業",
+   "results": [
+    "https://www.linkedin.com/check/en",
+    "https://uk.linkedin.com/in/jonathan-griffiths-🇬🇧-77671724",
+    "https://www.linkedin.com/company/engineering-contracting-company-llc",
+    "https://in.linkedin.com/company/callifyai",
+    "https://in.linkedin.com/company/meilgroupofficial",
+    "https://jp.linkedin.com/company/三機工業（株）",
+    "https://jp.linkedin.com/company/三建設備工業（株）"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 三芝イーシ工業",
+   "results": [
+    "https://www.facebook.com/haruhiko.hieda/",
+    "https://www.facebook.com/eshizai/",
+    "https://www.facebook.com/61559423774324/posts/122134801856314125/",
+    "https://www.facebook.com/p/有限会社芝三工業所-61559423774324/",
+    "https://www.facebook.com/p/芝工業-株式会社-100054213052654/",
+    "https://www.facebook.com/芝工業-株式会社-329914890401040/",
+    "https://www.facebook.com/mikajiribannkinn/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三芝イーシ工業 note 社長",
+   "results": [
+    "https://www.mishiba-ec.co.jp/profile/",
+    "https://www.mishiba-ec.co.jp/",
+    "https://compalyze.co.jp/company/7120001050752",
+    "https://houjin.jp/c/7120001050752",
+    "https://ja.nc-net.or.jp/company/78300/history/",
+    "https://mishiba.co.jp/company/",
+    "https://mishiba.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三芝イーシ工業 X 投稿",
+   "results": [
+    "https://www.mishiba-ec.co.jp/",
+    "https://www.mishiba-ec.co.jp/column/",
+    "https://www.b-mall.ne.jp/CompanyDetail-EQbqCQbrIQes.html",
+    "https://jp.indeed.com/cmp/三芝イーシ工業株式会社",
+    "https://x.com/naokobai/status/2092753270490222645",
+    "https://mishiba.co.jp/",
+    "https://x.com/chiha_another_/status/2127341115942793239"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式21頁／PDF・画像5件／外部5頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式21頁／PDF・画像5件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式21頁／PDF・画像5件／外部5頁・検索9回）"
+ }
+}

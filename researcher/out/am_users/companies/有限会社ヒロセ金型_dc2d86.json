@@ -1,0 +1,1683 @@
+{
+ "name": "有限会社ヒロセ金型",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T04:36:36.745159+00:00",
+ "official_url": "http://hirose-mold.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "廣瀬 清次",
+    "url": "https://hirose-mold.com/profile",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒505-0055 岐阜県美濃加茂市加茂野町稲辺1469-3",
+    "url": "https://hirose-mold.com/profile",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "5名 従業員紹介",
+    "url": "https://hirose-mold.com/profile",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "熱硬化性CFRP(カーボン)成形試作研究事業 精密金型設計製作事業 精密部品加工事業 生産品目の詳細",
+    "url": "https://hirose-mold.com/profile",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "取引先",
+    "value": "取引先一覧",
+    "url": "https://hirose-mold.com/profile",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "「鋳造製品から鍛造製品へ」ページ作りました",
+    "url": "https://hirose-mold.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRPの軽さと強度などの特性を活かして、航空機やF-1を代表とするレーシングカーなどの航空宇宙および自動車産業、ゴルフクラブ、テニスラケット、釣竿、自転車のフレームなどのスポーツ用品、ノートパソコンの筐体など多様な製品に使われ始めています",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp",
+    "pass": 1
+   },
+   {
+    "quote": "「鋳造製品から鍛造製品へ」ページ作りました",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp",
+    "pass": 1
+   },
+   {
+    "quote": "「鋳造製品から鍛造製品へ」ページ作りました",
+    "url": "https://hirose-mold.com/profile",
+    "pass": 1
+   },
+   {
+    "quote": "真鍮製品を鋳造製品から鍛造製品へ変更することにより様々なメリットが…",
+    "url": "https://hirose-mold.com/profile/technology/products",
+    "pass": 1
+   },
+   {
+    "quote": "「鋳造製品から鍛造製品へ」ページ作りました",
+    "url": "https://hirose-mold.com/profile/technology/products",
+    "pass": 1
+   },
+   {
+    "quote": "「鋳造製品から鍛造製品へ」ページ作りました",
+    "url": "https://hirose-mold.com/profile/technology/products/indexchuck",
+    "pass": 1
+   },
+   {
+    "quote": "「鋳造製品から鍛造製品へ」ページ作りました",
+    "url": "https://hirose-mold.com/profile/technology/products/plunger-tip",
+    "pass": 1
+   },
+   {
+    "quote": "「鋳造製品から鍛造製品へ」ページ作りました",
+    "url": "https://hirose-mold.com/profile/technology/products/ncmcmachining",
+    "pass": 1
+   },
+   {
+    "quote": "「鋳造製品から鍛造製品へ」ページ作りました",
+    "url": "https://hirose-mold.com/profile/technology/products/electric",
+    "pass": 1
+   },
+   {
+    "quote": "「鋳造製品から鍛造製品へ」ページ作りました",
+    "url": "https://hirose-mold.com/profile/technology/products/ncdischarge",
+    "pass": 1
+   },
+   {
+    "quote": "「鋳造製品から鍛造製品へ」ページ作りました",
+    "url": "https://hirose-mold.com/profile/technology/products/forging_die",
+    "pass": 1
+   },
+   {
+    "quote": "「鋳造製品から鍛造製品へ」ページ作りました",
+    "url": "https://hirose-mold.com/profile/technology/products/waterjetcutting",
+    "pass": 1
+   },
+   {
+    "quote": "「鋳造製品から鍛造製品へ」ページ作りました",
+    "url": "https://hirose-mold.com/profile/technology",
+    "pass": 1
+   },
+   {
+    "quote": "「鋳造製品から鍛造製品へ」ページ作りました",
+    "url": "https://hirose-mold.com/profile/cfrp_produce",
+    "pass": 1
+   },
+   {
+    "quote": "「鋳造製品から鍛造製品へ」ページ作りました",
+    "url": "https://hirose-mold.com/profile/staff",
+    "pass": 1
+   },
+   {
+    "quote": "「鋳造製品から鍛造製品へ」ページ作りました",
+    "url": "https://hirose-mold.com/profile/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "夢は信頼される製品づくり、社会に貢献し得る企業づくり",
+    "url": "https://hirose-mold.com/profile/customers",
+    "pass": 1
+   },
+   {
+    "quote": "ドライカーボン製品(モータースポーツ、工芸品、工業品)の企画、開発、製造および販売",
+    "url": "https://hirose-mold.com/profile/customers",
+    "pass": 1
+   },
+   {
+    "quote": "「鋳造製品から鍛造製品へ」ページ作りました",
+    "url": "https://hirose-mold.com/profile/customers",
+    "pass": 1
+   },
+   {
+    "quote": "「鋳造製品から鍛造製品へ」ページ作りました",
+    "url": "https://hirose-mold.com/eu64makino",
+    "pass": 1
+   },
+   {
+    "quote": "「鋳造製品から鍛造製品へ」ページ作りました",
+    "url": "https://hirose-mold.com/gatewaytogifu",
+    "pass": 1
+   },
+   {
+    "quote": "「鋳造製品から鍛造製品へ」ページ作りました",
+    "url": "https://hirose-mold.com/chuzokaratanzouhe",
+    "pass": 1
+   },
+   {
+    "quote": "「鋳造製品から鍛造製品へ」ページ作りました",
+    "url": "https://hirose-mold.com/waterjetkakou",
+    "pass": 1
+   },
+   {
+    "quote": "※切削加工費は切削する部分の周径で計算していますので、加工費は製作枚数、加工製品のサイズに比例します",
+    "url": "https://hirose-mold.com/cfrpmanufacturingcost",
+    "pass": 1
+   },
+   {
+    "quote": "「鋳造製品から鍛造製品へ」ページ作りました",
+    "url": "https://hirose-mold.com/cfrpmanufacturingcost",
+    "pass": 1
+   },
+   {
+    "quote": "「鋳造製品から鍛造製品へ」ページ作りました",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp/cfrpmolded/cfrphybridproduct",
+    "pass": 1
+   },
+   {
+    "quote": "「鋳造製品から鍛造製品へ」ページ作りました",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp/cfrpmolded/img_0733",
+    "pass": 1
+   },
+   {
+    "quote": "「鋳造製品から鍛造製品へ」ページ作りました",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp/cfrpother/cfrpotherplate",
+    "pass": 1
+   },
+   {
+    "quote": "「鋳造製品から鍛造製品へ」ページ作りました",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp/cfrpmanufacturingexample/cfrp-machiningtestcutpiece/test-cut-piece1",
+    "pass": 1
+   },
+   {
+    "quote": "「鋳造製品から鍛造製品へ」ページ作りました",
+    "url": "https://hirose-mold.com/profile/technology/products/ncdischarge/electrode-2",
+    "pass": 1
+   },
+   {
+    "quote": "「鋳造製品から鍛造製品へ」ページ作りました",
+    "url": "https://hirose-mold.com/freshman/img_0334",
+    "pass": 1
+   },
+   {
+    "quote": "「鋳造製品から鍛造製品へ」ページ作りました",
+    "url": "https://hirose-mold.com/newdesignproject",
+    "pass": 1
+   },
+   {
+    "quote": "「鋳造製品から鍛造製品へ」ページ作りました",
+    "url": "https://hirose-mold.com/%E5%B2%90%E9%98%9C%E7%9C%8C%E5%86%85%E4%BC%81%E6%A5%AD%E3%81%AE%E5%84%AA%E3%82%8C%E3%81%9F%E5%95%86%E5%93%81%E3%82%92%E7%B4%B9%E4%BB%8B%E3%81%99%E3%82%8B%E3%82%B5%E3%82%A4%E3%83%88%E3%80%8Cgateway-to",
+    "pass": 1
+   },
+   {
+    "quote": "「鋳造製品から鍛造製品へ」ページ作りました",
+    "url": "https://hirose-mold.com/cfrp-plasticfair",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "熱硬化性CFRPの切削/成形の有限会社ヒロセ金型",
+    "url": "https://hirose-mold.com/",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型",
+    "url": "https://hirose-mold.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP（炭素繊維強化プラスチック）とは？",
+    "url": "https://hirose-mold.com/",
+    "pass": 1
+   },
+   {
+    "quote": "磁性体添加CFRPによる軽量モータコアの開発",
+    "url": "https://hirose-mold.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP切削工具開発・販売・技術指導、CFRP材料・プリプレグ・その他素材に関してお困りの際は",
+    "url": "https://hirose-mold.com/",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP（炭素繊維強化プラスチック）とは？ | 熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP（炭素繊維強化プラスチック）とは？",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp",
+    "pass": 1
+   },
+   {
+    "quote": "磁性体添加CFRPによる軽量モータコアの開発",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP切削工具開発・販売・技術指導、CFRP材料・プリプレグ・その他素材に関してお困りの際は",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP（carbon-fiber-reinforced plastic）は、「炭素繊維強化樹脂」または「炭素繊維強化プラスチック」と言われ、強化材に炭素繊維を用いた繊維強化プラスチック",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp",
+    "pass": 1
+   },
+   {
+    "quote": "CFRPは鉄より軽く、鉄やガラス繊維と比較すると強度・剛性ともに優れている高い強度と軽さを併せ持つ材料のため、航空機器や宇宙開発機器、自動車部品などにまで幅広く使用されるようになった新素材",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp",
+    "pass": 1
+   },
+   {
+    "quote": "CFRPの軽さと強度などの特性を活かして、航空機やF-1を代表とするレーシングカーなどの航空宇宙および自動車産業、ゴルフクラブ、テニスラケット、釣竿、自転車のフレームなどのスポーツ用品、ノートパソコンの筐体など多様な製品に使われ始めています",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP(炭素繊維強化プラスチック）のお値段",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP炭素繊維強化プラスチック）6Kと3K",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp",
+    "pass": 1
+   },
+   {
+    "quote": "カーボン靴べらは、炭素繊維の束…",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 | 熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型",
+    "url": "https://hirose-mold.com/profile",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP(カーボン)成形試作研究事業",
+    "url": "https://hirose-mold.com/profile",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP（炭素繊維強化プラスチック）とは？",
+    "url": "https://hirose-mold.com/profile",
+    "pass": 1
+   },
+   {
+    "quote": "磁性体添加CFRPによる軽量モータコアの開発",
+    "url": "https://hirose-mold.com/profile",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP切削工具開発・販売・技術指導、CFRP材料・プリプレグ・その他素材に関してお困りの際は",
+    "url": "https://hirose-mold.com/profile",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile",
+    "pass": 1
+   },
+   {
+    "quote": "生産品目 | 熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology/products",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型",
+    "url": "https://hirose-mold.com/profile/technology/products",
+    "pass": 1
+   },
+   {
+    "quote": "鉄より強くて軽い新素材CFRP（carbon-fiber-reinforced-plastic 炭素繊維強化プラスチ…",
+    "url": "https://hirose-mold.com/profile/technology/products",
+    "pass": 1
+   },
+   {
+    "quote": "ウォータージェットで加工できる材料は、複合材 CFRP（カーボン繊維複合材），GFRP（ガラエポ）…",
+    "url": "https://hirose-mold.com/profile/technology/products",
+    "pass": 1
+   },
+   {
+    "quote": "内面コーティング、フッ素樹脂コーティング（PFA）も承ります",
+    "url": "https://hirose-mold.com/profile/technology/products",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP（炭素繊維強化プラスチック）とは？",
+    "url": "https://hirose-mold.com/profile/technology/products",
+    "pass": 1
+   },
+   {
+    "quote": "磁性体添加CFRPによる軽量モータコアの開発",
+    "url": "https://hirose-mold.com/profile/technology/products",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP切削工具開発・販売・技術指導、CFRP材料・プリプレグ・その他素材に関してお困りの際は",
+    "url": "https://hirose-mold.com/profile/technology/products",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology/products",
+    "pass": 1
+   },
+   {
+    "quote": "インデックスチャック（フォーカート ） | 熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology/products/indexchuck",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型",
+    "url": "https://hirose-mold.com/profile/technology/products/indexchuck",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP（炭素繊維強化プラスチック）とは？",
+    "url": "https://hirose-mold.com/profile/technology/products/indexchuck",
+    "pass": 1
+   },
+   {
+    "quote": "磁性体添加CFRPによる軽量モータコアの開発",
+    "url": "https://hirose-mold.com/profile/technology/products/indexchuck",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP切削工具開発・販売・技術指導、CFRP材料・プリプレグ・その他素材に関してお困りの際は",
+    "url": "https://hirose-mold.com/profile/technology/products/indexchuck",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology/products/indexchuck",
+    "pass": 1
+   },
+   {
+    "quote": "自社開発！プランジャー・チップ | 熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology/products/plunger-tip",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型",
+    "url": "https://hirose-mold.com/profile/technology/products/plunger-tip",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP（炭素繊維強化プラスチック）とは？",
+    "url": "https://hirose-mold.com/profile/technology/products/plunger-tip",
+    "pass": 1
+   },
+   {
+    "quote": "磁性体添加CFRPによる軽量モータコアの開発",
+    "url": "https://hirose-mold.com/profile/technology/products/plunger-tip",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP切削工具開発・販売・技術指導、CFRP材料・プリプレグ・その他素材に関してお困りの際は",
+    "url": "https://hirose-mold.com/profile/technology/products/plunger-tip",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology/products/plunger-tip",
+    "pass": 1
+   },
+   {
+    "quote": "NC/MC加工 | 熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology/products/ncmcmachining",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型",
+    "url": "https://hirose-mold.com/profile/technology/products/ncmcmachining",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP（炭素繊維強化プラスチック）とは？",
+    "url": "https://hirose-mold.com/profile/technology/products/ncmcmachining",
+    "pass": 1
+   },
+   {
+    "quote": "磁性体添加CFRPによる軽量モータコアの開発",
+    "url": "https://hirose-mold.com/profile/technology/products/ncmcmachining",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP切削工具開発・販売・技術指導、CFRP材料・プリプレグ・その他素材に関してお困りの際は",
+    "url": "https://hirose-mold.com/profile/technology/products/ncmcmachining",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology/products/ncmcmachining",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤/マシニング加工 | 熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology/products/electric",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型",
+    "url": "https://hirose-mold.com/profile/technology/products/electric",
+    "pass": 1
+   },
+   {
+    "quote": "材質 SKD61 ボールエンドミル R1.0 L16",
+    "url": "https://hirose-mold.com/profile/technology/products/electric",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP（炭素繊維強化プラスチック）とは？",
+    "url": "https://hirose-mold.com/profile/technology/products/electric",
+    "pass": 1
+   },
+   {
+    "quote": "磁性体添加CFRPによる軽量モータコアの開発",
+    "url": "https://hirose-mold.com/profile/technology/products/electric",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP切削工具開発・販売・技術指導、CFRP材料・プリプレグ・その他素材に関してお困りの際は",
+    "url": "https://hirose-mold.com/profile/technology/products/electric",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology/products/electric",
+    "pass": 1
+   },
+   {
+    "quote": "放電加工 | 熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology/products/ncdischarge",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "熱硬化性CFRPの切削/成形の有限会社ヒロセ金型",
+    "url": "https://hirose-mold.com/",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型",
+    "url": "https://hirose-mold.com/",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP（炭素繊維強化プラスチック）とは？ | 熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp",
+    "pass": 1
+   },
+   {
+    "quote": "CFRPは鉄より軽く、鉄やガラス繊維と比較すると強度・剛性ともに優れている高い強度と軽さを併せ持つ材料のため、航空機器や宇宙開発機器、自動車部品などにまで幅広く使用されるようになった新素材",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp",
+    "pass": 1
+   },
+   {
+    "quote": "CFRPの軽さと強度などの特性を活かして、航空機やF-1を代表とするレーシングカーなどの航空宇宙および自動車産業、ゴルフクラブ、テニスラケット、釣竿、自転車のフレームなどのスポーツ用品、ノートパソコンの筐体など多様な製品に使われ始めています",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 | 熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型",
+    "url": "https://hirose-mold.com/profile",
+    "pass": 1
+   },
+   {
+    "quote": "岐阜工業高等学校を卒業後、ダイカスト金型メーカーへ就職、19年の間に機械の操作技術、機械等の仕組からメンテナンス、金型の設計・仕上げ・ケガキなどの現場での技術をマスターし、職業訓練指導員免許・機械加工一級技能士を取得、技能検定委員もさせていただきました",
+    "url": "https://hirose-mold.com/profile",
+    "pass": 1
+   },
+   {
+    "quote": "以上の経験を生かした自分流の金型・もの作りを求めて、昭和60年(1985年)に独立、社員と共に更なる技術の向上を目指し現在に至ります",
+    "url": "https://hirose-mold.com/profile",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile",
+    "pass": 1
+   },
+   {
+    "quote": "生産品目 | 熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology/products",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型",
+    "url": "https://hirose-mold.com/profile/technology/products",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト用金型部品や、特殊な材料の中子なども製作しています",
+    "url": "https://hirose-mold.com/profile/technology/products",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology/products",
+    "pass": 1
+   },
+   {
+    "quote": "インデックスチャック（フォーカート ） | 熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology/products/indexchuck",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型",
+    "url": "https://hirose-mold.com/profile/technology/products/indexchuck",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology/products/indexchuck",
+    "pass": 1
+   },
+   {
+    "quote": "自社開発！プランジャー・チップ | 熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology/products/plunger-tip",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型",
+    "url": "https://hirose-mold.com/profile/technology/products/plunger-tip",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology/products/plunger-tip",
+    "pass": 1
+   },
+   {
+    "quote": "NC/MC加工 | 熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology/products/ncmcmachining",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型",
+    "url": "https://hirose-mold.com/profile/technology/products/ncmcmachining",
+    "pass": 1
+   },
+   {
+    "quote": "【動画】 ダイカスト金型ガイドブッシュ逃がし加工",
+    "url": "https://hirose-mold.com/profile/technology/products/ncmcmachining",
+    "pass": 1
+   },
+   {
+    "quote": "【動画】 ダイカスト金型のランナー部の切削加工",
+    "url": "https://hirose-mold.com/profile/technology/products/ncmcmachining",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology/products/ncmcmachining",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤/マシニング加工 | 熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology/products/electric",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型",
+    "url": "https://hirose-mold.com/profile/technology/products/electric",
+    "pass": 1
+   },
+   {
+    "quote": "【動画】ダイカスト金型ガイドブッシュ逃がし加工",
+    "url": "https://hirose-mold.com/profile/technology/products/electric",
+    "pass": 1
+   },
+   {
+    "quote": "【動画】ダイカスト金型のランナー部の切削加工",
+    "url": "https://hirose-mold.com/profile/technology/products/electric",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology/products/electric",
+    "pass": 1
+   },
+   {
+    "quote": "放電加工 | 熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology/products/ncdischarge",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型",
+    "url": "https://hirose-mold.com/profile/technology/products/ncdischarge",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology/products/ncdischarge",
+    "pass": 1
+   },
+   {
+    "quote": "鍛造型製作 | 熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology/products/forging_die",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型",
+    "url": "https://hirose-mold.com/profile/technology/products/forging_die",
+    "pass": 1
+   },
+   {
+    "quote": "そんな時はぜひヒロセ金型にお任せください！",
+    "url": "https://hirose-mold.com/profile/technology/products/forging_die",
+    "pass": 1
+   },
+   {
+    "quote": "3Dスキャンデータから製作した金型",
+    "url": "https://hirose-mold.com/profile/technology/products/forging_die",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のご使用になられている機械仕様に合わせた金型や加工用チャックを製作します",
+    "url": "https://hirose-mold.com/profile/technology/products/forging_die",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology/products/forging_die",
+    "pass": 1
+   },
+   {
+    "quote": "ウォータージェット加工 | 熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology/products/waterjetcutting",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型",
+    "url": "https://hirose-mold.com/profile/technology/products/waterjetcutting",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology/products/waterjetcutting",
+    "pass": 1
+   },
+   {
+    "quote": "Technology | 熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型",
+    "url": "https://hirose-mold.com/profile/technology",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト金型をはじめ、各種鍛造型・中空鍛造型、各種金型用部品、NC・MCフライス加工・NC放電加工を主な業務としております",
+    "url": "https://hirose-mold.com/profile/technology",
+    "pass": 1
+   },
+   {
+    "quote": "「ヒロセ金型に頼めば答えが出てくる！」 このように言って頂けるコンビニエンス企業を目指しております",
+    "url": "https://hirose-mold.com/profile/technology",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト金型・中子・中子ピン製作、 鍛造型（中空鍛造型）・部品製作、 各種金型部品製作、 各種ジグ製作、 NC・MCフライス加工、 NC放電加工・NCワイヤー放電加工、 穴開け加工・平面研削加工、他 NC旋盤、各種研磨、ガンドリル加工、ギヤー加工、 レーザー溶接、表面処理等も承ります",
+    "url": "https://hirose-mold.com/profile/technology",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/technology",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP切削工具開発・販売、CFRP材料・プリプレグ・その他素材に関してお困りの際は | 熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/cfrp_produce",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型",
+    "url": "https://hirose-mold.com/profile/cfrp_produce",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/cfrp_produce",
+    "pass": 1
+   },
+   {
+    "quote": "従業員紹介 | 熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon Industrial Design",
+    "url": "https://hirose-mold.com/profile/staff",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型",
+    "url": "https://hirose-mold.com/profile/staff",
+    "pass": 1
+   },
+   {
+    "quote": "岐阜工業高等学校を卒業後、ダイカスト金型メーカーへ就職、19年の間に機械の操作技術、機械等の仕組からメンテナンス、金型の設計・仕上げ・ケガキなどの現場での技術をマスターし、職業訓練指導員免許・機械加工一級技能士を取得、技能検定委員もさせていただきました",
+    "url": "https://hirose-mold.com/profile/staff",
+    "pass": 1
+   },
+   {
+    "quote": "以上の経験を生かした自分流の金型・もの作りを求めて、昭和60年(1985年)に独立、社員と共に更なる技術の向上を目指し現在に至ります",
+    "url": "https://hirose-mold.com/profile/staff",
+    "pass": 1
+   },
+   {
+    "quote": "多治見工業高校のデザイン科を卒業後、８年間ほど車関係の木型職人を経て２０年程前より現在のヒロセ金型で金型製作、CADCAMでのプログラミング全般をしております",
+    "url": "https://hirose-mold.com/profile/staff",
+    "pass": 1
+   },
+   {
+    "quote": "美術系、工業デザイン系、ビジュアル・デザイン系のノウハウを生かした金型作りを得意としており、切削加工においても創意工夫を駆使する右脳型職人です",
+    "url": "https://hirose-mold.com/profile/staff",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "※電話でのお問い合わせは営業日の9時～17時内にお願いいたします",
+    "url": "https://hirose-mold.com/",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail hirose-hks@lime.ocn.ne.jp",
+    "url": "https://hirose-mold.com/",
+    "pass": 1
+   },
+   {
+    "quote": "※電話でのお問い合わせは営業日の9時～17時内にお願いいたします",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail hirose-hks@lime.ocn.ne.jp",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp",
+    "pass": 1
+   },
+   {
+    "quote": "※お電話でのお問い合わせは営業日の9時～17時の間にお願いいたします",
+    "url": "https://hirose-mold.com/profile",
+    "pass": 1
+   },
+   {
+    "quote": "※電話でのお問い合わせは営業日の9時～17時内にお願いいたします",
+    "url": "https://hirose-mold.com/profile",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail hirose-hks@lime.ocn.ne.jp",
+    "url": "https://hirose-mold.com/profile",
+    "pass": 1
+   },
+   {
+    "quote": "※電話でのお問い合わせは営業日の9時～17時内にお願いいたします",
+    "url": "https://hirose-mold.com/profile/technology/products",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail hirose-hks@lime.ocn.ne.jp",
+    "url": "https://hirose-mold.com/profile/technology/products",
+    "pass": 1
+   },
+   {
+    "quote": "※電話でのお問い合わせは営業日の9時～17時内にお願いいたします",
+    "url": "https://hirose-mold.com/profile/technology/products/indexchuck",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail hirose-hks@lime.ocn.ne.jp",
+    "url": "https://hirose-mold.com/profile/technology/products/indexchuck",
+    "pass": 1
+   },
+   {
+    "quote": "※電話でのお問い合わせは営業日の9時～17時内にお願いいたします",
+    "url": "https://hirose-mold.com/profile/technology/products/plunger-tip",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail hirose-hks@lime.ocn.ne.jp",
+    "url": "https://hirose-mold.com/profile/technology/products/plunger-tip",
+    "pass": 1
+   },
+   {
+    "quote": "※電話でのお問い合わせは営業日の9時～17時内にお願いいたします",
+    "url": "https://hirose-mold.com/profile/technology/products/ncmcmachining",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail hirose-hks@lime.ocn.ne.jp",
+    "url": "https://hirose-mold.com/profile/technology/products/ncmcmachining",
+    "pass": 1
+   },
+   {
+    "quote": "※電話でのお問い合わせは営業日の9時～17時内にお願いいたします",
+    "url": "https://hirose-mold.com/profile/technology/products/electric",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail hirose-hks@lime.ocn.ne.jp",
+    "url": "https://hirose-mold.com/profile/technology/products/electric",
+    "pass": 1
+   },
+   {
+    "quote": "※電話でのお問い合わせは営業日の9時～17時内にお願いいたします",
+    "url": "https://hirose-mold.com/profile/technology/products/ncdischarge",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail hirose-hks@lime.ocn.ne.jp",
+    "url": "https://hirose-mold.com/profile/technology/products/ncdischarge",
+    "pass": 1
+   },
+   {
+    "quote": "※電話でのお問い合わせは営業日の9時～17時内にお願いいたします",
+    "url": "https://hirose-mold.com/profile/technology/products/forging_die",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail hirose-hks@lime.ocn.ne.jp",
+    "url": "https://hirose-mold.com/profile/technology/products/forging_die",
+    "pass": 1
+   },
+   {
+    "quote": "※電話でのお問い合わせは営業日の9時～17時内にお願いいたします",
+    "url": "https://hirose-mold.com/profile/technology/products/waterjetcutting",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail hirose-hks@lime.ocn.ne.jp",
+    "url": "https://hirose-mold.com/profile/technology/products/waterjetcutting",
+    "pass": 1
+   },
+   {
+    "quote": "※電話でのお問い合わせは営業日の9時～17時内にお願いいたします",
+    "url": "https://hirose-mold.com/profile/technology",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail hirose-hks@lime.ocn.ne.jp",
+    "url": "https://hirose-mold.com/profile/technology",
+    "pass": 1
+   },
+   {
+    "quote": "※電話でのお問い合わせは営業日の9時～17時内にお願いいたします",
+    "url": "https://hirose-mold.com/profile/cfrp_produce",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail hirose-hks@lime.ocn.ne.jp",
+    "url": "https://hirose-mold.com/profile/cfrp_produce",
+    "pass": 1
+   },
+   {
+    "quote": "※電話でのお問い合わせは営業日の9時～17時内にお願いいたします",
+    "url": "https://hirose-mold.com/profile/staff",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail hirose-hks@lime.ocn.ne.jp",
+    "url": "https://hirose-mold.com/profile/staff",
+    "pass": 1
+   },
+   {
+    "quote": "※電話でのお問い合わせは営業日の9時～17時内にお願いいたします",
+    "url": "https://hirose-mold.com/profile/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail hirose-hks@lime.ocn.ne.jp",
+    "url": "https://hirose-mold.com/profile/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "※電話でのお問い合わせは営業日の9時～17時内にお願いいたします",
+    "url": "https://hirose-mold.com/profile/customers",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail hirose-hks@lime.ocn.ne.jp",
+    "url": "https://hirose-mold.com/profile/customers",
+    "pass": 1
+   },
+   {
+    "quote": "※電話でのお問い合わせは営業日の9時～17時内にお願いいたします",
+    "url": "https://hirose-mold.com/eu64makino",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail hirose-hks@lime.ocn.ne.jp",
+    "url": "https://hirose-mold.com/eu64makino",
+    "pass": 1
+   },
+   {
+    "quote": "※電話でのお問い合わせは営業日の9時～17時内にお願いいたします",
+    "url": "https://hirose-mold.com/gatewaytogifu",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail hirose-hks@lime.ocn.ne.jp",
+    "url": "https://hirose-mold.com/gatewaytogifu",
+    "pass": 1
+   },
+   {
+    "quote": "※電話でのお問い合わせは営業日の9時～17時内にお願いいたします",
+    "url": "https://hirose-mold.com/chuzokaratanzouhe",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail hirose-hks@lime.ocn.ne.jp",
+    "url": "https://hirose-mold.com/chuzokaratanzouhe",
+    "pass": 1
+   },
+   {
+    "quote": "※電話でのお問い合わせは営業日の9時～17時内にお願いいたします",
+    "url": "https://hirose-mold.com/waterjetkakou",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail hirose-hks@lime.ocn.ne.jp",
+    "url": "https://hirose-mold.com/waterjetkakou",
+    "pass": 1
+   },
+   {
+    "quote": "※電話でのお問い合わせは営業日の9時～17時内にお願いいたします",
+    "url": "https://hirose-mold.com/cfrpmanufacturingcost",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail hirose-hks@lime.ocn.ne.jp",
+    "url": "https://hirose-mold.com/cfrpmanufacturingcost",
+    "pass": 1
+   },
+   {
+    "quote": "※電話でのお問い合わせは営業日の9時～17時内にお願いいたします",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp/cfrpmolded/cfrphybridproduct",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail hirose-hks@lime.ocn.ne.jp",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp/cfrpmolded/cfrphybridproduct",
+    "pass": 1
+   },
+   {
+    "quote": "※電話でのお問い合わせは営業日の9時～17時内にお願いいたします",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp/cfrpmolded/img_0733",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail hirose-hks@lime.ocn.ne.jp",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp/cfrpmolded/img_0733",
+    "pass": 1
+   },
+   {
+    "quote": "※電話でのお問い合わせは営業日の9時～17時内にお願いいたします",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp/cfrpother/cfrpotherplate",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail hirose-hks@lime.ocn.ne.jp",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp/cfrpother/cfrpotherplate",
+    "pass": 1
+   },
+   {
+    "quote": "※電話でのお問い合わせは営業日の9時～17時内にお願いいたします",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp/cfrpmanufacturingexample/cfrp-machiningtestcutpiece/test-cut-piece1",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail hirose-hks@lime.ocn.ne.jp",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp/cfrpmanufacturingexample/cfrp-machiningtestcutpiece/test-cut-piece1",
+    "pass": 1
+   },
+   {
+    "quote": "※電話でのお問い合わせは営業日の9時～17時内にお願いいたします",
+    "url": "https://hirose-mold.com/profile/technology/products/ncdischarge/electrode-2",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail hirose-hks@lime.ocn.ne.jp",
+    "url": "https://hirose-mold.com/profile/technology/products/ncdischarge/electrode-2",
+    "pass": 1
+   },
+   {
+    "quote": "※電話でのお問い合わせは営業日の9時～17時内にお願いいたします",
+    "url": "https://hirose-mold.com/freshman/img_0334",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail hirose-hks@lime.ocn.ne.jp",
+    "url": "https://hirose-mold.com/freshman/img_0334",
+    "pass": 1
+   },
+   {
+    "quote": "※電話でのお問い合わせは営業日の9時～17時内にお願いいたします",
+    "url": "https://hirose-mold.com/newdesignproject",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail hirose-hks@lime.ocn.ne.jp",
+    "url": "https://hirose-mold.com/newdesignproject",
+    "pass": 1
+   },
+   {
+    "quote": "※電話でのお問い合わせは営業日の9時～17時内にお願いいたします",
+    "url": "https://hirose-mold.com/%E5%B2%90%E9%98%9C%E7%9C%8C%E5%86%85%E4%BC%81%E6%A5%AD%E3%81%AE%E5%84%AA%E3%82%8C%E3%81%9F%E5%95%86%E5%93%81%E3%82%92%E7%B4%B9%E4%BB%8B%E3%81%99%E3%82%8B%E3%82%B5%E3%82%A4%E3%83%88%E3%80%8Cgateway-to",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail hirose-hks@lime.ocn.ne.jp",
+    "url": "https://hirose-mold.com/%E5%B2%90%E9%98%9C%E7%9C%8C%E5%86%85%E4%BC%81%E6%A5%AD%E3%81%AE%E5%84%AA%E3%82%8C%E3%81%9F%E5%95%86%E5%93%81%E3%82%92%E7%B4%B9%E4%BB%8B%E3%81%99%E3%82%8B%E3%82%B5%E3%82%A4%E3%83%88%E3%80%8Cgateway-to",
+    "pass": 1
+   },
+   {
+    "quote": "※電話でのお問い合わせは営業日の9時～17時内にお願いいたします",
+    "url": "https://hirose-mold.com/cfrp-plasticfair",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "熱硬化性CFRP(カーボン)成形試作研究事業",
+    "url": "https://hirose-mold.com/profile",
+    "pass": 1
+   },
+   {
+    "quote": "鍛造品の試作・サンプル出しが1日で行えます",
+    "url": "https://hirose-mold.com/profile/technology/products/forging_die",
+    "pass": 1
+   },
+   {
+    "quote": "【CFRP試作】熱硬化性CFRPハイブリット成形した顔型",
+    "url": "https://hirose-mold.com/eu64makino",
+    "pass": 1
+   },
+   {
+    "quote": "【CFRP試作】熱硬化性CFRPハイブリット成形した顔型",
+    "url": "https://hirose-mold.com/cfrpmanufacturingcost",
+    "pass": 1
+   },
+   {
+    "quote": "【CFRP】0.3ｍｍCFRPシート試作",
+    "url": "https://hirose-mold.com/cfrpmanufacturingcost",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性CFRPのクロスとSMC材を使用したハイブリット成形の試作",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp/cfrpmolded/cfrphybridproduct",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性樹脂を使ってCFRPのプレート試作",
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp/cfrpother/cfrpotherplate",
+    "pass": 1
+   },
+   {
+    "quote": "【CFRP試作】熱硬化性CFRPハイブリット成形した顔型",
+    "url": "https://hirose-mold.com/newdesignproject",
+    "pass": 1
+   },
+   {
+    "quote": "【CFRP】0.3ｍｍCFRPシート試作",
+    "url": "https://hirose-mold.com/%E5%B2%90%E9%98%9C%E7%9C%8C%E5%86%85%E4%BC%81%E6%A5%AD%E3%81%AE%E5%84%AA%E3%82%8C%E3%81%9F%E5%95%86%E5%93%81%E3%82%92%E7%B4%B9%E4%BB%8B%E3%81%99%E3%82%8B%E3%82%B5%E3%82%A4%E3%83%88%E3%80%8Cgateway-to",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "三次元CAM DELCAM Power Mill 5.5",
+    "url": "https://hirose-mold.com/profile",
+    "pass": 1
+   },
+   {
+    "quote": "二次元CAD・CAM TACTX WinMAX V3 x２台",
+    "url": "https://hirose-mold.com/profile",
+    "pass": 1
+   },
+   {
+    "quote": "多治見工業高校のデザイン科を卒業後、８年間ほど車関係の木型職人を経て２０年程前より現在のヒロセ金型で金型製作、CADCAMでのプログラミング全般をしております",
+    "url": "https://hirose-mold.com/profile/staff",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社CHAMPION CORPORATION",
+    "url": "https://hirose-mold.com/profile/customers",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "熱硬化性CFRPの切削/成形の有限会社ヒロセ金型 — 熱硬化性CFRPの切削、金型によるSMC成形を得意とする金型製作メーカーです。CFRP部品の製作や成形、ウォータージェット加工、各種金型部品、鍛造型、ダイカスト用金型も承っております。",
+    "url": "https://hirose-mold.com/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 熱硬化性CFRP切削/成形/開発の有限会社ヒロセ金型 Carbon ...熱硬化性CFRPの切削/成形の有限会社ヒロセ金型事業内容｜株式会社ヒロセ精工会社概要 – HIROSE Electric Corporate会社概要 - ヒロセ株式会社(有)ヒロセ金型 (@hirosemold) / Xヒロセ株式会社 — Apr 22, 2022 · 岐阜工業高等学校を卒業後、ダイカスト金型メーカーへ就職、19年の間に機械の操作技術、機械等の仕組からメンテナンス、金型の設計・仕上げ・ケガキなどの現場での技術をマスターし、職業訓練指導員免許・機械加工一級技能士を取得、技能検定委員も ... 熱硬化性CFRPの切削、金型によるSMC成形を得意とする金型製作メーカーです。CFRP部品の製作や成形、ウォータージェット加工、各種金型部品、鍛造型、ダイカスト用金型も承っております。 事業内容 4つ",
+    "url": "https://hirose-mold.com/profile",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 – HIROSE Electric Corporate会社概要 - ヒロセ株式会社(有)ヒロセ金型 (@hirosemold) / Xヒロセ株式会社 — ホーム 企業情報 会社概要 会社概要 会社案内 ヒロセ（PDF：8.35MB） Adobe Readerのダウンロード PDFファイルをご覧いただくには、Adobe Reader（無償）が必要となります。 お持ちでない場合は、お使いのパソコンの機種・スペックに合わせたプラグインをダウンロード、インストールしてください。 満足と頼られるモノ作りを忘れない企業、 モノ作りを永遠のテーマと考える企業、 それが私達、「ヒロセ金型」です。 私達はそのテーマを動力に、これからも躍動します。 そして、皆様に「全力」で応えていきます。 6 days ago · 1938年に創業したヒロセ。 長きに渡り培った経験や実績をもとに、 次世代にむけた新",
+    "url": "https://www.hirose.com/corporate/ja/about/corporate_data/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - ヒロセ株式会社(有)ヒロセ金型 (@hirosemold) / Xヒロセ株式会社 — 会社案内 ヒロセ（PDF：8.35MB） Adobe Readerのダウンロード PDFファイルをご覧いただくには、Adobe Reader（無償）が必要となります。 お持ちでない場合は、お使いのパソコンの機種・スペックに合わせたプラグインをダウンロード、インストールしてください。 満足と頼られるモノ作りを忘れない企業、 モノ作りを永遠のテーマと考える企業、 それが私達、「ヒロセ金型」です。 私達はそのテーマを動力に、これからも躍動します。 そして、皆様に「全力」で応えていきます。 6 days ago · 1938年に創業したヒロセ。 長きに渡り培った経験や実績をもとに、 次世代にむけた新たな挑戦と未来創造を目指しています。 経営理念と行動規準 ヒロセの歴史 DX HIROSE いつもご愛",
+    "url": "https://www.hirose-net.com/company/profile.html",
+    "pass": 3
+   },
+   {
+    "quote": "(有)ヒロセ金型 (@hirosemold) / X — 満足と頼られるモノ作りを忘れない企業、 モノ作りを永遠のテーマと考える企業、 それが私達、「ヒロセ金型」です。 私達はそのテーマを動力に、これからも躍動します。 そして、皆様に「全力」で応えていきます。",
+    "url": "https://x.com/hirosemold",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "(有)ヒロセ金型 (@hirosemold) / X 日刊工業新聞発行の「型技術6月号」の【特集：部品軽量化のための金型・成形技術と材料技術】の事例の一つとして、「磁性体添加CFRPによる軽量モーターコアの開発」という記事を書かせていただきました。 ... fb.me/8uSWo8VEr",
+    "url": "https://x.com/hirosemold",
+    "pass": 3
+   },
+   {
+    "quote": "(有)ヒロセ金型 (@hirosemold) / X 満足と頼られるモノ作りを忘れない企業、 モノ作りを永遠のテーマと考える企業、 それが私達、「ヒロセ金型」です。 私達はそのテーマを動力に、これからも躍動します。 そして、皆様に「全力」で応えていきます。",
+    "url": "https://x.com/hirosemold",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ヒロセ金型 | Minokamo-shi Gifu - Facebookヒロセ金型ヒロセ金型ヒロセ金型ヒロセ金型 - 「真鍮製品を鋳造製品から鍛造製品へ」ページ作りました...ヒロセ金型ヒロセ金型 Apr 6, 2020 · 平成29年6月 日刊工業新聞発行の「型技術6月号」【特集：部品軽 量化のための金型・成形技術と材料技術】の事例の一 つとして、「磁性体添加CFRPによる軽量モーターコ アの開発」という記事を書かせていただきました。 Apr 6, 2020 · Recent posts ヒロセ金型 Aug 5, 2019 プラスチックス 2019年8月号に特設記事「熱硬化性CFRPによる形状成 形」が掲載されました。 8月10日発売です。 記事は以下のような内容です。 ご興味のある方はぜひお読みください。 Apr 4, 2013 · ヒロセ金型 May 27, 2019 ウォータージェ",
+    "url": "https://www.facebook.com/hkstec/",
+    "pass": 3
+   },
+   {
+    "quote": "ヒロセ金型 Apr 6, 2020 · Recent posts ヒロセ金型 Aug 5, 2019 プラスチックス 2019年8月号に特設記事「熱硬化性CFRPによる形状成 形」が掲載されました。 8月10日発売です。 記事は以下のような内容です。 ご興味のある方はぜひお読みください。",
+    "url": "https://www.facebook.com/hkstec/posts/真鍮製品を鋳造製品から鍛造製品へページ作りました/2660718444054549/",
+    "pass": 3
+   },
+   {
+    "quote": "ヒロセ金型 Apr 4, 2013 · ヒロセ金型 May 27, 2019 ウォータージェット加工承ります！ 詳しくは↓参照ください。 お問い合せお待ちしております。 HIROSE-MOLD.COM hirose-mold.com Akihiro Kuwata and 7 others 8",
+    "url": "https://www.facebook.com/hkstec/posts/新規ホームページ開設しました旧hpも閉鎖はいたしませんhttphks-hirosejimdocom/493373164057296/",
+    "pass": 3
+   },
+   {
+    "quote": "ヒロセ金型 ヒロセ金型ではこのような部品加工もしております。 CFRP製の義足パーツ、膝下部の切削加工です。 加工はCFRP部分ですが、精度が要求されるため、 専用工具を設計、製作しての加工となります。",
+    "url": "https://www.facebook.com/hkstec/posts/1258060844320323/",
+    "pass": 3
+   },
+   {
+    "quote": "ヒロセ金型 | Minokamo-shi Gifu - Facebook Apr 6, 2020 · 日刊工業新聞発行の「型技術6月号」の【特集：部品 軽量化のための金型・成形技術と材料技術】の事例の 一つとして、「磁性体添加CFRPによる軽量モーター コアの開発」という記事を書かせていただきました。 ご興味のある方はぜひ読んでみてください。",
+    "url": "https://www.facebook.com/hkstec/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://hirose-mold.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirose-mold.com/profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirose-mold.com/profile/technology/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirose-mold.com/profile/technology/products/indexchuck",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirose-mold.com/profile/technology/products/plunger-tip",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirose-mold.com/profile/technology/products/ncmcmachining",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirose-mold.com/profile/technology/products/electric",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirose-mold.com/profile/technology/products/ncdischarge",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirose-mold.com/profile/technology/products/forging_die",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirose-mold.com/profile/technology/products/waterjetcutting",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirose-mold.com/profile/technology",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirose-mold.com/profile/cfrp_produce",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirose-mold.com/profile/staff",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirose-mold.com/profile/recruit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirose-mold.com/profile/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirose-mold.com/eu64makino",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirose-mold.com/gatewaytogifu",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirose-mold.com/chuzokaratanzouhe",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirose-mold.com/waterjetkakou",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirose-mold.com/cfrpmanufacturingcost",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp/cfrpmolded/cfrphybridproduct",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp/cfrpmolded/img_0733",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp/cfrpother/cfrpotherplate",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirose-mold.com/profile/technology/products/aboutcfrp/cfrpmanufacturingexample/cfrp-machiningtestcutpiece/test-cut-piece1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirose-mold.com/profile/technology/products/ncdischarge/electrode-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirose-mold.com/freshman/img_0334",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirose-mold.com/newdesignproject",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirose-mold.com/%E5%B2%90%E9%98%9C%E7%9C%8C%E5%86%85%E4%BC%81%E6%A5%AD%E3%81%AE%E5%84%AA%E3%82%8C%E3%81%9F%E5%95%86%E5%93%81%E3%82%92%E7%B4%B9%E4%BB%8B%E3%81%99%E3%82%8B%E3%82%B5%E3%82%A4%E3%83%88%E3%80%8Cgateway-to",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirose-mold.com/cfrp-plasticfair",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://hirose-mold.com/wp/wp-content/uploads/gateway-to-gifu-234x60_2.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://hirose-mold.com/wp/wp-content/uploads/about_products.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://hirose-mold.com/wp/wp-content/uploads/about_cfrpproducts.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://hirose-mold.com/wp/wp-content/uploads/daicast1-193x300.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://hirose-mold.com/wp/wp-content/uploads/2014/04/gateway-to-gifu-products-150x150.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://hirose-mold.com/wp/wp-content/uploads/2014/04/gateway-to-gifu-products.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://newji.ai/procurement-purchasing/how-to-create-small-batch-mold-prototypes-and-examples/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.protech-japan.jp/products/resin/small-lot-resin.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hiroseseiko.co.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirose.com/corporate/ja/about/corporate_data/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hirose-net.com/maintenance.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hirose-kogyo.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hirosemold",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hkstec/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hkstec/posts/真鍮製品を鋳造製品から鍛造製品へページ作りました/2660718444054549/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hkstec/posts/新規ホームページ開設しました旧hpも閉鎖はいたしませんhttphks-hirosejimdocom/493373164057296/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hkstec/posts/1258060844320323/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hirosemold",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hirosemold",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hkstec/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ヒロセ金型 取扱製品 試作 小ロット",
+   "results": [
+    "https://newji.ai/procurement-purchasing/how-to-create-small-batch-mold-prototypes-and-examples/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.protech-japan.jp/products/resin/small-lot-resin.html",
+    "https://www.protech-japan.jp/",
+    "https://hirose-mold.com/",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://www.hiro-tech.co.jp/test_metal_mold.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ヒロセ金型 会社概要 事業内容",
+   "results": [
+    "https://hirose-mold.com/profile",
+    "https://www.hiroseseiko.co.jp/business/",
+    "https://www.hirose.com/corporate/ja/about/corporate_data/",
+    "https://www.hirose-net.com/company/profile.html",
+    "https://x.com/hirosemold",
+    "https://hirose-mold.com/",
+    "https://www.hirose-net.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ヒロセ金型 お問い合わせ メール",
+   "results": [
+    "https://hirose-mold.com/profile/inquiry",
+    "https://www.hirose-net.com/inquiry/index",
+    "https://hirose-kogyo.com/contact",
+    "https://www.hirosecld.co.jp/contact/",
+    "https://hirosekougyou.co.jp/inquiry/",
+    "https://www.hirose-grp.com/inquiry/",
+    "http://www.hirose-giken.co.jp/tomail.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ヒロセ金型",
+   "results": [
+    "https://note.com/hirosetakao",
+    "https://note.com/hirose_museum/n/n8b67915714f4",
+    "https://note.com/canterista/n/neec9908ab9ac?hl=en",
+    "https://note.com/hirose_museum/n/n17968fec89ef",
+    "https://note.com/hirose_museum/n/nf924f24c41fa",
+    "https://note.com/norit_hiros/n/n5f733c281ab7",
+    "https://note.com/hirose_museum/n/nf253dd5a666d"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ヒロセ金型",
+   "results": [
+    "https://x.com/hirosemold",
+    "https://x.com/hirosegrp",
+    "https://x.com/hi_ro_se__",
+    "https://x.com/HiroProMedia",
+    "https://x.com/hakase_death",
+    "https://x.com/hiroseyuki113",
+    "https://x.com/hirosecake"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ヒロセ金型",
+   "results": [
+    "https://in.linkedin.com/company/hirose-electric-co-ltd",
+    "https://kr.linkedin.com/in/kyungbae-park-b4697a229",
+    "https://za.linkedin.com/in/nadine-meintjes-467047160",
+    "https://www.linkedin.com/in/david-hermance-98b6a0a1",
+    "https://jp.linkedin.com/pulse/精密タイヤ金型日本企業と海外勢の比較-auto-gami-zpauf",
+    "https://jp.linkedin.com/in/由紀江-廣瀬-831214385",
+    "https://www.linkedin.com/posts/hirose-electric-co-ltd_hiroseelectric-connectors-activity-7376908085639970816-C7K_"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ヒロセ金型",
+   "results": [
+    "https://www.facebook.com/hkstec/",
+    "https://www.facebook.com/hkstec/posts/真鍮製品を鋳造製品から鍛造製品へページ作りました/2660718444054549/",
+    "https://www.facebook.com/hkstec/posts/新規ホームページ開設しました旧hpも閉鎖はいたしませんhttphks-hirosejimdocom/493373164057296/",
+    "https://www.facebook.com/hkstec/posts/1258060844320323/",
+    "https://www.facebook.com/hkstec/posts/2660718444054549/",
+    "https://www.facebook.com/hkstec/posts/ウォータージェット加工承ります詳しくは参照くださいお問い合せお待ちしております/2054516928008040/",
+    "https://www.facebook.com/hkstec/posts/308097395983344/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ヒロセ金型 note 社長",
+   "results": [
+    "https://hirose-mold.com/profile",
+    "https://x.com/hirosemold",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://review-dark.com/theme_detail?theme_id=732531",
+    "https://hirose-mold.com/",
+    "https://hirose-kogyo.com/",
+    "https://www.hirose.com/corporate/ja/about/message/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ヒロセ金型 X 投稿",
+   "results": [
+    "https://x.com/hirosemold",
+    "https://hirose-mold.com/",
+    "https://www.youtube.com/@hks2621/videos",
+    "https://www.facebook.com/hkstec/",
+    "https://x.com/_h1r0se",
+    "https://x.com/HiroProMedia",
+    "https://x.com/ReRyunryun/status/2127206439525785696"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像6件／外部15頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式30頁／PDF・画像6件／外部15頁・検索9回）"
+ }
+}

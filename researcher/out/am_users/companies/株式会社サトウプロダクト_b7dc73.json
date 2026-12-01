@@ -1,0 +1,696 @@
+{
+ "name": "株式会社サトウプロダクト",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T05:10:24.074247+00:00",
+ "official_url": "http://www.satopro.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　佐藤 広猛",
+    "url": "https://satopro.co.jp/company_profile/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒547-0001　大阪市平野区加美北3-8-37",
+    "url": "https://satopro.co.jp/company_profile/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "精密プレス・ロボット溶接・レーザー加工・ブレーキプレス・金型試作製作・治具製作・板金試作・機械加工品",
+    "url": "https://satopro.co.jp/company_profile/",
+    "pass": 1
+   },
+   {
+    "label": "事業規模",
+    "value": "【資本金】2,300万円 【年商】56億円（2026年3月期） 【従業員数】269名（グループ全体：2026年1月31日時点）",
+    "url": "https://satopro.co.jp/company_profile/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "株式会社クボタ（堺製造所・枚方製造所・筑波工場・宇都宮工場・臨海工場） 日立建機株式会社、富士フイルム株式会社、他",
+    "url": "https://satopro.co.jp/company_profile/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "関連会社",
+    "value": "株式会社ピーエム技研 〒675-1311　兵庫県小野市万勝寺町318-3 TEL：0794-64-5133　FAX:0794-64-5138 URL：https://pm-giken.jp/ 有限会社小緑製作所 〒529-1663 滋賀県蒲生郡日野町大字北脇1-253 TEL：0748-53-2715　FAX:0748-53-2713 URL：http://www.komidori.co.jp/ SGステンレス工業株式会社 〒675-1203 兵庫県加古川市八幡町下村1244 TEL：079-438-5771　FAX:079-438-5877 URL：https://www.sgst.co.jp/",
+    "url": "https://satopro.co.jp/company_profile/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "特殊素材の開発や試作のサポートを行っています",
+    "url": "https://satopro.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "精密プレス・ロボット溶接・レーザー加工・ブレーキプレス・金型試作製作・治具製作・板金試作・機械加工品",
+    "url": "https://satopro.co.jp/company_profile/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "精密プレス・ロボット溶接・レーザー加工・ブレーキプレス・金型試作製作・治具製作・板金試作・機械加工品",
+    "url": "https://satopro.co.jp/company_profile/",
+    "pass": 1
+   },
+   {
+    "quote": "新型溶接ロボット２台導入 ISO9001認証取得 新倉庫設立",
+    "url": "https://satopro.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "新ロボット工場完成（新型ロボット3台増台）",
+    "url": "https://satopro.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "本社工場第14工場新設（新型ロボット溶接機2台導入）",
+    "url": "https://satopro.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "新型溶接ロボット2台増設（本社工場第14工場）",
+    "url": "https://satopro.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "新型溶接ロボット6台増設（本社工場第4工場）",
+    "url": "https://satopro.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "新型溶接ロボット3台増設（本社工場第3工場）",
+    "url": "https://satopro.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作のため守谷工場新設（茨城県守谷市）マシニングセンタ1台増設",
+    "url": "https://satopro.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製造部門設置（本社工場第10工場）",
+    "url": "https://satopro.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "対となった金型の間に素材を挟み、大きな圧力を加え、素材を金型通りに成型します",
+    "url": "https://satopro.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品をはじめ、医療器具や調理器具など",
+    "url": "https://satopro.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "形状により、特殊な金型を使用するなど高い技術が必要です",
+    "url": "https://satopro.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "金型を使用せず、穴あけ、切断、溶接が行えます",
+    "url": "https://satopro.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車、建築、造船、航空機など",
+    "url": "https://satopro.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "田原本工場、つくばみらい工場、堺物流センターは自動車通勤可",
+    "url": "https://satopro.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "レーザー光線を使用し、金属だけでなく、ガラス製品やプラスチック製品、木材などにも加工できます",
+    "url": "https://satopro.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "金属製品、ガラス製品、木材、 プラスチック製品など多種多様",
+    "url": "https://satopro.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ：H1500 x W950 x D500",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E4%B8%80%E4%BE%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ：D280xW800xH450",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E4%B8%80%E4%BE%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ：D510xW650xH390",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E4%B8%80%E4%BE%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ D120xW220xH30",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E4%B8%80%E4%BE%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ D470xW470xH190",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E4%B8%80%E4%BE%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ：D380xW840xH480",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E4%B8%80%E4%BE%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ ：D320xW340xH140",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E4%B8%80%E4%BE%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ： D500xW570xH400",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E4%B8%80%E4%BE%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ： D880xW680xH600",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E4%B8%80%E4%BE%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ ：D240xW370xH300",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E4%B8%80%E4%BE%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ ：D140xW150xH75",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E4%B8%80%E4%BE%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ：D980×W80×H120",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A1/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ：D450×W210×H100",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A1/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ：D232×W91×H40",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A1/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ D580xW770xH80",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A1/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ D260xW490xH200",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A1/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ：D300xW500xH60",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A1/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ：D500xW700xH250",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A1/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ：D180xW180xH40",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A1/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ：D60xW60xH25",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A1/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ：D170xW270xH80",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A1/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ：φ49～88",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A1/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ：D1255×W445×H1470",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A2/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ：D780×W780×H519.5",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A2/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ：D800XW650",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A2/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ：D2144XW902XH2326",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A2/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ：D650×W500×H450",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A2/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ：D1300×W100×H600",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A2/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ：D1600XW1250XH1500",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A2/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ：D250XW165XH260",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A2/",
+    "pass": 1
+   },
+   {
+    "quote": "デスクワーク中心！自社製品のモノづくりを、オフィス業務で支える仕事",
+    "url": "https://satopro.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質(使用板厚)：SS(角パイプ □80Xt3.2） STKM(丸パイプ φ80）",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A1/",
+    "pass": 1
+   },
+   {
+    "quote": "材質(使用板厚)：SM490(ｔ19）",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A1/",
+    "pass": 1
+   },
+   {
+    "quote": "材質(使用板厚)：SS400",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A1/",
+    "pass": 1
+   },
+   {
+    "quote": "材質(使用板厚)：SS400(t6.0) SUS304(t2.0～6.0)",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A2/",
+    "pass": 1
+   },
+   {
+    "quote": "材質(使用板厚)：SS400(t6.0～t9.0) SUS304(t2.0)",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A2/",
+    "pass": 1
+   },
+   {
+    "quote": "材質(使用板厚)：SS400(t6.0)",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A2/",
+    "pass": 1
+   },
+   {
+    "quote": "材質(使用板厚)：SUS304(t2.0 t4.0))",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A2/",
+    "pass": 1
+   },
+   {
+    "quote": "材質(使用板厚)：SUS304(ヘアライン角パイプ）",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A2/",
+    "pass": 1
+   },
+   {
+    "quote": "材質(使用板厚)：SS400",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A2/",
+    "pass": 1
+   },
+   {
+    "quote": "材質(使用板厚)：SPHC(ｔ2.3)",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A2/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SM490",
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A2/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "履歴書・職務経歴書をメールまたは郵送でお送りください",
+    "url": "https://satopro.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "＜メール＞ recruit@satopro.co.jp",
+    "url": "https://satopro.co.jp/recruit/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://satopro.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://satopro.co.jp/company_profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://satopro.co.jp/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://satopro.co.jp/branch/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://satopro.co.jp/technology/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E4%B8%80%E4%BE%8B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://satopro.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E4%B8%80%E4%BE%8B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://satopro.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E2%85%A2/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://satopro.co.jp/wordpress/wp-content/uploads/2023/05/01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://satopro.co.jp/wordpress/wp-content/uploads/2023/05/02.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://satopro.co.jp/wordpress/wp-content/uploads/2023/05/03.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://support.google.com/youtubetv/answer/7249670?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.google.com/youtube/answer/7640706?hl=id&co=GENIE.Platform=Desktop",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.google.com/youtubetv/answer/7251139?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://omegaquant.com/how-to-tell-if-fish-oil-capsules-are-rancid/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mavanutrition.com/blog/how-to-identify-and-avoid-rancid-fish-oil-freshness-signs-and-storage-tips",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://omega3innovations.com/blog/is-your-fish-oil-rancid/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizz.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizz.com/about-vizz",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.drugs.com/vizz.html",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "サトウプロダクト 取扱製品 試作 小ロット",
+   "results": [
+    "https://support.google.com/youtubetv/answer/7249670?hl=en",
+    "https://support.google.com/youtube/answer/7640706?hl=id&co=GENIE.Platform=Desktop",
+    "https://support.google.com/youtubetv/answer/7251139?hl=en",
+    "https://support.google.com/youtube/answer/7298539?hl=en",
+    "https://support.google.com/YOUTUBETV/GETHELP",
+    "https://support.google.com/youtubetv/answer/7129667?hl=en&co=GENIE.Platform=Desktop",
+    "https://support.google.com/youtubetv/answer/15137773?hl=en",
+    "https://support.google.com/youtubetv/thread/429032394/new-on-youtube-tv-build-your-own-custom-multiview?hl=en",
+    "https://support.google.com/youtubetv/thread/371047591/why-youtube-tv-does-not-include-youtube-premium?hl=en",
+    "https://support.google.com/youtubetv/answer/18222202?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "サトウプロダクト 会社概要 事業内容",
+   "results": [
+    "https://omegaquant.com/how-to-tell-if-fish-oil-capsules-are-rancid/",
+    "https://mavanutrition.com/blog/how-to-identify-and-avoid-rancid-fish-oil-freshness-signs-and-storage-tips",
+    "https://omega3innovations.com/blog/is-your-fish-oil-rancid/",
+    "https://my.clevelandclinic.org/health/diseases/22356-trimethylaminuria-fish-odor-syndrome",
+    "https://biologyinsights.com/why-do-my-vitamins-smell-like-fish/",
+    "https://naturalforce.com/blogs/nutrition/rancid-fish-oil",
+    "https://www.healthline.com/health/urine-smells-like-fish",
+    "https://amysapola.com/2019/03/10/omega-3s-part-2-does-your-supplement-smell-fishy/",
+    "https://www.consumerlab.com/answers/how-can-i-tell-if-my-fish-oil-supplement-is-rancid-oxidized-or-spoiled-and-if-it-is-spoiled-is-it-still-safe-to-take/rancid-oxidized-fish-oil/",
+    "https://www.verywellhealth.com/fish-oil-side-effects-11945285"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "サトウプロダクト お問い合わせ メール",
+   "results": [
+    "https://www.vizz.com/",
+    "https://www.vizz.com/about-vizz",
+    "https://www.drugs.com/vizz.html",
+    "https://www.webmd.com/drugs/vizz-aceclidine",
+    "https://millennialhawk.com/vizz-eye-drops-review/",
+    "https://vizz.fm/",
+    "https://www.goodrx.com/vizz/what-is",
+    "https://www.getvizz.com/",
+    "https://www.everydayhealth.com/eye-vision-health/new-fda-approved-eye-drops-could-replace-reading-glasses/",
+    "https://www.webmd.com/drugs/updates/vizz-new-daily-eye-drop-to-improve-age-related-blurry-near-vision"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com サトウプロダクト",
+   "results": [
+    "https://weather.com/",
+    "https://www.weather.gov/wrn/hourly-weather-graph",
+    "https://myweathertoday.com/hourly/",
+    "https://www.accuweather.com/en/search-locations?query=＿",
+    "https://www.accuweather.com/",
+    "https://www.ncei.noaa.gov/maps/hourly/",
+    "https://localweather.is/",
+    "https://weatherarchive.app/",
+    "https://www.nearweather.com/",
+    "https://www.accuweather.com/en/{countryid}/national/current-weather-maps"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "site:x.com サトウプロダクト",
+   "results": [
+    "https://wordpress.com/support/wordpress-editor/add-content-blocks/",
+    "https://developer.wordpress.org/block-editor/",
+    "https://thrivethemes.com/docs/how-to-use-the-block-element-in-thrive-architect/",
+    "https://thrivethemes.com/block-templates/",
+    "https://www.youtube.com/watch?v=Mw9N1cITgcM",
+    "https://wordpress.org/documentation/article/adding-a-new-block/",
+    "https://www.youtube.com/watch?v=G6wdUOZjL9k",
+    "https://www.facebook.com/ThriveThemes/posts/blocks-how-do-you-add-them-delete-them-or-even-just-rearrange-them-how-do-you-na/610182187984799/",
+    "https://wordpress.org/documentation/article/work-with-blocks/",
+    "https://winningwp.com/thrive-themes-architect-review/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com サトウプロダクト",
+   "results": [
+    "https://techcommunity.microsoft.com/category/microsoft365/discussions/word",
+    "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "https://techcommunity.microsoft.com/category/windows/discussions/windowsinsiderprogram",
+    "https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-12-64-bit-download/4023313",
+    "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128",
+    "https://support.microsoft.com/en-us/forms/sign-in-to-microsoft-forms",
+    "https://support.microsoft.com/en-gb/contactus",
+    "https://www.microsoft.com/en-us/",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "site:facebook.com サトウプロダクト",
+   "results": [
+    "https://en.wikipedia.org/wiki/ChatGPT",
+    "https://learn.chatgpt.com/docs/web",
+    "https://chatgpt.com/",
+    "https://openai.com/index/chatgpt/",
+    "https://chatgpt.com/auth/login_with",
+    "https://openai.com/",
+    "https://apps.microsoft.com/detail/9nt1r1c2hh7j?hl=en-US&gl=US",
+    "https://platform.openai.com/onboarding?app=chat",
+    "https://learn.chatgpt.com/docs",
+    "https://chatgpt.com/plans/free/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 24
+  },
+  {
+   "query": "サトウプロダクト note 社長",
+   "results": [
+    "https://400element.rentcafe.com/resident/400-element/login",
+    "https://www.rentcafe.com/residentservices/apartmentsforrent/userloginportal.aspx",
+    "https://www.rentcafe.com/",
+    "https://skylerridge.rentcafe.com/resident/skyler-ridge-llc/login",
+    "https://santiagoapartmenthomes.rentcafe.com/applicant/santiago-0/login",
+    "https://jmwproperties.rentcafe.com/resident/alder-crossing-apartments/login",
+    "https://cdngeneral.rentcafe.com/dmslivecafe/3/62511/Master_RENTCafe_Resident_Portal.pdf"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サトウプロダクト X 投稿",
+   "results": [
+    "https://www.espn.com/nfl/game/_/gameId/401873018/buccaneers-panthers",
+    "https://www.foxsports.com/nfl/week-7-tampa-bay-buccaneers-vs-carolina-panthers-oct-25-2026-game-boxscore-11242",
+    "https://www.espn.com/nfl/boxscore/_/gameId/401873018",
+    "https://m.youtube.com/watch?v=KHLfLsKZlRg",
+    "https://www.usatoday.com/story/sports/nfl/2026/11/30/buccaneers-panthers-score-updates-highlights-monday-night-football--live/93005919007/",
+    "https://www.nfl.com/games/buccaneers-at-panthers-2026-reg-7",
+    "https://www.panthers.com/gameday/2026/week7",
+    "https://www.buccaneers.com/news/bucs-vs-panthers-game-blog-week-7-2026",
+    "https://www.foxsports.com/nfl/week-12-carolina-panthers-vs-tampa-bay-buccaneers-nov-30-2026-game-boxscore-11296",
+    "https://www.pro-football-reference.com/boxscores/202610250car.htm"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式12頁／PDF・画像3件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式12頁／PDF・画像3件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式12頁／PDF・画像3件／外部9頁・検索9回）"
+ }
+}

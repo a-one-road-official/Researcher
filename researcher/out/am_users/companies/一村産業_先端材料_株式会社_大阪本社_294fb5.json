@@ -1,0 +1,931 @@
+{
+ "name": "一村産業（先端材料）株式会社 大阪本社",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T05:19:13.486355+00:00",
+ "official_url": "http://www.ichimura.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "22,360百万円（2026年(令和 8年)3月期）",
+    "url": "https://www.ichimura.co.jp/aboutus/index.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "154名（2026年4月1日現在）",
+    "url": "https://www.ichimura.co.jp/aboutus/index.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "適格請求書発行事業者登録番号",
+    "value": "T9-2200-0100-1181",
+    "url": "https://www.ichimura.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "紡績糸の製造・販売",
+    "url": "https://www.ichimura.co.jp/aboutus/abo_004.html",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "合繊織物の製造・販売",
+    "url": "https://www.ichimura.co.jp/aboutus/abo_004.html",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "樹脂製品の成形加工・販売",
+    "url": "https://www.ichimura.co.jp/aboutus/abo_004.html",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "中国での織物製造・販売",
+    "url": "https://www.ichimura.co.jp/aboutus/abo_004.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役社長",
+    "value": "大嶋　秀樹",
+    "url": "https://www.ichimura.co.jp/aboutus/index.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "大阪本社(ライセンス番号",
+    "value": "153753-GRS)と一村上海貿易有限公司(認証番号：CU1031235)にてGRS認証取得",
+    "url": "https://www.ichimura.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒530-6118 大阪市北区中之島3丁目3番23号 (中之島ダイビル18階)",
+    "url": "https://www.ichimura.co.jp/aboutus/abo_004.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒920-8633 金沢市南町5番20号 (甲南アセット金沢百万石ビル3階)",
+    "url": "https://www.ichimura.co.jp/aboutus/abo_004.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒103‐0023 東京都中央区日本橋本町1丁目9番13号 (日本橋本町1丁目ビル　10階)",
+    "url": "https://www.ichimura.co.jp/aboutus/abo_004.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒810-0062 福岡県福岡市中央区荒戸1-1-3 (大濠JOYビル2F 東レ(株)九州支店内)",
+    "url": "https://www.ichimura.co.jp/aboutus/abo_004.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒450-0003 愛知県名古屋市中村区名駅南1-24-20 名古屋三井ビル新館14F（東レ株式会社 名古屋支店内）",
+    "url": "https://www.ichimura.co.jp/aboutus/abo_004.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒981‐3121 宮城県仙台市泉区上谷刈1-5-3 (東レ・メディカル株式会社 東北支店内)",
+    "url": "https://www.ichimura.co.jp/aboutus/abo_004.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "CHORI VIETNAM CO.,LTD. Saigon Riverside Office Center, R.1703-1704-1705-1706, 2A-4A Ton Duc Thang, Sai Gon Ward, Ho Chi Minh City, VIETNAM",
+    "url": "https://www.ichimura.co.jp/aboutus/abo_004.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒941-0007 新潟県糸魚川市大字大和川1250",
+    "url": "https://www.ichimura.co.jp/aboutus/abo_004.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒925-0623 石川県羽咋市本江町ヌ8",
+    "url": "https://www.ichimura.co.jp/aboutus/abo_004.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒925-0014 石川県羽咋市釜屋町ウ313-1",
+    "url": "https://www.ichimura.co.jp/aboutus/abo_004.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒525-0004 滋賀県草津市上寺町186-1",
+    "url": "https://www.ichimura.co.jp/aboutus/abo_004.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒929-1341 石川県羽咋郡宝達志水町宿17-2",
+    "url": "https://www.ichimura.co.jp/aboutus/abo_004.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "200336 上海市長寧区延安西路2201号 上海国際貿易中心23楼2310",
+    "url": "https://www.ichimura.co.jp/aboutus/abo_004.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "釜屋工場（第3工場）",
+    "value": "〒925-0014 石川県羽咋市釜屋町ウ313-1 0767-23-4881",
+    "url": "https://www.ichimura.co.jp/aboutus/abo_004.html",
+    "pass": 1
+   },
+   {
+    "label": "優水化成工業株式会社 滋賀工場",
+    "value": "樹脂製品の 成形加工・販売 〒525-0004 滋賀県草津市上寺町 186-1 077-568-1171",
+    "url": "https://www.ichimura.co.jp/aboutus/abo_004.html",
+    "pass": 1
+   },
+   {
+    "label": "石川工場",
+    "value": "〒929-1341 石川県羽咋郡宝達志 水町宿17-2 0767-28-4751",
+    "url": "https://www.ichimura.co.jp/aboutus/abo_004.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "優水化成工業(株)を設立、発泡性樹脂加工製品の生産販売を開始",
+    "url": "https://www.ichimura.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "創造的な製品と革新的なサービスであらゆるマーケットに",
+    "url": "https://www.ichimura.co.jp/products/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "GRS認証はリサイクル含有物を検証し、供給源から最終製品までを認証します",
+    "url": "https://www.ichimura.co.jp/products/pro_001.html",
+    "pass": 1
+   },
+   {
+    "quote": "昨今、様々な製品を使用後にリサイクルし、資源消費の抑制、廃棄物の削減、環境負荷を低減する事が求められています",
+    "url": "https://www.ichimura.co.jp/products/pro_001.html",
+    "pass": 1
+   },
+   {
+    "quote": "GRS認証を取得している製品は、検証されたリサイクル含有物を使用し、リサイクル業者から最終製品まで各工程において社会性、環境的、化学的要件を満たしています",
+    "url": "https://www.ichimura.co.jp/products/pro_001.html",
+    "pass": 1
+   },
+   {
+    "quote": "【高い保冷・断熱性と緩衝性で設備と製品を最適にサポート】",
+    "url": "https://www.ichimura.co.jp/products/pro_003.html",
+    "pass": 1
+   },
+   {
+    "quote": "優れた断熱性・保温性・緩衝性を持つ幅広い樹脂フォーム製品を提供し、省エネルギー化や防露対策、輸送時の品質保護に貢献",
+    "url": "https://www.ichimura.co.jp/products/pro_003.html",
+    "pass": 1
+   },
+   {
+    "quote": "家電製品・精密機器・産業機械を保護する梱包材 など",
+    "url": "https://www.ichimura.co.jp/products/pro_003.html",
+    "pass": 1
+   },
+   {
+    "quote": "給湯設備や床暖房、浴槽、トイレ・配管、壁・天井断熱など、住まいの快適性と省エネルギー性能の向上に貢献する樹脂フォーム製品を提供しています",
+    "url": "https://www.ichimura.co.jp/products/pro_003.html",
+    "pass": 1
+   },
+   {
+    "quote": "【安全で安心に、消費者に製品が届くまでのコールドチェーン関連資材】",
+    "url": "https://www.ichimura.co.jp/products/pro_003.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様オリジナル製品作成が可能であり、小ロット・他品種の対応も行っています",
+    "url": "https://www.ichimura.co.jp/products/pro_003.html",
+    "pass": 1
+   },
+   {
+    "quote": "創造的な製品と革新的なサービスであらゆるマーケットに",
+    "url": "https://www.ichimura.co.jp/products/pro_002.html",
+    "pass": 1
+   },
+   {
+    "quote": "わたしたちは、家を守り、住む人の快適を求めて住まいづくりに要求される「断熱」「気密」「防水」を満たす各種建築資材を時代のニーズに即したあらゆる素材と独自の技術力で高機能製品として、開発・製造を行い皆様の大切な住まいづくりに貢献しています",
+    "url": "https://www.ichimura.co.jp/products/pro_002.html",
+    "pass": 1
+   },
+   {
+    "quote": "木造住宅の外壁通気工法には必須の防水性と透湿性を兼ね備えた透湿防水シート（JISA6111適合品）及び防水気密テープや防水プレートなどさまざまな防水気密関連製品をご用意",
+    "url": "https://www.ichimura.co.jp/products/pro_002.html",
+    "pass": 1
+   },
+   {
+    "quote": "リサイクル率 90%（2015年実績）の素材を使用した環境に優しい製品です",
+    "url": "https://www.ichimura.co.jp/products/pro_007.html",
+    "pass": 1
+   },
+   {
+    "quote": "わたしたちは変化へ柔軟に対応し、様々な課題にグローバルな視点でチャレンジを続け、お客様に創造的な製品と革新的なサービスをご提案することで、社会に笑顔をお届けする集団でありたいと考えています",
+    "url": "https://www.ichimura.co.jp/aboutus/abo_002.html",
+    "pass": 1
+   },
+   {
+    "quote": "先端素材と独自の技術力で挑戦を続けるICHIMURAの住宅・建材関連製品",
+    "url": "https://www.ichimura.co.jp/products/pro_004.html",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、家を守り、住む人の快適を求めて住まいづくりに要求される 断熱・気密・防水・防音を満たす各種建築資材を、時代のニーズに即した先端素材と、独自の技術力で高性能製品の開発・製造を行い、皆様の大切な住まいづくりに貢献しています",
+    "url": "https://www.ichimura.co.jp/products/pro_004.html",
+    "pass": 1
+   },
+   {
+    "quote": "01. 防水気密関連製品",
+    "url": "https://www.ichimura.co.jp/products/pro_004.html",
+    "pass": 1
+   },
+   {
+    "quote": "02. 断熱関連製品",
+    "url": "https://www.ichimura.co.jp/products/pro_004.html",
+    "pass": 1
+   },
+   {
+    "quote": "03. 養生関連製品",
+    "url": "https://www.ichimura.co.jp/products/pro_004.html",
+    "pass": 1
+   },
+   {
+    "quote": "04. 樹脂関連製品",
+    "url": "https://www.ichimura.co.jp/products/pro_004.html",
+    "pass": 1
+   },
+   {
+    "quote": "ーー 、 ルーフコートSR plusの製品構成",
+    "url": "https://www.ichimura.co.jp/products/pdf/roofcoat_catalog.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "※ルーフコートSR plusは、JTSA6005、ARK04S-04の規格に準じた防水性能を持った製品です",
+    "url": "https://www.ichimura.co.jp/products/pdf/roofcoat_catalog.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品・サービス(0)",
+    "url": "https://mono.ipros.com/company/detail/2066791/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(0)",
+    "url": "https://mono.ipros.com/company/detail/2066791/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様のCFRP製品実用化のために、多彩な材料バリエーション、成形加工提案をご用意いたします",
+    "url": "https://mono.ipros.com/company/detail/2066791/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (0)",
+    "url": "https://mono.ipros.com/company/detail/2066791/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "優水化成工業(株)を設立、発泡性樹脂加工製品の生産販売を開始",
+    "url": "https://www.ichimura.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "仏パリの複合材料展示商談会「2011JECコンポジットショー」に初出展",
+    "url": "https://www.ichimura.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "優れた断熱性・保温性・緩衝性を持つ幅広い樹脂フォーム製品を提供し、省エネルギー化や防露対策、輸送時の品質保護に貢献",
+    "url": "https://www.ichimura.co.jp/products/pro_003.html",
+    "pass": 1
+   },
+   {
+    "quote": "給湯設備や床暖房、浴槽、トイレ・配管、壁・天井断熱など、住まいの快適性と省エネルギー性能の向上に貢献する樹脂フォーム製品を提供しています",
+    "url": "https://www.ichimura.co.jp/products/pro_003.html",
+    "pass": 1
+   },
+   {
+    "quote": "軽量で施工性が良く、特殊な多層構造により高い防水性と強度を持った樹脂製ルーフィング下葺き材",
+    "url": "https://www.ichimura.co.jp/products/pro_002.html",
+    "pass": 1
+   },
+   {
+    "quote": "軽量樹脂ルーフィング下葺き材 | 住宅資材 | 事業内容 | 一村産業株式会社",
+    "url": "https://www.ichimura.co.jp/products/pro_009.html",
+    "pass": 1
+   },
+   {
+    "quote": "軽量で施工性が良く、特殊な多層構造により高い防水性と強度を持った樹脂製ルーフィング下葺き材",
+    "url": "https://www.ichimura.co.jp/products/pro_009.html",
+    "pass": 1
+   },
+   {
+    "quote": "織・編物の生産・販売を中心とした繊維事業を軸に、非衣料分野の繊維、樹脂を原料とした工業設備部材、住宅設備の断熱材並びに梱包資材の生産・販売を中心とした資材事業、ポリスチレンフォームの成形品や透湿防水シートなど建築材料の生産・販売を中心とした住宅資材事業の３事業を展開しています",
+    "url": "https://www.ichimura.co.jp/aboutus/abo_002.html",
+    "pass": 1
+   },
+   {
+    "quote": "軽量樹脂ルーフィング下葺き材 IMA ルーフコート®SR",
+    "url": "https://www.ichimura.co.jp/products/pro_004.html",
+    "pass": 1
+   },
+   {
+    "quote": "04. 樹脂関連製品",
+    "url": "https://www.ichimura.co.jp/products/pro_004.html",
+    "pass": 1
+   },
+   {
+    "quote": "夏場での軟化・ベタツキ無し 耐候性樹脂防水層-",
+    "url": "https://www.ichimura.co.jp/products/pdf/roofcoat_catalog.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "5.低温での施工性の良さ 樹脂防水居-",
+    "url": "https://www.ichimura.co.jp/products/pdf/roofcoat_catalog.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "項目 軽量樹脂ルーフィング JTSA6005規格値 ARK04S-04規格値",
+    "url": "https://www.ichimura.co.jp/products/pdf/roofcoat_catalog.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "SU PERコー トEX 材質:PET+PE+PET 《⑫ @",
+    "url": "https://www.ichimura.co.jp/products/pdf/bousui.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "スーパーアク リルテ ープ 材質:PE+アクリル系粘着剤 @ @",
+    "url": "https://www.ichimura.co.jp/products/pdf/bousui.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "防水プ レー ト 材質:PE (耐候タイプ)",
+    "url": "https://www.ichimura.co.jp/products/pdf/bousui.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "7) ンジ 材質:PET不織布オブチルゴム十オレフィン系樹脂",
+    "url": "https://www.ichimura.co.jp/products/pdf/bousui.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "鉄にかわる素材として注目されている炭素繊維複合材料の 新たなビジネスにチャレンジしているICHIMURAの先端材料事業",
+    "url": "https://mono.ipros.com/company/detail/2066791/",
+    "pass": 3
+   },
+   {
+    "quote": "東レ(株)の炭素繊維と、当社が繊維・化成品分野で築いてきた物づくり基盤とコンバーティング機能を一体化して、様々な用途で使用される炭素繊維複合材料事業を展開しております",
+    "url": "https://mono.ipros.com/company/detail/2066791/",
+    "pass": 3
+   },
+   {
+    "quote": "炭素繊維複合材料は、土木・建設用途、航空機・自動車等の運輸用途、IT・スポーツ・介護用途等の様々な分野でますます需要が拡大していくことが期待されています",
+    "url": "https://mono.ipros.com/company/detail/2066791/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は東レグループの一員として東レの炭素繊維関連素材の販売と、炭素繊維を使った中間素材の開発・製造・販売をしております",
+    "url": "https://mono.ipros.com/company/detail/2066791/",
+    "pass": 3
+   },
+   {
+    "quote": "熱可塑性CFRP（Carbon Fiber Reinforced Plastic）",
+    "url": "https://mono.ipros.com/company/detail/2066791/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では高速成型が可能で、加工コストを大幅に低減できる熱可塑性CFRPシートの開発・製造・販売をしております",
+    "url": "https://mono.ipros.com/company/detail/2066791/",
+    "pass": 3
+   },
+   {
+    "quote": "マトリックス樹脂、CF構成、積層等をお客様のオーダーメイドで対応し、最大１メートル角サイズまで、小ロットから提供させていただきます",
+    "url": "https://mono.ipros.com/company/detail/2066791/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様のCFRP製品実用化のために、多彩な材料バリエーション、成形加工提案をご用意いたします",
+    "url": "https://mono.ipros.com/company/detail/2066791/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "日本国内では、一般衣料、スポーツ、アウトドア用途に、ストレッチ、軽量感、通気性（AMIDO®／アミド）など、用途に応じて求められる機能をアパレルの皆様と共有し、消費者の皆様の生活をより豊かにする最先端素材を開発・提案しています",
+    "url": "https://www.ichimura.co.jp/products/pro_001.html",
+    "pass": 1
+   },
+   {
+    "quote": "CHORI VIETNAM CO.,LTD.",
+    "url": "https://www.ichimura.co.jp/aboutus/abo_004.html",
+    "pass": 1
+   },
+   {
+    "quote": "Saigon Riverside Office Center, R.1703-1704-1705-1706, 2A-4A Ton Duc Thang, Sai Gon Ward, Ho Chi Minh City, VIETNAM",
+    "url": "https://www.ichimura.co.jp/aboutus/abo_004.html",
+    "pass": 1
+   },
+   {
+    "quote": "SORE MIE AMMA TST, ay",
+    "url": "https://www.ichimura.co.jp/products/pdf/bousui.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ブチルテープ エチルコAm 0 人",
+    "url": "https://www.ichimura.co.jp/products/pdf/bousui.pdf",
+    "pass": 2
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "お客様オリジナル製品作成が可能であり、小ロット・他品種の対応も行っています",
+    "url": "https://www.ichimura.co.jp/products/pro_003.html",
+    "pass": 1
+   },
+   {
+    "quote": "※緑文字は、受注生産品です",
+    "url": "https://www.ichimura.co.jp/products/pdf/bousui.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "マトリックス樹脂、CF構成、積層等をお客様のオーダーメイドで対応し、最大１メートル角サイズまで、小ロットから提供させていただきます",
+    "url": "https://mono.ipros.com/company/detail/2066791/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "繊維資材の範囲は幅広く、広告宣伝幕・寝装・カーテン・衣料副資材・工業資材・農業資材・医療資材・音響機器部品など、様々な業界の皆様とアイデアを出し合い、SDG’sを意識した共同開発も積極的に行っています",
+    "url": "https://www.ichimura.co.jp/products/pro_003.html",
+    "pass": 1
+   },
+   {
+    "quote": "炭素繊維複合材料は、土木・建設用途、航空機・自動車等の運輸用途、IT・スポーツ・介護用途等の様々な分野でますます需要が拡大していくことが期待されています",
+    "url": "https://mono.ipros.com/company/detail/2066791/",
+    "pass": 3
+   },
+   {
+    "quote": "大学・工業試験場等の研究機関から、自動車・IT・機械・スポーツ・介護等幅広いお客様に材料を提供させていただいております",
+    "url": "https://mono.ipros.com/company/detail/2066791/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "一村産業（先端材料）のカタログ一覧 | イプロスものづくり — Sep 20, 2018 · 一村産業（先端材料）は、鉄にかわる素材として注目されている炭素繊維複合材料の 新たなビジネスにチャレンジしているICHIMURAの先端材料事業東レ (株)の炭素繊維と、当社が繊維・化成品分野で築いてきた物づくり基盤とコンバーティング機能を一体化し ...",
+    "url": "https://mono.ipros.com/company/detail/2066791/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "一村産業（先端材料） | 企業情報 | イプロスものづくり事業内容 | 一村産業株式会社事業拠点 | 会社概要 | 一村産業株式会社一村産業株式会社のカタログ無料ダウンロード | Apérza Catalog（アペ...熱可塑CFRP(CFRTP)材料,熱硬化CFRP材料,炭素繊維原料他（一村産業株式...一村産業 株式会社 大阪府 大阪市北区 - NCNetwork — Sep 20, 2018 · 大学・工業試験場等の研究機関から、自動車・IT・機械・スポーツ・介護等幅広いお客様に材料を提供させていただいております。 お客様のCFRP製品実用化のために、多彩な材料バリエーション、成形加工提案をご用意いたします。 Industrial Material 資材 調達力と提案力を強みに多様な資材の安定供給と機能の掛け合わせによる 価値創造で、イノベーションを生み続ける資材事業部門 詳細はこち",
+    "url": "https://mono.ipros.com/company/detail/2066791/",
+    "pass": 3
+   },
+   {
+    "quote": "一村産業株式会社のカタログ無料ダウンロード | Apérza Catalog（アペ...熱可塑CFRP(CFRTP)材料,熱硬化CFRP材料,炭素繊維原料他（一村産業株式...一村産業 株式会社 大阪府 大阪市北区 - NCNetwork — イチムラはメーカー機能を持った衣料と産業資材を扱う商社。 新事業推進、高度情報化とグローバル戦略で21世紀の業界をリードします。 テキスタイル、化成品、先端材料の分野で付加価値の高い新しい素材を世界へ発信するコンバーター。 熱可塑性CFRPシート他 炭素繊維素材カタログのご案内です。 一村産業の熱可塑性CFRPシートについて ・熱可塑性CFRPシートの仕様 ・成形加工提案を伴ったシート販売 ・成形加工例 ・成形実験ラボ 東レ炭素繊維素材,熱硬化CFRP材料について Oct 25, 2024 · 当社の特徴は、販売員が材料選定から商品設計・金型設計など",
+    "url": "https://www.aperza.com/company/page/2650/",
+    "pass": 3
+   },
+   {
+    "quote": "一村産業（先端材料） | 企業情報 | イプロスものづくり一村産業 - Wikipedia会社情報 Corporate Profile - 一村産業株式会社 新卒採用ホームペー...一村産業 (株)【東レグループ】の会社概要 | マイナビ2028一村産業 (株) - IMAECO 2021 — Sep 20, 2018 · 一村産業（先端材料）の企業情報や製品・サービス、関連カタログをご紹介。 鉄にかわる素材として注目されている炭素繊維複合材料の 新たなビジネスにチャレンジしているICHIMURAの先端材料事業 イプロスものづくりでは、樹脂・プラスチックなど製造業向けの情報を多数掲載。 概要 事業としては、 合成繊維 、 炭素繊維 、 アラミド繊維 等の繊維織物の生産および加工販売をおこなう。 この他にも、建材としても利用される ポリスチレンフォーム の生産加工もおこなっている。 社会の変",
+    "url": "https://mono.ipros.com/company/detail/2066791/",
+    "pass": 3
+   },
+   {
+    "quote": "一村産業 (株) - IMAECO 2021 — 一村産業株式会社 会社概要 ・会社名：一村産業株式会社 ・資本金：10億円 ・設立：1979年（昭和54年）1月22日 ・事業内容：繊維事業、化成品事業、先端材料事業 ・事業所：本店 金沢市南町5番20号（中屋三井ビル3階） 大阪本社 大阪市北区中之島3丁目3番23号",
+    "url": "https://www.imaeco.green/一村産業-株/",
+    "pass": 3
+   },
+   {
+    "quote": "一村産業（先端材料） | 企業情報 | イプロスものづくり事業拠点 | 会社概要 | 一村産業株式会社お問い合わせ｜稲畑産業株式会社 - INABATAお問い合わせ - 第一産業株式会社お問合せ | 第一金属株式会社お問い合わせ - 河村産業株式会社 — Sep 20, 2018 · 一村産業（先端材料）の企業情報や製品・サービス、関連カタログをご紹介。 鉄にかわる素材として注目されている炭素繊維複合材料の 新たなビジネスにチャレンジしているICHIMURAの先端材料事業 イプロスものづくりでは、樹脂・プラスチックなど製造業向けの情報を多数掲載。 丸一繊維株式会社 創和テキスタイル株式会社 本社／羽咋工場（第1工場） お問い合わせの方へ このたびは、稲畑産業のウェブサイトをご覧頂きありがとうございます。 お客さまから多く寄せられる質問やお問い合わせは、 よくあるご質問 に掲載していますので",
+    "url": "https://mono.ipros.com/company/detail/2066791/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "電子デバイス産業新聞 on X: \"【特別インタビュー】 JX金属㈱ 常務執... Oct 9, 2026 · そのなかで光通信分野向けの結晶材料であるインジウムリン（InP）基板はデータセンター向けで旺盛な需要が続いており、生産能力をさらに強化している。 現在の状況について常務執行役員 先端材料事業本部長の諏訪邉武史氏に話を伺った。",
+    "url": "https://x.com/semicon_news/status/2108468777335889979",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ichimura.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/aboutus/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/products/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/saiyou/index.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/products/pro_001.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/products/pro_003.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/products/pro_002.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/products/pro_006.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/products/pro_007.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/products/pro_009.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/aboutus/abo_004.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/aboutus/abo_001.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/aboutus/abo_002.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/aboutus/abo_003.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/aboutus/abo_005.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/products/pro_008.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/products/pro_004.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.ichimura.co.jp/products/pdf/roofcoat_catalog.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/products/pdf/bousui.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/products/pdf/super_max_catalog.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/products/pdf/super_max.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/products/pdf/super_al2_catalog.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/products/pdf/super_al3_catalog.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/products/pdf/super_al2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/products/pdf/super_al3.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/products/images/index_thumb_01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/products/images/index_thumb_03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/products/images/index_thumb_02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/products/images/pro_001_08_02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/products/images/pro_001_02_01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/products/images/pro_001_02_02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/products/images/pro_001_04_01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/products/images/pro_001_04_02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/products/images/pro_001_03_01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/products/images/pro_001_03_02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/products/images/pro_001_03_03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ichimura.co.jp/products/images/pro_001_07_01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2066791/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2066791/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aperza.com/company/page/2650/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E6%9D%91%E7%94%A3%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2066791/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.imaeco.green/%E4%B8%80%E6%9D%91%E7%94%A3%E6%A5%AD-%E6%A0%AA/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2066791/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inabata.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/semicon_news/status/2108468777335889979",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "一村産業(先端材料) 大阪本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/2066791/catalog/",
+    "https://mono.ipros.com/company/detail/2066791/",
+    "https://www.aperza.com/company/page/2650/",
+    "https://www.aperza.com/catalog/page/2650/8241/",
+    "https://www.ichimura.co.jp/products/index.html",
+    "https://www.ichimura.co.jp/aboutus/abo_004.html",
+    "https://ja.nc-net.or.jp/company/99552/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "一村産業(先端材料) 大阪本社 会社概要 事業内容",
+   "results": [
+    "https://ja.wikipedia.org/wiki/一村産業",
+    "https://www.ichimura.co.jp/aboutus/",
+    "https://mono.ipros.com/company/detail/2066791/",
+    "https://job.mynavi.jp/28/pc/search/corp39360/outline.html",
+    "https://www.imaeco.green/一村産業-株/",
+    "https://www.ichimura.co.jp/aboutus/abo_004.html",
+    "https://www.ima-ichimura.club/会社情報/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "一村産業(先端材料) 大阪本社 お問い合わせ メール",
+   "results": [
+    "https://www.imaeco.green/一村産業-株/お問い合わせ/",
+    "https://mono.ipros.com/company/detail/2066791/",
+    "https://www.inabata.co.jp/contact/",
+    "http://www.ds-cl.com/contact1.html",
+    "https://www.kawamura-s.co.jp/inquiry/",
+    "https://www.ichimura.co.jp/aboutus/abo_004.html",
+    "https://www.metal-daiichi.co.jp/contact/index.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 一村産業(先端材料) 大阪本社",
+   "results": [
+    "https://note.com/nanimonokamaketa/n/n8c39f6649728",
+    "https://note.com/ine_pr/n/n438e9bc0b7f2",
+    "https://note.com/twiongiru/n/nea59a4eee41d",
+    "https://note.com/mobio_osaka/n/n867de47a2411",
+    "https://note.com/mobio_osaka/n/n6257dd8dd018",
+    "https://note.com/sinumy/n/nf2572bd8979d",
+    "https://note.com/sakura_index/n/nb038fff0c161"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 一村産業(先端材料) 大阪本社",
+   "results": [
+    "https://jf.x.com/images/media-preview/2117981091571138951",
+    "https://jf.x.com/images/media-preview/2103286292427456716",
+    "https://x.com/semicon_news/status/2108468777335889979",
+    "https://x.com/orist_pr",
+    "https://x.com/nao_nass/status/2090239914596348349",
+    "https://x.com/intermold_jp/status/2035884748388945984",
+    "https://x.com/yamanesanki1964/status/2113014964914880633"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 一村産業(先端材料) 大阪本社",
+   "results": [
+    "https://www.linkedin.com/company/一村産業（株）",
+    "https://jp.linkedin.com/in/新吾-松本-3689b766",
+    "https://jp.linkedin.com/in/万剛-森-780229341",
+    "https://www.linkedin.com/pub/dir/+/一村",
+    "https://in.linkedin.com/company/zorvynfintech",
+    "https://ph.linkedin.com/in/matec-villanueva-8b41a012",
+    "https://fr.linkedin.com/in/bruno-hohmann-5b08172"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 一村産業(先端材料) 大阪本社",
+   "results": [
+    "https://www.facebook.com/profile.php/?id=61565931366078",
+    "https://www.facebook.com/一村産業株式会社-232498210146908/",
+    "https://www.facebook.com/pages/一村産業/165616876825929/",
+    "https://www.facebook.com/pages/磯村産業株式会社/941700059035983/",
+    "https://www.facebook.com/株式会社一村-174275602444952/",
+    "https://www.facebook.com/mobio.osaka/photos/1637260948436575/",
+    "https://www.facebook.com/IbukiIndustrial.jp/posts/本社事務所-仮移転のご案内弊社本社社屋の建て替えに伴い工事期間中は下記の仮事務所にて業務を行います１本社仮事務所-住所-578-0965-大阪府東大阪市本庄西-/1265625825362863/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "一村産業(先端材料) 大阪本社 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/一村産業",
+    "https://www.ichimura.co.jp/aboutus/abo_002.html",
+    "https://www.ichimura.co.jp/information/index.html",
+    "https://www.sen-i-news.co.jp/seninews/view/?article=401452",
+    "https://mono.ipros.com/company/detail/2066791/",
+    "https://www.sen-i-news.co.jp/seninews/view/?article=406184",
+    "https://www.nikkei.com/article/DGXZQODZ00022_S3A610C2000000/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "一村産業(先端材料) 大阪本社 X 投稿",
+   "results": [
+    "https://ja.wikipedia.org/wiki/一村産業",
+    "https://mono.ipros.com/company/detail/2066791/",
+    "https://www.ichimura.co.jp/information/index.html",
+    "https://www.ichimura.co.jp/aboutus/abo_003.html",
+    "https://www.ipros.com/company/detail/2001178/",
+    "https://mono.ipros.com/company/detail/2066791/category/",
+    "https://x.com/sho0701x/status/2125909933292187994"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "取引先": "記載なし（3回確認済み：公式17頁／PDF・画像20件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式17頁／PDF・画像20件／外部9頁・検索9回）"
+ }
+}

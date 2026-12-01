@@ -1,0 +1,253 @@
+# ④顧客目線C：卓上3Dプリンターのクラファン支援者（Makuake・CAMPFIRE・Kickstarter・GREEN FUNDING）（事実のみ・5品目）
+
+数字は引用元の文そのまま。調査会社ごとに範囲・期間が違う。順位づけ・解釈はしていない。
+
+## Makuakeの3Dプリンター支援者（Makuake 3D printer backers）
+- 文脈：C本体。プロジェクトの支援額・支援者数・コメント・質問
+- 項目1_分母：
+  - 「〜1億円超の大型プロジェクト数も大きく増加〜｜プレスリリース｜ニュース｜株式会社 マクアケ（Makuake, Inc.）」（https://www.makuake.co.jp/news/archives/365）
+  - 「〜1億円超の大型プロジェクト数も大きく増加〜」（https://www.makuake.co.jp/news/archives/365）
+  - 「2025年の応援購入金額は前年比1.5倍、1億円を超える応援購入を集めたプロジェクト数も大きく伸長しています」（https://www.makuake.co.jp/news/archives/365）
+  - 「また、応援購入総額の多い大型プロジェクト数も伸長しており、1,000万円超のプロジェクト数、1億円超のプロジェクト数も大きく伸長しました」（https://www.makuake.co.jp/news/archives/365）
+  - 「1.一般発売前の実績作りと市場性の検証」（https://www.makuake.co.jp/news/archives/365）
+  - 「知識や実績だけではなく、初心者に対して誠実に説明してくれる人を探した方がいい」（https://note.com/pineapplelabo/n/n0a958c8aa95c）
+- 項目2_払う困りごと：
+  - 「『 11/3達成‼ 』安価な大型3Dプリンターを開発し，日本の町工場や工房，個人の製作などあらゆるシーンにおいて簡単に大型造形を可能とする！！」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963km8hYPsD8fzu9rx7-sjPc7fxaKRYCZZDk3sM1iEWIgxmheL9W）
+  - 「しかし、開発は日々失敗の連続です」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963km8hYPsD8fzu9rx7-sjPc7fxaKRYCZZDk3sM1iEWIgxmheL9W）
+  - 「成功事例より失敗事例と原因について知りたいと考えております」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963km8hYPsD8fzu9rx7-sjPc7fxaKRYCZZDk3sM1iEWIgxmheL9W）
+  - 「・安価なサーバーシステムの自作とWEBサービスの運用研究」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963km8hYPsD8fzu9rx7-sjPc7fxaKRYCZZDk3sM1iEWIgxmheL9W）
+  - 「また，フィラメント重量0.5kg以内での造形なら複数の3Dプリントをオーダーしていただけます」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963km8hYPsD8fzu9rx7-sjPc7fxaKRYCZZDk3sM1iEWIgxmheL9W）
+  - 「(サポート材や造形再試行時のフィラメント重量を含む)」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963km8hYPsD8fzu9rx7-sjPc7fxaKRYCZZDk3sM1iEWIgxmheL9W）
+  - 「指定いただいた造形サイズを満たす大型3Dプリンターを設計開発し，L-P S FREE 3Dプリンター本体をお届けいたします」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963km8hYPsD8fzu9rx7-sjPc7fxaKRYCZZDk3sM1iEWIgxmheL9W）
+  - 「✅自宅に1台欲しいけれど3Dプリンターは大きそうだからスペースが確保できない…」（https://camp-fire.jp/projects/429755/view?srsltid=AY6E961RlPsjnV6ZPrt8gQCL15CUAZAr5k_xkbfzCJwFmdT_LVsJExkf）
+  - 「できるので、お家での時間も」（https://camp-fire.jp/projects/429755/view?srsltid=AY6E961RlPsjnV6ZPrt8gQCL15CUAZAr5k_xkbfzCJwFmdT_LVsJExkf）
+  - 「・市販にはあまり無さそうな変わった模様のクリップが欲しい」（https://camp-fire.jp/projects/429755/view?srsltid=AY6E961RlPsjnV6ZPrt8gQCL15CUAZAr5k_xkbfzCJwFmdT_LVsJExkf）
+  - 「皆様が欲しいと思ったもの（キャラクターやキーホルダー、部品などを）工業系の学生が3Dプリンターを使って作りたいと思います」（https://camp-fire.jp/projects/160948/view?srsltid=AY6E96369z4VfgJXUHD1rJD1d5qDGj2cdCNFsVeSPtCwP4V3A7EsJ1Q_）
+  - 「そこで、私は3Dプリンターを使い、皆様の「こんなものが欲しい」や、「こんなものを作って欲しい」などがあれば作りたいと思い、このプロジェクトを立ち上げました」（https://camp-fire.jp/projects/160948/view?srsltid=AY6E96369z4VfgJXUHD1rJD1d5qDGj2cdCNFsVeSPtCwP4V3A7EsJ1Q_）
+  - 「リターンは、支援していただいた方に作って欲しいキャラクターを3Dプリンターで作り上げ、プレゼントをしたいと思います」（https://camp-fire.jp/projects/160948/view?srsltid=AY6E96369z4VfgJXUHD1rJD1d5qDGj2cdCNFsVeSPtCwP4V3A7EsJ1Q_）
+  - 「16K解像度と革新技術で新たな次元へ – 光造形方式の3DプリンターElegoo 『Saturn4 Ultra 16K』が登場！」（https://greenfunding.jp/skhonpo/projects/search?category_id=27）
+  - 「大人の両手くらいのコンパクトサイズですので、置き場所に困る心配もありません」（https://prtimes.jp/main/html/rd/p/000000010.000063922.html）
+- 項目3_目の高さ：
+  - 「近年、AI技術の進展に伴い、家電・ガジェットは単なる道具を超え、ユーザーの習慣を学習し最適解を提案する『エージェント』へと進化しています」（https://www.makuake.co.jp/news/archives/365）
+  - 「また、キュレーターによる的確な助言は、海外発ブランドが日本のユーザーと深くつながる上で重要な役割を果たしています」（https://www.makuake.co.jp/news/archives/365）
+  - 「支援者一覧 - 簡単導入できる【 国産大型3Dプリンター 】を開発したい！！ - CAMPFIRE (キャンプファイヤー)」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963km8hYPsD8fzu9rx7-sjPc7fxaKRYCZZDk3sM1iEWIgxmheL9W）
+  - 「支援者：12人」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963km8hYPsD8fzu9rx7-sjPc7fxaKRYCZZDk3sM1iEWIgxmheL9W）
+  - 「支援者：2人」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963km8hYPsD8fzu9rx7-sjPc7fxaKRYCZZDk3sM1iEWIgxmheL9W）
+  - 「支援者：1人」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963km8hYPsD8fzu9rx7-sjPc7fxaKRYCZZDk3sM1iEWIgxmheL9W）
+  - 「3Dデータは支援者様ご本人がご用意ください」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963km8hYPsD8fzu9rx7-sjPc7fxaKRYCZZDk3sM1iEWIgxmheL9W）
+  - 「支援者：0人」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963km8hYPsD8fzu9rx7-sjPc7fxaKRYCZZDk3sM1iEWIgxmheL9W）
+  - 「支援者：3人」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963km8hYPsD8fzu9rx7-sjPc7fxaKRYCZZDk3sM1iEWIgxmheL9W）
+  - 「支援者：5人」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963km8hYPsD8fzu9rx7-sjPc7fxaKRYCZZDk3sM1iEWIgxmheL9W）
+  - 「メディアユーザー登録を行うと、企業担当者の連絡先や、」（https://prtimes.jp/main/html/rd/p/000000010.000063922.html）
+  - 「同社は、2014年2月からの出荷開始予定時から度重なる遅延を重ね、2014年9月の時点で約200機を出荷した後、支援者及び小売を通じて販売された製品全体の約60％がいまだ未納品という状態が続いていました」（https://idarts.co.jp/3dp/buccaneer-kickstarter-project-fails/?srsltid=AY6E961-G6r8jjXDlExdsdSKArTQ6Qc3CLZCerDdsKFM8VmDw382lyhf）
+  - 「遅延による未納品問題だけでなく、完成品の劣悪な造形精度（機種によってかなりのバラツキが有り）なども含め、多くの支援者から集団訴訟へと発展するなど、トラブルの連続であった同社は、Kickstarterからの支援者及び公式サイトからの購入希望者を裏切る形で、完全に撃沈されました」（https://idarts.co.jp/3dp/buccaneer-kickstarter-project-fails/?srsltid=AY6E961-G6r8jjXDlExdsdSKArTQ6Qc3CLZCerDdsKFM8VmDw382lyhf）
+  - 「これが計画通りに運び、これまでの支援者に納得できる形で供給されると良いですが…」（https://idarts.co.jp/3dp/buccaneer-kickstarter-project-fails/?srsltid=AY6E961-G6r8jjXDlExdsdSKArTQ6Qc3CLZCerDdsKFM8VmDw382lyhf）
+  - 「こういったネガティブな話題は、業界全体をシュリンクさせるキッカケになる可能性も含んでいるので、Pirate3Dには頑張って良い製品を支援者や購入者に届けて欲しいですね」（https://idarts.co.jp/3dp/buccaneer-kickstarter-project-fails/?srsltid=AY6E961-G6r8jjXDlExdsdSKArTQ6Qc3CLZCerDdsKFM8VmDw382lyhf）
+- 項目4_比較相手：
+  - 「ニューヨークの折り紙スタジオの決断と比較して」（https://keisenassociates.com/taroyaguchi/2021/01/post-2705.html）
+  - 「業務用プリンタ―の価格・造形方式など基礎知識の解説から、樹脂・金属3Dプリンタ―の検索・比較、業界のニュースやイベント情報など業務用プリンタ―の導入検討に役立つ情報を満載に揃え、3Dプリンタ―の活用推進を通して、日本の製造業の発展に寄与します」（https://news.sharelab.jp/tag/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%83%95%E3%82%A1%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0/）
+  - 「【2023年版】大型3Dプリンターの比較・選び方〜造形方式ごとの特徴や、導入時に気をつけたいこと」（https://news.sharelab.jp/tag/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%83%95%E3%82%A1%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0/）
+  - 「【2026年版】3Dプリンターフィラメント完全ガイド｜PLA・ABS・PETG等15種類を徹底比較」（https://news.sharelab.jp/tag/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%83%95%E3%82%A1%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0/）
+  - 「【2026年版】金属3Dプリンター完全ガイド｜価格・造形方式・メーカー比較」（https://news.sharelab.jp/tag/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%83%95%E3%82%A1%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0/）
+  - 「カタログスペックと価格だけでは選ばない！製造業向け3Dプリンターの比較・選び方とは？」（https://news.sharelab.jp/tag/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%83%95%E3%82%A1%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0/）
+  - 「CAMPFIREのように比較的気軽にプロジェクトを作るイメージより、」（https://note.com/pineapplelabo/n/n0a958c8aa95c）
+- 項目5_選ばれない理由：
+  - 「※初期不良以外に関する返品・返金はお受けいたしかねます」（https://camp-fire.jp/projects/429755/view?srsltid=AY6E961RlPsjnV6ZPrt8gQCL15CUAZAr5k_xkbfzCJwFmdT_LVsJExkf）
+  - 「同社は、2014年2月からの出荷開始予定時から度重なる遅延を重ね、2014年9月の時点で約200機を出荷した後、支援者及び小売を通じて販売された製品全体の約60％がいまだ未納品という状態が続いていました」（https://idarts.co.jp/3dp/buccaneer-kickstarter-project-fails/?srsltid=AY6E961-G6r8jjXDlExdsdSKArTQ6Qc3CLZCerDdsKFM8VmDw382lyhf）
+  - 「遅延による未納品問題だけでなく、完成品の劣悪な造形精度（機種によってかなりのバラツキが有り）なども含め、多くの支援者から集団訴訟へと発展するなど、トラブルの連続であった同社は、Kickstarterからの支援者及び公式サイトからの購入希望者を裏切る形で、完全に撃沈されました」（https://idarts.co.jp/3dp/buccaneer-kickstarter-project-fails/?srsltid=AY6E961-G6r8jjXDlExdsdSKArTQ6Qc3CLZCerDdsKFM8VmDw382lyhf）
+  - 「Kickstarterで大炎上した「Ring」に新モデルが登場」（https://idarts.co.jp/3dp/buccaneer-kickstarter-project-fails/?srsltid=AY6E961-G6r8jjXDlExdsdSKArTQ6Qc3CLZCerDdsKFM8VmDw382lyhf）
+- 項目6_聞いてくること：
+  - 「2.専門知識を持つキュレーターによる伴走サポート」（https://www.makuake.co.jp/news/archives/365）
+  - 「(サポート材や造形再試行時のフィラメント重量を含む)」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963km8hYPsD8fzu9rx7-sjPc7fxaKRYCZZDk3sM1iEWIgxmheL9W）
+  - 「※出力が難しいデータの場合サポート材をつけた状態で発送いたします」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963km8hYPsD8fzu9rx7-sjPc7fxaKRYCZZDk3sM1iEWIgxmheL9W）
+  - 「※カスタマーサポートは日本語にて対応いたします」（https://camp-fire.jp/projects/429755/view?srsltid=AY6E961RlPsjnV6ZPrt8gQCL15CUAZAr5k_xkbfzCJwFmdT_LVsJExkf）
+  - 「いつまでも、自分の足で健康に！歩く力を鍛える！全自動＆マニュアルの選択可能なウォーキングサポートマシン！運動不足解消！デスクワークの方にも！ARUKI WALK アルキウォーク」（https://greenfunding.jp/portals/ranking?page=13）
+  - 「全自動＆マニュアルの選択可能なウォーキングサポートマシン！運動不足解消！デスクワークの方にも！」（https://greenfunding.jp/portals/ranking?page=13）
+  - 「私の方で知財のサポートをさせていただいています」（https://keisenassociates.com/taroyaguchi/2021/01/post-2705.html）
+  - 「今回の件について経営陣からも「不十分な計画やスキルが原因であった」と事実を認めるコメントを発表しているようです」（https://idarts.co.jp/3dp/buccaneer-kickstarter-project-fails/?srsltid=AY6E961-G6r8jjXDlExdsdSKArTQ6Qc3CLZCerDdsKFM8VmDw382lyhf）
+  - 「質問も曖昧で、今考えるとかなり雑だったと思います」（https://note.com/pineapplelabo/n/n0a958c8aa95c）
+  - 「「その質問なら、こういう意味ですか？」」（https://note.com/pineapplelabo/n/n0a958c8aa95c）
+  - 「こちらの質問が下手でも、意図をくみ取ろうとしてくれる」（https://note.com/pineapplelabo/n/n0a958c8aa95c）
+  - 「【マクアケ新規事業責任者に聞く】プロジェクト成功後の事業拡大をサポートする「After Makuake」の取り組み」（https://note.com/makuake_hr/m/m1f92c515dddf）
+- 項目7_払う額：
+  - 「〜1億円超の大型プロジェクト数も大きく増加〜｜プレスリリース｜ニュース｜株式会社 マクアケ（Makuake, Inc.）」（https://www.makuake.co.jp/news/archives/365）
+  - 「〜1億円超の大型プロジェクト数も大きく増加〜」（https://www.makuake.co.jp/news/archives/365）
+  - 「2025年の応援購入金額は前年比1.5倍、1億円を超える応援購入を集めたプロジェクト数も大きく伸長しています」（https://www.makuake.co.jp/news/archives/365）
+  - 「また、応援購入総額の多い大型プロジェクト数も伸長しており、1,000万円超のプロジェクト数、1億円超のプロジェクト数も大きく伸長しました」（https://www.makuake.co.jp/news/archives/365）
+  - 「応援購入金額 468,752,360円 サポーター数 6,789人」（https://www.makuake.co.jp/news/archives/365）
+  - 「応援購入金額 467,054,520円 サポーター数 4,760人」（https://www.makuake.co.jp/news/archives/365）
+  - 「応援購入金額 191,288,932円 サポーター数 7,136人」（https://www.makuake.co.jp/news/archives/365）
+  - 「応援購入金額 124,678,270円、サポーター数 3,620人（2026/2/10正午時点）」（https://www.makuake.co.jp/news/archives/365）
+  - 「目標金額は100,000円」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963km8hYPsD8fzu9rx7-sjPc7fxaKRYCZZDk3sM1iEWIgxmheL9W）
+  - 「L-P S 2000Wのリターン品を追加いたしました」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963km8hYPsD8fzu9rx7-sjPc7fxaKRYCZZDk3sM1iEWIgxmheL9W）
+  - 「支援総額が1万円未満：228円」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963km8hYPsD8fzu9rx7-sjPc7fxaKRYCZZDk3sM1iEWIgxmheL9W）
+  - 「支援総額が1万円以上：支援金額の2.27%」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963km8hYPsD8fzu9rx7-sjPc7fxaKRYCZZDk3sM1iEWIgxmheL9W）
+  - 「All-in方式では、目標金額の達成・未達成に関わらず1件でもご支援いただくとプロジェクトが実行され、リターンが届きます」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963km8hYPsD8fzu9rx7-sjPc7fxaKRYCZZDk3sM1iEWIgxmheL9W）
+  - 「目標金額は100,000円」（https://camp-fire.jp/projects/429755/view?srsltid=AY6E961RlPsjnV6ZPrt8gQCL15CUAZAr5k_xkbfzCJwFmdT_LVsJExkf）
+  - 「』という商品は、3Dプリンターを使ってみたいけど、様々なハードルによってその一歩が踏み出せなかった、そんな方にぜひ手に取っていただきたい製品です」（https://camp-fire.jp/projects/429755/view?srsltid=AY6E961RlPsjnV6ZPrt8gQCL15CUAZAr5k_xkbfzCJwFmdT_LVsJExkf）
+- 項目8_導入後の変化：
+  - 「また、プラットフォームとしてプロジェクト実行者とサポーター双方の利便性と満足度向上を目指し、プロダクトの改善や新機能の開発に注力しています」（https://www.makuake.co.jp/news/archives/365）
+  - 「』という商品は、3Dプリンターを使ってみたいけど、様々なハードルによってその一歩が踏み出せなかった、そんな方にぜひ手に取っていただきたい製品です」（https://camp-fire.jp/projects/429755/view?srsltid=AY6E961RlPsjnV6ZPrt8gQCL15CUAZAr5k_xkbfzCJwFmdT_LVsJExkf）
+  - 「低価格3DプリンタBuccaneer開封の儀」（https://idarts.co.jp/3dp/buccaneer-kickstarter-project-fails/?srsltid=AY6E961-G6r8jjXDlExdsdSKArTQ6Qc3CLZCerDdsKFM8VmDw382lyhf）
+- 項目9_決め方：
+  - 「・コンビニ払い(セブン-イレブン、ローソン、ファミリーマート、ミニストップ、セイコーマート)」（https://www.makuake.com/project/nexus-3d/sct/）
+  - 「前払となり、以下の支払方法に応じてお支払いいただくこととなります」（https://www.makuake.com/project/nexus-3d/sct/）
+  - 「クレジットカード：リターンの注文受付完了時において課金されます」（https://www.makuake.com/project/nexus-3d/sct/）
+  - 「コンビニ・ペイジー決済・銀行振込：注文が確定されしだい、お支払い番号を発行し、Eメールでお知らせしますので、お支払い番号の発行日を含めて7日以内かつプロジェクト終了日までに代金をお支払いください」（https://www.makuake.com/project/nexus-3d/sct/）
+  - 「お支払い期限を過ぎますとご注文が自動的にキャンセルとなりますのでご注意ください」（https://www.makuake.com/project/nexus-3d/sct/）
+  - 「成立したプロジェクトに関するリターン購入のキャンセルは商品に欠陥がある場合を除き、原則受け付けておりません」（https://www.makuake.com/project/nexus-3d/sct/）
+  - 「「印刷開始」「一時停止」「キャンセル」「リセット」」（https://camp-fire.jp/projects/429755/view?srsltid=AY6E961RlPsjnV6ZPrt8gQCL15CUAZAr5k_xkbfzCJwFmdT_LVsJExkf）
+  - 「操作は「印刷開始」「一時停止」「キャンセル」「リセット」の4つのボタンのみで行うためどなたでも簡単に印刷ができます」（https://prtimes.jp/main/html/rd/p/000000010.000063922.html）
+- 項目C_支援の形：
+  - 「目標金額は100,000円」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963km8hYPsD8fzu9rx7-sjPc7fxaKRYCZZDk3sM1iEWIgxmheL9W）
+  - 「支援総額が1万円未満：228円」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963km8hYPsD8fzu9rx7-sjPc7fxaKRYCZZDk3sM1iEWIgxmheL9W）
+  - 「支援総額が1万円以上：支援金額の2.27%」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963km8hYPsD8fzu9rx7-sjPc7fxaKRYCZZDk3sM1iEWIgxmheL9W）
+  - 「All-in方式では、目標金額の達成・未達成に関わらず1件でもご支援いただくとプロジェクトが実行され、リターンが届きます」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963km8hYPsD8fzu9rx7-sjPc7fxaKRYCZZDk3sM1iEWIgxmheL9W）
+  - 「目標金額は100,000円」（https://camp-fire.jp/projects/429755/view?srsltid=AY6E961RlPsjnV6ZPrt8gQCL15CUAZAr5k_xkbfzCJwFmdT_LVsJExkf）
+  - 「目標金額は700,000円」（https://camp-fire.jp/projects/160948/view?srsltid=AY6E96369z4VfgJXUHD1rJD1d5qDGj2cdCNFsVeSPtCwP4V3A7EsJ1Q_）
+  - 「目標金額：200,000円【達成！】」（https://prtimes.jp/main/html/rd/p/000000010.000063922.html）
+  - 「御支援総額500万円突破！ | 密閉型3Dプリンターに革命が！破格の高コスパ！」（https://greenfunding.jp/skhonpo/projects/8730/activities/37950）
+  - 「御支援総額500万円突破！」（https://greenfunding.jp/skhonpo/projects/8730/activities/37950）
+  - 「支援総額500万円」（https://greenfunding.jp/skhonpo/projects/8730/activities/37950）
+- 検索結果の抜粋：
+  - 「簡単導入できる【 国産大型 3Dプリンター 】を開発したい！！ — 簡単導入できる【 国産大型 3Dプリンター 】を開発したい！！ CAMPFIRE (キャンプファイヤー) https://camp-fire.jp > projects > view > backers」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963km8hYPsD8fzu9rx7-sjPc7fxaKRYCZZDk3sM1iEWIgxmheL9W）
+  - 「ホーム 3Dプリンター の決定版！ コスパ抜群でコンパクトな ... — ホーム 3Dプリンター の決定版！ コスパ抜群でコンパクトな ... CAMPFIRE (キャンプファイヤー) https://camp-fire.jp > ... > テクノロジー・ガジェット」（https://camp-fire.jp/projects/429755/view?srsltid=AY6E961RlPsjnV6ZPrt8gQCL15CUAZAr5k_xkbfzCJwFmdT_LVsJExkf）
+  - 「3Dプリンター を使って依頼された もの を作る — 3Dプリンター を使って依頼された もの を作る CAMPFIRE (キャンプファイヤー) https://camp-fire.jp > プロジェクトをさがす > チャレンジ」（https://camp-fire.jp/projects/160948/view?srsltid=AY6E96369z4VfgJXUHD1rJD1d5qDGj2cdCNFsVeSPtCwP4V3A7EsJ1Q_）
+  - 「2種のフィラメントを瞬時に切り替える 3Dプリンター ！欲しい ... — 2種のフィラメントを瞬時に切り替える 3Dプリンター ！欲しい ... CAMPFIRE (キャンプファイヤー) https://camp-fire.jp > ... > テクノロジー・ガジェット」（https://camp-fire.jp/projects/585276/view?srsltid=AY6E960HW_TXxE0M6VPENET1_CMXPNLnTdtGs2nmv6kVglTU_4YRT9jL）
+  - 「【お家で 3Dプリンター 】わずか10日で500万円の 支援 金を ... — 【お家で 3Dプリンター 】わずか10日で500万円の 支援 金を ... PR TIMES https://prtimes.jp > 商品サービス」（https://prtimes.jp/main/html/rd/p/000000010.000063922.html）
+  - 「何でも作れる!?本格的な 3Dプリンター で感動の物作りを ... — 何でも作れる!?本格的な 3Dプリンター で感動の物作りを ... クラウドファンディング - READYFOR https://readyfor.jp > projects > comments」（https://readyfor.jp/projects/7458/comments）
+  - 「低価格 3Dプリンター 「バッカニア」生産中止！ | 3DP id.arts — 低価格 3Dプリンター 「バッカニア」生産中止！ | 3DP id.arts アイディーアーツ株式会社 https://idarts.co.jp > Home > 最新情報」（https://idarts.co.jp/3dp/buccaneer-kickstarter-project-fails/?srsltid=AY6E961-G6r8jjXDlExdsdSKArTQ6Qc3CLZCerDdsKFM8VmDw382lyhf）
+
+## CAMPFIREの3Dプリンター支援者（CAMPFIRE 3D printer backers）
+- 文脈：C本体。同上
+- 項目2_払う困りごと：
+  - 「『 11/3達成‼ 』安価な大型3Dプリンターを開発し，日本の町工場や工房，個人の製作などあらゆるシーンにおいて簡単に大型造形を可能とする！！」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963b5SkRFkntmXbRkNGF_P1aCjPY5buNWqqsG6kT5w6oooTqiUkX）
+  - 「しかし、開発は日々失敗の連続です」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963b5SkRFkntmXbRkNGF_P1aCjPY5buNWqqsG6kT5w6oooTqiUkX）
+  - 「成功事例より失敗事例と原因について知りたいと考えております」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963b5SkRFkntmXbRkNGF_P1aCjPY5buNWqqsG6kT5w6oooTqiUkX）
+  - 「・安価なサーバーシステムの自作とWEBサービスの運用研究」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963b5SkRFkntmXbRkNGF_P1aCjPY5buNWqqsG6kT5w6oooTqiUkX）
+  - 「また，フィラメント重量0.5kg以内での造形なら複数の3Dプリントをオーダーしていただけます」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963b5SkRFkntmXbRkNGF_P1aCjPY5buNWqqsG6kT5w6oooTqiUkX）
+  - 「(サポート材や造形再試行時のフィラメント重量を含む)」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963b5SkRFkntmXbRkNGF_P1aCjPY5buNWqqsG6kT5w6oooTqiUkX）
+  - 「指定いただいた造形サイズを満たす大型3Dプリンターを設計開発し，L-P S FREE 3Dプリンター本体をお届けいたします」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963b5SkRFkntmXbRkNGF_P1aCjPY5buNWqqsG6kT5w6oooTqiUkX）
+  - 「✅自宅に1台欲しいけれど3Dプリンターは大きそうだからスペースが確保できない…」（https://camp-fire.jp/projects/429755/view?srsltid=AY6E962xkOcOlk3D2jGMNM_rfCdh0B7RWgcpl3U3dF_vPrQPVcYRgxwD）
+  - 「できるので、お家での時間も」（https://camp-fire.jp/projects/429755/view?srsltid=AY6E962xkOcOlk3D2jGMNM_rfCdh0B7RWgcpl3U3dF_vPrQPVcYRgxwD）
+  - 「・市販にはあまり無さそうな変わった模様のクリップが欲しい」（https://camp-fire.jp/projects/429755/view?srsltid=AY6E962xkOcOlk3D2jGMNM_rfCdh0B7RWgcpl3U3dF_vPrQPVcYRgxwD）
+  - 「皆様が欲しいと思ったもの（キャラクターやキーホルダー、部品などを）工業系の学生が3Dプリンターを使って作りたいと思います」（https://camp-fire.jp/projects/160948/view?srsltid=AY6E960HALDlT99CqSB4Kp7NtoXYXUxzRVn5fUu0CXQ1__FV3dt1GCq5）
+  - 「そこで、私は3Dプリンターを使い、皆様の「こんなものが欲しい」や、「こんなものを作って欲しい」などがあれば作りたいと思い、このプロジェクトを立ち上げました」（https://camp-fire.jp/projects/160948/view?srsltid=AY6E960HALDlT99CqSB4Kp7NtoXYXUxzRVn5fUu0CXQ1__FV3dt1GCq5）
+  - 「リターンは、支援していただいた方に作って欲しいキャラクターを3Dプリンターで作り上げ、プレゼントをしたいと思います」（https://camp-fire.jp/projects/160948/view?srsltid=AY6E960HALDlT99CqSB4Kp7NtoXYXUxzRVn5fUu0CXQ1__FV3dt1GCq5）
+  - 「Akiraちゃんねる📻AIを使って時間とお金を生み出すラジオ📻【平日配信】」（https://listen.style/p/scam/6nfwfx8f）
+- 項目3_目の高さ：
+  - 「支援者一覧 - 簡単導入できる【 国産大型3Dプリンター 】を開発したい！！ - CAMPFIRE (キャンプファイヤー)」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963b5SkRFkntmXbRkNGF_P1aCjPY5buNWqqsG6kT5w6oooTqiUkX）
+  - 「支援者：12人」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963b5SkRFkntmXbRkNGF_P1aCjPY5buNWqqsG6kT5w6oooTqiUkX）
+  - 「支援者：2人」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963b5SkRFkntmXbRkNGF_P1aCjPY5buNWqqsG6kT5w6oooTqiUkX）
+  - 「支援者：1人」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963b5SkRFkntmXbRkNGF_P1aCjPY5buNWqqsG6kT5w6oooTqiUkX）
+  - 「3Dデータは支援者様ご本人がご用意ください」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963b5SkRFkntmXbRkNGF_P1aCjPY5buNWqqsG6kT5w6oooTqiUkX）
+  - 「支援者：0人」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963b5SkRFkntmXbRkNGF_P1aCjPY5buNWqqsG6kT5w6oooTqiUkX）
+  - 「支援者：3人」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963b5SkRFkntmXbRkNGF_P1aCjPY5buNWqqsG6kT5w6oooTqiUkX）
+  - 「支援者：5人」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963b5SkRFkntmXbRkNGF_P1aCjPY5buNWqqsG6kT5w6oooTqiUkX）
+  - 「支援者一覧 - 熊本市に3Dプリンタカフェ！モデラーのための拠点を創設するプロジェクト - CAMPFIRE (キャンプファイヤー)」（https://camp-fire.jp/projects/776305/view/backers?srsltid=AY6E963pmRKKGbCqCrOcXhX8N69TZft2sYrxzU4riEBY5f2nx5H2Qm0f）
+  - 「支援者：2人」（https://camp-fire.jp/projects/776305/view/backers?srsltid=AY6E963pmRKKGbCqCrOcXhX8N69TZft2sYrxzU4riEBY5f2nx5H2Qm0f）
+  - 「支援者：0人」（https://camp-fire.jp/projects/776305/view/backers?srsltid=AY6E963pmRKKGbCqCrOcXhX8N69TZft2sYrxzU4riEBY5f2nx5H2Qm0f）
+  - 「支援者：1人」（https://camp-fire.jp/projects/776305/view/backers?srsltid=AY6E963pmRKKGbCqCrOcXhX8N69TZft2sYrxzU4riEBY5f2nx5H2Qm0f）
+  - 「今回取り上げたのは、2万人以上の支援者から3億円以上を集めた小型プリンターPrinCubeをめぐるトラブルです」（https://listen.style/p/scam/6nfwfx8f）
+  - 「今回注目したのは、支援者2万人以上、合計3億円以上集めた小型プリンタープリンキューブをめぐるトラブル、」（https://listen.style/p/scam/6nfwfx8f）
+  - 「なんと2万人以上の支援者から3億円以上の支援金を集めました」（https://listen.style/p/scam/6nfwfx8f）
+- 項目4_比較相手：
+  - 「私自身もネットでお買い物をする時、そういう時の方がむしろ口コミとかよく調べていて、値段の比較とかもしていて、」（https://listen.style/p/scam/6nfwfx8f）
+  - 「クラウドファウンディング自体が比較的新しいサービスなので、トラブルに巻き込まれた時に、どこに相談したらお金が返ってくるのか、どう対応したらいいのかなど、情報がとっても少ないんですよね」（https://listen.style/p/scam/6nfwfx8f）
+- 項目5_選ばれない理由：
+  - 「※初期不良以外に関する返品・返金はお受けいたしかねます」（https://camp-fire.jp/projects/429755/view?srsltid=AY6E962xkOcOlk3D2jGMNM_rfCdh0B7RWgcpl3U3dF_vPrQPVcYRgxwD）
+  - 「このクラウドファウンディングの募集期間は2020年の2月5日から3月末までだったので、募集開始後すぐに支援したのに、5ヶ月以上経ってもいつ届くか明確な説明がなかったということにちょっと不満を感じているようですね」（https://listen.style/p/scam/6nfwfx8f）
+  - 「そして半年以上たって次第にやっと届きましたという人も増えてきた一方で、プリンターは届いたけどインクが届かず使えない、製品が届いたと思ったら初期不良だった、」（https://listen.style/p/scam/6nfwfx8f）
+- 項目6_聞いてくること：
+  - 「(サポート材や造形再試行時のフィラメント重量を含む)」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963b5SkRFkntmXbRkNGF_P1aCjPY5buNWqqsG6kT5w6oooTqiUkX）
+  - 「※出力が難しいデータの場合サポート材をつけた状態で発送いたします」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963b5SkRFkntmXbRkNGF_P1aCjPY5buNWqqsG6kT5w6oooTqiUkX）
+  - 「※カスタマーサポートは日本語にて対応いたします」（https://camp-fire.jp/projects/429755/view?srsltid=AY6E962xkOcOlk3D2jGMNM_rfCdh0B7RWgcpl3U3dF_vPrQPVcYRgxwD）
+  - 「耐性インクがないと本来の使用用途の意味がないので、保証を申し出ようと思い、プリンターを開封していません」（https://listen.style/p/scam/6nfwfx8f）
+  - 「現状がどうなっているのか、どんな対応をしているのか、この番組でもキャンプファイアに質問を投げかけてみました」（https://listen.style/p/scam/6nfwfx8f）
+  - 「この番組で投げかけた質問に答えることが難しかったとしても、こういう理由で今はコメントできないとか、少しでも説明していただければよかったなって思います」（https://listen.style/p/scam/6nfwfx8f）
+  - 「クラウドファウンディングの運営会社には、ぜひとも支援者の質問に積極的に答えたり、不安を解消するような取り組みをしていってほしいなと思いました」（https://listen.style/p/scam/6nfwfx8f）
+  - 「◆ご質問、ご感想...」（https://listen.style/p/scam/6nfwfx8f）
+- 項目7_払う額：
+  - 「目標金額は100,000円」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963b5SkRFkntmXbRkNGF_P1aCjPY5buNWqqsG6kT5w6oooTqiUkX）
+  - 「L-P S 2000Wのリターン品を追加いたしました」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963b5SkRFkntmXbRkNGF_P1aCjPY5buNWqqsG6kT5w6oooTqiUkX）
+  - 「支援総額が1万円未満：228円」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963b5SkRFkntmXbRkNGF_P1aCjPY5buNWqqsG6kT5w6oooTqiUkX）
+  - 「支援総額が1万円以上：支援金額の2.27%」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963b5SkRFkntmXbRkNGF_P1aCjPY5buNWqqsG6kT5w6oooTqiUkX）
+  - 「All-in方式では、目標金額の達成・未達成に関わらず1件でもご支援いただくとプロジェクトが実行され、リターンが届きます」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963b5SkRFkntmXbRkNGF_P1aCjPY5buNWqqsG6kT5w6oooTqiUkX）
+  - 「目標金額は100,000円」（https://camp-fire.jp/projects/429755/view?srsltid=AY6E962xkOcOlk3D2jGMNM_rfCdh0B7RWgcpl3U3dF_vPrQPVcYRgxwD）
+  - 「』という商品は、3Dプリンターを使ってみたいけど、様々なハードルによってその一歩が踏み出せなかった、そんな方にぜひ手に取っていただきたい製品です」（https://camp-fire.jp/projects/429755/view?srsltid=AY6E962xkOcOlk3D2jGMNM_rfCdh0B7RWgcpl3U3dF_vPrQPVcYRgxwD）
+  - 「2023年 2月下旬 リターン発送」（https://camp-fire.jp/projects/429755/view?srsltid=AY6E962xkOcOlk3D2jGMNM_rfCdh0B7RWgcpl3U3dF_vPrQPVcYRgxwD）
+  - 「目標金額は700,000円」（https://camp-fire.jp/projects/160948/view?srsltid=AY6E960HALDlT99CqSB4Kp7NtoXYXUxzRVn5fUu0CXQ1__FV3dt1GCq5）
+  - 「3Dプリンタ 約10万円」（https://camp-fire.jp/projects/160948/view?srsltid=AY6E960HALDlT99CqSB4Kp7NtoXYXUxzRVn5fUu0CXQ1__FV3dt1GCq5）
+  - 「ノートパソコン 約20万円」（https://camp-fire.jp/projects/160948/view?srsltid=AY6E960HALDlT99CqSB4Kp7NtoXYXUxzRVn5fUu0CXQ1__FV3dt1GCq5）
+  - 「その他工具、材料等が10万円」（https://camp-fire.jp/projects/160948/view?srsltid=AY6E960HALDlT99CqSB4Kp7NtoXYXUxzRVn5fUu0CXQ1__FV3dt1GCq5）
+  - 「リターンは、支援していただいた方に作って欲しいキャラクターを3Dプリンターで作り上げ、プレゼントをしたいと思います」（https://camp-fire.jp/projects/160948/view?srsltid=AY6E960HALDlT99CqSB4Kp7NtoXYXUxzRVn5fUu0CXQ1__FV3dt1GCq5）
+  - 「目標金額は900,000円」（https://camp-fire.jp/projects/776305/view/backers?srsltid=AY6E963pmRKKGbCqCrOcXhX8N69TZft2sYrxzU4riEBY5f2nx5H2Qm0f）
+  - 「手数料0円から実施可能」（https://camp-fire.jp/projects/776305/view/backers?srsltid=AY6E963pmRKKGbCqCrOcXhX8N69TZft2sYrxzU4riEBY5f2nx5H2Qm0f）
+- 項目8_導入後の変化：
+  - 「』という商品は、3Dプリンターを使ってみたいけど、様々なハードルによってその一歩が踏み出せなかった、そんな方にぜひ手に取っていただきたい製品です」（https://camp-fire.jp/projects/429755/view?srsltid=AY6E962xkOcOlk3D2jGMNM_rfCdh0B7RWgcpl3U3dF_vPrQPVcYRgxwD）
+  - 「商品開封前には必ずお届けのリターンに貼付されたラベルや注意書きをご確認ください」（https://camp-fire.jp/projects/776305/view/backers?srsltid=AY6E963pmRKKGbCqCrOcXhX8N69TZft2sYrxzU4riEBY5f2nx5H2Qm0f）
+  - 「2月7日に支援してて、向こうからファーストバッジで発送だって言ってきているのに、嘘の連絡ばかりしてきて、後に支援した人の方が早く到着したりして、管理どうなってんだ」（https://listen.style/p/scam/6nfwfx8f）
+  - 「耐性インクがないと本来の使用用途の意味がないので、保証を申し出ようと思い、プリンターを開封していません」（https://listen.style/p/scam/6nfwfx8f）
+  - 「感想等、Twitterのハッシュタグにぜひ...」（https://listen.style/p/scam/6nfwfx8f）
+  - 「◆ご質問、ご感想...」（https://listen.style/p/scam/6nfwfx8f）
+- 項目9_決め方：
+  - 「「印刷開始」「一時停止」「キャンセル」「リセット」」（https://camp-fire.jp/projects/429755/view?srsltid=AY6E962xkOcOlk3D2jGMNM_rfCdh0B7RWgcpl3U3dF_vPrQPVcYRgxwD）
+- 項目C_支援の形：
+  - 「目標金額は100,000円」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963b5SkRFkntmXbRkNGF_P1aCjPY5buNWqqsG6kT5w6oooTqiUkX）
+  - 「支援総額が1万円未満：228円」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963b5SkRFkntmXbRkNGF_P1aCjPY5buNWqqsG6kT5w6oooTqiUkX）
+  - 「支援総額が1万円以上：支援金額の2.27%」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963b5SkRFkntmXbRkNGF_P1aCjPY5buNWqqsG6kT5w6oooTqiUkX）
+  - 「All-in方式では、目標金額の達成・未達成に関わらず1件でもご支援いただくとプロジェクトが実行され、リターンが届きます」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963b5SkRFkntmXbRkNGF_P1aCjPY5buNWqqsG6kT5w6oooTqiUkX）
+  - 「目標金額は100,000円」（https://camp-fire.jp/projects/429755/view?srsltid=AY6E962xkOcOlk3D2jGMNM_rfCdh0B7RWgcpl3U3dF_vPrQPVcYRgxwD）
+  - 「目標金額は700,000円」（https://camp-fire.jp/projects/160948/view?srsltid=AY6E960HALDlT99CqSB4Kp7NtoXYXUxzRVn5fUu0CXQ1__FV3dt1GCq5）
+  - 「目標金額は900,000円」（https://camp-fire.jp/projects/776305/view/backers?srsltid=AY6E963pmRKKGbCqCrOcXhX8N69TZft2sYrxzU4riEBY5f2nx5H2Qm0f）
+  - 「支援総額が1万円未満：228円」（https://camp-fire.jp/projects/776305/view/backers?srsltid=AY6E963pmRKKGbCqCrOcXhX8N69TZft2sYrxzU4riEBY5f2nx5H2Qm0f）
+  - 「支援総額が1万円以上：支援金額の2.27%」（https://camp-fire.jp/projects/776305/view/backers?srsltid=AY6E963pmRKKGbCqCrOcXhX8N69TZft2sYrxzU4riEBY5f2nx5H2Qm0f）
+  - 「All-in方式では、目標金額の達成・未達成に関わらず1件でもご支援いただくとプロジェクトが実行され、リターンが届きます」（https://camp-fire.jp/projects/776305/view/backers?srsltid=AY6E963pmRKKGbCqCrOcXhX8N69TZft2sYrxzU4riEBY5f2nx5H2Qm0f）
+- 検索結果の抜粋：
+  - 「簡単導入できる【 国産大型 3Dプリンター 】を開発したい！！ — 簡単導入できる【 国産大型 3Dプリンター 】を開発したい！！ CAMPFIRE (キャンプファイヤー) https://camp-fire.jp > projects > view > backers」（https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E963b5SkRFkntmXbRkNGF_P1aCjPY5buNWqqsG6kT5w6oooTqiUkX）
+  - 「ホーム 3Dプリンター の決定版！ コスパ抜群でコンパクトな ... — ホーム 3Dプリンター の決定版！ コスパ抜群でコンパクトな ... CAMPFIRE (キャンプファイヤー) https://camp-fire.jp > ... > テクノロジー・ガジェット」（https://camp-fire.jp/projects/429755/view?srsltid=AY6E962xkOcOlk3D2jGMNM_rfCdh0B7RWgcpl3U3dF_vPrQPVcYRgxwD）
+  - 「3Dプリンター を使って依頼された もの を作る — 3Dプリンター を使って依頼された もの を作る CAMPFIRE (キャンプファイヤー) https://camp-fire.jp > プロジェクトをさがす > チャレンジ」（https://camp-fire.jp/projects/160948/view?srsltid=AY6E960HALDlT99CqSB4Kp7NtoXYXUxzRVn5fUu0CXQ1__FV3dt1GCq5）
+  - 「熊本市に 3Dプリンタ カフェ！モデラーのための拠点を創設 ... — 熊本市に 3Dプリンタ カフェ！モデラーのための拠点を創設 ... CAMPFIRE (キャンプファイヤー) https://camp-fire.jp > projects > view > backers」（https://camp-fire.jp/projects/776305/view/backers?srsltid=AY6E963pmRKKGbCqCrOcXhX8N69TZft2sYrxzU4riEBY5f2nx5H2Qm0f）
+  - 「2種のフィラメントを瞬時に切り替える 3Dプリンター ！欲しい ... — 2種のフィラメントを瞬時に切り替える 3Dプリンター ！欲しい ... CAMPFIRE (キャンプファイヤー) https://camp-fire.jp > ... > テクノロジー・ガジェット」（https://camp-fire.jp/projects/585276/view?srsltid=AY6E960ELx7sHSvJJky-LExMUWV9FLj0GSykLPDdwLcuHDCamDJn3SPC）
+- 項目1_分母：記載なし（読んだ31頁・検索13回）
+
+## Kickstarterの3Dプリンターバッカー（Kickstarter 3D printer backers）
+- 文脈：C本体。海外の支援額分布・コメント・遅延への不満
+- 項目1_分母：記載なし（読んだ30頁・検索13回）
+- 項目2_払う困りごと：記載なし（読んだ30頁・検索13回）
+- 項目3_目の高さ：記載なし（読んだ30頁・検索13回）
+- 項目4_比較相手：記載なし（読んだ30頁・検索13回）
+- 項目5_選ばれない理由：記載なし（読んだ30頁・検索13回）
+- 項目6_聞いてくること：記載なし（読んだ30頁・検索13回）
+- 項目7_払う額：記載なし（読んだ30頁・検索13回）
+- 項目8_導入後の変化：記載なし（読んだ30頁・検索13回）
+- 項目9_決め方：記載なし（読んだ30頁・検索13回）
+- 項目C_支援の形：記載なし（読んだ30頁・検索13回）
+
+## GREEN FUNDINGの3Dプリンター支援者（GREEN FUNDING 3D printer backers）
+- 文脈：C。同上
+- 項目6_聞いてくること：
+  - 「FAQ about these campaigns」（https://www.gizmocrowd.com/post/3-best-3d-printers-for-small-business-on-kickstarter-this-week）
+- 項目1_分母：記載なし（読んだ32頁・検索13回）
+- 項目2_払う困りごと：記載なし（読んだ32頁・検索13回）
+- 項目3_目の高さ：記載なし（読んだ32頁・検索13回）
+- 項目4_比較相手：記載なし（読んだ32頁・検索13回）
+- 項目5_選ばれない理由：記載なし（読んだ32頁・検索13回）
+- 項目7_払う額：記載なし（読んだ32頁・検索13回）
+- 項目8_導入後の変化：記載なし（読んだ32頁・検索13回）
+- 項目9_決め方：記載なし（読んだ32頁・検索13回）
+- 項目C_支援の形：記載なし（読んだ32頁・検索13回）
+
+## 卓上3Dプリンターの購入者レビュー（desktop 3D printer buyer reviews）
+- 文脈：Cの比較層。買った後の不満・返品理由
+- 項目4_比較相手：
+  - 「This 3D printer has to be ranked at or near the top of pretty much every 3D printer review site you will come across. Almost every review you will read, whether it be from Amazon where the last time I checked, 92 out of 97」（https://3dprint.com/55890/buy-3d-printer-cheap/）
+- 項目1_分母：記載なし（読んだ30頁・検索13回）
+- 項目2_払う困りごと：記載なし（読んだ30頁・検索13回）
+- 項目3_目の高さ：記載なし（読んだ30頁・検索13回）
+- 項目5_選ばれない理由：記載なし（読んだ30頁・検索13回）
+- 項目6_聞いてくること：記載なし（読んだ30頁・検索13回）
+- 項目7_払う額：記載なし（読んだ30頁・検索13回）
+- 項目8_導入後の変化：記載なし（読んだ30頁・検索13回）
+- 項目9_決め方：記載なし（読んだ30頁・検索13回）
+- 項目C_支援の形：記載なし（読んだ30頁・検索13回）

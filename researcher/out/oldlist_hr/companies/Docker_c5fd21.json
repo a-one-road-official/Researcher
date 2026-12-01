@@ -1,0 +1,1809 @@
+{
+ "name": "Docker",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Technology / B2B Infrastructure｜未接触",
+ "researched_at": "2026-12-01T05:06:28.957509+00:00",
+ "official_url": "https://www.docker.com/",
+ "identified_by": "given",
+ "profile": {
+  "料金": [
+   {
+    "label": "ユーザーあたりの月額料金（月額プラン）",
+    "value": "$0 $11 $16 – 含まれない内容",
+    "url": "https://www.docker.com/ja-jp/pricing/",
+    "pass": 1
+   },
+   {
+    "label": "ユーザーあたりの月額料金（年間プラン）",
+    "value": "– 含まれない内容 $9 $15 $24",
+    "url": "https://www.docker.com/ja-jp/pricing/",
+    "pass": 1
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$415M",
+    "url": "https://exa.ai/exapedia/docker",
+    "pass": 3
+   },
+   {
+    "label": "Total funding",
+    "value": "$105,000,000",
+    "url": "https://prospeo.io/c/docker-inc-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2013",
+    "url": "https://exa.ai/exapedia/docker",
+    "pass": 3
+   },
+   {
+    "label": "Founded",
+    "value": "Founded：2013",
+    "url": "https://prospeo.io/c/docker-inc-revenue",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$139,000",
+    "url": "https://prospeo.io/c/docker-inc-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "144 Townsend Street, San Francisco, California 94107, US",
+    "url": "https://prospeo.io/c/docker-inc-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Start from images that are already clean. Docker Hardened Images arrive with near-zero CVEs, a signed SBOM, and provenance you can verify, so audits don’t turn into scrambles.",
+    "url": "https://www.docker.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Principal Scientist, Adobe",
+    "url": "https://www.docker.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prove your AI agent guardrails work",
+    "url": "https://www.docker.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by more than 20 million developers, Docker helps development teams and enterprises simplify the complexity of AI-native development with integrated",
+    "url": "https://www.docker.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "To realize our desired outcomes, we maintain focus on the goals we set. We take ownership of our work while also leaning on the expertise of others. When tough choices need to be made, we think critically about their implications and commit to decisions that get us closer to the intended results. And if tasks drift from our North Star, we pivot and communicate to realign our day to day priorities.",
+    "url": "https://www.docker.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Marketing Officer",
+    "url": "https://www.docker.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "President & Chief Operating Officer",
+    "url": "https://www.docker.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Become a Docker Partner | Docker Partner Programs",
+    "url": "https://www.docker.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Agentic AI is opening a once-in-a-decade market opportunity. Docker gives enterprises a governed path to run AI agents with real autonomy, and gives our partners a fast-growing new business to build alongside us.",
+    "url": "https://www.docker.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "That reach is now extending into the agentic era — every partner conversation starts from a platform base builders already run in production, not a cold introduction.",
+    "url": "https://www.docker.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Integrate your platform with Docker Desktop, Hub, and Scout, put your product in front of 20M+ developers, and co-market joint solutions.",
+    "url": "https://www.docker.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Systems integrators and services firms that help enterprises adopt, secure, and scale containerized and agentic workloads with Docker.",
+    "url": "https://www.docker.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Resellers, VARs, and distributors who bring Docker Business, Scout, and Hardened Images to customers with local support, procurement, and expertise.",
+    "url": "https://www.docker.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Cloud providers who bring Docker’s developer experience and secure software supply chain natively into their platforms and marketplaces.",
+    "url": "https://www.docker.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Build on the platform enterprises already trust",
+    "url": "https://www.docker.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Docker reaches 20M+ developers and is becoming the governed layer enterprises rely on to put AI agents into production. That opportunity is now open to our partners.",
+    "url": "https://www.docker.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Join Docker Partner Program",
+    "url": "https://www.docker.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Docker Desktop and Docker Hub put your product in front of 20M+ developers worldwide.",
+    "url": "https://www.docker.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Build on the platform enterprises trust to give AI agents governed autonomy as teams adopt Sandboxes, the MCP Gateway, and AI Governance.",
+    "url": "https://www.docker.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Co-sell with our enterprise team",
+    "url": "https://www.docker.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Deal registration protection, joint pipeline reviews, and warm introductions to enterprise accounts.",
+    "url": "https://www.docker.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Technical training, certification paths, and dedicated partner engineering support.",
+    "url": "https://www.docker.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing funds & joint GTM, built together",
+    "url": "https://www.docker.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Access to MDF, co-branded campaigns, and joint go-to-market programs.",
+    "url": "https://www.docker.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "In the agentic era, you can’t govern what you can’t see. Docker gives teams a secure, consistent runtime for AI agents, and Datadog gives them visibility into how those agents actually behave in production including the tool calls, the costs, the failure modes. Together that’s a complete picture. The Docker Partner Program gives our joint partners a clear path to deliver it.",
+    "url": "https://www.docker.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "AI agents install packages faster than any human can review them, and attackers have noticed. Socket Firewall runs inside Docker Sandboxes and screens every npm and pip install in the isolated environments where agents work, stopping malicious packages before they execute. We’re glad to join the Docker Partner Program and bring that protection to our joint customers.",
+    "url": "https://www.docker.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise Solutions | Docker",
+    "url": "https://www.docker.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Docker gives every team one standard from laptop to production. Run agents inside your boundaries and build images from source.",
+    "url": "https://www.docker.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "MCP Enterprise Gateway",
+    "url": "https://www.docker.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Developers on one approved MCP catalog",
+    "url": "https://www.docker.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Start from images that are clean at the source. Prove what you ship.",
+    "url": "https://www.docker.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Docker Hardened Images are built and patched from source with near-zero known vulnerabilities (CVEs). They ship with SBOMs, provenance and VEX data attached. They stay patched past end of life.",
+    "url": "https://www.docker.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Fewer CVEs after moving to Docker Hardened Images, with a proof of concept in the first week.",
+    "url": "https://www.docker.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "One standard from laptop to production.",
+    "url": "https://www.docker.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Docker Hub is one registry for images, models and MCP servers, with the access controls your organization sets. Docker Sandbox Kits give an agent its tools and network rules from an open specification, and nothing unapproved reaches a build.",
+    "url": "https://www.docker.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Docker’s CVE justifications let us present results to our engineering team credibly.",
+    "url": "https://www.docker.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Docker Sandboxes let agents have the autonomy to do long-running tasks without compromising safety.",
+    "url": "https://www.docker.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "What does Docker offer enterprises?",
+    "url": "https://www.docker.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Each agent runs in its own sandbox. Docker AI Governance sets network, file and MCP policy centrally and enforces it when developers sign in, with no per-machine setup. MCP Enterprise Gateway adds identity, policy and audit to every tool call.",
+    "url": "https://www.docker.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Minimal container images with near-zero known vulnerabilities (CVEs), built and patched from upstream source on Alpine and Debian. Each ships with a software bill of materials (SBOM), SLSA Build Level 3 provenance and OpenVEX data showing which vulnerabilities affect you. The full catalog is free under Apache 2.0.",
+    "url": "https://www.docker.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "What do DHI Select and Enterprise add?",
+    "url": "https://www.docker.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Images carry a verifiable record of what they contain and how they were built, policy decisions are recorded, and Docker Business is SOC 2 Type 2 and ISO 27001 certified, so reviewers get proof instead of promises.",
+    "url": "https://www.docker.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Results from a global survey of 800+ technology leaders, platform engineers, and developers, this report reveals what’s holding back enterprise-grade adoption of AI.",
+    "url": "https://www.docker.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Update monolithic infrastructure to containerized approach with Docker Business.",
+    "url": "https://www.docker.com/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Walmart’s Practical Guide to ML Web App Deployment Using Docker and Kubernetes",
+    "url": "https://www.docker.com/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Leveraging Docker Desktop to easily test functions and explore configurations and experimentations to prevent major code, Docker configuration or cluster-related issues.",
+    "url": "https://www.docker.com/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Aubrey Chipman and Roberto Perez Alcolea from Netflix discuss challenges to developer productivity by addressing frequent interruptions, slow builds, and flaky tests",
+    "url": "https://www.docker.com/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Implement Docker and Testcontainers Cloud to optimize testing processes, reduce flaky tests, and reduce build times.",
+    "url": "https://www.docker.com/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Developers often face inefficiencies with disjointed tools and environments, slowing down project timelines and increasing frustration.",
+    "url": "https://www.docker.com/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Justin Cormack demonstrated at Build 2024 how Docker Desktop and Microsoft Dev Box unify development environments, boosting efficiency and productivity.",
+    "url": "https://www.docker.com/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "IDOM is one of Japan’s largest vehicle buyers and retailers. It operates approximately 460 locations nationwide under the Gulliver brand, purchasing and selling used vehicles across Japan.",
+    "url": "https://www.docker.com/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "When a company sends a reward through Tremendous, it is trusting that the money arrives and that nothing rides along with it. From research teams at MIT and Google to marketing and HR programs at global brands, over 24,000 organizations use Tremendous to send payouts as money, prepaid cards, and gift cards to recipients across 230 countries.",
+    "url": "https://www.docker.com/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "InCred Group is a diversified financial services firm headquartered in Mumbai, boasting a workforce of over 3500+ employees and 170+ branches across India. Founded in 2017, InCred set out to deliver inclusive finance to underserved sectors in India.",
+    "url": "https://www.docker.com/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "NTT DATA INTRAMART, born from an internal venture at NTT Data, is a recognized leader in enterprise digital transformation through its low-code platform “intra-mart.” With over 10,000 customers and the top domestic share in workflow/BPM for 17 consecutive years, NTT DATA INTRAMART delivers agility without compromising control.",
+    "url": "https://www.docker.com/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Operational inefficiencies are common across all industries and company sizes, but these issues can be particularly acute in the cybersecurity sector. Siimpl, a cloud-first solutions provider, assisted an East Coast-based cybersecurity company in overcoming significant bottlenecks in its engineering operations.",
+    "url": "https://www.docker.com/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "How Exodus Orbitals Simplifies Satellite and Space Prototyping with Docker",
+    "url": "https://www.docker.com/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Exodus Orbitals offers a “satellite-as-a-service” platform, allowing businesses and developers to host and run satellite applications in space. The company provides rentable satellite services, allowing users to develop, test, and deploy satellite software without needing costly hardware, thereby lowering entry barriers.",
+    "url": "https://www.docker.com/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "At Docker, we’re constantly looking for ways to improve how we develop and deploy applications. As a leading company in containerization technology, we strive to simplify complex workflows, enhance the developer experience, and accelerate innovation.",
+    "url": "https://www.docker.com/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Stride was approached by a leading American e-commerce company, dominating its sector with an annual revenue of $8 billion. Faced with a critical technical challenge, their PHP codebase had accumulated over 17,000 linting errors.",
+    "url": "https://www.docker.com/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "How JWP Balances Dev and Security Priorities with Docker Scout",
+    "url": "https://www.docker.com/customer-stories/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Start from images that are already clean. Docker Hardened Images arrive with near-zero CVEs, a signed SBOM, and provenance you can verify, so audits don’t turn into scrambles.",
+    "url": "https://www.docker.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fortune 500 companies that run on Docker",
+    "url": "https://www.docker.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fortune 500 companies that run on Docker:",
+    "url": "https://www.docker.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Officer",
+    "url": "https://www.docker.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Docker を利用しているFortune 500企業",
+    "url": "https://www.docker.com/ja-jp/",
+    "pass": 1
+   },
+   {
+    "quote": "Your images, registries and CI carry over as they are.",
+    "url": "https://www.docker.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Images carry a verifiable record of what they contain and how they were built, policy decisions are recorded, and Docker Business is SOC 2 Type 2 and ISO 27001 certified, so reviewers get proof instead of promises.",
+    "url": "https://www.docker.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Walmart Global Tech employees",
+    "url": "https://www.docker.com/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "When a company sends a reward through Tremendous, it is trusting that the money arrives and that nothing rides along with it. From research teams at MIT and Google to marketing and HR programs at global brands, over 24,000 organizations use Tremendous to send payouts as money, prepaid cards, and gift cards to recipients across 230 countries.",
+    "url": "https://www.docker.com/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "InCred Group is a diversified financial services firm headquartered in Mumbai, boasting a workforce of over 3500+ employees and 170+ branches across India. Founded in 2017, InCred set out to deliver inclusive finance to underserved sectors in India.",
+    "url": "https://www.docker.com/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Exodus Orbitals offers a “satellite-as-a-service” platform, allowing businesses and developers to host and run satellite applications in space. The company provides rentable satellite services, allowing users to develop, test, and deploy satellite software without needing costly hardware, thereby lowering entry barriers.",
+    "url": "https://www.docker.com/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Stride was approached by a leading American e-commerce company, dominating its sector with an annual revenue of $8 billion. Faced with a critical technical challenge, their PHP codebase had accumulated over 17,000 linting errors.",
+    "url": "https://www.docker.com/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Individual developers can run agents in sandboxes on their own machine at no cost. Centralized controls, MCP Gateway and org-wide policies are part of AI Governance, which is priced per organization.",
+    "url": "https://www.docker.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Join the Docker community to connect with other developers, share knowledge, and get support. Engage in discussions, contribute to projects, and be part of a vibrant ecosystem.",
+    "url": "https://www.docker.com/products/docker-desktop/",
+    "pass": 1
+   },
+   {
+    "quote": "Do not rearrange the elements",
+    "url": "https://www.docker.com/company/newsroom/media-resources/",
+    "pass": 1
+   },
+   {
+    "quote": ". We believe that a great workplace is one where individuals feel trusted, supported, and empowered to do their best work. Whether you’re designing user interfaces, shipping code, or helping customers succeed, you’ll be part of a team that values collaboration, inclusion, and continuous learning.",
+    "url": "https://www.docker.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "We’re open and honest with our employees. No spin, no information hoarding. We believe people do better work when they understand the full picture.",
+    "url": "https://www.docker.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "“I really appreciated how smooth it was getting started at Docker. The onboarding team was awesome, and Docker’s remote-first culture really shows in how they support employees with things like the home office budget, an easy onboarding experience, and training allowances that support learning and growing your skills. The medical benefits are also some of the best I’ve seen!”",
+    "url": "https://www.docker.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "We believe taking care of our people is just as important as building great products. Our benefits are designed to support every part of your life, personal and professional",
+    "url": "https://www.docker.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "100% company paid medical premiums for employees and dependents",
+    "url": "https://www.docker.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "People join Docker to do meaningful work that empowers developers worldwide—while being part of a team that values diverse perspectives, offers great perks and benefits, and provides strong support from day one. It’s a place where your voice matters and your impact is real.",
+    "url": "https://www.docker.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Arrive with enablement",
+    "url": "https://www.docker.com/partners/channel/",
+    "pass": 1
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/docker/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Docker: revenue, CEO, employees, and company profile (2026) | Exa",
+    "url": "https://exa.ai/exapedia/docker",
+    "pass": 3
+   },
+   {
+    "quote": "Chief Revenue Officer",
+    "url": "https://exa.ai/exapedia/docker",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Docker have?",
+    "url": "https://exa.ai/exapedia/docker",
+    "pass": 3
+   },
+   {
+    "quote": "Docker, Inc Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/docker-inc-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Docker, Inc Revenue",
+    "url": "https://prospeo.io/c/docker-inc-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Docker, Inc",
+    "url": "https://prospeo.io/c/docker-inc-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/docker-inc-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/docker-inc-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/docker-inc-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Docker, Inc?",
+    "url": "https://prospeo.io/c/docker-inc-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Docker, Inc generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/docker-inc-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/docker-inc-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/docker-inc-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Docker, Inc have?",
+    "url": "https://prospeo.io/c/docker-inc-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/docker-inc-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 2: Schematic diagram created by Sofria. Arrows indicate the flow of creation and launching.",
+    "url": "https://note.com/negiosan/n/ne36554a0f947?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "→ Highly worth trying wslc. We recommend verifying it as soon as the Preview arrives.",
+    "url": "https://note.com/zephel01/n/n7f78844f4248?hl=en",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by more than 20 million developers, Docker helps development teams and enterprises simplify the complexity of AI-native development with integrated",
+    "url": "https://www.docker.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by over 90 of the Fortune 100",
+    "url": "https://www.docker.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "How Docker Transforms Software Delivery at The Warehouse Group",
+    "url": "https://www.docker.com/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "TEL AVIV/PALO ALTO, CA – March 13, 2026 — NanoCo, creators of NanoClaw, the secure open-source AI agent platform, and Docker, Inc., the platform used by millions of developers to build, ship, and run software, today announced that they are integrating NanoClaw with Docker Sandboxes.",
+    "url": "https://www.docker.com/company/newsroom/",
+    "pass": 1
+   },
+   {
+    "quote": "DockerがThe Warehouse Groupのソフトウェアデリバリーをどのように変革するか",
+    "url": "https://www.docker.com/ja-jp/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/docker/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study 1: Gilt Groupe (2014)",
+    "url": "https://medium.com/@mahakmakkar621/how-companies-are-leveraging-docker-real-world-case-studies-212a83d0444e",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study 2: PayPal (2017)",
+    "url": "https://medium.com/@mahakmakkar621/how-companies-are-leveraging-docker-real-world-case-studies-212a83d0444e",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study 3: ING (2016)",
+    "url": "https://medium.com/@mahakmakkar621/how-companies-are-leveraging-docker-real-world-case-studies-212a83d0444e",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study 4: Spotify (2015)",
+    "url": "https://medium.com/@mahakmakkar621/how-companies-are-leveraging-docker-real-world-case-studies-212a83d0444e",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study 5: ADP (2019)",
+    "url": "https://medium.com/@mahakmakkar621/how-companies-are-leveraging-docker-real-world-case-studies-212a83d0444e",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Trust: Speed and Safety in the Age of Agents - Mark Cavage, Michael Irwin, Hervé Bizira",
+    "url": "https://exa.ai/exapedia/docker",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Become a Docker Partner | Docker Partner Programs",
+    "url": "https://www.docker.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Resellers, VARs, and distributors who bring Docker Business, Scout, and Hardened Images to customers with local support, procurement, and expertise.",
+    "url": "https://www.docker.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Join Docker Partner Program",
+    "url": "https://www.docker.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "In the agentic era, you can’t govern what you can’t see. Docker gives teams a secure, consistent runtime for AI agents, and Datadog gives them visibility into how those agents actually behave in production including the tool calls, the costs, the failure modes. Together that’s a complete picture. The Docker Partner Program gives our joint partners a clear path to deliver it.",
+    "url": "https://www.docker.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "AI agents install packages faster than any human can review them, and attackers have noticed. Socket Firewall runs inside Docker Sandboxes and screens every npm and pip install in the isolated environments where agents work, stopping malicious packages before they execute. We’re glad to join the Docker Partner Program and bring that protection to our joint customers.",
+    "url": "https://www.docker.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Docker Relaunches Partner Program to Deliver Connected AI Governance Across the Ecosystem",
+    "url": "https://www.docker.com/company/newsroom/",
+    "pass": 1
+   },
+   {
+    "quote": ", the trusted platform for building software in the agentic era, today announced the relaunch of its partner program to deliver connected AI governance solutions that enterprises can trust. The",
+    "url": "https://www.docker.com/company/newsroom/",
+    "pass": 1
+   },
+   {
+    "quote": "Docker Navigator Partner Program",
+    "url": "https://www.docker.com/company/newsroom/",
+    "pass": 1
+   },
+   {
+    "quote": "The Docker Mariner Partner Program | Docker",
+    "url": "https://www.docker.com/partners/channel/",
+    "pass": 1
+   },
+   {
+    "quote": "Docker is the Trusted Navigator. Distributors and resellers are the crew that gets customers there, reaching the market at volume with the discount model, deal protection, and enablement to make every transaction easier to close.",
+    "url": "https://www.docker.com/partners/channel/",
+    "pass": 1
+   },
+   {
+    "quote": "Docker launches Docker Navigator Partner Program for connected AI governance",
+    "url": "https://exa.ai/exapedia/docker",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "IDOM is one of Japan’s largest vehicle buyers and retailers. It operates approximately 460 locations nationwide under the Gulliver brand, purchasing and selling used vehicles across Japan.",
+    "url": "https://www.docker.com/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Docker Business、Scout、および強化イメージを、現地でのサポート、調達、専門知識とともに顧客に提供する再販業者、VAR、および販売代理店",
+    "url": "https://www.docker.com/ja-jp/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "IDOMは、日本最大級の自動車買取・販売会社の一つです",
+    "url": "https://www.docker.com/ja-jp/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "同社は、ガリバーブランドで全国に約460拠点を展開し、日本全国で中古車の売買を行っている",
+    "url": "https://www.docker.com/ja-jp/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Docker導入から運用最適化まで！日本語対応とトラブル解決術を完全解説 - SE転職LAB",
+    "url": "https://systemengineer-career-lab.com/1019/",
+    "pass": 3
+   },
+   {
+    "quote": "Docker導入から運用最適化まで！日本語対応とトラブル解決術を完全解説",
+    "url": "https://systemengineer-career-lab.com/1019/",
+    "pass": 3
+   },
+   {
+    "quote": "Dockerの導入から運用まで、日本語化、起動トラブル、肥大化対策といったよくある課題を解決するためのガイドです",
+    "url": "https://systemengineer-career-lab.com/1019/",
+    "pass": 3
+   },
+   {
+    "quote": "Docker環境構築と日本語対応の具体的なステップ",
+    "url": "https://systemengineer-career-lab.com/1019/",
+    "pass": 3
+   },
+   {
+    "quote": "日本語文字化け問題への対応と原因究明（架空のケース）",
+    "url": "https://systemengineer-career-lab.com/1019/",
+    "pass": 3
+   },
+   {
+    "quote": "Q: Dockerの日本語化はWindowsとMacで違いはありますか？",
+    "url": "https://systemengineer-career-lab.com/1019/",
+    "pass": 3
+   },
+   {
+    "quote": "Dockerコンテナ内で日本語を正しく表示・処理するためには、適切な言語設定が不可欠です",
+    "url": "https://systemengineer-career-lab.com/1019/",
+    "pass": 3
+   },
+   {
+    "quote": "DockerイメージのエンコーディングはデフォルトでUTF-8が推奨されており、日本語環境を構築する場合もこれに準拠します",
+    "url": "https://systemengineer-career-lab.com/1019/",
+    "pass": 3
+   },
+   {
+    "quote": "Dockerfile内で日本語環境を設定する最も一般的な方法は、`LANG`環境変数を設定することです",
+    "url": "https://systemengineer-career-lab.com/1019/",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、`locales`パッケージをインストールして日本語ロケールを生成する必要がある場合もあります",
+    "url": "https://systemengineer-career-lab.com/1019/",
+    "pass": 3
+   },
+   {
+    "quote": "また、タイムゾーンも日本時間に設定することが推奨されますので、`ENV TZ Asia/Tokyo`のような設定も併せて行うと良いでしょう",
+    "url": "https://systemengineer-career-lab.com/1019/",
+    "pass": 3
+   },
+   {
+    "quote": "これにより、アプリケーションログやコンソール出力での文字化けを防ぎ、日本語ファイル名やコンテンツの扱いがスムーズになります",
+    "url": "https://systemengineer-career-lab.com/1019/",
+    "pass": 3
+   },
+   {
+    "quote": "日本語環境が必要な場合、DockerfileでLANG環境変数とlocalesパッケージを適切に設定していますか？",
+    "url": "https://systemengineer-career-lab.com/1019/",
+    "pass": 3
+   },
+   {
+    "quote": "社内向けツールをDockerコンテナで提供した際、アプリケーションのログや画面表示の一部で日本語が正しく表示されず、文字化けが発生するという問題がユーザーから報告されました",
+    "url": "https://systemengineer-career-lab.com/1019/",
+    "pass": 3
+   },
+   {
+    "quote": "調査の結果、アプリケーションが期待する日本語ロケールがコンテナイメージに正しく設定されていないことが原因と判明しました",
+    "url": "https://systemengineer-career-lab.com/1019/",
+    "pass": 3
+   },
+   {
+    "quote": "具体的には、ベースイメージが最小限の構成で提供されていたため、日本語ロケール関連のパッケージや設定が不足していました",
+    "url": "https://systemengineer-career-lab.com/1019/",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、`RUN locale-gen ja_JP.UTF-8`で日本語ロケールを生成し、`ENV LANG ja_JP.UTF-8`および`ENV TZ Asia/Tokyo`を設定することで、コンテナ全体で日本語環境を整備しました",
+    "url": "https://systemengineer-career-lab.com/1019/",
+    "pass": 3
+   },
+   {
+    "quote": "この対応により、日本語の文字化けは解消され、ツールが円滑に利用できるようになりました",
+    "url": "https://systemengineer-career-lab.com/1019/",
+    "pass": 3
+   },
+   {
+    "quote": "日本語化や起動問題、リソース肥大化といった課題も、適切な知識と対策で乗り越えられます",
+    "url": "https://systemengineer-career-lab.com/1019/",
+    "pass": 3
+   },
+   {
+    "quote": "AWSの基本的な知識から、導入事例、具体的な活用方法、そしてAWSジャパンでの働き方に至るまで、包括的に解説します",
+    "url": "https://systemengineer-career-lab.com/1019/",
+    "pass": 3
+   },
+   {
+    "quote": "Docker ドキュメント日本語化プロジェクト — Docker-docs-ja 27.0 ドキュメント",
+    "url": "https://docs.docker.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Docker ドキュメント日本語化プロジェクト",
+    "url": "https://docs.docker.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "このサイトは Docker 公式ドキュメントを有志で日本語に翻訳しています",
+    "url": "https://docs.docker.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "DISCLAIMER: This site is translating the official Docker documentation into Japanese by volunteers. As the information on each page may be outdated, please refer to the latest documentation at",
+    "url": "https://docs.docker.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Docker 道場（日本語の Docker オンラインフォーラム）",
+    "url": "https://docs.docker.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Docker ドキュメント日本語版 PDF ダウンロード",
+    "url": "https://docs.docker.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "で Apache License v2 に従って配布されているデータを使っているか、配布されているデータを元に日本語化した素材を使っています",
+    "url": "https://docs.docker.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Docker プラン/価格 & 機能比較一覧 | Docker 正規代理店エクセルソフト",
+    "url": "https://www.xlsoft.com/jp/products/docker/plan_feature.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社フォーイット | プロダクト・ディベロップメント部",
+    "url": "https://note.com/tag/Docker",
+    "pass": 3
+   },
+   {
+    "quote": "社内完結の音声認識を作ってみたら、日本語の文字起こし精度が意外とよかった話",
+    "url": "https://note.com/tag/Docker",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "External email address to report security concerns",
+    "url": "https://www.docker.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "address. Any emails from @dockercareers.com or other non-Docker domains are",
+    "url": "https://www.docker.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": ". Beware of fraudulent job offers or interview requests from unofficial sources and non-Docker emails, and do not share your personal information. If you receive a suspicious message, contact us immediately to report it.",
+    "url": "https://www.docker.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/docker/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/docker/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/docker-inc-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "今すぐ始める | Docker — あなたにぴったりのプランをお選びください Docker は個人的なプロジェクトだけのものではありません。 チームを強化し、ワークフローを合理化するための理想的なプランを見つけてください。",
+    "url": "https://www.docker.com/ja-jp/get-started/",
+    "pass": 3
+   },
+   {
+    "quote": "Docker導入から運用最適化まで！日本語対応とトラブル解決術を完全解... — Jun 22, 2026 · Dockerの導入から運用まで、日本語化、起動トラブル、肥大化対策といったよくある課題を解決するためのガイドです。 具体的な手順と注意点を解説し、効率的なDocker活用をサポートします。",
+    "url": "https://systemengineer-career-lab.com/1019/",
+    "pass": 3
+   },
+   {
+    "quote": "Docker ドキュメント日本語化プロジェクト — Docker-docs-ja 27.0 ド... — 最新の情報については 公式ドキュメント をご覧ください。 本プロジェクトは有志による翻訳プロジェクトです。 お気づきの点がございましたら、 issue や Pull Request 、 Docker 道場（日本語の Docker オンラインフォーラム） でお知らせ願います。",
+    "url": "https://docs.docker.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Docker入門から実践まで：開発環境構築の完全ロードマップ - Qiita — Dec 25, 2025 · この記事では、Dockerの基本概念から実践的な使い方まで、段階的に解説します。 記事を読み終える頃には、自信を持ってDockerを使った開発環境を構築できるようになっているはずです。 ただ Dockerは コマンドを覚えるだけだと",
+    "url": "https://qiita.com/ysmreg1/items/d12540f0529ff4151857",
+    "pass": 3
+   },
+   {
+    "quote": "【Docker】商用でも無償で利用できるDocker環境の導入方法 #Windows -... — Mar 15, 2026 · そこで、本記事ではオープンソースライセンスであるDocker Engineのみを使用して、企業規模を問わず無償で利用できるDocker環境の導入手順を紹介します。 本記事では以下のOSで動作確認を行っています。 Linux Mint 22.2 Cinnamon Edition Microsoft Windows 11 Pro 25H2",
+    "url": "https://qiita.com/kamajiro/items/7d7bf841648adde8a697",
+    "pass": 3
+   },
+   {
+    "quote": "Docker プラン/価格 & 機能比較一覧 | Docker 正規代理店エクセルソフ... — Docker プレミアム サポート 大規模の開発チームが、より速く、安全に、スケーラブルなソフトウェアを構築できるよう支援するのが Docker プレミアム サポートです。 このサービスは Docker Business または DHI (Docker Hardened Images) をご契約の企業様のみに提供しています。",
+    "url": "https://www.xlsoft.com/jp/products/docker/plan_feature.html",
+    "pass": 3
+   },
+   {
+    "quote": "料金プラン | Docker — Docker のライセンスは、個人使用の場合には常に無料です。しかし、チームや企業が Docker を使用したい場合はどうすればよいでしょうか？料金プランのオプションと機能を比較してください。",
+    "url": "https://www.docker.com/ja-jp/pricing/",
+    "pass": 3
+   },
+   {
+    "quote": "Docker | AIエージェント向けのセキュアなSandboxes — AIエージェントとコンテナを、どこでも安全に実行。 Dockerは、最新のソフトウェア開発に必要な信頼できるサンドボックス、ガバナンス、安全なサプライチェーンをビルダーに提供します。",
+    "url": "https://www.docker.com/ja-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "今すぐ始める | Docker — Docker Desktop を使い始め、何百万人もの開発者と一緒に、コンテナーを始めとするツールを活用して、より速く、より安全なアプリ開発をしましょう。",
+    "url": "https://www.docker.com/ja-jp/get-started/",
+    "pass": 3
+   },
+   {
+    "quote": "Docker ドキュメント日本語化プロジェクト — Docker-docs-ja 27.0 ド... — Docker の使い方や概要を日本語に翻訳しているサイトです。最新の情報は https://docs.docker.com/ をご覧ください。Docker ドキュメント日本語化プロジェクトは GitHub で開発されています。",
+    "url": "https://docs.docker.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "japan - Docker Hub — Discover Docker images from japan. Visit their profile and explore images they maintain.",
+    "url": "https://hub.docker.com/u/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Docker 概要 — Docker-docs-ja 24.0 ドキュメント — Docker はアプリケーションを開発（developing）、移動（shipping）、実行（running）するためのオープンなプラットフォームです。 Docker はインフラストラクチャ 1 とアプリケーションを切り離すため、ソフトウェアを短時間で提供できます。",
+    "url": "https://docs.docker.jp/get-started/overview.html",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Docker | Docker — At Docker, we’re constantly looking for ways to improve how we develop and deploy applications. As a leading company in containerization technology, we strive to simplify complex workflows, enhance the developer experience, and accelerate innovation.",
+    "url": "https://www.docker.com/customer-stories/docker/",
+    "pass": 3
+   },
+   {
+    "quote": "50 Docker Case Studies, Success Stories, & Customer StoriesDocker - Customer Case StudyHow Companies Are Leveraging Docker: Real-World Case StudiesDocker B2B Case Studies & Customer SuccessesWhy Companies Use Docker: Real-World Case Studies and ... — Learn what their customers think, get 50 free case studies and more. Docker (Information Technology and Services) partnered with FCB Global to solve ",
+    "url": "https://www.featuredcustomers.com/vendor/docker/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Docker - Customer Case Study — Docker (Information Technology and Services) partnered with FCB Global to solve key challenges. \"Docker - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/fcb-global/case-study/docker-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "How Companies Are Leveraging Docker: Real-World Case Studies — Jul 11, 2025 · Let’s explore real-world case studies from companies using Docker, highlighting the challenges they faced and how Docker helped solve them.",
+    "url": "https://medium.com/@mahakmakkar621/how-companies-are-leveraging-docker-real-world-case-studies-212a83d0444e",
+    "pass": 3
+   },
+   {
+    "quote": "Docker B2B Case Studies & Customer Successes — See how Docker solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/docker",
+    "pass": 3
+   },
+   {
+    "quote": "Docker – Industry Ranking & Company Valuation – 2026 — Docker’s total disclosed funding to date is $454.8M. The most recent valuation figure for Docker is $2.1B. The team size at Docker is estimated to be around 900+. Docker grew their employee count by 1% last year. Compared to 15 similar companies, Docker reports revenue 1671% above the group average.",
+    "url": "https://compworth.com/company/docker",
+    "pass": 3
+   },
+   {
+    "quote": "Docker: revenue, CEO, employees, and company profile (2026) — Docker created Docker, software that packages applications in containers for developers. Founded in 2013 and headquartered in Palo Alto, Docker raised $105 million in its Series C in March 2022.",
+    "url": "https://exa.ai/exapedia/docker",
+    "pass": 3
+   },
+   {
+    "quote": "Docker 2026 Company Profile: Valuation, Funding & Investors ... — Information on valuation, funding, acquisitions, investors, and executives for Docker. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/51655-06",
+    "pass": 3
+   },
+   {
+    "quote": "Docker, Inc Revenue, Funding & Valuation - prospeo.ioDocker - 2026 Company Profile, Team, Funding & Competitors ...Docker, Inc — Funding, Revenue & Fractional Roles | Go FractionalDocker - $105 M Revenue, Employees & Growth | Kona Equity — Docker, Inc has revenue of $130,000,000, estimated valuation of $416,000,000, $105,000,000 in total funding. Find contacts and company information on Prospeo. S",
+    "url": "https://prospeo.io/c/docker-inc-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Docker - 2026 Company Profile, Team, Funding & Competitors ...Docker, Inc — Funding, Revenue & Fractional Roles | Go FractionalDocker - $105 M Revenue, Employees & Growth | Kona Equity — Sep 5, 2026 · It operates as a Cloud based open source platform offering docker suite. Docker has raised $541M in funding from investors like Benchmark, Greylock Partners and Insight Partners, with a current valua",
+    "url": "https://tracxn.com/d/companies/docker/__3e6lF2jdruuw4_OefkIWLUJw7OvisF0VVDnUcRimXLo",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "What is Docker? A diagram-based explanation of a mechanism to ... Docker is a tool that bundles apps and the files necessary for execution, making it easier to standardize environments. Overview of Docker In this article, we will grasp the mechanism through diagrams, launch one web page on your local PC, and proceed to stop and clean it up.",
+    "url": "https://note.com/negiosan/n/ne36554a0f947?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Dockerの人気・新着記事まとめ｜note 【Docker】アプリケーションの実行環境を分離・統一するコンテナ技術の仕組みや活用法を扱っています。 AIエージェントの隔離環境構築や、開発環境の自動化、脆弱性への対応手順に関する記事が集まっています。",
+    "url": "https://note.com/tag/Docker",
+    "pass": 3
+   },
+   {
+    "quote": "初心者向けDocker入門｜5分でわかるDockerとは何か Dec 14, 2025 · Dockerとは一言でいうと？ Dockerとは「アプリの実行環境をまるごと箱に入れて管理できる仕組み」です。 もう少し噛み砕くと、 「このアプリは、このOSで、この設定で動きます」 という環境一式を、 どこでも同じように動かせる ようにしてくれるツールです。",
+    "url": "https://note.com/base_g/n/n0a81987c843a",
+    "pass": 3
+   },
+   {
+    "quote": "Is Docker Desktop no longer needed? A thorough comparison of ... Jun 7, 2026 · In short, it is a mechanism to run Linux containers as a standard Windows feature without Docker Desktop. It is scheduled for Public Preview at the end of June 2026, and as of the time of writing (June 7), it is just before release.",
+    "url": "https://note.com/zephel01/n/n7f78844f4248?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "【第1回】 [経営者必読]Dockerで守れた社長vs情報漏洩した社長｜Claud... May 2, 2026 · Dockerを使う3つのメリット、整理しておきます。 ① 本番PCへの影響がゼロになる コンテナの中で何が起きても、あなたの本物のPCには影響しません。 コンテナが壊れても、本体は無事。",
+    "url": "https://note.com/dear_willet6981/n/nc4f193392437",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "What is Docker? A diagram-based explanation of a mechanism to reduce \"It works on my machine\" issues｜sofia",
+    "url": "https://note.com/negiosan/n/ne36554a0f947?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What is Docker? A diagram-based explanation of a mechanism to reduce \"It works on my machine\" issues",
+    "url": "https://note.com/negiosan/n/ne36554a0f947?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A program received from a colleague somehow doesn't work on your PC. Even though you prepared it exactly as instructed, the versions of the necessary software were different—.",
+    "url": "https://note.com/negiosan/n/ne36554a0f947?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This is a hypothetical example, but programs do not run on code alone. They are supported by the software used for execution and additional components. Docker is a tool that",
+    "url": "https://note.com/negiosan/n/ne36554a0f947?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "bundles apps and the files necessary for execution, making it easier to standardize environments",
+    "url": "https://note.com/negiosan/n/ne36554a0f947?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In this article, we will grasp the mechanism through diagrams, launch one web page on your local PC, and proceed to stop and clean it up. Since Docker could not be executed in the production environment, the procedures are based on cross-referencing official documentation. The following screen descriptions are hypothetical and not reports of successful actual measurements. Document verification da",
+    "url": "https://note.com/negiosan/n/ne36554a0f947?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What does it mean to standardize an environment?",
+    "url": "https://note.com/negiosan/n/ne36554a0f947?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "For example, even with the same code, if the versions of the execution software or libraries differ, the behavior may change. With Docker, you distribute apps and necessary components as an \"image\" and use that to run them.",
+    "url": "https://note.com/negiosan/n/ne36554a0f947?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Dockerの人気・新着記事まとめ｜note",
+    "url": "https://note.com/tag/Docker",
+    "pass": 3
+   },
+   {
+    "quote": "アプリケーションの実行環境を分離・統一するコンテナ技術の仕組みや活用法を扱っています。",
+    "url": "https://note.com/tag/Docker",
+    "pass": 3
+   },
+   {
+    "quote": "AIエージェントの隔離環境構築や、開発環境の自動化、脆弱性への対応手順に関する記事が集まっています。",
+    "url": "https://note.com/tag/Docker",
+    "pass": 3
+   },
+   {
+    "quote": "アプリケーションの実行環境を分離・統一するコンテナ技術の仕組みや活用法を扱っ…",
+    "url": "https://note.com/tag/Docker",
+    "pass": 3
+   },
+   {
+    "quote": "LPIC-3 305 は Docker の実務だけで受かるのか。資格の重み60のうちDockerは9",
+    "url": "https://note.com/tag/Docker",
+    "pass": 3
+   },
+   {
+    "quote": "Claude Code を安全に「自走」させるなら、もう Docker Sandboxes 一択でよくない？と思った話。",
+    "url": "https://note.com/tag/Docker",
+    "pass": 3
+   },
+   {
+    "quote": "【「Dockerを使えば安心」という幻想】なぜコンテナを積むほど開発は遅重化するのか：現役エンジニア・ミナトが暴く環境構築の過剰武装と「最軽量の実行基盤」を貫くミニマリズム設計",
+    "url": "https://note.com/tag/Docker",
+    "pass": 3
+   },
+   {
+    "quote": "今度はnginxにも来た。自作ソシャゲで考えてみる",
+    "url": "https://note.com/tag/Docker",
+    "pass": 3
+   },
+   {
+    "quote": "初心者向けDocker入門｜5分でわかるDockerとは何か｜Taka@ガジェラボ",
+    "url": "https://note.com/base_g/n/n0a81987c843a",
+    "pass": 3
+   },
+   {
+    "quote": "初心者向けDocker入門｜5分でわかるDockerとは何か",
+    "url": "https://note.com/base_g/n/n0a81987c843a",
+    "pass": 3
+   },
+   {
+    "quote": "「Docker（ドッカー）って最近よく聞くけど、正直よくわからない」",
+    "url": "https://note.com/base_g/n/n0a81987c843a",
+    "pass": 3
+   },
+   {
+    "quote": "エンジニア未経験・初心者の方でも5分で読める内容",
+    "url": "https://note.com/base_g/n/n0a81987c843a",
+    "pass": 3
+   },
+   {
+    "quote": "Dockerとは「アプリの実行環境をまるごと箱に入れて管理できる仕組み」です。",
+    "url": "https://note.com/base_g/n/n0a81987c843a",
+    "pass": 3
+   },
+   {
+    "quote": "「このアプリは、このOSで、この設定で動きます」",
+    "url": "https://note.com/base_g/n/n0a81987c843a",
+    "pass": 3
+   },
+   {
+    "quote": "ここで言う「アプリ」とは、WindowsやMacで使うアプリだけでなく、サーバー上で動くアプリも含みます。",
+    "url": "https://note.com/base_g/n/n0a81987c843a",
+    "pass": 3
+   },
+   {
+    "quote": "例えば、Webサーバーやデータベースサーバーも、Dockerでは「アプリ」として扱われます。",
+    "url": "https://note.com/base_g/n/n0a81987c843a",
+    "pass": 3
+   },
+   {
+    "quote": "Is Docker Desktop no longer needed? A thorough comparison of Windows-native 'WSL containers (wslc)' and Docker｜zephel01",
+    "url": "https://note.com/zephel01/n/n7f78844f4248?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Is Docker Desktop no longer needed? A thorough comparison of Windows-native 'WSL containers (wslc)' and Docker",
+    "url": "https://note.com/zephel01/n/n7f78844f4248?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hello, this is CoolZero.",
+    "url": "https://note.com/zephel01/n/n7f78844f4248?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Are you keeping up with",
+    "url": "https://note.com/zephel01/n/n7f78844f4248?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "WSL containers (wslc)",
+    "url": "https://note.com/zephel01/n/n7f78844f4248?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "announced by Microsoft at Build 2026? In short, it is a",
+    "url": "https://note.com/zephel01/n/n7f78844f4248?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "mechanism to run Linux containers as a standard Windows feature without Docker Desktop",
+    "url": "https://note.com/zephel01/n/n7f78844f4248?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ". It is scheduled for Public Preview at the end of June 2026, and as of the time of writing (June 7), it is just before release. Based on official documentation and information from Build 2026, I will organize how it differs from Docker, and what it can and cannot do.",
+    "url": "https://note.com/zephel01/n/n7f78844f4248?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "【第1回】[経営者必読]Dockerで守れた社長vs情報漏洩した社長｜Claude Code安全活用のための\"3つの鉄則\"｜転職×AI×キャリア設計の専門家｜大樹転職倶楽部",
+    "url": "https://note.com/dear_willet6981/n/nc4f193392437",
+    "pass": 3
+   },
+   {
+    "quote": "【第1回】[経営者必読]Dockerで守れた社長vs情報漏洩した社長｜Claude Code安全活用のための\"3つの鉄則\"",
+    "url": "https://note.com/dear_willet6981/n/nc4f193392437",
+    "pass": 3
+   },
+   {
+    "quote": "転職×AI×キャリア設計の専門家｜大樹転職倶楽部",
+    "url": "https://note.com/dear_willet6981/n/nc4f193392437",
+    "pass": 3
+   },
+   {
+    "quote": "突然ですが質問です！ あなたは【Claude Codeのセキュリティ】について、こんなことを感じたことはありませんか？",
+    "url": "https://note.com/dear_willet6981/n/nc4f193392437",
+    "pass": 3
+   },
+   {
+    "quote": "💼「Claude Code、便利そうだからとりあえずPCに直接入れてみたけど…これって大丈夫なの？」 💼「AIツールって、社内のファイルや情報を勝手に学習したりしないよね？」 💼「セキュリティ対策が必要なのは分かるけど、何から手をつければいいか全然わからない！」",
+    "url": "https://note.com/dear_willet6981/n/nc4f193392437",
+    "pass": 3
+   },
+   {
+    "quote": "正直、私も最初にClaude Codeを触ったとき「すごい便利！」の次に来たのは「……これ、どこまでPCの中を見れるんだ？」という不安でした。",
+    "url": "https://note.com/dear_willet6981/n/nc4f193392437",
+    "pass": 3
+   },
+   {
+    "quote": "じつは多くの経営者・管理職の相談に乗ってきた経験で、確信していることがあります。 それがこれです👇",
+    "url": "https://note.com/dear_willet6981/n/nc4f193392437",
+    "pass": 3
+   },
+   {
+    "quote": "「Claude Codeが危ないんじゃない！\"PC環境の無策\"が原因だ！」",
+    "url": "https://note.com/dear_willet6981/n/nc4f193392437",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Docker (@Docker) / X A new Docker, but a familiar story. Today we're introducing a new look, a new focus, and a refreshed Moby. Same Docker you've trusted for over a decade, now built to run on trust in the agentic era. We can't wait to show you. Read the full story: bit.ly/4iX61ek",
+    "url": "https://x.com/Docker",
+    "pass": 3
+   },
+   {
+    "quote": "Docker on X: \"Today, we launched a new partner program built ... Oct 30, 2026 · Today, we launched a new partner program built specifically for the agentic era. The new Docker Navigator Partner Program brings partners together around a common framework for connected AI governance. Learn more: bit.ly/4zhKP9U",
+    "url": "https://x.com/Docker/status/2115432167622734141",
+    "pass": 3
+   },
+   {
+    "quote": "Docker on X: \"Docker Sandboxes have been getting a lot of ... Nov 18, 2026 · Docker Sandboxes have been getting a lot of attention lately, and a big part of that conversation is what makes them different from containers. If you need a refresher on the foundations, @reynaldadolphe just put together this clear, start-from-scratch guide to containers, images, and the core Docker workflow: bit.ly/3WMM",
+    "url": "https://x.com/Docker/status/2123148028697510016",
+    "pass": 3
+   },
+   {
+    "quote": "Mehmet INCE on X: \"Docker is NOT a sandbox \" / X Nov 8, 2026 · Docker sandboxes is probably the single most important tool you can learn in the AI age.",
+    "url": "https://x.com/mdisec/status/2119473494865891795",
+    "pass": 3
+   },
+   {
+    "quote": "Docker (@Docker) / X Docker CISO Mark Lechner joins the @CaioConnect podcast to discuss agentic AI risks, supply chain attacks, and how organizations can prepare for AI-powered threats.",
+    "url": "https://x.com/Docker",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Docker, Inc - LinkedIn Docker is the platform at the center of how intelligent software gets built. For more than a decade, Docker has helped millions of developers and thousands of organizations build, ship, and run...",
+    "url": "https://www.linkedin.com/company/docker/",
+    "pass": 3
+   },
+   {
+    "quote": "Docker - LinkedIn Docker | Learn how Docker helps developers bring their ideas to life by conquering the complexity of app development.",
+    "url": "https://www.linkedin.com/products/docker",
+    "pass": 3
+   },
+   {
+    "quote": "Delivery Program Manager, Professional Services at Docker ... Apply for Delivery Program Manager, Professional Services at Docker, Inc in United Kingdom. Full-time Mid-Senior level role. See responsibilities, qualifications, and similar jobs on LinkedIn.",
+    "url": "https://uk.linkedin.com/jobs/view/delivery-program-manager-professional-services-at-docker-inc-4477879132",
+    "pass": 3
+   },
+   {
+    "quote": "Branching, Docker, and Self-Healing Pods: My Hands-On Journey ... Nov 23, 2026 · When you are early in your engineering journey, tools like Git branching, Azure Static Web Apps, Docker, and Kubernetes can easily feel like a wall of abstract buzzwords. You read the diagrams, nod along to explanations of \"orchestration\" and \"container isolation,\" and still feel a slight disconnect",
+    "url": "https://jp.linkedin.com/pulse/branching-docker-self-healing-pods-my-hands-on-journey-kvk-madithya-lm7sc?tl=ja",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Docker - FacebookDocker Inc. | San Francisco CA - FacebookFacebook - log in or sign upDelphi MVC Framework | FacebookA new Docker, but a familiar story. Over a decade ago, Docker ...Docker - Docker's rebrand isn't just a new logo. The new ...Docker Maroc | Casablanca - Facebook Nov 1, 2026 · Docker Captain Rohit Ghumare’s new manual, Docker Sandboxes and Docker Agent 101, shows how to give agents ",
+    "url": "https://www.facebook.com/docker.run/",
+    "pass": 3
+   },
+   {
+    "quote": "Docker Inc. | San Francisco CA - FacebookFacebook - log in or sign upDelphi MVC Framework | FacebookA new Docker, but a familiar story. Over a decade ago, Docker ...Docker - Docker's rebrand isn't just a new logo. The new ...Docker Maroc | Casablanca - Facebook Docker Inc., San Francisco. 2,722 followers · 248 were here. Docker is an open platform for distributed applications for developers and sy",
+    "url": "https://www.facebook.com/dockerinc/",
+    "pass": 3
+   },
+   {
+    "quote": "Delphi MVC Framework | Facebook Improve reliability and performance by leveraging the robustness of modern web servers as gateways. Standardize deployment, simplifying the adoption of cloud-native and containerized (Docker/Kubernetes) logic. A note on the decision-making process: Your feedback is vital to me.",
+    "url": "https://business.facebook.com/groups/delphimvcframework/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.docker.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.docker.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.docker.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.docker.com/ja-jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.docker.com/solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.docker.com/customer-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.docker.com/pricing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.docker.com/products/docker-desktop/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.docker.com/pricing/premium-support-tam/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.docker.com/company/newsroom/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.docker.com/company/newsroom/media-resources/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.docker.com/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.docker.com/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.docker.com/partners/channel/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.docker.com/ja-jp/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.docker.com/ja-jp/solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.docker.com/ja-jp/customer-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.docker.com/ja-jp/pricing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.docker.com/ja-jp/pricing/premium-support-tam/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.docker.com/ja-jp/company/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.docker.com/app/uploads/2026/10/partners-ecosystem-hub.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.docker.com/app/uploads/2026/10/partners-ai-stack-ecosystem-2320x1518.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.docker.com/app/uploads/external/logos/logo-okta.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.docker.com/app/uploads/external/logos/logo-snyk-horz.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://systemengineer-career-lab.com/1019/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://docs.docker.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://qiita.com/ysmreg1/items/d12540f0529ff4151857",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.xlsoft.com/jp/products/docker/plan_feature.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koaglobal.com/corporate/offices/distributors1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://docs.docker.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hub.docker.com/u/japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/docker/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/fcb-global/case-study/docker-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://medium.com/@mahakmakkar621/how-companies-are-leveraging-docker-real-world-case-studies-212a83d0444e",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/partners/programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/docker",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://exa.ai/exapedia/docker",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/51655-06",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/docker-inc-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/negiosan/n/ne36554a0f947?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/Docker",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/base_g/n/n0a81987c843a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/zephel01/n/n7f78844f4248?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Docker",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Docker/status/2115432167622734141",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Docker/status/2123148028697510016",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/mdisec/status/2119473494865891795",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/docker/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/docker",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/jobs/view/delivery-program-manager-professional-services-at-docker-inc-4477879132",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/pulse/branching-docker-self-healing-pods-my-hands-on-journey-kvk-madithya-lm7sc?tl=ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/docker.run/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dockerinc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://business.facebook.com/groups/delphimvcframework/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/dear_willet6981/n/nc4f193392437",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Docker",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Docker 日本 導入",
+   "results": [
+    "https://www.docker.com/ja-jp/get-started/",
+    "https://systemengineer-career-lab.com/1019/",
+    "https://docs.docker.jp/",
+    "https://qiita.com/ysmreg1/items/d12540f0529ff4151857",
+    "https://qiita.com/kamajiro/items/7d7bf841648adde8a697",
+    "https://www.docker.com/ja-jp/",
+    "https://systemengineer-career-lab.com/1034/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Docker 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.xlsoft.com/jp/products/docker/plan_feature.html",
+    "https://www.docker.com/ja-jp/pricing/",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "https://www.redhat.com/ja/explore/information/corporate-profile",
+    "https://www.jetro.go.jp/invest/setting_up/section1/page1.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Docker Japan",
+   "results": [
+    "https://www.docker.com/ja-jp/",
+    "https://www.docker.com/ja-jp/get-started/",
+    "https://docs.docker.jp/",
+    "https://hub.docker.com/u/japan/",
+    "https://docs.docker.jp/get-started/overview.html",
+    "https://japan-dev.com/docker-jobs-in-japan",
+    "https://dockers-jp.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Docker manufacturing customer case study",
+   "results": [
+    "https://www.docker.com/customer-stories/docker/",
+    "https://www.featuredcustomers.com/vendor/docker/case-studies",
+    "https://www.casestudies.com/company/fcb-global/case-study/docker-customer-case-study",
+    "https://medium.com/@mahakmakkar621/how-companies-are-leveraging-docker-real-world-case-studies-212a83d0444e",
+    "https://www.casestudies.com/company/docker",
+    "https://medium.com/@jainsambhav0704/why-companies-use-docker-real-world-case-studies-and-business-benefits-4090e7ff71c6",
+    "https://www.docker.com/customer-stories/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Docker white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://aws.amazon.com/partners/programs/",
+    "https://upcloud.com/partner-program/",
+    "https://www.seoreseller.com/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Docker founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/docker",
+    "https://exa.ai/exapedia/docker",
+    "https://pitchbook.com/profiles/company/51655-06",
+    "https://prospeo.io/c/docker-inc-revenue",
+    "https://tracxn.com/d/companies/docker/__3e6lF2jdruuw4_OefkIWLUJw7OvisF0VVDnUcRimXLo",
+    "https://www.gofractional.com/companies/docker",
+    "https://www.konaequity.com/company/docker-4391267811/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Docker",
+   "results": [
+    "https://note.com/negiosan/n/ne36554a0f947?hl=en",
+    "https://note.com/tag/Docker",
+    "https://note.com/base_g/n/n0a81987c843a",
+    "https://note.com/zephel01/n/n7f78844f4248?hl=en",
+    "https://note.com/npaka/n/n22cc3f0986ea?hl=en",
+    "https://note.com/yuki_gpts/n/n152604591994",
+    "https://note.com/rcat999/n/n5404249c895d"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Docker",
+   "results": [
+    "https://x.com/Docker",
+    "https://x.com/Docker/status/2115432167622734141",
+    "https://x.com/Docker/status/2123148028697510016",
+    "https://x.com/mdisec/status/2119473494865891795",
+    "https://x.com/valuecm/status/2127409817774104810",
+    "https://x.com/Docker/status/2112604951650156583",
+    "https://x.com/ZryMiller/status/2125833462011809939"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Docker",
+   "results": [
+    "https://www.linkedin.com/company/docker/",
+    "https://www.linkedin.com/products/docker",
+    "https://uk.linkedin.com/jobs/view/delivery-program-manager-professional-services-at-docker-inc-4477879132",
+    "https://jp.linkedin.com/pulse/branching-docker-self-healing-pods-my-hands-on-journey-kvk-madithya-lm7sc?tl=ja",
+    "https://ca.linkedin.com/jobs/view/senior-embedded-product-security-engineer-docker-desktop-at-docker-inc-4408028952",
+    "https://ca.linkedin.com/jobs/view/senior-manager-training-at-docker-inc-4490041582",
+    "https://ee.linkedin.com/in/shelajev"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Docker",
+   "results": [
+    "https://www.facebook.com/docker.run/",
+    "https://www.facebook.com/dockerinc/",
+    "https://secure.facebook.com/",
+    "https://business.facebook.com/groups/delphimvcframework/",
+    "https://www.facebook.com/docker.run/videos/a-new-docker-but-a-familiar-storyover-a-decade-ago-docker-gave-developers-a-way-/1709348387280176/",
+    "https://www.facebook.com/docker.run/posts/dockers-rebrand-isnt-just-a-new-logo-the-new-messaging-and-the-new-moby-reflect/1567643805399155/",
+    "https://www.facebook.com/Dockerofficiel/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Docker note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/dear_willet6981/n/nc4f193392437",
+    "https://github.com/khalid-el-masnaoui/docker-notes",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/ncc37a1d4aa0b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Docker X 投稿",
+   "results": [
+    "https://x.com/Docker",
+    "https://otacreate.co.jp/blog/n8n-docker-wordpress-x-autopost/",
+    "https://docs.docker.com/",
+    "https://www.youtube.com/watch?v=huzMxGwelyQ",
+    "https://x.com/taicho1999/status/2063228148771434634",
+    "https://shin-nakauchi.com/blog/n8n-twitter-x-auto-post-setup-guide/",
+    "https://note.com/mgane/n/n1c0d7384c8a0"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部36頁・検索12回）"
+ }
+}

@@ -1,0 +1,1151 @@
+{
+ "name": "Corti",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜状態なし",
+ "researched_at": "2026-12-01T05:21:19.076475+00:00",
+ "official_url": "https://www.corti.ai",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Do you train on my prompts?",
+    "url": "https://corti.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "No. Prompts and completions are never stored, logged, or used for training.",
+    "url": "https://corti.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Swap the base URL and API key; your SDK, prompts, and evals stay.",
+    "url": "https://corti.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Corti is the frontier AI lab building the architecture for sovereign AI in critical industries. Run frontier models, speech to text, agentic orchestration, and medical coding on auditable, production-grade infrastructure.",
+    "url": "https://corti.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Replace your LLM provider",
+    "url": "https://corti.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Get fast, optimized inference on the GPUs you already own, or on ours. Corti brings the serving, optimization, and model catalog, on-prem or on any cloud, so you get more out of every GPU you pay for.",
+    "url": "https://corti.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Build your agents on Corti and integrate them deeply with your systems through Corti connectors, MCP, and A2A compatibility. In production, the platform orchestrates each run, enforces guardrails, and records an audit trail of every step.",
+    "url": "https://corti.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Stream dictation and conversations, or process batch audio, in 45+ languages. Catch the clinical terms general speech models miss.",
+    "url": "https://corti.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Predict codes with clinical evidence",
+    "url": "https://corti.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Receive ranked ICD-10, CPT, and SNOMED CT codes with source evidence and reasoning. Adapt to new code sets without retraining your models.",
+    "url": "https://corti.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "on OpenAI HealthBench Professional",
+    "url": "https://corti.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "of companies building core product on Corti",
+    "url": "https://corti.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Practice management systems",
+    "url": "https://corti.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Run frontier models and agents on proprietary research and data that stays under your control.",
+    "url": "https://corti.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Reconcile records and prepare study reports with AI on data that stays in your region.",
+    "url": "https://corti.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Draft notes from phone and video visits",
+    "url": "https://corti.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Consultation Preparation",
+    "url": "https://corti.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Match the problem list to the notes",
+    "url": "https://corti.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Clinical Documentation Improvement",
+    "url": "https://corti.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Draft the prior authorization letter",
+    "url": "https://corti.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Check care against approved guidelines",
+    "url": "https://corti.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Consultation Interpreter",
+    "url": "https://corti.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "MDT and Tumor Board Prep",
+    "url": "https://corti.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Prepare every MDT case on one page",
+    "url": "https://corti.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Sort the practice inbox by urgency",
+    "url": "https://corti.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Extract billing codes from notes, generate prior-auth packets, and write appeal letters backed by documentation. Use",
+    "url": "https://corti.ai/solutions/ehr",
+    "pass": 1
+   },
+   {
+    "quote": "to draft the prior-auth packet and appeal letter from the same record.",
+    "url": "https://corti.ai/solutions/ehr",
+    "pass": 1
+   },
+   {
+    "quote": "Frontier LLMs, hardened for regulated production and hosted on EU infrastructure we own.",
+    "url": "https://corti.ai/solutions/ehr",
+    "pass": 1
+   },
+   {
+    "quote": "One API call returns structured predictions, supporting evidence, and a full audit trail.",
+    "url": "https://corti.ai/solutions/ehr",
+    "pass": 1
+   },
+   {
+    "quote": "Reason over clinical text with LLMs that adapt to each specialty and encounter type. Produce concise, structured notes that integrate cleanly into your existing workflows.",
+    "url": "https://corti.ai/solutions/ehr",
+    "pass": 1
+   },
+   {
+    "quote": "Think like a clinician with FactsR™. It reasons over clinical data in real time, producing structured outputs that developers and end users can trust.",
+    "url": "https://corti.ai/solutions/ehr",
+    "pass": 1
+   },
+   {
+    "quote": "Embed a scribe that already runs in production. Your users see real-time transcripts and draft notes inside their encounter screens, ready for review and sign-off.",
+    "url": "https://corti.ai/solutions/ehr",
+    "pass": 1
+   },
+   {
+    "quote": "Clinical Documentation Improvement",
+    "url": "https://corti.ai/solutions/ehr",
+    "pass": 1
+   },
+   {
+    "quote": "Draft the prior authorization letter",
+    "url": "https://corti.ai/solutions/ehr",
+    "pass": 1
+   },
+   {
+    "quote": "Every video visit produces a conversation. Corti turns it into notes, codes, and follow-ups in real time, so the clinician signs off before the call ends. Four APIs, one SDK.",
+    "url": "https://corti.ai/solutions/virtual-care-platforms",
+    "pass": 1
+   },
+   {
+    "quote": "Turn every video visit into a structured note in real time. Use",
+    "url": "https://corti.ai/solutions/virtual-care-platforms",
+    "pass": 1
+   },
+   {
+    "quote": "Generate medication suggestions, check interactions, and draft prescriptions from the encounter record. Use",
+    "url": "https://corti.ai/solutions/virtual-care-platforms",
+    "pass": 1
+   },
+   {
+    "quote": "to draft the prescription; use the",
+    "url": "https://corti.ai/solutions/virtual-care-platforms",
+    "pass": 1
+   },
+   {
+    "quote": "to send it to the pharmacy. The clinician approves before it goes.",
+    "url": "https://corti.ai/solutions/virtual-care-platforms",
+    "pass": 1
+   },
+   {
+    "quote": "Frontier LLMs, hardened for regulated production and hosted on EU infrastructure we own.",
+    "url": "https://corti.ai/solutions/virtual-care-platforms",
+    "pass": 1
+   },
+   {
+    "quote": "One API call returns structured predictions, supporting evidence, and a full audit trail.",
+    "url": "https://corti.ai/solutions/virtual-care-platforms",
+    "pass": 1
+   },
+   {
+    "quote": "Reason over clinical text with Symphony. Our Text Generation engine adapts to each specialty and encounter type, producing concise, structured notes that integrate cleanly into your workflows.",
+    "url": "https://corti.ai/solutions/virtual-care-platforms",
+    "pass": 1
+   },
+   {
+    "quote": "Your ambient scribe should think like a clinician. Instead of brittle one-shot summaries, FactsR™ reasons over clinical data in real time, producing structured outputs developers and your end users can trust.",
+    "url": "https://corti.ai/solutions/virtual-care-platforms",
+    "pass": 1
+   },
+   {
+    "quote": "Embed a scribe that already runs in production. Your users see real-time transcripts and draft notes inside their encounter screens, ready for review and sign-off.",
+    "url": "https://corti.ai/solutions/virtual-care-platforms",
+    "pass": 1
+   },
+   {
+    "quote": "Clinical Documentation Improvement",
+    "url": "https://corti.ai/solutions/virtual-care-platforms",
+    "pass": 1
+   },
+   {
+    "quote": "Draft the prior authorization letter",
+    "url": "https://corti.ai/solutions/virtual-care-platforms",
+    "pass": 1
+   },
+   {
+    "quote": "Practice Management AI Solutions | Corti",
+    "url": "https://corti.ai/solutions/practice-management",
+    "pass": 1
+   },
+   {
+    "quote": "Add AI to your practice management system in weeks. One SDK and one auth token cover speech, notes, coding, and agents, so there are not four vendors to evaluate.",
+    "url": "https://corti.ai/solutions/practice-management",
+    "pass": 1
+   },
+   {
+    "quote": "How practice management teams build on Corti.",
+    "url": "https://corti.ai/solutions/practice-management",
+    "pass": 1
+   },
+   {
+    "quote": "Surface practice-wide trends in revenue, coding accuracy, and patient outcomes from data you already collect. Use",
+    "url": "https://corti.ai/solutions/practice-management",
+    "pass": 1
+   },
+   {
+    "quote": "Frontier LLMs, hardened for regulated production and hosted on EU infrastructure we own.",
+    "url": "https://corti.ai/solutions/practice-management",
+    "pass": 1
+   },
+   {
+    "quote": "One API call returns structured predictions, supporting evidence, and a full audit trail.",
+    "url": "https://corti.ai/solutions/practice-management",
+    "pass": 1
+   },
+   {
+    "quote": "Reason over clinical text with Symphony. Our Text Generation engine adapts to each specialty and encounter type, producing concise, structured notes that integrate cleanly into your workflows.",
+    "url": "https://corti.ai/solutions/practice-management",
+    "pass": 1
+   },
+   {
+    "quote": "Your ambient scribe should think like a clinician. Instead of brittle one-shot summaries, FactsR™ reasons over clinical data in real time, producing structured outputs developers and your end users can trust.",
+    "url": "https://corti.ai/solutions/practice-management",
+    "pass": 1
+   },
+   {
+    "quote": "Embed a scribe that already runs in production. Your users see real-time transcripts and draft notes inside their encounter screens, ready for review and sign-off.",
+    "url": "https://corti.ai/solutions/practice-management",
+    "pass": 1
+   },
+   {
+    "quote": "Clinical Documentation Improvement",
+    "url": "https://corti.ai/solutions/practice-management",
+    "pass": 1
+   },
+   {
+    "quote": "Draft the prior authorization letter",
+    "url": "https://corti.ai/solutions/practice-management",
+    "pass": 1
+   },
+   {
+    "quote": "Bring AI to your practice management system.",
+    "url": "https://corti.ai/solutions/practice-management",
+    "pass": 1
+   },
+   {
+    "quote": "Frontier LLMs, hardened for regulated production and hosted on EU infrastructure we own.",
+    "url": "https://corti.ai/solutions/patient-engagement",
+    "pass": 1
+   },
+   {
+    "quote": "One API call returns structured predictions, supporting evidence, and a full audit trail.",
+    "url": "https://corti.ai/solutions/patient-engagement",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Catch referral gaps on arrival",
+    "url": "https://corti.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Any industry where an AI error has real consequences and the work answers to a regulator. Healthcare and life sciences come first, along with the EHR vendors, scribes, revenue cycle platforms, and consultancies that serve them. If your output lands in a patient record, a claim, or an audit trail, you are building for a critical industry.",
+    "url": "https://corti.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "to carry the conversation and pause for a human when needed.",
+    "url": "https://corti.ai/solutions/ehr",
+    "pass": 1
+   },
+   {
+    "quote": "Turn raw labs into clinical narratives, surface trends across visits, and push critical findings to the top. Use",
+    "url": "https://corti.ai/solutions/ehr",
+    "pass": 1
+   },
+   {
+    "quote": "to write the narrative from structured results; use the",
+    "url": "https://corti.ai/solutions/ehr",
+    "pass": 1
+   },
+   {
+    "quote": "Surface practice-wide trends in revenue, coding accuracy, and patient outcomes from data you already collect. Use",
+    "url": "https://corti.ai/solutions/practice-management",
+    "pass": 1
+   },
+   {
+    "quote": "to carry the conversation and pause for a human when needed.",
+    "url": "https://corti.ai/solutions/patient-engagement",
+    "pass": 1
+   },
+   {
+    "quote": "Gains from each new base model carried into your model",
+    "url": "https://corti.ai/industries/life-sciences",
+    "pass": 1
+   },
+   {
+    "quote": "Gains from each new base model carried into your model",
+    "url": "https://corti.ai/industries/pharma",
+    "pass": 1
+   },
+   {
+    "quote": "Gains from each new base model carried into your model",
+    "url": "https://corti.ai/industries/clinical-research",
+    "pass": 1
+   },
+   {
+    "quote": "Gains from each new base model carried into your model",
+    "url": "https://corti.ai/industries/public-sector",
+    "pass": 1
+   },
+   {
+    "quote": "Gains from each new base model carried into your model",
+    "url": "https://corti.ai/industries/central-government",
+    "pass": 1
+   },
+   {
+    "quote": "Gains from each new base model carried into your model",
+    "url": "https://corti.ai/industries/regions-municipalities",
+    "pass": 1
+   },
+   {
+    "quote": "Gains from each new base model carried into your model",
+    "url": "https://corti.ai/industries/emergency-services",
+    "pass": 1
+   },
+   {
+    "quote": "Gains from each new base model carried into your model",
+    "url": "https://corti.ai/industries/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "Gains from each new base model carried into your model",
+    "url": "https://corti.ai/industries/banking",
+    "pass": 1
+   },
+   {
+    "quote": "Gains from each new base model carried into your model",
+    "url": "https://corti.ai/industries/insurance",
+    "pass": 1
+   },
+   {
+    "quote": "Gains from each new base model carried into your model",
+    "url": "https://corti.ai/industries/legal",
+    "pass": 1
+   },
+   {
+    "quote": "This partnership is part of a broader expansion for Corti: We’re investing heavily in infrastructure that meets clinicians",
+    "url": "https://corti.ai/blog/real-time-ai-right-inside-the-ehr-corti-and-medatixx-join-forces",
+    "pass": 1
+   },
+   {
+    "quote": "Ambience Healthcare is the leading AI platform for documentation, coding, and clinical workflows, built to reduce administrative burden and protect revenue integrity at the point of care. Trusted by top …",
+    "url": "https://www.featuredcustomers.com/vendor/corti/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/corti/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Corti: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/Corti",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/Corti",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/Corti",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/Corti",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/Corti",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Use coding agents to understand, document, and update the systems agencies run on, without sending source code outside your region.",
+    "url": "https://corti.ai/industries/central-government",
+    "pass": 1
+   },
+   {
+    "quote": "Build agents across agencies",
+    "url": "https://corti.ai/industries/central-government",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by Europe’s most regulated markets",
+    "url": "https://corti.ai/blog/corti-partners-with-dedalus-and-achieves-bsi-c5-certification",
+    "pass": 1
+   },
+   {
+    "quote": "Ambience Healthcare is the leading AI platform for documentation, coding, and clinical workflows, built to reduce administrative burden and protect revenue integrity at the point of care. Trusted by top …",
+    "url": "https://www.featuredcustomers.com/vendor/corti/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/corti/case-studies",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "CORTIS JAPAN OFFICIAL SITE",
+    "url": "https://cortis-official.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "CORTIS (코르티스) Full Live Performance @ ROCK IN JAPAN FESTIVAL 2026 - YouTube",
+    "url": "https://www.youtube.com/watch?v=_k0mhOl5zOc",
+    "pass": 3
+   },
+   {
+    "quote": "CORTIS (코르티스) Full Live Performance @ ROCK IN JAPAN FESTIVAL 2026",
+    "url": "https://www.youtube.com/watch?v=_k0mhOl5zOc",
+    "pass": 3
+   },
+   {
+    "quote": "全員ルールガン無視のOne Bite Challenge【CORTIS/日本語字幕】",
+    "url": "https://www.youtube.com/watch?v=_k0mhOl5zOc",
+    "pass": 3
+   },
+   {
+    "quote": "MIC Drop (Steve Aoki Remix) (원곡: BTS) - CORTIS [2025 뮤직뱅크 글로벌페스티벌 IN JAPAN] | KBS 251230 방송",
+    "url": "https://www.youtube.com/watch?v=_k0mhOl5zOc",
+    "pass": 3
+   },
+   {
+    "quote": "気を抜くとパンツが消えるCORTIS宿舎集【CORTIS/日本語字幕】",
+    "url": "https://www.youtube.com/watch?v=_k0mhOl5zOc",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "CORTIS - Wikipedia — CORTIS (@cortis_bighit) - TikTok CORTIS (cortis.bighit) - Facebook CORTIS - Spotify CORTIS - Weverse 日本 CORTIS JAPAN OFFICIAL SITE CORTIS JAPAN OFFICIAL (@cortis_jp) - X（旧Twitter） CORTIS (JP) - LINE 公式アカウント 中国 CORTIS_BIGHIT - 新浪微博 （簡体字中国語） CORTIS_BIGHIT - bilibili （中国語） CORTIS_BIGHIT ...",
+    "url": "https://ja.wikipedia.org/wiki/CORTIS",
+    "pass": 3
+   },
+   {
+    "quote": "CORTIS JAPAN OFFICIAL SITE — 「CORTIS」のオフィシャルサイトです。",
+    "url": "https://cortis-official.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "CORTIS (코르티스) Full Live Performance @ ROCK IN JAPAN FESTIVAL ...Put Your Phone Down Tour · CORTIS「CORTIS (コルティス)」公演特設サイトCORTIS - YouTubeCORTIS Schedule 2026: Upcoming Events, Awards and Fansigns ...CORTIS - Wikipedia — Oct 10, 2026 · CORTIS (코르티스) Full Live Performance @ ROCK IN JAPAN FESTIVAL 2026 CORTIS 8.08M subscribers 73K 2026 CORTIS Tour · Completed PUT YOUR PHONE DOWN CORTIS' first headline",
+    "url": "https://www.youtube.com/watch?v=_k0mhOl5zOc",
+    "pass": 3
+   },
+   {
+    "quote": "Put Your Phone Down Tour · CORTIS — 2026 CORTIS Tour · Completed PUT YOUR PHONE DOWN CORTIS' first headline world tour — 14 shows across 9 cities in South Korea, Canada, the United States and Japan, running July 18 to September 6, 2026.",
+    "url": "https://cortiscoer.com/tour.html",
+    "pass": 3
+   },
+   {
+    "quote": "「CORTIS (コルティス)」公演特設サイト — 「CORTIS(コルティス)」のライブやイベントのスケジュールや公演情報をまとめてご紹介します。最新ニュース、チケット購入方法に関する情報は各公演特設サイトからご確認ください。",
+    "url": "https://www.hybejapan.events/cortis",
+    "pass": 3
+   },
+   {
+    "quote": "Corti B2B Case Studies & Customer Successes — See how Corti solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/corti",
+    "pass": 3
+   },
+   {
+    "quote": "5 Corti Case Studies, Success Stories, & Customer Stories — Corti has a 4.8/5 star rating. Learn what their customers think, get 5 free case studies and more.",
+    "url": "https://www.featuredcustomers.com/vendor/corti/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Corti Case Study: Dansk Sundhedssikring – Maximizing Customer ... — Dansk Sundhedssikring (Insurance) partnered with Corti (Computer Software) to solve key challenges. \"Maximizing Customer Satisfaction through Efficient Consultations\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/corti/case-study/maximizing-customer-satisfaction-through-efficient-consultations",
+    "pass": 3
+   },
+   {
+    "quote": "Blog | Corti — 6 days ago · The latest from Corti — analysis, announcements, and customer perspectives.",
+    "url": "https://corti.ai/blog",
+    "pass": 3
+   },
+   {
+    "quote": "Corti case study - koencreations.com — The package included a pair of Corti glasses, a special protective case and a little message on a A5 flyer showing the story Corti wants to tell. The story gets told in an informal manner so the customer is approached in a more personal way.",
+    "url": "https://koencreations.com/corti_case_study.html",
+    "pass": 3
+   },
+   {
+    "quote": "Corti – Valuation, Revenue & Market Scope – 2026 — Discover Corti's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/corti",
+    "pass": 3
+   },
+   {
+    "quote": "Corti - 2026 Company Profile, Team, Funding, Competitors ...Corti: Revenue, Competitors, Alternatives - GrowjoCorti 2026 Company Profile: Valuation, Funding & Investors ...Corti Information - RocketReachCorti Revenue 2025: $13.3M Est. - getlatka.comCorti - 2026 Company Profile, Funding & Investors | The ... — Jul 18, 2026 · Corti is a series B company based in Copenhagen (Denmark), founded in 2014",
+    "url": "https://tracxn.com/d/companies/corti/__0s9fLHIXnFrC5tD32K5PLq7c3jKthk5baNst_XJEMfI",
+    "pass": 3
+   },
+   {
+    "quote": "Corti: Revenue, Competitors, Alternatives - Growjo — Corti is a machine learning company, providing accurate diagnostic advice to emergency services, allowing patients to get the right treatment faster. keywords: N/A $89M Total Funding 145 Number of Employees $22.6M Revenue (est) 28% Employee Growth % $260M Valuation N/A Accelerator",
+    "url": "https://growjo.com/company/Corti",
+    "pass": 3
+   },
+   {
+    "quote": "Corti 2026 Company Profile: Valuation, Funding & Investors ...Corti Information - RocketReachCorti Revenue 2025: $13.3M Est. - getlatka.comCorti - 2026 Company Profile, Funding & Investors | The ... — Corti FAQs When was Corti founded? Corti was founded in 2014. Where is Corti headquartered? Corti is headquartered in Copenhagen, Denmark. What is the size of Corti? Corti has 134 total employees. Wh",
+    "url": "https://pitchbook.com/profiles/company/168527-26",
+    "pass": 3
+   },
+   {
+    "quote": "Corti Information - RocketReachCorti Revenue 2025: $13.3M Est. - getlatka.comCorti - 2026 Company Profile, Funding & Investors | The ... — Corti is a Software, Software Development, and Engineering Software company located in København K, Capital Region with $15.8 million in revenue and 137 employees. Find top employees, contact details and business statistics at RocketReach. Oct 7, 2026 · Corti 2",
+    "url": "https://rocketreach.co/corti-profile_b5631b5ef93aba11",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/corti/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/corti/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/Corti",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/Corti",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "ヒト蝸牛は膜一枚では語れない──Corti器の微小解剖が覆す古典モデル Apr 9, 2026 · Corti器は周波数ごとにかなり作りが違う 論文の図2・3を見ると、低音側ほどCorti器の幅と高さが大きく、outer pillar cell（OPC）も長い一方、基底側（8〜16 kHz）では全体が小型で、BMも厚く、reticular lamina（RL）との角度も浅くなります。",
+    "url": "https://note.com/jibikai/n/n817b7f70a9de",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "ヒト蝸牛は膜一枚では語れない──Corti器の微小解剖が覆す古典モデル｜A",
+    "url": "https://note.com/jibikai/n/n817b7f70a9de",
+    "pass": 3
+   },
+   {
+    "quote": "ヒト蝸牛は膜一枚では語れない──Corti器の微小解剖が覆す古典モデル",
+    "url": "https://note.com/jibikai/n/n817b7f70a9de",
+    "pass": 3
+   },
+   {
+    "quote": "Giese et al., Microanatomy of the human tunnel of Corti structures and cochlear partition — tonotopic variations and transcellular signaling",
+    "url": "https://note.com/jibikai/n/n817b7f70a9de",
+    "pass": 3
+   },
+   {
+    "quote": "ヒトの蝸牛では、基底板（basilar membrane: BM）だけを振動板として見ていては不十分で、tympanic lip、non-bony bridge、pillar cell、さらには内有毛細胞（inner hair cell: IHC）のcuticular plate（CP）まで含めた複合体として、音の力学伝達を考え直す必要がある──そう主張する解剖学研究です。ただし示されたのは主に形態学的な根拠であり、実際の振動伝達を直接測定した論文ではありません。",
+    "url": "https://note.com/jibikai/n/n817b7f70a9de",
+    "pass": 3
+   },
+   {
+    "quote": "前提──なぜヒト蝸牛の解剖を改めて見る必要があるのか",
+    "url": "https://note.com/jibikai/n/n817b7f70a9de",
+    "pass": 3
+   },
+   {
+    "quote": "聴覚の鋭い周波数分解能は、BMの動きがIHCへどう届くかにかかっています。ところが、この部分の知識の多くは動物実験か死後標本に基づいており、ヒト特有の構造差を十分に扱えていません。",
+    "url": "https://note.com/jibikai/n/n817b7f70a9de",
+    "pass": 3
+   },
+   {
+    "quote": "とくに古典モデルでは、inner pillar cell（IPC）の基部がBM上の支点のように描かれてきました。しかしヒトでは、IPC footはBMではなくtympanic lipに固定されます。著者らはここに問題設定を置きました。",
+    "url": "https://note.com/jibikai/n/n817b7f70a9de",
+    "pass": 3
+   },
+   {
+    "quote": "材料は、正常聴力患者の手術時に得られた保存良好なヒト蝸牛1例のmid-modiolar sectionを中心に、追加のTEM・SEM・SR-SIM、さらに10蝸牛のSR-PCIを組み合わせ、周波数位置ごとの微小解剖を詳細に記述しています。",
+    "url": "https://note.com/jibikai/n/n817b7f70a9de",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Corti (@corti_ai) / Posts / X Corti won 1st place in Digital Health at the 2026 Nebius AI Discovery Awards, selected from 647 companies worldwide. 🏆 Proud of the team building AI for one of healthcare’s hardest problems. Thank you, @nebiusai. Now, back to building. We’re hiring:",
+    "url": "https://x.com/corti_ai",
+    "pass": 3
+   },
+   {
+    "quote": "Corti & LaMedica (@cortilamedica) / Posts / X Corti & LaMedica (@cortilamedica) - Posts - Italian Duo Dj Producers info@cortilamedica.com | X (formerly Twitter)",
+    "url": "https://x.com/cortilamedica",
+    "pass": 3
+   },
+   {
+    "quote": "Nicola Corti (@cortinico) / Posts / X React Native 0.86 is now available! This release includes comprehensive edge-to-edge support on Android 15+. And, following 0.83, it's the second React Native release with no user-facing breaking changes ...",
+    "url": "https://x.com/cortinico",
+    "pass": 3
+   },
+   {
+    "quote": "Corti - コルティ on X: \"@Tectone Don't go to Roppongi at night \" 3.4K 66K Corti - コルティ @Corti_Karte Don't go to Roppongi at night 😑 11:43 PM · Nov 25, 2026 · 3,919",
+    "url": "https://x.com/Corti_Karte/status/2125737238034305448",
+    "pass": 3
+   },
+   {
+    "quote": "Corti (@corti_ai) / Posts / X Corti won 1st place in Digital Health at the 2026 Nebius AI Discovery Awards, selected from 647 companies worldwide. 🏆 Proud of the team building AI for one of healthcare’s hardest problems.",
+    "url": "https://x.com/corti_ai",
+    "pass": 3
+   },
+   {
+    "quote": "Corti - コルティ on X: \"If you would like to gen my character in ... Post Corti - コルティ @Corti_Karte If you would like to gen my character in AI then use either of these reference sheets. 💜 Made with AI",
+    "url": "https://x.com/Corti_Karte/status/2116553908600586415",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://corti.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corti.ai/solutions/ehr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corti.ai/solutions/virtual-care-platforms",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corti.ai/solutions/practice-management",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corti.ai/solutions/patient-engagement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corti.ai/industries/life-sciences",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corti.ai/industries/pharma",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corti.ai/industries/clinical-research",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corti.ai/industries/public-sector",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corti.ai/industries/central-government",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corti.ai/industries/regions-municipalities",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corti.ai/industries/emergency-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corti.ai/industries/financial-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corti.ai/industries/banking",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corti.ai/industries/insurance",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corti.ai/industries/legal",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corti.ai/blog/real-time-ai-right-inside-the-ehr-corti-and-medatixx-join-forces",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corti.ai/blog/corti-partners-with-dedalus-and-achieves-bsi-c5-certification",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corti.ai/solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corti.ai/pricing",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://corti.ai/customers/dedalus.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://corti.ai/customers/nhs.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://corti.ai/customers/microsoft.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://corti.ai/customers/aleris.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.mti.co.jp/?p=35695",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://site.solamichi.com/news/20250523",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hp1.corteai.jp/news/why-corte/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nicho.co.jp/corporate/newsrelease/20250513_nr1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/CORTIS",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://cortis-official.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=_k0mhOl5zOc",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://cortiscoer.com/tour.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/corti",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/corti/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/corti/case-study/maximizing-customer-satisfaction-through-efficient-consultations",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://corti.ai/blog",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.audi-corporatesales.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/corti",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/corti/__0s9fLHIXnFrC5tD32K5PLq7c3jKthk5baNst_XJEMfI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://growjo.com/company/Corti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/168527-26",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/jibikai/n/n817b7f70a9de",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/corti_ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/cortilamedica",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/cortinico",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Corti_Karte/status/2125737238034305448",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/corti_ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Corti_Karte/status/2116553908600586415",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Corti 日本 導入",
+   "results": [
+    "https://www.mti.co.jp/?p=35695",
+    "https://site.solamichi.com/news/20250523",
+    "https://hp1.corteai.jp/news/why-corte/",
+    "https://www.nicho.co.jp/corporate/newsrelease/20250513_nr1/",
+    "https://prtimes.jp/main/html/rd/p/000000008.000135611.html",
+    "https://prtimes.jp/main/html/rd/p/000000353.000013551.html",
+    "https://www.nicho.co.jp/corporate/newsrelease/20241113_nr1/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Corti 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Corti Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/CORTIS",
+    "https://cortis-official.jp/",
+    "https://www.youtube.com/watch?v=_k0mhOl5zOc",
+    "https://cortiscoer.com/tour.html",
+    "https://www.hybejapan.events/cortis",
+    "https://www.youtube.com/@cortis_bighit",
+    "https://cortisandcoers.com/schedule/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Corti manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/corti",
+    "https://www.featuredcustomers.com/vendor/corti/case-studies",
+    "https://www.casestudies.com/company/corti/case-study/maximizing-customer-satisfaction-through-efficient-consultations",
+    "https://corti.ai/blog",
+    "https://koencreations.com/corti_case_study.html",
+    "https://www.cbinsights.com/company/corti/customers",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/intellichief_curt-manufacturing_None.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Corti white label OR reseller OR partner program",
+   "results": [
+    "https://partner.audi-corporatesales.com/",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.wiz.io/",
+    "https://www.servicenow.com/partners.html",
+    "https://creators.riotgames.com/en-us"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Corti founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/corti",
+    "https://tracxn.com/d/companies/corti/__0s9fLHIXnFrC5tD32K5PLq7c3jKthk5baNst_XJEMfI",
+    "https://growjo.com/company/Corti",
+    "https://pitchbook.com/profiles/company/168527-26",
+    "https://rocketreach.co/corti-profile_b5631b5ef93aba11",
+    "https://getlatka.com/companies/corti.ai",
+    "https://www.thecompanycheck.com/company/b/corti/jp0zv5bb1hgpgunsx"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Corti",
+   "results": [
+    "https://note.com/jibikai/n/n817b7f70a9de",
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/taida_reizi/n/ncf7255a9db72",
+    "https://note.com/take1029tomar/n/necbf91c49751"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Corti",
+   "results": [
+    "https://x.com/corti_ai",
+    "https://x.com/cortilamedica",
+    "https://x.com/cortinico",
+    "https://x.com/Corti_Karte/status/2125737238034305448",
+    "https://x.com/cortisquared",
+    "https://x.com/cortipaul",
+    "https://x.com/Corti_Karte"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Corti",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Corti",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Corti note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://mystorymark-gov.note.jp/n/n0b5571e25b8c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Corti X 投稿",
+   "results": [
+    "https://x.com/corti_ai",
+    "https://x.com/Corti_Karte/status/2116553908600586415",
+    "https://x-sou.com/ja/u/cortis_bighit/2090393941871087783",
+    "https://x-sou.com/u/cortis_bighit/2090393941871087783",
+    "https://x-sou.com/ja/u/booomeom/2078773206681612564",
+    "https://x.com/cortixa",
+    "https://x.com/corti_liarisu/status/2117978948894400760"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部31頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部31頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部31頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部31頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部31頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部31頁・検索12回）"
+ }
+}

@@ -1,0 +1,759 @@
+{
+ "name": "Casaphq",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Technology / B2B Infrastructure｜状態なし",
+ "researched_at": "2026-12-01T05:48:24.251355+00:00",
+ "official_url": "https://www.casaphq.com",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/casap-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$32,100,000",
+    "url": "https://prospeo.io/c/casap-revenue",
+    "pass": 3
+   },
+   {
+    "label": "Seed",
+    "value": "Oct 28, 2024 Demo Demo Demo Demo",
+    "url": "https://www.caplight.com/company/casaphq",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "1390 Market Street, San Francisco, CA 94102, US",
+    "url": "https://prospeo.io/c/casap-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2023",
+    "url": "https://prospeo.io/c/casap-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "“Casap generates predictive win scores that guide case handling while maintaining human oversight for complex decisions. Financial institutions worry about handing judgment to AI, and this answers that.”",
+    "url": "https://www.casap.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "precision,",
+    "url": "https://www.casap.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "“Casap’s demo truly resonated with our audience, highlighting what’s possible in fintech by combining speed, precision, and real-world impact”",
+    "url": "https://www.casap.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "“Casap is proof that agentic AI can handle work banks assumed only humans could judge.”",
+    "url": "https://www.casap.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "“Casap was named to the 2026 CB Insights AI 100, a list of emerging startups with proven traction beyond the demo stage.”",
+    "url": "https://www.casap.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Start with your existing systems, procedures, or even a recording of how work gets done. Casap turns what it learns into agents that work across your tools, with minimal integration effort. Your people are freed from robotic tasks to do the real human work.",
+    "url": "https://www.casap.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Why start from scratch? Casap brings best-in-class agentic workflows and deep financial services expertise to every problem. We tailor them to your institution's policies and priorities, and recommend better ways to operate so your team can deliver outcomes that weren't possible before.",
+    "url": "https://www.casap.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "AI agents provide instant resolution for honest people, without losing money to fraudsters. Agents handle the investigation, credit issuance, chargeback filing, and consumer communications from start to finish.",
+    "url": "https://www.casap.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "AI agents understand each person's circumstances and engage through voice, text, and email. They help personalize outreach, negotiate payment arrangements, follow up on promises to pay, and identify when someone needs extra support. Better recoveries, with more empathy.",
+    "url": "https://www.casap.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "AI agents guide consumers through account opening, loan applications, and onboarding. They collect documents, recover abandoned applications, and help new consumers fund and activate their accounts. Turn more applications into lasting relationships without adding manual work at every step.",
+    "url": "https://www.casap.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Pick a problem and we’ll help you solve it",
+    "url": "https://www.casap.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "An AI plan your board approves, your examiners accept, and consumers feel. We work alongside your leadership to find where AI will change outcomes most, prove it on your own data, and put it into production with governance built in from day one.",
+    "url": "https://www.casap.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "“As we acquire more members, we naturally get more fraud cases. Casap is the support structure that helps protect our members while we continue to grow”",
+    "url": "https://www.casap.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Dispute Operations Team Lead, Imprint",
+    "url": "https://www.casap.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "An invite-only council for operations, fraud and technology leaders navigating AI in regulated financial services. Share experience, work through challenges and learn from what other institutions are putting into practice.",
+    "url": "https://www.casap.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Our agents move money at scale for leading banks, fintechs, and credit unions. Casap is built specifically for regulated financial services, with security, privacy, model governance, and auditability designed into every workflow.",
+    "url": "https://www.casap.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "They founded Casap around the core belief that exceptional consumer experience shouldn't depend on how many specialists an institution can afford. Casap started with disputes and fraud, and has expanded the same approach across financial services.",
+    "url": "https://www.casap.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Tackle the hardest applied AI problems",
+    "url": "https://www.casap.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "These are the problems the big labs won't own: regulated decisioning, proprietary data, and deep integrations into banking.",
+    "url": "https://www.casap.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Profoundは、生成AI検索や対話型AIアシスタント（ChatGPT、Perplexity、Google AI Overviews/Mode、Clau...",
+    "url": "https://www.firstcvc.jp/global/casaphq.com",
+    "pass": 3
+   },
+   {
+    "quote": "競合買収などで決済領域の機能を拡張する一方、料金プランは個別問い合わせのEnterpriseのみで、一般的な請求書処理や仕訳といった広範な経理業務は対象外です",
+    "url": "https://aipicks.jp/tool/casaphq",
+    "pass": 3
+   },
+   {
+    "quote": "Enterpriseプランのみ提供されています",
+    "url": "https://aipicks.jp/tool/casaphq",
+    "pass": 3
+   },
+   {
+    "quote": "This website hasn't been scanned in more than 30 days ago. Press the button to get a real time update.",
+    "url": "https://www.scamadviser.com/check-website/casaphq.com",
+    "pass": 3
+   },
+   {
+    "quote": "NordVPN keeps your online life secure wherever you connect, whether at home, on public Wi-Fi, or abroad. As one of the fastest VPNs available, it pairs reliable speed with strong data protection to keep your info private & your browsing smooth. Try Today!",
+    "url": "https://www.scamadviser.com/check-website/casaphq.com",
+    "pass": 3
+   },
+   {
+    "quote": "Incogni automatically removes your personal data from data brokers that trade in personal information online, helping reduce scam and identity theft risks without the hassle of manual opt-outs. Reclaim your privacy now!",
+    "url": "https://www.scamadviser.com/check-website/casaphq.com",
+    "pass": 3
+   },
+   {
+    "quote": "Coveron, from the makers of NordVPN, is a U.S. identity protection service offering dark web, credit, and financial monitoring, plus restoration support and up to $2 million in identity theft insurance. Sign up today",
+    "url": "https://www.scamadviser.com/check-website/casaphq.com",
+    "pass": 3
+   },
+   {
+    "quote": "This registrar has a high percentage of spammers and fraud sites. The domain registration company seems to attract websites with a low to very low trust score. This may be a chance but it may also because the \"Know your customer\" process of the registrar is poor or non-existing. We reduced the trust score of the website as a result.",
+    "url": "https://www.scamadviser.com/check-website/casaphq.com",
+    "pass": 3
+   },
+   {
+    "quote": "A valid SSL certificate was found. Professional companies use an SSL certificate to encrypt communication between your computer and their website. However, there are different levels of certification and scammers also install a free SSL certificate. If you have to enter your data, never do this without checking if an SSL certificate protects your information.",
+    "url": "https://www.scamadviser.com/check-website/casaphq.com",
+    "pass": 3
+   },
+   {
+    "quote": "Privacy service provided by Withheld for Privacy ehf",
+    "url": "https://www.scamadviser.com/check-website/casaphq.com",
+    "pass": 3
+   },
+   {
+    "quote": "415ddc17e2154c71ad3b188277e56e87.protect@withheldforprivacy.com",
+    "url": "https://www.scamadviser.com/check-website/casaphq.com",
+    "pass": 3
+   },
+   {
+    "quote": "How to Protect Yourself and Your Family After a Data Breach",
+    "url": "https://www.scamadviser.com/check-website/casaphq.com",
+    "pass": 3
+   },
+   {
+    "quote": "Which VPN can you actually trust this year? The good ones use real encryption, audited no-logs policies, and fast protocols, plus solid leak protection and apps that don’t feel like a chore to use. If you want to know how to spot a VPN that genuinely keeps you private, here is what to look for.",
+    "url": "https://www.scamadviser.com/check-website/casaphq.com",
+    "pass": 3
+   },
+   {
+    "quote": "Introducing always-on protection with instant alerts for risky websites you visite, automatically.",
+    "url": "https://www.scamadviser.com/check-website/casaphq.com",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/casap-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Casap has approximately",
+    "url": "https://prospeo.io/c/casap-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/casap-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/casap-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/casap-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Casap is a fintech company that provides an AI-powered dispute automation and fraud prevention platform designed to streamline payment dispute management for financial institutions.",
+    "url": "https://www.caplight.com/company/casaphq",
+    "pass": 3
+   },
+   {
+    "quote": "Historical view of private secondary pricing and transaction trends.",
+    "url": "https://www.caplight.com/company/casaphq",
+    "pass": 3
+   },
+   {
+    "quote": "Caplight clients see full MarketPrice™ history and secondary transactions.",
+    "url": "https://www.caplight.com/company/casaphq",
+    "pass": 3
+   },
+   {
+    "quote": "Proprietary index based on bid/ask volume and sentiment.",
+    "url": "https://www.caplight.com/company/casaphq",
+    "pass": 3
+   },
+   {
+    "quote": "Casap Technologies, Inc. receives recognition from the 2026 Datos Insights Impact Award for the effectiveness of its technology in transaction fraud prevention.",
+    "url": "https://www.caplight.com/company/casaphq",
+    "pass": 3
+   },
+   {
+    "quote": "Casap filings preview — column headings only; records require access",
+    "url": "https://www.caplight.com/company/casaphq",
+    "pass": 3
+   },
+   {
+    "quote": "Common questions about Casap's valuation, stock price, and market status.",
+    "url": "https://www.caplight.com/company/casaphq",
+    "pass": 3
+   },
+   {
+    "quote": "Is Casap a public or private company?",
+    "url": "https://www.caplight.com/company/casaphq",
+    "pass": 3
+   },
+   {
+    "quote": "Casap is a private company.",
+    "url": "https://www.caplight.com/company/casaphq",
+    "pass": 3
+   },
+   {
+    "quote": "What is the current stock price of Casap?",
+    "url": "https://www.caplight.com/company/casaphq",
+    "pass": 3
+   },
+   {
+    "quote": "Casap is a private company, so its shares have no public market price. Caplight tracks Casap's secondary market activity and provides MarketPrice™ estimates of its share price to Caplight users.",
+    "url": "https://www.caplight.com/company/casaphq",
+    "pass": 3
+   },
+   {
+    "quote": "Join leading institutional investors using Caplight to access private market data, discover pricing, and execute secondary block trades.",
+    "url": "https://www.caplight.com/company/casaphq",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by 100+ financial institutions",
+    "url": "https://www.casap.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Your team can run everything on Casap, or hand over the parts that take the most time. Our operators can take intake and investigation for you, while escalations and final decisions stay with your people. Start wherever makes sense, and change it as you grow.",
+    "url": "https://www.casap.ai/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "AI agents understand each person's circumstances and engage through voice, text, and email. They help personalize outreach, negotiate payment arrangements, follow up on promises to pay, and identify when someone needs extra support. Better recoveries, with more empathy.",
+    "url": "https://www.casap.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Casap Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/casap-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Casap",
+    "url": "https://prospeo.io/c/casap-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/casap-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/casap-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/casap-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Casap?",
+    "url": "https://prospeo.io/c/casap-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Casap generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/casap-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/casap-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/casap-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Casap have?",
+    "url": "https://prospeo.io/c/casap-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/casap-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "No public IPO plans have been announced for Casap.",
+    "url": "https://www.caplight.com/company/casaphq",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "AI agents understand each person's circumstances and engage through voice, text, and email. They help personalize outreach, negotiate payment arrangements, follow up on promises to pay, and identify when someone needs extra support. Better recoveries, with more empathy.",
+    "url": "https://www.casap.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/casap-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "For institutional investors. Book with your work email.",
+    "url": "https://www.caplight.com/company/casaphq",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "casaphq.com - Casap | The Best Way to Automate Disputes — Casap is an award-winning dispute automation platform that streamlines compliance, reduces operational costs, and enhances consumer satisfaction by automating up to 30% of dispute cases. Trusted by fintechs and financial institutions to deliver fast, accurate, and compliant resolutions.",
+    "url": "https://www.casaphq.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Integration models - docs.casaphq.com — Integration models Casap integrates in two directions, and most organizations use both. Either way Casap runs the case and asks your systems for the same things afterwards; see After the claim.",
+    "url": "https://docs.casaphq.com/dispute-api/integration-models",
+    "pass": 3
+   },
+   {
+    "quote": "Casapの資金調達・投資家情報 | 海外スタートアップ | FIRST CVC — 出典・生成情報 本ページの企業情報は、公式サイト（https://casaphq.com）および公開情報（報道・プレスリリース等）をもとにAIが調査・要約したものです。 内容の正確性については公式サイト・出典をご確認ください。",
+    "url": "https://www.firstcvc.jp/global/casaphq.com",
+    "pass": 3
+   },
+   {
+    "quote": "casaphq.com Reviews | check if site is scam or legit ... — Nov 18, 2023 · Check casaphq.com with our free review tool and find out if casaphq.com is legit and reliable. Need advice? Report scams Check Scamadviser!",
+    "url": "https://www.scamadviser.com/check-website/casaphq.com",
+    "pass": 3
+   },
+   {
+    "quote": "Get in Touch | Casap Technologies AI Solutions - casaphq.com — Reach out to discover how Casap's AI-powered solutions can transform your financial operations and help you achieve excellence. Contact us today.",
+    "url": "https://www.casaphq.com/get-in-touch",
+    "pass": 3
+   },
+   {
+    "quote": "About | Casap - casaphq.com — Help us build AI agents that change how financial institutions work",
+    "url": "https://www.casaphq.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "Casap (Business/Productivity Software) 2026 Company Profile ...Casap Funding & Company Profile | The Venture CodexCasap: Funding, Investors & Team (Nov 2026) | FundedIQ — Oct 28, 2024 · What is Casap (Business/Productivity Software)’s current revenue? The current revenue for Casap (Business/Productivity Software) is . How much funding has Casap (Business/Productivity Software) raised over time? Ca",
+    "url": "https://pitchbook.com/profiles/company/518957-74",
+    "pass": 3
+   },
+   {
+    "quote": "Casap Funding & Company Profile | The Venture Codex — Modern technology platform for financial services. $89.5M raised across 3 funding rounds. Latest listed round: Series B, Oct 2026, $56M. Sectors include Artificial Intelligence (AI), FinTech, Finance, and others. Team includes Shanthi Shanmugam (Co-Founder & CEO) and Saisi (Co-Founder). Website: casaphq.com.",
+    "url": "https://theventurecodex.com/companies/casap",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Gap | Suby on X: \"i mapped every payments and stablecoin ... Gap | Suby on X: \"i mapped every payments and stablecoin raise from october. > @tryramp $1.85B and @Kalshi $1B, roughly 70% of the ~$4.1B total > @Wealthsimple ~$305M (C$425M), @whop $200M, @valon $150M, Capitolis $120M > @Trustly $40M and @meow $31.6M > agentic payments: @CasapHQ $56M, @StuutAI $52.5M, @HyphenateAI $45M, Collective $40M",
+    "url": "https://x.com/gaspardlezin/status/2117627231811891476",
+    "pass": 3
+   },
+   {
+    "quote": "@casaphq | X The latest posts from @casaphq",
+    "url": "https://x.com/casaphq",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.casap.ai/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://docs.casaphq.com/dispute-api/integration-models",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.firstcvc.jp/global/casaphq.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aipicks.jp/tool/casaphq",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.scamadviser.com/check-website/casaphq.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casap.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://casajapan.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ds.com/insights/customer-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.housecallpro.com/partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/casap-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/casap/__RK1T8WLKx4Y-X2bGSCzR_YGNJMZhLfOKKRnxPNwsdd0",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.caplight.com/company/casaphq",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/518957-74",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/gaspardlezin/status/2117627231811891476",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/casaphq",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Casaphq 日本 導入",
+   "results": [
+    "https://www.casaphq.com/",
+    "https://docs.casaphq.com/dispute-api/integration-models",
+    "https://www.firstcvc.jp/global/casaphq.com",
+    "https://aipicks.jp/tool/casaphq",
+    "https://www.casap.ai/",
+    "https://plus-web3.com/media/casap-raises-56m-series-b-agentic-ai-fraud/",
+    "https://en.firstcvc.jp/global/casaphq.com"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Casaphq 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.scamadviser.com/check-website/casaphq.com",
+    "https://www.casaphq.com/",
+    "https://www.casaphq.com/about",
+    "https://www.casap.ai/",
+    "https://www.linkedin.com/company/casaphq/people/",
+    "https://tracxn.com/d/companies/casap/__RK1T8WLKx4Y-X2bGSCzR_YGNJMZhLfOKKRnxPNwsdd0",
+    "https://www.youtube.com/@casaphq"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Casaphq Japan",
+   "results": [
+    "https://casajapan.com/",
+    "https://www.casaphq.com/",
+    "https://www.casaphq.com/get-in-touch",
+    "https://www.casaphq.com/about",
+    "https://cas-pace.com/en",
+    "https://cas-pace.com/",
+    "https://cas-pace.com/en/collections/all"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Casaphq manufacturing customer case study",
+   "results": [
+    "https://www.casaphq.com/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.3ds.com/insights/customer-stories/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.casaphq.com/get-in-touch",
+    "https://www.casap.ai/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Casaphq white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.housecallpro.com/partner/",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Casaphq founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/casap-revenue",
+    "https://tracxn.com/d/companies/casap/__RK1T8WLKx4Y-X2bGSCzR_YGNJMZhLfOKKRnxPNwsdd0",
+    "https://www.caplight.com/company/casaphq",
+    "https://pitchbook.com/profiles/company/518957-74",
+    "https://theventurecodex.com/companies/casap",
+    "https://fundediq.co/casap-casaphq-com-funding/",
+    "https://compworth.com/company/casap"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Casaphq",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/trend",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/matsuda_mdfarm/n/n579f66efa982",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/hayakawagomi/n/n682bacc31330"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Casaphq",
+   "results": [
+    "https://about.x.com/en",
+    "https://x.com/",
+    "https://x.com/gaspardlezin/status/2117627231811891476",
+    "https://help.x.com/en/using-x/about-grok",
+    "https://x.com/Shindoaresp2",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/SamMcDowell11/status/2121319694351110387"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Casaphq",
+   "results": [
+    "https://www.linkedin.com/company/casaphq",
+    "https://www.linkedin.com/company/casaphq/jobs",
+    "https://mx.linkedin.com/company/casappas.p.a.",
+    "https://br.linkedin.com/company/casappas.p.a.",
+    "https://kr.linkedin.com/company/casappas.p.a./life",
+    "https://in.linkedin.com/company/casappas.p.a.",
+    "https://www.linkedin.com/in/shanthi-shanmugam-4057284a"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Casaphq",
+   "results": [
+    "https://www.facebook.com/filippo.casappa/",
+    "https://www.facebook.com/profile.php/?id=61576042978300",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/hsalhi/",
+    "https://www.facebook.com/p/Casappa-spa-100058955811911/",
+    "https://www.facebook.com/people/Casappa-spa/100058955811911/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Casaphq note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://www.casaphq.com/",
+    "https://www.linkedin.com/company/casaphq",
+    "https://www.linkedin.com/in/shanthi-shanmugam-4057284a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Casaphq X 投稿",
+   "results": [
+    "https://x.com/casaphq",
+    "https://www.casaphq.com/",
+    "https://docs.casaphq.com/core-concepts/webhooks/language",
+    "https://docs.casaphq.com/dispute-api/guides/language",
+    "https://github.com/casaphq",
+    "https://www.casap.ai/",
+    "https://x.com/kasupe_/status/2127161073744879991"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）"
+ }
+}

@@ -1,0 +1,863 @@
+{
+ "name": "Ento Labs",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T04:54:31.337892+00:00",
+ "official_url": "https://ento.ai/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Know every building, fix what matters, prove what changed.",
+    "url": "https://www.ento.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Used by retailers, municipalities, property owners and engineering firms",
+    "url": "https://www.ento.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Prove savings to management",
+    "url": "https://www.ento.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Property owners, funds and housing associations.",
+    "url": "https://www.ento.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Consultancies, engineering firms and independent energy professionals working on client portfolios.",
+    "url": "https://www.ento.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "For energy professionals →",
+    "url": "https://www.ento.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "“I check Ento daily. It helps me to prioritise my tasks for the day and tells me where it is easiest to save money.”",
+    "url": "https://www.ento.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Register a project and Ento verifies the saving against a weather-normalised baseline, following IPMVP, with confidence intervals. The same data keeps your ISO 50001 evidence and compliance reporting current, ready whenever the auditor asks.",
+    "url": "https://www.ento.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "“Verify the savings from last spring's LED retrofit.”",
+    "url": "https://www.ento.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Hours in spreadsheets to work out which sites need attention, and the biggest opportunities still get missed.",
+    "url": "https://www.ento.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Spreadsheets, assumptions and audits",
+    "url": "https://www.ento.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Weather-normalised baselines with confidence intervals, tracked for every project.",
+    "url": "https://www.ento.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "DPA and subprocessors →",
+    "url": "https://www.ento.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Ento works for portfolios from around 20 buildings to well over 1,000. It benchmarks sites against each other and surfaces the top priorities, so you never review every building by hand. Municipalities and national retail chains run hundreds of sites from one view, and consultants use it across client portfolios.",
+    "url": "https://www.ento.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Your main meter data for electricity, heat, gas or water. We pull it from utility data hubs and APIs at the resolution your utility provides, or import it from portals, files and other systems. Ento then learns what each meter should use, normalised for weather, calendar, holidays and opening hours. BMS or indoor climate sensors can be added later, but are never required.",
+    "url": "https://www.ento.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "It depends on your portfolio, so we would rather show you than promise a number. Ento points you to the sites driving most of the waste, and a single fix it finds often covers the subscription. In a demo we look at your own buildings.",
+    "url": "https://www.ento.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Ento is an annual subscription, priced on the number of buildings in your portfolio and the depth of analysis you need. See the pricing page, or ask us for a quote based on your own portfolio.",
+    "url": "https://www.ento.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Ento follows IPMVP, the international protocol for measuring and verifying savings. When you register a project, it models what the building would have used without it, based on pre-project data, weather and calendar. It then reports the verified saving in kWh, CO₂ and cost, with confidence intervals.",
+    "url": "https://www.ento.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Ento is ISO 27001 certified and GDPR compliant. Your data is hosted in the EU, on AWS (Ireland and France), Hetzner (Germany) and Google Cloud (EEA). Our standard DPA and full subprocessor list are on ento.ai/about/legal.",
+    "url": "https://www.ento.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Providing energy optimisation at scale",
+    "url": "https://www.ento.ai/about/company",
+    "pass": 1
+   },
+   {
+    "quote": "Once you take action, Ento acts as your continuous verification engine. It monitors consumption to document the exact savings achieved, providing a verified data foundation for your organisation’s CSR and climate reporting. We focus on the easiest, highest-impact solutions first, accelerating your path to zero emissions.",
+    "url": "https://www.ento.ai/about/company",
+    "pass": 1
+   },
+   {
+    "quote": "Our job is to solve problems, not reinvent the wheel or jump on the latest, most hyped technology. It’s much easier to explore unknown waters on a ship that has been proven to work.",
+    "url": "https://www.ento.ai/about/company",
+    "pass": 1
+   },
+   {
+    "quote": "We are really proud and excited to be partnering with some of the UK's best known and most loved retail brands through our new cooperation with the John Lewis Partnership, joined up by True.",
+    "url": "https://www.ento.ai/cases/ento-partners-with-the-john-lewis-partnership-to-optimize-energy-across-500-uk-sites",
+    "pass": 1
+   },
+   {
+    "quote": "Running a very energy intensive operation, JLP traditionally has a very strong focus on sustainability and has worked proactively with energy savings and energy efficiency for decades. And with rising energy costs, the only way to keep costs down is to cut energy spend. By using Ento's AI, the technical team can now even better:",
+    "url": "https://www.ento.ai/cases/ento-partners-with-the-john-lewis-partnership-to-optimize-energy-across-500-uk-sites",
+    "pass": 1
+   },
+   {
+    "quote": "🔹 Prioritize & Act: Focus on buildings with the highest savings potential first",
+    "url": "https://www.ento.ai/cases/ento-partners-with-the-john-lewis-partnership-to-optimize-energy-across-500-uk-sites",
+    "pass": 1
+   },
+   {
+    "quote": "🔹 Spot inefficiencies: Spot and deal with energy waste problems instantly",
+    "url": "https://www.ento.ai/cases/ento-partners-with-the-john-lewis-partnership-to-optimize-energy-across-500-uk-sites",
+    "pass": 1
+   },
+   {
+    "quote": "🔹 Quantify Impact: Measure and verify the results of interventions using our automated Measurement and Verification (M&V) feature, which is aligned with IPMVP principles",
+    "url": "https://www.ento.ai/cases/ento-partners-with-the-john-lewis-partnership-to-optimize-energy-across-500-uk-sites",
+    "pass": 1
+   },
+   {
+    "quote": "Because the system knows and understands how each public building is being operated, it can automatically identify assets in each building that are not operated optimally – e.g. due to increased baseload consumption or solar panels not producing the amount of power they should.",
+    "url": "https://www.ento.ai/industries/public",
+    "pass": 1
+   },
+   {
+    "quote": "Our public sector customers need to be able to document the efforts made to achieve an energy-efficient operation of their property portfolio. Our platform supports energy optimization and efficiency projects, and automatically verifies and documents these directly on the platform.",
+    "url": "https://www.ento.ai/industries/public",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, our system can track and generate customised reports for different stakeholders. You can access and download various reports providing overviews of all buildings' consumption, carbon emissions, and detailed meter data on our platform under the \"Reports\" section.",
+    "url": "https://www.ento.ai/industries/public",
+    "pass": 1
+   },
+   {
+    "quote": "As an additional, very powerful tool, our “Verifications” tool can automatically calculate energy savings for a single building/project, for a relevant subset of buildings or an entire portfolio taking weather conditions and other variables into account using the internationally recognised IPMVP-protocol. This removes the need for applying e.g. manual degree day corrections.",
+    "url": "https://www.ento.ai/industries/public",
+    "pass": 1
+   },
+   {
+    "quote": "Ento provides a suite of tools and features designed to help you comply with local energy regulations and achieve various certifications.",
+    "url": "https://www.ento.ai/industries/public",
+    "pass": 1
+   },
+   {
+    "quote": "For instance, our Advisor tracks and reduces direct (Scope 1) and indirect (Scope 2) emissions through detailed analytics and actionable insights. Furthermore, the effect of energy efficiency interventions can be easily measured and verified on our system using the internationally recognised IPMVP-protocol.",
+    "url": "https://www.ento.ai/industries/public",
+    "pass": 1
+   },
+   {
+    "quote": "Additionally, Ento supports compliance with certifications, e.g., with ISO 50001 by providing a robust energy management framework that ensures continuous improvement in energy performance and adherence to the international standards.",
+    "url": "https://www.ento.ai/industries/public",
+    "pass": 1
+   },
+   {
+    "quote": "We take the security of your data very seriously. To protect your sensitive information, we store all data – including backups – in encrypted form using the industry standard AES-256 encryption algorithm.",
+    "url": "https://www.ento.ai/industries/public",
+    "pass": 1
+   },
+   {
+    "quote": "When you interact with our web service, communication is secured by the HTTPS protocol, ensuring that all data transmitted between your browser and our servers remains confidential.",
+    "url": "https://www.ento.ai/industries/public",
+    "pass": 1
+   },
+   {
+    "quote": "Use external professionals or do-it-yourself",
+    "url": "https://www.ento.ai/industries/retail",
+    "pass": 1
+   },
+   {
+    "quote": "Many larger companies employ energy professionals who can implement energy improvements themselves. But often, external technicians and consultants are also used. External technicians can be invited to the platform to optimise entire building portfolios or just a few buildings.",
+    "url": "https://www.ento.ai/industries/retail",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, our system can track and generate customised reports for different stakeholders. You can access and download various reports providing overviews of all buildings' consumption, carbon emissions, and detailed meter data on our platform under the \"Reports\" section.",
+    "url": "https://www.ento.ai/industries/retail",
+    "pass": 1
+   },
+   {
+    "quote": "As an additional, very powerful tool, our “Verifications” tool can automatically calculate energy savings for a single building/project, for a relevant subset of buildings or an entire portfolio taking weather conditions and other variables into account using the internationally recognised IPMVP-protocol. This removes the need for applying e.g. manual degree day corrections.",
+    "url": "https://www.ento.ai/industries/retail",
+    "pass": 1
+   },
+   {
+    "quote": "Ento provides a suite of tools and features designed to help you comply with local energy regulations and achieve various certifications.",
+    "url": "https://www.ento.ai/industries/retail",
+    "pass": 1
+   },
+   {
+    "quote": "For instance, our Advisor tracks and reduces direct (Scope 1) and indirect (Scope 2) emissions through detailed analytics and actionable insights. Furthermore, the effect of energy efficiency interventions can be easily measured and verified on our system using the internationally recognised IPMVP-protocol.",
+    "url": "https://www.ento.ai/industries/retail",
+    "pass": 1
+   },
+   {
+    "quote": "Additionally, Ento supports compliance with certifications, e.g., with ISO 50001 by providing a robust energy management framework that ensures continuous improvement in energy performance and adherence to the international standards.",
+    "url": "https://www.ento.ai/industries/retail",
+    "pass": 1
+   },
+   {
+    "quote": "We take the security of your data very seriously. To protect your sensitive information, we store all data – including backups – in encrypted form using the industry standard AES-256 encryption algorithm.",
+    "url": "https://www.ento.ai/industries/retail",
+    "pass": 1
+   },
+   {
+    "quote": "When you interact with our web service, communication is secured by the HTTPS protocol, ensuring that all data transmitted between your browser and our servers remains confidential.",
+    "url": "https://www.ento.ai/industries/retail",
+    "pass": 1
+   },
+   {
+    "quote": "Use external professionals or do-it-yourself",
+    "url": "https://www.ento.ai/industries/commercial-real-estate",
+    "pass": 1
+   },
+   {
+    "quote": "Many commercial real estate investors employ in-house energy professionals who take care of everything. Others rely on external facility and asset management services.",
+    "url": "https://www.ento.ai/industries/commercial-real-estate",
+    "pass": 1
+   },
+   {
+    "quote": "We can also recommend professionals to manage your energy consumption. No matter your strategic decision, we support the journey.",
+    "url": "https://www.ento.ai/industries/commercial-real-estate",
+    "pass": 1
+   },
+   {
+    "quote": "The results can be used across the organisation via detailed reporting or exported to your preferred Business Intelligence system.",
+    "url": "https://www.ento.ai/industries/commercial-real-estate",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, our system can track and generate customised reports for different stakeholders. You can access and download various reports providing overviews of all buildings' consumption, carbon emissions, and detailed meter data on our platform under the \"Reports\" section.",
+    "url": "https://www.ento.ai/industries/commercial-real-estate",
+    "pass": 1
+   },
+   {
+    "quote": "As an additional, very powerful tool, our “Verifications” tool can automatically calculate energy savings for a single building/project, for a relevant subset of buildings or an entire portfolio taking weather conditions and other variables into account using the internationally recognised IPMVP-protocol. This removes the need for applying e.g. manual degree day corrections.",
+    "url": "https://www.ento.ai/industries/commercial-real-estate",
+    "pass": 1
+   },
+   {
+    "quote": "Ento provides a suite of tools and features designed to help you comply with local energy regulations and achieve various certifications.",
+    "url": "https://www.ento.ai/industries/commercial-real-estate",
+    "pass": 1
+   },
+   {
+    "quote": "For instance, our Advisor tracks and reduces direct (Scope 1) and indirect (Scope 2) emissions through detailed analytics and actionable insights. Furthermore, the effect of energy efficiency interventions can be easily measured and verified on our system using the internationally recognised IPMVP-protocol.",
+    "url": "https://www.ento.ai/industries/commercial-real-estate",
+    "pass": 1
+   },
+   {
+    "quote": "Additionally, Ento supports compliance with certifications, e.g., with ISO 50001 by providing a robust energy management framework that ensures continuous improvement in energy performance and adherence to the international standards.",
+    "url": "https://www.ento.ai/industries/commercial-real-estate",
+    "pass": 1
+   },
+   {
+    "quote": "We take the security of your data very seriously. To protect your sensitive information, we store all data – including backups – in encrypted form using the industry standard AES-256 encryption algorithm.",
+    "url": "https://www.ento.ai/industries/commercial-real-estate",
+    "pass": 1
+   },
+   {
+    "quote": "When you interact with our web service, communication is secured by the HTTPS protocol, ensuring that all data transmitted between your browser and our servers remains confidential.",
+    "url": "https://www.ento.ai/industries/commercial-real-estate",
+    "pass": 1
+   },
+   {
+    "quote": "Efficient energy use and compliance for residential properties",
+    "url": "https://www.ento.ai/industries/residential-building-portfolios",
+    "pass": 1
+   },
+   {
+    "quote": "Optimise energy use, improve energy labels, and comply with evolving regulations",
+    "url": "https://www.ento.ai/industries/residential-building-portfolios",
+    "pass": 1
+   },
+   {
+    "quote": "Residential building portfolios face the challenge of not only managing energy consumption across numerous properties but also need to adhere to strict energy standards such as the EU's Energy Efficiency Directive, which mandates ISO 50001 compliance.",
+    "url": "https://www.ento.ai/industries/residential-building-portfolios",
+    "pass": 1
+   },
+   {
+    "quote": "With Ento, you are able to monitor and improve your energy consumption, fine-tune your heating systems, and track the impact of short- and long-term actions – no matter if it's small energy-saving measures or large-scale energy renovations.",
+    "url": "https://www.ento.ai/industries/residential-building-portfolios",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Used by retailers, municipalities, property owners and engineering firms",
+    "url": "https://www.ento.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Ento was founded in 2019 by Henrik Brink (CEO), Kasper Bjørn Nielsen (CTO) and Malte Carøe Frederiksen (CCO). We bring AI-native automation to energy and facility managers. Our team of experienced energy engineers, builders and operators works across five countries, with offices in Aarhus, Copenhagen and Barcelona.",
+    "url": "https://www.ento.ai/about/company",
+    "pass": 1
+   },
+   {
+    "quote": "Many larger companies employ energy professionals who can implement energy improvements themselves. But often, external technicians and consultants are also used. External technicians can be invited to the platform to optimise entire building portfolios or just a few buildings.",
+    "url": "https://www.ento.ai/industries/retail",
+    "pass": 1
+   },
+   {
+    "quote": "Our solutions support all types of residential building portfolios, from housing associations and residential property management companies to multi-family property operators and municipalities providing social housing.",
+    "url": "https://www.ento.ai/industries/residential-building-portfolios",
+    "pass": 1
+   },
+   {
+    "quote": "We help consultants, technicians, and installers provide more value to their customers. Smaller building owners often do not have the resources to implement energy savings internally. Energy managers and technicians can offer help on our platform. Many advisors get in touch with us because one or more of their clients is starting to use our solution.",
+    "url": "https://www.ento.ai/industries/energy-professionals",
+    "pass": 1
+   },
+   {
+    "quote": "Read the case study →",
+    "url": "https://www.ento.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by climate-ambitious organisations",
+    "url": "https://www.ento.ai/pricing",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Benchmark an acquisition before you make the offer",
+    "url": "https://www.ento.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Energy Performance Certificates (EPCs) are now part of Ento, giving you a complete view of both the theoretical and actual energy performance of your building portfolio – directly in the platform you already use for energy monitoring.",
+    "url": "https://www.ento.ai/about/news",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "We integrate your energy consumption data directly from your utility, BMS or EMS. Please contact us for further information about how to connect data in the countries your stores are located.",
+    "url": "https://www.ento.ai/industries/retail",
+    "pass": 1
+   },
+   {
+    "quote": "Building owners can, with a few clicks, invite energy professionals they trust to use our platform. Contact us if you as a professional want to use our platform on behalf of potential or new customers in your business – then we will find a solution.",
+    "url": "https://www.ento.ai/industries/energy-professionals",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Ento | LinkedIn — Ento | LinkedIn LinkedIn https://www.linkedin.com > entolabs",
+    "url": "https://www.linkedin.com/company/entolabs",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - Intento Labs | AI Agents for AEC — Case Studies - Intento Labs | AI Agents for AEC intentolabs.io https://www.intentolabs.io > case-stud...",
+    "url": "https://www.intentolabs.io/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Ento Labs - Valuation, Funding & Investors - PitchBook — Ento Labs - Valuation, Funding & Investors - PitchBook PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/265282-84",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Ento | LinkedIn Ento | LinkedIn LinkedIn https://www.linkedin.com > entolabs",
+    "url": "https://www.linkedin.com/company/entolabs",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ento.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ento.ai/about/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ento.ai/cases/ento-partners-with-the-john-lewis-partnership-to-optimize-energy-across-500-uk-sites",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ento.ai/industries/public",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ento.ai/industries/retail",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ento.ai/industries/commercial-real-estate",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ento.ai/industries/residential-building-portfolios",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ento.ai/industries/energy-professionals",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ento.ai/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ento.ai/about/news",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ento.ai/about/legal",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ento.ai/book-a-demo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ento.ai/news/energy-heroes-yonas-meshaima-changed-careers-to-lower-co2-emissions-from-buildings",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/64073ff350d22804c5f09b32/6a30fdedda379499ccef852d_cdba.avif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/64073ff350d22804c5f09b32/6ac4f8517f9876ed939dde6b_6ac4f6ededd968b7d083049f_john-lewis-partners-black.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/63f283c0cdf34e0e72b33582/6ac4f6ededd968b7d083049f_john-lewis-partners-black.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000078.000160611.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dempa-times.co.jp/press-release/17392/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.ennov.com/news/announcement/matador-partnership-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://business.ntt-east.co.jp/content/regional_revitalization/labo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ento.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thehub.io/startups/ento-labs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/entolabs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=721",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ento.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://endo.issp.u-tokyo.ac.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/entolabs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://bento.bio/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ento.ai/industries/retail",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ento.ai/resources/cases",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ento.ai/industries/residential-building-portfolios",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stakater.com/case-studies/enento/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentz.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ento.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intermedia.com/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/ento-labs",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/ento",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ento.ai/news/ento-raises-3-6-mio-to-eliminate-energy-waste-in-buildings",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/265282-84",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/entolabs",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Ento Labs 日本 導入",
+   "results": [
+    "https://prtimes.jp/main/html/rd/p/000000078.000160611.html",
+    "https://www.dempa-times.co.jp/press-release/17392/",
+    "https://en.ennov.com/news/announcement/matador-partnership-japan/",
+    "https://business.ntt-east.co.jp/content/regional_revitalization/labo/",
+    "https://zenn.dev/jtcc/articles/7e74fef42580a1",
+    "https://www.ahnlab.com/jp/site/about/pressRoomView.do?pressSeq=11855",
+    "https://xtech.nikkei.com/atcl/nxt/column/18/00001/11746/",
+    "https://accelstars.com/news/2025-10-23.html",
+    "https://www.itochu.co.jp/ja/news/press/2025/251215.html",
+    "https://www.ento.ai/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Ento Labs 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.ento.ai/",
+    "https://thehub.io/startups/ento-labs",
+    "https://www.linkedin.com/company/entolabs",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=721",
+    "https://ento-oki.jp/facility",
+    "https://ento.biz/",
+    "https://www.thorlabs.com/ja/distributors",
+    "https://www.bgent.net/view/2683/company",
+    "https://entocreative.com/",
+    "https://entodpharma.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Ento Labs Japan",
+   "results": [
+    "https://www.ento.ai/",
+    "https://endo.issp.u-tokyo.ac.jp/en/",
+    "https://www.linkedin.com/company/entolabs",
+    "https://bento.bio/",
+    "https://noldus.com/entolab",
+    "https://www.ento.ai/about/company",
+    "https://thehub.io/startups/ento-labs",
+    "https://www.reddit.com/r/Entomology/comments/1kr0hih/supply_stores_in_tokyo/",
+    "https://www.robotics.mech.e.titech.ac.jp/gendo/en/",
+    "https://www.bloomberg.com/profile/company/2294768D:DC"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Ento Labs manufacturing customer case study",
+   "results": [
+    "https://www.ento.ai/industries/retail",
+    "https://www.ento.ai/resources/cases",
+    "https://www.ento.ai/industries/residential-building-portfolios",
+    "https://www.stakater.com/case-studies/enento/",
+    "https://www.intentolabs.io/case-studies",
+    "https://pitchbook.com/profiles/company/265282-84",
+    "https://www.notboring.co/p/hadrian-ex-machina-ad-lunam",
+    "https://drodrik.scholars.harvard.edu/sites/g/files/omnuum7106/files/2025-08/Servicing%20Development.pdf",
+    "https://runautomat.com/",
+    "https://www.ento.ai/resources/cases?trk=public_post_comment-text"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Ento Labs white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.agentz.ai/partners",
+    "https://www.ento.ai/",
+    "https://www.intermedia.com/resellers",
+    "https://parallellabs.app/white-label-ai-platform/",
+    "https://intandem.vcita.com/partner-program",
+    "https://webinone.com/reseller-program",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Ento Labs founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/ento-labs",
+    "https://getlatka.com/companies/ento",
+    "https://www.ento.ai/news/ento-raises-3-6-mio-to-eliminate-energy-waste-in-buildings",
+    "https://pitchbook.com/profiles/company/265282-84",
+    "https://tracxn.com/d/companies/ento/__9n12GgZptT0oReyUEaKFQm9jHl4mLniwBiVp4gqAN9A",
+    "https://www.startupdaily.net/topic/funding/workforce-management-startup-ento-closes-5m-series-b/",
+    "https://thehub.io/startups/ento-labs",
+    "https://epoch.ai/data/ai-companies",
+    "https://www.endorlabs.com/learn/endor-labs-drives-225-revenue-growth-pioneers-the-future-of-secure-sdlc",
+    "https://prospeo.io/c/ento-revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com Ento Labs",
+   "results": [
+    "https://note.com/hashtag/ENTO",
+    "https://note.com/cdl_oki/n/n1abd133bf6f7",
+    "https://note.com/tsugumai/n/n5c9117b1c38e",
+    "https://note.com/tag/Ent%C3%B4",
+    "https://note.com/ama_holdings",
+    "https://note.com/tag/%E7%A0%A5%E5%B3%B0%E9%AB%98%E5%8E%9F",
+    "https://note.com/tag/%E3%83%A9%E3%82%A4%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E4%BB%A3%E8%A1%8C",
+    "https://note.com/tag/GH6",
+    "https://note.com/taiyonoha/n/n51b5abe2b29d",
+    "https://note.com/ama_hotel"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com Ento Labs",
+   "results": [
+    "https://x.com/GayoUganda/status/2062785822441545884",
+    "https://x.com/kashishverma_",
+    "https://x.com/UMDEntomology",
+    "https://x.com/McArtLab",
+    "https://x.com/IDB_Lab",
+    "https://x.com/googledevs/status/2120261599500161276",
+    "https://x.com/HAU_Entomology",
+    "https://x.com/PovedaLab",
+    "https://x.com/Bailey_Crowley1",
+    "https://x.com/ento"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com Ento Labs",
+   "results": [
+    "https://www.linkedin.com/company/entolabs",
+    "https://dk.linkedin.com/in/henrikbrink",
+    "https://www.linkedin.com/posts/entolabs_ai-architecture-builtenvironment-activity-7387432941536067584-ulkS",
+    "https://dk.linkedin.com/in/moritz-hartmann",
+    "https://www.linkedin.com/posts/entolabs_ento-brings-energy-management-20-to-spain-activity-7391028147934130176-sr7F",
+    "https://au.linkedin.com/company/arcentotechltd",
+    "https://sg.linkedin.com/in/jerome-yeo-78807821a",
+    "https://www.linkedin.com/posts/entolabs_rolling-out-energy-software-across-300-commercial-activity-7437059677995184128-MX4M",
+    "https://www.linkedin.com/pub/dir/Thomas/Oest",
+    "https://www.linkedin.com/products/entolabs-ento-strategy/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Ento Labs",
+   "results": [
+    "https://www.facebook.com/entolabs/",
+    "https://www.facebook.com/fb-answers/ento-prefix-meaning/",
+    "https://www.facebook.com/100094152639760/posts/open-lab-training-understanding-bed-bugs-biology-research-management-join-us-for/771278602687221/",
+    "https://www.facebook.com/p/UGA-Department-of-Entomology-61551699372132/",
+    "https://www.facebook.com/100063604567305/posts/quick-story-we-recently-found-two-large-wasphornets-photo-attached-in-our-garage/1630225575774246/",
+    "https://www.facebook.com/p/Real-Ento-100094152639760/",
+    "https://www.facebook.com/UNLEntoIDLab/posts/brown-recluse-spiders-slowly-populating-nebraska-in-1960-nebraska-recorded-its-f/855532741322023/",
+    "https://www.facebook.com/BentonvilleSchools/posts/who-knew-all-we-needed-was-an-ento-roadshow-austin-jones-a-university-of-arkansa/1383028467196307/",
+    "https://www.facebook.com/gyandaacademy/videos/maths-lab-in-action-learning-fractions-the-practical-way-when-children-see-touch/2072983050095628/",
+    "https://www.facebook.com/Ento-Labs-634048757043500/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Ento Labs note 社長",
+   "results": [
+    "https://www.ento.ai/",
+    "https://note.com/hashtag/ENTO",
+    "https://thehub.io/startups/ento-labs",
+    "https://note.com/eager_ruff3263/n/n4a86cf54c763",
+    "https://pitchbook.com/profiles/company/265282-84",
+    "https://note.com/eager_ruff3263/all",
+    "https://www.crunchbase.com/organization/ento-labs",
+    "https://x.com/sadaaki",
+    "https://note.com/ama_hotel/n/n1c4ec801853d",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Ento Labs X 投稿",
+   "results": [
+    "https://note.com/tag/%E3%82%BC%E3%83%AD%E3%82%A4%E3%83%81%E9%81%94%E6%88%90",
+    "https://x.com/theBentoLab/status/2125227953592381580",
+    "https://www.instagram.com/p/DgSX8J_idfQ/",
+    "https://www.instagram.com/reel/DVQyPlkjySy/",
+    "https://note.com/kokoro783/n/n2a0fadcdd773",
+    "https://www.instagram.com/p/DVQdAN_koD9/",
+    "http://itlab.poli.ufrj.br/shops/L155314178675/",
+    "https://budokan-black-eagle.de/?goods/detail/E2651819546",
+    "http://plast-bud.net.pl/?sale/search/detail/?ITMCODE=m5a2c3r4o0t7o8n5e965",
+    "https://www.ento.ai/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式13頁／PDF・画像3件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式13頁／PDF・画像3件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式13頁／PDF・画像3件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像3件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式13頁／PDF・画像3件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式13頁／PDF・画像3件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式13頁／PDF・画像3件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式13頁／PDF・画像3件／外部25頁・検索12回）"
+ }
+}

@@ -1,0 +1,789 @@
+{
+ "name": "Degould",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Logistics / SCM｜リマイン1",
+ "researched_at": "2026-12-01T05:11:18.695231+00:00",
+ "official_url": "https://www.degould.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "DeGould solutions give us absolute confidence in the condition of the car prior to it leaving the factory.",
+    "url": "https://degould.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AutoCompact is trained on 100 million real-world images from more than 10 million vehicle inspections. That's the baseline every scan starts from - bringing consistency to a process that used to vary by shift, inspector, or how busy the line was.",
+    "url": "https://degould.com/",
+    "pass": 1
+   },
+   {
+    "quote": "With AutoCompact, every finding is classified and recorded in high resolution. Your quality team reviews results directly at the vehicle and approves or rejects them through the Inspector App.",
+    "url": "https://degould.com/",
+    "pass": 1
+   },
+   {
+    "quote": "DeGould's systems have helped us revolutionise our Finished Vehicle Inspection process, delivering process improvements and providing consistency and image clarity where deployed.",
+    "url": "https://degould.com/",
+    "pass": 1
+   },
+   {
+    "quote": "In less than 120 seconds of AutoCompact completing a scan, every defect detected is on the DeGould Dashboard - giving line inspectors high resolution images, classification of severity, and locations of the defects. Combined with the Inspector App, your inspectors can approve or reject findings without leaving the vehicle.",
+    "url": "https://degould.com/",
+    "pass": 1
+   },
+   {
+    "quote": "For leadership and HQ teams responsible for a portfolio of sites, the Dashboard provides complete network visibility - every installed AutoCompact delivers a consistent reporting standard across sites. A single view across your entire operation, in real time.",
+    "url": "https://degould.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Talk to us about enterprise visibility across your plants",
+    "url": "https://degould.com/",
+    "pass": 1
+   },
+   {
+    "quote": "When AutoCompact flags a defect, the finding appears on the Dashboard. For the quality inspector standing at the vehicle ready to verify it, that creates a problem: walk away from the car, check the overhead monitor, walk back. At end-of-line throughput, that round trip adds up.",
+    "url": "https://degould.com/",
+    "pass": 1
+   },
+   {
+    "quote": "They can approve or reject each detection on the spot - and because AutoCompact captures areas that are difficult to access visually or obscured by other parts of the vehicle, inspectors are reviewing defects they couldn't have found through manual inspection alone.",
+    "url": "https://degould.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Today, 8 of the world's top 10 automotive OEMs trust DeGould. JLR has deployed the system across their finished vehicle inspection process, reporting consistency and image clarity across all sites. Bentley describes having absolute confidence in the condition of every car prior to leaving the factory. Wallenius Wilhelmsen has completed over 300,000 scans with minimum downtime.",
+    "url": "https://degould.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Visit our careers page to see any open roles we have available at the moment or send us your CV, we are always on the hunt for top talent!",
+    "url": "https://degould.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our new software and mobile application has been designed for vehicle dealerships to conduct electronic vehicle inspections upon receipt of a vehicle, enabling them to either accept its condition or raise an exception through the app. Its user led and guided system drastically speeds up and assists the claims handling process and the system can interface into claims handling or internal systems.",
+    "url": "https://apps.apple.com/jp/app/degould-dvm/id1337053071",
+    "pass": 3
+   },
+   {
+    "quote": "Our systems and apps can interface into third party claims handling software and internal systems of OEMs for seamless access and integration. We offer multiple integration points via. application programming interfacing and restful web services, for simple connectivity to client and third-party systems.",
+    "url": "https://apps.apple.com/jp/app/degould-dvm/id1337053071",
+    "pass": 3
+   },
+   {
+    "quote": "- Performance improvements for iOS 26",
+    "url": "https://apps.apple.com/jp/app/degould-dvm/id1337053071",
+    "pass": 3
+   },
+   {
+    "quote": "- Improvements to the barcode scanner",
+    "url": "https://apps.apple.com/jp/app/degould-dvm/id1337053071",
+    "pass": 3
+   },
+   {
+    "quote": "Version 6.2.1 of the DeGould DVM App adds various fixes and improvements to make scanning in VIN numbers more accurate.",
+    "url": "https://apps.apple.com/jp/app/degould-dvm/id1337053071",
+    "pass": 3
+   },
+   {
+    "quote": "DeGould DVM 6.2.0 improves VIN validation accuracy, along with many other fixes and improvements.",
+    "url": "https://apps.apple.com/jp/app/degould-dvm/id1337053071",
+    "pass": 3
+   },
+   {
+    "quote": "- Stability improvements",
+    "url": "https://apps.apple.com/jp/app/degould-dvm/id1337053071",
+    "pass": 3
+   },
+   {
+    "quote": "- VIN scanning improvements",
+    "url": "https://apps.apple.com/jp/app/degould-dvm/id1337053071",
+    "pass": 3
+   },
+   {
+    "quote": "- General performance improvements",
+    "url": "https://apps.apple.com/jp/app/degould-dvm/id1337053071",
+    "pass": 3
+   },
+   {
+    "quote": "- General improvements to login",
+    "url": "https://apps.apple.com/jp/app/degould-dvm/id1337053071",
+    "pass": 3
+   },
+   {
+    "quote": "- General stability improvements and various bug fixes",
+    "url": "https://apps.apple.com/jp/app/degould-dvm/id1337053071",
+    "pass": 3
+   },
+   {
+    "quote": "- Improved the reliability of QR and Barcode scanning",
+    "url": "https://apps.apple.com/jp/app/degould-dvm/id1337053071",
+    "pass": 3
+   },
+   {
+    "quote": "- Added Text Recognition option as an alternative to scanning barcodes. This will improve the scanning in conditions where cameras struggle to pick up barcodes.",
+    "url": "https://apps.apple.com/jp/app/degould-dvm/id1337053071",
+    "pass": 3
+   },
+   {
+    "quote": "Major app refresh improving the usability and stability of the platform.",
+    "url": "https://apps.apple.com/jp/app/degould-dvm/id1337053071",
+    "pass": 3
+   },
+   {
+    "quote": "DeGould's DriveThrough system is designed for operations where vehicles move - OEM national sales operations, compounds, vehicle processing centres, port facilities and outbound logistics. Combining AI, high-resolution cameras and LiDAR in a rapid-deployment kit, it creates a timestamped, objective condition record at every gate point, removing the ambiguity that drives downstream disputes.",
+    "url": "https://degould.com/drivethrough",
+    "pass": 3
+   },
+   {
+    "quote": "Thanks for using the DeGould Dashboard. This website is constantly updated, and sometimes we add new content before producing the help guide for that content.",
+    "url": "https://dashboard.degould.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Rest assured that we plan to get to this eventually, and if you are keen to see help for this content arrive sooner, please contact us at",
+    "url": "https://dashboard.degould.com/",
+    "pass": 3
+   },
+   {
+    "quote": "You don't have permission to access \"http://pro.sony/ue_US/digital-imaging/digital-imaging-insights/degould\" on this server.",
+    "url": "https://pro.sony/ue_US/digital-imaging/digital-imaging-insights/degould",
+    "pass": 3
+   },
+   {
+    "quote": "Apollo.io API Pricing",
+    "url": "https://growjo.com/company/DeGould",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by the world’s top automotive OEMs",
+    "url": "https://degould.com/",
+    "pass": 1
+   },
+   {
+    "quote": "DeGould solutions give us absolute confidence in the condition of the car prior to it leaving the factory.",
+    "url": "https://degould.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Talk to us about enterprise visibility across your plants",
+    "url": "https://degould.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every handover in the automotive supply chain is a potential dispute. At each one, condition at the point of handover is a matter of opinion, not evidence. That creates an unspoken truth that OEMs know all too well - they will end up absorbing the cost of damage they didn't cause.",
+    "url": "https://degould.com/",
+    "pass": 1
+   },
+   {
+    "quote": "DeGould has been working with the world's leading automotive OEMs since 2014 - not as a vendor at arm's length, but as a technical partner in the shift from manual to automated vehicle inspection.",
+    "url": "https://degould.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Today, 8 of the world's top 10 automotive OEMs trust DeGould. JLR has deployed the system across their finished vehicle inspection process, reporting consistency and image clarity across all sites. Bentley describes having absolute confidence in the condition of every car prior to leaving the factory. Wallenius Wilhelmsen has completed over 300,000 scans with minimum downtime.",
+    "url": "https://degould.com/",
+    "pass": 1
+   },
+   {
+    "quote": "17 Apple Lane, Sowton Industrial Estate, Exeter, EX2 5GL",
+    "url": "https://degould.com/drivethrough",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Trusted by the world’s top automotive OEMs",
+    "url": "https://degould.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every handover in the automotive supply chain is a potential dispute. At each one, condition at the point of handover is a matter of opinion, not evidence. That creates an unspoken truth that OEMs know all too well - they will end up absorbing the cost of damage they didn't cause.",
+    "url": "https://degould.com/",
+    "pass": 1
+   },
+   {
+    "quote": "OEMs tell us those costs can run between",
+    "url": "https://degould.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Find out how OEMs use DvM to settle supply chain disputes",
+    "url": "https://degould.com/",
+    "pass": 1
+   },
+   {
+    "quote": "DeGould has been working with the world's leading automotive OEMs since 2014 - not as a vendor at arm's length, but as a technical partner in the shift from manual to automated vehicle inspection.",
+    "url": "https://degould.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Today, 8 of the world's top 10 automotive OEMs trust DeGould. JLR has deployed the system across their finished vehicle inspection process, reporting consistency and image clarity across all sites. Bentley describes having absolute confidence in the condition of every car prior to leaving the factory. Wallenius Wilhelmsen has completed over 300,000 scans with minimum downtime.",
+    "url": "https://degould.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our systems and apps can interface into third party claims handling software and internal systems of OEMs for seamless access and integration. We offer multiple integration points via. application programming interfacing and restful web services, for simple connectivity to client and third-party systems.",
+    "url": "https://apps.apple.com/jp/app/degould-dvm/id1337053071",
+    "pass": 3
+   },
+   {
+    "quote": "OEM-grade vehicle inspection, built for the finished vehicle logistics chain",
+    "url": "https://degould.com/drivethrough",
+    "pass": 3
+   },
+   {
+    "quote": "AutoCompact DriveThrough brings objective, AI-powered condition recording to OEM NSOs, VPCs, compounds, ports and the finished vehicle logistics chain.",
+    "url": "https://degould.com/drivethrough",
+    "pass": 3
+   },
+   {
+    "quote": "DeGould's DriveThrough system is designed for operations where vehicles move - OEM national sales operations, compounds, vehicle processing centres, port facilities and outbound logistics. Combining AI, high-resolution cameras and LiDAR in a rapid-deployment kit, it creates a timestamped, objective condition record at every gate point, removing the ambiguity that drives downstream disputes.",
+    "url": "https://degould.com/drivethrough",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Your quality team is expected to catch defects and spec errors across every vehicle, across every shift. And every escaped defect lands back on your facility as a warranty claim, dispute, or complaint.",
+    "url": "https://degould.com/",
+    "pass": 1
+   },
+   {
+    "quote": "- Added ability to view Carrier information",
+    "url": "https://apps.apple.com/jp/app/degould-dvm/id1337053071",
+    "pass": 3
+   },
+   {
+    "quote": "- Ability to add a single signature to multiple reports from the same carrier",
+    "url": "https://apps.apple.com/jp/app/degould-dvm/id1337053071",
+    "pass": 3
+   },
+   {
+    "quote": "Rest assured that we plan to get to this eventually, and if you are keen to see help for this content arrive sooner, please contact us at",
+    "url": "https://dashboard.degould.com/",
+    "pass": 3
+   },
+   {
+    "quote": "DeGould: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/DeGould",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/DeGould",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/DeGould",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/DeGould",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/DeGould",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "- Added visibility of email field when entering password",
+    "url": "https://apps.apple.com/jp/app/degould-dvm/id1337053071",
+    "pass": 3
+   },
+   {
+    "quote": "Rest assured that we plan to get to this eventually, and if you are keen to see help for this content arrive sooner, please contact us at",
+    "url": "https://dashboard.degould.com/",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/DeGould",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/DeGould",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "DeGould | Automate your vehicle inspections — Today, 8 of the world's top 10 automotive OEMs trust DeGould. JLR has deployed the system across their finished vehicle inspection process, reporting consistency and image clarity across all sites.",
+    "url": "https://degould.com/",
+    "pass": 3
+   },
+   {
+    "quote": "「Degould DVM」をApp StoreでAutoCompact | DriveThrough - degould.comDeGouldDeGould - LinkedIn 日本DeGould Vehicle Inspection Tech | Quality Magazine — 「Degould DVM」のレビューをチェック、カスタマー評価を比較、スクリーンショットと詳細情報を確認することができます。 「Degould DVM」をダウンロードしてiPhone、iPad、iPod touchでお楽しみください。 DeGould's DriveThrough system is designed for operations where vehicles move - OEM national sales operations, compounds, vehicle processi",
+    "url": "https://apps.apple.com/jp/app/degould-dvm/id1337053071",
+    "pass": 3
+   },
+   {
+    "quote": "AutoCompact | DriveThrough - degould.com — DeGould's DriveThrough system is designed for operations where vehicles move - OEM national sales operations, compounds, vehicle processing centres, port facilities and outbound logistics.",
+    "url": "https://degould.com/drivethrough",
+    "pass": 3
+   },
+   {
+    "quote": "DeGould — DeGould Welcome to the DeGould API documentation NEXT",
+    "url": "https://documentation.degould.com/",
+    "pass": 3
+   },
+   {
+    "quote": "DeGould - LinkedIn 日本 — Two different things, and DeGould builds the connection between them. This already runs at scale. 8 of the world's top 10 automotive OEMs run DeGould systems today, with over 10 million...",
+    "url": "https://jp.linkedin.com/company/degould-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Login | DeGould Dashboard | DeGould Dashboard — Please use your email address to log in Login",
+    "url": "https://dashboard.degould.com/",
+    "pass": 3
+   },
+   {
+    "quote": "DeGould Digital Imaging Case Study - Sony Pro — DeGould is the global leader in automated vehicle inspection for OEMs. With the help of Sony’s software development kit, Degould was able to increase the efficiency of their Auto-scan and Auto-compact products. Sony helped DeGould’s software to grab and transfer images to a separate folder.",
+    "url": "https://pro.sony/ue_US/digital-imaging/digital-imaging-insights/degould",
+    "pass": 3
+   },
+   {
+    "quote": "DeGould Vehicle Inspection Tech | Quality Magazine — Oct 20, 2026 · By integrating defect data from end-of-line inspection and finished vehicle logistics into a single platform, DeGould’s drive-through system, EOL technology and DVM app give OEMs a unified view of their global cost of quality.",
+    "url": "https://www.qualitymag.com/articles/100014-degould-vehicle-inspection-tech",
+    "pass": 3
+   },
+   {
+    "quote": "DeGould – Funding, Acquisitions & Key Rivals – 2026 – Exeter — Discover DeGould's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/degould",
+    "pass": 3
+   },
+   {
+    "quote": "DeGould - 2026 Company Profile, Team, Funding, Competitors ...DeGould 2026 Company Profile: Valuation, Funding & Investors ...DeGould: Revenue, Competitors, Alternatives - GrowjoDeGould Information - RocketReachDeGould — Company Profile | The Company CheckDegould Stock Price, Funding, Valuation, Revenue & Financial ... — Jan 21, 2026 · DeGould is a series A company based in Exeter (United Kingdom)",
+    "url": "https://tracxn.com/d/companies/degould/__fbU_N-i08QtpmXOY8fhAL8Ry29PiYplqgBnW413yPoI",
+    "pass": 3
+   },
+   {
+    "quote": "DeGould 2026 Company Profile: Valuation, Funding & Investors ...DeGould: Revenue, Competitors, Alternatives - GrowjoDeGould Information - RocketReachDeGould — Company Profile | The Company CheckDegould Stock Price, Funding, Valuation, Revenue & Financial ... — Information on valuation, funding, cap tables, investors, and executives for DeGould. Use the PitchBook Platform to explore the full profil",
+    "url": "https://pitchbook.com/profiles/company/343530-82",
+    "pass": 3
+   },
+   {
+    "quote": "DeGould: Revenue, Competitors, Alternatives - Growjo — DeGould Ltd is a privately held British company that has received significant global investment. In 2012 founder Dan Gould deemed the process of renting a car and the well-known handover and inspection process to be outdated and inconsistent.",
+    "url": "https://growjo.com/company/DeGould",
+    "pass": 3
+   },
+   {
+    "quote": "DeGould Information - RocketReachDeGould — Company Profile | The Company CheckDegould Stock Price, Funding, Valuation, Revenue & Financial ... — DeGould is a Motor Vehicle Manufacturing, Manufacturing General, and Business/Productivity Software company located in Exeter, England with $5 million in revenue and 55 employees. Find top employees, contact details and business statistics at RocketReach.",
+    "url": "https://rocketreach.co/degould-profile_b45f6e0efc69a534",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "DeGouldAuto (@degouldauto) / Posts / X \"This technology is a true game changer in our industry and is just the start of something bigger,\" says Michael Rye of @WWL_ASA degould.com/degould-auto-s…",
+    "url": "https://x.com/degouldauto",
+    "pass": 3
+   },
+   {
+    "quote": "Sam Harris (@harrisuxdesign) / X Follower of Jesus ️ UX/UI/Product Designer. Leading design @ DeGould. Insta: samharris141",
+    "url": "https://x.com/harrisuxdesign",
+    "pass": 3
+   },
+   {
+    "quote": "DeGouldAuto (@degouldauto) / Posts / X Aug 8, 2019 · DeGouldAuto (@degouldauto) - Posts - Automated Vehicle Imaging Solutions - Powered by AI | X (formerly Twitter)",
+    "url": "https://x.com/degouldauto",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "DeGould - LinkedIn The Global Leader for OEM Automated Vehicle Inspections. | DeGould creates the digital vehicle passport, a continuous condition record that follows every vehicle from end of line to dealer...",
+    "url": "https://www.linkedin.com/company/degould-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "A new way to inspect vehicles is here. Introducing ... - LinkedIn Introducing AutoCompact DriveThrough, DeGould’s latest AI-powered inspection system, built to extend automated damage detection across the finished vehicle logistics journey.",
+    "url": "https://www.linkedin.com/posts/degould-ltd_a-new-way-to-inspect-vehicles-is-here-introducing-activity-7516105765548400640-gHua",
+    "pass": 3
+   },
+   {
+    "quote": "Phill Warewinter - Chief Technology Officer @ DeGould ...Richard Pope - Director of Software & Platform @ DeGould ...Dean Gould - SWELL Sculpture Festival | LinkedInDeb Gould - Senior Graphic Designer at Kent State University ...Nik Woodhead - DeGould | LinkedIn I lead technology at DeGould, where we're applying machine learning to automate vehicle inspection at industrial scale. It's one of the t",
+    "url": "https://uk.linkedin.com/in/warewinter",
+    "pass": 3
+   },
+   {
+    "quote": "Richard Pope - Director of Software & Platform @ DeGould ...Dean Gould - SWELL Sculpture Festival | LinkedInDeb Gould - Senior Graphic Designer at Kent State University ...Nik Woodhead - DeGould | LinkedIn Director of Software & Platform @ DeGould · Experience: DeGould · Location: Chippenham · 500+ connections on LinkedIn. View Richard Pope’s profile on LinkedIn, a professional community of 1... W",
+    "url": "https://uk.linkedin.com/in/rlpope",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Stephen Degould (@stephen.degould) • Facebook, Connect with ... Stephen Degould is on Facebook. Join Facebook to connect with Stephen Degould and others you may know. Facebook gives people the power to share and makes...",
+    "url": "https://www.facebook.com/stephen.degould/",
+    "pass": 3
+   },
+   {
+    "quote": "Stephen Degould Profiles - Facebook View the profiles of people named Stephen Degould. Join Facebook to connect with Stephen Degould and others you may know. Facebook gives people the power...",
+    "url": "https://www.facebook.com/public/Stephen-Degould/",
+    "pass": 3
+   },
+   {
+    "quote": "Del Gould Meats | Lincoln NE - FacebookGary Degould Profiles | FacebookMike Degould Profiles - Facebook Nov 6, 2026 · Del Gould Meats, Lincoln. 9,177 followers · 150 were here. Del Gould Meats is a fourth-generation meat-processing business based in Lincoln, NE. We do Wholesale processing as well as Retail... View the profiles of people named Gary Degould. Join Facebook to connect with Gary Degoul",
+    "url": "https://www.facebook.com/DelGouldMeats/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://degould.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://degould.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://apps.apple.com/jp/app/degould-dvm/id1337053071",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://degould.com/drivethrough",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://documentation.degould.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://dashboard.degould.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://dolphin-s.co.jp.siteindices.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aiag.org/international/japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://degould.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pro.sony/ue_US/digital-imaging/digital-imaging-insights/degould",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://documentation.degould.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/degould",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/degould/__fbU_N-i08QtpmXOY8fhAL8Ry29PiYplqgBnW413yPoI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/343530-82",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/DeGould",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/degouldauto",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/harrisuxdesign",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/degould-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/degould-ltd_a-new-way-to-inspect-vehicles-is-here-introducing-activity-7516105765548400640-gHua",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/warewinter",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/rlpope",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/stephen.degould/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/public/Stephen-Degould/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DelGouldMeats/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/degouldauto",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Degould 日本 導入",
+   "results": [
+    "https://degould.com/",
+    "https://apps.apple.com/jp/app/degould-dvm/id1337053071",
+    "https://degould.com/drivethrough",
+    "https://documentation.degould.com/",
+    "https://jp.linkedin.com/company/degould-ltd",
+    "https://www.qualitymag.com/articles/100014-degould-vehicle-inspection-tech",
+    "https://www.sony.jp/camera-biz/sdk/case/002.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Degould 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://dashboard.degould.com/",
+    "https://dolphin-s.co.jp.siteindices.com/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.aiag.org/international/japan",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.worldgolf.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Degould Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Degould manufacturing customer case study",
+   "results": [
+    "https://degould.com/",
+    "https://pro.sony/ue_US/digital-imaging/digital-imaging-insights/degould",
+    "https://documentation.degould.com/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.qualitymag.com/articles/100014-degould-vehicle-inspection-tech",
+    "https://degould.com/support",
+    "https://dashboard.degould.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Degould white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.bartendersoftware.com/partners"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Degould founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/degould",
+    "https://tracxn.com/d/companies/degould/__fbU_N-i08QtpmXOY8fhAL8Ry29PiYplqgBnW413yPoI",
+    "https://pitchbook.com/profiles/company/343530-82",
+    "https://growjo.com/company/DeGould",
+    "https://rocketreach.co/degould-profile_b45f6e0efc69a534",
+    "https://www.thecompanycheck.com/company/b/degould/ddvdtbgczphpbaeo5",
+    "https://www.cbinsights.com/company/degould/financials"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Degould",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Degould",
+   "results": [
+    "https://x.com/degouldauto",
+    "https://x.com/",
+    "https://x.com/JucoHiddenGems/status/2126815688568238332",
+    "https://x.com/harrisuxdesign",
+    "https://x.com/dgould151/status/2126735378522497511",
+    "https://x.com/DanDhombres/status/2127014048415830150",
+    "https://x.com/voynareal"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Degould",
+   "results": [
+    "https://www.linkedin.com/company/degould-ltd",
+    "https://www.linkedin.com/posts/degould-ltd_a-new-way-to-inspect-vehicles-is-here-introducing-activity-7516105765548400640-gHua",
+    "https://uk.linkedin.com/in/warewinter",
+    "https://uk.linkedin.com/in/rlpope",
+    "https://au.linkedin.com/in/deangould",
+    "https://uk.linkedin.com/in/nikwoodhead",
+    "https://www.linkedin.com/in/degould"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Degould",
+   "results": [
+    "https://www.facebook.com/stephen.degould/",
+    "https://www.facebook.com/public/Stephen-Degould/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/DelGouldMeats/",
+    "https://www.facebook.com/public/Gary-Degould/",
+    "https://www.facebook.com/public/Mike-Degould/",
+    "https://www.facebook.com/degould/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Degould note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://degould.com/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://dashboard.degould.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Degould X 投稿",
+   "results": [
+    "https://x.com/degouldauto",
+    "https://degould.com/",
+    "https://documentation.degould.com/",
+    "https://degould.com/drivethrough",
+    "https://dashboard.degould.com/",
+    "https://wandb.ai/degould",
+    "https://x.com/DEATHDOL_NOTE"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）"
+ }
+}

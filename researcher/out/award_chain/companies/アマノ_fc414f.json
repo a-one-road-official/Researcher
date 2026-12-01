@@ -1,0 +1,1472 @@
+{
+ "name": "アマノ",
+ "aliases": [],
+ "context": "神奈川県・資本金1.82396e+06万円・東京都 ものづくり企業データベース;神奈川工業技術開発大賞",
+ "researched_at": "2026-12-01T05:03:46.747412+00:00",
+ "official_url": "https://www.amano.co.jp/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒222-8558 神奈川県横浜市港北区大豆戸町275番地 [ 地図を表示 ] 電話：（045）401-1441 （代表） お車でお越しの場合 (595KB) 電車でお越しの場合 (490KB)",
+    "url": "https://www.amano.co.jp/corp/outline/",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "20.9％減",
+    "url": "https://www.amano.co.jp/sustainability/goal/",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "2.1％減",
+    "url": "https://www.amano.co.jp/sustainability/goal/",
+    "pass": 1
+   },
+   {
+    "label": "アマノ株式会社（本社",
+    "value": "横浜市港北区、代表取締役社長：山﨑 学、以下アマノ）は、アマノのグループ会社であるアマノセキュアジャパン株式会社（本社：神奈川県横浜市、代表取締役社長：森口 亜紀、以下アマノセキュアジャパン）が運営する「アマノタイムスタンプサービス 3161」と株式会社スカイコム（本社：東京都千代田区、代表取締役社長：川橋 郁夫、以下 スカイコム）の PDF ソフト「SkyPDF Professional 7」をパック化した「アマノ電子文書安心パック Pro」が、行政手続のデジタル化推進の一環として東京都が利用開始した事を発表致します",
+    "url": "https://www.amano.co.jp/information/detail/20230510.html",
+    "pass": 1
+   },
+   {
+    "label": "本社住所",
+    "value": "〒222-8558 横浜市港北区大豆戸町２７５ 地図",
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=6436",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "代表取締役会長　津田 博之 （つだ ひろゆき）",
+    "url": "https://www.amano.co.jp/corp/outline/",
+    "pass": 1
+   },
+   {
+    "label": "代表者氏名",
+    "value": "山崎　学",
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=6436",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "創業",
+    "value": "創業：1931年 （昭和6年） 11月3日",
+    "url": "https://www.amano.co.jp/corp/outline/",
+    "pass": 1
+   },
+   {
+    "label": "設立",
+    "value": "設立：1945年 （昭和20年） 11月22日",
+    "url": "https://www.amano.co.jp/corp/outline/",
+    "pass": 1
+   },
+   {
+    "label": "設立年月日",
+    "value": "設立年月日：1945年11月22日",
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=6436",
+    "pass": 3
+   }
+  ],
+  "資本金": [
+   {
+    "label": "資本金",
+    "value": "182億3958万円 （2026年3月末現在）",
+    "url": "https://www.amano.co.jp/corp/outline/",
+    "pass": 1
+   },
+   {
+    "label": "資本金",
+    "value": "18,239(百万円) \n                                            (2026/3現在) \n                                            日本基準",
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=6436",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "連結 176,467百万円／単独 76,689百万円 （2026年3月期末）",
+    "url": "https://www.amano.co.jp/corp/outline/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "連結 5,532名／単独 1,945名 （2026年3月末現在）",
+    "url": "https://www.amano.co.jp/corp/outline/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "1,945 人",
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=6436",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "企画・設計・製造・販売・施工・メンテナンス 時間情報事業 時間管理機器事業 パーキングシステム事業 環境システム事業 クリーン・ロボットソリューション事業 アウトソーシング事業（ 情報システム 、 駐車場運営受諾 、 清掃受諾 ） 時刻配信・認証サービス事業",
+    "url": "https://www.amano.co.jp/corp/outline/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "売上の柱（何で稼ぐか）": [
+   {
+    "quote": "物流効率化とセキュリティ強化を両立する「ASAS（エイサス）」販売開始",
+    "url": "https://www.amano.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「AI×勤怠管理」新勤怠管理システム紹介 ×「特別講演」労働問題の裁判では何が行われるのか",
+    "url": "https://www.amano.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "キャッシュレス専用精算機・GT-4200 販売開始",
+    "url": "https://www.amano.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ナンバープレート認識入退管理システム 販売開始",
+    "url": "https://www.amano.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "駐車場・駐輪場機器やクラウドサービスの提供から駐車場の管理運営まで請け負い、車と人の快適な街づくりを目指しています",
+    "url": "https://www.amano.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "企画・設計・製造・販売・施工・メンテナンス",
+    "url": "https://www.amano.co.jp/corp/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "創業者天野修一が、日本で初めての時刻記録機（タイムレコーダー）の製造を目的として、東京都大田区南六郷の地に「天野製作所」を創立",
+    "url": "https://www.amano.co.jp/corp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "「横浜機器株式会社」を設立し、タイムレコーダーの製造を再開",
+    "url": "https://www.amano.co.jp/corp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "駐車券発行機「パーキングマスター」販売開始（パーキング事業のはじまり）",
+    "url": "https://www.amano.co.jp/corp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "西独HAKO WERKE社と清掃機器販売において業務提携",
+    "url": "https://www.amano.co.jp/corp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "マイクローダー「MRシリーズ」、給与計算・労務管理専用マルチコンピュータ「ARECOM 3000」の製造・販売開始",
+    "url": "https://www.amano.co.jp/corp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "「A.A.M.」（生産拠点）と「A.A.I.」（販売拠点）を統合し、「AMANO ELECTRONICS OF AMERICA, INC. (A.E.A.)」設立",
+    "url": "https://www.amano.co.jp/corp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "「エイ・アイ・エス株式会社」を「エイ・エス・エス株式会社」に社名変更、給与受託業務拡大",
+    "url": "https://www.amano.co.jp/corp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "「オムロンティー・エー・エス株式会社」の駐車場・駐輪場機器販売事業の営業権を譲受",
+    "url": "https://www.amano.co.jp/corp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "「株式会社キングジム」の勤怠管理システムの保守・サポート業務及び付属品販売を業務移管",
+    "url": "https://www.amano.co.jp/corp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "（株）環境衛生研究所が国内初の高薬理活性医薬品の粉じん爆発試験受託を開始",
+    "url": "https://www.amano.co.jp/corp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "アマノオンラインショップをリニューアルして販売拡大",
+    "url": "https://www.amano.co.jp/corp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "10月：浜松市都田テクノポリスに金型製造と環境開発の「都田テクノ事業所」竣工",
+    "url": "https://www.amano.co.jp/sustainability/environment/history/",
+    "pass": 1
+   },
+   {
+    "quote": "実証実験紹介サイト（実証実験へのご参加もコチラから）",
+    "url": "https://www.amano.co.jp/information/detail/20250825.html",
+    "pass": 1
+   },
+   {
+    "quote": "アマノ株式会社（本社：横浜市港北区、代表取締役社長：山﨑 学、以下アマノ）は、アマノのグループ会社であるアマノセキュアジャパン株式会社（本社：神奈川県横浜市、代表取締役社長：森口 亜紀、以下アマノセキュアジャパン）が運営する「アマノタイムスタンプサービス 3161」と株式会社スカイコム（本社：東京都千代田区、代表取締役社長：川橋 郁夫、以下 スカイコム）の PDF ソフト「SkyPDF Professional 7」をパック化した「アマノ電子文書安心パック Pro」が、行政手続のデジタル化推進の一環として東京都が利用開始した事を発表致します",
+    "url": "https://www.amano.co.jp/information/detail/20230510.html",
+    "pass": 1
+   },
+   {
+    "quote": "グループ資産の戦略的活用と安定運用により、経営基盤の強化と収益の柱を広げる金融事業です",
+    "url": "https://www.amano-ltd.co.jp/about/company/",
+    "pass": 3
+   },
+   {
+    "quote": "あのアマノってどのアマノ？？時間と空気で叩き出す高収益体質！！｜ゆうさい｜四季報写経Podcaster診断士",
+    "url": "https://note.com/yusai_03/n/n306048efac65",
+    "pass": 3
+   },
+   {
+    "quote": "あのアマノってどのアマノ？？時間と空気で叩き出す高収益体質！！",
+    "url": "https://note.com/yusai_03/n/n306048efac65",
+    "pass": 3
+   },
+   {
+    "quote": "：売上の約8割弱（77%）・利益寄与も大きい",
+    "url": "https://note.com/yusai_03/n/n306048efac65",
+    "pass": 3
+   },
+   {
+    "quote": "：売上の約2割強（23%）",
+    "url": "https://note.com/yusai_03/n/n306048efac65",
+    "pass": 3
+   },
+   {
+    "quote": "売上や利益の「ざっくり感」でいうと、",
+    "url": "https://note.com/yusai_03/n/n306048efac65",
+    "pass": 3
+   },
+   {
+    "quote": "特にですね、駐車場については、ゲートを置くだけじゃなくて、運営管理まで受託するストックビジネス化が進んでいますよ、と",
+    "url": "https://note.com/yusai_03/n/n306048efac65",
+    "pass": 3
+   },
+   {
+    "quote": "これが高収益の源泉なんじゃなかろうかと思います",
+    "url": "https://note.com/yusai_03/n/n306048efac65",
+    "pass": 3
+   },
+   {
+    "quote": "ROE14.7%・営業利益率12.8%と収益性の各指標は高水準だが、本業の利益（営業利益）自体は減益基調",
+    "url": "https://note.com/super_zebra938/n/nb497ff71420a",
+    "pass": 3
+   },
+   {
+    "quote": "装置の売り切りだけでなく、駐車場運営受託やクラウドサービスといったストック型収益を積み上げているのが特徴で、海外売上比率も48.0%まで拡大しています",
+    "url": "https://note.com/super_zebra938/n/nb497ff71420a",
+    "pass": 3
+   },
+   {
+    "quote": "売上高：176,467百万円（前期比+0.6%、過去最高）",
+    "url": "https://note.com/super_zebra938/n/nb497ff71420a",
+    "pass": 3
+   },
+   {
+    "quote": "決算のポイント：売上・純利益はともに過去最高を更新したが、本業の利益である営業利益・経常利益はいずれも減益",
+    "url": "https://note.com/super_zebra938/n/nb497ff71420a",
+    "pass": 3
+   },
+   {
+    "quote": "事業側の実態を見ると、営業利益の減益要因はパーキングシステム事業の駐車場機器販売ですが、これは新紙幣切替に伴う入替特需の反動であり、駐車場運営受託事業（ストック型収益）はむしろ堅調に伸びています",
+    "url": "https://note.com/super_zebra938/n/nb497ff71420a",
+    "pass": 3
+   },
+   {
+    "quote": "税金の一時効果を除いて事業の実態だけを見れば、ストック収益と海外事業という2つの成長軸は着実に育っている、というのが今回の決算から読み取れる姿です",
+    "url": "https://note.com/super_zebra938/n/nb497ff71420a",
+    "pass": 3
+   },
+   {
+    "quote": "一方で、収益性の評価にはやや保留をつけています",
+    "url": "https://note.com/super_zebra938/n/nb497ff71420a",
+    "pass": 3
+   },
+   {
+    "quote": "それでも、財務の安全域の厚さと、ストック型収益・海外事業という2つの成長軸を持っている点は、長期で保有する理由として十分だと思っています",
+    "url": "https://note.com/super_zebra938/n/nb497ff71420a",
+    "pass": 3
+   },
+   {
+    "quote": "財務分析・収益性・配当評価・企業の本質・リスク分析については、ブログで詳しく解説しています",
+    "url": "https://note.com/super_zebra938/n/nb497ff71420a",
+    "pass": 3
+   },
+   {
+    "quote": "一方で、売上高の予想1,840億円はそのままです",
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "pass": 3
+   },
+   {
+    "quote": "売上の8割近くがこちらです",
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "pass": 3
+   },
+   {
+    "quote": "料金を精算する機械、入出庫を管理するゲート、駐輪場の管理システムに加えて、駐車場の運営そのものを請け負う事業もやっています",
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "pass": 3
+   },
+   {
+    "quote": "前期の売上で最も大きかったのは駐車場で、930億円ありました",
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "pass": 3
+   },
+   {
+    "quote": "ところが、会社が「収益の柱」と書いているのは、売上の大きい駐車場ではなく、アマノ本体の情報システムのほうです",
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "pass": 3
+   },
+   {
+    "quote": "ソフトウェアは一度作れば何社にも売れるうえ、保守やサポートの売上も続くので、利益が残りやすいのだと思います",
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "pass": 3
+   },
+   {
+    "quote": "駐車場のほうは、機械を売るだけでなく運営の受託でも稼いでいます",
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "pass": 3
+   },
+   {
+    "quote": "受託している駐車場の区画数は、前期の1年で3万3,000台増えました",
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "pass": 3
+   },
+   {
+    "quote": "下方修正のいちばんの理由は、収益の柱である本体の情報システムです",
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "pass": 3
+   },
+   {
+    "quote": "前期の Windows 10 サポート終了に伴う更新需要の剥落に加え、2025 年 12 月にリリースした新製品「TimePro-eX」が中堅・大企業を主な対象としていることから、商談開始から売上計上までのリードタイムが長期化する傾向にあり、新製品の売上寄与が当初の想定を下回りました",
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "pass": 3
+   },
+   {
+    "quote": "前期は Windows 10 のサポート終了に合わせてシステムを更新する会社が多く、本体のソフトウェアの売上が8.8%伸びていました",
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "pass": 3
+   },
+   {
+    "quote": "ちなみに駐車場は前期も、新紙幣に対応する入れ替えの反動で機器の売上が11.4%減っていました",
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "pass": 3
+   },
+   {
+    "quote": "それでも売上高の予想を変えていないのは、駐車場や集塵機の受注残が下期に売上になる見込みだからだと会社は説明しています",
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "pass": 3
+   },
+   {
+    "quote": "売上は計画どおり、利益だけが届かない、という修正です",
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "pass": 3
+   },
+   {
+    "quote": "まず見たいのは、このあと出る中間決算で、本体の情報システムの売上と利益がどうだったかです",
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "pass": 3
+   }
+  ],
+  "客の産業（導入事例・取引先）": [
+   {
+    "quote": "物流効率化とセキュリティ強化を両立する「ASAS（エイサス）」販売開始",
+    "url": "https://www.amano.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "7月17日開催 「病院・老健施設向けロボット活用WEBセミナー」のお知らせ",
+    "url": "https://www.amano.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "アジア・シームレス物流フォーラム2025 出展のお知らせ",
+    "url": "https://www.amano.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "アジア・シームレス物流フォーラム2024 出展のお知らせ",
+    "url": "https://www.amano.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "新しい健康経営Rの普及と健康保険組合の健全化を目指す「健康経営アライアンス」に参画しました",
+    "url": "https://www.amano.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "工場で発生する粉塵を捕集する集塵機やミストコレクターなど提供し、働く現場のきれいな環境・空気を追求し続けています",
+    "url": "https://www.amano.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "（細江工場を分離独立、生産委託）公害事業部発足",
+    "url": "https://www.amano.co.jp/corp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "アマノ本館ビル建設（創業50周年記念事業）",
+    "url": "https://www.amano.co.jp/corp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "「AMANO ELECTRONICS EUROPE N.V. (A.E.E.)」建設（ベルギー・リンバーグ州）",
+    "url": "https://www.amano.co.jp/corp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "強酸性電解水生成装置「FW-1000M」が医療用具として承認",
+    "url": "https://www.amano.co.jp/corp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "ACIのオハイオ工場がISO9001認証取得",
+    "url": "https://www.amano.co.jp/corp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "エネルギー消費原単位を前年度より1% 以上削減（改正省エネ法） （アマノ単体）",
+    "url": "https://www.amano.co.jp/sustainability/goal/",
+    "pass": 1
+   },
+   {
+    "quote": "独立行政法人国立印刷局様の「インターネット版官報」や、茨城県での業者や自治体に発出する県知事名の電子データをはじめ、他の省庁や自治体においても文書が真正であることを証明するためにタイムスタンプを利用する動きが活発化しております",
+    "url": "https://www.amano.co.jp/information/detail/20230510.html",
+    "pass": 1
+   },
+   {
+    "quote": "また民間においても、タイムスタンプが電子帳簿保存法のスキャナ保存と電子取引の一部要件となっており、その他知的財産や医療情報の保護、電子契約等幅広い業務でも活用されています",
+    "url": "https://www.amano.co.jp/information/detail/20230510.html",
+    "pass": 1
+   },
+   {
+    "quote": "グループ資産の戦略的活用と安定運用により、経営基盤の強化と収益の柱を広げる金融事業です",
+    "url": "https://www.amano-ltd.co.jp/about/company/",
+    "pass": 3
+   },
+   {
+    "quote": "ナゴヤドラッグめいせん店を納屋橋の朝日会館に開店し、小売業へ進出",
+    "url": "https://www.amano-ltd.co.jp/about/company/",
+    "pass": 3
+   },
+   {
+    "quote": "調剤薬局名古屋医療センター前店 開店、高度医療の取り組みを開始",
+    "url": "https://www.amano-ltd.co.jp/about/company/",
+    "pass": 3
+   },
+   {
+    "quote": "そうなってくると、顧客のセグメントを見てみないと、一体全体どうしてクロスセルがうまくいくのかっていうのは分からないなと思いました",
+    "url": "https://note.com/yusai_03/n/n306048efac65",
+    "pass": 3
+   },
+   {
+    "quote": "全く違う製品に見えるんですけど、工場の中では人の融通が発生していて、おそらく固定費を回収していたんじゃないかなと思います",
+    "url": "https://note.com/yusai_03/n/n306048efac65",
+    "pass": 3
+   },
+   {
+    "quote": "検証3：不況に強い「顧客ポートフォリオ」の完成",
+    "url": "https://note.com/yusai_03/n/n306048efac65",
+    "pass": 3
+   },
+   {
+    "quote": "集塵機がそもそもでかくて強いんで、工場向けが強いと",
+    "url": "https://note.com/yusai_03/n/n306048efac65",
+    "pass": 3
+   },
+   {
+    "quote": "なんですけれども、アマノは一社で工場の「人（勤怠）」「車（駐車場）」「環境（空気）」を丸ごと面倒見れるので、誰かがへこんでも誰かでカバーできるだろう、というような状態になっているんじゃなかろうかと思います",
+    "url": "https://note.com/yusai_03/n/n306048efac65",
+    "pass": 3
+   },
+   {
+    "quote": "アマノ株式会社（証券コード：6436）は、1931年創業の老舗機械メーカーです",
+    "url": "https://note.com/super_zebra938/n/nb497ff71420a",
+    "pass": 3
+   },
+   {
+    "quote": "工場の粉じんや油の霧を吸い取る集塵機、業務用の掃除機、床を洗う機械、清掃ロボットなどです",
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "pass": 3
+   },
+   {
+    "quote": "戦時中に軍需工場になって終戦で閉鎖され、1945年にタイムレコーダー部門を受け継ぐ会社として今のアマノが設立されています",
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "pass": 3
+   },
+   {
+    "quote": "同じ顧客を奪い合う会社どうしを比べた回は、企業・業界まるごと研究のマガジンにまとめています",
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "pass": 3
+   },
+   {
+    "quote": "ハードウェアのメーカーとして始まった会社が、いまはソフトウェアとクラウド、駐車場の運営受託へと稼ぎ方を広げている途中です",
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "pass": 3
+   }
+  ],
+  "資本金・株主": [
+   {
+    "quote": "第110回定時株主総会開催のご報告",
+    "url": "https://www.amano.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "第110回定時株主総会招集ご通知",
+    "url": "https://www.amano.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株主還元方針の変更および剰余金の配当に関するお知らせ",
+    "url": "https://www.amano.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "第109回定時株主総会開催のご報告",
+    "url": "https://www.amano.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "第109回定時株主総会招集ご通知",
+    "url": "https://www.amano.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "第108回定時株主総会開催のご報告",
+    "url": "https://www.amano.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "第108回定時株主総会招集ご通知",
+    "url": "https://www.amano.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "アマノ、韓国子会社が駐車管制ソリューションを提供する企業を買収",
+    "url": "https://www.amano.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "第107回定時株主総会開催のご報告",
+    "url": "https://www.amano.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "第107回定時株主総会招集ご通知",
+    "url": "https://www.amano.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "米国デラウェア州に子会社株式保有を目的とした持株会社アマノインターナショナル USA Inc.を設立",
+    "url": "https://www.amano.co.jp/corp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "「株式会社武蔵電機製作所」の株式を取得（連結子会社化）",
+    "url": "https://www.amano.co.jp/corp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "フランス「Horosmart S.A.」とその子会社「HoroquartzS. A.」を買収",
+    "url": "https://www.amano.co.jp/corp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "フランスの「アーセージェーペー アンベスティスマン SARL」及び子会社3社を買収",
+    "url": "https://www.amano.co.jp/corp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "財務・実績 | 株主・投資家の皆様へ | アマノ株式会社",
+    "url": "https://www.amano.co.jp/ir/financial/",
+    "pass": 1
+   },
+   {
+    "quote": "【アマノ】[6436]企業概要 社員数や役員報酬・資本金 | 日経電子版",
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=6436",
+    "pass": 3
+   },
+   {
+    "quote": "上場企業の決算発表日程や株主総会の日程を事前に確認することができます",
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=6436",
+    "pass": 3
+   },
+   {
+    "quote": "創業が1945年、戦後すぐにスタートしていて、上場は1961年",
+    "url": "https://note.com/yusai_03/n/n306048efac65",
+    "pass": 3
+   },
+   {
+    "quote": "配当性向62.8%・総還元性向85.1%と株主還元は積極的、非減配歴も18期以上",
+    "url": "https://note.com/super_zebra938/n/nb497ff71420a",
+    "pass": 3
+   },
+   {
+    "quote": "非減配歴は18期以上（2021年3月期の一件は特別配当の剥落によるもので、普通配当ベースでは実質増配）と、株主還元の継続性は評価できます",
+    "url": "https://note.com/super_zebra938/n/nb497ff71420a",
+    "pass": 3
+   },
+   {
+    "quote": "親会社株主に帰属する当期純利益：20,146百万円（同+13.0%、過去最高）",
+    "url": "https://note.com/super_zebra938/n/nb497ff71420a",
+    "pass": 3
+   },
+   {
+    "quote": "税引前の利益はほとんど動いておらず、純利益が伸びた最大の理由は、米国子会社の業績改善に伴う繰延税金資産の計上で、実効税率が8ポイント以上下がったことでした",
+    "url": "https://note.com/super_zebra938/n/nb497ff71420a",
+    "pass": 3
+   },
+   {
+    "quote": "今回のロン式評価で特に重視したのは、財務健全性（自己資本比率71.8%・実質無借金）と、非減配歴18期以上という株主還元の継続性です",
+    "url": "https://note.com/super_zebra938/n/nb497ff71420a",
+    "pass": 3
+   },
+   {
+    "quote": "営業利益が伸び悩んだまま配当性向だけが切り上がっていくようであれば、株主還元の持続可能性そのものを見直す局面になると考えています",
+    "url": "https://note.com/super_zebra938/n/nb497ff71420a",
+    "pass": 3
+   },
+   {
+    "quote": "ニュースで動いた上場企業を、AIで開示資料を読みながら毎営業日2社ずつ取り上げています",
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "pass": 3
+   },
+   {
+    "quote": "北米・欧州・アジアに子会社があり、勤怠システムと駐車場の機器を売っています",
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "pass": 3
+   },
+   {
+    "quote": "駐車場の精算機やゲートでは日本信号（6741）が、タイムレコーダーではマックス（6454）が、同じ製品を手がける上場会社です",
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "pass": 3
+   }
+  ],
+  "表彰・認定の記録": [
+   {
+    "quote": "「健康経営優良法人2024（大規模法人部門（ホワイト５００））」に２年連続で認定",
+    "url": "https://www.amano.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「健康経営優良法人2023（大規模法人部門（ホワイト５００））」に認定",
+    "url": "https://www.amano.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "『タイムスタンプの総務大臣による認定制度』アマノ株式会社が制度施行後初の認定を取得しました",
+    "url": "https://www.amano.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "品質優秀の国際的栄誉賞ゴールドマーキュリー賞を受賞（ユーゴスラビア）",
+    "url": "https://www.amano.co.jp/corp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "8月：細江事業所ISO14001-1996 認証取得（認定機関：UKAS及びJAB）",
+    "url": "https://www.amano.co.jp/sustainability/environment/history/",
+    "pass": 1
+   },
+   {
+    "quote": "1月：津久井事業所ISO14001-1996 認証取得（認定機関：UKAS及びJAB）",
+    "url": "https://www.amano.co.jp/sustainability/environment/history/",
+    "pass": 1
+   },
+   {
+    "quote": "8月：細江事業所ISO14001:2004 認証取得・更新（認定機関：UKAS及びJAB）",
+    "url": "https://www.amano.co.jp/sustainability/environment/history/",
+    "pass": 1
+   },
+   {
+    "quote": "1月：津久井事業所ISO14001：2004認証取得・更新（認定機関：UKAS及びJAB）",
+    "url": "https://www.amano.co.jp/sustainability/environment/history/",
+    "pass": 1
+   },
+   {
+    "quote": "3月：厚生労働省より｢快適職場推進事業場｣認定を受ける（細江事業所）",
+    "url": "https://www.amano.co.jp/sustainability/environment/history/",
+    "pass": 1
+   },
+   {
+    "quote": "4月：都田事業所及び（株）環境衛生研究所、ISO14001：2004認証を同時取得（認定機関：UKAS及びJAB）",
+    "url": "https://www.amano.co.jp/sustainability/environment/history/",
+    "pass": 1
+   },
+   {
+    "quote": "6月：神奈川県県央地域県政センターより公害防止活動と環境保全推進活動が評価され表彰受賞（津久井事業所）",
+    "url": "https://www.amano.co.jp/sustainability/environment/history/",
+    "pass": 1
+   },
+   {
+    "quote": "7月：“ゼオライト濃縮プラズマ触媒酸化式ＶＯＣ装置”が第36回優秀環境装置表彰で「（社）日本産業機械工業会会長賞」を受賞",
+    "url": "https://www.amano.co.jp/sustainability/environment/history/",
+    "pass": 1
+   },
+   {
+    "quote": "6月：“オイルミスト捕集用電気集じん装置”が第42回優秀環境装置表彰で「（社）日本産業機械工業会会長賞」を受賞",
+    "url": "https://www.amano.co.jp/sustainability/environment/history/",
+    "pass": 1
+   },
+   {
+    "quote": "※1 「アマノタイムスタンプサービス 3161」は 2023 年 2 月に総務省が創設した『タイムスタンプの総務大臣による認定制度』（令和 3 年総務省告示第 146 号）」の制度施行後初の認定を取得しております",
+    "url": "https://www.amano.co.jp/information/detail/20230510.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 | アマノ について | アマノ 株式会社 — 会社概要 | アマノ について | アマノ 株式会社 アマノ株式会社 https://www.amano.co.jp > アマノについて",
+    "url": "https://www.amano.co.jp/corp/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "企業案内 Company Profile - 株式会社アマノ — 企業案内 Company Profile - 株式会社アマノ amano-ltd.co.jp https://www.amano-ltd.co.jp > 企業情報",
+    "url": "https://www.amano-ltd.co.jp/about/company/",
+    "pass": 3
+   },
+   {
+    "quote": "【 アマノ 】[6436]企業 概要 社員数や役員報酬・ 資本金 | 日経 ... — 【 アマノ 】[6436]企業 概要 社員数や役員報酬・ 資本金 | 日経 ... 日本経済新聞 https://www.nikkei.com > nkd > company > gaiyo",
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=6436",
+    "pass": 3
+   },
+   {
+    "quote": "アマノ (株)（東証プライム上場）の 会社概要 | マイナビ2028 — アマノ (株)（東証プライム上場）の 会社概要 | マイナビ2028 マイナビ https://job.mynavi.jp > search > corp222557 > outline",
+    "url": "https://job.mynavi.jp/28/pc/search/corp222557/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "概要 | 会社概要 | 株式会社 アマノ の入浴機器（特殊入浴装置 ... — 概要 | 会社概要 | 株式会社 アマノ の入浴機器（特殊入浴装置 ... amano-grp.co.jp https://www.amano-grp.co.jp > company > profile",
+    "url": "https://www.amano-grp.co.jp/company/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "業績ハイライト | 株主・投資家の皆様へ | アマノ 株式会社 — 業績ハイライト | 株主・投資家の皆様へ | アマノ 株式会社 アマノ株式会社 https://www.amano.co.jp > financial > highlight",
+    "url": "https://www.amano.co.jp/ir/financial/highlight/",
+    "pass": 3
+   },
+   {
+    "quote": "業績予想 | 株主・投資家の皆様へ | アマノ 株式会社 — 業績予想 | 株主・投資家の皆様へ | アマノ 株式会社 アマノ株式会社 https://www.amano.co.jp > financial > forecast",
+    "url": "https://www.amano.co.jp/ir/financial/forecast/",
+    "pass": 3
+   },
+   {
+    "quote": "【 アマノ 】[6436]決算発表や業務・財務情報 | 日経電子版 — 【 アマノ 】[6436]決算発表や業務・財務情報 | 日経電子版 日本経済新聞 https://www.nikkei.com > nkd > company > kessan",
+    "url": "https://www.nikkei.com/nkd/company/kessan/?scode=6436",
+    "pass": 3
+   },
+   {
+    "quote": "事業 別セグメント情報 | 株主・投資家の皆様へ | アマノ 株式会社 — 事業 別セグメント情報 | 株主・投資家の皆様へ | アマノ 株式会社 アマノ株式会社 https://www.amano.co.jp > financial > business_segment",
+    "url": "https://www.amano.co.jp/ir/financial/business_segment/",
+    "pass": 3
+   },
+   {
+    "quote": "株主 ・投資家の皆様へ | アマノ 株式会社 — 株主 ・投資家の皆様へ | アマノ 株式会社 アマノ株式会社 https://www.amano.co.jp > ...",
+    "url": "https://www.amano.co.jp/ir/",
+    "pass": 3
+   },
+   {
+    "quote": "株式状況 | 株主 ・投資家の皆様へ | アマノ 株式会社 — 株式状況 | 株主 ・投資家の皆様へ | アマノ 株式会社 アマノ株式会社 https://www.amano.co.jp > stock > holders",
+    "url": "https://www.amano.co.jp/ir/stock/holders/",
+    "pass": 3
+   },
+   {
+    "quote": "トップメッセージ | 株主 ・投資家の皆様へ | アマノ 株式会社 — トップメッセージ | 株主 ・投資家の皆様へ | アマノ 株式会社 アマノ株式会社 https://www.amano.co.jp > managementpolicy > message",
+    "url": "https://www.amano.co.jp/ir/managementpolicy/message/",
+    "pass": 3
+   },
+   {
+    "quote": "アマノ 株式会社 - スピーダ スタートアップ情報リサーチ — アマノ 株式会社 - スピーダ スタートアップ情報リサーチ スピーダ スタートアップ情報リサーチ https://initial.inc > investors",
+    "url": "https://initial.inc/investors/V10195",
+    "pass": 3
+   },
+   {
+    "quote": "株式関連情報 | 株主 ・投資家の皆様へ - アマノ — 株式関連情報 | 株主 ・投資家の皆様へ - アマノ アマノ株式会社 https://www.amano.co.jp > stock",
+    "url": "https://www.amano.co.jp/ir/stock/",
+    "pass": 3
+   },
+   {
+    "quote": "導入事例 | パーキング事業サイト - アマノ — 導入事例 | パーキング事業サイト - アマノ アマノ株式会社 https://www.amano.co.jp > Parking > case",
+    "url": "https://www.amano.co.jp/Parking/case/",
+    "pass": 3
+   },
+   {
+    "quote": "勤怠管理システムの 導入事例 - アマノ — 勤怠管理システムの 導入事例 - アマノ アマノ株式会社 https://www.amano.co.jp > tis > case",
+    "url": "https://www.amano.co.jp/tis/case/",
+    "pass": 3
+   },
+   {
+    "quote": "導入事例 | 業務用掃除機,床洗浄機,ポリッシャー | アマノ 株式会社 — 導入事例 | 業務用掃除機,床洗浄機,ポリッシャー | アマノ 株式会社 アマノ株式会社 https://www.amano.co.jp > Clean > case",
+    "url": "https://www.amano.co.jp/Clean/case.html",
+    "pass": 3
+   },
+   {
+    "quote": "「 導入事例 集」更新のお知らせ - アマノ — 「 導入事例 集」更新のお知らせ - アマノ アマノ株式会社 https://www.amano.co.jp > tis > news-topics",
+    "url": "https://www.amano.co.jp/tis/news-topics/20250707_2/",
+    "pass": 3
+   },
+   {
+    "quote": "導入事例 集ダウンロード | 勤怠管理・給与計算の アマノ ... — 導入事例 集ダウンロード | 勤怠管理・給与計算の アマノ ... secure-link.jp https://secure-link.jp > ...",
+    "url": "https://secure-link.jp/wf/?c=wf86748499",
+    "pass": 3
+   },
+   {
+    "quote": "国内グループ企業 | アマノ について | アマノ 株式会社 — 国内グループ企業 | アマノ について | アマノ 株式会社 アマノ株式会社 https://www.amano.co.jp > アマノについて > グループ企業",
+    "url": "https://www.amano.co.jp/corp/group/domestic/",
+    "pass": 3
+   },
+   {
+    "quote": "取引先 - アマノシステム株式会社｜ソフト開発・パッケージ — 取引先 - アマノシステム株式会社｜ソフト開発・パッケージ アマノシステム株式会社 https://www.amano-system.co.jp > torihikisaki",
+    "url": "https://www.amano-system.co.jp/torihikisaki.html",
+    "pass": 3
+   },
+   {
+    "quote": "「 アマノ 」の代理店197社 注目ランキング【2026年】| Metoree — 「 アマノ 」の代理店197社 注目ランキング【2026年】| Metoree Metoree https://metoree.com > 会社一覧 > アマノ株式会社",
+    "url": "https://metoree.com/companies/3524/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "取引先 とともに - アマノ — 取引先 とともに - アマノ アマノ株式会社 PDF https://apnet.amano.co.jp > PurchasePortal.nsf > gen",
+    "url": "https://apnet.amano.co.jp/PurchasePortal.nsf/gen/200711115131/$file/With%20Vendors.pdf",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "あの アマノ ってどの アマノ ？？時間と空気で叩き出す高収益 ... あの アマノ ってどの アマノ ？？時間と空気で叩き出す高収益 ... note https://note.com > 投資・マネー > 日本株",
+    "url": "https://note.com/yusai_03/n/n306048efac65",
+    "pass": 3
+   },
+   {
+    "quote": "ジャック・ アマノ （モーターレーシング・ライター）｜note ジャック・ アマノ （モーターレーシング・ライター）｜note note https://note.com > indy_amano_2020",
+    "url": "https://note.com/indy_amano_2020",
+    "pass": 3
+   },
+   {
+    "quote": "アマノ (6436)「純利益は過去最高、でもその中身を見ると税金 ... アマノ (6436)「純利益は過去最高、でもその中身を見ると税金 ... note https://note.com > ビジネス > 会計・財務・経理",
+    "url": "https://note.com/super_zebra938/n/nb497ff71420a",
+    "pass": 3
+   },
+   {
+    "quote": "アマノ は何をしている会社？タイムレコーダーと駐車場の精算 ... アマノ は何をしている会社？タイムレコーダーと駐車場の精算 ... note https://note.com > ビジネス > ビジネス読み物（運営）",
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "pass": 3
+   },
+   {
+    "quote": "ジャック・ アマノ （モーターレーシング・ライター）｜ note ジャック・ アマノ （モーターレーシング・ライター）｜ note note https://note.com > indy_amano_2020",
+    "url": "https://note.com/indy_amano_2020",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "あのアマノってどのアマノ？？時間と空気で叩き出す高収益体質！！｜ゆうさい｜四季報写経Podcaster診断士",
+    "url": "https://note.com/yusai_03/n/n306048efac65",
+    "pass": 3
+   },
+   {
+    "quote": "あのアマノってどのアマノ？？時間と空気で叩き出す高収益体質！！",
+    "url": "https://note.com/yusai_03/n/n306048efac65",
+    "pass": 3
+   },
+   {
+    "quote": "ゆうさい｜四季報写経Podcaster診断士",
+    "url": "https://note.com/yusai_03/n/n306048efac65",
+    "pass": 3
+   },
+   {
+    "quote": "この記事はPodcast「四季報読みまくって脳ムキムキRADIO」の文字起こしをベースに編集を加えたものです！",
+    "url": "https://note.com/yusai_03/n/n306048efac65",
+    "pass": 3
+   },
+   {
+    "quote": "ぜひ、Podcastでも聞いてみてくださいね！",
+    "url": "https://note.com/yusai_03/n/n306048efac65",
+    "pass": 3
+   },
+   {
+    "quote": "四季報の写経を始めておよそ1週間が経ちました。",
+    "url": "https://note.com/yusai_03/n/n306048efac65",
+    "pass": 3
+   },
+   {
+    "quote": "最初のうちは結構時間がかかって、「習慣化するの難しいな」と思っていたんですが、大体1週間、30社くらいやった辺りから、なんとなくその業界の数値感とかが分かってくるようになってきたんですよね。",
+    "url": "https://note.com/yusai_03/n/n306048efac65",
+    "pass": 3
+   },
+   {
+    "quote": "ただ、結構俯瞰でちゃんと見ないと穴にはまっちゃうというか、結局自分が持ってる引き出しの中で戦おうとしちゃうんですよね。",
+    "url": "https://note.com/yusai_03/n/n306048efac65",
+    "pass": 3
+   },
+   {
+    "quote": "ジャック・アマノ（モーターレーシング・ライター）｜note",
+    "url": "https://note.com/indy_amano_2020",
+    "pass": 3
+   },
+   {
+    "quote": "キャディラック、ぺレスとボッタスの起用を決定！レースに出場できないコルトン・ハータは2027年いったいどこへ？？",
+    "url": "https://note.com/indy_amano_2020",
+    "pass": 3
+   },
+   {
+    "quote": "ジャック・アマノ（モーターレーシング・ライター）",
+    "url": "https://note.com/indy_amano_2020",
+    "pass": 3
+   },
+   {
+    "quote": "インディーカー オフシーズン・ニュースマクラーレン、チップ・ガナッシのエンジニアリングも根こそぎ奪取⁉／2027年残るレギュラー・シートの空席は？／2027年シーズン1戦追加の可能性",
+    "url": "https://note.com/indy_amano_2020",
+    "pass": 3
+   },
+   {
+    "quote": "ラーソン、2年連続チャンピオン！ デニー・ハムリン、またもタイトルを逃す！レースはブレイニーが優勝！",
+    "url": "https://note.com/indy_amano_2020",
+    "pass": 3
+   },
+   {
+    "quote": "NASCAR第35戦マーティンスヴィルでウイリアム・バイロンが今季初勝利！PPのハムリン、タイヤ無交換作戦が失敗！ハムリンの作戦をコピーしたラーソン、タイトル決定は最終戦に持ち越し",
+    "url": "https://note.com/indy_amano_2020",
+    "pass": 3
+   },
+   {
+    "quote": "アマノ(6436)「純利益は過去最高、でもその中身を見ると税金の話でした」｜ロン・ちび助",
+    "url": "https://note.com/super_zebra938/n/nb497ff71420a",
+    "pass": 3
+   },
+   {
+    "quote": "アマノ(6436)「純利益は過去最高、でもその中身を見ると税金の話でした」",
+    "url": "https://note.com/super_zebra938/n/nb497ff71420a",
+    "pass": 3
+   },
+   {
+    "quote": "アマノは、このブログの記念すべき第一号記事で取り上げた企業です。",
+    "url": "https://note.com/super_zebra938/n/nb497ff71420a",
+    "pass": 3
+   },
+   {
+    "quote": "当時とは評価基準もテンプレートも別物になったので、今の基準であらためて見直したいと思い、今回書き直すことにしました。",
+    "url": "https://note.com/super_zebra938/n/nb497ff71420a",
+    "pass": 3
+   },
+   {
+    "quote": "────────────────────────",
+    "url": "https://note.com/super_zebra938/n/nb497ff71420a",
+    "pass": 3
+   },
+   {
+    "quote": "自己資本比率71.8%、実質無借金に近い財務体質",
+    "url": "https://note.com/super_zebra938/n/nb497ff71420a",
+    "pass": 3
+   },
+   {
+    "quote": "ROE14.7%・営業利益率12.8%と収益性の各指標は高水準だが、本業の利益（営業利益）自体は減益基調",
+    "url": "https://note.com/super_zebra938/n/nb497ff71420a",
+    "pass": 3
+   },
+   {
+    "quote": "配当性向62.8%・総還元性向85.1%と株主還元は積極的、非減配歴も18期以上",
+    "url": "https://note.com/super_zebra938/n/nb497ff71420a",
+    "pass": 3
+   },
+   {
+    "quote": "アマノは何をしている会社？タイムレコーダーと駐車場の精算機の会社【企業メモ】｜かぶしゅー｜投資×就活×AI活用の企業研究",
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "pass": 3
+   },
+   {
+    "quote": "アマノは何をしている会社？タイムレコーダーと駐車場の精算機の会社【企業メモ】",
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "pass": 3
+   },
+   {
+    "quote": "かぶしゅー｜投資×就活×AI活用の企業研究",
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "pass": 3
+   },
+   {
+    "quote": "どうも、かぶしゅーです。ニュースで動いた上場企業を、AIで開示資料を読みながら毎営業日2社ずつ取り上げています。",
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "pass": 3
+   },
+   {
+    "quote": "モットーは3つです。開示資料で確かめる。AIで速く読む。就活でも投資でも使う。",
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "pass": 3
+   },
+   {
+    "quote": "企業メモ：無料・平日。1社ずつ、何をしてどこで稼いでいる会社かを短くまとめます",
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "pass": 3
+   },
+   {
+    "quote": "今週のまとめ：無料・毎週。その週に取り上げた会社を振り返ります",
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "pass": 3
+   },
+   {
+    "quote": "企業・業界まるごと研究：有料・毎週土曜。1つの業界の主要企業を開示資料で横に並べて比べます",
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "ASTI アマノ 技研 (@AmanoSTI) / X ASTI アマノ 技研 (@AmanoSTI) / X X https://x.com > amanosti",
+    "url": "https://x.com/amanosti",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 アマノ 【公式】 (@amano_onomichi) / X 株式会社 アマノ 【公式】 (@amano_onomichi) / X X https://x.com > amano_onomichi",
+    "url": "https://x.com/amano_onomichi",
+    "pass": 3
+   },
+   {
+    "quote": "アマノ 氏のチャンネル (@amanoshi_jp) / X アマノ 氏のチャンネル (@amanoshi_jp) / X X https://x.com > amanoshi_jp",
+    "url": "https://x.com/amanoshi_jp",
+    "pass": 3
+   },
+   {
+    "quote": "アマノ 二次 (@39_goodlove) / X アマノ 二次 (@39_goodlove) / X X https://x.com > 39_goodlove",
+    "url": "https://x.com/39_goodlove",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "アマノ （株） - LinkedIn アマノ （株） - LinkedIn LinkedIn https://jp.linkedin.com > company > アマノ（株）",
+    "url": "https://jp.linkedin.com/company/%E3%82%A2%E3%83%9E%E3%83%8E%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "pass": 3
+   },
+   {
+    "quote": "アマノ （株） - LinkedIn アマノ （株） - LinkedIn LinkedIn https://www.linkedin.com > company > アマノ（株）",
+    "url": "https://www.linkedin.com/company/%E3%82%A2%E3%83%9E%E3%83%8E%EF%BC%88%E6%A0%AA%EF%BC%89?trk=public_jobs_jserp-result_job-search-card-subtitle",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "アマノ 株式会社 (@ amano .co.jp) - Facebook アマノ 株式会社 (@ amano .co.jp) - Facebook Facebook https://www.facebook.com > ... > Brand > Product/service",
+    "url": "https://www.facebook.com/amano.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "アマノ 株式会社 (@ amano .co.jp) - Photos | Facebook アマノ 株式会社 (@ amano .co.jp) - Photos | Facebook Facebook https://www.facebook.com > ... > アマノ株式会社",
+    "url": "https://www.facebook.com/amano.co.jp/photos/",
+    "pass": 3
+   },
+   {
+    "quote": "ASTI アマノ 技研 - Facebook ASTI アマノ 技研 - Facebook Facebook https://www.facebook.com > ... > Consulting agency",
+    "url": "https://www.facebook.com/amanosti/",
+    "pass": 3
+   },
+   {
+    "quote": "アマノ ビジネスソリューションズの勤怠管理CLOUZA アマノ ビジネスソリューションズの勤怠管理CLOUZA Facebook https://www.facebook.com > ... > Software Company",
+    "url": "https://www.facebook.com/clouza.abs/",
+    "pass": 3
+   },
+   {
+    "quote": "アマノ 株式会社 (@ amano .co.jp) - Facebook アマノ 株式会社 (@ amano .co.jp) - Facebook Facebook https://www.facebook.com > ... > Brand > Product/service",
+    "url": "https://www.facebook.com/amano.co.jp/?locale=ja_JP",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.amano.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amano.co.jp/corp/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amano.co.jp/corp/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amano.co.jp/ir/financial/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amano.co.jp/sustainability/goal/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amano.co.jp/sustainability/environment/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amano.co.jp/information/detail/20250825.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amano.co.jp/information/detail/20230510.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.amano.co.jp/corp/pdf/CompanyBrochure_2026.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.amano-ltd.co.jp/about/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=6436",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amano-system.co.jp/torihikisaki.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yusai_03/n/n306048efac65",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/indy_amano_2020",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/super_zebra938/n/nb497ff71420a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/amanosti",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/amano_onomichi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/amanoshi_jp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/39_goodlove",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/%E3%82%A2%E3%83%9E%E3%83%8E%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/%E3%82%A2%E3%83%9E%E3%83%8E%EF%BC%88%E6%A0%AA%EF%BC%89?trk=public_jobs_jserp-result_job-search-card-subtitle",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/amano.co.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/amano.co.jp/photos/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/amanosti/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/clouza.abs/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/yusai_03/n/n306048efac65",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/indy_amano_2020",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/amanoshi_jp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/amano.co.jp/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アマノ 会社概要 資本金 設立",
+   "results": [
+    "https://www.amano.co.jp/corp/outline/",
+    "https://www.amano-ltd.co.jp/about/company/",
+    "https://www.nikkei.com/nkd/company/gaiyo/?scode=6436",
+    "https://job.mynavi.jp/28/pc/search/corp222557/outline.html",
+    "https://www.amano-grp.co.jp/company/profile/",
+    "https://www.amano.co.jp/corp/history/",
+    "https://envalith.com/ja/companies/6436/company-data",
+    "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%9E%E3%83%8E",
+    "https://www.bizreach.jp/companies/18539/",
+    "https://ja.wikipedia.org/wiki/アマノ"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "アマノ 事業内容 売上",
+   "results": [
+    "https://www.amano.co.jp/ir/financial/highlight/",
+    "https://www.amano.co.jp/corp/outline/",
+    "https://www.amano.co.jp/ir/financial/forecast/",
+    "https://www.nikkei.com/nkd/company/kessan/?scode=6436",
+    "https://www.amano.co.jp/ir/financial/business_segment/",
+    "https://job.mynavi.jp/27/pc/search/corp222557/outline.html",
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/02577-00.pdf",
+    "https://zaimani.com/financial-analysis-catalog/6436/",
+    "https://www.amano.co.jp/ir/library/dl/20250425_202503report.pdf",
+    "https://gurafu.net/jpn/amano"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "アマノ 資金調達 株主",
+   "results": [
+    "https://www.amano.co.jp/ir/",
+    "https://www.amano.co.jp/ir/stock/holders/",
+    "https://www.amano.co.jp/ir/managementpolicy/message/",
+    "https://initial.inc/investors/V10195",
+    "https://www.amano.co.jp/ir/stock/",
+    "https://kabutan.jp/stock/holder?code=6436",
+    "https://www.buffett-code.com/company/6436/mainshareholder",
+    "https://www.amano.co.jp/ir/library/meeting/",
+    "https://the-shashi.com/tse/6436/shareholders/",
+    "https://j-lic.com/companies/6436/shareholders"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "アマノ 導入事例",
+   "results": [
+    "https://www.amano.co.jp/Parking/case/",
+    "https://www.amano.co.jp/tis/case/",
+    "https://www.amano.co.jp/Clean/case.html",
+    "https://www.amano.co.jp/tis/news-topics/20250707_2/",
+    "https://secure-link.jp/wf/?c=wf86748499",
+    "https://timepack.amano.co.jp/voice/",
+    "https://www.i-abs.co.jp/case/",
+    "https://www.fsi.co.jp/aws/case/case_amano.html",
+    "https://www.youtube.com/watch?v=A0qA1KfZnVE",
+    "https://go.amano.co.jp/l/547432/2023-11-24/gfxksv"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "アマノ 主要取引先",
+   "results": [
+    "https://www.amano.co.jp/corp/group/domestic/",
+    "https://www.amano-system.co.jp/torihikisaki.html",
+    "https://www.amano.co.jp/corp/outline/",
+    "https://metoree.com/companies/3524/distributors/",
+    "https://apnet.amano.co.jp/PurchasePortal.nsf/gen/200711115131/$file/With%20Vendors.pdf",
+    "https://www.nikkei.com/nkd/company/gaiyo/?scode=6436",
+    "https://job.mynavi.jp/28/pc/search/corp222557/outline.html",
+    "https://www.amano.co.jp/ir/stock/dl/109_syousyu.pdf",
+    "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%9E%E3%83%8E",
+    "https://irbank.net/client/株式会社アマノ"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com アマノ",
+   "results": [
+    "https://note.com/yusai_03/n/n306048efac65",
+    "https://note.com/indy_amano_2020",
+    "https://note.com/super_zebra938/n/nb497ff71420a",
+    "https://note.com/kabu_shukatsu/n/n3ffff54a7c3e",
+    "https://note.com/amanomoratorium",
+    "https://note.com/kabutabi2000/n/n1e1d16792fa9",
+    "https://note.com/sinops/n/n7520cd323d55",
+    "https://note.com/indy_amano_2020/m/mea9db488e424/hashtag/%E8%A5%BF%E9%83%A8",
+    "https://note.com/amanoaoi",
+    "https://note.com/kabude/n/n0f7a88bd8c5e"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com アマノ",
+   "results": [
+    "https://x.com/amanosti",
+    "https://x.com/amano_onomichi",
+    "https://x.com/amanoshi_jp",
+    "https://x.com/39_goodlove",
+    "https://x.com/amano0v0",
+    "https://x.com/amanomikatahara",
+    "https://x.com/Amano_news",
+    "https://x.com/amano_OT",
+    "https://x.com/Amano_note",
+    "https://x.com/amanofoods_jp"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:linkedin.com アマノ",
+   "results": [
+    "https://jp.linkedin.com/company/%E3%82%A2%E3%83%9E%E3%83%8E%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "https://www.linkedin.com/company/%E3%82%A2%E3%83%9E%E3%83%8E%EF%BC%88%E6%A0%AA%EF%BC%89?trk=public_jobs_jserp-result_job-search-card-subtitle",
+    "https://www.linkedin.com/posts/anisuzzaman_%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%82%A4%E3%83%8E%E3%83%99%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%E9%80%A3%E6%90%BA-%E3%82%A2%E3%83%9E%E3%83%8E%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-activity-7330714459872645120-sMLl",
+    "https://jp.linkedin.com/company/amano",
+    "https://www.linkedin.com/products/evens-time-inc.-amano-one/",
+    "https://www.linkedin.com/pub/dir/Yuki/Amano",
+    "https://jp.linkedin.com/in/kaori-amano-tokyo",
+    "https://jp.linkedin.com/in/%E6%99%BA%E5%A4%AB-%E5%B0%8F%E4%BF%A3-60033119a",
+    "https://www.linkedin.com/in/kristal-amano-ba7719132",
+    "https://jp.linkedin.com/company/アマノ（株）"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com アマノ",
+   "results": [
+    "https://www.facebook.com/amano.co.jp/",
+    "https://www.facebook.com/amano.co.jp/photos/",
+    "https://www.facebook.com/amanosti/",
+    "https://www.facebook.com/clouza.abs/",
+    "https://www.facebook.com/amano.co.jp/posts/%E3%82%A2%E3%83%9E%E3%83%8E%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E5%85%A5%E7%A4%BE%E5%BC%8F%E3%81%8C%E8%A1%8C%E3%82%8F%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F-%E6%9C%AC%E6%97%A5%E3%82%A2%E3%83%9E%E3%83%8E%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%A7%E3%81%AF%E5%85%A5%E7%A4%BE%E5%BC%8F%E3%82%92%E8%A1%8C%E3%81%8495%E5%90%8D%E3%81%AE%E6%96%B0%E3%81%97%E3%81%84%E4%BB%B2%E9%96%93%E3%81%8C%E5%8A%A0%E3%82%8F%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F-%E6%96%B0%E3%81%97%E3%81%84%E4%B8%80%E6%AD%A9%E3%82%92%E8%B8%8F%E3%81%BF%E5%87%BA%E3%81%99%E7%9A%86%E3%81%95%E3%82%93%E3%81%AE%E5%A7%BF%E3%81%AB%E7%A7%81%E3%81%9F%E3%81%A1%E3%82%82%E8%BA%AB%E3%81%AE%E5%BC%95%E3%81%8D%E7%B7%A0%E3%81%BE%E3%82%8B%E6%80%9D/1253047706941911/",
+    "https://www.facebook.com/amano.co.jp/posts/%E3%81%82%E3%81%AE%E6%99%82%E3%81%AE%E3%82%A2%E3%83%9E%E3%83%8E-vol02-%E6%99%82%E9%96%93%E6%83%85%E5%A0%B1%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E4%BA%8B%E6%A5%AD%E3%81%AE%E3%81%AF%E3%81%98%E3%81%BE%E3%82%8A%E6%99%82%E9%96%93%E3%82%92%E8%A8%98%E9%8C%B2%E3%81%99%E3%82%8B%E3%81%8B%E3%82%89%E6%99%82%E9%96%93%E3%82%92%E6%83%85%E5%A0%B1%E3%81%AB%E3%81%B8-%E4%BB%8A%E5%9B%9E%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%99%E3%82%8B%E3%81%AE%E3%81%AF%E6%99%82%E9%96%93%E6%83%85%E5%A0%B1%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E4%BA%8B%E6%A5%AD%E3%81%AE%E5%A7%8B%E3%81%BE%E3%82%8A%E3%81%A7%E3%81%99-%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC/1439911558255524/",
+    "https://www.facebook.com/p/%E3%82%A2%E3%83%9E%E3%83%8E-%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%B3%E3%82%B0-100063555820129/",
+    "https://www.facebook.com/amano.co.jp/posts/%E3%81%82%E3%81%AE%E6%99%82%E3%81%AE%E3%82%A2%E3%83%9E%E3%83%8E-vol01-%E7%92%B0%E5%A2%83%E4%BA%8B%E6%A5%AD%E3%81%AE%E3%81%AF%E3%81%98%E3%81%BE%E3%82%8A%E5%A7%8B%E3%81%BE%E3%82%8A%E3%81%AF%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%8A%E3%83%BC%E3%81%8B%E3%82%89-%E4%BB%8A%E5%9B%9E%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%99%E3%82%8B%E3%81%AE%E3%81%AF%E7%92%B0%E5%A2%83%E4%BA%8B%E6%A5%AD%E3%81%AE%E5%A7%8B%E3%81%BE%E3%82%8A%E3%81%A7%E3%81%99-%E3%82%A2%E3%83%9E%E3%83%8E%E3%81%AE%E7%92%B0%E5%A2%83%E4%BA%8B%E6%A5%AD%E3%81%AE%E5%8E%9F%E7%82%B9%E3%81%AF1951%E5%B9%B4-%E7%B1%B3%E5%9B%BD%E4%BC%81%E6%A5%AD%E3%81%A8%E3%81%AE%E4%BB%A3/1438501268396553/",
+    "https://www.facebook.com/amano.co.jp/videos/",
+    "https://www.facebook.com/amanofoods/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "アマノ note 社長",
+   "results": [
+    "https://www.amano.co.jp/corp/executives/",
+    "https://note.com/yusai_03/n/n306048efac65",
+    "https://www.amano.co.jp/ir/managementpolicy/message/",
+    "https://note.com/indy_amano_2020",
+    "https://www.nikkei.com/article/DGXNASDD3002M_Q1A330C1TJ1000/",
+    "https://note.com/amanomoratorium",
+    "https://www.amano.co.jp/corp/message/",
+    "https://kitaishihon.com/company/6436/board-of-director",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/6436/executives/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "アマノ X 投稿",
+   "results": [
+    "https://x.com/amanoshi_jp",
+    "https://www.facebook.com/amano.co.jp/?locale=ja_JP",
+    "https://www.youtube.com/channel/UCaY9HiRGvwJuKw8wr4tp-6g/posts",
+    "https://www.amano.co.jp/ir/",
+    "https://x.com/39_goodlove",
+    "https://www.amano.co.jp/information/",
+    "https://kai-you.net/article/92606/images/1",
+    "https://x.com/amanojack_Mk2/status/2090797050766176369",
+    "https://x.com/amanojack_Mk2/status/2123435990333468994",
+    "https://x.com/amanofoods_jp/status/2127291927246872742"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式8頁／PDF・画像1件／外部21頁・検索11回）",
+  "主要取引先": "記載なし（3回確認済み：公式8頁／PDF・画像1件／外部21頁・検索11回）",
+  "客は誰か": "記載なし（3回確認済み：公式8頁／PDF・画像1件／外部21頁・検索11回）"
+ }
+}

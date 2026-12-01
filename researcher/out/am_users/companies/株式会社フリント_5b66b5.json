@@ -1,0 +1,536 @@
+{
+ "name": "株式会社フリント",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T05:13:41.661693+00:00",
+ "official_url": "http://www.flint-sk.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "小栗 研亮",
+    "url": "https://www.flint-sk.jp/about/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒811-4213 福岡県遠賀郡岡垣町糠塚 707-1",
+    "url": "https://www.flint-sk.jp/about/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "Lot C – 1 -4 Phu Bai Industrial Zone、Phu Bai, Hue , Viet Nam",
+    "url": "https://www.flint-sk.jp/about/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "59名",
+    "url": "https://www.flint-sk.jp/about/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "8名",
+    "url": "https://www.flint-sk.jp/about/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "海外拠点",
+    "value": "ベトナム",
+    "url": "https://www.flint-sk.jp/about/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "金型部品加工",
+    "url": "https://www.flint-sk.jp/about/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "このような状況下で、お客様より要求される製品形状は複雑化・高精度化してきています",
+    "url": "https://www.flint-sk.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、開発スケジュールの短納期化、世界規模での製品展開などにより、金型製作に対しても、さらに高度な設計技術・加工技術・対応力が必要になってくるでしょう",
+    "url": "https://www.flint-sk.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品形状が複雑で高精度になるほど、高性能・超精密な金型が必要となり",
+    "url": "https://www.flint-sk.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "精密な金型とカシメ技術で高精度な製品を提供",
+    "url": "https://www.flint-sk.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "研磨ではミクロン単位での作業が多いため加工が大変ですが、金型を組んで製品がちゃんとできたときは、自分の行った仕事の成果がわかるので、とてもやりがいがあります",
+    "url": "https://www.flint-sk.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "主に製品の納期管理や在庫管理、お客様からのメール対応や、電話対応などをしています",
+    "url": "https://www.flint-sk.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社フリント | 福岡県の精密プレス金型製作会社",
+    "url": "https://www.flint-sk.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、開発スケジュールの短納期化、世界規模での製品展開などにより、金型製作に対しても、さらに高度な設計技術・加工技術・対応力が必要になってくるでしょう",
+    "url": "https://www.flint-sk.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社フリントは、お客様のご要望をカタチにするため、長年培ってきた技術力と最新鋭の設備で、高品質・高性能な金型を安価に短納期で提供し、カーボンニュートラル、脱炭素社会の実現に貢献していきます",
+    "url": "https://www.flint-sk.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "なぜ高品質の金型を安価かつ短納期でお客様にご提供できるのか",
+    "url": "https://www.flint-sk.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "高性能、超精密な金型に必要な、難易度の高い設計・製作にも、当社の経験豊富な技術者が対応し、豊富なノウハウでお客様のご要望にお応えいたします",
+    "url": "https://www.flint-sk.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品形状が複雑で高精度になるほど、高性能・超精密な金型が必要となり",
+    "url": "https://www.flint-sk.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "設計から製作・試打ちまで、全ての工程を社内で対応することで、お客様の様々なご要望に応え、高い付加価値を持った金型をご提供します",
+    "url": "https://www.flint-sk.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "超硬合金等の難加工材の超精密加工、難易度の高い複雑形状等の金型部品の加工も当社の豊富なノウハウで対応します",
+    "url": "https://www.flint-sk.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "ドローン、医療機器、宇宙航空分野など、高度化するモーター性能に応えるために、「低コスト・軽量・高効率化」を実現する、新たな製造技術を確立しました",
+    "url": "https://www.flint-sk.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "精密な金型とカシメ技術で高精度な製品を提供",
+    "url": "https://www.flint-sk.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "大型金型(全長3700mmまで)に対応",
+    "url": "https://www.flint-sk.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "門型構造による高い真直精度で超精密平面度の金型を製作",
+    "url": "https://www.flint-sk.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "モーターコア金型を設計する仕事をしていますが、自分が設計で関わった金型が無事に完成し、お客様の元へ出荷されるとやりがいを感じます",
+    "url": "https://www.flint-sk.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、無事に金型が仕上がったときは大変ホッとすると同時に達成感とやりがいを感じます",
+    "url": "https://www.flint-sk.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "一つの金型が出来上がるまで、多くの人が関わっており、造る部品の中には海外で加工をする部品などもあるため「分かりやすく」書くということは常に心掛けています",
+    "url": "https://www.flint-sk.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "また組みあがった金型の再研磨なども行います",
+    "url": "https://www.flint-sk.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "研磨ではミクロン単位での作業が多いため加工が大変ですが、金型を組んで製品がちゃんとできたときは、自分の行った仕事の成果がわかるので、とてもやりがいがあります",
+    "url": "https://www.flint-sk.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "物作りをしたい方や金型に興味がある方は､是非フリントに応募してみてください！",
+    "url": "https://www.flint-sk.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "モノづくりの中でも自動車のEV化が世界的にも注目されている昨今、これから成長していく分野で私もフリントの一社員として力になりたいと思い入社を決めました",
+    "url": "https://www.flint-sk.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "金型や部品加工の工程管理など、社員の皆さんが作業をしやすい管理体制を模索しながら日々仕事をしています",
+    "url": "https://www.flint-sk.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、1989年の創業以来、精密金型メーカーとして、確かな技術と品質でお客様のご要望に応えて参りました",
+    "url": "https://www.flint-sk.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "多様化・複雑化してきているお客様のニーズに対応するため、設計から製作、試打ちまでを一貫で対応し、高い付加価値を持った金型を提供できる体制を整えております",
+    "url": "https://www.flint-sk.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社フリントは、『精密プレス金型製作を専門とするプロフェッショナル集団』として、熟練した職人技と最新設備の精密加工技術との相乗効果により、技術革新に努め、持続可能な社会の実現に貢献していきます",
+    "url": "https://www.flint-sk.jp/about/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "ultra-thin interlocking laminations",
+    "url": "https://www.flint-sk.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3D CAM",
+    "url": "https://www.flint-sk.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "TopSolid Cam 7",
+    "url": "https://www.flint-sk.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "2D CAD/CAM",
+    "url": "https://www.flint-sk.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "ベトナム フエ県にFLINT VIETNAM CO., LTD.を設立",
+    "url": "https://www.flint-sk.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Lot C – 1 -4 Phu Bai Industrial Zone、Phu Bai, Hue , Viet Nam",
+    "url": "https://www.flint-sk.jp/about/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "高品質・高精度な試作品を製作し、お客様の開発のお手伝いをします",
+    "url": "https://www.flint-sk.jp/product/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "主に製品の納期管理や在庫管理、お客様からのメール対応や、電話対応などをしています",
+    "url": "https://www.flint-sk.jp/recruit/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.flint-sk.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flint-sk.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flint-sk.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flint-sk.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flint-sk.jp/about/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.flint-sk.jp/wp/wp-content/themes/flint_2023/assets/images/common/nav-product.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.flint-sk.jp/wp/wp-content/themes/flint_2023/assets/images/hero/hero-product.jpg?v2",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.flint-sk.jp/wp/wp-content/themes/flint_2023/assets/images/bnr/bnr-product.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.flint-sk.jp/wp/wp-content/themes/flint_2023/assets/images/home/img-motor-die.jpg?v2",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.flint-sk.jp/wp/wp-content/themes/flint_2023/assets/images/home/img-metal.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.flint-sk.jp/wp/wp-content/themes/flint_2023/assets/images/home/img-motor-products.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.flint-sk.jp/wp/wp-content/themes/flint_2023/assets/images/home/img-thin-interlocking-laminations.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.flint-sk.jp/wp/wp-content/themes/flint_2023/assets/images/home/bg-motor-products.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.cricinfo.com/team/india-6/match-schedule-fixtures-and-results",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://sports.ndtv.com/cricket/teams/6-india-teamprofile/schedules-fixtures",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.google.com/sorry/index?continue=https://www.indiacricketschedule.com/2026/10/india-home-season-2026-27-full-schedule.html&q=EgQDKdJFGLivudgGIi3f59w3MtXGbO3V091rOABbyuIyhBHa54rYBgy5Qiwmq7Z8K1lKTYhjWf_y3sQyAnJSWgFDYOu7h-WUxOnSzAE",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cyberguys.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amazon.com/Computer-Accessories-Supplies/b?node=172456",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bestbuy.com/site/computers-pcs/computer-accessories/abcat0515000.c?id=abcat0515000",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "フリント 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "フリント 会社概要 事業内容",
+   "results": [
+    "https://www.cricinfo.com/team/india-6/match-schedule-fixtures-and-results",
+    "https://sports.ndtv.com/cricket/teams/6-india-teamprofile/schedules-fixtures",
+    "https://www.indiacricketschedule.com/2026/10/india-home-season-2026-27-full-schedule.html",
+    "https://www.cricbuzz.com/cricket-team/india/2",
+    "https://www.sportpreferred.com/cricket/india-odi-schedule-till-2027/4131",
+    "https://www.cricketwinner.com/cricket-news/india-mens-cricket-schedule-2026-27-full-fixtures-dates/",
+    "https://www.cricbuzz.com/cricket-schedule/upcoming-series/international",
+    "https://www.cricinfo.com/india/content/match/fixtures.html",
+    "https://www.espn.com/cricket/scores/team/6/india",
+    "https://www.bcci.tv/news/article/fixtures-unveiled-for-team-india-s-international-home-season-2026-27"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "フリント お問い合わせ メール",
+   "results": [
+    "https://www.cyberguys.com/",
+    "https://www.amazon.com/Computer-Accessories-Supplies/b?node=172456",
+    "https://www.bestbuy.com/site/computers-pcs/computer-accessories/abcat0515000.c?id=abcat0515000",
+    "https://www.microsoft.com/en-us/store/b/accessories",
+    "https://www.insight.com/en_US/shop/category/accessories.html",
+    "https://www.microcenter.com/site/products/computer-parts.aspx",
+    "https://www.microcenter.com/",
+    "https://www.newegg.com/Computer-Accessories/Category/ID-1",
+    "https://www.staples.com/computer-accessories-peripherals/cat_CG3403",
+    "https://www.newegg.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com フリント",
+   "results": [
+    "https://www.reddit.com/",
+    "https://www.reddit.com/r/all+/",
+    "https://ads.reddit.com/register",
+    "https://www.reddit.com/r/NSFWAmateurCouples/",
+    "https://www.reddit.com/r/reddit/wiki/index/",
+    "https://www.reddit.com/r/bicouples/",
+    "https://www.reddit.com/r/ShemalesNew/",
+    "https://www.reddit.com/r/The10thDentist/",
+    "https://www.reddit.com/r/GIJOEClassifiedSeries/",
+    "https://www.reddit.com/r/grandtheftauto/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 21
+  },
+  {
+   "query": "site:x.com フリント",
+   "results": [
+    "https://www.simsnetwork.com/simpedia/the-sims/editions/the-sims/careers/law-enforcement-career",
+    "https://strategywiki.org/wiki/The_Sims_2/Law_Enforcement",
+    "https://www.facebook.com/fb-answers/sims-2-police-job-ranks/",
+    "https://simswiki.info/wiki.php?title=Career_List",
+    "https://sims.fandom.com/wiki/Law_enforcement",
+    "https://www.thegamer.com/the-sims-2-law-enforcement-career-track-guide-promotion-reward/",
+    "https://strategywiki.org/wiki/The_Sims_2_(console)/Law",
+    "https://sims.fandom.com/wiki/Career_tracks",
+    "https://www.thesimswiki.com/wiki/Law_enforcement",
+    "https://www.ludo.guide/guide/the-sims/lv-name-hours-wage-fr-ck-ch-bd-lg-cr-mc-3"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:linkedin.com フリント",
+   "results": [
+    "https://www.microsoft.com/",
+    "https://account.microsoft.com/account-checkup",
+    "https://m365.cloud.microsoft/",
+    "https://www.microsoft.com/en-us/",
+    "https://account.microsoft.com/account",
+    "https://myaccount.microsoft.com/",
+    "https://myaccount.microsoft.com/login",
+    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "https://support.microsoft.com/en-us/",
+    "https://apps.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com フリント",
+   "results": [
+    "https://www.wordplays.com/crossword-solver/cross-counter-supply",
+    "https://www.wordplays.com/crossword-solver/Checkout-counter-abbr.",
+    "https://tryhardguides.com/supply-behind-the-checkout-counter-crossword-clue/",
+    "https://www.wordhint.net/crossword-clue/nyt/supply-behind-the-checkout-counter/",
+    "https://word.tips/crossword-solver/ny-times/supply-behind-the-checkout-counter",
+    "https://www.crosswordchef.com/clues/supply-behind-the-checkout-counter-crossword-clue",
+    "https://www.worddb.com/crossword_clue/supply-behind-the-checkout-counter",
+    "https://nytminicrossword.com/nyt-crossword/12-1-26/supply-behind-the-checkout-counter",
+    "https://wordclues.com/crossword/clue/supply-behind-the-checkout-counter",
+    "https://daily-themed-crossword.com/nyt-crossword/12-1-26/supply-behind-the-checkout-counter"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "フリント note 社長",
+   "results": [
+    "https://www.amazon.com/amazonprime",
+    "https://www.amazon.com/businessprime",
+    "https://www.amazon.com/gp/video/movie",
+    "https://gaming.amazon.com/",
+    "https://www.amazon.com/",
+    "https://www.amazon.com/b?node=15240005011",
+    "https://www.amazon.com/gp/help/customer/display.html?nodeId=G6LDPN7YJHYKH2J6",
+    "https://selection.amazon.com/sign-in?redirect_to=/&mons_redirect=sign_in",
+    "https://business.amazon.com/en/login",
+    "https://www.amazon.com/gp/video/storefront/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "フリント X 投稿",
+   "results": [
+    "https://www.linkedin.com/in/radhika-aimsedu-713b766b",
+    "https://www.linkedin.com/in/radhika-venkat-257a5065",
+    "https://in.linkedin.com/in/radhika-dr-0b7a102b9",
+    "https://www.linkedin.com/in/radhika-venkat-96b7576b",
+    "https://in.linkedin.com/in/radhika-d-r-921ab938a",
+    "https://www.linkedin.com/pub/dir/Radhika/+",
+    "https://in.linkedin.com/in/radhika-k-35622994",
+    "https://in.linkedin.com/in/radhika-goel-1176a81b4",
+    "https://in.linkedin.com/in/radhika1502",
+    "https://in.linkedin.com/in/radhika-saini-49178941"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 17
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像8件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像8件／外部6頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式5頁／PDF・画像8件／外部6頁・検索9回）"
+ }
+}

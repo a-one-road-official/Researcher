@@ -1,0 +1,424 @@
+{
+ "name": "Cyberselves",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T05:14:09.283485+00:00",
+ "official_url": "https://cyberselves.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Cyberselves — Cyberselves cyberselves.com http://www.cyberselves.com",
+    "url": "http://www.cyberselves.com/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "\"#cyberselves\" - Results on X | Live Posts & Updates Results for \"#cyberselves\" on X (Twitter). Find the latest posts, discussions, and updates about #cyberselves. 20 results found.",
+    "url": "https://x.com/hashtag/cyberselves",
+    "pass": 3
+   },
+   {
+    "quote": "In just 2 weeks, Touchlab & @cyberselves will be competing as ... Touchlab Limited (@TouchlabL). 10 likes. In just 2 weeks, Touchlab & @cyberselves will be competing as one of the world's leading 20 robotics teams in the $10m Avatar @xprize Finals. After 4 years of hard-work and determination, we are thrilled to have reached this stage, and can’t wait to get out there - wish us luck!",
+    "url": "https://x.com/TouchlabL/status/1582265477774311425",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://cyberselves.com/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.cybersolutions.co.jp/forbidden/error.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.trendaisecurity.com/ja/campaigns/japan-cyber-resilience-initiative",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.diplomatie.gouv.fr/ja/cybersecurite-renforcement-de-la-cooperation-franco-japonaise",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ERh2McvRv-E",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=DBK9vqrcDaY",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hits-company.co.jp/alliance/column/agency-business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ecnomikata.com/blog/51120/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.cyberselves.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.centerforcybersecuritypolicy.org/insights-and-research/japans-new-active-cyber-defense-law-a-strategic-evolution-in-national-cybersecurity",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stimson.org/2023/japan-cybersecurity-policy/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.nbr.org/japan-u-s-cyber-policy-fellowship/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963u0dcoR8jzTCkCIksvZ70mC2ZH2clry035lKmKKRSkzA0isUj6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sciencedirect.com/science/article/pii/S2213846325002251",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://manufacturingleadershipcouncil.com/case-study-transforming-through-manufacturing-4-0/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flexwareinnovation.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://platfio.com/blog/software-reseller-programs-worth-joining-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vocal.media/journal/top-5-white-label-software-solutions-for-resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wefunder.com/cyberglobal",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://cybersecurityventures.com/cybersecurity-vcs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inc.com/brian-contreras/vc-venture-capital-funding-strategy-founders-ai-companies/91414514",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.crunchbase.com/hub/cyber-security-companies-more-than-100m-in-revenue",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hashtag/cyberselves",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/TouchlabL/status/1582265477774311425",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Cyberselves 日本 導入",
+   "results": [
+    "https://www.cybersolutions.co.jp/",
+    "https://www.trendaisecurity.com/ja/campaigns/japan-cyber-resilience-initiative",
+    "https://jp.diplomatie.gouv.fr/ja/cybersecurite-renforcement-de-la-cooperation-franco-japonaise",
+    "https://www.youtube.com/watch?v=ERh2McvRv-E",
+    "https://www.cyber.go.jp/pdf/policy/kihon-s/cs-senryaku2021-en-booklet.pdf",
+    "https://www.cybereason.co.jp/",
+    "https://japan.forum-incyber.com/ja/jp/",
+    "https://www.watch.impress.co.jp/docs/news/2157194.html",
+    "https://www.cyber-l.co.jp/",
+    "https://www.sciculture.ac.uk/project/cyberselves-in-immersive-technologies/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Cyberselves 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://www.youtube.com/watch?v=DBK9vqrcDaY",
+    "https://www.hits-company.co.jp/alliance/column/agency-business/",
+    "https://ecnomikata.com/blog/51120/",
+    "https://www.cybernet.co.jp/itasset/service/partner.html",
+    "https://partner.infinicloud.com/agencypartner.html",
+    "https://alpc.tokyo/pages/business-d2c",
+    "https://b-seeds.com/business/use/salesstyle/mailsales",
+    "https://www.deex.co.jp/media/8uGKOPAJ",
+    "https://www.digitalorigin.tw/global/ja/taiwan-distributor/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 23
+  },
+  {
+   "query": "Cyberselves Japan",
+   "results": [
+    "http://www.cyberselves.com/",
+    "https://www.centerforcybersecuritypolicy.org/insights-and-research/japans-new-active-cyber-defense-law-a-strategic-evolution-in-national-cybersecurity",
+    "https://www.stimson.org/2023/japan-cybersecurity-policy/",
+    "https://www.nbr.org/japan-u-s-cyber-policy-fellowship/",
+    "https://www.cyber.go.jp/eng/",
+    "https://www.cfr.org/articles/how-japans-new-cybersecurity-strategy-will-bring-country-par-rest-world",
+    "https://hub.dragos.com/report/japan-cyber-threat-perspective",
+    "https://cybexer.com/news/cybexer-and-cyber-defense-labs-enter-strategic-partnership-to-support-japans-cyber-resilience",
+    "https://www.ipa.go.jp/en/security/jc-star/index.html",
+    "https://www.sciculture.ac.uk/project/cyberselves-in-immersive-technologies/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Cyberselves manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963u0dcoR8jzTCkCIksvZ70mC2ZH2clry035lKmKKRSkzA0isUj6",
+    "https://www.sciencedirect.com/science/article/pii/S2213846325002251",
+    "https://manufacturingleadershipcouncil.com/case-study-transforming-through-manufacturing-4-0/",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://c3.ai/customers",
+    "https://663810.fs1.hubspotusercontent-na1.net/hubfs/663810/2022%20-%20CLEVR%20Success%20Stories%20EBooks/CLEVR%20Success%20Stories%20-%20Manufacturing%20-%20ENG.pdf",
+    "https://business.bt.com/insights/case-studies/manufacturing/",
+    "https://www.youtube.com/watch?v=zAk9mO0WmDk",
+    "https://www.mdpi.com/2079-8954/12/10/426",
+    "https://www.casestudies.com/customer/cyberselves"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Cyberselves white label OR reseller OR partner program",
+   "results": [
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://content.platfio.com/blog/software-reseller-programs-worth-joining-2026",
+    "https://vocal.media/journal/top-5-white-label-software-solutions-for-resellers",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://www.reddit.com/r/ycombinator/comments/1hsdufh/anyone_offering_a_white_label_reseller_version_of/",
+    "https://payproglobal.com/how-to/start-white-label-saas/",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://www.youtube.com/watch?v=0j22JYl44z4",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Cyberselves founded funding employees revenue",
+   "results": [
+    "https://wefunder.com/cyberglobal",
+    "https://cybersecurityventures.com/cybersecurity-vcs/",
+    "https://www.inc.com/brian-contreras/vc-venture-capital-funding-strategy-founders-ai-companies/91414514",
+    "https://www.crunchbase.com/hub/cyber-security-companies-more-than-100m-in-revenue",
+    "https://americanentrepreneurship.com/news/funding-news/",
+    "https://gaps.com/finance/",
+    "https://www.tryspecter.com/companies",
+    "https://operationsoptimist.substack.com/p/how-much-should-founders-pay-themselves",
+    "https://newmarketpitch.com/blogs/news/cybersecurity-top-revenue",
+    "https://www.cbinsights.com/company/cyberselves/financials"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Cyberselves",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/cccvvv1/n/nd3d08f13d90e",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/taida_reizi/n/ncf7255a9db72",
+    "https://note.com/tbola/n/nfb0cb0948651",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/hayakawagomi/n/n682bacc31330"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Cyberselves",
+   "results": [
+    "https://x.com/NorthGritstone",
+    "https://x.com/scoobyhistory/status/1580252476154187776",
+    "https://x.com/hashtag/cyberselves",
+    "https://x.com/TouchlabL/status/1582265477774311425",
+    "https://x.com/TouchlabL/status/1587514882559074305",
+    "https://x.com/usebow",
+    "https://x.com/SERAS_Skills",
+    "https://x.com/tomstafford/status/654318580708864001",
+    "https://x.com/TouchlabL/status/1586036245045518336"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com Cyberselves",
+   "results": [
+    "https://uk.linkedin.com/in/djc13",
+    "https://uk.linkedin.com/in/victoria-c-yuskaitis-fhea-865b561a8",
+    "https://uk.linkedin.com/in/michael-szollosy",
+    "https://uk.linkedin.com/in/zehanwang",
+    "https://uk.linkedin.com/in/tonyjprescott",
+    "https://uk.linkedin.com/in/leonidas-belmpas",
+    "https://www.linkedin.com/posts/stuart-wilson-83a4582b_robotics-software-ai-activity-7488183908245880833-QuYA",
+    "https://uk.linkedin.com/in/spewil",
+    "https://mt.linkedin.com/in/joan-antida-farrugia-28b7a55a",
+    "https://www.linkedin.com/pulse/founder-chat-daniel-camilleri-cyberselves-paul-grech"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com Cyberselves",
+   "results": [
+    "https://www.facebook.com/ieeemalta/photos/meet-the-judges-daniel-camilleri-graduated-as-an-electrical-and-electronics-engi/2205070539654019/",
+    "https://www.facebook.com/ieeemalta/posts/meet-the-judges-daniel-camilleri-graduated-as-an-electrical-and-electronics-engi/2205070559654017/",
+    "https://www.facebook.com/uohyd/photos/radhika-gajjala-is-currently-fulbright-visiting-professor-of-digital-culture-at-/10153265150786053/",
+    "https://www.facebook.com/61553896775528/posts/best-moment-in-all-of-cyber-chase-2-this-is-from-scooby-doo-and-the-cyber-chase/122207172062129892/",
+    "https://www.facebook.com/TouchlabL/videos/unboxing-robotiq-gripper/437546680773541/",
+    "https://www.facebook.com/CqRMiRo/",
+    "https://www.facebook.com/NYTroubador/",
+    "https://www.facebook.com/universityofmalta/posts/-robot-showdown-at-um-%EF%B8%8Fsecond-year-ai-students-put-their-skills-to-the-test-in-a/1120757263418682/",
+    "https://www.facebook.com/TouchlabL/",
+    "https://www.facebook.com/cyberselves/videos/cyberselves-and-touchlab-are-taking-on-the-xprize-final-preparations-are-underwa/1253410311885840/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Cyberselves note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://note.com/sadaaki",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://diamond.jp/articles/-/388572",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Cyberselves X 投稿",
+   "results": [
+    "http://www.cyberselves.com/",
+    "https://x.com/Cybersole",
+    "https://michaelszollosy.net/2020/04/22/cyberselves-officially-spins-out/",
+    "https://x.com/cyber_dot_org",
+    "https://www.reddit.com/r/cybersecurity/comments/x5c45j/cybersecurity_on_twitter_which_channelspersons_do/?tl=ja",
+    "https://finance.biggo.jp/news/8962893c-24e7-4faf-aa28-1a042dfe1b49",
+    "https://www.youtube.com/watch?v=zv0kZKC6GAM",
+    "https://www.xserver.co.jp/news/94",
+    "https://cyberscoop.com/",
+    "https://x.com/cyberselves"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）"
+ }
+}

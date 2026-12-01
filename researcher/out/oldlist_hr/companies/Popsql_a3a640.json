@@ -1,0 +1,1113 @@
+{
+ "name": "Popsql",
+ "aliases": [],
+ "context": "旧営業リスト｜B2B Infrastructure｜未接触",
+ "researched_at": "2026-12-01T05:15:56.569112+00:00",
+ "official_url": "https://popsql.com",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "3. Seed Round",
+    "value": "08-Sep-2020    Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/279422-38",
+    "pass": 3
+   },
+   {
+    "label": "1. Seed Round",
+    "value": "14-Aug-2019 $1M $1M  Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/279422-38",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Say goodbye to clunky tools, endless Slack questions, and versioning headaches. It’s time to modernize your SQL development process.",
+    "url": "https://popsql.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Keep your team organized with folders and promote knowledge sharing with a central repository of SQL queries.",
+    "url": "https://popsql.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Rather than asking questions in Slack or rewriting something from scratch, search for content your teammates have already created: queries, dashboards, tables, columns, and more.",
+    "url": "https://popsql.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Autocomplete makes you more productive by intelligently suggesting tables/columns as you write SQL. We also surface descriptions, tags, and usage statistics to increase confidence.",
+    "url": "https://popsql.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Create a shared SQL workspace to boost productivity and foster a collaborative data culture.",
+    "url": "https://popsql.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Made a mistake? No problem. Easily see who made changes, when, the diffs, and revert back or make a copy.",
+    "url": "https://popsql.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Visualize your data without switching to spreadsheets. Quickly spot patterns, trends, and correlations.",
+    "url": "https://popsql.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PopSQL supports every major database provider out there.",
+    "url": "https://popsql.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Keep track of every change and review PRs with Git.",
+    "url": "https://popsql.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-grade security",
+    "url": "https://popsql.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SSO and SCIM provisioning with Okta, AzureAD, Google, and others. SOC 2 and GDPR compliant.",
+    "url": "https://popsql.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Use our bridge connector, SSH tunnels, static IPs, or desktop app to reach a database that's behind a private network.",
+    "url": "https://popsql.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Want to share Postgres Primary with Engineering, and Snowflake with everyone else? We have granular permissions for connections and more.",
+    "url": "https://popsql.com/",
+    "pass": 1
+   },
+   {
+    "quote": "VP of Product, FactoryFix",
+    "url": "https://popsql.com/",
+    "pass": 1
+   },
+   {
+    "quote": "I couldn't find another tool that was as pricing friendly and did what we needed the way PopSQL does.",
+    "url": "https://popsql.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PopSQL frees up our own data team's time to work on more strategic insights and projects.",
+    "url": "https://popsql.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Looker has a lot of predefined things, but PopSQL gives me more flexibility for writing SQL and visualizing it straight away.",
+    "url": "https://popsql.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Scheduled Run Approval Flow",
+    "url": "https://popsql.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Free onboarding and dedicated CSM",
+    "url": "https://popsql.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "We will pro rate the difference. So if someone leaves in the middle of the month, we'll add a credit for half a month on your next bill. And if someone joins in the middle of the month, we'll only bill you for the half month.",
+    "url": "https://popsql.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Customer data and product analytics have been critical to FactoryFix’s roadmap, customer success, and revenue growth; however, only 8 out of 40 employees had access to data due to several constraints:",
+    "url": "https://popsql.com/case-studies/factoryfix",
+    "pass": 1
+   },
+   {
+    "quote": "Adding more users to their previous vendors, Chartio and Mode, was cost-prohibitive: about5x the cost of PopSQL.",
+    "url": "https://popsql.com/case-studies/factoryfix",
+    "pass": 1
+   },
+   {
+    "quote": "The FactoryFix team found that provisioning access to their databases was difficult, and even if stakeholders got access via MySQL Workbench, it wasn’t intuitive to use. Since access was restricted to a few users, there was a significant burden on their shoulders to answer everyone else’s questions; and in many instances, these were repeat questions.",
+    "url": "https://popsql.com/case-studies/factoryfix",
+    "pass": 1
+   },
+   {
+    "quote": "“The standard process was for employees to post their questions on Slack, which created bottlenecks and delays in getting questions answered.”",
+    "url": "https://popsql.com/case-studies/factoryfix",
+    "pass": 1
+   },
+   {
+    "quote": "“It’s clear when using the product that it was built by people who spend a lot of time writing queries and digging into data -- it's an ergonomic experience to explore data and share insights with others.”",
+    "url": "https://popsql.com/case-studies/factoryfix",
+    "pass": 1
+   },
+   {
+    "quote": "The benefits FactoryFix has received have significantly reduced costs, improved productivity, decreased time to insight, and increased the amount of data-driven product decisions:",
+    "url": "https://popsql.com/case-studies/factoryfix",
+    "pass": 1
+   },
+   {
+    "quote": "\"Recently, a Customer Success rep received a PopSQL query from a teammate, forked the query, did their own analysis in PopSQL, and found a drop in interview acceptance rates, a key customer health metric, which wasn’t on our radar. With that new insight, we prioritized several product features to improve interview acceptance rates and decrease an account churning risk.”",
+    "url": "https://popsql.com/case-studies/factoryfix",
+    "pass": 1
+   },
+   {
+    "quote": "training the world’s workforce in the careers of the future",
+    "url": "https://popsql.com/case-studies/udacity",
+    "pass": 1
+   },
+   {
+    "quote": ". With 20M registered users across 240 countries and more than 100 enterprise partners, the company is well on its way to achieving its goal of changing lives, businesses, and nations through talent transformation.",
+    "url": "https://popsql.com/case-studies/udacity",
+    "pass": 1
+   },
+   {
+    "quote": "In late 2020, Mike Doll, Udacity’s Head of Data & Analytics, invited his team to solve a challenge that had bubbled up around SQL collaboration, namely the proliferation of tools on local machines.",
+    "url": "https://popsql.com/case-studies/udacity",
+    "pass": 1
+   },
+   {
+    "quote": ", Dbeaver, and editors that were strictly for Mac or that only supported a handful of databases the company used across its business. It was clear to Mike and his team that the company needed to improve their data stack.",
+    "url": "https://popsql.com/case-studies/udacity",
+    "pass": 1
+   },
+   {
+    "quote": "From a collaboration perspective, PopSQL’s core features around ​​folders, charting, autosave, version history, easy-share URL links, and comments have been critical in helping support his growing data team’s need to get insights and ship data products fast.",
+    "url": "https://popsql.com/case-studies/udacity",
+    "pass": 1
+   },
+   {
+    "quote": "To support the enterprise-level needs of Udacity’s IT team, PopSQL’s single sign-on (SSO) integration has enabled their data team to securely log into their workspace, while also leveraging the “shared credentials” feature to provide them with instant access to the database connections they need, without spending days hunting for and receiving said credentials to simply do their work.",
+    "url": "https://popsql.com/case-studies/udacity",
+    "pass": 1
+   },
+   {
+    "quote": "Additionally, every user could now leverage PopSQL’s Data Catalog feature to easily find and search for data across their schemas, tables and columns, with rich metadata around table and column popularity like “Top Users” for tables, and common joins to improve team productivity and output.",
+    "url": "https://popsql.com/case-studies/udacity",
+    "pass": 1
+   },
+   {
+    "quote": "Enable end users with an immaculate and comprehensive understanding of their databases and data sources",
+    "url": "https://popsql.com/case-studies/udacity",
+    "pass": 1
+   },
+   {
+    "quote": "“Testing our latest Datamart product has been super quick with PopSQL. We were able to consolidate data from 1,000 production tables to a set of 150 curated tables in a single quarter, thanks to PopSQL,” shares Anima Sharma. In addition, PopSQL enables Udacity’s data teams to quickly run ad hoc analyses and get deep into the data to help inform better decision making.",
+    "url": "https://popsql.com/case-studies/udacity",
+    "pass": 1
+   },
+   {
+    "quote": "For Anima’s team, which focuses on the learner’s experience and the enterprise side of the business, PopSQL has been instrumental in understanding learner outcomes and improving their overall experience in Udacity. In one specific instance, the insights generated using PopSQL even helped",
+    "url": "https://popsql.com/case-studies/udacity",
+    "pass": 1
+   },
+   {
+    "quote": "Fabi Prabhakar, Senior Director of Engineering at Branch",
+    "url": "https://popsql.com/case-studies/branch",
+    "pass": 1
+   },
+   {
+    "quote": "Senior Data Scientist Ling Li shares these sentiments with Fabi, citing the potential for SQL collaboration and governance as an opportunity for the company to improve data accuracy and productivity. “If everyone could easily access the same query, they’d be less likely to make mistakes as a whole. That means time savings on shipping the right insights and data products.”",
+    "url": "https://popsql.com/case-studies/branch",
+    "pass": 1
+   },
+   {
+    "quote": "Improve cross-departmental collaboration, communication, and strategy",
+    "url": "https://popsql.com/case-studies/branch",
+    "pass": 1
+   },
+   {
+    "quote": "Improve self-service by onboarding new team members faster with readily available queries",
+    "url": "https://popsql.com/case-studies/branch",
+    "pass": 1
+   },
+   {
+    "quote": "Provide line of sight into what data was being analyzed by whom, so that cross-departmental team members could leverage each others’ queries and collaborate in real time to improve insight throughput",
+    "url": "https://popsql.com/case-studies/branch",
+    "pass": 1
+   },
+   {
+    "quote": "“A colleague of mine discovered PopSQL and told me he thought it could solve our problems,” Fabi recalls. “We wanted a formalized way to look at data, share it, and have internal stakeholders trust it.”",
+    "url": "https://popsql.com/case-studies/branch",
+    "pass": 1
+   },
+   {
+    "quote": "Shortly after evaluating PopSQL, Fabi shares, “I couldn't find another tool that was as pricing friendly",
+    "url": "https://popsql.com/case-studies/branch",
+    "pass": 1
+   },
+   {
+    "quote": "During their evaluation of PopSQL, several functions within the organization used PopSQL to learn more about their customers. This included individuals in sales, business development, product owners, and data scientists, so everyone could get on the same page. They answered questions like:",
+    "url": "https://popsql.com/case-studies/branch",
+    "pass": 1
+   },
+   {
+    "quote": "Are customers integrating our solutions properly?",
+    "url": "https://popsql.com/case-studies/branch",
+    "pass": 1
+   },
+   {
+    "quote": "Each department was now able to more easily understand the underlying data and share their findings. With PopSQL, visibility into data manifested in big ways for productivity and data trust.",
+    "url": "https://popsql.com/case-studies/branch",
+    "pass": 1
+   },
+   {
+    "quote": ", due to easier navigation of data sets, more productive meetings, less time spent searching for queries, and better trust. The ability to collaborate in one unified workspace has created better cross-functional alignment with fewer hiccups.",
+    "url": "https://popsql.com/case-studies/branch",
+    "pass": 1
+   },
+   {
+    "quote": "Darwin Homes’ business relies on the foundational queries built by a few core power SQL users to guide product, operational, and day to day decisions for their 40+ employees. Their prior business intelligence solution, Mode, was helpful for visualizations, but had several limitations due to its dashboards-focused approach:",
+    "url": "https://popsql.com/case-studies/darwin",
+    "pass": 1
+   },
+   {
+    "quote": "Mode’s pricing model was not scalable",
+    "url": "https://popsql.com/case-studies/darwin",
+    "pass": 1
+   },
+   {
+    "quote": "Improved productivity and decreased time to insight",
+    "url": "https://popsql.com/case-studies/darwin",
+    "pass": 1
+   },
+   {
+    "quote": "“Scheduled reports with PDF attachments give our local Portfolio Managers a snapshot view of action items on their properties -- whether it’s repairs, vacancies, or price adjustments -- while they’re on the go. This has been the most efficient way for them to access data on the fly.”",
+    "url": "https://popsql.com/case-studies/darwin",
+    "pass": 1
+   },
+   {
+    "quote": "What's valuable is being data-driven. PopSQL enables us to be much more than that. It allows people to get on with their jobs and get data when they need it, while also freeing up our own data team’s time to work on more strategic insights and projects.",
+    "url": "https://popsql.com/case-studies/jobandtalent",
+    "pass": 1
+   },
+   {
+    "quote": "Jobandtalent is a world-leading digital temp staffing marketplace that connects job seekers with job opportunities and streamlines the hiring process for employers. What sets Jobandtalent apart from other job portals is their innovative use of technology and data-driven approach to recruitment.",
+    "url": "https://popsql.com/case-studies/jobandtalent",
+    "pass": 1
+   },
+   {
+    "quote": "The platform uses machine learning algorithms to match job seekers with suitable job openings, while also providing employers with a range of tools to help them manage their recruitment process efficiently. With over 3,000 employees, operating in 11 countries, Jobandtalent helps more than 2,500 companies and over 340,000 workers streamline temporary role placement in 2022.",
+    "url": "https://popsql.com/case-studies/jobandtalent",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President of Analytics",
+    "url": "https://popsql.com/case-studies/jobandtalent",
+    "pass": 1
+   },
+   {
+    "quote": "BI Engineering & Data Product Manager",
+    "url": "https://popsql.com/case-studies/jobandtalent",
+    "pass": 1
+   },
+   {
+    "quote": "Jobandtalent prides itself on being a data-driven company. And the centerpiece is its data team, led by Vice President of Analytics Rowan Jacobson.",
+    "url": "https://popsql.com/case-studies/jobandtalent",
+    "pass": 1
+   },
+   {
+    "quote": "“We provide insights and reporting across the product and just generally across the rest of the organization,” Jacobson said. “We work with our marketplace team and our product team, but also functions like HR, finance, marketing and revenue operations.”",
+    "url": "https://popsql.com/case-studies/jobandtalent",
+    "pass": 1
+   },
+   {
+    "quote": "“Too many queries block up the processing power of Redshift,” Jacobson said. “It's not so easy to expand. So what you have is a lot of queries taking up a lot of capacity. And some queries timed out.”",
+    "url": "https://popsql.com/case-studies/jobandtalent",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "PopSQL is trusted by 2000+ of the world's top data teams",
+    "url": "https://popsql.com/",
+    "pass": 1
+   },
+   {
+    "quote": "VP of Product, FactoryFix",
+    "url": "https://popsql.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PopSQL is trusted by 2000+ of the world's top data teams",
+    "url": "https://popsql.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "FactoryFix | Case Studies | PopSQL",
+    "url": "https://popsql.com/case-studies/factoryfix",
+    "pass": 1
+   },
+   {
+    "quote": "Customer data and product analytics have been critical to FactoryFix’s roadmap, customer success, and revenue growth; however, only 8 out of 40 employees had access to data due to several constraints:",
+    "url": "https://popsql.com/case-studies/factoryfix",
+    "pass": 1
+   },
+   {
+    "quote": "The FactoryFix team found that provisioning access to their databases was difficult, and even if stakeholders got access via MySQL Workbench, it wasn’t intuitive to use. Since access was restricted to a few users, there was a significant burden on their shoulders to answer everyone else’s questions; and in many instances, these were repeat questions.",
+    "url": "https://popsql.com/case-studies/factoryfix",
+    "pass": 1
+   },
+   {
+    "quote": "Upon evaluating PopSQL through a free trial, FactoryFix found that PopSQL was the best-fit platform to finally democratize data access for all. With PopSQL, end-users had instant access to the company’s databases, easily searched for, collaborated on, and customized queries, and had all the mission-critical dashboards at their fingertips.",
+    "url": "https://popsql.com/case-studies/factoryfix",
+    "pass": 1
+   },
+   {
+    "quote": "FactoryFix initially piloted a paid plan for their core 8 users. After a successful pilot, the team decided to expand to 30+ users just one month later. “There was a lot of excitement for other teams to get onboarded, which was dirt simple in PopSQL. Within a day, 30 people had access, knew how to navigate PopSQL and how to answer their own questions. It was painless,” explains Scoptur.",
+    "url": "https://popsql.com/case-studies/factoryfix",
+    "pass": 1
+   },
+   {
+    "quote": "The benefits FactoryFix has received have significantly reduced costs, improved productivity, decreased time to insight, and increased the amount of data-driven product decisions:",
+    "url": "https://popsql.com/case-studies/factoryfix",
+    "pass": 1
+   },
+   {
+    "quote": "PopSQL is trusted by 2000+ of the world's top data teams",
+    "url": "https://popsql.com/case-studies/factoryfix",
+    "pass": 1
+   },
+   {
+    "quote": "PopSQL is trusted by 2000+ of the world's top data teams",
+    "url": "https://popsql.com/case-studies/udacity",
+    "pass": 1
+   },
+   {
+    "quote": "PopSQL is trusted by 2000+ of the world's top data teams",
+    "url": "https://popsql.com/case-studies/branch",
+    "pass": 1
+   },
+   {
+    "quote": "PopSQL is trusted by 2000+ of the world's top data teams",
+    "url": "https://popsql.com/case-studies/darwin",
+    "pass": 1
+   },
+   {
+    "quote": "Initially Jobandtalent’s data team tried to set up scheduled queries within Redash to help different stakeholders with recurring reporting, but found that it was significantly impacting the performance of its data warehouse, Redshift.",
+    "url": "https://popsql.com/case-studies/jobandtalent",
+    "pass": 1
+   },
+   {
+    "quote": "Team resources were wasted on constantly trying to fix blockages and identity which queries were causing issues. Meanwhile, warehouse performance was degrading.",
+    "url": "https://popsql.com/case-studies/jobandtalent",
+    "pass": 1
+   },
+   {
+    "quote": "When Redash announced that they were sunsetting, Jobandtalent set out to find a solution that would not only provide a seamless migration, but would also solve the issues around collaboration, self-service, SQL governance, and warehouse performance.",
+    "url": "https://popsql.com/case-studies/jobandtalent",
+    "pass": 1
+   },
+   {
+    "quote": "PopSQL is trusted by 2000+ of the world's top data teams",
+    "url": "https://popsql.com/case-studies/jobandtalent",
+    "pass": 1
+   },
+   {
+    "quote": "FactoryFix democratizes data access across their entire company with PopSQL",
+    "url": "https://popsql.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Aviation and Aerospace Component Manufacturing",
+    "url": "https://theirstack.com/ja/technology/popsql",
+    "pass": 3
+   },
+   {
+    "quote": "PopSQL は、\"Marketing Services\", \"Aviation and Aerospace Component Manufacturing\", \"Manufacturing\", \"Technology, Information and Internet\", \"Photography\", \"Financial Services\", \"Pet Services\", \"Retail\", \"Financial Services\", \"E-Learning Providers\" を含むさまざまな業界の多様な組織によって使用されています",
+    "url": "https://theirstack.com/ja/technology/popsql",
+    "pass": 3
+   },
+   {
+    "quote": "PopSQL is trusted by 2000+ of the world's top data teams",
+    "url": "https://popsql.dev/demo",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Customer data and product analytics have been critical to FactoryFix’s roadmap, customer success, and revenue growth; however, only 8 out of 40 employees had access to data due to several constraints:",
+    "url": "https://popsql.com/case-studies/factoryfix",
+    "pass": 1
+   },
+   {
+    "quote": "“The standard process was for employees to post their questions on Slack, which created bottlenecks and delays in getting questions answered.”",
+    "url": "https://popsql.com/case-studies/factoryfix",
+    "pass": 1
+   },
+   {
+    "quote": ". “We look at data all day long to answer questions around customer engagement, revenue, conversion, etc. We used DBeaver, which was helpful, but it was hard to share and discuss results across teams.”",
+    "url": "https://popsql.com/case-studies/branch",
+    "pass": 1
+   },
+   {
+    "quote": "Darwin Homes’ business relies on the foundational queries built by a few core power SQL users to guide product, operational, and day to day decisions for their 40+ employees. Their prior business intelligence solution, Mode, was helpful for visualizations, but had several limitations due to its dashboards-focused approach:",
+    "url": "https://popsql.com/case-studies/darwin",
+    "pass": 1
+   },
+   {
+    "quote": "The platform uses machine learning algorithms to match job seekers with suitable job openings, while also providing employers with a range of tools to help them manage their recruitment process efficiently. With over 3,000 employees, operating in 11 countries, Jobandtalent helps more than 2,500 companies and over 340,000 workers streamline temporary role placement in 2022.",
+    "url": "https://popsql.com/case-studies/jobandtalent",
+    "pass": 1
+   },
+   {
+    "quote": "“We provide insights and reporting across the product and just generally across the rest of the organization,” Jacobson said. “We work with our marketplace team and our product team, but also functions like HR, finance, marketing and revenue operations.”",
+    "url": "https://popsql.com/case-studies/jobandtalent",
+    "pass": 1
+   },
+   {
+    "quote": "With thousands of employees across different departments, demands on the data team’s time were high.",
+    "url": "https://popsql.com/case-studies/jobandtalent",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Revenue, Asana",
+    "url": "https://popsql.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "PopSQL 2026 Company Profile: Valuation, Investors, Acquisition | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/279422-38",
+    "pass": 3
+   },
+   {
+    "quote": "5. Merger/Acquisition",
+    "url": "https://pitchbook.com/profiles/company/279422-38",
+    "pass": 3
+   },
+   {
+    "quote": "PopSQL has 12 total employees.",
+    "url": "https://pitchbook.com/profiles/company/279422-38",
+    "pass": 3
+   },
+   {
+    "quote": "What is PopSQL’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/279422-38",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for PopSQL is",
+    "url": "https://pitchbook.com/profiles/company/279422-38",
+    "pass": 3
+   },
+   {
+    "quote": "When was PopSQL acquired?",
+    "url": "https://pitchbook.com/profiles/company/279422-38",
+    "pass": 3
+   },
+   {
+    "quote": "PopSQL was acquired on 04-Apr-2024.",
+    "url": "https://pitchbook.com/profiles/company/279422-38",
+    "pass": 3
+   },
+   {
+    "quote": "PopSQL was acquired by",
+    "url": "https://pitchbook.com/profiles/company/279422-38",
+    "pass": 3
+   },
+   {
+    "quote": "PopSQL: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/PopSQL",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/PopSQL",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/PopSQL",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/PopSQL",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/PopSQL",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Actionable, company-wide insights delivered in real time through Slack and email.",
+    "url": "https://popsql.com/case-studies/factoryfix",
+    "pass": 1
+   },
+   {
+    "quote": "Ling estimates with this streamlined collaboration workflow “analysts save several hours a day with PopSQL by not having to rewrite queries or waste time searching for a query in docs, email, or on Slack. We also save time by not having to jump on unnecessary Zoom calls to screen share queries.”",
+    "url": "https://popsql.com/case-studies/branch",
+    "pass": 1
+   },
+   {
+    "quote": "PopSQL’s scheduled queries feature — which allows users to schedule reports to refresh on a recurring basis and automatically be delivered via Slack and email — satisfied all of Jobandtalent’s needs around automation and improved self-service.",
+    "url": "https://popsql.com/case-studies/jobandtalent",
+    "pass": 1
+   },
+   {
+    "quote": "No more emailing CSVs of data or wasting time re-running the same query.",
+    "url": "https://popsql.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/279422-38",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/PopSQL",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/PopSQL",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "PopSQLは最強のSQLクライアントかもしれない - yukiyoshisato's blog — Jun 1, 2021 · popsql.com というわけでまだ使い始めたばかりですが、PopSQLかなり良さそうです。BigQueryも PostgreSQL もイケて、シンプルで必要な機能が揃ってて、フリー。良い SQL クライアントに出会うとそれを使いたいがために SQL を書きたくなってくるよう気すらしてきます（大げさ）。しばらくはPopSQLを ...",
+    "url": "https://yukiyoshisato.hatenablog.com/entry/2021/06/01/202641",
+    "pass": 3
+   },
+   {
+    "quote": "Bytebase vs. PopSQL — Bytebase vs. PopSQL PopSQL は分析チーム向けの共同作業型 SQL エディタで、クエリ共有、チャート、ダッシュボードを提供してきましたが、2026 年 9 月 1 日にサービスを終了しました。Bytebase はデータベースガバナンスプラットフォームで、アクセス制御、データマスキング、監査ログを備えた Web SQL ...",
+    "url": "https://www.bytebase.com/jp/compare/bytebase-vs-popsql/",
+    "pass": 3
+   },
+   {
+    "quote": "PopSQL を使用している企業 (14) | TheirStack.com — PopSQLを使用している企業の最新リストを取得する方法 TheirStack.com を訪問すると、PopSQL を使用している企業の最新リストにアクセスできます。 当社のプラットフォームは、さまざまな技術や内部ツールを活用している企業の包括的なデータベースを提供し ...",
+    "url": "https://theirstack.com/ja/technology/popsql",
+    "pass": 3
+   },
+   {
+    "quote": "Start using PopSQL | PopSQL — PopSQL for desktop Download the PopSQL desktop app for a native experience, notifications and connecting directly from your computer to your database.",
+    "url": "https://popsql.com/download",
+    "pass": 3
+   },
+   {
+    "quote": "PopSQL: チームのためのSQLエディタ - huntscreens.com — PopSQLは、チームでのSQLコラボレーションをスムーズにするための革新的なSQLエディタです。データの可視化、結果の共有を簡単にし、DoorDash、Shiptなど、2,000社以上の企業に愛されています。",
+    "url": "https://huntscreens.com/ja/products/popsql",
+    "pass": 3
+   },
+   {
+    "quote": "Start using PopSQL | PopSQL — PopSQL is a unified SQL collaboration workspace that connects everyone in the data analysis process so you can obtain better insights by asking the right questions, together.",
+    "url": "https://popsql.com/download",
+    "pass": 3
+   },
+   {
+    "quote": "PopSQL - Collaborative SQL editor for teams - Download our ... — PopSQL is a unified SQL collaboration workspace that connects everyone in the data analysis process so you can obtain better insights by asking the right questions, together.",
+    "url": "https://popsql.dev/demo",
+    "pass": 3
+   },
+   {
+    "quote": "SQL Assistant - PopSQL Docs — SQL Assistant in PopSQL helps you write, fix, and organize SQL faster and more accurately. Powered and supported by third party AI service providers. When to Use SQL Assistant Use SQL Assistant to simplify SQL tasks and save time: Understand Functions : Need to know how a function like LAG() works?…",
+    "url": "https://docs.popsql.com/docs/sql-assistant",
+    "pass": 3
+   },
+   {
+    "quote": "PopSQL is Shutting Down: What Should You Do Now? — PopSQL was once the darling of collaborative SQL editors. Loved by data teams for its clean interface, shared query libraries, and real-time collaboration, it carved out a loyal niche among analytics-focused organizations. But the product's story has taken a sharp turn, and thousands of teams now face an uncomfortable reality: PopSQL is shutting d",
+    "url": "https://unifysql.com/blog/popsql-shutting-down",
+    "pass": 3
+   },
+   {
+    "quote": "PopSQL – Overview – Funding, Revenue & Growth – 2026 — See how PopSQL is performing via estimated revenue of $1.8M, team of around 20+ employees from San Francisco, capturing attention across the sector.",
+    "url": "https://compworth.com/company/popsql",
+    "pass": 3
+   },
+   {
+    "quote": "PopSQL - 2026 Company Profile, Funding & Investors | The ... — Oct 15, 2026 · PopSQL is a Technology company based in San Francisco (United States) founded in 2017 by Rahil Sondhi, and was acquired by Timescale in April 2024. Collaborative SQL editor for teams. PopSQL has raised $17.55 million across 3 funding rounds from investors including Timescale, Tiger Global and Gradient Ventures. The compa",
+    "url": "https://www.thecompanycheck.com/company/b/popsql/8j2kckt64oae47zot",
+    "pass": 3
+   },
+   {
+    "quote": "PopSQL 2026 Company Profile: Valuation, Investors ... - PitchBookPopSQL: Revenue, Competitors, Alternatives - growjo.comPopsql - Overview, News & Similar companies | ZoomInfo.comPopSQL Revenue 2023: $1.9M Est. - LATKAPopSQL — Company Profile & Funding (2026) | Indexed.vc — Information on acquisition, funding, cap tables, investors, and executives for PopSQL. Use the PitchBook Platform to explore t",
+    "url": "https://pitchbook.com/profiles/company/279422-38",
+    "pass": 3
+   },
+   {
+    "quote": "PopSQL: Revenue, Competitors, Alternatives - growjo.com — PopSQL top competitors are Metabase, Quest Software and Webyog and they have annual revenue of $1.8M and 26 employees.",
+    "url": "https://growjo.com/company/PopSQL",
+    "pass": 3
+   },
+   {
+    "quote": "Popsql - Overview, News & Similar companies | ZoomInfo.com — View Popsql (www.popsql.com) location in California, United States , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/popsql-inc/470116920",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "At Databricks, we're all about making collaboration better ... At Databricks, we're all about making collaboration better.That's why our new integration with @popsql, a collaborative SQL editor, is game-changing! This joint solution makes it easier to dynamically query, analyze & understand data sources.",
+    "url": "https://x.com/databricks/status/1515848101717716996",
+    "pass": 3
+   },
+   {
+    "quote": "Reynold Xin (@rxin) / X Excited about the new PopSQL integration with Databricks SQL! Some of our customers really like PopSQL and with this native support it is now super trivial to setup everything up. Look forward to more collaboration.",
+    "url": "https://x.com/rxin",
+    "pass": 3
+   },
+   {
+    "quote": "Chris Homer (@chrishomer) / X @popsql great tool. Instantly loving it. Small feedback on queries organizing. If I have a query in a folder, then share it, it should preserve the folder structure. If not, then it should at least return to the original private folder upon unsharing.",
+    "url": "https://x.com/chrishomer",
+    "pass": 3
+   },
+   {
+    "quote": "PopSQL on X: \"1/ We now have a GitHub integration. When you ... Aug 24, 2020 · 1/ We now have a GitHub integration. When you make changes in PopSQL, they get pushed to GitHub, and vice versa. Great for making bulk changes in your git repo and having them reflect in PopSQL.",
+    "url": "https://x.com/popsql/status/1297964084860608515",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "PopSQL - LinkedIn PopSQL is the SQL editor for team collaboration. Work better together on data with centralized SQL queries, real-time collaboration, and interactive visuals.",
+    "url": "https://www.linkedin.com/company/popsql",
+    "pass": 3
+   },
+   {
+    "quote": "PopSQL - LinkedIn PopSQL | Try now for free. Write queries, visualize data, and share your results. Share queries by URL, and organize them in folders.",
+    "url": "https://www.linkedin.com/products/popsql",
+    "pass": 3
+   },
+   {
+    "quote": "PopSQL on LinkedIn: PopSQL is now SOC 2 Type II Certified We’re proud to announce that PopSQL is now SOC 2 Type II compliant! 🔒. Learn more about how this industry certification gives you the peace of mind you need…",
+    "url": "https://in.linkedin.com/posts/popsql_popsql-is-now-soc-2-type-ii-certified-activity-6926930253009362946-W4pI",
+    "pass": 3
+   },
+   {
+    "quote": "Godwin John Ehiguese - Financial Management | Portfolio ...Meet Jake Peterson, PopSQL's new Head of Customer ...Eduardo Guimarães - Banco de Dados | DBA | SQL, MySQL ...Popsql Morden Jobs in United States (919 Open Roles) | LinkedIn Financial Management | Portfolio Management | Data Analyst | Oracle Financials | Oracle Fusion | SAP | PopSQL | MS Excel | Python | Content Creator. · Honoured to be p",
+    "url": "https://uk.linkedin.com/in/godjohn",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "PopSQL is a modern, collaborative SQL... - GitHub Education ... Feb 14, 2020 · PopSQL is a modern, collaborative SQL editor for your team — write queries, visualize data, and share your results. Share queries by URL, and organize them in folders. Get a free Premium...",
+    "url": "https://www.facebook.com/GitHubEducation/posts/popsql-is-a-modern-collaborative-sql-editor-for-your-team-write-queries-visualiz/1469150493244897/",
+    "pass": 3
+   },
+   {
+    "quote": "HOW TO DOWNLOAD POPSQL - SQL for beginner - Facebook HOW TO DOWNLOAD POPSQL · March 30, 2019 · Shared with Public HOW TO DOWNLOAD POPSQL Content unavailable This feature is no longer supported Like Comment",
+    "url": "https://www.facebook.com/SQLforbeginner/posts/how-to-download-popsql/658964024568543/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://popsql.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://popsql.com/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://popsql.com/case-studies/factoryfix",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://popsql.com/case-studies/udacity",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://popsql.com/case-studies/branch",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://popsql.com/case-studies/darwin",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://popsql.com/case-studies/jobandtalent",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://popsql.com/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://popsql.com/about",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://popsql.com/static/customer-logos/instacart.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://popsql.com/static/customer-logos/redfin.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://popsql.com/static/customer-logos/clearbit.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://popsql.com/static/customer-logos/factoryfix.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://yukiyoshisato.hatenablog.com/entry/2021/06/01/202641",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bytebase.com/jp/compare/bytebase-vs-popsql/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://theirstack.com/ja/technology/popsql",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/PostgreSQL",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://popsql.dev/demo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://docs.popsql.com/docs/sql-assistant",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://huntscreens.com/ja/products/popsql",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/popsql",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/popsql/8j2kckt64oae47zot",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/279422-38",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://growjo.com/company/PopSQL",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/databricks/status/1515848101717716996",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/rxin",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/chrishomer",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/popsql",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/popsql",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/posts/popsql_popsql-is-now-soc-2-type-ii-certified-activity-6926930253009362946-W4pI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/godjohn",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/GitHubEducation/posts/popsql-is-a-modern-collaborative-sql-editor-for-your-team-write-queries-visualiz/1469150493244897/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SQLforbeginner/posts/how-to-download-popsql/658964024568543/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/popsql/status/1297964084860608515",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Popsql 日本 導入",
+   "results": [
+    "https://yukiyoshisato.hatenablog.com/entry/2021/06/01/202641",
+    "https://www.bytebase.com/jp/compare/bytebase-vs-popsql/",
+    "https://theirstack.com/ja/technology/popsql",
+    "https://popsql.com/download",
+    "https://huntscreens.com/ja/products/popsql",
+    "https://webcatalog.io/ja/apps/popsql",
+    "https://popsql.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Popsql 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/PostgreSQL",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://www.aon.com/japan/company-overview"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Popsql Japan",
+   "results": [
+    "https://popsql.com/download",
+    "https://popsql.dev/demo",
+    "https://docs.popsql.com/docs/sql-assistant",
+    "https://huntscreens.com/ja/products/popsql",
+    "https://unifysql.com/blog/popsql-shutting-down",
+    "https://datapipelinebuilders.com/blog/popsql-shutdown-guide",
+    "https://popsql.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Popsql manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Popsql white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://www.elastic.co/partners/",
+    "https://www.bartendersoftware.com/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Popsql founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/popsql",
+    "https://www.thecompanycheck.com/company/b/popsql/8j2kckt64oae47zot",
+    "https://pitchbook.com/profiles/company/279422-38",
+    "https://growjo.com/company/PopSQL",
+    "https://www.zoominfo.com/c/popsql-inc/470116920",
+    "https://getlatka.com/companies/popsql.com",
+    "https://indexed.vc/companies/popsql"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Popsql",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/aoyama_sys/n/n1a70351ff0b1?hl=en",
+    "https://note.com/powerpoint_jp/n/nef4eb14dc50f",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/closedalpha/n/n88be599390ae",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Popsql",
+   "results": [
+    "https://x.com:2096/popsql",
+    "https://x.com/databricks/status/1515848101717716996",
+    "https://x.com/rxin",
+    "https://x.com/chrishomer",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x/about-grok",
+    "https://x.com/ShirleyTor1ykib/with_replies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Popsql",
+   "results": [
+    "https://www.linkedin.com/company/popsql",
+    "https://www.linkedin.com/products/popsql",
+    "https://in.linkedin.com/posts/popsql_popsql-is-now-soc-2-type-ii-certified-activity-6926930253009362946-W4pI",
+    "https://uk.linkedin.com/in/godjohn",
+    "https://in.linkedin.com/posts/popsql_meet-jake-peterson-popsqls-new-head-activity-6924396707040428032-hILS",
+    "https://www.linkedin.com/jobs/popsql-morden-jobs",
+    "https://br.linkedin.com/in/eduardoguimaraes3"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Popsql",
+   "results": [
+    "https://www.facebook.com/GitHubEducation/posts/popsql-is-a-modern-collaborative-sql-editor-for-your-team-write-queries-visualiz/1469150493244897/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/SQLforbeginner/posts/how-to-download-popsql/658964024568543/",
+    "https://www.facebook.com/YCombinator/posts/popsql-yc-s19-raises-34m-seed-round-for-its-collaborative-sql-editor-httpowlygwj/10157876504634107/",
+    "https://business.facebook.com/latest/home/",
+    "https://www.facebook.com/NAGW.org/posts/popsql-a-modern-collaborative-sql-editor-for-your-teamhttpspopsqlio-nagwgoodies/10155598734016095/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Popsql note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://popsql.com/notebooks",
+    "https://www.thecompanycheck.com/company/b/popsql/8j2kckt64oae47zot",
+    "https://www.cbinsights.com/company/popsql/people",
+    "https://popsql.com/",
+    "https://note.com/paul_stardust/all",
+    "https://note.com/pochin_shachou"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Popsql X 投稿",
+   "results": [
+    "https://x.com:2096/popsql",
+    "https://x.com/popsql/status/1297964084860608515",
+    "https://zhuanlan.zhihu.com/p/1907527664861963327",
+    "https://popsql.com/download",
+    "https://github.com/popsql",
+    "https://popsql.dev/demo",
+    "https://popsql.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部28頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部28頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部28頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部28頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部28頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部28頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部28頁・検索12回）"
+ }
+}

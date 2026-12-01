@@ -1,0 +1,757 @@
+{
+ "name": "辰己屋金属株式会社 大阪本社、東京営業所、京田辺工場、中部営業所、東大阪パイプ工場",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T04:54:06.549214+00:00",
+ "official_url": "http://www.tatsumiya-metal.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "〇本社所在地",
+    "value": "大阪府東大阪市",
+    "url": "https://www.tatsumiya-metal.com/wp-content/uploads/The-10-Billion-Yen-Pledge.pdf",
+    "pass": 2
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "〇事業概要",
+    "value": "非鉄金属卸売業",
+    "url": "https://www.tatsumiya-metal.com/wp-content/uploads/The-10-Billion-Yen-Pledge.pdf",
+    "pass": 2
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "〇常時使用する従業員",
+    "value": "59名",
+    "url": "https://www.tatsumiya-metal.com/wp-content/uploads/The-10-Billion-Yen-Pledge.pdf",
+    "pass": 2
+   }
+  ],
+  "売上高": [
+   {
+    "label": "〇現在の売上高",
+    "value": "45億円",
+    "url": "https://www.tatsumiya-metal.com/wp-content/uploads/The-10-Billion-Yen-Pledge.pdf",
+    "pass": 2
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "多品種小ロットから、極小曲げまで",
+    "url": "https://www.tatsumiya-metal.com/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種小ロットから、極小曲げまで",
+    "url": "https://www.tatsumiya-metal.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "試作や新製品開発で必要な材質・寸法のコイル材が揃わないなど、納期や仕入ソース不足についての調達担当者様の悩みを解決します",
+    "url": "https://www.tatsumiya-metal.com/business/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "※ 数メートル・数センチといった試作対応少量対応可能です",
+    "url": "https://www.tatsumiya-metal.com/business/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "1本からの試作も、量産品も",
+    "url": "https://www.tatsumiya-metal.com/business/pipe/",
+    "pass": 1
+   },
+   {
+    "quote": "1本からの試作対応と",
+    "url": "https://www.tatsumiya-metal.com/business/pipe/",
+    "pass": 1
+   },
+   {
+    "quote": "設備制約や加工コストの問題から、多品種少量のパイプ加工を断られるケースは少なくありません",
+    "url": "https://www.tatsumiya-metal.com/business/pipe/",
+    "pass": 1
+   },
+   {
+    "quote": "辰己屋金属では、東大阪という地の利を活かし、協力会社と連携することで、小ロットからの短納期・高品質対応を実現しています",
+    "url": "https://www.tatsumiya-metal.com/business/pipe/",
+    "pass": 1
+   },
+   {
+    "quote": "試作・小ロット対応（1本〜）／中量〜量産にも柔軟対応",
+    "url": "https://www.tatsumiya-metal.com/business/pipe/",
+    "pass": 1
+   },
+   {
+    "quote": "材料調達から試作までまとめて請け負い、製品開発に大きく寄与しました",
+    "url": "https://www.tatsumiya-metal.com/business/cutting/",
+    "pass": 1
+   },
+   {
+    "quote": "完成品の性能向上を実現するとともに、その基幹部品の試作・量産を一手に引き受け、長年にわたり安定した品質を保ち供給をおこなっています",
+    "url": "https://www.tatsumiya-metal.com/business/cutting/",
+    "pass": 1
+   },
+   {
+    "quote": "最小ロットや試作対応の可否について教えてください",
+    "url": "https://www.tatsumiya-metal.com/business/cutting/",
+    "pass": 1
+   },
+   {
+    "quote": "試作・小ロット（1個から）のご依頼にも柔軟に対応しております",
+    "url": "https://www.tatsumiya-metal.com/business/cutting/",
+    "pass": 1
+   },
+   {
+    "quote": "スリッター加工や小ロット試作など柔軟な対応",
+    "url": "https://www.tatsumiya-metal.com/business/metal/ccac/",
+    "pass": 1
+   },
+   {
+    "quote": "から始まり、オーダーメイドによる精密部品の加工・",
+    "url": "https://www.tatsumiya-metal.com/wp-content/uploads/2026/01/%E3%82%A8%E3%83%A9%E3%83%99%E3%83%AB-%E5%84%AA%E8%89%AF%E4%BC%81%E6%A5%AD2027-%E8%BE%B0%E5%B7%B1%E5%B1%8B%E9%87%91%E5%B1%9E.pdf",
+    "pass": 2
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "試作や新製品開発で必要な材質・寸法のコイル材が揃わないなど、納期や仕入ソース不足についての調達担当者様の悩みを解決します",
+    "url": "https://www.tatsumiya-metal.com/business/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "従来製品と比較して、品質・精度の向上を実現する設計および工法をご提案",
+    "url": "https://www.tatsumiya-metal.com/business/pipe/",
+    "pass": 1
+   },
+   {
+    "quote": "非鉄材料の専門商社としての調達能力と自社工場を活かした生産体制で、製品の安定供給とワンストップ対応を実現",
+    "url": "https://www.tatsumiya-metal.com/business/cutting/",
+    "pass": 1
+   },
+   {
+    "quote": "辰己屋金属が選ばれる理由は製品の品質・コストだけではなく、安定した製品供給と柔軟な対応にあります",
+    "url": "https://www.tatsumiya-metal.com/business/cutting/",
+    "pass": 1
+   },
+   {
+    "quote": "材料調達から試作までまとめて請け負い、製品開発に大きく寄与しました",
+    "url": "https://www.tatsumiya-metal.com/business/cutting/",
+    "pass": 1
+   },
+   {
+    "quote": "新規製品開発や立ち上げ段階のご相談もお任せください",
+    "url": "https://www.tatsumiya-metal.com/business/cutting/",
+    "pass": 1
+   },
+   {
+    "quote": "時には協力企業と打ち合わせをしながら製品を作り上げていくこともあります",
+    "url": "https://www.tatsumiya-metal.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "京田辺工場では住宅設備、建設機械など幅広い業界に向けて製品を出荷していますが、実際に製造現場で旋盤という機械を使ってお客さまの求める製品を作る仕事です",
+    "url": "https://www.tatsumiya-metal.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "また、実際に出来上がった製品が求められている精度をクリアできているのか管理することも、ものづくりの大切な仕事です",
+    "url": "https://www.tatsumiya-metal.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス @ 京田辺 (切削) 工場 タオルストリート ジャーナル",
+    "url": "https://www.tatsumiya-metal.com/wp-content/uploads/WSJ%E7%BF%BB%E8%A8%B3%E7%89%88.pdf?_t=1788305558",
+    "pass": 2
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "試作や新製品開発で必要な材質・寸法のコイル材が揃わないなど、納期や仕入ソース不足についての調達担当者様の悩みを解決します",
+    "url": "https://www.tatsumiya-metal.com/business/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "コイル材に関しては豊富な社内在庫と高精度スリット技術で、あらゆる材質・仕様に対応",
+    "url": "https://www.tatsumiya-metal.com/business/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "マグネシウムを含むアルミ合金で、耐食性と強度のバランスが良く、板金、筐体、車両部品などに使用されます",
+    "url": "https://www.tatsumiya-metal.com/business/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "単なる材料供給にとどまらず、「なぜこの材質か」「どう加工すべきか」「どのように安定供給するか」に応える提案力が辰己屋金属の強みです",
+    "url": "https://www.tatsumiya-metal.com/business/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "銅ブスバー・板・棒・パイプ・線・異型材などあらゆる形状・材質に対応",
+    "url": "https://www.tatsumiya-metal.com/business/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "銅・黄銅・リン青銅・アルミ・チタン・ステンレス・ニッケル合金など、幅広い非鉄金属に対応しています",
+    "url": "https://www.tatsumiya-metal.com/business/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "銅・黄銅・ステンレス・アルミなど、幅広い材質に対応し、曲げ・ロー付け・溶接まで一貫対応",
+    "url": "https://www.tatsumiya-metal.com/business/pipe/",
+    "pass": 1
+   },
+   {
+    "quote": "「加工可否だけでも聞きたい」「材質の選定から相談したい」など、まずはお気軽にご相談ください経験豊富なスタッフが迅速に対応いたします",
+    "url": "https://www.tatsumiya-metal.com/business/pipe/",
+    "pass": 1
+   },
+   {
+    "quote": "加工工場を構え、真鍮・アルミ・鉄をはじめ、ステンレス・銅など難削材含めた幅広い材質の精密切削加工をしています",
+    "url": "https://www.tatsumiya-metal.com/business/cutting/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン（TB340） 銅（C1020 C1100） リン青銅（C5441）",
+    "url": "https://www.tatsumiya-metal.com/business/cutting/",
+    "pass": 1
+   },
+   {
+    "quote": "加工だけでなく、「どの材質を使うべきか」「納期・精度の最適なバランスは何か」といった、調達＋技術相談まで対応可能です",
+    "url": "https://www.tatsumiya-metal.com/business/cutting/",
+    "pass": 1
+   },
+   {
+    "quote": "難削材（SUS304・SUS316L・チタンなど）にも対応可能ですか？",
+    "url": "https://www.tatsumiya-metal.com/business/cutting/",
+    "pass": 1
+   },
+   {
+    "quote": "非鉄金属の専門商社として、銅・黄銅・アルミ・ステンレスなど幅広い材質を在庫・調達しており、",
+    "url": "https://www.tatsumiya-metal.com/business/cutting/",
+    "pass": 1
+   },
+   {
+    "quote": "材質・形状・寸法の確認のうえ、対応可能かを判断させていただきますので、まずはお気軽にご相談ください",
+    "url": "https://www.tatsumiya-metal.com/business/cutting/",
+    "pass": 1
+   },
+   {
+    "quote": "銅の性能 × アルミの軽量性 ― 次世代複合材 CCAC",
+    "url": "https://www.tatsumiya-metal.com/business/metal/ccac/",
+    "pass": 1
+   },
+   {
+    "quote": "「CCAC（Copper Clad Aluminum Composite）」は、アルミニウムを芯材に銅を冶金的に接合した複合材です",
+    "url": "https://www.tatsumiya-metal.com/business/metal/ccac/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "自動車業界に代表される、長期的かつ安定した材料調達のご要望にも、最適な調達スキームをご提案いたします",
+    "url": "https://www.tatsumiya-metal.com/business/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "導電性・熱伝導性が極めて高く、真空装置、高周波部品、半導体分野で使われます",
+    "url": "https://www.tatsumiya-metal.com/business/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器、航空部品、海洋構造物などで利用されています",
+    "url": "https://www.tatsumiya-metal.com/business/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "検査治具・リークテストなど対応可（応相談）",
+    "url": "https://www.tatsumiya-metal.com/business/pipe/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車 都市ガス LPガス 空圧制御 油圧制御 半導体 弱電部品 太陽光発電 など関連部品",
+    "url": "https://www.tatsumiya-metal.com/business/cutting/",
+    "pass": 1
+   },
+   {
+    "quote": "住設、建機、産業機械、電子、医療、自動車など幅広い業界への納入実績を持っており、その中で培った多くのノウハウをもって設計面でのVE提案をおこない、コストダウンに貢献しました",
+    "url": "https://www.tatsumiya-metal.com/business/cutting/",
+    "pass": 1
+   },
+   {
+    "quote": "来る電気自動車時代のものづくりを、",
+    "url": "https://www.tatsumiya-metal.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "来る電気自動車時代のものづくりを、共に進んでいく仲間を求めています！",
+    "url": "https://www.tatsumiya-metal.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "電気自動車普及の波に乗り飛躍、成長しています",
+    "url": "https://www.tatsumiya-metal.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車や生成Alなどの新分野へ積極的に進出し、売上や事業規模を大きく成",
+    "url": "https://www.tatsumiya-metal.com/wp-content/uploads/WSJ%E7%BF%BB%E8%A8%B3%E7%89%88.pdf?_t=1788305558",
+    "pass": 2
+   },
+   {
+    "quote": "術力と信頼を基盤に、自動車業界の変化をいち早く捉え、近年はEV市場への対応を強化したことで、大きな事業成長を実現",
+    "url": "https://www.tatsumiya-metal.com/wp-content/uploads/WSJ%E7%BF%BB%E8%A8%B3%E7%89%88.pdf?_t=1788305558",
+    "pass": 2
+   },
+   {
+    "quote": "私は約10年前に自動車分野の成長性を確信し、お客様との関係構築に積極的に取り組んできました",
+    "url": "https://www.tatsumiya-metal.com/wp-content/uploads/WSJ%E7%BF%BB%E8%A8%B3%E7%89%88.pdf?_t=1788305558",
+    "pass": 2
+   },
+   {
+    "quote": "任してからはいち早くEV (電気自動車)の分野にも",
+    "url": "https://www.tatsumiya-metal.com/wp-content/uploads/2026/01/%E3%82%A8%E3%83%A9%E3%83%99%E3%83%AB-%E5%84%AA%E8%89%AF%E4%BC%81%E6%A5%AD2027-%E8%BE%B0%E5%B7%B1%E5%B1%8B%E9%87%91%E5%B1%9E.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "自動車関連の企業さまとの取引が実現し、ますます",
+    "url": "https://www.tatsumiya-metal.com/wp-content/uploads/2026/01/%E3%82%A8%E3%83%A9%E3%83%99%E3%83%AB-%E5%84%AA%E8%89%AF%E4%BC%81%E6%A5%AD2027-%E8%BE%B0%E5%B7%B1%E5%B1%8B%E9%87%91%E5%B1%9E.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "実現するため、まずは取引先の自動車メーカーが多く",
+    "url": "https://www.tatsumiya-metal.com/wp-content/uploads/2026/01/%E3%82%A8%E3%83%A9%E3%83%99%E3%83%AB-%E5%84%AA%E8%89%AF%E4%BC%81%E6%A5%AD2027-%E8%BE%B0%E5%B7%B1%E5%B1%8B%E9%87%91%E5%B1%9E.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "今後目指す分野は、市場急拡大の自動車関連",
+    "url": "https://www.tatsumiya-metal.com/wp-content/uploads/2026/01/alebel-2024.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "電気自動車の部材となる銅材を中心に販売を強化し、毎年10％複",
+    "url": "https://www.tatsumiya-metal.com/wp-content/uploads/The-10-Billion-Yen-Pledge.pdf",
+    "pass": 2
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "1-10-42 Kawamata, Higashiosaka-shi, Osaka 577-0063, Japan",
+    "url": "https://www.tatsumiya-metal.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "SHIMADA Building 6F, 2-10-1 Iwamotocho, Chiyoda-ku, Tokyo 101-0032, Japan",
+    "url": "https://www.tatsumiya-metal.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Family allowance provided",
+    "url": "https://www.tatsumiya-metal.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "◆Family allowance: 7,000 yen per child",
+    "url": "https://www.tatsumiya-metal.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "・Special leave for family events",
+    "url": "https://www.tatsumiya-metal.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "“Luck is a form of ability,” says Masamichi Okude, President of",
+    "url": "https://www.tatsumiya-metal.com/wp-content/uploads/WSJ%E7%BF%BB%E8%A8%B3%E7%89%88.pdf?_t=1788305558",
+    "pass": 2
+   },
+   {
+    "quote": "of our business. Preparing to succeed the family business, | also studied abroad to develop language skills, a",
+    "url": "https://www.tatsumiya-metal.com/wp-content/uploads/WSJ%E7%BF%BB%E8%A8%B3%E7%89%88.pdf?_t=1788305558",
+    "pass": 2
+   },
+   {
+    "quote": "another company before joining the family business in order",
+    "url": "https://www.tatsumiya-metal.com/wp-content/uploads/WSJ%E7%BF%BB%E8%A8%B3%E7%89%88.pdf?_t=1788305558",
+    "pass": 2
+   },
+   {
+    "quote": "family-oriented culture built on trust.",
+    "url": "https://www.tatsumiya-metal.com/wp-content/uploads/WSJ%E7%BF%BB%E8%A8%B3%E7%89%88.pdf?_t=1788305558",
+    "pass": 2
+   },
+   {
+    "quote": "In addition, we have enhanced employee benefits, including a student-loan repayment support program, to",
+    "url": "https://www.tatsumiya-metal.com/wp-content/uploads/WSJ%E7%BF%BB%E8%A8%B3%E7%89%88.pdf?_t=1788305558",
+    "pass": 2
+   },
+   {
+    "quote": "Rather than relying on conventional frameworks, we seek to maximize each person's strengths and build an",
+    "url": "https://www.tatsumiya-metal.com/wp-content/uploads/WSJ%E7%BF%BB%E8%A8%B3%E7%89%88.pdf?_t=1788305558",
+    "pass": 2
+   },
+   {
+    "quote": "ral KF BAS. AMEBAL OAS. AMLRA",
+    "url": "https://www.tatsumiya-metal.com/wp-content/uploads/2026/01/%E3%82%A8%E3%83%A9%E3%83%99%E3%83%AB-%E5%84%AA%E8%89%AF%E4%BC%81%E6%A5%AD2027-%E8%BE%B0%E5%B7%B1%E5%B1%8B%E9%87%91%E5%B1%9E.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "RAM 62名",
+    "url": "https://www.tatsumiya-metal.com/wp-content/uploads/2026/01/%E3%82%A8%E3%83%A9%E3%83%99%E3%83%AB-%E5%84%AA%E8%89%AF%E4%BC%81%E6%A5%AD2027-%E8%BE%B0%E5%B7%B1%E5%B1%8B%E9%87%91%E5%B1%9E.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "[Rit RAM) 、京田辺工場、東京営業所、中部営業所",
+    "url": "https://www.tatsumiya-metal.com/wp-content/uploads/2026/01/alebel-2024.pdf",
+    "pass": 2
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.tatsumiya-metal.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tatsumiya-metal.com/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tatsumiya-metal.com/business/metal/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tatsumiya-metal.com/business/pipe/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tatsumiya-metal.com/business/pipe/works/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tatsumiya-metal.com/business/cutting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tatsumiya-metal.com/business/cutting/works/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tatsumiya-metal.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tatsumiya-metal.com/business/metal/ccac/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tatsumiya-metal.com/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tatsumiya-metal.com/business/metal/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tatsumiya-metal.com/business/pipe/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tatsumiya-metal.com/business/cutting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tatsumiya-metal.com/company/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.tatsumiya-metal.com/wp-content/uploads/WSJ%E7%BF%BB%E8%A8%B3%E7%89%88.pdf?_t=1788305558",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tatsumiya-metal.com/wp-content/uploads/2026/01/%E3%82%A8%E3%83%A9%E3%83%99%E3%83%AB-%E5%84%AA%E8%89%AF%E4%BC%81%E6%A5%AD2027-%E8%BE%B0%E5%B7%B1%E5%B1%8B%E9%87%91%E5%B1%9E.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tatsumiya-metal.com/wp-content/uploads/2026/01/alebel-2024.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tatsumiya-metal.com/wp-content/uploads/The-10-Billion-Yen-Pledge.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tatsumiya-metal.com/wp-content/plugins/instagram-feed/img/placeholder.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tatsumiya-metal.com/wp-content/plugins/instagram-feed/img/placeholder.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tatsumiya-metal.com/wp-content/plugins/instagram-feed/img/placeholder.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.reddit.com/r/omegle/comments/1b5ly7a/ometv_really_fcked_up_my_confidence/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.reddit.com/r/NoStupidQuestions/comments/17r0oe9/omegle_just_shut_down_does_anybody_have_any/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.zhihu.com/question/626516288",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.khanacademy.org/v/discriminant-for-types-of-solutions-for-a-quadratic",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.khanacademy.org/math/ncert-class-10/xd6a17b08edbd2443:quadratic-equations-ncert-new/xd6a17b08edbd2443:nature-of-roots/e/finding-roots-and-discriminant",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hi.khanacademy.org/math/up-math-class-10",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://translate.google.com/?hl=vi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://translate.google.us/details",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://translate.google.com.vn/details",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "辰己屋金属 大阪本社、東京営業所、京田辺工場、中部営業所、東大阪パイプ工場 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.reddit.com/r/omegle/comments/1b5ly7a/ometv_really_fcked_up_my_confidence/",
+    "https://www.reddit.com/r/NoStupidQuestions/comments/17r0oe9/omegle_just_shut_down_does_anybody_have_any/",
+    "https://www.zhihu.com/question/626516288",
+    "https://www.zhihu.com/question/370215090",
+    "https://www.smokingmeatforums.com/threads/question-on-tube-size-and-casings.101670/",
+    "https://www.reddit.com/r/ometv/comments/l0hul1/getting_girls_on_ometv/",
+    "https://www.reddit.com/r/omegle/comments/18d2p4n/good_alternative/",
+    "https://www.reddit.com/r/Sextortion/comments/18d0bae/happened_to_me_right_now_filipino_met_on_ometv/",
+    "https://www.reddit.com/r/HyphonixYT/comments/1aou878/ometv_unban/",
+    "https://www.reddit.com/r/hacking/comments/cu9xpp/getting_around_tricky_bans/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "辰己屋金属 大阪本社、東京営業所、京田辺工場、中部営業所、東大阪パイプ工場 会社概要 事業内容",
+   "results": [
+    "https://www.khanacademy.org/v/discriminant-for-types-of-solutions-for-a-quadratic",
+    "https://www.khanacademy.org/math/ncert-class-10/xd6a17b08edbd2443:quadratic-equations-ncert-new/xd6a17b08edbd2443:nature-of-roots/e/finding-roots-and-discriminant",
+    "https://hi.khanacademy.org/math/up-math-class-10",
+    "https://en.khanacademy.org/math/algebra-home/alg-quadratics",
+    "https://fr.khanacademy.org/math/be-4eme-secondaire2/x213a6fc6f6c9e122:l-equation-du-second-degre/x213a6fc6f6c9e122:resoudre-en-utilisant-le-discriminant/a/discriminant-review",
+    "https://tr.khanacademy.org/math/algebra/quadratics/solving-quadratics-using-the-quadratic-formula/a/discriminant-review",
+    "https://hi.khanacademy.org/math/ncert-class-10",
+    "https://fr.khanacademy.org/math/algebra-home/alg-quadratics/a/discriminant-review",
+    "https://en.khanacademy.org/math/algebra-1-tx",
+    "https://es.khanacademy.org/math/algebra/x2f8bb11595b61c86:quadratic-functions-equations/x2f8bb11595b61c86:quadratic-formula-a1/a/discriminant-review"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "辰己屋金属 大阪本社、東京営業所、京田辺工場、中部営業所、東大阪パイプ工場 お問い合わせ メール",
+   "results": [
+    "https://translate.google.com/?hl=vi",
+    "https://translate.google.us/details",
+    "https://translate.google.com.vn/details",
+    "https://translate.google.co.vi/",
+    "https://www.google.com.vn/index.html",
+    "https://translate.google.com/intl/vi/about/",
+    "https://chromewebstore.google.com/detail/google-translate/aapbdbdomjkkjkaonfhkkikfgjllcleb",
+    "https://www.xvideos.com/home/de",
+    "https://www.xvideos.com/tags/officiel",
+    "https://it.xvideos.com/tags/wife"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:note.com 辰己屋金属 大阪本社、東京営業所、京田辺工場、中部営業所、東大阪パイプ工場",
+   "results": [
+    "https://www.dollarbank.com/vendorcreditapp/apply02a.aspx",
+    "https://www.dollarbank.com/employeebanking/checking_savings.aspx",
+    "https://www.dollarbank.com/employeebanking/direct_deposit.aspx?cookieTest=Tested",
+    "https://www.dollarbank.com/travel/index.aspx",
+    "https://open.dollarbank.com/",
+    "https://www.dollarbank.com/suppliers/form.aspx",
+    "https://www.dollarbank.com/Options/index.aspx",
+    "https://www.dollarbank.com/employeebanking/online_banking.aspx",
+    "https://www.dollarbank.com/employeebanking/index.aspx?cookieTest=Tested",
+    "https://www.dollarbank.com/EmployeeBanking/mortgages.aspx"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com 辰己屋金属 大阪本社、東京営業所、京田辺工場、中部営業所、東大阪パイプ工場",
+   "results": [
+    "https://www.cricbuzz.com/cricket-series/8786/india-tour-of-england-2025/matches",
+    "https://www.cricbuzz.com/cricket-series/10532/home",
+    "https://www.cricinfo.com/series/india-in-england-2026-1496488/match-schedule-fixtures-and-results",
+    "https://www.indiatoday.in/live-score/cricket/england-india-live-cricket-scorecard-264918",
+    "https://www.cricinfo.com/series/icc-men-s-t20-world-cup-2025-26-1502138/india-vs-england-2nd-semi-final-1512772/full-scorecard",
+    "https://www.sportskeeda.com/go/england-vs-india",
+    "https://www.youtube.com/watch?v=yzr2rXRGJz8",
+    "https://www.youtube.com/playlist?list=PLs3UKg_YAecMQvoC5cYS5Rf_Owj3oYP2P",
+    "https://www.youtube.com/playlist?list=PLAKPPAHY4SILnXO7SkJ1fpyc9nM4175na",
+    "https://music.youtube.com/playlist?list=PLAKPPAHY4SILnXO7SkJ1fpyc9nM4175na"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com 辰己屋金属 大阪本社、東京営業所、京田辺工場、中部営業所、東大阪パイプ工場",
+   "results": [
+    "https://investors.fedex.com/company-overview/overview-of-company/default.aspx",
+    "https://my.fedex.com/en-us/",
+    "https://www.fedex.com/en-us/home.html",
+    "https://local.fedex.com/en-eg",
+    "https://www.fedex.com/en-gb/support.html",
+    "https://local.fedex.com/en-ph",
+    "https://www.ec.fedex.com/fedexnet/MainFrames.jsp",
+    "https://customcritical.fedex.com/",
+    "https://www.contracting.fedex.com/the-opportunity/",
+    "https://kyc.fedex.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com 辰己屋金属 大阪本社、東京営業所、京田辺工場、中部営業所、東大阪パイプ工場",
+   "results": [
+    "https://en.bab.la/conjugation/",
+    "https://en.bab.la/conjugation/german/",
+    "https://en.bab.la/conjugation/french/escalader",
+    "https://en.bab.la/conjugation/spanish/",
+    "https://en.bab.la/conjugation/italian/",
+    "https://en.bab.la/conjugation/french/",
+    "https://en.bab.la/conjugation/italian/essere",
+    "https://en.bab.la/conjugation/portuguese/",
+    "https://en.bab.la/conjugation/english/write",
+    "https://en.bab.la/conjugation/russian/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "辰己屋金属 大阪本社、東京営業所、京田辺工場、中部営業所、東大阪パイプ工場 note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/Devin_Vassell",
+    "https://www.espn.com/nba/player/stats/_/id/4395630/devin-vassell",
+    "https://www.espn.com/nba/player/_/id/4395630/devin-vassell",
+    "https://www.basketball-reference.com/players/v/vassede01.html",
+    "https://www.sports-reference.com/cbb/players/devin-vassell-1.html",
+    "https://www.nba.com/player/1630170/devin-vassell",
+    "https://www.statmuse.com/nba/ask/devin-vassell-stat",
+    "https://sports.yahoo.com/nba/players/6403/?fr=sycsrp_catchall",
+    "https://www.statmuse.com/nba/ask/devin-vassell-career-stats",
+    "https://www.landofbasketball.com/nba_players_season_stats/2026/devin_vassell_full.htm"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "辰己屋金属 大阪本社、東京営業所、京田辺工場、中部営業所、東大阪パイプ工場 X 投稿",
+   "results": [
+    "https://calculator.com/",
+    "https://www.desmos.com/scientific",
+    "https://www.calculator.net/basic-calculator.html",
+    "https://www.calculator.net/math-calculator.html",
+    "https://www.online-calculator.com/",
+    "https://www.calculator.io/basic-calculator/",
+    "https://www.mathsisfun.com/numbers/calculator.html",
+    "https://www.online-calculator.com/full-screen-calculator/",
+    "https://www.symbolab.com/",
+    "https://www.calculatorsoup.com/calculators/math/basic.php"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式14頁／PDF・画像7件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式14頁／PDF・画像7件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式14頁／PDF・画像7件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式14頁／PDF・画像7件／外部9頁・検索9回）"
+ }
+}

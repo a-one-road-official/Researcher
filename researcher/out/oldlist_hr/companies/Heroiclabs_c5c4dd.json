@@ -1,0 +1,1165 @@
+{
+ "name": "Heroiclabs",
+ "aliases": [],
+ "context": "旧営業リスト｜Gaming Infrastructure / Tools｜未接触",
+ "researched_at": "2026-12-01T05:04:43.418962+00:00",
+ "official_url": "https://heroiclabs.com",
+ "identified_by": "given",
+ "profile": {
+  "料金": [
+   {
+    "label": "data/ modules",
+    "value": "data/ modules",
+    "url": "https://github.com/heroiclabs/nakama",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Choose from our composable product stack",
+    "url": "https://heroiclabs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A Heroic Solution for Every Problem",
+    "url": "https://heroiclabs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We solve the toughest development, scaling and operational challenges for the world’s largest online games. Whether you’re building for mobile, console, PC, or cross platform, we’ve got the product solutions to help you innovate and reduce risk.",
+    "url": "https://heroiclabs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Offer video Ad watches as a way to obtain rewards",
+    "url": "https://heroiclabs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive JSON definition to drive Hiro behaviour",
+    "url": "https://heroiclabs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Live operations to know your players, understand engagement and deliver features and events. Segment players, optimize retention, and grow engagement and revenue.",
+    "url": "https://heroiclabs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Auto-calculate properties based on events",
+    "url": "https://heroiclabs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Create audience, and visualise metrics and retention",
+    "url": "https://heroiclabs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Deploy dedicated Nakama and Satori clusters on a robust and scalable managed and private cloud. A full-stack game cloud to take you from concept to chart topper.",
+    "url": "https://heroiclabs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Set up an organization and invite team members to projects",
+    "url": "https://heroiclabs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Verified Partners are third-party tools, plug-ins, and services that meet our highest standards for quality and compatibility and integrate seamlessly with our products.",
+    "url": "https://heroiclabs.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "With their team of experienced LiveOps, backend, and data analytics engineers, they will source or develop the right platforms, eliminate project delays, and ensure smooth operations even in the highest CCU games.",
+    "url": "https://heroiclabs.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Edgegap optimizes multiplayer gaming with real-time, edge-based server orchestration, dynamically deploying game servers closer to players. This reduces latency, improves match stability, and ensures a seamless gaming experience while optimizing infrastructure costs for developers.",
+    "url": "https://heroiclabs.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "AWS for Games provides scalable cloud infrastructure for game development, including multiplayer server hosting, real-time analytics, and backend services. Heroic Labs’ Nakama runs on AWS, ensuring reliability, global reach, and seamless scalability for game studios.",
+    "url": "https://heroiclabs.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Google Cloud for Games provides scalable infrastructure, real-time analytics, and multiplayer server hosting to support game development and live operations. Heroic Labs’ Nakama leverages Google Cloud to deliver reliable, globally scalable backend services for game studios.",
+    "url": "https://heroiclabs.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Databricks is a unified data and AI platform that simplifies data engineering, analytics, and machine learning. Built on Apache Spark, it enables organizations to process, analyze, and derive insights from large-scale data efficiently.",
+    "url": "https://heroiclabs.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Verified Partners are third-party tools, plug-ins, and services that meet our highest standards for quality and compatibility and integrate seamlessly with our products.",
+    "url": "https://heroiclabs.com/partners/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "With their team of experienced LiveOps, backend, and data analytics engineers, they will source or develop the right platforms, eliminate project delays, and ensure smooth operations even in the highest CCU games.",
+    "url": "https://heroiclabs.com/partners/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "Edgegap optimizes multiplayer gaming with real-time, edge-based server orchestration, dynamically deploying game servers closer to players. This reduces latency, improves match stability, and ensures a seamless gaming experience while optimizing infrastructure costs for developers.",
+    "url": "https://heroiclabs.com/partners/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "AWS for Games provides scalable cloud infrastructure for game development, including multiplayer server hosting, real-time analytics, and backend services. Heroic Labs’ Nakama runs on AWS, ensuring reliability, global reach, and seamless scalability for game studios.",
+    "url": "https://heroiclabs.com/partners/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "Google Cloud for Games provides scalable infrastructure, real-time analytics, and multiplayer server hosting to support game development and live operations. Heroic Labs’ Nakama leverages Google Cloud to deliver reliable, globally scalable backend services for game studios.",
+    "url": "https://heroiclabs.com/partners/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "Databricks is a unified data and AI platform that simplifies data engineering, analytics, and machine learning. Built on Apache Spark, it enables organizations to process, analyze, and derive insights from large-scale data efficiently.",
+    "url": "https://heroiclabs.com/partners/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "Heroic Cloud pricing and support - Heroic Labs",
+    "url": "https://heroiclabs.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Nakama on Heroic Cloud Pricing",
+    "url": "https://heroiclabs.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Nakama on Heroic Cloud Pricing:",
+    "url": "https://heroiclabs.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven at 2M+ concurrent users",
+    "url": "https://heroiclabs.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "compliant infrastructure and services to ensure the security, availability, processing integrity, confidentiality, and privacy of customer data.",
+    "url": "https://heroiclabs.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Satori on Heroic Cloud Pricing",
+    "url": "https://heroiclabs.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Event-based ingestion pricing",
+    "url": "https://heroiclabs.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Satori on Heroic Cloud Pricing:",
+    "url": "https://heroiclabs.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "(Contact us for bespoke pricing)",
+    "url": "https://heroiclabs.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Our support packages are offered to studios, enabling Heroic Labs’ engineers to help your game teams with integration, onboarding, and development knowledge across all of your game projects.",
+    "url": "https://heroiclabs.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "For teams launching and maintaining production workloads",
+    "url": "https://heroiclabs.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Private Slack channel",
+    "url": "https://heroiclabs.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Short-term (remote or on-site) engineering engagement that covers best practices using Nakama, Satori or Hiro, and how best to tailor the solutions to fit your games.",
+    "url": "https://heroiclabs.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "We offer remote and on-site options engineering and events training and architectural review. Certification is available depending on the training completed.",
+    "url": "https://heroiclabs.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Heroic Labs has achieved SOC 2 Type II compliance certification, providing independent validation that our security controls meet enterprise standards. This certification demonstrates our commitment to the security, availability, processing integrity, confidentiality, and privacy of your player data.",
+    "url": "https://heroiclabs.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "We will deploy, operationalize, and maintain a managed cloud on your Private Cloud (GCP, AWS, etc). Our team will deploy Kubernetes, our proprietary automation tools, and a chatbot for ease of deployment. We’ll also handle all metrics, logs, monitors, health-checks, etc on your machines.",
+    "url": "https://heroiclabs.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Heroic Labs engineers will be your dedicated operations team for your infrastructure and handle all on-call responses needed in the event of server/cluster issues. Private Cloud includes all server licenses needed to run your games at scale as well as our Studio Premium support package.",
+    "url": "https://heroiclabs.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Over 10 million players have downloaded Pixel Flow, one of the fastest-scaling mobile games in recent memory—and Heroic Labs is proud to power the backend that keeps them running.",
+    "url": "https://heroiclabs.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "In Gray Zone Warfare, realism meets tactics in an open-world MMOFPS where every move matters. Deploy with a Private Military Company, survive intense PvEvP or PvE encounters against players and AI, unravel the secrets of Lamang Island, and thrive through hard-earned progression.",
+    "url": "https://heroiclabs.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Heroic stood out for its comprehensive features and flexible business model—letting us start with open-source Nakama while scaling with paid add-ons like Hiro. The best of both worlds for growth and cost control.",
+    "url": "https://heroiclabs.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Invincibles Studio, creators of the Soccer Manager series with over 75 million downloads, adopted Heroic Labs’ Nakama for its flexibility. Starting with the open-source version and scaling with paid features like Hiro, they streamlined development, enhanced player experience, and ensured cost-effective growth as their game continues to evolve.",
+    "url": "https://heroiclabs.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "First-person shooter video game part of the larger Starship Troopers franchise",
+    "url": "https://heroiclabs.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "A fun multiplayer idle game where you focus training time on running, flying, or climbing and develop the best strategy before the race.",
+    "url": "https://heroiclabs.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "An immersive tactical FPS with a focus on realism. Join a Private Military Company and navigate a vast open-world setting alone or in a squad.",
+    "url": "https://heroiclabs.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Place bets and win fantastic prizes in the most complete Scopa game available on mobile.",
+    "url": "https://heroiclabs.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "GOALS is a football game like no other. Create your perfect team and improve their stats as you play your way to the top.",
+    "url": "https://heroiclabs.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "A fun and engaging match-3 game where you match fruits to progress through levels and unlock new content.",
+    "url": "https://heroiclabs.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Migrating terabytes of player data for a live game across cloud providers",
+    "url": "https://heroiclabs.com/categories/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "How to Show Up for a Studio: Gray Zone Warfare and the Supporter Preview",
+    "url": "https://heroiclabs.com/categories/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Animal Company: From Prototype to VR Breakout with Half-a-Million Daily Players",
+    "url": "https://heroiclabs.com/categories/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Heroic Labs are a proud",
+    "url": "https://heroiclabs.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Heroic Labs are a proud",
+    "url": "https://heroiclabs.com/about/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "When Artur Grigorjan joined in 2024, he quickly realized the company wasn’t ready to deliver hybrid-casual titles. The team had deep expertise in hypercasual games, but the shift to more complex, longer-lasting titles required different architectural approaches.",
+    "url": "https://heroiclabs.com/blog/kwalee-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "\"They initially brought me on to help optimize game economy for hybrid-casual titles. But when I came in, I realized we needed to first understand how we're set up in terms of technology, product strategy, and operations.\" - Artur Grigorjan",
+    "url": "https://heroiclabs.com/blog/kwalee-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Working with Heroic Labs exposed Kwalee to full-stack development principles. As teams implemented Nakama and Hiro, they learned to build client and server logic in parallel, thinking strategically about system architecture rather than just solving immediate problems. While mastering these new skills required upfront effort, it dramatically accelerated their timeline.",
+    "url": "https://heroiclabs.com/blog/kwalee-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "For a studio pivoting to hybrid-casual, this efficiency represents the difference between catching market opportunities and watching them pass by.",
+    "url": "https://heroiclabs.com/blog/kwalee-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "\"The way we look at Nakama (together with Hiro) is as a modular backend framework. You combine common systems into feature systems, then customize per game. A daily bonus in one game might be seven days with basic rewards; in another, it's 30 days with progression and accumulation. Same system, completely different implementations.\" - Artur Grigorjan",
+    "url": "https://heroiclabs.com/blog/kwalee-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "This shift was transformational. Teams moved away from quick, temporary fixes and began asking whether problems should even exist if the architecture was designed properly. They learned to think about reusability, to separate execution from data, to understand where server authority ends and client authority begins.",
+    "url": "https://heroiclabs.com/blog/kwalee-case-study/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Live operations to know your players, understand engagement and deliver features and events. Segment players, optimize retention, and grow engagement and revenue.",
+    "url": "https://heroiclabs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Be part of the Heroic Labs partners. - Heroic Labs",
+    "url": "https://heroiclabs.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Be part of the Heroic Labs partners. - Heroic Labs",
+    "url": "https://heroiclabs.com/partners/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "Team17's tactical first-person multiplayer looter shooter set in a sci-fi universe - play solo or part of a squad.",
+    "url": "https://heroiclabs.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "First-person shooter video game part of the larger Starship Troopers franchise",
+    "url": "https://heroiclabs.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "A tactical first-person multiplayer looter shooter set in a sci-fi universe - play solo or part of a squad.",
+    "url": "https://heroiclabs.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "That is why we've pledged to contribute 1.5% of all our Stripe revenue to remove CO",
+    "url": "https://heroiclabs.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "That is why we've pledged to contribute 1.5% of all our Stripe revenue to remove CO",
+    "url": "https://heroiclabs.com/about/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "Kwalee has been part of the mobile gaming landscape for two decades. Known for hits like",
+    "url": "https://heroiclabs.com/blog/kwalee-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Control every last part of your game universe",
+    "url": "https://heroiclabs.com/nakama/",
+    "pass": 1
+   },
+   {
+    "quote": "Supporting our customers bring in over $5 billion in annual games revenue.",
+    "url": "https://heroiclabs.com/nakama/",
+    "pass": 1
+   },
+   {
+    "quote": "We bundle Nakama Enterprise licenses as part of your project deployment on our cloud platform.",
+    "url": "https://heroiclabs.com/heroic-cloud/",
+    "pass": 1
+   },
+   {
+    "quote": "Set up multi-phase experiments that carry tailored data for players in audiences.",
+    "url": "https://heroiclabs.com/satori/",
+    "pass": 1
+   },
+   {
+    "quote": "Speak to our team about how LiveOps can bring more players to your game, improve engagement, and grow revenue.",
+    "url": "https://heroiclabs.com/satori/",
+    "pass": 1
+   },
+   {
+    "quote": "Founded in 1997, Triumph Studios is a Dutch game studio with approximately 40 employees. They are the creator of the Age of Wonders and Overlord series. In 2017, Triumph was acquired by Paradox Interactive, a Swedish game developer and publisher.",
+    "url": "https://heroiclabs.com/blog/triumph-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Next, the team tried zeus, but along with experiencing “barriers due to the lack of customization”, the company started deprecating services (following their being acquired by Improbable) and were not a viable long-term option.",
+    "url": "https://heroiclabs.com/blog/marauders-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Wooster Games, a subsidiary of Spatial, turned speed, timing, and community-first design into a standout success in VR's latest growth wave. With Heroic Labs powering their backend, they've scaled social-first multiplayer gameplay to half-a-million daily active users while delivering weekly updates.",
+    "url": "https://heroiclabs.com/blog/spatial-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Animal Company, developed by Wooster Games, a subsidiary of",
+    "url": "https://heroiclabs.com/blog/spatial-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Part of it was the built-in features every multiplayer game needs:",
+    "url": "https://heroiclabs.com/blog/well-played-games-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": ", things they’d have otherwise had to build and maintain themselves. Part of it was that their existing card game logic, the technology they’d carried across every title, translated neatly into Nakama’s architecture. And part of it was how fast the team moved once they started; the server runtime was easy to learn and clicked with their engineers immediately.",
+    "url": "https://heroiclabs.com/blog/well-played-games-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": ". Players who bought the game’s Supporter Edition were given a full week of early access to Spearhead before it opened to everyone else, with one crucial difference from any preview they’d run before: progress made during that week would carry over to the live game at launch.",
+    "url": "https://heroiclabs.com/blog/madfinger-spearhead-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Configurable dashboards for key and custom metrics (ARPDAU, revenue etc)",
+    "url": "https://heroiclabs.com/docs/satori/concepts/introduction/",
+    "pass": 1
+   },
+   {
+    "quote": "Adapt an experience to a player’s own timing. Use a Delay node to wait for a player for a fixed duration counted from their own arrival, or until the next slot in a recurring schedule, in the player’s own timezone. Use Live Events to run a special offer that starts the moment a player arrives at the step and runs for two days from there.",
+    "url": "https://heroiclabs.com/docs/satori/concepts/introduction/",
+    "pass": 1
+   },
+   {
+    "quote": "power remote configuration in Satori. You define the schema for each flag: the fields and types that represent a meaningful unit of your game world. A flag can carry a complete reward configuration, a set of difficulty parameters, or a shop layout. Experiments and live events then serve variants of that schema to targeted player segments.",
+    "url": "https://heroiclabs.com/docs/satori/concepts/introduction/",
+    "pass": 1
+   },
+   {
+    "quote": "All dependencies required for a build are vendored as part of the Go project. We recommend a modern release of the Go toolchain and do not store the codebase in the old GOPATH.",
+    "url": "https://github.com/heroiclabs/nakama",
+    "pass": 3
+   },
+   {
+    "quote": "The codebase uses Protocol Buffers, GRPC, GRPC-Gateway, buf, and the OpenAPI spec as part of the project. These dependencies are generated as sources and committed to the repository to simplify builds for contributors.",
+    "url": "https://github.com/heroiclabs/nakama",
+    "pass": 3
+   },
+   {
+    "quote": "Heroic Labs Revenue 2024: $6M Est.",
+    "url": "https://getlatka.com/companies/heroiclabs.com",
+    "pass": 3
+   },
+   {
+    "quote": "Heroic Labs has not published its revenue. GetLatka estimates it at about $6M a year (June 2024).",
+    "url": "https://getlatka.com/companies/heroiclabs.com",
+    "pass": 3
+   },
+   {
+    "quote": "Heroic Labs CEO, founders & employees",
+    "url": "https://getlatka.com/companies/heroiclabs.com",
+    "pass": 3
+   },
+   {
+    "quote": "Mo Firouz founded Heroic Labs in 2014 and runs it as CEO. Heroic Labs had 18 employees (December 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/heroiclabs.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is Heroic Labs' revenue?",
+    "url": "https://getlatka.com/companies/heroiclabs.com",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Heroic Labs' revenue at about",
+    "url": "https://getlatka.com/companies/heroiclabs.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Heroic Labs have?",
+    "url": "https://getlatka.com/companies/heroiclabs.com",
+    "pass": 3
+   },
+   {
+    "quote": "employees in December 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/heroiclabs.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/heroiclabs.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/heroiclabs.com",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Code Wizards Group are leading gametech experts, the perfect development partner for studios looking to build or run live service games. Trusted by world's largest tech partners and the studios behind many of your favourite games. Leave it to the Wizards.",
+    "url": "https://heroiclabs.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Code Wizards Group are leading gametech experts, the perfect development partner for studios looking to build or run live service games. Trusted by world's largest tech partners and the studios behind many of your favourite games. Leave it to the Wizards.",
+    "url": "https://heroiclabs.com/partners/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "Used by over 1 million game developers, studios and publishers.",
+    "url": "https://heroiclabs.com/nakama/",
+    "pass": 1
+   },
+   {
+    "quote": "“Seeing that Nakama was used and trusted by large studios and publishers, such as Paradox, was encouraging and gave us confidence in our decision.” - Thorsten Suckow, Head of Games and Mobile at USM",
+    "url": "https://heroiclabs.com/blog/catan-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Throughout the migration process, the USM and SuperNimbus teams worked closely with Heroic Labs engineers, who provided assistance and guidance on the migration process, helping with optimizing performance issues caused by the GameSparks shim and guiding the team on best practices for using Nakama as they to migrated their codebase to using native Nakama APIs.",
+    "url": "https://heroiclabs.com/blog/catan-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Build scalable games and apps with a production ready server used by ambitious game studios and app developers",
+    "url": "https://github.com/heroiclabs/nakama",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Need more? Contact us for options.",
+    "url": "https://heroiclabs.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "(Contact us for bespoke pricing)",
+    "url": "https://heroiclabs.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Dedicated email support",
+    "url": "https://heroiclabs.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Built-in support for Push Notifications and emails",
+    "url": "https://heroiclabs.com/satori/",
+    "pass": 1
+   },
+   {
+    "quote": "Send email and push notifications directly from Satori.",
+    "url": "https://heroiclabs.com/satori/",
+    "pass": 1
+   },
+   {
+    "quote": "Deliver through the in-game inbox, push notifications, or email",
+    "url": "https://heroiclabs.com/docs/satori/concepts/introduction/",
+    "pass": 1
+   },
+   {
+    "quote": "deliver messages outside the game through Firebase Cloud Messaging (FCM), Apple Push Notification Service (APNS), and Facebook App-to-User for push notifications, OneSignal for push notifications and email, and webhooks for any other system.",
+    "url": "https://heroiclabs.com/docs/satori/concepts/introduction/",
+    "pass": 1
+   },
+   {
+    "quote": "- Register/login new users via social networks, email, or device ID.",
+    "url": "https://github.com/heroiclabs/nakama",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Nakama is Japanese for ‘friend’. So, not only are friendships integral to how Nakama works, but they’re also quick to implement.",
+    "url": "https://heroiclabs.com/nakama/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Heroic Labs: Heroic Game Stack and Cloud Platform — Heroic Labs: Heroic Game Stack and Cloud Platform Heroic Labs https://heroiclabs.com",
+    "url": "https://heroiclabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "GitHub - heroiclabs /nakama: Scalable open-source game ... — GitHub - heroiclabs /nakama: Scalable open-source game ... GitHub https://github.com > nakama",
+    "url": "https://github.com/heroiclabs/nakama",
+    "pass": 3
+   },
+   {
+    "quote": "Nakama: The leading open source game backend for studios ... — Nakama: The leading open source game backend for studios ... Heroic Labs https://heroiclabs.com > nakama",
+    "url": "https://heroiclabs.com/nakama/",
+    "pass": 3
+   },
+   {
+    "quote": "Heroic Labs - GitHub — Heroic Labs - GitHub GitHub https://github.com > heroiclabs",
+    "url": "https://github.com/heroiclabs",
+    "pass": 3
+   },
+   {
+    "quote": "Heroic Labs - LinkedIn — Heroic Labs - LinkedIn LinkedIn https://uk.linkedin.com > heroiclabs",
+    "url": "https://uk.linkedin.com/company/heroiclabs",
+    "pass": 3
+   },
+   {
+    "quote": "heroiclabs /nakama - Docker Image — heroiclabs /nakama - Docker Image Docker Hub https://hub.docker.com > nakama",
+    "url": "https://hub.docker.com/r/heroiclabs/nakama",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - Heroic Labs — Case Studies - Heroic Labs Heroic Labs https://heroiclabs.com > case-studies",
+    "url": "https://heroiclabs.com/categories/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Introduction - Heroic Labs Documentation — Introduction - Heroic Labs Documentation Heroic Labs https://heroiclabs.com > ... > Concepts",
+    "url": "https://heroiclabs.com/docs/heroic-cloud/concepts/introduction/",
+    "pass": 3
+   },
+   {
+    "quote": "A Heroic Ten Years: Special letter from our CEO — A Heroic Ten Years: Special letter from our CEO Heroic Labs https://heroiclabs.com > blog > 10-ye...",
+    "url": "https://heroiclabs.com/blog/10-year-anniversary/",
+    "pass": 3
+   },
+   {
+    "quote": "Heroic Labs - Crunchbase Company Profile & Funding — Heroic Labs - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > heroic...",
+    "url": "https://www.crunchbase.com/organization/heroic-labs",
+    "pass": 3
+   },
+   {
+    "quote": "Heroic Labs Revenue 2024: $6M Est. — Heroic Labs Revenue 2024: $6M Est. GetLatka https://getlatka.com > heroiclabs",
+    "url": "https://getlatka.com/companies/heroiclabs.com",
+    "pass": 3
+   },
+   {
+    "quote": "Heroic Labs - 2026 Company Profile & Team - Tracxn — Heroic Labs - 2026 Company Profile & Team - Tracxn Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/heroic-labs/__PZW4md6MA_Xs324zFoAbCbisBZIzJR1wynrUbn1-O3I",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "HeroicLabs (@heroiclabs) / Posts / X HeroicLabs. heroiclabs. Joined: Jul 7, 2011. 0 Posts. 0 Following. 2 Followers. Posts. Explore Trending Stories Go to Home Search X News",
+    "url": "https://x.com/heroiclabs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Heroic Labs - LinkedIn Heroic Labs - LinkedIn LinkedIn https://uk.linkedin.com > heroiclabs",
+    "url": "https://uk.linkedin.com/company/heroiclabs",
+    "pass": 3
+   },
+   {
+    "quote": "Mo F. - Heroic Labs - LinkedIn Mo F. - Heroic Labs - LinkedIn LinkedIn https://uk.linkedin.com > mofirouz",
+    "url": "https://uk.linkedin.com/in/mofirouz",
+    "pass": 3
+   },
+   {
+    "quote": "Alim Jaffer - VP Product @ Heroic Labs | GameTech - LinkedIn Alim Jaffer - VP Product @ Heroic Labs | GameTech - LinkedIn LinkedIn https://ca.linkedin.com > alimjaffer",
+    "url": "https://ca.linkedin.com/in/alimjaffer",
+    "pass": 3
+   },
+   {
+    "quote": "Andrei Mihu - Heroic Labs - LinkedIn Andrei Mihu - Heroic Labs - LinkedIn LinkedIn https://uk.linkedin.com > andreimihu",
+    "url": "https://uk.linkedin.com/in/andreimihu",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://heroiclabs.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://heroiclabs.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://heroiclabs.com/partners/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://heroiclabs.com/pricing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://heroiclabs.com/customers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://heroiclabs.com/categories/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://heroiclabs.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://heroiclabs.com/about/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://heroiclabs.com/blog/kwalee-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://heroiclabs.com/blog/whatwapp-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://heroiclabs.com/nakama/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://heroiclabs.com/heroic-cloud/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://heroiclabs.com/satori/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://heroiclabs.com/blog/catan-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://heroiclabs.com/blog/triumph-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://heroiclabs.com/blog/marauders-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://heroiclabs.com/blog/spatial-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://heroiclabs.com/blog/well-played-games-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://heroiclabs.com/blog/madfinger-spearhead-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://heroiclabs.com/docs/satori/concepts/introduction/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://heroiclabs.com/images/pages/partners/code-wizards-group_hu10232153019096281476.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://heroiclabs.com/images/pages/partners/edgegap_hu9597136212469001155.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://heroiclabs.com/images/pages/partners/databricks_hu1650398897498510901.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://heroiclabs.com/images/pages/partners/edgegap_hu9597136212469001155.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://github.com/heroiclabs/nakama",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://github.com/heroiclabs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cgl.inc/partners",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/search/oubos_101",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.links.co.jp/2016/07/post-236/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.infinicloud.com/agencypartner.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://uk.linkedin.com/company/heroiclabs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://github.com/heroiclabs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961NhNQGmcT-LCC2Q36LLHZ6JwW8GO-GJyoj-YUg4nkY10VVih4J",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.protolabs.com/en-gb/case-study-library/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hostkey.com/about-us/reseller-program/white-label-reseller-hosting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/heroic-labs",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/heroiclabs.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/heroic-labs/__PZW4md6MA_Xs324zFoAbCbisBZIzJR1wynrUbn1-O3I",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/heroiclabs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/heroiclabs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/mofirouz",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/in/alimjaffer",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/andreimihu",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Heroiclabs 日本 導入",
+   "results": [
+    "https://heroiclabs.com/",
+    "https://github.com/heroiclabs/nakama",
+    "https://heroiclabs.com/nakama/",
+    "https://github.com/heroiclabs",
+    "https://portal.brexa-tech.jp/node/855",
+    "https://aws.amazon.com/jp/gametech/customers/",
+    "https://heroiclabs.com/docs/nakama/getting-started/release-notes/",
+    "https://code41.com/ja/projects/x41/home",
+    "https://note.com/sskr2022/n/nf25d6fe52265",
+    "https://gaming-st.com/trouble-settings/heroic-launcher-3-beta-steam-itchio-setup/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Heroiclabs 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://cgl.inc/partners",
+    "https://dairitenboshu.com/search/oubos_101",
+    "https://www.links.co.jp/2016/07/post-236/",
+    "https://partner.infinicloud.com/agencypartner.html",
+    "https://metacul-frontier.com/?p=13276",
+    "https://tigereye.ai/partners/",
+    "https://www.resonitemagazine.com/8913/",
+    "https://bakuraku.jp/partner/",
+    "https://eventory.cc/profile/company/1000",
+    "https://www.digitalorigin.tw/global/ja/taiwan-distributor/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 22
+  },
+  {
+   "query": "Heroiclabs Japan",
+   "results": [
+    "https://heroiclabs.com/",
+    "https://uk.linkedin.com/company/heroiclabs",
+    "https://github.com/heroiclabs",
+    "https://heroiclabs.com/nakama/",
+    "https://hub.docker.com/r/heroiclabs/nakama",
+    "https://pkg.go.dev/github.com/heroiclabs/nakama-common/runtime",
+    "https://provendeals.getproven.com/vendor/heroic-labs",
+    "https://heroiclabs.com/docs/heroic-cloud/concepts/introduction/",
+    "https://github.com/heroiclabs/nakama",
+    "https://heroiclabs.com/blog/10-year-anniversary/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Heroiclabs manufacturing customer case study",
+   "results": [
+    "https://heroiclabs.com/categories/case-studies/",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961NhNQGmcT-LCC2Q36LLHZ6JwW8GO-GJyoj-YUg4nkY10VVih4J",
+    "https://www.protolabs.com/en-gb/case-study-library/",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.hpe.com/us/en/customer-case-studies.html",
+    "https://markforged.com/resources/case-studies",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://heroiclabs.com/",
+    "https://github.com/heroiclabs/sample-projects",
+    "https://heroiclabs.com/categories/case-study/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Heroiclabs white label OR reseller OR partner program",
+   "results": [
+    "https://heroiclabs.com/docs/heroic-cloud/concepts/introduction/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://hostkey.com/about-us/reseller-program/white-label-reseller-hosting/",
+    "https://webinone.com/reseller-program",
+    "https://www.agencyplatform.com/seo-reseller-program/",
+    "https://www.megameeting.com/news/use-cases-white-label-reseller-programs",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://journeybee.io/resources/top-100-reseller-programs",
+    "https://www.goodbarber.com/reseller/",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Heroiclabs founded funding employees revenue",
+   "results": [
+    "https://heroiclabs.com/blog/10-year-anniversary/",
+    "https://www.crunchbase.com/organization/heroic-labs",
+    "https://getlatka.com/companies/heroiclabs.com",
+    "https://tracxn.com/d/companies/heroic-labs/__PZW4md6MA_Xs324zFoAbCbisBZIzJR1wynrUbn1-O3I",
+    "https://uk.linkedin.com/company/heroiclabs",
+    "https://lisher.net/blog/posts/heroic-labs-10-years/",
+    "https://www.ycombinator.com/companies/heroic-labs",
+    "https://heroiclabs.com/",
+    "https://mobidictum.com/heroic-labs-mo-firouz-interview/",
+    "https://pitchbook.com/profiles/company/155949-76"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com Heroiclabs",
+   "results": [
+    "https://note.com/sskr2022/n/nf25d6fe52265",
+    "https://note.com/sskr2022/n/nf25d6fe52265?hl=ko",
+    "https://note.com/unity_note/n/n9a005d919ff6",
+    "https://note.com/lumidina/n/n793893ee6b7a",
+    "https://note.com/team_irony/n/n70045e6d10f7",
+    "https://note.com/team_irony/n/n70045e6d10f7?hl=ko",
+    "https://note.com/lyco_pene/n/n94c4611f5a70",
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:x.com Heroiclabs",
+   "results": [
+    "https://x.com/MADFINGERGames",
+    "https://x.com/BeyondTheBoxCN/status/2126262257667420407",
+    "https://x.com/BeyondTheBoxCN/status/2126262257667420407/video/1",
+    "https://x.com/heroiclabs",
+    "https://x.com:8443/heroicdev",
+    "https://x.com/andrei_here",
+    "https://x.com/heroic_fortnite",
+    "https://x.com/heroicgg",
+    "https://x.com/heroicdev/status/1431271079511744518",
+    "https://x.com/heroic_addons"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com Heroiclabs",
+   "results": [
+    "https://uk.linkedin.com/company/heroiclabs",
+    "https://uk.linkedin.com/in/mofirouz",
+    "https://ca.linkedin.com/in/alimjaffer",
+    "https://uk.linkedin.com/in/andreimihu",
+    "https://uk.linkedin.com/in/garomolozian",
+    "https://www.linkedin.com/pulse/why-we-recommend-nakama-mobile-game-backends-codewizardsgroup-ssnbe",
+    "https://pt.linkedin.com/in/espositosimon",
+    "https://www.linkedin.com/posts/heroiclabs_understanding-piggy-bank-mechanics-in-mobile-activity-7196110033678385153-xIO_",
+    "https://www.linkedin.com/posts/heroiclabs_we-sponsoredbrackeys-game-jam-2026-and-activity-7434387067348021248-jjOX",
+    "https://az.linkedin.com/company/heroic-labs?trk=products_details_guest_organization_name"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:facebook.com Heroiclabs",
+   "results": [
+    "https://www.facebook.com/annie666/videos/mention-someone-nakama-%E4%BB%B2%E9%96%93-is-a-japanese-word-meaning-friend-comrade-or-companion/1429135912121518/",
+    "https://www.facebook.com/groups/gaitech/posts/1566143501236526/",
+    "https://www.facebook.com/swaidevapp/posts/nakama%E6%89%93%E9%80%A0%E5%A4%9A%E4%BA%BA%E9%81%8A%E6%88%B2%E5%BE%8C%E7%AB%AF%E7%9A%84%E9%96%8B%E6%BA%90%E7%A5%9E%E5%99%A8%E5%BE%9E%E9%9B%B6%E9%96%8B%E5%A7%8B%E5%BB%BA%E6%A7%8B%E5%8D%B3%E6%99%82%E5%B0%8D%E6%88%B0%E9%85%8D%E5%B0%8D%E8%88%87%E7%A4%BE%E4%BA%A4%E5%8A%9F%E8%83%BDnakama-%E6%98%AF%E7%94%B1-heroic-labs-%E9%96%8B%E7%99%BC%E7%9A%84%E9%96%8B%E6%BA%90%E5%88%86%E6%95%A3%E5%BC%8F%E9%81%8A%E6%88%B2%E4%BC%BA%E6%9C%8D%E5%99%A8%E5%B0%88%E7%82%BA%E7%A4%BE%E4%BA%A4%E8%88%87%E5%8D%B3%E6%99%82%E9%81%8A%E6%88%B2/1264771715681757/",
+    "https://www.facebook.com/LevelEighty/posts/mike-klubnika-the-creator-of-buckshot-roulette-has-become-a-corporate-platinum-s/1469376501865601/",
+    "https://www.facebook.com/groups/godotengine/posts/2894212954048613/",
+    "https://www.facebook.com/edgegap1/",
+    "https://www.facebook.com/groups/132728896890594/posts/3415376541959130/",
+    "https://www.facebook.com/groups/1000038303359383/posts/6760608807302275/",
+    "https://www.facebook.com/heroicnow/",
+    "https://www.facebook.com/heroicgg/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Heroiclabs note 社長",
+   "results": [
+    "https://heroiclabs.com/blog/10-year-anniversary/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://open-keieisha-db.com/executives/kato-sadaaki",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://heroiclabs.com/",
+    "https://heroiclabs.com/about/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Heroiclabs X 投稿",
+   "results": [
+    "https://heroiclabs.com/docs/index.html",
+    "https://github.com/heroiclabs",
+    "https://hub.docker.com/r/heroiclabs/nakama",
+    "https://www.ox.security/ox-radar/go/github-com-heroiclabs-nakama-v3/",
+    "https://pkg.go.dev/github.com/heroiclabs/nakama-common/runtime",
+    "https://heroiclabs.com/blog/cocos2dx/",
+    "https://www.youtube.com/watch?v=w8CZxEZU-zI",
+    "https://onesignal.com/integrations/heroic-labs",
+    "https://edgegap.com/resources/partners/heroic-labs",
+    "https://x.com/heroiclabs"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部22頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部22頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部22頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部22頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部22頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部22頁・検索12回）"
+ }
+}

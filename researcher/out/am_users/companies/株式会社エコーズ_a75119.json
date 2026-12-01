@@ -1,0 +1,1077 @@
+{
+ "name": "株式会社エコーズ",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T05:01:20.957528+00:00",
+ "official_url": "http://www.ecoas8.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "江津 和人",
+    "url": "https://ecoas8.com/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "■ 樹脂/金属加工全般 NC加工などの各種切削製品　射出及び真空成型などの各種成形　製品仕上げ及び追加工 ■ 試作及び量産射出成型金型製作 アルミ　スチール他　金型輸入　販売 ■ 3Dプリンター 光造形(ABS/ABS耐熱/ABS透明 他) SLS粉末造形(PA/PA-GF30 他) MJF粉末造形(PA/PA-GF40/PP) FDM造形(ABS/PC-ABS/PC 他) ゴム造形（硬度30-90度） 金属造形（アルミ/ステンレス/スチール/チタン） ■ 真空注型 シリコンゴム型　RMC型(樹脂型)　　他 ■ 真空成形 ■RIM成形 ■ 樹脂製品の塗装　表面処理加工 ■ 木型　検査治具などの作製 ■ CADモデリング（2D/3D）プログラミング　WEB構築　SEO対策 ■ 廃プラスチック買取　ABS/PP/PC/シリコン　他 (現在休止中）",
+    "url": "https://ecoas8.com/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "住　所",
+    "value": "〒458-0801　愛知県名古屋市緑区鳴海町字下汐田250-1",
+    "url": "https://ecoas8.com/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "こんにちは☺ 今日は弊社の金属精密部品の紹介をさせて頂きます🔨 弊社では、工作機械・電子機器・自動車部品など様々な分野の部品の加工実績があります",
+    "url": "http://www.ecoas8.com/",
+    "pass": 1
+   },
+   {
+    "quote": "金型を作っての成形や切削による造形などの従来手法と比較されることが多いですが、3Dプリンターは鋳型の製造や治具が不要なため、頻繁に形状を変更する試作業界ではよく用いられる工法です",
+    "url": "https://ecoas8.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "金型レスなので低コストで、材料の種類が豊富なため、多品種少ロットの生産に適しています",
+    "url": "https://ecoas8.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形（Injection Mold）はプラスチックなどの加工法でもあり、熱可塑性樹脂の場合が典型的で、軟化する温度に加熱したプラスチックを射出圧 (10 – 3000kgf/c) を加えて金型に押込み、型に充填して成形します",
+    "url": "https://ecoas8.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "加工時間を短縮し、コストを下げる目的から、アルミニウム・スチール製金型により製作します",
+    "url": "https://ecoas8.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、工作機械・電子機器・自動車部品など様々な分野の部品の加工実績があります",
+    "url": "https://ecoas8.com/2019/07/23/metalworking-2/",
+    "pass": 1
+   },
+   {
+    "quote": "アミューズメント製品や自動車の外装部品などの装飾部品に最適です",
+    "url": "https://ecoas8.com/2018/02/02/plating/",
+    "pass": 1
+   },
+   {
+    "quote": "こちらは自動車の外装部品ですが、その他にも様々な実績があります",
+    "url": "https://ecoas8.com/2018/02/02/plating/",
+    "pass": 1
+   },
+   {
+    "quote": "金型レスなので低コストで、材料の種類が豊富なため、多品種少ロットの生産に適しています",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "金型を作っての成形や切削による造形などの従来手法と比較されることが多いですが、3Dプリンターは鋳型の製造や治具が不要なため、頻繁に形状を変更する試作業界ではよく用いられる工法です",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "射出成形（Injection Mold）はプラスチックなどの加工法でもあり、熱可塑性樹脂の場合が典型的で、軟化する温度に加熱したプラスチックを射出圧 (10 – 3000kgf/c) を加えて金型に押込み、型に充填して成形します",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "加工時間を短縮し、コストを下げる目的から、アルミニウム・スチール製金型により製作します",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "こんにちは☺ 今日は弊社の金属精密部品の紹介をさせて頂きます🔨 弊社では、工作機械・電子機器・自動車部品など様々な分野の部品の加工実績があります",
+    "url": "https://ecoas8.com/",
+    "pass": 3
+   },
+   {
+    "quote": "2011年㈱創通入社、「銀河機攻隊マジェスティックプリンス」「アクティヴレイド -機動強襲室第八係-」「美男高校地球防衛部LOVE！」等オリジナル作品をはじめ数々のアニメプロデュースに携わる",
+    "url": "https://www.echoes.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "ピンク・フロイド 「エコーズ」 を和訳する 〜 空を見上げ、アムリトサルで、ダラムサラで、ポンペイで、そしてスタンリー・キューブリック「2001年宇宙の旅」を観ながら聴く、不朽の名作 \"Echoes\" ｜山本 剛",
+    "url": "https://note.com/dailyrock/n/n2a3cc3f20387",
+    "pass": 3
+   },
+   {
+    "quote": "ピンク・フロイド 「エコーズ」 を和訳する 〜 空を見上げ、アムリトサルで、ダラムサラで、ポンペイで、そしてスタンリー・キューブリック「2001年宇宙の旅」を観ながら聴く、不朽の名作 \"Echoes\" by Pink Floyd",
+    "url": "https://note.com/dailyrock/n/n2a3cc3f20387",
+    "pass": 3
+   },
+   {
+    "quote": "タイトルに記したもののうち、「空を見上げ」ながらとスタンリー・キューブリックの傑作映画「2001年宇宙の旅」の映像を観ながらというのは、多くの人が味わえるピンク・フロイド「エコーズ」体験だけれど、それ以外は筆者の個人的体験が中心",
+    "url": "https://note.com/dailyrock/n/n2a3cc3f20387",
+    "pass": 3
+   },
+   {
+    "quote": "いずれにしても、アムリトサルで、ダラムサラで、ポンペイで、そしてスタンリー・キューブリック「2001年宇宙の旅」を観ながら、といった条件付きの話は、また別の機会にアップする note 投稿でそれぞれ言及しようと考えている",
+    "url": "https://note.com/dailyrock/n/n2a3cc3f20387",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "シリコン型から複製できる製品数に限りがあります",
+    "url": "https://ecoas8.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリントは再現したい形を3Dデータにして機械で出力するだけでオリジナル製品を1個から製作することができます",
+    "url": "https://ecoas8.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "材料を選ぶことができるので、カラー製品、強度のある製品を製作することができます",
+    "url": "https://ecoas8.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "同じ製品を複数作成する際に、同じ寸法のものを同じ作業時間で大量に作ることができます",
+    "url": "https://ecoas8.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "その反面複雑な形状の製品には適していません",
+    "url": "https://ecoas8.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工では不向きな深物の加工に適しており、量産成形と同じ樹脂材料の製品が作れます",
+    "url": "https://ecoas8.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "NC加工などの各種切削製品 射出及び真空成型などの各種成形 製品仕上げ及び追加工",
+    "url": "https://ecoas8.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "エコーズではお客様により良い製品を提供するために、",
+    "url": "https://ecoas8.com/2022/10/19/%E3%80%90%E8%A8%AD%E5%82%99%E3%80%913d%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%8A%E5%9E%8B%E4%B8%89%E6%AC%A1%E5%85%83%E6%B8%AC%E5%AE%9A%E6%A9%9F%E3%82%92%E5%B0%8E%E5%85%A5%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F/",
+    "pass": 1
+   },
+   {
+    "quote": "金属製品に置き換えるものとしては欠点となってしまう部分もあります",
+    "url": "https://ecoas8.com/2018/02/02/plating/",
+    "pass": 1
+   },
+   {
+    "quote": "アミューズメント製品や自動車の外装部品などの装飾部品に最適です",
+    "url": "https://ecoas8.com/2018/02/02/plating/",
+    "pass": 1
+   },
+   {
+    "quote": "↓↓そして「メッキ加工」を施した製品がこちらです↓↓",
+    "url": "https://ecoas8.com/2018/02/02/plating/",
+    "pass": 1
+   },
+   {
+    "quote": "同じ製品を複数作成する際に、同じ寸法のものを同じ作業時間で大量に作ることができます",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "その反面複雑な形状の製品には適していません",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターは再現したい形を3Dデータにして機械で出力するだけでオリジナル製品を1個から製作することができます",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "材料を選ぶことができるので、カラー製品、強度のある製品を製作することができます",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "切削加工では不向きな深物の加工に適しており、量産成形と同じ樹脂材料の製品が作れます",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "シリコン型から複製できる製品数に限りがあります",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "（気に入った製品、旅行記やグルメ、節約術まで紹介するメインブログ）",
+    "url": "https://echoes-inc.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "減圧する段階で気泡の原因となる型内の空気が抜け、大気圧に戻す時点で大気圧によって樹脂が押し込まれる",
+    "url": "https://ecoas8.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "流動性の低い樹脂を使うことができ、型のすみずみまで樹脂が行き渡ることなどもあり、高い精度の成型品を得ることができます",
+    "url": "https://ecoas8.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "ナイロンなどの樹脂系材料、青銅、鋼、ニッケル、チタンなどの金属系材料なども利用できます",
+    "url": "https://ecoas8.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形品・切削品・注型品等の既に出来上がっている樹脂部品の設計変更・改造に対応致します",
+    "url": "https://ecoas8.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "薄い熱可塑性樹脂の板を熱して軟化させ、木などで出来た元型に密着させて成型します",
+    "url": "https://ecoas8.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形（Injection Mold）はプラスチックなどの加工法でもあり、熱可塑性樹脂の場合が典型的で、軟化する温度に加熱したプラスチックを射出圧 (10 – 3000kgf/c) を加えて金型に押込み、型に充填して成形します",
+    "url": "https://ecoas8.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工では不向きな深物の加工に適しており、量産成形と同じ樹脂材料の製品が作れます",
+    "url": "https://ecoas8.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "金属造形（アルミ/ステンレス/スチール/チタン）",
+    "url": "https://ecoas8.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形品・切削品・注型品等の既に出来上がっている樹脂部品の設計変更・改造に対応致します",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "薄い熱可塑性樹脂の板を熱して軟化させ、木などで出来た元型に密着させて成型します",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "紫外線を照射することで硬化する液体樹脂を用いた造形法です",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "紫外線の照射によりラジカル重合、もしくはカチオン重合する樹脂を用い、絞った紫外線レーザービームで樹脂を選択的に硬化させて立体物を造形します",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "ナイロンなどの樹脂系材料、青銅、鋼、ニッケル、チタンなどの金属系材料なども利用できます",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "射出成形（Injection Mold）はプラスチックなどの加工法でもあり、熱可塑性樹脂の場合が典型的で、軟化する温度に加熱したプラスチックを射出圧 (10 – 3000kgf/c) を加えて金型に押込み、型に充填して成形します",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "切削加工では不向きな深物の加工に適しており、量産成形と同じ樹脂材料の製品が作れます",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "減圧する段階で気泡の原因となる型内の空気が抜け、大気圧に戻す時点で大気圧によって樹脂が押し込まれる",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "流動性の低い樹脂を使うことができ、型のすみずみまで樹脂が行き渡ることなどもあり、高い精度の成型品を得ることができます",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "金型を作っての成形や切削による造形などの従来手法と比較されることが多いですが、3Dプリンターは鋳型の製造や治具が不要なため、頻繁に形状を変更する試作業界ではよく用いられる工法です",
+    "url": "https://ecoas8.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "金型レスなので低コストで、材料の種類が豊富なため、多品種少ロットの生産に適しています",
+    "url": "https://ecoas8.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "薄肉、大型、また深モノの成形品が容易にでき、安価で短納期に対応可能で、小ロットの物に向いています",
+    "url": "https://ecoas8.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "接触せず加工するため加工時に加工材が応力・圧力による変形をせず、画像処理ソフトウェアと連動しデータをそのまま加工機に転送することで従来必ず必要であった型や鋳型の作成工程そのものが不要となり、多品種の加工が可能です",
+    "url": "https://ecoas8.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "試作業界に限らずプラスチックは、柔軟性、軽さ、加工のしやすさなどからさまざまな分野で使用されています",
+    "url": "https://ecoas8.com/2018/02/02/plating/",
+    "pass": 1
+   },
+   {
+    "quote": "プロダクツ | 名古屋の試作製作サービスはエコーズ",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "金型レスなので低コストで、材料の種類が豊富なため、多品種少ロットの生産に適しています",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "薄肉、大型、また深モノの成形品が容易にでき、安価で短納期に対応可能で、小ロットの物に向いています",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "ラピッドプロトタイピングとは、早く試作品を作る技術の総称です",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "試作においては、実際に手に取ってみなければ確認できないこと、発想できないことが数多くあります",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "金型を作っての成形や切削による造形などの従来手法と比較されることが多いですが、3Dプリンターは鋳型の製造や治具が不要なため、頻繁に形状を変更する試作業界ではよく用いられる工法です",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "接触せず加工するため加工時に加工材が応力・圧力による変形をせず、画像処理ソフトウェアと連動しデータをそのまま加工機に転送することで従来必ず必要であった型や鋳型の作成工程そのものが不要となり、多品種の加工が可能です",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "受付時間: 平日 AM 9:00 〜 PM 5:00",
+    "url": "https://ecoas8.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形 3Dプリント",
+    "url": "https://ecoas8.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "金型を作っての成形や切削による造形などの従来手法と比較されることが多いですが、3Dプリンターは鋳型の製造や治具が不要なため、頻繁に形状を変更する試作業界ではよく用いられる工法です",
+    "url": "https://ecoas8.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "素材粉末を層状に敷き詰め、高出力のレーザービームなどで直接焼結（粉末焼結式積層法）したり、インクジェット方式でバインダを添加して固める（粉末固着式積層法）などして造形を行います",
+    "url": "https://ecoas8.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "受付時間: 平日 AM 9:00 〜 PM 5:00",
+    "url": "https://ecoas8.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "■ 3Dプリンター",
+    "url": "https://ecoas8.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形(ABS/ABS耐熱/ABS透明 他)",
+    "url": "https://ecoas8.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "SLS粉末造形(PA/PA-GF30 他)",
+    "url": "https://ecoas8.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "MJF粉末造形(PA/PA-GF40/PP)",
+    "url": "https://ecoas8.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "FDM造形(ABS/PC-ABS/PC 他)",
+    "url": "https://ecoas8.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ゴム造形（硬度30-90度）",
+    "url": "https://ecoas8.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "金属造形（アルミ/ステンレス/スチール/チタン）",
+    "url": "https://ecoas8.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "一般的には積層造形技術のことを言いますが、これは三次元CADデータを薄いスライスしたデータに変換し、材料を積み上げていく造形技術です",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "紫外線を照射することで硬化する液体樹脂を用いた造形法です",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "紫外線の照射によりラジカル重合、もしくはカチオン重合する樹脂を用い、絞った紫外線レーザービームで樹脂を選択的に硬化させて立体物を造形します",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "素材粉末を層状に敷き詰め、高出力のレーザービームなどで直接焼結（粉末焼結式積層法）したり、インクジェット方式でバインダを添加して固める（粉末固着式積層法）などして造形を行います",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターは再現したい形を3Dデータにして機械で出力するだけでオリジナル製品を1個から製作することができます",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "金型を作っての成形や切削による造形などの従来手法と比較されることが多いですが、3Dプリンターは鋳型の製造や治具が不要なため、頻繁に形状を変更する試作業界ではよく用いられる工法です",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "この歌の歌詞の世界では終盤の方で \"A million bright ambassadors of morning\" がやってくるわけだけれど、音楽と歌詞全体のムードとしてはタイトル上のイメージがわりと似合っているように思う",
+    "url": "https://note.com/dailyrock/n/n2a3cc3f20387",
+    "pass": 3
+   },
+   {
+    "quote": "*6 A million bright ambassadors of morning",
+    "url": "https://note.com/dailyrock/n/n2a3cc3f20387",
+    "pass": 3
+   },
+   {
+    "quote": "いずれにしても、この歌詞の上記フレーズの中での \"A million\" は、日本語に置き換えた場合は「何百万もの」とした方が相応しいと考え、\"A million bright ambassadors of morning\" は日本語で「眩い（まばゆい）ばかりに光り輝く何百万もの朝の大使」と表現することにした",
+    "url": "https://note.com/dailyrock/n/n2a3cc3f20387",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "プロダクツ | 名古屋の試作製作サービスはエコーズ — 薄肉、大型、また深モノの成形品が容易にでき、安価で短納期に対応可能で、小ロットの物に向いています。 その反面複雑な形状の製品には適していません。 射出成形品に比べ寸法精度の調整が難しいです。",
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "名古屋の試作製作サービスはエコーズ — 事業紹介 30年に渡りモノづくりへのトータルサービスを行ってまいりました。 自動車部品、医療機器部品、設備部品、アミューズメント部品など幅広く対応しております。 3Dデータの作成から仕上げまで、全てエコーズにお任せ下さい。",
+    "url": "https://ecoas8.com/",
+    "pass": 3
+   },
+   {
+    "quote": "名古屋の試作製作サービスはエコーズ — 試作品、造形、加工、成形、製作開発サービスの名古屋エコーズは、低価格・高品質・短納期を実現します。 中国試作製作サービスでは日本人スタッフ指導による品質やコストなど提案型技術営業を展開し、お客様満足度100％を目指します。",
+    "url": "http://ecoas.sakura.ne.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "試作金型製作サービス エコーズ | イプロスものづくり — 試作金型製作のことなら、当社にお任せ 株式会社エコーズは、試作及び量産射出成形金型製作を行っております。 ZAS (亜鉛合金)は加工性もよく、鉄型より安価で製作できます。",
+    "url": "https://mono.ipros.com/product/detail/2000390396/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | エコーズ株式会社会社概要 - エコーズ エコーズのサービス - 代表者ごあいさつ - なぜ...事業内容 | エコーズ株式会社会社概要 - 株式会社エコーズ会社概要 | 株式会社エコーズ会社概要 | ecoas株式会社エコーズ | 福岡のWebサイト運営会社、株式会社エコーズのホ... — 新しい可能性を創り出す エンターテイメント・カンパニー 私たちエコーズは、クリエイターとファンと企業との共創によって 想像を超える新しい価値や仕組みをつくりIPを通じて 世界中の心を動かすデジタルIP×メディアプロデュースカンパニーを目指し ... 資本金 5,000,000円 所在地 〒150-0044 東京都渋谷区円山町5-5 設立 2023年8月4日 事業内容 総合人材サービスの企画、開発、運営 ・RPO｜採用代行サービス ・タレント｜転職・案件紹介サービス ・カワレル｜コーチングサ",
+    "url": "https://www.echoes.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - エコーズ エコーズのサービス - 代表者ごあいさつ - なぜ... — 資本金 5,000,000円 所在地 〒150-0044 東京都渋谷区円山町5-5 設立 2023年8月4日 事業内容 総合人材サービスの企画、開発、運営 ・RPO｜採用代行サービス ・タレント｜転職・案件紹介サービス ・カワレル｜コーチングサービス ・ケンシュウ｜研修サービス",
+    "url": "https://www.echo-es.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社エコーズ会社概要 | 株式会社エコーズ会社概要 | ecoas株式会社エコーズ | 福岡のWebサイト運営会社、株式会社エコーズのホ... — 会社名 株式会社エコーズ 英文会社名 Echoes Inc. 法人番号 4290001071149 代表者 代表取締役CEO：牛嶋将太郎 設立日 2015年8月17日 資本金 100万円 主な事業内容 Webサイトの制作 ... 株式会社エコーズは、平成22年の創業以来、群馬県伊勢崎市を拠点とし、群馬・埼玉・栃木を中心としたエリアで、エアコン取付工事、電気工事、エコキュート設置工事を行ってきました。 会社概要 お客様のあらゆるお悩みに対応します 設計→3Dデータの作成→モデル製作まで幅広く対応しています。 データ作成のみ、1個からのモデル製作でも喜んで対応させて頂きます。 アフターフォローもお任せ下さい。 即日無料お見積り回答",
+    "url": "https://echoes-inc.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社エコーズ — 株式会社エコーズは、平成22年の創業以来、群馬県伊勢崎市を拠点とし、群馬・埼玉・栃木を中心としたエリアで、エアコン取付工事、電気工事、エコキュート設置工事を行ってきました。",
+    "url": "https://www.echoes-corp.net/company",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社エコーズ キャンピングカーやRVパーツ・部品... — お問い合わせ 迷惑メールフィルタをお使いの方は、ご登録前にアドレス〈info@echoes-rv.com〉の除外設定をお願い申し上げます。 フォームからの送信が上手くいかない場合はお手数ですがEメールアドレス〈info@echoes-rv.com〉にてお問い合わせください。",
+    "url": "https://echoes-rv.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせフォーム - エコーズ — MAIL: info@echo-es.jp Navigation エコーズの想い 会社概要 導入事例 お役立ち資料 お問い合わせ Services エンジニア採用代行（RPO） Coddy（エンジニア育成） タレント カワレル Tech News 開発会社を探す 採用代行記事 研修事業記事 お役立ち記事 Contact 採用・育成・定着 ...",
+    "url": "https://www.echo-es.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | エコーズ — もし、問い合わせを送信後に、ご記入のメールアドレスにカットコンシェルジュからの確認メールが届かない場合は お店からの返信メールも届きません。 心配な場合は、【お問い合わせ内容】に携帯番号を記載してください。 お問合わせ内容",
+    "url": "https://riyou.jp/shop/92050/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | エコーズ — エコーズのネットショップです 「@stores.jp」からのメールを受信許可してください",
+    "url": "https://echoes-rv.stores.jp/inquiry",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ | 株式会社エコーズ キャンピングカーやRVパーツ・部品ほかエコロジー関連の商品企画・販売",
+    "url": "https://echoes-rv.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "迷惑メールフィルタをお使いの方は、ご登録前にアドレス〈info@echoes-rv.com〉の除外設定をお願い申し上げます",
+    "url": "https://echoes-rv.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "フォームから送信後、1時間以内に確認メールが届いていない場合は“迷惑メールフォルダ”へ入っている、もしくは迷惑メールフィルタの関係で届いていない場合がございます",
+    "url": "https://echoes-rv.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "MAIL: info@echo-es.jp",
+    "url": "https://www.echo-es.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせフォームをご利用の際は、必ず「",
+    "url": "https://echoes-echoes.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "少しでも気になった方はお気軽に以下お問い合わせフォームよりご連絡ください",
+    "url": "https://note.com/echoes_kodama/n/n74fa37798588",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "「人の可能性を信じる」から始まった会社。エコーズ創業ストーリー｜... Dec 21, 2025 · 株式会社エコーズでは、これから一緒に働く仲間を本気で探しています。 だからこそこの記事では、改めてエコーズがどんな想いから生まれ、どんな未来を描いているのかを、代表である私自身のこれまでと重ねながらお伝えします。",
+    "url": "https://note.com/echoes_kodama/n/n74fa37798588",
+    "pass": 3
+   },
+   {
+    "quote": "エコーズ 公式note 縦スクロールマンガの企画・制作スタジオ、エンタメ事業・サービス開発を行う、デジタルIPプロデュースカンパニー「エコーズ株式会社」です。 公式だけど非公式な話題も取り上げちゃう、ざっくばらんな記事を紹介します！",
+    "url": "https://note.com/echoes_info",
+    "pass": 3
+   },
+   {
+    "quote": "ピンク・フロイド 「エコーズ」 を和訳する 〜 空を見上げ、アムリト... Dec 12, 2020 · 初来日時の伝説の「箱根アフロディーテ」公演、まさしくその時、彼らは「エコーズ」をライヴ演奏していて、その場にいたらどれだけ心を震わせて感動しただろうか、どれだけトリップしただろうか（実際にあの場にいた人から聞いたことがあるのだが ...",
+    "url": "https://note.com/dailyrock/n/n2a3cc3f20387",
+    "pass": 3
+   },
+   {
+    "quote": "エコーズ 公式noteの記事一覧｜note（ノート） エコーズ 公式note 縦スクロールマンガの企画・制作スタジオ、エンタメ事業・サービス開発を行う、デジタルIPプロデュースカンパニー「エコーズ株式会社」です。 公式だけど非公式な話題も取り上げちゃう、ざっくばらんな記事を紹介します！",
+    "url": "https://note.com/echoes_info/all",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "「人の可能性を信じる」から始まった会社。エコーズ創業ストーリー｜児玉 明｜システム発注の設計士｜株式会社エコーズ",
+    "url": "https://note.com/echoes_kodama/n/n74fa37798588",
+    "pass": 3
+   },
+   {
+    "quote": "「人の可能性を信じる」から始まった会社。エコーズ創業ストーリー",
+    "url": "https://note.com/echoes_kodama/n/n74fa37798588",
+    "pass": 3
+   },
+   {
+    "quote": "児玉 明｜システム発注の設計士｜株式会社エコーズ",
+    "url": "https://note.com/echoes_kodama/n/n74fa37798588",
+    "pass": 3
+   },
+   {
+    "quote": "「人が変わるって、こんなにおもしろいんだね」「エコーズと出会って、会社が変わった」",
+    "url": "https://note.com/echoes_kodama/n/n74fa37798588",
+    "pass": 3
+   },
+   {
+    "quote": "──10年後、エコーズはこんな言葉で語られる会社でありたいと思っています。",
+    "url": "https://note.com/echoes_kodama/n/n74fa37798588",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社エコーズでは、これから一緒に働く仲間を本気で探しています。",
+    "url": "https://note.com/echoes_kodama/n/n74fa37798588",
+    "pass": 3
+   },
+   {
+    "quote": "だからこそこの記事では、改めてエコーズがどんな想いから生まれ、どんな未来を描いているのかを、代表である私自身のこれまでと重ねながらお伝えします。",
+    "url": "https://note.com/echoes_kodama/n/n74fa37798588",
+    "pass": 3
+   },
+   {
+    "quote": "実は私は、もともと教師を目指していました。「人の成長に関わる仕事がしたい」と思い、それを最も体現できるのが教師だと考えていたからです。",
+    "url": "https://note.com/echoes_kodama/n/n74fa37798588",
+    "pass": 3
+   },
+   {
+    "quote": "サンライズブランドIPによるビジネス支援サービス「サンライズワールドtoBiz」をNEWリリース！",
+    "url": "https://note.com/echoes_info",
+    "pass": 3
+   },
+   {
+    "quote": "エコーズの新たなIPマーケティングソリューションサービス開始！",
+    "url": "https://note.com/echoes_info",
+    "pass": 3
+   },
+   {
+    "quote": "【Webtoon制作勉強会】参加者大募集！",
+    "url": "https://note.com/echoes_info",
+    "pass": 3
+   },
+   {
+    "quote": "仲間求む！エコーズで新しいエンタメの価値を創る",
+    "url": "https://note.com/echoes_info",
+    "pass": 3
+   },
+   {
+    "quote": "新たなコーポレートアイデンティティを掲げて、再出発！",
+    "url": "https://note.com/echoes_info",
+    "pass": 3
+   },
+   {
+    "quote": "エコーズが考えるオリジナルWebtoon企画の立て方",
+    "url": "https://note.com/echoes_info",
+    "pass": 3
+   },
+   {
+    "quote": "なぜ今さらWebtoon制作スタジオをはじめたのか",
+    "url": "https://note.com/echoes_info",
+    "pass": 3
+   },
+   {
+    "quote": "縦スクロールマンガレーベル「バンダナコミック」ってなに？",
+    "url": "https://note.com/echoes_info",
+    "pass": 3
+   },
+   {
+    "quote": "ピンク・フロイド 「エコーズ」 を和訳する 〜 空を見上げ、アムリトサルで、ダラムサラで、ポンペイで、そしてスタンリー・キューブリック「2001年宇宙の旅」を観ながら聴く、不朽の名作 \"Echoes\" ｜山本 剛",
+    "url": "https://note.com/dailyrock/n/n2a3cc3f20387",
+    "pass": 3
+   },
+   {
+    "quote": "ピンク・フロイド 「エコーズ」 を和訳する 〜 空を見上げ、アムリトサルで、ダラムサラで、ポンペイで、そしてスタンリー・キューブリック「2001年宇宙の旅」を観ながら聴く、不朽の名作 \"Echoes\" by Pink Floyd",
+    "url": "https://note.com/dailyrock/n/n2a3cc3f20387",
+    "pass": 3
+   },
+   {
+    "quote": "\"Echoes\" by Pink Floyd, ピンク・フロイドの「エコーズ」は、彼らの 6枚目のアルバムで 1971年10月31日にリリースされた \"Meddle\" (邦題「おせっかい」) の当時の LP のその B面全てを占める、時間にして 23分強の大作。",
+    "url": "https://note.com/dailyrock/n/n2a3cc3f20387",
+    "pass": 3
+   },
+   {
+    "quote": "この歌の歌詞の世界では終盤の方で \"A million bright ambassadors of morning\" がやってくるわけだけれど、音楽と歌詞全体のムードとしてはタイトル上のイメージがわりと似合っているように思う。とりわけ前半の方などは。でもまぁタイトル上のイメージは本 note 投稿においては便宜的に添えたようなものなので、音楽そのものと歌詞でこの歌の世界観を味わえば十分（当然ながら！）。",
+    "url": "https://note.com/dailyrock/n/n2a3cc3f20387",
+    "pass": 3
+   },
+   {
+    "quote": "タイトルに記したもののうち、「空を見上げ」ながらとスタンリー・キューブリックの傑作映画「2001年宇宙の旅」の映像を観ながらというのは、多くの人が味わえるピンク・フロイド「エコーズ」体験だけれど、それ以外は筆者の個人的体験が中心。とは言っても、ポンペイ（遺跡、イタリア）では実際にピンク・フロイドが「過去に」コロナ禍と関係なく（当たり前だね、笑）無観客で「エコーズ」をライヴ演奏したことがあり、これは映像化されているから、誰でも楽しめる。筆者の個人的体験を加えるとしたら、ポンペイに行ったことがあってピンク・フロイドが「エコーズ」を演奏した特定の遺跡も訪ねてその場所の写真も撮影しているから、それで些か「個人的」な思い入れを込められるといった程度のもの。一方で、アムリトサルで、ダラムサラで、というのは極めて「個人的」体験に根差したもの。",
+    "url": "https://note.com/dailyrock/n/n2a3cc3f20387",
+    "pass": 3
+   },
+   {
+    "quote": "いずれにしても、アムリトサルで、ダラムサラで、ポンペイで、そしてスタンリー・キューブリック「2001年宇宙の旅」を観ながら、といった条件付きの話は、また別の機会にアップする note 投稿でそれぞれ言及しようと考えている。",
+    "url": "https://note.com/dailyrock/n/n2a3cc3f20387",
+    "pass": 3
+   },
+   {
+    "quote": "さて、ピンク・フロイドの話。ガキの頃から今年の 911 に還暦を迎えた今日に至るまで、約半世紀にわたりピンク・フロイドを聴いてきた筆者、彼らの最高傑作は何だったのかと問われれば、迷うことなくそれは \"Meddle\" だと答える。",
+    "url": "https://note.com/dailyrock/n/n2a3cc3f20387",
+    "pass": 3
+   },
+   {
+    "quote": "少なくとも自分にとっては、ピンク・フロイドのオールタイム・ベストは、\"The Dark Side of the Moon\" (邦題「狂気」) でも \"The Wall\" でもなく、\"Meddle\" で決まり。",
+    "url": "https://note.com/dailyrock/n/n2a3cc3f20387",
+    "pass": 3
+   },
+   {
+    "quote": "サンライズブランドIPによるビジネス支援サービス「サンライズワールドtoBiz」をNEWリリース！",
+    "url": "https://note.com/echoes_info/all",
+    "pass": 3
+   },
+   {
+    "quote": "エコーズの新たなIPマーケティングソリューションサービス開始！",
+    "url": "https://note.com/echoes_info/all",
+    "pass": 3
+   },
+   {
+    "quote": "【Webtoon制作勉強会】参加者大募集！",
+    "url": "https://note.com/echoes_info/all",
+    "pass": 3
+   },
+   {
+    "quote": "仲間求む！エコーズで新しいエンタメの価値を創る",
+    "url": "https://note.com/echoes_info/all",
+    "pass": 3
+   },
+   {
+    "quote": "新たなコーポレートアイデンティティを掲げて、再出発！",
+    "url": "https://note.com/echoes_info/all",
+    "pass": 3
+   },
+   {
+    "quote": "エコーズが考えるオリジナルWebtoon企画の立て方",
+    "url": "https://note.com/echoes_info/all",
+    "pass": 3
+   },
+   {
+    "quote": "なぜ今さらWebtoon制作スタジオをはじめたのか",
+    "url": "https://note.com/echoes_info/all",
+    "pass": 3
+   },
+   {
+    "quote": "縦スクロールマンガレーベル「バンダナコミック」ってなに？",
+    "url": "https://note.com/echoes_info/all",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "アッシュエコーズ-Ash Echoes-【公式】 (@Ashechoes_JP) / X PC・iOS・Android向けのリアルタイム戦略RPG「#アッシュエコーズ」の公式アカウントです。 公式YouTube：https://t.co/San5XfarPH 公式Discord：https://t.co/BPEMTfSBwT #アシュエコ",
+    "url": "https://x.com/ashechoes_jp",
+    "pass": 3
+   },
+   {
+    "quote": "エコーズ (@ecoas_EFSF) / X エコーズ 6,408 posts エコーズ @ecoas_EFSF Show translation 画像に登場するキャラクターは全員18歳以上です 時々CM3D2,COM3D2のMOD作ってます パスワードは固定ツイートを参照ください ux.getuploader.com/ecoas_CM3D2/",
+    "url": "https://x.com/ecoas_EFSF",
+    "pass": 3
+   },
+   {
+    "quote": "エコーズ@格納庫の人 (@ecoas_mh) / X 60 エコーズ@格納庫の人 @ecoas_mh Nov 26 普通に手札から出す場合→自分の行動リソースを無償で水増しできます セキュリティで出す場合→被弾時に相手リソースをごっそり削り、状況次第じゃ相手ターン強制終了すら誘発しかねないカウンター札になります",
+    "url": "https://x.com/ecoas_mh",
+    "pass": 3
+   },
+   {
+    "quote": "キャラクターストア『エコーズ』デックス東京ビーチ店 (@eCHOOs_offic... 🐾 ジブリグッズ 🐾 鈴の音が癒される ジブリの鈴根付が登場です ️ なんとキャラクターによって 鈴の音色が違う仕様😍💕 あなたのお気に入りのキャラクターは どんな音色を奏でてくれるかな 🎵 #エコーズ #お台場 #デックス東京ビーチ",
+    "url": "https://x.com/eCHOOs_official",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "アッシュエコーズ - Facebookエコーズ株式会社 - Facebookエコーカフェ | Ageo-shi Saitama - Facebookエコーズ | Tsukubamirai-shi Ibaraki - FacebookEchoes | Sendai Miyagi - FacebookEchoes | Shibuya-ku Tokyo - Facebook不用品回収・買取・お掃除の「ecoos エコーズ」 | Honjo-shi Saitama Mar 1, 2026 · アッシュエコーズ. 29 followers. リアルタイム戦略RPG「アッシュエコーズ-Ash Echoes-」の公式アカウントです。 ♦ダウンロード：https://bit.ly/4fL0nd2 五感が運命に同調する、 圧倒的没入感の物語を体験せよ！ Sep 2, 2021 · 【エコーズ記事】 昨年開催",
+    "url": "https://www.facebook.com/AshechoesJP/",
+    "pass": 3
+   },
+   {
+    "quote": "エコーズ株式会社 - Facebookエコーカフェ | Ageo-shi Saitama - Facebookエコーズ | Tsukubamirai-shi Ibaraki - FacebookEchoes | Sendai Miyagi - FacebookEchoes | Shibuya-ku Tokyo - Facebook不用品回収・買取・お掃除の「ecoos エコーズ」 | Honjo-shi Saitama Sep 2, 2021 · 【エコーズ記事】 昨年開催された「 T-VENTURE PROGRAM 2016 」でTSUTAYA章を受賞した実績を元に、ビジネスコン テストに向けて準備したことやプレゼンノウハウを記 事で公開しました！ 起業家の方やこれから企業を考えている方にオススメ です、ぜひ御覧 ... Takashi Okada and 16 others 2027年",
+    "url": "https://www.facebook.com/echoes.inc/",
+    "pass": 3
+   },
+   {
+    "quote": "エコーカフェ | Ageo-shi Saitama - Facebookエコーズ | Tsukubamirai-shi Ibaraki - FacebookEchoes | Sendai Miyagi - FacebookEchoes | Shibuya-ku Tokyo - Facebook不用品回収・買取・お掃除の「ecoos エコーズ」 | Honjo-shi Saitama Takashi Okada and 16 others 2027年1月30日土曜日 エコーズカフェバンドフェス参加者募集中です♪ 皆様のご参加お待ちしております♪ Omi Slidemagic and 13 others Nov 18, 2026 · 時の流れを感じる秀逸な1本です。 トライする前に左手は聖水で 綺麗に洗った方がよいです。 聖水がない場合は エコーズの水道水でもよいです。 ホールドの鏡面はブラシ",
+    "url": "https://www.facebook.com/echoscafe/",
+    "pass": 3
+   },
+   {
+    "quote": "エコーズ | Tsukubamirai-shi Ibaraki - FacebookEchoes | Sendai Miyagi - FacebookEchoes | Shibuya-ku Tokyo - Facebook不用品回収・買取・お掃除の「ecoos エコーズ」 | Honjo-shi Saitama Nov 18, 2026 · 時の流れを感じる秀逸な1本です。 トライする前に左手は聖水で 綺麗に洗った方がよいです。 聖水がない場合は エコーズの水道水でもよいです。 ホールドの鏡面はブラシではなく 清潔感のあるタオルで 優しく拭いてあげると良いです。 セット タケルっす。 Jul 30, 2026 · Echoesは朝からの開催となりますが、 通常通りコーヒーやブランチのお食事の提供もござい ます。 また満月ワインバーに来ていただいた方限定でグラタ ンをご用意してます。 Jun",
+    "url": "https://www.facebook.com/echoesclimbing/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.ecoas8.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ecoas8.com/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ecoas8.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ecoas8.com/2022/10/19/%E3%80%90%E8%A8%AD%E5%82%99%E3%80%913d%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%8A%E5%9E%8B%E4%B8%89%E6%AC%A1%E5%85%83%E6%B8%AC%E5%AE%9A%E6%A9%9F%E3%82%92%E5%B0%8E%E5%85%A5%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ecoas8.com/2019/07/23/metalworking-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ecoas8.com/2018/02/02/plating/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://ecoas.sakura.ne.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ecoas8.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.echoes.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.echo-es.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://echoes-inc.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://echoes-rv.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.echo-es.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://echoes-echoes.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/echoes_kodama/n/n74fa37798588",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/echoes_info",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/dailyrock/n/n2a3cc3f20387",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/echoes_info/all",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ashechoes_jp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ecoas_EFSF",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ecoas_mh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/eCHOOs_official",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AshechoesJP/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/echoes.inc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/echoscafe/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/echoesclimbing/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "エコーズ 取扱製品 試作 小ロット",
+   "results": [
+    "http://ecoas.sakura.ne.jp/products/",
+    "https://ecoas8.com/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "http://ecoas.sakura.ne.jp/",
+    "https://mono.ipros.com/product/detail/2000390396/",
+    "https://mono.ipros.com/company/detail/2071087/category/",
+    "https://ecoas8.com/products/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エコーズ 会社概要 事業内容",
+   "results": [
+    "https://www.echoes.co.jp/about/",
+    "https://www.echo-es.jp/company/",
+    "https://echoes-inc.co.jp/company/",
+    "https://www.echoes-corp.net/company",
+    "https://ecoas8.com/company/",
+    "https://echoes-inc.co.jp/",
+    "https://www.echoes.co.jp/service/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エコーズ お問い合わせ メール",
+   "results": [
+    "https://echoes-rv.com/contact/",
+    "https://www.echo-es.jp/contact/",
+    "https://echoes-echoes.com/contact",
+    "https://riyou.jp/shop/92050/contact/",
+    "https://echoes-rv.stores.jp/inquiry",
+    "https://echoes-inc.co.jp/contact/",
+    "https://www.echoes-corp.net/contact"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com エコーズ",
+   "results": [
+    "https://note.com/echoes_kodama/n/n74fa37798588",
+    "https://note.com/echoes_info",
+    "https://note.com/dailyrock/n/n2a3cc3f20387",
+    "https://note.com/echoes_info/all",
+    "https://note.com/kabu_ooya00/n/n086bba68bc5f",
+    "https://tales.note.com/fit_rhino4986/board/threads/tkonpqf7fjq8s?from=community-board",
+    "https://tales.note.com/?from=AppAgg.com"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com エコーズ",
+   "results": [
+    "https://x.com/ashechoes_jp",
+    "https://x.com/ecoas_EFSF",
+    "https://x.com/ecoas_mh",
+    "https://x.com/eCHOOs_official",
+    "https://x.com/Ashechoes_JP/status/2127601864841757009",
+    "https://x.com/BLUE_ECHOES39",
+    "https://x.com/echoes_label"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com エコーズ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com エコーズ",
+   "results": [
+    "https://www.facebook.com/AshechoesJP/",
+    "https://www.facebook.com/echoes.inc/",
+    "https://www.facebook.com/echoscafe/",
+    "https://www.facebook.com/echoesclimbing/",
+    "https://www.facebook.com/echoessendai/",
+    "https://www.facebook.com/echoesjapan/",
+    "https://www.facebook.com/p/不用品回収買取お掃除のecoos-エコーズ-100063565603363/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エコーズ note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "エコーズ X 投稿",
+   "results": [
+    "https://livedoor-echoes.com/",
+    "https://www.pixiv.net/artworks/148737880",
+    "https://www.pixiv.net/artworks/142524666",
+    "https://mushokutensei-coe.com/news/detail/w5eu9pow2/",
+    "https://service.aainc.co.jp/product/echoes/",
+    "https://x.com/mushokutensei_C/status/2080957086754893931",
+    "https://x.com/mushokutensei_C/status/2059469708701868523"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部21頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部21頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部21頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部21頁・検索9回）"
+ }
+}

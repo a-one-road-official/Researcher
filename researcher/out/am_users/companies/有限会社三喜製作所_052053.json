@@ -1,0 +1,549 @@
+{
+ "name": "有限会社三喜製作所",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T05:08:58.169032+00:00",
+ "official_url": "http://www.sankiseisakusho.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者名",
+    "value": "三宅 喜夫",
+    "url": "https://sankiseisakusho.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒577-0836　東大阪市渋川町１丁目１０番１８号",
+    "url": "https://sankiseisakusho.jp/company/index.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "素材径が25mm丸の材料が対応出来る低周波振動切削機能付きＮＣ旋盤でニッケル合金などの難易度の高い材質に対応できる設備を保有しています",
+    "url": "https://sankiseisakusho.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "例えば、Ｍ１２やＭ１６の六角穴付きボルトで特殊なサイズや材質に対応できます",
+    "url": "https://sankiseisakusho.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン合金・ハステロイC-276・インコネル・NITRONIC 60などの難削材の加工実績があります",
+    "url": "https://sankiseisakusho.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "素材径が25mm丸の材料が対応出来る低周波振動切削機能付きＮＣ旋盤でニッケル合金などの難易度の高い材質に対応できる設備を保有しています",
+    "url": "https://sankiseisakusho.jp/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "例えば、Ｍ１２やＭ１６の六角穴付きボルトで特殊なサイズや材質に対応できます",
+    "url": "https://sankiseisakusho.jp/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "鍛造加工では苦手とされるマグネシウムの六角穴加工も対応できます",
+    "url": "https://sankiseisakusho.jp/hexagonbolt/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "材質は限定されますが、SUS303・快削鋼・アルミニウム・マグネシウム・樹脂であれば、対辺が0.7mm～27mmの六角穴の加工ができます",
+    "url": "https://sankiseisakusho.jp/hexagonbolt/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "TB340等の純チタンも対応できます",
+    "url": "https://sankiseisakusho.jp/hexagonbolt/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "SUS304・SUS316・SUS316L・SUS630や難削材は、刃物が欠けやすいのでこれらの材質の場合は、次にご紹介する角度割り出し機能付きＮＣ旋盤による形削り加工で対応しています",
+    "url": "https://sankiseisakusho.jp/hexagonbolt/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "13mm以上の六角穴も材質に制限はありますが、可能です",
+    "url": "https://sankiseisakusho.jp/hexagonbolt/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "材質：真鍮 ／ 27ｍｍ六角穴 ／ 深さ：15mm",
+    "url": "https://sankiseisakusho.jp/products/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "材質：Ｓ４５Ｃ快削 ／ 14ｍｍ六角穴 ／ 深さ：12mm",
+    "url": "https://sankiseisakusho.jp/products/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "材質：ＳＵＳ３０３ ・ ＳＵＳ３０４ ／ 4mm・6mm・8mm 六角穴 ／ 深さ：3mm～6mm",
+    "url": "https://sankiseisakusho.jp/products/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "材質：CRV2 ／ 素材径：φ 4 ／ 3ｍｍ六角穴",
+    "url": "https://sankiseisakusho.jp/products/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "材質：NKD-1 ／ 先端部外径：φ 2 ／ 1.27ｍｍ六角穴",
+    "url": "https://sankiseisakusho.jp/products/index.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "インテックス大阪５号館で開催の関西ロボットワールド2025に出展しました",
+    "url": "https://sankiseisakusho.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "インテックス大阪で開催の第５回医療機器・設備EXPOに出展",
+    "url": "https://sankiseisakusho.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "インテックス大阪５号館で開催の関西ロボットワールド2025に出展しました",
+    "url": "https://sankiseisakusho.jp/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "インテックス大阪で開催の第５回医療機器・設備EXPOに出展",
+    "url": "https://sankiseisakusho.jp/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "一般には対となった工具のことを金型、加圧する機械のことをプレス機械と呼びます",
+    "url": "https://sankiseisakusho.jp/hexagonbolt/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "生成AI時代の半導体を支えるのは「ねじ」かもしれない",
+    "url": "https://note.com/sanki123",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "私たちは、誠意と感謝の心でより良い製品とサービスを提供し続けお客様と共に発展し、",
+    "url": "https://sankiseisakusho.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "全長が短い製品でも背面チャックで保持できるので",
+    "url": "https://sankiseisakusho.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "インターネットでは、探すのが難しい特殊な六角穴付の製品の加工で役に立ちたいとのコンセプトで日々取り組んでいます",
+    "url": "https://sankiseisakusho.jp/hexagonbolt/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "プレスでは加工が困難とされる肉厚の薄い製品・微細な製品・長尺な製品に六角穴加工ができます",
+    "url": "https://sankiseisakusho.jp/hexagonbolt/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "、製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/miki_ss/company",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "冷間鍛造等では対応が難しい形状や少量多品種・短納期で優位性があります",
+    "url": "https://sankiseisakusho.jp/hexagonbolt/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "下穴に入る刃物があれば比較的対応が早くできますので小ロットの際に有利です",
+    "url": "https://sankiseisakusho.jp/hexagonbolt/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ニオビウム・ワスパロイ・MAT21のねじ、どこに頼む？｜図面なしで相談できる難削材の特殊ねじ試作",
+    "url": "https://note.com/sanki123",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要｜六角穴加工・六角穴付きボルト・六角穴付止めネジの製作・... — 六角穴付きボルト・特殊ドライバー・特殊ねじ・特殊ボルト・六角穴付止めねじ、作業効率UPと不良発生率の低減（ネジ締工具）の事なら有限会社三喜製作所にご相談下さい。",
+    "url": "https://sankiseisakusho.jp/company/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社三喜製作所 - 会社概要 — 企業プロフィール 企業名 株式会社三喜製作所 企業名かな みきせいさくしょ 住所 〒130-0026 東京都墨田区両国3丁目17番2号 代表者名 代表取締役 長 原 裕 夫 ホームページ 株式会社三喜製作所のホームページ",
+    "url": "https://www.atengineer.com/pr/miki_ss/company",
+    "pass": 3
+   },
+   {
+    "quote": "六角穴加工・六角穴付きボルト・六角穴付止めネジの製作・東大阪の有... — 六角穴付きボルト・特殊ドライバー・特殊ねじ・特殊ボルト・六角穴付止めねじ、作業効率UPと不良発生率の低減（ネジ締工具）の事なら有限会社三喜製作所にご相談下さい。",
+    "url": "https://sankiseisakusho.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせフォームについての詳細情報 — 4．個人情報の管理責任者とお問合せなどについて ご提供いただいた個人情報は、以下の者が責任を持って管理するものとします。 また、お問い合わせ等につきましては、下記にて承ります。 有限会社 三喜製作所 担当：三宅喜夫 TEL：06-6727-4153 FAX：06-6729-0350",
+    "url": "https://rokkakuana.com/inquiry",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "六角穴加工の有限会社三喜製作所 | Higashiosaka-shi Osaka Aug 17, 2025 · 六角穴加工の有限会社三喜製作所 updated their status. 東大阪市にある “ものづくりビジネスセンター大阪” 通称 MOBIOの常設展示場に展示ブースをお借りして出 展しています。 北館2階ブースNo.114です。 ご来場の折には、探してみてください。",
+    "url": "https://www.facebook.com/p/六角穴加工の有限会社三喜製作所-100063643563689/",
+    "pass": 3
+   },
+   {
+    "quote": "六角穴加工の有限会社三喜製作所 | Higashiosaka-shi Osaka Aug 17, 2025 · き、結構オーバーワークでしたが、私とこなりに、中 味の濃い企業さんと出会えることが出来たのが収穫で す。 それと、どの地域も小規模の加工業者が少なくなって いるみたいです。 まん じゅう and 41 others 42 3 六角穴加工の有限会社三喜製作所 Apr 26, 2022",
+    "url": "https://www.facebook.com/pages/六角穴加工の有限会社三喜製作所/147236375348343/",
+    "pass": 3
+   },
+   {
+    "quote": "びじねすフェスタ - （有）三喜製作所 六角穴加工・六角穴付ボルトの製作・小物バー加工の事なら有限会社三喜製作所。 六角穴加工に関するご要望にお答えします。 6角穴付止めねじ、6角穴付プラグなどの6角穴加工のご相談はお電話、FAX、メールで受け付けております。",
+    "url": "https://www.facebook.com/BusinessFesta/posts/223623067702062/",
+    "pass": 3
+   },
+   {
+    "quote": "六角穴加工の有限会社三喜製作所 - 六角穴加工の有限会社三喜製作所 a... Dec 7, 2017 · Recent Posts 六角穴加工の有限会社三喜製作所 Aug 17, 2025 このゴルフパターは、その日の体調や芝生の状態に合 わせて錘を5gから40gまで自在に変更できます。 簡単にしっかり交換しやすいねじ回し（ビット）を製 作しました。 微妙なフィット感をご自身なりに調整してみてはいか が ...",
+    "url": "https://www.facebook.com/六角穴加工の有限会社三喜製作所-147236375348343/photos/1774033359335295/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "三喜製作所・三宅喜夫｜note Dec 3, 2024 · 「六角穴0.9mm〜18mm、難削材もOK」──三喜製作所がものづくりワールド2026に出展します【7/1〜3 東京ビッグサイト】 三喜製作所・三宅喜夫4か月前 4か月前",
+    "url": "https://note.com/sanki123",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "過酷な環境での六角穴付きボルト｜インコネル・りん青銅・ハステロイ対応【東大阪】",
+    "url": "https://note.com/sanki123",
+    "pass": 3
+   },
+   {
+    "quote": "ニオビウム・ワスパロイ・MAT21のねじ、どこに頼む？｜図面なしで相談できる難削材の特殊ねじ試作",
+    "url": "https://note.com/sanki123",
+    "pass": 3
+   },
+   {
+    "quote": "六角穴の見積依頼、図面にこの7つを書いてください｜東大阪・三喜製作所",
+    "url": "https://note.com/sanki123",
+    "pass": 3
+   },
+   {
+    "quote": "狭くて細い場所のねじが締まらない…現場の悩みに「軸がしなるねじ回し」",
+    "url": "https://note.com/sanki123",
+    "pass": 3
+   },
+   {
+    "quote": "「六角穴0.9mm〜18mm、難削材もOK」──三喜製作所がものづくりワールド2026に出展します【7/1〜3 東京ビッグサイト】",
+    "url": "https://note.com/sanki123",
+    "pass": 3
+   },
+   {
+    "quote": "「他社に断られたねじ加工」を持ち込んでください──JPCA Show 2026に三喜製作所が出展します",
+    "url": "https://note.com/sanki123",
+    "pass": 3
+   },
+   {
+    "quote": "【無料診断】ねじを落とすコスト、年間いくらか計算したことありますか？",
+    "url": "https://note.com/sanki123",
+    "pass": 3
+   },
+   {
+    "quote": "生成AI時代の半導体を支えるのは「ねじ」かもしれない。JPCA Show 2026出展に向けて考えたこと",
+    "url": "https://note.com/sanki123",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "これよさそう。。 ネジがおちないねじ回し（ドライバー） #三喜製作所... Feb 9, 2026 · ネジがおちないねじ回し（ドライバー） #三喜製作所 どうしても、ねじって落ちて困りますよね。 そこで、三喜製作所のねじ回し。 三喜のドライバーは、ネジを落としません。 その理由は、こちらの動画をご覧ください。 https://youtube.com/shorts/Caw80WdZ8Sk ...",
+    "url": "https://x.com/cyclekaigyou/status/2020821660438282603",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://sankiseisakusho.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sankiseisakusho.jp/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sankiseisakusho.jp/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sankiseisakusho.jp/hexagonbolt/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sankiseisakusho.jp/products/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://sankiseisakusho.jp/products/img/img199pd2606_1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sankiseisakusho.jp/products/img/img199pd2856_1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sankiseisakusho.jp/products/img/img206cd4956_1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sankiseisakusho.jp/products/img/img206cd4312_1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sankiseisakusho.jp/products/img/img206cd5042_1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sankiseisakusho.jp/products/img/img206cd4521_1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sankiseisakusho.jp/products/img/kakou01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sankiseisakusho.jp/products/img/kakou02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sankiseisakusho.jp/products/img/kakou03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sankiseisakusho.jp/products/img/kakou04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sankiseisakusho.jp/products/img/kakou06.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sankiseisakusho.jp/products/img/kakou05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://sankiseisakusho.jp/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/miki_ss/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanki-kk.com/profile/outline.html",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanki-kk.com/contact/index.html",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://san-ki.net/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arima-web.co.jp/toiawase.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/p/六角穴加工の有限会社三喜製作所-100063643563689/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/六角穴加工の有限会社三喜製作所/147236375348343/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BusinessFesta/posts/223623067702062/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/六角穴加工の有限会社三喜製作所-147236375348343/photos/1774033359335295/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/sanki123",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/cyclekaigyou/status/2020821660438282603",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "三喜製作所 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "三喜製作所 会社概要 事業内容",
+   "results": [
+    "https://sankiseisakusho.jp/company/index.html",
+    "https://www.atengineer.com/pr/miki_ss/company",
+    "https://www.sanki-kk.com/profile/outline.html",
+    "https://miki-mfg.com/company/",
+    "https://sankiseisakusho.jp/",
+    "https://www.sanki-k.net/",
+    "https://rokkakuana.com/company"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三喜製作所 お問い合わせ メール",
+   "results": [
+    "https://www.sanki-kk.com/contact/index.html",
+    "https://san-ki.net/contact/",
+    "https://www.arima-web.co.jp/toiawase.html",
+    "http://mi-ki.co.jp/contact/index.html",
+    "https://rokkakuana.com/inquiry",
+    "https://sankiseisakusho.jp/sp/inquiry/index.html",
+    "https://sankiseisakusho.jp/inquiry/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 三喜製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com 三喜製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com 三喜製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 三喜製作所",
+   "results": [
+    "https://www.facebook.com/p/六角穴加工の有限会社三喜製作所-100063643563689/",
+    "https://www.facebook.com/pages/六角穴加工の有限会社三喜製作所/147236375348343/",
+    "https://www.facebook.com/BusinessFesta/posts/223623067702062/",
+    "https://www.facebook.com/六角穴加工の有限会社三喜製作所-147236375348343/photos/1774033359335295/",
+    "https://www.facebook.com/六角穴加工の有限会社三喜製作所-147236375348343/photos/2486237164781574/",
+    "https://www.facebook.com/mobio.osaka/videos/有三喜製作所ショールーム-showroom-at-sanki-mfg/128378322338217/",
+    "https://www.facebook.com/pages/有限会社-三喜製作所/133528203362007/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三喜製作所 note 社長",
+   "results": [
+    "https://note.com/sanki123",
+    "https://compalyze.co.jp/company/5122002006025",
+    "https://sankiseisakusho.jp/company/index.html",
+    "https://m-osaka.com/jp/special/005085.html",
+    "https://www.maido.or.jp/mono_hojokin/mono_seika_H30/24.pdf",
+    "https://note.com/mobio_osaka/n/n8023c30f87d9",
+    "https://www.sanki-kk.com/profile/outline.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三喜製作所 X 投稿",
+   "results": [
+    "https://x.com/cyclekaigyou/status/2020821660438282603",
+    "https://www.instagram.com/bespoke_hexagon/",
+    "https://www.instagram.com/reel/DamPc_opjhN/",
+    "https://www.youtube.com/channel/UC62xYXh67URKBVVC3OEd8Kw",
+    "https://sankiseisakusho.jp/",
+    "https://sankiseisakusho.jp/sp/page/index6.html?pc",
+    "https://x.com/Sunfunny_Sanki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部12頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部12頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部12頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部12頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部12頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部12頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部12頁・検索9回）"
+ }
+}

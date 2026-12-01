@@ -1,0 +1,1802 @@
+# ④顧客目線A：社長が一人で決める会社（業種別）— 前受けで軽いソフト・卓上3Dプリンターを買える層。整備工場・ガソリンスタンドはDに分離（MECE）（事実のみ・16品目）
+
+数字は引用元の文そのまま。調査会社ごとに範囲・期間が違う。順位づけ・解釈はしていない。
+
+## 歯科技工所（dental laboratory）
+- 文脈：A条件の業種。卓上3Dプリンター等の導入が進む小規模事業所。所長が一人で決裁
+- 項目1_分母：
+  - 「経済センサス‐活動調査 1-1 産業（細分類），単独・本所・支所（３区分）別民営事業所数，従業者数，売上（収入）金額，医療，福祉の事業区分別収入額及び医療，福祉の相手先別収入額―全国，都道府県 | データベース | 統計データを探す | 政府統計の総合窓口」（https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215500）
+  - 「経済センサス‐活動調査 / 平成28年経済センサス‐活動調査 / 事業所に関する集計 産業別集計 医療，福祉に関する集計」（https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215500）
+  - 「経済センサス‐活動調査は、全産業分野の経済活動を同一時点で把握するため、日本国内に所在する全ての事業所・企業を対象として、５年ごとに実施されます」（https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215500）
+  - 「平成28年経済センサス‐活動調査」（https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215500）
+  - 「産業（細分類），単独・本所・支所（３区分）別民営事業所数，従業者数，売上（収入）金額，医療，福祉の事業区分別収入額及び医療，福祉の相手先別収入額―全国，都道府県」（https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215500）
+  - 「令和８年経済センサス‐活動調査 試験調査 調査票一覧」（https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf）
+  - 「４ この事業所の従業者数 ● 10月１日現在の従業者数を記入してください」（https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf）
+  - 「（１）この事業所に所属する従業者数 （２）受入者」（https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf）
+  - 「20製造品在庫額、半製品、仕掛品の価額及び原材料、燃料の在庫額 ※第１面４欄「この事業所の従業者数」の(3)が10人以上29人以下の事業所は、製造品①、半製品及び仕掛品②のみ記入してください」（https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf）
+  - 「● 第1面４欄「この事業所の従業者数」の（3）が30人以上の場合は全項目を記入し、29人以下の場合は★印の欄（黄色）のみ記入してください」（https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf）
+  - 「※第１面４欄「この事業所の従業者数」の(3)が10人以上29人以下の事業所は、有形固定資産の内訳については記入不要です」（https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf）
+  - 「この事業所の従業者数 ● 10月１日現在の従業者数を記入してください」（https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf）
+  - 「（１）この事業所に所属する従業者数 ⑤ 小売の商品販売額」（https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf）
+  - 「４ この事業所の従業者数 ④ 卸売の商品販売額（代理・仲立手数料を含む）」（https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf）
+  - 「● 10月１日現在の従業者数を記入してください」（https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf）
+- 項目2_払う困りごと：
+  - 「その目的は、歯科技工業界の直面する内外の重要課題の解決を図るとともに歯科技工界並びに歯科界全体の健全な発展に寄与することです」（https://www.jdla.gr.jp/about/）
+  - 「② デジタル歯科技工指示書など歯科技工関連DXの推進」（https://www.mhlw.go.jp/content/10804000/001663579.pdf）
+  - 「弊社では、DX化を通じた業務プロセス改革を導入中」（https://acl-jp.com/%E6%97%A5%E6%9C%AC%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E5%8D%94%E4%BC%9A-%E5%88%86%E7%A7%91%E4%BC%9A-%E6%AC%A1%E4%B8%96%E4%BB%A3%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%AE%E4%BC%9A%E3%83%AC/）
+  - 「今後、さらにDX推進・AI導入により歯科技工のデジタル化をさらに加速させるための新サービスを続々リリース予定」（https://acl-jp.com/%E6%97%A5%E6%9C%AC%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E5%8D%94%E4%BC%9A-%E5%88%86%E7%A7%91%E4%BC%9A-%E6%AC%A1%E4%B8%96%E4%BB%A3%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%AE%E4%BC%9A%E3%83%AC/）
+  - 「当社では、重要な経営課題の一つともなっている情報セキュリティに関し「独立行政法人情報処理推進機構（IPA)」が創設した制度である「SECURITY ACTION」の趣旨に賛同し、「情報セキュリティ基本方針」を定め「SECURITY ACTION 二つ星」を宣言いたしました」（https://acl-jp.com/%E6%97%A5%E6%9C%AC%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E5%8D%94%E4%BC%9A-%E5%88%86%E7%A7%91%E4%BC%9A-%E6%AC%A1%E4%B8%96%E4%BB%A3%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%AE%E4%BC%9A%E3%83%AC/）
+  - 「日本の歯科業界において、歯科技工士の高齢化と後継者不足は長らく叫ばれてきた重大な課題です」（https://giko4.com/%E3%82%B3%E3%83%A9%E3%83%A0%EF%BC%9A%E3%80%8C%E5%85%A5%E3%82%8C%E6%AD%AF%E9%9B%A3%E6%B0%91%E3%80%8D%E3%80%80%E6%97%A5%E6%9C%AC%E3%81%A0%E3%81%91%E3%81%AE%E5%95%8F%E9%A1%8C%E3%81%A7%E3%81%AF%E3%81%AA/）
+  - 「歯科先進国と呼ばれるアメリカやヨーロッパ主要国でも、同様の、あるいはそれ以上に深刻な「歯科技工士不足」が共通の課題として浮き彫りになっています」（https://giko4.com/%E3%82%B3%E3%83%A9%E3%83%A0%EF%BC%9A%E3%80%8C%E5%85%A5%E3%82%8C%E6%AD%AF%E9%9B%A3%E6%B0%91%E3%80%8D%E3%80%80%E6%97%A5%E6%9C%AC%E3%81%A0%E3%81%91%E3%81%AE%E5%95%8F%E9%A1%8C%E3%81%A7%E3%81%AF%E3%81%AA/）
+  - 「この背景には、ヘルスケアやITといった他の業種と比較して職業的な魅力が低下していることや、人手不足が現役技工士の過重労働や燃え尽き症候群を招いているという悪循環も指摘されています」（https://giko4.com/%E3%82%B3%E3%83%A9%E3%83%A0%EF%BC%9A%E3%80%8C%E5%85%A5%E3%82%8C%E6%AD%AF%E9%9B%A3%E6%B0%91%E3%80%8D%E3%80%80%E6%97%A5%E6%9C%AC%E3%81%A0%E3%81%91%E3%81%AE%E5%95%8F%E9%A1%8C%E3%81%A7%E3%81%AF%E3%81%AA/）
+  - 「さらにイギリス政府は2025年7月、人手不足にもかかわらず移民法を改正し歯科技工士を「熟練労働者ビザ」の対象から除外する、という政策を打ち出しました」（https://giko4.com/%E3%82%B3%E3%83%A9%E3%83%A0%EF%BC%9A%E3%80%8C%E5%85%A5%E3%82%8C%E6%AD%AF%E9%9B%A3%E6%B0%91%E3%80%8D%E3%80%80%E6%97%A5%E6%9C%AC%E3%81%A0%E3%81%91%E3%81%AE%E5%95%8F%E9%A1%8C%E3%81%A7%E3%81%AF%E3%81%AA/）
+  - 「この世界的な課題に対し、各国はどのような対策を講じているのでしょうか」（https://giko4.com/%E3%82%B3%E3%83%A9%E3%83%A0%EF%BC%9A%E3%80%8C%E5%85%A5%E3%82%8C%E6%AD%AF%E9%9B%A3%E6%B0%91%E3%80%8D%E3%80%80%E6%97%A5%E6%9C%AC%E3%81%A0%E3%81%91%E3%81%AE%E5%95%8F%E9%A1%8C%E3%81%A7%E3%81%AF%E3%81%AA/）
+  - 「令和7年7月29日に厚生労働省から発表された「衛生行政報告例の概要」に基づき、本記事では歯科技工士の現状と課題について解説します」（https://giko4.com/%E3%82%B3%E3%83%A9%E3%83%A0%EF%BC%9A%E3%80%8C%E5%85%A5%E3%82%8C%E6%AD%AF%E9%9B%A3%E6%B0%91%E3%80%8D%E3%80%80%E6%97%A5%E6%9C%AC%E3%81%A0%E3%81%91%E3%81%AE%E5%95%8F%E9%A1%8C%E3%81%A7%E3%81%AF%E3%81%AA/）
+  - 「「あなたも『入れ歯難民』になる恐れ つくり手の歯科技工士が不足する見通し 高齢化に後継者不足… その理由は」（ネット記事版）」（https://giko4.com/%E3%82%B3%E3%83%A9%E3%83%A0%EF%BC%9A%E3%80%8C%E5%85%A5%E3%82%8C%E6%AD%AF%E9%9B%A3%E6%B0%91%E3%80%8D%E3%80%80%E6%97%A5%E6%9C%AC%E3%81%A0%E3%81%91%E3%81%AE%E5%95%8F%E9%A1%8C%E3%81%A7%E3%81%AF%E3%81%AA/）
+  - 「歯科技工士の不足は、業界内で長く語られてきた課題です」（https://www.e-dentist.co.jp/contents/dental-technician-shortage-guide/）
+  - 「歯科技工は手作業の精度が問われる領域が広く、一人前になるまでに数年を要すると言われます」（https://www.e-dentist.co.jp/contents/dental-technician-shortage-guide/）
+  - 「歯科技工士の減少は、歯科医院にとって次の三つの形で経営課題として現れます」（https://www.e-dentist.co.jp/contents/dental-technician-shortage-guide/）
+- 項目3_目の高さ：
+  - 「南部 竜二 | HANOWA inc.のブログ」（https://note.com/tag/%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80）
+- 項目4_比較相手：
+  - 「給与水準だけでなく、労働環境や技術習得の機会、キャリアの展望を示せるかどうかが選ばれる条件になります」（https://www.e-dentist.co.jp/contents/dental-technician-shortage-guide/）
+  - 「選ばれる発注者になれるかどうかが、安定した補綴物供給を左右するようになるためです」（https://www.e-dentist.co.jp/contents/dental-technician-shortage-guide/）
+  - 「どんな会社の資金調達を支えているかを、選ばれる理由のページにまとめました」（https://blog.mclink.co.jp/dental-lab-digitalization/）
+  - 「前稿で論じた通り、すでに発注先の84.6%が中国であり、海外技工物のシェアは過去6年で減少したとはいえ依然存在する」（https://note.com/wagenheim/n/nb3336336acd2）
+- 項目5_選ばれない理由：
+  - 「高いコンプライアンス意識を持ち、」（https://www.jdla.gr.jp/about/）
+  - 「日本の歯科技工技術は世界的にもレベルが高いとされています」（https://www.jdla.gr.jp/about/）
+  - 「数値だけで見ると、かなり高い割合で歯科技工所に委託し」（https://www.mhlw.go.jp/content/10804000/001663579.pdf）
+  - 「さらには1年上級課程として、インプラントなどの専門性の高い人材育成を目指すカリキュラムを組んでいるとのことでした」（https://acl-jp.com/%E6%97%A5%E6%9C%AC%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E5%8D%94%E4%BC%9A-%E5%88%86%E7%A7%91%E4%BC%9A-%E6%AC%A1%E4%B8%96%E4%BB%A3%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%AE%E4%BC%9A%E3%83%AC/）
+  - 「そのため、この研修科では、ラボで働きながら研修できるような時間設定の見直しや、学費のサポート制度など、より習得しやすい環境を思案中であるとの事でした」（https://acl-jp.com/%E6%97%A5%E6%9C%AC%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E5%8D%94%E4%BC%9A-%E5%88%86%E7%A7%91%E4%BC%9A-%E6%AC%A1%E4%B8%96%E4%BB%A3%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%AE%E4%BC%9A%E3%83%AC/）
+  - 「院内技工と外注を組み合わせ、日常的な調整や修理は院内で、専門性の高い補綴物は外部の技工所に委託するというハイブリッドの体制を採る医院もあります」（https://www.e-dentist.co.jp/contents/dental-technician-shortage-guide/）
+  - 「歯科医師・歯科衛生士をはじめとする歯科医療職の転職支援に約10年携わり、年間100件以上の転職・採用をサポート」（https://www.e-dentist.co.jp/contents/dental-technician-shortage-guide/）
+  - 「離職の原因としては、給与・待遇の不満や仕事内容への不安が挙げられました」（https://www.guppy.jp/dt/og/dt-future）
+  - 「例えば、従来の手作業では困難な細部の再現が容易になり、より高い適合性の良い製品が可能となっています」（https://www.guppy.jp/dt/og/dt-future）
+  - 「今後も歯科医院の減少が続くと、歯科技工士の働く場が減るため、生き残るには高いスキルが求められるでしょう」（https://www.guppy.jp/dt/og/dt-future）
+  - 「一方、100％患者負担の自由診療は歯科技工物製作の仕事数は少ないものの、製作に時間を費やしたり高い料金を設定したりすることが可能です」（https://www.guppy.jp/dt/og/dt-future）
+  - 「多くの歯科技工所は両方をかけもち、会社経営の歯科技工所は自由診療の割合が高い傾向となっています」（https://www.guppy.jp/dt/og/dt-future）
+  - 「さらに、若年層の離職率も高いことがわかっています」（https://www.whitecross.co.jp/articles/view/3541）
+  - 「• 最終補綴物や難易度が高いものは歯科技工所で対応」（https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/）
+  - 「メーカーサポート終了を迎えるが、保守延長してくれる会社を探している」（https://www.jbsvc.co.jp/products/3d/cat/3d1/case2.html）
+- 項目6_聞いてくること：
+  - 「各機関のホームページには該当する政府統計の「調査概要」「調査結果」「利用上の注意」「公表予定」「お問い合わせ先」等の情報が掲載されております」（https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&cycle=7&toukei=00450027&tstat=000001031469&tclass1=000001161547&tclass2=000001161548&tclass3=000001161550&tclass4val=0&stat_infid=000032156319）
+  - 「各機関のホームページには該当する政府統計の「調査概要」「調査結果」「利用上の注意」「公表予定」「お問い合わせ先」等の情報が掲載されております」（https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215500）
+  - 「各機関のホームページには該当する政府統計の「調査概要」「調査結果」「利用上の注意」「公表予定」「お問い合わせ先」等の情報が掲載されております」（https://www.e-stat.go.jp/index.php/stat-search/database?page=1&layout=dataset&iroha=9&toukei=00200553&statdisp_id=0004005689）
+  - 「お問い合わせ対応業務を効率化・自動化して、受電件数を減らしたい」（https://www.jbsvc.co.jp/products/3d/cat/3d1/case2.html）
+  - 「MC LINK会計事務所へのお問い合わせはこちら」（https://blog.mclink.co.jp/dental-lab-digitalization/）
+  - 「Frequently Asked Questions (FAQs):」（https://www.gminsights.com/industry-analysis/dental-practice-management-software-market）
+- 項目7_払う額：
+  - 「千億 百億 十億 億 千万 百万 十万 万 円●金額は万円未満を四捨五入で記入し、金額で記入できない場合は、第1面の11欄「④卸売の商品販売額（代理・仲立手数料を含む）」と「⑤小売の」（https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf）
+  - 「４ 均一価格店」（https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf）
+  - 「（万円未満四捨五入）19 商品売上原価」（https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf）
+  - 「金額は万円未満を四捨五入で記入し、金額で記入できない場合は、第１面の８欄「④卸売の商品販売額（代理・仲立手数料を含」（https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0306.pdf）
+  - 「一方、100％患者負担の自由診療は歯科技工物製作の仕事数は少ないものの、製作に時間を費やしたり高い料金を設定したりすることが可能です」（https://www.guppy.jp/dt/og/dt-future）
+  - 「歯科技工士の給与水準は概ね300万円台後半から500万円弱とされており、長時間労働が常態化しています」（https://www.whitecross.co.jp/articles/view/3541）
+  - 「導入費用：約200〜320万円」（https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/）
+  - 「導入費用：約500〜700万円」（https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/）
+  - 「導入費用：約1,000〜1,500万円」（https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/）
+  - 「・3Dプリンター（DLPタイプ）：120～300万円」（https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/）
+  - 「・CADソフト（モデル、テック、サージカルガイドなど）：無料～100万前後 ※目的により価格は異なる」（https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/）
+  - 「・洗浄・重合装置：30～50万円」（https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/）
+  - 「・ミリングマシン（3軸）：250～350万円」（https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/）
+  - 「・ミリングマシン（5軸）：500～900万円」（https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/）
+  - 「・シンタリングファーネス：100～200万円 ※ジルコニアの場合」（https://www.daiei-dental.jp/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%8A%80%E5%B7%A5%E3%80%81%E3%81%84%E3%81%8F%E3%82%89%E3%81%A7%E5%8C%BB%E9%99%A2%E5%86%85%E8%A3%BD%E5%8C%96%E3%81%A7/）
+- 項目8_導入後の変化：
+  - 「⚫ デジタル化が進み、歯科技工業務の効率化進むと、歯科技工士の必要数はどんどん変わってくると思う」（https://www.mhlw.go.jp/content/10804000/001663579.pdf）
+  - 「（１）歯科技工士の業務削減につながると考えられる変化」（https://www.mhlw.go.jp/content/10804000/001663579.pdf）
+  - 「歯科医療技術の進展 ・光学印象等のデジタルを活用した歯科医療技術の普及・業務効率化につながる有効な歯科医療機器の導入」（https://www.mhlw.go.jp/content/10804000/001663579.pdf）
+  - 「歯科医療機関の機能分化・大規模化 ・歯科医療機関の機能分化・大規模化による業務の効率化・歯科医師を始め歯科医療関係者の多様な働き方の実現、それに伴う歯科医療関係者の効果的な活用」（https://www.mhlw.go.jp/content/10804000/001663579.pdf）
+  - 「○ デジタル技術を用いた歯科治療（CAD/CAM冠や光学印象）は、作業時間の短縮（歯科治療の効率化）や業務負担軽減が報」（https://www.mhlw.go.jp/content/10804000/001663579.pdf）
+  - 「・CAD/CAM冠は全部鋳造(金属)冠と比較して、製作時間が約15分短く、技工業務の効率化・負担軽減を感じる者が多かった」（https://www.mhlw.go.jp/content/10804000/001663579.pdf）
+  - 「○ 歯科技工士の需要推計について、歯科技工が効率化されることに鑑み、需要推計の考え方（案）により推計を行うと、」（https://www.mhlw.go.jp/content/10804000/001663579.pdf）
+  - 「2035 年の就業歯科技工士数は、 ５％効率化される場合約２万７千人、 10％効率化される場合約２万６千人、 20％効率化され」（https://www.mhlw.go.jp/content/10804000/001663579.pdf）
+  - 「が５％効率化されると」（https://www.mhlw.go.jp/content/10804000/001663579.pdf）
+  - 「が10％効率化されると」（https://www.mhlw.go.jp/content/10804000/001663579.pdf）
+  - 「が20％効率化されると」（https://www.mhlw.go.jp/content/10804000/001663579.pdf）
+  - 「科技工の拡大など一定の効率化が進むことを前提に就業歯科技工士の需要推計を行った」（https://www.mhlw.go.jp/content/10804000/001663579.pdf）
+  - 「就業率の向上や歯科医療需要の変化、業務効率化の程度により幅があると考えられる」（https://www.mhlw.go.jp/content/10804000/001663579.pdf）
+  - 「短期的なコスト削減が、中長期的には自院の診療体制を損なう可能性があるという認識が必要です」（https://www.e-dentist.co.jp/contents/dental-technician-shortage-guide/）
+  - 「デジタル技工の意義は、単なる効率化にとどまりません」（https://www.e-dentist.co.jp/contents/dental-technician-shortage-guide/）
+- 項目9_決め方：
+  - 「潤滑油・グリース製造業（石油精製業によらないもの）」（https://www.e-stat.go.jp/index.php/stat-search/database?page=1&layout=dataset&iroha=9&toukei=00200553&statdisp_id=0004005689）
+  - 「今後、さらにDX推進・AI導入により歯科技工のデジタル化をさらに加速させるための新サービスを続々リリース予定」（https://acl-jp.com/%E6%97%A5%E6%9C%AC%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E5%8D%94%E4%BC%9A-%E5%88%86%E7%A7%91%E4%BC%9A-%E6%AC%A1%E4%B8%96%E4%BB%A3%E7%B5%8C%E5%96%B6%E8%80%85%E3%81%AE%E4%BC%9A%E3%83%AC/）
+  - 「株式会社ファインシステム :: IT導入補助金2025「IT導入支援事業者」および「ITツール」採択のお知らせ」（https://fine-system.co.jp/topics/post/202504071412/）
+  - 「IT導入補助金2025「IT導入支援事業者」および「ITツール」採択のお知らせ」（https://fine-system.co.jp/topics/post/202504071412/）
+  - 「この度、弊社は「IT導入補助金2025（サービス等生産性向上IT導入支援事業）」の「IT導入支援事業者」に採択されました」（https://fine-system.co.jp/topics/post/202504071412/）
+  - 「IT導入補助金の申請についてもサポートいたしますので、この機会にぜひ導入をご検討ください」（https://fine-system.co.jp/topics/post/202504071412/）
+  - 「IT導入補助金2025については、下記の公式サイトからご確認いただけます」（https://fine-system.co.jp/topics/post/202504071412/）
+  - 「IT導入補助金2025の詳細はこちら」（https://fine-system.co.jp/topics/post/202504071412/）
+  - 「当社は、事業再構築補助金、ものづくり補助金、IT導入補助金において、」（https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N）
+  - 「本サイト監修： 代表取締役 内木盛人（中小企業診断士）」（https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N）
+  - 「デジタル化・AI導入補助金（旧IT導入補助金）」（https://blog.mclink.co.jp/dental-lab-digitalization/）
+  - 「2026年度から、IT導入補助金は「デジタル化・AI導入補助金」に名称が変わりました」（https://blog.mclink.co.jp/dental-lab-digitalization/）
+  - 「デジタル化・AI導入補助金（旧：IT導入補助金）」（https://procon-hojyokin.com/shika2026/）
+  - 「デジタル化・AI導入補助金は、従来のIT導入補助金の流れを引き継ぎつつ、より高度なデジタル活用やAI導入まで対象を広げた制度です」（https://procon-hojyokin.com/shika2026/）
+  - 「トップページ｜デジタル化・AI導入補助金（旧IT導入補助金）」（https://procon-hojyokin.com/shika2026/）
+- 項目A_買っている道具：
+  - 「• CAD/CAMなど、デジタル技術を用いた歯科技工の拡大、新たな歯科材料の開発等、歯科技工が関」（https://www.mhlw.go.jp/content/10804000/001663579.pdf）
+  - 「⚫ 例えば、1日に義歯を数個作る人と、CAD/CAMを使って1日に100個のクラウンを作る人がおり、製作する歯科技工物の」（https://www.mhlw.go.jp/content/10804000/001663579.pdf）
+  - 「仮床試適、ブリッジの試適、金属歯冠修復、チタン冠、接着冠、根面被覆（根面板）、レジン前装冠、非金属歯冠修復、CAD／CAM冠、CAD／CAMインレー、」（https://www.mhlw.go.jp/content/10804000/001663579.pdf）
+  - 「○ CAD/CAM冠及びCAD/CAMインレーは増加傾向、その他は減少傾向である」（https://www.mhlw.go.jp/content/10804000/001663579.pdf）
+  - 「＜CAD/CAM冠、全部金属冠（小臼歯）の算定回数＞」（https://www.mhlw.go.jp/content/10804000/001663579.pdf）
+  - 「CAD/CAM冠 全部金属冠（金銀パラジウム合金） CAD/CAM冠の割合」（https://www.mhlw.go.jp/content/10804000/001663579.pdf）
+  - 「○ 全部金属冠（金銀パラジウム合金）は減少傾向にある一方で、CAD/CAM冠は大きく増加しており、令和６年」（https://www.mhlw.go.jp/content/10804000/001663579.pdf）
+  - 「にはCAD/CAM冠の算定回数が、約59％を占めている」（https://www.mhlw.go.jp/content/10804000/001663579.pdf）
+  - 「＜CAD/CAM冠、全部金属冠（大臼歯）の算定回数＞」（https://www.mhlw.go.jp/content/10804000/001663579.pdf）
+  - 「○ 全部金属冠（金銀パラジウム合金）は減少傾向である一方で、CAD/CAM冠は増加しており、令和６年は約28％」（https://www.mhlw.go.jp/content/10804000/001663579.pdf）
+  - 「・ CAD／CAMをはじめとした、歯科技工のデジタル化」（https://www.mhlw.go.jp/content/10804000/001663579.pdf）
+  - 「出典：「CAD/CAM冠の製作に要する時間および業務状況の評価 タイムスタディ調査による分析」」（https://www.mhlw.go.jp/content/10804000/001663579.pdf）
+  - 「＜CAD/CAM冠と全部鋳造冠の製作時間(分) ＞ ＜従来の印象と光学印象の作業時間(秒)＞」（https://www.mhlw.go.jp/content/10804000/001663579.pdf）
+  - 「CAD/CAM冠製作時間 全部鋳造冠製作時間」（https://www.mhlw.go.jp/content/10804000/001663579.pdf）
+  - 「＜CAD/CAM システム導入による日常の歯科技工業務への変化＞（複数回答）」（https://www.mhlw.go.jp/content/10804000/001663579.pdf）
+- 検索結果の抜粋：
+  - 「2 就業歯科衛生士・歯科技工士及び 歯科技工所 — 2 就業歯科衛生士・歯科技工士及び 歯科技工所 厚生労働省 PDF https://www.mhlw.go.jp > saikin > eisei > kekka2」（https://www.mhlw.go.jp/toukei/saikin/hw/eisei/20/dl/kekka2.pdf）
+  - 「2024年末現在の就業 歯科技工 士は3万1733人で — 2024年末現在の就業 歯科技工 士は3万1733人で 技工士ドットコム https://giko4.com > ニュース&コラム」（https://giko4.com/%E8%A1%9B%E7%94%9F%E8%A1%8C%E6%94%BF%E5%A0%B1%E5%91%8A%E4%BE%8B%E3%81%AE%E6%A6%82%E6%B3%812023/）
+  - 「【基礎項目】 回答者の 76.2％が個人立、60％が 歯科技工 士 1 ... — 【基礎項目】 回答者の 76.2％が個人立、60％が 歯科技工 士 1 ... 全国保険医団体連合会 PDF https://hodanren.doc-net.or.jp > uploads > 2019/09」（https://hodanren.doc-net.or.jp/wp-content/uploads/2019/09/250424gikou.pdf）
+  - 「歯科技工所 様はこちら - Alid3DP 矯正・小児歯科専門 3D ... — 歯科技工所 様はこちら - Alid3DP 矯正・小児歯科専門 3D ... アリッド株式会社 https://3dp.alid.co.jp > for-laboratory」（https://3dp.alid.co.jp/for-laboratory/）
+  - 「歯科技工所 におすすめ 補助金 TOP6 - 東京経営サポーター — 歯科技工所 におすすめ 補助金 TOP6 - 東京経営サポーター 東京経営サポーター https://www.tokyo-kst.jp > ものづくり補助金」（https://www.tokyo-kst.jp/repo02.html?srsltid=AY6E963WpehM8dq1PcucZ3JarwUyjF6nJhD39AlNEO4VMJRGN6XZdc4N）
+  - 「歯科技工所 のデジタル化｜ 補助金 を使い分ける3つの判断 — 歯科技工所 のデジタル化｜ 補助金 を使い分ける3つの判断 blog.mclink.co.jp https://blog.mclink.co.jp > dental-lab-digitalization」（https://blog.mclink.co.jp/dental-lab-digitalization/）
+  - 「歯科医院・ 歯科技工所 の設備投資支援制度【2026年最新版 ... — 歯科医院・ 歯科技工所 の設備投資支援制度【2026年最新版 ... procon-hojyokin.com https://procon-hojyokin.com > ブログ」（https://procon-hojyokin.com/shika2026/）
+  - 「歯科技工所 ！歯科医院！最大450万円！かなりの確率で ... — 歯科技工所 ！歯科医院！最大450万円！かなりの確率で ... YouTube https://www.youtube.com > watch」（https://www.youtube.com/watch?v=AyfVDv-swbE）
+
+## ジュエリー・貴金属加工工房（jewelry workshop）
+- 文脈：A条件。光造形プリンター・ロストワックスを使う小規模工房。オーナーが決裁
+- 項目2_払う困りごと：
+  - 「ジュエリー修理業界の市場動向と課題とは？注目企業10社もご紹介！ - 法人営業ハック｜新人から中堅社員まで必見」（https://biz-maps.com/media/%E3%82%B8%E3%83%A5%E3%82%A8%E3%83%AA%E3%83%BC%E4%BF%AE%E7%90%86%E6%A5%AD%E7%95%8C%E3%81%AE%E5%B8%82%E5%A0%B4%E5%8B%95%E5%90%91%E3%81%A8%E8%AA%B2%E9%A1%8C%E3%81%A8%E3%81%AF%EF%BC%9F%E6%B3%A8%E7%9B%AE/）
+  - 「一方、熟練職人の高齢化や技術継承など、事業者が抱える課題も少なくありません」（https://biz-maps.com/media/%E3%82%B8%E3%83%A5%E3%82%A8%E3%83%AA%E3%83%BC%E4%BF%AE%E7%90%86%E6%A5%AD%E7%95%8C%E3%81%AE%E5%B8%82%E5%A0%B4%E5%8B%95%E5%90%91%E3%81%A8%E8%AA%B2%E9%A1%8C%E3%81%A8%E3%81%AF%EF%BC%9F%E6%B3%A8%E7%9B%AE/）
+  - 「調べによる最新の企業情報と公表されている市場データをもとに、ジュエリー修理業界の市場規模や動向、課題を解説します」（https://biz-maps.com/media/%E3%82%B8%E3%83%A5%E3%82%A8%E3%83%AA%E3%83%BC%E4%BF%AE%E7%90%86%E6%A5%AD%E7%95%8C%E3%81%AE%E5%B8%82%E5%A0%B4%E5%8B%95%E5%90%91%E3%81%A8%E8%AA%B2%E9%A1%8C%E3%81%A8%E3%81%AF%EF%BC%9F%E6%B3%A8%E7%9B%AE/）
+  - 「そのため、店舗型には集客支援や顧客管理、加工工房には材料供給や生産管理など、事業形態に応じた営業提案が求められます」（https://biz-maps.com/media/%E3%82%B8%E3%83%A5%E3%82%A8%E3%83%AA%E3%83%BC%E4%BF%AE%E7%90%86%E6%A5%AD%E7%95%8C%E3%81%AE%E5%B8%82%E5%A0%B4%E5%8B%95%E5%90%91%E3%81%A8%E8%AA%B2%E9%A1%8C%E3%81%A8%E3%81%AF%EF%BC%9F%E6%B3%A8%E7%9B%AE/）
+  - 「一方、加工技術を持つ熟練職人の高齢化が進んでおり、人材の確保と技術継承も重要な課題です」（https://biz-maps.com/media/%E3%82%B8%E3%83%A5%E3%82%A8%E3%83%AA%E3%83%BC%E4%BF%AE%E7%90%86%E6%A5%AD%E7%95%8C%E3%81%AE%E5%B8%82%E5%A0%B4%E5%8B%95%E5%90%91%E3%81%A8%E8%AA%B2%E9%A1%8C%E3%81%A8%E3%81%AF%EF%BC%9F%E6%B3%A8%E7%9B%AE/）
+  - 「こうした変化は、貴金属やパーツの卸売業者、人材紹介会社、Web集客支援会社などにとって、新たな営業機会につながる可能性があります」（https://biz-maps.com/media/%E3%82%B8%E3%83%A5%E3%82%A8%E3%83%AA%E3%83%BC%E4%BF%AE%E7%90%86%E6%A5%AD%E7%95%8C%E3%81%AE%E5%B8%82%E5%A0%B4%E5%8B%95%E5%90%91%E3%81%A8%E8%AA%B2%E9%A1%8C%E3%81%A8%E3%81%AF%EF%BC%9F%E6%B3%A8%E7%9B%AE/）
+  - 「こうしたオンライン対応では、Webサイトへの集客に加え、問い合わせへの対応や修理品の配送管理も必要です」（https://biz-maps.com/media/%E3%82%B8%E3%83%A5%E3%82%A8%E3%83%AA%E3%83%BC%E4%BF%AE%E7%90%86%E6%A5%AD%E7%95%8C%E3%81%AE%E5%B8%82%E5%A0%B4%E5%8B%95%E5%90%91%E3%81%A8%E8%AA%B2%E9%A1%8C%E3%81%A8%E3%81%AF%EF%BC%9F%E6%B3%A8%E7%9B%AE/）
+  - 「一方、熟練職人の高齢化や後継者不足は、今後の事業継続にも関わる重要な課題です」（https://biz-maps.com/media/%E3%82%B8%E3%83%A5%E3%82%A8%E3%83%AA%E3%83%BC%E4%BF%AE%E7%90%86%E6%A5%AD%E7%95%8C%E3%81%AE%E5%B8%82%E5%A0%B4%E5%8B%95%E5%90%91%E3%81%A8%E8%AA%B2%E9%A1%8C%E3%81%A8%E3%81%AF%EF%BC%9F%E6%B3%A8%E7%9B%AE/）
+  - 「葬儀社業界の市場動向と課題とは？注目企業10社もご紹介」（https://biz-maps.com/media/%E3%82%B8%E3%83%A5%E3%82%A8%E3%83%AA%E3%83%BC%E4%BF%AE%E7%90%86%E6%A5%AD%E7%95%8C%E3%81%AE%E5%B8%82%E5%A0%B4%E5%8B%95%E5%90%91%E3%81%A8%E8%AA%B2%E9%A1%8C%E3%81%A8%E3%81%AF%EF%BC%9F%E6%B3%A8%E7%9B%AE/）
+  - 「花屋業界の市場動向と課題とは？注目企業10社もご紹介」（https://biz-maps.com/media/%E3%82%B8%E3%83%A5%E3%82%A8%E3%83%AA%E3%83%BC%E4%BF%AE%E7%90%86%E6%A5%AD%E7%95%8C%E3%81%AE%E5%B8%82%E5%A0%B4%E5%8B%95%E5%90%91%E3%81%A8%E8%AA%B2%E9%A1%8C%E3%81%A8%E3%81%AF%EF%BC%9F%E6%B3%A8%E7%9B%AE/）
+  - 「レンタルスペース業界の市場規模と課題とは？注目企業10社もご紹介」（https://biz-maps.com/media/%E3%82%B8%E3%83%A5%E3%82%A8%E3%83%AA%E3%83%BC%E4%BF%AE%E7%90%86%E6%A5%AD%E7%95%8C%E3%81%AE%E5%B8%82%E5%A0%B4%E5%8B%95%E5%90%91%E3%81%A8%E8%AA%B2%E9%A1%8C%E3%81%A8%E3%81%AF%EF%BC%9F%E6%B3%A8%E7%9B%AE/）
+  - 「ゴルフ業界の動向・課題とは？代表企業10社もご紹介」（https://biz-maps.com/media/%E3%82%B8%E3%83%A5%E3%82%A8%E3%83%AA%E3%83%BC%E4%BF%AE%E7%90%86%E6%A5%AD%E7%95%8C%E3%81%AE%E5%B8%82%E5%A0%B4%E5%8B%95%E5%90%91%E3%81%A8%E8%AA%B2%E9%A1%8C%E3%81%A8%E3%81%AF%EF%BC%9F%E6%B3%A8%E7%9B%AE/）
+  - 「旅館業界の市場動向と課題とは？ 代表企業10社もご紹介」（https://biz-maps.com/media/%E3%82%B8%E3%83%A5%E3%82%A8%E3%83%AA%E3%83%BC%E4%BF%AE%E7%90%86%E6%A5%AD%E7%95%8C%E3%81%AE%E5%B8%82%E5%A0%B4%E5%8B%95%E5%90%91%E3%81%A8%E8%AA%B2%E9%A1%8C%E3%81%A8%E3%81%AF%EF%BC%9F%E6%B3%A8%E7%9B%AE/）
+  - 「障がい者福祉業界の市場動向と課題とは？主要運営法人・企業10社も...」（https://biz-maps.com/media/%E3%82%B8%E3%83%A5%E3%82%A8%E3%83%AA%E3%83%BC%E4%BF%AE%E7%90%86%E6%A5%AD%E7%95%8C%E3%81%AE%E5%B8%82%E5%A0%B4%E5%8B%95%E5%90%91%E3%81%A8%E8%AA%B2%E9%A1%8C%E3%81%A8%E3%81%AF%EF%BC%9F%E6%B3%A8%E7%9B%AE/）
+  - 「警備業界の市場動向と課題とは？注目企業10社もご紹介」（https://biz-maps.com/media/%E3%82%B8%E3%83%A5%E3%82%A8%E3%83%AA%E3%83%BC%E4%BF%AE%E7%90%86%E6%A5%AD%E7%95%8C%E3%81%AE%E5%B8%82%E5%A0%B4%E5%8B%95%E5%90%91%E3%81%A8%E8%AA%B2%E9%A1%8C%E3%81%A8%E3%81%AF%EF%BC%9F%E6%B3%A8%E7%9B%AE/）
+- 項目3_目の高さ：
+  - 「板宿駅南出口から徒歩圏内に位置する、地域に密着した店舗型の事業拠点」（https://biz-maps.com/media/%E3%82%B8%E3%83%A5%E3%82%A8%E3%83%AA%E3%83%BC%E4%BF%AE%E7%90%86%E6%A5%AD%E7%95%8C%E3%81%AE%E5%B8%82%E5%A0%B4%E5%8B%95%E5%90%91%E3%81%A8%E8%AA%B2%E9%A1%8C%E3%81%A8%E3%81%AF%EF%BC%9F%E6%B3%A8%E7%9B%AE/）
+- 項目4_比較相手：
+  - 「、ものづくりをきちんと理解して、それをお客様に伝えることは変わらないと思うし、ithが選ばれる理由もそこにあると思います」（https://www.ateliermarriage.com/column/interview/85385?srsltid=AY6E963NIi4UR6DqXW5ThsmUf7lNB1Sfsh0xFKphdafVEmlGW37iuFTl）
+- 項目5_選ばれない理由：
+  - 「オーダーメイド制作、難易度の高い修理」（https://biz-maps.com/media/%E3%82%B8%E3%83%A5%E3%82%A8%E3%83%AA%E3%83%BC%E4%BF%AE%E7%90%86%E6%A5%AD%E7%95%8C%E3%81%AE%E5%B8%82%E5%A0%B4%E5%8B%95%E5%90%91%E3%81%A8%E8%AA%B2%E9%A1%8C%E3%81%A8%E3%81%AF%EF%BC%9F%E6%B3%A8%E7%9B%AE/）
+  - 「に工房があるため、承継後も引き続き仕入先のフォローアップなど、全面的にサポートをさせていただきます」（https://relay.town/entrustments/sugawaratakuzo_koubou）
+  - 「relayには、全国各地に事業承継をサポートする」（https://relay.town/entrustments/sugawaratakuzo_koubou）
+  - 「Q 婚約・結婚指輪はお客様の期待値も高いと思いますが、その中で大切にしていること、心がけていることを教えてください」（https://www.arts-crafts.co.jp/post-7427/）
+  - 「たとえば、難易度が高いオーダーがあっても、条件だけでは断りません」（https://www.ateliermarriage.com/column/interview/85385?srsltid=AY6E963NIi4UR6DqXW5ThsmUf7lNB1Sfsh0xFKphdafVEmlGW37iuFTl）
+  - 「週末は、アトリエのつくり手たちにオンラインでお客様の指輪制作をアドバイスするなどサポートも行う」（https://www.ateliermarriage.com/column/interview/85385?srsltid=AY6E963NIi4UR6DqXW5ThsmUf7lNB1Sfsh0xFKphdafVEmlGW37iuFTl）
+  - 「どちらの技法も高度な専門知識を要し、時間がかかるうえ、失敗すると多大なコストが発生します」（https://formlabs.com/jp/blog/3d-printed-jewelry/）
+  - 「生強度が高いため、線条細工などの細かい形状も高度に表現可能です」（https://formlabs.com/jp/blog/3d-printed-jewelry/）
+  - 「3Dプリンタで作るマスターモールドは、室温加硫（RTV）用の型や、より耐久性の高い高温加硫用の天然ゴム型などに使用できます」（https://formlabs.com/jp/blog/3d-printed-jewelry/）
+  - 「Form 4のようなプリンタのおかげで、小規模の独立系ジュエラーは、高い間接費や時間のかかる困難な学習を回避しながら、正確で一貫した生産を続けることができます」（https://formlabs.com/jp/blog/3d-printed-jewelry/）
+  - 「ジュエリー用の大規模な3Dプリンタはコストが高く、また、デザインのデジタル化もハードルが高いと考えられているため、3Dプリント製のジュエリーは今後広く受け入れられる可能性を秘めているにも関わらず、その市場規模はまだ小さいと言えます」（https://formlabs.com/jp/blog/3d-printed-jewelry/）
+- 項目6_聞いてくること：
+  - 「お問い合わせをすると、案件担当者とカジュアルに情報交換ができるようになります」（https://relay.town/entrustments/sugawaratakuzo_koubou）
+- 項目7_払う額：
+  - 「田中貴金属工業が公表している金価格の年次推移によると、金1gあたりの参考小売価格（税抜）の年平均は、2024年の11,718円から2025年には17,302円へと上昇しました」（https://biz-maps.com/media/%E3%82%B8%E3%83%A5%E3%82%A8%E3%83%AA%E3%83%BC%E4%BF%AE%E7%90%86%E6%A5%AD%E7%95%8C%E3%81%AE%E5%B8%82%E5%A0%B4%E5%8B%95%E5%90%91%E3%81%A8%E8%AA%B2%E9%A1%8C%E3%81%A8%E3%81%AF%EF%BC%9F%E6%B3%A8%E7%9B%AE/）
+- 項目8_導入後の変化：
+  - 「もうひとつは、さらに成長するためにコスト削減など生産管理的なことも考えていかなくてはいけない」（https://www.ateliermarriage.com/column/interview/85385?srsltid=AY6E963NIi4UR6DqXW5ThsmUf7lNB1Sfsh0xFKphdafVEmlGW37iuFTl）
+  - 「試着用のジュエリーはお客様の要望に応じて再度3Dプリントし、ロストワックス鋳造で製造することができますので、3Dプリントでカスタムジュエリーの製作費を大幅に削減できます」（https://formlabs.com/jp/blog/3d-printed-jewelry/）
+  - 「Formlabsの3Dプリンタでどれだけのコストと時間が削減できるのか、FormlabsのインタラクティブなROI計算ツールで是非ご確認ください」（https://formlabs.com/jp/blog/3d-printed-jewelry/）
+- 項目9_決め方：
+  - 「また、菅原さんは個人事業主としてニッコー・ファインメック株式会社と業務委託提携を結び、使用済みの小型家電から抽出された金を用いたエシカルジュエリーのブランド製作も受託」（https://relay.town/entrustments/sugawaratakuzo_koubou）
+- 項目A_買っている道具：
+  - 「CADデザインなどを組み合わせれば新しい展開が可能でしょう」（https://relay.town/entrustments/sugawaratakuzo_koubou）
+  - 「SLA光造形方式3Dプリントで、手作業での掘り出しが難しい複雑な形状を再現」（https://formlabs.com/jp/blog/3d-printed-jewelry/）
+  - 「「SLA光造形3Dプリントの高品質で宝飾品を造形できれば、3Dプリント製のパーツからマスターモールドに直接移行できます」とFormlabsのジュエリー部門のプロダクトマネージャー、Amos Dudleyは説明します」（https://formlabs.com/jp/blog/3d-printed-jewelry/）
+  - 「SLA光造形方式のデスクトップ型3Dプリンタも、その重要な構成要素の一つです」（https://formlabs.com/jp/blog/3d-printed-jewelry/）
+- 項目1_分母：記載なし（読んだ32頁・検索13回）
+
+## 金属加工・試作（小規模）（small metal machining workshop）
+- 文脈：A条件。従業員一桁の受託加工。社長が設備・ソフトを決める
+- 項目1_分母：
+  - 「法人の場合、法務局が発行した印鑑証明書（オンライン申請可）の原本、個人事業主の場合、地方公共団体が発行した印鑑登録証明書の原本（いずれも発行日より3ヶ月以内のもの）」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+- 項目2_払う困りごと：
+  - 「しかし、著しく変動する市場に対応するには更なる技術の研究、開発が求められ尚かつ、環境に対応した物作りが最重要課題になりました」（https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/）
+  - 「近年、製造業では人手不足や原材料費の高騰が」（https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/）
+  - 「課題となり、効率的な試作加工の選定が求められています」（https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/）
+  - 「(有)光沢は、創業25年のノウハウと設備を駆使し、アナログからデジタル技術を融合した生産体制により、お客様のニーズに合った」（https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/）
+  - 「| 経営課題解決メニュー | J-Net21[中小企業ビジネス支援サイト]」（https://j-net21.smrj.go.jp/solution/qa/marketanalysis/Q1078.html）
+  - 「SDGs宣言策定に向け、優先課題の絞り込みはどのように進めればよいでしょうか？」（https://j-net21.smrj.go.jp/solution/qa/marketanalysis/Q1078.html）
+  - 「これまでの金属加工技術は、経験、勘などによって支えられ日々の現場での改善の積み重ねによって蓄積されてきた部分が少なくなく、継承人材が不足する中で、技能の継承が大きな課題となっています」（https://j-net21.smrj.go.jp/solution/qa/marketanalysis/Q1078.html）
+  - 「そうなると従業員の質の転換が課題となりました」（https://www.new-ceo.jp/interview_part/no13/）
+  - 「そのような意味からも研究課題の方向を的確に定め，それを実施するとともに，結果を広報することが求められています」（https://www.new-ceo.jp/interview_part/no13/）
+  - 「そのためにデジタル技術を使おうとしており，例えば，現在進めている具体的な研究課題としては，マルチインテリジェンスといって，高度なセンサーを回転工具に取り付け，工具の温度や振動などリアルタイムに計測して，加工条件と加工器機の変化や加工精度との関係が把握できる機器の開発，また，機械加工には冷却用の油を沢山使っているのですが，その油についての計測はほとんどなされていないのですが，その情報を計測し，加工環境を「見える化」することなどを行っています」（https://www.new-ceo.jp/interview_part/no13/）
+  - 「これからは明らかに人手不足になりますし，その中でニーズも高度になり多様化してより厳しくなってきます」（https://www.new-ceo.jp/interview_part/no13/）
+  - 「そのため、どのような仕上がりになるかが具体的にイメージでき、実際に作った際の課題や改善点なども挙げやすくなるでしょう」（https://jampt.jp/column/column_1425/）
+  - 「実際に試作することで具体的なイメージがわきやすく、完成品を量産化する前段階でのコスト削減や課題改善などが可能になるでしょう」（https://jampt.jp/column/column_1425/）
+  - 「金属3Dプリンターは航空機部品に使える？金属3Dプリンターの基礎・メリット・課題を解説」（https://jampt.jp/column/column_1425/）
+  - 「自社の課題にあったITツールを導入し、」（https://it-shien.smrj.go.jp/applicant/subsidy/normal/）
+- 項目5_選ばれない理由：
+  - 「社会的ニーズの高い環境・マイクロ・ヒューマンロボット分野への試作・開発も手がけています」（https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/）
+  - 「難易度の高い物も対応！量産を前提とした試作加工を行い工程能力の達成を目指します」（https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/）
+  - 「研削加工にしろ非常に難易度の高い物となっています」（https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/）
+  - 「難易度の高い異形状部品の製造を行っております」（https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/）
+  - 「スタンスがお客様より高い評価を得ており、その信頼が多くのご注文に」（https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/）
+  - 「後藤精機は1970年の創業以来、とりわけ精度と形状に高い要件が求められる光学・測定機器分野において切削加工技術を培ってまいりました」（https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/）
+  - 「このような事業姿勢は高く評価され，これまでに「KANSAIモノづくり元気企業100社」，「元気なモノ作り中小企業300社」などに選定されたことを初めとして，中小企業庁からの数々の表彰や，更にはグッドデザイン・ベスト100受賞など，高いレベルの評価・開発技術をもとに、差別化をキイワードに新しい経営の形を目指しておられます」（https://www.new-ceo.jp/interview_part/no13/）
+  - 「ただ，自社製品といったときに，自ら持っておられる高い技術を活かすのでなく，技術レベルが小さく（古いものに）なっている場合も多く見られるのですが」（https://www.new-ceo.jp/interview_part/no13/）
+  - 「今，自社製品と自社技術の二つをあげられましたが，高い自社技術を売りにすることが更なる発展のためにも重要ではないでしょうか」（https://www.new-ceo.jp/interview_part/no13/）
+  - 「しかし、加工の自由度が高い反面、事前のプログラミングには一定の技量が必要となり、また加工時間が長くコストが高めなのが難点でしょう」（https://jampt.jp/column/column_1425/）
+  - 「中小企業・小規模事業者等のみなさまが自社の課題やニーズに合ったITツールを導入するための経費の一部を補助することで、みなさまの労働生産性の向上をサポートするものです」（https://it-shien.smrj.go.jp/applicant/subsidy/normal/）
+  - 「さらに、認定を受けた企業が、より高い水準の取組みを行い一定の基準を満たすと、特例認定（プラチナくるみん認定）を受けることができます」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「さらに、認定を受けた企業が、より高い水準の取組みを行い一定の基準を満たすと、特例認定（プラチナえるぼし認定）を受けることができます」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「お客様の受発注情報と工程情報を一元管理し、製造工程の「見える化」を実現して生産効率向上を強力にサポートします」（https://shoryokuka.jp/subsidy/ithojokin/）
+  - 「会計・販売・給与・税務の豊富なラインアップで企業活動をサポート」（https://shoryokuka.jp/subsidy/ithojokin/）
+- 項目6_聞いてくること：
+  - 「詳しくはお問い合わせ、もしくはカタログをご覧ください」（https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/）
+  - 「詳しくはお問い合わせ、またはカタログをダウンロードしてください」（https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/）
+  - 「→ 回避策：ベンダーに「交付決定まで契約できない」と明示し、デモ・無料トライアルに留める」（https://digital-ai-hojokin.jp/articles/seizou-ai-hojokin/）
+  - 「デジタル化・AI導入補助金のご相談やお問い合わせは、こちらのフォームにて承っております」（https://www.cpu-net.co.jp/form/itsubsidy.html）
+- 項目7_払う額：
+  - 「短納期、低価格、高精度でユーザのニーズに合わせて対応可能 独自の技術を駆使し１ｍ級の大型注型も得意」（https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/）
+  - 「第6ステップ：価格を設定する」（https://j-net21.smrj.go.jp/solution/qa/marketanalysis/Q1078.html）
+  - 「要望や3DCADデータをもとに、工程・価格・納期などを詳細にした見積りを作成してもらいましょう」（https://jampt.jp/column/column_1425/）
+  - 「5万円以上150万円未満」（https://it-shien.smrj.go.jp/applicant/subsidy/normal/）
+  - 「150万円以上450万円以下」（https://it-shien.smrj.go.jp/applicant/subsidy/normal/）
+  - 「5万円～150万円未満」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「150万円～450万円以下」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「（下限なし）～350万円」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「うち、～50万円部分」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「うち、50万円超～350万円部分」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「(a) 150万円未満の補助金を申請しようとする者であって、IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者（（※1)に掲げる適用外の者は除く）は、以下の要件を全て満たす、交付申請時点の翌事業年度以降3年間の事業計画を策定し、実行すること」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「(b) 150万円以上の補助金を申請しようとする者（（※1）に掲げる適用外の者は除く）は、以下の要件を全て満たす、交付申請時点の翌事業年度以降3年間の事業計画を策定し、実行すること」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「(c) 150万円以上の補助金を申請しようとする者であって、IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者（（※1）に掲げる適用外の者は除く）は、以下の要件を全て満たす、交付申請時点の翌事業年度以降3年間の事業計画を策定し、実行すること」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「補助金申請額150万円未満の申請者であって、IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者以外は、以下の要件を全て満たす、交付申請時点の翌事業年度以降3年間の事業計画を策定し、実行していること」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「補助金申請額150万円以上の申請者であって、IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者以外は、以下の要件を全て満たす、交付申請時点の翌事業年度以降3年間の事業計画を策定し、実行していること」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+- 項目8_導入後の変化：
+  - 「短納期、コストの削減も実現し、グローバルな単価でご提供いたします」（https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/）
+  - 「試作加工とは？営業担当者必見のコスト削減に効く方法」（https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/）
+  - 「試作加工の基礎から、コスト削減につながる工法選びのポイント、活用事例までをわかりやすく解説！」（https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/）
+  - 「特に、営業担当者がコスト削減や納期短縮を提案する際、試作加工の基礎知識を」（https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/）
+  - 「この記事では、試作加工の基礎から、コスト削減につながる工法選びのポイント、」（https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/）
+  - 「CAD・CAMによりお見積もり、加工、洗浄、検査、梱包を効率よく実施し、データの活用による効率化を図り、それぞれの場面で最適な加工方法を選択しつつ最も精度良く、効率良く加工できる方法で、一品ずつお客様のご要望に応じて、丹念に精密に、作り上げていきます」（https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/）
+  - 「短納期、コストの削減も実現しグローバルな単価でご提供いたします」（https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/）
+  - 「リードタイムの削減について様々なご提案が可能です」（https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/）
+  - 「接客で売上アップ「スタッフにも体験してもらおう」（相談室12回目）」（https://j-net21.smrj.go.jp/solution/qa/marketanalysis/Q1078.html）
+  - 「業種・業態に共通する5つの手法（売上アップ1回目）」（https://j-net21.smrj.go.jp/solution/qa/marketanalysis/Q1078.html）
+  - 「なぜCO₂排出量削減が求められるのでしょうか？」（https://j-net21.smrj.go.jp/solution/qa/marketanalysis/Q1078.html）
+  - 「また、製作や設計変更にかかる時間の削減により、人件費を抑えられるのも大きな魅力でしょう」（https://jampt.jp/column/column_1425/）
+  - 「さらに、金属3Dプリンターでは、大きさにもよりますがいくつかの候補となる形を1回で造形するカスタマイゼーションも可能なので、より効果的にコストを削減できます」（https://jampt.jp/column/column_1425/）
+  - 「また、従来の木型を使用する砂型鋳造ではコスト削減などに限度があったことから、鋳造用砂型3Dプリンターが注目されています」（https://jampt.jp/column/column_1425/）
+  - 「実際に試作することで具体的なイメージがわきやすく、完成品を量産化する前段階でのコスト削減や課題改善などが可能になるでしょう」（https://jampt.jp/column/column_1425/）
+- 項目9_決め方：
+  - 「第13回対談：「計るを活かしてお客様とつながり続ける新しいビジネスの構築 －精密加工技術と計測評価技術をコアに特別の存在を目指して－」<br />株式会社山本金属製作所 代表取締役社長 山本 憲吾 氏｜新鋭経営会」（https://www.new-ceo.jp/interview_part/no13/）
+  - 「株式会社山本金属製作所 代表取締役社長 山本 憲吾 氏」（https://www.new-ceo.jp/interview_part/no13/）
+  - 「父親と一緒になって，門前払いも覚悟で大学巡りをしました」（https://www.new-ceo.jp/interview_part/no13/）
+  - 「新しい機能が追加されたモデルや付加価値が付いたものなどが次々とリリースされており、この技術進歩によりますます高機能化が進むと考えられるでしょう」（https://jampt.jp/column/column_1425/）
+  - 「デジタル化・AI導入補助金（旧IT導入補助金）は、こうした課題に対応するために、中小企業・小規模事業者等がITツール（ソフトウェア、サービス等）を導入する際にかかる経費の一部を補助して、生産性向上を図ることを目的としています」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「※IT導入補助金2023の通常枠、デジタル化基盤導入枠（複数社連携ＩＴ導入類型）、またはIT導入補助金2024,IT導入補助金の通常枠、複数社連携IT導入枠の交付を受けている場合は、１年後の労働生産性を4％以上向上させること」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「(a) 150万円未満の補助金を申請しようとする者であって、IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者（（※1)に掲げる適用外の者は除く）は、以下の要件を全て満たす、交付申請時点の翌事業年度以降3年間の事業計画を策定し、実行すること」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「(c) 150万円以上の補助金を申請しようとする者であって、IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者（（※1）に掲げる適用外の者は除く）は、以下の要件を全て満たす、交付申請時点の翌事業年度以降3年間の事業計画を策定し、実行すること」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「IT導入補助金2022から2025の決定を受けた事業者の場合、加点の要件が下記とは異なりますので、必ず公募要項でご確認下さい」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「補助金申請額150万円未満の申請者であって、IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者以外は、以下の要件を全て満たす、交付申請時点の翌事業年度以降3年間の事業計画を策定し、実行していること」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「補助金申請額150万円以上の申請者であって、IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者以外は、以下の要件を全て満たす、交付申請時点の翌事業年度以降3年間の事業計画を策定し、実行していること」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「IT導入補助金2034又はIT導入補助金2025において交付決定を受けたソフトウェアのプロセスと、今回導入するソフトウェアが有するプロセスが重複する事業者」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「IT導入補助金2024以降において賃金引上げ計画による加点を受けたうえで採択されたにも関わらず、申請した加点要件を達成できなかった事業者（やむを得ない理由によるものを除く」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「※令和8年1月時点では、ものづくり・商業・サービス生産性向上促進補助金（第17次公募以降）、小規模事業者持続化補助金（第15回公募以降）、事業承継・引継ぎ補助金（第8次公募以降）、成長型中小企業等研究開発支援事業（Go-Tech事業）（令和6年度公募以降）、事業再構築補助金（第12回公募）、中小企業省力化投資補助事業（第1回公募以降）」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+- 項目A_買っている道具：
+  - 「●『光造形（３Dプリンター）について』」（https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/）
+  - 「また、早期より光造形を取り入れ、ご利用のお客様より」（https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/）
+  - 「■光造形(3Dプリンタ)」（https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/）
+  - 「FDM、光造形、粉体造形など、社内＆ネットワークにより、ニーズに合った造形を提供可能です」（https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/）
+  - 「■試作金型（NAK)、量産金型、成形、ABS樹脂積層造形（FDM)、」（https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/）
+  - 「CAD・CAMによりお見積もり、加工、洗浄、検査、梱包を効率よく実施し、データの活用による効率化を図り、それぞれの場面で最適な加工方法を選択しつつ最も精度良く、効率良く加工できる方法で、一品ずつお客様のご要望に応じて、丹念に精密に、作り上げていきます」（https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/）
+  - 「ダイキャスト加工、SLM（金属3Dプリンター）加工など」（https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/）
+  - 「◎樹脂加工：切削・粉体造形、3Dプリンター加工、」（https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/）
+  - 「このため、NC複合加工機や3Dプリンターなど高機能化した加工設備の導入や活用といった一定の技術力・設備の保有を前提とした上での競争力が問われる状況が見受けられるようになっています」（https://j-net21.smrj.go.jp/solution/qa/marketanalysis/Q1078.html）
+  - 「造るものの変化は，電卓をたたいて座標を出していた簡単な形状の段階からCADが出てきたのですが，更に高度で複雑なものつくりには，CAMが無いと仕事ができないということでCAMを入れることになりました」（https://www.new-ceo.jp/interview_part/no13/）
+  - 「従来の作業者で，テープで動かしていたものが，CADからCAMに落とし込むなどの変化には対応できなかったり，拒否反応があったりする状況を迎えました」（https://www.new-ceo.jp/interview_part/no13/）
+  - 「金属3Dプリンターを用いた金属加工試作！加工の種類や依頼の流れを紹介！ | 日本積層造形株式会社」（https://jampt.jp/column/column_1425/）
+  - 「金属3Dプリンター」（https://jampt.jp/column/column_1425/）
+  - 「金属3Dプリンターを用いた金属加工試作！加工の種類や依頼の流れを紹介！」（https://jampt.jp/column/column_1425/）
+  - 「3DCADデータさえあれば、短期間で金属を加工できる金属3Dプリンターは、近年海外を中心に普及しており、国内でも活用が始まっています」（https://jampt.jp/column/column_1425/）
+- 検索結果の抜粋：
+  - 「試作加工 - メーカー・企業35社の業務用製品ランキング — 試作加工 - メーカー・企業35社の業務用製品ランキング 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 試作加工」（https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C%E5%8A%A0%E5%B7%A5/）
+- 項目3_目の高さ：記載なし（読んだ38頁・検索13回）
+- 項目4_比較相手：記載なし（読んだ38頁・検索13回）
+
+## プラスチック・樹脂加工（小規模）（small plastics fabrication）
+- 文脈：A条件の小規模加工業
+- 項目1_分母：
+  - 「都道府県・大都市別企業数、常用雇用者数、従業者総数(22KB)」（https://www.chusho.meti.go.jp/koukai/chousa/chu_kigyocnt/）
+  - 「市区町村別企業数(100KB)」（https://www.chusho.meti.go.jp/koukai/chousa/chu_kigyocnt/）
+  - 「産業別規模別企業数(21KB)」（https://www.chusho.meti.go.jp/koukai/chousa/chu_kigyocnt/）
+  - 「2021年の経済センサス活動調査によると、製造業の都市別事業所数は全国で5番目に多い」（https://journal.meti.go.jp/hotperson/34550/）
+  - 「法人の場合、法務局が発行した印鑑証明書（オンライン申請可）の原本、個人事業主の場合、地方公共団体が発行した印鑑登録証明書の原本（いずれも発行日より3ヶ月以内のもの）」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+- 項目2_払う困りごと：
+  - 「【見積り10分、納期1日、プラスチック加工をDXで！ 樹脂の課題を超短納期で解決します】」（https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/）
+  - 「プラスチック・樹脂切削加工 課題解決＆製品 事例集」（https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/）
+  - 「課題解決事例『その悩み“加工”で解決』『その悩み“素材”で解決』」（https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/）
+  - 「年間400件の顧客訪問から、中小企業特有の課題解決が設備投資だけでは不可能だと気づき、中小企業診断士を取得」（https://mono-sozo.com/archives/2544）
+  - 「石油由来のプラスチックの存在意義が問われる中、どうしたら社会課題の解決に役立てるのか――」（https://journal.meti.go.jp/hotperson/34550/）
+  - 「――実際に入社してみて経営の課題も見えてきましたか」（https://journal.meti.go.jp/hotperson/34550/）
+  - 「その保管場所の確保や環境への影響などが地域の課題となっていました」（https://journal.meti.go.jp/hotperson/34550/）
+  - 「DXの力を借りながら効率化を図り、独自商品を開発」（https://journal.meti.go.jp/hotperson/34550/）
+  - 「そこにDXの力を借りながら効率化を図っていく」（https://journal.meti.go.jp/hotperson/34550/）
+  - 「ただ、課題もあります」（https://journal.meti.go.jp/hotperson/34550/）
+  - 「人手不足の状況は変わらないので、あと数名は採用したい」（https://kanagata-shimbun.com/202306_konohito/）
+  - 「生産資産の金型管理こそDX ITOFROM 李 東烈社長【この人に聞く】」（https://kanagata-shimbun.com/202306_konohito/）
+  - 「1990年代後半には、 CAD/CAMとNC工作機械と刃物が同時に一大進化を遂げ、今までの重切削と放電加工中心の考え方が根本的に変わり、それまで蓄積してきた加工のノウハウは全て陳腐化し、国内外の全ての金型メーカーは、同時に高速切削という課題に直面しました」（https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html）
+  - 「そこで、金型メーカーとしての生き残りを賭けて、国内で製品の量産や試作が行なわれている分野（内需）をターゲットに、お客様が実現できていない技術的な課題（新しい樹脂、今まで金属だったものが新たに樹脂化される製品、量産工程やサイクルタイムの大幅な短縮、意匠面の微細加工等）に対応する高機能金型の研究開発や生産技術開発に取り組み、高付加価値のある製品・技術を国内で育成し、これらを国外においても展開することを模索しています」（https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html）
+  - 「国内のお客様の課題を解決するソリューション提案は、付加価値として認めていただけます」（https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html）
+- 項目3_目の高さ：
+  - 「地域を支える曲げ加工のプロフェッショナル 〜川端製作所 川端修敬社長インタビュー①」（https://mono-sozo.com/archives/2544）
+  - 「No.60 | 社長インタビュー」（https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html）
+  - 「3DPCお役立ちブログ」（https://www.3dpc.co.jp/articles/injection-molding-vs-3d-printer）
+- 項目5_選ばれない理由：
+  - 「■部品加工の工程増加によって高い精度が出せない」（https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/）
+  - 「・耐熱、耐薬品が高い！」（https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/）
+  - 「多彩な要望に応じる技術とサポートのもと、製造・検査を行い、」（https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/）
+  - 「当社は、昭和43年に創業して以来、長年にわたりクオリティの高いサービス」（https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/）
+  - 「1個から数千個までの試作・量産に対応し、材質提案や金属から樹脂への置き換え提案など、品質・コスト・納期の最適化をサポートします」（https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/）
+  - 「「製造・組み立て」がもちろん核になるのですが、その一本足だけではなく、付加価値の高い企画や販売にも力を入れ、複数の柱で会社を経営していかなくてはなりません」（https://journal.meti.go.jp/hotperson/34550/）
+  - 「微細加工の大型化に対応 工作機械の「マザーマシン」として世界で高い評価を得ている安田工業」（https://kanagata-shimbun.com/202306_konohito/）
+  - 「デジタルエンジニアリングと擦り合わせ技術を融合して、金型の機能を高度化する、例えば「工程複合金型」「超高速生産用金型」などの付加価値の高い金型を作れることです」（https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html）
+  - 「立体的造形力と創造力を持ち、3次元CAD/CAMを使いこなせる、レベルの高い金型設計者をどう育てるかです」（https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html）
+  - 「その結果、金型の製造には通常、4～8週間を要し、成形する部品の形状や複雑さによって、製作費は安くて$2,000、高いものになると＄100,000以上となることがあります」（https://formlabs.com/jp/blog/low-volume-injection-molding/）
+  - 「型を自社内で製作でき、生産性の高い射出成形と組み合わせることによって、一般的な熱可塑性材料で作る一連の製品を僅か数日で完成できるようになります」（https://formlabs.com/jp/blog/low-volume-injection-molding/）
+  - 「3Dプリントした射出成形用金型は、実製品用の材料を使ってプリントする機能確認用のプロトタイプ、試験的生産用のパーツ、実製品パーツを少量またはカスタム製造するのに、製作期間が短く費用対効果の高い製法となります」（https://formlabs.com/jp/blog/low-volume-injection-molding/）
+  - 「金型の表面形状はそのまま成形品に反映されるため、光造形の特徴である平滑な表面と非常に高い造形精度、そして脱型も簡単に行える点は大きなメリットとなります」（https://formlabs.com/jp/blog/low-volume-injection-molding/）
+  - 「また、アルミニウムは鉄に比べて熱伝導率が高いため冷却回路の必要性が低く、金型設計を簡素化しつつ早いサイクルで成形作業を回し続けることができます」（https://formlabs.com/jp/blog/low-volume-injection-molding/）
+  - 「要するに、高い効率性と低いパーツ単価を生み出すための射出成形法と金型の種類は生産規模によって異なります」（https://formlabs.com/jp/blog/low-volume-injection-molding/）
+- 項目6_聞いてくること：
+  - 「※新規のお取引希望の方は、弊社HPのお問い合わせフォームよりご連絡ください」（https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/）
+  - 「【弊社HPお問い合わせフォームURL】https://www.plaport.co.jp/estimate/」（https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/）
+  - 「詳しくはお問い合わせ、またはカタログをダウンロードしてください」（https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/）
+  - 「お打ち合わせやお問い合わせをいただいた内容を元に材料の検討を進め、」（https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/）
+  - 「詳しくはお問い合わせ、もしくはカタログをご覧ください」（https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/）
+  - 「「どのような加工ができますか？」他、株式会社ビー・ティ・アイのFAQ紹介」（https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/）
+- 項目7_払う額：
+  - 「日本・北米・中国・タイの4所で、現地法人を中核とする国際分業を展開して、現地との価格（コスト）格差を是正しつつ各地域のマーケットに対応し、現地で他社製の金型も含んだ金型の修理と改造を引き受ける金型の総合救急病院としてやっていく、という方針でとにかく自立させる」（https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html）
+  - 「小物のプラスチック製品を製作する場合、切削加工では、金型のような高額な初期費用が不要ですが、樹脂ブロックを1個ずつ削っていくため、加工単価として数千～数万円かかります」（https://injection-lab.com/technology/2106-2.html）
+  - 「例えば、単価7,000円の切削部品を200個作る場合、総額は140万円です」（https://injection-lab.com/technology/2106-2.html）
+  - 「一方、簡易金型（仮に型費100万円、成形単価500円）で作る場合、総額は110万円となります」（https://injection-lab.com/technology/2106-2.html）
+  - 「この時点で30万円のコストダウンになり、さらに追加発注があれば差は広がる一方です」（https://injection-lab.com/technology/2106-2.html）
+  - 「当社の「カセット型」サービスでは、通常の金型製作と比較して初期費用を最大50%削減、納期を最短2週間まで短縮可能です」（https://injection-lab.com/technology/2106-2.html）
+  - 「3Dプリンターの価格相場はいくら？小型10万円〜業務用・大型機まで比較 - 株式会社井上企画」（https://www.inouetimber.co.jp/blog/3d-printer-price/）
+  - 「3Dプリンターの価格相場はいくら？小型10万円〜業務用・大型機まで比較」（https://www.inouetimber.co.jp/blog/3d-printer-price/）
+  - 「3Dプリンターの導入を検討し始めたとき、まず直面するのが「一体いくらで見積もればいいのか」という価格の壁ではないでしょうか」（https://www.inouetimber.co.jp/blog/3d-printer-price/）
+  - 「3Dプリンターの価格相場はいくら？業務用から大型機まで解説」（https://www.inouetimber.co.jp/blog/3d-printer-price/）
+  - 「小型・デスクトップ型（10万〜100万円）」（https://www.inouetimber.co.jp/blog/3d-printer-price/）
+  - 「中型・産業用（100万〜1,000万円）」（https://www.inouetimber.co.jp/blog/3d-printer-price/）
+  - 「大型・ペレット式造形機（1,000万〜5,000万円以上）」（https://www.inouetimber.co.jp/blog/3d-printer-price/）
+  - 「3Dプリンターの価格は、想定する造形サイズ、必要とされる造形精度、そして使用する材料の形態（フィラメントかペレットか等）によって大きく異なります」（https://www.inouetimber.co.jp/blog/3d-printer-price/）
+  - 「（10万〜100万円）」（https://www.inouetimber.co.jp/blog/3d-printer-price/）
+- 項目8_導入後の変化：
+  - 「・NCカッティングマシンを使用し、「時間短縮」「多数操作」を実現！」（https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/）
+  - 「父親の代に様々な設備投資を行って効率化を図ってきましたが、売り上げは頭打ち」（https://journal.meti.go.jp/hotperson/34550/）
+  - 「新品のプラスチックと比較して、最大約 36％の CO2 削減に寄与し、石灰岩由来のエコプラスチックと比較しても約 20％の CO2 削減に寄与します」（https://journal.meti.go.jp/hotperson/34550/）
+  - 「DXの力を借りながら効率化を図り、独自商品を開発」（https://journal.meti.go.jp/hotperson/34550/）
+  - 「そこにDXの力を借りながら効率化を図っていく」（https://journal.meti.go.jp/hotperson/34550/）
+  - 「500から10,000点の製造を行う中規模生産プロジェクトの場合は、アルミ製の金型を機械加工で製作しても金型製作の固定費を削減することができます」（https://formlabs.com/jp/blog/low-volume-injection-molding/）
+  - 「アルミであれば鉄と比較して5倍から10倍早く機械加工できる上、使用期間中の劣化も軽微なものであるため、製作期間の短縮とランニングコスト削減を同時に実現できます」（https://formlabs.com/jp/blog/low-volume-injection-molding/）
+  - 「このウェビナーでは、射出成形プロセスで光造形（SLA）3Dプリント金型を使用して、コストを削減し、リードタイムを短縮し、より優れた製品を市場に投入する方法をご紹介します」（https://formlabs.com/jp/blog/low-volume-injection-molding/）
+  - 「Formlabsの3Dプリンターを使用して少量の射出成形金型を製造することで、アルミニウムの金型を切削する場合に比べてコスト、労力、時間が削減でき、産業用射出成形機Babyplastと組み合わせでシームレスに使用できます」（https://formlabs.com/jp/blog/low-volume-injection-molding/）
+  - 「3Dプリントと少量射出成形を開発プロセスに組み込むことで、製品開発を加速し、コストと製作期間を削減し、より高品質な製品を市場に送り出すことが可能です」（https://formlabs.com/jp/blog/low-volume-injection-molding/）
+  - 「この記事を読み終える頃には、迷いやすい工法選定の基準がクリアになり、大幅なトータルコストの削減と、スムーズな量産立ち上げを実現するための「最適な発注判断」ができるようになっているはずです」（https://injection-lab.com/technology/2106-2.html）
+  - 「当社の「カセット型」サービスでは、通常の金型製作と比較して初期費用を最大50%削減、納期を最短2週間まで短縮可能です」（https://injection-lab.com/technology/2106-2.html）
+  - 「「モノを作って終わり」ではなく、「完成品として使える状態で納品される」ことが、調達担当者様の管理工数削減に直結します」（https://injection-lab.com/technology/2106-2.html）
+  - 「大型機では材料使用量が数百キログラム単位に及ぶため、ペレット材を活用することで材料コストを従来の1/5〜1/10程度まで大幅に削減できるという強みがあります」（https://www.inouetimber.co.jp/blog/3d-printer-price/）
+  - 「英国Photocentric社「LC Magna」と「Dental Model」樹脂が、アライナーや義歯床模型の製作をどう変えるのか？高精度・量産・コスト削減を実現するデジタルデンティストリーの最前線を紹介」（https://www.3dpc.co.jp/articles/injection-molding-vs-3d-printer）
+- 項目9_決め方：
+  - 「販路拡大、情報共有、人材育成を中心に社内改革を進めるなかで、堤工業が目指す理想像について、代表取締役の栗原良一氏（以下栗原社長）に話をうかがっていく」（https://mono-sozo.com/archives/2544）
+  - 「堤工業株式会社 本社工場にて 代表取締役 栗原良一氏（右側） 前代表取締役 栗原武氏（左側）」（https://mono-sozo.com/archives/2544）
+  - 「23年から企画開発を担当する責任者を任され、数年後をめどに代表取締役社長を引き継ぐことができたらと思っています」（https://journal.meti.go.jp/hotperson/34550/）
+  - 「【鳥瞰蟻瞰】枚岡合金工具代表取締役社長・古芝義福氏 「3S活動のカギはぶれない姿勢とビジョン」」（https://kanagata-shimbun.com/202306_konohito/）
+  - 「短期用射出成形は、限定的な数量で生産する実製品用パーツや、マス・マーケット向けのオフィシャルリリースに先駆けたテスト製品のパイロット生産等での活用にも非常に有効です」（https://formlabs.com/jp/blog/low-volume-injection-molding/）
+  - 「デジタル化・AI導入補助金（旧IT導入補助金）は、こうした課題に対応するために、中小企業・小規模事業者等がITツール（ソフトウェア、サービス等）を導入する際にかかる経費の一部を補助して、生産性向上を図ることを目的としています」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「※IT導入補助金2023の通常枠、デジタル化基盤導入枠（複数社連携ＩＴ導入類型）、またはIT導入補助金2024,IT導入補助金の通常枠、複数社連携IT導入枠の交付を受けている場合は、１年後の労働生産性を4％以上向上させること」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「(a) 150万円未満の補助金を申請しようとする者であって、IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者（（※1)に掲げる適用外の者は除く）は、以下の要件を全て満たす、交付申請時点の翌事業年度以降3年間の事業計画を策定し、実行すること」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「(c) 150万円以上の補助金を申請しようとする者であって、IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者（（※1）に掲げる適用外の者は除く）は、以下の要件を全て満たす、交付申請時点の翌事業年度以降3年間の事業計画を策定し、実行すること」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「IT導入補助金2022から2025の決定を受けた事業者の場合、加点の要件が下記とは異なりますので、必ず公募要項でご確認下さい」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「補助金申請額150万円未満の申請者であって、IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者以外は、以下の要件を全て満たす、交付申請時点の翌事業年度以降3年間の事業計画を策定し、実行していること」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「補助金申請額150万円以上の申請者であって、IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者以外は、以下の要件を全て満たす、交付申請時点の翌事業年度以降3年間の事業計画を策定し、実行していること」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「IT導入補助金2034又はIT導入補助金2025において交付決定を受けたソフトウェアのプロセスと、今回導入するソフトウェアが有するプロセスが重複する事業者」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「IT導入補助金2024以降において賃金引上げ計画による加点を受けたうえで採択されたにも関わらず、申請した加点要件を達成できなかった事業者（やむを得ない理由によるものを除く」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+- 項目A_買っている道具：
+  - 「1995年よりマシニングセンタ－及び3D・CAD・CAMを導入し、お客様に満足して頂ける製品作りを目指します」（https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/）
+  - 「同社は近年、CAD/CAMのほか、ロボットシミュレーション、計測、積層技術など幅広い分野のソフトウェアを拡充し、生産現場の自動化・省…」（https://kanagata-shimbun.com/202306_konohito/）
+  - 「CAD/CAMとCNC制御の工作機械の普及により、金型の製造は特殊技能（熟練工のノウハウと職人芸）から装置産業に変化しました」（https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html）
+  - 「1990年代後半には、 CAD/CAMとNC工作機械と刃物が同時に一大進化を遂げ、今までの重切削と放電加工中心の考え方が根本的に変わり、それまで蓄積してきた加工のノウハウは全て陳腐化し、国内外の全ての金型メーカーは、同時に高速切削という課題に直面しました」（https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html）
+  - 「立体的造形力と創造力を持ち、3次元CAD/CAMを使いこなせる、レベルの高い金型設計者をどう育てるかです」（https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html）
+  - 「私どもは、CAD/CAMというパッケージを持っていますが、金型のことを知っているかというと、システムを提供する側ですからお客様の中まで立ち入れないですし、知ることも難しいというジレンマがあります」（https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html）
+  - 「金型はものづくりの、特に量産のツールですが、CAD/CAMもお客様に課題があってたどりつけない部分をカバーするためのツールということでは、金型と同じです」（https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html）
+  - 「3次元CAD/CAMと、解析やラピッドプロトタイピング（特に金属系）から意匠面の微細加工までを一貫して使っていくシステムあたりは、私もNDESさんと一緒に構築していきたいと考えています」（https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html）
+  - 「光造形（SLA）方式の3Dプリント技術は、非常に有効な成形技法です」（https://formlabs.com/jp/blog/low-volume-injection-molding/）
+  - 「金型の表面形状はそのまま成形品に反映されるため、光造形の特徴である平滑な表面と非常に高い造形精度、そして脱型も簡単に行える点は大きなメリットとなります」（https://formlabs.com/jp/blog/low-volume-injection-molding/）
+  - 「光造形方式3Dプリントは、高密度かつ完全な等方性をもって化学結合されるため、異方性と共に積層痕の凹凸形状が造形物表面に残る」（https://formlabs.com/jp/blog/low-volume-injection-molding/）
+  - 「このウェビナーでは、射出成形プロセスで光造形（SLA）3Dプリント金型を使用して、コストを削減し、リードタイムを短縮し、より優れた製品を市場に投入する方法をご紹介します」（https://formlabs.com/jp/blog/low-volume-injection-molding/）
+  - 「選択したCADソフトウェアでパーツ製造用の金型をデザインします」（https://formlabs.com/jp/blog/low-volume-injection-molding/）
+  - 「Formlabsの3Dプリンターを使用して少量の射出成形金型を製造することで、アルミニウムの金型を切削する場合に比べてコスト、労力、時間が削減でき、産業用射出成形機Babyplastと組み合わせでシームレスに使用できます」（https://formlabs.com/jp/blog/low-volume-injection-molding/）
+  - 「新規製品の開発やコストダウンの依頼を受けた際、切削、射出成形、3Dプリンターなど、多岐にわたるプラスチック加工法の中から「どの工法で見積もりを取るべきか」は、多くの調達担当者様が最初に直面する課題です」（https://injection-lab.com/technology/2106-2.html）
+- 検索結果の抜粋：
+  - 「樹脂加工 の会社582社 注目ランキング【2026年】 - Metoree — 樹脂加工 の会社582社 注目ランキング【2026年】 - Metoree Metoree https://metoree.com > 加工サービス」（https://metoree.com/categories/7897/）
+- 項目4_比較相手：記載なし（読んだ36頁・検索13回）
+
+## 看板・サイン製作（sign making shop）
+- 文脈：A条件。プリンター・カッティング機を使う製作所
+- 項目1_分母：
+  - 「さまざまな業界団体や関連する学校、200自治体を超える景観行政団体の担当部署にもお届けし、サイン・ディスプレイに関わる全領域の産学官に読んでいただいております」（https://kanbankeiei.com/media_materials/）
+- 項目2_払う困りごと：
+  - 「素材対応力の課題を解決し高付加価値のビジネスを提案 ミマキエン…」（https://kanbankeiei.com/media_materials/）
+  - 「お客様それぞれのご要望をしっかりとデザインへ反映させていただき、集客や認知など目的に合った看板デザイン制作を経験豊富なデザイナーチームが形へいたします」（https://cuvic-sign.com/signboard-design/）
+  - 「空中店舗と呼ばれる2階以上の店舗様は集客が難しい」（https://cuvic-sign.com/signboard-design/）
+  - 「DXFデータを頂き集成材に文字加工をしました」（https://www.ipros.com/cg2/%E7%9C%8B%E6%9D%BF%E8%A3%BD%E4%BD%9C%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/）
+  - 「商談管理の効率化、営業のDX化でお困りの方はお気軽にご相談ください」（https://www.ipros.com/cg2/%E7%9C%8B%E6%9D%BF%E8%A3%BD%E4%BD%9C%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/）
+  - 「図1 「業界の課題意識」 読者アンケート 弊誌「看板経営」 調べ」（https://www.u-nexus.co.jp/assets/files/kanbankeiei_6.pdf）
+  - 「も、ダントツの 16%が「人手不足に悩」（https://www.u-nexus.co.jp/assets/files/kanbankeiei_6.pdf）
+  - 「このような事業承継問題、後継者不足を解決する一手として、昨今企業のM&Aニーズが高まりを見せています」（https://prtimes.jp/main/html/rd/p/000000023.000075467.html）
+  - 「※1：中小企業庁「中小企業・小規模事業者におけるM&Aの現状と課題」（2019年11月7日）」（https://prtimes.jp/main/html/rd/p/000000023.000075467.html）
+  - 「後継者不在・事業の再生等の様々な経営課題の解決のためには「M&A」は非常に有効的な手法です」（https://prtimes.jp/main/html/rd/p/000000023.000075467.html）
+  - 「強度とコストの課題を解消する「Form 4」の導入」（https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i）
+  - 「最初に導入したフルカラーの3Dプリンターは、デザイン提案やワンポイント活用で大きな役割を果たしていましたが、実用面での課題も見えてきたんです」（https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i）
+  - 「——「3Dプリントで課題を解決できる」という実績が、新しい依頼を呼び込んでいるのですね」（https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i）
+  - 「DXF・SVGカット図面・LEDの手動編集」（https://signforge.signlinker.co.kr/ja/）
+  - 「SVGアップロードとSTL・3MFの製作ファイルはBasic以上、カット用のDXF・SVGはPro以上で提供します」（https://signforge.signlinker.co.kr/ja/）
+- 項目3_目の高さ：
+  - 「製作事例はブログで、」（https://signforge.signlinker.co.kr/ja/）
+  - 「実際の作例は SK本舗ブログ・X 公式アカウントで順次ご紹介予定」（https://skhonpo.com/pages/usecase-signage）
+- 項目5_選ばれない理由：
+  - 「ウィンドウサインは路面に面した店舗様から、空中店舗と呼ばれます店舗様の看板としても非常に人気が高いです」（https://cuvic-sign.com/signboard-design/）
+  - 「実際、看板も設置できる箇所が少なく周囲の方へまず店舗の存在を認知していただくのは路面店舗様よりもハードルが高いです」（https://cuvic-sign.com/signboard-design/）
+  - 「時代とともに配られるノベルティグッズも変化し、安価な商品を大量に配る時代は終わり、クオリティの高い商品を提供する企業が増えています」（https://www.ipros.com/cg2/%E7%9C%8B%E6%9D%BF%E8%A3%BD%E4%BD%9C%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/）
+  - 「スマホ/タブレット/PC対応！様々な職種やポジションを超えて包括的にサポートできる機能をご用意」（https://www.ipros.com/cg2/%E7%9C%8B%E6%9D%BF%E8%A3%BD%E4%BD%9C%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/）
+  - 「『​BizLib』は、貴社の営業活動や管理業務を包括的にサポートする」（https://www.ipros.com/cg2/%E7%9C%8B%E6%9D%BF%E8%A3%BD%E4%BD%9C%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/）
+  - 「【業務効率化】”顧客管理””スケジュール管理”など営業が求める機能を搭載！管理でなく人を育てるツールとして働き方改革をサポート」（https://www.ipros.com/cg2/%E7%9C%8B%E6%9D%BF%E8%A3%BD%E4%BD%9C%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/）
+  - 「りがいを感じ、満足度も高いのがわか」（https://www.u-nexus.co.jp/assets/files/kanbankeiei_6.pdf）
+  - 「〜テクノロジー活用に強みを持つ成長性の高いグループに参画し、事業の更なる発展を目指す〜」（https://prtimes.jp/main/html/rd/p/000000023.000075467.html）
+  - 「事業存続及び業績改善に向けた解決策を講じる中で、同業種で成長性の高い他社グループに参画することが、従業員の雇用や取引先へのサービス提供を継続していくためにも最良な手段であると考え、M&Aを選択しました」（https://prtimes.jp/main/html/rd/p/000000023.000075467.html）
+  - 「当社ではM&Aのプロが初期相談から候補企業の探索・選定、諸条件調整、資料作成に至るまで一貫してフルサポートいたします」（https://prtimes.jp/main/html/rd/p/000000023.000075467.html）
+  - 「3Dプリンター保証・サポート」（https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i）
+  - 「デザインから試作まで、開発のサイクルが早くなり、新しい表現や付加価値の高い提案にもつながっています」」（https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i）
+  - 「業務範囲は幅広く、建物の顔である商業施設の看板や案内・ホテル、病院や学校といった公共性の高い施設など、多種多様な空間のサインを担っています」（https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i）
+  - 「最初に導入したのは、透明度の高い造形やフルカラー表現が可能な大型機です」（https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i）
+  - 「——素材の物性や、サポート体制についてはいかがでしょうか？」（https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i）
+- 項目6_聞いてくること：
+  - 「詳しくはお問い合わせ、またはカタログをダウンロードしてください」（https://www.ipros.com/cg2/%E7%9C%8B%E6%9D%BF%E8%A3%BD%E4%BD%9C%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/）
+  - 「※詳しくはお問い合わせいただくかPDFをダウンロードしてご覧ください」（https://www.ipros.com/cg2/%E7%9C%8B%E6%9D%BF%E8%A3%BD%E4%BD%9C%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/）
+  - 「お問い合わせから 1on1 相談を予約できます」（https://skhonpo.com/pages/usecase-signage）
+  - 「看板・サイネージ × 3D × レーザー FAQ」（https://skhonpo.com/pages/usecase-signage）
+  - 「さらに具体的なご相談は、お問い合わせ窓口から個別にお答えします」（https://skhonpo.com/pages/usecase-signage）
+  - 「ご検討中の用途・予算感のご相談は、お問い合わせフォームの「topic=laser-machine」からどうぞ」（https://skhonpo.com/pages/usecase-signage）
+  - 「Data from 2023 SBA Office of Advocacy FAQ on Small Business.」（https://www.uschamber.com/small-business/small-business-by-the-numbers）
+- 項目7_払う額：
+  - 「基本となるカラー1ページの定価は25万円に抑えることで、1リーチあたりの単価は【」（https://kanbankeiei.com/media_materials/）
+  - 「価格：1万円 ~ 10万円」（https://www.ipros.com/cg2/%E7%9C%8B%E6%9D%BF%E8%A3%BD%E4%BD%9C%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/）
+  - 「価格：~ 1万円」（https://www.ipros.com/cg2/%E7%9C%8B%E6%9D%BF%E8%A3%BD%E4%BD%9C%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/）
+  - 「資本金：1,000万円（資本準備金含む）」（https://prtimes.jp/main/html/rd/p/000000023.000075467.html）
+  - 「1件あたりの販売価格」（https://signforge.signlinker.co.kr/ja/）
+  - 「「¥33,000」は設備予算の仮定であり、特定のプリンターの販売価格や互換性を確認した値ではありません」（https://signforge.signlinker.co.kr/ja/）
+  - 「年払いの月額換算（実際のお支払いは年1回の一括請求）」（https://signforge.signlinker.co.kr/ja/）
+  - 「年額¥45,600を一括請求」（https://signforge.signlinker.co.kr/ja/）
+  - 「年額¥105,600を一括請求」（https://signforge.signlinker.co.kr/ja/）
+  - 「年額¥201,600を一括請求」（https://signforge.signlinker.co.kr/ja/）
+  - 「機種価格帯にもよりますが、半年〜1 年で投資回収が見える計算」（https://skhonpo.com/pages/usecase-signage）
+  - 「1 案件あたり制作期間 5-7 営業日、急ぎ案件は受注を断っており、競合との価格・納期競争で苦戦している状況」（https://skhonpo.com/pages/usecase-signage）
+- 項目8_導入後の変化：
+  - 「高付加価値印刷をより効率化し、ワンパスで最大5層ま…」（https://kanbankeiei.com/media_materials/）
+  - 「【業務効率化】”顧客管理””スケジュール管理”など営業が求める機能を搭載！管理でなく人を育てるツールとして働き方改革をサポート」（https://www.ipros.com/cg2/%E7%9C%8B%E6%9D%BF%E8%A3%BD%E4%BD%9C%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/）
+  - 「商談管理の効率化、営業のDX化でお困りの方はお気軽にご相談ください」（https://www.ipros.com/cg2/%E7%9C%8B%E6%9D%BF%E8%A3%BD%E4%BD%9C%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/）
+  - 「報を共有して業務効率化を図るアプリも導入しまし」（https://www.u-nexus.co.jp/assets/files/kanbankeiei_6.pdf）
+  - 「運用面では、専用ソフト「PreForm」によるサポート生成の自動化が便利で、データ作成の工数が大幅に削減されました」（https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i）
+  - 「既存工法と3Dプリントの強みを組み合わせながら、さらなる短納期化とコスト削減を追求していきたいです」（https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i）
+  - 「【導入事例公開】株式会社エムトピアのFuse 1+/Form 4活用事例を公開」（https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i）
+  - 「「看板内製化の本当の価値はコスト削減ではなく、『明日までに看板が欲しい』に応えられる短納期と、デザインを何度でも試せる自由度」（https://skhonpo.com/pages/usecase-signage）
+- 項目9_決め方：
+  - 「SC-S60650の後継機にあたる新商品「SC-S8150」を2025年9月5日にリリース」（https://kanbankeiei.com/media_materials/）
+  - 「M&A仲介のペアキャピタル、後継者不在に悩む看板製作企業のM&Aを支援 社長の持病による先行き不安を同業種への事業承継で解消、事業運営を安定化 | 株式会社HCフィナンシャル・アドバイザーのプレスリリース」（https://prtimes.jp/main/html/rd/p/000000023.000075467.html）
+  - 「M&A仲介事業を展開する株式会社ペアキャピタル(本社:東京都渋谷区、代表取締役:田中哲、以下｢当社｣)は、看板製作を行う株式会社未来社（本社:群馬県高崎市、代表取締役:阿部慎也、以下「未来社」）と、デジタルサイネージをはじめとしたソリューションサービスを提供する株式会社セイビ堂(本社:茨城県鹿嶋市、代表取締役:阿部慎也、以下「セイビ堂」)とのM&Aを支援したことを発表します」（https://prtimes.jp/main/html/rd/p/000000023.000075467.html）
+  - 「このプレスリリース内で使われている画像ファイルがダウンロードできます」（https://prtimes.jp/main/html/rd/p/000000023.000075467.html）
+- 項目A_買っている道具：
+  - 「Formlabs 歴代3Dプリンター完全ガイド」（https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i）
+  - 「3Dプリンター保証・サポート」（https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i）
+  - 「3DCAD講習サービス」（https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i）
+  - 「株式会社YOKOITO運営のYokoito Additive Manufacturing（YAM）が導入支援を行う光造形方式3Dプリンター「Form 4」」（https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i）
+  - 「同社では、3Dプリンターを活用したサイン開発のラインアップに、新たに「Form 4」を導入しました」（https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i）
+  - 「次世代の光造形技術により、造形速度と材料選択の幅が大きく向上した点が、導入の決め手となりました」（https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i）
+  - 「——3Dプリンターを導入したきっかけは何だったのでしょうか」（https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i）
+  - 「弊社が初めて3Dプリンターを導入したのは2019年です」（https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i）
+  - 「——3Dプリンターを活用した」（https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i）
+  - 「3Dプリンターならではの表現を追求するために「3DOMI」を立ち上げました」（https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i）
+  - 「最初に導入したフルカラーの3Dプリンターは、デザイン提案やワンポイント活用で大きな役割を果たしていましたが、実用面での課題も見えてきたんです」（https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i）
+  - 「以前から展示会などでFormlabsの光造形機には注目していました」（https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i）
+  - 「「3Dプリンターは極小ロット向け」というこれまでの前提にとらわれず、中量産までカバーできる実務的な選択肢として、活用の幅を広げていけると考えています」（https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i）
+  - 「3Dプリンターを活用すれば、外注して数日待つのではなく、その場でトライアンドエラーを回すことができます」（https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i）
+  - 「Form 4Lは何がすごい？インクジェット3Dプリンターと比較してわかった強み」（https://www.form2.shop/post/casestudy-form4-koyama-20260514?srsltid=AY6E961lyEHM70Z6U28S7XXEpjGlkErPdejzG8Nsm-lJCP9_OubmtR_i）
+- 検索結果の抜粋：
+  - 「看板 デザイン 制作 ・年間1000件以上の 制作 実績！ - 看板製作 — 看板 デザイン 制作 ・年間1000件以上の 制作 実績！ - 看板製作 cuvic-sign.com https://cuvic-sign.com > signboard-design」（https://cuvic-sign.com/signboard-design/）
+  - 「汎用 3Dプリンター で始める 看板製作 - SIGNForge — 汎用 3Dプリンター で始める 看板製作 - SIGNForge signforge.signlinker.co.kr https://signforge.signlinker.co.kr > ...」（https://signforge.signlinker.co.kr/ja/）
+- 項目4_比較相手：記載なし（読んだ35頁・検索13回）
+
+## 建築設計事務所（小規模）（small architecture studio）
+- 文脈：A条件。模型用3DプリンターとCADソフト
+- 項目1_分母：
+  - 「都道府県・大都市別企業数、常用雇用者数、従業者総数(22KB)」（https://www.chusho.meti.go.jp/koukai/chousa/chu_kigyocnt/index.html）
+  - 「市区町村別企業数(100KB)」（https://www.chusho.meti.go.jp/koukai/chousa/chu_kigyocnt/index.html）
+  - 「産業別規模別企業数(21KB)」（https://www.chusho.meti.go.jp/koukai/chousa/chu_kigyocnt/index.html）
+  - 「経済センサス‐活動調査は、全産業分野の経済活動を同一時点で把握するため、日本国内に所在する全ての事業所・企業を対象として、５年ごとに実施されます」（https://www.e-stat.go.jp/stat-search?toukei=00200553）
+  - 「令和３年経済センサス‐活動調査」（https://www.e-stat.go.jp/stat-search?toukei=00200553）
+  - 「平成28年経済センサス‐活動調査」（https://www.e-stat.go.jp/stat-search?toukei=00200553）
+  - 「平成24年経済センサス‐活動調査」（https://www.e-stat.go.jp/stat-search?toukei=00200553）
+  - 「1事業所当たり従業者数」（https://www.e-stat.go.jp/stat-search?toukei=00200553）
+  - 「29％が個人事業主である」（https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf）
+  - 「が 30％、構造系 33％、設備系 12％がそれぞれ個人事業主」（https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf）
+  - 「・ 設計事務所の企業規模は、個人事業主もしくは資本金 500 万円以下が多く、零細な規模である」（https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf）
+  - 「【東京】建築設計事務所 (個人事業主) ｜ Archicad 新規 1本購入」（https://www.graphisoft.com/ja-jp/campaigns/it-subsidy/）
+  - 「※建設業の場合、資本金3億円以下または従業員300人以下の法人および個人事業主となります」（https://archi.fukuicompu.co.jp/feature/hojokin.html）
+  - 「ただ、社員になるとかは、もうなかったので、あくまで独立した個人事業主ということで」（https://note.com/fado/n/n699b1053ce8a）
+  - 「当時の会員数は100社を少し切るくらい、福岡に集まったのは確か80社くらいだったと思います」（https://note.com/fado/n/n699b1053ce8a）
+- 項目2_払う困りごと：
+  - 「児童生徒の問題行動・不登校等生徒指導上の諸課題に関する調査」（https://www.e-stat.go.jp/stat-search?toukei=00200553）
+  - 「【Graphisoft・アーカイブ】BIM図面審査制度開始後の設計事務所のDX・日事連BIM普及・活用に対する取り組み（全国ロードショーオンライン）」（https://www.njr.or.jp/）
+  - 「（支援事業部会）、②住まいに関する課題解決型調査研究と成果還元（調査研究部会）、③建築主・購入者の建築への理解」（https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf）
+  - 「導入など、最新の技術的課題に助言する」（https://digital-construction.jp/column/2465）
+  - 「近年はサステナブル建築・ZEB・木造／木質化、BIM/DXによる設計効率化が業界全体の潮流であり、とくに2024年4月からの残業時間規制もあり、生産性向上や」（https://digital-construction.jp/column/2465）
+  - 「多くの設計事務所が人手不足の解消を重要課題と考え、採用強化に取り組んでいます」（https://www.arc-navi.shikaku.co.jp/column/details.php?column_id=4344）
+  - 「但し、新卒大量採用は一部大手事務所のみで、応募数や教育面の課題があります」（https://www.arc-navi.shikaku.co.jp/column/details.php?column_id=4344）
+  - 「これまで、ブロックとしての範囲が広く遠距離の単位会も存在することから、交通網や地理的な問題もあり都県同士の方向性を一致させることが難しいという課題も抱えていた「関東甲信越ブロック」でも、2024年の関東甲信越ブロック協議会で青年組織が正式に承認されるに至ったのです」（https://www.honzawa-net.co.jp/house/honzawa/news/blog-10591.html）
+  - 「新しい組織づくりには時間がかかりますし、課題も次々に生まれてきます」（https://www.honzawa-net.co.jp/house/honzawa/news/blog-10591.html）
+  - 「豊富な実績と確かな実力を誇る創建設計事務所ですが、後継者不在が経営上の課題となっていました」（https://www.ondeck.jp/library/interview/15258）
+  - 「建築設計事務所の人手不足を解消｜BIMと外注化による業務効率化戦略 | アッシュBlog」（https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5）
+  - 「ボタンを押すと、人手不足で社内の仕事があふれる様子と、外注とBIMを組み合わせて回していく流れが、積み木の動きで見られます」（https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5）
+  - 「なぜ建築設計事務所は人手不足から抜け出せないのか？」（https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5）
+  - 「「人手不足で案件を断らざるを得ない」「若手が育たず、ベテランの負担ばかりが増える」「法改正で業務量が爆発的に増えた」」（https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5）
+  - 「多くの意匠設計事務所が、このような深刻な課題に直面しています」（https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5）
+- 項目3_目の高さ：
+  - 「資金をかけずとも、WebサイトやSNS、ブログを通じて事例や想いを丁寧に発信すれば、「この事務所にお願いしたい」と思う人との出会いを増やすことができます」（https://note.com/yokokuniyoko/n/n2dc413276e7a）
+  - 「人手不足時代の設計事務所は「多面的な人材採用」を目指すべき | 正栄CADスクール – 森川社長ブログ」（https://shoei-sekkei.co.jp/blog/?p=1721）
+  - 「2025年12月、同社はBambu Lab A1 mini（¥29,800）を導入し、その経緯と用途を公式ブログで公開しました」（https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide）
+  - 「同社のブログでは、フォトグラメトリで取得したスキャンデータをそのままプリントすると「細かすぎる」ため、Blender上で再モデリング・調整する作業が不可欠だと指摘されています」（https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide）
+  - 「では、2025年12月にマルチカラー対応のBambu Lab H2Dを新規導入したことを公式ブログで告知しました」（https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide）
+- 項目5_選ばれない理由：
+  - 「が 7％となっており、意匠設計事務所の意匠専業度は高い」（https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf）
+  - 「ており、構造以上に設備に特化している度合いが高いこと」（https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf）
+  - 「の売上高に占める割合が高い業務は全体では、意匠設計業」（https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf）
+  - 「は意匠系ほどではないが、構造系よりも高い」（https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf）
+  - 「今回の調査は、比較的有資格者を多数雇用し、規模、能力共に高い事務所が対象となっていたこと、さらに意匠系事務」（https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf）
+  - 「・ 発注者との対話頻度は構造系の事務所よりも設備系の事務所のほうが高い」（https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf）
+  - 「現地調査から完成まで、トータルサポートします」（https://www.honzawa-net.co.jp/house/honzawa/news/blog-10591.html）
+  - 「しかし、以前はクリエイターとして人気の高い就職先だった建築設計事務所も、中小規模の設計事務所が多くを占めているなどの現状から、安定思考の強いZ世代の若者からは就職先として選ばれにくい職種となってきています」（https://www.honzawa-net.co.jp/house/honzawa/news/blog-10591.html）
+  - 「社外から優秀な経営者を招き入れる選択肢もありましたが、技術者でない人が現場で指示をすると「建築のことを知らないくせに！」という不満から、従業員の退職を誘発する恐れがありました」（https://www.ondeck.jp/library/interview/15258）
+  - 「Ｍ＆Ａのプロとなると百戦錬磨で年齢層も高いと想像していたため、意外だったんです」（https://www.ondeck.jp/library/interview/15258）
+  - 「これにより、社内の貴重なリソースを企画やデザインといった、より付加価値の高いコア業務に集中させることが可能になります」（https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5）
+  - 「BIMによって社内業務の生産性を根本から改善し、外注化によって限られたリソースを最も価値の高い業務に集中させる」（https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5）
+  - 「そして、BIMを共通言語とすることで、外部パートナーとの連携をよりスムーズで信頼性の高いものへと進化させる」（https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5）
+  - 「施主から見れば、「なぜ前より費用も時間もかかるのか」が理解しづらいので、不満や疑問が生まれます」（https://note.com/yokokuniyoko/n/n2dc413276e7a）
+  - 「例えば「夏はとにかく暑い」「音が響いて落ち着かない」など、暮らし始めてから出てくる不満は少なくありません」（https://note.com/yokokuniyoko/n/n2dc413276e7a）
+- 項目6_聞いてくること：
+  - 「各機関のホームページには該当する政府統計の「調査概要」「調査結果」「利用上の注意」「公表予定」「お問い合わせ先」等の情報が掲載されております」（https://www.e-stat.go.jp/stat-search?toukei=00200553）
+  - 「この記事では、SK本舗が日々お問い合わせをお受けしている建築業界の皆様に向けて、Bambu Lab・ELEGOO・EMAKE3Dを軸とした3Dプリンター導入の現実を、実例と数字でお伝えします」（https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide）
+  - 「SK本舗には毎月、数十件の建築関連の法人お問い合わせが寄せられます」（https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide）
+  - 「テクニカルサポートに関する記事とお問い合わせはこちらから」（https://www.graphisoft.com/ja-jp/campaigns/it-subsidy/）
+  - 「デジタル化・AI導入補助金のご相談やお問い合わせは、こちらのフォームにて承っております」（https://www.cpu-net.co.jp/form/itsubsidy.html）
+  - 「※詳しくは本ページ下部の「デジタル化・AI導入補助金/IT導入補助金に関するお問い合わせ」よりお問合せください」（https://archi.fukuicompu.co.jp/feature/hojokin.html）
+- 項目7_払う額：
+  - 「円未満 23.8％、1000 万円未満 11.7％、5000 万円未満 38.8％、」（https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf）
+  - 「一方、今回の設計事務所調査では、資本金500 万円未満は」（https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf）
+  - 「5000万円以上～」（https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf）
+  - 「1000万円以上」（https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf）
+  - 「5000万円未満」（https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf）
+  - 「500万円以上」（https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf）
+  - 「1000万円未満」（https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf）
+  - 「0万円以上500万」（https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf）
+  - 「売上高が 1000 万円未満の事務所が 22％ある」（https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf）
+  - 「意匠、構造、設備の各事務所別でも、売上高が 1000 万円」（https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf）
+  - 「5000万円以上」（https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf）
+  - 「500万円未満」（https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf）
+  - 「系の事務所では 1000 万円未満の事務所が 25％、1000 万」（https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf）
+  - 「る額は、1000 万円未満の事務所が 59％、1000 万円～1 億」（https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf）
+  - 「所では 1000 万円未満の事務所が 52％、1000 万円～1 億円」（https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf）
+- 項目8_導入後の変化：
+  - 「近年はサステナブル建築・ZEB・木造／木質化、BIM/DXによる設計効率化が業界全体の潮流であり、とくに2024年4月からの残業時間規制もあり、生産性向上や」（https://digital-construction.jp/column/2465）
+  - 「2024年度の収入は前期比6％減となったものの、業務効率化および採算性向上施策が奏功し、営業利益は約39億円へと拡大し、前年同期比298.6％増を達成しました」（https://www.arc-navi.shikaku.co.jp/column/details.php?column_id=4344）
+  - 「建築設計事務所の人手不足を解消｜BIMと外注化による業務効率化戦略 | アッシュBlog」（https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5）
+  - 「【BIM戦略】社内業務を根本から効率化するBIM活用術」（https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5）
+  - 「この記事では、BIMと外注化をいかに連携させ、業務を効率化し、持続可能な経営基盤を築くか、具体的なステップと成功のポイントを徹底解説します」（https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5）
+  - 「干渉チェック機能で、施工段階での手戻りを設計段階で防ぎ、コストと工期を削減します」（https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5）
+  - 「まずはこの記事で紹介したロードマップを参考に、自社の課題を洗い出し、小さな一歩から業務効率化への取り組みを始めてみてはいかがでしょうか」（https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5）
+  - 「これは単なる働き方改革や労働時間短縮の話ではありません」（https://note.com/yokokuniyoko/n/n2dc413276e7a）
+  - 「これらを導入すると、設計の効率はぐんと上がり、ミスの早期発見やコスト削減にもつながります」（https://note.com/yokokuniyoko/n/n2dc413276e7a）
+  - 「非効率な作業を削減し、限られた人材で最大の成果を生み出すための転機です」（https://note.com/yokokuniyoko/n/n2dc413276e7a）
+  - 「図面の修正や数量計算といった【繰り返し作業】を効率化すれば、建築士はより創造的な業務に時間を注ぐことができます」（https://note.com/yokokuniyoko/n/n2dc413276e7a）
+  - 「大型機では材料使用量が数百キログラム単位に及ぶため、ペレット材を活用することで材料コストを従来の1/5〜1/10程度まで大幅に削減できるという強みがあります」（https://www.inouetimber.co.jp/blog/3d-printer-price/）
+  - 「材料費・時間短縮・模型精度の観点から最適機種を提案します」（https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide）
+  - 「従来のマルチカラー方式と異なり、フィラメントのパージ（廃棄）が最小限で済むため、材料ロスを大幅に削減できます」（https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide）
+  - 「年間で約¥1,290,000の固定費削減」（https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide）
+- 項目9_決め方：
+  - 「リース物件別年間契約高 産業用機械器具 産業機械」（https://www.e-stat.go.jp/stat-search?toukei=00200553）
+  - 「リース物件別年間契約高 産業用機械器具 工作機械」（https://www.e-stat.go.jp/stat-search?toukei=00200553）
+  - 「リース物件別年間契約高 産業用機械器具 土木・建設機械」（https://www.e-stat.go.jp/stat-search?toukei=00200553）
+  - 「リース物件別年間契約高 産業用機械器具 医療用機器」（https://www.e-stat.go.jp/stat-search?toukei=00200553）
+  - 「リース物件別年間契約高 産業用機械器具 商業用機械・設備」（https://www.e-stat.go.jp/stat-search?toukei=00200553）
+  - 「リース物件別年間契約高 産業用機械器具 通信機器」（https://www.e-stat.go.jp/stat-search?toukei=00200553）
+  - 「リース物件別年間契約高 産業用機械器具 サービス業用機械・設備」（https://www.e-stat.go.jp/stat-search?toukei=00200553）
+  - 「リース物件別年間契約高 産業用機械器具 その他の産業用機械・設備」（https://www.e-stat.go.jp/stat-search?toukei=00200553）
+  - 「リース物件別年間契約高 事務用機械器具 電子計算機・同関連機器」（https://www.e-stat.go.jp/stat-search?toukei=00200553）
+  - 「リース物件別年間契約高 事務用機械器具 事務用機器」（https://www.e-stat.go.jp/stat-search?toukei=00200553）
+  - 「リース物件別年間契約高 スポーツ・娯楽用品」（https://www.e-stat.go.jp/stat-search?toukei=00200553）
+  - 「リース物件別年間契約高 その他の物品 映画・演劇用品」（https://www.e-stat.go.jp/stat-search?toukei=00200553）
+  - 「リース物件別年間契約高 その他の物品 音楽・映像記録物」（https://www.e-stat.go.jp/stat-search?toukei=00200553）
+  - 「リース物件別年間契約高 その他の物品 貸衣しょう」（https://www.e-stat.go.jp/stat-search?toukei=00200553）
+  - 「リース物件別年間契約高 その他の物品 その他」（https://www.e-stat.go.jp/stat-search?toukei=00200553）
+- 項目A_買っている道具：
+  - 「BIMと3D CADの比較」（https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5）
+  - 「BIMを単なる「3DCADの進化版」と考えているなら、その認識を改める必要があります」（https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5）
+  - 「3DCADが作成するのが形状情報だけを持つ「立体的な絵」であるのに対し、BIMが作成するのは、壁の材質や窓の性能、コストといった様々な「情報（属性情報）」が付与された「デジタルの建築物そのもの」です」（https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5）
+  - 「従来の3D CAD」（https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5）
+  - 「現在はメンバーシップ加入特典のARCHICADのテンプレートが置いてあります」（https://note.com/yokokuniyoko/n/n2dc413276e7a）
+  - 「人手不足時代の設計事務所は「多面的な人材採用」を目指すべき | 正栄CADスクール – 森川社長ブログ」（https://shoei-sekkei.co.jp/blog/?p=1721）
+  - 「CADオペレーター経験者を育成前提で採用する」（https://shoei-sekkei.co.jp/blog/?p=1721）
+  - 「CADは教えられても、設計製図の基礎まで体系立てて教えにくい」（https://shoei-sekkei.co.jp/blog/?p=1721）
+  - 「採用の間口を広げるなら、育成は正栄CADスクールへ」（https://shoei-sekkei.co.jp/blog/?p=1721）
+  - 「正栄CADスクールなら、設計製図やCADの基礎から、受講者のレベルに応じた実務的な研修まで対応できます」（https://shoei-sekkei.co.jp/blog/?p=1721）
+  - 「その両輪で人材戦略を考えるなら、ぜひ正栄CADスクールをご活用ください」（https://shoei-sekkei.co.jp/blog/?p=1721）
+  - 「3Dプリンターの価格相場はいくら？小型10万円〜業務用・大型機まで比較 - 株式会社井上企画」（https://www.inouetimber.co.jp/blog/3d-printer-price/）
+  - 「3Dプリンターの価格相場はいくら？小型10万円〜業務用・大型機まで比較」（https://www.inouetimber.co.jp/blog/3d-printer-price/）
+  - 「3Dプリンターの導入を検討し始めたとき、まず直面するのが「一体いくらで見積もればいいのか」という価格の壁ではないでしょうか」（https://www.inouetimber.co.jp/blog/3d-printer-price/）
+  - 「3Dプリンター（スリーディープリンター）とは、3D CADや3Dスキャナーで作製した立体データをもとに、樹脂や金属、木質複合材などの材料を一層ずつ積み重ねて立体物を造形する工作機械のことです」（https://www.inouetimber.co.jp/blog/3d-printer-price/）
+- 検索結果の抜粋：
+  - 「設計事務所 実態調査報告書 - 日本 建築 学会 — 設計事務所 実態調査報告書 - 日本 建築 学会 日本建築学会 PDF https://news-sv.aij.or.jp > shien > sekkeichousa0710」（https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf）
+  - 「2025年 設計事務所 設計 ・監理収入上位30社・用途別上位10社 ... — 2025年 設計事務所 設計 ・監理収入上位30社・用途別上位10社 ... 総合資格navi https://www.arc-navi.shikaku.co.jp > column > details」（https://www.arc-navi.shikaku.co.jp/column/details.php?column_id=4344）
+  - 「次世代の組織づくりを経て～ 建築設計業界 の未来へ向けて — 次世代の組織づくりを経て～ 建築設計業界 の未来へ向けて 株式会社本澤建築設計事務所 https://www.honzawa-net.co.jp > news > blog-10591」（https://www.honzawa-net.co.jp/house/honzawa/news/blog-10591.html）
+  - 「建築設計事務所 の 人手不足 を解消｜BIMと外注化による業務 ... — 建築設計事務所 の 人手不足 を解消｜BIMと外注化による業務 ... h-design24.com https://www.h-design24.com > アッシュBlog」（https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5）
+  - 「建築設計事務所 のための 3Dプリンター導入 ガイド - SK本舗 — 建築設計事務所 のための 3Dプリンター導入 ガイド - SK本舗 SK本舗 https://skhonpo.com > architecture-firm-3d-printer-guide」（https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide）
+- 項目4_比較相手：記載なし（読んだ42頁・検索13回）
+
+## フィギュア・造形製作（garage kit figure maker）
+- 文脈：A条件。光造形プリンターの個人・小規模事業者
+- 項目2_払う困りごと：
+  - 「「原型」は、パソコンを使ってデータで制作する場合と、手作業で全てを作るものがあります」（https://fast-net.biz/figure01.html）
+  - 「パソコンを使っての原型制作（ZBrush等）は「デジタル造形」、その作業をする人を「デジタル原型師」と呼び、手作業で原型を作るのを「手原型（てげんけい）」といいます」（https://fast-net.biz/figure01.html）
+  - 「３Ｄデータから大型立体造形物を製作する場合でも、最後はアナログの手作業となります」（https://ogatazokei.com/）
+  - 「授業ではデジタルだけではなく、アナログの技術も学び、両方の技術を身につけることで広い視点を持って制作できるようになります」（https://www.tdg.ac.jp/department/figure/）
+  - 「手作業での造形を中心に、デジタル・アナログそれぞれの技術や型取りなどをバランスよく習得」（https://www.tdg.ac.jp/department/figure/）
+  - 「また、「デジタル」と「アナログ」 を分けず、どちらも同じツールとして考え、バランスよく学び、技術力を高めていきながら原型師のエキスパートを目指します」（https://www.tdg.ac.jp/department/figure/）
+  - 「実際の製作進行や完成スケジュールを作り、より実践的な課題を製作」（https://www.tdg.ac.jp/department/figure/）
+  - 「デジタル、アナログ問わず作品製作は自分にしかできないことであり、上手下手を越えた価値観を大事にしてください」（https://www.tdg.ac.jp/department/figure/）
+  - 「一方で、数量が増えるほど1個にかかるコストや時間が増加する課題があります」（https://3day-printer.com/media/column/3dprint-figure-mass-production/）
+  - 「各社の課題に応じた導入支援や活用プランのご提案も可能でので、まずはお気軽にご相談ください」（https://3day-printer.com/media/column/3dprint-figure-mass-production/）
+  - 「職人による手作業と3D技術の融合」（https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/）
+  - 「最大の特徴は、3Dプリンターを使わず、熟練した職人が一体ずつ手作業で仕上げている点です」（https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/）
+  - 「FDM方式の課題だったサポート除去の手間が軽くなり、複雑な形状も仕上がりが整います」（https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d）
+  - 「〜2018年 アナログ造形でフィギュアを作る」（https://note.com/21bi/n/n1af6f0fec3fa）
+  - 「デジタル造形を勉強する前は、パテをこねてアナログな手法でフィギュアを作ってました」（https://note.com/21bi/n/n1af6f0fec3fa）
+- 項目3_目の高さ：
+  - 「公式サイトに導入事例や顧客の声が載っていれば参考になりますし、SNSや掲示板、ブログ記事などで言及されている場合もあります」（https://3dprinter.be-full.jp/column/3d-printer-vendor-10/）
+- 項目4_比較相手：
+  - 「以降多くの企業や団体・施設とのコラボレーションを積極的に行い、文化財をはじめ多彩な領域に広がる“ミュージアムフィギュアの確立、そしてアートの領域にも達する造形作家達の作品群など「フィギュアメーカーといえば・・・」 で思いつく第一起想メーカーとして、消費者にとってのマインドシェアナンバーワンフィギュアメーカーとなっています」（https://kaiyodo.co.jp/company/）
+  - 「当記事では、3Dプリンターで作るオリジナルノベルティが選ばれる理由、アイデア事例、価格、納期、製作の流れを徹底解説しています」（https://3day-printer.com/media/column/3dprint-figure-mass-production/）
+  - 「COCONARA（ココナラ）は他のサービスとは少し趣が異なり、スキルシェアプラットフォーム上で提供される3Dプリント代行サービスです」（https://3dprinter.be-full.jp/column/3d-printer-vendor-10/）
+  - 「式場での演出や記念品として人気が高く、大切な人への贈り物として選ばれることも少なくありません」（https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/）
+- 項目5_選ばれない理由：
+  - 「先鋭的な企画と、リアルで躍動感溢れる独自の造形表現により生み出されるフィギュアにはファンやコレクターも多く、国内にと どまらず、海外でも高い評価を得る」（https://kaiyodo.co.jp/company/）
+  - 「大型立体造形物は、高い3D技術を誇るロイスエンタテインメントにご依頼ください」（https://ogatazokei.com/）
+  - 「3D技術で作った原型をもとに、非常に高い強度を誇るＦＲＰ（ガラス繊維強化プラスチック）で造形いたします」（https://ogatazokei.com/）
+  - 「大型造形物は一般的に、耐候性の高いウレタン塗料で塗装します」（https://ogatazokei.com/）
+  - 「この場合、他の角度から見た時、いびつな形状になる可能性が高いです」（https://ogatazokei.com/）
+  - 「原型制作進行をサポートしつつ、」（https://www.mic-jpn.com/）
+  - 「イベント参加を軸に、自分の目標を設定し前期で学んだ技術を高いレベル上げることを目指します」（https://www.tdg.ac.jp/department/figure/）
+  - 「業界との結びつきが強い本校なので、しっかりとした就職サポートでフォローしています」（https://www.tdg.ac.jp/department/figure/）
+  - 「完成後は、専用ソフトを使わずに内容を確認できるプレビュー画像をお届けします」（https://3day-printer.com/media/column/3dprint-figure-mass-production/）
+  - 「3Dプリント後には、接着や研磨、塗装といった仕上げ加工を行うことで、完成度の高い製品に近づけられます」（https://3day-printer.com/media/column/3dprint-figure-mass-production/）
+  - 「「3Dが、3日で目の前に！」をキャッチフレーズに、スピーディーな対応と高い技術力を兼ね備えています」（https://3day-printer.com/media/column/3dprint-figure-mass-production/）
+  - 「顔写真や資料をもとに人物の特徴を反映したフィギュアを制作し、高い再現性を強みとしています」（https://3day-printer.com/media/column/3dprint-figure-mass-production/）
+  - 「50年以上にわたり玩具製造の実績を積み重ね、国内外の生産体制を活かした高いコスト対応力を強みとしています」（https://3day-printer.com/media/column/3dprint-figure-mass-production/）
+  - 「射出成形のような大規模生産には向かないものの、小ロットや多品種展開では初期費用を抑えながら高い自由度で製作できる点が大きな強みです」（https://3day-printer.com/media/column/3dprint-figure-mass-production/）
+  - 「外注で治具を作る流れやよくある失敗と対策も紹介するので、治具の内製化や外注を検討している方は参考にしてください」（https://3day-printer.com/media/column/3dprint-figure-mass-production/）
+- 項目6_聞いてくること：
+  - 「弊社でよくお問い合わせ頂く質問にお答えいたします」（https://ogatazokei.com/）
+  - 「株式会社ロイスエンタテインメント（ お問い合わせ窓口 ）」（https://ogatazokei.com/）
+  - 「対応形式はサイトのFAQや入稿ガイドに記載されています」（https://3dprinter.be-full.jp/column/3d-printer-vendor-10/）
+  - 「3dプリンター フィギュア 依頼に関するよくある質問」（https://3d-with.com/business/figure-printing-service）
+  - 「前後の数値はBambu Lab公式FAQのヒートベッド可動域に関する目安です」（https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d）
+  - 「A1 mini公式FAQ」（https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d）
+  - 「A1公式FAQ」（https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d）
+- 項目7_払う額：
+  - 「造形作家BOMEが原型を手がけたアーティスト村上隆氏の作品「MissKo2」等身大フィギュアが、世界最大のオークション「クリスティーズニューヨーク」で約7000万円にて落札」（https://kaiyodo.co.jp/company/）
+  - 「標準レベル1人日3万円～」（https://ogatazokei.com/）
+  - 「上級レベル1人日4万円～」（https://ogatazokei.com/）
+  - 「３Ｄスキャナーの種類によって、別途３Ｄスキャン料金（５万円～）が発生します」（https://ogatazokei.com/）
+  - 「標準レベル1人日2.5万円～」（https://ogatazokei.com/）
+  - 「標準機種1mあたり36万円～」（https://ogatazokei.com/）
+  - 「上級機種1mあたり48万円～」（https://ogatazokei.com/）
+  - 「1mあたり35万円～」（https://ogatazokei.com/）
+  - 「１点30万円～」（https://ogatazokei.com/）
+  - 「基本作業費12万円～」（https://ogatazokei.com/）
+  - 「基本作業費10万円～」（https://ogatazokei.com/）
+  - 「素材料金高さ１ｍ8万円～」（https://ogatazokei.com/）
+  - 「3Dプリンターによるフィギュア量産の大きな特徴は、初期費用を抑えやすい点です」（https://3day-printer.com/media/column/3dprint-figure-mass-production/）
+  - 「使用するのは、1,000万円を超える業務用3Dプリンターであり、精密で高品質な仕上がりを提供可能です」（https://3day-printer.com/media/column/3dprint-figure-mass-production/）
+  - 「ここでは、3Dプリント会社「3Dayプリンター」の価格表を参考に、フィギュア制作を依頼する際の相場感を紹介します」（https://3day-printer.com/media/column/3dprint-figure-mass-production/）
+- 項目8_導入後の変化：
+  - 「最終製品に近い状態まで仕上げてもらえると、自社での後処理工数を削減できます」（https://3dprinter.be-full.jp/column/3d-printer-vendor-10/）
+  - 「公式サイトに導入事例や顧客の声が載っていれば参考になりますし、SNSや掲示板、ブログ記事などで言及されている場合もあります」（https://3dprinter.be-full.jp/column/3d-printer-vendor-10/）
+  - 「3Dプリンティングの導入事例や技術解説をまとめた資料を無料でご用意しています」（https://3d-with.com/business/figure-printing-service）
+- 項目9_決め方：
+  - 「また、キャラクターを単に立体化するだけではなく、リリース方法や販売プラットホームに至るまで、これまでにでになかった新しいタイプのフィギュア・ノベルティシリーズを展開しつづけている」（https://kaiyodo.co.jp/company/）
+- 項目A_買っている道具：
+  - 「3Dプリンター＆FRP製」（https://ogatazokei.com/）
+  - 「Ｂ）細かい形状を表現したい場合：光造形型大型３Ｄプリンター」（https://ogatazokei.com/）
+  - 「フィギュア造形工房では、業界最先端、最高峰の3Dプリンター、PC、塗装ブース等の設備を導入しており、フィギュア製作に最適な環境を提供しています」（https://www.tdg.ac.jp/department/figure/）
+  - 「3Dプリンターでフィギュアは量産できる？費用相場や外注可能な会社を紹介 | 3Dプリンター研究所」（https://3day-printer.com/media/column/3dprint-figure-mass-production/）
+  - 「3Dプリンターの知識とノウハウが集まる専門メディア」（https://3day-printer.com/media/column/3dprint-figure-mass-production/）
+  - 「3Dプリンター研究所」（https://3day-printer.com/media/column/3dprint-figure-mass-production/）
+  - 「3Dプリンターでフィギュアは量産できる？費用相場や外注可能な会社を紹介」（https://3day-printer.com/media/column/3dprint-figure-mass-production/）
+  - 「オリジナルフィギュアを少量から量産したいと考えたとき、3Dプリンターは非常に有力な選択肢です」（https://3day-printer.com/media/column/3dprint-figure-mass-production/）
+  - 「本記事では、3Dプリンターによるフィギュア量産の可否や注意点、依頼手順、費用相場、さらに外注可能なおすすめ会社までを網羅的に解説します」（https://3day-printer.com/media/column/3dprint-figure-mass-production/）
+  - 「3Dプリンターでフィギュアは量産できる？」（https://3day-printer.com/media/column/3dprint-figure-mass-production/）
+  - 「3Dプリンターによるフィギュア量産を外注できる会社9選」（https://3day-printer.com/media/column/3dprint-figure-mass-production/）
+  - 「結論から言うと、3Dプリンターを活用したフィギュア量産は可能です」（https://3day-printer.com/media/column/3dprint-figure-mass-production/）
+  - 「3Dプリンターによるフィギュア量産の大きな特徴は、初期費用を抑えやすい点です」（https://3day-printer.com/media/column/3dprint-figure-mass-production/）
+  - 「※イラストや写真、画像、設計図などから3Dプリンター用のデータを作成する作業は、3Dデータをお持ちでないお客様にとっては必要不可欠なステップです」（https://3day-printer.com/media/column/3dprint-figure-mass-production/）
+  - 「使用するのは、1,000万円を超える業務用3Dプリンターであり、精密で高品質な仕上がりを提供可能です」（https://3day-printer.com/media/column/3dprint-figure-mass-production/）
+- 検索結果の抜粋：
+  - 「大型 造形 .com | 1m〜3mの大型立体 造形 物・等身大 フィギュア ... — 大型 造形 .com | 1m〜3mの大型立体 造形 物・等身大 フィギュア ... ogatazokei.com https://ogatazokei.com」（https://ogatazokei.com/）
+- 項目1_分母：記載なし（読んだ37頁・検索13回）
+
+## 眼鏡店（optical shop）
+- 文脈：A条件。加工機・POS・顧客管理ソフト
+- 項目2_払う困りごと：
+  - 「進化が著しい生成AI（人工知能）、国内産業の命運を握る先端半導体といったテクノロジーへの対応は、日本企業やビジネスパーソンが抱える課題解決に不可欠です」（https://bizgate.nikkei.com/article/DGXZQOLM139VW013012026000000）
+  - 「日本企業やビジネスパーソンが抱える中長期的な課題を解決するためには、個々のビジネスパーソンが読書などを通じてリベラルアーツ（教養）を高めることも必要です」（https://bizgate.nikkei.com/article/DGXZQOLM139VW013012026000000）
+  - 「様々なマネジメント手法やマーケティング戦略、税法務、知的財産活用は、日本企業やビジネスパーソンが直面する課題解決におけるいわば「インフラ」です」（https://bizgate.nikkei.com/article/DGXZQOLM139VW013012026000000）
+  - 「カスタマイズしたレンズの提供は他社には負けない優位性がある一方で、メガネフレームには課題がありました」（https://partners.solize.com/3dp-sales/case/005）
+  - 「3Dプリンターによる最終部品製造する上での課題」（https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html）
+  - 「こうした「実績がないこと」が最終部品製造を3Dプリンターが担当する際の最大の課題でした」（https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html）
+  - 「いずれの取り組みでも、新しい製品開発を行う際に、試作を短期間に複数個作り、その試作を社内各部が連携し評価をおこない、そのフィードバックを受けて設計変更を行い一つ一つ課題を解決していきました」（https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html）
+  - 「DX（デジタルトランスフォーメーション）にふさわしいデジタルなモノづくりの本領を発揮できるチャンスでもあるのです」（https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html）
+  - 「しかし3Dプリンターを活用することで新しいモノづくりがファッションやデザイン上の新規性だけでなく、利用者の抱える課題を解決できるとしたら、ビジネスモデル上の大きな競合優位性と成りえるでしょう」（https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html）
+  - 「The Nexus Building, Blanchardstown Corporate Park, Cruiserath Road, Blanchardstown Dublin D15 N5DX Ireland」（https://www.ocuco.com/blog/ecommerce-in-the-optical-industry/）
+- 項目3_目の高さ：
+  - 「■ 開発の裏側を公開し、メディアの密着取材も歓迎」（https://www.atpress.ne.jp/news/600757）
+  - 「開発過程そのものが社会的意義を持つため、テレビ・新聞・Webメディアによる密着取材を積極的に受け入れる方針です」（https://www.atpress.ne.jp/news/600757）
+  - 「台湾の眼鏡ブランドを巡る一コマ/誠眼鏡店ブログより」（https://note.com/tori_k_bird/n/n05d74c3acc39）
+- 項目4_比較相手：
+  - 「「眼鏡市場」は国内の眼鏡シェアでNo.1のブランドだ」（https://bizgate.nikkei.com/article/DGXZQOLM139VW013012026000000）
+  - 「・大手4社(JINS・Zoff・眼鏡市場・OWNDAYS)による市場シェア6～8割の寡占化」（https://www.atpress.ne.jp/news/600757）
+  - 「“価格だけで選ばれる時代”から“価値で選ばれる時代”へ」（https://www.atpress.ne.jp/news/600757）
+  - 「海外では樹脂系のTR素材などが昔から多用されていますが、日本では樹脂系のメガネのシェアは少ないので、素材の面からも3Dプリンターの受け入れられやすさが違うのではないかと思います」（https://partners.solize.com/3dp-sales/case/005）
+- 項目5_選ばれない理由：
+  - 「受講するとポイントが付与され、基準に達すると「眼鏡作製技能士１級及び２級」の一段階グレードの高い「眼鏡作製技能士プライム」（仮称）になることができます」（https://j-s-a.jp/）
+  - 「知識や発想力、観察力を使いながら気軽に取り組めるコンテンツを通じて、毎日の脳トレ習慣をサポートします」（https://bizgate.nikkei.com/article/DGXZQOLM139VW013012026000000）
+  - 「サポート材が付くので造形方向などを工夫するほか、従来の工法と3Dプリンターで製造するのでは、同じデザインであっても穴径などの精度が異なるため、微調整が必要です」（https://partners.solize.com/3dp-sales/case/005）
+  - 「こうした3Dプリンターを使った試作製作は、3Dプリンターの加工精度向上とともに、形状確認する際に費用対効果が高い手段として評価されてきました」（https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html）
+  - 「金型を使用しての生産はコスト面や加工できる形状面での制約が存在しますが、高い信頼性をもった加工方法です」（https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html）
+  - 「社内の取り組み実績として眼鏡として利用できるほどの強度やねじれや衝撃に耐えた実績がなく、レンズをしっかりと支え、矯正視力に影響を及ぼさない高い精度での加工ができない懸念がありました」（https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html）
+  - 「失敗しない！3Dプリンターでの大型部品造形のポイントを技術者が解説」（https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html）
+  - 「でも大丈夫、誠眼鏡店の皆さんがサポートしてくれます」（https://note.com/tori_k_bird/n/n05d74c3acc39）
+- 項目6_聞いてくること：
+  - 「3Dプリンター 販売・保守に関するお問い合わせ​」（https://partners.solize.com/3dp-sales/case/005）
+- 項目7_払う額：
+  - 「2006年に眼鏡市場の看板を掲げ、フレーム表示価格にレンズ代金を含める、追加料金なしのプランを導入した」（https://bizgate.nikkei.com/article/DGXZQOLM139VW013012026000000）
+  - 「日経平均8万円も射程圏内へ！ 経済評論家・渡邉哲也が激動の2年間を読み解く」（https://www.atpress.ne.jp/news/600757）
+  - 「サンプル製作リードタイムは図面完成から2～3ヶ月、コスト10万円以上」（https://partners.solize.com/3dp-sales/case/005）
+  - 「従来はメガネのサンプルを１つ製作するために、図面完成から2～3ヶ月ほどのリードタイムと、10万円以上のコストを要していました」（https://partners.solize.com/3dp-sales/case/005）
+  - 「想定の価格帯や他に持っている眼鏡についてなどなど」（https://note.com/tori_k_bird/n/n05d74c3acc39）
+  - 「350万円で眼鏡店を開業した」（https://note.com/tag/%E7%9C%BC%E9%8F%A1%E5%BA%97）
+  - 「Even G2のレンズ交換の頼み方｜度なしから度付きに替えるときの条件・料金・流れ」（https://note.com/tag/%E7%9C%BC%E9%8F%A1%E5%BA%97）
+- 項目8_導入後の変化：
+  - 「3Dプリンター 販売・保守 導入事例」（https://partners.solize.com/3dp-sales/case/005）
+- 項目9_決め方：
+  - 「この“静かな危機”に対し、東京都武蔵野市の眼鏡店主・伊藤 次郎(有限会社ojim 代表取締役)が、大手も中小も公平に紹介できる業界初※のプラットフォーム「メガログ」の開発に着手しました」（https://www.atpress.ne.jp/news/600757）
+- 項目A_買っている道具：
+  - 「3Dプリンター 販売・保守」（https://partners.solize.com/3dp-sales/case/005）
+  - 「3Dプリンター 販売・保守 導入事例」（https://partners.solize.com/3dp-sales/case/005）
+  - 「3Dプリンターの活用により、デザイン性と快適さを両立」（https://partners.solize.com/3dp-sales/case/005）
+  - 「メガネフレームを3Dプリンター製にすることにより、試作品を手軽に製造かつ検証を繰り返すことが可能になり、さまざまなデザインとサイズ展開を実現しました」（https://partners.solize.com/3dp-sales/case/005）
+  - 「2023年12月に3Dプリンターで製造した新たなコレクションとして、6種類のデザインに対してそれぞれS、M、Lの3サイズ展開の商品を販売開始予定です」（https://partners.solize.com/3dp-sales/case/005）
+  - 「フレーム生産の解決策として3Dプリンターに着目」（https://partners.solize.com/3dp-sales/case/005）
+  - 「Q．3Dプリンターに注目され始めたのはいつ頃ですか」（https://partners.solize.com/3dp-sales/case/005）
+  - 「海外事例はありますが、日本では3Dプリンター製のメガネは少ないと思います」（https://partners.solize.com/3dp-sales/case/005）
+  - 「海外では大手ブランドが粉末造形方式の3Dプリンターで製作されたコレクションを発表したり、3Dプリンターを用いて新しいブランドが立ち上がったりするなど動きが活発になってきていますが、日本ではまだあまり出てきていませんね」（https://partners.solize.com/3dp-sales/case/005）
+  - 「海外では樹脂系のTR素材などが昔から多用されていますが、日本では樹脂系のメガネのシェアは少ないので、素材の面からも3Dプリンターの受け入れられやすさが違うのではないかと思います」（https://partners.solize.com/3dp-sales/case/005）
+  - 「Q．生産方法として3Dプリンターを選定した理由をお聞かせください」（https://partners.solize.com/3dp-sales/case/005）
+  - 「最初は試作品製作のために3Dプリンター導入を検討していました」（https://partners.solize.com/3dp-sales/case/005）
+  - 「3Dプリンターでの生産を考える時の着目ポイントは2つありました」（https://partners.solize.com/3dp-sales/case/005）
+  - 「1つは卸売としての3Dプリンター活用です」（https://partners.solize.com/3dp-sales/case/005）
+  - 「しかし3Dプリンターであれば少量から作れるので、私たちのような規模のブランドメーカーでも小売店舗の納得するオリジナル品やコレクションをラインアップすることが可能になります」（https://partners.solize.com/3dp-sales/case/005）
+- 検索結果の抜粋：
+  - 「1日1店舗が消える 眼鏡店 。減少に歯止めを 業界 初の 眼鏡店 ... — 1日1店舗が消える 眼鏡店 。減少に歯止めを 業界 初の 眼鏡店 ... アットプレス https://www.atpress.ne.jp > ... > 有限会社ojim」（https://www.atpress.ne.jp/news/600757）
+  - 「Optical Shop Software : The Complete 2026 Guide for Retailers — Optical Shop Software : The Complete 2026 Guide for Retailers Glasson Eyecare Software https://www.glasson.app > blog > opti...」（https://www.glasson.app/blog/optical-shop-software-why-your-choice-determines-whether-you-scale-or-struggle/）
+- 項目1_分母：記載なし（読んだ46頁・検索13回）
+
+## 印刷・コピーサービス（小規模）（small print shop）
+- 文脈：A条件の小規模印刷業
+- 項目1_分母：
+  - 「法人の場合、法務局が発行した印鑑証明書（オンライン申請可）の原本、個人事業主の場合、地方公共団体が発行した印鑑登録証明書の原本（いずれも発行日より3ヶ月以内のもの）」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+- 項目2_払う困りごと：
+  - 「初期的なご相談や、簡易的な株価診断は無料にておこなっておりますので、よりくわしく評価や課題について聞きたい方は、弊社コンサルタントから詳細をご説明いたしますので、お気軽にご相談ください」（https://www.nihon-ma.co.jp/sector/printing.php）
+  - 「5年以上抱えていた事業変革への課題」（https://nomad-journal.jp/archives/9530）
+  - 「当社は20年ほど前からずっとスーパーマーケットのチラシ印刷の仕事を手掛けていたので、この分野で何とか他社との差別化が図れればと考えていたところ、集客できるチラシ、もしくは効果的な販売促進計画を作れるようになればお客様から評価されそうだという考えに至りました」（https://nomad-journal.jp/archives/9530）
+  - 「難しい課題があるほうが仕事としてやりがいがありますし、それが改善されていくにつれて従業員の方々の目も輝いていく」（https://nomad-journal.jp/archives/9530）
+  - 「芹沢社長：最初は年間の販売促進計画という提案ができることに主眼を置いていたのですが、講義を2、3回受けた段階で「商品が売れる、集客ができるチラシを作るほうがお客様に喜ばれるようだぞ」と方向性が見えてきました」（https://nomad-journal.jp/archives/9530）
+  - 「従来の手作業に比べて短時間かつ高精度で仕上...」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「各社の課題に応じた導入支援や活用プランのご提案も可能でので、まずはお気軽にご相談ください」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「自社の課題にあったITツールを導入し、」（https://it-shien.smrj.go.jp/applicant/subsidy/normal/）
+  - 「中小企業・小規模事業者等のみなさまが自社の課題やニーズに合ったITツールを導入するための経費の一部を補助することで、みなさまの労働生産性の向上をサポートするものです」（https://it-shien.smrj.go.jp/applicant/subsidy/normal/）
+  - 「デジタル化・AI導入補助金（旧IT導入補助金）は、こうした課題に対応するために、中小企業・小規模事業者等がITツール（ソフトウェア、サービス等）を導入する際にかかる経費の一部を補助して、生産性向上を図ることを目的としています」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「自社の経営課題を理解し、経営改善に向けた具体的な問題意識を持っているか」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「自社の状況や課題分析及び将来計画に対し改善すべきプロセスが、導入するＩＴツールの機能により期待される導入効果とマッチしているか」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「」で会員登録を行い、挑戦課題を登録していること」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「※登録されている課題のステータスが「掲載中」となっている課題を確認できた場合のみ加点を行う」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「中小企業の労働生産性の向上を目的として、業務効率化やDXの推進、インボイス制度への対応等に向けたITツールの導入を支援する制度です」（https://www.uchida.co.jp/system/info/it-hojo/）
+- 項目4_比較相手：
+  - 「解決の糸口として頼ったのがプロシェアリングだった」（https://nomad-journal.jp/archives/9530）
+  - 「難しい悩みに対して希望を託したプロシェアリング」（https://nomad-journal.jp/archives/9530）
+  - 「芹沢社長：たまたま足利銀行の行員さんに私の悩みを伝えてみたところ、プロシェアリングがいいかもしれないとサーキュレーションさんをご紹介いただいたのが今回のご依頼のきっかけです」（https://nomad-journal.jp/archives/9530）
+  - 「また、会社の殻を破りたいシーンにおいてプロシェアリングは良い方法だと実感しました」（https://nomad-journal.jp/archives/9530）
+  - 「それはプロシェアリングというサービスが社会に貢献できる一番のポイントでもありますから、どんどんプロ人材と企業をつなぐ機会づくりをしてくれればと思います」（https://nomad-journal.jp/archives/9530）
+- 項目5_選ばれない理由：
+  - 「日本M&Aセンターでは各業界に精通したコンサルタントが所属しているため、専門性の高いサービスを提供させていただくことが可能です」（https://www.nihon-ma.co.jp/sector/printing.php）
+  - 「非上場企業のM&Aの多くが非公開情報であることから、他社の実績を参考にすることはハードルが高い方法でもあります」（https://www.nihon-ma.co.jp/sector/printing.php）
+  - 「次に、より高い評価を得て会社を高く譲渡売却するためには、よりシナジーのある買い手を見つけることが重要です」（https://www.nihon-ma.co.jp/sector/printing.php）
+  - 「導入には多額の費用がかかるため、複数のメーカーから見積もりを取るほか、デモ機での検証や導入後のサポート体制の確認など、慎重な比較・検討が必要です」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「ノズルにはステンレス素材を採用し、加熱速度が速くなっており、ワンプッシュでノズル交換できるためメンテナンス性も高いのが魅力です」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「高精度な造形と快適な操作性を両立しながら、安心して使える各種機能を備えたAdventurer4は、多目的に活用できる信頼性の高い3Dプリンターといえるでしょう」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「このリストでは、購入前に知っておくべきポイントや環境の整備、失敗しない選び方など、押さえておくべき10のチェック項目をわかりやすくご紹介します」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「高い精度が得られるが、取り扱いに注意が必要」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「最初の素材としては、扱いやすく失敗が少ないPLAフィラメントが最適です」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「・ニッパーやヤスリ：サポート材や不要な突起をカット・研磨するのに便利」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「スライス処理を行う際には、レイヤーの高さ、インフィル（充填）率、サポート材の有無など、さまざまな設定項目があります」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「光造形方式の3Dプリンターは、高い造形精度と滑らかな表面仕上げが求められる分野で重宝されています」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「中小企業・小規模事業者等のみなさまが自社の課題やニーズに合ったITツールを導入するための経費の一部を補助することで、みなさまの労働生産性の向上をサポートするものです」（https://it-shien.smrj.go.jp/applicant/subsidy/normal/）
+  - 「さらに、認定を受けた企業が、より高い水準の取組みを行い一定の基準を満たすと、特例認定（プラチナくるみん認定）を受けることができます」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「さらに、認定を受けた企業が、より高い水準の取組みを行い一定の基準を満たすと、特例認定（プラチナえるぼし認定）を受けることができます」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+- 項目7_払う額：
+  - 「100品目のトータル価格を見たときに自社が1万5000円で他社が1万2000円だったら勝つための対策が必要ですし、データをもとに何を安くすればいいのかもわかります」（https://nomad-journal.jp/archives/9530）
+  - 「3Dプリンターは個人で購入できる？プリントサービスとの比較や価格帯を解説！」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「個人向け3Dプリンターの価格帯は？」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「3Dプリンターの価格帯は、その性能や用途によって『家庭用モデル』と『業務用モデル』に分けられ、後者のほうがより高性能で、それに伴い価格も高くなります」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「ここでは、家庭向けと業務向けの2種類に分けて、それぞれの3Dプリンターがどのくらいの価格で購入できるのかを紹介していきます」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「家庭用3Dプリンターの価格は、約2万円〜数十万円までと幅広く、用途や性能に応じて様々な選択肢があります」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「初心者向けのエントリーモデルであれば、2万円台で手に入る製品もあり、初めての3Dプリンターとして導入しやすいのが魅力です」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「5万〜10万円前後のモデルになると、印刷の精度や速度が向上し、より滑らかな仕上がりが期待できます」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「さらに、10万円以上の高価格帯モデルでは、多彩なフィラメントに対応できたり、大型の出力にも対応可能だったりと、より専門的な機能を備えています」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「3Dプリンターを選ぶ際には、単に価格の安さだけでなく、必要とする機能や造形の目的に応じた選定が重要です」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「一方で、複雑な構造物や精密さを求める場合には、5万円以上の中〜上位機種を検討することをおすすめします」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「業務用の3Dプリンターは、家庭用に比べて高性能かつ高機能であるため、価格帯は数十万円から数千万円におよびます」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「5万円以上150万円未満」（https://it-shien.smrj.go.jp/applicant/subsidy/normal/）
+  - 「150万円以上450万円以下」（https://it-shien.smrj.go.jp/applicant/subsidy/normal/）
+  - 「5万円～150万円未満」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+- 項目8_導入後の変化：
+  - 「コストの削減・財務力強化（仕入れコスト、管理部門コスト、物流コスト等）」（https://www.nihon-ma.co.jp/sector/printing.php）
+  - 「クラウド型ホテル管理システム導入で遠隔地でのリアルタイム管理を実現し、業務の効率化を目指す」（https://it-shien.smrj.go.jp/applicant/subsidy/normal/）
+  - 「内部プロセスの高度化、効率化及びデータ連携による社内横断的なデータ共有・分析等を取り入れ、継続的な生産性向上と事業の成長に取り組んでいるか等」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「より多くの中小企業に省力化や業務効率化のノウハウを伝えるため、省力化の知見をイラスト形式で直感的に把握できるサイトです」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「飲食業、宿泊業、運輸業、製造業等の業種別に、業務に関する悩み事を選択すると、その解決策が表示され、具体的な事例や、今からできる取組ステップを確認し、省力化、業務効率化によって会社を更に良くする道筋を確認できます」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「中小企業の労働生産性の向上を目的として、業務効率化やDXの推進、インボイス制度への対応等に向けたITツールの導入を支援する制度です」（https://www.uchida.co.jp/system/info/it-hojo/）
+  - 「業務効率化やDXを推進するためのITツール（ソフトウェア、アプリ、サービス等）の導入を支援する補助金」（https://www.uchida.co.jp/system/info/it-hojo/）
+  - 「内田洋行では、業務効率化やDXを推進するための製品・サービスを多数取り扱っております」（https://www.uchida.co.jp/system/info/it-hojo/）
+  - 「使いやすさを追求し、中堅・中小企業における販売管理の効率化と業務品質の向上を支援します」（https://www.uchida.co.jp/system/info/it-hojo/）
+  - 「スーパーカクテルコア会計と連携し、トータルの業務効率化を実現します」（https://www.uchida.co.jp/system/info/it-hojo/）
+  - 「食品、化成品などプロセス型製造業における原価計算を効率化する原価管理システムです」（https://www.uchida.co.jp/system/info/it-hojo/）
+  - 「集計、レポーティング業務の効率化や、データの可視化をはじめとしたデータ活用」（https://www.uchida.co.jp/system/info/it-hojo/）
+  - 「給与計算の前後のプロセスを含めて効率化させ、精度の高い給与業務を短時間で実現します」（https://www.uchida.co.jp/system/info/it-hojo/）
+  - 「従業員が使える勤怠管理の仕組みを提供し、集計業務の時間を削減します」（https://www.uchida.co.jp/system/info/it-hojo/）
+  - 「支払調書の作成を効率化し年末調整から法定調書作成まで一貫して行える年末調整・法定調書作成システムです」（https://www.uchida.co.jp/system/info/it-hojo/）
+- 項目9_決め方：
+  - 「会 長：大橋 輝臣（共同印刷(株)・代表取締役社長）」（https://www.jfpi.or.jp/topics/detail/id=85）
+  - 「会 長：瀬田 章弘（弘和印刷（株）・代表取締役社長）」（https://www.jfpi.or.jp/topics/detail/id=85）
+  - 「会 長：小林 友也（小林クリエイト(株）・代表取締役社長）所在地：〒104-0041 東京都中央区新富1-16-8」（https://www.jfpi.or.jp/topics/detail/id=85）
+  - 「会 長：原田 大輔（(株)グッドクロス・代表取締役社長）」（https://www.jfpi.or.jp/topics/detail/id=85）
+  - 「会 長：田中 真文（（株）田中紙工・代表取締役社長）」（https://www.jfpi.or.jp/topics/detail/id=85）
+  - 「会 長：田中 祐（山王テクノアーツ（株）・代表取締役）」（https://www.jfpi.or.jp/topics/detail/id=85）
+  - 「会 長：田口 薫（大日本パックェージ（株）・代表取締役社長）」（https://www.jfpi.or.jp/topics/detail/id=85）
+  - 「会 長：錦山 慎太郎（（株）共栄メディア・代表取締役社長）」（https://www.jfpi.or.jp/topics/detail/id=85）
+  - 「会 長：内藤 正和（内藤プロセス（株）・代表取締役社長）」（https://www.jfpi.or.jp/topics/detail/id=85）
+  - 「会 長：木村 亨（旭紙化工（株）・代表取締役）」（https://www.jfpi.or.jp/topics/detail/id=85）
+  - 「経営スタイル変革のため、「売れるチラシづくりをするか、販売促進計画をコンサルするか」というアイディアを温めていた同社の芹沢良幸代表取締役社長（以下：芹沢社長）に対し、重田さんが示したのは前者」（https://nomad-journal.jp/archives/9530）
+  - 「芹沢印刷工業株式会社 芹沢良幸代表取締役社長」（https://nomad-journal.jp/archives/9530）
+  - 「退職後はスーパーやドラッグストアなどへのコンサルティング業務、さらには大手スーパーの副社長や飲食チェーンの代表取締役なども歴任しています」（https://nomad-journal.jp/archives/9530）
+  - 「デジタル化・AI導入補助金（旧IT導入補助金）は、こうした課題に対応するために、中小企業・小規模事業者等がITツール（ソフトウェア、サービス等）を導入する際にかかる経費の一部を補助して、生産性向上を図ることを目的としています」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+  - 「※IT導入補助金2023の通常枠、デジタル化基盤導入枠（複数社連携ＩＴ導入類型）、またはIT導入補助金2024,IT導入補助金の通常枠、複数社連携IT導入枠の交付を受けている場合は、１年後の労働生産性を4％以上向上させること」（https://www.broadleaf.co.jp/products/merit/subsidy.html）
+- 項目A_買っている道具：
+  - 「3Dプリンターは個人で購入できる？プリントサービスとの比較や価格帯を解説！」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「3Dプリンターの知識とノウハウが集まる専門メディア」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「3Dプリンター研究所」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「かつては一部の専門家や企業だけが扱える高価で複雑な機器だった3Dプリンター」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「本記事では、個人向け3Dプリンターの現状や選び方、さらには購入以外の活用方法まで、初めての方でもわかりやすく解説します」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「3Dプリンターは個人で購入できる？」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「初心者でも3Dプリンターを扱える？」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「個人向け3Dプリンターの価格帯は？」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「3Dプリンターは購入かサービスどちらがおすすめか徹底比較」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「個人向け3Dプリンターおすすめ5選」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「3Dプリンターを個人で始める前のチェックリスト10個」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「結論から申し上げますと、3Dプリンターは個人でも購入可能です」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「3Dプリンターは組み立てや初期設定が難しそうで、専門的な知識や工作技術が必要だと考える人も少なくありません」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「ところが、ここ数年で家庭用3Dプリンターは大きく進化し、初心者でも簡単に扱えるモデルが続々登場しています」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+  - 「3Dプリンターの価格帯は、その性能や用途によって『家庭用モデル』と『業務用モデル』に分けられ、後者のほうがより高性能で、それに伴い価格も高くなります」（https://3day-printer.com/media/product-service/3d-printer-personal/）
+- 項目3_目の高さ：記載なし（読んだ31頁・検索13回）
+- 項目6_聞いてくること：記載なし（読んだ31頁・検索13回）
+
+## 靴・革製品の修理と製作（leather goods repair and making）
+- 文脈：A条件の小規模工房・修理店
+- 項目2_払う困りごと：
+  - 「丁寧な手作業や高品質な材料を用いたサービスが好評」（https://j-net21.smrj.go.jp/startup/guide/service/shoe-repair.html）
+  - 「第７回 JLPMA会員向けオンラインセミナー テーマ：「集客に役立つGoogleMap活用法（MEO対策）」」（https://jlpma.net/）
+  - 「宣伝・広告・集客・売上アップ・SEO対策・アクセスアップに最適♪」（https://shoepara.jp/）
+  - 「靴関連企業の宣伝・ネット集客・アクセスアップ・SEO対策・売上アップに最適です♪広告もご用意しております」（https://shoepara.jp/）
+  - 「その後で、一つ一つ職人が手作業で修理します」（https://www.minit.co.jp/service/shoe_repair/）
+  - 「高い技術力で多くの商品に新たな価値を与えてきた一方で、現在は技術継承という課題にも直面しています」（https://desitugu.jp/works/almak/）
+  - 「現在、同社で働く職人の長年培われてきた技術を次の世代へ受け継いでいくことが大きな課題になっています」（https://desitugu.jp/works/almak/）
+  - 「集客力の高い施設に入居していることが多く、開業費用の安さにも惹かれ、家賃負担がないことも最大のリスクヘッジになる」（https://www.talent-book.jp/reform-s/stories/53082）
+  - 「「今後は、おゆみ野店の売上拡大を喫緊の課題としながら、お互い厚い信頼で結ばれた師弟関係のような人材を育てていきたいです」（https://www.talent-book.jp/reform-s/stories/53082）
+- 項目3_目の高さ：
+  - 「出店企業募集中！ホームページ作成・ブログ配信・ネットショップ開店できます」（https://shoepara.jp/）
+  - 「シューパラ上に、ホームページ作成・ショップニュース（ブログ）配信・ネットショップ開店ができます」（https://shoepara.jp/）
+- 項目5_選ばれない理由：
+  - 「ソール交換は特に人気の高いサービスで、消耗が早いスニーカーや革靴が主な対象となる」（https://j-net21.smrj.go.jp/startup/guide/service/shoe-repair.html）
+  - 「靴修理・靴磨き店は、比較的始めやすく、環境に配慮した社会的価値の高いビジネスである」（https://j-net21.smrj.go.jp/startup/guide/service/shoe-repair.html）
+  - 「革靴の手入れや靴磨きなど、靴のケアに関する高い知識と技術を認定する制度」（https://j-net21.smrj.go.jp/startup/guide/service/shoe-repair.html）
+  - 「全国の靴店（靴屋）検索、靴修理店検索、靴製造卸業者検索、靴関連企業検索、口コミ投稿、靴（シューズ・フットウェア）とファッションに関わるニュースの発信、靴の写真を投稿、靴の掲示板、ネットショッピング（靴の通販）もできる靴専門ポータルメディアサイト」（https://shoepara.jp/）
+  - 「シューパラは、全国の靴店（靴屋）検索、靴修理店検索、靴製造卸業者検索などの靴関連企業検索、口コミ投稿、靴・ファッションに関わるニュース発信、靴の写真投稿、靴の掲示板投稿、ネットショッピング（靴通販）もできる靴専門ポータルメディアサイトです」（https://shoepara.jp/）
+  - 「高い技術力で多くの商品に新たな価値を与えてきた一方で、現在は技術継承という課題にも直面しています」（https://desitugu.jp/works/almak/）
+  - 「中でもヒールを取り付ける作業は高い専門性が求められるといいます」（https://desitugu.jp/works/almak/）
+  - 「2004年の設立以来、高い技術力と品質管理を強みに、お客様の大切な品物をよみがえらせてきました」（https://desitugu.jp/works/almak/）
+  - 「集客力の高い施設に入居していることが多く、開業費用の安さにも惹かれ、家賃負担がないことも最大のリスクヘッジになる」（https://www.talent-book.jp/reform-s/stories/53082）
+  - 「順調だった加盟店運営でしたが、解約して実家に戻らざるを得ない状況になってしまったんです」」（https://www.talent-book.jp/reform-s/stories/53082）
+  - 「高い技術力とお客さまとの会話を大切にした接客、そしてスタッフとの絆を大切にした運営で売上拡大する寺内のキャリアを紐解きます」（https://www.talent-book.jp/reform-s/stories/53082）
+- 項目7_払う額：
+  - 「価格はすべて2025年11月現在の税込み価格です」（https://www.minit.co.jp/service/shoe_repair/）
+- 項目8_導入後の変化：
+  - 「宣伝・広告・集客・売上アップ・SEO対策・アクセスアップに最適♪」（https://shoepara.jp/）
+  - 「靴関連企業の宣伝・ネット集客・アクセスアップ・SEO対策・売上アップに最適です♪広告もご用意しております」（https://shoepara.jp/）
+- 検索結果の抜粋：
+  - 「靴修理 ・ 靴 磨き店 | J-Net21[中小企業ビジネス支援サイト] — 靴修理 ・ 靴 磨き店 | J-Net21[中小企業ビジネス支援サイト] J-Net21[中小企業ビジネス支援サイト] https://j-net21.smrj.go.jp > guide > service > shoe-repair」（https://j-net21.smrj.go.jp/startup/guide/service/shoe-repair.html）
+- 項目1_分母：記載なし（読んだ32頁・検索13回）
+- 項目4_比較相手：記載なし（読んだ32頁・検索13回）
+- 項目6_聞いてくること：記載なし（読んだ32頁・検索13回）
+- 項目9_決め方：記載なし（読んだ32頁・検索13回）
+- 項目A_買っている道具：記載なし（読んだ32頁・検索13回）
+
+## 学習塾（個人経営）（private tutoring school）
+- 文脈：A条件。集客・管理ソフトに月額を払う層
+- 項目1_分母：
+  - 「経済センサス‐活動調査 13 学習塾（小分類）の民営事業所数，従業者数，売上（収入）金額及び受講生数（在籍者数）―全国，都道府県 | データベース | 統計データを探す | 政府統計の総合窓口」（https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215442）
+  - 「経済センサス‐活動調査 / 平成28年経済センサス‐活動調査 / 事業所に関する集計 産業別集計 サービス関連産業Ｂに関する集計」（https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215442）
+  - 「経済センサス‐活動調査は、全産業分野の経済活動を同一時点で把握するため、日本国内に所在する全ての事業所・企業を対象として、５年ごとに実施されます」（https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215442）
+  - 「平成28年経済センサス‐活動調査」（https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215442）
+  - 「甲調査においては、平成28年経済センサス‐活動調査（以下「28年活動調査」という」（https://www.stat.go.jp/data/e-census/2019/yougo.html）
+  - 「）で調査された事業所及び28年活動調査の後に行政記録情報から把握された事業所のうち、令和元年経済センサス‐基礎調査（以下「元年基礎調査」という」（https://www.stat.go.jp/data/e-census/2019/yougo.html）
+  - 「乙調査においては、平成26年経済センサス‐基礎調査（以下「26年基礎調査」という」（https://www.stat.go.jp/data/e-census/2019/yougo.html）
+  - 「・令和2年経済センサス−基礎調査：令和元年経済センサス−基礎調査」（https://www.stat.go.jp/data/e-census/2019/yougo.html）
+  - 「・令和4年経済センサス−基礎調査：令和3年経済センサス−活動調査」（https://www.stat.go.jp/data/e-census/2019/yougo.html）
+  - 「・令和5年経済センサス−基礎調査：令和4年経済センサス−基礎調査」（https://www.stat.go.jp/data/e-census/2019/yougo.html）
+  - 「経済センサス‐活動調査 平成28年経済センサス‐活動調査 事業所に関する集計 産業別集計 サービス関連産業Ｂに関する集計13 学習塾（小分類）の民営事業所数，従業者数，売上（収入）金額及び受講生数（在籍者数）―全国，都道府県 | 統計表・グラフ表示 | 政府統計の総合窓口」（https://www.e-stat.go.jp/dbview?sid=0003215442）
+  - 「経済センサス‐活動調査 平成28年経済センサス‐活動調査 事業所に関する集計 産業別集計 サービス関連産業Ｂに関する集計」（https://www.e-stat.go.jp/dbview?sid=0003215442）
+  - 「経済センサス‐活動調査は、全産業分野の経済活動を同一時点で把握するため、日本国内に所在する全ての事業所・企業を対象として、５年ごとに実施されます」（https://www.e-stat.go.jp/dbview?sid=0003215442）
+  - 「平成28年経済センサス‐活動調査」（https://www.e-stat.go.jp/dbview?sid=0003215442）
+  - 「令和３年経済センサス‐活動調査」（https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf）
+- 項目2_払う困りごと：
+  - 「豊富な知見と高度なリサーチノウハウ、さらにインテージグループの総合力を活かし、お客様の課題解決を力強くサポートします」（https://www.intage-research.co.jp/ongoing-research/single---id-59.html）
+  - 「自立学習は、教育効果を高めるだけでなく、人手不足という構造的課題を解決する糸口となります」（https://www.cosmotopia.co.jp/column/jiritsugakushu-04/）
+  - 「この科学的なアプローチこそが、生徒の退塾を防ぎ、高い合格実績を生み出し、結果として「集客に困らない強い塾」を創り上げます」（https://www.cosmotopia.co.jp/column/jiritsugakushu-04/）
+  - 「ー学習塾の事業承継に際して、どのような経営課題を感じましたか？」（https://shoukeinews.jp/media/interview/sakura/）
+  - 「経営面では後継者が不在で、組織の持続性という点で大きな課題」（https://shoukeinews.jp/media/interview/sakura/）
+  - 「今後ますます後継者不在という社会課題はさらに深刻化していくと思いますが、トップの覚悟一つで、企業という組織は良くも悪くもなっていきます」（https://shoukeinews.jp/media/interview/sakura/）
+  - 「今の時代に合わせた業務効率化や人事評価制度の確立など、課題は山積していたからです」（https://batonz.jp/learn/17794/）
+  - 「当時は社内の離職率が25％に達し、人手不足の波が押し寄せていました」（https://batonz.jp/learn/17794/）
+  - 「現在の課題は、販路開拓と商品開発」（https://batonz.jp/learn/17794/）
+  - 「それは、集客の悩み以上に深刻な「組織と人」の問題です」（https://note.com/realte/n/n41a4ddbb5b0e）
+  - 「さらに、自分の経営力、集客力が数値スコアで分かる」（https://note.com/realte/n/n41a4ddbb5b0e）
+  - 「教育DXによるコスト削減効果：学習塾の具体的な試算」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「ポイント②：AI学習ツールは課題と機能の対応を数字で書く」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「ポイント④：保護者コミュニケーションのDXは生産性向上の証明がしやすい」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「まとめ：学習塾・教育事業の補助金で教育DXを加速させよう」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+- 項目3_目の高さ：
+  - 「・SNS、ホームページ（ブログ）のみで集客しており、チラシなどの広告費は0円」（https://note.com/ymsmbs/n/n925b08efa88b）
+  - 「私が学習塾運営に携わっている時に、近隣校舎のオーナーさんから「うちの写真はSNS投稿もブログ投稿も全然やってくれない」という相談を何度か聞いたことがありました」（https://note.com/ymsmbs/n/n925b08efa88b）
+  - 「日々の業務で忙しい教室長にとって「SNS・ブログはやらされ仕事」で、生徒が増えても給料が大して変わらないのでモチベーションも低いです」（https://note.com/ymsmbs/n/n925b08efa88b）
+  - 「こうした事情から、私は「大手塾ほどSNS・ブログは手抜きになる」と確信し、SNS・ブログ戦略に勝機を見出しました」（https://note.com/ymsmbs/n/n925b08efa88b）
+  - 「ホームページ上でのブログ発信こそ、私が最も大事にしていることです」（https://note.com/ymsmbs/n/n925b08efa88b）
+  - 「現に、ブログ経由での入塾が9割以上を占めています」（https://note.com/ymsmbs/n/n925b08efa88b）
+  - 「ブログの素晴らしい点は「サイトデザインを含めた世界観」を含めて、字数を気にせず「潜在顧客が求めていそうなこと」に熱量のあるメッセージを送れることです」（https://note.com/ymsmbs/n/n925b08efa88b）
+  - 「一方で、ブログのデメリットは「効果が出るまでに時間がかかること」です」（https://note.com/ymsmbs/n/n925b08efa88b）
+  - 「実は、私はブログ効果を出すまでに3年ほどかかってしまいまして、」（https://note.com/ymsmbs/n/n925b08efa88b）
+  - 「※現在でも定期的にブログは更新していまして、一年間で200記事、現在までに1000記事ほどになっています」（https://note.com/ymsmbs/n/n925b08efa88b）
+  - 「数が全てではないので、ブログ数に関しては参考程度にしてください」（https://note.com/ymsmbs/n/n925b08efa88b）
+  - 「具体的な「ブログの書き方」や「そもそものWEBサイトの作り方」については、別の記事にします」（https://note.com/ymsmbs/n/n925b08efa88b）
+  - 「最終的な決め手は「ブログ記事」ですが、知ってもらえるきっかけとして、Xは有効だと分析しています」（https://note.com/ymsmbs/n/n925b08efa88b）
+  - 「過去のブログ記事をリメイクしてnoteでアップしていますが、note経由で問い合わせが来たことは一度もありません笑」（https://note.com/ymsmbs/n/n925b08efa88b）
+  - 「⇒私はブログを自己流でやっていた3年間、まったく結果が出ませんでした」（https://note.com/ymsmbs/n/n925b08efa88b）
+- 項目4_比較相手：
+  - 「少子化・低成長時代に選ばれる「教育の二極化」」（https://www.cosmotopia.co.jp/column/jiritsugakushu-04/）
+  - 「おわりに：組織の壁を突破し、選ばれる学習塾へ」（https://note.com/realte/n/n41a4ddbb5b0e）
+  - 「あなたの塾が、地域で一番愛され、選ばれる塾になるために」（https://note.com/realte/n/n41a4ddbb5b0e）
+  - 「結局、個別カルテ機能を持つ教材配信ツールに乗り換えたそうです」（https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/）
+  - 「僕の場合は「塾＋プログラミング」も選ばれる理由になった」（https://note.com/school_owner/n/n725d1e3e165a）
+  - 「業界初！「教室を持たずに塾を始める」個別指導シェアスペースsolveとは？」（https://note.com/tag/%E5%AD%A6%E7%BF%92%E5%A1%BE%E7%B5%8C%E5%96%B6）
+- 項目5_選ばれない理由：
+  - 「豊富な知見と高度なリサーチノウハウ、さらにインテージグループの総合力を活かし、お客様の課題解決を力強くサポートします」（https://www.intage-research.co.jp/ongoing-research/single---id-59.html）
+  - 「しかし、教員採用倍率の低下や最低賃金の上昇により、質の高い講師を低コストで安定的に確保することは、もはや不可能な時代に突入しています」（https://www.cosmotopia.co.jp/column/jiritsugakushu-04/）
+  - 「「仕組み（環境設計）」によって高い教育成果を出し続けるモデル」（https://www.cosmotopia.co.jp/column/jiritsugakushu-04/）
+  - 「｢失敗は意欲ではなく設計不足」という経営的視点」（https://www.cosmotopia.co.jp/column/jiritsugakushu-04/）
+  - 「この科学的なアプローチこそが、生徒の退塾を防ぎ、高い合格実績を生み出し、結果として「集客に困らない強い塾」を創り上げます」（https://www.cosmotopia.co.jp/column/jiritsugakushu-04/）
+  - 「150万問の問題量と脳科学に基づいた自立を促す設計で、講師に頼らない高収益・高付加価値な塾経営をサポートします」（https://www.cosmotopia.co.jp/column/jiritsugakushu-04/）
+  - 「Q：自立学習に切り替えると、保護者から「教えてくれない」と不満が出ませんか？」（https://www.cosmotopia.co.jp/column/jiritsugakushu-04/）
+  - 「「教育においても、成功か失敗かが重要でなく、」（https://batonz.jp/learn/17794/）
+  - 「「自分がやった方が早い」「自分がやった方がクオリティが高い」」（https://note.com/realte/n/n41a4ddbb5b0e）
+  - 「優秀な人材を高い給与で連れてくることだけが解決策ではありません」（https://note.com/realte/n/n41a4ddbb5b0e）
+  - 「失敗した時のフォロー体制も見えないため、挑戦することを恐れるようになります」（https://note.com/realte/n/n41a4ddbb5b0e）
+  - 「しかし、そこで我慢して部下に任せ、失敗させ、修正させるプロセスを経なければ、いつまでたっても組織は強くなりません」（https://note.com/realte/n/n41a4ddbb5b0e）
+  - 「月謝の請求・決済はインボイス枠で補助率が高い」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「であることを考えると、投資対効果（ROI）は非常に高いと言えます」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「月謝管理・保護者連絡に費やしていた毎月50〜80時間の作業が数時間に削減されることを考えると、ROIは圧倒的に高い」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+- 項目6_聞いてくること：
+  - 「各機関のホームページには該当する政府統計の「調査概要」「調査結果」「利用上の注意」「公表予定」「お問い合わせ先」等の情報が掲載されております」（https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215442）
+  - 「各機関のホームページには該当する政府統計の「調査概要」「調査結果」「利用上の注意」「公表予定」「お問い合わせ先」等の情報が掲載されております」（https://www.e-stat.go.jp/dbview?sid=0003215442）
+  - 「【ご回答後の内容についてのお問い合わせ先】」（https://www.intage-research.co.jp/ongoing-research/single---id-59.html）
+  - 「ほかの補助金との併用は、同じ経費に重ねない場合に限られるため、公募要領とFAQで確認してください」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「IT導入補助金に関するよくある質問と塾経営での活用手順」（https://fcs1.kyoshin.jp/topics/3402）
+  - 「【よくある質問】会社じゃなくても物件を契約できるの？」（https://note.com/ymsmbs/n/n925b08efa88b）
+  - 「【よくある質問】エリアはどうやって選べばいいの？」（https://note.com/ymsmbs/n/n925b08efa88b）
+- 項目7_払う額：
+  - 「行団」が２万円と最も多く、次いで「ゴルフ場」が１万２千円、 「ボウリング場」が５千」（https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf）
+  - 「⑨通常5万円の塾経営コンサルへ無料ご招待」（https://note.com/realte/n/n41a4ddbb5b0e）
+  - 「会計・受発注・決済の機能を持つツールはインボイス枠（インボイス対応類型）を使え、50万円以下の部分は3/4以内（小規模事業者は4/5以内）です」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「：会計・受発注・決済の機能を持つツールは、50万円以下の部分が3/4以内（従業員5名以下の小規模事業者は4/5以内）」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「年間約96万円」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「年間約120万円」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「（退塾率50%改善×月謝2万円換算）」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「年間約36万円」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「年間約24万円」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「約276万円」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「IT化ツールの年間コスト（補助後の自己負担）は通常20〜60万円程度」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「サービス業：資本金5,000万円以下 または 常時使用する従業員100人以下（小売業は50人以下）」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「小規模事業者の補助率が高くなるのは、インボイス枠（インボイス対応類型）の50万円以下の部分（4/5以内）とセキュリティ対策推進枠（2/3以内）です」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「通常枠（補助額5万円〜150万円未満・1プロセス以上）」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「補助額や補助率、対象経費（対象ツール）などの条件は申請枠・類型ごとに異なりますが、全体で補助額は最大450万円、補助率は1/2～4/5となっています」（https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/）
+- 項目8_導入後の変化：
+  - 「今の時代に合わせた業務効率化や人事評価制度の確立など、課題は山積していたからです」（https://batonz.jp/learn/17794/）
+  - 「教育DXによるコスト削減効果：学習塾の具体的な試算」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「事例①：個人学習塾（生徒60名）がComiru導入で月謝管理・保護者連絡の工数80%削減」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「少子化による生徒数の減少、教室間の競争激化、そして講師不足——これら三重苦に直面する塾経営者にとって、デジタル化・IT化による業務効率化と生徒定着率の向上は経営を守る最優先課題です」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「：Comiru等の塾管理システム導入でこれら業務の工数を80%以上削減できる」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「学習塾・スクールにおいてIT化を実現した場合の年間コスト削減効果を、実際の導入事例をもとに試算します」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「学習塾のIT化コスト削減試算（生徒100名・講師5名規模）」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「塾管理システム導入による月謝管理・連絡業務削減」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「会計・受発注・決済の機能を持つツールとしてインボイス枠（インボイス対応類型）に登録されていれば、インボイス枠で申請でき、「月謝のインボイス対応と業務効率化」を事業計画書に具体的に書きやすくなります」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「また、個人塾経営者がほとんどの時間を費やしている「保護者対応業務」を大幅削減することで、生産性向上の数値を明確に示せます」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「月謝管理・保護者連絡に費やしていた毎月50〜80時間の作業が数時間に削減されることを考えると、ROIは圧倒的に高い」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「：月謝の適格請求書発行を自動化、経理工数を大幅削減」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「を組み合わせることで、予習・復習の質を高め、授業準備の工数を削減できます」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「：「AI弱点診断機能により、講師1名あたりの指導準備時間を月○時間削減する」のように具体的な数値で記載」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「学習塾の補助金申請において、最も事業計画書で数値化しやすい改善項目が「保護者コミュニケーション業務の削減」です」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+- 項目9_決め方：
+  - 「イ 物品賃貸業のレンタル年間売上高及びリース年間契約高」（https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf）
+  - 「オ 物品賃貸業のレンタル年間売上高及びリース年間契約高」（https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf）
+  - 「【M&A事例】学習塾・教育事業譲受｜さくら株式会社 代表取締役 高橋和義氏 インタビュー | 事業承継通信」（https://shoukeinews.jp/media/interview/sakura/）
+  - 「【M&A事例】学習塾・教育事業譲受｜さくら株式会社 代表取締役 高橋和義氏 インタビュー」（https://shoukeinews.jp/media/interview/sakura/）
+  - 「そして2010年には個人事業主として独立し、2012年4月には26歳でさくら株式会社を設立しました」（https://shoukeinews.jp/media/interview/sakura/）
+  - 「現在、同社の代表取締役を務める落合暁様は、2022年から先代社長より経営を引き継ぎ、経営の多角化を目指す中でM&Aを検討」（https://batonz.jp/learn/17794/）
+  - 「同社で代表取締役を務める落合様は、従業員として会社を支えてきたメンバーの一人」（https://batonz.jp/learn/17794/）
+  - 「そこから経営判断は落合様が中心に行い、2022年7月の株式譲渡完了とともに、正式に代表取締役として就任します」（https://batonz.jp/learn/17794/）
+  - 「学習塾・教育のデジタル化・AI導入補助金（旧IT導入補助金）｜対象ツール一覧と補助額・申請のコツ【2026年版】 | AI導入補助金ナビ」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「学習塾・教育向けデジタル化・AI導入補助金（旧IT導入補助金）の概要」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「対象者の条件：個人塾・個人事業主の教育者も対象」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「デジタル化・AI導入補助金（旧IT導入補助金）は、学習塾・スクール・教育事業のIT化を国が後押しする制度です」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「デジタル化・AI導入補助金は、中小企業・個人事業主がITツールを導入する際の費用を国が補助する制度です」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「旧称「IT導入補助金」から名称が変わり、2026年は」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「個人事業主のデジタル化・AI導入補助金解説」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+- 項目A_買っている道具：
+  - 「塾管理システム・AI学習ツール・オンライン授業ツール・保護者連絡ツール・会計ソフト」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「手書き帳簿または古い会計ソフトで毎月10〜20時間」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「月謝の請求・決済、インボイス対応の会計ソフト」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「2027年1月7日 17:00（スマートレジ類型・POSレジ類型を除く）」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「：塾管理システム・AI学習ツール・オンライン授業ツール・会計ソフトが補助対象になり得る」（https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/）
+  - 「生産性向上には、従業員のシフトやスケジュール、休暇等を効率的に管理することができ、経理業務や会計ソフトと連携することもできる勤怠・労務管理ソフトも有効です」（https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/）
+  - 「マネーフォワードやfreeeといった会計ソフトも労働生産性向上に役立ちます」（https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/）
+  - 「会計ソフトを導入すると単に記録が電子化されるだけでなく、帳簿やレポートの自動作成や会計事務所とのスムーズな連携が可能になり、経理業務・売上分析を効率的に行えるようになります」（https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/）
+  - 「「会計ソフトについて詳しく知りたい！」という方は、ぜひ以下の記事もご覧ください」（https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/）
+  - 「【経理・会計】デジタル化・AI導入補助金で導入できる「会計ソフト」とは」（https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/）
+  - 「では、生徒管理・教材配信・出退勤管理・会計ソフトの4カテゴリが対象ツール例として紹介されています」（https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/）
+  - 「周辺ツールとして講師のシフト管理や会計ソフトも対象になり得るため、自塾の課題に近いものから優先順位をつけてください」（https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/）
+  - 「IT導入補助金の会計ソフト｜個人事業主が使える2つの枠と補助率」（https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/）
+- 検索結果の抜粋：
+  - 「経済センサス ‐活動調査 13 学習塾 （小分類）の民営 事業所数 — 経済センサス ‐活動調査 13 学習塾 （小分類）の民営 事業所数 政府統計の総合窓口 https://www.e-stat.go.jp > stat-search > database」（https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215442）
+  - 「学習塾 ・個別指導塾×フランチャイズ×1人で開業の独立・開業 ... — 学習塾 ・個別指導塾×フランチャイズ×1人で開業の独立・開業 ... アントレ https://entrenet.jp > ... > 塾・スクール > 学習塾・個別指導塾」（https://entrenet.jp/dokuritsu/Y1100/C01/M01/KW005/）
+  - 「学習塾 フランチャイズ完全ガイド2026：日本で塾を開業する ... — 学習塾 フランチャイズ完全ガイド2026：日本で塾を開業する ... Success Tutoring Franchise https://www.successtutoringfranchise.com > ja-jp > tutorin...」（https://www.successtutoringfranchise.com/ja-jp/news-and-updates/tutoring-franchise-guides/tutoring-franchise-japan-guide）
+  - 「学習塾 8校を運営するエスト、新規事業に選んだのは学生起業 ... — 学習塾 8校を運営するエスト、新規事業に選んだのは学生起業 ... BATONZ https://batonz.jp > learn」（https://batonz.jp/learn/17794/）
+  - 「【 学習塾 】デジタル化・AI 導入補助金 を活用可能な IT ツール — 【 学習塾 】デジタル化・AI 導入補助金 を活用可能な IT ツール G1info https://g1info.jp > ... > 教育・学習支援業」（https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/）
+  - 「IT導入補助金 学習塾 で生徒への課金は対象外？使える範囲は — IT導入補助金 学習塾 で生徒への課金は対象外？使える範囲は セブンセンシズ株式会社 https://lp.7senses.co.jp > ブログ」（https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/）
+  - 「デジタル化・AI 導入補助金 第7次申請のご案内！ 学習塾 の開業や — デジタル化・AI 導入補助金 第7次申請のご案内！ 学習塾 の開業や Instagram https://www.instagram.com > DflPeIlkiJ9」（https://www.instagram.com/p/DflPeIlkiJ9/）
+
+## 美容室（個人経営）（hair salon owner）
+- 文脈：A条件。予約・POSソフトに月額を払う層
+- 項目1_分母：
+  - 「経済センサス‐基礎調査 令和６年経済センサス‐基礎調査 甲調査（民営事業所） 事業所に関する集計 事業所数、従業者数4-3 産業(小分類)、経営組織(4区分)、従業者規模(7区分)別民営事業所数、従業者数及び常用雇用者数(雇用者のいない個人経営の事業所を除く)－全国、都道府県、市区町村 | 統計表・グラフ表示 | 政府統計の総合窓口」（https://www.e-stat.go.jp/dbview?sid=0004040081）
+  - 「経済センサス‐基礎調査 令和６年経済センサス‐基礎調査 甲調査（民営事業所） 事業所に関する集計 事業所数、従業者数」（https://www.e-stat.go.jp/dbview?sid=0004040081）
+  - 「産業(小分類)、経営組織(4区分)、従業者規模(7区分)別民営事業所数、従業者数及び常用雇用者数(雇用者のいない個人経営の事業所を除く)－全国、都道府県、市区町村」（https://www.e-stat.go.jp/dbview?sid=0004040081）
+  - 「令和６年経済センサス‐基礎調査」（https://www.e-stat.go.jp/dbview?sid=0004040081）
+  - 「＜問い合わせ先＞ 総務省統計局統計調査部経済センサス室審査発表係 TEL：03-5273-1389（直通）」（https://www.stat.go.jp/library/faq/faq06/faq06b10.html）
+  - 「平成26年以前の結果は、「経済センサス−基礎調査」により調べることができます」（https://www.stat.go.jp/library/faq/faq06/faq06b10.html）
+  - 「※「事業所・企業統計調査」は、平成18年の調査を最後とし、平成21年から経済センサスに統合しました」（https://www.stat.go.jp/library/faq/faq06/faq06b10.html）
+  - 「令和3年経済センサス活動調査」（https://ribiyo-news.jp/?p=38942）
+  - 「総務省は2023年6月27日、令和3年経済センサス活動調査結果を発表した」（https://ribiyo-news.jp/?p=38942）
+  - 「理容事業所数は8万7048店、美容事業所数は16万2431店、従業者は理容業16万8442人、美容業は40万8707人で、美容業は理容業の2倍の規模になる」（https://ribiyo-news.jp/?p=38942）
+  - 「1店舗当たりの従業者数は理容業1.94人、美容業2.52人」（https://ribiyo-news.jp/?p=38942）
+  - 「経済センサスの調査時は2021年6月」（https://ribiyo-news.jp/?p=38942）
+  - 「また2020年国勢調査は、理容従業者15万2740人、美容従業者数38万7410人となっている」（https://ribiyo-news.jp/?p=38942）
+  - 「＜47都道府県＞ 理容室数、理容師数、1店舗当たり従業者数」（https://ribiyo-news.jp/?p=38942）
+  - 「＜47都道府県＞ 美容室数、美容師数、1店舗当たり従業者数」（https://ribiyo-news.jp/?p=38942）
+- 項目2_払う困りごと：
+  - 「新規集客からリピートまで！「予約サイト」と「口コミ」がリラクサロンで重視される理由」（https://hba.beauty.hotpepper.jp/search_sp/）
+  - 「自社の地域で、競合が多いか少ないか・集客で先にやることを、無料で診断します」（https://lumierre.jp/research/market/biyo/）
+  - 「AB&Companyの「Agu.」が直営とフランチャイズを合わせて国内1,100店舗を展開し（2025年10月末）、集客の約8割をWEB予約が占めています」（https://lumierre.jp/research/market/biyo/）
+  - 「データの読み方や、集客・広告費の見直しについてのご相談も」（https://lumierre.jp/research/market/biyo/）
+  - 「AB&Companyは、集客の約8割をWEB予約が占めており（2025年10月期）、HOT PEPPER Beautyへの依存度の高さをリスクに挙げています」（https://lumierre.jp/research/market/biyo/）
+  - 「市場のデータをもとに、集客の進め方を決めたいとき」（https://lumierre.jp/research/market/biyo/）
+  - 「業種の数字を、集客に生かしたいとき」（https://lumierre.jp/research/market/biyo/）
+  - 「資料に載っていない地域や条件の数字、データの読み方、集客や広告費の見直しについても、ご相談を受け付けています」（https://lumierre.jp/research/market/biyo/）
+  - 「美容室に関わる上場企業や個人事業者が挙げる課題は何ですか？」（https://lumierre.jp/research/market/biyo/）
+  - 「美容室の集客・広告費のご相談を受け付けています」（https://lumierre.jp/research/market/biyo/）
+  - 「掲載しているデータを自社の集客にどう生かすか、検索・AI検索や広告をどう使うかなど、お気軽にご相談ください」（https://lumierre.jp/research/market/biyo/）
+  - 「一方で、利用者と店舗の双方に次のような課題があります」（https://prtimes.jp/main/html/rd/p/000000106.000136651.html）
+  - 「・美容院やサロンなどの店舗は、本業の施術以外で売上を伸ばす手段が限られ、売上の確保が課題となっている」（https://prtimes.jp/main/html/rd/p/000000106.000136651.html）
+  - 「・広告コストを抑えた価格設計：加盟店の店舗内広告を集客の接点とすることで広告コストを抑え、利用しやすい価格での提供を実現しています」（https://prtimes.jp/main/html/rd/p/000000106.000136651.html）
+  - 「利用者にとっては美容医療をより身近に、加盟店にとっては売上課題の解決につながるサービスとして、さらなる拡大を目指してまいります」（https://prtimes.jp/main/html/rd/p/000000106.000136651.html）
+- 項目3_目の高さ：
+  - 「このブログでは、以下のようなテーマで実践的な情報をお届けしていきます」（https://note.com/7_jafc/n/n779de888138c）
+  - 「: 低予算で効果を出す、地域密着型SNS戦略の実例」（https://note.com/7_jafc/n/n779de888138c）
+- 項目4_比較相手：
+  - 「男性客は「タイパ（タイムパフォーマンス）」を強く意識しており、店内で長く待たされるストレスや、ネット予約がしづらいといった「利便性の悪さ」が、他店へ乗り換える大きな原因となっています」（https://hba.beauty.hotpepper.jp/search_sp/）
+  - 「今のサロンに不満がなくても、「ネットで条件の良い他店を見つけた」「予約が面倒」という理由で他店へ乗り換えるシビアな傾向があります」（https://hba.beauty.hotpepper.jp/search_sp/）
+  - 「美容医療オンラインサービス「シェアクリ」、会員数25万人・加盟店3,000店舗を突破 | 株式会社CCHのプレスリリース」（https://prtimes.jp/main/html/rd/p/000000106.000136651.html）
+  - 「美容医療オンラインサービス「シェアクリ」、会員数25万人・加盟店3,000店舗を突破」（https://prtimes.jp/main/html/rd/p/000000106.000136651.html）
+  - 「株式会社CCH（本社：東京都板橋区、代表取締役社長：高鍬仁一、以下「CCH」）は、美容医療オンラインサービス「シェアクリ」の会員数が25万人、加盟店数が3,000店舗を突破したことをお知らせいたします」（https://prtimes.jp/main/html/rd/p/000000106.000136651.html）
+  - 「こうした市場環境を踏まえ、当社は「美容医療を日常に」を掲げ、利用者が日頃から通う美容院やサロンを接点にサービスを届ける「シェアクリ」を展開しています」（https://prtimes.jp/main/html/rd/p/000000106.000136651.html）
+  - 「フリーの美容師が集まる「シェアサロン」は独立系スタッフが支持を集める流れを象徴するかのようだ」（https://bizgate.nikkei.com/article/DGXZQOLM088KP008102025000000?page=2）
+  - 「差別化要素の多角化と「選ばれる理由」の構築」（https://www.11consul.com/2026/05/02/biyogyogyoukadai/）
+  - 「離職した美容師の受け皿として急成長しているのが、業務委託サロン、面貸し、シェアサロンといった」（https://www.11consul.com/2026/05/02/biyogyogyoukadai/）
+  - 「シェアサロンの登場により、美容師は店舗を持たずに月額固定料金や売上歩合（フリーランス側の取り分が60〜80％というケースも）で独立できるようになりました」（https://www.11consul.com/2026/05/02/biyogyogyoukadai/）
+  - 「スキルや集客力のあるスタイリストを引き留めるには、業務委託・シェアサロン並みの実質的な収入を提供する必要があり、」（https://www.11consul.com/2026/05/02/biyogyogyoukadai/）
+  - 「この中で、ある一つの要素が突出していなければ「選ばれる理由」を顧客に提示できません」（https://www.11consul.com/2026/05/02/biyogyogyoukadai/）
+  - 「を提供できる業態が顧客から選ばれる傾向にあります」（https://www.11consul.com/2026/05/02/biyogyogyoukadai/）
+  - 「これは単なる集客手段ではなく、過当競争下で「選ばれる理由」を作る経営戦略の中核です」（https://www.11consul.com/2026/05/02/biyogyogyoukadai/）
+  - 「美容室がエステ・ネイル・まつエクとの複合店舗化、シェアサロン業態への参入、訪問美容サービスの立ち上げ、男性専門サロンへの業態転換といった本格的な事業領域拡大を行う際に活用可能です」（https://www.11consul.com/2026/05/02/biyogyogyoukadai/）
+- 項目5_選ばれない理由：
+  - 「お客さまがサロンで感じる「満足」や「不満」を、MOT（Moment of Truth※）の視点で探ってみましょう」（https://hba.beauty.hotpepper.jp/search_sp/）
+  - 「男性のトップは「サロンを知る」であり、次いで「事前に口コミで確認」「電話、サイトで予約」と続きます」（https://hba.beauty.hotpepper.jp/search_sp/）
+  - 「口コミ確認やネット予約といった「来店前」のフェーズも上位」（https://hba.beauty.hotpepper.jp/search_sp/）
+  - 「【女性：確かな技術力と口コミによる「安心感」】」（https://hba.beauty.hotpepper.jp/search_sp/）
+  - 「女性は「施術」「仕上がり確認」が圧倒的ですが、「事前に口コミで確認」や「カウンセリング」も上位に入ります」（https://hba.beauty.hotpepper.jp/search_sp/）
+  - 「女性は「施術」「仕上がり確認」がいずれも非常に高いスコアです」（https://hba.beauty.hotpepper.jp/search_sp/）
+  - 「希望のスタイルにならない技術的な不満や、要望を汲み取ってもらえないミスマッチが失客へ直結します」（https://hba.beauty.hotpepper.jp/search_sp/）
+  - 「【男性：技術不満よりも「他店の発見」や「利便性」で心変わり】」（https://hba.beauty.hotpepper.jp/search_sp/）
+  - 「男性は「施術」への不満を抑え、」（https://hba.beauty.hotpepper.jp/search_sp/）
+  - 「「事前に口コミで確認」「電話、サイトで予約」も上位」（https://hba.beauty.hotpepper.jp/search_sp/）
+  - 「今のサロンに不満がなくても、「ネットで条件の良い他店を見つけた」「予約が面倒」という理由でサロンを変更するシビアな傾向があるでしょう」（https://hba.beauty.hotpepper.jp/search_sp/）
+  - 「【男性：技術への不満と「待ち時間の長さ」などタイパの悪化が致命傷】」（https://hba.beauty.hotpepper.jp/search_sp/）
+  - 「技術的な不満（施術）が1位ですが、特筆すべきは他ジャンルにはない」（https://hba.beauty.hotpepper.jp/search_sp/）
+  - 「希望のデザインにならない技術的な不満や、要望を汲み取ってもらえないミスマッチが失客へ直結します」（https://hba.beauty.hotpepper.jp/search_sp/）
+  - 「男性は「カウンセリング」や「仕上がり確認」への不満を抑え、」（https://hba.beauty.hotpepper.jp/search_sp/）
+- 項目6_聞いてくること：
+  - 「各機関のホームページには該当する政府統計の「調査概要」「調査結果」「利用上の注意」「公表予定」「お問い合わせ先」等の情報が掲載されております」（https://www.e-stat.go.jp/dbview?sid=0004040081）
+  - 「統計局ホームページ/統計FAQ 06B-Q10 個人企業の数」（https://www.stat.go.jp/library/faq/faq06/faq06b10.html）
+  - 「〈 システム導入に関するお問い合わせは 〉」（https://ex.salonanswer.com/column/it-hojo-2/）
+- 項目7_払う額：
+  - 「＜市場規模＞理美容業の売上は2兆0968億49百万円」（https://ribiyo-news.jp/?p=38942）
+  - 「＜規模別売上＞20－29人規模の理容は７百万円超」（https://ribiyo-news.jp/?p=38942）
+  - 「【美容系料金／2025年】」（https://ribiyo-news.jp/?p=38942）
+  - 「エステティック料金／13,040(＋776)」（https://ribiyo-news.jp/?p=38942）
+  - 「エステティック料金：114.7(＋8.0)」（https://ribiyo-news.jp/?p=38942）
+  - 「10月のエステティック料金、横浜市が最高の2万7060円」（https://ribiyo-news.jp/?p=38942）
+  - 「◆市場規模推計（円） ＝人口（人）※2×1年以内の各アイテム購入率（％）×アイテム1個あたり購入価格代表値（円） ※3 ×各アイ」（https://hba.beauty.hotpepper.jp/search_sp/）
+  - 「個人で営む事業者（生活関連サービス業）が挙げる経営上の問題点は、「需要の停滞（売上の停滞・減少）」28.4%、「原材料価格・仕入価格の上昇」13.9%、「建物・設備の狭小・老朽化」9.4%の順です（2025年、対象の業種の個人企業に占める割合）」（https://lumierre.jp/research/market/biyo/）
+  - 「7,421万円（1.5%）」（https://lumierre.jp/research/market/biyo/）
+  - 「区分「美容業」の1事業所あたりの年間売上高は約1,106万円、従業者1人あたりは約467万円です（2020年、売上を把握できた事業所の平均）」（https://lumierre.jp/research/market/biyo/）
+  - 「区分「美容業」の1事業所あたりの年間売上高は約1,106万円です（2020年、売上を把握できた事業所の平均）」（https://lumierre.jp/research/market/biyo/）
+  - 「資本金：8,400万円」（https://prtimes.jp/main/html/rd/p/000000106.000136651.html）
+  - 「8400万円」（https://prtimes.jp/main/html/rd/p/000000106.000136651.html）
+  - 「美容室の倒産（負債1000万円以上、法的整理）は、2025年に235件発生した」（https://www.wwdjapan.com/articles/2296468）
+  - 「倒産となった美容室のうち、9割超が資本金1000万円未満の小規模経営で、設立から数年で退場を余儀なくされるケースも目立った」（https://www.wwdjapan.com/articles/2296468）
+- 項目8_導入後の変化：
+  - 「業界最大の課題である「採用難」 “成功事例の共有”が打開の鍵となるか【26年ヘアサロンの展望】 - WWDJAPAN ‐ 最新ファッション＆ビューティニュース情報」（https://www.wwdjapan.com/articles/2296468）
+  - 「業界最大の課題である「採用難」 “成功事例の共有”が打開の鍵となるか【26年ヘアサロンの展望】」（https://www.wwdjapan.com/articles/2296468）
+  - 「しかし、最近では新たな発想による成功事例も出始めている」（https://www.wwdjapan.com/articles/2296468）
+  - 「メルカリが代官山で「グリーンフライデー」イベント開催 古着交換やAIでCO2削減効果を可視化」（https://www.wwdjapan.com/articles/2296468）
+  - 「LINE公式アカウントは予約受付・クーポン配信・キャンペーン情報発信・個別メッセージのやり取りまで一元的に行えるため、ポータルサイトに支払う手数料を削減しながら、顧客との関係性を深める接点として機能します」（https://www.11consul.com/2026/05/02/biyogyogyoukadai/）
+  - 「デジタルツールを活用した業務効率化と顧客体験の高度化」（https://www.11consul.com/2026/05/02/biyogyogyoukadai/）
+  - 「これにより、ポータルサイトに払う手数料を削減しながら、自社チャネルの集客力を強化できます」（https://www.11consul.com/2026/05/02/biyogyogyoukadai/）
+  - 「販路開拓・業務効率化に係る経費の3分の2、上限50万円〜200万円」（https://www.11consul.com/2026/05/02/biyogyogyoukadai/）
+  - 「美容師の給与水準引き上げと、それを支える業務効率化設備の導入を同時に進める場合に活用できます」（https://www.11consul.com/2026/05/02/biyogyogyoukadai/）
+  - 「美容エステサロンの事業承継マニュアル！相談先や成功事例を解説！」（https://mastory.jp/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「解決策3——ITツールを活用してリピート率向上と業務効率化を図る」（https://kuroco.team/blog-business-salonnayamitop10/）
+  - 「「頑張っているのに結果が出ない」と感じたら、業務の棚卸しと効率化が先決です」（https://kuroco.team/blog-business-salonnayamitop10/）
+  - 「「無駄な人件費を削減したいけど、何からしたらいいんだろう」」（https://g1info.jp/2024/02/09/it-hojokin-beautysalon/）
+  - 「どのようにして、限られた人員で業務をこなせるよう、業務を効率化するか」（https://g1info.jp/2024/02/09/it-hojokin-beautysalon/）
+  - 「「経費削減できる部分は無いか細かく見直す」「新サービスや新商品を開発するなど新たな方法で売上を増やし、経費を補填する」といった取り組みをされていることを、事業者の方からお聞きします」（https://g1info.jp/2024/02/09/it-hojokin-beautysalon/）
+- 項目9_決め方：
+  - 「潤滑油・グリース製造業（石油精製によらないもの）」（https://www.e-stat.go.jp/dbview?sid=0004040081）
+  - 「公的機関（団体・法人）の公開情報、ニュースリリース、一般報道などの情報によります」（https://ribiyo-news.jp/?p=38942）
+  - 「美容医療オンラインサービス「シェアクリ」、会員数25万人・加盟店3,000店舗を突破 | 株式会社CCHのプレスリリース」（https://prtimes.jp/main/html/rd/p/000000106.000136651.html）
+  - 「株式会社CCH（本社：東京都板橋区、代表取締役社長：高鍬仁一、以下「CCH」）は、美容医療オンラインサービス「シェアクリ」の会員数が25万人、加盟店数が3,000店舗を突破したことをお知らせいたします」（https://prtimes.jp/main/html/rd/p/000000106.000136651.html）
+  - 「このプレスリリース内で使われている画像ファイルがダウンロードできます」（https://prtimes.jp/main/html/rd/p/000000106.000136651.html）
+  - 「従来のIT導入補助金の後継として整備された制度で、」（https://www.11consul.com/2026/05/02/biyogyogyoukadai/）
+  - 「小規模事業者持続化補助金は従業員5名以下の事業者を主対象としており、上限50万円〜200万円の補助で、HP制作・SNS広告・店内改装・チラシ・看板といった日常的な販促経費に充てられます」（https://www.11consul.com/2026/05/02/biyogyogyoukadai/）
+  - 「小規模事業者持続化補助金、ものづくり補助金、新事業進出補助金、省力化投資補助金、デジタル化・AI導入補助金、業務改善助成金など、美容室で活用可能な制度を経営課題に応じて」（https://www.11consul.com/2026/05/02/biyogyogyoukadai/）
+  - 「個人事業主が事業承継するための手続きの流れを徹底解説！気になる税金や後継者探しの方法とは」（https://mastory.jp/%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「そのお悩み、デジタル化・AI導入補助金（旧IT導入補助金）を活用したITツールの導入で解決できるかもしれません」（https://g1info.jp/2024/02/09/it-hojokin-beautysalon/）
+  - 「この記事では、美容室・美容サロンなど美容業界の方がデジタル化・AI導入補助金（旧IT導入補助金）を活用して導入できるITツールの例や、それらのITツールを導入するメリットなどを解説します」（https://g1info.jp/2024/02/09/it-hojokin-beautysalon/）
+  - 「そのような方にご利用いただきたいのがデジタル化・AI導入補助金（旧IT導入補助金）です」（https://g1info.jp/2024/02/09/it-hojokin-beautysalon/）
+  - 「ここからは、デジタル化・AI導入補助金（旧IT導入補助金）の概要や利用するメリットを解説していきます」（https://g1info.jp/2024/02/09/it-hojokin-beautysalon/）
+  - 「デジタル化・AI導入補助金（旧IT導入補助金）は、中小企業・小規模事業者の方が、生産性向上を図るにあたっての課題やニーズに合ったITツール（ソフトウェア、サービス）を導入する際の、経費の一部に補助が受けられる制度です」（https://g1info.jp/2024/02/09/it-hojokin-beautysalon/）
+  - 「デジタル化・AI導入補助金（旧IT導入補助金）を活用する大きなメリットとして「ITツール導入における自己負担額を軽減できる」というものがあります」（https://g1info.jp/2024/02/09/it-hojokin-beautysalon/）
+- 項目A_買っている道具：
+  - 「ネット予約の市場は経済産業省の調査で、理容室・美容室向けの予約システムを提供するサインドの有価証券報告書が引用する数値です」（https://lumierre.jp/research/market/biyo/）
+  - 「「ポータルサイトは新規集客の入り口、既存顧客はLINE公式アカウントや自社予約システムへ誘導する」」（https://www.11consul.com/2026/05/02/biyogyogyoukadai/）
+  - 「リザービア・ホットペッパービューティー（サロンボード）・カミングスーン・ビューティーメリット・STORES予約・RE:RE・KAKERUなど、美容室特化型の予約システムは多数存在します」（https://www.11consul.com/2026/05/02/biyogyogyoukadai/）
+  - 「POSレジ・予約システム・顧客管理システムを連携させることで、サロン経営の意思決定を「経験と勘」から「データに基づく判断」へと進化させられます」（https://www.11consul.com/2026/05/02/biyogyogyoukadai/）
+  - 「サブスク管理機能を持つ予約システム（ビューティーメリット、サブスクペイforエステなど）を活用すれば、運用負担も最小化できます」（https://www.11consul.com/2026/05/02/biyogyogyoukadai/）
+  - 「美容室では、自動シャンプー機、予約管理・顧客管理システム、POSレジシステム、勤怠管理システムといった省力化につながる投資が対象となります」（https://www.11consul.com/2026/05/02/biyogyogyoukadai/）
+  - 「会計ソフト・受発注ソフト・予約管理システム・顧客管理システム・POSレジ」（https://www.11consul.com/2026/05/02/biyogyogyoukadai/）
+  - 「A8．優先順位は「予約システム→顧客管理→キャッシュレス決済→SNS発信」の順です」（https://www.11consul.com/2026/05/02/biyogyogyoukadai/）
+  - 「まず予約システムを導入し、24時間予約受付とポータルサイト・LINE・自社サイトの一元管理を実現します」（https://www.11consul.com/2026/05/02/biyogyogyoukadai/）
+  - 「予約システム・顧客管理・POS・キャッシュレス決済・SNS集客を統合した」（https://www.11consul.com/2026/05/02/biyogyogyoukadai/）
+  - 「POSレジとは、お客様と金銭の授受が発生した時点で商品の販売情報を収集、管理する機能を備えたレジのことを言います」（https://g1info.jp/2024/02/09/it-hojokin-beautysalon/）
+  - 「POSレジに関しては別記事にも解説がありますので、よろしければ併せてご覧ください」（https://g1info.jp/2024/02/09/it-hojokin-beautysalon/）
+  - 「労働生産性の向上には、マネーフォワードやfreeeといった会計ソフトの利用も有効です」（https://g1info.jp/2024/02/09/it-hojokin-beautysalon/）
+  - 「会計ソフトの導入により、単に記録がデジタル化するだけでなく、帳簿やレポートの自動作成や会計事務所との連携が効率的に行えるようになるなど、経理業務・売上分析の効率化を図ることができます」（https://g1info.jp/2024/02/09/it-hojokin-beautysalon/）
+  - 「会計ソフトによっては、POSレジやECサイトとのデータ連携機能もあり、実店舗とECサイトでの売上状況管理を一元化することが可能です」（https://g1info.jp/2024/02/09/it-hojokin-beautysalon/）
+- 検索結果の抜粋：
+  - 「法人比率は理容業8.6％、 美容 業24.7％ 個人経営 が多い理 美容 業 — 法人比率は理容業8.6％、 美容 業24.7％ 個人経営 が多い理 美容 業 理美容ニュース https://ribiyo-news.jp > ...」（https://ribiyo-news.jp/?p=38942）
+  - 「【2026年】 美容室 ・サロン 経営 の5大 課題 と対応策｜倒産過去 ... — 【2026年】 美容室 ・サロン 経営 の5大 課題 と対応策｜倒産過去 ... 壱市コンサルティング https://www.11consul.com > 業種別補助金・経営課題」（https://www.11consul.com/2026/05/02/biyogyogyoukadai/）
+  - 「美容室経営 者の悩みTOP10！「スタッフが辞める」「集客が ... — 美容室経営 者の悩みTOP10！「スタッフが辞める」「集客が ... kuroco.team https://kuroco.team > blog-business-salonnayamitop10」（https://kuroco.team/blog-business-salonnayamitop10/）
+  - 「【 美容室 】デジタル化・AI 導入補助金 で 導入 できる IT ツールと ... — 【 美容室 】デジタル化・AI 導入補助金 で 導入 できる IT ツールと ... G1info https://g1info.jp > 分野別ITツール活用例 > サービス業」（https://g1info.jp/2024/02/09/it-hojokin-beautysalon/）
+
+## 飲食店（個人経営）（independent restaurant owner）
+- 文脈：A条件。POS・予約・手数料を払う層
+- 項目1_分母：
+  - 「経済センサス‐活動調査 17 飲食店及び持ち帰り・配達飲食サービス業（細分類），経営組織（４区分）別民営事業所数，従業上の地位（３区分）別従業者数，８時間換算雇用者数及び売上（収入）金額―全国，都道府県 | データベース | 統計データを探す | 政府統計の総合窓口」（https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215480）
+  - 「経済センサス‐活動調査 / 平成28年経済センサス‐活動調査 / 事業所に関する集計 産業別集計 サービス関連産業Ｂに関する集計」（https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215480）
+  - 「経済センサス‐活動調査は、全産業分野の経済活動を同一時点で把握するため、日本国内に所在する全ての事業所・企業を対象として、５年ごとに実施されます」（https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215480）
+  - 「平成28年経済センサス‐活動調査」（https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215480）
+  - 「飲食店及び持ち帰り・配達飲食サービス業（細分類），経営組織（４区分）別民営事業所数，従業上の地位（３区分）別従業者数，８時間換算雇用者数及び売上（収入）金額―全国，都道府県」（https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215480）
+  - 「従業者数 うち常用雇用者 (再掲)パート・アルバイトなどの８時間換算雇用者数」（https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215480）
+  - 「１ 全産業における事業所数及びその割合の推移」（https://www.stat.go.jp/info/kenkyu/kojinke/01/pdf/siryo9.pdf）
+  - 「「経済センサス－基礎調査」 （平成 21 年）」（https://www.stat.go.jp/info/kenkyu/kojinke/01/pdf/siryo9.pdf）
+  - 「２ 主な産業における事業所数及びその割合の推移」（https://www.stat.go.jp/info/kenkyu/kojinke/01/pdf/siryo9.pdf）
+  - 「１ 全産業における従業者数及びその割合の推移」（https://www.stat.go.jp/info/kenkyu/kojinke/01/pdf/siryo9.pdf）
+  - 「２ 主な産業における従業者数及びその割合の推移」（https://www.stat.go.jp/info/kenkyu/kojinke/01/pdf/siryo9.pdf）
+  - 「経済センサス‐活動調査 平成28年経済センサス‐活動調査 事業所に関する集計 産業別集計 サービス関連産業Ｂに関する集計17 飲食店及び持ち帰り・配達飲食サービス業（細分類），経営組織（４区分）別民営事業所数，従業上の地位（３区分）別従業者数，８時間換算雇用者数及び売上（収入）金額―全国，都道府県 | 統計表・グラフ表示 | 政府統計の総合窓口」（https://www.e-stat.go.jp/dbview?sid=0003215480）
+  - 「経済センサス‐活動調査 平成28年経済センサス‐活動調査 事業所に関する集計 産業別集計 サービス関連産業Ｂに関する集計」（https://www.e-stat.go.jp/dbview?sid=0003215480）
+  - 「飲食店及び持ち帰り・配達飲食サービス業（細分類），経営組織（４区分）別民営事業所数，従業上の地位（３区分）別従業者数，８時間換算雇用者数及び売上（収入）金額―全国，都道府県」（https://www.e-stat.go.jp/dbview?sid=0003215480）
+  - 「経済センサス‐活動調査は、全産業分野の経済活動を同一時点で把握するため、日本国内に所在する全ての事業所・企業を対象として、５年ごとに実施されます」（https://www.e-stat.go.jp/dbview?sid=0003215480）
+- 項目2_払う困りごと：
+  - 「（ 2）前回と今回の共通の課題 ................................................................................ 7」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「（ 2）経営の問題点及び課題 .................................................................................. 57」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「（ 3）経営改善の具体的方策（問題点課題別方策） ................................................ 58」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「の問題点・課題を整理し、今後の経営改善の方策について述べる」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「（2）前回と今回の共通の課題」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「ることが、引き続き重要な課題となっている」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「後継者の確保は、特に個人経営では重要課題となっている」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「「工場・オフィス街」では、「人手不足・求人難」が第 2 位となっている」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「規則に的確に対応しつつ、現下の諸課題に適切に対応することにより、経営の安定及び」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「新たな衛生上の課題や経済社会情勢の変化、営業者及び消費者等のニーズを反映して、」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「経営上の課題としては（複数回答）、飲食店営業及び喫茶店営業の全ての業種にお」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「よれば、販売促進に向けた集客への取り組みとしては「口コミ」が、店内の雰囲気・」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「一 営業者の直面する課題と地域社会から期待される役割」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「重要な機能を引き続き担えるよう、衛生課題に適切に対応しつつ、各々の営業者の」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「衛生課題は、食中毒等食品衛生上の問題防止のような営業者の地道な取り組み」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+- 項目3_目の高さ：
+  - 「規模専門店としての個性と顔なじみの「おもてなしの心」をもって地域密着型で」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「この店舗は兵庫県、徳島県、香川県にあり、長年の営業実績と地域密着の運営で高い評価を受けています」（https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「なお、今回のブログは下記YouTubeでも解説しておりますので、ぜひご覧ください！」（https://www.threewell.co/blog/detail/246）
+  - 「本ブログが少しでも飲食店経営者の皆様のご参考になれば幸いです」（https://www.threewell.co/blog/detail/246）
+- 項目4_比較相手：
+  - 「に占める「食堂・レストラン」のシェアは、平成 24 年 38.0％、平成 25 年 38.0％、平」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「場に占めるマーケットシェア：平成 4 年 13％→平成 12 年 17.5％→平成 23 年 23％）」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「M&A総合研究所が全国で選ばれる４つの特徴をご紹介します」（https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「M&A総合研究所が全国で選ばれる４つの特徴」（https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「POSレジの乗り換え手順｜旧契約の確認からデータ移行・切り替え当日まで」（https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/）
+  - 「既存システムからの乗り換えに補助金が使えるか知りたい方」（https://www.maido-system.net/archives/column/hojyokin4/）
+  - 「既存のレジからの乗り換え（リプレイス）も補助金の対象」（https://www.maido-system.net/archives/column/hojyokin4/）
+  - 「既存システムからの乗り換えも補助対象｜リプレイス需要に朗報」（https://www.maido-system.net/archives/column/hojyokin4/）
+  - 「「古いPOSレジを使い続けているが、乗り換えに補助金は使えるか？」という質問をよくいただきます」（https://www.maido-system.net/archives/column/hojyokin4/）
+  - 「既存システムからの乗り換え（リプレイス）も補助対象です」（https://www.maido-system.net/archives/column/hojyokin4/）
+  - 「まったく同一機能のツールへの乗り換えは審査上の減点対象」（https://www.maido-system.net/archives/column/hojyokin4/）
+  - 「既存のPOSシステムから乗り換えても補助金は使えますか？」（https://www.maido-system.net/archives/column/hojyokin4/）
+  - 「はい、既存システムからの乗り換え（リプレイス）も補助対象です」（https://www.maido-system.net/archives/column/hojyokin4/）
+  - 「まったく同一機能のツールへの乗り換えは減点対象」（https://www.maido-system.net/archives/column/hojyokin4/）
+  - 「どちらが選ばれるのか？そういうことだと思うんです」（https://note.com/tbg2010/n/n3199f0763b6e）
+- 項目5_選ばれない理由：
+  - 「ては、国産食品は価格が「高い」一方で、「安全である」という回答が多かった」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「一方、「経済性志向」や「簡便化志向」は、年代が低いほど割合が高い傾向にある」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「「健康志向」「簡便化志向」及び「手作り志向」で女性の割合が高いという結果となっ」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「ＦＣへの加盟状況をみると（表 10）、ＦＣに加盟していない割合が非常に高い」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「～1250 円未満」のウエイトが高いが、「有限会社」では「750～1000 円未満」が最多」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「よれば、販売促進に向けた集客への取り組みとしては「口コミ」が、店内の雰囲気・」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「の比重が高い産業として、生活者の日常生活に溶け込んで発展してきた」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「県や連合会と適切に連携を図り、信頼性の高い情報発信や的確な政策ニーズの把」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「ア 営業者は、営業におけるサービスの比重が高いことに考慮し、以下の事項」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「⑥看板商品へのこだわり（高い商品力・価値訴求）」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「(2) 東日本大震災を教訓とした緊急に実施する必要性が高く、即効性の高い防災、」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「「商業地区」と「郊外」において減少の割合が高い」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「日本に店舗はいくつ存在する？店舗数とその店舗を運営する企業の数を予測！ | NBS：ネットビジネスサポート株式会社」（https://www.net-bizs.jp/dataguide/28300/）
+  - 「「”待ち”のデジタルマーケティングはもう終わり！」非効率的なループ営業より「確度の高い順にアプローチする効率的な”攻め”の営業を！ 」」（https://www.net-bizs.jp/dataguide/28300/）
+  - 「特定技能申請サポート【外国人雇用まるっとサポート】」（https://shokudanren.jp/subcommittee/independentrestaurant）
+- 項目6_聞いてくること：
+  - 「各機関のホームページには該当する政府統計の「調査概要」「調査結果」「利用上の注意」「公表予定」「お問い合わせ先」等の情報が掲載されております」（https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215480）
+  - 「各機関のホームページには該当する政府統計の「調査概要」「調査結果」「利用上の注意」「公表予定」「お問い合わせ先」等の情報が掲載されております」（https://www.e-stat.go.jp/dbview?sid=0003215480）
+  - 「無料トライアル期間を3ヶ月間→6ヶ月間に延長」（https://shokudanren.jp/subcommittee/independentrestaurant）
+  - 「よくある質問（FAQ）｜飲食店のデジタル化・AI導入補助金」（https://www.maido-system.net/archives/column/hojyokin4/）
+- 項目7_払う額：
+  - 「行団」が２万円と最も多く、次いで「ゴルフ場」が１万２千円、 「ボウリング場」が５千」（https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf）
+  - 「（ 5） 1 施設当たり客１人平均料金単価 .................................................................. 14」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「（ 6）立地条件別１施設当たり客１人平均料金単価 ................................................ 14」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「（ 7）営業形態別１施設当たり客１人平均料金単価 ................................................ 15」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「（ 8）経営主体別１施設当たり客１人平均料金単価 ................................................ 15」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「（5）1 施設当たり客１人平均料金単価」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「(図 9)は、経営主体別に 1 施設当たり客 1 人平均料金単価をみたものである」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「図 9 経営主体別１施設当たり客１人平均料金単価」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「（6）立地条件別１施設当たり客１人平均料金単価」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「立地条件別に１施設当たり客１人平均料金単価をみると（図 10）、「商業地区」が」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「図 10 立地条件別１施設当たり客１人平均料金単価」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「（7）営業形態別１施設当たり客１人平均料金単価」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「営業形態別に１施設当たり客１人平均料金単価をみると（図 11）、「居酒屋等（酒」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「図 11 営業形態別１施設当たり客１人平均料金単価」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「（8）経営主体別１施設当たり客１人平均料金単価」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+- 項目8_導入後の変化：
+  - 「「経営改善策」が 14.9％、「光熱費等コストの削減」が 4.7％となっている」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「居心地の向上に向けた取り組みとしては「店内の清潔さ」が、コスト削減の取り組」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「規模を実現するとともに、経営管理の合理化及び効率化を図ることが必要」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「イ コンピュータ・情報システムを利用した業務の合理化及び効率化」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「衛生水準の向上、経営マネジメントの合理化及び効率化、消費者の利益の増」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「(4) 経営マネジメントの合理化及び効率化に関する事項」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「事業の円滑な承継に関するケーススタディ及び成功事例等の経営知識の情報」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「共通のブランド、経営方針、商品構成、販売促進戦略のもと、集中化された管理体制で運営され、大量仕入れによるコスト削減や、標準化されたオペレーションによる効率化、広範なマーケティングによるブランド認知度の向上といったメリットがあります」（https://www.net-bizs.jp/dataguide/28300/）
+  - 「小売業全体の効率化・標準化・集約化の流れの一環とも言えるでしょう」（https://www.net-bizs.jp/dataguide/28300/）
+  - 「食団連のオフィシャルパートナー企業からの特別割引や優遇サービスを利用でき、コストの削減に役立ちます」（https://shokudanren.jp/subcommittee/independentrestaurant）
+  - 「従業員に事業承継の情報が広まると、人員削減やリストラなどの憶測が生まれて不安を与えることになります」（https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「また、グループの物件情報や出店ノウハウ、物流網を活用することでコスト削減を図り、企業価値の向上を目指す狙いがあります」（https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「グループの仕入れ力を活用した原材料コストの削減や、新規店舗展開の促進、既存の中食事業との連携によるシナジー効果」（https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「従業員の負荷を少しでも減らすためにも、キッチン、フロア、バックヤードと、それぞれのセクションでオペレーション効率化を図ることが重要です」（https://www.kikkoman.co.jp/gyoumuyou/special/post0045/）
+  - 「組み合わせ自在！『小鉢アラカルト』で朝食・ランチ・夜メニューを効率化!」（https://www.kikkoman.co.jp/gyoumuyou/special/post0045/）
+- 項目9_決め方：
+  - 「イ 物品賃貸業のレンタル年間売上高及びリース年間契約高」（https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf）
+  - 「オ 物品賃貸業のレンタル年間売上高及びリース年間契約高」（https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf）
+  - 「さらに、個人事業主向けのサポートも強化されており、必要に応じてM&A仲介会社や専門家を紹介してもらうことが可能です」（https://mastory.jp/%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「また、ITツールの導入には、小・中規模事業者がITツールを導入したり、専門家からコンサルティングを受けたりした際、費用の一部が補助される『IT導入補助金（※）』があるので、活用を検討するのもひとつの手です」（https://www.kikkoman.co.jp/gyoumuyou/special/post0045/）
+  - 「※出典：IT導入補助金（サービス等生産性向上IT導入支援事業）」（https://www.kikkoman.co.jp/gyoumuyou/special/post0045/）
+  - 「2026年度から「IT導入補助金」は」（https://www.maido-system.net/archives/column/hojyokin4/）
+  - 「デジタル化・AI導入補助金（旧：IT導入補助金）の2026年度の変更点を確認したい方」（https://www.maido-system.net/archives/column/hojyokin4/）
+  - 「（旧：IT導入補助金）は、中小企業・小規模事業者がAIを含むITツールを導入する際の費用の一部を国が補助する制度です」（https://www.maido-system.net/archives/column/hojyokin4/）
+  - 「「IT導入補助金」→「デジタル化・AI導入補助金」へ正式変更」（https://www.maido-system.net/archives/column/hojyokin4/）
+  - 「IT導入補助金2022〜2025で交付決定を受けた事業者は、給与支給総額の年平均成長率3%以上などの要件が追加」（https://www.maido-system.net/archives/column/hojyokin4/）
+  - 「✅ チェック③：過去にIT導入補助金を使ったことがありますか？」（https://www.maido-system.net/archives/column/hojyokin4/）
+  - 「IT導入補助金2022〜2025で交付決定を受けた」（https://www.maido-system.net/archives/column/hojyokin4/）
+  - 「過去にIT導入補助金を使ったことがあります」（https://www.maido-system.net/archives/column/hojyokin4/）
+  - 「IT導入補助金2022〜2025で交付決定を受けた事業者には追加要件と審査上の減点措置」（https://www.maido-system.net/archives/column/hojyokin4/）
+  - 「2019年ではIT導入補助金の採択率が約28.8％（申請数 25,669件、採択数 7,386件）と厳しい採択率」（https://insyoku.navi-r.jp/subsidy/110/）
+- 項目A_買っている道具：
+  - 「オランダのシェフが3Dプリンターで調理、フード3Dプリンターは普及するか？ | 飲食店経営PRO」（https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/）
+  - 「オランダのシェフが3Dプリンターで調理、フード3Dプリンターは普及するか？」（https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/）
+  - 「恒常的に提供されるコース料理に3Dプリンターを活用」（https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/）
+  - 「3Dプリンターといえば主に工場などのモノづくりの現場や、医療や歯科医療の領域で導入が進んでいるが、」（https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/）
+  - 「スミンク氏は、3Dプリンターをどのように活用しているのだろうか」（https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/）
+  - 「過去にはミシュラン星シェフも3Dプリンターを利用」（https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/）
+  - 「フォーカス3Dプリンター」（https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/）
+  - 「まずはスミンク氏が導入した3Dプリンターを見てみよう」（https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/）
+  - 「スミンク氏が導入したのはオランダの3DプリンターメーカーのbyFlowが開発した」（https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/）
+  - 「小型フード3Dプリンター「フォーカス3Dプリンター」」（https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/）
+  - 「フード3Dプリンターそのものは30センチ角程度の大きさで、FDM（Fused Deposition Modeling／熱溶解積層法）と呼ばれるタイプのものだ」（https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/）
+  - 「人間の手によっては実現が困難なものを実現できるのが3Dプリンターの醍醐味のひとつ」（https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/）
+  - 「その意味において、スミンク氏は3Dプリンターに適切な仕事をさせているといえるだろう」（https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/）
+  - 「料理に3Dプリンターを活用したのはスミンク氏が初めてではない」（https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/）
+  - 「バルセロナの名門レストラン、ミラマールのミシュランスターシェフのパコ・ペレズ氏や、同じくスペインのミシュランスターシェフのジョエル・カスタニエ氏も、これまでに3Dプリンターを使って料理したことがある」（https://pos-cube.com/inshoku-keiei/trend/3d-food-printing/）
+- 検索結果の抜粋：
+  - 「経済センサス ‐活動調査 17 飲食店 及び持ち帰り・配達飲食 ... — 経済センサス ‐活動調査 17 飲食店 及び持ち帰り・配達飲食 ... 政府統計の総合窓口 https://www.e-stat.go.jp > stat-search > database」（https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215480）
+  - 「個人経営事業所 に係る推移 — 個人経営事業所 に係る推移 統計局ホームページ PDF https://www.stat.go.jp > info > kojinke > pdf > siryo9」（https://www.stat.go.jp/info/kenkyu/kojinke/01/pdf/siryo9.pdf）
+  - 「飲食店 営業（一般食堂） の実態と 経営 改善の方策 - 厚生労働省 — 飲食店 営業（一般食堂） の実態と 経営 改善の方策 - 厚生労働省 厚生労働省 PDF https://www.mhlw.go.jp > file > 06-Seisakujouhou-1...」（https://www.mhlw.go.jp/file/06-Seisakujouhou-10900000-Kenkoukyoku/0000169249.pdf）
+  - 「飲食店経営 における大きな 課題 「 人手不足 」の原因とは？解決 ... — 飲食店経営 における大きな 課題 「 人手不足 」の原因とは？解決 ... キッコーマン株式会社 https://www.kikkoman.co.jp > special > post0045」（https://www.kikkoman.co.jp/gyoumuyou/special/post0045/）
+  - 「飲食店 オーナーが知っておくべき「4つの出口戦略」とは ... — 飲食店 オーナーが知っておくべき「4つの出口戦略」とは ... wit-consul.com https://wit-consul.com > article」（https://wit-consul.com/article/5）
+  - 「【 飲食店 】デジタル化・AI 導入補助金 を使って 導入 できる IT ... — 【 飲食店 】デジタル化・AI 導入補助金 を使って 導入 できる IT ... G1info https://g1info.jp > 分野別ITツール活用例 > 飲食業」（https://g1info.jp/2023/12/06/it-hojokin-foodservice/）
+  - 「飲食店 の開業時に使える 補助金 解説 — 飲食店 の開業時に使える 補助金 解説 株式会社マルト水谷 https://kaigyo.010m.co.jp > knowledge > subside」（https://kaigyo.010m.co.jp/knowledge/subside）
+
+## ネットショップ運営（小規模）（small e-commerce seller）
+- 文脈：A条件。受注・在庫ソフトと手数料を払う層
+- 項目1_分母：
+  - 「都道府県・大都市別企業数、常用雇用者数、従業者総数(22KB)」（https://www.chusho.meti.go.jp/koukai/chousa/chu_kigyocnt/）
+  - 「市区町村別企業数(100KB)」（https://www.chusho.meti.go.jp/koukai/chousa/chu_kigyocnt/）
+  - 「産業別規模別企業数(21KB)」（https://www.chusho.meti.go.jp/koukai/chousa/chu_kigyocnt/）
+  - 「令和3年経済センサス‐活動調査」（https://www.net-bizs.jp/dataguide/28300/）
+  - 「○ 小売業の事業所数は全国に約88万事業所が存在（うち中小企業は、約52.7万社存在）し、あまねく支援策を周知する必要」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「・業界団体等を通じた情報発信回数：年５回程度開催するほか、」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「業界団体（のべ約4,300社）」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「（出所）地域の経営支援力強化に向けたよろず支援拠点のあり方検討会（令和７年３月31日、中小企業庁）、「産業別規模別企業数（民営、非一次産業、2012年、2014年、2016年、2021年）」（中小企業庁）」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「○ 小売業の事業所数は全国に約 88万事業所が存在」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「企業数では 、小規模企業42.7万社を含む中小企業が約」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「全国の小売業の事業所数77万5196」（https://blog.kurofunefc.com/%E5%B0%8F%E5%A3%B2%E6%A5%AD%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%83%81%E3%82%A7%E3%83%BC%E3%83%B3%E5%8A%A0%E7%9B%9F%E6%95%B0/）
+  - 「商業統計調査によると、全国の商業事業所数は103万9079事業所とされます」（https://blog.kurofunefc.com/%E5%B0%8F%E5%A3%B2%E6%A5%AD%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%83%81%E3%82%A7%E3%83%BC%E3%83%B3%E5%8A%A0%E7%9B%9F%E6%95%B0/）
+  - 「フランチャイズチェーンの加盟事業所数は4万9860、ボランタリーチェーンは1万5485」（https://blog.kurofunefc.com/%E5%B0%8F%E5%A3%B2%E6%A5%AD%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%83%81%E3%82%A7%E3%83%BC%E3%83%B3%E5%8A%A0%E7%9B%9F%E6%95%B0/）
+  - 「大手企業から個人事業主まで、幅広い規模のネットショップ運営を支援」（https://note.com/inuinu1297/n/neff59f0d9ca5）
+- 項目2_払う困りごと：
+  - 「QRコードとは？個別の情報を埋め込んで、アナログ営業・マーケティングを進化させよう」（https://www.net-bizs.jp/dataguide/28300/）
+  - 「個店経営の課題を解決する、具体的かつ実用的なメリットをご用意しています」（https://shokudanren.jp/subcommittee/independentrestaurant）
+  - 「1.1 人手不足の状況把握」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「○ 特に小売業では、バックヤードでの業務のほか、レジでの精算、店内清掃等の店舗運営に大きく人手を要し ており、DXによる効率」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「○ 特に小売業では、接客対応やレジでの精算 、店内清掃等の店舗運営に大きく人手を要しており 、DXによる効率化」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「業種ごとに業務プロセスの課題を特定し、効果的な省力化投資を推進」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「○ 業種ごとの省力化課題を業務プロセスに分けて深掘りを行ったのち 、それぞれのプロセスの効率化に資する省力化投資を特」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「（参考）現場における課題の要因と解決の方向性」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「○ さらに、ヒアリング等をもとに、課題の整理、解決の方向性を検討すると以下のとおり」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「特定課題 課題の要因 解決の方向性 先進事例」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「（出所）令和５年度流通・物流の効率化・付加価値創出に係る基盤構築事業（流通テックの拡大に向けた課題調査・コンテスト実施）」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「○ 加えて、整理した各特定課題について 、デジタル等を用いた解決の方向性と解決による定量的 ・定性的なインパクト」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「投資利益率を適切に見極めた上で、自社の状況に合わせていくつかの業務課題を複合的に解決する等の視点を持」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「特定課題 解決の方向性 解決によるインパクト」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「理に伴う手作業の削減による業務負担の軽減が見込まれ、他業務への注」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+- 項目3_目の高さ：
+  - 「Wixには、ブログ、ECサイト、予約システム、会員制サイトなど、さまざまな機能を搭載しています」（https://baie-amalfi.com/ec-website-it-subsidy-tool/）
+- 項目4_比較相手：
+  - 「○ また、国内小売業では、企業数ベースでは大多数を占める中小企業が、売上高の市場シェアでは約半分を占めている」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「○ 国内小売業では、企業数ベースでは大多数を占める中小企業が、売上高の市場シェアでは約半分を占めている」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「○ また、欧米と比較すると、売上高上位５社が占める市場シェアは低く、上位寡占化は進んでいない」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「上位５社に占める売上高シェア率就業者数の将来見通し」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「なぜマーケットプレイスはAIに選ばれるのか」（https://netshop.impress.co.jp/node/3936）
+- 項目5_選ばれない理由：
+  - 「日本に店舗はいくつ存在する？店舗数とその店舗を運営する企業の数を予測！ | NBS：ネットビジネスサポート株式会社」（https://www.net-bizs.jp/dataguide/28300/）
+  - 「「”待ち”のデジタルマーケティングはもう終わり！」非効率的なループ営業より「確度の高い順にアプローチする効率的な”攻め”の営業を！ 」」（https://www.net-bizs.jp/dataguide/28300/）
+  - 「特定技能申請サポート【外国人雇用まるっとサポート】」（https://shokudanren.jp/subcommittee/independentrestaurant）
+  - 「３ サポート体制の整備・周知広報」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「3.1 政府・自治体・関係団体等のサポート体制の構築」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「○ 全国的なサポート体制の整備として、中小企業支援機関等によるデジタルツール等も活用したプッシュ型支援と 、アドバイザーの伴」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「ビス提供・セルフレジのサポートなどの接客・販売促進等を実施」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「⚫ 清掃ロボット、バックヤード業務サポート」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「清掃・配膳ロボット、バックヤード業務サポート」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「導入サポートにも補助金を活用して、スムーズなIT導入を実現」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「プッシュ型支援と、アドバイザーの伴走による専門的支援の組み合わせによる、全国的なサポート体制を整備する」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「■ サポート体制のイメージ 【凡例】 青：業種別の取組 ／ 赤：業種横断的な取組」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「と非常に高額で、粉末材料の管理や熟練オペレーターも必要なため、多くの企業にとって自社導入のハードルは高いのが現状です」（https://steelsale.jp/casestudy/3dp/a113）
+  - 「インコネル718やTi64は多くの受託事業者が対応していますが、粉末価格が高く造形難易度も高いため、単価はSUSの2〜3倍になるのが一般的です」（https://steelsale.jp/casestudy/3dp/a113）
+  - 「造形速度がPBFの数倍〜十数倍と非常に速く、量産用途でのコスト競争力が高いことから、2024年以降急速に注目されています」（https://steelsale.jp/casestudy/3dp/a113）
+- 項目6_聞いてくること：
+  - 「無料トライアル期間を3ヶ月間→6ヶ月間に延長」（https://shokudanren.jp/subcommittee/independentrestaurant）
+  - 「広告・イベント共催などについてのお問い合わせ先」（https://netshop.impress.co.jp/node/3936）
+  - 「年末の問い合わせ増に備える——AIで返信テンプレートからHPのFAQページを作る」（https://note.com/tag/%E5%B0%8F%E8%A6%8F%E6%A8%A1EC）
+  - 「※公式料金ページでは月額30万円〜と掲載されていますが、同ページのFAQには月額50万円〜との記載もあるため、具体的な支援範囲を確認したうえで見積もりを取得する必要があります」（https://note.com/inuinu1297/n/neff59f0d9ca5）
+- 項目7_払う額：
+  - 「月額利用料：半額 （利用開始から2ヵ月間）」（https://shokudanren.jp/subcommittee/independentrestaurant）
+  - 「月額費用6ヶ月間無料」（https://shokudanren.jp/subcommittee/independentrestaurant）
+  - 「月額費用3ヶ月間無料」（https://shokudanren.jp/subcommittee/independentrestaurant）
+  - 「初期費用無料＆月額料金5,500円（税込）OFF（初回契約時/初年度）」（https://shokudanren.jp/subcommittee/independentrestaurant）
+  - 「月額費用3,300円→1,100円」（https://shokudanren.jp/subcommittee/independentrestaurant）
+  - 「月額料金33,000円（税込）※初回契約時/6か月間」（https://shokudanren.jp/subcommittee/independentrestaurant）
+  - 「表示価格から30％OFF」（https://shokudanren.jp/subcommittee/independentrestaurant）
+  - 「月額0円（利用開始から2か月間）」（https://shokudanren.jp/subcommittee/independentrestaurant）
+  - 「基本料金63,000円（税込）OFF（初回契約時/初年度）」（https://shokudanren.jp/subcommittee/independentrestaurant）
+  - 「月額支援管理費が入社月から3か月間無料（82,500円OFF）」（https://shokudanren.jp/subcommittee/independentrestaurant）
+  - 「月額費用2ヶ月間無料」（https://shokudanren.jp/subcommittee/independentrestaurant）
+  - 「• 店舗の規模によって年間330万円～数千万円程度の人件費の発生が見」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「業省力化投資補助金」で、導入費用の1/2を補」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「「金属3Dプリンタで試作品を作りたいけれど、装置導入には数千万円もかかる」「小ロットだけ外注したいが、どの業者に頼めばいいのか分からない」——こうした悩みを抱える製造業の担当者は少なくありません」（https://steelsale.jp/casestudy/3dp/a113）
+  - 「500万円〜3億円*1」（https://steelsale.jp/casestudy/3dp/a113）
+- 項目8_導入後の変化：
+  - 「共通のブランド、経営方針、商品構成、販売促進戦略のもと、集中化された管理体制で運営され、大量仕入れによるコスト削減や、標準化されたオペレーションによる効率化、広範なマーケティングによるブランド認知度の向上といったメリットがあります」（https://www.net-bizs.jp/dataguide/28300/）
+  - 「小売業全体の効率化・標準化・集約化の流れの一環とも言えるでしょう」（https://www.net-bizs.jp/dataguide/28300/）
+  - 「食団連のオフィシャルパートナー企業からの特別割引や優遇サービスを利用でき、コストの削減に役立ちます」（https://shokudanren.jp/subcommittee/independentrestaurant）
+  - 「○ 特に小売業では、接客対応やレジでの精算 、店内清掃等の店舗運営に大きく人手を要しており 、DXによる効率化」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「○ 業種ごとの省力化課題を業務プロセスに分けて深掘りを行ったのち 、それぞれのプロセスの効率化に資する省力化投資を特」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「（出所）令和５年度流通・物流の効率化・付加価値創出に係る基盤構築事業（流通テックの拡大に向けた課題調査・コンテスト実施）」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「実現することで大幅な人件費削減が期待できる」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「徹底やデジタル技術の導入により大幅な工数削減・棚卸し業務自体の縮」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「理に伴う手作業の削減による業務負担の軽減が見込まれ、他業務への注」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「➢ 惣菜の受発注に係る工場・店舗双方の業務を効率化すべく、」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「率が向上、清掃コストが削減」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「の削減、業務の効率化等」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「体も含めた経営資源の効率化を図る取組に加えて、顧客に提供する付加価値の向上等を通じ、その経営体質」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「・物流情報の共有・活用によりサプライチェーン上の無駄を省き、コストを削減」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「各業種でKPI（コスト削減率、リードタイム短縮率、軽量化率など）が明確化されており、投資対効果を数値で示せる段階に入っています」（https://steelsale.jp/casestudy/3dp/a113）
+- 項目9_決め方：
+  - 「○ 小売業で活用可能な中小企業省力化投資補助金 、IT導入補助金や、生産性向上への支援を含む 「賃上げ」支援助成金パッ」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「○ 中小企業省力化投資補助金やIT導入補助金等を活用した機械・システム」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「※）中小企業省力化投資補助金、IT導入補助金等、中小企業の中小」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「IT導入補助金制度|複数ネットショップ・ECの一元管理ASPソフト「CROSS MALL(クロスモール)」」（https://cross-mall.jp/information/itsubsidy.html）
+  - 「複数ネットショップ・ECの一元管理ASPソフト「CROSS MALL」は「平成29年度補正サービス等生産性向上ＩＴ導入支援事業（以下 IT導入補助金）」の適用対象サービスに認定されました」（https://cross-mall.jp/information/itsubsidy.html）
+  - 「IT導入補助金は、中小企業・小規模事業者等のみなさまが自社の課題やニーズに合ったITツール（ソフトウエア、サービス等）を導入する経費の一部を補助することで、みなさまの業務効率化・売上アップをサポートするものです」（https://cross-mall.jp/information/itsubsidy.html）
+  - 「IT導入補助金の予算は500億円」（https://cross-mall.jp/information/itsubsidy.html）
+  - 「本来なら月額27,000円×12か月となるのですが、IT導入補助金の審査に通れば1/2がお客様に還元され、月々13,500円・年間で162,000円のお得となります」（https://cross-mall.jp/information/itsubsidy.html）
+  - 「IT導入補助金の特別枠（C類型）概要を公表」（https://netshop.impress.co.jp/node/3936）
+  - 「ECサイト構築などに最大450万円の補助などが受けられる「IT導入補助金2023」」（https://netshop.impress.co.jp/node/3936）
+  - 「ECビジネスやデジタル化など支援の「IT導入補助金2021」1次公募の締切は5/14まで」（https://netshop.impress.co.jp/node/3936）
+  - 「ユーザーに嫌がられないセキュリティ強化の頼み方──ハードオフの告知リリースに学ぶ4つの工夫」（https://netshop.impress.co.jp/node/3936）
+  - 「ECサイトを構築するなら、IT導入補助金がおすすめ！その理由とは？ – 補助金・資金調達ガイド」（https://baie-amalfi.com/ec-website-it-subsidy-tool/）
+  - 「ECサイト構築がIT導入補助金の対象となる条件」（https://baie-amalfi.com/ec-website-it-subsidy-tool/）
+  - 「IT導入補助金を活用したECサイト構築のメリット」（https://baie-amalfi.com/ec-website-it-subsidy-tool/）
+- 項目A_買っている道具：
+  - 「喫茶サービス）におけるPOSレジ、シフト管理の活用」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/03.pdf）
+  - 「金属3Dプリンタ受託造形とは、依頼者が3D CADデータを提出し、造形サービス事業者が保有する金属3Dプリンタで部品を製作・納品するサービスを指します」（https://steelsale.jp/casestudy/3dp/a113）
+  - 「3D CADデータ（STL）、素材指定、数量、要求精度、必要な後加工、希望納期、検査・書類要件、用途と使用環境です」（https://steelsale.jp/casestudy/3dp/a113）
+  - 「一般的にSTL形式の3D CADデータが必要です」（https://steelsale.jp/casestudy/3dp/a113）
+  - 「3D CADデータがない場合でも、2D図面やスケッチ、現物のリバースエンジニアリング（3Dスキャン）から3Dデータを作成してくれる事業者があります」（https://steelsale.jp/casestudy/3dp/a113）
+  - 「データ作成費用が別途発生しますが、CADのない企業でも金属AMを活用できる仕組みが整っています」（https://steelsale.jp/casestudy/3dp/a113）
+  - 「3D-CAD歴 半年」（https://steelsale.jp/casestudy/3dp/a113）
+  - 「POSレジシステムと併せて導入するPC・タブレット（いわゆるモバイルPOSレジ）についてはPOSレジ機器の扱いとなるため、大分類Ⅳカテゴリー9 POSレジ・モバイルPOSレジ・券売機に申請をする必要があります」（https://it-shien.smrj.go.jp/itvendor/procedure/ittool/）
+  - 「大分類Ⅰカテゴリー1ソフトウェア（"会計・受発注・決済"のうち“決済”に該当）で登録されたPOSレジシステムをインストールし利用するためのPOS専用機、PC・タブレット（いわゆるモバイルPOSレジとして利用する為の汎用PC機器）、券売機の費用が対象となります」（https://it-shien.smrj.go.jp/itvendor/procedure/ittool/）
+  - 「POSレジ・モバイルPOSレジ・券売機の付属品として、（a）キャッシュドロワ、（b）カスタマーディスプレイ、（c）レシートプリンタ、（d）自動釣銭機、（e）カードリーダ、（f）バーコード・QRコードリーダ、（g）Wi-Fiルータ、（h）運搬費（POSレジ運搬に関わる費用」（https://it-shien.smrj.go.jp/itvendor/procedure/ittool/）
+  - 「Wixには、ブログ、ECサイト、予約システム、会員制サイトなど、さまざまな機能を搭載しています」（https://baie-amalfi.com/ec-website-it-subsidy-tool/）
+  - 「Over the last two decades, small firms have brought nearly」（https://www.cin7.com/blog/small-business-statistics/）
+
+## 農業経営（小規模）（small farm operator）
+- 文脈：A条件。スマート農業ソフト・ドローン
+- 項目1_分母：
+  - 「統計局ホームページ/令和8年経済センサス‐活動調査の概要」（https://www.stat.go.jp/data/e-census/2026/gaiyo.html）
+  - 「令和8年経済センサス‐活動調査」（https://www.stat.go.jp/data/e-census/2026/gaiyo.html）
+  - 「令和8年経済センサス‐活動調査の概要」（https://www.stat.go.jp/data/e-census/2026/gaiyo.html）
+  - 「経済センサス-活動調査を調査区別に集計した結果をもとに、2020年農林業センサスの農業集落別に産業分類別の事業所数、従業者数、売上金額、付加価値額を取りまとめたものです」（https://www.maff.go.jp/j/tokei/census/shuraku_data/2020/sd/index.html）
+  - 「事業所数が2以下の場合には調査結果の秘密保護の観点から、当該結果を「x」表示とする秘匿措置を施しています」（https://www.maff.go.jp/j/tokei/census/shuraku_data/2020/sd/index.html）
+  - 「平成24年経済センサス-活動調査、平成28年経済センサス-活動調査、令和3年経済センサス-活動調査（総務省・経済産業省）」（https://www.maff.go.jp/j/tokei/census/shuraku_data/2020/sd/index.html）
+  - 「経済センサス-活動調査の調査票情報を調査区別に集計し、集計結果を調査区地図に基づいて2020年農林業センサスの農業集落の範囲で按分して集計しています」（https://www.maff.go.jp/j/tokei/census/shuraku_data/2020/sd/index.html）
+  - 「経済センサス結果の農業集落別データの作成論理（PDF：233KB）」（https://www.maff.go.jp/j/tokei/census/shuraku_data/2020/sd/index.html）
+  - 「令和3年経済センサス-活動調査」（https://www.maff.go.jp/j/tokei/census/shuraku_data/2020/sd/index.html）
+  - 「産業分類別事業所数（令和3年）（Excel：25.4MB）」（https://www.maff.go.jp/j/tokei/census/shuraku_data/2020/sd/index.html）
+  - 「産業分類別従業者数（令和3年）（Excel：26.40MB）」（https://www.maff.go.jp/j/tokei/census/shuraku_data/2020/sd/index.html）
+  - 「平成28年経済センサス-活動調査」（https://www.maff.go.jp/j/tokei/census/shuraku_data/2020/sd/index.html）
+  - 「産業分類別事業所数（平成28年）（Excel：25.3MB）」（https://www.maff.go.jp/j/tokei/census/shuraku_data/2020/sd/index.html）
+  - 「産業分類別従業者数（平成28年）（Excel：27.0MB）」（https://www.maff.go.jp/j/tokei/census/shuraku_data/2020/sd/index.html）
+  - 「平成24年経済センサス-活動調査」（https://www.maff.go.jp/j/tokei/census/shuraku_data/2020/sd/index.html）
+- 項目2_払う困りごと：
+  - 「一方、経営の課題としては、引き続きコストの上昇が最も多く、天候不順や労働力の不足が経営リスクとして懸念されています」（https://hojin.or.jp/information/2024hojinhakusho/）
+  - 「○ 経営課題は４年連続で資材コストが１位」（https://hojin.or.jp/information/2024hojinhakusho/）
+  - 「２ 経営の課題と取組み」（https://hojin.or.jp/information/2024hojinhakusho/）
+  - 「現在の経営課題は、４年連続で「資材コスト」が59.1％と最多」（https://hojin.or.jp/information/2024hojinhakusho/）
+  - 「【6月30日】農業経営において経済価値と社会価値の両立に課題」（https://hojin.or.jp/information/2024hojinhakusho/）
+  - 「一方、地域の酪農経営体が減少しており、残る酪農経営体も点在となると、酪農団体の弱体化や生乳の輸送コスト増など経営に直接影響が出てくることから、地域としての酪農経営体の維持が課題となっている」（https://www.maff.go.jp/j/wpaper/w_maff/r3/r3_h/trend/part1/chap1/c1_1_02.html）
+  - 「10．現在の経営課題」（https://hojin.base.shop/）
+  - 「11．現在の経営課題」（https://hojin.base.shop/）
+  - 「・「ビジネスを通じた社会的課題の解決」に取組む意欲」（https://hojin.base.shop/）
+  - 「11 現在の経営課題」（https://hojin.base.shop/）
+  - 「・新型コロナウイルス感染症の拡大による課題」（https://hojin.base.shop/）
+  - 「９．現在の経営課題」（https://hojin.base.shop/）
+  - 「７．現在の経営課題」（https://hojin.base.shop/）
+  - 「（７）経営課題について」（https://hojin.base.shop/）
+  - 「（５）経営課題について」（https://hojin.base.shop/）
+- 項目4_比較相手：
+  - 「・再生可能エネルギー（太陽光、ソーラーシェアリング、バイオマス、風力、小水力、温泉熱）」（https://hojin.base.shop/）
+  - 「・営農型太陽光発電（ソーラーシェアリング）」（https://hojin.base.shop/）
+  - 「15．ソーラーシェアリングについて」（https://hojin.base.shop/）
+  - 「連産業と建設業が一定のシェアを占めていたが、近年は参入業種も多様化するととも」（https://www.daiwa-grp.jp/dfa/report/dir_dfa_report_1.pdf）
+  - 「産業用3Dプリンター市場 サイズとシェア 2026-2035」（https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market）
+  - 「を超える市場シェアを獲得し、首位に立った」（https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market）
+  - 「FDM/FFFの市場規模は、2025年の市場シェア16.30%を経て、2035年までに26.4億米ドルに達すると予測される」（https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market）
+  - 「SLA/DLPの2025年の市場規模は5億6,000万米ドルで、2035年まで市場シェア11.00%を維持すると予測される」（https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market）
+  - 「DEDの市場規模は2035年までに6億1,000万米ドルに達すると予測され、2025年の市場シェアは2.83%であった」（https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market）
+  - 「ポリマー／プラスチックシステムは、2025年に40.65%のシェアを占め、2035年には58.8億米ドルに達すると予測される」（https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market）
+  - 「セラミックは2025年に市場シェアの2.17%を占め、2026〜2035年には年平均成長率（CAGR）15.2%で拡大すると予測される」（https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market）
+  - 「航空宇宙・防衛分野は2025年に10.6億米ドルを生み出し、2035年には22.00%のシェアを占めると予測される」（https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market）
+  - 「自動車分野は2025年に21.00%のシェアを占め、2035年には40.5億米ドルに達すると予測される」（https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market）
+  - 「産業機械市場は2035年までに32億4,000万米ドルに達すると予測され、2025年には15.00%のシェアを占めた」（https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market）
+  - 「消費財・電子機器分野は2025年に4億1,000万米ドルを生み出し、2035年までに8.98%のシェアを占めると予測される」（https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market）
+- 項目5_選ばれない理由：
+  - 「○ 女性が経営に参画している割合は52.4％で、全国平均より14.6ポイント高い」（https://hojin.or.jp/information/2024hojinhakusho/）
+  - 「（※１）（公社）日本農業法人協会のアグリサポート倶楽部会員または賛助会員のうち、ご協賛いただいた企業・団体です」（https://hojin.or.jp/information/2024hojinhakusho/）
+  - 「【12月18日】「規模拡大」と「多角化」はガバナンス強化への通過点 ～「増収増益」の割合が高いのは、「高ガバナンス経営体」～」（https://hojin.or.jp/information/2024hojinhakusho/）
+  - 「また、地域別に見ると、北海道においては主業経営体と法人経営体の割合が合計で90%を占める一方で、田・樹園地が多く、中山間地域の割合も高い中国地域、四国地域では副業的経営体の割合がおよそ半分の面積を占めています（図表 特-6）」（https://www.maff.go.jp/j/wpaper/w_maff/r3/r3_h/trend/part1/chap1/c1_1_02.html）
+  - 「逆に大規模農家は省力化が進み、生産効率が高いので、利益が厚くなることが分かりました」（https://www.recruit-ms.co.jp/issue/interview/0000001290/）
+  - 「同社の社員は「生産者のこだわりが正当に評価される世界へ」というビジョンに共感した社会貢献欲の高い人が多い」（https://www.recruit-ms.co.jp/issue/interview/0000001290/）
+  - 「お問い合わせから導入、サポートまでの流れをご紹介します」（https://www.recruit-ms.co.jp/issue/interview/0000001290/）
+  - 「農業法人への出資を通じて経営をサポートするアグリビジネス投資育成株式会社が、前シリーズ「成長を導く資本政策」に続き、地域に根差しながら成長を続ける農業法人の経営者へのインタビューを紹介します」（https://www.agriweb.jp/column/1386.html）
+  - 「譲渡オーナーは、高い技術力を活かし循環型農業を確立するため、経営視点の強化が必要と考え、事業成長の知見を持つ同社とのM&Aを決断」（https://yamagatadoor.com/chiikikyousou-project/1413）
+  - 「カスタマイズに長けたカスタム農業棚ユニットは、都市部の飲食店などにも設置しやすく、費用対効果が高い」（https://idarts.co.jp/3dp/farmshelf-3d-printing-urban-farming/?srsltid=AY6E960ECAaT6SfWWg5a9c5UFaQj7OTQP5Ja9gnbuYAXqxnxdPwm-AOB）
+  - 「Farmshelfは、屋内農場をシンプルで迅速かつ費用対効果の高いものにするため、高精度なFFF方式3Dプリンタ「」（https://idarts.co.jp/3dp/farmshelf-3d-printing-urban-farming/?srsltid=AY6E960ECAaT6SfWWg5a9c5UFaQj7OTQP5Ja9gnbuYAXqxnxdPwm-AOB）
+  - 「Ultimaker新しいサポートマテリアルとプリントコアを発表」（https://idarts.co.jp/3dp/farmshelf-3d-printing-urban-farming/?srsltid=AY6E960ECAaT6SfWWg5a9c5UFaQj7OTQP5Ja9gnbuYAXqxnxdPwm-AOB）
+  - 「2027年まで金属ハードウェアの売上高が2桁成長を続ければ、世界予測における構造用金属セグメントのGMIによる高い見通しが裏付けられる」（https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market）
+  - 「一方、OEMには、ハードウェア仕様だけでなく、生産能力、プロセス管理、認定材料、ライフサイクルサポートを通じて差別化することが求められる」（https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market）
+  - 「システムの取得コストが高いため、中堅メーカーは設備投資を先送りしており、Tier 1のOEMを下回る層の顧客における導入基盤の拡大が制約されている」（https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market）
+- 項目6_聞いてくること：
+  - 「お問い合わせから導入、サポートまでの流れをご紹介します」（https://www.recruit-ms.co.jp/issue/interview/0000001290/）
+  - 「この記事へのご意見・ご感想などは、村井経営コンサルティングのホームページ「お問い合わせ」から、お気軽にお寄せください」（https://muraikeiei.com/news/hojokin004）
+  - 「お問い合わせ先 ・最寄りの都道府県・農林水産省担当課:農産局総務課生産推進室（TEL:03-3502-5945）」（https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf）
+  - 「お問い合わせ先 ・最寄りの地方農政局・農林水産省担当課:農産局総務課生産推進室（TEL:03-3502-5945）」（https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf）
+  - 「お問い合わせ先 農林水産省担当課:畜産局食肉鶏卵課鶏卵食鳥班 （TEL:03-3502-5991）」（https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf）
+  - 「お問い合わせ先 ・農林水産省担当課:経営局経営政策課 （TEL:03-6744-2143）」（https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf）
+  - 「お問い合わせ先 ・最寄りの地方農政局・農政事務所・県拠点・農林水産省担当課:経営局経営政策課経営税制グループ （TEL:03-6744-0576）」（https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf）
+  - 「よくある質問(IT導入補助金 個別疑問FAQ)」（https://www.onamae.com/column/hojokin/18/）
+- 項目7_払う額：
+  - 「○ 輸出に取り組む経営体は14.2％であり、平均輸出額は約2,000万円」（https://hojin.or.jp/information/2024hojinhakusho/）
+  - 「従業員１名あたり平均売上高は1,830万円となり、前年比で107％の水準」（https://hojin.or.jp/information/2024hojinhakusho/）
+  - 「また、輸出先国別の輸出金額は「100万円以上500万円未満」が最多」（https://hojin.or.jp/information/2024hojinhakusho/）
+  - 「平均輸出額は約2,000万円」（https://hojin.or.jp/information/2024hojinhakusho/）
+  - 「販売なし 50万円」（https://www.e-stat.go.jp/stat-search/files/data?sinfid=000032101871&ext=pdf）
+  - 「創業初期に複数の投資家から4000万円の資金を集めたのですが、出資の理由は私がTシャツを毎日着続けているからだというのです」（https://www.recruit-ms.co.jp/issue/interview/0000001290/）
+  - 「3Dプリンタ用材料専門ショップ『3DFS』では、世界中から選りすぐりの3Dプリンタ用材料をお手頃な価格で販売しています」（https://idarts.co.jp/3dp/farmshelf-3d-printing-urban-farming/?srsltid=AY6E960ECAaT6SfWWg5a9c5UFaQj7OTQP5Ja9gnbuYAXqxnxdPwm-AOB）
+  - 「1台1〜5万円」（https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/）
+  - 「1台1〜3万円」（https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/）
+  - 「1台2〜5万円」（https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/）
+  - 「など初期費用50万円以下から導入可能」（https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/）
+  - 「センサー1台1万円〜」（https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/）
+  - 「1台3万円〜」（https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/）
+  - 「5万〜50万円」（https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/）
+  - 「20万〜100万円」（https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/）
+- 項目8_導入後の変化：
+  - 「「アグリ三新」では、更なる効率化に向けてスマート農機の実証実験が行われるとともに、酒造米や加工用キャベツ等の高収益作物の作付け等により、同法人で働く農業者の所得の向上にもつながっています」（https://www.maff.go.jp/j/wpaper/w_maff/r3/r3_h/trend/part1/chap1/c1_1_02.html）
+  - 「改正農地法は、農地の利用や所有に関する規制を緩和し、農業の効率化を図ることを目的としています」（https://www.yamada-cg.co.jp/learning/agriculture_ma/）
+  - 「3-2. 農地の集積・集約による効率化を進める」（https://www.afj.or.jp/column/agriculture-challenges/）
+  - 「」は、3Dプリント技術を活用することで、野菜工場の設置運営に掛かるコストを大幅に削減することに成功している」（https://idarts.co.jp/3dp/farmshelf-3d-printing-urban-farming/?srsltid=AY6E960ECAaT6SfWWg5a9c5UFaQj7OTQP5Ja9gnbuYAXqxnxdPwm-AOB）
+  - 「また、農家や市場からの運搬が不要となるため、物流コストを排除し、飲食店側の品質向上とコスト削減に大きく貢献する」（https://idarts.co.jp/3dp/farmshelf-3d-printing-urban-farming/?srsltid=AY6E960ECAaT6SfWWg5a9c5UFaQj7OTQP5Ja9gnbuYAXqxnxdPwm-AOB）
+  - 「3Dプリンタを利用することで、様々な室内空間に合わせたカスタマイズはもちろん、必要な部品類を外部委託することなく製造できるため、トータルコストの大幅な削減を実現している」（https://idarts.co.jp/3dp/farmshelf-3d-printing-urban-farming/?srsltid=AY6E960ECAaT6SfWWg5a9c5UFaQj7OTQP5Ja9gnbuYAXqxnxdPwm-AOB）
+  - 「DX導入事例＆手順～IoT・3Dプリンター活用編～ – 有馬経営労務コンサルタント」（https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/）
+  - 「DX導入事例＆手順～IoT・3Dプリンター活用編～」（https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/）
+  - 「人件費40%削減」（https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/）
+  - 「模型費用90%削減」（https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/）
+  - 「航空宇宙分野では、高付加価値のチタン合金やニッケル合金製アセンブリを一体化することで、締結部品や検査工程、リードタイムを削減できる」（https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market）
+  - 「後処理の削減と高解像度の安定した出力が、幅広い造形サイズへの対応よりも重視される用途が、対象市場を下支えしている」（https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market）
+  - 「工具、摩耗部品、油圧部品では、組み立て工程の削減や流動性能の向上につながる形状が強みとなる」（https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market）
+  - 「Stratasysは2026年9月9日にF870 FDMシステムを発売し、Toyota Production EngineeringとRivian Automotiveが初期導入企業として挙げられた」（https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market）
+  - 「この開発は、自動車生産支援における大型FDMの商用導入事例となる」（https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market）
+- 項目9_決め方：
+  - 「【プレスリリース】農地集積・集約化に向けたアンケート結果を公表しました」（https://hojin.or.jp/information/2024hojinhakusho/）
+  - 「【インタビュー】ビビッドガーデン 代表取締役社長 秋元里奈氏｜次世代リーダー育成・選抜｜リクルートマネジメントソリューションズ」（https://www.recruit-ms.co.jp/issue/interview/0000001290/）
+  - 「ビビッドガーデン 代表取締役社長 秋元里奈氏」（https://www.recruit-ms.co.jp/issue/interview/0000001290/）
+  - 「翌年産直ECサイト「食べチョク」をリリース」（https://www.recruit-ms.co.jp/issue/interview/0000001290/）
+  - 「村上畜産は平成23年（2011年）、村上氏が70歳になったことを機に事業承継を実施し、黒濱武仁氏（獣医師）が代表取締役社長に就任しました」（https://www.agriweb.jp/column/1386.html）
+  - 「入社後半年で取締役になり、会長が70歳になったタイミングで社長交代し代表取締役に就任しました」（https://www.agriweb.jp/column/1386.html）
+  - 「資本金の額又は出資の総額が３億円以下の会社又は常時使用する従業員の数が３００人以下の会社及び個人事業主」（https://muraikeiei.com/news/hojokin004）
+  - 「資本金の額又は出資の総額が１億円以下の会社又は常時使用する従業員の数が１００人以下の会社及び個人事業主」（https://muraikeiei.com/news/hojokin004）
+  - 「資本金の額又は出資の総額が５千万円以下の会社又は常時使用する従業員の数が１００人以下の会社及び個人事業主」（https://muraikeiei.com/news/hojokin004）
+  - 「資本金の額又は出資の総額が５千万円以下の会社又は常時使用する従業員の数が５０人以下の会社及び個人事業主」（https://muraikeiei.com/news/hojokin004）
+  - 「資本金の額又は出資の総額が３億円以下の会社又は常時使用する従業員の数が９００人以下の会社及び個人事業主」（https://muraikeiei.com/news/hojokin004）
+  - 「資本金の額又は出資の総額が５千万円以下の会社又は常時使用する従業員の数が２００人以下の会社及び個人事業主」（https://muraikeiei.com/news/hojokin004）
+  - 「常時使用する従業員の数が５人以下の会社及び個人事業主」（https://muraikeiei.com/news/hojokin004）
+  - 「常時使用する従業員の数が２０人以下の会社及び個人事業主」（https://muraikeiei.com/news/hojokin004）
+  - 「農業でIT導入補助金を活用！対象経費・採択事例を紹介 | 補助金クラウドMag」（https://biz.stayway.jp/hojyokin/28819/）
+- 項目A_買っている道具：
+  - 「高性能3Dプリンターを販売する3Dプリンター専門ショップ『3DPS id.arts』」（https://idarts.co.jp/3dp/farmshelf-3d-printing-urban-farming/?srsltid=AY6E960ECAaT6SfWWg5a9c5UFaQj7OTQP5Ja9gnbuYAXqxnxdPwm-AOB）
+  - 「DX導入事例＆手順～IoT・3Dプリンター活用編～ – 有馬経営労務コンサルタント」（https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/）
+  - 「DX導入事例＆手順～IoT・3Dプリンター活用編～」（https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/）
+  - 「社内で3Dプリンター」（https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/）
+  - 「口腔スキャン→3Dプリンターで」（https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/）
+  - 「3Dプリンターで建築模型」（https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/）
+  - 「3Dプリンター導入の具体的な手順」（https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/）
+  - 「3Dプリンターとは」（https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/）
+  - 「STEP 2｜3Dプリンターの種類と費用を把握する」（https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/）
+  - 「金属3Dプリンター」（https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/）
+  - 「「3Dプリンター 造形サービス」で検索すると1個数千円から試作できる」（https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/）
+  - 「STEP 3｜3D設計ソフト（CAD）を準備する」（https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/）
+  - 「3Dプリンターの前に」（https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/）
+  - 「STEP 2｜歯科専用3Dプリンターを選ぶ」（https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/）
+  - 「STEP 3｜技工士または担当スタッフにCADを習得させる」（https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/）
+- 検索結果の抜粋：
+  - 「2024年版 農業 法人白書の公表について — 2024年版 農業 法人白書の公表について 日本農業法人協会 https://hojin.or.jp > information」（https://hojin.or.jp/information/2024hojinhakusho/）
+  - 「（2） 農業経営 体 - 農林水産省 — （2） 農業経営 体 - 農林水産省 農林水産省 https://www.maff.go.jp > w_maff > trend > part1 > chap1」（https://www.maff.go.jp/j/wpaper/w_maff/r3/r3_h/trend/part1/chap1/c1_1_02.html）
+  - 「【連載】「山形の中小企業のM&A」vol.3 [ 農業経営 者が抱える ... — 【連載】「山形の中小企業のM&A」vol.3 [ 農業経営 者が抱える ... やまがたドア https://yamagatadoor.com > chiikikyousou-project」（https://yamagatadoor.com/chiikikyousou-project/1413）
+  - 「小規模 農家向け7つの 農業 技術｜2025年の生産性向上とコスト ... — 小規模 農家向け7つの 農業 技術｜2025年の生産性向上とコスト ... 先端農業マガジン https://smartagri.jp > ...」（https://smartagri.jp/p/11559/）
+- 項目3_目の高さ：記載なし（読んだ39頁・検索13回）
+
+## 不動産賃貸管理（小規模）（small property management）
+- 文脈：A条件。管理ソフトに月額を払う層
+- 項目1_分母：
+  - 「（２）不動産業の事業所数」（https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf）
+  - 「①事業所数の推移・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・[1]-4」（https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf）
+  - 「②各産業事業所数の全産業事業所数に占める割合・・・・・・・・・・・・・・・・[1]-4」（https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf）
+  - 「③産業別事業所数の指数・・・・・・・・・・・・・・・・・・・・・・・・・・・[1]-5」（https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf）
+  - 「④従業者規模別事業所数とその割合・・・・・・・・・・・・・・・・・・・・・・[1]-6」（https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf）
+  - 「（３）不動産業の従業者数」（https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf）
+  - 「①従業者数の推移・・・・・・・・・・・・・・・・・・・・・・・・・・・・・・[1]-7」（https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf）
+  - 「②各産業従業者数の全産業従業者数に占める割合・・・・・・・・・・・・・・・・[1]-7」（https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf）
+  - 「③産業別従業者数の指数・・・・・・・・・・・・・・・・・・・・・・・・・・・[1]-8」（https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf）
+  - 「④業態別民営従業者数の推移・・・・・・・・・・・・・・・・・・・・・・・・・[1]-9」（https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf）
+  - 「⑤民営の一事業所あたり平均従業者数・・・・・・・・・・・・・・・・・・・・・[1]-10」（https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf）
+  - 「（２） 不動産業の事業所数」（https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf）
+  - 「注１：「経済センサス」と「事業所・企業統計調査」は調査の対象は同様だが、調査手法が異なる」（https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf）
+  - 「注１：「事業所・企業統計調査」と「経済センサス」は調査の対象は同様だが、調査手法が異なる」（https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf）
+  - 「対象とした団体会員数の合計を配布数とすると、配布44,203 件」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+- 項目2_払う困りごと：
+  - 「者の保護や良好な居住環境を確保する観点から、現状や課題等について把握を行い、管理業務の更なる」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「つの老い」が進行し、建物・設備の老朽化、管理組合の担い手不足等の課題が顕著になっていることか」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「各調査結果から得られた実態、課題を分析し、業法改正につながる課題等を検証し、報告書を取りま」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「説明会の開催状況については、「説明実績がない」が 44.2％で最も高く、導入時説明の実施にはなお課題がある」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「あるいは分譲業者による説明状況が把握できていない事業者が多く、導入時の情報提供にはなお課題が」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「賃貸業界でも頻繁に話題に上る「人材不足」という課題」（https://chintai.procall24.com/column/voice003/）
+  - 「これは以前からの問題でもありますが、昨今は優秀な人材を組織に留めておくのが難しい、という課題がいっそう鮮明になってきた感覚があります」（https://chintai.procall24.com/column/voice003/）
+  - 「かつては店舗の立地が集客のカギであったため、駅前の一等地を押さえられる大きな組織に所属することに魅力がありました」（https://chintai.procall24.com/column/voice003/）
+  - 「しかしWEB集客がメインになった昨今では、（都市部は特に）路面店でなくても集客が可能となったため、優秀な人材がノウハウを学んで早くに独立してしまう傾向が強くなっているようです」（https://chintai.procall24.com/column/voice003/）
+  - 「アナログ業務、いつまでやる!? ダメダメ管理会社の経験者が語る、できる賃貸管理会社の条件③」（https://chintai.procall24.com/column/voice003/）
+  - 「賃貸管理の人手不足をどう乗り越える？少人数でも現場を回す具体策 - SpaceCore（スペースコア）」（https://space-core.jp/media/35626/）
+  - 「賃貸管理の人手不足をどう乗り越える？少人数でも現場を回す具体策」（https://space-core.jp/media/35626/）
+  - 「人手不足が常態化する中で、少人数でも管理品質を落とさずに現場を回す方法を整理していきます」（https://space-core.jp/media/35626/）
+  - 「賃貸管理業界で人手不足が深刻化している背景」（https://space-core.jp/media/35626/）
+  - 「慢性的な長時間労働が続くことで、せっかく育成した人材が離職してしまい、結果的にさらなる人手不足を招くという悪循環に陥りやすくなります」（https://space-core.jp/media/35626/）
+- 項目3_目の高さ：
+  - 「賃貸営業（賃貸仲介）、賃貸管理、売買営業を3本柱とし、木更津市などで約1400戸を管理する地域密着型企業」（https://chintai.procall24.com/column/voice003/）
+  - 「老舗洋菓子店×地域密着スーパー三世代の伝統と技術を未来へ繋ぐM&A」（https://masouken.com/interviews/161）
+  - 「不動産会社が使えるIT導入補助金 2026年版 — 申請の手順と対象ツールまとめ | SalesDock ブログ」（https://www.salesdock.jp/blog/it-subsidy-2026-real-estate）
+- 項目4_比較相手：
+  - 「IT及びシェアリングエコノミー事業の健全な発展と普及を目指す事業者団体です」（https://www.jpm.jp/branch/map.html）
+  - 「今は賃貸管理ビジネスのニーズが堅調で、オーナー様から新規や乗り換えなどの管理依頼はむしろ増え続けている状態です」（https://chintai.procall24.com/column/voice003/）
+- 項目5_選ばれない理由：
+  - 「掃・法定点検・長期修繕計画等はオプション化または非実施の割合が相対的に高い」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「報酬率が高い区分ほど基本業務数が多い傾向がみられるが、オプション業務数との明確な連動は確認されない」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「拠点所在地については、東京都が 24.5％で最も高く、主要都市圏や観光需要の高い地域に集積している」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「本人確認方法については、「対面」が 42.1％で最も高いが、遠隔確認や情報一致確認のみも一定程度みられる」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「宿泊者とのトラブルについては、「発生していない」が 54.0％で最も高いが、発生する場合は設備・備品の破損・汚損が」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「外国人宿泊者数の傾向については、「増えている」が 51.4％で最も高い」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「旅券等の提示を求めるタイミングについては、「本人確認時」が 47.1％で最も高い」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「外国人宿泊者とのトラブルについては、「発生していない」が 57.3％で最も高いが、発生する場合は設備・備品の破損・」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「苦情対応については、「貴社の判断で宿泊者に注意する」が 75.2％で最も高い」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「（77.6％）である一方、サブリース方式ではアパートの割合が 85.4％と一段と高い」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「また、過年度推移でみても「３～５％未満」が各年度で最も高い割合（概」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「明実績がない」が 44.2％と最も高い」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「都をはじめとする大都市圏や観光需要の高い地域に集積していることが確認された」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「住宅宿泊管理業者の管理状況をみると、宿泊者の本人確認方法は「対面」が 42.1％で最も高いが、「テ」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「宿泊者とのトラブルについては、「トラブルは発生していない」が 54.0％と最も高いものの、発生し」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+- 項目6_聞いてくること：
+  - 「協会への加入・提携、その他お問い合わせはDMまでお気軽に！」（https://www.pbn.jp/）
+  - 「マニュアルやFAQを整備し、判断基準を明文化しておくことで、経験の浅いスタッフでも一定水準の対応ができるようになります」（https://space-core.jp/media/35626/）
+  - 「よくある質問・修繕依頼・お知らせ配信を自動化する」（https://space-core.jp/media/35626/）
+  - 「FAQ 10問＋まとめ＋CTA」（https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026）
+  - 「12. FAQ 10問＋まとめ＋CTA」（https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026）
+  - 「12-1. よくある質問 10問」（https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026）
+- 項目7_払う額：
+  - 「ｄマンションの地域別平均分譲価格の推移・・・・・・・・・・・・・・・・・・[2]-13 ★」（https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf）
+  - 「ｅ首都圏・近畿圏の最近の新築マンション平均価格の推移・・・・・・・・・・・[2]-14 ★」（https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf）
+  - 「①首都圏の住宅価格の年収に対する倍率の推移・・・・・・・・・・・・・・・・・[2]-21」（https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf）
+  - 「①首都圏中古マンション成約物件平均価格の推移・・・・・・・・・・・・・・・・[3]-5 ★」（https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf）
+  - 「②近畿圏中古マンション成約物件平均価格の推移・・・・・・・・・・・・・・・・[3]-6 ★」（https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf）
+  - 「③首都圏戸建成約物件平均価格の推移・・・・・・・・・・・・・・・・・・・・・[3]-7 ★」（https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf）
+  - 「④近畿圏戸建成約物件平均価格の推移（土地面積40～200㎡） ・・・・・・・・・・[3]-8 ★」（https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf）
+  - 「⑦マンションの価格指数の推移・・・・・・・・・・・・・・・・・・・・・・・・[3]-25」（https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf）
+  - 「ｈ人口10万人以上の地方都市の住宅地の平均価格・・・・・・・・・・・・・・・[6]-15 ★」（https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf）
+  - 「ａ市街地価格指数・・・・・・・・・・・・・・・・・・・・・・・・・・・・・[6]-21」（https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf）
+  - 「②企業向けサービス価格指数の推移・・・・・・・・・・・・・・・・・・・・・・[8]-8 ★」（https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf）
+  - 「１千万円未満 1千～5千」（https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf）
+  - 「年度 １千万円未満 １千万円～１億円未満 １億円～１０億円未満 １０億円以上」（https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf）
+  - 「１千万円未満 １千万円～」（https://www.retpc.jp/wp-content/uploads/toukei/202403/202403_1gaikyo.pdf）
+  - 「管理報酬率については、「3～5％未満」を中心に、「3～10％未満」で 8～9 割を占めており、市場価格帯は安定的に」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+- 項目8_導入後の変化：
+  - 「25. 賃貸経営に関する収益向上提案（経費削減・収益改善等） 68.5% 11.1% 20.4%」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「25. 賃貸経営に関する収益向上提案（経費削減・収益改善等） 68.5%」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「25. 賃貸経営に関する収益向上提案（経費削減・収益改善等） 11.1%」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「25. 賃貸経営に関する収益向上提案（経費削減・収益改善等） 20.4%」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「管理業界の最新情報入手、専用コンテンツ利用で業務効率化を図れます」（https://www.jpm.jp/branch/map.html）
+  - 「プロコール24導入によって業務効率化とコスト削減が実現し、主力業務への集中が利益に直結します」（https://chintai.procall24.com/column/voice003/）
+  - 「プロコール24で業務効率化とオーナー満足度向上を実現」（https://chintai.procall24.com/column/voice003/）
+  - 「属人化 を排して効率化を叶えるにはオペレーションの単純化がカギ！」（https://chintai.procall24.com/column/voice003/）
+  - 「問い合わせ窓口をデジタル化することで、対応の効率化と漏れの防止を同時に実現できます」（https://space-core.jp/media/35626/）
+  - 「空室にスマートロックを設置しておくことで、内見希望者ごとに鍵を持って現地に向かう必要がなくなり、移動時間そのものを削減できます」（https://space-core.jp/media/35626/）
+  - 「鍵管理の省人化に加えて、設備トラブルへの対応を効率化する手段としてIoT機器の活用も挙げられます」（https://space-core.jp/media/35626/）
+  - 「4. IoT設備でトラブル対応を効率化する」（https://space-core.jp/media/35626/）
+  - 「業務効率化のための技術活用と並んで、社内のコア業務に集中するための外部リソース活用も欠かせない視点です」（https://space-core.jp/media/35626/）
+  - 「専門業者に任せることで、対応の精度を保ちながら社内の工数を削減できます」（https://space-core.jp/media/35626/）
+  - 「賃貸管理DXとは？業務効率化・人手不足解消・入居者満足度向上を実現する進め方」（https://space-core.jp/media/35626/）
+- 項目9_決め方：
+  - 「（77.6％）である一方、サブリース方式ではアパートの割合が 85.4％と一段と高い」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「しても、サブリース方式はアパートへの集中傾向が一貫しており、戸建住宅はいずれの方式でも低水準」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「最も多く、次いで「受託管理とサブリース方式の両方を実施している」が149 件（16.8％）、「サブリー」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「受託管理のみ実施し、サブリースは実施していない 受託管理とサブリースの両方を実施している」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「サブリースのみ実施し、受託管理は実施していない」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「一方、サブリース方式では令和７年度において「アパート・マンション」の合計が 85.4％と」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「過年度と比較しても、サブリース方式におけるアパートの割合は一貫して高水準で」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「は、サブリース・受託管理のいずれにおいても全体として低水準で推移している」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「受託管理とサブリース方式の両方を実施している事業者（n=137）にお」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「一方、サブリース方式のみを実施している事業者（n=8）では、「5～10％未満」が50.0％、「10％以上」」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「受託管理とサブリース方式の両方を実施（n=137）」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「サブリース方式のみ実施（n=8）」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「サブリース方式における管理報酬率を物件種類別にみると、アパート・マンション（n=123）では「3」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「図表 3-1-2-4 管理物件種類別管理報酬率の分布（サブリース）」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+  - 「び受託管理とサブリース方式の両方を実施している事業者の区分において「16～20 件」が最も高い割合」（https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001900804.pdf）
+- 項目A_買っている道具：
+  - 「集合住宅・賃貸マンションで3Dプリンターを使うための完全ガイド｜騒音・臭気・火災対策【2026年版】」（https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026）
+  - 「集合住宅・賃貸マンションで3Dプリンターを使うための騒音・臭気・火災対策を解説します」（https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026）
+  - 「FDMは静音エンクロージャ＋活性炭フィルタ、光造形はドラフトチャンバーか密閉ケースが有効です」（https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026）
+  - 「集合住宅・賃貸マンションで3Dプリンターを使うための完全ガイド｜騒音・臭気・火災対策」（https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026）
+  - 「「マンションで3Dプリンターを置いていいのか不安」「光造形の臭いで近隣に迷惑をかけたくない」「賃貸契約に違反しないか心配」── 集合住宅で3Dプリンターを安全・快適に使うための判断基準と具体的対策を、機種選定からレイアウトまで体系的にまとめました」（https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026）
+  - 「集合住宅・賃貸マンションでも3Dプリンターは「使える」」（https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026）
+  - 「集合住宅で3Dプリンターは使えるのか」（https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026）
+  - 「廃液処理｜光造形レジン・洗浄液の正しい捨て方」（https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026）
+  - 「1. 集合住宅で3Dプリンターは使えるのか」（https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026）
+  - 「3Dプリンター 選び方ガイド（全機種比較）」（https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026）
+  - 「結論から述べると、賃貸マンション・分譲マンション・アパートのいずれにおいても、3Dプリンターは「家庭用家電」と同じ位置づけで使用可能です」（https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026）
+  - 「3Dプリンターは家庭用家電と比べて以下のような特殊性があり、対策を講じないままでは近隣トラブル・契約違反・最悪の場合は火災事故に発展する可能性があります」（https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026）
+  - 「FDMはノズル200〜300℃」（https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026）
+  - 「賃貸マンション・アパートに住んでいて、これから3Dプリンターを買う方」（https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026）
+  - 「分譲マンションに住んでいて、すでに3Dプリンターを使っているが、近隣からの苦情が心配な方」（https://skhonpo.com/blogs/3dprinter-practice/3d-printer-apartment-environment-guide-2026）
+- 検索結果の抜粋：
+  - 「LivEQuality大家さん、アフォーダブル住宅提供開始 11月23日 ... — LivEQuality大家さん、アフォーダブル住宅提供開始 11月23日 ... 全国賃貸住宅新聞 https://www.zenchin.com > news」（https://www.zenchin.com/news/1-417.php）

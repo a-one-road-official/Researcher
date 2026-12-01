@@ -1,0 +1,2642 @@
+{
+ "name": "農業経営（小規模）",
+ "en": "small farm operator",
+ "aliases": [
+  "農家",
+  "農業法人"
+ ],
+ "context": "A条件。スマート農業ソフト・ドローン",
+ "kind": "market",
+ "researched_at": "2026-12-01T05:23:10.739836+00:00",
+ "evidence": {
+  "項目1_分母": [
+   {
+    "quote": "統計局ホームページ/令和8年経済センサス‐活動調査の概要",
+    "url": "https://www.stat.go.jp/data/e-census/2026/gaiyo.html",
+    "pass": 3
+   },
+   {
+    "quote": "令和8年経済センサス‐活動調査",
+    "url": "https://www.stat.go.jp/data/e-census/2026/gaiyo.html",
+    "pass": 3
+   },
+   {
+    "quote": "令和8年経済センサス‐活動調査の概要",
+    "url": "https://www.stat.go.jp/data/e-census/2026/gaiyo.html",
+    "pass": 3
+   },
+   {
+    "quote": "経済センサス-活動調査を調査区別に集計した結果をもとに、2020年農林業センサスの農業集落別に産業分類別の事業所数、従業者数、売上金額、付加価値額を取りまとめたものです",
+    "url": "https://www.maff.go.jp/j/tokei/census/shuraku_data/2020/sd/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "事業所数が2以下の場合には調査結果の秘密保護の観点から、当該結果を「x」表示とする秘匿措置を施しています",
+    "url": "https://www.maff.go.jp/j/tokei/census/shuraku_data/2020/sd/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "平成24年経済センサス-活動調査、平成28年経済センサス-活動調査、令和3年経済センサス-活動調査（総務省・経済産業省）",
+    "url": "https://www.maff.go.jp/j/tokei/census/shuraku_data/2020/sd/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "経済センサス-活動調査の調査票情報を調査区別に集計し、集計結果を調査区地図に基づいて2020年農林業センサスの農業集落の範囲で按分して集計しています",
+    "url": "https://www.maff.go.jp/j/tokei/census/shuraku_data/2020/sd/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "経済センサス結果の農業集落別データの作成論理（PDF：233KB）",
+    "url": "https://www.maff.go.jp/j/tokei/census/shuraku_data/2020/sd/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "令和3年経済センサス-活動調査",
+    "url": "https://www.maff.go.jp/j/tokei/census/shuraku_data/2020/sd/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "産業分類別事業所数（令和3年）（Excel：25.4MB）",
+    "url": "https://www.maff.go.jp/j/tokei/census/shuraku_data/2020/sd/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "産業分類別従業者数（令和3年）（Excel：26.40MB）",
+    "url": "https://www.maff.go.jp/j/tokei/census/shuraku_data/2020/sd/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "平成28年経済センサス-活動調査",
+    "url": "https://www.maff.go.jp/j/tokei/census/shuraku_data/2020/sd/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "産業分類別事業所数（平成28年）（Excel：25.3MB）",
+    "url": "https://www.maff.go.jp/j/tokei/census/shuraku_data/2020/sd/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "産業分類別従業者数（平成28年）（Excel：27.0MB）",
+    "url": "https://www.maff.go.jp/j/tokei/census/shuraku_data/2020/sd/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "平成24年経済センサス-活動調査",
+    "url": "https://www.maff.go.jp/j/tokei/census/shuraku_data/2020/sd/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "産業分類別事業所数（平成24年）（Excel：25.3MB）",
+    "url": "https://www.maff.go.jp/j/tokei/census/shuraku_data/2020/sd/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "産業分類別従業者数（平成24年）（Excel：27.1MB）",
+    "url": "https://www.maff.go.jp/j/tokei/census/shuraku_data/2020/sd/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "資本金の額又は出資の総額が３億円以下の会社又は常時使用する従業員の数が３００人以下の会社及び個人事業主",
+    "url": "https://muraikeiei.com/news/hojokin004",
+    "pass": 3
+   },
+   {
+    "quote": "資本金の額又は出資の総額が１億円以下の会社又は常時使用する従業員の数が１００人以下の会社及び個人事業主",
+    "url": "https://muraikeiei.com/news/hojokin004",
+    "pass": 3
+   },
+   {
+    "quote": "資本金の額又は出資の総額が５千万円以下の会社又は常時使用する従業員の数が１００人以下の会社及び個人事業主",
+    "url": "https://muraikeiei.com/news/hojokin004",
+    "pass": 3
+   },
+   {
+    "quote": "資本金の額又は出資の総額が５千万円以下の会社又は常時使用する従業員の数が５０人以下の会社及び個人事業主",
+    "url": "https://muraikeiei.com/news/hojokin004",
+    "pass": 3
+   },
+   {
+    "quote": "資本金の額又は出資の総額が３億円以下の会社又は常時使用する従業員の数が９００人以下の会社及び個人事業主",
+    "url": "https://muraikeiei.com/news/hojokin004",
+    "pass": 3
+   },
+   {
+    "quote": "資本金の額又は出資の総額が５千万円以下の会社又は常時使用する従業員の数が２００人以下の会社及び個人事業主",
+    "url": "https://muraikeiei.com/news/hojokin004",
+    "pass": 3
+   },
+   {
+    "quote": "常時使用する従業員の数が５人以下の会社及び個人事業主",
+    "url": "https://muraikeiei.com/news/hojokin004",
+    "pass": 3
+   },
+   {
+    "quote": "常時使用する従業員の数が２０人以下の会社及び個人事業主",
+    "url": "https://muraikeiei.com/news/hojokin004",
+    "pass": 3
+   },
+   {
+    "quote": "個人事業主の「退職金制度」と呼ばれる節税手段です",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "pass": 3
+   },
+   {
+    "quote": "になる、個人事業主にとって最強クラスの節税手段のひとつです",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "pass": 3
+   },
+   {
+    "quote": "がある、個人事業主にとって節税効果の高い私的年金です",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "pass": 3
+   },
+   {
+    "quote": "廃業・引退したときに掛金に応じた共済金を受け取れる、個人事業主版の退職金制度です",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "pass": 3
+   }
+  ],
+  "項目2_払う困りごと": [
+   {
+    "quote": "一方、経営の課題としては、引き続きコストの上昇が最も多く、天候不順や労働力の不足が経営リスクとして懸念されています",
+    "url": "https://hojin.or.jp/information/2024hojinhakusho/",
+    "pass": 3
+   },
+   {
+    "quote": "○ 経営課題は４年連続で資材コストが１位",
+    "url": "https://hojin.or.jp/information/2024hojinhakusho/",
+    "pass": 3
+   },
+   {
+    "quote": "２ 経営の課題と取組み",
+    "url": "https://hojin.or.jp/information/2024hojinhakusho/",
+    "pass": 3
+   },
+   {
+    "quote": "現在の経営課題は、４年連続で「資材コスト」が59.1％と最多",
+    "url": "https://hojin.or.jp/information/2024hojinhakusho/",
+    "pass": 3
+   },
+   {
+    "quote": "【6月30日】農業経営において経済価値と社会価値の両立に課題",
+    "url": "https://hojin.or.jp/information/2024hojinhakusho/",
+    "pass": 3
+   },
+   {
+    "quote": "一方、地域の酪農経営体が減少しており、残る酪農経営体も点在となると、酪農団体の弱体化や生乳の輸送コスト増など経営に直接影響が出てくることから、地域としての酪農経営体の維持が課題となっている",
+    "url": "https://www.maff.go.jp/j/wpaper/w_maff/r3/r3_h/trend/part1/chap1/c1_1_02.html",
+    "pass": 3
+   },
+   {
+    "quote": "10．現在の経営課題",
+    "url": "https://hojin.base.shop/",
+    "pass": 3
+   },
+   {
+    "quote": "11．現在の経営課題",
+    "url": "https://hojin.base.shop/",
+    "pass": 3
+   },
+   {
+    "quote": "・「ビジネスを通じた社会的課題の解決」に取組む意欲",
+    "url": "https://hojin.base.shop/",
+    "pass": 3
+   },
+   {
+    "quote": "11 現在の経営課題",
+    "url": "https://hojin.base.shop/",
+    "pass": 3
+   },
+   {
+    "quote": "・新型コロナウイルス感染症の拡大による課題",
+    "url": "https://hojin.base.shop/",
+    "pass": 3
+   },
+   {
+    "quote": "９．現在の経営課題",
+    "url": "https://hojin.base.shop/",
+    "pass": 3
+   },
+   {
+    "quote": "７．現在の経営課題",
+    "url": "https://hojin.base.shop/",
+    "pass": 3
+   },
+   {
+    "quote": "（７）経営課題について",
+    "url": "https://hojin.base.shop/",
+    "pass": 3
+   },
+   {
+    "quote": "（５）経営課題について",
+    "url": "https://hojin.base.shop/",
+    "pass": 3
+   },
+   {
+    "quote": "（６）経営課題について",
+    "url": "https://hojin.base.shop/",
+    "pass": 3
+   },
+   {
+    "quote": "（９）経営課題について",
+    "url": "https://hojin.base.shop/",
+    "pass": 3
+   },
+   {
+    "quote": "（５）経営課題、経営管理について",
+    "url": "https://hojin.base.shop/",
+    "pass": 3
+   },
+   {
+    "quote": "売に関わる課題や解決の方向性、農業分野における資金調達、施設園計やスマート農業の将来性",
+    "url": "https://www.daiwa-grp.jp/dfa/report/dir_dfa_report_1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "転用などの影響で農地面積の減少傾向が止まらないなか、反収向上が喫忠の課題でもやることは",
+    "url": "https://www.daiwa-grp.jp/dfa/report/dir_dfa_report_1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "その背景にあるのが、就業者の高齢化と後継者不足だ",
+    "url": "https://www.recruit-ms.co.jp/issue/interview/0000001290/",
+    "pass": 3
+   },
+   {
+    "quote": "質疑応答では、皆さまの課題推進に向けた疑問にもお答えします",
+    "url": "https://www.recruit-ms.co.jp/issue/interview/0000001290/",
+    "pass": 3
+   },
+   {
+    "quote": "農業における事業承継とは？後継者不足の課題、事業承継の種類を解説 - 山田コンサルティンググループ",
+    "url": "https://www.yamada-cg.co.jp/learning/agriculture_ma/",
+    "pass": 3
+   },
+   {
+    "quote": "農業における事業承継とは？後継者不足の課題、事業承継の種類を解説",
+    "url": "https://www.yamada-cg.co.jp/learning/agriculture_ma/",
+    "pass": 3
+   },
+   {
+    "quote": "農業における事業承継は、高齢化や後継者不足、法改正などの影響で多くの課題を抱えています",
+    "url": "https://www.yamada-cg.co.jp/learning/agriculture_ma/",
+    "pass": 3
+   },
+   {
+    "quote": "これらの課題を解決してスムーズに事業承継するために現状を理解し、事業承継のポイントを把握しましょう",
+    "url": "https://www.yamada-cg.co.jp/learning/agriculture_ma/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の農業は高齢化が進んでおり、後継者不足が深刻な問題となっています",
+    "url": "https://www.yamada-cg.co.jp/learning/agriculture_ma/",
+    "pass": 3
+   },
+   {
+    "quote": "後継者不足を解消するためには、農業の魅力を向上させるとともに、働きやすい環境を整えることが求められます",
+    "url": "https://www.yamada-cg.co.jp/learning/agriculture_ma/",
+    "pass": 3
+   },
+   {
+    "quote": "財務状況や資産の評価、経営課題の洗い出しを行い、後継者と共有することで、承継後の経営の見通しを立てやすくなります",
+    "url": "https://www.yamada-cg.co.jp/learning/agriculture_ma/",
+    "pass": 3
+   },
+   {
+    "quote": "農業の課題とは？高齢化・担い手不足の現状と解決策 | 一般社団法人アグリフューチャージャパン",
+    "url": "https://www.afj.or.jp/column/agriculture-challenges/",
+    "pass": 3
+   },
+   {
+    "quote": "農業の課題とは？高齢化・担い手不足の現状と解決策",
+    "url": "https://www.afj.or.jp/column/agriculture-challenges/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の農業では、人・農地・生産性の課題が相互に関係しています",
+    "url": "https://www.afj.or.jp/column/agriculture-challenges/",
+    "pass": 3
+   },
+   {
+    "quote": "ここでは、主な課題を4つの視点に分けて整理します",
+    "url": "https://www.afj.or.jp/column/agriculture-challenges/",
+    "pass": 3
+   },
+   {
+    "quote": "課題は年齢そのものではなく、引退が集中する地域で、農地、技術、取引先などを次の世代へどう引き継ぐかです",
+    "url": "https://www.afj.or.jp/column/agriculture-challenges/",
+    "pass": 3
+   },
+   {
+    "quote": "1-2. 後継者不足で経営継承が進んでいない",
+    "url": "https://www.afj.or.jp/column/agriculture-challenges/",
+    "pass": 3
+   },
+   {
+    "quote": "農業の課題は、個々の経営事情だけでなく、新規就農者の確保や農村人口の減少といった構造的な要因からも生じています",
+    "url": "https://www.afj.or.jp/column/agriculture-challenges/",
+    "pass": 3
+   },
+   {
+    "quote": "農業の課題に対応するには、技術の導入と経営の見直しの両面が欠かせません",
+    "url": "https://www.afj.or.jp/column/agriculture-challenges/",
+    "pass": 3
+   },
+   {
+    "quote": "ただし、機器を導入するだけでは、現場の課題を解決できるとは限りません",
+    "url": "https://www.afj.or.jp/column/agriculture-challenges/",
+    "pass": 3
+   },
+   {
+    "quote": "ただし、法人化や規模拡大だけで経営課題が解決するわけではありません",
+    "url": "https://www.afj.or.jp/column/agriculture-challenges/",
+    "pass": 3
+   },
+   {
+    "quote": "農業経営の課題に向き合うために、経営を体系的に学ぶ",
+    "url": "https://www.afj.or.jp/column/agriculture-challenges/",
+    "pass": 3
+   },
+   {
+    "quote": "高齢化や担い手不足などの構造的な課題は、一つの農業経営体だけで解決できるものではありません",
+    "url": "https://www.afj.or.jp/column/agriculture-challenges/",
+    "pass": 3
+   },
+   {
+    "quote": "一方、雇用、経営継承、法人化、設備投資、販売戦略などは、経営者自身が判断する課題です",
+    "url": "https://www.afj.or.jp/column/agriculture-challenges/",
+    "pass": 3
+   },
+   {
+    "quote": "相談で課題を整理し、不足する知識を講座で補うと、学んだ内容を経営に活かしやすくなります",
+    "url": "https://www.afj.or.jp/column/agriculture-challenges/",
+    "pass": 3
+   },
+   {
+    "quote": "仕事を続けながら、自分の経営段階や課題に合う内容を学びたい場合は、各講座の対象者、開講時期、学習内容を公式ページで確認してください",
+    "url": "https://www.afj.or.jp/column/agriculture-challenges/",
+    "pass": 3
+   },
+   {
+    "quote": "村上畜産の事業承継では、「後継者不在」という課題を抱える経営者と、「事業承継の形で養豚業に挑戦したい」という後継者の双方のニーズが、タイミングよく合致したことで成り立っていることがわかりました",
+    "url": "https://www.agriweb.jp/column/1386.html",
+    "pass": 3
+   },
+   {
+    "quote": "【vol.3】農業経営者が抱える事業承継問題 ～課題解決と事業成長のためのM&Aとは",
+    "url": "https://yamagatadoor.com/chiikikyousou-project/1413",
+    "pass": 3
+   },
+   {
+    "quote": "政府の支援策にもかかわらず人手不足は深刻化し、供給不足や価格高騰への懸念も広がっています",
+    "url": "https://yamagatadoor.com/chiikikyousou-project/1413",
+    "pass": 3
+   },
+   {
+    "quote": "安定した経営基盤を持つ企業の傘下に入ることで、経営効率の向上や人材確保、事業成長などの課題解決が可能となります",
+    "url": "https://yamagatadoor.com/chiikikyousou-project/1413",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリントロボットが人手不足に悩む農家を支援",
+    "url": "https://idarts.co.jp/3dp/farmshelf-3d-printing-urban-farming/?srsltid=AY6E960ECAaT6SfWWg5a9c5UFaQj7OTQP5Ja9gnbuYAXqxnxdPwm-AOB",
+    "pass": 3
+   },
+   {
+    "quote": "DX導入事例＆手順～IoT・3Dプリンター活用編～ – 有馬経営労務コンサルタント",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "DX導入事例＆手順～IoT・3Dプリンター活用編～",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "農業におけるITツールの活用は、近年、農業で深刻化している高齢化問題や後継者不足への対策となり得ます",
+    "url": "https://biz.stayway.jp/hojyokin/28819/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金は、中小企業・小規模事業者等の労働生産性の向上を目的として、業務効率化やDX等に向けた ITツール（ソフトウェア、サービス等）の導入を支援する補助金です",
+    "url": "https://biz.stayway.jp/hojyokin/28819/",
+    "pass": 3
+   },
+   {
+    "quote": "業務効率化やDX等に向けたITツール（ソフトウェア、サービス等）の導入費用で、具体的な項目は申請類型により異なります",
+    "url": "https://biz.stayway.jp/hojyokin/28819/",
+    "pass": 3
+   },
+   {
+    "quote": "全国：建築GX・DX推進事業（BIM活用型）（仮受付）",
+    "url": "https://biz.stayway.jp/hojyokin/28819/",
+    "pass": 3
+   },
+   {
+    "quote": "全国：建築GX・DX推進事業（LCCO2評価実施型）（仮受付）",
+    "url": "https://biz.stayway.jp/hojyokin/28819/",
+    "pass": 3
+   },
+   {
+    "quote": "一方で、京都府・大分県・沖縄県などの自治体が独自にIT導入やDX推進を目的とした助成金を設けている場合もあります",
+    "url": "https://www.onamae.com/column/hojokin/18/",
+    "pass": 3
+   },
+   {
+    "quote": "最近は、人手不足を解消するために、自動運転のトラクターやドローンといったスマート農業機器を活用する大規模法人も出てきているようですが、それとて投資額はバカになりません",
+    "url": "https://note.com/gin8trwa/n/n1c3a7512dca6",
+    "pass": 3
+   }
+  ],
+  "項目5_選ばれない理由": [
+   {
+    "quote": "○ 女性が経営に参画している割合は52.4％で、全国平均より14.6ポイント高い",
+    "url": "https://hojin.or.jp/information/2024hojinhakusho/",
+    "pass": 3
+   },
+   {
+    "quote": "（※１）（公社）日本農業法人協会のアグリサポート倶楽部会員または賛助会員のうち、ご協賛いただいた企業・団体です",
+    "url": "https://hojin.or.jp/information/2024hojinhakusho/",
+    "pass": 3
+   },
+   {
+    "quote": "【12月18日】「規模拡大」と「多角化」はガバナンス強化への通過点 ～「増収増益」の割合が高いのは、「高ガバナンス経営体」～",
+    "url": "https://hojin.or.jp/information/2024hojinhakusho/",
+    "pass": 3
+   },
+   {
+    "quote": "また、地域別に見ると、北海道においては主業経営体と法人経営体の割合が合計で90%を占める一方で、田・樹園地が多く、中山間地域の割合も高い中国地域、四国地域では副業的経営体の割合がおよそ半分の面積を占めています（図表 特-6）",
+    "url": "https://www.maff.go.jp/j/wpaper/w_maff/r3/r3_h/trend/part1/chap1/c1_1_02.html",
+    "pass": 3
+   },
+   {
+    "quote": "逆に大規模農家は省力化が進み、生産効率が高いので、利益が厚くなることが分かりました",
+    "url": "https://www.recruit-ms.co.jp/issue/interview/0000001290/",
+    "pass": 3
+   },
+   {
+    "quote": "同社の社員は「生産者のこだわりが正当に評価される世界へ」というビジョンに共感した社会貢献欲の高い人が多い",
+    "url": "https://www.recruit-ms.co.jp/issue/interview/0000001290/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせから導入、サポートまでの流れをご紹介します",
+    "url": "https://www.recruit-ms.co.jp/issue/interview/0000001290/",
+    "pass": 3
+   },
+   {
+    "quote": "農業法人への出資を通じて経営をサポートするアグリビジネス投資育成株式会社が、前シリーズ「成長を導く資本政策」に続き、地域に根差しながら成長を続ける農業法人の経営者へのインタビューを紹介します",
+    "url": "https://www.agriweb.jp/column/1386.html",
+    "pass": 3
+   },
+   {
+    "quote": "譲渡オーナーは、高い技術力を活かし循環型農業を確立するため、経営視点の強化が必要と考え、事業成長の知見を持つ同社とのM&Aを決断",
+    "url": "https://yamagatadoor.com/chiikikyousou-project/1413",
+    "pass": 3
+   },
+   {
+    "quote": "カスタマイズに長けたカスタム農業棚ユニットは、都市部の飲食店などにも設置しやすく、費用対効果が高い",
+    "url": "https://idarts.co.jp/3dp/farmshelf-3d-printing-urban-farming/?srsltid=AY6E960ECAaT6SfWWg5a9c5UFaQj7OTQP5Ja9gnbuYAXqxnxdPwm-AOB",
+    "pass": 3
+   },
+   {
+    "quote": "Farmshelfは、屋内農場をシンプルで迅速かつ費用対効果の高いものにするため、高精度なFFF方式3Dプリンタ「",
+    "url": "https://idarts.co.jp/3dp/farmshelf-3d-printing-urban-farming/?srsltid=AY6E960ECAaT6SfWWg5a9c5UFaQj7OTQP5Ja9gnbuYAXqxnxdPwm-AOB",
+    "pass": 3
+   },
+   {
+    "quote": "Ultimaker新しいサポートマテリアルとプリントコアを発表",
+    "url": "https://idarts.co.jp/3dp/farmshelf-3d-printing-urban-farming/?srsltid=AY6E960ECAaT6SfWWg5a9c5UFaQj7OTQP5Ja9gnbuYAXqxnxdPwm-AOB",
+    "pass": 3
+   },
+   {
+    "quote": "2027年まで金属ハードウェアの売上高が2桁成長を続ければ、世界予測における構造用金属セグメントのGMIによる高い見通しが裏付けられる",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "一方、OEMには、ハードウェア仕様だけでなく、生産能力、プロセス管理、認定材料、ライフサイクルサポートを通じて差別化することが求められる",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "システムの取得コストが高いため、中堅メーカーは設備投資を先送りしており、Tier 1のOEMを下回る層の顧客における導入基盤の拡大が制約されている",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "サポート材を必要としないネスティングにより、機能性ナイロン部品、装具、電子機器筐体、自動車部品の少量生産で商業的な有用性を発揮する",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "その成長可能性は、ビーム方式システムの精度よりも高い生産性を重視する鋳造、鋳型中子、焼結可能な金属の用途と密接に結びついている",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "患者ごとにカスタマイズされたインプラント、歯科製品、手術計画用モデル、整形外科用デバイスは、積層造形の設計自由度と高い親和性を持つ",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "アジア太平洋地域は、予測期間中に最も高い成長率を示す地域となる見込みである",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "こうした対話から戦略面、事業運営面、技術面の見解を得ることで、多角的な分析と信頼性の高い市場予測につなげています",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "有料・無料の情報源から関連データを収集し、信頼性の高いデータベースを構築します",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "この専門家によるレビューが品質保証の重要な層となり、データが調査目的と各分野の基準に合致していることを確認します",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入支援事業者とは、ITツールの導入により生産性の向上を目指す中小企業・小規模事業者等と共に事業を実施するパートナーとして、中小企業・小規模事業者等に対するITツールの説明、導入、運用方法の相談等のサポートおよび、補助金の交付申請や実績報告等の事務局に提出する各種申請・手続きのサポートを行う事業者のことです",
+    "url": "https://biz.stayway.jp/hojyokin/28819/",
+    "pass": 3
+   },
+   {
+    "quote": "ITツールの販売・導入支援を行う皆様向けに、補助金クラウドがIT導入補助金の最新情報から申請支援までを一括サポート",
+    "url": "https://biz.stayway.jp/hojyokin/28819/",
+    "pass": 3
+   },
+   {
+    "quote": "2017年 自身で旅行スタートアップ（Stayway）を立ち上げ資金調達をした経験を生かしながら、補助金・ファイナンス・M&Aのサポートを実施",
+    "url": "https://biz.stayway.jp/hojyokin/28819/",
+    "pass": 3
+   },
+   {
+    "quote": "令和6年公募スタート！中小企業の新事業展開をサポートする「新事業展開テイクオフ補助金」とは",
+    "url": "https://biz.stayway.jp/hojyokin/28819/",
+    "pass": 3
+   },
+   {
+    "quote": "の育成により、収益性の高い施",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ハードウェア購入費、導入関連費（ソフトウェアの更新等保守サポート費含む)",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ユナイテッドアドバイザーズ it導入補助金のように、申請書類の作成や事業計画の策定を専門にサポートする民間の支援事業者・認定支援機関を検索する事業者も少なくありません",
+    "url": "https://www.onamae.com/column/hojokin/18/",
+    "pass": 3
+   },
+   {
+    "quote": "農家さんの野菜、果物ネット販売を、基礎からサポート",
+    "url": "https://noulog.com/it-hojyokin",
+    "pass": 3
+   },
+   {
+    "quote": "農ログはIT導入支援事業者として採択されているので、高い確率（他にも細かい要件がある為100％とはいえません）で支給されます",
+    "url": "https://noulog.com/it-hojyokin",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金では、IT導入支援事業者として採択された事業者が、書類の作成のサポートを行います",
+    "url": "https://noulog.com/it-hojyokin",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入支援事業者が申請サポートを行う為、農家さんの手間が少ない",
+    "url": "https://noulog.com/it-hojyokin",
+    "pass": 3
+   },
+   {
+    "quote": "今回の補助金は、支給の申請をIT導入支援事業者（農ログ）がサポートします",
+    "url": "https://noulog.com/it-hojyokin",
+    "pass": 3
+   },
+   {
+    "quote": "ネットショップ作成費＋１年間の保守・管理・サポート費の合計料金の4分の3が支給されます",
+    "url": "https://noulog.com/it-hojyokin",
+    "pass": 3
+   },
+   {
+    "quote": "農ログは本補助金の、IT導入支援事業者として採択されているので、高い確率で補助金の支給が見込めます",
+    "url": "https://noulog.com/it-hojyokin",
+    "pass": 3
+   },
+   {
+    "quote": "がある、個人事業主にとって節税効果の高い私的年金です",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "pass": 3
+   },
+   {
+    "quote": "解約手当金は40ヶ月以上で全額返戻（実質的な貯蓄になる）",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "pass": 3
+   },
+   {
+    "quote": "解約すれば40ヶ月以上で全額返戻されるため、実質的な節税貯蓄としても使われてきました",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "pass": 3
+   },
+   {
+    "quote": "ただし⚠️2024年10月以降、解約後2年間は再加入できないよう制度が変更されており、節税目的で解約を繰り返すスキームは封じられています",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "pass": 3
+   }
+  ],
+  "項目7_払う額": [
+   {
+    "quote": "○ 輸出に取り組む経営体は14.2％であり、平均輸出額は約2,000万円",
+    "url": "https://hojin.or.jp/information/2024hojinhakusho/",
+    "pass": 3
+   },
+   {
+    "quote": "従業員１名あたり平均売上高は1,830万円となり、前年比で107％の水準",
+    "url": "https://hojin.or.jp/information/2024hojinhakusho/",
+    "pass": 3
+   },
+   {
+    "quote": "また、輸出先国別の輸出金額は「100万円以上500万円未満」が最多",
+    "url": "https://hojin.or.jp/information/2024hojinhakusho/",
+    "pass": 3
+   },
+   {
+    "quote": "平均輸出額は約2,000万円",
+    "url": "https://hojin.or.jp/information/2024hojinhakusho/",
+    "pass": 3
+   },
+   {
+    "quote": "販売なし 50万円",
+    "url": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000032101871&ext=pdf",
+    "pass": 3
+   },
+   {
+    "quote": "創業初期に複数の投資家から4000万円の資金を集めたのですが、出資の理由は私がTシャツを毎日着続けているからだというのです",
+    "url": "https://www.recruit-ms.co.jp/issue/interview/0000001290/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンタ用材料専門ショップ『3DFS』では、世界中から選りすぐりの3Dプリンタ用材料をお手頃な価格で販売しています",
+    "url": "https://idarts.co.jp/3dp/farmshelf-3d-printing-urban-farming/?srsltid=AY6E960ECAaT6SfWWg5a9c5UFaQj7OTQP5Ja9gnbuYAXqxnxdPwm-AOB",
+    "pass": 3
+   },
+   {
+    "quote": "1台1〜5万円",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "1台1〜3万円",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "1台2〜5万円",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "など初期費用50万円以下から導入可能",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "センサー1台1万円〜",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "1台3万円〜",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "5万〜50万円",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "20万〜100万円",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "500万円〜",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "無料〜年7万円",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "年50万円〜",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "費用：100〜300万円",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "大判FDM方式（30万〜100万円）",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "5万円〜（樹脂機種）",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "（最大1,250万円）",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "2025年通年の世界の産業用3Dプリンター出荷台数（価格が10万米ドルを超える製品）は3%減少した",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "資本金の額又は出資の総額が５千万円以下の会社又は常時使用する従業員の数が１００人以下の会社及び個人事業主",
+    "url": "https://muraikeiei.com/news/hojokin004",
+    "pass": 3
+   },
+   {
+    "quote": "資本金の額又は出資の総額が５千万円以下の会社又は常時使用する従業員の数が５０人以下の会社及び個人事業主",
+    "url": "https://muraikeiei.com/news/hojokin004",
+    "pass": 3
+   },
+   {
+    "quote": "資本金の額又は出資の総額が５千万円以下の会社又は常時使用する従業員の数が２００人以下の会社及び個人事業主",
+    "url": "https://muraikeiei.com/news/hojokin004",
+    "pass": 3
+   },
+   {
+    "quote": "５万円～１５０万円未満",
+    "url": "https://muraikeiei.com/news/hojokin004",
+    "pass": 3
+   },
+   {
+    "quote": "１５０万円～４５０万円以下",
+    "url": "https://muraikeiei.com/news/hojokin004",
+    "pass": 3
+   },
+   {
+    "quote": "(テ) １５０万円以上の補助金を申請しようとする者（（ト）に掲げる適用外の者は除く",
+    "url": "https://muraikeiei.com/news/hojokin004",
+    "pass": 3
+   },
+   {
+    "quote": "配分上限額:個人1,000万円、 法人1,500万円",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "配分上限額:１経営体当たり 300万円",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（必要な要件を満たす場合は600万円）",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "配分上限額:１経営体当たり 4,000万円",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・産地基幹施設を整備する場合にあっては、原則として、総事業費が５千万円以上であること",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・原則として、総事業費が５千万円以上であること",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "最大2,000万円の補助上限を上乗せ(新型コロナ回復加速化特例を除く)",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "(単価50万円(税抜き)以",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "※補助金額1,500万円まで",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "万円を超える部分は1/3",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "5人以下 750万円（1,000万円）",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "6～20人 1,500万円（2,000万円）",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "21～50人 3,000万円（4,000万円）",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "51～99人 5,000万円（6,500万円）",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "100人以上 8,000万円（1億円）",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "農家さんは通常の4分の１の料金でネットショップの導入・運用が可能となります",
+    "url": "https://noulog.com/it-hojyokin",
+    "pass": 3
+   },
+   {
+    "quote": "ネットショップ作成費＋１年間の保守・管理・サポート費の合計料金の4分の3が支給されます",
+    "url": "https://noulog.com/it-hojyokin",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金では、農ログのネットショップ作成サービスの料金のうち、4分の3の金額が補助金として国から支給されます",
+    "url": "https://noulog.com/it-hojyokin",
+    "pass": 3
+   },
+   {
+    "quote": "上に、年間250万円(月給20万円ほど)の農業所得を得るために必要な農業経営の指標の一覧があります",
+    "url": "https://note.com/gin8trwa/n/n1c3a7512dca6",
+    "pass": 3
+   },
+   {
+    "quote": "10a＝1000㎡＝1反＝約300坪として、イチゴ15a、トマト20a、ネギ70aに対して、水田(稲作)は1500a＝15ヘクタールと、他の野菜と比較しても年間250万円の農業所得を得るための経営面積の広さが突出して大きく、その規模は東京ドーム3個分の広さにも及びます",
+    "url": "https://note.com/gin8trwa/n/n1c3a7512dca6",
+    "pass": 3
+   },
+   {
+    "quote": "10a、20a程度の畑を管理するのであれば、ホームセンターで20万円前後で買える小型管理機と、30万円くらいで買える中古の小型トラック、あとは草刈機さえあれば何とかいけるかとは思いますが、流石に1500a＝15ヘクタール分もの広さになってくると、大型トラクターの力を借りなければ無理ですし、繁忙期の人手もそれなりに必要になってきます",
+    "url": "https://note.com/gin8trwa/n/n1c3a7512dca6",
+    "pass": 3
+   },
+   {
+    "quote": "稲作の場合、トラクター、田植え機、コンバイン、乾燥機などの農業機械を全部新品で揃えると、数千万円規模、家1軒建てるくらいの費用が掛かりますし、儲けを出すために規模を更に広げようとすると、それなりの人手＝人件費が必要となっていきます",
+    "url": "https://note.com/gin8trwa/n/n1c3a7512dca6",
+    "pass": 3
+   },
+   {
+    "quote": "農業機械も数百万、数千万円単位にもなると、JAからローンを組んで購入する農家が大多数です",
+    "url": "https://note.com/gin8trwa/n/n1c3a7512dca6",
+    "pass": 3
+   },
+   {
+    "quote": "確かに「初期投資を多くして」「手広く土地を管理して」「秀品を多く栽培できて」「高値で売って」「多く収益を得られれば」、上手く経営できれば農家でも年収1000万円超えは可能でしょう",
+    "url": "https://note.com/gin8trwa/n/n1c3a7512dca6",
+    "pass": 3
+   },
+   {
+    "quote": "65万円の特別控除",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "pass": 3
+   },
+   {
+    "quote": "65万円控除",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "pass": 3
+   },
+   {
+    "quote": "55万円控除",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "pass": 3
+   },
+   {
+    "quote": "10万円控除",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "pass": 3
+   },
+   {
+    "quote": "白色申告の場合は配偶者86万円・その他50万円が上限ですが、青色申告なら適正な金額であれば上限なしで経費計上できるため、大幅な節税が可能です",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "pass": 3
+   },
+   {
+    "quote": "掛金：月額1,000円〜70,000円",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "pass": 3
+   },
+   {
+    "quote": "年間最大84万円の所得控除",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "pass": 3
+   }
+  ],
+  "項目9_決め方": [
+   {
+    "quote": "【プレスリリース】農地集積・集約化に向けたアンケート結果を公表しました",
+    "url": "https://hojin.or.jp/information/2024hojinhakusho/",
+    "pass": 3
+   },
+   {
+    "quote": "【インタビュー】ビビッドガーデン 代表取締役社長 秋元里奈氏｜次世代リーダー育成・選抜｜リクルートマネジメントソリューションズ",
+    "url": "https://www.recruit-ms.co.jp/issue/interview/0000001290/",
+    "pass": 3
+   },
+   {
+    "quote": "ビビッドガーデン 代表取締役社長 秋元里奈氏",
+    "url": "https://www.recruit-ms.co.jp/issue/interview/0000001290/",
+    "pass": 3
+   },
+   {
+    "quote": "翌年産直ECサイト「食べチョク」をリリース",
+    "url": "https://www.recruit-ms.co.jp/issue/interview/0000001290/",
+    "pass": 3
+   },
+   {
+    "quote": "村上畜産は平成23年（2011年）、村上氏が70歳になったことを機に事業承継を実施し、黒濱武仁氏（獣医師）が代表取締役社長に就任しました",
+    "url": "https://www.agriweb.jp/column/1386.html",
+    "pass": 3
+   },
+   {
+    "quote": "入社後半年で取締役になり、会長が70歳になったタイミングで社長交代し代表取締役に就任しました",
+    "url": "https://www.agriweb.jp/column/1386.html",
+    "pass": 3
+   },
+   {
+    "quote": "資本金の額又は出資の総額が３億円以下の会社又は常時使用する従業員の数が３００人以下の会社及び個人事業主",
+    "url": "https://muraikeiei.com/news/hojokin004",
+    "pass": 3
+   },
+   {
+    "quote": "資本金の額又は出資の総額が１億円以下の会社又は常時使用する従業員の数が１００人以下の会社及び個人事業主",
+    "url": "https://muraikeiei.com/news/hojokin004",
+    "pass": 3
+   },
+   {
+    "quote": "資本金の額又は出資の総額が５千万円以下の会社又は常時使用する従業員の数が１００人以下の会社及び個人事業主",
+    "url": "https://muraikeiei.com/news/hojokin004",
+    "pass": 3
+   },
+   {
+    "quote": "資本金の額又は出資の総額が５千万円以下の会社又は常時使用する従業員の数が５０人以下の会社及び個人事業主",
+    "url": "https://muraikeiei.com/news/hojokin004",
+    "pass": 3
+   },
+   {
+    "quote": "資本金の額又は出資の総額が３億円以下の会社又は常時使用する従業員の数が９００人以下の会社及び個人事業主",
+    "url": "https://muraikeiei.com/news/hojokin004",
+    "pass": 3
+   },
+   {
+    "quote": "資本金の額又は出資の総額が５千万円以下の会社又は常時使用する従業員の数が２００人以下の会社及び個人事業主",
+    "url": "https://muraikeiei.com/news/hojokin004",
+    "pass": 3
+   },
+   {
+    "quote": "常時使用する従業員の数が５人以下の会社及び個人事業主",
+    "url": "https://muraikeiei.com/news/hojokin004",
+    "pass": 3
+   },
+   {
+    "quote": "常時使用する従業員の数が２０人以下の会社及び個人事業主",
+    "url": "https://muraikeiei.com/news/hojokin004",
+    "pass": 3
+   },
+   {
+    "quote": "農業でIT導入補助金を活用！対象経費・採択事例を紹介 | 補助金クラウドMag",
+    "url": "https://biz.stayway.jp/hojyokin/28819/",
+    "pass": 3
+   },
+   {
+    "quote": "農業でIT導入補助金を活用！対象経費・採択事例を紹介",
+    "url": "https://biz.stayway.jp/hojyokin/28819/",
+    "pass": 3
+   },
+   {
+    "quote": "そこでこの記事では、農業におけるITツールの活用につかえる「IT導入補助金」について、制度の概要や申請時の注意点、採択事例について解説します",
+    "url": "https://biz.stayway.jp/hojyokin/28819/",
+    "pass": 3
+   },
+   {
+    "quote": "農業で「IT導入補助金」に申請する際の注意点",
+    "url": "https://biz.stayway.jp/hojyokin/28819/",
+    "pass": 3
+   },
+   {
+    "quote": "【Stayway】IT導入補助金 無料相談窓口について",
+    "url": "https://biz.stayway.jp/hojyokin/28819/",
+    "pass": 3
+   },
+   {
+    "quote": "中小企業庁 サービス等生産性向上IT導入支援事業『IT導入補助金2025』の概要",
+    "url": "https://biz.stayway.jp/hojyokin/28819/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金は、中小企業・小規模事業者等の労働生産性の向上を目的として、業務効率化やDX等に向けた ITツール（ソフトウェア、サービス等）の導入を支援する補助金です",
+    "url": "https://biz.stayway.jp/hojyokin/28819/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金の制度詳細については、こちらの記事をご参照ください",
+    "url": "https://biz.stayway.jp/hojyokin/28819/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）とは？令和8年の変更点や制度概要を解説",
+    "url": "https://biz.stayway.jp/hojyokin/28819/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）は、中小企業・小規模事業者等によるデジタル化や業務効率化の取り組みを支援する補...",
+    "url": "https://biz.stayway.jp/hojyokin/28819/",
+    "pass": 3
+   },
+   {
+    "quote": "補助対象者は、中小企業・小規模事業者等の定義に沿う会社または個人事業主で、農業の場合も補助対象となります",
+    "url": "https://biz.stayway.jp/hojyokin/28819/",
+    "pass": 3
+   },
+   {
+    "quote": "過去行われたIT導入補助金において申請を受け付けた農業関連の主な組織形態の例として、以下の組織が挙げられます",
+    "url": "https://biz.stayway.jp/hojyokin/28819/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金の補助対象経費は、",
+    "url": "https://biz.stayway.jp/hojyokin/28819/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金2025 IT導入支援事業者・ITツール検索（コンソーシアム含む）",
+    "url": "https://biz.stayway.jp/hojyokin/28819/",
+    "pass": 3
+   },
+   {
+    "quote": "農業を営む事業者も、要件を満たせばIT導入補助金に申請できますが、申請時に注意すべき点があります",
+    "url": "https://biz.stayway.jp/hojyokin/28819/",
+    "pass": 3
+   },
+   {
+    "quote": "① コスト削減に向けた高性能な農業機械のリース導入・取得",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "機械等の導入及びリース導入、効果増進・検証事業 等",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金の詳細については以下をご覧ください",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金 中小企業のQ&A|対象・業種・経理を一括解説 | WEB学園 byお名前.com",
+    "url": "https://www.onamae.com/column/hojokin/18/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金 中小企業のQ&A|対象・業種・経理を一括解説",
+    "url": "https://www.onamae.com/column/hojokin/18/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金は、2026年度(令和8年度)から「デジタル化・AI導入補助金」へ名称が変わりましたが、制度の骨格は継続しています",
+    "url": "https://www.onamae.com/column/hojokin/18/",
+    "pass": 3
+   },
+   {
+    "quote": "本記事では、it導入補助金 中小企業を代表KWに、対象事業者の判定基準・業種別の扱い・AIツールやサブスク契約の対象範囲・地域制度との違い・経理処理・申請実務まで、検索されることの多い30の疑問を一次情報に基づき整理しました",
+    "url": "https://www.onamae.com/column/hojokin/18/",
+    "pass": 3
+   },
+   {
+    "quote": "別記事「IT導入補助金(デジタル化・AI導入補助金)とは」",
+    "url": "https://www.onamae.com/column/hojokin/18/",
+    "pass": 3
+   },
+   {
+    "quote": "— 「IT導入補助金」は「デジタル化・AI導入補助金2026」に名称変更(骨格は継続)",
+    "url": "https://www.onamae.com/column/hojokin/18/",
+    "pass": 3
+   },
+   {
+    "quote": "どんな会社ならIT導入補助金を使えるのか?",
+    "url": "https://www.onamae.com/column/hojokin/18/",
+    "pass": 3
+   },
+   {
+    "quote": "AIツールやサブスク・リース契約でも補助対象になるのか?",
+    "url": "https://www.onamae.com/column/hojokin/18/",
+    "pass": 3
+   },
+   {
+    "quote": "よくある質問(IT導入補助金 個別疑問FAQ)",
+    "url": "https://www.onamae.com/column/hojokin/18/",
+    "pass": 3
+   },
+   {
+    "quote": "「デジタル化・AI導入補助金(旧:IT導入補助金)」",
+    "url": "https://www.onamae.com/column/hojokin/18/",
+    "pass": 3
+   },
+   {
+    "quote": "it導入補助金 デジタル化・ai導入補助金という検索が増えているのは、この名称変更の影響です",
+    "url": "https://www.onamae.com/column/hojokin/18/",
+    "pass": 3
+   },
+   {
+    "quote": "対象や大まかな枠組みは従来のIT導入補助金を引き継いでおり、",
+    "url": "https://www.onamae.com/column/hojokin/18/",
+    "pass": 3
+   },
+   {
+    "quote": "it導入補助金 毎年 使えるかという疑問については、制度自体は毎年度(公募回ごと)実施されています",
+    "url": "https://www.onamae.com/column/hojokin/18/",
+    "pass": 3
+   },
+   {
+    "quote": "it導入補助金 要綱(公募要領)は公募回ごとに更新されるため、申請前に必ず最新版を確認してください",
+    "url": "https://www.onamae.com/column/hojokin/18/",
+    "pass": 3
+   },
+   {
+    "quote": "予算規模(it導入補助金 予算)は年度の補正予算・本予算の状況によって変動します",
+    "url": "https://www.onamae.com/column/hojokin/18/",
+    "pass": 3
+   },
+   {
+    "quote": "令和２年度、IT導入補助金の受付が始まっています！",
+    "url": "https://noulog.com/it-hojyokin",
+    "pass": 3
+   },
+   {
+    "quote": "経済産業省が実施するIT導入補助金の、IT導入支援事業者に採択されました",
+    "url": "https://noulog.com/it-hojyokin",
+    "pass": 3
+   },
+   {
+    "quote": "4分の3の金額がIT導入補助金として国から支給されます",
+    "url": "https://noulog.com/it-hojyokin",
+    "pass": 3
+   },
+   {
+    "quote": "個人事業主も対象となるので、",
+    "url": "https://noulog.com/it-hojyokin",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金では、IT導入支援事業者として採択された事業者が、書類の作成のサポートを行います",
+    "url": "https://noulog.com/it-hojyokin",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金では、農ログのネットショップ作成サービスの料金のうち、4分の3の金額が補助金として国から支給されます",
+    "url": "https://noulog.com/it-hojyokin",
+    "pass": 3
+   },
+   {
+    "quote": "個人事業主の「退職金制度」と呼ばれる節税手段です",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "pass": 3
+   },
+   {
+    "quote": "になる、個人事業主にとって最強クラスの節税手段のひとつです",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "pass": 3
+   },
+   {
+    "quote": "がある、個人事業主にとって節税効果の高い私的年金です",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "pass": 3
+   },
+   {
+    "quote": "廃業・引退したときに掛金に応じた共済金を受け取れる、個人事業主版の退職金制度です",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "pass": 3
+   }
+  ],
+  "項目8_導入後の変化": [
+   {
+    "quote": "「アグリ三新」では、更なる効率化に向けてスマート農機の実証実験が行われるとともに、酒造米や加工用キャベツ等の高収益作物の作付け等により、同法人で働く農業者の所得の向上にもつながっています",
+    "url": "https://www.maff.go.jp/j/wpaper/w_maff/r3/r3_h/trend/part1/chap1/c1_1_02.html",
+    "pass": 3
+   },
+   {
+    "quote": "改正農地法は、農地の利用や所有に関する規制を緩和し、農業の効率化を図ることを目的としています",
+    "url": "https://www.yamada-cg.co.jp/learning/agriculture_ma/",
+    "pass": 3
+   },
+   {
+    "quote": "3-2. 農地の集積・集約による効率化を進める",
+    "url": "https://www.afj.or.jp/column/agriculture-challenges/",
+    "pass": 3
+   },
+   {
+    "quote": "」は、3Dプリント技術を活用することで、野菜工場の設置運営に掛かるコストを大幅に削減することに成功している",
+    "url": "https://idarts.co.jp/3dp/farmshelf-3d-printing-urban-farming/?srsltid=AY6E960ECAaT6SfWWg5a9c5UFaQj7OTQP5Ja9gnbuYAXqxnxdPwm-AOB",
+    "pass": 3
+   },
+   {
+    "quote": "また、農家や市場からの運搬が不要となるため、物流コストを排除し、飲食店側の品質向上とコスト削減に大きく貢献する",
+    "url": "https://idarts.co.jp/3dp/farmshelf-3d-printing-urban-farming/?srsltid=AY6E960ECAaT6SfWWg5a9c5UFaQj7OTQP5Ja9gnbuYAXqxnxdPwm-AOB",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンタを利用することで、様々な室内空間に合わせたカスタマイズはもちろん、必要な部品類を外部委託することなく製造できるため、トータルコストの大幅な削減を実現している",
+    "url": "https://idarts.co.jp/3dp/farmshelf-3d-printing-urban-farming/?srsltid=AY6E960ECAaT6SfWWg5a9c5UFaQj7OTQP5Ja9gnbuYAXqxnxdPwm-AOB",
+    "pass": 3
+   },
+   {
+    "quote": "DX導入事例＆手順～IoT・3Dプリンター活用編～ – 有馬経営労務コンサルタント",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "DX導入事例＆手順～IoT・3Dプリンター活用編～",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "人件費40%削減",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "模型費用90%削減",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "航空宇宙分野では、高付加価値のチタン合金やニッケル合金製アセンブリを一体化することで、締結部品や検査工程、リードタイムを削減できる",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "後処理の削減と高解像度の安定した出力が、幅広い造形サイズへの対応よりも重視される用途が、対象市場を下支えしている",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "工具、摩耗部品、油圧部品では、組み立て工程の削減や流動性能の向上につながる形状が強みとなる",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasysは2026年9月9日にF870 FDMシステムを発売し、Toyota Production EngineeringとRivian Automotiveが初期導入企業として挙げられた",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "この開発は、自動車生産支援における大型FDMの商用導入事例となる",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金は、中小企業・小規模事業者等の労働生産性の向上を目的として、業務効率化やDX等に向けた ITツール（ソフトウェア、サービス等）の導入を支援する補助金です",
+    "url": "https://biz.stayway.jp/hojyokin/28819/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）は、中小企業・小規模事業者等によるデジタル化や業務効率化の取り組みを支援する補...",
+    "url": "https://biz.stayway.jp/hojyokin/28819/",
+    "pass": 3
+   },
+   {
+    "quote": "業務効率化やDX等に向けたITツール（ソフトウェア、サービス等）の導入費用で、具体的な項目は申請類型により異なります",
+    "url": "https://biz.stayway.jp/hojyokin/28819/",
+    "pass": 3
+   },
+   {
+    "quote": "遠隔から水門の開け閉めが可能となり、現地を往復する時間が削減された",
+    "url": "https://biz.stayway.jp/hojyokin/28819/",
+    "pass": 3
+   },
+   {
+    "quote": "煩雑な手続きを効率化し、導入提案の幅を広げることで営業活動を強力に後押しします",
+    "url": "https://biz.stayway.jp/hojyokin/28819/",
+    "pass": 3
+   },
+   {
+    "quote": "① コスト削減に向けた高性能な農業機械のリース導入・取得",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・成果目標（生産コストの10％以上の削減、販売額の10％以上の増加、労働生産性の10％以上の向上等）の基準",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "※需要者とのつながりの核となる事業者と農業者・産地が協働する中で、それぞれの能力を発揮して安定供給や生産の安定化・効率化等に取り組む先駆的な生",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "生産安定・効率化機能、供給調整機能、実需者ニーズ対応機能の具備・強化に必要な取組",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "②供給調整機能①生産安定・効率化機能 ③実需者ニーズ対応機能",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "の実践・指導、物流の効率化等",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "業務効率化やＤＸ等に向けたITツールの導入を支援します",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "補助金は返済不要のため、うまく活用すれば設備投資コストを大幅に削減できます",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "pass": 3
+   },
+   {
+    "quote": "まずは、削減できる経費や制度活用を行い、健全な農業経営を維持できるように取り組んでいく一助となれれば幸いです",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "pass": 3
+   }
+  ],
+  "項目4_比較相手": [
+   {
+    "quote": "・再生可能エネルギー（太陽光、ソーラーシェアリング、バイオマス、風力、小水力、温泉熱）",
+    "url": "https://hojin.base.shop/",
+    "pass": 3
+   },
+   {
+    "quote": "・営農型太陽光発電（ソーラーシェアリング）",
+    "url": "https://hojin.base.shop/",
+    "pass": 3
+   },
+   {
+    "quote": "15．ソーラーシェアリングについて",
+    "url": "https://hojin.base.shop/",
+    "pass": 3
+   },
+   {
+    "quote": "連産業と建設業が一定のシェアを占めていたが、近年は参入業種も多様化するととも",
+    "url": "https://www.daiwa-grp.jp/dfa/report/dir_dfa_report_1.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "産業用3Dプリンター市場 サイズとシェア 2026-2035",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "を超える市場シェアを獲得し、首位に立った",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "FDM/FFFの市場規模は、2025年の市場シェア16.30%を経て、2035年までに26.4億米ドルに達すると予測される",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "SLA/DLPの2025年の市場規模は5億6,000万米ドルで、2035年まで市場シェア11.00%を維持すると予測される",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "DEDの市場規模は2035年までに6億1,000万米ドルに達すると予測され、2025年の市場シェアは2.83%であった",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "ポリマー／プラスチックシステムは、2025年に40.65%のシェアを占め、2035年には58.8億米ドルに達すると予測される",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "セラミックは2025年に市場シェアの2.17%を占め、2026〜2035年には年平均成長率（CAGR）15.2%で拡大すると予測される",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "航空宇宙・防衛分野は2025年に10.6億米ドルを生み出し、2035年には22.00%のシェアを占めると予測される",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "自動車分野は2025年に21.00%のシェアを占め、2035年には40.5億米ドルに達すると予測される",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "産業機械市場は2035年までに32億4,000万米ドルに達すると予測され、2025年には15.00%のシェアを占めた",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "消費財・電子機器分野は2025年に4億1,000万米ドルを生み出し、2035年までに8.98%のシェアを占めると予測される",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "直接販売は2025年に31億3,000万米ドルを生み出し、2035年までに65.02%のシェアを占めると予測される",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "北米は2025年に34.00%のシェアを占め、2035年までに市場規模は60.8億米ドルに達すると予測される",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "ドイツの市場規模は2035年までに14.2億米ドルに達すると予測され、2025年には7.54%のシェアを占めた",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "フランスの市場規模は2035年までに8.2億米ドルに達すると予測され、2025年には4.35%のシェアを占めた",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "※1 「国内シェア」は、ICANN(インターネットのドメイン名などの資源を管理する非営利団体)の公表数値をもとに集計",
+    "url": "https://www.onamae.com/column/hojokin/18/",
+    "pass": 3
+   },
+   {
+    "quote": "レジストラ「GMO Internet, Inc. d/b/a Onamae.com」のシェア値を集計",
+    "url": "https://www.onamae.com/column/hojokin/18/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "2024年版 農業 法人白書の公表について — 2024年版 農業 法人白書の公表について 日本農業法人協会 https://hojin.or.jp > information",
+    "url": "https://hojin.or.jp/information/2024hojinhakusho/",
+    "pass": 3
+   },
+   {
+    "quote": "（2） 農業経営 体 - 農林水産省 — （2） 農業経営 体 - 農林水産省 農林水産省 https://www.maff.go.jp > w_maff > trend > part1 > chap1",
+    "url": "https://www.maff.go.jp/j/wpaper/w_maff/r3/r3_h/trend/part1/chap1/c1_1_02.html",
+    "pass": 3
+   },
+   {
+    "quote": "【連載】「山形の中小企業のM&A」vol.3 [ 農業経営 者が抱える ... — 【連載】「山形の中小企業のM&A」vol.3 [ 農業経営 者が抱える ... やまがたドア https://yamagatadoor.com > chiikikyousou-project",
+    "url": "https://yamagatadoor.com/chiikikyousou-project/1413",
+    "pass": 3
+   },
+   {
+    "quote": "小規模 農家向け7つの 農業 技術｜2025年の生産性向上とコスト ... — 小規模 農家向け7つの 農業 技術｜2025年の生産性向上とコスト ... 先端農業マガジン https://smartagri.jp > ...",
+    "url": "https://smartagri.jp/p/11559/",
+    "pass": 3
+   }
+  ],
+  "項目6_聞いてくること": [
+   {
+    "quote": "お問い合わせから導入、サポートまでの流れをご紹介します",
+    "url": "https://www.recruit-ms.co.jp/issue/interview/0000001290/",
+    "pass": 3
+   },
+   {
+    "quote": "この記事へのご意見・ご感想などは、村井経営コンサルティングのホームページ「お問い合わせ」から、お気軽にお寄せください",
+    "url": "https://muraikeiei.com/news/hojokin004",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ先 ・最寄りの都道府県・農林水産省担当課:農産局総務課生産推進室（TEL:03-3502-5945）",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ先 ・最寄りの地方農政局・農林水産省担当課:農産局総務課生産推進室（TEL:03-3502-5945）",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ先 農林水産省担当課:畜産局食肉鶏卵課鶏卵食鳥班 （TEL:03-3502-5991）",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ先 ・農林水産省担当課:経営局経営政策課 （TEL:03-6744-2143）",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ先 ・最寄りの地方農政局・農政事務所・県拠点・農林水産省担当課:経営局経営政策課経営税制グループ （TEL:03-6744-0576）",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "よくある質問(IT導入補助金 個別疑問FAQ)",
+    "url": "https://www.onamae.com/column/hojokin/18/",
+    "pass": 3
+   }
+  ],
+  "項目A_買っている道具": [
+   {
+    "quote": "高性能3Dプリンターを販売する3Dプリンター専門ショップ『3DPS id.arts』",
+    "url": "https://idarts.co.jp/3dp/farmshelf-3d-printing-urban-farming/?srsltid=AY6E960ECAaT6SfWWg5a9c5UFaQj7OTQP5Ja9gnbuYAXqxnxdPwm-AOB",
+    "pass": 3
+   },
+   {
+    "quote": "DX導入事例＆手順～IoT・3Dプリンター活用編～ – 有馬経営労務コンサルタント",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "DX導入事例＆手順～IoT・3Dプリンター活用編～",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "社内で3Dプリンター",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "口腔スキャン→3Dプリンターで",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターで建築模型",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター導入の具体的な手順",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターとは",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "STEP 2｜3Dプリンターの種類と費用を把握する",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "金属3Dプリンター",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "「3Dプリンター 造形サービス」で検索すると1個数千円から試作できる",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "STEP 3｜3D設計ソフト（CAD）を準備する",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの前に",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "STEP 2｜歯科専用3Dプリンターを選ぶ",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "STEP 3｜技工士または担当スタッフにCADを習得させる",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターで作った補綴物は素材によって保険適用可否が異なるため、事前に確認が必要",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "産業用3Dプリンター市場規模と業界動向予測（2035年）",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "産業用3Dプリンター市場 サイズとシェア 2026-2035",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "世界の産業用3Dプリンター市場規模",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "世界の産業用3Dプリンター市場は、2025年に46.0億米ドルと評価され、2026年には54.7億米ドルに達すると予測されている",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "産業用3Dプリンター市場の主なポイント",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "産業用3Dプリンター市場は、エンジニアリング支援から、サプライチェーンのレジリエンス、部品の統合、軽量化によって明確な経済的メリットが生まれる、認定済みの生産用途へと移行している",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "装置メーカーや販売パートナーとの協議によると、2025年の産業用3Dプリンターの世界出荷台数は約35,000台に達した",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "世界の産業用3Dプリンター市場の動向、成長要因、GMI予測の見通し",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "2025年通年の世界の産業用3Dプリンター出荷台数（価格が10万米ドルを超える製品）は3%減少した",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "世界の産業用3Dプリンター市場のセグメント別分析",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "産業用3Dプリンター市場では、部品の完全性、形状の複雑さ、材料性能が高コストな製造プロセスを正当化するチタン、アルミニウム、ニッケル合金の用途で、この技術が活用されている",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "FDM/FFFの市場規模は、2025年の市場シェア16.30%を経て、2035年までに26.4億米ドルに達すると予測される",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "世界の産業用3Dプリンター市場：地域別分析",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "北米の産業用3Dプリンター市場分析",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "同地域の産業用3Dプリンター市場は、防衛調達、航空宇宙分野での認証取得活動、自動車用治工具の需要、成熟した医療機器製造基盤の恩恵を受けている",
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "pass": 3
+   },
+   {
+    "quote": "対象となるITツール(電子カルテ・予約システム・レセプト関連ソフト等)が",
+    "url": "https://www.onamae.com/column/hojokin/18/",
+    "pass": 3
+   },
+   {
+    "quote": "電子カルテ・予約システム等がITツールカタログに登録されているか",
+    "url": "https://www.onamae.com/column/hojokin/18/",
+    "pass": 3
+   },
+   {
+    "quote": "ハードウェア(PC・POSレジ等)をリース契約で導入する場合、補助対象になるかは申請枠や公募回の要件で扱いが異なります",
+    "url": "https://www.onamae.com/column/hojokin/18/",
+    "pass": 3
+   },
+   {
+    "quote": "it導入補助金 freeeのように会計ソフト個別の対応状況を調べる人も多く、freeeを含む主要な会計クラウドサービスの多くはITツールカタログに登録されています(登録の有無・対象類型は導入時点で必ず確認してください)",
+    "url": "https://www.onamae.com/column/hojokin/18/",
+    "pass": 3
+   },
+   {
+    "quote": "it導入補助金 freeeなどクラウド会計ソフトを使う場合も、取引を「対象外」区分で登録する必要があり、初期設定のままだと課税取引として処理されてしまうことがあるため注意してください",
+    "url": "https://www.onamae.com/column/hojokin/18/",
+    "pass": 3
+   },
+   {
+    "quote": "it導入補助金 インボイスは、インボイス制度に対応する会計ソフト・受発注ソフト等の導入を後押しする申請枠(インボイス枠)を指します",
+    "url": "https://www.onamae.com/column/hojokin/18/",
+    "pass": 3
+   },
+   {
+    "quote": "last few decades are summarized by",
+    "url": "https://www.ers.usda.gov/sites/default/files/_laserfiche/publications/43673/33259_eib101.pdf?v=95037",
+    "pass": 3
+   },
+   {
+    "quote": "農業用会計ソフト（ソリマチ農業簿記、マネーフォワード等）を使えば、複式簿記も難しくありません",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "小規模農業 のススメ。｜gin-chang - note 小規模農業 のススメ。｜gin-chang - note note https://note.com > ビジネス > キャリア・働き方",
+    "url": "https://note.com/gin8trwa/n/n1c3a7512dca6",
+    "pass": 3
+   },
+   {
+    "quote": "農家が知っておくべき節税対策まとめ  【2026年版】補助金 ... 農家が知っておくべき節税対策まとめ  【2026年版】補助金 ... note https://note.com > 投資・マネー > 税金・節税",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "pass": 3
+   },
+   {
+    "quote": "大 規模 農家と兼業農家の両方を知る方からのご意見 - note 大 規模 農家と兼業農家の両方を知る方からのご意見 - note note https://note.com > 社会問題・時事 > 社会課題",
+    "url": "https://note.com/shinshinohara/n/n24bfda63fdf0",
+    "pass": 3
+   },
+   {
+    "quote": "小規模農業 は尊い。でも、その“尊さ”を農家の生業に ... - note 小規模農業 は尊い。でも、その“尊さ”を農家の生業に ... - note note https://note.com > 人物・社会 > 経営者・実業家",
+    "url": "https://note.com/holy_otter3114/n/ndc01a30ea3e8",
+    "pass": 3
+   },
+   {
+    "quote": "農家社長の泥んこ母日記【有機農業×経営×子育て】｜note 農家社長の泥んこ母日記【有機農業×経営×子育て】1か月前 農家社長の泥んこ母日記【有機農業×経営×子育て】3週間前 農家社長の泥んこ母日記【有機農業×経営×子育て】4週間前 農家社長の泥んこ母日記【有機農業×経営×子育て】4週間前",
+    "url": "https://note.com/soilnote",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "4月から通っている農業学校の職業訓練の修了日まであと1ヶ月半となってしまいました。",
+    "url": "https://note.com/gin8trwa/n/n1c3a7512dca6",
+    "pass": 3
+   },
+   {
+    "quote": "訓練生同士でもやはりこの時期になってくると卒業後の進路についてある程度固めている人もチラホラと出てきています。そのうちの2人は稲作を希望しているとの事で、米農家は特に大変だよなぁ、俺だったら米農家だけは絶対にやりたくないなぁ、でもこれからの日本にとって最も保護していかなければいけない作物の産業だから頑張って欲しいよな、と、口には出さずに心の中で思いながら、彼らの話に耳を傾けていました。",
+    "url": "https://note.com/gin8trwa/n/n1c3a7512dca6",
+    "pass": 3
+   },
+   {
+    "quote": "農業は儲からない、というのはニュースや新聞でも定型句のように出てきますが、その中でも米農家は更に儲けが少ないという話はよく聞きます。",
+    "url": "https://note.com/gin8trwa/n/n1c3a7512dca6",
+    "pass": 3
+   },
+   {
+    "quote": "上に、年間250万円(月給20万円ほど)の農業所得を得るために必要な農業経営の指標の一覧があります。",
+    "url": "https://note.com/gin8trwa/n/n1c3a7512dca6",
+    "pass": 3
+   },
+   {
+    "quote": "10a＝1000㎡＝1反＝約300坪として、イチゴ15a、トマト20a、ネギ70aに対して、水田(稲作)は1500a＝15ヘクタールと、他の野菜と比較しても年間250万円の農業所得を得るための経営面積の広さが突出して大きく、その規模は東京ドーム3個分の広さにも及びます。",
+    "url": "https://note.com/gin8trwa/n/n1c3a7512dca6",
+    "pass": 3
+   },
+   {
+    "quote": "10a、20a程度の畑を管理するのであれば、ホームセンターで20万円前後で買える小型管理機と、30万円くらいで買える中古の小型トラック、あとは草刈機さえあれば何とかいけるかとは思いますが、流石に1500a＝15ヘクタール分もの広さになってくると、大型トラクターの力を借りなければ無理ですし、繁忙期の人手もそれなりに必要になってきます。",
+    "url": "https://note.com/gin8trwa/n/n1c3a7512dca6",
+    "pass": 3
+   },
+   {
+    "quote": "稲作の場合、トラクター、田植え機、コンバイン、乾燥機などの農業機械を全部新品で揃えると、数千万円規模、家1軒建てるくらいの費用が掛かりますし、儲けを出すために規模を更に広げようとすると、それなりの人手＝人件費が必要となっていきます。",
+    "url": "https://note.com/gin8trwa/n/n1c3a7512dca6",
+    "pass": 3
+   },
+   {
+    "quote": "最近は、人手不足を解消するために、自動運転のトラクターやドローンといったスマート農業機器を活用する大規模法人も出てきているようですが、それとて投資額はバカになりません。",
+    "url": "https://note.com/gin8trwa/n/n1c3a7512dca6",
+    "pass": 3
+   },
+   {
+    "quote": "農家が知っておくべき節税対策まとめ💸【2026年版】補助金から所得控除まで徹底解説｜マシュー | Takeo Fujii | デザイナーからUターンしたさつまいも農家",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "pass": 3
+   },
+   {
+    "quote": "農家が知っておくべき節税対策まとめ💸【2026年版】補助金から所得控除まで徹底解説",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "pass": 3
+   },
+   {
+    "quote": "マシュー | Takeo Fujii | デザイナーからUターンしたさつまいも農家",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "pass": 3
+   },
+   {
+    "quote": "農業経営において、「補助金の活用」と「節税」は経営を左右する重要なテーマです。",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "pass": 3
+   },
+   {
+    "quote": "しかし税制や補助金制度は複雑で、「自分に使えるものがわからない」という声をよく聞きます。",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、Claude Coworkとともに",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "pass": 3
+   },
+   {
+    "quote": "※中規模農家は農産物売上1000万以上を対象としています",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "pass": 3
+   },
+   {
+    "quote": "農業をしているなら、白色申告のままは損です。青色申告に切り替えるだけで、最大",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "pass": 3
+   },
+   {
+    "quote": "大規模農家と兼業農家の両方を知る方からのご意見｜shinshinohara",
+    "url": "https://note.com/shinshinohara/n/n24bfda63fdf0",
+    "pass": 3
+   },
+   {
+    "quote": "大規模農家と兼業農家の両方を知る方からのご意見",
+    "url": "https://note.com/shinshinohara/n/n24bfda63fdf0",
+    "pass": 3
+   },
+   {
+    "quote": "大規模農家と兼業農家の両方を知る方からご意見寄せられました。許可を得て シェア。",
+    "url": "https://note.com/shinshinohara/n/n24bfda63fdf0",
+    "pass": 3
+   },
+   {
+    "quote": "親戚の米専業農家と兼業農家の両方に聞いた話とほぼ同じです。専業農家は家族経営で20ha以上を耕作するが、大規模化するほどの土地と経営力はない。子供も一度は仕事が楽しいと農業に従事したが、農家では結婚し家を建てる資金も借りられないとわかり離農した。跡継ぎもいなくなったので間もなく農業はやめると言っています。大規模化した近隣の農業法人でも、生産コスト増で黒字化しているところはないらしいとも話していました。",
+    "url": "https://note.com/shinshinohara/n/n24bfda63fdf0",
+    "pass": 3
+   },
+   {
+    "quote": "一方、兼業農家は全く違う自営の本業があるので先祖伝来の小さな土地だが(と言っても3ha以上はあるようです)、米と野菜を作りJAに出荷、子育ても終わったので楽しみ半分でこれからも作り続けたいと言っています。",
+    "url": "https://note.com/shinshinohara/n/n24bfda63fdf0",
+    "pass": 3
+   },
+   {
+    "quote": "小規模農業は尊い。でも、その“尊さ”を農家の生業に押しつけるのは違うと思う。｜農業経営と資産形成",
+    "url": "https://note.com/holy_otter3114/n/ndc01a30ea3e8",
+    "pass": 3
+   },
+   {
+    "quote": "小規模農業は尊い。でも、その“尊さ”を農家の生業に押しつけるのは違うと思う。",
+    "url": "https://note.com/holy_otter3114/n/ndc01a30ea3e8",
+    "pass": 3
+   },
+   {
+    "quote": "「効率と大規模化は、人間性・土地・文化を破壊した」",
+    "url": "https://note.com/holy_otter3114/n/ndc01a30ea3e8",
+    "pass": 3
+   },
+   {
+    "quote": "「小規模農家こそ、文化と共同体の守り人である」",
+    "url": "https://note.com/holy_otter3114/n/ndc01a30ea3e8",
+    "pass": 3
+   },
+   {
+    "quote": "もし私に十分な資産があれば、いずれは“文化としての農業”をやりたいとも思う。",
+    "url": "https://note.com/holy_otter3114/n/ndc01a30ea3e8",
+    "pass": 3
+   },
+   {
+    "quote": "■１｜文化の話の前に、私たちは「生活」をしている",
+    "url": "https://note.com/holy_otter3114/n/ndc01a30ea3e8",
+    "pass": 3
+   },
+   {
+    "quote": "人々の暮らしはコストでできている。だから――",
+    "url": "https://note.com/holy_otter3114/n/ndc01a30ea3e8",
+    "pass": 3
+   },
+   {
+    "quote": "だが、そんなの、多くの人は払うわけがない。払いたくもない。",
+    "url": "https://note.com/holy_otter3114/n/ndc01a30ea3e8",
+    "pass": 3
+   },
+   {
+    "quote": "農家社長の泥んこ母日記【有機農業×経営×子育て】｜note",
+    "url": "https://note.com/soilnote",
+    "pass": 3
+   },
+   {
+    "quote": "はじめまして。農家社長の泥んこ母noteはじめました。",
+    "url": "https://note.com/soilnote",
+    "pass": 3
+   },
+   {
+    "quote": "農家社長の泥んこ母日記【有機農業×経営×子育て】",
+    "url": "https://note.com/soilnote",
+    "pass": 3
+   },
+   {
+    "quote": "🌱 大手まちづくり企業の新社屋へ訪問させていただきました🏙️",
+    "url": "https://note.com/soilnote",
+    "pass": 3
+   },
+   {
+    "quote": "🌾古民家でファームMTG。今年も有機JAS、取れました🎉",
+    "url": "https://note.com/soilnote",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "本ノ猪 on X: \"「大 規模 な 農業経営 がぽつんと存在するより、小 ... 本ノ猪 on X: \"「大 規模 な 農業経営 がぽつんと存在するより、小 ... X https://x.com > @honnoinosisi555",
+    "url": "https://x.com/honnoinosisi555/status/2110882680019849358",
+    "pass": 3
+   },
+   {
+    "quote": "小規模 擁護でもない】 基盤整備とドローン湛水直播で一人10 ... 小規模 擁護でもない】 基盤整備とドローン湛水直播で一人10 ... X https://x.com > @nogyoudrone",
+    "url": "https://x.com/nogyoudrone/article/2091869953817456949",
+    "pass": 3
+   },
+   {
+    "quote": "Emily Gomes on X: \"@5TeaFrNB785657 小規模農業には、努力、忍耐、そ... Nov 21, 2026 · @5TeaFrNB785657 小規模農業には、努力、忍耐、そして絶え間ない改善が必要です。 皆さんが農場を経営する中で、最も難しいと感じていることは何ですか？ ぜひお話を聞かせてください。",
+    "url": "https://x.com/GrantWorldJp/status/2124156239831593406",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "【 小規模 事業者持続化補助金は 農業 でも使える？ 申請方法や ... 【 小規模 事業者持続化補助金は 農業 でも使える？ 申請方法や ... Facebook https://www.facebook.com > posts > 小規模事業者持続化...",
+    "url": "https://www.facebook.com/BASF.AgriculturalSolutions.JP/posts/%E5%B0%8F%E8%A6%8F%E6%A8%A1%E4%BA%8B%E6%A5%AD%E8%80%85%E6%8C%81%E7%B6%9A%E5%8C%96%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%AF%E8%BE%B2%E6%A5%AD%E3%81%A7%E3%82%82%E4%BD%BF%E3%81%88%E3%82%8B-%E7%94%B3%E8%AB%8B%E6%96%B9%E6%B3%95%E3%82%84%E6%8E%A1%E6%8A%9E%E4%BA%8B%E4%BE%8B%E3%82%92%E7%B4%B9%E4%BB%8B-minorasu%E3%83%9F%E3%83%8E%E3%83%A9%E3%82%B9-%E8%BE%B2%E6%A5%AD%E7%B5%8C%E5%96%B6%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%82%92%E8%A7%A3%E6%B1%BA%E3%81%99%E3%82%8B%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E7%9B%B4%E8%B2%A9%E3%81%AB%E3%82%88%E3%82%8B%E8%B2%A9%E8%B7%AF%E6%8B%A1%E5%A4%A7%E3%82%84it%E3%83%84%E3%83%BC%E3%83%AB%E3%81%AE%E5%B0%8E/1293943546077510/",
+    "pass": 3
+   }
+  ]
+ },
+ "figures": {
+  "金額_万円": [
+   {
+    "value": "2,000",
+    "url": "https://hojin.or.jp/information/2024hojinhakusho/",
+    "quote": "○ 輸出に取り組む経営体は14.2％であり、平均輸出額は約2,000万円"
+   },
+   {
+    "value": "1,830",
+    "url": "https://hojin.or.jp/information/2024hojinhakusho/",
+    "quote": "従業員１名あたり平均売上高は1,830万円となり、前年比で107％の水準"
+   },
+   {
+    "value": "100",
+    "url": "https://hojin.or.jp/information/2024hojinhakusho/",
+    "quote": "また、輸出先国別の輸出金額は「100万円以上500万円未満」が最多"
+   },
+   {
+    "value": "500",
+    "url": "https://hojin.or.jp/information/2024hojinhakusho/",
+    "quote": "また、輸出先国別の輸出金額は「100万円以上500万円未満」が最多"
+   },
+   {
+    "value": "50",
+    "url": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000032101871&ext=pdf",
+    "quote": "販売なし 50万円"
+   },
+   {
+    "value": "4000",
+    "url": "https://www.recruit-ms.co.jp/issue/interview/0000001290/",
+    "quote": "創業初期に複数の投資家から4000万円の資金を集めたのですが、出資の理由は私がTシャツを毎日着続けているからだというのです"
+   },
+   {
+    "value": "5",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "quote": "1台1〜5万円"
+   },
+   {
+    "value": "3",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "quote": "1台1〜3万円"
+   },
+   {
+    "value": "50",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "quote": "など初期費用50万円以下から導入可能"
+   },
+   {
+    "value": "1",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "quote": "センサー1台1万円〜"
+   },
+   {
+    "value": "100",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "quote": "20万〜100万円"
+   },
+   {
+    "value": "500",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "quote": "500万円〜"
+   },
+   {
+    "value": "7",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "quote": "無料〜年7万円"
+   },
+   {
+    "value": "300",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "quote": "費用：100〜300万円"
+   },
+   {
+    "value": "1,250",
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "quote": "（最大1,250万円）"
+   },
+   {
+    "value": "５",
+    "url": "https://muraikeiei.com/news/hojokin004",
+    "quote": "５万円～１５０万円未満"
+   },
+   {
+    "value": "１５０",
+    "url": "https://muraikeiei.com/news/hojokin004",
+    "quote": "５万円～１５０万円未満"
+   },
+   {
+    "value": "４５０",
+    "url": "https://muraikeiei.com/news/hojokin004",
+    "quote": "１５０万円～４５０万円以下"
+   },
+   {
+    "value": "1,000",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "quote": "配分上限額:個人1,000万円、 法人1,500万円"
+   },
+   {
+    "value": "1,500",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "quote": "配分上限額:個人1,000万円、 法人1,500万円"
+   },
+   {
+    "value": "300",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "quote": "配分上限額:１経営体当たり 300万円"
+   },
+   {
+    "value": "600",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "quote": "（必要な要件を満たす場合は600万円）"
+   },
+   {
+    "value": "4,000",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "quote": "配分上限額:１経営体当たり 4,000万円"
+   },
+   {
+    "value": "2,000",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "quote": "最大2,000万円の補助上限を上乗せ(新型コロナ回復加速化特例を除く)"
+   },
+   {
+    "value": "50",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "quote": "(単価50万円(税抜き)以"
+   },
+   {
+    "value": "750",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "quote": "5人以下 750万円（1,000万円）"
+   },
+   {
+    "value": "3,000",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "quote": "21～50人 3,000万円（4,000万円）"
+   },
+   {
+    "value": "5,000",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "quote": "51～99人 5,000万円（6,500万円）"
+   },
+   {
+    "value": "6,500",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "quote": "51～99人 5,000万円（6,500万円）"
+   },
+   {
+    "value": "8,000",
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "quote": "100人以上 8,000万円（1億円）"
+   },
+   {
+    "value": "250",
+    "url": "https://note.com/gin8trwa/n/n1c3a7512dca6",
+    "quote": "上に、年間250万円(月給20万円ほど)の農業所得を得るために必要な農業経営の指標の一覧があります"
+   },
+   {
+    "value": "20",
+    "url": "https://note.com/gin8trwa/n/n1c3a7512dca6",
+    "quote": "上に、年間250万円(月給20万円ほど)の農業所得を得るために必要な農業経営の指標の一覧があります"
+   },
+   {
+    "value": "30",
+    "url": "https://note.com/gin8trwa/n/n1c3a7512dca6",
+    "quote": "10a、20a程度の畑を管理するのであれば、ホームセンターで20万円前後で買える小型管理機と、30万円くらいで買える中古の小型トラック、あとは草刈機さえあれば何とかいけるかとは思いますが、流石に1500a＝15ヘクタール分もの広さになってくると、大型トラクターの力を借りなければ無理ですし、繁忙期の人手もそれなりに必要になってきます"
+   },
+   {
+    "value": "1000",
+    "url": "https://note.com/gin8trwa/n/n1c3a7512dca6",
+    "quote": "確かに「初期投資を多くして」「手広く土地を管理して」「秀品を多く栽培できて」「高値で売って」「多く収益を得られれば」、上手く経営できれば農家でも年収1000万円超えは可能でしょう"
+   },
+   {
+    "value": "65",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "quote": "65万円の特別控除"
+   },
+   {
+    "value": "55",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "quote": "55万円控除"
+   },
+   {
+    "value": "10",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "quote": "10万円控除"
+   },
+   {
+    "value": "86",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "quote": "白色申告の場合は配偶者86万円・その他50万円が上限ですが、青色申告なら適正な金額であれば上限なしで経費計上できるため、大幅な節税が可能です"
+   },
+   {
+    "value": "50",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "quote": "白色申告の場合は配偶者86万円・その他50万円が上限ですが、青色申告なら適正な金額であれば上限なしで経費計上できるため、大幅な節税が可能です"
+   },
+   {
+    "value": "84",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "quote": "年間最大84万円の所得控除"
+   }
+  ],
+  "月額_円": [
+   {
+    "value": "1,000",
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "quote": "掛金：月額1,000円〜70,000円"
+   }
+  ]
+ },
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004005673",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.city.fukushima-date.lg.jp/soshiki/3/29338.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/data/e-census/2026/gaiyo.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.city.nonoichi.lg.jp/soshiki/4/2166.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maff.go.jp/j/tokei/census/shuraku_data/2020/sd/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hojin.or.jp/information/2024hojinhakusho/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maff.go.jp/j/wpaper/w_maff/r3/r3_h/trend/part1/chap1/c1_1_02.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hojin.base.shop/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000032101871&ext=pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.daiwa-grp.jp/dfa/report/dir_dfa_report_1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.recruit-ms.co.jp/issue/interview/0000001290/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yamada-cg.co.jp/learning/agriculture_ma/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.afj.or.jp/column/agriculture-challenges/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agriweb.jp/column/1386.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yamagatadoor.com/chiikikyousou-project/1413",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://idarts.co.jp/3dp/farmshelf-3d-printing-urban-farming/?srsltid=AY6E960ECAaT6SfWWg5a9c5UFaQj7OTQP5Ja9gnbuYAXqxnxdPwm-AOB",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-price/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://muraikeiei.com/news/hojokin004",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://biz.stayway.jp/hojyokin/28819/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.onamae.com/column/hojokin/18/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://noulog.com/it-hojyokin",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sbecouncil.org/about-us/facts-and-data/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ers.usda.gov/sites/default/files/_laserfiche/publications/43673/33259_eib101.pdf?v=95037",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.forbes.com/advisor/business/small-business-statistics/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.census.gov/topics/business-economy/small-business/surveys-programs.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.netsuite.com/portal/resource/articles/financial-management/small-business-payroll-statistics.shtml",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gin8trwa/n/n1c3a7512dca6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gdps/n/n17df13323787",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/shinshinohara/n/n24bfda63fdf0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/holy_otter3114/n/ndc01a30ea3e8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/honnoinosisi555/status/2110882680019849358",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nogyoudrone/article/2091869953817456949",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BASF.AgriculturalSolutions.JP/posts/%E5%B0%8F%E8%A6%8F%E6%A8%A1%E4%BA%8B%E6%A5%AD%E8%80%85%E6%8C%81%E7%B6%9A%E5%8C%96%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%AF%E8%BE%B2%E6%A5%AD%E3%81%A7%E3%82%82%E4%BD%BF%E3%81%88%E3%82%8B-%E7%94%B3%E8%AB%8B%E6%96%B9%E6%B3%95%E3%82%84%E6%8E%A1%E6%8A%9E%E4%BA%8B%E4%BE%8B%E3%82%92%E7%B4%B9%E4%BB%8B-minorasu%E3%83%9F%E3%83%8E%E3%83%A9%E3%82%B9-%E8%BE%B2%E6%A5%AD%E7%B5%8C%E5%96%B6%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%82%92%E8%A7%A3%E6%B1%BA%E3%81%99%E3%82%8B%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E7%9B%B4%E8%B2%A9%E3%81%AB%E3%82%88%E3%82%8B%E8%B2%A9%E8%B7%AF%E6%8B%A1%E5%A4%A7%E3%82%84it%E3%83%84%E3%83%BC%E3%83%AB%E3%81%AE%E5%B0%8E/1293943546077510/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/soilnote",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/GrantWorldJp/status/2124156239831593406",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "農業経営（小規模） 事業所数 経済センサス 従業者数 統計",
+   "results": [
+    "https://www.e-stat.go.jp/dbview?sid=0004005673",
+    "https://www.city.fukushima-date.lg.jp/soshiki/3/29338.html",
+    "https://www.stat.go.jp/data/e-census/2026/gaiyo.html",
+    "https://www.city.nonoichi.lg.jp/soshiki/4/2166.html",
+    "https://www.maff.go.jp/j/tokei/census/shuraku_data/2020/sd/index.html",
+    "https://www.pref.hokkaido.lg.jp/ss/tuk/026caf/2025final.html",
+    "https://www.chusho.meti.go.jp/koukai/chousa/chu_kigyocnt/index.html",
+    "https://www.e-stat.go.jp/stat-search/database?page=1&layout=dataset&toukei=00200553&lid=000001176893&result_page=1&statdisp_id=0004005649",
+    "https://www.pref.yamaguchi.lg.jp/soshiki/22/15283.html",
+    "https://www.stat.go.jp/data/e-census/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "農業経営（小規模） 業界団体 会員数 加盟店数",
+   "results": [
+    "https://hojin.or.jp/information/2024hojinhakusho/",
+    "https://www.maff.go.jp/j/wpaper/w_maff/r3/r3_h/trend/part1/chap1/c1_1_02.html",
+    "https://hojin.base.shop/",
+    "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000032101871&ext=pdf",
+    "https://www.daiwa-grp.jp/dfa/report/dir_dfa_report_1.pdf",
+    "https://www.pref.kagawa.lg.jp/nosonseibi/tayou/syoukibo.html",
+    "https://events.nikkeibp.co.jp/event/2025/nb1217tk/tokyo1217maff.pdf",
+    "https://nougyorieki-lab.or.jp/management/8548/",
+    "https://www.agrinews.co.jp/news/index/385316",
+    "https://ja.wikipedia.org/wiki/農林水産関連の業界団体の一覧"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "農業経営（小規模） 社長 インタビュー 人手不足 後継者 課題",
+   "results": [
+    "https://www.recruit-ms.co.jp/issue/interview/0000001290/",
+    "https://www.yamada-cg.co.jp/learning/agriculture_ma/",
+    "https://www.afj.or.jp/column/agriculture-challenges/",
+    "https://www.agriweb.jp/column/1386.html",
+    "https://www.youtube.com/watch?v=XRD7NyPpYKk",
+    "https://yamagatadoor.com/chiikikyousou-project/1413",
+    "https://nouiba.pref.ibaraki.jp/study/education/2025/03/20268/",
+    "https://nougyorieki-lab.or.jp/income/10170/",
+    "https://comtri.jp/122-founders-labor-shortage/",
+    "https://www.maff.go.jp/primaff/seika/pickup/2022/22_07.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "農業経営（小規模） 3Dプリンター 導入事例 価格 小規模",
+   "results": [
+    "https://idarts.co.jp/3dp/farmshelf-3d-printing-urban-farming/?srsltid=AY6E960ECAaT6SfWWg5a9c5UFaQj7OTQP5Ja9gnbuYAXqxnxdPwm-AOB",
+    "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "https://arm-csl.com/dx%E5%B0%8E%E5%85%A5%E4%BA%8B%E4%BE%8B%EF%BC%86%E6%89%8B%E9%A0%86%EF%BD%9Eiot%E3%83%BB3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%B4%BB%E7%94%A8%E7%B7%A8%EF%BD%9E/",
+    "https://3dprinter.be-full.jp/column/3d-printer-price/",
+    "https://www.gminsights.com/ja/industry-analysis/industrial-3d-printing-market",
+    "https://smartagri.jp/p/11559/",
+    "https://leon-strategy.com/koubo/shoryokuka/catalog/3-10-1/jirei",
+    "https://shoryokuka.smrj.go.jp/catalog/product_catalog/",
+    "https://www.ricoh.co.jp/3dp/case/takachi/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "農業経営（小規模） ソフト 月額 導入 IT導入補助金",
+   "results": [
+    "https://muraikeiei.com/news/hojokin004",
+    "https://biz.stayway.jp/hojyokin/28819/",
+    "https://www.maff.go.jp/j/kobetu_ninaite/keiei_catalogue_r6may_6.pdf",
+    "https://www.onamae.com/column/hojokin/18/",
+    "https://noulog.com/it-hojyokin",
+    "https://it-shien.smrj.go.jp/applicant/subsidy/normal/",
+    "https://noka-hojokin.com/guide/kaikei-soft-hojokin",
+    "https://noumee.co.jp/blog/agri-it-subsidies-2026/",
+    "https://page.sorimachi.co.jp/it-shien-hojokin",
+    "https://dayama1006.hatenablog.com/entry/2026/03/26/073556"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "small farm operator small business owners statistics establishments employees spending software",
+   "results": [
+    "https://sbecouncil.org/about-us/facts-and-data/",
+    "https://www.ers.usda.gov/sites/default/files/_laserfiche/publications/43673/33259_eib101.pdf?v=95037",
+    "https://www.forbes.com/advisor/business/small-business-statistics/",
+    "https://www.census.gov/topics/business-economy/small-business/surveys-programs.html",
+    "https://www.netsuite.com/portal/resource/articles/financial-management/small-business-payroll-statistics.shtml",
+    "https://www.farmraise.com/",
+    "https://www.uschamber.com/small-business/small-business-by-the-numbers",
+    "https://www.cin7.com/blog/small-business-statistics/",
+    "https://fridayapp.com/payroll-software-for-agriculture-and-farming/",
+    "https://advocacy.sba.gov/2025/06/30/2025-small-business-profiles-for-the-states-territories-and-nation/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 農業経営（小規模）",
+   "results": [
+    "https://note.com/gin8trwa/n/n1c3a7512dca6",
+    "https://note.com/gdps/n/n17df13323787",
+    "https://note.com/shinshinohara/n/n24bfda63fdf0",
+    "https://note.com/holy_otter3114/n/ndc01a30ea3e8",
+    "https://note.com/keitarookawa/n/nf4b9ebcb581e",
+    "https://note.com/monkeygarden/n/n1f619a57ebb7",
+    "https://note.com/mirainoagri2021/n/n57748569c09f",
+    "https://note.com/mirainoagri2021/n/n400e6f0fc14d",
+    "https://note.com/grand_mint6325/n/n02368db8b6eb",
+    "https://note.com/hiroshimanouiku/n/n8e1fa0e35c52"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com 農業経営（小規模）",
+   "results": [
+    "https://x.com/honnoinosisi555/status/2110882680019849358",
+    "https://x.com/africahiroba/status/1958825205033574670",
+    "https://x.com/nogyoudrone/article/2091869953817456949",
+    "https://x.com/i/trending/2096434770523656382",
+    "https://x.com/Kazedayori/status/1832453276048265346",
+    "https://x.com/nitiyoutwitt/status/2022145327609131196",
+    "https://x.com/fukuchan_ib/status/1996915853762216055",
+    "https://x.com/jagrinews/status/2075877758467723741",
+    "https://x.com/smartagri_jp",
+    "https://x.com/GrantWorldJp/status/2124156239831593406"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com 農業経営（小規模）",
+   "results": [
+    "https://jp.linkedin.com/posts/junko-miyamoto-09718986_%E8%BE%B2%E6%A5%AD%E7%89%88amazon%E3%81%AE%E5%8F%8E%E7%9B%8A%E6%A7%8B%E9%80%A0%E4%B8%80%E4%BA%BA%E8%BE%B2%E5%A0%B4%E4%B8%BB%E3%81%AE%E4%BA%8B%E6%A5%AD%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E5%9B%B3%E8%A7%A3-%E9%87%8D%E8%A6%81%E3%81%AA%E3%81%AE%E3%81%AF-activity-7528676706107187200-1y5p",
+    "https://jp.linkedin.com/pulse/%E6%97%A5%E6%9C%AC%E3%81%AE%E8%BE%B2%E6%A5%AD%E3%82%B7%E3%83%BC%E3%83%89%E3%83%89%E3%83%AD%E3%83%BC%E3%83%B3%E5%B8%82%E5%A0%B4%E8%A6%8F%E6%A8%A1%E3%81%A8%E5%8B%95%E5%90%91-faventraa-wyrpe",
+    "https://jp.linkedin.com/pulse/%E5%B8%82%E5%A0%B4%E3%81%AE%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC%E3%81%A8%E9%81%85%E8%A1%8C%E4%BC%81%E6%A5%AD%E4%B8%96%E7%95%8C%E3%81%AE%E7%A9%80%E7%89%A9%E4%B9%BE%E7%87%A5%E6%A9%9F%E5%B8%82%E5%A0%B4%E3%81%AE%E5%8B%95%E5%90%91%E3%81%A8%E4%BA%88%E6%B8%AC20262033-luthier-logic-xhwfe",
+    "https://jp.linkedin.com/pulse/%E8%BE%B2%E6%A5%AD%E7%94%A8%E3%83%86%E3%83%AC%E3%83%A1%E3%83%88%E3%83%AA%E3%83%BC%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E5%9C%B0%E5%9F%9F%E5%88%A5%E3%82%B7%E3%82%A7%E3%82%A2%E3%81%A8%E4%B8%BB%E8%A6%81%E4%BC%81%E6%A5%AD-firewall-focus-cozde",
+    "https://jp.linkedin.com/pulse/global-agri-insights-10-why-argentinas-pampas-breadbasket-carter-xie-ugm0c?tl=ja",
+    "https://jp.linkedin.com/pulse/%E8%BE%B2%E6%A5%AD%E7%94%A8%E8%A1%9B%E6%98%9F%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%A7%E3%82%B7%E3%82%A7%E3%82%A2%E3%82%92%E6%8C%81%E3%81%A4%E4%B8%96%E7%95%8C%E3%81%AE%E4%BC%81%E6%A5%AD-grid-guides-h0hjf",
+    "https://jp.linkedin.com/pulse/uberization-agriculture-farmers-become-service-providers-oyh2f?tl=ja",
+    "https://www.linkedin.com/posts/secai-marche-sdn-bhd_ecer-agrofood-foodsecurity-activity-7485869061604548608-RPBn",
+    "https://jp.linkedin.com/pulse/%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E4%BA%8C%E8%BC%AA%E3%83%88%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E5%B8%82%E5%A0%B4%E5%88%86%E6%9E%90%E5%B8%82%E5%A0%B4%E8%A6%8F%E6%A8%A1%E6%88%90%E9%95%B7%E6%A9%9F%E4%BC%9A%E3%81%8A%E3%82%88%E3%81%B32026%E3%81%8B%E3%82%892033%E3%81%BE%E3%81%A7%E3%81%AE5%E3%81%AEcagr%E3%82%92%E5%90%AB%E3%82%80-reims-tracker-0g7se",
+    "https://www.linkedin.com/company/proassa-sustainable-coffee"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com 農業経営（小規模）",
+   "results": [
+    "https://www.facebook.com/100025053698284/posts/2270081747170260/",
+    "https://www.facebook.com/prtimes.jp/posts/%E3%83%8E%E3%83%BC%E3%83%86%E3%82%A3%E3%82%B9%E3%83%88%E3%81%AF%E8%BE%B2%E6%A5%AD%E3%81%A7%E3%81%AF%E9%A3%9F%E3%81%B9%E3%81%A6%E3%81%84%E3%81%91%E3%81%AA%E3%81%84%E3%81%A8%E3%81%84%E3%81%86%E7%A4%BE%E4%BC%9A%E8%AA%B2%E9%A1%8C%E3%81%AE%E8%A7%A3%E6%B1%BA%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%97%E9%AB%98%E5%8F%8E%E7%9B%8A%E3%81%AA%E5%B0%8F%E8%A6%8F%E6%A8%A1%E8%BE%B2%E6%A5%AD%E7%B5%8C%E5%96%B6%E3%82%92%E5%AE%9F%E8%B7%B5%E7%9A%84%E3%81%AB%E5%AD%A6%E3%81%B6%E9%AB%98%E5%8F%8E%E7%9B%8A%E5%B0%8F%E8%BE%B2%E8%82%B2%E6%88%90%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%82%92%E9%96%8B%E5%A7%8B%E6%9C%AC%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%A7%E3%81%AF%E5%B0%8F%E3%81%95%E3%81%AA%E8%BE%B2%E5%9C%B0/1719950986805106/",
+    "https://www.facebook.com/BASF.AgriculturalSolutions.JP/posts/%E5%B0%8F%E8%A6%8F%E6%A8%A1%E4%BA%8B%E6%A5%AD%E8%80%85%E6%8C%81%E7%B6%9A%E5%8C%96%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%AF%E8%BE%B2%E6%A5%AD%E3%81%A7%E3%82%82%E4%BD%BF%E3%81%88%E3%82%8B-%E7%94%B3%E8%AB%8B%E6%96%B9%E6%B3%95%E3%82%84%E6%8E%A1%E6%8A%9E%E4%BA%8B%E4%BE%8B%E3%82%92%E7%B4%B9%E4%BB%8B-minorasu%E3%83%9F%E3%83%8E%E3%83%A9%E3%82%B9-%E8%BE%B2%E6%A5%AD%E7%B5%8C%E5%96%B6%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%82%92%E8%A7%A3%E6%B1%BA%E3%81%99%E3%82%8B%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E7%9B%B4%E8%B2%A9%E3%81%AB%E3%82%88%E3%82%8B%E8%B2%A9%E8%B7%AF%E6%8B%A1%E5%A4%A7%E3%82%84it%E3%83%84%E3%83%BC%E3%83%AB%E3%81%AE%E5%B0%8E/1293943546077510/",
+    "https://www.facebook.com/tomoya.ogawa.923/photos/3942028835931614/",
+    "https://www.facebook.com/yukihiko.hiura/posts/%E3%81%A0%E3%81%9D%E3%81%86%E3%81%A7%E3%81%99%E3%81%86%E3%81%A1%E3%81%8C%E7%AE%A1%E7%90%86%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E8%87%AA%E7%84%B6%E5%A0%A4%E9%98%B2%E3%81%AF%E8%BB%8A%E3%82%82%E9%87%8D%E6%A9%9F%E3%82%82%E9%80%9A%E3%82%8C%E3%81%AA%E3%81%84%E7%8A%B6%E6%85%8B%E3%81%A7%E5%8F%97%E3%81%91%E6%B8%A1%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F-%E6%9D%A1%E4%BB%B6%E3%81%8C%E6%82%AA%E3%81%84%E3%81%A8%E3%81%93%E3%82%8D%E3%81%AE%E8%BE%B2%E5%9C%B0%E3%81%AE%E5%88%A9%E7%94%A8%E6%96%B9%E6%B3%95%E3%82%82%E5%90%AB%E3%82%81%E8%80%83%E3%81%88%E3%81%AA%E3%81%8F%E3%81%A6%E3%81%AF%E3%81%AA%E3%82%89%E3%82%93%E3%81%A7%E3%81%99%E3%81%AD/27901461429529584/",
+    "https://www.facebook.com/jun.tsushima.5/posts/%E9%9D%92%E6%A3%AE%E3%81%AE%E6%B0%B4%E7%94%B0%E8%BE%B2%E6%A5%AD%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%82%92%E8%81%9E%E3%81%8F-%E9%9D%92%E6%A3%AE%E7%9C%8C%E3%81%AE%E6%B0%B4%E7%94%B0%E8%BE%B2%E6%A5%AD%E3%81%AE%E8%AA%B2%E9%A1%8C%E3%82%92%E6%8E%A2%E3%82%8B%E3%81%B9%E3%81%8F-%E4%BA%94%E6%89%80%E5%B7%9D%E5%8E%9F%E5%9C%B0%E5%8C%BA%E3%81%A8%E9%9D%92%E6%A3%AE%E5%B8%82%E5%86%85%E4%B8%8A%E7%A3%AF%E5%9C%B0%E5%8C%BA%E3%81%AE-%E8%BE%B2%E5%AE%B6%E3%81%95%E3%82%93%E3%81%A8%E6%84%8F%E8%A6%8B%E4%BA%A4%E6%8F%9B%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E4%BA%94%E6%89%80%E5%B7%9D%E5%8E%9F%E5%9C%B0%E5%8C%BA%E3%81%AE%E8%BE%B2%E5%AE%B6%E3%81%95%E3%82%93%E3%81%A8%E3%81%AF-%E5%8C%BA%E5%89%B2/3976127239193826/",
+    "https://www.facebook.com/100064911626056/videos/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A6-%E4%BE%A1%E6%A0%BC%E8%BB%A2%E5%AB%81%E4%BF%83%E9%80%B2%E6%94%AF%E6%8F%B4%E4%BA%8B%E6%A5%AD%E3%81%AE%E6%A1%88%E5%86%85-%E8%82%A5%E6%96%99%E8%B3%87%E6%9D%90%E7%87%83%E6%96%99%E5%85%A8%E9%83%A8%E4%B8%8A%E3%81%8C%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%81%AE%E3%81%AB%E3%81%AA%E3%81%8B%E3%81%AA%E3%81%8B%E4%BE%A1%E6%A0%BC%E3%81%AB%E5%8F%8D%E6%98%A0%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84%E3%81%A8%E6%82%A9%E3%82%93%E3%81%A7%E3%81%84%E3%81%BE%E3%81%9B%E3%82%93%E3%81%8B-%E9%9D%99%E5%B2%A1%E7%9C%8C%E3%81%AE%E5%A7%94%E8%A8%97%E4%BA%8B%E6%A5%AD%E3%81%A8%E3%81%97%E3%81%A6%E8%BE%B2%E6%A5%AD%E7%B5%8C%E5%96%B6%E8%80%85%E6%A7%98%E5%90%91%E3%81%91%E3%81%AE%E4%BE%A1/978318144846284/",
+    "https://www.facebook.com/tatsuo.hisamatsu2/posts/%E5%B0%8F%E8%A6%8F%E6%A8%A1%E8%BE%B2%E5%AE%B6%E3%81%AE%E6%96%B9%E3%81%8C%E5%AE%89%E5%80%A4%E3%81%AB%E5%BC%B7%E3%81%84%E3%81%BF%E3%81%9F%E3%81%84%E3%81%AA%E8%AB%96%E3%82%92%E7%9B%AE%E3%81%AB%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8C%E3%81%82%E3%82%8B%E8%BE%B2%E6%A5%AD%E3%81%AB%E9%99%90%E3%82%89%E3%81%9A%E5%80%8B%E4%BA%BA%E4%BA%8B%E6%A5%AD%E3%81%AE%E6%9F%94%E8%BB%9F%E6%80%A7%E3%81%AF%E7%9F%AD%E6%9C%9F%E9%99%90%E5%AE%9A%E7%9A%84%E3%81%AA%E6%9D%A1%E4%BB%B6%E3%81%A7%E3%81%AF%E5%BC%B7%E3%81%84%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8B%E3%81%9D%E3%81%AE%E3%81%93%E3%81%A8%E3%81%A8%E4%BA%8B%E6%A5%AD%E3%81%AE%E7%B6%99%E7%B6%9A%E6%80%A7%E5%AE%89%E5%AE%9A%E6%80%A7%E3%81%AF%E5%85%A8%E3%81%8F%E5%88%A5%E3%81%A7%E3%81%82/29375869811998167/",
+    "https://www.facebook.com/nogyokeiei/",
+    "https://www.facebook.com/nogyokeiei/posts/労災保険加入マニュアルをご活用ください-今般労働者災害補償保険法が改正されこれまで加入が任意だった小規模な個人経営でもアルバイトやスポットワークを含め従業員を1/1657896433038016/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "農業経営（小規模） note 社長",
+   "results": [
+    "https://shachomeikan.jp/industry_article/5568",
+    "https://www.jstage.jst.go.jp/article/fmsj/47/3/47_11/_pdf/-char/ja",
+    "https://note.com/fumiya16/n/ndd1abee2fd2c",
+    "https://note.com/soilnote",
+    "https://coconala.com/users/495745",
+    "https://partnersense.co.jp/media/knowhow/1021/",
+    "https://diamond.jp/articles/-/404448"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "農業経営（小規模） X 投稿",
+   "results": [
+    "https://x.com/GrantWorldJp/status/2124156239831593406",
+    "https://www.kaku-ichi.co.jp/media/tips/column/small-scale-agriculture",
+    "https://toha2.fromation.co.jp/archives/1153",
+    "https://www.pref.kagawa.lg.jp/nosonseibi/tayou/syoukibo.html",
+    "https://x.com/CasseCool/status/2126642123609149578",
+    "https://snsschool.net/column/industry-agriculture/success",
+    "https://nihonshubyo.jp/profitable-small-scale-farming/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "small farm operator site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/jobs/farm-operator-jobs",
+    "https://www.linkedin.com/in/anita-reale-4680011a3",
+    "https://es.linkedin.com/in/richard-garton-57378659",
+    "https://business.linkedin.com/small-business",
+    "https://pr.linkedin.com/in/krischristopher",
+    "https://ee.linkedin.com/in/robin-saluoks",
+    "https://dk.linkedin.com/posts/piatesdorf_cpr-strise-databeskyttelse-activity-7512799326008610816-RG5d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "項目3_目の高さ": "記載なし（読んだ39頁・検索13回）"
+ }
+}

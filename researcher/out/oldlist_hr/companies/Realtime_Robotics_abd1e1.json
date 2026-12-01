@@ -1,0 +1,1304 @@
+{
+ "name": "Realtime Robotics",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜AI送信済み",
+ "researched_at": "2026-12-01T04:55:01.925422+00:00",
+ "official_url": "https://rtr.ai/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$38,000",
+    "url": "https://prospeo.io/c/realtime-robotics-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$30,700,000",
+    "url": "https://prospeo.io/c/realtime-robotics-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "27 Wormwood St Ste 110, Boston, MA 02210, US",
+    "url": "https://prospeo.io/c/realtime-robotics-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2016",
+    "url": "https://prospeo.io/c/realtime-robotics-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Your browser does not support HTML video.",
+    "url": "https://rtr.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you're automating production at a factory or solving a tricky dynamic robotics problem, Realtime Robotics can help.",
+    "url": "https://rtr.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Optimal fast, collision-free paths and interlocks pre-planned in the cloud for your workcells.",
+    "url": "https://rtr.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "“RTR’s AI optimization technology improved our production cycle time where traditional programming struggled.”",
+    "url": "https://rtr.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "“RTR’s RapidPlan afforded us the flexibility to quickly program a 3-robot application, processing 12 different product SKUs.”",
+    "url": "https://rtr.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Have an infinitely scalable motion planning expert available to you at the press of a button. Harness the power of cloud computing to solve problems in parallel with Industrial AI.",
+    "url": "https://rtr.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Deploy faster and cut production lead times by 50%.",
+    "url": "https://rtr.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Hit production targets in a fraction of the time, every time.",
+    "url": "https://rtr.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Beat out the competition and deliver on every promise.",
+    "url": "https://rtr.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Realtime Robotics was founded in 2016 with the goal of transforming how robots and autonomous vehicles move. With 53 awarded patents and 20 unique invention disclosures, our revolutionary technology provides automated, AI-powered solutions for industrial robot optimization, multi-robot coordination, and real-time object detection and reaction.",
+    "url": "https://rtr.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Realtime Robotics’ Resolver Solution wins 2024 Award for Innovation and Entrepreneurship in Robotics & Automation (IERA).",
+    "url": "https://rtr.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Kawasaki Robotics Teams with us to automate the programming, deployment and control of his industrial robots.",
+    "url": "https://rtr.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "RTR’s first invention was a specialized motion planning processor with custom-purpose circuitry designed to generate motion plans and adapt to workflow changes in real time—allowing enormous flexibility and essentially zeroing out the typical wait time between component movements in a task.",
+    "url": "https://rtr.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Since then, we’ve been building out a line of revolutionary products and services in support of our ultimate vision: to free the world of dull and dangerous tasks.",
+    "url": "https://rtr.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Peter Howard is Co-founder, Chairman & CFO of Realtime Robotics. Previously he served as CEO. Peter has a passion for innovative business formation, and the process of creating order and value out of formative chaos.",
+    "url": "https://rtr.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Past roles have included entrepreneur-CEO, investor, and board director. As CEO, Peter has founded and successfully grown four previous companies, leading two to IPOs, one to strategic sale, and another to a major technology license.",
+    "url": "https://rtr.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Peter has also been integral in the creation and launch of hundreds of innovative products as an industry leader in outsourced R&D and manufacturing services businesses based in the US, Japan, France, the Netherlands, Singapore, and China. Peter holds an MS degree from MIT in Management, and a Professional Director Certification from the American College of Corporate Directors.",
+    "url": "https://rtr.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Lead revolution via practical solutions.",
+    "url": "https://rtr.ai/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "We were founded in 2016 with the goal of transforming how robots and autonomous vehicles move. Today, we’re continuing to transform industrial automation with trailblazing products—and a brilliant team behind it all.",
+    "url": "https://rtr.ai/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Are you passionate about automation? Do you believe in solving real problems? You just might fit in seamlessly.",
+    "url": "https://rtr.ai/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Realtime RoboticsはブースW4-61にて、SIEMENS社 Process SimulateおよびVisual Componentsと統合された体験型デモを展示する予定です",
+    "url": "https://rtr.ai/resources/realtime-robotics-to-debut-resolver-for-the-japanese-market-at-irex-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "Visit iREX Booth W4-61 to Experience the Interactive Resolver Demo and See the Latest Product Enhancements",
+    "url": "https://rtr.ai/resources/realtime-robotics-to-debut-resolver-for-the-japanese-market-at-irex-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "in the Japanese market, the company’s cloud-based solution that dramatically accelerates an organization’s design, programming, and commissioning of robotic workcells, while decreasing its time-to-market.",
+    "url": "https://rtr.ai/resources/realtime-robotics-to-debut-resolver-for-the-japanese-market-at-irex-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "In addition, the company premiered new features and enhancements for Resolver at",
+    "url": "https://rtr.ai/resources/realtime-robotics-to-debut-resolver-for-the-japanese-market-at-irex-2025/",
+    "pass": 1
+   },
+   {
+    "quote": ", streamlining the end-user experience and expanding the number and type of robot models that Resolver supports. Realtime Robotics will be hosting a live, interactive demo of the solution and its integrations with Siemens Process Simulate and Visual Components in booth W4-61.",
+    "url": "https://rtr.ai/resources/realtime-robotics-to-debut-resolver-for-the-japanese-market-at-irex-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "ongoing redesign of new robotic workcells and manufacturing lines, as well as handling multiple variants. With Resolver, an organization’s overall costs are reduced while efficiency is improved.",
+    "url": "https://rtr.ai/resources/realtime-robotics-to-debut-resolver-for-the-japanese-market-at-irex-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "– Support for FANUC robots has been enhanced in Resolver, including the ability to use start distance/end distance (SD/ED) for approach and retreat parameters. A new characterization model and improved usability for robots with joint limits has been added as well.",
+    "url": "https://rtr.ai/resources/realtime-robotics-to-debut-resolver-for-the-japanese-market-at-irex-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "– Resolver now gives users the option of applying working limits to both native robot joints and external joints. Previously, the solution would automatically apply the working limits to both native and external joints; now, the user experience is improved by enabling working limits to be applied to just the robot – not the tool at the end of the robot – reducing manual touch ups.",
+    "url": "https://rtr.ai/resources/realtime-robotics-to-debut-resolver-for-the-japanese-market-at-irex-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "– Resolver has improved the log in experience for end users, and now supports single-sign-on (SSO) options from Google and Microsoft. There is also an improved folder structure, making it easier to organize studies.",
+    "url": "https://rtr.ai/resources/realtime-robotics-to-debut-resolver-for-the-japanese-market-at-irex-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "manufacturing is at a crossroads",
+    "url": "https://rtr.ai/resources/manufacturing-day-2025/",
+    "pass": 1
+   },
+   {
+    "quote": ". There’s a growing need to rebuild local expertise and regain hands-on experience in building complex products. Careers in robotics and automation offer exactly that – an opportunity to work at the intersection of technology, design, and production. From programming collaborative robots to optimizing automated workflows, professionals in this space are solving real-world challenges every day.",
+    "url": "https://rtr.ai/resources/manufacturing-day-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "The annual Manufacturing Day celebration reminds us that every role in this ecosystem matters. Whether you’re an engineer, a technician, or a problem solver exploring process improvements, the work you do contributes to innovation, efficiency, and resilience. And with the integration of robotics, these roles are more engaging, creative, and impactful than ever.",
+    "url": "https://rtr.ai/resources/manufacturing-day-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "For students exploring career paths, now is the perfect time to consider the possibilities within manufacturing and automation. Manufacturing roles are opportunities to be part of the next generation of innovators who will design, build, and transform the products and systems that define our world.",
+    "url": "https://rtr.ai/resources/manufacturing-day-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "Here at Realtime Robotics, we’re proud to support a manufacturing future where humans and robots collaborate seamlessly, and where careers are as dynamic and diverse as the technologies we develop. Here’s to the future!",
+    "url": "https://rtr.ai/resources/manufacturing-day-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "Read 4 Realtime Robotics reviews and testimonials from customers, explore case studies and customer success stories, and watch customer videos to see why companies chose Realtime Robotics as their Industrial Automation Software",
+    "url": "https://www.featuredcustomers.com/vendor/realtime-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Realtime has invented a specialized processor for generating safe robot motion plans in micro-seconds, enabling robots to function in unstructured, collaborative work-spaces, reacting to other motions as soon as they are perceived",
+    "url": "https://www.featuredcustomers.com/vendor/realtime-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "\"At Ford, we want to drive the future of manufacturing excellence. Realtime's unparalleled solution enables adaptability and efficiency in our processes, and we are excited to push the boundaries of …",
+    "url": "https://www.featuredcustomers.com/vendor/realtime-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "“Our partnership with Realtime Robotics reflects a paradigm shift in the way robotic applications are programmed and deployed. Together we have created a unique value proposition that will open up …",
+    "url": "https://www.featuredcustomers.com/vendor/realtime-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "“The technology being developed by Realtime Robotics is game-changing, and we’re proud to be part of this investment through Toyota AI Ventures. We share Realtime’s commitment to enabling robotic systems …",
+    "url": "https://www.featuredcustomers.com/vendor/realtime-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Rate This Customer Video",
+    "url": "https://www.featuredcustomers.com/vendor/realtime-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Let potential prospects find you on the world's only",
+    "url": "https://www.featuredcustomers.com/vendor/realtime-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/realtime-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "FREE and learn about our upgraded profile options to",
+    "url": "https://www.featuredcustomers.com/vendor/realtime-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "unlock all of your customer references for prospects",
+    "url": "https://www.featuredcustomers.com/vendor/realtime-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/realtime-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Realtime Robotics 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/187548-76",
+    "pass": 3
+   },
+   {
+    "quote": "Privately Held (backing)",
+    "url": "https://pitchbook.com/profiles/company/187548-76",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/187548-76",
+    "pass": 3
+   },
+   {
+    "quote": "12-Apr-2022",
+    "url": "https://pitchbook.com/profiles/company/187548-76",
+    "pass": 3
+   },
+   {
+    "quote": "15-Apr-2020",
+    "url": "https://pitchbook.com/profiles/company/187548-76",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/187548-76",
+    "pass": 3
+   },
+   {
+    "quote": "Calculated using Exit Type probabilities, the company’s stage, and PitchBook’s historical returns data.",
+    "url": "https://pitchbook.com/profiles/company/187548-76",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/187548-76",
+    "pass": 3
+   },
+   {
+    "quote": "Realtime Robotics’s primary industry is Multimedia and Design Software.",
+    "url": "https://pitchbook.com/profiles/company/187548-76",
+    "pass": 3
+   },
+   {
+    "quote": "Is Realtime Robotics a private or public company?",
+    "url": "https://pitchbook.com/profiles/company/187548-76",
+    "pass": 3
+   },
+   {
+    "quote": "Realtime Robotics is a Private company.",
+    "url": "https://pitchbook.com/profiles/company/187548-76",
+    "pass": 3
+   },
+   {
+    "quote": "Opt out of sale of personal data and targeted advertising",
+    "url": "https://pitchbook.com/profiles/company/187548-76",
+    "pass": 3
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://pitchbook.com/profiles/company/187548-76",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/187548-76",
+    "pass": 3
+   },
+   {
+    "quote": "Realtime has invented a specialized processor for generating safe robot motion plans in micro-seconds, enabling robots to function in unstructured, collaborative work-spaces, reacting to other motions as soon as they are perceived",
+    "url": "https://prospeo.io/c/realtime-robotics-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Revolutionizing Manufacturing Automation",
+    "url": "https://rtr.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by industry leaders.",
+    "url": "https://rtr.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial AI for all robotic applications.",
+    "url": "https://rtr.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you're automating production at a factory or solving a tricky dynamic robotics problem, Realtime Robotics can help.",
+    "url": "https://rtr.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Have an infinitely scalable motion planning expert available to you at the press of a button. Harness the power of cloud computing to solve problems in parallel with Industrial AI.",
+    "url": "https://rtr.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Resolve for maximum efficiency with industrial AI.",
+    "url": "https://rtr.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Day 2025: Shaping the Future Through Innovation",
+    "url": "https://rtr.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing is the backbone of modern society; it powers everything from the cars we drive...",
+    "url": "https://rtr.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Try Resolver for free to learn how industrial AI can reduce your costs, optimize cycle times, and increase your revenue.",
+    "url": "https://rtr.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Realtime Robotics was founded in 2016 with the goal of transforming how robots and autonomous vehicles move. With 53 awarded patents and 20 unique invention disclosures, our revolutionary technology provides automated, AI-powered solutions for industrial robot optimization, multi-robot coordination, and real-time object detection and reaction.",
+    "url": "https://rtr.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Realtime Robotics’ Resolver Solution was named the Gold Winner for Manufacturing Solution by the 2024 Globee® Business Awards.",
+    "url": "https://rtr.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Kawasaki Robotics Teams with us to automate the programming, deployment and control of his industrial robots.",
+    "url": "https://rtr.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Realtime Robotics partners with Siemens to accelerate the integration of industrial robotic workcells.",
+    "url": "https://rtr.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "To make industrial automation simpler, faster, and broader.",
+    "url": "https://rtr.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Peter has also been integral in the creation and launch of hundreds of innovative products as an industry leader in outsourced R&D and manufacturing services businesses based in the US, Japan, France, the Netherlands, Singapore, and China. Peter holds an MS degree from MIT in Management, and a Professional Director Certification from the American College of Corporate Directors.",
+    "url": "https://rtr.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Try Resolver for free to learn how industrial AI can reduce your costs, optimize cycle times, and increase your revenue.",
+    "url": "https://rtr.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Our mission is to make industrial robot automation simpler, faster, and broader.",
+    "url": "https://rtr.ai/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "We were founded in 2016 with the goal of transforming how robots and autonomous vehicles move. Today, we’re continuing to transform industrial automation with trailblazing products—and a brilliant team behind it all.",
+    "url": "https://rtr.ai/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Try Resolver for free to learn how industrial AI can reduce your costs, optimize cycle times, and increase your revenue.",
+    "url": "https://rtr.ai/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Co-founder Peter Howard to Serve as Chairman as Realtime Robotics Builds on Momentum With Key Customers in Automotive Manufacturing",
+    "url": "https://rtr.ai/resources/realtime-robotics-names-kevin-carlin-chief-executive-officer-to-lead-companys-next-phase-of-growth/",
+    "pass": 1
+   },
+   {
+    "quote": ", the leader in industrial AI for automated robot system design and deployment, today announced that Kevin Carlin has been appointed Chief Executive Officer, effective immediately. Carlin succeeds Co-founder Peter Howard, who continues as non-executive Chairman of the Board.",
+    "url": "https://rtr.ai/resources/realtime-robotics-names-kevin-carlin-chief-executive-officer-to-lead-companys-next-phase-of-growth/",
+    "pass": 1
+   },
+   {
+    "quote": "Try Resolver for free to learn how industrial AI can reduce your costs, optimize cycle times, and increase your revenue.",
+    "url": "https://rtr.ai/resources/realtime-robotics-names-kevin-carlin-chief-executive-officer-to-lead-companys-next-phase-of-growth/",
+    "pass": 1
+   },
+   {
+    "quote": "ongoing redesign of new robotic workcells and manufacturing lines, as well as handling multiple variants. With Resolver, an organization’s overall costs are reduced while efficiency is improved.",
+    "url": "https://rtr.ai/resources/realtime-robotics-to-debut-resolver-for-the-japanese-market-at-irex-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "Try Resolver for free to learn how industrial AI can reduce your costs, optimize cycle times, and increase your revenue.",
+    "url": "https://rtr.ai/resources/realtime-robotics-to-debut-resolver-for-the-japanese-market-at-irex-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Day 2025: Shaping the Future Through Innovation - Realtime Robotics",
+    "url": "https://rtr.ai/resources/manufacturing-day-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Day 2025: Shaping the Future Through Innovation",
+    "url": "https://rtr.ai/resources/manufacturing-day-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing is the backbone of modern society; it powers everything from the cars we drive to the devices we rely on every day. Yet as industries evolve, the need for skilled workers who can innovate and operate advanced manufacturing systems has never been greater. On",
+    "url": "https://rtr.ai/resources/manufacturing-day-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "manufacturing is at a crossroads",
+    "url": "https://rtr.ai/resources/manufacturing-day-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "The annual Manufacturing Day celebration reminds us that every role in this ecosystem matters. Whether you’re an engineer, a technician, or a problem solver exploring process improvements, the work you do contributes to innovation, efficiency, and resilience. And with the integration of robotics, these roles are more engaging, creative, and impactful than ever.",
+    "url": "https://rtr.ai/resources/manufacturing-day-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "For students exploring career paths, now is the perfect time to consider the possibilities within manufacturing and automation. Manufacturing roles are opportunities to be part of the next generation of innovators who will design, build, and transform the products and systems that define our world.",
+    "url": "https://rtr.ai/resources/manufacturing-day-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "Here at Realtime Robotics, we’re proud to support a manufacturing future where humans and robots collaborate seamlessly, and where careers are as dynamic and diverse as the technologies we develop. Here’s to the future!",
+    "url": "https://rtr.ai/resources/manufacturing-day-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "Try Resolver for free to learn how industrial AI can reduce your costs, optimize cycle times, and increase your revenue.",
+    "url": "https://rtr.ai/resources/manufacturing-day-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "Read 4 Realtime Robotics reviews and testimonials from customers, explore case studies and customer success stories, and watch customer videos to see why companies chose Realtime Robotics as their Industrial Automation Software",
+    "url": "https://www.featuredcustomers.com/vendor/realtime-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Automation Software",
+    "url": "https://www.featuredcustomers.com/vendor/realtime-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "\"At Ford, we want to drive the future of manufacturing excellence. Realtime's unparalleled solution enables adaptability and efficiency in our processes, and we are excited to push the boundaries of …",
+    "url": "https://www.featuredcustomers.com/vendor/realtime-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/realtime-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced Manufacturing",
+    "url": "https://pitchbook.com/profiles/company/187548-76",
+    "pass": 3
+   },
+   {
+    "quote": "Automation Machinery Manufacturing",
+    "url": "https://prospeo.io/c/realtime-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Robotics, Industrial Automation, Simulation, Autonomous Vehicles, Motion Planning",
+    "url": "https://prospeo.io/c/realtime-robotics-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Realtime RoboticsがiREX 2025にてResolverを日本市場デビュ",
+    "url": "https://rtr.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "iREX RTRブース (W4-61) でResolverの体験型デモを展示 BOSTON & TOKYO–（ビジネスワイヤ） — iREX 2025 — 産業用ロボットの自動動作計画、リアルタイム制御、最適化のトップランナーであるRealtime Roboticsは本日、iREX 2025でのResolver日本市場デビューをアナウンスしました",
+    "url": "https://rtr.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Peter has also been integral in the creation and launch of hundreds of innovative products as an industry leader in outsourced R&D and manufacturing services businesses based in the US, Japan, France, the Netherlands, Singapore, and China. Peter holds an MS degree from MIT in Management, and a Professional Director Certification from the American College of Corporate Directors.",
+    "url": "https://rtr.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Realtime RoboticsがiREX 2025にてResolverを日本市場デビュ - Realtime Robotics",
+    "url": "https://rtr.ai/resources/realtime-robotics-to-debut-resolver-for-the-japanese-market-at-irex-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "Realtime RoboticsがiREX 2025にてResolverを日本市場デビュ",
+    "url": "https://rtr.ai/resources/realtime-robotics-to-debut-resolver-for-the-japanese-market-at-irex-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "BOSTON & TOKYO–（ビジネスワイヤ） —",
+    "url": "https://rtr.ai/resources/realtime-robotics-to-debut-resolver-for-the-japanese-market-at-irex-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "このたび、日本の皆様にResolverを体験いただけることをとても楽しみにしております」",
+    "url": "https://rtr.ai/resources/realtime-robotics-to-debut-resolver-for-the-japanese-market-at-irex-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "12月3日から6日まで東京ビッグサイトで開催されるiREX RTRブース（W4-61）で、体験型のロボットデモをぜひご覧ください",
+    "url": "https://rtr.ai/resources/realtime-robotics-to-debut-resolver-for-the-japanese-market-at-irex-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "Realtime Robotics to Debut Resolver for the Japanese Market at iREX 2025",
+    "url": "https://rtr.ai/resources/realtime-robotics-to-debut-resolver-for-the-japanese-market-at-irex-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "in the Japanese market, the company’s cloud-based solution that dramatically accelerates an organization’s design, programming, and commissioning of robotic workcells, while decreasing its time-to-market.",
+    "url": "https://rtr.ai/resources/realtime-robotics-to-debut-resolver-for-the-japanese-market-at-irex-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "To learn more and see the interactive Resolver demo, please visit iREX booth W4-61 throughout the event, which is taking place from December 3-6, 2025 in Tokyo.",
+    "url": "https://rtr.ai/resources/realtime-robotics-to-debut-resolver-for-the-japanese-market-at-irex-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "Koto, Japan",
+    "url": "https://pitchbook.com/profiles/company/187548-76",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Try Resolver for free to learn how industrial AI can reduce your costs, optimize cycle times, and increase your revenue.",
+    "url": "https://rtr.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Realtime Robotics officially hits 25 employees and celebrates by moving into its own office.",
+    "url": "https://rtr.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Past roles have included entrepreneur-CEO, investor, and board director. As CEO, Peter has founded and successfully grown four previous companies, leading two to IPOs, one to strategic sale, and another to a major technology license.",
+    "url": "https://rtr.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Try Resolver for free to learn how industrial AI can reduce your costs, optimize cycle times, and increase your revenue.",
+    "url": "https://rtr.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Try Resolver for free to learn how industrial AI can reduce your costs, optimize cycle times, and increase your revenue.",
+    "url": "https://rtr.ai/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Try Resolver for free to learn how industrial AI can reduce your costs, optimize cycle times, and increase your revenue.",
+    "url": "https://rtr.ai/resources/realtime-robotics-names-kevin-carlin-chief-executive-officer-to-lead-companys-next-phase-of-growth/",
+    "pass": 1
+   },
+   {
+    "quote": "Try Resolver for free to learn how industrial AI can reduce your costs, optimize cycle times, and increase your revenue.",
+    "url": "https://rtr.ai/resources/realtime-robotics-to-debut-resolver-for-the-japanese-market-at-irex-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "For students exploring career paths, now is the perfect time to consider the possibilities within manufacturing and automation. Manufacturing roles are opportunities to be part of the next generation of innovators who will design, build, and transform the products and systems that define our world.",
+    "url": "https://rtr.ai/resources/manufacturing-day-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "Try Resolver for free to learn how industrial AI can reduce your costs, optimize cycle times, and increase your revenue.",
+    "url": "https://rtr.ai/resources/manufacturing-day-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "“The technology being developed by Realtime Robotics is game-changing, and we’re proud to be part of this investment through Toyota AI Ventures. We share Realtime’s commitment to enabling robotic systems …",
+    "url": "https://www.featuredcustomers.com/vendor/realtime-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/realtime-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/187548-76",
+    "pass": 3
+   },
+   {
+    "quote": "Corporate Backed or Acquired",
+    "url": "https://pitchbook.com/profiles/company/187548-76",
+    "pass": 3
+   },
+   {
+    "quote": "Realtime Robotics has 51 total employees.",
+    "url": "https://pitchbook.com/profiles/company/187548-76",
+    "pass": 3
+   },
+   {
+    "quote": "What is Realtime Robotics’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/187548-76",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Realtime Robotics is",
+    "url": "https://pitchbook.com/profiles/company/187548-76",
+    "pass": 3
+   },
+   {
+    "quote": "Realtime Robotics Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/realtime-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Realtime Robotics Revenue",
+    "url": "https://prospeo.io/c/realtime-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Realtime Robotics",
+    "url": "https://prospeo.io/c/realtime-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/realtime-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/realtime-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/realtime-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Realtime Robotics?",
+    "url": "https://prospeo.io/c/realtime-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Realtime Robotics generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/realtime-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/realtime-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/realtime-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Realtime Robotics have?",
+    "url": "https://prospeo.io/c/realtime-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/realtime-robotics-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Realtime Robotics Inc. | 海外有望企業情報 - J-Bridge：連携・協業... — J-Bridge：連携・協業のためのビジネスプラットフォーム 海外有望企業情報 Realtime Robotics Inc. 面談申し込みフォーム 2026年4月1日時点 業種 IT、製造業 技術 AI、ロボティクス/ドローン 国・地域 米国 設立年 2016年",
+    "url": "https://www.jetro.go.jp/j-bridge/companies/2024/realtime_robotics.html",
+    "pass": 3
+   },
+   {
+    "quote": "確実で最適なロボット動作を自動的／効率的に構築する Realtime Robot... — Realtime Roboticsのソリューションの特徴 ロボットオペレーションをデジタル検証 潜在的な動作エラーをシミュレーション上で早期発見、修正することにより、ロボット動作検証にかかる時間を劇的に短縮します。",
+    "url": "https://www.nexty-ele.com/product-info/realtime-robotics_robot/",
+    "pass": 3
+   },
+   {
+    "quote": "Realtime Robotics is Big in Japan! - Realtime Robotics — Sep 27, 2021 · Realtime already works with customers and partners such as FANUC, Kawasaki, Mitsubishi Electric, Siemens Digital Industries Software, and Yaskawa in Japan. The full news release announcing the office opening is available here: in English and Japanese. We’ve included some photos below to give you an idea of what the office spac",
+    "url": "https://rtr.ai/resources/realtime-robotics-is-big-in-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Realtime Robotics — Realtime Robotics is redefining how robots are deployed. Simulate, test, and optimize robotic systems in parallel — making automation accessible to all.",
+    "url": "https://rtr.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の産業用ロボット市場におけるAIソリューション投資の未来 | サク... — サクセスストーリー 日本の産業用ロボット市場におけるAIソリューション投資の未来 Realtime Roboticsはマサチューセッツ州ボストンを拠点とするAIソリューション開発企業であり、産業用ロボットシステム開発の簡略化に注力している。",
+    "url": "https://www.jetro.go.jp/invest/investment_environment/success_stories/realtime_robotics.html",
+    "pass": 3
+   },
+   {
+    "quote": "Realtime Roboticsが Resolver（リゾルバー）をついに正式リリース！ ... — May 28, 2025 · Realtime Roboticsが Resolver（リゾルバー）をついに正式リリース！ 世界で唯一、複数台ロボットセルを対象に「究極的なサイクルタイム短縮」を実現するソリューションをご紹介します。",
+    "url": "https://www.nexty-ele.com/exhibitions/100085/",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies Featuring Realtime Robotics as the Customer — Explore case studies featuring Realtime Robotics as the customer — learn how vendors and partners helped Realtime Robotics solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/realtime-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Realtime Robotics - Revolutionizing Manufacturing Automation — Realtime Robotics is redefining how robots are deployed. Simulate, test, and optimize robotic systems in parallel — making automation accessible to all.",
+    "url": "https://rtr.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Application of Realtime Robotics platform to execute ... — Jan 1, 2022 · The adoption of the Re- altime Robotics platform allows to control in real-time the trajectories of both the industrial and collaborative robots, enabling the possibility to exploit the former even in the presence of a human operator, and thus leading to reduced costs, higher accuracy and higher stiffness, which are all limit",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1877050922003465",
+    "pass": 3
+   },
+   {
+    "quote": "4 Realtime Robotics Customer Reviews & References — Learn more about Realtime Robotics - use cases, approaches, & end results from real customers; read customer reviews including 4 testimonials, videos, and case studies.",
+    "url": "https://www.featuredcustomers.com/vendor/realtime-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Realtime Robotics 2026 Company Profile: Valuation, Funding ...Realtime Robotics Revenue, Funding & Valuation - prospeo.ioRealtime Robotics - 2026 Company Profile, Team, Funding ...Realtime Robotics - 2026 Company Profile, Funding | The ...Realtime Robotics, Inc. Revenue 2025: $5.7M Est.Realtime Robotics Funding: How Much Did They Raise & Key ...Realtime Robotics Revenue, Growth & Competitor Profil",
+    "url": "https://pitchbook.com/profiles/company/187548-76",
+    "pass": 3
+   },
+   {
+    "quote": "Realtime Robotics Revenue, Funding & Valuation - prospeo.io — Realtime Robotics has revenue of $2,000,000, estimated valuation of $6,400,000, $30,700,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/realtime-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Realtime Robotics - 2026 Company Profile, Team, Funding ... — Mar 15, 2026 · Realtime Robotics is a series B company based in Boston (United States), founded in 2016 by George Konidaris, Will Floyd Jones and Daniel Sorin. It operates as a Developer of industrial AI software for robotic workcell automation solutions. Realtime Robotics has raised $86.3M in funding from investors like Mitsubishielect",
+    "url": "https://tracxn.com/d/companies/realtimerobotics/__rLbqp95v2CNWfj7a8mC93wVyOdVzI9E07__7iLOOBNk",
+    "pass": 3
+   },
+   {
+    "quote": "Realtime Robotics - 2026 Company Profile, Funding | The ... — Oct 15, 2026 · Realtime Robotics is an Industrial Goods & Manufacturing company based in Boston (United States) founded in 2016 by Sean Murray, Daniel Sorin, George Konidaris, and Will Floyd Jones. A processor for robot motion planning is developed. Realtime Robotics has raised $99.87 million across 8 funding rounds from investors inclu",
+    "url": "https://www.thecompanycheck.com/company/b/realtime-robotics/odtocls6np4enfuk6",
+    "pass": 3
+   },
+   {
+    "quote": "Realtime Robotics, Inc. Revenue 2025: $5.7M Est. — Aug 10, 2026 · Realtime Robotics, Inc. 2025 estimated revenue: $5.7M. 52 employees. Industry: Business Process Simulation Software. Founded 2016. Updated Aug 10, 2026.",
+    "url": "https://getlatka.com/companies/rtr.ai",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/realtime-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/realtime-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/187548-76",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/realtime-robotics-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Realtime Robotics (@realtime_i) / Posts / X Realtime Robotics' Resolver has been named the “Most Innovative Production Planning & Scheduling Software” of 2025 by Manufacturing Today! Huge thanks to our team, partners and customers who make innovation possible every day.",
+    "url": "https://x.com/realtime_i",
+    "pass": 3
+   },
+   {
+    "quote": "realtime ROBOTICS (@rt_ROBOTICS) / X 22 followers · 11 following. Paris, France. Joined Feb 2017. See the latest conversations with @rt_ROBOTICS",
+    "url": "https://x.com/rt_robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Realtime Robotics Realtime Robotics (@realtime_i). 233 views. We're at #Automate2025 this week, and we're ready to introduce everyone to Resolver, our groundbreaking, cloud-based solution that transforms the design and deployment of robotic workcells!",
+    "url": "https://x.com/realtime_i/status/1921954368544285051",
+    "pass": 3
+   },
+   {
+    "quote": "Realtime Robotics (@realtime_i) / Posts / X Oct 31, 2017 · 🌟 Explore a collaborative #PoC initiative with Mitsubishi Electric and Realtime Robotics ( @realtime_i) that tackles virtual commissioning challenges. Unlock efficiencies and drive innovation in manufacturing!",
+    "url": "https://x.com/realtime_i",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Realtime Robotics, Inc. - LinkedIn Realtime Robotics, Inc. | 20,752 followers on LinkedIn. automating automation | Realtime has invented a specialized processor for generating safe robot motion plans in micro-seconds, enabling ...",
+    "url": "https://www.linkedin.com/company/realtimerobotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Realtime Robotics - LinkedIn Realtime Robotics | 2,083 followers on LinkedIn. Drone innovations to advance humanity. | Real-time Robotics (RtR) is a California-based company. Our mission is to invent and innovate drone ...",
+    "url": "https://www.linkedin.com/company/realtime-robotics-vietnam",
+    "pass": 3
+   },
+   {
+    "quote": "Realtime Robotics, Inc. - LinkedIn Realtime Robotics, Inc. | LinkedInのフォロワー数20,734人。automating automation | Realtime has invented a specialized processor for generating safe robot motion plans in micro-seconds, enabling robots to function in unstructured, collaborative work-spaces, reacting to other motions as soon as they are perceived",
+    "url": "https://jp.linkedin.com/company/realtimerobotics",
+    "pass": 3
+   },
+   {
+    "quote": "Quoc Luong - Founder and CEO at Realtime Robotics | LinkedInAbout | Company, Mission & Team | Real-time Robotics | NDAA ...New Realtime Robotics CEO wants to build the 'factory of the ...Realtime Robotics Names Kevin Carlin Chief Executive Officer ... Founder and CEO at Realtime Robotics · 1. INNOVATION: 1.1 Inventor of Hera (patent pending), a backpack-sized drone that improves lift capacity by m",
+    "url": "https://www.linkedin.com/in/quoc-luong-3140461a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Realtime Robotics, Inc. | Boston MA - FacebookRealtime Robotics | Castro Valley CA - FacebookRealtime Robotics - FacebookRealtime Robotics added a new photo. - Realtime RoboticsOn December 10, 2024, Real-Time... - Realtime Robotics ...RtRobotics | Thủ Đức - FacebookThe full story of our journey to bring... - Realtime Robotics ... Dec 8, 2025 · Realtime Robotics, Inc., Boston. 1,170 followers · 1 t",
+    "url": "https://www.facebook.com/realtimerobotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Realtime Robotics | Castro Valley CA - FacebookRealtime Robotics - FacebookRealtime Robotics added a new photo. - Realtime RoboticsOn December 10, 2024, Real-Time... - Realtime Robotics ...RtRobotics | Thủ Đức - FacebookThe full story of our journey to bring... - Realtime Robotics ... Oct 22, 2026 · Realtime Robotics, Castro Valley. 1,899 followers · 12 talking about this. RtRobotics is a U.S owne",
+    "url": "https://www.facebook.com/rtrobotics.official/",
+    "pass": 3
+   },
+   {
+    "quote": "Realtime Robotics - FacebookRealtime Robotics added a new photo. - Realtime RoboticsOn December 10, 2024, Real-Time... - Realtime Robotics ...RtRobotics | Thủ Đức - FacebookThe full story of our journey to bring... - Realtime Robotics ... Oct 8, 2019 · En mixant de la vidéo, des robots des drones et des dispositifs interactifs, le résultat est une combinaison parfaite entre l’art du spectacle et l",
+    "url": "https://www.facebook.com/rtRobotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Realtime Robotics added a new photo. - Realtime Robotics Nov 19, 2025 · Realtime Robotics added a new photo. 👏Congratulations to the GeoCue team on a milestone we're honored to be part of! GeoCue TrueView LiDAR payloads are now flying on HERA and VEGA. GeoCue's reputation for survey-grade LiDAR and end-to-end data processing is exactly why this integration matters to our customers. Together, we're",
+    "url": "https://www.facebook.com/rtrobotics.official/photos/830240262942050/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://rtr.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rtr.ai/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rtr.ai/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rtr.ai/resources/realtime-robotics-names-kevin-carlin-chief-executive-officer-to-lead-companys-next-phase-of-growth/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rtr.ai/resources/realtime-robotics-to-debut-resolver-for-the-japanese-market-at-irex-2025/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rtr.ai/resources/manufacturing-day-2025/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://rtr.ai/wp-content/uploads/2025/07/AdobeStock_287866501-scaled.jpeg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.jetro.go.jp/j-bridge/companies/2024/realtime_robotics.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nexty-ele.com/product-info/realtime-robotics_robot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://e-shop.robotis.co.jp/page/distributors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://itsim.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://realglobe.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/j-bridge/companies/2024/realtime_robotics.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nexty-ele.com/product-info/realtime-robotics_robot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/realtime-robotics",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sciencedirect.com/science/article/pii/S1877050922003465",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/realtime-robotics",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/187548-76",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/realtime-robotics-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/realtimerobotics/__rLbqp95v2CNWfj7a8mC93wVyOdVzI9E07__7iLOOBNk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/realtime-robotics/odtocls6np4enfuk6",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/realtime_i",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/rt_robotics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/realtime_i/status/1921954368544285051",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/realtimerobotics/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/realtime-robotics-vietnam",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/realtimerobotics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/realtimerobotics/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/rtrobotics.official/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/rtRobotics/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/rtrobotics.official/photos/830240262942050/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/quoc-luong-3140461a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/realtime_i",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Realtime Robotics 日本 導入",
+   "results": [
+    "https://www.jetro.go.jp/j-bridge/companies/2024/realtime_robotics.html",
+    "https://www.nexty-ele.com/product-info/realtime-robotics_robot/",
+    "https://rtr.ai/resources/realtime-robotics-is-big-in-japan/",
+    "https://rtr.ai/",
+    "https://www.jetro.go.jp/invest/investment_environment/success_stories/realtime_robotics.html",
+    "https://prtimes.jp/main/html/rd/p/000000001.000087776.html",
+    "https://online.logi-biz.com/48196/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Realtime Robotics 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://rtr.ai/",
+    "https://e-shop.robotis.co.jp/page/distributors",
+    "https://itsim.com/",
+    "https://realglobe.jp/",
+    "https://www.realbotics.com/",
+    "https://www.motionlib.com/",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Realtime Robotics Japan",
+   "results": [
+    "https://rtr.ai/resources/realtime-robotics-is-big-in-japan/",
+    "https://rtr.ai/",
+    "https://www.jetro.go.jp/j-bridge/companies/2024/realtime_robotics.html",
+    "https://www.nexty-ele.com/product-info/realtime-robotics_robot/",
+    "https://www.nexty-ele.com/exhibitions/100085/",
+    "https://www.businesswire.com/news/home/20210927005075/en/Realtime-Robotics-Opens-Japan-Office-to-Meet-Growing-Demand-for-Robotic-Motion-Control-Solutions",
+    "https://prtimes.jp/main/html/rd/p/000000001.000087776.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Realtime Robotics manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/customer/realtime-robotics",
+    "https://rtr.ai/",
+    "https://www.sciencedirect.com/science/article/pii/S1877050922003465",
+    "https://www.featuredcustomers.com/vendor/realtime-robotics",
+    "https://link.springer.com/chapter/10.1007/978-94-015-8196-7_9",
+    "https://www.universal-robots.com/case-stories/",
+    "https://www.amd.com/en/resources/case-studies/dexory.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Realtime Robotics white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://www.mycompanyworks.com/reseller"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Realtime Robotics founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/187548-76",
+    "https://prospeo.io/c/realtime-robotics-revenue",
+    "https://tracxn.com/d/companies/realtimerobotics/__rLbqp95v2CNWfj7a8mC93wVyOdVzI9E07__7iLOOBNk",
+    "https://www.thecompanycheck.com/company/b/realtime-robotics/odtocls6np4enfuk6",
+    "https://getlatka.com/companies/rtr.ai",
+    "https://www.zoominfo.com/financial/realtime-robotics-inc/456612763",
+    "https://incfact.com/company/realtimerobotics-boston-ma/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Realtime Robotics",
+   "results": [
+    "https://note.com/cfm_datalab/n/n9a377703f62d?hl=en",
+    "https://note.com/npaka/n/n8aeb9b3e2714?hl=en",
+    "https://note.com/ai_moneylab119/n/n98bc6fbb6509?hl=en",
+    "https://note.com/robosapiens_/n/n0f340b5615ba?hl=en",
+    "https://note.com/george9999/n/n74a55653b1e8",
+    "https://note.com/kawamura_akihiro/n/nccab2a60431b?hl=en",
+    "https://note.com/gifted_snail5503/n/n7805e5bd0e2c?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Realtime Robotics",
+   "results": [
+    "https://x.com/realtime_i",
+    "https://x.com/rt_robotics",
+    "https://x.com/realtime_i/status/1921954368544285051",
+    "https://x.com/i2rt_robotics",
+    "https://x.com/rlrobotics",
+    "https://x.com/RTIsimulators",
+    "https://x.com/dimentary/status/2101018760371171420"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Realtime Robotics",
+   "results": [
+    "https://www.linkedin.com/company/realtimerobotics/",
+    "https://www.linkedin.com/company/realtime-robotics-vietnam",
+    "https://jp.linkedin.com/company/realtimerobotics",
+    "https://vn.linkedin.com/company/realtimerobotics06112017",
+    "https://www.linkedin.com/in/villelehtonen",
+    "https://www.linkedin.com/in/quoc-luong-3140461a",
+    "https://www.linkedin.com/in/pmhoward"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Realtime Robotics",
+   "results": [
+    "https://www.facebook.com/realtimerobotics/",
+    "https://www.facebook.com/rtrobotics.official/",
+    "https://www.facebook.com/rtRobotics/",
+    "https://www.facebook.com/rtrobotics.official/photos/830240262942050/",
+    "https://www.facebook.com/rtrobotics.official/posts/on-december-10-2024-real-time-robotics-rtr-had-the-honor-of-welcoming-us-consul-/830241059608637/",
+    "https://www.facebook.com/RtRofficial2021/",
+    "https://www.facebook.com/rtrobotics.official/posts/the-full-story-of-our-journey-to-bring-hera-to-the-world-by-mr-quoc-luong-ceo-of/176684991630917/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Realtime Robotics note 社長",
+   "results": [
+    "https://rtr.ai/",
+    "https://rtr.ai/resources/realtime-robotics-names-kevin-carlin-chief-executive-officer-to-lead-companys-next-phase-of-growth/",
+    "https://www.linkedin.com/in/quoc-luong-3140461a",
+    "https://rtrobotics.com/about",
+    "https://www.bizjournals.com/boston/news/2026/08/17/realtime-robotics-new-ceo.html",
+    "https://finance.yahoo.com/technology/ai/articles/realtime-robotics-names-kevin-carlin-140200313.html?fr=sycsrp_catchall",
+    "https://rtrobotics.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Realtime Robotics X 投稿",
+   "results": [
+    "https://x.com/realtime_i",
+    "https://rtr.ai/",
+    "https://www.nexty-ele.com/product-info/realtime-robotics_robot/",
+    "https://rtrobotics.com/",
+    "https://x.com/jianglong_ye/status/2116210748536074661",
+    "https://search.yahoo.co.jp/realtime/search/投稿/",
+    "https://zhuanlan.zhihu.com/p/1896268216097026919"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部30頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式6頁／PDF・画像1件／外部30頁・検索12回）"
+ }
+}

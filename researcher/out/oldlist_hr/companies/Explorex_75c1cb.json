@@ -1,0 +1,1341 @@
+{
+ "name": "Explorex",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Logistics / SCM｜未接触",
+ "researched_at": "2026-12-01T04:56:21.944189+00:00",
+ "official_url": "https://explorex.co",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$6M",
+    "url": "https://getlatka.com/companies/explorex",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Exclusivity isn’t a price tag. It’s a shared commitment to the diner.",
+    "url": "https://explorex.co/",
+    "pass": 1
+   },
+   {
+    "quote": "While this approach provides directional insight, it suffers from three fundamental problems:",
+    "url": "https://explorex.co/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "If you're looking for comfort, balance-by-default, or a slow predictable journey — this is not the place. If you are looking for your next 'job' - this is not the place.",
+    "url": "https://explorex.co/careers",
+    "pass": 1
+   },
+   {
+    "quote": "This is a once-in-a-decade problem.",
+    "url": "https://explorex.co/careers",
+    "pass": 1
+   },
+   {
+    "quote": "And problems like this don't get solved with average effort.",
+    "url": "https://explorex.co/careers",
+    "pass": 1
+   },
+   {
+    "quote": "This is a privilege, not a perk",
+    "url": "https://explorex.co/careers",
+    "pass": 1
+   },
+   {
+    "quote": "but because the problem demands it.",
+    "url": "https://explorex.co/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Take pride in doing hard things",
+    "url": "https://explorex.co/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Think in first principles",
+    "url": "https://explorex.co/careers",
+    "pass": 1
+   },
+   {
+    "quote": "You will work on real problems, not slide decks",
+    "url": "https://explorex.co/careers",
+    "pass": 1
+   },
+   {
+    "quote": "It's protected fiercely.",
+    "url": "https://explorex.co/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Catalogue Photographer & Video Grapher",
+    "url": "https://explorex.co/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Bridge OS is not just a POS. It's the operating system that remembers your guests, connects every channel, and protects your revenue — even when staff changes.",
+    "url": "https://explorex.co/solutions/bridge-os",
+    "pass": 1
+   },
+   {
+    "quote": "Most POS systems were built to print bills.",
+    "url": "https://explorex.co/solutions/bridge-os",
+    "pass": 1
+   },
+   {
+    "quote": "Customer history lives in people's heads — not systems",
+    "url": "https://explorex.co/solutions/bridge-os",
+    "pass": 1
+   },
+   {
+    "quote": "One system that remembers every guest, unifies every channel, and protects every rupee — automatically.",
+    "url": "https://explorex.co/solutions/bridge-os",
+    "pass": 1
+   },
+   {
+    "quote": "Staff sees visit count, spend patterns, and preferences",
+    "url": "https://explorex.co/solutions/bridge-os",
+    "pass": 1
+   },
+   {
+    "quote": "Built-In Protection Against Revenue Leakage",
+    "url": "https://explorex.co/solutions/bridge-os",
+    "pass": 1
+   },
+   {
+    "quote": "Which bills are open, printed, or settled",
+    "url": "https://explorex.co/solutions/bridge-os",
+    "pass": 1
+   },
+   {
+    "quote": "It's the system that remembers your guests, protects your revenue, and scales hospitality — without compromise.",
+    "url": "https://explorex.co/solutions/bridge-os",
+    "pass": 1
+   },
+   {
+    "quote": "Kitchen Display System (KDS) | AI-Powered Prep Time Tracking | Explorex",
+    "url": "https://explorex.co/solutions/kds",
+    "pass": 1
+   },
+   {
+    "quote": "automatically learns prep times",
+    "url": "https://explorex.co/solutions/kds",
+    "pass": 1
+   },
+   {
+    "quote": "The Problem With Traditional KDS Systems",
+    "url": "https://explorex.co/solutions/kds",
+    "pass": 1
+   },
+   {
+    "quote": "Require manual prep time input",
+    "url": "https://explorex.co/solutions/kds",
+    "pass": 1
+   },
+   {
+    "quote": "AI/ML-driven prep time analysis",
+    "url": "https://explorex.co/solutions/kds",
+    "pass": 1
+   },
+   {
+    "quote": "No Manual Prep Time Setup. Ever.",
+    "url": "https://explorex.co/solutions/kds",
+    "pass": 1
+   },
+   {
+    "quote": "Continuously updates average prep times per dish, per session",
+    "url": "https://explorex.co/solutions/kds",
+    "pass": 1
+   },
+   {
+    "quote": "Automatic Prep Time Intelligence (AI/ML Powered)",
+    "url": "https://explorex.co/solutions/kds",
+    "pass": 1
+   },
+   {
+    "quote": "Builds dynamic prep-time benchmarks over time",
+    "url": "https://explorex.co/solutions/kds",
+    "pass": 1
+   },
+   {
+    "quote": "True dish-level prep time insights",
+    "url": "https://explorex.co/solutions/kds",
+    "pass": 1
+   },
+   {
+    "quote": "Data that improves automatically as volume increases",
+    "url": "https://explorex.co/solutions/kds",
+    "pass": 1
+   },
+   {
+    "quote": "Improves accountability",
+    "url": "https://explorex.co/solutions/kds",
+    "pass": 1
+   },
+   {
+    "quote": "Drives measurable service improvements",
+    "url": "https://explorex.co/solutions/kds",
+    "pass": 1
+   },
+   {
+    "quote": "Multiple prep stations",
+    "url": "https://explorex.co/solutions/kds",
+    "pass": 1
+   },
+   {
+    "quote": "Multiple production centers",
+    "url": "https://explorex.co/solutions/kds",
+    "pass": 1
+   },
+   {
+    "quote": "Average prep time per dish",
+    "url": "https://explorex.co/solutions/kds",
+    "pass": 1
+   },
+   {
+    "quote": "Prep time variation by meal session",
+    "url": "https://explorex.co/solutions/kds",
+    "pass": 1
+   },
+   {
+    "quote": "Better data leads to:",
+    "url": "https://explorex.co/solutions/kds",
+    "pass": 1
+   },
+   {
+    "quote": "BridgeOS brings inventory, recipes, procurement, and vendor workflows into a single, connected system — built ground-up for multi-outlet, high-volume restaurants.",
+    "url": "https://explorex.co/solutions/inventory",
+    "pass": 1
+   },
+   {
+    "quote": "BridgeOS goes further — connecting recipes, procurement, GRNs, and consumption in real time.",
+    "url": "https://explorex.co/solutions/inventory",
+    "pass": 1
+   },
+   {
+    "quote": "Sub-recipes (for bases, mixes, sauces, preps)",
+    "url": "https://explorex.co/solutions/inventory",
+    "pass": 1
+   },
+   {
+    "quote": "Perfect for finance, procurement heads, and owners.",
+    "url": "https://explorex.co/solutions/inventory",
+    "pass": 1
+   },
+   {
+    "quote": "Approval flows (if required)",
+    "url": "https://explorex.co/solutions/inventory",
+    "pass": 1
+   },
+   {
+    "quote": "Unit-level precision (kg, ml, pcs, etc.)",
+    "url": "https://explorex.co/solutions/inventory",
+    "pass": 1
+   },
+   {
+    "quote": "Inventory loss doesn't happen at billing. It happens silently — during prep, portioning, wastage, pilferage, and poor recipe adherence.",
+    "url": "https://explorex.co/solutions/consumption-analytics",
+    "pass": 1
+   },
+   {
+    "quote": "Possible pilferage or process gaps",
+    "url": "https://explorex.co/solutions/consumption-analytics",
+    "pass": 1
+   },
+   {
+    "quote": "No delayed month-end surprises.",
+    "url": "https://explorex.co/solutions/consumption-analytics",
+    "pass": 1
+   },
+   {
+    "quote": "High-volume prep stations",
+    "url": "https://explorex.co/solutions/consumption-analytics",
+    "pass": 1
+   },
+   {
+    "quote": "track procurement accuracy",
+    "url": "https://explorex.co/solutions/consumption-analytics",
+    "pass": 1
+   },
+   {
+    "quote": "Protect margins at scale",
+    "url": "https://explorex.co/solutions/consumption-analytics",
+    "pass": 1
+   },
+   {
+    "quote": "For Finance & Ops Heads",
+    "url": "https://explorex.co/solutions/consumption-analytics",
+    "pass": 1
+   },
+   {
+    "quote": "Built for Scale, Not Spreadsheets",
+    "url": "https://explorex.co/solutions/consumption-analytics",
+    "pass": 1
+   },
+   {
+    "quote": "Get real-time consumption analytics that protect your margins.",
+    "url": "https://explorex.co/solutions/consumption-analytics",
+    "pass": 1
+   },
+   {
+    "quote": "Orders, prep, service, consumption",
+    "url": "https://explorex.co/solutions/reports-analytics",
+    "pass": 1
+   },
+   {
+    "quote": "Explorex Insights present data the way product, business, and data teams at leading tech companies consume it — structured, layered, and actionable.",
+    "url": "https://explorex.co/solutions/reports-analytics",
+    "pass": 1
+   },
+   {
+    "quote": "Improving menu stickiness",
+    "url": "https://explorex.co/solutions/reports-analytics",
+    "pass": 1
+   },
+   {
+    "quote": "Designing smarter promotions",
+    "url": "https://explorex.co/solutions/reports-analytics",
+    "pass": 1
+   },
+   {
+    "quote": "Because retention is built on insight, not discounts.",
+    "url": "https://explorex.co/solutions/reports-analytics",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you run a single premium restaurant, a high-volume bar or brewery, a multi-outlet brand, or a growing chain — Explorex Reports & Analytics scale with you.",
+    "url": "https://explorex.co/solutions/reports-analytics",
+    "pass": 1
+   },
+   {
+    "quote": "One-time scan validation prevents duplicate entries and ensures pass authenticity.",
+    "url": "https://explorex.co/solutions/xpass",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Explorex goes beyond billing and inventory—driving new footfall, lifting average ticket size and turning every diner into repeat revenue.",
+    "url": "https://explorex.co/",
+    "pass": 1
+   },
+   {
+    "quote": "From Assumed Attribution to Verifiable Revenue Intelligence",
+    "url": "https://explorex.co/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "No direct linkage between campaigns, actual orders, and revenue",
+    "url": "https://explorex.co/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "“Did this campaign truly drive revenue—or would this guest have come anyway?”",
+    "url": "https://explorex.co/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "You will look back and know you were part of something that mattered",
+    "url": "https://explorex.co/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Bridge OS is not just a POS. It's the operating system that remembers your guests, connects every channel, and protects your revenue — even when staff changes.",
+    "url": "https://explorex.co/solutions/bridge-os",
+    "pass": 1
+   },
+   {
+    "quote": "Bridge OS seamlessly unifies all your revenue channels into a single live system.",
+    "url": "https://explorex.co/solutions/bridge-os",
+    "pass": 1
+   },
+   {
+    "quote": "Built-In Protection Against Revenue Leakage",
+    "url": "https://explorex.co/solutions/bridge-os",
+    "pass": 1
+   },
+   {
+    "quote": "It's the system that remembers your guests, protects your revenue, and scales hospitality — without compromise.",
+    "url": "https://explorex.co/solutions/bridge-os",
+    "pass": 1
+   },
+   {
+    "quote": "Goods Receipt Notes in BridgeOS don't just record arrivals — they update stock, close POs, and trigger inventory movement.",
+    "url": "https://explorex.co/solutions/inventory",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue, covers, and trends",
+    "url": "https://explorex.co/solutions/reports-analytics",
+    "pass": 1
+   },
+   {
+    "quote": "Sales & revenue reports",
+    "url": "https://explorex.co/solutions/reports-analytics",
+    "pass": 1
+   },
+   {
+    "quote": "Monitor sales, redemptions, and revenue in real-time",
+    "url": "https://explorex.co/solutions/xpass",
+    "pass": 1
+   },
+   {
+    "quote": "Built as Part of the Explorex Operating System",
+    "url": "https://explorex.co/solutions/production-planning",
+    "pass": 1
+   },
+   {
+    "quote": "Know how crowded a venue is before you arrive: Chill, Filling Fast, or Running Hot.",
+    "url": "https://explorex.co/solutions/elite",
+    "pass": 1
+   },
+   {
+    "quote": "Drive revenue and efficiency with Elite",
+    "url": "https://explorex.co/solutions/elite",
+    "pass": 1
+   },
+   {
+    "quote": "Clyro captures verified diner data automatically, maps diners to their actual orders, and measures real revenue impact per campaign — not just messages sent.",
+    "url": "https://explorex.co/solutions/clyro",
+    "pass": 1
+   },
+   {
+    "quote": "Campaign success is measured by 'messages sent', not revenue earned",
+    "url": "https://explorex.co/solutions/clyro",
+    "pass": 1
+   },
+   {
+    "quote": "Incremental revenue generated",
+    "url": "https://explorex.co/solutions/clyro",
+    "pass": 1
+   },
+   {
+    "quote": "Real campaign data showing verified revenue impact",
+    "url": "https://explorex.co/solutions/clyro",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue-backed verification",
+    "url": "https://explorex.co/solutions/clyro",
+    "pass": 1
+   },
+   {
+    "quote": "Part of the Explorex Operating System",
+    "url": "https://explorex.co/solutions/clyro",
+    "pass": 1
+   },
+   {
+    "quote": "It is a revenue intelligence system for restaurants.",
+    "url": "https://explorex.co/solutions/clyro",
+    "pass": 1
+   },
+   {
+    "quote": "Clyro Reachouts | New Diner Acquisition with Measurable ROI | Explorex",
+    "url": "https://explorex.co/solutions/clyro-reachouts",
+    "pass": 1
+   },
+   {
+    "quote": "Measure actual visits and revenue",
+    "url": "https://explorex.co/solutions/clyro-reachouts",
+    "pass": 1
+   },
+   {
+    "quote": "Verified revenue, not estimates",
+    "url": "https://explorex.co/solutions/clyro-reachouts",
+    "pass": 1
+   },
+   {
+    "quote": "Actual dine-in revenue",
+    "url": "https://explorex.co/solutions/clyro-reachouts",
+    "pass": 1
+   },
+   {
+    "quote": "ROI = Revenue ÷ Amount Spent",
+    "url": "https://explorex.co/solutions/clyro-reachouts",
+    "pass": 1
+   },
+   {
+    "quote": "No revenue attribution",
+    "url": "https://explorex.co/solutions/clyro-reachouts",
+    "pass": 1
+   },
+   {
+    "quote": "High acquisition cost",
+    "url": "https://explorex.co/solutions/clyro-reachouts",
+    "pass": 1
+   },
+   {
+    "quote": "This is new-footfall acquisition.",
+    "url": "https://explorex.co/solutions/clyro-reachouts",
+    "pass": 1
+   },
+   {
+    "quote": "No clear revenue attribution",
+    "url": "https://explorex.co/solutions/clyro-reachouts",
+    "pass": 1
+   },
+   {
+    "quote": "POS-level revenue attribution",
+    "url": "https://explorex.co/solutions/clyro-reachouts",
+    "pass": 1
+   },
+   {
+    "quote": "Higher-intent acquisition without rising ad costs.",
+    "url": "https://explorex.co/solutions/clyro-reachouts",
+    "pass": 1
+   },
+   {
+    "quote": "Every unrecorded pour is revenue walking out the door. Manual tracking can't keep up with peak hour volume.",
+    "url": "https://explorex.co/solutions/breweries",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Leakage During Events",
+    "url": "https://explorex.co/solutions/breweries",
+    "pass": 1
+   },
+   {
+    "quote": "Explorex Revenue 2024: $9.4M Est., $6M Raised",
+    "url": "https://getlatka.com/companies/explorex",
+    "pass": 3
+   },
+   {
+    "quote": "Explorex has not published its revenue. GetLatka estimates it at about $9.4M a year (October 2024).",
+    "url": "https://getlatka.com/companies/explorex",
+    "pass": 3
+   },
+   {
+    "quote": "All 3 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/explorex",
+    "pass": 3
+   },
+   {
+    "quote": "Explorex CEO, founders & employees",
+    "url": "https://getlatka.com/companies/explorex",
+    "pass": 3
+   },
+   {
+    "quote": "Mainak Sarkar founded Explorex in 2020 and runs it as CEO. Explorex had 60 employees (December 2024, LinkedIn), down from 103 a year earlier.",
+    "url": "https://getlatka.com/companies/explorex",
+    "pass": 3
+   },
+   {
+    "quote": "What is Explorex's revenue?",
+    "url": "https://getlatka.com/companies/explorex",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Explorex's revenue at about",
+    "url": "https://getlatka.com/companies/explorex",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Explorex have?",
+    "url": "https://getlatka.com/companies/explorex",
+    "pass": 3
+   },
+   {
+    "quote": "employees in December 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/explorex",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/explorex",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/explorex",
+    "pass": 3
+   },
+   {
+    "quote": "Explorex Technologies Funding | $9.4M Revenue | Complete Analysis | Extruct AI",
+    "url": "https://www.extruct.ai/hub/explorex-co/",
+    "pass": 3
+   },
+   {
+    "quote": "Explorex: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/Explorex",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/Explorex",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/Explorex",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/Explorex",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/Explorex",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Tiered discounts on Elite helped restaurants increase average bill value by up to 35%, driving higher spend without blanket discounting. This case study analyzes real data across four outlets using Elite’s self-checkout and dynamic discounting engine.",
+    "url": "https://explorex.co/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by top hospitality brands",
+    "url": "https://explorex.co/solutions/bridge-os",
+    "pass": 1
+   },
+   {
+    "quote": "Discounts misused by staff",
+    "url": "https://explorex.co/solutions/bridge-os",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by top hospitality brands",
+    "url": "https://explorex.co/solutions/kds",
+    "pass": 1
+   },
+   {
+    "quote": "Built for Scale. Trusted by High-Volume Restaurants.",
+    "url": "https://explorex.co/solutions/kds",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by top hospitality brands",
+    "url": "https://explorex.co/solutions/inventory",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by top hospitality brands",
+    "url": "https://explorex.co/solutions/consumption-analytics",
+    "pass": 1
+   },
+   {
+    "quote": "Built for operators. Designed like top tech companies analyze their business.",
+    "url": "https://explorex.co/solutions/reports-analytics",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by top hospitality brands",
+    "url": "https://explorex.co/solutions/reports-analytics",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by top hospitality brands",
+    "url": "https://explorex.co/solutions/xpass",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by top hospitality brands",
+    "url": "https://explorex.co/solutions/reservex",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by top hospitality brands",
+    "url": "https://explorex.co/solutions/production-planning",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by top hospitality brands",
+    "url": "https://explorex.co/solutions/elite",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by top hospitality brands",
+    "url": "https://explorex.co/solutions/live-menus-happenings",
+    "pass": 1
+   },
+   {
+    "quote": "Built for operators. Loved by diners.",
+    "url": "https://explorex.co/solutions/live-menus-happenings",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by top hospitality brands",
+    "url": "https://explorex.co/solutions/clyro",
+    "pass": 1
+   },
+   {
+    "quote": "The best brewery management software in India — featuring real-time liquor tracking, keg inventory, taproom POS with QR ordering, GST billing, and Swiggy/Zomato integration. Trusted by 300+ breweries.",
+    "url": "https://explorex.co/solutions/breweries",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by top hospitality brands",
+    "url": "https://explorex.co/solutions/breweries",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by leading restaurants, bars, and hospitality brands across the industry.",
+    "url": "https://explorex.co/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Explorex builds an AI operating system for dining out, branded around restaurant operations rather than generic hospitality software. Its site says the platform connects restaurants, diners, menus, payments, and real-world behavior into one system. The company states it is trusted by 1,000+ outlets processing ₹5,000 Cr+.",
+    "url": "https://www.extruct.ai/hub/explorex-co/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Apply below or email your CV to",
+    "url": "https://explorex.co/careers",
+    "pass": 1
+   },
+   {
+    "quote": "For any kind of query, contact us with the details below.",
+    "url": "https://explorexsa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Subscribe to Email Alerts",
+    "url": "https://explorexsa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Sign up with your email address to receive news and updates",
+    "url": "https://explorexsa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/Explorex",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/Explorex",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "From your brand profile, not Explorex",
+    "url": "https://explorex.co/solutions/clyro-reachouts",
+    "pass": 1
+   },
+   {
+    "quote": "Your brand speaks directly to diners.",
+    "url": "https://explorex.co/solutions/clyro-reachouts",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Explorex — For Investors — Explorex — For Investors Explorex https://explorex.co > investors",
+    "url": "https://explorex.co/investors",
+    "pass": 3
+   },
+   {
+    "quote": "EXPLOREX — EXPLOREX explorexsa.com https://explorexsa.com",
+    "url": "https://explorexsa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Explorex Extreme Film and Expedition School — Explorex Extreme Film and Expedition School explorex.net http://www.explorex.net",
+    "url": "http://www.explorex.net/",
+    "pass": 3
+   },
+   {
+    "quote": "Explorex Revenue 2024: $9.4M Est., $6M Raised - GetLatka — Explorex Revenue 2024: $9.4M Est., $6M Raised - GetLatka GetLatka https://getlatka.com > explorex",
+    "url": "https://getlatka.com/companies/explorex",
+    "pass": 3
+   },
+   {
+    "quote": "Explorex - 2026 Company Profile & Team - Tracxn — Explorex - 2026 Company Profile & Team - Tracxn Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/explorex/__flAete6dv5Dwun960fnfp6A1SVlmOSDtcYnl5nbI5uw",
+    "pass": 3
+   },
+   {
+    "quote": "Explorex Technologies Funding | $9.4M Revenue - Extruct AI — Explorex Technologies Funding | $9.4M Revenue - Extruct AI Extruct AI https://www.extruct.ai > explorex-co",
+    "url": "https://www.extruct.ai/hub/explorex-co/",
+    "pass": 3
+   },
+   {
+    "quote": "Explorex : Revenue , Competitors, Alternatives - Growjo — Explorex : Revenue , Competitors, Alternatives - Growjo Growjo https://growjo.com > Explorex",
+    "url": "https://growjo.com/company/Explorex",
+    "pass": 3
+   },
+   {
+    "quote": "Explorex Valuation & Funding History - Caplight — Explorex Valuation & Funding History - Caplight Caplight https://www.caplight.com > explorex",
+    "url": "https://www.caplight.com/company/explorex",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Explorex (@explorex_inc) / X Explorex (@explorex_inc) / X X https://x.com > explorex_inc",
+    "url": "https://x.com/explorex_inc",
+    "pass": 3
+   },
+   {
+    "quote": "ExploreX ExploreX X https://x.com > ExploreX",
+    "url": "https://x.com/ExploreX",
+    "pass": 3
+   },
+   {
+    "quote": "\"Front or Back? #foryoupageシ # ExploreX #OF #xojanely\" / X \"Front or Back? #foryoupageシ # ExploreX #OF #xojanely\" / X X https://x.com > @xojanels",
+    "url": "https://x.com/xojanels/status/2085951028323856520",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Explorex Technologies, Inc. (YC S20) - LinkedIn Explorex Technologies, Inc. (YC S20) - LinkedIn LinkedIn India https://in.linkedin.com > explorexinc",
+    "url": "https://in.linkedin.com/company/explorexinc",
+    "pass": 3
+   },
+   {
+    "quote": "Mainak Sarkarr - Founder @ Explorex (YC S20) - LinkedIn Mainak Sarkarr - Founder @ Explorex (YC S20) - LinkedIn LinkedIn India https://in.linkedin.com > mainak-expl...",
+    "url": "https://in.linkedin.com/in/mainak-explorex",
+    "pass": 3
+   },
+   {
+    "quote": "ExploreX - LinkedIn ExploreX - LinkedIn LinkedIn https://uk.linkedin.com > explorex-ltd",
+    "url": "https://uk.linkedin.com/company/explorex-ltd",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Travel. explorex - Facebook Travel. explorex - Facebook Facebook https://www.facebook.com > ... > Digital creator",
+    "url": "https://www.facebook.com/p/Travelexplorex-61553199194013/",
+    "pass": 3
+   },
+   {
+    "quote": "Explorex Caravans | Wangara WA - Facebook Explorex Caravans | Wangara WA - Facebook Facebook https://www.facebook.com > explorexcaravans",
+    "url": "https://www.facebook.com/explorexcaravans/",
+    "pass": 3
+   },
+   {
+    "quote": "ExploreX Visa Consultancy (@explorexvisa) - About - Facebook ExploreX Visa Consultancy (@explorexvisa) - About - Facebook Facebook https://www.facebook.com > explorexvisa > about",
+    "url": "https://www.facebook.com/explorexvisa/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Explore X | London - Facebook Explore X | London - Facebook Facebook https://www.facebook.com > ... > Educational Consultant",
+    "url": "https://www.facebook.com/explorexltd/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://explorex.co/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://explorex.co/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://explorex.co/careers",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://explorex.co/solutions/bridge-os",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://explorex.co/solutions/kds",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://explorex.co/solutions/inventory",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://explorex.co/solutions/consumption-analytics",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://explorex.co/solutions/reports-analytics",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://explorex.co/solutions/xpass",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://explorex.co/solutions/reservex",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://explorex.co/solutions/production-planning",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://explorex.co/solutions/elite",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://explorex.co/solutions/live-menus-happenings",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://explorex.co/solutions/clyro",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://explorex.co/solutions/clyro-reachouts",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://explorex.co/solutions/breweries",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://explorex.co/partners",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://event.vmware.com/flow/vmware/eottokyo25/site/page/home",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.garmin.co.jp/event/2022/edge-explore-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://explorexsa.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/chinatravel/comments/1s9kjoq/into_explore_china_anyone_have_experience_with/?tl=ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jll.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.digima-japan.com/knowhow_genre/sales_support/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exploreworldwide.com/destinations/asia/japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.explorer-x.com/japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/japanexploretravel/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://japantravel.navitime.com/en/area/jp/guide/explore/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960YBddU__nv907m8BG1aKn0iXGiXfwa5shuSWysN7qypOrYGeRE",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elisaindustriq.com/resources/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.getmaintainx.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corexcorp.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://customgpt.ai/white-label-software-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pickspace.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/explorex",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/explorex/__flAete6dv5Dwun960fnfp6A1SVlmOSDtcYnl5nbI5uw",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.extruct.ai/hub/explorex-co/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Explorex",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/explorex_inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ExploreX",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/xojanels/status/2085951028323856520",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/explorexinc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/in/mainak-explorex",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/explorex-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Travelexplorex-61553199194013/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/explorexcaravans/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/explorexvisa/about/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/explorexltd/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/explorex_inc",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Explorex 日本 導入",
+   "results": [
+    "https://event.vmware.com/flow/vmware/eottokyo25/site/page/home",
+    "https://explorex.co/investors",
+    "https://www.garmin.co.jp/event/2022/edge-explore-2/",
+    "https://explorexsa.com/",
+    "https://partner.expediagroup.com/ja-jp/resources/blog/ai-at-explore-2026-what-partners-need-to-know",
+    "https://play.google.com/store/apps/details?id=com.stealar.app&hl=ja",
+    "https://explorex.id/",
+    "https://www.koerber.com/ja/solutions/software-and-ai/life-sciences-mes/three-deployment-options",
+    "https://corporate.navitime.co.jp/topics/pr/201701/17_4017.html",
+    "https://explorex.co/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Explorex 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.reddit.com/r/chinatravel/comments/1s9kjoq/into_explore_china_anyone_have_experience_with/?tl=ja",
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://www.jll.com/en-us/",
+    "https://www.digima-japan.com/knowhow_genre/sales_support/",
+    "https://onyxcentersource.com/ja/%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC/",
+    "https://growth-dx.com/solutions/alliance/",
+    "https://www.bgent.net/",
+    "https://digital-business.exa-corp.co.jp/solutions/portal.html",
+    "https://app.jibun-apps.jp/form/a5a6c559-ad19-4ce0-a7f5-96b635b02e7c/new",
+    "https://www.apexb1.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Explorex Japan",
+   "results": [
+    "https://www.exploreworldwide.com/destinations/asia/japan",
+    "https://www.explorer-x.com/japan",
+    "https://www.facebook.com/japanexploretravel/",
+    "https://japantravel.navitime.com/en/area/jp/guide/explore/",
+    "http://www.explorex.net/",
+    "https://explorajapon.com/en/",
+    "https://www.instagram.com/explorejapan.official/",
+    "https://astroexplorex.com/",
+    "https://www.tripadvisor.com/Attraction_Review-g294009-d26686626-Reviews-Explorex_Tourism-Doha.html",
+    "https://explore-japan.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Explorex manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960YBddU__nv907m8BG1aKn0iXGiXfwa5shuSWysN7qypOrYGeRE",
+    "https://www.elisaindustriq.com/resources/customer-stories",
+    "https://www.getmaintainx.com/case-studies",
+    "https://corexcorp.com/case-studies",
+    "https://go.perceptyx.com/customer-stories",
+    "https://www.fleetx.ai/lp/case-studies/home",
+    "https://cxtoday.com/insightful-manufacturing-cx-case-studies",
+    "https://www.casestudies.com/customer/largest-manufacturing-company52",
+    "https://manufacturo.com/resources/case-studies/",
+    "https://explorex.co/case-studies"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Explorex white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://customgpt.ai/white-label-software-to-resell/",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://pickspace.com/partners",
+    "https://www.primelsa.ai/white-label-lsa-software",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://www.linkedin.com/pulse/white-label-software-development-partner-agencies-scale-prem-murmu-mqpjc",
+    "https://www.reddit.com/r/GrowthHacking/comments/1rxruln/using_a_whitelabel_or_reseller_program_to/",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Explorex founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/explorex",
+    "https://tracxn.com/d/companies/explorex/__flAete6dv5Dwun960fnfp6A1SVlmOSDtcYnl5nbI5uw",
+    "https://www.extruct.ai/hub/explorex-co/",
+    "https://growjo.com/company/Explorex",
+    "https://www.caplight.com/company/explorex",
+    "https://getleadwave.io/dossier/explorex",
+    "https://www.ycombinator.com/companies/explorex",
+    "https://restaurantbusinessonline.com/technology/owner-raises-240m-ai-native-restaurant-tech",
+    "https://india.entrepreneur.com/news-and-trends/yc-backed-explorex-raises-5-million-in-seed-funding/437002",
+    "https://prospeo.io/c/explorex-revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com Explorex",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/eager_tiger5557",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/hayakawagomi/n/n682bacc31330"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Explorex",
+   "results": [
+    "https://x.com/explorex_inc",
+    "https://x.com/ExploreX",
+    "https://x.com/xojanels/status/2085951028323856520",
+    "https://x.com/KirkDBorne/status/999487879314329600",
+    "https://x.com/Explorer",
+    "https://x.com/xojanels/status/2088510617766519099",
+    "https://x.com/sarkodie/status/1939258758489907476",
+    "https://x.com/Tobbynho2",
+    "https://x.com/valarr_dohaeris/status/2099344244280553796/photo/1",
+    "https://x.com/TAFFTASTIC_"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com Explorex",
+   "results": [
+    "https://in.linkedin.com/company/explorexinc",
+    "https://in.linkedin.com/in/mainak-explorex",
+    "https://uk.linkedin.com/company/explorex-ltd",
+    "https://in.linkedin.com/in/iampkhan",
+    "https://in.linkedin.com/posts/explorexinc_explorex-partners-activity-7014950249144229888-c9NU",
+    "https://in.linkedin.com/in/zeeshan-khalique-159b80176",
+    "https://in.linkedin.com/jobs/view/graphic-designer-at-explorex-technologies-inc-yc-s20-4094418456",
+    "https://in.linkedin.com/in/shreya-tabjul-98697531b",
+    "https://in.linkedin.com/in/rahul-jaiswal-b51059226",
+    "https://www.linkedin.com/company/explorexinc"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Explorex",
+   "results": [
+    "https://www.facebook.com/p/Travelexplorex-61553199194013/",
+    "https://www.facebook.com/explorexcaravans/",
+    "https://www.facebook.com/explorexvisa/about/",
+    "https://www.facebook.com/explorexltd/",
+    "https://www.facebook.com/explorexbangladeshltd/",
+    "https://www.facebook.com/p/Velisse-Explorex-61581770996266/",
+    "https://www.facebook.com/explorexglobal/",
+    "https://www.facebook.com/explorexvisa/",
+    "https://www.facebook.com/explorexbangladeshltd/about/",
+    "https://www.facebook.com/Explorex1/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "Explorex note 社長",
+   "results": [
+    "https://note.jp/n/n99e8b7430004",
+    "https://x.com/sadaaki",
+    "https://jp.linkedin.com/in/hirofumi-sakamoto-284216138",
+    "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%97%A4%E8%B2%9E%E9%A1%95",
+    "https://note.com/hiroto_inada/n/n52c39157b5c9",
+    "https://team.nipponia.or.jp/note-inc/ceo-message/",
+    "https://www.linkedin.com/posts/upnextglobal_upnext-expandnorthstar-gitex-activity-7389641334879416320-CcZ6",
+    "https://www.takram.com/ja/people/kinya-tagawa",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Explorex X 投稿",
+   "results": [
+    "https://x.com/explorex_inc",
+    "https://www.itmedia.co.jp/news/article/2404/19/1240419196/",
+    "https://www.youtube.com/@explore_x_",
+    "https://www.explorer-x.com/",
+    "https://www.socialmediatoday.com/news/x-formerly-twitter-developing-an-updated-explore-page/712241/",
+    "https://www.facebook.com/explorexltd/",
+    "https://www.instagram.com/explorexbyobm/",
+    "https://www.youtube.com/watch?v=n8AIYBYnUhE",
+    "https://x.com/explore",
+    "https://x.com/ExploreX"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部34頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部34頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部34頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部34頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部34頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部34頁・検索12回）"
+ }
+}

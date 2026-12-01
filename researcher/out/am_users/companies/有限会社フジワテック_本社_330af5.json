@@ -1,0 +1,438 @@
+{
+ "name": "有限会社フジワテック 本社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T04:49:29.706289+00:00",
+ "official_url": "https://www.fujiwa-t.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "伊藤　寿樹（代表取締役）",
+    "url": "https://www.fujiwa-t.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒509-7506 岐阜県恵那市上矢作町1878番地",
+    "url": "https://www.fujiwa-t.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "11名",
+    "url": "https://www.fujiwa-t.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "精密機械器具の製造(木型･鋳物･機械加工・表面処理） 航空機部品・医療機器部品・半導体製造装置部品･ガス流量計 リニアモーター部品などの機械加工",
+    "url": "https://www.fujiwa-t.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要お取引先",
+    "value": "恵那機器株式会社 愛知時計電機株式会社 株式会社小森合金 有限会社金森軽合金 日本ポリマー株式会社 山京インテック株式会社 株式会社東伸",
+    "url": "https://www.fujiwa-t.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "弊社が今まで製作してきた製品の一部を紹介します",
+    "url": "https://www.fujiwa-t.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品一覧 | 岐阜県の医療機器部品・半導体製造装置部品の試作製造（有）フジワテック",
+    "url": "https://www.fujiwa-t.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社が今まで製作してきた製品の一部を紹介します",
+    "url": "https://www.fujiwa-t.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(3)",
+    "url": "https://mono.ipros.com/company/detail/2111413/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様にご満足いただける製品・サービスを短納期対応いたします",
+    "url": "https://mono.ipros.com/company/detail/2111413/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (3)",
+    "url": "https://mono.ipros.com/company/detail/2111413/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "弊社では高い技術力の求められる、鋳物を材料にした試作部品加工が得意です",
+    "url": "https://www.fujiwa-t.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作加工から量産・組立まで一貫生産により、航空機部品・半導体製造部品・医療機器部品・輸送機器部品など様々な分野のお客様のニーズに対応すべく、日々新たな挑戦を行なっています",
+    "url": "https://www.fujiwa-t.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 | 岐阜県の医療機器部品・半導体製造装置部品の試作製造（有）フジワテック",
+    "url": "https://www.fujiwa-t.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "製品一覧 | 岐阜県の医療機器部品・半導体製造装置部品の試作製造（有）フジワテック",
+    "url": "https://www.fujiwa-t.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "機械設備 | 岐阜県の医療機器部品・半導体製造装置部品の試作製造（有）フジワテック",
+    "url": "https://www.fujiwa-t.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "複合加工機NTX-1000を導入しました | 岐阜県の医療機器部品・半導体製造装置部品の試作製造（有）フジワテック",
+    "url": "https://www.fujiwa-t.co.jp/2023/04/04/%E8%A4%87%E5%90%88%E5%8A%A0%E5%B7%A5%E6%A9%9Fntx-1000%E3%82%92%E5%B0%8E%E5%85%A5%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミの複合加工・5軸加工ならフジワテックへ | 岐阜県の医療機器部品・半導体製造装置部品の試作製造（有）フジワテック",
+    "url": "https://www.fujiwa-t.co.jp/2018/09/12/%E3%82%A2%E3%83%AB%E3%83%9F%E3%81%AE%E8%A4%87%E5%90%88%E5%8A%A0%E5%B7%A5%E3%83%BB5%E8%BB%B8%E5%8A%A0%E5%B7%A5%E3%81%AA%E3%82%89%E3%83%95%E3%82%B8%E3%83%AF%E3%83%86%E3%83%83%E3%82%AF%E3%81%B8/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器部品・半導体製造装置部品の試作製造！加工技術に自信があります",
+    "url": "https://mono.ipros.com/company/detail/2111413/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、高い技術力の求められる、鋳物を材料にした試作部品加工が",
+    "url": "https://mono.ipros.com/company/detail/2111413/",
+    "pass": 3
+   },
+   {
+    "quote": "試作加工から量産・組立まで一貫生産により、航空機部品・半導体製造部品・",
+    "url": "https://mono.ipros.com/company/detail/2111413/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "試作加工から量産・組立まで一貫生産により、航空機部品・半導体製造部品・医療機器部品・輸送機器部品など様々な分野のお客様のニーズに対応すべく、日々新たな挑戦を行なっています",
+    "url": "https://www.fujiwa-t.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 | 岐阜県の医療機器部品・半導体製造装置部品の試作製造（有）フジワテック",
+    "url": "https://www.fujiwa-t.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "航空機部品・医療機器部品・半導体製造装置部品･ガス流量計",
+    "url": "https://www.fujiwa-t.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "製品一覧 | 岐阜県の医療機器部品・半導体製造装置部品の試作製造（有）フジワテック",
+    "url": "https://www.fujiwa-t.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "機械設備 | 岐阜県の医療機器部品・半導体製造装置部品の試作製造（有）フジワテック",
+    "url": "https://www.fujiwa-t.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では精密加工や複雑な形状の部品加工需要に対応するため、 マシニングセンター、CNC複合旋盤など充実した設備を導入し、 航空機部品、医療機器部品、半導体製造装置、治工具など、 さまざまな精密機器を製造しています",
+    "url": "https://www.fujiwa-t.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "複合加工機NTX-1000を導入しました | 岐阜県の医療機器部品・半導体製造装置部品の試作製造（有）フジワテック",
+    "url": "https://www.fujiwa-t.co.jp/2023/04/04/%E8%A4%87%E5%90%88%E5%8A%A0%E5%B7%A5%E6%A9%9Fntx-1000%E3%82%92%E5%B0%8E%E5%85%A5%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミの複合加工・5軸加工ならフジワテックへ | 岐阜県の医療機器部品・半導体製造装置部品の試作製造（有）フジワテック",
+    "url": "https://www.fujiwa-t.co.jp/2018/09/12/%E3%82%A2%E3%83%AB%E3%83%9F%E3%81%AE%E8%A4%87%E5%90%88%E5%8A%A0%E5%B7%A5%E3%83%BB5%E8%BB%B8%E5%8A%A0%E5%B7%A5%E3%81%AA%E3%82%89%E3%83%95%E3%82%B8%E3%83%AF%E3%83%86%E3%83%83%E3%82%AF%E3%81%B8/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器部品・半導体製造装置部品の試作製造！加工技術に自信があります",
+    "url": "https://mono.ipros.com/company/detail/2111413/",
+    "pass": 3
+   },
+   {
+    "quote": "試作加工から量産・組立まで一貫生産により、航空機部品・半導体製造部品・",
+    "url": "https://mono.ipros.com/company/detail/2111413/",
+    "pass": 3
+   },
+   {
+    "quote": "医療機器部品・輸送機器部品など様々な分野のお客様のニーズに対応すべく、",
+    "url": "https://mono.ipros.com/company/detail/2111413/",
+    "pass": 3
+   },
+   {
+    "quote": "■航空機部品・医療機器部品・半導体製造装置部品・ガス流量計",
+    "url": "https://mono.ipros.com/company/detail/2111413/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.fujiwa-t.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujiwa-t.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujiwa-t.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujiwa-t.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujiwa-t.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujiwa-t.co.jp/2023/04/04/%E8%A4%87%E5%90%88%E5%8A%A0%E5%B7%A5%E6%A9%9Fntx-1000%E3%82%92%E5%B0%8E%E5%85%A5%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujiwa-t.co.jp/2018/09/12/%E3%82%A2%E3%83%AB%E3%83%9F%E3%81%AE%E8%A4%87%E5%90%88%E5%8A%A0%E5%B7%A5%E3%83%BB5%E8%BB%B8%E5%8A%A0%E5%B7%A5%E3%81%AA%E3%82%89%E3%83%95%E3%82%B8%E3%83%AF%E3%83%86%E3%83%83%E3%82%AF%E3%81%B8/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://he-llo.sakura.ne.jp/fujiwa-t/equipment.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2111413/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://he-llo.sakura.ne.jp/fujiwa-t/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2111413/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujitec.co.jp/sales/contact/form",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "フジワテック 本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.fujiwa-t.co.jp/",
+    "https://www.fujiwa-t.co.jp/product/",
+    "http://he-llo.sakura.ne.jp/fujiwa-t/equipment.html",
+    "https://ja.nc-net.or.jp/company/73391/",
+    "https://www.fujiwa-t.co.jp/technology/",
+    "https://p-compass.com/fujiwatec/",
+    "https://prtimes.jp/main/html/rd/p/000000001.000147651.html",
+    "https://mono.ipros.com/search/company/?city=21210",
+    "https://www.fujiwa-t.co.jp/company/",
+    "https://www.few.co.jp/small-lot/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "フジワテック 本社 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2111413/",
+    "https://www.fujiwa-t.co.jp/company/",
+    "http://he-llo.sakura.ne.jp/fujiwa-t/company.html",
+    "https://baseconnect.in/companies/4dbf993b-71f2-4cd4-9039-da9a3d4058aa",
+    "https://fujiarte.com/ja/informacoes-da-empresa-ja/",
+    "https://doda.jp/DodaFront/View/Company/j_id__10158542305/",
+    "https://compalyze.co.jp/company/9200002024456",
+    "https://www.atengineer.com/pr/fujiwa-t/company",
+    "https://www.buffett-code.com/company/cjttphystm/",
+    "https://www.fujitec.co.jp/corporate/outline"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "フジワテック 本社 お問い合わせ メール",
+   "results": [
+    "https://www.fujiwa-t.co.jp/contact/",
+    "https://mono.ipros.com/company/detail/2111413/",
+    "https://www.fujitec.co.jp/sales/contact/form",
+    "https://www.fujioh.com/support",
+    "https://www.fujipan.co.jp/contact/",
+    "https://www.fujielectric.co.jp/contact/index.html",
+    "https://fj-tec.co.jp/contact/contact.html",
+    "https://www.fujimak.co.jp/support/inquiry/",
+    "https://f-fujisawa.co.jp/contact/",
+    "https://www.fuji-techno.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com フジワテック 本社",
+   "results": [
+    "https://note.com/fjwland",
+    "https://note.com/flaretech_it/n/na8028cc8ea1d",
+    "https://note.com/bostoncareer/n/n29ce7bce4371",
+    "https://note.com/fujichiku_jp/n/nab7a0686997f",
+    "https://note.com/kontoro/n/na1f10b95924f",
+    "https://note.com/somosomo_design/n/n3cfb776e9509",
+    "https://note.com/semiconnavi/n/n4049dc0e44c8"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com フジワテック 本社",
+   "results": [
+    "https://x.com/fuji_trade",
+    "https://x.com/1104nfuji",
+    "https://x.com/com_hq_jp/status/1223575153881174017",
+    "https://x.com/FUJI_tex",
+    "https://x.com/fuji_h_official",
+    "https://x.com/FUJI_corp_ofc",
+    "https://x.com/jus4fun1111/status/2127360861534917052"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com フジワテック 本社",
+   "results": [
+    "https://cu.linkedin.com/company/fujielectric-com",
+    "https://jp.linkedin.com/company/フジテック（株）",
+    "https://jp.linkedin.com/company/（株）ｆｕｊｉ",
+    "https://www.linkedin.com/company/fuji-silvertech1",
+    "https://www.linkedin.com/",
+    "https://ro.linkedin.com/in/ana-cristina-varga-0376257b",
+    "https://in.linkedin.com/in/brijesh-shah-597a931b4"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com フジワテック 本社",
+   "results": [
+    "https://www.facebook.com/fujitec.jp/",
+    "https://www.facebook.com/fujisoumu/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/fujitexcorp/",
+    "https://www.facebook.com/MAGE.FTC/",
+    "https://www.facebook.com/fujiwatecnos/",
+    "https://www.facebook.com/MAGE.FTC/posts/新本社工場移転2019年6月に本社及び工場を移転が決定しました本日地鎮祭を行ないました今後工事状況をお知らせ致しますのでぜひご覧くださいhttpwwwmage-/2261769557198639/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フジワテック 本社 note 社長",
+   "results": [
+    "https://note.com/sheep_ceosyatyo/m/m3b1b25ff3e7e",
+    "https://biz.note.com/n/n2a6ec3a5ff25",
+    "https://note.com/fjwland",
+    "https://www.instagram.com/p/Da4ui19TGU7/",
+    "https://note.com/fujitsu_pr/n/na2a785b1c1af",
+    "https://www.nikkei.com/article/DGXZQOUC284XI0Y3A320C2000000/",
+    "https://note.findy.co.jp/n/n50647886aef4",
+    "https://note.com/fic2021/n/naabf45d8b823",
+    "https://www.fujitec.com/corporate/officer",
+    "https://www.fujitec.co.jp/corporate/officer"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "フジワテック 本社 X 投稿",
+   "results": [
+    "https://x.com/FujifilmJP_PR",
+    "https://www.fujiwa-t.co.jp/",
+    "https://www.fujifilm-x.com/global/news/",
+    "https://fuji-innovator.shizuoka.jp/news/01j9n0tgebrcmfswbddcda1nwh",
+    "https://www.fujiinnovation.com/social-media",
+    "https://s-history.com/2018/11/08/%E6%8C%91%E6%88%A6%E3%81%97%E3%81%9F%E3%81%93%E3%81%A8%E3%81%A7%E5%BE%97%E3%82%89%E3%82%8C%E3%81%9F%E5%87%BA%E4%BC%9A%E3%81%84/",
+    "https://x.com/FujifilmJP_PR/with_replies",
+    "https://www.pref.gifu.lg.jp/uploaded/attachment/214414.pdf",
+    "https://www.youtube.com/watch?v=XTnJ-v2j7SA",
+    "https://www.fujiwa-t.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部5頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部5頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部5頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部5頁・検索9回）"
+ }
+}

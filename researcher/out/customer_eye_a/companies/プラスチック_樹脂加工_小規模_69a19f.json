@@ -1,0 +1,1890 @@
+{
+ "name": "プラスチック・樹脂加工（小規模）",
+ "en": "small plastics fabrication",
+ "aliases": [
+  "樹脂加工",
+  "試作"
+ ],
+ "context": "A条件の小規模加工業",
+ "kind": "market",
+ "researched_at": "2026-12-01T05:24:08.293459+00:00",
+ "evidence": {
+  "項目1_分母": [
+   {
+    "quote": "都道府県・大都市別企業数、常用雇用者数、従業者総数(22KB)",
+    "url": "https://www.chusho.meti.go.jp/koukai/chousa/chu_kigyocnt/",
+    "pass": 3
+   },
+   {
+    "quote": "市区町村別企業数(100KB)",
+    "url": "https://www.chusho.meti.go.jp/koukai/chousa/chu_kigyocnt/",
+    "pass": 3
+   },
+   {
+    "quote": "産業別規模別企業数(21KB)",
+    "url": "https://www.chusho.meti.go.jp/koukai/chousa/chu_kigyocnt/",
+    "pass": 3
+   },
+   {
+    "quote": "2021年の経済センサス活動調査によると、製造業の都市別事業所数は全国で5番目に多い",
+    "url": "https://journal.meti.go.jp/hotperson/34550/",
+    "pass": 3
+   },
+   {
+    "quote": "法人の場合、法務局が発行した印鑑証明書（オンライン申請可）の原本、個人事業主の場合、地方公共団体が発行した印鑑登録証明書の原本（いずれも発行日より3ヶ月以内のもの）",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   }
+  ],
+  "項目2_払う困りごと": [
+   {
+    "quote": "【見積り10分、納期1日、プラスチック加工をDXで！ 樹脂の課題を超短納期で解決します】",
+    "url": "https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "プラスチック・樹脂切削加工 課題解決＆製品 事例集",
+    "url": "https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "課題解決事例『その悩み“加工”で解決』『その悩み“素材”で解決』",
+    "url": "https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "年間400件の顧客訪問から、中小企業特有の課題解決が設備投資だけでは不可能だと気づき、中小企業診断士を取得",
+    "url": "https://mono-sozo.com/archives/2544",
+    "pass": 3
+   },
+   {
+    "quote": "石油由来のプラスチックの存在意義が問われる中、どうしたら社会課題の解決に役立てるのか――",
+    "url": "https://journal.meti.go.jp/hotperson/34550/",
+    "pass": 3
+   },
+   {
+    "quote": "――実際に入社してみて経営の課題も見えてきましたか",
+    "url": "https://journal.meti.go.jp/hotperson/34550/",
+    "pass": 3
+   },
+   {
+    "quote": "その保管場所の確保や環境への影響などが地域の課題となっていました",
+    "url": "https://journal.meti.go.jp/hotperson/34550/",
+    "pass": 3
+   },
+   {
+    "quote": "DXの力を借りながら効率化を図り、独自商品を開発",
+    "url": "https://journal.meti.go.jp/hotperson/34550/",
+    "pass": 3
+   },
+   {
+    "quote": "そこにDXの力を借りながら効率化を図っていく",
+    "url": "https://journal.meti.go.jp/hotperson/34550/",
+    "pass": 3
+   },
+   {
+    "quote": "ただ、課題もあります",
+    "url": "https://journal.meti.go.jp/hotperson/34550/",
+    "pass": 3
+   },
+   {
+    "quote": "人手不足の状況は変わらないので、あと数名は採用したい",
+    "url": "https://kanagata-shimbun.com/202306_konohito/",
+    "pass": 3
+   },
+   {
+    "quote": "生産資産の金型管理こそDX ITOFROM 李 東烈社長【この人に聞く】",
+    "url": "https://kanagata-shimbun.com/202306_konohito/",
+    "pass": 3
+   },
+   {
+    "quote": "1990年代後半には、 CAD/CAMとNC工作機械と刃物が同時に一大進化を遂げ、今までの重切削と放電加工中心の考え方が根本的に変わり、それまで蓄積してきた加工のノウハウは全て陳腐化し、国内外の全ての金型メーカーは、同時に高速切削という課題に直面しました",
+    "url": "https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html",
+    "pass": 3
+   },
+   {
+    "quote": "そこで、金型メーカーとしての生き残りを賭けて、国内で製品の量産や試作が行なわれている分野（内需）をターゲットに、お客様が実現できていない技術的な課題（新しい樹脂、今まで金属だったものが新たに樹脂化される製品、量産工程やサイクルタイムの大幅な短縮、意匠面の微細加工等）に対応する高機能金型の研究開発や生産技術開発に取り組み、高付加価値のある製品・技術を国内で育成し、これらを国外においても展開することを模索しています",
+    "url": "https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html",
+    "pass": 3
+   },
+   {
+    "quote": "国内のお客様の課題を解決するソリューション提案は、付加価値として認めていただけます",
+    "url": "https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html",
+    "pass": 3
+   },
+   {
+    "quote": "金型はものづくりの、特に量産のツールですが、CAD/CAMもお客様に課題があってたどりつけない部分をカバーするためのツールということでは、金型と同じです",
+    "url": "https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html",
+    "pass": 3
+   },
+   {
+    "quote": "ものづくりの経験があり、技術的な立場でやってこられた方であれば、今必要とされている金型や成形の技術的な課題をご存知のはずです",
+    "url": "https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html",
+    "pass": 3
+   },
+   {
+    "quote": "そういう方から情報をお取りになって、世界と戦うための技術的な課題を情報システムを使ってクリアーするという提案をしていただけると、おそらく日本を含め世界中で使われると思います",
+    "url": "https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html",
+    "pass": 3
+   },
+   {
+    "quote": "新規製品の開発やコストダウンの依頼を受けた際、切削、射出成形、3Dプリンターなど、多岐にわたるプラスチック加工法の中から「どの工法で見積もりを取るべきか」は、多くの調達担当者様が最初に直面する課題です",
+    "url": "https://injection-lab.com/technology/2106-2.html",
+    "pass": 3
+   },
+   {
+    "quote": "自社で継続的に機械を運用する計画や専門知見が確立されていない段階では、高額な専用機を急いで購入するよりも、まずは専門的な受託試作・造形サービスを活用してノウハウと材料適性を検証することが、最も確実でスピーディーな課題解決につながります",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "・3Dプリンターによる量産に適した場面とは？量産事例や課題も紹介",
+    "url": "https://www.3dpc.co.jp/articles/injection-molding-vs-3d-printer",
+    "pass": 3
+   },
+   {
+    "quote": "吐出のスピード不足や材料硬度への制約といったMEX方式の課題を解消するのが このGranules Extrusion Modeling テクノロジーだ",
+    "url": "https://news.sharelab.jp/3dp-news/plastics-3dprinter/slab-3dprinter-210802/",
+    "pass": 3
+   },
+   {
+    "quote": "自社の課題にあったITツールを導入し、",
+    "url": "https://it-shien.smrj.go.jp/applicant/subsidy/normal/",
+    "pass": 3
+   },
+   {
+    "quote": "中小企業・小規模事業者等のみなさまが自社の課題やニーズに合ったITツールを導入するための経費の一部を補助することで、みなさまの労働生産性の向上をサポートするものです",
+    "url": "https://it-shien.smrj.go.jp/applicant/subsidy/normal/",
+    "pass": 3
+   },
+   {
+    "quote": " AI等を用いた業務の効率化やDXの推進、セキュリティ",
+    "url": "https://www.chusho.meti.go.jp/koukai/yosan/r7/r6_it.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）は、こうした課題に対応するために、中小企業・小規模事業者等がITツール（ソフトウェア、サービス等）を導入する際にかかる経費の一部を補助して、生産性向上を図ることを目的としています",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "自社の経営課題を理解し、経営改善に向けた具体的な問題意識を持っているか",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "自社の状況や課題分析及び将来計画に対し改善すべきプロセスが、導入するＩＴツールの機能により期待される導入効果とマッチしているか",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "」で会員登録を行い、挑戦課題を登録していること",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "※登録されている課題のステータスが「掲載中」となっている課題を確認できた場合のみ加点を行う",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金を活用した課題解決のご相談について",
+    "url": "https://nsksystem.co.jp/topic/it_donyu.html",
+    "pass": 3
+   },
+   {
+    "quote": "自社ブランド「ToyCraft」を立ち上げてはいるものの、まだまだ会社やブランドとしての認知度を高めていくには課題が残っています",
+    "url": "https://note.com/amagasaki_mono/n/na20d8c674dab",
+    "pass": 3
+   }
+  ],
+  "項目5_選ばれない理由": [
+   {
+    "quote": "■部品加工の工程増加によって高い精度が出せない",
+    "url": "https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "・耐熱、耐薬品が高い！",
+    "url": "https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "多彩な要望に応じる技術とサポートのもと、製造・検査を行い、",
+    "url": "https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、昭和43年に創業して以来、長年にわたりクオリティの高いサービス",
+    "url": "https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "1個から数千個までの試作・量産に対応し、材質提案や金属から樹脂への置き換え提案など、品質・コスト・納期の最適化をサポートします",
+    "url": "https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "「製造・組み立て」がもちろん核になるのですが、その一本足だけではなく、付加価値の高い企画や販売にも力を入れ、複数の柱で会社を経営していかなくてはなりません",
+    "url": "https://journal.meti.go.jp/hotperson/34550/",
+    "pass": 3
+   },
+   {
+    "quote": "微細加工の大型化に対応 工作機械の「マザーマシン」として世界で高い評価を得ている安田工業",
+    "url": "https://kanagata-shimbun.com/202306_konohito/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタルエンジニアリングと擦り合わせ技術を融合して、金型の機能を高度化する、例えば「工程複合金型」「超高速生産用金型」などの付加価値の高い金型を作れることです",
+    "url": "https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html",
+    "pass": 3
+   },
+   {
+    "quote": "立体的造形力と創造力を持ち、3次元CAD/CAMを使いこなせる、レベルの高い金型設計者をどう育てるかです",
+    "url": "https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html",
+    "pass": 3
+   },
+   {
+    "quote": "その結果、金型の製造には通常、4～8週間を要し、成形する部品の形状や複雑さによって、製作費は安くて$2,000、高いものになると＄100,000以上となることがあります",
+    "url": "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "pass": 3
+   },
+   {
+    "quote": "型を自社内で製作でき、生産性の高い射出成形と組み合わせることによって、一般的な熱可塑性材料で作る一連の製品を僅か数日で完成できるようになります",
+    "url": "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリントした射出成形用金型は、実製品用の材料を使ってプリントする機能確認用のプロトタイプ、試験的生産用のパーツ、実製品パーツを少量またはカスタム製造するのに、製作期間が短く費用対効果の高い製法となります",
+    "url": "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "pass": 3
+   },
+   {
+    "quote": "金型の表面形状はそのまま成形品に反映されるため、光造形の特徴である平滑な表面と非常に高い造形精度、そして脱型も簡単に行える点は大きなメリットとなります",
+    "url": "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "pass": 3
+   },
+   {
+    "quote": "また、アルミニウムは鉄に比べて熱伝導率が高いため冷却回路の必要性が低く、金型設計を簡素化しつつ早いサイクルで成形作業を回し続けることができます",
+    "url": "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "pass": 3
+   },
+   {
+    "quote": "要するに、高い効率性と低いパーツ単価を生み出すための射出成形法と金型の種類は生産規模によって異なります",
+    "url": "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "pass": 3
+   },
+   {
+    "quote": "可能ならば、サポート材を使わずに金型を直接ビルドプラットフォームに平置きしてプリントすると、反りを減らすことができます",
+    "url": "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "pass": 3
+   },
+   {
+    "quote": "PAやPC等、高い射出温度を要する樹脂を使うと、3Dプリントされた金型の寿命が短くなる可能性があります",
+    "url": "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "pass": 3
+   },
+   {
+    "quote": "粘性の高い熱可塑性樹脂には離型剤をお使いください",
+    "url": "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "pass": 3
+   },
+   {
+    "quote": "は、企業がアイデアを現実的なコンセプトモデルに昇華し、実製品同様の外観と機能を備えた再現度の高い試作品製作を行い、様々な検証プロセスを経て製品化し、量産を開始するまでの一連の製品開発プロセスを高速化するものです",
+    "url": "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "pass": 3
+   },
+   {
+    "quote": "少量生産の需要が高まり始めるに伴い、Multiplus社は3Dプリントに目を向け、さまざまな材料を調査して、少量の注文で安価なプラスチック金型を生産するための費用対効果の高い方法を模索していました",
+    "url": "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "pass": 3
+   },
+   {
+    "quote": "ここを超えたら、「簡易金型」などの型を製作して、射出成形を行う方が安くなる可能性が高い",
+    "url": "https://injection-lab.com/technology/2106-2.html",
+    "pass": 3
+   },
+   {
+    "quote": "デザインレビューや、嵌合（はめあい）の簡易チェックには最適ですが、耐久試験に使うとすぐに破損する恐れがあります",
+    "url": "https://injection-lab.com/technology/2106-2.html",
+    "pass": 3
+   },
+   {
+    "quote": "数量のセオリー（小ロット＝切削、量産＝成形）だけで判断すると、「本来は切削で済む単純形状なのに金型を作ってしまった」あるいは「量産材のスペックが必要なのに、3Dプリンターで作ってしまい評価試験に落ちた」といった失敗が起こり得るからです",
+    "url": "https://injection-lab.com/technology/2106-2.html",
+    "pass": 3
+   },
+   {
+    "quote": "特定の工法しか持たない加工業者ではなく、「切削・成形・簡易金型」のすべてに精通し、フラットな目線で提案できるメーカーに相談することが、失敗しないための最短ルートです",
+    "url": "https://injection-lab.com/technology/2106-2.html",
+    "pass": 3
+   },
+   {
+    "quote": "失敗しない3Dプリンターの選び方・運用の決め手",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "豊富な運用ノウハウを持つ専門チームに試作を委託することで、初期の設備投資を抑えつつ、短期間で精度の高い造形物や素材評価を得ることが可能です",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、間伐材や端材を活用した材料の粉砕から混練、そして「茶室」や「senju」を用いた3Dプリント検証までを一貫してカバーする受託試作サービスを提供しており、スムーズな開発を強力にサポートいたします",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "建築設計事務所やゼネコン、大学・研究機関、製造業の現場において、失敗しないための判断軸を整理します",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "製造業で多く使われており量産に向いている射出成形ですが、同じく量産に対応できて自由度の高い3Dプリンターがないか探しているという方もいるでしょう",
+    "url": "https://www.3dpc.co.jp/articles/injection-molding-vs-3d-printer",
+    "pass": 3
+   },
+   {
+    "quote": "量産時にも高い品質を維持し続けられる点は、射出成形の強みといえます",
+    "url": "https://www.3dpc.co.jp/articles/injection-molding-vs-3d-printer",
+    "pass": 3
+   },
+   {
+    "quote": "たとえば、「光造形方式」の3Dプリンターは、成形速度が速く生産力が高いだけでなく、造形精度も高いことが特徴です",
+    "url": "https://www.3dpc.co.jp/articles/injection-molding-vs-3d-printer",
+    "pass": 3
+   },
+   {
+    "quote": "また機器のご紹介も行っており、ご購入後は、1日から2日間のトレーニング、修理、メンテナンスのサポートを実施しております",
+    "url": "https://www.3dpc.co.jp/articles/injection-molding-vs-3d-printer",
+    "pass": 3
+   },
+   {
+    "quote": "中小企業・小規模事業者等のみなさまが自社の課題やニーズに合ったITツールを導入するための経費の一部を補助することで、みなさまの労働生産性の向上をサポートするものです",
+    "url": "https://it-shien.smrj.go.jp/applicant/subsidy/normal/",
+    "pass": 3
+   },
+   {
+    "quote": "導入関連費（保守サポートやマニュアル作成等の費用",
+    "url": "https://www.chusho.meti.go.jp/koukai/yosan/r7/r6_it.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、認定を受けた企業が、より高い水準の取組みを行い一定の基準を満たすと、特例認定（プラチナくるみん認定）を受けることができます",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、認定を受けた企業が、より高い水準の取組みを行い一定の基準を満たすと、特例認定（プラチナえるぼし認定）を受けることができます",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "補助金の申請まで全力サポートさせて頂きます",
+    "url": "https://nsksystem.co.jp/topic/it_donyu.html",
+    "pass": 3
+   },
+   {
+    "quote": "大新技研株式会社では、「IT導入支援事業者」としてデジタル化・AI導入補助金の申請をサポートいたします",
+    "url": "https://www.daishin-giken.co.jp/ithojo/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "誰かの紹介や口コミから仕事が広がり、全国でも珍しい「樹脂専門の旋盤※屋」として行政や支援機関から声をかけてもらうこともあります",
+    "url": "https://note.com/amagasaki_mono/n/na20d8c674dab",
+    "pass": 3
+   },
+   {
+    "quote": "非常に高い耐熱性や機械的強度、耐薬品性を持つスーパーエンジニアリングプラスチック（例：PEEK）",
+    "url": "https://note.com/amagasaki_mono/n/na20d8c674dab",
+    "pass": 3
+   }
+  ],
+  "項目6_聞いてくること": [
+   {
+    "quote": "※新規のお取引希望の方は、弊社HPのお問い合わせフォームよりご連絡ください",
+    "url": "https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "【弊社HPお問い合わせフォームURL】https://www.plaport.co.jp/estimate/",
+    "url": "https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "詳しくはお問い合わせ、またはカタログをダウンロードしてください",
+    "url": "https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "お打ち合わせやお問い合わせをいただいた内容を元に材料の検討を進め、",
+    "url": "https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "詳しくはお問い合わせ、もしくはカタログをご覧ください",
+    "url": "https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "「どのような加工ができますか？」他、株式会社ビー・ティ・アイのFAQ紹介",
+    "url": "https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   }
+  ],
+  "項目8_導入後の変化": [
+   {
+    "quote": "・NCカッティングマシンを使用し、「時間短縮」「多数操作」を実現！",
+    "url": "https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "父親の代に様々な設備投資を行って効率化を図ってきましたが、売り上げは頭打ち",
+    "url": "https://journal.meti.go.jp/hotperson/34550/",
+    "pass": 3
+   },
+   {
+    "quote": "新品のプラスチックと比較して、最大約 36％の CO2 削減に寄与し、石灰岩由来のエコプラスチックと比較しても約 20％の CO2 削減に寄与します",
+    "url": "https://journal.meti.go.jp/hotperson/34550/",
+    "pass": 3
+   },
+   {
+    "quote": "DXの力を借りながら効率化を図り、独自商品を開発",
+    "url": "https://journal.meti.go.jp/hotperson/34550/",
+    "pass": 3
+   },
+   {
+    "quote": "そこにDXの力を借りながら効率化を図っていく",
+    "url": "https://journal.meti.go.jp/hotperson/34550/",
+    "pass": 3
+   },
+   {
+    "quote": "500から10,000点の製造を行う中規模生産プロジェクトの場合は、アルミ製の金型を機械加工で製作しても金型製作の固定費を削減することができます",
+    "url": "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミであれば鉄と比較して5倍から10倍早く機械加工できる上、使用期間中の劣化も軽微なものであるため、製作期間の短縮とランニングコスト削減を同時に実現できます",
+    "url": "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "pass": 3
+   },
+   {
+    "quote": "このウェビナーでは、射出成形プロセスで光造形（SLA）3Dプリント金型を使用して、コストを削減し、リードタイムを短縮し、より優れた製品を市場に投入する方法をご紹介します",
+    "url": "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "pass": 3
+   },
+   {
+    "quote": "Formlabsの3Dプリンターを使用して少量の射出成形金型を製造することで、アルミニウムの金型を切削する場合に比べてコスト、労力、時間が削減でき、産業用射出成形機Babyplastと組み合わせでシームレスに使用できます",
+    "url": "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリントと少量射出成形を開発プロセスに組み込むことで、製品開発を加速し、コストと製作期間を削減し、より高品質な製品を市場に送り出すことが可能です",
+    "url": "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "pass": 3
+   },
+   {
+    "quote": "この記事を読み終える頃には、迷いやすい工法選定の基準がクリアになり、大幅なトータルコストの削減と、スムーズな量産立ち上げを実現するための「最適な発注判断」ができるようになっているはずです",
+    "url": "https://injection-lab.com/technology/2106-2.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社の「カセット型」サービスでは、通常の金型製作と比較して初期費用を最大50%削減、納期を最短2週間まで短縮可能です",
+    "url": "https://injection-lab.com/technology/2106-2.html",
+    "pass": 3
+   },
+   {
+    "quote": "「モノを作って終わり」ではなく、「完成品として使える状態で納品される」ことが、調達担当者様の管理工数削減に直結します",
+    "url": "https://injection-lab.com/technology/2106-2.html",
+    "pass": 3
+   },
+   {
+    "quote": "大型機では材料使用量が数百キログラム単位に及ぶため、ペレット材を活用することで材料コストを従来の1/5〜1/10程度まで大幅に削減できるという強みがあります",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "英国Photocentric社「LC Magna」と「Dental Model」樹脂が、アライナーや義歯床模型の製作をどう変えるのか？高精度・量産・コスト削減を実現するデジタルデンティストリーの最前線を紹介",
+    "url": "https://www.3dpc.co.jp/articles/injection-molding-vs-3d-printer",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリントの代表的な造形方式の１つ「溶融粒状製造（FGF）」は、ペレット素材を直接用いて大幅なコスト削減と高速造形を実現する3Dプリント技術です",
+    "url": "https://www.3dpc.co.jp/articles/injection-molding-vs-3d-printer",
+    "pass": 3
+   },
+   {
+    "quote": "クラウド型ホテル管理システム導入で遠隔地でのリアルタイム管理を実現し、業務の効率化を目指す",
+    "url": "https://it-shien.smrj.go.jp/applicant/subsidy/normal/",
+    "pass": 3
+   },
+   {
+    "quote": " AI等を用いた業務の効率化やDXの推進、セキュリティ",
+    "url": "https://www.chusho.meti.go.jp/koukai/yosan/r7/r6_it.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・残業時間が3割削減",
+    "url": "https://www.chusho.meti.go.jp/koukai/yosan/r7/r6_it.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "内部プロセスの高度化、効率化及びデータ連携による社内横断的なデータ共有・分析等を取り入れ、継続的な生産性向上と事業の成長に取り組んでいるか等",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "より多くの中小企業に省力化や業務効率化のノウハウを伝えるため、省力化の知見をイラスト形式で直感的に把握できるサイトです",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "飲食業、宿泊業、運輸業、製造業等の業種別に、業務に関する悩み事を選択すると、その解決策が表示され、具体的な事例や、今からできる取組ステップを確認し、省力化、業務効率化によって会社を更に良くする道筋を確認できます",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "上記A、B類型の要件に加え、複数のプロセス間で情報連携し複数プロセスの非対面化や業務の更なる効率化を可能とするITツールであること",
+    "url": "https://nsksystem.co.jp/topic/it_donyu.html",
+    "pass": 3
+   }
+  ],
+  "項目A_買っている道具": [
+   {
+    "quote": "1995年よりマシニングセンタ－及び3D・CAD・CAMを導入し、お客様に満足して頂ける製品作りを目指します",
+    "url": "https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/",
+    "pass": 3
+   },
+   {
+    "quote": "同社は近年、CAD/CAMのほか、ロボットシミュレーション、計測、積層技術など幅広い分野のソフトウェアを拡充し、生産現場の自動化・省…",
+    "url": "https://kanagata-shimbun.com/202306_konohito/",
+    "pass": 3
+   },
+   {
+    "quote": "CAD/CAMとCNC制御の工作機械の普及により、金型の製造は特殊技能（熟練工のノウハウと職人芸）から装置産業に変化しました",
+    "url": "https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html",
+    "pass": 3
+   },
+   {
+    "quote": "1990年代後半には、 CAD/CAMとNC工作機械と刃物が同時に一大進化を遂げ、今までの重切削と放電加工中心の考え方が根本的に変わり、それまで蓄積してきた加工のノウハウは全て陳腐化し、国内外の全ての金型メーカーは、同時に高速切削という課題に直面しました",
+    "url": "https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html",
+    "pass": 3
+   },
+   {
+    "quote": "立体的造形力と創造力を持ち、3次元CAD/CAMを使いこなせる、レベルの高い金型設計者をどう育てるかです",
+    "url": "https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html",
+    "pass": 3
+   },
+   {
+    "quote": "私どもは、CAD/CAMというパッケージを持っていますが、金型のことを知っているかというと、システムを提供する側ですからお客様の中まで立ち入れないですし、知ることも難しいというジレンマがあります",
+    "url": "https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html",
+    "pass": 3
+   },
+   {
+    "quote": "金型はものづくりの、特に量産のツールですが、CAD/CAMもお客様に課題があってたどりつけない部分をカバーするためのツールということでは、金型と同じです",
+    "url": "https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html",
+    "pass": 3
+   },
+   {
+    "quote": "3次元CAD/CAMと、解析やラピッドプロトタイピング（特に金属系）から意匠面の微細加工までを一貫して使っていくシステムあたりは、私もNDESさんと一緒に構築していきたいと考えています",
+    "url": "https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html",
+    "pass": 3
+   },
+   {
+    "quote": "光造形（SLA）方式の3Dプリント技術は、非常に有効な成形技法です",
+    "url": "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "pass": 3
+   },
+   {
+    "quote": "金型の表面形状はそのまま成形品に反映されるため、光造形の特徴である平滑な表面と非常に高い造形精度、そして脱型も簡単に行える点は大きなメリットとなります",
+    "url": "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "pass": 3
+   },
+   {
+    "quote": "光造形方式3Dプリントは、高密度かつ完全な等方性をもって化学結合されるため、異方性と共に積層痕の凹凸形状が造形物表面に残る",
+    "url": "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "pass": 3
+   },
+   {
+    "quote": "このウェビナーでは、射出成形プロセスで光造形（SLA）3Dプリント金型を使用して、コストを削減し、リードタイムを短縮し、より優れた製品を市場に投入する方法をご紹介します",
+    "url": "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "pass": 3
+   },
+   {
+    "quote": "選択したCADソフトウェアでパーツ製造用の金型をデザインします",
+    "url": "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "pass": 3
+   },
+   {
+    "quote": "Formlabsの3Dプリンターを使用して少量の射出成形金型を製造することで、アルミニウムの金型を切削する場合に比べてコスト、労力、時間が削減でき、産業用射出成形機Babyplastと組み合わせでシームレスに使用できます",
+    "url": "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "pass": 3
+   },
+   {
+    "quote": "新規製品の開発やコストダウンの依頼を受けた際、切削、射出成形、3Dプリンターなど、多岐にわたるプラスチック加工法の中から「どの工法で見積もりを取るべきか」は、多くの調達担当者様が最初に直面する課題です",
+    "url": "https://injection-lab.com/technology/2106-2.html",
+    "pass": 3
+   },
+   {
+    "quote": "付加加工（3Dプリンターなど）は、",
+    "url": "https://injection-lab.com/technology/2106-2.html",
+    "pass": 3
+   },
+   {
+    "quote": "＞3Dプリンターの造形方法ごとの特徴を知る",
+    "url": "https://injection-lab.com/technology/2106-2.html",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター",
+    "url": "https://injection-lab.com/technology/2106-2.html",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターや切削加工（ブロック材）ではなく、",
+    "url": "https://injection-lab.com/technology/2106-2.html",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの材料はあくまで「似た性質の材料」であり、切削加工用のブロック材も射出成形用のペレットとは分子配向や物性が微妙に異なるからです",
+    "url": "https://injection-lab.com/technology/2106-2.html",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター（積層造形）",
+    "url": "https://injection-lab.com/technology/2106-2.html",
+    "pass": 3
+   },
+   {
+    "quote": "数量のセオリー（小ロット＝切削、量産＝成形）だけで判断すると、「本来は切削で済む単純形状なのに金型を作ってしまった」あるいは「量産材のスペックが必要なのに、3Dプリンターで作ってしまい評価試験に落ちた」といった失敗が起こり得るからです",
+    "url": "https://injection-lab.com/technology/2106-2.html",
+    "pass": 3
+   },
+   {
+    "quote": "→ たとえ数量が数十個であっても、切削用素材（ブロック）や3Dプリンターではその材料特性を再現できないため、「簡易金型による射出成形」が必須となります",
+    "url": "https://injection-lab.com/technology/2106-2.html",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの価格相場はいくら？小型10万円〜業務用・大型機まで比較 - 株式会社井上企画",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの価格相場はいくら？小型10万円〜業務用・大型機まで比較",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの導入を検討し始めたとき、まず直面するのが「一体いくらで見積もればいいのか」という価格の壁ではないでしょうか",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター（スリーディープリンター）とは、3D CADや3Dスキャナーで作製した立体データをもとに、樹脂や金属、木質複合材などの材料を一層ずつ積み重ねて立体物を造形する工作機械のことです",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの価格相場はいくら？業務用から大型機まで解説",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "失敗しない3Dプリンターの選び方・運用の決め手",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの価格は、想定する造形サイズ、必要とされる造形精度、そして使用する材料の形態（フィラメントかペレットか等）によって大きく異なります",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "（100万〜1,000万円）FDM / 密閉型高精度光造形治具作成、建築模型の精密パーツ出力、機能評価モデル",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "以下の写真は、大型ペレット式3Dプリンターによる造形プロセスの様子です",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの導入コストを検討する際、本体装置のカタログ価格だけで予算を組んでしまうのは危険です",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "一般的な熱溶解積層法（FDM）で使われるフィラメント（線状樹脂）は扱いやすい一方で、1kgあたりの単価が割高になる傾向があります",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター、特に樹脂や木質複合材を扱うマシンを安定稼働させるためには、本体以外の周辺環境の整備が欠かせません",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "精密機械である3Dプリンターは、ノズルの詰まりやスクリューの摩耗といったメンテナンスが定期的に発生します",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "数千万円規模の予算を投じて大型3Dプリンターを自社導入するか、あるいは外部の受託試作・造形サービスを利用するかは、建築設計事務所やゼネコン、大学・研究機関、製造業のプロジェクトにおいて重要な経営判断となります",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの導入や試作サービスの利用を成功させるためには、安さやスペックの数値だけでなく、自社の事業環境や目的との適合性を見極めることが不可欠です",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "射出成形と3Dプリンターを比較し、5つの項目別に違いを解説しています",
+    "url": "https://www.3dpc.co.jp/articles/injection-molding-vs-3d-printer",
+    "pass": 3
+   },
+   {
+    "quote": "製造業で多く使われており量産に向いている射出成形ですが、同じく量産に対応できて自由度の高い3Dプリンターがないか探しているという方もいるでしょう",
+    "url": "https://www.3dpc.co.jp/articles/injection-molding-vs-3d-printer",
+    "pass": 3
+   },
+   {
+    "quote": "また、射出成形と3Dプリンターを比較してどちらを導入すべきか、悩んでいるという方も多いはずです",
+    "url": "https://www.3dpc.co.jp/articles/injection-molding-vs-3d-printer",
+    "pass": 3
+   },
+   {
+    "quote": "そこでこの記事では、射出成形と3Dプリンターの特徴の解説と比較をしていきます",
+    "url": "https://www.3dpc.co.jp/articles/injection-molding-vs-3d-printer",
+    "pass": 3
+   },
+   {
+    "quote": "1. 射出成形と3Dプリンターの特徴による比較",
+    "url": "https://www.3dpc.co.jp/articles/injection-molding-vs-3d-printer",
+    "pass": 3
+   },
+   {
+    "quote": "射出成形と3Dプリンターの大きな違いは「製造物の型を必要とするかどうか」です",
+    "url": "https://www.3dpc.co.jp/articles/injection-molding-vs-3d-printer",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターとは",
+    "url": "https://www.3dpc.co.jp/articles/injection-molding-vs-3d-printer",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターとは、デジタルデータをもとに3次元の立体造形物を造形する装置です",
+    "url": "https://www.3dpc.co.jp/articles/injection-molding-vs-3d-printer",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターのなかにもさまざまな方式がありますが「溶かした材料を1層1層積み重ねることによって造形する」という仕組みが基本となります",
+    "url": "https://www.3dpc.co.jp/articles/injection-molding-vs-3d-printer",
+    "pass": 3
+   },
+   {
+    "quote": "製造物の金型を作成する工程そのものを省けるというメリットがある3Dプリンターは、製品開発のなかでも主に試作段階で活用されてきました",
+    "url": "https://www.3dpc.co.jp/articles/injection-molding-vs-3d-printer",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、近年では試作品だけでなく量産型にも対応可能な3Dプリンターが登場しており、多くの企業が3Dプリンターを導入しています",
+    "url": "https://www.3dpc.co.jp/articles/injection-molding-vs-3d-printer",
+    "pass": 3
+   },
+   {
+    "quote": "・3Dプリンターによる量産に適した場面とは？量産事例や課題も紹介",
+    "url": "https://www.3dpc.co.jp/articles/injection-molding-vs-3d-printer",
+    "pass": 3
+   },
+   {
+    "quote": "・試作だけで終わらない！Carbon社3Dプリンターで最終製品の量産に成功した事例を紹介",
+    "url": "https://www.3dpc.co.jp/articles/injection-molding-vs-3d-printer",
+    "pass": 3
+   },
+   {
+    "quote": "2. 射出成形と3Dプリンターの違いを5つの項目別に比較",
+    "url": "https://www.3dpc.co.jp/articles/injection-molding-vs-3d-printer",
+    "pass": 3
+   },
+   {
+    "quote": "ここでは射出成形と3Dプリンターの詳細な違いについて、項目別に比較していきます",
+    "url": "https://www.3dpc.co.jp/articles/injection-molding-vs-3d-printer",
+    "pass": 3
+   },
+   {
+    "quote": "プラスチック樹脂を用いた超大型造形の3Dプリンターで、大型ベンチを製作 | 業務用3Dプリンターのポータルサイト ShareLab – ShareLab NEWS",
+    "url": "https://news.sharelab.jp/3dp-news/plastics-3dprinter/slab-3dprinter-210802/",
+    "pass": 3
+   },
+   {
+    "quote": "3メートル立方のプラスチック樹脂製ベンチを製作した超大型3Dプリンターの実現",
+    "url": "https://news.sharelab.jp/3dp-news/plastics-3dprinter/slab-3dprinter-210802/",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂3Dプリンター",
+    "url": "https://news.sharelab.jp/3dp-news/plastics-3dprinter/slab-3dprinter-210802/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの開発・製造・販売を手がける",
+    "url": "https://news.sharelab.jp/3dp-news/plastics-3dprinter/slab-3dprinter-210802/",
+    "pass": 3
+   },
+   {
+    "quote": "（以下、エス.ラボ）は2021年7月9日、超大型3Dプリンター、開発名「茶室」が完成したことを発表した",
+    "url": "https://news.sharelab.jp/3dp-news/plastics-3dprinter/slab-3dprinter-210802/",
+    "pass": 3
+   },
+   {
+    "quote": "の一種であるペレット式の3Dプリンター",
+    "url": "https://news.sharelab.jp/3dp-news/plastics-3dprinter/slab-3dprinter-210802/",
+    "pass": 3
+   },
+   {
+    "quote": "今回は超大型造形を可能にした超大型3Dプリンター「茶室」とその事例について紹介する",
+    "url": "https://news.sharelab.jp/3dp-news/plastics-3dprinter/slab-3dprinter-210802/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "樹脂加工 の会社582社 注目ランキング【2026年】 - Metoree — 樹脂加工 の会社582社 注目ランキング【2026年】 - Metoree Metoree https://metoree.com > 加工サービス",
+    "url": "https://metoree.com/categories/7897/",
+    "pass": 3
+   }
+  ],
+  "項目3_目の高さ": [
+   {
+    "quote": "地域を支える曲げ加工のプロフェッショナル 〜川端製作所 川端修敬社長インタビュー①",
+    "url": "https://mono-sozo.com/archives/2544",
+    "pass": 3
+   },
+   {
+    "quote": "No.60 | 社長インタビュー",
+    "url": "https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html",
+    "pass": 3
+   },
+   {
+    "quote": "3DPCお役立ちブログ",
+    "url": "https://www.3dpc.co.jp/articles/injection-molding-vs-3d-printer",
+    "pass": 3
+   }
+  ],
+  "項目9_決め方": [
+   {
+    "quote": "販路拡大、情報共有、人材育成を中心に社内改革を進めるなかで、堤工業が目指す理想像について、代表取締役の栗原良一氏（以下栗原社長）に話をうかがっていく",
+    "url": "https://mono-sozo.com/archives/2544",
+    "pass": 3
+   },
+   {
+    "quote": "堤工業株式会社 本社工場にて 代表取締役 栗原良一氏（右側） 前代表取締役 栗原武氏（左側）",
+    "url": "https://mono-sozo.com/archives/2544",
+    "pass": 3
+   },
+   {
+    "quote": "23年から企画開発を担当する責任者を任され、数年後をめどに代表取締役社長を引き継ぐことができたらと思っています",
+    "url": "https://journal.meti.go.jp/hotperson/34550/",
+    "pass": 3
+   },
+   {
+    "quote": "【鳥瞰蟻瞰】枚岡合金工具代表取締役社長・古芝義福氏 「3S活動のカギはぶれない姿勢とビジョン」",
+    "url": "https://kanagata-shimbun.com/202306_konohito/",
+    "pass": 3
+   },
+   {
+    "quote": "短期用射出成形は、限定的な数量で生産する実製品用パーツや、マス・マーケット向けのオフィシャルリリースに先駆けたテスト製品のパイロット生産等での活用にも非常に有効です",
+    "url": "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）は、こうした課題に対応するために、中小企業・小規模事業者等がITツール（ソフトウェア、サービス等）を導入する際にかかる経費の一部を補助して、生産性向上を図ることを目的としています",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "※IT導入補助金2023の通常枠、デジタル化基盤導入枠（複数社連携ＩＴ導入類型）、またはIT導入補助金2024,IT導入補助金の通常枠、複数社連携IT導入枠の交付を受けている場合は、１年後の労働生産性を4％以上向上させること",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "(a) 150万円未満の補助金を申請しようとする者であって、IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者（（※1)に掲げる適用外の者は除く）は、以下の要件を全て満たす、交付申請時点の翌事業年度以降3年間の事業計画を策定し、実行すること",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "(c) 150万円以上の補助金を申請しようとする者であって、IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者（（※1）に掲げる適用外の者は除く）は、以下の要件を全て満たす、交付申請時点の翌事業年度以降3年間の事業計画を策定し、実行すること",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金2022から2025の決定を受けた事業者の場合、加点の要件が下記とは異なりますので、必ず公募要項でご確認下さい",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "補助金申請額150万円未満の申請者であって、IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者以外は、以下の要件を全て満たす、交付申請時点の翌事業年度以降3年間の事業計画を策定し、実行していること",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "補助金申請額150万円以上の申請者であって、IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者以外は、以下の要件を全て満たす、交付申請時点の翌事業年度以降3年間の事業計画を策定し、実行していること",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金2034又はIT導入補助金2025において交付決定を受けたソフトウェアのプロセスと、今回導入するソフトウェアが有するプロセスが重複する事業者",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金2024以降において賃金引上げ計画による加点を受けたうえで採択されたにも関わらず、申請した加点要件を達成できなかった事業者（やむを得ない理由によるものを除く",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "※令和8年1月時点では、ものづくり・商業・サービス生産性向上促進補助金（第17次公募以降）、小規模事業者持続化補助金（第15回公募以降）、事業承継・引継ぎ補助金（第8次公募以降）、成長型中小企業等研究開発支援事業（Go-Tech事業）（令和6年度公募以降）、事業再構築補助金（第12回公募）、中小企業省力化投資補助事業（第1回公募以降）",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "法人の場合、法務局が発行した印鑑証明書（オンライン申請可）の原本、個人事業主の場合、地方公共団体が発行した印鑑登録証明書の原本（いずれも発行日より3ヶ月以内のもの）",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "法人代表者印又は個人事業主の実印を押印した申請書（gBizID ホームページで作成して印刷・押印すること）",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "「法人代表者ご自身」又は「個人事業主ご自身」のメールアドレス",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "「法人代表者ご自身」又は「個人事業主ご自身」のSMS 受信が可能な電話番号",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金 | NSK 日本製図器工業株式会社",
+    "url": "https://nsksystem.co.jp/topic/it_donyu.html",
+    "pass": 3
+   },
+   {
+    "quote": "NSKにはIT導入補助金の対象のソフトウェアがあり、生産性向上に最適です",
+    "url": "https://nsksystem.co.jp/topic/it_donyu.html",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金（サービス等生産性向上IT導入支援事業）は、中小企業・小規模事業者等の生産性向上を支援する目的で、ITツール（ソフトウェア、サービス等）の導入経費が一部補助として最大450万円の補助金を受け取ることができます",
+    "url": "https://nsksystem.co.jp/topic/it_donyu.html",
+    "pass": 3
+   },
+   {
+    "quote": "最新情報、詳細は「IT導入補助金ポータルサイト」をご覧ください",
+    "url": "https://nsksystem.co.jp/topic/it_donyu.html",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金を活用した課題解決のご相談について",
+    "url": "https://nsksystem.co.jp/topic/it_donyu.html",
+    "pass": 3
+   }
+  ],
+  "項目7_払う額": [
+   {
+    "quote": "日本・北米・中国・タイの4所で、現地法人を中核とする国際分業を展開して、現地との価格（コスト）格差を是正しつつ各地域のマーケットに対応し、現地で他社製の金型も含んだ金型の修理と改造を引き受ける金型の総合救急病院としてやっていく、という方針でとにかく自立させる",
+    "url": "https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html",
+    "pass": 3
+   },
+   {
+    "quote": "小物のプラスチック製品を製作する場合、切削加工では、金型のような高額な初期費用が不要ですが、樹脂ブロックを1個ずつ削っていくため、加工単価として数千～数万円かかります",
+    "url": "https://injection-lab.com/technology/2106-2.html",
+    "pass": 3
+   },
+   {
+    "quote": "例えば、単価7,000円の切削部品を200個作る場合、総額は140万円です",
+    "url": "https://injection-lab.com/technology/2106-2.html",
+    "pass": 3
+   },
+   {
+    "quote": "一方、簡易金型（仮に型費100万円、成形単価500円）で作る場合、総額は110万円となります",
+    "url": "https://injection-lab.com/technology/2106-2.html",
+    "pass": 3
+   },
+   {
+    "quote": "この時点で30万円のコストダウンになり、さらに追加発注があれば差は広がる一方です",
+    "url": "https://injection-lab.com/technology/2106-2.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社の「カセット型」サービスでは、通常の金型製作と比較して初期費用を最大50%削減、納期を最短2週間まで短縮可能です",
+    "url": "https://injection-lab.com/technology/2106-2.html",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの価格相場はいくら？小型10万円〜業務用・大型機まで比較 - 株式会社井上企画",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの価格相場はいくら？小型10万円〜業務用・大型機まで比較",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの導入を検討し始めたとき、まず直面するのが「一体いくらで見積もればいいのか」という価格の壁ではないでしょうか",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの価格相場はいくら？業務用から大型機まで解説",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "小型・デスクトップ型（10万〜100万円）",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "中型・産業用（100万〜1,000万円）",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "大型・ペレット式造形機（1,000万〜5,000万円以上）",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの価格は、想定する造形サイズ、必要とされる造形精度、そして使用する材料の形態（フィラメントかペレットか等）によって大きく異なります",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "（10万〜100万円）",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "（100万〜1,000万円）FDM / 密閉型高精度光造形治具作成、建築模型の精密パーツ出力、機能評価モデル",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "（1,000万〜5,000万円以上）",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "5万円以上150万円未満",
+    "url": "https://it-shien.smrj.go.jp/applicant/subsidy/normal/",
+    "pass": 3
+   },
+   {
+    "quote": "150万円以上450万円以下",
+    "url": "https://it-shien.smrj.go.jp/applicant/subsidy/normal/",
+    "pass": 3
+   },
+   {
+    "quote": " 補助額は最大450万円/者、補助率は1/2～4/5！",
+    "url": "https://www.chusho.meti.go.jp/koukai/yosan/r7/r6_it.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "5万円～150万円",
+    "url": "https://www.chusho.meti.go.jp/koukai/yosan/r7/r6_it.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "～450万円",
+    "url": "https://www.chusho.meti.go.jp/koukai/yosan/r7/r6_it.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "50万円×グループ構成員数",
+    "url": "https://www.chusho.meti.go.jp/koukai/yosan/r7/r6_it.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "(a)+(b)合わせて3,000万円",
+    "url": "https://www.chusho.meti.go.jp/koukai/yosan/r7/r6_it.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "～350万円",
+    "url": "https://www.chusho.meti.go.jp/koukai/yosan/r7/r6_it.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "～350万円 5万円～150万円",
+    "url": "https://www.chusho.meti.go.jp/koukai/yosan/r7/r6_it.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "～50万円以下：3/4",
+    "url": "https://www.chusho.meti.go.jp/koukai/yosan/r7/r6_it.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "50万円～350万円：",
+    "url": "https://www.chusho.meti.go.jp/koukai/yosan/r7/r6_it.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "5万円～150万円未満",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "150万円～450万円以下",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "（下限なし）～350万円",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "うち、～50万円部分",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "うち、50万円超～350万円部分",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "(a) 150万円未満の補助金を申請しようとする者であって、IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者（（※1)に掲げる適用外の者は除く）は、以下の要件を全て満たす、交付申請時点の翌事業年度以降3年間の事業計画を策定し、実行すること",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "(b) 150万円以上の補助金を申請しようとする者（（※1）に掲げる適用外の者は除く）は、以下の要件を全て満たす、交付申請時点の翌事業年度以降3年間の事業計画を策定し、実行すること",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "(c) 150万円以上の補助金を申請しようとする者であって、IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者（（※1）に掲げる適用外の者は除く）は、以下の要件を全て満たす、交付申請時点の翌事業年度以降3年間の事業計画を策定し、実行すること",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "補助金申請額150万円未満の申請者であって、IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者以外は、以下の要件を全て満たす、交付申請時点の翌事業年度以降3年間の事業計画を策定し、実行していること",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "補助金申請額150万円以上の申請者であって、IT導入補助金2022からIT導入補助金2025までの間に交付決定を受けた事業者以外は、以下の要件を全て満たす、交付申請時点の翌事業年度以降3年間の事業計画を策定し、実行していること",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "最大450万円の補助",
+    "url": "https://nsksystem.co.jp/topic/it_donyu.html",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金（サービス等生産性向上IT導入支援事業）は、中小企業・小規模事業者等の生産性向上を支援する目的で、ITツール（ソフトウェア、サービス等）の導入経費が一部補助として最大450万円の補助金を受け取ることができます",
+    "url": "https://nsksystem.co.jp/topic/it_donyu.html",
+    "pass": 3
+   },
+   {
+    "quote": "最大450万円の補助金交付が受けられます",
+    "url": "https://www.daishin-giken.co.jp/ithojo/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "150万円未満",
+    "url": "https://www.daishin-giken.co.jp/ithojo/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "5万～150万円未満",
+    "url": "https://www.daishin-giken.co.jp/ithojo/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "150万～450万円以下",
+    "url": "https://www.daishin-giken.co.jp/ithojo/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "テフロンのようにフライパンでなじみのある樹脂から、医療用や化粧品ノズルに使われる数万円単位の超高級樹脂まで、常時およそ30種類を保管",
+    "url": "https://note.com/amagasaki_mono/n/na20d8c674dab",
+    "pass": 3
+   },
+   {
+    "quote": "だからこそ1個からの試作に対応し、来社いただければ色合いを確認できる「試し刷り」も料金内で提供しています",
+    "url": "https://note.com/amagasaki_mono/n/na20d8c674dab",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "ものづくりへの挑戦を続ける 樹脂加工 のスペシャリスト中野 ... ものづくりへの挑戦を続ける 樹脂加工 のスペシャリスト中野 ... note https://note.com > DIY > 電子工作",
+    "url": "https://note.com/amagasaki_mono/n/na20d8c674dab",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "ものづくりへの挑戦を続ける樹脂加工のスペシャリスト中野製作所｜あまがさきものづくりチャレンジ事業",
+    "url": "https://note.com/amagasaki_mono/n/na20d8c674dab",
+    "pass": 3
+   },
+   {
+    "quote": "ものづくりへの挑戦を続ける樹脂加工のスペシャリスト中野製作所",
+    "url": "https://note.com/amagasaki_mono/n/na20d8c674dab",
+    "pass": 3
+   },
+   {
+    "quote": "中野製作所は、毎日ちがう図面と向き合う樹脂加工の試作屋です。樹脂を削ったり、ネジ溝を作る加工をしたり、時には図面や設計図を書いたりとこれまで蓄積してきた様々なノウハウを活かしながら、自動車や医療、半導体など幅広い業界から依頼を受けています。自信を持っているのは、納期までのスピード。即日納品が可能で、時には依頼を受けてから10分後には製造にはいることもあるのだそう。「工場の敷居を低く」を合言葉に、誰でも気軽に訪れてもらえるものづくりをめざしている会社です。",
+    "url": "https://note.com/amagasaki_mono/n/na20d8c674dab",
+    "pass": 3
+   },
+   {
+    "quote": "今回取材にご協力いただいたのは、社長の娘さんご夫婦である折田幸乃さん・康輔さん（右）と、妹さんご夫婦の西根麻実さん・彰浩さん（左）です。",
+    "url": "https://note.com/amagasaki_mono/n/na20d8c674dab",
+    "pass": 3
+   },
+   {
+    "quote": "https://nakano-s.co.jp/",
+    "url": "https://note.com/amagasaki_mono/n/na20d8c674dab",
+    "pass": 3
+   },
+   {
+    "quote": "お客さんから届いた図面をもとに、金型での量産に入る前に検証するための“試作品”をつくっています。樹脂を切ったり、削ったり、穴をあけたり、ギアを削り出したりといった加工をしていて、自動車やOA機器、医療・半導体、研究開発など幅広い分野から依頼があります。年間で扱う図面はだいたい2,000〜3,000枚。ほぼ毎日違う製品をつくっているんです。",
+    "url": "https://note.com/amagasaki_mono/n/na20d8c674dab",
+    "pass": 3
+   },
+   {
+    "quote": "得意なのは、小さな樹脂部品の試作です。たとえば、シャワーヘッドの水が出る部分に並ぶ直径0.46mmほどの極小の穴を正確にあける加工や、1回転で2周・3周と一気に進む特殊な「多条ネジ」を削り出す加工など。普通の工場では難しいような製品の試作にも挑戦しています。",
+    "url": "https://note.com/amagasaki_mono/n/na20d8c674dab",
+    "pass": 3
+   },
+   {
+    "quote": "シャワーヘッドに開けた0.46mmの極小穴",
+    "url": "https://note.com/amagasaki_mono/n/na20d8c674dab",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "樹脂加工 ドットコム｜三森製作所 (@jushikakou_com) / X 樹脂加工 ドットコム｜三森製作所 (@jushikakou_com) / X X https://x.com > jushikakou_com",
+    "url": "https://x.com/jushikakou_com",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社オリジナルマインド on X: \"新製品「卓上破砕機」試作 ... 株式会社オリジナルマインド on X: \"新製品「卓上破砕機」試作 ... X https://x.com > @ORIGINALMIND_jp",
+    "url": "https://x.com/ORIGINALMIND_jp/status/2067800025187733914",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "プラスチック 加工・ 樹脂加工 のエス・ティ・ プラスチック プラスチック 加工・ 樹脂加工 のエス・ティ・ プラスチック Facebook https://www.facebook.com > st.plastic",
+    "url": "https://www.facebook.com/st.plastic/",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂加工 ドットコムの株式会社三森製作所 - Facebook 樹脂加工 ドットコムの株式会社三森製作所 - Facebook Facebook https://www.facebook.com > ... > 商業・工業 > 製造業",
+    "url": "https://www.facebook.com/jushikakoucom/?locale=ja_JP",
+    "pass": 3
+   }
+  ]
+ },
+ "figures": {
+  "金額_万円": [
+   {
+    "value": "140",
+    "url": "https://injection-lab.com/technology/2106-2.html",
+    "quote": "例えば、単価7,000円の切削部品を200個作る場合、総額は140万円です"
+   },
+   {
+    "value": "100",
+    "url": "https://injection-lab.com/technology/2106-2.html",
+    "quote": "一方、簡易金型（仮に型費100万円、成形単価500円）で作る場合、総額は110万円となります"
+   },
+   {
+    "value": "110",
+    "url": "https://injection-lab.com/technology/2106-2.html",
+    "quote": "一方、簡易金型（仮に型費100万円、成形単価500円）で作る場合、総額は110万円となります"
+   },
+   {
+    "value": "30",
+    "url": "https://injection-lab.com/technology/2106-2.html",
+    "quote": "この時点で30万円のコストダウンになり、さらに追加発注があれば差は広がる一方です"
+   },
+   {
+    "value": "10",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "quote": "3Dプリンターの価格相場はいくら？小型10万円〜業務用・大型機まで比較 - 株式会社井上企画"
+   },
+   {
+    "value": "100",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "quote": "小型・デスクトップ型（10万〜100万円）"
+   },
+   {
+    "value": "1,000",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "quote": "中型・産業用（100万〜1,000万円）"
+   },
+   {
+    "value": "5,000",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "quote": "大型・ペレット式造形機（1,000万〜5,000万円以上）"
+   },
+   {
+    "value": "5",
+    "url": "https://it-shien.smrj.go.jp/applicant/subsidy/normal/",
+    "quote": "5万円以上150万円未満"
+   },
+   {
+    "value": "150",
+    "url": "https://it-shien.smrj.go.jp/applicant/subsidy/normal/",
+    "quote": "5万円以上150万円未満"
+   },
+   {
+    "value": "450",
+    "url": "https://it-shien.smrj.go.jp/applicant/subsidy/normal/",
+    "quote": "150万円以上450万円以下"
+   },
+   {
+    "value": "450",
+    "url": "https://www.chusho.meti.go.jp/koukai/yosan/r7/r6_it.pdf",
+    "quote": " 補助額は最大450万円/者、補助率は1/2～4/5！"
+   },
+   {
+    "value": "5",
+    "url": "https://www.chusho.meti.go.jp/koukai/yosan/r7/r6_it.pdf",
+    "quote": "5万円～150万円"
+   },
+   {
+    "value": "150",
+    "url": "https://www.chusho.meti.go.jp/koukai/yosan/r7/r6_it.pdf",
+    "quote": "5万円～150万円"
+   },
+   {
+    "value": "50",
+    "url": "https://www.chusho.meti.go.jp/koukai/yosan/r7/r6_it.pdf",
+    "quote": "50万円×グループ構成員数"
+   },
+   {
+    "value": "3,000",
+    "url": "https://www.chusho.meti.go.jp/koukai/yosan/r7/r6_it.pdf",
+    "quote": "(a)+(b)合わせて3,000万円"
+   },
+   {
+    "value": "350",
+    "url": "https://www.chusho.meti.go.jp/koukai/yosan/r7/r6_it.pdf",
+    "quote": "～350万円"
+   },
+   {
+    "value": "5",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "quote": "5万円～150万円未満"
+   },
+   {
+    "value": "150",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "quote": "5万円～150万円未満"
+   },
+   {
+    "value": "450",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "quote": "150万円～450万円以下"
+   },
+   {
+    "value": "350",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "quote": "（下限なし）～350万円"
+   },
+   {
+    "value": "50",
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "quote": "うち、～50万円部分"
+   },
+   {
+    "value": "450",
+    "url": "https://nsksystem.co.jp/topic/it_donyu.html",
+    "quote": "最大450万円の補助"
+   },
+   {
+    "value": "450",
+    "url": "https://www.daishin-giken.co.jp/ithojo/index.html",
+    "quote": "最大450万円の補助金交付が受けられます"
+   },
+   {
+    "value": "150",
+    "url": "https://www.daishin-giken.co.jp/ithojo/index.html",
+    "quote": "150万円未満"
+   }
+  ]
+ },
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&cycle=0&toukei=00200553&tstat=000001095895&tclass1=000001106256&tclass2=000001107036&tclass3=000001114545&second=1&stat_infid=000031722021",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chusho.meti.go.jp/koukai/chousa/chu_kigyocnt/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/data/e-census/2021/kekka/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://web.pref.hyogo.lg.jp/kk11/2021census.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.city.nagoya.jp/shisei/toukei/1003703/1003773/1003900/1034263/1003902.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jpif.gr.jp/about/members-list/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jppf.gr.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/categories/7897/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jpca.or.jp/statistics/annual/plastic.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono-sozo.com/archives/2544",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://journal.meti.go.jp/hotperson/34550/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanagata-shimbun.com/202306_konohito/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsr-net.co.jp/data/detail/1191351_1527.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-lab.com/technology/2106-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dpc.co.jp/articles/injection-molding-vs-3d-printer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.sharelab.jp/3dp-news/plastics-3dprinter/slab-3dprinter-210802/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://it-shien.smrj.go.jp/applicant/subsidy/normal/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chusho.meti.go.jp/koukai/yosan/r7/r6_it.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nsksystem.co.jp/topic/it_donyu.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daishin-giken.co.jp/ithojo/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stocksmith.io/blog/best-manufacturing-software-for-small-business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.simplirp.com/manufacturing-software-for-small-business.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.mcmanamonco.com/29-financial-tools-small-businesses/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://openautomationsoftware.com/blog/manufacturing-software-for-small-business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.irs.gov/businesses/small-businesses-self-employed",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/amagasaki_mono/n/na20d8c674dab",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/jushikakou_com",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ORIGINALMIND_jp/status/2067800025187733914",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/st.plastic/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/jushikakoucom/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/amagasaki_mono/n/na20d8c674dab",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "プラスチック・樹脂加工（小規模） 事業所数 経済センサス 従業者数 統計",
+   "results": [
+    "https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&cycle=0&toukei=00200553&tstat=000001095895&tclass1=000001106256&tclass2=000001107036&tclass3=000001114545&second=1&stat_infid=000031722021",
+    "https://www.chusho.meti.go.jp/koukai/chousa/chu_kigyocnt/",
+    "https://www.stat.go.jp/data/e-census/2021/kekka/index.html",
+    "https://web.pref.hyogo.lg.jp/kk11/2021census.html",
+    "https://www.city.nagoya.jp/shisei/toukei/1003703/1003773/1003900/1034263/1003902.html",
+    "https://www.e-census2026.go.jp/document/pdf/howto_11.pdf",
+    "https://www.toukei.metro.tokyo.lg.jp/ecensus/kzsensuska/2021/ka21t10000.htm",
+    "https://www.pref.saitama.lg.jp/documents/216149/r3kcensus_seizo_gaiyo.pdf",
+    "https://www.e-census-st.go.jp/",
+    "https://www.e-stat.go.jp/stat-search/database?layout=dataset&statdisp_id=0004003966"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "プラスチック・樹脂加工（小規模） 業界団体 会員数 加盟店数",
+   "results": [
+    "https://www.jpif.gr.jp/about/members-list/",
+    "https://jppf.gr.jp/",
+    "https://metoree.com/categories/7897/",
+    "https://mono.ipros.com/cg2/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/",
+    "https://www.jpca.or.jp/statistics/annual/plastic.html",
+    "https://kurashitokyodo.jp/w/wp-content/uploads/2020/03/krs32_3.pdf",
+    "https://www.riskmonster.co.jp/study/report/pdf/industryreport2023_06_13.pdf",
+    "https://www.plaport.co.jp/",
+    "https://baseconnect.in/companies/keyword/77fa4143-db22-4d51-8a41-ba7fb7eed3f5",
+    "http://www.jpif.gr.jp/about/members-list/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "プラスチック・樹脂加工（小規模） 社長 インタビュー 人手不足 後継者 課題",
+   "results": [
+    "https://mono-sozo.com/archives/2544",
+    "https://journal.meti.go.jp/hotperson/34550/",
+    "https://kanagata-shimbun.com/202306_konohito/",
+    "https://www.tsr-net.co.jp/data/detail/1191351_1527.html",
+    "https://www.youtube.com/watch?v=jkoGxyMNL68",
+    "https://www.nttd-es.co.jp/magazine/backnumber/no60/no60-special.html",
+    "https://www.takacci.or.jp/wp-content/uploads/threechallenges2.pdf",
+    "https://www.jidp.or.jp/en/2016/10/27/news20161027-2",
+    "https://kei-do.com/interview2/02025/",
+    "https://www.jfc.go.jp/n/findings/pdf/ronbun2411_01.pdf"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "プラスチック・樹脂加工（小規模） 3Dプリンター 導入事例 価格 小規模",
+   "results": [
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "https://injection-lab.com/technology/2106-2.html",
+    "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "https://www.3dpc.co.jp/articles/injection-molding-vs-3d-printer",
+    "https://news.sharelab.jp/3dp-news/plastics-3dprinter/slab-3dprinter-210802/",
+    "https://monoto.co.jp/sp-3dprinter-knowledge/",
+    "https://ja.3dsystems.com/3d-printers/plastic",
+    "http://www.mutsumikako.co.jp/service_3dprint.html",
+    "https://www.ricoh.co.jp/3dp/case"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "プラスチック・樹脂加工（小規模） ソフト 月額 導入 IT導入補助金",
+   "results": [
+    "https://it-shien.smrj.go.jp/applicant/subsidy/normal/",
+    "https://www.chusho.meti.go.jp/koukai/yosan/r7/r6_it.pdf",
+    "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "https://nsksystem.co.jp/topic/it_donyu.html",
+    "https://www.daishin-giken.co.jp/ithojo/index.html",
+    "https://kikaicatalog.com/blog/digital_it_2026/",
+    "https://line-works.com/roger/column/it-subsidy/",
+    "https://www.smart-go.net/it-hojo_ko.html",
+    "https://www.cadjapan.com/products/it_hojo/",
+    "https://www.chusho.meti.go.jp/koukai/yosan/r7/r6_it_summary.pdf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "small plastics fabrication small business owners statistics establishments employees spending software",
+   "results": [
+    "https://stocksmith.io/blog/best-manufacturing-software-for-small-business",
+    "https://www.simplirp.com/manufacturing-software-for-small-business.html",
+    "http://www.mcmanamonco.com/29-financial-tools-small-businesses/",
+    "https://openautomationsoftware.com/blog/manufacturing-software-for-small-business/",
+    "https://www.irs.gov/businesses/small-businesses-self-employed",
+    "https://www.naics.com/wp-content/uploads/2017/10/SBA_Size_Standards_Table.pdf",
+    "https://www.xero.com/us/small-businesses/manufacturing/budgeting-software/",
+    "https://www.mckinsey.com/mgi/our-research/a-microscope-on-small-businesses-spotting-opportunities-to-boost-productivity",
+    "https://uptool.com/resources/best-manufacturing-software-small-business",
+    "https://advocacy.sba.gov/2025/06/30/2025-small-business-profiles-for-the-states-territories-and-nation/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com プラスチック・樹脂加工（小規模）",
+   "results": [
+    "https://note.com/amagasaki_mono/n/na20d8c674dab",
+    "https://note.com/rm_sasaki/n/ned8a3f501c09",
+    "https://note.com/idmockup/n/n4a5a336fdf65",
+    "https://note.com/suzuharu_mokkou/n/nf3be6e676277",
+    "https://note.com/harada_mfg/n/n6c412be06f12",
+    "https://note.com/tomo_usami/n/n843a9183c524",
+    "https://note.com/lucid_lotus6287/n/n7e753f7df2d9",
+    "https://note.com/tokiwa_project/n/nfbf271384291",
+    "https://note.com/suzuharu_mokkou/n/nde16054058eb",
+    "https://note.com/e_p/n/n75d562e5a0b7"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com プラスチック・樹脂加工（小規模）",
+   "results": [
+    "https://x.com/jushikakou_com",
+    "https://x.com/yutakajyushi",
+    "https://x.com/ORIGINALMIND_jp/status/2067800025187733914",
+    "https://x.com/Otafuku_s/status/2097852541010907247",
+    "https://x.com/huruya_0829",
+    "https://x.com/Nsacas_official",
+    "https://x.com/ishii_lathe_fac",
+    "https://x.com/huruya_0829/status/1803298862284808246",
+    "https://x.com/N6_inc",
+    "https://x.com/nijisandayo/status/2038785555203604861"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com プラスチック・樹脂加工（小規模）",
+   "results": [
+    "https://jp.linkedin.com/pulse/%E5%B0%82%E9%96%80%E5%AE%B6%E3%81%AF%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E3%83%97-7517433811203432448-wfdqe",
+    "https://jp.linkedin.com/jobs/view/%EF%BC%9C%E4%B8%8A%E7%94%B0%E5%B8%82%EF%BC%9E%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E3%83%9C%E3%83%93%E3%83%B3%E3%81%AE%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E3%83%BB%E6%A4%9C%E6%9F%BB-%E6%97%A5%E6%89%95%E3%81%84ok%E3%80%90%E8%AA%B0%E3%81%A7%E3%82%82%E3%81%AF%E3%81%98%E3%82%81%E3%81%AF%E5%88%9D%E5%BF%83%E8%80%85%E2%99%AA%E3%80%91%E6%AE%8B%E6%A5%AD%E3%81%BB%E3%81%BC%E3%83%8A%E3%82%B7%E3%81%A7%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%84%E2%98%86%E6%86%A7%E3%82%8C%E3%81%AE%E9%AB%98%E5%8F%8E%E5%85%A5work%EF%BC%81%EF%BC%81-at-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E7%B6%9C%E5%90%88%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2%E3%82%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3-4492769543",
+    "https://jp.linkedin.com/jobs/view/%EF%BC%9C%E7%9B%B4%E6%96%B9%E5%B8%82%EF%BC%9E%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E6%A8%B9%E8%84%82%E8%A3%BD%E5%93%81%E3%81%AE%E6%88%90%E5%BD%A2%E6%A4%9C%E6%9F%BB-%E6%97%A5%E6%89%95%E3%81%84ok%E3%80%90%E6%9C%AA%E7%B5%8C%E9%A8%93ok%EF%BC%81%E3%83%93%E3%82%AE%E3%83%8A%E3%83%BC%E6%B4%BB%E8%BA%8D%E4%B8%AD%E2%99%AA%E3%80%91%E7%A8%BC%E3%81%90%E5%84%AA%E5%85%88%E3%83%BB%E9%AB%98%E5%8F%8E%E5%85%A5work%E2%98%86%E8%8B%A5%E3%81%84%E4%B8%96%E4%BB%A3%E3%82%82%E6%B4%BB%E8%BA%8D%E4%B8%AD%EF%BC%81-at-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E7%B6%9C%E5%90%88%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2%E3%82%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3-4484028227",
+    "https://jp.linkedin.com/jobs/view/%EF%BC%9C%E9%AB%98%E5%B2%A1%E5%B8%82%EF%BC%9E%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E8%A3%BD%E5%93%81%E3%81%AE%E7%A0%94%E7%A3%A8-%E6%97%A5%E6%89%95%E3%81%84ok%E3%80%90%E6%9C%AA%E7%B5%8C%E9%A8%93%E3%81%AE%E6%96%B9%E3%82%82%E5%AE%89%E5%BF%83%E2%97%8E%E3%80%91%E5%A5%B3%E6%80%A7%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95%E3%81%95%E3%82%93%E3%82%82%E6%B4%BB%E8%BA%8D%E4%B8%AD%E2%99%AA%E7%A8%8B%E3%82%88%E3%81%84%E6%AE%8B%E6%A5%AD%E3%81%A7%E3%81%8A%E5%B0%8F%E9%81%A3%E3%81%84%E7%A8%BC%E3%81%8E%E2%99%AA-at-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E7%B6%9C%E5%90%88%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2%E3%82%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3-4493328094",
+    "https://jp.linkedin.com/jobs/view/%E3%80%90%E6%B8%AF%E5%8C%97%E3%80%91%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E8%A3%BD%E5%93%81%E8%A9%A6%E4%BD%9C%E5%93%81%E3%81%A5%E3%81%8F%E3%82%8A%E2%97%86%E6%9C%AA%E7%B5%8C%E9%A8%93%E5%8F%AF%EF%BC%8F%E3%82%B3%E3%83%84%E3%82%B3%E3%83%84%E4%BD%9C%E6%A5%AD%E3%81%8C%E5%A5%BD%E3%81%8D%E3%81%AA%E6%96%B9%E3%81%B8%E2%97%86%E5%9C%9F%E6%97%A5%E4%BC%91%EF%BC%8F%E6%9C%88%E7%B5%A620%E4%B8%87%E5%86%86%E4%BB%A5%E4%B8%8A%E5%8F%AF-at-doda-%E3%83%87%E3%83%A5%E3%83%BC%E3%83%80-4495541118",
+    "https://jp.linkedin.com/jobs/view/%EF%BC%9C%E5%A4%A7%E5%B4%8E%E5%B8%82%EF%BC%9E%E5%B0%8F%E5%9E%8B%E3%83%97%E3%83%A9%E9%83%A8%E5%93%81%E3%81%AE%E6%88%90%E5%BD%A2%E3%83%BB%E7%9B%AE%E8%A6%96%E6%A4%9C%E6%9F%BB-%E6%97%A5%E6%89%95%E3%81%84ok%E3%80%90%E6%9C%AA%E7%B5%8C%E9%A8%93%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E5%A4%A7%E6%AD%93%E8%BF%8E%E2%99%AA%E3%80%91%E5%85%88%E3%81%AE%E4%BA%88%E5%AE%9A%E3%82%82%E7%AB%8B%E3%81%A6%E3%82%84%E3%81%99%E3%81%84%E2%99%AA%E5%9C%9F%E6%97%A5%E7%A5%9D%E4%BC%91%EF%BC%81%E8%90%BD%E3%81%A1%E7%9D%80%E3%81%8F%E5%B0%91%E4%BA%BA%E6%95%B0%E3%81%AE%E8%81%B7%E5%A0%B4%EF%BC%81-at-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E7%B6%9C%E5%90%88%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2%E3%82%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3-4490832367",
+    "https://jp.linkedin.com/jobs/view/%E2%97%8E%E6%97%A5%E5%8B%A4%C3%97%E5%9C%9F%E6%97%A5%E7%A5%9D%E4%BC%91%E3%81%BF%E3%80%90%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E8%A3%BD%E3%83%81%E3%83%A5%E3%83%BC%E3%83%96%E3%81%AE%E5%8A%A0%E5%B7%A5%E3%80%91%E6%9C%88%E5%8F%8E%E4%BE%8B25-2%E4%B8%87%E5%86%86%E2%97%8E20%EF%BD%9E30%E4%BB%A3%E3%81%AE%E8%8B%A5%E6%89%8B%E6%B4%BB%E8%BA%8D%E4%B8%AD%EF%BC%81-at-%EF%BC%88%E6%A0%AA%EF%BC%89%E6%97%A5%E6%9C%AC%E3%82%B1%E3%82%A4%E3%83%86%E3%83%A0-4493290026",
+    "https://jp.linkedin.com/pulse/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%AF%E3%83%9B%E3%83%AB%E3%83%80%E3%83%BC%E3%81%AE%E3%82%A8%E3%83%B3%E3%83%91%E3%83%AF%E3%83%BC%E3%83%A1%E3%83%B3%E3%83%88137%E3%81%AE%E5%B9%B4%E5%B9%B3%E5%9D%87%E6%88%90%E9%95%B7%E7%8E%87cagr%E3%81%A72026%E5%B9%B4%E3%81%8B%E3%82%892033%E5%B9%B4%E3%81%BE%E3%81%A7%E4%BA%88%E6%B8%AC%E3%81%95%E3%82%8C%E3%82%8B%E6%8A%98%E3%82%8A%E3%81%9F%E3%81%9F%E3%81%BF%E5%8F%AF%E8%83%BD%E3%81%AA-7523803324341600257-mngte",
+    "https://jp.linkedin.com/jobs/view/%EF%BC%9C%E8%A2%8B%E4%BA%95%E5%B8%82%EF%BC%9E%E6%B4%97%E6%BF%AF%E6%A9%9F%E7%94%A8%E6%A8%B9%E8%84%82%E9%83%A8%E5%93%81%E3%81%AE%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E3%83%BB%E6%A4%9C%E6%9F%BB-%E6%97%A5%E6%89%95%E3%81%84ok%E3%80%90%E7%B5%8C%E9%A8%93%E8%80%85%C3%97%E3%83%96%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5up%EF%BC%81%EF%BC%81%E3%80%91%E3%82%AC%E3%83%83%E3%83%84%E3%83%AA%E7%A8%BC%E3%81%92%E3%82%8B%E6%AE%8B%E6%A5%AD%E6%9C%8820h%E4%BB%A5%E4%B8%8A%EF%BC%81%E3%83%98%E3%82%A2%E3%82%AB%E3%83%A9%E3%83%BCok%EF%BC%81-at-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E7%B6%9C%E5%90%88%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2%E3%82%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3-4487701142",
+    "https://jp.linkedin.com/pulse/%E9%9B%BB%E5%AD%90%E6%A9%9F%E5%99%A8%E3%81%8A%E3%82%88%E3%81%B3%E6%B6%88%E8%B2%BB%E8%B2%A1%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B8%82%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E6%96%B0%E3%81%9F%E3%81%AA%E3%83%88%E3%83%AC%E3%83%B3%E3%83%892026%E5%B9%B4%E3%81%8B%E3%82%892033%E5%B9%B4%E3%81%BE%E3%81%A7%E3%81%AE%E4%B8%96%E7%95%8C%E3%81%AE%E5%B1%95%E6%9C%9B%E3%81%A8%E5%B0%86%E6%9D%A5%E3%81%AE%E8%A6%8B%E9%80%9A-7517844347371802624-tpmde"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com プラスチック・樹脂加工（小規模）",
+   "results": [
+    "https://www.facebook.com/ishiilathefactory/?locale=ja_JP",
+    "https://www.facebook.com/st.plastic/",
+    "https://www.facebook.com/jushikakoucom/?locale=ja_JP",
+    "https://www.facebook.com/ECORACY/videos/%E5%B0%8F%E5%9E%8B%E5%B0%84%E5%87%BA%E6%88%90%E5%9E%8B%E6%A9%9F%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88crutec_official-%E3%83%9C%E3%82%BF%E3%83%B3%E3%82%92%E6%8A%BC%E3%81%97%E3%81%A630%E7%A7%92%E5%BE%85%E3%81%A4%E3%81%A0%E3%81%91%E3%81%A7%E7%B0%A1%E5%8D%98%E3%81%AB%E3%82%A2%E3%83%83%E3%83%97%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E8%A3%BD%E5%93%81%E3%81%8C%E4%BD%9C%E3%82%8C%E3%81%BE%E3%81%99-1%E6%A9%9F%E6%A2%B0%E3%82%92%E6%B8%A9%E3%82%81%E3%82%8B-2%E7%B2%89%E7%A0%95%E3%81%97%E3%81%9F%E5%BB%83%E3%83%97%E3%83%A9/932268782488296/",
+    "https://www.facebook.com/Fujinaka.Industry/",
+    "https://www.facebook.com/watanabe.mfg/",
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%8C%97%E9%99%B8%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF-100057436389764/",
+    "https://www.facebook.com/NodaPlasticSeikou/",
+    "https://www.facebook.com/FANUC.CORPORATION/videos/%E9%87%91%E5%B1%9E%E7%B2%89%E6%9C%AB%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2mim%E3%82%92%E7%9F%A5%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%81%8B%E9%87%91%E5%B1%9E%E3%81%AE%E7%B2%89%E3%81%A8%E6%A8%B9%E8%84%82%E3%82%92%E6%B7%B7%E3%81%9C%E3%81%A6%E5%9E%8B%E3%81%AB%E6%B5%81%E3%81%97%E8%BE%BC%E3%82%93%E3%81%A7%E5%BD%A2%E3%82%92%E4%BD%9C%E3%82%8B%E6%8A%80%E8%A1%93%E3%81%A7%E3%81%99%E3%81%9D%E3%81%AE%E3%81%82%E3%81%A8%E9%AB%98%E6%B8%A9%E3%81%A7%E7%84%BC%E3%81%8F%E3%81%93%E3%81%A8%E3%81%A7%E3%81%97%E3%81%A3%E3%81%8B%E3%82%8A%E3%81%97%E3%81%9F%E9%87%91%E5%B1%9E%E9%83%A8%E5%93%81%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%99%EF%B8%8F%E5%B0%8F%E3%81%95%E3%81%8F%E3%81%A6%E8%A4%87%E9%9B%91%E3%81%AA/1077436257564545/",
+    "https://www.facebook.com/jushikakoucom/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "プラスチック・樹脂加工（小規模） note 社長",
+   "results": [
+    "https://note.com/amagasaki_mono/n/na20d8c674dab",
+    "https://note.com/flat_official/n/n60656d58af3a",
+    "https://chubu-meti-gov.note.jp/n/n29e3306a6d92",
+    "https://note.com/rm_sasaki/n/ned8a3f501c09",
+    "https://www.hosokawajushi.co.jp/strength2/small_lot2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://note.com/mobio_osaka/n/na322fa3940d4",
+    "https://journal.meti.go.jp/hotperson/34550/",
+    "https://www.nodapla.jp/",
+    "https://www.nagoyajushi.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "プラスチック・樹脂加工（小規模） X 投稿",
+   "results": [
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://www.instagram.com/reel/DU-bf2CgWS0/",
+    "https://www.plaport.co.jp/",
+    "https://x.com/yutakajyushi",
+    "https://metoree.com/categories/8747/",
+    "https://plastic-kakou-arice.com/",
+    "https://www.xeffect.com/small/",
+    "https://www.jushikakou.com/",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.jushiplastic.com/service1/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "small plastics fabrication site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/company/total-plastics-intl",
+    "https://www.linkedin.com/company/custom-plastics-machining",
+    "https://www.linkedin.com/company/qc-plastics",
+    "https://www.linkedin.com/company/plastic-works",
+    "https://www.linkedin.com/company/grewe-plastics-and-displays",
+    "https://www.linkedin.com/company/precision-punch-&-plastics",
+    "https://www.linkedin.com/company/central-plastics-&-manufacturing",
+    "https://www.linkedin.com/company/usplasticcorp",
+    "https://www.linkedin.com/company/minplastics",
+    "https://www.linkedin.com/company/plastic-fabricating-llc"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "項目4_比較相手": "記載なし（読んだ36頁・検索13回）"
+ }
+}

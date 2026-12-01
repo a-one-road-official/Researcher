@@ -1,0 +1,693 @@
+{
+ "name": "株式会社タナカエンジニアリング",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T04:27:49.353955+00:00",
+ "official_url": "https://www.tanaka-eg.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒930-0996 富山県富山市新庄本町二丁目7番10号 Google map 代表電話 076-451-5600",
+    "url": "https://www.tanaka-eg.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "富山県富山市新庄本町二丁目7番10号",
+    "url": "https://tenshoku.mynavi.jp/company/381453/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　中西　智英",
+    "url": "https://www.tanaka-eg.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　中西 智英",
+    "url": "https://tenshoku.mynavi.jp/company/381453/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "61名（令和8年4月1日現在）",
+    "url": "https://www.tanaka-eg.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "64名",
+    "url": "https://mono.ipros.com/company/detail/2084483/",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "63名",
+    "url": "https://tenshoku.mynavi.jp/company/381453/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "自動化設備事業 自動化設備の提案・設計・組立・据付・アフターサービス 電動化技術 モータ製造技術ソリューションサービス、装置販売、各種試作",
+    "url": "https://www.tanaka-eg.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "自動化設備事業",
+    "value": "自動化設備の提案・設計・組立・据付・アフターサービス",
+    "url": "https://www.tanaka-eg.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "■ 自動化設備事業 └ 自動化設備の提案・設計・組立・据付・アフターサービス ■ 航空部品事業 └ 航空宇宙向け部品の販売 ■ 電動化技術 └ モータ製造技術ソリューションサービス、装置販売、各種試作",
+    "url": "https://tenshoku.mynavi.jp/company/381453/",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要納入先 （敬称略、順不同）",
+    "value": "株式会社アイシン アイシン軽金属株式会社 かね七株式会社 キタノ製作グループ シロウマサイエンス株式会社 トピーファスナー工業株式会社 トヨタ自動車株式会社 株式会社豊田自動織機 株式会社本田技術研究所 株式会社不二越 株式会社リケン リードケミカル株式会社 田中精密工業グループ",
+    "url": "https://www.tanaka-eg.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "主要取引先",
+    "value": "株式会社アイシン\nアイシン軽金属株式会社\nかね七株式会社\nキタノ製作グループ\nシロウマサイエンス株式会社\nトピーファスナー工業株式会社\nトヨタ自動車株式会社\n株式会社豊田自動織機\n株式会社本田技術研究所\n株式会社不二越\n株式会社リケン\nリードケミカル株式会社\n田中精密工業グループ\n※敬称略、順不同 (順不同・敬称略)",
+    "url": "https://mono.ipros.com/company/detail/2084483/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "パーメンジュールコア占積率99%以上達成！超薄板材コアの試作を承っております",
+    "url": "https://www.tanaka-eg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "モータ製造技術ソリューションサービス、装置販売、各種試作",
+    "url": "https://www.tanaka-eg.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "『深穴加工』、『斜め穴」加工』、『斜部ザグリ加工』、『ガンドリル加工』、『小ロット』、『短納期』、『難加工』、『精密』、『高精度』、などのご要望に対し柔軟にご対応させていただきます",
+    "url": "https://t-eng.site/t_quality.php",
+    "pass": 3
+   },
+   {
+    "quote": "モータ製造技術ソリューションサービス、装置販売、各種試作",
+    "url": "https://mono.ipros.com/company/detail/2084483/",
+    "pass": 3
+   },
+   {
+    "quote": "└ モータ製造技術ソリューションサービス、装置販売、各種試作",
+    "url": "https://tenshoku.mynavi.jp/company/381453/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "航空宇宙関連業務を田中精密工業㈱へ業務移管",
+    "url": "https://www.tanaka-eg.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "田中精密工業のグループ企業として、大手自動車メーカーと協働しながら開発力と技術力を磨き上げてきました",
+    "url": "https://www.tanaka-eg.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "「ロボットSIerが提案する自動化設備」と「電動化技術」を活かしたソリューションを通して、幅広い業界の「つくる」に改革をもたらします",
+    "url": "https://www.tanaka-eg.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "他社のロボットSIerに断られたが、実現したい自動の製造ラインがある",
+    "url": "https://www.tanaka-eg.co.jp/automation/",
+    "pass": 1
+   },
+   {
+    "quote": "横型のB軸、さらにインデックス、もしくは治具製作し難解な加工にもトライします",
+    "url": "https://t-eng.site/t_quality.php",
+    "pass": 3
+   },
+   {
+    "quote": "各種機械加工、治工具製作、MCガンドリル加工、工作機械部品製品、金型部品製作、電子機械部品製作を得意とするタナカエンジニアリングでは、加工品の材質と形状を見ながら適切な工法を選び、プログラミングから加工まで迅速に行います",
+    "url": "https://t-eng.site/t_quality.php",
+    "pass": 3
+   },
+   {
+    "quote": "タナカエンジニアリングは、ロボットなどを活用した自動化",
+    "url": "https://mono.ipros.com/company/detail/2084483/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "自動化設備・無人搬送車・AGV・AMR・D-PORTER・ハンドリフト型｜TEG｜タナカエンジニアリング",
+    "url": "https://www.tanaka-eg.co.jp/automation/",
+    "pass": 1
+   },
+   {
+    "quote": "(磁気テープ式：5㎜以下 SLAM式：10㎜以下)",
+    "url": "https://www.tanaka-eg.co.jp/automation/",
+    "pass": 1
+   },
+   {
+    "quote": "Tuyển dụng người Việt Nam",
+    "url": "https://t-eng.site/",
+    "pass": 3
+   },
+   {
+    "quote": "Chúng tôi luôn đón tiếp các bạn đến tham quan nơi làm việc. Hãy đến và cảm nhận môi trường làm việc tại công ty!",
+    "url": "https://t-eng.site/",
+    "pass": 3
+   },
+   {
+    "quote": "設備や無人搬送車(AGV/AMR)などを製造する設備事業を展開しております",
+    "url": "https://mono.ipros.com/company/detail/2084483/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "お客様の求めている製品や納期をまずヒアリングさせて頂きます",
+    "url": "https://t-eng.site/t_quality.php",
+    "pass": 3
+   },
+   {
+    "quote": "各種機械加工、治工具製作、MCガンドリル加工、工作機械部品製品、金型部品製作、電子機械部品製作を得意とするタナカエンジニアリングでは、加工品の材質と形状を見ながら適切な工法を選び、プログラミングから加工まで迅速に行います",
+    "url": "https://t-eng.site/t_quality.php",
+    "pass": 3
+   },
+   {
+    "quote": "その際にも当社の独自のノウハウやよい製品を生み出すために細心の注意や管理を行なっております",
+    "url": "https://t-eng.site/t_quality.php",
+    "pass": 3
+   },
+   {
+    "quote": "精巧に仕上げられた製品をさらに入念に検査し、確かな製品をお客様に納品します",
+    "url": "https://t-eng.site/t_quality.php",
+    "pass": 3
+   },
+   {
+    "quote": "完成した製品は納期厳守でお届けしております",
+    "url": "https://t-eng.site/t_quality.php",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(2)",
+    "url": "https://mono.ipros.com/company/detail/2084483/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (2)",
+    "url": "https://mono.ipros.com/company/detail/2084483/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質：SKD61",
+    "url": "https://t-eng.site/t_quality.php",
+    "pass": 3
+   },
+   {
+    "quote": "また、材質や、品質管理レベルなどもお伺いした上で当社のノウハウが活かせるご提案に繋げさせて頂きます",
+    "url": "https://t-eng.site/t_quality.php",
+    "pass": 3
+   },
+   {
+    "quote": "各種機械加工、治工具製作、MCガンドリル加工、工作機械部品製品、金型部品製作、電子機械部品製作を得意とするタナカエンジニアリングでは、加工品の材質と形状を見ながら適切な工法を選び、プログラミングから加工まで迅速に行います",
+    "url": "https://t-eng.site/t_quality.php",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "当社へお問い合わせを頂いてから納品まで、一貫したサポート体制でお客様のニーズにお応え致します",
+    "url": "https://t-eng.site/t_quality.php",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせいただいた際に納期、数量、希望金額、特記事項などをお知らせいただくとスムーズに進みます",
+    "url": "https://t-eng.site/t_quality.php",
+    "pass": 3
+   },
+   {
+    "quote": "タナカエンジニアリングへのお問い合わせフォームです",
+    "url": "https://t-eng.site/",
+    "pass": 3
+   },
+   {
+    "quote": "お急ぎの場合は、お電話（0563-72-7450）でのお問い合わせもお気軽にどうぞ!",
+    "url": "https://t-eng.site/",
+    "pass": 3
+   },
+   {
+    "quote": "「掲載お知らせ」に登録しておくと、この企業が求人を再開した際にメールでお知らせします",
+    "url": "https://tenshoku.mynavi.jp/company/381453/",
+    "pass": 3
+   },
+   {
+    "quote": "この企業の「掲載お知らせ」メールを受けとる",
+    "url": "https://tenshoku.mynavi.jp/company/381453/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社タナカエンジニアリング[公式] お問い合わせ",
+    "url": "https://t-eng.site/contact.php",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせいただいた後、7営業日以内には担当者よりご返信をさせていただきます",
+    "url": "https://t-eng.site/contact.php",
+    "pass": 3
+   },
+   {
+    "quote": "ご返信が確認いただけない場合は、なんらかのトラブルにより弊社にてメールの確認ができていない可能性がございますので、恐れ入りますが、再度お電話にてお問い合わせいただきますようよろしくお願いいたします",
+    "url": "https://t-eng.site/contact.php",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜タナカエンジニアリング合同会社｜2×4工法｜筑西市",
+    "url": "https://tanaka-engineering.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "2～3営業日以内に、担当よりメールにて返信させていただきます",
+    "url": "https://tanaka-engineering.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社 タナカエンジニアリング [公式] タナカクオリティ — 株式会社 タナカエンジニアリング [公式] タナカクオリティ t-eng.site https://t-eng.site > t_quality",
+    "url": "https://t-eng.site/t_quality.php",
+    "pass": 3
+   },
+   {
+    "quote": "TEG｜ タナカエンジニアリング ｜自動化設備・無人搬送車 ... — TEG｜ タナカエンジニアリング ｜自動化設備・無人搬送車 ... タナカエンジニアリング https://www.tanaka-eg.co.jp",
+    "url": "https://www.tanaka-eg.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 タナカエンジニアリング [公式] 機械加工・治工具製作 ... — 株式会社 タナカエンジニアリング [公式] 機械加工・治工具製作 ... t-eng.site https://t-eng.site",
+    "url": "https://t-eng.site/",
+    "pass": 3
+   },
+   {
+    "quote": "コラム - タナカエンジニアリング — コラム - タナカエンジニアリング タナカエンジニアリング https://www.tanaka-eg.co.jp > column > page",
+    "url": "https://www.tanaka-eg.co.jp/column/page/2/",
+    "pass": 3
+   },
+   {
+    "quote": "企業 情報 ｜TEG - タナカエンジニアリング — 企業 情報 ｜TEG - タナカエンジニアリング タナカエンジニアリング https://www.tanaka-eg.co.jp > company",
+    "url": "https://www.tanaka-eg.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "タナカエンジニアリング | 企業 情報 - イプロス ものづくり — タナカエンジニアリング | 企業 情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 機械要素・部品",
+    "url": "https://mono.ipros.com/company/detail/2084483/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 タナカエンジニアリング の 会社概要 - マイナビ転職 — 株式会社 タナカエンジニアリング の 会社概要 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > company",
+    "url": "https://tenshoku.mynavi.jp/company/381453/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 タナカエンジニアリング [公式] 会社概要 — 株式会社 タナカエンジニアリング [公式] 会社概要 t-eng.site https://t-eng.site > company",
+    "url": "https://t-eng.site/company.php",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社タナカエンジニアリング - メトリー — 株式 会社タナカエンジニアリング - メトリー Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/5526/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ ｜TEG - タナカエンジニアリング — お問い合わせ ｜TEG - タナカエンジニアリング タナカエンジニアリング https://www.tanaka-eg.co.jp > contact",
+    "url": "https://www.tanaka-eg.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 タナカエンジニアリング [公式] お問い合わせ — 株式会社 タナカエンジニアリング [公式] お問い合わせ t-eng.site https://t-eng.site > contact",
+    "url": "https://t-eng.site/contact.php",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ ｜ タナカエンジニアリング 合同会社 — お問い合わせ ｜ タナカエンジニアリング 合同会社 tanaka-engineering.co.jp https://tanaka-engineering.co.jp > contact",
+    "url": "https://tanaka-engineering.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "タナカエンジニアリング | 企業情報 - イプロス ものづくり — タナカエンジニアリング | 企業情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 機械要素・部品",
+    "url": "https://mono.ipros.com/company/detail/2084483/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "田中精密工業、 タナカエンジニアリング の新工場建設移転を発表 田中精密工業、 タナカエンジニアリング の新工場建設移転を発表 note https://note.com > ビジネス > ビジネス全般",
+    "url": "https://note.com/sankituushin/n/n34a64262f72d",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "田中精密工業、タナカエンジニアリングの新工場建設移転を発表、総工費10 億円を予定｜kikai-news.net 産機通信",
+    "url": "https://note.com/sankituushin/n/n34a64262f72d",
+    "pass": 3
+   },
+   {
+    "quote": "田中精密工業、タナカエンジニアリングの新工場建設移転を発表、総工費10 億円を予定",
+    "url": "https://note.com/sankituushin/n/n34a64262f72d",
+    "pass": 3
+   },
+   {
+    "quote": "（富山県富山市）は2月19日、子会社である",
+    "url": "https://note.com/sankituushin/n/n34a64262f72d",
+    "pass": 3
+   },
+   {
+    "quote": "(富山県富山市）が、市場の変化に迅速に対応し、より魅力的な職場環境と持続的な開発環境を整備することを目的として、新工場の建設と移転を決定したと発表した。",
+    "url": "https://note.com/sankituushin/n/n34a64262f72d",
+    "pass": 3
+   },
+   {
+    "quote": "近年、労働人口の減少および生産性向上のニーズから、同社の主力事業である自動化設備への需要が拡大基調となっている。これに対応すべく、現状の約２倍の工場面積を有する新工場を建設し、更なる需要の取り込みを図っていく。",
+    "url": "https://note.com/sankituushin/n/n34a64262f72d",
+    "pass": 3
+   },
+   {
+    "quote": "また、新工場には会議室や食堂などを備えた厚生棟を併設し、従業員が働きやすい環境を構築していく。",
+    "url": "https://note.com/sankituushin/n/n34a64262f72d",
+    "pass": 3
+   },
+   {
+    "quote": "なお、移転は現在の富山機械工業センター内で 2025 年 11 月上旬を予定している。",
+    "url": "https://note.com/sankituushin/n/n34a64262f72d",
+    "pass": 3
+   },
+   {
+    "quote": "総面積：2,080 ㎡ （事務棟 555 ㎡、工場棟 1,525 ㎡）",
+    "url": "https://note.com/sankituushin/n/n34a64262f72d",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "グループ会社である タナカエンジニアリング の新社屋が ... - X グループ会社である タナカエンジニアリング の新社屋が ... - X X https://x.com > @tanasei_toyama",
+    "url": "https://x.com/tanasei_toyama/status/1996069381206585783",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.tanaka-eg.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tanaka-eg.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tanaka-eg.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tanaka-eg.co.jp/automation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tanaka-eg.co.jp/column/425/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.tanaka-eg.co.jp/img/company/outline_2512.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://t-eng.site/t_quality.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://t-eng.site/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2084483/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tenshoku.mynavi.jp/company/381453/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://t-eng.site/contact.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tanaka-engineering.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sankituushin/n/n34a64262f72d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/tanasei_toyama/status/1996069381206585783",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/sankituushin/n/n34a64262f72d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/tanasei_toyama/status/1996069381206585783",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "タナカエンジニアリング 取扱製品 試作 小ロット",
+   "results": [
+    "https://t-eng.site/t_quality.php",
+    "https://www.tanaka-eg.co.jp/",
+    "https://t-eng.site/",
+    "https://www.tanaka-eg.co.jp/column/page/2/",
+    "https://fabiz.jp/products/medium_categories/29",
+    "https://www.deephole-processing.com/company/t-eng.html",
+    "https://t-eng.site/works_list.php",
+    "https://mono.ipros.com/search/company/?city=16201",
+    "https://www.tanaka-eg.co.jp/technology/",
+    "https://www.tanaka-sk.jp/company"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "タナカエンジニアリング 会社概要 事業内容",
+   "results": [
+    "https://www.tanaka-eg.co.jp/company/",
+    "https://mono.ipros.com/company/detail/2084483/",
+    "https://tenshoku.mynavi.jp/company/381453/",
+    "https://t-eng.site/company.php",
+    "https://metoree.com/companies/5526/",
+    "https://www.tanaka-eg.co.jp/about/",
+    "https://tanaka.jp.nipponsanso.com/news/detail.html?itemid=108&dispmid=556",
+    "https://www.buffett-code.com/company/5vjmr6o5fk/",
+    "https://en-hyouban.com/company/10200074869/",
+    "https://www.tanaka-eg.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "タナカエンジニアリング お問い合わせ メール",
+   "results": [
+    "https://www.tanaka-eg.co.jp/contact/",
+    "https://t-eng.site/contact.php",
+    "https://tanaka-engineering.co.jp/contact/",
+    "https://mono.ipros.com/company/detail/2084483/",
+    "https://www.tanakanet.co.jp/housing/contact/",
+    "https://www.tanasei.co.jp/contact_list/",
+    "https://tenshoku.mynavi.jp/company/381453/",
+    "https://tanakakogyo.co.jp/thanks_contact/",
+    "https://tanakagiken.co.jp/contact/",
+    "https://www.tanakanet.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com タナカエンジニアリング",
+   "results": [
+    "https://note.com/sankituushin/n/n34a64262f72d",
+    "https://note.com/shotaro_fukui/n/n20ed3e609b4b",
+    "https://note.com/sozoworks/n/n1dc0b8e4c704",
+    "https://note.com/tanakatomoya/n/nf7c6abd9bbb1",
+    "https://note.com/ttanaka_sim/n/n4df3ab27ac61",
+    "https://note.com/stelaq_id/n/nf03a2eb650fd",
+    "https://note.com/sozoworks/n/nfe4396397394",
+    "https://tales.note.com/hikaru_96_1104",
+    "https://note.com/hwexing/n/n06d65e070b56",
+    "https://note.com/kurzjapan/n/nd99d087f04dc"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com タナカエンジニアリング",
+   "results": [
+    "https://x.com/t_eng_official",
+    "https://x.com/tanasei_toyama/status/1996069381206585783",
+    "https://x.com/hiroki_daichi/status/2123250127708021112",
+    "https://x.com/hiroki_daichi/status/2122513993218900179",
+    "https://x.com/hiroki_daichi/status/2125062107460780196",
+    "https://x.com/vaifreak/status/1436379814445809666",
+    "https://x.com/SOKENsquareenix/status/2119694643101364568",
+    "https://x.com/hachi_8e",
+    "https://x.com/sakamoto_582/status/2118186017308209629",
+    "https://x.com/HimejiEgreters/status/2037082524493770900"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com タナカエンジニアリング",
+   "results": [
+    "https://jp.linkedin.com/in/roratanaka",
+    "https://www.linkedin.com/pub/dir/%E5%B9%B8%E5%B0%9A/%E7%94%B0%E4%B8%AD?trk=public_profile_samename-see-all",
+    "https://jp.linkedin.com/in/%E5%AD%9D%E9%9A%86-%E6%AB%9B%E7%94%B0-11871379",
+    "https://www.linkedin.com/pub/dir/Rina/Tanaka",
+    "https://www.linkedin.com/pub/dir/Eiichi/Tanaka",
+    "https://jp.linkedin.com/in/%E5%B9%B8%E5%B0%9A-%E7%94%B0%E4%B8%AD-303aa3193",
+    "https://jp.linkedin.com/pub/dir/Shigeru/Tanaka/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://www.linkedin.com/pub/dir/Takao/Saitou",
+    "https://jp.linkedin.com/pub/dir/%E3%81%95%E3%82%93/%E3%81%9F%E3%81%AA%E3%81%8B/jp-0-%E6%97%A5%E6%9C%AC?trk=public_profile_samename-see-all-local",
+    "https://www.linkedin.com/pub/dir/Masao/Yamakawa"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com タナカエンジニアリング",
+   "results": [
+    "https://www.facebook.com/61574862380546/posts/%E3%81%93%E3%81%93%E3%82%82%E7%94%B0%E4%B8%AD%E7%B2%BE%E5%AF%86%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%A0%E3%81%A3%E3%81%9F%E3%82%93%E3%81%A0%E3%82%BF%E3%83%8A%E3%82%BB%E3%82%A4%E3%81%AE%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E4%BC%9A%E7%A4%BE%E3%82%92%E4%B8%80%E6%8C%99%E3%81%AB%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%BE%E3%81%99%E7%94%B0%E4%B8%AD%E7%B2%BE%E5%AF%86%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%A8%E3%81%97%E3%81%A6%E3%81%AF%E9%83%A8%E5%93%81%E8%A3%BD%E9%80%A0%E4%BA%8B%E6%A5%AD%E3%82%BD%E3%83%AA%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E4%BA%8B%E6%A5%AD%E3%83%A2%E3%83%93%E3%83%AA%E3%83%86%E3%82%A3%E4%BA%8B%E6%A5%AD%E3%81%AE3%E4%BA%8B%E6%A5%AD%E3%82%92%E5%B1%95%E9%96%8B%E3%81%97%E3%81%A6%E3%81%84/122152233650828746/",
+    "https://www.facebook.com/masaru.watanabe.522/",
+    "https://www.facebook.com/61574862380546/posts/%E7%94%B0%E4%B8%AD%E7%B2%BE%E5%AF%86%E5%B7%A5%E6%A5%AD%E5%85%AC%E5%BC%8F%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8-%E4%B8%80%E6%99%82%E5%81%9C%E6%AD%A2%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%82%B5%E3%82%A4%E3%83%90%E3%83%BC%E6%94%BB%E6%92%83%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E4%BA%88%E9%98%B2%E6%8E%AA%E7%BD%AE%E7%B7%8A%E6%80%A5%E3%83%A1%E3%83%B3%E3%83%86%E3%83%8A%E3%83%B3%E3%82%B9%E3%81%AE%E3%81%9F%E3%82%81%E7%94%B0%E4%B8%AD%E7%B2%BE%E5%AF%86%E5%B7%A5%E6%A5%AD%E3%81%AE%E5%85%AC%E5%BC%8F%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E3%81%AF%E7%8F%BE%E5%9C%A8%E3%81%94%E5%88%A9%E7%94%A8%E3%81%84%E3%81%9F%E3%81%A0%E3%81%91%E3%81%AA%E3%81%84%E7%8A%B6%E6%B3%81%E3%81%A8%E3%81%AA/122192758364828746/",
+    "https://www.facebook.com/factspeedtec/?locale=ja_JP",
+    "https://www.facebook.com/tanakaautocenter.goldwing/videos/2284215739096547/",
+    "https://www.facebook.com/tanakaautocenter.goldwing/posts/%E5%A4%A7%E9%98%AA%E5%BA%9C%E6%9D%B1%E5%A4%A7%E9%98%AA%E5%B8%82-w%E6%A7%98%E7%82%B9%E7%81%AF%E4%B8%8D%E8%89%AF%E3%81%AE%E3%82%AB%E3%83%A9%E3%83%BC%E3%83%81%E3%82%A7%E3%83%B3%E3%82%B8led%E3%83%90%E3%83%AB%E3%83%96%E3%81%AE%E4%BA%A4%E6%8F%9B%E3%82%92%E3%81%95%E3%81%9B%E3%81%A6%E9%A0%82%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9Fgoldwingproshoptanakaautocentergl1800sc4/1592525939343699/",
+    "https://www.facebook.com/media/set/?set=a.398477866901691.98162.164998713582942&type=3",
+    "https://www.facebook.com/tanakaautocenter.goldwing/posts/led%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%E5%91%A8%E3%82%8A%E3%81%ABled%E3%83%91%E3%83%BC%E3%83%84%E3%82%92%E6%95%B0%E7%82%B9%E5%8F%96%E3%82%8A%E4%BB%98%E3%81%91%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E5%8D%B0%E8%B1%A1%E3%81%8C%E3%82%AC%E3%83%A9%E3%83%AA%E3%81%A8%E5%A4%89%E3%82%8F%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9Fgoldwingproshoptanakaautogoldwingtou/1591541136108846/",
+    "https://www.facebook.com/tanakaautocenter.goldwing/posts/%E6%84%9B%E7%9F%A5%E7%9C%8C%E3%81%8B%E3%82%89%E3%81%AE%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F/924910681225653/",
+    "https://www.facebook.com/tanakaautocenter.goldwing/videos/2656013974858446/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "タナカエンジニアリング note 社長",
+   "results": [
+    "https://www.tanaka-eg.co.jp/company/",
+    "https://note.com/mystar_group/n/n71657bc63530",
+    "https://note.com/sankituushin/n/n34a64262f72d",
+    "https://note.com/wazawazapan/n/nd438d0a5bc37",
+    "https://tenshoku.mynavi.jp/company/381453/",
+    "https://note.jp/n/n831c27926b3d",
+    "https://x.com/t_eng_official",
+    "https://en-hyouban.com/company/10105693811/kuchikomi/",
+    "https://www.tanaka-eg.co.jp/",
+    "https://keyman-db.smart-letter.com/keymans/710884"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "タナカエンジニアリング X 投稿",
+   "results": [
+    "https://www.tanaka-eg.co.jp/",
+    "https://x.com/tanasei_toyama/status/1996069381206585783",
+    "https://www.tanasei.co.jp/1158/",
+    "https://www.instagram.com/tanaka_engineer/",
+    "https://en-hyouban.com/company/10105693811/kuchikomi/",
+    "https://t-eng.site/",
+    "https://toyamakenseimitsu.or.jp/company/tanaka-engineering/",
+    "https://jp.indeed.com/q-%E3%82%BF%E3%83%8A%E3%82%AB%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0-l-%E5%AF%8C%E5%B1%B1%E7%9C%8C-%E6%B1%82%E4%BA%BA.html",
+    "https://t-eng.site/index.php",
+    "https://t-eng.site/works_list.php"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部10頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部10頁・検索9回）"
+ }
+}

@@ -1,0 +1,1373 @@
+{
+ "name": "Crossmint",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Technology / B2B Infrastructure｜NG",
+ "researched_at": "2026-12-01T05:34:43.507581+00:00",
+ "official_url": "https://www.crossmint.com",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "in funding",
+    "value": "$50M+",
+    "url": "https://www.crossmint.com/careers",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Stablecoin Platform & APIs for Enterprises | Crossmint",
+    "url": "https://www.crossmint.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Build financial products, automate treasury and payments, and enable agents to transact — all on one platform connecting fiat and stablecoins.",
+    "url": "https://www.crossmint.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by global enterprises and 40,000+ developers",
+    "url": "https://www.crossmint.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Modular products behind one API. Use one, or run the full stack.",
+    "url": "https://www.crossmint.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Safeguard your digital asset reserves with granular permissions, spending limits, and custom approval workflows.",
+    "url": "https://www.crossmint.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How the Marshall Islands Launched the First Blockchain-Based UBI program with Crossmint",
+    "url": "https://www.crossmint.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Work with experts that specialize in solving your business problems.",
+    "url": "https://www.crossmint.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Crossmint partners with digital leaders to help customers solve big problems",
+    "url": "https://www.crossmint.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Lean on our partners to do the heavy lifting and reduce time to deployment. Crossmint partners help organizations of all sizes and can provide whatever assistance you might need to use Crossmint throughout your business.",
+    "url": "https://www.crossmint.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "See how Deloitte is building Digital Product Passports for enterprise clients",
+    "url": "https://www.crossmint.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing that scales with you",
+    "url": "https://www.crossmint.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Flexible pricing tailored to your needs",
+    "url": "https://www.crossmint.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Select the products you need",
+    "url": "https://www.crossmint.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Premium SLAs and rate limits",
+    "url": "https://www.crossmint.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Roadmap prioritization",
+    "url": "https://www.crossmint.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Chargeback protection",
+    "url": "https://www.crossmint.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Progressive onboarding",
+    "url": "https://www.crossmint.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Merchant API, agent protocol, and browser routing",
+    "url": "https://www.crossmint.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Buyer profiles, variants, and shipping",
+    "url": "https://www.crossmint.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "One price on every path",
+    "url": "https://www.crossmint.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Are there discounts for purchasing multiple products?",
+    "url": "https://www.crossmint.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "What are user fees on the payments products?",
+    "url": "https://www.crossmint.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Save in USD, protected from local currency devaluation.",
+    "url": "https://www.crossmint.com/case-study/powering-moneygrams-stablecoin-app",
+    "pass": 1
+   },
+   {
+    "quote": "MoneyGram mints USDC and pre-funds a Crossmint-powered custodial treasury wallet.",
+    "url": "https://www.crossmint.com/case-study/powering-moneygrams-stablecoin-app",
+    "pass": 1
+   },
+   {
+    "quote": "from contract signing to live production in just over two months",
+    "url": "https://www.crossmint.com/case-study/powering-moneygrams-stablecoin-app",
+    "pass": 1
+   },
+   {
+    "quote": "Crossmint consolidated the entire stack into one provider, eliminating the need to manage multiple partners.",
+    "url": "https://www.crossmint.com/case-study/powering-moneygrams-stablecoin-app",
+    "pass": 1
+   },
+   {
+    "quote": "Dedicated product and engineering resources worked side by side with the MoneyGram team to accelerate launch.",
+    "url": "https://www.crossmint.com/case-study/powering-moneygrams-stablecoin-app",
+    "pass": 1
+   },
+   {
+    "quote": "MoneyGram’s new platform shows how stablecoins can transform cross-border payments — reducing costs, improving speed, and unlocking access for millions of underbanked users.",
+    "url": "https://www.crossmint.com/case-study/powering-moneygrams-stablecoin-app",
+    "pass": 1
+   },
+   {
+    "quote": "Layer on financial products like payments, rewards, savings, trading, or credit — without needing deep blockchain expertise.",
+    "url": "https://www.crossmint.com/case-study/powering-moneygrams-stablecoin-app",
+    "pass": 1
+   },
+   {
+    "quote": "Crossmint abstracts away all of the blockchain complexity, so fintechs can focus on building great products and scaling faster.",
+    "url": "https://www.crossmint.com/case-study/powering-moneygrams-stablecoin-app",
+    "pass": 1
+   },
+   {
+    "quote": "Stablecoins are opening the door to a new era of fintech, where anyone can launch global products in weeks instead of years.",
+    "url": "https://www.crossmint.com/case-study/powering-moneygrams-stablecoin-app",
+    "pass": 1
+   },
+   {
+    "quote": "MoneyGram is already proving what’s possible. By using stablecoins as core infrastructure, they’ve cut costs, expanded their reach, and created entirely new revenue streams.",
+    "url": "https://www.crossmint.com/case-study/powering-moneygrams-stablecoin-app",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you’re a fast-growing startup or a global enterprise, we’d love to help you launch sooner and scale with confidence.",
+    "url": "https://www.crossmint.com/case-study/powering-moneygrams-stablecoin-app",
+    "pass": 1
+   },
+   {
+    "quote": "Crypto's first-mile problem: getting money onchain",
+    "url": "https://www.crossmint.com/case-study/fomo-crossmint-onramp",
+    "pass": 1
+   },
+   {
+    "quote": "What fomo wanted to solve onboarding by giving users was the easiest purchase experience ever when buying tokens. Something that had not existed previously. The fiat-to-crypto bottleneck is where most apps lose users—lengthy wallet setup, bridging between chains, gas fee confusion. Every step bleeds conversion. For trading apps where timing is everything, these friction points are fatal.",
+    "url": "https://www.crossmint.com/case-study/fomo-crossmint-onramp",
+    "pass": 1
+   },
+   {
+    "quote": "fomo needed payment infrastructure that matched the speed of their product:",
+    "url": "https://www.crossmint.com/case-study/fomo-crossmint-onramp",
+    "pass": 1
+   },
+   {
+    "quote": ": no wallet setup, no bridging between chains, no crypto prerequisites",
+    "url": "https://www.crossmint.com/case-study/fomo-crossmint-onramp",
+    "pass": 1
+   },
+   {
+    "quote": "fomo integrated Crossmint's payment infrastructure—the same rails that power stablecoin onramps for major trading platforms, fintechs, and enterprises—to create the easiest way to buy tokens with a card.",
+    "url": "https://www.crossmint.com/case-study/fomo-crossmint-onramp",
+    "pass": 1
+   },
+   {
+    "quote": "Behind the scenes, Crossmint handles everything: payment processing, fraud protection, and token delivery. fomo stays focused on building the best trading experience.",
+    "url": "https://www.crossmint.com/case-study/fomo-crossmint-onramp",
+    "pass": 1
+   },
+   {
+    "quote": "Progressive onboarding",
+    "url": "https://www.crossmint.com/case-study/fomo-crossmint-onramp",
+    "pass": 1
+   },
+   {
+    "quote": ": Best-in-class approval rates mean fewer failed transactions",
+    "url": "https://www.crossmint.com/case-study/fomo-crossmint-onramp",
+    "pass": 1
+   },
+   {
+    "quote": "Chargeback protection",
+    "url": "https://www.crossmint.com/case-study/fomo-crossmint-onramp",
+    "pass": 1
+   },
+   {
+    "quote": "The chart tells the story: solving onboarding unlocked a new user segment. fomo's weekly active traders went from 325 to over 2,400 as frictionless fiat-to-crypto payments replaced the old user experience. In the first week alone, the Crossmint integration drove $570,000+ in trading volume across 9,000+ transactions.",
+    "url": "https://www.crossmint.com/case-study/fomo-crossmint-onramp",
+    "pass": 1
+   },
+   {
+    "quote": "The checkout experience has become one of the strongest parts of the entire fomo app. \"Crossmint has been an integral partner in our ability to bring the best social trading experience to new crypto users,” says Park. “They have played a pivotal role in breaking down previous barriers to crypto assets and also in the growth of fomo.\"",
+    "url": "https://www.crossmint.com/case-study/fomo-crossmint-onramp",
+    "pass": 1
+   },
+   {
+    "quote": "The most seamless way to convert fiat to crypto. Headless APIs or hosted widgets. Flexible KYC options. Used by enterprises and trading platforms moving serious volume.",
+    "url": "https://www.crossmint.com/case-study/fomo-crossmint-onramp",
+    "pass": 1
+   },
+   {
+    "quote": "Programmable wallets for users, agents, or backend operations. The same wallet infrastructure powers consumer apps like fomo and enterprise deployments like",
+    "url": "https://www.crossmint.com/case-study/fomo-crossmint-onramp",
+    "pass": 1
+   },
+   {
+    "quote": "Crossmint makes it easy to let users buy, hold, and move value onchain—whether you're building a trading platform, a fintech product, or enterprise payment infrastructure.",
+    "url": "https://www.crossmint.com/case-study/fomo-crossmint-onramp",
+    "pass": 1
+   },
+   {
+    "quote": "For fintechs and enterprises:",
+    "url": "https://www.crossmint.com/case-study/fomo-crossmint-onramp",
+    "pass": 1
+   },
+   {
+    "quote": ", the country’s nationwide Universal Basic Income (UBI) program delivered onchain, the first of its kind. ENRA provides quarterly support to eligible Marshallese citizens, including many who live in remote atolls with limited access to traditional banking.",
+    "url": "https://www.crossmint.com/case-study/modernizing-marshall-islands-economy",
+    "pass": 1
+   },
+   {
+    "quote": "Physical U.S. dollars are a bottleneck. Currency shipments arrive quarterly, typically by boat in a shipping container, or sometimes by airplane escorted by armed guards. Banks respond with withdrawal limits, and even when citizens stay within those limits, ATMs and branches can run out of physical currency. Restocking schedules are unpredictable, especially as you get further from bank locations.",
+    "url": "https://www.crossmint.com/case-study/modernizing-marshall-islands-economy",
+    "pass": 1
+   },
+   {
+    "quote": "To make the UBI program viable nationwide, the RMI needed a system that was:",
+    "url": "https://www.crossmint.com/case-study/modernizing-marshall-islands-economy",
+    "pass": 1
+   },
+   {
+    "quote": "The Treasury interest is shared between citizens and their government helping deliver benefits while ensuring the program’s long-term sustainability.",
+    "url": "https://www.crossmint.com/case-study/modernizing-marshall-islands-economy",
+    "pass": 1
+   },
+   {
+    "quote": "Developer-friendly APIs also meant Lomalo could ship quickly without building a large, specialized blockchain engineering team in-house. By using Crossmint’s wallet infrastructure, Lomalo can prioritize usability for citizens while Crossmint handles core wallet security, account recovery, and blockchain complexity under the hood.",
+    "url": "https://www.crossmint.com/case-study/modernizing-marshall-islands-economy",
+    "pass": 1
+   },
+   {
+    "quote": "“For families in remote communities who previously waited weeks for paper checks or physical currency shipments, this changes everything. With Lomalo and USDM1, citizens can now receive disbursements in seconds. It’s a blueprint for how organizations can modernize financial infrastructure to reach everyone, no matter where they live.”",
+    "url": "https://www.crossmint.com/case-study/modernizing-marshall-islands-economy",
+    "pass": 1
+   },
+   {
+    "quote": "Together, this system is designed to make fund distribution easier to access, more predictable, less dependent on physical currency logistics, and better suited for remote communities.",
+    "url": "https://www.crossmint.com/case-study/modernizing-marshall-islands-economy",
+    "pass": 1
+   },
+   {
+    "quote": "All the APIs and licensed infrastructure you need to build modern remittances flows — instant, compliant, and programmable.",
+    "url": "https://www.crossmint.com/solutions/remittances",
+    "pass": 1
+   },
+   {
+    "quote": "Pre-fund less, earn on the rest",
+    "url": "https://www.crossmint.com/solutions/remittances",
+    "pass": 1
+   },
+   {
+    "quote": "Proven at MoneyGram scale",
+    "url": "https://www.crossmint.com/solutions/remittances",
+    "pass": 1
+   },
+   {
+    "quote": "Crossmint has been instrumental in accelerating our stablecoin strategy. Their team’s hands-on approach helped us refine our roadmap and move fast—from concept to market in just over two months with only two of our existing engineers. They made something complex feel remarkably simple.",
+    "url": "https://www.crossmint.com/solutions/remittances",
+    "pass": 1
+   },
+   {
+    "quote": "Embed additional financial products",
+    "url": "https://www.crossmint.com/solutions/remittances",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by global enterprises and 40,000+ developers",
+    "url": "https://www.crossmint.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The most seamless way to convert fiat to crypto. Headless APIs or hosted widgets. Flexible KYC options. Used by enterprises and trading platforms moving serious volume.",
+    "url": "https://www.crossmint.com/case-study/fomo-crossmint-onramp",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by leading financial institutions and enterprises to power high-volume financial transactions.",
+    "url": "https://www.crossmint.com/solutions/remittances",
+    "pass": 1
+   },
+   {
+    "quote": "Crossmint is trusted by major banks, Fortune 500 companies, and VC-backed startups",
+    "url": "https://www.crossmint.com/solutions/neobanks",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: Halborn Strengthens Crossmint’s Zero-Trust Non-Custodial Architecture",
+    "url": "https://www.halborn.com/case-studies/post/case-study-halborn-strengthens-crossmint-s-zero-trust-non-custodial-architecture",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Enhancing Security for nWay's Web3 Gaming Smart Contract with Halborn",
+    "url": "https://www.halborn.com/case-studies/post/case-study-halborn-strengthens-crossmint-s-zero-trust-non-custodial-architecture",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Elevating Security for Floin's FinTech Platform with Halborn",
+    "url": "https://www.halborn.com/case-studies/post/case-study-halborn-strengthens-crossmint-s-zero-trust-non-custodial-architecture",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Elevating Security for Tweed's Web3 Platform with Halborn",
+    "url": "https://www.halborn.com/case-studies/post/case-study-halborn-strengthens-crossmint-s-zero-trust-non-custodial-architecture",
+    "pass": 3
+   },
+   {
+    "quote": "Mastercard x Crossmint 'AI Agent Autonomous Payments' April 2026 Complete Guide: The Full Picture of the Era Where AI Autonomously Purchases with Credit Cards and 5 Countermeasures Japanese E-commerce Operators Must Complete This Month｜しおどめ",
+    "url": "https://note.com/shiodome_098/n/n737b10a9a9f9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Mastercard x Crossmint 'AI Agent Autonomous Payments' April 2026 Complete Guide: The Full Picture of the Era Where AI Autonomously Purchases with Credit Cards and 5 Countermeasures Japanese E-commerce Operators Must Complete This Month",
+    "url": "https://note.com/shiodome_098/n/n737b10a9a9f9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "# Mastercard x Crossmint 'AI Agent Autonomous Payments' April 2026 Complete Guide: The Full Picture of the Era Where AI Autonomously Purchases with Credit Cards and 5 Countermeasures Japanese E-commerce Operators Must Complete This Month",
+    "url": "https://note.com/shiodome_098/n/n737b10a9a9f9?hl=en",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Match the UI to your brand and design system",
+    "url": "https://www.crossmint.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Styled to your brand and shown inside your app",
+    "url": "https://www.crossmint.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "White-label,",
+    "url": "https://www.crossmint.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "recipients can sign up or log in with just an email and instantly access their funds. The app features a white-label, embedded non-custodial wallet with the simplicity of a traditional fintech app—abstracting away all blockchain complexity. Users can check balances, transfer funds, view transaction history, and access additional services, all powered by Crossmint’s APIs.",
+    "url": "https://www.crossmint.com/case-study/powering-moneygrams-stablecoin-app",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "What if the features I need are not listed?",
+    "url": "https://www.crossmint.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "MoneyGram is already proving what’s possible. By using stablecoins as core infrastructure, they’ve cut costs, expanded their reach, and created entirely new revenue streams.",
+    "url": "https://www.crossmint.com/case-study/powering-moneygrams-stablecoin-app",
+    "pass": 1
+   },
+   {
+    "quote": "Looking at 2025 through 2026 as a whole, the pattern is clear. Crossmint's payment infrastructure helped unlock a new growth curve. Trading volume and user acquisition accelerated dramatically, contributing to fomo crossing $4 billion in total volume with 625,000+ users (and adding 3k+ new users a day). Crossmint's Apple Pay checkout helped to onboard 68,000+ first-time crypto buyers.",
+    "url": "https://www.crossmint.com/case-study/fomo-crossmint-onramp",
+    "pass": 1
+   },
+   {
+    "quote": "The checkout experience has become one of the strongest parts of the entire fomo app. \"Crossmint has been an integral partner in our ability to bring the best social trading experience to new crypto users,” says Park. “They have played a pivotal role in breaking down previous barriers to crypto assets and also in the growth of fomo.\"",
+    "url": "https://www.crossmint.com/case-study/fomo-crossmint-onramp",
+    "pass": 1
+   },
+   {
+    "quote": "Physical U.S. dollars are a bottleneck. Currency shipments arrive quarterly, typically by boat in a shipping container, or sometimes by airplane escorted by armed guards. Banks respond with withdrawal limits, and even when citizens stay within those limits, ATMs and branches can run out of physical currency. Restocking schedules are unpredictable, especially as you get further from bank locations.",
+    "url": "https://www.crossmint.com/case-study/modernizing-marshall-islands-economy",
+    "pass": 1
+   },
+   {
+    "quote": "Open new revenue streams",
+    "url": "https://www.crossmint.com/solutions/remittances",
+    "pass": 1
+   },
+   {
+    "quote": "Your users send dollars and their families receive local currency, in seconds. Stablecoins carry the money in between, out of sight.",
+    "url": "https://www.crossmint.com/solutions/remittances",
+    "pass": 1
+   },
+   {
+    "quote": "Crossmint is trusted by major banks, Fortune 500 companies, and VC-backed startups",
+    "url": "https://www.crossmint.com/solutions/neobanks",
+    "pass": 1
+   },
+   {
+    "quote": "Over 40,000 companies and developers build on Crossmint, from the world’s largest financial institutions and Fortune 500s to the fastest-growing start-ups.",
+    "url": "https://www.crossmint.com/team",
+    "pass": 1
+   },
+   {
+    "quote": "Please stay vigilant about potential fraud. If you receive an email that claims to be from Crossmint but ends with any domain other than @crossmint.com, @crossmint.io, @paella.dev, @crossmint.na.teamtailor-mail.com, it is not from us. We own these four domains listed before, and they are the only legitimate ones.",
+    "url": "https://www.crossmint.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Talent research indicates that women are often less inclined than men to apply for a role unless they have experience in 100% of the listed skills. We welcome your application even if you feel you meet around 75% of the requirements of the role. At Crossmint, we believe skills can be learned, and diversity makes us stronger.",
+    "url": "https://www.crossmint.com/careers",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Custom email receipts",
+    "url": "https://www.crossmint.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "recipients can sign up or log in with just an email and instantly access their funds. The app features a white-label, embedded non-custodial wallet with the simplicity of a traditional fintech app—abstracting away all blockchain complexity. Users can check balances, transfer funds, view transaction history, and access additional services, all powered by Crossmint’s APIs.",
+    "url": "https://www.crossmint.com/case-study/powering-moneygrams-stablecoin-app",
+    "pass": 1
+   },
+   {
+    "quote": "Crossmint creates a non-custodial wallet for every user, with no seed phrases or gas to manage. Users sign up and recover access with familiar methods such as email or phone, or you can connect your existing authentication.",
+    "url": "https://www.crossmint.com/solutions/trading-platforms",
+    "pass": 1
+   },
+   {
+    "quote": "How do I know an email is really from Crossmint?",
+    "url": "https://www.crossmint.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Please stay vigilant about potential fraud. If you receive an email that claims to be from Crossmint but ends with any domain other than @crossmint.com, @crossmint.io, @paella.dev, @crossmint.na.teamtailor-mail.com, it is not from us. We own these four domains listed before, and they are the only legitimate ones.",
+    "url": "https://www.crossmint.com/careers",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "「日本円を払ったら、クレカ（stripe）から日本円を引き出してDefiでSOLに変換して、変換したSOLを使ってNFTを購入してくれて、さらにCrossmintが財布を用意してくれてNFTをそこに突っ込んでくれる」",
+    "url": "https://penpen-dev.com/blog/corssmint-candy-solana/",
+    "pass": 3
+   },
+   {
+    "quote": "実証1と実証2は、Japan Inflation Nowcall（JIN）を販売する仕組みの実証である",
+    "url": "https://note.com/x402inc/n/n832fe623f599?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "日本の居住者が使えるかは、2点を確認する必要がある",
+    "url": "https://note.com/x402inc/n/n832fe623f599?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "のアジアの対応国には、韓国・台湾・タイなどが載っているが、日本は載っていない",
+    "url": "https://note.com/x402inc/n/n832fe623f599?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "とされ、日本の居住者に発行できるかはRainのカードプログラムの対象国にもよる",
+    "url": "https://note.com/x402inc/n/n832fe623f599?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "日本からOobitを試す場合は、アプリの登録画面で居住国に日本を選べるかを最初に確かめる",
+    "url": "https://note.com/x402inc/n/n832fe623f599?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "）、そして開発中の日本の独立インフレ・ナウキャストを作っている",
+    "url": "https://note.com/x402inc/n/n7c2b66d48d4e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "）、そして開発中の日本の独立インフレ・ナウキャストを作っている",
+    "url": "https://note.com/x402inc/n/n7c2b66d48d4e",
+    "pass": 3
+   },
+   {
+    "quote": "Mastercard x Crossmint 'AI Agent Autonomous Payments' April 2026 Complete Guide: The Full Picture of the Era Where AI Autonomously Purchases with Credit Cards and 5 Countermeasures Japanese E-commerce Operators Must Complete This Month｜しおどめ",
+    "url": "https://note.com/shiodome_098/n/n737b10a9a9f9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Mastercard x Crossmint 'AI Agent Autonomous Payments' April 2026 Complete Guide: The Full Picture of the Era Where AI Autonomously Purchases with Credit Cards and 5 Countermeasures Japanese E-commerce Operators Must Complete This Month",
+    "url": "https://note.com/shiodome_098/n/n737b10a9a9f9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "# Mastercard x Crossmint 'AI Agent Autonomous Payments' April 2026 Complete Guide: The Full Picture of the Era Where AI Autonomously Purchases with Credit Cards and 5 Countermeasures Japanese E-commerce Operators Must Complete This Month",
+    "url": "https://note.com/shiodome_098/n/n737b10a9a9f9?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Stablecoin Platform & APIs for Enterprises | Crossmint — Crossmint offers fintechs one API for stablecoin wallets, payments, onramps, offramps, and virtual accounts. Trusted by MoneyGram and Robinhood.",
+    "url": "https://www.crossmint.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Crossmint社に対し、新規出資致しました | GMO VenturePartners — Aug 27, 2025 · Crossmintは、法定通貨とステーブルコインを単一APIとウォレットSDKで横断提供し、企業やAIエージェントが決済や送金を容易に実装できるインフラを展開しています。 ブロックチェーンの複雑性を意識せずに済むことは、導入企業やエンドユーザのウォレット活用をシームレスに推し進める重要な ...",
+    "url": "https://gmo-vp.com/news/2025/08/crossmint.html",
+    "pass": 3
+   },
+   {
+    "quote": "【Candy Machine】Crossmintを使ってクレジットカード決済を実装する — Jul 29, 2022 · メモ。Crossmintとは？クレカでNFTを購入できるようにするサービス。少しのコードを追加するだけでクレカ決済できるボタンを追加できます。Solana以外にも Ethereum Polygon AvalancheNFTなどに対応している...",
+    "url": "https://penpen-dev.com/blog/corssmint-candy-solana/",
+    "pass": 3
+   },
+   {
+    "quote": "統合開発プラットフォームCrossmintを高速読解：2360万ドルの資金調達... — まとめ Crossmintは単なる技術主導の企業ではなく、伝統的ビジネスとブロックチェーン未来をつなぐ架け橋でもあります。 設立以来、同社の成長は著しく、過去1年間のサブスクリプション収益は1100％急増しており、市場からの強い需要がうかがえます。",
+    "url": "https://www.techflowpost.com/ja-JP/article/24446",
+    "pass": 3
+   },
+   {
+    "quote": "Mastercard×Crossmint「AIエージェント自律決済」2026年4月完全解説：... — Apr 17, 2026 · # Mastercard×Crossmint「AIエージェント自律決済」2026年4月完全解説：AIがクレジットカードで自律購買する時代の全容と日本EC事業者が今月完了すべき5対応策 2026年4月17日、決済業界で画期的な発表がありました。",
+    "url": "https://note.com/shiodome_098/n/n737b10a9a9f9",
+    "pass": 3
+   },
+   {
+    "quote": "Stablecoin Banking Infrastructure for Neobanks | Crossmint — Build a compliant global neobank with Crossmint: embedded wallets, stablecoin onramps, yield, cards, and AML all in one API. Launch without blockchain expertise.",
+    "url": "https://www.crossmint.com/solutions/neobanks",
+    "pass": 3
+   },
+   {
+    "quote": "What is Crossmint? — Aug 25, 2025 · Crossmint is a wallet infrastructure & stablecoin payments company that makes it easy for any company to integrate crypto rails. We are the only one-stop-shop platform helping companies scale financial services across these services: Housing money: wallets & stablecoin accounts Moving money: onramps, stablecoin orchestration, checkout, cards Growing money: tradi",
+    "url": "https://help.crossmint.com/articles/5382449820-what-is-crossmint",
+    "pass": 3
+   },
+   {
+    "quote": "crossmint - ethereum.org — Crossmint offers stablecoin APIs aimed at enterprises, including cross-chain flows. Builders use it to add stablecoin payments to an application without building the payment rails.",
+    "url": "https://ethereum.org/ja/developers/tools/crossmint/",
+    "pass": 3
+   },
+   {
+    "quote": "Supported Geographies - Crossmint Docs — Payouts use Crossmint’s regulated infrastructure. Sanctioned and restricted jurisdictions are noted below; all others are fully supported. North America & Caribbean",
+    "url": "https://docs.crossmint.com/stablecoin-orchestration/supported-geographies",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies | Crossmint — Sep 17, 2025 · Access 25+ case studies, across industries, from the 30,000+ companies that have used Crossmint's infrastructure.",
+    "url": "https://www.crossmint.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How Crossmint Uses Software & Services — Explore case studies featuring Crossmint as the customer — learn how vendors and partners helped Crossmint solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/crossmint",
+    "pass": 3
+   },
+   {
+    "quote": "Learn Center | Crossmint — Nov 11, 2026 · BVNK vs Crossmint: comparison of features and pros Comparing BVNK and Crossmint for stablecoin payments? See how they stack up on payments, wallets, global payouts, and compliance before you decide. 28 Apr Case study Case study",
+    "url": "https://www.crossmint.com/resources",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Halborn Strengthens Crossmint’s Zero-Trust Non ... — Crossmint implemented several improvements that enhanced the robustness of its product offering and strengthened customer confidence. The engagement produced a detailed public report, offering additional assurance to institutions and developers adopting Crossmint’s solutions.",
+    "url": "https://www.halborn.com/case-studies/post/case-study-halborn-strengthens-crossmint-s-zero-trust-non-custodial-architecture",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Crossmint strengthens zero-trust non-custodial ... — This collaboration resulted in a more robust product and the production of a detailed public report, which strengthened customer and institutional confidence in Crossmint's solutions. Halborn’s hands-on approach provided Crossmint with a trusted collaborator to help define how zero-trust systems can be both open and secure. View this",
+    "url": "https://www.casestudies.com/company/halborn/case-study/crossmint-delivers-a-detailed-public-report-and-stronger-zero-trust-security-with-halborn",
+    "pass": 3
+   },
+   {
+    "quote": "Crossmint – Overview – Funding, Revenue & Growth – 2026 — Crossmint’s size and scale show in estimated revenue of $9.2M, team of around 60+ employees (Miami), helping shape its business journey.",
+    "url": "https://compworth.com/company/crossmint",
+    "pass": 3
+   },
+   {
+    "quote": "Crossmint - 2026 Company Profile, Team, Funding & Competitors ... — Mar 7, 2026 · Crossmint is a series A company based in Miami (United States), founded in 2022 by Rodri Fernández Touza. It operates as an Online platform to create, sell & distribute NFTs. Crossmint has raised $23.6M in funding from Ribbit Capital and Pathlight Ventures. The company has 1219 active competitors, including 205 funde",
+    "url": "https://tracxn.com/d/companies/crossmint/__MpQ-eroaAj9oHgOiaFrzySLnVt9xmA-As6fo0tmphAo",
+    "pass": 3
+   },
+   {
+    "quote": "Crossmint - Crunchbase Company Profile & Funding — Crossmint is the leading enterprise-grade, all-in-one stablecoin and wallet infrastructure enabling fintechs and enterprises to integrate stablecoin rails and smart wallets with speed, compliance, and scale.",
+    "url": "https://www.crunchbase.com/organization/crossmint",
+    "pass": 3
+   },
+   {
+    "quote": "Crossmint — Company Profile, 1 Acquisitions & Funding — Crossmint company profile with 1 acquisitions, $23.6M raised across 5 funding rounds, HQ in New York, United States, founded 2022. Explore its acquisitions, funding rounds, investors, key people and contacts on Acquirezy — updated 2026.",
+    "url": "https://acquirezy.com/organization/crossmint",
+    "pass": 3
+   },
+   {
+    "quote": "Crossmint Stock Price, Funding, Valuation, Revenue ... — Sep 2, 2026 · See Crossmint funding rounds, investors, investments, exits and more. Evaluate their financials based on Crossmint's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/crossmint/financials",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Crossmint Proof-of-Concept Proposal: Two-Path Purchase Design ... Oct 20, 2026 · Proof-of-Concept 6: Purchase by an agent equipped with Crossmint Objective: To combine the sales mechanism (x402, Nevermined) and the purchase mechanism (Crossmint) from different companies to verify whether the agent can complete the purchase to the end.",
+    "url": "https://note.com/x402inc/n/n832fe623f599?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Crossmint Releases AI Agent Card Payment API with Visa and ... Jun 3, 2026 · Crossmint has released a card payment API for AI agents. By combining Visa Intelligent Commerce and Basis Theory, developers can enable users to securely use their existing Visa cards within agents.",
+    "url": "https://note.com/x402inc/n/n7c2b66d48d4e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Crossmint、Visa・Basis TheoryでAIエージェント向けカード決済APIを... Jun 2, 2026 · Crossmint が、AI エージェント向けのカード決済 API を公開した。Visa Intelligent Commerce と Basis Theory を組み合わせ、開発者は、ユーザーが持つ既存の Visa カードを、エージェントの中で安全に使えるようにできる。Claude Code をはじめとするエージェント基盤に組み込んで、エージェントがそのカード ...",
+    "url": "https://note.com/x402inc/n/n7c2b66d48d4e",
+    "pass": 3
+   },
+   {
+    "quote": "Mastercard x Crossmint 'AI Agent Autonomous Payments' April ... Apr 17, 2026 · Mastercard and Crossmint have entered into a partnership, providing early access to the OpenClaw API for autonomous payment functions for AI agents in 'Lobster.cash'. What this means, in a nutshell: the era where AI holds credit cards and can make autonomous purchases has officially begun.",
+    "url": "https://note.com/shiodome_098/n/n737b10a9a9f9?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Crossmintの実証案｜エージェント用ウォレットとカードによる2経路の購入設計｜Katomasa@x402 Inc.",
+    "url": "https://note.com/x402inc/n/n832fe623f599?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Crossmintの実証案｜エージェント用ウォレットとカードによる2経路の購入設計",
+    "url": "https://note.com/x402inc/n/n832fe623f599?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "前提：エージェントに持たせる決済手段の分類",
+    "url": "https://note.com/x402inc/n/n832fe623f599?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "当社サイトのセグメンテーションでは、エージェント決済を5つのClassに分けている。前回の「",
+    "url": "https://note.com/x402inc/n/n832fe623f599?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "」では、Class 3（人の名義で、人の承認を経てエージェントが購入する）とClass 4（エージェントが機械から1コールずつ購入する）を対象に、実証を5件設計した。",
+    "url": "https://note.com/x402inc/n/n832fe623f599?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "実証1と実証2は、Japan Inflation Nowcall（JIN）を販売する仕組みの実証である。Neverminedでカード払いのプランを作り、x402のper-callと並べて販売する。一方、購入するエージェントが何を持って買いに来るかは、まだ自社で試していない。本稿では、購入するエージェントにCrossmintのウォレットとカードを持たせ、自社の2つの販売経路で実際に購入する実証を設計する。",
+    "url": "https://note.com/x402inc/n/n832fe623f599?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "まず、購入するエージェントに持たせる決済手段を、Classごとに並べる。",
+    "url": "https://note.com/x402inc/n/n832fe623f599?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "サービス Class エージェントが持つもの 支払いの単位",
+    "url": "https://note.com/x402inc/n/n832fe623f599?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Crossmint、Visa・Basis TheoryでAIエージェント向けカード決済APIを公開 —— カード網のエージェント決済参入｜Katomasa@x402 Inc.",
+    "url": "https://note.com/x402inc/n/n7c2b66d48d4e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Crossmint、Visa・Basis TheoryでAIエージェント向けカード決済APIを公開 —— カード網のエージェント決済参入",
+    "url": "https://note.com/x402inc/n/n7c2b66d48d4e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Crossmint が、AI エージェント向けのカード決済 API を公開した。Visa Intelligent Commerce と Basis Theory を組み合わせ、開発者は、ユーザーが持つ既存の Visa カードを、エージェントの中で安全に使えるようにできる。Claude Code をはじめとするエージェント基盤に組み込んで、エージェントがそのカードで支払えるようになる。",
+    "url": "https://note.com/x402inc/n/n7c2b66d48d4e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "仕組みはこうだ。カード番号や CVC はトークン化して保管庫に隔離し、エージェントには取引ごとに必要な範囲の権限だけを渡す。支出の上限も付く。実際の生のカード情報はエージェントの環境から切り離され、PCI 準拠の保管基盤を持つ Basis Theory が、その資格情報の層を担う。背景には、エージェントが安全なカード決済手段を持たず、生のカード情報の扱いが事故の温床になっていた問題がある。発表では、あるエージェントのスキル配布先で、安全でない資格情報の扱いが数%の割合で見つかった、という調査も引かれている。要するに、エージェントに「上限付きで安全なカード」を、開発者が組み込める形で与える仕組みだ。",
+    "url": "https://note.com/x402inc/n/n7c2b66d48d4e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "背景：カード網はこぞってエージェント決済に乗り出している",
+    "url": "https://note.com/x402inc/n/n7c2b66d48d4e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "これは単独の製品ではなく、カード業界全体の動きの一部だ。土台になっている Visa Intelligent Commerce は、エージェント決済のための一本の統合口で、トークン化・支出管理・認証をまとめて扱う。関連する Intelligent Commerce Connect は、4つのエージェント決済プロトコル（Trusted Agent Protocol、Machine Payments Protocol、Agentic Commerce Protocol、Universal Commerce Protocol）に対応し、Visa 以外のカードでも払えるよう設計されていて、一般提供は2026年6月が予定されている。Visa は2025年に Trusted Agent Protocol も出しており、検証済みのエージェント ID と、発行体が署名した同意記録を組み合わせる。",
+    "url": "https://note.com/x402inc/n/n7c2b66d48d4e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "競合も同じ方向にいる。Mastercard は Agent Pay で、トークン化したカード資格情報を「特定のエージェント・特定のマーチャント範囲・特定の同意ポリシー」に縛り付ける Agentic Token を使い、生のカード番号を渡さずにエージェントが決済できるようにしている。Google の AP2 は、特定のネットワークに依存しない開いたプロトコルで、署名された意図・カート・支払いの記録を W3C の検証可能資格情報として扱い、ステーブルコインのレールも一級市民として組み込んでいる。McKinsey は、2030年までに米国だけでエージェントが1兆ドル規模の取引を担いうると見積もる。",
+    "url": "https://note.com/x402inc/n/n7c2b66d48d4e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "この景色の中で Crossmint がやったのは、Visa Intelligent Commerce と保管基盤を、開発者がすぐ組み込める API として束ねたことだ。つまり Crossmint は、カード網の上に乗る enabler の位置にいる。",
+    "url": "https://note.com/x402inc/n/n7c2b66d48d4e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Crossmint、Visa・Basis TheoryでAIエージェント向けカード決済APIを公開 —— カード網のエージェント決済参入｜Katomasa@x402 Inc.",
+    "url": "https://note.com/x402inc/n/n7c2b66d48d4e",
+    "pass": 3
+   },
+   {
+    "quote": "Crossmint、Visa・Basis TheoryでAIエージェント向けカード決済APIを公開 —— カード網のエージェント決済参入",
+    "url": "https://note.com/x402inc/n/n7c2b66d48d4e",
+    "pass": 3
+   },
+   {
+    "quote": "Crossmint が、AI エージェント向けのカード決済 API を公開した。Visa Intelligent Commerce と Basis Theory を組み合わせ、開発者は、ユーザーが持つ既存の Visa カードを、エージェントの中で安全に使えるようにできる。Claude Code をはじめとするエージェント基盤に組み込んで、エージェントがそのカードで支払えるようになる。",
+    "url": "https://note.com/x402inc/n/n7c2b66d48d4e",
+    "pass": 3
+   },
+   {
+    "quote": "仕組みはこうだ。カード番号や CVC はトークン化して保管庫に隔離し、エージェントには取引ごとに必要な範囲の権限だけを渡す。支出の上限も付く。実際の生のカード情報はエージェントの環境から切り離され、PCI 準拠の保管基盤を持つ Basis Theory が、その資格情報の層を担う。背景には、エージェントが安全なカード決済手段を持たず、生のカード情報の扱いが事故の温床になっていた問題がある。発表では、あるエージェントのスキル配布先で、安全でない資格情報の扱いが数%の割合で見つかった、という調査も引かれている。要するに、エージェントに「上限付きで安全なカード」を、開発者が組み込める形で与える仕組みだ。",
+    "url": "https://note.com/x402inc/n/n7c2b66d48d4e",
+    "pass": 3
+   },
+   {
+    "quote": "背景：カード網はこぞってエージェント決済に乗り出している",
+    "url": "https://note.com/x402inc/n/n7c2b66d48d4e",
+    "pass": 3
+   },
+   {
+    "quote": "これは単独の製品ではなく、カード業界全体の動きの一部だ。土台になっている Visa Intelligent Commerce は、エージェント決済のための一本の統合口で、トークン化・支出管理・認証をまとめて扱う。関連する Intelligent Commerce Connect は、4つのエージェント決済プロトコル（Trusted Agent Protocol、Machine Payments Protocol、Agentic Commerce Protocol、Universal Commerce Protocol）に対応し、Visa 以外のカードでも払えるよう設計されていて、一般提供は2026年6月が予定されている。Visa は2025年に Trusted Agent Protocol も出しており、検証済みのエージェント ID と、発行体が署名した同意記録を組み合わせる。",
+    "url": "https://note.com/x402inc/n/n7c2b66d48d4e",
+    "pass": 3
+   },
+   {
+    "quote": "競合も同じ方向にいる。Mastercard は Agent Pay で、トークン化したカード資格情報を「特定のエージェント・特定のマーチャント範囲・特定の同意ポリシー」に縛り付ける Agentic Token を使い、生のカード番号を渡さずにエージェントが決済できるようにしている。Google の AP2 は、特定のネットワークに依存しない開いたプロトコルで、署名された意図・カート・支払いの記録を W3C の検証可能資格情報として扱い、ステーブルコインのレールも一級市民として組み込んでいる。McKinsey は、2030年までに米国だけでエージェントが1兆ドル規模の取引を担いうると見積もる。",
+    "url": "https://note.com/x402inc/n/n7c2b66d48d4e",
+    "pass": 3
+   },
+   {
+    "quote": "この景色の中で Crossmint がやったのは、Visa Intelligent Commerce と保管基盤を、開発者がすぐ組み込める API として束ねたことだ。つまり Crossmint は、カード網の上に乗る enabler の位置にいる。",
+    "url": "https://note.com/x402inc/n/n7c2b66d48d4e",
+    "pass": 3
+   },
+   {
+    "quote": "Mastercard x Crossmint 'AI Agent Autonomous Payments' April 2026 Complete Guide: The Full Picture of the Era Where AI Autonomously Purchases with Credit Cards and 5 Countermeasures Japanese E-commerce Operators Must Complete This Month｜しおどめ",
+    "url": "https://note.com/shiodome_098/n/n737b10a9a9f9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Mastercard x Crossmint 'AI Agent Autonomous Payments' April 2026 Complete Guide: The Full Picture of the Era Where AI Autonomously Purchases with Credit Cards and 5 Countermeasures Japanese E-commerce Operators Must Complete This Month",
+    "url": "https://note.com/shiodome_098/n/n737b10a9a9f9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "# Mastercard x Crossmint 'AI Agent Autonomous Payments' April 2026 Complete Guide: The Full Picture of the Era Where AI Autonomously Purchases with Credit Cards and 5 Countermeasures Japanese E-commerce Operators Must Complete This Month",
+    "url": "https://note.com/shiodome_098/n/n737b10a9a9f9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On April 17, 2026, a groundbreaking announcement was made in the payments industry.",
+    "url": "https://note.com/shiodome_098/n/n737b10a9a9f9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Mastercard and Crossmint have entered into a partnership, providing early access to the OpenClaw API for autonomous payment functions for AI agents in 'Lobster.cash'",
+    "url": "https://note.com/shiodome_098/n/n737b10a9a9f9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What this means, in a nutshell:",
+    "url": "https://note.com/shiodome_098/n/n737b10a9a9f9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "the era where AI holds credit cards and can make autonomous purchases has officially begun",
+    "url": "https://note.com/shiodome_098/n/n737b10a9a9f9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "'AI orders products on Amazon,' 'AI automatically pays for advertising costs,' 'AI automatically signs and cancels SaaS tool contracts'—systems that execute these actions without human approval have begun operating on one of the world's largest payment networks.",
+    "url": "https://note.com/shiodome_098/n/n737b10a9a9f9?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Crossmint (@crossmint) / X For teams building on @arc, Crossmint provides an all-in-one platform to launch money movement, embedded finance, and agentic economy apps fast. Arc gives you stablecoin-native rails, we help you put them to work.",
+    "url": "https://x.com/crossmint",
+    "pass": 3
+   },
+   {
+    "quote": "Crossmint Agents (@crossmint_ai) / X The most complete platform to make agents commerce-ready, from @crossmint",
+    "url": "https://x.com/crossmint_ai",
+    "pass": 3
+   },
+   {
+    "quote": "Crossmint Crossmint (@crossmint). 111 likes 25 replies. AI agents can now pay securely with @Visa cards. Today we launched the Agentic Cards API, built using @Visa Intelligent Commerce and @basistheory. 🧵",
+    "url": "https://x.com/crossmint/status/2061782578944962617",
+    "pass": 3
+   },
+   {
+    "quote": "Crossmint on X: \"https://t.co/Fhm0gGgL5D\" / X Crossmint builds the payments piece enabling this future: agent wallets with rules enforced at the network layer, x402 support, and card access through the Visa and Mastercard agent programs, from one integration. If you're building in agentic commerce, let's chat.",
+    "url": "https://x.com/crossmint/status/2093352811169820901",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Crossmint - LinkedIn Crossmint | 15,580 followers on LinkedIn. Crossmint powers wallets, stablecoin payments, and agentic commerce for 40,000 companies and developers. | Crossmint is a one-stop-shop developer platform ...",
+    "url": "https://www.linkedin.com/company/crossmint-io",
+    "pass": 3
+   },
+   {
+    "quote": "Alfonso Gómez-Jordana Mañas - Crossmint | LinkedInCrossmint - LinkedInRamón Torres - Crossmint | LinkedInDomenec Mele - Crossmint | LinkedInJuan Gadea - Crossmint | LinkedInMiguel Angel Zapatero - General Counsel @ Crossmint | MiCA ... I am the Co-Founder of Crossmint In prior lives: * I started the #1 paella… · Experience: Crossmint · Education: Universidad Carlos III de Madrid · Location: United",
+    "url": "https://www.linkedin.com/in/alfongj",
+    "pass": 3
+   },
+   {
+    "quote": "Crossmint - LinkedIn Crossmint | 15.385 seguidores en LinkedIn. Crossmint powers wallets, stablecoin payments, and agentic commerce for 40,000 companies and developers. | Crossmint is a one-stop-shop developer platform for building modern financial applications, from the next generation of fintechs to applications that leverage AI agent–driven commerce. With just a few lines of code, developers ca",
+    "url": "https://es.linkedin.com/company/crossmint-io",
+    "pass": 3
+   },
+   {
+    "quote": "Ramón Torres - Crossmint | LinkedInDomenec Mele - Crossmint | LinkedInJuan Gadea - Crossmint | LinkedInMiguel Angel Zapatero - General Counsel @ Crossmint | MiCA ... Experiencia: Crossmint · Educación: Escuela Superior de Cómputo - IPN · Ubicación: Naucalpan de Juárez · Más de 500 contactos en LinkedIn. Ver el perfil de Ramón Torres en LinkedIn, una red profesional de más de 1.000 millones de miem",
+    "url": "https://mx.linkedin.com/in/rbatiz",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Crossmint - Facebook Mar 23, 2023 · Crossmint Mar 20, 2023 1 Crossmint Jul 6, 2022 Onigiri Metaverse Jul 6, 2022 Our upcoming mint will be mintable in SOL, ETH (primary), and FIAT We thank our partners over at Crossmint for making this possible for us, one of the first projects to incorporate cross minting - innovating and connecting the ...",
+    "url": "https://www.facebook.com/crossmint.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Crossminton Nederland - Facebook Nov 14, 2026 · Crossminton Nederland. 424 followers · 1 talking about this. Het ontwikkelen, promoten van de Crossminton sport. Relaties en contacten helpen met het organiseren en ontwikkelen van Crossminton in...",
+    "url": "https://www.facebook.com/Crossminton.nl/",
+    "pass": 3
+   },
+   {
+    "quote": "Tech in Asia - Crossmint's platform aims to ... - Facebook Mar 18, 2025 · 🌐 Crossmint's platform aims to simplify the creation of web3 products. - Want to keep up with the ins and outs of the #tech ecosystem in Asia? Sign up...",
+    "url": "https://www.facebook.com/techinasia/posts/-crossmints-platform-aims-to-simplify-the-creation-of-web3-products-want-to-keep/1041674141328925/",
+    "pass": 3
+   },
+   {
+    "quote": "Paga - We are excited to announce our strategic... | Facebook Jun 10, 2026 · We are excited to announce our strategic partnership with Crossmint to bring multi-chain stablecoin infrastructure to Africa. By combining our local payments rails with Crossmint’s enterprise stablecoin and wallet infrastructure, we are building a stronger bridge between Africa and global finance.",
+    "url": "https://www.facebook.com/mypaga/posts/we-are-excited-to-announce-our-strategic-partnership-with-crossmint-to-bring-mul/1433756762118804/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.crossmint.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crossmint.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crossmint.com/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crossmint.com/case-study/powering-moneygrams-stablecoin-app",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crossmint.com/case-study/fomo-crossmint-onramp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crossmint.com/case-study/modernizing-marshall-islands-economy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crossmint.com/solutions/remittances",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crossmint.com/solutions/neobanks",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crossmint.com/solutions/trading-platforms",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crossmint.com/solutions/agentic-payments",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crossmint.com/team",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crossmint.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crossmint.com/careers/jobs",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.crossmint.com/v16/_next/image?url=%2Fv16%2Fpartners%2Faccenture.png&w=3840&q=75",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.crossmint.com/v16/_next/image?url=%2Fv16%2Fpartners%2Fdeloitte.png&w=3840&q=75",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.crossmint.com/v16/_next/image?url=%2Fv16%2Fpartners%2Fbcg.png&w=3840&q=75",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.crossmint.com/v16/_next/image?url=%2Fv16%2Fpartners%2Fae-studio.png&w=3840&q=75",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://gmo-vp.com/news/2025/08/crossmint.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://penpen-dev.com/blog/corssmint-candy-solana/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.techflowpost.com/ja-JP/article/24446",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aon.com/japan/company-overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://help.crossmint.com/articles/5382449820-what-is-crossmint",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ethereum.org/ja/developers/tools/crossmint/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/crossmint",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.halborn.com/case-studies/post/case-study-halborn-strengthens-crossmint-s-zero-trust-non-custodial-architecture",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/crossmint",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/crossmint/__MpQ-eroaAj9oHgOiaFrzySLnVt9xmA-As6fo0tmphAo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/crossmint",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://acquirezy.com/organization/crossmint",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/x402inc/n/n832fe623f599?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/x402inc/n/n7c2b66d48d4e?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/x402inc/n/n7c2b66d48d4e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/shiodome_098/n/n737b10a9a9f9?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/crossmint",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/crossmint_ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/crossmint/status/2061782578944962617",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/crossmint/status/2093352811169820901",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/crossmint-io",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/alfongj",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://es.linkedin.com/company/crossmint-io",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mx.linkedin.com/in/rbatiz",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/crossmint.io/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Crossminton.nl/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/techinasia/posts/-crossmints-platform-aims-to-simplify-the-creation-of-web3-products-want-to-keep/1041674141328925/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/mypaga/posts/we-are-excited-to-announce-our-strategic-partnership-with-crossmint-to-bring-mul/1433756762118804/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/crossmint",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/crossmint_ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/crossmint/status/2093352811169820901",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Crossmint 日本 導入",
+   "results": [
+    "https://www.crossmint.com/",
+    "https://gmo-vp.com/news/2025/08/crossmint.html",
+    "https://penpen-dev.com/blog/corssmint-candy-solana/",
+    "https://www.techflowpost.com/ja-JP/article/24446",
+    "https://note.com/shiodome_098/n/n737b10a9a9f9",
+    "https://crossminton.jp/",
+    "https://jinacoin.ne.jp/crossmint-private-onramp-20261118/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Crossmint 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.ipsen.com/japan/会社/",
+    "https://www.workday.com/ja-jp/pages/company-information-jp.html",
+    "https://www.oliverwyman.com/jp.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Crossmint Japan",
+   "results": [
+    "https://www.crossmint.com/",
+    "https://www.crossmint.com/solutions/neobanks",
+    "https://help.crossmint.com/articles/5382449820-what-is-crossmint",
+    "https://ethereum.org/ja/developers/tools/crossmint/",
+    "https://docs.crossmint.com/stablecoin-orchestration/supported-geographies",
+    "https://crossminton.jp/",
+    "http://crossminton.jp/?page_id=21"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Crossmint manufacturing customer case study",
+   "results": [
+    "https://www.crossmint.com/case-studies",
+    "https://www.casestudies.com/customer/crossmint",
+    "https://www.crossmint.com/resources",
+    "https://www.halborn.com/case-studies/post/case-study-halborn-strengthens-crossmint-s-zero-trust-non-custodial-architecture",
+    "https://www.casestudies.com/company/halborn/case-study/crossmint-delivers-a-detailed-public-report-and-stronger-zero-trust-security-with-halborn",
+    "https://devin.ai/customers/crossmint",
+    "https://solana.com/news/case-study-crossmint"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Crossmint white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://partners.target.com/",
+    "https://docs.crossmint.com/agents/overview"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Crossmint founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/crossmint",
+    "https://tracxn.com/d/companies/crossmint/__MpQ-eroaAj9oHgOiaFrzySLnVt9xmA-As6fo0tmphAo",
+    "https://www.crunchbase.com/organization/crossmint",
+    "https://acquirezy.com/organization/crossmint",
+    "https://www.cbinsights.com/company/crossmint/financials",
+    "https://indexed.vc/companies/crossmint",
+    "https://www.cbinsights.com/company/crossmint"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Crossmint",
+   "results": [
+    "https://note.com/x402inc/n/n832fe623f599?hl=en",
+    "https://note.com/x402inc/n/n7c2b66d48d4e?hl=en",
+    "https://note.com/x402inc/n/n7c2b66d48d4e",
+    "https://note.com/shiodome_098/n/n737b10a9a9f9?hl=en",
+    "https://note.com/x402inc/n/n832fe623f599",
+    "https://note.com/x402inc/n/na9feeeb370ad",
+    "https://note.com/x402inc/n/nd23347d027b1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Crossmint",
+   "results": [
+    "https://x.com/crossmint",
+    "https://x.com/crossmint_ai",
+    "https://x.com/crossmint/status/2061782578944962617",
+    "https://x.com/crossmint/status/2093352811169820901",
+    "https://x.com/crossmint/status/2100181374325993693",
+    "https://x.com/crossmint/status/2028502196451770782",
+    "https://x.com/crossmint/article/2112946663702851780"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Crossmint",
+   "results": [
+    "https://www.linkedin.com/company/crossmint-io",
+    "https://www.linkedin.com/in/alfongj",
+    "https://es.linkedin.com/company/crossmint-io",
+    "https://mx.linkedin.com/in/rbatiz",
+    "https://es.linkedin.com/in/domenecmele",
+    "https://ar.linkedin.com/in/juangadea",
+    "https://www.linkedin.com/in/mzapatero"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Crossmint",
+   "results": [
+    "https://www.facebook.com/crossmint.io/",
+    "https://www.facebook.com/Crossminton.nl/",
+    "https://www.facebook.com/techinasia/posts/-crossmints-platform-aims-to-simplify-the-creation-of-web3-products-want-to-keep/1041674141328925/",
+    "https://www.facebook.com/mypaga/posts/we-are-excited-to-announce-our-strategic-partnership-with-crossmint-to-bring-mul/1433756762118804/",
+    "https://www.facebook.com/CryptoWendyO/videos/ai-x-crypto-start-paying-attention-and-learning-with-me-crossmint-announces-lobs/1607244930529893/",
+    "https://www.facebook.com/afristablecoin/photos/were-thrilled-to-announce-rodri-touza-co-founder-of-crossmint-as-one-of-the-spea/1122181603425205/",
+    "https://www.facebook.com/groups/461546351996192/posts/1660633788754103/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Crossmint note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.crossmint.com/team",
+    "https://www.crossmint.com/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.linkedin.com/company/crossmint-io",
+    "https://the-shashi.com/tse/5243/ceo/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Crossmint X 投稿",
+   "results": [
+    "https://x.com/crossmint",
+    "https://x.com/crossmint_ai",
+    "https://www.crossmint.com/",
+    "https://x.com/crossmint/status/2093352811169820901",
+    "https://x.com/crossmint/status/2029235706808398109",
+    "https://www.crossmint.com/signin",
+    "https://x.com/crossmint/article/2112946663702851780"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式13頁／PDF・画像4件／外部38頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式13頁／PDF・画像4件／外部38頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像4件／外部38頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式13頁／PDF・画像4件／外部38頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式13頁／PDF・画像4件／外部38頁・検索12回）"
+ }
+}

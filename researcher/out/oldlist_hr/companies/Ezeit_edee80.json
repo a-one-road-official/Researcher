@@ -1,0 +1,658 @@
+{
+ "name": "Ezeit",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Logistics / SCM｜未接触",
+ "researched_at": "2026-12-01T04:39:42.889084+00:00",
+ "official_url": "https://www.zeit-ai.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "ZeitMind connects SAP, your ERP, CRM, HRIS and 600+ source systems, prepares messy data, and turns everyday business questions into live dashboards, reports and applications, all in natural language.",
+    "url": "https://www.zeit-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Zeit AI can be used in different areas of your business to automate your data analytics and bring real results. A Forward-Deployed Engineer puts it into production with your controlling, procurement, and supply chain in weeks, not years, with no internal IT capacity required.",
+    "url": "https://www.zeit-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The close runs on exports and spreadsheets. Numbers get rebuilt every cycle and nobody can trace where a figure came from.",
+    "url": "https://www.zeit-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "For the CPO and Head of Procurement",
+    "url": "https://www.zeit-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "One drill-down from total spend to supplier, material, commodity and purchase order, with price spread and supplier concentration already quantified.",
+    "url": "https://www.zeit-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Procurement data unified across separate source systems, with live negotiation support and results tracked from one supplier round to the next.",
+    "url": "https://www.zeit-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The same part bought at different prices across plants is identified and pooled, so volume is consolidated and prices harmonized from facts rather than opinion.",
+    "url": "https://www.zeit-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Part consolidation & pricing",
+    "url": "https://www.zeit-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Too much stock ties up cash and ages on the shelf. Too little causes stockouts and expedites. Teams reconcile spreadsheets instead of acting.",
+    "url": "https://www.zeit-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "saved on express shipping",
+    "url": "https://www.zeit-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Shortages are flagged before they bite, so parts get reordered in time instead of being rescued with expensive express freight.",
+    "url": "https://www.zeit-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The Product · ZeitMind",
+    "url": "https://www.zeit-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Something your team currently answers with exports and spreadsheets.",
+    "url": "https://www.zeit-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Hosted in Germany, GDPR compliant, never used to train models.",
+    "url": "https://www.zeit-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Zeit AI is incredibly effective in providing clarity and supporting precise decision-making in critical areas.\"",
+    "url": "https://www.zeit-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "President, Kolbenschmidt Pistons Brazil",
+    "url": "https://www.zeit-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“We were particularly impressed by how quickly Zeit AI understood our data through close collaboration and transformed it into practical data applications with ZeitMind, which we were able to use on a daily basis after just a few months.”",
+    "url": "https://www.zeit-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Working with data can quickly become very theoretical and complex. I really appreciate Zeit’s user‑oriented approach, which prioritizes quick iterations to deliver fast results.\"",
+    "url": "https://www.zeit-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From proof of concept to production",
+    "url": "https://www.zeit-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We identify where data can drive the biggest outcomes: under-used data, lack of transparency, manual Excel reporting or IT backlogs that delay dashboards for months. The 24 hour proof of concept happens here.",
+    "url": "https://www.zeit-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prove value and scale",
+    "url": "https://www.zeit-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Within weeks you get working applications. The first six month engagement proves business value rapidly, tracks savings and validates impact, so you scale to the next question with confidence.",
+    "url": "https://www.zeit-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Zeit AI is designed with a deep commitment to data privacy and security.",
+    "url": "https://www.zeit-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "owned and deployed the first instances of what became the Artificial Intelligence Platform (AIP) at Palantir. Together, they shipped projects that turned into more than €50M in new revenue.",
+    "url": "https://www.zeit-ai.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "An autonomous system that connects to source systems, prepares messy data, and turns business questions into operational applications, in natural language.",
+    "url": "https://www.zeit-ai.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Five principles that shape how we operate",
+    "url": "https://www.zeit-ai.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Get things done. Close one box before opening ten. Ship real things, not plans or presentations.",
+    "url": "https://www.zeit-ai.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Founding Product Engineer",
+    "url": "https://www.zeit-ai.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We are hiring engineers, builders and operators in Munich. If you would rather ship something into production than write a strategy deck about it, we should talk.",
+    "url": "https://www.zeit-ai.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Zeit AI, a Munich based startup building what it calls the autonomous data engineer for Europe's mid‑market, has closed a 5 million euro seed funding round backed by a striking mix of institutional investors and high‑profile individual backers.",
+    "url": "https://www.todaysstartupnews.com/funding/zeit-ai-5-million-seed-autonomous-data-engineer",
+    "pass": 3
+   },
+   {
+    "quote": "Sweden's CloudBackend Raises €6.6M in Round Led by Carl-Henric Svanberg's Family Office to Take AI-Built Apps From Prototype to Production",
+    "url": "https://www.todaysstartupnews.com/funding/zeit-ai-5-million-seed-autonomous-data-engineer",
+    "pass": 3
+   },
+   {
+    "quote": "Voyage Labs, Led by Ex-Uber Product Chief Manik Gupta, Raises $12M Seed From Kleiner Perkins and Opens Beta of Atlas, a Personal AI Travel Agent",
+    "url": "https://www.todaysstartupnews.com/funding/zeit-ai-5-million-seed-autonomous-data-engineer",
+    "pass": 3
+   },
+   {
+    "quote": "London's Perry AI Raises $2.2M Seed Led by Haatch to Give Private Capital Funds a Living Legal Memory",
+    "url": "https://www.todaysstartupnews.com/funding/zeit-ai-5-million-seed-autonomous-data-engineer",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Spend sits across plants, vendor groups and material types. Consolidating it is slow, so the numbers arrive after the negotiation cycle has started.",
+    "url": "https://www.zeit-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The same part bought at different prices across plants is identified and pooled, so volume is consolidated and prices harmonized from facts rather than opinion.",
+    "url": "https://www.zeit-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Free up the cash sitting in your warehouse, without risking service levels.",
+    "url": "https://www.zeit-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Engineers, builders and operators",
+    "url": "https://www.zeit-ai.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "For years, Leopold and Marvin worked side by side at Palantir, building with some of the largest industrial companies on the continent.",
+    "url": "https://www.zeit-ai.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We joined Y Combinator (S24), built ZeitMind, and went from zero to €1M ARR in 12 months. Today we’re a team of engineers, builders, and operators based in Munich. And we’re just getting started.",
+    "url": "https://www.zeit-ai.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We are hiring engineers, builders and operators in Munich. If you would rather ship something into production than write a strategy deck about it, we should talk.",
+    "url": "https://www.zeit-ai.com/about-us",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Forecast versus actual deviations arrive with their financial impact, an owner and a recommended next step, and each gap is broken down by region and business unit so you can see exactly where it came from.",
+    "url": "https://www.zeit-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Spend sits across plants, vendor groups and material types. Consolidating it is slow, so the numbers arrive after the negotiation cycle has started.",
+    "url": "https://www.zeit-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "For example: combine SAP financials with CRM pipeline data to track revenue vs. costs in one place.",
+    "url": "https://www.zeit-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "owned and deployed the first instances of what became the Artificial Intelligence Platform (AIP) at Palantir. Together, they shipped projects that turned into more than €50M in new revenue.",
+    "url": "https://www.zeit-ai.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We joined Y Combinator (S24), built ZeitMind, and went from zero to €1M ARR in 12 months. Today we’re a team of engineers, builders, and operators based in Munich. And we’re just getting started.",
+    "url": "https://www.zeit-ai.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "London AI Law Firm Alecto Raises $20M Seed Led by Insight Partners After Reaching $8M in Annualised Revenue in Eight Months",
+    "url": "https://www.todaysstartupnews.com/funding/zeit-ai-5-million-seed-autonomous-data-engineer",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Overstock and understock are flagged against your coverage targets, each with the value at stake, an owner, a deadline and a ready-to-send email.",
+    "url": "https://www.zeit-ai.com/",
+    "pass": 1
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "eZeit Ingenieure GmbH - LinkedIn eZeit Ingenieure GmbH - LinkedIn LinkedIn https://de.linkedin.com > company",
+    "url": "https://de.linkedin.com/company/ezeit-ingenieure-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Dietmar Deunert – eZeit Ingenieure GmbH, Berlin - LinkedIn Dietmar Deunert – eZeit Ingenieure GmbH, Berlin - LinkedIn LinkedIn https://de.linkedin.com > dietmar-deu...",
+    "url": "https://de.linkedin.com/in/dietmar-deunert-448919133",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.zeit-ai.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zeit-ai.com/about-us",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://art-tourist.co.jp/topics/eu-etias",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/italiaryoko/n/n8f0e7c470c3f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://esim.holafly.com/ja/guides-travel/etias-guide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cantour.co.jp/staffblog/76459",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bgent.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.ecorays.co.jp/what_agency.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/eazeitjapan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.timeanddate.com/time/zone/japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.worldtimebuddy.com/est-to-japan-tokyo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://time.savvycal.com/convert/Eastern-European-Time-to-Japan-Time",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961-fvooBbtrguGw5E8A5gdAq9cQf_0GHdHzbNs4jp5Fefpwf1et",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eyelit.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://infodreamgroup.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agencyplatform.com/seo-reseller-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://techfundingnews.com/zeit-ai-raises-5m-mario-gotze-christian-lindner-ex-palantir/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/tech-funding-news_ex-palantir-founders-zeit-ai-raises-5m-activity-7501203772799447040-kbVT",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://dealroom.co/news/148634-zeit-ai-raises-5m-seed-round-topping-92-of-german-seed-deals/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.todaysstartupnews.com/funding/zeit-ai-5-million-seed-autonomous-data-engineer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/company/ezeit-ingenieure-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/dietmar-deunert-448919133",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Ezeit 日本 導入",
+   "results": [
+    "https://art-tourist.co.jp/topics/eu-etias",
+    "https://note.com/italiaryoko/n/n8f0e7c470c3f",
+    "https://esim.holafly.com/ja/guides-travel/etias-guide/",
+    "https://www.cantour.co.jp/staffblog/76459",
+    "https://media.monex.co.jp/articles/-/26400",
+    "https://kintetsu.com/ja/news/2025-update-europes-ese-entry-exit-system-implementation-update/",
+    "https://forbesjapan.com/articles/detail/102902",
+    "https://www.tokutenryoko.com/news/passage/18611",
+    "https://www.italiancenter.co.jp/news/ess/",
+    "https://www.tabigashitaijinsei.jp/entry/etias"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Ezeit 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://www.bgent.net/",
+    "http://www.ecorays.co.jp/what_agency.html",
+    "https://dairitenboshu.com/column/detail/seiki-dairiten",
+    "https://www.emmywash.com/pages/4090686/page_202007272304",
+    "https://www.ieiworld.com/jp/about/con_show.php?alias=group",
+    "https://www.eizo.co.jp/recruit/job/sales/",
+    "https://miyatake-law.com/companies-detail-07.html",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Ezeit Japan",
+   "results": [
+    "https://www.facebook.com/eazeitjapan/",
+    "https://www.timeanddate.com/time/zone/japan",
+    "https://www.worldtimebuddy.com/est-to-japan-tokyo",
+    "https://time.savvycal.com/convert/Eastern-European-Time-to-Japan-Time",
+    "https://time.is/Japan",
+    "https://www.japantimes.co.jp/",
+    "https://eaze-it-japan.com/",
+    "https://www.worldtimeserver.com/current_time_in_JP.aspx",
+    "https://www.eex.com/en/markets/power/japanese-power-market"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Ezeit manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961-fvooBbtrguGw5E8A5gdAq9cQf_0GHdHzbNs4jp5Fefpwf1et",
+    "https://www.eyelit.com/case-studies",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://infodreamgroup.com/case-studies/",
+    "https://c3.ai/customers",
+    "https://ketiv.com/customer-stories/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.factbird.com/resources/case-studies",
+    "https://fourjaw.com/tell-your-manufacturing-story",
+    "https://www.eetimes.com/erp-statistics-insights-from-70-manufacturing-case-studies/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Ezeit white label OR reseller OR partner program",
+   "results": [
+    "https://www.agencyplatform.com/seo-reseller-program/",
+    "https://webinone.com/reseller-program",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://wayfront.com/features/resellers",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://www.agentz.ai/partners",
+    "https://easysignage.com/digital-signage-software-partner-white-label/",
+    "https://www.10comwebdevelopment.com/whitelabel-reseller-program",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Ezeit founded funding employees revenue",
+   "results": [
+    "https://techfundingnews.com/zeit-ai-raises-5m-mario-gotze-christian-lindner-ex-palantir/",
+    "https://www.linkedin.com/posts/tech-funding-news_ex-palantir-founders-zeit-ai-raises-5m-activity-7501203772799447040-kbVT",
+    "https://dealroom.co/news/148634-zeit-ai-raises-5m-seed-round-topping-92-of-german-seed-deals/",
+    "https://www.todaysstartupnews.com/funding/zeit-ai-5-million-seed-autonomous-data-engineer",
+    "https://www.caplight.com/company/zeit-ai",
+    "https://www.ycombinator.com/companies/zeit-ai",
+    "https://tracxn.com/d/companies/zeit-ai/__S7vNyBMFsVXNCcjRc5nl6h3l6tKEMX9t_z31Wc-3DOI",
+    "https://www.crunchbase.com/organization/zeit-ai",
+    "https://pitchbook.com/profiles/company/639966-79",
+    "https://compworth.com/company/eatstreet"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Ezeit",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/tsukune64__/n/ncd50947830b8",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Ezeit",
+   "results": [
+    "https://x.com/PoojaMedia/status/2059714765086224411",
+    "https://x.com/OMEGAVERSE_P/status/2127269686626886111/photo/3",
+    "https://x.com/OMEGAVERSE_P/status/2127269695124607322",
+    "https://x.com/EwanHunter",
+    "https://x.com/suchmoz/status/2013447117696647673",
+    "https://x.com/OMEGAVERSE_P",
+    "https://x.com/pokecamatomeru/status/1382924296310329345",
+    "https://x.com/OMEGAVERSE_P/with_replies",
+    "https://x.com/hirotobrasstuba",
+    "https://x.com/bjsakasaka/status/2123754598704042050"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com Ezeit",
+   "results": [
+    "https://de.linkedin.com/company/ezeit-ingenieure-gmbh",
+    "https://www.linkedin.com/company/loisos-ubbelohde",
+    "https://de.linkedin.com/in/diana-braune-959573267",
+    "https://de.linkedin.com/in/dietmar-deunert-448919133",
+    "https://de.linkedin.com/company/zeit-ai",
+    "https://www.linkedin.com/pub/dir/Regina/Christ",
+    "https://de.linkedin.com/posts/marcel-wogram-149b0b1a0_von-der-theorie-direkt-in-die-praxis-activity-7529470315760918528-Pz48",
+    "https://tn.linkedin.com/company/crclr",
+    "https://www.linkedin.com/pub/dir/+/Wogram",
+    "https://www.linkedin.com/pub/dir/+/Deunert"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com Ezeit",
+   "results": [
+    "https://www.facebook.com/TheArcticAlligatorCreamery/videos/new-arrival-alert-okay-these-might-be-the-coolest-chocolate-bars-weve-ever-had-o/2334619524021158/",
+    "https://www.facebook.com/groups/56811832524/posts/10163078154642525/",
+    "https://www.facebook.com/groups/620085907520234/posts/1179525091576310/",
+    "https://www.facebook.com/groups/848073012060794/posts/3136925729842166/",
+    "https://www.facebook.com/Ifeanyichukwuezejames/posts/21-days-of-depth-day-10-pictorial-excerpts-with-dr-ifeanyichukwu-ezeit-was-indee/1767445838715114/",
+    "https://www.facebook.com/groups/209925965880503/posts/3292949587578110/",
+    "https://www.facebook.com/emmanuel.ezekiel.240701/videos/mwanamuziki-wa-muziki-wa-injili-tanzanzania-na-producer-og-amefariki-duniaog-ame/996541426090880/",
+    "https://www.facebook.com/PIELinguistics/posts/i-am-dr-jouna-pyysalo-and-below-i-offer-you-a-set-of-legal-services-for-open-acc/3003362383061473/",
+    "https://www.facebook.com/james.ndubuisi.nwakpa/posts/a-night-of-final-honour-to-late-mr-francis-ezeit-was-an-emotional-night-of-tribu/2590642048120065/",
+    "https://www.facebook.com/Style.Dach/videos/bin-diesem-video-zeige-ich-wie-ich-firstziegel-in-m%C3%B6rtel-setze-arbeitszeiten-wer/2045695109408102/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "Ezeit note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.com/sadaaki",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Ezeit X 投稿",
+   "results": [
+    "https://help.x.com/ja/using-x/edit-post",
+    "https://www.youtube.com/watch?v=gvbCoPOjdwA",
+    "https://xboost.now/tools/x-id-timestamp",
+    "https://www.tetsu7017.com/blog/x-optimum-posting-time/",
+    "https://www.zeit.de/index",
+    "https://manual.bingo-cms.com/v17/tips/20200219-Twitter.html",
+    "https://forest.watch.impress.co.jp/docs/news/1574856.html",
+    "https://www.sharecoto.co.jp/twitterlab/function/schedule-post/",
+    "https://publish.x.com/",
+    "https://x.com/Ezeit_"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）"
+ }
+}

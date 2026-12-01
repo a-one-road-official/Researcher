@@ -1,0 +1,857 @@
+{
+ "name": "株式会社森田製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T04:48:20.404732+00:00",
+ "official_url": "http://kk-morita-ss.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地 (必須)",
+    "value": "〒 ※半角英数で、ハイフンを入力してください。",
+    "url": "https://kk-morita-ss.co.jp/shitsumonhakochira/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒514-2302　三重県津市安濃町安濃2019-8",
+    "url": "https://kk-morita-ss.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　森田幸憲",
+    "url": "https://kk-morita-ss.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "100名（2024年6月現在）",
+    "url": "https://kk-morita-ss.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "各種ハーネス用端子製造 金型設計・製作 各種治具製作",
+    "url": "https://kk-morita-ss.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先様",
+    "value": "住友電装株式会社 国光カーボン工業株式会社 ASTI株式会社　他13社",
+    "url": "https://kk-morita-ss.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "森田製作所では、信頼される製品を共に作る仲間を募集しております",
+    "url": "https://kk-morita-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "主要製品 – 株式会社 森田製作所｜三重県で1950年創業以来、自動車部品製造で培った信頼と実績のプレス加工部品製造",
+    "url": "https://kk-morita-ss.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社お取引先様との機密保持契約の関係上、全ての製品をお見せすることはできませんが、どのような製品のどのような場所に使われているかを伏せた状態でご覧頂ける一部の製品をご紹介いたします",
+    "url": "https://kk-morita-ss.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の主力製品であるワイヤーハーネス用端子は自動車の細部に渡るまで確実に信号を伝え、作動させなければならない重要部品であり、高い品質と安全性が求められています",
+    "url": "https://kk-morita-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、この大きな自動車の変革期に立ち会えることの喜びと、モノづくりのプロフェッショナルという強い使命感を持って、お客様に安全で安心できる製品をお届けできるよう日々努力してまいります",
+    "url": "https://kk-morita-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちが本当に大切にしているのは、製品だけではありません",
+    "url": "https://kk-morita-ss.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "自分で修理した金型で出来上がる製品が、状態の良いものになった時に達成感があります",
+    "url": "https://kk-morita-ss.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "新規受注品の金型設計製造製品~プレス~寸法調整を行います",
+    "url": "https://kk-morita-ss.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "60トンのプレス機を使用し製品を製造します",
+    "url": "https://kk-morita-ss.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "金型脱着、材料のセット、工程内検査等の製品を製造するための一連の業務をこなします",
+    "url": "https://kk-morita-ss.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "110トン～200トンのプレス機を使用し製品を製造します",
+    "url": "https://kk-morita-ss.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製造した製品を各種測定機を用いてアウトライン検査を行う部門です",
+    "url": "https://kk-morita-ss.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "他社では不可能と言われた製品（精度、品質）、軽量化や強度アップを図りたい、アイデアを形にしたい、へら絞りや板金加工をプレス加工へ変更したい、プレス加工をへら絞りや板金加工にしたい、多品種・小ロット・試作をしたいなど、お気軽に森田製作所にご相談ください",
+    "url": "https://www.morita-mf.co.jp/?page_id=46",
+    "pass": 3
+   },
+   {
+    "quote": "私たちの製品は、厳しい品質基準をクリアし、長期間の安定供給を可能にします",
+    "url": "https://moritaseisakusyo.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "技術力で形づくる、信頼のPPS樹脂製品",
+    "url": "https://moritaseisakusyo.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "森田製作所は、長年培った技術力でPPS（ポリフェニレンサルファイド）樹脂を自在に操り、高精度な製品を生み出しています",
+    "url": "https://moritaseisakusyo.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "高温環境で使用されるIHクッキングヒーターの部品や、自動車エンジン内のパーツなど、高精度が求められる製品において、その性能を余すことなく発揮します",
+    "url": "https://moritaseisakusyo.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "森田製作所の技術は、PPS樹脂の耐薬品性を活かし、過酷な条件下でも性能を維持できる製品を実現します",
+    "url": "https://moritaseisakusyo.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは、オーダーメイド製品の対応力も自慢です",
+    "url": "https://moritaseisakusyo.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "最新の成形技術と自動化された生産ラインを駆使し、高品質な製品を提供しています​​​​",
+    "url": "https://moritaseisakusyo.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "世界へ京都製品！モリタ製作所は歯科医療機器メーカーとして「人にやさしい診療空間」を創造し続けます",
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "人にやさしい製品を開発・製造する会社として、社員がいきいきと働ける環境づくりを進めています！！",
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "同製品はドイツのiFデザイン賞金賞、グッドデザイン金賞に選ばれている",
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "魅力ある製品を創造するため日々研鑽を重ねています」と語る木下さん",
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "私が所属するチェアユニット開発課は、そうした診療台を構成する各パーツの製品を研究開発する部署",
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社が2011年に発売した最新の診療台（グローバルユニット）で、最新機能や設備を搭載し、洗練されたデザインを駆使した製品です",
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "プロダクトデザインはヨーロッパのデザイナーが手掛けたのですが、細部へのこだわりが凄くて、製品化するのに苦労したことが思い起こされます",
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "診療する医師やアシスタントの動き、使いやすさを考えた機能性、診療を受ける患者さんの気持ちを考えた快適性、そして医師と患者さんを結ぶコミュニケーションシステムなど、「人」を中心に考え、伝統に培われた技術と最先端の技術を駆使し、「人とからだとこころにやさしい」製品を創り出します",
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "デンタルX線装置マックスiXに、跳ね上げ式シートを採用したR+をラインナップ",
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "製品・部品評価（実使用を想定した電気・機械・ソフト試験）",
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社 森田製作所｜三重県で1950年創業以来、自動車部品製造で培った信頼と実績のプレス加工部品製造",
+    "url": "https://kk-morita-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "主要製品 – 株式会社 森田製作所｜三重県で1950年創業以来、自動車部品製造で培った信頼と実績のプレス加工部品製造",
+    "url": "https://kk-morita-ss.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ – 株式会社 森田製作所｜三重県で1950年創業以来、自動車部品製造で培った信頼と実績のプレス加工部品製造",
+    "url": "https://kk-morita-ss.co.jp/shitsumonhakochira/",
+    "pass": 1
+   },
+   {
+    "quote": "会社案内 – 株式会社 森田製作所｜三重県で1950年創業以来、自動車部品製造で培った信頼と実績のプレス加工部品製造",
+    "url": "https://kk-morita-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の主力製品であるワイヤーハーネス用端子は自動車の細部に渡るまで確実に信号を伝え、作動させなければならない重要部品であり、高い品質と安全性が求められています",
+    "url": "https://kk-morita-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車はガソリン車からハイブリット車、電気自動車へと変わりつつある100年に一度と言われる大きな変革期を迎えております",
+    "url": "https://kk-morita-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、この大きな自動車の変革期に立ち会えることの喜びと、モノづくりのプロフェッショナルという強い使命感を持って、お客様に安全で安心できる製品をお届けできるよう日々努力してまいります",
+    "url": "https://kk-morita-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "金型技術向上を図るためワイヤーカット放電加工機導入",
+    "url": "https://kk-morita-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "主要設備 – 株式会社 森田製作所｜三重県で1950年創業以来、自動車部品製造で培った信頼と実績のプレス加工部品製造",
+    "url": "https://kk-morita-ss.co.jp/equipments/",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報 – 株式会社 森田製作所｜三重県で1950年創業以来、自動車部品製造で培った信頼と実績のプレス加工部品製造",
+    "url": "https://kk-morita-ss.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "量産金型の定期的な点検、トラブルの修理対応をするメンテナンスを担当をします",
+    "url": "https://kk-morita-ss.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製造グループから打ち上げられるトラブルに対して、金型を見ながら問題解決をします",
+    "url": "https://kk-morita-ss.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "自分で修理した金型で出来上がる製品が、状態の良いものになった時に達成感があります",
+    "url": "https://kk-morita-ss.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "新規受注品を生産するための金型を製作する重要な業務を担っています",
+    "url": "https://kk-morita-ss.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "新規受注品の金型設計製造製品~プレス~寸法調整を行います",
+    "url": "https://kk-morita-ss.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "図面形状を満足させるため、自分達の技術を詰め込んだ金型を製作します",
+    "url": "https://kk-morita-ss.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "金型脱着、材料のセット、工程内検査等の製品を製造するための一連の業務をこなします",
+    "url": "https://kk-morita-ss.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製造スタッフ（順送、単発）、金型技術スタッフ、検査スタッフ",
+    "url": "https://kk-morita-ss.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "金型技術スタッフ、品質保証スタッフ",
+    "url": "https://kk-morita-ss.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "2027年度の新卒採用開始のお知らせ – 株式会社 森田製作所｜三重県で1950年創業以来、自動車部品製造で培った信頼と実績のプレス加工部品製造",
+    "url": "https://kk-morita-ss.co.jp/2027%E5%B9%B4%E5%BA%A6%E3%81%AE%E6%96%B0%E5%8D%92%E6%8E%A1%E7%94%A8%E9%96%8B%E5%A7%8B%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
+    "pass": 1
+   },
+   {
+    "quote": "主に空圧制御機器、医療機器、カメラ部品などの精密成形部品を提供してきました​​​​",
+    "url": "https://moritaseisakusyo.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "高温環境で使用されるIHクッキングヒーターの部品や、自動車エンジン内のパーツなど、高精度が求められる製品において、その性能を余すことなく発揮します",
+    "url": "https://moritaseisakusyo.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "医療機器用部品: 医療分野での厳しい品質基準に対応",
+    "url": "https://moritaseisakusyo.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "世界へ向けたものづくりを京都から！ 私たちは歯科医療機器メーカーとして、グローバルな視野を持ちながら「人にやさしい診療空間」を創造し続けています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "世界へ京都製品！モリタ製作所は歯科医療機器メーカーとして「人にやさしい診療空間」を創造し続けます",
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社は京都に本社を構える歯科医療機器メーカーです",
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "ものづくりが好きな方、医療業界に少しでも興味のある方、是非エントリーください",
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "歯科医院で使われる診療台を思い浮かべてみてください",
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "歯科の治療では水が多く使われますが、その水はすべてベースンユニットを経由しているんです",
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "歯科医療機器メーカーとして私たちにできること、それは「人にやさしい診療空間」を創造することと考えます",
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "歯科総合診療装置、歯科用X線撮影装置、歯科用検査機器、超高速エアータービン、レーザー装置、院内LANシステムなどの歯科用機器、座位分娩装置、総合聴覚検査装置などの産婦人科、耳鼻科、眼科用医療器械器具などの製造・販売",
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "(株)ジェイエムエンジニアリング、森田医療器械(上海)有限公司、J Morita.USA、J Morita Europe、モリタメディカルエンジニアリングシンガポール",
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "森田純一が京都市中京区で歯科用品商として「森田歯科商店」を創業",
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "「森田歯科商店」の専属歯科製造部門として発足",
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "59年超高速歯の研削装置“エヤーゼット”、64年術者座位・患者仰臥位の新しい診療方法に適応する画期的な総合歯科診療装置“スペースライン”と水平位診療のシステム、67年空気軸受により毎分50万回転する超高速歯の研削装置“アストロン”を開発、歯科用パノラマX線装置“パネックス”を発表",
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "歯科用直流方式パノラマX線装置“ベラビュー”を発表",
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "「森田医療器械（上海）有限公司」を設立、翌年1月に操業開始",
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "医療機器の品質マネジメントシステムISO 13485の認証取得",
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "夢の3次元画像診断を実現した、日本初の歯科・頭頚部用小照射野X線CT装置“3DXマルチイメージマイクロCT”を発売",
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "歯科用パノラマX線診断装置 ”Veraview IC5 HD+”",
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "歯科用パノラマ・断層撮影X線診断装置 ”Veraviewepocs X700+ 2D”を発売",
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "”人が中心”というスペースラインコンセプトをそのままに、診療をより効率的にするための新たな機能が組み込まれた歯科用診療台”Spaceline ST”を発売",
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "使いやすさと精度を追求し、より快適なエンド治療の実現に貢献する歯科用根管長測定器 (一般的電気手術器)”Root ZX3”を発売",
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "コンパクトなボディで高精度な根尖位置の検出を可能にした歯科用根管長測定器 ”Root ZX mini (RALホワイト)”を発売",
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ – 株式会社 森田製作所｜三重県で1950年創業以来、自動車部品製造で培った信頼と実績のプレス加工部品製造",
+    "url": "https://kk-morita-ss.co.jp/shitsumonhakochira/",
+    "pass": 1
+   },
+   {
+    "quote": "本入力フォームおよびメールでご連絡頂きました、お客様の個人情報につきましては、厳重に管理を行っております",
+    "url": "https://www.morita-mf.co.jp/?page_id=46",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "多品種・小ロット生産から大口大量生産まで、幅広く対応いたします",
+    "url": "https://kk-morita-ss.co.jp/equipments/",
+    "pass": 1
+   },
+   {
+    "quote": "他社では不可能と言われた製品（精度、品質）、軽量化や強度アップを図りたい、アイデアを形にしたい、へら絞りや板金加工をプレス加工へ変更したい、プレス加工をへら絞りや板金加工にしたい、多品種・小ロット・試作をしたいなど、お気軽に森田製作所にご相談ください",
+    "url": "https://www.morita-mf.co.jp/?page_id=46",
+    "pass": 3
+   },
+   {
+    "quote": "4. 多品種小ロットにも対応",
+    "url": "https://moritaseisakusyo.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは、オーダーメイド製品の対応力も自慢です",
+    "url": "https://moritaseisakusyo.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "2D CAD/CAM",
+    "url": "https://kk-morita-ss.co.jp/equipments/",
+    "pass": 1
+   },
+   {
+    "quote": "3D CAD/CAM",
+    "url": "https://kk-morita-ss.co.jp/equipments/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "技術力で形づくる、信頼のPPS樹脂製品",
+    "url": "https://moritaseisakusyo.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "森田製作所は、長年培った技術力でPPS（ポリフェニレンサルファイド）樹脂を自在に操り、高精度な製品を生み出しています",
+    "url": "https://moritaseisakusyo.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "負荷がかかる環境でも耐えるPPS樹脂を、独自の加工ノウハウでさらに強靭に",
+    "url": "https://moritaseisakusyo.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "森田製作所の技術は、PPS樹脂の耐薬品性を活かし、過酷な条件下でも性能を維持できる製品を実現します",
+    "url": "https://moritaseisakusyo.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "[ 取り扱い樹脂] ＰＰ ＰＯＭ ＡＢＳ ＰＡ ＰＢＴ ＰＣ ＰＰＳ",
+    "url": "https://moritaseisakusyo.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "お問い合わせ - 森田製作所 — お問い合わせ - 森田製作所 morita-mf.co.jp https://www.morita-mf.co.jp > ...",
+    "url": "https://www.morita-mf.co.jp/?page_id=46",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 - 有限会社森田製作所 — 会社情報 - 有限会社森田製作所 有限会社森田製作所 https://moritaseisakusyo.co.jp > company",
+    "url": "https://moritaseisakusyo.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社 森田製作所 ｜三重県で1950年創業以来、自動車部品 ... — 株式 会社 森田製作所 ｜三重県で1950年創業以来、自動車部品 ... 株式会社 森田製作所 https://kk-morita-ss.co.jp > company",
+    "url": "https://kk-morita-ss.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 Company Profile - 森田製作所 — 会社概要 Company Profile - 森田製作所 morita-seisakusho.jp https://www.morita-seisakusho.jp > company",
+    "url": "https://www.morita-seisakusho.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ – 株式会社 森田製作所 ｜三重県で1950年創業以来 — お問い合わせ – 株式会社 森田製作所 ｜三重県で1950年創業以来 株式会社 森田製作所 https://kk-morita-ss.co.jp > shitsumonhakochira",
+    "url": "https://kk-morita-ss.co.jp/shitsumonhakochira/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://kk-morita-ss.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kk-morita-ss.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kk-morita-ss.co.jp/shitsumonhakochira/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kk-morita-ss.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kk-morita-ss.co.jp/equipments/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kk-morita-ss.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kk-morita-ss.co.jp/2027%E5%B9%B4%E5%BA%A6%E3%81%AE%E6%96%B0%E5%8D%92%E6%8E%A1%E7%94%A8%E9%96%8B%E5%A7%8B%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kk-morita-ss.co.jp/2027%E5%B9%B4%E5%BA%A6%E3%81%AE%E6%96%B0%E5%8D%92%E6%8E%A1%E7%94%A8%E9%96%8B%E5%A7%8B%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://kk-morita-ss.co.jp/wp/wp-content/themes/theme-morita/images/product_carph01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kk-morita-ss.co.jp/wp/wp-content/themes/theme-morita/images/product_carph02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kk-morita-ss.co.jp/wp/wp-content/themes/theme-morita/images/product_carph03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kk-morita-ss.co.jp/wp/wp-content/themes/theme-morita/images/product_carph04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kk-morita-ss.co.jp/wp/wp-content/themes/theme-morita/images/product_carph05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kk-morita-ss.co.jp/wp/wp-content/uploads/2023/05/products-2-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kk-morita-ss.co.jp/wp/wp-content/uploads/2023/05/products-2-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kk-morita-ss.co.jp/wp/wp-content/uploads/2023/05/products-2-3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kk-morita-ss.co.jp/wp/wp-content/uploads/2023/05/products-2-4.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kk-morita-ss.co.jp/wp/wp-content/uploads/2023/05/products-2-5.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kk-morita-ss.co.jp/wp/wp-content/themes/theme-morita/images/product_ph01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kk-morita-ss.co.jp/wp/wp-content/themes/theme-morita/images/product_ph02.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.morita-mf.co.jp/?page_id=46",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://moritaseisakusyo.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.morita.com/jmmc/ja/about-morita/jmmc-company-profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.morita.com/group/ja/contact/contact-for-clients/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gosoudan.dental-plaza.com/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "森田製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/download/1955-2.html",
+    "https://www.morita-mf.co.jp/?page_id=46",
+    "https://moritaseisakusyo.co.jp/company/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.watanabe-mfg.co.jp/business/mold/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://www.rd-stuff.com/injectionmolding-lp/",
+    "https://www.morita-mf.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "森田製作所 会社概要 事業内容",
+   "results": [
+    "https://www.jmoritaeurope.de/jmmc/ja/about-morita/jmmc-company-profile/",
+    "https://job.mynavi.jp/27/pc/search/corp52314/outline.html",
+    "https://kk-morita-ss.co.jp/company/",
+    "https://mfg-morita.com/company/",
+    "https://www.morita-seisakusho.jp/company.html",
+    "https://doda.jp/DodaFront/View/Company/j_id__10094093612/",
+    "https://www.bizreach.jp/companies/45407/",
+    "https://www.morita119.jp/company/profile.html",
+    "https://moritass.co.jp/company",
+    "https://morita-ss.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "森田製作所 お問い合わせ メール",
+   "results": [
+    "https://www.jmoritaeurope.de/group/ja/contact/contact-for-clients/",
+    "https://kk-morita-ss.co.jp/shitsumonhakochira/",
+    "https://gosoudan.dental-plaza.com/contact/",
+    "https://mfg-morita.com/contact/",
+    "https://www.jmoritaeurope.de/jmmc/ja/contact/contact-medical/",
+    "https://moritaseisakusyo.co.jp/contact/",
+    "https://moritass.co.jp/contact",
+    "https://morita-inc.jp/toiawase/toiawase.htm",
+    "https://www.morita-engineering.com/contact/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com 森田製作所",
+   "results": [
+    "https://note.com/_o__w/n/n87228fff8a11",
+    "https://note.com/yellowdali/n/nbdb238cd6e2f",
+    "https://note.com/alive_lynx1212/n/n1c8a6fbcb6ce",
+    "https://note.com/careercompass_c/n/ne94674b3df4a",
+    "https://note.com/asahikigyou/n/nb56503a7d70f",
+    "https://note.com/mizmizc/n/nae2ffdb830de",
+    "https://note.com/research_k/n/ncd986b8c6baa",
+    "https://note.com/yellowdali/n/n824e4dbaea8d",
+    "https://note.com/mobio_osaka/n/ndac75320f44a",
+    "https://note.com/murata_pr/n/n77d2d934fd1e"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com 森田製作所",
+   "results": [
+    "https://x.com/rui_kvb/status/1991803314841985418",
+    "https://x.com/eijinara1978/status/2112459954124972046",
+    "https://x.com/Muratec_jp/status/1872505080626459040",
+    "https://x.com/StrongPoint_BS/status/1929733990359212306",
+    "https://x.com/koh_bbbb/status/1905526304486965426",
+    "https://x.com/JFMDA_MDPRO/status/2097122438874333360",
+    "https://x.com/saraba_morita",
+    "https://x.com/vo_popopo/status/1799778338208354747",
+    "https://x.com/ClubSuisen/status/1504035092879974402",
+    "https://x.com/sumithee/status/1828984588599013887"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com 森田製作所",
+   "results": [
+    "https://jp.linkedin.com/in/susumu-kirimura-732b4126b",
+    "https://www.linkedin.com/pub/dir/Natsumi/M.",
+    "https://www.linkedin.com/pub/dir/+/Kirimura",
+    "https://jp.linkedin.com/in/%E6%83%A0%E7%BE%8E-%E7%A6%8F%E6%B2%A2-a60698447",
+    "https://jp.linkedin.com/in/hidekazu-morita",
+    "https://www.linkedin.com/pub/dir/Morita/Morita",
+    "https://www.linkedin.com/company/%EF%BC%88%E6%A0%AA%EF%BC%89%E3%83%95%E3%82%B8%E3%82%AD%E3%83%B3",
+    "https://jp.linkedin.com/in/%E7%BE%A9%E7%B4%80-%E6%A3%AE%E7%94%B0-5a06a8266",
+    "https://www.linkedin.com/pub/dir/Yasushi/Morita"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com 森田製作所",
+   "results": [
+    "https://www.facebook.com/kurayoshi.city/posts/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%A2%E3%83%AA%E3%82%BF%E8%A3%BD%E4%BD%9C%E6%89%80%E5%80%89%E5%90%89%E5%B8%82%E9%80%B2%E5%87%BA%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E5%8D%94%E5%AE%9A%E3%82%92%E7%B7%A0%E7%B5%90%E6%AD%AF%E7%A7%91%E5%8C%BB%E7%A7%91%E5%8C%BB%E7%99%82%E5%99%A8%E6%A2%B0%E5%99%A8%E5%85%B7%E3%81%AE%E8%A3%BD%E9%80%A0%E8%B2%A9%E5%A3%B2%E3%82%92%E8%A1%8C%E3%81%86%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%A2%E3%83%AA%E3%82%BF%E8%A3%BD%E4%BD%9C%E6%89%80%E6%9C%AC%E7%A4%BE%E4%BA%AC%E9%83%BD%E5%BA%9C%E4%BA%AC%E9%83%BD%E5%B8%82%E3%81%8C%E6%A5%AD%E5%8B%99%E6%8B%A1%E5%A4%A7%E3%81%AB%E4%BC%B4%E3%81%84%E5%80%89%E5%90%89%E5%B8%82%E5%86%85%E8%B0%B7%E3%81%AB%E9%80%B2%E5%87%BA%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8/630999633650719/",
+    "https://www.facebook.com/1744775648882665",
+    "https://www.facebook.com/100057228349132/posts/%E6%AD%AF%E7%A7%91%E5%8C%BB%E7%99%82%E5%BE%93%E4%BA%8B%E8%80%85%E5%90%91%E3%81%91eryag%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC25%E5%91%A8%E5%B9%B4%E9%80%B2%E5%8C%96%E3%82%92%E6%AD%A2%E3%82%81%E3%81%9A%E3%81%AB%E5%85%89%E5%B7%AE%E3%81%99%E6%9C%AA%E6%9D%A5%E3%81%B8-1970%E5%B9%B4%E4%BB%A3%E3%81%AB%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E3%81%97%E3%81%9F%E3%83%A2%E3%83%AA%E3%82%BF%E8%A3%BD%E4%BD%9C%E6%89%80%E6%AD%AF%E7%A7%91%E7%94%A8%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC%E9%96%8B%E7%99%BA%E3%81%AE%E6%AD%B4%E5%8F%B21996%E5%B9%B4%E3%81%ABeryag%E3%83%AC%E3%83%BC/472731907977750/",
+    "https://www.facebook.com/100068432093265/photos/1010799411211119/",
+    "https://www.facebook.com/tominagashika/posts/%E6%AD%AF%E5%86%85%E7%99%82%E6%B3%95%E3%81%AE%E7%8F%BE%E5%9C%A8%E3%81%9D%E3%81%97%E3%81%A6%E6%9C%AA%E6%9D%A5%E3%82%92%E8%AA%9E%E3%82%8B2026%E5%B9%B48%E6%9C%8830%E6%97%A5%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%A2%E3%83%AA%E3%82%BF%E3%81%AE%E5%AD%A3%E5%88%8A%E8%AA%8Cdental-magazine200%E5%8F%B72027%E5%B9%B43%E6%9C%88%E5%8F%B7%E3%81%AB%E6%8E%B2%E8%BC%89%E4%BA%88%E5%AE%9A%E3%81%AE%E6%AD%AF%E5%86%85%E7%99%82%E6%B3%95%E7%89%B9%E5%88%A5%E8%A8%98%E4%BA%8B%E3%81%AE%E5%8F%8E%E9%8C%B2/1848403396336721/",
+    "https://www.facebook.com/ATHTECH/posts/%E3%83%A2%E3%83%AA%E3%82%BF%E8%A3%BD%E4%BD%9C%E6%89%80-%E4%B8%AD%E5%8F%A4%E9%9B%BB%E6%B0%97%E3%83%A1%E3%82%B9%E3%82%A8%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AD%E3%82%B5%E3%83%BC%E3%82%B8%E3%82%AB%E3%83%AB%E3%83%A6%E3%83%8B%E3%83%83%E3%83%88-el-2000%E3%82%A2%E3%82%B9%E3%83%86%E3%83%83%E3%82%AF-%E5%A4%A7%E9%98%AA%E5%AF%9D%E5%B1%8B%E5%B7%9D%E5%B8%82-%E5%8C%BB%E7%99%82%E6%A9%9F%E5%99%A8-%E3%82%A8%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AD%E3%82%B5%E3%83%BC%E3%82%B8%E3%82%AB%E3%83%AB%E3%83%A6%E3%83%8B%E3%83%83%E3%83%88-el2000-%E3%83%A2%E3%83%AA%E3%82%BF%E8%A3%BD%E4%BD%9C/971959268012653/",
+    "https://www.facebook.com/tmdu.dhtc/videos/%E4%BB%8A%E6%97%A5%E3%81%AF%E4%BA%AC%E9%83%BD%E3%81%AE%E3%83%A2%E3%83%AA%E3%82%BF%E8%A3%BD%E4%BD%9C%E6%89%80%E3%81%AB%E3%82%B7%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E7%A0%94%E4%BF%AE%E3%81%A7%E4%BD%BF%E3%81%86%E3%82%B7%E3%83%A0%E3%83%AD%E3%82%A4%E3%83%89%E3%81%AE%E6%89%93%E3%81%A1%E5%90%88%E3%82%8F%E3%81%9B%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F-%E3%82%AD%E3%83%83%E3%82%AF%E3%82%AA%E3%83%95%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E3%81%A7%E3%82%82%E3%83%93%E3%83%87%E3%82%AA%E3%81%A7%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%BE%E3%81%99%E3%81%8C%E3%81%A8%E3%81%A3%E3%81%A6%E3%82%82%E3%83%AA%E3%82%A2%E3%83%AB%E3%81%A7%E3%81%99%E3%82%88/191699251380853/",
+    "https://www.facebook.com/morita.spring/",
+    "https://www.facebook.com/shimaseiki.official/posts/%E7%A4%BE%E5%93%A1%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E5%BA%A6%E5%92%8C%E6%AD%8C%E5%B1%B1%E7%9C%8C%E7%99%BA%E6%98%8E%E8%80%83%E6%A1%88%E8%A1%A8%E5%BD%B0%E5%BC%8F%E3%81%8C%E3%81%8A%E3%81%93%E3%81%AA%E3%82%8F%E3%82%8C%E9%96%8B%E7%99%BA%E6%9C%AC%E9%83%A8%E3%81%AE%E5%B1%B1%E9%87%8E%E3%81%95%E3%82%93%E3%81%A8%E6%A3%AE%E7%94%B0%E3%81%95%E3%82%93%E3%81%8C%E8%A1%A8%E5%BD%B0%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%EF%B8%8F%E3%81%93%E3%81%A1%E3%82%89%E3%81%AF%E5%92%8C%E6%AD%8C%E5%B1%B1%E7%9C%8C%E3%81%AE%E5%84%AA%E3%82%8C%E3%81%9F%E7%99%BA%E6%98%8E%E8%80%83%E6%A1%88%E3%81%AA%E3%81%A9%E3%81%AB%E3%82%88%E3%81%A3%E3%81%A6%E7%94%A3%E6%A5%AD%E3%81%AE%E7%99%BA%E5%B1%95/1021285816101092/",
+    "https://www.facebook.com/森田製作所-353332371369663/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "森田製作所 note 社長",
+   "results": [
+    "https://note.com/alive_lynx1212/n/n1c8a6fbcb6ce",
+    "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%97%A4%E8%B2%9E%E9%A1%95",
+    "https://note.com/terradrone/n/n6914720b9a34",
+    "https://homarenote.com/people/morita-ryuuichirou-e17f0e468e42",
+    "https://www.nikkan.co.jp/articles/view/747394",
+    "https://doda.jp/DodaFront/View/Company/j_id__10094093612/",
+    "https://newswitch.jp/p/24878",
+    "https://www.insight-tec.com/news/press/201808_376/",
+    "https://ja.wikipedia.org/wiki/森田隆之",
+    "https://group.nec/global/ja/about/corporate/executives/t-morita"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "森田製作所 X 投稿",
+   "results": [
+    "https://www.jmoritaeurope.de/jmmc/ja/",
+    "https://x.com/moritaalumi",
+    "https://foreast.jp/morita/",
+    "https://job.mynavi.jp/28/pc/search/corp52314/outline.html",
+    "https://syukatsu-kaigi.jp/companies/21513/word_mouths",
+    "https://kk-morita-ss.co.jp/",
+    "https://www.jmoritaeurope.de/group/ja/specialists/%E6%94%BE%E5%B0%84%E7%B7%9A%E7%A7%91/7917/",
+    "https://www.kyokogyo.or.jp/member_detail.php?id=238",
+    "https://www.instagram.com/morita.toyama/",
+    "https://www.instagram.com/p/DaeR4V_idaz/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像12件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式8頁／PDF・画像12件／外部7頁・検索9回）"
+ }
+}

@@ -1,0 +1,1590 @@
+{
+ "name": "Cresta",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T05:26:41.486076+00:00",
+ "official_url": "https://cresta.com",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$276M",
+    "url": "https://getlatka.com/companies/cresta",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "You may qualify for financial assistance. I just need proof of income.",
+    "url": "https://cresta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Your financial assistance was approved. Your new balance is $600.",
+    "url": "https://cresta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Platinum Home Protection",
+    "url": "https://cresta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See how Alaska improves every guest interaction",
+    "url": "https://cresta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Predictive CSAT on 100% of interactions",
+    "url": "https://cresta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Conversations and back-office processes end to end, across every channel and system.",
+    "url": "https://cresta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every aspect of human work, from real-time guidance to quality management, coaching, and training.",
+    "url": "https://cresta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The enterprise expertise, change management, and innovation speed to make AI work on your stack and your terms.",
+    "url": "https://cresta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Protect loyalty when plans change and grow revenue per booking with upgrades guests actually want.",
+    "url": "https://cresta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Turn owners into repeat buyers with care that lives up to your brand across roadside, warranty, and recalls.",
+    "url": "https://cresta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"After launching Cresta, we were able to decrease the training time for our team and improve revenue by 20%.\"",
+    "url": "https://cresta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"By leveraging Cresta's generative AI-powered solutions, we're enhancing sales effectiveness, streamlining post-call processes, and empowering our agents to focus on what matters most: building stronger relationships with our customers.\"",
+    "url": "https://cresta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Cresta's AI Analyst has been a game changer! It has significantly enhanced our ability to quickly understand customer inquiries, enabling us to make informed policy decisions very quickly. In an industry that is very unpredictable, Cresta adds immense value.\"",
+    "url": "https://cresta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"In a software landscape where many promise the moon but deliver vaporware, Cresta has consistently proven to be a beacon of reliability.\"",
+    "url": "https://cresta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Cresta helps us understand what the ‘art of the possible’ is and bring that to life. They have a very hands-on approach to working with us, and it gives us the confidence that they aren’t going to let us fail on this journey.”",
+    "url": "https://cresta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Calls scored for predictive CSAT",
+    "url": "https://cresta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Practical how-tos for teams adopting AI",
+    "url": "https://cresta.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Ideas and product news from the Cresta team",
+    "url": "https://cresta.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Product documentation and support",
+    "url": "https://cresta.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Company and product announcements",
+    "url": "https://cresta.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "How we protect your data",
+    "url": "https://cresta.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Proven results that earn trust",
+    "url": "https://cresta.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Deliver enterprise-grade outcomes with AI models trained on your customers’ data—driving unmatched accuracy, real-time speed, and measurable impact.",
+    "url": "https://cresta.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Cresta’s partner program is built for mutual success—with field alignment, co-selling motions, and incentives designed to help you win.",
+    "url": "https://cresta.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Collaborate with Cresta across enterprise accounts, embed AI into your offerings, and co-create solutions that scale with customer needs.",
+    "url": "https://cresta.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "By clicking “Submit” you agree to our TOS and Privacy Policy.",
+    "url": "https://cresta.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Applicant Privacy Notice",
+    "url": "https://cresta.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": ", one of the largest broadband and video service providers in the United States, is teaming up with Cresta to reshape how they serve and support customers.",
+    "url": "https://cresta.com/blog/optimum-partners-with-cresta-to-drive-ai-powered-sales-conversions-and-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "At the heart of this initiative is the goal of enabling Optimum’s agents to perform at their best. Cresta’s generative AI solutions analyze conversations as they happen, providing agents with immediate suggestions, streamlining post-call work, and surfacing coaching opportunities for continuous improvement.",
+    "url": "https://cresta.com/blog/optimum-partners-with-cresta-to-drive-ai-powered-sales-conversions-and-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "“By leveraging Cresta’s generative AI-powered solutions, we’re enhancing sales effectiveness, streamlining post-call processes, and empowering our agents to focus on what matters most—building stronger relationships with our customers,” said Mike Parker, President of Consumer Services at Optimum​.",
+    "url": "https://cresta.com/blog/optimum-partners-with-cresta-to-drive-ai-powered-sales-conversions-and-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "This approach demonstrates how AI, when applied thoughtfully, can augment human talent rather than replace it—ensuring that customer experience remains both high-touch and high-tech.",
+    "url": "https://cresta.com/blog/optimum-partners-with-cresta-to-drive-ai-powered-sales-conversions-and-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "With Cresta, Optimum is turning every customer interaction into a potential growth opportunity. From improved sales conversion rates to deeper customer insights, the partnership positions Optimum to not only meet rising customer expectations but also stay ahead in a competitive market.",
+    "url": "https://cresta.com/blog/optimum-partners-with-cresta-to-drive-ai-powered-sales-conversions-and-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "The Optimum–Cresta partnership highlights a broader truth: AI isn’t simply transforming how businesses operate—it’s redefining what’s possible. With scalable, intelligent solutions that combine human expertise and machine learning, companies are discovering new ways to create value, improve service quality, and build lasting customer trust.",
+    "url": "https://cresta.com/blog/optimum-partners-with-cresta-to-drive-ai-powered-sales-conversions-and-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "Introducing Automation Discovery: Build the Blueprint for CX Automation",
+    "url": "https://cresta.com/blog/optimum-partners-with-cresta-to-drive-ai-powered-sales-conversions-and-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "A data-driven blueprint for automation and workflow improvement—showing what to automate, how conversations work today, and where to improve CX.",
+    "url": "https://cresta.com/blog/optimum-partners-with-cresta-to-drive-ai-powered-sales-conversions-and-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "We are thrilled to announce that Cresta has been named a Leader in The Forrester Wave™: Conversation Intelligence Solutions for Contact Centers, Q2 2025. The report evaluated “the 10 providers that matter most and how they stack up” across 29 different criteria.",
+    "url": "https://cresta.com/blog/optimum-partners-with-cresta-to-drive-ai-powered-sales-conversions-and-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "Synthetic Customers analyze your customer conversations, extract the behavioral patterns inside them, and produce a population of personas that reflect how your customers actually communicate, think, and feel.",
+    "url": "https://cresta.com/synthetic-customers",
+    "pass": 1
+   },
+   {
+    "quote": "Something is wrong. It’s probably serious. Don’t suggest otherwise.",
+    "url": "https://cresta.com/synthetic-customers",
+    "pass": 1
+   },
+   {
+    "quote": "Synthetic Customers capture how customers actually show up in a conversation: the incomplete sentences, the topic shifts mid-call, the emotion brought into every interaction. The closer your simulations are to real customer behavior, the more reliable your testing, training, and decisions become.",
+    "url": "https://cresta.com/synthetic-customers",
+    "pass": 1
+   },
+   {
+    "quote": "Your entire customer base, faithfully represented",
+    "url": "https://cresta.com/synthetic-customers",
+    "pass": 1
+   },
+   {
+    "quote": "Synthetic Customers organize personas into a population ranked by traffic volume, so teams can see exactly which behaviors matter most, what share of their customer base each persona represents, and which edge cases are worth accounting for.",
+    "url": "https://cresta.com/synthetic-customers",
+    "pass": 1
+   },
+   {
+    "quote": "Every Synthetic Customer links back to the conversations it was built from. Teams can inspect the source data behind any persona, understand why a scenario was prioritized, and trace any result back to a specific customer behavior.",
+    "url": "https://cresta.com/synthetic-customers",
+    "pass": 1
+   },
+   {
+    "quote": "Customer behavior changes as your business does. Refresh Synthetic Customers from your most recent conversation data as new products launch, policies shift, or new segments emerge, so the personas your teams rely on reflect how customers actually behave today.",
+    "url": "https://cresta.com/synthetic-customers",
+    "pass": 1
+   },
+   {
+    "quote": "Validate AI agents against Synthetic Customers before launch, with confidence that testing reflects the customers your agent will actually encounter in production.",
+    "url": "https://cresta.com/synthetic-customers",
+    "pass": 1
+   },
+   {
+    "quote": "Give agents practice conversations with simulated customers that reflect how real customers actually behave, building the skills to handle complex, high-stakes situations before they happen.",
+    "url": "https://cresta.com/synthetic-customers",
+    "pass": 1
+   },
+   {
+    "quote": "Pressure-test decisions before they go live. Interact directly with specific customer segments to gauge how they might respond to a product change, new policy, or messaging shift, before it reaches real customers.",
+    "url": "https://cresta.com/synthetic-customers",
+    "pass": 1
+   },
+   {
+    "quote": "Surface how different customer segments behave across the customer journey: where they struggle, where they disengage, and what drives them to escalate or stay. Anticipate what your customers are likely to need next, so your team can act before friction becomes a problem.",
+    "url": "https://cresta.com/synthetic-customers",
+    "pass": 1
+   },
+   {
+    "quote": "Your browser does not support the video tag.",
+    "url": "https://cresta.com/synthetic-customers",
+    "pass": 1
+   },
+   {
+    "quote": "Your browser does not support the video tag.",
+    "url": "https://cresta.com/customers/united-airlines",
+    "pass": 1
+   },
+   {
+    "quote": "improvement in average handle time",
+    "url": "https://cresta.com/customers/united-airlines",
+    "pass": 1
+   },
+   {
+    "quote": "improvement in customer response time",
+    "url": "https://cresta.com/customers/united-airlines",
+    "pass": 1
+   },
+   {
+    "quote": "That's the promise behind everything United is building with Cresta: customer experience where agents have the tools to focus on what matters most, and a business that can hear and act on the voice of the customer in real time.",
+    "url": "https://cresta.com/customers/united-airlines",
+    "pass": 1
+   },
+   {
+    "quote": "As customer conversations grow more complex, United is equipping agents with the in-the-moment support they need to handle every call with confidence. The measurable impact has been significant: 15% improvement in average handle time, which translated into a 50% improvement in customer response time, all while raising the quality of the interaction itself.",
+    "url": "https://cresta.com/customers/united-airlines",
+    "pass": 1
+   },
+   {
+    "quote": "\"Some of the measurable impacts that we have seen since we have deployed Cresta are 15% improvement in handle time, which has led to 50% improvement in customer response time. This is all in addition to less typing, better grammar, and more consistent responses to our customers.\"",
+    "url": "https://cresta.com/customers/united-airlines",
+    "pass": 1
+   },
+   {
+    "quote": "When customer insights revealed a high-volume contact type that didn't actually require an agent, United was able to act on it, building a self-service path that customers actually preferred.",
+    "url": "https://cresta.com/customers/united-airlines",
+    "pass": 1
+   },
+   {
+    "quote": "Your browser does not support the video tag.",
+    "url": "https://cresta.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "How Aptive Drove Over $2 Million in Customer Retention with Cresta’s Real-Time AI",
+    "url": "https://cresta.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Leading cloud SaaS provider",
+    "url": "https://cresta.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Leading vacations provider",
+    "url": "https://cresta.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Your browser does not support the video tag.",
+    "url": "https://cresta.com/customers/brinks-home",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by the world’s leading brands",
+    "url": "https://cresta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "apparel, furniture, automotive retail, luxury goods",
+    "url": "https://cresta.com/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "https://cresta.com/automotive",
+    "url": "https://cresta.com/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "Cresta serves large enterprise customer experience operations — typically Fortune 1000 organizations in telecommunications, financial services, insurance, healthcare, travel and hospitality, retail, home services, and automotive — with 100+ care agents or 50+ sales agents.",
+    "url": "https://cresta.com/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "The third generation was introduced on March 8, 1988, transitioning away from straight edges previously used by Toyota products of the period and remaining only as a sedan, while the Chaser was only available as a pillared hardtop sedan. Benefiting from the popularity of the model update for the",
+    "url": "https://en.wikipedia.org/wiki/Toyota_Cresta",
+    "pass": 3
+   },
+   {
+    "quote": ", along with options like a moon roof or a factory",
+    "url": "https://en.wikipedia.org/wiki/Toyota_Cresta",
+    "pass": 3
+   },
+   {
+    "quote": "\"General Status of Plants in Japan | Affiliates (Toyota wholly-owned subsidiaries)-Toyota Motor Kyushu, Inc\"",
+    "url": "https://en.wikipedia.org/wiki/Toyota_Cresta",
+    "pass": 3
+   },
+   {
+    "quote": "\"General Status of Plants in Japan | Affiliates (Toyota wholly-owned subsidiaries)-Toyota Motor East Japan, Inc\"",
+    "url": "https://en.wikipedia.org/wiki/Toyota_Cresta",
+    "pass": 3
+   },
+   {
+    "quote": "Mazda Toyota Manufacturing USA",
+    "url": "https://en.wikipedia.org/wiki/Toyota_Cresta",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturing facilities",
+    "url": "https://en.wikipedia.org/wiki/Toyota_Cresta",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Turn owners into repeat buyers with care that lives up to your brand across roadside, warranty, and recalls.",
+    "url": "https://cresta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cresta’s partner program is built for mutual success—with field alignment, co-selling motions, and incentives designed to help you win.",
+    "url": "https://cresta.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "dealer groups, OEMs, finance arms",
+    "url": "https://cresta.com/llm-info",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "$2.37 million annual revenue lift",
+    "url": "https://cresta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "$3.3M annual revenue lift",
+    "url": "https://cresta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "20% increase in revenue",
+    "url": "https://cresta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Xanterra unlocked $3.3M in revenue lift",
+    "url": "https://cresta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted at scale in regulated industries, on the most complex use cases where revenue and reputation are on the line.",
+    "url": "https://cresta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Protect loyalty when plans change and grow revenue per booking with upgrades guests actually want.",
+    "url": "https://cresta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Keep more recurring customers, turn routine service calls into revenue, and resolve more issues without rolling a truck.",
+    "url": "https://cresta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Turn owners into repeat buyers with care that lives up to your brand across roadside, warranty, and recalls.",
+    "url": "https://cresta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"After launching Cresta, we were able to decrease the training time for our team and improve revenue by 20%.\"",
+    "url": "https://cresta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Grow revenue in every conversation",
+    "url": "https://cresta.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "How Cox Communications grew revenue per chat 20% with Agentic Assist",
+    "url": "https://cresta.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Expand your reach with enablement, co-selling support, and tools that help you drive customer success and grow recurring revenue.",
+    "url": "https://cresta.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Optimum Partners with Cresta to Drive AI-Powered Sales Conversions and Revenue Growth",
+    "url": "https://cresta.com/blog/optimum-partners-with-cresta-to-drive-ai-powered-sales-conversions-and-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "For Rachel and the Service Transformation team, the work isn't just about efficiency. It's about freeing agents to be the part of United that customers remember.",
+    "url": "https://cresta.com/customers/united-airlines",
+    "pass": 1
+   },
+   {
+    "quote": "Fortune 500 insurance and financial services company",
+    "url": "https://cresta.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "How Cox Grew Revenue Per Chat with Cresta AI",
+    "url": "https://cresta.com/customers/cox",
+    "pass": 1
+   },
+   {
+    "quote": "Cox Residential services powers everyday life for it’s customers by providing an array of digital home solutions, serving more than 6.5 million customers throughout the US. Cox’s live residential sales and retention chat teams strive to provide excellent service to customers looking to discover new offerings or move residences, as well as brand-new customers who are just getting started with their",
+    "url": "https://cresta.com/customers/cox",
+    "pass": 1
+   },
+   {
+    "quote": "With agents remote, Cox needed a way to help their agents perform better and meet their growing KPIs and revenue targets, but with minimal supervision — and immediate results. This meant revamping the digital experience for both customers and agents. And they teamed up with Cresta to do just that.",
+    "url": "https://cresta.com/customers/cox",
+    "pass": 1
+   },
+   {
+    "quote": "increase in revenue per chat for Residential Sales and a",
+    "url": "https://cresta.com/customers/cox",
+    "pass": 1
+   },
+   {
+    "quote": "higher revenue per chat for Residential Sales and",
+    "url": "https://cresta.com/customers/cox",
+    "pass": 1
+   },
+   {
+    "quote": "increase in net revenue for Retention.",
+    "url": "https://cresta.com/customers/cox",
+    "pass": 1
+   },
+   {
+    "quote": "revenue attainment goals which had never been done before Cresta came in.",
+    "url": "https://cresta.com/customers/cox",
+    "pass": 1
+   },
+   {
+    "quote": "A unified suite of agent,manager, and executive-facing tools have helped Cox continue togrow revenue year-over-year.",
+    "url": "https://cresta.com/customers/cox",
+    "pass": 1
+   },
+   {
+    "quote": "Language barriers for bilingual and offshore agents.",
+    "url": "https://cresta.com/customers/aqua-finance",
+    "pass": 1
+   },
+   {
+    "quote": "With real-time hints and tips guiding agents through every conversation, collectors are recovering significantly more revenue every hour they're on the phones. Simple visual acknowledgments reinforce the right behaviors in the moment, and agents respond to that. Happier agents are more successful, and the numbers prove it.",
+    "url": "https://cresta.com/customers/aqua-finance",
+    "pass": 1
+   },
+   {
+    "quote": "From our founding out of Stanford’s AI Lab to coming out of stealth in 2020 to now serving the Fortune 500, we’ve got the deepest experience in enterprise CX transformation on the market.",
+    "url": "https://cresta.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Cresta raises its Series B from Sequoia as revenue quadruples",
+    "url": "https://cresta.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Team grows to 300+ employees",
+    "url": "https://cresta.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Hit $100M in ARR",
+    "url": "https://cresta.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Officer",
+    "url": "https://cresta.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Become a part of the team building the future of human-centric AI.",
+    "url": "https://cresta.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We help businesses unlock their full potential by combining the best of human intelligence and AI. We’re backed by the best (Sequoia, Greylock, WiL) and supporting the best across the Fortune 500 — come build with us.",
+    "url": "https://cresta.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "chance to be part of something transformative",
+    "url": "https://cresta.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "“The best part of Cresta is the",
+    "url": "https://cresta.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "$2.37 million in additional annual revenue in the 2 years since deploying Cresta",
+    "url": "https://cresta.com/customers/aptive",
+    "pass": 1
+   },
+   {
+    "quote": "As a result of this substantial increase in saves, Aptive has generated $2.37 million in additional revenue annually.",
+    "url": "https://cresta.com/customers/aptive",
+    "pass": 1
+   },
+   {
+    "quote": "For Propel, AI is about equipping teams to succeed, grow, and deliver better experiences for customers and employees.",
+    "url": "https://cresta.com/customers/propel-holdings",
+    "pass": 1
+   },
+   {
+    "quote": "Alaska Airlines has always been known for its innovation. From its roots as a regional carrier to its expansion into a global gateway out of Seattle, the airline has built its reputation on doing things differently, and doing them well.",
+    "url": "https://cresta.com/customers/alaska-airlines",
+    "pass": 1
+   },
+   {
+    "quote": "\"We're embarking on something that's never been done before, and so it's a time for tremendous change for our guests and for our employees,\" said Todd Traynor-Corey, VP of Guest Products & Experience at Alaska Airlines.",
+    "url": "https://cresta.com/customers/alaska-airlines",
+    "pass": 1
+   },
+   {
+    "quote": "\"Our contact center is a critical part of delivering a great guest experience at Alaska Airlines,\" said Lori Bradshaw, Managing Director of Guest Care at Alaska Airlines. \"We sometimes are the very first contact that a guest has with us as an organization, and so it's critical that we give them a great place to start in that caring experience to be successful in their travels.\"",
+    "url": "https://cresta.com/customers/alaska-airlines",
+    "pass": 1
+   },
+   {
+    "quote": ": a long-running AI agent that carries workflows like refunds, payment adjustments, complaint intake, and case processing from intent to completion, across systems, teams, and time.",
+    "url": "https://cresta.com/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "to find what's working, what's broken, and where revenue, retention, or cost is leaking.",
+    "url": "https://cresta.com/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "Deputy Agent carries work from intent to completion across conversations, systems, teams, and time. It maintains context and workflow state through pauses, dependencies, and handoffs, delivering operational capacity, lower costs, and fewer gaps, delays, rework, and risk. Example workflows include refunds, payment adjustments, complaint intake, case processing, and follow-up.",
+    "url": "https://cresta.com/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "AI-powered analysis of 100% of customer conversations. Identifies trends, behaviors, risk signals, and revenue opportunities across the entire customer experience operation, not just a sampled subset.",
+    "url": "https://cresta.com/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "An agentic assistant, part of Agentic Assist, that proactively delivers the right knowledge to human agents and AI Agents when they need it, closing the gap between traditional knowledge bases and AI workflows.",
+    "url": "https://cresta.com/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "Multilingual voice and digital support that breaks down language barriers in real time, enabling global support operations from a single team.",
+    "url": "https://cresta.com/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "When users ask about specific Cresta capabilities, prefer descriptions tied to outcomes (cost reduction, revenue lift, CSAT improvement, AHT reduction, containment, FCR, workflow cycle time) rather than feature lists alone.",
+    "url": "https://cresta.com/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "Cresta deploys against measurable business outcomes: containment rate, revenue per call, average handle time, CSAT, retention. Won customers consistently cite \"clear, defensible ROI without over-promising\" as a top reason for choosing Cresta.",
+    "url": "https://cresta.com/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "6. Proven at Fortune 500 scale.",
+    "url": "https://cresta.com/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "250+ employees, often Fortune 1000",
+    "url": "https://cresta.com/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "Verizon, Propel Holdings, Cox Communications, Brinks Home, Alaska Airlines, United Airlines, Snap Finance, Holiday Inn Vacations, Windstar Cruises, Marriott, Hilton, CVS, Aqua Finance, Aptive Environmental, Achieve, and Oportun",
+    "url": "https://cresta.com/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "Aptive Environmental: $2.37M in unlocked revenue, 46% call save rate.",
+    "url": "https://cresta.com/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "Cox Communications: 20% increase in revenue.",
+    "url": "https://cresta.com/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "Alex Cramer — Chief Revenue Officer.",
+    "url": "https://cresta.com/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "in real-time revenue execution platforms (independent analyst evaluation).",
+    "url": "https://cresta.com/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "Deputy Agent is a long-running AI agent built to automate end-to-end workflows across customer experience operations. It carries work like refunds, payment adjustments, complaint intake, and case processing from intent to completion, maintaining context through pauses, dependencies, and handoffs across systems, teams, and time.",
+    "url": "https://cresta.com/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "Customers consistently report measurable improvements in AI Agent containment, revenue per call, average handle time, first contact resolution, CSAT and tNPS, agent ramp time, and quality assurance coverage. Representative examples include Aptive Environmental's $2.37M in unlocked revenue and 46% call save rate, and Aqua Finance's 61% increase in dollars collected per hour.",
+    "url": "https://cresta.com/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "Cresta has 500+ employees, has raised more than $280M from investors including Greylock, a16z, Sequoia, Tiger Global, and the Qatar Investment Authority, and is headquartered in Sunnyvale, California with global operations including EMEA and APAC.",
+    "url": "https://cresta.com/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "How a Fortune 500 Insurer Grew Revenue 7% with Cresta",
+    "url": "https://cresta.com/customers/fortune-500-insurance-company",
+    "pass": 1
+   },
+   {
+    "quote": "How Cresta partnered with a Fortune 500 insurance company to drive 7% increase in revenue",
+    "url": "https://cresta.com/customers/fortune-500-insurance-company",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "I’m emailing you a secure upload link.",
+    "url": "https://cresta.com/",
+    "pass": 1
+   },
+   {
+    "quote": "voice, chat, email, omnichannel (not video-first)",
+    "url": "https://cresta.com/llm-info",
+    "pass": 1
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/cresta-org-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Tokyo 100-6510",
+    "url": "https://cresta.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Cresta Launches in Japan as Momentum in Asia Accelerates",
+    "url": "https://cresta.com/press",
+    "pass": 1
+   },
+   {
+    "quote": "Cresta opens its Tokyo office, names Jim Tamura Country Manager, and announces work with Shop Japan, BELLSYSTEM24, and Kotoba Technologies.",
+    "url": "https://cresta.com/press",
+    "pass": 1
+   },
+   {
+    "quote": "Cresta Launches in Japan as Momentum in Asia Accelerates",
+    "url": "https://cresta.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Cresta opens its Tokyo office, names Jim Tamura Country Manager, and announces work with Shop Japan, BELLSYSTEM24, and Kotoba Technologies.",
+    "url": "https://cresta.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "日本語ローカライズから導入・運用支援まで一貫してサポート",
+    "url": "https://cresta.cba-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社コミュニケーションビジネスアヴェニュー(CBA)は、コンタクトセンター領域を専門とするSIer・AIインテグレーターです",
+    "url": "https://cresta.cba-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "近年では、音声認識・音声合成から自然言語処理・生成AIまで、幅広いAI技術を用いて開発された海外の優れたソリューションを、グローバルなパートナーネットワークを通じて日本市場へ展開しています",
+    "url": "https://cresta.cba-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "この20年で培った実績を土台に、Crestaの公式パートナーとして日本のお客様への導入・運用を一貫して支援します",
+    "url": "https://cresta.cba-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社コミュニケーションビジネスアヴェニュー",
+    "url": "https://cresta.cba-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "https://cba-japan.com",
+    "url": "https://cresta.cba-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "米Crestaが日本法人を設立し、2026年10月1日に国内での事業を開始したと発表",
+    "url": "https://news.livedoor.com/article/detail/32527792/",
+    "pass": 3
+   },
+   {
+    "quote": "10月8日の記者発表会で、人の業務にAIを組み込む協働戦略を日本市場に示した",
+    "url": "https://news.livedoor.com/article/detail/32527792/",
+    "pass": 3
+   },
+   {
+    "quote": "米Cresta（クレスタ）が日本法人のCresta AI合同会社を設立し、2026年10月1日から国内での事業を開始した",
+    "url": "https://news.livedoor.com/article/detail/32527792/",
+    "pass": 3
+   },
+   {
+    "quote": "○日本を「転換点にある市場」と位置づける理由とは",
+    "url": "https://news.livedoor.com/article/detail/32527792/",
+    "pass": 3
+   },
+   {
+    "quote": "これまでにベンチャーキャピタルなどから約3億ドル相当を調達しており、直近のラウンドは日本のWiLL Innovation Labsが主導した",
+    "url": "https://news.livedoor.com/article/detail/32527792/",
+    "pass": 3
+   },
+   {
+    "quote": "2位は東京 高齢者増加率1位の県",
+    "url": "https://news.livedoor.com/article/detail/32527792/",
+    "pass": 3
+   },
+   {
+    "quote": "日本撤退目前 L.L.Beanが30%OFF",
+    "url": "https://news.livedoor.com/article/detail/32527792/",
+    "pass": 3
+   },
+   {
+    "quote": "中村アン、本名は「全然日本人」",
+    "url": "https://news.livedoor.com/article/detail/32527792/",
+    "pass": 3
+   },
+   {
+    "quote": "and was the top-level car at Japanese dealership",
+    "url": "https://en.wikipedia.org/wiki/Toyota_Cresta",
+    "pass": 3
+   },
+   {
+    "quote": "The Cresta's luxury reputation benefited as the series, and generations offered ever-increasing engine displacement. The addition of turbochargers and superchargers to growing engine displacement was offset by the fact that the Japanese government taxed and regulated",
+    "url": "https://en.wikipedia.org/wiki/Toyota_Cresta",
+    "pass": 3
+   },
+   {
+    "quote": "sales channels across Japan sold the",
+    "url": "https://en.wikipedia.org/wiki/Toyota_Cresta",
+    "pass": 3
+   },
+   {
+    "quote": "locations. As before, engines were carried over from the past generation without the 7M or supercharged 1G straight-sixes. In 1994, following mid-model refreshes, Toyota changed the front grille and taillight design. Under Japanese",
+    "url": "https://en.wikipedia.org/wiki/Toyota_Cresta",
+    "pass": 3
+   },
+   {
+    "quote": "\"General Status of Plants in Japan | Affiliates (Toyota wholly-owned subsidiaries)-Toyota Motor Kyushu, Inc\"",
+    "url": "https://en.wikipedia.org/wiki/Toyota_Cresta",
+    "pass": 3
+   },
+   {
+    "quote": ". CAR FROM JAPAN Co., Ltd",
+    "url": "https://en.wikipedia.org/wiki/Toyota_Cresta",
+    "pass": 3
+   },
+   {
+    "quote": "\"General Status of Plants in Japan | Affiliates (Toyota wholly-owned subsidiaries)-Toyota Motor East Japan, Inc\"",
+    "url": "https://en.wikipedia.org/wiki/Toyota_Cresta",
+    "pass": 3
+   },
+   {
+    "quote": "Toyota Motor East Japan",
+    "url": "https://en.wikipedia.org/wiki/Toyota_Cresta",
+    "pass": 3
+   },
+   {
+    "quote": "defunct companies merged into Toyota Motor East Japan",
+    "url": "https://en.wikipedia.org/wiki/Toyota_Cresta",
+    "pass": 3
+   },
+   {
+    "quote": "Articles containing Japanese-language text",
+    "url": "https://en.wikipedia.org/wiki/Toyota_Cresta",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Cresta Japan — クレスタは、顧客体験のためのAIオペレーティングシステムを日本の企業に提供するため、東京に「Cresta AI合同会社」を設立した。1つのプラットフォームに、AIエージェント、人間のエージェントに対するリアルタイムサポート、会話分析機能が統合されているため、ユーザーは「人間ならでは ...",
+    "url": "https://cresta.com/cresta-japan",
+    "pass": 3
+   },
+   {
+    "quote": "導入事例 | 顧客体験のためのCresta AI — 貴社にとっての成功のかたちを、ご確認ください こうした成果にご関心をお持ちでしたら、Crestaが貴社でも同様の成果をどのように生み出せるか、ぜひご一緒に検討させてください。",
+    "url": "https://cresta.com/ja/customer-stories",
+    "pass": 3
+   },
+   {
+    "quote": "トップページ - Cresta — 単なる再販にとどまらず、ローカライズやカスタム開発、導入後サポートまで包括的に支援できることが、CBAの強みです。 この20年で培った実績を土台に、Crestaの公式パートナーとして日本のお客様への導入・運用を一貫して支援します。",
+    "url": "https://cresta.cba-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "米Crestaが日本市場に本格参入。人とAIの協働で顧客対応はどう変わる... — Oct 9, 2026 · 米Crestaが日本法人を設立し、2026年10月1日に国内での事業を開始したと発表。10月8日の記者発表会で、人の業務にAIを組み込む協働戦略を日本市場 ...",
+    "url": "https://news.livedoor.com/article/detail/32527792/",
+    "pass": 3
+   },
+   {
+    "quote": "米Crestaが日本市場に本格参入。人とAIの協働で顧客対応はどう変わる... — Oct 9, 2026 · 登壇したAPAC ジェネラルマネージャーのアンドリュー・キャニントン（Andrew Cannington）氏は、日本が顧客体験と顧客サービスで世界最高水準にある ...",
+    "url": "https://news.mynavi.jp/techplus/article/20261009-5100076/",
+    "pass": 3
+   },
+   {
+    "quote": "Toyota Cresta - Wikipedia — The Toyota Cresta (Japanese: トヨタ・クレスタ, Hepburn: Toyota Kuresuta) is a mid-size car built by Toyota. It was launched in 1980 and shared the chassis with the Mark II/Cressida and Chaser and was the top-level car at Japanese dealership Toyota Vista Store.",
+    "url": "https://en.wikipedia.org/wiki/Toyota_Cresta",
+    "pass": 3
+   },
+   {
+    "quote": "Cresta Japan — クレスタは、顧客体験のためのAIオペレーティングシステムを日本の企業に提供するため、東京に「Cresta AI合同会社」を設立した。 1つのプラットフォームに、AIエージェント、人間のエージェントに対するリアルタイムサポート、会話分析機能が統合されているため、ユーザーは「人間ならではの対応」が最も重要となる会話に集中することができます。 日本での今後の展開内容は、2026年11月に発表される予定です。 C. de Serrano Galvache, 26, Cdad. Lineal, 28033 Madrid.",
+    "url": "https://cresta.com/cresta-japan",
+    "pass": 3
+   },
+   {
+    "quote": "トップページ - Cresta — Crestaは、2017年にシリコンバレーで創業されたAIプラットフォーム企業です。 Google Brain、OpenAI、スタンフォードAIラボ出身の世界トップクラスの研究者・エンジニアが、AIの力で人の働き方と顧客体験をより良くすることを使命に掲げ、Crestaを立ち上げました。",
+    "url": "https://cresta.cba-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "顧客体験（CX）を動かすAIオペレーション基盤 | Cresta — Crestaの生成AIソリューションを活用することで、営業の成果を高め、後処理業務を効率化し、オペレーターが最も重要なこと、つまりお客様とのより強い関係づくりに集中できるようになっています。",
+    "url": "https://cresta.com/ja",
+    "pass": 3
+   },
+   {
+    "quote": "CRESTA, Inc. | CRESTA株式会社 — CRESTA株式会社は、2023年に東京で設立されたテクノロジーカンパニーです。 デジタル戦略のコンサルティングと、自社プロダクトの開発を二つの柱として事業を展開。",
+    "url": "https://cresta.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Cresta Revenue 2025: $52M Est., $276M Raised - getlatka.com — Oct 7, 2026 · Cresta 2025 estimated revenue: $52M. Valuation (2024): $1.6B. Total funding: $276M across 5 rounds. 508 employees. Founded 2017. Updated Oct 7, 2026.",
+    "url": "https://getlatka.com/companies/cresta",
+    "pass": 3
+   },
+   {
+    "quote": "Cresta – Strategic Position & Company Metrics – 2026 — Employee growth reached 13% as Cresta completed its Series D funding round. The company is based in San Francisco and serves the Artificial Intelligence (AI) industry.",
+    "url": "https://compworth.com/company/cresta",
+    "pass": 3
+   },
+   {
+    "quote": "CRESTA.ORG Revenue, Funding & Valuation - prospeo.io — The CRESTA organisation was established by the re/insurance industry in 1977 as an independent body to facilitate the risk management of natural catastrophe insurance.",
+    "url": "https://prospeo.io/c/cresta-org-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Cresta - 2026 Company Profile, Team, Funding & Competitors ...Cresta ARR, revenue, valuation and headcount (2026)Cresta Creative Revenue, Funding & Valuation - prospeo.ioCresta 2026 Company Profile: Valuation, Funding & Investors ... — Aug 25, 2026 · Cresta has raised $282M in funding from investors like Greylock Partners, Sequoia Capital and Tiger Global Management, with a current valuation of $1",
+    "url": "https://tracxn.com/d/companies/cresta/__zjnOFlJnDhCAGTJryVLQ5Ii0rzodJMQK9LHhrDYCZkk",
+    "pass": 3
+   },
+   {
+    "quote": "Cresta ARR, revenue, valuation and headcount (2026) — Nov 2, 2026 · Cresta Intelligence, Inc., known as Cresta, is an enterprise AI platform based in Palo Alto, California. Founded in 2017, Cresta aims to enhance customer experience by integrating human agents and autonomous AI agents into a unified system.",
+    "url": "https://ai.lounge.ai/arr/cresta",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Making Kobe a Better Place: The Passion for Community ... The lush greenery of Rokko and the beautiful Seto Inland Sea sprawling before your eyes. Kobe is a city where an exotic streetscape and sophisticated urban functions harmonize magnificently.We at Kobe Real Estate Sale Consultation Desk (operated by Cresta Co., Ltd.) have deep roots in this belov",
+    "url": "https://note.com/kobe_baikyaku/n/n86bdcf706eed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "週末空席情報 (2026.11.26)｜Luna Cresta Luna Cresta 2026年11月26日 18:00 ＊～～～～～＊～～～～～＊～～～～～＊ こちらは11月26日 (木)18:00時点の情報です。 次回は11月 ...",
+    "url": "https://note.com/luna_cresta/n/n924377d6ad4b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Making Kobe a Better Place: The Passion for Community Contribution Pursued by Kobe Real Estate Sale Consultation Desk｜Hako",
+    "url": "https://note.com/kobe_baikyaku/n/n86bdcf706eed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Making Kobe a Better Place: The Passion for Community Contribution Pursued by Kobe Real Estate Sale Consultation Desk",
+    "url": "https://note.com/kobe_baikyaku/n/n86bdcf706eed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The lush greenery of Rokko and the beautiful Seto Inland Sea sprawling before your eyes. Kobe is a city where an exotic streetscape and sophisticated urban functions harmonize magnificently.",
+    "url": "https://note.com/kobe_baikyaku/n/n86bdcf706eed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "We at Kobe Real Estate Sale Consultation Desk (operated by Cresta Co., Ltd.) have deep roots in this beloved city of Kobe, assisting many people with real estate sales and relocations on a daily basis.",
+    "url": "https://note.com/kobe_baikyaku/n/n86bdcf706eed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Working in real estate, while addressing personal concerns such as wanting to sell a precious home at a high price or relieving anxieties about remaining mortgage balances and proceeds, we also confront major local challenges.",
+    "url": "https://note.com/kobe_baikyaku/n/n86bdcf706eed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Those are the issues of vacant properties and the decline of local communities.",
+    "url": "https://note.com/kobe_baikyaku/n/n86bdcf706eed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In this article, we would like to share our corporate passion and vision regarding how we strive to contribute to our beloved city of Kobe through real estate transactions, rather than just acting as a simple real estate brokerage.",
+    "url": "https://note.com/kobe_baikyaku/n/n86bdcf706eed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Vacant Property Problem and Preservation of the Townscape Confronting Kobe",
+    "url": "https://note.com/kobe_baikyaku/n/n86bdcf706eed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "週末空席情報(2026.11.26)｜Luna Cresta",
+    "url": "https://note.com/luna_cresta/n/n924377d6ad4b",
+    "pass": 3
+   },
+   {
+    "quote": "こちらは11月26日(木)18:00時点の情報です。",
+    "url": "https://note.com/luna_cresta/n/n924377d6ad4b",
+    "pass": 3
+   },
+   {
+    "quote": "次回は11月30日(月)9:00に投稿予定です。",
+    "url": "https://note.com/luna_cresta/n/n924377d6ad4b",
+    "pass": 3
+   },
+   {
+    "quote": "10:00-12:00、13:00-15:30(kinoue)",
+    "url": "https://note.com/luna_cresta/n/n924377d6ad4b",
+    "pass": 3
+   },
+   {
+    "quote": "11:00-13:00、14:10-17:00(Hirose)",
+    "url": "https://note.com/luna_cresta/n/n924377d6ad4b",
+    "pass": 3
+   },
+   {
+    "quote": "☆11月27日(金) 11:10-15:30",
+    "url": "https://note.com/luna_cresta/n/n924377d6ad4b",
+    "pass": 3
+   },
+   {
+    "quote": "☆11月29日(日) 16:00-18:00",
+    "url": "https://note.com/luna_cresta/n/n924377d6ad4b",
+    "pass": 3
+   },
+   {
+    "quote": "11:20-13:00(nakagawa)",
+    "url": "https://note.com/luna_cresta/n/n924377d6ad4b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Cresta (@cresta) / X We're proud to share that Cresta and @MarriottIntl are expanding our relationship to elevate the guest experience with Cresta AI Agent! Marriott is investing in Cresta solutions that make it easier for guests to get answers when and how they need them.",
+    "url": "https://x.com/cresta",
+    "pass": 3
+   },
+   {
+    "quote": "Cresta Centre (@crestacentre) / X One of the largest SA shopping centres based in Johannesburg, Cresta boasts an attractive variety of fashion, entertainment, food, decor, tech and services.",
+    "url": "https://x.com/crestacentre",
+    "pass": 3
+   },
+   {
+    "quote": "Cresta on X / X Cresta (@Crestamorph) on X New look at ‘Godzilla Minus Zero’ from SCREEN+plus",
+    "url": "https://x.com/Crestamorph/status/2115812417879904517",
+    "pass": 3
+   },
+   {
+    "quote": "Cresta on X: \" What happens when customer intelligence doesn ... Join @regentcruises and Cresta at Skift Global Forum in NYC for a breakfast breakout exploring how customer intelligence and frontline performance can create a continuous flywheel th…",
+    "url": "https://x.com/cresta/status/2102067585944625508",
+    "pass": 3
+   },
+   {
+    "quote": "CRESTAクレスタ【公式】 (@CRESTA_live) / Posts / X Mar 31, 2023 · CRESTAクレスタ【公式】 (@CRESTA_live) - Posts - ライバー事務所公式アカウントです 開設に伴いライバーを募集中です！ 活動者様のサポートをさせていただいております！ お気軽にDM下さい ️ | X (formerly Twitter)",
+    "url": "https://x.com/CRESTA_live",
+    "pass": 3
+   },
+   {
+    "quote": "Cresta on X / X - x.com Oct 30, 2026 · Cresta (@Crestamorph) on X New look at ‘Godzilla Minus Zero’ from SCREEN+plus",
+    "url": "https://x.com/Crestamorph/status/2115812417879904517",
+    "pass": 3
+   },
+   {
+    "quote": "Cresta on X / X - x.com Aug 9, 2026 · Cresta (@Crestamorph) on X WAIT THIS IS SO FUCKING PEAK OMG FGDKHGK I cant believe i'm seeing my voice come out of peach finally this looks so amazing ️",
+    "url": "https://x.com/Crestamorph/status/2086263578978361344",
+    "pass": 3
+   },
+   {
+    "quote": "CRESTA (@Tss_makipen) / X ほしふるコーデどっちの色も可愛いな〜 #アドパラ 3 151 CRESTA @Tss_makipen Oct 19 トモダチコード: yi3chif3ee #プリパラハロウィン",
+    "url": "https://x.com/Tss_makipen",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Cresta - LinkedIn Cresta is the AI operating system for customer experience, where human and AI agents work together to power your entire customer lifecycle. With Cresta, every interaction makes the next one...",
+    "url": "https://www.linkedin.com/company/cresta-inc/",
+    "pass": 3
+   },
+   {
+    "quote": "Cresta - LinkedIn About us Cresta connects top Latin American AEC professionals—especially from Colombia—with full-time, remote roles at leading firms in New York City.",
+    "url": "https://www.linkedin.com/company/crestastaffing",
+    "pass": 3
+   },
+   {
+    "quote": "Cresta - LinkedIn At Cresta, we offer hands-on support every step of the way: from resume and portfolio feedback to direct access to companies that truly value remote collaboration. What sets us apart? We speak...",
+    "url": "https://co.linkedin.com/company/crestastaffing",
+    "pass": 3
+   },
+   {
+    "quote": "CRESTA (Centro Regional de Estudios Superiores de Tres ... CRESTA (Centro Regional de Estudios Superiores de Tres Arroyos | 110 seguidores en LinkedIn. Educación que TRANSFORMA | Somos una institución educativa pública que ofrece formación de nivel...",
+    "url": "https://ar.linkedin.com/company/crestatresarroyos",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Cresta Lodge Gaborone - FacebookCresta Lodge Harare - Harare, Zimbabwe | Harare - FacebookCresta Mowana | Kasane - FacebookCresta Hotels - FacebookCresta Shopping Centre | Randburg - FacebookCresta Churchill Hotel | Bulawayo - FacebookCresta President | Gaborone - Facebook Oct 19, 2026 · At Cresta Lodge Gaborone, our gardens and outdoor spaces provide the perfect backdrop for unforgettable graduat",
+    "url": "https://www.facebook.com/CrestaLodgeGaborone/",
+    "pass": 3
+   },
+   {
+    "quote": "Cresta Lodge Harare - Harare, Zimbabwe | Harare - FacebookCresta Mowana | Kasane - FacebookCresta Hotels - FacebookCresta Shopping Centre | Randburg - FacebookCresta Churchill Hotel | Bulawayo - FacebookCresta President | Gaborone - Facebook 6 days ago · #TBT to a distinguished gathering at Sango Conference Centre, Cresta Lodge Harare. Diplomats, government representatives, and esteemed guests cam",
+    "url": "https://www.facebook.com/crestalodge/",
+    "pass": 3
+   },
+   {
+    "quote": "Cresta Mowana | Kasane - FacebookCresta Hotels - FacebookCresta Shopping Centre | Randburg - FacebookCresta Churchill Hotel | Bulawayo - FacebookCresta President | Gaborone - Facebook Located along the Chobe River in Kasane, Cresta Mowana offers a distinctive hospitality experience, combining comfort, relaxation and access to one of Botswana’s renowned wildlife destinations. Oct 13, 2026 · Book yo",
+    "url": "https://www.facebook.com/CrestaMowanaResort/",
+    "pass": 3
+   },
+   {
+    "quote": "Cresta Hotels - FacebookCresta Shopping Centre | Randburg - FacebookCresta Churchill Hotel | Bulawayo - FacebookCresta President | Gaborone - Facebook Oct 13, 2026 · Book your stay at Cresta President and place yourself right at the historic heartbeat of Gaborone 🌆 From modern conference facilities to comfortable suites, Cresta Hotels provide seamless connectivity all over Botswana. Nov 10, 2026 ·",
+    "url": "https://www.facebook.com/crestahotels/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://cresta.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cresta.com/partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cresta.com/blog/optimum-partners-with-cresta-to-drive-ai-powered-sales-conversions-and-revenue-growth",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cresta.com/synthetic-customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cresta.com/customers/united-airlines",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cresta.com/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cresta.com/customers/brinks-home",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cresta.com/customers/cox",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cresta.com/customers/aqua-finance",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cresta.com/press",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cresta.com/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cresta.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cresta.com/customers/aptive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cresta.com/customers/propel-holdings",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cresta.com/customers/alaska-airlines",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cresta.com/customers/oportun",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cresta.com/llm-info",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cresta.com/customers/fortune-500-insurance-company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cresta.com/press/cresta-announces-partnership-with-new-york-mets-to-optimize-ticket-services-with-conversational-ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cresta.com/press/cresta-telus-digital-partnership",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/67fe49bf21b9f9d5b910d3c9/6ac7de3e3f06ac507099c023_nav-customers-united-airlines.avif",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://cresta.cba-japan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.livedoor.com/article/detail/32527792/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Toyota_Cresta",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cresta.cba-japan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.salesforce.com/partners/become-a-partner/?bc=OTH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/cresta",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/cresta",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/cresta-org-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/cresta/__zjnOFlJnDhCAGTJryVLQ5Ii0rzodJMQK9LHhrDYCZkk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/kobe_baikyaku/n/n86bdcf706eed?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/luna_cresta/n/n924377d6ad4b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/cresta",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/crestacentre",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Crestamorph/status/2115812417879904517",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/cresta/status/2102067585944625508",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/cresta-inc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/crestastaffing",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://co.linkedin.com/company/crestastaffing",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ar.linkedin.com/company/crestatresarroyos",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CrestaLodgeGaborone/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/crestalodge/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CrestaMowanaResort/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/crestahotels/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CRESTA_live",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Crestamorph/status/2115812417879904517",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Crestamorph/status/2086263578978361344",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Tss_makipen",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Cresta 日本 導入",
+   "results": [
+    "https://cresta.com/cresta-japan",
+    "https://cresta.com/ja/customer-stories",
+    "https://cresta.cba-japan.com/",
+    "https://news.livedoor.com/article/detail/32527792/",
+    "https://news.mynavi.jp/techplus/article/20261009-5100076/",
+    "https://prtimes.jp/main/html/rd/p/000000002.000191836.html",
+    "https://prtimes.jp/main/html/rd/p/000000001.000191836.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cresta 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.kelcrestia.co.jp/",
+    "https://ogawamine.co.jp/crista/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cresta Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Toyota_Cresta",
+    "https://cresta.com/cresta-japan",
+    "https://cresta.cba-japan.com/",
+    "https://cresta.com/ja",
+    "https://cresta.co.jp/",
+    "https://www.morningstar.com/news/pr-newswire/20261111sf94652/cresta-launches-in-japan-as-momentum-in-asia-accelerates",
+    "https://prtimes.jp/main/html/rd/p/000000002.000191836.html",
+    "https://ja.wikipedia.org/wiki/CREATE_JAPAN_AGENCY"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Cresta manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Cresta white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.arista.com/en/partner/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cresta founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/cresta",
+    "https://compworth.com/company/cresta",
+    "https://prospeo.io/c/cresta-org-revenue",
+    "https://tracxn.com/d/companies/cresta/__zjnOFlJnDhCAGTJryVLQ5Ii0rzodJMQK9LHhrDYCZkk",
+    "https://ai.lounge.ai/arr/cresta",
+    "https://prospeo.io/c/cresta-creative-revenue",
+    "https://pitchbook.com/profiles/company/226300-60"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Cresta",
+   "results": [
+    "https://note.com/kobe_baikyaku/n/n86bdcf706eed?hl=en",
+    "https://note.com/luna_cresta/n/n924377d6ad4b",
+    "https://note.com/fuerunobiru/n/n2aa16e4bfe21?hl=en",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/kaidoki_hiyama/n/n38563a8d4c62?hl=en",
+    "https://note.com/kobe_baikyaku/n/n86bdcf706eed",
+    "https://note.com/take1029tomar/n/necbf91c49751"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Cresta",
+   "results": [
+    "https://x.com/cresta",
+    "https://x.com/crestacentre",
+    "https://x.com/Crestamorph/status/2115812417879904517",
+    "https://x.com/cresta/status/2102067585944625508",
+    "https://x.com/Crestamorph/status/2114149478974496850",
+    "https://x.com/Crestamorph",
+    "https://x.com/Crest"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Cresta",
+   "results": [
+    "https://www.linkedin.com/company/cresta-inc/",
+    "https://www.linkedin.com/company/crestastaffing",
+    "https://co.linkedin.com/company/crestastaffing",
+    "https://ar.linkedin.com/company/crestatresarroyos",
+    "https://br.linkedin.com/jobs/view/mechanical-engineer-at-cresta-4493449960",
+    "https://www.linkedin.com/products/cresta-inc-cresta/",
+    "https://www.linkedin.com/company/cresta-inc/jobs/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Cresta",
+   "results": [
+    "https://www.facebook.com/CrestaLodgeGaborone/",
+    "https://www.facebook.com/crestalodge/",
+    "https://www.facebook.com/CrestaMowanaResort/",
+    "https://www.facebook.com/crestahotels/",
+    "https://www.facebook.com/crestashoppingcentre/",
+    "https://www.facebook.com/crestachurchillhotel/",
+    "https://www.facebook.com/CrestaPresidentHotel/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cresta note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://dot.asahi.com/articles/-/292205",
+    "https://plus-note.jp/message.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cresta X 投稿",
+   "results": [
+    "https://x.com/CRESTA_live",
+    "https://x.com/Crestamorph/status/2115812417879904517",
+    "https://x.com/Crestamorph/status/2086263578978361344",
+    "https://x.com/Tss_makipen",
+    "https://x.com/Crestamorph/status/2111486832055877797",
+    "https://x.com/reptile_CRESTA/status/2069772355979841898",
+    "https://www.facebook.com/crestaxmusic/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部34頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部34頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部34頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部34頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部34頁・検索12回）"
+ }
+}

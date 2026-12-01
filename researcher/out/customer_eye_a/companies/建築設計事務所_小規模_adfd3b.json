@@ -1,0 +1,2807 @@
+{
+ "name": "建築設計事務所（小規模）",
+ "en": "small architecture studio",
+ "aliases": [
+  "建築模型",
+  "設計事務所"
+ ],
+ "context": "A条件。模型用3DプリンターとCADソフト",
+ "kind": "market",
+ "researched_at": "2026-12-01T05:19:57.987912+00:00",
+ "evidence": {
+  "項目1_分母": [
+   {
+    "quote": "都道府県・大都市別企業数、常用雇用者数、従業者総数(22KB)",
+    "url": "https://www.chusho.meti.go.jp/koukai/chousa/chu_kigyocnt/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "市区町村別企業数(100KB)",
+    "url": "https://www.chusho.meti.go.jp/koukai/chousa/chu_kigyocnt/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "産業別規模別企業数(21KB)",
+    "url": "https://www.chusho.meti.go.jp/koukai/chousa/chu_kigyocnt/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "経済センサス‐活動調査は、全産業分野の経済活動を同一時点で把握するため、日本国内に所在する全ての事業所・企業を対象として、５年ごとに実施されます",
+    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200553",
+    "pass": 3
+   },
+   {
+    "quote": "令和３年経済センサス‐活動調査",
+    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200553",
+    "pass": 3
+   },
+   {
+    "quote": "平成28年経済センサス‐活動調査",
+    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200553",
+    "pass": 3
+   },
+   {
+    "quote": "平成24年経済センサス‐活動調査",
+    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200553",
+    "pass": 3
+   },
+   {
+    "quote": "1事業所当たり従業者数",
+    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200553",
+    "pass": 3
+   },
+   {
+    "quote": "29％が個人事業主である",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "が 30％、構造系 33％、設備系 12％がそれぞれ個人事業主",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・ 設計事務所の企業規模は、個人事業主もしくは資本金 500 万円以下が多く、零細な規模である",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "【東京】建築設計事務所 (個人事業主) ｜ Archicad 新規 1本購入",
+    "url": "https://www.graphisoft.com/ja-jp/campaigns/it-subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "※建設業の場合、資本金3億円以下または従業員300人以下の法人および個人事業主となります",
+    "url": "https://archi.fukuicompu.co.jp/feature/hojokin.html",
+    "pass": 3
+   },
+   {
+    "quote": "ただ、社員になるとかは、もうなかったので、あくまで独立した個人事業主ということで",
+    "url": "https://note.com/fado/n/n699b1053ce8a",
+    "pass": 3
+   },
+   {
+    "quote": "当時の会員数は100社を少し切るくらい、福岡に集まったのは確か80社くらいだったと思います",
+    "url": "https://note.com/fado/n/n699b1053ce8a",
+    "pass": 3
+   }
+  ],
+  "項目2_払う困りごと": [
+   {
+    "quote": "児童生徒の問題行動・不登校等生徒指導上の諸課題に関する調査",
+    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200553",
+    "pass": 3
+   },
+   {
+    "quote": "【Graphisoft・アーカイブ】BIM図面審査制度開始後の設計事務所のDX・日事連BIM普及・活用に対する取り組み（全国ロードショーオンライン）",
+    "url": "https://www.njr.or.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "（支援事業部会）、②住まいに関する課題解決型調査研究と成果還元（調査研究部会）、③建築主・購入者の建築への理解",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "導入など、最新の技術的課題に助言する",
+    "url": "https://digital-construction.jp/column/2465",
+    "pass": 3
+   },
+   {
+    "quote": "近年はサステナブル建築・ZEB・木造／木質化、BIM/DXによる設計効率化が業界全体の潮流であり、とくに2024年4月からの残業時間規制もあり、生産性向上や",
+    "url": "https://digital-construction.jp/column/2465",
+    "pass": 3
+   },
+   {
+    "quote": "多くの設計事務所が人手不足の解消を重要課題と考え、採用強化に取り組んでいます",
+    "url": "https://www.arc-navi.shikaku.co.jp/column/details.php?column_id=4344",
+    "pass": 3
+   },
+   {
+    "quote": "但し、新卒大量採用は一部大手事務所のみで、応募数や教育面の課題があります",
+    "url": "https://www.arc-navi.shikaku.co.jp/column/details.php?column_id=4344",
+    "pass": 3
+   },
+   {
+    "quote": "これまで、ブロックとしての範囲が広く遠距離の単位会も存在することから、交通網や地理的な問題もあり都県同士の方向性を一致させることが難しいという課題も抱えていた「関東甲信越ブロック」でも、2024年の関東甲信越ブロック協議会で青年組織が正式に承認されるに至ったのです",
+    "url": "https://www.honzawa-net.co.jp/house/honzawa/news/blog-10591.html",
+    "pass": 3
+   },
+   {
+    "quote": "新しい組織づくりには時間がかかりますし、課題も次々に生まれてきます",
+    "url": "https://www.honzawa-net.co.jp/house/honzawa/news/blog-10591.html",
+    "pass": 3
+   },
+   {
+    "quote": "豊富な実績と確かな実力を誇る創建設計事務所ですが、後継者不在が経営上の課題となっていました",
+    "url": "https://www.ondeck.jp/library/interview/15258",
+    "pass": 3
+   },
+   {
+    "quote": "建築設計事務所の人手不足を解消｜BIMと外注化による業務効率化戦略 | アッシュBlog",
+    "url": "https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5",
+    "pass": 3
+   },
+   {
+    "quote": "ボタンを押すと、人手不足で社内の仕事があふれる様子と、外注とBIMを組み合わせて回していく流れが、積み木の動きで見られます",
+    "url": "https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5",
+    "pass": 3
+   },
+   {
+    "quote": "なぜ建築設計事務所は人手不足から抜け出せないのか？",
+    "url": "https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5",
+    "pass": 3
+   },
+   {
+    "quote": "「人手不足で案件を断らざるを得ない」「若手が育たず、ベテランの負担ばかりが増える」「法改正で業務量が爆発的に増えた」",
+    "url": "https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5",
+    "pass": 3
+   },
+   {
+    "quote": "多くの意匠設計事務所が、このような深刻な課題に直面しています",
+    "url": "https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5",
+    "pass": 3
+   },
+   {
+    "quote": "記事の最初の「さわれる図」で「人が減る」「業務が増える」「外注する」「BIMでつなぐ」を押すと、人手不足で社内の仕事があふれる様子と、外注とBIMを組み合わせて回していく流れを見られます",
+    "url": "https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5",
+    "pass": 3
+   },
+   {
+    "quote": "建築設計事務所が直面する人手不足は、感覚的なものではなく、統計データにも明確に表れている構造的な問題です",
+    "url": "https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5",
+    "pass": 3
+   },
+   {
+    "quote": "この深刻な人手不足に追い打ちをかけているのが、2025年4月1日に施行された建築基準法・建築物省エネ法の改正です",
+    "url": "https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5",
+    "pass": 3
+   },
+   {
+    "quote": "人手不足が引き起こす経営リスク：機会損失と品質低下",
+    "url": "https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5",
+    "pass": 3
+   },
+   {
+    "quote": "人手不足と業務負荷の増大は、設計事務所の経営に直接的なリスクをもたらします",
+    "url": "https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5",
+    "pass": 3
+   },
+   {
+    "quote": "実際に、人手不足が原因で倒産する建設関連企業は、2023年に前年比2.7倍に急増しており、これは決して他人事ではないのです",
+    "url": "https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5",
+    "pass": 3
+   },
+   {
+    "quote": "人手不足が常態化する中、すべての業務を自社内で完結させようとするのは現実的ではありません",
+    "url": "https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5",
+    "pass": 3
+   },
+   {
+    "quote": "1現状の業務プロセスを可視化し、課題を洗い出す",
+    "url": "https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5",
+    "pass": 3
+   },
+   {
+    "quote": "「図面修正に30%の時間を費やしている」など、具体的な課題を洗い出し、BIMや外注化を導入すべきポイントを明確にします",
+    "url": "https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5",
+    "pass": 3
+   },
+   {
+    "quote": "「スモールスタート」で試験的に導入し、自社に合ったツールや協力会社、新しいワークフローの課題を見つけ出します",
+    "url": "https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5",
+    "pass": 3
+   },
+   {
+    "quote": "本記事では、建築設計事務所を取り巻く構造的な課題を多角的に分析し、「理想論」ではなく「現実に役立つ視点」から、持続可能な経営のための戦略を提示します",
+    "url": "https://note.com/yokokuniyoko/n/n2dc413276e7a",
+    "pass": 3
+   },
+   {
+    "quote": "・デジタル発信でファンを育て、集客の基盤を整える",
+    "url": "https://note.com/yokokuniyoko/n/n2dc413276e7a",
+    "pass": 3
+   },
+   {
+    "quote": "その一つが地域のリスクを分散する東京進出ですが、近年はいよいよ人手不足が顕著になってきました",
+    "url": "https://www.nihon-ma.co.jp/page/interview/koyo_disc/",
+    "pass": 3
+   },
+   {
+    "quote": "人手不足時代の設計事務所は「多面的な人材採用」を目指すべき | 正栄CADスクール – 森川社長ブログ",
+    "url": "https://shoei-sekkei.co.jp/blog/?p=1721",
+    "pass": 3
+   },
+   {
+    "quote": "設計業界の人手不足は、いよいよ「何となく足りない」というレベルではなくなってきました",
+    "url": "https://shoei-sekkei.co.jp/blog/?p=1721",
+    "pass": 3
+   },
+   {
+    "quote": "今回の調査で特に印象的なのは、設備設計の人材不足がほぼ共通課題になっている点です",
+    "url": "https://shoei-sekkei.co.jp/blog/?p=1721",
+    "pass": 3
+   },
+   {
+    "quote": "自社で継続的に機械を運用する計画や専門知見が確立されていない段階では、高額な専用機を急いで購入するよりも、まずは専門的な受託試作・造形サービスを活用してノウハウと材料適性を検証することが、最も確実でスピーディーな課題解決につながります",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "手作業では追いつかないスピード感が、新しい標準として定着しつつあります",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "手作業であれば「2〜3人で毎日」必要だった作業量を、Bambu Lab A1 Combo 1台で代替したことになります",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "これは建築業界が3Dプリンターで建築模型を作る際にも共通する課題で、CADデータをそのままスライサーに投げるのではなく、出力に適したメッシュへの整形作業が品質を決めることが分かります",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "第二に、建築業界の人手不足・技能承継問題への対応策として位置づけること",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "模型職人の高齢化や手作業スタッフの確保難は構造的課題なので、社会的意義として語れます",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "ただし「個人で1ヶ月の課題に使う」のと「建築業界が業務インフラとして毎日稼働させる」のは、まったく別の話になります",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "【ニュース 2023/4/25】3Dプリンターで人手不足解消、時間短縮、材料費削減を実現",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターは建築業界でも進んでいる？課題や活用方法を紹介 - 3Dプリント出力・機器販売・レンタル | 株式会社Bfull",
+    "url": "https://3dprinter.be-full.jp/column/solution-architecture/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターは建築業界でも進んでいる？課題や活用方法を紹介",
+    "url": "https://3dprinter.be-full.jp/column/solution-architecture/",
+    "pass": 3
+   },
+   {
+    "quote": "本記事では、建築業界の課題を紹介するとともに3Dプリンターの活用事例を紹介",
+    "url": "https://3dprinter.be-full.jp/column/solution-architecture/",
+    "pass": 3
+   },
+   {
+    "quote": "ここでは、建築業界が抱えている課題を3つ紹介します",
+    "url": "https://3dprinter.be-full.jp/column/solution-architecture/",
+    "pass": 3
+   },
+   {
+    "quote": "また、コストの上昇も建築業界を悩ませている課題の一つです",
+    "url": "https://3dprinter.be-full.jp/column/solution-architecture/",
+    "pass": 3
+   },
+   {
+    "quote": "建築業界の人手不足が労務コストの上昇の原因と考えられています",
+    "url": "https://3dprinter.be-full.jp/column/solution-architecture/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの技術を活用すれば、建設業界が抱えている人手不足や工期の長期化、コストの上昇を解決できるかもしれません",
+    "url": "https://3dprinter.be-full.jp/column/solution-architecture/",
+    "pass": 3
+   },
+   {
+    "quote": "建築業界が抱える課題解決のために3Dプリンターの導入を検討されている方は、Zrapid iSLAシリーズの販売を行うBfull社にぜひご相談ください",
+    "url": "https://3dprinter.be-full.jp/column/solution-architecture/",
+    "pass": 3
+   },
+   {
+    "quote": "建設業界における3Dプリンターの可能性｜建設DX研究所",
+    "url": "https://note.com/kensetsu_dx/n/nc426a04af3eb",
+    "pass": 3
+   },
+   {
+    "quote": "この記事ではAECOM（エイコム）という米国のエンジニア会社大手による中国の建設3Dプリンター会社WinSunとの戦略的協業を中心に、種々の取り組みに着目し、そこに関わる経営的課題を抽出しましたが、本記事では俯瞰的に3Dプリンティングの技術のメリットや最新事例と課題に着目していきたいと思います",
+    "url": "https://note.com/kensetsu_dx/n/nc426a04af3eb",
+    "pass": 3
+   },
+   {
+    "quote": "特に日本の建設業は人手不足に悩まされており、高齢化が進む人口構造の中、今後も解消の糸口が見つかっていないのが実情です",
+    "url": "https://note.com/kensetsu_dx/n/nc426a04af3eb",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、現時点においては、3Dプリンターの技術自体が開発途上にあるため未だコスト面の課題は多く、その詳細は後述しています",
+    "url": "https://note.com/kensetsu_dx/n/nc426a04af3eb",
+    "pass": 3
+   },
+   {
+    "quote": "上記ではメリットを列記しましたが、3Dプリンターが施工手段の主流となるためにはまだまだ乗り越えなくてはいけない課題もたくさんあります",
+    "url": "https://note.com/kensetsu_dx/n/nc426a04af3eb",
+    "pass": 3
+   },
+   {
+    "quote": "課題1: 高いコスト",
+    "url": "https://note.com/kensetsu_dx/n/nc426a04af3eb",
+    "pass": 3
+   },
+   {
+    "quote": "課題2: 技術者の不足",
+    "url": "https://note.com/kensetsu_dx/n/nc426a04af3eb",
+    "pass": 3
+   },
+   {
+    "quote": "①データ作成のためのソフトウェアの操作性（UX、UI）の向上、②専門家の育成、この2つを同時に解決していかなければ、技術者不足の課題をすぐに乗り越えることは困難です",
+    "url": "https://note.com/kensetsu_dx/n/nc426a04af3eb",
+    "pass": 3
+   },
+   {
+    "quote": "課題3: 建築としての質の担保",
+    "url": "https://note.com/kensetsu_dx/n/nc426a04af3eb",
+    "pass": 3
+   },
+   {
+    "quote": "課題4: 法規制",
+    "url": "https://note.com/kensetsu_dx/n/nc426a04af3eb",
+    "pass": 3
+   },
+   {
+    "quote": "AIを活用した業務効率化・DX推進に向けたITツール導入費用を強力にサポートします",
+    "url": "https://www.graphisoft.com/ja-jp/campaigns/it-subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "、業務効率化やDX等に向けたITツール（ソフトウェア、サービス等）の導入を支援する補助金です",
+    "url": "https://www.graphisoft.com/ja-jp/campaigns/it-subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "定型処理作業の自動化や社内の情報共有の円滑化など、自社の課題やニーズに合ったITツール（ソフトウェア、サービス等）の導入費用の一部を補助し、労働生産性の向上を後押しします",
+    "url": "https://www.cpu-net.co.jp/form/itsubsidy.html",
+    "pass": 3
+   }
+  ],
+  "項目6_聞いてくること": [
+   {
+    "quote": "各機関のホームページには該当する政府統計の「調査概要」「調査結果」「利用上の注意」「公表予定」「お問い合わせ先」等の情報が掲載されております",
+    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200553",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、SK本舗が日々お問い合わせをお受けしている建築業界の皆様に向けて、Bambu Lab・ELEGOO・EMAKE3Dを軸とした3Dプリンター導入の現実を、実例と数字でお伝えします",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "SK本舗には毎月、数十件の建築関連の法人お問い合わせが寄せられます",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "テクニカルサポートに関する記事とお問い合わせはこちらから",
+    "url": "https://www.graphisoft.com/ja-jp/campaigns/it-subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金のご相談やお問い合わせは、こちらのフォームにて承っております",
+    "url": "https://www.cpu-net.co.jp/form/itsubsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "※詳しくは本ページ下部の「デジタル化・AI導入補助金/IT導入補助金に関するお問い合わせ」よりお問合せください",
+    "url": "https://archi.fukuicompu.co.jp/feature/hojokin.html",
+    "pass": 3
+   }
+  ],
+  "項目9_決め方": [
+   {
+    "quote": "リース物件別年間契約高 産業用機械器具 産業機械",
+    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200553",
+    "pass": 3
+   },
+   {
+    "quote": "リース物件別年間契約高 産業用機械器具 工作機械",
+    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200553",
+    "pass": 3
+   },
+   {
+    "quote": "リース物件別年間契約高 産業用機械器具 土木・建設機械",
+    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200553",
+    "pass": 3
+   },
+   {
+    "quote": "リース物件別年間契約高 産業用機械器具 医療用機器",
+    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200553",
+    "pass": 3
+   },
+   {
+    "quote": "リース物件別年間契約高 産業用機械器具 商業用機械・設備",
+    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200553",
+    "pass": 3
+   },
+   {
+    "quote": "リース物件別年間契約高 産業用機械器具 通信機器",
+    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200553",
+    "pass": 3
+   },
+   {
+    "quote": "リース物件別年間契約高 産業用機械器具 サービス業用機械・設備",
+    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200553",
+    "pass": 3
+   },
+   {
+    "quote": "リース物件別年間契約高 産業用機械器具 その他の産業用機械・設備",
+    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200553",
+    "pass": 3
+   },
+   {
+    "quote": "リース物件別年間契約高 事務用機械器具 電子計算機・同関連機器",
+    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200553",
+    "pass": 3
+   },
+   {
+    "quote": "リース物件別年間契約高 事務用機械器具 事務用機器",
+    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200553",
+    "pass": 3
+   },
+   {
+    "quote": "リース物件別年間契約高 スポーツ・娯楽用品",
+    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200553",
+    "pass": 3
+   },
+   {
+    "quote": "リース物件別年間契約高 その他の物品 映画・演劇用品",
+    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200553",
+    "pass": 3
+   },
+   {
+    "quote": "リース物件別年間契約高 その他の物品 音楽・映像記録物",
+    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200553",
+    "pass": 3
+   },
+   {
+    "quote": "リース物件別年間契約高 その他の物品 貸衣しょう",
+    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200553",
+    "pass": 3
+   },
+   {
+    "quote": "リース物件別年間契約高 その他の物品 その他",
+    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200553",
+    "pass": 3
+   },
+   {
+    "quote": "29％が個人事業主である",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "が 30％、構造系 33％、設備系 12％がそれぞれ個人事業主",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・ 設計事務所の企業規模は、個人事業主もしくは資本金 500 万円以下が多く、零細な規模である",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "鎌田元信（ボヴィス・レンドリース・ジャパン）",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ものづくり補助金、小規模事業者持続化補助金、IT導入補助金（デジタル化・AI導入補助金）といった、3Dプリンター導入で活用できる補助金制度について、申請書類の記載例、見積書・カタログのご提供、専門家ご紹介まで、幅広くサポートします",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "制度2：小規模事業者持続化補助金",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "SK本舗では、ものづくり補助金（現・新事業進出・ものづくり商業サービス補助金）や小規模事業者持続化補助金の活用を視野に入れた機種選定・お見積もり書類のご提供・申請計画書に記載できる導入効果試算資料のご提供まで、建築業界の皆様向けの一貫したサポートを行っています",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "第二に、proteger延長保証や補助金（小規模事業者持続化補助金 補助率2/3、新事業進出・ものづくり商業サービス補助金 補助率1/2〜2/3）と組み合わせれば、実質負担が大きく圧縮できる場合があります",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "本気で内製化を進めるなら、購入から60日以内のproteger延長保証加入と、補助金（新事業進出・ものづくり商業サービス補助金または小規模事業者持続化補助金）の活用もあわせて検討してください",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "ものづくり補助金・小規模事業者持続化補助金の活用サポート",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "こうした業務効率化を支えるITツールの導入にはコストがかかりますが、「IT導入補助金」（2026年度の名称は「デジタル化・AI導入補助金2026」）を活用すれば初期費用の一部を抑えることが可能です",
+    "url": "https://hojokin-office.essencimo.co.jp/column/%E3%80%902025%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%A7%E5%B0%8E%E5%85%A5%E3%81%A7%E3%81%8D%E3%82%8B%EF%BC%81%E5%BB%BA%E7%AF%89%E3%83%BB%E8%A8%AD%E8%A8%88%E5%90%91/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金は、中小企業や小規模事業者が業務効率化や生産性向上のためにITツールを導入する際に活用できる補助金です",
+    "url": "https://hojokin-office.essencimo.co.jp/column/%E3%80%902025%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%A7%E5%B0%8E%E5%85%A5%E3%81%A7%E3%81%8D%E3%82%8B%EF%BC%81%E5%BB%BA%E7%AF%89%E3%83%BB%E8%A8%AD%E8%A8%88%E5%90%91/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年度は「デジタル化・AI導入補助金2026」（旧：IT導入補助金）という名称で実施されています",
+    "url": "https://hojokin-office.essencimo.co.jp/column/%E3%80%902025%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%A7%E5%B0%8E%E5%85%A5%E3%81%A7%E3%81%8D%E3%82%8B%EF%BC%81%E5%BB%BA%E7%AF%89%E3%83%BB%E8%A8%AD%E8%A8%88%E5%90%91/",
+    "pass": 3
+   },
+   {
+    "quote": "対象者：中小企業・小規模事業者（製造業、建設業、情報通信業、サービス業など）、個人事業主も対象",
+    "url": "https://hojokin-office.essencimo.co.jp/column/%E3%80%902025%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%A7%E5%B0%8E%E5%85%A5%E3%81%A7%E3%81%8D%E3%82%8B%EF%BC%81%E5%BB%BA%E7%AF%89%E3%83%BB%E8%A8%AD%E8%A8%88%E5%90%91/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金には「通常枠」「インボイス枠」など複数の申請枠がありますが、ITツールの導入を目的とする場合は「通常枠」で申請します",
+    "url": "https://hojokin-office.essencimo.co.jp/column/%E3%80%902025%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%A7%E5%B0%8E%E5%85%A5%E3%81%A7%E3%81%8D%E3%82%8B%EF%BC%81%E5%BB%BA%E7%AF%89%E3%83%BB%E8%A8%AD%E8%A8%88%E5%90%91/",
+    "pass": 3
+   },
+   {
+    "quote": "建築・設計向けのITツール導入を検討している方は、IT導入補助金（デジタル化・AI導入補助金2026）を活用することでコストを大幅に抑えることが可能です",
+    "url": "https://hojokin-office.essencimo.co.jp/column/%E3%80%902025%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%A7%E5%B0%8E%E5%85%A5%E3%81%A7%E3%81%8D%E3%82%8B%EF%BC%81%E5%BB%BA%E7%AF%89%E3%83%BB%E8%A8%AD%E8%A8%88%E5%90%91/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧：IT導入補助金）は不正を絶対に許しません",
+    "url": "https://it-shien.smrj.go.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "1月28日更新 デジタル化・AI導入補助金（旧：IT導入補助金）は補助金の自主的な返還を受け付けています",
+    "url": "https://it-shien.smrj.go.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "4月1日更新 【IT導入補助金2024】効果報告（1年目）の受付開始のお知らせ",
+    "url": "https://it-shien.smrj.go.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "4月1日更新 【IT導入補助金2023】効果報告（2年目）の受付開始のお知らせ",
+    "url": "https://it-shien.smrj.go.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "3月26日更新 【IT導入補助金2024】効果報告（1年目）の受付について",
+    "url": "https://it-shien.smrj.go.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "3月26日更新 【IT導入補助金2023】効果報告（2年目）の受付について",
+    "url": "https://it-shien.smrj.go.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "3月2日更新 【IT導入補助金2025】効果報告(事業計画期間前)の受付開始のお知らせ",
+    "url": "https://it-shien.smrj.go.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "2月27日更新 【IT導入補助金2025】効果報告（事業計画期間前）の受付について",
+    "url": "https://it-shien.smrj.go.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "12月26日更新 【IT導入補助金2025】実績報告期限及び不備訂正期限のお知らせ",
+    "url": "https://it-shien.smrj.go.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年から「IT導入補助金」は",
+    "url": "https://www.graphisoft.com/ja-jp/campaigns/it-subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金に申請を行い、ITツール（ソフトウェア/ソリューション）を導入することで",
+    "url": "https://www.graphisoft.com/ja-jp/campaigns/it-subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "までが補助金として提供されます！2025年までの「IT導入補助金」が、2026年度から名称変更され、AI活用の支援をより強化したものとして運用されています",
+    "url": "https://www.graphisoft.com/ja-jp/campaigns/it-subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "【東京】建築設計事務所 (個人事業主) ｜ Archicad 新規 1本購入",
+    "url": "https://www.graphisoft.com/ja-jp/campaigns/it-subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧：IT導入補助金）は、中小企業・小規模事業者の皆さまがITツールの導入にご活用いただける補助金です",
+    "url": "https://www.cpu-net.co.jp/form/itsubsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧：IT導入補助金）は中小企業・小規模事業者等が今後複数年にわたり相次いで直面する制度変更（働き方改革、被用者保険の適用拡大、賃上げ、インボイスの導入）等に対応するため、中小企業・小規模事業者等が生産性の向上に資するITツール（ソフトウェア、サービス等）を導入するための事業費等の経費の一部が補助される大変お得な制度です",
+    "url": "https://archi.fukuicompu.co.jp/feature/hojokin.html",
+    "pass": 3
+   },
+   {
+    "quote": "※建設業の場合、資本金3億円以下または従業員300人以下の法人および個人事業主となります",
+    "url": "https://archi.fukuicompu.co.jp/feature/hojokin.html",
+    "pass": 3
+   },
+   {
+    "quote": "※リースでの取得は対象外となり、口座から口座への銀行振込でのご購入のみとなります",
+    "url": "https://archi.fukuicompu.co.jp/feature/hojokin.html",
+    "pass": 3
+   },
+   {
+    "quote": "※詳しくは本ページ下部の「デジタル化・AI導入補助金/IT導入補助金に関するお問い合わせ」よりお問合せください",
+    "url": "https://archi.fukuicompu.co.jp/feature/hojokin.html",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金/IT導入補助金ご利用のお問合せ",
+    "url": "https://archi.fukuicompu.co.jp/feature/hojokin.html",
+    "pass": 3
+   },
+   {
+    "quote": "湯谷紘介 様 湯谷建築設計 所長 （株式会社KISE 代表取締役）",
+    "url": "https://note.com/flowworks/n/ned79311ba2f9",
+    "pass": 3
+   },
+   {
+    "quote": "しかも髪の毛はオールバックでグリースで光っている",
+    "url": "https://note.com/fado/n/n699b1053ce8a",
+    "pass": 3
+   },
+   {
+    "quote": "ただ、社員になるとかは、もうなかったので、あくまで独立した個人事業主ということで",
+    "url": "https://note.com/fado/n/n699b1053ce8a",
+    "pass": 3
+   }
+  ],
+  "項目5_選ばれない理由": [
+   {
+    "quote": "が 7％となっており、意匠設計事務所の意匠専業度は高い",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ており、構造以上に設備に特化している度合いが高いこと",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "の売上高に占める割合が高い業務は全体では、意匠設計業",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "は意匠系ほどではないが、構造系よりも高い",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "今回の調査は、比較的有資格者を多数雇用し、規模、能力共に高い事務所が対象となっていたこと、さらに意匠系事務",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・ 発注者との対話頻度は構造系の事務所よりも設備系の事務所のほうが高い",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "現地調査から完成まで、トータルサポートします",
+    "url": "https://www.honzawa-net.co.jp/house/honzawa/news/blog-10591.html",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、以前はクリエイターとして人気の高い就職先だった建築設計事務所も、中小規模の設計事務所が多くを占めているなどの現状から、安定思考の強いZ世代の若者からは就職先として選ばれにくい職種となってきています",
+    "url": "https://www.honzawa-net.co.jp/house/honzawa/news/blog-10591.html",
+    "pass": 3
+   },
+   {
+    "quote": "社外から優秀な経営者を招き入れる選択肢もありましたが、技術者でない人が現場で指示をすると「建築のことを知らないくせに！」という不満から、従業員の退職を誘発する恐れがありました",
+    "url": "https://www.ondeck.jp/library/interview/15258",
+    "pass": 3
+   },
+   {
+    "quote": "Ｍ＆Ａのプロとなると百戦錬磨で年齢層も高いと想像していたため、意外だったんです",
+    "url": "https://www.ondeck.jp/library/interview/15258",
+    "pass": 3
+   },
+   {
+    "quote": "これにより、社内の貴重なリソースを企画やデザインといった、より付加価値の高いコア業務に集中させることが可能になります",
+    "url": "https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5",
+    "pass": 3
+   },
+   {
+    "quote": "BIMによって社内業務の生産性を根本から改善し、外注化によって限られたリソースを最も価値の高い業務に集中させる",
+    "url": "https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5",
+    "pass": 3
+   },
+   {
+    "quote": "そして、BIMを共通言語とすることで、外部パートナーとの連携をよりスムーズで信頼性の高いものへと進化させる",
+    "url": "https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5",
+    "pass": 3
+   },
+   {
+    "quote": "施主から見れば、「なぜ前より費用も時間もかかるのか」が理解しづらいので、不満や疑問が生まれます",
+    "url": "https://note.com/yokokuniyoko/n/n2dc413276e7a",
+    "pass": 3
+   },
+   {
+    "quote": "例えば「夏はとにかく暑い」「音が響いて落ち着かない」など、暮らし始めてから出てくる不満は少なくありません",
+    "url": "https://note.com/yokokuniyoko/n/n2dc413276e7a",
+    "pass": 3
+   },
+   {
+    "quote": "しかも建築の場合は、失敗すれば数百万円〜数千万円単位の責任問題に発展してしまいます",
+    "url": "https://note.com/yokokuniyoko/n/n2dc413276e7a",
+    "pass": 3
+   },
+   {
+    "quote": "また、ダンピングが常態化する「新築設計」だけに依存せず、リフォームやリノベーション、耐震補強や省エネ改修といった「付加価値の高い分野」に軸足を移すことも有効です",
+    "url": "https://note.com/yokokuniyoko/n/n2dc413276e7a",
+    "pass": 3
+   },
+   {
+    "quote": "たとえば、省エネ住宅に特化する、子育て世代向けの設計を得意にする、高齢者の暮らしやすさを追求する――そうした「自社ならでは」の強みを明確にすれば、口コミや紹介で自然とファンが増えていきます",
+    "url": "https://note.com/yokokuniyoko/n/n2dc413276e7a",
+    "pass": 3
+   },
+   {
+    "quote": "・収益性の低い分野から、付加価値の高い分野へシフトする",
+    "url": "https://note.com/yokokuniyoko/n/n2dc413276e7a",
+    "pass": 3
+   },
+   {
+    "quote": "創業者の先代社長は大規模修繕コンサルタントの草分け的な存在で、高い技術力を誇る",
+    "url": "https://www.nihon-ma.co.jp/page/interview/koyo_disc/",
+    "pass": 3
+   },
+   {
+    "quote": "失敗しない3Dプリンターの選び方・運用の決め手",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "豊富な運用ノウハウを持つ専門チームに試作を委託することで、初期の設備投資を抑えつつ、短期間で精度の高い造形物や素材評価を得ることが可能です",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、間伐材や端材を活用した材料の粉砕から混練、そして「茶室」や「senju」を用いた3Dプリント検証までを一貫してカバーする受託試作サービスを提供しており、スムーズな開発を強力にサポートいたします",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "建築設計事務所やゼネコン、大学・研究機関、製造業の現場において、失敗しないための判断軸を整理します",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "第一に、初学者でも扱いやすく、失敗時のコストが小さい",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "サブノズルでサポート材を専用に扱えるため、マルチカラー造形時のサポート除去が格段に楽になっています",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "レジンVATの加熱機能、AIカメラ監視を標準搭載し、夜間連続稼働の安心感も高いモデルです",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "建築業界各社からの法人ご相談を月数十件、運用立ち上げまでサポート",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "3. 補助金申請のサポート実績",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "ものづくり補助金、小規模事業者持続化補助金、IT導入補助金（デジタル化・AI導入補助金）といった、3Dプリンター導入で活用できる補助金制度について、申請書類の記載例、見積書・カタログのご提供、専門家ご紹介まで、幅広くサポートします",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "建築業界が特に使いやすい補助金を3つ、優先順位の高い順に紹介します",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "SK本舗では、ものづくり補助金（現・新事業進出・ものづくり商業サービス補助金）や小規模事業者持続化補助金の活用を視野に入れた機種選定・お見積もり書類のご提供・申請計画書に記載できる導入効果試算資料のご提供まで、建築業界の皆様向けの一貫したサポートを行っています",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "SK本舗の法人サポートは、機種選定から補助金書類サポート、proteger加入、納品後の運用立ち上げまで、建築業界の皆様の業務インフラ構築を一貫してお手伝いします",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "設計事務所・建築事務所・ゼネコン設計部・建築教育機関の皆様向けに、機種選定から補助金活用、運用立ち上げまでワンストップでサポートしています",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "ものづくり補助金・小規模事業者持続化補助金の活用サポート",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "フランスXtreeE社の意匠性の高いデザインが可能な建設用3Dプリンターです",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "広い造形面積と高い設計自由度で24時間365日稼働でき、生産性を向上できます",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "一般財団法人 日本品質保証機構（略称 JQA）のJISマーク認証を取得し(認証NO.JQCN11009)、品質評価の高い中国製製品であり、唯一原子力発電所建設用ＰＣ鋼より線製品供給資格の認定を受けたメーカーの製品でもあります",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "『低価格でありながら・質の高い試作品を・早く作りたいお客様』に最適です",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "低価格ながら多機能かつハイスペックで、造形サイズも大きく、非常に高いプリント精度を誇ります",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "高い印刷制度と安定性を誇る３Dプリンター",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "積層ピッチは20ミクロンからとなっており、プロ仕様の精度の高い印刷を可能にしました",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "さらに機能 拡張性も高い最高グレードの3Dプリンターです",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "『Zortrax M300 Dual』は、265x265x300 mm の大容量でモデル材と水溶性サポート材を同時にプリントできます",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "AM 技術にもいくつか方式がありますが、中でも溶接技術を応用した方式は、航空機部品や金型などの大型製品の製造に適した低コストで生産能率の高い加工が実現可能です",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "Zrapid iSLAシリーズを扱うBfull社では、3Dプリンターの導入から運用までを包括的にサポートしています",
+    "url": "https://3dprinter.be-full.jp/column/solution-architecture/",
+    "pass": 3
+   },
+   {
+    "quote": "導入後も、専門知識と豊富な経験を持つエンジニアがサポートを継続",
+    "url": "https://3dprinter.be-full.jp/column/solution-architecture/",
+    "pass": 3
+   },
+   {
+    "quote": "導入前後でサポートも行うため、初めての導入でも安心してお使いいただけます",
+    "url": "https://3dprinter.be-full.jp/column/solution-architecture/",
+    "pass": 3
+   },
+   {
+    "quote": "課題1: 高いコスト",
+    "url": "https://note.com/kensetsu_dx/n/nc426a04af3eb",
+    "pass": 3
+   },
+   {
+    "quote": "全く新しい技術を導入し、これらの過酷な自然環境に耐えられる建築としての質を担保する上では地理的ハードルが高いのも事実です",
+    "url": "https://note.com/kensetsu_dx/n/nc426a04af3eb",
+    "pass": 3
+   },
+   {
+    "quote": "日本の建設業の技術は世界的にも非常に高いものと認められてきました",
+    "url": "https://note.com/kensetsu_dx/n/nc426a04af3eb",
+    "pass": 3
+   },
+   {
+    "quote": "補助金オフィスでは、新事業進出・ものづくり商業サービス補助金、省力化投資補助金、デジタル化・AI導入補助金などの申請サポート（事業計画づくりの助言・申請書類の確認）を行っています",
+    "url": "https://hojokin-office.essencimo.co.jp/column/%E3%80%902025%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%A7%E5%B0%8E%E5%85%A5%E3%81%A7%E3%81%8D%E3%82%8B%EF%BC%81%E5%BB%BA%E7%AF%89%E3%83%BB%E8%A8%AD%E8%A8%88%E5%90%91/",
+    "pass": 3
+   },
+   {
+    "quote": "補助金オフィスでは、補助金のご提案から、実際の申請、採択後の事務手続きまで一貫してサポートしております",
+    "url": "https://hojokin-office.essencimo.co.jp/column/%E3%80%902025%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%A7%E5%B0%8E%E5%85%A5%E3%81%A7%E3%81%8D%E3%82%8B%EF%BC%81%E5%BB%BA%E7%AF%89%E3%83%BB%E8%A8%AD%E8%A8%88%E5%90%91/",
+    "pass": 3
+   },
+   {
+    "quote": "対象経費：ソフトウェア購入費、クラウド利用料（最大2年分）、オプション、導入関連費用（導入設定・導入研修・保守サポートなど）",
+    "url": "https://hojokin-office.essencimo.co.jp/column/%E3%80%902025%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%A7%E5%B0%8E%E5%85%A5%E3%81%A7%E3%81%8D%E3%82%8B%EF%BC%81%E5%BB%BA%E7%AF%89%E3%83%BB%E8%A8%AD%E8%A8%88%E5%90%91/",
+    "pass": 3
+   },
+   {
+    "quote": "柔軟な設計ワークフローと直感的な操作性で、デザイン性と生産性の両立をサポートします",
+    "url": "https://hojokin-office.essencimo.co.jp/column/%E3%80%902025%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%A7%E5%B0%8E%E5%85%A5%E3%81%A7%E3%81%8D%E3%82%8B%EF%BC%81%E5%BB%BA%E7%AF%89%E3%83%BB%E8%A8%AD%E8%A8%88%E5%90%91/",
+    "pass": 3
+   },
+   {
+    "quote": "デザイン性の高い建築・家具・プロダクトを手掛ける企業や、複雑な形状検討を効率的に進めたい設計事務所",
+    "url": "https://hojokin-office.essencimo.co.jp/column/%E3%80%902025%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%A7%E5%B0%8E%E5%85%A5%E3%81%A7%E3%81%8D%E3%82%8B%EF%BC%81%E5%BB%BA%E7%AF%89%E3%83%BB%E8%A8%AD%E8%A8%88%E5%90%91/",
+    "pass": 3
+   },
+   {
+    "quote": "補助金の申請など、複雑な手続きが面倒に思われている事業者様は、補助金オフィスにてトータルサポートも承っております",
+    "url": "https://hojokin-office.essencimo.co.jp/column/%E3%80%902025%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%A7%E5%B0%8E%E5%85%A5%E3%81%A7%E3%81%8D%E3%82%8B%EF%BC%81%E5%BB%BA%E7%AF%89%E3%83%BB%E8%A8%AD%E8%A8%88%E5%90%91/",
+    "pass": 3
+   },
+   {
+    "quote": "テクニカルサポートに関する記事とお問い合わせはこちらから",
+    "url": "https://www.graphisoft.com/ja-jp/campaigns/it-subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "AIを活用した業務効率化・DX推進に向けたITツール導入費用を強力にサポートします",
+    "url": "https://www.graphisoft.com/ja-jp/campaigns/it-subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "知人がArchicad Soloを使っていましたが、レンダリングのクオリティーなどを考えると高いけど、導入するならArchicadレギュラー版がいいと思っていました",
+    "url": "https://www.graphisoft.com/ja-jp/campaigns/it-subsidy/",
+    "pass": 3
+   }
+  ],
+  "項目7_払う額": [
+   {
+    "quote": "円未満 23.8％、1000 万円未満 11.7％、5000 万円未満 38.8％、",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "一方、今回の設計事務所調査では、資本金500 万円未満は",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "5000万円以上～",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "1000万円以上",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "5000万円未満",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "500万円以上",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "1000万円未満",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "0万円以上500万",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "売上高が 1000 万円未満の事務所が 22％ある",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "意匠、構造、設備の各事務所別でも、売上高が 1000 万円",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "5000万円以上",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "500万円未満",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "系の事務所では 1000 万円未満の事務所が 25％、1000 万",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "る額は、1000 万円未満の事務所が 59％、1000 万円～1 億",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "所では 1000 万円未満の事務所が 52％、1000 万円～1 億円",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "【優勝50万円】教科書を超えた実戦へ",
+    "url": "https://www.arc-navi.shikaku.co.jp/column/details.php?column_id=4344",
+    "pass": 3
+   },
+   {
+    "quote": "日本ハウズインググループ企業✨完全週休2日制・初任給27万円～ / 支え合う職場で、未経験からプロへ",
+    "url": "https://www.arc-navi.shikaku.co.jp/column/details.php?column_id=4344",
+    "pass": 3
+   },
+   {
+    "quote": "12月ガソリン値上げと建設資材高騰の影響は？最新の価格改定動向から建築・土木就活のポイントを解説",
+    "url": "https://www.arc-navi.shikaku.co.jp/column/details.php?column_id=4344",
+    "pass": 3
+   },
+   {
+    "quote": "高性能PCやトレーニング費用を合わせると、ひとり分の導入だけで100〜200万円ほどかかります",
+    "url": "https://note.com/yokokuniyoko/n/n2dc413276e7a",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの価格相場はいくら？小型10万円〜業務用・大型機まで比較 - 株式会社井上企画",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの価格相場はいくら？小型10万円〜業務用・大型機まで比較",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの導入を検討し始めたとき、まず直面するのが「一体いくらで見積もればいいのか」という価格の壁ではないでしょうか",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの価格相場はいくら？業務用から大型機まで解説",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "小型・デスクトップ型（10万〜100万円）",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "中型・産業用（100万〜1,000万円）",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "大型・ペレット式造形機（1,000万〜5,000万円以上）",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの価格は、想定する造形サイズ、必要とされる造形精度、そして使用する材料の形態（フィラメントかペレットか等）によって大きく異なります",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "（10万〜100万円）",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "（100万〜1,000万円）FDM / 密閉型高精度光造形治具作成、建築模型の精密パーツ出力、機能評価モデル",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "（1,000万〜5,000万円以上）",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年11月更新：価格と機種情報を2026年11月時点に更新／補助金の公募状況（持続化補助金 第20回、ものづくり補助金の新制度への統合）を差し替え／ROI試算の集計ミスを修正／図解と関連商品を追加",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "Bambu Lab P2S（¥138,000）は、最高速度600mm/s、ノズル温度300℃、CoreXY機構と閉鎖型エンクロージャーという業務用機相当のスペックを、コンシューマー価格で実現しています",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "ELEGOO Saturn 4 Ultra 16K（¥88,000）は、16Kモノクロ液晶によるXYピクセルピッチ19μmの高精細を、10万円を切る価格で提供しています",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "10年前であれば、同等性能の業務用機は数百万円台だったものが、いまや合計¥250,000以下で揃ってしまいます（価格はいずれも2026年11月時点の税込）",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "本節の価格はすべて2026年11月時点の税込価格です",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "この記事の機種を価格順に並べると（2026年11月時点・税込）",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "「いきなり10万円超は厳しい」「まず社内で1台試してみたい」というケースには、最適な入口になります",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "敷地模型の分割数を減らしたい個人建築家・小規模事務所が、10万円以内で大きめの1台を探すときの候補になります",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "機器価格は2026年11月時点の税込",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "導入構成：Bambu Lab A1 mini ¥29,800（参考価格）+ フィラメント年間¥120,000 = 約¥150,000",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "750万〜2,500万円",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "賃上げ特例で850万〜3,500万円",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "50万円（特例併用で最大250万円）",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "価格：100万円 ~ 500万円",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "■約300万円からマイホームが建設可能です",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "価格：1000万円 ~ 5000万円",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "コスパ抜群！Bfull3Dプリント・低価格と短納期でお届け！",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "【コスパ抜群！Bfull3Dプリント】800mm角まで対応可・最安値級の低価格と短納期でお届け！",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "価格：1万円 ~ 10万円",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "価格：10万円 ~ 50万円",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "価格（税込）：165,000円（本体価格：150,000円）",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリント参考価格",
+    "url": "https://3dprinter.be-full.jp/column/solution-architecture/",
+    "pass": 3
+   },
+   {
+    "quote": "販売価格は約300万円とリーズナブルな点も魅力の一つです",
+    "url": "https://3dprinter.be-full.jp/column/solution-architecture/",
+    "pass": 3
+   },
+   {
+    "quote": "一般的に300mm角以上の産業用光造形3Dプリンターの価格は、2000万～7000万円が相場ですが、iSLAシリーズはその半額以下で購入可能です",
+    "url": "https://3dprinter.be-full.jp/column/solution-architecture/",
+    "pass": 3
+   },
+   {
+    "quote": "例えば、iSLA300は1000万円未満で購入できます",
+    "url": "https://3dprinter.be-full.jp/column/solution-architecture/",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、使用する樹脂材料も1kgあたり1万円台から購入できるため、運用コストを抑えられる点も魅力です",
+    "url": "https://3dprinter.be-full.jp/column/solution-architecture/",
+    "pass": 3
+   },
+   {
+    "quote": "こうした業務効率化を支えるITツールの導入にはコストがかかりますが、「IT導入補助金」（2026年度の名称は「デジタル化・AI導入補助金2026」）を活用すれば初期費用の一部を抑えることが可能です",
+    "url": "https://hojokin-office.essencimo.co.jp/column/%E3%80%902025%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%A7%E5%B0%8E%E5%85%A5%E3%81%A7%E3%81%8D%E3%82%8B%EF%BC%81%E5%BB%BA%E7%AF%89%E3%83%BB%E8%A8%AD%E8%A8%88%E5%90%91/",
+    "pass": 3
+   },
+   {
+    "quote": "補助額：1プロセス以上で5万円以上150万円未満、4プロセス以上で150万円以上450万円以下（150万円以上の申請は賃上げ要件あり）",
+    "url": "https://hojokin-office.essencimo.co.jp/column/%E3%80%902025%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%A7%E5%B0%8E%E5%85%A5%E3%81%A7%E3%81%8D%E3%82%8B%EF%BC%81%E5%BB%BA%E7%AF%89%E3%83%BB%E8%A8%AD%E8%A8%88%E5%90%91/",
+    "pass": 3
+   },
+   {
+    "quote": "グラフィソフト設立３０周年を記念してArchicad、Solibri、Blubemaを期間限定特別価格で提供中です",
+    "url": "https://www.graphisoft.com/ja-jp/campaigns/it-subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "導入等の必要経費の半分（通常枠※1プロセス以上なら5万円～最大150万円まで）",
+    "url": "https://www.graphisoft.com/ja-jp/campaigns/it-subsidy/",
+    "pass": 3
+   }
+  ],
+  "項目8_導入後の変化": [
+   {
+    "quote": "近年はサステナブル建築・ZEB・木造／木質化、BIM/DXによる設計効率化が業界全体の潮流であり、とくに2024年4月からの残業時間規制もあり、生産性向上や",
+    "url": "https://digital-construction.jp/column/2465",
+    "pass": 3
+   },
+   {
+    "quote": "2024年度の収入は前期比6％減となったものの、業務効率化および採算性向上施策が奏功し、営業利益は約39億円へと拡大し、前年同期比298.6％増を達成しました",
+    "url": "https://www.arc-navi.shikaku.co.jp/column/details.php?column_id=4344",
+    "pass": 3
+   },
+   {
+    "quote": "建築設計事務所の人手不足を解消｜BIMと外注化による業務効率化戦略 | アッシュBlog",
+    "url": "https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5",
+    "pass": 3
+   },
+   {
+    "quote": "【BIM戦略】社内業務を根本から効率化するBIM活用術",
+    "url": "https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、BIMと外注化をいかに連携させ、業務を効率化し、持続可能な経営基盤を築くか、具体的なステップと成功のポイントを徹底解説します",
+    "url": "https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5",
+    "pass": 3
+   },
+   {
+    "quote": "干渉チェック機能で、施工段階での手戻りを設計段階で防ぎ、コストと工期を削減します",
+    "url": "https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5",
+    "pass": 3
+   },
+   {
+    "quote": "まずはこの記事で紹介したロードマップを参考に、自社の課題を洗い出し、小さな一歩から業務効率化への取り組みを始めてみてはいかがでしょうか",
+    "url": "https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5",
+    "pass": 3
+   },
+   {
+    "quote": "これは単なる働き方改革や労働時間短縮の話ではありません",
+    "url": "https://note.com/yokokuniyoko/n/n2dc413276e7a",
+    "pass": 3
+   },
+   {
+    "quote": "これらを導入すると、設計の効率はぐんと上がり、ミスの早期発見やコスト削減にもつながります",
+    "url": "https://note.com/yokokuniyoko/n/n2dc413276e7a",
+    "pass": 3
+   },
+   {
+    "quote": "非効率な作業を削減し、限られた人材で最大の成果を生み出すための転機です",
+    "url": "https://note.com/yokokuniyoko/n/n2dc413276e7a",
+    "pass": 3
+   },
+   {
+    "quote": "図面の修正や数量計算といった【繰り返し作業】を効率化すれば、建築士はより創造的な業務に時間を注ぐことができます",
+    "url": "https://note.com/yokokuniyoko/n/n2dc413276e7a",
+    "pass": 3
+   },
+   {
+    "quote": "大型機では材料使用量が数百キログラム単位に及ぶため、ペレット材を活用することで材料コストを従来の1/5〜1/10程度まで大幅に削減できるという強みがあります",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "材料費・時間短縮・模型精度の観点から最適機種を提案します",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "従来のマルチカラー方式と異なり、フィラメントのパージ（廃棄）が最小限で済むため、材料ロスを大幅に削減できます",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "年間で約¥1,290,000の固定費削減",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "年間で約¥3,254,000の固定費削減",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "年間で約¥4,769,000の固定費削減",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターを単なる業務効率化ではなく、新規事業の柱として位置づける場合に使える制度です",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "「模型制作時間が1件あたり40時間→8時間に短縮」「外注費を年間384万円→年間36万円に削減」といった具体的な改善目標を計画書に盛り込みます",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "【ニュース 2023/4/25】3Dプリンターで人手不足解消、時間短縮、材料費削減を実現",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "飛躍的に削減が出来、またノンハロゲン系であるため近年の環境対策や",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "→2 つのプリントヘッドで高速＆高効率化",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "以前より装置やソフトウェアなどの高性能化が進み、コスト削減や納期短縮などの効果も出始めています",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "接着剤のような溶剤を多量に使用しないこと、及び乾燥工程の削減により",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "CO2の排出を削減出来るため、環境負荷が少ない製品の作成が可能です",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "製作スピードを大幅に短縮できるだけではなく、人件費や材料費などのコストの削減も可能です",
+    "url": "https://3dprinter.be-full.jp/column/solution-architecture/",
+    "pass": 3
+   },
+   {
+    "quote": "メリット2: 廃棄物の削減",
+    "url": "https://note.com/kensetsu_dx/n/nc426a04af3eb",
+    "pass": 3
+   },
+   {
+    "quote": "こうした業務効率化を支えるITツールの導入にはコストがかかりますが、「IT導入補助金」（2026年度の名称は「デジタル化・AI導入補助金2026」）を活用すれば初期費用の一部を抑えることが可能です",
+    "url": "https://hojokin-office.essencimo.co.jp/column/%E3%80%902025%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%A7%E5%B0%8E%E5%85%A5%E3%81%A7%E3%81%8D%E3%82%8B%EF%BC%81%E5%BB%BA%E7%AF%89%E3%83%BB%E8%A8%AD%E8%A8%88%E5%90%91/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金は、中小企業や小規模事業者が業務効率化や生産性向上のためにITツールを導入する際に活用できる補助金です",
+    "url": "https://hojokin-office.essencimo.co.jp/column/%E3%80%902025%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%A7%E5%B0%8E%E5%85%A5%E3%81%A7%E3%81%8D%E3%82%8B%EF%BC%81%E5%BB%BA%E7%AF%89%E3%83%BB%E8%A8%AD%E8%A8%88%E5%90%91/",
+    "pass": 3
+   },
+   {
+    "quote": "BIMや3D設計ツールを導入して業務効率化・提案力の強化を目指す企業様は、まさに今がチャンスです",
+    "url": "https://hojokin-office.essencimo.co.jp/column/%E3%80%902025%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%A7%E5%B0%8E%E5%85%A5%E3%81%A7%E3%81%8D%E3%82%8B%EF%BC%81%E5%BB%BA%E7%AF%89%E3%83%BB%E8%A8%AD%E8%A8%88%E5%90%91/",
+    "pass": 3
+   },
+   {
+    "quote": "AIを活用した業務効率化・DX推進に向けたITツール導入費用を強力にサポートします",
+    "url": "https://www.graphisoft.com/ja-jp/campaigns/it-subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "、業務効率化やDX等に向けたITツール（ソフトウェア、サービス等）の導入を支援する補助金です",
+    "url": "https://www.graphisoft.com/ja-jp/campaigns/it-subsidy/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金は、中小企業・小規模事業者の皆さまの生産性向上や業務効率化・収益向上を支援する目的で、ITツール導入にかかる経費の一部を補助されるものです",
+    "url": "https://www.cpu-net.co.jp/form/itsubsidy.html",
+    "pass": 3
+   },
+   {
+    "quote": "電話・FAX・書類など施工現場での従来型情報伝達を全てクラウド上に置き換え、チーム間の情報共有を迅速・円滑化し業務効率化を実現",
+    "url": "https://archi.fukuicompu.co.jp/feature/hojokin.html",
+    "pass": 3
+   },
+   {
+    "quote": "BIM化で数値計算が大幅に効率化、手計算と比べて3割短縮",
+    "url": "https://note.com/flowworks/n/ned79311ba2f9",
+    "pass": 3
+   },
+   {
+    "quote": "これらにはもちろん意味があり、それらを使いこなすことで、計算集計作業が一気に効率化されます",
+    "url": "https://note.com/fado/n/n699b1053ce8a",
+    "pass": 3
+   },
+   {
+    "quote": "どうやって、ホワイト化しているかは、一言で言えば業務の効率化です",
+    "url": "https://note.com/norinorisa/n/n72f27a2fa50c",
+    "pass": 3
+   },
+   {
+    "quote": "ではどうやって効率化を図ったかと言えば、一言で言えば業務の専門化です",
+    "url": "https://note.com/norinorisa/n/n72f27a2fa50c",
+    "pass": 3
+   },
+   {
+    "quote": "RC高級住宅にメインの商材を絞ったので、業務が効率化しました",
+    "url": "https://note.com/norinorisa/n/n72f27a2fa50c",
+    "pass": 3
+   },
+   {
+    "quote": "現状、買い切りで90万、年間更新率が10万円くらい必要で(来年から1人用で30000万/月のサブスクだけになります)、小さな設計事務所には中々の金額ですが、BIM化を実行して、作業効率化を図りました",
+    "url": "https://note.com/norinorisa/n/n72f27a2fa50c",
+    "pass": 3
+   },
+   {
+    "quote": "この様な事の積み上げで、事業の効率化を図る事で、会社のホワイト化を達成し、同時に独立しやすい環境を作り、将来独立したい気合の入っているスタッフを獲得する事で、会社の相対的なレベルを上げています",
+    "url": "https://note.com/norinorisa/n/n72f27a2fa50c",
+    "pass": 3
+   },
+   {
+    "quote": "とはいえ、ある程度効率化とブランディングは行いたいので、RC住宅専門店は崩さないというのが、当社の考え方です",
+    "url": "https://note.com/norinorisa/n/n72f27a2fa50c",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "設計事務所 実態調査報告書 - 日本 建築 学会 — 設計事務所 実態調査報告書 - 日本 建築 学会 日本建築学会 PDF https://news-sv.aij.or.jp > shien > sekkeichousa0710",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "2025年 設計事務所 設計 ・監理収入上位30社・用途別上位10社 ... — 2025年 設計事務所 設計 ・監理収入上位30社・用途別上位10社 ... 総合資格navi https://www.arc-navi.shikaku.co.jp > column > details",
+    "url": "https://www.arc-navi.shikaku.co.jp/column/details.php?column_id=4344",
+    "pass": 3
+   },
+   {
+    "quote": "次世代の組織づくりを経て～ 建築設計業界 の未来へ向けて — 次世代の組織づくりを経て～ 建築設計業界 の未来へ向けて 株式会社本澤建築設計事務所 https://www.honzawa-net.co.jp > news > blog-10591",
+    "url": "https://www.honzawa-net.co.jp/house/honzawa/news/blog-10591.html",
+    "pass": 3
+   },
+   {
+    "quote": "建築設計事務所 の 人手不足 を解消｜BIMと外注化による業務 ... — 建築設計事務所 の 人手不足 を解消｜BIMと外注化による業務 ... h-design24.com https://www.h-design24.com > アッシュBlog",
+    "url": "https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5",
+    "pass": 3
+   },
+   {
+    "quote": "建築設計事務所 のための 3Dプリンター導入 ガイド - SK本舗 — 建築設計事務所 のための 3Dプリンター導入 ガイド - SK本舗 SK本舗 https://skhonpo.com > architecture-firm-3d-printer-guide",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   }
+  ],
+  "項目A_買っている道具": [
+   {
+    "quote": "BIMと3D CADの比較",
+    "url": "https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5",
+    "pass": 3
+   },
+   {
+    "quote": "BIMを単なる「3DCADの進化版」と考えているなら、その認識を改める必要があります",
+    "url": "https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5",
+    "pass": 3
+   },
+   {
+    "quote": "3DCADが作成するのが形状情報だけを持つ「立体的な絵」であるのに対し、BIMが作成するのは、壁の材質や窓の性能、コストといった様々な「情報（属性情報）」が付与された「デジタルの建築物そのもの」です",
+    "url": "https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5",
+    "pass": 3
+   },
+   {
+    "quote": "従来の3D CAD",
+    "url": "https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5",
+    "pass": 3
+   },
+   {
+    "quote": "現在はメンバーシップ加入特典のARCHICADのテンプレートが置いてあります",
+    "url": "https://note.com/yokokuniyoko/n/n2dc413276e7a",
+    "pass": 3
+   },
+   {
+    "quote": "人手不足時代の設計事務所は「多面的な人材採用」を目指すべき | 正栄CADスクール – 森川社長ブログ",
+    "url": "https://shoei-sekkei.co.jp/blog/?p=1721",
+    "pass": 3
+   },
+   {
+    "quote": "CADオペレーター経験者を育成前提で採用する",
+    "url": "https://shoei-sekkei.co.jp/blog/?p=1721",
+    "pass": 3
+   },
+   {
+    "quote": "CADは教えられても、設計製図の基礎まで体系立てて教えにくい",
+    "url": "https://shoei-sekkei.co.jp/blog/?p=1721",
+    "pass": 3
+   },
+   {
+    "quote": "採用の間口を広げるなら、育成は正栄CADスクールへ",
+    "url": "https://shoei-sekkei.co.jp/blog/?p=1721",
+    "pass": 3
+   },
+   {
+    "quote": "正栄CADスクールなら、設計製図やCADの基礎から、受講者のレベルに応じた実務的な研修まで対応できます",
+    "url": "https://shoei-sekkei.co.jp/blog/?p=1721",
+    "pass": 3
+   },
+   {
+    "quote": "その両輪で人材戦略を考えるなら、ぜひ正栄CADスクールをご活用ください",
+    "url": "https://shoei-sekkei.co.jp/blog/?p=1721",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの価格相場はいくら？小型10万円〜業務用・大型機まで比較 - 株式会社井上企画",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの価格相場はいくら？小型10万円〜業務用・大型機まで比較",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの導入を検討し始めたとき、まず直面するのが「一体いくらで見積もればいいのか」という価格の壁ではないでしょうか",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター（スリーディープリンター）とは、3D CADや3Dスキャナーで作製した立体データをもとに、樹脂や金属、木質複合材などの材料を一層ずつ積み重ねて立体物を造形する工作機械のことです",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの価格相場はいくら？業務用から大型機まで解説",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "失敗しない3Dプリンターの選び方・運用の決め手",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの価格は、想定する造形サイズ、必要とされる造形精度、そして使用する材料の形態（フィラメントかペレットか等）によって大きく異なります",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "（100万〜1,000万円）FDM / 密閉型高精度光造形治具作成、建築模型の精密パーツ出力、機能評価モデル",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "以下の写真は、大型ペレット式3Dプリンターによる造形プロセスの様子です",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの導入コストを検討する際、本体装置のカタログ価格だけで予算を組んでしまうのは危険です",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "一般的な熱溶解積層法（FDM）で使われるフィラメント（線状樹脂）は扱いやすい一方で、1kgあたりの単価が割高になる傾向があります",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター、特に樹脂や木質複合材を扱うマシンを安定稼働させるためには、本体以外の周辺環境の整備が欠かせません",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "精密機械である3Dプリンターは、ノズルの詰まりやスクリューの摩耗といったメンテナンスが定期的に発生します",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "数千万円規模の予算を投じて大型3Dプリンターを自社導入するか、あるいは外部の受託試作・造形サービスを利用するかは、建築設計事務所やゼネコン、大学・研究機関、製造業のプロジェクトにおいて重要な経営判断となります",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの導入や試作サービスの利用を成功させるためには、安さやスペックの数値だけでなく、自社の事業環境や目的との適合性を見極めることが不可欠です",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "pass": 3
+   },
+   {
+    "quote": "建築設計事務所のための3Dプリンター導入ガイド｜SK本舗",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "建築模型の作り方が、いま静かに塗り替わっている｜建築業界の3Dプリンター導入完全ガイド",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "建築設計事務所・建築学科向けの3Dプリンター導入ガイドです",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "1/200スケール本模型から1/50の精密モデルまで、FDM（Bambu Lab）と光造形（ELEGOO）の使い分けを正規代理店SK本舗が解説します",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "1/200スケールで1000×2000mmの本模型と、800×800mmの敷地模型16ピースを、Bambu Lab A1 Comboという¥70,000の3Dプリンターで、たった一人で作り切った記録でした",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、SK本舗が日々お問い合わせをお受けしている建築業界の皆様に向けて、Bambu Lab・ELEGOO・EMAKE3Dを軸とした3Dプリンター導入の現実を、実例と数字でお伝えします",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター 選び方ガイド（全機種比較）",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "「3Dプリンターでどこまで建築模型が作れるのか」「業務用機を買わずに済む方法はあるのか」",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "2024年から2026年にかけて、中国メーカーを中心とした新世代の3Dプリンターが、業務用機との品質ギャップを急速に埋めてきました",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "新卒の建築学生のなかには、CAD・3DCGモデリングは得意でもカッターワークは苦手という方が珍しくなくなりました",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "CAD・3DモデルをSTL/3MFで書き出し",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "タイトルは「【3Dプリンター×卒業設計】手伝いなしでここまで作れる建築模型！」",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "記録された内容は、3Dプリンターによる建築模型制作の現実を、これ以上ないリアリティで伝えています",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "出典：ノアール・46°「【3Dプリンター×卒業設計】手伝いなしでここまで作れる建築模型！」note記事より",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "これら全てが、これから3Dプリンターを導入する方が必ず通る道です",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "積層方式には熱溶解積層（FDM）や光造形（SLA）など多様な種類があります",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "フランスXtreeE社の意匠性の高いデザインが可能な建設用3Dプリンターです",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "建設用3Dプリンターです",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "住宅、ホテル、プレキャストコンクリート、建築資材、アートオブジェ、墓石、家具、サンゴ礁等の、巨大建造物が作れる3Dプリンターです",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "3DPC、建築・建設領域の新たな3Dプリンター4機種を販売開始/",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "【ニュース 2023/4/25】3Dプリンターで人手不足解消、時間短縮、材料費削減を実現",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "◆ペレット方式、クレーン、コンクリートの3Dプリンターを販売開始",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社3D Printing Corporation（以下、3DPC）は、イタリアWASP社のペレット方式3Dプリンターを2機種と、クレーン3Dプリンター、コンクリート3Dプリンターの販売を開始します",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "ペレット方式3Dプリンターは、2機種ともにペレットから直接3Dプリントができます",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "クレーン3Dプリンターは、コンクリート、セメント、天然素材を材料に、住宅や宿泊施設、店舗などの建築物を造形でき、モジュールを組み合わせることで造形面積を拡大することができます",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "コンクリート3Dプリンターは、コンクリートなど様々な材料を使用でき、土木や教育、アート造形などに適しています",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "家、巨大モニュメント、墓石、家具等の巨大建造物が作れる巨大3Dプリンターです",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "■3D CADデータから容易にデザインが可能です",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "日本最大級！工業グレード大型光造形3Dプリンターを22台を設備",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "【3Dプリンター・フィラメント】3Dプリンタ ラインアップ一覧",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターは建築業界でも進んでいる？課題や活用方法を紹介 - 3Dプリント出力・機器販売・レンタル | 株式会社Bfull",
+    "url": "https://3dprinter.be-full.jp/column/solution-architecture/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの出力・導入コンサル・ソフトウェア・メンテナンスもBfullにお任せください",
+    "url": "https://3dprinter.be-full.jp/column/solution-architecture/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター販売",
+    "url": "https://3dprinter.be-full.jp/column/solution-architecture/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターレンタル",
+    "url": "https://3dprinter.be-full.jp/column/solution-architecture/",
+    "pass": 3
+   }
+  ],
+  "項目3_目の高さ": [
+   {
+    "quote": "資金をかけずとも、WebサイトやSNS、ブログを通じて事例や想いを丁寧に発信すれば、「この事務所にお願いしたい」と思う人との出会いを増やすことができます",
+    "url": "https://note.com/yokokuniyoko/n/n2dc413276e7a",
+    "pass": 3
+   },
+   {
+    "quote": "人手不足時代の設計事務所は「多面的な人材採用」を目指すべき | 正栄CADスクール – 森川社長ブログ",
+    "url": "https://shoei-sekkei.co.jp/blog/?p=1721",
+    "pass": 3
+   },
+   {
+    "quote": "2025年12月、同社はBambu Lab A1 mini（¥29,800）を導入し、その経緯と用途を公式ブログで公開しました",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "同社のブログでは、フォトグラメトリで取得したスキャンデータをそのままプリントすると「細かすぎる」ため、Blender上で再モデリング・調整する作業が不可欠だと指摘されています",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   },
+   {
+    "quote": "では、2025年12月にマルチカラー対応のBambu Lab H2Dを新規導入したことを公式ブログで告知しました",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "小さな 建築設計事務所 で働くということは？ - note 小さな 建築設計事務所 で働くということは？ - note note https://note.com > キャリア > キャリア全般",
+    "url": "https://note.com/nami_kozo/n/n1566fbd82ff9",
+    "pass": 3
+   },
+   {
+    "quote": "「 小規模 こそBIMマスターを置くべき」――湯谷 建築設計 ... 「 小規模 こそBIMマスターを置くべき」――湯谷 建築設計 ... note https://note.com > デザイン > デザイン全般",
+    "url": "https://note.com/flowworks/n/ned79311ba2f9",
+    "pass": 3
+   },
+   {
+    "quote": "小さな 設計事務所 がBIMを導入してわかったこと - note 小さな 設計事務所 がBIMを導入してわかったこと - note note https://note.com > デザイン > デザイン全般",
+    "url": "https://note.com/shinkano/n/n4bce3ca2b23b",
+    "pass": 3
+   },
+   {
+    "quote": "小さな 設計事務所 が20年目にしてやっとたどり着けたやり甲斐 ... 小さな 設計事務所 が20年目にしてやっとたどり着けたやり甲斐 ... note https://note.com > キャリア > キャリア全般",
+    "url": "https://note.com/fado/n/n699b1053ce8a",
+    "pass": 3
+   },
+   {
+    "quote": "現場に張り付く 社長 が“組織の停滞”を生む  中小 規模 の 設計事務 ... 現場に張り付く 社長 が“組織の停滞”を生む  中小 規模 の 設計事務 ... note https://note.com > ビジネス > 経営・マネジメント",
+    "url": "https://note.com/archiconcierge/n/n2320339fd903",
+    "pass": 3
+   },
+   {
+    "quote": "設計事務所 で、年商8500万になったけど年商3300万の時と ... 設計事務所 で、年商8500万になったけど年商3300万の時と ... note https://note.com > ビジネス > ビジネス全般",
+    "url": "https://note.com/norinorisa/n/n72f27a2fa50c",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "小さな建築設計事務所で働くということは？｜ナミ構造設計 / 『いまさら聞けない木構造のギモン』",
+    "url": "https://note.com/nami_kozo/n/n1566fbd82ff9",
+    "pass": 3
+   },
+   {
+    "quote": "ナミ構造設計 / 『いまさら聞けない木構造のギモン』",
+    "url": "https://note.com/nami_kozo/n/n1566fbd82ff9",
+    "pass": 3
+   },
+   {
+    "quote": "先日、建築士であるHappaさんが、組織設計事務所で働くメリット、デメリットを書いており、とても参考になりました。",
+    "url": "https://note.com/nami_kozo/n/n1566fbd82ff9",
+    "pass": 3
+   },
+   {
+    "quote": "それで今度は、私が経験した、小さな設計事務所で働くメリット、デメリットを書いてみようと思います。",
+    "url": "https://note.com/nami_kozo/n/n1566fbd82ff9",
+    "pass": 3
+   },
+   {
+    "quote": "私が以前勤務していた設計事務所は、地方の小さな設計事務所です。アトリエ事務所というような、デザインや作品性を重視するような事務所でもなく、各地方にある一般的な建築設計事務所だと思います。",
+    "url": "https://note.com/nami_kozo/n/n1566fbd82ff9",
+    "pass": 3
+   },
+   {
+    "quote": "A. 公共物件 学校、保育園、事務所などの新築、または改修工事 (市、県、国の入札により仕事を獲得)",
+    "url": "https://note.com/nami_kozo/n/n1566fbd82ff9",
+    "pass": 3
+   },
+   {
+    "quote": "B. 民間物件 地元企業の事務所、工場、店舗、個人住宅",
+    "url": "https://note.com/nami_kozo/n/n1566fbd82ff9",
+    "pass": 3
+   },
+   {
+    "quote": "設計期間：平均して、設計期間半年、工事期間半年、くらいの物件が多いです。民間物件であれば、設計も工事監理も同じ人が担当します。",
+    "url": "https://note.com/nami_kozo/n/n1566fbd82ff9",
+    "pass": 3
+   },
+   {
+    "quote": "「小規模こそBIMマスターを置くべき」――湯谷建築設計（KISE）が実践する、新しい設計組織のかたち｜フローワークス",
+    "url": "https://note.com/flowworks/n/ned79311ba2f9",
+    "pass": 3
+   },
+   {
+    "quote": "「小規模こそBIMマスターを置くべき」――湯谷建築設計（KISE）が実践する、新しい設計組織のかたち",
+    "url": "https://note.com/flowworks/n/ned79311ba2f9",
+    "pass": 3
+   },
+   {
+    "quote": "湯谷建築設計（KISE）さま導入インタビュー",
+    "url": "https://note.com/flowworks/n/ned79311ba2f9",
+    "pass": 3
+   },
+   {
+    "quote": "三重県伊勢市を拠点に、住宅・店舗・リノベーションなど多様な案件を手がける湯谷建築設計。独立から12年を経て法人化し、業務が複雑化するなかで同社が選んだのは、Vectorworksを軸としたBIMへの本格移行でした。きっかけは、若手スタッフ・村上さんのジョイン。",
+    "url": "https://note.com/flowworks/n/ned79311ba2f9",
+    "pass": 3
+   },
+   {
+    "quote": "「湯谷代表がずっと図面を書き続けるのは難しい」――そんな危機感のなか、フローワークスの支援を受けてBIM導入を進めた結果、設計スピードは3割短縮。新築から改装まで、ほぼすべての案件でBIM運用が定着しました。本記事では、導入の背景、社内の変化、実務での成果、そして今後の展望までを詳しく紹介します。",
+    "url": "https://note.com/flowworks/n/ned79311ba2f9",
+    "pass": 3
+   },
+   {
+    "quote": "湯谷紘介 様 湯谷建築設計 所長 （株式会社KISE 代表取締役）",
+    "url": "https://note.com/flowworks/n/ned79311ba2f9",
+    "pass": 3
+   },
+   {
+    "quote": "・BIMマスター体制を確立し、ほぼ全案件をBIM化。小規模事務所でも高度なBIM運用が定着",
+    "url": "https://note.com/flowworks/n/ned79311ba2f9",
+    "pass": 3
+   },
+   {
+    "quote": "・面積表などの数値計算が自動化され、手計算比で約3割の業務時間を短縮",
+    "url": "https://note.com/flowworks/n/ned79311ba2f9",
+    "pass": 3
+   },
+   {
+    "quote": "小さな設計事務所がBIMを導入してわかったこと｜カノウシン",
+    "url": "https://note.com/shinkano/n/n4bce3ca2b23b",
+    "pass": 3
+   },
+   {
+    "quote": "小さな設計事務所がBIMを導入してわかったこと",
+    "url": "https://note.com/shinkano/n/n4bce3ca2b23b",
+    "pass": 3
+   },
+   {
+    "quote": "私が運営している設計事務所、狩野新アトリエは個人事業の小さな設計事務所です。",
+    "url": "https://note.com/shinkano/n/n4bce3ca2b23b",
+    "pass": 3
+   },
+   {
+    "quote": "店舗のリノベーションであったり、オフィス、工場の設計、また、ゼネコンが手掛けるような比較的大きなプロジェクトのBIMサポート業務を行っています。最近では大阪万博海外パビリオンのBIMマネージャーを務めています。",
+    "url": "https://note.com/shinkano/n/n4bce3ca2b23b",
+    "pass": 3
+   },
+   {
+    "quote": "普段使用しているBIMはRevitとArchiCADです。両方使っている人が珍しいのか、両方使えますというと驚かれたりします。",
+    "url": "https://note.com/shinkano/n/n4bce3ca2b23b",
+    "pass": 3
+   },
+   {
+    "quote": "ゼネコンや設計事務所のサポートの仕事も考えると、今のところどちらのBIMも欠かせない存在です。",
+    "url": "https://note.com/shinkano/n/n4bce3ca2b23b",
+    "pass": 3
+   },
+   {
+    "quote": "BIM以外にもSketchUpやRhinoも使いますが、いわゆる2D専門のCADはまったく使わなくなりました。",
+    "url": "https://note.com/shinkano/n/n4bce3ca2b23b",
+    "pass": 3
+   },
+   {
+    "quote": "私はBIMマネージャーという立場で比較的大きなプロジェクトに関わる関係上、フルスペックのRevitが欠かせません。これは年間40万円ほどかかります。サブスクなので、使っている期間は常にコストがかかります。",
+    "url": "https://note.com/shinkano/n/n4bce3ca2b23b",
+    "pass": 3
+   },
+   {
+    "quote": "小さな設計事務所が20年目にしてやっとたどり着けたやり甲斐ある仕事｜日本中の空き家問題の解決と受注型産業からの脱却までの道のり｜ブルさん｜古市伸一郎",
+    "url": "https://note.com/fado/n/n699b1053ce8a",
+    "pass": 3
+   },
+   {
+    "quote": "小さな設計事務所が20年目にしてやっとたどり着けたやり甲斐ある仕事｜日本中の空き家問題の解決と受注型産業からの脱却までの道のり",
+    "url": "https://note.com/fado/n/n699b1053ce8a",
+    "pass": 3
+   },
+   {
+    "quote": "小さな設計事務所が見つけたやり甲斐ある仕事の方法を、建築に出会った高校生から現在まで、約22年間の行動履歴を元に綴っていきます。一気には書ききれないので、途中の段階で公開していきます。内容が日に日に変わると思いますが、それも含めて楽しんでもらえれば嬉しいです。",
+    "url": "https://note.com/fado/n/n699b1053ce8a",
+    "pass": 3
+   },
+   {
+    "quote": "＊一つのnoteを更新する形で書き進みますので長文になっています。",
+    "url": "https://note.com/fado/n/n699b1053ce8a",
+    "pass": 3
+   },
+   {
+    "quote": "＊タイトルの数字は記事を書いた日にちです。",
+    "url": "https://note.com/fado/n/n699b1053ce8a",
+    "pass": 3
+   },
+   {
+    "quote": "＊気になるタイトルから読んでいただいた方が楽です。",
+    "url": "https://note.com/fado/n/n699b1053ce8a",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社Reborn 古市伸一郎/FAD建築事務所代表",
+    "url": "https://note.com/fado/n/n699b1053ce8a",
+    "pass": 3
+   },
+   {
+    "quote": "僕が、設計という仕事を知ったのは高校3年生の春。当時放送されていた”11PM（イレブンピーエム）”という大人の深夜番組だった。同年代の方々ならご存知だと思うが、いわゆる大人の深夜番組お色気系の内容が多かった。そんな中、月曜日（司会は三枝成彰）だけは今でいう意識高い系の枠で、世界のアカデミックな情報が提供されていた。そんな月曜イレブン（当時そう呼ばれていたと記憶する）で、イタリアの建築家という、もう名前すら忘れてしまったが、見た目にもかっこいいゲストが現れた。当時話題の建築物を紹介していたと思うが、この建築家という仕事がすごく魅力的に見え、自分の将来の仕事を意識した瞬間だった。それを今まで30数年やってるのだから、人生ってそんなもんなのかなぁと今更ながら思う。",
+    "url": "https://note.com/fado/n/n699b1053ce8a",
+    "pass": 3
+   },
+   {
+    "quote": "現場に張り付く社長が“組織の停滞”を生む─中小規模の設計事務所で起こるリーダー不在の構造｜アーキコンシェルジュ",
+    "url": "https://note.com/archiconcierge/n/n2320339fd903",
+    "pass": 3
+   },
+   {
+    "quote": "現場に張り付く社長が“組織の停滞”を生む─中小規模の設計事務所で起こるリーダー不在の構造",
+    "url": "https://note.com/archiconcierge/n/n2320339fd903",
+    "pass": 3
+   },
+   {
+    "quote": "特定の個人や作品を批判する意図はありません。",
+    "url": "https://note.com/archiconcierge/n/n2320339fd903",
+    "pass": 3
+   },
+   {
+    "quote": "一級建築士・心理カウンセラーの視点で感じた手のひらサイズの違和感を、雑談ベースで書いています。",
+    "url": "https://note.com/archiconcierge/n/n2320339fd903",
+    "pass": 3
+   },
+   {
+    "quote": "業界の問題は、誰か一人の能力や性格の話ではなく、だいたい仕組みの話です。",
+    "url": "https://note.com/archiconcierge/n/n2320339fd903",
+    "pass": 3
+   },
+   {
+    "quote": "この章では、教育・育成・業界慣習など、「そうなってしまう理由」を後ろから眺めるように考えます。",
+    "url": "https://note.com/archiconcierge/n/n2320339fd903",
+    "pass": 3
+   },
+   {
+    "quote": "■序章：社長が“ずっと現場にいる”設計事務所の矛盾",
+    "url": "https://note.com/archiconcierge/n/n2320339fd903",
+    "pass": 3
+   },
+   {
+    "quote": "中小の設計事務所や内装会社を見ていると、「社長（所長）が常時現場に張り付いている」という光景に意外とよく出会います。",
+    "url": "https://note.com/archiconcierge/n/n2320339fd903",
+    "pass": 3
+   },
+   {
+    "quote": "設計事務所で、年商8500万になったけど年商3300万の時と年収が変わらない怖い話！｜一級建築士事務所RC design studio所長 澤田友典",
+    "url": "https://note.com/norinorisa/n/n72f27a2fa50c",
+    "pass": 3
+   },
+   {
+    "quote": "設計事務所で、年商8500万になったけど年商3300万の時と年収が変わらない怖い話！",
+    "url": "https://note.com/norinorisa/n/n72f27a2fa50c",
+    "pass": 3
+   },
+   {
+    "quote": "一級建築士事務所RC design studio所長 澤田友典",
+    "url": "https://note.com/norinorisa/n/n72f27a2fa50c",
+    "pass": 3
+   },
+   {
+    "quote": "年商3300万になる年に、収入に余裕が出来たので、その余裕を自分に支払うか、会社に投資して社員を初めて雇うかで悩みました。",
+    "url": "https://note.com/norinorisa/n/n72f27a2fa50c",
+    "pass": 3
+   },
+   {
+    "quote": "いわゆる会社の分岐点で、株式会社にはしていましたが、1人で気軽にやっていくか、大変そうだけど会社として大きくしていくか悩みました。今から、3年半10ヶ月くらい前の話です。",
+    "url": "https://note.com/norinorisa/n/n72f27a2fa50c",
+    "pass": 3
+   },
+   {
+    "quote": "子供が小学4年生と2年生になり、あまり手がかからなくなってきたので、妻に出張多めに行っても良いか相談して、「頑張れば良いじゃん」と言ってもらえた事や、仕事の依頼が前より増え、規模が大きな物件にシフトできそうだった事も、人を雇う後押しになりました。",
+    "url": "https://note.com/norinorisa/n/n72f27a2fa50c",
+    "pass": 3
+   },
+   {
+    "quote": "私は分岐点があれば、どっちが自分にとって面白いかで判断します。1人でやった方が、自由に時間が取れて、旅行とか気軽に行ったりして面白いのか、会社を大きくして、世の中に提供する価値を大きくした方が面白いのか悩みました。",
+    "url": "https://note.com/norinorisa/n/n72f27a2fa50c",
+    "pass": 3
+   },
+   {
+    "quote": "と言っても、会社を大きくする事が自分にとって面白い事かは、正直よく分からなかったのですが、未知な領域に突っ込む面白さを優先して、会社を大きくする方を選びました。まあ、大きくなるかは分からないのですが、大きくする為に考え、行動する時いった感じです。",
+    "url": "https://note.com/norinorisa/n/n72f27a2fa50c",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "川添純一郎 建築設計事務所 /KAWAZOE JUNICHIRO ... - X 川添純一郎 建築設計事務所 /KAWAZOE JUNICHIRO ... - X X https://x.com > kawazoede",
+    "url": "https://x.com/kawazoede",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "kooo architects 小大 建築設計事務所 - LinkedIn kooo architects 小大 建築設計事務所 - LinkedIn LinkedIn https://jp.linkedin.com > company > kooo-architects",
+    "url": "https://jp.linkedin.com/company/kooo-architects",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "西落合のスモールオフィス 川島範久 建築設計事務所 ＋Arup ... 西落合のスモールオフィス 川島範久 建築設計事務所 ＋Arup ... Facebook https://www.facebook.com > Shinkenchikusha > posts",
+    "url": "https://www.facebook.com/Shinkenchikusha/posts/%E8%A5%BF%E8%90%BD%E5%90%88%E3%81%AE%E3%82%B9%E3%83%A2%E3%83%BC%E3%83%AB%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B9%E5%B7%9D%E5%B3%B6%E7%AF%84%E4%B9%85%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80arup%E6%92%AE%E5%BD%B1-%E9%88%B4%E6%9C%A8%E6%B7%B3%E5%B9%B3%E4%BD%8F%E5%AE%85%E5%9C%B0%E3%81%AE%E8%A7%92%E5%9C%B0%E3%81%AB%E5%BB%BA%E3%81%A44%E9%9A%8E%E5%BB%BA%E3%81%A6%E3%81%AE%E5%B0%8F%E8%A6%8F%E6%A8%A1%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B9%E3%83%93%E3%83%AB%E3%81%AE%E6%96%B0%E7%AF%89%E4%B8%8A%E9%9A%8E%E3%82%92%E3%82%BB%E3%83%83%E3%83%88%E3%83%90%E3%83%83%E3%82%AF%E5%88%86%E7%AF%80%E3%81%97%E9%96%8B%E5%8F%A3%E3%82%92%E7%B5%9E%E3%82%8B%E3%81%A8%E5%85%B1%E3%81%AB/1433977335401813/",
+    "pass": 3
+   },
+   {
+    "quote": "小山 建築設計事務所 (@koyamasekkei) - Facebook 小山 建築設計事務所 (@koyamasekkei) - Facebook Facebook https://www.facebook.com > ページ > メディア > 芸術・技術",
+    "url": "https://www.facebook.com/koyamasekkei/?locale=ja_JP",
+    "pass": 3
+   }
+  ]
+ },
+ "figures": {
+  "金額_万円": [
+   {
+    "value": "1000",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "quote": "円未満 23.8％、1000 万円未満 11.7％、5000 万円未満 38.8％、"
+   },
+   {
+    "value": "5000",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "quote": "円未満 23.8％、1000 万円未満 11.7％、5000 万円未満 38.8％、"
+   },
+   {
+    "value": "500",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "quote": "一方、今回の設計事務所調査では、資本金500 万円未満は"
+   },
+   {
+    "value": "0",
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "quote": "0万円以上500万"
+   },
+   {
+    "value": "50",
+    "url": "https://www.arc-navi.shikaku.co.jp/column/details.php?column_id=4344",
+    "quote": "【優勝50万円】教科書を超えた実戦へ"
+   },
+   {
+    "value": "27",
+    "url": "https://www.arc-navi.shikaku.co.jp/column/details.php?column_id=4344",
+    "quote": "日本ハウズインググループ企業✨完全週休2日制・初任給27万円～ / 支え合う職場で、未経験からプロへ"
+   },
+   {
+    "value": "200",
+    "url": "https://note.com/yokokuniyoko/n/n2dc413276e7a",
+    "quote": "高性能PCやトレーニング費用を合わせると、ひとり分の導入だけで100〜200万円ほどかかります"
+   },
+   {
+    "value": "10",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "quote": "3Dプリンターの価格相場はいくら？小型10万円〜業務用・大型機まで比較 - 株式会社井上企画"
+   },
+   {
+    "value": "100",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "quote": "小型・デスクトップ型（10万〜100万円）"
+   },
+   {
+    "value": "1,000",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "quote": "中型・産業用（100万〜1,000万円）"
+   },
+   {
+    "value": "5,000",
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "quote": "大型・ペレット式造形機（1,000万〜5,000万円以上）"
+   },
+   {
+    "value": "10",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "quote": "ELEGOO Saturn 4 Ultra 16K（¥88,000）は、16Kモノクロ液晶によるXYピクセルピッチ19μmの高精細を、10万円を切る価格で提供しています"
+   },
+   {
+    "value": "2,500",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "quote": "750万〜2,500万円"
+   },
+   {
+    "value": "3,500",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "quote": "賃上げ特例で850万〜3,500万円"
+   },
+   {
+    "value": "50",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "quote": "50万円（特例併用で最大250万円）"
+   },
+   {
+    "value": "250",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "quote": "50万円（特例併用で最大250万円）"
+   },
+   {
+    "value": "100",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "quote": "価格：100万円 ~ 500万円"
+   },
+   {
+    "value": "500",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "quote": "価格：100万円 ~ 500万円"
+   },
+   {
+    "value": "300",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "quote": "■約300万円からマイホームが建設可能です"
+   },
+   {
+    "value": "1000",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "quote": "価格：1000万円 ~ 5000万円"
+   },
+   {
+    "value": "5000",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "quote": "価格：1000万円 ~ 5000万円"
+   },
+   {
+    "value": "1",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "quote": "価格：1万円 ~ 10万円"
+   },
+   {
+    "value": "10",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "quote": "価格：1万円 ~ 10万円"
+   },
+   {
+    "value": "50",
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "quote": "価格：10万円 ~ 50万円"
+   },
+   {
+    "value": "300",
+    "url": "https://3dprinter.be-full.jp/column/solution-architecture/",
+    "quote": "販売価格は約300万円とリーズナブルな点も魅力の一つです"
+   },
+   {
+    "value": "7000",
+    "url": "https://3dprinter.be-full.jp/column/solution-architecture/",
+    "quote": "一般的に300mm角以上の産業用光造形3Dプリンターの価格は、2000万～7000万円が相場ですが、iSLAシリーズはその半額以下で購入可能です"
+   },
+   {
+    "value": "1000",
+    "url": "https://3dprinter.be-full.jp/column/solution-architecture/",
+    "quote": "例えば、iSLA300は1000万円未満で購入できます"
+   },
+   {
+    "value": "1",
+    "url": "https://3dprinter.be-full.jp/column/solution-architecture/",
+    "quote": "さらに、使用する樹脂材料も1kgあたり1万円台から購入できるため、運用コストを抑えられる点も魅力です"
+   },
+   {
+    "value": "5",
+    "url": "https://hojokin-office.essencimo.co.jp/column/%E3%80%902025%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%A7%E5%B0%8E%E5%85%A5%E3%81%A7%E3%81%8D%E3%82%8B%EF%BC%81%E5%BB%BA%E7%AF%89%E3%83%BB%E8%A8%AD%E8%A8%88%E5%90%91/",
+    "quote": "補助額：1プロセス以上で5万円以上150万円未満、4プロセス以上で150万円以上450万円以下（150万円以上の申請は賃上げ要件あり）"
+   },
+   {
+    "value": "150",
+    "url": "https://hojokin-office.essencimo.co.jp/column/%E3%80%902025%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%A7%E5%B0%8E%E5%85%A5%E3%81%A7%E3%81%8D%E3%82%8B%EF%BC%81%E5%BB%BA%E7%AF%89%E3%83%BB%E8%A8%AD%E8%A8%88%E5%90%91/",
+    "quote": "補助額：1プロセス以上で5万円以上150万円未満、4プロセス以上で150万円以上450万円以下（150万円以上の申請は賃上げ要件あり）"
+   },
+   {
+    "value": "450",
+    "url": "https://hojokin-office.essencimo.co.jp/column/%E3%80%902025%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%A7%E5%B0%8E%E5%85%A5%E3%81%A7%E3%81%8D%E3%82%8B%EF%BC%81%E5%BB%BA%E7%AF%89%E3%83%BB%E8%A8%AD%E8%A8%88%E5%90%91/",
+    "quote": "補助額：1プロセス以上で5万円以上150万円未満、4プロセス以上で150万円以上450万円以下（150万円以上の申請は賃上げ要件あり）"
+   },
+   {
+    "value": "5",
+    "url": "https://www.graphisoft.com/ja-jp/campaigns/it-subsidy/",
+    "quote": "導入等の必要経費の半分（通常枠※1プロセス以上なら5万円～最大150万円まで）"
+   },
+   {
+    "value": "150",
+    "url": "https://www.graphisoft.com/ja-jp/campaigns/it-subsidy/",
+    "quote": "導入等の必要経費の半分（通常枠※1プロセス以上なら5万円～最大150万円まで）"
+   }
+  ]
+ },
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004005673",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/data/e-census/2021/kekka/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chusho.meti.go.jp/koukai/chousa/chu_kigyocnt/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/ee4ca90851f3aa9bc80048786af269a8",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200553",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.njr.or.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://digital-construction.jp/column/2465",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arc-navi.shikaku.co.jp/column/details.php?column_id=4344",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.honzawa-net.co.jp/house/honzawa/news/blog-10591.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ondeck.jp/library/interview/15258",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yokokuniyoko/n/n2dc413276e7a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nihon-ma.co.jp/page/interview/koyo_disc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shoei-sekkei.co.jp/blog/?p=1721",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dprinter.be-full.jp/column/solution-architecture/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kensetsu_dx/n/nc426a04af3eb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hojokin-office.essencimo.co.jp/column/%E3%80%902025%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%A7%E5%B0%8E%E5%85%A5%E3%81%A7%E3%81%8D%E3%82%8B%EF%BC%81%E5%BB%BA%E7%AF%89%E3%83%BB%E8%A8%AD%E8%A8%88%E5%90%91/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://it-shien.smrj.go.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.graphisoft.com/ja-jp/campaigns/it-subsidy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cpu-net.co.jp/form/itsubsidy.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://archi.fukuicompu.co.jp/feature/hojokin.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sbecouncil.org/about-us/facts-and-data/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.uschamber.com/small-business/small-business-by-the-numbers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://adsknews.autodesk.com/en/pressrelease/introducing-autodesk-for-small-business-for-the-small-businesses-shaping-design-and-make/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aia.org/aia-architect/article/latest-insights-2024-firm-survey-report",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.forbes.com/advisor/business/small-business-statistics/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/nami_kozo/n/n1566fbd82ff9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/flowworks/n/ned79311ba2f9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/shinkano/n/n4bce3ca2b23b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/fado/n/n699b1053ce8a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/kawazoede",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/kooo-architects",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Shinkenchikusha/posts/%E8%A5%BF%E8%90%BD%E5%90%88%E3%81%AE%E3%82%B9%E3%83%A2%E3%83%BC%E3%83%AB%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B9%E5%B7%9D%E5%B3%B6%E7%AF%84%E4%B9%85%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80arup%E6%92%AE%E5%BD%B1-%E9%88%B4%E6%9C%A8%E6%B7%B3%E5%B9%B3%E4%BD%8F%E5%AE%85%E5%9C%B0%E3%81%AE%E8%A7%92%E5%9C%B0%E3%81%AB%E5%BB%BA%E3%81%A44%E9%9A%8E%E5%BB%BA%E3%81%A6%E3%81%AE%E5%B0%8F%E8%A6%8F%E6%A8%A1%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B9%E3%83%93%E3%83%AB%E3%81%AE%E6%96%B0%E7%AF%89%E4%B8%8A%E9%9A%8E%E3%82%92%E3%82%BB%E3%83%83%E3%83%88%E3%83%90%E3%83%83%E3%82%AF%E5%88%86%E7%AF%80%E3%81%97%E9%96%8B%E5%8F%A3%E3%82%92%E7%B5%9E%E3%82%8B%E3%81%A8%E5%85%B1%E3%81%AB/1433977335401813/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/koyamasekkei/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/archiconcierge/n/n2320339fd903",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/norinorisa/n/n72f27a2fa50c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/nami_kozo/n/n1566fbd82ff9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/fado/n/n699b1053ce8a",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "建築設計事務所（小規模） 事業所数 経済センサス 従業者数 統計",
+   "results": [
+    "https://www.e-stat.go.jp/dbview?sid=0004005673",
+    "https://www.stat.go.jp/data/e-census/2021/kekka/index.html",
+    "https://www.chusho.meti.go.jp/koukai/chousa/chu_kigyocnt/index.html",
+    "https://www.sangyo-rodo.metro.tokyo.lg.jp/toukei/ee4ca90851f3aa9bc80048786af269a8.pdf",
+    "https://www.e-stat.go.jp/stat-search?toukei=00200553",
+    "https://www.pref.osaka.lg.jp/o040090/toukei/e-census/r3_census_jugyosya_.html",
+    "https://www.city.suita.osaka.jp/shisei/1019075/1005405.html",
+    "https://www.toukei.metro.tokyo.lg.jp/ecensus/kzsensuska/2021/ka21t10000.htm",
+    "https://www.stat.go.jp/data/e-census/2026/gaiyo.html",
+    "https://www.e-stat.go.jp/stat-search/database?layout=dataset&statdisp_id=0004003966"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "建築設計事務所（小規模） 業界団体 会員数 加盟店数",
+   "results": [
+    "https://www.njr.or.jp/",
+    "https://news-sv.aij.or.jp/shien/s2/chousabukai/sekkeichousa0710.pdf",
+    "https://digital-construction.jp/column/2465",
+    "https://www.arc-navi.shikaku.co.jp/column/details.php?column_id=4344",
+    "https://www.honzawa-net.co.jp/house/honzawa/news/blog-10591.html",
+    "https://hamaken.jp/pages/41/",
+    "https://news.build-app.jp/article/37558/",
+    "https://www.yasui-archi.co.jp/about/outline/",
+    "https://www.youtube.com/watch?v=5WahPb1eSSg",
+    "https://mdb.jmar.co.jp/contents/00318254_sample.pdf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "建築設計事務所（小規模） 社長 インタビュー 人手不足 後継者 課題",
+   "results": [
+    "https://www.ondeck.jp/library/interview/15258",
+    "https://www.h-design24.com/post/%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AE%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%82%92%E8%A7%A3%E6%B6%88-bim%E3%81%A8%E5%A4%96%E6%B3%A8%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%A5%AD%E5%8B%99%E5%8A%B9%E7%8E%87%E5%8C%96%E6%88%A6%E7%95%A5",
+    "https://note.com/yokokuniyoko/n/n2dc413276e7a",
+    "https://www.nihon-ma.co.jp/page/interview/koyo_disc/",
+    "https://shoei-sekkei.co.jp/blog/?p=1721",
+    "https://masouken.com/%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AEM&A%E3%81%A8%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99",
+    "https://www.arc-agency.jp/magazine/14409",
+    "https://www.chusho.meti.go.jp/koukai/kenkyukai/hitodetaiou/2017/170331torimatomejireisyu.pdf",
+    "https://farmo.info/journal/ceo-interview-01/",
+    "https://44jyuku.com/blog/kuwabaratetsuya/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "建築設計事務所（小規模） 3Dプリンター 導入事例 価格 小規模",
+   "results": [
+    "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "https://skhonpo.com/blogs/3dprinter-practice/architecture-firm-3d-printer-guide",
+    "https://mono.ipros.com/cg2/3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/%E5%BB%BA%E7%AF%89/",
+    "https://3dprinter.be-full.jp/column/solution-architecture/",
+    "https://note.com/kensetsu_dx/n/nc426a04af3eb",
+    "https://www.shimz.co.jp/company/ir/pdf/240327.pdf",
+    "https://www.youtube.com/watch?v=iH1kbmDyU2A",
+    "https://www.ricoh.co.jp/3dp/print_service/case/unuma",
+    "https://www.otsuka-shokai.co.jp/products/case/s-pec-dx.html",
+    "https://www.ricoh.co.jp/3dp/case"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "建築設計事務所（小規模） ソフト 月額 導入 IT導入補助金",
+   "results": [
+    "https://hojokin-office.essencimo.co.jp/column/%E3%80%902025%E5%B9%B4%E5%BA%A6%E7%89%88%E3%80%91%E8%A3%9C%E5%8A%A9%E9%87%91%E3%81%A7%E5%B0%8E%E5%85%A5%E3%81%A7%E3%81%8D%E3%82%8B%EF%BC%81%E5%BB%BA%E7%AF%89%E3%83%BB%E8%A8%AD%E8%A8%88%E5%90%91/",
+    "https://it-shien.smrj.go.jp/",
+    "https://www.graphisoft.com/ja-jp/campaigns/it-subsidy/",
+    "https://www.cpu-net.co.jp/form/itsubsidy.html",
+    "https://archi.fukuicompu.co.jp/feature/hojokin.html",
+    "https://www.es-service.net/subsidy/",
+    "https://v-spirits.com/%E8%A3%9C%E5%8A%A9%E9%87%91%E3%83%BB%E5%8A%A9%E6%88%90%E9%87%91/structural-analysis-software-subsidy",
+    "https://ittoollist.com/ittools/",
+    "https://andpad.co.jp/news/14215/",
+    "https://construction-dx.com/industry/it-introduction-subsidy"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "small architecture studio small business owners statistics establishments employees spending software",
+   "results": [
+    "https://sbecouncil.org/about-us/facts-and-data/",
+    "https://www.uschamber.com/small-business/small-business-by-the-numbers",
+    "https://adsknews.autodesk.com/en/pressrelease/introducing-autodesk-for-small-business-for-the-small-businesses-shaping-design-and-make/",
+    "https://www.aia.org/aia-architect/article/latest-insights-2024-firm-survey-report",
+    "https://www.forbes.com/advisor/business/small-business-statistics/",
+    "https://www.xero.com/us/small-businesses/architects/",
+    "https://www.spiceworks.com/research/state-of-it-budget/",
+    "https://www.jpmorganchase.com/institute/all-topics/business-growth-and-entrepreneurship/understanding-ai-use-by-small-businesses",
+    "https://www.netsuite.com/portal/resource/articles/financial-management/small-business-payroll-statistics.shtml",
+    "https://advocacy.sba.gov/2025/06/30/2025-small-business-profiles-for-the-states-territories-and-nation/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 建築設計事務所（小規模）",
+   "results": [
+    "https://note.com/nami_kozo/n/n1566fbd82ff9",
+    "https://note.com/flowworks/n/ned79311ba2f9",
+    "https://note.com/shinkano/n/n4bce3ca2b23b",
+    "https://note.com/fado/n/n699b1053ce8a",
+    "https://note.com/chakiuematsu/n/nc3c38dcd0b74",
+    "https://note.com/naoki_ilabo/n/nd25ffddfaffa",
+    "https://note.com/tkyeda_archi/n/n3f36573a5f26",
+    "https://note.com/kuuta2022/n/n22a51fcdd1e1",
+    "https://note.com/small_design/n/n44bf9445aaf6",
+    "https://note.com/tokusan_archi/n/nba466d6c32b0"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:x.com 建築設計事務所（小規模）",
+   "results": [
+    "https://x.com/remgoto/status/1945099895829844033",
+    "https://x.com/kawazoede",
+    "https://x.com/a_fukagawa",
+    "https://x.com/shinkenchikusha/status/1902193310414037346",
+    "https://x.com/kmrysk1120",
+    "https://x.com/fh3PYW4lp718482",
+    "https://x.com/naokikataoka",
+    "https://x.com/g_9x9",
+    "https://x.com/nrhs_kawashima/status/1937284831639142674"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com 建築設計事務所（小規模）",
+   "results": [
+    "https://jp.linkedin.com/pulse/navigating-path-should-i-study-architecture-interior-design-dudzicki-xbdhe?tl=ja",
+    "https://jp.linkedin.com/company/kooo-architects",
+    "https://jp.linkedin.com/in/%E6%AD%A3%E6%B2%BB-%E5%BB%A3%E7%80%AC-353b643a9",
+    "https://jp.linkedin.com/in/%E5%95%93%E5%90%BE-%E9%A3%AF%E5%A1%9A-31a541161",
+    "https://www.linkedin.com/posts/tomohiro-fukuda-a5350023_%E5%AE%89%E8%97%A4%E5%BF%A0%E9%9B%84%E6%B0%8F%E3%81%AE%E3%83%93%E3%82%B8%E3%83%A7%E3%83%B3%E3%82%92%E5%A4%A7%E6%88%90%E6%97%A5%E5%BB%BA%E3%81%AE%E5%BC%B7%E5%8A%9B%E3%83%81%E3%83%BC%E3%83%A0%E3%81%A7%E5%AE%9F%E7%8F%BE%E3%81%97%E3%81%9F%E5%A4%A7%E9%98%AA%E5%A4%A7%E5%AD%A6%E6%97%A5%E6%9C%AC%E8%B2%A1%E5%9B%A3-%E6%84%9F%E6%9F%93%E7%97%87-activity-7527893435161399297-_vi5",
+    "https://jp.linkedin.com/pulse/future-small-architectural-practice-depends-protecting-jim-hicks-b3a9e?tl=ja",
+    "https://www.linkedin.com/company/saad-architects",
+    "https://jp.linkedin.com/company/atelier-0",
+    "https://www.linkedin.com/posts/ghali-bouayad-architect_topnewarchitects-japanesearchitect-%E4%B8%80%E7%B4%9A%E5%BB%BA%E7%AF%89%E5%A3%AB-activity-7152882879239176192-Bw-M",
+    "https://jp.linkedin.com/in/綾香-小嶋-3a66b3353"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com 建築設計事務所（小規模）",
+   "results": [
+    "https://www.facebook.com/Shinkenchikusha/posts/%E8%A5%BF%E8%90%BD%E5%90%88%E3%81%AE%E3%82%B9%E3%83%A2%E3%83%BC%E3%83%AB%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B9%E5%B7%9D%E5%B3%B6%E7%AF%84%E4%B9%85%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80arup%E6%92%AE%E5%BD%B1-%E9%88%B4%E6%9C%A8%E6%B7%B3%E5%B9%B3%E4%BD%8F%E5%AE%85%E5%9C%B0%E3%81%AE%E8%A7%92%E5%9C%B0%E3%81%AB%E5%BB%BA%E3%81%A44%E9%9A%8E%E5%BB%BA%E3%81%A6%E3%81%AE%E5%B0%8F%E8%A6%8F%E6%A8%A1%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B9%E3%83%93%E3%83%AB%E3%81%AE%E6%96%B0%E7%AF%89%E4%B8%8A%E9%9A%8E%E3%82%92%E3%82%BB%E3%83%83%E3%83%88%E3%83%90%E3%83%83%E3%82%AF%E5%88%86%E7%AF%80%E3%81%97%E9%96%8B%E5%8F%A3%E3%82%92%E7%B5%9E%E3%82%8B%E3%81%A8%E5%85%B1%E3%81%AB/1433977335401813/",
+    "https://www.facebook.com/na.style.good.design/posts/%E4%B8%8B%E7%94%BA%E3%81%AE%E5%B0%8F%E3%81%95%E3%81%AA%E5%AE%B6-%E5%BB%BA%E7%AF%89%E5%AE%B6%E4%BC%8A%E7%A4%BC%E6%99%BA%E3%81%95%E3%82%93%E3%81%AE%E8%A8%AD%E8%A8%88%E4%B8%8B%E7%94%BA%E3%81%AE%E5%B0%8F%E3%81%95%E3%81%AA%E5%AE%B6-%E4%B8%8B%E7%94%BA%E3%81%AB%E4%BD%87%E3%82%80%E5%BB%B6%E5%BA%8A25%E5%9D%AA%E7%A8%8B%E3%81%AE%E5%B0%8F%E3%81%95%E3%81%AA%E4%BD%8F%E5%AE%85%E3%81%A7%E3%81%99-%E6%96%BD%E4%B8%BB%E3%81%A7%E3%81%82%E3%82%8A%E8%A8%AD%E8%A8%88%E8%80%85%E3%81%AF%E4%BC%8A%E7%A4%BC%E6%99%BA%E6%B0%8F%E6%96%BD%E5%B7%A5%E3%82%92%E6%8B%85%E5%BD%93%E3%81%95%E3%81%9B%E3%81%A6%E9%A0%82%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-%E3%82%B3%E3%83%B3%E3%83%91%E3%82%AF%E3%83%88%E3%81%AA/1965518827919347/",
+    "https://www.facebook.com/anap.architect/",
+    "https://www.facebook.com/koyamasekkei/?locale=ja_JP",
+    "https://www.facebook.com/kajima.publishing/posts/sd%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC2018%E5%8F%97%E8%B3%9E%E8%80%85%E3%81%AE%E3%81%93%E3%81%A8%E3%81%B0-%E7%9F%B3%E3%81%A8%E5%B1%8B%E6%A0%B9-%E5%B0%8F%E3%81%95%E3%81%AA%E3%83%9B%E3%83%86%E3%83%AB%E3%81%A8%E3%83%AF%E3%82%A4%E3%83%8A%E3%83%AA%E3%83%BC%E9%AB%98%E6%B1%A0%E8%91%89%E5%AD%90-%E5%B0%BE%E9%87%8E%E5%85%8B%E7%9F%A9-%E8%8D%89%E9%87%8E-%E4%BD%91-%E6%B5%9C%E7%94%B0%E8%8B%B1%E6%98%8E%E5%A5%A8%E5%8A%B1%E8%B3%9E-%E5%A5%A8%E5%8A%B1%E8%B3%9E%E3%82%92%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99-%E5%AF%A9%E6%9F%BB%E5%93%A1/2268441493427717/",
+    "https://www.facebook.com/Hiroshima.Architecture.Exhibition/videos/%E7%A7%BB%E5%8B%95%E5%9E%8B%E3%82%AD%E3%82%AA%E3%82%B9%E3%82%AF%E3%83%BC%E5%B0%8F%E3%81%95%E3%81%AA%E5%BB%BA%E7%AF%89%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%8801%E3%81%A4%E3%81%BC%E3%82%84%E8%A8%AD%E8%A8%88%E5%A0%80%E9%83%A8%E5%AE%89%E5%97%A3%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E5%8D%94%E8%B3%9B%E3%82%A6%E3%83%83%E3%83%89%E3%83%AF%E3%83%B3%E6%9E%AF%E5%B1%B1%E6%B0%B4%E5%BA%AD%E5%9C%92%E3%81%AE%E4%B8%AD%E3%81%AB%E5%87%9B%E3%81%A8%E4%BD%87%E3%82%80%E3%82%AD%E3%82%AA%E3%82%B9%E3%82%AF%E5%A0%80%E9%83%A8%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%A7%E3%81%AF%E5%B0%8F%E3%81%95%E3%81%AA%E5%B7%A8%E4%BA%BA%E3%81%A8%E5%91%BC%E3%81%B0%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E4%B8%80/682840608208091/",
+    "https://www.facebook.com/100057679988827/videos/%E5%B0%8F%E3%81%95%E3%81%AA%E5%B0%8F%E9%83%A8%E5%B1%8B-%E5%90%8D%E5%89%8D%E3%81%AE%E3%81%AA%E3%81%84%E5%B0%8F%E3%81%95%E3%81%AA%E9%83%A8%E5%B1%8B%E3%81%AF%E7%84%A1%E9%A7%84%E3%82%86%E3%81%A8%E3%82%8A-%E3%82%B9%E3%83%84%E3%83%BC%E3%83%AB%E3%82%92%E6%8C%81%E3%81%A1%E8%BE%BC%E3%82%93%E3%81%A7%E3%81%8A%E3%81%93%E3%82%82%E3%82%8A%E8%AA%AD%E6%9B%B8-%E3%81%8A%E5%AD%90%E6%A7%98%E3%81%AE%E3%83%AC%E3%82%B4%E8%A3%BD%E4%BD%9C%E5%B7%A5%E6%88%BF-%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AF%E7%84%A1%E9%99%90%E3%81%AB-%E5%B2%90%E9%98%9C%E7%9C%8C%E7%91%9E%E7%A9%82%E5%B8%82%E3%81%AE%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%84/1259368788860558/",
+    "https://www.facebook.com/archiphotonet/posts/%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96%E8%A8%98%E4%BA%8B%E5%8C%97%E6%BE%A4%E4%BC%B8%E6%B5%A9%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B%E5%8B%99%E6%89%80%E3%81%AB%E3%82%88%E3%82%8B%E5%B0%8F%E3%81%95%E3%81%AA%E3%83%9E%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E5%AE%B6%E5%85%B7/4005981706104636/",
+    "https://www.facebook.com/masahiro.hoshida.architecture/photos/1315089503648465/",
+    "https://www.facebook.com/masahiro.hoshida.architecture/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "建築設計事務所（小規模） note 社長",
+   "results": [
+    "https://note.com/archiconcierge/n/n2320339fd903",
+    "https://note.com/norinorisa/n/n72f27a2fa50c",
+    "https://note.com/nami_kozo/n/n1566fbd82ff9",
+    "https://note.com/fado/n/n699b1053ce8a",
+    "https://note.kodato.com/n/n0252d78a3373?sub_rt=share_pw",
+    "https://note.com/snark_inc/n/n2f887a33bc3c",
+    "http://www.homeliving.co.jp/20250106/note-architects",
+    "https://note-arch.com/about/",
+    "https://compalyze.co.jp/company/2010601066569",
+    "https://note-arch.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "建築設計事務所（小規模） X 投稿",
+   "results": [
+    "https://x.com/kenchiku_zyoho",
+    "https://www.instagram.com/reel/DUarVIyEgBU/",
+    "https://www.instagram.com/p/DgUs1WbkgVe/",
+    "https://sumaidea.com/architects/detail/15950/",
+    "https://note.com/nami_kozo/n/n1566fbd82ff9",
+    "https://architag.jp/",
+    "https://mag.tecture.jp/feature/20221004-interview-with-tsujipoyo/",
+    "https://www.instagram.com/koooarchitects/",
+    "https://www.min-kei.jp/architecturaldesign-success/",
+    "https://x.com/fudosan_prhub/status/2125817942759879099"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "small architecture studio site:linkedin.com",
+   "results": [
+    "https://uk.linkedin.com/company/a-small-studio-ltd",
+    "https://www.linkedin.com/posts/yaqin1202_maybe-being-a-small-architecture-studio-doesn-activity-7506798773197717504-iMri",
+    "https://www.linkedin.com/pulse/benefits-working-small-architecture-firm-dean-dewhirst",
+    "https://www.linkedin.com/company/y.a.-studio",
+    "https://www.linkedin.com/company/little-diversified-architectural-consulting",
+    "https://www.linkedin.com/company/formative-architecture",
+    "https://pr.linkedin.com/company/architectural-studio-pr",
+    "https://www.linkedin.com/posts/ayashlachter_most-architecture-firms-stay-small-here-activity-7364680319754518530-RNvg",
+    "https://www.linkedin.com/in/petesenty"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "項目4_比較相手": "記載なし（読んだ42頁・検索13回）"
+ }
+}

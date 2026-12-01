@@ -1,0 +1,636 @@
+{
+ "name": "株式会社ウィル 本社",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T05:04:48.998011+00:00",
+ "official_url": "http://will-mfg.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "木津川工場：〒619-0218 京都府木津川市城山台2-2-3 アクセスMAPはこちら 精華工場：〒619-0237 京都府相楽郡精華町光台3-7-1 アクセスMAPはこちら",
+    "url": "https://www.will-mfg.com/about",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "堀田 英嗣",
+    "url": "https://www.will-mfg.com/about",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "90名（2025年6月1日時点）",
+    "url": "https://www.will-mfg.com/about",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "取引先",
+    "value": "電子部品メーカー 自動車部品メーカー 医療部品メーカー",
+    "url": "https://www.will-mfg.com/about",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "CNC自動旋盤にて高精度・高品質の製品を製作しています。 特に細径物においては、細径仕様のNC旋盤にて加工を実施。 φ0.03～の商品から加工可能です。",
+    "url": "https://www.will-mfg.com/about",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "グループ会社",
+    "value": "ウィルベトナム、株式会社サートレック",
+    "url": "https://www.will-mfg.com/about",
+    "pass": 1
+   },
+   {
+    "label": "木津川工場",
+    "value": "〒619-0218 京都府木津川市城山台2-2-3",
+    "url": "https://www.will-mfg.com/about",
+    "pass": 1
+   },
+   {
+    "label": "精華工場",
+    "value": "〒619-0237 京都府相楽郡精華町光台3-7-1",
+    "url": "https://www.will-mfg.com/about",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "試作から量産まで対応し、難加工材・複雑形状にも柔軟に対応します",
+    "url": "https://www.will-mfg.com/",
+    "pass": 1
+   },
+   {
+    "quote": "顧客のニーズに合わせた多品種少量生産や、海外顧客向けの製品出荷（全体の約6割）などにも対応しており、景気や業界変動の影響を受けにくい柔軟な体制も特徴です",
+    "url": "https://www.will-mfg.com/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "近年、半導体・自動車・医療分野において、精密部品に求められる品質・納期・多品種対応のニーズはますます高度化・多様化しています",
+    "url": "https://www.will-mfg.com/recruit/about/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "我々はミクロン単位の精度が要求される半導体・医療・宇宙開発分野等に使用される部品加工のプロフェッショナル集団です",
+    "url": "https://www.will-mfg.com/",
+    "pass": 1
+   },
+   {
+    "quote": "それは、人の命を支え、宇宙空間を駆け、テクノロジーの進化を加速させる「未来の一部」です",
+    "url": "https://www.will-mfg.com/",
+    "pass": 1
+   },
+   {
+    "quote": "μ（ミクロン）単位の精密加工に精通し、半導体・医療・宇宙分野の高品質部品を製造しています",
+    "url": "https://www.will-mfg.com/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：S45C, 表面処理：なし, 用途：自動車部品, 大きさ：φ8mm×25mm",
+    "url": "https://www.will-mfg.com/archives/product",
+    "pass": 1
+   },
+   {
+    "quote": "材質：S45C, 表面処理：なし, 用途：自動車部品, 大きさ：φ9mm×16mm, クロス穴径：φ5mm, 縦穴：φ2.3mm×10mm",
+    "url": "https://www.will-mfg.com/archives/product",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、精密加工を通じて、医療・半導体・宇宙など、人類の未来を切り拓く産業を支える存在であり続けます",
+    "url": "https://www.will-mfg.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "有限会社ウィル設立 兵庫県加西市にて自動車部品製造開始",
+    "url": "https://www.will-mfg.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "半導体プリント基板の検査用コンタクトプローブの切削加工を開始",
+    "url": "https://www.will-mfg.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "弊社の「超微細精密金属加工技術を駆使した半導体検査用プローブ」が令和元年度京都中小企業優秀技術賞を受賞",
+    "url": "https://www.will-mfg.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "ウィルは半導体業界や様々な分野で展開される",
+    "url": "https://www.will-mfg.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "ウィルは半導体業界や様々な分野で展開される",
+    "url": "https://www.will-mfg.com/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、半導体検査用コンタクトプローブをはじめ、自動車部品や医療関連の精密パーツなど、人々の生活を支えるさまざまな分野で製品を提供しています",
+    "url": "https://www.will-mfg.com/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "スマートフォン、自動車、医療機器——そのどれもが、“確かな接点”に支えられており、私たちはその一端を担っています",
+    "url": "https://www.will-mfg.com/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちが携わる精密部品製造の分野は、半導体・自動車・医療といった社会インフラを支える基幹産業に深く関係しています",
+    "url": "https://www.will-mfg.com/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "特に半導体分野では、AI・IoT・電動化・5Gといった技術の発展により、世界的に供給拠点の再構築が進んでいます",
+    "url": "https://www.will-mfg.com/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "また、当社ではプローブパーツだけでなく、自動車向けの高精度部品や医療機器に使用される信頼性の高いパーツなども製造しており、複数分野における実績と技術力を活かして、安定した事業基盤を築いています",
+    "url": "https://www.will-mfg.com/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "近年、半導体・自動車・医療分野において、精密部品に求められる品質・納期・多品種対応のニーズはますます高度化・多様化しています",
+    "url": "https://www.will-mfg.com/recruit/about/",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品ギャラリー | NC旋盤による超微細精密切削加工 | 株式会社ウィル | 株式会社WILL",
+    "url": "https://www.will-mfg.com/archives/product",
+    "pass": 1
+   },
+   {
+    "quote": "CNC自動旋盤にて高精度・高品質の製品を製作しています",
+    "url": "https://www.will-mfg.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "また、微細品及び品質（製品寸法、非破壊内部検査、形状、面粗さ）を保証するための検査装置も充実しております",
+    "url": "https://www.will-mfg.com/facility",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、半導体検査用コンタクトプローブをはじめ、自動車部品や医療関連の精密パーツなど、人々の生活を支えるさまざまな分野で製品を提供しています",
+    "url": "https://www.will-mfg.com/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の多様化に伴い、社内では営業・製造・品質保証など多くの職種が連携しながらモノづくりを進めています",
+    "url": "https://www.will-mfg.com/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "世界に向けて、信頼ある製品を届ける仕事",
+    "url": "https://www.will-mfg.com/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "国内市場においても、安定した需要を背景に着実な出荷を継続しており、今後はさらなる製品価値の向上とサービス強化を通じて、より多くのお客様に選ばれる企業を目指してまいります",
+    "url": "https://www.will-mfg.com/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "顧客のニーズに合わせた多品種少量生産や、海外顧客向けの製品出荷（全体の約6割）などにも対応しており、景気や業界変動の影響を受けにくい柔軟な体制も特徴です",
+    "url": "https://www.will-mfg.com/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "安定した業界の中で、ものづくりに誠実に向き合える方々とともに、これからの時代に必要とされる製品づくりを続けていきたいと考えています",
+    "url": "https://www.will-mfg.com/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "製品を扱う、刺激的な面も",
+    "url": "https://www.will-mfg.com/recruit/voice/interview03.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、初めて製品の実物を見たときの、そのあまりの小ささ、形状の正確さへの驚きは忘れられません",
+    "url": "https://www.will-mfg.com/recruit/voice/interview03.html",
+    "pass": 1
+   },
+   {
+    "quote": "目標はいくつもありますが、まずは製品や業界に対する知識・理解を深めたいというのが一番です",
+    "url": "https://www.will-mfg.com/recruit/voice/interview03.html",
+    "pass": 1
+   },
+   {
+    "quote": "メール、メッセージチェック、製品ごとの切削の進捗確認等から始まります",
+    "url": "https://www.will-mfg.com/recruit/voice/interview03.html",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質：SCM415, 表面処理：なし, 用途：油圧部品, 大きさ：φ9mm×70mm, クロス穴径：φ0.8mm, 縦穴：2.5mm×40mm",
+    "url": "https://www.will-mfg.com/archives/product",
+    "pass": 1
+   },
+   {
+    "quote": "材質：S45C, 表面処理：なし, 用途：自動車部品, 大きさ：φ8mm×25mm",
+    "url": "https://www.will-mfg.com/archives/product",
+    "pass": 1
+   },
+   {
+    "quote": "材質：S45C, 表面処理：なし, 用途：自動車部品, 大きさ：φ9mm×16mm, クロス穴径：φ5mm, 縦穴：φ2.3mm×10mm",
+    "url": "https://www.will-mfg.com/archives/product",
+    "pass": 1
+   },
+   {
+    "quote": "材質：BeCu, 表面処理：なし, 用途：電子部品, 大きさ：φ1.5mm×10mm, クロス穴径：φ0.38mm, 縦穴：1mm×4mm, 備考： ローレット加工/すり割加工",
+    "url": "https://www.will-mfg.com/archives/product",
+    "pass": 1
+   },
+   {
+    "quote": "材質：Pd合金, 表面処理：なし, 用途：電子部品, 大きさ：φ0.5mm×0.8mm",
+    "url": "https://www.will-mfg.com/archives/product",
+    "pass": 1
+   },
+   {
+    "quote": "材質：BeCu, 表面処理：Niメッキ→金メッキ, 用途：電子部品, 大きさ：φ0.5mm×2mm, クロス穴径：φ0.15mm, 縦穴：φ0.25mm×1.8mm",
+    "url": "https://www.will-mfg.com/archives/product",
+    "pass": 1
+   },
+   {
+    "quote": "材質：リン青銅, 表面処理：Niメッキ→金メッキ, 用途：電子部品, 大きさ：φ0.3mm×4mm, 穴径：φ0.22mm, 備考：絞り加工",
+    "url": "https://www.will-mfg.com/archives/product",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SK4, 表面処理：Niメッキ→金メッキ, 用途：電子部品, 大きさ：φ0.35mm×0.5mm",
+    "url": "https://www.will-mfg.com/archives/product",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "メール、メッセージチェック、製品ごとの切削の進捗確認等から始まります",
+    "url": "https://www.will-mfg.com/recruit/voice/interview03.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "すべての製品・サービス 一覧 | ウィル 本社 - Powered by イプロスも... — Jul 21, 2026 · すべての製品・サービス 医療用SUS316カテーテルチップ高精度微細加工 半導体電気検査用 コンタクトプローブ部品｜±0.005mm加工 高精度コネクタ部品の微細切削加工｜±0.005mm公差・量産対応 加工事例",
+    "url": "https://pr.mono.ipros.com/will-mfg/product/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス | ウィル 本社 - Powered by イプロスものづくり — 当社では微細部品加工に特化した加工条件の最適化と材質特性を踏まえたノウハウにより、 φ0.05～φ10mmまで幅広いサイズレンジで±0.005mmの寸法精度を実現。 試作から量産（数万本）まで同一品質で対応可能です。",
+    "url": "https://pr.mono.ipros.com/will-mfg/product/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "株式会社ウィルグループ . Will Group, Inc. - LinkedIn 東京に本社を置くウィルグループの歴史は、1997年にわずか3名の社員で設立された株式会社セントメディアから始まりました。 現在、ウィルグループは6,200名以上の社員で構成され、世界20カ国以上で事業を展開しています。",
+    "url": "https://jp.linkedin.com/company/willgroupinc",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ウィルエージェンシー | LinkedIn 株式会社ウィルエージェンシー | LinkedInのフォロワー数44人。 社名: 株式会社ウィルエージェンシー Will Agency Inc. 設立: 平成17年4月1日 本社: 〒160-0022 東京都新宿区新宿4丁目3番17号 FORECAST新宿SOUTH 7階 Tel 03‐5269‐6361 Fax 03‐5269‐6362 資本金: 1億円",
+    "url": "https://jp.linkedin.com/company/株式会社ウィルエージェンシー",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社ウィル - Facebook株式会社 ウィルツアー本社 | Fukuoka-shi Fukuoka株式会社 ウイル - Facebook株式会社ウィル・サーチ - Facebookウィルビー株式会社 - Facebook株式会社ウィルオブ・コンストラクションWHILL Japan ウィル - Facebook 株式会社ウィル. 1,814 followers · 19 talking about this. ウィルのFacebookページでは、リノベーションの実例や、阪神間-北摂エリア内のおすすめスポット、注目物件やウィルに関する情報などをご紹介しています。 ... Aug 21, 2019 · 株式会社 ウィルツアー本社, Fukuoka. 43 followers. 旅行代理店 Jul 15, 2023 · 8/17 (木)は 本社⇨9:30より 第二工場⇨9:00より 通常営",
+    "url": "https://www.facebook.com/will.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ウィルツアー本社 | Fukuoka-shi Fukuoka株式会社 ウイル - Facebook株式会社ウィル・サーチ - Facebookウィルビー株式会社 - Facebook株式会社ウィルオブ・コンストラクションWHILL Japan ウィル - Facebook Aug 21, 2019 · 株式会社 ウィルツアー本社, Fukuoka. 43 followers. 旅行代理店 Jul 15, 2023 · 8/17 (木)は 本社⇨9:30より 第二工場⇨9:00より 通常営業いたします。 休みの間ご不便をおかけいたし ますが、何卒よろしくお願いいたします。 昨日は、この春高校生になった子が、アルバイトの体 験入社で来てくれました。 【9月インフォメーション+動画UPしました】 いつもウィルサーチビジネスを広めていただきまして 誠にありがとうございます。 ウィルサーチ",
+    "url": "https://www.facebook.com/WILLTOUR/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ウイル - Facebook株式会社ウィル・サーチ - Facebookウィルビー株式会社 - Facebook株式会社ウィルオブ・コンストラクションWHILL Japan ウィル - Facebook Jul 15, 2023 · 8/17 (木)は 本社⇨9:30より 第二工場⇨9:00より 通常営業いたします。 休みの間ご不便をおかけいたし ますが、何卒よろしくお願いいたします。 昨日は、この春高校生になった子が、アルバイトの体 験入社で来てくれました。 【9月インフォメーション+動画UPしました】 いつもウィルサーチビジネスを広めていただきまして 誠にありがとうございます。 ウィルサーチ会員ページへインフォメーション、 「動画」へ2026年9月 SPECIAL TOPICSとキャンペーン案内をUPいたしました。 Jul 17, 2026 · ウィルビー株式会社. 71 f",
+    "url": "https://www.facebook.com/will.co.ltd/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ウィル・サーチ - Facebookウィルビー株式会社 - Facebook株式会社ウィルオブ・コンストラクションWHILL Japan ウィル - Facebook 【9月インフォメーション+動画UPしました】 いつもウィルサーチビジネスを広めていただきまして 誠にありがとうございます。 ウィルサーチ会員ページへインフォメーション、 「動画」へ2026年9月 SPECIAL TOPICSとキャンペーン案内をUPいたしました。 Jul 17, 2026 · ウィルビー株式会社. 71 followers. 石川県金沢市に本社を置く建設会社です。 建築一式工事を行う建築事業と、各種床工事をはじめとした特殊建材を取り扱う建材事業を行っております。 2022年現在創業45年。 May 10, 2021 · 商号変更およびサービスブランド統一のお知らせ C4株式会社（本社：神奈川県横浜市、",
+    "url": "https://www.facebook.com/willsearch2004/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.will-mfg.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.will-mfg.com/archives/product",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.will-mfg.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.will-mfg.com/facility",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.will-mfg.com/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.will-mfg.com/recruit/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.will-mfg.com/recruit/voice/interview03.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.will-mfg.com/will/wp-content/themes/will/img/top_product_img_01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.will-mfg.com/will/wp-content/themes/will/img/top_product_img_02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.will-mfg.com/will/wp-content/themes/will/img/top_product_img_03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.will-mfg.com/will/wp-content/themes/will/img/top_product_img_04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.will-mfg.com/will/wp-content/themes/will/img/top_product_img_05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.will-mfg.com/will/wp-content/themes/will/img/top_product_img_06.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://willgrand.co.jp/flow/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.few.co.jp/small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://willgrand.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wills.co.jp/corp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://willgroup.co.jp/profile/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wills.co.jp/corp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.will-inc.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://willgroup.co.jp/mailform/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.will21.com/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/willgroupinc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/株式会社ウィルエージェンシー",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/will.co.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/WILLTOUR/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/will.co.ltd/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/willsearch2004/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ウィル 本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://willgrand.co.jp/flow/",
+    "https://www.few.co.jp/small-lot/",
+    "https://willgrand.co.jp/",
+    "https://pr.mono.ipros.com/will-mfg/product/category/",
+    "https://pr.mono.ipros.com/will-mfg/product/",
+    "https://will-elec.jp/製品紹介/電子制御機器/",
+    "https://will-elec.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ウィル 本社 会社概要 事業内容",
+   "results": [
+    "https://www.wills.co.jp/corp/company/",
+    "https://willgroup.co.jp/profile/company/",
+    "https://www.wills.co.jp/corp/",
+    "https://www.will21.com/company/about.html",
+    "https://willgroup.co.jp/profile/business/",
+    "https://wyl.co.jp/what/",
+    "https://www.will-hr.com/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ウィル 本社 お問い合わせ メール",
+   "results": [
+    "https://www.will-inc.co.jp/contact/",
+    "https://willgroup.co.jp/mailform/",
+    "https://www.will21.com/contact.html",
+    "https://1will.co.jp/contact/",
+    "https://www.wills.co.jp/corp/contact/",
+    "https://wyl.co.jp/contact/",
+    "https://www.will-dream.com/contact/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ウィル 本社",
+   "results": [
+    "https://note.com/camp_tennoz/n/n7a4299f4d04c",
+    "https://note.com/whillcommunity/n/n8c5f9862a45d",
+    "https://note.com/whillcommunity/n/n04155fbb9094",
+    "https://note.com/willgate_inc",
+    "https://note.com/whillcommunity/n/nd60430d92afb",
+    "https://note.com/zeal_recruit/n/n377521f43307",
+    "https://note.com/toktok_hudosan/n/n2202cccf2d1b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ウィル 本社",
+   "results": [
+    "https://x.com/WHILLJapan",
+    "https://x.com/wiru_son",
+    "https://x.com/Will_Pampelmuse",
+    "https://x.com/WILLfamily2010",
+    "https://x.com/william_dorsten/status/2107085199230247030",
+    "https://x.com/_will_staff",
+    "https://x.com/WHILLJapan/status/2126123817471004832"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ウィル 本社",
+   "results": [
+    "https://jp.linkedin.com/company/willgroupinc",
+    "https://jp.linkedin.com/company/株式会社ウィルエージェンシー",
+    "https://www.linkedin.com/in/ramonanee",
+    "https://cu.linkedin.com/company/fujielectric-com",
+    "https://hk.linkedin.com/company/combine-will-international",
+    "https://jp.linkedin.com/company/（株）ウィルトス",
+    "https://www.linkedin.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ウィル 本社",
+   "results": [
+    "https://www.facebook.com/will.co.jp/",
+    "https://www.facebook.com/WILLTOUR/",
+    "https://www.facebook.com/will.co.ltd/",
+    "https://www.facebook.com/willsearch2004/",
+    "https://www.facebook.com/willbe.co.ltd/",
+    "https://www.facebook.com/WILLOFconstruction/",
+    "https://www.facebook.com/WHILLJapan/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ウィル 本社 note 社長",
+   "results": [
+    "https://the-shashi.com/tse/3241/ceo/",
+    "https://willgroup.co.jp/profile/company/",
+    "https://www.wills.co.jp/corp/company/",
+    "https://shachojp.com/p/will",
+    "https://willgroup.co.jp/profile/",
+    "https://www.wills.co.jp/corp/",
+    "https://the-shashi.com/tse/3241/executives/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ウィル 本社 X 投稿",
+   "results": [
+    "https://x.com/wiru_son",
+    "https://x.com/WHILLJapan",
+    "https://www.willagency.co.jp/branch/honsya.php",
+    "https://whill.inc/jp",
+    "https://www.instagram.com/reel/CobSIHFpZMb/",
+    "https://www.wills.co.jp/corp/company/",
+    "https://willgroup.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像6件／外部15頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式7頁／PDF・画像6件／外部15頁・検索9回）"
+ }
+}

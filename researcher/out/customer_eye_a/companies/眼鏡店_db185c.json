@@ -1,0 +1,1134 @@
+{
+ "name": "眼鏡店",
+ "en": "optical shop",
+ "aliases": [
+  "メガネ店",
+  "眼鏡加工"
+ ],
+ "context": "A条件。加工機・POS・顧客管理ソフト",
+ "kind": "market",
+ "researched_at": "2026-12-01T05:27:26.259614+00:00",
+ "evidence": {
+  "項目5_選ばれない理由": [
+   {
+    "quote": "受講するとポイントが付与され、基準に達すると「眼鏡作製技能士１級及び２級」の一段階グレードの高い「眼鏡作製技能士プライム」（仮称）になることができます",
+    "url": "https://j-s-a.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "知識や発想力、観察力を使いながら気軽に取り組めるコンテンツを通じて、毎日の脳トレ習慣をサポートします",
+    "url": "https://bizgate.nikkei.com/article/DGXZQOLM139VW013012026000000",
+    "pass": 3
+   },
+   {
+    "quote": "サポート材が付くので造形方向などを工夫するほか、従来の工法と3Dプリンターで製造するのでは、同じデザインであっても穴径などの精度が異なるため、微調整が必要です",
+    "url": "https://partners.solize.com/3dp-sales/case/005",
+    "pass": 3
+   },
+   {
+    "quote": "こうした3Dプリンターを使った試作製作は、3Dプリンターの加工精度向上とともに、形状確認する際に費用対効果が高い手段として評価されてきました",
+    "url": "https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html",
+    "pass": 3
+   },
+   {
+    "quote": "金型を使用しての生産はコスト面や加工できる形状面での制約が存在しますが、高い信頼性をもった加工方法です",
+    "url": "https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html",
+    "pass": 3
+   },
+   {
+    "quote": "社内の取り組み実績として眼鏡として利用できるほどの強度やねじれや衝撃に耐えた実績がなく、レンズをしっかりと支え、矯正視力に影響を及ぼさない高い精度での加工ができない懸念がありました",
+    "url": "https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html",
+    "pass": 3
+   },
+   {
+    "quote": "失敗しない！3Dプリンターでの大型部品造形のポイントを技術者が解説",
+    "url": "https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html",
+    "pass": 3
+   },
+   {
+    "quote": "でも大丈夫、誠眼鏡店の皆さんがサポートしてくれます",
+    "url": "https://note.com/tori_k_bird/n/n05d74c3acc39",
+    "pass": 3
+   }
+  ],
+  "項目2_払う困りごと": [
+   {
+    "quote": "進化が著しい生成AI（人工知能）、国内産業の命運を握る先端半導体といったテクノロジーへの対応は、日本企業やビジネスパーソンが抱える課題解決に不可欠です",
+    "url": "https://bizgate.nikkei.com/article/DGXZQOLM139VW013012026000000",
+    "pass": 3
+   },
+   {
+    "quote": "日本企業やビジネスパーソンが抱える中長期的な課題を解決するためには、個々のビジネスパーソンが読書などを通じてリベラルアーツ（教養）を高めることも必要です",
+    "url": "https://bizgate.nikkei.com/article/DGXZQOLM139VW013012026000000",
+    "pass": 3
+   },
+   {
+    "quote": "様々なマネジメント手法やマーケティング戦略、税法務、知的財産活用は、日本企業やビジネスパーソンが直面する課題解決におけるいわば「インフラ」です",
+    "url": "https://bizgate.nikkei.com/article/DGXZQOLM139VW013012026000000",
+    "pass": 3
+   },
+   {
+    "quote": "カスタマイズしたレンズの提供は他社には負けない優位性がある一方で、メガネフレームには課題がありました",
+    "url": "https://partners.solize.com/3dp-sales/case/005",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターによる最終部品製造する上での課題",
+    "url": "https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html",
+    "pass": 3
+   },
+   {
+    "quote": "こうした「実績がないこと」が最終部品製造を3Dプリンターが担当する際の最大の課題でした",
+    "url": "https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html",
+    "pass": 3
+   },
+   {
+    "quote": "いずれの取り組みでも、新しい製品開発を行う際に、試作を短期間に複数個作り、その試作を社内各部が連携し評価をおこない、そのフィードバックを受けて設計変更を行い一つ一つ課題を解決していきました",
+    "url": "https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html",
+    "pass": 3
+   },
+   {
+    "quote": "DX（デジタルトランスフォーメーション）にふさわしいデジタルなモノづくりの本領を発揮できるチャンスでもあるのです",
+    "url": "https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html",
+    "pass": 3
+   },
+   {
+    "quote": "しかし3Dプリンターを活用することで新しいモノづくりがファッションやデザイン上の新規性だけでなく、利用者の抱える課題を解決できるとしたら、ビジネスモデル上の大きな競合優位性と成りえるでしょう",
+    "url": "https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html",
+    "pass": 3
+   },
+   {
+    "quote": "The Nexus Building, Blanchardstown Corporate Park, Cruiserath Road, Blanchardstown Dublin D15 N5DX Ireland",
+    "url": "https://www.ocuco.com/blog/ecommerce-in-the-optical-industry/",
+    "pass": 3
+   }
+  ],
+  "項目4_比較相手": [
+   {
+    "quote": "「眼鏡市場」は国内の眼鏡シェアでNo.1のブランドだ",
+    "url": "https://bizgate.nikkei.com/article/DGXZQOLM139VW013012026000000",
+    "pass": 3
+   },
+   {
+    "quote": "・大手4社(JINS・Zoff・眼鏡市場・OWNDAYS)による市場シェア6～8割の寡占化",
+    "url": "https://www.atpress.ne.jp/news/600757",
+    "pass": 3
+   },
+   {
+    "quote": "“価格だけで選ばれる時代”から“価値で選ばれる時代”へ",
+    "url": "https://www.atpress.ne.jp/news/600757",
+    "pass": 3
+   },
+   {
+    "quote": "海外では樹脂系のTR素材などが昔から多用されていますが、日本では樹脂系のメガネのシェアは少ないので、素材の面からも3Dプリンターの受け入れられやすさが違うのではないかと思います",
+    "url": "https://partners.solize.com/3dp-sales/case/005",
+    "pass": 3
+   }
+  ],
+  "項目7_払う額": [
+   {
+    "quote": "2006年に眼鏡市場の看板を掲げ、フレーム表示価格にレンズ代金を含める、追加料金なしのプランを導入した",
+    "url": "https://bizgate.nikkei.com/article/DGXZQOLM139VW013012026000000",
+    "pass": 3
+   },
+   {
+    "quote": "日経平均8万円も射程圏内へ！ 経済評論家・渡邉哲也が激動の2年間を読み解く",
+    "url": "https://www.atpress.ne.jp/news/600757",
+    "pass": 3
+   },
+   {
+    "quote": "サンプル製作リードタイムは図面完成から2～3ヶ月、コスト10万円以上",
+    "url": "https://partners.solize.com/3dp-sales/case/005",
+    "pass": 3
+   },
+   {
+    "quote": "従来はメガネのサンプルを１つ製作するために、図面完成から2～3ヶ月ほどのリードタイムと、10万円以上のコストを要していました",
+    "url": "https://partners.solize.com/3dp-sales/case/005",
+    "pass": 3
+   },
+   {
+    "quote": "想定の価格帯や他に持っている眼鏡についてなどなど",
+    "url": "https://note.com/tori_k_bird/n/n05d74c3acc39",
+    "pass": 3
+   },
+   {
+    "quote": "350万円で眼鏡店を開業した",
+    "url": "https://note.com/tag/%E7%9C%BC%E9%8F%A1%E5%BA%97",
+    "pass": 3
+   },
+   {
+    "quote": "Even G2のレンズ交換の頼み方｜度なしから度付きに替えるときの条件・料金・流れ",
+    "url": "https://note.com/tag/%E7%9C%BC%E9%8F%A1%E5%BA%97",
+    "pass": 3
+   }
+  ],
+  "項目3_目の高さ": [
+   {
+    "quote": "■ 開発の裏側を公開し、メディアの密着取材も歓迎",
+    "url": "https://www.atpress.ne.jp/news/600757",
+    "pass": 3
+   },
+   {
+    "quote": "開発過程そのものが社会的意義を持つため、テレビ・新聞・Webメディアによる密着取材を積極的に受け入れる方針です",
+    "url": "https://www.atpress.ne.jp/news/600757",
+    "pass": 3
+   },
+   {
+    "quote": "台湾の眼鏡ブランドを巡る一コマ/誠眼鏡店ブログより",
+    "url": "https://note.com/tori_k_bird/n/n05d74c3acc39",
+    "pass": 3
+   }
+  ],
+  "項目9_決め方": [
+   {
+    "quote": "この“静かな危機”に対し、東京都武蔵野市の眼鏡店主・伊藤 次郎(有限会社ojim 代表取締役)が、大手も中小も公平に紹介できる業界初※のプラットフォーム「メガログ」の開発に着手しました",
+    "url": "https://www.atpress.ne.jp/news/600757",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "1日1店舗が消える 眼鏡店 。減少に歯止めを 業界 初の 眼鏡店 ... — 1日1店舗が消える 眼鏡店 。減少に歯止めを 業界 初の 眼鏡店 ... アットプレス https://www.atpress.ne.jp > ... > 有限会社ojim",
+    "url": "https://www.atpress.ne.jp/news/600757",
+    "pass": 3
+   },
+   {
+    "quote": "Optical Shop Software : The Complete 2026 Guide for Retailers — Optical Shop Software : The Complete 2026 Guide for Retailers Glasson Eyecare Software https://www.glasson.app > blog > opti...",
+    "url": "https://www.glasson.app/blog/optical-shop-software-why-your-choice-determines-whether-you-scale-or-struggle/",
+    "pass": 3
+   }
+  ],
+  "項目6_聞いてくること": [
+   {
+    "quote": "3Dプリンター 販売・保守に関するお問い合わせ​",
+    "url": "https://partners.solize.com/3dp-sales/case/005",
+    "pass": 3
+   }
+  ],
+  "項目8_導入後の変化": [
+   {
+    "quote": "3Dプリンター 販売・保守 導入事例",
+    "url": "https://partners.solize.com/3dp-sales/case/005",
+    "pass": 3
+   }
+  ],
+  "項目A_買っている道具": [
+   {
+    "quote": "3Dプリンター 販売・保守",
+    "url": "https://partners.solize.com/3dp-sales/case/005",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター 販売・保守 導入事例",
+    "url": "https://partners.solize.com/3dp-sales/case/005",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの活用により、デザイン性と快適さを両立",
+    "url": "https://partners.solize.com/3dp-sales/case/005",
+    "pass": 3
+   },
+   {
+    "quote": "メガネフレームを3Dプリンター製にすることにより、試作品を手軽に製造かつ検証を繰り返すことが可能になり、さまざまなデザインとサイズ展開を実現しました",
+    "url": "https://partners.solize.com/3dp-sales/case/005",
+    "pass": 3
+   },
+   {
+    "quote": "2023年12月に3Dプリンターで製造した新たなコレクションとして、6種類のデザインに対してそれぞれS、M、Lの3サイズ展開の商品を販売開始予定です",
+    "url": "https://partners.solize.com/3dp-sales/case/005",
+    "pass": 3
+   },
+   {
+    "quote": "フレーム生産の解決策として3Dプリンターに着目",
+    "url": "https://partners.solize.com/3dp-sales/case/005",
+    "pass": 3
+   },
+   {
+    "quote": "Q．3Dプリンターに注目され始めたのはいつ頃ですか",
+    "url": "https://partners.solize.com/3dp-sales/case/005",
+    "pass": 3
+   },
+   {
+    "quote": "海外事例はありますが、日本では3Dプリンター製のメガネは少ないと思います",
+    "url": "https://partners.solize.com/3dp-sales/case/005",
+    "pass": 3
+   },
+   {
+    "quote": "海外では大手ブランドが粉末造形方式の3Dプリンターで製作されたコレクションを発表したり、3Dプリンターを用いて新しいブランドが立ち上がったりするなど動きが活発になってきていますが、日本ではまだあまり出てきていませんね",
+    "url": "https://partners.solize.com/3dp-sales/case/005",
+    "pass": 3
+   },
+   {
+    "quote": "海外では樹脂系のTR素材などが昔から多用されていますが、日本では樹脂系のメガネのシェアは少ないので、素材の面からも3Dプリンターの受け入れられやすさが違うのではないかと思います",
+    "url": "https://partners.solize.com/3dp-sales/case/005",
+    "pass": 3
+   },
+   {
+    "quote": "Q．生産方法として3Dプリンターを選定した理由をお聞かせください",
+    "url": "https://partners.solize.com/3dp-sales/case/005",
+    "pass": 3
+   },
+   {
+    "quote": "最初は試作品製作のために3Dプリンター導入を検討していました",
+    "url": "https://partners.solize.com/3dp-sales/case/005",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターでの生産を考える時の着目ポイントは2つありました",
+    "url": "https://partners.solize.com/3dp-sales/case/005",
+    "pass": 3
+   },
+   {
+    "quote": "1つは卸売としての3Dプリンター活用です",
+    "url": "https://partners.solize.com/3dp-sales/case/005",
+    "pass": 3
+   },
+   {
+    "quote": "しかし3Dプリンターであれば少量から作れるので、私たちのような規模のブランドメーカーでも小売店舗の納得するオリジナル品やコレクションをラインアップすることが可能になります",
+    "url": "https://partners.solize.com/3dp-sales/case/005",
+    "pass": 3
+   },
+   {
+    "quote": "日本でも進む眼鏡の3Dプリンターによる生産｜3DPエキスパート",
+    "url": "https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本でも進む眼鏡の3Dプリンターによる生産",
+    "url": "https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html",
+    "pass": 3
+   },
+   {
+    "quote": "メガネの試作において3Dプリンターは既に活用されており、更には最終部品製造へのチャレンジも始まっています",
+    "url": "https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html",
+    "pass": 3
+   },
+   {
+    "quote": "これを実現する為に眼鏡メーカーが3Dプリンターを活用して取り組んでいる活動をご紹介致します",
+    "url": "https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html",
+    "pass": 3
+   },
+   {
+    "quote": "試作に3Dプリンターを活用してスピードを向上",
+    "url": "https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターによる最終部品製造する上での課題",
+    "url": "https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの可能性を信じ挑戦する企業が日本でも登場",
+    "url": "https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターにて最終部品を生産するメリット",
+    "url": "https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html",
+    "pass": 3
+   },
+   {
+    "quote": "試作分野ではすでに3Dプリンターは活用され、実際に手に取りながら上市する製品を検討することで、意思決定の精度を上げ、スピードを向上させる取り組みが行われてきました",
+    "url": "https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html",
+    "pass": 3
+   },
+   {
+    "quote": "その一つが3Dプリンターによる試作品製作です",
+    "url": "https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html",
+    "pass": 3
+   },
+   {
+    "quote": "簡易型や切削で試作を用意するとコストも納期も一定以上見積もる必要がありますが、3Dプリンターで眼鏡のフレームを造形するとその日のうちに仕上がります",
+    "url": "https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html",
+    "pass": 3
+   },
+   {
+    "quote": "こうした3Dプリンターを使った試作製作は、3Dプリンターの加工精度向上とともに、形状確認する際に費用対効果が高い手段として評価されてきました",
+    "url": "https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html",
+    "pass": 3
+   },
+   {
+    "quote": "一方で3Dプリンターが造形できる材料は多くの場合限られます",
+    "url": "https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html",
+    "pass": 3
+   },
+   {
+    "quote": "こうした「実績がないこと」が最終部品製造を3Dプリンターが担当する際の最大の課題でした",
+    "url": "https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html",
+    "pass": 3
+   },
+   {
+    "quote": "こうしたマーケティング上の工夫も行いながら、造形材料の色を活かした製品の仕上げをデザインする、ヒンジの部分で3Dプリンターでしかできない独自の形状に挑戦するなど3Dプリンターを活用したモノづくりに挑戦しています",
+    "url": "https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html",
+    "pass": 3
+   },
+   {
+    "quote": "Ocuco’s Academy eLearning solution offers interactive real-life simulations and training resources for staff as well as performance visibility to track progress and identify knowledge gaps.",
+    "url": "https://www.ocuco.com/blog/ecommerce-in-the-optical-industry/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "第2章_特別なめがね屋さんのご紹介～誠 眼鏡店 ～｜鳥居 恒太 第2章_特別なめがね屋さんのご紹介～誠 眼鏡店 ～｜鳥居 恒太 note https://note.com > 鳥居 恒太",
+    "url": "https://note.com/tori_k_bird/n/n05d74c3acc39",
+    "pass": 3
+   },
+   {
+    "quote": "眼鏡店 の人気・新着記事まとめ - note 眼鏡店 の人気・新着記事まとめ - note note https://note.com > tag > 眼鏡店",
+    "url": "https://note.com/tag/%E7%9C%BC%E9%8F%A1%E5%BA%97",
+    "pass": 3
+   },
+   {
+    "quote": "藤田 眼鏡店 - note 藤田 眼鏡店 - note note https://note.com > fujita_gankyoten",
+    "url": "https://note.com/fujita_gankyoten",
+    "pass": 3
+   },
+   {
+    "quote": "自分に合うメガネ探し〜白山 眼鏡店 〜｜寺澤 俊哉 - note 自分に合うメガネ探し〜白山 眼鏡店 〜｜寺澤 俊哉 - note note https://note.com > ファッション > 小物",
+    "url": "https://note.com/toshiya_ba/n/n2c4e6f3dc172",
+    "pass": 3
+   },
+   {
+    "quote": "「RUTTEN_ | 上野・秋葉原の 眼鏡店 」｜ note 「RUTTEN_ | 上野・秋葉原の 眼鏡店 」｜ note note https://note.com > rutten_",
+    "url": "https://note.com/rutten_",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "第２章_特別なめがね屋さんのご紹介～誠眼鏡店～｜鳥居 恒太",
+    "url": "https://note.com/tori_k_bird/n/n05d74c3acc39",
+    "pass": 3
+   },
+   {
+    "quote": "第２章_特別なめがね屋さんのご紹介～誠眼鏡店～",
+    "url": "https://note.com/tori_k_bird/n/n05d74c3acc39",
+    "pass": 3
+   },
+   {
+    "quote": "めがねと人の暮らしを探究しています、とりいです。",
+    "url": "https://note.com/tori_k_bird/n/n05d74c3acc39",
+    "pass": 3
+   },
+   {
+    "quote": "めがね探しのお手伝いや、めがねにまつわるイベントやプロダクトのデザインをしています。",
+    "url": "https://note.com/tori_k_bird/n/n05d74c3acc39",
+    "pass": 3
+   },
+   {
+    "quote": "めがねひとつで、気持ちが温かくなるような暮らしをお届けできたら嬉しいな！と思っております。",
+    "url": "https://note.com/tori_k_bird/n/n05d74c3acc39",
+    "pass": 3
+   },
+   {
+    "quote": "「なぜ？」「何者なの？」とよく聞かれることが増えたため",
+    "url": "https://note.com/tori_k_bird/n/n05d74c3acc39",
+    "pass": 3
+   },
+   {
+    "quote": "私とめがねの歩みを8つ（いまのところ、その予定です笑）の章にわけて、つづっていきます。",
+    "url": "https://note.com/tori_k_bird/n/n05d74c3acc39",
+    "pass": 3
+   },
+   {
+    "quote": "「特別なめがね屋さんのご紹介～誠眼鏡店～」についてお話しします。",
+    "url": "https://note.com/tori_k_bird/n/n05d74c3acc39",
+    "pass": 3
+   },
+   {
+    "quote": "眼鏡は視力を補う道具であると同時に、個性を引き立てる大切なアイテムです。",
+    "url": "https://note.com/tag/%E7%9C%BC%E9%8F%A1%E5%BA%97",
+    "pass": 3
+   },
+   {
+    "quote": "専門的な検査や調整の体験、レンズ選びのコツ、店員との交流を描いた記事が集まっています。",
+    "url": "https://note.com/tag/%E7%9C%BC%E9%8F%A1%E5%BA%97",
+    "pass": 3
+   },
+   {
+    "quote": "眼鏡は視力を補う道具であると同時に、個性を引き立てる大切なアイテムです。専門…",
+    "url": "https://note.com/tag/%E7%9C%BC%E9%8F%A1%E5%BA%97",
+    "pass": 3
+   },
+   {
+    "quote": "【自己紹介】シフト制の僕が、休日だけ日記を書く理由",
+    "url": "https://note.com/tag/%E7%9C%BC%E9%8F%A1%E5%BA%97",
+    "pass": 3
+   },
+   {
+    "quote": "「遠近両用眼鏡デビュー」〜老眼なんて認めたくなかった私の顛末〜",
+    "url": "https://note.com/tag/%E7%9C%BC%E9%8F%A1%E5%BA%97",
+    "pass": 3
+   },
+   {
+    "quote": "バイカーズ眼鏡を買ってみた〜バイクでとことこ1年目",
+    "url": "https://note.com/tag/%E7%9C%BC%E9%8F%A1%E5%BA%97",
+    "pass": 3
+   },
+   {
+    "quote": "【小説】まぶたに、線を一本 第1話「二重の埋没法、鏡を伏せた7日間」",
+    "url": "https://note.com/tag/%E7%9C%BC%E9%8F%A1%E5%BA%97",
+    "pass": 3
+   },
+   {
+    "quote": "「引き取るだけだから」開店10分前に入ってきたお客さま",
+    "url": "https://note.com/tag/%E7%9C%BC%E9%8F%A1%E5%BA%97",
+    "pass": 3
+   },
+   {
+    "quote": "Jacques Durand “ CURVA ＆ PLUS IS + ORDER MEETING ”",
+    "url": "https://note.com/fujita_gankyoten",
+    "pass": 3
+   },
+   {
+    "quote": "AHLEM 2026FW \" ECHOES OF LOVE \" Second Delivery",
+    "url": "https://note.com/fujita_gankyoten",
+    "pass": 3
+   },
+   {
+    "quote": "AHLEM 2026FW \" ECHOES OF LOVE \" First Delivery",
+    "url": "https://note.com/fujita_gankyoten",
+    "pass": 3
+   },
+   {
+    "quote": "GERNOT LINDNER ORDER EVENT “ The Roots of Gernot Lindner ”",
+    "url": "https://note.com/fujita_gankyoten",
+    "pass": 3
+   },
+   {
+    "quote": "LA LOOP Luxury Eyewear Accessories Order Event",
+    "url": "https://note.com/fujita_gankyoten",
+    "pass": 3
+   },
+   {
+    "quote": "We have started selling LAPIMA.",
+    "url": "https://note.com/fujita_gankyoten",
+    "pass": 3
+   },
+   {
+    "quote": "\" LAPIMA is launching on August 7. \"",
+    "url": "https://note.com/fujita_gankyoten",
+    "pass": 3
+   },
+   {
+    "quote": "jacques durand Launch & New Collection Event",
+    "url": "https://note.com/fujita_gankyoten",
+    "pass": 3
+   },
+   {
+    "quote": "自分に合うメガネ探し〜白山眼鏡店〜｜寺澤 俊哉",
+    "url": "https://note.com/toshiya_ba/n/n2c4e6f3dc172",
+    "pass": 3
+   },
+   {
+    "quote": "数年前友達と飲んでる時、ふと友達の眼鏡が気になった。",
+    "url": "https://note.com/toshiya_ba/n/n2c4e6f3dc172",
+    "pass": 3
+   },
+   {
+    "quote": "白山眼鏡店は、東京・上野に本店を構える老舗アイウェアブランド。",
+    "url": "https://note.com/toshiya_ba/n/n2c4e6f3dc172",
+    "pass": 3
+   },
+   {
+    "quote": "1883年創業、1975年からオリジナルフレームを手がけ、",
+    "url": "https://note.com/toshiya_ba/n/n2c4e6f3dc172",
+    "pass": 3
+   },
+   {
+    "quote": "派手さを抑えたシンプルなデザインと、掛け心地へのこだわりが魅力。",
+    "url": "https://note.com/toshiya_ba/n/n2c4e6f3dc172",
+    "pass": 3
+   },
+   {
+    "quote": "坂本龍一やジョン・レノンといったアーティストにも愛された",
+    "url": "https://note.com/toshiya_ba/n/n2c4e6f3dc172",
+    "pass": 3
+   },
+   {
+    "quote": "歴史のある国産眼鏡ブランドで有名アーティストにも愛されてるようです。",
+    "url": "https://note.com/toshiya_ba/n/n2c4e6f3dc172",
+    "pass": 3
+   },
+   {
+    "quote": "治安がそれなりのアメ横の中を潜り抜けると、急に出てくるオシャレなお店がこちらの白山眼鏡店。",
+    "url": "https://note.com/toshiya_ba/n/n2c4e6f3dc172",
+    "pass": 3
+   },
+   {
+    "quote": "「RUTTEN_ | 上野・秋葉原の眼鏡店」｜note",
+    "url": "https://note.com/rutten_",
+    "pass": 3
+   },
+   {
+    "quote": "「上野界隈、粋な人々。」  第1回：オーダーメイド家具 「WOOD WORK」 代表・藤本さん",
+    "url": "https://note.com/rutten_",
+    "pass": 3
+   },
+   {
+    "quote": "「RUTTEN_ | 上野・秋葉原の眼鏡店」",
+    "url": "https://note.com/rutten_",
+    "pass": 3
+   },
+   {
+    "quote": "<ブリティッシュ ヴィンテージの衝動 > Grapes & Celadon 新作の裏側 デザイナー・森山氏が語る、削ぎ落とした造形美。",
+    "url": "https://note.com/rutten_",
+    "pass": 3
+   },
+   {
+    "quote": "\"スタイリングに調和する\" BLANC.のフレーム",
+    "url": "https://note.com/rutten_",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "岡山 眼鏡店 (@okayamamegane) / X 岡山 眼鏡店 (@okayamamegane) / X X https://x.com > okayamamegane",
+    "url": "https://x.com/okayamamegane",
+    "pass": 3
+   },
+   {
+    "quote": "【公式】オグラ 眼鏡店 (@ogura_megane) / X 【公式】オグラ 眼鏡店 (@ogura_megane) / X X https://x.com > ogura_megane",
+    "url": "https://x.com/ogura_megane",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "RAN SHIRAYAMA - HAKUSAN MEGANE 白山 眼鏡店 （株式 ... RAN SHIRAYAMA - HAKUSAN MEGANE 白山 眼鏡店 （株式 ... LinkedIn https://jp.linkedin.com > ...",
+    "url": "https://jp.linkedin.com/in/ran-shirayama-76969a137",
+    "pass": 3
+   },
+   {
+    "quote": "Optical Shop International | LinkedIn Optical Shop International | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/optical-shop-international",
+    "pass": 3
+   },
+   {
+    "quote": "Ellen Cutler - Optometrist at The Optical Shop - LinkedIn Ellen Cutler - Optometrist at The Optical Shop - LinkedIn LinkedIn https://www.linkedin.com > ...",
+    "url": "https://www.linkedin.com/in/ellen-cutler-bb806aa",
+    "pass": 3
+   },
+   {
+    "quote": "The Optical Shop Of Aspen Inc. - LinkedIn The Optical Shop Of Aspen Inc. - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/the-optical-shop-of-aspen-inc-",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "木下 眼鏡店 (@KINOSHITAGANKYO) - Photos - Facebook 木下 眼鏡店 (@KINOSHITAGANKYO) - Photos - Facebook Facebook https://www.facebook.com > ... > 木下眼鏡店",
+    "url": "https://www.facebook.com/KINOSHITAGANKYO/photos/",
+    "pass": 3
+   },
+   {
+    "quote": "木下 眼鏡店 | Matsuyama Ehime - Facebook 木下 眼鏡店 | Matsuyama Ehime - Facebook Facebook https://www.facebook.com > KINOSHITAGANKYO",
+    "url": "https://www.facebook.com/KINOSHITAGANKYO/",
+    "pass": 3
+   },
+   {
+    "quote": "白山 眼鏡店 - Home - Facebook 白山 眼鏡店 - Home - Facebook Facebook https://www.facebook.com > pages > 白山眼鏡店",
+    "url": "https://www.facebook.com/pages/%E7%99%BD%E5%B1%B1%E7%9C%BC%E9%8F%A1%E5%BA%97/150636131745859",
+    "pass": 3
+   },
+   {
+    "quote": "笹嶋 眼鏡店 | Kyoto-shi Kyoto - Facebook 笹嶋 眼鏡店 | Kyoto-shi Kyoto - Facebook Facebook https://www.facebook.com > sasajimamegane",
+    "url": "https://www.facebook.com/sasajimamegane/",
+    "pass": 3
+   }
+  ]
+ },
+ "figures": {
+  "金額_万円": [
+   {
+    "value": "8",
+    "url": "https://www.atpress.ne.jp/news/600757",
+    "quote": "日経平均8万円も射程圏内へ！ 経済評論家・渡邉哲也が激動の2年間を読み解く"
+   },
+   {
+    "value": "10",
+    "url": "https://partners.solize.com/3dp-sales/case/005",
+    "quote": "サンプル製作リードタイムは図面完成から2～3ヶ月、コスト10万円以上"
+   },
+   {
+    "value": "350",
+    "url": "https://note.com/tag/%E7%9C%BC%E9%8F%A1%E5%BA%97",
+    "quote": "350万円で眼鏡店を開業した"
+   }
+  ]
+ },
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004005673",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/data/e-census/2021/kekka/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000621924.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chusho.meti.go.jp/koukai/chousa/chu_kigyocnt/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toukei.metro.tokyo.lg.jp/ecensus/kzsensuska/2021/ka21t10001-29.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://j-s-a.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bizgate.nikkei.com/article/DGXZQOLM139VW013012026000000",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://white-company-navi.jp/contents/eyewear-industry-ranking/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.atpress.ne.jp/news/600757",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.megane-joa.or.jp/roster/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hrpro.co.jp/series_detail.php?t_no=4852",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://adv.asahi.com/services/media/detail-m/14885692",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://masouken.com/%E3%83%A1%E3%82%AC%E3%83%8D%E6%A5%AD%E7%95%8C%E3%81%AEM%EF%BC%86A%E5%8B%95%E5%90%91",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shacho.osakazine.net/e755437.html",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://comtri.jp/122-founders-labor-shortage/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.sharelab.jp/3dp-news/others/korea-glasses-breezm-230314/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.solize.com/3dp-sales/case/005",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dxfukui.jp/case/pid614/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dprinter.be-full.jp/achievements/%E3%83%A1%E3%82%AC%E3%83%8D%E8%A9%A6%E4%BD%9C/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://doda.jp/DodaFront/View/JobSearchList/j_ind__06L/-oc__031301S/-ha__40%2C0/-preBtn__2/-page__6/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp65076/recruiting_course27006687/recruiting_course.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyodonewsprwire.jp/release/202611271189",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.itmedia.co.jp/itselect/pos/ranking/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nilim.go.jp/lab/jbg/pdf/smart/SC_CASES_V2_0.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.revolutionehr.com/practices/optical-shop-software",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.optogrid.com/blog/essential-software-for-eyewear-retailers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.opto-soft.com/optical-pos-software",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ocuco.com/blog/ecommerce-in-the-optical-industry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ibisworld.com/united-states/number-of-businesses/optical-goods-retailing/1056/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/tori_k_bird/n/n05d74c3acc39",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/%E7%9C%BC%E9%8F%A1%E5%BA%97",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/fujita_gankyoten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/toshiya_ba/n/n2c4e6f3dc172",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/okayamamegane",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/ran-shirayama-76969a137",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KINOSHITAGANKYO/photos/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KINOSHITAGANKYO/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/%E7%99%BD%E5%B1%B1%E7%9C%BC%E9%8F%A1%E5%BA%97/150636131745859",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sasajimamegane/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/rutten_",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tori_k_bird/n/n05d74c3acc39",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ogura_megane",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/optical-shop-international",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/ellen-cutler-bb806aa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/the-optical-shop-of-aspen-inc-",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "眼鏡店 事業所数 経済センサス 従業者数 統計",
+   "results": [
+    "https://www.e-stat.go.jp/dbview?sid=0004005673",
+    "https://www.stat.go.jp/data/e-census/2021/kekka/index.html",
+    "https://www.city.osaka.lg.jp/toshikeikaku/page/0000621924.html",
+    "https://www.chusho.meti.go.jp/koukai/chousa/chu_kigyocnt/",
+    "https://www.toukei.metro.tokyo.lg.jp/ecensus/kzsensuska/2021/ka21t10001-29.htm",
+    "https://www.e-stat.go.jp/index.php/stat-search/database?page=1&layout=datalist&iroha=21&cycle=0&toukei=00200553&tstat=000001095895&tclass1=000001106235&tclass2=000001106275&tclass3val=0&statdisp_id=0003218630",
+    "https://www.nikkei-r.co.jp/service/projects",
+    "https://www.city.nagoya.jp/shisei/toukei/1003703/1003773/1003900/1034263/1003907.html",
+    "https://zukan365.com/glasses/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "眼鏡店 業界団体 会員数 加盟店数",
+   "results": [
+    "https://j-s-a.jp/",
+    "https://bizgate.nikkei.com/article/DGXZQOLM139VW013012026000000",
+    "https://white-company-navi.jp/contents/eyewear-industry-ranking/",
+    "https://www.atpress.ne.jp/news/600757",
+    "https://www.megane-joa.or.jp/roster/",
+    "https://kenseisha.com/megane-shoprank/",
+    "https://toyokeizai.net/articles/-/902572?display=b",
+    "http://www.megane.or.jp/indexd95c.html?patten_cd=12&page_no=100",
+    "https://note.com/koki_kawana/n/nb80587e2168a"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "眼鏡店 社長 インタビュー 人手不足 後継者 課題",
+   "results": [
+    "https://www.hrpro.co.jp/series_detail.php?t_no=4852",
+    "https://adv.asahi.com/services/media/detail-m/14885692",
+    "https://masouken.com/%E3%83%A1%E3%82%AC%E3%83%8D%E6%A5%AD%E7%95%8C%E3%81%AEM%EF%BC%86A%E5%8B%95%E5%90%91",
+    "https://shacho.osakazine.net/e755437.html",
+    "https://comtri.jp/122-founders-labor-shortage/",
+    "https://mastory.jp/%E7%9C%BC%E9%8F%A1%E6%A5%AD%E7%95%8C%E3%81%AEM&A%E3%81%AE%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88",
+    "https://bizspa.jp/post-759882/",
+    "https://note.com/audiobook/n/ncbc1f7764136",
+    "https://recruit.meganesuper.co.jp/people/interview-04/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "眼鏡店 3Dプリンター 導入事例 価格 小規模",
+   "results": [
+    "https://news.sharelab.jp/3dp-news/others/korea-glasses-breezm-230314/",
+    "https://partners.solize.com/3dp-sales/case/005",
+    "https://blogs.ricoh.co.jp/3dp-expert/column/detail13.html",
+    "https://dxfukui.jp/case/pid614/",
+    "https://www.youtube.com/watch?v=RncWZgWdYKI",
+    "https://3dprinter.be-full.jp/achievements/%E3%83%A1%E3%82%AC%E3%83%8D%E8%A9%A6%E4%BD%9C/",
+    "https://english.tpm3d.com/ja/how-to-3d-print-glasses-frames-sls-technology/",
+    "https://leon-strategy.com/jirei/mono/18120047",
+    "https://i-maker.jp/blog/3dprinter-glasses-17654.html?srsltid=AY6E962ZOWwc5CHGobgKGkItMMHFIQ_rq_PhGpFX_-xyc-4enAkiAwE7"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "眼鏡店 ソフト 月額 導入 IT導入補助金",
+   "results": [
+    "https://doda.jp/DodaFront/View/JobSearchList/j_ind__06L/-oc__031301S/-ha__40%2C0/-preBtn__2/-page__6/",
+    "https://job.mynavi.jp/27/pc/search/corp65076/recruiting_course27006687/recruiting_course.html",
+    "https://kyodonewsprwire.jp/release/202611271189",
+    "https://www.itmedia.co.jp/itselect/pos/ranking/",
+    "https://www.nilim.go.jp/lab/jbg/pdf/smart/SC_CASES_V2_0.pdf",
+    "https://toranet.jp/viewjob/2b9ee1b085e4d0d8/",
+    "https://www.kdl.co.jp/search/",
+    "https://www.kk-synergy.co.jp/cat02/70055/",
+    "https://dynabook.com/b/catalog/dbi-528.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "optical shop small business owners statistics establishments employees spending software",
+   "results": [
+    "https://www.revolutionehr.com/practices/optical-shop-software",
+    "https://www.optogrid.com/blog/essential-software-for-eyewear-retailers/",
+    "https://www.opto-soft.com/optical-pos-software",
+    "https://www.ocuco.com/blog/ecommerce-in-the-optical-industry/",
+    "https://www.ibisworld.com/united-states/number-of-businesses/optical-goods-retailing/1056/",
+    "https://www.glasson.app/blog/optical-shop-software-why-your-choice-determines-whether-you-scale-or-struggle/",
+    "https://www.mordorintelligence.com/industry-reports/optical-retail-chain-market",
+    "https://practopal.com/optical-practice-management-software-guide/",
+    "https://slashdot.org/software/optometry/f-small-business/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com 眼鏡店",
+   "results": [
+    "https://note.com/tori_k_bird/n/n05d74c3acc39",
+    "https://note.com/tag/%E7%9C%BC%E9%8F%A1%E5%BA%97",
+    "https://note.com/fujita_gankyoten",
+    "https://note.com/toshiya_ba/n/n2c4e6f3dc172",
+    "https://note.com/rutten_/m/m501ee0b3ca18",
+    "https://note.com/handsome450/n/nbc9254a935e8",
+    "https://note.com/megane_danshi/n/n67320c45e9bf",
+    "https://note.com/rutten_/n/na27fa79c102f?hl=en",
+    "https://note.com/plusplot/n/n0298337bb338"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:x.com 眼鏡店",
+   "results": [
+    "https://x.com/kinaizm",
+    "https://x.com/okayamamegane",
+    "https://x.com/2m_Giant",
+    "https://x.com/blincvase",
+    "https://x.com/GilbertEyewear",
+    "https://x.com/EyevoryStore",
+    "https://x.com/ogura_megane",
+    "https://x.com/kaneko_optical",
+    "https://x.com/makotoweb"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com 眼鏡店",
+   "results": [
+    "https://jp.linkedin.com/in/ran-shirayama-76969a137",
+    "https://www.linkedin.com/pub/dir/+/%E5%A2%97%E6%B0%B8",
+    "https://jp.linkedin.com/in/masayoshi-nakanishi-a8963614b",
+    "https://www.linkedin.com/pub/dir/+/Ishii/jp-7680-Osaka,-Japan",
+    "https://www.linkedin.com/pub/dir/%E5%8C%A1%E5%93%89/+",
+    "https://jp.linkedin.com/company/%EF%BC%88%E6%A0%AA%EF%BC%89%E3%83%8B%E3%82%B3%E3%83%B3%E3%83%BB%E3%82%A8%E3%82%B7%E3%83%AD%E3%83%BC%E3%83%AB",
+    "https://jp.linkedin.com/pulse/he-found-7m-business-hiding-plain-sight-entrepreneur-media-jyz8c?tl=ja",
+    "https://www.linkedin.com/pub/dir/+/%E6%AD%A3%E7%BE%A9",
+    "https://www.linkedin.com/pub/dir/Eiichi/Ishii"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com 眼鏡店",
+   "results": [
+    "https://www.facebook.com/KINOSHITAGANKYO/photos/",
+    "https://www.facebook.com/KINOSHITAGANKYO/",
+    "https://www.facebook.com/pages/%E7%99%BD%E5%B1%B1%E7%9C%BC%E9%8F%A1%E5%BA%97/150636131745859",
+    "https://www.facebook.com/sasajimamegane/",
+    "https://www.facebook.com/kanekooptical/?locale=ja_JP",
+    "https://store.beta.facebook.com/jp/retailers/",
+    "https://www.facebook.com/fukuwaraigjasses/videos/",
+    "https://www.facebook.com/100054592547816/posts/magazine-feature%E3%81%86%E3%82%8C%E3%81%97%E3%81%84%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%81%A7%E3%81%99o-some-brooch%E3%81%8C%E3%83%8A%E3%83%81%E3%83%A5%E3%83%AA%E3%83%A9%E5%88%A5%E5%86%8A%E3%81%8A%E3%81%97%E3%82%83%E3%82%8C%E3%81%AA%E5%A4%A7%E4%BA%BA%E3%81%AF%E7%9C%BC%E9%8F%A1%E3%81%8C%E9%81%95%E3%81%86%E3%81%AB%E6%8E%B2%E8%BC%89%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E4%BB%8A%E5%9B%9E%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%9F%E3%81%AE%E3%81%AF/1714490233714045/",
+    "https://www.facebook.com/galleryquona/videos/quona-megane%E6%9E%B6%E7%A9%BA%E3%81%AE%E7%9C%BC%E9%8F%A1%E5%BA%97quona-megane-%E4%BB%8A%E6%97%A5%E3%82%82%E6%81%A5%E3%81%9A%E3%81%8B%E3%81%97%E3%81%8C%E3%82%89%E3%81%9A%E3%81%AB%E6%9D%B1%E9%9B%B2%E5%A0%82-%E4%BA%8C%E5%8A%A0%E7%85%8E%E9%A4%85%E3%81%AB%E3%82%8F%E3%81%8B%E3%81%9B%E3%82%93%E3%81%BA%E3%81%84%E3%81%94%E3%81%A3%E3%81%93%E3%81%AB%E3%81%8A%E4%BB%98%E3%81%8D%E5%90%88%E3%81%84%E9%A0%82%E3%81%84%E3%81%A6%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F/1143201448365978/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "眼鏡店 note 社長",
+   "results": [
+    "https://note.com/rutten_",
+    "https://note.com/tadkiyokawa/n/ne22be6ae35a0",
+    "https://note.com/tori_k_bird/n/n6f1b08632d00",
+    "https://note.com/tori_k_bird/n/n05d74c3acc39",
+    "https://note.com/mireiton/n/n5a0c2d1d6778",
+    "https://note.com/yasakimo/m/m73e206c7c3c7",
+    "https://x.com/tadkiyokawa/highlights",
+    "https://note.com/isobe1048/n/n31eba9a28c43",
+    "https://agenda-note.com/privacy/id=847&pno=1"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "眼鏡店 X 投稿",
+   "results": [
+    "https://x.com/ogura_megane",
+    "https://www.atpress.ne.jp/news/433694",
+    "https://www.ogura-megane.co.jp/",
+    "https://www.hakusan-megane.co.jp/",
+    "https://www.eye-iwama.com/2024/03/23/%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%AE%EF%BD%98%E6%8A%95%E7%A8%BF/",
+    "https://www.meganeichiba.jp/",
+    "https://x.com/hakusan_megane",
+    "https://www.youtube.com/watch?v=2yCTsH7TlAU"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "optical shop site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/company/optical-shop-international",
+    "https://www.linkedin.com/in/ellen-cutler-bb806aa",
+    "https://www.linkedin.com/company/the-optical-shop-of-aspen-inc-",
+    "https://www.linkedin.com/in/christina-pearson-294b23146",
+    "https://ph.linkedin.com/in/nathalie-co-63566342",
+    "https://ng.linkedin.com/in/joshua-nwachukwu-974258169",
+    "https://cy.linkedin.com/jobs/view/luxury-optical-shop-seeking-qualified-optometrist-at-classy-fabulous-c-f-ltd-4447372583",
+    "https://www.linkedin.com/in/nita-lewis-0965261a",
+    "https://lt.linkedin.com/in/alexandre-boulgakov-88247768"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "項目1_分母": "記載なし（読んだ46頁・検索13回）"
+ }
+}

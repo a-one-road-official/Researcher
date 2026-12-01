@@ -1,0 +1,1092 @@
+{
+ "name": "株式会社デンケン",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T04:58:27.151081+00:00",
+ "official_url": "https://www.dkn.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "FA装置関連事業",
+    "value": "各種FA自動測定試験装置、試験用電源の開発/製造",
+    "url": "https://www.dkn.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "駐輪関連事業",
+    "value": "駐輪場総合管理システムの開発/製造",
+    "url": "https://www.dkn.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "半導体関連事業",
+    "value": "不良解析/各種信頼性試験受託、後工程受託、試作受託",
+    "url": "https://www.dkn.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "医療機器関連事業",
+    "value": "医療健康関連機器製造販売、Carboflatex®（カーボフラテックス）製造/販売",
+    "url": "https://www.dkn.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "エネルギー関連事業",
+    "value": "太陽電池検査装置、小売電気事業支援",
+    "url": "https://www.dkn.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "板金関連事業",
+    "value": "板金/機械加工",
+    "url": "https://www.dkn.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "主要事業内容",
+    "value": "FA装置関連事業 各種FA自動測定試験装置、試験用電源の開発/製造 駐輪関連事業 駐輪場総合管理システムの開発/製造 半導体関連事業 不良解析/各種信頼性試験受託、後工程受託、試作受託 医療機器関連事業 医療健康関連機器製造販売、Carboflatex®（カーボフラテックス）製造/販売 エネルギー関連事業 太陽電池検査装置、小売電気事業支援 板金関連事業 板金/機械加工",
+    "url": "https://www.dkn.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "主要事業内容",
+    "value": "FA装置関連事業 各種FA自動測定試験装置、試験用電源の開発/製造 駐輪関連事業 駐輪場総合管理システムの開発/製造 半導体関連事業 不良解析/各種信頼性試験受託、後工程受託、試作受託 医療機器関連事業 医療健康関連機器製造販売、Carboflatex™（カーボフラテックス）製造/販売 エネルギー関連事業 太陽電池検査装置、小売電気事業支援 板金関連事業 板金/機械加工",
+    "url": "https://emc-dkn.com/aboutus/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役会長",
+    "value": "石井　四郎",
+    "url": "https://www.dkn.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役社長",
+    "value": "石井　源太",
+    "url": "https://www.dkn.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "取締役副社長",
+    "value": "本田　太郎",
+    "url": "https://www.dkn.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表",
+    "value": "代表取締役社長　石井　源太",
+    "url": "https://www.dkn.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表",
+    "value": "代表取締役社長 石井 源太",
+    "url": "https://emc-dkn.com/aboutus/",
+    "pass": 3
+   },
+   {
+    "label": "代表者名",
+    "value": "代表取締役社長　石井 源太",
+    "url": "https://www.atengineer.com/pr/dkn/company",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "541名（2026年4月現在、契約社員含む）",
+    "url": "https://www.dkn.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "502名（2024年4月現在、契約社員含む）",
+    "url": "https://emc-dkn.com/aboutus/",
+    "pass": 3
+   }
+  ],
+  "拠点": [
+   {
+    "label": "杵築工場 大分県杵築市",
+    "value": "中部評価センター 愛知県刈谷市  関東解析センター 神奈川県横浜市",
+    "url": "https://www.atengineer.com/pr/dkn/company",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒879-5513 大分県由布市挾間町高崎97番地1",
+    "url": "https://www.atengineer.com/pr/dkn/company",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "未来永遠に存続するモノづくりにこだわる企業として、お客様やお取引先様との「共栄」を目指し、より良い品質の製品/サービスをご提供できるよう、日々の製品開発・製造・販売に取り組んでまいります",
+    "url": "https://www.dkn.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "仕事を通じて、製品を通じて、自分達の努力の成果として",
+    "url": "https://www.dkn.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "今、必要とされる機能、製品を常に考え、逸早く製品化して市場に投入します",
+    "url": "https://www.dkn.co.jp/parking/",
+    "pass": 1
+   },
+   {
+    "quote": "環境試験場を備え各種厳しい試験を行い、品質保証部と連携した品質管理で安心・安全な製品を提供しています",
+    "url": "https://www.dkn.co.jp/parking/",
+    "pass": 1
+   },
+   {
+    "quote": "そのほかにも、お客様のオリジナル製品の開発も承ります",
+    "url": "https://www.dkn.co.jp/parking/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の開発・設計・試作・製造出荷、さらにアフターサービスまでをお客様へ提供いたします",
+    "url": "https://www.dkn.co.jp/health-care/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の開発・設計・製作、さらにアフターサービスまでをお客様へ提供いたします",
+    "url": "https://www.dkn.co.jp/gx/",
+    "pass": 1
+   },
+   {
+    "quote": "製品製造を支える検査装置・自動化装置を設計・開発・製造しています",
+    "url": "https://www.dkn.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製品情報 アーカイブ - 株式会社デンケン",
+    "url": "https://www.dkn.co.jp/tag/%E8%A3%BD%E5%93%81%E6%83%85%E5%A0%B1/",
+    "pass": 1
+   },
+   {
+    "quote": "、製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/dkn/company",
+    "pass": 3
+   },
+   {
+    "quote": "半導体パッケージ量産製造/ラインナップ/強度試験/実装技術/組立技術",
+    "url": "https://www.atengineer.com/pr/dkn/company",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "第３回 九州半導体産業展」ご来場の御礼",
+    "url": "https://www.dkn.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "現在では、FA装置、半導体、エネルギー、駐輪、健康・医療機器、精密板金機械加工など、多様な分野で培った技術力を活かし、社会やお客様の課題解決に貢献しております",
+    "url": "https://www.dkn.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "医療健康関連機器製造販売、Carboflatex®（カーボフラテックス）製造/販売",
+    "url": "https://www.dkn.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体分野・車載分野・医療分野など、多岐にわたる分野でソリューション提供しています",
+    "url": "https://www.dkn.co.jp/system-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体後工程の受託サービスを行っております",
+    "url": "https://www.dkn.co.jp/electronics/",
+    "pass": 1
+   },
+   {
+    "quote": "電子化が進む自動車のデバイス技術開発に多くのお客様からお役立ていただいております",
+    "url": "https://www.dkn.co.jp/electronics/",
+    "pass": 1
+   },
+   {
+    "quote": "第３回 九州半導体産業展」ご来場の御礼",
+    "url": "https://www.dkn.co.jp/electronics/",
+    "pass": 1
+   },
+   {
+    "quote": "2026年9月30日から10月1日の２日間「第3回【九州】半導体産業展」 に出展いたします",
+    "url": "https://www.dkn.co.jp/electronics/",
+    "pass": 1
+   },
+   {
+    "quote": "1999年の事業部新設以来、私たちデンケン ヘルスケア事業部は医家向け・家庭向けの医療機器や健康・美容機器などを通じて、",
+    "url": "https://www.dkn.co.jp/health-care/",
+    "pass": 1
+   },
+   {
+    "quote": "家庭用医療機器や健康機器において、これまで10万台を超える製造実績があり、技術に自信があります",
+    "url": "https://www.dkn.co.jp/health-care/",
+    "pass": 1
+   },
+   {
+    "quote": "その他、医療関連商社",
+    "url": "https://www.dkn.co.jp/health-care/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット、制御回りの板金、製缶、切削部品",
+    "url": "https://www.dkn.co.jp/metal-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "車両向け溶接治具、設計、切削、組立まで",
+    "url": "https://www.dkn.co.jp/metal-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "ルールベースの検査が困難なテーマへ目視検査の置き換えとして（半導体、食品）",
+    "url": "https://www.dkn.co.jp/new-business/",
+    "pass": 1
+   },
+   {
+    "quote": "マイコンやシングルボードコンピュータと組合せた組込み機器（IoT）として新規ビジネス（医療、インフラ）を開拓",
+    "url": "https://www.dkn.co.jp/new-business/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体デバイスの画像検査や、もやし梱包後の最終出荷検査にてＡＩ機能搭載した生産設備を、大手メーカーへ販売実績あり",
+    "url": "https://www.dkn.co.jp/new-business/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体を中心に、組立や解析サービスで電子部品の製造・開発をサポートします",
+    "url": "https://www.dkn.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "医療・健康機器の製造を通じて、人々の健康維持に貢献します",
+    "url": "https://www.dkn.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "第３回 九州半導体産業展」ご来場の御礼",
+    "url": "https://www.dkn.co.jp/topics/electronics/",
+    "pass": 1
+   },
+   {
+    "quote": "2026年9月30日から10月1日の２日間「第3回【九州】半導体産業展」 に出展いたします",
+    "url": "https://www.dkn.co.jp/topics/electronics/",
+    "pass": 1
+   },
+   {
+    "quote": "福岡半導体リスキリングセンター主催講座に撮影協力しました",
+    "url": "https://www.dkn.co.jp/topics/electronics/",
+    "pass": 1
+   },
+   {
+    "quote": "牽引、昇降、協働ロボットといった機構の取り付けも可能です",
+    "url": "https://www.dkn.co.jp/wp-content/themes/denken/img/system-solution/AMR.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "| AMR+協働ロボット一体機のシステム提供も可能です",
+    "url": "https://www.dkn.co.jp/wp-content/themes/denken/img/system-solution/AMR.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "医療健康関連機器製造販売、Carboflatex™（カーボフラテックス）製造/販売",
+    "url": "https://emc-dkn.com/aboutus/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体・車載のEMC試験の詳細資料と、半導体の評価・解析・組立など受託業務の詳細資料がダウンロード可能となります",
+    "url": "https://emc-dkn.com/aboutus/",
+    "pass": 3
+   },
+   {
+    "quote": "●半導体検査装置 ●メカトロ機器の開発・製造",
+    "url": "https://www.atengineer.com/pr/dkn/company",
+    "pass": 3
+   },
+   {
+    "quote": "●線面発熱体製造・販売 ●医療機器及び健康関連機器の製造販売",
+    "url": "https://www.atengineer.com/pr/dkn/company",
+    "pass": 3
+   },
+   {
+    "quote": "半導体アセンブリ・部品実装・電特テスト・外観/内部構造検査後などの様々なニーズに加え、FIBや各種解析、信頼性評価試験まで、トータルソリューションとしてご提供致します",
+    "url": "https://www.atengineer.com/pr/dkn/company",
+    "pass": 3
+   },
+   {
+    "quote": "半導体パッケージ量産製造/ラインナップ/強度試験/実装技術/組立技術",
+    "url": "https://www.atengineer.com/pr/dkn/company",
+    "pass": 3
+   },
+   {
+    "quote": "信頼性評価試験・半導体解析サービスのご提供",
+    "url": "https://www.atengineer.com/pr/dkn/company",
+    "pass": 3
+   },
+   {
+    "quote": "半導体の信頼性評価試験受託・コンサルティング、不良解析・故障解析、解析サポート・請負等の問題解決ご提案から、技術者の派遣・研修・育成まで、トータルサービスを日本全国どこでも、経験豊富なエンジニアが確かな技術とリーズナブルな価格でサービスをご提供いたします",
+    "url": "https://www.atengineer.com/pr/dkn/company",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "不良解析/各種信頼性試験受託、後工程受託、試作受託",
+    "url": "https://www.dkn.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "試作・量産から評価解析まで幅広く対応致します",
+    "url": "https://www.dkn.co.jp/electronics/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の開発・設計・試作・製造出荷、さらにアフターサービスまでをお客様へ提供いたします",
+    "url": "https://www.dkn.co.jp/health-care/",
+    "pass": 1
+   },
+   {
+    "quote": "図面の作成から試作、量産に至る過程をものづくりのプロとして支えます",
+    "url": "https://www.dkn.co.jp/metal-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "QCDを考慮した設計・試作・量産までゼロからトータルで対応可能です",
+    "url": "https://www.dkn.co.jp/metal-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "不良解析/各種信頼性試験受託、後工程受託、試作受託",
+    "url": "https://emc-dkn.com/aboutus/",
+    "pass": 3
+   },
+   {
+    "quote": "●IC/LSI組立/測定/検査受託サービス ●汎用パッケージ/セラミック試作受託サービス",
+    "url": "https://www.atengineer.com/pr/dkn/company",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ（ホームページ、電話）",
+    "url": "https://www.dkn.co.jp/parking/",
+    "pass": 1
+   },
+   {
+    "quote": "その他機器は、お問い合わせページからご連絡ください",
+    "url": "https://www.dkn.co.jp/parking/",
+    "pass": 1
+   },
+   {
+    "quote": "メールアドレス：saiyo@dkn.co.jp",
+    "url": "https://www.dkn.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社へのご質問・お問い合わせはお電話、",
+    "url": "https://www.k-denken.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "または、下記のメールフォームからお願い致します",
+    "url": "https://www.k-denken.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "ご回答することができない場合がありますので、メールアドレスは正確にご記入下さい",
+    "url": "https://www.k-denken.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせに際して頂いた会社名やメールアドアレス等の個人情報に関しましては、当社からお客様へのご回答、ご連絡のみに利用し、外部からの不正アクセスは勿論のこと、内部関係者が不正に閲覧しないよう厳重に管理するとともに、外部や第三者に対して提供・掲載することはございません",
+    "url": "https://www.k-denken.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせフォームをご利⽤の際は、必ず「",
+    "url": "https://www.dnkn.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "鉄、ステン、アルミ、銅、チタンの切断が可能です",
+    "url": "https://www.dkn.co.jp/metal-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "材質は鉄、ステン、アルミ、銅です",
+    "url": "https://www.dkn.co.jp/metal-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "●IC/LSI組立/測定/検査受託サービス ●汎用パッケージ/セラミック試作受託サービス",
+    "url": "https://www.atengineer.com/pr/dkn/company",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "2D SLAM",
+    "url": "https://www.dkn.co.jp/wp-content/themes/denken/img/system-solution/AMR.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "| AMR+協働ロボット一体機のシステム提供も可能です",
+    "url": "https://www.dkn.co.jp/wp-content/themes/denken/img/system-solution/AMR.pdf",
+    "pass": 2
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "OEM/ODM - 株式会社デンケン株式会社デンケン【会社案内】｜株式会社ゼン｜試作・小ロット生産総合メーカーのゼン試作・小ロットでの対応試作・小ロット生産サービス - 株式会社ゼン — 医療機器を製造販売するためには、医薬品医療機器等法で定められたそれぞれの許可が必要となりますが、デンケンでは、『医療機器製造業』『第2種医療機器製造販売業』の許可を有しております。 また、製品の製造に対しては、ISO13485認証取得で得られた品質管理力をもって、全面的にご協力いたします。 1. 製品認可申請認可 2. 海外調達先部品 3. ヘルスケア事業部受入検査→組立→出荷検査→梱包→出荷 4. お客様市場納品 See full list on dkn.co.jp See full list on dkn.co.jp 弊社では、お客様に安心して長く製品をご利用いただけるよう、アフターサービス担当者とフ",
+    "url": "https://www.dkn.co.jp/health-care/oem-odm/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社デンケン — 未来永遠に存続するモノづくりにこだわる企業として、お客様やお取引先様との「共栄」を目指し、より良い品質の製品/サービスをご提供できるよう、日々の製品開発・製造・販売に取り組んでまいります。",
+    "url": "https://www.dkn.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜デンケン会社概要 - EMC試験ならDENKEN | 3000件以上の試験実績とトータルサポ...株式会社デンケン - 会社概要会社案内 | 【公式】株式会社デンケン｜IT・通信技術の企画・施工・機...会社案内 - 株式会社デンケン — 株式会社デンケン 大阪市淀川区田川北1丁目12番7号 デンケンの試験設備の空き状況 サービスをご利用ください 電子化が進む自動車のデバイス技術開発に不可欠なEMC試験を受託いたします。 ヴァーチャルテストサービスでは、出張での立会いが難しい場合や、リモートワークの際に遠隔地からの確認が可能 ... 株式会社デンケン お問い合わせ 事業概要 設備紹介 大分県にある 株式会社デンケン の会社情報です。 事業概要 、製品・技術・サービス 、設備紹介 などを掲載しています。 「⼈」と「社会」を ⽀えるテクノロジー。 株式会社デンケンは、⼈と⼈のつながり",
+    "url": "http://net-co.co.jp/denken/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - EMC試験ならDENKEN | 3000件以上の試験実績とトータルサポ... — デンケンの試験設備の空き状況 サービスをご利用ください 電子化が進む自動車のデバイス技術開発に不可欠なEMC試験を受託いたします。 ヴァーチャルテストサービスでは、出張での立会いが難しい場合や、リモートワークの際に遠隔地からの確認が可能 ...",
+    "url": "https://emc-dkn.com/aboutus/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社デンケン - 会社概要 — 株式会社デンケン お問い合わせ 事業概要 設備紹介 大分県にある 株式会社デンケン の会社情報です。 事業概要 、製品・技術・サービス 、設備紹介 などを掲載しています。",
+    "url": "https://www.atengineer.com/pr/dkn/company",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | 【公式】株式会社デンケン｜IT・通信技術の企画・施工・機... — 「⼈」と「社会」を ⽀えるテクノロジー。 株式会社デンケンは、⼈と⼈のつながりを第⼀に、お客様の⽬線に⽴ったサービスの提供に努め、 確かな技術⼒と幅広い対応⼒で、未来へつながるテクノロジーの実現を⽬指します。",
+    "url": "https://www.dnkn.co.jp/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 - 株式会社デンケン — 「日々挑戦」をキーワードに、我々は総合エレクトロニクスメカトロニクスメーカーとして様々な事業を手掛けています。 その多様な技術力を以てお客様と共に進化発展することで、より良い社会を作る礎となります。",
+    "url": "https://www.dkn.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ - 株式会社デンケン — 回答に時間がかかる場合がありますので、お急ぎの方は各事業部の電話番号までお問合せください。 返信メールをお受取りいただけるよう、受信設定（迷惑メール設定）等をお確かめください。",
+    "url": "https://www.dkn.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社デンケン — 採用情報 お知らせ お問い合わせはこちら 弊社へのご質問・お問い合わせはお電話、 または、下記のメールフォームからお願い致します。 TEL0895-24-5131 受付時間：平日8:30-17:30まで / 土日祝は休業日",
+    "url": "https://www.k-denken.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 【公式】株式会社デンケン｜IT・通信技術の企画・施工... — お問い合わせフォームをご利⽤の際は、必ず「プライバシーポリシー」をご⼀読ください。 内容に同意いただけましたら、下記フォームに必要事項をご⼊⼒の上、「⼊⼒内容確認へ」ボタンを押してください。",
+    "url": "https://www.dnkn.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ – デンケン株式会社 — 下記フォームに必要事項を入力のうえ「送信する」ボタンを押してください。 お問い合わせ内容によってはお返事に時間がかかる場合やお答えできない場合がございますので、あらかじめご了承ください。",
+    "url": "https://denken-es.co.jp/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "哲学研究マンガ『デンケン』｜宇治かばね｜note Feb 3, 2023 · 【哲学研究マンガ】デンケン §11 否定-対立 研究対象の哲学者が見えるようになってしまった学生たちの漫画『デンケン』をnoteにちょっとずつ再録していきます！ 前回 次回後日更新",
+    "url": "https://note.com/sayutetsu/m/mc42add1e7b62",
+    "pass": 3
+   },
+   {
+    "quote": "デンケン｜老獪な魔法使いは、いかにして生き抜いたか Apr 23, 2025 · デンケンは老齢の魔法使いであり、その人生は常に「死」への自覚とともにある。 だが彼はただ寿命を恐れる老人ではなく、「死に方」に生の意味を見出そうとする。 その姿勢は、実存主義的な思考と強く結びついている。",
+    "url": "https://note.com/charthry/n/n52b9422aeda0",
+    "pass": 3
+   },
+   {
+    "quote": "葬送のフリーレン21話／殴りかかる平和の使者（デンケン） Feb 3, 2024 · 「若者に殴りかかるデンケン」は、そこだけを切り取ってみると「平和の破壊者」だ。 でも、彼の物語の中でそのシーンを見直したときにはきっと「平和な時代の魔法使い」にふさわしい行為と感じられるのではないだろうか。 そんな気がする。",
+    "url": "https://note.com/sakuraigo/n/na09dbb873d5e",
+    "pass": 3
+   },
+   {
+    "quote": "デンケンの「ネバー・ギブアップ」｜inkstone Mar 2, 2025 · リヒターは二言目には「デンケン」ですから、どれだけデンケンのことが好きなのか。 試験中に「デンケン」と言った回数を数えたいです。 3年後の一級試験に受かってもおかしくないと思いますが、ゼーリエの下で戦いに明け暮れるイメージはないですね。",
+    "url": "https://note.com/inkstone/n/n974877e2dd0a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "哲学者が見えるようになってしまった学生たちのドタバタ哲学研究生活を描いた漫画『デンケン』のまとめ",
+    "url": "https://note.com/sayutetsu/m/mc42add1e7b62",
+    "pass": 3
+   },
+   {
+    "quote": "【哲学研究マンガ】デンケン§13 否定-区別",
+    "url": "https://note.com/sayutetsu/m/mc42add1e7b62",
+    "pass": 3
+   },
+   {
+    "quote": "【哲学研究マンガ】デンケン §11 否定-対立",
+    "url": "https://note.com/sayutetsu/m/mc42add1e7b62",
+    "pass": 3
+   },
+   {
+    "quote": "【哲学研究マンガ】デンケン §9否定-否定",
+    "url": "https://note.com/sayutetsu/m/mc42add1e7b62",
+    "pass": 3
+   },
+   {
+    "quote": "【哲学研究マンガ】デンケン：§1 付き合い方",
+    "url": "https://note.com/sayutetsu/m/mc42add1e7b62",
+    "pass": 3
+   },
+   {
+    "quote": "デンケン｜老獪な魔法使いは、いかにして生き抜いたか｜キャラセオリ / CharTheory",
+    "url": "https://note.com/charthry/n/n52b9422aeda0",
+    "pass": 3
+   },
+   {
+    "quote": "デンケン｜老獪な魔法使いは、いかにして生き抜いたか",
+    "url": "https://note.com/charthry/n/n52b9422aeda0",
+    "pass": 3
+   },
+   {
+    "quote": "『葬送のフリーレン』は、魔王討伐後の世界を舞台とし、勇者一行の「その後」を描いた異色のファンタジー作品である。本作の中心にいるのは千年以上を生きる魔法使いフリーレンだが、彼女の旅路で出会う登場人物たちもまた、深い背景と思想を持ち、それぞれの人生と歴史観を通して世界の有り様を照射している。",
+    "url": "https://note.com/charthry/n/n52b9422aeda0",
+    "pass": 3
+   },
+   {
+    "quote": "その中でも、かつての七崩賢の一角・黄金郷のマハトを対峙した魔法使い・デンケンは、",
+    "url": "https://note.com/charthry/n/n52b9422aeda0",
+    "pass": 3
+   },
+   {
+    "quote": "単なる強者にとどまらず、近代的精神と歴史観を体現する稀有なキャラクター",
+    "url": "https://note.com/charthry/n/n52b9422aeda0",
+    "pass": 3
+   },
+   {
+    "quote": "である。ここでは、近代史の思想的展開を踏まえながら、デンケンという人物の個性を多面的に分析していく。",
+    "url": "https://note.com/charthry/n/n52b9422aeda0",
+    "pass": 3
+   },
+   {
+    "quote": "1. 近代国家と「合理的なるもの」：デンケンの知性と近代的理性",
+    "url": "https://note.com/charthry/n/n52b9422aeda0",
+    "pass": 3
+   },
+   {
+    "quote": "デンケンの人物像の中核にあるのは、驚異的な",
+    "url": "https://note.com/charthry/n/n52b9422aeda0",
+    "pass": 3
+   },
+   {
+    "quote": "葬送のフリーレン２１話／殴りかかる平和の使者（デンケン）｜SakuraiG",
+    "url": "https://note.com/sakuraigo/n/na09dbb873d5e",
+    "pass": 3
+   },
+   {
+    "quote": "葬送のフリーレン２１話／殴りかかる平和の使者（デンケン）",
+    "url": "https://note.com/sakuraigo/n/na09dbb873d5e",
+    "pass": 3
+   },
+   {
+    "quote": "葬送のフリーレン21話を視聴。一級魔法使い試験に参加しているデンケンというキャラクターが人気らしい。彼は物語の中で面白い位置にいると思う。どこが面白いのか。感じたことをメモしておく。",
+    "url": "https://note.com/sakuraigo/n/na09dbb873d5e",
+    "pass": 3
+   },
+   {
+    "quote": "●老人のような若者たちと血の気の多いデンケン",
+    "url": "https://note.com/sakuraigo/n/na09dbb873d5e",
+    "pass": 3
+   },
+   {
+    "quote": "この物語では、登場人物たちはみな老人のように悟りきったような人たちだ。強い意志はほとんど見せない。その中では例外的に「鉄の意志」を感じさせるのがデンケンだ。彼は明らかに何か強い目的意識をもって行動している。「老人のような若者」に囲まれている「血気盛んな老人」という彼のポジションはとてもユニークだ。",
+    "url": "https://note.com/sakuraigo/n/na09dbb873d5e",
+    "pass": 3
+   },
+   {
+    "quote": "デンケンはフリーレンと意見が一致する。魔法は探し求めるときが一番楽しい。だから、魔法を与えられる特権には興味がない。しかしフリーレンはゼーリエに野心がないと言われ、フランメには「平和な時代の魔法使い」と言われている。つまり血気盛んから正反対の位置にいる低温キャラクターなのだ。血気盛んなデンケンは、なぜ低温キャラ・フリーレンと気が合うのだろうか。彼らの間にある共通性とは何だろう。",
+    "url": "https://note.com/sakuraigo/n/na09dbb873d5e",
+    "pass": 3
+   },
+   {
+    "quote": "フランメがフリーレンを「平和な時代の魔法使い」と形容したのは、平和な時代を生きるイメージが持てるから。単に生きていけるということではない。時代にマッチして生きていけるということだ。戦いを求めるゼーリエとは違う価値観を持つフリーレンは、戦いには喜びを感じない。そして、それはデンケンにも共通しているのだろう。そこにデンケンの立ち位置の面白さがある。戦いに喜びを感じない血気盛んな老人。それはどういう心境なのだろうか。彼を血気盛んにさせているものが何かは分からない。それでもそれはきっと、平和とマッチするものであるはずだ。彼のキャラクターがそう感じさせるのだ。",
+    "url": "https://note.com/sakuraigo/n/na09dbb873d5e",
+    "pass": 3
+   },
+   {
+    "quote": "「殴り合いじゃぁ！」と叫んで若者に殴りかかる老人は、しかし、平和な時代の魔法使いと呼ばれる素質を持っている。これは「暴力」と「平和」が対立概念ではないことを意味しているように私には思える。もちろん暴力というものは、ほとんどの場合「平和を壊すもの」だ。でも、平和を育む素質に恵まれた人が、永遠に暴力と無関係でいられるわけでではない。大事なものを守るためにできることが「暴力だけ」だったときに、その暴力さえも避けてしまうことは、平和を維持できなくなる結果を招くかもしれない。「若者に殴りかかるデンケン」は、そこだけを切り取ってみると「平和の破壊者」だ。でも、彼の物語の中でそのシーンを見直したときにはきっと「平和な時代の魔法使い」にふさわしい行為と感じられるのではないだろうか。そんな気がする。",
+    "url": "https://note.com/sakuraigo/n/na09dbb873d5e",
+    "pass": 3
+   },
+   {
+    "quote": "デンケンの「ネバー・ギブアップ」｜inkstone",
+    "url": "https://note.com/inkstone/n/n974877e2dd0a",
+    "pass": 3
+   },
+   {
+    "quote": "デンケンは黄金郷編の準主役なので魅力はたくさんありますが、私が一つ挙げるなら、一次試験中の「こういうとき宮廷魔法使いならどうすると思う？」の場面です。（単行本第5巻。左ページの最後のコマです。）",
+    "url": "https://note.com/inkstone/n/n974877e2dd0a",
+    "pass": 3
+   },
+   {
+    "quote": "デンケンの答えを言ってしまうと、その内容は「ネバー・ギブアップ」という手垢に塗れた台詞です。（実際にどう言ったのかはマンガ・アニメをご覧ください。英語字幕だと\"Keep fighting until the end.\"。）",
+    "url": "https://note.com/inkstone/n/n974877e2dd0a",
+    "pass": 3
+   },
+   {
+    "quote": "その場その場で名言集から適当な言葉を拾ってきてカッコ良くアドバイスするのは簡単です。",
+    "url": "https://note.com/inkstone/n/n974877e2dd0a",
+    "pass": 3
+   },
+   {
+    "quote": "だから、単に「ネバー・ギブアップ」と言われたって、普通は心を動かされたりしません。",
+    "url": "https://note.com/inkstone/n/n974877e2dd0a",
+    "pass": 3
+   },
+   {
+    "quote": "でも、私を含め多くの人がこの場面でデンケンを好きになるようです。（私は英語話者のリアクション動画をたくさん見ているので、その印象です。）",
+    "url": "https://note.com/inkstone/n/n974877e2dd0a",
+    "pass": 3
+   },
+   {
+    "quote": "その理由は、デンケンの言葉にはきちんとした裏付けがあると、ここまでの描写で伝わっているからだと思います。",
+    "url": "https://note.com/inkstone/n/n974877e2dd0a",
+    "pass": 3
+   },
+   {
+    "quote": "デンケンには宮廷魔法使いとしての社会的地位があり、それに見合った実力、知識、経験もあります。",
+    "url": "https://note.com/inkstone/n/n974877e2dd0a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "株式会社デンケン (@Denken0471) / Posts / X 株式会社デンケン (@Denken0471) - Posts - 店舗、事務所、工場、マンション、個人住宅などの電気工事から設備の増設、改装等お気軽にご相談ください♪ | X (formerly Twitter)",
+    "url": "https://x.com/Denken0471",
+    "pass": 3
+   },
+   {
+    "quote": "デンケン|電験三種|丸暗記攻略 (@denkenn3) / X 1科目30時間。 YouTubeの入門動画で挫折した私が、理解を捨てて「丸暗記」だけで電験三種に合格した「邪道」な戦略。 文系、高卒でも関係ない｜デンケン｜電験三種の丸暗記攻略",
+    "url": "https://x.com/denkenn3",
+    "pass": 3
+   },
+   {
+    "quote": "渡邉一世 on X: \"@neruanime デンケン（葬送のフリーレン）\" @neruanime 🪄デンケン（葬送のフリーレン）",
+    "url": "https://x.com/930Issei/status/2127360241969041822",
+    "pass": 3
+   },
+   {
+    "quote": "#デンケン - Search / X See posts about #デンケン on X. See what people are saying and join the conversation.",
+    "url": "https://x.com/hashtag/デンケン",
+    "pass": 3
+   },
+   {
+    "quote": "yuuki on X: \"デンケン！\" Nov 6, 2026 · 🍀よつはのプレゼント企画🍀 💰ヴァイスシュヴァルツ 葬送のフリーレン Vol.2 1BOX×4️⃣名様💰 人気アニメのヴァイスBOXをプレゼント🎁 応募方法 ①フォロー ②リポスト 当選確率UP この投稿をコピー＆共有して フリーレンの登場人物…いちばん好きな人 ...",
+    "url": "https://x.com/totigiyarou/status/2118650999556702658",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Yuta Abe - 株式会社デンケン - 社員 | LinkedInLinkedIn: Log In or Sign Upkentaro ono - 株式会社 デンケン - 部長 | LinkedInKen Keller - Helping create new standards of care and better ...Charis Hickey - Experienced Marketing Specialist | Strategic ...Elise Landman - OpenAI | LinkedInWood - LinkedIn 株式会社デンケン - 社員 · 職歴: 株式会社デンケン · 場所: 日本。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでYuta Abeさんのプロフィールを閲覧しましょう。 1 billion member",
+    "url": "https://jp.linkedin.com/in/yuta-abe-9b793815a",
+    "pass": 3
+   },
+   {
+    "quote": "kentaro ono - 株式会社 デンケン - 部長 | LinkedInKen Keller - Helping create new standards of care and better ...Charis Hickey - Experienced Marketing Specialist | Strategic ...Elise Landman - OpenAI | LinkedInWood - LinkedIn 株式会社 デンケン - 部長 · 職歴: 株式会社 デンケン · 場所: 日本。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでkentaro onoさんのプロフィールを閲覧しましょう。 Helping create new standards of care and better futures through medicine ",
+    "url": "https://jp.linkedin.com/in/kentaro-ono-a8a082125",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "デンケン・ハイデンタル デンケン・ハイデンタル. 669 likes · 23 talking about this. デンケン・ハイデンタルは歯科器材と理化学向け製品のメーカーです。",
+    "url": "https://www.facebook.com/denkenhighdental.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "デンケン・ハイデンタル - はじめましてデンケン・ハイデンタルです。... Jun 25, 2019 · はじめましてデンケン・ハイデンタルです。 公式フェイスブックとインスタグラムを始めました！ 最新ニュースやイベント情報、実例などを幅広く配信しています。 情報収集にぜひお役立てください！",
+    "url": "https://www.facebook.com/denkenhighdental.jp/posts/はじめましてデンケンハイデンタルです公式フェイスブックとインスタグラムを始めました最新ニュースやイベント情報実例などを幅広く配信しています情報収集にぜひお役立て/353945468638298/",
+    "pass": 3
+   },
+   {
+    "quote": "デンケン・ハイデンタル - exocad 3.2を本日発売しました。... | Face... Dec 12, 2023 · exocad 3.2を本日発売しました。 https://denken-highdental.co.jp/news/exocad-3-2-elefsina-1212/ #デンケンハイデンタル #exocad",
+    "url": "https://www.facebook.com/denkenhighdental.jp/posts/859223799536806/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.dkn.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dkn.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dkn.co.jp/system-solution/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dkn.co.jp/parking/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dkn.co.jp/electronics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dkn.co.jp/health-care/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dkn.co.jp/gx/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dkn.co.jp/metal-solution/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dkn.co.jp/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dkn.co.jp/new-business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dkn.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dkn.co.jp/topics/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dkn.co.jp/topics/system-solution/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dkn.co.jp/tag/%E8%A3%BD%E5%93%81%E6%83%85%E5%A0%B1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dkn.co.jp/topics/electronics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dkn.co.jp/tag/%E8%A3%BD%E5%93%81%E6%83%85%E5%A0%B1/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.dkn.co.jp/wp-content/themes/denken/img/system-solution/AMR.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.dkn.co.jp/wp-content/themes/denken/img/system-solution/BUNKAI-Low-2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.dkn.co.jp/wp-content/themes/denken/img/electronics/img_el_service05.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.zen.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://net-co.co.jp/denken/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://emc-dkn.com/aboutus/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/dkn/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.k-denken.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnkn.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sayutetsu/m/mc42add1e7b62",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/charthry/n/n52b9422aeda0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sakuraigo/n/na09dbb873d5e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/inkstone/n/n974877e2dd0a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Denken0471",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/denkenn3",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/930Issei/status/2127360241969041822",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/yuta-abe-9b793815a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/kentaro-ono-a8a082125",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/denkenhighdental.jp/about/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/denkenhighdental.jp/posts/はじめましてデンケンハイデンタルです公式フェイスブックとインスタグラムを始めました最新ニュースやイベント情報実例などを幅広く配信しています情報収集にぜひお役立て/353945468638298/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/denkenhighdental.jp/posts/859223799536806/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/デンケン",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/totigiyarou/status/2118650999556702658",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "デンケン 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.zen.co.jp/",
+    "https://www.dkn.co.jp/health-care/oem-odm/",
+    "https://www.zen.co.jp/company/",
+    "https://denken-ec.com/trial/",
+    "https://www.dkn.co.jp/",
+    "https://denken-led.com/trial/",
+    "https://ja.nc-net.or.jp/company/5288/product/detail/227563/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "デンケン 会社概要 事業内容",
+   "results": [
+    "http://net-co.co.jp/denken/company.html",
+    "https://emc-dkn.com/aboutus/",
+    "https://www.atengineer.com/pr/dkn/company",
+    "https://www.dnkn.co.jp/profile/",
+    "https://www.dkn.co.jp/company/",
+    "https://www.dkn.co.jp/",
+    "https://www.k-denken.co.jp/company"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "デンケン お問い合わせ メール",
+   "results": [
+    "https://www.dkn.co.jp/contact/",
+    "https://www.k-denken.co.jp/contact",
+    "https://www.dnkn.co.jp/contact/",
+    "https://danken.jp/contact/",
+    "https://denken-es.co.jp/contact",
+    "http://net-co.co.jp/denken/contact.html",
+    "https://denken-haus.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com デンケン",
+   "results": [
+    "https://note.com/sayutetsu/m/mc42add1e7b62",
+    "https://note.com/charthry/n/n52b9422aeda0",
+    "https://note.com/sakuraigo/n/na09dbb873d5e",
+    "https://note.com/inkstone/n/n974877e2dd0a",
+    "https://note.com/denken_3/n/n861f2c8c4d79",
+    "https://note.com/denken_3/n/nd31b51136769",
+    "https://tales.note.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com デンケン",
+   "results": [
+    "https://x.com/Denken0471",
+    "https://x.com/denkenn3",
+    "https://about.x.com/en",
+    "https://x.com/930Issei/status/2127360241969041822",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x/about-grok",
+    "https://x.com/dennkenn555"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com デンケン",
+   "results": [
+    "https://jp.linkedin.com/in/yuta-abe-9b793815a",
+    "https://jp.linkedin.com/in/kentaro-ono-a8a082125",
+    "https://www.linkedin.com/in/ken-keller-ab9783a8",
+    "https://ie.linkedin.com/in/eliselandman",
+    "https://uk.linkedin.com/company/woodgroup-ltd",
+    "https://www.linkedin.com/",
+    "https://uk.linkedin.com/in/charis-hickey-23808818"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com デンケン",
+   "results": [
+    "https://www.facebook.com/denkenhighdental.jp/about/",
+    "https://www.facebook.com/denkenhighdental.jp/posts/はじめましてデンケンハイデンタルです公式フェイスブックとインスタグラムを始めました最新ニュースやイベント情報実例などを幅広く配信しています情報収集にぜひお役立て/353945468638298/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/denkenhighdental.jp/posts/859223799536806/",
+    "https://www.facebook.com/denkenhighdental.jp/posts/590358674996975/",
+    "https://www.facebook.com/login.php/",
+    "https://www.facebook.com/DENKENWEEK/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "デンケン note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/dokuritu_denkiya/all",
+    "https://www.dkn.co.jp/company/",
+    "https://www.dkn.co.jp/",
+    "https://denken-haus.co.jp/representative-director-replacement/",
+    "https://note.com/denki_keiei/all",
+    "https://denken-exeo.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "デンケン X 投稿",
+   "results": [
+    "https://x.com/hashtag/デンケン",
+    "https://www.pixiv.net/tags/デンケン/novels",
+    "https://x.com/totigiyarou/status/2118650999556702658",
+    "https://www.pixiv.net/collections?tags[]=デンケン",
+    "https://twitter.com/_den_ken",
+    "https://search.yahoo.co.jp/realtime/search/KenKen/",
+    "https://bsky.app/profile/henkensecond.bsky.social"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式16頁／PDF・画像3件／外部21頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式16頁／PDF・画像3件／外部21頁・検索9回）"
+ }
+}

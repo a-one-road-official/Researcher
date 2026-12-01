@@ -1,0 +1,977 @@
+{
+ "name": "Deepset",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜状態なし",
+ "researched_at": "2026-12-01T05:10:35.522719+00:00",
+ "official_url": "https://www.deepset.ai/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "deepset on Building Self-Improving AI Agents -",
+    "url": "https://www.deepset.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by enterprises and governments",
+    "url": "https://www.deepset.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Production AI stories from regulated, high-impact environments",
+    "url": "https://www.deepset.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Build on transparent, auditable code and open standards. Agent primitives – tools, memory, retrievers, and pipeline components – are yours to own, swap, and extend. No proprietary abstractions, no lock-in.",
+    "url": "https://www.deepset.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Haystack Enterprise Platform",
+    "url": "https://www.deepset.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Optimize compute, providers, and deployment footprints with transparent architecture choices.",
+    "url": "https://www.deepset.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Jumpstart your AI journey with our comprehensive learning resources.",
+    "url": "https://www.deepset.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Download the report to access Gartner Research on how to apply the key principles of Context Engineering to build Al systems that successfully transition from prototype to production.",
+    "url": "https://www.deepset.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "A practical guide to Sovereign Al, showing how to build resilient, compliant, and flexible Al systems with full ownership and control of your data, models, and infrastructure across the entire lifecycle.",
+    "url": "https://www.deepset.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Extend your platform and tools through Haystack integrations and strategic partnerships - becoming a core component of enterprise AI architectures.",
+    "url": "https://www.deepset.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Deliver expert Haystack support and services - providing strategic guidance, hands-on implementations, and scalable adoption.",
+    "url": "https://www.deepset.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Organizations such as the European Commission, Airbus, the German Armed Forces, and The Economist trust the Haystack framework and Enterprise Platform for production-ready AI.",
+    "url": "https://www.deepset.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how deepset and NVIDIA’s new partnership empowers enterprises and governmental organizations to launch and scale powerful AI applications.",
+    "url": "https://www.deepset.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "AI in the Cloud and On-Prem: Going the Extra Mile for Our Customers",
+    "url": "https://www.deepset.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise AI That Runs in Production | Haystack by deepset",
+    "url": "https://www.deepset.ai/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise AI you control. From pilot to production.",
+    "url": "https://www.deepset.ai/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Haystack is the operational layer for building, running, and governing production AI agents – on the models, infrastructure, and open foundation you choose.",
+    "url": "https://www.deepset.ai/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "AI is now core to enterprise systems.",
+    "url": "https://www.deepset.ai/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "It's embedded in workflows, connected to proprietary data, and driving decisions. The enterprises building with confidence aren't betting on a single model or vendor. They're building on foundations they control.",
+    "url": "https://www.deepset.ai/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "In production at enterprise scale, and built to change.",
+    "url": "https://www.deepset.ai/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Bosch deployed an AI assistant for SAP transformation to 600+ consultants across 120+ plants. When requirements changed, Bosch swapped LLMs, vector databases, and cloud infrastructure without breaking the production system.",
+    "url": "https://www.deepset.ai/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-grade RAG, built for compliance from day one.",
+    "url": "https://www.deepset.ai/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "GDPR + ISO 27001",
+    "url": "https://www.deepset.ai/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Why Enterprise AI stalls",
+    "url": "https://www.deepset.ai/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Pilots succeed, but production fails",
+    "url": "https://www.deepset.ai/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "New models, new providers, new pricing — every shift forces a rebuild of what you already built.",
+    "url": "https://www.deepset.ai/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Build prototypes that become production systems",
+    "url": "https://www.deepset.ai/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Choose the best model, provider, and deployment for every use case",
+    "url": "https://www.deepset.ai/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Match the architecture to the problem, not the other way around.",
+    "url": "https://www.deepset.ai/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Models, vector stores, and providers are interchangeable parts, not foundational commitments.",
+    "url": "https://www.deepset.ai/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Haystack Enterprise Platform",
+    "url": "https://www.deepset.ai/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Tools to test pipelines, compare prompts and retrieval strategies, and refine before you scale.",
+    "url": "https://www.deepset.ai/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Build agents that work in production, not just demos",
+    "url": "https://www.deepset.ai/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Version pipelines, prompts, and models so teams can reproduce behavior, compare changes, and roll back when something breaks.",
+    "url": "https://www.deepset.ai/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Stay model and provider agnostic",
+    "url": "https://www.deepset.ai/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "No proprietary abstractions, no black boxes, no long-term dependency.",
+    "url": "https://www.deepset.ai/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Add guardrails – content filtering, PII detection, output validation – and enforce role-based access across users and teams.",
+    "url": "https://www.deepset.ai/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-grade security and compliance",
+    "url": "https://www.deepset.ai/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Get sovereign AI into production with the engineers who build it.",
+    "url": "https://www.deepset.ai/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Build AI systems that align with national priorities, regulatory frameworks, and public trust—fully governed, transparent, and under your control.",
+    "url": "https://www.deepset.ai/solutions/public-sector",
+    "pass": 1
+   },
+   {
+    "quote": "\"The AI@EC Platform is leading by example, demonstrating that it is possible to deploy reliable and scalable AI solutions in a transparent and ethical way, in full compliance with the Commission's rules on AI, data protection and security.\"",
+    "url": "https://www.deepset.ai/solutions/public-sector",
+    "pass": 1
+   },
+   {
+    "quote": "Dependence on non-European providers",
+    "url": "https://www.deepset.ai/solutions/public-sector",
+    "pass": 1
+   },
+   {
+    "quote": "Moving from proof of concept to real-world public services requires more than technology. It requires the right foundation.",
+    "url": "https://www.deepset.ai/solutions/public-sector",
+    "pass": 1
+   },
+   {
+    "quote": "Protect Sensitive Data",
+    "url": "https://www.deepset.ai/solutions/public-sector",
+    "pass": 1
+   },
+   {
+    "quote": "Keep citizen data secure with full control over infrastructure and processing.",
+    "url": "https://www.deepset.ai/solutions/public-sector",
+    "pass": 1
+   },
+   {
+    "quote": "Avoid dependency on external providers and foreign roadmaps.",
+    "url": "https://www.deepset.ai/solutions/public-sector",
+    "pass": 1
+   },
+   {
+    "quote": "Cloud, sovereign cloud, on-prem, or air-gapped.",
+    "url": "https://www.deepset.ai/solutions/public-sector",
+    "pass": 1
+   },
+   {
+    "quote": "Design workflows that reflect public processes.",
+    "url": "https://www.deepset.ai/solutions/public-sector",
+    "pass": 1
+   },
+   {
+    "quote": "\"With the AI@EC Platform, we can manage Generative AI projects in a more structured and coherent way, monitor key performance indicators, identify issues early, and reuse components across a wide range of use cases.\"",
+    "url": "https://www.deepset.ai/solutions/public-sector",
+    "pass": 1
+   },
+   {
+    "quote": "— Emmanouil Maragkoudakis, Team Leader, Data & AI Professional Services (DIGIT.B.1), European Commission",
+    "url": "https://www.deepset.ai/solutions/public-sector",
+    "pass": 1
+   },
+   {
+    "quote": "\"Thanks to the collaboration with deepset, we were able to develop a finished product in just six months that meets our agency's stringent requirements for information security and accuracy. We have learned a lot about developing products with artificial intelligence and have positioned ourselves for the future.\"",
+    "url": "https://www.deepset.ai/solutions/public-sector",
+    "pass": 1
+   },
+   {
+    "quote": "— Josefine Theden-Schow, Project Manager, German Federal Ministry",
+    "url": "https://www.deepset.ai/solutions/public-sector",
+    "pass": 1
+   },
+   {
+    "quote": "By leveraging deepset's expertise in agentic RAG systems, the risk of producing inaccurate or misleading information is significantly reduced.",
+    "url": "https://www.deepset.ai/solutions/defense",
+    "pass": 1
+   },
+   {
+    "quote": "Dependence on external cloud providers creates risk.",
+    "url": "https://www.deepset.ai/solutions/defense",
+    "pass": 1
+   },
+   {
+    "quote": "Operate fully on-prem and in air-gapped environments",
+    "url": "https://www.deepset.ai/solutions/defense",
+    "pass": 1
+   },
+   {
+    "quote": "Design multi-agent workflows that reflect operational processes and doctrine.",
+    "url": "https://www.deepset.ai/solutions/defense",
+    "pass": 1
+   },
+   {
+    "quote": "Run on-prem, on sovereign cloud, or in the field.",
+    "url": "https://www.deepset.ai/solutions/defense",
+    "pass": 1
+   },
+   {
+    "quote": "The Haystack platform provides the orchestration and building blocks to create secure, mission-ready AI systems fully on your infrastructure.",
+    "url": "https://www.deepset.ai/solutions/defense",
+    "pass": 1
+   },
+   {
+    "quote": "100% On-Prem / Air-Gapped",
+    "url": "https://www.deepset.ai/solutions/defense",
+    "pass": 1
+   },
+   {
+    "quote": "The Commission partnered with deepset to build the self-hosted AI@EC Platform on the Haystack Enterprise Platform, moving from experiments to governed AI.",
+    "url": "https://www.deepset.ai/case-studies",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by enterprises and governments",
+    "url": "https://www.deepset.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Bosch deployed an AI assistant for SAP transformation to 600+ consultants across 120+ plants. When requirements changed, Bosch swapped LLMs, vector databases, and cloud infrastructure without breaking the production system.",
+    "url": "https://www.deepset.ai/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "How Bosch built DRIVE Companion with Haystack, an AI assistant now used by 600+ people across Bosch’s SAP migration teams, and what they learned doing it.",
+    "url": "https://www.deepset.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "deepset | AI@EC: Building Europe's Sovereign AI Platform Case Study",
+    "url": "https://www.deepset.ai/case-studies/european-commission-deepset",
+    "pass": 1
+   },
+   {
+    "quote": "deepset | German Federal Ministry: Delivering Secure and Accurate AI Case Study",
+    "url": "https://www.deepset.ai/case-studies/german-federal-ministry-research-technology-space-bmftr",
+    "pass": 1
+   },
+   {
+    "quote": "Case study: Embedding 7 billion documents locally",
+    "url": "https://www.deepset.ai/blog/ai-deployment-options-quest1",
+    "pass": 1
+   },
+   {
+    "quote": "deepset | Airbus Defence and Space (KITCH) Case Study",
+    "url": "https://www.deepset.ai/case-studies/airbus-defence-and-space-kitch",
+    "pass": 1
+   },
+   {
+    "quote": "deepset | Lufthansa Industry Solutions (LHIND) Case Study",
+    "url": "https://www.deepset.ai/case-studies/lufthansa-industry-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Bosch deployed an AI assistant giving 600+ consultants across 120+ plants instant access to transformation knowledge built on Haystack's modular orchestration layer with full sovereignty over sensitive operational data. When requirements changed, Bosch swapped LLMs, vector databases, and cloud infrastructure without breaking the production system.",
+    "url": "https://www.deepset.ai/haystack-platform",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Lufthansa Industry Solutions built SmartAssistantAI on Haystack: a secure, source-cited knowledge assistant serving employees across the Lufthansa Group. Operating under strict IT governance standards, the team unified retrieval across SharePoint, internal wikis, and other sources, with role-based access enforced end to end.",
+    "url": "https://www.deepset.ai/solutions/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "\"deepset enables me to work with extremely talented and like-minded people on the tech I’m passionate about. It is just outstanding to find such a well-organized and yet creativity-encouraging environment. Seeing everyone is dedicated to the bone to pushing this thrilling technology to its limits puts the cherry on top. Needless to say: I'm proud to be part of deepset!\"",
+    "url": "https://www.deepset.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "We stay open-minded and adaptable, knowing that uncertainty is a part of growth. Even when it's uncomfortable, we lean into ambiguity with curiosity and confidence, turning challenges into opportunities.",
+    "url": "https://www.deepset.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "\"deepset enables me to work with extremely talented and like-minded people on the tech I’m passionate about. It is just outstanding to find such a well-organized and yet creativity-encouraging environment. Seeing everyone is dedicated to the bone to pushing this thrilling technology to its limits puts the cherry on top. Needless to say: I'm proud to be part of deepset!\"",
+    "url": "https://www.deepset.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We stay open-minded and adaptable, knowing that uncertainty is a part of growth. Even when it's uncomfortable, we lean into ambiguity with curiosity and confidence, turning challenges into opportunities.",
+    "url": "https://www.deepset.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Beyond that, the roadmap extends the platform's building experience for both technical and business users, with new features designed to lower the barrier further. A broad set of new data sources will also be connected to GPT@EC, expanding what staff can access through the assistant and making it more useful across departments.",
+    "url": "https://www.deepset.ai/case-studies/european-commission-deepset",
+    "pass": 1
+   },
+   {
+    "quote": "deepset GmbH Revenue 2024: $12.5M Est.",
+    "url": "https://getlatka.com/companies/deepset.ai",
+    "pass": 3
+   },
+   {
+    "quote": "deepset GmbH has not published its revenue. GetLatka estimates it at about $12.5M a year (June 2024).",
+    "url": "https://getlatka.com/companies/deepset.ai",
+    "pass": 3
+   },
+   {
+    "quote": "deepset GmbH employees",
+    "url": "https://getlatka.com/companies/deepset.ai",
+    "pass": 3
+   },
+   {
+    "quote": "deepset GmbH had 83 employees (June 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/deepset.ai",
+    "pass": 3
+   },
+   {
+    "quote": "What is deepset GmbH's revenue?",
+    "url": "https://getlatka.com/companies/deepset.ai",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates deepset GmbH's revenue at about",
+    "url": "https://getlatka.com/companies/deepset.ai",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does deepset GmbH have?",
+    "url": "https://getlatka.com/companies/deepset.ai",
+    "pass": 3
+   },
+   {
+    "quote": "employees in June 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/deepset.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/deepset.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/deepset.ai",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Systems must integrate across agencies",
+    "url": "https://www.deepset.ai/solutions/public-sector",
+    "pass": 1
+   },
+   {
+    "quote": "The solution demonstrates how government agencies can effectively implement AI to improve operations",
+    "url": "https://www.deepset.ai/case-studies/german-federal-ministry-research-technology-space-bmftr",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "deepset - Wikipedia — deepset is an enterprise software vendor that provides developers with the tools to build production-ready Artificial Intelligence (AI) and natural language processing (NLP) systems, using architectures such as agents, retrieval augmented generation (RAG) and multimodal AI.",
+    "url": "https://en.wikipedia.org/wiki/Deepset",
+    "pass": 3
+   },
+   {
+    "quote": "deepset - The Sovereign AI Platform for Agents — Mozilla's new Thunderbolt AI client and deepset's Haystack connect two critical layers of the AI stack – client experience and infrastructure orchestration – into a unified, sovereign architecture.",
+    "url": "https://www.deepset.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "deepsetの資金調達・投資家情報 | 海外スタートアップ | FIRST CVC — 同社はオープンソース基盤を商用環境で安全かつ大規模に運用するための「Haystack Enterprise Platform（旧称deepset Cloud）」や技術支援プラン「Haystack Enterprise Starter」を展開しています。",
+    "url": "https://www.firstcvc.jp/global/deepset.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Deepsetが切り拓く自然言語処理と企業向けAIの未来 | findAI — Mar 12, 2026 · 会話型UIや検索機能の強化により、競争優位性を獲得。 金融ではコンプライアンス強化、ヘルスケアでは正確な情報抽出が可能になり、業界全体の生産性が向上します。 deepsetのツールは、AIを「使える技術」から「ビジネスを変える力」へ昇華させる鍵です。",
+    "url": "https://ai.appmatch.jp/query-2360/",
+    "pass": 3
+   },
+   {
+    "quote": "Deepset レビュー、機能、料金、代替ツール | ToolsDar — 機能、料金、利用シーン、代替ツールを比較しながら、導入候補を整理したいユーザーに適しています。 Deepset は AI Data に関連する作業で検討できます。 Deepset is an AI-powered platform that helps companies unlock the full potential of their data.",
+    "url": "https://toolsdar.io/ja/tools/deepset",
+    "pass": 3
+   },
+   {
+    "quote": "deepset, makers of Haystack | LinkedIn — deepset is the creator of the open-source Haystack AI orchestration framework and the Haystack Enterprise Platform. We help organizations build, run, and govern custom AI agents and...",
+    "url": "https://jp.linkedin.com/company/deepset-ai",
+    "pass": 3
+   },
+   {
+    "quote": "deepset (deepset) - Hugging Face — Apr 6, 2023 · deepset is the company behind Haystack, a leading open-source AI orchestration framework for building production-ready AI applications in Python. Haystack enables developers and engineers to design context-engineered systems, from scalable agent workflows and RAG pipelines to multimodal applications and semantic search.",
+    "url": "https://huggingface.co/deepset",
+    "pass": 3
+   },
+   {
+    "quote": "deepset, makers of Haystack - LinkedIn — deepset is the creator of the open-source Haystack AI orchestration framework and the Haystack Enterprise Platform. We help organizations build, run, and govern custom AI agents and...",
+    "url": "https://www.linkedin.com/company/deepset-ai",
+    "pass": 3
+   },
+   {
+    "quote": "deepset B2B Case Studies & Customer Successes — See how deepset solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/deepset",
+    "pass": 3
+   },
+   {
+    "quote": "deepset | YPulse Case Study — \"Customer expectations keep rising, and we need to keep pace. With deepset, we can prototype and ship new AI capabilities in weeks, not quarters. We started with RAG and Text2SQL, now run agents in production, and are ready to support whatever use cases come next.\" Dan Coates, President, YPulse",
+    "url": "https://www.deepset.ai/case-studies/ypulse",
+    "pass": 3
+   },
+   {
+    "quote": "11 deepset Case Studies, Success Stories, & Customer Stories — Discover how other companies use deepset, get inspired, and find ways to improve your business.",
+    "url": "https://www.featuredcustomers.com/vendor/deepset/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Deepset Powers Production-Ready Generative AI on AWS with ... — Deepset uses AWS to support fast, production-ready deployments of generative AI. Its open-source Haystack framework and Deepset AI platform run fully on AWS, using services like Amazon Bedrock and Amazon SageMaker to power secure, scalable AI infrastructure.",
+    "url": "https://aws.amazon.com/solutions/case-studies/deepset-generativeai/",
+    "pass": 3
+   },
+   {
+    "quote": "deepset 2026 Company Profile: Valuation, Funding & Investors ...deepset – Funding, Acquisitions & Key Rivals – 2026 – Berlindeepset - 2026 Company Profile, Team, Funding, Competitors ...deepset GmbH Revenue 2024: $12.5M Est. - getlatka.comdeepset Information - RocketReachdeepset Stock Price, Funding, Valuation, Revenue & Financial ...deepset - Crunchbase Company Profile & Funding — Information on ",
+    "url": "https://pitchbook.com/profiles/company/327272-41",
+    "pass": 3
+   },
+   {
+    "quote": "deepset – Funding, Acquisitions & Key Rivals – 2026 – Berlin — Discover deepset's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/deepset",
+    "pass": 3
+   },
+   {
+    "quote": "deepset - 2026 Company Profile, Team, Funding, Competitors ...deepset GmbH Revenue 2024: $12.5M Est. - getlatka.comdeepset Information - RocketReachdeepset Stock Price, Funding, Valuation, Revenue & Financial ...deepset - Crunchbase Company Profile & Funding — Jun 30, 2026 · It operates as a Developer of a platform for building custom artificial intelligence solutions. deepset has raised $45.6M in",
+    "url": "https://tracxn.com/d/companies/deepset/__6uj6XATb-osb1iNWuUlKXVmDNqeaXxqFKyw9JFshw44",
+    "pass": 3
+   },
+   {
+    "quote": "deepset GmbH Revenue 2024: $12.5M Est. - getlatka.com — Oct 30, 2026 · How many employees does deepset GmbH have? deepset GmbH had 83 employees in June 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/deepset.ai",
+    "pass": 3
+   },
+   {
+    "quote": "deepset Information - RocketReachdeepset Stock Price, Funding, Valuation, Revenue & Financial ...deepset - Crunchbase Company Profile & Funding — deepset is a Software Development, Artificial Intelligence, and Data and Analytics company located in Berlin, Berlin with $10.5 million in revenue and 84 employees. Find top employees, contact details and business statistics at RocketReach. See deepset f",
+    "url": "https://rocketreach.co/deepset-profile_b45ee731fc6a9031",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Deepset | Kuala Lumpur - FacebookDEEPSET - FacebookDeepset - FacebookDeepset Media | Cavite - FacebookDeepest Messages - FacebookFacebookDeep-Set agencja celna | Torun - Facebook Oct 6, 2025 · Capturing the honest emotions portrayed in day to day trials & tribulations of our life, Deepset is the soundscape that taps the back of our senses with a definite resonance on what is actually happening aro",
+    "url": "https://www.facebook.com/Deepsetan/",
+    "pass": 3
+   },
+   {
+    "quote": "DEEPSET - Facebook DEEPSET. DJ Details Page · DJ Not yet rated (0 Reviews)",
+    "url": "https://www.facebook.com/Deepset.Music/",
+    "pass": 3
+   },
+   {
+    "quote": "Deepset - FacebookDeepset Media | Cavite - FacebookDeepest Messages - FacebookFacebookDeep-Set agencja celna | Torun - Facebook Mar 28, 2014 · Got the call today. Deepset is now the official band of Model Railroader magazine. We couldn't be more excited. To reward our loyal fans, we will celebrate this major accomplishment by getting hammered and playing Zeppelin songs at Packy's West on March 28t",
+    "url": "https://www.facebook.com/DeepsetRocks/",
+    "pass": 3
+   },
+   {
+    "quote": "Deepset Media | Cavite - FacebookDeepest Messages - FacebookFacebookDeep-Set agencja celna | Torun - Facebook Jul 25, 2026 · Deepset Media is back !!! 📸 This time, we’re choosing builds that truly stand out — clean vision, proper execution, real presence. Drop your project car in the comment section. Nov 17, 2026 · Deepest Messages. 3,814,319 followers · 184,229 talking about this. Official Facebo",
+    "url": "https://www.facebook.com/deepsetmedia/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "deepset, makers of Haystack (@deepset_ai) / X This week the @EU_Commission welcomed @rusic_milos, CEO & co-founder of @deepset_ai, the creators of @Haystack_AI, to discuss the development of the AI@EC Platform",
+    "url": "https://x.com/deepset_ai",
+    "pass": 3
+   },
+   {
+    "quote": "@deepset | X The latest posts from @deepset",
+    "url": "https://x.com/deepset",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.deepset.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.deepset.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.deepset.ai/solutions/enterprise",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.deepset.ai/solutions/public-sector",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.deepset.ai/solutions/defense",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.deepset.ai/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.deepset.ai/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.deepset.ai/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.deepset.ai/case-studies/european-commission-deepset",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.deepset.ai/case-studies/german-federal-ministry-research-technology-space-bmftr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.deepset.ai/blog/ai-deployment-options-quest1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.deepset.ai/request-demo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.deepset.ai/case-studies/airbus-defence-and-space-kitch",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.deepset.ai/case-studies/lufthansa-industry-solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.deepset.ai/haystack-platform",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/6752ed90ddf74c98d49aa0a4/6a203d86553ab9f92ed19882_logos_meta-icon.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Deepset",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.firstcvc.jp/global/deepset.ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ai.appmatch.jp/query-2360/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://deepsystems.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thedeepstar.org/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tosetz.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Deepset",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/deepset-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://huggingface.co/deepset",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/deepset",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/deepset/case-studies",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/327272-41",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/deepset",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/deepset/__6uj6XATb-osb1iNWuUlKXVmDNqeaXxqFKyw9JFshw44",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://getlatka.com/companies/deepset.ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/Deepsetan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Deepset.Music/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DeepsetRocks/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/deepsetmedia/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/deepset_ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/deepset",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Deepset 日本 導入",
+   "results": [
+    "https://en.wikipedia.org/wiki/Deepset",
+    "https://www.deepset.ai/",
+    "https://www.firstcvc.jp/global/deepset.ai",
+    "https://ai.appmatch.jp/query-2360/",
+    "https://toolsdar.io/ja/tools/deepset",
+    "https://prtimes.jp/main/html/rd/p/000000437.000025237.html",
+    "https://labmemo.com/deepseek-v4-complete-guide-2026/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Deepset 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://deepsystems.com/",
+    "https://www.thedeepstar.org/",
+    "https://www.tosetz.com/",
+    "https://www.jetro.go.jp/invest/setting_up/section1/page1.html",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki",
+    "https://www.netapp.com/ja/company/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Deepset Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Deepset",
+    "https://www.deepset.ai/",
+    "https://jp.linkedin.com/company/deepset-ai",
+    "https://huggingface.co/deepset",
+    "https://www.linkedin.com/company/deepset-ai",
+    "https://pitchbook.com/profiles/company/327272-41",
+    "https://www.deepset.ai/about"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Deepset manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/deepset",
+    "https://www.deepset.ai/case-studies/ypulse",
+    "https://www.featuredcustomers.com/vendor/deepset/case-studies",
+    "https://www.deepset.ai/case-studies?c44b3d2d_page=2",
+    "https://aws.amazon.com/solutions/case-studies/deepset-generativeai/",
+    "https://www.featuredcustomers.com/vendor/deepset",
+    "https://www.casestudies.com/company/deepset/case-study/airbus-returns-answers-in-under-1-second-with-deepset"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Deepset white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.databricks.com/blog/introducing-new-databricks-partner-program-and-well-architected-framework-isvs-and-data",
+    "https://upcloud.com/partner-program/",
+    "https://www.elastic.co/partners/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Deepset founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/327272-41",
+    "https://compworth.com/company/deepset",
+    "https://tracxn.com/d/companies/deepset/__6uj6XATb-osb1iNWuUlKXVmDNqeaXxqFKyw9JFshw44",
+    "https://getlatka.com/companies/deepset.ai",
+    "https://rocketreach.co/deepset-profile_b45ee731fc6a9031",
+    "https://www.cbinsights.com/company/deepset/financials",
+    "https://www.crunchbase.com/organization/deepset"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Deepset",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/hirokimiyano",
+    "https://note.com/eager_aster6587/n/n0c28d0c7d054?hl=en",
+    "https://note.com/fushigi_tansa/n/n7bb07d27facf?hl=en",
+    "https://note.com/koi_hoshiyomi/n/n513228a9cabc?hl=en",
+    "https://note.com/koi_hoshiyomi/n/n3bdedb0f6f53?hl=en",
+    "https://note.com/agentai/n/n189ffcdfc43b?hl=en"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Deepset",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Deepset",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Deepset",
+   "results": [
+    "https://www.facebook.com/Deepsetan/",
+    "https://www.facebook.com/Deepset.Music/",
+    "https://www.facebook.com/DeepsetRocks/",
+    "https://www.facebook.com/deepsetmedia/",
+    "https://www.facebook.com/thedeepestmessages/",
+    "https://www.facebook.com/DeepSet/",
+    "https://www.facebook.com/agencjadeepset/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Deepset note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/sadaaki",
+    "https://note.jp/n/ncc37a1d4aa0b",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Deepset X 投稿",
+   "results": [
+    "https://x.com/deepset_ai",
+    "https://www.deepset.ai/",
+    "https://x.com/deepset",
+    "https://github.com/deepset-ai",
+    "https://www.deepset.ai/about",
+    "https://haystack.deepset.ai/",
+    "https://note.com/tsuchi278/n/nc8d73e342450"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式15頁／PDF・画像1件／外部26頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式15頁／PDF・画像1件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式15頁／PDF・画像1件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式15頁／PDF・画像1件／外部26頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式15頁／PDF・画像1件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式15頁／PDF・画像1件／外部26頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式15頁／PDF・画像1件／外部26頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式15頁／PDF・画像1件／外部26頁・検索12回）"
+ }
+}

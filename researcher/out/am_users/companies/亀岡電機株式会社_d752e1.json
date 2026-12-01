@@ -1,0 +1,393 @@
+{
+ "name": "亀岡電機株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T05:08:02.880698+00:00",
+ "official_url": "http://www.kameokadenki.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "▼本社 〒566-0046 大阪府摂津市別府3丁目8番3号 TEL. 06-6340-8844 / FAX. 06-6340-8834 ▼第二工場 〒566-0042 大阪府摂津市東別府4丁目7番27号",
+    "url": "https://www.kameokadenki.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役社長",
+    "value": "亀岡 美仁",
+    "url": "https://www.kameokadenki.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "14名（パートスタッフを含む）",
+    "url": "https://www.kameokadenki.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "取引先 (五十音順)",
+    "value": "大阪シーリング印刷株式会社 岡本無線電機株式会社 株式会社三輝製作所 サンコール株式会社 シークス株式会社 新生電子グループ 星和電機株式会社 摂津金属工業株式会社 ソマックス株式会社 TOA株式会社 豊田通商株式会社 株式会社パトライト パナソニックグループ 宝永電機株式会社 日本インスツルメンツ株式会社 山里産業株式会社",
+    "url": "https://www.kameokadenki.co.jp/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "板金加工、機械加工、難削材、製缶、樹脂加工、セラミック /アルミナ加工など加工品も、お任せ頂ければ幅広いネットワークを用いてご要望にお応えします",
+    "url": "https://www.kameokadenki.co.jp/about.html?id=main02",
+    "pass": 1
+   },
+   {
+    "quote": "板金加工、機械加工、難削材、製缶、樹脂加工、セラミック /アルミナ加工など加工品も、お任せ頂ければ幅広いネットワークを用いてご要望にお応えします",
+    "url": "https://www.kameokadenki.co.jp/about.html",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "多分野、多品種、少量～量産までと取り扱いが幅広く、購入品は多種多様となっております",
+    "url": "https://www.kameokadenki.co.jp/about.html?id=main02",
+    "pass": 1
+   },
+   {
+    "quote": "少量多品種に対応できる生産体制を確立し、特に社内では5S･コンプライアンスに力を入れております",
+    "url": "https://www.kameokadenki.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "多分野、多品種、少量～量産までと取り扱いが幅広く、購入品は多種多様となっております",
+    "url": "https://www.kameokadenki.co.jp/about.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "長年に渡り航空機関係の仕事に携っております",
+    "url": "https://www.kameokadenki.co.jp/about.html?id=main02",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙規格(AS9100)を基に品質管理、品質保証を定め、顧客満足の提供、改善活動の継続を実施することにより、社会的信用の維持と共に競争力の向上を図ります",
+    "url": "https://www.kameokadenki.co.jp/about.html?id=main02",
+    "pass": 1
+   },
+   {
+    "quote": "唯々モノづくりを行うのではなく、品質、作業効率を向上すべく、生産治具の製作にも力を入れております",
+    "url": "https://www.kameokadenki.co.jp/about.html?id=main02",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット(実績：三菱、YAMAHA、DENSO、YASKAWA、EPSON、IAI ※六軸可)",
+    "url": "https://www.kameokadenki.co.jp/about.html?id=main02",
+    "pass": 1
+   },
+   {
+    "quote": "長年に渡り航空機関係の仕事に携っております",
+    "url": "https://www.kameokadenki.co.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙規格(AS9100)を基に品質管理、品質保証を定め、顧客満足の提供、改善活動の継続を実施することにより、社会的信用の維持と共に競争力の向上を図ります",
+    "url": "https://www.kameokadenki.co.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "唯々モノづくりを行うのではなく、品質、作業効率を向上すべく、生産治具の製作にも力を入れております",
+    "url": "https://www.kameokadenki.co.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット(実績：三菱、YAMAHA、DENSO、YASKAWA、EPSON、IAI ※六軸可)",
+    "url": "https://www.kameokadenki.co.jp/about.html",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "ロボット(実績：三菱、YAMAHA、DENSO、YASKAWA、EPSON、IAI ※六軸可)",
+    "url": "https://www.kameokadenki.co.jp/about.html?id=main02",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット(実績：三菱、YAMAHA、DENSO、YASKAWA、EPSON、IAI ※六軸可)",
+    "url": "https://www.kameokadenki.co.jp/about.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "産業機器のOEMメーカー 亀岡電機株式会社 | 電子機器、周辺機器の開発... — 亀岡電機株式会社では、電子機器等の設計・製作・システム開発・OEM生産、検査設備の設計・製造・開発、電子部品の卸売など、様々な角度からあなたのモノづくりを幅広くサポートいたします。",
+    "url": "https://www.kameokadenki.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内｜亀岡電機株式会社｜電子機器、周辺パーツの開発・製造、EM...試作・小ロットでの対応株式会社イーエル・オカモト｜京都 電子機器のOEM・EMSOEM事業 │ 小ロット～大ロットOEM・オリジナルグッズ（販売用）・記念...亀岡電機のカタログ一覧 | イプロスものづくり — 亀岡電機株式会社では、電子機器等の設計・製作・システム開発・OEM生産、検査設備の設計・製造・開発、電子部品の卸売など、様々な角度からあなたのモノづくりを幅広くサポートいたします。 ですが、実装には高度な技術がいり、実装価格が高くなります。 安定した品質（高信頼度）にて生産した製品をローコストでご提供できる当社に、 まずは、お気軽にご連絡ください。 相談・見積は無料にて対応致します。 STRENGTH 弊社の強み PCBA（プリント基板Assy）に関わる部分だけでなく、板金・成形・ハーネス加工まで製品完成に必要",
+    "url": "https://www.kameokadenki.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "亀岡電機のカタログ一覧 | イプロスものづくり — 加工品、電子電機部品の自社調達も行っており、完成品でのお引き受けも可能です。 当社サービスの特色は、製品の構想段階から試作、生産、品質管理、アフターサービスに至るまで一体的にサポートできる経験と技術にあります。",
+    "url": "https://mono.ipros.com/company/detail/2086704/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内｜亀岡電機株式会社｜電子機器、周辺パーツの開発・製造、EM...産業機器のOEMメーカー 亀岡電機株式会社 | 電子機器、周辺機器の開発...亀岡電機株式会社 - 会社概要亀岡電子株式会社 | 安心安全な 社会作りに貢献する亀岡電子について 会社案内 | 亀岡電子株式会社 | 安心安全な 社会作...概要/沿革 - miyaki-elec.co.jp亀岡電機株式会社 - 精密機器製造業界の会社の企業情報 | Baseconnect — 亀岡電機株式会社では、電子機器等の設計・製作・システム開発・OEM生産、検査設備の設計・製造・開発、電子部品の卸売など、様々な角度からあなたのモノづくりを幅広くサポートいたします。 亀岡電機株式会社では、電子機器等の設計・製作・システム開発・OEM生産、検査設備の設計・製造・開発、電子部品の卸売など、様々な角度からあなたのモノづくりを幅広くサポートい",
+    "url": "https://www.kameokadenki.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "亀岡電機株式会社 - 会社概要 — 亀岡電機株式会社の事業概要 検査装置・データロガーの受託開発、電子機器のOEM供給などを承っております。 弊社の一番の強みは技術の幅の広さと柔軟な対応力です。 多彩なスタッフと人脈であなたのモノづくりをサポートいたします。",
+    "url": "https://www.atengineer.com/pr/kameokadenki/company",
+    "pass": 3
+   },
+   {
+    "quote": "亀岡電機株式会社 - 精密機器製造業界の会社の企業情報 | Baseconnect — 亀岡電機株式会社の企業情報ページ。精密機器製造業界の会社・従業員数6名。事業内容・役員・連絡先をBaseconnectで確認 ...",
+    "url": "https://baseconnect.in/companies/83cc6c3f-8a03-4976-beb6-1a4ae6877022",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜亀岡電機株式会社｜電子機器、周辺パーツの開発・製造... — メールでのお問い合わせ 下記の各記入欄に必要事項とお問い合わせ内容を入力の上、送信をお願いいたします。 なお、お客さまの個人情報は他の目的では使用いたしません。 送信にあたっては、事前に個人情報保護方針をご覧ください。",
+    "url": "https://www.kameokadenki.co.jp/contact.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "亀岡電機 - Facebook 亀岡電機 - Facebook ... 亀岡電機",
+    "url": "https://www.facebook.com/亀岡電機-111756387200726/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "hiroshi K. - Kameoka electronics - CEO | LinkedIn加藤貞顕 - Wikipedia産業機器のOEMメーカー 亀岡電機株式会社 | 電子機器、周辺機器の開発...企業情報 会社案内 | 亀岡電子株式会社 | 安心安全な 社会作りに貢献... Kameoka electronics - CEO · 職歴: 亀岡電子株式会社 · 場所: 京都 · LinkedInのつながり143人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでhiroshi K.さんのプロフィールを閲覧しましょう。 加藤貞顕 加藤 貞顕 （かとう さだあき、 1973年 6月11日 [1] - ）は、日本の 編集者 、 実業家。 note株式会社 代表取締役CEO。 （2020年4月7日 株式会社ピースオブケイクより社名変更） 亀岡電機株式会社",
+    "url": "https://jp.linkedin.com/in/hiroshi-k-a200a1188",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kameokadenki.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kameokadenki.co.jp/about.html?id=main02",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kameokadenki.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kameokadenki.co.jp/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kameokadenki.co.jp/recruit.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.keio-inc.co.jp/business/oem/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/kameokadenki/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kameokadenshi.co.jp/home/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kameokadenshi.co.jp/home/contact/contact_general/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/亀岡電機-111756387200726/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/hiroshi-k-a200a1188",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "亀岡電機 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.kameokadenki.co.jp/",
+    "https://www.kameokadenki.co.jp/company.html",
+    "https://www.keio-inc.co.jp/business/oem/",
+    "https://denken-ec.com/trial/",
+    "https://mono.ipros.com/company/detail/2086704/catalog/",
+    "https://kameokadenshi.co.jp/home/about/service/",
+    "https://www.el-okamoto.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "亀岡電機 会社概要 事業内容",
+   "results": [
+    "https://www.kameokadenki.co.jp/company.html",
+    "https://www.kameokadenki.co.jp/",
+    "https://www.atengineer.com/pr/kameokadenki/company",
+    "https://baseconnect.in/companies/83cc6c3f-8a03-4976-beb6-1a4ae6877022",
+    "https://kameokadenshi.co.jp/home/",
+    "https://kameokadenshi.co.jp/home/about/company/",
+    "https://www.miyaki-elec.co.jp/hp/ja-jp/company_info.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "亀岡電機 お問い合わせ メール",
+   "results": [
+    "https://www.kameokadenki.co.jp/contact.html",
+    "https://kameokadenshi.co.jp/home/contact/",
+    "https://kameokadenshi.co.jp/home/contact/contact_general/",
+    "https://kameden5050.com/?page_id=40",
+    "https://www.kameokadenki.co.jp/",
+    "https://www.kameyama-grp.co.jp/inquiry.html",
+    "https://maehira-denki.com/pages/3/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 亀岡電機",
+   "results": [
+    "https://note.com/kameokatabunka",
+    "https://note.com/",
+    "https://note.com/kameokatabunka/n/n5dcc8616de1c",
+    "https://note.com/kameokatabunka/n/nee7a6d05a263",
+    "https://note.com/kameokatabunka/n/n46aafcbc4c72",
+    "https://note.com/fond_quince498/n/nb508a2c86cad",
+    "https://note.com/daikidomon/n/n238268ba8967"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 亀岡電機",
+   "results": [
+    "https://x.com/yamada_kinki/status/2012313924893319289",
+    "https://x.com/kameokadenshi/status/2112071201271300283",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/tsubu0118/status/2069001026590695678",
+    "https://x.com/kameoka0811",
+    "https://x.com/TSUTAYA09055678",
+    "https://x.com/asobibakameoka"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 亀岡電機",
+   "results": [
+    "https://jp.linkedin.com/in/hiroshi-k-a200a1188",
+    "https://jp.linkedin.com/company/ニチコン亀岡（株）",
+    "https://ch.linkedin.com/in/melissa-mulholland",
+    "https://www.linkedin.com/pub/dir/彰一/+",
+    "https://in.linkedin.com/company/linkedin",
+    "https://uk.linkedin.com/in/becki-payne-carter-76237229",
+    "https://www.linkedin.com/jobs/view/【京都・亀岡】工場設備管理リーダー（電気主任技術者歓迎！）【pdc-モノづくり革新部】-at-panasonic-3909582766"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 亀岡電機",
+   "results": [
+    "https://www.facebook.com/亀岡電機-111756387200726/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/airconkun/",
+    "https://www.facebook.com/otkme/",
+    "https://www.facebook.com/people/星和電機工事株式会社/100083504952411/",
+    "https://www.facebook.com/p/星和電機工事株式会社-100083504952411/",
+    "https://www.facebook.com/yutaka.kameoka.1/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "亀岡電機 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.kameokadenki.co.jp/company.html",
+    "https://jp.linkedin.com/in/hiroshi-k-a200a1188",
+    "https://www.kameokadenki.co.jp/",
+    "https://kameokadenshi.co.jp/home/2025/05/09/社長インタビュー/",
+    "https://www.athleteshiki.com/post/元ホスト経営者が語る「スタンスとは」人生のバットを振り続ける理由",
+    "https://kameokadenshi.co.jp/home/about/profile/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "亀岡電機 X 投稿",
+   "results": [
+    "https://www.kameokadenki.co.jp/",
+    "https://www.kameokadenki.co.jp/company.html",
+    "https://x.com/kameoka908/status/2121565865233858666",
+    "https://x.com/kameoka908/status/2085733155433336995",
+    "https://x.com/shimogamoism/status/2126539687179501784",
+    "https://x.com/kameoka908/status/2062851943593329010",
+    "https://search.yahoo.co.jp/realtime/search/亀岡/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部6頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部6頁・検索9回）",
+  "取扱製品": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部6頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部6頁・検索9回）"
+ }
+}

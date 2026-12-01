@@ -1,0 +1,461 @@
+{
+ "name": "有限会社オオキ電子工業",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T04:44:25.749857+00:00",
+ "official_url": "https://www.ookidenshi.co",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "事業者名",
+    "value": "有限会社 オオキ 電子工業",
+    "url": "https://www.ookidenshi.co/_files/ugd/8db6c2_dd40e2d519194437945e5032a8ed0be3.pdf",
+    "pass": 2
+   },
+   {
+    "label": "事業者名",
+    "value": "有限会社 オオキ電子工業",
+    "url": "https://www.ookidenshi.co/_files/ugd/8db6c2_9729c11d24f147bbba4f774c65673d0d.pdf",
+    "pass": 2
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "はんだがないと、世の中の電化製品は動かないということ",
+    "url": "https://www.ookidenshi.co/blank-4",
+    "pass": 1
+   },
+   {
+    "quote": "３． 重要製品・業務 ............................................................................................................................... 基-4",
+    "url": "https://www.ookidenshi.co/_files/ugd/8db6c2_dd40e2d519194437945e5032a8ed0be3.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "(1) 重要製品・業務 .............................................................................................................................. 基-4",
+    "url": "https://www.ookidenshi.co/_files/ugd/8db6c2_dd40e2d519194437945e5032a8ed0be3.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "３．重要製品・業務",
+    "url": "https://www.ookidenshi.co/_files/ugd/8db6c2_dd40e2d519194437945e5032a8ed0be3.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "(1) 重要製品・業務",
+    "url": "https://www.ookidenshi.co/_files/ugd/8db6c2_dd40e2d519194437945e5032a8ed0be3.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "災害発生時においても、優先的に継続もしくは復旧させる製品・商品およびサービス",
+    "url": "https://www.ookidenshi.co/_files/ugd/8db6c2_dd40e2d519194437945e5032a8ed0be3.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "や関連する業務（以下、重要製品・業務とする）を以下の観点から選定した",
+    "url": "https://www.ookidenshi.co/_files/ugd/8db6c2_dd40e2d519194437945e5032a8ed0be3.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "• 自社の財務への影響（自社の主力製品・商品またはサービス）",
+    "url": "https://www.ookidenshi.co/_files/ugd/8db6c2_dd40e2d519194437945e5032a8ed0be3.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ＢＣＰを発動した際は、重要製品・業務を優先的に継続もしくは復旧させるために、",
+    "url": "https://www.ookidenshi.co/_files/ugd/8db6c2_dd40e2d519194437945e5032a8ed0be3.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "他の業務に従事している従業員や必要な資器材・資金等を、適宜重要製品・業務へ振り",
+    "url": "https://www.ookidenshi.co/_files/ugd/8db6c2_dd40e2d519194437945e5032a8ed0be3.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "３． 重要製品・業務 ............................................................................................................................ 基-4",
+    "url": "https://www.ookidenshi.co/_files/ugd/8db6c2_9729c11d24f147bbba4f774c65673d0d.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "(1) 重要製品・業務 ........................................................................................................................... 基-4",
+    "url": "https://www.ookidenshi.co/_files/ugd/8db6c2_9729c11d24f147bbba4f774c65673d0d.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "３．重要製品・業務",
+    "url": "https://www.ookidenshi.co/_files/ugd/8db6c2_9729c11d24f147bbba4f774c65673d0d.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "(1) 重要製品・業務",
+    "url": "https://www.ookidenshi.co/_files/ugd/8db6c2_9729c11d24f147bbba4f774c65673d0d.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "災害発生時においても、優先的に継続もしくは復旧させる製品・商品およびサービス",
+    "url": "https://www.ookidenshi.co/_files/ugd/8db6c2_9729c11d24f147bbba4f774c65673d0d.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "や関連する業務（以下、重要製品・業務とする）を以下の観点から選定した",
+    "url": "https://www.ookidenshi.co/_files/ugd/8db6c2_9729c11d24f147bbba4f774c65673d0d.pdf",
+    "pass": 2
+   },
+   {
+    "quote": " 自社の財務への影響（自社の主力製品・商品またはサービス）",
+    "url": "https://www.ookidenshi.co/_files/ugd/8db6c2_9729c11d24f147bbba4f774c65673d0d.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ＢＣＰを発動した際は、重要製品・業務を優先的に継続もしくは復旧させるために、",
+    "url": "https://www.ookidenshi.co/_files/ugd/8db6c2_9729c11d24f147bbba4f774c65673d0d.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "他の業務に従事している従業員や必要な資器材・資金等を、適宜重要製品・業務へ振り",
+    "url": "https://www.ookidenshi.co/_files/ugd/8db6c2_9729c11d24f147bbba4f774c65673d0d.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "また、製品によっては、噴流型スポットはんだ槽、はんだ槽によるはんだ付け作業でのご対応も致します",
+    "url": "https://mono.ipros.com/product/detail/2001162399/",
+    "pass": 3
+   },
+   {
+    "quote": "■社内はんだ付け認定制度を導入しており、過去ご依頼頂いた製品の作業急所点を共有し社員育成のスキルアップに取り組んでおります",
+    "url": "https://mono.ipros.com/product/detail/2001162399/",
+    "pass": 3
+   },
+   {
+    "quote": "基板実装試作製品、基板実装改造製品、部品交換、リワークなど",
+    "url": "https://mono.ipros.com/product/detail/2001162399/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (2)",
+    "url": "https://mono.ipros.com/product/detail/2001162399/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(2)",
+    "url": "https://mono.ipros.com/company/detail/2113356/catalog/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "もう一つは、人工衛星やロケットに使われている基板には、一流の技術者が部品一点一点、",
+    "url": "https://www.ookidenshi.co/blank-4",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、品質に厳しい宇宙開発や、航空機、防衛などの分野では逆に技術者による手はんだ付けが必要不可欠です",
+    "url": "https://mono.ipros.com/product/detail/2001162399/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "プリント基板実装、試作、改造サービス オオキ電子工業 | イプロスものづくり",
+    "url": "https://mono.ipros.com/product/detail/2001162399/",
+    "pass": 3
+   },
+   {
+    "quote": "プリント基板実装、試作、改造サービス",
+    "url": "https://mono.ipros.com/product/detail/2001162399/",
+    "pass": 3
+   },
+   {
+    "quote": "特に試作、部品交換、修正はお任せください！",
+    "url": "https://mono.ipros.com/product/detail/2001162399/",
+    "pass": 3
+   },
+   {
+    "quote": "■手はんだ付けに特化しているため、試作、部品交換、後付け作業に対しては、短納期で対応することが可能です",
+    "url": "https://mono.ipros.com/product/detail/2001162399/",
+    "pass": 3
+   },
+   {
+    "quote": "基板実装試作製品、基板実装改造製品、部品交換、リワークなど",
+    "url": "https://mono.ipros.com/product/detail/2001162399/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "静岡県東部 | (有)オオキ電子工業 | はんだ付け — （有）オオキ電子工業は、電子機器全般の実装を行っております。 少量の試作であったり機械では困難な形状や微細はんだ付けなど多種多彩なご要望に柔軟に対応しております。 選任の技術者による確かな技術で一つ一つ作業を行いますので、お気軽にお問い合わせ下さい。",
+    "url": "https://www.ookidenshi.co/",
+    "pass": 3
+   },
+   {
+    "quote": "プリント基板実装、試作、改造サービス オオキ電子工業 | イプロスも... — 特に試作、部品交換、修正はお任せください！ オオキ電子工業では、手はんだ付けによる電子部品実装を得意としております。 0402チップ部品や表面実装部品、スルーホール部品、コネクタや大きな部品など対応可能です。",
+    "url": "https://mono.ipros.com/product/detail/2001162399/",
+    "pass": 3
+   },
+   {
+    "quote": "オオキ電子工業のカタログ一覧 | イプロスものづくり — オオキ電子工業のカタログ一覧です。無料でダウンロードできます。オオキ電子工業は、社員全員が手はんだ付けの魅力を生かし、 どんな難解なはんだ付けも柔軟にお応えできる会社です。一般的には、手はんだ付けよりも機械でのはんだ付けが、正確で安定していると思われがちです ...",
+    "url": "https://mono.ipros.com/company/detail/2113356/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "オオキ電子工業のカタログ一覧 | イプロス — オオキ電子工業のカタログ一覧です。無料でダウンロードできます。オオキ電子工業は、社員全員が手はんだ付けの魅力を生かし、 どんな難解なはんだ付けも柔軟にお応えできる会社です。一般的には、手はんだ付けよりも機械でのはんだ付けが、正確で安定していると思われがちです ...",
+    "url": "https://www.ipros.com/company/detail/2113356/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "オオキ電子工業の製品・サービス一覧｜イプロス — オオキ電子工業 の製品・サービス一覧です。 社員全員が手はんだ付けの魅力を生かし、 どんな難解なはんだ付けも柔軟にお応えできる会社です。 一般的には、手はんだ付けよりも機械でのはんだ付けが、正確で安定していると思われがちです。しかし、品質に厳しい宇宙開発や、航空機 ...",
+    "url": "https://www.ipros.com/company/detail/2113356/category/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | ookidenshi — MANAGEMENT PHILOSOPHY 経営理念 「オオキ電子工業の技術を通して、 未来産業の創造に貢献することで明るい未来を作ります」 1．「とにかくやってみよう。」「何にでも挑戦してみよう。」の心を 大切にし、お客様から頂いた 仕事から、いつまでも学ぶ姿勢を 持ち続けます。 2．社員全員が自らの ...",
+    "url": "https://www.ookidenshi.co/blank",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | OKI株式会社 オオキ株式会社大木電子工業 ｜ 福島県郡山市 | 電子事業 | 販売事業 | 医療...オオキ電子工業 | 企業情報 | イプロスものづくり会社概要 | 企業情報 | 大崎電気工業株式会社 — 沖電気工業の会社概要をご紹介します。 株式会社 オオキ 〒409-3845 山梨県中央市 流通団地1丁目3番2号 TEL : 055-273-6644㈹ FAX : 055-273-1248 サービス オオキについて 事業内容 環境への取組み 店舗紹介 採用情報 NEWS プライバシーポリシー 株式会社大木電子工業 〒963-0116 福島県郡山市安積荒井本町470番地 TEL.024-945-6185 FAX.024-945-7968 TOP 会社概要 事業概要 本社・工場紹介 取り組み 採用情報 個人情報保護方針 MANAGEMENT PHILOSOPHY 「オオキ",
+    "url": "https://www.oki.com/global/ja/profile/info/",
+    "pass": 3
+   },
+   {
+    "quote": "オオキ電子工業 | 企業情報 | イプロスものづくり — MANAGEMENT PHILOSOPHY 「オオキ電子工業の技術を通して、 未来産業の創造に貢献することで明るい未来を作ります」 1．「とにかくやってみよう。 」「何にでも挑戦してみよう。",
+    "url": "https://mono.ipros.com/company/detail/2113356/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "(有)オオキ電子工業 | Tagata-gun Shizuoka - Facebook株式会社オオキ - Facebook(有)オオキ電子工業 - 個人様向けの自動車ドアロック動作不具合の修理...(有)オオキ電子工業 - 純正車内モニター修理 今回は純正の車内モニタ...(有)オオキ電子工業 - はんだ付けが注目されると まるで自分たちのよ...株式会社オオキ - Facebook(有)オオキ電子工業 - 【2023年 謹賀新年〜新年のご挨拶】 昨年は格別... Jul 9, 2024 · (有)オオキ電子工業, Tagata-gun. 20 likes. 当社では、電子機器、通信機器などの電子基板の部品挿入からはんだ付け、組立、検査までの各工程を行っております。 Sep 11, 2024 · 株式会社オオキ. 112 likes · 3 were here. 従来のパッケージ（包装資材",
+    "url": "https://www.facebook.com/ookidenshi/",
+    "pass": 3
+   },
+   {
+    "quote": "(有)オオキ電子工業 - 個人様向けの自動車ドアロック動作不具合の修理... Oct 7, 2020 · Recent Posts (有)オオキ電子工業 Jul 9, 2024 漆刷毛 本通し5号 弊社で部分洗浄時に使用させて頂いているブラシの紹 介です。 お取り引きさせて頂いている企業さんに紹介 して頂いた製品なのですが、ハイパークリーンとこの 漆刷毛のタッグで敵なし！",
+    "url": "https://www.facebook.com/ookidenshi/posts/個人様向けの自動車ドアロック動作不具合の修理httpswwwookidenshicosingle-poste887aae58b95e8bb8ae38389e38/3071177866326450/",
+    "pass": 3
+   },
+   {
+    "quote": "(有)オオキ電子工業 - 純正車内モニター修理 今回は純正の車内モニタ... Mar 8, 2021 · (有)オオキ電子工業 - 純正車内モニター修理 今回は純正の車内モニター内部のフレキ基板の断線の修理です。 フレキ基板内部の銅パターンを削り出し、細いエナメル線ではんだ付けしま後、エポキシ樹脂とカプトンテープで固定になります。 素敵なカーライフをお楽しみ下さいね^_^ #フレキ ...",
+    "url": "https://www.facebook.com/ookidenshi/photos/純正車内モニター修理今回は純正の車内モニター内部のフレキ基板の断線の修理ですフレキ基板内部の銅パターンを削り出し細いエナメル線ではんだ付けしま後エポキシ樹脂とカ/3464370767007156/",
+    "pass": 3
+   },
+   {
+    "quote": "(有)オオキ電子工業 - はんだ付けが注目されると まるで自分たちのよ... Feb 5, 2019 · (有)オオキ電子工業 Jan 4, 2023 【2023年 謹賀新年〜新年のご挨拶】 昨年は格別のご厚情を賜り、厚く御礼申し上げます。 本年もオオキ電子は、中国発コロナウィルスに負けず 、社員の皆様と明るく元気にはんだ付けしてまいりま",
+    "url": "https://www.facebook.com/ookidenshi/posts/はんだ付けが注目されるとまるで自分たちのように嬉しくなりますとても励みになります杉並様本当におめでとうございます2019年はんだ付け世界大会優勝-杉並様今までコ/1832040346906881/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ookidenshi.co/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ookidenshi.co/about-5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ookidenshi.co/blank",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ookidenshi.co/blank-4",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.ookidenshi.co/_files/ugd/8db6c2_dd40e2d519194437945e5032a8ed0be3.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.ookidenshi.co/_files/ugd/8db6c2_9729c11d24f147bbba4f774c65673d0d.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/product/detail/2001162399/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2113356/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oki.com/global/ja/profile/info/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/ookidenshi/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ookidenshi/posts/個人様向けの自動車ドアロック動作不具合の修理httpswwwookidenshicosingle-poste887aae58b95e8bb8ae38389e38/3071177866326450/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ookidenshi/photos/純正車内モニター修理今回は純正の車内モニター内部のフレキ基板の断線の修理ですフレキ基板内部の銅パターンを削り出し細いエナメル線ではんだ付けしま後エポキシ樹脂とカ/3464370767007156/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ookidenshi/posts/はんだ付けが注目されるとまるで自分たちのように嬉しくなりますとても励みになります杉並様本当におめでとうございます2019年はんだ付け世界大会優勝-杉並様今までコ/1832040346906881/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "オオキ電子工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.ookidenshi.co/",
+    "https://mono.ipros.com/product/detail/2001162399/",
+    "https://mono.ipros.com/company/detail/2113356/catalog/",
+    "https://www.ipros.com/company/detail/2113356/catalog/",
+    "https://www.ipros.com/company/detail/2113356/category/",
+    "https://www.oki.com/jp/press/2025/07/z25015.html",
+    "https://www.oki.com/jp/products/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "オオキ電子工業 会社概要 事業内容",
+   "results": [
+    "https://www.ookidenshi.co/",
+    "https://www.ookidenshi.co/blank",
+    "https://www.oki.com/global/ja/profile/info/",
+    "https://mono.ipros.com/company/detail/2113356/",
+    "https://www.osaki.co.jp/ja/profile/outline.html",
+    "https://oh-ki.co.jp/",
+    "https://www.ookidenshi.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "オオキ電子工業 お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com オオキ電子工業",
+   "results": [
+    "https://note.com/ookiinoue",
+    "https://note.com/ookiinoue/all",
+    "https://note.com/fab_kanano",
+    "https://note.com/",
+    "https://note.com/tkmok_japan",
+    "https://note.com/login",
+    "https://note.com/ookiinoue/n/n032da6db1964"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com オオキ電子工業",
+   "results": [
+    "https://x.com/OKI_electric_JP",
+    "https://x.com/OokiInoue",
+    "https://x.com/OokiInoue/status/2126591814874636455",
+    "https://x.com/qowqowqow",
+    "https://x.com/OokiInoue/status/2112153825725526100",
+    "https://x.com/ookuma_ele",
+    "https://x.com/OokiInoue/with_replies"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com オオキ電子工業",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com オオキ電子工業",
+   "results": [
+    "https://www.facebook.com/ookidenshi/",
+    "https://www.facebook.com/ookidenshi/posts/個人様向けの自動車ドアロック動作不具合の修理httpswwwookidenshicosingle-poste887aae58b95e8bb8ae38389e38/3071177866326450/",
+    "https://www.facebook.com/ookidenshi/photos/純正車内モニター修理今回は純正の車内モニター内部のフレキ基板の断線の修理ですフレキ基板内部の銅パターンを削り出し細いエナメル線ではんだ付けしま後エポキシ樹脂とカ/3464370767007156/",
+    "https://www.facebook.com/ookidenshi/posts/はんだ付けが注目されるとまるで自分たちのように嬉しくなりますとても励みになります杉並様本当におめでとうございます2019年はんだ付け世界大会優勝-杉並様今までコ/1832040346906881/",
+    "https://www.facebook.com/p/株式会社オオキ-100057429549884/",
+    "https://www.facebook.com/profile.php/?id=100057429549884",
+    "https://www.facebook.com/ookidenshi/posts/2023年-謹賀新年新年のご挨拶昨年は格別のご厚情を賜り厚く御礼申し上げます本年もオオキ電子は中国発コロナウィルスに負けず社員の皆様と明るく元気にはんだ付けして/695933815479257/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "オオキ電子工業 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.ookidenshi.co/",
+    "https://www.oki.com/global/ja/profile/info/",
+    "https://mono.ipros.com/company/detail/2113356/",
+    "https://www.ookidenshi.co/blank",
+    "https://www.ookidenshi.com/",
+    "https://www.osaki.co.jp/ja/profile/outline.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "オオキ電子工業 X 投稿",
+   "results": [
+    "https://www.ookidenshi.co/",
+    "https://www.instagram.com/ooki_soldering_service/",
+    "https://www.ookidenshi.co/blank",
+    "https://x.com/OokiInoue/status/2126591814874636455",
+    "https://x.com/OokiInoue/status/2123365895531860462",
+    "https://www.ookidenshi.com/",
+    "https://xfolio.jp/portfolio/qowqowqow/works"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像2件／外部7頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式4頁／PDF・画像2件／外部7頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像2件／外部7頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像2件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像2件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像2件／外部7頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式4頁／PDF・画像2件／外部7頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式4頁／PDF・画像2件／外部7頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像2件／外部7頁・検索9回）"
+ }
+}

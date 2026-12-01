@@ -1,0 +1,357 @@
+{
+ "name": "株式会社ヤオマシン",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T05:07:49.527830+00:00",
+ "official_url": "https://www.yaomachine.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "辻田 薫",
+    "url": "https://www.yaomachine.co.jp/04.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "住所地",
+    "value": "八尾市南木の本８丁目27",
+    "url": "https://www.yaomachine.co.jp/04.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "１３名",
+    "url": "https://www.yaomachine.co.jp/04.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品案内 | 株式会社ヤオマシン | 機械加工 | 大阪市平野区",
+    "url": "https://www.yaomachine.co.jp/02.html",
+    "pass": 1
+   },
+   {
+    "quote": "小さな製品から大きな製品まで、多くのお客様のご要望にお応えいたします",
+    "url": "https://www.yaomachine.co.jp/02.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、3D CAD/CAMによる3Dモデリングを行い、弊社のノウハウを盛り込んだ加工データを作成することで、非常に高精度の製品を作成することが出来ます",
+    "url": "https://www.yaomachine.co.jp/02.html",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "ドリル穴加工・タップ穴加工・リーマー加工などの多品種ワークが可能で、主力機が稼動している間に稼動できるため、主力機で治具の交換等が必要なくなり、稼働率が飛躍的に向上いたします",
+    "url": "https://www.yaomachine.co.jp/02.html",
+    "pass": 1
+   },
+   {
+    "quote": "製缶物からミクロンオーダーまで、多品種・少量の時代にお応えできるよう、自動プロを導入し、コストの低減に日々努力しております",
+    "url": "https://www.yaomachine.co.jp/02.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "ヤオマシンではそれらを駆使して、治具の製作や高精度の品物を作り上げることを得意としています",
+    "url": "https://www.yaomachine.co.jp/02.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型部品 S50C",
+    "url": "https://www.yaomachine.co.jp/02.html",
+    "pass": 1
+   },
+   {
+    "quote": "ドリル穴加工・タップ穴加工・リーマー加工などの多品種ワークが可能で、主力機が稼動している間に稼動できるため、主力機で治具の交換等が必要なくなり、稼働率が飛躍的に向上いたします",
+    "url": "https://www.yaomachine.co.jp/02.html",
+    "pass": 1
+   },
+   {
+    "quote": "近畿自動車道 長原ICから 約１km",
+    "url": "https://www.yaomachine.co.jp/04.html",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "また、3D CAD/CAMによる3Dモデリングを行い、弊社のノウハウを盛り込んだ加工データを作成することで、非常に高精度の製品を作成することが出来ます",
+    "url": "https://www.yaomachine.co.jp/02.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.yaomachine.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yaomachine.co.jp/02.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yaomachine.co.jp/04.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yaomachine.co.jp/03.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://locations.theupsstore.com/nv/henderson/1450-w-horizon-ridge-pkwy-b-304/notary",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://locations.theupsstore.com/nv/henderson/2505-anthem-village-dr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://locations.theupsstore.com/nv/henderson/631-n-stephanie-st/notary",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wellsfargo.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wellsfargo.com/help/online-banking/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wellsfargoadvisors.com/ONLINE-ACCESS/SIGNON.HTM",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/category/microsoft365/discussions/word",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ヤオマシン 取扱製品 試作 小ロット",
+   "results": [
+    "https://locations.theupsstore.com/nv/henderson/1450-w-horizon-ridge-pkwy-b-304/notary",
+    "https://locations.theupsstore.com/nv/henderson/2505-anthem-village-dr",
+    "https://locations.theupsstore.com/nv/henderson/631-n-stephanie-st/notary",
+    "https://locations.theupsstore.com/nv/henderson/10624-s-eastern-ave",
+    "https://locations.theupsstore.com/nv/henderson/815-e-lake-mead-pkwy",
+    "https://locations.theupsstore.com/nv/henderson/631-n-stephanie-st",
+    "https://locations.theupsstore.com/nv/henderson/1450-w-horizon-ridge-pkwy-b-304",
+    "https://locations.theupsstore.com/nv/henderson/2657-windmill-pkwy",
+    "https://locations.theupsstore.com/nv/henderson/2505-anthem-village-dr/ups-shipping",
+    "https://locations.theupsstore.com/nv/henderson/284-c-e-lake-mead-parkway"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "ヤオマシン 会社概要 事業内容",
+   "results": [
+    "https://www.wellsfargo.com/",
+    "https://www.wellsfargo.com/help/online-banking/",
+    "https://www.wellsfargoadvisors.com/ONLINE-ACCESS/SIGNON.HTM",
+    "https://locations.wellsfargo.com/search",
+    "https://wellsoffice.ceo.wellsfargo.com/portal/signon/index.jsp",
+    "https://www.wellsfargoadvisors.com/",
+    "https://www.wellsfargo.com/mobile-online-banking/",
+    "https://www.wellsfargo.com/help/contact-us/",
+    "https://www.wellsfargo.com/help/addresses/",
+    "https://www.wellsfargo.com/checking/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "ヤオマシン お問い合わせ メール",
+   "results": [
+    "https://www.microsoft.com/en-us/",
+    "https://techcommunity.microsoft.com/category/microsoft365/discussions/word",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128",
+    "https://techcommunity.microsoft.com/category/windows/discussions/windowsinsiderprogram",
+    "https://support.microsoft.com/en-us/forms/sign-in-to-microsoft-forms",
+    "https://support.microsoft.com/en-gb/contactus",
+    "https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-12-64-bit-download/4023313"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:note.com ヤオマシン",
+   "results": [
+    "https://corporate.kohls.com/philanthropy",
+    "https://investors.kohls.com/news/news-details/2026/Now-Arriving-at-The-North-Kohls-November-Holiday-Savings-Events/default.aspx",
+    "https://siteline.kohls.com/",
+    "https://www.kohls.com/",
+    "https://www.kohls.com/product/prd-1944597/the-big-one-super-soft-plush-throw.jsp",
+    "https://corporate.kohls.com/news/shop-early-save-big-kohls-black-friday-savings-start-now",
+    "https://bienroll.kohls.com/enroll/enter-email",
+    "https://careers.kohls.com/how-we-hire/",
+    "https://community.kohls.com/account/login",
+    "https://careers.kohls.com/seasonal"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:x.com ヤオマシン",
+   "results": [
+    "https://www.realself.com/question/the-difference-renova-and-retin-a",
+    "https://www.realself.com/question/mount-kisco-ny-percentage-retinoid-tretinoin-alpharet-skin-science-overnight",
+    "https://www.realself.com/question/is-microdermabrasion-safe-while-using-retin-a",
+    "https://www.realself.com/question/hull-gb-i-deep-smokers-lines-tretinoin-cream",
+    "https://www.realself.com/question/bulacan-13-0025-tretinoin-cream-fave-oily-moisturizer-after-oily",
+    "https://www.realself.com/question/west-palm-beach-fl-stronger-tretinoin-005-001",
+    "https://www.realself.com/reviews/retin-a",
+    "https://www.realself.com/question/baytown-tx-tretinoin-safe-75yr-woman",
+    "https://www.realself.com/questions/retin-a/legs",
+    "https://www.realself.com/nonsurgical/retin-a/cost"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:linkedin.com ヤオマシン",
+   "results": [
+    "https://en.wikipedia.org/wiki/2_Live_Crew",
+    "https://2fa.live/faq.html",
+    "https://www.youtube.com/playlist?list=PL9l7qTrsmAHCavZ6lnzRI8bikLqBRKRe7",
+    "https://2live.in/",
+    "https://www.2livewallpaper.app/",
+    "https://www.2livewallpaper.app/en/guides",
+    "https://fox2now.com/on-air/live-streaming/",
+    "https://www.ticketmaster.com/",
+    "https://www.city-data.com/income/income-Nashville-Davidson-Tennessee.html",
+    "https://www.city-data.com/city/Salisbury-Maryland.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 27
+  },
+  {
+   "query": "site:facebook.com ヤオマシン",
+   "results": [
+    "https://www.fox61.com/tv-listings",
+    "https://www.fox61.com/weather",
+    "https://www.fox61.com/radar",
+    "https://www.fox61.com/article/news/health/coronavirus/you-ask-we-answer/marshalls-tj-maxx-homegoods-connecticut-reopen-may-20-coronavirus/520-ac373e19-6048-4f5d-8061-19627053f6cb",
+    "https://www.fox61.com/article/news/local/middlesex-county/middletown/body-of-missing-person-recovered-from-connecticut-river/520-2f46f989-ce08-48fd-96a3-91c6dc700db4",
+    "https://www.fox61.com/article/news/local/new-haven-county/hamden/reports-of-gunman-quinnipicac-campus/520-4239cf53-b76e-416f-8ec2-9c0b35eb6173",
+    "https://www.fox61.com/article/news/local/outreach/awareness-months/off-price-chain-marshalls-makes-its-online-debut/520-779ae7d9-4419-407c-af03-c456aae3e86b",
+    "https://www.fox61.com/article/news/local/hartford-county/student-dies-high-meadow-resort-granby-connecticut-field-trip-school-officials/520-1afb13fe-5aae-4359-b9d7-436f3884b5d2",
+    "https://www.fox61.com/article/news/local/fairfield-county/woman-charged-with-murder-in-the-2018-death-of-newborn-left-in-danbury-ct-dumpster/520-f3246a1c-3d56-4fd9-b51e-c3e636ee9c58",
+    "https://www.fox61.com/10-day"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "ヤオマシン note 社長",
+   "results": [
+    "https://www.business-standard.com/rss-feeds/listing",
+    "https://www.business-standard.com/contact-us",
+    "https://hindi.business-standard.com/todays-paper/",
+    "https://events.business-standard.com/",
+    "https://events.business-standard.com/bs-print/",
+    "https://hindi.business-standard.com/latest-news/",
+    "https://premium.business-standard.com/bs-premium-epaper/",
+    "https://premium.business-standard.com/smart-annual-offer/",
+    "https://bsmart.business-standard.com/",
+    "https://www.business-standard.com/special-subscription-offer"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "ヤオマシン X 投稿",
+   "results": [
+    "https://www.amazon.com/amazonprime",
+    "https://www.amazon.com/businessprime",
+    "https://www.amazon.com/smile-amazon/s?k=smile.amazon",
+    "https://www.amazon.com/gp/help/customer/display.html?nodeId=GG7C9HA2KSYPUACV",
+    "https://www.amazon.com/log/s?k=log+in",
+    "https://www.amazon.com/b?node=15240005011",
+    "https://www.amazon.com/gp/video/detail/B0H8MH1JP1",
+    "https://www.amazon.com/Amazon-Visa/dp/B007URFTYI",
+    "https://www.amazon.com/amazonprime?path=/amazonprime",
+    "https://www.amazon.com/gp/help/customer/display.html?nodeId=GJNNP777QLUYFPNG"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

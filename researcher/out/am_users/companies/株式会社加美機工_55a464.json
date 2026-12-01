@@ -1,0 +1,573 @@
+{
+ "name": "株式会社加美機工",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T04:53:37.210361+00:00",
+ "official_url": "http://k-kami.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "株式会社加美機工 - MADE IN JAPANのものづくりで 競争力のある製品を実現します 株式会社加美機工",
+    "url": "https://k-kami.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの製品は、お客様のヒアリングをもとに図面から一点一点設計・製作するフルオーダーメイド製品",
+    "url": "https://k-kami.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ご要望をお聞きしてから、それが製品化されるまでの一連のプロセスを、すべて当社で行えます",
+    "url": "https://k-kami.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "省力機械・組立機械・制御装置など、経験とノウハウ、そしてチャレンジ精神で、どのような製品であってもお客様のご要望を的確に捉え、最適なプランをご用意し、確かな品質で製品をお届けします",
+    "url": "https://k-kami.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "今や私たちの生活に欠かせない存在となった様々な電子製品",
+    "url": "https://k-kami.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "その電子製品に必ず使われているのが「プリント基板」です",
+    "url": "https://k-kami.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "私たちの製品は、お客様のヒアリングをもとに図面から一点一点設計・製作するフルオーダーメイド製品",
+    "url": "https://k-kami.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は1987年の創業以来、一貫して「プリント基板」の製造装置メーカーとしてお客様の高度化するニーズに「オーダーメイド」で応え、人々の暮らしを支え続けてきました",
+    "url": "https://k-kami.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "ロボットシステムインテグレータ（以下ロボットSIer）とは、ロボットを使用した機械システムの導入提案や設計、組立などを行う事業者です",
+    "url": "https://k-kami.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットの導入を検討する企業の現場課題を分析し、最適なロボットシステムを構築するために、様々な機械装置や部品などから必要なものを選別し、システムとして統合するエキスパートです",
+    "url": "https://k-kami.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "2018年に日本ロボット工業会では経済産業省からの補助（定額）を受けて、「ロボット導入促進のためのシステムインテグレータ育成事業」を実施し、事業者を募集",
+    "url": "https://k-kami.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "今後はロボットSIer分野に本格参入し、深刻な製造業の人手不足解消や、より安全で高効率な生産システムの構築に寄与してまいります",
+    "url": "https://k-kami.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットSIer事業 | 株式会社加美機工",
+    "url": "https://k-kami.co.jp/product/%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88sier%E4%BA%8B%E6%A5%AD/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットの活用は、企業における人手不足への対応に加えて、作業員の過酷環境や危険作業からの解放等、さまざまな可能性を持っています",
+    "url": "https://k-kami.co.jp/product/%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88sier%E4%BA%8B%E6%A5%AD/",
+    "pass": 1
+   },
+   {
+    "quote": "しかし産業用ロボットは、ロボット単体だけでは作業の自動化という目的を果たすことはできず、ロボットの先端にハンドを取り付け、動き方をプログラムし、センサや周辺設備と組み合わせた一連のシステムとして構築することで初めて機能します",
+    "url": "https://k-kami.co.jp/product/%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88sier%E4%BA%8B%E6%A5%AD/",
+    "pass": 1
+   },
+   {
+    "quote": "自社でこのようなロボットシステムの構築を行うのが困難な企業にとって、様々な機械装置や部品等から必要なものを選別し、最適なロボットシステムを構築する業務を担うのが「ロボットシステムインテグレータ（以下ロボットSIer）」と呼ばれる事業者です",
+    "url": "https://k-kami.co.jp/product/%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88sier%E4%BA%8B%E6%A5%AD/",
+    "pass": 1
+   },
+   {
+    "quote": "私どもはこのロボットSIer育成事業において経済産業省より認定を受け、新たにロボットSIer部門を設け、製造業様への手助けができるよう、開発を進めてまいります",
+    "url": "https://k-kami.co.jp/product/%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88sier%E4%BA%8B%E6%A5%AD/",
+    "pass": 1
+   },
+   {
+    "quote": "機械設計・電気設計・製作・改造等の業務、及び周辺消耗品の販売、ロボットSier事業",
+    "url": "https://k-kami.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "スマートフォンやテレビ、自動車、半導体、太陽光パネル…",
+    "url": "https://k-kami.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "数年前からは、当社のコア技術である表面処理技術を活かして、自動車のほか、家庭用トイレやドアに用いられる部品の製造に関わる装置へと事業領域も拡大させています",
+    "url": "https://k-kami.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "例えば「車の燃料パイプの内側にメッキ加工を施す機械」から、変わったところでは「航空機のエンジンを削る専用刃」まで、実に多様なオーダーに対応し、実績を伸ばしています",
+    "url": "https://k-kami.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに2018年には、経済産業省から「ロボット導入促進のためのシステムインテグレータ育成事業」に採択されたことを契機に、ロボット開発の取り組みを本格化させていきます",
+    "url": "https://k-kami.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットによる自動化は、まさに産業界のトレンド",
+    "url": "https://k-kami.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "新たなロボット技術とこれまで培ってきた技術やノウハウとの融合を果たし、このトレンドの波に乗り、さらなる業容拡大につなげていきたいと考えています",
+    "url": "https://k-kami.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "今後もロボット開発をはじめ、事業領域を拡大し、一丸となって産業界に貢献していきたいと考えています",
+    "url": "https://k-kami.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "「平成29年度ロボット導入促進のためのシステムインテグレータ育成事業」において経済産業省より認定されました",
+    "url": "https://k-kami.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット工業会SIer協会発足と同時に加入",
+    "url": "https://k-kami.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "また昇降ロボットにモーター駆動を選択し、エアーシリンダーではできなかった速度の安定と停止時の振動をなくしました",
+    "url": "https://k-kami.co.jp/product/%E9%89%9B%E3%83%95%E3%83%AA%E3%83%BC%E3%83%8F%E3%83%B3%E3%83%80%E3%83%AC%E3%83%99%E3%83%A9%E3%83%BC/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "また、クランプチャック部には、チタンを採用しております",
+    "url": "https://k-kami.co.jp/product/%E9%89%9B%E3%83%95%E3%83%AA%E3%83%BC%E3%83%8F%E3%83%B3%E3%83%80%E3%83%AC%E3%83%99%E3%83%A9%E3%83%BC/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社情報 - 株式会社加美機工 — 会社概要 商号 株式会社 加美機工 本社所在地 大阪府松原市天美北5-10-24 八尾工場 大阪府八尾市太田新町7-32 電話番号 072-338-6501 FAX番号 072-338-6503 Eメール info@k- […]",
+    "url": "https://k-kami.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社加美機工の企業情報・会社概要(大阪府大阪市平野区) | プルミ... — 2 days ago · 株式会社加美機工（大阪府大阪市平野区）について、プルミアムが現在取得している公的情報のうち、株式会社加美機工との紐付けが確認できたリスク関連の公開記録は0件です。ただし、これは株式会社加美機工にリスクが存在しないことを保証するものではありません。",
+    "url": "https://prumium.jp/companies/1120001019893",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜株式会社加美機工株式会社加美機工 (大阪府大阪市平野区/未上場)の評判・口コミ・イン...(株)加美機工の新卒採用・会社概要 | マイナビ2027事業内容 | 加美電子工業株式会社 — 株式会社加美機工 大阪府松原市天美北5-10-24 TEL：072-338-6501 Jan 30, 2023 · 株式会社加美機工はどんな会社 株式会社加美機工の特徴は、高品質なMADE IN JAPANのフルオーダーメイド製品を提供する企業であり、顧客の要望に基づいた設計・製作を行っている。省力機械や組立機械、制御装置など、幅広い製品に対応し、製品化までのプロセスを自社で完結する。機械設計に ... 5 days ago · (株)加美機工の会社概要ページです。マイナビ2027は、(株)加美機工の採用情報や企業情報で、就職活動をサポートします。 お客様のニーズに合わせた様々な種類の加飾を提案致",
+    "url": "https://www.kensetumap.com/company/377818/profile.php",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社加美機工 (大阪府大阪市平野区/未上場)の評判・口コミ・イン...(株)加美機工の新卒採用・会社概要 | マイナビ2027事業内容 | 加美電子工業株式会社 — Jan 30, 2023 · 株式会社加美機工はどんな会社 株式会社加美機工の特徴は、高品質なMADE IN JAPANのフルオーダーメイド製品を提供する企業であり、顧客の要望に基づいた設計・製作を行っている。省力機械や組立機械、制御装置など、幅広い製品に対応し、製品化までのプロセスを自社で完結する。機械設計に ... 5 days ago · (株)加美機工の会社概要ページです。マイナビ2027は、(株)加美機工の採用情報や企業情報で、就職活動をサポートします。 お客様のニーズに合わせた様々な種類の加飾を提案致します。 塗装方法・印刷方法・マスキング等、お気軽にご相談ください。 ️お客様からの試作案件に対し迅速に精度良く",
+    "url": "https://houjin.goo.to/corporations/1120001019893",
+    "pass": 3
+   },
+   {
+    "quote": "(株)加美機工の新卒採用・会社概要 | マイナビ2027 — 5 days ago · (株)加美機工の会社概要ページです。マイナビ2027は、(株)加美機工の採用情報や企業情報で、就職活動をサポートします。",
+    "url": "https://job.mynavi.jp/27/pc/search/corp215301/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ - 株式会社加美機工 — お客様からのご意見・ご質問を電話・FAXにてお受けしております。",
+    "url": "https://k-kami.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社加美機工 - MADE IN JAPANのものづくりで 競争力のある製品を... — MADE IN JAPANのものづくりで競争力のある製品を実現します。私たちの製品は、お客様のヒアリングをもとに図面から一点一点設計・製作するフルオーダーメイド製品。ご要望をお聞きしてから、それが製品化されるまでの一連のプロセスを、すべて当社で行えます。",
+    "url": "https://k-kami.co.jp/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 加美機工 - Facebook株式会社 加美機工 - ホームページをリニューアルしました。 今後とも...株式会社 加美機工 - 投稿忘れ2 2025 ... - Facebook株式会社 加美機工 - 2026年1月24日 去年から制作していた装置を滋賀...株式会社 加美機工 - 2024年5月17日 今日は社内で親睦BBQを開催しまし...株式会社 加美機工 - 2024年5月4日 昔からお世話になっているお会社様...株式会社 - 2025年1月23日 3月に搬入する銅めっき装置を制作しており... Jul 8, 2026 · 株式会社 加美機工. 11 followers. MADE IN JAPANのものづくりで競争力のある製品を実現します。 Apr 27, 2017 · Recent Posts 株式会社 加美機工 1d 2026年7月9日 暑くなってきました🥵 弊",
+    "url": "https://www.facebook.com/kamikiko.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 加美機工 - ホームページをリニューアルしました。 今後とも... Apr 27, 2017 · Recent Posts 株式会社 加美機工 1d 2026年7月9日 暑くなってきました🥵 弊社は今めっき装置製作中です！ お盆に搬入予定で皆んな踏ん張りどころです😤 大人の事情でお見せ出来ませんが😅 毎度ありがとうございます♪",
+    "url": "https://www.facebook.com/kamikiko.co.jp/posts/ホームページをリニューアルしました今後ともよろしくお願い致します/451357985202978/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 加美機工 - 投稿忘れ2 2025 ... - Facebook Oct 28, 2025 · 株式会社 加美機工 Dec 7, 2025 · Public 2025年12月8日 来年搬入する治具剥離装置です。 来週ごろから試運転開始できそうです♪ いつもありがとうございます！ 宮岡秀則 and Niel Grafilon Sevilla 2 reactions · 1 share 株式会社 加美機工 Oct 28, 2025 · Public 投稿忘れ🤣 2025年5 ...",
+    "url": "https://www.facebook.com/kamikiko.co.jp/photos/1321463546250478/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 加美機工 - 2024年5月17日 今日は社内で親睦BBQを開催しまし... May 20, 2024 · Recent posts 株式会社 加美機工 Jul 8 · Public 2026年7月9日 暑くなってきました🥵 弊社は今めっき装置製作中です！ お盆に搬入予定で皆んな踏ん張りどころです😤 大人の事情でお見せ出来ませんが😅 毎度ありがとうございます♪ 株式会社 加美機工 Jan 26 · Public 2026年1月24日 去年から制作していた ...",
+    "url": "https://www.facebook.com/kamikiko.co.jp/photos/946553697074800/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 加美機工 - Facebook株式会社 加美機工 - 投稿忘れ2 2025 ... - Facebook会社情報 - 株式会社加美機工 Jul 8, 2026 · 1 株式会社 加美機工 1y · Public 投稿忘れ🤣 2025年5月16日 新人歓迎会を開催しました🍖 頑張っていきましょー👍 宮岡秀則 and Niel Grafilon Sevilla 2 株式会社 加美機工 1y · Public 2025年8月28日 ガラス基板に銅めっき処理をするラボ機が完成しまし Oct 28, 2025 · 株式会社 加美機工 Dec 7, 2025 · Public 2025年12月8日 来年搬入する治具剥離装置です。 来週ごろから試運転開始できそうです♪ いつもありがとうございます！ 宮岡秀則 and Niel Grafilon Sevilla 2 reactions · 1 s",
+    "url": "https://www.facebook.com/kamikiko.co.jp/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://k-kami.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-kami.co.jp/product/%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88sier%E4%BA%8B%E6%A5%AD/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-kami.co.jp/product/%E3%81%9D%E3%81%AE%E3%81%BB%E3%81%8B%E8%A3%BD%E5%93%81/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-kami.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-kami.co.jp/product/%E9%89%9B%E3%83%95%E3%83%AA%E3%83%BC%E3%83%8F%E3%83%B3%E3%83%80%E3%83%AC%E3%83%99%E3%83%A9%E3%83%BC/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-kami.co.jp/product/%E3%82%AB%E3%83%BC%E3%83%86%E3%83%B3%E3%82%B3%E3%83%BC%E3%82%BF%E3%83%BC/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-kami.co.jp/product/%E3%83%A1%E3%83%83%E3%82%AD%E5%87%A6%E7%90%86%E8%A3%85%E7%BD%AE/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-kami.co.jp/product/%E6%8A%95%E5%85%A5%E6%A9%9F%E3%83%BB%E5%8F%97%E5%85%A5%E6%A9%9F/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-kami.co.jp/product/%E3%82%B3%E3%83%B3%E3%83%99%E3%82%A2%E5%87%A6%E7%90%86%E3%83%A9%E3%82%A4%E3%83%B3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-kami.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://k-kami.co.jp/wp-content/themes/kami_theme_ver1.1/images/products/robotsier_img1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://k-kami.co.jp/wp-content/themes/kami_theme_ver1.1/images/products/other1.JPG",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://k-kami.co.jp/wp-content/themes/kami_theme_ver1.1/images/products/other2.JPG",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://k-kami.co.jp/wp-content/themes/kami_theme_ver1.1/images/products/leveler1.JPG",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://k-kami.co.jp/wp-content/themes/kami_theme_ver1.1/images/products/leveler2.JPG",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://k-kami.co.jp/wp-content/themes/kami_theme_ver1.1/images/products/leveler3.JPG",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://k-kami.co.jp/wp-content/themes/kami_theme_ver1.1/images/products/leveler4.JPG",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://k-kami.co.jp/wp-content/themes/kami_theme_ver1.1/images/products/leveler5.JPG",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://k-kami.co.jp/wp-content/themes/kami_theme_ver1.1/images/products/leveler61.JPG",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://k-kami.co.jp/wp-content/themes/kami_theme_ver1.1/images/products/leveler7.JPG",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://k-kami.co.jp/wp-content/themes/kami_theme_ver1.1/images/products/KT1000.JPG",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://k-kami.co.jp/wp-content/themes/kami_theme_ver1.1/images/products/plating1.JPG",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.agilemakeai.com/ja/on-demand-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kouno-ss.com/small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prumium.jp/companies/1120001019893",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kensetumap.com/company/377818/profile.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kamidenki.jp/contact/mail.cgi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kamikenma.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marueikikou.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/kamikiko.co.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kamikiko.co.jp/posts/ホームページをリニューアルしました今後ともよろしくお願い致します/451357985202978/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kamikiko.co.jp/photos/1321463546250478/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kamikiko.co.jp/photos/946553697074800/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kamikiko.co.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kamikiko.co.jp/photos/1321463546250478/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "加美機工 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.agilemakeai.com/ja/on-demand-manufacturing",
+    "https://www.zen.co.jp/",
+    "https://kouno-ss.com/small-lot/",
+    "https://morpha.co.jp/work/precision/",
+    "https://kurodaseiki.co.jp/3-3",
+    "https://k-kami.co.jp/",
+    "https://www.miyamaseiki.co.jp/lot/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "加美機工 会社概要 事業内容",
+   "results": [
+    "https://k-kami.co.jp/company/",
+    "https://prumium.jp/companies/1120001019893",
+    "https://www.kensetumap.com/company/377818/profile.php",
+    "https://houjin.goo.to/corporations/1120001019893",
+    "https://job.mynavi.jp/27/pc/search/corp215301/outline.html",
+    "https://k-kami.co.jp/",
+    "https://www.kamidenshi.com/business"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "加美機工 お問い合わせ メール",
+   "results": [
+    "https://www.kamidenki.jp/contact/mail.cgi",
+    "https://kamikenma.com/contact/",
+    "https://www.marueikikou.com/contact/",
+    "https://k-kami.co.jp/contact/",
+    "https://k-kami.co.jp/",
+    "https://kamikagaku.co.jp/contact.html",
+    "https://www.kamidenshi.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 加美機工",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/kominami_kiko/all",
+    "https://note.com/",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://tales.note.com/orange2036/w89qogo2lbyyi/episodes/ej6jl2s8q7yvq",
+    "https://tales.note.com/nikkin4691/wslre0zb5unsv",
+    "https://note.com/legit_sorrel1078/n/na5c83a6cf19b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 加美機工",
+   "results": [
+    "https://about.x.com/en",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://x.com/kami_rock",
+    "https://x.com/suidokiko",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/a22379126/status/2093922893239370057",
+    "https://x.com/kamimachitaro"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 加美機工",
+   "results": [
+    "https://jp.linkedin.com/in/kento-watanabe-ce",
+    "https://hk.linkedin.com/in/rayyangtw",
+    "https://uk.linkedin.com/in/alkhatip",
+    "https://www.linkedin.com/",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7526928207845949441/",
+    "https://jp.linkedin.com/jobs/view/【大阪-松原市】プリント基板製造装置の製造／就業環境◎／大手との取引多数／業界トップクラスの技術～-at-doda-デューダ-4434725394?position=52&pageNum=0",
+    "https://tw.linkedin.com/in/arch-huang"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 加美機工",
+   "results": [
+    "https://www.facebook.com/kamikiko.co.jp/",
+    "https://www.facebook.com/kamikiko.co.jp/posts/ホームページをリニューアルしました今後ともよろしくお願い致します/451357985202978/",
+    "https://www.facebook.com/kamikiko.co.jp/photos/1321463546250478/",
+    "https://www.facebook.com/kamikiko.co.jp/photos/946553697074800/",
+    "https://www.facebook.com/kamikiko.co.jp/posts/946552087074961/",
+    "https://www.facebook.com/kamikiko.co.jp/posts/2026年1月24日去年から制作していた装置を滋賀県の方で設置作業中です雪にも寒さにも負けず無事搬入できました組立を経て試運転に入っていきます毎度ありがとうござ/1389987712731394/",
+    "https://www.facebook.com/photo.php/?fbid=1108301954233306"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "加美機工 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://k-kami.co.jp/company/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://compalyze.co.jp/company/1120001019893",
+    "https://mono.ipros.com/company/detail/2077521/",
+    "https://k-kami.co.jp/",
+    "https://www.marueikikou.com/company"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "加美機工 X 投稿",
+   "results": [
+    "https://www.instagram.com/kamikikou1988/",
+    "https://www.facebook.com/kamikiko.co.jp/",
+    "https://www.facebook.com/kamikiko.co.jp/photos/1321463546250478/",
+    "https://k-kami.co.jp/company/",
+    "https://k-kami.co.jp/",
+    "https://x.com/cometkami",
+    "https://x.com/hashtag/加美"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式10頁／PDF・画像12件／外部14頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式10頁／PDF・画像12件／外部14頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式10頁／PDF・画像12件／外部14頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式10頁／PDF・画像12件／外部14頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像12件／外部14頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式10頁／PDF・画像12件／外部14頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式10頁／PDF・画像12件／外部14頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式10頁／PDF・画像12件／外部14頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式10頁／PDF・画像12件／外部14頁・検索9回）"
+ }
+}

@@ -1,0 +1,710 @@
+{
+ "name": "Getzowie",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜リマイン1",
+ "researched_at": "2026-12-01T05:16:50.091275+00:00",
+ "official_url": "https://getzowie.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "AI Agent Platform for Enterprise Customer Service - Zowie",
+    "url": "https://getzowie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The AI agent platform leading enterprises run in production. Built for the brands where getting customer-facing AI wrong isn’t an option.",
+    "url": "https://getzowie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Leading insurer, live in production. Kickoff to deployment for a regulated insurer, in front of customers.",
+    "url": "https://getzowie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The processes that have to be right. Claims. Refunds by country and tier. Identity checks at 3am. Configure how the agent thinks, knows, and behaves. CX self-serves. Engineering governs.",
+    "url": "https://getzowie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "LLM interprets intent",
+    "url": "https://getzowie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PROD Trends 2026",
+    "url": "https://getzowie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Lessons from 17 talks and 8 roundtables at PROD, written up by Zowie.",
+    "url": "https://getzowie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "And the world's leading enterprises already do.",
+    "url": "https://getzowie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Customer Stories - AI Agents in Production - Zowie",
+    "url": "https://getzowie.com/testimonials",
+    "pass": 1
+   },
+   {
+    "quote": "Happy Mammoth Proved AI Can Be Human",
+    "url": "https://getzowie.com/testimonials",
+    "pass": 1
+   },
+   {
+    "quote": "How Decathlon generated +20% support driven revenue by improving customer service efficiency",
+    "url": "https://getzowie.com/testimonials",
+    "pass": 1
+   },
+   {
+    "quote": "How Primary Arms Improved Their Service With Zowie Handling the Work of 9 Agents",
+    "url": "https://getzowie.com/testimonials",
+    "pass": 1
+   },
+   {
+    "quote": "Stop leaving your processes to probability",
+    "url": "https://getzowie.com/testimonials",
+    "pass": 1
+   },
+   {
+    "quote": "See how Flows and Decision Engine guarantee that every step of your process runs exactly as designed.",
+    "url": "https://getzowie.com/testimonials",
+    "pass": 1
+   },
+   {
+    "quote": "Built for enterprises where every answer is logged and auditable.",
+    "url": "https://getzowie.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Across chat, voice, and email. In real time, in 70+ languages. There are contrarian technical bets behind how we pull this off. We don't just let the model improvise and hope for the best. We're engineering a way to guarantee the right outcomes while keeping conversations natural. The best interface is no interface - just a conversation.",
+    "url": "https://getzowie.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "You're stuck with a lost package, a frozen account, a claim that needs sorting. You just want someone who gets it. We build the AI that does - real conversations where your problems get understood and solved. For companies like InPost and Allianz, this is mission-critical infrastructure.",
+    "url": "https://getzowie.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Hi - my account was frozen for a missed payment but I cleared it three days ago. I have a direct debit going out tomorrow and I'm worried it won't process.",
+    "url": "https://getzowie.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Hi Marco. I can see the £247 payment cleared on June 22nd - your account is fully active. Your direct debit tomorrow will process normally.",
+    "url": "https://getzowie.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing, Sales, People. Everyone here builds with AI.",
+    "url": "https://getzowie.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Zowie is built around a single commitment: we focus on value created, not titles, tenure, political skill. What gets recognized is what moves the needle for customers, end users, and the company. Everything else about how we operate falls out of that one principle.",
+    "url": "https://getzowie.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "In practice: small teams that move fast and take on hard problems. We talk straight because being tacit or vague slows down truth-finding. A junior engineer can disagree with the CTO, and the conversation will be productive. Decisions move at the pace of the people closest to the work, not at the pace of approvals.",
+    "url": "https://getzowie.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "And we work together - one mission, one goal, one team. We don’t tolerate \"not my problem\" attitude, lone hero syndrome, or brilliant jerks. We share context, ask for help when necessary, and support each other to keep accelerating towards our mission.",
+    "url": "https://getzowie.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Maciej Woronowicz is the Customer Communications Coordinator at MediaMarkt Poland. After starting off overseeing customer experience in MediaMarkt’s physical outlets, Maciej played an instrumental role in setting up the brand’s ecommerce platform. He takes an innovative approach to establishing MediaMarkt as a customer experience leader.",
+    "url": "https://getzowie.com/testimonials/media-markt-enjoys-company-wide-benefits-after-achieving-50-chat-resolution-with-zowie",
+    "pass": 1
+   },
+   {
+    "quote": "Maciej began seeking out an AI solution to unlock the website’s potential and solve the following problems:",
+    "url": "https://getzowie.com/testimonials/media-markt-enjoys-company-wide-benefits-after-achieving-50-chat-resolution-with-zowie",
+    "pass": 1
+   },
+   {
+    "quote": "Previous tools had a poor interface and weak support during implementation",
+    "url": "https://getzowie.com/testimonials/media-markt-enjoys-company-wide-benefits-after-achieving-50-chat-resolution-with-zowie",
+    "pass": 1
+   },
+   {
+    "quote": "Maciej needed an easy-to-use tool that could deliver customers quick, precise answers.",
+    "url": "https://getzowie.com/testimonials/media-markt-enjoys-company-wide-benefits-after-achieving-50-chat-resolution-with-zowie",
+    "pass": 1
+   },
+   {
+    "quote": "Recommended automations that yield company-wide improvements",
+    "url": "https://getzowie.com/testimonials/media-markt-enjoys-company-wide-benefits-after-achieving-50-chat-resolution-with-zowie",
+    "pass": 1
+   },
+   {
+    "quote": "“We expected Zowie to shorten response times and please customers, but we never could have imagined it’d be this easy to use. We were running it independently after just one month of implementation. And I’m able to handle all training and configurations on my own, needing no more than a day or two each month.”",
+    "url": "https://getzowie.com/testimonials/media-markt-enjoys-company-wide-benefits-after-achieving-50-chat-resolution-with-zowie",
+    "pass": 1
+   },
+   {
+    "quote": "A premium experience for MediaMarkt and its customers",
+    "url": "https://getzowie.com/testimonials/media-markt-enjoys-company-wide-benefits-after-achieving-50-chat-resolution-with-zowie",
+    "pass": 1
+   },
+   {
+    "quote": "Zowie’s suggested automations have prompted other departments within the company, like sales and operations, to approach Maciej about training the AI agent to assist in their business areas too. Zowie doesn’t just assist customers in service matters—it goes much further.",
+    "url": "https://getzowie.com/testimonials/media-markt-enjoys-company-wide-benefits-after-achieving-50-chat-resolution-with-zowie",
+    "pass": 1
+   },
+   {
+    "quote": "More and more teams within MediaMarkt appreciate the value of building a positive customer experience. Customer service has now become a driver for much of the organization’s growth.",
+    "url": "https://getzowie.com/testimonials/media-markt-enjoys-company-wide-benefits-after-achieving-50-chat-resolution-with-zowie",
+    "pass": 1
+   },
+   {
+    "quote": "Stop leaving your processes to probability",
+    "url": "https://getzowie.com/testimonials/media-markt-enjoys-company-wide-benefits-after-achieving-50-chat-resolution-with-zowie",
+    "pass": 1
+   },
+   {
+    "quote": "See how Flows and Decision Engine guarantee that every step of your process runs exactly as designed.",
+    "url": "https://getzowie.com/testimonials/media-markt-enjoys-company-wide-benefits-after-achieving-50-chat-resolution-with-zowie",
+    "pass": 1
+   },
+   {
+    "quote": "A long-term partner that delivers on its promises and feels like an extension of their team",
+    "url": "https://getzowie.com/testimonials/missouri-star-quilt-company-embraces-ai-to-resolve-76-of-chats-with-zowie",
+    "pass": 1
+   },
+   {
+    "quote": "Zowie picked up on this from day one and tailored a solution that let their agents shine by providing meaningful personal assistance while resolving the bulk of their support tickets — over chat and email alike.",
+    "url": "https://getzowie.com/testimonials/missouri-star-quilt-company-embraces-ai-to-resolve-76-of-chats-with-zowie",
+    "pass": 1
+   },
+   {
+    "quote": "If you’re a customer-first brand like Missouri Star Quilt Company that’s worried about automation harming your customer experience, Zowie can give you breathing room while preserving your voice and customer relationships.",
+    "url": "https://getzowie.com/testimonials/missouri-star-quilt-company-embraces-ai-to-resolve-76-of-chats-with-zowie",
+    "pass": 1
+   },
+   {
+    "quote": "“Zowie has continued to be a true partner. They continue to meet with us and talk about how their automations are performing and how they can be improved. That’s what’s really allowed us to keep growing.”",
+    "url": "https://getzowie.com/testimonials/missouri-star-quilt-company-embraces-ai-to-resolve-76-of-chats-with-zowie",
+    "pass": 1
+   },
+   {
+    "quote": "Stop leaving your processes to probability",
+    "url": "https://getzowie.com/testimonials/missouri-star-quilt-company-embraces-ai-to-resolve-76-of-chats-with-zowie",
+    "pass": 1
+   },
+   {
+    "quote": "See how Flows and Decision Engine guarantee that every step of your process runs exactly as designed.",
+    "url": "https://getzowie.com/testimonials/missouri-star-quilt-company-embraces-ai-to-resolve-76-of-chats-with-zowie",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing and social media tools",
+    "url": "https://getlatka.com/companies/getzowie.com",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "“At the end of the day, we're looking for a solution that can give our users a consistent, positive experience wherever they are and whenever they contact us. With Zowie, we know we can get there.”",
+    "url": "https://getzowie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Across chat, voice, and email. In real time, in 70+ languages. There are contrarian technical bets behind how we pull this off. We don't just let the model improvise and hope for the best. We're engineering a way to guarantee the right outcomes while keeping conversations natural. The best interface is no interface - just a conversation.",
+    "url": "https://getzowie.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "When Maciej and his team launched MediaMarkt’s ecommerce shop, customer service at the company was regarded as a cost center. As a first step, a live chat support channel was added to reduce the volume of tickets that came in via phone and email. As the volume of support inquiries grew, a legacy chatbot was added to the site, but it was unintuitive and performed poorly.",
+    "url": "https://getzowie.com/testimonials/media-markt-enjoys-company-wide-benefits-after-achieving-50-chat-resolution-with-zowie",
+    "pass": 1
+   },
+   {
+    "quote": "Handling tickets over the phone and email was costly and time-consuming",
+    "url": "https://getzowie.com/testimonials/media-markt-enjoys-company-wide-benefits-after-achieving-50-chat-resolution-with-zowie",
+    "pass": 1
+   },
+   {
+    "quote": "Maciej was delighted with Zowie’s performance from the very start, particularly during the busy holiday shopping season. Each December, chat sees a 3x spike in traffic—email only grows 50%.",
+    "url": "https://getzowie.com/testimonials/media-markt-enjoys-company-wide-benefits-after-achieving-50-chat-resolution-with-zowie",
+    "pass": 1
+   },
+   {
+    "quote": "Leading solutions were limited to chatbots, but many customers sent queries via email and other channels",
+    "url": "https://getzowie.com/testimonials/missouri-star-quilt-company-embraces-ai-to-resolve-76-of-chats-with-zowie",
+    "pass": 1
+   },
+   {
+    "quote": "Complete deflection of its most common customer questions over chat and email",
+    "url": "https://getzowie.com/testimonials/missouri-star-quilt-company-embraces-ai-to-resolve-76-of-chats-with-zowie",
+    "pass": 1
+   },
+   {
+    "quote": "Recognition rate for email: 60%",
+    "url": "https://getzowie.com/testimonials/missouri-star-quilt-company-embraces-ai-to-resolve-76-of-chats-with-zowie",
+    "pass": 1
+   },
+   {
+    "quote": "Resolution rate for email: 30%",
+    "url": "https://getzowie.com/testimonials/missouri-star-quilt-company-embraces-ai-to-resolve-76-of-chats-with-zowie",
+    "pass": 1
+   },
+   {
+    "quote": "Zowie picked up on this from day one and tailored a solution that let their agents shine by providing meaningful personal assistance while resolving the bulk of their support tickets — over chat and email alike.",
+    "url": "https://getzowie.com/testimonials/missouri-star-quilt-company-embraces-ai-to-resolve-76-of-chats-with-zowie",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "How Decathlon generated +20% support driven revenue by improving customer service efficiency",
+    "url": "https://getzowie.com/testimonials",
+    "pass": 1
+   },
+   {
+    "quote": "Zowie Revenue 2025: $12.1M Est.",
+    "url": "https://getlatka.com/companies/getzowie.com",
+    "pass": 3
+   },
+   {
+    "quote": "Zowie has not published its revenue. GetLatka estimates it at about $12.1M a year (July 2025).",
+    "url": "https://getlatka.com/companies/getzowie.com",
+    "pass": 3
+   },
+   {
+    "quote": "Zowie CEO & employees",
+    "url": "https://getlatka.com/companies/getzowie.com",
+    "pass": 3
+   },
+   {
+    "quote": "Maja Schaefer is CEO of Zowie. Zowie has 110 employees (July 2025, LinkedIn).",
+    "url": "https://getlatka.com/companies/getzowie.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is Zowie's revenue?",
+    "url": "https://getlatka.com/companies/getzowie.com",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Zowie's revenue at about",
+    "url": "https://getlatka.com/companies/getzowie.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Zowie have?",
+    "url": "https://getlatka.com/companies/getzowie.com",
+    "pass": 3
+   },
+   {
+    "quote": "employees as of July 2025, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/getzowie.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/getzowie.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/getzowie.com",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AI Agents for Retail and Commerce - Zowie - getzowie.com — AI agents that handle shopping, orders, returns, loyalty outreach, and customer care for commerce brands. Conversational selling across every channel. Live in six weeks.",
+    "url": "https://getzowie.com/retail-and-commerce",
+    "pass": 3
+   },
+   {
+    "quote": "Agent Studio - Build and Deploy AI Agents - Zowie - getzowie.com — The AI agent platform leading enterprises trust to run in production. Monos, InPost, Decathlon, and Payoneer - customer-facing AI that resolves, acts, and scales.",
+    "url": "https://getzowie.com/agent-studio",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Stories - AI Agents in Production - Zowie - getzowie.com — How Monos, InPost, Decathlon, and Payoneer run customer-facing AI agents on Zowie. Real deployments, architecture decisions, and outcomes from production.",
+    "url": "https://getzowie.com/testimonials",
+    "pass": 3
+   },
+   {
+    "quote": "Zowie - 2026 Company Profile, Team, Funding & Competitors ...Zowie 2026 Company Profile: Valuation, Funding & Investors ...Zowie Company Profile - Office Locations, Competitors ... - CraftZowie Company Overview, Contact Details & Competitors | LeadIQ — Oct 9, 2026 · FAQs about Zowie When was Zowie founded? Zowie was founded in 2019 and raised its 1st funding round 1 year after it was founded. Wher",
+    "url": "https://tracxn.com/d/companies/zowie/__7HoxB5O4VqogPSHDGWfQRkFmDJhoqyHjr0Zy4dmYt4I",
+    "pass": 3
+   },
+   {
+    "quote": "Zowie 2026 Company Profile: Valuation, Funding & Investors ...Zowie Company Profile - Office Locations, Competitors ... - CraftZowie Company Overview, Contact Details & Competitors | LeadIQ — Zowie has 115 total employees. What industry is Zowie in? Zowie’s primary industry is Business/Productivity Software. Is Zowie a private or public company? Zowie is a Private company. What is Zowie’s current ",
+    "url": "https://pitchbook.com/profiles/company/439901-29",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Launching an AI agent is easy. Running it in production is ... Running it in production is harder.Supervisor now breaks down interactions by region, so you can compare performance across markets and spot where agents need attention.It scores every conversation, flags issues live, and Traces keeps a full audit log of every decision and why.See how your AI agents perform in every region: updates.get",
+    "url": "https://x.com/ZowieAI/status/2067907266020356598",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Why InPost loves Zowie | Learn more at getzowie.com - LinkedIn Want to know the power of Zowie? In one month, we delivered InPost Italy a: Chatbot that fully automates 53% of incoming chats 30% drop in incoming phone calls Wait time to speak with an InPost ...",
+    "url": "https://www.linkedin.com/posts/zowieai_why-inpost-loves-zowie-learn-more-at-getzowiecom-activity-7094676871832813568-nCFh",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://getzowie.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getzowie.com/testimonials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getzowie.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getzowie.com/docs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getzowie.com/testimonials/media-markt-enjoys-company-wide-benefits-after-achieving-50-chat-resolution-with-zowie",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getzowie.com/testimonials/missouri-star-quilt-company-embraces-ai-to-resolve-76-of-chats-with-zowie",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://getzowie.com/logos/monos.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://getzowie.com/logos/book-demo/icmarkets.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://getzowie.com/logos/book-demo/monicavinader.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://getzowie.com/logos/totalwine-white.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%84%E3%83%88%E3%83%A8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toshin-dental.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://zowie.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://get-jpn.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://usecase.getzowie.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mitsloan.mit.edu/teaching-resources-library/mit-sloan-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.t-mobile.com/business/partner-recruitment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/getzowie.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/zowie/__7HoxB5O4VqogPSHDGWfQRkFmDJhoqyHjr0Zy4dmYt4I",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/439901-29",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/zowie",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ZowieAI/status/2067907266020356598",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/zowieai_why-inpost-loves-zowie-learn-more-at-getzowiecom-activity-7094676871832813568-nCFh",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Getzowie 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Getzowie 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ミツトヨ",
+    "https://www.toshin-dental.com/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://zowie.co.jp/",
+    "http://www.jutze.co.jp/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://getzowie.com/knowledge",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://taimen-eigyo.com/words/so-dairiten/",
+    "https://b-seeds.com/column/sole-agency-agreement"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Getzowie Japan",
+   "results": [
+    "https://get-jpn.com/",
+    "https://getzowie.com/retail-and-commerce",
+    "https://getzowie.com/agent-studio",
+    "https://getzowie.com/",
+    "https://us1.app.getzowie.com/",
+    "https://getzowie.com/hello",
+    "https://getzowie.com/blog"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Getzowie manufacturing customer case study",
+   "results": [
+    "https://getzowie.com/testimonials",
+    "https://usecase.getzowie.com/",
+    "https://getzowie.com/",
+    "https://mitsloan.mit.edu/teaching-resources-library/case-studies",
+    "https://www.casestudies.com/",
+    "https://news.mit.edu/topic/artificial-intelligence2",
+    "https://www.ibm.com/partnerplus/directory/company/9511"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Getzowie white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://www.logicmonitor.com/partners",
+    "https://www.autodesk.com/support/partners",
+    "https://upcloud.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Getzowie founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/getzowie.com",
+    "https://tracxn.com/d/companies/zowie/__7HoxB5O4VqogPSHDGWfQRkFmDJhoqyHjr0Zy4dmYt4I",
+    "https://pitchbook.com/profiles/company/439901-29",
+    "https://compworth.com/company/zowie",
+    "https://rocketreach.co/zowie-profile_b6634515cb04b533",
+    "https://craft.co/zowie",
+    "https://leadiq.com/c/zowie/5c5292c82100007e2358e45e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Getzowie",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/daifuku_aquari/n/n1607114bfd66?hl=en",
+    "https://note.com/imgaist/n/n047389358107",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/lofty_laelia5757/n/n8f949b6d9e47"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Getzowie",
+   "results": [
+    "https://help.x.com/en",
+    "https://x.com/ZowieAI/status/2067907266020356598",
+    "https://x.com/ZowieAI",
+    "https://x.com/ZowieAI/articles",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/getzowie/status/2081821962184048843",
+    "https://x.com/ZowieAI/status/2062818964426674611"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Getzowie",
+   "results": [
+    "https://www.linkedin.com/company/zowieai",
+    "https://pl.linkedin.com/company/zowieai",
+    "https://www.linkedin.com/posts/zowieai_why-inpost-loves-zowie-learn-more-at-getzowiecom-activity-7094676871832813568-nCFh",
+    "https://pl.linkedin.com/in/kamilstachowicz",
+    "https://gt.linkedin.com/posts/jess-saintaubin_getzowie-customersupport-customerexperience-activity-7021569069015281664-dTzK",
+    "https://www.linkedin.com/posts/omcarr_aicustomerservice-competitoranalysis-marketresearch-activity-7401515489887518720-t-6S",
+    "https://www.linkedin.com/posts/zowieai_take-a-tour-of-the-reimagined-zowie-chatbot-activity-7139899202502926336-cUUk"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Getzowie",
+   "results": [
+    "https://www.facebook.com/getzowie/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/getzowie/photos/1767589440110645/",
+    "https://www.facebook.com/getzowie/posts/the-expectations-you-set-for-customers-can-influence-whether-or-not-your-custome/1772120409657548/",
+    "https://www.facebook.com/getzowie/posts/people-are-finding-the-isolation-theyre-dealing-with-exhausting-and-theyre-looki/1758364951033094/",
+    "https://www.facebook.com/getzowie/posts/now-this-is-what-a-cheerful-team-looks-like-last-week-zowies-krakow-and-warsaw-t/1767589846777271/",
+    "https://www.facebook.com/getzowie/posts/1681179465418310/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Getzowie note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/藤原岳史",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/president_getzu/all",
+    "https://getzowie.com/blog/10-best-customer-ai-agent-platform-for-insurance-in-2026-ai-agents-and-chatbots",
+    "https://getzowie.com/",
+    "https://www.ibm.com/partnerplus/directory/company/9511"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Getzowie X 投稿",
+   "results": [
+    "https://x.com/ZowieAI",
+    "https://x.com/getzowie/status/2081821962184048843",
+    "https://x.com/ZowieAI/articles",
+    "https://getzowie.com/",
+    "https://us1.app.getzowie.com/",
+    "https://www.facebook.com/getzowie/",
+    "https://methodiq.app.getzowie.com/e/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部17頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部17頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部17頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部17頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部17頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部17頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部17頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部17頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式6頁／PDF・画像4件／外部17頁・検索12回）"
+ }
+}

@@ -1,0 +1,769 @@
+{
+ "name": "株式会社ライズワン",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T04:32:12.673341+00:00",
+ "official_url": "http://www.jp-riseone.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "露光装置、検査装置の設計製造",
+    "url": "https://tenshoku.mynavi.jp/company/350759/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　宮澤 和彦",
+    "url": "https://tenshoku.mynavi.jp/company/350759/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "静岡県静岡市葵区流通センター12番8号",
+    "url": "https://tenshoku.mynavi.jp/company/350759/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "「一品一様」のプロダクトコンセプトで、既製品では実現できないソリューションを提供します",
+    "url": "https://www.jp-riseone.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "既製品では不可能なソリューションを実現します",
+    "url": "https://www.jp-riseone.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "・製品の表裏、天地向き、位置、フィルムの有無、SUS板厚みなどに応じて、また製品供給の順番変更にも対応して、丁合構成を任意に設定可能",
+    "url": "https://www.jp-riseone.co.jp/products",
+    "pass": 1
+   },
+   {
+    "quote": "【装置スペック・特徴】 -搭載装置・機能- ・6軸ロボット ・スカラロボット ・高精度位置決め電動軸 ・ロール搬送＆裁断装置 ・吸着システム ・装置全体を覆うカバーにより埃をシャットアウト ・AMRによる前工程からの自動製品供給 -スペック-.",
+    "url": "https://www.jp-riseone.co.jp/products",
+    "pass": 1
+   },
+   {
+    "quote": "だからこそ私たちは、製品のほぼ１００％を受託開発にこだわり、ご提案から設計・製作まで一貫して行うことで、高い付加価値をお客様に提供し続けています",
+    "url": "https://www.jp-riseone.co.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "製品知識の研修（3〜6ヶ月）も完備",
+    "url": "https://www.jp-riseone.co.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "製品知識の研修、先輩のサポートの",
+    "url": "https://www.jp-riseone.co.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "製品知識の研修（3〜6ヶ月）を設けており、経験豊富なメンバー3名が手厚くフォローします",
+    "url": "https://www.jp-riseone.co.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "└当社の製品知識などの研修あり（3～6カ月）",
+    "url": "https://tenshoku.mynavi.jp/company/350759/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "FA装置 開発 相談・検査装置 特注 | 静岡 | 株式会社ライズワン",
+    "url": "https://www.jp-riseone.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "​フルオーダーメイドFA機器・精密機械のことならライズワンにお任せください",
+    "url": "https://www.jp-riseone.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は創業以来、受託開発業務（オーダーメイド機械・検査装置の製作）に取り組んでまいりました",
+    "url": "https://www.jp-riseone.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "応じたオーダーメイドマシンを提供しております",
+    "url": "https://www.jp-riseone.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "各種FA機器・検査機器のフルオーダーメイド専門メーカー",
+    "url": "https://www.jp-riseone.co.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "フルオーダーメイドによるFA機器の設計・製造を行っています",
+    "url": "https://www.jp-riseone.co.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "自動化装置 製作 依頼・特注検査装置の実績 | 静岡 | 株式会社ライズワン",
+    "url": "https://www.jp-riseone.co.jp/products",
+    "pass": 1
+   },
+   {
+    "quote": "オーダーメイドFA機器・検査機器専門メーカー",
+    "url": "https://www.jp-riseone.co.jp/products",
+    "pass": 1
+   },
+   {
+    "quote": "FA機器・検査機器のフルオーダーメイドメーカー",
+    "url": "https://www.jp-riseone.co.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "技術営業（FA装置・オーダーメイド検査機）",
+    "url": "https://www.jp-riseone.co.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "オーダーメイドFA機器・検査機器専門メーカー",
+    "url": "https://www.jp-riseone.co.jp/post/can-fd-cxpi%E9%80%9A%E4%BF%A1%E3%81%AB%E3%82%88%E3%82%8Becu%E6%A4%9C%E6%9F%BB%E8%A8%AD%E5%82%99%E3%81%AE%E8%A8%AD%E8%A8%88%E8%A3%BD%E4%BD%9C%E3%82%92%E9%96%8B%E5%A7%8B",
+    "pass": 1
+   },
+   {
+    "quote": "オーダーメイドFA機器・検査機器専門メーカー",
+    "url": "https://www.jp-riseone.co.jp/post/%E6%A8%99%E6%BA%96%E6%A4%9C%E6%9F%BB%E8%A8%AD%E5%82%99",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "半導体関連、クレジットカード製造関連、自動車部品検査関連",
+    "url": "https://www.jp-riseone.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "半導体自動露光装置（マスクアライナー）の設計・製作を一貫して手掛ける",
+    "url": "https://www.jp-riseone.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "自動車業界向け検査設備の納品実績が年間50件突破",
+    "url": "https://www.jp-riseone.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "自動車業界向け検査設備の納品実績が年間100件達成",
+    "url": "https://www.jp-riseone.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置 累積売上台数50台達成",
+    "url": "https://www.jp-riseone.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "半導体業界、印刷業界、自動車関連業界など多様な業界に対応",
+    "url": "https://www.jp-riseone.co.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "ECU検査装置、LED点灯検査治具、画像検査装置など",
+    "url": "https://www.jp-riseone.co.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "標準検査設備のI/OコントロールBOX等が不要のPLC内蔵治具",
+    "url": "https://www.jp-riseone.co.jp/products",
+    "pass": 1
+   },
+   {
+    "quote": "OK/NGランプのみの簡易治具から、タッチパネルを使用した治具まで 電源とエアーさえあればどこでも使用可能",
+    "url": "https://www.jp-riseone.co.jp/products",
+    "pass": 1
+   },
+   {
+    "quote": "治具を変えることで複数のハンドルに対応可能",
+    "url": "https://www.jp-riseone.co.jp/products",
+    "pass": 1
+   },
+   {
+    "quote": "【機械名】 プレス機併設用全自動丁合システム 【機械概要】 本機は、スカラロボットを用いてステンレス板に、中間コアとフィルムを挟み（丁合）、 プレス機へ自動供給する装置です",
+    "url": "https://www.jp-riseone.co.jp/products",
+    "pass": 1
+   },
+   {
+    "quote": "複数のロボット・電動軸を使用し自動化いたしました",
+    "url": "https://www.jp-riseone.co.jp/products",
+    "pass": 1
+   },
+   {
+    "quote": "【装置スペック・特徴】 -搭載機器・機能- ・高速・高精度位置決め、搬送用電動軸 ・高速位置決め＆作業用スカラロボット ・装置全体を覆うカバーにより埃をシャットアウト ・フィルムと中間コアの自動供給",
+    "url": "https://www.jp-riseone.co.jp/products",
+    "pass": 1
+   },
+   {
+    "quote": "・丁合作業を6軸ロボットとスカラロボットで搬送することで、全自動・省人化を実現",
+    "url": "https://www.jp-riseone.co.jp/products",
+    "pass": 1
+   },
+   {
+    "quote": "【装置スペック・特徴】 -搭載装置・機能- ・6軸ロボット ・スカラロボット ・高精度位置決め電動軸 ・ロール搬送＆裁断装置 ・吸着システム ・装置全体を覆うカバーにより埃をシャットアウト ・AMRによる前工程からの自動製品供給 -スペック-.",
+    "url": "https://www.jp-riseone.co.jp/products",
+    "pass": 1
+   },
+   {
+    "quote": "設立20年以上、半導体・自動車・印刷など多様な業界を支えてきました",
+    "url": "https://www.jp-riseone.co.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "これまで私たちは、半導体関連やクレジットカード製造、自動車搭載ＥＣＵ検査装置などにおいて、μ（ミクロン）オーダーの微細技術や高度な電子回路・通信技術を磨き上げてきました",
+    "url": "https://www.jp-riseone.co.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "いくらAIが進歩しようとも、AIやロボットが自動化機械そのものをゼロから創り出す時代は、まだ遥か未来の話です",
+    "url": "https://www.jp-riseone.co.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "半導体露光装置、自動車ECU検査装置、クレジットカード製造装置、X線検査機など多岐にわたります",
+    "url": "https://www.jp-riseone.co.jp/recruit",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "【装置スペック・特徴】 -搭載装置・機能- ・6軸ロボット ・スカラロボット ・高精度位置決め電動軸 ・ロール搬送＆裁断装置 ・吸着システム ・装置全体を覆うカバーにより埃をシャットアウト ・AMRによる前工程からの自動製品供給 -スペック-.",
+    "url": "https://www.jp-riseone.co.jp/products",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "「掲載お知らせ」に登録しておくと、この企業が求人を再開した際にメールでお知らせします",
+    "url": "https://tenshoku.mynavi.jp/company/350759/",
+    "pass": 3
+   },
+   {
+    "quote": "この企業の「掲載お知らせ」メールを受けとる",
+    "url": "https://tenshoku.mynavi.jp/company/350759/",
+    "pass": 3
+   },
+   {
+    "quote": "1、 ホームページに関する意見、要望などを受け付けるため、ホームページ上に電子メールアドレス（webmaster@rise-one.co.jp）を明記しております",
+    "url": "https://rise-one.co.jp/Site_Policy.html",
+    "pass": 3
+   },
+   {
+    "quote": "※お問い合わせ内容によっては、お時間をいただく場合やお答えできない場合が御座います",
+    "url": "https://rise-one.co.jp/Site_Policy.html",
+    "pass": 3
+   },
+   {
+    "quote": "「漏電した！」「エアコンが壊れた！」「コンセントを増やしたい！」...など、お電話かお問い合わせフォームから、お悩みをご相談ください",
+    "url": "https://riseone-act.com/service/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社ライズワン（RIZE・ONE） │ 不動産の売却・投資・管理ならおまかせ",
+    "url": "https://rizeone.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "誠に申し訳ございませんが定休日に電話やメールを頂いた場合、",
+    "url": "https://rizeone.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "またお問い合わせ内容によっては、回答に日数を頂く事がございますのであらかじめご了承ください",
+    "url": "https://rizeone.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社ライズワン 読み込まれました",
+    "url": "https://rise1-l.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "各種お問い合わせは下記フォームよりお気軽にご連絡ください",
+    "url": "https://rise1-l.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | ライズワン美容皮膚科クリニック",
+    "url": "https://riseoneclinic.com/inquiry/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社 ライズワン の 会社概要 - マイナビ転職 — 株式会社 ライズワン の 会社概要 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > company",
+    "url": "https://tenshoku.mynavi.jp/company/350759/",
+    "pass": 3
+   },
+   {
+    "quote": "Site_Policy of RISEONE CO.,LTD -株式 会社ライズワン - — Site_Policy of RISEONE CO.,LTD -株式 会社ライズワン - rise-one.co.jp https://rise-one.co.jp > Site_Policy",
+    "url": "https://rise-one.co.jp/Site_Policy.html",
+    "pass": 3
+   },
+   {
+    "quote": "SERVICE業務 内容 - 株式会社RISE ONE（ライズワン） — SERVICE業務 内容 - 株式会社RISE ONE（ライズワン） 株式会社RISE ONE https://riseone-act.com > service",
+    "url": "https://riseone-act.com/service/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社ライズワン : FA装置 開発 相談・検査装置 特注 | 静岡 — 株式 会社ライズワン : FA装置 開発 相談・検査装置 特注 | 静岡 株式会社ライズワン https://www.jp-riseone.co.jp",
+    "url": "https://www.jp-riseone.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社 ライズワン （RIZE・ONE） 不動産の売却 ... — 会社概要 | 株式会社 ライズワン （RIZE・ONE） 不動産の売却 ... rizeone.jp https://rizeone.jp > company",
+    "url": "https://rizeone.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社 ライズワン （RIZE・ONE） 不動産の ... — お問い合わせ | 株式会社 ライズワン （RIZE・ONE） 不動産の ... rizeone.jp https://rizeone.jp > contact",
+    "url": "https://rizeone.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社ライズワン — お問い合わせ - 株式会社ライズワン rise1-l.com https://rise1-l.com > contact",
+    "url": "https://rise1-l.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - ライズワン美容皮膚科クリニック — お問い合わせ - ライズワン美容皮膚科クリニック ライズワン美容皮膚科クリニック https://riseoneclinic.com > inquiry",
+    "url": "https://riseoneclinic.com/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us of RISEONE CO.,LTD -株式会社 ライズワン - — Contact us of RISEONE CO.,LTD -株式会社 ライズワン - rise-one.co.jp https://rise-one.co.jp > Contact",
+    "url": "https://rise-one.co.jp/Contact.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "30代・未経験でWEB業界に転職した話 ｜株式会社 ライズワン 30代・未経験でWEB業界に転職した話 ｜株式会社 ライズワン note https://note.com > キャリア > 転職・キャリアチェンジ",
+    "url": "https://note.com/noted_curlew1618/n/ndb3fb2c72b91",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "30代・未経験でWEB業界に転職した話 ─ ｜株式会社ライズワン",
+    "url": "https://note.com/noted_curlew1618/n/ndb3fb2c72b91",
+    "pass": 3
+   },
+   {
+    "quote": "30代・未経験でWEB業界に転職した話 ─",
+    "url": "https://note.com/noted_curlew1618/n/ndb3fb2c72b91",
+    "pass": 3
+   },
+   {
+    "quote": "ハローワークで門前払いされ、70万円のオンラインスクールに賭けた",
+    "url": "https://note.com/noted_curlew1618/n/ndb3fb2c72b91",
+    "pass": 3
+   },
+   {
+    "quote": "Web制作会社でエンジニアをしています。今日も技術の話ではなく、自分がこの業界に入るまでの回り道について書いてみます。30代・未経験からWEB業界を目指していた頃の記録です。",
+    "url": "https://note.com/noted_curlew1618/n/ndb3fb2c72b91",
+    "pass": 3
+   },
+   {
+    "quote": "ハローワークの担当者から年齢で門前払いされている様子😔",
+    "url": "https://note.com/noted_curlew1618/n/ndb3fb2c72b91",
+    "pass": 3
+   },
+   {
+    "quote": "ハローワークで言われた「30代未経験は無理」",
+    "url": "https://note.com/noted_curlew1618/n/ndb3fb2c72b91",
+    "pass": 3
+   },
+   {
+    "quote": "転職を考え始めた当時、私は前職を続けながら転職活動をしていました。まずはハローワークに相談に行ったのですが、担当の方からはっきりと「30代・未経験でWEB業界に行くのは難しいですよ」と言われました。",
+    "url": "https://note.com/noted_curlew1618/n/ndb3fb2c72b91",
+    "pass": 3
+   },
+   {
+    "quote": "ハローワークで開催されているWEB制作の職業訓練も受けたかったのですが、ここで壁にぶつかります。訓練を受けるには、一度離職して無職の状態にならないといけない、と。",
+    "url": "https://note.com/noted_curlew1618/n/ndb3fb2c72b91",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 ライズワン （RIZE・ONE）不動産売買、空き家買取 - X 株式会社 ライズワン （RIZE・ONE）不動産売買、空き家買取 - X X https://x.com > rizeone_abeno",
+    "url": "https://x.com/rizeone_abeno",
+    "pass": 3
+   },
+   {
+    "quote": "音響照明レンタル ライズワン (@raiseone0312) / X 音響照明レンタル ライズワン (@raiseone0312) / X X https://x.com > raiseone0312",
+    "url": "https://x.com/raiseone0312",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ライズワン (@riseone_fa) / X 株式会社 ライズワン (@riseone_fa) / X X https://x.com > riseone_fa",
+    "url": "https://x.com/riseone_fa",
+    "pass": 3
+   },
+   {
+    "quote": "センチュリー21(株) ライズワン (@IOgaki) / X センチュリー21(株) ライズワン (@IOgaki) / X X https://x.com > IOgaki",
+    "url": "https://x.com/IOgaki",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Mayuka Higashida - 株式会社 ライズワン - LinkedIn Mayuka Higashida - 株式会社 ライズワン - LinkedIn LinkedIn https://jp.linkedin.com > ...",
+    "url": "https://jp.linkedin.com/in/mayuka-higashida-41b312156",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 ライズワン （rize・one） (@rizeone.abeno) 株式会社 ライズワン （rize・one） (@rizeone.abeno) Facebook https://www.facebook.com > ... > Real Estate Service",
+    "url": "https://www.facebook.com/rizeone.abeno/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ライズワン ＼ロボットアームを動かしてみよう ... 株式会社 ライズワン ＼ロボットアームを動かしてみよう ... Facebook https://www.facebook.com > norihisa.kobayashi.3 > videos",
+    "url": "https://www.facebook.com/norihisa.kobayashi.3/videos/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%A9%E3%82%A4%E3%82%BA%E3%83%AF%E3%83%B3-%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E3%82%A2%E3%83%BC%E3%83%A0%E3%82%92%E5%8B%95%E3%81%8B%E3%81%97%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86-%E5%B7%A5%E5%A0%B4%E3%82%84%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E3%81%AE%E7%8F%BE%E5%A0%B4%E3%81%A7%E6%B4%BB%E8%BA%8D%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E3%82%A2%E3%83%BC%E3%83%A0-%E4%BB%8A%E5%9B%9E%E3%81%AE%E3%81%8A%E3%81%97%E3%81%94%E3%81%A8%E4%BD%93%E9%A8%93%E3%81%A7%E3%81%AF-%E5%AE%9F%E9%9A%9B%E3%81%AB%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E3%82%A2%E3%83%BC%E3%83%A0%E3%82%92%E6%93%8D%E4%BD%9C%E3%81%97%E3%81%A6/922430670506509/",
+    "pass": 3
+   },
+   {
+    "quote": "平素より株式会社 ライズワン を ご利用頂き誠にありがとう ... 平素より株式会社 ライズワン を ご利用頂き誠にありがとう ... Facebook https://www.facebook.com > rizeone.abeno > posts > 平素...",
+    "url": "https://www.facebook.com/rizeone.abeno/posts/%E5%B9%B3%E7%B4%A0%E3%82%88%E3%82%8A%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%A9%E3%82%A4%E3%82%BA%E3%83%AF%E3%83%B3%E3%82%92%E3%81%94%E5%88%A9%E7%94%A8%E9%A0%82%E3%81%8D%E8%AA%A0%E3%81%AB%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%E8%AA%A0%E3%81%AB%E5%8B%9D%E6%89%8B%E3%81%AA%E3%81%8C%E3%82%892025%E5%B9%B412%E6%9C%8827%E6%97%A5%E5%9C%9F2026%E5%B9%B41%E6%9C%884%E6%97%A5%E6%97%A5%E3%81%AF%E4%BC%91%E6%A5%AD%E3%81%A8%E3%81%95%E3%81%9B%E3%81%A6%E9%A0%82%E3%81%8D%E3%81%BE%E3%81%992026%E5%B9%B41%E6%9C%885%E6%97%A5/1174283201566536/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.jp-riseone.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jp-riseone.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jp-riseone.co.jp/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jp-riseone.co.jp/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jp-riseone.co.jp/recruit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jp-riseone.co.jp/post/can-fd-cxpi%E9%80%9A%E4%BF%A1%E3%81%AB%E3%82%88%E3%82%8Becu%E6%A4%9C%E6%9F%BB%E8%A8%AD%E5%82%99%E3%81%AE%E8%A8%AD%E8%A8%88%E8%A3%BD%E4%BD%9C%E3%82%92%E9%96%8B%E5%A7%8B",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jp-riseone.co.jp/post/%E6%A8%99%E6%BA%96%E6%A4%9C%E6%9F%BB%E8%A8%AD%E5%82%99",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://kakounosusume.com/product/epomold/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tenshoku.mynavi.jp/company/350759/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rise-one.co.jp/Site_Policy.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://riseone-act.com/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rizeone.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rise1-l.com/contact",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://riseoneclinic.com/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/noted_curlew1618/n/ndb3fb2c72b91",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/rizeone_abeno",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/raiseone0312",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/riseone_fa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/IOgaki",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/mayuka-higashida-41b312156",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/rizeone.abeno/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/norihisa.kobayashi.3/videos/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%A9%E3%82%A4%E3%82%BA%E3%83%AF%E3%83%B3-%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E3%82%A2%E3%83%BC%E3%83%A0%E3%82%92%E5%8B%95%E3%81%8B%E3%81%97%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86-%E5%B7%A5%E5%A0%B4%E3%82%84%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E3%81%AE%E7%8F%BE%E5%A0%B4%E3%81%A7%E6%B4%BB%E8%BA%8D%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E3%82%A2%E3%83%BC%E3%83%A0-%E4%BB%8A%E5%9B%9E%E3%81%AE%E3%81%8A%E3%81%97%E3%81%94%E3%81%A8%E4%BD%93%E9%A8%93%E3%81%A7%E3%81%AF-%E5%AE%9F%E9%9A%9B%E3%81%AB%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E3%82%A2%E3%83%BC%E3%83%A0%E3%82%92%E6%93%8D%E4%BD%9C%E3%81%97%E3%81%A6/922430670506509/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/rizeone.abeno/posts/%E5%B9%B3%E7%B4%A0%E3%82%88%E3%82%8A%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%A9%E3%82%A4%E3%82%BA%E3%83%AF%E3%83%B3%E3%82%92%E3%81%94%E5%88%A9%E7%94%A8%E9%A0%82%E3%81%8D%E8%AA%A0%E3%81%AB%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%E8%AA%A0%E3%81%AB%E5%8B%9D%E6%89%8B%E3%81%AA%E3%81%8C%E3%82%892025%E5%B9%B412%E6%9C%8827%E6%97%A5%E5%9C%9F2026%E5%B9%B41%E6%9C%884%E6%97%A5%E6%97%A5%E3%81%AF%E4%BC%91%E6%A5%AD%E3%81%A8%E3%81%95%E3%81%9B%E3%81%A6%E9%A0%82%E3%81%8D%E3%81%BE%E3%81%992026%E5%B9%B41%E6%9C%885%E6%97%A5/1174283201566536/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ライズワン 取扱製品 試作 小ロット",
+   "results": [
+    "https://kakounosusume.com/product/epomold/",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.xeffect.com/small/",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://www.daytech.co.jp/prototype-mold-technology",
+    "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "https://rockykasei.co.jp/lp2/index.html",
+    "https://irise-kobo.com/services/sample-prototyping.html",
+    "https://www.jp-riseone.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ライズワン 会社概要 事業内容",
+   "results": [
+    "https://tenshoku.mynavi.jp/company/350759/",
+    "https://rise-one.co.jp/Site_Policy.html",
+    "https://riseone-act.com/service/",
+    "https://www.jp-riseone.co.jp/",
+    "https://rizeone.jp/company/",
+    "https://rise1-l.com/",
+    "https://doda.jp/DodaFront/View/Company/j_id__10127832089/",
+    "https://rise-one2022.com/about/",
+    "https://riseone.jp/company/",
+    "https://www.jp-riseone.co.jp/company"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ライズワン お問い合わせ メール",
+   "results": [
+    "https://rizeone.jp/contact/",
+    "https://rise1-l.com/contact",
+    "https://riseoneclinic.com/inquiry/",
+    "https://rise-1.com/contact.html",
+    "https://rise-one.co.jp/Contact.html",
+    "https://riseone-act.com/contact/",
+    "https://lp.rise1-web.jp/web_lp_contact/",
+    "https://rise-one.net/contact-completion/",
+    "https://riseoneschool.jp/index.php?main_page=contact_us&language=ja",
+    "https://rise1-web.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:note.com ライズワン",
+   "results": [
+    "https://note.com/noted_curlew1618/n/n802b6234e13d?hl=en",
+    "https://note.com/noted_curlew1618/n/ndb3fb2c72b91",
+    "https://note.com/noted_curlew1618/n/n723f62883b14",
+    "https://note.com/noted_curlew1618/n/n95061f665914",
+    "https://note.com/noted_curlew1618/n/nfb594ddcdacb",
+    "https://note.com/noted_curlew1618/n/n22ea1bec8779",
+    "https://note.com/noted_curlew1618/n/n0807340b426a",
+    "https://note.com/noted_curlew1618/n/nf73617e2be0b",
+    "https://note.com/noted_curlew1618/n/n31f67a0e207e",
+    "https://note.com/tag/%E5%A4%AA%E9%99%BD%E7%86%B1"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com ライズワン",
+   "results": [
+    "https://x.com/rizeone_abeno",
+    "https://x.com/raiseone0312",
+    "https://x.com/riseone_fa",
+    "https://x.com/IOgaki",
+    "https://x.com/IOgaki/status/2119983783806144610",
+    "https://x.com/IOgaki/status/2108010547707072566",
+    "https://x.com/osakaevessa/status/2114885680786768138",
+    "https://x.com/IOgaki/status/2110552711322382532",
+    "https://x.com/IOgaki/status/2015966226783338968",
+    "https://x.com/rise1web"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:linkedin.com ライズワン",
+   "results": [
+    "https://jp.linkedin.com/in/mayuka-higashida-41b312156",
+    "https://www.linkedin.com/pub/dir/Tomohiro/Imamura",
+    "https://jp.linkedin.com/pub/dir/Tomohiro/+/jp-7684-%E9%9D%99%E5%B2%A1",
+    "https://jp.linkedin.com/in/%E7%B4%94%E6%AC%A1-%E8%A5%BF%E6%9D%91-046b29a6",
+    "https://jp.linkedin.com/in/%E5%BD%B0%E5%90%BE-shogo-%E4%B8%AD%E6%9D%91-nakamura-5a09631a1",
+    "https://jp.linkedin.com/in/%E5%87%BA-%E6%9D%91%E4%B8%8A-92029147",
+    "https://jp.linkedin.com/in/竜一-川原-3367653b2",
+    "https://jp.linkedin.com/in/rise-one-475979118",
+    "https://www.linkedin.com/company/riseone-empowermentone",
+    "https://in.linkedin.com/company/riseflake"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:facebook.com ライズワン",
+   "results": [
+    "https://www.facebook.com/rizeone.abeno/",
+    "https://www.facebook.com/riseonekyushu/",
+    "https://www.facebook.com/norihisa.kobayashi.3/videos/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%A9%E3%82%A4%E3%82%BA%E3%83%AF%E3%83%B3-%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E3%82%A2%E3%83%BC%E3%83%A0%E3%82%92%E5%8B%95%E3%81%8B%E3%81%97%E3%81%A6%E3%81%BF%E3%82%88%E3%81%86-%E5%B7%A5%E5%A0%B4%E3%82%84%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E3%81%AE%E7%8F%BE%E5%A0%B4%E3%81%A7%E6%B4%BB%E8%BA%8D%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E3%82%A2%E3%83%BC%E3%83%A0-%E4%BB%8A%E5%9B%9E%E3%81%AE%E3%81%8A%E3%81%97%E3%81%94%E3%81%A8%E4%BD%93%E9%A8%93%E3%81%A7%E3%81%AF-%E5%AE%9F%E9%9A%9B%E3%81%AB%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E3%82%A2%E3%83%BC%E3%83%A0%E3%82%92%E6%93%8D%E4%BD%9C%E3%81%97%E3%81%A6/922430670506509/",
+    "https://www.facebook.com/rizeone.abeno/posts/%E5%B9%B3%E7%B4%A0%E3%82%88%E3%82%8A%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%A9%E3%82%A4%E3%82%BA%E3%83%AF%E3%83%B3%E3%82%92%E3%81%94%E5%88%A9%E7%94%A8%E9%A0%82%E3%81%8D%E8%AA%A0%E3%81%AB%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%E8%AA%A0%E3%81%AB%E5%8B%9D%E6%89%8B%E3%81%AA%E3%81%8C%E3%82%892025%E5%B9%B412%E6%9C%8827%E6%97%A5%E5%9C%9F2026%E5%B9%B41%E6%9C%884%E6%97%A5%E6%97%A5%E3%81%AF%E4%BC%91%E6%A5%AD%E3%81%A8%E3%81%95%E3%81%9B%E3%81%A6%E9%A0%82%E3%81%8D%E3%81%BE%E3%81%992026%E5%B9%B41%E6%9C%885%E6%97%A5/1174283201566536/",
+    "https://www.facebook.com/p/%E3%83%A9%E3%82%A4%E3%82%BA%E3%83%AF%E3%83%B3%E7%BE%8E%E5%AE%B9%E7%9A%AE%E8%86%9A%E7%A7%91%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF-100075797067797/",
+    "https://www.facebook.com/148king/",
+    "https://www.facebook.com/ac.raise.one/",
+    "https://www.facebook.com/photo.php?fbid=366968478790898&set=a.307675218053558&type=3",
+    "https://www.facebook.com/photo.php?fbid=361379702683109&set=a.307675218053558&type=3",
+    "https://www.facebook.com/rise1one/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "ライズワン note 社長",
+   "results": [
+    "https://www.instagram.com/p/DaXZvyBpoGt/",
+    "https://www.instagram.com/p/DgHMQhAPXn8/",
+    "https://rise1-l.com/company",
+    "https://note.com/yoshiyuki_kishow/n/ne4614e8d1ada",
+    "https://www.rise-cg.co.jp/ir/executive/",
+    "https://note.com/244endlx/n/n1ae0bdafd55e",
+    "https://note.com/tag/%E4%BF%9D%E5%AE%88%E9%81%8B%E7%94%A8",
+    "https://www.instagram.com/reel/DMxKfSPhi93/",
+    "https://rise1-web.jp/company/",
+    "https://jp.linkedin.com/in/竜一-川原-3367653b2"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "ライズワン X 投稿",
+   "results": [
+    "https://riseoneclinic.com/",
+    "https://x.com/RISE111_",
+    "https://www.jp-riseone.co.jp/",
+    "https://rise-one.co.jp/Site_Policy.html",
+    "https://www.instagram.com/p/DfgEgkHz6KY/",
+    "https://raiseone-sj.com/voice/",
+    "https://tribeau.jp/clinics/4255/diaries/page/4?surgery_ids%5B%5D=20",
+    "https://rise1-l.com/",
+    "https://en-hyouban.com/company/10200439783/kuchikomi/",
+    "https://x.com/riseone_fa"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部18頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部18頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部18頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部18頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部18頁・検索9回）"
+ }
+}

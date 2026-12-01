@@ -1,0 +1,1038 @@
+{
+ "name": "株式会社エンカタ",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T04:45:59.485303+00:00",
+ "official_url": "https://www.encata.net",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "AM関連": [
+   {
+    "quote": "We believe numbers can tell a lot about a company. We have a large team of engineers — electronics, mechanical, and technologists — who have completed over 300 projects to date. We’ve worked with 200 clients, many of whom we’ve collaborated with on multiple products. Over 10 years, we’ve gained experience that enables us to solve complex problems across 20 industries.",
+    "url": "https://www.encata.net/",
+    "pass": 1
+   },
+   {
+    "quote": "The team at EnCata is skilled across the entire manufacturing spectrum, including electronic design, mechanical design, simulation, programming, DFM, and so forth.",
+    "url": "https://www.encata.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Great team, great engendering and timing",
+    "url": "https://www.encata.net/",
+    "pass": 1
+   },
+   {
+    "quote": "They did everything the way we wanted. The team has excellent communication and engineering skills. We enjoyed working with them so much that we are going to continue developing our product with them.ct with Encata,",
+    "url": "https://www.encata.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Heat Chamber Control Cabinet",
+    "url": "https://www.encata.net/",
+    "pass": 1
+   },
+   {
+    "quote": "EnCata developed a control cabinet that manages a heat chamber (60 °C heating, humidity, ventilation, safety) and integrates a cold chamber and chiller via RS-485 for one of its customers. The cabinet is part of a climate system designed for simulating extreme temperatures for firefighters.",
+    "url": "https://www.encata.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Heat Chamber for Firefighter Testing",
+    "url": "https://www.encata.net/",
+    "pass": 1
+   },
+   {
+    "quote": "EnCata developed a heat chamber engineered to simulate extreme high-temperature environments. The unit heats up to 60°C with ±3°C uniformity across the full volume and features adjustable humidity control.",
+    "url": "https://www.encata.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Fill out the form and a member from our sales team will get back to you",
+    "url": "https://www.encata.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Is it possible for us to cooperate with EnCata’s team?",
+    "url": "https://www.encata.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Is it possible to discuss the project with your technical team?",
+    "url": "https://www.encata.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Do you write program code, either software or firmware?",
+    "url": "https://www.encata.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Are there hardware engineers in your team?",
+    "url": "https://www.encata.net/",
+    "pass": 1
+   },
+   {
+    "quote": "PoC question framing, bench-level setup or test rig, test results and observations, technical conclusion, recommended next steps",
+    "url": "https://www.encata.net/services/hardware-product-discovery",
+    "pass": 1
+   },
+   {
+    "quote": "A functional engineering device that integrates the core electronics, firmware, enclosure, and mechanical elements into a demonstrable product. At this stage, the team moves beyond isolated prototypes and prepares the solution for investor presentations, early user validation, field or laboratory testing, and pilot discussions.",
+    "url": "https://www.encata.net/services/hardware-product-discovery",
+    "pass": 1
+   },
+   {
+    "quote": "Need a Team That Can Structure Your Hardware Idea?",
+    "url": "https://www.encata.net/services/hardware-product-discovery",
+    "pass": 1
+   },
+   {
+    "quote": "Schedule a call with us to discuss your product idea. We’ll review your current inputs, and explain how our team can turn them into a clear Feasibility or PoC scope.",
+    "url": "https://www.encata.net/services/hardware-product-discovery",
+    "pass": 1
+   },
+   {
+    "quote": "Most teams begin with what is visible. But hardware also depends on what is not obvious yet.",
+    "url": "https://www.encata.net/services/hardware-product-discovery",
+    "pass": 1
+   },
+   {
+    "quote": "EnCata engineered an AI-powered tool tracking system which combines 5S boards with machine vision to monitor tool usage in real time. Integrated with ERP/CRM software, it improves accountability and reduces losses. Our team took the project from concept through to a working IIoT solution.",
+    "url": "https://www.encata.net/services/hardware-product-discovery",
+    "pass": 1
+   },
+   {
+    "quote": "Product Discovery at EnCata is handled by a cross-functional hardware team that works in sync as a single organism and provides a second opinion to make sure your concept is solid.",
+    "url": "https://www.encata.net/services/hardware-product-discovery",
+    "pass": 1
+   },
+   {
+    "quote": "Speak to our Sales Team now",
+    "url": "https://www.encata.net/services/hardware-product-discovery",
+    "pass": 1
+   },
+   {
+    "quote": "A working prototype proves the system works, but not that dozens of units will be easy to assemble. We assign an engineer to review the design for assembly before production, so you do not repeat the same assembly problem across the whole batch.",
+    "url": "https://www.encata.net/services/low-volume-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Sometimes the units are meant for key customers, investors, exhibitions, or even a collector’s shelf. We manufacture and finish the batch with presentation quality in mind, not as rough engineering samples.",
+    "url": "https://www.encata.net/services/low-volume-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "successful crowdfunding campaigns",
+    "url": "https://www.encata.net/services/low-volume-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Laminar flow box for GMP production line",
+    "url": "https://www.encata.net/services/low-volume-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "EnCata provided medical device engineering services to design and prototype a custom laminar flow box for a GMP production line. The product features cleanroom-compliant design and precise airflow control for sterile manufacturing.",
+    "url": "https://www.encata.net/services/low-volume-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "A batch removes that safety net. The real question becomes whether the product, assembly process, testing, and supply chain can produce the same result repeatedly.",
+    "url": "https://www.encata.net/services/low-volume-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "We define how parts are joined, fixed, and assembled so the same process can be repeated across the batch.",
+    "url": "https://www.encata.net/services/low-volume-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Speak to our Sales Team now",
+    "url": "https://www.encata.net/services/low-volume-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Can you run repeat batches of the same product?",
+    "url": "https://www.encata.net/services/low-volume-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "successful crowdfunding campaigns",
+    "url": "https://www.encata.net/services/wireless-product-development",
+    "pass": 1
+   },
+   {
+    "quote": "You receive the source files and developed IP, so your team can continue development with us, in-house, or with another supplier.",
+    "url": "https://www.encata.net/services/wireless-product-development",
+    "pass": 1
+   },
+   {
+    "quote": "Programming / OTA / test workflow",
+    "url": "https://www.encata.net/services/wireless-product-development",
+    "pass": 1
+   },
+   {
+    "quote": "Speak to our Sales Team now",
+    "url": "https://www.encata.net/services/wireless-product-development",
+    "pass": 1
+   },
+   {
+    "quote": "Our team helps small and medium businesses bring new products to market quickly and cost-effectively. Whether you’re launching a spin-off or developing a new physical product, we combine your ideas with our design and manufacturing expertise to create successful additions to your portfolio.",
+    "url": "https://www.encata.net/sme-development-services",
+    "pass": 1
+   },
+   {
+    "quote": "Streamline my project",
+    "url": "https://www.encata.net/sme-development-services",
+    "pass": 1
+   },
+   {
+    "quote": "Access a range of specialized skills from PCB design to firmware development and prototyping under one roof. This approach lets you compete effectively without building large internal teams.",
+    "url": "https://www.encata.net/sme-development-services",
+    "pass": 1
+   },
+   {
+    "quote": "Our end-to-end innovation service helps you transform a business idea into a hardware product ready for mass production. EnCata acts as an extension of your team, offering specialized skills in industrial design, mechanical engineering, PCB design, firmware development, and prototyping. This enables SMBs to compete effectively with larger companies that have dedicated development departments.",
+    "url": "https://www.encata.net/sme-development-services",
+    "pass": 1
+   },
+   {
+    "quote": "PCB design and prototyping, PLC programming and industrial automation, PF design, Battery management systems (BMS).",
+    "url": "https://www.encata.net/sme-development-services",
+    "pass": 1
+   },
+   {
+    "quote": "With EnCata, you can budget smartly. While large corporations have costly internal resources, our pay-as-you-go model helps SMBs avoid the expense of a full-time development team. This reduces financial risk and allows flexible scaling based on project needs.",
+    "url": "https://www.encata.net/sme-development-services",
+    "pass": 1
+   },
+   {
+    "quote": "Tough project timeframe and urgency premium",
+    "url": "https://www.encata.net/sme-development-services",
+    "pass": 1
+   },
+   {
+    "quote": "The team at EnCata is skilled across the entire manufacturing spectrum, including electronic design, mechanical design, simulation, programming, DFM, and so forth.",
+    "url": "https://www.encata.net/sme-development-services",
+    "pass": 1
+   },
+   {
+    "quote": "Great team, great engendering and timing",
+    "url": "https://www.encata.net/sme-development-services",
+    "pass": 1
+   },
+   {
+    "quote": "They did everything the way we wanted. The team has excellent communication and engineering skills. We enjoyed working with them so much that we are going to continue developing our product with them.ct with Encata,",
+    "url": "https://www.encata.net/sme-development-services",
+    "pass": 1
+   },
+   {
+    "quote": "Fill out the form and a member from our sales team will get back to you",
+    "url": "https://www.encata.net/sme-development-services",
+    "pass": 1
+   },
+   {
+    "quote": "Is it possible for us to cooperate with EnCata’s team?",
+    "url": "https://www.encata.net/sme-development-services",
+    "pass": 1
+   },
+   {
+    "quote": "Is it possible to discuss the project with your technical team?",
+    "url": "https://www.encata.net/sme-development-services",
+    "pass": 1
+   },
+   {
+    "quote": "Do you write program code, either software or firmware?",
+    "url": "https://www.encata.net/sme-development-services",
+    "pass": 1
+   },
+   {
+    "quote": "Are there hardware engineers in your team?",
+    "url": "https://www.encata.net/sme-development-services",
+    "pass": 1
+   },
+   {
+    "quote": "We help hardware teams avoid costly PCB redesigns and integration delays by developing electronics with the entire product system in mind from the start. EnCata covers the full cycle – from electronic architecture and integration through to prototyping",
+    "url": "https://www.encata.net/services/custom-electronics-design",
+    "pass": 1
+   },
+   {
+    "quote": "We serve as your dedicated engineering team, eliminating the hassle of coordinating with various freelancers or companies.",
+    "url": "https://www.encata.net/services/custom-electronics-design",
+    "pass": 1
+   },
+   {
+    "quote": "We engineered a fully working custom cold storage system for digital asset custody in just 3 months. If your project demands that same level of speed and reliability, we're ready to prove it on your timeline.",
+    "url": "https://www.encata.net/services/custom-electronics-design",
+    "pass": 1
+   },
+   {
+    "quote": "Before layout starts, we flag any requirement outside our team's depth, whether it's a specific RF topology or a control loop we haven't built before, so you decide on a specialist before the design is locked, which eliminates any chance of redesign.",
+    "url": "https://www.encata.net/services/custom-electronics-design",
+    "pass": 1
+   },
+   {
+    "quote": "Test points, programming connectors, logs, firmware hooks, and debug access reduce the time spent finding hardware issues.",
+    "url": "https://www.encata.net/services/custom-electronics-design",
+    "pass": 1
+   },
+   {
+    "quote": "A system for analyzing the parameters of the vessel's movement",
+    "url": "https://www.encata.net/services/custom-electronics-design",
+    "pass": 1
+   },
+   {
+    "quote": "Heat Chamber Control Cabinet",
+    "url": "https://www.encata.net/services/custom-electronics-design",
+    "pass": 1
+   },
+   {
+    "quote": "EnCata developed a control cabinet that manages a heat chamber (60 °C heating, humidity, ventilation, safety) and integrates a cold chamber and chiller via RS-485 for one of its customers. The cabinet is part of a climate system designed for simulating extreme temperatures for firefighters.",
+    "url": "https://www.encata.net/services/custom-electronics-design",
+    "pass": 1
+   },
+   {
+    "quote": "successful crowdfunding campaigns",
+    "url": "https://www.encata.net/services/custom-electronics-design",
+    "pass": 1
+   },
+   {
+    "quote": "Repeated samples can be assembled, powered, tested, and debugged through a defined workflow",
+    "url": "https://www.encata.net/services/custom-electronics-design",
+    "pass": 1
+   },
+   {
+    "quote": "Assembled electronics batch (50–100 units / month), CE/FCC review, enclosure samples, packaging, logistics.",
+    "url": "https://www.encata.net/services/custom-electronics-design",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "This page is still under development. If you're interested in our experience in this field, please fill out the contact form and we’ll get back to you.",
+    "url": "https://www.encata.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Your request has been submitted! We shall contact you shortly",
+    "url": "https://www.encata.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Leave your contact details. We’ll explain how Discovery with EnCata works, what deliverables you receive, which cooperation model fits your stage, and how we identify hidden concept constraints before they turn into costly engineering work.",
+    "url": "https://www.encata.net/services/hardware-product-discovery",
+    "pass": 1
+   },
+   {
+    "quote": "This page is still under development. If you're interested in our experience in this field, please fill out the contact form and we’ll get back to you.",
+    "url": "https://www.encata.net/services/hardware-product-discovery",
+    "pass": 1
+   },
+   {
+    "quote": "This page is still under development. If you're interested in our experience in this field, please fill out the contact form and we’ll get back to you.",
+    "url": "https://www.encata.net/services/low-volume-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "This page is still under development. If you're interested in our experience in this field, please fill out the contact form and we’ll get back to you.",
+    "url": "https://www.encata.net/services/wireless-product-development",
+    "pass": 1
+   },
+   {
+    "quote": "This page is still under development. If you're interested in our experience in this field, please fill out the contact form and we’ll get back to you.",
+    "url": "https://www.encata.net/sme-development-services",
+    "pass": 1
+   },
+   {
+    "quote": "Your request has been submitted! We shall contact you shortly",
+    "url": "https://www.encata.net/sme-development-services",
+    "pass": 1
+   },
+   {
+    "quote": "For 15 years, we have been refining our internal processes and expanding our technology stack to tackle more complex embedded systems. The list below is not exhaustive, and you can always specify what you need for your project in the contact form.",
+    "url": "https://www.encata.net/services/custom-electronics-design",
+    "pass": 1
+   },
+   {
+    "quote": "This page is still under development. If you're interested in our experience in this field, please fill out the contact form and we’ll get back to you.",
+    "url": "https://www.encata.net/services/custom-electronics-design",
+    "pass": 1
+   },
+   {
+    "quote": "For 15 years, we have been refining our internal processes and expanding our technology stack to tackle more complex embedded systems. The list below is not exhaustive, and you can always specify what you need for your project in the contact form.",
+    "url": "https://www.encata.net/services/firmware-development-services",
+    "pass": 1
+   },
+   {
+    "quote": "This page is still under development. If you're interested in our experience in this field, please fill out the contact form and we’ll get back to you.",
+    "url": "https://www.encata.net/services/firmware-development-services",
+    "pass": 1
+   },
+   {
+    "quote": "This page is still under development. If you're interested in our experience in this field, please fill out the contact form and we’ll get back to you.",
+    "url": "https://www.encata.net/services/mechanical-engineering-services",
+    "pass": 1
+   },
+   {
+    "quote": "This page is still under development. If you're interested in our experience in this field, please fill out the contact form and we’ll get back to you.",
+    "url": "https://www.encata.net/services/industrial-design-services",
+    "pass": 1
+   },
+   {
+    "quote": "Who will we be our point of contact?",
+    "url": "https://www.encata.net/services/industrial-design-services",
+    "pass": 1
+   },
+   {
+    "quote": "We model the product with realistic loads, heat sources, flow rates, contacts, constraints, and material properties.",
+    "url": "https://www.encata.net/services/computer-simulations-services",
+    "pass": 1
+   },
+   {
+    "quote": "For 15 years, we have been refining our internal processes and expanding our engineering stack to solve complex hardware, industrial, and product development problems. The list below is not exhaustive, and you can always specify what you need for your project in the contact form.",
+    "url": "https://www.encata.net/services/computer-simulations-services",
+    "pass": 1
+   },
+   {
+    "quote": "Contact and fastening behavior",
+    "url": "https://www.encata.net/services/computer-simulations-services",
+    "pass": 1
+   },
+   {
+    "quote": "This page is still under development. If you're interested in our experience in this field, please fill out the contact form and we’ll get back to you.",
+    "url": "https://www.encata.net/services/computer-simulations-services",
+    "pass": 1
+   },
+   {
+    "quote": "Loads, heat sources, airflow, pressure, contact, and constraints define whether the model reflects real use.",
+    "url": "https://www.encata.net/services/computer-simulations-services",
+    "pass": 1
+   },
+   {
+    "quote": "Model realistic loads, heat sources, contacts, flow rates, vibration, or operating cycles at the subsystems level",
+    "url": "https://www.encata.net/services/computer-simulations-services",
+    "pass": 1
+   },
+   {
+    "quote": "We remove geometry that slows calculation but keep the features that control heat, stress, flow, or contact behavior.",
+    "url": "https://www.encata.net/services/computer-simulations-services",
+    "pass": 1
+   },
+   {
+    "quote": "This page is still under development. If you're interested in our experience in this field, please fill out the contact form and we’ll get back to you.",
+    "url": "https://www.encata.net/services/feasibility-study",
+    "pass": 1
+   },
+   {
+    "quote": "This page is still under development. If you're interested in our experience in this field, please fill out the contact form and we’ll get back to you.",
+    "url": "https://www.encata.net/services/proof-of-concept-prototyping",
+    "pass": 1
+   },
+   {
+    "quote": "Leave your contact details, and we’ll get back to you to explain what you can expect from working with EnCata: project outcomes, deliverables, cooperation models, and the next steps after your request.",
+    "url": "https://www.encata.net/services/hardware-prototype-development",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us about your product in the form below. We’ll contact you within 24 hours, review your current inputs, and help turn them into a clear technical brief within a week.",
+    "url": "https://www.encata.net/services/hardware-prototype-development",
+    "pass": 1
+   },
+   {
+    "quote": "This page is still under development. If you're interested in our experience in this field, please fill out the contact form and we’ll get back to you.",
+    "url": "https://www.encata.net/services/hardware-prototype-development",
+    "pass": 1
+   },
+   {
+    "quote": "This page is still under development. If you're interested in our experience in this field, please fill out the contact form and we’ll get back to you.",
+    "url": "https://www.encata.net/services/hardware-mvp-development",
+    "pass": 1
+   },
+   {
+    "quote": "This page is still under development. If you're interested in our experience in this field, please fill out the contact form and we’ll get back to you.",
+    "url": "https://www.encata.net/services/pilot-batch-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "This page is still under development. If you're interested in our experience in this field, please fill out the contact form and we’ll get back to you.",
+    "url": "https://www.encata.net/services/enclosure-design",
+    "pass": 1
+   },
+   {
+    "quote": "Your request has been submitted! We shall contact you shortly",
+    "url": "https://www.encata.net/services/hardware-development-services",
+    "pass": 1
+   },
+   {
+    "quote": "This page is still under development. If you're interested in our experience in this field, please fill out the contact form and we’ll get back to you.",
+    "url": "https://www.encata.net/services/power-electronics-battery-systems-development",
+    "pass": 1
+   },
+   {
+    "quote": "This page is still under development. If you're interested in our experience in this field, please fill out the contact form and we’ll get back to you.",
+    "url": "https://www.encata.net/services/design-for-manufacturing-and-assembly-services",
+    "pass": 1
+   },
+   {
+    "quote": "This page is still under development. If you're interested in our experience in this field, please fill out the contact form and we’ll get back to you.",
+    "url": "https://www.encata.net/services/jig-fixture-design",
+    "pass": 1
+   },
+   {
+    "quote": "Your request has been submitted! We shall contact you shortly",
+    "url": "https://www.encata.net/services/rapid-prototyping-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Your request has been submitted! We shall contact you shortly",
+    "url": "https://www.encata.net/about-encata",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us to know more",
+    "url": "https://www.encata.net/agile-product-development",
+    "pass": 1
+   },
+   {
+    "quote": "Your request has been submitted! We shall contact you shortly",
+    "url": "https://www.encata.net/agile-product-development",
+    "pass": 1
+   },
+   {
+    "quote": "This page is still under development. If you're interested in our experience in this field, please fill out the contact form and we’ll get back to you.",
+    "url": "https://www.encata.net/for-startups",
+    "pass": 1
+   },
+   {
+    "quote": "Your request has been submitted! We shall contact you shortly",
+    "url": "https://www.encata.net/for-startups",
+    "pass": 1
+   },
+   {
+    "quote": "A fast-growing car-sharing startup company contacted EnCata to design a special enclosure for its custom PCB electronics which would be able to sustain vibrations and sharp temperature changes within the range -40 …+85 deg. C. The device should be mounted inside a car engine compartment.",
+    "url": "https://www.encata.net/projects/ip-66-housing-for-a-car-sharing-company",
+    "pass": 1
+   },
+   {
+    "quote": "Your request has been submitted! We shall contact you shortly",
+    "url": "https://www.encata.net/projects/ip-66-housing-for-a-car-sharing-company",
+    "pass": 1
+   },
+   {
+    "quote": "Your request has been submitted! We shall contact you shortly",
+    "url": "https://www.encata.net/projects/laminar-flow-box-for-gmp-production-line",
+    "pass": 1
+   },
+   {
+    "quote": "Your request has been submitted! We shall contact you shortly",
+    "url": "https://www.encata.net/blog/minimal-post-processing-and-waste-free-production-encatas-expertise-in-plastic-parts-development-using-injection-molding",
+    "pass": 1
+   },
+   {
+    "quote": "Your request has been submitted! We shall contact you shortly",
+    "url": "https://www.encata.net/blog/essentials-of-the-definition-of-done-in-hardware-product-development",
+    "pass": 1
+   },
+   {
+    "quote": "Your request has been submitted! We shall contact you shortly",
+    "url": "https://www.encata.net/blog/things-to-follow-when-choosing-the-contractor-for-product-development",
+    "pass": 1
+   },
+   {
+    "quote": "Your request has been submitted! We shall contact you shortly",
+    "url": "https://www.encata.net/blog/how-to-handle-tough-deadlines-in-new-product-development",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせの前に、",
+    "url": "https://enkatahyakkajiten.blogspot.com/p/otoiawase.html",
+    "pass": 3
+   },
+   {
+    "quote": "todoslossoftware@gmail.com",
+    "url": "https://enkatahyakkajiten.blogspot.com/p/otoiawase.html",
+    "pass": 3
+   },
+   {
+    "quote": "どのようなお問い合わせに対応していますか?",
+    "url": "https://enkatahyakkajiten.blogspot.com/p/otoiawase.html",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://www.ipros.com/company/detail/2092478/category/",
+    "pass": 3
+   },
+   {
+    "quote": "各種産業機械や製品設計、回路・パターン設計、組込システム開発など、ハードウェアとソフトウェアの受託請負を行っております",
+    "url": "https://www.ipros.com/company/detail/2092478/category/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "【＠東欧・ベラルーシ国】ハード・ソフトの受託設計から、【＠日本国内】試作品製造・量産まで、ワンストップでものづくりを行っています",
+    "url": "https://www.ipros.com/company/detail/2092478/category/",
+    "pass": 3
+   },
+   {
+    "quote": "各種産業機械や民生品のハード・ソフトの設計から部品加工・試作・組立まで一貫して行います",
+    "url": "https://www.ipros.com/company/detail/2092478/category/",
+    "pass": 3
+   },
+   {
+    "quote": "短納期の単品小ロットから量産まで、多様なニーズにお応えいたします",
+    "url": "https://www.ipros.com/company/detail/2092478/category/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "エンカタの製品・サービス一覧｜イプロス — 京都・神奈川・石川に弊社グループ工場があるほか、確かな技を持つ各地の優良工場と提携しており、全国の企業様からご注文をいただいております。 短納期の単品小ロットから量産まで、多様なニーズにお応えいたします。 イプロスのイプロスのサイト説明",
+    "url": "https://www.ipros.com/company/detail/2092478/category/",
+    "pass": 3
+   },
+   {
+    "quote": "エンカタの製品・サービス一覧｜イプロスものづくり — May 12, 2021 · ご不便をおかけいたしますことをお詫び申し上げます】 各種産業機械や民生品のハード・ソフトの設計から部品加工・試作・組立まで一貫して行います。 2つの事業部が密に連携し、お客様のものづくりを強力にご支援いたします。",
+    "url": "https://mono.ipros.com/company/detail/2092478/category/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 – 株式会社エネチタコーポレートサイト会社概要 | 企業情報 | エン株式会社（en Inc.）エンカタ | 企業情報 | イプロスものづくり事業内容 | エノテカ株式会社 | コーポレートサイトDenkaの事業 | デンカ株式会社 — 株式会社エネチタの公式サイトです。会社概要、事業内容、店舗情報、イベント情報、採用情報などをご紹介します。 社名 エン株式会社（en Inc.） ※旧：エン・ジャパン株式会社 設立 2000年1月 資本金 11億9,499万円 2026年3月末現在 上場市場 東京証券取引所 プライム市場 証券コード：4849 事業内容 インターネットを活用したサービスの提供 ・求人／求職メディア ・人材紹介 ... May 12, 2021 · 現地勤務の日本人担当者がスムーズに業務を進めます。 【加工組立事業部】製造拠点：日本全国 半世紀に渡るものづくりを通し",
+    "url": "https://www.enechita.co.jp/about-enechita/company",
+    "pass": 3
+   },
+   {
+    "quote": "エンカタ | 企業情報 | イプロスものづくり事業内容 | エノテカ株式会社 | コーポレートサイトDenkaの事業 | デンカ株式会社 — May 12, 2021 · 現地勤務の日本人担当者がスムーズに業務を進めます。 【加工組立事業部】製造拠点：日本全国 半世紀に渡るものづくりを通して得たノウハウを活かし、ベテラン職人が部品加工から各種機械の組立・配線・搬入据付まで一気通貫で行います。 「ワインショップ事業」「EC事業」「BtoB事業」の国内3事業と海外展開を統括する「国際事業」。 4つの事業が互いに密に連携することでパワフルなシナジーが生まれています。 アセチレンブラック供給体制を強化 タイ合弁会社の生産プラントが竣工 ～年間11,000トンの生産能力を確保し、EV・再生可能エネルギー分野のグローバル需要拡大に対応～ 2026年11月16日 お知らせ 2026年度 第2四半期決算説",
+    "url": "https://mono.ipros.com/company/detail/2092478/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "kaki@フィナーレTOP100ラン中 on X: \"突如A2でエンカターーーイム！\" ... 突如A2でエンカターーーイム！ 03 Oct 2026 12:26:57",
+    "url": "https://x.com/kakikakikan/status/2106360356453126446",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.encata.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.encata.net/services/hardware-product-discovery",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.encata.net/services/low-volume-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.encata.net/services/wireless-product-development",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.encata.net/sme-development-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.encata.net/services/custom-electronics-design",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.encata.net/services/firmware-development-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.encata.net/services/mechanical-engineering-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.encata.net/services/industrial-design-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.encata.net/services/computer-simulations-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.encata.net/services/feasibility-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.encata.net/services/proof-of-concept-prototyping",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.encata.net/services/hardware-prototype-development",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.encata.net/services/hardware-mvp-development",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.encata.net/services/pilot-batch-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.encata.net/services/enclosure-design",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.encata.net/services/hardware-development-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.encata.net/services/power-electronics-battery-systems-development",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.encata.net/services/design-for-manufacturing-and-assembly-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.encata.net/services/jig-fixture-design",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.encata.net/services/rapid-prototyping-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.encata.net/about-encata",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.encata.net/agile-product-development",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.encata.net/for-startups",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.encata.net/projects/ip-66-housing-for-a-car-sharing-company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.encata.net/projects/laminar-flow-box-for-gmp-production-line",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.encata.net/blog/minimal-post-processing-and-waste-free-production-encatas-expertise-in-plastic-parts-development-using-injection-molding",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.encata.net/blog/essentials-of-the-definition-of-done-in-hardware-product-development",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.encata.net/blog/things-to-follow-when-choosing-the-contractor-for-product-development",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.encata.net/blog/how-to-handle-tough-deadlines-in-new-product-development",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/5dee491e57563e89be7a3e95/6ac658d9b8cb40ca0c278828_business-model-canvas-whiteboard-product-discovery-hero-bg.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/5dee491e57563e89be7a3e95/6ac65a70dc426737ee7f6f5f_laptop-toyota-way-triz-books-product-discovery-approach.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/5dee491e57563e89be7a3e95/6ac65aca5811cf90d987413f_why-encata-grounded-product-concept-device-sketch.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/5dee491e57563e89be7a3e95/6ac65b1d7c7639dd036b4df8_product-discovery-iceberg-diagram.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/5dee491e57563e89be7a3e95/6aa94e8aadd0e4dfadea8b99_wireless-hardware-pcb-production.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/5dee491e57563e89be7a3e95/6ab11eb8b637d87d341787b4_production-ready-cad-design-and-bom-handover.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/5dee491e57563e89be7a3e95/6abcd9d5104a35bd1964a581_industrial-product-design-concept-sketch-bg.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/5dee491e57563e89be7a3e95/6abcda3f8a33994ab8916cc0_icon-product-research-brief.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/5dee491e57563e89be7a3e95/6abcda662ba098ab476e3a1a_industrial-design-product-prototype-assembly.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/5dee491e57563e89be7a3e95/6abcdb29b35cdb9e762084fa_product-cmf-specification-design.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/5dee491e57563e89be7a3e95/6ac7a6c4f0f8b6d9c5b10594_icon-product-integration.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/5dee491e57563e89be7a3e95/6a394b495db9290fb741105e_production-icon.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.zen.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/company/detail/2092478/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://san-kk.co.jp/technical/item/test/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://engineer-mikata.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enoteca.jp/company/overview/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enechita.co.jp/about-enechita/company",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://enkatahyakkajiten.blogspot.com/p/otoiawase.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mikatag.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ennaka.com/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/kakikakikan/status/2106360356453126446",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "エンカタ 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.zen.co.jp/",
+    "https://www.ipros.com/company/detail/2092478/category/",
+    "https://san-kk.co.jp/technical/item/test/",
+    "https://mono.ipros.com/company/detail/2092478/category/",
+    "https://www.zen.co.jp/business/",
+    "https://denken-ec.com/trial/",
+    "https://ja.nc-net.or.jp/company/5288/product/detail/227563/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エンカタ 会社概要 事業内容",
+   "results": [
+    "https://engineer-mikata.com/company/",
+    "https://www.enoteca.jp/company/overview/index.html",
+    "https://www.enechita.co.jp/about-enechita/company",
+    "https://corp.en-japan.com/profile/outline.html",
+    "https://mono.ipros.com/company/detail/2092478/",
+    "https://www.enoteca.jp/business/",
+    "https://www.denka.co.jp/business/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エンカタ お問い合わせ メール",
+   "results": [
+    "https://enkatahyakkajiten.blogspot.com/p/otoiawase.html",
+    "https://mikatag.co.jp/contact/",
+    "https://ennaka.com/お問い合わせ/",
+    "https://jp.sencha.com/company/contact/",
+    "https://www.enkei.co.jp/contact/",
+    "https://www.keyence.co.jp/inquiry/",
+    "https://www.enoteca.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com エンカタ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com エンカタ",
+   "results": [
+    "https://x.com/kakikakikan/status/2106360356453126446",
+    "https://x.com/onenonly_tokyo/status/2011966758446571642",
+    "https://x.com/EAK_katame/status/2094113055307379110",
+    "https://x.com/ho_ne_yukai/status/2126663978764169488",
+    "https://x.com/nekura2015von/status/2078511334489284885",
+    "https://x.com/yamadajapan2008/status/2036063258101305495",
+    "https://x.com/EAK_katame/status/2092985001713480058"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com エンカタ",
+   "results": [
+    "https://jp.linkedin.com/company/en-inc",
+    "https://za.linkedin.com/company/linkedin",
+    "https://za.linkedin.com/company/mibfa",
+    "https://www.linkedin.com/",
+    "https://www.linkedin.com/jobs/マルカタエン-jobs",
+    "https://jp.linkedin.com/company/en-world",
+    "https://ps.linkedin.com/in/tabarak-zitawi"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com エンカタ",
+   "results": [
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/yoshiyuki.kitazato.7/",
+    "https://www.facebook.com/nutriofficial/",
+    "https://www.facebook.com/hatasoni/",
+    "https://www.facebook.com/shimizukikaku/",
+    "https://www.facebook.com/shinkageryuhyoho.marobashi/photos/本伝及び内伝でやっている太刀カタの名称外伝試合勢法でよく出てくる技の名称相架返しや相架流し等々その他技の名称エンカイカボク等々や構えの名称これらをほんのちょぴっ/1588930823140018/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エンカタ note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/sadaaki",
+    "https://note.com/apt_ruff1821",
+    "https://engineer-mikata.com/company/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エンカタ X 投稿",
+   "results": [
+    "https://x.com/ennkato",
+    "https://x.com/Salt_cb/status/2116481962479403379",
+    "https://digirise.ai/chaen-ai-lab/x/",
+    "https://www.koukoku.jp/service/suketto/marketer/learn/【x｜投稿作成】xで投稿してみよう/",
+    "https://help.x.com/ja/using-x/how-to-post",
+    "https://note.com/mgane/n/n1c0d7384c8a0",
+    "https://note.com/aoashi_xlab/n/n4eba2bcad559"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部10頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部10頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部10頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部10頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部10頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部10頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部10頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部10頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部10頁・検索9回）"
+ }
+}

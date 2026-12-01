@@ -1,0 +1,780 @@
+{
+ "name": "株式会社エクシール 本社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T04:50:48.257843+00:00",
+ "official_url": "https://www.exseal.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役社長",
+    "value": "江端　秀人",
+    "url": "https://www.exseal.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒501-3771 岐阜県美濃市大矢田277-1",
+    "url": "https://www.exseal.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "ウレタンゲルを使用した製品の企画・開発・販売、シール・ラベル印刷、クリスタルドームの受注加工",
+    "url": "https://www.exseal.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "海外製の搬送ケースの課題である、信頼性、ロット、価格を解決し、さらにシリコーンの転写を抑えるノンシリコーン仕様を実現した製品を半導体メーカー様と一緒に作り上げました",
+    "url": "https://www.exseal.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "靴底、台車、車両向けに加え、衣類に付着した毛髪や、エアシャワー内のほこり除去製品も取り揃えております",
+    "url": "https://www.exseal.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体業界向け精密部品搬送ケースや計測機器などの防振、地震対策向けの製品を取り揃えております",
+    "url": "https://www.exseal.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ウレタンの持つ柔軟性、粘着性を活かし、他の素材では実現できない製品を製造・販売しております",
+    "url": "https://www.exseal.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自社製品を販売するメーカーとしての側面を持ちながらお客様のご要望に合わせたオーダーメイドのご注文まで、幅広い業界でお使いいただいております",
+    "url": "https://www.exseal.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ウレタンゲルを使用した製品の企画・開発・販売、シール・ラベル印刷、クリスタルドームの受注加工",
+    "url": "https://www.exseal.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ウレタンゲル製品カタログ創刊、 カタログとネットによる自社通販を開始",
+    "url": "https://www.exseal.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "エクシールでは「製造工場向けクリーン用品」「精密部品製造工場向け製品」「警察向け製品」「人肌のゲル用品」の",
+    "url": "https://www.exseal.co.jp/develop/",
+    "pass": 1
+   },
+   {
+    "quote": "精密部品製造工場向け製品では、ウレタンゲルのやわらかさと自己粘着性を生かし、精密デバイスの搬送ケースやプリント基板などのゴミを取る異物採取用粘着ペンなどの開発、製造、販売をしています",
+    "url": "https://www.exseal.co.jp/develop/",
+    "pass": 1
+   },
+   {
+    "quote": "他社の製品から変えたところ、シロキサン検出量が問題ないレベルまで抑えられた",
+    "url": "https://www.exseal.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "【重要】※神戸エリアのお客様へ※「人肌のゲル原液・造形」製品の送料に関して",
+    "url": "https://www.exseal.co.jp/blog/category/taxonomy-02/",
+    "pass": 1
+   },
+   {
+    "quote": "UV-328の禁止物質追加における製品変更について",
+    "url": "https://www.exseal.co.jp/blog/category/taxonomy-02/",
+    "pass": 1
+   },
+   {
+    "quote": "ウレタンゲルを中心に製造業、食品業界、半導体業界、医療業界などに向けて製品開発・販売を行っております",
+    "url": "https://www.exseal.co.jp/blog/taxonomy-02/21628/",
+    "pass": 1
+   },
+   {
+    "quote": "【重要】※神戸エリアのお客様へ※「人肌のゲル原液・造形」製品の送料に関して",
+    "url": "https://www.exseal.co.jp/blog/taxonomy-02/17370/",
+    "pass": 1
+   },
+   {
+    "quote": "ウレタンゲルを中心に製造業、食品業界、半導体業界、医療業界などに向けて製品開発・販売を行っております",
+    "url": "https://www.exseal.co.jp/blog/taxonomy-02/17370/",
+    "pass": 1
+   },
+   {
+    "quote": "UV-328の禁止物質追加における製品変更について",
+    "url": "https://www.exseal.co.jp/blog/taxonomy-02/14501/",
+    "pass": 1
+   },
+   {
+    "quote": "この度、一部製品に使用されておりますUV-328の廃番に伴い、今後代替の材料を使用させていただくこととなりました",
+    "url": "https://www.exseal.co.jp/blog/taxonomy-02/14501/",
+    "pass": 1
+   },
+   {
+    "quote": "禁止物質追加における材料変更対象製品一覧表（書類No.20240401-001～004）",
+    "url": "https://www.exseal.co.jp/blog/taxonomy-02/14501/",
+    "pass": 1
+   },
+   {
+    "quote": "ウレタンゲルを中心に製造業、食品業界、半導体業界、医療業界などに向けて製品開発・販売を行っております",
+    "url": "https://www.exseal.co.jp/blog/taxonomy-02/14501/",
+    "pass": 1
+   },
+   {
+    "quote": "すでにこちらのお客様の本社工場ではエクシール製品の導入実績があり、問題なく運用できていたため、新工場でもエアシャワー内にて製品の導入を検討されていました",
+    "url": "https://www.exseal.co.jp/blog/taxonomy-03/17097/",
+    "pass": 1
+   },
+   {
+    "quote": "ウレタンゲルを中心に製造業、食品業界、半導体業界、医療業界などに向けて製品開発・販売を行っております",
+    "url": "https://www.exseal.co.jp/blog/taxonomy-03/17097/",
+    "pass": 1
+   },
+   {
+    "quote": "実際に製品を導入いただいているお客様の事例を中心にお伝えできればと思います",
+    "url": "https://www.exseal.co.jp/blog/taxonomy-03/7631/",
+    "pass": 1
+   },
+   {
+    "quote": "作業着でエアシャワーを使用した時の各製品の異物の付着した量を清浄度で確認しました",
+    "url": "https://www.exseal.co.jp/products-page_dustcatcher/",
+    "pass": 1
+   },
+   {
+    "quote": "実際に製品を導入いただいているお客様の事例を中心にお伝えできればと思います",
+    "url": "https://www.exseal.co.jp/blog/taxonomy-07/5739/",
+    "pass": 1
+   },
+   {
+    "quote": "禁止物質追加における材料変更対象製品一覧表",
+    "url": "https://www.exseal.co.jp/pdf/news-changes_202311-02.pdf",
+    "pass": 2
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "ウレタン樹脂の特性を活かした、やわらかな医療モデル、ファントムモデルの作製、自身で作製できる樹脂の販売を行っています",
+    "url": "https://www.exseal.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "※設置には塗床や樹脂床が適していますが、材質によっては平らな床でも設置が難しい場合がございますので設置前に一度サンプルでご確認ください",
+    "url": "https://www.exseal.co.jp/products-page_liftmat/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作品は1個から制作可能です",
+    "url": "https://www.exseal.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品は1個から制作可能です",
+    "url": "https://www.exseal.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自社製品を販売するメーカーとしての側面を持ちながらお客様のご要望に合わせたオーダーメイドのご注文まで、幅広い業界でお使いいただいております",
+    "url": "https://www.exseal.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品は1個から制作可能です",
+    "url": "https://www.exseal.co.jp/develop/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品は1個から制作可能です",
+    "url": "https://www.exseal.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "金額が高く、小ロット対応も受けてもらえない",
+    "url": "https://www.exseal.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "10個の小ロットから購入できる",
+    "url": "https://www.exseal.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品は1個から制作可能です",
+    "url": "https://www.exseal.co.jp/blog/category/taxonomy-02/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品は1個から制作可能です",
+    "url": "https://www.exseal.co.jp/blog/taxonomy-02/21628/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品は1個から制作可能です",
+    "url": "https://www.exseal.co.jp/blog/category/taxonomy-01/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品は1個から制作可能です",
+    "url": "https://www.exseal.co.jp/blog/taxonomy-02/17370/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品は1個から制作可能です",
+    "url": "https://www.exseal.co.jp/blog/taxonomy-02/14501/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品は1個から制作可能です",
+    "url": "https://www.exseal.co.jp/blog/category/taxonomy-13/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品は1個から制作可能です",
+    "url": "https://www.exseal.co.jp/blog/category/taxonomy-47/taxonomy-26/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品は1個から制作可能です",
+    "url": "https://www.exseal.co.jp/products-page_stepmat/",
+    "pass": 1
+   },
+   {
+    "quote": "設置場所に合わせてカット加工・特注サイズの作製も可能です",
+    "url": "https://www.exseal.co.jp/products-page_stepmat/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品は1個から制作可能です",
+    "url": "https://www.exseal.co.jp/products-page_dustcatcher/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品は1個から制作可能です",
+    "url": "https://www.exseal.co.jp/products-page_liftmat/",
+    "pass": 1
+   },
+   {
+    "quote": "設置場所に合わせてカット加工・特注サイズの作製も可能です",
+    "url": "https://www.exseal.co.jp/products-page_liftmat/",
+    "pass": 1
+   },
+   {
+    "quote": "場内は大変綺麗で一見、何も問題が無いように思いましたが、荷受場付近の床にタイヤ痕が数多く付着しており、砂も少量床に落ちておりました",
+    "url": "https://www.exseal.co.jp/blog/taxonomy-07/5739/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "半導体業界において、精密部品を搬送する際に破損などのトラブルが付き纏います",
+    "url": "https://www.exseal.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "海外製の搬送ケースの課題である、信頼性、ロット、価格を解決し、さらにシリコーンの転写を抑えるノンシリコーン仕様を実現した製品を半導体メーカー様と一緒に作り上げました",
+    "url": "https://www.exseal.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体業界向け精密部品搬送ケースや計測機器などの防振、地震対策向けの製品を取り揃えております",
+    "url": "https://www.exseal.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ウレタン樹脂の特性を活かした、やわらかな医療モデル、ファントムモデルの作製、自身で作製できる樹脂の販売を行っています",
+    "url": "https://www.exseal.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "従来の粘着マットや粘着ローラーを圧倒する除去率で、食品工場や半導体工場、製薬工場など製造工場の安全を守り抜きます",
+    "url": "https://www.exseal.co.jp/develop/",
+    "pass": 1
+   },
+   {
+    "quote": "医療、フィギュア向け",
+    "url": "https://www.exseal.co.jp/develop/",
+    "pass": 1
+   },
+   {
+    "quote": "医療用触診モデルやフィギュアの作製に最適な素材です",
+    "url": "https://www.exseal.co.jp/develop/",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場の透析器から工場機械、研究施設の測定機器まで地震対策としてご使用可能",
+    "url": "https://www.exseal.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "ウレタンゲルを中心に製造業、食品業界、半導体業界、医療業界などに向けて製品開発・販売を行っております",
+    "url": "https://www.exseal.co.jp/blog/taxonomy-02/21628/",
+    "pass": 1
+   },
+   {
+    "quote": "第2回［九州］半導体産業展に出展いたします",
+    "url": "https://www.exseal.co.jp/blog/category/taxonomy-01/",
+    "pass": 1
+   },
+   {
+    "quote": "第1回［九州］半導体産業展に出展します",
+    "url": "https://www.exseal.co.jp/blog/taxonomy-02/17370/",
+    "pass": 1
+   },
+   {
+    "quote": "ウレタンゲルを中心に製造業、食品業界、半導体業界、医療業界などに向けて製品開発・販売を行っております",
+    "url": "https://www.exseal.co.jp/blog/taxonomy-02/17370/",
+    "pass": 1
+   },
+   {
+    "quote": "ウレタンゲルを中心に製造業、食品業界、半導体業界、医療業界などに向けて製品開発・販売を行っております",
+    "url": "https://www.exseal.co.jp/blog/taxonomy-02/14501/",
+    "pass": 1
+   },
+   {
+    "quote": "ウレタンゲルを中心に製造業、食品業界、半導体業界、医療業界などに向けて製品開発・販売を行っております",
+    "url": "https://www.exseal.co.jp/blog/taxonomy-03/17097/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "【重要】※神戸エリアのお客様へ※「人肌のゲル原液・造形」製品の送料に関して",
+    "url": "https://www.exseal.co.jp/blog/category/taxonomy-02/",
+    "pass": 1
+   },
+   {
+    "quote": "【重要】※神戸エリアのお客様へ※「人肌のゲル原液・造形」製品の送料に関して",
+    "url": "https://www.exseal.co.jp/blog/taxonomy-02/17370/",
+    "pass": 1
+   },
+   {
+    "quote": "粉末スープを製造していると、",
+    "url": "https://www.exseal.co.jp/blog/taxonomy-03/17097/",
+    "pass": 1
+   },
+   {
+    "quote": "食品製造業の方、粉末を取り扱う方に加えて、異物混入にお困りの方や社員の衛生に対する意識づけをしたい方など、是非とも参考にしてみてくださいね",
+    "url": "https://www.exseal.co.jp/blog/taxonomy-03/17097/",
+    "pass": 1
+   },
+   {
+    "quote": "試験方法：ATP (+AMP) ふき取り検査",
+    "url": "https://www.exseal.co.jp/products-page_stepmat/",
+    "pass": 1
+   },
+   {
+    "quote": "試験方法：90°ピールにおける粘着力試験／ATP (+AMP) ふき取り検査",
+    "url": "https://www.exseal.co.jp/products-page_stepmat/",
+    "pass": 1
+   },
+   {
+    "quote": "試験方法 ：ATP (+AMP) ふき取り検査",
+    "url": "https://www.exseal.co.jp/products-page_dustcatcher/",
+    "pass": 1
+   },
+   {
+    "quote": "試験方法：ATP (+AMP) ふき取り検査",
+    "url": "https://www.exseal.co.jp/products-page_liftmat/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "ご不明な点等ございましたら、営業部または業務課までお問い合わせいただけますと幸いに存じます",
+    "url": "https://www.exseal.co.jp/blog/taxonomy-02/14501/",
+    "pass": 1
+   },
+   {
+    "quote": "電話でお問い合わせをいただいてから、実際に工場を訪問してエアシャワー内を計測",
+    "url": "https://www.exseal.co.jp/blog/taxonomy-03/17097/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.exseal.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exseal.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exseal.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exseal.co.jp/develop/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exseal.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exseal.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exseal.co.jp/blog/category/taxonomy-02/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exseal.co.jp/develop/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exseal.co.jp/blog/taxonomy-02/21628/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exseal.co.jp/blog/category/taxonomy-01/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exseal.co.jp/blog/taxonomy-02/17370/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exseal.co.jp/blog/taxonomy-02/14501/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exseal.co.jp/blog/category/taxonomy-13/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exseal.co.jp/blog/category/taxonomy-47/taxonomy-26/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exseal.co.jp/blog/taxonomy-03/17097/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exseal.co.jp/blog/taxonomy-03/7631/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exseal.co.jp/products-page_stepmat/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exseal.co.jp/products-page_dustcatcher/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exseal.co.jp/products-page_liftmat/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exseal.co.jp/blog/taxonomy-07/5739/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.exseal.co.jp/pdf/news-changes_202311-02.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.exseal.co.jp/media-091/wp-content/uploads/2022/08/img_sub_header_products.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.exseal.co.jp/media-091/wp-content/uploads/2022/08/img_products_02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.exseal.co.jp/media-091/wp-content/uploads/2024/06/product_gelbase-v.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.exseal.co.jp/media-091/wp-content/uploads/2022/08/img_products_03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.exseal.co.jp/media-091/wp-content/uploads/2022/08/img_products_04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.exseal.co.jp/media-091/wp-content/uploads/2022/08/img_products_05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.exseal.co.jp/media-091/wp-content/uploads/2022/08/img_products_06.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.exseal.co.jp/media-091/wp-content/uploads/2022/12/product.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/E_(kana)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%87",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/E",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/E_(kana)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%87",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/E",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/E_(kana)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%87",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/E",
+    "status": "http_429",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "エクシール 本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://en.wikipedia.org/wiki/E_(kana)",
+    "https://ja.wikipedia.org/wiki/ぇ",
+    "https://ja.wikipedia.org/wiki/E",
+    "https://jpnculture.net/ei/",
+    "https://en.wiktionary.org/wiki/エ",
+    "https://www.youtube.com/watch?v=vobbbJcp_DM",
+    "https://www.youtube.com/watch?v=jwmPddcuy6o",
+    "https://jisho.org/search/え",
+    "https://kanjikana.com/en/katakana/エ",
+    "https://www.tokiniandy.com/tokini-japanese-kana/e"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "エクシール 本社 会社概要 事業内容",
+   "results": [
+    "https://en.wikipedia.org/wiki/E_(kana)",
+    "https://ja.wikipedia.org/wiki/ぇ",
+    "https://ja.wikipedia.org/wiki/E",
+    "https://jpnculture.net/ei/",
+    "https://en.wiktionary.org/wiki/エ",
+    "https://www.youtube.com/watch?v=vobbbJcp_DM",
+    "https://www.youtube.com/watch?v=jwmPddcuy6o",
+    "https://jisho.org/search/え",
+    "https://kanjikana.com/en/katakana/エ",
+    "https://www.tokiniandy.com/tokini-japanese-kana/e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "エクシール 本社 お問い合わせ メール",
+   "results": [
+    "https://en.wikipedia.org/wiki/E_(kana)",
+    "https://ja.wikipedia.org/wiki/ぇ",
+    "https://ja.wikipedia.org/wiki/E",
+    "https://jpnculture.net/ei/",
+    "https://en.wiktionary.org/wiki/エ",
+    "https://www.youtube.com/watch?v=vobbbJcp_DM",
+    "https://www.youtube.com/watch?v=jwmPddcuy6o",
+    "https://jisho.org/search/え",
+    "https://kanjikana.com/en/katakana/エ",
+    "https://www.tokiniandy.com/tokini-japanese-kana/e"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com エクシール 本社",
+   "results": [
+    "https://en.wikipedia.org/wiki/E_(kana)",
+    "https://ja.wikipedia.org/wiki/ぇ",
+    "https://ja.wikipedia.org/wiki/E",
+    "https://jpnculture.net/ei/",
+    "https://en.wiktionary.org/wiki/エ",
+    "https://www.youtube.com/watch?v=vobbbJcp_DM",
+    "https://www.youtube.com/watch?v=jwmPddcuy6o",
+    "https://jisho.org/search/え",
+    "https://kanjikana.com/en/katakana/エ",
+    "https://www.tokiniandy.com/tokini-japanese-kana/e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com エクシール 本社",
+   "results": [
+    "https://en.wikipedia.org/wiki/E_(kana)",
+    "https://ja.wikipedia.org/wiki/ぇ",
+    "https://ja.wikipedia.org/wiki/E",
+    "https://jpnculture.net/ei/",
+    "https://en.wiktionary.org/wiki/エ",
+    "https://www.youtube.com/watch?v=vobbbJcp_DM",
+    "https://www.youtube.com/watch?v=jwmPddcuy6o",
+    "https://jisho.org/search/え",
+    "https://kanjikana.com/en/katakana/エ",
+    "https://www.tokiniandy.com/tokini-japanese-kana/e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com エクシール 本社",
+   "results": [
+    "https://en.wikipedia.org/wiki/E_(kana)",
+    "https://ja.wikipedia.org/wiki/ぇ",
+    "https://ja.wikipedia.org/wiki/E",
+    "https://jpnculture.net/ei/",
+    "https://en.wiktionary.org/wiki/エ",
+    "https://www.youtube.com/watch?v=vobbbJcp_DM",
+    "https://www.youtube.com/watch?v=jwmPddcuy6o",
+    "https://jisho.org/search/え",
+    "https://kanjikana.com/en/katakana/エ",
+    "https://www.tokiniandy.com/tokini-japanese-kana/e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com エクシール 本社",
+   "results": [
+    "https://en.wikipedia.org/wiki/E_(kana)",
+    "https://ja.wikipedia.org/wiki/ぇ",
+    "https://ja.wikipedia.org/wiki/E",
+    "https://jpnculture.net/ei/",
+    "https://en.wiktionary.org/wiki/エ",
+    "https://www.youtube.com/watch?v=vobbbJcp_DM",
+    "https://www.youtube.com/watch?v=jwmPddcuy6o",
+    "https://jisho.org/search/え",
+    "https://kanjikana.com/en/katakana/エ",
+    "https://www.tokiniandy.com/tokini-japanese-kana/e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "エクシール 本社 note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/E_(kana)",
+    "https://ja.wikipedia.org/wiki/ぇ",
+    "https://ja.wikipedia.org/wiki/E",
+    "https://jpnculture.net/ei/",
+    "https://en.wiktionary.org/wiki/エ",
+    "https://www.youtube.com/watch?v=vobbbJcp_DM",
+    "https://www.youtube.com/watch?v=jwmPddcuy6o",
+    "https://jisho.org/search/え",
+    "https://kanjikana.com/en/katakana/エ",
+    "https://www.tokiniandy.com/tokini-japanese-kana/e"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "エクシール 本社 X 投稿",
+   "results": [
+    "https://en.wikipedia.org/wiki/E_(kana)",
+    "https://ja.wikipedia.org/wiki/ぇ",
+    "https://ja.wikipedia.org/wiki/E",
+    "https://jpnculture.net/ei/",
+    "https://en.wiktionary.org/wiki/エ",
+    "https://www.youtube.com/watch?v=vobbbJcp_DM",
+    "https://www.youtube.com/watch?v=jwmPddcuy6o",
+    "https://jisho.org/search/え",
+    "https://kanjikana.com/en/katakana/エ",
+    "https://www.tokiniandy.com/tokini-japanese-kana/e"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像9件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像9件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式20頁／PDF・画像9件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式20頁／PDF・画像9件／外部9頁・検索9回）"
+ }
+}

@@ -1,0 +1,1784 @@
+{
+ "name": "フィギュア・造形製作",
+ "en": "garage kit figure maker",
+ "aliases": [
+  "ガレージキット",
+  "造形"
+ ],
+ "context": "A条件。光造形プリンターの個人・小規模事業者",
+ "kind": "market",
+ "researched_at": "2026-12-01T05:25:41.261321+00:00",
+ "evidence": {
+  "項目4_比較相手": [
+   {
+    "quote": "以降多くの企業や団体・施設とのコラボレーションを積極的に行い、文化財をはじめ多彩な領域に広がる“ミュージアムフィギュアの確立、そしてアートの領域にも達する造形作家達の作品群など「フィギュアメーカーといえば・・・」 で思いつく第一起想メーカーとして、消費者にとってのマインドシェアナンバーワンフィギュアメーカーとなっています",
+    "url": "https://kaiyodo.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "当記事では、3Dプリンターで作るオリジナルノベルティが選ばれる理由、アイデア事例、価格、納期、製作の流れを徹底解説しています",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "COCONARA（ココナラ）は他のサービスとは少し趣が異なり、スキルシェアプラットフォーム上で提供される3Dプリント代行サービスです",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "式場での演出や記念品として人気が高く、大切な人への贈り物として選ばれることも少なくありません",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "pass": 3
+   }
+  ],
+  "項目5_選ばれない理由": [
+   {
+    "quote": "先鋭的な企画と、リアルで躍動感溢れる独自の造形表現により生み出されるフィギュアにはファンやコレクターも多く、国内にと どまらず、海外でも高い評価を得る",
+    "url": "https://kaiyodo.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "大型立体造形物は、高い3D技術を誇るロイスエンタテインメントにご依頼ください",
+    "url": "https://ogatazokei.com/",
+    "pass": 3
+   },
+   {
+    "quote": "3D技術で作った原型をもとに、非常に高い強度を誇るＦＲＰ（ガラス繊維強化プラスチック）で造形いたします",
+    "url": "https://ogatazokei.com/",
+    "pass": 3
+   },
+   {
+    "quote": "大型造形物は一般的に、耐候性の高いウレタン塗料で塗装します",
+    "url": "https://ogatazokei.com/",
+    "pass": 3
+   },
+   {
+    "quote": "この場合、他の角度から見た時、いびつな形状になる可能性が高いです",
+    "url": "https://ogatazokei.com/",
+    "pass": 3
+   },
+   {
+    "quote": "原型制作進行をサポートしつつ、",
+    "url": "https://www.mic-jpn.com/",
+    "pass": 3
+   },
+   {
+    "quote": "イベント参加を軸に、自分の目標を設定し前期で学んだ技術を高いレベル上げることを目指します",
+    "url": "https://www.tdg.ac.jp/department/figure/",
+    "pass": 3
+   },
+   {
+    "quote": "業界との結びつきが強い本校なので、しっかりとした就職サポートでフォローしています",
+    "url": "https://www.tdg.ac.jp/department/figure/",
+    "pass": 3
+   },
+   {
+    "quote": "完成後は、専用ソフトを使わずに内容を確認できるプレビュー画像をお届けします",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリント後には、接着や研磨、塗装といった仕上げ加工を行うことで、完成度の高い製品に近づけられます",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "「3Dが、3日で目の前に！」をキャッチフレーズに、スピーディーな対応と高い技術力を兼ね備えています",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "顔写真や資料をもとに人物の特徴を反映したフィギュアを制作し、高い再現性を強みとしています",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "50年以上にわたり玩具製造の実績を積み重ね、国内外の生産体制を活かした高いコスト対応力を強みとしています",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "射出成形のような大規模生産には向かないものの、小ロットや多品種展開では初期費用を抑えながら高い自由度で製作できる点が大きな強みです",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "外注で治具を作る流れやよくある失敗と対策も紹介するので、治具の内製化や外注を検討している方は参考にしてください",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "フルカラー3Dプリントサービスは、外観品質を重視する試作や展示用途で高い効果を発揮しますが、造形方式対応素材後加工範囲は事業者ごとに異なるため、価格と納期を含めた総合的な比較が重要です",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "光造形ならではの精巧な造形と、自社工場による安定供給で、製造業の試作プロジェクトを強力にサポートしてくれるでしょう",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "大手サービスらしくサポート体制も整っており、初めての外注でも安心して依頼できるでしょう",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "RICOH（リコー）は、カメラや複合機で有名な大手メーカーですが、その高い技術力を活かして3Dプリンター出力サービスにも参入しています",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "他にもリコーは長年の製造ノウハウを活かした技術コンサルティングも提供しており、造形データの改良提案や適切な材料選定のアドバイスなど、単なる出力代行の枠を超えたサポートが受けられます",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "難易度の高い精密部品の造形や、機能部品の強度検証用試作など、「失敗が許されない」プロジェクトで頼れるサービスと言えるでしょう",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "そのため造形ノウハウが豊富で、初めて利用する企業に対しても適切なアドバイスやサポートを提供してくれます",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "使用しているのはStratasys社の業務用FDMプリンターなど、溶解ABS造形のトップクラス機で、サポート材も60℃の温水で溶解できる専用素材を使用するため、細部まで綺麗に仕上がるのが利点です",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "ABSは強度と耐熱性に優れ、機能検証用の試作部品として需要が高い材料です",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "ツクルスではそのABS造形ノウハウを活かし、「肉厚○mm以上でないと変形しやすい」「この形状ならサポート配置はこうする」といった実践的なアドバイスも提供してくれます",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "また、関連サービスとして3Dスキャンや造形コンサルティングも行っており、一貫して試作をサポートできる体制です",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "評価システムやレビューが公開されているので、依頼前に過去の実績や評判をしっかり確認することが大切です",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "一方、実際に機械の機能部品として使用する実用部品や、医療用模型のように高精度が要求される用途では、強度・精度の高い材料や方式を使う必要があるため価格が上がります",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "一方、ナイロン（PA）樹脂やカーボンファイバー強化樹脂など機能性の高い材料になると単価が上がり、造形物によっては数万円の費用となる場合もあります",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "また、大型造形では途中でサポート材を大量に使用したり、造形後の後処理に手間がかかったりすることも価格上昇の要因です",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "たとえば金属造形品の応力除去焼鈍や、精密部品のサポート除去・表面仕上げなど、完成度を高めるために避けられない工程もあります",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、専門の制作会社に依頼すれば、デザインから造形・塗装までプロの手で仕上げてもらえるため、完成度の高い作品を手にすることも可能です",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "pass": 3
+   },
+   {
+    "quote": "専門業者に依頼する方法では、プロが造形から彩色まで仕上げてくれるため、完成度の高いフィギュアが手に入ります",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "pass": 3
+   },
+   {
+    "quote": "特に、プロダクト開発の初期段階での「アイデア具現化」から「実用レベルの試作」までをサポートする体制が整っており、スタートアップや研究開発部門からの高い支持を得ています",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "pass": 3
+   },
+   {
+    "quote": "初めての3Dコンテンツプロジェクト、失敗したくないご担当者様のために、3Dコンテンツプロジェクト実践ガイド(無料)をご用意しました",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "pass": 3
+   },
+   {
+    "quote": "依頼の流れや費用相場、失敗しない業者選びのポイントを押さえれば、初めてでも安心して理想のフィギュアを形にできるでしょう",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "pass": 3
+   },
+   {
+    "quote": "完成イメージはプレビュー画像で共有され、多くの制作会社では数回まで無料で修正に対応しています",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "pass": 3
+   },
+   {
+    "quote": "業務用の高性能な3Dプリンターを使い、細部まで再現性の高い造形を行う制作会社が多く見られます",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "pass": 3
+   },
+   {
+    "quote": "失敗しない依頼先を選ぶには、見た目の価格だけでなく、いくつかの観点を比較することが大切です",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "pass": 3
+   },
+   {
+    "quote": "本記事では、3dプリンターでフィギュアを依頼する方法から、依頼から納品までの流れ、費用相場、失敗しない依頼先の選び方まで解説しました",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "pass": 3
+   },
+   {
+    "quote": "メリットや活用事例、機種の選び方、補助金を使った手順を整理し、教育現場で失敗しない進め方がわかります",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "pass": 3
+   },
+   {
+    "quote": "どの機種でも、一体で出力できるかはサポートを含めてスライサーで確認します",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "pass": 3
+   },
+   {
+    "quote": "購入条件・国内サポート・納期を確認してから選ぶ",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "pass": 3
+   },
+   {
+    "quote": "本体とサポートを2ノズルで使い分け",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "pass": 3
+   },
+   {
+    "quote": "材料同士の接着性や印刷温度、対応するサポート材には条件があります",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "pass": 3
+   },
+   {
+    "quote": "ヘルメットやコスプレ小道具は、実際の3Dデータをスライサーで確認し、向きやサポートを含めて造形範囲に収まるか判断してください",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "pass": 3
+   },
+   {
+    "quote": "AMSを含む設置場所と、使用するフィラメント・サポート材を合わせて準備してください",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "pass": 3
+   },
+   {
+    "quote": "で、補助ノズルからPVAなどの水溶性サポート材を出力し、造形後にサポートを剥がしやすくできます",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "pass": 3
+   },
+   {
+    "quote": "FDM方式の課題だったサポート除去の手間が軽くなり、複雑な形状も仕上がりが整います",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "pass": 3
+   },
+   {
+    "quote": "X2Dで水溶性サポートを使うなら",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "pass": 3
+   },
+   {
+    "quote": "X2Dは補助ノズルでPVAなどの水溶性サポート材を出力できます",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "pass": 3
+   },
+   {
+    "quote": "Bambu Lab PVA 水溶性サポート材",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "pass": 3
+   },
+   {
+    "quote": "水に浸して溶かして除去できる、サポート専用のフィラメントです",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "pass": 3
+   },
+   {
+    "quote": "X2Dのように本体とサポートで材料を使い分ける造形で、本体材と組み合わせて使います",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "pass": 3
+   },
+   {
+    "quote": "デュアルノズルで本体用とサポート用などの材料を使い分けたい方",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "pass": 3
+   },
+   {
+    "quote": "本体材料とサポート材料を分ける造形を検討できる",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "pass": 3
+   }
+  ],
+  "項目7_払う額": [
+   {
+    "quote": "造形作家BOMEが原型を手がけたアーティスト村上隆氏の作品「MissKo2」等身大フィギュアが、世界最大のオークション「クリスティーズニューヨーク」で約7000万円にて落札",
+    "url": "https://kaiyodo.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "標準レベル1人日3万円～",
+    "url": "https://ogatazokei.com/",
+    "pass": 3
+   },
+   {
+    "quote": "上級レベル1人日4万円～",
+    "url": "https://ogatazokei.com/",
+    "pass": 3
+   },
+   {
+    "quote": "３Ｄスキャナーの種類によって、別途３Ｄスキャン料金（５万円～）が発生します",
+    "url": "https://ogatazokei.com/",
+    "pass": 3
+   },
+   {
+    "quote": "標準レベル1人日2.5万円～",
+    "url": "https://ogatazokei.com/",
+    "pass": 3
+   },
+   {
+    "quote": "標準機種1mあたり36万円～",
+    "url": "https://ogatazokei.com/",
+    "pass": 3
+   },
+   {
+    "quote": "上級機種1mあたり48万円～",
+    "url": "https://ogatazokei.com/",
+    "pass": 3
+   },
+   {
+    "quote": "1mあたり35万円～",
+    "url": "https://ogatazokei.com/",
+    "pass": 3
+   },
+   {
+    "quote": "１点30万円～",
+    "url": "https://ogatazokei.com/",
+    "pass": 3
+   },
+   {
+    "quote": "基本作業費12万円～",
+    "url": "https://ogatazokei.com/",
+    "pass": 3
+   },
+   {
+    "quote": "基本作業費10万円～",
+    "url": "https://ogatazokei.com/",
+    "pass": 3
+   },
+   {
+    "quote": "素材料金高さ１ｍ8万円～",
+    "url": "https://ogatazokei.com/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターによるフィギュア量産の大きな特徴は、初期費用を抑えやすい点です",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "使用するのは、1,000万円を超える業務用3Dプリンターであり、精密で高品質な仕上がりを提供可能です",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "ここでは、3Dプリント会社「3Dayプリンター」の価格表を参考に、フィギュア制作を依頼する際の相場感を紹介します",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "人物は9cm〜18cmなどサイズ別料金で、複数人は人数分の単価計算となり最大4人まで対応しています",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "1,000万円を超える業務用3Dプリンターを使用し、全国の提携工場による分散生産体制を構築しているため、品質と納期の両立が可能です",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "当記事では、3Dプリンターで作るオリジナルノベルティが選ばれる理由、アイデア事例、価格、納期、製作の流れを徹底解説しています",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "フルカラーに対応している3Dプリントサービス4選｜選び方や価格相場",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "フルカラー3Dプリントサービスは、外観品質を重視する試作や展示用途で高い効果を発揮しますが、造形方式対応素材後加工範囲は事業者ごとに異なるため、価格と納期を含めた総合的な比較が重要です",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "そこで本記事では、フルカラー3Dプリントに対応した主要サービスを比較しながら選び方や価格相場を徹底解説します",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリント参考価格",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターによる試作や部品製作を外注したいが、「どの業者に頼めばいいのか分からない」「価格や納期の相場はどれくらい？」と悩んでいませんか",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "近年、3Dプリント代行サービスは数多く登場しており、用途や素材、サイズによって価格帯も様々です",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "各社の対応素材・価格帯・納期・サービス内容を比較し、後半では3Dプリントサービスの価格相場と算出方法、業者の選び方、そして依頼するメリット・デメリットについて詳しく解説します",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "価格は公式サイト上で参考例が公開されており、例えば**車のグリル（51cm×12cm×11cm、樹脂製）**なら約3.2万円～、大型筐体（52cm×16cm×71cm）でも約15.8万円～と、サイズの割に比較的リーズナブルです",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "価格は素材や造形サイズによって異なりますが、DMM.makeのWeb見積もりではアップロード後1分程度で概算費用が表示されるため、試算しやすいです",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "初回利用者には利用料金10%OFFの割引があり、さらにリピート利用でも10%OFFが適用されるなど、継続ユーザーに嬉しい特典もあります",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "ここでは、当社3Dプリント会社『3Dayプリンター』の価格表を参考に、オリジナルフィギュア制作の費用を以下表で紹介します",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dayプリンター公式サイト価格表",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "pass": 3
+   },
+   {
+    "quote": "上記表から、人物フィギュアなら10cm程度で約4万円から依頼でき、15cm前後では5万円台、35cmクラスの大型では20万円ほどかかることがわかります",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "pass": 3
+   },
+   {
+    "quote": "キャラクターフィギュアの場合は造形が複雑になるため、同じサイズでも費用は高めで、最大で40万円以上に達するケースもあります",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、3Dデータを一から作る場合は別途13万円以上が必要となるため、予算を立てる際には「造形費＋データ制作費＋仕上げ費用」をトータルで考えることが大切です",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "pass": 3
+   },
+   {
+    "quote": "例えば、3Dayプリンターの参考価格では、人物フィギュアは100mmで約40,000円、350mmでは約200,000円です",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dayプリンターの参考価格では、3Dデータ制作費は130,000円からとなっています",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "pass": 3
+   },
+   {
+    "quote": "例えば、3Dayプリンターの参考価格ページでは、100mmサイズの納期の目安を、人物フィギュアで5〜10営業日、キャラクターフィギュアで5〜15営業日としています",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "pass": 3
+   },
+   {
+    "quote": "相談から納品まで約5段階で進み、費用はサイズや素材により数万円から数十万円が目安になります",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの依頼を個人で行う場合の価格",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "pass": 3
+   },
+   {
+    "quote": "10センチ程度なら4万円台から依頼でき、15センチ前後では5万円台が目安です",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "pass": 3
+   },
+   {
+    "quote": "35センチクラスの大型になると、20万円ほどかかる場合もあります",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "pass": 3
+   },
+   {
+    "quote": "ケースによっては40万円を超えることもあります",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "pass": 3
+   },
+   {
+    "quote": "データ作成費用の目安は13万円以上とされるケースもあり、造形費とは別枠で見積もられます",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "pass": 3
+   },
+   {
+    "quote": "低価格の3Dプリンターの選び方・作れるものと注意点まで解説",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "pass": 3
+   },
+   {
+    "quote": "低価格の3Dプリンターを解説します",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "pass": 3
+   },
+   {
+    "quote": "2026年11月更新：掲載機種の価格を2026年11月時点のSK本舗販売価格（税込）で再確認し、Jupiter 2のリンクを現行ページへ変更",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "pass": 3
+   },
+   {
+    "quote": "素材費の目安を実売価格の例に改め、導入時に使える関連商品3点を追加しました",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "pass": 3
+   },
+   {
+    "quote": "既存の価格・寸法・メーカー別の図は追加前16機種の資料です",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "pass": 3
+   },
+   {
+    "quote": "販売価格・セット構成は2026年11月3日にSK本舗の販売ページで再確認しました",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "pass": 3
+   },
+   {
+    "quote": "価格は2026年11月時点の税込の目安で、構成や時期により変わります",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "pass": 3
+   },
+   {
+    "quote": "販売価格は310,200円（税込）で、お届け時期はご注文時にご案内します",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "pass": 3
+   },
+   {
+    "quote": "5〜10万円",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "pass": 3
+   },
+   {
+    "quote": "H3C Combo（44万円台・予約）",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "pass": 3
+   },
+   {
+    "quote": "追加前16機種の価格帯を見る（P3Cは比較表へ）",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "pass": 3
+   },
+   {
+    "quote": "2026年11月時点のSK本舗販売価格（税込）による目安です",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "pass": 3
+   },
+   {
+    "quote": "各機種の価格帯は2026年11月時点の税込販売価格です",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "pass": 3
+   },
+   {
+    "quote": "（310,200円（税込）・予約受付中）は、価格帯が大きく異なるため予算区分とは別に紹介しています",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "pass": 3
+   },
+   {
+    "quote": "いきなりフルバージョンのZbrushに10万課金する勇気がなく、機能制限版のZbrush Coreを2万円で購入しました",
+    "url": "https://note.com/21bi/n/n1af6f0fec3fa",
+    "pass": 3
+   }
+  ],
+  "項目9_決め方": [
+   {
+    "quote": "また、キャラクターを単に立体化するだけではなく、リリース方法や販売プラットホームに至るまで、これまでにでになかった新しいタイプのフィギュア・ノベルティシリーズを展開しつづけている",
+    "url": "https://kaiyodo.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "項目2_払う困りごと": [
+   {
+    "quote": "「原型」は、パソコンを使ってデータで制作する場合と、手作業で全てを作るものがあります",
+    "url": "https://fast-net.biz/figure01.html",
+    "pass": 3
+   },
+   {
+    "quote": "パソコンを使っての原型制作（ZBrush等）は「デジタル造形」、その作業をする人を「デジタル原型師」と呼び、手作業で原型を作るのを「手原型（てげんけい）」といいます",
+    "url": "https://fast-net.biz/figure01.html",
+    "pass": 3
+   },
+   {
+    "quote": "３Ｄデータから大型立体造形物を製作する場合でも、最後はアナログの手作業となります",
+    "url": "https://ogatazokei.com/",
+    "pass": 3
+   },
+   {
+    "quote": "授業ではデジタルだけではなく、アナログの技術も学び、両方の技術を身につけることで広い視点を持って制作できるようになります",
+    "url": "https://www.tdg.ac.jp/department/figure/",
+    "pass": 3
+   },
+   {
+    "quote": "手作業での造形を中心に、デジタル・アナログそれぞれの技術や型取りなどをバランスよく習得",
+    "url": "https://www.tdg.ac.jp/department/figure/",
+    "pass": 3
+   },
+   {
+    "quote": "また、「デジタル」と「アナログ」 を分けず、どちらも同じツールとして考え、バランスよく学び、技術力を高めていきながら原型師のエキスパートを目指します",
+    "url": "https://www.tdg.ac.jp/department/figure/",
+    "pass": 3
+   },
+   {
+    "quote": "実際の製作進行や完成スケジュールを作り、より実践的な課題を製作",
+    "url": "https://www.tdg.ac.jp/department/figure/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル、アナログ問わず作品製作は自分にしかできないことであり、上手下手を越えた価値観を大事にしてください",
+    "url": "https://www.tdg.ac.jp/department/figure/",
+    "pass": 3
+   },
+   {
+    "quote": "一方で、数量が増えるほど1個にかかるコストや時間が増加する課題があります",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "各社の課題に応じた導入支援や活用プランのご提案も可能でので、まずはお気軽にご相談ください",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "職人による手作業と3D技術の融合",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "pass": 3
+   },
+   {
+    "quote": "最大の特徴は、3Dプリンターを使わず、熟練した職人が一体ずつ手作業で仕上げている点です",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "pass": 3
+   },
+   {
+    "quote": "FDM方式の課題だったサポート除去の手間が軽くなり、複雑な形状も仕上がりが整います",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "pass": 3
+   },
+   {
+    "quote": "〜2018年 アナログ造形でフィギュアを作る",
+    "url": "https://note.com/21bi/n/n1af6f0fec3fa",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル造形を勉強する前は、パテをこねてアナログな手法でフィギュアを作ってました",
+    "url": "https://note.com/21bi/n/n1af6f0fec3fa",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル造形でも、3Dプリンターで出力した後に、手作業で表面処理をしたり塗装したりするので、アナログ作業のスキルが必要です",
+    "url": "https://note.com/21bi/n/n1af6f0fec3fa",
+    "pass": 3
+   },
+   {
+    "quote": "アナログ造形だと物を手に取って簡単に視点変更できるのが、デジタルだと視点変更の操作をいちいちしないといけないのがもどかしい…",
+    "url": "https://note.com/21bi/n/n1af6f0fec3fa",
+    "pass": 3
+   }
+  ],
+  "項目6_聞いてくること": [
+   {
+    "quote": "弊社でよくお問い合わせ頂く質問にお答えいたします",
+    "url": "https://ogatazokei.com/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ロイスエンタテインメント（ お問い合わせ窓口 ）",
+    "url": "https://ogatazokei.com/",
+    "pass": 3
+   },
+   {
+    "quote": "対応形式はサイトのFAQや入稿ガイドに記載されています",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "3dプリンター フィギュア 依頼に関するよくある質問",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "pass": 3
+   },
+   {
+    "quote": "前後の数値はBambu Lab公式FAQのヒートベッド可動域に関する目安です",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "pass": 3
+   },
+   {
+    "quote": "A1 mini公式FAQ",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "pass": 3
+   },
+   {
+    "quote": "A1公式FAQ",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "pass": 3
+   }
+  ],
+  "項目A_買っている道具": [
+   {
+    "quote": "3Dプリンター＆FRP製",
+    "url": "https://ogatazokei.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Ｂ）細かい形状を表現したい場合：光造形型大型３Ｄプリンター",
+    "url": "https://ogatazokei.com/",
+    "pass": 3
+   },
+   {
+    "quote": "フィギュア造形工房では、業界最先端、最高峰の3Dプリンター、PC、塗装ブース等の設備を導入しており、フィギュア製作に最適な環境を提供しています",
+    "url": "https://www.tdg.ac.jp/department/figure/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターでフィギュアは量産できる？費用相場や外注可能な会社を紹介 | 3Dプリンター研究所",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの知識とノウハウが集まる専門メディア",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター研究所",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターでフィギュアは量産できる？費用相場や外注可能な会社を紹介",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "オリジナルフィギュアを少量から量産したいと考えたとき、3Dプリンターは非常に有力な選択肢です",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "本記事では、3Dプリンターによるフィギュア量産の可否や注意点、依頼手順、費用相場、さらに外注可能なおすすめ会社までを網羅的に解説します",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターでフィギュアは量産できる？",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターによるフィギュア量産を外注できる会社9選",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "結論から言うと、3Dプリンターを活用したフィギュア量産は可能です",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターによるフィギュア量産の大きな特徴は、初期費用を抑えやすい点です",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "※イラストや写真、画像、設計図などから3Dプリンター用のデータを作成する作業は、3Dデータをお持ちでないお客様にとっては必要不可欠なステップです",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "使用するのは、1,000万円を超える業務用3Dプリンターであり、精密で高品質な仕上がりを提供可能です",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター会社は全国各地に多く存在していますが、フィギュア量産を外注依頼できる会社は限られています",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "そこでここでは、3Dプリンターによるフィギュア量産を外注できる会社9選を1社ずつ紹介します",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターによるフィギュア量産を依頼できる会社",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの出力・導入コンサル・ソフトウェア・メンテナンスもBfullにお任せください",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター販売",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターレンタル",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター（ZRapid iSLA）",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターによる試作や部品製作を外注したいが、「どの業者に頼めばいいのか分からない」「価格や納期の相場はどれくらい？」と悩んでいませんか",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "は、大型光造形方式（SLA）の3Dプリンターを22台（うち800mm角の超大型機18台）も保有する国内最大級の出力センターです",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "対応素材は主に光造形用のエポキシ系樹脂（ABSライク樹脂）で、ホワイトや透明など複数のレジン材料から選択できます",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "光造形ならではの精巧な造形と、自社工場による安定供給で、製造業の試作プロジェクトを強力にサポートしてくれるでしょう",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "200社以上のパートナー企業と連携し、常時400台以上の3Dプリンターを稼働させているため、大量注文や深夜の造形にも対応可能です",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "対応可能な素材も樹脂（PLA/ABS系）から光造形レジン、フルカラー樹脂、金属粉末まで非常に幅広いです",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "RICOH（リコー）は、カメラや複合機で有名な大手メーカーですが、その高い技術力を活かして3Dプリンター出力サービスにも参入しています",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "JMCの対応素材は、樹脂（ナイロン粉末造形や光造形、FDMなど各種）、金属（アルミ、ステンレス、チタン等の粉末焼結）から石膏フルカラー、さらには真空注型や切削加工による製品製作まで多岐にわたります",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂の光造形や粉末焼結はもちろん、金属造形やフルカラー樹脂にも対応可能です",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "FDM方式（熱溶解積層）によるABS造形に長年取り組んできた実績から、造形精度の高さと安定した品質に定評があります",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "使用しているのはStratasys社の業務用FDMプリンターなど、溶解ABS造形のトップクラス機で、サポート材も60℃の温水で溶解できる専用素材を使用するため、細部まで綺麗に仕上がるのが利点です",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "pass": 3
+   },
+   {
+    "quote": "近年は3Dプリンターや3DCGソフトの普及により、個人でも比較的安くフィギュア制作に挑戦できる環境が整ってきました",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "pass": 3
+   },
+   {
+    "quote": "自分で制作する方法では、近年は3Dプリンターや造形ソフトを利用して個人でもフィギュアを作れる環境が整いつつあり、初心者でも挑戦しやすくなっています",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "pass": 3
+   },
+   {
+    "quote": "ポプルスでは、フルカラー3Dプリンターを用いてオリジナルのフィギュアを1体から製作できます",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "pass": 3
+   },
+   {
+    "quote": "最大の特徴は、3Dプリンターを使わず、熟練した職人が一体ずつ手作業で仕上げている点です",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "pass": 3
+   },
+   {
+    "quote": "「3Dstudio.jp」は、3Dプリンターを活用して人物フィギュアをオーダーメイドで制作するサービスを提供しています",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "pass": 3
+   },
+   {
+    "quote": "写真やイラストをもとに3Dデータを作り、そのデータを3Dプリンターで出力する流れが一般的です",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "pass": 3
+   },
+   {
+    "quote": "オリジナルフィギュアを作る方法には、自分で3Dプリンターやソフトを使って制作する方法と、専門業者に依頼する方法があります",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "pass": 3
+   },
+   {
+    "quote": "【薄毛を3D技術が救う？】3Dプリンターで作った生体適合性プラス…",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年最新版】おすすめの3Dプリンターレンタルスペース8選…",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "pass": 3
+   },
+   {
+    "quote": "一夜城も夢じゃない？ 24時間で3Dプリンターで家をつくるプロジ…",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "pass": 3
+   },
+   {
+    "quote": "傷んだ食材が3Dプリンターで蘇る！？ 食品×３Dプリンターの世界…",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "pass": 3
+   },
+   {
+    "quote": "【橋を3Dプリンターで作成！？】大林組が導入した建設用3Dプリン…",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "pass": 3
+   },
+   {
+    "quote": "ニューバランスが3Dプリンターを活用した「990 Sports」…",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターでフィギュアを依頼する方法・費用相場と選び方",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターのフィギュア依頼は、3Dデータがなくてもイラストや写真から可能です",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "pass": 3
+   },
+   {
+    "quote": "「3Dデータもイラストしかないけれど、思い通りのフィギュアを3dプリンターで依頼できるのか知りたい」",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "pass": 3
+   },
+   {
+    "quote": "3dプリンターでフィギュアを依頼する方法",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "pass": 3
+   },
+   {
+    "quote": "3Dデータがなくても、写真やイラストがあれば3dプリンターでフィギュアを依頼できます",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "pass": 3
+   },
+   {
+    "quote": "3dプリンターでフィギュアを依頼する方法は、手元にある素材や利用する",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター機材販売会社の受託サービス",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "pass": 3
+   },
+   {
+    "quote": "業務用の高性能な3Dプリンターを使い、細部まで再現性の高い造形を行う制作会社が多く見られます",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターの依頼を個人で行う場合の価格",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "pass": 3
+   },
+   {
+    "quote": "安い3Dプリンター出力サービス",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "pass": 3
+   },
+   {
+    "quote": "使用する3Dプリンターの方式によって、再現できる精度が変わるためです",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "pass": 3
+   },
+   {
+    "quote": "光造形方式は紫外線で樹脂を硬化させる技術で、細かい装飾や質感の再現に向いています",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "pass": 3
+   },
+   {
+    "quote": "まとめ：3dプリンターのフィギュア依頼はデータ不要で気軽にできる",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "大型 造形 .com | 1m〜3mの大型立体 造形 物・等身大 フィギュア ... — 大型 造形 .com | 1m〜3mの大型立体 造形 物・等身大 フィギュア ... ogatazokei.com https://ogatazokei.com",
+    "url": "https://ogatazokei.com/",
+    "pass": 3
+   }
+  ],
+  "項目3_目の高さ": [
+   {
+    "quote": "公式サイトに導入事例や顧客の声が載っていれば参考になりますし、SNSや掲示板、ブログ記事などで言及されている場合もあります",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   }
+  ],
+  "項目8_導入後の変化": [
+   {
+    "quote": "最終製品に近い状態まで仕上げてもらえると、自社での後処理工数を削減できます",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "公式サイトに導入事例や顧客の声が載っていれば参考になりますし、SNSや掲示板、ブログ記事などで言及されている場合もあります",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンティングの導入事例や技術解説をまとめた資料を無料でご用意しています",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "デジタル 造形 で フィギュア を作れるようになるまで｜にーび デジタル 造形 で フィギュア を作れるようになるまで｜にーび note https://note.com > DIY > DIY全般",
+    "url": "https://note.com/21bi/n/n1af6f0fec3fa",
+    "pass": 3
+   },
+   {
+    "quote": "造形制作 と フィギュア コレクション｜shoya（山田昌也） - note 造形制作 と フィギュア コレクション｜shoya（山田昌也） - note note https://note.com > ホビー > フィギュア・ドール",
+    "url": "https://note.com/shiny_ferret362/n/n6ae3a97e883a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "デジタル造形でフィギュアを作れるようになるまで｜にーび",
+    "url": "https://note.com/21bi/n/n1af6f0fec3fa",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル造形でフィギュアを作れるようになるまで",
+    "url": "https://note.com/21bi/n/n1af6f0fec3fa",
+    "pass": 3
+   },
+   {
+    "quote": "最近デジタル造形でフィギュアを作ってみたんですが、どうやって作り方を勉強したの？と質問を受けたので記事にまとめてみました。",
+    "url": "https://note.com/21bi/n/n1af6f0fec3fa",
+    "pass": 3
+   },
+   {
+    "quote": "この記事で扱うデジタル造形とは、パソコンで3Dモデルを作って、3Dプリンターで出力してフィギュア等を制作することをいいます。",
+    "url": "https://note.com/21bi/n/n1af6f0fec3fa",
+    "pass": 3
+   },
+   {
+    "quote": "そんなデジタル造形という手法で、私が今回作ったのは、ヘッダーの写真のような、シンプルなデフォルメキャラのフィギュアです。",
+    "url": "https://note.com/21bi/n/n1af6f0fec3fa",
+    "pass": 3
+   },
+   {
+    "quote": "簡単そうに見えますが、作れるようになるまですごく苦労しました…。",
+    "url": "https://note.com/21bi/n/n1af6f0fec3fa",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル造形でフィギュアを作れるようになった経緯を、時系列で紹介します。",
+    "url": "https://note.com/21bi/n/n1af6f0fec3fa",
+    "pass": 3
+   },
+   {
+    "quote": "〜2018年 アナログ造形でフィギュアを作る",
+    "url": "https://note.com/21bi/n/n1af6f0fec3fa",
+    "pass": 3
+   },
+   {
+    "quote": "造形制作とフィギュアコレクション｜shoya（山田昌也）",
+    "url": "https://note.com/shiny_ferret362/n/n6ae3a97e883a",
+    "pass": 3
+   },
+   {
+    "quote": "があります。造形といってもさまざまなジャンルがあり、芸術作品や工業製品、絵画、建築など幅広い分野がありますが、私は",
+    "url": "https://note.com/shiny_ferret362/n/n6ae3a97e883a",
+    "pass": 3
+   },
+   {
+    "quote": "が好きで、これまでに何点か作品を手がけてきました。ベースは主に発泡スチロールで土台を作り、建物や樹木は粘土や段ボールを使って表現しています。まだ経験は浅く、クオリティも高くはありませんが、自分なりにのんびりと楽しんでいます。",
+    "url": "https://note.com/shiny_ferret362/n/n6ae3a97e883a",
+    "pass": 3
+   },
+   {
+    "quote": "造形に興味を持ったのは今から約20年前。会社の企画で「大人もハマるフィギュア」のリサーチを目的に、大阪・日本橋を散策していたときのことです。そこで出会った「クローズフィギュア」の圧倒的なクオリティに衝撃を受けました。当時、フィギュアというと“美少女フィギュアをオタクが収集している”というイメージしかなかったのですが、意外にも周囲のサラリーマンやデザイナーたちも趣味として集めていることを知り、さらに興味が深まり、まずは3体を購入。",
+    "url": "https://note.com/shiny_ferret362/n/n6ae3a97e883a",
+    "pass": 3
+   },
+   {
+    "quote": "それから2年…すっかり“沼”にハマってしまい、「クローズフィギュア」だけで大小合わせて500体以上も収集していました。もともと収集癖はありましたが、まさか自分がここまでハマるとは思ってもいませんでした。",
+    "url": "https://note.com/shiny_ferret362/n/n6ae3a97e883a",
+    "pass": 3
+   },
+   {
+    "quote": "その後は『ONE PIECE』フィギュアにも夢中になり、約2,000体ほど収集。『ONE PIECE』好きが集まるレストランもオープンしました。ここまでは“フィギュア収集”のお話ですが、造形制作にハマるきっかけは、プロの造形師と出会い、専任スタッフとして雇用し、オリジナル造形を依頼するようになったことです。",
+    "url": "https://note.com/shiny_ferret362/n/n6ae3a97e883a",
+    "pass": 3
+   },
+   {
+    "quote": "自分が欲しいフィギュアをリクエストし、すぐ近くで制作の過程を見るうちに「自分でも作ってみたい」と思うようになり、『ONE PIECE』のキャラクターを数点、自作してみました。これが私のフィギュア造形初挑戦でした。",
+    "url": "https://note.com/shiny_ferret362/n/n6ae3a97e883a",
+    "pass": 3
+   },
+   {
+    "quote": "フィギュア制作も楽しいのですが、それ以上に惹かれたのが",
+    "url": "https://note.com/shiny_ferret362/n/n6ae3a97e883a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "しゅらけん 造形 教室開催中   (@LBX_LBX_LBX) / X しゅらけん 造形 教室開催中   (@LBX_LBX_LBX) / X X https://x.com > LBX_LBX_LBX",
+    "url": "https://x.com/LBX_LBX_LBX",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "張遜 - フィギュア の 造形 企画 製作 、販売を行う株式会社海洋堂 張遜 - フィギュア の 造形 企画 製作 、販売を行う株式会社海洋堂 LinkedIn https://www.linkedin.com > posts > 遜-張-688aa71b4_採...",
+    "url": "https://www.linkedin.com/posts/%E9%81%9C-%E5%BC%B5-688aa71b4_%E6%8E%A1%E7%94%A8%E6%83%85%E5%A0%B1%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2%E3%81%AE%E9%80%A0%E5%BD%A2%E4%BC%81%E7%94%BB%E8%A3%BD%E4%BD%9C%E8%B2%A9%E5%A3%B2%E3%82%92%E8%A1%8C%E3%81%86%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%B5%B7%E6%B4%8B%E5%A0%82-activity-7259397011999739904-FN3K",
+    "pass": 3
+   },
+   {
+    "quote": "PVC フィギュア と ガレージキット 市場シェア上位 メーカー PVC フィギュア と ガレージキット 市場シェア上位 メーカー LinkedIn https://jp.linkedin.com > pulse > pvcフィギュアとガレージ...",
+    "url": "https://jp.linkedin.com/pulse/pvc%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2%E3%81%A8%E3%82%AC%E3%83%AC%E3%83%BC%E3%82%B8%E3%82%AD%E3%83%83%E3%83%88%E5%B8%82%E5%A0%B4%E3%82%B7%E3%82%A7%E3%82%A2%E4%B8%8A%E4%BD%8D%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC-contour-catch-ygx0f",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "素人怪獣 造形 仕事 kei-taste modeling - Facebook 素人怪獣 造形 仕事 kei-taste modeling - Facebook Facebook https://www.facebook.com > ... > Website > Personal blog",
+    "url": "https://www.facebook.com/siroutokaijyuuzoukeisigoto/",
+    "pass": 3
+   }
+  ]
+ },
+ "figures": {
+  "金額_万円": [
+   {
+    "value": "7000",
+    "url": "https://kaiyodo.co.jp/company/",
+    "quote": "造形作家BOMEが原型を手がけたアーティスト村上隆氏の作品「MissKo2」等身大フィギュアが、世界最大のオークション「クリスティーズニューヨーク」で約7000万円にて落札"
+   },
+   {
+    "value": "3",
+    "url": "https://ogatazokei.com/",
+    "quote": "標準レベル1人日3万円～"
+   },
+   {
+    "value": "4",
+    "url": "https://ogatazokei.com/",
+    "quote": "上級レベル1人日4万円～"
+   },
+   {
+    "value": "５",
+    "url": "https://ogatazokei.com/",
+    "quote": "３Ｄスキャナーの種類によって、別途３Ｄスキャン料金（５万円～）が発生します"
+   },
+   {
+    "value": "5",
+    "url": "https://ogatazokei.com/",
+    "quote": "標準レベル1人日2.5万円～"
+   },
+   {
+    "value": "36",
+    "url": "https://ogatazokei.com/",
+    "quote": "標準機種1mあたり36万円～"
+   },
+   {
+    "value": "48",
+    "url": "https://ogatazokei.com/",
+    "quote": "上級機種1mあたり48万円～"
+   },
+   {
+    "value": "35",
+    "url": "https://ogatazokei.com/",
+    "quote": "1mあたり35万円～"
+   },
+   {
+    "value": "30",
+    "url": "https://ogatazokei.com/",
+    "quote": "１点30万円～"
+   },
+   {
+    "value": "12",
+    "url": "https://ogatazokei.com/",
+    "quote": "基本作業費12万円～"
+   },
+   {
+    "value": "10",
+    "url": "https://ogatazokei.com/",
+    "quote": "基本作業費10万円～"
+   },
+   {
+    "value": "8",
+    "url": "https://ogatazokei.com/",
+    "quote": "素材料金高さ１ｍ8万円～"
+   },
+   {
+    "value": "1,000",
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "quote": "使用するのは、1,000万円を超える業務用3Dプリンターであり、精密で高品質な仕上がりを提供可能です"
+   },
+   {
+    "value": "2",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "quote": "価格は公式サイト上で参考例が公開されており、例えば**車のグリル（51cm×12cm×11cm、樹脂製）**なら約3.2万円～、大型筐体（52cm×16cm×71cm）でも約15.8万円～と、サイズの割に比較的リーズナブルです"
+   },
+   {
+    "value": "8",
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "quote": "価格は公式サイト上で参考例が公開されており、例えば**車のグリル（51cm×12cm×11cm、樹脂製）**なら約3.2万円～、大型筐体（52cm×16cm×71cm）でも約15.8万円～と、サイズの割に比較的リーズナブルです"
+   },
+   {
+    "value": "4",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "quote": "上記表から、人物フィギュアなら10cm程度で約4万円から依頼でき、15cm前後では5万円台、35cmクラスの大型では20万円ほどかかることがわかります"
+   },
+   {
+    "value": "5",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "quote": "上記表から、人物フィギュアなら10cm程度で約4万円から依頼でき、15cm前後では5万円台、35cmクラスの大型では20万円ほどかかることがわかります"
+   },
+   {
+    "value": "20",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "quote": "上記表から、人物フィギュアなら10cm程度で約4万円から依頼でき、15cm前後では5万円台、35cmクラスの大型では20万円ほどかかることがわかります"
+   },
+   {
+    "value": "40",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "quote": "キャラクターフィギュアの場合は造形が複雑になるため、同じサイズでも費用は高めで、最大で40万円以上に達するケースもあります"
+   },
+   {
+    "value": "13",
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "quote": "さらに、3Dデータを一から作る場合は別途13万円以上が必要となるため、予算を立てる際には「造形費＋データ制作費＋仕上げ費用」をトータルで考えることが大切です"
+   },
+   {
+    "value": "4",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "quote": "10センチ程度なら4万円台から依頼でき、15センチ前後では5万円台が目安です"
+   },
+   {
+    "value": "5",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "quote": "10センチ程度なら4万円台から依頼でき、15センチ前後では5万円台が目安です"
+   },
+   {
+    "value": "20",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "quote": "35センチクラスの大型になると、20万円ほどかかる場合もあります"
+   },
+   {
+    "value": "40",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "quote": "ケースによっては40万円を超えることもあります"
+   },
+   {
+    "value": "13",
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "quote": "データ作成費用の目安は13万円以上とされるケースもあり、造形費とは別枠で見積もられます"
+   },
+   {
+    "value": "10",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "quote": "5〜10万円"
+   },
+   {
+    "value": "44",
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "quote": "H3C Combo（44万円台・予約）"
+   },
+   {
+    "value": "2",
+    "url": "https://note.com/21bi/n/n1af6f0fec3fa",
+    "quote": "いきなりフルバージョンのZbrushに10万課金する勇気がなく、機能制限版のZbrush Coreを2万円で購入しました"
+   }
+  ]
+ },
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://www.stat.go.jp/data/e-census/2026/gaiyo.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-stat.go.jp/stat-search/database?page=1&layout=datalist&toukei=00200553&tstat=000001095895&lid=000001069811&result_page=1&statdisp_id=0003389414",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-census2026.go.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meti.go.jp/press/2023/06/20230627001/20230627001.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pref.kyoto.jp/tokei/cycle/keicen/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kaiyodo.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fast-net.biz/figure01.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ogatazokei.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mic-jpn.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tdg.ac.jp/department/figure/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikken-totalsourcing.jp/business/tsunagu/column/1104/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ec-cube.net/enterprise/btob/column/manufacture-dx-shorthanded/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujielectric.co.jp/products/foodfactory/solution_detail/research_research08.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.weforum.org/stories/manufacturing-and-value-chains/manufacturing-industrial-sites-talent",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://persona-corporate.co.jp/client-syokei/2026/10/06/successor-shortage-structural-causes/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3d-with.com/business/figure-printing-service",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://it-shien.smrj.go.jp/applicant/subsidy/normal/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ittoollist.com/ittools/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.graphisoft.com/ja-jp/campaigns/it-subsidy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corp.tanso-man.com/subsidy-blog/it-dx-ai-subsidy-overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sbecouncil.org/about-us/facts-and-data/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.forbes.com/advisor/business/small-business-statistics/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.uschamber.com/small-business/small-business-by-the-numbers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thehartford.com/insights-center/small-business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://adsknews.autodesk.com/en/news/autodesk-for-small-business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/21bi/n/n1af6f0fec3fa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/shiny_ferret362/n/n6ae3a97e883a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/LBX_LBX_LBX",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/%E9%81%9C-%E5%BC%B5-688aa71b4_%E6%8E%A1%E7%94%A8%E6%83%85%E5%A0%B1%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2%E3%81%AE%E9%80%A0%E5%BD%A2%E4%BC%81%E7%94%BB%E8%A3%BD%E4%BD%9C%E8%B2%A9%E5%A3%B2%E3%82%92%E8%A1%8C%E3%81%86%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%B5%B7%E6%B4%8B%E5%A0%82-activity-7259397011999739904-FN3K",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/siroutokaijyuuzoukeisigoto/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/shiny_ferret362/n/n6ae3a97e883a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/pulse/pvc%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2%E3%81%A8%E3%82%AC%E3%83%AC%E3%83%BC%E3%82%B8%E3%82%AD%E3%83%83%E3%83%88%E5%B8%82%E5%A0%B4%E3%82%B7%E3%82%A7%E3%82%A2%E4%B8%8A%E4%BD%8D%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC-contour-catch-ygx0f",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "フィギュア・造形製作 事業所数 経済センサス 従業者数 統計",
+   "results": [
+    "https://www.stat.go.jp/data/e-census/2026/gaiyo.html",
+    "https://www.e-stat.go.jp/stat-search/database?page=1&layout=datalist&toukei=00200553&tstat=000001095895&lid=000001069811&result_page=1&statdisp_id=0003389414",
+    "https://www.e-census2026.go.jp/",
+    "https://www.meti.go.jp/press/2023/06/20230627001/20230627001.html",
+    "https://www.pref.kyoto.jp/tokei/cycle/keicen/index.html",
+    "https://catalog.city.utsunomiya.tochigi.jp/dataset/juugyoushakibobetsuseizouhinshukkagakutounosuii/resource/429dae09-deee-4fba-a74c-ee6295c4c860",
+    "https://www.toukei.metro.tokyo.lg.jp/ecensus/kzsensuska/2021/ka21t10001-29.htm",
+    "https://www.e-census-st.go.jp/",
+    "https://www.e-stat.go.jp/stat-search?toukei=00200553",
+    "https://www.e-stat.go.jp/stat-search/database?layout=dataset&statdisp_id=0004003966"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "フィギュア・造形製作 業界団体 会員数 加盟店数",
+   "results": [
+    "https://kaiyodo.co.jp/company/",
+    "https://fast-net.biz/figure01.html",
+    "https://ogatazokei.com/",
+    "https://www.mic-jpn.com/",
+    "https://www.tdg.ac.jp/department/figure/",
+    "https://kanbizo.jp/join",
+    "https://www.tops-jp.com/feature/feature06/",
+    "https://roice.co.jp/about/",
+    "https://3day-printer.com/media/column/original-figure-production/",
+    "https://gyokai-map.com/chaosmap-figure-hobby-2026"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "フィギュア・造形製作 社長 インタビュー 人手不足 後継者 課題",
+   "results": [
+    "https://www.youtube.com/watch?v=ykWIZiW-ip0",
+    "https://www.nikken-totalsourcing.jp/business/tsunagu/column/1104/",
+    "https://www.ec-cube.net/enterprise/btob/column/manufacture-dx-shorthanded/",
+    "https://www.fujielectric.co.jp/products/foodfactory/solution_detail/research_research08.html",
+    "https://jp.weforum.org/stories/manufacturing-and-value-chains/manufacturing-industrial-sites-talent",
+    "https://www.youtube.com/watch?v=Vw_JOeXAtas",
+    "https://persona-corporate.co.jp/client-syokei/2026/10/06/successor-shortage-structural-causes/",
+    "https://www.bk.mufg.jp/soudan/shisan/lp/column/14.html",
+    "https://prtimes.jp/main/html/rd/p/000002103.000026157.html",
+    "https://hjweb.jp/article/1995862/2/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "フィギュア・造形製作 3Dプリンター 導入事例 価格 小規模",
+   "results": [
+    "https://3day-printer.com/media/column/3dprint-figure-mass-production/",
+    "https://3dprinter.be-full.jp/column/3d-printer-vendor-10/",
+    "https://www.youtube.com/watch?v=X7nESu-8A0U",
+    "https://3d-modely.com/blog/3d-printer/original-figure-production-cheap/",
+    "https://3d-with.com/business/figure-printing-service",
+    "https://skhonpo.com/blogs/3dprinter-practice/kateiyo3d",
+    "https://www.accea.co.jp/3dprint/",
+    "https://make.dmm.com/print/",
+    "https://www.recmbus-3dprint.com/example/figures.html",
+    "https://3d-with.com/3d-printing/3d-printed-figures"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "フィギュア・造形製作 ソフト 月額 導入 IT導入補助金",
+   "results": [
+    "https://it-shien.smrj.go.jp/applicant/subsidy/normal/",
+    "https://www.broadleaf.co.jp/products/merit/subsidy.html",
+    "https://ittoollist.com/ittools/",
+    "https://www.graphisoft.com/ja-jp/campaigns/it-subsidy/",
+    "https://corp.tanso-man.com/subsidy-blog/it-dx-ai-subsidy-overview/",
+    "https://www.chusho.meti.go.jp/koukai/yosan/r7/r6_it.pdf",
+    "https://earthcampus.co.jp/blog/it-subsidy-eligible",
+    "https://archi.fukuicompu.co.jp/feature/hojokin.html",
+    "https://www.ricoh.co.jp/solutions/special-theme/it-subsidy",
+    "https://www.niwakaikei.jp/it-dounyu-hojokin/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "garage kit figure maker small business owners statistics establishments employees spending software",
+   "results": [
+    "https://sbecouncil.org/about-us/facts-and-data/",
+    "https://www.forbes.com/advisor/business/small-business-statistics/",
+    "https://www.uschamber.com/small-business/small-business-by-the-numbers",
+    "https://www.youtube.com/watch?v=0vUtX9hvpCU",
+    "https://www.thehartford.com/insights-center/small-business",
+    "https://adsknews.autodesk.com/en/news/autodesk-for-small-business/",
+    "https://www.irs.gov/businesses/small-businesses-self-employed",
+    "https://ideaproof.io/lists/garage-business-ideas",
+    "https://georgia.org/business-support/small-business",
+    "https://advocacy.sba.gov/2025/06/30/2025-small-business-profiles-for-the-states-territories-and-nation/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com フィギュア・造形製作",
+   "results": [
+    "https://note.com/watabe_manabu/n/nc4693d973ff3",
+    "https://note.com/21bi/n/n1af6f0fec3fa",
+    "https://note.com/watabe_manabu/n/n8ed4da7e2e39",
+    "https://note.com/shiny_ferret362/n/n6ae3a97e883a",
+    "https://note.com/nekomaru0000/n/n0afdd4978453",
+    "https://note.com/mogura_mokei/n/n7df7c667e0db",
+    "https://note.com/bbds_blog/n/n9184c82ef693",
+    "https://note.com/watabe_manabu/n/n17ba580ff769",
+    "https://note.com/3dprinter/n/n734f526edb74",
+    "https://note.com/wabu_umt3864/n/n320e6c63ddc7"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com フィギュア・造形製作",
+   "results": [
+    "https://x.com/trickydesigns",
+    "https://x.com/LBX_LBX_LBX",
+    "https://x.com/_jarel_",
+    "https://x.com/ha_c_ca",
+    "https://x.com/studio_oka",
+    "https://x.com/TDG_figure",
+    "https://x.com/CUB_39",
+    "https://x.com/tkgenkei",
+    "https://x.com/dozelikemud",
+    "https://x.com/Coloso_japan/status/2086711055385030739"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com フィギュア・造形製作",
+   "results": [
+    "https://www.linkedin.com/posts/%E9%81%9C-%E5%BC%B5-688aa71b4_%E6%8E%A1%E7%94%A8%E6%83%85%E5%A0%B1%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2%E3%81%AE%E9%80%A0%E5%BD%A2%E4%BC%81%E7%94%BB%E8%A3%BD%E4%BD%9C%E8%B2%A9%E5%A3%B2%E3%82%92%E8%A1%8C%E3%81%86%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%B5%B7%E6%B4%8B%E5%A0%82-activity-7259397011999739904-FN3K",
+    "https://jp.linkedin.com/in/%E9%81%9C-%E5%BC%B5-688aa71b4",
+    "https://www.linkedin.com/company/kojimaproductions/people/",
+    "https://jp.linkedin.com/in/%E5%A5%BD%E5%8F%B2-%E6%9D%BE%E6%B0%B8-99605346",
+    "https://jp.linkedin.com/jobs/view/%E3%83%95%E3%82%A3%E3%82%B8%E3%82%AB%E3%83%AB%EF%BC%88%E3%82%AF%E3%83%AC%E3%82%A4%EF%BC%89%E3%83%A2%E3%83%87%E3%83%A9%E3%83%BC-at-ud-trucks-4297373592",
+    "https://jp.linkedin.com/in/shanecanning",
+    "https://jp.linkedin.com/jobs/%E9%9F%B3%E9%9F%BF%E3%83%87%E3%82%B6%E3%82%A4%E3%83%8A%E3%83%BC-jobs",
+    "https://jp.linkedin.com/in/%E6%B3%B0%E4%B9%8B-%E9%AB%98%E7%94%B0-87b90b7b",
+    "https://jp.linkedin.com/in/%E3%82%84%E3%81%99%E3%81%BF%E3%81%A1-%E4%B8%AD%E5%B7%9D-302391107",
+    "https://jp.linkedin.com/in/徳彦-丹羽-4ab4a0207"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com フィギュア・造形製作",
+   "results": [
+    "https://www.facebook.com/siroutokaijyuuzoukeisigoto/",
+    "https://www.facebook.com/BRICKWORKS.JP/posts/%E5%A5%BD%E8%A9%95%E7%99%BA%E5%A3%B2%E4%B8%ADnew%E8%88%B7%E7%AA%93%E3%81%AE%E5%90%91%E3%81%93%E3%81%86-%E3%82%A4%E3%83%B3%E3%83%8A%E3%83%BC%E3%82%B9%E3%83%BC%E3%83%8420%E5%AE%8C%E5%85%A8%E6%96%B0%E4%BD%9C120%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%AB%E5%A5%B3%E6%80%A7%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2%E5%8E%9F%E5%9E%8B%E8%A3%BD%E4%BD%9C%E3%81%AF%E6%9E%97%E6%B5%A9%E5%B7%B1%E5%BD%93%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA32%E4%BD%9C%E7%9B%AE%E3%81%AB%E3%81%97%E3%81%A6%E8%88%9E%E5%8F%B0%E3%81%AF%E5%86%8D%E3%81%B3%E5%AE%87%E5%AE%99%E3%81%B8%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88%E3%82%B9%E3%83%BC%E3%83%84%E4%B8%8B%E3%81%AB/2320552264754240/",
+    "https://www.facebook.com/media/set/?set=a.10152488843018120.1073741868.328817688119&type=3",
+    "https://www.facebook.com/61572453543884/posts/%E5%AE%9A%E7%95%AA103d%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2%E3%81%AE%E5%86%8D%E7%8F%BE%E5%BA%A6%E3%82%92%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%B3%E3%82%B0%E3%82%B9%E3%83%BC%E3%83%84%E7%9D%80%E7%94%A8%E3%81%A7%E6%92%AE%E5%BD%B1%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-3dme%E3%81%AE3d%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2%E3%81%AF%E3%81%BB%E3%81%BC%E6%9C%AC%E4%BA%BA%E3%81%9D%E3%81%AE%E3%81%BE%E3%81%BE%E3%81%A0%E3%81%AD%E3%81%A8%E8%A8%80%E3%81%A3%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%91%E3%82%8B%E3%82%AF%E3%82%AA%E3%83%AA%E3%83%86%E3%82%A3%E3%81%AE%E3%83%AA/122176368836748451/",
+    "https://www.facebook.com/monozukuri/?locale=ja_JP",
+    "https://www.facebook.com/61572453543884/photos/122184684140748451/",
+    "https://www.facebook.com/kazutaka.j.sakagami/posts/miyashita-park%E3%81%AB%E6%A3%AE%E4%BF%9D%E4%B8%80%E7%9B%A3%E7%9D%A3%E7%AD%89%E8%BA%AB%E5%A4%A7%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2-%E8%A3%BD%E4%BD%9C%E3%81%95%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-w%E6%9D%AF%E5%BF%9C%E6%8F%B4%E4%BC%81%E7%94%BB-%E3%81%BF%E3%82%93%E3%81%AA%E3%81%A7%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E6%97%A5%E6%9C%AC%E4%BB%A3%E8%A1%A8%E3%82%92%E5%BF%9C%E6%8F%B4%E3%81%97%E3%81%BE%E3%81%97%E3%82%87%E3%81%86/27463816846568522/",
+    "https://www.facebook.com/BRICKWORKS.JP/",
+    "https://www.facebook.com/ichibanKUJI.jp/posts/%E3%83%A9%E3%82%B9%E3%83%88%E3%83%AF%E3%83%B3%E8%B3%9E%E3%81%AF-%E3%83%A1%E3%83%AA%E3%83%A5%E3%82%B8%E3%83%BC%E3%83%8C%E3%81%AE%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2%E3%81%8Clo%E8%B3%9E%E4%BB%95%E6%A7%98%E3%81%A7%E7%AB%8B%E4%BD%93%E5%8C%96-%E9%80%A0%E5%BD%A2%E3%82%84%E5%A1%97%E8%A3%85%E3%82%92%E7%B4%B0%E9%83%A8%E3%81%BE%E3%81%A7%E6%8B%98%E3%82%8F%E3%82%8A%E9%8B%AD%E6%84%8F%E8%A3%BD%E4%BD%9C%E4%B8%AD-%E5%85%A8%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%8A%E3%83%83%E3%83%97%E3%82%82%E5%85%AC%E9%96%8B%E4%B8%AD-%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%82%B3%E3%83%81%E3%83%A9%E3%81%8B%E3%82%89-%E4%B8%80%E7%95%AA%E3%81%8F%E3%81%98-fate/1087656870034307/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "フィギュア・造形製作 note 社長",
+   "results": [
+    "https://note.com/mich03/n/n5d4526a86164",
+    "https://note.com/eeyaneeyan/n/nff576b9b7b0d",
+    "https://note.com/yuta4522/n/n148e58fb45a8",
+    "https://note.com/shiny_ferret362/n/n6ae3a97e883a",
+    "https://emotionaldesign.jp/service/note/",
+    "https://note.com/watabe_manabu/m/me3a77a820855",
+    "https://note.com/tag/%E5%8E%9F%E5%9E%8B%E5%B8%AB",
+    "https://note.com/otaku_so_fun/n/n44a225ee6980",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "フィギュア・造形製作 X 投稿",
+   "results": [
+    "https://x.com/trickydesigns",
+    "https://ogatazokei.com/",
+    "https://www.youtube.com/watch?v=0B11FugApjo",
+    "https://x.com/_jarel_",
+    "https://3dme.jp/",
+    "https://www.iguazu-phrozen.jp/topics/p202606051",
+    "https://www.instagram.com/reel/DeUCNTwSPMC/",
+    "https://x.com/hashtag/フィギュア制作",
+    "https://www.hobbycloud.jp/",
+    "https://zakubaka.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "garage kit figure maker site:linkedin.com",
+   "results": [
+    "https://jp.linkedin.com/pulse/pvc%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2%E3%81%A8%E3%82%AC%E3%83%AC%E3%83%BC%E3%82%B8%E3%82%AD%E3%83%83%E3%83%88%E5%B8%82%E5%A0%B4%E3%82%B7%E3%82%A7%E3%82%A2%E4%B8%8A%E4%BD%8D%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC-contour-catch-ygx0f",
+    "https://www.linkedin.com/in/irene-matar-8600094",
+    "https://www.linkedin.com/in/suzankim",
+    "https://www.linkedin.com/company/garage-matters",
+    "https://www.linkedin.com/in/jhp123",
+    "https://www.linkedin.com/in/william-reynolds-jr-a230a823",
+    "https://in.linkedin.com/company/makers-asylum",
+    "https://www.linkedin.com/posts/ecoffie_the-man-adjusting-my-helmet-is-the-sbas-activity-7511102144599715841-eEm3",
+    "https://www.linkedin.com/in/blake-mcgovern-57a098290",
+    "https://www.linkedin.com/in/thad-rhodes-a2200434"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "項目1_分母": "記載なし（読んだ37頁・検索13回）"
+ }
+}

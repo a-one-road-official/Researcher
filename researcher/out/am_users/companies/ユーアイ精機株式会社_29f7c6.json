@@ -1,0 +1,1145 @@
+{
+ "name": "ユーアイ精機株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T04:33:57.260912+00:00",
+ "official_url": "http://www.yuai-seiki.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "水野 一路",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役 社長 水野一路 （みずの かずみち）",
+    "url": "http://www.yuai-seiki.co.jp/01_gaiyou.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〔本社工場〕〒488-0838 愛知県尾張旭市庄中町2-13-12",
+    "url": "http://www.yuai-seiki.co.jp/01_gaiyou.html",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "〒488-0838 愛知県尾張旭市庄中町 2-13-12",
+    "url": "http://www.yuai-seiki.co.jp/2024_news.pdf",
+    "pass": 2
+   },
+   {
+    "label": "（登記所在地",
+    "value": "名古屋市守山区西城 2-3-30）",
+    "url": "http://www.yuai-seiki.co.jp/2024_news.pdf",
+    "pass": 2
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "最適な製品を最適な手法で ～ わたし から あなた へ",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "◆ 新ビジネスモデル 「デジタル技術で製品復元！」 の取り組みを YouTube公開中 【再掲】",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "スマートシティの実現に資する技術・製品を一堂に集めた展示会「AXIA EXPO 2024」で区画開催される『新あいち創造研究開発展』へ出展しました（開催：6/5-7 Aichi Sky Expo）",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "昨年から「事業サービス」の形態で力を入れている『ワンストップ支援』ですが、今年はお陰様で「従来よりも多様な業界」からお声がけを頂いています（例：建設分野、サービス製品、他）",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ある製品を想定した「絞りプレス」試験結果ですが、結果的に",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "今年も多くのメーカー・サプライヤ様にお越し頂きましたが、昨年とは異なる業種や製品関連のお客様（例えば、板材のみならず線材関連）が多数いらっしゃるなど、軽量化技術の益々のニーズを感じた次第です",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "著名な大企業の皆様の素晴らしい技術製品に混じっての出展で（少々恥ずかしいものがありましたが）多くの皆様からご興味と励ましの声を頂きました",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "2月16日には 名古屋市工業研究所で授賞式があり、社長が緊張の面持ちで晴れ舞台での授与を賜りました（展示場：製品・成果の紹介）",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "次世代産業向け「製品軽量化への素材加工技術」研究開発",
+    "url": "http://www.yuai-seiki.co.jp/01_gaiyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "◆ お悩み解決 ～『デジタル技術で製品復元！』",
+    "url": "http://www.yuai-seiki.co.jp/2024_news.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "新しいビジネスモデル 「デジタル技術で製品復元！」",
+    "url": "http://www.yuai-seiki.co.jp/2024_news.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品の展示等を行う」と銘打った 日仏政府公認イベントですが",
+    "url": "http://www.yuai-seiki.co.jp/2024_news.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "[OCR] 20157828 ネットあいち BERANE 企業ルポ あいちの製品Producls Appeal",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "今回は試作品がそのまま製品になっている『あいちの製品』紹介です",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ス試作品製作. プレス金型の製作が主な製品である「ユーアイィ精機株式会社」は、尾張旭市にあ",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "た、シートとシートレールは法律(道路運送車両法) によって重要保安部品に位置付けられ、製品",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "取り組み始め, その製品は, 当社の技術力を象徴するものです",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "2015/8/28 ネットあいち産業情報 企業ルポ あいちの製品Products Appeal",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "が十分に確保でき、それが製品につながっています",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "自動車のシートに使われるレール部分の部品で, 難加工材プレス技術を生かした製品です",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "最も得意とするプレス技術を組み合わせた「連結型サンプル製品」は、難加工技術と難加工材が .",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "特殊な構造により難加工材を1度の加工で精度を満たした製品です",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "2015/8/28 ネットあいち 産業情報 企業ルポ あいちの製品Products Appeal",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "20157828 ネットあいち 産業情報 企業ルポ あいちの製品Products Appeal",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "格化、コンシューマ向け3D製品の普及は、将来「金型不要」につながる危機感もあり、また中小企",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "自動車産業の裾野が広がり、メーカー系列が月れつつある中で、堅実な製品を作るためには、技",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品・サービス(4)",
+    "url": "https://mono.ipros.com/company/detail/2056314/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "ユーアイ精機の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2056314/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(4)",
+    "url": "https://mono.ipros.com/company/detail/2056314/category/",
+    "pass": 3
+   },
+   {
+    "quote": "廃業・老朽化で「作りたいのに作れない」・・・そんな悩みに 「その製品・・・当社のデジタル技術で復元します」",
+    "url": "https://mono.ipros.com/company/detail/2056314/category/",
+    "pass": 3
+   },
+   {
+    "quote": "「研究成果の市場ニーズを探りたい」「軽量化製品の企画を検討している」など、",
+    "url": "https://mono.ipros.com/company/detail/2056314/category/",
+    "pass": 3
+   },
+   {
+    "quote": "また、異種金属接合（プレス、レーザー加工、圧着、他）マグネシウム製品",
+    "url": "https://mono.ipros.com/company/detail/2056314/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■次世代産業向け「製品軽量化への素材加工技術」研究開発",
+    "url": "https://mono.ipros.com/company/detail/2056314/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(4)",
+    "url": "https://www.ipros.com/company/detail/2056314/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "◎ 募集職種 ： 品質管理 技能職 【品質保証・製品検査】 ※経験者、人柄と対話力を重視",
+    "url": "http://yuai-seiki.co.jp/05_contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "製品検査業務、品質管理の強化、生産管理サポート、など",
+    "url": "http://yuai-seiki.co.jp/05_contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "生産の主力が海外にシフトしている今日では、製品の出来を左右する試作等の分野はその重要性が高まっており、利便性の良い地域に立地する当社に対するお客様の期待は、今後ますます大きくなってきます",
+    "url": "http://yuai-seiki.co.jp/05_contact.html",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "◆マグネシウム合金活用 事例を公開します！",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "連携モデル『中小金型メーカーのIoT活用・つながる工場』では、各社のデータ共有と設備能力・稼働情報のリアルタイム可視化を武器に、顧客への付加価値をシェアしながら共に高めあうユニークな取り組みを進めており、当社からは『マグネシウム合金活用・ワンストップ支援』の情報を提供しました",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "過去数年に渡り続けて来たマグネシウム関連の事業活動に対し、この度 所属している（一社）軽金属学会様より「企業奨励賞」が贈られることとなり、授賞式へ伺いました",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "昨年に引き続き、愛知県との共同ブース出展として「次世代自動車の軽量化技術」をテーマに「マグネシウム合金のプレス加工」及び「異種金属接合技術」の最新情報など、昨年の事業成果を中心に展示させて頂きました",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "軽量化プロジェクト（マグネシウム合金加工・異種金属接合）の研究開発状況等を中心に、ブース展示と併せて「ミニ・プレゼン」も行いました",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "来場者の関心は「異種金属の接合技術」への質問が多かったほか、マグネシウム合金の利用についても「量産向け設計」分野から注目が集まるなど「次世代軽量化」への試みが進展していることを実感した次第です",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "マグネシウム合金 量産向け加工＆異種金属の接合技術",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「マグネシウム合金の特徴を様々な分野で活かす」ためのプランを紹介、事例展示ブースにも多くの皆様にお越し頂きました",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "マグネシウム合金 プレス加工の海外連携の成果を中心に、ご紹介しています",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "マグネシウム合金の加工技術における当社の取り組みが、このたび 平成28年度 名古屋市工業技術グランプリ",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "を受賞しました：自動車向けマグネシウム合金ファンの製作",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "【2018 5月号】マグネシウム合金を使った自動車部品の開発",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "所属団体： 尾張旭市商工会 会員、日本マグネシウム協会 賛助会員、",
+    "url": "http://www.yuai-seiki.co.jp/01_gaiyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "昭和63年（1988） ： 天子田工場（樹脂部門）及び イッセイ産業株式会社 設立",
+    "url": "http://www.yuai-seiki.co.jp/01_gaiyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "平成24年（2012） ：「マグネシウム合金」室温プレス金型の試作開発 プロジェクト",
+    "url": "http://www.yuai-seiki.co.jp/01_gaiyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "それがマグネシウムをプレス加工する技術です",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "平成24年(2012年) :「マグネシウム合金」室温プレス金型の試作開発 プロジェクト",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "平成25年(2013年) :ものづくり補助金に「マグネシウム合金 プレス加工」が採択される",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "平成27年(2015年) :「金属とCFRP 接合部品の試作開発」プロジェクトを進行中",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ワンストップ支援サービス マグネシウム合金の活用",
+    "url": "https://mono.ipros.com/company/detail/2056314/category/",
+    "pass": 3
+   },
+   {
+    "quote": "マグネシウム合金の活用をご支援！ ワンストップ支援サービスのご紹介",
+    "url": "https://mono.ipros.com/company/detail/2056314/category/",
+    "pass": 3
+   },
+   {
+    "quote": "また、異種金属接合（プレス、レーザー加工、圧着、他）マグネシウム製品",
+    "url": "https://mono.ipros.com/company/detail/2056314/category/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "【得意分野】 量産プレス金型 試作品の製作",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "2025年も宜しくお願いします！ 例年この時期は、新年度の準備やプロジェクトの纏め等を行っており「お届けする目新しいニュース」が減りがち... そこで、事業トピックスを紹介する「新ツール」を試作してみましたので、ご紹介します",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "【得意分野】 量産プレス金型 試作品の製作",
+    "url": "http://www.yuai-seiki.co.jp/01_gaiyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車向 プレス試作品製作 ／ 小量品 プレス量産製造",
+    "url": "http://www.yuai-seiki.co.jp/01_gaiyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "平成24年（2012） ：「マグネシウム合金」室温プレス金型の試作開発 プロジェクト",
+    "url": "http://www.yuai-seiki.co.jp/01_gaiyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "今回は試作品がそのまま製品になっている『あいちの製品』紹介です",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ス試作品製作. プレス金型の製作が主な製品である「ユーアイィ精機株式会社」は、尾張旭市にあ",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "としてプレス試作品製作を行っている同業が少ないが、県内では少なくとも20社はある状況です",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "そのため、試作品を作ってはテストで壊される仕組み",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "部品の試作を依頼する企業は、量産時のプレス工法まで検討が可能になります",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "は、途中工程の変形も考慮する必要があり、試作の段階で事前に検討ができることは、依頼する",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "また、少量の試作品だけでなく、1000本2000本の",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "クライアント先の試作品を製造しているため、詳細な原材料の写真や作業工程の写真等は控え、",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "試作するプレス(C型シングルプレス35<C型シングルプレス200) 一 出荷",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "2000年ころから「試作レス」の傾向が出ています",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "また、部品の共有化が進められ、試作の依頼は減少傾向にあります",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "そのため、試作品以外の分",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "平成24年(2012年) :「マグネシウム合金」室温プレス金型の試作開発 プロジェクト",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "平成27年(2015年) :「金属とCFRP 接合部品の試作開発」プロジェクトを進行中",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ユーアイ精機株式会社は、自動車向プレス試作品製作をはじめ、様々な",
+    "url": "https://mono.ipros.com/company/detail/2056314/category/",
+    "pass": 3
+   },
+   {
+    "quote": "プレス試作品・量産用金型のことなら、是非ユーアイ精機にお任せ下さい",
+    "url": "https://mono.ipros.com/company/detail/2056314/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■自動車向プレス試作品製作／小量品プレス量産製造",
+    "url": "https://mono.ipros.com/company/detail/2056314/category/",
+    "pass": 3
+   },
+   {
+    "quote": "【得意分野】 量産プレス金型 試作品の製作",
+    "url": "http://yuai-seiki.co.jp/05_contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "◎ 募集職種 ： 技術職・営業技術職 【各種金型・試作品】 ※未経験者も歓迎",
+    "url": "http://yuai-seiki.co.jp/05_contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "自動車関連の試作部品・少量生産品・生産用金型等を機械加工で製作、及び営業を行う業務です",
+    "url": "http://yuai-seiki.co.jp/05_contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "主な製作品目は、シート関連の試作部品、プレス用金型、など",
+    "url": "http://yuai-seiki.co.jp/05_contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "難易度の高い試作もこなせるスタッフとして、当社事業すべてに対応する「エキスパート」を目指してください！",
+    "url": "http://yuai-seiki.co.jp/05_contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "生産の主力が海外にシフトしている今日では、製品の出来を左右する試作等の分野はその重要性が高まっており、利便性の良い地域に立地する当社に対するお客様の期待は、今後ますます大きくなってきます",
+    "url": "http://yuai-seiki.co.jp/05_contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "試作製作なら ユーアイ精機 - 製作依頼 お問い合わせ",
+    "url": "http://yuai-seiki.co.jp/promo/contact.html",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "【得意分野】 量産プレス金型 試作品の製作",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "10/3～4 にかけてトヨタ自動車(株)本社サプライヤーズセンターで開催された愛知県主催の商談会では「新生面結合を利用した＜易分解工法＞による省エネ：カーボンニュートラルへの貢献」「アルミダイキャスト材の高性能化」等を紹介、10/11にポートメッセなごやで開催された「しんきんビジネスフェア」では先にBCAOアワードを受賞した＜BCP・BCMの実践的な取組＞を紹介いたしました",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は「次世代自動車」分野にて、テーマ「異種金属結合技術」成果を紹介したほか、近年の開発事例等を交えながら 多くの来場者へプレゼンさせて頂きました",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "昨年に引き続き、6/21 から開催された「INTERMOLD/ 金型展 / 金属プレス加工技術展」へ 出展しました",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "7/6 から4日間に渡り開催された「INTERMOLD/ 金型展 / 金属プレス加工技術展」へ",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "開催趣旨に「日本のモノづくりを支える素形材産業の最新情報を発信」とある様に、金型設計・製造の他にも AM（3Dプリンティング）や生産管理、品質保証など多数の分野が集結しており、久々に出展した私達も多くの新しい刺激を受けた次第です",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "連携モデル『中小金型メーカーのIoT活用・つながる工場』では、各社のデータ共有と設備能力・稼働情報のリアルタイム可視化を武器に、顧客への付加価値をシェアしながら共に高めあうユニークな取り組みを進めており、当社からは『マグネシウム合金活用・ワンストップ支援』の情報を提供しました",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "昨年に引き続き、愛知県との共同ブース出展として「次世代自動車の軽量化技術」をテーマに「マグネシウム合金のプレス加工」及び「異種金属接合技術」の最新情報など、昨年の事業成果を中心に展示させて頂きました",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3日間の会期に渡って、非常に多くの自動車メーカーの皆様に関心をお持ち頂くと同時に、情報提供や共同開発の足掛かりとなる貴重なお話をお聞きすることが出来ました",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "◆愛知県 自動車安全技術プロジェクトチームとして オートモーティブ展示会へ出展しました！",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "1992年から毎年横浜で開催されている「日本で最大級の自動車技術展」で名古屋では3回目を迎えていますが、この特別展示は「新たな可能性を持つ“知恵・技・匠”を駆使したユニークな技術を日本各地から集めて紹介する」コーナーで、選出を頂いたことに改めて感謝する次第です",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "幸いにも、部品や自動車メーカーの優秀な技術者の皆様からお声がけ頂き、今後の技術展開への足がかりとなるお話しも伺いました",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "を受賞しました：自動車向けマグネシウム合金ファンの製作",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車メーカー Tier1",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "に関心が集まり、自動車業界の「次世代軽量化」への試みが実装されつつある点を実感いたしました",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "【2018 5月号】マグネシウム合金を使った自動車部品の開発",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "【月刊生産財マーケティング 7月号】進化する金型 ／ ユーアイ精機",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "【得意分野】 量産プレス金型 試作品の製作",
+    "url": "http://www.yuai-seiki.co.jp/01_gaiyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車向 プレス試作品製作 ／ 小量品 プレス量産製造",
+    "url": "http://www.yuai-seiki.co.jp/01_gaiyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車向 順送プレス金型・単発金型 設計製作",
+    "url": "http://www.yuai-seiki.co.jp/01_gaiyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ユーアイテクニカ（NCベンダー関連金型）",
+    "url": "http://www.yuai-seiki.co.jp/01_gaiyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "平成24年（2012） ：「マグネシウム合金」室温プレス金型の試作開発 プロジェクト",
+    "url": "http://www.yuai-seiki.co.jp/01_gaiyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "・レーザ熱処理で加熱金型とほぼ同様の硬さを持つ",
+    "url": "http://www.yuai-seiki.co.jp/2022_02_daido.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "の限界絞り比は，加熱金型熱処理材と同じであった.",
+    "url": "http://www.yuai-seiki.co.jp/2022_02_daido.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "自動車軽量化のため鉄鋼材料の代替としてアルミ",
+    "url": "http://www.yuai-seiki.co.jp/2022_02_daido.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "行い，加熱金型法との違いを検討した．",
+    "url": "http://www.yuai-seiki.co.jp/2022_02_daido.pdf",
+    "pass": 2
+   },
+   {
+    "quote": " 加熱金型による熱処理とレーザ熱処理のブランクは，同じLDRとなった．",
+    "url": "http://www.yuai-seiki.co.jp/2022_02_daido.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ス試作品製作. プレス金型の製作が主な製品である「ユーアイィ精機株式会社」は、尾張旭市にあ",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "自動車産業が愛知県の産業にどれほど関係してるいのか、それを改めて感じました",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "自動車業界では燃費向上に伴う二酸化炭素排出量削減が継続した課題であり、その有効な手段",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "自動車のシートに使われるレール部分の部品で, 難加工材プレス技術を生かした製品です",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "平成24年(2012年) :「マグネシウム合金」室温プレス金型の試作開発 プロジェクト",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "格化、コンシューマ向け3D製品の普及は、将来「金型不要」につながる危機感もあり、また中小企",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "業が自動車部品における3Dプリンターの活用を如何に取り組むのか? 気になり出したらとことん",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "自動車産業の裾野が広がり、メーカー系列が月れつつある中で、堅実な製品を作るためには、技",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "古い金型、古い設備",
+    "url": "https://mono.ipros.com/company/detail/2056314/category/",
+    "pass": 3
+   },
+   {
+    "quote": "ユーアイ精機株式会社は、自動車向プレス試作品製作をはじめ、様々な",
+    "url": "https://mono.ipros.com/company/detail/2056314/category/",
+    "pass": 3
+   },
+   {
+    "quote": "プレス試作品・量産用金型のことなら、是非ユーアイ精機にお任せ下さい",
+    "url": "https://mono.ipros.com/company/detail/2056314/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■自動車向プレス試作品製作／小量品プレス量産製造",
+    "url": "https://mono.ipros.com/company/detail/2056314/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■自動車向順送プレス金型・単発金型設計製作",
+    "url": "https://mono.ipros.com/company/detail/2056314/category/",
+    "pass": 3
+   },
+   {
+    "quote": "【得意分野】 量産プレス金型 試作品の製作",
+    "url": "http://yuai-seiki.co.jp/05_contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "◎ 募集職種 ： 技術職・営業技術職 【各種金型・試作品】 ※未経験者も歓迎",
+    "url": "http://yuai-seiki.co.jp/05_contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "自動車関連の試作部品・少量生産品・生産用金型等を機械加工で製作、及び営業を行う業務です",
+    "url": "http://yuai-seiki.co.jp/05_contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "主な製作品目は、シート関連の試作部品、プレス用金型、など",
+    "url": "http://yuai-seiki.co.jp/05_contact.html",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "開催趣旨に「日本のモノづくりを支える素形材産業の最新情報を発信」とある様に、金型設計・製造の他にも AM（3Dプリンティング）や生産管理、品質保証など多数の分野が集結しており、久々に出展した私達も多くの新しい刺激を受けた次第です",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "Laser path diameter ∅92，76，60 mm",
+    "url": "http://www.yuai-seiki.co.jp/2022_02_daido.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Circular groove diameter ∅46.2 mm",
+    "url": "http://www.yuai-seiki.co.jp/2022_02_daido.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Punch diameter 33.0 mm",
+    "url": "http://www.yuai-seiki.co.jp/2022_02_daido.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Die diameter 37.1 mm",
+    "url": "http://www.yuai-seiki.co.jp/2022_02_daido.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "3Dプリンターの低価",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "業が自動車部品における3Dプリンターの活用を如何に取り組むのか? 気になり出したらとことん",
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "pass": 2
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "電話でのお問い合わせは、総務部にて代表してお受けした後に、担当部門に回させて頂いております",
+    "url": "http://www.yuai-seiki.co.jp/01_gaiyou.html",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせは お電話・メール にて、お気軽にご連絡ください",
+    "url": "http://yuai-seiki.co.jp/05_contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "メール： info@yuai-seiki.co.jp",
+    "url": "http://yuai-seiki.co.jp/05_contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせは、上記の連絡先へお気軽にご連絡ください",
+    "url": "http://yuai-seiki.co.jp/05_contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "試作製作なら ユーアイ精機 - 製作依頼 お問い合わせ",
+    "url": "http://yuai-seiki.co.jp/promo/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "今すぐ ＦＡＸ・メール・お電話で... お問合せを！",
+    "url": "http://yuai-seiki.co.jp/promo/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "ＦＡＸ用ですが、同じ内容をメールにご記入頂いても構いません",
+    "url": "http://yuai-seiki.co.jp/promo/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "、メールの場合は同内容にて自由に記入",
+    "url": "http://yuai-seiki.co.jp/promo/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "mail: info@yuai-seiki.co.jp",
+    "url": "http://yuai-seiki.co.jp/promo/contact.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ユーアイ精機のカタログ一覧 | イプロスものづくり — Feb 20, 2024 · 特に当社は、量産プレス金型、試作品の製作、小ロット生産、プレス難加工品、部品治具加工、マグネシウム合金を得意としております。 プレス加工・金型製作のご用命は、ぜひ当社へお任せください。",
+    "url": "https://mono.ipros.com/company/detail/2056314/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "ユーアイ精機の製品・サービス一覧｜イプロスものづくり — Feb 20, 2024 · マシニングセンターやC型シングルプレスなど様々な設備を保有し、 試作・少量生産にも対応させていただきます。 プレス試作品・量産用金型のことなら、是非ユーアイ精機にお任せ下さい。",
+    "url": "https://mono.ipros.com/company/detail/2056314/category/",
+    "pass": 3
+   },
+   {
+    "quote": "ユーアイ精機のカタログ一覧 | イプロス — 特に当社は、量産プレス金型、試作品の製作、小ロット生産、プレス難加工品、部品治具加工、マグネシウム合金を得意としております。 プレス加工・金型製作のご用命は、ぜひ当社へお任せください。",
+    "url": "https://www.ipros.com/company/detail/2056314/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "ユーアイ精機の製品・サービス一覧｜イプロス — マシニングセンターやC型シングルプレスなど様々な設備を保有し、 試作・少量生産にも対応させていただきます。 プレス試作品・量産用金型のことなら、是非ユーアイ精機にお任せ下さい。",
+    "url": "https://www.ipros.com/company/detail/2056314/category/",
+    "pass": 3
+   },
+   {
+    "quote": "ユーアイ精機株式会社 - TOP — ある製品を想定した「絞りプレス」試験結果ですが、結果的に ＜技術レベルからの加工デザイン提案モデル＞ のニーズがあると分かりました。 2020年には提案資料も整える予定ですので、今後の展開にご期待ください！",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ユーアイ精機株式会社 - 会社概要 — 組織概要 基本データ 会社名 ： ユーアイ精機株式会社 （ゆーあい せいき かぶしきがいしゃ） 所在地 ：〔本社工場〕〒488-0838 愛知県尾張旭市庄中町2-13-12 ※ 登記所在：〒463-0084 名古屋市守山区西城2-3-30 連絡先 ： 電話 0561-53-7159、Fax 0561-53-7153",
+    "url": "http://www.yuai-seiki.co.jp/01_gaiyou.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社ユーアイ - you-i.co.jp会社概要 | ユーアイニクス株式会社会社概要 – 葵精機株式会社ユーアイ精機株式会社 - ネットあいち — 代表挨拶Greeting弊社は1979年10月設立、ガラス消耗品から分析装置等の理化学機器全般の販売と技術サービスを基盤とした商社として40年歩んで参りました。今後も様々な時代の変化に対応を続けながら、お客様・仕入先様と親密な信頼関係を築き、皆様とともに発展、成長していきたいと思って ... 会社案内 会社概要 ... 製品情報 指示計 メータリレー コントローラ マスフロー用表示器 ロガー・地震感知器 技術情報 指示計とは 導入事例 用語集 廃止製品情報 サポート よくある質問 販売店一覧 会社案内 会社概要 事業体制 沿革 アクセスマップ 営業所 ... 代表者挨拶 変化しつづける社会にあって、葵精機は60数年にわたりお客",
+    "url": "https://www.you-i.co.jp/会社概要/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | ユーアイニクス株式会社会社概要 – 葵精機株式会社ユーアイ精機株式会社 - ネットあいち — 会社案内 会社概要 ... 製品情報 指示計 メータリレー コントローラ マスフロー用表示器 ロガー・地震感知器 技術情報 指示計とは 導入事例 用語集 廃止製品情報 サポート よくある質問 販売店一覧 会社案内 会社概要 事業体制 沿革 アクセスマップ 営業所 ... 代表者挨拶 変化しつづける社会にあって、葵精機は60数年にわたりお客様の生産を支える 製造装置、精密部品を提供してまいりました。 そこには創業以来、「時代のパイオニアであり続ける」という向上心に支えられた弛まぬ努力があります。 作業者が手書きメモした内容をデータ化し、いつでもだれでも振り返られるようなデータベース構築を目指した。 写真とメモをデータベース化することで、社員教育の効率化を目指した。",
+    "url": "https://www.uinics.co.jp/company/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "ユーアイ精機株式会社 - TOP — マグネシウム合金活用 事例を公開します！ 昨年から「事業サービス」の形態で力を入れている『ワンストップ支援』ですが、今年はお陰様で「従来よりも多様な業界」からお声がけを頂いています（例：建設分野、サービス製品、他）。",
+    "url": "http://www.yuai-seiki.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ユーアイ精機株式会社 - お問合せ — お問合せ ～ ご連絡先、人材募集 お問い合わせは お電話・メール にて、お気軽にご連絡ください。 お取引等のお問合せは、上部メニュー「製作依頼」 特別ページ をご覧ください。 連絡先 代表窓口 （お取引、採用関係 ほか）",
+    "url": "http://yuai-seiki.co.jp/05_contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "試作製作なら ユーアイ精機 - 製作依頼 お問い合わせ — FAX または メール で送信ください。 当社宛に 確認のお電話 をください（問い合わせで連絡した、旨をお伝えください）。 内容を確認のうえ、当社から（第一報）ご連絡を差し上げます。 ※ 担当者外出の際は、1日程度 お待ち頂く場合があります。",
+    "url": "http://yuai-seiki.co.jp/promo/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - ユーアイ精機株式会社 愛知県 尾張旭市 — ユーアイ精機株式会社へのお問い合わせ 会員の方はこちら ログイン後、お問い合わせ頂けます。 電話でお問合せ メールでのお問い合わせ お問い合わせ内容 区分 (必須) 資料請求 お見積り依頼 お問い合わせ その他 件名 (必須) 本文 (必須) 添付ファイル",
+    "url": "https://ja.nc-net.or.jp/company/72760/inquiry/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "水野 一路 - ユーアイ精機株式会社 - 代表取締役 | LinkedIn（株）ユーシン精機 - LinkedIn上野精機株式会社 | LinkedIn英弘精機株式会社 | LinkedInThirarwuth Akkharadeechaikoon - Senior sales Chemical ...LinkedIn | LinkedInDirector, Business Development, Capital Markets at Equinix ... ユーアイ精機株式会社 - 代表取締役 · 職歴: ユーアイ精機株式会社 · 学歴: 武蔵大学 / Musashi University · 場所: 日本 · LinkedInのつながり8人。 （株）ユーシン精機 Machinery Manufacturing 京都市南区, 京都府 25 followers About us Web",
+    "url": "https://jp.linkedin.com/in/一路-水野-991b5850",
+    "pass": 3
+   },
+   {
+    "quote": "水野 一路 - ユーアイ精機株式会社 - 代表取締役 | LinkedInユーアイ精機株式会社 | J-GoodTechいま私が、もし18歳だったら ー 時代の流れを先読みし、少数精鋭でモ...経営ひと言／ユーアイ精機・水野一路社長「2Sを習慣に」ユーアイ精機株式会社 - ネットあいち ユーアイ精機株式会社 - 代表取締役 · 職歴: ユーアイ精機株式会社 · 学歴: 武蔵大学 / Musashi University · 場所: 日本 · LinkedInのつながり8人。 ユーアイ精機株式会社 代表取締役社長 水野一路氏 ビジネスパートナーである前に、 仲間でありたかった。 同社が本格的に海外との取引を始めたのは2014年頃。 最初は韓国の企業だったと言います。 Oct 15, 2018 · 未来は未知数です。 自分にとって素晴らしい未来へ進むためにも、今ある流れに身を任せながら、目の前",
+    "url": "https://jp.linkedin.com/in/一路-水野-991b5850",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ユーアイ精機株式会社 | Owariasahi-shi Aichi - Facebook May 16, 2020 · JAN2017.TEMS-SYSTEM.COM ネプコン ジャパン ＜出展社・製品検索＞ 平野 ますみ and 4 others 5 ユーアイ精機株式会社 Dec 1, 2016 水野一路 Dec 1, 2016",
+    "url": "https://www.facebook.com/100054445782872/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ユー・アイ工業 | Joetsu-shi Niigata - Facebookユーアイ精機株式会社 ー水野一路 代表取締役社長ー... - J-GoodTech ...株式会社ユーアイ | Minato-ku Tokyo - Facebook株式会社ユーアイウッド - Facebook株式会社ユーアイ | Kyoto-shi Kyoto - Facebook Jul 6, 2026 · またまた久しぶりの投稿になってしまいましたが、 ユー・アイ工業はおかげさまで元気に営業しておりま す！ 前期はしっかり黒字を確保し、今期も順調に推移中 です！ 昨秋には若手新卒社員が2名入社し、技術者として 日々奮闘中です！ Mar 3, 2020 · ユーアイ精機株式会社 | J-GoodTech 20名以下の少数精鋭で、自動車部品の試作品や量産用金型、金型部品の製作に取り組み続ける、愛知県尾張旭",
+    "url": "https://www.facebook.com/youi.joetsu/",
+    "pass": 3
+   },
+   {
+    "quote": "ユーアイ精機株式会社 ー水野一路 代表取締役社長ー... - J-GoodTech ... Mar 3, 2020 · ユーアイ精機株式会社 | J-GoodTech 20名以下の少数精鋭で、自動車部品の試作品や量産用金型、金型部品の製作に取り組み続ける、愛知県尾張旭市のユーアイ精機株式会社。 2019年に創業50周年を迎える同社は、常に時代の流れや取引先のニーズを先読みし、加....",
+    "url": "https://www.facebook.com/JGoodTech.SMRJ/posts/ユーアイ精機株式会社ー水野一路-代表取締役社長ー-困っているなら助けたい仲間を作りたいそんな思いで掴んだタイでのマッチング-20名以下の少数精鋭で自動車部品の試/2237877426513830/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.yuai-seiki.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.yuai-seiki.co.jp/01_gaiyou.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.yuai-seiki.co.jp/2024_news.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.yuai-seiki.co.jp/2022_02_news.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.yuai-seiki.co.jp/2022_02_daido.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.yuai-seiki.co.jp/201805_press_kiji.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.yuai-seiki.co.jp/2017_1118.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.yuai-seiki.co.jp/201704_press_sample.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.yuai-seiki.co.jp/201703_kata_sample.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.yuai-seiki.co.jp/2015_0826_kikou.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2056314/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2056314/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/company/detail/2056314/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.you-i.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.uinics.co.jp/company/outline/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "http://yuai-seiki.co.jp/05_contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ui-flowmeter.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://yuai-seiki.co.jp/promo/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/一路-水野-991b5850",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100054445782872/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/youi.joetsu/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/JGoodTech.SMRJ/posts/ユーアイ精機株式会社ー水野一路-代表取締役社長ー-困っているなら助けたい仲間を作りたいそんな思いで掴んだタイでのマッチング-20名以下の少数精鋭で自動車部品の試/2237877426513830/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/一路-水野-991b5850",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ユーアイ精機 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/2056314/catalog/",
+    "https://mono.ipros.com/company/detail/2056314/category/",
+    "https://www.ipros.com/company/detail/2056314/catalog/",
+    "https://www.ipros.com/company/detail/2056314/category/",
+    "http://www.yuai-seiki.co.jp/",
+    "http://yuai-seiki.co.jp/promo/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ユーアイ精機 会社概要 事業内容",
+   "results": [
+    "http://www.yuai-seiki.co.jp/01_gaiyou.html",
+    "https://www.you-i.co.jp/会社概要/",
+    "https://www.uinics.co.jp/company/outline/",
+    "http://www.yuai-seiki.co.jp/",
+    "https://www.aoi-seiki.co.jp/profile/",
+    "https://www.pref.aichi.jp/uploaded/attachment/505197.pdf",
+    "https://www.you-i.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ユーアイ精機 お問い合わせ メール",
+   "results": [
+    "http://yuai-seiki.co.jp/05_contact.html",
+    "https://ui-flowmeter.com/contact/",
+    "http://yuai-seiki.co.jp/promo/contact.html",
+    "https://yuaigiken.com/contact/",
+    "https://ja.nc-net.or.jp/company/72760/inquiry/",
+    "https://www.uinics.co.jp/contact/",
+    "https://inoueseiki.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ユーアイ精機",
+   "results": [
+    "https://money.note.com/rankings/自動車部品/market_cap_desc",
+    "https://note.com/kakuka0904/n/n0358f5424e2b",
+    "https://note.com/kabutica/n/nae83c36744ef",
+    "https://tales.note.com/ruiqua",
+    "https://tales.note.com/kind_cosmos9896/wfocka9x1hnvq",
+    "https://note.com/saiyo_research/n/n97cccf5434d3",
+    "https://note.com/sugimoto_seiki/n/n0293a424da7c?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ユーアイ精機",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com ユーアイ精機",
+   "results": [
+    "https://jp.linkedin.com/in/一路-水野-991b5850",
+    "https://www.linkedin.com/company/（株）ユーシン精機",
+    "https://www.linkedin.com/company/ueno-seiki",
+    "https://jp.linkedin.com/company/eko-instruments",
+    "https://th.linkedin.com/in/thirarwuth-akkharadeechaikoon-112413182",
+    "https://ca.linkedin.com/company/linkedin",
+    "https://sg.linkedin.com/jobs/view/director-business-development-capital-markets-at-equinix-4482284097"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ユーアイ精機",
+   "results": [
+    "https://www.facebook.com/100054445782872/",
+    "https://www.facebook.com/youi.joetsu/",
+    "https://www.facebook.com/JGoodTech.SMRJ/posts/ユーアイ精機株式会社ー水野一路-代表取締役社長ー-困っているなら助けたい仲間を作りたいそんな思いで掴んだタイでのマッチング-20名以下の少数精鋭で自動車部品の試/2237877426513830/",
+    "https://www.facebook.com/pages/株式会社ユーアイ社/1407591362804512/",
+    "https://www.facebook.com/uigroupux/",
+    "https://www.facebook.com/uiwood01/",
+    "https://www.facebook.com/yuai.marikoji/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ユーアイ精機 note 社長",
+   "results": [
+    "https://jp.linkedin.com/in/一路-水野-991b5850",
+    "https://jgoodtech.smrj.go.jp/pub/ja/journal/benchmark/benchmark-009/",
+    "https://www.nikkan.co.jp/articles/view/00144597",
+    "https://www.pref.aichi.jp/uploaded/attachment/505197.pdf",
+    "http://www.yuai-seiki.co.jp/",
+    "http://www.yuai-seiki.co.jp/02_keiei.html",
+    "https://18map.jp/if18-kazumichimizuno/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ユーアイ精機 X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式2頁／PDF・画像8件／外部13頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像8件／外部13頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像8件／外部13頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式2頁／PDF・画像8件／外部13頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式2頁／PDF・画像8件／外部13頁・検索9回）"
+ }
+}

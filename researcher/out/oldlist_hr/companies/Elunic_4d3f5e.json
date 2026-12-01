@@ -1,0 +1,913 @@
+{
+ "name": "Elunic",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T04:57:33.149783+00:00",
+ "official_url": "https://www.elunic.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "elunic | KI-Automatisierung für Produktion und Büro",
+    "url": "https://www.elunic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Jedes Teil geprüft, Schicht für Schicht.",
+    "url": "https://www.elunic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Automatische Sichtprüfung",
+    "url": "https://www.elunic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Beispiele aus der Praxis",
+    "url": "https://www.elunic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Alle Prüfaufgaben mit AI.SEE",
+    "url": "https://www.elunic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ihre Prüfaufgabe ist nicht dabei?",
+    "url": "https://www.elunic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Kostenlose Erstanalyse: ein Ingenieur schätzt die Prüfbarkeit ein.",
+    "url": "https://www.elunic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "KI-Automatisierung für Büro und Produktion.",
+    "url": "https://www.elunic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "prüft Teile an der Linie.",
+    "url": "https://www.elunic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Automation in der Produktion",
+    "url": "https://www.elunic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Was bei Ihnen ein Fehler ist, lernt die KI aus den Bildern Ihrer Prüfer. Danach gilt für jedes Teil derselbe Maßstab, direkt an Ihrer Linie.",
+    "url": "https://www.elunic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Kostenlos und unverbindlich: Sie beschreiben Ihre Prüfaufgabe in wenigen Klicks, ein Ingenieur schätzt die Prüfbarkeit ein.",
+    "url": "https://www.elunic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir finden, wo Zeit verloren geht: die Arbeit rund um die Arbeit im Büro, die Prüfaufgabe an der Linie. Mit Ihnen legen wir das Ziel fest.",
+    "url": "https://www.elunic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir bauen Loop oder Prüfmodell und schließen sie dort an, wo die Arbeit liegt:",
+    "url": "https://www.elunic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Kritische Entscheidungen trifft ein Mensch. Loop und Prüfmodell lernen aus jeder Rückmeldung Ihrer Fachleute.",
+    "url": "https://www.elunic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "thyssenkrupp Automotive Body Solutions automatisiert die Oberflächenprüfung",
+    "url": "https://www.elunic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "voestalpine: End-to-End-Qualitätsprüfung mit KI",
+    "url": "https://www.elunic.com/",
+    "pass": 1
+   },
+   {
+    "quote": ", Fachbeiträge und Presse",
+    "url": "https://www.elunic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Projekte in Büro und Produktion",
+    "url": "https://www.elunic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "voestalpine - End-to-End-Qualitätsprüfung mit KI",
+    "url": "https://www.elunic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "thyssenkrupp Automotive - Oberflächenprüfung",
+    "url": "https://www.elunic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "DB Cargo - Präventive Inspektion von Autozügen",
+    "url": "https://www.elunic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Smart Press Shop - Qualitätssicherung durch KI",
+    "url": "https://www.elunic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Oberflächenprüfung in der Produktion",
+    "url": "https://www.elunic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Batteriezellenprüfung",
+    "url": "https://www.elunic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "thyssenkrupp automatisiert Oberflächenprüfung",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "Automatische Sichtprüfung",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "Beispiele aus der Praxis",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "Alle Prüfaufgaben mit AI.SEE",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "Ihre Prüfaufgabe ist nicht dabei?",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "Kostenlose Erstanalyse: ein Ingenieur schätzt die Prüfbarkeit ein.",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "Jedes Teil geprüft, Schicht für Schicht.",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "thyssenkrupp Automotive Body Solutions automatisiert die Oberflächenprüfung mit AI.SEE™",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "Die Produktionsanforderungen bei",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "wachsen stetig: Höhere Stückzahlen, kürzere Taktzeiten und maximale Qualitätsanforderungen im Automobilbau erfordern innovative Ansätze. Im gemeinsamen Projekt mit",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "optimiert thyssenkrupp Automotive Body Solutions die optische Prüfung von Türen auf Kratzer, Kerben oder Verschmutzungen. Ziel ist es, durch Automatisierung effizienter zu werden und gleichzeitig ein Return-on-Invest innerhalb von 1-2 Jahren zu realisieren.",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "DAS PROJEKT AUF EINEN BLICK",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "mit selbstlernender KI-Software von AI.SEE™, die im Projekt bei den Türen eine Sensitivität von 99 % bei der Erkennung von Oberflächenfehlern erreicht.",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "Der zentrale Startpunkt war die Machbarkeitsprüfung, um realistische Fehlererkennungsraten zu bewerten.",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "Die Kameratechnik von Vision On Line GmbH wird in die Produktionslinie integriert.",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "Modelle werden durch gezielte Fehlererzeugung während der Trainingsphase optimiert.",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "Die KI prüft nun jede Tür auf Oberflächenfehler und liefert präzise Ergebnisse. Ein Springer steht bereit, um fehlerhafte Teile bei Bedarf nachzuarbeiten.",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "„Wir machen erst eine Machbarkeitsanalyse und prüfen, ob die Umsetzung realistisch ist. Das war für uns entscheidend, um Fehlentscheidungen zu vermeiden.“",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "Ein Schritt in die Zukunft der Produktion",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "Mit unserer KI-gestützten Oberflächenprüfung erhöhen Sie die Genauigkeit, Geschwindigkeit und Effizienz Ihrer Qualitätskontrolle - flexibel für alle Prüfaufgaben und Produktionslinien anpassbar.",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "Sie haben eine Projektanfrage?",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "Entdecken Sie im Erstgespräch innovative Lösungen für Ihre Inspektionsaufgaben.",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "DB Cargo - Präventive Inspektion von Autozügen",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "Automatische Qualitätssicherung in der Produktion",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "KI-Qualitätssicherung im Presswerk",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "Jedes Teil geprüft, Schicht für Schicht.",
+    "url": "https://www.elunic.com/company-brain/",
+    "pass": 1
+   },
+   {
+    "quote": "Automatische Sichtprüfung",
+    "url": "https://www.elunic.com/company-brain/",
+    "pass": 1
+   },
+   {
+    "quote": "Beispiele aus der Praxis",
+    "url": "https://www.elunic.com/company-brain/",
+    "pass": 1
+   },
+   {
+    "quote": "Alle Prüfaufgaben mit AI.SEE",
+    "url": "https://www.elunic.com/company-brain/",
+    "pass": 1
+   },
+   {
+    "quote": "Ihre Prüfaufgabe ist nicht dabei?",
+    "url": "https://www.elunic.com/company-brain/",
+    "pass": 1
+   },
+   {
+    "quote": "Kostenlose Erstanalyse: ein Ingenieur schätzt die Prüfbarkeit ein.",
+    "url": "https://www.elunic.com/company-brain/",
+    "pass": 1
+   },
+   {
+    "quote": "ist das zentrale, laufend aktualisierte Gedächtnis eines Unternehmens. Es sammelt Wissen dort ein, wo es entsteht, in Meetings, im CRM, in E-Mails, Dokumenten und Prozessbeschreibungen, ordnet es nach Kunden, Projekten und Abläufen und stellt es Menschen und KI-Agenten zur Verfügung.",
+    "url": "https://www.elunic.com/company-brain/",
+    "pass": 1
+   },
+   {
+    "quote": "Der Unterschied zu einem Ablageordner: Ein Company Brain weiß nicht nur, wo ein Dokument liegt, sondern was besprochen, entschieden und zugesagt wurde. Wer eine Frage stellt, bekommt die Antwort mit dem Zusammenhang, und ein KI-Agent bekommt den Kontext, den er braucht, um einen Vorgang richtig zu erledigen.",
+    "url": "https://www.elunic.com/company-brain/",
+    "pass": 1
+   },
+   {
+    "quote": "Ruhestand, Kündigung, Projektwechsel: Was nicht aufgeschrieben ist, geht mit. Ein Firmengedächtnis hält Entscheidungen fest, während die Arbeit läuft.",
+    "url": "https://www.elunic.com/company-brain/",
+    "pass": 1
+   },
+   {
+    "quote": "Neue Kolleginnen und Kollegen lesen sich in Kunden, Projekte und Abläufe ein, statt wochenlang nachzufragen.",
+    "url": "https://www.elunic.com/company-brain/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "thyssenkrupp Automotive Body Solutions automatisiert die Oberflächenprüfung",
+    "url": "https://www.elunic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "thyssenkrupp Automotive - Oberflächenprüfung",
+    "url": "https://www.elunic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Grob Werke - FactoryChat und FactoryDashboard",
+    "url": "https://www.elunic.com/",
+    "pass": 1
+   },
+   {
+    "quote": "thyssenkrupp Automotive Body Solutions automatisiert die Oberflächenprüfung mit AI.SEE™",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "thyssenkrupp Automotive Body Solutions",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "optimiert thyssenkrupp Automotive Body Solutions die optische Prüfung von Türen auf Kratzer, Kerben oder Verschmutzungen. Ziel ist es, durch Automatisierung effizienter zu werden und gleichzeitig ein Return-on-Invest innerhalb von 1-2 Jahren zu realisieren.",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "thyssenkrupp Automotive Body Sol",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "thyssenkrupp Automotive Body Solutions entschied sich für AI.SEE™, nachdem eine detaillierte Machbarkeitsanalyse überzeugende Einblicke in die Realisierbarkeit und den zuverlässige Detektion der Fehlermerkmale mit KI geliefert hat. Die Gesamtlösung kombiniert die modernste Shade-from-Shading Bildverarbeitungstechnologie von",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive-Bereich verfügen, sondern auch durch positive Referenzen, innovative Technologien und einen partnerschaftlichen Ansatz überzeugt haben. Die realistischen Ergebnisse und das gemeinsame Engagement haben uns die Sicherheit gegeben, die richtige Wahl zu treffen.“",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "Manuel Gentner, Technical Engineer bei thyssenkrupp Automotive Body Solutions",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   },
+   {
+    "quote": "Jeder Loop hat ein Ziel mit Kennzahl. Er holt sich Kontext aus Ihrem Unternehmenswissen, plant den nächsten Schritt, handelt in Ihren Systemen und prüft das Ergebnis. Wo es zählt, entscheidet ein Mensch. Aus jeder Rückmeldung wird eine Regel.",
+    "url": "https://www.elunic.com/company-brain/",
+    "pass": 1
+   },
+   {
+    "quote": "The challenge: Taking manufacturing to the next level",
+    "url": "https://www.microsoft.com/en/customers/story/18819-elunic-azure-kubernetes-service",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Whitelabel Unternehmens GPT",
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "ist das zentrale, laufend aktualisierte Gedächtnis eines Unternehmens. Es sammelt Wissen dort ein, wo es entsteht, in Meetings, im CRM, in E-Mails, Dokumenten und Prozessbeschreibungen, ordnet es nach Kunden, Projekten und Abläufen und stellt es Menschen und KI-Agenten zur Verfügung.",
+    "url": "https://www.elunic.com/company-brain/",
+    "pass": 1
+   },
+   {
+    "quote": "automatisch aus Meetings, CRM, E-Mail, Dokumenten",
+    "url": "https://www.elunic.com/company-brain/",
+    "pass": 1
+   },
+   {
+    "quote": "Angebote, Aufträge, Stammdaten, Reklamationen: Mit dem Wissen aus dem Company Brain ist erledigt, was heute zwischen E-Mail, ERP und CRM liegen bleibt. Ihre Fachleute geben frei.",
+    "url": "https://www.elunic.com/company-brain/",
+    "pass": 1
+   },
+   {
+    "quote": "Ein Company Brain ist das zentrale, laufend aktualisierte Gedächtnis eines Unternehmens. Es sammelt Wissen aus Meetings, CRM, E-Mails, Dokumenten und Prozessbeschreibungen, ordnet es nach Kunden, Projekten und Abläufen und stellt es Menschen und KI-Agenten zur Verfügung.",
+    "url": "https://www.elunic.com/company-brain/",
+    "pass": 1
+   },
+   {
+    "quote": "Alles, was für Entscheidungen und wiederkehrende Abläufe gebraucht wird: Meeting-Protokolle und Transkripte, Kundenhistorie aus dem CRM, E-Mails, Angebote, Projektunterlagen, Handbücher, Prozessbeschreibungen und Stammdaten aus dem ERP. Man startet mit einem Bereich und zwei, drei Quellen.",
+    "url": "https://www.elunic.com/company-brain/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "elunic | Digital solutions for the industry - elunic - AI ... — elunic | Digital solutions for the industry - elunic - AI ... elunic https://www.elunic.com > ...",
+    "url": "https://www.elunic.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "elunic AI.SEE™ Showcases at International Automation Show — elunic AI.SEE™ Showcases at International Automation Show YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=bUy2acX25oE",
+    "pass": 3
+   },
+   {
+    "quote": "Elunic Ag Jobs in Worldwide (14,000+ Open Roles) | LinkedIn — Elunic Ag Jobs in Worldwide (14,000+ Open Roles) | LinkedIn LinkedIn https://www.linkedin.com > jobs > elu...",
+    "url": "https://www.linkedin.com/jobs/elunic-ag-jobs-worldwide",
+    "pass": 3
+   },
+   {
+    "quote": "elunic AG - Software Development - Yelp — elunic AG - Software Development - Yelp Yelp https://m.yelp.com > elunic-ag-münchen",
+    "url": "https://m.yelp.com/biz/elunic-ag-m%C3%BCnchen",
+    "pass": 3
+   },
+   {
+    "quote": "Digitalisation in manufacturing : service provider | elunic — Digitalisation in manufacturing : service provider | elunic elunic https://www.elunic.com > digitalisatio...",
+    "url": "https://www.elunic.com/en/digitalisation-in-manufacturing-service-provider/",
+    "pass": 3
+   },
+   {
+    "quote": "elunic democratizes AI for industry with shopfloorGPT, an ... — elunic democratizes AI for industry with shopfloorGPT, an ... Microsoft https://www.microsoft.com > story",
+    "url": "https://www.microsoft.com/en/customers/story/18819-elunic-azure-kubernetes-service",
+    "pass": 3
+   },
+   {
+    "quote": "Whitelabel company GPT - Generative AI for ... - elunic — Whitelabel company GPT - Generative AI for ... - elunic elunic https://www.elunic.com > whitelabel-...",
+    "url": "https://www.elunic.com/en/whitelabel-company-gpt/",
+    "pass": 3
+   },
+   {
+    "quote": "Mechanical Engineering Customer Portal - White Label — Mechanical Engineering Customer Portal - White Label elunic https://www.elunic.com > machine-po...",
+    "url": "https://www.elunic.com/en/industry-4-0-iot-toolkit-shopfloor-io/machine-portal-customer-portal-white-label/",
+    "pass": 3
+   },
+   {
+    "quote": "elunic - Overview, News & Similar companies | ZoomInfo.com — elunic - Overview, News & Similar companies | ZoomInfo.com ZoomInfo https://www.zoominfo.com > elunic-ag",
+    "url": "https://www.zoominfo.com/c/elunic-ag/431392348",
+    "pass": 3
+   },
+   {
+    "quote": "About elunic | AI automation for industry — About elunic | AI automation for industry elunic https://www.elunic.com > company",
+    "url": "https://www.elunic.com/en/company/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "ファナック株式会社 FANUC CORPORATION",
+    "url": "https://www.youtube.com/watch?v=bUy2acX25oE",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "50-999 employees",
+    "url": "https://www.microsoft.com/en/customers/story/18819-elunic-azure-kubernetes-service",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Elunic Ag Jobs in Worldwide (14,000+ Open Roles) | LinkedIn Elunic Ag Jobs in Worldwide (14,000+ Open Roles) | LinkedIn LinkedIn https://www.linkedin.com > jobs > elu...",
+    "url": "https://www.linkedin.com/jobs/elunic-ag-jobs-worldwide",
+    "pass": 3
+   },
+   {
+    "quote": "elunic AG - LinkedIn elunic AG - LinkedIn LinkedIn https://de.linkedin.com > elunic-ag",
+    "url": "https://de.linkedin.com/company/elunic-ag",
+    "pass": 3
+   },
+   {
+    "quote": "Jonas Schaub – Vorstand elunic AG - LinkedIn Jonas Schaub – Vorstand elunic AG - LinkedIn LinkedIn https://de.linkedin.com > jonasschaub",
+    "url": "https://de.linkedin.com/in/jonasschaub",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "elunic | Munich - Facebook elunic | Munich - Facebook Facebook https://www.facebook.com > ... > Software Company",
+    "url": "https://www.facebook.com/elunic/",
+    "pass": 3
+   },
+   {
+    "quote": "elunic - Noch 4 mal schlafen, dann startet die SPS 2021 in ... elunic - Noch 4 mal schlafen, dann startet die SPS 2021 in ... Facebook https://www.facebook.com > elunic > photos > noch-4-ma...",
+    "url": "https://www.facebook.com/elunic/photos/noch-4-mal-schlafen-dann-startet-die-sps-2021-in-n%C3%BCrnbergkommen-sie-an-unserem-m/10160129944228311/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.elunic.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elunic.com/showcase/thyssenkrupp-automotive-automatisiert-die-oberflaechenpruefung/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elunic.com/company-brain/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.elunic.com/wp-content/uploads/neu/hn/logos/bmw.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.elunic.com/wp-content/uploads/neu/hn/logos/bsh.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.elunic.com/wp-content/uploads/neu/hn/logos/bbraun.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.elunic.com/wp-content/uploads/neu/hn/logos/covestro.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://portal.brexa-tech.jp/node/855",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.ilsc.com/ja/blog/author/ilscadmin",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://open-group.co.jp/info/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elysium-global.com/ja/about/resellers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.engeniustech.com/jp/where-to-buy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=3201",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.manageengine.jp/pace/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=bUy2acX25oE",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/elunic-ag-jobs-worldwide",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://m.yelp.com/biz/elunic-ag-m%C3%BCnchen",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.elpro.com/en/news/new-elpro-subsidiary-in-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/en/customers/story/18819-elunic-azure-kubernetes-service",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961Tci34MpFPvPAhR_tCPvaRgoxf1ludKoogsUP3W5Go_TZNrP1v",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://appliedmfg.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nicelabel.com/es/resources/files/doc/partners-pages/sales-resources/public/local/es_/NL_Brochure_Partner.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nicodigital.com/partners/apply/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/elunic-ag/431392348",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/en/customers/story/18819-elunic-azure-kubernetes-service",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://palle.substack.com/p/the-1b-dollar-single-person-company",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/elunic-ag-jobs-worldwide",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/elunic-ag",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/jonasschaub",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/elunic/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/elunic/photos/noch-4-mal-schlafen-dann-startet-die-sps-2021-in-n%C3%BCrnbergkommen-sie-an-unserem-m/10160129944228311/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Elunic 日本 導入",
+   "results": [
+    "https://www.elunic.com/en/",
+    "https://portal.brexa-tech.jp/node/855",
+    "https://www.ilsc.com/ja/blog/author/ilscadmin",
+    "https://open-group.co.jp/info/",
+    "https://www.youtube.com/watch?v=mWnE8UifQe4",
+    "https://jpn.nec.com/press/202111/20211126_01.html",
+    "https://www.cybernet.co.jp/noesis/record/",
+    "https://www.celonis.com/jp/blog/last-piece-to-dx",
+    "https://webinar.emuniinc.jp/emuni-vol011-seminar",
+    "https://www.elunic.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Elunic 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.elysium-global.com/ja/about/resellers/",
+    "https://www.engeniustech.com/jp/where-to-buy/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=3201",
+    "https://www.manageengine.jp/pace/",
+    "https://rtpatch.asia/partner/",
+    "https://www.te.com/ja/customer-support/authorized-distributors.html",
+    "https://www.ute.com/jp/partner/business",
+    "https://e-shop.robotis.co.jp/page/distributors",
+    "https://tolfa.io/ja/aboutus/reseller//",
+    "https://kathalo.com/kathalog/import-business/1027/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Elunic Japan",
+   "results": [
+    "https://www.youtube.com/watch?v=bUy2acX25oE",
+    "https://www.linkedin.com/jobs/elunic-ag-jobs-worldwide",
+    "https://m.yelp.com/biz/elunic-ag-m%C3%BCnchen",
+    "https://www.elpro.com/en/news/new-elpro-subsidiary-in-japan",
+    "https://www.nidec.com/",
+    "https://de.linkedin.com/company/elunic-ag",
+    "https://analyticalscience.wiley.com/content/article-do/laboratory-automation-software-use-become-straightforward",
+    "https://www.envision-group.com/",
+    "https://www.covestro.com/en",
+    "https://www.elunic.com/en/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "Elunic manufacturing customer case study",
+   "results": [
+    "https://www.elunic.com/en/digitalisation-in-manufacturing-service-provider/",
+    "https://www.microsoft.com/en/customers/story/18819-elunic-azure-kubernetes-service",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961Tci34MpFPvPAhR_tCPvaRgoxf1ludKoogsUP3W5Go_TZNrP1v",
+    "https://appliedmfg.com/case-studies/",
+    "https://www.solidworks.com/story/delmiaworks/erp-success/",
+    "https://c3.ai/customers",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://kt.team/cases/manufacturing",
+    "https://etechgroup.com/case-studies/",
+    "https://www.casestudies.com/company/elunic"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Elunic white label OR reseller OR partner program",
+   "results": [
+    "https://www.elunic.com/en/whitelabel-company-gpt/",
+    "https://www.elunic.com/en/industry-4-0-iot-toolkit-shopfloor-io/machine-portal-customer-portal-white-label/",
+    "https://www.nicelabel.com/es/resources/files/doc/partners-pages/sales-resources/public/local/es_/NL_Brochure_Partner.pdf",
+    "https://www.nicodigital.com/partners/apply/",
+    "https://www.zoominfo.com/c/elunic-ag/431392348",
+    "https://www.elunic.com/en/ai-for-industry-elunic-at-automatica-2025/",
+    "https://whitelabelpartner.com/white-label-reseller-programs/",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Elunic founded funding employees revenue",
+   "results": [
+    "https://www.elunic.com/en/company/",
+    "https://www.zoominfo.com/c/elunic-ag/431392348",
+    "https://www.microsoft.com/en/customers/story/18819-elunic-azure-kubernetes-service",
+    "https://palle.substack.com/p/the-1b-dollar-single-person-company",
+    "https://fi.co/insight/solocorn-companies-real-examples-of-one-person-businesses-built-with-ai",
+    "https://pitchbook.com/profiles/company/593636-95",
+    "https://www.youtube.com/watch?v=3mVeaapf5BQ",
+    "https://getlatka.com/companies/unify",
+    "https://www.startupfrequency.com/?industry=FinTech",
+    "https://compworth.com/company/elunic-gmbh"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Elunic",
+   "results": [
+    "https://note.com/abeno_h/n/nc8182e52007d",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/hirokimiyano/n/n3b364f0d4f07",
+    "https://note.com/taida_reizi/n/nce434b91bd49",
+    "https://note.com/tsukune64__/n/ncd50947830b8",
+    "https://note.com/taida_reizi/n/ncf7255a9db72"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com Elunic",
+   "results": [
+    "https://x.com/MuseoAutomovilM/status/953561312126230528",
+    "https://x.com/robersanchez98/status/2127336941322743920",
+    "https://x.com/elpaishn/status/1914397982310441439",
+    "https://x.com/AntoniouYiannis",
+    "https://x.com/femeninas",
+    "https://x.com/st_sicard",
+    "https://x.com/robersanchez98",
+    "https://x.com/delasgradas/status/2091390224224145840",
+    "https://x.com/epmediterraneo/status/2116654799529680935",
+    "https://x.com/bernat_bernabeu/status/1391863368550649860"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com Elunic",
+   "results": [
+    "https://www.linkedin.com/jobs/elunic-ag-jobs-worldwide",
+    "https://de.linkedin.com/company/elunic-ag",
+    "https://de.linkedin.com/in/jonasschaub",
+    "https://eg.linkedin.com/in/talaat-taha",
+    "https://de.linkedin.com/in/leo-maximilian-vinzenz-459842171",
+    "https://pk.linkedin.com/in/shayanakhtar",
+    "https://de.linkedin.com/in/tobias-hagl-206016187",
+    "https://de.linkedin.com/in/oussama-mesbah/en",
+    "https://de.linkedin.com/in/konrad-pustka",
+    "https://de.linkedin.com/in/ekrem-gencaslan-b6385291/en"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com Elunic",
+   "results": [
+    "https://www.facebook.com/elunic/",
+    "https://www.facebook.com/elunic/photos/noch-4-mal-schlafen-dann-startet-die-sps-2021-in-n%C3%BCrnbergkommen-sie-an-unserem-m/10160129944228311/",
+    "https://www.facebook.com/carthalmanila/videos/123-kanya-kanya-walang-pansinan-unang-mag-viral-may-php-1000-kay-ms-thara-cartha/4692038631014895/",
+    "https://www.facebook.com/viktoria.millentrup/",
+    "https://www.facebook.com/ElPapodel7/videos/10-%C3%A9xitos-del-bello-y-10-del-gran-swing-estamoscon-dj-pro-audio-profesional-la-m/1763507308083733/",
+    "https://www.facebook.com/ProfessionalBowlersAssociation/videos/throwback-to-when-osku-struck-over-a-chair-at-the-first-pba-world-series-of-bowl/1890773511747057/",
+    "https://www.facebook.com/groups/2270071556598559/posts/4631148073824217/",
+    "https://www.facebook.com/groups/1459914160966213/posts/4381926485431618/",
+    "https://www.facebook.com/notoriousediciones/videos/barbara-stanwyck-observa-c%C3%B3mo-su-vecino-george-sanders-estrangula-a-claire-carle/1691688121032847/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Elunic note 社長",
+   "results": [
+    "https://note.com/goodmorning_hiro",
+    "https://note.com/tag/AI%E7%A4%BE%E9%95%B7",
+    "https://note.com/hitori_ai6",
+    "https://note.com/ina_tatsu44",
+    "https://www.nikkei.com/article/DGKKZO46474050T20C19A6TJC000/",
+    "https://note.com/elansystem/m/m376553647071/hashtag",
+    "https://www.elansystem.co.jp/series/shacho-ai.html",
+    "https://www.ilsc.com/ja/blog/author/ilscadmin",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Elunic X 投稿",
+   "results": [
+    "https://x.com/allen_ai",
+    "https://tech-lab.sios.jp/archives/54667",
+    "https://note.com/munou_ac/n/ne0169a717541",
+    "https://www.ins-japan.com/xpost-generator/",
+    "https://zenn.dev/ronkeisha/articles/2da814de658dd2",
+    "https://x.com/EHuanglu",
+    "https://www.asahi.com/articles/ASV4G23TDV4GUCVL037M.html",
+    "https://sinis-i.tetemarche.co.jp/content/trend/FF1Gb_bm",
+    "https://www.liunic.com/liunic-x-casetify",
+    "https://x.com/elunic"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像4件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像4件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像4件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像4件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像4件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像4件／外部24頁・検索12回）"
+ }
+}

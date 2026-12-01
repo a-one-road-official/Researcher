@@ -1,0 +1,1560 @@
+{
+ "name": "Datanomix",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T05:24:36.080163+00:00",
+ "official_url": "https://datanomix.io/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Datanomix | Make More with Data-Powered Production",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Data-Powered Production",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Production Monitoring",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Tony Gunn Podcast Interviews",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "VIDEO: How C&M Precision Tech Made Machine Monitoring a Team Win",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "VIDEO: How Killeen Manufacturing Turned a Century of Tribal Knowledge Into a 17x ROI",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Turning shop-floor data into predictable performance with Datanomix + Hexagon.",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "NC Program Control From Programmer to Machine and Back",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Make More with Data-Powered Production™",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Hit Dates. Cut Waste. Stop Guessing at Profits.",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time visibility meets factory floor execution with tools and coaching to unlock profit fast. We don’t sell dashboards. We sell outcomes that help manufacturers",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "We Cut Wastes that Typically Cost Manufacturers $1,000’s in Profit Every Day",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Flying Blind on the Production Floor?",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Notifications for Key Production Issues",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "On-Time Delivery predictions",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Automated part-level profitability analysis",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Identify where to raise prices or walk away",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Forecast completion dates based on actual progress, get early warnings when jobs fall behind, and take corrective action before customers are impacted",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Works with both cloud-based and on-prem ERP systems",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Gov-Cloud-native, ITAR-compliant G-Code and Production File Management",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Manage, Approve, and Edit G-Code Files Right from Your Browser",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Improvement Projects Standing Still?",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Detect Process Changes and Predict Scrap Parts Using Real-Time Cutting Data",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "How a 60-Year-Old Machine Shop Turned Production Data Into Its Best Salesperson",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Southern Machine Works used real-time shop floor data to prove pricing, compliance, quality, and reliability before a customer ever set foot on site, winning millions in work sight unseen and a",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Datanomix Partner Program",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Data-Powered Production",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Production Monitoring",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Tony Gunn Podcast Interviews",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "VIDEO: How C&M Precision Tech Made Machine Monitoring a Team Win",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "VIDEO: How Killeen Manufacturing Turned a Century of Tribal Knowledge Into a 17x ROI",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Turning shop-floor data into predictable performance with Datanomix + Hexagon.",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "NC Program Control From Programmer to Machine and Back",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Approved Datanomix Partners",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Rob Caron, Founder & President",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Our network of referral partners help extend our reach to forward-thinking precision manufacturers across North America and beyond. Successful Datanomix partners are focused on helping their customers improve productivity and increase profitability, and our referral program offers an additional revenue opportunity.",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "By partnering with leading solution providers in the manufacturing space, Datanomix delivers even more advanced functionality to our combined customers. The Datanomix platform serves as a factory’s data engine, and additional data sources from our partners offer enhanced insights not available with any other production monitoring solution.",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "We are actively accepting applications to our partner network. If you are working with precision manufacturers and want to deliver additional value and insights to your customers, please",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Data-Powered Production",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Production Monitoring",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Tony Gunn Podcast Interviews",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "VIDEO: How C&M Precision Tech Made Machine Monitoring a Team Win",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "VIDEO: How Killeen Manufacturing Turned a Century of Tribal Knowledge Into a 17x ROI",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Turning shop-floor data into predictable performance with Datanomix + Hexagon.",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "NC Program Control From Programmer to Machine and Back",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Datanomix and Fulcrum Modernize Manufacturing Tech Stacks with Seamless ERP + Production Monitoring Integration",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Datanomix and Fulcrum launch seamless integration bringing ERP and live production monitoring together to eliminate guesswork.",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how TMAC ai™ from Datanomix and Caron Engineering uses intelligent tool monitoring to deliver predictive quality control, reduce scrap, and prevent downtime.",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "HxGN Production Machining is now available globally from Hexagon and its approved partners.",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Datanomix Automated Production Intelligence Platform for ProShop ERP Software",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Production Machining Reports on our Automated Job Costing™ solution, which compares ProShop ERP target cycle times to actual process performance in our Production Intelligence Platform.",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Hexagon’s Manufacturing Intelligence division selects Datanomix for its No Operator Input™ approach to production monitoring and out-of-the-box data automation.",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "BIC Magazine Reports that Vallen will now offer the Datanomix production monitoring to its wide range of manufacturing customers.",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Datanomix chosen for its No Operator Input approach to production monitoring and out-of-the-box data automation.",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Datanomix, the maker of the Automated Production Intelligence™ software platform, has agreed to a partnership with supply chain specialist Vallen to offer the Datanomix software solution to its wide range of manufacturing customers.",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Datanomix Partners With Hexagon to Expand Production Monitoring Solutions￼",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Hexagon will offer the Datanomix solution as an integrated component of its production software portfolio.",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Manufacturing Mavericks Podcast",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Mavericks",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "VIDEO: How Killeen Manufacturing Turned a Century of Tribal Knowledge Into a 17x ROI",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Digital Workflows",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "AI and the Digital Thread: Datanomix for Advanced Manufacturing",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time visibility meets factory floor execution with tools and coaching to unlock profit fast. We don’t sell dashboards. We sell outcomes that help manufacturers",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "We Cut Wastes that Typically Cost Manufacturers $1,000’s in Profit Every Day",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Southern Machine Works used real-time shop floor data to prove pricing, compliance, quality, and reliability before a customer ever set foot on site, winning millions in work sight unseen and a",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "The Missing Link for Most Manufacturers?",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "any precision manufacturer",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Dwayne Barnett-Ritcey, VP Manufacturing",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Camila Costa, Manufacturing Systems Engineering",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you’re a high-mix job shop or a high-volume OEM, Datanomix gives manufacturers the visibility they need to drive more output, boost margins, and make winning decisions.",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "community of manufacturers",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect cloud-based NC program management with the shop floor",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Datanomix FactoryMate™",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Machine monitoring shows you what happened. The real gains come from knowing what to do next. FactoryMate is the AI for manufacturing data built into Datanomix. It helps shops prep morning meetings in minutes, find hours hiding between parts, and stay ahead of maintenance.",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Mavericks Podcast",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Mavericks",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "VIDEO: How Killeen Manufacturing Turned a Century of Tribal Knowledge Into a 17x ROI",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Digital Workflows",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "AI and the Digital Thread: Datanomix for Advanced Manufacturing",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Datanomix is developing a world-class ecosystem of best-in-breed resellers and technology partners to deliver value-added insights and services to manufacturers.",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Modern manufacturing runs on connected technology, where machines, systems, and data all communicate so the right information reaches the right people at the right time. That’s the world we built Datanomix for.",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": ", so the numbers manufacturers count on line up with what’s actually happening on the floor. But connectivity is table stakes. The real story is about who chooses to build alongside us and who believes in",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Our network of referral partners help extend our reach to forward-thinking precision manufacturers across North America and beyond. Successful Datanomix partners are focused on helping their customers improve productivity and increase profitability, and our referral program offers an additional revenue opportunity.",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "By partnering with leading solution providers in the manufacturing space, Datanomix delivers even more advanced functionality to our combined customers. The Datanomix platform serves as a factory’s data engine, and additional data sources from our partners offer enhanced insights not available with any other production monitoring solution.",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "We are actively accepting applications to our partner network. If you are working with precision manufacturers and want to deliver additional value and insights to your customers, please",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Mavericks Podcast",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Mavericks",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "VIDEO: How Killeen Manufacturing Turned a Century of Tribal Knowledge Into a 17x ROI",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Digital Workflows",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "AI and the Digital Thread: Datanomix for Advanced Manufacturing",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Datanomix and Fulcrum Modernize Manufacturing Tech Stacks with Seamless ERP + Production Monitoring Integration",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Datanomix & Hexagon Announce Agreement to Bring Real-Time Factory Analytics to Industrial Manufacturers Worldwide",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Hexagon’s Manufacturing Intelligence division selects Datanomix for its No Operator Input™ approach to production monitoring and out-of-the-box data automation.",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "BIC Magazine Reports that Vallen will now offer the Datanomix production monitoring to its wide range of manufacturing customers.",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Striving for a Manufacturing Space that is Smarter than Ever Before",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Datanomix and Hexagon Bring Real-Time Factory Analytics to Manufacturers Worldwide",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Datanomix and Vallen partner to bring real-time factory analytics to industrial manufacturers",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Datanomix, the maker of the Automated Production Intelligence™ software platform, has agreed to a partnership with supply chain specialist Vallen to offer the Datanomix software solution to its wide range of manufacturing customers.",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Datanomix & Hexagon to bring real-time factory analytics to manufacturers worldwide",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Datanomix, maker of the industry’s only Automated Production Intelligence software platform, announces a partnership with Hexagon to offer the Datanomix software solution to its global manufacturing customers.",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Datanomix and Hexagon Announce Agreement to Bring Real-Time Factory Analytics to Industrial Manufacturers Worldwide",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Hexagon’s Manufacturing Intelligence division selects Datanomix for its No Operator InputTM approach to production monitoring and out-of-the-box data automation.",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Datanomix and Vallen Partner to Bring Real-Time Factory Analytics to Industrial Manufacturers",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Quality Digest reports on our partnership with Vallen to bring real-time factory analytics to industrial manufacturers.",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Datanomix Partners With Vallen on Manufacturing Data Solution",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Vallen to offer Datanomix’s solution to industrial customers seeking improvements through Industry 4.0 and industrial automation initiatives.",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Mavericks Podcast",
+    "url": "https://datanomix.io/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Mavericks",
+    "url": "https://datanomix.io/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "VIDEO: How Killeen Manufacturing Turned a Century of Tribal Knowledge Into a 17x ROI",
+    "url": "https://datanomix.io/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Digital Workflows",
+    "url": "https://datanomix.io/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "AI and the Digital Thread: Datanomix for Advanced Manufacturing",
+    "url": "https://datanomix.io/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Manufacturing SaaS Account Executive",
+    "url": "https://datanomix.io/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "AI in Manufacturing: Why Now Matters",
+    "url": "https://datanomix.io/2025/06/02/ai-in-manufacturing-why-now-matters/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Mavericks Podcast",
+    "url": "https://datanomix.io/2025/06/02/ai-in-manufacturing-why-now-matters/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Mavericks",
+    "url": "https://datanomix.io/2025/06/02/ai-in-manufacturing-why-now-matters/",
+    "pass": 1
+   },
+   {
+    "quote": "VIDEO: How Killeen Manufacturing Turned a Century of Tribal Knowledge Into a 17x ROI",
+    "url": "https://datanomix.io/2025/06/02/ai-in-manufacturing-why-now-matters/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Digital Workflows",
+    "url": "https://datanomix.io/2025/06/02/ai-in-manufacturing-why-now-matters/",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Whether you’re a high-mix job shop or a high-volume OEM, Datanomix gives manufacturers the visibility they need to drive more output, boost margins, and make winning decisions.",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Datanomix Partner Program",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Datanomix is developing a world-class ecosystem of best-in-breed resellers and technology partners to deliver value-added insights and services to manufacturers.",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Our network of referral partners help extend our reach to forward-thinking precision manufacturers across North America and beyond. Successful Datanomix partners are focused on helping their customers improve productivity and increase profitability, and our referral program offers an additional revenue opportunity.",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you’re a high-mix job shop or a high-volume OEM, Datanomix gives manufacturers the visibility they need to drive more output, boost margins, and make winning decisions.",
+    "url": "https://datanomix.io/company/",
+    "pass": 1
+   },
+   {
+    "quote": "カスタマイズ可能なOEMハードウェアとソフトウェアにより、精密農業技術を農業機械に統合します",
+    "url": "https://hexagon.com/ja/products/datanomix",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "“ The employees are excited—one even came up to me and said:",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://datanomix.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Our network of referral partners help extend our reach to forward-thinking precision manufacturers across North America and beyond. Successful Datanomix partners are focused on helping their customers improve productivity and increase profitability, and our referral program offers an additional revenue opportunity.",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://datanomix.io/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "pass": 1
+   },
+   {
+    "quote": "Is being a start-up person part of your DNA? Does it motivate you to know that a feature you delivered or a demo you conducted literally changed someone’s day? Are you ready to help deliver next generation technology to a hungry customer base? Then you might be a great fit for our team!",
+    "url": "https://datanomix.io/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://datanomix.io/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://datanomix.io/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://datanomix.io/2025/06/02/ai-in-manufacturing-why-now-matters/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://datanomix.io/2025/06/02/ai-in-manufacturing-why-now-matters/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://datanomix.io/category/customer-spotlight/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://datanomix.io/category/customer-spotlight/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://datanomix.io/company/upcoming-events/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://datanomix.io/company/upcoming-events/",
+    "pass": 1
+   },
+   {
+    "quote": "CMMC Registered Practitioner Darren Gallop discusses self-assessments, budgeting, the certification path, and how to move forward confidently.",
+    "url": "https://datanomix.io/mavericks/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://datanomix.io/mavericks/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://datanomix.io/mavericks/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://datanomix.io/2026/09/22/how-killeen-manufacturing-turned-a-century-of-tribal-knowledge-into-a-17x-roi/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://datanomix.io/2026/09/22/how-killeen-manufacturing-turned-a-century-of-tribal-knowledge-into-a-17x-roi/",
+    "pass": 1
+   },
+   {
+    "quote": "Gabe brings over 25 years of experience working for both IT startup and Fortune 500 global corporations. His experience includes strong multi-cloud implementation including AWS, VMware, Azure, Nutanix & data center design. Skills with HashiCorp products, infrastructure as code development, networking, storage, and highly available systems.",
+    "url": "https://datanomix.io/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Is being a start-up person part of your DNA? Does it motivate you knowing a feature you delivered or a demo you conducted literally changed someone’s day? Are you ready to help deliver the best solution to an overlooked customer base? Then you might be a great fit for our team!",
+    "url": "https://datanomix.io/company/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://datanomix.io/company/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://datanomix.io/company/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://datanomix.io/company/board-of-directors/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://datanomix.io/company/board-of-directors/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://datanomix.io/2026/10/22/datanomix-ai-digital-thread-advanced-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://datanomix.io/2026/10/22/datanomix-ai-digital-thread-advanced-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://datanomix.io/2025/04/16/making-more-a-manufacturing-evolution/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://datanomix.io/2025/04/16/making-more-a-manufacturing-evolution/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://datanomix.io/2026/04/13/video-how-neo-industries-optimized-cycle-times-reduced-downtime-19-and-built-a-path-to-automation-in-their-small-shop/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://datanomix.io/2026/04/13/video-how-neo-industries-optimized-cycle-times-reduced-downtime-19-and-built-a-path-to-automation-in-their-small-shop/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://datanomix.io/2025/04/11/how-datanomix-and-medfab-collaborate-on-manufacturing-excellence/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://datanomix.io/2025/04/11/how-datanomix-and-medfab-collaborate-on-manufacturing-excellence/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://datanomix.io/2025/11/18/datanomix-and-fulcrum-modernize-manufacturing-tech-stacks/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://datanomix.io/2025/11/18/datanomix-and-fulcrum-modernize-manufacturing-tech-stacks/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://datanomix.io/factorymate/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://datanomix.io/factorymate/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://datanomix.io/tmac-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://datanomix.io/tmac-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Octaveは2026年5月に独立した上場企業となりました",
+    "url": "https://hexagon.com/ja/products/datanomix",
+    "pass": 3
+   },
+   {
+    "quote": "Hexagon AB 及び関連子会社. 無断複写・複製・転載を禁ず",
+    "url": "https://hexagon.com/ja/products/datanomix",
+    "pass": 3
+   },
+   {
+    "quote": "Datanomix Revenue 2024: $11.3M Est.",
+    "url": "https://getlatka.com/companies/datanomix",
+    "pass": 3
+   },
+   {
+    "quote": "Datanomix has not published its revenue. Growjo puts it at about $11.3M a year (November 2024).",
+    "url": "https://getlatka.com/companies/datanomix",
+    "pass": 3
+   },
+   {
+    "quote": "All 4 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/datanomix",
+    "pass": 3
+   },
+   {
+    "quote": "Datanomix CEO, founders & employees",
+    "url": "https://getlatka.com/companies/datanomix",
+    "pass": 3
+   },
+   {
+    "quote": "Greg McHale founded Datanomix in 2016 and runs it as CEO. Datanomix had 38 employees (October 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/datanomix",
+    "pass": 3
+   },
+   {
+    "quote": "What is Datanomix's revenue?",
+    "url": "https://getlatka.com/companies/datanomix",
+    "pass": 3
+   },
+   {
+    "quote": "Growjo estimates Datanomix's revenue at about",
+    "url": "https://getlatka.com/companies/datanomix",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Datanomix have?",
+    "url": "https://getlatka.com/companies/datanomix",
+    "pass": 3
+   },
+   {
+    "quote": "employees in October 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/datanomix",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/datanomix",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/datanomix",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us today to explore the latest tools from Datanomix and start making smarter, faster decisions—without adding extra work.",
+    "url": "https://datanomix.io/2025/06/02/ai-in-manufacturing-why-now-matters/",
+    "pass": 1
+   },
+   {
+    "quote": "Email Protection | Cloudflare",
+    "url": "https://datanomix.io/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "You are unable to access this email address",
+    "url": "https://datanomix.io/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "The website from which you got to this page is protected by Cloudflare. Email addresses on that page have been hidden in order to keep them from being accessed by malicious bots.",
+    "url": "https://datanomix.io/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "You must enable Javascript in your browser in order to decode the e-mail address",
+    "url": "https://datanomix.io/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "How does Cloudflare protect email addresses on website from spammers?",
+    "url": "https://datanomix.io/cdn-cgi/l/email-protection",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Datanomix - Hexagon — Datanomix Datanomix は、産業メーカー向けのAutomated Production Intelligence™ (自動精算インテリジェンス) のリーダーです。根本的な手法として、オペレータが稼働率 + ダウンタイムの理由コードを入力する生産監視システムに失望していた方に最適なソリューションです！",
+    "url": "https://hexagon.com/ja/products/datanomix",
+    "pass": 3
+   },
+   {
+    "quote": "Datanomix | Make More with Data-Powered Production — Real-time visibility meets factory floor execution. Datanomix delivers Data-Powered Production and coaching to help manufacturers Make More.",
+    "url": "https://datanomix.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Datanomix - Hexagon — Datanomix software helps you meet production goals by providing real-time and historical insights into production monitoring displayed across mobile devices, shop floor TVs, and dashboards - with no user input required.",
+    "url": "https://hexagon.com/products/datanomix",
+    "pass": 3
+   },
+   {
+    "quote": "Datanomix Fusion Manufacturing Analytics — The Simplest Way for Discrete Manufacturers to Improve Production Efficiency Datanomix Fusion enables real-time tuning of production processes by automatically combining machine tool and sensor data streams to provide a Fusion Factor score of current production as it compares to the best runs of that machine and part.",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/datanomixinc.datanomix-fusion-sku-0001",
+    "pass": 3
+   },
+   {
+    "quote": "The Datanomix Difference — Datanomix delivers real-time CNC monitoring, job tracking, and OEE insights with zero data entry—fully installed in hours, results in 30 days.",
+    "url": "https://datanomix.io/the-datanomix-difference/",
+    "pass": 3
+   },
+   {
+    "quote": "Datanomix Customer Stories & Testimonials — Manufacturers are winning with Datanomix Real-Time Production Monitoring. Customers share real stories and real results.",
+    "url": "https://datanomix.io/category/customer-spotlight/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Hill Manufacturing & Fabrication achieves easy ... — Hill Manufacturing & Fabrication (Manufacturing) partnered with Datanomix (Industrial Automation) to solve key challenges. \"Hill Manufacturing & Fabrication simplifies machine monitoring with Datanomix without IT staff or operator input\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/datanomix/case-study/hill-manufacturing-fabrication-simplifies-machine-monitoring-with-datanomix-without-it-staff-or-operator-input",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Story Archives - Datanomix — Killeen Manufacturing has been running CNC and Swiss machines in Auburn, MA for over a century. With real-time machine monitoring from Datanomix, they’ve grown uptime 15%, utilization 17%, and cut waste 25%, a 17x ROI per machine.",
+    "url": "https://datanomix.io/tag/customer-story/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Ricaurte Precision achieves competitive advantage ... — Ricaurte Precision Inc (Manufacturing) partnered with Datanomix (Industrial Automation) to solve key challenges. \"Ricaurte Precision boosts competitiveness with $2 million in technology investments using Datanomix\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/datanomix/case-study/ricaurte-precision-boosts-competitiveness-with-2-million-in-technology-investments-using-datanomix",
+    "pass": 3
+   },
+   {
+    "quote": "24 Datanomix Case Studies, Success Stories, & Customer ... — Datanomix has a 4.8/5 star rating. Learn what their customers think, get 24 free case studies and more.",
+    "url": "https://www.featuredcustomers.com/vendor/datanomix/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Datanomix 2026 Company Profile: Valuation, Funding ...Datanomix – Market Position & Workforce Comparison – 2026Datanomix Revenue 2024: $11.3M Est. - LATKADatanomix — Company Profile, Funding & InvestorsDatanomix - 2025 Company Profile, Team, Funding & Competitors ...Datanomix: Revenue, Competitors, Alternatives - GrowjoDatanomix - Crunchbase Company Profile & Funding — Mar 28, 2019 · Datanomix FAQ",
+    "url": "https://pitchbook.com/profiles/company/227445-49",
+    "pass": 3
+   },
+   {
+    "quote": "Datanomix – Market Position & Workforce Comparison – 2026 — Datanomix Revenue & Valuation Datanomix's current annual revenue estimate stands at $10.7M. Datanomix anticipates $268.3K in revenue per employee. The total funding raised by Datanomix is $22M.",
+    "url": "https://compworth.com/company/datanomix",
+    "pass": 3
+   },
+   {
+    "quote": "Datanomix Revenue 2024: $11.3M Est. - LATKA — Sep 10, 2026 · Datanomix 2024 estimated revenue: $11.3M (up from $1M in 2023). 38 employees. Industry: Analytics Platforms. Founded 2016. Updated Sep 10, 2026.",
+    "url": "https://getlatka.com/companies/datanomix",
+    "pass": 3
+   },
+   {
+    "quote": "Datanomix — Company Profile, Funding & Investors — Datanomix company profile with $19.03M raised across 4 funding rounds, HQ in Nashua, United States, founded 2017. Explore its acquisitions, funding rounds, investors, key people and contacts on Acquirezy — updated 2026.",
+    "url": "https://acquirezy.com/organization/datanomix-2491265",
+    "pass": 3
+   },
+   {
+    "quote": "Datanomix - 2025 Company Profile, Team, Funding & Competitors ... — Datanomix - About the company Datanomix is a series B company based in Boston (United States), founded in 2015 by Greg McHale. It operates as a Data visualization and productivity tool for manufacturing industries. Datanomix has raised $21M in funding from investors like MK Capital, Gutbrain Ventures and Joint Effects. The company",
+    "url": "https://tracxn.com/d/companies/datanomix/__HEiacwn_LsOnnw8TXVMtp2pjIhE8A31tXiAc6g_mR8k",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Datanomix (@DatanomixInc) / X Delivering Data-Powered Production™ that solve the most pressing visibility and data challenges for precision manufacturers.",
+    "url": "https://x.com/DatanomixInc",
+    "pass": 3
+   },
+   {
+    "quote": "Before you spend a dime on new equipment, what if your next ... Datanomix (@DatanomixInc). 12 views. Before you spend a dime on new equipment, what if your next capacity gain was already sitting on your shop floor? On March 25th, Jack Russell, Owner of @RolarProducts, joins Gabe Maentz to kick off the #Datanomix First Down webinar series. Jack shares how his team challenged the instinct to simply ",
+    "url": "https://x.com/DatanomixInc/status/2034284568262373653",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Datanomix - LinkedIn Datanomix | 7,654 followers on LinkedIn. Make More with Data-Powered Production™ | Trying to win in precision manufacturing is brutally hard. Trying to win without good data and processes is ...",
+    "url": "https://www.linkedin.com/company/datanomix-inc.",
+    "pass": 3
+   },
+   {
+    "quote": "Datanomix - LinkedIn Datanomix | Datanomix production monitoring software gives your entire team Operational Visibility to what’s happening on the shop floor right now—while there is still time to do something ...",
+    "url": "https://www.linkedin.com/products/datanomix-inc.-datanomix/",
+    "pass": 3
+   },
+   {
+    "quote": "Vitaliy Trenkenshu - CEO @ bids.do, datanomix.pro, redflags ...Greg McHale - Founder & CEO @ Datanomix - Data-Powered ...Dillon Dow - Datanomix | LinkedIndatanomix.pro - LinkedInNathan White - Customer Success Engineer at Datanomix | LinkedIn CEO @ bids.do, datanomix.pro, redflags.ai | Qlik Partner Ambassador 2026-2027 · I’m building AI-Agents for Procurement that turn spend data, tenders, and tec",
+    "url": "https://kz.linkedin.com/in/vitaliy-trenkenshu",
+    "pass": 3
+   },
+   {
+    "quote": "Greg McHale - Founder & CEO @ Datanomix - Data-Powered ...Dillon Dow - Datanomix | LinkedIndatanomix.pro - LinkedInNathan White - Customer Success Engineer at Datanomix | LinkedIn Founder & CEO @ Datanomix - Data-Powered Production · Location: Greater Boston · 500+ connections on LinkedIn. View Greg McHale’s profile on LinkedIn, a professional community of 1 billion ... Datanomix benefits from con",
+    "url": "https://www.linkedin.com/in/greg-mchale",
+    "pass": 3
+   },
+   {
+    "quote": "Greg McHale - Founder & CEO @ Datanomix - Data-Powered ...Greg McHale - Founder & CEO @ Datanomix - CrunchbaseGreg McHale - Executive Bio, Work History, and Contacts ...加藤貞顕 - WikipediaEntrepreneur Spotlight: John Joseph - York IE Founder & CEO @ Datanomix - Data-Powered Production · Location: Greater Boston · 500+ connections on LinkedIn. View Greg McHale’s profile on LinkedIn, a professional com",
+    "url": "https://www.linkedin.com/in/greg-mchale",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Datanomix, Inc. - FacebookDatanomix | Nashua NH - FacebookA round of Golf and lunch used to be how you won a customer ...A machine goes down at 2am. Nobody's on the floor to see it ...The next machinist you hire has never used a flip phone. They ...Datanomix - The real test of a #productionmontoring pilot ...Datanomix - 71% of the manufacturers we surveyed said ... May 9, 2022 · Datanomix, Inc. 71",
+    "url": "https://www.facebook.com/DatanomixInc/",
+    "pass": 3
+   },
+   {
+    "quote": "Datanomix | Nashua NH - FacebookA round of Golf and lunch used to be how you won a customer ...A machine goes down at 2am. Nobody's on the floor to see it ...The next machinist you hire has never used a flip phone. They ...Datanomix - The real test of a #productionmontoring pilot ...Datanomix - 71% of the manufacturers we surveyed said ... Datanomix, Nashua. 23 followers · 5 talking about this. Da",
+    "url": "https://www.facebook.com/DatanomixSoftware/",
+    "pass": 3
+   },
+   {
+    "quote": "Datanomix - The real test of a #productionmontoring pilot ... Nov 18, 2026 · The real test of a #productionmontoring pilot isn’t the software. It’s whether you get results. Plenty of trials end with a dashboard nobody opened and nothing to show for it. Our Kick-Ass Coaching...",
+    "url": "https://www.facebook.com/DatanomixSoftware/posts/the-real-test-of-a-productionmontoring-pilot-isnt-the-software-its-whether-you-g/122278121282142473/",
+    "pass": 3
+   },
+   {
+    "quote": "Datanomix - 71% of the manufacturers we surveyed said ... Oct 15, 2026 · 71% of the manufacturers we surveyed said finding the right file or revision is what actually slows delivery down. The OTD bottleneck isn’t at delivery. It’s program identification. Production teams...",
+    "url": "https://www.facebook.com/DatanomixSoftware/posts/71-of-the-manufacturers-we-surveyed-said-finding-the-right-file-or-revision-is-w/122273578184142473/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://datanomix.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://datanomix.io/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://datanomix.io/tag/partnership-news/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://datanomix.io/company/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://datanomix.io/2025/06/02/ai-in-manufacturing-why-now-matters/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://datanomix.io/category/customer-spotlight/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://datanomix.io/company/upcoming-events/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://datanomix.io/mavericks/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://datanomix.io/2026/09/22/how-killeen-manufacturing-turned-a-century-of-tribal-knowledge-into-a-17x-roi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://datanomix.io/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://datanomix.io/company/board-of-directors/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://datanomix.io/2026/10/22/datanomix-ai-digital-thread-advanced-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://datanomix.io/2025/04/16/making-more-a-manufacturing-evolution/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://datanomix.io/2026/09/22/how-killeen-manufacturing-turned-a-century-of-tribal-knowledge-into-a-17x-roi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://datanomix.io/2026/04/13/video-how-neo-industries-optimized-cycle-times-reduced-downtime-19-and-built-a-path-to-automation-in-their-small-shop/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://datanomix.io/2025/04/11/how-datanomix-and-medfab-collaborate-on-manufacturing-excellence/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://datanomix.io/2025/11/18/datanomix-and-fulcrum-modernize-manufacturing-tech-stacks/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://datanomix.io/cdn-cgi/l/email-protection",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://datanomix.io/factorymate/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://datanomix.io/tmac-ai/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://datanomix.io/wp-content/uploads/2026/09/Customer-Story-Killeen-Time-0_00_1010-768x432.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://datanomix.io/wp-content/uploads/2022/12/Vallen_Logo_White-21.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://datanomix.io/wp-content/uploads/2023/01/HExxagon-1024x348-01-1024x348-1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://datanomix.io/wp-content/uploads/2022/07/Caron_Logo_White-01.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://hexagon.com/ja/products/datanomix",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hexagon.com/products/datanomix",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marketplace.microsoft.com/ja-jp/product/datanomixinc.datanomix-fusion-sku-0001",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koaglobal.com/corporate/offices/distributors1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japanesedistributors.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.computerdyna.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/datanomix/case-study/hill-manufacturing-fabrication-simplifies-machine-monitoring-with-datanomix-without-it-staff-or-operator-input",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/datanomix/case-study/ricaurte-precision-boosts-competitiveness-with-2-million-in-technology-investments-using-datanomix",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nutanix.com/partners/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/227445-49",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/datanomix",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/datanomix",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acquirezy.com/organization/datanomix-2491265",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/DatanomixInc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/DatanomixInc/status/2034284568262373653",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/datanomix-inc.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/datanomix-inc.-datanomix/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://kz.linkedin.com/in/vitaliy-trenkenshu",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/greg-mchale",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DatanomixInc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DatanomixSoftware/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DatanomixSoftware/posts/the-real-test-of-a-productionmontoring-pilot-isnt-the-software-its-whether-you-g/122278121282142473/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DatanomixSoftware/posts/71-of-the-manufacturers-we-surveyed-said-finding-the-right-file-or-revision-is-w/122273578184142473/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/greg-mchale",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/DatanomixInc",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Datanomix 日本 導入",
+   "results": [
+    "https://hexagon.com/ja/products/datanomix",
+    "https://datanomix.io/",
+    "https://hexagon.com/products/datanomix",
+    "https://marketplace.microsoft.com/ja-jp/product/datanomixinc.datanomix-fusion-sku-0001",
+    "https://datanomix.io/the-datanomix-difference/",
+    "https://prtimes.jp/main/html/rd/p/000000003.000163503.html",
+    "https://datamix.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Datanomix 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "https://japanesedistributors.com/",
+    "https://www.computerdyna.com/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://dong-xu.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Datanomix Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Datanomix manufacturing customer case study",
+   "results": [
+    "https://datanomix.io/category/customer-spotlight/",
+    "https://www.casestudies.com/company/datanomix/case-study/hill-manufacturing-fabrication-simplifies-machine-monitoring-with-datanomix-without-it-staff-or-operator-input",
+    "https://datanomix.io/tag/customer-story/",
+    "https://www.casestudies.com/company/datanomix/case-study/ricaurte-precision-boosts-competitiveness-with-2-million-in-technology-investments-using-datanomix",
+    "https://www.featuredcustomers.com/vendor/datanomix/case-studies",
+    "https://asiagrowthpartners.com/supplier/datanomix/case-study/v2753",
+    "https://mtdcnc.com/case-studies/datanomix/ricaurte-precisions-winning-strategy-harnessing-datanomix-for-advanced-automation-in-manufacturing/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Datanomix white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.nutanix.com/partners/resellers",
+    "https://partner.vw.com/",
+    "https://www.servicenow.com/partners.html",
+    "https://hotels.dnatatravel.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/blog/introducing-new-databricks-partner-program-and-well-architected-framework-isvs-and-data"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Datanomix founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/227445-49",
+    "https://compworth.com/company/datanomix",
+    "https://getlatka.com/companies/datanomix",
+    "https://acquirezy.com/organization/datanomix-2491265",
+    "https://tracxn.com/d/companies/datanomix/__HEiacwn_LsOnnw8TXVMtp2pjIhE8A31tXiAc6g_mR8k",
+    "https://growjo.com/company/Datanomix",
+    "https://www.crunchbase.com/organization/datanomix"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Datanomix",
+   "results": [
+    "https://note.com/topic/music",
+    "https://note.com/dashboard",
+    "https://note.com/mio_adviser_8888/n/n7d3f9597f090",
+    "https://note.com/tsukune64__/n/ncd50947830b8",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/glossy_pika3109/n/n85e1eafab62a",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Datanomix",
+   "results": [
+    "https://about.x.com/en",
+    "https://jf.x.com/images/media-preview/2095828865230979258",
+    "https://x.com/DatanomixInc",
+    "https://x.com/DatanomixInc/status/2034284568262373653",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/CarbideSecure"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Datanomix",
+   "results": [
+    "https://www.linkedin.com/company/datanomix-inc.",
+    "https://www.linkedin.com/products/datanomix-inc.-datanomix/",
+    "https://kz.linkedin.com/in/vitaliy-trenkenshu",
+    "https://www.linkedin.com/in/greg-mchale",
+    "https://www.linkedin.com/in/dillon-dow",
+    "https://www.linkedin.com/company/datanomix-pro",
+    "https://www.linkedin.com/in/nathanblainewhite"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Datanomix",
+   "results": [
+    "https://www.facebook.com/DatanomixInc/",
+    "https://www.facebook.com/DatanomixSoftware/",
+    "https://www.facebook.com/DatanomixSoftware/posts/the-real-test-of-a-productionmontoring-pilot-isnt-the-software-its-whether-you-g/122278121282142473/",
+    "https://www.facebook.com/DatanomixSoftware/posts/71-of-the-manufacturers-we-surveyed-said-finding-the-right-file-or-revision-is-w/122273578184142473/",
+    "https://www.facebook.com/DatanomixSoftware/videos/a-round-of-golf-and-lunch-used-to-be-how-you-won-a-customer-not-anymore-frank-bu/2595277697606079/",
+    "https://www.facebook.com/DatanomixSoftware/videos/the-next-machinist-you-hire-has-never-used-a-flip-phone-they-grew-up-on-touchscr/1723239192086865/",
+    "https://www.facebook.com/DatanomixSoftware/videos/a-machine-goes-down-at-2am-nobodys-on-the-floor-to-see-it-at-killeen-manufacturi/1112515821496306/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Datanomix note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://datanomix.io/company/board-of-directors/",
+    "https://datanomix.io/company/",
+    "https://www.linkedin.com/in/greg-mchale",
+    "https://www.crunchbase.com/person/greg-mchale-9fae",
+    "https://people.equilar.com/bio/person/greg-mchale-datanomix/27667339",
+    "https://york.ie/blog/entrepreneur-spotlight-john-joseph/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Datanomix X 投稿",
+   "results": [
+    "https://datanomix.io/",
+    "https://www.instagram.com/datanomixinc/",
+    "https://datanomix.io/resources/",
+    "https://x.com/DatanomixInc",
+    "https://x.com/DatanomixInc/status/1553044059396112386",
+    "https://accounts.datanomix.app/",
+    "https://vimeo.com/datanomix"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部29頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部29頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部29頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部29頁・検索12回）"
+ }
+}

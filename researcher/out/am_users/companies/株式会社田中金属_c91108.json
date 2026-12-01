@@ -1,0 +1,536 @@
+{
+ "name": "株式会社田中金属",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T04:53:44.476797+00:00",
+ "official_url": "http://www.tanaka-metalwork.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地（郵便番号・都道府県） 必須",
+    "value": "〒 – ※半角英数字",
+    "url": "http://www.tanaka-metalwork.co.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B-2/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒573-0005　大阪府枚方市池之宮4丁目12番1号 TEL : 072-805-0321 / FAX : 072-805-0322",
+    "url": "http://www.tanaka-metalwork.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81-3/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "・精密機械部品 省力化機械部品、金型用部品、刃物を含む加工用治具類 測定用治具類等　半導体関連部品 ・研究開発、設計、試作、製造",
+    "url": "http://www.tanaka-metalwork.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81-3/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "弊社に対するご依頼、ご相談、試作のお見積り等は下記のいずれかの方法によりご連絡ください",
+    "url": "http://www.tanaka-metalwork.co.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B-2/",
+    "pass": 1
+   },
+   {
+    "quote": "・研究開発、設計、試作、製造",
+    "url": "http://www.tanaka-metalwork.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81-3/",
+    "pass": 1
+   },
+   {
+    "quote": "レーザーに依る三次元測定用テーブル「測定用ID君」の試作を完成（近畿特許流通フェアーへの初出展）",
+    "url": "http://www.tanaka-metalwork.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81-3/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体関連部品、製造治具、弱電試作等",
+    "url": "http://www.tanaka-metalwork.co.jp/%E5%8A%A0%E5%B7%A5%E5%93%81%E3%81%AE%E7%B4%B9%E4%BB%8B/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "＊お問い合わせによるお客様の個人情報の内容は、弊社にて厳重に取り扱います",
+    "url": "http://www.tanaka-metalwork.co.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B-2/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ・お見積り依頼・カタログ請求などお気軽にお申し付けください",
+    "url": "https://www.tanakametal.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "土日祝日および年末年始などにいただいたお問い合わせは、翌営業日以降のご返信となります",
+    "url": "https://www.tanakametal.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ内容によって、ご返信までに時間を要する場合があります",
+    "url": "https://www.tanakametal.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "個人情報に関するお問い合わせ・ご質問は「お問い合わせ」にてお受けしております",
+    "url": "https://www.tanakametal.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "確かな品質と確実な納期を当たり前のこととして、受注から納入に至る全てのプロセスで品質管理を徹底し、お客様に安心と満足の製品を提供いたします",
+    "url": "http://www.tanaka-metalwork.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81-3/",
+    "pass": 1
+   },
+   {
+    "quote": "高品質で適性価格の製品を提供し、お客様に信頼され、安心される企業で有り続ける",
+    "url": "http://www.tanaka-metalwork.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81-3/",
+    "pass": 1
+   },
+   {
+    "quote": "中小企業創造活動促進法（大阪府指令 工第４０１－４号）認定製品",
+    "url": "http://www.tanaka-metalwork.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81-3/",
+    "pass": 1
+   },
+   {
+    "quote": "製品比較検索サービス「メトリー」に登録致しました",
+    "url": "https://www.tanakametal.co.jp/about/overview/",
+    "pass": 3
+   },
+   {
+    "quote": "製品比較検索サービス「メトリー」に登録致しました",
+    "url": "https://www.tanakametal.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "「田中金属株式会社」は、お客様の個人情報を安全に保管し、管理する体制を構築しお客様からの信頼をいただくと共に、その環境の下でお客様により良い製品・サービスを提供し続けたいと願っています",
+    "url": "https://www.tanakametal.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "省力化機械部品、金型用部品、刃物を含む加工用治具類",
+    "url": "http://www.tanaka-metalwork.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81-3/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体関連部品、製造治具、弱電試作等",
+    "url": "http://www.tanaka-metalwork.co.jp/%E5%8A%A0%E5%B7%A5%E5%93%81%E3%81%AE%E7%B4%B9%E4%BB%8B/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "田中金属の製品・サービス一覧｜イプロスものづくり — Nov 21, 2015 · インダストリー4.0を実現し、3次元設計、多品種小ロットから量産までをハイスピード生産する精密板金ラボ キャビネットやボックス、フレーム、制御盤や配電盤など、特殊仕様の筐体をはじめとした精密板金加工の設計・製作は田中金属（千葉県市川市 ...",
+    "url": "https://mono.ipros.com/company/detail/2049801/category/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 田中金属株式会社会社概要 | 企業情報 | 田中貴金属会社概要 | （有）田中金属会社概要 | 田中金属アルミ建材メーカー・商社 | 田中金属株式会社About Us - TANAKA田中貴金属工業 - Wikipedia — 会社概要 Company Overview ... アクセス Access 交通案内 JR中央線中野駅北口 中野サンプラザ脇より、関東バス 阿佐ヶ谷駅行に乗り、大和町3丁目下車 (約10分) JR中央線高円寺駅北口より、高円寺純情商店街を抜けて みずほ銀行を左折（徒歩約10分） 企業情報 会社概要 田中貴金属について 田中貴金属は1885年（明治18年）の創業以来、貴金属が持つ可能性の追求を重ね、貴金属のリーディングカンパニーとして幅広い製品・商品を提供しています。 PROFILE 会社概要 ... 代表取締役 田中 智隆 ～ものづくりで社会貢献・自己",
+    "url": "https://www.tanakametal.co.jp/about/overview/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | （有）田中金属会社概要 | 田中金属アルミ建材メーカー・商社 | 田中金属株式会社About Us - TANAKA田中貴金属工業 - Wikipedia — PROFILE 会社概要 ... 代表取締役 田中 智隆 ～ものづくりで社会貢献・自己実現～ 当社は戦後間もない頃に自宅横の小さなプレハブ小屋に1台の機械を置いたところから板金業を創めました。 田中金属について 経験豊富な職人の技 田中金属では、アルミ、鉄、ステンレス、真鍮、さらにチタンやモリブデンなど硬い金属などの金属までも製品に加工する経験豊富な職人がいます。 〒165-0034 東京都中野区大和町3-32-1 製品情報 ボックスレール ルーバーレール バイザーレール アルミスパンドレール 建築金物・建築資材 製作金物・金属工事 電子カタログ 図面データ 施工事例 会社情報 採用情報 お問い合わせ プライバシーポリ",
+    "url": "https://tanaka-kinzoku.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 田中金属 — 田中金属について 経験豊富な職人の技 田中金属では、アルミ、鉄、ステンレス、真鍮、さらにチタンやモリブデンなど硬い金属などの金属までも製品に加工する経験豊富な職人がいます。",
+    "url": "https://www.tanakin-herasibori.com/会社概要",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 田中金属株式会社田中貴金属工業株式会社｜お問い合わせ一覧お問い合わせ | （有）田中金属お問い合わせ | 田中貴金属 - TANAKA田中貴金属 直営店・オンラインショップ公式サイト お問い合わせ一覧お問い合わせ | 田中貴金属 産業用貴金属製品グローバルサイト — 「田中金属株式会社」は、お客様の個人情報を安全に保管し、管理する体制を構築しお客様からの信頼をいただくと共に、その環境の下でお客様により良い製品・サービスを提供し続けたいと願っています。 「田中金属株式会社」は、かかる方針のもと、“堅実なる経営”の理念に従い、以下の通り個人情報の取り扱いに関するポリシーを定め、収集したお客様に関する個人情報の適切な取り扱いに取り組んでまいります。 See full list on tanakametal.co.jp 個人情報を収集する際は、適切な範囲で適法かつ公正な手段で個人",
+    "url": "https://www.tanakametal.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "田中金属｜滋賀の金物修繕・害獣侵入口封鎖・バリカー取付・草刈り｜n... 固定された記事 【滋賀県全域対応】田中金属｜手すり・ドア等の金物修繕、害獣・鳩の永久封鎖、バリカー取付、草刈り・工具買取 田中金属｜滋賀の金物修繕・害獣侵入口封鎖・バリカー取付・草刈り1日前 1日前",
+    "url": "https://note.com/tanaka_kinzoku",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "田中金属｜滋賀の金物修繕・害獣侵入口封鎖・バリカー取付・草刈り｜note",
+    "url": "https://note.com/tanaka_kinzoku",
+    "pass": 3
+   },
+   {
+    "quote": "【滋賀県全域対応】田中金属｜手すり・ドア等の金物修繕、害獣・鳩の永久封鎖、バリカー取付、草刈り・工具買取",
+    "url": "https://note.com/tanaka_kinzoku",
+    "pass": 3
+   },
+   {
+    "quote": "田中金属｜滋賀の金物修繕・害獣侵入口封鎖・バリカー取付・草刈り",
+    "url": "https://note.com/tanaka_kinzoku",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "田中金属製作所【公式】 (@tanakakinzoku_s) / X 【シャワーホルダーセット】 田中金属製作所 NANORISM ナノリズム ナノバブルシャワーヘッド＆Tropical ketchups どこでも貼れるシャワーホルダーセット From amazon.co.jp 1 2",
+    "url": "https://x.com/tanakakinzoku_s",
+    "pass": 3
+   },
+   {
+    "quote": "【公式】株式会社TKS (@TKS_Corporate) / X ファインバブルの専業企業です🫧リアルな感想👉 #ユーザさんが最強広報部 🤔困ったら👉 #ボリーナFAQ or #TKSシャワーFAQ ほのぼのした会社です👉🌸 #TKSの日常 ※2023年社名変更：（旧）田中金属製作所→（新）TKS",
+    "url": "https://x.com/TKS_Corporate",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "田中 雅仁 - 田中金属株式会社 | LinkedIn 田中金属株式会社 · 職歴: 田中金属株式会社 · 学歴: Kyushu University · 場所: 福岡県。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで田中 雅仁さんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/masahito-tanaka-32a256214/ja",
+    "pass": 3
+   },
+   {
+    "quote": "田中 真一 - 田中金属 - 課長 | LinkedIn 田中金属 - 課長 · 職歴: 田中金属 · 場所: 日本。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで田中 真一さんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/真一-田中-1a1bb4112",
+    "pass": 3
+   },
+   {
+    "quote": "田中金属加工 (上海)有限公司 - LinkedIn 田中金属加工 (上海)有限公司 Railroad Equipment Manufacturing 上海市, 上海市 4 followers About us Website http://www.tanaka-metal.com",
+    "url": "https://www.linkedin.com/company/田中金属加工-上海-有限公司",
+    "pass": 3
+   },
+   {
+    "quote": "刘志强 - 田中金属加工(上海)有限公司 - 领英 · 工作经历: 田中金属加工 (上海)有限公司 · 教育经历: 中国石油大学（北京） · 地点: 嘉定区 · 220 位领英好友。 在领英 (一个拥有 10 亿会员的职业社区) 查看刘志强的职业档案。",
+    "url": "https://cn.linkedin.com/in/志强-刘-a085281a0",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "GINZA TANAKA（ギンザタナカ） | Chuo-ku Tokyo - Facebook田中文金属 - FacebookFacebook - log in or sign up株式会社 田中金属製作所 | Yamagata-shi Gifu - Facebookギンザタナカから田中貴金属へ】... - GINZA TANAKA（ギンザタナカ） ...GINZA - 【田中貴金属の純金コインバージュエリー】 身につけるのは、...【田中貴金属 ベストセラージュエリー】... - GINZA TANAKA（ギンザタ... GINZA TANAKA（ギンザタナカ）, Chuo. 62,360 followers · 229 talking about this. 田中貴金属（田中貴金属リテイリング）公式サイト http ... 田中文金属. 90 followers · 2 talking",
+    "url": "https://www.facebook.com/ginzatanaka/",
+    "pass": 3
+   },
+   {
+    "quote": "田中文金属 - FacebookFacebook - log in or sign up株式会社 田中金属製作所 | Yamagata-shi Gifu - Facebookギンザタナカから田中貴金属へ】... - GINZA TANAKA（ギンザタナカ） ...GINZA - 【田中貴金属の純金コインバージュエリー】 身につけるのは、...【田中貴金属 ベストセラージュエリー】... - GINZA TANAKA（ギンザタ... 田中文金属. 90 followers · 2 talking about this. 大阪で火の道具を作り続けて100年。 田中文金属が考えるちょっとでっぱった道具たちのブランド Connect with friends and the world around you on Facebook. 株式会社 田中金属製作所, Yamagata. 111 like",
+    "url": "https://www.facebook.com/tab.tanakabun/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 田中金属製作所 | Yamagata-shi Gifu - Facebook 株式会社 田中金属製作所, Yamagata. 111 likes. ウルトラファインバブルシャワーの老舗、旧 田中金属製作所から分割新設した、シン・株式会社 田中金属製作所！ ものづくり2度のV字回復を果たした、創業一族が率いる、イノベーション金属加工会社！ →TKM",
+    "url": "https://www.facebook.com/100091477057145/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.tanaka-metalwork.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tanaka-metalwork.co.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tanaka-metalwork.co.jp/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%83%9E%E3%83%83%E3%83%97/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tanaka-metalwork.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81-3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tanaka-metalwork.co.jp/%E5%8A%A0%E5%B7%A5%E5%93%81%E3%81%AE%E7%B4%B9%E4%BB%8B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tanaka-metalwork.co.jp/%E6%B2%BF%E9%9D%A9/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tanaka-metalwork.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E3%80%80/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tanaka-metalwork.co.jp/%E8%A8%AD%E5%82%99%E7%B4%B9%E4%BB%8B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tanaka-metalwork.co.jp/%E8%A8%AD%E5%82%99%E7%B4%B9%E4%BB%8B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tanaka-metalwork.co.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B-2/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.anazawa.co.jp/2026/07/20/small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nipponkinzoku.co.jp/prototype",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://san-kk.co.jp/technical/item/test/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E4%B8%AD%E8%B2%B4%E9%87%91%E5%B1%9E%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tanakametal.co.jp/about/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tanaka.co.jp/company/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ginzatanaka.co.jp/jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tanakametal.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gold.tanaka.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tanaka_kinzoku",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/tanakakinzoku_s",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/TKS_Corporate",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/masahito-tanaka-32a256214/ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/真一-田中-1a1bb4112",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/田中金属加工-上海-有限公司",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/in/志强-刘-a085281a0",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ginzatanaka/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/tab.tanakabun/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100091477057145/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "田中金属 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.anazawa.co.jp/2026/07/20/small-lot/",
+    "https://www.nipponkinzoku.co.jp/prototype",
+    "https://san-kk.co.jp/technical/item/test/",
+    "https://mono.ipros.com/company/detail/2049801/category/",
+    "https://terada-lathing.jp/technique/technique_challenge_01.html",
+    "https://shinchu-kakou.com/advantages/quality_control/",
+    "https://www.tanasei.co.jp/products/solution/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "田中金属 会社概要 事業内容",
+   "results": [
+    "https://ja.wikipedia.org/wiki/田中貴金属工業",
+    "https://www.tanakametal.co.jp/about/overview/",
+    "https://www.tanaka.co.jp/company/about/",
+    "https://tanaka-kinzoku.jp/about/",
+    "https://www.tanakin-herasibori.com/会社概要",
+    "http://www.tanakametal.co.jp/",
+    "https://www.tanaka.co.jp/english/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "田中金属 お問い合わせ メール",
+   "results": [
+    "https://www.ginzatanaka.co.jp/jp/contact/",
+    "https://www.tanakametal.co.jp/contact/",
+    "https://gold.tanaka.co.jp/contact/",
+    "https://shop.ginzatanaka.co.jp/shop/secure/contact.aspx",
+    "https://tanaka-preciousmetals.com/jp/contact/",
+    "https://tanaka-kinzoku.jp/contact/",
+    "https://www.tanaka.co.jp/support/req/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 田中金属",
+   "results": [
+    "https://note.com/tanaka_mirailab/n/n5eb08f1cce09",
+    "https://note.com/tanaka_kinzoku",
+    "https://note.com/tanaka_mirailab",
+    "https://note.com/tanaka_mirailab/n/n781621be56dc",
+    "https://note.com/tanaka_mirailab/n/n85e8e2373685",
+    "https://note.com/interestingtopic/n/n685800841999",
+    "https://note.com/oreo5/n/na34ae26c7613"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 田中金属",
+   "results": [
+    "https://x.com/tanakakinzoku_s",
+    "https://x.com/TKS_Corporate",
+    "https://x.com/tanaka_icearena",
+    "https://x.com/tanaka_gold",
+    "https://x.com/tanaka_corpo",
+    "https://x.com/hashtag/田中貴金属",
+    "https://x.com/tanaka_icearena/status/2118938888576397378"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 田中金属",
+   "results": [
+    "https://jp.linkedin.com/in/masahito-tanaka-32a256214/ja",
+    "https://jp.linkedin.com/in/真一-田中-1a1bb4112",
+    "https://www.linkedin.com/company/田中金属加工-上海-有限公司",
+    "https://cn.linkedin.com/in/志强-刘-a085281a0",
+    "https://in.linkedin.com/company/linkedin",
+    "https://www.linkedin.com/",
+    "https://cn.linkedin.com/in/frank-h-4b33a6176/zh-cn"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 田中金属",
+   "results": [
+    "https://www.facebook.com/ginzatanaka/",
+    "https://www.facebook.com/tab.tanakabun/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/100091477057145/",
+    "https://www.facebook.com/ginzatanaka/posts/ギンザタナカから田中貴金属へ2025年11月21日ギンザタナカから田中貴金属へ店舗名が変わりました名前表示名は田中貴金属_田中貴金属リテイリング公式に変更いたし/1257745563059603/",
+    "https://www.facebook.com/ginzatanaka/photos/田中貴金属の純金コインバージュエリー身につけるのは流行ではなく価値田中貴金属で人気の純金コインバージュエリー純金の豊かな輝きと無駄を削ぎ落としたデザインが魅力で/1524588833041940/",
+    "https://www.facebook.com/ginzatanaka/posts/田中貴金属-ベストセラージュエリー田中貴金属のコインバーウィーン金貨ハーモニーメイプルリーフ金貨どれも田中貴金属でとても人気のあるペンダントトップですゴールドネ/1214518374048989/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "田中金属 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/tanaka_mirailab/n/nef5be9a9a74b",
+    "https://note.com/tanaka_mirailab/n/n85e8e2373685",
+    "https://special.nikkeibp.co.jp/atclh/ONB/25/tanaka0926/",
+    "https://www.tanaka.co.jp/news/press-release/000857.html",
+    "https://www.tanaka.co.jp/news/topics/000870.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "田中金属 X 投稿",
+   "results": [
+    "http://www.tanakametal.co.jp/",
+    "https://shinchu-kakou.com/whatsnew/",
+    "https://x.com/metal_yakuzen",
+    "https://x.com/metal_tnk/status/2126961399243137513",
+    "https://search.yahoo.co.jp/realtime/search/田中貴金属/",
+    "https://www.tanaka.co.jp/sns/",
+    "https://www.pixiv.net/artworks/152639808"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部19頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部19頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部19頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部19頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部19頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部19頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部19頁・検索9回）"
+ }
+}

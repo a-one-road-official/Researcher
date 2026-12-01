@@ -1,0 +1,1182 @@
+{
+ "name": "Crunchbase",
+ "aliases": [],
+ "context": "旧営業リスト｜Non-AUMS｜未接触",
+ "researched_at": "2026-12-01T05:12:43.869853+00:00",
+ "official_url": "https://www.crunchbase.com",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：2007年7月",
+    "url": "https://www.forstartups.com/news/partnership-crunchbase",
+    "pass": 3
+   },
+   {
+    "label": "設立日",
+    "value": "設立日：2016年9月1日",
+    "url": "https://www.forstartups.com/news/partnership-crunchbase",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "東京都港区六本木1丁目6-1 泉ガーデンタワー36F",
+    "url": "https://www.forstartups.com/news/partnership-crunchbase",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "We must verify your session before you can proceed",
+    "url": "https://www.crunchbase.com/",
+    "pass": 1
+   },
+   {
+    "quote": "また、基本的なデータエクスポートについても各プランで月間上限が設定されており、Proプランでは2千行、Businessプランでは5千行となっています",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "企業リストの本格的な調査や管理を行う場合は、有料のProプランまたはBusinessプランへのアップグレードが実質的に必要になると考えられます",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Crunchbase Enterprise",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "PROS Pricing & Revenue Management",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Wiser Solutions Pricing",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Amazon Automate Pricing",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Meta Presence Platform",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "QuillBot AI Presentation Maker",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Red Hat Enterprise Linux",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Sprinklr Modern Engagement",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "VideoProc Converter AI",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "ADP Recruitment Management",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Netskope Data Loss Prevention",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Sumo Logic Enterprise Operation",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Sumo Logic Enterprise Security",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Video Interaction API",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Greenhouse Onboarding",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Barracuda Security Awareness Training",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Barracuda Impersonation Protection",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Social Media Protection",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Proofpoint Data Discover",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Proofpoint Email Encryption",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Proofpoint Supervision",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Proofpoint Web Security",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "SECURITY AWARENESS TRAINING",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "フォースタートアップス株式会社 PR担当：石橋・友行",
+    "url": "https://www.forstartups.com/news/partnership-crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.forstartups.com/form/pr-form",
+    "url": "https://www.forstartups.com/news/partnership-crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Learn how companies use our products to grow their revenue, businesses, and teams.",
+    "url": "https://about.crunchbase.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "“Crunchbase surfaces information so quickly we don’t even have to think about going to look for it. My sales reps get immediate updates on funding rounds, acquisitions, and hot companies. Crunchbase helps them drill down and see what’s happening in their territory, while also highlighting the high-priority organizations that they want to go after.”",
+    "url": "https://about.crunchbase.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Sales Enablement & Training Specialist, LinkSquares",
+    "url": "https://about.crunchbase.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "\"Crunchbase has transformed how we benchmark companies. We’re able to uncover competitors that aren’t visible through standard searches and spot potential follow-on investors by analyzing investment patterns — insights that directly strengthen our diligence process.\"",
+    "url": "https://about.crunchbase.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "“Crunchbase has been invaluable in helping us identify promising companies earlier. The heat scores and Funding Predictions ensure we’re focusing on the right opportunities at the right time.”",
+    "url": "https://about.crunchbase.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "“Game changer for prospecting.”",
+    "url": "https://about.crunchbase.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "“Crunchbase provides a dataset of startup and funding data which constitutes the backbone of what we do.”",
+    "url": "https://about.crunchbase.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Predicting Winners: This VC Firm Sharpens Deal Flow with Crunchbase’s Predictions",
+    "url": "https://about.crunchbase.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Crunchbase’s Predictions really stood out to us. In this era of AI, there's enormous value in a company that has accumulated that much data and knows how to put it to work. Crunchbase has a real head start here.",
+    "url": "https://about.crunchbase.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "How Allied Sports Uses Crunchbase to Generate Qualified Leads",
+    "url": "https://about.crunchbase.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "“Before using Crunchbase, we didn’t have visibility into which companies were actively raising or growing. Now, we can spot funding activity early and move faster on high-potential leads.”",
+    "url": "https://about.crunchbase.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "DST Global Uncovers High-Growth Companies Earlier with Crunchbase’s Predictive Intelligence",
+    "url": "https://about.crunchbase.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "\"The heat scores and Funding Predictions ensure we’re focusing on the right opportunities.\"",
+    "url": "https://about.crunchbase.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "\"Crunchbase has impressive regional coverage and gives us access to hard-to-find data.\"",
+    "url": "https://about.crunchbase.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Jones Lang LaSalle Streamlines Prospecting with Crunchbase’s Data Enrichment",
+    "url": "https://about.crunchbase.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "\"Crunchbase is a critical tool for sourcing high-quality leads. \"",
+    "url": "https://about.crunchbase.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "\"Crunchbase has improved our data quality and accelerated our workflows.\"",
+    "url": "https://about.crunchbase.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Calibre One Accelerates Executive Search with Crunchbase’s Predictive Intelligence",
+    "url": "https://about.crunchbase.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Clay Strengthens Its Product Value with Crunchbase’s Predictive Intelligence",
+    "url": "https://about.crunchbase.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "How LinkSquares Cut Prospecting Time by 60% with Crunchbase",
+    "url": "https://about.crunchbase.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Maxio Reduced Its Prospecting Time in One Month with Crunchbase",
+    "url": "https://about.crunchbase.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "It’s helped me win new clients, and deliver incredible results and prospects to my customers.",
+    "url": "https://about.crunchbase.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Unlock Predictive Company Intelligence",
+    "url": "https://about.crunchbase.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Instantly discover the most relevant private companies",
+    "url": "https://about.crunchbase.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Act fast on private market opportunities and mitigate risk with automated analysis",
+    "url": "https://about.crunchbase.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "McConnell氏は、「Compared to the past it's not that great but compared to the recent past it's doing pretty good. We’re at like 2019 levels of funding, but more than half off of our peak in 2021（過去と比べれば今ひとつだが、直近と比べればそれなりに良い",
+    "url": "https://note.com/startup_now0708/n/n4d07fc8e8ad5",
+    "pass": 3
+   },
+   {
+    "quote": "「If I'm an internal IT person at any company, instead of buying an external CRM, I'd build a custom solution in-house. AI will allow me to code a decent app myself today, and in a year it will be enterprise-class（どの企業においても、従来はCRMを外部購入していたが、AIがあれば今日でもそれなりに使えるアプリを自分で構築できる",
+    "url": "https://note.com/startup_now0708/n/n4d07fc8e8ad5",
+    "pass": 3
+   },
+   {
+    "quote": "McConnell氏は、「Proprietary, unique, changing time-series data（専有の、独自で、変動する時系列データ）だけが真に防御力を持つ」と断言する",
+    "url": "https://note.com/startup_now0708/n/n4d07fc8e8ad5",
+    "pass": 3
+   },
+   {
+    "quote": "4. 専有データ（Proprietary Data）の役割",
+    "url": "https://note.com/startup_now0708/n/n4d07fc8e8ad5",
+    "pass": 3
+   },
+   {
+    "quote": "「We have 80 million users, so we know what investors are searching for, what profiles they view, and how these trends change over time. No one else has that data（我々は8,000万人のユーザーを抱えている",
+    "url": "https://note.com/startup_now0708/n/n4d07fc8e8ad5",
+    "pass": 3
+   },
+   {
+    "quote": "McConnell氏は、「We have over 95% precision in our acquisition predictions（買収予測において95%以上の精度を達成している）」と語り、膨大な特徴量（Feature Vectors）を用いて機械学習モデルを構築している",
+    "url": "https://note.com/startup_now0708/n/n4d07fc8e8ad5",
+    "pass": 3
+   },
+   {
+    "quote": "「If we can predict which companies are likely to be acquired and show users the drivers behind that prediction, we can help them proactively approach the right buyers or sell at the optimalタイミング（どの企業が買収されやすいかを予測し、その理由をユーザーに示すことで、適切なバイヤーに事前にアプローチしたり、最適なタイミングで売却を検討できるようになる）」",
+    "url": "https://note.com/startup_now0708/n/n4d07fc8e8ad5",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Crunchbaseは、スタートアップ・非上場企業データベースを提供するサービスです",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Crunchbaseは数百万社規模のスタートアップやベンチャー企業のデータを網羅しており、非上場企業に特化した情報基盤を提供しています",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "上場企業と金融市場データの分析に強く、投資調査の画面として使いやすいです",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "未上場企業の資金調達やスタートアップ探索では、上場企業や金融市場寄りの情報に偏りやすいです",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "営業先や投資候補を未上場企業まで広げる場合は、収録対象が上場中心のため探索範囲が届きにくいです",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "金融庁の開示書類を無料で確認でき、上場企業の有価証券報告書を一次情報として見られます",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "未上場企業や海外スタートアップの検索では、対象範囲が国内の開示情報に限られやすいです",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Zoom Revenue Accelerator",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "PROS Pricing & Revenue Management",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Barracuda Incident Response",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Barracuda Security Awareness Training",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Barracuda Impersonation Protection",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Stripe Revenue Recognition",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Barracuda Web Application Firewall",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Learn how companies use our products to grow their revenue, businesses, and teams.",
+    "url": "https://about.crunchbase.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "“Crunchbase surfaces information so quickly we don’t even have to think about going to look for it. My sales reps get immediate updates on funding rounds, acquisitions, and hot companies. Crunchbase helps them drill down and see what’s happening in their territory, while also highlighting the high-priority organizations that they want to go after.”",
+    "url": "https://about.crunchbase.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "McConnell氏は、「We have over 95% precision in our acquisition predictions（買収予測において95%以上の精度を達成している）」と語り、膨大な特徴量（Feature Vectors）を用いて機械学習モデルを構築している",
+    "url": "https://note.com/startup_now0708/n/n4d07fc8e8ad5",
+    "pass": 3
+   },
+   {
+    "quote": "「If we can predict which companies are likely to be acquired and show users the drivers behind that prediction, we can help them proactively approach the right buyers or sell at the optimalタイミング（どの企業が買収されやすいかを予測し、その理由をユーザーに示すことで、適切なバイヤーに事前にアプローチしたり、最適なタイミングで売却を検討できるようになる）」",
+    "url": "https://note.com/startup_now0708/n/n4d07fc8e8ad5",
+    "pass": 3
+   },
+   {
+    "quote": "「If the smartest chess players peak by age 29, then young entrepreneurs should start their businesses in their late teens. AI will enable them to build a company and reach $10M ARR quickly, then exit while they still can（チェスの世界では、29歳でピークを迎える",
+    "url": "https://note.com/startup_now0708/n/n4d07fc8e8ad5",
+    "pass": 3
+   },
+   {
+    "quote": "AIのおかげで、素早く年間ARR1,000万ドルを達成し、適切なタイミングでエグジットできる）」",
+    "url": "https://note.com/startup_now0708/n/n4d07fc8e8ad5",
+    "pass": 3
+   },
+   {
+    "quote": "A Watertown, Massachusetts-based company developing bone marrow-targeted therapies for severe blood diseases. The $120 million Series B is part of a total of $173 million raised since inception (combined Series A and B). The Series B was led by OrbiMed, while the $53 million Series A was led by Scion Life Sciences and venBio.",
+    "url": "https://note.com/startup_now0708/n/nee8bac465532?hl=en",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Amazon Simple Email Service",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "EMAIL SECURITY APPLIANCES",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Proofpoint Email Encryption",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Proofpoint Email Isolation",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "フォースタートアップス、米国Crunchbaseと業務提携｜ニュース｜フォースタートアップス株式会社",
+    "url": "https://www.forstartups.com/news/partnership-crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "「STARTUP DB」と「Crunchbase」のデータ連携を開始、 グローバルプレイヤーの参加による日本国内ベンチャー・スタートアップ市場の成長加速へ",
+    "url": "https://www.forstartups.com/news/partnership-crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "成長産業支援事業を推進するフォースタートアップス株式会社（本社：東京都港区、代表取締役社長：志水雄一郎 以下、フォースタートアップス）は、世界最大級のベンチャー企業データベース「",
+    "url": "https://www.forstartups.com/news/partnership-crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "「STARTUP DB」が保有する日本国内のスタートアップ・ベンチャー企業に関する10,000社以上の英訳されたデータが、「Crunchbase」に掲載されます",
+    "url": "https://www.forstartups.com/news/partnership-crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "「Crunchbase」を利用する5,000万ユーザーを超える世界中の投資家・起業家・リサーチャーなどのプロフェッショナルは、「STARTUP DB」が保有する日本企業の情報を英語で閲覧することが可能になります",
+    "url": "https://www.forstartups.com/news/partnership-crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは、フォースタートアップスをパートナーとして迎えることで、優れたテクノロジーが集積している日本のスタートアップ企業のエコシステムの網羅性を高めることができて大変嬉しく思います",
+    "url": "https://www.forstartups.com/news/partnership-crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "米国Crunchbaseから日本国内のデータパートナーとしてお選びいただいたことに誇りに思います",
+    "url": "https://www.forstartups.com/news/partnership-crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは、日本の成長産業セクター全体の情報を集約、可視化し、誰もが利用できる形にすることで、個人や企業の意思決定をサポートするために、信頼できるデータベースを構築してまいりました",
+    "url": "https://www.forstartups.com/news/partnership-crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "また、これまでは英訳された日本の成長産業セクター特化型の企業データベースがないため、日本のマーケットの現状が英語圏のプロフェッショナル達には正しく把握されていませんでした",
+    "url": "https://www.forstartups.com/news/partnership-crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "そのため、日本国内には優れた起業家・スタートアップ・サービスが存在するにも関わらず、各国の成長産業セクターに比べて、評価は低く、投資・アライアンスの機会も不十分なものとなっていました",
+    "url": "https://www.forstartups.com/news/partnership-crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "今回の業務提携により、海外からの投資・アライアンスが拡大し、日本の成長産業セクター全体の成長・発展に繋がることを期待しています",
+    "url": "https://www.forstartups.com/news/partnership-crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "企業データベースは、10,000社を越える日本のベンチャー・スタートアップ企業の情報を保有するとともに、起業家・投資家、エコシステムビルダーの方々累計100名以上のインタビューコンテンツをリリースしています",
+    "url": "https://www.forstartups.com/news/partnership-crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "また、世界最大級のベンチャー企業データベース「Crunchbase」とデータ連携し、日本企業の情報を海外のプロフェッショナルに届けることで、国内の成長産業領域市場の発展に貢献しています",
+    "url": "https://www.forstartups.com/news/partnership-crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "成長産業支援事業を推進するフォースタートアップス株式会社は、「世界で勝負できる産業、企業、サービス、⼈を創出し、⽇本の成⻑を⽀えていくこと」をミッションとして掲げ、「for Startups」というビジョンのもと、インターネット/IoTセクター、Fintech、ディープテック領域も含めた成長産業領域特化型の採用⽀援と起業⽀援を中⼼に事業を拡大",
+    "url": "https://www.forstartups.com/news/partnership-crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、エコシステムビルディングの取り組みとして⽇本最⼤級のスタートアップイベント『SLUSH TOKYO』を企画・協賛しています",
+    "url": "https://www.forstartups.com/news/partnership-crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "【フォースタートアップス株式会社 会社概要】",
+    "url": "https://www.forstartups.com/news/partnership-crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "会社名：フォースタートアップス株式会社（英文表記：for Startups, Inc.）",
+    "url": "https://www.forstartups.com/news/partnership-crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "所在地：東京都港区六本木1丁目6-1 泉ガーデンタワー36F",
+    "url": "https://www.forstartups.com/news/partnership-crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "備考：一般社団法人日本ベンチャーキャピタル協会(JVCA)CVC会員、経済産業省J-Startup Supporters選定企業",
+    "url": "https://www.forstartups.com/news/partnership-crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "フォースタートアップス株式会社 PR担当：石橋・友行",
+    "url": "https://www.forstartups.com/news/partnership-crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "https://forstartups.com/topics/crunchbase-news-partner-to-expand-data-on-japan/",
+    "url": "https://www.forstartups.com/news/partnership-crunchbase",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "FitGap | Crunchbaseとは？強み、注意点を専門家がレビュー — 導入前に必要な連携機能やデータ量を確認し、適切なプランを選択することが重要です。 無料版は機能限定 Crunchbaseでは無料アカウントも提供されていますが、検索結果が最大5件までに制限されるなど、機能面で大きな制約があります。",
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "List of top Japan Startups - Crunchbase Hub Profileフォースタートアップス、米国Crunchbaseと業務提携｜ニュース｜フォ...フォースタートアップス、世界最大級のベンチャー企業データベース『C...フォースタートアップス、世界最大級のベンチャー企業データベース『C...Crunchbase | Private Company Data & Predictive Intelligence世界最大級ベンチャーデータベース「CrunchBase」の運営の裏側を聞く ... — Organizations in this hub have their headquarters located in Japan, Asia; notable events and people located in Japan are also included",
+    "url": "https://www.crunchbase.com/hub/japan-startups",
+    "pass": 3
+   },
+   {
+    "quote": "フォースタートアップス、米国Crunchbaseと業務提携｜ニュース｜フォ... — 米国Crunchbase CEO Jager McConnellのコメント 私たちは、フォースタートアップスをパートナーとして迎えることで、優れたテクノロジーが集積している日本のスタートアップ企業のエコシステムの網羅性を高めることができて大変嬉しく思います。",
+    "url": "https://www.forstartups.com/news/partnership-crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Crunchbase | Private Company Data & Predictive Intelligence — Predictive Intelligence Changes What's Possible Crunchbase gives you the power to know first, decide first, and act first. From funding rounds to IPOs, acquisitions to closures, anticipate every major moment in a private company's lifecycle.",
+    "url": "https://www.crunchbase.com/",
+    "pass": 3
+   },
+   {
+    "quote": "世界最大級ベンチャーデータベース「CrunchBase」の運営の裏側を聞く ... — Oct 29, 2015 · 2007年7月にTechCrunchの子会社として創業し、いまや世界最大級のベンチャーデータベースに成長したCrunchBase。世界中のベンチャーキャピタリストやジャーナリストたちが毎日チェックして...",
+    "url": "https://techblitz.com/startup-interview/crunch-base/",
+    "pass": 3
+   },
+   {
+    "quote": "List of top Japan Startups - Crunchbase Hub ProfileList of top Japan Companies (Top 10K) - Crunchbase Hub ProfileList of top Japan Companies - Crunchbase Hub ProfileCrunchbase | Private Company Data & Predictive IntelligenceList of top Japan Venture Capital Investors - CrunchbaseA Deep Dive into Japan’s Current Innovation EcosystemCrunchbase + for Startups, Inc. Partner to Expand Data on Japan — O",
+    "url": "https://www.crunchbase.com/hub/japan-startups",
+    "pass": 3
+   },
+   {
+    "quote": "List of top Japan Companies (Top 10K) - Crunchbase Hub ProfileList of top Japan Companies - Crunchbase Hub ProfileCrunchbase | Private Company Data & Predictive IntelligenceList of top Japan Venture Capital Investors - CrunchbaseA Deep Dive into Japan’s Current Innovation EcosystemCrunchbase + for Startups, Inc. Partner to Expand Data on Japan — The top 10,000 companies and startups in Japan, by C",
+    "url": "https://www.crunchbase.com/hub/japan-companies",
+    "pass": 3
+   },
+   {
+    "quote": "List of top Japan Companies - Crunchbase Hub ProfileCrunchbase | Private Company Data & Predictive IntelligenceList of top Japan Venture Capital Investors - CrunchbaseA Deep Dive into Japan’s Current Innovation EcosystemCrunchbase + for Startups, Inc. Partner to Expand Data on Japan — Organizations in this hub have their headquarters located in Japan, Jawa Tengah, Indonesia; notable events and peo",
+    "url": "https://www.crunchbase.com/hub/japan-companies-c44e",
+    "pass": 3
+   },
+   {
+    "quote": "Crunchbase | Private Company Data & Predictive Intelligence — Discover private company data, funding insights, and AI-powered predictions with Crunchbase.",
+    "url": "https://www.crunchbase.com/",
+    "pass": 3
+   },
+   {
+    "quote": "List of top Japan Venture Capital Investors - CrunchbaseA Deep Dive into Japan’s Current Innovation EcosystemCrunchbase + for Startups, Inc. Partner to Expand Data on Japan — Aug 3, 2001 · Organizations in this hub have their headquarters located in Japan, Asia; notable events and people located in Japan are also included. This list of venture capital investors headquartered in Japan provides data",
+    "url": "https://www.crunchbase.com/hub/japan-venture-capital-investors",
+    "pass": 3
+   },
+   {
+    "quote": "Crunchbase Customer Stories | Success Stories & ReviewsCrunchbase - Customer Case StudyCrunchbase B2B Case Studies & Customer SuccessesCrunchbase | Private Company Data & Predictive Intelligence28 Crunchbase Case Studies, Success Stories, & Customer ...Clay Strengthens Its Product Value with Crunchbase’s ...Crunchbase - Case Study — See how companies use Crunchbase to grow revenue and teams. Read ",
+    "url": "https://about.crunchbase.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Crunchbase - Customer Case Study — Crunchbase (Computer Software) partnered with Split (Computer Software) to solve key challenges. \"Crunchbase - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/split-software/case-study/crunchbase-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Crunchbase B2B Case Studies & Customer Successes — Crunchbase is the leading provider of private-company prospecting and research solutions. 70 million users—including salespeople, entrepreneurs, investors, and market researchers—use Crunchbase to prospect for new business opportunities.",
+    "url": "https://www.casestudies.com/company/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "28 Crunchbase Case Studies, Success Stories, & Customer ... — Crunchbase has a 4.8/5 star rating. Learn what their customers think, get 28 free case studies and more.",
+    "url": "https://www.featuredcustomers.com/vendor/crunchbase/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Crunchbase – Financial Footprint & Growth Factors – 2026 — Crunchbase reflects growth via estimated revenue of $39M, team of around 200+ employees in San Francisco, with increasing traction in its field.",
+    "url": "https://compworth.com/company/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Crunchbase - 2026 Company Profile, Team, Funding ... - TracxnCrunchbase - 2026 Company Profile, Funding & Investors | The ...Crunchbase - Crunchbase Company Profile & FundingCrunchbase 2026 Company Profile: Valuation, Funding ...Crunchbase Information - RocketReachCrunchbase - Financial Details — Nov 17, 2026 · Crunchbase is a series D company based in San Francisco (United States), founded in 200",
+    "url": "https://tracxn.com/d/companies/crunchbase/__gb1DtOGCcQTMquNoJPeAPjRiyIWOZHknCUvJqTHykRs",
+    "pass": 3
+   },
+   {
+    "quote": "Crunchbase - 2026 Company Profile, Funding & Investors | The ... — Oct 15, 2026 · Founded in 2007 and headquartered in San Francisco, United States, Crunchbase operates in the private market data sector. Datasets on companies are delivered to support visibility into investment opportunities for investors, entrepreneurs, and market researchers. Market research tools are offered, incorporating fundi",
+    "url": "https://www.thecompanycheck.com/company/b/crunchbase/0dygr57ixaqicmgd7",
+    "pass": 3
+   },
+   {
+    "quote": "Crunchbase - Crunchbase Company Profile & FundingCrunchbase 2026 Company Profile: Valuation, Funding ...Crunchbase Information - RocketReachCrunchbase - Financial Details — Crunchbase is a predictive private company intelligence solution, powered by live company data, AI, and market activity from 80M+ users. Information on valuation, funding, cap tables, investors, and executives for Crunchbase. U",
+    "url": "https://www.crunchbase.com/organization/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Crunchbase 2026 Company Profile: Valuation, Funding ...Crunchbase Information - RocketReachCrunchbase - Financial Details — Information on valuation, funding, cap tables, investors, and executives for Crunchbase. Use the PitchBook Platform to explore the full profile. Crunchbase is a Software, Software Development, and Database & File Management Software company located in San Francisco, Californi",
+    "url": "https://pitchbook.com/profiles/company/85884-22",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "CrunchBaseとは？｜TechBits - note（ノート） Apr 15, 2024 · CrunchBaseは、スタートアップ企業、ベンチャーキャピタル、投資家、およびビジネスコミュニティ全般に関連する情報を集約したデータベースです。このプラットフォームは、企業の創設者、投資された金額、企業の成長段階、業界、所在地など、さまざまなビジネスに関する詳細情報を提供し ...",
+    "url": "https://note.com/techbits/n/n195649735313",
+    "pass": 3
+   },
+   {
+    "quote": "Crunchbase CEOが語る、AI時代のスタートアップ投資とデータ戦略 Jun 4, 2025 · 4-2. Crunchbaseのデータ戦略と課題 Crunchbaseは、創業以来、ユーザー生成コンテンツ（UGC）のデータをフックに成長してきたが、McConnell氏によれば「ユーザー生成コンテンツはもはや全体の5％に過ぎず、主戦場は他のデータパイプラインに移っている」。",
+    "url": "https://note.com/startup_now0708/n/n4d07fc8e8ad5",
+    "pass": 3
+   },
+   {
+    "quote": "[11/14 - 11/20] Notable Large-Scale Funding for Overseas ... On November 20, Crunchbase News published the top 10 U.S. funding rounds announced between November 14 and 20. The top spot went to Science, a company working on technology to connect brains and computers, which raised $400 million. Seven other U.S. companies raised over $100 million. The larges",
+    "url": "https://note.com/startup_now0708/n/nee8bac465532?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "CrunchBaseとは？｜TechBits",
+    "url": "https://note.com/techbits/n/n195649735313",
+    "pass": 3
+   },
+   {
+    "quote": "は、スタートアップ企業、ベンチャーキャピタル、投資家、およびビジネスコミュニティ全般に関連する情報を集約したデータベースです。このプラットフォームは、企業の創設者、投資された金額、企業の成長段階、業界、所在地など、さまざまなビジネスに関する詳細情報を提供しています。ユーザーはこれらの情報を使って、市場分析、業界のトレンド把握、競合分析、投資機会の特定などに利用できます。",
+    "url": "https://note.com/techbits/n/n195649735313",
+    "pass": 3
+   },
+   {
+    "quote": ": 各企業の詳細情報が記載されており、事業内容、歴史、投資情報、関連するニュース記事まで幅広くカバーしています。",
+    "url": "https://note.com/techbits/n/n195649735313",
+    "pass": 3
+   },
+   {
+    "quote": ": スタートアップへの投資ラウンド、関与した投資家、投資額などの詳細情報を提供します。",
+    "url": "https://note.com/techbits/n/n195649735313",
+    "pass": 3
+   },
+   {
+    "quote": ": 重要なビジネスパーソナリティや起業家、投資家のプロファイルを掲載し、その経歴や関与したビジネスプロジェクトについて知ることができます。",
+    "url": "https://note.com/techbits/n/n195649735313",
+    "pass": 3
+   },
+   {
+    "quote": ": 最新のビジネスニュースや業界の動向が随時更新され、関連する分析記事やレポートへのアクセスも可能です。",
+    "url": "https://note.com/techbits/n/n195649735313",
+    "pass": 3
+   },
+   {
+    "quote": ": 特定の業界、地域、資金調達のステージ等に基づいて情報を絞り込むことができる高度な検索機能とフィルターを提供します。",
+    "url": "https://note.com/techbits/n/n195649735313",
+    "pass": 3
+   },
+   {
+    "quote": "CrunchBaseは、特にベンチャーキャピタリスト、市場研究者、起業家、政策立案者にとって非常に価値のあるリソースとされています。これにより、彼らは市場の機会をより効果的に評価し、戦略的な意思決定を行うための具体的なデータにアクセスできます。",
+    "url": "https://note.com/techbits/n/n195649735313",
+    "pass": 3
+   },
+   {
+    "quote": "Crunchbase CEOが語る、AI時代のスタートアップ投資とデータ戦略｜SecondWave｜米国株・テックトレンド",
+    "url": "https://note.com/startup_now0708/n/n4d07fc8e8ad5",
+    "pass": 3
+   },
+   {
+    "quote": "Crunchbase CEOが語る、AI時代のスタートアップ投資とデータ戦略",
+    "url": "https://note.com/startup_now0708/n/n4d07fc8e8ad5",
+    "pass": 3
+   },
+   {
+    "quote": "SecondWave｜米国株・テックトレンド",
+    "url": "https://note.com/startup_now0708/n/n4d07fc8e8ad5",
+    "pass": 3
+   },
+   {
+    "quote": "本稿では、CrunchbaseのCEOであるJager McConnell氏へのインタビューをもとに、スタートアップ投資の現状からAI時代におけるデータ企業のあり方、さらには予測モデルや組織変革に至るまで、多岐にわたるテーマを専門的かつわかりやすく解説する。",
+    "url": "https://note.com/startup_now0708/n/n4d07fc8e8ad5",
+    "pass": 3
+   },
+   {
+    "quote": "以下、各セクションごとに番号を付し、必要に応じてサブセクションを設けて解説する。",
+    "url": "https://note.com/startup_now0708/n/n4d07fc8e8ad5",
+    "pass": 3
+   },
+   {
+    "quote": "Jager McConnell氏によれば、2025年時点のスタートアップ投資は、「2019年の水準に近いが、2021年のピークからは半分以下に減少している」という。McConnell氏は、「Compared to the past it's not that great but compared to the recent past it's doing pretty good. We’re at like 2019 levels of funding, but more than half off of our peak in 2021（過去と比べれば今ひとつだが、直近と比べればそれなりに良い。2019年の水準だが、2021年のピークからは半分以上減っている）」と指摘している。つまり、VC（ベンチャーキャピタル）による資金供給は、依然として存在するものの、供給量自体は低下し、より厳しい審",
+    "url": "https://note.com/startup_now0708/n/n4d07fc8e8ad5",
+    "pass": 3
+   },
+   {
+    "quote": "多くの起業家の実感としては、シードステージの評価額は、過去と比べて依然として高い。「The average YC company today is raising money at a higher valuation than ever before（現在のYC企業の平均評価額は、これまでで最も高い）」という言葉からもわかるように、一部の人気領域、特に、AI関連領域では、投資家の関心が集中し、少数の「お宝案件」に対しては高い評価額がつく一方で、それ以外の多くの案件は資金が得にくい状況となっている。氏は「Valuations of seed-stage companies are as high as ever, but it's harder to get funding（シードステージ企業の評価額は、過去最高だが、資金を獲得するのは難しくなっている）」と述べ、この需給ギャップを象徴的に",
+    "url": "https://note.com/startup_now0708/n/n4d07fc8e8ad5",
+    "pass": 3
+   },
+   {
+    "quote": "2. SaaS vs. 社内ソリューションの議論",
+    "url": "https://note.com/startup_now0708/n/n4d07fc8e8ad5",
+    "pass": 3
+   },
+   {
+    "quote": "[11/14 - 11/20] Notable Large-Scale Funding for Overseas Startups｜SecondWave｜米国株・テックトレンド",
+    "url": "https://note.com/startup_now0708/n/nee8bac465532?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[11/14 - 11/20] Notable Large-Scale Funding for Overseas Startups",
+    "url": "https://note.com/startup_now0708/n/nee8bac465532?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "SecondWave｜米国株・テックトレンド",
+    "url": "https://note.com/startup_now0708/n/nee8bac465532?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On November 20, Crunchbase News published the top 10 U.S. funding rounds announced between November 14 and 20. The top spot went to Science, a company working on technology to connect brains and computers, which raised $400 million. Seven other U.S. companies raised over $100 million. The largest funding of the week, including international companies, was $5 billion for the UK's Isomorphic Labs. B",
+    "url": "https://note.com/startup_now0708/n/nee8bac465532?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "(Alameda, California) raised $400 million in a Series D round. It is a brain-computer interface and neuroengineering company, and its total funding has exceeded $900 million. The lead investor was not mentioned in the article.",
+    "url": "https://note.com/startup_now0708/n/nee8bac465532?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "(New York and London) raised $250 million in a Series B round, reaching a valuation of $1.5 billion. It is an AI platform for financial and professional services, led by General Atlantic and QED Investors. The company is three years old.",
+    "url": "https://note.com/startup_now0708/n/nee8bac465532?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ": As mentioned above, it reached a valuation of $1.5 billion just three years after its founding.",
+    "url": "https://note.com/startup_now0708/n/nee8bac465532?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ": A Palo Alto-based company that raised $110 million at its inception. It provides self-improving AI for enterprises and researchers, and was led by Menlo Ventures. The founder is a computer science professor at Stanford University.",
+    "url": "https://note.com/startup_now0708/n/nee8bac465532?hl=en",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "2-3. Critical Metals, Space, Infrastructure, and Automotive",
+    "url": "https://note.com/startup_now0708/n/nee8bac465532?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "crunchbase (@crunchbase) / X Predict what’s next in private markets with Crunchbase. Move earlier, act smarter, win faster with our proprietary predictive intelligence.",
+    "url": "https://x.com/crunchbase",
+    "pass": 3
+   },
+   {
+    "quote": "Crunchbase News (@crunchbasenews) / X Data-driven reporting on private markets, startups, founders, and investors. Send tips to: news@crunchbase.com",
+    "url": "https://x.com/crunchbasenews",
+    "pass": 3
+   },
+   {
+    "quote": "ADIN on X: \"seven companies raised just over 40% of the world ... seven companies raised just over 40% of the world's venture money in October. Crunchbase (@crunchbasenews) counts $59B in global venture funding for the month, up 45% from a year earlier. DeepSeek (@deepseek_ai) raised $15.9B at a $90B valuation, the largest venture round ever for a Chinese company. the other six billion-dollar roun",
+    "url": "https://x.com/ADINonline/status/2127131617843925109",
+    "pass": 3
+   },
+   {
+    "quote": "Mary Ann Azevedo (@bayareawriter) / X Freelance writer @CrunchbaseNews, @FNN_Hq, Ex-@TechCrunch. Believer in the power of kindness. maryannazev@gmail.com.",
+    "url": "https://x.com/bayareawriter",
+    "pass": 3
+   },
+   {
+    "quote": "Crunchbase Engineering (@CrunchbaseEng) / X The @ crunchbase platform serves over a billion API calls per year and enables powerful search of the full @ crunchbase Graph. We're building @ scala_lang apps to scale our data in breadth and depth and become the master record for company data.",
+    "url": "https://x.com/CrunchbaseEng",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Crunchbase - LinkedIn Crunchbase is a predictive solution that provides intelligence on private companies, powered by the unique combination of live private company data, AI, and market activity from over 80 million ...",
+    "url": "https://www.linkedin.com/company/crunchbase/",
+    "pass": 3
+   },
+   {
+    "quote": "Crunchbase: Jobs | LinkedIn Crunchbase | 164,128 followers on LinkedIn. Predict what’s next in private markets with Crunchbase. Move faster, act smarter, win more with predictive intelligence. | Crunchbase is a predictive ...",
+    "url": "https://www.linkedin.com/company/crunchbase/jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Crunchbase Jobs in United States (9,000+ Open Roles) | LinkedIn Today’s top 9,000+ Crunchbase jobs in United States. Leverage your professional network, and get hired. New Crunchbase jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/crunchbase-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Jager McConnell - Crunchbase | LinkedInCrunchbase: Culture | LinkedInGené Teare - Crunchbase | LinkedInJeanie Fang - Crunchbase | LinkedIn Experience: Crunchbase · Location: San Francisco · 500+ connections on LinkedIn. View Jager McConnell’s profile on LinkedIn, a professional community of 1 billion members. Crunchbase | 164,032 followers on LinkedIn. Predict what’s next in private markets with C",
+    "url": "https://www.linkedin.com/in/jager",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.crunchbase.com/",
+    "status": "http_403",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://fitgap.com/jp/products/crunchbase",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.forstartups.com/news/partnership-crunchbase",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://about.crunchbase.com/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/split-software/case-study/crunchbase-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/crunchbase",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.salesforce.com/partners/become-a-partner/?bc=OTH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/crunchbase",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/crunchbase/__gb1DtOGCcQTMquNoJPeAPjRiyIWOZHknCUvJqTHykRs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/crunchbase/0dygr57ixaqicmgd7",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/techbits/n/n195649735313",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/startup_now0708/n/n4d07fc8e8ad5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/startup_now0708/n/nee8bac465532?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/crunchbase",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/crunchbasenews",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ADINonline/status/2127131617843925109",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/bayareawriter",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/crunchbase/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/crunchbase/jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/crunchbase-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/jager",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/crunchbase",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CrunchbaseEng",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Crunchbase 日本 導入",
+   "results": [
+    "https://fitgap.com/jp/products/crunchbase",
+    "https://www.crunchbase.com/hub/japan-startups",
+    "https://www.forstartups.com/news/partnership-crunchbase",
+    "https://www.crunchbase.com/",
+    "https://techblitz.com/startup-interview/crunch-base/",
+    "https://www.forstartups.com/news/crunchbase-jetro-202205",
+    "https://prtimes.jp/main/html/rd/p/000000177.000032589.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Crunchbase 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Crunchbase Japan",
+   "results": [
+    "https://www.crunchbase.com/hub/japan-startups",
+    "https://www.crunchbase.com/hub/japan-companies",
+    "https://www.crunchbase.com/hub/japan-companies-c44e",
+    "https://www.crunchbase.com/",
+    "https://www.crunchbase.com/hub/japan-venture-capital-investors",
+    "https://about.crunchbase.com/blog/japans-current-innovation-ecosystem",
+    "https://about.crunchbase.com/blog/crunchbase-for-startups-partner-to-expand-japan-data"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Crunchbase manufacturing customer case study",
+   "results": [
+    "https://about.crunchbase.com/customers",
+    "https://www.casestudies.com/company/split-software/case-study/crunchbase-customer-case-study",
+    "https://www.casestudies.com/company/crunchbase",
+    "https://www.crunchbase.com/",
+    "https://www.featuredcustomers.com/vendor/crunchbase/case-studies",
+    "https://about.crunchbase.com/customer-stories/clay",
+    "https://www.pledge1percent.org/wp-content/uploads/2024/09/Crunchbase-Case-Study.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Crunchbase white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Crunchbase founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/crunchbase",
+    "https://tracxn.com/d/companies/crunchbase/__gb1DtOGCcQTMquNoJPeAPjRiyIWOZHknCUvJqTHykRs",
+    "https://www.thecompanycheck.com/company/b/crunchbase/0dygr57ixaqicmgd7",
+    "https://www.crunchbase.com/organization/crunchbase",
+    "https://pitchbook.com/profiles/company/85884-22",
+    "https://rocketreach.co/crunchbase-profile_b5f05ef7f6ec09fd",
+    "https://www.crunchbase.com/organization/crunchbase/financial_details"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Crunchbase",
+   "results": [
+    "https://note.com/techbits/n/n195649735313",
+    "https://note.com/startup_now0708/n/n4d07fc8e8ad5",
+    "https://note.com/fab_kanano",
+    "https://note.com/startup_now0708/n/nee8bac465532?hl=en",
+    "https://note.com/norito_hiraoka/n/n58dfe6f4b197",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Crunchbase",
+   "results": [
+    "https://x.com/crunchbase",
+    "https://x.com/crunchbasenews",
+    "https://x.com/ADINonline/status/2127131617843925109",
+    "https://x.com/bayareawriter",
+    "https://x.com/crunchbase/status/1122922819032047616",
+    "https://x.com/geneteare",
+    "https://x.com/Lifeoflinee/status/2127043653613031560"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Crunchbase",
+   "results": [
+    "https://www.linkedin.com/company/crunchbase/",
+    "https://www.linkedin.com/company/crunchbase/jobs",
+    "https://www.linkedin.com/jobs/crunchbase-jobs",
+    "https://www.linkedin.com/in/jager",
+    "https://www.linkedin.com/company/crunchbase/life",
+    "https://www.linkedin.com/in/geneteare",
+    "https://www.linkedin.com/in/jeaniefang"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Crunchbase",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Crunchbase note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.crunchbase.com/person/sadaaki-kato",
+    "https://www.crunchbase.com/organization/note-d8cd",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Crunchbase X 投稿",
+   "results": [
+    "https://x.com/crunchbase",
+    "https://x.com/CrunchbaseEng",
+    "https://www.crunchbase.com/",
+    "https://www.crunchbase.com/organization/twitter",
+    "https://news.crunchbase.com/venture/xcures-lands-seriesb-medical-records-ai/",
+    "https://note.com/sasamoto_akito/n/nba8dbec3772b",
+    "https://note.com/pocketstudio/n/n7afabea20243"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

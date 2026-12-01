@@ -1,0 +1,443 @@
+{
+ "name": "卓上3Dプリンターの購入者レビュー",
+ "en": "desktop 3D printer buyer reviews",
+ "aliases": [
+  "Amazonレビュー",
+  "購入者"
+ ],
+ "context": "Cの比較層。買った後の不満・返品理由",
+ "kind": "market",
+ "researched_at": "2026-12-01T05:21:32.845396+00:00",
+ "evidence": {
+  "項目4_比較相手": [
+   {
+    "quote": "This 3D printer has to be ranked at or near the top of pretty much every 3D printer review site you will come across. Almost every review you will read, whether it be from Amazon where the last time I checked, 92 out of 97",
+    "url": "https://3dprint.com/55890/buy-3d-printer-cheap/",
+    "pass": 3
+   }
+  ]
+ },
+ "figures": {},
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://www.makuake.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000053.000116374.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makuake.com/project/nexus-3d/sct/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2205/11/news019.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makuake.co.jp/news/archives/365",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E961NWt3GtbRiIrRhDTKlxoZ0boW1-BHIv42cfBABlO08uoZIDqIf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://camp-fire.jp/projects/429755/view?srsltid=AY6E960MZk7TI0-3DTxW3d5RJIo2WzHJbL03pFtd9qb5Ot4vD2I1mnBU",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://camp-fire.jp/projects/776305/view/backers?srsltid=AY6E96340elgm1K0OxxDj6MP-sno3clrmUOqyaHMpVTKnqdHhpa7REwD",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://camp-fire.jp/projects/585276/view?srsltid=AY6E960u69_Fv0s0km4NbvCwXIIiaNa_3WNIXAoPZhQAOeigqqyam4zl",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://campfire.co.jp/press/2020/04/01/princube-bestever/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://greenfunding.jp/skhonpo/projects/search?category_id=27",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000010.000063922.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://greenfunding.jp/skhonpo/projects/8730/activities/37950",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://greenfunding.jp/skhonpo/projects/8710/activities/37871",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://greenfunding.jp/skhonpo/projects/8710/activities/37964",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kickstarter.com/projects/sculptify/david-the-next-step-in-3d-printing",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kickstarter.com/projects/mosaic3d/the-palette-3d-printing-evolved",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kickstarter.com/projects/3dprinteracademy/design-for-3d-printing-useful-things-with-blender",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kickstarter.com/projects/coprint3d/co-print-multi-filament-module-for-all-bowden-3d-printer",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kickstarter.com/projects/wjsteele/ultra-bot-3d-printer",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://nomolk.hatenablog.com/entry/2025/06/08/230607",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.sharelab.jp/tag/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%83%95%E3%82%A1%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://idarts.co.jp/3dp/tiko-3d-printer-down/?srsltid=AY6E963DKrEXieHuIT5AdbjYAlDt2mb5MvWMDywiWDg48tonTBtm7BcP",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/eufyMakeOfficial/comments/1kss3rk/should_i_back_the_kickstarter_or_wait_for_retail/?tl=ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2205/19/news038.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dprint.com/55890/buy-3d-printer-cheap/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nytimes.com/wirecutter/reviews/best-home-3d-printer/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.consumerreports.org/cro/2013/08/desktop-3d-printers/index.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gizmocrowd.com/fabrication-tools/3d-printers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://auroratechchannel.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Makuake 3Dプリンター プロジェクト 支援総額 支援者数",
+   "results": [
+    "https://www.makuake.com/",
+    "https://prtimes.jp/main/html/rd/p/000000053.000116374.html",
+    "https://www.makuake.com/project/nexus-3d/sct/",
+    "https://monoist.itmedia.co.jp/mn/articles/2205/11/news019.html",
+    "https://www.makuake.co.jp/news/archives/365",
+    "https://bottleship-consulting.com/blogs/ecoperation/makuake-crowdfunding-ec-guide?srsltid=AY6E962r8ipBK8s4wRg65QKKNBAiyqpvovvFbvqFBA5MOZ3hpblAKKBU",
+    "https://www.youtube.com/watch?v=nFV3Ufa-G58",
+    "https://lp-mk-2.makuake.com/article/065",
+    "https://note.com/poco_c/n/nd2288d9ca0b1",
+    "https://www.makuake.com/project/3dprinter-maestro/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "CAMPFIRE 3Dプリンター 支援総額 支援者",
+   "results": [
+    "https://camp-fire.jp/projects/275624/view/backers?srsltid=AY6E961NWt3GtbRiIrRhDTKlxoZ0boW1-BHIv42cfBABlO08uoZIDqIf",
+    "https://camp-fire.jp/projects/429755/view?srsltid=AY6E960MZk7TI0-3DTxW3d5RJIo2WzHJbL03pFtd9qb5Ot4vD2I1mnBU",
+    "https://camp-fire.jp/projects/776305/view/backers?srsltid=AY6E96340elgm1K0OxxDj6MP-sno3clrmUOqyaHMpVTKnqdHhpa7REwD",
+    "https://camp-fire.jp/projects/585276/view?srsltid=AY6E960u69_Fv0s0km4NbvCwXIIiaNa_3WNIXAoPZhQAOeigqqyam4zl",
+    "https://campfire.co.jp/press/2020/04/01/princube-bestever/",
+    "https://camp-fire.jp/projects/569435/view?srsltid=AY6E963T25i3__-6JGWxrDyPLBpq5VnHvgsulUmB0C_5UjiOWniCJd-f",
+    "https://idarts.co.jp/3dp/phrozen-make-campfire/?srsltid=AY6E961uf-Gbbc3RQhO7sqSqb8hSkPKAW87WnU55TRX_GROBSmMbTT-P",
+    "https://camp-fire.jp/projects/844986/view?srsltid=AY6E962LAOogF28SlsR50LSN4KyIVlCg6HQnJo2zpH-nCkctKYiVncqn",
+    "https://news.sharelab.jp/tag/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%83%95%E3%82%A1%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "GREEN FUNDING 3Dプリンター 支援総額",
+   "results": [
+    "https://greenfunding.jp/skhonpo/projects/search?category_id=27",
+    "https://prtimes.jp/main/html/rd/p/000000010.000063922.html",
+    "https://greenfunding.jp/skhonpo/projects/8730/activities/37950",
+    "https://greenfunding.jp/skhonpo/projects/8710/activities/37871",
+    "https://greenfunding.jp/skhonpo/projects/8710/activities/37964",
+    "https://greenfunding.jp/skhonpo",
+    "https://greenfunding.jp/lab/projects/4527",
+    "https://greenfunding.jp/skhonpo/projects/8730",
+    "https://greenfunding.jp/portals/ranking?page=31",
+    "https://skhonpo.com/blogs/3dprinter-practice/3d-printer-subsidy-guide-2026"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:kickstarter.com 3D printer backers pledged",
+   "results": [
+    "https://www.kickstarter.com/projects/sculptify/david-the-next-step-in-3d-printing",
+    "https://www.kickstarter.com/projects/mosaic3d/the-palette-3d-printing-evolved",
+    "https://www.kickstarter.com/projects/3dprinteracademy/design-for-3d-printing-useful-things-with-blender",
+    "https://www.kickstarter.com/projects/coprint3d/co-print-multi-filament-module-for-all-bowden-3d-printer",
+    "https://www.kickstarter.com/projects/wjsteele/ultra-bot-3d-printer",
+    "https://www.kickstarter.com/projects/taigaminiatures/planet-shark/rewards",
+    "https://www.kickstarter.com/projects/b9creations/b9creator-a-high-resolution-3d-printer",
+    "https://www.kickstarter.com/projects/formlabs/form-1-an-affordable-professional-3d-printer",
+    "https://www.kickstarter.com/projects/zortrax/zortrax-m200-professional-desktop-3d-printer",
+    "https://www.kickstarter.com/projects/snapmaker/snapmaker-the-all-metal-3d-printer"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "卓上3Dプリンター クラウドファンディング 遅延 不満 コメント",
+   "results": [
+    "https://nomolk.hatenablog.com/entry/2025/06/08/230607",
+    "https://news.sharelab.jp/tag/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%83%95%E3%82%A1%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0/",
+    "https://idarts.co.jp/3dp/tiko-3d-printer-down/?srsltid=AY6E963DKrEXieHuIT5AdbjYAlDt2mb5MvWMDywiWDg48tonTBtm7BcP",
+    "https://www.youtube.com/watch?v=XOCeOdFFUSs",
+    "https://www.reddit.com/r/eufyMakeOfficial/comments/1kss3rk/should_i_back_the_kickstarter_or_wait_for_retail/?tl=ja",
+    "https://monoist.itmedia.co.jp/mn/articles/2205/19/news038.html",
+    "https://fabscene.com/tag/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%83%95%E3%82%A1%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0/",
+    "https://3druck.com/ja/%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E3%81%A8%E8%A3%BD%E5%93%81/3d%E3%83%8F%E3%83%96-%E3%83%88%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88-10%E6%9C%88%E5%8F%B7-4024274/",
+    "https://www.reddit.com/r/3DDruck/comments/1qxsbwe/der_vielversprechendste_3ddrucker_den_niemand/?tl=ja",
+    "https://little-link.jp/crowdfunding-failure-examples/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "desktop 3D printer buyer reviews desktop 3D printer crowdfunding backers pledged delay complaints reviews",
+   "results": [
+    "https://3dprint.com/55890/buy-3d-printer-cheap/",
+    "https://www.nytimes.com/wirecutter/reviews/best-home-3d-printer/",
+    "https://www.youtube.com/watch?v=DQ8AHoi-SrI",
+    "https://www.consumerreports.org/cro/2013/08/desktop-3d-printers/index.htm",
+    "https://www.gizmocrowd.com/fabrication-tools/3d-printers",
+    "https://auroratechchannel.com/",
+    "https://www.3dmag.com/3d-printers/best-3d-printer/",
+    "https://www.pcmag.com/picks/the-best-3d-printers",
+    "https://all3dp.com/1/best-3d-printer-reviews-top-3d-printers-home-3-d-printer-3d/",
+    "https://modelrec.com/best-desktop-3d-printers/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 卓上3Dプリンターの購入者レビュー",
+   "results": [
+    "https://note.com/mocchan/n/n24bb1fe82ded",
+    "https://note.com/mocchan/n/na5b27254fb37",
+    "https://note.com/salicylic_acid3/n/nc45397a9b7c0",
+    "https://note.com/junpee724/n/n0133ccb4e381",
+    "https://note.com/techchan/n/n3d755899b6d4",
+    "https://note.com/mocchan/n/ne23d29356ac4",
+    "https://note.com/keizi666/n/ne6f2dfec6c2d",
+    "https://note.com/mocchan/n/n327ef0680280",
+    "https://note.com/tokyomakers/n/n0545145e4a39",
+    "https://note.com/interfacedesign/n/n1339e486278c"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com 卓上3Dプリンターの購入者レビュー",
+   "results": [
+    "https://x.com/mind3d_studio",
+    "https://x.com/sunstella_3d",
+    "https://x.com/flashforge_jp",
+    "https://x.com/ArcanaMfg",
+    "https://x.com/idarts_jp",
+    "https://x.com/rilakuma0904",
+    "https://x.com/MAKERA_JP",
+    "https://x.com/nomp_jp",
+    "https://x.com/GREENFUNDING_JP/all",
+    "https://x.com/i/trending/2108570297523958008"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com 卓上3Dプリンターの購入者レビュー",
+   "results": [
+    "https://jp.linkedin.com/pulse/%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E7%BE%A9%E6%AD%AF%E3%81%AE%E5%8D%B0%E5%88%B7%E5%B8%82%E5%A0%B4%E3%82%92%E5%BE%B9%E5%BA%95%E5%88%86%E6%9E%90%E6%9C%80%E6%96%B0%E3%83%88%E3%83%AC%E3%83%B3%E3%83%89%E5%B8%82%E5%A0%B4%E3%82%BB%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%8A%E3%82%88%E3%81%B3%E7%AB%B6%E5%90%88%E5%88%86%E6%9E%90-pharmaharbor-research-pp15e",
+    "https://www.linkedin.com/advice/3/what-best-strategies-market-premium-products",
+    "https://jp.linkedin.com/company/3dprinterjp/",
+    "https://jp.linkedin.com/learning/windows-10-creators-update/608909",
+    "https://jp.linkedin.com/pulse/choosing-right-3d-printer-practical-buyers-guide-every-user-oivgc?tl=ja",
+    "https://jp.linkedin.com/pulse/高精度樹脂-3d-プリンター市場の主要10社まとめ-marutissimo-a16de",
+    "https://www.linkedin.com/feed/update/urn:li:share:7517292474659254272",
+    "https://jp.linkedin.com/learning/learning-fusion-360-2/2268428"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:facebook.com 卓上3Dプリンターの購入者レビュー",
+   "results": [
+    "https://www.facebook.com/3dpco/?locale=ja_JP",
+    "https://www.facebook.com/sigotocafe/?locale=ja_JP",
+    "https://www.facebook.com/seaforceosaka/",
+    "https://www.facebook.com/groups/ryukyu.ramen/posts/27911086125145603/",
+    "https://www.facebook.com/groups/ryukyu.ramen/posts/26061464420107792/",
+    "https://www.facebook.com/groups/ryukyu.ramen/posts/26008245125429722/",
+    "https://www.facebook.com/groups/896998766983260/",
+    "https://www.facebook.com/BruleInc/",
+    "https://www.facebook.com/reel/1206404758210958/",
+    "https://www.facebook.com/groups/405419486290115/members/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "卓上3Dプリンターの購入者レビュー note 社長",
+   "results": [
+    "https://note.com/ryog_desk/n/nc8843b39e66c",
+    "https://note.com/salicylic_acid3/n/nc45397a9b7c0",
+    "https://note.com/riccca/n/nea354b83ee57",
+    "https://note.com/yuhua_shi/n/n2df74454db58",
+    "https://www.youtube.com/watch?v=fLc6es5ARMw",
+    "https://note.com/ryog_desk/n/n5e92898bd5c6",
+    "https://note.com/mocchan/n/n24bb1fe82ded",
+    "https://note.com/morunote/n/nbf4c4b1a7320",
+    "https://note.com/leifoc/n/nae5960e7ab5c",
+    "https://kousakucafe.com/category/3dプリンター製品レビュー/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "卓上3Dプリンターの購入者レビュー X 投稿",
+   "results": [
+    "https://www.reddit.com/r/3Dprinting/comments/1rg3gqy/3d_printer_reviewers_being_honest_in_this/?tl=ja",
+    "https://x.com/3dprinter_SK",
+    "https://www.youtube.com/watch?v=KZ6ydSqjNGs",
+    "https://www.youtube.com/watch?v=fLc6es5ARMw",
+    "https://sato001.com/3d-printer-x-smart-best7",
+    "https://kunnyoshi.style/qidi-xmax3-review/",
+    "https://jp.trustpilot.com/review/elegoo.com",
+    "https://www.tiktok.com/@room___room___room/video/7641991451760430343",
+    "https://x.com/i/trending/2108570297523958008",
+    "https://gadgeteer.jp/u2902/articles/5021"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "desktop 3D printer buyer reviews site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/pulse/honest-review-3d-printing-what-led-me-back-makerbot-5th-paul-goad",
+    "https://www.linkedin.com/pulse/choosing-right-3d-printer-practical-buyers-guide-every-user-oivgc",
+    "https://www.linkedin.com/pulse/creality-sparkx-i7-multi-color-desktop-3d-printer-creality-3d-mxptc",
+    "https://www.linkedin.com/in/denisebertacchi",
+    "https://www.linkedin.com/in/mrjinx",
+    "https://www.linkedin.com/pulse/unlocking-full-potential-prusa-i3-best-3d-printer-software-leime",
+    "https://cn.linkedin.com/in/deep-xu-8a7445169",
+    "https://www.linkedin.com/pulse/why-consumer-3d-printing-has-failed-david-inderias",
+    "https://uk.linkedin.com/in/maxfunkner",
+    "https://www.linkedin.com/company/3dprinteros"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "項目1_分母": "記載なし（読んだ30頁・検索13回）",
+  "項目2_払う困りごと": "記載なし（読んだ30頁・検索13回）",
+  "項目3_目の高さ": "記載なし（読んだ30頁・検索13回）",
+  "項目5_選ばれない理由": "記載なし（読んだ30頁・検索13回）",
+  "項目6_聞いてくること": "記載なし（読んだ30頁・検索13回）",
+  "項目7_払う額": "記載なし（読んだ30頁・検索13回）",
+  "項目8_導入後の変化": "記載なし（読んだ30頁・検索13回）",
+  "項目9_決め方": "記載なし（読んだ30頁・検索13回）",
+  "項目C_支援の形": "記載なし（読んだ30頁・検索13回）"
+ }
+}

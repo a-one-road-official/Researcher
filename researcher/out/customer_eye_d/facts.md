@@ -1,0 +1,325 @@
+# ④顧客目線D：ガソリンスタンド・整備工場のトップ（事実のみ・3品目）
+
+数字は引用元の文そのまま。調査会社ごとに範囲・期間が違う。順位づけ・解釈はしていない。
+
+## ガソリンスタンド経営者（gas station owner Japan）
+- 文脈：D本体。SS数・経営課題・設備投資・補助金
+- 項目1_分母：
+  - 「令和6年度末揮発油販売業者数及び給油所数を取りまとめました｜資源エネルギー庁」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/250730.html）
+  - 「令和6年度末揮発油販売業者数及び給油所数を取りまとめました」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/250730.html）
+  - 「事業者数：1２,１１３」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/250730.html）
+  - 「（2）給油所数について」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/250730.html）
+  - 「2．揮発油販売業者数及び給油所数の推移」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/250730.html）
+  - 「「揮発油販売業者数及び給油所数の推移（登録ベース）」（PDF形式：472KB）」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/250730.html）
+  - 「令和7年度末揮発油販売業者数及び給油所数を取りまとめました｜資源エネルギー庁」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/260824.html）
+  - 「令和7年度末揮発油販売業者数及び給油所数を取りまとめました」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/260824.html）
+  - 「事業者数：１１，８３２事業者」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/260824.html）
+  - 「（2）給油所数について」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/260824.html）
+  - 「2．揮発油販売業者数及び給油所数の推移」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/260824.html）
+  - 「令和４年度末揮発油販売業者数及び給油所数を取りまとめました｜資源エネルギー庁」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/230728a.html）
+  - 「令和４年度末揮発油販売業者数及び給油所数を取りまとめました」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/230728a.html）
+  - 「事業者数：1２,７５４事業者」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/230728a.html）
+  - 「（2）給油所数について」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/230728a.html）
+- 項目2_払う困りごと：
+  - 「すでに揮発油販売業を廃業し登録事実が失効しているにもかかわらず、廃止届を行わない」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/data/20250730.pdf）
+  - 「脱炭素化の加速や深刻な後継者不足を背景に、今まさに業界再編が急加速しています」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「倒産・廃業数は2008年がピーク」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「①倒産・廃業数は2008年がピーク」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「最新の調査データによると、ガソリンスタンドの倒産・廃業数は長期的には減少していましたが、2025年以降は燃料需要の減退や人件費の高騰、さらに施設老朽化による改修費用の増大が重なり、再び増加の兆しを見せています」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「倒産や廃業の数を減らそうとする動きがあるため」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「①倒産や廃業の数を減らそうとする動きがある」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「ガソリンスタンドの倒産・廃業数が増えると生活基盤を揺るがす事態になりかねない」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「2026年現在の現場では、親族内承継が困難なケースが過半数を超えており、後継者不在が廃業の主要因となっています」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「中小企業の後継者不足問題については下記の記事で詳しく紹介しています」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「【関連】中小企業の後継者不足の実態とは？解決策を紹介」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「1.1 人手不足の状況把握」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「人手不足と高齢化が進展（有効求人倍率4.99倍）」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「○ 自動車整備業では、有効求人倍率が4.99（令和5年度）となる等、人手不足が顕在化」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「人口減少に伴いSSの廃業が進む地方部で深刻な問題となっています」（https://hojokin-agent.jp/subsidy/990）
+- 項目3_目の高さ：
+  - 「2026年現在の現場では、親族内承継が困難なケースが過半数を超えており、後継者不在が廃業の主要因となっています」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「#148： 【対談後記｜月刊ガソリンスタンド】僕のハードランディング承継と、長谷部社長のソフトランディング承継 ── その対比に見る、リーダーシップの本質｜Booster nobu｜泥臭く挑むPh.D.ガソスタ経営者」（https://note.com/booster_nobu/n/n4f9ffdee7698）
+  - 「#148： 【対談後記｜月刊ガソリンスタンド】僕のハードランディング承継と、長谷部社長のソフトランディング承継 ── その対比に見る、リーダーシップの本質」（https://note.com/booster_nobu/n/n4f9ffdee7698）
+  - 「✅ 僕が選んだ『0日事業承継』と、対談相手である長谷部社長の承継スタイルの違いから、自社に合ったやり方を考えるヒントが得られます」（https://note.com/booster_nobu/n/n4f9ffdee7698）
+  - 「2. 長谷部社長の歩む道 ── 権限移譲のグラデーション」（https://note.com/booster_nobu/n/n4f9ffdee7698）
+  - 「対談相手の長谷部社長の道のりは、僕とは対照的だ」（https://note.com/booster_nobu/n/n4f9ffdee7698）
+  - 「30代の記憶がないほど多忙を極め 、今も「名実ともに社長かと言われると、そんな気はしていない」と語る」（https://note.com/booster_nobu/n/n4f9ffdee7698）
+  - 「僕のやり方はインパルス的な方法なのでハードランディングだが、そう考えると、長谷部社長が進めているのは、対話と時間をかけたソフトランディングなのだろう」（https://note.com/booster_nobu/n/n4f9ffdee7698）
+  - 「長谷部さんのケースでは、僕は先代社長である現会長のこともよく存じ上げている」（https://note.com/booster_nobu/n/n4f9ffdee7698）
+  - 「実効的に考えるべきは、長谷部社長が行なっているソフトランディングのやり方である」（https://note.com/booster_nobu/n/n4f9ffdee7698）
+  - 「長谷部社長の例をベンチマークに改善策を用意し、打っていくことで、承継する側もされる側も全員が幸せになる道が見えてくるのだと思う」（https://note.com/booster_nobu/n/n4f9ffdee7698）
+  - 「今回の対談で、僕が心を揺さぶられたのは、長谷部社長が持つ「新しいタイプのリーダーシップ」だ」（https://note.com/booster_nobu/n/n4f9ffdee7698）
+  - 「僕の「Boost X project」が富山というエリアを超えて動き出すきっかけをくれたのは、長谷部社長との出会いだった」（https://note.com/booster_nobu/n/n4f9ffdee7698）
+  - 「おそらく、長谷部社長にとっては特に何かしたつもりもないくらい日常なんだと思う」（https://note.com/booster_nobu/n/n4f9ffdee7698）
+  - 「今回は「事業承継」というテーマで書き始めたつもりが、気づけば長谷部社長の話に多くの文字数を ──」（https://note.com/booster_nobu/n/n4f9ffdee7698）
+- 項目4_比較相手：
+  - 「近年はセルフ給油タイプのガソリンスタンドも増えていますが、使い方が分からない利用者への対応や不意の事態の備えとして常駐スタッフは必須です」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+- 項目5_選ばれない理由：
+  - 「令和５度末に比べて２９４事業者の減少」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/250730.html）
+  - 「令和５年度末に比べて４０５給油所の減少」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/250730.html）
+  - 「令和６年度末に比べて２８１事業者の減少」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/260824.html）
+  - 「令和６年度末に比べて５９７給油所の減少」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/260824.html）
+  - 「令和３度末に比べて254事業者の減少」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/230728a.html）
+  - 「令和３年度末に比べて512給油所の減少」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/230728a.html）
+  - 「令和４度末に比べて３４７事業者の減少」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/240729.html）
+  - 「令和４年度末に比べて5４９給油所の減少」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/240729.html）
+  - 「すでに揮発油販売業を廃業し登録事実が失効しているにもかかわらず、廃止届を行わない」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/data/20250730.pdf）
+  - 「２．「減少」については、事業から撤退した事業者数だけでなく、」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/data/20250730.pdf）
+  - 「年度 増加 減少 揮発油販売業者（年度末）」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/data/20250730.pdf）
+  - 「倒産・廃業数は2008年がピーク」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「①倒産・廃業数は2008年がピーク」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「最新の調査データによると、ガソリンスタンドの倒産・廃業数は長期的には減少していましたが、2025年以降は燃料需要の減退や人件費の高騰、さらに施設老朽化による改修費用の増大が重なり、再び増加の兆しを見せています」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「従来は低燃費車の普及が主な売上減少の要因でしたが、現在はEV（電気自動車）の普及加速がガソリンスタンドの収益構造を根本から揺るがしています」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+- 項目6_聞いてくること：
+  - 「相談無料・秘密厳守！お気軽にご相談ください」（https://forval-shoukei.jp/ss_lp/column/ss-haigyou-kaihi.html）
+  - 「ガソリンスタンドのM&A・事業承継におすすめの相談先」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「専門家が仲介に入れば、匿名のまま交渉を進めることができますので、M&A・事業承継の専門家に相談することをおすすめします」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「譲受企業様は中間金がかかります）無料相談は随時お受けしています」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「独自にタイミングを見計らうこともできますが、早期から専門家に相談しておくと万全の体制で臨むことができます」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「その際は、必要に応じて専門家への相談を検討してみることをおすすめします」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「M&A・事業承継のご相談なら24時間対応のM&A総合研究所」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「M&A・事業承継のご相談は成約するまで無料の「譲渡企業様完全成功報酬制」のM&A総合研究所にご相談ください」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「M&A総合研究所は、M&Aに関する知識・経験が豊富なM&Aアドバイザーによって、相談から成約に至るまで丁寧なサポートを提供しています」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「相談も無料ですので、」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「② 省力化設備を導入する整備工場の工員数要件の見直し」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「スキャンツール導入率（2024年度67％） 74％ 80％ 100％ 100％」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「業務支援システム導入率（2024年度70％） 76％ 82％ 100％ 100％」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「○ 自動車整備業における省力化投資は 、①システム導入による入庫 ・作業管理、②スキャンツールによる故障探求の」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「②スキャンツール導入による故障箇所特定時間の短縮化」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+- 項目7_払う額：
+  - 「最新の調査データによると、ガソリンスタンドの倒産・廃業数は長期的には減少していましたが、2025年以降は燃料需要の減退や人件費の高騰、さらに施設老朽化による改修費用の増大が重なり、再び増加の兆しを見せています」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「省力化の設備投資の効果（令和５年度調査）」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「○ 生産性向上の事例調査（令和５年度）において、実際に設備投資した事業者における省力化効果を確認」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「‐ 上限額： １事業場当たり１５万円」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「●補助率1/2以内、2/3以内･･･ 補助額5万円～150万円未満」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「補助額150万円以上～400万円以下 ※条件により変化」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「150万円 → 75万円 (75万円補助）」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「58.8万円 → 14.7万円 (44.1万円補助）」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「５．４以外の自動車整備業向けの税制措置、補助金 .............................................................. 16」（https://www.mlit.go.jp/jidosha/content/001473357.pdf）
+  - 「400～500 万円」（https://www.mlit.go.jp/jidosha/content/001473357.pdf）
+  - 「200～300 万円」（https://www.mlit.go.jp/jidosha/content/001473357.pdf）
+  - 「1,000～2,000 万円」（https://www.mlit.go.jp/jidosha/content/001473357.pdf）
+  - 「200～300 万円 （トリプルテスター）」（https://www.mlit.go.jp/jidosha/content/001473357.pdf）
+  - 「500～600 万円」（https://www.mlit.go.jp/jidosha/content/001473357.pdf）
+  - 「400 万円」（https://www.mlit.go.jp/jidosha/content/001473357.pdf）
+- 項目8_導入後の変化：
+  - 「従来は低燃費車の普及が主な売上減少の要因でしたが、現在はEV（電気自動車）の普及加速がガソリンスタンドの収益構造を根本から揺るがしています」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「水素ステーションの併設やCNG供給拠点の確保」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「燃料販売の利益率低下を補うため、カーリース、車検、カフェ併設、コインランドリーといった非燃料事業（サイドビジネス）に強みを持つ店舗への買収意欲が高まっています」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「ガソリンスタンドのM&Aにおいては、店舗の「集客力」と「多角化の可能性」が重要な評価基準となっています」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「M&Aは経営の多角化や事業承継の有効な手段です」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「売上高5.9兆円」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「○ 業界売上高は、約5.9兆円」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「○ 自動車整備業の売上は、車検・法定点検など法定需要の影響を大きく受ける」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「・ 1990年代は、車両保有台数の伸びにより総売上高が増加」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「ともに、事故車修理の売上減少も重なり、整備業界の総売上高が減少」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「効率化、③整備士の身体的負担軽減、④検査の一部自動化、⑤行政手続のオンライン化 が柱」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「①作業管理のIT化により手作業を減らすことでの効率化」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「自動車整備業界の実態についてみてみると、 年間整備売上高は約 5.6 兆円で、平」（https://www.mlit.go.jp/jidosha/content/001473357.pdf）
+  - 「作業内容別に見ると、車検・定期点検・その他整備の売上が増加しており、整備」（https://www.mlit.go.jp/jidosha/content/001473357.pdf）
+  - 「要員１人当たりの年間売上高は減少から増加傾向へ転じています」（https://www.mlit.go.jp/jidosha/content/001473357.pdf）
+- 項目9_決め方：
+  - 「【関連】事業承継とは？M&A・継承との違い、読み方やメリット、手続きの流れ、税金・補助金も紹介」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「燃料販売の利益率低下を補うため、カーリース、車検、カフェ併設、コインランドリーといった非燃料事業（サイドビジネス）に強みを持つ店舗への買収意欲が高まっています」（https://mastory.jp/%E3%82%AC%E3%82%BD%E3%83%AA%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%81%AEM&A%E3%82%84%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99）
+  - 「① スキャンツール補助金（国土交通省） → 補助制度の見直しを検討」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「② 中小企業省力化投資補助金（中小企業庁） → 「カタログ注文型」の拡充」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「③ 「賃上げ」支援助成金パッケージ（厚生労働省） → 適用事例、申請ポイント等をとりまとめ、周知」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「○ 中小企業省力化投資補助金の 「カタログ注文型」においては、自動車整備業界が活用可能な製品カテゴリが登録」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「○ 国土交通省としては 、日本自動車機械器具工業会による製品カテゴリの登録を支援し 、同時に補助金についての」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「あわせて、補助金の周知を実施」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「IT導入補助金では業務のIT化やインボイス制度に対応したソフトウェアの導入に対して経費の一部を補助」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「業務改善助成金 生産性向上・労働能率の増進に資する設備投資等」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「働き方改革推進支援助成金 取組の実施に要した経費の一部」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「人材開発支援助成金 訓練経費や訓練期間中の賃金の一部」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「人材確保等支援助成金 対象事業費用の２/３支給対象経費の１/２（上限57万円）」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「キャリアアップ助成金 労働者一人につき最大50万円」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「早期再就職支援等助成金 労働者一人につき 15万円～50万円等」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+- 項目D_業界の数字：
+  - 「令和6年度末揮発油販売業者数及び給油所数を取りまとめました｜資源エネルギー庁」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/250730.html）
+  - 「令和7年度末揮発油販売業者数及び給油所数を取りまとめました｜資源エネルギー庁」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/260824.html）
+  - 「令和４年度末揮発油販売業者数及び給油所数を取りまとめました｜資源エネルギー庁」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/230728a.html）
+  - 「令和５年度末揮発油販売業者数及び給油所数を取りまとめました｜資源エネルギー庁」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/240729.html）
+  - 「認証事業場および指定事業場の推移 | 一般社団法人 日本自動車整備振興会連合会（JASPA）」（https://www.jaspa.or.jp/member/data/num_change.html）
+  - 「自動車整備白書（令和7年度版）」（https://www.jaspa.or.jp/member/data/num_change.html）
+  - 「図で見る自動車整備白書（令和7年度版）」（https://www.jaspa.or.jp/member/data/num_change.html）
+  - 「都道府県別認証、指定事業場数 および検査員、整備主任者数 | 一般社団法人 日本自動車整備振興会連合会（JASPA）」（https://www.jaspa.or.jp/member/data/number.html）
+  - 「自動車整備白書（令和7年度版）」（https://www.jaspa.or.jp/member/data/number.html）
+  - 「図で見る自動車整備白書（令和7年度版）」（https://www.jaspa.or.jp/member/data/number.html）
+  - 「● 各都道府県に自動車整備振興会があり、全国団体は（一社）日本自動車整備振興会連合会」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「（出所） 自動車整備白書（（一社）日本自動車整備振興会連合会編）」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「出所：厚生労働省「職業安定業務統計」 出所：自動車整備白書」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「（一社）日本自動車整備振興会連合会（日整連）が組織されている」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「出所：（一社）日本自動車整備振興会連合会ホームページ」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+- 検索結果の抜粋：
+  - 「令和6年度末揮発油販売業者数及び 給油所数 を取りまとめました — 令和6年度末揮発油販売業者数及び 給油所数 を取りまとめました 資源エネルギー庁 https://www.enecho.meti.go.jp > category > hinnkakuhou」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/250730.html）
+  - 「令和7年度末揮発油販売業者数及び 給油所数 を取りまとめました — 令和7年度末揮発油販売業者数及び 給油所数 を取りまとめました 資源エネルギー庁 https://www.enecho.meti.go.jp > category > hinnkakuhou」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/260824.html）
+  - 「令和4年度末揮発油販売業者数及び 給油所数 を取りまとめました — 令和4年度末揮発油販売業者数及び 給油所数 を取りまとめました 資源エネルギー庁 https://www.enecho.meti.go.jp > category > hinnkakuhou」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/230728a.html）
+  - 「令和5年度末揮発油販売業者数及び 給油所数 を取りまとめました — 令和5年度末揮発油販売業者数及び 給油所数 を取りまとめました 資源エネルギー庁 https://www.enecho.meti.go.jp > category > hinnkakuhou」（https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/240729.html）
+  - 「令和6年度 石油製品販売業環境保全対策事業費 補助金 （SS ... — 令和6年度 石油製品販売業環境保全対策事業費 補助金 （SS ... 補助金エージェント https://hojokin-agent.jp > 補助金・給付金一覧」（https://hojokin-agent.jp/subsidy/990）
+  - 「Gas Stations in Japan Nearly Halved in the Last 20 Years — Gas Stations in Japan Nearly Halved in the Last 20 Years Nippon.com https://www.nippon.com > articles」（https://www.nippon.com/en/articles/-/18587）
+
+## 自動車整備工場経営者（auto repair shop owner Japan）
+- 文脈：D本体。工場数・人手不足・設備・車検
+- 項目1_分母：
+  - 「この記事では、最新統計（2023年）の工場数、従事者数、整備士平均年齢の観点から自動車整備産業の外観を整理していきます」（https://seibii.co.jp/blog/contents/car_maintenance_industry_overview）
+  - 「整備工場数と推移（2005-2023年）」（https://seibii.co.jp/blog/contents/car_maintenance_industry_overview）
+  - 「これから、その外観を最新統計（2023年）をもとに整理していきます」（https://seibii.co.jp/blog/contents/car_maintenance_industry_overview）
+  - 「車の整備工場数：91,849工場」（https://seibii.co.jp/blog/contents/car_maintenance_industry_overview）
+  - 「統計データを入手可能な2005年から最新2022年のデータを基に、整備工場数の推移やそこから読み取れる事象を整理していきます」（https://seibii.co.jp/blog/contents/car_maintenance_industry_overview）
+  - 「全国の整備工場数は、2015年まで毎年微増を続けていました」（https://seibii.co.jp/blog/contents/car_maintenance_industry_overview）
+  - 「「過去15年」「過去10年」に期間を分け、整備工場の種類別工場数推移を紐解いていきます」（https://seibii.co.jp/blog/contents/car_maintenance_industry_overview）
+  - 「2022年の最新の統計によると、業態別の整備士平均年齢は以下の通りとなりました」（https://seibii.co.jp/blog/contents/car_maintenance_industry_overview）
+  - 「統計データーを入手可能な2005年から最新の2023年の平均年齢の推移を具グラフにしてみました」（https://seibii.co.jp/blog/contents/car_maintenance_industry_overview）
+  - 「(4) 自動車特定整備事業の工場数の推移（全国）」（https://wwwtb.mlit.go.jp/kyushu/content/000321849.pdf）
+  - 「(5) 指定整備率等の推移（全国）」（https://wwwtb.mlit.go.jp/kyushu/content/000321849.pdf）
+  - 「(6) 自動車整備工場の推移（九州） 令和５年３月末現在」（https://wwwtb.mlit.go.jp/kyushu/content/000321849.pdf）
+  - 「(7) 県別自動車整備工場数 令和５年３月末現在」（https://wwwtb.mlit.go.jp/kyushu/content/000321849.pdf）
+  - 「指定工場数（2024年度3.0万工場） 3.02万工場 3.04万工場 3.1万工場 3.2万工場」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「認証工場数：約 9.2 万工場」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+- 項目2_払う困りごと：
+  - 「独立系の整備工場：過当競争と後継者不足で減少」（https://seibii.co.jp/blog/contents/car_maintenance_industry_overview）
+  - 「いわゆる街の整備工場・モータスは、もともと過当競争であったことに加え、後継者不足を理由に廃業する整備工場が増えています」（https://seibii.co.jp/blog/contents/car_maintenance_industry_overview）
+  - 「そもそもガソリンスタンドM&Aとは？ 廃業の危機から地域インフラと雇用を守る経営戦略」（https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy）
+  - 「ガソリンスタンド業界の動向：需要減と後継者不足による深刻な統廃合」（https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy）
+  - 「エコカーの普及や人口減少による需要の低下に加え、経営者の高齢化による後継者不足が業界に重くのしかかっています」（https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy）
+  - 「廃業かM&Aか？ 撤退コストの負担を回避する選択肢」（https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy）
+  - 「後継者がいない場合、多くの経営者が「店を畳む（廃業）」ことを頭に浮かべます」（https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy）
+  - 「しかし、ガソリンスタンドの廃業には想像を絶するコストが伴います」（https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy）
+  - 「廃業を決断した場合の最大の障壁が「油庫（地下タンク）」の撤去費用です」（https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy）
+  - 「1.1 人手不足の状況把握」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「人手不足と高齢化が進展（有効求人倍率4.99倍）」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「○ 自動車整備業では、有効求人倍率が4.99（令和5年度）となる等、人手不足が顕在化」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「自動車整備業界は今、EV・先進安全技術への対応、OBD検査の義務化、人手不足、設備の老朽化など、多くの経営課題を抱えています」（https://rigid-consulting.com/column/jidoushaseibikoujyou/）
+  - 「人手不足対応のための省力化設備導入を支援する補助金です」（https://rigid-consulting.com/column/jidoushaseibikoujyou/）
+  - 「人手不足解消や業務効率化のための幅広い設備投資に活用できます」（https://rigid-consulting.com/column/jidoushaseibikoujyou/）
+- 項目3_目の高さ：
+  - 「しかし、ガソリンスタンドの実務現場では、机上の計算だけでは測れない独自の相場観が存在します」（https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy）
+  - 「現場の実態として、タンクの撤去には1基あたり1800万円から2000万円もの費用がかかります」（https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy）
+  - 「さらに、実務現場での盲点となるのが「労働環境の設備投資」です」（https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy）
+  - 「レンタカーM&Aで事業を成功に導く戦略と現場の実態」（https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy）
+  - 「業務管理 社長指示 社員で共有 業務平準化」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「小規模事業者への徹底普及と現場支援のための工程表」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「先代の社長の高齢化により事業承継に至りました」（https://www.mlit.go.jp/jidosha/content/001473357.pdf）
+  - 「事業承継は以前より検討していましたが、 先代社長が病で倒」（https://www.mlit.go.jp/jidosha/content/001473357.pdf）
+  - 「省力化投資の成否は、現場の従業員の理解と協力にかかっています」（https://note.com/chic_deer1160/n/nd4649d5cbca7）
+  - 「と、まではいきませんが、現場スタッフのためにもイイ人に来てもらいたいという気持ちは強いです」（https://note.com/masaoshima/n/n7233c992f30b）
+  - 「ということで、現場のスタッフにも聞いてみました」（https://note.com/masaoshima/n/n7233c992f30b）
+  - 「現場の声② 資格がなくても成長意欲がある！」（https://note.com/masaoshima/n/n7233c992f30b）
+  - 「現場の声③ 整備工場の勤務経験が３年あるとイイなー！（転職の場合）」（https://note.com/masaoshima/n/n7233c992f30b）
+  - 「現場の声④ ディーラー勤務の経験無くてもOK！」（https://note.com/masaoshima/n/n7233c992f30b）
+  - 「現場の声⑤ 経験浅い年上に教えるのはやりづらいです…」（https://note.com/masaoshima/n/n7233c992f30b）
+- 項目4_比較相手：
+  - 「独立系の整備工場：過当競争と後継者不足で減少」（https://seibii.co.jp/blog/contents/car_maintenance_industry_overview）
+  - 「ただし、街の整備工場（独立系専業）に限って言えば、高齢化が平均以上に進んでいる一方で、ディーラーで働く整備士の平均年齢は35.5才とIT業界のように若いことが分かります」（https://seibii.co.jp/blog/contents/car_maintenance_industry_overview）
+- 項目5_選ばれない理由：
+  - 「全体 : 年率0.03%減少」（https://seibii.co.jp/blog/contents/car_maintenance_industry_overview）
+  - 「専業整備工場 : 年率0.08%減少」（https://seibii.co.jp/blog/contents/car_maintenance_industry_overview）
+  - 「兼業整備工場 : 年率0.08%減少」（https://seibii.co.jp/blog/contents/car_maintenance_industry_overview）
+  - 「自家整備工場 ： 年率0.70%減少」（https://seibii.co.jp/blog/contents/car_maintenance_industry_overview）
+  - 「独立系の整備工場：過当競争と後継者不足で減少」（https://seibii.co.jp/blog/contents/car_maintenance_industry_overview）
+  - 「いわゆる街の整備工場・モータスは、もともと過当競争であったことに加え、後継者不足を理由に廃業する整備工場が増えています」（https://seibii.co.jp/blog/contents/car_maintenance_industry_overview）
+  - 「整備士数は年率0.37%減少中」（https://seibii.co.jp/blog/contents/car_maintenance_industry_overview）
+  - 「実際に整備士の数は減少しているのでしょうか？」（https://seibii.co.jp/blog/contents/car_maintenance_industry_overview）
+  - 「年率換算すると毎年0.37%減少していることが分かりました」（https://seibii.co.jp/blog/contents/car_maintenance_industry_overview）
+  - 「この記事では、ガソリンスタンドのM&Aにおけるリアルな相場や多額の撤退コスト、高く譲渡するための絶対条件について、業界の裏側を知る実務家の視点で解説します」（https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy）
+  - 「そもそもガソリンスタンドM&Aとは？ 廃業の危機から地域インフラと雇用を守る経営戦略」（https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy）
+  - 「エコカーの普及や人口減少による需要の低下に加え、経営者の高齢化による後継者不足が業界に重くのしかかっています」（https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy）
+  - 「廃業かM&Aか？ 撤退コストの負担を回避する選択肢」（https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy）
+  - 「後継者がいない場合、多くの経営者が「店を畳む（廃業）」ことを頭に浮かべます」（https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy）
+  - 「しかし、ガソリンスタンドの廃業には想像を絶するコストが伴います」（https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy）
+- 項目6_聞いてくること：
+  - 「【まとめ】ガソリンスタンドの事業承継は実績豊富な専門家への早期相談が鉄則」（https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy）
+  - 「自社の価値を毀損する前に、ガソリンスタンド業界の商流とM&A実務の双方を熟知した専門家へ相談することが鉄則です」（https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy）
+  - 「② 省力化設備を導入する整備工場の工員数要件の見直し」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「スキャンツール導入率（2024年度67％） 74％ 80％ 100％ 100％」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「業務支援システム導入率（2024年度70％） 76％ 82％ 100％ 100％」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「○ 自動車整備業における省力化投資は 、①システム導入による入庫 ・作業管理、②スキャンツールによる故障探求の」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「②スキャンツール導入による故障箇所特定時間の短縮化」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「③電動リフト、門型洗浄機等の導入による車両整備時間の短縮、作業環境の向上」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「④自動検査装置を導入による、検査結果や記録簿作成の手書き工程やミスの減少」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「⑤OSSシステム導入による検査・登録申請窓口の待機時間減少、記録事務代行システム導入による国の窓口に行か」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「→ 自動検査機器（ライトテスター等）の導入」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「○ これに対して、今後導入したい設備・機器は、「リフト」「工具類」「自動検査機器」の順に多い」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「→ 「スキャンツール」は、導入した事業者による省力化効果の実感と、今後導入したい事業者の意識にギャップ」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「省力化の「効果があった」設備・機器 「今後導入したい」省力化設備・機器」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「○ 「総務・人事・労務・給与」、「会計・財務・経営」、「入庫・作業管理」におけるシステム導入及び行政手続における」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+- 項目7_払う額：
+  - 「専業整備工場 : 年率0.86%増加、378万円」（https://seibii.co.jp/blog/contents/car_maintenance_industry_overview）
+  - 「兼業整備工場 ： 年率1.17%増加、406万円」（https://seibii.co.jp/blog/contents/car_maintenance_industry_overview）
+  - 「ディーラー整備工場 ： 年率1.35%増加、490万円」（https://seibii.co.jp/blog/contents/car_maintenance_industry_overview）
+  - 「1基1800万〜2000万円？ 地下タンク撤去費用のリアル」（https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy）
+  - 「現場の実態として、タンクの撤去には1基あたり1800万円から2000万円もの費用がかかります」（https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy）
+  - 「A. 時価純資産に営業利益の数年分を足した金額がベースですが、実務では「指定工場の有無」や「有効顧客リスト（1人1.5万円）」で大きく跳ね上がります」（https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy）
+  - 「ただし、タンク撤去には1基1800万円〜2000万円かかるため、老朽化が進む前に同業他社や異業種へ事業ごと譲渡（M&A）する方が圧倒的に有利です」（https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy）
+  - 「省力化の設備投資の効果（令和５年度調査）」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「○ 生産性向上の事例調査（令和５年度）において、実際に設備投資した事業者における省力化効果を確認」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「‐ 上限額： １事業場当たり１５万円」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「●補助率1/2以内、2/3以内･･･ 補助額5万円～150万円未満」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「補助額150万円以上～400万円以下 ※条件により変化」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「150万円 → 75万円 (75万円補助）」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「58.8万円 → 14.7万円 (44.1万円補助）」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「【2026年最新】自動車整備工場が活用できる補助金7選｜採択事例付きで解説」（https://rigid-consulting.com/column/jidoushaseibikoujyou/）
+- 項目8_導入後の変化：
+  - 「専 業 ： 自動車整備業の売上高が総売上高の50%をこえる事業場」（https://seibii.co.jp/blog/contents/car_maintenance_industry_overview）
+  - 「兼 業 ： 「自動車・部品用品・保険・石油販売等」の売上高が50%以上を占める事業場」（https://seibii.co.jp/blog/contents/car_maintenance_industry_overview）
+  - 「例えばディーラーであれば、車両販売での利益率を落とし、その後の整備売上で回収するといったビジネスモデルに少しづつ変化しています」（https://seibii.co.jp/blog/contents/car_maintenance_industry_overview）
+  - 「売上高5.9兆円」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「○ 業界売上高は、約5.9兆円」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「○ 自動車整備業の売上は、車検・法定点検など法定需要の影響を大きく受ける」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「・ 1990年代は、車両保有台数の伸びにより総売上高が増加」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「ともに、事故車修理の売上減少も重なり、整備業界の総売上高が減少」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「効率化、③整備士の身体的負担軽減、④検査の一部自動化、⑤行政手続のオンライン化 が柱」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「①作業管理のIT化により手作業を減らすことでの効率化」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「例えば、営業利益率5%の整備工場が500万円の補助金を受給した場合、同等の利益を売上で稼ごうとすると」（https://rigid-consulting.com/column/jidoushaseibikoujyou/）
+  - 「1億円の売上」（https://rigid-consulting.com/column/jidoushaseibikoujyou/）
+  - 「人手不足解消や業務効率化のための幅広い設備投資に活用できます」（https://rigid-consulting.com/column/jidoushaseibikoujyou/）
+  - 「自動車整備業界の実態についてみてみると、 年間整備売上高は約 5.6 兆円で、平」（https://www.mlit.go.jp/jidosha/content/001473357.pdf）
+  - 「作業内容別に見ると、車検・定期点検・その他整備の売上が増加しており、整備」（https://www.mlit.go.jp/jidosha/content/001473357.pdf）
+- 項目9_決め方：
+  - 「かつては手厚い補助金がありましたが、現在は制度が縮小傾向にあります」（https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy）
+  - 「カーリースM&Aで事業を高く譲渡する戦略とリアルな査定基準」（https://ma.funaisoken.co.jp/column/gas-station-ma-valuation-strategy）
+  - 「① スキャンツール補助金（国土交通省） → 補助制度の見直しを検討」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「② 中小企業省力化投資補助金（中小企業庁） → 「カタログ注文型」の拡充」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「③ 「賃上げ」支援助成金パッケージ（厚生労働省） → 適用事例、申請ポイント等をとりまとめ、周知」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「○ 中小企業省力化投資補助金の 「カタログ注文型」においては、自動車整備業界が活用可能な製品カテゴリが登録」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「○ 国土交通省としては 、日本自動車機械器具工業会による製品カテゴリの登録を支援し 、同時に補助金についての」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「あわせて、補助金の周知を実施」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「IT導入補助金では業務のIT化やインボイス制度に対応したソフトウェアの導入に対して経費の一部を補助」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「業務改善助成金 生産性向上・労働能率の増進に資する設備投資等」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「働き方改革推進支援助成金 取組の実施に要した経費の一部」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「人材開発支援助成金 訓練経費や訓練期間中の賃金の一部」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「人材確保等支援助成金 対象事業費用の２/３支給対象経費の１/２（上限57万円）」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「キャリアアップ助成金 労働者一人につき最大50万円」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「早期再就職支援等助成金 労働者一人につき 15万円～50万円等」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+- 項目D_業界の数字：
+  - 「認証事業場および指定事業場の推移 | 一般社団法人 日本自動車整備振興会連合会（JASPA）」（https://www.jaspa.or.jp/member/data/num_change.html）
+  - 「自動車整備白書（令和7年度版）」（https://www.jaspa.or.jp/member/data/num_change.html）
+  - 「図で見る自動車整備白書（令和7年度版）」（https://www.jaspa.or.jp/member/data/num_change.html）
+  - 「都道府県別認証、指定事業場数 および検査員、整備主任者数 | 一般社団法人 日本自動車整備振興会連合会（JASPA）」（https://www.jaspa.or.jp/member/data/number.html）
+  - 「自動車整備白書（令和7年度版）」（https://www.jaspa.or.jp/member/data/number.html）
+  - 「図で見る自動車整備白書（令和7年度版）」（https://www.jaspa.or.jp/member/data/number.html）
+  - 「上記のリンク先は（一社）日本自動車整備振興会連合会のサイトへ移動します」（https://www.saspa.or.jp/statistics）
+  - 「● 各都道府県に自動車整備振興会があり、全国団体は（一社）日本自動車整備振興会連合会」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「（出所） 自動車整備白書（（一社）日本自動車整備振興会連合会編）」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「出所：厚生労働省「職業安定業務統計」 出所：自動車整備白書」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「（一社）日本自動車整備振興会連合会（日整連）が組織されている」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「出所：（一社）日本自動車整備振興会連合会ホームページ」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「・日本自動車整備振興会連合会 (整備工場約92000工場）」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「自動車整備にかかわる関係業界日本自動車整備振興会連合会（日整連）」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+  - 「●日本自動車整備振興会連合会※（３人）」（https://www.cas.go.jp/jp/seisaku/atarashii_sihonsyugi/shouryokukatousi/05-1.pdf）
+- 検索結果の抜粋：
+  - 「【2026年最新】自動車 整備工場 が活用できる 補助金 7選 — 【2026年最新】自動車 整備工場 が活用できる 補助金 7選 中小企業診断士事務所rigid https://rigid-consulting.com > jidoushaseibikoujyou」（https://rigid-consulting.com/column/jidoushaseibikoujyou/）
+  - 「【2026年版】 整備工場 で使える 補助金 一覧と申請のポイント — 【2026年版】 整備工場 で使える 補助金 一覧と申請のポイント モビノワ https://mobinowa.com > column」（https://mobinowa.com/column/293/）
+
+## ガソリンスタンド併設整備・兼業店（gas station with repair service）
+- 文脈：Dの重なり部分
+- 項目1_分母：記載なし（読んだ30頁・検索13回）
+- 項目2_払う困りごと：記載なし（読んだ30頁・検索13回）
+- 項目3_目の高さ：記載なし（読んだ30頁・検索13回）
+- 項目4_比較相手：記載なし（読んだ30頁・検索13回）
+- 項目5_選ばれない理由：記載なし（読んだ30頁・検索13回）
+- 項目6_聞いてくること：記載なし（読んだ30頁・検索13回）
+- 項目7_払う額：記載なし（読んだ30頁・検索13回）
+- 項目8_導入後の変化：記載なし（読んだ30頁・検索13回）
+- 項目9_決め方：記載なし（読んだ30頁・検索13回）
+- 項目D_業界の数字：記載なし（読んだ30頁・検索13回）

@@ -1,0 +1,1251 @@
+{
+ "name": "Farmako",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Logistics / SCM｜未接触",
+ "researched_at": "2026-12-01T04:43:50.446599+00:00",
+ "official_url": "https://farmako.ai",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Seed",
+    "value": "Aug 12, 2024 Demo Demo Demo Demo",
+    "url": "https://www.caplight.com/company/farmako",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "インドにおいて医薬品クイックコマース事業を展開するFarmakoのプレシリーズラウンドにおいて追加出資 | 株式会社ジェネシア・ベンチャーズ（Genesia Ventures, Inc.）",
+    "url": "https://www.genesiaventures.com/investment-farmako/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ジェネシア・ベンチャーズ（代表取締役：田島 聡一、本社：東京都渋谷区）は、同社が運用するGenesia Venture Fund 3号より、インドにおいて医薬品クイックコマースを提供するFarmako, Inc.（本社：US・デラウェア、CEO：Aman Bhandula、以下：Farmako）のプレシリーズAラウンドにおいて、シードラウンドに続いて追加出資したことをお知らせいたします",
+    "url": "https://www.genesiaventures.com/investment-farmako/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ジェネシア・ベンチャーズ Country Director of India 相良 俊輔",
+    "url": "https://www.genesiaventures.com/investment-farmako/",
+    "pass": 3
+   },
+   {
+    "quote": "矯正歯科の専門性をテクノロジーで広げる株式会社BraceのプレシリーズAラウンドにおいて出資",
+    "url": "https://www.genesiaventures.com/investment-farmako/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ジェネシア・ベンチャーズ（Genesia Ventures, Inc.）",
+    "url": "https://www.genesiaventures.com/investment-farmako/",
+    "pass": 3
+   },
+   {
+    "quote": "2025年6月、APAC（アジア太平洋地域）における日本企業の M&A 件数は35件だった",
+    "url": "https://syntaxpartners.com/apac-asean-india-crossborder-ma-review-2025-06/",
+    "pass": 3
+   },
+   {
+    "quote": "MICは台湾を中心に、中国やASEAN、米国、欧州でも事業を展開しており、ハイテク産業向けの設備エンジニアリング、ハイテク機器の販売・代理店業務に加え、システムインテグレーション及び技術サービスも提供し、取引先に包括的でワンストップの先進ソリューションを提供している",
+    "url": "https://syntaxpartners.com/apac-asean-india-crossborder-ma-review-2025-06/",
+    "pass": 3
+   },
+   {
+    "quote": "また、ソフトバンクロボティクスがicetana AIソリューションの日本国内における独占販売権を取得するほか、icetana AIと今後３年間共同で研究開発に取り組むと発表している",
+    "url": "https://syntaxpartners.com/apac-asean-india-crossborder-ma-review-2025-06/",
+    "pass": 3
+   },
+   {
+    "quote": "日本板硝子(5202)",
+    "url": "https://syntaxpartners.com/apac-asean-india-crossborder-ma-review-2025-06/",
+    "pass": 3
+   },
+   {
+    "quote": "日本軽金属（日本軽金属HD(5703)傘下）",
+    "url": "https://syntaxpartners.com/apac-asean-india-crossborder-ma-review-2025-06/",
+    "pass": 3
+   },
+   {
+    "quote": "過去に EPA 介護で日本へ 3 人の学生を送り出している",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本への留学を希望している学生が 3 人程いる",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "EPA 希望者に向けて、日本語の授業が行われており、日本への留学には強い関心",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本留学に強い関心を持つ高校はとても多いが、留学費用が問題となる",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "マラン市と同様に日本留学に強い関心を持つ高校はとても多いが、留学費用が",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Q 農業分野の高校ですが→日本で日本語を２年間勉強した後で、香川大学に農学",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "エフィ先生(バンドン教育大学日本語学科卒日本語教員)",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "当校では選択制の日本語コースがあり、１年次は週 3 コマ 2,3 年次は週 4 コマ",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "るので、欧州だけではなく、日本への留学にも興味はあるので、調印には前向き",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本へ 1～2 人(言葉の問題)",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "学生担当のアナン先生は 2 回日本へ行ったことが",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Q 日本留学の手続きについて→4 月末卒業なら 5 月にインタビューして 10 月",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "みらい学院 Japanese Language Center",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "タンゲランにあるみらい学院日本語学校(調印済み)を訪問する",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本語学科を卒業したら、すぐに就職をしたいという学生がいたが、N2 を取得",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "まずは日本語の勉強をして、できるだけ N4 まで取得しておくように",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本へ留学希望の学生と一緒に来るので、",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "での日本語教育も始めて、交換留学、短期留学などのプログラムを作っていきた",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "また言葉だけでなく、日本文化に興味をもてるような工夫も必要",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "の実現するためには、まず日本語をどうやって勉強するのか、提案及び協議が必",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "業をしているので、日本語がわかるため、学生同士はより深く交流を楽しんでい",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "当校は自動車、バイク整備学科があるため、留学生として日本へ送り出したいが、",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "の大学(北海道大学、東京農業大学等)とも提携を結んでおり、日本への関心はあ",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本側参加者：大平、村上、吉本",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "今回の調印を機に、介護の分野があること、日本語教育をしていることもあり、",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Colombian hip-hop is almost unknown in Japan. In the shadow of the attention given to reggaeton artists like Bad Bunny and J Balvin, there is a rap scene that has been built up from the barrios of Bogotá.",
+    "url": "https://note.com/digtheplanet/n/n18bad94b2540?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "インドにおいて医薬品クイックコマース事業を展開する ... — インドにおいて医薬品クイックコマース事業を展開する ... 株式会社ジェネシア・ベンチャーズ https://www.genesiaventures.com > investment-farmako",
+    "url": "https://www.genesiaventures.com/investment-farmako/",
+    "pass": 3
+   },
+   {
+    "quote": "Farmako : Medicines in 30-Min - App Store - Apple — Farmako : Medicines in 30-Min - App Store - Apple Apple https://apps.apple.com > app > farma...",
+    "url": "https://apps.apple.com/in/app/farmako-medicines-in-30-min/id1639113676",
+    "pass": 3
+   },
+   {
+    "quote": "Farmako : Medicines in 30 minutes - LinkedIn — Farmako : Medicines in 30 minutes - LinkedIn LinkedIn India https://in.linkedin.com > farmako-in",
+    "url": "https://in.linkedin.com/company/farmako-in",
+    "pass": 3
+   },
+   {
+    "quote": "Farmako secures additional pre-Series A funding - Dealroom.co — Farmako secures additional pre-Series A funding - Dealroom.co Dealroom https://app.dealroom.co > news > feed",
+    "url": "https://app.dealroom.co/news/feed/farmako-secures-additional-pre-series-a-funding",
+    "pass": 3
+   },
+   {
+    "quote": "Farmako : Medicines in 30-Min - Google Play のアプリ — Farmako : Medicines in 30-Min - Google Play のアプリ Google Play https://play.google.com > store > apps > details > id=in.far...",
+    "url": "https://play.google.com/store/apps/details?id=in.farmako.users_app_mv2&hl=ja",
+    "pass": 3
+   },
+   {
+    "quote": "Farmako - 2026 Company Profile & Team - Tracxn — Farmako - 2026 Company Profile & Team - Tracxn Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/farmako/__kbxAkoEVt8LbhSAx8e56iHBBRMKOMeS-O-PdHdNGU28",
+    "pass": 3
+   },
+   {
+    "quote": "Farmako Healthcare Valuation & Funding History - Caplight — Farmako Healthcare Valuation & Funding History - Caplight Caplight https://www.caplight.com > farmako",
+    "url": "https://www.caplight.com/company/farmako",
+    "pass": 3
+   },
+   {
+    "quote": "Farmako Healthcare Revenue 2024: $8.6M Est. - GetLatka — Farmako Healthcare Revenue 2024: $8.6M Est. - GetLatka GetLatka https://getlatka.com > farmako",
+    "url": "https://getlatka.com/companies/farmako.in",
+    "pass": 3
+   },
+   {
+    "quote": "Farmako - Crunchbase Company Profile & Funding — Farmako - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > farma...",
+    "url": "https://www.crunchbase.com/organization/farmako-4206",
+    "pass": 3
+   },
+   {
+    "quote": "Farmako — Funding , Revenue & Investors (2026) - Inc42 — Farmako — Funding , Revenue & Investors (2026) - Inc42 Inc42 https://inc42.com > ... > Farmako",
+    "url": "https://inc42.com/company/farmako/",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Prime Commerce Holdings",
+    "url": "https://syntaxpartners.com/apac-asean-india-crossborder-ma-review-2025-06/",
+    "pass": 3
+   },
+   {
+    "quote": "説明会 主催：Prime Education",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Prime Education 主催による留学説明会が開催された",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "面談者 Yusuf 氏(Staff Recruitment＆Jobfair)",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "1 Tina H SMKN4 Malang Vice Principal",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "3 Dita S SMK Taruna Bhakti Principal",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "4 Ai Haryani SMK Bina Banqsa Principal",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "5 Prayogo SMK N 2 Batu Head of Academic Program",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "7 Wahyum SMKN 12 Malang Vice Direcotr for PR",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "8 Nur Ita Janmah SMKN 12 Malang staff for PR",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "9 S. Zubaidah SMK Putra Anda Principal",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "10 Rizqiansyahl SMK Produktif Teacher",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "11 Joko Mulyono SMK Produktif Teacher",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "12 Meilinda Dwi D SMK Produktif Teacher",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "13 Sofyan SMKN3 Batu Principal",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "14 Ika Rahmaurah SMK Prajnaparamita Staff",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "16 Euahug widowrli SMKN 2 Malang PR",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "18 Plili Priuni C SMKN 4 Malang Teacher",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "19 Mardha h llah SMKF Maharam Vice Principal",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "20 Sunari SMK Karhea Principal",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "21 Bambang Suyarso SMK PGRI 6 Principal",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "22 Endah Sri W SMK Tunas Bangsa Principal",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "23 Umas Ismira Proleelehk Al kla Principal",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "24 Eko Waliywah Proleelehk Al kla Principal",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "25 Angguaeii SMKN11 Principal",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "28 Sun Famao SMKN 11 Vice Principal",
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Join 4 lakh+ happy customers who trust Farmako for fast, reliable, and hassle-free medicine delivery. We make essential medicines and healthcare products accessible anytime, anywhere – delivered in just 30 minutes.",
+    "url": "https://apps.apple.com/in/app/farmako-medicines-in-30-min/id1639113676",
+    "pass": 3
+   },
+   {
+    "quote": "Skip long queues at pharmacies. Farmako delivers medicines, wellness products, and healthcare essentials straight to your doorstep in just 30 minutes, 24/7.",
+    "url": "https://apps.apple.com/in/app/farmako-medicines-in-30-min/id1639113676",
+    "pass": 3
+   },
+   {
+    "quote": "Up to 20% Off on Medicines and Healthcare Products",
+    "url": "https://apps.apple.com/in/app/farmako-medicines-in-30-min/id1639113676",
+    "pass": 3
+   },
+   {
+    "quote": "Save more with exclusive discounts on essential medicines, personal care items, and wellness products.",
+    "url": "https://apps.apple.com/in/app/farmako-medicines-in-30-min/id1639113676",
+    "pass": 3
+   },
+   {
+    "quote": "• Search and Order Easily – Find medicines and products in seconds",
+    "url": "https://apps.apple.com/in/app/farmako-medicines-in-30-min/id1639113676",
+    "pass": 3
+   },
+   {
+    "quote": "Wide Range of Healthcare Products",
+    "url": "https://apps.apple.com/in/app/farmako-medicines-in-30-min/id1639113676",
+    "pass": 3
+   },
+   {
+    "quote": "• Personal Care and Hygiene – Skincare, oral care, hygiene products",
+    "url": "https://apps.apple.com/in/app/farmako-medicines-in-30-min/id1639113676",
+    "pass": 3
+   },
+   {
+    "quote": "• Baby and Mother Care – Trusted baby essentials and maternal wellness products",
+    "url": "https://apps.apple.com/in/app/farmako-medicines-in-30-min/id1639113676",
+    "pass": 3
+   },
+   {
+    "quote": "Farmako operates fully licensed pharmacy stores, ensuring all medicines and healthcare products are sourced from verified suppliers and meet legal safety standards.",
+    "url": "https://apps.apple.com/in/app/farmako-medicines-in-30-min/id1639113676",
+    "pass": 3
+   },
+   {
+    "quote": "• Contactless and Hygienic Delivery – Your safety is our priority",
+    "url": "https://apps.apple.com/in/app/farmako-medicines-in-30-min/id1639113676",
+    "pass": 3
+   },
+   {
+    "quote": "• Trained Delivery Professionals – Careful handling of medicines",
+    "url": "https://apps.apple.com/in/app/farmako-medicines-in-30-min/id1639113676",
+    "pass": 3
+   },
+   {
+    "quote": "I was not sure what happened but my toe started swelling and didn’t know what to do. Farmako provided me with instant doctor consultation in less than 5 mins and delivered the medicine in 12-15 mins after the call. Love the services.",
+    "url": "https://apps.apple.com/in/app/farmako-medicines-in-30-min/id1639113676",
+    "pass": 3
+   },
+   {
+    "quote": "Introducing the new Wallet UI with Fitcoin rewards, referral features, and improved medicine tracking and bug fixes.",
+    "url": "https://apps.apple.com/in/app/farmako-medicines-in-30-min/id1639113676",
+    "pass": 3
+   },
+   {
+    "quote": "You can now track medicines you've requested that are currently unavailable, along with improvements to prescription uploads and order tracking.",
+    "url": "https://apps.apple.com/in/app/farmako-medicines-in-30-min/id1639113676",
+    "pass": 3
+   },
+   {
+    "quote": "Improved order confirmation reliability and fixed an issue where support notifications could disrupt the order experience.",
+    "url": "https://apps.apple.com/in/app/farmako-medicines-in-30-min/id1639113676",
+    "pass": 3
+   },
+   {
+    "quote": "Improved app stability and performance with fixes across cart, checkout, order tracking, notifications, and navigation.",
+    "url": "https://apps.apple.com/in/app/farmako-medicines-in-30-min/id1639113676",
+    "pass": 3
+   },
+   {
+    "quote": "Improved app stability and bug fixes, including better location accuracy, smoother order status updates after payment, and fixes to cart and login issues. Thanks for using our app!",
+    "url": "https://apps.apple.com/in/app/farmako-medicines-in-30-min/id1639113676",
+    "pass": 3
+   },
+   {
+    "quote": "Improved checkout, payments, and prescription management for a smoother experience.",
+    "url": "https://apps.apple.com/in/app/farmako-medicines-in-30-min/id1639113676",
+    "pass": 3
+   },
+   {
+    "quote": "New: Promos to help you discover and save with great offers.",
+    "url": "https://apps.apple.com/in/app/farmako-medicines-in-30-min/id1639113676",
+    "pass": 3
+   },
+   {
+    "quote": "Refreshed app design with performance and reliability improvements.",
+    "url": "https://apps.apple.com/in/app/farmako-medicines-in-30-min/id1639113676",
+    "pass": 3
+   },
+   {
+    "quote": "14 Apr",
+    "url": "https://apps.apple.com/in/app/farmako-medicines-in-30-min/id1639113676",
+    "pass": 3
+   },
+   {
+    "quote": "Bug fixes and performance improvement",
+    "url": "https://apps.apple.com/in/app/farmako-medicines-in-30-min/id1639113676",
+    "pass": 3
+   },
+   {
+    "quote": "FIxed bugs and performance improvements",
+    "url": "https://apps.apple.com/in/app/farmako-medicines-in-30-min/id1639113676",
+    "pass": 3
+   },
+   {
+    "quote": "Don't have prescription? You can now place order instantly and our doctor will call you if required.",
+    "url": "https://apps.apple.com/in/app/farmako-medicines-in-30-min/id1639113676",
+    "pass": 3
+   },
+   {
+    "quote": "- Improved payment processing and order tracking accuracy",
+    "url": "https://apps.apple.com/in/app/farmako-medicines-in-30-min/id1639113676",
+    "pass": 3
+   },
+   {
+    "quote": "Farmako Healthcare is a health-tech company that provides ultra-fast medicine delivery and AI-driven health record management services.",
+    "url": "https://www.caplight.com/company/farmako",
+    "pass": 3
+   },
+   {
+    "quote": "Historical view of private secondary pricing and transaction trends.",
+    "url": "https://www.caplight.com/company/farmako",
+    "pass": 3
+   },
+   {
+    "quote": "Caplight clients see full MarketPrice™ history and secondary transactions.",
+    "url": "https://www.caplight.com/company/farmako",
+    "pass": 3
+   },
+   {
+    "quote": "Proprietary index based on bid/ask volume and sentiment.",
+    "url": "https://www.caplight.com/company/farmako",
+    "pass": 3
+   },
+   {
+    "quote": "Madhvendra Pratap Singh",
+    "url": "https://www.caplight.com/company/farmako",
+    "pass": 3
+   },
+   {
+    "quote": "Farmako Healthcare filings preview — column headings only; records require access",
+    "url": "https://www.caplight.com/company/farmako",
+    "pass": 3
+   },
+   {
+    "quote": "Common questions about Farmako Healthcare's valuation, stock price, and market status.",
+    "url": "https://www.caplight.com/company/farmako",
+    "pass": 3
+   },
+   {
+    "quote": "Is Farmako Healthcare a public or private company?",
+    "url": "https://www.caplight.com/company/farmako",
+    "pass": 3
+   },
+   {
+    "quote": "Farmako Healthcare is a private company.",
+    "url": "https://www.caplight.com/company/farmako",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "は韓国SKグループのSK nexilis Co., Ltd (SKNX)と、その子会社であるSK nexilis Malaysia Sdn. Bhd. (SKNM)の株式譲渡契約を締結した",
+    "url": "https://syntaxpartners.com/apac-asean-india-crossborder-ma-review-2025-06/",
+    "pass": 3
+   },
+   {
+    "quote": "とその子会社は、AIとロボティクスを融合させた次世代のセキュリティソリューションを共同で推進することを目的に、AI警備ソリューション技術を展開するicetana AI Limitedと戦略的パートナーシップを締結した",
+    "url": "https://syntaxpartners.com/apac-asean-india-crossborder-ma-review-2025-06/",
+    "pass": 3
+   },
+   {
+    "quote": "NS-OG ENERGY SOLUTIONS (THAILAND)（日鉄エンジニアリング子会社）",
+    "url": "https://syntaxpartners.com/apac-asean-india-crossborder-ma-review-2025-06/",
+    "pass": 3
+   },
+   {
+    "quote": "日鉄ソリューションズ(2327)、同社インドネシア子会社",
+    "url": "https://syntaxpartners.com/apac-asean-india-crossborder-ma-review-2025-06/",
+    "pass": 3
+   },
+   {
+    "quote": "クオンタムソリューションズ(2338)シンガポール子会社",
+    "url": "https://syntaxpartners.com/apac-asean-india-crossborder-ma-review-2025-06/",
+    "pass": 3
+   },
+   {
+    "quote": "タイガースポリマー(4231)のマレーシア子会社（解散予定）",
+    "url": "https://syntaxpartners.com/apac-asean-india-crossborder-ma-review-2025-06/",
+    "pass": 3
+   },
+   {
+    "quote": "ヨシムラ・フードHD(2884)シンガポール子会社",
+    "url": "https://syntaxpartners.com/apac-asean-india-crossborder-ma-review-2025-06/",
+    "pass": 3
+   },
+   {
+    "quote": "PT dhost Telekomunikasi Nusantara（エクシオグループ(1951)及びdhost Globalの子会社）",
+    "url": "https://syntaxpartners.com/apac-asean-india-crossborder-ma-review-2025-06/",
+    "pass": 3
+   },
+   {
+    "quote": "Innolux Corporation子会社",
+    "url": "https://syntaxpartners.com/apac-asean-india-crossborder-ma-review-2025-06/",
+    "pass": 3
+   },
+   {
+    "quote": "エヌピーエス（プレシジョン・システム・サイエンス(7707)子会社）",
+    "url": "https://syntaxpartners.com/apac-asean-india-crossborder-ma-review-2025-06/",
+    "pass": 3
+   },
+   {
+    "quote": "取引類型の判定基準の変更：既存子会社の追加取得・完全子会社化等を組織再編に統一）、収録事例も見直したため、事例一覧の件数・分類は、本文（公表時点の集計）と一致しない",
+    "url": "https://syntaxpartners.com/apac-asean-india-crossborder-ma-review-2025-06/",
+    "pass": 3
+   },
+   {
+    "quote": "Will Farmako Healthcare IPO soon?",
+    "url": "https://www.caplight.com/company/farmako",
+    "pass": 3
+   },
+   {
+    "quote": "No public IPO plans have been announced for Farmako Healthcare.",
+    "url": "https://www.caplight.com/company/farmako",
+    "pass": 3
+   },
+   {
+    "quote": "Farmako Healthcare Revenue 2024: $8.6M Est.",
+    "url": "https://getlatka.com/companies/farmako.in",
+    "pass": 3
+   },
+   {
+    "quote": "Farmako Healthcare revenue",
+    "url": "https://getlatka.com/companies/farmako.in",
+    "pass": 3
+   },
+   {
+    "quote": "Farmako Healthcare has not published its revenue. GetLatka estimates it at about $8.6M a year (December 2024).",
+    "url": "https://getlatka.com/companies/farmako.in",
+    "pass": 3
+   },
+   {
+    "quote": "All 2 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/farmako.in",
+    "pass": 3
+   },
+   {
+    "quote": "Farmako Healthcare CEO, founders & employees",
+    "url": "https://getlatka.com/companies/farmako.in",
+    "pass": 3
+   },
+   {
+    "quote": "Aman Bhandula founded Farmako Healthcare in 2019 and runs it as CEO. Farmako Healthcare had 58 employees (December 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/farmako.in",
+    "pass": 3
+   },
+   {
+    "quote": "What is Farmako Healthcare's revenue?",
+    "url": "https://getlatka.com/companies/farmako.in",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Farmako Healthcare's revenue at about",
+    "url": "https://getlatka.com/companies/farmako.in",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Farmako Healthcare have?",
+    "url": "https://getlatka.com/companies/farmako.in",
+    "pass": 3
+   },
+   {
+    "quote": "employees in December 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/farmako.in",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/farmako.in",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/farmako.in",
+    "pass": 3
+   },
+   {
+    "quote": "\"No hay autoridad que me diga cómo vivir / Soy mujer, soy madre, soy barrio, soy raíz\"",
+    "url": "https://note.com/digtheplanet/n/n18bad94b2540?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"There is no authority to tell me how to live / I am a woman, I am a mother, I am the barrio, I am the root\"",
+    "url": "https://note.com/digtheplanet/n/n18bad94b2540?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Lining up \"woman,\" \"mother,\" \"barrio\" (neighborhood), and \"root\" in one line. It is a structure that uses all the labels society tried to force upon her as weapons.",
+    "url": "https://note.com/digtheplanet/n/n18bad94b2540?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"Desde Bosa, Santafé / El mero barrio\"",
+    "url": "https://note.com/digtheplanet/n/n18bad94b2540?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"From Bosa, Santafé / The real barrio\"",
+    "url": "https://note.com/digtheplanet/n/n18bad94b2540?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Colombian hip-hop is almost unknown in Japan. In the shadow of the attention given to reggaeton artists like Bad Bunny and J Balvin, there is a rap scene that has been built up from the barrios of Bogotá.",
+    "url": "https://note.com/digtheplanet/n/n18bad94b2540?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Within that scene, La Farmakos is the artist with the most harrowing personal history and the one who continues to sing most honestly. Forced onto the streets at 15, while raising three children and selling coffee, she won an open call to stand on the main stage of Simón Bolívar Park.",
+    "url": "https://note.com/digtheplanet/n/n18bad94b2540?hl=en",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Fixed a checkout issue caused by an unexpected calculation error",
+    "url": "https://apps.apple.com/in/app/farmako-medicines-in-30-min/id1639113676",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "For institutional investors. Book with your work email.",
+    "url": "https://www.caplight.com/company/farmako",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "La Farmakos—Bogota's poison, or its antidote. The strongest ... La Farmakos—Bogota's poison, or its antidote. The strongest ... note https://note.com > 音楽 > ヒップホップ",
+    "url": "https://note.com/digtheplanet/n/n18bad94b2540?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "La Farmakos—Bogota's poison, or its antidote. The strongest woman born on the streets of Colombia｜ssk",
+    "url": "https://note.com/digtheplanet/n/n18bad94b2540?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "La Farmakos—Bogota's poison, or its antidote. The strongest woman born on the streets of Colombia",
+    "url": "https://note.com/digtheplanet/n/n18bad94b2540?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "From the Bosa-Santa Fe district of Bogota. Real name undisclosed. Stage name",
+    "url": "https://note.com/digtheplanet/n/n18bad94b2540?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The origin of the name \"La Farmakos\" is clear in her own words: \"It is the transformation of poison into medicine. It is born from the pain of childhood, that pain turning into anger, and then the process of sublimation.\"",
+    "url": "https://note.com/digtheplanet/n/n18bad94b2540?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Poison and antidote. This name is her life itself.",
+    "url": "https://note.com/digtheplanet/n/n18bad94b2540?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The place called Bosa-Santa Fe",
+    "url": "https://note.com/digtheplanet/n/n18bad94b2540?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"Desde Bosa, Santafé\"—this line appears in the lyrics of a La Farmakos collaboration. The Bosa district in southwestern Bogota is one of the areas with the highest poverty rates in the Colombian capital. It is a district where many internally displaced people who fled their homes during the Colombian civil war have flowed in, and where families without formal housing live in dense conditions. La F",
+    "url": "https://note.com/digtheplanet/n/n18bad94b2540?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Upbringing—this is all fact",
+    "url": "https://note.com/digtheplanet/n/n18bad94b2540?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "SMK Farmako Medika on X SMK Farmako Medika on X X https://x.com > @Smk_Farmako",
+    "url": "https://x.com/Smk_Farmako/status/552333005415796736",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Farmako : Medicines in 30 minutes - LinkedIn Farmako : Medicines in 30 minutes - LinkedIn LinkedIn India https://in.linkedin.com > farmako-in",
+    "url": "https://in.linkedin.com/company/farmako-in",
+    "pass": 3
+   },
+   {
+    "quote": "Aman Bhandula - Founder & CEO at Farmako (YC S20) Aman Bhandula - Founder & CEO at Farmako (YC S20) LinkedIn India https://in.linkedin.com > aman-bhand...",
+    "url": "https://in.linkedin.com/in/aman-bhandula-b71032132",
+    "pass": 3
+   },
+   {
+    "quote": "FMK Farmako - LinkedIn FMK Farmako - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/fmk-farmako",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Farmako | Greater Noida - Facebook Farmako | Greater Noida - Facebook Facebook https://www.facebook.com > ... > Medical & health",
+    "url": "https://www.facebook.com/FarmakoIN/",
+    "pass": 3
+   },
+   {
+    "quote": "Farmako Pharmacy Muridwala | Faisalabad - Facebook Farmako Pharmacy Muridwala | Faisalabad - Facebook Facebook https://www.facebook.com > ... > Medical & health",
+    "url": "https://www.facebook.com/RanaEhsanM/",
+    "pass": 3
+   },
+   {
+    "quote": "FMK Farmako | Bogotá - Facebook FMK Farmako | Bogotá - Facebook Facebook https://www.facebook.com > ... > Biotechnology Company",
+    "url": "https://www.facebook.com/FMKFarmako/",
+    "pass": 3
+   },
+   {
+    "quote": "Farmako Pharmacy (@farmakopharmacy) - Facebook Farmako Pharmacy (@farmakopharmacy) - Facebook Facebook https://www.facebook.com > ... > Pharmacy / Drugstore",
+    "url": "https://www.facebook.com/farmakopharmacy/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://farmako.ai/",
+    "status": "http_403",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://answers.and-pro.jp/pharmanews/30818/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.genesiaventures.com/investment-farmako/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8239700/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://medicinova.jp/know/difference",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://syntaxpartners.com/apac-asean-india-crossborder-ma-review-2025-06/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.onlineyctc.org/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acsinternational.in/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://apps.apple.com/in/app/farmako-medicines-in-30-min/id1639113676",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://in.linkedin.com/company/farmako-in",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://app.dealroom.co/news/feed/farmako-secures-additional-pre-series-a-funding",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pj.jiho.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E9620b6RgbdnvzZRF1mp_v4j2V3_1MqaoQkn1IUo-zF43u1DUuegt",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vimachem.com/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thermofisher.com/us/en/home/industrial/manufacturing-processing/improving-pharmaceutical-biotech-manufacturing-processes-production-methods/pharmaceutical-biotech-manufacturing-case-studies.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pharma-tech.com/a-defining-moment-in-world-class-expertise/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://caretria.com/pharma/pharmacy-solutions/white-label-pharmacy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://remedora.com/white-label-telehealth/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fusehealth.com/blogs/white-label-telemedicine-resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/farmako/__kbxAkoEVt8LbhSAx8e56iHBBRMKOMeS-O-PdHdNGU28",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.caplight.com/company/farmako",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/farmako.in",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/farmako-4206",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/digtheplanet/n/n18bad94b2540?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Smk_Farmako/status/552333005415796736",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/farmako-in",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/in/aman-bhandula-b71032132",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/fmk-farmako",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/FarmakoIN/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/RanaEhsanM/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/FMKFarmako/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/farmakopharmacy/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Farmako 日本 導入",
+   "results": [
+    "https://answers.and-pro.jp/pharmanews/30818/",
+    "https://www.genesiaventures.com/investment-farmako/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8239700/",
+    "https://medicinova.jp/know/difference",
+    "https://japan.freyrsolutions.com/medicinal-products",
+    "https://www.pmda.go.jp/files/000280418.pdf",
+    "https://www.meiji.com/corporate/innovation/pipeline/",
+    "https://www.hitachi-pi.co.jp/column/000331/",
+    "https://prtimes.jp/main/html/rd/p/000000001.000165228.html",
+    "https://prtimes.jp/main/html/rd/p/000000166.000056091.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Farmako 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://syntaxpartners.com/apac-asean-india-crossborder-ma-review-2025-06/",
+    "https://www.kagawa-studyabroad.com/wp-content/uploads/2020/02/%EF%BC%91%EF%BC%8E2019%E6%B5%B7%E5%A4%96%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%EF%BC%88%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%EF%BC%89.pdf",
+    "https://www.onlineyctc.org/",
+    "https://acsinternational.in/",
+    "https://relic.co.jp/ideation-cloud/57490/",
+    "http://erimo-works.com/nicky/nicky.cgi?ctg=1?page=3",
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://www.atlassian.com/ja/blog/atlassian-japan-launched"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Farmako Japan",
+   "results": [
+    "https://apps.apple.com/in/app/farmako-medicines-in-30-min/id1639113676",
+    "https://in.linkedin.com/company/farmako-in",
+    "https://app.dealroom.co/news/feed/farmako-secures-additional-pre-series-a-funding",
+    "https://pj.jiho.jp/",
+    "https://play.google.com/store/apps/details?id=in.farmako.users_app_mv2&hl=ja",
+    "https://en.jpma.or.jp/index.html",
+    "https://en.bmrn.co.jp/",
+    "https://farmako.ai/about-us/",
+    "https://www.farmakols.com/",
+    "https://farmako.life/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Farmako manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E9620b6RgbdnvzZRF1mp_v4j2V3_1MqaoQkn1IUo-zF43u1DUuegt",
+    "https://www.vimachem.com/customers",
+    "https://www.thermofisher.com/us/en/home/industrial/manufacturing-processing/improving-pharmaceutical-biotech-manufacturing-processes-production-methods/pharmaceutical-biotech-manufacturing-case-studies.html",
+    "https://pharma-tech.com/a-defining-moment-in-world-class-expertise/",
+    "https://www.pekoprecision.com/resources/casestudies/",
+    "https://www.sciencedirect.com/science/article/pii/S2590156723000282",
+    "https://www.athenaswc.com/case-studies/",
+    "https://imagroup.com/pharma/pharmaceutical-case-studies/",
+    "https://synergbiopharma.com/case-studies/",
+    "https://www.farmakols.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Farmako white label OR reseller OR partner program",
+   "results": [
+    "https://caretria.com/pharma/pharmacy-solutions/white-label-pharmacy/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://remedora.com/white-label-telehealth/",
+    "https://www.fusehealth.com/blogs/white-label-telemedicine-resellers",
+    "https://precisionmeds.com/blog/white-label-pharmacy-fulfillment-for-telehealth/",
+    "https://www.megameeting.com/news/use-cases-white-label-reseller-programs",
+    "https://www.agentz.ai/partners",
+    "https://mega-aid.com/fulfillment/",
+    "https://www.drcare247.com/become-a-partner/",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Farmako founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/farmako/__kbxAkoEVt8LbhSAx8e56iHBBRMKOMeS-O-PdHdNGU28",
+    "https://www.caplight.com/company/farmako",
+    "https://getlatka.com/companies/farmako.in",
+    "https://www.crunchbase.com/organization/farmako-4206",
+    "https://inc42.com/company/farmako/",
+    "https://pitchbook.com/profiles/company/439520-77",
+    "https://www.startupfrequency.com/?industry=Health",
+    "https://yourstory.com/companies/farmako",
+    "https://app.dealroom.co/news/feed/farmako-secures-additional-pre-series-a-funding",
+    "https://compworth.com/company/farmako"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com Farmako",
+   "results": [
+    "https://note.com/digtheplanet/n/n18bad94b2540?hl=en",
+    "https://note.com/tomoki1014s/n/nfe73e7a7d0ea?hl=en",
+    "https://note.com/fab_kanano",
+    "https://note.com/hirorohi03/n/n1aa02e7ce276",
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:x.com Farmako",
+   "results": [
+    "https://x.com/Rahul_J_Mathur/status/1846409703623913952",
+    "https://x.com/salud_na/status/2124857750127841322",
+    "https://x.com/Smk_Farmako/status/552333005415796736",
+    "https://x.com/navarrabiomed",
+    "https://x.com/navarrabiomed/status/2125151080590049381",
+    "https://x.com/HasanBasriUlus3",
+    "https://x.com/SW_RaishaJKT48/status/2126183194882084888",
+    "https://x.com/Genesia_VC",
+    "https://x.com/salud_na",
+    "https://x.com/FarmakoIn"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com Farmako",
+   "results": [
+    "https://in.linkedin.com/company/farmako-in",
+    "https://in.linkedin.com/in/aman-bhandula-b71032132",
+    "https://www.linkedin.com/posts/y-combinator_yc-s20s-farmako-medicines-in-30-minutes-activity-7229144145137664000-lRf6",
+    "https://www.linkedin.com/company/fmk-farmako",
+    "https://in.linkedin.com/in/ankita-kashyap-640175191",
+    "https://in.linkedin.com/in/thakursaab7",
+    "https://www.linkedin.com/posts/keshavyadav0398_after-an-incredible-journey-of-4-years-at-activity-7529879795673780224-hBge",
+    "https://in.linkedin.com/in/nikhil-muz",
+    "https://www.linkedin.com/products/evitalrx--pharmacy-billing-software/",
+    "https://www.linkedin.com/company/farmako-gmbh"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Farmako",
+   "results": [
+    "https://www.facebook.com/FarmakoIN/",
+    "https://www.facebook.com/RanaEhsanM/",
+    "https://www.facebook.com/FMKFarmako/",
+    "https://www.facebook.com/farmakopharmacy/",
+    "https://www.facebook.com/p/Farmako-Drugstore-61589266911118/",
+    "https://www.facebook.com/farmakobtech/",
+    "https://www.facebook.com/FarmakoIN/posts/a-convenience-like-no-other-gurgaon-trends-medicine-delivery-30-minutes-delivery/1238623854952093/",
+    "https://www.facebook.com/61559522593034/videos/save-this-helpful-vocabulary-list-for-your-next-trip-to-greece-and-share-it-with/2349583855837765/",
+    "https://www.facebook.com/lekarnafarmako/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Farmako note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/pharmake",
+    "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%97%A4%E8%B2%9E%E9%A1%95",
+    "https://note.com/yakkyokudx/n/na307a3ab63d9",
+    "https://note.com/mira96mira96/n/n6ec33482413c",
+    "https://www.forbes.com/profile/farmako/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/藤原岳史"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Farmako X 投稿",
+   "results": [
+    "https://x.com/pharmaphorum",
+    "https://www.youtube.com/@Prometeu_Farmako",
+    "https://farmako.ai/about-us/",
+    "https://www.farmakols.com/",
+    "https://x.com/Pharmadept/status/1783723348268339627",
+    "https://www.farmakodusa.com/",
+    "https://sml.snl.no/farmako-",
+    "https://pharmafile.com/",
+    "https://lex.dk/farmako-",
+    "https://x.com/FarmakoIn"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）"
+ }
+}

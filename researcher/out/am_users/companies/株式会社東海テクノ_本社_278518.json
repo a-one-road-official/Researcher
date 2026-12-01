@@ -1,0 +1,693 @@
+{
+ "name": "株式会社東海テクノ 本社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T04:50:57.204917+00:00",
+ "official_url": "https://tk-techno.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "〒489-0931　愛知県瀬戸市高根町2-20-2",
+    "url": "https://tk-techno.co.jp/aboutus/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　安藤秀幸",
+    "url": "https://tk-techno.co.jp/aboutus/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "製品試験、検査の自動化エンジニアリング 各種アンテナ測定機器の設計・製作・据付 パワーエレクトロニクス向け試験装置の設計・製作・据付 電子装置、特殊機器、メカトロ等の開発受託",
+    "url": "https://tk-techno.co.jp/aboutus/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "常にお客様のニーズに耳を傾け、長年に渡って培ってきた技術と経験をもとに、「安心・安全・信頼」をキーワードにした高品質な製品を多数作ってまいりました",
+    "url": "https://tk-techno.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ご指定の日程で、製品をお客様に納品し、設置・調整を行います",
+    "url": "https://tk-techno.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "モータ、パワーエレクトニクス製品試験、",
+    "url": "https://tk-techno.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "東海テクノは、常にお客様のニーズに耳を傾け、長年に渡って培ってきた技術と経験をもとに、「安心・安全・信頼」をキーワードにした高品質な製品を多数作ってまいりました",
+    "url": "https://tk-techno.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "製作してきた試験装置の分野は、自動車、航空宇宙、家電製品、産業機器など多岐にわたります",
+    "url": "https://tk-techno.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "試験装置には、お客様の製品の品質を確かめ向上させるという使命があります",
+    "url": "https://tk-techno.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "そのためには、製品に合わせた適切な試験装置の製作が必要となります",
+    "url": "https://tk-techno.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "また試験装置が必要とされるタイミングは新しい製品を開発される時が多いです",
+    "url": "https://tk-techno.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "製品試験、検査の自動化エンジニアリング",
+    "url": "https://tk-techno.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "近傍界アンテナ測定システム株式会社豊田中央研究所殿とライセンス契約し、製品開発着手",
+    "url": "https://tk-techno.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "モータ負荷試験装置としてはもっとも基本的な構成の製品です",
+    "url": "https://tk-techno.co.jp/products/motortest/",
+    "pass": 1
+   },
+   {
+    "quote": "東海テクノは長年培ってきた電子・電気回路の知識と技術を基に、お客様の製品仕様を理解し、適切な試験装置をご提供いたします",
+    "url": "https://tk-techno.co.jp/products/powertest/",
+    "pass": 1
+   },
+   {
+    "quote": "電気製品の電源電圧・電流・電力を測定する際に、電源ラインと測定器の接続を簡略化するための接続BOXです",
+    "url": "https://tk-techno.co.jp/products/powertest/",
+    "pass": 1
+   },
+   {
+    "quote": "効率よく、一度に多くの製品を試験する際に便利です",
+    "url": "https://tk-techno.co.jp/products/hi-tempagingsystemhi-tempchamber/",
+    "pass": 1
+   },
+   {
+    "quote": "本製品には、扉が開いた時に深紫外LEDが消灯するスイッチが付いております",
+    "url": "https://tk-techno.co.jp/products/uvirradiationbox/",
+    "pass": 1
+   },
+   {
+    "quote": "1983年の創業以来、製品は全てオーダーメイドで設計・製作しており、決して大きな会社ではありませんが、自動車会社や電機メーカー、JAXA、国立大学など、様々な研究開発現場で活用されています",
+    "url": "https://tk-techno.co.jp/recruitment/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "自動機、特殊ロボット等を総合技術を駆使して製作",
+    "url": "https://tk-techno.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "装置だけではなく治具やちょっとした器具などもあわせて製作致します",
+    "url": "https://tk-techno.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "※治具や、器具だけでも製作致します",
+    "url": "https://tk-techno.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "必要な試験装置や、自動化したい試験内容,その他治具、器具など、おおざっぱな内容でかまいませんので、ご相談下さい",
+    "url": "https://tk-techno.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "国立研究開発法人宇宙航空研究開発機構 JAXA",
+    "url": "https://tk-techno.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "評価用バックライト、エージング装置、検査治具、LCD点灯用信号発生器、超高輝度の面発光照明、40,000cd/m²液晶パネル評価システム、液晶パネル用検査治具など",
+    "url": "https://tk-techno.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "製作してきた試験装置の分野は、自動車、航空宇宙、家電製品、産業機器など多岐にわたります",
+    "url": "https://tk-techno.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "また装置一式でなくても、部分的な装置や治具も製作致します",
+    "url": "https://tk-techno.co.jp/products/motortest/",
+    "pass": 1
+   },
+   {
+    "quote": "【4】お客様のモータ取付治具",
+    "url": "https://tk-techno.co.jp/products/motortest/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のモータを取付ける治具は、モータの形状に合わせて製作いたします",
+    "url": "https://tk-techno.co.jp/products/motortest/",
+    "pass": 1
+   },
+   {
+    "quote": "またセルコントローラーだけではなく、バッテリコントローラー、自動車のECU試験・検査にも対応いたします",
+    "url": "https://tk-techno.co.jp/products/powertest/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の試験・検査仕様に合せ、治具も含めた形で製作致します",
+    "url": "https://tk-techno.co.jp/products/powertest/",
+    "pass": 1
+   },
+   {
+    "quote": "検査治具は液晶パネルの信号パッドにプローブピンを当てる為の装置です",
+    "url": "https://tk-techno.co.jp/products/hi-brightsurfacelight/",
+    "pass": 1
+   },
+   {
+    "quote": "ワークに合わせ制御・計測ソフト、ワーク搬送メカ、治具・測定部をご提案いたします",
+    "url": "https://tk-techno.co.jp/products/partsmoduletest/",
+    "pass": 1
+   },
+   {
+    "quote": "電子回路技術を生かし、測定部周辺回路からワークを測定部に固定する治具も製作致します",
+    "url": "https://tk-techno.co.jp/products/partsmoduletest/",
+    "pass": 1
+   },
+   {
+    "quote": "部品・モジュール試験装置から自動車関連の試験装置まで製作",
+    "url": "https://tk-techno.co.jp/products/partsmoduletest/",
+    "pass": 1
+   },
+   {
+    "quote": "※近傍界アンテナ測定に必要な治具（被測定アンテナの固定など）も作成致します",
+    "url": "https://tk-techno.co.jp/products/nearfieldantenna/",
+    "pass": 1
+   },
+   {
+    "quote": "検査治具にワークが取り付いていない場合は、検査可能通知信号を出力",
+    "url": "https://tk-techno.co.jp/products/productionlineinspection/",
+    "pass": 1
+   },
+   {
+    "quote": "治具にワークが取り付いたことを検知し、ワーク取付完了通知を出力",
+    "url": "https://tk-techno.co.jp/products/productionlineinspection/",
+    "pass": 1
+   },
+   {
+    "quote": "ワークを治具から取り出し、ワーク取出し完了信号を出力",
+    "url": "https://tk-techno.co.jp/products/productionlineinspection/",
+    "pass": 1
+   },
+   {
+    "quote": "高温試験時に必要となる検査装置や治具を高温槽に組み合わせた評価装置です",
+    "url": "https://tk-techno.co.jp/products/hi-tempagingsystemhi-tempchamber/",
+    "pass": 1
+   },
+   {
+    "quote": "試験・実験を行う際に必要な計測システムや治具も製作いたしております",
+    "url": "https://tk-techno.co.jp/products/uvirradiationbox/",
+    "pass": 1
+   },
+   {
+    "quote": "計測システムや治具を作るお時間が無い場合など、簡単な仕様をお教えいただければご提案を致します",
+    "url": "https://tk-techno.co.jp/products/uvirradiationbox/",
+    "pass": 1
+   },
+   {
+    "quote": "試験・実験を行う際に必要な計測システムや治具も製作いたしております",
+    "url": "https://tk-techno.co.jp/products/anti-vibrationcart/",
+    "pass": 1
+   },
+   {
+    "quote": "計測システムや治具を作るお時間が無い場合など、簡単な仕様をお教えいただければご提案を致します",
+    "url": "https://tk-techno.co.jp/products/anti-vibrationcart/",
+    "pass": 1
+   },
+   {
+    "quote": "1983年の創業以来、製品は全てオーダーメイドで設計・製作しており、決して大きな会社ではありませんが、自動車会社や電機メーカー、JAXA、国立大学など、様々な研究開発現場で活用されています",
+    "url": "https://tk-techno.co.jp/recruitment/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "弊社は1983年の創業以来、各種試験装置の特注品を製作してまいりました",
+    "url": "https://tk-techno.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社の「特注品の製作」には、お客様の技術革新と品質向上に貢献する、という思いが込められています",
+    "url": "https://tk-techno.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "当然試験装置にも新しい技術が求められるため、社内の電気電子、機械、ソフトウェアのリソースをフル活用し、常に新しい事へ挑戦する行動が「特注品の製作」には欠かせません",
+    "url": "https://tk-techno.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "※5GHzからアンテナ測定をご希望の場合、アンテナスキャナは特注対応になります",
+    "url": "https://tk-techno.co.jp/products/nearfieldantenna/",
+    "pass": 1
+   },
+   {
+    "quote": "深紫外LEDの効果を確認するための試作機の製作",
+    "url": "https://tk-techno.co.jp/products/uvirradiationbox/",
+    "pass": 1
+   },
+   {
+    "quote": "試作機納品後の改良、修正も行います",
+    "url": "https://tk-techno.co.jp/products/uvirradiationbox/",
+    "pass": 1
+   },
+   {
+    "quote": "1983年の創業以来、製品は全てオーダーメイドで設計・製作しており、決して大きな会社ではありませんが、自動車会社や電機メーカー、JAXA、国立大学など、様々な研究開発現場で活用されています",
+    "url": "https://tk-techno.co.jp/recruitment/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "荷台やハンドルの材質をステンレスで製作することも可能な為、クリーンルームでご使用いただけます",
+    "url": "https://tk-techno.co.jp/products/anti-vibrationcart/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ、ご応募などがございましたら、",
+    "url": "https://tk-techno.co.jp/recruitment/",
+    "pass": 1
+   },
+   {
+    "quote": "まずはお問い合わせフォームからご連絡ください",
+    "url": "https://tk-techno.co.jp/recruitment/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://tk-techno.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tk-techno.co.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tk-techno.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tk-techno.co.jp/aboutus/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tk-techno.co.jp/aboutus/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tk-techno.co.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tk-techno.co.jp/products/motortest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tk-techno.co.jp/products/powertest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tk-techno.co.jp/products/hi-brightsurfacelight/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tk-techno.co.jp/products/partsmoduletest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tk-techno.co.jp/products/nearfieldantenna/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tk-techno.co.jp/products/productionlineinspection/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tk-techno.co.jp/products/hi-tempagingsystemhi-tempchamber/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tk-techno.co.jp/products/uvirradiationbox/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tk-techno.co.jp/products/anti-vibrationcart/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tk-techno.co.jp/recruitment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tk-techno.co.jp/recruitment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tk-techno.co.jp/news-info/394/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://tk-techno.co.jp/wordpress/wp-content/themes/tk-techno/images/products/pagehead-product.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://tk-techno.co.jp/wordpress/wp-content/uploads/2025/08/Products01-550x420.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://tk-techno.co.jp/wordpress/wp-content/uploads/2025/08/Products02-550x420.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://tk-techno.co.jp/wordpress/wp-content/uploads/2025/08/Products03-550x420.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://tk-techno.co.jp/wordpress/wp-content/uploads/2025/08/Products04-550x420.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://tk-techno.co.jp/wordpress/wp-content/uploads/2025/08/Products05-550x420.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://tk-techno.co.jp/wordpress/wp-content/uploads/2025/08/Products06-550x420.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://tk-techno.co.jp/wordpress/wp-content/uploads/2025/08/Products07-550x420.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://tk-techno.co.jp/wordpress/wp-content/uploads/2025/08/Products08-550x420.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://tk-techno.co.jp/wordpress/wp-content/uploads/2025/08/Products09-550x420.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://tk-techno.co.jp/wordpress/wp-content/themes/tk-techno/images/home/product-img01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://tk-techno.co.jp/wordpress/wp-content/themes/tk-techno/images/home/product-img02.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.zen.co.jp/area/tokai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.techno-labo.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokai-techno.co.jp/company-infor/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jeas.org/id201/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokaitechno.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokai-techno.co.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.toukai-techno.com/inquiry.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "東海テクノ 本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.zen.co.jp/area/tokai/",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.techno-labo.com/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://www.tokai-techno.co.jp/",
+    "https://kanto-seisakusyo.jp/en/information/%E3%80%90youtube%E6%9B%B4%E6%96%B0%E3%80%91%E3%80%8C%E7%B7%8F%E9%9B%86%E7%B7%A8%EF%BC%9A%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E3%81%AE%E6%88%90%E5%BD%A2%E4%B8%8D%E8%89%AF%E3%80%8D.html",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.tokaitechno.co.jp/",
+    "https://mono.ipros.com/company/detail/2082732/",
+    "https://tk-techno.co.jp/products/motortest/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "東海テクノ 本社 会社概要 事業内容",
+   "results": [
+    "https://www.tokai-techno.co.jp/company-infor/profile/",
+    "https://jeas.org/id201/",
+    "https://www.tokaitechno.co.jp/company/",
+    "https://www.bizreach.jp/companies/31097/",
+    "https://tk-techno.co.jp/aboutus/",
+    "https://www.mie-snavi.net/2027/findcompany/192/",
+    "https://www.tokai-techno-s.co/company/",
+    "https://tenshoku.mynavi.jp/company/260491/",
+    "http://www.toukai-techno.com/company.html",
+    "https://www.tokai-techno.co.jp/company-infor/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "東海テクノ 本社 お問い合わせ メール",
+   "results": [
+    "https://www.tokai-techno.co.jp/inquiry/",
+    "https://tk-techno.co.jp/contact/",
+    "http://www.toukai-techno.com/inquiry.html",
+    "http://www.tokaitechno.jp/contact.html",
+    "https://www.tokai-ele.com/contact/",
+    "https://www.tokai-techno-s.co/contact/",
+    "https://tokai-tech.co.jp/inquiry/",
+    "https://www.tokai-techno.co.jp/topics/15812/",
+    "https://www.tokai-denshi.co.jp/contact",
+    "https://2d316a00.restartweb.jp/contact.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 東海テクノ 本社",
+   "results": [
+    "https://note.com/buddynet/n/n40b008e191af",
+    "https://note.com/kikkakecr_hr/n/neeea8d438233",
+    "https://note.com/shizuoka_factory/n/n231741cd52eb",
+    "https://note.com/jtis_dxkikaku/n/nff614ccc321e",
+    "https://note.com/lithe_mint6752/n/nb90fb76a9533",
+    "https://note.com/givinback/n/n49ba0e2d1249",
+    "https://note.com/dam291/n/n7150975b688f",
+    "https://note.com/safie_ir/n/nac5a38779ecf",
+    "https://note.com/train_consul/n/n670bba44a6fb",
+    "https://note.com/kabuberry_/n/nf340432e51b2"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 東海テクノ 本社",
+   "results": [
+    "https://x.com/study_just2020/status/2109086744218059113",
+    "https://x.com/leo_career/status/2053064441353388495",
+    "https://x.com/study_just2020/status/2117173423059464256",
+    "https://x.com/leo_career/status/2120468085165682904",
+    "https://x.com/DAIDOSTEEL_PR",
+    "https://x.com/study_just2020/status/2116473803597639718",
+    "https://x.com/study_just2020/status/2106225017008857321",
+    "https://x.com/study_just2020/status/2119982205799972973",
+    "https://x.com/study_just2020/status/2126945037028303046",
+    "https://x.com/ahresty_pr"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com 東海テクノ 本社",
+   "results": [
+    "https://jp.linkedin.com/posts/sap_%E6%9D%B1%E6%B5%B7%E3%82%A8%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AD%E3%83%8B%E3%82%AF%E3%82%B9%E6%A7%98%E3%81%AF%E6%A5%AD%E5%8B%99%E3%81%AE%E7%94%9F%E7%94%A3%E6%80%A7%E5%90%91%E4%B8%8A%E3%81%A8%E7%B5%8C%E5%96%B6%E5%9F%BA%E7%9B%A4%E3%81%AE%E5%BC%B7%E5%8C%96%E3%82%92%E7%9B%AE%E7%9A%84%E3%81%A8%E3%81%97%E3%81%A6sap-s-activity-7302477928770985984-xR_7",
+    "https://jp.linkedin.com/in/%E6%94%BF%E6%98%8E-%E9%95%B7%E5%9D%82-a4b4ab2a7",
+    "https://jp.linkedin.com/company/japan-techno-co-ltd",
+    "https://jp.linkedin.com/in/shinichiro-shin-uzawa-5425a712",
+    "https://aq.linkedin.com/jobs/view/%E6%B3%95%E4%BA%BA%E5%96%B6%E6%A5%AD%EF%BC%8F%E6%97%A2%E5%AD%98%E9%A1%A7%E5%AE%A2%E4%B8%AD%E5%BF%83%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%88%E5%96%B6%E6%A5%AD%EF%BC%8F%E8%A6%81%E6%8A%98%E8%A1%9D%E7%B5%8C%E9%A8%93%EF%BC%8F%E5%96%B6%E6%A5%AD%E6%9C%AA%E7%B5%8C%E9%A8%93ok-at-%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%9A%E3%83%AB%E3%83%96%E3%83%AA%E3%82%A2%E3%83%B3%EF%BC%88%E6%A0%AA%EF%BC%89-4465807569",
+    "https://jp.linkedin.com/in/keiichi-maeda-356b8896",
+    "https://jp.linkedin.com/in/koichiro-gonda-bb5b31224",
+    "https://jp.linkedin.com/in/tetsuya-shinagawa-2b8994179",
+    "https://aq.linkedin.com/jobs/view/%E5%9C%B0%E4%B8%BB%E6%A7%98%E5%90%91%E3%81%91%E3%81%AE%E3%81%8A%E6%82%A9%E3%81%BF%E7%9B%B8%E8%AB%87%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95%EF%BC%8F%E9%AB%98%E5%B9%B4%E5%8F%8E%EF%BC%8F%E7%A0%94%E4%BF%AE%E5%85%85%E5%AE%9F%EF%BC%8F%E5%AE%8C%E5%85%A8%E9%80%B1%E4%BC%912%E6%97%A5-at-%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%9A%E3%83%AB%E3%83%96%E3%83%AA%E3%82%A2%E3%83%B3%EF%BC%88%E6%A0%AA%EF%BC%89-4467956429",
+    "https://jp.linkedin.com/in/junichi-ichida-550ba568"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com 東海テクノ 本社",
+   "results": [
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%9D%B1%E6%B5%B7%E3%83%86%E3%82%AF%E3%83%8E-100064178675319/",
+    "https://www.facebook.com/100047108546118/posts/%E6%9C%AC%E7%A4%BE%E9%A7%90%E8%BB%8A%E5%A0%B4%E3%81%A7%E8%A1%8C%E3%82%8F%E3%82%8C%E3%81%9F%E8%B6%B3%E5%A0%B4%E7%B5%84%E7%AB%8B%E3%81%AE%E5%AE%9F%E6%8A%80%E8%A9%A6%E9%A8%93%E3%81%AE%E6%A7%98%E5%AD%90%E3%81%A7%E3%81%99-%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E3%82%92%E5%BE%B9%E5%BA%95%E3%81%97%E3%81%A4%E3%81%A4%E6%97%A5%E3%80%85%E3%81%AE%E6%8A%80%E8%A1%93%E7%9F%A5%E8%AD%98%E3%81%AE%E5%90%91%E4%B8%8A%E3%81%AB%E5%8F%96%E3%82%8A%E7%B5%84%E3%82%93%E3%81%A7%E3%81%84%E3%81%BE%E3%81%99-%E8%81%B7%E4%BA%BA-%E5%BB%BA%E8%A8%AD-%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9-%E6%8E%A1%E7%94%A8-%E5%B0%B1%E6%B4%BB/1652897802957155/",
+    "https://www.facebook.com/TechnoSanwa/",
+    "https://www.facebook.com/TechnoSanwa/posts/%E6%96%B0%E5%B9%B4%E3%81%82%E3%81%91%E3%81%BE%E3%81%97%E3%81%A6%E3%81%8A%E3%82%81%E3%81%A7%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99-%E6%97%A7%E5%B9%B4%E4%B8%AD%E3%81%AF%E3%81%B2%E3%81%A8%E3%81%8B%E3%81%9F%E3%81%AA%E3%82%89%E3%81%AC%E3%81%94%E9%AB%98%E9%85%8D%E3%81%AB%E3%81%82%E3%81%9A%E3%81%8B%E3%82%8A%E3%81%BE%E3%81%97%E3%81%A6%E8%AA%A0%E3%81%AB%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F-%E6%9C%AC%E5%B9%B4%E3%82%82%E7%9A%86%E6%A7%98%E3%81%AE%E7%B9%81%E6%A0%84%E3%81%AB%E5%AF%84%E4%B8%8E%E3%81%A7%E3%81%8D%E3%82%8B%E3%82%88%E3%81%86%E5%BE%93%E6%A5%AD%E5%93%A1%E4%B8%80%E5%90%8C%E6%A5%AD%E5%8B%99%E3%81%AB%E5%B0%BD%E5%8A%9B/1106708447909239/",
+    "https://www.facebook.com/100047108546118/posts/%E4%BB%8A%E5%9B%9E%E3%81%AF%E6%9D%B1%E6%B5%B7%E3%82%AB%E3%83%83%E3%82%BF%E3%83%BC%E3%81%A7%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E9%81%93%E5%85%B7%E3%81%AE%E7%B4%B9%E4%BB%8B%E3%82%92%E3%81%97%E3%81%BE%E3%81%99-%E3%81%93%E3%81%A1%E3%82%89%E3%81%AF%E7%B5%A6%E6%8E%92%E6%B0%B4%E3%83%9D%E3%83%B3%E3%83%97%E3%81%A7%E3%81%99-%E6%96%BD%E5%B7%A5%E7%AE%87%E6%89%80%E3%81%B8%E3%81%AE%E6%B0%B4%E3%81%AE%E4%BE%9B%E7%B5%A6%E3%82%84%E6%BA%9C%E3%81%BE%E3%81%A3%E3%81%9F%E6%B0%B4%E3%81%AE%E6%8E%92%E6%B0%B4%E3%81%AB%E5%BD%B9%E7%AB%8B%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E8%81%B7%E4%BA%BA-%E5%BB%BA%E8%A8%AD-%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9-%E6%8E%A1%E7%94%A8/1712691383644463/",
+    "https://www.facebook.com/toukai.transport/",
+    "https://www.facebook.com/100047108546118/posts/%E6%9D%B1%E6%B5%B7%E3%82%AB%E3%83%83%E3%82%BF%E3%83%BC%E3%81%A7%E4%BD%BF%E3%82%8F%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E5%B7%A5%E5%85%B7%E3%81%AE%E3%81%BB%E3%82%93%E3%81%AE%E4%B8%80%E9%83%A8%E3%81%A7%E3%81%99%EF%B8%8F%E8%AA%BF%E5%AD%90%E3%81%AE%E8%89%AF%E3%81%8F%E3%81%AA%E3%81%84%E6%A9%9F%E6%A2%B0%E3%82%82%E3%81%97%E3%81%A3%E3%81%8B%E3%82%8A%E7%9B%B4%E3%81%97%E3%81%A6%E6%AC%A1%E3%81%AE%E7%8F%BE%E5%A0%B4%E3%81%B8%E3%81%A8%E9%80%81%E3%82%8A%E5%87%BA%E3%81%97%E3%81%A6%E3%81%84%E3%81%8D%E3%81%BE%E3%81%99%E8%81%B7%E4%BA%BA%E5%BB%BA%E8%A8%AD%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E6%8E%A1%E7%94%A8%E5%B0%B1%E6%B4%BB/1674511127462489/",
+    "https://www.facebook.com/toritsutechnocracy/",
+    "https://www.facebook.com/MedtecJapan/",
+    "https://www.facebook.com/people/株式会社東海テクノ/100064178675319/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "東海テクノ 本社 note 社長",
+   "results": [
+    "https://note.com/shizuoka_pr/n/nde5d5fe0cd38",
+    "https://www.atpress.ne.jp/news/9891702",
+    "https://toiku-shukatsu.net/search/company/TE0121/index.html",
+    "https://syukatsu-kaigi.jp/companies/165101/post_items/11/word_mouths",
+    "https://note.com/buddynet/n/n40b008e191af",
+    "https://www.nikkei.com/article/DGXLRSP463570_W7A111C1000000/",
+    "https://note.com/celina0523/n/n138503d85b9e",
+    "https://www.fmv.com/index_about.html?srsltid=AY6E960JpVBE7KJU69aLt_qe21lDgfbN9fReeTyqWTqPqMyMbCA8VarB",
+    "https://www.tokai-techno.co.jp/company-infor/profile/",
+    "https://www.tokaitechno.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "東海テクノ 本社 X 投稿",
+   "results": [
+    "https://www.tokai-techno.co.jp/company-infor/profile/",
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%9D%B1%E6%B5%B7%E3%83%86%E3%82%AF%E3%83%8E-100064178675319/",
+    "https://www.tokaitechno.co.jp/news/250154/",
+    "https://jeas.org/id201/",
+    "https://job.mieplus.jp/company/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%9D%B1%E6%B5%B7%E3%83%86%E3%82%AF%E3%83%8E/",
+    "https://syukatsu-kaigi.jp/companies/165101/word_mouths",
+    "https://note.com/shizuoka_pr/n/nde5d5fe0cd38",
+    "https://www.youtube.com/channel/UCLkkxjxq30BlofdUlLBEz5Q",
+    "https://www.youtube.com/watch?v=WOVCiVb_9PA",
+    "https://x.com/hashtag/東海テクノ"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式18頁／PDF・画像12件／外部8頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式18頁／PDF・画像12件／外部8頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式18頁／PDF・画像12件／外部8頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式18頁／PDF・画像12件／外部8頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式18頁／PDF・画像12件／外部8頁・検索9回）"
+ }
+}

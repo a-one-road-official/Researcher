@@ -1,0 +1,509 @@
+{
+ "name": "新金属工業株式会社 本社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T04:47:50.351799+00:00",
+ "official_url": "http://www.shinkinzoku.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "■所在地",
+    "value": "〒561-0843　大阪府豊中市上津島1丁目11－11",
+    "url": "https://shinkinzoku.co.jp/pages/75/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "■代表者",
+    "value": "代表取締役　岡田 浩一",
+    "url": "https://shinkinzoku.co.jp/pages/75/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "■従業員数",
+    "value": "15人",
+    "url": "https://shinkinzoku.co.jp/pages/75/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "■業務内容",
+    "value": "チタン等新金属材料の販売・製缶品・機械加工品・設備等の製造販売",
+    "url": "https://shinkinzoku.co.jp/pages/75/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "■主要取引先",
+    "value": "永和金属株式会社 大和特殊鋼株式会社 豫洲短板産業株式会社 小田鋼機株式会社 信栄機鋼株式会社",
+    "url": "https://shinkinzoku.co.jp/pages/75/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "チタン製品｜加工品｜切削加工｜溶接｜新金属工業株式会社",
+    "url": "https://shinkinzoku.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "長年培われたチタンの加工技術・経験を生かし、何事にも 実意丁寧に取り組み、お客様が求める製品を素早く対応し、お届けしていきたいと考えております",
+    "url": "https://shinkinzoku.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ｜チタン製品｜加工品｜切削加工｜溶接｜新金属工業株式会社",
+    "url": "https://shinkinzoku.co.jp/pages/78/",
+    "pass": 1
+   },
+   {
+    "quote": "長年培われたチタンの加工技術・経験を生かし、何事にも 実意丁寧に取り組み、お客様が求める製品を素早く対応し、お届けしていきたいと考えております",
+    "url": "https://shinkinzoku.co.jp/pages/75/",
+    "pass": 1
+   },
+   {
+    "quote": "このような背景の中で、当社は、まさに地球環境保全の一翼を担う製品を社会に提供してきたことになります",
+    "url": "https://shinkinzoku.co.jp/pages/75/",
+    "pass": 1
+   },
+   {
+    "quote": "われわれは、地球環境問題が人類環境の最重要課題であることを認識し、環境保全技術の向上を図り、全ての事業活動において、地球にやさしいチタンを使った製品作り・サービスを進め、地球環境との調和することを基本理念として確立いたします",
+    "url": "https://shinkinzoku.co.jp/pages/75/",
+    "pass": 1
+   },
+   {
+    "quote": "３．製品のリサイクル及び廃棄ごみの最小化を進め、省資源化を推進する",
+    "url": "https://shinkinzoku.co.jp/pages/75/",
+    "pass": 1
+   },
+   {
+    "quote": "３．チタン製品の利用を促進し、ライフサイクルにおける環境付加の最小化を目指す",
+    "url": "https://shinkinzoku.co.jp/pages/75/",
+    "pass": 1
+   },
+   {
+    "quote": "４．人及び環境にやさしい製品作りを進める",
+    "url": "https://shinkinzoku.co.jp/pages/75/",
+    "pass": 1
+   },
+   {
+    "quote": "アクセス｜チタン製品｜加工品｜切削加工｜溶接｜新金属工業株式会社",
+    "url": "https://shinkinzoku.co.jp/pages/81/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "チタン製品｜加工品｜切削加工｜溶接｜新金属工業株式会社",
+    "url": "https://shinkinzoku.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンのさらなる発展に向けて、チタンの用途を広げてまいりました",
+    "url": "https://shinkinzoku.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "長年培われたチタンの加工技術・経験を生かし、何事にも 実意丁寧に取り組み、お客様が求める製品を素早く対応し、お届けしていきたいと考えております",
+    "url": "https://shinkinzoku.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンは、「軽い」「強い」「錆びない」の3大特性のほか「人体にやさしい」「磁性がない」等の特徴があり、航空機や石油化学設備や公害関連機器から造水・海洋エネルギー関連・建築モニュメント・自動車・車両部品・スポーツ健康器具・医療機器人工骨やピアスまで、幅広く使えない分野はないとも思われるほど広がっています",
+    "url": "https://shinkinzoku.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ｜チタン製品｜加工品｜切削加工｜溶接｜新金属工業株式会社",
+    "url": "https://shinkinzoku.co.jp/pages/78/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンのことなら新金属工業株式会社｜会社案内｜",
+    "url": "https://shinkinzoku.co.jp/pages/75/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は創業以来、チタンの溶接加工、機械加工、組立等を主力事業として歩んで参りました",
+    "url": "https://shinkinzoku.co.jp/pages/75/",
+    "pass": 1
+   },
+   {
+    "quote": "そして、チタンのさらなる発展に向けて、チタンの用途を広げてまいりました",
+    "url": "https://shinkinzoku.co.jp/pages/75/",
+    "pass": 1
+   },
+   {
+    "quote": "長年培われたチタンの加工技術・経験を生かし、何事にも 実意丁寧に取り組み、お客様が求める製品を素早く対応し、お届けしていきたいと考えております",
+    "url": "https://shinkinzoku.co.jp/pages/75/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンは、軽くて耐食性に優れた性質があり、一貫して耐蝕機器の製造に携わっていました",
+    "url": "https://shinkinzoku.co.jp/pages/75/",
+    "pass": 1
+   },
+   {
+    "quote": "われわれは、地球環境問題が人類環境の最重要課題であることを認識し、環境保全技術の向上を図り、全ての事業活動において、地球にやさしいチタンを使った製品作り・サービスを進め、地球環境との調和することを基本理念として確立いたします",
+    "url": "https://shinkinzoku.co.jp/pages/75/",
+    "pass": 1
+   },
+   {
+    "quote": "３．チタン製品の利用を促進し、ライフサイクルにおける環境付加の最小化を目指す",
+    "url": "https://shinkinzoku.co.jp/pages/75/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン等新金属材料の販売・製缶品・機械加工品・設備等の製造販売",
+    "url": "https://shinkinzoku.co.jp/pages/75/",
+    "pass": 1
+   },
+   {
+    "quote": "(株)ニチエン化工において、(株)神戸製鋼所のチタン溶接の技術指導",
+    "url": "https://shinkinzoku.co.jp/pages/75/",
+    "pass": 1
+   },
+   {
+    "quote": "(1ケ月間、5名)を受け、技術を取得し、チタン機器の製作を始める",
+    "url": "https://shinkinzoku.co.jp/pages/75/",
+    "pass": 1
+   },
+   {
+    "quote": "(株)ニチエン化工、化工機部門より、分離独立し、チタン部を設立",
+    "url": "https://shinkinzoku.co.jp/pages/75/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン加工・販売を主体とし、チタンに関するエキスパートを含め、 新金属工業(株)",
+    "url": "https://shinkinzoku.co.jp/pages/75/",
+    "pass": 1
+   },
+   {
+    "quote": "豊中市上津島に発足し、チタン・ハステロイC等 高合金の加工・販売を開始する",
+    "url": "https://shinkinzoku.co.jp/pages/75/",
+    "pass": 1
+   },
+   {
+    "quote": "台湾・香港・韓国等にチタン素材の輸出を始める",
+    "url": "https://shinkinzoku.co.jp/pages/75/",
+    "pass": 1
+   },
+   {
+    "quote": "アクセス｜チタン製品｜加工品｜切削加工｜溶接｜新金属工業株式会社",
+    "url": "https://shinkinzoku.co.jp/pages/81/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンのことなら新金属工業株式会社｜業務案内｜",
+    "url": "https://shinkinzoku.co.jp/pages/72/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンのことなら、チタン加工の新金属へ",
+    "url": "https://shinkinzoku.co.jp/pages/72/",
+    "pass": 1
+   },
+   {
+    "quote": "「いままで使っていた設備や部品を改善したい」「重くて困っている」「治具が錆びて、交換に時間がかかっているので、なんとかしたい」など、材質をチタンに変えたらどうなるのか等のご相談に迅速に対応いたします",
+    "url": "https://shinkinzoku.co.jp/pages/72/",
+    "pass": 1
+   },
+   {
+    "quote": "また、チタンを使った多くの研究開発などにも協力しています",
+    "url": "https://shinkinzoku.co.jp/pages/72/",
+    "pass": 1
+   },
+   {
+    "quote": "長年のチタン加工で培った技術とネットワークで、材料から完成品まで幅広く対応いたします",
+    "url": "https://shinkinzoku.co.jp/pages/72/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン等新金属材料の販売及び溶接・加工品の製造",
+    "url": "https://shinkinzoku.co.jp/pages/72/",
+    "pass": 1
+   },
+   {
+    "quote": "◆ チタン・チタン合金・ハステロイ等ニッケル合金の販売",
+    "url": "https://shinkinzoku.co.jp/pages/72/",
+    "pass": 1
+   },
+   {
+    "quote": "高純度チタン(3N)",
+    "url": "https://shinkinzoku.co.jp/pages/72/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン箔(0.01t~)",
+    "url": "https://shinkinzoku.co.jp/pages/72/",
+    "pass": 1
+   },
+   {
+    "quote": "◆ チタン、ニッケル合金、ステンレス、その他新金属材料の製缶品・機械加工品の製造販売",
+    "url": "https://shinkinzoku.co.jp/pages/72/",
+    "pass": 1
+   },
+   {
+    "quote": "・メッキ槽、チタンバスケット",
+    "url": "https://shinkinzoku.co.jp/pages/72/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "チタンは、「軽い」「強い」「錆びない」の3大特性のほか「人体にやさしい」「磁性がない」等の特徴があり、航空機や石油化学設備や公害関連機器から造水・海洋エネルギー関連・建築モニュメント・自動車・車両部品・スポーツ健康器具・医療機器人工骨やピアスまで、幅広く使えない分野はないとも思われるほど広がっています",
+    "url": "https://shinkinzoku.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「いままで使っていた設備や部品を改善したい」「重くて困っている」「治具が錆びて、交換に時間がかかっているので、なんとかしたい」など、材質をチタンに変えたらどうなるのか等のご相談に迅速に対応いたします",
+    "url": "https://shinkinzoku.co.jp/pages/72/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ｜チタン製品｜加工品｜切削加工｜溶接｜新金属工業株式会社",
+    "url": "https://shinkinzoku.co.jp/pages/78/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://shinkinzoku.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shinkinzoku.co.jp/pages/78/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shinkinzoku.co.jp/pages/75/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shinkinzoku.co.jp/pages/81/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shinkinzoku.co.jp/pages/72/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://san-kk.co.jp/technical/item/test/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nipponkinzoku.co.jp/prototype",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.snc2012.jp/metal",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shinkinzoku.co.jp/pages/75/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinmei.co.jp/corporate/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shinkinzoku.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinnihon-kinzoku.co.jp/form/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinnihon-kinzoku.co.jp/form/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shinkinzoku.co.jp/pages/78/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "新金属工業 本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://san-kk.co.jp/technical/item/test/",
+    "https://www.nipponkinzoku.co.jp/prototype",
+    "https://www.snc2012.jp/metal",
+    "https://mono.ipros.com/product/detail/2000433450/",
+    "https://shinkinzoku.co.jp/",
+    "https://www.shinnihon-kinzoku.co.jp/",
+    "https://san-kk.co.jp/technical/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新金属工業 本社 会社概要 事業内容",
+   "results": [
+    "https://shinkinzoku.co.jp/pages/75/",
+    "https://www.shinmei.co.jp/corporate/company/",
+    "https://shinkinzoku.co.jp/",
+    "http://snkz.co.jp/company/profile/",
+    "http://www.jnm.co.jp/ja/company/index.html",
+    "https://www.shinnihon-kinzoku.co.jp/company/",
+    "https://www.shinnihon-kinzoku.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新金属工業 本社 お問い合わせ メール",
+   "results": [
+    "https://www.shinnihon-kinzoku.co.jp/form/",
+    "https://www.shinnihon-kinzoku.co.jp/form/contact/",
+    "https://shinkinzoku.co.jp/pages/78/",
+    "http://www.jnm.co.jp/ja/inquiry/",
+    "https://www.shinnihon-k.com/contact-us/",
+    "http://snkz.co.jp/contact/",
+    "https://www.snk-k.jp/contact.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 新金属工業 本社",
+   "results": [
+    "https://note.com/sagamikeizai/n/n3e4da9018a9d",
+    "https://note.com/tmilab/n/n415c994274d3",
+    "https://note.com/bright_bee861/n/nda688408cfa9",
+    "https://note.com/mmc_recruit/n/n18917f224951",
+    "https://note.com/mfg_insight_jp/n/n66d0a5477450",
+    "https://note.com/good_abelia4787/n/n78af2d600b1d",
+    "https://note.com/chikama_teppei/n/nd5b65fb5e514"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 新金属工業 本社",
+   "results": [
+    "https://x.com/sanken_kougyou",
+    "https://x.com/sangyo_web/status/2074388778735829009",
+    "https://x.com/kobeshinbun/status/2107415609818640671",
+    "https://x.com/sangyo_web/status/2013443726014849403",
+    "https://x.com/TEKKOSHIMBUN/status/2105781552252621015",
+    "https://x.com/kyokuyou_metal",
+    "https://x.com/asahitools"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 新金属工業 本社",
+   "results": [
+    "https://jp.linkedin.com/company/日本新金属（株）",
+    "https://www.linkedin.com/",
+    "https://jp.linkedin.com/company/sintokogio-ltd-",
+    "https://ro.linkedin.com/in/silvia-maican-0989a117",
+    "https://cn.linkedin.com/company/peshing",
+    "https://www.linkedin.com/jobs/sports-2027-internships-jobs",
+    "https://hu.linkedin.com/in/judit-csenge-vizi"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 新金属工業 本社",
+   "results": [
+    "https://www.facebook.com/新金属工業-774542832557040/",
+    "https://www.facebook.com/shineiholdings/",
+    "https://secure.facebook.com/login/",
+    "https://business.facebook.com/groups/1924633464426090/",
+    "https://www.facebook.com/ShinMaywaIndustries.official2024/",
+    "https://www.facebook.com/ShinMaywa.Official/",
+    "https://www.facebook.com/shinwakinzoku/videos/新和金属オーダーメイド編めっきのお問合せは新和金属へ新和金属本社府中工場735-0029広島県安芸郡府中町茂陰1丁目8-23tel-082-282-5537高屋/1207888577378219/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新金属工業 本社 note 社長",
+   "results": [
+    "https://compalyze.co.jp/company/2120901024091",
+    "https://shinkinzoku.co.jp/pages/75/",
+    "https://www.shinnihon-kinzoku.co.jp/company/",
+    "https://www.shinmei.co.jp/corporate/company/",
+    "https://www.sinsei-metal.jp/cont2/29.html",
+    "http://www.jnm.co.jp/ja/company/index.html",
+    "https://compalyze.co.jp/company/6200001002507"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新金属工業 本社 X 投稿",
+   "results": [
+    "https://shinkinzoku.co.jp/",
+    "https://shinkinzoku.co.jp/pages/75/",
+    "https://www.shinnihon-kinzoku.co.jp/",
+    "http://www.shineikinzoku.co.jp/",
+    "https://www.shinnihon-kinzoku.co.jp/news/",
+    "https://www.nkc-j.co.jp/",
+    "https://www.sanshinkinzoku.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部9頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

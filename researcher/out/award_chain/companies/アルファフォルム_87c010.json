@@ -1,0 +1,869 @@
+{
+ "name": "アルファフォルム",
+ "aliases": [],
+ "context": "神奈川県・資本金276000万円・東京都 ものづくり企業データベース",
+ "researched_at": "2026-12-01T05:08:30.671207+00:00",
+ "official_url": "https://www.kk-alpha.com/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "創業",
+    "value": "創業：1923年4月",
+    "url": "https://www.kk-alpha.com/cp/about/",
+    "pass": 1
+   }
+  ],
+  "資本金": [
+   {
+    "label": "資本金",
+    "value": "2,760百万円",
+    "url": "https://www.kk-alpha.com/cp/about/",
+    "pass": 1
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "72,699百万円（2026年3月期）",
+    "url": "https://www.kk-alpha.com/cp/about/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "単体 403名　連結 4,069名 （2026年3月31日現在）",
+    "url": "https://www.kk-alpha.com/cp/about/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "キー＆ロックを中心とした自動車部品・住宅製品・コインロッカー製品の開発・製造・販売およびサービス・リース・オペレーション",
+    "url": "https://www.kk-alpha.com/cp/about/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容：",
+    "value": "生産",
+    "url": "https://www.kk-alpha.com/cp/about/office.html",
+    "pass": 1
+   },
+   {
+    "label": "事業内容：",
+    "value": "販売",
+    "url": "https://www.kk-alpha.com/cp/about/office.html",
+    "pass": 1
+   },
+   {
+    "label": "事業内容：",
+    "value": "物流",
+    "url": "https://www.kk-alpha.com/cp/about/office.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒236-0004 神奈川県横浜市金沢区福浦1-6-8 TEL　045-787-8400 ◆住宅・産業用ロック　営業窓口 TEL　045-787-8431 ◆住宅・産業用ロック アフターサービスコールセンター TEL　045-787-7422 住宅の電気錠について お問合せはこちら 各種お問合せはこちら 本社への地図 (103KB) Google Map で地図を見る",
+    "url": "https://www.kk-alpha.com/cp/about/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "売上の柱（何で稼ぐか）": [
+   {
+    "quote": "キー＆ロックを中心とした自動車部品・住宅製品・コインロッカー製品の開発・製造・販売およびサービス・リース・オペレーション",
+    "url": "https://www.kk-alpha.com/cp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "事業所紹介｜会社概要｜企業情報｜株式会社アルファ",
+    "url": "https://www.kk-alpha.com/cp/about/office.html",
+    "pass": 1
+   },
+   {
+    "quote": "創業、建築金物およびシリンダー錠の製造販売を開始",
+    "url": "https://www.kk-alpha.com/cp/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "日産自動車株式会社、トヨタ自動車工業株式会社向けの自動車キーセットの製造を開始",
+    "url": "https://www.kk-alpha.com/cp/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "米国フレキシブル社と技術提携し、コインロッカーの製造・販売を開始",
+    "url": "https://www.kk-alpha.com/cp/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "キーレス玄関錠「デジタロック」の製造・販売を開始",
+    "url": "https://www.kk-alpha.com/cp/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "宅配ボックスの製造・販売を開始 グッドデザイン賞（通産省）を受賞",
+    "url": "https://www.kk-alpha.com/cp/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "ピッキング防止性能の高い住宅用取替錠（FBロック）の製造・販売を開始",
+    "url": "https://www.kk-alpha.com/cp/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "指静脈認証式「フリーボックス」の製造・販売を開始",
+    "url": "https://www.kk-alpha.com/cp/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "新型「フリーボックスFBSシリーズ」の製造・販売を開始",
+    "url": "https://www.kk-alpha.com/cp/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "YKK AP株式会社との共同開発で良品廉価な電気錠「スマートコントロールキー」の製造・販売を開始",
+    "url": "https://www.kk-alpha.com/cp/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "交通系ICカード専用ロッカー「AELシリーズ」の製造・販売を開始",
+    "url": "https://www.kk-alpha.com/cp/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "創業90周年記念商品「edロックPLUS」の製造・販売を開始",
+    "url": "https://www.kk-alpha.com/cp/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "戸建て向け宅配ボックス「ed-CUBE」の製造販売を開始",
+    "url": "https://www.kk-alpha.com/cp/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "フランス及びスロバキアの自動車用内外装塗装部品製造会社を子会社化",
+    "url": "https://www.kk-alpha.com/cp/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "IoT対応で進化する新型ターミナルロッカー「AISシリーズ」を発売の製造・販売を開始",
+    "url": "https://www.kk-alpha.com/cp/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社アルファ（以下、当社）のウェブサイト（以下、本サイト）は、当社またはその代理人が運営しています",
+    "url": "https://www.kk-alpha.com/cp/about_site.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、本サイトの運営を中断または中止させていただくことがあります",
+    "url": "https://www.kk-alpha.com/cp/about_site.html",
+    "pass": 1
+   },
+   {
+    "quote": "アルファフォルムRPF製造能力増強24h稼働(138t／日)",
+    "url": "https://www.seibu-recycle.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "①産業廃棄物の受託量増加及び売上増加に取り組みます",
+    "url": "https://www.seibu-recycle.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "②受託した産業廃棄物に対し積極的にリサイクル率を向上させます",
+    "url": "https://www.seibu-recycle.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "⑤RPF・フラフ燃料（石炭の代替燃料）の製造に取り組みます",
+    "url": "https://www.seibu-recycle.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "⑧自らが生産、販売、提供する製品及びサービスに関し、環境負荷低減に努めます",
+    "url": "https://www.seibu-recycle.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "品質管理を徹底し、お客様に満足頂けるリサイクルエネルギーの製造に努めています",
+    "url": "https://www.seibu-recycle.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "・新エネルギー(RPF)の製造・販売（東証一部上場・阪和興業株式会社のグループ企業）",
+    "url": "https://dorapita.com/%E6%8E%B2%E8%BC%89%E4%BC%81%E6%A5%AD/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%95%E3%82%A9%E3%83%AB%E3%83%A0",
+    "pass": 3
+   }
+  ],
+  "客の産業（導入事例・取引先）": [
+   {
+    "quote": "横浜市金沢区に自動車用キーセット専門工場として横浜工場を建設",
+    "url": "https://www.kk-alpha.com/cp/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "山梨工場を山梨県中巨摩郡甲西町（現 南アルプス市）に移転",
+    "url": "https://www.kk-alpha.com/cp/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "九州工場を分社化し、九州アルファ株式会社を設立",
+    "url": "https://www.kk-alpha.com/cp/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "メキシコ・ケレタロ州にALPHA HI-LEX, S.A. DE C.V. （ALPHA QERETARO, S.A. DE C.V.）の新工場を建設",
+    "url": "https://www.kk-alpha.com/cp/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "山梨県南アルプス市に太陽光発電設備を建設、売電を開始",
+    "url": "https://www.kk-alpha.com/cp/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "群馬工場敷地内に太陽光発電設備を建設、売電を開始",
+    "url": "https://www.kk-alpha.com/cp/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "ALPHA (GUANGZHO) AUTOMOTIVE PARTS CO., LTD.で第二成型工場の稼働開始",
+    "url": "https://www.kk-alpha.com/cp/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "ALPHA HOUSING HARDWARE (THAILAND) CO., LTD.にて太陽光発電設備を建設、発電を開始",
+    "url": "https://www.kk-alpha.com/cp/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "ALPHA ADVANCED AUTOMOTIVE PARTS CO., LTD.にて太陽光発電設備を建設、発電を開始",
+    "url": "https://www.kk-alpha.com/cp/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、社員に対する教育啓蒙活動を実施するほか、個人情報を取り扱う部門ごとに管理責任者を置き、個人情報の適切な管理に努めます",
+    "url": "https://www.kk-alpha.com/cp/about_kojin.html",
+    "pass": 1
+   },
+   {
+    "quote": "神戸工場：神戸市東灘区住吉浜町17",
+    "url": "https://www.seibu-recycle.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "南港工場：大阪市住之江区南港南1-1-175",
+    "url": "https://www.seibu-recycle.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "神戸工場RPF燃料化プラントJIS認証取得",
+    "url": "https://www.seibu-recycle.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "西部サービス（株）神戸工場 「ひょうご仕事と生活の調和推進企業」の認定取得",
+    "url": "https://www.seibu-recycle.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "•顧客のニーズに応えて安心・安全・健全なリサイクル事業を推進します",
+    "url": "https://www.seibu-recycle.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "西部サービスグループは、大阪市及び神戸市にリサイクル工場2工場を立地し、産業廃棄物処理事業及び産業廃棄物のリサイクル活動を通じて社会に貢献し、全従業員の幸福と生活文化の向上を目指すと共に、持続可能な資源の利用、気候変動の緩和及び気候変動への適用並びに、生物多様性及び生態系の保護を推進します",
+    "url": "https://www.seibu-recycle.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "③一般車輌・収集運搬車輌及び工場内重機の燃料の有効利用により使用量を削減します",
+    "url": "https://www.seibu-recycle.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "④照明、各種設備機器などに使用する電力の削減及び、効率的な使用に努めます",
+    "url": "https://www.seibu-recycle.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "従業員が基本的な考え方を認識し、環境方針に基づく行動が出来る様に従業員教育を行います",
+    "url": "https://www.seibu-recycle.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "品質管理を徹底し、お客様に満足頂けるリサイクルエネルギーの製造に努めています",
+    "url": "https://www.seibu-recycle.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "・新エネルギー(RPF)の製造・販売（東証一部上場・阪和興業株式会社のグループ企業）",
+    "url": "https://dorapita.com/%E6%8E%B2%E8%BC%89%E4%BC%81%E6%A5%AD/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%95%E3%82%A9%E3%83%AB%E3%83%A0",
+    "pass": 3
+   }
+  ],
+  "資本金・株主": [
+   {
+    "quote": "フランス及びスロバキアの自動車用内外装塗装部品製造会社を子会社化",
+    "url": "https://www.kk-alpha.com/cp/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "フランスにおいて欧州事業開拓活動（戦略立案、営業・マーケティング、技術等に関する業務支援）を手掛けるAlpha France SAS（出資比率100％）を設立",
+    "url": "https://www.kk-alpha.com/cp/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、当社は、お客様からご提供いただいた個人情報の取扱いを当社の子会社または外部委託先に委託する場合があります",
+    "url": "https://www.kk-alpha.com/cp/about_kojin.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、お客様からご提供いただいた個人情報を、個人情報の保護に関する法律（平成十五年法律第五十七号）等の法令において定める正当な理由があるときを除き、利用目的の達成のために個人情報を取り扱う必要がある当社の子会社、業務の委託先および提携先以外の第三者には、お客様の承諾なく、提供いたしません",
+    "url": "https://www.kk-alpha.com/cp/about_kojin.html",
+    "pass": 1
+   },
+   {
+    "quote": "なお、子会社および提携先と共同利用する場合には、共同利用者の範囲、利用項目、利用目的等をあらかじめお客様にご連絡するか、ホームページ等で公表いたします",
+    "url": "https://www.kk-alpha.com/cp/about_kojin.html",
+    "pass": 1
+   },
+   {
+    "quote": "阪和興業株式会社（100％出資）",
+    "url": "https://www.seibu-recycle.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "・新エネルギー(RPF)の製造・販売（東証一部上場・阪和興業株式会社のグループ企業）",
+    "url": "https://dorapita.com/%E6%8E%B2%E8%BC%89%E4%BC%81%E6%A5%AD/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%95%E3%82%A9%E3%83%AB%E3%83%A0",
+    "pass": 3
+   },
+   {
+    "quote": "上場グループで長く働く安定職◎経験活かして安定収入を★",
+    "url": "https://dorapita.com/%E6%8E%B2%E8%BC%89%E4%BC%81%E6%A5%AD/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%95%E3%82%A9%E3%83%AB%E3%83%A0",
+    "pass": 3
+   }
+  ],
+  "表彰・認定の記録": [
+   {
+    "quote": "フリーボックス（多目的保管ボックス）でグッドデザイン賞（通産省）を受賞",
+    "url": "https://www.kk-alpha.com/cp/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "宅配ボックスの製造・販売を開始 グッドデザイン賞（通産省）を受賞",
+    "url": "https://www.kk-alpha.com/cp/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "赤外線式バックドアセンサーが日産グローバルイノベーション賞を受賞",
+    "url": "https://www.kk-alpha.com/cp/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "委託にあたっては、個人情報を適切に取り扱っている委託先を選定し、委託先で適切な管理ができるような事項を取り決め、お客様の個人情報保護に努めます",
+    "url": "https://www.kk-alpha.com/cp/about_kojin.html",
+    "pass": 1
+   },
+   {
+    "quote": "西部サービス（株）神戸市処分、収集･運搬優良認定取得",
+    "url": "https://www.seibu-recycle.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "西部サービス（株）大阪府収集･運搬優良認定取得",
+    "url": "https://www.seibu-recycle.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "（有）アルファフォルム エコアクション21認定取得",
+    "url": "https://www.seibu-recycle.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "西部サービス（株） エコアクション21認定取得",
+    "url": "https://www.seibu-recycle.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "西部サービス（株）大阪市収集･運搬優良認定取得",
+    "url": "https://www.seibu-recycle.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "（有）アルファフォルム大阪市処分優良認定取得",
+    "url": "https://www.seibu-recycle.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "西部サービス（株）神戸工場 「ひょうご仕事と生活の調和推進企業」の認定取得",
+    "url": "https://www.seibu-recycle.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "平成23年4月1日より運用が開始され、都道府県・政令市が審査を行い、通常の許可基準よりも厳しい基準をクリアした 優良な産廃処理業者に与えられる優良産廃処理業者認定に必要な情報を公開しております",
+    "url": "https://www.seibu-recycle.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "有限 会社アルファフォルム の企業情報 - ドラピタ — 有限 会社アルファフォルム の企業情報 - ドラピタ ドラピタ https://dorapita.com > 大阪府 > 有限会社アルファフォルム",
+    "url": "https://dorapita.com/%E6%8E%B2%E8%BC%89%E4%BC%81%E6%A5%AD/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%95%E3%82%A9%E3%83%AB%E3%83%A0",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 アルファフォルム （大阪府）の 会社概要 ・役員 — 有限会社 アルファフォルム （大阪府）の 会社概要 ・役員 Compalyze https://compalyze.co.jp > ... > 廃棄物処理・リサイクル",
+    "url": "https://compalyze.co.jp/company/4120002046711",
+    "pass": 3
+   },
+   {
+    "quote": "有限 会社アルファフォルム の求人・中途採用情報 - doda — 有限 会社アルファフォルム の求人・中途採用情報 - doda doda https://doda.jp > CompanyJobs > j_id__10033659815",
+    "url": "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10033659815/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 アルファフォルム の求人・中途採用情報 - doda — 有限会社 アルファフォルム の求人・中途採用情報 - doda doda https://doda.jp > CompanyJobs > j_id__10033659815",
+    "url": "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10033659815/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 アルファフォルム の企業情報 - ドラピタ — 有限会社 アルファフォルム の企業情報 - ドラピタ ドラピタ https://dorapita.com > 大阪府 > 有限会社アルファフォルム",
+    "url": "https://dorapita.com/%E6%8E%B2%E8%BC%89%E4%BC%81%E6%A5%AD/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%95%E3%82%A9%E3%83%AB%E3%83%A0",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 アルファフォルム （大阪府）の会社概要・役員 — 有限会社 アルファフォルム （大阪府）の会社概要・役員 Compalyze https://compalyze.co.jp > ... > 廃棄物処理・リサイクル",
+    "url": "https://compalyze.co.jp/company/4120002046711",
+    "pass": 3
+   },
+   {
+    "quote": "製造職 【(有) アルファフォルム 南港工場】 - エンゲージ — 製造職 【(有) アルファフォルム 南港工場】 - エンゲージ エンゲージ https://en-gage.net > user > search > desc",
+    "url": "https://en-gage.net/user/search/desc/394918/",
+    "pass": 3
+   },
+   {
+    "quote": "西部サービス アルファフォルム - Facebook — 西部サービス アルファフォルム - Facebook Facebook https://www.facebook.com > 西部サービス-アルファフォ...",
+    "url": "https://www.facebook.com/p/%E8%A5%BF%E9%83%A8%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9-%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%95%E3%82%A9%E3%83%AB%E3%83%A0-100066822819594/",
+    "pass": 3
+   },
+   {
+    "quote": "先日、弊社系列工場の アルファフォルム 従業員の懇親会が開催 ... — 先日、弊社系列工場の アルファフォルム 従業員の懇親会が開催 ... Instagram https://www.instagram.com > ...",
+    "url": "https://www.instagram.com/p/C8_B4b6SbpW/",
+    "pass": 3
+   },
+   {
+    "quote": "西部サービス アルファフォルム - YouTube — 西部サービス アルファフォルム - YouTube YouTube https://www.youtube.com > channel",
+    "url": "https://www.youtube.com/channel/UCgu9FsZVuIKRMDAtPCf_AXQ",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "西部サービス アルファフォルム - Facebook 西部サービス アルファフォルム - Facebook Facebook https://www.facebook.com > 西部サービス-アルファフォ...",
+    "url": "https://www.facebook.com/p/%E8%A5%BF%E9%83%A8%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9-%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%95%E3%82%A9%E3%83%AB%E3%83%A0-100066822819594/",
+    "pass": 3
+   },
+   {
+    "quote": "西部サービス アルファフォルム - Facebook 西部サービス アルファフォルム - Facebook Facebook https://www.facebook.com > posts",
+    "url": "https://www.facebook.com/100066822819594/posts/1441792208058193/",
+    "pass": 3
+   },
+   {
+    "quote": "アルファフォルム 南港工場では製造職を募集しております ... アルファフォルム 南港工場では製造職を募集しております ... Facebook https://www.facebook.com > ... > Videos",
+    "url": "https://www.facebook.com/100066822819594/videos/%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%95%E3%82%A9%E3%83%AB%E3%83%A0%E5%8D%97%E6%B8%AF%E5%B7%A5%E5%A0%B4%E3%81%A7%E3%81%AF%E8%A3%BD%E9%80%A0%E8%81%B7%E3%82%92%E5%8B%9F%E9%9B%86%E3%81%97%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99%E3%83%97%E3%83%A9%E3%82%A4%E3%83%99%E3%83%BC%E3%83%88%E3%81%A8%E4%BB%95%E4%BA%8B%E3%82%92%E4%B8%A1%E7%AB%8B%E3%81%A7%E3%81%8D%E3%82%8B%E3%82%88%E3%81%86%E5%83%8D%E3%81%8D%E6%96%B9%E6%94%B9%E9%9D%A9%E5%AE%9F%E6%96%BD%E4%B8%AD%E3%81%A7%E3%81%99%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%E3%81%8B%E3%82%89dodahttpsdodajpdoda/772973731956987/",
+    "pass": 3
+   },
+   {
+    "quote": "西部サービス アルファフォルム - Facebook 西部サービス アルファフォルム - Facebook Facebook https://www.facebook.com > posts",
+    "url": "https://www.facebook.com/100066822819594/posts/1424058886498192/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kk-alpha.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-alpha.com/cp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-alpha.com/cp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-alpha.com/cp/about/office.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-alpha.com/cp/history.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-alpha.com/lock/servicelife/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-alpha.com/cp/about_kojin.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-alpha.com/cp/about_site.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.kk-alpha.com/pdf/Corporate_Message_20160114.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.kk-alpha.com/cp/companyprofile.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.seibu-recycle.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www2.sanpainet.or.jp/preview.php?Param1=8&Param2=162645&Param0=&Param4=&rFlg=1",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://dorapita.com/%E6%8E%B2%E8%BC%89%E4%BC%81%E6%A5%AD/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%95%E3%82%A9%E3%83%AB%E3%83%A0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seibu-recycle.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10033659815/",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://dorapita.com/%E6%8E%B2%E8%BC%89%E4%BC%81%E6%A5%AD/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%95%E3%82%A9%E3%83%AB%E3%83%A0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/4120002046711",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://thebridge.jp/2024/10/alpha-fusion-series-b-round-funding",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seibu-recycle.co.jp/assets/pdf/sustainability/csr_2024.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.seibu-recycle.co.jp/assets/pdf/sustainability/csr_2024.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.facebook.com/p/%E8%A5%BF%E9%83%A8%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9-%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%95%E3%82%A9%E3%83%AB%E3%83%A0-100066822819594/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://s.sanix.jp/case",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seibu-recycle.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/4120002046711",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/p/%E8%A5%BF%E9%83%A8%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9-%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%95%E3%82%A9%E3%83%AB%E3%83%A0-100066822819594/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/%E8%A5%BF%E9%83%A8%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9-%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%95%E3%82%A9%E3%83%AB%E3%83%A0-100066822819594/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100066822819594/posts/1441792208058193/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100066822819594/videos/%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%95%E3%82%A9%E3%83%AB%E3%83%A0%E5%8D%97%E6%B8%AF%E5%B7%A5%E5%A0%B4%E3%81%A7%E3%81%AF%E8%A3%BD%E9%80%A0%E8%81%B7%E3%82%92%E5%8B%9F%E9%9B%86%E3%81%97%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99%E3%83%97%E3%83%A9%E3%82%A4%E3%83%99%E3%83%BC%E3%83%88%E3%81%A8%E4%BB%95%E4%BA%8B%E3%82%92%E4%B8%A1%E7%AB%8B%E3%81%A7%E3%81%8D%E3%82%8B%E3%82%88%E3%81%86%E5%83%8D%E3%81%8D%E6%96%B9%E6%94%B9%E9%9D%A9%E5%AE%9F%E6%96%BD%E4%B8%AD%E3%81%A7%E3%81%99%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%E3%81%8B%E3%82%89dodahttpsdodajpdoda/772973731956987/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100066822819594/posts/1424058886498192/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アルファフォルム 会社概要 資本金 設立",
+   "results": [
+    "https://www.seibu-recycle.co.jp/company/",
+    "https://www2.sanpainet.or.jp/preview.php?Param1=8&Param2=162645&Param0=&Param4=&rFlg=1",
+    "https://dorapita.com/%E6%8E%B2%E8%BC%89%E4%BC%81%E6%A5%AD/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%95%E3%82%A9%E3%83%AB%E3%83%A0",
+    "https://compalyze.co.jp/company/4120002046711",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10033659815/",
+    "https://o-sanpai.or.jp/syorigyousya/412/",
+    "https://en-gage.net/user/search/desc/394918/",
+    "https://baseconnect.in/companies/ecb229f6-9048-45e9-b69a-a45043eb12ef",
+    "https://www.careermap.jp/corporations/116023",
+    "https://houjin.jp/c/4120002046711"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "アルファフォルム 事業内容 売上",
+   "results": [
+    "https://www.seibu-recycle.co.jp/company/",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10033659815/",
+    "https://dorapita.com/%E6%8E%B2%E8%BC%89%E4%BC%81%E6%A5%AD/%E5%A4%A7%E9%98%AA%E5%BA%9C/%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%95%E3%82%A9%E3%83%AB%E3%83%A0",
+    "https://compalyze.co.jp/company/4120002046711",
+    "https://en-gage.net/user/search/desc/394918/",
+    "https://o-sanpai.or.jp/syorigyousya/412/",
+    "https://www2.sanpainet.or.jp/preview.php?Param1=8&Param2=162645&Param0=&Param4=&rFlg=1",
+    "https://en-hyouban.com/company/10200168044/kuchikomi/",
+    "https://recyclehub.jp/company/81009830",
+    "https://www.alpha-grp.co.jp/business/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "アルファフォルム 資金調達 株主",
+   "results": [
+    "https://compalyze.co.jp/company/4120002046711",
+    "https://thebridge.jp/2024/10/alpha-fusion-series-b-round-funding",
+    "https://www.seibu-recycle.co.jp/assets/pdf/sustainability/csr_2024.pdf",
+    "https://sousou-official.com/news/pre-seriesA_01.html",
+    "https://prtimes.jp/main/html/rd/p/000000011.000091191.html",
+    "https://note.com/kagawatomo/n/nc0f93af97023",
+    "https://www.keiyobank.co.jp/ir/library/disclosure/report_bk/",
+    "https://www.sentaku.co.jp/articles/view/19719",
+    "https://novaccel.jp/news/PR110526",
+    "https://deeppoint.remixpoint.co.jp/startups/alpha-fusion"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "アルファフォルム 導入事例",
+   "results": [
+    "https://www.seibu-recycle.co.jp/assets/pdf/sustainability/csr_2024.pdf",
+    "https://www.facebook.com/p/%E8%A5%BF%E9%83%A8%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9-%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%95%E3%82%A9%E3%83%AB%E3%83%A0-100066822819594/",
+    "https://s.sanix.jp/case",
+    "https://www.instagram.com/p/C8_B4b6SbpW/",
+    "https://www.youtube.com/channel/UCgu9FsZVuIKRMDAtPCf_AXQ",
+    "https://www2.sanpainet.or.jp/preview.php?Param1=8&Param2=162645&Param0=&Param4=&rFlg=1",
+    "https://canopus-inc.com/cases/",
+    "https://mono.ipros.com/product/detail/2000302666/",
+    "https://www.youtube.com/watch?v=hVGj9vOmEIM",
+    "https://alfacom.jp/casestudies/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "アルファフォルム 主要取引先",
+   "results": [
+    "https://www.seibu-recycle.co.jp/company/",
+    "https://compalyze.co.jp/company/4120002046711",
+    "https://www.facebook.com/p/%E8%A5%BF%E9%83%A8%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9-%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%95%E3%82%A9%E3%83%AB%E3%83%A0-100066822819594/",
+    "https://www.instagram.com/p/C8_B4b6SbpW/",
+    "https://www2.sanpainet.or.jp/preview.php?Param1=8&Param2=162645&Param0=&Param4=&rFlg=1",
+    "https://www.careermap.jp/corporations/116023",
+    "https://www.seibu-recycle.co.jp/assets/pdf/sustainability/csr_2024.pdf",
+    "https://baseconnect.in/companies/ecb229f6-9048-45e9-b69a-a45043eb12ef",
+    "https://www.instagram.com/reel/DVaBAGwgRmC/",
+    "https://www.morphoinc.com/company/customer"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com アルファフォルム",
+   "results": [
+    "https://note.com/shiro_yamada/n/nfee69891cd4b?hl=en",
+    "https://note.com/nomos/n/n8915cb0f1d7f",
+    "https://note.com/atsushi6589/n/n7920afae1035?hl=en",
+    "https://note.com/sarasadesign_str/n/n2dee49a8cd97",
+    "https://note.com/alpha_plus/n/n555038161d90",
+    "https://note.com/koshigaya_alphas/n/nc572ba2f1423",
+    "https://note.com/japantimes_alpha/n/naa83b3b21e3a",
+    "https://note.com/sky_ocean/n/n7366194973e1?hl=en",
+    "https://note.com/saimofusaimo285/n/n31a5634a31fd",
+    "https://note.com/relaxform/n/n89ccad83dff1"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com アルファフォルム",
+   "results": [
+    "https://x.com/AlfaRomeo_JP/status/2050122137420345728",
+    "https://x.com/AlfaRomeo_JP/status/2059908855589707882",
+    "https://x.com/alphamindset05/status/2097709506658492622",
+    "https://x.com/hobbysearch_pub/status/2064146771580989813/photo/4",
+    "https://x.com/eva_store/status/2079028776076489042",
+    "https://x.com/hiplay_jp/status/2053775118455771410",
+    "https://x.com/AlfaRomeo_JP/status/932488634787184640",
+    "https://x.com/firesidealpha/status/2126508559974445440",
+    "https://x.com/citrini/status/2114754374069113220",
+    "https://x.com/MobileLegendsOL/status/1900139780660486521"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com アルファフォルム",
+   "results": [
+    "https://www.linkedin.com/company/alpha-form-technologies",
+    "https://www.linkedin.com/posts/cohere-ai_sovereignai-aipartnership-cohere-activity-7453386550308012032-xFmA",
+    "https://www.linkedin.com/pulse/pure-alpha-steven-lockshin",
+    "https://www.linkedin.com/posts/alphapartnerss_alpha-partners-and-aretha-legal-announce-activity-7461005502018113536-uAa3",
+    "https://www.linkedin.com/posts/alpha-technologies-services_rheological-seminar-registration-form-activity-7102361786066112513-gKYm",
+    "https://www.linkedin.com/posts/cohere-ai_cohere-and-aleph-alpha-have-signed-a-definitive-activity-7505992086152728576-WcPh",
+    "https://www.linkedin.com/posts/wyattfrasier_has-grant-reached-the-final-form-of-alpha-activity-7423841702349684736-ZoFh",
+    "https://www.linkedin.com/in/alpha-boubacar-diallo-2140403b",
+    "https://tz.linkedin.com/in/alpha-chipondwa-3a4234380"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com アルファフォルム",
+   "results": [
+    "https://www.facebook.com/p/%E8%A5%BF%E9%83%A8%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9-%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%95%E3%82%A9%E3%83%AB%E3%83%A0-100066822819594/",
+    "https://www.facebook.com/100066822819594/posts/1441792208058193/",
+    "https://www.facebook.com/100066822819594/videos/%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%95%E3%82%A9%E3%83%AB%E3%83%A0%E5%8D%97%E6%B8%AF%E5%B7%A5%E5%A0%B4%E3%81%A7%E3%81%AF%E8%A3%BD%E9%80%A0%E8%81%B7%E3%82%92%E5%8B%9F%E9%9B%86%E3%81%97%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99%E3%83%97%E3%83%A9%E3%82%A4%E3%83%99%E3%83%BC%E3%83%88%E3%81%A8%E4%BB%95%E4%BA%8B%E3%82%92%E4%B8%A1%E7%AB%8B%E3%81%A7%E3%81%8D%E3%82%8B%E3%82%88%E3%81%86%E5%83%8D%E3%81%8D%E6%96%B9%E6%94%B9%E9%9D%A9%E5%AE%9F%E6%96%BD%E4%B8%AD%E3%81%A7%E3%81%99%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%E3%81%8B%E3%82%89dodahttpsdodajpdoda/772973731956987/",
+    "https://www.facebook.com/100066822819594/posts/1424058886498192/",
+    "https://www.facebook.com/DioceseOfOwensboro/posts/alpha-serves-as-welcoming-on-ramp-to-faith-provided-in-the-form-of-a-11-week-pro/1502262375277807/",
+    "https://www.facebook.com/RepMorganGriffith/posts/as-someone-who-lives-with-a-mild-form-of-alpha-gal-i-understand-the-severity-of/1563348011829274/",
+    "https://www.facebook.com/alphachiomegahq/posts/in-1885-seven-real-strong-women-came-together-to-form-alpha-chi-omega-little-did/10160168946535682/",
+    "https://www.facebook.com/vulcan.alpha.germany/videos/form-meets-function-the-finer-details-of-our-full-g87-aero-kit-freshly-fitted-to/1451464320124330/",
+    "https://www.facebook.com/Formlabs/posts/introducing-form-studio-1-a-professional-resin-3d-printer-starting-at-699-discov/1559916912846840/",
+    "https://www.facebook.com/p/西部サービス-アルファフォルム-100066822819594/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "アルファフォルム note 社長",
+   "results": [
+    "https://note.com/firebrand",
+    "https://www.alpha-food.co.jp/news/detail.php?pkId=71",
+    "https://note.com/firebrand/n/n22b1323046e4",
+    "https://corp.alpha-note.co.jp/corporate/policy/",
+    "https://note.com/firebrand/n/n6344c4812ecf",
+    "https://prtimes.jp/main/html/rd/p/000000056.000041697.html",
+    "https://note.com/firebrand/n/n8bafa1b17a22",
+    "https://www.seibu-recycle.co.jp/assets/pdf/sustainability/csr_2024.pdf",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/firebrand/all"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "アルファフォルム X 投稿",
+   "results": [
+    "https://x.com/AlfaRomeo_JP/status/2126224506557489429",
+    "https://www.hpa.co.jp/blog/9223/",
+    "https://rail.hobidas.com/feature/311877/",
+    "https://www.youtube.com/watch?v=3nfvww5pTFg",
+    "https://www.watch.impress.co.jp/docs/topic/2160637.html",
+    "https://alpha.japantimes.co.jp/readers-view/",
+    "https://www.powercms.jp/products/document/standard/contactform/edit-feedback.html",
+    "https://www.sony.jp/ichigan/community/?srsltid=AY6E9609tTT5qf6fbPn0nmkXXwLyiqWPzLDhbLikhAXqwsvfPY-8pYux",
+    "https://www.seibu-recycle.co.jp/",
+    "https://x.com/DiplingB96594/status/2126313087368393008"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式8頁／PDF・画像2件／外部19頁・検索11回）",
+  "代表者": "記載なし（3回確認済み：公式8頁／PDF・画像2件／外部19頁・検索11回）",
+  "主要取引先": "記載なし（3回確認済み：公式8頁／PDF・画像2件／外部19頁・検索11回）",
+  "客は誰か": "記載なし（3回確認済み：公式8頁／PDF・画像2件／外部19頁・検索11回）"
+ }
+}

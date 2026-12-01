@@ -1,0 +1,830 @@
+{
+ "name": "機械設計事務所エナジーセッケイ",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T04:29:43.441764+00:00",
+ "official_url": "https://energysekkei.web.fc2.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "自動車・電気・電子・ガラス・ゴム・切削工具・食品の製品及び部品",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車・電気・電子・板ガラス・ゴム・食品の製品及び部品の",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "硝子(ガラス.ミラー)製品生産機械設備の機械設計",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車・電気・電子・ガラス・ゴム・切削工具・食品の製品及び部品",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車・電気・電子・板ガラス・ゴム・食品の製品及び部品の",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "硝子(ガラス.ミラー)製品生産機械設備の機械設計",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(10)",
+    "url": "https://mono.ipros.com/company/detail/2043652/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車・電気・電子・板ガラス・ゴム・切削工具・食品の製品及び部品",
+    "url": "https://mono.ipros.com/company/detail/2043652/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (10)",
+    "url": "https://mono.ipros.com/company/detail/2043652/",
+    "pass": 3
+   },
+   {
+    "quote": "機械設計事務所エナジーセッケイ（三重県松阪市）｜製品設計・デザイン・その他設計｜製造業応援サイトCCNET",
+    "url": "http://www.ccnet21.ne.jp/company/2579",
+    "pass": 3
+   },
+   {
+    "quote": "自動車・電気・電子・板ガラス・ゴム・切削工具・食品の製品及び部品",
+    "url": "http://www.ccnet21.ne.jp/company/2579",
+    "pass": 3
+   },
+   {
+    "quote": "自動車・電気・電子・板ガラス・ゴムの製品及び部品の組立機械・測定機械・検査機械・加工機械・搬送装置システムを専用機で機械設計をしています",
+    "url": "http://www.ccnet21.ne.jp/company/2579",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "ワーク材質は、超硬.セラミック・石英硝子・ダイヤモンド等の高硬度の難削材が多いです",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "両頭.平面.工具.セラミック.ダイヤモンド.硝子.合金.電解.センタレス.ブラシ.小型.溝切り.切断.厚み",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ワーク材質は、超硬.セラミック・石英硝子・ダイヤモンド等の高硬度の難削材が多いです",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "両頭.平面.工具.セラミック.ダイヤモンド.硝子.合金.電解.センタレス.ブラシ.小型.溝切り.切断.厚み",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "CNC・両頭・平面・工具・セラミック・ダイヤモンド・硝子・合金・電解・センタレス・ブラシ・小型・溝切り・切断・厚み等",
+    "url": "https://mono.ipros.com/company/detail/2043652/",
+    "pass": 3
+   },
+   {
+    "quote": "両頭・平面・工具・セラミック・ダイヤモンド・硝子・合金・電解・センタレス・ブラシ・小型・溝切り・切断・厚み",
+    "url": "http://www.ccnet21.ne.jp/company/2579",
+    "pass": 3
+   },
+   {
+    "quote": "ワーク材質は､超硬・セラミック・石英ガラス・ダイヤモンド等の高硬度の難削材が多いです",
+    "url": "http://www.ccnet21.ne.jp/company/2579",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "全てオーダーメイド仕様カスタマイズ専用機械装置設計・生産設備設計(メカ設計・機構設計)",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "オーダーメイド仕様カスタマイズ専用機研削盤の機械設計",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のオーダーメイド仕様に合わせ製作するカスタマイズされた専用機研削盤の機械設計です",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "全てオーダーメイド仕様カスタマイズ専用機械装置設計・生産設備設計(メカ設計・機構設計)",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "オーダーメイド仕様カスタマイズ専用機研削盤の機械設計",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のオーダーメイド仕様に合わせ製作するカスタマイズされた専用機研削盤の機械設計です",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "全てオーダーメイド仕様カスタマイズ専用機械装置設計・生産設備設計",
+    "url": "https://mono.ipros.com/company/detail/2043652/",
+    "pass": 3
+   },
+   {
+    "quote": "オーダーメイド仕様カスタマイズ専用機研削盤の機械設計",
+    "url": "https://mono.ipros.com/company/detail/2043652/",
+    "pass": 3
+   },
+   {
+    "quote": "全てオーダーメイド仕様カスタマイズ専用機械装置設計・生産設備設計(メカ設計・機構設計)",
+    "url": "http://www.ccnet21.ne.jp/company/2579",
+    "pass": 3
+   },
+   {
+    "quote": "オーダーメイド仕様カスタマイズ専用機研削盤の機械設計",
+    "url": "http://www.ccnet21.ne.jp/company/2579",
+    "pass": 3
+   },
+   {
+    "quote": "【オーダーメイド仕様カスタマイズ専用機研削盤の機械設計】",
+    "url": "http://www.ccnet21.ne.jp/company/2579",
+    "pass": 3
+   },
+   {
+    "quote": "お客様のオーダーメイド仕様に合わせ製作するカスタマイズされた専用機研削盤の機械設計です",
+    "url": "http://www.ccnet21.ne.jp/company/2579",
+    "pass": 3
+   },
+   {
+    "quote": "研削盤の専用機設計外注｜オーダーメイド装置・カスタム機械設計対応",
+    "url": "http://www.ccnet21.ne.jp/company/2579",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "機械設計事務所エナジーセッケイ｜専用機･生産設備･ロボット･コンベヤをSOLIDWORKSで3D設計 | 専用機機械設計",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "機械設計事務所エナジーセッケイ｜専用機･生産設備･ロボット･コンベヤをSOLIDWORKSで3D設計",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FA,自動機,省力化機械,研削盤,加工機,工作機械,ロボットシステム,コンベヤ搬送装置,治具の専用機械装置設計･生産設備設計",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット・コンベヤ・搬送装置システムの機械設計",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "お取引会社様がCNC8軸研削盤とカメラ付きロボット装置で2003年度中小企業顕彰を受賞されました",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車・電気・電子・ガラス・ゴム・切削工具・食品の製品及び部品",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "専用機設計製作会社(機械装置メーカー・ロボットシステムメーカー・搬送装置メーカー・研削盤メーカーなど)",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "自動供給取出・測定・カメラ・モニタ・投影機・ロボット・パレットチェンジャー等の自動化も含めて機械設計しています",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車・電気・電子・板ガラス・ゴム・食品の製品及び部品の",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "組立機械・測定機械・検査機械・加工機械・ロボットシステム・搬送装置システムを専用機で機械設計をしています",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "単軸ロボット・直交ロボット・多関節ロボット・画像処理カメラを使用した機械設計が多いです",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品等の加工機・成形機等にロボット・搬送装置システム等を取り付ける機械設計",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品等の加工機.成形機等に供給取出ロボット搬送装置・測定機・検査機等取付ける機械設計をしています",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットに画像処理カメラを取り付けた機械設計もあります",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "市販のロボットはヤマハ・ＩＡＩ・ファナック・デンソー・三菱電機・安川電機の実績があります",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "自動化・サーボモータに変更・ＮＣ制御化・ロボット取り付け等ご要望をお聞かせ下さい",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品等の溶接治具・加工治具設計をしています",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "参考図面・詳細仕様のある治具のみ受注します",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "弊所の取引先専用機メーカー様で治具設計製作も手配可能です",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "工場で使われる生産設備・専用機・研削盤・加工機・治具などの機械設計を行っています",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ステップドリル研削加工治具(タケノコドリル)",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "面取りカッター加工治具(マシニングセンター用)",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "専用治具・マグネットチャック・バイス・三次元バイス",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット.ねじ締め.測定.検査.搬送.治具.パレット.機械カバー",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "コンセント.スイッチ等の家電部品以外に自動車の電気部品.ロボット減速機.モータなど色々な業種で組立機・検査機・搬送装置の機械設計をしています",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 1
+   },
+   {
+    "quote": "機械設計事務所エナジーセッケイ｜専用機･生産設備･ロボット･コンベヤをSOLIDWORKSで3D設計 | 専用機機械設計",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "機械設計事務所エナジーセッケイ｜専用機･生産設備･ロボット･コンベヤをSOLIDWORKSで3D設計",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "FA,自動機,省力化機械,研削盤,加工機,工作機械,ロボットシステム,コンベヤ搬送装置,治具の専用機械装置設計･生産設備設計",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット・コンベヤ・搬送装置システムの機械設計",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "お取引会社様がCNC8軸研削盤とカメラ付きロボット装置で2003年度中小企業顕彰を受賞されました",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車・電気・電子・ガラス・ゴム・切削工具・食品の製品及び部品",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "専用機設計製作会社(機械装置メーカー・ロボットシステムメーカー・搬送装置メーカー・研削盤メーカーなど)",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動供給取出・測定・カメラ・モニタ・投影機・ロボット・パレットチェンジャー等の自動化も含めて機械設計しています",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車・電気・電子・板ガラス・ゴム・食品の製品及び部品の",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "組立機械・測定機械・検査機械・加工機械・ロボットシステム・搬送装置システムを専用機で機械設計をしています",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "単軸ロボット・直交ロボット・多関節ロボット・画像処理カメラを使用した機械設計が多いです",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品等の加工機・成形機等にロボット・搬送装置システム等を取り付ける機械設計",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品等の加工機.成形機等に供給取出ロボット搬送装置・測定機・検査機等取付ける機械設計をしています",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットに画像処理カメラを取り付けた機械設計もあります",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "市販のロボットはヤマハ・ＩＡＩ・ファナック・デンソー・三菱電機・安川電機の実績があります",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動化・サーボモータに変更・ＮＣ制御化・ロボット取り付け等ご要望をお聞かせ下さい",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品等の溶接治具・加工治具設計をしています",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "参考図面・詳細仕様のある治具のみ受注します",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊所の取引先専用機メーカー様で治具設計製作も手配可能です",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "工場で使われる生産設備・専用機・研削盤・加工機・治具などの機械設計を行っています",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ステップドリル研削加工治具(タケノコドリル)",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "面取りカッター加工治具(マシニングセンター用)",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "専用治具・マグネットチャック・バイス・三次元バイス",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット.ねじ締め.測定.検査.搬送.治具.パレット.機械カバー",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "コンセント.スイッチ等の家電部品以外に自動車の電気部品.ロボット減速機.モータなど色々な業種で組立機・検査機・搬送装置の機械設計をしています",
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車・電気・電子・板ガラス・ゴム・切削工具・食品の製品及び部品",
+    "url": "https://mono.ipros.com/company/detail/2043652/",
+    "pass": 3
+   },
+   {
+    "quote": "インサート成形機・フープリール・プレス機・ロボット・ゲートカット・粉砕機・検査・測定・パレット収納等",
+    "url": "https://mono.ipros.com/company/detail/2043652/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボット・ねじ締め・測定・検査・搬送・治具・パレット・機械カバー等",
+    "url": "https://mono.ipros.com/company/detail/2043652/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボット・搬入排出コンベヤ・チェーンコンベヤ・ローラコンベヤ・ベルトコンベヤ・ゴンゴラ・トラバーサ・安全柵等",
+    "url": "https://mono.ipros.com/company/detail/2043652/",
+    "pass": 3
+   },
+   {
+    "quote": "加工機・成形機等にロボット・搬送装置システムを取り付ける機械設計",
+    "url": "https://mono.ipros.com/company/detail/2043652/",
+    "pass": 3
+   },
+   {
+    "quote": "専用機設計製作会社（機械装置メーカー・ロボットシステムメーカー・搬送装置メーカー・研削盤メーカーなど）",
+    "url": "https://mono.ipros.com/company/detail/2043652/",
+    "pass": 3
+   },
+   {
+    "quote": "機械設計の外注ならSOLIDWORKS対応のエナジーセッケイ 専用機・生産設備・ロボット・コンベヤ設計 構想設計から詳細設計・図面作成まで一貫して対応可能",
+    "url": "http://www.ccnet21.ne.jp/company/2579",
+    "pass": 3
+   },
+   {
+    "quote": "ロボット・コンベヤ・搬送装置システムの機械設計",
+    "url": "http://www.ccnet21.ne.jp/company/2579",
+    "pass": 3
+   },
+   {
+    "quote": "自動車・電気・電子・板ガラス・ゴム・切削工具・食品の製品及び部品",
+    "url": "http://www.ccnet21.ne.jp/company/2579",
+    "pass": 3
+   },
+   {
+    "quote": "専用機設計製作会社(機械装置メーカー・ロボットシステムメーカー・搬送装置メーカー・研削盤メーカーなど)",
+    "url": "http://www.ccnet21.ne.jp/company/2579",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせで「お仕事の状況」をよく聞かれます",
+    "url": "http://www.ccnet21.ne.jp/company/2579",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "機械設計事務所エナジーセッケイ | 企業情報 - イプロス — 機械設計事務所エナジーセッケイ | 企業情報 - イプロス 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 産業用機械",
+    "url": "https://mono.ipros.com/company/detail/2043652/",
+    "pass": 3
+   },
+   {
+    "quote": "機械設計事務所エナジーセッケイ ｜専用機・生産設備 ... — 機械設計事務所エナジーセッケイ ｜専用機・生産設備 ... 機械設計事務所エナジーセッケイ https://energysekkei.web.fc2.com",
+    "url": "https://energysekkei.web.fc2.com/",
+    "pass": 3
+   },
+   {
+    "quote": "機械設計事務所エナジーセッケイ （三重県松阪市） — 機械設計事務所エナジーセッケイ （三重県松阪市） 製造業応援サイトCCNET http://www.ccnet21.ne.jp > company",
+    "url": "http://www.ccnet21.ne.jp/company/2579",
+    "pass": 3
+   },
+   {
+    "quote": "機械設計事務所エナジーセッケイ ｜専用機・生産設備 ... - X — 機械設計事務所エナジーセッケイ ｜専用機・生産設備 ... - X X https://x.com > energysekkei",
+    "url": "https://x.com/energysekkei",
+    "pass": 3
+   },
+   {
+    "quote": "機械設計事務所エナジーセッケイ ｜専用機･生産設備･ロボット ... — 機械設計事務所エナジーセッケイ ｜専用機･生産設備･ロボット ... note https://note.com > energysekkei",
+    "url": "https://note.com/energysekkei",
+    "pass": 3
+   },
+   {
+    "quote": "機械設計事務所エナジーセッケイ | 企業 情報 - イプロス — 機械設計事務所エナジーセッケイ | 企業 情報 - イプロス 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 産業用機械",
+    "url": "https://mono.ipros.com/company/detail/2043652/",
+    "pass": 3
+   },
+   {
+    "quote": "機械設計事務所エナジーセッケイ 個人 事業 主 - 会社概要 — 機械設計事務所エナジーセッケイ 個人 事業 主 - 会社概要 atengineer.com https://www.atengineer.com > miyabi-kikai > company",
+    "url": "https://www.atengineer.com/pr/miyabi-kikai/company",
+    "pass": 3
+   },
+   {
+    "quote": "機械設計事務所エナジーセッケイ 三重県 松阪市 — 機械設計事務所エナジーセッケイ 三重県 松阪市 エミダス https://ja.nc-net.or.jp > company",
+    "url": "https://ja.nc-net.or.jp/company/75954/",
+    "pass": 3
+   },
+   {
+    "quote": "専用機･生産設備･ロボット･コンベヤをSOLIDWORKSで3D 設計 — 専用機･生産設備･ロボット･コンベヤをSOLIDWORKSで3D 設計 機械設計事務所エナジーセッケイ https://energysekkei.web.fc2.com > toiawase",
+    "url": "https://energysekkei.web.fc2.com/toiawase.html",
+    "pass": 3
+   },
+   {
+    "quote": "機械設計事務所エナジーセッケイ | LINE Official Account — 機械設計事務所エナジーセッケイ | LINE Official Account LINE https://page.line.me > ...",
+    "url": "https://page.line.me/323tckti",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "機械設計事務所エナジーセッケイ ｜専用機･生産設備･ロボット ... 機械設計事務所エナジーセッケイ ｜専用機･生産設備･ロボット ... note https://note.com > energysekkei",
+    "url": "https://note.com/energysekkei",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "機械設計事務所エナジーセッケイ｜専用機･生産設備･ロボット･コンベヤをSOLIDWORKSで3D設計｜note",
+    "url": "https://note.com/energysekkei",
+    "pass": 3
+   },
+   {
+    "quote": "「これを考えるのが設計の仕事ではないですか」機械設計者に求められる本当の仕事",
+    "url": "https://note.com/energysekkei",
+    "pass": 3
+   },
+   {
+    "quote": "機械設計事務所エナジーセッケイ｜専用機･生産設備･ロボット･コンベヤをSOLIDWORKSで3D設計",
+    "url": "https://note.com/energysekkei",
+    "pass": 3
+   },
+   {
+    "quote": "多関節ロボットと直交ロボットで変わる自動化のロボットシステム設計のアプローチ",
+    "url": "https://note.com/energysekkei",
+    "pass": 3
+   },
+   {
+    "quote": "3DCADが高いから機械設計の独立・新規参入は難しい？3DCADの価格より考えることがある",
+    "url": "https://note.com/energysekkei",
+    "pass": 3
+   },
+   {
+    "quote": "ZW3Dを調べてみた｜機械設計で使うならLite・Standard・Advancedのどれがいい？",
+    "url": "https://note.com/energysekkei",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "機械設計事務所エナジーセッケイ ｜専用機・生産設備 ... - X 機械設計事務所エナジーセッケイ ｜専用機・生産設備 ... - X X https://x.com > energysekkei",
+    "url": "https://x.com/energysekkei",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://energysekkei.web.fc2.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://energysekkei.web.fc2.com/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2043652/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.ccnet21.ne.jp/company/2579",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2043652/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.ccnet21.ne.jp/company/2579",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2043652/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/energysekkei",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/energysekkei",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/energysekkei",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/energysekkei",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/energysekkei",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/energysekkei",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "機械設計事務所エナジーセッケイ 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/2043652/",
+    "https://energysekkei.web.fc2.com/",
+    "http://www.ccnet21.ne.jp/company/2579",
+    "https://x.com/energysekkei",
+    "https://note.com/energysekkei",
+    "https://www.atengineer.com/pr/miyabi-kikai/company",
+    "https://ja.nc-net.or.jp/company/75954/product/detail/86375/",
+    "https://page.line.me/323tckti",
+    "https://www.yasuhisa.co.jp/metal_processing_prototype/",
+    "https://mono.ipros.com/company/detail/2043652/category/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "機械設計事務所エナジーセッケイ 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2043652/",
+    "https://energysekkei.web.fc2.com/",
+    "http://www.ccnet21.ne.jp/company/2579",
+    "https://www.atengineer.com/pr/miyabi-kikai/company",
+    "https://ja.nc-net.or.jp/company/75954/",
+    "https://x.com/energysekkei",
+    "https://page.line.me/323tckti",
+    "https://energysekkei.web.fc2.com/office.html",
+    "https://note.com/energysekkei",
+    "https://metoree.com/companies/4664/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "機械設計事務所エナジーセッケイ お問い合わせ メール",
+   "results": [
+    "https://energysekkei.web.fc2.com/toiawase.html",
+    "https://mono.ipros.com/company/detail/2043652/",
+    "https://x.com/energysekkei",
+    "http://www.ccnet21.ne.jp/company/2579",
+    "https://page.line.me/323tckti",
+    "https://www.atengineer.com/pr/miyabi-kikai/company",
+    "https://note.com/energysekkei",
+    "https://ja.nc-net.or.jp/company/75954/",
+    "https://www.dai-seki.co.jp/contact/",
+    "https://x.com/energysekkei/status/2026814936601833726"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 機械設計事務所エナジーセッケイ",
+   "results": [
+    "https://note.com/energysekkei",
+    "https://note.com/energysekkei/n/nb86876cec41b",
+    "https://note.com/energysekkei/n/nc9576e32a8a3",
+    "https://note.com/energysekkei/m/mc2a8cab67dfb/hashtag/%E8%A8%AD%E8%A8%88",
+    "https://note.com/energysekkei/n/n6839f3f3ba7c",
+    "https://note.com/energysekkei/n/nd820d6a1bf32",
+    "https://note.com/energysekkei/n/ndebd4d562102",
+    "https://note.com/energysekkei/n/ncdbcb44beef4",
+    "https://note.com/energysekkei/m/mc2a8cab67dfb/hashtag/2DCAD",
+    "https://note.com/energysekkei/n/n2851928dc17f"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com 機械設計事務所エナジーセッケイ",
+   "results": [
+    "https://x.com/energysekkei",
+    "https://x.com/Nao_Ele_desin/status/2049774707852116246",
+    "https://x.com/0808_rocky/status/2029342281778774510",
+    "https://x.com/monozukuritarou/status/1950189823891034255",
+    "https://x.com/CADENAS_WEB2CAD/status/2033710415780450459",
+    "https://x.com/aratama0315",
+    "https://x.com/copex_r",
+    "https://x.com/frkw6220",
+    "https://x.com/OBAYASHI_JP",
+    "https://x.com/K557i"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com 機械設計事務所エナジーセッケイ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 機械設計事務所エナジーセッケイ",
+   "results": [
+    "https://www.facebook.com/onizukasekkeibu/",
+    "https://www.facebook.com/Energy事務所-736785249681051/",
+    "https://www.facebook.com/機械設計事務所-設計部-106352698634526/",
+    "https://www.facebook.com/tsukise.hiromitsu/",
+    "https://www.facebook.com/people/ｍｎセッケイジムショ/100054462339513/",
+    "https://www.facebook.com/pages/槻瀬機械設計事務所/194749993880169/",
+    "https://www.facebook.com/anotherenergy/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "機械設計事務所エナジーセッケイ note 社長",
+   "results": [
+    "https://note.com/energysekkei",
+    "https://note.com/energysekkei/n/nc9576e32a8a3",
+    "https://note.com/energysekkei/m/mc2a8cab67dfb/hashtag/2DCAD",
+    "https://note.com/energysekkei/n/nb86876cec41b",
+    "https://energysekkei.web.fc2.com/sns.html",
+    "https://mono.ipros.com/company/detail/2043652/",
+    "https://x.com/energysekkei",
+    "https://note.com/energysekkei/n/n6839f3f3ba7c",
+    "https://x.com/energysekkei/status/2049994646961742315",
+    "https://note.com/energysekkei/n/n2851928dc17f"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "機械設計事務所エナジーセッケイ X 投稿",
+   "results": [
+    "https://x.com/energysekkei",
+    "https://energysekkei.web.fc2.com/sns.html",
+    "https://note.com/energysekkei",
+    "https://mono.ipros.com/company/detail/2043652/",
+    "https://www.instagram.com/energysekkei/",
+    "http://www.ccnet21.ne.jp/company/2579",
+    "https://page.line.me/323tckti",
+    "https://www.threads.com/@energysekkei",
+    "https://www.youtube.com/@energysekkei",
+    "https://x.com/energysekkei/status/2112834841997922480"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部11頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部11頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部11頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部11頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部11頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部11頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部11頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部11頁・検索9回）"
+ }
+}

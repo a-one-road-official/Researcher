@@ -1,0 +1,1026 @@
+{
+ "name": "Frontnow",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Technology / B2B Infrastructure｜未接触",
+ "researched_at": "2026-12-01T05:31:52.142804+00:00",
+ "official_url": "https://www.frontnow.com",
+ "identified_by": "given",
+ "profile": {
+  "料金": [
+   {
+    "label": "料金プラン",
+    "value": "2 種類（無料プラン記載なし）",
+    "url": "https://my-best.ai/ai-tools/frontnow/",
+    "pass": 3
+   },
+   {
+    "label": "料金",
+    "value": "スターター 49 USD/月／プロフェッショナル 99 USD/月",
+    "url": "https://my-best.ai/ai-tools/frontnow/",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/frontnow-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$4,200,000",
+    "url": "https://prospeo.io/c/frontnow-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Choriner Str. 7, Berlin, 10119, DE",
+    "url": "https://prospeo.io/c/frontnow-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2020",
+    "url": "https://prospeo.io/c/frontnow-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Elevate your customer satisfaction with AI-driven solutions tailored for enterprise-scale challenges",
+    "url": "https://www.frontnow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-Ready Architecture",
+    "url": "https://www.frontnow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our customers don’t just solve problems – they set benchmarks.",
+    "url": "https://www.frontnow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"The Frontnow Advisor has revolutionized our customer interactions. With its ability to precisely address individual preferences and provide relevant recommendations, we deliver a personalized shopping experience that truly impresses. At the same time, we ensure the highest data protection standards, strengthening customer trust and loyalty.\"",
+    "url": "https://www.frontnow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "„For us, the IFA is not just a trade show but a platform that brings innovative technologies to life. We firmly believe that our collaboration with Frontnow can serve as a blueprint for the future, adaptable to other events.“",
+    "url": "https://www.frontnow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Teamlead Online Marketing",
+    "url": "https://www.frontnow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "„We wanted to provide our customers with the same level of consultation they receive in our stores – but online and available 24/7. The Frontnow Advisor makes this possible and has become an integral part of our digital offering.“",
+    "url": "https://www.frontnow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "'For us, the IFA is not just a trade show but a platform that brings innovative technologies to life. We firmly believe that our collaboration with Frontnow can serve as a blueprint for the future, adaptable to other events.'",
+    "url": "https://www.frontnow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "'We wanted to provide our customers with the same level of consultation they receive in our stores – but online and available 24/7. Frontnow Advise makes this possible and has become an integral part of our digital offering.'",
+    "url": "https://www.frontnow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Frontnow's GenAI Transforms Enterprise Data into Personalized Customer Experiences.",
+    "url": "https://www.frontnow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Structures your data to make products visible and sales-ready.",
+    "url": "https://www.frontnow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Remove duplicates, fill in missing attributes, and provide complete, accurate product information.",
+    "url": "https://www.frontnow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SEO-Optimized Product Descriptions",
+    "url": "https://www.frontnow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Remove duplicates, fill in missing attributes, and provide complete, accurate product information",
+    "url": "https://www.frontnow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Effortlessly integrate with existing PIM systems and databases – 100% enterprise-ready.",
+    "url": "https://www.frontnow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Handle large, complex product catalogs with ease, regardless of their size or diversity.",
+    "url": "https://www.frontnow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Improved Product Visibility",
+    "url": "https://www.frontnow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ensure every product is easily discoverable – both for customers and search engines.",
+    "url": "https://www.frontnow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Identify optimization opportunities and address weaknesses in your product data strategy with actionable insights.",
+    "url": "https://www.frontnow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Deliver tailored suggestions based on customer behavior, preferences, and real-time interactions.",
+    "url": "https://www.frontnow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Personalized Product Recommendations",
+    "url": "https://www.frontnow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Guide customers through complex product catalogs with intuitive and AI-driven navigation.",
+    "url": "https://www.frontnow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Align Advise’s interface with your brand identity for a seamless integration into your digital presence.",
+    "url": "https://www.frontnow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Measure content engagement tracking like to gain valuable insights into user behavior and improvement areas.",
+    "url": "https://www.frontnow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-Grade Integration",
+    "url": "https://www.frontnow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-grade security and GDPR compliance for confident AI adoption",
+    "url": "https://www.frontnow.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Built for enterprise-scale catalogs and global retail demands.",
+    "url": "https://www.frontnow.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "'As VP Product at Frontnow, I am excited to shape cutting-edge AI experiences that redefine the future of retail—here, bold ideas turn into real products!'",
+    "url": "https://www.frontnow.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "This spirit is deeply woven into the way we build not only our products but also our culture. Today, with 30+ team members across four countries, we are proud of a team that shares more than just a common goal — we share values that guide everything we do.",
+    "url": "https://www.frontnow.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Enjoy exclusive perks designed to support your everyday life, including mobility discounts and access to the become.1 benefits program offering a wide range of savings on lifestyle, wellness, and leisure experiences.",
+    "url": "https://www.frontnow.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Personal Development Program",
+    "url": "https://www.frontnow.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "At Frontnow, we are committed to your growth. Our Personal Development Program offers our employees with a chance for skill development, workshops, mentorship, educational assistance, individual plans, and coaching.",
+    "url": "https://www.frontnow.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We offer flexible working hours that empower you to structure your day in a way that suits your lifestyle, helping you maintain a healthy work-life balance while staying productive and engaged.",
+    "url": "https://www.frontnow.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Take time to rest, recharge, and prioritize your well-being with additional vacation days, giving you the freedom to fully disconnect and return to work feeling refreshed and motivated.",
+    "url": "https://www.frontnow.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Embrace the freedom to design your ideal work environment, allowing you to stay connected and productive from any location while maintaining a healthy work-life balance.",
+    "url": "https://www.frontnow.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We know that AI alone isn't enough. It needs to fit seamlessly into real-world challenges. That’s why we work hand-in-hand with our clients to transform AI from an abstract concept into tangible value — optimizing processes, enhancing customer experiences, and delivering measurable results.",
+    "url": "https://www.frontnow.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "With a team of dedicated AI experts and industry pioneers, Frontnow is at the forefront of redefining how technology and people interact. For us, innovation is not about chasing trends — it’s about solving real-world problems and building a better future for all.",
+    "url": "https://www.frontnow.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "CEO at Frontnow, brings a proven track record in building, scaling and transforming technology-driven businesses, including two successful exits. Combining strategic vision with operational expertise, he drives Frontnow’s next phase of growth, focusing on international expansion, and strengthening the company’s position in AI-powered commerce.",
+    "url": "https://www.frontnow.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Founder & CRO, combines successful entrepreneurship with a deep passion. With experience from founding an insurtech company, managing a leading fintech company in Europe and building one of the largest online supermarkets in Germany, he knows the challenges of modern companies inside out.",
+    "url": "https://www.frontnow.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Founder & Managing Director of Frontnow, recognised the hurdles of retail as the founder of Healthcube. This experience led to the founding of Frontnow. With entrepreneurial foresight, process optimisation and innovative strength, he is able to make market structures more efficient.",
+    "url": "https://www.frontnow.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Customers evaluate the quality of FrontNow’s products using the following success metrics.",
+    "url": "https://www.cbinsights.com/company/frontnow/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Improved conversion rate",
+    "url": "https://www.cbinsights.com/company/frontnow/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Decagon specializes in conversational artificial intelligence (AI) software. It provides AI agents for customer service across voice, chat, email, and other communication channels. It primarily serves organizations across retail, travel, technology, financial services, healthcare, media, telecommunications, and other industries. It was founded in 2023 and is based in San Francisco, California.",
+    "url": "https://www.cbinsights.com/company/frontnow/customers",
+    "pass": 3
+   },
+   {
+    "quote": "permits us to improve and customize your experience. You can read more about your",
+    "url": "https://www.cbinsights.com/company/frontnow/customers",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/frontnow-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "BiOrigin Specialty Products",
+    "url": "https://prospeo.io/c/frontnow-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Frontnow has approximately",
+    "url": "https://prospeo.io/c/frontnow-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/frontnow-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/frontnow-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/frontnow-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Apr 2021",
+    "url": "https://getlatka.com/companies/frontnow",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing and social media tools",
+    "url": "https://getlatka.com/companies/frontnow",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Align the interface with your brand identity for seamless integration in your channels",
+    "url": "https://www.frontnow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Align Advise’s interface with your brand identity for a seamless integration into your digital presence.",
+    "url": "https://www.frontnow.com/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "„We wanted to provide our customers with the same level of consultation they receive in our stores – but online and available 24/7. The Frontnow Advisor makes this possible and has become an integral part of our digital offering.“",
+    "url": "https://www.frontnow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "'We wanted to provide our customers with the same level of consultation they receive in our stores – but online and available 24/7. Frontnow Advise makes this possible and has become an integral part of our digital offering.'",
+    "url": "https://www.frontnow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Drive measurable growth through higher revenue and customer satisfaction.",
+    "url": "https://www.frontnow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Drive measurable growth through higher revenue and customer satisfaction.",
+    "url": "https://www.frontnow.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "At Frontnow, we are committed to your growth. Our Personal Development Program offers our employees with a chance for skill development, workshops, mentorship, educational assistance, individual plans, and coaching.",
+    "url": "https://www.frontnow.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Frontnow Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/frontnow-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Frontnow",
+    "url": "https://prospeo.io/c/frontnow-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/frontnow-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/frontnow-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/frontnow-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Frontnow?",
+    "url": "https://prospeo.io/c/frontnow-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Frontnow generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/frontnow-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/frontnow-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/frontnow-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Frontnow have?",
+    "url": "https://prospeo.io/c/frontnow-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/frontnow-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Frontnow Revenue 2024: $1.6M Est.",
+    "url": "https://getlatka.com/companies/frontnow",
+    "pass": 3
+   },
+   {
+    "quote": "Frontnow has not published its revenue. GetLatka estimates it at about $1.6M a year (October 2024).",
+    "url": "https://getlatka.com/companies/frontnow",
+    "pass": 3
+   },
+   {
+    "quote": "All 3 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/frontnow",
+    "pass": 3
+   },
+   {
+    "quote": "Frontnow CEO, founders & employees",
+    "url": "https://getlatka.com/companies/frontnow",
+    "pass": 3
+   },
+   {
+    "quote": "Cedric May founded Frontnow and runs it as CEO. Frontnow had 18 employees (October 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/frontnow",
+    "pass": 3
+   },
+   {
+    "quote": "What is Frontnow's revenue?",
+    "url": "https://getlatka.com/companies/frontnow",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Frontnow's revenue at about",
+    "url": "https://getlatka.com/companies/frontnow",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Frontnow have?",
+    "url": "https://getlatka.com/companies/frontnow",
+    "pass": 3
+   },
+   {
+    "quote": "employees in October 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/frontnow",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Revenue Optimization (CRO) Software",
+    "url": "https://getlatka.com/companies/frontnow",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/frontnow",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/frontnow",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "日本語表示が自然で、抵抗なく使えました",
+    "url": "https://my-best.ai/ai-tools/frontnow/",
+    "pass": 3
+   },
+   {
+    "quote": "AIツールの情報を、日本のユーザーに向けて紹介しませんか",
+    "url": "https://my-best.ai/ai-tools/frontnow/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Frontnow | GenAI that Boosts Customer Experience — \"The Frontnow Advisor has revolutionized our customer interactions. With its ability to precisely address individual preferences and provide relevant recommendations, we deliver a personalized shopping experience that truly impresses.",
+    "url": "https://www.frontnow.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Frontnowとは｜料金・機能・評判｜MY-BEST.AI — Oct 18, 2026 · Frontnowのデメリット・導入前の注意点 無料プランの提供は本文の料金情報では確認できません。 導入前に費用感を公式サイトで確認しておきましょう。 導入前に、無料トライアルやデモの有無を確認すると、自社の業務に合うかを低リスクで判断できます。",
+    "url": "https://my-best.ai/ai-tools/frontnow/",
+    "pass": 3
+   },
+   {
+    "quote": "Frontnow レビュー、機能、料金、代替ツール | ToolsDar — Frontnow は e-commerce ワークフロー向けの AI ツールです。機能、料金、利用シーン、代替ツールを比較しながら、導入候補を整理したいユーザーに適しています。 Frontnow は e-commerce に関連する作業で検討できます。Frontnow is an advanced AI software that transforms e-commerce by optimizing customer experiences, increasing ...",
+    "url": "https://toolsdar.io/ja/tools/frontnow",
+    "pass": 3
+   },
+   {
+    "quote": "Frontnow (AI-powered Product Recommendation Engines) の機能、メリ... — Frontnow の機能、料金プラン、他の AI-powered Product Recommendation Engines SaaS ビジネスの人気のある代替品などについて詳しく学びましょう。",
+    "url": "https://saasbrowser.com/ja/saas/108361/frontnow",
+    "pass": 3
+   },
+   {
+    "quote": "Frontnow: AIで顧客エクスペリエンスを革新するエンタープライズソリ... — Mar 31, 2025 · Frontnowとは何ですか？ Frontnowは、AIを活用したカスタマーエクスペリエンスを強化するエンタープライズ向けソリューションです。 パーソナライズされたガイダンス や シームレスなカスタマージャーニー を提供し、企業の顧客満足度を向上させます。",
+    "url": "https://seektool.ai/jp/ai/frontnow-com",
+    "pass": 3
+   },
+   {
+    "quote": "Frontnow | Who We Are — Meet Frontnow: the AI company redefining retail. We build enterprise-ready solutions that turn product data and customer intent into action and growth.",
+    "url": "https://www.frontnow.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "FrontNow GmbH | Frontnow Advisor - sap.com — Frontnow Advisor is a GenAI-powered shopping assistant supercharging the pre-sales customer journey in online retail. This solution fosters interaction with website visitors, meeting their unique needs and inquiries with smart, scalable advice.",
+    "url": "https://www.sap.com/japan/products/crm/partners/frontnow-gmbh-frontnow-advisor.html",
+    "pass": 3
+   },
+   {
+    "quote": "frontnow.co — frontnow.co",
+    "url": "https://frontnow.co/",
+    "pass": 3
+   },
+   {
+    "quote": "Frontnow Advise | Turn Intent Into Action — Turn conversations into conversions. Frontnow Advisor guides shoppers with AI-powered product advice- real-time, personal and ready to scale.",
+    "url": "https://www.frontnow.com/advise",
+    "pass": 3
+   },
+   {
+    "quote": "FrontNow Customers - CB Insights — Compare FrontNow to Competitors Ambit AI Ambit AI focuses on customer service solutions in the technology sector. The company provides a platform that supports automated conversations, using Retrieval Augmented Generation for real-time interactions addressing customer service needs.",
+    "url": "https://www.cbinsights.com/company/frontnow/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Frontnow: Webinar Demand Engine + CRM Rebuild | Scalantec — Scalantec filled Frontnow's webinars, converted demand into qualified pipeline, and transformed a fragmented CRM into a continuously updating growth system.",
+    "url": "https://www.scalantec.com/case-studies/frontnow",
+    "pass": 3
+   },
+   {
+    "quote": "Frontnow Revenue, Funding & Valuation - prospeo.ioFrontnow 2026 Company Profile: Valuation, Funding & Investors ...Frontnow Revenue 2024: $1.6M Est. - getlatka.comFrontNow - 2025 Company Profile, Team, Funding, Competitors ...FrontNow — Funding, Investors & Team | SeedtableFrontnow - Crunchbase Company Profile & FundingFrontnow - Financial Details - Crunchbase — Frontnow has revenue of $2,823,315,",
+    "url": "https://prospeo.io/c/frontnow-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Frontnow 2026 Company Profile: Valuation, Funding & Investors ...Frontnow Revenue 2024: $1.6M Est. - getlatka.comFrontNow - 2025 Company Profile, Team, Funding, Competitors ...FrontNow — Funding, Investors & Team | SeedtableFrontnow - Crunchbase Company Profile & FundingFrontnow - Financial Details - Crunchbase — What is Frontnow’s current revenue? The current revenue for Frontnow is . How much fu",
+    "url": "https://pitchbook.com/profiles/company/472293-28",
+    "pass": 3
+   },
+   {
+    "quote": "Frontnow Revenue 2024: $1.6M Est. - getlatka.com — Oct 17, 2024 · Frontnow 2024 estimated revenue: $1.6M (up from $956.4K in 2023). 18 employees. Industry: Conversational Intelligence Software. Updated Oct 17, 2024.",
+    "url": "https://getlatka.com/companies/frontnow",
+    "pass": 3
+   },
+   {
+    "quote": "FrontNow - 2025 Company Profile, Team, Funding, Competitors ...FrontNow — Funding, Investors & Team | SeedtableFrontnow - Crunchbase Company Profile & FundingFrontnow - Financial Details - Crunchbase — Nov 27, 2025 · FrontNow is a seed company based in Berlin (Germany), founded in 2020 by Marc Funk, Bernhard Lihotzky and Cedric May. It operates as a Developer of GenAI-powered platform enhancing en",
+    "url": "https://tracxn.com/d/companies/frontnow/__7ERFbVyV4GDzTIhR2xLpYEsA34L3KZIxgKDuDdpWx44",
+    "pass": 3
+   },
+   {
+    "quote": "FrontNow — Funding, Investors & Team | Seedtable — Nov 16, 2026 · FrontNow: FrontNow is an AI-driven SaaS platform for online retailers founded in 2020.. View funding, investors, and team on Seedtable.",
+    "url": "https://seedtable.com/companies/frontnow",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Decagon specializes in conversational artificial intelligence (AI) software. It provides AI agents for customer service across voice, chat, email, and other communication channels. It primarily serves organizations across retail, travel, technology, financial services, healthcare, media, telecommunications, and other industries. It was founded in 2023 and is based in San Francisco, California.",
+    "url": "https://www.cbinsights.com/company/frontnow/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/frontnow-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "#frontnow - Search / X People matching #frontnow on X. Find accounts and join the conversation.",
+    "url": "https://x.com/hashtag/frontnow?f=user",
+    "pass": 3
+   },
+   {
+    "quote": "Front now Madrid2013 (@Frontnow) / X Front now Madrid2013 @Frontnow Mar 20, 2013 Ya está online la primera versión de nuestro site-> buff.ly/XryomK #frontnow #madrid Front now Madrid2013 @Frontnow Mar 20, 2013",
+    "url": "https://x.com/Frontnow",
+    "pass": 3
+   },
+   {
+    "quote": "#frontnow - Search / X See posts about #frontnow on X. See what people are saying and join the conversation.",
+    "url": "https://x.com/hashtag/frontnow?f=media",
+    "pass": 3
+   },
+   {
+    "quote": "#frontnow - Search / X #FRONTNOW dio a conocer que #Coco de #KAACHI dejará el grupo próximamente y expresó el deseo que la artista tiene de debutar como solista. Sin embargo aún no se sabe si continuará en la misma agencia. 2 12 126 ☝🏾Freshy @ATM_Freshy Sep 20, 2016 😩🤑 tweet of the year .. couldn't have said this much better myself #frontnow #feenlater 1 … @RichhhT_ Aug 25, 2014 #FrontNow # ...",
+    "url": "https://x.com/hashtag/frontnow?f=live",
+    "pass": 3
+   },
+   {
+    "quote": "#frontnow - Search / X #FRONTNOW dio a conocer que #Coco de #KAACHI dejará el grupo próximamente y expresó el deseo que la artista tiene de debutar como solista. Sin embargo aún no se sabe si continuará en la misma agencia.",
+    "url": "https://x.com/hashtag/frontnow?f=live",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Frontnow - LinkedIn Frontnow | 2,758 followers on LinkedIn. GenAI that boosts customer experiences | Frontnow is redefining e-commerce with AI, providing businesses with powerful pre-sales tools to maximize core KPIs ...",
+    "url": "https://www.linkedin.com/company/frontnow",
+    "pass": 3
+   },
+   {
+    "quote": "Frontnow Jobs in United States (2,000+ Open Roles) | LinkedIn Today’s top 2,000+ Frontnow jobs in United States. Leverage your professional network, and get hired. New Frontnow jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/frontnow-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Muhammad Hasnain Khan – VP of AI at Frontnow | LLMs, RAG ...Bernhard Lihotzky – Founder & Managing Director | Driving ...#frontnow #websiterelaunch #digitalmakeover # ... - LinkedInFrontnow | Frontnow - LinkedIn#ai #frontnow #artificialintelligence #digitaltransformation ... VP of AI at Frontnow | LLMs, RAG & Generative AI | Ex-Google ML Engineer · I lead AI strategy and engineering at Frontnow, o",
+    "url": "https://de.linkedin.com/in/hasnainkhanniazi",
+    "pass": 3
+   },
+   {
+    "quote": "Bernhard Lihotzky – Founder & Managing Director | Driving ...#frontnow #websiterelaunch #digitalmakeover # ... - LinkedInFrontnow | Frontnow - LinkedIn#ai #frontnow #artificialintelligence #digitaltransformation ... Founder & Managing Director | Driving Innovation & Growth at Frontnow · Founder at heart, driven by unlocking growth opportunities. As an entrepreneur with nearly two decades of experi",
+    "url": "https://de.linkedin.com/in/bernhardlihotzky",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Frontnow - Facebook Aug 15, 2023 · Frontnow. 1,024 followers. Nie war es leichter, Produkte im lokalen Einzelhandel zu verkaufen",
+    "url": "https://www.facebook.com/frontnowAI/",
+    "pass": 3
+   },
+   {
+    "quote": "Front now Conference - Facebook Apr 4, 2013 · Frontnow is now postponed. The current economic situation and the lack of traction among some sponsors lead us, as promoters, to mothball the conference temporarily.",
+    "url": "https://www.facebook.com/FrontNow/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.frontnow.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.frontnow.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.frontnow.com/about",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://my-best.ai/ai-tools/frontnow/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toolsdar.io/ja/tools/frontnow",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://saasbrowser.com/ja/saas/108361/frontnow",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/ServiceNow",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ntw-web.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sap.com/japan/products/crm/partners/frontnow-gmbh-frontnow-advisor.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://frontnow.co/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://front.com/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/frontnow/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.scalantec.com/case-studies/frontnow",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.t-mobile.com/business/partner-recruitment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/frontnow-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/472293-28",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/frontnow",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/frontnow/__7ERFbVyV4GDzTIhR2xLpYEsA34L3KZIxgKDuDdpWx44",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/frontnow?f=user",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Frontnow",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/frontnow?f=media",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/frontnow?f=live",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/frontnow",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/frontnow-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/hasnainkhanniazi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/bernhardlihotzky",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/frontnowAI/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/FrontNow/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/frontnow?f=media",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/frontnow?f=user",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/frontnow?f=live",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Frontnow 日本 導入",
+   "results": [
+    "https://www.frontnow.com/",
+    "https://my-best.ai/ai-tools/frontnow/",
+    "https://toolsdar.io/ja/tools/frontnow",
+    "https://saasbrowser.com/ja/saas/108361/frontnow",
+    "https://seektool.ai/jp/ai/frontnow-com",
+    "https://www.frontnow.com/advise",
+    "https://blog.bellwoodservices.com/zeek/servicenow/2026/11/22/servicenow-adoption-history-in-japan-2026/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Frontnow 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ServiceNow",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://ntw-web.com/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.kelacyber.com/ja/",
+    "https://www.workday.com/ja-jp/pages/company-information-jp.html",
+    "https://www.ipsen.com/japan/会社/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Frontnow Japan",
+   "results": [
+    "https://www.frontnow.com/",
+    "https://www.frontnow.com/about",
+    "https://www.sap.com/japan/products/crm/partners/frontnow-gmbh-frontnow-advisor.html",
+    "https://frontnow.co/",
+    "https://www.frontnow.com/advise",
+    "https://www.youtube.com/playlist?list=PLMDQWLoaJzxN86fcCPqkeR0c8B3Pm3rSs",
+    "https://www.frontnow.com/blog"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Frontnow manufacturing customer case study",
+   "results": [
+    "https://www.frontnow.com/",
+    "https://front.com/customer-stories",
+    "https://www.cbinsights.com/company/frontnow/customers",
+    "https://www.scalantec.com/case-studies/frontnow",
+    "https://www.frontnow.com/advise",
+    "https://www.casestudies.com/",
+    "https://www.grantthornton.com/insights/case-studies/manufacturing/2025/customer-experience-transformation-at-a-global-manufacturer"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Frontnow white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://www.canva.com/partners/reseller/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Frontnow founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/frontnow-revenue",
+    "https://pitchbook.com/profiles/company/472293-28",
+    "https://getlatka.com/companies/frontnow",
+    "https://tracxn.com/d/companies/frontnow/__7ERFbVyV4GDzTIhR2xLpYEsA34L3KZIxgKDuDdpWx44",
+    "https://seedtable.com/companies/frontnow",
+    "https://www.crunchbase.com/organization/frontnow",
+    "https://www.crunchbase.com/organization/frontnow/financial_details"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Frontnow",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/sane_snipe1925/n/n9421b9b01113?hl=en",
+    "https://note.com/qol_chopper1122/n/n487920378ba8?hl=en",
+    "https://note.com/mimi_frontdesk/n/n493287c724e5?hl=en",
+    "https://note.com/kuma_kkk_36/n/n97a7e6924195?hl=en",
+    "https://tales.note.com/takap42/wafignl3tblat",
+    "https://note.com/mk_ballet_/n/nf53180770a07?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Frontnow",
+   "results": [
+    "https://x.com/hashtag/frontnow?f=user",
+    "https://x.com/Frontnow",
+    "https://x.com/hashtag/frontnow?f=media",
+    "https://x.com/hashtag/frontnow?f=live",
+    "https://x.com/hashtag/frontnow?f=list",
+    "https://blog.x.com/en/engineering",
+    "https://x.com/FrontHQ"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Frontnow",
+   "results": [
+    "https://www.linkedin.com/company/frontnow",
+    "https://www.linkedin.com/jobs/frontnow-jobs",
+    "https://de.linkedin.com/in/hasnainkhanniazi",
+    "https://de.linkedin.com/in/bernhardlihotzky",
+    "https://www.linkedin.com/posts/frontnow_frontnow-websiterelaunch-digitalmakeover-activity-7120702631395610626-I6hR",
+    "https://www.linkedin.com/posts/frontnow_frontnow-activity-7117461548310122496-4qTB",
+    "https://www.linkedin.com/posts/frontnow_ai-frontnow-artificialintelligence-activity-7075099247632625665-kkxS"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Frontnow",
+   "results": [
+    "https://www.facebook.com/frontnowAI/",
+    "https://www.facebook.com/FrontNow/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/getfrontnow/",
+    "https://www.facebook.com/TOPGOONDONQ/",
+    "https://www.facebook.com/frontnowAI/posts/-say-hello-to-the-future-of-e-commercethere-is-no-doubt-that-e-commerce-needs-to/674762244673261/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Frontnow note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.frontnow.com/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.frontnow.com/about",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.crunchbase.com/person/bernhard-lihotzky",
+    "https://www.cbinsights.com/company/frontnow/people"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Frontnow X 投稿",
+   "results": [
+    "https://x.com/hashtag/frontnow?f=media",
+    "https://x.com/hashtag/frontnow?f=user",
+    "https://x.com/hashtag/frontnow?f=live",
+    "https://www.frontnow.com/",
+    "https://x.com/Frontnow",
+    "https://x.com/frontrowjp",
+    "https://x.com/frontrow"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部33頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部33頁・検索12回）"
+ }
+}

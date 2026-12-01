@@ -1,0 +1,962 @@
+{
+ "name": "株式会社テクノシステム",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T04:26:24.044873+00:00",
+ "official_url": "http://www.technosys.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　西口 和孝",
+    "url": "https://www.technosys.co.jp/company/overview/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "岐阜県羽島郡岐南町平島九丁目5番 TEL　058-379-3561 FAX　058-379-3562",
+    "url": "https://www.technosys.co.jp/company/overview/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "業務内容",
+    "value": "電子・電気機械機器の開発設計 電子・電気機械機器の試作、及び評価 電子・電気機械機器の組立手順書の作成 電子回路、及び基板の開発設計業務 試作・量産部品の設計加工 治具及び機械装置の設計、製作業務 工学セミナーの教育支援業務 技術者の派遣　派21-300334 許可年月日 : 平成30年2月1日",
+    "url": "https://www.technosys.co.jp/company/overview/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "取引先 （順不同）",
+    "value": "川崎重工業株式会社 川重岐阜エンジニアリング株式会社 Aratas株式会社 Aratas Amusement株式会社 フリュー株式会社 株式会社VRテクノセンター ダイコク電機株式会社 株式会社松田電機工業所 ダイコク電機コミュニケーションPLUS株式会社 株式会社松栄電工 株式会社フルサト 村田機械株式会社 株式会社ナガセインテグレックス 川崎重工航空宇宙プロダクション テクノロジー株式会社 エヌアイシ・オートテック 株式会社 テルモ・クリニカルサプライ株式会社 その他各社",
+    "url": "https://www.technosys.co.jp/company/overview/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "オーダーメイドの産業用機械を、",
+    "url": "https://www.technosys.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のニーズに迅速に対応し、各種部品製造用の専用機から搬送装置、検査装置、ロボットを使用した自動化装置など、オーダーメイドの産業用機械の設計と製作を行っています",
+    "url": "https://www.technosys.co.jp/business/production/",
+    "pass": 1
+   },
+   {
+    "quote": "電子・電気機械機器の試作、及び評価",
+    "url": "https://www.technosys.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "quote": "キーエンスVL-800の高精度測定とRaise3D Pro3の高品質造形で、現物のデジタル化から試作・治具製作まで一貫対応",
+    "url": "https://www.technosys.co.jp/business/support/",
+    "pass": 1
+   },
+   {
+    "quote": "開発段階から精密な三次元測定データを取得！手戻りやロスが激減し、試作品コストは5割減！歪み具合がわかり、ビジュアルで情報共有も簡単！",
+    "url": "https://www.tbts.co.jp/online-support-pr/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "岐阜県航空宇宙関連企業パンフレット に掲載されました",
+    "url": "https://www.technosys.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "特に航空機器関連治具の設計においては、長年の経験があります",
+    "url": "https://www.technosys.co.jp/business/design/",
+    "pass": 1
+   },
+   {
+    "quote": "航空機部品の生産用治工具、検査用治工具を設計いたします",
+    "url": "https://www.technosys.co.jp/business/design/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は航空機、自動車、アミューズメント機器などに特化した組立治具や検査治具の製作を行っています",
+    "url": "https://www.technosys.co.jp/business/production/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のニーズに迅速に対応し、各種部品製造用の専用機から搬送装置、検査装置、ロボットを使用した自動化装置など、オーダーメイドの産業用機械の設計と製作を行っています",
+    "url": "https://www.technosys.co.jp/business/production/",
+    "pass": 1
+   },
+   {
+    "quote": "工場や組立現場での様々な作業を、治具を用いて自動化・省力化いたします",
+    "url": "https://www.technosys.co.jp/business/production/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットの性能を活かした自動機器の製作を行います",
+    "url": "https://www.technosys.co.jp/business/production/",
+    "pass": 1
+   },
+   {
+    "quote": "治具及び機械装置の設計、製作業務",
+    "url": "https://www.technosys.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "quote": "キーエンスVL-800の高精度測定とRaise3D Pro3の高品質造形で、現物のデジタル化から試作・治具製作まで一貫対応",
+    "url": "https://www.technosys.co.jp/business/support/",
+    "pass": 1
+   },
+   {
+    "quote": "航空機関連の業務とCAD設計ができるという点に魅力を感じ、テクノシステムに入社しました",
+    "url": "https://www.technosys.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "治具（自動機）等のPLC作成、デバック業務",
+    "url": "https://www.technosys.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "・航空運送事業（コミューター路線運航／遊覧飛行／貸切飛行／建設工事等作業飛行／遭難救助）",
+    "url": "https://www.kts.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "・航空機使用事業（農林水産航空防除等飛行／報道取材飛行／公害調査飛行／映画写真撮影飛行／測量飛行／訓練等）",
+    "url": "https://www.kts.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "・航空機使用事業（操縦訓練／航空写真撮影／広報・宣伝／報道取材）",
+    "url": "https://www.kts.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "・ロボットの制御ソフトウェアの開発／販売／保守 等",
+    "url": "https://www.kts.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "自動車特定整備事業：関東運輸局長認証2-1809号",
+    "url": "https://www.tokyu-techno.co.jp/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "鉄道車輛及び自動車車体と、それに付属する機器の修理・再生",
+    "url": "https://www.tokyu-techno.co.jp/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "【動画解説】病院の光熱費高騰をどう乗り切る？医療の質を守る「設備と契約の最適化」",
+    "url": "https://note.com/calm_peony4554",
+    "pass": 3
+   },
+   {
+    "quote": "病院の電気代・ガス代を削減する！医療の質を守りながら実現する5つの省エネ対策",
+    "url": "https://note.com/calm_peony4554",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "お客様のニーズに最適な設計を提供し、満足度の高い製品を提供いたします",
+    "url": "https://www.technosys.co.jp/business/design/",
+    "pass": 1
+   },
+   {
+    "quote": "新しい顧客、新しい製品を生み出せるようチャレンジできる会社とする",
+    "url": "https://www.technosys.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の期待以上の製品を作ることに尽力をつくす",
+    "url": "https://www.technosys.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "quote": "設計、維持保全、管理運営等にかかわるシステムインテグレーション、自社製品開発",
+    "url": "https://www.kts.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "・プレキャスト事業（プレキャストコンクリート製品の設計・生産・施工／プレキャスト建築部材の設計・生産・架設）",
+    "url": "https://www.kts.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "製品に関するお問い合わせ｜川田テクノシステム株式会社（KTS）",
+    "url": "https://www.kts.co.jp/support/contact-product",
+    "pass": 3
+   },
+   {
+    "quote": "製品をご利用頂いているお客様向けに、操作に関する技術的なお問合せ先を製品ごとにご案内致します",
+    "url": "https://www.kts.co.jp/support/contact-product",
+    "pass": 3
+   },
+   {
+    "quote": "ご使用中の製品に関するお問い合わせにつきましては、担当者よりメールまたは電話にて折り返しご連絡させていただきます",
+    "url": "https://www.tbts.co.jp/online-support-pr/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "MICRO CADAM : 3台",
+    "url": "https://www.technosys.co.jp/business/design/",
+    "pass": 1
+   },
+   {
+    "quote": "キーエンスVL-800の高精度測定とRaise3D Pro3の高品質造形で、現物のデジタル化から試作・治具製作まで一貫対応",
+    "url": "https://www.technosys.co.jp/business/support/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 - テクノシステム株式会社 — 会社概要 - テクノシステム株式会社 テクノシステム株式会社 https://www.technosystems.co.jp > 企業情報",
+    "url": "https://www.technosystems.co.jp/company/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 川田テクノシステム株式会社 — 会社概要 - 川田テクノシステム株式会社 川田テクノシステム株式会社 https://www.kts.co.jp > company",
+    "url": "https://www.kts.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 企業情報 - 東急テクノシステム — 会社概要 | 企業情報 - 東急テクノシステム 東急テクノシステム https://www.tokyu-techno.co.jp > about > corporate",
+    "url": "https://www.tokyu-techno.co.jp/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社テクノシステム — 会社概要 - 株式会社テクノシステム technosys.co.jp https://www.technosys.co.jp > company > overview",
+    "url": "https://www.technosys.co.jp/company/overview/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 テクノシステム の 会社概要 - マイナビ転職 — 株式会社 テクノシステム の 会社概要 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > company",
+    "url": "https://tenshoku.mynavi.jp/company/158495/",
+    "pass": 3
+   },
+   {
+    "quote": "製品に関する お問い合わせ - 川田テクノシステム — 製品に関する お問い合わせ - 川田テクノシステム 川田テクノシステム株式会社 https://www.kts.co.jp > support > contact-product",
+    "url": "https://www.kts.co.jp/support/contact-product",
+    "pass": 3
+   },
+   {
+    "quote": "採用に関する お問い合わせ - テクノシステム採用サイト — 採用に関する お問い合わせ - テクノシステム採用サイト テクノシステム株式会社 https://recruit.technosystems.co.jp > contact",
+    "url": "https://recruit.technosystems.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "TTSオンライン相談サポート - 東京貿易テクノシステム株式会社 — TTSオンライン相談サポート - 東京貿易テクノシステム株式会社 東京貿易テクノシステム https://www.tbts.co.jp > online-support-pr",
+    "url": "https://www.tbts.co.jp/online-support-pr/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - タマテクノシステム株式会社 — お問い合わせ - タマテクノシステム株式会社 タマテクノシステム株式会社 https://tamats.co.jp > contact",
+    "url": "https://tamats.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "購入・資料請求・お客様情報の変更に関する お問い合わせ — 購入・資料請求・お客様情報の変更に関する お問い合わせ 川田テクノシステム株式会社 https://www.kts.co.jp > support > contact-sales",
+    "url": "https://www.kts.co.jp/support/contact-sales",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "製品に関するお問い合わせ｜川田テクノシステム株式会社（KTS）",
+    "url": "https://www.kts.co.jp/support/contact-product",
+    "pass": 3
+   },
+   {
+    "quote": "メールでのお問合せに対しては、2営業日以内に回答ないしはメール受領の返信を差し上げております",
+    "url": "https://www.kts.co.jp/support/contact-product",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの返信が無い場合はメールが届いていない可能性がございますので、改めてお問合せください",
+    "url": "https://www.kts.co.jp/support/contact-product",
+    "pass": 3
+   },
+   {
+    "quote": "採用に関するお問い合わせ | テクノシステム採用サイト",
+    "url": "https://recruit.technosystems.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ内容を確認後、弊社担当者よりご連絡させていただきます",
+    "url": "https://recruit.technosystems.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "※メールアドレスの入力間違いにより、弊社から送信するメールが届かないケースがございます",
+    "url": "https://recruit.technosystems.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様に入力していただいた氏名・住所・電話番号・E-mailアドレス等の個人情報は今後、弊社もしくは関係会社において、弊社が出展または主催する展示会・セミナーのご案内、弊社が提供する商品・サービスに関するご案内など各種情報のご提供、及び弊社営業部門からのご連絡などを目的として利用させていただきます",
+    "url": "https://recruit.technosystems.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社のエキスパートが翌営業日までにメールでご連絡差し上げ、",
+    "url": "https://www.tbts.co.jp/online-support-pr/",
+    "pass": 3
+   },
+   {
+    "quote": "ご使用中の製品に関するお問い合わせにつきましては、担当者よりメールまたは電話にて折り返しご連絡させていただきます",
+    "url": "https://www.tbts.co.jp/online-support-pr/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "環境 テクノシステム - note 環境 テクノシステム - note note https://note.com > calm_peony4554",
+    "url": "https://note.com/calm_peony4554",
+    "pass": 3
+   },
+   {
+    "quote": "東急 テクノシステム ～鉄道車両機器整備に関わる仕事について 東急 テクノシステム ～鉄道車両機器整備に関わる仕事について note https://note.com > キャリア > 特定層向けキャリア",
+    "url": "https://note.com/tokyug_recruit/n/n5855b481a0c8",
+    "pass": 3
+   },
+   {
+    "quote": "【東急 テクノシステム 】オフィスご紹介＋冬季 ... - note 【東急 テクノシステム 】オフィスご紹介＋冬季 ... - note note https://note.com > インタビュー・対談 > 対談・座談会",
+    "url": "https://note.com/tokyug_recruit/n/n72dd0c90cb4b",
+    "pass": 3
+   },
+   {
+    "quote": "はじめまして！東急 テクノシステム 採用担当です - note はじめまして！東急 テクノシステム 採用担当です - note note https://note.com > キャリア > 就職活動",
+    "url": "https://note.com/tokyug_recruit/n/n6b603730f1fe",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "「空調を入れる前に屋根を見ろ」――遮熱シート×空調導入で設備台数と電気代を劇的に削る新常識",
+    "url": "https://note.com/calm_peony4554",
+    "pass": 3
+   },
+   {
+    "quote": "補助金約790万円（事例）｜年間約367万円の削減効果――自家消費型太陽光発電＋蓄電池の導入モデルをご紹介",
+    "url": "https://note.com/calm_peony4554",
+    "pass": 3
+   },
+   {
+    "quote": "【12月25日締切】古い空調・ボイラーを補助金で交換しませんか？ 省エネ補助金・第5次公募のご案内",
+    "url": "https://note.com/calm_peony4554",
+    "pass": 3
+   },
+   {
+    "quote": "2027年の省エネ補助金、春を待っていては遅い！――経営者が2026年の冬から始めるべき設備投資戦略",
+    "url": "https://note.com/calm_peony4554",
+    "pass": 3
+   },
+   {
+    "quote": "2027年の省エネ補助金、春を待つと手遅れに？「2026年の冬」から始める逆算準備と失敗しない4つの鉄則",
+    "url": "https://note.com/calm_peony4554",
+    "pass": 3
+   },
+   {
+    "quote": "ひとつのモデルとして：「数千万円の設備投資」を1/2〜1/3に圧縮する｜省エネ補助金×設備更新のリアルな実績と成功の鉄則",
+    "url": "https://note.com/calm_peony4554",
+    "pass": 3
+   },
+   {
+    "quote": "東急テクノシステム～鉄道車両機器整備に関わる仕事について～｜【採用・インターンシップ】東急グループ事務局",
+    "url": "https://note.com/tokyug_recruit/n/n5855b481a0c8",
+    "pass": 3
+   },
+   {
+    "quote": "東急テクノシステム～鉄道車両機器整備に関わる仕事について～",
+    "url": "https://note.com/tokyug_recruit/n/n5855b481a0c8",
+    "pass": 3
+   },
+   {
+    "quote": "【採用・インターンシップ】東急グループ事務局",
+    "url": "https://note.com/tokyug_recruit/n/n5855b481a0c8",
+    "pass": 3
+   },
+   {
+    "quote": "私の現在の主な仕事は、お付き合いのあるお客様の車両が円滑に運用されるよう、鉄道事業者や関連会社を訪問し車両機器整備でお力になれることはないか、整備についてのご相談に乗り、当社で作業可能か検討及び提案を行っています。また、新規のお客様を開拓するため、訪問も行っています。",
+    "url": "https://note.com/tokyug_recruit/n/n5855b481a0c8",
+    "pass": 3
+   },
+   {
+    "quote": "私は入社後から営業へ異動になるまでの約5年間、現在担当している車両整備の現場に配属となり、実際に整備の仕事を行ってきました。力仕事で初めはかなり体力的に厳しいと感じることも多かったですが、経験を重ねることで女性でも十分やれる、仕事の幅を増やせると実感するようになり、やりがいを感じていました。6年目の6月に営業への異動を命じられ、最初は戸惑いもありましたが、元々所属していた部署に関連する仕事を任されることになり、今まで見えていなかった視点から自分のいた部署に関わることができ、面白さを感じています。",
+    "url": "https://note.com/tokyug_recruit/n/n5855b481a0c8",
+    "pass": 3
+   },
+   {
+    "quote": "工具を持つことが初めてに近かったので、工具の名前を覚えるところからのスタートでした。先輩に指示された工具を瞬時に選び、渡すだけのことにも緊張したのを覚えています。また、自分の体の半分くらい長さのあるトルクレンチという工具を使用することがものすごく大変で、1回「カチッ」とトルクをかけるのに初めは20分程かかりました。経験を積むうちに力の込め方や体の使い方が分かると作業スピードが上がっていき、1日に出来る作業量が増えていくのが嬉しかったのを覚えています。",
+    "url": "https://note.com/tokyug_recruit/n/n5855b481a0c8",
+    "pass": 3
+   },
+   {
+    "quote": "■入社以来、一番大変だった出来事と、どのようにして乗り越えたかを教えてください。",
+    "url": "https://note.com/tokyug_recruit/n/n5855b481a0c8",
+    "pass": 3
+   },
+   {
+    "quote": "入社後すぐに配属された車両整備部では男性ばかりの環境で仕事をしてきた方が多く、上手くコミュニケーションが取れない状況にもどかしさを感じていました。そのため作業中に聞きたいことがあっても聞きづらい、相談しにくい空気がありました。しかしこちらから積極的に話しかけて距離を詰めていき、冗談を言えるくらいの関係性を築くことで自然と乗り越えられました。",
+    "url": "https://note.com/tokyug_recruit/n/n5855b481a0c8",
+    "pass": 3
+   },
+   {
+    "quote": "【東急テクノシステム】オフィスご紹介＋冬季インターンシップのご案内｜【採用・インターンシップ】東急グループ事務局",
+    "url": "https://note.com/tokyug_recruit/n/n72dd0c90cb4b",
+    "pass": 3
+   },
+   {
+    "quote": "【東急テクノシステム】オフィスご紹介＋冬季インターンシップのご案内",
+    "url": "https://note.com/tokyug_recruit/n/n72dd0c90cb4b",
+    "pass": 3
+   },
+   {
+    "quote": "【採用・インターンシップ】東急グループ事務局",
+    "url": "https://note.com/tokyug_recruit/n/n72dd0c90cb4b",
+    "pass": 3
+   },
+   {
+    "quote": "東急テクノシステムで採用を担当しています、中田と申します。",
+    "url": "https://note.com/tokyug_recruit/n/n72dd0c90cb4b",
+    "pass": 3
+   },
+   {
+    "quote": "今回は私たちのオフィスのひとつ、「電設総合事務所」についてご紹介いたします。",
+    "url": "https://note.com/tokyug_recruit/n/n72dd0c90cb4b",
+    "pass": 3
+   },
+   {
+    "quote": "こちらの事務所には鉄道の電気系インフラ関連の工事を担当するスタッフが勤務しています。",
+    "url": "https://note.com/tokyug_recruit/n/n72dd0c90cb4b",
+    "pass": 3
+   },
+   {
+    "quote": "工事会社らしく、安全や災害防止に関する評語やポスターが張り出されています。",
+    "url": "https://note.com/tokyug_recruit/n/n72dd0c90cb4b",
+    "pass": 3
+   },
+   {
+    "quote": "事務所を訪れてくださったお客さまへの紹介用に、過去に手掛けた工事の写真も掲示しています。",
+    "url": "https://note.com/tokyug_recruit/n/n72dd0c90cb4b",
+    "pass": 3
+   },
+   {
+    "quote": "はじめまして！東急テクノシステム 採用担当です｜【採用・インターンシップ】東急グループ事務局",
+    "url": "https://note.com/tokyug_recruit/n/n6b603730f1fe",
+    "pass": 3
+   },
+   {
+    "quote": "はじめまして！東急テクノシステム 採用担当です",
+    "url": "https://note.com/tokyug_recruit/n/n6b603730f1fe",
+    "pass": 3
+   },
+   {
+    "quote": "【採用・インターンシップ】東急グループ事務局",
+    "url": "https://note.com/tokyug_recruit/n/n6b603730f1fe",
+    "pass": 3
+   },
+   {
+    "quote": "このブログでは、東急テクノシステムの事業内容や若手社員の声など、",
+    "url": "https://note.com/tokyug_recruit/n/n6b603730f1fe",
+    "pass": 3
+   },
+   {
+    "quote": "皆さんの就職活動のお役に立てる情報を採用担当がお送りします！",
+    "url": "https://note.com/tokyug_recruit/n/n6b603730f1fe",
+    "pass": 3
+   },
+   {
+    "quote": "私は東急テクノシステムで採用担当をしています、平井と申します。",
+    "url": "https://note.com/tokyug_recruit/n/n6b603730f1fe",
+    "pass": 3
+   },
+   {
+    "quote": "２０２２年に新卒として入社した新入社員です",
+    "url": "https://note.com/tokyug_recruit/n/n6b603730f1fe",
+    "pass": 3
+   },
+   {
+    "quote": "ベテランの先輩社員にご指導を受けながら、学生の皆さんに当社に少しでも興味を持っていただけるよう頑張っています。",
+    "url": "https://note.com/tokyug_recruit/n/n6b603730f1fe",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "(株) テクノシステム (@technosystemweb) / X (株) テクノシステム (@technosystemweb) / X X https://x.com > technosystemweb",
+    "url": "https://x.com/technosystemweb",
+    "pass": 3
+   },
+   {
+    "quote": "テクノシステム 【公式】 (@TechnoSALA) / X テクノシステム 【公式】 (@TechnoSALA) / X X https://x.com > technosala",
+    "url": "https://x.com/technosala",
+    "pass": 3
+   },
+   {
+    "quote": "【公式】平和 テクノシステム ｜介護・医療用機器のナースコール 【公式】平和 テクノシステム ｜介護・医療用機器のナースコール X https://x.com > heiwashizuoka",
+    "url": "https://x.com/heiwashizuoka",
+    "pass": 3
+   },
+   {
+    "quote": "423 (学園都市刊行会) on X: \" テクノシステム がなにかけったい ... 423 (学園都市刊行会) on X: \" テクノシステム がなにかけったい ... X https://x.com > @snowradish",
+    "url": "https://x.com/snowradish/status/2125961503874662904",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "東京貿易 テクノシステム /Tokyo Boeki Techno System Ltd. 東京貿易 テクノシステム /Tokyo Boeki Techno System Ltd. LinkedIn https://jp.linkedin.com > company > ttsofficial",
+    "url": "https://jp.linkedin.com/company/ttsofficial",
+    "pass": 3
+   },
+   {
+    "quote": "川田 テクノシステム （株） | LinkedIn 川田 テクノシステム （株） | LinkedIn LinkedIn https://uk.linkedin.com > 川田テクノシステム（株）",
+    "url": "https://uk.linkedin.com/company/%E5%B7%9D%E7%94%B0%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%88%E6%A0%AA%EF%BC%89?trk=ppro_cprof",
+    "pass": 3
+   },
+   {
+    "quote": "星島 規能 - 東急 テクノシステム 株式会社 - SE - LinkedIn 星島 規能 - 東急 テクノシステム 株式会社 - SE - LinkedIn LinkedIn https://jp.linkedin.com > 規能-星島-b273845b",
+    "url": "https://jp.linkedin.com/in/%E8%A6%8F%E8%83%BD-%E6%98%9F%E5%B3%B6-b273845b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "テクノシステム 株式会社 | Toyohashi-shi Aichi - Facebook テクノシステム 株式会社 | Toyohashi-shi Aichi - Facebook Facebook https://www.facebook.com > ... > Internet company",
+    "url": "https://www.facebook.com/TechnoSystemsSALA/",
+    "pass": 3
+   },
+   {
+    "quote": "東京貿易 テクノシステム 株式会社/Tokyo Boeki Techno System ... 東京貿易 テクノシステム 株式会社/Tokyo Boeki Techno System ... Facebook https://www.facebook.com > ... > Commercial & Industrial",
+    "url": "https://www.facebook.com/official.tbts.tts/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 テクノシステム | Komatsushima-shi Tokushima 株式会社 テクノシステム | Komatsushima-shi Tokushima Facebook https://www.facebook.com > technosystem1603",
+    "url": "https://www.facebook.com/technosystem1603/",
+    "pass": 3
+   },
+   {
+    "quote": "東急 テクノシステム 株式会社 - Facebook 東急 テクノシステム 株式会社 - Facebook Facebook https://www.facebook.com > ... > Transit Stop",
+    "url": "https://www.facebook.com/p/%E6%9D%B1%E6%80%A5%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-61595345095648/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.technosys.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.technosys.co.jp/business/design/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.technosys.co.jp/business/production/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.technosys.co.jp/company/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.technosys.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.technosys.co.jp/business/design/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.technosys.co.jp/business/support/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.technosys.co.jp/company/greeting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.technosys.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.technosys.co.jp/business/production/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.technosys.co.jp/wordpress/wp-content/themes/isewp/images/business/production_main.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.technosys.co.jp/wordpress/wp-content/themes/isewp/images/business/production01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.technosys.co.jp/wordpress/wp-content/themes/isewp/images/business/production02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.technosys.co.jp/wordpress/wp-content/themes/isewp/images/business/production03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.technosys.co.jp/wordpress/wp-content/themes/isewp/images/business/production04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.technosys.co.jp/wordpress/wp-content/themes/isewp/images/business/production05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.technosys.co.jp/wordpress/wp-content/themes/isewp/images/business/production05_sp.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.techno-labo.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.technosystems.co.jp/company/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kts.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokyu-techno.co.jp/about/corporate/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kts.co.jp/support/contact-product",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://recruit.technosystems.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tbts.co.jp/online-support-pr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/calm_peony4554",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tokyug_recruit/n/n5855b481a0c8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tokyug_recruit/n/n72dd0c90cb4b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/technosystemweb",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/technosala",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/heiwashizuoka",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/snowradish/status/2125961503874662904",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/ttsofficial",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/%E5%B7%9D%E7%94%B0%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%88%E6%A0%AA%EF%BC%89?trk=ppro_cprof",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/%E8%A6%8F%E8%83%BD-%E6%98%9F%E5%B3%B6-b273845b",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TechnoSystemsSALA/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/official.tbts.tts/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/technosystem1603/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/%E6%9D%B1%E6%80%A5%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-61595345095648/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/tokyug_recruit/n/n6b603730f1fe",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/technosystemweb",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "テクノシステム 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.techno-labo.com/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "http://techno-q.jp/business.php",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.zen.co.jp/",
+    "https://nihonyoki.co.jp/sisaku/",
+    "https://kakounosusume.com/product/epomold/",
+    "https://www.sm-tech.co.jp/column/prototype-small-lot/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "テクノシステム 会社概要 事業内容",
+   "results": [
+    "https://www.technosystems.co.jp/company/profile/",
+    "https://www.kts.co.jp/company",
+    "https://www.tokyu-techno.co.jp/about/corporate/",
+    "https://www.technosys.co.jp/company/overview/",
+    "https://tenshoku.mynavi.jp/company/158495/",
+    "https://www.t-s-r.co.jp/about/",
+    "https://www.nihontechno.co.jp/company_profile.php",
+    "https://technosystem.biz/com/",
+    "https://www.techno-web.co.jp/company/",
+    "https://www.technosystems.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "テクノシステム お問い合わせ メール",
+   "results": [
+    "https://www.kts.co.jp/support/contact-product",
+    "https://recruit.technosystems.co.jp/contact/",
+    "https://www.tbts.co.jp/online-support-pr/",
+    "https://tamats.co.jp/contact/",
+    "https://www.kts.co.jp/support/contact-sales",
+    "https://www.nihontechno.co.jp/support.php",
+    "https://technosystem.biz/contact/",
+    "https://technosystem.co.jp/?page_id=27",
+    "https://www.mstechno.co.jp/contact",
+    "https://www.technosystems.co.jp/inquiry/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com テクノシステム",
+   "results": [
+    "https://note.com/calm_peony4554",
+    "https://note.com/tokyug_recruit/m/meab507c05eff/hashtag/36551",
+    "https://note.com/tokyug_recruit/n/n5855b481a0c8",
+    "https://note.com/tokyug_recruit/n/n72dd0c90cb4b",
+    "https://note.com/tokyug_recruit/n/n6b603730f1fe",
+    "https://note.com/tokyug_recruit/n/n4e91cf07938c",
+    "https://note.com/tokyug_recruit/n/n4bb06f46dd90",
+    "https://note.com/tokyug_recruit/n/n92a880829301",
+    "https://note.com/tokyug_recruit/n/n84d2c3c36c2f",
+    "https://note.com/calm_peony4554/m/md18f6ec5a0bb/hashtag"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com テクノシステム",
+   "results": [
+    "https://x.com/technosystemweb",
+    "https://x.com/technosala",
+    "https://x.com/heiwashizuoka",
+    "https://x.com/snowradish/status/2125961503874662904",
+    "https://x.com/tetsudoshimbun/status/2125794729816441250",
+    "https://x.com/responsejp/status/2125801785612996912/photo/2",
+    "https://x.com/knyel_shahor/status/2125834850519376011",
+    "https://x.com/tetsudo_shimbun/status/2125797030614237425",
+    "https://x.com/sankei_train/status/2125813967159513330",
+    "https://x.com/official_tbts"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com テクノシステム",
+   "results": [
+    "https://jp.linkedin.com/company/ttsofficial",
+    "https://uk.linkedin.com/company/%E5%B7%9D%E7%94%B0%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%88%E6%A0%AA%EF%BC%89?trk=ppro_cprof",
+    "https://jp.linkedin.com/in/%E8%A6%8F%E8%83%BD-%E6%98%9F%E5%B3%B6-b273845b",
+    "https://jp.linkedin.com/in/%E9%9A%BC%E4%B8%80-%E6%9C%A8%E6%9D%91-4a9499352",
+    "https://jp.linkedin.com/in/%E8%A3%95%E6%A8%B9-%E7%9C%9E%E7%94%B0-8a532020a",
+    "https://jp.linkedin.com/in/hisaya-koinuma-a3975a218",
+    "https://jp.linkedin.com/in/takashi-kawamoto-68aa8915b",
+    "https://jp.linkedin.com/in/%E6%AD%A3%E6%A8%B9-%E7%94%B0%E4%B8%AD-4223151a5",
+    "https://jp.linkedin.com/in/mitsunori-seki-4b8786228",
+    "https://www.linkedin.com/company/teksystems"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com テクノシステム",
+   "results": [
+    "https://www.facebook.com/TechnoSystemsSALA/",
+    "https://www.facebook.com/official.tbts.tts/",
+    "https://www.facebook.com/technosystem1603/",
+    "https://www.facebook.com/p/%E6%9D%B1%E6%80%A5%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-61595345095648/",
+    "https://www.facebook.com/yuicall/",
+    "https://www.facebook.com/p/CBP-%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-100057622773103/",
+    "https://www.facebook.com/SmileTechno.JP/",
+    "https://www.facebook.com/TTSMexico/",
+    "https://m.facebook.com/profile.php?id=207621619418288",
+    "https://www.facebook.com/pages/%E6%9D%B1%E4%BA%AC%E8%B2%BF%E6%98%93%E3%83%86%E3%82%AF%E3%83%8E%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0/117745918620347"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "テクノシステム note 社長",
+   "results": [
+    "https://note.com/tokyug_recruit/n/n6b603730f1fe",
+    "https://x.com/sadaaki",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://note.jp/n/ncc37a1d4aa0b",
+    "https://note.com/natty_toucan386",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://note.techno-brain.co.jp/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.technosystems.co.jp/company/ceo/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "テクノシステム X 投稿",
+   "results": [
+    "https://x.com/technosystemweb",
+    "https://www.technosystems.co.jp/snsguideline/",
+    "https://www.nihontechno.co.jp/",
+    "https://prtimes.jp/main/html/rd/p/000000007.000064812.html",
+    "https://x.hancho.jp/",
+    "https://technosystem.co.jp/?p=4410",
+    "https://www.t-s-r.co.jp/",
+    "https://syukatsu-kaigi.jp/companies/96897/word_mouths/employee/employments/regular_employee",
+    "https://www.technosys.co.jp/",
+    "https://x.com/TechnoSALA"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式10頁／PDF・画像7件／外部25頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像7件／外部25頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式10頁／PDF・画像7件／外部25頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式10頁／PDF・画像7件／外部25頁・検索9回）"
+ }
+}

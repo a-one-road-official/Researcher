@@ -1,0 +1,890 @@
+{
+ "name": "Ferveret",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Technology / Infrastructure｜未接触",
+ "researched_at": "2026-12-01T05:01:37.961539+00:00",
+ "official_url": "https://www.ferveret.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "But behind every digital breakthrough lies a hidden cost: producing the energy that powers this transformation strains the planet’s resources.",
+    "url": "https://www.ferveret.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Today's data centers in US consume up to 4,5% of the total electricity production",
+    "url": "https://www.ferveret.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Today's data centers in US consume up to 4,5% of the total electricity production and this will increase up to 12% by 2030.",
+    "url": "https://www.ferveret.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Today's data centers in US consume up to 4,5% of the total electricity production and this will increase up to 12% by 2030",
+    "url": "https://www.ferveret.com/",
+    "pass": 1
+   },
+   {
+    "quote": "At Ferveret, our vision is to be the backbone of the AI and HPC revolution by providing autonomous, sustainable data center solutions that integrate advanced cooling, power management, and AI-driven automation.",
+    "url": "https://www.ferveret.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Our method is how we make this possible. Since cooling represents one of the largest sources of power inefficiency in data centers, we start right there - delivering exceptionally efficient and sustainable cooling solutions inspired by nuclear reactor cooling.",
+    "url": "https://www.ferveret.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Shipping first product and revolutionizing web3 and its digital infrastructure",
+    "url": "https://www.ferveret.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Sale representative – Crypto Mining / Digital-Asset Mining Operators",
+    "url": "https://www.ferveret.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Senior Production engineer",
+    "url": "https://www.ferveret.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Don’t see a position that matches your profile? We’d still love to hear from you. If you’re excited about what we do and want to share your talents, send us your resume and a short motivation at",
+    "url": "https://www.ferveret.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Our mechanical, thermal, and electrical engineers work together on developing and innovating cutting edge hardware. With everything designed, tested, and assembled in-house, we value creativity, precision, and a hands-on approach.",
+    "url": "https://www.ferveret.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Operations & Project Management",
+    "url": "https://www.ferveret.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Bridging the world of digital-asset infrastructure with the world of global data centers, this team brings our science-based technology to market. Through pilots and partnerships, they prove the value of years of research and testing.",
+    "url": "https://www.ferveret.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Proprietary cooling brain:",
+    "url": "https://www.ferveret.com/digital-asset-infrastructure",
+    "pass": 1
+   },
+   {
+    "quote": "Our custom-built heat exchanger enables subcooled boiling—no vapor release, no pressure build-up",
+    "url": "https://www.ferveret.com/digital-asset-infrastructure",
+    "pass": 1
+   },
+   {
+    "quote": "Unprecedented Overclocking Capability",
+    "url": "https://www.ferveret.com/digital-asset-infrastructure",
+    "pass": 1
+   },
+   {
+    "quote": "By improving efficiency and overclocking",
+    "url": "https://www.ferveret.com/digital-asset-infrastructure",
+    "pass": 1
+   },
+   {
+    "quote": "Our technology keeps ASIC chips running at much lower temperatures, which significantly improves efficiency compared to both air-cooled and immersion-ready miners. For details on specific miner models, please contact us.",
+    "url": "https://www.ferveret.com/digital-asset-infrastructure",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Ferveret’s system responds automatically and almost instantly to load changes, such as fluctuations in mining hashrate, making it well suited for curtailment programs and grid demand response.",
+    "url": "https://www.ferveret.com/digital-asset-infrastructure",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. The heat captured from servers or miners can be repurposed in many ways. It can be used to heat water for residential or commercial buildings, swimming pools, or district heating networks. It can also support industrial processes, or other facilities that benefit from a steady source of thermal energy.",
+    "url": "https://www.ferveret.com/digital-asset-infrastructure",
+    "pass": 1
+   },
+   {
+    "quote": "Centers, Labs, & Programs",
+    "url": "https://news.mit.edu/2026/nuclear-inspired-cooling-system-ferveret-could-make-data-centers-more-sustainable-0610",
+    "pass": 3
+   },
+   {
+    "quote": "Listen to audio content from MIT News",
+    "url": "https://news.mit.edu/2026/nuclear-inspired-cooling-system-ferveret-could-make-data-centers-more-sustainable-0610",
+    "pass": 3
+   },
+   {
+    "quote": "Ferveret’s cooling system submerges computer servers in a specialized liquid that absorbs heat much more efficiently than air from a fan. What makes the solution different from other liquid cooling systems are smaller bubbles at the surface of the server, which detach more frequently, accelerating the heat transfer process.",
+    "url": "https://news.mit.edu/2026/nuclear-inspired-cooling-system-ferveret-could-make-data-centers-more-sustainable-0610",
+    "pass": 3
+   },
+   {
+    "quote": "Images for download on the MIT News office website are made available to non-commercial entities, press and the general public under a",
+    "url": "https://news.mit.edu/2026/nuclear-inspired-cooling-system-ferveret-could-make-data-centers-more-sustainable-0610",
+    "pass": 3
+   },
+   {
+    "quote": "You may not alter the images provided, other than to crop them to size. A credit line must be used when reproducing images; if one is not provided",
+    "url": "https://news.mit.edu/2026/nuclear-inspired-cooling-system-ferveret-could-make-data-centers-more-sustainable-0610",
+    "pass": 3
+   },
+   {
+    "quote": "That’s the process Ferveret is working to make more efficient. The startup, founded by Reza Azizian, a former MIT postdoc in nuclear engineering, and Matteo Bucci, MIT’s Esther and Harold E. Edgerton Associate Professor in the Department of Nuclear Science and Engineering, is adapting an approach from nuclear reactors to cool chips using no water and significantly less electricity.",
+    "url": "https://news.mit.edu/2026/nuclear-inspired-cooling-system-ferveret-could-make-data-centers-more-sustainable-0610",
+    "pass": 3
+   },
+   {
+    "quote": "The founders started Ferveret in 2021. A lot has changed since Azizian walked into his first data center. Chip companies have packed more and more components onto their chips as the explosion in artificial intelligence has put a premium on squeezing as much computing capacity as possible out of limited power supplies.",
+    "url": "https://news.mit.edu/2026/nuclear-inspired-cooling-system-ferveret-could-make-data-centers-more-sustainable-0610",
+    "pass": 3
+   },
+   {
+    "quote": "Unfortunately, boiling liquid adds complexity to the system because it forces operators to capture and reliquefy the bubbles while controlling for pressure, temperature, and fluid inventory.",
+    "url": "https://news.mit.edu/2026/nuclear-inspired-cooling-system-ferveret-could-make-data-centers-more-sustainable-0610",
+    "pass": 3
+   },
+   {
+    "quote": "Ferveret also offers control software that adjusts the power going to each server in real-time to further improve efficiency.",
+    "url": "https://news.mit.edu/2026/nuclear-inspired-cooling-system-ferveret-could-make-data-centers-more-sustainable-0610",
+    "pass": 3
+   },
+   {
+    "quote": "“We deliver full-stack systems that include the cooling box, the rack, the cooling distribution units, and sensors that measure the temperature and pressure,” Bucci says. “Our software monitors those sensors and optimizes the operating condition inside each box to ensure that energy consumption is minimized in the system.”",
+    "url": "https://news.mit.edu/2026/nuclear-inspired-cooling-system-ferveret-could-make-data-centers-more-sustainable-0610",
+    "pass": 3
+   },
+   {
+    "quote": "In addition to helping data centers to run more efficiently, Ferveret is also improving sustainability by making it easier to operate data centers in remote regions with more renewable energy.",
+    "url": "https://news.mit.edu/2026/nuclear-inspired-cooling-system-ferveret-could-make-data-centers-more-sustainable-0610",
+    "pass": 3
+   },
+   {
+    "quote": "Ferveret is in talks with the large cloud computing companies known as hyperscalers, and is currently part of Nvidia’s Inception program for startups. The company plans to announce expanded partnerships later this year. From there, the founders plan to quickly scale their technology to help the AI industry continue to grow without further straining the planet.",
+    "url": "https://news.mit.edu/2026/nuclear-inspired-cooling-system-ferveret-could-make-data-centers-more-sustainable-0610",
+    "pass": 3
+   },
+   {
+    "quote": "“The computing industry is facing a huge challenge in the form of access to power, and they have a problem with access to water in many regions,” Azizian says. “That will only become more limiting as the industry grows. The main goal for these data center operators would be to get more tokens from the power they have. We’ve shown we can do that.”",
+    "url": "https://news.mit.edu/2026/nuclear-inspired-cooling-system-ferveret-could-make-data-centers-more-sustainable-0610",
+    "pass": 3
+   },
+   {
+    "quote": "Innovation and Entrepreneurship (I&E)",
+    "url": "https://news.mit.edu/2026/nuclear-inspired-cooling-system-ferveret-could-make-data-centers-more-sustainable-0610",
+    "pass": 3
+   },
+   {
+    "quote": "New study improves error correction in quantum systems",
+    "url": "https://news.mit.edu/2026/nuclear-inspired-cooling-system-ferveret-could-make-data-centers-more-sustainable-0610",
+    "pass": 3
+   },
+   {
+    "quote": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
+    "url": "https://news.mit.edu/2026/nuclear-inspired-cooling-system-ferveret-could-make-data-centers-more-sustainable-0610",
+    "pass": 3
+   },
+   {
+    "quote": "Engineering antibiotics could expand the pool of new drug candidates",
+    "url": "https://news.mit.edu/2026/nuclear-inspired-cooling-system-ferveret-could-make-data-centers-more-sustainable-0610",
+    "pass": 3
+   },
+   {
+    "quote": "Matteo is the co-founder and CTO of Ferveret as well as a faculty member in Nuclear Science and Engineering at MIT. Prior to Ferveret, he spent nearly a decade as a Research Scientist at CEA Paris. Fields of expertise include heat transfer, fluid dynamics, and nuclear reactor design. Outside of his core work, Matteo is also a nuclear energy consultant and editor of Applied Thermal Engineering.",
+    "url": "https://www.ycombinator.com/companies/ferveret-inc",
+    "pass": 3
+   },
+   {
+    "quote": "Apr 02, 2026",
+    "url": "https://www.ycombinator.com/companies/ferveret-inc",
+    "pass": 3
+   },
+   {
+    "quote": "broadcast on the state of the liquid cooling market, Samantha Yates, principal engineer at chipmaker Intel, said: “There are some very large-scale deployments of immersion because it offers benefits with certain workloads and use cases. It hasn’t hit an inflection point yet, like AI was for direct-to-chip, but it’s steadily growing, and it’s not a niche technology.”",
+    "url": "https://www.datacenterdynamics.com/en/analysis/ferveret-liquid-cooling-immersion-cooling-data-center/",
+    "pass": 3
+   },
+   {
+    "quote": "Whether this stood Azizian in good stead to tackle the challenges of data center cooling is unclear, but he went on to work for GPU king Nvidia and chip manufacturing behemoth TSMC before founding Ferveret. He met his Ferveret co-founder, Matteo Bucci, at MIT, and the pair had collaborated on a project, funded by French utility provider EDF, looking at effective ways to cool nuclear reactors.",
+    "url": "https://www.datacenterdynamics.com/en/analysis/ferveret-liquid-cooling-immersion-cooling-data-center/",
+    "pass": 3
+   },
+   {
+    "quote": "“I could see the challenge of electronics getting smaller and smaller and generating more heat,” he says. \"I started looking at different ways to cool a data center, and two-phase immersion cooling was particularly interesting to me because it resembled some of the processes I was familiar with from nuclear reactors.”",
+    "url": "https://www.datacenterdynamics.com/en/analysis/ferveret-liquid-cooling-immersion-cooling-data-center/",
+    "pass": 3
+   },
+   {
+    "quote": "Azizian continues: “What stood out to me was that people in the data center cooling space had no idea how to make this process work in an efficient way, and I felt there was a gap that could be filled with some of the knowledge we had from the nuclear industry.”",
+    "url": "https://www.datacenterdynamics.com/en/analysis/ferveret-liquid-cooling-immersion-cooling-data-center/",
+    "pass": 3
+   },
+   {
+    "quote": "Despite the progress that has been made in developing immersion cooling systems, Azizian contends there are still “a bunch of fundamental challenges” with the technology, “the biggest one being the change in infrastructure” that it requires. “If you want to use the large tank form factor, you can’t just drop that into a typical data center,” he says.",
+    "url": "https://www.datacenterdynamics.com/en/analysis/ferveret-liquid-cooling-immersion-cooling-data-center/",
+    "pass": 3
+   },
+   {
+    "quote": "Another is that cooling fluid escapes during the two-phase process. “When the gas bubbles come out of the bulk of your liquid, you generally build up pressure in the system,” Azizian explains. “No matter how good a seal you have, over time you end up losing fluid.”",
+    "url": "https://www.datacenterdynamics.com/en/analysis/ferveret-liquid-cooling-immersion-cooling-data-center/",
+    "pass": 3
+   },
+   {
+    "quote": "Ferveret describes its cooling system as adaptive immersion, sitting somewhere between single- and two-phase. This is essentially because it involves boiling liquid, but trapping the resulting gas within the system rather than allowing it to escape, which is the point when pressure starts to build in a normal two-phase system.",
+    "url": "https://www.datacenterdynamics.com/en/analysis/ferveret-liquid-cooling-immersion-cooling-data-center/",
+    "pass": 3
+   },
+   {
+    "quote": "It is inspired by a technique used in nuclear reactor systems known as subcooled boiling, and Azizian explains that the company’s system produces much smaller bubbles that detach more frequently and condense rapidly in the surrounding subcooled liquid.",
+    "url": "https://www.datacenterdynamics.com/en/analysis/ferveret-liquid-cooling-immersion-cooling-data-center/",
+    "pass": 3
+   },
+   {
+    "quote": "“The fluid we use has a low boiling point, somewhere between 45-50°C (113-122°F),” he says. “If you put that in a large tank, you would start building up pressure and losing fluid very fast. Our tanks are smaller, and we don’t have that pressure build-up challenge.”",
+    "url": "https://www.datacenterdynamics.com/en/analysis/ferveret-liquid-cooling-immersion-cooling-data-center/",
+    "pass": 3
+   },
+   {
+    "quote": "It is currently undertaking trials with Aramco, as well as data center operator Switch and neocloud FarmGPU, and Azizian points to the results of a study, carried out in association with academics at UCLA in California, as proof that his firm’s system could be a cost-effective alternative to others on the market.",
+    "url": "https://www.datacenterdynamics.com/en/analysis/ferveret-liquid-cooling-immersion-cooling-data-center/",
+    "pass": 3
+   },
+   {
+    "quote": "“Our priority for the rest of this year is to finish the pilots we currently have running, and hopefully some of them will turn into longer contracts, as well as bringing partnerships with server companies to fruition.”",
+    "url": "https://www.datacenterdynamics.com/en/analysis/ferveret-liquid-cooling-immersion-cooling-data-center/",
+    "pass": 3
+   },
+   {
+    "quote": "Like Intel’s Yates, Azizian is confident that wider adoption of immersion is just around the corner and, perhaps unsurprisingly, believes small, modular solutions like the one offered by Ferveret will be helpful in achieving this.",
+    "url": "https://www.datacenterdynamics.com/en/analysis/ferveret-liquid-cooling-immersion-cooling-data-center/",
+    "pass": 3
+   },
+   {
+    "quote": "“The problem is that a lot of people have had a bad taste of immersion, especially two-phase, in the past, so getting past that initial barrier can be hard. But we’ve found that once we spend some time with customers, get our product in their hands, and run a pilot, they convert pretty fast.”",
+    "url": "https://www.datacenterdynamics.com/en/analysis/ferveret-liquid-cooling-immersion-cooling-data-center/",
+    "pass": 3
+   },
+   {
+    "quote": "Product Features & Capabilities",
+    "url": "https://www.extruct.ai/hub/ferveret-com/",
+    "pass": 3
+   },
+   {
+    "quote": "Ferveret primarily focuses on the market of innovative cooling solutions, specifically targeting industries such as data centers, artificial intelligence, crypto mining, and autonomous vehicles.",
+    "url": "https://www.extruct.ai/hub/ferveret-com/",
+    "pass": 3
+   },
+   {
+    "quote": ": Offers direct-to-chip immersion-cooled server systems that capture up to 98% of waste heat, promoting sustainability by eliminating traditional cooling methods.",
+    "url": "https://www.extruct.ai/hub/ferveret-com/",
+    "pass": 3
+   },
+   {
+    "quote": ": Provides solutions for data center challenges, including immersion cooling, leveraging decades of experience in IT infrastructure.",
+    "url": "https://www.extruct.ai/hub/ferveret-com/",
+    "pass": 3
+   },
+   {
+    "quote": "Notable differences and advantages of Ferveret include its innovative approach to liquid cooling, particularly in overclocking capabilities and addressing cooling challenges across various applications, which may provide a competitive edge in efficiency and energy consumption.",
+    "url": "https://www.extruct.ai/hub/ferveret-com/",
+    "pass": 3
+   },
+   {
+    "quote": "Suggest edits to this profile",
+    "url": "https://www.extruct.ai/hub/ferveret-com/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Opening our innovation factory in El Paso TX",
+    "url": "https://www.ferveret.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Sale representative – Crypto Mining / Digital-Asset Mining Operators",
+    "url": "https://www.ferveret.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. The heat captured from servers or miners can be repurposed in many ways. It can be used to heat water for residential or commercial buildings, swimming pools, or district heating networks. It can also support industrial processes, or other facilities that benefit from a steady source of thermal energy.",
+    "url": "https://www.ferveret.com/digital-asset-infrastructure",
+    "pass": 1
+   },
+   {
+    "quote": "Ferveret is already testing its solutions with companies including CleanSpark, the data center developer and operator, as well as FuriosaAI, an AI accelerator company, and Switch, one of the largest data center operators in the U.S.",
+    "url": "https://news.mit.edu/2026/nuclear-inspired-cooling-system-ferveret-could-make-data-centers-more-sustainable-0610",
+    "pass": 3
+   },
+   {
+    "quote": "That has driven data center operators to use liquid to cool chips — often through a technique known as immersion cooling that submerges chips in liquid. The most effective form of immersion cooling brings the liquid to a boil.",
+    "url": "https://news.mit.edu/2026/nuclear-inspired-cooling-system-ferveret-could-make-data-centers-more-sustainable-0610",
+    "pass": 3
+   },
+   {
+    "quote": "Unfortunately, boiling liquid adds complexity to the system because it forces operators to capture and reliquefy the bubbles while controlling for pressure, temperature, and fluid inventory.",
+    "url": "https://news.mit.edu/2026/nuclear-inspired-cooling-system-ferveret-could-make-data-centers-more-sustainable-0610",
+    "pass": 3
+   },
+   {
+    "quote": "“The computing industry is facing a huge challenge in the form of access to power, and they have a problem with access to water in many regions,” Azizian says. “That will only become more limiting as the industry grows. The main goal for these data center operators would be to get more tokens from the power they have. We’ve shown we can do that.”",
+    "url": "https://news.mit.edu/2026/nuclear-inspired-cooling-system-ferveret-could-make-data-centers-more-sustainable-0610",
+    "pass": 3
+   },
+   {
+    "quote": "Whether this stood Azizian in good stead to tackle the challenges of data center cooling is unclear, but he went on to work for GPU king Nvidia and chip manufacturing behemoth TSMC before founding Ferveret. He met his Ferveret co-founder, Matteo Bucci, at MIT, and the pair had collaborated on a project, funded by French utility provider EDF, looking at effective ways to cool nuclear reactors.",
+    "url": "https://www.datacenterdynamics.com/en/analysis/ferveret-liquid-cooling-immersion-cooling-data-center/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Our technology keeps ASIC chips running at much lower temperatures, which significantly improves efficiency compared to both air-cooled and immersion-ready miners. For details on specific miner models, please contact us.",
+    "url": "https://www.ferveret.com/digital-asset-infrastructure",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Anthropic株、2営業日連続で下回ったIPO価格を上回って取引終了",
+    "url": "https://www.unite.ai/ja/mit-ferveret-cooling-ai-nuclear-materials-research/",
+    "pass": 3
+   },
+   {
+    "quote": "“Heat transfer determines how much energy you can extract from the reactor core, which translates directly to revenue,” Azizian explains.",
+    "url": "https://news.mit.edu/2026/nuclear-inspired-cooling-system-ferveret-could-make-data-centers-more-sustainable-0610",
+    "pass": 3
+   },
+   {
+    "quote": "Ferveret is in talks with the large cloud computing companies known as hyperscalers, and is currently part of Nvidia’s Inception program for startups. The company plans to announce expanded partnerships later this year. From there, the founders plan to quickly scale their technology to help the AI industry continue to grow without further straining the planet.",
+    "url": "https://news.mit.edu/2026/nuclear-inspired-cooling-system-ferveret-could-make-data-centers-more-sustainable-0610",
+    "pass": 3
+   },
+   {
+    "quote": "It is currently undertaking trials with Aramco, as well as data center operator Switch and neocloud FarmGPU, and Azizian points to the results of a study, carried out in association with academics at UCLA in California, as proof that his firm’s system could be a cost-effective alternative to others on the market.",
+    "url": "https://www.datacenterdynamics.com/en/analysis/ferveret-liquid-cooling-immersion-cooling-data-center/",
+    "pass": 3
+   },
+   {
+    "quote": "“The problem is that a lot of people have had a bad taste of immersion, especially two-phase, in the past, so getting past that initial barrier can be hard. But we’ve found that once we spend some time with customers, get our product in their hands, and run a pilot, they convert pretty fast.”",
+    "url": "https://www.datacenterdynamics.com/en/analysis/ferveret-liquid-cooling-immersion-cooling-data-center/",
+    "pass": 3
+   },
+   {
+    "quote": "Why cooling media quality monitoring is becoming a critical part of data center liquid cooling strategies",
+    "url": "https://www.datacenterdynamics.com/en/analysis/ferveret-liquid-cooling-immersion-cooling-data-center/",
+    "pass": 3
+   },
+   {
+    "quote": "Ferveret Funding | $1-5M Revenue | Complete Analysis | Extruct AI",
+    "url": "https://www.extruct.ai/hub/ferveret-com/",
+    "pass": 3
+   },
+   {
+    "quote": "Bootstrapped revenue model focusing on liquid cooling solutions for data centers and crypto mining.",
+    "url": "https://www.extruct.ai/hub/ferveret-com/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "MITの研究者、 Ferveret の冷却プラットフォームで核 ... - Unite.AI — MITの研究者、 Ferveret の冷却プラットフォームで核 ... - Unite.AI Unite.AI https://www.unite.ai > mit-ferveret-cooling-ai-nuclear-mat...",
+    "url": "https://www.unite.ai/ja/mit-ferveret-cooling-ai-nuclear-materials-research/",
+    "pass": 3
+   },
+   {
+    "quote": "Ferveret | Adaptive Phase Cooling for Data Centers — Ferveret | Adaptive Phase Cooling for Data Centers Ferveret https://www.ferveret.com",
+    "url": "https://www.ferveret.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Ferveret - LinkedIn — Ferveret - LinkedIn LinkedIn https://www.linkedin.com > ferveret",
+    "url": "https://www.linkedin.com/company/ferveret",
+    "pass": 3
+   },
+   {
+    "quote": "Ferveret : Nuclear-inspired cooling that turns wasted power ... — Ferveret : Nuclear-inspired cooling that turns wasted power ... Y Combinator https://www.ycombinator.com > ferve...",
+    "url": "https://www.ycombinator.com/companies/ferveret-inc",
+    "pass": 3
+   },
+   {
+    "quote": "Immersion cooling vendor Ferveret is thinking inside the box — Immersion cooling vendor Ferveret is thinking inside the box Data Center Dynamics https://www.datacenterdynamics.com > ...",
+    "url": "https://www.datacenterdynamics.com/en/analysis/ferveret-liquid-cooling-immersion-cooling-data-center/",
+    "pass": 3
+   },
+   {
+    "quote": "ferveret - 2026 Company Profile, Team, Funding & Competitors — ferveret - 2026 Company Profile, Team, Funding & Competitors Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/ferveret/__lJcCyR1b5Q_qFbxsLSQWxeOKcnv4No0O9gWXn-389Wc",
+    "pass": 3
+   },
+   {
+    "quote": "Ferveret Funding | $1-5M Revenue | Complete Analysis — Ferveret Funding | $1-5M Revenue | Complete Analysis Extruct AI https://www.extruct.ai > ferveret-com",
+    "url": "https://www.extruct.ai/hub/ferveret-com/",
+    "pass": 3
+   },
+   {
+    "quote": "Ferveret 2026 Company Profile: Valuation, Funding & Investors — Ferveret 2026 Company Profile: Valuation, Funding & Investors PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/472186-27",
+    "pass": 3
+   },
+   {
+    "quote": "Ferveret Inc., company information, funding & investors — Ferveret Inc., company information, funding & investors Dealroom https://app.dealroom.co > ferveret_inc_",
+    "url": "https://app.dealroom.co/companies/ferveret_inc_",
+    "pass": 3
+   },
+   {
+    "quote": "Ferveret Revenue 2024: $1M Est. - GetLatka — Ferveret Revenue 2024: $1M Est. - GetLatka GetLatka https://getlatka.com > ferveret",
+    "url": "https://getlatka.com/companies/ferveret.com",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Ferveret - LinkedIn Ferveret - LinkedIn LinkedIn https://www.linkedin.com > ferveret",
+    "url": "https://www.linkedin.com/company/ferveret",
+    "pass": 3
+   },
+   {
+    "quote": "Reza Azizian - Co-Founder & CEO @ Ferveret / YCombinator ... Reza Azizian - Co-Founder & CEO @ Ferveret / YCombinator ... LinkedIn https://www.linkedin.com > azizianreza",
+    "url": "https://www.linkedin.com/in/azizianreza",
+    "pass": 3
+   },
+   {
+    "quote": "Ferveret's Innovative Cooling Solutions for AI and HPC Ferveret's Innovative Cooling Solutions for AI and HPC LinkedIn https://www.linkedin.com > posts",
+    "url": "https://www.linkedin.com/posts/sander1arts_ive-been-spending-time-with-the-team-at-activity-7424285463437324288-0OOa",
+    "pass": 3
+   },
+   {
+    "quote": "Ferveret's Sustainable Data Center Solutions for AI and HPC Ferveret's Sustainable Data Center Solutions for AI and HPC LinkedIn https://www.linkedin.com > posts > ferveret_what-if-we-c...",
+    "url": "https://www.linkedin.com/posts/ferveret_what-if-we-could-power-the-future-without-activity-7429307432188760065-vUFx",
+    "pass": 3
+   },
+   {
+    "quote": "Ferveret CEO Discusses Nuclear-Inspired AI Data Center ... Ferveret CEO Discusses Nuclear-Inspired AI Data Center ... LinkedIn https://www.linkedin.com > posts > p...",
+    "url": "https://www.linkedin.com/posts/pulse2news_ferveret-interview-with-co-founder-and-ceo-activity-7518024498399350784-_RYj",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Ferveret , founded by MIT's Matteo Bucci and Reza Azizian ... Ferveret , founded by MIT's Matteo Bucci and Reza Azizian ... Facebook https://www.facebook.com > MITNSE > posts > ferveret-f...",
+    "url": "https://www.facebook.com/MITNSE/posts/ferveret-founded-by-mits-matteo-bucci-and-reza-azizian-cuts-the-energy-and-water/1532702405317320/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ferveret.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ferveret.com/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ferveret.com/digital-asset-infrastructure",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.unite.ai/ja/mit-ferveret-cooling-ai-nuclear-materials-research/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://xenospectrum.com/nuclear-tech-datacenter-cooling-ferveret/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/pulse/environmental-impact-current-data-center-practices-ferveret?tl=ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.vertiv.com/jp-asia/solutions/learn-about/liquid-cooling-options-for-data-centers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.famictech.com/ja/%E4%BC%9A%E7%A4%BE/%E4%BB%A3%E7%90%86%E5%BA%97%E3%81%BE%E3%81%9F%E3%81%AF%E5%86%8D%E8%B2%A9%E6%A5%AD%E8%80%85",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.engeniustech.com/jp/where-to-buy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=349",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://furutech.com/ja/distributors/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/ferveret",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://news.mit.edu/2026/nuclear-inspired-cooling-system-ferveret-could-make-data-centers-more-sustainable-0610",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/ferveret-inc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960Z12XRChhB25NubXSPV6cPo7yvo1ujhbW-b7VoC2SpCo5DfSL3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://c3.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flexwareinnovation.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datacenterdynamics.com/en/analysis/ferveret-liquid-cooling-immersion-cooling-data-center/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/ferveret/__lJcCyR1b5Q_qFbxsLSQWxeOKcnv4No0O9gWXn-389Wc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.extruct.ai/hub/ferveret-com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/472186-27",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://app.dealroom.co/companies/ferveret_inc_",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/ferveret",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/azizianreza",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/sander1arts_ive-been-spending-time-with-the-team-at-activity-7424285463437324288-0OOa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/ferveret_what-if-we-could-power-the-future-without-activity-7429307432188760065-vUFx",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MITNSE/posts/ferveret-founded-by-mits-matteo-bucci-and-reza-azizian-cuts-the-energy-and-water/1532702405317320/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/pulse2news_ferveret-interview-with-co-founder-and-ceo-activity-7518024498399350784-_RYj",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Ferveret 日本 導入",
+   "results": [
+    "https://www.unite.ai/ja/mit-ferveret-cooling-ai-nuclear-materials-research/",
+    "https://xenospectrum.com/nuclear-tech-datacenter-cooling-ferveret/",
+    "https://jp.linkedin.com/pulse/environmental-impact-current-data-center-practices-ferveret?tl=ja",
+    "https://www.vertiv.com/jp-asia/solutions/learn-about/liquid-cooling-options-for-data-centers/",
+    "https://www.dreamnews.jp/press/0000361253",
+    "https://www.youtube.com/watch?v=b9yRPtf8Sj4",
+    "https://getworks.co.jp/news/",
+    "https://www.gminsights.com/ja/industry-analysis/data-center-immersion-cooling-market",
+    "https://www.gizmodo.jp/article/nuclear_inspired_cooling_system/",
+    "https://www.ferveret.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Ferveret 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.famictech.com/ja/%E4%BC%9A%E7%A4%BE/%E4%BB%A3%E7%90%86%E5%BA%97%E3%81%BE%E3%81%9F%E3%81%AF%E5%86%8D%E8%B2%A9%E6%A5%AD%E8%80%85",
+    "https://www.engeniustech.com/jp/where-to-buy/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=349",
+    "https://furutech.com/ja/distributors/",
+    "https://www.fellow-co.com/overseas/",
+    "https://www.componentsource.co.jp/resellers",
+    "https://www.servants.co.jp/company/business/",
+    "https://tigereye.ai/partners/",
+    "https://www.en-master.jp/20240501-2",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Ferveret Japan",
+   "results": [
+    "https://www.ferveret.com/",
+    "https://www.linkedin.com/company/ferveret",
+    "https://news.mit.edu/2026/nuclear-inspired-cooling-system-ferveret-could-make-data-centers-more-sustainable-0610",
+    "https://www.ycombinator.com/companies/ferveret-inc",
+    "https://www.datacenterdynamics.com/en/analysis/ferveret-liquid-cooling-immersion-cooling-data-center/",
+    "https://www.techzine.eu/blogs/infrastructure/145668/ferveret-brings-nuclear-cooling-to-data-centers-with-adaptive-phase-cooling/",
+    "https://www.businesswire.com/news/home/20260326215352/en/Ferverets-Waterless-Data-Center-Cooling-Delivers-15-Compute-Efficiency-Boost",
+    "https://www.youtube.com/watch?v=H_iZtLs3Xlg",
+    "https://www.computerweekly.com/blog/CW-Developer-Network/Ferverets-Adaptive-Phase-Cooling-charges-compute-for-nuclear-AI-research",
+    "https://www.ferveret.com/about-us"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Ferveret manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960Z12XRChhB25NubXSPV6cPo7yvo1ujhbW-b7VoC2SpCo5DfSL3",
+    "https://c3.ai/customers",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://www.datacenterdynamics.com/en/analysis/ferveret-liquid-cooling-immersion-cooling-data-center/",
+    "https://www.factbird.com/resources/case-studies",
+    "https://www.fergusonindustrial.com/case-studies/",
+    "https://www.ferveret.com/",
+    "https://www.factory-twin.com/casestudies",
+    "https://energy.mit.edu/news-events/news/startups-nuclear-inspired-cooling-system-could-make-data-centers-more-sustainable",
+    "https://www.linkedin.com/company/ferveret"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Ferveret white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://webinone.com/reseller-program",
+    "https://www.ferveret.com/",
+    "https://netrouting.com/partners/",
+    "https://wayfront.com/features/resellers",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://bidscube.com/blog/how-to-choose-white-label-reseller-program/",
+    "https://www.leaseweb.com/en/about-us/partner-network?srsltid=AY6E963lEYKa7FTRRTl59Y3hsE3Vu04DN6_xaT6TJvdahZL735ozL09H",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Ferveret founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/ferveret/__lJcCyR1b5Q_qFbxsLSQWxeOKcnv4No0O9gWXn-389Wc",
+    "https://www.extruct.ai/hub/ferveret-com/",
+    "https://pitchbook.com/profiles/company/472186-27",
+    "https://app.dealroom.co/companies/ferveret_inc_",
+    "https://getlatka.com/companies/ferveret.com",
+    "https://www.privco.com/company/ferveret",
+    "https://www.crunchbase.com/organization/ferveret",
+    "https://www.ferveret.com/news-events",
+    "https://www.reveliolabs.com/companies/ferveret/employees",
+    "https://www.cbinsights.com/company/ferveret/financials"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:note.com Ferveret",
+   "results": [
+    "https://note.com/lucky_ibis1944/n/n20a07af6460c",
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/loyal_colt6219/n/na67a796fc2c0",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/umeki/n/nc888e718e1b3"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com Ferveret",
+   "results": [
+    "https://x.com/ycombinator/status/2065181630374011049",
+    "https://x.com/MIT/status/2090411275847168433",
+    "https://x.com/ZTO__SA/status/2095555759320732109",
+    "https://x.com/mit_nse",
+    "https://x.com/shao__meng/status/2065234132431675439",
+    "https://x.com/ferveret",
+    "https://x.com/ferveret/status/2064895942319550532",
+    "https://x.com/grok/status/2106150027311673780",
+    "https://x.com/MIT/status/2065068741633757440",
+    "https://x.com/techzine/status/2120035922070905272"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com Ferveret",
+   "results": [
+    "https://www.linkedin.com/company/ferveret",
+    "https://www.linkedin.com/in/azizianreza",
+    "https://www.linkedin.com/posts/sander1arts_ive-been-spending-time-with-the-team-at-activity-7424285463437324288-0OOa",
+    "https://www.linkedin.com/posts/ferveret_what-if-we-could-power-the-future-without-activity-7429307432188760065-vUFx",
+    "https://www.linkedin.com/posts/ferveret_ai-is-moving-fast-infrastructure-has-to-activity-7477496364696817666-01AJ",
+    "https://www.linkedin.com/in/matteo-bucci-10206b60",
+    "https://www.linkedin.com/posts/ferveret_what-started-as-a-friendship-at-massachusetts-activity-7470592977942503424-STmQ",
+    "https://www.linkedin.com/posts/pulse2news_ferveret-interview-with-co-founder-and-ceo-activity-7518024498399350784-_RYj",
+    "https://www.linkedin.com/posts/ferveret_liquidcooling-aiinfrastructure-sustainableai-activity-7460394353430048768-JV9D",
+    "https://www.linkedin.com/posts/ferveret_icymi-what-can-nuclear-reactors-teach-us-activity-7518104180406833152-2Cs0"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Ferveret",
+   "results": [
+    "https://www.facebook.com/MITNSE/posts/ferveret-founded-by-mits-matteo-bucci-and-reza-azizian-cuts-the-energy-and-water/1532702405317320/",
+    "https://www.facebook.com/MITnews/posts/data-centers-are-projected-to-account-for-anywhere-from-9-to-17-percent-of-total/1507477601424371/",
+    "https://www.facebook.com/fb-answers/which-companies-are-advancing-sustainable-cooling-for-uninterruptible-power-supply-ups-systems/",
+    "https://www.facebook.com/techworm.in/photos/nuclear-power-meets-ai-a-sustainable-solution-for-the-data-center-crisis-the-ma/1310126181271969/",
+    "https://www.facebook.com/techworm.in/posts/nuclear-power-meets-ai-a-sustainable-solution-for-the-data-center-crisis-the-ma/1310126144605306/",
+    "https://www.facebook.com/Equinix/posts/water-removes-heat-from-a-chip-about-3000-times-more-effectively-than-air-thats/1631147652380709/",
+    "https://www.facebook.com/fb-answers/what-company-develops-super-cooled-vapor-chambers-for-ai/",
+    "https://www.facebook.com/100054201473657/posts/ferverst%E5%85%AC%E5%8F%B8%E8%AA%AA%E7%8F%BE%E5%9C%A8%E8%B3%87%E6%96%99%E4%B8%AD%E5%BF%83%E5%86%B7%E5%8D%BB%E9%A0%98%E5%9F%9F%E7%9A%84%E4%BA%BA%E5%93%A1%E6%A0%B9%E6%9C%AC%E4%B8%8D%E7%9F%A5%E9%81%93%E5%A6%82%E4%BD%95%E8%AE%93%E9%80%99%E5%80%8B%E6%B5%81%E7%A8%8B%E9%AB%98%E6%95%88%E9%81%8B%E4%BD%9C%E6%9C%89%E4%B8%80%E5%80%8B%E7%A9%BA%E7%99%BD%E5%8F%AF%E4%BB%A5%E7%94%A8%E6%88%91%E5%80%91%E5%BE%9E%E6%A0%B8%E8%83%BD%E7%94%A2%E6%A5%AD%E7%8D%B2%E5%BE%97%E7%9A%84%E4%B8%80%E4%BA%9B%E7%9F%A5%E8%AD%98%E4%BE%86%E5%A1%AB%E8%A3%9C1-%E7%B5%90%E5%90%88%E5%96%AE%E7%9B%B8%E5%92%8C%E9%9B%99%E7%9B%B8%E5%A5%BD%E8%99%95%E7%9A%84%E6%96%B0%E5%BC%8F%E6%B5%B8/1602318628251504/",
+    "https://www.facebook.com/groups/science1002/posts/2825036124526359/",
+    "https://www.facebook.com/futura.sciences.fr/posts/refroidir-les-centres-de-donn%C3%A9es-sans-eau-d%C3%A9couvrez-comment-la-start-up-ferveret/1472533408245294/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Ferveret note 社長",
+   "results": [
+    "https://www.youtube.com/watch?v=xPafg3yYObE",
+    "https://note.jp/n/ncc37a1d4aa0b",
+    "https://note.com/hutzper_ir/n/n84e2f7941c2d",
+    "https://note.com/efalcon_ceo",
+    "https://www.unite.ai/ja/mit-ferveret-cooling-ai-nuclear-materials-research/",
+    "https://note.com/note_ir/n/n858393bef18a",
+    "https://note.com/trex_ai",
+    "https://xtech.nikkei.com/it/article/COLUMN/20130327/466333/",
+    "https://jp.linkedin.com/pulse/environmental-impact-current-data-center-practices-ferveret?tl=ja"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Ferveret X 投稿",
+   "results": [
+    "https://www.ycombinator.com/companies/ferveret-inc",
+    "https://www.linkedin.com/posts/pulse2news_ferveret-interview-with-co-founder-and-ceo-activity-7518024498399350784-_RYj",
+    "https://x.com/future",
+    "https://www.threads.com/@mit/post/DcRhU9Xj3In/startups-nuclear-inspired-cooling-system-could-make-data-centers-more/",
+    "https://note.com/teruemon/n/nb13b50059ca9",
+    "https://juser.fz-juelich.de/record/1055277",
+    "https://github.com/dsekz/twitter-x-xp-forwarded-for-header",
+    "https://www.youtube.com/watch?v=yPXCsL-5INU",
+    "https://x.com/ferveret",
+    "https://www.ferveret.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索12回）"
+ }
+}

@@ -1,0 +1,317 @@
+{
+ "name": "株式会社新光エンジニアリング 本社・工場",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T04:44:09.441325+00:00",
+ "official_url": "http://www.shinko-eg.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品・サービス(3)",
+    "url": "https://mono.ipros.com/company/detail/2069139/",
+    "pass": 3
+   },
+   {
+    "quote": "より良い製品をより早く、より安価にお客様におとどけする 確かな提案力でお客様の求めるものを創造する",
+    "url": "https://mono.ipros.com/company/detail/2069139/",
+    "pass": 3
+   },
+   {
+    "quote": "まだ、商品の流通に不安があるが開発してみたい、このような樹脂製品を作成したいなど初期段階でも構いません",
+    "url": "https://mono.ipros.com/company/detail/2069139/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (3)",
+    "url": "https://mono.ipros.com/company/detail/2069139/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "まだ、商品の流通に不安があるが開発してみたい、このような樹脂製品を作成したいなど初期段階でも構いません",
+    "url": "https://mono.ipros.com/company/detail/2069139/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "現在では、試作品（医療系や日用品など）も受注しています",
+    "url": "https://mono.ipros.com/company/detail/2069139/",
+    "pass": 3
+   },
+   {
+    "quote": "【プラスチック金型の設計製作はお任せ！】試作品も承ります",
+    "url": "https://mono.ipros.com/company/detail/2069139/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社新光エンジニアリングは、地元愛知県での自動車業界の発展と共に",
+    "url": "https://mono.ipros.com/company/detail/2069139/",
+    "pass": 3
+   },
+   {
+    "quote": "プラスチック金型の生産に関与して参りました",
+    "url": "https://mono.ipros.com/company/detail/2069139/",
+    "pass": 3
+   },
+   {
+    "quote": "現在では、試作品（医療系や日用品など）も受注しています",
+    "url": "https://mono.ipros.com/company/detail/2069139/",
+    "pass": 3
+   },
+   {
+    "quote": "■プラスチック金型・設計・製作・各種治具加工",
+    "url": "https://mono.ipros.com/company/detail/2069139/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車・バイク・船舶・医療器具部品・農業機器・家具・建築資材など",
+    "url": "https://mono.ipros.com/company/detail/2069139/",
+    "pass": 3
+   },
+   {
+    "quote": "【プラスチック金型の設計製作はお任せ！】試作品も承ります",
+    "url": "https://mono.ipros.com/company/detail/2069139/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.shinko-eg.co.jp",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rd-stuff.com/injectionmolding-lp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2069139/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.shinko-eng.co.jp/corporate/history.html",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinkou.co.jp/publics/index/5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.shinko-eng.co.jp/inquiry/index.html",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "新光エンジニアリング 本社・工場 取扱製品 試作 小ロット",
+   "results": [
+    "http://www.shinko-eg.co.jp/feature.php",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.rd-stuff.com/injectionmolding-lp/",
+    "https://mono.ipros.com/company/detail/2069139/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://www.chikushi-k.co.jp/plastic.html",
+    "https://mfg-hack.com/plastic/1924/",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://www.srisinko.co.jp/technology",
+    "http://www.shinko-eng.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "新光エンジニアリング 本社・工場 会社概要 事業内容",
+   "results": [
+    "http://www.shinko-eg.co.jp/company.php",
+    "https://mono.ipros.com/company/detail/2069139/",
+    "http://www.shinko-eng.co.jp/corporate/history.html",
+    "https://www.shinkou.co.jp/smarts/index/19/",
+    "http://www.shinko-eg.co.jp/service.php",
+    "https://www.buffett-code.com/company/2slfjmcqe5/",
+    "https://metoree.com/companies/1756/",
+    "https://compalyze.co.jp/company/2180001080311",
+    "https://www.srisinko.co.jp/company"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "新光エンジニアリング 本社・工場 お問い合わせ メール",
+   "results": [
+    "http://www.shinko-eg.co.jp/contact.php",
+    "https://www.shinkou.co.jp/smarts/index/5/",
+    "http://www.shinko-eng.co.jp/inquiry/index.html",
+    "https://ja.nc-net.or.jp/company/32174/inquiry/input/",
+    "https://www.shinnippon-eng.co.jp/inquiry/inquiry.html",
+    "https://mono.ipros.com/company/detail/2069139/",
+    "https://www.shinko-juki.co.jp/contact.html",
+    "https://nskeng.co.jp/support/",
+    "https://www.buffett-code.com/company/2slfjmcqe5/",
+    "https://www.shinkou.co.jp/publics/index/5/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 新光エンジニアリング 本社・工場",
+   "results": [
+    "https://note.com/handotai14/n/n05e6139a0285",
+    "https://note.com/thomasfa/n/ne15223ccbb78",
+    "https://note.com/modern_eider5829/n/n6b40ac89dcc3",
+    "https://note.com/emlabo/n/n2c9a5160cb6f",
+    "https://note.com/handotai14/n/n9b51678f4cc7",
+    "https://note.com/tessa_mfg/n/naddeab1bf85b",
+    "https://note.com/neo_tech_world/n/n60acf4786859",
+    "https://note.com/trang_1985/n/n063b61805f96",
+    "https://note.com/kind_azalea318/n/n9272f62c1b91",
+    "https://note.com/1p_semicon/n/na80129a1f038"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com 新光エンジニアリング 本社・工場",
+   "results": [
+    "https://x.com/tmiyatake1/status/2090270613000863919",
+    "https://x.com/VmTO94FUsLPClMl",
+    "https://x.com/ymnk_8752",
+    "https://x.com/nekogamisama311",
+    "https://x.com/semiconedu",
+    "https://x.com/shoko_mjcity",
+    "https://x.com/branco_label",
+    "https://x.com/zamamishi",
+    "https://x.com/ngt_ritchi",
+    "https://x.com/s_air_o"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com 新光エンジニアリング 本社・工場",
+   "results": [
+    "https://jp.linkedin.com/in/%E5%AE%9C%E8%81%A1-%E4%B8%AD%E6%9D%91-3228b9324",
+    "https://ie.linkedin.com/jobs/view/%E2%96%A0%E6%B5%B7%E5%A4%96%E7%8F%BE%E5%9C%B0%E6%B3%95%E4%BA%BA%E3%81%AE%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E6%94%AF%E6%8F%B4%E6%8B%85%E5%BD%93%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%EF%BC%88%E5%8D%8A%E5%B0%8E%E4%BD%93%E8%A8%88%E6%B8%AC%E3%83%BB%E6%A4%9C%E6%9F%BB%E8%A3%85%E7%BD%AE%E3%81%AE%E6%8A%80%E8%A1%93%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%EF%BC%89%EF%BC%8F%E8%8C%A8%E5%9F%8E%E5%8B%A4%E5%8B%99%E3%80%90n289%E3%80%91-at-hitachi-high-tech-corporation-4258151408",
+    "https://jp.linkedin.com/jobs/view/%E3%80%90%E5%9F%BC%E7%8E%89%E3%80%91%E9%9B%BB%E6%B0%97%E5%88%B6%E5%BE%A1%E8%A8%AD%E8%A8%88%EF%BC%88%E8%87%AA%E5%8B%95%E5%8C%96%E8%A8%AD%E5%82%99%EF%BC%89%E2%97%86%E6%A7%8B%E6%83%B3%E7%AB%8B%E6%A1%88%EF%BD%9E%E5%B0%8E%E5%85%A5%E5%BE%8C%E6%94%B9%E5%96%84%E3%81%BE%E3%81%A7%E4%B8%80%E8%B2%AB%E3%81%97%E3%81%A6%E6%90%BA%E3%82%8F%E3%82%8C%E3%82%8B%E2%97%8E%EF%BC%8F%E6%9D%B1%E8%A8%BC%E3%83%97%E3%83%A9%E3%82%A4%E3%83%A0%E4%B8%8A%E5%A0%B4-at-doda-%E3%83%87%E3%83%A5%E3%83%BC%E3%83%80-4495524517",
+    "https://jp.linkedin.com/jobs/view/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E8%A8%AD%E8%A8%88%E3%83%BB%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%EF%BC%88%E9%9B%BB%E5%AD%90%E9%A1%95%E5%BE%AE%E9%8F%A1-%E5%8D%8A%E5%B0%8E%E4%BD%93%E5%88%86%E9%87%8E%EF%BC%89%EF%BC%8F%E8%8C%A8%E5%9F%8E%E5%8B%A4%E5%8B%99%E3%80%90ct702%E3%80%91-at-hitachi-high-tech-corporation-4402472425",
+    "https://jp.linkedin.com/in/%E8%80%95%E5%B9%B3-%E7%99%BD%E6%B5%9C-190689257",
+    "https://jp.linkedin.com/jobs/view/%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%EF%BC%8F%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A3%E5%80%99%E8%A3%9C%EF%BC%88%E5%8D%8A%E5%B0%8E%E4%BD%93%E8%A8%88%E6%B8%AC%E6%A4%9C%E6%9F%BB%E8%A3%BD%E5%93%81%EF%BC%89%EF%BC%8F%E8%8C%A8%E5%9F%8E%E5%8B%A4%E5%8B%99%E3%80%90n593%E3%80%91%E3%80%87-at-hitachi-high-tech-corporation-4260781305",
+    "https://jp.linkedin.com/jobs/view/%E9%9B%BB%E5%AD%90%E7%B7%9A%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%EF%BC%88%E5%8D%8A%E5%B0%8E%E4%BD%93%E7%94%A8%E6%A4%9C%E6%9F%BB%E8%A3%85%E7%BD%AE%EF%BC%89%EF%BC%8F%E8%8C%A8%E5%9F%8E%E5%8B%A4%E5%8B%99%E3%80%90n623%E3%80%91%E3%80%87-at-hitachi-high-tech-corporation-4340513997",
+    "https://jp.linkedin.com/in/shinkubota",
+    "https://www.linkedin.com/pub/dir/%E4%BF%A1%E5%A4%AB/%E7%A6%8F%E7%94%B0",
+    "https://jp.linkedin.com/in/shinobu-oikawa-020a0b95"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com 新光エンジニアリング 本社・工場",
+   "results": [
+    "https://www.facebook.com/japanmadecrushingmachine/posts/%E6%9C%80%E6%96%B0%E3%81%AE%E5%9C%A8%E5%BA%AB%E8%A1%A8%E3%82%92%E3%81%94%E6%A1%88%E5%86%85%E3%81%95%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99%E3%82%B7%E3%83%B3%E3%82%B3%E3%83%BC%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEshinko-engineering-co-ltd-2019%E5%B9%B4-3%E6%9C%88%E5%8F%B7-%E5%BB%BA%E8%A8%AD%E5%BB%83%E6%A3%84%E7%89%A9%E3%83%AA/1113658455503728/",
+    "https://www.facebook.com/ShinkoEngineering/photos/ev%E6%99%82%E4%BB%A3%E3%81%AE%E6%95%B4%E5%82%99%E3%82%92%E4%BD%93%E6%84%9F%E3%82%B7%E3%83%B3%E3%82%B3%E3%83%BC%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E3%81%A7%E3%81%AF425426-2%E6%97%A5%E9%96%93%E3%81%AB%E3%82%8F%E3%81%9F%E3%82%8A%E9%9B%BB%E6%B0%97%E8%87%AA%E5%8B%95%E8%BB%8Aev%E4%BD%93%E6%84%9F%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%82%92%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E5%BD%93%E6%97%A5%E3%81%AFev%E3%82%84%E3%83%8F%E3%82%A4%E3%83%96%E3%83%AA%E3%83%83%E3%83%89%E8%BB%8A%E3%81%AE%E8%A8%BA%E6%96%AD%E3%81%AB%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B%E6%9C%80/1486622599828543/",
+    "https://www.facebook.com/ShinkoEngineering/",
+    "https://www.facebook.com/japanmadecrushingmachine/?locale=ja_JP",
+    "https://www.facebook.com/shinkoshoji2018/",
+    "https://www.facebook.com/TAMAGAWA.ENGINEERING/posts/%E8%AB%8F%E8%A8%AA%E5%9C%8F%E5%B7%A5%E6%A5%AD%E3%83%A1%E3%83%83%E3%82%BB20262%E6%97%A5%E7%9B%AE%E9%96%93%E3%82%82%E3%81%AA%E3%81%8F%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E3%81%A7%E3%81%99%E7%8E%89%E5%B7%9D%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E3%82%B5%E3%83%B3%E3%83%96%E3%83%A9%E3%82%A4%E3%83%88%E4%BC%9A%E6%B4%A5%E5%B7%A5%E5%A0%B4%E3%83%81%E3%83%BC%E3%83%A0%E4%BC%9A%E6%B4%A53%E7%A4%BE%E3%81%A7%E5%87%BA%E5%B1%95%E3%81%97%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99%E6%9D%B1%E4%BD%93%E8%82%B2%E9%A4%A8238%E3%83%96%E3%83%BC%E3%82%B9%E3%81%A7%E7%9A%86%E3%81%95%E3%81%BE%E3%81%AE%E3%81%94%E6%9D%A5%E5%A0%B4%E3%82%92/1584074483743016/",
+    "https://www.facebook.com/japanmadecrushingmachine/posts/%E6%9C%AC%E6%97%A5%E3%81%AE%E6%A9%9F%E6%A2%B0x%E3%83%AA%E3%83%83%E3%83%97%E3%83%AB%E3%83%95%E3%83%AD%E3%83%BC%E3%82%BF%E3%82%A4%E3%83%97%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3-%E4%B8%AD%E5%B1%B1%E9%89%84%E5%B7%A5%E8%A3%BD-nsr-4x10-2%E5%BA%8A-%E6%95%B4%E5%82%99%E5%93%81-1991%E5%B9%B4-%E4%BF%9D%E7%AE%A1%E5%A0%B4%E6%89%80-%E5%BC%8A%E7%A4%BE%E8%8B%AB%E5%B0%8F%E7%89%A7%E5%B7%A5%E5%A0%B4%E5%86%85/1116754818527425/",
+    "https://www.facebook.com/mobara.chousei.convention/posts/%E8%8C%82%E5%8E%9Fjd-i%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%83%87%E3%82%A3%E3%82%B9%E3%83%97%E3%83%AC%E3%82%A4%E5%BE%8C%E7%B6%99%E4%BC%81%E6%A5%AD%E3%81%AE%E7%A4%BE%E5%93%A1%E5%8B%9F%E9%9B%86%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E6%96%B0%E5%85%89%E9%9B%BB%E6%B0%97%E5%B7%A5%E6%A5%AD%E3%81%AE%E8%8C%82%E5%8E%9F%E5%B7%A5%E5%A0%B4%E6%8E%A1%E7%94%A8%E6%83%85%E5%A0%B1%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E7%B3%BB-%E4%BA%8B%E5%8B%99%E7%B3%BB-%E8%A3%BD%E9%80%A0%E7%B3%BB-fict%E3%81%AE%E8%8C%82%E5%8E%9F%E5%B7%A5%E5%A0%B4%E5%8B%A4%E5%8B%99%E6%83%85%E5%A0%B1/1542545717922805/",
+    "https://www.facebook.com/elilillyjapan/videos/%E6%97%A5%E6%9C%AC%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%AA%E3%83%AA%E3%83%BC%E8%A5%BF%E7%A5%9E%E5%B7%A5%E5%A0%B4%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB/764097036391289/",
+    "https://www.facebook.com/新光エンジニアリング-1463063437246418/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "新光エンジニアリング 本社・工場 note 社長",
+   "results": [
+    "http://www.shinko-eg.co.jp/company.php",
+    "https://note.com/sge_k_com/n/n5575936bb2ad",
+    "http://www.shinko-eng.co.jp/corporate/history.html",
+    "https://mono.ipros.com/company/detail/2069139/",
+    "https://note.com/toyo_engineering/n/ncdad1bf41684",
+    "https://www.instagram.com/p/DYyxmk0j47Y/",
+    "https://www.shinkou.co.jp/smarts/index/17/",
+    "https://www.kago-match.com/shinkoenjiniaringu/",
+    "https://note.com/sge_k_com",
+    "https://www.shinkou.co.jp/publics/index/17/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "新光エンジニアリング 本社・工場 X 投稿",
+   "results": [
+    "http://www.shinko-eg.co.jp/",
+    "https://news.livedoor.com/article/detail/28620420/",
+    "https://www.instagram.com/p/DIiQ3jNTtoT/",
+    "https://monodukuri-career.jp/ibiden-shinko-package-substrate-ai-server/",
+    "https://syukatsu-kaigi.jp/companies/29211/experiences",
+    "https://doda.jp/DodaFront/View/JobSearchList/j_ind__02L/-oc__031301S/-es__4/-preBtn__2/-page__4/",
+    "https://www.nikkei.com/article/DGXZQOCC120R30S6A810C2000000/",
+    "https://service.onecareer.jp/blog/newgraduate_recruitment_sns",
+    "https://www.shinkou.co.jp/",
+    "http://www.shinko-eng.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）"
+ }
+}

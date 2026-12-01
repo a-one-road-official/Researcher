@@ -1,0 +1,1248 @@
+{
+ "name": "Demodesk",
+ "aliases": [],
+ "context": "旧営業リスト｜Sales Enablement｜リマイン1",
+ "researched_at": "2026-12-01T05:19:33.449273+00:00",
+ "official_url": "https://demodesk.com",
+ "identified_by": "given",
+ "profile": {
+  "料金": [
+   {
+    "label": "料金の概要",
+    "value": "14日間はカードなしで試用可能。Captureは1人月29ユーロ、年払いの月額は25ユーロ。Coaching & AIは同59ユーロ・49ユーロです。",
+    "url": "https://www.chinouken.com/tools/demodesk",
+    "pass": 3
+   },
+   {
+    "label": "選定時の料金",
+    "value": "営業ユーザー、会議・録画・AI機能、契約構成。営業向け会議、画面共有、コーチング、AI記録、管理機能は個別見積。",
+    "url": "https://www.chinouken.com/tools/demodesk",
+    "pass": 3
+   },
+   {
+    "label": "料金プラン",
+    "value": "6 種類（無料プラン記載なし）",
+    "url": "https://my-best.ai/ai-tools/demodesk/",
+    "pass": 3
+   },
+   {
+    "label": "料金",
+    "value": "Coaching & AIプラン 無料／AIクレジット 無料",
+    "url": "https://my-best.ai/ai-tools/demodesk/",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$248,000",
+    "url": "https://prospeo.io/c/demodesk-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$8,000,000",
+    "url": "https://prospeo.io/c/demodesk-revenue",
+    "pass": 3
+   },
+   {
+    "label": "3. Seed Round",
+    "value": "23-Oct-2019    Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/268424-92",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Isartorplatz 8, Munich, Bavaria 80331, DE",
+    "url": "https://prospeo.io/c/demodesk-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2018",
+    "url": "https://prospeo.io/c/demodesk-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "AI sales coaching and meeting intelligence for revenue teams. Demodesk records every sales call, coaches your reps, updates your CRM, and drafts follow-ups. GDPR-native, built in Germany.",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Renewal confirmed. Alex is aligned on terms and wants extra seats for his revenue team before signing. Pricing came up twice and landed well both times. Next step is an updated quote with the seats added.",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Great speaking today. I’ve added the extra seats for your revenue team to the updated quote, and pricing stays flat through the renewal term.",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Tracks action items and deal progress",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Prepare my external meetings",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "From onboarding to close rates, see what changes when admin stops eating selling time and learnings compound.",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "The automated summaries provided clear and concise follow-ups, making the process much smoother. Now, advisors are able to fully engage with customers, knowing that the system handles the administrative side efficiently.",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Senior Product Manager, CLARK Switzerland",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Demodesk has completely transformed how we work, saving us 50% of follow-up time, making team coaching a breeze with AI insights, and simplifying onboarding.",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Performance improvements come from closer and more effective coaching, enabled through call recordings and transcripts, resulting in faster response times and more detailed follow-ups.",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "The SC1 close rate has improved, mainly because meetings are significantly better structured with Demodesk.",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Game changer for the sales data and the translation challenge. We use Demodesk's AI chat to prepare for closing meetings and understand prospect blockers.",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "GDPR compliant from day one, built in Germany for the DACH region and the EU — the highest privacy standards on the market. The compliance guardrails are already in the product, so rollout for works councils and DPOs takes days, not quarters.",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Retention and access control.",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Configurable retention policies, role-based access, and full audit logging — certified to ISO 27001:2022.",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "The team is quite small but we are resuming hiring",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "What would pricing look like for 50 seats?",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "What does onboarding usually look like?",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Can you break down the pricing tiers?",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Is onboarding included in that price?",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Is it GDPR compliant?",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Demodesk is an AI sales agent platform that records conversations, updates CRMs, coaches reps, and rescues at-risk deals. Built in Germany, GDPR-native, ISO 27001 certified.",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Capture starts at EUR 25/user/month on annual billing (EUR 29 monthly). Coaching & AI is EUR 49/user/month annual (EUR 59 monthly). Enterprise is custom and required at 30+ licenses. Viewer seats are free on every plan.",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Where is my data stored, and is Demodesk GDPR compliant?",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Your data stays on EU servers (Azure Frankfurt), never trains AI models, and never crosses the Atlantic. Demodesk is GDPR-native and certified to ISO 27001:2022, with configurable retention policies, role-based access, and full audit logging.",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "30ライセンス以上は個別見積のEnterpriseが必要です",
+    "url": "https://www.chinouken.com/tools/demodesk",
+    "pass": 3
+   },
+   {
+    "quote": "Demodesk Pricing: Plans & Features (2026)",
+    "url": "https://www.chinouken.com/tools/demodesk",
+    "pass": 3
+   },
+   {
+    "quote": "GDPR・ISO27001に準拠し、記録範囲・閲覧範囲を細かく制御できます",
+    "url": "https://my-best.ai/ai-tools/demodesk/",
+    "pass": 3
+   },
+   {
+    "quote": "Older Mac with an Intel processor?",
+    "url": "https://demodesk.ai/downloads",
+    "pass": 3
+   },
+   {
+    "quote": "AI sales coaching and meeting intelligence for revenue teams. Demodesk records every sales call, coaches your reps, updates your CRM, and drafts follow-ups. GDPR-native, built in Germany.",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Renewal confirmed. Alex is aligned on terms and wants extra seats for his revenue team before signing. Pricing came up twice and landed well both times. Next step is an updated quote with the seats added.",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Great speaking today. I’ve added the extra seats for your revenue team to the updated quote, and pricing stays flat through the renewal term.",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Tracks action items and deal progress",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Prepare my external meetings",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "From onboarding to close rates, see what changes when admin stops eating selling time and learnings compound.",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "The automated summaries provided clear and concise follow-ups, making the process much smoother. Now, advisors are able to fully engage with customers, knowing that the system handles the administrative side efficiently.",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Senior Product Manager, CLARK Switzerland",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Demodesk has completely transformed how we work, saving us 50% of follow-up time, making team coaching a breeze with AI insights, and simplifying onboarding.",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Performance improvements come from closer and more effective coaching, enabled through call recordings and transcripts, resulting in faster response times and more detailed follow-ups.",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "The SC1 close rate has improved, mainly because meetings are significantly better structured with Demodesk.",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Game changer for the sales data and the translation challenge. We use Demodesk's AI chat to prepare for closing meetings and understand prospect blockers.",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "GDPR compliant from day one, built in Germany for the DACH region and the EU — the highest privacy standards on the market. The compliance guardrails are already in the product, so rollout for works councils and DPOs takes days, not quarters.",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Retention and access control.",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Configurable retention policies, role-based access, and full audit logging — certified to ISO 27001:2022.",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "The team is quite small but we are resuming hiring",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "What would pricing look like for 50 seats?",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "What does onboarding usually look like?",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Can you break down the pricing tiers?",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Is onboarding included in that price?",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Is it GDPR compliant?",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Demodesk is an AI sales agent platform that records conversations, updates CRMs, coaches reps, and rescues at-risk deals. Built in Germany, GDPR-native, ISO 27001 certified.",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Capture starts at EUR 25/user/month on annual billing (EUR 29 monthly). Coaching & AI is EUR 49/user/month annual (EUR 59 monthly). Enterprise is custom and required at 30+ licenses. Viewer seats are free on every plan.",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Where is my data stored, and is Demodesk GDPR compliant?",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Your data stays on EU servers (Azure Frankfurt), never trains AI models, and never crosses the Atlantic. Demodesk is GDPR-native and certified to ISO 27001:2022, with configurable retention policies, role-based access, and full audit logging.",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Budget is approved for the Q3 rollout. Their security team needs to sign off before contracts go out.",
+    "url": "https://demodesk.ai/recorder",
+    "pass": 3
+   },
+   {
+    "quote": "Take it off, set it on the table, and press record. It captures the conversation on its own, and you sync it to the Demodesk app later.",
+    "url": "https://demodesk.ai/recorder",
+    "pass": 3
+   },
+   {
+    "quote": "No signal, no Wi-Fi, no problem. It has room for days of recordings, so everything stays on the device until you’re back online.",
+    "url": "https://demodesk.ai/recorder",
+    "pass": 3
+   },
+   {
+    "quote": "On iOS, privacy restrictions prevent the Demodesk app from recording phone calls directly. That’s where the physical recorder comes in: attached to your phone, it captures both your voice and the person on the other end. The app then uploads the recording to Demodesk.",
+    "url": "https://demodesk.ai/recorder",
+    "pass": 3
+   },
+   {
+    "quote": "No. The recorder works fully offline and stores the conversation on the device. Connect it to the Demodesk app once you are back online and the recording uploads from there.",
+    "url": "https://demodesk.ai/recorder",
+    "pass": 3
+   },
+   {
+    "quote": "You’ll need a Demodesk account to upload recordings and use features such as AI summaries, CRM sync, and coaching. You don’t need an account to join the waitlist. We’ll share device pricing and plan details before orders open.",
+    "url": "https://demodesk.ai/recorder",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by revenue teams across Europe",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by revenue teams across Europe",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Demodesk Success Stories - Trusted by 20k+ Users | Demodesk",
+    "url": "https://demodesk.ai/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing & Industrial Goods",
+    "url": "https://demodesk.ai/customers",
+    "pass": 3
+   },
+   {
+    "quote": "remberg's industrial SaaS sales team uses Demodesk AI Assistant and AI Coach to save 5-10 minutes per call, ramp new reps faster, and feed customer insight to marketing and product.",
+    "url": "https://demodesk.ai/customers",
+    "pass": 3
+   },
+   {
+    "quote": "remberg's industrial SaaS sales team uses Demodesk AI Assistant and AI Coach to save 5-10 minutes per call, ramp new reps faster, and feed customer insight to marketing and product.",
+    "url": "https://demodesk.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "🔹 Used by fast-growing B2B sales teams, consulting firms, and industrial sales organizations",
+    "url": "https://prospeo.io/c/demodesk-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "AI sales coaching and meeting intelligence for revenue teams. Demodesk records every sales call, coaches your reps, updates your CRM, and drafts follow-ups. GDPR-native, built in Germany.",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Renewal confirmed. Alex is aligned on terms and wants extra seats for his revenue team before signing. Pricing came up twice and landed well both times. Next step is an updated quote with the seats added.",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Great speaking today. I’ve added the extra seats for your revenue team to the updated quote, and pricing stays flat through the renewal term.",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by revenue teams across Europe",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "VP Revenue, OMR Reviews",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Demodesk is an AI sales platform for European teams: recording, instant coaching, and CRM automation with EU-native data protection. Gong is a revenue intelligence platform built around analytics and forecasting dashboards for enterprise teams. Choose Demodesk if you want AI doing the work, not showing dashboards. Choose Gong if you need deep analytics across 500+ reps.",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "AI sales coaching and meeting intelligence for revenue teams. Demodesk records every sales call, coaches your reps, updates your CRM, and drafts follow-ups. GDPR-native, built in Germany.",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Renewal confirmed. Alex is aligned on terms and wants extra seats for his revenue team before signing. Pricing came up twice and landed well both times. Next step is an updated quote with the seats added.",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Great speaking today. I’ve added the extra seats for your revenue team to the updated quote, and pricing stays flat through the renewal term.",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Trusted by revenue teams across Europe",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "VP Revenue, OMR Reviews",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Demodesk is an AI sales platform for European teams: recording, instant coaching, and CRM automation with EU-native data protection. Gong is a revenue intelligence platform built around analytics and forecasting dashboards for enterprise teams. Choose Demodesk if you want AI doing the work, not showing dashboards. Choose Gong if you need deep analytics across 500+ reps.",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "It sits on the back of the phone you already carry, iPhone or Android, and stays out of the way.",
+    "url": "https://demodesk.ai/recorder",
+    "pass": 3
+   },
+   {
+    "quote": "hyrise recorded 546 training sessions in six months. 97.6% now carry a transcript and AI summary, so quality review is the default instead of a sample.",
+    "url": "https://demodesk.ai/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Concrete numbers from teams who replaced post-call admin with revenue, cleaned up the CRM, and coached every rep on every call.",
+    "url": "https://demodesk.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "hyrise recorded 546 training sessions in six months. 97.6% now carry a transcript and AI summary, so quality review is the default instead of a sample.",
+    "url": "https://demodesk.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Demodesk Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/demodesk-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Demodesk",
+    "url": "https://prospeo.io/c/demodesk-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/demodesk-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Sales teams are overwhelmed with admin work, scattered insights, and inconsistent coaching. Reps spend hours updating CRMs, writing follow-ups, and tracking deals—slowing down pipeline velocity and costing businesses millions in lost revenue.",
+    "url": "https://prospeo.io/c/demodesk-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/demodesk-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/demodesk-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Demodesk?",
+    "url": "https://prospeo.io/c/demodesk-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Demodesk generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/demodesk-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/demodesk-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/demodesk-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Demodesk have?",
+    "url": "https://prospeo.io/c/demodesk-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/demodesk-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Demodesk has 42 total employees.",
+    "url": "https://pitchbook.com/profiles/company/268424-92",
+    "pass": 3
+   },
+   {
+    "quote": "What is Demodesk’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/268424-92",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Demodesk is",
+    "url": "https://pitchbook.com/profiles/company/268424-92",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Add what Demodesk hears on every call to your email, calendar and CRM, then ask any question about your deals and get the answer in seconds.",
+    "url": "https://demodesk.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Grab any booking link and paste it straight into your email or chat",
+    "url": "https://demodesk.ai/downloads",
+    "pass": 3
+   },
+   {
+    "quote": "Add what Demodesk hears on every call to your email, calendar and CRM, then ask any question about your deals and get the answer in seconds.",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/demodesk-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/268424-92",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "日本語UI、日本語入力・出力の品質、日本国内での請求と実運用は未検証です",
+    "url": "https://www.chinouken.com/tools/demodesk",
+    "pass": 3
+   },
+   {
+    "quote": "Demodeskの公式サイトに日本語ページはありますか？",
+    "url": "https://www.chinouken.com/tools/demodesk",
+    "pass": 3
+   },
+   {
+    "quote": "公式サイトを取得しましたが、日本語ページは確認できていません",
+    "url": "https://www.chinouken.com/tools/demodesk",
+    "pass": 3
+   },
+   {
+    "quote": "画面や入出力の日本語の扱いは、冒頭の「日本語で使う前に」を見てください",
+    "url": "https://www.chinouken.com/tools/demodesk",
+    "pass": 3
+   },
+   {
+    "quote": "Demodeskの料金は日本円でいくらからですか？",
+    "url": "https://www.chinouken.com/tools/demodesk",
+    "pass": 3
+   },
+   {
+    "quote": "機能・提供形態・料金の公開情報を記録し、操作結果や日本語品質は評価していません",
+    "url": "https://www.chinouken.com/tools/demodesk",
+    "pass": 3
+   },
+   {
+    "quote": "実際の性能、使い勝手、日本からの契約可否は未検証です",
+    "url": "https://www.chinouken.com/tools/demodesk",
+    "pass": 3
+   },
+   {
+    "quote": "掲載・記事制作の案内（English / 日本語）",
+    "url": "https://www.chinouken.com/tools/demodesk",
+    "pass": 3
+   },
+   {
+    "quote": "Demodeskとは 料金（1人月€25〜）・無料試用・日本語対応 — 知能圏",
+    "url": "https://www.chinouken.com/tools/demodesk",
+    "pass": 3
+   },
+   {
+    "quote": "日本語表示が自然で、抵抗なく使えました",
+    "url": "https://my-best.ai/ai-tools/demodesk/",
+    "pass": 3
+   },
+   {
+    "quote": "AIツールの情報を、日本のユーザーに向けて紹介しませんか",
+    "url": "https://my-best.ai/ai-tools/demodesk/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Demodeskとは？ | 機能や料金、導入事例をご紹介【キャプテラ】 — Demodeskを実際に使用したユーザーのレビューから、製品の機能や価格、メリットデメリットをご覧いただけます。類似製品との比較も簡単、ぴったりのSaaSが見つかるはず！",
+    "url": "https://www.capterra.jp/software/180493/demodesk",
+    "pass": 3
+   },
+   {
+    "quote": "Demodeskとは 料金・無料試用・日本語対応 — 知能圏 — 公式はデモ・評価の導線を案内し、無料枠の固定値は公開ページで確認できない。公式サイトに日本語ページなし。DemodeskはDemodeskが提供する営業デモと会議の自動化です。ブラウザ共有、デモ環境、会議記録、AI要約・コーチングを扱う。",
+    "url": "https://www.chinouken.com/tools/demodesk",
+    "pass": 3
+   },
+   {
+    "quote": "Demodeskとは｜料金・機能・評判｜MY-BEST.AI — Oct 18, 2026 · DemodeskはAIが事務処理を代行し、営業活動に専念できる環境を提供します。 Demodeskのデメリット・導入前の注意点 無料プランの提供は本文の料金情報では確認できません。 導入前に費用感を公式サイトで確認しておきましょう。",
+    "url": "https://my-best.ai/ai-tools/demodesk/",
+    "pass": 3
+   },
+   {
+    "quote": "Demodesk - ガイド＆料金プラン • aiagit — Demodeskは、会話のリスニング、会議の録音、リアルタイムコーチングを通じて面倒な営業タスクを自動化するためにAIエージェントを使用します。このシステムは通話を自動的に記録し、CRMを更新し、フォローアップ案を作成するため、営業チームが商談のクロージングに完全に集中できるよう ...",
+    "url": "https://www.aiagit.com/ja/tool/demodesk",
+    "pass": 3
+   },
+   {
+    "quote": "Demodesk は、Stripe App Marketplace の自動化で月末締めを迅速化 — Demodesk は、Stripe App Marketplace から経路ソリューションの DATEV エクスポートアプリを導入して、月末のワークフローを自動化しました。",
+    "url": "https://stripe.com/jp/customers/demodesk",
+    "pass": 3
+   },
+   {
+    "quote": "Demodesk: AI Meeting Assistant for Sales Teams — You Didn’t Get Into Sales to Do Admin AI sales coaching and meeting intelligence for revenue teams. Demodesk records every sales call, coaches your reps, updates your CRM, and drafts follow-ups. GDPR-native, built in Germany.",
+    "url": "https://demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Download Demodesk: Mobile, Desktop, Chrome & AI Apps — Get Demodesk on every device. Record sales calls on iOS and Android, capture Zoom and Teams meetings and dictate into any app on Mac and Windows, schedule from Chrome, and query your conversations in ChatGPT, Claude, or any MCP client.",
+    "url": "https://demodesk.ai/downloads",
+    "pass": 3
+   },
+   {
+    "quote": "Demodesk: AI Meeting Assistant for Sales Teams — Demodesk is an AI sales platform for European teams: recording, instant coaching, and CRM automation with EU-native data protection. Gong is a revenue intelligence platform built around analytics and forecasting dashboards for enterprise teams.",
+    "url": "https://web.demodesk.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Demodesk — Welcome back Sign in to use Demodesk Sign in with Google",
+    "url": "https://demodesk.com/manage/auth/login",
+    "pass": 3
+   },
+   {
+    "quote": "Demodesk Recorder — Great conversations. Anywhere you go. — Capture both sides of phone calls and conversations in person. Connect to Demodesk for transcripts, summaries, CRM updates, and coaching. Join the recorder waitlist.",
+    "url": "https://demodesk.ai/recorder",
+    "pass": 3
+   },
+   {
+    "quote": "Demodesk - 全製品 — Demodeskは営業ワークフローを自動化し、実践的なインサイトを明確にし、より良い成果を導きます。",
+    "url": "https://mifar.net/ja/tools/demodesk",
+    "pass": 3
+   },
+   {
+    "quote": "Demodesk Success Stories - Trusted by 20k+ Users — Oct 23, 2026 · See how sales teams in energy, manufacturing, wholesale, insurance and software use Demodesk to record every customer conversation, on site, on the phone and on video.",
+    "url": "https://demodesk.ai/customers",
+    "pass": 3
+   },
+   {
+    "quote": "How sales teams sell more with Demodesk | Demodesk — Oct 23, 2026 · How remberg saves 5-10 minutes per sales meeting with Demodesk remberg's industrial SaaS sales team uses Demodesk AI Assistant and AI Coach to save 5-10 minutes per call, ramp new reps faster, and feed customer insight to marketing and product.",
+    "url": "https://demodesk.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Demodesk achieves faster prospecting and 2 hours ... — Demodesk - Customer Case Study Demodesk, a sales meeting software company, needed a more efficient outbound strategy because reps were spending too much time manually researching prospects and entering data into the CRM. To solve this, Demodesk turned to ZoomInfo to help streamline prospecting and provide data-driven insights, incl",
+    "url": "https://www.casestudies.com/company/zoominfo/case-study/demodesk-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Demodesk B2B Case Studies & Customer Successes — Demodesk is the first entirely cloud-based communication platform that lets you share your screen through a dedicated virtual desktop. They redefine screen sharing for Sales and Success teams, make conferencing painless and automate scheduling & preparation to help you sell more and increase customer retention.",
+    "url": "https://www.casestudies.com/company/demodesk",
+    "pass": 3
+   },
+   {
+    "quote": "Demodesk case study | Outbound Catalyst — Demodesk, a Y Combinator-backed AI meeting intelligence platform, partnered with us to build a scalable outbound motion without hiring SDR headcount. The engagement generated qualified pipeline within weeks while requiring minimal internal time.",
+    "url": "https://outboundcatalyst.com/case-studies/demodesk",
+    "pass": 3
+   },
+   {
+    "quote": "Demodesk – Industry Ranking & Company Valuation – 2026 — Demodesk’s team and funding include estimated revenue of $1.5M, team of around 10+ employees, based in San Francisco, helping drive core operations.",
+    "url": "https://compworth.com/company/demodesk",
+    "pass": 3
+   },
+   {
+    "quote": "Demodesk Revenue, Funding & Valuation - prospeo.io — Demodesk has revenue of $5,200,000, estimated valuation of $16,700,000, $8,000,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/demodesk-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Demodesk 2026 Company Profile: Valuation, Funding & Investors ...Demodesk - 2025 Company Profile, Team, Funding & Competitors ...Demodesk Revenue 2024: $3.1M Est. - LATKADemodesk — Company Profile & Funding | Indexed.vcDemodesk Financing History - aVenture Research — Demodesk FAQs When was Demodesk founded? Demodesk was founded in 2017. Where is Demodesk headquartered? Demodesk is headquartered in",
+    "url": "https://pitchbook.com/profiles/company/268424-92",
+    "pass": 3
+   },
+   {
+    "quote": "Demodesk - 2025 Company Profile, Team, Funding & Competitors ...Demodesk Revenue 2024: $3.1M Est. - LATKADemodesk — Company Profile & Funding | Indexed.vcDemodesk Financing History - aVenture Research — Oct 19, 2025 · Demodesk is a series A company based in San Francisco (United States), founded in 2017 by Alex Popp and Veronika Riederle. It operates as an AI sales platform boosting revenue throug",
+    "url": "https://tracxn.com/d/companies/demodesk/__EpVFX8PEud38IUc6DbATVZucCDSSv_DYEzyckXb7ijQ",
+    "pass": 3
+   },
+   {
+    "quote": "Demodesk Revenue 2024: $3.1M Est. - LATKA — Oct 17, 2024 · Demodesk 2024 estimated revenue: $3.1M (up from $2.2M in 2023). 100 customers, 21 employees. Industry: Team Collaboration Software. Updated Oct 17, 2024.",
+    "url": "https://getlatka.com/companies/demodesk",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【2026年版】高品質な製品デモ動画メーカーおすすめ5選 Jan 13, 2026 · 3. Demodesk Demodeskは、シームレスでインタラクティブなデモを必要とする営業チーム向けのトップクラスの製品デモソフトです。 完全にブラウザ上で動作するため、見込み客はダウンロード不要ですぐに参加できます。",
+    "url": "https://note.com/imobie_jp/n/nd6d2d8ff5840",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【2026年版】高品質な製品デモ動画メーカーおすすめ5選｜iMobie Inc.",
+    "url": "https://note.com/imobie_jp/n/nd6d2d8ff5840",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年版】高品質な製品デモ動画メーカーおすすめ5選",
+    "url": "https://note.com/imobie_jp/n/nd6d2d8ff5840",
+    "pass": 3
+   },
+   {
+    "quote": "今日、多くのB2Bバイヤーは営業担当と話す前に自分でリサーチを行い、すぐに価値を確認したいと考えています。だからこそ、製品デモソフト（",
+    "url": "https://note.com/imobie_jp/n/nd6d2d8ff5840",
+    "pass": 3
+   },
+   {
+    "quote": "）はこれまで以上に重要になっています。ダウンロードや通話なしで、見込み顧客がシンプルかつインタラクティブに製品を試せるようにしてくれます。",
+    "url": "https://note.com/imobie_jp/n/nd6d2d8ff5840",
+    "pass": 3
+   },
+   {
+    "quote": "調査によると、静的な画像からインタラクティブなデモに切り替えることで、サインアップが1.7倍以上増加する可能性があります。最適なツールを選べるように、2026年におすすめの製品デモソフト5選をまとめました。どれも、差別化してより速くコンバージョンにつなげるために作られたツールです。",
+    "url": "https://note.com/imobie_jp/n/nd6d2d8ff5840",
+    "pass": 3
+   },
+   {
+    "quote": "は、よくある画面録画ツールではありません。面倒な動画編集をせずに、短時間で美しくプロ品質の製品デモ動画を作るために設計されています。スタートアップの創業者、マーケター、営業担当、あるいは「製品がどう動くか」を見せたい人にとって、煩雑な作業をすべて肩代わりしてくれます。",
+    "url": "https://note.com/imobie_jp/n/nd6d2d8ff5840",
+    "pass": 3
+   },
+   {
+    "quote": "ウェブカメラやナレーションあり／なしで画面を録画するだけで、FocuSeeが自動で仕上げてくれます。滑らかなズームイン、マウスのハイライト、アニメーションのクリック効果まで、イマイチな録画を高コンバージョンにつながる情報的で目を引く動画へと変えてくれます。",
+    "url": "https://note.com/imobie_jp/n/nd6d2d8ff5840",
+    "pass": 3
+   },
+   {
+    "quote": "驚くほど使いやすく、初心者や忙しいチームに最適",
+    "url": "https://note.com/imobie_jp/n/nd6d2d8ff5840",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Demodesk (@demodesk) / X 1 379 Demodesk @demodesk Oct 28, 2024 Product Update ⭐ We just launched another major update for AI meeting classification: You can now achieve better results and select from an expanded list of categories, including the new 'Follow-Up' for late-stage sales engagements. #conversationintelligence #salesai 1",
+    "url": "https://x.com/demodesk",
+    "pass": 3
+   },
+   {
+    "quote": "Demodesk (@demodesk) / X With Demodesk Assist, you get immediate access to user guides for tools like Salesforce, Hubspot and Outreach! We're also constantly updating and creating new guides.",
+    "url": "https://x.com/demodesk",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Demodesk - LinkedIn Demodesk | 11,306 followers on LinkedIn. 🚀 AI Sales Agents that analyze conversations, fill CRM, coach reps on autopilot, and provide GTM insights | 🚀 AI Sales Agents That Help Teams Sell ...",
+    "url": "https://www.linkedin.com/company/demodesk",
+    "pass": 3
+   },
+   {
+    "quote": "Demodesk - LinkedIn Demodesk Product - Recording and Transcription Record conversations, automate CRM updates, write follow-ups, track deal risks, and generate more revenue—without the manual work.",
+    "url": "https://www.linkedin.com/products/demodesk/",
+    "pass": 3
+   },
+   {
+    "quote": "Demodesk - LinkedIn Demodesk | 11,340 followers on LinkedIn. 🚀 AI Sales Agents that analyze conversations, fill CRM, coach reps on autopilot, and provide GTM insights | 🚀 AI Sales Agents That Help Teams Sell Smarter, Faster Sales teams are overwhelmed with admin work, scattered insights, and inconsistent coaching. Reps spend hours updating CRMs, writing follow-ups, and tracking deals—slowing down ",
+    "url": "https://ca.linkedin.com/company/demodesk",
+    "pass": 3
+   },
+   {
+    "quote": "Alina Stöhr – Demodesk | LinkedInElvin B. - Senior Software Engineer at Demodesk | LinkedInIntroducing Demodesk – The intelligent meeting platform for ...Demodesk Jobs in Worldwide (21,000+ Open Roles) | LinkedIn I'm the CRO at Demodesk (YC W19), where we're building AI that takes over the sales work… · Berufserfahrung: Demodesk · Ausbildung: Otto-Friedrich-Universität Bamberg · Ort: München · 500",
+    "url": "https://de.linkedin.com/in/alinastoehr",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Demodesk - FacebookWhat is Demodesk Assist? Here’s a sneak peak ... - FacebookIntroducing the new customer meeting experience with Demodesk ...Demo Desk مكتب ديمو | Tripoli - FacebookEXCITING NEWS TIME!!! We’re launching Demodesk Assist - the ...We have exciting news! We just launched our Meeting ...Demodesk - We're so grateful to the 99 amazing Demodesk ... At Demodesk, every call is an opportuni",
+    "url": "https://www.facebook.com/demodeskcom/",
+    "pass": 3
+   },
+   {
+    "quote": "What is Demodesk Assist? Here’s a sneak peak ... - Facebook May 2, 2023 · What is Demodesk Assist? Here’s a sneak peak! Assist is an AI-powered virtual assistant for revenue teams. It is the most effective way to get your sales reps to adopt existing & new processes without sacrificing selling time.",
+    "url": "https://www.facebook.com/demodeskcom/videos/what-is-demodesk-assist-heres-a-sneak-peak-assist-is-an-ai-powered-virtual-assis/244249478261958/",
+    "pass": 3
+   },
+   {
+    "quote": "Introducing the new customer meeting experience with Demodesk ... What is Demodesk Assist? Here’s a sneak peak! Assist is an AI-powered virtual assistant for revenue teams. It is the most effective way to get your sales reps to adopt existing & new processes without sacrificing selling time. By converting information into bite-size cards directly in the tools that your reps are using, they can hav",
+    "url": "https://www.facebook.com/demodeskcom/videos/introducing-the-new-customer-meeting-experience-with-demodesk-better-experience-/460987048642195/",
+    "pass": 3
+   },
+   {
+    "quote": "Demo Desk مكتب ديمو | Tripoli - Facebook لطلب ادخلي موقعنا الان🔻 https://demodesk.ezone.ly +2 Ril Mstfi and 15 others 16 2 Demo Desk مكتب ديمو 5d الساعة الذكية من ديمو دسك⭐️ اضافة مهمة لغرفة النوم او المكتب☀️ ساعة تتفاعل معك💕 يمكن ضبطها لتحكم ...",
+    "url": "https://www.facebook.com/p/Demo-Desk-مكتب-ديمو-100087790737953/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://demodesk.ai/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.capterra.jp/software/180493/demodesk",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chinouken.com/tools/demodesk",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://my-best.ai/ai-tools/demodesk/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aiagit.com/ja/tool/demodesk",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/IFS_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://demodesk.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cosmetecjapan.com/english/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://demodesk.ai/downloads",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://web.demodesk.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://demodesk.ai/recorder",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://demodesk.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://demodesk.ai/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/zoominfo/case-study/demodesk-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/demodesk",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/demodesk",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/demodesk-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/268424-92",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/demodesk/__EpVFX8PEud38IUc6DbATVZucCDSSv_DYEzyckXb7ijQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/imobie_jp/n/nd6d2d8ff5840",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/demodesk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/demodesk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/demodesk/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/demodesk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/alinastoehr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/demodeskcom/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/demodeskcom/videos/what-is-demodesk-assist-heres-a-sneak-peak-assist-is-an-ai-powered-virtual-assis/244249478261958/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/demodeskcom/videos/introducing-the-new-customer-meeting-experience-with-demodesk-better-experience-/460987048642195/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Demo-Desk-مكتب-ديمو-100087790737953/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/demodesk",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Demodesk 日本 導入",
+   "results": [
+    "https://www.capterra.jp/software/180493/demodesk",
+    "https://www.chinouken.com/tools/demodesk",
+    "https://my-best.ai/ai-tools/demodesk/",
+    "https://www.aiagit.com/ja/tool/demodesk",
+    "https://stripe.com/jp/customers/demodesk",
+    "https://moge.ai/ja/product/demodesk",
+    "https://demodesk.ai/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Demodesk 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/IFS_(企業)",
+    "https://demodesk.ai/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.cosmetecjapan.com/english/",
+    "https://www.ndec.com/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Demodesk Japan",
+   "results": [
+    "https://demodesk.ai/downloads",
+    "https://web.demodesk.ai/",
+    "https://demodesk.com/manage/auth/login",
+    "https://demodesk.ai/recorder",
+    "https://mifar.net/ja/tools/demodesk",
+    "https://www.capterra.jp/software/180493/demodesk",
+    "https://ecosystem.hubspot.com/ja/marketplace/listing/ai-meeting-tools-by-demodesk"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Demodesk manufacturing customer case study",
+   "results": [
+    "https://demodesk.ai/customers",
+    "https://demodesk.ai/case-studies",
+    "https://www.casestudies.com/company/zoominfo/case-study/demodesk-customer-case-study",
+    "https://www.casestudies.com/company/demodesk",
+    "https://outboundcatalyst.com/case-studies/demodesk",
+    "https://www.featuredcustomers.com/vendor/demodesk/case-studies",
+    "https://www.oysterhr.com/case-studies/demodesk"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Demodesk white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.rubrik.com/partners",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Demodesk founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/demodesk",
+    "https://prospeo.io/c/demodesk-revenue",
+    "https://pitchbook.com/profiles/company/268424-92",
+    "https://tracxn.com/d/companies/demodesk/__EpVFX8PEud38IUc6DbATVZucCDSSv_DYEzyckXb7ijQ",
+    "https://getlatka.com/companies/demodesk",
+    "https://indexed.vc/companies/demodesk",
+    "https://aventure.vc/companies/demodesk-munich-de/fundraising"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Demodesk",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/imobie_jp/n/nd6d2d8ff5840",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/quirky_hosta1908/n/nd6d649b7840e",
+    "https://note.com/taida_reizi/n/nce434b91bd49",
+    "https://note.com/tsukune64__/n/ncd50947830b8"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Demodesk",
+   "results": [
+    "https://x.com/demodesk",
+    "https://x.com/",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://about.x.com/en",
+    "https://jf.x.com/images/media-preview/2095828865230979258",
+    "https://help.x.com/en",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Demodesk",
+   "results": [
+    "https://www.linkedin.com/company/demodesk",
+    "https://www.linkedin.com/products/demodesk/",
+    "https://ca.linkedin.com/company/demodesk",
+    "https://de.linkedin.com/in/alinastoehr",
+    "https://ge.linkedin.com/in/ohmycthulhu",
+    "https://www.linkedin.com/pulse/introducing-demodesk-intelligent-meeting-platform-remote-james-ski",
+    "https://www.linkedin.com/jobs/demodesk-jobs-worldwide"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Demodesk",
+   "results": [
+    "https://www.facebook.com/demodeskcom/",
+    "https://www.facebook.com/demodeskcom/videos/what-is-demodesk-assist-heres-a-sneak-peak-assist-is-an-ai-powered-virtual-assis/244249478261958/",
+    "https://www.facebook.com/demodeskcom/videos/introducing-the-new-customer-meeting-experience-with-demodesk-better-experience-/460987048642195/",
+    "https://www.facebook.com/p/Demo-Desk-مكتب-ديمو-100087790737953/",
+    "https://www.facebook.com/demodeskcom/videos/exciting-news-timewere-launching-demodesk-assist-the-ai-powered-virtual-assistan/1576578709483038/",
+    "https://www.facebook.com/demodeskcom/posts/were-so-grateful-to-the-99-amazing-demodesk-customers-whove-left-us-g2-reviews-w/818011599990604/",
+    "https://www.facebook.com/demodeskcom/videos/we-have-exciting-newswe-just-launched-our-meeting-background-librarya-whole-coll/999557257643581/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Demodesk note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://demodesk.ai/help/everything-about-the-demodesk-notetaker",
+    "https://demodesk.ai/",
+    "https://beamstart.com/@veronika-wax-17291900877496",
+    "https://theorg.com/org/demodesk/org-chart/veronika-wax",
+    "https://demodesk.com/manage/auth/login",
+    "https://the-shashi.com/tse/5243/ceo/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Demodesk X 投稿",
+   "results": [
+    "https://x.com/demodesk",
+    "https://demodesk.ai/",
+    "https://demodesk.com/manage/auth/login",
+    "https://demodesk.com/manage/auth/register",
+    "https://demodesk.ai/help/getting-started",
+    "https://www.instagram.com/demodesk/",
+    "https://demodesk.ai/help/api-integrations"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）"
+ }
+}

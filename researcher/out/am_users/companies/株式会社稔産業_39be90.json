@@ -1,0 +1,550 @@
+{
+ "name": "株式会社稔産業",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T05:04:23.210015+00:00",
+ "official_url": "https://www.minorusangyo.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社 [本社事務所]",
+    "value": "〒566-0035 大阪府摂津市鶴野2丁目10番12号 TEL：072-632-7378 FAX:072-652-2728 Add：2-10-12　Tsuruno Settu City Osaka 566-0035 Japan Tel:+81-072-632-7378 Fax:+81-072-652-2728",
+    "url": "https://www.minorusangyo.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "label": "大阪営業所 [本社工場]",
+    "value": "〒566-0064 大阪府摂津市鳥飼中2丁目1-24 TEL：072-653-7378 FAX:072-653-7379 Add：2-1-24　Torikai Naka Settu City Osaka 566-0064 Japan Tel:+81-072-653-7378 Fax:+81-072-653-7379",
+    "url": "https://www.minorusangyo.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒566-0035 大阪府摂津市鶴野２丁目１０番１２号 TEL：072-632-7378 FAX：072-652-2728",
+    "url": "https://www.minorusangyo.co.jp/access/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒566-0064 大阪府摂津市鳥飼中２丁目１番２４号 TEL：072-653-7378 FAX：072-653-7379",
+    "url": "https://www.minorusangyo.co.jp/access/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒630-8013 奈良県奈良市三条大路１丁目１０－１０ タカハシ第3ビル TEL：0742-32-2500 FAX：0742-32-2501",
+    "url": "https://www.minorusangyo.co.jp/access/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒816-0921 福岡県大野城市仲畑２丁目６－３８ TEL 092-558-1015 FAX 092-558-1016",
+    "url": "https://www.minorusangyo.co.jp/access/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒899-5116 鹿児島県霧島市隼人町内407番地 TEL 0995-44-8087 FAX 0995-44-8088",
+    "url": "https://www.minorusangyo.co.jp/access/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "奈良営業所",
+    "value": "〒630-8013 奈良市三条大路１丁目１０－１０ TEL：0742-32-2500 FAX：0742-32-2501 Add：1-10-10 Sanjo Oji Nara City Nara  630-8013 Japan Tel：+81-742-32-2500 Fax：+81-742-32-2501",
+    "url": "https://www.minorusangyo.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "label": "福岡営業所",
+    "value": "〒816-0921 福岡県大野城市仲畑２丁目６－３８ TEL：092-558-1015 FAX：092-558-1016 Add：2-6-38 Nakahata Onojo City Fukuoka  816-0921 Japan Tel：+81-92-558-1015 Fax：+81-792-558-1016",
+    "url": "https://www.minorusangyo.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "label": "鹿児島工場",
+    "value": "〒899-5116 鹿児島県霧島市隼人町内407番地 TEL：0995-44-8087 FAX:0995-44-8088 Add：407　Hayatocho Uchi Kirishima City Kagoshima 899-5116 Japan Tel:+81-0995-44-8087 Fax:+81-0995-44-8088",
+    "url": "https://www.minorusangyo.co.jp/company/profile/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代　表　者",
+    "value": "田畑　稔之",
+    "url": "https://www.minorusangyo.co.jp/company/profile/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "３０名",
+    "url": "https://www.minorusangyo.co.jp/company/profile/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "半導体・医療・工作機・一般産業機械などの各種精密部品加工 各種産業機械・設計・製作メンテナンス 産業用機械・工具・その他工場用機械の販売 工作機　新品・中古機販売 絶縁素材・カーボン素材　製作・販売 産業用関連商品　輸入販売 産業用関連商品　開発・販売 農産物　生産・輸入・販売",
+    "url": "https://www.minorusangyo.co.jp/company/profile/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品毎に適した方法を選択し、内製、協力工場など、最適な方法・地域・工場を選択し対応いたします",
+    "url": "https://www.minorusangyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "本製品は、昔から医療分野で使用されている紫外線殺菌灯の技術を使用しています",
+    "url": "https://www.minorusangyo.co.jp/works/air-ocean/",
+    "pass": 1
+   },
+   {
+    "quote": "紫外線は直接人体に触れると、悪影響を及ぼす事から、本製品は、開口部を有しながらも紫外線が漏れない特殊構造で製作されております",
+    "url": "https://www.minorusangyo.co.jp/works/air-ocean/",
+    "pass": 1
+   },
+   {
+    "quote": "日本のものづくりで鍛えられた我が社のノウハウを詰め込んだ製品です",
+    "url": "https://www.minorusangyo.co.jp/works/air-ocean/",
+    "pass": 1
+   },
+   {
+    "quote": "詳しくは、下記製品ページを参照下さい",
+    "url": "https://www.minorusangyo.co.jp/news/news20201201/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "旋盤（丸物）、縦・横マシンニング（板・角物）、溶接製缶、板金、樹脂等",
+    "url": "https://www.minorusangyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種・小ロットから量産まで、表面処理を含め一貫加工！（様々な材質・加工方法に対応いたします",
+    "url": "https://www.minorusangyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "機械装置用部品 自動車用部品 素材は、アルミ・ステンレス・スチール・ブラスチックなど様々な材質に対応します",
+    "url": "https://www.minorusangyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤（丸物）、縦・横マシンニング（板・角物）、溶接製缶、板金、樹脂等 大物／小物／微細加工を一貫して受注できます",
+    "url": "https://www.minorusangyo.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "素材は、アルミ・ステンレス・スチール・ブラスチックなど様々な材質に対応します",
+    "url": "https://www.minorusangyo.co.jp/works/machining_sample/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "株式会社稔産業 – 金属加工・大物加工・長尺加工等の機械加工から、機械装置の試作施工、単品から量産まで、様々なニーズにお応えします",
+    "url": "https://www.minorusangyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "機械装置の構想設計・組立・電気配線・据付・改造工事、メンテナンス、試作施工、単品から量産まで",
+    "url": "https://www.minorusangyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種・小ロットから量産まで、表面処理を含め一貫加工！（様々な材質・加工方法に対応いたします",
+    "url": "https://www.minorusangyo.co.jp/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "蓄積したノウハウは多岐にわたり、半導体、医療、工作機、一般産業施設などの各種精密部品加工、各種産業設備の構想設計、工具、その他工場用機器の販売、工作機、新品／中古販売 絶縁素材、カーボン素材製作／販売 産業用関連商品輸入販売、開発・販売、農産物生産・輸入・販売など約１００社の協力会社での体制で対応いたします",
+    "url": "https://www.minorusangyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "機械装置用部品 自動車用部品 素材は、アルミ・ステンレス・スチール・ブラスチックなど様々な材質に対応します",
+    "url": "https://www.minorusangyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "電子部品製造機械 組立ライン 組立装置ロボット 検査装置 部品寸法測定装置 資料請求・御見積などお気軽にお問い合せ下さい お問...",
+    "url": "https://www.minorusangyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体・医療・工作機・一般産業機械などの各種精密部品加工",
+    "url": "https://www.minorusangyo.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "2007年10月 機械装置組立業務開始（半導体装置メーカー）",
+    "url": "https://www.minorusangyo.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社稔産業は、創業から最先端の設備による金属加工のノウハウを蓄積し、2007年には、半導体メーカーなどの機械装置組立業務を開始し、医療、工作機や産業用設備の設計、組立、メンテナンスまで一貫して提供できる体制をととのえてまいりました",
+    "url": "https://www.minorusangyo.co.jp/company/message/",
+    "pass": 1
+   },
+   {
+    "quote": "本製品は、昔から医療分野で使用されている紫外線殺菌灯の技術を使用しています",
+    "url": "https://www.minorusangyo.co.jp/works/air-ocean/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.minorusangyo.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minorusangyo.co.jp/business/machining/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minorusangyo.co.jp/business/examination/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minorusangyo.co.jp/company/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minorusangyo.co.jp/business_category/machining/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minorusangyo.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minorusangyo.co.jp/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minorusangyo.co.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minorusangyo.co.jp/business/machinery/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minorusangyo.co.jp/business/recycle/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minorusangyo.co.jp/business_category/machinery/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minorusangyo.co.jp/business_category/recycle/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minorusangyo.co.jp/company/message/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minorusangyo.co.jp/company/risk-management/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minorusangyo.co.jp/business/partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minorusangyo.co.jp/works/machining_sample/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minorusangyo.co.jp/works/machinery_sample/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minorusangyo.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minorusangyo.co.jp/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minorusangyo.co.jp/works/air-ocean/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minorusangyo.co.jp/news/news20201201/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minorusangyo.co.jp/business_category/network/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minorusangyo.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.xfinity.com/email",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://login.xfinity.com/login",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.xfinity.com/support/articles/how-to-access-email-account",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://signin.quicken.com/signin?client_id=vanilla_sso&response_type=jwt&redirect_uri=https://community.quicken.com/entry/connect/JWTSSO",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://community.quicken.com/discussion/7967601/updated-10-28-25-fidelity-migration",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://community.quicken.com/discussion/7967624/unable-to-find-an-option-for-connecting-to-fidelity-net-benefits",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/in/abcamacho",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/bryant-armenta-b35075385",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/nick-lopez-a52a9824",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "稔産業 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.xfinity.com/email",
+    "https://login.xfinity.com/login",
+    "https://www.xfinity.com/support/articles/how-to-access-email-account",
+    "https://login.xfinity.com/login?r=commercial&s=oauth&rm=2&client_id=modesto-my-account-web&reqId=847d3a84-754f-44f4-b1ed-d140c73bb196",
+    "https://clear.comcast.net/",
+    "https://www.comcastnow.com/.auth/login/aad/callback",
+    "https://business.comcast.com/account/dashboard/?cid=ILC-DIGADOPT-accountmanagement-signin",
+    "https://www.xfinity.com/account",
+    "https://forums.xfinity.com/conversations/email/how-do-i-access-my-comcastnet-email-account/684c935610321c7b58a42f00",
+    "https://www.xfinity.com/support/articles/sign-in-to-customer-central"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "稔産業 会社概要 事業内容",
+   "results": [
+    "https://community.quicken.com/discussion/7966414/new-fidelity-connection-method-service-unavailable-message-edited",
+    "https://community.quicken.com/discussion/7967601/updated-10-28-25-fidelity-migration",
+    "https://community.quicken.com/discussion/7967624/unable-to-find-an-option-for-connecting-to-fidelity-net-benefits",
+    "https://community.quicken.com/discussion/7966462/fidelity-transactions-not-downloading-to-quicken-classic-on-windows",
+    "https://community.quicken.com/discussion/7970443/fidelity-netbenefits-unidentified-security-issue",
+    "https://community.quicken.com/discussion/7950707/experience-using-quicken-with-fidelity-investment-accounts",
+    "https://community.quicken.com/discussion/7976045/how-to-fix-one-step-update-for-fidelity-netbenefits",
+    "https://community.quicken.com/discussion/7967285/unable-to-log-into-fidelity-netbenefits-after-migration",
+    "https://community.quicken.com/discussion/7944492/issue-with-tracking-method-simple-fidelity-netbenefits-double-value-of-account",
+    "https://community.quicken.com/discussion/7965464/updated-5-6-26-fidelity-updates"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "稔産業 お問い合わせ メール",
+   "results": [
+    "https://www.linkedin.com/in/abcamacho",
+    "https://www.linkedin.com/in/bryant-armenta-b35075385",
+    "https://www.linkedin.com/in/nick-lopez-a52a9824",
+    "https://www.linkedin.com/in/fatima-beatriz-monrroy-lobos-02a282277",
+    "https://www.linkedin.com/in/freddy-martinez-75935a237",
+    "https://www.linkedin.com/in/jennifer-stanton-05202026b",
+    "https://www.linkedin.com/in/enrique-guerrero-13684871",
+    "https://www.manutd.com/",
+    "https://store.manutd.com/en-gb/p/manchester-united-2526-third-jersey-kids-4526",
+    "https://www.manutd.com/en/news/man-utd-incredible-academy-landmark-reaches-89-years"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:note.com 稔産業",
+   "results": [
+    "https://combinepdf.com/",
+    "https://combinepdf.com/fr/",
+    "https://combinepdf.com/pt/",
+    "https://combinepdf.com/es/",
+    "https://combinepdf.com/id/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 5
+  },
+  {
+   "query": "site:x.com 稔産業",
+   "results": [
+    "https://www.thesaurus.com/browse/readiness",
+    "https://www.merriam-webster.com/thesaurus/readiness",
+    "https://www.vocabulary.com/dictionary/readiness",
+    "https://www.dictionary.com/browse/readiness",
+    "https://www.definitions.net/definition/READINESS",
+    "https://www.merriam-webster.com/dictionary/readiness",
+    "https://dictionary.cambridge.org/dictionary/english/readiness",
+    "https://dictionary.cambridge.org/us/dictionary/english/readiness",
+    "https://www.thefreedictionary.com/readiness",
+    "https://dictionary.apa.org/readiness"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:linkedin.com 稔産業",
+   "results": [
+    "https://en.wikipedia.org/wiki/Amazon_(company)",
+    "https://www.amazon.com/stores/Homepage/page/1C97BE5A-7354-49E3-828D-1A49B8513E5E",
+    "https://www.facebook.com/Amazon/",
+    "https://www.amazon.com/",
+    "https://hiring.amazon.com/",
+    "https://amc.amazon.com/",
+    "https://music.amazon.com/",
+    "https://pharmacy.amazon.com/",
+    "https://www.amazon.jobs/",
+    "https://hiring.amazon.com/locations"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com 稔産業",
+   "results": [
+    "https://www.amazon.com/b?node=13524068011",
+    "https://www.amazon.com/cybermonday",
+    "https://www.parents.com/best-early-amazon-black-friday-toy-deals-2026-12250517",
+    "https://nypost.com/2026/11/29/shopping/35-cyber-monday-toy-deals-for-everyone-on-the-nice-list/",
+    "https://www.jungle.deals/p/amazons-best-deals-toys-games",
+    "https://www.rallytakesthetrain.com/gift-guides/best-black-friday-gifts-for-kids",
+    "https://www.aboutamazon.com/news/retail/amazon-black-friday-cyber-monday-deals-2026",
+    "https://www.countryliving.com/life/kids-pets/g69308172/black-friday-toy-deals-sales-november-2025/",
+    "https://www.aboutamazon.com/amazon-cyber-monday-deals",
+    "https://nymag.com/strategist/article/best-cyber-monday-kids-deals-2026.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "稔産業 note 社長",
+   "results": [
+    "https://www.justanswer.com/software/uw5lg-gmail-login-blocked-by-gemini-ai-prompt.html",
+    "https://support.google.com/mail/answer/12095?hl=en&co=GENIE.Platform=Desktop",
+    "https://support.google.com/accounts/answer/32040",
+    "https://www.justanswer.com/email/mccd8-can-t-gmail-old-phone-number-connected.html",
+    "https://www.justanswer.com/email/6einy-someone-a-stranger-using-gmail-email.html",
+    "https://support.google.com/mail/answer/8494?hl=pt-BR&co=GENIE.Platform=Desktop",
+    "https://support.google.com/mail/answer/8494?hl=en-GB&co=GENIE.Platform=Desktop",
+    "https://www.justanswer.com/email/6v4ao-arrows-check-next-50-messages-gone.html",
+    "https://support.google.com/contacts/answer/2753077?hl=en&co=GENIE.Platform=iOS",
+    "https://support.google.com/mail/?hl=de"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "稔産業 X 投稿",
+   "results": [
+    "https://www.smbc.co.jp/hojin/magazine/accounting/about-purchasing-card.html",
+    "https://www.saisoncard.co.jp/credictionary/bussinesscard/purchasing-20210303.html",
+    "https://biz.moneyforward.com/biz-pay/basic/1840/",
+    "https://up-sider.com/media/card/097/",
+    "https://www.keihi.com/column/65013/",
+    "https://go.invoy.jp/how-to-invoice/purchasing-card-basics/",
+    "https://www.smbc-card.com/hojin/lineup/purchasingcard.jsp"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式23頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式23頁／PDF・画像0件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式23頁／PDF・画像0件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式23頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

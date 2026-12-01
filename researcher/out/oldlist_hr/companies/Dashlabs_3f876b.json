@@ -1,0 +1,922 @@
+{
+ "name": "Dashlabs",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜AI送信済み",
+ "researched_at": "2026-12-01T05:16:42.673813+00:00",
+ "official_url": "https://dashlabs.ai",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "2. Seed Round",
+    "value": "01-Dec-2021    Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/463291-12",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Clinics processing 50–5,000+ patients per day",
+    "url": "https://www.dashlabs.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Dashlabs powers diagnostic laboratories, medical centers, veterinary clinics, dialysis centers, hospitals, and corporate APE providers.",
+    "url": "https://www.dashlabs.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "We sit down with you to understand how your clinic runs. Pricing and inclusions are on the table from day one.",
+    "url": "https://www.dashlabs.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "We set up a demo account so you can see it for yourself. Prefer to explore on your own? Sign up free at",
+    "url": "https://www.dashlabs.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "We draw up a partnership agreement — terms, pricing, conditions — all agreed before anything moves.",
+    "url": "https://www.dashlabs.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Training, Setup & UAT",
+    "url": "https://www.dashlabs.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "President & CEO, Kairos Diagnostic Laboratory",
+    "url": "https://www.dashlabs.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Dashlabs.ai solved our main problem. The improvement in security alone was huge for us.\"",
+    "url": "https://www.dashlabs.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Simple, transparent pricing.",
+    "url": "https://www.dashlabs.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "For growing clinics that need full capabilities, templates, and comprehensive reports.",
+    "url": "https://www.dashlabs.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Dedicated onboarding & support",
+    "url": "https://www.dashlabs.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. You can create an account and start processing patients immediately at no cost. The free tier covers the core EMR, basic result templates, patient registration, and 24-hour reports. Paid plans unlock custom templates, emailing, full reporting history, and more.",
+    "url": "https://www.dashlabs.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Most clinics are live within a day. The free tier requires no setup call — just register and go. Pro and Enterprise onboarding typically takes 2–5 business days depending on the number of custom templates and machine integrations needed.",
+    "url": "https://www.dashlabs.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "All patient data is encrypted at rest and in transit. We undergo regular VAPT (Vulnerability Assessment and Penetration Testing) and maintain compliance with the Philippine Data Privacy Act of 2012 and other practices. You can request our most recent security certifications from the Security & Compliance tab above.",
+    "url": "https://www.dashlabs.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Dashlabs was purpose-built to handle APE volume — bulk pre-registration, automated queue routing, parallel results encoding, and post-event per-company billing and reports.",
+    "url": "https://www.dashlabs.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Create an account and start processing patients in minutes.",
+    "url": "https://www.dashlabs.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Plans and Pricing | Dashlabs.ai",
+    "url": "https://www.dashlabs.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Simple, transparent pricing.",
+    "url": "https://www.dashlabs.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Basic templates only. Can edit prices.",
+    "url": "https://www.dashlabs.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Patient and Results Processing",
+    "url": "https://www.dashlabs.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Download results certificates to printable PDF files.",
+    "url": "https://www.dashlabs.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "All add-ons are optional. Subscribe and unsubscribe anytime. All prices are VAT-inclusive, per branch.",
+    "url": "https://www.dashlabs.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Integrate with your laboratory and imaging machines. Transmit results from machines via laboratory information system (LIS) or radiology information system (RIS). Priced per Dashbox hardware unit.",
+    "url": "https://www.dashlabs.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Create calendars to allow patients to book visits, procedures, and services using a public booking page. Create calendars per doctor, department, or branch. Sync with Google Calendar.",
+    "url": "https://www.dashlabs.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Upload patient masterlists from corporate clients. Bulk print routing slips, results, and APE medical summaries. Real-time analytics for corporate clients via a dedicated portal. Includes APE patient scheduler.",
+    "url": "https://www.dashlabs.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Price Builder | Dashlabs.ai",
+    "url": "https://www.dashlabs.ai/pricing/builder",
+    "pass": 1
+   },
+   {
+    "quote": "Streamline the encoding process with a customizable user interface that includes custom data types, adjustable dropdown selections, modifiable reference ranges, and more.",
+    "url": "https://www.dashlabs.ai/solutions/electronic-health-records",
+    "pass": 1
+   },
+   {
+    "quote": "Dashlabs.ai's cloud-based EHR solution is designed to streamline data management, improve patient outcomes, and enhance healthcare efficiency. Whether you're managing lab results, imaging, or consultation notes, our EHR system ensures that critical patient data is accessible anytime, anywhere.",
+    "url": "https://www.dashlabs.ai/solutions/electronic-health-records",
+    "pass": 1
+   },
+   {
+    "quote": "Project Healthcare: XCov19",
+    "url": "https://huntscreens.com/ja/products/dashlabsai",
+    "pass": 3
+   },
+   {
+    "quote": "We are a squad of problem-obsessed, customer-focused engineers that have been delivering solutions to enterprise and governments for two decades.",
+    "url": "https://dashlabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": ", the first-and-only enterprise grade, private-cloud deployable AI harness for data-intensive, privacy-sensitive workloads.",
+    "url": "https://dashlabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Built and ran professional services team implementing cryptography, SSO, and cybersecurity solutions for Global 500 including BT, CIBC, Merrill Lynch, and more. Launched first Slack-native procurement agent in 2017; patent issued. Built high-performance supercomputers at NASA. Founded & sold 2 startups as CEO.",
+    "url": "https://dashlabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Supported Mag-7 LLM test & evaluation as VP Engineering at Innodata (NASDAQ: INOD). Developed AI/ML predictive safety analytics for a Fortune 10, beating IBM Watson head-to-head. Built big data analytics for defense & intel agencies. Deployed to war zones. Founded & sold 2 startups as CTO.",
+    "url": "https://dashlabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Proprietary AI systems, deployed into your stack.",
+    "url": "https://dashlabs.sh/",
+    "pass": 3
+   },
+   {
+    "quote": "03 · Enterprise",
+    "url": "https://dashlabs.sh/",
+    "pass": 3
+   },
+   {
+    "quote": "We build proprietary AI technologies and deploy them white-glove directly inside your stack.",
+    "url": "https://dashlabs.sh/",
+    "pass": 3
+   },
+   {
+    "quote": "What are our three main products?",
+    "url": "https://dashlabs.sh/",
+    "pass": 3
+   },
+   {
+    "quote": "Connects Slack, Drive, Notion, CRM, and internal docs into one private, permission-scoped brain so any employee or agent gets exact, cited answers in seconds.",
+    "url": "https://dashlabs.sh/",
+    "pass": 3
+   },
+   {
+    "quote": "Turns your repositories into agent-ready codebases that reproduce bugs, write features, run test suites, and open verified pull requests around the clock.",
+    "url": "https://dashlabs.sh/",
+    "pass": 3
+   },
+   {
+    "quote": "Dashlabs.ai uses an end-to-end platform, empowering labs by improving patient registration, releasing results, and everything else in-between. The digital nature of the entire system allows for less contact and faster service for patients and lab technicians.",
+    "url": "https://www.dashlabs.ai/blog/2021-01-12-how-dashlabs-ai",
+    "pass": 3
+   },
+   {
+    "quote": "With more labs on-boarding with Dashlabs.ai each day these stories of success have just begun. Together with more partners we can touch the lives of more Filipinos, and improve the standard of our healthcare system today.",
+    "url": "https://www.dashlabs.ai/blog/2021-01-12-how-dashlabs-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Dashlabs.ai 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/463291-12",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise Systems (Healthcare)",
+    "url": "https://pitchbook.com/profiles/company/463291-12",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of a cloud-based laboratory information system (LIS) designed to streamline healthcare operations. The company offers a system for patient admission, results processing, and machine integration, enabling clients to automate workflows, improve efficiency, and access the software anytime, anywhere, and on any device, and track their specimens in real-time.",
+    "url": "https://pitchbook.com/profiles/company/463291-12",
+    "pass": 3
+   },
+   {
+    "quote": "Privately Held (backing)",
+    "url": "https://pitchbook.com/profiles/company/463291-12",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/463291-12",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/463291-12",
+    "pass": 3
+   },
+   {
+    "quote": "Calculated using Exit Type probabilities, the company’s stage, and PitchBook’s historical returns data.",
+    "url": "https://pitchbook.com/profiles/company/463291-12",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/463291-12",
+    "pass": 3
+   },
+   {
+    "quote": "Dashlabs.ai’s primary industry is Enterprise Systems (Healthcare).",
+    "url": "https://pitchbook.com/profiles/company/463291-12",
+    "pass": 3
+   },
+   {
+    "quote": "Is Dashlabs.ai a private or public company?",
+    "url": "https://pitchbook.com/profiles/company/463291-12",
+    "pass": 3
+   },
+   {
+    "quote": "Dashlabs.ai is a Private company.",
+    "url": "https://pitchbook.com/profiles/company/463291-12",
+    "pass": 3
+   },
+   {
+    "quote": "Opt out of sale of personal data and targeted advertising",
+    "url": "https://pitchbook.com/profiles/company/463291-12",
+    "pass": 3
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://pitchbook.com/profiles/company/463291-12",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/463291-12",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Most clinics still run on a combination of systems that don't talk to each other. Dashlabs is the single thread through intake, results, and billing — trusted by 400+ organizations across Southeast Asia.",
+    "url": "https://www.dashlabs.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Software factory & autonomous engineering",
+    "url": "https://dashlabs.sh/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue factory & pipeline engine",
+    "url": "https://dashlabs.sh/",
+    "pass": 3
+   },
+   {
+    "quote": "Dashlabs.ai uses an end-to-end platform, empowering labs by improving patient registration, releasing results, and everything else in-between. The digital nature of the entire system allows for less contact and faster service for patients and lab technicians.",
+    "url": "https://www.dashlabs.ai/blog/2021-01-12-how-dashlabs-ai",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Yes. You can create an account and start processing patients immediately at no cost. The free tier covers the core EMR, basic result templates, patient registration, and 24-hour reports. Paid plans unlock custom templates, emailing, full reporting history, and more.",
+    "url": "https://www.dashlabs.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Send results certificates via email.",
+    "url": "https://www.dashlabs.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/463291-12",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Dashlabs.ai — End-to-End Clinic Management Software — Dashlabs is an end-to-end clinic management platform that covers patient intake, electronic medical records (EMR), results encoding, PDF certificate generation, machine integrations, and financial reporting — all in one system.",
+    "url": "https://www.dashlabs.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Dashlabs.ai - こんにちわ 日本!! Konnichiwa, Japan!! Dashlabs.ai .... — Oct 6, 2022 · Recent Posts Dashlabs.ai 4d We've been so heads-down building Dashlabs that we never stopped to explain what it actually is. 5+ years. Hundreds of onboardings. Countless iterations. We've finally written it out. Dashlabs is a single platform for healthcare",
+    "url": "https://www.facebook.com/dashlabsai/posts/497201252417792/",
+    "pass": 3
+   },
+   {
+    "quote": "Dashlabs.ai: 新興市場向けラボソフトウェア — Dashlabs.aiは、医療機関における業務効率化を支援するシステムです。 オンライン患者登録、会計処理、そして患者情報の安全な管理まで、日々の業務をスムーズにし、医療従事者の負担を軽減します。",
+    "url": "https://huntscreens.com/ja/products/dashlabsai",
+    "pass": 3
+   },
+   {
+    "quote": "Dashlabs.aiの資金調達・投資家情報 | 海外スタートアップ | FIRST CV... — Y Combinatorのポートフォリオに掲載される海外スタートアップDashlabs.aiの企業プロフィール。 Dashlabs.ai（運営法人：Dashboard Labs Corporation）は、東南アジアの新興国市場を中心に、中小規模の臨床検査所や診療所向けにクラウド型検査情報システム（LIS）、放射線...",
+    "url": "https://www.firstcvc.jp/global/dashlabs.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Welcome! | Dashlabs.ai — Whether you are a small diagnostic laboratory to a large hospital, learn how to start using Dashlabs.ai to power and scale your organization.",
+    "url": "https://help.dashlabs.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Dashlabs.ai — End-to-End Clinic Management Software — Which countries is Dashlabs available in? Dashlabs is currently live in the Philippines, Indonesia, and Malaysia. We are actively expanding — reach out if you are in another country.",
+    "url": "https://www.dashlabs.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Dashlabs.ai (YC W21) | LinkedIn — Dashlabs.ai (YC W21) | LinkedInのフォロワー数1,951人。 End-to-End DIY management software for clinics, labs, hospitals. | We're making clinics, labs, and hospitals even smarter. In doing so,...",
+    "url": "https://jp.linkedin.com/company/dashlabsai",
+    "pass": 3
+   },
+   {
+    "quote": "Dash Labs - Forward Deployed AI Engineering — We are a squad of problem-obsessed, customer-focused engineers that have been delivering solutions to enterprise and governments for two decades.",
+    "url": "https://dashlabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Dash Labs · Core AI Technologies & Forward-Deployed Engineering — Three flagship AI platforms engineered in-house and deployed white-glove directly inside your stack. Connects Slack, Drive, Notion, CRM, and internal docs into one private, permission-scoped brain so any employee or agent gets exact, cited answers in seconds.",
+    "url": "https://dashlabs.sh/",
+    "pass": 3
+   },
+   {
+    "quote": "Dash Labs — Clear information. Better decisions. — Connect your existing tools with AI-assisted workflows that monitor changes, prepare next steps, and carry out approved tasks—with your team in control. move work forward. See an issue, prepare a response, and keep the work moving.",
+    "url": "https://dashlabs.net/",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How Dashlabs.ai Uses Software & Services — Explore case studies featuring Dashlabs.ai as the customer — learn how vendors and partners helped Dashlabs.ai solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/dashlabsai",
+    "pass": 3
+   },
+   {
+    "quote": "How Dashlabs.ai helped the Philippine Red Cross achieve 1.2 ... — Jan 12, 2021 · With more labs on-boarding with Dashlabs.ai each day these stories of success have just begun. Together with more partners we can touch the lives of more Filipinos, and improve the standard of our healthcare system today.",
+    "url": "https://www.dashlabs.ai/blog/2021-01-12-how-dashlabs-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Dashlabs.ai strengthens platform security with ... — Dashlabs.ai, a tech provider for major healthcare institutions in the Philippines, faced challenges securing the large volumes of sensitive patient data it processes daily due to a lack of time and resources.",
+    "url": "https://www.casestudies.com/company/secuna/case-study/dashlabs-embraces-community-of-ethical-and-trusted-hackers-to-secure-its-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study for eLearning Certificate Training - godashlabs.com — DashLabs’ Founder, Mina Johan, personally stepped in as a subject matter expert to write the Needs Assessment section of this still-thriving, highly demanded certificate program!",
+    "url": "https://godashlabs.com/wp-content/uploads/2023/05/DashLabs_ATD_CaseStudy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Dashlabs.ai 2026 Company Profile: Valuation, Funding ...Dashlabs Company - 2026 Company Profile, Funding | The ...Dashlabs Company - 2026 Company Profile, Team, Funding ...Dashlabs.ai – Growth Analysis & Alternative Companies – 2026Dash Labs 2026 Company Profile: Valuation, Funding ...Dashlabs.ai - Products, Competitors, Financials, Employees ...Dashlabs.ai - Crunchbase Company Profile & Funding —",
+    "url": "https://pitchbook.com/profiles/company/463291-12",
+    "pass": 3
+   },
+   {
+    "quote": "Dashlabs Company - 2026 Company Profile, Funding | The ... — Oct 15, 2026 · Dashlabs Company was founded in 2020 in Mandaluyong, Philippines, within the healthcare technology sector. An AI-driven software suite is provided for lab automation, supporting features like lab management, remote equipment access, and data processing.",
+    "url": "https://www.thecompanycheck.com/company/b/dashlabs-company/sj7il9e9uqjmnkj9s",
+    "pass": 3
+   },
+   {
+    "quote": "Dashlabs Company - 2026 Company Profile, Team, Funding ... — Feb 14, 2026 · Dashlabs Company - About the company Dashlabs Company is a seed company based in Mandaluyong (Philippines), founded in 2020 by Martin Gomez. It operates as an AI-based practice management tool for providers and organisations. Dashlabs Company has raised $125K in funding from Y Combinator.",
+    "url": "https://tracxn.com/d/companies/dashlabscompany/__VhAttgMUw9s5qDxei6LstVwS39co2VsF9jf3YEloNws",
+    "pass": 3
+   },
+   {
+    "quote": "Dashlabs.ai – Growth Analysis & Alternative Companies – 2026 — Revenue, valuation, and funding figures for Dashlabs.ai are estimates based on publicly available information, industry analysis, regulatory filings, company-provided profile updates, and proprietary data aggregation methods.",
+    "url": "https://compworth.com/company/dashlabs-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Dash Labs 2026 Company Profile: Valuation, Funding ...Dashlabs.ai - Products, Competitors, Financials, Employees ...Dashlabs.ai - Crunchbase Company Profile & Funding — Information on valuation, funding, cap tables, investors, and executives for Dash Labs. Use the PitchBook Platform to explore the full profile. Revenue earned from US clients flows into local teams, raises engineering salaries, and",
+    "url": "https://pitchbook.com/profiles/company/56529-82",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Supported Mag-7 LLM test & evaluation as VP Engineering at Innodata (NASDAQ: INOD). Developed AI/ML predictive safety analytics for a Fortune 10, beating IBM Watson head-to-head. Built big data analytics for defense & intel agencies. Deployed to war zones. Founded & sold 2 startups as CTO.",
+    "url": "https://dashlabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Our team, with the support of various government agencies, was able to introduce and institutionalize the use of electronic Case Investigation Forms (e-CIF). Since its launch, the e-CIF has streamlined communication between the government and testing centers all across the Philippines to create real-time data on active cases.",
+    "url": "https://www.dashlabs.ai/blog/2021-01-12-how-dashlabs-ai",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Supported Mag-7 LLM test & evaluation as VP Engineering at Innodata (NASDAQ: INOD). Developed AI/ML predictive safety analytics for a Fortune 10, beating IBM Watson head-to-head. Built big data analytics for defense & intel agencies. Deployed to war zones. Founded & sold 2 startups as CTO.",
+    "url": "https://dashlabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue factory & pipeline engine",
+    "url": "https://dashlabs.sh/",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/463291-12",
+    "pass": 3
+   },
+   {
+    "quote": "Dashlabs.ai has 60 total employees.",
+    "url": "https://pitchbook.com/profiles/company/463291-12",
+    "pass": 3
+   },
+   {
+    "quote": "What is Dashlabs.ai’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/463291-12",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Dashlabs.ai is",
+    "url": "https://pitchbook.com/profiles/company/463291-12",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Dash Labs (@dashlabs) / Posts / X Location: New York, NY Website: https://www.dashlabs.com Joined: Feb 20, 2007 49 Posts 48 Following",
+    "url": "https://x.com/dashlabs",
+    "pass": 3
+   },
+   {
+    "quote": "Dash Labs (@DashLabsDev) / Posts / X Dash Labs (@DashLabsDev) - Posts - Building smart software for everyday problems. Apps, tools & automation. 💨 dash-labs.dev | X (formerly Twitter)",
+    "url": "https://x.com/DashLabsDev",
+    "pass": 3
+   },
+   {
+    "quote": "Dash (@dashmobile) / X As we upgrade our infrastructure to run Dash more efficiently, we remind you to add an email address to your User Profile, so we can migrate your driving data. Learn more: dashlabs.zendesk.com/hc/en-us/artic…",
+    "url": "https://x.com/dashmobile",
+    "pass": 3
+   },
+   {
+    "quote": "ClawJacked is patched, but here's what most people miss ... Dash Labs (@DashLabsDev). 6 views. ClawJacked is patched, but here's what most people miss: 1,184 malicious skills are STILL in ClawHub right now. Prompt injections, credential stealers, binary payloads. The vulnerability got fixed. The malicious code didn't. 🧵",
+    "url": "https://x.com/DashLabsDev/status/2028517218124747153",
+    "pass": 3
+   },
+   {
+    "quote": "dashlabs.ai on X: \"Experiencing COVID-19 symptoms? The ... Jan 11, 2022 · dashlabs.ai on X: \"Experiencing COVID-19 symptoms? 🤔 The Philippines Red Cross has got your back! Always first, always ready, and always there. Book your tests at https://t.co/UB7UZHtjhq.",
+    "url": "https://x.com/dashlabsai/status/1480524828188856321",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Dashlabs.ai | Makati - FacebookDashlabs LLC | Mayfield Heights OH - FacebookIf it takes your team more than one screen to complete a ...Dashlabs.ai - Dashlabs is built to scale, and works for ...Dash Labs (@dash.labs) • Facebook, Connect with friendsWe’re Dashlabs.ai - a lab and clinic software that simplifies ...Dashlabs.ai - 𝐔𝐒𝐄𝐑 𝐒𝐏𝐎𝐓𝐋𝐈𝐆𝐇𝐓: 𝐆𝐚𝐦𝐦𝐚𝐂𝐚𝐫𝐞 𝐌... 6 days ago · Dashlabs.ai connects your k",
+    "url": "https://www.facebook.com/dashlabsai/",
+    "pass": 3
+   },
+   {
+    "quote": "Dashlabs LLC | Mayfield Heights OH - Facebook Sep 23, 2023 · Dashlabs LLC, Mayfield Heights. 82 likes. Dashlabs provides drug Screening & Testing for all your needs USDOT, Non -USDOT, Pre-employment, ETC.",
+    "url": "https://www.facebook.com/p/Dashlabs-LLC-100092353427359/",
+    "pass": 3
+   },
+   {
+    "quote": "If it takes your team more than one screen to complete a ... If it takes your team more than one screen to complete a patient visit, your workflow has a problem. Dashlabs connects every step — check-in, encoding,...",
+    "url": "https://www.facebook.com/dashlabsai/videos/software-for-laboratory-clinics-hospitals/4540435129505935/",
+    "pass": 3
+   },
+   {
+    "quote": "Dashlabs.ai - Dashlabs is built to scale, and works for ... Aug 27, 2026 · Dashlabs is built to scale, and works for all kinds of clinics across healthcare. Take a look at what our system can support for beauty and wellness clinics! Start free today at dashlabs.ai or send us a message to book a discovery call - so we can help figure out how Dashlabs can support your clinic too.",
+    "url": "https://www.facebook.com/dashlabsai/posts/dashlabs-is-built-to-scale-and-works-for-all-kinds-of-clinics-across-healthcare-/1595114765959763/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Weston L - Dashlabs.ai | LinkedInDashlabs.ai — End-to-End Clinic Management SoftwareDash Labs - Forward Deployed AI EngineeringWeston Lim - The Engineer Who Turned a Checkpoint Map Into ...Miguel Gemotra - Dashlabs.ai (YC W21) | LinkedIn · Karanasan: Dashlabs.ai · Lokasyon: National Capital Region · 500+ koneksyon sa LinkedIn. Tingnan ang profile ni Weston L sa LinkedIn, isang propesyonal na komun",
+    "url": "https://ph.linkedin.com/in/weston-l-b75327b9",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.dashlabs.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dashlabs.ai/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dashlabs.ai/pricing/builder",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dashlabs.ai/solutions/electronic-health-records",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.dashlabs.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/dashlabsai/posts/497201252417792/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://huntscreens.com/ja/products/dashlabsai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.firstcvc.jp/global/dashlabs.ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.dashlabs.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dashlabs.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/dashlabsai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://dashlabs.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dashlabs.sh/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/dashlabsai",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dashlabs.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dashlabs.ai/blog/2021-01-12-how-dashlabs-ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/secuna/case-study/dashlabs-embraces-community-of-ethical-and-trusted-hackers-to-secure-its-platform",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/global/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/463291-12",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/dashlabs-company/sj7il9e9uqjmnkj9s",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/dashlabscompany/__VhAttgMUw9s5qDxei6LstVwS39co2VsF9jf3YEloNws",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://compworth.com/company/dashlabs-ai",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/dashlabs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/DashLabsDev",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/dashmobile",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/DashLabsDev/status/2028517218124747153",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dashlabsai/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Dashlabs-LLC-100092353427359/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dashlabsai/videos/software-for-laboratory-clinics-hospitals/4540435129505935/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dashlabsai/posts/dashlabs-is-built-to-scale-and-works-for-all-kinds-of-clinics-across-healthcare-/1595114765959763/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ph.linkedin.com/in/weston-l-b75327b9",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/dashlabsai/status/1480524828188856321",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Dashlabs 日本 導入",
+   "results": [
+    "https://www.dashlabs.ai/",
+    "https://www.facebook.com/dashlabsai/posts/497201252417792/",
+    "https://huntscreens.com/ja/products/dashlabsai",
+    "https://www.firstcvc.jp/global/dashlabs.ai",
+    "https://carview.yahoo.co.jp/article/detail/dc7cb203421f2a6a75668c637cbe58ed87b10cca/",
+    "https://car.watch.impress.co.jp/docs/news/impression/2159046.html",
+    "https://news.yahoo.co.jp/articles/d864662b7028d07831ff2b1e7a8355d3c4f7ae06"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dashlabs 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://help.dashlabs.ai/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.ipsen.com/japan/会社/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dashlabs Japan",
+   "results": [
+    "https://www.dashlabs.ai/",
+    "https://jp.linkedin.com/company/dashlabsai",
+    "https://dashlabs.com/",
+    "https://dashlabs.sh/",
+    "https://dashlabs.net/",
+    "https://dashlabservices.com/",
+    "https://dashamlabs.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dashlabs manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/customer/dashlabsai",
+    "https://www.dashlabs.ai/",
+    "https://www.dashlabs.ai/blog/2021-01-12-how-dashlabs-ai",
+    "https://www.casestudies.com/company/secuna/case-study/dashlabs-embraces-community-of-ethical-and-trusted-hackers-to-secure-its-platform",
+    "https://godashlabs.com/wp-content/uploads/2023/05/DashLabs_ATD_CaseStudy.pdf",
+    "https://devdashlabs.com/use-cases",
+    "https://dashtechlabels.com/case-study/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dashlabs white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.logicmonitor.com/partners",
+    "https://www.nutanix.com/partners/resellers"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dashlabs founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/463291-12",
+    "https://www.thecompanycheck.com/company/b/dashlabs-company/sj7il9e9uqjmnkj9s",
+    "https://tracxn.com/d/companies/dashlabscompany/__VhAttgMUw9s5qDxei6LstVwS39co2VsF9jf3YEloNws",
+    "https://compworth.com/company/dashlabs-ai",
+    "https://pitchbook.com/profiles/company/56529-82",
+    "https://www.cbinsights.com/company/dashlabsai",
+    "https://www.crunchbase.com/organization/dashlabs-ai"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Dashlabs",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/aiwaribiki/n/nb9c658967d36?hl=en",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/schwarz_history/n/nad9531ac3dee",
+    "https://note.com/taida_reizi/n/nce434b91bd49",
+    "https://note.com/take1029tomar/n/necbf91c49751"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Dashlabs",
+   "results": [
+    "https://x.com/dashlabs",
+    "https://x.com/DashLabsDev",
+    "https://x.com/dashmobile",
+    "https://x.com/DashLabsDev/status/2028517218124747153",
+    "https://x.com/greenlegocats/status/2102237118718415343",
+    "https://x.com/dash_labs",
+    "https://x.com/dashpay"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Dashlabs",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Dashlabs",
+   "results": [
+    "https://www.facebook.com/dashlabsai/",
+    "https://www.facebook.com/p/Dashlabs-LLC-100092353427359/",
+    "https://www.facebook.com/dashlabsai/videos/software-for-laboratory-clinics-hospitals/4540435129505935/",
+    "https://www.facebook.com/dashlabsai/posts/dashlabs-is-built-to-scale-and-works-for-all-kinds-of-clinics-across-healthcare-/1595114765959763/",
+    "https://www.facebook.com/dashlabs/",
+    "https://www.facebook.com/dashlabsai/videos/were-dashlabsai-a-lab-and-clinic-software-that-simplifies-healthcare-for-health-/4219470254933495/",
+    "https://www.facebook.com/dashlabsai/posts/𝐔𝐒𝐄𝐑-𝐒𝐏𝐎𝐓𝐋𝐈𝐆𝐇𝐓-𝐆𝐚𝐦𝐦𝐚𝐂𝐚𝐫𝐞-𝐌𝐒𝐈healthcare-moves-fast-your-systems-should-toogammaca/1533967898741117/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dashlabs note 社長",
+   "results": [
+    "https://godashlabs.com/about-our-ceo/",
+    "https://www.cbinsights.com/company/dashlabsai/people",
+    "https://ph.linkedin.com/in/weston-l-b75327b9",
+    "https://www.dashlabs.ai/",
+    "https://ph.linkedin.com/in/migsgemotra",
+    "https://yespress.io/weston-lim",
+    "https://dashlabs.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dashlabs X 投稿",
+   "results": [
+    "https://www.dashlabs.ai/",
+    "https://x.com/dashlabsai/status/1480524828188856321",
+    "https://help.dashlabs.ai/",
+    "https://www.instagram.com/dashlabsai/",
+    "https://help.dashlabs.ai/getting-started/logging-into-dashlabs.ai",
+    "https://x.com/dashlabs",
+    "https://dashlabs.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部34頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部34頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部34頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部34頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部34頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部34頁・検索12回）"
+ }
+}

@@ -1,0 +1,1428 @@
+{
+ "name": "Corso",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Logistics / SCM｜未接触",
+ "researched_at": "2026-12-01T05:31:12.156558+00:00",
+ "official_url": "https://try.corso.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "体幹をスキャンして uFit で設計し、CorsoPrinter または Ugani で側弯症用装具を三次元造形します",
+    "url": "https://ugani.org/ja/solutions/corso",
+    "pass": 3
+   },
+   {
+    "quote": "大型の CorsoPrinter で造形するか、Ugani に設計データの製作を依頼します",
+    "url": "https://ugani.org/ja/solutions/corso",
+    "pass": 3
+   },
+   {
+    "quote": "JustPrint、設備の購入、CFAB から選べます",
+    "url": "https://ugani.org/ja/solutions/corso",
+    "pass": 3
+   },
+   {
+    "quote": "スマートフォンによるスキャン、uFit、大型の CorsoPrinter を使用します",
+    "url": "https://ugani.org/ja/solutions/corso",
+    "pass": 3
+   },
+   {
+    "quote": "大型の CorsoPrinter で体幹装具を製作します",
+    "url": "https://ugani.org/ja/solutions/corso",
+    "pass": 3
+   },
+   {
+    "quote": "JustPrint、現地研修付きの設備購入、Ugani への製作依頼から選べます",
+    "url": "https://ugani.org/ja/solutions/corso",
+    "pass": 3
+   },
+   {
+    "quote": "ROYAL FLASH Flower MOUNTAIN/フラワーマウンテン/PUMA PUNKU Premium ロイヤルフラッシュ シューズ・靴 サンダル ネイビー",
+    "url": "https://szu.jp/brands/corso-napoleone",
+    "pass": 3
+   },
+   {
+    "quote": "ROYAL FLASH Flower MOUNTAIN/フラワーマウンテン/PUMA PUNKU Premium ロイヤルフラッシュ シューズ・靴 サンダル ネイビー",
+    "url": "https://szu.jp/brands/corso-napoleone-milano",
+    "pass": 3
+   },
+   {
+    "quote": "beni produced by tsukurie",
+    "url": "https://urawa-corso.com/gb/index.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "stationery,printing",
+    "url": "https://urawa-corso.com/gb/index.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "coffee roasted,imported foods,alcoholic beverages,wine,sake,liquor,tea,softdrink,cheese,grocery,pasta,seasoning,pre-packaged food,Japanese sweets",
+    "url": "https://urawa-corso.com/gb/index.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "matcha,Japanese tea,green tea espresso",
+    "url": "https://urawa-corso.com/gb/index.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "travel agency,printing",
+    "url": "https://urawa-corso.com/gb/index.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "Comprehensive guide to parametric insurance eBook",
+    "url": "https://corporatesolutions.swissre.com/en/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Read More about: Comprehensive guide to parametric insurance eBook",
+    "url": "https://corporatesolutions.swissre.com/en/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "自然災害包括保険 (Nat Cat Protect) (Japanese)",
+    "url": "https://corporatesolutions.swissre.com/en/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Read More about: 自然災害包括保険 (Nat Cat Protect)",
+    "url": "https://corporatesolutions.swissre.com/en/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Learn how they partnered with Corso Systems to implement the process control and SCADA system, providing a turnkey automation solution for their self-designed and constructed refinery.",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "A renewable biogas company operating five facilities across the Midwest was looking for a better way to manage its automation systems, plant data, and operational visibility. With only one dedicated controls person on staff providing 24/7 support across multiple facilities proved to be a major challenge.",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Bluco wanted to increase production by operating one of its automated furnaces around the clock. The existing system required an operator to be on-site to monitor equipment, respond to alarms, and verify process conditions.",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "With remote access providing real-time visibility into the process, alarm notification, ammonia monitoring, Bluco achieved their goals working with Corso Systems.",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Corso Systems developed a mixed model scheduling system for Whirlpool Appliances for their various appliance production lines.",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "This allowed Whirlpool to optimize production within their equipment and demand constraints using machine learning optimizations.",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Nuclear Reactor Shell Heat Treat Process Controls",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Corso Systems worked with Premier Furnace Specialists to automate control and data collection for a nuclear reactor heat treatment furnace.",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Corso Systems worked alongside the customer to quickly design, deploy, and commission an affective HVAC management system with Opto 22 groov RIO hardware to ensure an air compressor room stayed cool enough to keep production running without interruption in any season.",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Corso Systems worked with the leading USA-based company driving MOE steel production. We helped develop a SCADA system to control, monitor, and their operate MOE processes—from a bench-top scale proof of concept cell to a scalable production cell capable of meeting any size demand.",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Corso Systems integrated an industry-leading semiconductor’s MongoDB database solution with their SCADA platform, Ignition by creating a connection to the instance and building out the scripting engine to handle the data interaction. The customer now has access to all of their data with no information silos across their production lines.",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Corso Systems helped update a process to an automated CNC cell with a Fanuc robotic arm tending three CNC machines. This dramatically increased overall throughput while greatly reducing operator intervention. With data collected by Ignition, process engineers continued to increase throughput after installation.",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Corso Systems improved Thermastor’s firmware flashing process, saving them tens of thousands in maintenance work. By replicating the functionality of their old VB.NET application and moving the process to Ignition, we were able to add additional functionality including track and trace.",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "With Ignition and the Sepasoft OEE and Scheduling Module, Corso Systems helped True Temper Sports greatly reduce their downtime and production slowdowns. Identifying the downtime reasons as a need for additional routine maintenance and operator training resolved the issues and led to further increases in overall productivity.",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Corso Systems implemented Ignition with the Sepasoft Recipe Module to help a company prevent operator mistakes which had been causing scrapped batches and hundreds of thousands of dollars in lost revenue.",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Corso Systems helped increase production by 14% with no additional equipment or personnel changes by implementing OEE on a Tanis Gummy Candy Machine line.",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Corso Systems converted multiple Magnaflux machines running Aveva Edge / Indusoft to Ignition on OnLogic Panel PCs with touchscreens, and Allen Bradley Micrologix 800 series PLCs. During the conversion, we simplified the project with UDTs and strategic scripting improvements. The customer now has a fully integrated set of quality control test equipment.",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Blommer Chocolate Enterprise Integration",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Corso Systems integrated all of Blommer Chocolate’s manufacturing systems into a single Ignition application—thus facilitating Blommer Chocolate's digital transformation. Blommer how has a fully integrated information flow since we upgraded their process to implement modern PLCs and HMI clients across the plant. Customer service can now manage orders in real-time.",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Corso Systems worked with Champion Pet Foods to implement an OEE and MES System for their Alberta Canada facility. The system included recipe management, downtime tracking, production scheduling, and OEE dashboards. In addition scrap/waste counts were updated from Champion's ERP System after QA/QC samples were taken and analyzed, providing detailed view of their OEE.",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Corso Systems implemented an operations management system for AGVs at a pharmaceutical company. The system was designed to schedule AGV pick and place operations for raw materials on various production lines. This included integration with the ASRS system, a full digital twin simulation integration, and extensive testing and data validation.",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "10 Torr Distilling and Brewing Process Automation",
+    "url": "https://corsosystems.com/case-studiesog",
+    "pass": 3
+   },
+   {
+    "quote": "Rockwell Process Analytics for Cement Manufacturing Facility",
+    "url": "https://corsosystems.com/case-studiesog",
+    "pass": 3
+   },
+   {
+    "quote": "A cement manufacturing facility worked with us to implement a process historian and data visualization tools for its R&D plant.We completed the work on-site, working directly with the facility personnel to specify the data to be stored in the process historian",
+    "url": "https://corsosystems.com/case-studiesog",
+    "pass": 3
+   },
+   {
+    "quote": "A large casino gaming machine manufacturer had an aging conveyor control system and was experiencing an increasing amount of downtime. Increasing issues included productivity losses due to in-process machines being sent to incorrect locations, and a holding and re-work area not functioning correctly.",
+    "url": "https://corsosystems.com/case-studiesog",
+    "pass": 3
+   },
+   {
+    "quote": "Production Data Management System for Diatomaceous Earth Processing",
+    "url": "https://corsosystems.com/case-studiesog",
+    "pass": 3
+   },
+   {
+    "quote": "FactoryTalk Historian for a Mineral Processing Company",
+    "url": "https://corsosystems.com/case-studiesog",
+    "pass": 3
+   },
+   {
+    "quote": "Process Change Management System For A Mining Company",
+    "url": "https://corsosystems.com/case-studiesog",
+    "pass": 3
+   },
+   {
+    "quote": "Corso Systems implemented FactoryTalk VantagePoint and FactoryTalk Historian to store and analyze process data at multiple facilities for a leading diatomaceous earth processing company.",
+    "url": "https://corsosystems.com/case-studiesog",
+    "pass": 3
+   },
+   {
+    "quote": "A diatomaceous earth processing facility worked with us to develop a centralized process change management system. We developed requirements based on their existing system, which was based on Excel spreadsheets. Many of the requirements were designed to provide a robust and automatic approvals process for proposed changes.",
+    "url": "https://corsosystems.com/case-studiesog",
+    "pass": 3
+   },
+   {
+    "quote": "Hydrotreater Process Control System",
+    "url": "https://corsosystems.com/case-studiesog",
+    "pass": 3
+   },
+   {
+    "quote": "Business System Integration, Process Control, and Analytics for Oil and Gas Refinery",
+    "url": "https://corsosystems.com/case-studiesog",
+    "pass": 3
+   },
+   {
+    "quote": "Premium cookware brand reduces warranty-related support volume by 50% and eliminates post-purchase friction through intelligent automation and native Kustomer integration",
+    "url": "https://www.corso.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "How Bohme improved their customer experience",
+    "url": "https://www.corso.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Leveraging Corso improve the customer experience, freeing the team to focus on fashion.",
+    "url": "https://www.corso.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "FSG Prints Delivers a Better Customer Experience With Corso",
+    "url": "https://www.corso.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Tupperware Brand replatformed its lifetime warranty to Corso mid-rebuild, auto-approving claims, registering products that were never in Shopify, and gaining warranty analytics it never had before.",
+    "url": "https://www.corso.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "True Classic + Corso: A Case Study in Shipping Protection Success",
+    "url": "https://www.corso.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise Architecture, Strategic Planning, Innovation Management, Business Process Management, Business Process Automation, Togaf, Archimate",
+    "url": "https://prospeo.io/c/corso-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Corso is a products and services company specializing in Enterprise Architecture, Business Process and Strategic Planning. In September 2016, Corso was acquired by erwin Inc.",
+    "url": "https://prospeo.io/c/corso-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "We were formed from a team of Strategic Planning and Enterprise Architecture experts with between 10 and 20 years experience in tools, methods and frameworks. We recognized that there was a lack of worldwide skills in consulting, mentoring and tool support. We aim to provide best of breed tools, solutions and support to allow you to achieve your goals.",
+    "url": "https://prospeo.io/c/corso-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Corso products are available in a number of delivery options; SaaS (Software as a Service), monthly rental agreement, BYOL (Bring Your Own License) package or by software and services financing.",
+    "url": "https://prospeo.io/c/corso-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "We are headquartered in Birmingham, UK and have offices in New York, USA, Melbourne, Australia and Toronto, Canada. We have access to a global network of highly skilled resources in both people, tool vendors and software. We aim to provide top of the range industry expertise and will not settle for second best.",
+    "url": "https://prospeo.io/c/corso-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "SLOW FACTORY 【MoonStar】 スニーカー サボ メンズ レディース 日本製 SLUヘギ ムーンスター シューズ・靴 サンダル",
+    "url": "https://szu.jp/brands/corso-napoleone",
+    "pass": 3
+   },
+   {
+    "quote": "SLOW FACTORY 【MoonStar】 サンダル メンズ レディース 日本製 本革 SLUカゴ2 ムーンスター シューズ・靴 サンダル",
+    "url": "https://szu.jp/brands/corso-napoleone",
+    "pass": 3
+   },
+   {
+    "quote": "SLOW FACTORY 【MoonStar】 スニーカー サボ メンズ レディース 日本製 SLUヘギ ムーンスター シューズ・靴 サンダル",
+    "url": "https://szu.jp/brands/corso-napoleone-milano",
+    "pass": 3
+   },
+   {
+    "quote": "SLOW FACTORY 【MoonStar】 サンダル メンズ レディース 日本製 本革 SLUカゴ2 ムーンスター シューズ・靴 サンダル",
+    "url": "https://szu.jp/brands/corso-napoleone-milano",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Industry Trends – Casualty Risk Landscape",
+    "url": "https://corporatesolutions.swissre.com/en/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Read More about: Manufacturing Industry Trends – Casualty Risk Landscape",
+    "url": "https://corporatesolutions.swissre.com/en/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "A renewable biogas company operating five facilities across the Midwest was looking for a better way to manage its automation systems, plant data, and operational visibility. With only one dedicated controls person on staff providing 24/7 support across multiple facilities proved to be a major challenge.",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Corso Systems developed a mixed model scheduling system for Whirlpool Appliances for their various appliance production lines.",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Corso Systems worked with American Battery Technology Company to speed up their development efforts on their pilot plant SCADA system using the Ignition SCADA platform from Inductive Automation.",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "This included complex recipe and batch management to ensure specific ramp rates for heating and cooling cycles were maintained, alarming and alarm notifications sent to operators, and a complex thermocouple management system for multiple heating zones.",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Green Steel Manufacturing MES & SCADA System",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Corso Systems integrated an industry-leading semiconductor’s MongoDB database solution with their SCADA platform, Ignition by creating a connection to the instance and building out the scripting engine to handle the data interaction. The customer now has access to all of their data with no information silos across their production lines.",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace Automated Furnace Manipulator",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Corso Systems integrated the controls operator interface and safety systems for a jet engine parts manufacturer’s automated furnace manipulator. By partnering with the furnace manufacturing company, Corso was able to bring up to date automation and safety features to this aerospace manufacturer’s facility—all while reducing cycle time and downtime.",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Corso Systems integrated all of Blommer Chocolate’s manufacturing systems into a single Ignition application—thus facilitating Blommer Chocolate's digital transformation. Blommer how has a fully integrated information flow since we upgraded their process to implement modern PLCs and HMI clients across the plant. Customer service can now manage orders in real-time.",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Corso Systems implemented an operations management system for AGVs at a pharmaceutical company. The system was designed to schedule AGV pick and place operations for raw materials on various production lines. This included integration with the ASRS system, a full digital twin simulation integration, and extensive testing and data validation.",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Confectionery Manufacturing Execution System",
+    "url": "https://corsosystems.com/case-studiesog",
+    "pass": 3
+   },
+   {
+    "quote": "Jaxon Renewables Case Study",
+    "url": "https://corsosystems.com/case-studiesog",
+    "pass": 3
+   },
+   {
+    "quote": "Rockwell Process Analytics for Cement Manufacturing Facility",
+    "url": "https://corsosystems.com/case-studiesog",
+    "pass": 3
+   },
+   {
+    "quote": "A cement manufacturing facility worked with us to implement a process historian and data visualization tools for its R&D plant.We completed the work on-site, working directly with the facility personnel to specify the data to be stored in the process historian",
+    "url": "https://corsosystems.com/case-studiesog",
+    "pass": 3
+   },
+   {
+    "quote": "A large casino gaming machine manufacturer had an aging conveyor control system and was experiencing an increasing amount of downtime. Increasing issues included productivity losses due to in-process machines being sent to incorrect locations, and a holding and re-work area not functioning correctly.",
+    "url": "https://corsosystems.com/case-studiesog",
+    "pass": 3
+   },
+   {
+    "quote": "FactoryTalk Historian for a Mineral Processing Company",
+    "url": "https://corsosystems.com/case-studiesog",
+    "pass": 3
+   },
+   {
+    "quote": "Corso Systems implemented FactoryTalk VantagePoint and FactoryTalk Historian to store and analyze process data at multiple facilities for a leading diatomaceous earth processing company.",
+    "url": "https://corsosystems.com/case-studiesog",
+    "pass": 3
+   },
+   {
+    "quote": "System Migration: Wonderware to FactoryTalk Historian",
+    "url": "https://corsosystems.com/case-studiesog",
+    "pass": 3
+   },
+   {
+    "quote": "Jaxon Energy teamed up with Corso Systems to develop a new control and information system for its Jackson, MS hydrotreating plant. Jaxon leveraged Rockwell Automation's FactoryTalk software suite for robust operator control of the plant and secure remote access to real-time information.",
+    "url": "https://corsosystems.com/case-studiesog",
+    "pass": 3
+   },
+   {
+    "quote": "True Classic + Corso: A Case Study in Shipping Protection Success",
+    "url": "https://www.corso.com/case-studies",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "CORSO NAPOLEONE（コルソ・ナポレオーネ） | 日本・フットウェアブランド | ファッションブランドデータベース szu",
+    "url": "https://szu.jp/brands/corso-napoleone",
+    "pass": 3
+   },
+   {
+    "quote": "SLOW FACTORY 【MoonStar】 スニーカー サボ メンズ レディース 日本製 SLUヘギ ムーンスター シューズ・靴 サンダル",
+    "url": "https://szu.jp/brands/corso-napoleone",
+    "pass": 3
+   },
+   {
+    "quote": "SLOW FACTORY 【MoonStar】 サンダル メンズ レディース 日本製 本革 SLUカゴ2 ムーンスター シューズ・靴 サンダル",
+    "url": "https://szu.jp/brands/corso-napoleone",
+    "pass": 3
+   },
+   {
+    "quote": "CORSO NAPOLEONE MILANO（コルソ・ナポレオーネ・ミラノ） | 日本・フットウェアブランド | ファッションブランドデータベース szu",
+    "url": "https://szu.jp/brands/corso-napoleone-milano",
+    "pass": 3
+   },
+   {
+    "quote": "SLOW FACTORY 【MoonStar】 スニーカー サボ メンズ レディース 日本製 SLUヘギ ムーンスター シューズ・靴 サンダル",
+    "url": "https://szu.jp/brands/corso-napoleone-milano",
+    "pass": 3
+   },
+   {
+    "quote": "SLOW FACTORY 【MoonStar】 サンダル メンズ レディース 日本製 本革 SLUカゴ2 ムーンスター シューズ・靴 サンダル",
+    "url": "https://szu.jp/brands/corso-napoleone-milano",
+    "pass": 3
+   },
+   {
+    "quote": "1-12-1 Takasago Urawa-ku Saitama-shi, Japan.",
+    "url": "https://urawa-corso.com/gb/index.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "Interior,furniture,Japanese traditional furniture",
+    "url": "https://urawa-corso.com/gb/index.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "coffee roasted,imported foods,alcoholic beverages,wine,sake,liquor,tea,softdrink,cheese,grocery,pasta,seasoning,pre-packaged food,Japanese sweets",
+    "url": "https://urawa-corso.com/gb/index.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "matcha,Japanese tea,green tea espresso",
+    "url": "https://urawa-corso.com/gb/index.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "popular Japanese savory snack , takoyaki , Japanese snack food made with octotopus and batter",
+    "url": "https://urawa-corso.com/gb/index.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "taiyaki , fish shaped cake with filling inside , Japanese sweets",
+    "url": "https://urawa-corso.com/gb/index.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "original pasta,italian restaurant,pizza,spaghetti of Japanese-style",
+    "url": "https://urawa-corso.com/gb/index.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "self-service Sanuki udon restaurant,udon,thick Japanese noodles",
+    "url": "https://urawa-corso.com/gb/index.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese sweets,Souvenir,dango,Japanese sweets dumpling ball",
+    "url": "https://urawa-corso.com/gb/index.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "Toyama Ken, 933-0874, Japan",
+    "url": "https://www.corso-hw.com/",
+    "pass": 3
+   },
+   {
+    "quote": "SR CorSo Japan | Swiss Re",
+    "url": "https://corporatesolutions.swissre.com/en/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Swiss Re Corporate Solutions in Japan",
+    "url": "https://corporatesolutions.swissre.com/en/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Swiss Re Corporate Solutions Japan (SRIJ) is the Japan branch of Swiss Re Corporate Solutions, the commercial insurance arm of the Swiss Re Group.",
+    "url": "https://corporatesolutions.swissre.com/en/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "自然災害包括保険 (Nat Cat Protect) (Japanese)",
+    "url": "https://corporatesolutions.swissre.com/en/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "自然災害による事業中断は所有施設の被災で発生するものだけでしょうか？(Japanese)",
+    "url": "https://corporatesolutions.swissre.com/en/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "パラメトリック型保険支払い事例-日本 (Japanese)",
+    "url": "https://corporatesolutions.swissre.com/en/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Read More about: パラメトリック型保険支払い事例-日本",
+    "url": "https://corporatesolutions.swissre.com/en/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "1-12-1 Takasago Urawa-ku Saitama-shi, Japan.",
+    "url": "https://urawa-corso.com/gb/access.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "庭を歩いて行くと、カフェ・レストランとブティックが入っているグランドフロア（the ground floor; 日本の1階）に行き着く",
+    "url": "https://note.com/nao_msng/n/n0d1f1ad3b599",
+    "pass": 3
+   },
+   {
+    "quote": "さらにファースト・フロア（the 1st floor; 日本の2階）にあるのは、アートギャラリーやブックショップ",
+    "url": "https://note.com/nao_msng/n/n0d1f1ad3b599",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Corso: 脊柱側弯症用装具・TLSO の三次元造形 | Ugani — 設備 スマートフォンによるスキャン、uFit、大型の CorsoPrinter を使用します。 設備と現地研修を導入して自施設で製作するか、Ugani に造形を依頼できます。",
+    "url": "https://ugani.org/ja/solutions/corso",
+    "pass": 3
+   },
+   {
+    "quote": "Coursera、4,400の講座を日本語に翻訳し、日本の学習者に向けた新しい...CORSO NAPOLEONE（コルソ・ナポレオーネ） | 日本・フットウェアブラ...Cursor導入企業の実態調査｜16社の事例 ... - ZennCORSO NAPOLEONE MILANO（コルソ・ナポレオーネ・ミラノ） | 日本・フ... — Mar 14, 2024 · 私たちはAIの力を使って4,000以上の講座を日本語に翻訳し、日本の学習者にAI時代のデジタルスキルを身につけるための、かつてないほどのアクセス性と柔軟性を提供してまいります。 Aug 12, 2026 · CORSO NAPOLEONE（コルソ・ナポレオーネ）は、ABC-MARTが 日本 国内で展開するメンズシューズブランド。 2000年代後半には メンズ のレザーカジュアル専門店として展開され、現在はドレスシューズ、ローフ",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000139287.html",
+    "pass": 3
+   },
+   {
+    "quote": "CORSO NAPOLEONE（コルソ・ナポレオーネ） | 日本・フットウェアブラ... — Aug 12, 2026 · CORSO NAPOLEONE（コルソ・ナポレオーネ）は、ABC-MARTが 日本 国内で展開するメンズシューズブランド。 2000年代後半には メンズ のレザーカジュアル専門店として展開され、現在はドレスシューズ、ローファー、モンクストラップなどを中心に扱っている。",
+    "url": "https://szu.jp/brands/corso-napoleone",
+    "pass": 3
+   },
+   {
+    "quote": "CORSO NAPOLEONE MILANO（コルソ・ナポレオーネ・ミラノ） | 日本・フ... — Sep 28, 2026 · CORSO NAPOLEONEから派生した新レーベルとして、親ブランドとは別の名称で展開されているライン。 ミラノ近郊の北イタリア・ヴェローナ地方にある1986年創業のファクトリーで生産され、トレンド性と遊び心を取り入れたコレクションとして紹介されている。",
+    "url": "https://szu.jp/brands/corso-napoleone-milano",
+    "pass": 3
+   },
+   {
+    "quote": "CORSO (for english) — Community Plaza CORSO [Urawa CORSO shopping center] is a shopping center, with more than 90 stores and services. The stores feature everything from foods and restaurants to clothes and souvenirs.",
+    "url": "https://urawa-corso.com/gb/index.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "CORSO｜美容室・ヘアサロン・富山県高岡市 — After its first open in 2006, CORSO has continued to pursue the most exceptional techniques and theories while contributing to both domestic and international collections as a hair and makeup salon.",
+    "url": "https://www.corso-hw.com/",
+    "pass": 3
+   },
+   {
+    "quote": "SR CorSo Japan | Swiss Re — Swiss Re Corporate Solutions Japan (SRIJ) is the Japan branch of Swiss Re Corporate Solutions, the commercial insurance arm of the Swiss Re Group.",
+    "url": "https://corporatesolutions.swissre.com/en/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Location | CORSO (for english) — 1-12-1 Takasago Urawa-ku Saitama-shi, Japan. TEL: 048-824-5555. Take JR Shonan Shinjuku Line/Keihin Tohoku Line/Takasaki line/Utsunomiya line to Urawa station. The shopping center is a three-minute walk from the Urawa station. Store Open 10:00-20:00. Restaurant (B1F) Open 11:00-22:00.",
+    "url": "https://urawa-corso.com/gb/access.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "Corso - Japan, 〒530-0013 Osaka, Kita Ward, Chayamachi, 19−19 ... — Corso is located in Higashiōsaka, Osaka Prefecture, and was founded in 2025-04-27. This business is working in the following industry: Hair Salon.",
+    "url": "https://www.cybo.com/JP-biz/corso",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies | Corso Systems — Learn how they partnered with Corso Systems to implement the process control and SCADA system, providing a turnkey automation solution for their self-designed and constructed refinery.",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies | Corso Systems — With total plant control and visibility in mind, Corso wrote PLC logic for system control, designed the HMI screens for operator use and data collection, and deployed a document tracking system for shipping and receiving tracking.",
+    "url": "https://corsosystems.com/case-studiesog",
+    "pass": 3
+   },
+   {
+    "quote": "Shopify Post-Purchase App Case Studies | Corso — Read Corso case studies from ecommerce brands improving post-purchase operations, from shipping protection and warranties to returns and customer support.",
+    "url": "https://www.corso.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Corso achieves real-time roadmap alignment and 5 ... — Corso (Information Technology and Services) partnered with Aha! (Computer Software) to solve key challenges. \"Corso - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/aha/case-study/corso-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Tupperware Brand Case Study: Lifetime Warranty Claims at ... — Tupperware Brand's lifetime warranty ran on two custom tools with no analytics, at thousands of claims a month. Replatforming it to Corso in the middle of a company-wide rebuild went flawlessly with zero complaints.",
+    "url": "https://www.corso.com/case-studies/tupperware",
+    "pass": 3
+   },
+   {
+    "quote": "Corso 2026 Company Profile: Valuation, Funding & Investors ...Corso Revenue, Funding & Valuation - prospeo.ioCorso Marketing Group Revenue, Funding & ValuationCorso - Overview, News & Similar companies | ZoomInfo.comCorso - Crunchbase Company Profile & FundingCorso (Business/Productivity Software) 2026 Company Profile ...Corso - 2025 Company Profile, Team, Funding & Competitors ... — Information o",
+    "url": "https://pitchbook.com/profiles/company/483675-04",
+    "pass": 3
+   },
+   {
+    "quote": "Corso Revenue, Funding & Valuation - prospeo.io — Corso has revenue of $2,000,000, estimated valuation of $6,400,000, $571,600 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/corso-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Corso Marketing Group Revenue, Funding & Valuation — Corso Marketing Group has revenue of $62,500,000, estimated valuation of $200,000,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/corso-marketing-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Corso - Overview, News & Similar companies | ZoomInfo.com — Compare insights from companies similar to Corso, focusing on performance, financial data, growth rates, and unique benchmarks to identify key industry trends and opportunities.",
+    "url": "https://www.zoominfo.com/c/corso/12977356",
+    "pass": 3
+   },
+   {
+    "quote": "Corso - Crunchbase Company Profile & Funding — Corso is an ever-developing suite of merchant services, here to replace hassle and frustration with confidence and care. We are an experienced and motivated band of top performers, here to do some good in a world that needs it, while infusing fun in spaces that crave it.",
+    "url": "https://www.crunchbase.com/organization/corso-c21d",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "LIVIANA CONTI、トレバラッビ、TreBarraBi、ヒューミリティ、humility、チャーリー、Charli",
+    "url": "https://urawa-corso.com/gb/index.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "Corso Systems implemented Ignition with the Sepasoft Recipe Module to help a company prevent operator mistakes which had been causing scrapped batches and hundreds of thousands of dollars in lost revenue.",
+    "url": "https://corsosystems.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Topicals Increases Revenue While Decreasing Workload",
+    "url": "https://www.corso.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "How Caraway Home Lifted Conversions and Boosted Revenue Using Corso",
+    "url": "https://www.corso.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "How Caraway Cut Warranty Tickets By 50 percent With Corso & Kustomer",
+    "url": "https://www.corso.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Premium cookware brand reduces warranty-related support volume by 50% and eliminates post-purchase friction through intelligent automation and native Kustomer integration",
+    "url": "https://www.corso.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "How Tupperware Brand automated 10,000+ lifetime warranty claims a month",
+    "url": "https://www.corso.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Tupperware Brand replatformed its lifetime warranty to Corso mid-rebuild, auto-approving claims, registering products that were never in Shopify, and gaining warranty analytics it never had before.",
+    "url": "https://www.corso.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "How Cotopaxi put 99% of warranty support in one Kustomer window",
+    "url": "https://www.corso.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "How Cotopaxi's warranty team replaced a manual Google Sheet with Corso inside Kustomer, putting 99% of what agents need in one view.",
+    "url": "https://www.corso.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Corso Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/corso-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Corso",
+    "url": "https://prospeo.io/c/corso-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/corso-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Corso is a products and services company specializing in Enterprise Architecture, Business Process and Strategic Planning. In September 2016, Corso was acquired by erwin Inc.",
+    "url": "https://prospeo.io/c/corso-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/corso-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/corso-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Corso?",
+    "url": "https://prospeo.io/c/corso-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Corso generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/corso-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/corso-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/corso-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Corso have?",
+    "url": "https://prospeo.io/c/corso-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/corso-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Corso Marketing Group Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/corso-marketing-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Corso Marketing Group Revenue",
+    "url": "https://prospeo.io/c/corso-marketing-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Corso Marketing Group",
+    "url": "https://prospeo.io/c/corso-marketing-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/corso-marketing-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/corso-marketing-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/corso-marketing-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Corso Marketing Group?",
+    "url": "https://prospeo.io/c/corso-marketing-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Corso Marketing Group generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/corso-marketing-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/corso-marketing-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/corso-marketing-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Corso Marketing Group have?",
+    "url": "https://prospeo.io/c/corso-marketing-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/corso-marketing-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "You can descend the cliff to Marina Piccola, where ferries to Capri and the Amalfi Coast depart and arrive, using the hotel's private elevator, so there is no need to walk up and down slopes with heavy luggage. The price is by no means cheap, but if you are looking for the best experience in Sorrento, first check the availability of this hotel.",
+    "url": "https://note.com/sumikiki/n/nf3e829acdbf8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The location, just a short walk to Piazza Tasso, offers the best access for after-dinner strolls or morning coffee. The staff are known for their attentive service and are highly regarded for their willingness to help with restaurant reservations and tour arrangements.",
+    "url": "https://note.com/sumikiki/n/nf3e829acdbf8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This is the perfect choice for those in Sant'Agnello who want to stay comfortably while getting the best value for their money. It has a warm, family-run atmosphere that will make you feel relaxed the moment you arrive.",
+    "url": "https://note.com/sumikiki/n/nf3e829acdbf8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Sorrento is a town spread out on top of a cliff. You have to climb a steep hill from the port (Marina Piccola) to the center. If you arrive by ferry, it is difficult to carry large suitcases up the hill, so use a taxi or the hotel's shuttle service.",
+    "url": "https://note.com/sumikiki/n/nf3e829acdbf8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Circumvesuviana railway connecting Sorrento and Naples is an essential mode of transport for accessing the ruins of Pompeii and Herculaneum. However, as there have been reports of pickpockets on trains heading toward Naples, please keep your belongings secure in crowded carriages.",
+    "url": "https://note.com/sumikiki/n/nf3e829acdbf8?hl=en",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Share this via e-mail",
+    "url": "https://corporatesolutions.swissre.com/en/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/corso-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/corso-marketing-group-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "10 Corso Como（ディエチ・コルソ・コモ）：元Vogue編集長カルラ・ソ... Jun 16, 2019 · このコモ通り（Corso Como）にはお洒落なブティックやオープンカフェが立ち並んでいるが、コルソ・コモは一際目立っており、特にファッション・ウィーク期間中は、世界中からファッション業界の人が訪れる。",
+    "url": "https://note.com/nao_msng/n/n0d1f1ad3b599",
+    "pass": 3
+   },
+   {
+    "quote": "Resident's Guide | 3 Recommended Hotels & Areas in Sorrento ... Aug 25, 2026 · The main streets, Corso Italia and Via San Cesareo, are well-lit, so you will rarely feel uneasy even if walking alone as a woman. As long as you follow general precautions (such as keeping an eye on your valuables), you can enjoy a worry-free stay. 3 Recommended Hotels [Luxury] Hotel Antiche Mura 👉 Check details and av",
+    "url": "https://note.com/sumikiki/n/nf3e829acdbf8?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "10 Corso Como（ディエチ・コルソ・コモ）：元Vogue編集長カルラ・ソッツァーニによるミラノを代表するコンセプトストア｜Nao Masunaga",
+    "url": "https://note.com/nao_msng/n/n0d1f1ad3b599",
+    "pass": 3
+   },
+   {
+    "quote": "10 Corso Como（ディエチ・コルソ・コモ）：元Vogue編集長カルラ・ソッツァーニによるミラノを代表するコンセプトストア",
+    "url": "https://note.com/nao_msng/n/n0d1f1ad3b599",
+    "pass": 3
+   },
+   {
+    "quote": "さを2015年のミラノ万博にかけて急速に開発が進んだガリバルディ駅（Garibaldi F. S.）。",
+    "url": "https://note.com/nao_msng/n/n0d1f1ad3b599",
+    "pass": 3
+   },
+   {
+    "quote": "そんなガリバルディ駅エリアにある10 Corso Como (ディエチ・コルソ・コモ）は、1991年のオープン以来、「コルソ・コモ」の愛称で親しまれている。",
+    "url": "https://note.com/nao_msng/n/n0d1f1ad3b599",
+    "pass": 3
+   },
+   {
+    "quote": "このコモ通り（Corso Como）にはお洒落なブティックやオープンカフェが立ち並んでいるが、コルソ・コモは一際目立っており、特にファッション・ウィーク期間中は、世界中からファッション業界の人が訪れる。",
+    "url": "https://note.com/nao_msng/n/n0d1f1ad3b599",
+    "pass": 3
+   },
+   {
+    "quote": "別冊版『Vogue Italia』(ヴォーグ イタリア）の元編集長",
+    "url": "https://note.com/nao_msng/n/n0d1f1ad3b599",
+    "pass": 3
+   },
+   {
+    "quote": "カルラ・ソッツァーニ（1947-; Carla Sozzani）",
+    "url": "https://note.com/nao_msng/n/n0d1f1ad3b599",
+    "pass": 3
+   },
+   {
+    "quote": "が、セレクトショップとしてオープンさせたのがコルソ・コモの始まり。",
+    "url": "https://note.com/nao_msng/n/n0d1f1ad3b599",
+    "pass": 3
+   },
+   {
+    "quote": "Resident's Guide | 3 Recommended Hotels & Areas in Sorrento [2026 Edition]｜「住んでる人に聞いてみた」編集部",
+    "url": "https://note.com/sumikiki/n/nf3e829acdbf8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Resident's Guide | 3 Recommended Hotels & Areas in Sorrento [2026 Edition]",
+    "url": "https://note.com/sumikiki/n/nf3e829acdbf8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Article updated: November 9, 2026 [PR]",
+    "url": "https://note.com/sumikiki/n/nf3e829acdbf8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hello, I'm SAKI, and I've been living in Italy for 9 years. I have visited Sorrento many times.",
+    "url": "https://note.com/sumikiki/n/nf3e829acdbf8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Sorrento is a small resort town spread out on a cliff overlooking the Bay of Naples, known as the gateway to the island of Capri and the Amalfi Coast. Famous for the classic song \"Come Back to Sorrento,\" this town is packed with the charm of Southern Italy, from alleys filled with the scent of lemons to breathtaking views of Mount Vesuvius from the cliffs and fresh seafood.",
+    "url": "https://note.com/sumikiki/n/nf3e829acdbf8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The town itself is very compact, and the center is small enough to explore entirely on foot. Compared to Naples, it is much safer, and it has a calm atmosphere where you can enjoy evening strolls.",
+    "url": "https://note.com/sumikiki/n/nf3e829acdbf8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "For your first trip to Sorrento, the following 3 areas are recommended👇",
+    "url": "https://note.com/sumikiki/n/nf3e829acdbf8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Find a hotel in the Centro (around Piazza Tasso)",
+    "url": "https://note.com/sumikiki/n/nf3e829acdbf8?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "CORSO (@CORSOsports) / X 1 107 CORSO @CORSOsports Sep 19 One of our favourite events of the year is here 🌈 Good luck to all our athletes in UCI Montréal 2026",
+    "url": "https://x.com/CORSOsports",
+    "pass": 3
+   },
+   {
+    "quote": "Corso (@CorsoBackup) / X Corso is the only free and open-source tool to back up your #ExchangeServer data, and you can filter for individual items in your backups when you need to selectively restore",
+    "url": "https://x.com/CorsoBackup",
+    "pass": 3
+   },
+   {
+    "quote": "Coach Corso (@Coach_Corso) / X Coach Corso @Coach_Corso Nov 28 Parody account THERE IS NO BETTER FEELING IN THE WORLD THAN TAKING THE JEEP FOR A SPIN AFTER YOU DRINK 9 BEERS AT THE BAR AND TURN THE TUNES ALL THE WAY UP",
+    "url": "https://x.com/Coach_Corso",
+    "pass": 3
+   },
+   {
+    "quote": "(COMMS OPEN) CORSO (@JudasCorso) / X (COMMS OPEN) CORSO🐝 @JudasCorso She/Her | They/them •🇲🇽🏳️⚧️ Hispanic artist• 《Director of @ TEAM_SUNNYSIDE_》 #RedRodent98 slop machine anywhere corso.straw.page Joined September 2022 606 Following 3,181 Followers",
+    "url": "https://x.com/JudasCorso",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Corso - LinkedIn Corso now covers shipping protection, returns and exchanges, AI exchange recommendations, branded tracking, product registrations and warranties, all in one place.",
+    "url": "https://www.linkedin.com/company/corsocommerce/",
+    "pass": 3
+   },
+   {
+    "quote": "Corso - LinkedIn Corso is a products and services company specializing in Enterprise Architecture, Business Process and Strategic Planning. In September 2016, Corso was acquired by erwin Inc.",
+    "url": "https://www.linkedin.com/company/corso",
+    "pass": 3
+   },
+   {
+    "quote": "Corso Systems | LinkedIn Corso Systems is proud to facilitate coast-to-coast coverage, serving major markets spanning from Portland to San Francisco, Chicago to Reno/Las Vegas, and the Philadelphia-Baltimore-DC-Richmond...",
+    "url": "https://gp.linkedin.com/company/corso-systems",
+    "pass": 3
+   },
+   {
+    "quote": "LinkedIn Learning: corsi di formazione online e sviluppo ... Introduzione all'intelligenza artificiale IA generativa: L'evoluzione della ricerca online intelligente Introduzione al prompt engineering per l'IA generativa Trova il corso giusto per te Scegli...",
+    "url": "https://it.linkedin.com/learning/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Corso Italian | Arlington VA - FacebookCorso - FacebookThe American Cane Corso - Facebook141° corso Allievi Carabinieri Ausiliari ACA - 1988/89 ...FacebookCorso's Flower & Garden Center | Sandusky OH - FacebookCorso Klub és Étterem Aug 1, 2026 · Spritz Season is back — sip all six, your 7th’s on us. 🍋🍊 Every July and August, Corso turns into your own little stretch of the Italian coast: six spritz",
+    "url": "https://www.facebook.com/corsoitalian/",
+    "pass": 3
+   },
+   {
+    "quote": "Corso - FacebookThe American Cane Corso - Facebook141° corso Allievi Carabinieri Ausiliari ACA - 1988/89 ...FacebookCorso's Flower & Garden Center | Sandusky OH - FacebookCorso Klub és Étterem Our boutiques are conceived as immersive spaces where craftsmanship, materials, and design come together to express the universe of Corso. From the textures and architectural details to the carefully conside",
+    "url": "https://www.facebook.com/corsojewelry/",
+    "pass": 3
+   },
+   {
+    "quote": "The American Cane Corso - Facebook Apr 27, 2020 · Welcome Corso fans and families! This group is a place to explore the various aspects of the Cane Corso. From light hearted topics, sharing of experiences, to a slightly heavier focus on educational material and resources.",
+    "url": "https://business.facebook.com/groups/theamericancanecorso/",
+    "pass": 3
+   },
+   {
+    "quote": "141° corso Allievi Carabinieri Ausiliari ACA - 1988/89 ... About this group Il 141° Corso Allievi Carabinieri Ausiliari (ACA) si è tenuto nella Scuola Allievi Carabinieri Cernaia di Torino a partire dal 1° Novembre 1988 per una durata complessiva di tre mesi circa. Al termine del corso i quasi 1000 allievi sono stati destinati in servizio in varie parti d'Italia per un minimo di altri 9 mesi.",
+    "url": "https://business.facebook.com/groups/58275101300/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://try.corso.com/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ugani.org/ja/solutions/corso",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000139287.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://szu.jp/brands/corso-napoleone",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://szu.jp/brands/corso-napoleone-milano",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://urawa-corso.com/gb/index.jsp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.corso-hw.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corporatesolutions.swissre.com/en/japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://urawa-corso.com/gb/access.jsp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corsosystems.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corsosystems.com/case-studiesog",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.corso.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/aha/case-study/corso-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/483675-04",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/corso-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/corso-marketing-group-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/corso/12977356",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/nao_msng/n/n0d1f1ad3b599",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sumikiki/n/nf3e829acdbf8?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/CORSOsports",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CorsoBackup",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Coach_Corso",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/JudasCorso",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/corsocommerce/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/corso",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://gp.linkedin.com/company/corso-systems",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/learning/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/corsoitalian/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/corsojewelry/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://business.facebook.com/groups/theamericancanecorso/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://business.facebook.com/groups/58275101300/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CORSOsports",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Corso 日本 導入",
+   "results": [
+    "https://ugani.org/ja/solutions/corso",
+    "https://prtimes.jp/main/html/rd/p/000000001.000139287.html",
+    "https://szu.jp/brands/corso-napoleone",
+    "https://szu.jp/brands/corso-napoleone-milano",
+    "https://senken.co.jp/posts/corso-260819",
+    "https://kuruma-news.jp/post/1142094",
+    "https://zenn.dev/yamato_snow/articles/00b77095eadfb3"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Corso 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Corso Japan",
+   "results": [
+    "https://urawa-corso.com/gb/index.jsp",
+    "https://www.corso-hw.com/",
+    "https://corporatesolutions.swissre.com/en/japan/",
+    "https://urawa-corso.com/gb/access.jsp",
+    "https://www.cybo.com/JP-biz/corso",
+    "https://concorsodeleganza.jp/",
+    "https://10corsocomo.com/en-jp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Corso manufacturing customer case study",
+   "results": [
+    "https://corsosystems.com/case-studies/",
+    "https://corsosystems.com/case-studiesog",
+    "https://www.corso.com/case-studies",
+    "https://www.casestudies.com/company/aha/case-study/corso-customer-case-study",
+    "https://www.corso.com/case-studies/tupperware",
+    "https://www.casestudies.com/company/corso",
+    "https://www.featuredcustomers.com/vendor/corso/case-studies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Corso white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.seoreseller.com/",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.canva.com/partners/reseller/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Corso founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/483675-04",
+    "https://prospeo.io/c/corso-revenue",
+    "https://prospeo.io/c/corso-marketing-group-revenue",
+    "https://www.zoominfo.com/c/corso/12977356",
+    "https://www.crunchbase.com/organization/corso-c21d",
+    "https://pitchbook.com/profiles/company/60806-89",
+    "https://tracxn.com/d/companies/corso/__YRjhaidOD10e_ghUX01LFToPn4ZwLpe5PDGWDNSMtT4"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Corso",
+   "results": [
+    "https://note.com/nao_msng/n/n0d1f1ad3b599",
+    "https://note.com/sumikiki/n/nf3e829acdbf8?hl=en",
+    "https://note.com/dashboard",
+    "https://note.com/tag/我々は宇宙人",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/hayakawagomi/n/n682bacc31330"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Corso",
+   "results": [
+    "https://x.com/CORSOsports",
+    "https://x.com/CorsoBackup",
+    "https://x.com/Coach_Corso",
+    "https://x.com/JudasCorso",
+    "https://x.com/aicorso",
+    "https://x.com/JudasCorso/status/2127274396934914368",
+    "https://x.com/CORSOsports/with_replies"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Corso",
+   "results": [
+    "https://www.linkedin.com/company/corsocommerce/",
+    "https://www.linkedin.com/company/corso",
+    "https://gp.linkedin.com/company/corso-systems",
+    "https://it.linkedin.com/learning/",
+    "https://it.linkedin.com/in/marianocorso",
+    "https://uk.linkedin.com/in/gcorso",
+    "https://in.linkedin.com/company/corso-india"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Corso",
+   "results": [
+    "https://www.facebook.com/corsoitalian/",
+    "https://www.facebook.com/corsojewelry/",
+    "https://business.facebook.com/groups/theamericancanecorso/",
+    "https://business.facebook.com/groups/58275101300/",
+    "https://l.facebook.com/",
+    "https://www.facebook.com/corsosgardencenter/",
+    "https://www.facebook.com/corsoetteremkaposvar/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Corso note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/koala_president",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/koala_president/all",
+    "https://newsdig.tbs.co.jp/articles/-/3109900"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Corso X 投稿",
+   "results": [
+    "https://x.com/CORSOsports",
+    "https://ai-corso.com/",
+    "https://x.com/canarycage/status/2117910615713063350",
+    "https://xfolio.jp/portfolio/official/fan_community/49770",
+    "https://www.witha.jp/sns・マーケティング/x-posting-guide-beginners/",
+    "https://www.patreon.com/aya_ai_illust/posts/xtou-gao-irasuto-168636958?l=it-IT",
+    "https://cosxive.net/new"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）"
+ }
+}

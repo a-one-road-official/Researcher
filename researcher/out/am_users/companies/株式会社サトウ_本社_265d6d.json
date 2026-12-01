@@ -1,0 +1,396 @@
+{
+ "name": "株式会社サトウ 本社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T04:45:26.072396+00:00",
+ "official_url": "http://www.sato-tools.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "佐藤　賢男",
+    "url": "https://sato-tools.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社　　　〒411-0843　静岡県三島市三好町16-11 沼津工場　〒410-0001　静岡県沼津市足高376-2",
+    "url": "https://sato-tools.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "・工作機械販売 ・機器及び工具販売 ・産業設備販売及び設置作業 ・精密部品加工 ・治具/専用機設計製作 ・各種補助金/助成金の申請サポート",
+    "url": "https://sato-tools.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "株式会社サトウ | 静岡県三島市 工作機械及び機器工具販売/精密部品加工/治具設計製作",
+    "url": "https://sato-tools.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自社工場で5軸加工・治具設計を実践",
+    "url": "https://sato-tools.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの最大の強みは、単なる販売店ではなく、自社工場において最新鋭の5軸加工機や3DCADを駆使した「実加工」と「治具設計」のノウハウを併せ持っている点にあります",
+    "url": "https://sato-tools.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 1
+   },
+   {
+    "quote": "3D設計のノウハウを最大限に活かし、複雑形状の試作から、高精度な治具部品の製作まで、妥協のない品質をお約束します",
+    "url": "https://sato-tools.co.jp/%E8%A8%AD%E5%82%99%E6%83%85%E5%A0%B1/",
+    "pass": 1
+   },
+   {
+    "quote": "治具・専用機の設計には、3D CAD「SOLIDWORKS」を採用しています",
+    "url": "https://sato-tools.co.jp/%E8%A8%AD%E5%82%99%E6%83%85%E5%A0%B1/",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "ヒアリングした内容を元にお客様にベストな製品とお見積りをご提案させていただきます",
+    "url": "https://sato-tools.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様との打ち合わせでも3Dモデルを活用し、完成イメージを共有しながら、最適な製品をご提案いたします",
+    "url": "https://sato-tools.co.jp/%E8%A8%AD%E5%82%99%E6%83%85%E5%A0%B1/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質：SUS304",
+    "url": "https://sato-tools.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：A5052",
+    "url": "https://sato-tools.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：C1020",
+    "url": "https://sato-tools.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：TB340",
+    "url": "https://sato-tools.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：C3604",
+    "url": "https://sato-tools.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：S45C",
+    "url": "https://sato-tools.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "まずはお問い合わせフォームよりご連絡ください",
+    "url": "https://sato-tools.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "3D設計のノウハウを最大限に活かし、複雑形状の試作から、高精度な治具部品の製作まで、妥協のない品質をお約束します",
+    "url": "https://sato-tools.co.jp/%E8%A8%AD%E5%82%99%E6%83%85%E5%A0%B1/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://sato-tools.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sato-tools.co.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sato-tools.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sato-tools.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sato-tools.co.jp/%E8%A8%AD%E5%82%99%E6%83%85%E5%A0%B1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sato-tools.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://satopro.co.jp/develop/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sato.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sato-tec.co.jp/?page_id=26",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://satoh.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/28/pc/search/corp89891/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sato-global.com/ja/about/company/overview/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://recruit-sato-kyoto.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.satosyokuhin.co.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://company.unagisato.jp/contact/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "サトウ 本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://satopro.co.jp/develop/",
+    "https://www.sato.co.jp/products/",
+    "https://sato-tec.co.jp/?page_id=26",
+    "https://mono.ipros.com/company/detail/2075129/category/",
+    "https://www.sato-global.com/ja/about/company/group/material/",
+    "https://satopro.co.jp/%E4%BE%8B-%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B%E3%83%9A%E3%83%BC%E3%82%B8/",
+    "http://satopack.jp/feature/",
+    "https://sato-tools.co.jp/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B/",
+    "https://quickorder.sato.co.jp/",
+    "https://www.beehive.govt.nz/release/budget-2024-delivers-new-zealand"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "サトウ 本社 会社概要 事業内容",
+   "results": [
+    "https://satoh.co.jp/company/",
+    "https://job.mynavi.jp/28/pc/search/corp89891/outline.html",
+    "https://www.sato-global.com/ja/about/company/overview/",
+    "https://company.unagisato.jp/company/",
+    "https://www.satosyokuhin.co.jp/corp/",
+    "https://www.careermap.jp/corporations/116957",
+    "https://satoh.co.jp/service/",
+    "https://recruit-sato-kyoto.com/company/outline/",
+    "https://www.sato-tofu.com/company/",
+    "https://socratic.org/questions/what-is-stoichiometry-with-acid-and-base-dissociation"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "サトウ 本社 お問い合わせ メール",
+   "results": [
+    "https://recruit-sato-kyoto.com/contact/",
+    "https://www.satosyokuhin.co.jp/inquiry/",
+    "https://company.unagisato.jp/contact/",
+    "https://www.sato-global.com/ja/ir/support/contact/",
+    "https://www.sato.co.jp/contact/other/",
+    "https://www.shop-satou.com/e-mailform-jp/inquiry.html",
+    "https://www.satou-shokuhin.co.jp/inquiry/contact/",
+    "https://satou-miyazaki.jp/pages/5/",
+    "https://www.kk-satou.co.jp/contact/",
+    "https://www.guideflow.com/blog/risk-based-authentication-software"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 39
+  },
+  {
+   "query": "site:note.com サトウ 本社",
+   "results": [
+    "https://note.com/boozerjp/n/nea33c249b7ea",
+    "https://note.com/loyal_orchid7518/n/n81c677bb1a4a",
+    "https://note.com/uq0820/n/nbc748b4080f3",
+    "https://note.com/m_bungeishunju/n/nd17810db9f0d",
+    "https://note.com/sato_company/n/n4b06488feeca",
+    "https://note.com/honmotoei/n/n1e9925450a44",
+    "https://note.com/happy_hebe580/n/ne6f7a462f659",
+    "https://note.com/atelier_y_staff/n/n35a951b63478",
+    "https://note.com/knowth/n/n6061663dfdee",
+    "https://genius.com/Eurythmics-here-comes-the-rain-again-lyrics"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "site:x.com サトウ 本社",
+   "results": [
+    "https://x.com/sato_cube/status/2081886744656720347",
+    "https://x.com/TakumaSatoRacer/status/1864128297426464854",
+    "https://x.com/_klavierbau",
+    "https://x.com/Amada_Japan/status/1859507060498682103",
+    "https://x.com/SATOGroupJP",
+    "https://x.com/SATOUSHOUKAI",
+    "https://x.com/naokisato31",
+    "https://x.com/Takashi81121214",
+    "https://x.com/RyotaSato_1028",
+    "https://x.com/OTAFUKU_GLOVE/status/1867482119968370825"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com サトウ 本社",
+   "results": [
+    "https://jp.linkedin.com/company/satocorporation",
+    "https://jp.linkedin.com/company/sato-toilets",
+    "https://www.linkedin.com/pub/dir/Aya/Satou",
+    "https://jp.linkedin.com/company/sato-europe",
+    "https://www.linkedin.com/pub/dir/Hiromi/Satou",
+    "https://www.linkedin.com/pub/dir/%E5%BD%A9/%E4%BD%90%E8%97%A4",
+    "https://jp.linkedin.com/company/satocorporation-jp",
+    "https://www.linkedin.com/pub/dir/Tsuyoshi/Sato",
+    "https://www.linkedin.com/pub/dir/%E9%A7%BF/%E4%BD%90%E8%97%A4",
+    "https://login.procore.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 28
+  },
+  {
+   "query": "site:facebook.com サトウ 本社",
+   "results": [
+    "https://www.facebook.com/satoh.hanamise/posts/%E3%83%8F%E3%83%AD%E3%82%A6%E3%82%A3%E3%83%B3%E3%83%95%E3%83%A9%E3%83%AF%E3%83%BC%E3%83%95%E3%82%A7%E3%82%A2%E6%9C%AC%E6%97%A5%E3%82%88%E3%82%8A%E9%96%8B%E5%82%AC%E4%B8%AD%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%82%B5%E3%83%88%E3%82%A6%E8%8A%B1%E5%BA%97-%E6%9C%AC%E7%A4%BE%E5%A3%B2%E5%BA%97-%E3%81%A7%E3%81%99%E6%9C%AC%E6%97%A5%E3%82%88%E3%82%8A%E5%90%84%E5%BA%97%E8%88%97%E3%81%A7%E9%96%8B%E5%82%AC%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%83%8F%E3%83%AD%E3%82%A6%E3%82%A3%E3%83%B3%E3%83%95%E3%83%A9%E3%83%AF%E3%83%BC%E3%83%95%E3%82%A7%E3%82%A2%E3%81%93%E3%81%AE%E6%99%82%E6%9C%9F%E3%81%AB%E3%83%94%E3%83%83%E3%82%BF%E3%83%AA%E3%81%AA%E3%82%AA%E3%83%AC%E3%83%B3%E3%82%B8%E3%82%84%E7%B4%AB%E3%81%AE/1893834298245814/",
+    "https://www.facebook.com/p/%E3%82%B5%E3%83%88%E3%82%A6%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-100054580354706/",
+    "https://www.facebook.com/100054625142308/posts/3dom%E6%9C%AC%E7%A4%BE-2019-09-29-construction-sora%E5%BB%BA%E8%A8%AD-photo-%E4%BD%90%E8%97%A4-%E6%98%8C%E4%BF%8A-masatoshi-sato-design-%E4%BD%90%E8%97%A4-%E6%98%8C%E4%BF%8A-ma/1542982692725155/",
+    "https://www.facebook.com/satoh.hanamise/posts/%E6%98%8E%E6%97%A5%E3%81%AF%E6%AF%8D%E3%81%AE%E6%97%A5%EF%B8%8F%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E6%9C%AC%E7%A4%BE%E5%A3%B2%E5%BA%97%E3%81%A7%E3%81%99%E6%98%8E%E6%97%A5510%E3%81%AF%E6%AF%8D%E3%81%AE%E6%97%A5%E3%81%A7%E3%81%99%E5%B9%B4%E3%81%AB%E4%B8%80%E5%BA%A6%E3%81%AE%E3%81%93%E3%81%AE%E6%97%A5%E3%81%AB%E6%97%A5%E9%A0%83%E3%81%AE%E6%84%9F%E8%AC%9D%E3%82%92%E3%81%8A%E8%8A%B1%E3%81%A8%E4%B8%80%E7%B7%92%E3%81%AB%E8%B4%88%E3%82%8A%E3%81%BE%E3%81%9B%E3%82%93%E3%81%8B%E5%BA%97%E9%A0%AD%E3%82%82%E3%81%84%E3%81%A4%E3%82%82%E3%82%88%E3%82%8A%E8%8F%AF%E3%82%84%E3%81%8B%E3%81%AB%E6%B2%A2%E5%B1%B1%E5%95%86%E5%93%81%E3%81%94%E7%94%A8%E6%84%8F%E3%81%97%E3%81%A6%E3%81%8A%E5%BE%85%E3%81%A1/1740082373621008/",
+    "https://www.facebook.com/satoh.hanamise/posts/%E3%83%A2%E3%82%B8%E3%83%A3%E3%83%A2%E3%82%B8%E3%83%A3%E3%81%AE%E3%81%93%E3%82%8C%E3%81%AF%E4%B8%80%E4%BD%93-%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E6%9C%AC%E7%A4%BE%E5%A3%B2%E5%BA%97%E3%81%A7%E3%81%99-%E6%A0%B9%E3%82%92%E6%A5%BD%E3%81%97%E3%82%80%E3%82%B0%E3%83%A9%E3%83%9E%E3%83%88%E3%83%95%E3%82%A3%E3%83%A9%E3%83%A0-%E9%80%9A%E7%A7%B0%E3%82%82%E3%81%98%E3%82%83%E3%83%9E%E3%83%88%E3%83%95%E3%82%A3%E3%83%A9%E3%83%A0%E3%81%AE%E7%B4%B9%E4%BB%8B%E3%81%A7%E3%81%99-%E6%B0%B4%E3%82%84%E3%82%8A%E3%81%AF%E5%A4%8F%E5%A0%B4%E3%81%AF57%E6%97%A5%E3%81%AB1%E5%9B%9E%E6%B0%B4%E3%82%92%E5%BC%B5%E3%81%A3%E3%81%9F%E3%83%90%E3%82%B1%E3%83%84%E3%81%AB%E3%81%A4%E3%81%91/1506586823637232/",
+    "https://www.facebook.com/sato.hirohumi/posts/%E4%BD%90%E8%97%A4%E3%81%B2%E3%82%8D%E3%81%B5%E3%81%BF%E3%81%A7%E3%81%99-11%E6%9C%887%E6%97%A5%E5%9C%9F%E7%A7%81%E3%81%AE%E5%8B%A4%E5%8B%99%E3%81%99%E3%82%8B%E6%A0%AAjera%E6%9C%AC%E7%A4%BE%E3%81%AB%E3%81%A6%E5%B9%B4%E3%81%AB%E4%B8%80%E5%BA%A6%E3%81%AE%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88thanks-day%E3%81%8C%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F-%E7%A7%81%E3%82%82%E4%B8%80%E6%97%A5jera%E5%8A%B4%E7%B5%84%E6%9C%AC%E9%83%A8%E3%81%AE%E3%83%96%E3%83%BC%E3%82%B9%E3%81%A7%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E3%83%A9/1598917418919775/",
+    "https://www.facebook.com/satoh.hanamise/videos/1196808143009042/",
+    "https://www.facebook.com/satoh.hanamise/posts/%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF-s-flesatoh-hanamise%E3%82%B5%E3%83%88%E3%82%A6%E8%8A%B1%E5%BA%97%E3%81%A7%E3%81%99-11%E6%9C%8822%E6%97%A5%E3%81%AF%E3%81%84%E3%81%84%E5%A4%AB%E5%A9%A6%E3%81%AE%E6%97%A5-%E3%83%90%E3%83%A9%E3%83%95%E3%82%A7%E3%82%A2%E9%96%8B%E5%82%AC%E4%B8%AD%E3%81%A7%E3%81%99-%E8%A8%98%E5%BF%B5%E6%97%A5%E3%81%A7%E3%82%82%E6%99%AE%E9%80%9A%E3%81%AE%E6%97%A5%E3%81%A7%E3%82%82%E6%97%A5%E5%B8%B8%E3%82%92%E5%BD%A9%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%BE%E3%81%9B%E3%82%93%E3%81%8B/1926668441629066/",
+    "https://uk.linkedin.com/in/michael-cole-6b6965369",
+    "https://jp.linkedin.com/company/サトレストランシステムズ・グループ"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "サトウ 本社 note 社長",
+   "results": [
+    "https://note.com/boxjapan/n/n0edcc6dda9fb",
+    "https://note.com/thesmile_company",
+    "https://keiei-note.wizbiz.jp/138-2/",
+    "https://x.com/sadaaki",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.com/masaomisato/n/nd8f0b42f6a91",
+    "https://note-lifestyle.jp/about_us/",
+    "https://note.com/sato_company/n/n4b06488feeca",
+    "https://prtimes.jp/main/html/rd/p/000000296.000011403.html",
+    "https://wheelgenerator.com/spinner-wheels-online/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 21
+  },
+  {
+   "query": "サトウ 本社 X 投稿",
+   "results": [
+    "https://x.com/SATOGroupJP",
+    "https://www.sato-global.com/ja/about/company/overview/",
+    "https://www.sato.co.jp/",
+    "https://www.nikkei.com/article/DGXZQOUA220HT0S6A820C2000000/",
+    "https://www.sato-global.com/ja/socialmedia/",
+    "https://x.com/satoseiyaku_co",
+    "https://satoh.co.jp/privacypolicy/",
+    "https://www.nikkansports.com/entertainment/news/202607080000870.html",
+    "https://www.telnavi.jp/phone/0988988700",
+    "https://en.wikipedia.org/wiki/2026–27_North_Carolina_Tar_Heels_men's_basketball_team"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 29
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

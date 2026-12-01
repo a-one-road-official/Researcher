@@ -1,0 +1,685 @@
+{
+ "name": "東航エンジニアリング株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T04:31:32.036002+00:00",
+ "official_url": "http://www.toko-eng.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒484-0081 愛知県犬山市犬山辰ヶ池38番地7",
+    "url": "https://toko-eng.co.jp/company/about/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　松山保臣",
+    "url": "https://toko-eng.co.jp/company/about/",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役社長",
+    "value": "松山 保臣",
+    "url": "https://toko-eng.co.jp/company/message/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "138名（令和8年4月1日）",
+    "url": "https://toko-eng.co.jp/company/about/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主な取引先",
+    "value": "三菱重工業株式会社名古屋航空宇宙システム製作所 三菱重工業株式会社名古屋誘導推進システム製作所 【三菱重工業関連会社】 株式会社エムエイチアイロジテック MHIエアロテクノロジーズ 株式会社IHIエアロスペース JAXA（宇宙航空研究開発機構） 多摩川精機株式会社",
+    "url": "https://toko-eng.co.jp/company/about/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "航空宇宙の最前線で、",
+    "url": "https://toko-eng.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙分野に特化したエンジニアが、設計・試験・生産技術・品質保証など開発の各工程に対応",
+    "url": "https://toko-eng.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "高い信頼性が求められる航空宇宙分野において、確かな技術力と品質管理体制を強みに、地上試験用ワイヤーハーネスおよび試験装置の設計・開発・製造まで一貫して対応し、高品質なサービスを提供します",
+    "url": "https://toko-eng.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "エンジニア志望の方、宇宙・航空機の仕事に携わりたい方など、",
+    "url": "https://toko-eng.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "三菱重工業株式会社名古屋航空宇宙システム製作所",
+    "url": "https://toko-eng.co.jp/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "三菱重工業（株）名古屋航空宇宙システム製作所と構内請負工事、購買・委託加工に関する契約を締結",
+    "url": "https://toko-eng.co.jp/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "日産自動車（株）と派遣就業に関する契約を締結",
+    "url": "https://toko-eng.co.jp/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "三菱重工業（株）名古屋航空宇宙システム製作所から[JIS9100]と同等の[MSJ4000]認証を取得",
+    "url": "https://toko-eng.co.jp/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "三菱航空機株式会社と派遣就業に関する契約を締結",
+    "url": "https://toko-eng.co.jp/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙分野に特化したエンジニアが、設計・試験・生産技術・品質保証など開発の各工程に対応",
+    "url": "https://toko-eng.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "高い信頼性が求められる航空宇宙分野において、確かな技術力と品質管理体制を強みに、地上試験用ワイヤーハーネスおよび試験装置の設計・開発・製造まで一貫して対応し、高品質なサービスを提供します",
+    "url": "https://toko-eng.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙分野に特化したエンジニアが、設計・試験・生産技術・品質保証など開発の各工程に対応",
+    "url": "https://toko-eng.co.jp/business/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "航空機等の定期修理/組立作業の各工程手順書（試験手順含む）作成",
+    "url": "https://toko-eng.co.jp/business/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "航空機・宇宙装備品等の品質保証業務（工程承認・検査要領／手順書・検査成績書の作成）",
+    "url": "https://toko-eng.co.jp/business/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "創業以来、大手重工メーカーとともに、航空機やロケット開発という最先端かつ大規模なプロジェクトに携わってきました",
+    "url": "https://toko-eng.co.jp/business/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "腰を据えて技術を磨ける環境のもと、私たちはこれからもプロジェクトの中核として、日本の空と宇宙の発展に寄与してまいります",
+    "url": "https://toko-eng.co.jp/business/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "高い信頼性が求められる航空宇宙分野において、確かな技術力と品質管理体制を強みに、試験装置および地上試験用ワイヤーハーネスの設計・開発・製造まで一貫して対応し、高品質なサービスを提供します",
+    "url": "https://toko-eng.co.jp/business/contract/",
+    "pass": 1
+   },
+   {
+    "quote": "設計から製作まで一貫して携わる技術力と柔軟性を強みに、航空・産業分野をはじめとするさまざまな分野へ高品質で信頼性の高い製品を提供しています",
+    "url": "https://toko-eng.co.jp/business/contract/",
+    "pass": 1
+   },
+   {
+    "quote": "これからも、航空宇宙分野の安全性と確実な運用を支える技術者集団として、責任と誇りを持って取り組んでまいります",
+    "url": "https://toko-eng.co.jp/business/contract/",
+    "pass": 1
+   },
+   {
+    "quote": "高度な技術力と豊富な知見を生かし、航空宇宙業界の発展に貢献しています",
+    "url": "https://toko-eng.co.jp/company/message/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、空と宇宙の未来をデザインしています",
+    "url": "https://toko-eng.co.jp/company/message/",
+    "pass": 1
+   },
+   {
+    "quote": "高い信頼性が求められる航空宇宙・防衛分野を、技術と人の力で支え、社会の発展に貢献します",
+    "url": "https://toko-eng.co.jp/company/message/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、航空宇宙に特化したエンジニアリング集団です",
+    "url": "https://toko-eng.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙に興味のある方、航空宇宙分野で成長したいという方を募集しています★",
+    "url": "https://toko-eng.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙分野への興味を持ち、主体的に学び続けられる方を求めています",
+    "url": "https://toko-eng.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "衛星から航空機、ロケットまで—",
+    "url": "https://toko-eng.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙分野において当社が手がける仕事の幅広さを、",
+    "url": "https://toko-eng.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "航空・宇宙分野の、高い信頼性が求められる現場を支える技術として活用されている",
+    "url": "https://toko-eng.co.jp/business/contract/test-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "「空に道を作る」壮大なフィールドで航空宇宙の未来に挑戦しよう！",
+    "url": "https://job.mynavi.jp/27/pc/search/corp104200/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "【説明会開催】航空宇宙業界を私達と一緒に盛り上げよう！",
+    "url": "https://job.mynavi.jp/27/pc/search/corp104200/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "航空宇宙分野の開発において、担当した製品が大空を飛ぶ時には大きな達成感があります",
+    "url": "https://job.mynavi.jp/27/pc/search/corp104200/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "航空宇宙関連の強みを生かし新たな事業分野にも挑戦",
+    "url": "https://job.mynavi.jp/27/pc/search/corp104200/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "航空機メーカーの開発現場で最先端の技術に触れる毎日の中、航空機産業を支えているという実感が得られます！",
+    "url": "https://job.mynavi.jp/27/pc/search/corp104200/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "航空・宇宙技術に挑み続ける総合エンジニアリング集団",
+    "url": "https://job.mynavi.jp/27/pc/search/corp104200/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "「航空機は1人ではつくれません",
+    "url": "https://job.mynavi.jp/27/pc/search/corp104200/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "航空機にはクルマと同様にワイヤーハーネスという伝送システムが張り巡らされ、機体制御に使用されています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp104200/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "そのほかにもヘリコプターに搭載される装備品の実習装置や、H3ロケットの機能試験装置なども手がけています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp104200/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "今後も航空宇宙のエレクトロニクス分野に、積極的に取り組んでいくつもりです",
+    "url": "https://job.mynavi.jp/27/pc/search/corp104200/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "航空宇宙業界の魅力といえば、自分が担当した製品が大空を飛ぶこと",
+    "url": "https://job.mynavi.jp/27/pc/search/corp104200/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "しかも当社ならいろいろなタイプの航空機に携われる上、任される職種も工程も多彩",
+    "url": "https://job.mynavi.jp/27/pc/search/corp104200/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "社員一丸となって「技術の向上」「新分野の開拓」をテーマに『技術の蓄積』を図り、21世紀の航空宇宙産業に貢献するエンジニアリング会社として発展を続けています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp104200/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "最先端技術が使用された航空宇宙業界で特に電気・電子・機械・情報・通信制御系技術者の活躍するフィールドは拡張を続けており、更なる飛躍を目指すエンジニアリング魂を持つ方を募集します",
+    "url": "https://job.mynavi.jp/27/pc/search/corp104200/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "航空宇宙分野企業のパートナー会社として「航空機」「ロケット」「輸送機」等のシステム開発・設計、そして製品化まで携わっています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp104200/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "航空機／ロケットの開発は5年、10年と長期にわたるプロジェクトです",
+    "url": "https://job.mynavi.jp/27/pc/search/corp104200/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "次世代大型ロケットH3をはじめ、新型の飛行機やロケットの開発に携わります",
+    "url": "https://job.mynavi.jp/27/pc/search/corp104200/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "航空機等の定期修理/組立作業の各工程手順書（試験手順含む）作成",
+    "url": "https://job.mynavi.jp/27/pc/search/corp104200/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "航空機・宇宙装備品等の品質保証業務（工程承認・検査要領／手順書・検査成績書の作成）",
+    "url": "https://job.mynavi.jp/27/pc/search/corp104200/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "中日本航空専門学校、日本航空大学校、日本工学院八王子専門学校、成田国際航空専門学校、名古屋工学院専門学校",
+    "url": "https://job.mynavi.jp/27/pc/search/corp104200/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "航空宇宙・防衛分野という高い専門性が求められる現場で、実務を通じて着実に成長できる環境があります",
+    "url": "https://toko-eng.co.jp/recruit/recruitinfo/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは、航空宇宙・防衛分野を中心に、社会を支える重要な技術領域における「ものづくり」を支えています",
+    "url": "https://toko-eng.co.jp/recruit/recruitinfo/",
+    "pass": 3
+   },
+   {
+    "quote": "航空宇宙分野に関わる設計・試験・生産技術・品質保証など、開発の各工程に携わります",
+    "url": "https://toko-eng.co.jp/recruit/recruitinfo/",
+    "pass": 3
+   },
+   {
+    "quote": "航空宇宙分野に興味を持ち、主体的に学び続けられる方を歓迎します",
+    "url": "https://toko-eng.co.jp/recruit/recruitinfo/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "設計から製作まで一貫して携わる技術力と柔軟性を強みに、航空・産業分野をはじめとするさまざまな分野へ高品質で信頼性の高い製品を提供しています",
+    "url": "https://toko-eng.co.jp/business/contract/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙分野の開発において、担当した製品が大空を飛ぶ時には大きな達成感があります",
+    "url": "https://job.mynavi.jp/27/pc/search/corp104200/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "航空宇宙業界の魅力といえば、自分が担当した製品が大空を飛ぶこと",
+    "url": "https://job.mynavi.jp/27/pc/search/corp104200/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "航空宇宙分野企業のパートナー会社として「航空機」「ロケット」「輸送機」等のシステム開発・設計、そして製品化まで携わっています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp104200/outline.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 ・組織図・アクセス・沿革 - 東航エンジニアリング — 会社概要 ・組織図・アクセス・沿革 - 東航エンジニアリング 東航エンジニアリング株式会社 https://toko-eng.co.jp > company > about",
+    "url": "https://toko-eng.co.jp/company/about/",
+    "pass": 3
+   },
+   {
+    "quote": "東航エンジニアリング (株)の新卒採用・ 会社概要 | マイナビ2027 — 東航エンジニアリング (株)の新卒採用・ 会社概要 | マイナビ2027 マイナビ https://job.mynavi.jp > search > corp104200 > outline",
+    "url": "https://job.mynavi.jp/27/pc/search/corp104200/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "募集要項 | 採用 情報 - 東航エンジニアリング株式会社 — 募集要項 | 採用 情報 - 東航エンジニアリング株式会社 東航エンジニアリング株式会社 https://toko-eng.co.jp > recruit > recruitinfo",
+    "url": "https://toko-eng.co.jp/recruit/recruitinfo/",
+    "pass": 3
+   },
+   {
+    "quote": "東航エンジニアリング | 企業 情報 | イプロスものづくり — 東航エンジニアリング | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 航空・宇宙",
+    "url": "https://mono.ipros.com/company/detail/2070782/",
+    "pass": 3
+   },
+   {
+    "quote": "東航エンジニアリング 株式 会社 - SalesNow — 東航エンジニアリング 株式 会社 - SalesNow SalesNow https://salesnow.jp > トップ > 都道府県 > 愛知県",
+    "url": "https://salesnow.jp/db/companies/jcbeerrnmt681a30",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 東航エンジニアリング株式会社 — お問い合わせ - 東航エンジニアリング株式会社 東航エンジニアリング株式会社 https://toko-eng.co.jp > contact",
+    "url": "https://toko-eng.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "弊社ならびに各種事業に関するご意見、ご相談、ご質問などにつきましては、下記のお問い合わせフォームもしくはお電話・FAXよりご連絡ください",
+    "url": "https://toko-eng.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "なお、返答に関しましてはできる限り早く対応させていただくつもりですが、お問い合わせの内容によっては、返信に時間がかかる場合や、回答できかねる場合がございます",
+    "url": "https://toko-eng.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "東航エンジニアリング 株式会社 | Inuyama-shi Aichi - Facebook 東航エンジニアリング 株式会社 | Inuyama-shi Aichi - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/p/%E6%9D%B1%E8%88%AA%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-61577646698999/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://toko-eng.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toko-eng.co.jp/company/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toko-eng.co.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toko-eng.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toko-eng.co.jp/company/margin/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toko-eng.co.jp/business/solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toko-eng.co.jp/business/contract/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toko-eng.co.jp/company/message/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toko-eng.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toko-eng.co.jp/business/contract/test-equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toko-eng.co.jp/business/contract/wireharnes/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toko-eng.co.jp/company/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp104200/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toko-eng.co.jp/recruit/recruitinfo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toko-eng.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toyo-eng.com/jp/common/contacts/form4.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toyobo-eng.co.jp/contact-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/p/%E6%9D%B1%E8%88%AA%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-61577646698999/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/%E6%9D%B1%E8%88%AA%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-61577646698999/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "東航エンジニアリング 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://www.rd-stuff.com/injectionmolding-lp/",
+    "https://www.hotty.co.jp/product/shasyutsuseikei/",
+    "https://www.manufacturing-world.jp/tokyo/en-gb/search/2026mto0701/product/product-details.exh-b7450a87-b0db-4167-93fe-42cdb78f3ef1.%E8%A9%A6%E4%BD%9C%E3%83%BB%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88.pro-4cdef4ba-f5ed-454f-8a29-e78c416fd25e.html",
+    "https://www.sumidabyora.co.jp/blog/%E6%A8%B9%E8%84%82%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A9%A6%E4%BD%9C%E3%83%BB%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E8%A3%BD%E4%BD%9C%EF%BD%9Cpom%E3%83%BBpeek%E3%83%BBptfe%E3%81%AE%E7%89%B9/",
+    "https://toko-eng.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "東航エンジニアリング 会社概要 事業内容",
+   "results": [
+    "https://toko-eng.co.jp/company/about/",
+    "https://job.mynavi.jp/27/pc/search/corp104200/outline.html",
+    "https://toko-eng.co.jp/recruit/recruitinfo/",
+    "https://mono.ipros.com/company/detail/2070782/",
+    "https://salesnow.jp/db/companies/jcbeerrnmt681a30",
+    "https://next.rikunabi.com/viewjob/jk952c6dfd481bfc0b/",
+    "https://en-gage.net/toko-eng_saiyo/",
+    "https://jobtalk.jp/companies/25006/answers",
+    "https://compalyze.co.jp/company/5180001080845",
+    "https://toko-eng.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "東航エンジニアリング お問い合わせ メール",
+   "results": [
+    "https://toko-eng.co.jp/contact/",
+    "https://www.toyo-eng.com/jp/common/contacts/form4.html",
+    "https://www.toyobo-eng.co.jp/contact-us/",
+    "https://www.toray-eng.co.jp/contact/",
+    "https://www.towaeng.co.jp/inquiry/",
+    "https://job.mynavi.jp/27/pc/search/corp104200/recruiting_course27025959/recruiting_course.html",
+    "https://www.toyo-engineering.co.jp/contact/",
+    "http://www.cna-koyukai.org/a/post-78.html",
+    "https://mono.ipros.com/company/detail/2070782/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com 東航エンジニアリング",
+   "results": [
+    "https://note.com/ukocean/n/nccd6ad1e859f",
+    "https://note.com/amane_bombaye/n/n546f07a76db4",
+    "https://note.com/hirai_yasushi/n/nc881af6db71c",
+    "https://note.com/treng657",
+    "https://note.com/dream/n/n1e6a5f2e72c5",
+    "https://note.com/toyo_engineering",
+    "https://note.com/toyo_engineering/n/n99cf15c667d1",
+    "https://note.com/toyo_engineering/n/nce18b9af6ede",
+    "https://note.com/toyo_engineering/n/n7c714c3a76d2",
+    "https://note.com/magic_swift2546/n/na19d925f4c2d"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com 東航エンジニアリング",
+   "results": [
+    "https://x.com/CEAirglobal",
+    "https://x.com/UTokyo_Bioeng",
+    "https://x.com/Kaiun001",
+    "https://x.com/o_b_a",
+    "https://x.com/",
+    "https://x.com/gifu_tokoden",
+    "https://x.com/feed_fujita_eng",
+    "https://x.com/kondoeng",
+    "https://x.com/miyaji_eng",
+    "https://x.com/Toshi_Aoki_JPS/status/2124733358735491429"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:linkedin.com 東航エンジニアリング",
+   "results": [
+    "https://www.linkedin.com/pub/dir/%E6%95%8F%E5%A4%AB/%E6%9E%97",
+    "https://www.linkedin.com/pub/dir/Toshio/Hayashi",
+    "https://jp.linkedin.com/pub/dir/Toshio/Hayashi/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://www.linkedin.com/pub/dir/+/Azuma/jp-7680-Osaka,-Japan",
+    "https://www.linkedin.com/posts/michael-giese-a6050a2_it-was-a-great-pleasure-to-welcome-china-activity-7528854104782168064-LtZ3",
+    "https://fr.linkedin.com/in/maxime-boutet-0b5592170"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "site:facebook.com 東航エンジニアリング",
+   "results": [
+    "https://www.facebook.com/p/%E6%9D%B1%E8%88%AA%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-61577646698999/",
+    "https://www.facebook.com/61577646698999/posts/%E3%81%84%E3%82%88%E3%81%84%E3%82%885days%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%83%E3%83%97%E3%81%AE%E9%96%8B%E5%82%AC%E3%81%8C%E8%BF%91%E3%81%A5%E3%81%84%E3%81%A6%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-%E6%9C%AC%E6%97%A5%E5%BD%93%E6%97%A5%E3%81%AB%E5%90%91%E3%81%91%E3%81%9F%E6%9C%80%E7%B5%82%E6%89%93%E3%81%A1%E5%90%88%E3%82%8F%E3%81%9B%E3%82%92%E8%A1%8C%E3%81%84%E6%BA%96%E5%82%99%E3%82%82%E5%A4%A7%E8%A9%B0%E3%82%81-%E5%8F%82%E5%8A%A0%E3%81%97%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%82%8B%E7%9A%86%E3%81%95%E3%82%93%E3%81%AB%E3%81%A8%E3%81%A3%E3%81%A6%E6%A5%BD%E3%81%97%E3%81%8F%E5%AD%A6%E3%81%B3%E3%81%AE%E3%81%82%E3%82%8B5/122179892906921556/",
+    "https://www.facebook.com/photo.php?fbid=1430331965816613&set=a.412707534245733&type=3",
+    "https://www.facebook.com/TWCEAIR/",
+    "https://www.facebook.com/airwaysmagazine/posts/aercap-has-signed-lease-agreements-with-china-southern-air-logistics-for-three-b/1343334181302750/",
+    "https://www.facebook.com/AVIO.KNOWLEDGE/posts/a320-classic-vs-enhanced-take-a-look-on-fap/1772842864882195/",
+    "https://www.facebook.com/TWCEAIR/posts/%E6%9D%B1%E8%88%AA%E7%A9%BA%E4%B8%ADwi-fi-%E6%9C%83%E5%93%A1%E5%8F%AF%E4%BA%AB%E5%85%8D%E8%B2%BB%E6%8F%90%E9%80%9F73%E8%B2%BC%E6%96%87%E5%B0%8F%E7%87%95%E5%AD%90%E6%89%8D%E8%B7%9F%E5%A4%A7%E5%AE%B6%E5%88%86%E4%BA%AB%E6%9D%B1%E8%88%AA%E5%AF%A6%E7%8F%BE%E5%AF%AC%E5%BB%A3%E9%AB%94%E6%A9%9F%E5%85%A8%E8%89%99%E5%85%8D%E8%B2%BBwi-fi-%EF%B8%8F%E7%8F%BE%E5%9C%A8%E7%82%BA%E6%9D%B1%E6%96%B9%E8%90%AC%E9%87%8C%E8%A1%8C%E6%9C%83%E5%93%A1%E7%8D%BB%E4%B8%8A%E7%9A%84%E4%B8%80%E4%BB%BD%E9%80%B2%E9%9A%8E%E4%B9%8B%E7%A6%AE%E9%80%99%E6%AC%A1%E5%8D%87%E7%B4%9A%E7%9A%84%E4%B8%8D%E5%8F%AA%E6%98%AF%E5%85%8D%E8%B2%BB%E8%80%8C/1438274418334837/",
+    "https://www.facebook.com/ceair/posts/ceairinthepastdecade-ceair-has-created-new-products-ceair-has-launched-fly-at-wi/3387646914798559/",
+    "https://www.facebook.com/TWCEAIR/posts/%E7%99%BB%E6%A9%9F%E8%AD%89%E7%89%8C%E5%85%88%E5%88%A5%E6%89%94-%E6%82%A8%E7%9A%84%E6%97%85%E7%A8%8B%E5%A5%BD%E5%BA%B7%E6%AD%A3%E8%A6%81%E9%96%8B%E5%A7%8B-%E4%B8%8B%E9%A3%9B%E6%A9%9F%E5%BE%8C-%E4%BD%A0%E7%9A%84%E7%99%BB%E6%A9%9F%E8%AD%89%E7%89%8C%E9%80%9A%E5%B8%B8%E5%8E%BB%E5%93%AA%E4%BA%86-%E5%A1%9E%E9%80%B2%E8%AD%B7%E7%85%A7-%E4%B8%9F%E9%80%B2%E5%8C%85%E5%8C%85-%E9%82%84%E6%98%AF%E9%80%9A%E5%B8%B8%E6%8B%8D%E5%AE%8C%E7%85%A7%E5%B0%B1%E5%8A%9F%E6%88%90%E8%BA%AB%E9%80%80%E4%BA%86%E5%91%A2-%E9%80%99%E5%BC%B5%E7%9C%8B%E4%BC%BC%E5%B9%B3%E5%87%A1%E7%9A%84%E7%99%BB%E6%A9%9F%E8%AD%89%E7%89%8C%E5%85%B6%E5%AF%A6%E9%82%84%E6%9C%89%E4%B8%8B%E5%8D%8A%E5%A0%B4/1483002423862036/",
+    "https://www.facebook.com/61577646698999/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "東航エンジニアリング note 社長",
+   "results": [
+    "https://toko-eng.co.jp/company/message/",
+    "https://note.com/mystar_group/n/n71657bc63530",
+    "https://toko-eng.co.jp/company/about/",
+    "https://syukatsu-kaigi.jp/companies/33726/word_mouths",
+    "https://www.instagram.com/p/DeL348Ln1Jf/",
+    "https://syukatsu-kaigi.jp/companies/33726/post_items/2/word_mouths",
+    "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0427/2026042700361.pdf",
+    "https://www.nikkan.co.jp/jinjis/detail/2018-04-10/2025-10/6496",
+    "https://toko-eng.co.jp/company/",
+    "https://www.toyo-eng.com/jp/ja/company/executive/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "東航エンジニアリング X 投稿",
+   "results": [
+    "https://toko-eng.co.jp/",
+    "https://www.instagram.com/tke_19880708/",
+    "https://syukatsu-kaigi.jp/companies/33726",
+    "https://www.facebook.com/p/%E6%9D%B1%E8%88%AA%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-61577646698999/",
+    "http://www.cna-koyukai.org/8c84a34fd01b344d2458bcdeef4627d270931449.pdf",
+    "https://www.net-friends.co.jp/works/296/",
+    "https://toko-eng.co.jp/recruit/crosstalk/",
+    "https://jp.indeed.com/cmp/%E6%9D%B1%E8%88%AA%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE",
+    "https://syukatsu-kaigi.jp/companies/33726/word_mouths",
+    "https://www.instagram.com/tke_19880708/reels/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部11頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部11頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部11頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部11頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部11頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部11頁・検索9回）"
+ }
+}

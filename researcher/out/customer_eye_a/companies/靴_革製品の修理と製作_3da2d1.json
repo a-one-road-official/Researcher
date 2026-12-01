@@ -1,0 +1,671 @@
+{
+ "name": "靴・革製品の修理と製作",
+ "en": "leather goods repair and making",
+ "aliases": [
+  "革工房",
+  "靴修理"
+ ],
+ "context": "A条件の小規模工房・修理店",
+ "kind": "market",
+ "researched_at": "2026-12-01T05:26:29.195707+00:00",
+ "evidence": {
+  "項目2_払う困りごと": [
+   {
+    "quote": "丁寧な手作業や高品質な材料を用いたサービスが好評",
+    "url": "https://j-net21.smrj.go.jp/startup/guide/service/shoe-repair.html",
+    "pass": 3
+   },
+   {
+    "quote": "第７回 JLPMA会員向けオンラインセミナー テーマ：「集客に役立つGoogleMap活用法（MEO対策）」",
+    "url": "https://jlpma.net/",
+    "pass": 3
+   },
+   {
+    "quote": "宣伝・広告・集客・売上アップ・SEO対策・アクセスアップに最適♪",
+    "url": "https://shoepara.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "靴関連企業の宣伝・ネット集客・アクセスアップ・SEO対策・売上アップに最適です♪広告もご用意しております",
+    "url": "https://shoepara.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "その後で、一つ一つ職人が手作業で修理します",
+    "url": "https://www.minit.co.jp/service/shoe_repair/",
+    "pass": 3
+   },
+   {
+    "quote": "高い技術力で多くの商品に新たな価値を与えてきた一方で、現在は技術継承という課題にも直面しています",
+    "url": "https://desitugu.jp/works/almak/",
+    "pass": 3
+   },
+   {
+    "quote": "現在、同社で働く職人の長年培われてきた技術を次の世代へ受け継いでいくことが大きな課題になっています",
+    "url": "https://desitugu.jp/works/almak/",
+    "pass": 3
+   },
+   {
+    "quote": "集客力の高い施設に入居していることが多く、開業費用の安さにも惹かれ、家賃負担がないことも最大のリスクヘッジになる",
+    "url": "https://www.talent-book.jp/reform-s/stories/53082",
+    "pass": 3
+   },
+   {
+    "quote": "「今後は、おゆみ野店の売上拡大を喫緊の課題としながら、お互い厚い信頼で結ばれた師弟関係のような人材を育てていきたいです",
+    "url": "https://www.talent-book.jp/reform-s/stories/53082",
+    "pass": 3
+   }
+  ],
+  "項目5_選ばれない理由": [
+   {
+    "quote": "ソール交換は特に人気の高いサービスで、消耗が早いスニーカーや革靴が主な対象となる",
+    "url": "https://j-net21.smrj.go.jp/startup/guide/service/shoe-repair.html",
+    "pass": 3
+   },
+   {
+    "quote": "靴修理・靴磨き店は、比較的始めやすく、環境に配慮した社会的価値の高いビジネスである",
+    "url": "https://j-net21.smrj.go.jp/startup/guide/service/shoe-repair.html",
+    "pass": 3
+   },
+   {
+    "quote": "革靴の手入れや靴磨きなど、靴のケアに関する高い知識と技術を認定する制度",
+    "url": "https://j-net21.smrj.go.jp/startup/guide/service/shoe-repair.html",
+    "pass": 3
+   },
+   {
+    "quote": "全国の靴店（靴屋）検索、靴修理店検索、靴製造卸業者検索、靴関連企業検索、口コミ投稿、靴（シューズ・フットウェア）とファッションに関わるニュースの発信、靴の写真を投稿、靴の掲示板、ネットショッピング（靴の通販）もできる靴専門ポータルメディアサイト",
+    "url": "https://shoepara.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "シューパラは、全国の靴店（靴屋）検索、靴修理店検索、靴製造卸業者検索などの靴関連企業検索、口コミ投稿、靴・ファッションに関わるニュース発信、靴の写真投稿、靴の掲示板投稿、ネットショッピング（靴通販）もできる靴専門ポータルメディアサイトです",
+    "url": "https://shoepara.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "高い技術力で多くの商品に新たな価値を与えてきた一方で、現在は技術継承という課題にも直面しています",
+    "url": "https://desitugu.jp/works/almak/",
+    "pass": 3
+   },
+   {
+    "quote": "中でもヒールを取り付ける作業は高い専門性が求められるといいます",
+    "url": "https://desitugu.jp/works/almak/",
+    "pass": 3
+   },
+   {
+    "quote": "2004年の設立以来、高い技術力と品質管理を強みに、お客様の大切な品物をよみがえらせてきました",
+    "url": "https://desitugu.jp/works/almak/",
+    "pass": 3
+   },
+   {
+    "quote": "集客力の高い施設に入居していることが多く、開業費用の安さにも惹かれ、家賃負担がないことも最大のリスクヘッジになる",
+    "url": "https://www.talent-book.jp/reform-s/stories/53082",
+    "pass": 3
+   },
+   {
+    "quote": "順調だった加盟店運営でしたが、解約して実家に戻らざるを得ない状況になってしまったんです」",
+    "url": "https://www.talent-book.jp/reform-s/stories/53082",
+    "pass": 3
+   },
+   {
+    "quote": "高い技術力とお客さまとの会話を大切にした接客、そしてスタッフとの絆を大切にした運営で売上拡大する寺内のキャリアを紐解きます",
+    "url": "https://www.talent-book.jp/reform-s/stories/53082",
+    "pass": 3
+   }
+  ],
+  "項目3_目の高さ": [
+   {
+    "quote": "出店企業募集中！ホームページ作成・ブログ配信・ネットショップ開店できます",
+    "url": "https://shoepara.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "シューパラ上に、ホームページ作成・ショップニュース（ブログ）配信・ネットショップ開店ができます",
+    "url": "https://shoepara.jp/",
+    "pass": 3
+   }
+  ],
+  "項目8_導入後の変化": [
+   {
+    "quote": "宣伝・広告・集客・売上アップ・SEO対策・アクセスアップに最適♪",
+    "url": "https://shoepara.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "靴関連企業の宣伝・ネット集客・アクセスアップ・SEO対策・売上アップに最適です♪広告もご用意しております",
+    "url": "https://shoepara.jp/",
+    "pass": 3
+   }
+  ],
+  "項目7_払う額": [
+   {
+    "quote": "価格はすべて2025年11月現在の税込み価格です",
+    "url": "https://www.minit.co.jp/service/shoe_repair/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "靴修理 ・ 靴 磨き店 | J-Net21[中小企業ビジネス支援サイト] — 靴修理 ・ 靴 磨き店 | J-Net21[中小企業ビジネス支援サイト] J-Net21[中小企業ビジネス支援サイト] https://j-net21.smrj.go.jp > guide > service > shoe-repair",
+    "url": "https://j-net21.smrj.go.jp/startup/guide/service/shoe-repair.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "靴修理 職人を目指す河村さんの挑戦と成長〜革猫の 修理 ... - note 靴修理 職人を目指す河村さんの挑戦と成長〜革猫の 修理 ... - note note https://note.com > ... > クリエイターインタビュー",
+    "url": "https://note.com/famous_sedum422/n/n03ea38fc77bd",
+    "pass": 3
+   },
+   {
+    "quote": "繕う話 5】革靴の“趣味商品”化が止まらない 靴修理 工房グルー 繕う話 5】革靴の“趣味商品”化が止まらない 靴修理 工房グルー note https://note.com > DIY > DIY全般",
+    "url": "https://note.com/kanekohirohisa/n/ndd1ba11ddb08",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "靴修理職人を目指す河村さんの挑戦と成長〜革猫の修理を支える存在へ〜 (7/27)｜魚見 航大@革靴をはいた猫",
+    "url": "https://note.com/famous_sedum422/n/n03ea38fc77bd",
+    "pass": 3
+   },
+   {
+    "quote": "靴修理職人を目指す河村さんの挑戦と成長〜革猫の修理を支える存在へ〜 (7/27)",
+    "url": "https://note.com/famous_sedum422/n/n03ea38fc77bd",
+    "pass": 3
+   },
+   {
+    "quote": "こんにちは。「革靴をはいた猫」代表の魚見です。",
+    "url": "https://note.com/famous_sedum422/n/n03ea38fc77bd",
+    "pass": 3
+   },
+   {
+    "quote": "本日は、現在修理職人を目指してトレーニングを重ねているメンバー、",
+    "url": "https://note.com/famous_sedum422/n/n03ea38fc77bd",
+    "pass": 3
+   },
+   {
+    "quote": "河村さんと初めて出会ったのは、今年の2月中旬のこと。元々は革靴をはいた猫のお客様です。",
+    "url": "https://note.com/famous_sedum422/n/n03ea38fc77bd",
+    "pass": 3
+   },
+   {
+    "quote": "そんな中、ある日「革靴をはいた猫」の店舗にご来店くださり、修理した靴をお返しした際に、ふと、",
+    "url": "https://note.com/famous_sedum422/n/n03ea38fc77bd",
+    "pass": 3
+   },
+   {
+    "quote": "ちょうど2月はもろもろの業務も落ち着いていた時期だったこともあり、「簡易的な形で良ければ」と翌週にミニ靴磨きワークショップを開催することにしました。",
+    "url": "https://note.com/famous_sedum422/n/n03ea38fc77bd",
+    "pass": 3
+   },
+   {
+    "quote": "基本的な内容の簡単なワークショップでしたが、靴を綺麗にする楽しさを感じていただけたようで、短い時間でしたがその時の河村さんの表情はよく覚えています。",
+    "url": "https://note.com/famous_sedum422/n/n03ea38fc77bd",
+    "pass": 3
+   },
+   {
+    "quote": "【誂える話、繕う話 5】革靴の“趣味商品”化が止まらない 靴修理工房グルー｜金子浩久書店",
+    "url": "https://note.com/kanekohirohisa/n/ndd1ba11ddb08",
+    "pass": 3
+   },
+   {
+    "quote": "【誂える話、繕う話 5】革靴の“趣味商品”化が止まらない 靴修理工房グルー",
+    "url": "https://note.com/kanekohirohisa/n/ndd1ba11ddb08",
+    "pass": 3
+   },
+   {
+    "quote": "ソールが加水分解してしまうのはスニーカーに限らず、革製ブーツのソールもまたボロボロと崩れていきます。",
+    "url": "https://note.com/kanekohirohisa/n/ndd1ba11ddb08",
+    "pass": 3
+   },
+   {
+    "quote": "イタリアの「OFFICHINE CREATIVE」製の、ベロア革にブローギングが施されたブーツのダブルソールも、いきなり崩れていきました。",
+    "url": "https://note.com/kanekohirohisa/n/ndd1ba11ddb08",
+    "pass": 3
+   },
+   {
+    "quote": "ソールだけでなく、ヒールも崩れていきました。歩くと、崩れていない革の部分との段差で傾いてしまうほどです。",
+    "url": "https://note.com/kanekohirohisa/n/ndd1ba11ddb08",
+    "pass": 3
+   },
+   {
+    "quote": "すぐに脱いで、目白のグルーシューリペアに駆け込みました。",
+    "url": "https://note.com/kanekohirohisa/n/ndd1ba11ddb08",
+    "pass": 3
+   },
+   {
+    "quote": "数年前に別件で訪れて以来、革靴や革カバンなどを繕ってもらっています。",
+    "url": "https://note.com/kanekohirohisa/n/ndd1ba11ddb08",
+    "pass": 3
+   },
+   {
+    "quote": "こちらの主人は単に靴を修理するだけでなく、こちらがそれ以上に何を望んでいるのかを話し合いながら探って、思ってもみなかった、あるいはこちらが知らなかった解決策を提案してくれます。",
+    "url": "https://note.com/kanekohirohisa/n/ndd1ba11ddb08",
+    "pass": 3
+   }
+  ]
+ },
+ "figures": {},
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004005661",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/data/e-census/2021/kekka/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/r03_index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-census-st.go.jp/bunrui/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://faq-e-census-st.dga.jp/faq_detail.html?id=353&page=1000",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://entrenet.jp/dokuritsu/C06/M30/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://j-net21.smrj.go.jp/startup/guide/service/shoe-repair.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jlpma.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shoepara.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.minit.co.jp/service/shoe_repair/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://desitugu.jp/works/almak/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://business.nikkei.com/atcl/gen/19/00925/090300002/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.talent-book.jp/reform-s/stories/53082",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cct-inc.co.jp/koto-online/archives/619",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://2ten1ryu.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.raise3d.jp/case/22",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dprinter.be-full.jp/achievements/%E9%9D%B4/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blog.prusa3d.com/ja/ayame-%E3%82%B5%E3%83%96%E3%82%B9%E3%82%AF%E5%9E%8B%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA%E3%82%B7%E3%83%A5%E3%83%BC%E3%82%BA_87467/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.sharelab.jp/column/pumps_210928/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://skhonpo.com/blogs/3dprinter-practice/service7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chusho.meti.go.jp/koukai/yosan/r7/r6_it_summary.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://entrenet.jp/magazine/14413/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.fukuishimbun.co.jp/articles/-/1217345",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japan.cnet.com/release/30499301/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.navit-j.com/service/joseikin-now/download/tokubetsu_kanto07.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.ibisworld.com/united-states/industry/leather-goods-luggage-manufacturing/374/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sba.gov/counseling/manage-your-business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bls.gov/oes/2023/may/oes516041.htm",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.uschamber.com/small-business/small-business-by-the-numbers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.forbes.com/advisor/business/small-business-statistics/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/famous_sedum422/n/n03ea38fc77bd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kanekohirohisa/n/ndd1ba11ddb08",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "靴・革製品の修理と製作 事業所数 経済センサス 従業者数 統計",
+   "results": [
+    "https://www.e-stat.go.jp/dbview?sid=0004005661",
+    "https://www.stat.go.jp/data/e-census/2021/kekka/index.html",
+    "https://www.meti.go.jp/statistics/tyo/census/r3result/r03_index.html",
+    "https://www.e-census-st.go.jp/bunrui/",
+    "https://faq-e-census-st.dga.jp/faq_detail.html?id=353&page=1000",
+    "https://www.jlia.or.jp/index.php?pg=news_release.detail&get=2401",
+    "https://www.e-stat.go.jp/dbview?sid=0004040081",
+    "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2016pdf/20161201018.pdf",
+    "https://www.stat.go.jp/data/e-census/2026/gaiyo.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "靴・革製品の修理と製作 業界団体 会員数 加盟店数",
+   "results": [
+    "https://entrenet.jp/dokuritsu/C06/M30/",
+    "https://j-net21.smrj.go.jp/startup/guide/service/shoe-repair.html",
+    "https://jlpma.net/",
+    "http://shoepara.jp/",
+    "https://www.instagram.com/reel/C3cAit6s2-I/",
+    "https://www.minit.co.jp/service/shoe_repair/",
+    "https://kawa-kyun.jp/column/column-271/",
+    "https://reform-s.com/franchise/riat/",
+    "https://compalyze.co.jp/company/4010401072328",
+    "https://jsma.ne.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "靴・革製品の修理と製作 社長 インタビュー 人手不足 後継者 課題",
+   "results": [
+    "https://desitugu.jp/works/almak/",
+    "https://www.youtube.com/watch?v=ykWIZiW-ip0",
+    "https://business.nikkei.com/atcl/gen/19/00925/090300002/",
+    "https://www.talent-book.jp/reform-s/stories/53082",
+    "https://www.cct-inc.co.jp/koto-online/archives/619",
+    "https://2ten1ryu.com/about/",
+    "https://pro-j.co.jp/category/dialogue/",
+    "https://smbiz.asahi.com/article/14948942",
+    "https://www.miraic.jp/online/8tips/category/tip01/12709.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "靴・革製品の修理と製作 3Dプリンター 導入事例 価格 小規模",
+   "results": [
+    "https://www.raise3d.jp/case/22",
+    "https://3dprinter.be-full.jp/achievements/%E9%9D%B4/",
+    "https://blog.prusa3d.com/ja/ayame-%E3%82%B5%E3%83%96%E3%82%B9%E3%82%AF%E5%9E%8B%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA%E3%82%B7%E3%83%A5%E3%83%BC%E3%82%BA_87467/",
+    "https://news.sharelab.jp/column/pumps_210928/",
+    "https://skhonpo.com/blogs/3dprinter-practice/service7",
+    "https://easyorder-shoes.jp/full/",
+    "https://english.tpm3d.com/ja/tpm3d-introduces-3d-printed-footwear-solution-at-cisce-2025-reduces-production-time-to-25-minutes-per-shoe/",
+    "https://partners.solize.com/lp",
+    "https://3d-printer-house.com/shop/3d-printer-kutsu/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "靴・革製品の修理と製作 ソフト 月額 導入 IT導入補助金",
+   "results": [
+    "https://www.chusho.meti.go.jp/koukai/yosan/r7/r6_it_summary.pdf",
+    "https://entrenet.jp/magazine/14413/",
+    "https://www.fukuishimbun.co.jp/articles/-/1217345",
+    "https://japan.cnet.com/release/30499301/",
+    "https://www.navit-j.com/service/joseikin-now/download/tokubetsu_kanto07.pdf",
+    "https://www.iti.or.jp/report_71.pdf",
+    "https://flapnext.com/solution/seo-consulting/area/hokushin/nagano/",
+    "https://libguides.lib.keio.ac.jp/c.php?g=923280&p=7146818",
+    "https://haken.rikunabi.com/prefectures/tokyo/job_search/city-tokyo23ku/ward-setagaya/oc-manufacturing/",
+    "https://seisansei.smrj.go.jp/subsidy_info/it_subsidy.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "leather goods repair and making small business owners statistics establishments employees spending software",
+   "results": [
+    "https://www.ibisworld.com/united-states/industry/leather-goods-luggage-manufacturing/374/",
+    "https://www.sba.gov/counseling/manage-your-business/",
+    "https://www.bls.gov/oes/2023/may/oes516041.htm",
+    "https://www.uschamber.com/small-business/small-business-by-the-numbers",
+    "https://www.forbes.com/advisor/business/small-business-statistics/",
+    "https://www.leatherbeast.com/blogpage/benefits-of-selling-leathergoods",
+    "https://www.netsuite.com/portal/resource/articles/financial-management/small-business-payroll-statistics.shtml",
+    "https://www.fedsmallbusiness.org/categories/industry",
+    "https://www.census.gov/programs-surveys/cbp.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com 靴・革製品の修理と製作",
+   "results": [
+    "https://note.com/kubo_india/n/n6e42dedefe5d",
+    "https://note.com/mild_egret8268/n/nbf18ae26f8c1",
+    "https://note.com/tatsuokakaito/n/nbbb5bb51bc67",
+    "https://note.com/kikkabo/n/n813c48383a5c",
+    "https://note.com/futamoto/n/n324ae3e50779",
+    "https://note.com/creates_crea18/n/n548b4999a117",
+    "https://note.com/kikkabo/n/n8d85376029bc",
+    "https://note.com/tatsuokakaito/n/n3e3b4e242841",
+    "https://note.com/kikkabo/n/n48b53c18509b",
+    "https://note.com/nagaku_jp/n/n114ecc26776c"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com 靴・革製品の修理と製作",
+   "results": [
+    "https://x.com/NishimoriShinji",
+    "https://x.com/iwashileather",
+    "https://x.com/apparel_clinic",
+    "https://x.com/naoki_tasaka",
+    "https://x.com/parashoecom",
+    "https://x.com/adonosy",
+    "https://x.com/bellsrepair",
+    "https://x.com/qb_minamigyouto",
+    "https://x.com/donutsholeshoes",
+    "https://x.com/amorbambook"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:linkedin.com 靴・革製品の修理と製作",
+   "results": [
+    "https://uk.linkedin.com/in/michael-cole-6b6965369",
+    "https://uk.linkedin.com/in/kristofferlundberg",
+    "https://es.linkedin.com/in/aristide-andrea-d-b03228102",
+    "https://www.linkedin.com/company/aios-tech",
+    "https://pk.linkedin.com/in/abu-bakr-aman-46818b38a",
+    "https://bm.linkedin.com/in/slottimore",
+    "https://www.linkedin.com/feed/update/urn:li:share:7518343366623985664"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 靴・革製品の修理と製作",
+   "results": [
+    "https://www.facebook.com/p/%E9%9D%A9%E9%9D%B4%E6%9D%90%E6%96%99%E3%81%84%E3%81%A5%E3%81%BF%E6%81%92%E5%95%86%E5%BA%97-100083297053061/",
+    "https://www.facebook.com/amakusafactory/?locale=ja_JP",
+    "https://www.facebook.com/ne.etoile/videos/%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%82%82%E3%81%86%E4%B8%80%E5%BA%A6%E3%81%82%E3%81%AA%E3%81%9F%E3%81%A8%E6%AD%A9%E3%82%80%E3%81%9F%E3%82%81%E3%81%AB-%E5%A4%A7%E5%88%87%E3%81%AA%E9%9D%A9%E8%A3%BD%E5%93%81%E3%81%AB%E6%96%B0%E3%81%97%E3%81%84%E5%91%BD%E3%82%92%E5%90%B9%E3%81%8D%E8%BE%BC%E3%82%80%E3%83%AA%E3%83%9A%E3%82%A2%E8%81%B7%E4%BA%BA%E3%83%8F%E3%82%A4%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89%E9%9D%A9%E9%9D%B4%E5%B0%82%E9%96%80%E3%82%AB%E3%83%A9%E3%83%BC%E3%83%AA%E3%83%9A%E3%82%A2%E7%AB%8B%E5%B2%A1%E9%9D%B4%E5%B7%A5%E6%88%BF%E3%81%B2%E3%81%84%E3%82%89%E3%81%8E-%E3%81%BE%E3%82%86-%E3%81%95%E3%82%93-%E4%BB%8A%E5%9B%9E%E3%81%AE%E3%83%A1%E3%82%A4%E3%83%B3/1386791570271008/",
+    "https://www.facebook.com/morisato2014/posts/marche%E3%81%AE%E9%83%A8%E7%9B%B8%E9%A6%AC%E7%B4%B3%E4%BA%8C%E9%83%8E%E6%B8%8B%E3%81%AA%E3%82%81%E3%81%97%E9%9D%A9%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E6%89%8B%E7%B8%AB%E3%81%84%E9%9D%A9%E8%A3%BD%E5%93%81%E3%81%AE%E6%B3%A8%E6%96%87%E8%A3%BD%E4%BD%9C%E3%81%A8%E4%BF%AE%E7%90%86%E5%BB%83%E3%82%BF%E3%82%A4%E3%83%A4%E5%BA%95%E3%81%AE%E9%9D%B4%E3%82%84%E8%87%AA%E5%AE%B6%E8%A3%BD%E3%83%90%E3%83%83%E3%82%AF%E3%83%AB%E4%BD%BF%E7%94%A8%E3%81%AE%E9%9E%84%E3%83%99%E3%83%AB%E3%83%88%E8%B2%A1%E5%B8%83%E5%B0%8F%E7%89%A9%E7%AD%89%E3%83%96%E3%83%AA%E3%82%AD%E7%AD%89%E3%81%AE%E8%96%84%E3%81%84%E9%89%84%E6%9D%BF%E3%82%92%E5%8F%A9%E3%81%84%E3%81%A6%E4%BD%9C%E3%82%8B%E7%9A%BF%E3%81%A1/1580975377391796/",
+    "https://www.facebook.com/tsuchiyakaban/videos/%E5%85%A85%E5%9B%9E%E4%BF%AE%E7%90%86%E5%B7%A5%E7%A8%8B%E3%81%AE%E8%A3%8F%E5%81%B4-part3-%E3%83%8F%E3%83%B3%E3%83%89%E3%83%AB%E8%A3%BD%E4%BD%9C%E7%B7%A8%E6%9C%80%E3%82%82%E6%89%8B%E3%81%AB%E8%A7%A6%E3%82%8C%E3%82%8B%E3%83%91%E3%83%BC%E3%83%84%E3%81%A7%E3%81%82%E3%82%8B%E3%83%8F%E3%83%B3%E3%83%89%E3%83%AB%E4%BF%AE%E7%90%86%E3%81%A7%E4%BA%A4%E6%8F%9B%E3%81%99%E3%82%8B%E9%9A%9B%E3%82%82%E4%B8%81%E5%AF%A7%E3%81%AB%E7%B8%AB%E8%A3%BD%E3%81%97%E3%81%AA%E3%81%8C%E3%82%89%E4%BB%95%E4%B8%8A%E3%81%92%E3%81%A6%E3%81%84%E3%81%8D%E3%81%BE%E3%81%99%E5%9C%9F%E5%B1%8B%E9%9E%84-%E8%81%B7%E4%BA%BA-%E9%9D%A9-%E9%9D%A9%E8%A3%BD%E5%93%81-/830391403009846/",
+    "https://www.facebook.com/100064030180018/posts/%E3%83%99%E3%83%AB%E3%83%88%E3%81%AE%E3%83%AA%E3%83%A1%E3%82%A4%E3%82%AF%E9%87%91%E5%85%B7%E3%82%92%E5%86%8D%E5%88%A9%E7%94%A8%E3%81%97%E3%81%A6%E6%96%B0%E3%81%97%E3%81%84%E9%9D%A9%E3%81%A7%E4%BD%9C%E3%82%8A%E5%A4%89%E3%81%88%E3%82%8B%E3%81%94%E6%B3%A8%E6%96%87%E4%BD%BF%E3%81%88%E3%81%B0%E4%BD%BF%E3%81%86%E3%81%BB%E3%81%A9%E3%81%AB%E7%BE%8E%E3%81%97%E3%81%84%E5%85%89%E6%B2%A2%E3%81%A8%E3%81%97%E3%81%AA%E3%82%84%E3%81%8B%E3%81%95%E3%81%8C%E5%A2%97%E3%81%99%E6%9C%80%E9%AB%98%E5%93%81%E8%B3%AA%E3%81%AA%E6%A0%83%E6%9C%A8%E3%83%AC%E3%82%B6%E3%83%BC%E7%A4%BE%E3%81%AE%E3%83%99%E3%83%AB%E3%83%88%E7%94%A8%E3%82%AA%E3%82%A4%E3%83%AB%E3%83%AC%E3%82%B6%E3%83%BC%E3%82%92%E7%94%A8%E3%81%84%E3%81%A6%E3%81%8A%E5%A5%BD%E3%81%BF/2295034833927184/",
+    "https://www.facebook.com/100054410292721/posts/redwing-redwingshoes-%E3%82%AA%E3%83%BC%E3%83%AB%E3%82%BD%E3%83%BC%E3%83%AB%E4%BF%AE%E7%90%86%E3%81%A8%E9%9D%B4%E7%A3%A8%E3%81%8D%E3%81%A714520-%E5%96%B6%E6%A5%AD%E6%99%82%E9%96%9310001900%E5%AE%9A%E4%BC%91%E6%97%A5%E6%97%A5%E6%9B%9C%E7%A5%9D%E6%97%A5%E9%9B%BB%E8%A9%B1%E7%95%AA%E5%8F%B70956-76-7491-%E9%87%91%E5%B4%8E%E9%9D%B4%E4%BF%AE/1015518193605181/",
+    "https://www.facebook.com/morisakishoes/videos/%E3%81%9F%E3%81%BE%E3%81%9F%E3%81%BE%E4%BD%95%E3%81%8B%E3%81%AE%E6%99%82%E3%81%AB%E8%B2%B7%E3%81%A3%E3%81%9F%E3%83%95%E3%82%A1%E3%82%B9%E3%83%8A%E3%83%BC%E3%81%8C%E3%81%82%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%A7%E8%A9%A6%E4%BD%9C%E3%81%AE%E9%9D%B4%E3%81%AB%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%9F%E3%82%89%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%80%E3%83%BC%E3%81%8C%E3%83%90%E3%83%8D%E3%81%AE%E6%A7%98%E3%81%AB%E3%83%91%E3%83%81%E3%83%AA%E3%81%A8%E6%AD%A2%E3%81%BE%E3%82%8B%E3%82%B9%E3%82%B4%E3%81%8F%E3%81%84%E3%81%84%E6%B0%97%E3%81%8C%E3%81%99%E3%82%8B%E3%83%A2%E3%83%AA%E3%82%B5%E3%82%AD%E9%9D%B4%E5%B7%A5%E6%88%BF-k%E3%83%95%E3%82%A1%E3%82%B9%E3%83%8A%E3%83%BC-%E3%81%8F%E3%81%AB%E3%81%9F%E3%81%A1/735103029120554/",
+    "https://www.facebook.com/p/drop__house-100063568863325/",
+    "https://www.facebook.com/p/平井靴鞄修理店-100054427663293/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "靴・革製品の修理と製作 note 社長",
+   "results": [
+    "https://note.com/famous_sedum422/n/n03ea38fc77bd",
+    "https://note.com/hudsonkutsuten/n/nc6ede759c789",
+    "https://note.com/drum_/n/n8f7d2c9fdd7f",
+    "https://note.com/kanekohirohisa/n/ndd1ba11ddb08",
+    "https://note.com/just_weasel2708/n/n4bf09a20dbeb",
+    "https://www.instagram.com/p/DgAmu-GAchs/",
+    "https://www.instagram.com/reel/DWVqnPtkZ9E/",
+    "https://note.com/nagaku_jp/n/n114ecc26776c",
+    "https://www.instagram.com/reel/DOsAB-UDJgo/",
+    "https://note.com/hearty_eel8939"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "靴・革製品の修理と製作 X 投稿",
+   "results": [
+    "https://x.com/shiyomifu2101",
+    "https://www.instagram.com/reel/DUj72oCkhB8/",
+    "https://mikami-bespokeshoes.com/repair/",
+    "https://riat-rs.com/",
+    "https://tonearm.jp/%E9%9D%B4%E4%BF%AE%E7%90%86/%E3%82%AA%E3%83%BC%E3%83%80%E3%83%BC%E9%9D%B4%E3%82%92%E4%BD%9C%E3%82%8A%E3%81%AA%E3%81%8C%E3%82%89%E4%BF%AE%E7%90%86%E3%82%92%E3%81%99%E3%82%8B/",
+    "https://www.ribbon-craft.com/",
+    "https://www.kutsusenka.com/service/custom-repair/",
+    "https://x.com/adonosy",
+    "https://x.com/shoe_repair_ken",
+    "https://www.amakusafactory.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "leather goods repair and making site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/pulse/repair-replace-your-leather-bag-which-option-saves-money-sharma-wxbkc",
+    "https://uk.linkedin.com/company/leatherrepaircompany",
+    "https://www.linkedin.com/company/longfellow-leather",
+    "https://in.linkedin.com/company/the-leather-laundry",
+    "https://www.linkedin.com/company/leather-surgeons",
+    "https://www.linkedin.com/company/jim%E2%80%99s-shoe-repair",
+    "https://www.linkedin.com/pulse/leather-repair-patch-before-you-throw-out-torn-bag-rzsqc",
+    "https://www.linkedin.com/company/jg-sewing-leather-repair-llc",
+    "https://www.linkedin.com/jobs/view/luxury-goods-restoration-repair-specialist-%E2%80%93-handbags-leather-goods-jewelry-watches-at-saconde-4495673399",
+    "https://www.linkedin.com/pulse/what-leather-goods-repair-services-uses-how-works-elb8c"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "項目1_分母": "記載なし（読んだ32頁・検索13回）",
+  "項目4_比較相手": "記載なし（読んだ32頁・検索13回）",
+  "項目6_聞いてくること": "記載なし（読んだ32頁・検索13回）",
+  "項目9_決め方": "記載なし（読んだ32頁・検索13回）",
+  "項目A_買っている道具": "記載なし（読んだ32頁・検索13回）"
+ }
+}

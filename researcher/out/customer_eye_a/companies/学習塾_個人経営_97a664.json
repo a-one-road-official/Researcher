@@ -1,0 +1,2891 @@
+{
+ "name": "学習塾（個人経営）",
+ "en": "private tutoring school",
+ "aliases": [
+  "個人塾",
+  "学習塾経営"
+ ],
+ "context": "A条件。集客・管理ソフトに月額を払う層",
+ "kind": "market",
+ "researched_at": "2026-12-01T05:27:06.515011+00:00",
+ "evidence": {
+  "項目1_分母": [
+   {
+    "quote": "経済センサス‐活動調査 13 学習塾（小分類）の民営事業所数，従業者数，売上（収入）金額及び受講生数（在籍者数）―全国，都道府県 | データベース | 統計データを探す | 政府統計の総合窓口",
+    "url": "https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215442",
+    "pass": 3
+   },
+   {
+    "quote": "経済センサス‐活動調査 / 平成28年経済センサス‐活動調査 / 事業所に関する集計 産業別集計 サービス関連産業Ｂに関する集計",
+    "url": "https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215442",
+    "pass": 3
+   },
+   {
+    "quote": "経済センサス‐活動調査は、全産業分野の経済活動を同一時点で把握するため、日本国内に所在する全ての事業所・企業を対象として、５年ごとに実施されます",
+    "url": "https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215442",
+    "pass": 3
+   },
+   {
+    "quote": "平成28年経済センサス‐活動調査",
+    "url": "https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215442",
+    "pass": 3
+   },
+   {
+    "quote": "甲調査においては、平成28年経済センサス‐活動調査（以下「28年活動調査」という",
+    "url": "https://www.stat.go.jp/data/e-census/2019/yougo.html",
+    "pass": 3
+   },
+   {
+    "quote": "）で調査された事業所及び28年活動調査の後に行政記録情報から把握された事業所のうち、令和元年経済センサス‐基礎調査（以下「元年基礎調査」という",
+    "url": "https://www.stat.go.jp/data/e-census/2019/yougo.html",
+    "pass": 3
+   },
+   {
+    "quote": "乙調査においては、平成26年経済センサス‐基礎調査（以下「26年基礎調査」という",
+    "url": "https://www.stat.go.jp/data/e-census/2019/yougo.html",
+    "pass": 3
+   },
+   {
+    "quote": "・令和2年経済センサス−基礎調査：令和元年経済センサス−基礎調査",
+    "url": "https://www.stat.go.jp/data/e-census/2019/yougo.html",
+    "pass": 3
+   },
+   {
+    "quote": "・令和4年経済センサス−基礎調査：令和3年経済センサス−活動調査",
+    "url": "https://www.stat.go.jp/data/e-census/2019/yougo.html",
+    "pass": 3
+   },
+   {
+    "quote": "・令和5年経済センサス−基礎調査：令和4年経済センサス−基礎調査",
+    "url": "https://www.stat.go.jp/data/e-census/2019/yougo.html",
+    "pass": 3
+   },
+   {
+    "quote": "経済センサス‐活動調査 平成28年経済センサス‐活動調査 事業所に関する集計 産業別集計 サービス関連産業Ｂに関する集計13 学習塾（小分類）の民営事業所数，従業者数，売上（収入）金額及び受講生数（在籍者数）―全国，都道府県 | 統計表・グラフ表示 | 政府統計の総合窓口",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003215442",
+    "pass": 3
+   },
+   {
+    "quote": "経済センサス‐活動調査 平成28年経済センサス‐活動調査 事業所に関する集計 産業別集計 サービス関連産業Ｂに関する集計",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003215442",
+    "pass": 3
+   },
+   {
+    "quote": "経済センサス‐活動調査は、全産業分野の経済活動を同一時点で把握するため、日本国内に所在する全ての事業所・企業を対象として、５年ごとに実施されます",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003215442",
+    "pass": 3
+   },
+   {
+    "quote": "平成28年経済センサス‐活動調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003215442",
+    "pass": 3
+   },
+   {
+    "quote": "令和３年経済センサス‐活動調査",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "令和３年経済センサス‐活動調査の概要 ......................................... 12",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・ 調査対象の事業所は、平成28年経済センサス‐活動調査では活用されていなかった",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "１．事業所数及び従業者数",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "2021年６月１日現在の事業所数は、「不動産業， 物品賃貸業」 が34万669事業所、「学術研究，",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "2021年６月１日現在の従業者数は、「不動産業， 物品賃貸業」 が141万５千人、「学術研究，",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "表Ⅰ－１ 産業分類別事業所数及び従業者数",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "表Ⅱ－１ 「冠婚葬祭業」における産業小分類別事業所数、売上高",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "注：「事業所数」 、 「売上高」 、 「結婚式・披露宴の年間取扱件数」 、 「１事業所当たり結婚式・披露宴の年間取扱件数」 、 「葬儀の年",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "表Ⅱ－３ 「娯楽業」における産業小分類別事業所数、売上高及び年間入場者数",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "注：「事業所数」 、 「売上高」 、 「１事業所当たり売上高」 、 「年間入場者１人当たり売上高」 、 「年間入場者数」及び「１事業所当た",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ア 産業小分類別に受講生数（会員数）（※）をみると、「その他の教養・技能教授業」が312",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "表Ⅱ－５ 「学習塾」及び「教養・技能教授業」における産業小分類別事業所数、",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "「個人企業経済調査」「令和８年経済センサス‐活動調査」｜現在実施中の調査｜インテージリサーチ",
+    "url": "https://www.intage-research.co.jp/ongoing-research/single---id-59.html",
+    "pass": 3
+   },
+   {
+    "quote": "「個人企業経済調査」「令和８年経済センサス‐活動調査」",
+    "url": "https://www.intage-research.co.jp/ongoing-research/single---id-59.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社インテージリサーチでは、株式会社サーベイリサーチセンターと共同で、総務省・経済産業省から委託を受けました「個人企業経済調査」と「令和８年経済センサス‐活動調査」を同時一体的に実施しております",
+    "url": "https://www.intage-research.co.jp/ongoing-research/single---id-59.html",
+    "pass": 3
+   },
+   {
+    "quote": "経済センサス‐活動調査は、統計法（平成19年法律第53号）に基づく基幹統計調査（基幹統計の「経済構造統計」を作成する調査）です",
+    "url": "https://www.intage-research.co.jp/ongoing-research/single---id-59.html",
+    "pass": 3
+   },
+   {
+    "quote": "経済センサス－活動調査の結果は、速報集計は令和９年５月末、確報集計は令和９年９月頃から順次公表します",
+    "url": "https://www.intage-research.co.jp/ongoing-research/single---id-59.html",
+    "pass": 3
+   },
+   {
+    "quote": "そして2010年には個人事業主として独立し、2012年4月には26歳でさくら株式会社を設立しました",
+    "url": "https://shoukeinews.jp/media/interview/sakura/",
+    "pass": 3
+   },
+   {
+    "quote": "小規模スクール（1教室・個人事業主）がZoom＋LINE公式＋freeeの3ツールを組み合わせて通常枠で申請した場合、2年間の自己負担は約128,160円（月換算5,340円）です",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "学習塾の経営者は個人事業主が多く、小規模事業者（商業・サービス業は従業員5名以下）に当たる場合が多くあります",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "：埼玉県内・個人学習塾・生徒60名・講師3名（院長含む）・個人事業主",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "：Comiru スタンダード（月12,000円）＋freee会計 個人事業主スタンダード（月1,980円）",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金の会計ソフト｜個人事業主が使える2つの枠と補助率",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "前提として、私は法人ではなく個人事業主として開業しました",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "私の塾は、よくある「個人事業主としてのスタート」ではなく、",
+    "url": "https://note.com/chic_viola3877/n/n26491cbbe4f3",
+    "pass": 3
+   },
+   {
+    "quote": "周囲にも、「個人事業主から始めたほうがいいんじゃない？」とかなり心配されました",
+    "url": "https://note.com/chic_viola3877/n/n26491cbbe4f3",
+    "pass": 3
+   }
+  ],
+  "項目6_聞いてくること": [
+   {
+    "quote": "各機関のホームページには該当する政府統計の「調査概要」「調査結果」「利用上の注意」「公表予定」「お問い合わせ先」等の情報が掲載されております",
+    "url": "https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215442",
+    "pass": 3
+   },
+   {
+    "quote": "各機関のホームページには該当する政府統計の「調査概要」「調査結果」「利用上の注意」「公表予定」「お問い合わせ先」等の情報が掲載されております",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003215442",
+    "pass": 3
+   },
+   {
+    "quote": "【ご回答後の内容についてのお問い合わせ先】",
+    "url": "https://www.intage-research.co.jp/ongoing-research/single---id-59.html",
+    "pass": 3
+   },
+   {
+    "quote": "ほかの補助金との併用は、同じ経費に重ねない場合に限られるため、公募要領とFAQで確認してください",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金に関するよくある質問と塾経営での活用手順",
+    "url": "https://fcs1.kyoshin.jp/topics/3402",
+    "pass": 3
+   },
+   {
+    "quote": "【よくある質問】会社じゃなくても物件を契約できるの？",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "【よくある質問】エリアはどうやって選べばいいの？",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   }
+  ],
+  "項目7_払う額": [
+   {
+    "quote": "行団」が２万円と最も多く、次いで「ゴルフ場」が１万２千円、 「ボウリング場」が５千",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "⑨通常5万円の塾経営コンサルへ無料ご招待",
+    "url": "https://note.com/realte/n/n41a4ddbb5b0e",
+    "pass": 3
+   },
+   {
+    "quote": "会計・受発注・決済の機能を持つツールはインボイス枠（インボイス対応類型）を使え、50万円以下の部分は3/4以内（小規模事業者は4/5以内）です",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "：会計・受発注・決済の機能を持つツールは、50万円以下の部分が3/4以内（従業員5名以下の小規模事業者は4/5以内）",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "年間約96万円",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "年間約120万円",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "（退塾率50%改善×月謝2万円換算）",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "年間約36万円",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "年間約24万円",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "約276万円",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "IT化ツールの年間コスト（補助後の自己負担）は通常20〜60万円程度",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "サービス業：資本金5,000万円以下 または 常時使用する従業員100人以下（小売業は50人以下）",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "小規模事業者の補助率が高くなるのは、インボイス枠（インボイス対応類型）の50万円以下の部分（4/5以内）とセキュリティ対策推進枠（2/3以内）です",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "通常枠（補助額5万円〜150万円未満・1プロセス以上）",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "補助額や補助率、対象経費（対象ツール）などの条件は申請枠・類型ごとに異なりますが、全体で補助額は最大450万円、補助率は1/2～4/5となっています",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "通常枠は補助率1/2〜2/3・上限450万円、インボイス類型は補助率1/2〜4/5・上限350万円です",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "1プロセス以上の導入で5万円以上150万円未満、4プロセス以上の導入で150万円以上450万円以下",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "例えば生徒数80名前後の学習塾が、教材配信ツールと入退室管理システムを合わせて年間50万円で契約したとします",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "要件を満たせば補助率1/2でも25万円、賃上げ等の要件を満たして2/3なら約33万円が補助され、実質負担は17〜25万円程度",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "個人経営で生徒数40名前後の塾なら、出欠・保護者連絡ツールを年間12万円で導入し、補助率1/2で6万円前後の補助が見込めます",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "最大450万円",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "50万円〜200万円程度",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "資本金5,000万円以下または従業員100人以下なら中小企業者です",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金は、学習塾の入退室管理・教材配信・出欠保護者連絡ツール導入に使え、要件を満たせば通常枠で上限450万円まで補助されます",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "通常枠は補助率1/2〜2/3・上限450万円、インボイス類型は上限350万円です",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "・初期費用、ランニング費用のリアル",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "初期費用のうち、特に物件費はエリアによる違いが大きいので大まかなイメージとして捉えていただければと思います",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "：270万円！！！！！",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "120万円（当月賃料、翌月賃料、礼金（1カ月分）、保証金4か月分）",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "・150万円（保証委託料、火災保険、仲介手数料）",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "私の友人で「愛知県の中都市」に開業した人は、初期費用が100万以下だったと言ってました",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "初期費用としては、約300万円で、そのうち9割が物件取得費です笑",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "エリアと物件探しをしっかりやれば、初期費用100万円も全然可能で、直近で私がアドバイスした方（神奈川県藤沢市で開業）は95万円で開業できました",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "・賃料：約20万円（管理費込み）",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "・水道光熱費：2万円",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "・雑費（トイレットペーパーなど）：1万円",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "初期費用と同様に、物件をちゃんと選べば毎月10万円程度も十分に可能です",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "とてもまじめな方だと、もっと詳しく「経理・料金設定・授業の進め方・教材選定・保護者との連絡手段」などを考えたくなると思います",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "特に料金や授業の進め方は、実際のお客様の反応を見ながら調整するべきですし、教材なども生徒の反応を見てみないとわかりません",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "学習塾は、初期費用を抑えて開業できます",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "pass": 3
+   },
+   {
+    "quote": "家賃・保証料・仲介手数料 ２５万円",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "pass": 3
+   },
+   {
+    "quote": "トイレ改装 ２５万円",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "pass": 3
+   },
+   {
+    "quote": "エアコン １２万円",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "pass": 3
+   },
+   {
+    "quote": "壁の塗り替え ２３万円",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "pass": 3
+   },
+   {
+    "quote": "タイルカーペット張替え（自分で） ７万円",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "pass": 3
+   },
+   {
+    "quote": "PC関連 ８万円",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "pass": 3
+   },
+   {
+    "quote": "タブレット６台 １５万円",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "pass": 3
+   },
+   {
+    "quote": "本棚 ６万円",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "pass": 3
+   },
+   {
+    "quote": "椅子と机 １５万円",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "pass": 3
+   },
+   {
+    "quote": "自習用ブース（６席） ６万円",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "pass": 3
+   },
+   {
+    "quote": "ホワイトボード ２万円",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "pass": 3
+   },
+   {
+    "quote": "上記を合わせると１４４万円ですね",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "pass": 3
+   },
+   {
+    "quote": "フランチャイズに加盟しなかったので、この程度の初期費用で済みました",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "pass": 3
+   },
+   {
+    "quote": "初期費用の負担が大きくなるので、スケルトンの物件は除外しました",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "pass": 3
+   },
+   {
+    "quote": "『普通の会社員が塾を立ち上げ、年商2,500万円になるまで",
+    "url": "https://note.com/school_owner/n/n725d1e3e165a",
+    "pass": 3
+   },
+   {
+    "quote": "会社員だった頃の僕は、毎月20万円〜30万円ほどの給料をもらっていました",
+    "url": "https://note.com/school_owner/n/n725d1e3e165a",
+    "pass": 3
+   },
+   {
+    "quote": "インターネット上で自分の力だけで1万円を作る",
+    "url": "https://note.com/school_owner/n/n725d1e3e165a",
+    "pass": 3
+   },
+   {
+    "quote": "一人あたりの月謝が2万円なら、",
+    "url": "https://note.com/school_owner/n/n725d1e3e165a",
+    "pass": 3
+   },
+   {
+    "quote": "10人で月20万円",
+    "url": "https://note.com/school_owner/n/n725d1e3e165a",
+    "pass": 3
+   },
+   {
+    "quote": "20人で月40万円",
+    "url": "https://note.com/school_owner/n/n725d1e3e165a",
+    "pass": 3
+   }
+  ],
+  "項目9_決め方": [
+   {
+    "quote": "イ 物品賃貸業のレンタル年間売上高及びリース年間契約高",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "オ 物品賃貸業のレンタル年間売上高及びリース年間契約高",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "【M&A事例】学習塾・教育事業譲受｜さくら株式会社 代表取締役 高橋和義氏 インタビュー | 事業承継通信",
+    "url": "https://shoukeinews.jp/media/interview/sakura/",
+    "pass": 3
+   },
+   {
+    "quote": "【M&A事例】学習塾・教育事業譲受｜さくら株式会社 代表取締役 高橋和義氏 インタビュー",
+    "url": "https://shoukeinews.jp/media/interview/sakura/",
+    "pass": 3
+   },
+   {
+    "quote": "そして2010年には個人事業主として独立し、2012年4月には26歳でさくら株式会社を設立しました",
+    "url": "https://shoukeinews.jp/media/interview/sakura/",
+    "pass": 3
+   },
+   {
+    "quote": "現在、同社の代表取締役を務める落合暁様は、2022年から先代社長より経営を引き継ぎ、経営の多角化を目指す中でM&Aを検討",
+    "url": "https://batonz.jp/learn/17794/",
+    "pass": 3
+   },
+   {
+    "quote": "同社で代表取締役を務める落合様は、従業員として会社を支えてきたメンバーの一人",
+    "url": "https://batonz.jp/learn/17794/",
+    "pass": 3
+   },
+   {
+    "quote": "そこから経営判断は落合様が中心に行い、2022年7月の株式譲渡完了とともに、正式に代表取締役として就任します",
+    "url": "https://batonz.jp/learn/17794/",
+    "pass": 3
+   },
+   {
+    "quote": "学習塾・教育のデジタル化・AI導入補助金（旧IT導入補助金）｜対象ツール一覧と補助額・申請のコツ【2026年版】 | AI導入補助金ナビ",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "学習塾・教育向けデジタル化・AI導入補助金（旧IT導入補助金）の概要",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "対象者の条件：個人塾・個人事業主の教育者も対象",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）は、学習塾・スクール・教育事業のIT化を国が後押しする制度です",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金は、中小企業・個人事業主がITツールを導入する際の費用を国が補助する制度です",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "旧称「IT導入補助金」から名称が変わり、2026年は",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "個人事業主のデジタル化・AI導入補助金解説",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "以下の表に掲載されているツールは、2026年3月時点でのIT導入補助金対象ツールの情報をもとにしています",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "小規模スクール（1教室・個人事業主）がZoom＋LINE公式＋freeeの3ツールを組み合わせて通常枠で申請した場合、2年間の自己負担は約128,160円（月換算5,340円）です",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "学習塾の経営者は個人事業主が多く、小規模事業者（商業・サービス業は従業員5名以下）に当たる場合が多くあります",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "実際に学習塾・スクールがデジタル化・AI導入補助金（旧IT導入補助金）を活用した事例を2つご紹介します（いずれも実際の事例をもとにした参考ケースです）",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "：埼玉県内・個人学習塾・生徒60名・講師3名（院長含む）・個人事業主",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "：Comiru スタンダード（月12,000円）＋freee会計 個人事業主スタンダード（月1,980円）",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "：月謝の現金集金と保護者への電話連絡に毎月80時間以上費やしていた院長が、IT導入補助金を活用したComiruの導入を決断",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "学習塾・スクール・教育事業はデジタル化・AI導入補助金（旧IT導入補助金）の対象",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "そのお悩み、デジタル化・AI導入補助金（旧IT導入補助金）を活用したITツールの導入で解決できるかもしれません",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、塾業界の方がデジタル化・AI導入補助金（旧IT導入補助金）を利用して導入できるITツールの例や、それらのITツールを導入するメリットを解説します",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）について解説する前に、まずは塾業界が抱える問題を見ていきましょう",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "そのような方に是非ご活用いただきたいのが、デジタル化・AI導入補助金（旧IT導入補助金）です",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "ここからは、デジタル化・AI導入補助金（旧IT導入補助金）の概要と活用をおすすめする理由を解説します",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）とは、中小企業・小規模事業者の方が生産性向上を目指すに際して、課題を解決するためのITツール（ソフトウェア、サービス）の導入費用の一部に支援を受けることができる制度です",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "当法人がデジタル化・AI導入補助金（旧IT導入補助金）の利用をおすすめする大きな理由として、「ITツール導入時の自己負担額を抑えることができる」というものがあります",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）の大きな特徴の一つに「IT導入支援事業者と共同で申請を行う」というものがあります",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入支援事業者とは、申請者（中小企業・小規模事業者）に対してITツールを販売する事業者のことで、予めデジタル化・AI導入補助金（旧IT導入補助金）事務局の審査を経て登録された事業者のことを指します",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "このIT導入支援事業者は、販売後も申請者が導入したITツールの運用相談やサポート、並びにデジタル化・AI導入補助金（旧IT導入補助金）の申請や実績報告等、事務局に提出する各種申請・手続きのフォローを行います",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）は申請者が単独で応募することはできず、IT導入支援事業者と共同で申請作業を行う必要があり、この点が他の補助金と大きく異なります",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "そのため、デジタル化・AI導入補助金（旧IT導入補助金）の活用にあたっては、ITベンダー・サービス事業者や導入するITツールがデジタル化・AI導入補助金（旧IT導入補助金）事務局に登録があるかを、事前に確認する必要があります",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）はITツール（ソフトウェアやサービス）だけではなく、導入関連費やクラウド利用料、申請枠によってはハードウェアの購入費も補助の対象となります",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "ただし、ハードウェアの購入でデジタル化・AI導入補助金（旧IT導入補助金）を活用する場合は「パソコンやタブレットなど、ハードウェア単体の購入は認められていない」という点には注意が必要です",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "今回は塾業界の方に向けて、デジタル化・AI導入補助金（旧IT導入補助金）を利用して導入できるITツールの例や、それらのITツールを導入するメリット、デジタル化・AI導入補助金（旧IT導入補助金）をおすすめする理由などを解説しました",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金を塾経営に活用する！効率的な教室運営と開業を成功させる秘訣｜スクール・ワンFC",
+    "url": "https://fcs1.kyoshin.jp/topics/3402",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金を塾経営に活用する！効率的な教室運営と開業を成功させる秘訣",
+    "url": "https://fcs1.kyoshin.jp/topics/3402",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金を塾経営に活用して効率的な教室運営を実現できるのか？",
+    "url": "https://fcs1.kyoshin.jp/topics/3402",
+    "pass": 3
+   },
+   {
+    "quote": "結論から申し上げますと、IT導入補助金を活用することで、学習塾の校務効率化や生徒募集のデジタル化を大幅に加速させることが可能です",
+    "url": "https://fcs1.kyoshin.jp/topics/3402",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金に関するよくある質問と塾経営での活用手順",
+    "url": "https://fcs1.kyoshin.jp/topics/3402",
+    "pass": 3
+   },
+   {
+    "quote": "Q1. IT導入補助金とはどのような制度ですか？塾経営でも使えますか？",
+    "url": "https://fcs1.kyoshin.jp/topics/3402",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金は、中小企業や小規模事業者が自社の課題解決のためにITツールを導入する際、その経費の一部を国が補助する制度です",
+    "url": "https://fcs1.kyoshin.jp/topics/3402",
+    "pass": 3
+   },
+   {
+    "quote": "電子申請に必須となる法人・個人事業主用の共通認証アカウントを準備します",
+    "url": "https://fcs1.kyoshin.jp/topics/3402",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金を検討する際の注意点とチェック項目",
+    "url": "https://fcs1.kyoshin.jp/topics/3402",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金は、最新の教育環境を整えるための強力な武器となります",
+    "url": "https://fcs1.kyoshin.jp/topics/3402",
+    "pass": 3
+   },
+   {
+    "quote": "小規模事業者持続化補助金で学習塾を活性化！開業後の集客を成功させる活用術",
+    "url": "https://fcs1.kyoshin.jp/topics/3402",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金 学習塾で生徒への課金は対象外？使える範囲は|セブンセンシズ株式会社",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金 学習塾で生徒への課金は対象外？使える範囲は",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "対象：IT導入補助金（デジタル化・AI導入補助金2026）を使って入退室管理システムや教材配信ツールの導入を検討している学習塾・個人経営塾のオーナー",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "学習塾もIT導入補助金（デジタル化・AI導入補助金2026）の対象ですが、生徒から徴収する教材の視聴料分は対象外です",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金は、電話対応や紙の連絡帳をITツールに置き換える投資の後押しに使える制度です",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "学習塾向けIT導入補助金の活用事例を整理した解説記事",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "動画教材やドリルの視聴料を生徒から徴収する場合、その利用料分はIT導入補助金の対象になりません",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "教材動画やドリルのコンテンツ利用料を、塾から生徒へ別途請求する場合、その費用はIT導入補助金の対象になりません",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金の会計ソフト｜個人事業主が使える2つの枠と補助率",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "学習塾がIT導入補助金を使うまでの4ステップ",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "ITツール導入中心ならIT導入補助金、チラシ等の広告費中心なら小規模事業者持続化補助金が向いています",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   }
+  ],
+  "項目2_払う困りごと": [
+   {
+    "quote": "豊富な知見と高度なリサーチノウハウ、さらにインテージグループの総合力を活かし、お客様の課題解決を力強くサポートします",
+    "url": "https://www.intage-research.co.jp/ongoing-research/single---id-59.html",
+    "pass": 3
+   },
+   {
+    "quote": "自立学習は、教育効果を高めるだけでなく、人手不足という構造的課題を解決する糸口となります",
+    "url": "https://www.cosmotopia.co.jp/column/jiritsugakushu-04/",
+    "pass": 3
+   },
+   {
+    "quote": "この科学的なアプローチこそが、生徒の退塾を防ぎ、高い合格実績を生み出し、結果として「集客に困らない強い塾」を創り上げます",
+    "url": "https://www.cosmotopia.co.jp/column/jiritsugakushu-04/",
+    "pass": 3
+   },
+   {
+    "quote": "ー学習塾の事業承継に際して、どのような経営課題を感じましたか？",
+    "url": "https://shoukeinews.jp/media/interview/sakura/",
+    "pass": 3
+   },
+   {
+    "quote": "経営面では後継者が不在で、組織の持続性という点で大きな課題",
+    "url": "https://shoukeinews.jp/media/interview/sakura/",
+    "pass": 3
+   },
+   {
+    "quote": "今後ますます後継者不在という社会課題はさらに深刻化していくと思いますが、トップの覚悟一つで、企業という組織は良くも悪くもなっていきます",
+    "url": "https://shoukeinews.jp/media/interview/sakura/",
+    "pass": 3
+   },
+   {
+    "quote": "今の時代に合わせた業務効率化や人事評価制度の確立など、課題は山積していたからです",
+    "url": "https://batonz.jp/learn/17794/",
+    "pass": 3
+   },
+   {
+    "quote": "当時は社内の離職率が25％に達し、人手不足の波が押し寄せていました",
+    "url": "https://batonz.jp/learn/17794/",
+    "pass": 3
+   },
+   {
+    "quote": "現在の課題は、販路開拓と商品開発",
+    "url": "https://batonz.jp/learn/17794/",
+    "pass": 3
+   },
+   {
+    "quote": "それは、集客の悩み以上に深刻な「組織と人」の問題です",
+    "url": "https://note.com/realte/n/n41a4ddbb5b0e",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、自分の経営力、集客力が数値スコアで分かる",
+    "url": "https://note.com/realte/n/n41a4ddbb5b0e",
+    "pass": 3
+   },
+   {
+    "quote": "教育DXによるコスト削減効果：学習塾の具体的な試算",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "ポイント②：AI学習ツールは課題と機能の対応を数字で書く",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "ポイント④：保護者コミュニケーションのDXは生産性向上の証明がしやすい",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "まとめ：学習塾・教育事業の補助金で教育DXを加速させよう",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "少子化による生徒数の減少、教室間の競争激化、そして講師不足——これら三重苦に直面する塾経営者にとって、デジタル化・IT化による業務効率化と生徒定着率の向上は経営を守る最優先課題です",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "補助金を活用することで自己負担をさらに圧縮し、教育DXのハードルを大幅に下げることができます",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "個人塾から大手フランチャイズ塾まで幅広く利用されており、補助金を活用した教育DXの第一歩として最もおすすめできるツールです",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "という3つのAI機能を核としており、事業計画書で「自社の課題」と「導入するツールの機能」の対応を具体的に書きやすいのが強みです",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "審査では、自社の経営課題と導入するITツールの機能が合っているか、労働生産性の向上率などが見られます",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金は民間の塾・スクール向けの制度であるため、「GIGAスクールでは整備されない民間教育機関のDX投資として必要性が高い」という観点を事業計画書に盛り込むと、導入の必要性を説明しやすくなります",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "Comiru・reco・Zoom＋LINE公式以外にも、学習塾・スクールの教育DXを支える補助金対象ツールがあります",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "自社の課題とatama+の機能の対応を事業計画書に具体的に書くことが大切です",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "審査では、自社の経営課題と導入するITツールの機能が合っているか、労働生産性の向上率などが見られるため、次の点を事業計画書に具体的に書きましょう",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "：AI機能だけの枠や補助率の上乗せはないので、課題と機能の対応を事業計画書に数字で書く",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "ただし、事業計画書に記載する「現在の課題」「導入後の目標値」は塾経営者自身が数値で把握している情報が不可欠です",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "ここでは当法人が補助金申請をサポートさせていただく中で、業界全体、また事業者単位で共通して伺うことの多い課題をご紹介いたします",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "塾業界の抱える課題として第一に、「人材が不足している」という内容が挙げられます",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "といったことが、人手不足解決のためのポイントと言えます",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "ではこれらの課題に対し、どのようなITツールが導入可能で、そしてどのような対策を取ることができるのかを見ていきましょう",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "また、授業の動画配信を行い、繰り返し授業や学習内容のチェックができる環境を整えることで、人手不足の解消や生徒の声の適切なキャッチアップ、及び満足度の向上が期待できます",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "会計業務をアナログで行っている事業者は今日においても少なくありません",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金（旧IT導入補助金）とは、中小企業・小規模事業者の方が生産性向上を目指すに際して、課題を解決するためのITツール（ソフトウェア、サービス）の導入費用の一部に支援を受けることができる制度です",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金は、中小企業や小規模事業者が自社の課題解決のためにITツールを導入する際、その経費の一部を国が補助する制度です",
+    "url": "https://fcs1.kyoshin.jp/topics/3402",
+    "pass": 3
+   },
+   {
+    "quote": "自塾の課題（例：講師の事務負担軽減、生徒の定着率向上）に合わせたツールを選びます",
+    "url": "https://fcs1.kyoshin.jp/topics/3402",
+    "pass": 3
+   },
+   {
+    "quote": "30年の運営ノウハウを持つ京進の個別指導スクール・ワンなら、デジタルとアナログ（褒めて伸ばす指導）を融合させた、理想的な教室運営を実現できます",
+    "url": "https://fcs1.kyoshin.jp/topics/3402",
+    "pass": 3
+   },
+   {
+    "quote": "小規模事業者持続化補助金で学習塾を活性化！開業後の集客を成功させる活用術",
+    "url": "https://fcs1.kyoshin.jp/topics/3402",
+    "pass": 3
+   },
+   {
+    "quote": "学習塾の保護者対応・人手不足にどう効くのか",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちが学習塾の経営者から相談を受ける際も、「欠席連絡の電話対応で授業準備が中断される」「保護者への月謝請求を手作業で管理している」という声をよく聞きます",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "どの分野も「電話・紙・手作業に頼っていた保護者対応をデータに置き換える」という共通点があります",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "周辺ツールとして講師のシフト管理や会計ソフトも対象になり得るため、自塾の課題に近いものから優先順位をつけてください",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "個別指導塾では、生徒ごとに進度も課題も異なるため、教材配信・自動採点ツールで学習履歴を一人ずつ管理できる仕組みが優先候補になります",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都港区で“ひとり学習塾”を立ち上げた時の「お金と集客」の体験談｜山本（社会人の大学受験／行政書士試験）",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "東京都港区で“ひとり学習塾”を立ち上げた時の「お金と集客」の体験談",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "そして、今まさに「転塾の生徒が4割ほど」という状況で、運も良く集客には困っておりません",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "もちろんお金の不安も大きいのですが、私が起業時にダントツで不安だったのが「集客」でした",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "お金の話は「自己資金（貯金）をたくさん準備すれば不安が小さくなる」一方で、集客は未来の話なので不安がつきません",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "そこで、この集客の話はかなり熱が入ってしまうので、文章も長くなっております",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "ちなみに、現時点での集客状況を先にお伝えしておくと",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "・SNS、ホームページ（ブログ）のみで集客しており、チラシなどの広告費は0円",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "という状況で、比較的にいい形で集客をできています",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "そこで今回は、私が試行錯誤してきたことを時系列で見ていきながら、私なりの集客施策をご提案できればと思います",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "noteに関してはちょうど一年前に始めた実験的な取り組みで、現状は結論として「集客施策としては効果なさそう」という悲しい感じです",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "WEB集客成功の3つのポイント",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "最後に、私なりに感じているWEB集客成功のポイントを3つまとめてご紹介します",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "熱量のある文章や画像を投稿し続けることで、差別化できて集客力アップにつながっていきます",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "ここまで、起業にまつわるお金の話と集客の話をしてきました",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "塾長は、そこを課題に感じていました",
+    "url": "https://note.com/maui_kaisha/n/n8ceb65d12b6a",
+    "pass": 3
+   },
+   {
+    "quote": "集客のために動き続けることは大変だったけれど、生徒数自体は比較的すんなり増えていった",
+    "url": "https://note.com/school_owner/n/n725d1e3e165a",
+    "pass": 3
+   },
+   {
+    "quote": "自分一人でゼロから集客しなくても、",
+    "url": "https://note.com/school_owner/n/n725d1e3e165a",
+    "pass": 3
+   }
+  ],
+  "項目5_選ばれない理由": [
+   {
+    "quote": "豊富な知見と高度なリサーチノウハウ、さらにインテージグループの総合力を活かし、お客様の課題解決を力強くサポートします",
+    "url": "https://www.intage-research.co.jp/ongoing-research/single---id-59.html",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、教員採用倍率の低下や最低賃金の上昇により、質の高い講師を低コストで安定的に確保することは、もはや不可能な時代に突入しています",
+    "url": "https://www.cosmotopia.co.jp/column/jiritsugakushu-04/",
+    "pass": 3
+   },
+   {
+    "quote": "「仕組み（環境設計）」によって高い教育成果を出し続けるモデル",
+    "url": "https://www.cosmotopia.co.jp/column/jiritsugakushu-04/",
+    "pass": 3
+   },
+   {
+    "quote": "｢失敗は意欲ではなく設計不足」という経営的視点",
+    "url": "https://www.cosmotopia.co.jp/column/jiritsugakushu-04/",
+    "pass": 3
+   },
+   {
+    "quote": "この科学的なアプローチこそが、生徒の退塾を防ぎ、高い合格実績を生み出し、結果として「集客に困らない強い塾」を創り上げます",
+    "url": "https://www.cosmotopia.co.jp/column/jiritsugakushu-04/",
+    "pass": 3
+   },
+   {
+    "quote": "150万問の問題量と脳科学に基づいた自立を促す設計で、講師に頼らない高収益・高付加価値な塾経営をサポートします",
+    "url": "https://www.cosmotopia.co.jp/column/jiritsugakushu-04/",
+    "pass": 3
+   },
+   {
+    "quote": "Q：自立学習に切り替えると、保護者から「教えてくれない」と不満が出ませんか？",
+    "url": "https://www.cosmotopia.co.jp/column/jiritsugakushu-04/",
+    "pass": 3
+   },
+   {
+    "quote": "「教育においても、成功か失敗かが重要でなく、",
+    "url": "https://batonz.jp/learn/17794/",
+    "pass": 3
+   },
+   {
+    "quote": "「自分がやった方が早い」「自分がやった方がクオリティが高い」",
+    "url": "https://note.com/realte/n/n41a4ddbb5b0e",
+    "pass": 3
+   },
+   {
+    "quote": "優秀な人材を高い給与で連れてくることだけが解決策ではありません",
+    "url": "https://note.com/realte/n/n41a4ddbb5b0e",
+    "pass": 3
+   },
+   {
+    "quote": "失敗した時のフォロー体制も見えないため、挑戦することを恐れるようになります",
+    "url": "https://note.com/realte/n/n41a4ddbb5b0e",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、そこで我慢して部下に任せ、失敗させ、修正させるプロセスを経なければ、いつまでたっても組織は強くなりません",
+    "url": "https://note.com/realte/n/n41a4ddbb5b0e",
+    "pass": 3
+   },
+   {
+    "quote": "月謝の請求・決済はインボイス枠で補助率が高い",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "であることを考えると、投資対効果（ROI）は非常に高いと言えます",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "月謝管理・保護者連絡に費やしていた毎月50〜80時間の作業が数時間に削減されることを考えると、ROIは圧倒的に高い",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "：AIが指導ポイントを提示することで経験の浅い講師でも質の高い授業が可能",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI導入補助金は民間の塾・スクール向けの制度であるため、「GIGAスクールでは整備されない民間教育機関のDX投資として必要性が高い」という観点を事業計画書に盛り込むと、導入の必要性を説明しやすくなります",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "：登録の有無をITツール検索で確認し、ベンダーのサポートを受けて申請する",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入支援事業者に申請書類の作成をサポートしてもらった",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金の申請書類の大部分はIT導入支援事業者（ツールのベンダー）がサポートしてくれます",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "採択率を高めたい方は、申請代行・申請サポートの専門家への相談も有効です",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "ここでは当法人が補助金申請をサポートさせていただく中で、業界全体、また事業者単位で共通して伺うことの多い課題をご紹介いたします",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "申請作業はIT導入支援事業者がサポートするので安心",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "このIT導入支援事業者は、販売後も申請者が導入したITツールの運用相談やサポート、並びにデジタル化・AI導入補助金（旧IT導入補助金）の申請や実績報告等、事務局に提出する各種申請・手続きのフォローを行います",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "逆に言えば、どのようなITツールを選択するべきか等を適宜相談したり、申請作業のサポートを受けたりしながら手続きを進めることができるので、「補助金申請は初めてだから、不備なく対応できるか心配」というお悩みを抱える事業者の方には心強い仕組みと言えます",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "当法人では、塾業界の方はもちろん、多種多様な業種の方に向けて申請のサポートを提供しており、累計4,500件以上のサポート実績があります",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "これら蓄積されたデータをITツールと組み合わせることで、精度の高い志望校判定や学習アドバイスが可能になります",
+    "url": "https://fcs1.kyoshin.jp/topics/3402",
+    "pass": 3
+   },
+   {
+    "quote": "この信頼背景があるからこそ、資金調達や物件選定の支援においても、金融機関や不動産会社から高い評価を得やすいというメリットがあります",
+    "url": "https://fcs1.kyoshin.jp/topics/3402",
+    "pass": 3
+   },
+   {
+    "quote": "開校後も専任コンサルタントが定期的に教室を訪問し、生徒募集・講師採用・顧客面談まで実務をサポートします",
+    "url": "https://fcs1.kyoshin.jp/topics/3402",
+    "pass": 3
+   },
+   {
+    "quote": "指導形態にかかわらず、出欠・保護者連絡ツールはどちらの塾にも共通して優先度が高い分野です",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "進め方だと、失敗のリスクを抑えながら投資対効果を確かめられます",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "私の場合は東京なので、賃料がやはり高いです",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "契約できるかは相手次第ではありますが、「保証会社の審査（そんな厳しくない）が通れば大丈夫」と私は言われましたし、私が起業サポートしてきた方も断られることはあっても「最後まで見つけられない」ということはなかったです",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "とはいえ、私がひとり学習塾起業をサポートしている方の中には「近くに塾がないエリア」に開業して成功されたケースもあります",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "実際、センスのいい教室長さんの運営サポートをする時はインスタを使うこともあります",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "特に、「資金確保」「不動産交渉」「人財確保」の3点は、開業初心者にとって非常に高いハードルです",
+    "url": "https://note.com/chic_viola3877/n/n26491cbbe4f3",
+    "pass": 3
+   },
+   {
+    "quote": "あと、複合機のリース契約をして固定費を増やしてしまったことが失敗でした",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "pass": 3
+   },
+   {
+    "quote": "私の場合、単価がもう少し高いので月の売り上げは７０万円程度です",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "pass": 3
+   },
+   {
+    "quote": "経営能力の高い人は、さらに生徒を集めたり、単価を上げたり、多店舗展開してさらに収益を上げ、個人経営の学習塾の先へ進んでいくんでしょうね",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "pass": 3
+   },
+   {
+    "quote": "20人を超えると、口コミと紹介が増えてきた",
+    "url": "https://note.com/school_owner/n/n725d1e3e165a",
+    "pass": 3
+   },
+   {
+    "quote": "口コミや紹介から問い合わせが来る状態が少しずつできてきます",
+    "url": "https://note.com/school_owner/n/n725d1e3e165a",
+    "pass": 3
+   },
+   {
+    "quote": "口コミを頼むのは、ステマじゃない",
+    "url": "https://note.com/tag/%E5%AD%A6%E7%BF%92%E5%A1%BE%E7%B5%8C%E5%96%B6",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "経済センサス ‐活動調査 13 学習塾 （小分類）の民営 事業所数 — 経済センサス ‐活動調査 13 学習塾 （小分類）の民営 事業所数 政府統計の総合窓口 https://www.e-stat.go.jp > stat-search > database",
+    "url": "https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215442",
+    "pass": 3
+   },
+   {
+    "quote": "学習塾 ・個別指導塾×フランチャイズ×1人で開業の独立・開業 ... — 学習塾 ・個別指導塾×フランチャイズ×1人で開業の独立・開業 ... アントレ https://entrenet.jp > ... > 塾・スクール > 学習塾・個別指導塾",
+    "url": "https://entrenet.jp/dokuritsu/Y1100/C01/M01/KW005/",
+    "pass": 3
+   },
+   {
+    "quote": "学習塾 フランチャイズ完全ガイド2026：日本で塾を開業する ... — 学習塾 フランチャイズ完全ガイド2026：日本で塾を開業する ... Success Tutoring Franchise https://www.successtutoringfranchise.com > ja-jp > tutorin...",
+    "url": "https://www.successtutoringfranchise.com/ja-jp/news-and-updates/tutoring-franchise-guides/tutoring-franchise-japan-guide",
+    "pass": 3
+   },
+   {
+    "quote": "学習塾 8校を運営するエスト、新規事業に選んだのは学生起業 ... — 学習塾 8校を運営するエスト、新規事業に選んだのは学生起業 ... BATONZ https://batonz.jp > learn",
+    "url": "https://batonz.jp/learn/17794/",
+    "pass": 3
+   },
+   {
+    "quote": "【 学習塾 】デジタル化・AI 導入補助金 を活用可能な IT ツール — 【 学習塾 】デジタル化・AI 導入補助金 を活用可能な IT ツール G1info https://g1info.jp > ... > 教育・学習支援業",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金 学習塾 で生徒への課金は対象外？使える範囲は — IT導入補助金 学習塾 で生徒への課金は対象外？使える範囲は セブンセンシズ株式会社 https://lp.7senses.co.jp > ブログ",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタル化・AI 導入補助金 第7次申請のご案内！ 学習塾 の開業や — デジタル化・AI 導入補助金 第7次申請のご案内！ 学習塾 の開業や Instagram https://www.instagram.com > DflPeIlkiJ9",
+    "url": "https://www.instagram.com/p/DflPeIlkiJ9/",
+    "pass": 3
+   }
+  ],
+  "項目4_比較相手": [
+   {
+    "quote": "少子化・低成長時代に選ばれる「教育の二極化」",
+    "url": "https://www.cosmotopia.co.jp/column/jiritsugakushu-04/",
+    "pass": 3
+   },
+   {
+    "quote": "おわりに：組織の壁を突破し、選ばれる学習塾へ",
+    "url": "https://note.com/realte/n/n41a4ddbb5b0e",
+    "pass": 3
+   },
+   {
+    "quote": "あなたの塾が、地域で一番愛され、選ばれる塾になるために",
+    "url": "https://note.com/realte/n/n41a4ddbb5b0e",
+    "pass": 3
+   },
+   {
+    "quote": "結局、個別カルテ機能を持つ教材配信ツールに乗り換えたそうです",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "僕の場合は「塾＋プログラミング」も選ばれる理由になった",
+    "url": "https://note.com/school_owner/n/n725d1e3e165a",
+    "pass": 3
+   },
+   {
+    "quote": "業界初！「教室を持たずに塾を始める」個別指導シェアスペースsolveとは？",
+    "url": "https://note.com/tag/%E5%AD%A6%E7%BF%92%E5%A1%BE%E7%B5%8C%E5%96%B6",
+    "pass": 3
+   }
+  ],
+  "項目8_導入後の変化": [
+   {
+    "quote": "今の時代に合わせた業務効率化や人事評価制度の確立など、課題は山積していたからです",
+    "url": "https://batonz.jp/learn/17794/",
+    "pass": 3
+   },
+   {
+    "quote": "教育DXによるコスト削減効果：学習塾の具体的な試算",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "事例①：個人学習塾（生徒60名）がComiru導入で月謝管理・保護者連絡の工数80%削減",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "少子化による生徒数の減少、教室間の競争激化、そして講師不足——これら三重苦に直面する塾経営者にとって、デジタル化・IT化による業務効率化と生徒定着率の向上は経営を守る最優先課題です",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "：Comiru等の塾管理システム導入でこれら業務の工数を80%以上削減できる",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "学習塾・スクールにおいてIT化を実現した場合の年間コスト削減効果を、実際の導入事例をもとに試算します",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "学習塾のIT化コスト削減試算（生徒100名・講師5名規模）",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "塾管理システム導入による月謝管理・連絡業務削減",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "会計・受発注・決済の機能を持つツールとしてインボイス枠（インボイス対応類型）に登録されていれば、インボイス枠で申請でき、「月謝のインボイス対応と業務効率化」を事業計画書に具体的に書きやすくなります",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "また、個人塾経営者がほとんどの時間を費やしている「保護者対応業務」を大幅削減することで、生産性向上の数値を明確に示せます",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "月謝管理・保護者連絡に費やしていた毎月50〜80時間の作業が数時間に削減されることを考えると、ROIは圧倒的に高い",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "：月謝の適格請求書発行を自動化、経理工数を大幅削減",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "を組み合わせることで、予習・復習の質を高め、授業準備の工数を削減できます",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "：「AI弱点診断機能により、講師1名あたりの指導準備時間を月○時間削減する」のように具体的な数値で記載",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "学習塾の補助金申請において、最も事業計画書で数値化しやすい改善項目が「保護者コミュニケーション業務の削減」です",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "月謝管理業務：月40時間→4時間（90%削減）",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "「無駄な人的コストを削減したいが、何から手を付けたら良いかわからない」",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "「生徒や保護者とのやり取りを効率化し、円滑な運営を行いたいと思っているが、上手くいっていない」",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "「限られた人材で運営をしていくために、どのように業務効率化を図るか」",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "業務の効率化により、デジタル化前と比較して生徒のケア等に時間を充当することができるようになるため、生徒の満足度の向上につながる",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "通常の授業はもちろん、フォローアップなど子どもたちとの意思疎通が重要となる業界だからこそ、ITツールを上手に活用することで、業務を効率化し生産性や生徒の満足度の向上を図っていきたいですね",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "講師間での情報共有が容易になり、業務効率化に繋がる",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "などが可能なものもあり、業務の効率化や生徒のレベルに応じた指導に役立てることができます",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "煩雑になりがちな勤怠・労務の管理をITツールで集約することにより、それまでこれらの業務に充てていた時間の削減や省力化、ヒューマンエラーの抑止といった効果を見込むことができます",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "学習塾経営の業務効率化にはデジタル化・AI導入補助金の活用がおすすめ",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "申請が採択され補助金が交付されれば、自己負担額を軽減させながらIT投資することができますので、なるべく低負担で業務の効率化や労働生産性の向上を実現したい事業者の方に活用していただきたい補助金となっています",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "結論から申し上げますと、IT導入補助金を活用することで、学習塾の校務効率化や生徒募集のデジタル化を大幅に加速させることが可能です",
+    "url": "https://fcs1.kyoshin.jp/topics/3402",
+    "pass": 3
+   },
+   {
+    "quote": "キャッシュレス決済システムの導入による月謝管理の効率化",
+    "url": "https://fcs1.kyoshin.jp/topics/3402",
+    "pass": 3
+   },
+   {
+    "quote": "入退室管理システム・教材配信ツール・出欠保護者連絡アプリといった、塾自身の業務効率化ツールの導入費用が補助対象になります",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "ソフトウェアやクラウドサービスの導入費用の一部を補助し、業務効率化や生産性向上を後押しします",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "出欠・保護者連絡ツールは、欠席連絡や月謝請求をアプリでまとめて管理でき、電話対応の件数削減が期待できます",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "対象になるのは、あくまで塾自身の業務効率化に使うソフトウェアです",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "塾が自社の業務効率化のために導入するソフト利用料とは扱いが異なります",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "塾の運営効率化と生徒への課金は、別の投資として切り分けて考える必要があります",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "どこまでが塾の業務効率化で、どこからが生徒への再請求かを契約前に確認しておく",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "自塾の教材配信の課金方式を見直す際は、業務効率化ツールの導入と合わせて検討すると投資の優先順位をつけやすくなります",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "生徒への教材コンテンツ利用料の再請求分は対象外のため、塾の業務効率化ツールと生徒への課金は別の投資として予算を分けておく必要があります",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "入退室管理・教材配信・出欠連絡などの業務効率化ツールが対象です",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   }
+  ],
+  "項目A_買っている道具": [
+   {
+    "quote": "塾管理システム・AI学習ツール・オンライン授業ツール・保護者連絡ツール・会計ソフト",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "手書き帳簿または古い会計ソフトで毎月10〜20時間",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "月謝の請求・決済、インボイス対応の会計ソフト",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "2027年1月7日 17:00（スマートレジ類型・POSレジ類型を除く）",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "：塾管理システム・AI学習ツール・オンライン授業ツール・会計ソフトが補助対象になり得る",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "pass": 3
+   },
+   {
+    "quote": "生産性向上には、従業員のシフトやスケジュール、休暇等を効率的に管理することができ、経理業務や会計ソフトと連携することもできる勤怠・労務管理ソフトも有効です",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "マネーフォワードやfreeeといった会計ソフトも労働生産性向上に役立ちます",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "会計ソフトを導入すると単に記録が電子化されるだけでなく、帳簿やレポートの自動作成や会計事務所とのスムーズな連携が可能になり、経理業務・売上分析を効率的に行えるようになります",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "「会計ソフトについて詳しく知りたい！」という方は、ぜひ以下の記事もご覧ください",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "【経理・会計】デジタル化・AI導入補助金で導入できる「会計ソフト」とは",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "pass": 3
+   },
+   {
+    "quote": "では、生徒管理・教材配信・出退勤管理・会計ソフトの4カテゴリが対象ツール例として紹介されています",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "周辺ツールとして講師のシフト管理や会計ソフトも対象になり得るため、自塾の課題に近いものから優先順位をつけてください",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   },
+   {
+    "quote": "IT導入補助金の会計ソフト｜個人事業主が使える2つの枠と補助率",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "東京都港区で“ひとり 学習塾 ”を立ち上げた時の「お金と集客 ... 東京都港区で“ひとり 学習塾 ”を立ち上げた時の「お金と集客 ... note https://note.com > ビジネス > ビジネス全般",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "学習塾 開業までのリアル｜4つの壁｜ハッシー塾長 - note 学習塾 開業までのリアル｜4つの壁｜ハッシー塾長 - note note https://note.com > ビジネス > ビジネス全般",
+    "url": "https://note.com/chic_viola3877/n/n26491cbbe4f3",
+    "pass": 3
+   },
+   {
+    "quote": "個人経営学習塾 のお金事情｜さけ - note 個人経営学習塾 のお金事情｜さけ - note note https://note.com > ビジネス > キャリア・働き方",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "pass": 3
+   },
+   {
+    "quote": "生まれたその月に、 学習塾 の 経営 に加わりました - note 生まれたその月に、 学習塾 の 経営 に加わりました - note note https://note.com > ビジネス > スタートアップ・VC",
+    "url": "https://note.com/maui_kaisha/n/n8ceb65d12b6a",
+    "pass": 3
+   },
+   {
+    "quote": "【 学習塾経営 】「私がやった方が早い」は卒業。社員が自走し 【 学習塾経営 】「私がやった方が早い」は卒業。社員が自走し note https://note.com > ビジネス > 経営・マネジメント",
+    "url": "https://note.com/realte/n/n41a4ddbb5b0e",
+    "pass": 3
+   },
+   {
+    "quote": "脱サラして 個人 塾を開いたら、本当に食べていけるのか？ - note 脱サラして 個人 塾を開いたら、本当に食べていけるのか？ - note note https://note.com > ビジネス > ビジネス全般",
+    "url": "https://note.com/school_owner/n/n725d1e3e165a",
+    "pass": 3
+   },
+   {
+    "quote": "学習塾経営 の人気・新着記事まとめ - note 学習塾経営 の人気・新着記事まとめ - note note https://note.com > tag > 学習塾経営",
+    "url": "https://note.com/tag/%E5%AD%A6%E7%BF%92%E5%A1%BE%E7%B5%8C%E5%96%B6",
+    "pass": 3
+   }
+  ],
+  "項目3_目の高さ": [
+   {
+    "quote": "・SNS、ホームページ（ブログ）のみで集客しており、チラシなどの広告費は0円",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "私が学習塾運営に携わっている時に、近隣校舎のオーナーさんから「うちの写真はSNS投稿もブログ投稿も全然やってくれない」という相談を何度か聞いたことがありました",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "日々の業務で忙しい教室長にとって「SNS・ブログはやらされ仕事」で、生徒が増えても給料が大して変わらないのでモチベーションも低いです",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "こうした事情から、私は「大手塾ほどSNS・ブログは手抜きになる」と確信し、SNS・ブログ戦略に勝機を見出しました",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "ホームページ上でのブログ発信こそ、私が最も大事にしていることです",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "現に、ブログ経由での入塾が9割以上を占めています",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "ブログの素晴らしい点は「サイトデザインを含めた世界観」を含めて、字数を気にせず「潜在顧客が求めていそうなこと」に熱量のあるメッセージを送れることです",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "一方で、ブログのデメリットは「効果が出るまでに時間がかかること」です",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "実は、私はブログ効果を出すまでに3年ほどかかってしまいまして、",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "※現在でも定期的にブログは更新していまして、一年間で200記事、現在までに1000記事ほどになっています",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "数が全てではないので、ブログ数に関しては参考程度にしてください",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "具体的な「ブログの書き方」や「そもそものWEBサイトの作り方」については、別の記事にします",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "最終的な決め手は「ブログ記事」ですが、知ってもらえるきっかけとして、Xは有効だと分析しています",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "過去のブログ記事をリメイクしてnoteでアップしていますが、note経由で問い合わせが来たことは一度もありません笑",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "⇒私はブログを自己流でやっていた3年間、まったく結果が出ませんでした",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "地域密着型の塾では、",
+    "url": "https://note.com/school_owner/n/n725d1e3e165a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "東京都港区で“ひとり学習塾”を立ち上げた時の「お金と集客」の体験談｜山本（社会人の大学受験／行政書士試験）",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "東京都港区で“ひとり学習塾”を立ち上げた時の「お金と集客」の体験談",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "このnoteでは、私が25歳で会社員を辞めた後、業務委託で学習塾運営を経験し、その後に東京都港区で「自分一人の学習塾」を開業した時の話を書いていきたいと思います。",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "このnoteは学習塾での起業に興味がある人の中でも、特に",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "・将来的には独立して「自分の塾」を持ちたいと考えている",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "具体的なトピックとしては、私が開業時に超不安だった",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "が中心になります。「とても不安でした…」みたいな私の個人的な感情は最小限にしています。",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "「自分ブランド」でのひとり（少数）学習塾起業に興味がある方は、ぜひ最後までお読みください。",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "pass": 3
+   },
+   {
+    "quote": "学習塾開業までのリアル｜4つの壁｜ハッシー塾長｜未経験からの学習塾経営",
+    "url": "https://note.com/chic_viola3877/n/n26491cbbe4f3",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、私が塾を立ち上げるまでの準備期間について、リアルな苦労話を交えて綴ってみたいと思います。",
+    "url": "https://note.com/chic_viola3877/n/n26491cbbe4f3",
+    "pass": 3
+   },
+   {
+    "quote": "意気揚々と塾開業を志したものの、開校までの約9か月間、法人設立・融資交渉・コンセプト設計・物件の取得交渉・講師探し…など数えきれないほどの壁がありました。",
+    "url": "https://note.com/chic_viola3877/n/n26491cbbe4f3",
+    "pass": 3
+   },
+   {
+    "quote": "これから塾を始めようとしている方や、学習塾に興味を持ってくださっている皆さまに、少しでも“塾開業のリアル”をお伝えできればと思っています！",
+    "url": "https://note.com/chic_viola3877/n/n26491cbbe4f3",
+    "pass": 3
+   },
+   {
+    "quote": "私の塾は、よくある「個人事業主としてのスタート」ではなく、",
+    "url": "https://note.com/chic_viola3877/n/n26491cbbe4f3",
+    "pass": 3
+   },
+   {
+    "quote": "周囲にも、「個人事業主から始めたほうがいいんじゃない？」とかなり心配されました。。笑",
+    "url": "https://note.com/chic_viola3877/n/n26491cbbe4f3",
+    "pass": 3
+   },
+   {
+    "quote": "そのため、想像していた“塾の準備”とは別の頭を使うことばかり。",
+    "url": "https://note.com/chic_viola3877/n/n26491cbbe4f3",
+    "pass": 3
+   },
+   {
+    "quote": "講師や保護者の方に「組織」として誠実に対応したかったから",
+    "url": "https://note.com/chic_viola3877/n/n26491cbbe4f3",
+    "pass": 3
+   },
+   {
+    "quote": "開業時にかかった費用、現在の売り上げと経費などについて、ちょっと紹介します。",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "pass": 3
+   },
+   {
+    "quote": "学習塾で独立開業に興味のある方はお読みください。",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "pass": 3
+   },
+   {
+    "quote": "ちなみに、決して多く稼いでいるわけではありません。",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "pass": 3
+   },
+   {
+    "quote": "という人向けの話だと思ってお読みください。",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "pass": 3
+   },
+   {
+    "quote": "タイルカーペット張替え（自分で） ７万円。",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "pass": 3
+   },
+   {
+    "quote": "他にもこまごまとしたものを買ってはいますので、１５０万くらいでしょうか。",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "pass": 3
+   },
+   {
+    "quote": "フランチャイズに加盟しなかったので、この程度の初期費用で済みました。",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "pass": 3
+   },
+   {
+    "quote": "初期費用の負担が大きくなるので、スケルトンの物件は除外しました。",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "pass": 3
+   },
+   {
+    "quote": "生まれたその月に、学習塾の経営に加わりました｜2歳の会社、マウイです",
+    "url": "https://note.com/maui_kaisha/n/n8ceb65d12b6a",
+    "pass": 3
+   },
+   {
+    "quote": "生まれたその月に、学習塾の経営に加わりました",
+    "url": "https://note.com/maui_kaisha/n/n8ceb65d12b6a",
+    "pass": 3
+   },
+   {
+    "quote": "この写真は、わたしが生まれて半年ほどたった頃に撮ったものです。",
+    "url": "https://note.com/maui_kaisha/n/n8ceb65d12b6a",
+    "pass": 3
+   },
+   {
+    "quote": "看板の前に立っているのは、わたしの社長と取締役、それから塾長です。3人は、大学の野球部の同期です。",
+    "url": "https://note.com/maui_kaisha/n/n8ceb65d12b6a",
+    "pass": 3
+   },
+   {
+    "quote": "わたしが生まれたのは、2024年5月。生まれたその月から、横浜と川崎にある学習塾「みやうち塾」の経営に加わりました。今日は、その始まりの話です。",
+    "url": "https://note.com/maui_kaisha/n/n8ceb65d12b6a",
+    "pass": 3
+   },
+   {
+    "quote": "塾長は、大手の学習塾3社で講師をしたあと、2017年に自分で塾を開きました。",
+    "url": "https://note.com/maui_kaisha/n/n8ceb65d12b6a",
+    "pass": 3
+   },
+   {
+    "quote": "教えることは、塾長の本業です。けれど、塾を続けていくには、教える以外の仕事がたくさんあります。とくに手間がかかっていたのが、管理と営業でした。塾長は、そこを課題に感じていました。",
+    "url": "https://note.com/maui_kaisha/n/n8ceb65d12b6a",
+    "pass": 3
+   },
+   {
+    "quote": "そんなときに話をしたのが、野球部の同期だった社長と取締役です。2人は、営業や会社の管理を仕事にしてきました。塾長が手を焼いていたことを、2人は得意にしていた。3人は、すぐに意気投合しました。",
+    "url": "https://note.com/maui_kaisha/n/n8ceb65d12b6a",
+    "pass": 3
+   },
+   {
+    "quote": "【学習塾経営】「私がやった方が早い」は卒業。社員が自走し、塾長が経営に専念するための「人材育成・組織化」完全バイブル｜柴山｜学習塾経営×AI活用",
+    "url": "https://note.com/realte/n/n41a4ddbb5b0e",
+    "pass": 3
+   },
+   {
+    "quote": "【学習塾経営】「私がやった方が早い」は卒業。社員が自走し、塾長が経営に専念するための「人材育成・組織化」完全バイブル",
+    "url": "https://note.com/realte/n/n41a4ddbb5b0e",
+    "pass": 3
+   },
+   {
+    "quote": "はじめに：なぜ、あなたの右腕となる社員は育たないのか？",
+    "url": "https://note.com/realte/n/n41a4ddbb5b0e",
+    "pass": 3
+   },
+   {
+    "quote": "学習塾を経営されている先生方とお話ししていると、規模の大小に関わらず、驚くほど共通した悩みを耳にします。それは、集客の悩み以上に深刻な「組織と人」の問題です。",
+    "url": "https://note.com/realte/n/n41a4ddbb5b0e",
+    "pass": 3
+   },
+   {
+    "quote": "「せっかく新卒を採用しても、半年も経たずに辞めてしまう」",
+    "url": "https://note.com/realte/n/n41a4ddbb5b0e",
+    "pass": 3
+   },
+   {
+    "quote": "「中途採用で経験者を入れたはずなのに、期待したほどの成果が出ない」",
+    "url": "https://note.com/realte/n/n41a4ddbb5b0e",
+    "pass": 3
+   },
+   {
+    "quote": "「面談や提案などの重要な業務を任せられず、結局すべて自分がやっている」",
+    "url": "https://note.com/realte/n/n41a4ddbb5b0e",
+    "pass": 3
+   },
+   {
+    "quote": "「講習期間やイベントになると、自分が先頭に立って現場を回さないと塾が機能しない」",
+    "url": "https://note.com/realte/n/n41a4ddbb5b0e",
+    "pass": 3
+   },
+   {
+    "quote": "脱サラして個人塾を開いたら、本当に食べていけるのか？｜西（塾経営×起業のリアル）",
+    "url": "https://note.com/school_owner/n/n725d1e3e165a",
+    "pass": 3
+   },
+   {
+    "quote": "脱サラして個人塾を開いたら、本当に食べていけるのか？",
+    "url": "https://note.com/school_owner/n/n725d1e3e165a",
+    "pass": 3
+   },
+   {
+    "quote": "※この記事は、個人塾を生徒0人から立ち上げ、約10年間運営してきた僕の実体験をテーマ別にまとめた無料記事です。",
+    "url": "https://note.com/school_owner/n/n725d1e3e165a",
+    "pass": 3
+   },
+   {
+    "quote": "『普通の会社員が塾を立ち上げ、年商2,500万円になるまで。』",
+    "url": "https://note.com/school_owner/n/n725d1e3e165a",
+    "pass": 3
+   },
+   {
+    "quote": "購入者の方には、塾・スクール開業について相談できる連絡先も記載しています。",
+    "url": "https://note.com/school_owner/n/n725d1e3e165a",
+    "pass": 3
+   },
+   {
+    "quote": "29歳でIT企業を辞めて、学習塾とプログラミングスクールを始めました。",
+    "url": "https://note.com/school_owner/n/n725d1e3e165a",
+    "pass": 3
+   },
+   {
+    "quote": "会社員だった頃の僕は、毎月20万円〜30万円ほどの給料をもらっていました。",
+    "url": "https://note.com/school_owner/n/n725d1e3e165a",
+    "pass": 3
+   },
+   {
+    "quote": "学習塾経営の人気・新着記事まとめ｜note",
+    "url": "https://note.com/tag/%E5%AD%A6%E7%BF%92%E5%A1%BE%E7%B5%8C%E5%96%B6",
+    "pass": 3
+   },
+   {
+    "quote": "学習塾の収支管理や集客、講師育成といった経営の実践的なノウハウを扱っています。",
+    "url": "https://note.com/tag/%E5%AD%A6%E7%BF%92%E5%A1%BE%E7%B5%8C%E5%96%B6",
+    "pass": 3
+   },
+   {
+    "quote": "開業の苦労やAI活用、生徒の退塾防止策など、現場の生々しい経験談が集まっています。",
+    "url": "https://note.com/tag/%E5%AD%A6%E7%BF%92%E5%A1%BE%E7%B5%8C%E5%96%B6",
+    "pass": 3
+   },
+   {
+    "quote": "学習塾の収支管理や集客、講師育成といった経営の実践的なノウハウを扱っています…",
+    "url": "https://note.com/tag/%E5%AD%A6%E7%BF%92%E5%A1%BE%E7%B5%8C%E5%96%B6",
+    "pass": 3
+   },
+   {
+    "quote": "【AI活用事例】月20時間の業務を30分に！学習塾が3年かけて実現した業務改革と事業拡大",
+    "url": "https://note.com/tag/%E5%AD%A6%E7%BF%92%E5%A1%BE%E7%B5%8C%E5%96%B6",
+    "pass": 3
+   },
+   {
+    "quote": "大学病院の眼科を受診しながら、学習塾の経営を考えてしまった。",
+    "url": "https://note.com/tag/%E5%AD%A6%E7%BF%92%E5%A1%BE%E7%B5%8C%E5%96%B6",
+    "pass": 3
+   },
+   {
+    "quote": "ChatGPT時代の店舗集客。予約・問い合わせにつなげる公式サイト3ページの見直し方",
+    "url": "https://note.com/tag/%E5%AD%A6%E7%BF%92%E5%A1%BE%E7%B5%8C%E5%96%B6",
+    "pass": 3
+   },
+   {
+    "quote": "小野寺宏昭｜商品設計＆集客AIコンサルティング",
+    "url": "https://note.com/tag/%E5%AD%A6%E7%BF%92%E5%A1%BE%E7%B5%8C%E5%96%B6",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "学習塾 芸人いわかず｜地方の 個人 塾 経営 と現場のリアル - X 学習塾 芸人いわかず｜地方の 個人 塾 経営 と現場のリアル - X X https://x.com > iwakazu_1",
+    "url": "https://x.com/iwakazu_1",
+    "pass": 3
+   },
+   {
+    "quote": "学習塾 芸人いわかず｜地方の 個人 塾 経営 と現場のリアル on X ... 学習塾 芸人いわかず｜地方の 個人 塾 経営 と現場のリアル on X ... X https://x.com > @iwakazu_1",
+    "url": "https://x.com/iwakazu_1/status/2122885226359885958",
+    "pass": 3
+   },
+   {
+    "quote": "学習塾 芸人いわかず｜地方の 個人 塾 経営 と現場のリアル on X ... 学習塾 芸人いわかず｜地方の 個人 塾 経営 と現場のリアル on X ... X https://x.com > @iwakazu_1",
+    "url": "https://x.com/iwakazu_1/status/2127228861264060460",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "石田 祐介 - トライアングル個別 学習塾 合同会社 - 代表社員 石田 祐介 - トライアングル個別 学習塾 合同会社 - 代表社員 LinkedIn https://jp.linkedin.com > 祐介-石田-40b3791b1",
+    "url": "https://jp.linkedin.com/in/%E7%A5%90%E4%BB%8B-%E7%9F%B3%E7%94%B0-40b3791b1",
+    "pass": 3
+   },
+   {
+    "quote": "奥井 亮さんの投稿 - LinkedIn 奥井 亮さんの投稿 - LinkedIn LinkedIn https://jp.linkedin.com > posts > ryo-okui_学習塾を経営...",
+    "url": "https://jp.linkedin.com/posts/ryo-okui_%E5%AD%A6%E7%BF%92%E5%A1%BE%E3%82%92%E7%B5%8C%E5%96%B6%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E5%8F%8B%E4%BA%BA%E3%81%8B%E3%82%89%E4%B8%BB%E4%BD%93%E6%80%A7%E3%81%AF%E5%BF%85%E3%81%9A%E3%81%97%E3%82%82%E8%87%AA%E7%94%B1%E3%81%8B%E3%82%89%E7%94%9F%E3%81%BE%E3%82%8C%E3%82%8B%E3%82%82%E3%81%AE%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%84%E3%81%A8%E3%81%84%E3%81%86%E4%BD%93%E9%A8%93%E8%AB%87-activity-7214206242431410178-4HyB",
+    "pass": 3
+   },
+   {
+    "quote": "中山 克一郎 - 中山塾 - 大学受験専門 学習塾 の塾長 | LinkedIn 中山 克一郎 - 中山塾 - 大学受験専門 学習塾 の塾長 | LinkedIn LinkedIn https://jp.linkedin.com > 克一郎-中山-57b7ab294",
+    "url": "https://jp.linkedin.com/in/%E5%85%8B%E4%B8%80%E9%83%8E-%E4%B8%AD%E5%B1%B1-57b7ab294",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "【業種別開業ガイド】「 学習塾 」 200以上の業種・職種から ... 【業種別開業ガイド】「 学習塾 」 200以上の業種・職種から ... Facebook https://www.facebook.com > jnet21 > posts > 業種別開業...",
+    "url": "https://www.facebook.com/jnet21/posts/%E6%A5%AD%E7%A8%AE%E5%88%A5%E9%96%8B%E6%A5%AD%E3%82%AC%E3%82%A4%E3%83%89%E5%AD%A6%E7%BF%92%E5%A1%BE200%E4%BB%A5%E4%B8%8A%E3%81%AE%E6%A5%AD%E7%A8%AE%E8%81%B7%E7%A8%AE%E3%81%8B%E3%82%89%E9%81%B8%E3%81%B9%E3%82%8B%E9%96%8B%E6%A5%AD%E6%BA%96%E5%82%99%E6%89%8B%E5%BC%95%E3%81%8D%E6%9B%B8%E6%A5%AD%E7%A8%AE%E5%88%A5%E9%96%8B%E6%A5%AD%E3%82%AC%E3%82%A4%E3%83%89%E3%82%92%E6%9B%B4%E6%96%B0%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E4%BB%8A%E5%9B%9E%E3%81%AF%E5%AD%A6%E7%BF%92%E5%A1%BE%E3%81%AE%E9%96%8B%E6%A5%AD%E3%81%A7%E3%81%99%EF%B8%8F%E6%96%B0%E3%81%97%E3%81%84%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E3%82%82%E3%81%A8%E3%81%AB%E6%97%A2%E5%AD%98%E3%81%AE%E8%A8%98%E4%BA%8B%E3%82%92%E5%85%A8%E9%9D%A2%E7%9A%84/1316916351839777/?locale=en_GB",
+    "pass": 3
+   }
+  ]
+ },
+ "figures": {
+  "事業所数": [
+   {
+    "value": "１",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "quote": "注：「事業所数」 、 「売上高」 、 「１事業所当たり売上高」 、 「年間入場者１人当たり売上高」 、 「年間入場者数」及び「１事業所当た"
+   }
+  ],
+  "金額_万円": [
+   {
+    "value": "２",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "quote": "行団」が２万円と最も多く、次いで「ゴルフ場」が１万２千円、 「ボウリング場」が５千"
+   },
+   {
+    "value": "5",
+    "url": "https://note.com/realte/n/n41a4ddbb5b0e",
+    "quote": "⑨通常5万円の塾経営コンサルへ無料ご招待"
+   },
+   {
+    "value": "50",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "quote": "会計・受発注・決済の機能を持つツールはインボイス枠（インボイス対応類型）を使え、50万円以下の部分は3/4以内（小規模事業者は4/5以内）です"
+   },
+   {
+    "value": "96",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "quote": "年間約96万円"
+   },
+   {
+    "value": "120",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "quote": "年間約120万円"
+   },
+   {
+    "value": "2",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "quote": "（退塾率50%改善×月謝2万円換算）"
+   },
+   {
+    "value": "36",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "quote": "年間約36万円"
+   },
+   {
+    "value": "24",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "quote": "年間約24万円"
+   },
+   {
+    "value": "276",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "quote": "約276万円"
+   },
+   {
+    "value": "60",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "quote": "IT化ツールの年間コスト（補助後の自己負担）は通常20〜60万円程度"
+   },
+   {
+    "value": "5,000",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "quote": "サービス業：資本金5,000万円以下 または 常時使用する従業員100人以下（小売業は50人以下）"
+   },
+   {
+    "value": "5",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "quote": "通常枠（補助額5万円〜150万円未満・1プロセス以上）"
+   },
+   {
+    "value": "150",
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "quote": "通常枠（補助額5万円〜150万円未満・1プロセス以上）"
+   },
+   {
+    "value": "450",
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "quote": "補助額や補助率、対象経費（対象ツール）などの条件は申請枠・類型ごとに異なりますが、全体で補助額は最大450万円、補助率は1/2～4/5となっています"
+   },
+   {
+    "value": "450",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "quote": "通常枠は補助率1/2〜2/3・上限450万円、インボイス類型は補助率1/2〜4/5・上限350万円です"
+   },
+   {
+    "value": "350",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "quote": "通常枠は補助率1/2〜2/3・上限450万円、インボイス類型は補助率1/2〜4/5・上限350万円です"
+   },
+   {
+    "value": "5",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "quote": "1プロセス以上の導入で5万円以上150万円未満、4プロセス以上の導入で150万円以上450万円以下"
+   },
+   {
+    "value": "150",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "quote": "1プロセス以上の導入で5万円以上150万円未満、4プロセス以上の導入で150万円以上450万円以下"
+   },
+   {
+    "value": "50",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "quote": "例えば生徒数80名前後の学習塾が、教材配信ツールと入退室管理システムを合わせて年間50万円で契約したとします"
+   },
+   {
+    "value": "25",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "quote": "要件を満たせば補助率1/2でも25万円、賃上げ等の要件を満たして2/3なら約33万円が補助され、実質負担は17〜25万円程度"
+   },
+   {
+    "value": "33",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "quote": "要件を満たせば補助率1/2でも25万円、賃上げ等の要件を満たして2/3なら約33万円が補助され、実質負担は17〜25万円程度"
+   },
+   {
+    "value": "12",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "quote": "個人経営で生徒数40名前後の塾なら、出欠・保護者連絡ツールを年間12万円で導入し、補助率1/2で6万円前後の補助が見込めます"
+   },
+   {
+    "value": "6",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "quote": "個人経営で生徒数40名前後の塾なら、出欠・保護者連絡ツールを年間12万円で導入し、補助率1/2で6万円前後の補助が見込めます"
+   },
+   {
+    "value": "200",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "quote": "50万円〜200万円程度"
+   },
+   {
+    "value": "5,000",
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "quote": "資本金5,000万円以下または従業員100人以下なら中小企業者です"
+   },
+   {
+    "value": "270",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "quote": "：270万円！！！！！"
+   },
+   {
+    "value": "120",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "quote": "120万円（当月賃料、翌月賃料、礼金（1カ月分）、保証金4か月分）"
+   },
+   {
+    "value": "150",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "quote": "・150万円（保証委託料、火災保険、仲介手数料）"
+   },
+   {
+    "value": "300",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "quote": "初期費用としては、約300万円で、そのうち9割が物件取得費です笑"
+   },
+   {
+    "value": "100",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "quote": "エリアと物件探しをしっかりやれば、初期費用100万円も全然可能で、直近で私がアドバイスした方（神奈川県藤沢市で開業）は95万円で開業できました"
+   },
+   {
+    "value": "95",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "quote": "エリアと物件探しをしっかりやれば、初期費用100万円も全然可能で、直近で私がアドバイスした方（神奈川県藤沢市で開業）は95万円で開業できました"
+   },
+   {
+    "value": "20",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "quote": "・賃料：約20万円（管理費込み）"
+   },
+   {
+    "value": "2",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "quote": "・水道光熱費：2万円"
+   },
+   {
+    "value": "1",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "quote": "・雑費（トイレットペーパーなど）：1万円"
+   },
+   {
+    "value": "10",
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "quote": "初期費用と同様に、物件をちゃんと選べば毎月10万円程度も十分に可能です"
+   },
+   {
+    "value": "２５",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "quote": "家賃・保証料・仲介手数料 ２５万円"
+   },
+   {
+    "value": "１２",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "quote": "エアコン １２万円"
+   },
+   {
+    "value": "２３",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "quote": "壁の塗り替え ２３万円"
+   },
+   {
+    "value": "７",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "quote": "タイルカーペット張替え（自分で） ７万円"
+   },
+   {
+    "value": "８",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "quote": "PC関連 ８万円"
+   },
+   {
+    "value": "１５",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "quote": "タブレット６台 １５万円"
+   },
+   {
+    "value": "６",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "quote": "本棚 ６万円"
+   },
+   {
+    "value": "２",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "quote": "ホワイトボード ２万円"
+   },
+   {
+    "value": "１４４",
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "quote": "上記を合わせると１４４万円ですね"
+   },
+   {
+    "value": "2,500",
+    "url": "https://note.com/school_owner/n/n725d1e3e165a",
+    "quote": "『普通の会社員が塾を立ち上げ、年商2,500万円になるまで"
+   },
+   {
+    "value": "20",
+    "url": "https://note.com/school_owner/n/n725d1e3e165a",
+    "quote": "会社員だった頃の僕は、毎月20万円〜30万円ほどの給料をもらっていました"
+   },
+   {
+    "value": "30",
+    "url": "https://note.com/school_owner/n/n725d1e3e165a",
+    "quote": "会社員だった頃の僕は、毎月20万円〜30万円ほどの給料をもらっていました"
+   },
+   {
+    "value": "1",
+    "url": "https://note.com/school_owner/n/n725d1e3e165a",
+    "quote": "インターネット上で自分の力だけで1万円を作る"
+   },
+   {
+    "value": "2",
+    "url": "https://note.com/school_owner/n/n725d1e3e165a",
+    "quote": "一人あたりの月謝が2万円なら、"
+   },
+   {
+    "value": "40",
+    "url": "https://note.com/school_owner/n/n725d1e3e165a",
+    "quote": "20人で月40万円"
+   }
+  ]
+ },
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215442",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/data/e-census/2019/yougo.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003215442",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.intage-research.co.jp/ongoing-research/single---id-59.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yamada-cg.co.jp/learning/industry/education/cram-school/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://entrenet.jp/dokuritsu/Y1100/C01/M01/KW005/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://jja.or.jp/member-list/regular-members/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crex-data.com/industry/education/cram-school",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://fc-kamei.net/ID16",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://business.nikkei.com/atcl/gen/19/00925/090200001/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cosmotopia.co.jp/column/jiritsugakushu-04/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shoukeinews.jp/media/interview/sakura/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://batonz.jp/learn/17794/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/realte/n/n41a4ddbb5b0e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3d-with.com/business/school-3d-printer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moriichi.net/journal/makers-factory-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://skhonpo.com/pages/stem-education",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.os-prod.com/products/education/dp-100/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fcs1.kyoshin.jp/topics/3402",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bardofficial.com/hojokin/seido/digital-ai-hojokin-school/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.uschamber.com/small-business/small-business-by-the-numbers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.netsuite.com/portal/resource/articles/financial-management/small-business-payroll-statistics.shtml",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.forbes.com/advisor/business/small-business-statistics/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.jpmorganchase.com/institute/all-topics/business-growth-and-entrepreneurship/understanding-ai-use-by-small-businesses",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pnas.org/doi/10.1073/pnas.2006991117",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/chic_viola3877/n/n26491cbbe4f3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/iwakazu_1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/iwakazu_1/status/2122885226359885958",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/iwakazu_1/status/2127228861264060460",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/%E7%A5%90%E4%BB%8B-%E7%9F%B3%E7%94%B0-40b3791b1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/posts/ryo-okui_%E5%AD%A6%E7%BF%92%E5%A1%BE%E3%82%92%E7%B5%8C%E5%96%B6%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E5%8F%8B%E4%BA%BA%E3%81%8B%E3%82%89%E4%B8%BB%E4%BD%93%E6%80%A7%E3%81%AF%E5%BF%85%E3%81%9A%E3%81%97%E3%82%82%E8%87%AA%E7%94%B1%E3%81%8B%E3%82%89%E7%94%9F%E3%81%BE%E3%82%8C%E3%82%8B%E3%82%82%E3%81%AE%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%84%E3%81%A8%E3%81%84%E3%81%86%E4%BD%93%E9%A8%93%E8%AB%87-activity-7214206242431410178-4HyB",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/%E5%85%8B%E4%B8%80%E9%83%8E-%E4%B8%AD%E5%B1%B1-57b7ab294",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/jnet21/posts/%E6%A5%AD%E7%A8%AE%E5%88%A5%E9%96%8B%E6%A5%AD%E3%82%AC%E3%82%A4%E3%83%89%E5%AD%A6%E7%BF%92%E5%A1%BE200%E4%BB%A5%E4%B8%8A%E3%81%AE%E6%A5%AD%E7%A8%AE%E8%81%B7%E7%A8%AE%E3%81%8B%E3%82%89%E9%81%B8%E3%81%B9%E3%82%8B%E9%96%8B%E6%A5%AD%E6%BA%96%E5%82%99%E6%89%8B%E5%BC%95%E3%81%8D%E6%9B%B8%E6%A5%AD%E7%A8%AE%E5%88%A5%E9%96%8B%E6%A5%AD%E3%82%AC%E3%82%A4%E3%83%89%E3%82%92%E6%9B%B4%E6%96%B0%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E4%BB%8A%E5%9B%9E%E3%81%AF%E5%AD%A6%E7%BF%92%E5%A1%BE%E3%81%AE%E9%96%8B%E6%A5%AD%E3%81%A7%E3%81%99%EF%B8%8F%E6%96%B0%E3%81%97%E3%81%84%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E3%82%82%E3%81%A8%E3%81%AB%E6%97%A2%E5%AD%98%E3%81%AE%E8%A8%98%E4%BA%8B%E3%82%92%E5%85%A8%E9%9D%A2%E7%9A%84/1316916351839777/?locale=en_GB",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/maui_kaisha/n/n8ceb65d12b6a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/realte/n/n41a4ddbb5b0e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/school_owner/n/n725d1e3e165a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/%E5%AD%A6%E7%BF%92%E5%A1%BE%E7%B5%8C%E5%96%B6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ymsmbs/n/n925b08efa88b",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "学習塾（個人経営） 事業所数 経済センサス 従業者数 統計",
+   "results": [
+    "https://www.e-stat.go.jp/stat-search/database?cycle=0&layout=dataset&statdisp_id=0003215442",
+    "https://www.stat.go.jp/data/e-census/2019/yougo.html",
+    "https://www.e-stat.go.jp/dbview?sid=0003215442",
+    "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_service_giy.pdf",
+    "https://www.intage-research.co.jp/ongoing-research/single---id-59.html",
+    "https://faq-e-census-st.dga.jp/faq_detail.html?id=60&category=2085&page=1000",
+    "https://www.e-census2026.go.jp/document/pdf/sheet_21.pdf",
+    "https://www.stat.go.jp/library/faq/faq06/faq06b10.html",
+    "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200553&tstat=000001145590&cycle=0&tclass=000001134142",
+    "https://www.e-stat.go.jp/stat-search/database?toukei=00200553&layout=dataset&statdisp_id=0003094893"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "学習塾（個人経営） 業界団体 会員数 加盟店数",
+   "results": [
+    "https://www.yamada-cg.co.jp/learning/industry/education/cram-school/",
+    "https://entrenet.jp/dokuritsu/Y1100/C01/M01/KW005/",
+    "https://jja.or.jp/member-list/regular-members/",
+    "https://www.crex-data.com/industry/education/cram-school",
+    "https://fc-kamei.net/ID16",
+    "https://www.successtutoringfranchise.com/ja-jp/news-and-updates/tutoring-franchise-guides/tutoring-franchise-japan-guide",
+    "https://fc.try-plus.com/?p=character_school",
+    "https://blog.kurofunefc.com/%E4%BA%BA%E6%B0%97%E3%81%AE%E5%AD%A6%E7%BF%92%E5%A1%BE%E3%83%95%E3%83%A9%E3%83%B3%E3%83%81%E3%83%A3%E3%82%A4%E3%82%BA%E3%81%AF%EF%BC%9F%E5%8A%A0%E5%85%A5%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AE%E6%B3%A8/",
+    "https://web-repo.jp/articles/1477",
+    "https://juku.businesshub.trueone.co.jp/market-analysis.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "学習塾（個人経営） 社長 インタビュー 人手不足 後継者 課題",
+   "results": [
+    "https://business.nikkei.com/atcl/gen/19/00925/090200001/",
+    "https://www.cosmotopia.co.jp/column/jiritsugakushu-04/",
+    "https://shoukeinews.jp/media/interview/sakura/",
+    "https://batonz.jp/learn/17794/",
+    "https://note.com/realte/n/n41a4ddbb5b0e",
+    "https://self-improve.jp/koukeisya-school/",
+    "https://comimag.jp/article/1336",
+    "https://www.wantedly.com/companies/company_5867485/post_articles/488773",
+    "https://www.yayoi-kk.co.jp/kigyo/oyakudachi/interview03/",
+    "https://ma.funaisoken.co.jp/column/business-handover-shokei-cram-school"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "学習塾（個人経営） 3Dプリンター 導入事例 価格 小規模",
+   "results": [
+    "https://3d-with.com/business/school-3d-printer",
+    "https://www.moriichi.net/journal/makers-factory-2/",
+    "https://skhonpo.com/pages/stem-education",
+    "https://www.inouetimber.co.jp/blog/3d-printer-price/",
+    "https://www.youtube.com/watch?v=yEDFh7XUl3Y",
+    "https://www.os-prod.com/products/education/dp-100/",
+    "https://www.ricoh.co.jp/3dp",
+    "https://3day-printer.com/media/column/3d-printer-education/",
+    "https://3dprinter.be-full.jp/column/3d-printer-price/",
+    "https://3d-with.com/business/3d-printing-education"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "学習塾（個人経営） ソフト 月額 導入 IT導入補助金",
+   "results": [
+    "https://digital-ai-hojokin.jp/articles/gakusyujuku-ai-hojokin/",
+    "https://g1info.jp/2024/04/08/it-hojokin-tutoring-school/",
+    "https://fcs1.kyoshin.jp/topics/3402",
+    "https://lp.7senses.co.jp/blog/it-hojokin-gakushujuku/",
+    "https://bardofficial.com/hojokin/seido/digital-ai-hojokin-school/",
+    "https://www.instagram.com/p/DflPeIlkiJ9/",
+    "https://samurai-law.com/hojokin/it29/",
+    "https://it-shien.smrj.go.jp/",
+    "https://www.cosmotopia.co.jp/news/20210408/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "private tutoring school small business owners statistics establishments employees spending software",
+   "results": [
+    "https://www.uschamber.com/small-business/small-business-by-the-numbers",
+    "https://www.netsuite.com/portal/resource/articles/financial-management/small-business-payroll-statistics.shtml",
+    "https://www.forbes.com/advisor/business/small-business-statistics/",
+    "https://www.jpmorganchase.com/institute/all-topics/business-growth-and-entrepreneurship/understanding-ai-use-by-small-businesses",
+    "https://www.pnas.org/doi/10.1073/pnas.2006991117",
+    "https://www.bizstim.com/news",
+    "https://www.janetattard.com/self-employment-and-microbusiness-statistics/",
+    "https://www.sage.com/en-us/industry/education/",
+    "https://en.wikipedia.org/wiki/Small_business",
+    "https://www.crestmontcapital.com/blog/tutoring-business-statistics"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 学習塾（個人経営）",
+   "results": [
+    "https://note.com/ymsmbs/n/n925b08efa88b",
+    "https://note.com/chic_viola3877/n/n26491cbbe4f3",
+    "https://note.com/gifted_hawk954/n/n4d99ff3a551b",
+    "https://note.com/tag/%E5%A1%BE%E9%96%8B%E6%A5%AD",
+    "https://note.com/fc_school1/n/n64c456a0c089",
+    "https://note.com/school_owner/n/n725d1e3e165a",
+    "https://note.com/inomi_math/n/n09cb402de1fc",
+    "https://note.com/ymsmbs/n/n6fea74ab4029",
+    "https://note.com/small_jyuku/n/ndf81f968d961",
+    "https://note.com/sheashed/n/nffea61ee40f0"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com 学習塾（個人経営）",
+   "results": [
+    "https://x.com/iwakazu_1",
+    "https://x.com/iwakazu_1/status/2122885226359885958",
+    "https://x.com/iwakazu_1/status/2127228861264060460",
+    "https://x.com/f_sei/status/2008709540049805448",
+    "https://x.com/iwakazu_1/status/2116338358104608969",
+    "https://x.com/1ope_uma",
+    "https://x.com/taka_nahdalore/with_replies",
+    "https://x.com/chiisanajukujin",
+    "https://x.com/miyakex",
+    "https://x.com/takagi_jyuku"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com 学習塾（個人経営）",
+   "results": [
+    "https://jp.linkedin.com/in/%E7%A5%90%E4%BB%8B-%E7%9F%B3%E7%94%B0-40b3791b1",
+    "https://jp.linkedin.com/in/%E5%BA%B7%E5%B9%B3-%E5%8D%83%E8%91%89-aa0473272",
+    "https://jp.linkedin.com/posts/ryo-okui_%E5%AD%A6%E7%BF%92%E5%A1%BE%E3%82%92%E7%B5%8C%E5%96%B6%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E5%8F%8B%E4%BA%BA%E3%81%8B%E3%82%89%E4%B8%BB%E4%BD%93%E6%80%A7%E3%81%AF%E5%BF%85%E3%81%9A%E3%81%97%E3%82%82%E8%87%AA%E7%94%B1%E3%81%8B%E3%82%89%E7%94%9F%E3%81%BE%E3%82%8C%E3%82%8B%E3%82%82%E3%81%AE%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%84%E3%81%A8%E3%81%84%E3%81%86%E4%BD%93%E9%A8%93%E8%AB%87-activity-7214206242431410178-4HyB",
+    "https://jp.linkedin.com/in/%E5%85%8B%E4%B8%80%E9%83%8E-%E4%B8%AD%E5%B1%B1-57b7ab294",
+    "https://jp.linkedin.com/in/%E8%8F%9C%E6%81%B5-%E5%B0%8F%E5%90%B9-a84801209",
+    "https://jp.linkedin.com/in/kaori-matsumoto-b21b04200",
+    "https://jp.linkedin.com/company/%E8%8B%B1%E8%AA%9E%E5%AD%A6%E7%BF%92%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88lighthouse-%E3%83%81%E3%82%A2%E3%82%AC%E3%82%AF",
+    "https://jp.linkedin.com/in/%E5%A4%AA%E9%83%8E-%E5%B0%8F%E9%87%8E%E9%87%8C-8a5b73158",
+    "https://jp.linkedin.com/company/kizuki",
+    "https://jp.linkedin.com/in/suematsu8763-290b57219"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com 学習塾（個人経営）",
+   "results": [
+    "https://www.facebook.com/aegassist/videos/%E6%88%90%E5%8A%9F%E3%81%AF%E9%96%8B%E6%A5%AD%E5%89%8D%E3%81%8B%E3%82%89%E5%A7%8B%E3%81%BE%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E9%96%8B%E6%A0%A12%E3%81%8B%E6%9C%88%E3%81%A734%E5%90%8D%E3%81%8C%E5%85%A5%E4%BC%9A%E3%81%972%E5%B9%B4%E7%9B%AE%E3%81%AB%E3%81%AF80%E5%90%8D%E3%82%92%E8%B6%85%E3%81%88%E3%82%8B%E6%95%99%E5%AE%A4%E5%A4%A7%E5%B3%B6%E5%85%88%E7%94%9F%E3%81%AE%E3%81%8A%E8%A9%B1%E3%81%A7%E6%9C%80%E3%82%82%E5%8D%B0%E8%B1%A1%E7%9A%84%E3%81%A0%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%AF%E9%96%8B%E6%A5%AD%E5%89%8D%E3%81%AE%E6%BA%96%E5%82%99%E3%82%92%E5%BE%B9%E5%BA%95%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%81%9F%E3%81%93%E3%81%A8%E3%81%A7%E3%81%99%E3%83%8D%E3%83%83/1573490490831205/",
+    "https://www.facebook.com/jukucon/",
+    "https://www.facebook.com/jnet21/posts/%E6%A5%AD%E7%A8%AE%E5%88%A5%E9%96%8B%E6%A5%AD%E3%82%AC%E3%82%A4%E3%83%89%E5%AD%A6%E7%BF%92%E5%A1%BE200%E4%BB%A5%E4%B8%8A%E3%81%AE%E6%A5%AD%E7%A8%AE%E8%81%B7%E7%A8%AE%E3%81%8B%E3%82%89%E9%81%B8%E3%81%B9%E3%82%8B%E9%96%8B%E6%A5%AD%E6%BA%96%E5%82%99%E6%89%8B%E5%BC%95%E3%81%8D%E6%9B%B8%E6%A5%AD%E7%A8%AE%E5%88%A5%E9%96%8B%E6%A5%AD%E3%82%AC%E3%82%A4%E3%83%89%E3%82%92%E6%9B%B4%E6%96%B0%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E4%BB%8A%E5%9B%9E%E3%81%AF%E5%AD%A6%E7%BF%92%E5%A1%BE%E3%81%AE%E9%96%8B%E6%A5%AD%E3%81%A7%E3%81%99%EF%B8%8F%E6%96%B0%E3%81%97%E3%81%84%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E3%82%82%E3%81%A8%E3%81%AB%E6%97%A2%E5%AD%98%E3%81%AE%E8%A8%98%E4%BA%8B%E3%82%92%E5%85%A8%E9%9D%A2%E7%9A%84/1316916351839777/?locale=en_GB",
+    "https://www.facebook.com/fcjuku/",
+    "https://www.facebook.com/p/Tasuke%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-100054485559161/",
+    "https://www.facebook.com/aegassist/?locale=ja_JP",
+    "https://www.facebook.com/tenjin.edu/videos/%E5%A1%BE%E3%81%A8%E3%81%84%E3%81%A1%E3%81%B0%E3%82%93%E7%9B%B8%E6%80%A7%E3%81%8C%E3%81%84%E3%81%84%E3%81%AE%E3%81%AF%E3%83%95%E3%83%AA%E3%83%BC%E3%82%B9%E3%82%AF%E3%83%BC%E3%83%AB/934581999511233/",
+    "https://www.facebook.com/p/%E5%80%8B%E5%88%A5%E6%8C%87%E5%B0%8E%E5%AD%A6%E9%99%A2%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%BAFC%E5%AD%A6%E7%BF%92%E5%A1%BE%E3%83%95%E3%83%A9%E3%83%B3%E3%83%81%E3%83%A3%E3%82%A4%E3%82%BA%E4%BA%8B%E6%A5%AD%E9%83%A8-100057154522279/",
+    "https://www.facebook.com/resq2019/",
+    "https://www.facebook.com/p/%E5%AD%A6%E7%BF%92%E5%A1%BE%EF%BC%B0%EF%BC%A5%EF%BC%A7Personal-Education-Goals-100046788765495/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "学習塾（個人経営） note 社長",
+   "results": [
+    "https://note.com/maui_kaisha/n/n8ceb65d12b6a",
+    "https://note.com/realte/n/n41a4ddbb5b0e",
+    "https://note.com/school_owner/n/n725d1e3e165a",
+    "https://note.com/tag/%E5%AD%A6%E7%BF%92%E5%A1%BE%E7%B5%8C%E5%96%B6",
+    "https://note.com/ymsmbs/n/n925b08efa88b",
+    "https://note.com/alert_dahlia2675/n/ndd87b77cf78d",
+    "https://note.com/tag/%E5%A1%BE%E9%96%8B%E6%A5%AD",
+    "https://www.youtube.com/watch?v=haKqjBdOrkM",
+    "https://note.com/small_jyuku/n/ndf81f968d961",
+    "https://www.yayoi-kk.co.jp/kigyo/oyakudachi/interview03/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "学習塾（個人経営） X 投稿",
+   "results": [
+    "https://note.com/ymsmbs/n/n925b08efa88b",
+    "https://jyukumado.jp/ad/column/12",
+    "https://nyutai.bpsinc.jp/column/6244/",
+    "https://kaichi-sg.jp/media/%E5%AD%A6%E7%BF%92%E5%A1%BE%E3%81%AEsns%E9%9B%86%E5%AE%A2%E3%81%AF%E5%8A%B9%E6%9E%9C%E3%81%8C%E3%81%82%E3%82%8B%EF%BC%9F%E3%81%86%E3%81%A1%E3%81%AF%E3%82%84%E3%82%8B%E3%81%B9%E3%81%8D%EF%BC%9F/",
+    "https://heros-hd.co.jp/3171/",
+    "https://snsschool.net/column/industry-juku",
+    "https://x.com/jukukigyo2525",
+    "https://grill.co.jp/marketing-log/4029/",
+    "https://eye-popper.net/2024/09/06/web%E3%82%92%E5%88%A9%E7%94%A8%E3%81%97%E3%81%9F%E5%AD%A6%E7%BF%92%E5%A1%BE%E3%81%AE%E9%9B%86%E5%AE%A2%E3%80%80%E2%91%A0sns%E3%81%AE%E9%81%95%E3%81%84-x%E6%97%A7twitter/",
+    "https://x.com/iwakazu_1"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "private tutoring school site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/company/private-tutoring-nwbaker",
+    "https://www.linkedin.com/pulse/why-do-families-opt-homeschooling-private-tutor-cs1ye",
+    "https://www.linkedin.com/in/carol-weissman-1579151b7",
+    "https://www.linkedin.com/pulse/why-clever-students-increasingly-hiring-private-tutors-mandeep-singh-1acke",
+    "https://www.linkedin.com/posts/joshua-goodman-a4783b66_kumon-up-private-tutoring-centers-and-student-activity-7500177984318955521-RknW",
+    "https://www.linkedin.com/in/stephen-ha-1051a5105",
+    "https://www.linkedin.com/jobs/tutor-jobs-columbus-ohio-metropolitan-area",
+    "https://www.linkedin.com/in/adriane-h-9352669b",
+    "https://www.linkedin.com/jobs/view/special-education-tutor-grades-1-5-or-6-8-reading-math-at-association-of-test-preparation-admissions-and-private-tutoring-4457365294",
+    "https://www.linkedin.com/jobs/private-tutor-jobs-phoenix-az"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {}
+}

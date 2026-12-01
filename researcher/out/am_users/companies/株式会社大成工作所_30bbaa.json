@@ -1,0 +1,534 @@
+{
+ "name": "株式会社大成工作所",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T05:17:33.114644+00:00",
+ "official_url": "http://tai-sei.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒576-0054　大阪府交野市幾野6丁目26番4号",
+    "url": "http://tai-sei.com/company",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "岩倉由浩",
+    "url": "http://tai-sei.com/company",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "多彩な経験から最適な材質・処理を含めた加工プロセスをご提案",
+    "url": "http://tai-sei.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PAIは、高温かつ高荷重環境でも高い機械的強度を保ち、連続使用温度２７５℃という 超耐熱、耐摩擦・磨耗性などに優れたスーパーエンプラ",
+    "url": "http://tai-sei.com/",
+    "pass": 1
+   },
+   {
+    "quote": "あらゆる材質、精密部品加工に対して少量から対応できることで、",
+    "url": "http://tai-sei.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "加工材質： Ａ７０７５・ＮＡＫ５５・ＳＵＳ３０４",
+    "url": "http://tai-sei.com/2013/02/20-993",
+    "pass": 1
+   },
+   {
+    "quote": "加工材質：Ａ７０７５ 及び ＮＡＫ５５",
+    "url": "http://tai-sei.com/2013/02/20-993",
+    "pass": 1
+   },
+   {
+    "quote": "加工材質：Ａ７０７５及びＮＡＫ５５ 加工深さ：０．３mm",
+    "url": "http://tai-sei.com/2013/02/20-993",
+    "pass": 1
+   },
+   {
+    "quote": "加工材質：Ａ７０７５ 及び ＮＡＫ５５ 加工深さ： ０．５mm",
+    "url": "http://tai-sei.com/2013/02/20-993",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "特殊鋼（難削材）高精度部品など、多品種・多用途のニーズに対応",
+    "url": "http://tai-sei.com/",
+    "pass": 1
+   },
+   {
+    "quote": "１個からの小ロット製作",
+    "url": "http://tai-sei.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "また、とくに新製品開発や新製品量産ラインに必要な試作・治具・装置にも、",
+    "url": "http://tai-sei.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "あらゆる材質、精密部品加工に対して少量から対応できることで、",
+    "url": "http://tai-sei.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "平成24年度補正 ものづくり中小企業・小規模事業者試作開発支援事業申請が採択される",
+    "url": "http://tai-sei.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "１個からの小ロット製作",
+    "url": "http://tai-sei.com/2024/06/06-1593",
+    "pass": 1
+   },
+   {
+    "quote": "１個からの小ロット製作",
+    "url": "http://tai-sei.com/category/assembly",
+    "pass": 1
+   },
+   {
+    "quote": "また、これからの「モノづくり」の現場で必要な生産設備や開発技術に伴うサンプル製作に必要な治具、サンプル試作をたった一台、たった一個から小ロットで試作・製作いたします！",
+    "url": "http://tai-sei.com/category/assembly",
+    "pass": 1
+   },
+   {
+    "quote": "１個からの小ロット製作",
+    "url": "http://tai-sei.com/2013/02/20-993",
+    "pass": 1
+   },
+   {
+    "quote": "１個からの小ロット製作",
+    "url": "http://tai-sei.com/2019/07/24-1498",
+    "pass": 1
+   },
+   {
+    "quote": "１個からの小ロット製作",
+    "url": "http://tai-sei.com/company/rinen",
+    "pass": 1
+   },
+   {
+    "quote": "新製品ＳＷのサンプル試作冶具 « 装置組立・製造と精密部品加工｜株式会社大成工作所",
+    "url": "http://tai-sei.com/2012/01/10-119",
+    "pass": 1
+   },
+   {
+    "quote": "１個からの小ロット製作",
+    "url": "http://tai-sei.com/2012/01/10-119",
+    "pass": 1
+   },
+   {
+    "quote": "製品の開発段階での試作品制作に用いるための冶具",
+    "url": "http://tai-sei.com/2012/01/10-119",
+    "pass": 1
+   },
+   {
+    "quote": "大掛かりな設備ではなく、冶具で行うことにより、試作品制作にかかる大幅なコストダウンがはかれます",
+    "url": "http://tai-sei.com/2012/01/10-119",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "「金型部品精度レベルの部品、どこに頼めば作ってくれる？」",
+    "url": "http://tai-sei.com/",
+    "pass": 1
+   },
+   {
+    "quote": "「金型屋さんに頼むとコスト高になってしまいそう…」",
+    "url": "http://tai-sei.com/",
+    "pass": 1
+   },
+   {
+    "quote": "電子デバイス部品や自動車部品、医療機器にいたるまで、",
+    "url": "http://tai-sei.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "また、とくに新製品開発や新製品量産ラインに必要な試作・治具・装置にも、",
+    "url": "http://tai-sei.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "大手電子部品メーカーの治具・粉末成型金型・省力化設備を製作",
+    "url": "http://tai-sei.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "高精度金型加工から部品加工までの幅広い用途に適応",
+    "url": "http://tai-sei.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "また、これからの「モノづくり」の現場で必要な生産設備や開発技術に伴うサンプル製作に必要な治具、サンプル試作をたった一台、たった一個から小ロットで試作・製作いたします！",
+    "url": "http://tai-sei.com/category/assembly",
+    "pass": 1
+   },
+   {
+    "quote": "私達は、電子部品・半導体・自動車・液晶・各種産業機械等の精密部品加工及び製造装置を製作しております",
+    "url": "http://tai-sei.com/company/rinen",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "また、とくに新製品開発や新製品量産ラインに必要な試作・治具・装置にも、",
+    "url": "http://tai-sei.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "和信協学の精神と創意工夫に徹し、信頼される製品で社会文化の発展に貢献する",
+    "url": "http://tai-sei.com/company/rinen",
+    "pass": 1
+   },
+   {
+    "quote": "顧客が満足する製品・サービスを提供すると共に、当社の事業が環境に及ぼす影響を以下に示す環境保全活動を通じて最小限に抑えるよう努力する",
+    "url": "http://tai-sei.com/company/rinen",
+    "pass": 1
+   },
+   {
+    "quote": "新製品ＳＷのサンプル試作冶具 « 装置組立・製造と精密部品加工｜株式会社大成工作所",
+    "url": "http://tai-sei.com/2012/01/10-119",
+    "pass": 1
+   },
+   {
+    "quote": "製品の開発段階での試作品制作に用いるための冶具",
+    "url": "http://tai-sei.com/2012/01/10-119",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "大手電子部品メーカーの治具・粉末成型金型・省力化設備を製作",
+    "url": "http://tai-sei.com/company",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "装置組立・製造と精密部品加工｜株式会社大成工作所 — 装置組立・製造と精密部品加工を1個から小ロット作成を行う。株式会社大成工作所、公式サイト。",
+    "url": "https://tai-sei.com/",
+    "pass": 3
+   },
+   {
+    "quote": "初めての方へ « 装置組立・製造と精密部品加工｜株式会社大成工作所 — 装置組立・製造と精密部品加工を1個から小ロット作成を行う。株式会社大成工作所、公式サイト。",
+    "url": "https://tai-sei.com/feature",
+    "pass": 3
+   },
+   {
+    "quote": "鋳物加工（FC,FCD)・切削加工・フライス・マシニングは大成工作所大成工作所の製品・サービス一覧｜イプロスものづくり取扱製品 - 株式会社大成株式会社大成試作・小ロットでの対応受託加工サービス | 技術・サービス | 大成ファインケミカル株式会社 — 鋳物加工（FC,FCD)・切削加工・フライス・マシニングは株式会社大成工作所にお任せください。当社は小ロット・単品・試作大歓迎。長尺物や薄物は大の得意分野で、ねじれ0.05mm以下の高精度な加工を実現します。 Jul 8, 2016 · 大成工作所 の製品・サービス一覧です。 装置組立・製造～精密部品加工まで。1個からの小ロット製作 町工場ならではのフットワークと、多業種・多品種にわたる豊富な経験と実績で、製品の開発・製造に必要な製造装置や生産設備の組立から、試作治具、精密部品加工、部品サンプルの製作 ... 旋盤など工作機械の販売や修理、",
+    "url": "https://www.taisei-kousakusyo.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "大成工作所の製品・サービス一覧｜イプロスものづくり — Jul 8, 2016 · 大成工作所 の製品・サービス一覧です。 装置組立・製造～精密部品加工まで。1個からの小ロット製作 町工場ならではのフットワークと、多業種・多品種にわたる豊富な経験と実績で、製品の開発・製造に必要な製造装置や生産設備の組立から、試作治具、精密部品加工、部品サンプルの製作 ...",
+    "url": "https://mono.ipros.com/company/detail/2043662/category/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 « 装置組立・製造と精密部品加工｜株式会社大成工作所装置組立・製造と精密部品加工｜株式会社大成工作所会社概要｜鋳物加工（FC,FCD)・切削加工・フライス・マシニングは大成...会社概要 - 株式会社大成株式会社大成会社概要 | 大成株式会社株式会社大成工作所 | 加工会社ナビ株式会社大成工作所 - OSAKA匠企業ポータル — 1950年、ミシン部品の製造加工業として産声をあげた大成工作所はその後、 電子デバイス部品や自動車部品、医療機器にいたるまで、 あらゆる分野の大手メーカーさまの精密部品加工、生産設備の組み立てなどの 要素技術を提供してまいりました。 装置組立・製造と精密部品加工を1個から小ロット作成を行う。株式会社大成工作所、公式サイト。 鋳物加工（FC,FCD)・切削加工・フライス・マシニングは株式会社大成工作所にお任せください。当社は小ロット・単品・試作大歓迎。長尺",
+    "url": "https://tai-sei.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜鋳物加工（FC,FCD)・切削加工・フライス・マシニングは大成...会社概要 - 株式会社大成株式会社大成会社概要 | 大成株式会社株式会社大成工作所 | 加工会社ナビ株式会社大成工作所 - OSAKA匠企業ポータル — 鋳物加工（FC,FCD)・切削加工・フライス・マシニングは株式会社大成工作所にお任せください。当社は小ロット・単品・試作大歓迎。長尺物や薄物は大の得意分野で、ねじれ0.05mm以下の高精度な加工を実現します。 会社概要 - 株式会社大成旋盤など工作機械の販売や修理、レトロフィットまで！オークマ正規代理店、株式会社大成にお ... 大成株式会社はビルオーナーの最適なパートナーとして、清掃・設備管理・警備などのビル管理・ビルメンテナンスを中心に、プロパティマネジメントや改修工事など総合ビルサービスを提供しています。 株式会社大成工作所の 概要 同社は、電子デバイス・",
+    "url": "https://www.taisei-kousakusyo.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社大成株式会社大成会社概要 | 大成株式会社株式会社大成工作所 | 加工会社ナビ株式会社大成工作所 - OSAKA匠企業ポータル — 会社概要 - 株式会社大成旋盤など工作機械の販売や修理、レトロフィットまで！オークマ正規代理店、株式会社大成にお ... 大成株式会社はビルオーナーの最適なパートナーとして、清掃・設備管理・警備などのビル管理・ビルメンテナンスを中心に、プロパティマネジメントや改修工事など総合ビルサービスを提供しています。 株式会社大成工作所の 概要 同社は、電子デバイス・半導体製造装置、測定機器、自動車用電装部品など、幅広い分野の精密部品加工と組立を手がけています。各種産業機器向けの省力化設備や生産ラインの装置組立・製造も得意としています。試作品から小ロットの部品加工、組立まで一貫し ... お問い合わせ 主な製品 設置組立、精密部品加工 2013 PD",
+    "url": "https://ts-taisei.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 大成株式会社株式会社大成工作所 | 加工会社ナビ株式会社大成工作所 - OSAKA匠企業ポータル — 大成株式会社はビルオーナーの最適なパートナーとして、清掃・設備管理・警備などのビル管理・ビルメンテナンスを中心に、プロパティマネジメントや改修工事など総合ビルサービスを提供しています。 株式会社大成工作所の 概要 同社は、電子デバイス・半導体製造装置、測定機器、自動車用電装部品など、幅広い分野の精密部品加工と組立を手がけています。各種産業機器向けの省力化設備や生産ラインの装置組立・製造も得意としています。試作品から小ロットの部品加工、組立まで一貫し ... お問い合わせ 主な製品 設置組立、精密部品加工 2013 PDF 2013年度 作成 医療機器関連装置 及び治具・加工部品 事業内容 生産設備の装置組み立てや精密部品加工や試作、治具の製作 特徴・PR 手がけた医療関連機器",
+    "url": "https://www.taisei-bm.co.jp/corporate/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ « 装置組立・製造と精密部品加工｜株式会社大成工作所 — 装置組立・製造と精密部品加工を1個から小ロット作成を行う。株式会社大成工作所、公式サイト。",
+    "url": "https://tai-sei.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜鋳物加工（FC,FCD)・切削加工・フライス・マシニングは... — 鋳物加工（FC,FCD)・切削加工・フライス・マシニングは株式会社大成工作所にお任せください。当社は小ロット・単品・試作大歓迎。長尺物や薄物は大の得意分野で、ねじれ0.05mm以下の高精度な加工を実現します。",
+    "url": "https://www.taisei-kousakusyo.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社大成工作所 大阪府 交野市 — 株式会社大成工作所へのお問い合わせ 会員の方はこちら ログイン後、お問い合わせ頂けます。 電話でお問合せ メールでのお問い合わせ お問い合わせ内容 区分 (必須) 資料請求 お見積り依頼 お問い合わせ その他 件名 (必須) 本文 (必須) 添付ファイル",
+    "url": "https://ja.nc-net.or.jp/company/83937/inquiry/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "大成工作所 - Facebook 大成工作所",
+    "url": "https://www.facebook.com/大成工作所-193333147344566/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://tai-sei.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://tai-sei.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://tai-sei.com/2024/06/06-1593",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://tai-sei.com/category/assembly",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://tai-sei.com/2013/02/20-993",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://tai-sei.com/2019/07/24-1498",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://tai-sei.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://tai-sei.com/company/rinen",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://tai-sei.com/2012/01/10-119",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://tai-sei.com/wp-content/themes/wptheme_taisei/images/common/hdr_navi_company.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://tai-sei.com/wp-content/themes/wptheme_taisei/company/images/cont_title_h2.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://tai-sei.com/wp-content/themes/wptheme_taisei/images/common/side_company.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://tai-sei.com/wp-content/themes/wptheme_taisei/images/common/side_catalog.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://tai-sei.com/wp-content/themes/wptheme_taisei/images/slides/main_001.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.taisei-kousakusyo.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.taisei-kousakusyo.co.jp/company",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.taisei-kousakusyo.co.jp/contact",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.taisei-bm.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/大成工作所-193333147344566/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/大成工作所-193333147344566/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "大成工作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://tai-sei.com/",
+    "https://tai-sei.com/feature",
+    "https://www.taisei-kousakusyo.co.jp/",
+    "https://mono.ipros.com/company/detail/2043662/category/",
+    "https://denken-ec.com/trial/",
+    "https://ts-taisei.co.jp/product/",
+    "https://www.taisei-fc.co.jp/tech_srv/service/processing.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大成工作所 会社概要 事業内容",
+   "results": [
+    "https://tai-sei.com/company",
+    "https://tai-sei.com/",
+    "https://www.taisei-kousakusyo.co.jp/company",
+    "https://ts-taisei.co.jp/company/",
+    "https://www.taisei-bm.co.jp/corporate/profile/",
+    "https://eigyo-mfg.com/service/navi/company/1ksWq5162Ciw",
+    "https://osaka-takumi-monodzukuri.com/company/106052/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大成工作所 お問い合わせ メール",
+   "results": [
+    "https://tai-sei.com/contact",
+    "https://www.taisei-kousakusyo.co.jp/contact",
+    "https://www.taisei-bm.co.jp/contact/",
+    "http://www.taisei-industry.co.jp/contact.php",
+    "https://ja.nc-net.or.jp/company/83937/inquiry/",
+    "https://taisei-ts.co.jp/contact/",
+    "https://tai-sei.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 大成工作所",
+   "results": [
+    "https://note.com/taiseifoods/store",
+    "https://note.com/kandai_hack/n/nab6b7310f679",
+    "https://note.com/jsce/n/n7ade6f02f5dc",
+    "https://note.com/roval/n/na470ce315d46",
+    "https://note.com/yakabeshinichi/n/n6c22663493ef",
+    "https://note.com/lithe_crocus8929/n/nf35d50247d87",
+    "https://note.com/lithe_crocus8929/n/n5071166e0b20"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 大成工作所",
+   "results": [
+    "https://x.com/ts_shiki",
+    "https://x.com/Taisei_Corp/status/2037320263227056546",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/yew1920",
+    "https://x.com/Taisei_Corp",
+    "https://x.com/Taisei_Corp/status/2024670568679981537",
+    "https://x.com/Taisei_Corp/status/2102953230175182944"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 大成工作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 大成工作所",
+   "results": [
+    "https://www.facebook.com/大成工作所-193333147344566/",
+    "https://www.facebook.com/DCVHS/",
+    "https://www.facebook.com/p/大成工程-61582169446716/",
+    "https://www.facebook.com/cc2320110/",
+    "https://www.facebook.com/dachangw/",
+    "https://www.facebook.com/groups/129820630424240/",
+    "https://www.facebook.com/dachangw/posts/大成集團新總部榮獲工程金安獎-打造職安與永續建築新標竿-大成集團於2025年11月26日以大成集團企業總部新建土建及機電統包工程獲得勞動部頒發優良工程金安獎民間/1729680111386662/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大成工作所 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://tai-sei.com/",
+    "http://tai-sei.com/company",
+    "https://compalyze.co.jp/company/6120001147079",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://osaka-takumi-monodzukuri.com/wp/wp-content/uploads/2026/07/52.大成工作所.pdf",
+    "http://www.daitoukousakusho.com/profile/index.php"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大成工作所 X 投稿",
+   "results": [
+    "https://tai-sei.com/",
+    "http://tai-sei.com/company",
+    "https://www.taisei-kousakusyo.co.jp/",
+    "https://www.facebook.com/大成工作所-193333147344566/",
+    "https://x.com/Taisei_Corp",
+    "https://x.com/Taisei_Corp/status/2042528068129165713",
+    "https://xworkmind.com/zh-CN"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式9頁／PDF・画像5件／外部6頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像5件／外部6頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像5件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式9頁／PDF・画像5件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式9頁／PDF・画像5件／外部6頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式9頁／PDF・画像5件／外部6頁・検索9回）"
+ }
+}
