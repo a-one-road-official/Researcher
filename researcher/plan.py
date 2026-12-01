@@ -24,7 +24,13 @@ def main() -> int:
     for name, cfg in (ctl.get("topics") or {}).items():
         if not cfg or not cfg.get("run"):
             continue
-        b = load_topic(name).get("build")
+        # 1テーマの設定・入力が壊れていても、他のテーマの計画を道連れにしない（2026-12-01 修正：入力CSV欠落で plan 全体が落ちていた）
+        try:
+            topic = load_topic(name)
+        except Exception as exc:
+            print(f"plan: skip {name}: cannot load topic ({type(exc).__name__}: {exc})", file=sys.stderr)
+            continue
+        b = topic.get("build")
         if b and not (ROOT / "out" / name / "BUILD_DONE").exists():
             total += 1  # list still being built: keep the loop alive
             # 一覧づくりが途中でも、照合済みの分があれば先に会社の調査を回す（全件待ちで止めない）
@@ -35,7 +41,11 @@ def main() -> int:
                 has_rows = False
             if not has_rows:
                 continue
-        left = remaining(name)
+        try:
+            left = remaining(name)
+        except Exception as exc:
+            print(f"plan: skip {name}: {type(exc).__name__}: {exc}", file=sys.stderr)
+            continue
         total += left
         if left == 0:
             continue
