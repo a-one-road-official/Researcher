@@ -1,0 +1,981 @@
+{
+ "name": "Beparallel",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T07:35:48.520204+00:00",
+ "official_url": "https://www.beparallel.com/?utm_source=ycombinator&utm_medium=directory",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "The AI partner for high-performing healthcare providers.",
+    "url": "https://www.beparallel.com/?utm_source=ycombinator&utm_medium=directory",
+    "pass": 1
+   },
+   {
+    "quote": "Because a high-performing provider can focus on care.",
+    "url": "https://www.beparallel.com/?utm_source=ycombinator&utm_medium=directory",
+    "pass": 1
+   },
+   {
+    "quote": "Parallel is certified as a Health Data Hosting (HDS) provider following an independent audit.",
+    "url": "https://www.beparallel.com/?utm_source=ycombinator&utm_medium=directory",
+    "pass": 1
+   },
+   {
+    "quote": "A privacy-first approach built around European data protection requirements, including GDPR principles.",
+    "url": "https://www.beparallel.com/?utm_source=ycombinator&utm_medium=directory",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by healthcare providers of all sizes and specialties",
+    "url": "https://www.beparallel.com/?utm_source=ycombinator&utm_medium=directory",
+    "pass": 1
+   },
+   {
+    "quote": "From specialized medical centers to university hospitals and regional groups, discover how more than 850 healthcare teams use Parallel to improve operational efficiency and financial performance.",
+    "url": "https://www.beparallel.com/?utm_source=ycombinator&utm_medium=directory",
+    "pass": 1
+   },
+   {
+    "quote": "in projected annual revaluations",
+    "url": "https://www.beparallel.com/?utm_source=ycombinator&utm_medium=directory",
+    "pass": 1
+   },
+   {
+    "quote": "Facing highly complex PMSI rules and stretched resources, the center was looking for a simple approach to identify revaluations without adding to the workload of the DIM or the IT department.",
+    "url": "https://www.beparallel.com/?utm_source=ycombinator&utm_medium=directory",
+    "pass": 1
+   },
+   {
+    "quote": "average revaluation proposed per record",
+    "url": "https://www.beparallel.com/?utm_source=ycombinator&utm_medium=directory",
+    "pass": 1
+   },
+   {
+    "quote": "Financial stability and operational performance aren't corporate pressures for healthcare facilities. They are the prerequisite for funding medical teams, upgrading equipment, and protecting equitable patient care.",
+    "url": "https://www.beparallel.com/?utm_source=ycombinator&utm_medium=directory",
+    "pass": 1
+   },
+   {
+    "quote": "Technology adoption requires total transparency. Specialized AI tools must provide source-backed, auditable evidence, scaling operational capacity while leaving final arbitration in the hands of healthcare experts.",
+    "url": "https://www.beparallel.com/?utm_source=ycombinator&utm_medium=directory",
+    "pass": 1
+   },
+   {
+    "quote": "Isolated software fails because healthcare operations are deeply interconnected. Improving hospital performance requires a 360-degree view across complex clinical and financial data.",
+    "url": "https://www.beparallel.com/?utm_source=ycombinator&utm_medium=directory",
+    "pass": 1
+   },
+   {
+    "quote": "Over 850 healthcare organizations, from university hospitals to private clinics and rehabilitation centers, trust Parallel to better understand their activity, optimize revenue, and give their teams more time to focus on care.",
+    "url": "https://www.beparallel.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Parallel is certified as a Health Data Hosting (HDS) provider following an independent audit.",
+    "url": "https://www.beparallel.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "A privacy-first approach built around European data protection requirements, including GDPR principles.",
+    "url": "https://www.beparallel.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Trust is our default. If you joined us, it's because we believe you can own your scope and make good decisions. We don't want a company built on approvals and micromanagement. But trust comes with responsibility. The more freedom we give, the higher the standard we expect.",
+    "url": "https://www.beparallel.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "You don't wait for detailed instructions. You identify problems, propose solutions, and take responsibility for seeing things through.",
+    "url": "https://www.beparallel.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "You love solving complex, meaningful problems",
+    "url": "https://www.beparallel.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Healthcare is challenging, and that's what excites you. You enjoy turning messy, real-world problems into practical solutions that make a difference.",
+    "url": "https://www.beparallel.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "You value talented teammates, direct communication, and fast execution. You'd rather have ownership and impact than layers of process.",
+    "url": "https://www.beparallel.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you're building software, designing products, or working with hospitals, you take pride in creating things that are reliable, thoughtful, and built to last.",
+    "url": "https://www.beparallel.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "in projected annual revaluations",
+    "url": "https://www.beparallel.com/customer-stories/saint-lo-hospital",
+    "pass": 1
+   },
+   {
+    "quote": "Parallel’s AI agents analyze stays on a routine basis. Each month, the AI reviews the previous month’s stays and compares the care recorded in each stay’s documents with the hospital’s initial coding. It then proposes additional complications and comorbidities (CMA) that comply with PMSI standards.",
+    "url": "https://www.beparallel.com/customer-stories/saint-lo-hospital",
+    "pass": 1
+   },
+   {
+    "quote": "Improve the traceability of coding decisions with documented justifications",
+    "url": "https://www.beparallel.com/customer-stories/saint-lo-hospital",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by healthcare providers of all sizes and specialties",
+    "url": "https://www.beparallel.com/customer-stories/saint-lo-hospital",
+    "pass": 1
+   },
+   {
+    "quote": "From specialized medical centers to university hospitals and regional groups, discover how more than 850 healthcare teams use Parallel to improve operational efficiency and financial performance.",
+    "url": "https://www.beparallel.com/customer-stories/saint-lo-hospital",
+    "pass": 1
+   },
+   {
+    "quote": "Facing highly complex PMSI rules and stretched resources, the center was looking for a simple approach to identify revaluations without adding to the workload of the DIM or the IT department.",
+    "url": "https://www.beparallel.com/customer-stories/saint-lo-hospital",
+    "pass": 1
+   },
+   {
+    "quote": "average revaluation proposed per record",
+    "url": "https://www.beparallel.com/customer-stories/saint-lo-hospital",
+    "pass": 1
+   },
+   {
+    "quote": "Facing highly complex PMSI rules and stretched resources, the center was looking for a simple approach to identify revaluations without adding to the workload of the DIM or the IT department.",
+    "url": "https://www.beparallel.com/customer-stories/clcc-jean-perrin",
+    "pass": 1
+   },
+   {
+    "quote": "in projected annual revaluations",
+    "url": "https://www.beparallel.com/customer-stories/clcc-jean-perrin",
+    "pass": 1
+   },
+   {
+    "quote": "Test a turnkey AI approach that can be built into the DIM’s routine",
+    "url": "https://www.beparallel.com/customer-stories/clcc-jean-perrin",
+    "pass": 1
+   },
+   {
+    "quote": "“We were able to identify significant revaluation opportunities without adding to our teams’ workload, and to build them into our coding routine and our discussions with clinicians. The approach is effective and reliable, and it complements our DIM expertise.”",
+    "url": "https://www.beparallel.com/customer-stories/clcc-jean-perrin",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by healthcare providers of all sizes and specialties",
+    "url": "https://www.beparallel.com/customer-stories/clcc-jean-perrin",
+    "pass": 1
+   },
+   {
+    "quote": "From specialized medical centers to university hospitals and regional groups, discover how more than 850 healthcare teams use Parallel to improve operational efficiency and financial performance.",
+    "url": "https://www.beparallel.com/customer-stories/clcc-jean-perrin",
+    "pass": 1
+   },
+   {
+    "quote": "average revaluation proposed per record",
+    "url": "https://www.beparallel.com/customer-stories/clcc-jean-perrin",
+    "pass": 1
+   },
+   {
+    "quote": "average revaluation proposed per record",
+    "url": "https://www.beparallel.com/customer-stories/diaconesses-croix-saint-simon",
+    "pass": 1
+   },
+   {
+    "quote": "Since the 2004 reform, activity-based payment (T2A) has been the main way French healthcare facilities are funded. Medical coding values each stay according to the resources used to care for the patient, so that the hospital is paid as fairly as possible. Producing complete coding on time, as close as possible to the care actually delivered, is therefore a strategic priority for any hospital.",
+    "url": "https://www.beparallel.com/customer-stories/diaconesses-croix-saint-simon",
+    "pass": 1
+   },
+   {
+    "quote": "Parallel provided the hospital with a consultant equipped with its proprietary generative AI solution built for PMSI coding. Parallel’s AI:",
+    "url": "https://www.beparallel.com/customer-stories/diaconesses-croix-saint-simon",
+    "pass": 1
+   },
+   {
+    "quote": "reads the entire patient record and understands the stay as a whole;",
+    "url": "https://www.beparallel.com/customer-stories/diaconesses-croix-saint-simon",
+    "pass": 1
+   },
+   {
+    "quote": "suggests diagnoses that were missed during routine coding, or more precise diagnoses that better reflect the hospital’s activity;",
+    "url": "https://www.beparallel.com/customer-stories/diaconesses-croix-saint-simon",
+    "pass": 1
+   },
+   {
+    "quote": "Parallel’s consultant then reviewed and approved the AI’s suggestions, before final validation by Dr Pierre Hertz, DIM physician at the DCSS Hospital Group, and his team. Thanks to this double review by AI and consultant, Parallel was able to process a large number of records with a high level of relevance.",
+    "url": "https://www.beparallel.com/customer-stories/diaconesses-croix-saint-simon",
+    "pass": 1
+   },
+   {
+    "quote": "“Working with Parallel on this type of optimization project showed us the benefits of a generative AI solution in our hospital, with no workload for our IT team and no financial risk.”",
+    "url": "https://www.beparallel.com/customer-stories/diaconesses-croix-saint-simon",
+    "pass": 1
+   },
+   {
+    "quote": ", the software used to update activity data) is a procedure that lets healthcare facilities make retroactive changes to activity data they have already sent to the ARS (Regional Health Agency).",
+    "url": "https://www.beparallel.com/customer-stories/diaconesses-croix-saint-simon",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by healthcare providers of all sizes and specialties",
+    "url": "https://www.beparallel.com/customer-stories/diaconesses-croix-saint-simon",
+    "pass": 1
+   },
+   {
+    "quote": "From specialized medical centers to university hospitals and regional groups, discover how more than 850 healthcare teams use Parallel to improve operational efficiency and financial performance.",
+    "url": "https://www.beparallel.com/customer-stories/diaconesses-croix-saint-simon",
+    "pass": 1
+   },
+   {
+    "quote": "in projected annual revaluations",
+    "url": "https://www.beparallel.com/customer-stories/diaconesses-croix-saint-simon",
+    "pass": 1
+   },
+   {
+    "quote": "Facing highly complex PMSI rules and stretched resources, the center was looking for a simple approach to identify revaluations without adding to the workload of the DIM or the IT department.",
+    "url": "https://www.beparallel.com/customer-stories/diaconesses-croix-saint-simon",
+    "pass": 1
+   },
+   {
+    "quote": "Dunkerque Hospital (CHD) is the lead facility of the GHT du Dunkerquois, the regional hospital group (GHT) for the Dunkerque area. Each year, it handles more than 60,000 acute care (MCO) stays and employs more than 2,000 professionals, including 300 physicians.",
+    "url": "https://www.beparallel.com/customer-stories/dunkerque-hospital",
+    "pass": 1
+   },
+   {
+    "quote": "Prepare for fully automated coding in the medium term.",
+    "url": "https://www.beparallel.com/customer-stories/dunkerque-hospital",
+    "pass": 1
+   },
+   {
+    "quote": "The partnership with Parallel follows an approach designed to deliver fast, measurable results with little demand on the IT department or the Medical Information Department (DIM).",
+    "url": "https://www.beparallel.com/customer-stories/dunkerque-hospital",
+    "pass": 1
+   },
+   {
+    "quote": "Parallel’s generative AI analyzes patient records, both structured and unstructured, to identify and justify recoding opportunities in full compliance with PMSI rules (the official Guide méthodologique, CoCoA and Agora). Each code proposal is backed by excerpts from the medical record, so every decision can be traced.",
+    "url": "https://www.beparallel.com/customer-stories/dunkerque-hospital",
+    "pass": 1
+   },
+   {
+    "quote": "The process has four steps:",
+    "url": "https://www.beparallel.com/customer-stories/dunkerque-hospital",
+    "pass": 1
+   },
+   {
+    "quote": "Parallel’s proprietary algorithm uses the RSS (standardized discharge summary) to target stays with high potential.",
+    "url": "https://www.beparallel.com/customer-stories/dunkerque-hospital",
+    "pass": 1
+   },
+   {
+    "quote": "Following this first collaboration, a second project was launched with Saint-Omer Hospital, which is also a member of the GHT du Dunkerquois. This step-by-step rollout shows how a GHT can share best practices and innovative tools across its facilities.",
+    "url": "https://www.beparallel.com/customer-stories/dunkerque-hospital",
+    "pass": 1
+   },
+   {
+    "quote": "automate the entire medical coding process step by step;",
+    "url": "https://www.beparallel.com/customer-stories/dunkerque-hospital",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by healthcare providers of all sizes and specialties",
+    "url": "https://www.beparallel.com/customer-stories/dunkerque-hospital",
+    "pass": 1
+   },
+   {
+    "quote": "From specialized medical centers to university hospitals and regional groups, discover how more than 850 healthcare teams use Parallel to improve operational efficiency and financial performance.",
+    "url": "https://www.beparallel.com/customer-stories/dunkerque-hospital",
+    "pass": 1
+   },
+   {
+    "quote": "in projected annual revaluations",
+    "url": "https://www.beparallel.com/customer-stories/dunkerque-hospital",
+    "pass": 1
+   },
+   {
+    "quote": "Facing highly complex PMSI rules and stretched resources, the center was looking for a simple approach to identify revaluations without adding to the workload of the DIM or the IT department.",
+    "url": "https://www.beparallel.com/customer-stories/dunkerque-hospital",
+    "pass": 1
+   },
+   {
+    "quote": "average revaluation proposed per record",
+    "url": "https://www.beparallel.com/customer-stories/dunkerque-hospital",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by healthcare providers of all sizes and specialties",
+    "url": "https://www.beparallel.com/?utm_source=ycombinator&utm_medium=directory",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by healthcare providers of all sizes and specialties",
+    "url": "https://www.beparallel.com/customer-stories/saint-lo-hospital",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by healthcare providers of all sizes and specialties",
+    "url": "https://www.beparallel.com/customer-stories/clcc-jean-perrin",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by healthcare providers of all sizes and specialties",
+    "url": "https://www.beparallel.com/customer-stories/diaconesses-croix-saint-simon",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by healthcare providers of all sizes and specialties",
+    "url": "https://www.beparallel.com/customer-stories/dunkerque-hospital",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Parallel builds AI agents that help hospitals capture missed revenue, streamline operations, and give healthcare teams more time to focus on care.",
+    "url": "https://www.beparallel.com/?utm_source=ycombinator&utm_medium=directory",
+    "pass": 1
+   },
+   {
+    "quote": "Monthly revenue secured",
+    "url": "https://www.beparallel.com/?utm_source=ycombinator&utm_medium=directory",
+    "pass": 1
+   },
+   {
+    "quote": "From medical coding to revenue management and everyday operations, Parallel brings AI into the workflows healthcare teams already use.",
+    "url": "https://www.beparallel.com/?utm_source=ycombinator&utm_medium=directory",
+    "pass": 1
+   },
+   {
+    "quote": "Review 100% of patient stays, uncover missed revenue, and validate every coding recommendation with official sources.",
+    "url": "https://www.beparallel.com/?utm_source=ycombinator&utm_medium=directory",
+    "pass": 1
+   },
+   {
+    "quote": "Centre Jean Perrin optimizes its revenue more efficiently, without heavy IT integration",
+    "url": "https://www.beparallel.com/?utm_source=ycombinator&utm_medium=directory",
+    "pass": 1
+   },
+   {
+    "quote": "Diaconesses Croix Saint-Simon Hospital Group: a year of activity-based revenue optimized in just a few weeks",
+    "url": "https://www.beparallel.com/?utm_source=ycombinator&utm_medium=directory",
+    "pass": 1
+   },
+   {
+    "quote": "See how Parallel can help your healthcare organization uncover revenue opportunities and give teams more time to focus on care.",
+    "url": "https://www.beparallel.com/?utm_source=ycombinator&utm_medium=directory",
+    "pass": 1
+   },
+   {
+    "quote": "Over 850 healthcare organizations, from university hospitals to private clinics and rehabilitation centers, trust Parallel to better understand their activity, optimize revenue, and give their teams more time to focus on care.",
+    "url": "https://www.beparallel.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Since July 2026, the Château-Thierry and Soissons hospitals have been using Parallel to make their medical coding more reliable and secure their activity-based revenue.",
+    "url": "https://www.beparallel.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "GHICL uses AI to make up for limited DIM resources and maximize its revenue",
+    "url": "https://www.beparallel.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Diaconesses Croix Saint-Simon Hospital Group: a year of activity-based revenue optimized in just a few weeks",
+    "url": "https://www.beparallel.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Centre Jean Perrin optimizes its revenue more efficiently, without heavy IT integration",
+    "url": "https://www.beparallel.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "See how Parallel can help your healthcare organization uncover revenue opportunities and give teams more time to focus on care.",
+    "url": "https://www.beparallel.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "See how Parallel can help your healthcare organization uncover revenue opportunities and give teams more time to focus on care.",
+    "url": "https://www.beparallel.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Centre Jean Perrin optimizes its revenue more efficiently, without heavy IT integration",
+    "url": "https://www.beparallel.com/customer-stories/saint-lo-hospital",
+    "pass": 1
+   },
+   {
+    "quote": "Diaconesses Croix Saint-Simon Hospital Group: a year of activity-based revenue optimized in just a few weeks",
+    "url": "https://www.beparallel.com/customer-stories/saint-lo-hospital",
+    "pass": 1
+   },
+   {
+    "quote": "See how Parallel can help your healthcare organization uncover revenue opportunities and give teams more time to focus on care.",
+    "url": "https://www.beparallel.com/customer-stories/saint-lo-hospital",
+    "pass": 1
+   },
+   {
+    "quote": "Centre Jean Perrin optimizes its PMSI revenue with Parallel",
+    "url": "https://www.beparallel.com/customer-stories/clcc-jean-perrin",
+    "pass": 1
+   },
+   {
+    "quote": "Centre Jean Perrin optimizes its revenue more efficiently, without heavy IT integration",
+    "url": "https://www.beparallel.com/customer-stories/clcc-jean-perrin",
+    "pass": 1
+   },
+   {
+    "quote": "Diaconesses Croix Saint-Simon Hospital Group: a year of activity-based revenue optimized in just a few weeks",
+    "url": "https://www.beparallel.com/customer-stories/clcc-jean-perrin",
+    "pass": 1
+   },
+   {
+    "quote": "See how Parallel can help your healthcare organization uncover revenue opportunities and give teams more time to focus on care.",
+    "url": "https://www.beparallel.com/customer-stories/clcc-jean-perrin",
+    "pass": 1
+   },
+   {
+    "quote": "Diaconesses Croix Saint-Simon Hospital Group: a year of activity-based revenue optimized in just a few weeks",
+    "url": "https://www.beparallel.com/customer-stories/diaconesses-croix-saint-simon",
+    "pass": 1
+   },
+   {
+    "quote": "The DCSS Hospital Group called on Parallel for a new kind of optimization service, carried out under a Lamda* on records from 2024.",
+    "url": "https://www.beparallel.com/customer-stories/diaconesses-croix-saint-simon",
+    "pass": 1
+   },
+   {
+    "quote": "Centre Jean Perrin optimizes its revenue more efficiently, without heavy IT integration",
+    "url": "https://www.beparallel.com/customer-stories/diaconesses-croix-saint-simon",
+    "pass": 1
+   },
+   {
+    "quote": "See how Parallel can help your healthcare organization uncover revenue opportunities and give teams more time to focus on care.",
+    "url": "https://www.beparallel.com/customer-stories/diaconesses-croix-saint-simon",
+    "pass": 1
+   },
+   {
+    "quote": "integrate Parallel’s solution directly into the DIM’s workflows, so this innovation becomes a lasting part of how the hospital works.",
+    "url": "https://www.beparallel.com/customer-stories/dunkerque-hospital",
+    "pass": 1
+   },
+   {
+    "quote": "“Parallel’s solution saves us time while identifying relevant revenue opportunities. The support is smooth and effective, and it fits naturally into our organization.”",
+    "url": "https://www.beparallel.com/customer-stories/dunkerque-hospital",
+    "pass": 1
+   },
+   {
+    "quote": "Centre Jean Perrin optimizes its revenue more efficiently, without heavy IT integration",
+    "url": "https://www.beparallel.com/customer-stories/dunkerque-hospital",
+    "pass": 1
+   },
+   {
+    "quote": "Diaconesses Croix Saint-Simon Hospital Group: a year of activity-based revenue optimized in just a few weeks",
+    "url": "https://www.beparallel.com/customer-stories/dunkerque-hospital",
+    "pass": 1
+   },
+   {
+    "quote": "See how Parallel can help your healthcare organization uncover revenue opportunities and give teams more time to focus on care.",
+    "url": "https://www.beparallel.com/customer-stories/dunkerque-hospital",
+    "pass": 1
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Yun-Ta Tsai on X: \"The universe may not be parallel but ... Yun-Ta Tsai on X: \"The universe may not be parallel but ... X https://x.com > @yunta_tsai",
+    "url": "https://x.com/yunta_tsai/status/2123650151571235258",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Parallel | LinkedIn Parallel | LinkedIn LinkedIn https://fr.linkedin.com > beparallel",
+    "url": "https://fr.linkedin.com/company/beparallel",
+    "pass": 3
+   },
+   {
+    "quote": "We are proud to introduce our new website and visual identity ... We are proud to introduce our new website and visual identity ... LinkedIn https://www.linkedin.com > posts > beparallel_we-are-pro...",
+    "url": "https://www.linkedin.com/posts/beparallel_we-are-proud-to-introduce-our-new-website-activity-7520820431772348416-3dUQ",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Are weight distribution arms supposed to be parallel to the ... Are weight distribution arms supposed to be parallel to the ... Facebook https://www.facebook.com > groups > roadtreking > posts",
+    "url": "https://www.facebook.com/groups/roadtreking/posts/3116863881805903/",
+    "pass": 3
+   },
+   {
+    "quote": "Is track bar supposed to be parallel with drag link? - Facebook Is track bar supposed to be parallel with drag link? - Facebook Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/791970574172653/posts/24946097035000003/",
+    "pass": 3
+   },
+   {
+    "quote": "The float needs to be parallel with the carb body, correct The float needs to be parallel with the carb body, correct Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/1805885226916307/posts/1966214687550026/",
+    "pass": 3
+   },
+   {
+    "quote": "Should the tonearm be parallel with the plinth edge on a ... Should the tonearm be parallel with the plinth edge on a ... Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/14022826915/posts/10161837216546916/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.beparallel.com/?utm_source=ycombinator&utm_medium=directory",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.beparallel.com/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.beparallel.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.beparallel.com/customer-stories/saint-lo-hospital",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.beparallel.com/customer-stories/clcc-jean-perrin",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.beparallel.com/customer-stories/diaconesses-croix-saint-simon",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.beparallel.com/customer-stories/dunkerque-hospital",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.ncsol.co.jp/column/137/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://globalregulatorypartners.co.jp/news/%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%83%AC%E3%82%AE%E3%83%A5%E3%83%A9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E3%82%BA%E5%90%88%E5%90%8C%E4%BC%9A%E7%A4%BE-3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bsrweb.jp/article/001024?srsltid=AY6E9636BvwEQibNT48bLrreidyZ665Q1_ZYq4mRUCCbXN7itN6Hst_z",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enecho.meti.go.jp/about/special/johoteikyo/bioethanol_02.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.parallels.com/jp/about/legal/reseller/?srsltid=AY6E9601MP7hf5LucrxnofpxVJXwn4MsOSbwbvPMoAvYMIaTNKnvHGOc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bgent.net/plus/list/keyword/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=DBK9vqrcDaY",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.albemarle.com/us/en/global-locations/japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bera.house.gov/news/press-releases/rep-bera-leads-bipartisan-bill-to-establish-inter-parliamentary-trilateral-dialogue-between-the-united-states-japan-and-south-korea",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://newsroom.paypal-corp.com/2024-07-Japans-BEENOS-and-PayPal-Help-SMBs-Nurture-Cultural-Understanding",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.capeusa.org/beyond-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960OTgLVRTRr1QZes5njGlUy9pe3upFXbWolGhfOuEUNlY5uWQXy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flexwareinnovation.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.parallels.com/customers/?srsltid=AY6E962rckFCIRMA7GQylTE-KGOGgTC3kADH6ad-6L8x2aEVtyP-Iitx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://parallellabs.app/white-label-ai-platform/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentz.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getleadwave.io/dossier/parallel-web-systems",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/parallel-web-systems/__eVpx1ski9jq0qE9UGTlgZJmYjrdoDZhSQDYHGZf7Cdw",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.wsj.com/cio-journal/ex-twitter-ceos-ai-startup-raises-funds-at-2-billion-valuation-63c927fc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/analytics-india-magazine_paragagrawal-parallelwebsystems-aiagents-activity-7455228151741403137-XYXJ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/yunta_tsai/status/2123650151571235258",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/company/beparallel",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/beparallel_we-are-proud-to-introduce-our-new-website-activity-7520820431772348416-3dUQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/roadtreking/posts/3116863881805903/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/791970574172653/posts/24946097035000003/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/1805885226916307/posts/1966214687550026/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/14022826915/posts/10161837216546916/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Beparallel 日本 導入",
+   "results": [
+    "https://www.ncsol.co.jp/column/137/",
+    "https://globalregulatorypartners.co.jp/news/%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%83%AC%E3%82%AE%E3%83%A5%E3%83%A9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E3%82%BA%E5%90%88%E5%90%8C%E4%BC%9A%E7%A4%BE-3/",
+    "https://bsrweb.jp/article/001024?srsltid=AY6E9636BvwEQibNT48bLrreidyZ665Q1_ZYq4mRUCCbXN7itN6Hst_z",
+    "https://www.enecho.meti.go.jp/about/special/johoteikyo/bioethanol_02.html",
+    "https://evcafe.jp/article202507016/",
+    "https://ligare.news/story/suzuki-0711/",
+    "https://www.caranddriver.co.jp/newcar/102825/",
+    "https://www.e-projection.com/ja/news",
+    "https://beparallel.net/whatisbeparallel/",
+    "https://cloud.watch.impress.co.jp/docs/topic/special/2114487.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Beparallel 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.parallels.com/jp/about/legal/reseller/?srsltid=AY6E9601MP7hf5LucrxnofpxVJXwn4MsOSbwbvPMoAvYMIaTNKnvHGOc",
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://www.bgent.net/plus/list/keyword/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "https://www.youtube.com/watch?v=DBK9vqrcDaY",
+    "https://www.deex.co.jp/media/8uGKOPAJ",
+    "https://www.be-wave.jp/agency/",
+    "https://b-seeds.com/",
+    "https://alpc.tokyo/pages/business-d2c",
+    "https://prtimes.jp/topics/keywords/%E6%97%A5%E6%9C%AC%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Beparallel Japan",
+   "results": [
+    "https://www.albemarle.com/global/en/global-locations/japan",
+    "http://bera.house.gov/news/press-releases/rep-bera-leads-bipartisan-bill-to-establish-inter-parliamentary-trilateral-dialogue-between-the-united-states-japan-and-south-korea",
+    "https://newsroom.paypal-corp.com/2024-07-Japans-BEENOS-and-PayPal-Help-SMBs-Nurture-Cultural-Understanding",
+    "https://www.capeusa.org/beyond-japan",
+    "https://www.globalpartnership.org/news/global-partnership-education-welcomes-pledge-more-20-million-japan-alliance-holistic-education",
+    "https://www.ssrc.org/publications/beyond-bilateralism-u-s-japan-relations-in-the-new-asia-pacific/",
+    "https://bccjapan.com/news/japans-private-equity-shake-trends-opportunities-and-integration-challenges",
+    "https://ridewithvia.com/news/hinomaru-and-via-japan-announce-technology-partnership-to-improve-the-efficiency-of-vehicle-dispatch-operations",
+    "https://pj.jiho.jp/article/253329",
+    "https://www.parallel-japan.co.jp/ホーム"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Beparallel manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960OTgLVRTRr1QZes5njGlUy9pe3upFXbWolGhfOuEUNlY5uWQXy",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://www.parallels.com/customers/?srsltid=AY6E962rckFCIRMA7GQylTE-KGOGgTC3kADH6ad-6L8x2aEVtyP-Iitx",
+    "https://www.factbird.com/resources/case-studies",
+    "https://www.epsilon3.io/case-studies-white-papers",
+    "https://www.globalshopsolutions.com/manufacturing-case-studies",
+    "https://parallellabs.app/customer-case-studies/",
+    "https://www.factory-twin.com/casestudies",
+    "https://bizowie.com/case-studies",
+    "https://www.parallels.com/customers/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Beparallel white label OR reseller OR partner program",
+   "results": [
+    "https://parallellabs.app/white-label-ai-platform/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.agentz.ai/partners",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://www.megameeting.com/news/use-cases-white-label-reseller-programs",
+    "https://www.beparallel.com/",
+    "https://wolfbot.ai/partners",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Beparallel founded funding employees revenue",
+   "results": [
+    "https://getleadwave.io/dossier/parallel-web-systems",
+    "https://tracxn.com/d/companies/parallel-web-systems/__eVpx1ski9jq0qE9UGTlgZJmYjrdoDZhSQDYHGZf7Cdw",
+    "https://www.wsj.com/cio-journal/ex-twitter-ceos-ai-startup-raises-funds-at-2-billion-valuation-63c927fc",
+    "https://www.linkedin.com/posts/analytics-india-magazine_paragagrawal-parallelwebsystems-aiagents-activity-7455228151741403137-XYXJ",
+    "https://getlatka.com/companies/useparallel.com",
+    "https://sacra.com/c/parallel/",
+    "https://www.trueup.io/co/parallel-web",
+    "https://forgeglobal.com/parallel-web-systems_ipo/",
+    "https://seedtable.com/companies/parallel",
+    "https://fundediq.co/parallel-parallel-ai-funding/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Beparallel",
+   "results": [
+    "https://note.com/gotch_akg/n/na57bf9e59c81?hl=en",
+    "https://note.com/kominkanist/n/n59ff1759cf44?hl=en",
+    "https://note.com/astronauts69/n/n35c3fcaa43f0?hl=en",
+    "https://note.com/baseballtheory/n/n8c0669fc3258?hl=en",
+    "https://note.com/azur_jewelry/n/n4a82fa1ceb00?hl=en",
+    "https://note.com/tenniszero/n/n64881bb863c8?hl=en",
+    "https://note.com/topcreation_koh/n/n16b5fd01451e?hl=en",
+    "https://note.com/_sakra_/n/n22e0e4af0d98?hl=en",
+    "https://note.com/jimmie_soul/n/ndda42980ccab?hl=en",
+    "https://note.com/a_kitchen/n/n868b03d1bd6e?hl=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com Beparallel",
+   "results": [
+    "https://x.com/yunta_tsai/status/2123650151571235258",
+    "https://x.com/SwedishRumble/status/2007855156734595362",
+    "https://x.com/BlacktyonteXavi/status/2003563226467041329",
+    "https://x.com/onco_cardiology/status/1029714726236954629",
+    "https://x.com/college_logos/status/1577009746435276801",
+    "https://x.com/JustinWeather/status/2103290461297225958?lang=bg",
+    "https://x.com/BlacktyonteXavi/status/2044108710692221385",
+    "https://x.com/ARIKAHENRY/status/2126801055015129234",
+    "https://x.com/NephroP/status/1633495295408390144",
+    "https://x.com/ParallelAIx"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com Beparallel",
+   "results": [
+    "https://fr.linkedin.com/company/beparallel",
+    "https://www.linkedin.com/posts/matthieu-gombeaud-b8987b84_hospitals-should-be-for-patients-not-paperwork-activity-7440314876364800001-BWra",
+    "https://www.linkedin.com/posts/beparallel_we-are-proud-to-introduce-our-new-website-activity-7520820431772348416-3dUQ",
+    "https://fr.linkedin.com/in/chrisrydahl",
+    "https://fr.linkedin.com/in/eliott-zemour",
+    "https://fr.linkedin.com/in/clementine-lemoine",
+    "https://www.linkedin.com/in/gregoire-colin",
+    "https://fr.linkedin.com/posts/paullafforgue_parallel-fait-son-entr%C3%A9e-%C3%A0-lugap-notre-activity-7366348819573129216-cnaC",
+    "https://www.linkedin.com/in/paullafforgue"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com Beparallel",
+   "results": [
+    "https://www.facebook.com/groups/roadtreking/posts/3116863881805903/",
+    "https://www.facebook.com/groups/791970574172653/posts/24946097035000003/",
+    "https://www.facebook.com/groups/1805885226916307/posts/1966214687550026/",
+    "https://www.facebook.com/groups/14022826915/posts/10161837216546916/",
+    "https://www.facebook.com/groups/mathandsciencenerds/posts/1208862983514515/",
+    "https://www.facebook.com/groups/rmx2025brotherhood/posts/2331539480569713/",
+    "https://www.facebook.com/westplainsfd/videos/can-a-fire-apparatus-be-parallel-parked-driveroperator-christopher-bell-demonstr/10155609118046255/",
+    "https://www.facebook.com/groups/woodlandmills/posts/7942380972544487/",
+    "https://www.facebook.com/beparallel.biz/",
+    "https://www.facebook.com/beparallel/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Beparallel note 社長",
+   "results": [
+    "https://note.com/tag/%E7%A4%BE%E9%95%B7%E3%83%96%E3%83%AD%E3%82%B0",
+    "https://x.com/sadaaki",
+    "https://note.com/hyakkei2025",
+    "https://diamond.jp/articles/-/388572",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://www.youtube.com/watch?v=xPafg3yYObE",
+    "https://ja.wikipedia.org/wiki/藤原岳史"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Beparallel X 投稿",
+   "results": [
+    "https://publish.x.com/",
+    "https://www.youtube.com/watch?v=YfRt5N1I-rQ&vl=ja",
+    "https://www.instagram.com/x.bellle.x/",
+    "https://bepresto.co.jp/be-presto-x/",
+    "https://note.com/k2naka/n/n707253c50018",
+    "https://www.threads.com/@x.bellle.x",
+    "https://www.youtube.com/watch?v=b6WMoKh7BDE&vl=ja",
+    "https://wptheme-navi.jp/wordpress-x-embed/",
+    "https://www.reddit.com/r/ObsidianMD/comments/1gq9q9g/webclipper_for_twitterx_how_can_i_create_a_useful/?tl=ja",
+    "https://huggingface.co/beparallel"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部31頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部31頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部31頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部31頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部31頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部31頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部31頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部31頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部31頁・検索12回）"
+ }
+}

@@ -1,0 +1,1438 @@
+{
+ "name": "MachineMetrics",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜AI送信済み",
+ "researched_at": "2026-12-01T07:51:51.980068+00:00",
+ "official_url": "https://www.machinemetrics.com/",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$37.7M",
+    "url": "https://getlatka.com/companies/machinemetrics",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Every metric, from machine to enterprise.",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Production Scheduling",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "OEE & Production Analytics",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Continuous Improvement",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "25%+ improvement in schedule attainment",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every plant starts the day with a plan. By mid-morning a machine is down, a setup ran long, and the plan no longer matches reality. That distance is the execution gap — dozens of them, opening at every stage of production, every shift, each one burning machine time, margin, and a delivery promise. Closing them is our job.",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "By integrating real-time production data with Epicor, Harvey Performance has unlocked visibility across machines, processes, and business systems, turning raw production data into actionable insights that drive profitability — in Harvey’s case, doubling schedule attainment.",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how Hamilton connected 86 machines seamlessly, improved cycle time accuracy, and utilized advanced reporting tools like utilization reports and production analytics to enhance productivity. By leveraging MachineMetrics, Hamilton achieved remarkable results, increasing their yearly machine output from 1,600 to 3,400 hours per machine.",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "WATCH THE CASE STUDY VIDEO",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Implementing MachineMetrics generated significant results for this leading medtech manufacturer. The results speak for themselves: Paragon has seen a 100% increase in production in previously bottlenecked areas, an overall increase of 5,800 good parts, and a 140% increase in machine utilization.",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Watch the case study video",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "After implementing MachineMetrics, Flexco collected, standardized, and analyzed production data within a few days to pinpoint opportunities for improvement. With these newfound insights, the company could identify and exploit hidden capacity in its production equipment to meet rapidly growing product demand and ensure on-time delivery.",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "INCREASE IN PRODUCTIVITY",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A single solution to execute production. Scheduling, work orders, labor, tooling, and quality running on that model, so the floor works from live truth instead of paperwork.",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "OEE, downtime, cycle time, and cross-site performance — automated, measured identically everywhere, and priced in dollars. Spend less time finding the inefficiencies and more time solving the problems.",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven Across Every Shift.",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The program tells the system which job is running, the labor ticket opens itself, and the operator confirms. Counts come from the spindle, not the clipboard.",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CONTINUOUS IMPROVEMENT",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Continuous improvement never stops. Neither should your software.",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Measured baselines nobody disputes, losses ranked by what they cost, and a tracker that holds the gain after the project closes.",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "One source, one set of definitions, every altitude from enterprise to event. Capital goes where the utilization data says, and commitments rest on capacity you've proven.",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Titanium and Inconel, a first article gating every new job, and a prime scoring your delivery. Recover the hours between jobs and produce the record your programs run on.",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "You sell capacity and credibility. Quote from demonstrated times, promise dates you keep, and know afterward which jobs actually paid.",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "True cost per piece. Fewer parts scrapped at volume. Capacity you can commit a program to. An MES built for volume.",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Parts saved before the tool takes them. Cost per part you can quote against — and a production record that arrives complete, because nobody had to write it.",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every metric, from machine to enterprise.",
+    "url": "https://www.machinemetrics.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Production Scheduling",
+    "url": "https://www.machinemetrics.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "OEE & Production Analytics",
+    "url": "https://www.machinemetrics.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Continuous Improvement",
+    "url": "https://www.machinemetrics.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "25%+ improvement in schedule attainment",
+    "url": "https://www.machinemetrics.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "See how discrete manufacturers use MaximaOS by MachineMetrics to connect their ERP to every machine and every shift, and turn real-time data into production, downtime, and capacity gains.",
+    "url": "https://www.machinemetrics.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How MachineMetrics Helped Oshkosh Coil Spring Build Its Own Plant Apps",
+    "url": "https://www.machinemetrics.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Scaling Global Production at Klever Innovations",
+    "url": "https://www.machinemetrics.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Hamilton Video Case Study",
+    "url": "https://www.machinemetrics.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Improving Efficiency and On-Time Delivery with Real-Time Production Data",
+    "url": "https://www.machinemetrics.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "KRPM Kirby Risk Precision Machining Video Case Study",
+    "url": "https://www.machinemetrics.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Deploying Automated Production Analytics at Orchid Orthopedic",
+    "url": "https://www.machinemetrics.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Optimizing Equipment Utilization at Wiscon Products",
+    "url": "https://www.machinemetrics.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Data Processing Addendum",
+    "url": "https://www.machinemetrics.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Every metric, from machine to enterprise.",
+    "url": "https://www.machinemetrics.com/case-studies/hamilton-company",
+    "pass": 1
+   },
+   {
+    "quote": "Production Scheduling",
+    "url": "https://www.machinemetrics.com/case-studies/hamilton-company",
+    "pass": 1
+   },
+   {
+    "quote": "OEE & Production Analytics",
+    "url": "https://www.machinemetrics.com/case-studies/hamilton-company",
+    "pass": 1
+   },
+   {
+    "quote": "Continuous Improvement",
+    "url": "https://www.machinemetrics.com/case-studies/hamilton-company",
+    "pass": 1
+   },
+   {
+    "quote": "25%+ improvement in schedule attainment",
+    "url": "https://www.machinemetrics.com/case-studies/hamilton-company",
+    "pass": 1
+   },
+   {
+    "quote": "Phil Linscheid, Director of Manufacturing, shares how MachineMetrics revolutionized their operations by providing real-time production data, reducing inefficiencies, and enabling better decision-making.",
+    "url": "https://www.machinemetrics.com/case-studies/hamilton-company",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how Hamilton connected 86 machines seamlessly, improved cycle time accuracy, and utilized advanced reporting tools like utilization reports and production analytics to enhance productivity. By leveraging MachineMetrics, Hamilton achieved remarkable results, increasing their yearly machine output from 1,600 to 3,400 hours per machine.",
+    "url": "https://www.machinemetrics.com/case-studies/hamilton-company",
+    "pass": 1
+   },
+   {
+    "quote": "Data Processing Addendum",
+    "url": "https://www.machinemetrics.com/case-studies/hamilton-company",
+    "pass": 1
+   },
+   {
+    "quote": "Every metric, from machine to enterprise.",
+    "url": "https://www.machinemetrics.com/blog/introducing-maximaos-the-manufacturing-operations-management-platform",
+    "pass": 1
+   },
+   {
+    "quote": "Production Scheduling",
+    "url": "https://www.machinemetrics.com/blog/introducing-maximaos-the-manufacturing-operations-management-platform",
+    "pass": 1
+   },
+   {
+    "quote": "OEE & Production Analytics",
+    "url": "https://www.machinemetrics.com/blog/introducing-maximaos-the-manufacturing-operations-management-platform",
+    "pass": 1
+   },
+   {
+    "quote": "Continuous Improvement",
+    "url": "https://www.machinemetrics.com/blog/introducing-maximaos-the-manufacturing-operations-management-platform",
+    "pass": 1
+   },
+   {
+    "quote": "25%+ improvement in schedule attainment",
+    "url": "https://www.machinemetrics.com/blog/introducing-maximaos-the-manufacturing-operations-management-platform",
+    "pass": 1
+   },
+   {
+    "quote": "Machine connectivity, manufacturing execution, production analytics, and a way to build the workflows your plant runs that nobody else does.",
+    "url": "https://www.machinemetrics.com/blog/introducing-maximaos-the-manufacturing-operations-management-platform",
+    "pass": 1
+   },
+   {
+    "quote": "That's the execution gap, and it's never one gap. It's dozens, opening at every step of production, on every shift. Each one costs machine time, margin, or a delivery date, and the longer it stays open the more it costs.",
+    "url": "https://www.machinemetrics.com/blog/introducing-maximaos-the-manufacturing-operations-management-platform",
+    "pass": 1
+   },
+   {
+    "quote": "Then every shift becomes a record you can act on: which losses cost the most, which standard cycle times have been wrong for years, and where capacity is sitting unused on machines you already own. ERP integration runs both directions, so completed production, labor, and job status flow back automatically and your system of record stops describing a plant that does not exist.",
+    "url": "https://www.machinemetrics.com/blog/introducing-maximaos-the-manufacturing-operations-management-platform",
+    "pass": 1
+   },
+   {
+    "quote": "If you run more than one plant, every site is measured the same way and rolls up into one view with drill-down to a single machine. A new site deploys from a template, not as a fresh project.",
+    "url": "https://www.machinemetrics.com/blog/introducing-maximaos-the-manufacturing-operations-management-platform",
+    "pass": 1
+   },
+   {
+    "quote": "MaximaOS brings together the Core Four, the capabilities the industry has largely agreed every MES needs: work order management, schedule intelligence, OEE and production analytics, and downtime tracking. You should not have to build any of it.",
+    "url": "https://www.machinemetrics.com/blog/introducing-maximaos-the-manufacturing-operations-management-platform",
+    "pass": 1
+   },
+   {
+    "quote": "Most plants also run a handful of workflows nobody else runs: the way you stage fixtures for a family of parts, the check your quality team runs before a lot ships, the shift handoff that lives on a whiteboard because no software ever fit it. Until now, closing one of those gaps meant living with it, standing up another disconnected system, or a development project measured in months.",
+    "url": "https://www.machinemetrics.com/blog/introducing-maximaos-the-manufacturing-operations-management-platform",
+    "pass": 1
+   },
+   {
+    "quote": "\"Most of the software this industry runs on won't survive the next few years of AI. Neither will the manufacturers who treat it as a pilot project. What's opening up is a separation between plants that adapt and plants that watch, and our job has always been to stay far enough ahead that our customers never end up on the wrong side of that equation.\"",
+    "url": "https://www.machinemetrics.com/blog/introducing-maximaos-the-manufacturing-operations-management-platform",
+    "pass": 1
+   },
+   {
+    "quote": "Nothing changes about what you own today. If you are on our current platform, MaximaOS is the name for the platform you are already on, and if you are using only part of it, we would like to show you the rest. There is no migration project and no rip and replace.",
+    "url": "https://www.machinemetrics.com/blog/introducing-maximaos-the-manufacturing-operations-management-platform",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "AI-Powered Manufacturing Operations Platform | MachineMetrics",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Contract Manufacturers",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial & Heavy Equipment",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "MANUFACTURING DOESN'T FAIL",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "THE AI-POWERED MANUFACTURING OPERATIONS SYSTEM",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "BUILT FOR MANUFACTURERS",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect every machine. Execute every job. Optimize every shift. Build what comes next. One platform, running on real-time machine data, purpose-built for discrete manufacturing. Powered by AI.",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every plant starts the day with a plan. By mid-morning a machine is down, a setup ran long, and the plan no longer matches reality. That distance is the execution gap — dozens of them, opening at every stage of production, every shift, each one burning machine time, margin, and a delivery promise. Closing them is our job.",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": ", FROM THE FACTORY FLOOR TO THE FRONT OFFICE.",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Machines, operators, and ERP connected directly, capturing what's actually happening the moment it happens. No manual entry, no reconstruction at end of shift.",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "WATCH THE CASE STUDY VIDEO",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Implementing MachineMetrics generated significant results for this leading medtech manufacturer. The results speak for themselves: Paragon has seen a 100% increase in production in previously bottlenecked areas, an overall increase of 5,800 good parts, and a 140% increase in machine utilization.",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Watch the case study video",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "YoY Increase in Plant Utilization",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "MaximaOS is a modern operating system that unites fragmented factory data, automates manufacturing execution, and powers AI-driven workflows that identify and close execution gaps for manufacturers in real time.",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The shop floor is where plans come apart. Schedules slip, operators guess at what's next, and downtime gets logged hours after it happened. Every capability here starts at the machine rather than the clipboard — so the plant executes the plan, adapts when reality changes, and gets the job done on time.",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The next job, live pacing, documents at job start, and one-tap help. The record builds itself from machine data, so operators bring judgment instead of transcription.",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "IN DISCRETE MANUFACTURING.",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CONTRACT MANUFACTURING",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "INDUSTRIAL & HEAVY EQUIPMENT",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Get machine-native execution running at a plant in weeks, with the standardization, APIs, and governance to scale it across the footprint. An MES that fits your architecture instead of fighting it.",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Contract Manufacturers",
+    "url": "https://www.machinemetrics.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial & Heavy Equipment",
+    "url": "https://www.machinemetrics.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "MANUFACTURING DOESN'T FAIL",
+    "url": "https://www.machinemetrics.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Real Results from Real Manufacturers",
+    "url": "https://www.machinemetrics.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "See how discrete manufacturers use MaximaOS by MachineMetrics to connect their ERP to every machine and every shift, and turn real-time data into production, downtime, and capacity gains.",
+    "url": "https://www.machinemetrics.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How MachineMetrics Helped Oshkosh Coil Spring Build Its Own Plant Apps",
+    "url": "https://www.machinemetrics.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Hamilton Video Case Study",
+    "url": "https://www.machinemetrics.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "KRPM Kirby Risk Precision Machining Video Case Study",
+    "url": "https://www.machinemetrics.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Max Aerostructures Long Form Case Study",
+    "url": "https://www.machinemetrics.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "General Grind Long Form Case Study",
+    "url": "https://www.machinemetrics.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Flexco Long Form Case Study",
+    "url": "https://www.machinemetrics.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Avalign Technologies Long Form Case Study",
+    "url": "https://www.machinemetrics.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Fastenal Long Form Case Study",
+    "url": "https://www.machinemetrics.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "AccuRounds Long Form Case Study",
+    "url": "https://www.machinemetrics.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Contract Manufacturers",
+    "url": "https://www.machinemetrics.com/case-studies/hamilton-company",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial & Heavy Equipment",
+    "url": "https://www.machinemetrics.com/case-studies/hamilton-company",
+    "pass": 1
+   },
+   {
+    "quote": "MANUFACTURING DOESN'T FAIL",
+    "url": "https://www.machinemetrics.com/case-studies/hamilton-company",
+    "pass": 1
+   },
+   {
+    "quote": "Hamilton Company, a leading medical device manufacturer and the largest machine shop in Nevada, increased output and efficiency with the help of MachineMetrics.",
+    "url": "https://www.machinemetrics.com/case-studies/hamilton-company",
+    "pass": 1
+   },
+   {
+    "quote": "Phil Linscheid, Director of Manufacturing, shares how MachineMetrics revolutionized their operations by providing real-time production data, reducing inefficiencies, and enabling better decision-making.",
+    "url": "https://www.machinemetrics.com/case-studies/hamilton-company",
+    "pass": 1
+   },
+   {
+    "quote": "Ready to Empower Your Shop Floor?",
+    "url": "https://www.machinemetrics.com/case-studies/hamilton-company",
+    "pass": 1
+   },
+   {
+    "quote": "Get started with manufacturing analytics today.",
+    "url": "https://www.machinemetrics.com/case-studies/hamilton-company",
+    "pass": 1
+   },
+   {
+    "quote": "Join hundreds of Manufacturing organizations across the globe that use MachineMetrics software to collect, monitor, analyze, and take action on their manufacturing equipment data.",
+    "url": "https://www.machinemetrics.com/case-studies/hamilton-company",
+    "pass": 1
+   },
+   {
+    "quote": "Introducing MaximaOS, the Manufacturing Operations Management Platform",
+    "url": "https://www.machinemetrics.com/blog/introducing-maximaos-the-manufacturing-operations-management-platform",
+    "pass": 1
+   },
+   {
+    "quote": "Contract Manufacturers",
+    "url": "https://www.machinemetrics.com/blog/introducing-maximaos-the-manufacturing-operations-management-platform",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial & Heavy Equipment",
+    "url": "https://www.machinemetrics.com/blog/introducing-maximaos-the-manufacturing-operations-management-platform",
+    "pass": 1
+   },
+   {
+    "quote": "MANUFACTURING DOESN'T FAIL",
+    "url": "https://www.machinemetrics.com/blog/introducing-maximaos-the-manufacturing-operations-management-platform",
+    "pass": 1
+   },
+   {
+    "quote": "Introducing MaximaOS, the Manufacturing Operations Management Platform Built to Close the Execution Gap",
+    "url": "https://www.machinemetrics.com/blog/introducing-maximaos-the-manufacturing-operations-management-platform",
+    "pass": 1
+   },
+   {
+    "quote": "Machine connectivity, manufacturing execution, production analytics, and a way to build the workflows your plant runs that nobody else does.",
+    "url": "https://www.machinemetrics.com/blog/introducing-maximaos-the-manufacturing-operations-management-platform",
+    "pass": 1
+   },
+   {
+    "quote": "Every plant starts the day with a plan. By mid-morning a tool has failed on a job that was supposed to run clean, a pallet of material is still sitting on the dock, and a setup quoted at forty minutes has run ninety. The plan on the board stopped describing the floor hours ago.",
+    "url": "https://www.machinemetrics.com/blog/introducing-maximaos-the-manufacturing-operations-management-platform",
+    "pass": 1
+   },
+   {
+    "quote": "Today, MachineMetrics launched MaximaOS, the manufacturing operations management platform built to make those gaps visible and close them while the shift is still running. It's built for discrete manufacturers, with the deepest fit in automated machining. MaximaOS is available now, and we are running it live this week at IMTS 2026,",
+    "url": "https://www.machinemetrics.com/blog/introducing-maximaos-the-manufacturing-operations-management-platform",
+    "pass": 1
+   },
+   {
+    "quote": "Then every shift becomes a record you can act on: which losses cost the most, which standard cycle times have been wrong for years, and where capacity is sitting unused on machines you already own. ERP integration runs both directions, so completed production, labor, and job status flow back automatically and your system of record stops describing a plant that does not exist.",
+    "url": "https://www.machinemetrics.com/blog/introducing-maximaos-the-manufacturing-operations-management-platform",
+    "pass": 1
+   },
+   {
+    "quote": "If you run more than one plant, every site is measured the same way and rolls up into one view with drill-down to a single machine. A new site deploys from a template, not as a fresh project.",
+    "url": "https://www.machinemetrics.com/blog/introducing-maximaos-the-manufacturing-operations-management-platform",
+    "pass": 1
+   },
+   {
+    "quote": "What makes ours different is the foundation underneath. Our MES runs on data captured directly from your machines and connected systems, not on what someone remembered to key in. Your operators get one place to work instead of a line at the kiosk and a clipboard.",
+    "url": "https://www.machinemetrics.com/blog/introducing-maximaos-the-manufacturing-operations-management-platform",
+    "pass": 1
+   },
+   {
+    "quote": "Most plants also run a handful of workflows nobody else runs: the way you stage fixtures for a family of parts, the check your quality team runs before a lot ships, the shift handoff that lives on a whiteboard because no software ever fit it. Until now, closing one of those gaps meant living with it, standing up another disconnected system, or a development project measured in months.",
+    "url": "https://www.machinemetrics.com/blog/introducing-maximaos-the-manufacturing-operations-management-platform",
+    "pass": 1
+   },
+   {
+    "quote": "\"Most of the software this industry runs on won't survive the next few years of AI. Neither will the manufacturers who treat it as a pilot project. What's opening up is a separation between plants that adapt and plants that watch, and our job has always been to stay far enough ahead that our customers never end up on the wrong side of that equation.\"",
+    "url": "https://www.machinemetrics.com/blog/introducing-maximaos-the-manufacturing-operations-management-platform",
+    "pass": 1
+   },
+   {
+    "quote": "If you are not in Chicago this week, book a walkthrough and we will show you what MaximaOS looks like running in a plant like yours.",
+    "url": "https://www.machinemetrics.com/blog/introducing-maximaos-the-manufacturing-operations-management-platform",
+    "pass": 1
+   },
+   {
+    "quote": "MES for Aerospace & Defense | MachineMetrics",
+    "url": "https://www.machinemetrics.com/mes-aerospace-defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Contract Manufacturers",
+    "url": "https://www.machinemetrics.com/mes-aerospace-defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial & Heavy Equipment",
+    "url": "https://www.machinemetrics.com/mes-aerospace-defense-manufacturing",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Parts saved before the tool takes them. Cost per part you can quote against — and a production record that arrives complete, because nobody had to write it.",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Graham Immerman, Chief Revenue Officer, MachineMetrics",
+    "url": "https://www.machinemetrics.com/blog/introducing-maximaos-the-manufacturing-operations-management-platform",
+    "pass": 1
+   },
+   {
+    "quote": "Nothing changes about what you own today. If you are on our current platform, MaximaOS is the name for the platform you are already on, and if you are using only part of it, we would like to show you the rest. There is no migration project and no rip and replace.",
+    "url": "https://www.machinemetrics.com/blog/introducing-maximaos-the-manufacturing-operations-management-platform",
+    "pass": 1
+   },
+   {
+    "quote": "A scrapped titanium or Inconel part carries four or five figures of material and machine time, plus the capacity that made it. Prevention is worth more here than in any other vertical.",
+    "url": "https://www.machinemetrics.com/mes-aerospace-defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Officer",
+    "url": "https://www.machinemetrics.com/team",
+    "pass": 1
+   },
+   {
+    "quote": "I always want to be building something enterprising—results that illustrate both initiative and resourcefulness. Being around creative people, art, and design is really meaningful to me. A related segue, I like gaming in my spare time and the games I like are narrative-based games, where I can explore, appreciate the creativity, and feel peaceful; think: No Man’s Sky.",
+    "url": "https://www.machinemetrics.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "While you’ll always be learning something new (!) we know that enrichment is an individual path. We offer each of our employees a “bank” to invest in themselves",
+    "url": "https://www.machinemetrics.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you’re a road warrior, frequent flyer, or stay-cationer, employees enjoy three weeks of vacation and twelve holidays every year",
+    "url": "https://www.machinemetrics.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Many of Tuffaloy’s production standards in Epicor predated the ERP itself. They had been carried over and rarely updated. With 6,000+ unique parts, manual time studies couldn’t keep up. Talladay saw variances of 200 to 300 percent on the floor, including parts running at three and a half minutes against a 12-minute-per-part standard.",
+    "url": "https://www.machinemetrics.com/case-studies/how-tuffaloy-closed-the-execution-gap-on-epicor",
+    "pass": 1
+   },
+   {
+    "quote": "The Chelsea, Michigan facility spans 31,000 square feet and operates 54 machines, including 41 mills and 13 lathes. Part of a network of eleven global sites, the Chelsea location is the first to implement MachineMetrics, aiming to streamline production and enhance data management.",
+    "url": "https://www.machinemetrics.com/case-studies/orchid-orthopedic",
+    "pass": 1
+   },
+   {
+    "quote": "The company developed standards for the type and degree of cleanup required on each machine and outlined when those cleanups should be done. Now, employees know precisely what and when something is expected of them. Management believes that optimizing this process resulted in a significant increase in machine utilization.",
+    "url": "https://www.machinemetrics.com/case-studies/general-grind-and-machine",
+    "pass": 1
+   },
+   {
+    "quote": "MachineMetrics Revenue 2024: $14.7M Est., $37.7M Raised",
+    "url": "https://getlatka.com/companies/machinemetrics",
+    "pass": 3
+   },
+   {
+    "quote": "MachineMetrics revenue",
+    "url": "https://getlatka.com/companies/machinemetrics",
+    "pass": 3
+   },
+   {
+    "quote": "MachineMetrics has not published its revenue. GetLatka estimates it at about $14.7M a year (June 2024).",
+    "url": "https://getlatka.com/companies/machinemetrics",
+    "pass": 3
+   },
+   {
+    "quote": "MachineMetrics CEO, founders & employees",
+    "url": "https://getlatka.com/companies/machinemetrics",
+    "pass": 3
+   },
+   {
+    "quote": "Bill Bither founded MachineMetrics in 2015 and runs it as CEO. MachineMetrics had 51 employees (October 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/machinemetrics",
+    "pass": 3
+   },
+   {
+    "quote": "What is MachineMetrics' revenue?",
+    "url": "https://getlatka.com/companies/machinemetrics",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates MachineMetrics' revenue at about",
+    "url": "https://getlatka.com/companies/machinemetrics",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does MachineMetrics have?",
+    "url": "https://getlatka.com/companies/machinemetrics",
+    "pass": 3
+   },
+   {
+    "quote": "employees in October 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/machinemetrics",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/machinemetrics",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/machinemetrics",
+    "pass": 3
+   },
+   {
+    "quote": "MachineMetrics has 53 total employees.",
+    "url": "https://pitchbook.com/profiles/company/118919-98",
+    "pass": 3
+   },
+   {
+    "quote": "What is MachineMetrics’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/118919-98",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for MachineMetrics is",
+    "url": "https://pitchbook.com/profiles/company/118919-98",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@machinemetrics.com",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "info@machinemetrics.com",
+    "url": "https://www.machinemetrics.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "info@machinemetrics.com",
+    "url": "https://www.machinemetrics.com/case-studies/hamilton-company",
+    "pass": 1
+   },
+   {
+    "quote": "info@machinemetrics.com",
+    "url": "https://www.machinemetrics.com/blog/introducing-maximaos-the-manufacturing-operations-management-platform",
+    "pass": 1
+   },
+   {
+    "quote": "info@machinemetrics.com",
+    "url": "https://www.machinemetrics.com/mes-aerospace-defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "info@machinemetrics.com",
+    "url": "https://www.machinemetrics.com/mes-automotive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "info@machinemetrics.com",
+    "url": "https://www.machinemetrics.com/mes-job-shop-manufacturing-software",
+    "pass": 1
+   },
+   {
+    "quote": "info@machinemetrics.com",
+    "url": "https://www.machinemetrics.com/mes-medical-devices-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "info@machinemetrics.com",
+    "url": "https://www.machinemetrics.com/mes-firearms-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "info@machinemetrics.com",
+    "url": "https://www.machinemetrics.com/team",
+    "pass": 1
+   },
+   {
+    "quote": "info@machinemetrics.com",
+    "url": "https://www.machinemetrics.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "info@machinemetrics.com",
+    "url": "https://www.machinemetrics.com/blog/manufacturing-execution-gap",
+    "pass": 1
+   },
+   {
+    "quote": "info@machinemetrics.com",
+    "url": "https://www.machinemetrics.com/case-studies/how-tuffaloy-closed-the-execution-gap-on-epicor",
+    "pass": 1
+   },
+   {
+    "quote": "info@machinemetrics.com",
+    "url": "https://www.machinemetrics.com/case-studies/orchid-orthopedic",
+    "pass": 1
+   },
+   {
+    "quote": "info@machinemetrics.com",
+    "url": "https://www.machinemetrics.com/case-studies/general-grind-and-machine",
+    "pass": 1
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/118919-98",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "MaximaOS／Max AI（MachineMetrics）の特徴・用途・日本での提供状況 | MFG-AI",
+    "url": "https://mfg-ai.com/vendors/machinemetrics-maximaos",
+    "pass": 3
+   },
+   {
+    "quote": "日本の加工現場で使う場合は、工作機械のコントローラーからデータを取り出せるか、ERPがどの製品か、という前提条件の確認が最初になります",
+    "url": "https://mfg-ai.com/vendors/machinemetrics-maximaos",
+    "pass": 3
+   },
+   {
+    "quote": "日本対応については、公式サイトを確認した範囲では、日本語ページや日本拠点・国内パートナーの記載はありません",
+    "url": "https://mfg-ai.com/vendors/machinemetrics-maximaos",
+    "pass": 3
+   },
+   {
+    "quote": "日本での販売・サポート体制と日本語対応は未確認",
+    "url": "https://mfg-ai.com/vendors/machinemetrics-maximaos",
+    "pass": 3
+   },
+   {
+    "quote": "（株式会社スカイディスク／須崎工業／日本）",
+    "url": "https://mfg-ai.com/vendors/machinemetrics-maximaos",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サオスの実務者が、貴社の現場とデータに合わせた進め方をご提案します",
+    "url": "https://mfg-ai.com/vendors/machinemetrics-maximaos",
+    "pass": 3
+   },
+   {
+    "quote": "日本での販売・サポート体制は別途確認が必要です",
+    "url": "https://gembajournal.com/products/machinemetrics",
+    "pass": 3
+   },
+   {
+    "quote": "海外製のため、日本語対応・国内サポート・価格（円建て）は導入前に必ず確認してください",
+    "url": "https://gembajournal.com/products/machinemetrics",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AI-Powered Manufacturing Operations Platform | MachineMetrics — Implementing MachineMetrics generated significant results for this leading medtech manufacturer. The results speak for themselves: Paragon has seen a 100% increase in production in previously bottlenecked areas, an overall increase of 5,800 good parts, and a 140% increase in machine utilization.",
+    "url": "https://www.machinemetrics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "MaximaOS／Max AI（MachineMetrics）の特徴・用途・日本での提供状況 ... — MaximaOS／Max AI（MachineMetrics／米国）はデータ基盤・IIoTに分類される製造業向けAIの製品・サービスです。 用途、提供形態、対応業種、価格の公開状況、日本での提供体制を一次情報にもとづき整理しました。",
+    "url": "https://mfg-ai.com/vendors/machinemetrics-maximaos",
+    "pass": 3
+   },
+   {
+    "quote": "MachineMetrics が自動 MES を強化する ERP コネクタを導入 from mach... — Feb 11, 2025 · With seamless bi-directional ERP Connectivity, MachineMetrics offers an out-of-the-box, co... MachineMetrics は、自動生産スケジューリングを強化する Infor Visual、ForFor XA、Epicor Kinetic 用のクリック可能な ERP コネクタを発表しました。",
+    "url": "https://imnews.mamenone.com/2025/02/11/machinemetrics-が自動-mes-を強化する-erp-コネクタを導入-from-machinemetrics-com/",
+    "pass": 3
+   },
+   {
+    "quote": "MachineMetrics、Max AIを発表——スマート製造へ向けた高度リアルタイ... — MachineMetricsがMax AIを発表。 マシンデータ・ERP・暗黙知を統合し、問題を表示するだけでなく解決するエージェンティックAIで実行ギャップを閉じる。 オペレーター/プランナー支援、シフト引き継ぎ自動化など搭載。",
+    "url": "https://ja.mfgrobots.com/mfg/it/1007047713.html",
+    "pass": 3
+   },
+   {
+    "quote": "MachineMetricsを使用してダウンタイムに迅速に対応する方法 — MachineMetricsを使用すると、アラームとダウンタイムの両方をより迅速に解決して、計画外のダウンタイム全体を削減し、オペレーターの生産性を向上させることができます。",
+    "url": "https://ja.mfgrobots.com/mfg/it/1007025135.html",
+    "pass": 3
+   },
+   {
+    "quote": "MachineMetrics（MachineMetrics, Inc.）の仕様・費用｜Gembaジャーナ... — MachineMetrics, Inc. 工作機械から稼働・サイクルタイム・アラームを自動収集するクラウド型のマシンモニタリング。 FOCASやMTConnect、OPC UA等の多様な接続に対応する米国製品。",
+    "url": "https://gembajournal.com/products/machinemetrics",
+    "pass": 3
+   },
+   {
+    "quote": "AI for Manufacturing Operations - MachineMetrics — Turn SOPs, processes, instructions, and machine manuals into a single source of knowledge powered by AI. Your factory generates a lot of data - but AI needs context. MachineMetrics transforms raw data from machines, ERP, and critical documentation into structured insights ready for action.",
+    "url": "https://www.machinemetrics.com/max-ai",
+    "pass": 3
+   },
+   {
+    "quote": "MachineMetrics - LinkedIn — 概要 MachineMetrics is an AI-powered Manufacturing Operations Platform purpose-built for discrete manufacturers running automated machining environments. Most manufacturers are still making...",
+    "url": "https://jp.linkedin.com/company/machinemetrics",
+    "pass": 3
+   },
+   {
+    "quote": "What is MachineMetrics? | MachineMetrics — MachineMetrics is a real-time, data-driven Manufacturing Execution Platform designed specifically for discrete manufacturers.",
+    "url": "https://docs.machinemetrics.com/docs/getting-started/what-is-machinemetrics/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - machinemetrics.com — See how discrete manufacturers use MaximaOS by MachineMetrics to connect their ERP to every machine and every shift, and turn real-time data into production, downtime, and capacity gains.",
+    "url": "https://www.machinemetrics.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies Featuring MachineMetrics as the Customer — Explore case studies featuring MachineMetrics as the customer — learn how vendors and partners helped MachineMetrics solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/machinemetrics",
+    "pass": 3
+   },
+   {
+    "quote": "MachineMetrics Predictive: A Case Study Interview with BC ...Case Study: AccuRounds achieves higher efficiency and better ...CASE STUDY: CAROLINA PRECISION MANUFACTURINGCASE STUDY: CAROLINA PRECISION MANUFACTURING - Industry TodayCase Study: MachineMetrics provides real-time production data — The core challenge that BC Machining faced was capturing machine data related to tool breakage. Its machin",
+    "url": "https://www.machinemetrics.com/bc-machining",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: AccuRounds achieves higher efficiency and better ... — AccuRounds (Mechanical or Industrial Engineering) partnered with MachineMetrics (Industrial Automation) to solve key challenges. \"AccuRounds - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/machinemetrics/case-study/accurounds-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY: CAROLINA PRECISION MANUFACTURING — Gary reviewing his MachineMetrics dashboard on his desktop computer. Upon arrival to the shop, Gary learned from his operator on duty that this type of hold up was nothing out of the ordinary, and was in fact a product of ineficient start-up procedures that had simply never been analyzed or augmented previously.",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/machinemetrics_carolina-precision-manufacturing_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "MachineMetrics Revenue 2024: $14.7M Est., $37.7M Raised — Oct 30, 2026 · MachineMetrics 2024 estimated revenue: $14.7M. Total funding: $37.7M across 5 rounds. 51 employees. Founded 2015. HQ: United States. Updated Oct 30, 2026.",
+    "url": "https://getlatka.com/companies/machinemetrics",
+    "pass": 3
+   },
+   {
+    "quote": "MachineMetrics 2026 Company Profile: Valuation, Funding ...MACHINEMETRICS – Revenue Estimate & Market Landscape – 2026MachineMetrics - Overview, News & Similar companies ...Annual Revenue, Growth & Competitor Analysis Report for ...MachineMetrics - 2026 Company Profile, Team, Funding ... - TracxnMachineMetrics Information - RocketReach — Information on valuation, funding, acquisitions, investors, ",
+    "url": "https://pitchbook.com/profiles/company/118919-98",
+    "pass": 3
+   },
+   {
+    "quote": "MACHINEMETRICS – Revenue Estimate & Market Landscape – 2026 — MACHINEMETRICS's expected yearly revenue is $17.2M. This translates to an estimated $307.1K in revenue per employee for MACHINEMETRICS. Across all rounds, MACHINEMETRICS has brought in $37.7M in funding. MACHINEMETRICS maintains a staff of approximately 50+. MACHINEMETRICS reduced its employee count by 15% last year.",
+    "url": "https://compworth.com/company/machinemetrics",
+    "pass": 3
+   },
+   {
+    "quote": "MachineMetrics - Overview, News & Similar companies ... — Gather financial insights about MachineMetrics, including details on funding rounds, investors, total funding, and acquisitions, to gain a comprehensive understanding of their financial strategy.",
+    "url": "https://www.zoominfo.com/c/machinemetrics-inc/371557119",
+    "pass": 3
+   },
+   {
+    "quote": "Annual Revenue, Growth & Competitor Analysis Report for ... — Nov 9, 2026 · A competitive analysis shows these companies are in the same general field as Machinemetrics, even though they may not compete head-to-head. These are the largest companies by revenue.",
+    "url": "https://incfact.com/company/machinemetrics-northampton-ma/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "MachineMetrics - LinkedIn MachineMetrics connects to 1,000+ machine controller types regardless of make, model, or age, and integrates natively with Epicor, Infor, Plex, SAP, and Dynamics 365.",
+    "url": "https://www.linkedin.com/company/machinemetrics",
+    "pass": 3
+   },
+   {
+    "quote": "Bill Bither - Co-Founder and CEO at MachineMetrics | LinkedInRATHNADEVA MUNIRAJ - Managing Director at MachineMetrics ...MachineMetrics - LinkedInJohn Daly - MachineMetrics | LinkedInMike Charney - MachineMetrics | LinkedInGraham Immerman - Entrepreneur, Manufacturing Leader, and ... About Co-Founder and CEO of MachineMetrics and a two-time manufacturing software entrepreneur on a mission to revol",
+    "url": "https://www.linkedin.com/in/billbither",
+    "pass": 3
+   },
+   {
+    "quote": "RATHNADEVA MUNIRAJ - Managing Director at MachineMetrics ...MachineMetrics - LinkedInJohn Daly - MachineMetrics | LinkedInMike Charney - MachineMetrics | LinkedInGraham Immerman - Entrepreneur, Manufacturing Leader, and ... Managing Director at MachineMetrics · Experience: MachineMetrics · Location: Hosur. View RATHNADEVA MUNIRAJ’s profile on LinkedIn, a professional community of 1 billion members",
+    "url": "https://in.linkedin.com/in/rathnadeva-muniraj-ab53b4279",
+    "pass": 3
+   },
+   {
+    "quote": "MachineMetrics - LinkedIn O MachineMetrics é a primeira plataforma de IoT industrial projetada para o monitoramento e análise de dados em manufaturas discretas com base no conceito de Fábrica Digital.",
+    "url": "https://www.linkedin.com/products/cleverx-machinemetrics",
+    "pass": 3
+   },
+   {
+    "quote": "Bill Bither - Co-Founder and CEO at MachineMetrics | LinkedInAI-Powered Manufacturing Operations Platform | MachineMetricsMachineMetrics Management Team | Org Chart - RocketReachMachineMetrics - LinkedInMachineMetrics CEO, Founder, Key Executive Team, Board of ...加藤貞顕 - Wikipedia About Co-Founder and CEO of MachineMetrics and a two-time manufacturing software entrepreneur on a mission to revolutio",
+    "url": "https://www.linkedin.com/in/billbither",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "MachineMetrics - FacebookIndividuals don't need more data. They need to know what to ...Your ERP has a plan. Your spindle has a different one. And ...MachineMetrics - We're excited to share a ... - Facebook10 hours. Per machine. Per month. Lost to manual ... - FacebookMachinemetrics Inc | Northampton MA - FacebookIntroduction to MachineMetrics | MachineMetrics is ... - Facebook Oct 9, 2026 · Here'",
+    "url": "https://www.facebook.com/machinemetrics/",
+    "pass": 3
+   },
+   {
+    "quote": "MachineMetrics - We're excited to share a ... - Facebook Morgan discusses how MachineMetrics has enabled production visibility, provided insight into low equipment utilization, and improved the communication between operators and management.",
+    "url": "https://www.facebook.com/machinemetrics/posts/-were-excited-to-share-a-customer-testimonialproduction-engineer-morgan-waldau-o/5532974240063313/",
+    "pass": 3
+   },
+   {
+    "quote": "10 hours. Per machine. Per month. Lost to manual ... - Facebook He just couldn't quantify it until MachineMetrics gave him the data to act on it. What followed wasn't just an equipment upgrade, it was a shift in how Tuffaloy makes capital decisions.",
+    "url": "https://www.facebook.com/machinemetrics/videos/10-hours-per-machine-per-month-lost-to-manual-bar-loading-jared-talladay-at-tuff/1024314076615739/",
+    "pass": 3
+   },
+   {
+    "quote": "Machinemetrics Inc | Northampton MA - Facebook Machinemetrics Inc, Northampton. 1 like · 3 were here. Software Company",
+    "url": "https://www.facebook.com/people/Machinemetrics-Inc/100067915003295/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "MachineMetrics (@MachineMetrics) / Posts / X May 9, 2014 · MachineMetrics (@MachineMetrics) - Posts - MachineMetrics is manufacturing’s first Industrial IoT Platform for Machines. We transform analytics... | X (formerly Twitter)",
+    "url": "https://x.com/machinemetrics",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.machinemetrics.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinemetrics.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinemetrics.com/case-studies/hamilton-company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinemetrics.com/blog/introducing-maximaos-the-manufacturing-operations-management-platform",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinemetrics.com/mes-aerospace-defense-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinemetrics.com/mes-automotive-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinemetrics.com/mes-job-shop-manufacturing-software",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinemetrics.com/mes-medical-devices-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinemetrics.com/mes-firearms-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinemetrics.com/team",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinemetrics.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinemetrics.com/blog/manufacturing-execution-gap",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinemetrics.com/case-studies/how-tuffaloy-closed-the-execution-gap-on-epicor",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinemetrics.com/case-studies/orchid-orthopedic",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinemetrics.com/case-studies/general-grind-and-machine",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.machinemetrics.com/hubfs/Manufacturings%20First%20Industrial%20IoT%20Platform%20for%20Machines%20_%20MachineMetrics-21-1.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.machinemetrics.com/hubfs/Manufacturings%20First%20Industrial%20IoT%20Platform%20for%20Machines%20_%20MachineMetrics-16.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.machinemetrics.com/hubfs/Manufacturings%20First%20Industrial%20IoT%20Platform%20for%20Machines%20_%20MachineMetrics-17.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.machinemetrics.com/hubfs/Manufacturings%20First%20Industrial%20IoT%20Platform%20for%20Machines%20_%20MachineMetrics-18.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mfg-ai.com/vendors/machinemetrics-maximaos",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imnews.mamenone.com/2025/02/11/machinemetrics-%E3%81%8C%E8%87%AA%E5%8B%95-mes-%E3%82%92%E5%BC%B7%E5%8C%96%E3%81%99%E3%82%8B-erp-%E3%82%B3%E3%83%8D%E3%82%AF%E3%82%BF%E3%82%92%E5%B0%8E%E5%85%A5-from-machinemetrics-com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.mfgrobots.com/mfg/it/1007047713.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gembajournal.com/products/machinemetrics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/machinemetrics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.casestudies.com/customer/machinemetrics",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/machinemetrics/case-study/accurounds-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meter.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/support/partners",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/machinemetrics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/118919-98",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/machinemetrics",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/machinemetrics-inc/371557119",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/machinemetrics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/billbither",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/in/rathnadeva-muniraj-ab53b4279",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/cleverx-machinemetrics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/machinemetrics/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/machinemetrics/posts/-were-excited-to-share-a-customer-testimonialproduction-engineer-morgan-waldau-o/5532974240063313/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/machinemetrics/videos/10-hours-per-machine-per-month-lost-to-manual-bar-loading-jared-talladay-at-tuff/1024314076615739/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/Machinemetrics-Inc/100067915003295/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/billbither",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/machinemetrics",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "MachineMetrics 日本 導入",
+   "results": [
+    "https://www.machinemetrics.com/",
+    "https://mfg-ai.com/vendors/machinemetrics-maximaos",
+    "https://imnews.mamenone.com/2025/02/11/machinemetrics-が自動-mes-を強化する-erp-コネクタを導入-from-machinemetrics-com/",
+    "https://ja.mfgrobots.com/mfg/it/1007047713.html",
+    "https://ja.mfgrobots.com/mfg/it/1007025135.html",
+    "https://imnews.mamenone.com/2024/01/30/状態監視ワークフローの導入-from-machinemetrics-com/",
+    "https://gembajournal.com/products/machinemetrics"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MachineMetrics 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MachineMetrics Japan",
+   "results": [
+    "https://www.machinemetrics.com/",
+    "https://gembajournal.com/products/machinemetrics",
+    "https://www.machinemetrics.com/max-ai",
+    "https://jp.linkedin.com/company/machinemetrics",
+    "https://docs.machinemetrics.com/docs/getting-started/what-is-machinemetrics/",
+    "https://docs.machinemetrics.com/docs/product-guides/",
+    "https://shop.machinemetrics.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MachineMetrics manufacturing customer case study",
+   "results": [
+    "https://www.machinemetrics.com/case-studies",
+    "https://www.casestudies.com/customer/machinemetrics",
+    "https://www.machinemetrics.com/bc-machining",
+    "https://www.casestudies.com/company/machinemetrics/case-study/accurounds-customer-case-study",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/machinemetrics_carolina-precision-manufacturing_None.pdf",
+    "https://industrytoday.com/wp-content/uploads/2017/03/MachineMetrics-CS-Carolina_FINAL.pdf",
+    "https://www.smartindustry.com/benefits-of-transformation/advanced-control/article/11300868/case-study-machinemetrics-provides-real-time-production-data"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MachineMetrics white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.meter.com/partners",
+    "https://www.autodesk.com/support/partners",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.bartendersoftware.com/partners",
+    "https://www.t-mobile.com/business/partner-recruitment"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MachineMetrics founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/machinemetrics",
+    "https://pitchbook.com/profiles/company/118919-98",
+    "https://compworth.com/company/machinemetrics",
+    "https://www.zoominfo.com/c/machinemetrics-inc/371557119",
+    "https://incfact.com/company/machinemetrics-northampton-ma/",
+    "https://tracxn.com/d/companies/machinemetrics/__WT8QdK1lGTELq2-O-POKrf1yoF92P4xOtkpvbf9tc1o",
+    "https://rocketreach.co/machinemetrics-profile_b54811f8f6d8ad3e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com MachineMetrics",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/love02899487488/all",
+    "https://note.com/beyond_the_crest/n/nae38afa5cb5d?hl=en",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/sponge841841/n/ncc0b62c1b73b?hl=en",
+    "https://note.com/tbola/n/nfb0cb0948651"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com MachineMetrics",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com MachineMetrics",
+   "results": [
+    "https://www.linkedin.com/company/machinemetrics",
+    "https://www.linkedin.com/in/billbither",
+    "https://in.linkedin.com/in/rathnadeva-muniraj-ab53b4279",
+    "https://www.linkedin.com/products/cleverx-machinemetrics",
+    "https://www.linkedin.com/in/johntdaly79",
+    "https://www.linkedin.com/in/charney",
+    "https://www.linkedin.com/in/grahamimmerman"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com MachineMetrics",
+   "results": [
+    "https://www.facebook.com/machinemetrics/",
+    "https://www.facebook.com/machinemetrics/posts/-were-excited-to-share-a-customer-testimonialproduction-engineer-morgan-waldau-o/5532974240063313/",
+    "https://www.facebook.com/machinemetrics/videos/10-hours-per-machine-per-month-lost-to-manual-bar-loading-jared-talladay-at-tuff/1024314076615739/",
+    "https://www.facebook.com/people/Machinemetrics-Inc/100067915003295/",
+    "https://www.facebook.com/machinemetrics/videos/introduction-to-machinemetrics/2316373652008969/",
+    "https://www.facebook.com/machinemetrics/videos/individuals-dont-need-more-data-they-need-to-know-what-to-do-with-it-thats-the-r/1290891799598510/",
+    "https://www.facebook.com/machinemetrics/videos/your-erp-has-a-plan-your-spindle-has-a-different-one-and-for-most-shops-nobody-f/884542277533993/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MachineMetrics note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.machinemetrics.com/team",
+    "https://www.linkedin.com/in/billbither",
+    "https://www.machinemetrics.com/",
+    "https://rocketreach.co/machinemetrics-management_b54811f8f6d8ad3e",
+    "https://jp.linkedin.com/company/machinemetrics",
+    "https://www.cbinsights.com/company/machinemetrics/people"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MachineMetrics X 投稿",
+   "results": [
+    "https://x.com/machinemetrics",
+    "https://www.machinemetrics.com/",
+    "https://gembajournal.com/products/machinemetrics",
+    "https://docs.machinemetrics.com/docs/troubleshooting/",
+    "https://www.machinemetrics.com/build",
+    "https://docs.machinemetrics.com/docs/integrations/maintainx-integration-guide/",
+    "https://app.machinemetrics.com/login"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式15頁／PDF・画像4件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式15頁／PDF・画像4件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式15頁／PDF・画像4件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式15頁／PDF・画像4件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式15頁／PDF・画像4件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式15頁／PDF・画像4件／外部25頁・検索12回）"
+ }
+}

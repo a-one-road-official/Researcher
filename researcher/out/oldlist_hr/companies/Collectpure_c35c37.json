@@ -1,0 +1,925 @@
+{
+ "name": "Collectpure",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Technology / B2B Infrastructure｜未接触",
+ "researched_at": "2026-12-01T07:40:42.247312+00:00",
+ "official_url": "https://www.collectpure.com/",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "2. Seed Round",
+    "value": "01-Jul-2023    Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/534523-42",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "A walkthrough of the marketplace, the order book, and how pricing against spot works.",
+    "url": "https://www.collectpure.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Email Protection | Cloudflare",
+    "url": "https://www.collectpure.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "The website from which you got to this page is protected by Cloudflare. Email addresses on that page have been hidden in order to keep them from being accessed by malicious bots.",
+    "url": "https://www.collectpure.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "If you have a website and are interested in protecting it in a similar way, you can",
+    "url": "https://www.collectpure.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "How does Cloudflare protect email addresses on website from spammers?",
+    "url": "https://www.collectpure.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "Pre-1933 US Gold Coins",
+    "url": "https://findbullionprices.com/dealers/collect-pure/reviews/",
+    "pass": 3
+   },
+   {
+    "quote": "Mexican Gold Libertads",
+    "url": "https://findbullionprices.com/dealers/collect-pure/reviews/",
+    "pass": 3
+   },
+   {
+    "quote": "Lowest Premium Gold Coins",
+    "url": "https://findbullionprices.com/dealers/collect-pure/reviews/",
+    "pass": 3
+   },
+   {
+    "quote": "Mexican Silver Libertads",
+    "url": "https://findbullionprices.com/dealers/collect-pure/reviews/",
+    "pass": 3
+   },
+   {
+    "quote": "Cheapest Silver Premiums",
+    "url": "https://findbullionprices.com/dealers/collect-pure/reviews/",
+    "pass": 3
+   },
+   {
+    "quote": "Pre 1933 US Gold",
+    "url": "https://findbullionprices.com/dealers/collect-pure/reviews/",
+    "pass": 3
+   },
+   {
+    "quote": "Silver at Spot Price Deals",
+    "url": "https://findbullionprices.com/dealers/collect-pure/reviews/",
+    "pass": 3
+   },
+   {
+    "quote": "Gold at Spot Price Deals",
+    "url": "https://findbullionprices.com/dealers/collect-pure/reviews/",
+    "pass": 3
+   },
+   {
+    "quote": "Precious Metals Prices",
+    "url": "https://findbullionprices.com/dealers/collect-pure/reviews/",
+    "pass": 3
+   },
+   {
+    "quote": "Bullion Premium History",
+    "url": "https://findbullionprices.com/dealers/collect-pure/reviews/",
+    "pass": 3
+   },
+   {
+    "quote": "currently offers the cheapest price on",
+    "url": "https://findbullionprices.com/dealers/collect-pure/reviews/",
+    "pass": 3
+   },
+   {
+    "quote": "tracked products across all dealers.",
+    "url": "https://findbullionprices.com/dealers/collect-pure/reviews/",
+    "pass": 3
+   },
+   {
+    "quote": "Collect Pure Products",
+    "url": "https://findbullionprices.com/dealers/collect-pure/reviews/",
+    "pass": 3
+   },
+   {
+    "quote": "We ask for your email address to prevent spam and fake reviews.",
+    "url": "https://findbullionprices.com/dealers/collect-pure/reviews/",
+    "pass": 3
+   },
+   {
+    "quote": "When you click on links to various merchants on this site and make a purchase, this can result in this site earning a commission. More information about our affiliate programs can be found",
+    "url": "https://findbullionprices.com/dealers/collect-pure/reviews/",
+    "pass": 3
+   },
+   {
+    "quote": "FindBullionPrices.com",
+    "url": "https://findbullionprices.com/dealers/collect-pure/reviews/",
+    "pass": 3
+   },
+   {
+    "quote": "About FindBullionPrices.com",
+    "url": "https://findbullionprices.com/dealers/collect-pure/reviews/",
+    "pass": 3
+   },
+   {
+    "quote": "Shanghai Silver Price",
+    "url": "https://findbullionprices.com/dealers/collect-pure/reviews/",
+    "pass": 3
+   },
+   {
+    "quote": "Bullion Premium History Charts",
+    "url": "https://findbullionprices.com/dealers/collect-pure/reviews/",
+    "pass": 3
+   },
+   {
+    "quote": "Silver at spot price deals",
+    "url": "https://findbullionprices.com/dealers/collect-pure/reviews/",
+    "pass": 3
+   },
+   {
+    "quote": "Gold at spot price deals",
+    "url": "https://findbullionprices.com/dealers/collect-pure/reviews/",
+    "pass": 3
+   },
+   {
+    "quote": "Compare Silver Eagle Prices",
+    "url": "https://findbullionprices.com/dealers/collect-pure/reviews/",
+    "pass": 3
+   },
+   {
+    "quote": "Compare Monster Box Prices",
+    "url": "https://findbullionprices.com/dealers/collect-pure/reviews/",
+    "pass": 3
+   },
+   {
+    "quote": "Pure ( Other Capital Markets/Institutions) 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/534523-42",
+    "pass": 3
+   },
+   {
+    "quote": "Operator of an order-book-style marketplace intended to facilitate transparent buying and selling of authenticated rare coins and precious metals.",
+    "url": "https://pitchbook.com/profiles/company/534523-42",
+    "pass": 3
+   },
+   {
+    "quote": "Privately Held (backing)",
+    "url": "https://pitchbook.com/profiles/company/534523-42",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/534523-42",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/534523-42",
+    "pass": 3
+   },
+   {
+    "quote": "Calculated using Exit Type probabilities, the company’s stage, and PitchBook’s historical returns data.",
+    "url": "https://pitchbook.com/profiles/company/534523-42",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/534523-42",
+    "pass": 3
+   },
+   {
+    "quote": "Pure ( Other Capital Markets/Institutions)’s primary industry is Other Capital Markets/Institutions.",
+    "url": "https://pitchbook.com/profiles/company/534523-42",
+    "pass": 3
+   },
+   {
+    "quote": "Is Pure ( Other Capital Markets/Institutions) a private or public company?",
+    "url": "https://pitchbook.com/profiles/company/534523-42",
+    "pass": 3
+   },
+   {
+    "quote": "Pure ( Other Capital Markets/Institutions) is a Private company.",
+    "url": "https://pitchbook.com/profiles/company/534523-42",
+    "pass": 3
+   },
+   {
+    "quote": "Opt out of sale of personal data and targeted advertising",
+    "url": "https://pitchbook.com/profiles/company/534523-42",
+    "pass": 3
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://pitchbook.com/profiles/company/534523-42",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/534523-42",
+    "pass": 3
+   },
+   {
+    "quote": "The loudest prayer in Japan, from Kuwana",
+    "url": "https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Within it lies a prayer that the people of Kuwana have protected and passed down for approximately 400 years.",
+    "url": "https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On the way, people would carry the stones while playing flutes and singing songs. This \"procession to collect stones\" is considered to be the prototype of the festival.",
+    "url": "https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "At the beginning of the Meiji era, the Ishidori Festival was banned by Mie Prefecture from 1874 to 1881 on the grounds that it disturbed public morals.",
+    "url": "https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "However, the people of Kuwana did not give up; they established their own festival regulations and negotiated persistently with the prefecture. And so, on the condition that they \"abide by the regulations,\" they finally won the right to resume it.",
+    "url": "https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Even when it was forbidden, they still tried to protect it.",
+    "url": "https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In 2007 (Heisei 19), the \"Kuwana Ishidori Festival float events\" were designated as a National Important Intangible Folk Cultural Property.",
+    "url": "https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Then, in 2016 (Heisei 28), it was inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity as one of 33 \"Yama, Hoko, Yatai, float festivals\" across Japan.",
+    "url": "https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The summer festival that the people of Kuwana have protected has now become a culture that should be passed on to the world.",
+    "url": "https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In every single beat, there are 400 years of prayers.",
+    "url": "https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The people who have protected the festival, the people who have built and restored the festival floats, the people who have pulled the ropes, the people who have played the drums and gongs, and the people who have lived in this town while listening to those sounds.",
+    "url": "https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The proof that countless people have \"lived this day\" is packed into that sound.",
+    "url": "https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Kuwana's prayer, the noisiest in all of Japan.",
+    "url": "https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Email Protection | Cloudflare",
+    "url": "https://www.collectpure.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "You are unable to access this email address",
+    "url": "https://www.collectpure.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "The website from which you got to this page is protected by Cloudflare. Email addresses on that page have been hidden in order to keep them from being accessed by malicious bots.",
+    "url": "https://www.collectpure.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "You must enable Javascript in your browser in order to decode the e-mail address",
+    "url": "https://www.collectpure.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "How does Cloudflare protect email addresses on website from spammers?",
+    "url": "https://www.collectpure.com/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "We ask for your email address to prevent spam and fake reviews.",
+    "url": "https://findbullionprices.com/dealers/collect-pure/reviews/",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/534523-42",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Pure status — 2 hours ago · Current status by service Operational collectpure.com 100% uptime Response times api.collectpure.com",
+    "url": "https://status.collectpure.com/",
+    "pass": 3
+   },
+   {
+    "quote": "collectpure (u/collectpure) - Reddit — u/collectpure Hey Friends, I have been working on developing an app for Certified PCGS, NGC, CAC & CACG coins called Collect Pure! The download link can be found here for iOS only. The app can scan multiple or single certified coins at once, and display population info and all the associated auction records with that specific coin. Along with providing pricin",
+    "url": "https://www.reddit.com/user/collectpure/comments/",
+    "pass": 3
+   },
+   {
+    "quote": "Pure Reviews | Read Customer Service Reviews of collectpure.com本社・営業所Nihon Alps Electronics Co., Ltd. Tokyo - u-blox海外ネットワーク | グローバルネットワーク | 企業情報 | 信越化学工... — Oct 19, 2026 · Do you agree with Pure's TrustScore? Voice your opinion today and hear what 24 customers have already said. 〒105-0011 東京都港区芝公園二丁目4番1号芝パークビルA館3階 本社 Address Nihon Alps Electronics Co., Ltd. Nishi-Shinjyuku Matsuya Bldg. 5F Yoyog",
+    "url": "https://www.trustpilot.com/review/collectpure.com",
+    "pass": 3
+   },
+   {
+    "quote": "Pure Reviews | Read Customer Service Reviews of collectpure.comCollect Pure (@collect.pure) • Instagram photos and videosHow do I buy on Pure? | Pure Help CenterHow identity verification works on Collect Pure — Oct 19, 2026 · Anyone can browse live prices on collectpure.com or in the Pure app without an account. If you have a question about an order or a verification result, our support team answe",
+    "url": "https://www.trustpilot.com/review/collectpure.com",
+    "pass": 3
+   },
+   {
+    "quote": "Pure | Blog - collectpure.com — The transparent marketplace for rare coins and precious metals. Buy and sell authenticated bullion and certified coins on an order book. We're hiring! Join our newsletter to stay in the loop with the latest marketplace updates, deals, and more. © 2026 PM Technologies Corp. All rights reserved.",
+    "url": "https://www.collectpure.com/blog/how-to-ship-your-items-to-pure",
+    "pass": 3
+   },
+   {
+    "quote": "Collect Pure (@collect.pure) • Instagram photos and videos — collect.pure Options Collect Pure 1,417 followers 573 following Available on App Store and Google Play Marketplace for gold, silver & rare coins Live prices, real buyers and sellers Verified & insured, every order",
+    "url": "https://www.instagram.com/collect.pure/",
+    "pass": 3
+   },
+   {
+    "quote": "Collect Pure Customer Reviews & Ratings, service — The reviews below have been submitted to us by Collect Pure customers based on their individual experience and ordering with the company with the most recently shared reviews displayed first.",
+    "url": "https://findbullionprices.com/dealers/collect-pure/reviews/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/534523-42",
+    "pass": 3
+   },
+   {
+    "quote": "Pure ( Other Capital Markets/Institutions) has 8 total employees.",
+    "url": "https://pitchbook.com/profiles/company/534523-42",
+    "pass": 3
+   },
+   {
+    "quote": "What is Pure ( Other Capital Markets/Institutions)’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/534523-42",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Pure ( Other Capital Markets/Institutions) is",
+    "url": "https://pitchbook.com/profiles/company/534523-42",
+    "pass": 3
+   },
+   {
+    "quote": "On the way, people would carry the stones while playing flutes and singing songs. This \"procession to collect stones\" is considered to be the prototype of the festival.",
+    "url": "https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Enjoying the festival and returning home safely is all part of the festival experience.",
+    "url": "https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Ishidori Festival｜今井寛 Jul 31, 2026 · The townspeople would go out in full force to the Machiya River, which flows south of Kuwana, to collect pure stones to lay at the festival site. On the way, people would carry the stones while playing flutes and singing songs.",
+    "url": "https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "The loudest prayer in Japan, from Kuwana",
+    "url": "https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Because of the thunderous sound that resonates to the pit of your stomach, it has been called the \"loudest festival in Japan\" and a \"unique festival of the world.\"",
+    "url": "https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Then, in 2016 (Heisei 28), it was inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity as one of 33 \"Yama, Hoko, Yatai, float festivals\" across Japan.",
+    "url": "https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Kuwana's prayer, the noisiest in all of Japan.",
+    "url": "https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Ishidori Festival｜今井寛",
+    "url": "https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The loudest prayer in Japan, from Kuwana",
+    "url": "https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The moment the date changes to Saturday, the town of Kuwana welcomes its most vibrant night of the year.",
+    "url": "https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Ishidori Festival.",
+    "url": "https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Around 40 festival floats parade through the town, all beating their gongs and drums in unison.",
+    "url": "https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The drums are about 82 centimeters in diameter.",
+    "url": "https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Because of the thunderous sound that resonates to the pit of your stomach, it has been called the \"loudest festival in Japan\" and a \"unique festival of the world.\"",
+    "url": "https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "However, that sound is not just loud.",
+    "url": "https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Pure (@collectpure) / X Pure @collectpure Dec 30, 2025 Check out the 1000 oz COMEX Exchange Delivery Silver Bar .999 Fine available on @collectpure Buy 1000 oz COMEX Exchange Delivery Silver Bar .999 Fine | PURE From collectpure.com 2",
+    "url": "https://x.com/collectpure",
+    "pass": 3
+   },
+   {
+    "quote": "Chōws on X: \"@collectpure Sheesh yall cooking\" / X @collectpure Sheesh yall cooking",
+    "url": "https://x.com/0xchows/status/2103231375994478896",
+    "pass": 3
+   },
+   {
+    "quote": "we’re hiring product engineers at @collectpure Series A • $1B ... encrypted (𝖊𝖛𝖆𝖉𝖊). 100 likes 10 replies. we’re hiring product engineers at @collectpure Series A • $1B+ processed • $75M+ monthly GMV we’re building the first transparent, two-way marketplace for precious metals, with live orderbooks where buyers and sellers can see prices and trade directly. we recently built out",
+    "url": "https://x.com/encrypted/status/2107270592496046300",
+    "pass": 3
+   },
+   {
+    "quote": "Pure on X: \"Check out the Kilo Gold Bar Accredited Brand ... Check out the Kilo Gold Bar Accredited Brand .9999 Fine available on @CollectPure https://t.co/AfG0CjEZuo",
+    "url": "https://x.com/collectpure/status/1953698723097456757",
+    "pass": 3
+   },
+   {
+    "quote": "Pure (@collectpure) / X Pure @collectpure Aug 8, 2025 Check out the Kilo Gold Bar Accredited Brand .9999 Fine available on @collectpure Buy Kilo Gold Bar Accredited Brand .9999 Fine | PURE From collectpure.com 3",
+    "url": "https://x.com/collectpure",
+    "pass": 3
+   },
+   {
+    "quote": "alyx on X: \"Probably nothing @collectpure\" / X Trending now Travel · Trending #Bharat_BulletTrain Only on X · Trending #BornToBeNuNewConcertD2 Trending in United States #FallBack",
+    "url": "https://x.com/alyx_so/status/1866953538196103215",
+    "pass": 3
+   },
+   {
+    "quote": "Pure on X: \"A real order book, not a dealer price list. See ... Pure on X: \"A real order book, not a dealer price list. See every bid and ask, place your own, or buy instantly at the lowest ask.\" Pure @collectpure 27m",
+    "url": "https://x.com/collectpure/status/2103230786837397828",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Pure (YC S23) - LinkedIn Website https://www.collectpure.com/ External link for Pure (YC S23) Industry Internet Marketplace Platforms Company size 2-10 employees Headquarters Berkeley, California",
+    "url": "https://www.linkedin.com/company/puretechnologies",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Collect Pure - Facebook Oct 14, 2026 · Collect Pure Oct 14 COLLECTPURE.COM Buy 1 oz American Gold Eagle $50 Coin (Random Date) | PURE",
+    "url": "https://www.facebook.com/CollectPure/posts/122124035745404580/",
+    "pass": 3
+   },
+   {
+    "quote": "Collect Pure | Facebook Sep 2, 2026 · Thinking about selling gold? 💰 Before you accept an offer, check the bids. With Pure, real buyers compete for your gold. Pure gives you the opportunity to compare offers and choose the one that works best for you. See what buyers are bidding today. Collect Pure Aug 25",
+    "url": "https://www.facebook.com/CollectPure/posts/122114822367404580/",
+    "pass": 3
+   },
+   {
+    "quote": "Collect Pure - Facebook Sep 8, 2026 · Collect Pure. 240 followers · 268 talking about this. Buy & sell rare coins and precious metals. Real-time order book pricing. Real people behind every...",
+    "url": "https://www.facebook.com/CollectPure/",
+    "pass": 3
+   },
+   {
+    "quote": "Collect Pure on Reels - Facebook Video by Collect Pure Pure is a marketplace. We don't set the prices: buyers bid, sell",
+    "url": "https://www.facebook.com/CollectPure/videos/4604822499793789/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.collectpure.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.collectpure.com/cdn-cgi/l/email-protection",
+    "status": "http_404",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://status.collectpure.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.everpuredata.com/jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://car.watch.impress.co.jp/docs/news/2158379.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/user/collectpure/comments/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.trustpilot.com/review/collectpure.com",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.collage.ne.jp/shop_guide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trustpilot.com/review/collectpure.com",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://japan-denim.com/blogs/blog/collect-mill-guide",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/dow-goodfolk/case-study/collect-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/400-communications/case-study/collect-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://findbullionprices.com/dealers/collect-pure/reviews/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mckinsey.com/about-us/case-studies",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/pure-e080",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://fundediq.co/pure-collectpure-com-funding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/collective/__En4261bepFXH-t08-hsSqgffx5cskjlmuyZc0y-KnS0",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/534523-42",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/collectpure",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/0xchows/status/2103231375994478896",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/encrypted/status/2107270592496046300",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/collectpure/status/1953698723097456757",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/puretechnologies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CollectPure/posts/122124035745404580/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CollectPure/posts/122114822367404580/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CollectPure/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CollectPure/videos/4604822499793789/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/collectpure",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/0xchows/status/2103231375994478896",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/alyx_so/status/1866953538196103215",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/collectpure/status/2103230786837397828",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Collectpure 日本 導入",
+   "results": [
+    "https://status.collectpure.com/",
+    "https://www.collectpure.com/",
+    "https://www.everpuredata.com/jp/company.html",
+    "https://car.watch.impress.co.jp/docs/news/2158379.html",
+    "https://www.everpuredata.com/jp/company/newsroom/press-releases/pure-storage-becomes-everpure.html",
+    "https://enterprisezine.jp/news/detail/25235",
+    "https://www.collectpure.com/blog/introducing-pure-priority"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Collectpure 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.reddit.com/user/collectpure/comments/",
+    "https://www.trustpilot.com/review/collectpure.com",
+    "https://www.collectpure.com/",
+    "https://www.collage.ne.jp/shop_guide/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Collectpure Japan",
+   "results": [
+    "https://www.trustpilot.com/review/collectpure.com",
+    "https://www.collectpure.com/blog/how-to-ship-your-items-to-pure",
+    "https://japan-denim.com/blogs/blog/collect-mill-guide",
+    "https://www.collectpure.com/",
+    "https://www.instagram.com/collect.pure/",
+    "https://help.collectpure.com/en/articles/8665405-how-do-i-buy-on-pure",
+    "https://help.collectpure.com/en/articles/15637548-how-identity-verification-works-on-collect-pure"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Collectpure manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/dow-goodfolk/case-study/collect-customer-case-study",
+    "https://www.casestudies.com/company/400-communications/case-study/collect-customer-case-study",
+    "https://findbullionprices.com/dealers/collect-pure/reviews/",
+    "https://www.mckinsey.com/about-us/case-studies",
+    "https://www.everpuredata.com/customers.html",
+    "https://aws.amazon.com/solutions/case-studies/",
+    "https://www.collectpure.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Collectpure white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://www.thenationalcouncil.org/get-involved/partner-with-us/partnership-program/",
+    "https://www.collectpure.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Collectpure founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/pure-e080",
+    "https://fundediq.co/pure-collectpure-com-funding/",
+    "https://tracxn.com/d/companies/collective/__En4261bepFXH-t08-hsSqgffx5cskjlmuyZc0y-KnS0",
+    "https://pitchbook.com/profiles/company/534523-42",
+    "https://www.ycombinator.com/companies/pure",
+    "https://prospeo.io/c/pure-yc-s23",
+    "https://www.collectpure.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Collectpure",
+   "results": [
+    "https://note.com/nailreseach/n/n8eaed91e1f61?hl=en",
+    "https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en",
+    "https://note.com/collect_note/n/ndf8de430ea38?hl=en",
+    "https://note.com/lofty_laelia5757/n/n8f949b6d9e47",
+    "https://note.com/umaki11/n/nb3c1c063d0ed",
+    "https://note.com/purecollection/n/n99c830538ca4",
+    "https://note.com/lofty_echium3375/n/n95e3c87931fe?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Collectpure",
+   "results": [
+    "https://x.com/collectpure",
+    "https://x.com/0xchows/status/2103231375994478896",
+    "https://x.com/encrypted/status/2107270592496046300",
+    "https://x.com/collectpure/status/1953698723097456757",
+    "https://x.com/collectpure/status/2103230786837397828",
+    "https://x.com/collectpure/status/2103229108905775470",
+    "https://x.com/collectpure/status/2103231242565275943"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Collectpure",
+   "results": [
+    "https://www.linkedin.com/company/puretechnologies",
+    "https://www.linkedin.com/company/pure-collection",
+    "https://cy.linkedin.com/company/collect-group",
+    "https://uk.linkedin.com/in/christine-normanton-20a36822",
+    "https://il.linkedin.com/in/tomer-mishraki-067139135",
+    "https://uk.linkedin.com/in/joe-fams-b2769053",
+    "https://au.linkedin.com/company/pure-environmental-pty-ltd"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Collectpure",
+   "results": [
+    "https://www.facebook.com/CollectPure/posts/122124035745404580/",
+    "https://www.facebook.com/CollectPure/posts/122114822367404580/",
+    "https://www.facebook.com/CollectPure/",
+    "https://www.facebook.com/CollectPure/videos/4604822499793789/",
+    "https://www.facebook.com/CollectPure/videos/see-the-bid-and-ask-before-you-buy/1012446788474841/",
+    "https://www.facebook.com/CollectPure/videos/we-hand-check-every-item-in-our-facility-for-you/1051707674364369/",
+    "https://www.facebook.com/CollectPure/videos/buy-gold-and-silver-on-pure/4189487594684249/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Collectpure note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://plus-note.jp/message.html",
+    "https://www.collectpure.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Collectpure X 投稿",
+   "results": [
+    "https://x.com/collectpure",
+    "https://x.com/0xchows/status/2103231375994478896",
+    "https://x.com/alyx_so/status/1866953538196103215",
+    "https://x.com/collectpure/status/2103230786837397828",
+    "https://x.com/collectpure/status/1953698723097456757",
+    "https://www.collectpure.com/",
+    "https://www.instagram.com/collect.pure/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部34頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部34頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部34頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部34頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部34頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部34頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部34頁・検索12回）"
+ }
+}

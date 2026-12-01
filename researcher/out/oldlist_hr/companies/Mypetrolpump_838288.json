@@ -1,0 +1,984 @@
+{
+ "name": "Mypetrolpump",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T07:32:34.292661+00:00",
+ "official_url": "https://mypetrolpump.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "One of MyPetrolPump's proprietary refuelling trucks on the streets of Bangalore — each vehicle cost approximately Rs 18 lakh to build and took 10 months to design and approve, making fleet expansion a capital-gated problem from the start.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "The friction was not a technology problem. It was a logistics problem — one that Gupta believed was equally present, if less visibly dramatic, in India's dense urban B2B context.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "Gupta quit Shell in April 2016 and returned to India. Rather than immediately building, he spent three months researching petrol stations, fuel supply chains, and the regulatory architecture of the Indian oil and gas sector.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "His co-founder, Naveen Roy (referred to as Nabin Roy in some sources, including the YC company page — a discrepancy that remains unresolved), brought technical depth from prior stints at Infosys and L&T.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "The two founders each invested Rs 1 crore to start the company, establishing a total founder capital base of Rs 2 crore — meaningful conviction, but a tight ceiling for a business that would require proprietary hardware, regulatory navigation, and multi-city operations.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "The founding year is contested. Most press sources cite 2016; the Y Combinator company page lists 2017 and names Nabin Roy as the sole founder.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "April 2016",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "— Company spends approximately 10 months designing proprietary refuelling trucks and seeking regulatory approval; R&D, testing, and pilots underway.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "— PESO issues circular directing oil marketing companies to stop supplying fuel to MyPetrolPump. Operations suspended within four days of launch. Company loses Rs 40+ lakh.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "— 300+ apartment complexes and 30 schools served in Bengaluru. Delivery pricing: Rs 99 flat for up to 100L, Re 1/litre above 100L.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "April 2019",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "— Customer testimonial video shared by MyPetrolPump Twitter account, featuring B2B fleet operator Ashwin Manoharan of Asian Xpress.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "MyPetrolPump's core product was a doorstep diesel delivery service for B2B customers, operated through a fleet of proprietary refuelling trucks. The trucks were fitted on SUV-sized vehicles, each carrying approximately 950 litres of fuel, and cost roughly Rs 18 lakh each to build.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "Designing and receiving regulatory approval for these vehicles took approximately 10 months — a signal of how deeply the hardware and compliance layers were intertwined from the outset.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "The pricing model was straightforward: Rs 99 flat for orders up to 100 litres, plus Re 1 per litre for volumes above 100 litres, on top of prevailing market fuel prices.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "MyPetrolPump customer testimonial — Ashwin Manoharan, MD of Asian Xpress, on how MyPetrolPump reduced empty bus trips to fuel stations",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "These figures should be treated as directional rather than precise; they reflect the total fuel market, not the subset that would realistically convert to on-demand delivery. The more relevant signal is that FuelBuddy — the acquirer — continued to grow aggressively post-acquisition, suggesting the addressable market was real and large enough to sustain a well-capitalised operator.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "MyPetrolPump's primary domestic competitors included FuelBuddy (its eventual acquirer), Repos Energy, PepFuel, Simply Auto, and Synergy Teletech.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "disproportionately for underfunded operators who could not afford dedicated legal and government relations resources.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "MyPetrolPump charged customers the prevailing market price for fuel plus a delivery fee: Rs 99 flat for orders up to 100 litres, and Re 1 per litre for volumes above 100 litres.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "The company sourced fuel from authorised dealers, meaning its gross margin on fuel itself was likely thin — the delivery fee was the primary revenue lever.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "If accurate, this suggests the delivery fee covered variable costs (driver wages, fuel sourcing, vehicle operating costs) on a per-trip basis. However, this claim says nothing about fixed cost recovery — vehicle depreciation, insurance, regulatory compliance costs, and the capital cost of the Rs 18 lakh trucks themselves.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "The company never disclosed revenue figures publicly. The $5M GMV figure reported at the time of the seed round in July 2019 represents gross fuel value transacted, not revenue — the delivery fee revenue would have been a fraction of that number.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "This was not manufactured demand — it was latent B2B frustration with petrol station queues expressing itself the moment an alternative appeared.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "The B2B sales motion was repeatable: a single apartment complex or school represented a recurring customer with predictable volume.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "“The combined strengths of the two leading companies in this space opens up new opportunities for us to aggressively go after the $100 billion market opportunity. We would now be able to serve customers from Tier II cities and expand our footprints to rural areas too,” said",
+    "url": "https://www.vccircle.com/fuel-delivery-app-fuelbuddy-buys-peer-mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "FuelBuddy is an app-based, IoT and cloud-enabled fuel delivery service. It works closely with three oil marketing companies, Indian Oil Corporation, Bharat Petroleum and Hindustan Petroleum.",
+    "url": "https://www.vccircle.com/fuel-delivery-app-fuelbuddy-buys-peer-mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "Founded in 2016, FuelBuddy provides doorstep fuel delivery along with value-added services.",
+    "url": "https://www.vccircle.com/fuel-delivery-app-fuelbuddy-buys-peer-mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "Mumbai, May 9 (PTI) App-based fuel delivery platform FuelBuddy on Sunday said it has acquired Bengaluru-based on-demand fuel delivery startup MyPetrolPump, which will provide it access to new geographies and customers.",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "With this acquisition, FuelBuddy will have over 100 refuellers under management, servicing 30 cities and all market segments with a combined delivery volume of nearly 40 million litres along with an experience of nearly 100,000 processed orders. It focuses largely on the bulk category.",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "MyPetrolPump team has built a great platform and business in Bangalore, Hyderabad and Pune. Coupled with the FuelBuddy network, the combined entity will be present and delivering fuel in 30 cities across India, he said.",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "This acquisition also kicks off the consolidation process in this space and FuelBuddy will be looking at smaller bolt-on acquisitions to further consolidate the industry and create a solid footing for itself, said Malhotra.",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "“We have few more strategic projects lined up which should take shape over the next 3-4 months. Coupled with the MPP acquisition, these strategic projects will lead to huge value creation for all the stakeholders of FuelBuddy,” he added.",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "“We would now be able to serve customers from tier-2 cities and expand our footprints to rural areas too,” said Ashish Gupta, Co-founder, MyPetrolPump.",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "Tricity region emerges as a new real estate investment hotspot for NRIs, professionals",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "Dwarka Expressway: 25,000 New Homes to Redefine Gurugram",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "Building Luxury: How infrastructure and amenities shape premium living",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "Dwarka Expressway Emerges as NCR’s Hotspot with 79 Per cent Property Price Surge in 5 Years",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "Dwarka Expressway: A catalyst for Gurugram’s infra growth, real estate boom",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "Realtors Forum : Here industry majors are of the view that the preference for 3 and 4 bhk units in major urban centers is a nuanced reflection of contemporary socio- economic trends across metros and tier 1 cities.",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "30 April 2024",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "20 April 2024",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "17 April 2024",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "06 April 2024",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "05 April 2024",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "RBI's decision shows resolve to ensure price stability, say experts.",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "Dwarka Expressway inauguration by PM Modi to boost property market in Gurugram",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "Dwarka Expressway to further boost real estate prices in the region",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "Next BIG real estate destination? Chandigarh’s tri-city an emerging residential hub, explains SK Narvar of Trident Realty | ET NOW EXCLUSIVE INTERVIEW",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "Budget 2024 Expectations Highlights: India Inc, taxpayer, entrepreneurs share wishlist",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "Panchkula’s realty market booms with remarkable increase in property prices",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "26 April 2023",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "13 April 2023",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "Fantasy gaming startup HalaPlay raises INR 9 Crores from serial entrepreneur Milan Ganatra",
+    "url": "https://enablersinvestment.com/fuel-delivery-startup-fuelbuddy-buys-yc-backed-peer-mypetrolpump/",
+    "pass": 3
+   },
+   {
+    "quote": "GSF Accelerator leads funding round in Eekifoods",
+    "url": "https://enablersinvestment.com/fuel-delivery-startup-fuelbuddy-buys-yc-backed-peer-mypetrolpump/",
+    "pass": 3
+   },
+   {
+    "quote": "As an extension of our investment banking practice at ValPro , Enablers was founded",
+    "url": "https://enablersinvestment.com/fuel-delivery-startup-fuelbuddy-buys-yc-backed-peer-mypetrolpump/",
+    "pass": 3
+   },
+   {
+    "quote": "in 2015 to help early stage ventures with their fundraising process as well as services relating to investor readiness in various forms.",
+    "url": "https://enablersinvestment.com/fuel-delivery-startup-fuelbuddy-buys-yc-backed-peer-mypetrolpump/",
+    "pass": 3
+   },
+   {
+    "quote": "AdOnMo has secured USD 25 Mn funding led by Singapore-based VC firm Rigel Capital and Indonesia-based Sinar Mas. The funding round also saw participation from the existing investors. ValPro’s startup advisory vertical, Enablers, was the advisor in this transaction.",
+    "url": "https://enablersinvestment.com/fuel-delivery-startup-fuelbuddy-buys-yc-backed-peer-mypetrolpump/",
+    "pass": 3
+   },
+   {
+    "quote": "https://inc42.com/buzz/zomato-backed-adonmo-raises-25-mn-to-expand-presence-to-40-indian-cities/",
+    "url": "https://enablersinvestment.com/fuel-delivery-startup-fuelbuddy-buys-yc-backed-peer-mypetrolpump/",
+    "pass": 3
+   },
+   {
+    "quote": "Purple Style Lab, the company that runs Pernia’s Pop-Up Shop, the largest multi retail luxury fashion platform in India, has raised an undisclosed amount from HNIs and Family Offices. ValPro’s startup advisory vertical, Enablers, was the advisor on this transaction.",
+    "url": "https://enablersinvestment.com/fuel-delivery-startup-fuelbuddy-buys-yc-backed-peer-mypetrolpump/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "The most instructive competitive comparison is with FuelBuddy. Both companies operated in the same regulatory environment, but FuelBuddy targeted larger industrial customers (average order: 1,700 litres vs. MyPetrolPump's 300 litres).",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "disproportionately for underfunded operators who could not afford dedicated legal and government relations resources.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "remain smaller regional operators; their current funding status and geographic reach are not confirmed in available sources and should be verified. No major platform incumbent — Indian Oil, BPCL, HPCL — has launched a credible on-demand B2B delivery product at scale. This is the defensibility question that requires honest treatment.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "Founded in 2013 by Nikhil Upadhye, Banshiwala, Vipul Singh and Yeshwanth Reddy, AUS is a game changing venture in the industrial and agricultural asset management space leveraging drone technology.",
+    "url": "https://enablersinvestment.com/fuel-delivery-startup-fuelbuddy-buys-yc-backed-peer-mypetrolpump/",
+    "pass": 3
+   },
+   {
+    "quote": "With the aim of building the future of drones and their applications in the enterprise space, AUS offers high-value engineering solutions to enterprises across GIS (geographic information system) surveying/mapping, industrial inspection and precision agriculture.",
+    "url": "https://enablersinvestment.com/fuel-delivery-startup-fuelbuddy-buys-yc-backed-peer-mypetrolpump/",
+    "pass": 3
+   },
+   {
+    "quote": "The on-demand fuel delivery startup My Petrol Pump offers doorstep delivery of petrol and diesel for passenger vehicles as well as fleet operators. It also fills up diesel generators at large commercial and residential complexes, and at hotels and guesthouses. The company has been financially backed by Venture Highway and Y Combinator.",
+    "url": "https://yourstory.com/companies/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "Urja is a platform that generates real-time insights from industrial machinery with patent-pending sensing and processing technologies.",
+    "url": "https://yourstory.com/companies/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "VahanTag is a vehicle technology company building privacy-first communication, safety and operational management solutions for individuals, businesses and transportation operators.",
+    "url": "https://yourstory.com/companies/mypetrolpump",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "MyPetrolPump: Acquisition History and Rebuild Plan - Startups.RIP",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "Founder Ashish Gupta marking a milestone on LinkedIn — by the time of the FuelBuddy acquisition in May 2021, the company had delivered 5 million litres across three cities but never secured the Series A needed to scale nationally.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "YC acceptance in Summer 2019 — roughly two years after commercial launch — validated the concept but arrived late relative to the regulatory battles already fought and the capital already spent.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "— Tracxn records MyPetrolPump annual revenue as $0, confirming the brand has been fully absorbed into FuelBuddy.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "MyPetrolPump's core product was a doorstep diesel delivery service for B2B customers, operated through a fleet of proprietary refuelling trucks. The trucks were fitted on SUV-sized vehicles, each carrying approximately 950 litres of fuel, and cost roughly Rs 18 lakh each to build.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "MyPetrolPump served the smaller, more fragmented end of B2B — higher-frequency orders, but lower revenue and margin per delivery trip.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "The high-speed diesel (HSD) market in India was cited at the time of acquisition as a $100 billion market, with doorstep HSD delivery estimated to have potential for up to 26% market share — implying a $26 billion addressable opportunity.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "These figures should be treated as directional rather than precise; they reflect the total fuel market, not the subset that would realistically convert to on-demand delivery. The more relevant signal is that FuelBuddy — the acquirer — continued to grow aggressively post-acquisition, suggesting the addressable market was real and large enough to sustain a well-capitalised operator.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "This difference was not merely a customer segment choice — it was a unit economics choice. At 1,700 litres per order, FuelBuddy's delivery cost per litre was materially lower, and its revenue per trip was materially higher. FuelBuddy's model was better suited to attracting the \"long-term investors\" its CEO cited as essential to the business.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "The company sourced fuel from authorised dealers, meaning its gross margin on fuel itself was likely thin — the delivery fee was the primary revenue lever.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "The company never disclosed revenue figures publicly. The $5M GMV figure reported at the time of the seed round in July 2019 represents gross fuel value transacted, not revenue — the delivery fee revenue would have been a fraction of that number.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "The 3x GMV growth in six months is the strongest available signal of product-market fit — it suggests the company had found a repeatable customer acquisition pattern and was accelerating.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "No evidence of a Series A attempt or close exists in public records. The acquisition occurring approximately 22 months after the seed round, with no disclosed Series A, strongly implies the seed capital was insufficient to reach the scale needed for a standalone fundraise.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "FuelBuddy's CEO Gautam Malhotra articulated the structural requirements of the business with precision after the acquisition: \"While entry barriers to this business may seem low, the model requires licensing, technology, financial strength and support of long-term investors to create a large, sustainable and growth-oriented organisation.\"",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "The combined FuelBuddy entity had delivered approximately 40 million litres across 100,000 orders by May 2021. The $100 billion Indian HSD market cited at acquisition is no longer a first-principles argument — it is a demonstrated commercial reality. MyPetrolPump had to convince investors the market existed; a 2026 entrant does not.",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "Fuel delivery startup FuelBuddy has acquired Bengaluru-based MyPetrolPump in a cash and stock deal, the companies said without disclosing the deal value.",
+    "url": "https://www.vccircle.com/fuel-delivery-app-fuelbuddy-buys-peer-mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "Mumbai, May 9 (PTI) App-based fuel delivery platform FuelBuddy on Sunday said it has acquired Bengaluru-based on-demand fuel delivery startup MyPetrolPump, which will provide it access to new geographies and customers.",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "With this acquisition, FuelBuddy will have over 100 refuellers under management, servicing 30 cities and all market segments with a combined delivery volume of nearly 40 million litres along with an experience of nearly 100,000 processed orders. It focuses largely on the bulk category.",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "This acquisition also kicks off the consolidation process in this space and FuelBuddy will be looking at smaller bolt-on acquisitions to further consolidate the industry and create a solid footing for itself, said Malhotra.",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "While entry barriers to this business may seem low, the model requires licensing, technology, financial strength and support of long-term investors to create a large, sustainable and growth oriented-organisation, he said.",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "“We have few more strategic projects lined up which should take shape over the next 3-4 months. Coupled with the MPP acquisition, these strategic projects will lead to huge value creation for all the stakeholders of FuelBuddy,” he added.",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "“As part of this transaction, we are extremely happy to become the largest fuel delivery company serving customers pan India. The combined strengths of the two leading companies in this space opens up new opportunities for us to aggressively go after the USD 100 billion market opportunity.",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "Tier 2, 3 cities account for 44% of land acquisitions, Lucknow, Jaipur lead",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "Budget 2024 Expectations LIVE Updates: What salaried employees, middle class tax payers expect from FM Nirmala Sitharaman in Union Budget 2024-25",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "Zomato IPO’s success shows Indian firms will have access to frictionless capital: SK Narvar",
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "pass": 3
+   },
+   {
+    "quote": "Treis Solutions, which operates an on-demand fuel delivery service called FuelBuddy has acquired Bengaluru-based Y-Combinator backed MyPetrolPump in a cash-and-stock deal. With the deal, FuelBuddy plans to expand into new geographies and onboard customers",
+    "url": "https://enablersinvestment.com/fuel-delivery-startup-fuelbuddy-buys-yc-backed-peer-mypetrolpump/",
+    "pass": 3
+   },
+   {
+    "quote": "PSL has achieved 50X growth in the last four years. The company acquired Pernia’s Pop-Up Shop in 2018 and has offline stores and an online presence. It retails about 1000 designers including Seema Gujral, Tarun Tahiliani, Ridhi Mehra, Torani, Anushree Reddy, Amit Aggarwal, Payal Singhal, Papa Don’t Preach, House of Masaba etc.",
+    "url": "https://enablersinvestment.com/fuel-delivery-startup-fuelbuddy-buys-yc-backed-peer-mypetrolpump/",
+    "pass": 3
+   },
+   {
+    "quote": "The company shall deploy the funds for technology & product development, customer acquisition and team expansion.",
+    "url": "https://enablersinvestment.com/fuel-delivery-startup-fuelbuddy-buys-yc-backed-peer-mypetrolpump/",
+    "pass": 3
+   },
+   {
+    "quote": "The round will help drive the next phase of growth for the company given the significant customer traction and revenues achieved.",
+    "url": "https://enablersinvestment.com/fuel-delivery-startup-fuelbuddy-buys-yc-backed-peer-mypetrolpump/",
+    "pass": 3
+   },
+   {
+    "quote": "ConveGenius enlisted with Enablers in August 2015.",
+    "url": "https://enablersinvestment.com/fuel-delivery-startup-fuelbuddy-buys-yc-backed-peer-mypetrolpump/",
+    "pass": 3
+   },
+   {
+    "quote": "Bite Club, listed on Enablers, raises Pre Series A funding from GrowX Ventures, The Phoenix Fund and Powai Lake Ventures",
+    "url": "https://enablersinvestment.com/fuel-delivery-startup-fuelbuddy-buys-yc-backed-peer-mypetrolpump/",
+    "pass": 3
+   },
+   {
+    "quote": "Bite Club enlisted with Enablers in October 2015.",
+    "url": "https://enablersinvestment.com/fuel-delivery-startup-fuelbuddy-buys-yc-backed-peer-mypetrolpump/",
+    "pass": 3
+   },
+   {
+    "quote": "CivilsDaily enlisted with Enablers in December 2015.",
+    "url": "https://enablersinvestment.com/fuel-delivery-startup-fuelbuddy-buys-yc-backed-peer-mypetrolpump/",
+    "pass": 3
+   },
+   {
+    "quote": "Room On Call enlisted with Enablers in August 2015.",
+    "url": "https://enablersinvestment.com/fuel-delivery-startup-fuelbuddy-buys-yc-backed-peer-mypetrolpump/",
+    "pass": 3
+   },
+   {
+    "quote": "The company has shared that the business revenue has grown 10 times over last year particularly led by the increased demand of the product in the retail channel. Bonhomia has already setup over 60 consumer experience zones across the country and plans to expand the same to more than 150 before the year end, given the strong consumer traction.",
+    "url": "https://enablersinvestment.com/fuel-delivery-startup-fuelbuddy-buys-yc-backed-peer-mypetrolpump/",
+    "pass": 3
+   },
+   {
+    "quote": "Biryani By Kilo enlisted with Enablers in June 2016.",
+    "url": "https://enablersinvestment.com/fuel-delivery-startup-fuelbuddy-buys-yc-backed-peer-mypetrolpump/",
+    "pass": 3
+   },
+   {
+    "quote": "Incorporated in 2017, Cashcow offers a wide array of financial products such as home loans, mortgage loans, personal loans, and credit cards to consumers at their doorstep. It also provides a tech platform to existing and upcoming direct selling agents’ networks.",
+    "url": "https://enablersinvestment.com/fuel-delivery-startup-fuelbuddy-buys-yc-backed-peer-mypetrolpump/",
+    "pass": 3
+   },
+   {
+    "quote": "Mergers and Acquisition",
+    "url": "https://enablersinvestment.com/fuel-delivery-startup-fuelbuddy-buys-yc-backed-peer-mypetrolpump/",
+    "pass": 3
+   },
+   {
+    "quote": "ECS Electronics is an Ahmedabad-based retailer offering certified refurbished and open-box laptops, desktops, LCDs, and accessories with warranty and delivery across India.",
+    "url": "https://yourstory.com/companies/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "Gurgaon based Agnya is an AI platform that provides the user with an ongoing view of their company's culture, its drivers, and employees' psychological productivity.",
+    "url": "https://yourstory.com/companies/mypetrolpump",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "mypetrolpump -indias-first-fuel-delivery-startup-CedCommerce ... — mypetrolpump -indias-first-fuel-delivery-startup-CedCommerce ... CedCommerce PDF https://cedcommerce.com > blog > uploads > 2019/09",
+    "url": "https://cedcommerce.com/blog/wp-content/uploads/2019/09/mypetrolpump-indias-first-fuel-delivery-startup-CedCommerce.pdf?srsltid=AY6E960Nb8_pPkq7Y0kzyIhp4X4P_3Uwh5mn0JrUz7bjqN2TnDyWuFE8",
+    "pass": 3
+   },
+   {
+    "quote": "MyPetrolPump : Acquisition History and Rebuild Plan — MyPetrolPump : Acquisition History and Rebuild Plan Startups.RIP https://startups.rip > Browse > YC S19",
+    "url": "https://startups.rip/company/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "mypetrolpump -indias-first-fuel-delivery-startup-CedCommerce ... — mypetrolpump -indias-first-fuel-delivery-startup-CedCommerce ... CedCommerce PDF https://cedcommerce.com > uploads > blog-PDF > m...",
+    "url": "https://cedcommerce.com/blog/wp-content/uploads/blog-PDF/mypetrolpump-indias-first-fuel-delivery-startup-CedCommerce.pdf?srsltid=AY6E96311SmoShiW8giKxD4n27wY5mtP_FCEBmjcQi9Djs3-xOzjfHar",
+    "pass": 3
+   },
+   {
+    "quote": "Fuel delivery app FuelBuddy buys peer MyPetrolPump — Fuel delivery app FuelBuddy buys peer MyPetrolPump VCCircle https://www.vccircle.com > fuel-deliv...",
+    "url": "https://www.vccircle.com/fuel-delivery-app-fuelbuddy-buys-peer-mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "The Story of India's First Fuel Delivery Startup, My Petrol Pump — The Story of India's First Fuel Delivery Startup, My Petrol Pump IINNSIDE https://iinnside.com > the-success-stor...",
+    "url": "https://iinnside.com/the-success-story-of-indias-first-fuel-delivery-startup-mypetrolpump/",
+    "pass": 3
+   },
+   {
+    "quote": "MyPetrolPump Company Profile Funding & Investors | YourStory — MyPetrolPump Company Profile Funding & Investors | YourStory YourStory.com https://yourstory.com > mypetrolpump",
+    "url": "https://yourstory.com/companies/mypetrolpump",
+    "pass": 3
+   },
+   {
+    "quote": "FuelBuddy acquires MyPetrolPump in an all-cash and stock deal — FuelBuddy acquires MyPetrolPump in an all-cash and stock deal srepublic.in https://srepublic.in > FuelBuddy-acqu...",
+    "url": "https://srepublic.in/FuelBuddy-acquires-MyPetrolPump-in-an-all-cash-and-stock-deal",
+    "pass": 3
+   },
+   {
+    "quote": "MyPetrolPump - 2026 Company Profile & Team - Tracxn — MyPetrolPump - 2026 Company Profile & Team - Tracxn Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/mypetrolpump/__hf1Etgnn1SdXRBlGnk9OVkeeDPUVcKNXq_btwTdAXxI",
+    "pass": 3
+   },
+   {
+    "quote": "MyPetrolPump : On demand fuel delivery service in India — MyPetrolPump : On demand fuel delivery service in India Y Combinator https://www.ycombinator.com > myp...",
+    "url": "https://www.ycombinator.com/companies/mypetrolpump",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Mumbai-based fintech startup Cashcow has raised a seed round led by Astarc Ventures and participation from Yes Bank’s family office, ValPro Capital and a Japanese Fund apart from some HNIs. Enablers, a unit of ValPro was the sole advisor on the deal. The proceeds from the round will be used to increase distribution and strengthen its technology capabilities to capture greater scale.",
+    "url": "https://enablersinvestment.com/fuel-delivery-startup-fuelbuddy-buys-yc-backed-peer-mypetrolpump/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Anirban Ray - MyPetrolPump - LinkedIn Anirban Ray - MyPetrolPump - LinkedIn LinkedIn India https://in.linkedin.com > ...",
+    "url": "https://in.linkedin.com/in/anirban-ray-77818120a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "http:// mypetrolpump .com/ . Home delivery of fuel. Operational ... http:// mypetrolpump .com/ . Home delivery of fuel. Operational ... Facebook https://www.facebook.com > groups > hvkumar > posts",
+    "url": "https://www.facebook.com/groups/hvkumar/posts/10154953394739565/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://mypetrolpump.com/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.enerjump.co.jp/n2858/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/pulse/%E6%97%A5%E6%9C%AC%E3%81%AE%E7%87%83%E6%96%99%E3%83%9D%E3%83%B3%E3%83%97%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E5%B8%82%E5%A0%B42026%E5%B9%B4%E7%89%88-shohin-scale-x1uaf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=51S3HsAx0CQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E6%B2%B9%E3%83%9D%E3%83%B3%E3%83%97",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://petroplan.co.jp/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.japantravel.com/guide/driving-in-japan-how-to-fill-up/59040",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.jcation.com/blog/gas-stations-and-refueling-in-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rent.toyota.co.jp/global_eng/drive/refueling.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=biTxewuMuc4",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://cedcommerce.com/blog/wp-content/uploads/2019/09/mypetrolpump-indias-first-fuel-delivery-startup-CedCommerce.pdf?srsltid=AY6E960Nb8_pPkq7Y0kzyIhp4X4P_3Uwh5mn0JrUz7bjqN2TnDyWuFE8",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://startups.rip/company/mypetrolpump",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cedcommerce.com/blog/wp-content/uploads/blog-PDF/mypetrolpump-indias-first-fuel-delivery-startup-CedCommerce.pdf?srsltid=AY6E96311SmoShiW8giKxD4n27wY5mtP_FCEBmjcQi9Djs3-xOzjfHar",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.vccircle.com/fuel-delivery-app-fuelbuddy-buys-peer-mypetrolpump",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enablersinvestment.com/fuel-delivery-startup-fuelbuddy-buys-yc-backed-peer-mypetrolpump/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yourstory.com/companies/mypetrolpump",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/BharatPetroleumCorporation/videos/bpcl-vendor-development-program/735946687834461/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tracxn.com/d/companies/mypetrolpump/__hf1Etgnn1SdXRBlGnk9OVkeeDPUVcKNXq_btwTdAXxI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://yourstory.com/companies/mypetrolpump",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://startups.rip/company/mypetrolpump",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/mypetrolpump",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://in.linkedin.com/in/anirban-ray-77818120a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/hvkumar/posts/10154953394739565/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Mypetrolpump 日本 導入",
+   "results": [
+    "https://www.enerjump.co.jp/n2858/",
+    "https://jp.linkedin.com/pulse/%E6%97%A5%E6%9C%AC%E3%81%AE%E7%87%83%E6%96%99%E3%83%9D%E3%83%B3%E3%83%97%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E5%B8%82%E5%A0%B42026%E5%B9%B4%E7%89%88-shohin-scale-x1uaf",
+    "https://www.youtube.com/watch?v=51S3HsAx0CQ",
+    "https://ja.wikipedia.org/wiki/%E7%9F%B3%E6%B2%B9%E3%83%9D%E3%83%B3%E3%83%97",
+    "https://www.facebook.com/rohit.rathiya.1029/posts/overhead-fuel-dispenser-technology-japan/1088861419891510/",
+    "https://www.kyoto-tmc.co.jp/company/history/",
+    "https://newscast.jp/news/7822419",
+    "https://www.groovyjapan.com/en/petrol-station-in-japan/",
+    "https://www.reuters.com/business/energy/japan-pm-takaichi-says-government-raise-target-gasoline-price-reduce-subsidies-2026-10-29/",
+    "https://www.mypetrolpump.in/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Mypetrolpump 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://petroplan.co.jp/profile/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 1
+  },
+  {
+   "query": "Mypetrolpump Japan",
+   "results": [
+    "https://en.japantravel.com/guide/driving-in-japan-how-to-fill-up/59040",
+    "https://en.jcation.com/blog/gas-stations-and-refueling-in-japan/",
+    "https://rent.toyota.co.jp/global_eng/drive/refueling.html",
+    "https://www.youtube.com/watch?v=biTxewuMuc4",
+    "https://drive-japan-license.com/blog/gas-stations-japan-full-service-self-service/",
+    "https://www.facebook.com/61553251670104/videos/gas-station-in-japan-only-in-japan-this-type-of-service-amazing-japan-japanlife/1770699260306797/",
+    "https://www.groovyjapan.com/en/petrol-station-in-japan/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mypetrolpump manufacturing customer case study",
+   "results": [
+    "https://cedcommerce.com/blog/wp-content/uploads/2019/09/mypetrolpump-indias-first-fuel-delivery-startup-CedCommerce.pdf?srsltid=AY6E960Nb8_pPkq7Y0kzyIhp4X4P_3Uwh5mn0JrUz7bjqN2TnDyWuFE8",
+    "https://startups.rip/company/mypetrolpump",
+    "https://cedcommerce.com/blog/wp-content/uploads/blog-PDF/mypetrolpump-indias-first-fuel-delivery-startup-CedCommerce.pdf?srsltid=AY6E96311SmoShiW8giKxD4n27wY5mtP_FCEBmjcQi9Djs3-xOzjfHar",
+    "https://www.vccircle.com/fuel-delivery-app-fuelbuddy-buys-peer-mypetrolpump",
+    "https://iinnside.com/the-success-story-of-indias-first-fuel-delivery-startup-mypetrolpump/",
+    "https://yourstory.com/2020/01/startup-pepfuels-diesel-delivery-iot-dispenser-indian-oil",
+    "https://energy.economictimes.indiatimes.com/news/oil-and-gas/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrolpump/82514201",
+    "https://yhmucpdfovxjojug.quora.com/How-MyPetrolPump-is-delivering-fuels-at-your-doorstep-MyPetrolPump-is-a-Bangalore-based-startup-that-is-like-Swiggy-for",
+    "https://www.siliconindia.com/startup/startup-funding/iot-based-fuelbuddy-acquires-fuel-delivery-startup-mypetrolpump-nwid-27837.html",
+    "https://www.casestudies.com/company/cedcommerce/case-study/mypetrolpump-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Mypetrolpump white label OR reseller OR partner program",
+   "results": [
+    "https://www.sknarvar.com/press/fuelbuddy-acquires-on-demand-fuel-delivery-startup-mypetrol-pump",
+    "https://enablersinvestment.com/fuel-delivery-startup-fuelbuddy-buys-yc-backed-peer-mypetrolpump/",
+    "https://yourstory.com/companies/mypetrolpump",
+    "https://www.facebook.com/BharatPetroleumCorporation/videos/bpcl-vendor-development-program/735946687834461/",
+    "https://srepublic.in/FuelBuddy-acquires-MyPetrolPump-in-an-all-cash-and-stock-deal",
+    "https://www.sknarvar.com/press/fuel-delivery-startup-fuelbuddy-buys-yc-backed-peer-mypetrolpump",
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Mypetrolpump founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/mypetrolpump/__hf1Etgnn1SdXRBlGnk9OVkeeDPUVcKNXq_btwTdAXxI",
+    "https://yourstory.com/companies/mypetrolpump",
+    "https://startups.rip/company/mypetrolpump",
+    "https://www.ycombinator.com/companies/mypetrolpump",
+    "https://pitchbook.com/profiles/company/279468-82",
+    "https://entrackr.com/2019/07/indias-first-fuel-delivery-startup-mypetrolpump-raises-seed-round-from-y-combinator/",
+    "https://yourstory.com/2019/08/mypetrolpump-venture-highway-y-combinator-seed-funding",
+    "https://www.sknarvar.com/press/fuel-delivery-startup-fuelbuddy-buys-yc-backed-peer-mypetrolpump",
+    "https://in.linkedin.com/in/ashishmdh",
+    "https://getlatka.com/companies/mypetrolpump"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Mypetrolpump",
+   "results": [
+    "https://note.com/contest/創作大賞2026",
+    "https://note.com/fab_kanano",
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/eager_tiger5557",
+    "https://note.com/ochyai/n/n7a1dbd68c8fa",
+    "https://note.com/nyapuca/n/ne35919f9df1c"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Mypetrolpump",
+   "results": [
+    "https://x.com/ians_india/status/2036001693406826899",
+    "https://x.com/DCLahore/status/1463738649703555079",
+    "https://x.com/IndianOilcl/status/2101325528787820626",
+    "https://x.com/surya_14kumar/status/424130915074195456",
+    "https://x.com/thecableng/status/2120158317074862442",
+    "https://x.com/law_trend/status/2125838757106794900",
+    "https://x.com/LVReddy73/status/2036642685034066249",
+    "https://x.com/PakWheels/status/2029451852694335848",
+    "https://x.com/HPCL/status/1452331489434247168",
+    "https://x.com/hashtag/MyPetrolPump"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com Mypetrolpump",
+   "results": [
+    "https://in.linkedin.com/in/ashishmdh",
+    "https://in.linkedin.com/in/anirban-ray-77818120a",
+    "https://in.linkedin.com/in/dubealok",
+    "https://in.linkedin.com/in/azhar-khan-12282218",
+    "https://in.linkedin.com/in/varun-s-singh",
+    "https://www.linkedin.com/pulse/top-10-fuel-delivery-apps-india-2026-smarthertechnologies-mxqtc",
+    "https://www.linkedin.com/in/yash-ramani7",
+    "https://in.linkedin.com/in/neil-dev-",
+    "https://in.linkedin.com/in/harshit-maheshwari01",
+    "https://www.linkedin.com/company/my-fuel-pump-limited"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Mypetrolpump",
+   "results": [
+    "https://www.facebook.com/groups/hvkumar/posts/10154953394739565/",
+    "https://www.facebook.com/myfuelpump.asia/posts/history-in-the-making-my-fuel-pump-has-officially-started-collecting-fuel-direct/1167571678711663/",
+    "https://www.facebook.com/p/Petrol-Home-Delivery-Nepal-100067364286653/",
+    "https://www.facebook.com/myfuelpump.asia/posts/myfuelpump-is-the-first-iot-enabled-on-demand-fuel-delivery-platform-in-banglade/611063580610351/",
+    "https://www.facebook.com/groups/297885991650846/posts/1037494671023304/",
+    "https://www.facebook.com/groups/892826021048389/posts/2730033877327585/",
+    "https://www.facebook.com/groups/394391140895662/posts/2561098567558231/",
+    "https://www.facebook.com/groups/mk1citisa/posts/8184442295013786/",
+    "https://www.facebook.com/groups/892826021048389/posts/2498713373792971/",
+    "https://www.facebook.com/myfuelpump.asia/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Mypetrolpump note 社長",
+   "results": [
+    "https://note.com/leotimez555/n/nca1928fa0c90",
+    "https://www.mypetrolpump.in/",
+    "https://www.cbinsights.com/company/mypetrolpump/people",
+    "https://npb.mypetrolpump.in/",
+    "https://www.f6s.com/company/mypetrolpump",
+    "https://tracxn.com/d/companies/mypetrolpump/__hf1Etgnn1SdXRBlGnk9OVkeeDPUVcKNXq_btwTdAXxI",
+    "https://pitchbook.com/profiles/company/277520-05",
+    "https://yourstory.com/video/ashish-gupta-explains-how-mypetrolpump-has-massive"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Mypetrolpump X 投稿",
+   "results": [
+    "https://www.instagram.com/petrolpunx/",
+    "https://x.com/knowyourmeme/status/1921981592152461804",
+    "https://www.facebook.com/ZeeNewsEnglish/posts/from-instagram-reels-to-x-formerly-twitter-threads-vehicle-owners-are-posting-vi/1485238583643602/",
+    "https://www.media.io/ai/explore/zone/petrol-pump-ai-photo-editing-prompt",
+    "https://x.com/hashtag/petrolpump",
+    "https://x.com/Dailypostforu/status/2115294881606455611",
+    "https://www.instagram.com/popular/petrol-pump-opening-reels-inspiration/",
+    "https://x.com/Dailypostforu/status/2115294881606455611/video/1",
+    "https://x.com/MyPetrolpump",
+    "https://x.com/hashtag/MyPetrolPump"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）"
+ }
+}

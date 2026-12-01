@@ -1,0 +1,1850 @@
+{
+ "name": "Axle",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T07:32:42.100468+00:00",
+ "official_url": "https://axle.insure",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Axle has expanded its insurance data platform to include renters insurance. This update enables partners to instantly verify renters policies in real time — improving compliance, reducing manual work, and enhancing the tenant onboarding experience.",
+    "url": "https://www.axle.insure/",
+    "pass": 1
+   },
+   {
+    "quote": "This month we're excited to announce the launch of Axle support for a new policy type - flood insurance, and we’re highlighting major improvements to the Axle Dashboard experience for our monitoring customers.",
+    "url": "https://www.axle.insure/",
+    "pass": 1
+   },
+   {
+    "quote": "Axle now offers wide-release support for Flood Insurance policies, enabling partners to securely verify coverage in seconds, reduce manual processes, and integrate seamlessly into existing workflows.",
+    "url": "https://www.axle.insure/",
+    "pass": 1
+   },
+   {
+    "quote": "Determining whether a policy meets your requirements is manual, error-prone, and slow.",
+    "url": "https://www.axle.insure/",
+    "pass": 1
+   },
+   {
+    "quote": "In the three months prior to using the solution, my service loaner department was exposed to over $20,000 in repairing damages due to customers not having either valid insurance coverage or a policy with adequate coverage. Since implementing the Axle integration, we have brought that down to $0.",
+    "url": "https://www.axle.insure/",
+    "pass": 1
+   },
+   {
+    "quote": "Next generation insurance tracking that will decrease your cost and increase premiums written while staying more compliant than ever",
+    "url": "https://www.axle.insure/",
+    "pass": 1
+   },
+   {
+    "quote": "Prevent an industry average $82K unrecovered loss per year by instantly verifying insurance prior to rental.",
+    "url": "https://www.axle.insure/",
+    "pass": 1
+   },
+   {
+    "quote": "Protect your business from costly legal claims by instantly verifying that employee coverage meets company standards before they ever hit the road.",
+    "url": "https://www.axle.insure/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect account or upload proof of insurance",
+    "url": "https://www.axle.insure/",
+    "pass": 1
+   },
+   {
+    "quote": "As an alternative, users who are unable to login can upload an insurance card or declarations page to be processed by Axle's Document AI .",
+    "url": "https://www.axle.insure/",
+    "pass": 1
+   },
+   {
+    "quote": "As an alternative, users who are unable to login can upload an insurance card or declarations page to be processed by Axle's Document AI.",
+    "url": "https://www.axle.insure/",
+    "pass": 1
+   },
+   {
+    "quote": "Operators and Product teams",
+    "url": "https://www.axle.insure/",
+    "pass": 1
+   },
+   {
+    "quote": "At Axle, we offer tailored insurance verification solutions that integrate seamlessly with enterprise-level systems. Upholding the highest standards of data security and privacy, we provide dedicated support and scalable services designed to meet the complex needs of large organizations. Partner with us for a commitment to security, privacy, and unwavering support.",
+    "url": "https://www.axle.insure/",
+    "pass": 1
+   },
+   {
+    "quote": "Axle has expanded its insurance data platform to include renters insurance. This update enables partners to instantly verify renters policies in real time — improving compliance, reducing manual work, and enhancing the tenant onboarding experience.",
+    "url": "https://www.axle.insure/solutions/rental-car",
+    "pass": 1
+   },
+   {
+    "quote": "This month we're excited to announce the launch of Axle support for a new policy type - flood insurance, and we’re highlighting major improvements to the Axle Dashboard experience for our monitoring customers.",
+    "url": "https://www.axle.insure/solutions/rental-car",
+    "pass": 1
+   },
+   {
+    "quote": "Axle now offers wide-release support for Flood Insurance policies, enabling partners to securely verify coverage in seconds, reduce manual processes, and integrate seamlessly into existing workflows.",
+    "url": "https://www.axle.insure/solutions/rental-car",
+    "pass": 1
+   },
+   {
+    "quote": "Prevent an industry average $82K unrecovered loss per year by instantly verifying insurance prior to rental.",
+    "url": "https://www.axle.insure/solutions/rental-car",
+    "pass": 1
+   },
+   {
+    "quote": "Your fleet, protected",
+    "url": "https://www.axle.insure/solutions/rental-car",
+    "pass": 1
+   },
+   {
+    "quote": ">35% of drivers are uninsured or missing full coverage. Axle's powerful verification and validation engine will help identify renters who are not properly covered.",
+    "url": "https://www.axle.insure/solutions/rental-car",
+    "pass": 1
+   },
+   {
+    "quote": "Increase protection plan sales.",
+    "url": "https://www.axle.insure/solutions/rental-car",
+    "pass": 1
+   },
+   {
+    "quote": "Offer protection plans by educating customers who have missing or insufficient coverage.",
+    "url": "https://www.axle.insure/solutions/rental-car",
+    "pass": 1
+   },
+   {
+    "quote": "Improve customer experience.",
+    "url": "https://www.axle.insure/solutions/rental-car",
+    "pass": 1
+   },
+   {
+    "quote": "At Drivo, we take pride in exceptional customer service and a hassle-free rental experience. Requiring proof of full coverage insurance can be challenging, but working with Axle for the past year has significantly increased customer satisfaction and decreased losses.",
+    "url": "https://www.axle.insure/solutions/rental-car",
+    "pass": 1
+   },
+   {
+    "quote": "Verify policy status and access comprehensive coverage information to reduce risk and speed up processes.",
+    "url": "https://www.axle.insure/solutions/rental-car",
+    "pass": 1
+   },
+   {
+    "quote": "Already have a document workflow? Seamlessly fit standardized, verified insurance data into your existing processes.",
+    "url": "https://www.axle.insure/solutions/rental-car",
+    "pass": 1
+   },
+   {
+    "quote": "Axle has expanded its insurance data platform to include renters insurance. This update enables partners to instantly verify renters policies in real time — improving compliance, reducing manual work, and enhancing the tenant onboarding experience.",
+    "url": "https://www.axle.insure/solutions/loaner-courtesy-car",
+    "pass": 1
+   },
+   {
+    "quote": "This month we're excited to announce the launch of Axle support for a new policy type - flood insurance, and we’re highlighting major improvements to the Axle Dashboard experience for our monitoring customers.",
+    "url": "https://www.axle.insure/solutions/loaner-courtesy-car",
+    "pass": 1
+   },
+   {
+    "quote": "Axle now offers wide-release support for Flood Insurance policies, enabling partners to securely verify coverage in seconds, reduce manual processes, and integrate seamlessly into existing workflows.",
+    "url": "https://www.axle.insure/solutions/loaner-courtesy-car",
+    "pass": 1
+   },
+   {
+    "quote": "Prevent an industry average $62 unrecovered loss per vehicle per month by instantly verifying insurance for your loaner fleet.",
+    "url": "https://www.axle.insure/solutions/loaner-courtesy-car",
+    "pass": 1
+   },
+   {
+    "quote": "Protection without sacrificing speed",
+    "url": "https://www.axle.insure/solutions/loaner-courtesy-car",
+    "pass": 1
+   },
+   {
+    "quote": ">35% of drivers are uninsured or missing full coverage. Axle's powerful verification and validation engine will help identify renters who are not properly covered.",
+    "url": "https://www.axle.insure/solutions/loaner-courtesy-car",
+    "pass": 1
+   },
+   {
+    "quote": "Speed up manual review processes.",
+    "url": "https://www.axle.insure/solutions/loaner-courtesy-car",
+    "pass": 1
+   },
+   {
+    "quote": "Improve customer experience.",
+    "url": "https://www.axle.insure/solutions/loaner-courtesy-car",
+    "pass": 1
+   },
+   {
+    "quote": "In the three months prior to using the solution, my service loaner department was exposed to over $20,000 in repairing damages due to customers not having either valid insurance coverage or a policy with adequate coverage. Since implementing the Axle integration, we have brought that down to $0.",
+    "url": "https://www.axle.insure/solutions/loaner-courtesy-car",
+    "pass": 1
+   },
+   {
+    "quote": "Verify policy status and access comprehensive coverage information to reduce risk and speed up processes.",
+    "url": "https://www.axle.insure/solutions/loaner-courtesy-car",
+    "pass": 1
+   },
+   {
+    "quote": "Already have a document workflow? Seamlessly fit standardized, verified insurance data into your existing processes.",
+    "url": "https://www.axle.insure/solutions/loaner-courtesy-car",
+    "pass": 1
+   },
+   {
+    "quote": "Axle has expanded its insurance data platform to include renters insurance. This update enables partners to instantly verify renters policies in real time — improving compliance, reducing manual work, and enhancing the tenant onboarding experience.",
+    "url": "https://www.axle.insure/solutions/dealership-sales",
+    "pass": 1
+   },
+   {
+    "quote": "This month we're excited to announce the launch of Axle support for a new policy type - flood insurance, and we’re highlighting major improvements to the Axle Dashboard experience for our monitoring customers.",
+    "url": "https://www.axle.insure/solutions/dealership-sales",
+    "pass": 1
+   },
+   {
+    "quote": "Axle now offers wide-release support for Flood Insurance policies, enabling partners to securely verify coverage in seconds, reduce manual processes, and integrate seamlessly into existing workflows.",
+    "url": "https://www.axle.insure/solutions/dealership-sales",
+    "pass": 1
+   },
+   {
+    "quote": "Verify policy status and access comprehensive coverage information to reduce risk and speed up processes.",
+    "url": "https://www.axle.insure/solutions/dealership-sales",
+    "pass": 1
+   },
+   {
+    "quote": "Already have a document workflow? Seamlessly fit standardized, verified insurance data into your existing processes.",
+    "url": "https://www.axle.insure/solutions/dealership-sales",
+    "pass": 1
+   },
+   {
+    "quote": "Axle has expanded its insurance data platform to include renters insurance. This update enables partners to instantly verify renters policies in real time — improving compliance, reducing manual work, and enhancing the tenant onboarding experience.",
+    "url": "https://www.axle.insure/solutions/insurance-tracking",
+    "pass": 1
+   },
+   {
+    "quote": "This month we're excited to announce the launch of Axle support for a new policy type - flood insurance, and we’re highlighting major improvements to the Axle Dashboard experience for our monitoring customers.",
+    "url": "https://www.axle.insure/solutions/insurance-tracking",
+    "pass": 1
+   },
+   {
+    "quote": "Axle now offers wide-release support for Flood Insurance policies, enabling partners to securely verify coverage in seconds, reduce manual processes, and integrate seamlessly into existing workflows.",
+    "url": "https://www.axle.insure/solutions/insurance-tracking",
+    "pass": 1
+   },
+   {
+    "quote": "Next generation insurance tracking that will decrease your cost and increase premiums written while staying more compliant than ever",
+    "url": "https://www.axle.insure/solutions/insurance-tracking",
+    "pass": 1
+   },
+   {
+    "quote": "Elimate expensive outbound agent and carrier phone calls, sorting paper, and error prone manual reviews and dramatically cut cost to serve with Axle’s real-time verification and continuous monitoring.",
+    "url": "https://www.axle.insure/solutions/insurance-tracking",
+    "pass": 1
+   },
+   {
+    "quote": "Improve customer experience.",
+    "url": "https://www.axle.insure/solutions/insurance-tracking",
+    "pass": 1
+   },
+   {
+    "quote": "Verify policy status and access comprehensive coverage information to reduce risk and speed up processes.",
+    "url": "https://www.axle.insure/solutions/insurance-tracking",
+    "pass": 1
+   },
+   {
+    "quote": "Already have a document workflow? Seamlessly fit standardized, verified insurance data into your existing processes.",
+    "url": "https://www.axle.insure/solutions/insurance-tracking",
+    "pass": 1
+   },
+   {
+    "quote": "Axle has expanded its insurance data platform to include renters insurance. This update enables partners to instantly verify renters policies in real time — improving compliance, reducing manual work, and enhancing the tenant onboarding experience.",
+    "url": "https://www.axle.insure/solutions/mortgage-origination",
+    "pass": 1
+   },
+   {
+    "quote": "This month we're excited to announce the launch of Axle support for a new policy type - flood insurance, and we’re highlighting major improvements to the Axle Dashboard experience for our monitoring customers.",
+    "url": "https://www.axle.insure/solutions/mortgage-origination",
+    "pass": 1
+   },
+   {
+    "quote": "Axle now offers wide-release support for Flood Insurance policies, enabling partners to securely verify coverage in seconds, reduce manual processes, and integrate seamlessly into existing workflows.",
+    "url": "https://www.axle.insure/solutions/mortgage-origination",
+    "pass": 1
+   },
+   {
+    "quote": "Instantly verify insurance prior to close",
+    "url": "https://www.axle.insure/solutions/mortgage-origination",
+    "pass": 1
+   },
+   {
+    "quote": "30% of policies are opened without a lienholder. Speed up close by providing real-time feedback if the borrowers policy is missing requirements.",
+    "url": "https://www.axle.insure/solutions/mortgage-origination",
+    "pass": 1
+   },
+   {
+    "quote": "Verify policy status and access comprehensive coverage information to reduce risk and speed up processes.",
+    "url": "https://www.axle.insure/solutions/mortgage-origination",
+    "pass": 1
+   },
+   {
+    "quote": "Already have a document workflow? Seamlessly fit standardized, verified insurance data into your existing processes.",
+    "url": "https://www.axle.insure/solutions/mortgage-origination",
+    "pass": 1
+   },
+   {
+    "quote": "Axle has expanded its insurance data platform to include renters insurance. This update enables partners to instantly verify renters policies in real time — improving compliance, reducing manual work, and enhancing the tenant onboarding experience.",
+    "url": "https://www.axle.insure/about",
+    "pass": 1
+   },
+   {
+    "quote": "This month we're excited to announce the launch of Axle support for a new policy type - flood insurance, and we’re highlighting major improvements to the Axle Dashboard experience for our monitoring customers.",
+    "url": "https://www.axle.insure/about",
+    "pass": 1
+   },
+   {
+    "quote": "Axle now offers wide-release support for Flood Insurance policies, enabling partners to securely verify coverage in seconds, reduce manual processes, and integrate seamlessly into existing workflows.",
+    "url": "https://www.axle.insure/about",
+    "pass": 1
+   },
+   {
+    "quote": "Axle’s worker agents navigate systems and interpret unstructured data at scale, connecting siloed insurance data to the economy.",
+    "url": "https://www.axle.insure/about",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "We've partnered with hundreds of companies across automotive, home, renters and beyond to transform their industry and we'd love to hear what you're building and how we can help you achieve you goals.",
+    "url": "https://www.axle.insure/",
+    "pass": 1
+   },
+   {
+    "quote": "Operators and Product teams",
+    "url": "https://www.axle.insure/",
+    "pass": 1
+   },
+   {
+    "quote": "Backed by top venture funds and operators",
+    "url": "https://www.axle.insure/about",
+    "pass": 1
+   },
+   {
+    "quote": "Operators and Product teams",
+    "url": "https://www.axle.insure/product/axle-for-platforms",
+    "pass": 1
+   },
+   {
+    "quote": "QINGDAO GMB AUTOMOTIVE CO., LTD.",
+    "url": "https://www.gmb.jp/en/product/axle/",
+    "pass": 3
+   },
+   {
+    "quote": "HANGZHOU GMB AUTOMOTIVE CO.,LTD.",
+    "url": "https://www.gmb.jp/en/product/axle/",
+    "pass": 3
+   },
+   {
+    "quote": "GMB AUTOMOTIVE(NANTONG) CO.,LTD",
+    "url": "https://www.gmb.jp/en/product/axle/",
+    "pass": 3
+   },
+   {
+    "quote": "GMB RUS AUTOMOTIVE LLC.",
+    "url": "https://www.gmb.jp/en/product/axle/",
+    "pass": 3
+   },
+   {
+    "quote": "GMB AUTOMOTIVE INDIACHENNAI PVT. LTD.",
+    "url": "https://www.gmb.jp/en/product/axle/",
+    "pass": 3
+   },
+   {
+    "quote": "In the development and manufacturing of wheel bearings, strength, sealing, and temperature are crucial factors. To achieve high quality and low cost, GMB has implemented various innovations in the manufacturing and processing stages.",
+    "url": "https://www.gmb.jp/en/product/axle/",
+    "pass": 3
+   },
+   {
+    "quote": "Bearings support the weight of the shaft, as well as the load placed on the shaft, while keeping the axis of the rotating element fixed in a predetermined position. They play a role in reducing energy loss and heat generation caused by friction during shaft rotation.",
+    "url": "https://www.gmb.jp/en/product/axle/",
+    "pass": 3
+   },
+   {
+    "quote": "While GMB supplies single ball bearings to automotive manufacturers worldwide, it holds a significant share in the Korean market, covering over 20% of the three major mass-produced vehicles there. GMB's single ball bearing parts are widely used in vehicles around the globe.",
+    "url": "https://www.gmb.jp/en/product/axle/",
+    "pass": 3
+   },
+   {
+    "quote": "HANGZHOU GMB AUTOMOTIVE CO., LTD.",
+    "url": "https://www.gmb.jp/en/product/axle/",
+    "pass": 3
+   },
+   {
+    "quote": "GMB AUTOMOTIVE NANTONG CO., LTD.",
+    "url": "https://www.gmb.jp/en/product/axle/",
+    "pass": 3
+   },
+   {
+    "quote": "Global automotive manufacturing company uses Teamcenter to establish and achieve product cost targets | Siemens",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-american-axle/",
+    "pass": 3
+   },
+   {
+    "quote": "Global automotive manufacturing company uses Teamcenter to establish and achieve product cost targets",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-american-axle/",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Digital Industries Software solution enables American Axle &amp; Manufacturing to optimize design and product development costs",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-american-axle/",
+    "pass": 3
+   },
+   {
+    "quote": "American Axle & Manufacturing",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-american-axle/",
+    "pass": 3
+   },
+   {
+    "quote": "American Axle & Manufacturing is a global leader in the design, engineering, validation and manufacturing of driveline, metal forming, powertrain and casting technologies for commercial and industrial automotive markets.",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-american-axle/",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive & transportation",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-american-axle/",
+    "pass": 3
+   },
+   {
+    "quote": "Surya Chiravuri, Senior Manager, Value Analysis and Value Engineering, American Axle & Manufacturing",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-american-axle/",
+    "pass": 3
+   },
+   {
+    "quote": "AAM competes with a variety of independent suppliers and distributors. Technology, design, quality and cost are the primary elements of competition in this industry segment. In addition to traditional competitors in the automotive sector, the trend towards advanced electronic integration has increased the level of new market entrants, including technology companies.",
+    "url": "https://resources.sw.siemens.com/en-US/case-study-american-axle/",
+    "pass": 3
+   },
+   {
+    "quote": "American Axle & Manufacturing",
+    "url": "https://ansys.synopsys.com/resource-center/case-study/aam",
+    "pass": 3
+   },
+   {
+    "quote": "Dauch Corporation – Formerly American Axle and Manufacturing (AAM)",
+    "url": "https://ansys.synopsys.com/resource-center/case-study/aam",
+    "pass": 3
+   },
+   {
+    "quote": "Since the publishing of this case study, AAM has become Dauch Corporation. This case study reflects the work completed under the AAM and Ansys collaboration",
+    "url": "https://ansys.synopsys.com/resource-center/case-study/aam",
+    "pass": 3
+   },
+   {
+    "quote": "AAM Leverages Ansys ConceptEV Software to Drive Automotive Innovation in Electric Driveline Technology",
+    "url": "https://ansys.synopsys.com/resource-center/case-study/aam",
+    "pass": 3
+   },
+   {
+    "quote": "An AAM engineer using Ansys ConceptEV software to drive automotive innovation in electric driveline technology.",
+    "url": "https://ansys.synopsys.com/resource-center/case-study/aam",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: American Axle Manufacturing - YouTube",
+    "url": "https://www.youtube.com/watch?v=Tj1IkHC8I9Y",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: American Axle Manufacturing",
+    "url": "https://www.youtube.com/watch?v=Tj1IkHC8I9Y",
+    "pass": 3
+   },
+   {
+    "quote": "Jeff Bryngelson of American Axle explains how a large manufacturing firm made the migration to Lync with the help of AudioCodes",
+    "url": "https://www.youtube.com/watch?v=Tj1IkHC8I9Y",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced Course Part 2: The Mechanics of Rollover - Swing Axles, the Truth About Roll and Roll Centers [Automotive Kinematics Lecture No. 17]｜J.J.Kinetickler",
+    "url": "https://note.com/regal_snake802/n/n03d222cc6a16?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced Course Part 2: The Mechanics of Rollover - Swing Axles, the Truth About Roll and Roll Centers [Automotive Kinematics Lecture No. 17]",
+    "url": "https://note.com/regal_snake802/n/n03d222cc6a16?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "from the Czech manufacturer, and it is a suspension that still retains the",
+    "url": "https://note.com/regal_snake802/n/n03d222cc6a16?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "to prevent rollover caused by the jacking phenomenon.",
+    "url": "https://note.com/regal_snake802/n/n03d222cc6a16?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This allows for compatibility with the subtle design differences between manufacturers.",
+    "url": "https://note.com/jroad_cycling/n/n2d2afe56a11c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This allows it to accommodate the subtle design differences of each manufacturer, creating a configuration that can support",
+    "url": "https://note.com/jroad_cycling/n/n0eb6e2ffa0c7?hl=en",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Instantly access insurance data from the carrier.",
+    "url": "https://www.axle.insure/",
+    "pass": 1
+   },
+   {
+    "quote": "Instantly access insurance data directly from the carrier.",
+    "url": "https://www.axle.insure/",
+    "pass": 1
+   },
+   {
+    "quote": "Accessing policy data across hundreds of carriers, portals, and systems is painfully manual.",
+    "url": "https://www.axle.insure/",
+    "pass": 1
+   },
+   {
+    "quote": "Users connect their insurance account by entering their login information - just like they would with their carrier.",
+    "url": "https://www.axle.insure/",
+    "pass": 1
+   },
+   {
+    "quote": "Login with their carrier",
+    "url": "https://www.axle.insure/",
+    "pass": 1
+   },
+   {
+    "quote": "Axle's verification agents look up the policy directly with the carrier or allow users to link their insurance account by entering their login information - just like they would with their carrier.",
+    "url": "https://www.axle.insure/",
+    "pass": 1
+   },
+   {
+    "quote": "Reduce the time advisors spend digging through declarations pages or calling the carrier by 90%.",
+    "url": "https://www.axle.insure/solutions/loaner-courtesy-car",
+    "pass": 1
+   },
+   {
+    "quote": "Catch non-compliant policies and accurately place insurance though structured data and real-time mid term updates directly from the carrier, and next-generation Document AI",
+    "url": "https://www.axle.insure/solutions/insurance-tracking",
+    "pass": 1
+   },
+   {
+    "quote": "Elimate expensive outbound agent and carrier phone calls, sorting paper, and error prone manual reviews and dramatically cut cost to serve with Axle’s real-time verification and continuous monitoring.",
+    "url": "https://www.axle.insure/solutions/insurance-tracking",
+    "pass": 1
+   },
+   {
+    "quote": "Ball bearings are the most representative type of rolling bearings. Both the inner and outer rings have arc-shaped grooves on the tracks, which can carry radial loads, thrust loads, and a combination of the two. Due to their simple structure, they can achieve high precision and are well-suited for high-speed rotation applications.",
+    "url": "https://www.gmb.jp/en/product/axle/",
+    "pass": 3
+   },
+   {
+    "quote": "axle ai Revenue 2024: $6.2M Est., $1.1M Raised",
+    "url": "https://getlatka.com/companies/axle-ai",
+    "pass": 3
+   },
+   {
+    "quote": "revenue, valuation & funding",
+    "url": "https://getlatka.com/companies/axle-ai",
+    "pass": 3
+   },
+   {
+    "quote": "axle ai has not published its revenue. GetLatka estimates it at about $6.2M a year (October 2024).",
+    "url": "https://getlatka.com/companies/axle-ai",
+    "pass": 3
+   },
+   {
+    "quote": "All 3 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/axle-ai",
+    "pass": 3
+   },
+   {
+    "quote": "axle ai CEO, founders & employees",
+    "url": "https://getlatka.com/companies/axle-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Sam Bogoch founded axle ai in 2012 and runs it as CEO. axle ai had 27 employees (December 2024, LinkedIn), down from 34 a year earlier.",
+    "url": "https://getlatka.com/companies/axle-ai",
+    "pass": 3
+   },
+   {
+    "quote": "What is axle ai's revenue?",
+    "url": "https://getlatka.com/companies/axle-ai",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates axle ai's revenue at about",
+    "url": "https://getlatka.com/companies/axle-ai",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does axle ai have?",
+    "url": "https://getlatka.com/companies/axle-ai",
+    "pass": 3
+   },
+   {
+    "quote": "employees in December 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/axle-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/axle-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/axle-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Axle connects fragmented carrier systems into a single API that software and AI agents can use to verify, update, and monitor policies. It now clears more than $100B in coverage annually for over 4,000 customers, including",
+    "url": "https://dealroom.co/news/144384-axle-raises-17-5m-to-make-insurance-programmable/",
+    "pass": 3
+   },
+   {
+    "quote": "Insurance is an $8.3 trillion backbone of the economy — needed to buy a car, close a mortgage, or rent a vehicle — yet businesses still verify policies by fax and phone. Unlike banking and credit, insurance has no common ledger; a single large carrier can run 15 or more separate policy systems.",
+    "url": "https://dealroom.co/news/144384-axle-raises-17-5m-to-make-insurance-programmable/",
+    "pass": 3
+   },
+   {
+    "quote": "Axle will use the capital to hire across engineering and go-to-market, expanding its clearinghouse to more than 50 segments spanning home, auto, renters, commercial, and specialty insurance. It also plans to deepen direct relationships with carriers that use Axle as a governed gateway.",
+    "url": "https://dealroom.co/news/144384-axle-raises-17-5m-to-make-insurance-programmable/",
+    "pass": 3
+   },
+   {
+    "quote": "Chart of the day: Since 2020, companies founded by informatics olympiad medalists reach $100M revenue far more often than YC companies",
+    "url": "https://dealroom.co/news/144384-axle-raises-17-5m-to-make-insurance-programmable/",
+    "pass": 3
+   },
+   {
+    "quote": "India tops global IPO market as Jio's $3.27B listing leads $4.9B October",
+    "url": "https://dealroom.co/news/144384-axle-raises-17-5m-to-make-insurance-programmable/",
+    "pass": 3
+   },
+   {
+    "quote": "It swings (oscillates) at an angle as shown by the red double-headed arrow in the diagram.",
+    "url": "https://note.com/regal_snake802/n/n03d222cc6a16?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Since this is merely changing the appearance by replacing a part of the surface extracted as an image file with another image, it should be impossible to change the position of the tires or the number of tires. Therefore, originally, a 3-axle Canter cannot be created even by utilizing texture modification.",
+    "url": "https://note.com/tanaka_dekotora/n/n2f143d5a51e8?hl=en",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Real-time notifications via slack, email, or webhook when policies change.",
+    "url": "https://www.axle.insure/",
+    "pass": 1
+   },
+   {
+    "quote": "Axle's monitoring agent sends real-time notifications via Slack, email, or webhook when policies change.",
+    "url": "https://www.axle.insure/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time notifications via Slack, email, or webhook when policies change and use Axle's Validation Engine to check if a policy meets your requirements.",
+    "url": "https://www.axle.insure/",
+    "pass": 1
+   },
+   {
+    "quote": "Enter your e-mail and password:",
+    "url": "https://usa.yoyostorerewind.com/products/japan-stainless-steel-axle",
+    "pass": 3
+   },
+   {
+    "quote": "If you're facing engineering challenges, our team is here to assist. With a wealth of experience and a commitment to innovation, we invite you to reach out to us. Let's collaborate to turn your engineering obstacles into opportunities for growth and success. Contact us today to start the conversation.",
+    "url": "https://ansys.synopsys.com/resource-center/case-study/aam",
+    "pass": 3
+   },
+   {
+    "quote": "info@jroad-cycling.com",
+    "url": "https://note.com/jroad_cycling/n/n2d2afe56a11c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "info@jroad-cycling.com",
+    "url": "https://note.com/jroad_cycling/n/n0eb6e2ffa0c7?hl=en",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "EVへの補助金、税制優遇措置、およびEV部品の国内製造へのインセンティブがOEMに効率的な推進システムの生産拡大を促しています",
+    "url": "https://newscast.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "これにより、特に予算に敏感な車両セグメントでの普及が遅れる可能性があり、OEMが多様な消費者カテゴリで競争力のある価格の電気モデルを提供する柔軟性を制限する可能性があります",
+    "url": "https://newscast.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "日本のeアクスル市場は、自動車OEM、ドライブトレイン専門企業、および電子機器メーカーからの強力な参加によって形成される競争環境を特徴としています",
+    "url": "https://newscast.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "EVへの補助金、税制優遇措置、およびEV部品の国内製造へのインセンティブがOEMに効率的な推進システムの生産拡大を促しています",
+    "url": "https://www.atpress.ne.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "これにより、特に予算に敏感な車両セグメントでの普及が遅れる可能性があり、OEMが多様な消費者カテゴリで競争力のある価格の電気モデルを提供する柔軟性を制限する可能性があります",
+    "url": "https://www.atpress.ne.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "日本のeアクスル市場は、自動車OEM、ドライブトレイン専門企業、および電子機器メーカーからの強力な参加によって形成される競争環境を特徴としています",
+    "url": "https://www.atpress.ne.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "Delivery of real-time simulation capabilities. More hours saved means more time with OEMs to understand requirements, co-develop solutions, and explore trade-offs.",
+    "url": "https://ansys.synopsys.com/resource-center/case-study/aam",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "電子アクスルの日本市場（2026年～2034年）、市場規模（モーターの組み合わせ、パワーエレクトロニクス、伝達）・分析レポートを発表 | NEWSCAST",
+    "url": "https://newscast.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "電子アクスルの日本市場（2026年～2034年）、市場規模（モーターの組み合わせ、パワーエレクトロニクス、伝達）・分析レポートを発表",
+    "url": "https://newscast.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社マーケットリサーチセンター（本社：東京都港区、世界の市場調査資料販売）では、「電子アクスルの日本市場（2026年～2034年）、英文タイトル：Japan E-Axle Market 2026-2034」調査資料を発表しました",
+    "url": "https://newscast.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "資料には、電子アクスルの日本市場規模、動向、予測、関連企業の情報などが盛り込まれています",
+    "url": "https://newscast.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "2025年に3億4,574万米ドルと評価された日本のeアクスル市場は、2034年までに14億5,021万米ドルに達すると予測されており、2026年から2034年にかけて年平均成長率（CAGR）17.27%で成長すると見込まれています",
+    "url": "https://newscast.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "エネルギー効率、軽量パワートレイン、航続距離の向上への注力も普及を促進し、eアクスルは日本の進化する電気自動車エコシステムにおける重要なコンポーネントとして位置付けられています",
+    "url": "https://newscast.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "車両タイプ別では、日本の炭素中立達成へのコミットメントと政府のインセンティブに支えられたバッテリー電気自動車の採用増加により、電気自動車が2025年に78%のシェアで市場をリードしています",
+    "url": "https://newscast.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "駆動タイプ別では、コスト効率、パッケージング効率、および日本の電気自動車フリートの大半を占める乗用車における優位性から、前輪駆動が2025年に45%の市場シェアで最大のセグメントを占めています",
+    "url": "https://newscast.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "日本のeアクスル市場は、国が電動モビリティへの移行を加速するにつれて拡大しており、技術革新と炭素排出量削減に対する強力な政策コミットメントに支えられています",
+    "url": "https://newscast.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "2024年11月には、ルネサスエレクトロニクスが日本電産と共同で、駆動モーター、減速ギア、インバーター、DCコンバーター、バッテリー充電器を統合した電気自動車eアクスルシステム向け8-in-1コンセプトの実証を導入しました",
+    "url": "https://newscast.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、電気モーター、インバーター、パワーエレクトロニクスにおける継続的な革新は、日本のeアクスルシステムの能力を大幅に向上させています",
+    "url": "https://newscast.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "ハイブリッドおよびバッテリー電気自動車生産への日本の注力は、eアクスルシステムの採用を加速させています",
+    "url": "https://newscast.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "ハイブリッドおよびバッテリー電気自動車への需要の高まりにより、日本はeアクスル導入において着実な長期成長が期待されています",
+    "url": "https://newscast.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "成長ドライバーとしては、低排出ガス、高燃費、およびEVの迅速な採用を促進する支援的な規制措置が、日本の自動車セクター全体で電動ドライブトレインへの投資を加速させています",
+    "url": "https://newscast.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "2024年9月には、日本がトヨタ、日産、パナソニックのプロジェクトを後押しするため、電気自動車バッテリー生産強化に24億米ドルを投資する計画を発表しました",
+    "url": "https://newscast.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、日本における急速充電ステーション、スマート充電ネットワーク、および標準化された充電プロトコルの展開は、電動モビリティへの消費者の信頼を強化しています",
+    "url": "https://newscast.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、日本のeアクスル市場は、半導体の入手可能性とモーターおよびパワーエレクトロニクスで使用されるレアアース材料の調達における変動に敏感です",
+    "url": "https://newscast.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "日本のeアクスル市場は、自動車OEM、ドライブトレイン専門企業、および電子機器メーカーからの強力な参加によって形成される競争環境を特徴としています",
+    "url": "https://newscast.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "第4章には日本Eアクスル市場の序論が記載されており、概要、市場ダイナミクス、業界トレンド、競合インテリジェンスが含まれる",
+    "url": "https://newscast.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "第5章には日本Eアクスル市場の全体像が記載されており、過去および現在の市場トレンド（2020-2025年）と市場予測（2026-2034年）が含まれる",
+    "url": "https://newscast.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "第6章には日本Eアクスル市場のコンポーネントタイプ別内訳が記載されており、モーター、パワーエレクトロニクス、トランスミッション、その他の各項目について、概要、過去および現在の市場トレンド（2020-2025年）、ならびに市場予測（2026-2034年）が含まれる",
+    "url": "https://newscast.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "第7章には日本Eアクスル市場の車両タイプ別内訳が記載されており、ICE車と電気自動車の各項目について、概要、過去および現在の市場トレンド（2020-2025年）、ならびに市場予測（2026-2034年）が含まれる",
+    "url": "https://newscast.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "第8章には日本Eアクスル市場の駆動タイプ別内訳が記載されており、前輪駆動、後輪駆動、全輪駆動の各項目について、概要、過去および現在の市場トレンド（2020-2025年）、ならびに市場予測（2026-2034年）が含まれる",
+    "url": "https://newscast.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "第9章には日本Eアクスル市場の地域別内訳が記載されており、関東、関西/近畿、中部、九州・沖縄、東北、中国、北海道、四国の各地域について、概要、過去および現在の市場トレンド（2020-2025年）、コンポーネントタイプ別、車両タイプ別、駆動タイプ別の市場内訳、主要プレーヤー、ならびに市場予測（2026-2034年）が含まれる",
+    "url": "https://newscast.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "第10章には日本Eアクスル市場の競合環境が記載されており、概要、市場構造、市場プレーヤーのポジショニング、主要な戦略、競合ダッシュボード、企業評価クアドラントが含まれる",
+    "url": "https://newscast.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "日本が｢過去最大規模｣のODAを注ぎ込んだバングラデシュのエネルギー開発拠点｢…",
+    "url": "https://toyokeizai.net/articles/-/605608?display=b",
+    "pass": 3
+   },
+   {
+    "quote": "【電撃参入から6年】鴻海のEV事業は正念場､それでも関潤氏が｢日本の乗用車市場…",
+    "url": "https://toyokeizai.net/articles/-/605608?display=b",
+    "pass": 3
+   },
+   {
+    "quote": "生命保険トップに聞く 日本生命 朝日智司社長｢相互会社ならではの『多面体』を目…",
+    "url": "https://toyokeizai.net/articles/-/605608?display=b",
+    "pass": 3
+   },
+   {
+    "quote": "｢後発の利を生かし､27年に北米でロボタクシーを走らせる｣､ADASの先駆者\"モービルアイ\"日本トップが語る自動運転戦略",
+    "url": "https://toyokeizai.net/articles/-/605608?display=b",
+    "pass": 3
+   },
+   {
+    "quote": "【電撃参入から6年】鴻海のEV事業は正念場､それでも関潤氏が｢日本の乗用車市場参入は諦めていない｣と豪語する理由",
+    "url": "https://toyokeizai.net/articles/-/605608?display=b",
+    "pass": 3
+   },
+   {
+    "quote": "電子アクスルの日本市場（2026年～2034年）、市場規模（モーターの組み合わせ、パワーエレクトロニクス、伝達）・分析レポートを発表 | 株式会社マーケットリサーチセンター",
+    "url": "https://www.atpress.ne.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "電子アクスルの日本市場（2026年～2034年）、市場規模（モーターの組み合わせ、パワーエレクトロニクス、伝達）・分析レポートを発表",
+    "url": "https://www.atpress.ne.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社マーケットリサーチセンター（本社：東京都港区、世界の市場調査資料販売）では、「電子アクスルの日本市場（2026年～2034年）、英文タイトル：Japan E-Axle Market 2026-2034」調査資料を発表しました",
+    "url": "https://www.atpress.ne.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "資料には、電子アクスルの日本市場規模、動向、予測、関連企業の情報などが盛り込まれています",
+    "url": "https://www.atpress.ne.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "2025年に3億4,574万米ドルと評価された日本のeアクスル市場は、2034年までに14億5,021万米ドルに達すると予測されており、2026年から2034年にかけて年平均成長率（CAGR）17.27%で成長すると見込まれています",
+    "url": "https://www.atpress.ne.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "エネルギー効率、軽量パワートレイン、航続距離の向上への注力も普及を促進し、eアクスルは日本の進化する電気自動車エコシステムにおける重要なコンポーネントとして位置付けられています",
+    "url": "https://www.atpress.ne.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "車両タイプ別では、日本の炭素中立達成へのコミットメントと政府のインセンティブに支えられたバッテリー電気自動車の採用増加により、電気自動車が2025年に78%のシェアで市場をリードしています",
+    "url": "https://www.atpress.ne.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "駆動タイプ別では、コスト効率、パッケージング効率、および日本の電気自動車フリートの大半を占める乗用車における優位性から、前輪駆動が2025年に45%の市場シェアで最大のセグメントを占めています",
+    "url": "https://www.atpress.ne.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "日本のeアクスル市場は、国が電動モビリティへの移行を加速するにつれて拡大しており、技術革新と炭素排出量削減に対する強力な政策コミットメントに支えられています",
+    "url": "https://www.atpress.ne.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "2024年11月には、ルネサスエレクトロニクスが日本電産と共同で、駆動モーター、減速ギア、インバーター、DCコンバーター、バッテリー充電器を統合した電気自動車eアクスルシステム向け8-in-1コンセプトの実証を導入しました",
+    "url": "https://www.atpress.ne.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、電気モーター、インバーター、パワーエレクトロニクスにおける継続的な革新は、日本のeアクスルシステムの能力を大幅に向上させています",
+    "url": "https://www.atpress.ne.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "ハイブリッドおよびバッテリー電気自動車生産への日本の注力は、eアクスルシステムの採用を加速させています",
+    "url": "https://www.atpress.ne.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "ハイブリッドおよびバッテリー電気自動車への需要の高まりにより、日本はeアクスル導入において着実な長期成長が期待されています",
+    "url": "https://www.atpress.ne.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "成長ドライバーとしては、低排出ガス、高燃費、およびEVの迅速な採用を促進する支援的な規制措置が、日本の自動車セクター全体で電動ドライブトレインへの投資を加速させています",
+    "url": "https://www.atpress.ne.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "2024年9月には、日本がトヨタ、日産、パナソニックのプロジェクトを後押しするため、電気自動車バッテリー生産強化に24億米ドルを投資する計画を発表しました",
+    "url": "https://www.atpress.ne.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、日本における急速充電ステーション、スマート充電ネットワーク、および標準化された充電プロトコルの展開は、電動モビリティへの消費者の信頼を強化しています",
+    "url": "https://www.atpress.ne.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、日本のeアクスル市場は、半導体の入手可能性とモーターおよびパワーエレクトロニクスで使用されるレアアース材料の調達における変動に敏感です",
+    "url": "https://www.atpress.ne.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "日本のeアクスル市場は、自動車OEM、ドライブトレイン専門企業、および電子機器メーカーからの強力な参加によって形成される競争環境を特徴としています",
+    "url": "https://www.atpress.ne.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "第4章には日本Eアクスル市場の序論が記載されており、概要、市場ダイナミクス、業界トレンド、競合インテリジェンスが含まれる",
+    "url": "https://www.atpress.ne.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "第5章には日本Eアクスル市場の全体像が記載されており、過去および現在の市場トレンド（2020-2025年）と市場予測（2026-2034年）が含まれる",
+    "url": "https://www.atpress.ne.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "第6章には日本Eアクスル市場のコンポーネントタイプ別内訳が記載されており、モーター、パワーエレクトロニクス、トランスミッション、その他の各項目について、概要、過去および現在の市場トレンド（2020-2025年）、ならびに市場予測（2026-2034年）が含まれる",
+    "url": "https://www.atpress.ne.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "第7章には日本Eアクスル市場の車両タイプ別内訳が記載されており、ICE車と電気自動車の各項目について、概要、過去および現在の市場トレンド（2020-2025年）、ならびに市場予測（2026-2034年）が含まれる",
+    "url": "https://www.atpress.ne.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "第8章には日本Eアクスル市場の駆動タイプ別内訳が記載されており、前輪駆動、後輪駆動、全輪駆動の各項目について、概要、過去および現在の市場トレンド（2020-2025年）、ならびに市場予測（2026-2034年）が含まれる",
+    "url": "https://www.atpress.ne.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "第9章には日本Eアクスル市場の地域別内訳が記載されており、関東、関西/近畿、中部、九州・沖縄、東北、中国、北海道、四国の各地域について、概要、過去および現在の市場トレンド（2020-2025年）、コンポーネントタイプ別、車両タイプ別、駆動タイプ別の市場内訳、主要プレーヤー、ならびに市場予測（2026-2034年）が含まれる",
+    "url": "https://www.atpress.ne.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "第10章には日本Eアクスル市場の競合環境が記載されており、概要、市場構造、市場プレーヤーのポジショニング、主要な戦略、競合ダッシュボード、企業評価クアドラントが含まれる",
+    "url": "https://www.atpress.ne.jp/news/9173884",
+    "pass": 3
+   },
+   {
+    "quote": "AXLE PARTS | PRODUCTS | GMB Corporation Japan",
+    "url": "https://www.gmb.jp/en/product/axle/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Stainless Steel Axle",
+    "url": "https://usa.yoyostorerewind.com/products/japan-stainless-steel-axle",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Looping Solutions",
+    "url": "https://usa.yoyostorerewind.com/products/japan-stainless-steel-axle",
+    "pass": 3
+   },
+   {
+    "quote": "japan-part-stainaxle-m46mm",
+    "url": "https://usa.yoyostorerewind.com/products/japan-stainless-steel-axle",
+    "pass": 3
+   },
+   {
+    "quote": "Facilitating connections between Japan and international partners—serving as your",
+    "url": "https://www.axle-japan.com/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "今後のEVに必要不可欠なeAxleの現状と最新動向 小型・軽量な ... — 今後のEVに必要不可欠なeAxleの現状と最新動向 小型・軽量な ... 東洋経済オンライン https://toyokeizai.net > articles",
+    "url": "https://toyokeizai.net/articles/-/605608?display=b",
+    "pass": 3
+   },
+   {
+    "quote": "日本 電産のトラクションモータシステム「E- Axle 」が量産車に ... — 日本 電産のトラクションモータシステム「E- Axle 」が量産車に ... NIDEC CORPORATION PDF https://www.nidec.com > topics > 35070_ext_3_0",
+    "url": "https://www.nidec.com/v=1777371790/files/topics/35070_ext_3_0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "AXLE PARTS | PRODUCTS | GMB Corporation Japan — AXLE PARTS | PRODUCTS | GMB Corporation Japan GMB株式会社 https://www.gmb.jp > product > axle",
+    "url": "https://www.gmb.jp/en/product/axle/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Stainless Steel Axle - rewind usa — Japan Stainless Steel Axle - rewind usa rewind usa https://usa.yoyostorerewind.com > jap...",
+    "url": "https://usa.yoyostorerewind.com/products/japan-stainless-steel-axle",
+    "pass": 3
+   },
+   {
+    "quote": "AXLE | 全国通訳案内士 | インバウンド向けコンサルティング — AXLE | 全国通訳案内士 | インバウンド向けコンサルティング axle-japan.com https://www.axle-japan.com",
+    "url": "https://www.axle-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan CV axle assemblys - Honda Forum Discussion — Japan CV axle assemblys - Honda Forum Discussion Honda-Tech https://honda-tech.com > forums > ja...",
+    "url": "https://honda-tech.com/forums/honda-accord-1990-2002-2/japan-cv-axle-assemblys-2901027/",
+    "pass": 3
+   },
+   {
+    "quote": "Axle ｜PRESS KOGYO — Axle ｜PRESS KOGYO プレス工業株式会社 https://www.presskogyo.co.jp > axle",
+    "url": "https://www.presskogyo.co.jp/en/products/car/axle/",
+    "pass": 3
+   },
+   {
+    "quote": "American Axle & Manufacturing Case Study - PROLIM — American Axle & Manufacturing Case Study - PROLIM PROLIM https://prolim.com > teamcenter > am...",
+    "url": "https://prolim.com/case-study/teamcenter/american-axle-manufacturing-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "American Axle & Manufacturing - Ansys — American Axle & Manufacturing - Ansys Ansys https://ansys.synopsys.com > aam",
+    "url": "https://ansys.synopsys.com/resource-center/case-study/aam",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study : American Axle Manufacturing - YouTube — Case Study : American Axle Manufacturing - YouTube YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=Tj1IkHC8I9Y",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY : Rear Axle Assemblies - Tennessee Rand — CASE STUDY : Rear Axle Assemblies - Tennessee Rand Tennessee Rand https://www.tennrand.com > case-stud...",
+    "url": "https://www.tennrand.com/case-study-rear-axle-assemblies/",
+    "pass": 3
+   },
+   {
+    "quote": "axle ai Revenue 2024: $6.2M Est., $1.1M Raised - GetLatka — axle ai Revenue 2024: $6.2M Est., $1.1M Raised - GetLatka GetLatka https://getlatka.com > axle-ai",
+    "url": "https://getlatka.com/companies/axle-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Axle - 2026 Company Profile, Team, Funding & Competitors — Axle - 2026 Company Profile, Team, Funding & Competitors Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/axle/__52wxLp95jxhNiNWADxyLm3ol1RTDWaWkd_uxDaO8eVM",
+    "pass": 3
+   },
+   {
+    "quote": "Axle raises $17.5M to make insurance programmable — Axle raises $17.5M to make insurance programmable Dealroom https://dealroom.co > news > 144384-...",
+    "url": "https://dealroom.co/news/144384-axle-raises-17-5m-to-make-insurance-programmable/",
+    "pass": 3
+   },
+   {
+    "quote": "Axle .ai: Software Company in Boston, United States — Axle .ai: Software Company in Boston, United States P2PMarketData https://p2pmarketdata.com > axleai",
+    "url": "https://p2pmarketdata.com/companies/axleai",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "The Mechanics of Rollover - Swing Axles , the Truth About Roll ... The Mechanics of Rollover - Swing Axles , the Truth About Roll ... note https://note.com > regal_snake802",
+    "url": "https://note.com/regal_snake802/n/n03d222cc6a16?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[New Product] BLACK VIPER \"LIGHT AXLE \" - Ultra-lightweight ... [New Product] BLACK VIPER \"LIGHT AXLE \" - Ultra-lightweight ... note https://note.com > ビジネス > 営業",
+    "url": "https://note.com/jroad_cycling/n/n2d2afe56a11c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "How I Created a Pseudo 3- Axle Canter in Bakuso Dekotora ... How I Created a Pseudo 3- Axle Canter in Bakuso Dekotora ... note https://note.com > ゲーム > ゲーム",
+    "url": "https://note.com/tanaka_dekotora/n/n2f143d5a51e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[New Product] BLACK VIPER \"LIGHT AXLE \" is now available ... [New Product] BLACK VIPER \"LIGHT AXLE \" is now available ... note https://note.com > ビジネス > ビジネス全般",
+    "url": "https://note.com/jroad_cycling/n/n0eb6e2ffa0c7?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Advanced Course Part 2: The Mechanics of Rollover - Swing Axles, the Truth About Roll and Roll Centers [Automotive Kinematics Lecture No. 17]｜J.J.Kinetickler",
+    "url": "https://note.com/regal_snake802/n/n03d222cc6a16?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced Course Part 2: The Mechanics of Rollover - Swing Axles, the Truth About Roll and Roll Centers [Automotive Kinematics Lecture No. 17]",
+    "url": "https://note.com/regal_snake802/n/n03d222cc6a16?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In the era when most cars had rigid axles,",
+    "url": "https://note.com/regal_snake802/n/n03d222cc6a16?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "one of the first independent suspensions",
+    "url": "https://note.com/regal_snake802/n/n03d222cc6a16?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The basic concept is simple: cut the rigid axle in the middle, turn the cut section into a pin joint, and fix that pin to the vehicle body.",
+    "url": "https://note.com/regal_snake802/n/n03d222cc6a16?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Because the entire suspension",
+    "url": "https://note.com/regal_snake802/n/n03d222cc6a16?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "swings (oscillates) around the pin",
+    "url": "https://note.com/regal_snake802/n/n03d222cc6a16?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"swing axle\" (oscillating axle)",
+    "url": "https://note.com/regal_snake802/n/n03d222cc6a16?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[New Product] BLACK VIPER \"LIGHT AXLE\" - Ultra-lightweight carbon thru-axle with interchangeable heads, compatible with almost all road bikes｜きのぴー＠J.ROAD",
+    "url": "https://note.com/jroad_cycling/n/n2d2afe56a11c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[New Product] BLACK VIPER \"LIGHT AXLE\" - Ultra-lightweight carbon thru-axle with interchangeable heads, compatible with almost all road bikes",
+    "url": "https://note.com/jroad_cycling/n/n2d2afe56a11c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I am Masataka Kinoshita (Kinopy) from J.ROAD Co., Ltd., a wholesaler of bicycle parts for cycle shops.",
+    "url": "https://note.com/jroad_cycling/n/n2d2afe56a11c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "We are pleased to announce the new release of the \"LIGHT AXLE,\" an ultra-lightweight carbon thru-axle, from our own brand, BLACK VIPER.",
+    "url": "https://note.com/jroad_cycling/n/n2d2afe56a11c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ultra-lightweight carbon thru-axle \"LIGHT AXLE\"",
+    "url": "https://note.com/jroad_cycling/n/n2d2afe56a11c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "■ A simple solution: interchangeable threaded parts (heads)",
+    "url": "https://note.com/jroad_cycling/n/n2d2afe56a11c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The biggest feature of the LIGHT AXLE is that it adopts a structure where",
+    "url": "https://note.com/jroad_cycling/n/n2d2afe56a11c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "the threaded part (head) can be replaced",
+    "url": "https://note.com/jroad_cycling/n/n2d2afe56a11c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "How I Created a Pseudo 3-Axle Canter in Bakuso Dekotora Densetsu 2 [Texture Modification]｜tanaka",
+    "url": "https://note.com/tanaka_dekotora/n/n2f143d5a51e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "How I Created a Pseudo 3-Axle Canter in Bakuso Dekotora Densetsu 2 [Texture Modification]",
+    "url": "https://note.com/tanaka_dekotora/n/n2f143d5a51e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Just recently, I uploaded a video to YouTube recreating a 3-axle Canter in [Bakuso Dekotora Densetsu 2: Otoko Jinsei Yume Ichiro], and as a supplement to that, I am leaving this note to explain, albeit roughly, the mechanism of how I created it.",
+    "url": "https://note.com/tanaka_dekotora/n/n2f143d5a51e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "To perform a texture change, you must first start by extracting the texture of the part you want to modify. For the side bumper in [Image 1], if you use the emulator's function to extract the texture of that part as an image file, the image in [Image 2] is extracted.",
+    "url": "https://note.com/tanaka_dekotora/n/n2f143d5a51e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "*The parts where the tires are and the bottom side are extracted as black, but this is just how it appears due to the specifications of the texture extraction, so normally, you would erase all the black parts using image editing software.",
+    "url": "https://note.com/tanaka_dekotora/n/n2f143d5a51e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Then, if you replace the extracted [Image 2] with the image in [Image 3], you can change the appearance of the side bumper as shown in [Image 4].",
+    "url": "https://note.com/tanaka_dekotora/n/n2f143d5a51e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The mechanism is the same, so I will omit the explanation, but for tires, the image is extracted as shown in [Photo 5].",
+    "url": "https://note.com/tanaka_dekotora/n/n2f143d5a51e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In this way, the textures in the game are extracted as images for each part, and by replacing those parts with other images, the appearance in the game is changed.",
+    "url": "https://note.com/tanaka_dekotora/n/n2f143d5a51e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[New Product] BLACK VIPER \"LIGHT AXLE\" is now available for general sale｜きのぴー＠J.ROAD",
+    "url": "https://note.com/jroad_cycling/n/n0eb6e2ffa0c7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[New Product] BLACK VIPER \"LIGHT AXLE\" is now available for general sale",
+    "url": "https://note.com/jroad_cycling/n/n0eb6e2ffa0c7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I am Masataka Kinoshita (Kinopy) from J.ROAD Co., Ltd., a wholesaler of bicycle parts for cycle shops.",
+    "url": "https://note.com/jroad_cycling/n/n0eb6e2ffa0c7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Thank you for your patience.",
+    "url": "https://note.com/jroad_cycling/n/n0eb6e2ffa0c7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "We apologize for the long wait.",
+    "url": "https://note.com/jroad_cycling/n/n0eb6e2ffa0c7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The ultra-lightweight carbon thru-axle",
+    "url": "https://note.com/jroad_cycling/n/n0eb6e2ffa0c7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "that we have been introducing,",
+    "url": "https://note.com/jroad_cycling/n/n0eb6e2ffa0c7?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ", is now available for general sale.",
+    "url": "https://note.com/jroad_cycling/n/n0eb6e2ffa0c7?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Axle Logistics (@AxleLogistics) / X Axle Logistics (@AxleLogistics) / X X https://x.com > AxleLogistics",
+    "url": "https://x.com/AxleLogistics",
+    "pass": 3
+   },
+   {
+    "quote": "Detroit Axle (@DetroitAxle) / X Detroit Axle (@DetroitAxle) / X X https://x.com > DetroitAxle",
+    "url": "https://x.com/DetroitAxle",
+    "pass": 3
+   },
+   {
+    "quote": "Axle Stand (@axlestand) / X Axle Stand (@axlestand) / X X https://x.com > axlestand",
+    "url": "https://x.com/axlestand",
+    "pass": 3
+   },
+   {
+    "quote": "\"Critical #MissingPerson 13-year-old Axle Gaytan, who was ... \"Critical #MissingPerson 13-year-old Axle Gaytan, who was ... X https://x.com > @DCPoliceDept",
+    "url": "https://x.com/DCPoliceDept/status/2105425329523482926",
+    "pass": 3
+   },
+   {
+    "quote": "AXLE (@axledrawing) / X AXLE (@axledrawing) / X X https://x.com > axledrawing",
+    "url": "https://x.com/axledrawing",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Axle - LinkedIn Axle - LinkedIn LinkedIn https://www.linkedin.com > axleaccess",
+    "url": "https://www.linkedin.com/company/axleaccess",
+    "pass": 3
+   },
+   {
+    "quote": "Axle - LinkedIn Axle - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/axle-informatics",
+    "pass": 3
+   },
+   {
+    "quote": "Axle - LinkedIn Axle - LinkedIn LinkedIn https://www.linkedin.com > axle-labs",
+    "url": "https://www.linkedin.com/company/axle-labs",
+    "pass": 3
+   },
+   {
+    "quote": "Axle Mobility - LinkedIn Axle Mobility - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/mobility-axle",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Axle Logistics | Knoxville TN - Facebook Axle Logistics | Knoxville TN - Facebook Facebook https://www.facebook.com > axlelogistics",
+    "url": "https://www.facebook.com/axlelogistics/",
+    "pass": 3
+   },
+   {
+    "quote": "What's the benefit to a live axle over a bolt style? - Facebook What's the benefit to a live axle over a bolt style? - Facebook Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/6050508378379963/posts/25218671057803741/",
+    "pass": 3
+   },
+   {
+    "quote": "Axle Inc. | Elkhart IN - Facebook Axle Inc. | Elkhart IN - Facebook Facebook https://www.facebook.com > ... > Brand > Product/service",
+    "url": "https://www.facebook.com/AxleIncIN/",
+    "pass": 3
+   },
+   {
+    "quote": "The Robert Axle Project (@RobertAxleProject) - Facebook The Robert Axle Project (@RobertAxleProject) - Facebook Facebook https://www.facebook.com > ... > Brand > Product/service",
+    "url": "https://www.facebook.com/RobertAxleProject/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.axle.insure/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.axle.insure/solutions/rental-car",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.axle.insure/solutions/loaner-courtesy-car",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.axle.insure/solutions/dealership-sales",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.axle.insure/solutions/insurance-tracking",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.axle.insure/solutions/mortgage-origination",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.axle.insure/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.axle.insure/product/axle-for-platforms",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://newscast.jp/news/9173884",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toyokeizai.net/articles/-/605608?display=b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikkei.com/article/DGXZQOUC231OM0T20C26A5000000/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atpress.ne.jp/news/9173884",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=451",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://metoree.com/companies/8900/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.accel-hoken.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.axcel.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gmb.jp/en/product/axle/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://usa.yoyostorerewind.com/products/japan-stainless-steel-axle",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.axle-japan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://honda-tech.com/forums/honda-accord-1990-2002-2/japan-cv-axle-assemblys-2901027/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://resources.sw.siemens.com/en-US/case-study-american-axle/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prolim.com/case-study/teamcenter/american-axle-manufacturing-case-study/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://ansys.synopsys.com/resource-center/case-study/aam",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Tj1IkHC8I9Y",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://getlatka.com/companies/axle-ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/axle/__52wxLp95jxhNiNWADxyLm3ol1RTDWaWkd_uxDaO8eVM",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/y-combinator_axle-has-raised-175-million-in-series-a-activity-7493275160649814016-jN06",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://dealroom.co/news/144384-axle-raises-17-5m-to-make-insurance-programmable/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/regal_snake802/n/n03d222cc6a16?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/jroad_cycling/n/n2d2afe56a11c?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tanaka_dekotora/n/n2f143d5a51e8?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/jroad_cycling/n/n0eb6e2ffa0c7?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/AxleLogistics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/DetroitAxle",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/axlestand",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/DCPoliceDept/status/2105425329523482926",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/axleaccess",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/axle-informatics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/axle-labs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/mobility-axle",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/axlelogistics/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/6050508378379963/posts/25218671057803741/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AxleIncIN/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/RobertAxleProject/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/axledrawing",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Axle 日本 導入",
+   "results": [
+    "https://newscast.jp/news/9173884",
+    "https://toyokeizai.net/articles/-/605608?display=b",
+    "https://www.nikkei.com/article/DGXZQOUC231OM0T20C26A5000000/",
+    "https://www.atpress.ne.jp/news/9173884",
+    "https://www.nidec.com/v=1777371790/files/topics/35070_ext_3_0.pdf",
+    "https://www.facebook.com/Nidec.JP/posts/ev%E7%94%A8%E3%83%88%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%A2%E3%83%BC%E3%82%BF%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0e-axle%E3%81%8C%E5%8F%97%E8%B3%9E-%E6%97%A5%E6%9C%AC%E9%9B%BB%E7%94%A3%E3%81%8C%E9%96%8B%E7%99%BA%E7%94%9F%E7%94%A3%E8%B2%A9%E5%A3%B2%E3%82%92%E8%A1%8C%E3%81%86ev-%E7%94%A8%E3%83%88%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%A2%E3%83%BC%E3%82%BF%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0e-axle%E3%81%8C%E6%97%A5%E6%9C%AC%E7%B5%8C%E6%B8%88%E6%96%B0%E8%81%9E%E7%A4%BE%E4%B8%BB%E5%82%AC%E3%81%AE2019-%E5%B9%B4/1095193417494817/",
+    "https://newswitch.jp/p/30296",
+    "https://www.auto-affairs.com/freearticles/103014-axle-zeekr.html",
+    "https://monoist.itmedia.co.jp/mn/articles/2302/21/news074_3.html",
+    "https://luxuryhighclassmotors.com/2025/05/09/nidec-eaxle-matome/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Axle 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=451",
+    "https://metoree.com/companies/8900/distributors/",
+    "https://www.accel-hoken.com/",
+    "https://www.axcel.co.jp/",
+    "https://map-agent.sompo-japan.jp/detail/B5338000/",
+    "https://herp.careers/v1/nextage/3a_89XfGoNGD",
+    "https://www.accel-hoken.biz/",
+    "https://ontimesuite.jp/news-20230309/",
+    "https://www.accelhoken-recruit.com/about/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Axle Japan",
+   "results": [
+    "https://www.gmb.jp/en/product/axle/",
+    "https://usa.yoyostorerewind.com/products/japan-stainless-steel-axle",
+    "https://www.axle-japan.com/",
+    "https://honda-tech.com/forums/honda-accord-1990-2002-2/japan-cv-axle-assemblys-2901027/",
+    "https://www.presskogyo.co.jp/en/products/car/axle/",
+    "https://www.youtube.com/watch?v=ZkzpmCm_-Cs",
+    "https://www.wordhippo.com/what-is/the/japanese-word-for-12a73fa0f12aaf6a6b671d070da70e122c42ea58.html",
+    "https://www.japaneseautocenter.com/Auto-Repair/cat/axle-cv-joint-driveshaft-repair",
+    "https://ja.wikipedia.org/wiki/All_Japan_Goith",
+    "https://www.axle-japan.com/aboutusenglish"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Axle manufacturing customer case study",
+   "results": [
+    "https://resources.sw.siemens.com/en-US/case-study-american-axle/",
+    "https://prolim.com/case-study/teamcenter/american-axle-manufacturing-case-study/",
+    "https://ansys.synopsys.com/resource-center/case-study/aam",
+    "https://www.youtube.com/watch?v=Tj1IkHC8I9Y",
+    "https://www.tennrand.com/case-study-rear-axle-assemblies/",
+    "https://visuallease.com/aam-case-study-new/",
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E960ip9D4Nx74b2yCkG6Ax5p88drBmDf2KThVueJD0GTJmge9q1Bl",
+    "https://www.sciencedirect.com/science/article/abs/pii/S2214785321059745",
+    "https://www.carlyle.com/sites/default/files/case-study/axletech.pdf",
+    "https://www.sciencedirect.com/science/article/pii/S2214785321059745"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Axle white label OR reseller OR partner program",
+   "results": [
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://www.intermedia.com/resellers",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://customgpt.ai/white-label-software-to-resell/",
+    "https://www.agentz.ai/partners",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Axle founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/axle-ai",
+    "https://tracxn.com/d/companies/axle/__52wxLp95jxhNiNWADxyLm3ol1RTDWaWkd_uxDaO8eVM",
+    "https://www.linkedin.com/posts/y-combinator_axle-has-raised-175-million-in-series-a-activity-7493275160649814016-jN06",
+    "https://dealroom.co/news/144384-axle-raises-17-5m-to-make-insurance-programmable/",
+    "https://p2pmarketdata.com/companies/axleai",
+    "https://www.owler.com/company/data-axle",
+    "https://getlatka.com/companies/axle.insure",
+    "https://www.hypepotamus.com/axle-series-a-hiring-atlanta/",
+    "https://www.youtube.com/watch?v=Tnw4PPMY2GY",
+    "https://tracxn.com/d/companies/axle-health/__XiPcX3-1P8H6iR2afNpeefTFHRe29qHZY4muMfATwp4"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Axle",
+   "results": [
+    "https://note.com/regal_snake802/n/n03d222cc6a16?hl=en",
+    "https://note.com/jroad_cycling/n/n2d2afe56a11c?hl=en",
+    "https://note.com/tanaka_dekotora/n/n2f143d5a51e8?hl=en",
+    "https://note.com/jroad_cycling/n/n0eb6e2ffa0c7?hl=en",
+    "https://note.com/tag/E-Axle",
+    "https://note.com/sankituushin/n/n9cf5b59ba092",
+    "https://note.com/quanon/n/na18f1ba39965?hl=en",
+    "https://note.com/sane_mink364/n/n24ae75c1a9c8?hl=en",
+    "https://note.com/regal_snake802/n/na58a3bb171a5?hl=en",
+    "https://note.com/yohei30hobby/n/n09477de0a527?hl=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com Axle",
+   "results": [
+    "https://x.com/AxleLogistics",
+    "https://x.com/DetroitAxle",
+    "https://x.com/axlestand",
+    "https://x.com/DCPoliceDept/status/2105425329523482926",
+    "https://x.com/dpreducation",
+    "https://x.com/verstappenews/status/2096262862985408835",
+    "https://x.com/Data_Axle",
+    "https://x.com/PlayApex/status/2049682968860676544",
+    "https://x.com/bobpockrass/status/2100678600466760177",
+    "https://x.com/axledit"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com Axle",
+   "results": [
+    "https://www.linkedin.com/company/axleaccess",
+    "https://www.linkedin.com/company/axle-informatics",
+    "https://www.linkedin.com/company/axle-labs",
+    "https://www.linkedin.com/company/mobility-axle",
+    "https://www.linkedin.com/company/axle-logistics",
+    "https://www.linkedin.com/company/youraxle",
+    "https://uk.linkedin.com/company/axle-energy",
+    "https://www.linkedin.com/company/axle-health",
+    "https://www.linkedin.com/company/u-s-axle",
+    "https://in.linkedin.com/company/automotiveaxles"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Axle",
+   "results": [
+    "https://www.facebook.com/axlelogistics/",
+    "https://www.facebook.com/groups/6050508378379963/posts/25218671057803741/",
+    "https://www.facebook.com/AxleIncIN/",
+    "https://www.facebook.com/RobertAxleProject/",
+    "https://www.facebook.com/groups/5668319929882800/posts/7451765948204847/",
+    "https://www.facebook.com/groups/rockbuggies/posts/4021288794768313/",
+    "https://www.facebook.com/groups/863319512203214/posts/1266759635192531/",
+    "https://www.facebook.com/groups/133751708527944/posts/1297887932114310/",
+    "https://www.facebook.com/groups/863319512203214/posts/1363644712170689/",
+    "https://www.facebook.com/axlehq/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Axle note 社長",
+   "results": [
+    "https://x.com/axcel0901/status/2122960302610555035",
+    "https://note.com/axelspace",
+    "https://note.com/solution_52/n/n7a565c568f7f",
+    "https://www.facebook.com/Axelspace/posts/-note%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E7%A4%BE%E5%93%A1%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%AE%E8%AA%B2%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%81%AB%E5%AF%84%E3%82%8A%E6%B7%BB%E3%81%86%E5%96%B6%E6%A5%AD%EF%B8%8F%E3%82%A2%E3%82%AF%E3%82%BB%E3%83%AB%E3%82%B9%E3%83%9A%E3%83%BC%E3%82%B9-%E3%81%A7%E6%B4%BB%E8%BA%8D%E3%81%99%E3%82%8B%E7%A4%BE%E5%93%A1%E3%82%92%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%BE%E3%81%99%E5%9C%B0%E7%90%83%E8%A6%B3%E6%B8%AC%E8%A1%9B%E6%98%9F-grus-%E3%81%8C%E6%92%AE%E5%BD%B1%E3%81%97%E3%81%9F%E7%94%BB%E5%83%8F%E3%82%84%E3%83%87/1698545044692169/",
+    "https://note.com/axcel_mode",
+    "https://note.com/accel_lab_note/n/n1c250d5cf263",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.openwork.jp/a0C1000000xARb2/compa/a0C1000000O2sWM/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://x.com/axcel0901/status/2118612886159278418"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Axle X 投稿",
+   "results": [
+    "https://x.com/axledrawing",
+    "https://axlexmedia.com/",
+    "https://www.pinterest.com/lukxle/",
+    "https://www.instagram.com/axle_berserk/?hl=ja",
+    "https://linktr.ee/Axle.Melb",
+    "https://robertaxleproject.com/?srsltid=AY6E961NkT4aWRpViWMzJlx41ZleT_ZIDmf_pMBGedbdboQ4Wqkj6-eT",
+    "https://ridejetson.com/products/axle-x-electric-bike?srsltid=AY6E963hHo9ff4Z8Uyodn8RVSXYI_02cGsFGOul0tksmTdhmGwZNKD_a",
+    "https://www.instagram.com/axle.x/",
+    "https://www.patreon.com/cw/assholepatrol/membership?l=ja-JP",
+    "https://axl3.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部41頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部41頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部41頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部41頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部41頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部41頁・検索12回）"
+ }
+}

@@ -1,0 +1,382 @@
+{
+ "name": "株式会社ナカトガワ技研 本社工場",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:48:53.851947+00:00",
+ "official_url": "https://www.nktg.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品・サービス(7)",
+    "url": "https://mono.ipros.com/company/detail/385115/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(7)",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (7)",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "設計者・技術者のための試作順送プレス金型技術ハンドブック",
+    "url": "https://mono.ipros.com/company/detail/385115/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "【製作事例】量産順送型/試作順送型/単発試作型",
+    "url": "https://mono.ipros.com/company/detail/385115/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "試作順送プレス金型の設計・製造ならお任せください！ これからの未来を創る技術 精密金型のナカトガワ技研",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ナカトガワ技研は、宮城県石巻市で順送プレス金型の製造をつづけて35年、「知る人ぞ知る」東北最大手の試作順送金型メーカーです",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   },
+   {
+    "quote": "また量産型と同精度の順送試作型も対応します",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   },
+   {
+    "quote": "さらに当社では、累計3,000型の順送金型の製作実績があり、今までの試作品をスケルトンとして全てサンプル保存しております",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   },
+   {
+    "quote": "ナカトガワ技研では、特に試作～中量産用の試作金型の設計・製造に強みがある当社は、試作・中量産のプレス加工にも対応しております",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   },
+   {
+    "quote": "試作型、量産型ともに対応しております",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   },
+   {
+    "quote": "特に試作については、量産要件を織り込んだ順送プレス試作金型に特化しており、量産型と同精度の寸法精度をご提供可能です",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   },
+   {
+    "quote": "当社の強みは、試作順送金型の一貫生産を行うことができる設備体制、高精度金型部品を製造できる技術力、そこにあわせて「アイデア」を組み合わせることができることです",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   },
+   {
+    "quote": "創業以来、累計3000型にも及ぶ試作順送金型の製造を行ってきました",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   },
+   {
+    "quote": "その際に発生する試作サンプルをスケルトンとして、数千種類にも及ぶサンプルを保管しております",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   },
+   {
+    "quote": "量産と同程度な高精度の金型を短納期！【試作順送型】",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   },
+   {
+    "quote": "設計者・技術者のための試作順送プレス金型技術ハンドブック",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   },
+   {
+    "quote": "【製作事例】量産順送型/試作順送型/単発試作型",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "設計者・技術者のための順送プレス金型技術ハンドブック",
+    "url": "https://mono.ipros.com/company/detail/385115/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "設計者・技術者のための試作順送プレス金型技術ハンドブック",
+    "url": "https://mono.ipros.com/company/detail/385115/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "試作順送プレス金型の設計・製造ならお任せください！ これからの未来を創る技術 精密金型のナカトガワ技研",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ナカトガワ技研は、宮城県石巻市で順送プレス金型の製造をつづけて35年、「知る人ぞ知る」東北最大手の試作順送金型メーカーです",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、順送の精密プレス金型を得意としており、加工精度±0.001～、材料板厚0.03mm～の高精度な金型（売型）をご提供いたします",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、金型の設計製造から検査、プレス加工まで一貫して行うことができます",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   },
+   {
+    "quote": "そのような高精度加工を安定的に行う当社の技術力こそが、高精度金型部品加工を実現するためのポイントです",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   },
+   {
+    "quote": "さらに当社では、累計3,000型の順送金型の製作実績があり、今までの試作品をスケルトンとして全てサンプル保存しております",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   },
+   {
+    "quote": "この蓄積されたサンプルにより構築された当社のアイデア力で、お客様のご要望に応えて様々な金型形状を生み出します",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   },
+   {
+    "quote": "ナカトガワ技研では、特に試作～中量産用の試作金型の設計・製造に強みがある当社は、試作・中量産のプレス加工にも対応しております",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   },
+   {
+    "quote": "当社はコネクタなどの順送型を得意とする金型専業メーカーです",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   },
+   {
+    "quote": "特に試作については、量産要件を織り込んだ順送プレス試作金型に特化しており、量産型と同精度の寸法精度をご提供可能です",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   },
+   {
+    "quote": "当社の強みは、試作順送金型の一貫生産を行うことができる設備体制、高精度金型部品を製造できる技術力、そこにあわせて「アイデア」を組み合わせることができることです",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   },
+   {
+    "quote": "創業以来、累計3000型にも及ぶ試作順送金型の製造を行ってきました",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   },
+   {
+    "quote": "設計者の想像力と経験が蓄積された数々のスケルトンをもとに、良い工程は継続し、苦戦した工程は改善をするという、順送金型の設計開発プロセス自体が日々進化し続ける体制ができていること",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   },
+   {
+    "quote": "これこそが当社の順送金型や薄板プレス加工品が選ばれ続けている理由であり、当社が自信を持つところです",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   },
+   {
+    "quote": "量産と同程度な高精度の金型を短納期！【試作順送型】",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   },
+   {
+    "quote": "設計者・技術者のための順送プレス金型技術ハンドブック",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   },
+   {
+    "quote": "設計者・技術者のための試作順送プレス金型技術ハンドブック",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   },
+   {
+    "quote": "※アルプス電気、第一精工、日本航空電子工業、エノモト、ＳＭＫ",
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.nktg.jp/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/385115/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://monodukuri.pref.miyagi.jp/company/cp-013/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/385115/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ナカトガワ技研 本社工場 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/385115/catalog/",
+    "https://monodukuri.pref.miyagi.jp/company/cp-013/",
+    "https://www.nktg.jp/",
+    "https://www.nktg.jp/contents/category/prototype/",
+    "https://mono.ipros.com/product/detail/2000142164/",
+    "https://ja.nc-net.or.jp/company/81849/product/detail/21527/",
+    "https://ja.nc-net.or.jp/company/81849/product/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ナカトガワ技研 本社工場 会社概要 事業内容",
+   "results": [
+    "https://www.nktg.jp/",
+    "https://www.nktg.jp/contents/category/company/",
+    "https://mono.ipros.com/company/detail/385115/",
+    "https://mono.ipros.com/en/company/detail/385115/",
+    "https://monodukuri.pref.miyagi.jp/company/cp-013/",
+    "https://compalyze.co.jp/company/9370301000991",
+    "https://www.pref.miyagi.jp/documents/40603/26_e24_nakatogawa.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ナカトガワ技研 本社工場 お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com ナカトガワ技研 本社工場",
+   "results": [
+    "https://note.com/togawa_a",
+    "https://note.com/kotaogawa",
+    "https://note.com/fiat_teshigoto/n/n0513006312fb",
+    "https://note.com/naokoikawa/n/ndb1f87042a82",
+    "https://note.com/fiat_teshigoto/n/na3ed920cb1ab",
+    "https://note.com/nakawa/n/na99e64929def",
+    "https://note.com/semicontimes/n/n0ec8962447d2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ナカトガワ技研 本社工場",
+   "results": [
+    "https://x.com/monmiya_/status/1884073918987632834",
+    "https://x.com/taiyo_amos/status/1888034446332543192",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/naka_mac_pro",
+    "https://x.com/nakatetsu_co",
+    "https://x.com/nakasaku_corp",
+    "https://x.com/hashtag/apologies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ナカトガワ技研 本社工場",
+   "results": [
+    "https://jp.linkedin.com/in/kenta-nakagawa-75a348114",
+    "https://jp.linkedin.com/in/アセイ-ナカトガワ-417139104",
+    "https://cn.linkedin.com/in/masanori-tanaka-2a4949226/ja",
+    "https://www.linkedin.com/",
+    "https://www.linkedin.com/jobs/sports-2027-internships-jobs",
+    "https://in.linkedin.com/in/chandradhar93",
+    "https://hu.linkedin.com/in/judit-csenge-vizi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ナカトガワ技研 本社工場",
+   "results": [
+    "https://www.facebook.com/factorys/",
+    "https://www.facebook.com/nakakogyo/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/people/ナカトガワ-カナ/100023537933172/",
+    "https://www.facebook.com/p/ナカザワ技研株式会社-100066846940005/",
+    "https://www.facebook.com/bizuppage/videos/展示会で他社に埋もれないインパクトのあるチラシを作りたいとお悩みの経営者ご担当者様へ今回は金型製作を手がけるナカトガワ技研様の展示会用a4チラシ制作事例をご紹介/1286177080308496/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ナカトガワ技研 本社工場 note 社長",
+   "results": [
+    "https://www.nktg.jp/",
+    "https://www.nktg.jp/contents/category/company/",
+    "https://mono.ipros.com/company/detail/385115/",
+    "https://compalyze.co.jp/company/9370301000991",
+    "https://cir.nii.ac.jp/crid/1520854806264737920",
+    "https://www.nikkan.co.jp/articles/view/136640",
+    "https://pubdata.nikkan.co.jp/uploads/magazine_serial/pdf_61af1e912e44e-1.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ナカトガワ技研 本社工場 X 投稿",
+   "results": [
+    "https://www.nktg.jp/",
+    "https://mono.ipros.com/company/detail/385115/",
+    "https://mono.ipros.com/product/detail/385115001/",
+    "https://saga.reikidistancehealing.org/ナカトカワ技研-工場-株式会社ナカトカワ技研-ナ/",
+    "https://www.nktg.jp/news/",
+    "https://www.stamping-press.com/menu/category/tour/",
+    "https://www.youtube.com/channel/UCd6sXGN6Qq5A6himP3xUnRg"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部3頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部3頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部3頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部3頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部3頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部3頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部3頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部3頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部3頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部3頁・検索9回）"
+ }
+}

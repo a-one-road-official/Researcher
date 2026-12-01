@@ -1,0 +1,748 @@
+{
+ "name": "株式会社ミクロ発條",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:46:26.695771+00:00",
+ "official_url": "http://www.mikuro-spring.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長 小島 拓也",
+    "url": "https://mikuro-spring.com/company/overview/",
+    "pass": 1
+   },
+   {
+    "label": "初代社長",
+    "value": "小島嘉三",
+    "url": "https://mikuro-spring.com/company/overview/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒392-0022 諏訪市高島1丁目-21番-16号 TEL. 0266-52-3550 FAX. 0266-58-2317",
+    "url": "https://mikuro-spring.com/company/overview/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "精密小物ばね",
+    "url": "https://mikuro-spring.com/company/overview/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "私たちの生産するばねは、全てがお客さまのご要望に沿ったオーダーメイド、",
+    "url": "https://mikuro-spring.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "数百台の加工機を24h稼働させ、力量に応じて複数台の機械を担当し、日々量産や試作の製品加工・品質管理を行います",
+    "url": "https://mikuro-spring.com/crew/recruit/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "ばね業界においていち早く⾃社開発NCマシーンの開発に着⼿し、熟練⼯の技術を機械に取り込み、カム（回転運動を複雑な往復運動に変える装置）や金型等の専⽤ツールを⼀切排除、微調整ねじを極めて少なくした機械構成のユニット化に成功しました",
+    "url": "https://mikuro-spring.com/production/machinery/",
+    "pass": 1
+   },
+   {
+    "quote": "微細ばね・極細線ばね（半導体・ボールペン・電子・車載・医療等関連部品）",
+    "url": "https://mikuro-spring.com/company/office/",
+    "pass": 1
+   },
+   {
+    "quote": "極細線ばね製品は半導体検査装置のプローブピン部品に採用され、現在は外径0.060mm未満の加工に挑戦中",
+    "url": "https://mikuro-spring.com/products/superfine/",
+    "pass": 1
+   },
+   {
+    "quote": "カメラ用ばねの生産からはじまり、電子機器、文房具、自動車部品、医療機器、そして半導体へ",
+    "url": "https://mikuro-spring.com/company/vision/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "No 5, Jalan Perusahaan 3,Taman Industrial Selesa Jaya, Off Balakong, 43300 Seri Kembangan, Selangor Darul Ehsan.Malaysia",
+    "url": "https://mikuro-spring.com/company/office/",
+    "pass": 1
+   },
+   {
+    "quote": "Wh NAAN AANA AAMAS NAAT",
+    "url": "https://mikuro-spring.com/asset/img/products/va/va02.png",
+    "pass": 2
+   },
+   {
+    "quote": "【HONDALab. SPOT LIGHT Vol.52】ABEE’S INC・SAMURAI SPORTS MARKETING LLC CEO 阿部栄一さん",
+    "url": "https://note.com/misato_spot/n/nd30c8d291a28",
+    "pass": 3
+   },
+   {
+    "quote": "【Honda.lab SPOT LIGHT Vol.26】株式会社NO EXCUSE代表/株式会社SAMURAI SQUARE代表/RICCAR（リッカー）代表/ 桑原和寛さん",
+    "url": "https://note.com/misato_spot/n/nd30c8d291a28",
+    "pass": 3
+   },
+   {
+    "quote": "1.KAMOSUBA",
+    "url": "https://note.com/misato_spot/n/nd30c8d291a28",
+    "pass": 3
+   },
+   {
+    "quote": "「KAMOSUBA Co-RESTAURANT 開幕祭」開催レポート",
+    "url": "https://note.com/misato_spot/n/nd30c8d291a28",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "極細線ばね製品は半導体検査装置のプローブピン部品に採用され、現在は外径0.060mm未満の加工に挑戦中",
+    "url": "https://mikuro-spring.com/products/superfine/",
+    "pass": 1
+   },
+   {
+    "quote": "非接触測定技術と高性能なビジョンシステムを活用し、複雑な形状や微細な製品まで高精度な測定が可能",
+    "url": "https://mikuro-spring.com/production/evaluation/",
+    "pass": 1
+   },
+   {
+    "quote": "リアルタイムの物理シミュレーションや複雑なデータ解析、設計改善、製品テスト等幅広く対応でき、高度なシミュレーションを実現できるソフトウェア",
+    "url": "https://mikuro-spring.com/production/evaluation/",
+    "pass": 1
+   },
+   {
+    "quote": "製品が作られる、使われる、すべての現場の品質向上に努めます",
+    "url": "https://mikuro-spring.com/production/quality/",
+    "pass": 1
+   },
+   {
+    "quote": "事業活動および製品の環境側面に適用する法的要求事項を特定し、それらの要求事項の適用方法および順守評価の手順を明確にした法規制遵守のシステムを構築し、運用しております",
+    "url": "https://mikuro-spring.com/production/quality/",
+    "pass": 1
+   },
+   {
+    "quote": "創業から70年、世界シェアの製品も増え、企業として成長してまいりました",
+    "url": "https://mikuro-spring.com/company/vision/",
+    "pass": 1
+   },
+   {
+    "quote": "数百台の加工機を24h稼働させ、力量に応じて複数台の機械を担当し、日々量産や試作の製品加工・品質管理を行います",
+    "url": "https://mikuro-spring.com/crew/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製品品質要求を満たすため、必要な検査設備を整え、教育訓練により社内資格を取得した検査員が、⽇々「品質の要」として⾼精度の検査を⾏います",
+    "url": "https://mikuro-spring.com/crew/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "最終検査に合格した製品を、梱包するための「数量検査」を計量器を使って⾏い、要求とおりの梱包形態にして、出荷します",
+    "url": "https://mikuro-spring.com/crew/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "お客さまの受注情報を⽇々管理し、間違いないように、納期通りに毎⽇⼤量の製品を出荷する物流のお仕事は、時間との闘い、チームメンバー全員で協⼒し合いながら進めます",
+    "url": "https://mikuro-spring.com/crew/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "、製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/micro-spring/company",
+    "pass": 3
+   },
+   {
+    "quote": "ミクロ発條は自社開発ＮＣマシンが生み出す様々な精密スプリングの一貫製作を行うことにより、あらゆるユーザーニーズに応える製品をお届けしています",
+    "url": "https://www.atengineer.com/pr/micro-spring/company",
+    "pass": 3
+   },
+   {
+    "quote": "製品・研究開発（建築・土木・プラント・設備）",
+    "url": "https://ja.nc-net.or.jp/company/73957/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要|株式会社ミクロ発條 - mikuro-spring.com精密ばね極細線ばね製造加工メーカー｜株式会社ミクロ発條株式会社ミクロ発條 - 会社概要株式会社ミクロ発條（長野県）の会社概要・役員 | Compalyze株式会社ミクロ発條の会社概要・製品情報 | Metoree株式会社ミクロ発條(製造業)株式会社ミクロ発條（長野県諏訪市） 概要 - 企業情報 — 精密ばねの製造を手掛ける株式会社ミクロ発條の会社概要を紹介します。 株式会社ミクロ発條 本社 〒392-0022 長野県諏訪市高島1丁目21番16号 TEL 0266-52-3550 FAX 0266-58-2317 お問い合わせ 製品情報 極細線ばね チップばね 医療用ばね その他ばね 事例紹介 生産体制 製造設備 計測・分析機器 品質環境保証 企業情報 企業方針 会社概要 ... 株式会社ミクロ発條の事業概要 ミクロ発條は自",
+    "url": "https://mikuro-spring.com/company/overview/",
+    "pass": 3
+   },
+   {
+    "quote": "精密ばね極細線ばね製造加工メーカー｜株式会社ミクロ発條 — 株式会社ミクロ発條 本社 〒392-0022 長野県諏訪市高島1丁目21番16号 TEL 0266-52-3550 FAX 0266-58-2317 お問い合わせ 製品情報 極細線ばね チップばね 医療用ばね その他ばね 事例紹介 生産体制 製造設備 計測・分析機器 品質環境保証 企業情報 企業方針 会社概要 ...",
+    "url": "https://mikuro-spring.com/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ミクロ発條 - 会社概要 — 株式会社ミクロ発條の事業概要 ミクロ発條は自社開発NCマシンが生み出す様々な精密スプリングの一貫製作を行うことにより、あらゆるユーザーニーズに応える製品をお届けしています。",
+    "url": "https://www.atengineer.com/pr/micro-spring/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ミクロ発條（長野県）の会社概要・役員 | Compalyze — Oct 6, 2026 · 〒392-0022 長野県諏訪市に本社を置く株式会社ミクロ発條の企業情報。 株式会社ミクロ発條は、精密小物ばねの受注設計・製造を主業とするメーカーで。 製造業 (鉄鋼・金属)、1954年設立、社会保険被保険者数143名。 純利益2.9億円。 代表者 小島拓也。",
+    "url": "https://compalyze.co.jp/company/9100001018683",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ミクロ発條の会社概要・製品情報 | Metoree株式会社ミクロ発條(製造業)株式会社ミクロ発條（長野県諏訪市） 概要 - 企業情報 — 株式会社ミクロ発條は1954年に設立された長野県諏訪市小和田南22番6号に本社が所在する会社です。 フォーミング加工、引張コイルばね、微細加工、精密ばね、線ばね等を取り扱っています。 実施体制 ・生産設備増強に合わせて人材確保を進め、製造部を中心に関連部署の連携強化により半導体関連分野の量産対応力と試作能力を高め、2032年まで年率20%以上の増産を達成する Oct 5, 2015 · 職業安定局（厚生労働省）が運営しており、事業者が許認可情報の公開や報告を行うために活用され、労働者派遣会社、転職支援会社といった人材サービス業を行う事業者について、信頼性や実績を確認しながら探すことができます。",
+    "url": "https://metoree.com/companies/7657/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ|株式会社ミクロ発條 — 株式会社ミクロ発條 本社 〒392-0022 長野県諏訪市高島1丁目21番16号 TEL 0266-52-3550 FAX 0266-58-2317 お問い合わせ 製品情報 極細線ばね チップばね 医療用ばね その他ばね 事例紹介 生産体制 製造設備 計測・分析機器 品質環境保証 企業情報 企業方針 会社概要 ...",
+    "url": "https://mikuro-spring.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 精密ばねのミクロ発條 長野県 諏訪市 — 当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします。 かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします。",
+    "url": "https://ja.nc-net.or.jp/company/73957/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "弊社へのお問い合わせは、下記お問い合わせフォームよりお願いいたします",
+    "url": "https://mikuro-spring.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 精密ばねのミクロ発條 長野県 諏訪市",
+    "url": "https://ja.nc-net.or.jp/company/73957/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/73957/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/73957/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/73957/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "諏訪の企業が挑む、人口減少時代の働き方【県民会議キャラバン in 諏... Dec 9, 2025 · ゲストトーク①：株式会社ミクロ発條 小島拓也社長 社員は「一味（いちみ）」世界一を獲るための組織論 精密バネの製造で世界的なシェアを持つ株式会社ミクロ発條の小島拓也社長が登壇しました。",
+    "url": "https://note.com/watashino_action/n/ne96a55578160",
+    "pass": 3
+   },
+   {
+    "quote": "️ポートフォリオ①_ライター｜みぃ＠インタビューライター｜PR Apr 9, 2025 · 【HONDA Lab.SPOT LIGHT Vol.17】 株式会社ミクロ発條 代表取締役 小島拓也さん https://hondalab.jp/contents/ed7d07390d4b",
+    "url": "https://note.com/misato_spot/n/nd30c8d291a28",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "諏訪の企業が挑む、人口減少時代の働き方【県民会議キャラバン in 諏訪地域】｜私のアクション！未来のNAGANO創造県民会議（公式）",
+    "url": "https://note.com/watashino_action/n/ne96a55578160",
+    "pass": 3
+   },
+   {
+    "quote": "諏訪の企業が挑む、人口減少時代の働き方【県民会議キャラバン in 諏訪地域】",
+    "url": "https://note.com/watashino_action/n/ne96a55578160",
+    "pass": 3
+   },
+   {
+    "quote": "私のアクション！未来のNAGANO創造県民会議（公式）",
+    "url": "https://note.com/watashino_action/n/ne96a55578160",
+    "pass": 3
+   },
+   {
+    "quote": "2025年11月13日、諏訪市駅前交流テラス「すわっチャオ」で、「私のアクション！未来のNAGANO創造県民会議 in 諏訪地域」が開催されました。",
+    "url": "https://note.com/watashino_action/n/ne96a55578160",
+    "pass": 3
+   },
+   {
+    "quote": "企業経営者や金融機関の関係者、行政職員、学生など",
+    "url": "https://note.com/watashino_action/n/ne96a55578160",
+    "pass": 3
+   },
+   {
+    "quote": "、世代と職種を超えた多様な主体が一堂に会し、このテーマの本質について語り合った2時間の様子をレポートします。",
+    "url": "https://note.com/watashino_action/n/ne96a55578160",
+    "pass": 3
+   },
+   {
+    "quote": "会の冒頭、関昇一郎副知事は、人口減少が企業経営における「人手不足」として深刻化している現状に触れながら、会場にこう呼びかけました。",
+    "url": "https://note.com/watashino_action/n/ne96a55578160",
+    "pass": 3
+   },
+   {
+    "quote": "県民生活の豊かさは経済活動に支えられています。この課題に対し、行政も一緒になって取り組んでいきたい。",
+    "url": "https://note.com/watashino_action/n/ne96a55578160",
+    "pass": 3
+   },
+   {
+    "quote": "◾️ポートフォリオ①_ライター｜みぃ＠インタビューライター｜PR",
+    "url": "https://note.com/misato_spot/n/nd30c8d291a28",
+    "pass": 3
+   },
+   {
+    "quote": "１.Honda Lab. SPOT LIGHT",
+    "url": "https://note.com/misato_spot/n/nd30c8d291a28",
+    "pass": 3
+   },
+   {
+    "quote": "【HONDA Lab.SPOT LIGHT Vol.3】",
+    "url": "https://note.com/misato_spot/n/nd30c8d291a28",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社オーディオストック CFO 八木俊さん",
+    "url": "https://note.com/misato_spot/n/nd30c8d291a28",
+    "pass": 3
+   },
+   {
+    "quote": "https://hondalab.jp/contents/258e945a01ca",
+    "url": "https://note.com/misato_spot/n/nd30c8d291a28",
+    "pass": 3
+   },
+   {
+    "quote": "【HONDA Lab.SPOT LIGHT Vol.7】",
+    "url": "https://note.com/misato_spot/n/nd30c8d291a28",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社FrankPR（フランクピーアール） 代表取締役 松尾真希さん",
+    "url": "https://note.com/misato_spot/n/nd30c8d291a28",
+    "pass": 3
+   },
+   {
+    "quote": "https://hondalab.jp/contents/8e502c25f0ba",
+    "url": "https://note.com/misato_spot/n/nd30c8d291a28",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "（株）ミクロ発條 | LinkedIn （株）ミクロ発條 機械製造業 諏訪市、長野県 2人のフォロワー",
+    "url": "https://jp.linkedin.com/company/（株）ミクロ発條",
+    "pass": 3
+   },
+   {
+    "quote": "Micro-Spring Fujimoto - -- | LinkedInTakuya Kojiima - 株式会社ミクロ発條 - 代表取締役 | LinkedIn日本発條（株） | LinkedInMomoko Ishijima - Global Compliance | LinkedIn中央発條（株） | LinkedIn食品グレードの微結晶パラフィン市場の成長見通しと、2026年から2033... -- · 職歴: （株）ミクロ発條 · 場所: 日本 · LinkedInのつながり3人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでMicro-Spring Fujimotoさんのプロフィールを閲覧しましょう。 株式会社ミクロ発條 - 代表取締役 · 職歴: 株式会社ミクロ発條 · 場所: 松本 - 長野 · LinkedInのつながり41人。 10",
+    "url": "https://jp.linkedin.com/in/micro-spring-fujimoto-43375823",
+    "pass": 3
+   },
+   {
+    "quote": "Takuya Kojiima - 株式会社ミクロ発條 - 代表取締役 | LinkedIn 株式会社ミクロ発條 - 代表取締役 · 職歴: 株式会社ミクロ発條 · 場所: 松本 - 長野 · LinkedInのつながり41人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでTakuya Kojiimaさんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/takuya-kojiima-b6a470196",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ミクロ発條 - Facebook ミクロ発條",
+    "url": "https://www.facebook.com/ミクロ発條-138000936295886/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ミクロ発條 - Facebook 株式会社ミクロ発條",
+    "url": "https://www.facebook.com/株式会社ミクロ発條-268009693261080/",
+    "pass": 3
+   },
+   {
+    "quote": "ミクロ発條株式会社 - Facebook ミクロ発條株式会社",
+    "url": "https://www.facebook.com/pages/ミクロ発條株式会社/106360082240989/",
+    "pass": 3
+   },
+   {
+    "quote": "微細加工工業会 | Taito-ku Tokyo - FacebookTakuya Kojima - Facebookミクロ発條は、このほど創業70周年を迎え、本日、記念式典が開催され...（株）ミクロ発條の「バネこま」 回るバネが綺麗で、ずっと見ていたく... Sep 1, 2026 · ミクロ発條さんの紹介です。 東京ビッグサイト東3ホールまでどうぞ！ #微細バネ #世界最小 #微細加工 #超精密ばね #Medtec 微細加工工業会 is at 東京国際展示場（東京ビッグサイト） / Tokyo Big Sight. Medtec Japan 2024出展中！ 三井ハイテックさんの紹介です。 Jul 9, 2026 · Takuya Kojima. 1,567 followers · 2 talking about this. Entrepreneur Nov 8, 2024 · ミク",
+    "url": "https://www.facebook.com/bisai.monozukuri/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://mikuro-spring.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mikuro-spring.com/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mikuro-spring.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mikuro-spring.com/products/va/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mikuro-spring.com/production/machinery/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mikuro-spring.com/company/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mikuro-spring.com/company/office/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mikuro-spring.com/company/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mikuro-spring.com/production/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mikuro-spring.com/products/superfine/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mikuro-spring.com/products/tip-spring/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mikuro-spring.com/products/medical/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mikuro-spring.com/products/other/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mikuro-spring.com/production/evaluation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mikuro-spring.com/production/quality/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mikuro-spring.com/company/vision/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mikuro-spring.com/company/csr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mikuro-spring.com/crew/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mikuro-spring.com/products/superfine/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mikuro-spring.com/crew/recruit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://mikuro-spring.com/asset/img/products/products_main_img.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://mikuro-spring.com/asset/img/products/products01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://mikuro-spring.com/asset/img/products/products01_sp.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://mikuro-spring.com/asset/img/products/products02.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://mikuro-spring.com/asset/img/products/products03.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://mikuro-spring.com/asset/img/products/products04.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://mikuro-spring.com/asset/img/products/products05.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://mikuro-spring.com/asset/img/company/company02.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://mikuro-spring.com/asset/img/products/va/va_main_img.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://mikuro-spring.com/asset/img/products/va/va01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://mikuro-spring.com/asset/img/products/va/va02.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://mikuro-spring.com/asset/img/products/va/va03.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mikuro-spring.com/company/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mikuro-spring.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/micro-spring/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mikuro-spring.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mikuro-spring.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/73957/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/watashino_action/n/ne96a55578160",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/misato_spot/n/nd30c8d291a28",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/（株）ミクロ発條",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/micro-spring-fujimoto-43375823",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/takuya-kojiima-b6a470196",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ミクロ発條-138000936295886/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株式会社ミクロ発條-268009693261080/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/ミクロ発條株式会社/106360082240989/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/bisai.monozukuri/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ミクロ発條 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ミクロ発條 会社概要 事業内容",
+   "results": [
+    "https://mikuro-spring.com/company/overview/",
+    "https://mikuro-spring.com/",
+    "https://www.atengineer.com/pr/micro-spring/company",
+    "https://compalyze.co.jp/company/9100001018683",
+    "https://metoree.com/companies/7657/",
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/02605-00.pdf",
+    "https://data-link-plus.com/jp/corporation/9100001018683"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ミクロ発條 お問い合わせ メール",
+   "results": [
+    "https://mikuro-spring.com/contact/",
+    "https://mikuro-spring.com/",
+    "https://ja.nc-net.or.jp/company/73957/inquiry/input/",
+    "https://www.mainichi-metal.com/お問い合わせ/",
+    "https://www.murata-spring.jp/contact/",
+    "https://ja.nc-net.or.jp/company/96430/inquiry/",
+    "https://meiko-sp.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ミクロ発條",
+   "results": [
+    "https://note.com/at_micro",
+    "https://note.com/mainichi_hatsujo/n/n1d2e43de2744",
+    "https://note.com/watashino_action/n/ne96a55578160",
+    "https://note.com/misato_spot/n/nd30c8d291a28",
+    "https://note.com/premopartner/n/nb97b6fec6956",
+    "https://note.com/maimai316/n/nbb59f8af68a0",
+    "https://note.com/tatsuya_sabato/n/n583e345543ed"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ミクロ発條",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com ミクロ発條",
+   "results": [
+    "https://jp.linkedin.com/company/（株）ミクロ発條",
+    "https://jp.linkedin.com/in/micro-spring-fujimoto-43375823",
+    "https://jp.linkedin.com/in/takuya-kojiima-b6a470196",
+    "https://jp.linkedin.com/in/momoko-ishijima-8ba769207",
+    "https://jp.linkedin.com/company/日本発條（株）",
+    "https://jp.linkedin.com/company/中央発條（株）",
+    "https://jp.linkedin.com/pulse/食品グレードの微結晶パラフィン市場の成長見通しと2026年から2033年にかけて予測される43のcagrを調査-switchsyncx-unise"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ミクロ発條",
+   "results": [
+    "https://www.facebook.com/ミクロ発條-138000936295886/",
+    "https://www.facebook.com/株式会社ミクロ発條-268009693261080/",
+    "https://www.facebook.com/pages/ミクロ発條株式会社/106360082240989/",
+    "https://www.facebook.com/bisai.monozukuri/",
+    "https://www.facebook.com/banenews.jp/posts/ミクロ発條はこのほど創業７０周年を迎え本日記念式典が開催されました/1091818259615621/",
+    "https://www.facebook.com/suwapremium/videos/株ミクロ発條のバネこま回るバネが綺麗でずっと見ていたくなりますよ/860612114065244/",
+    "https://www.facebook.com/takuya.kojima.545/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ミクロ発條 note 社長",
+   "results": [
+    "https://mikuro-spring.com/company/overview/",
+    "https://compalyze.co.jp/company/9100001018683",
+    "https://hondalab.jp/contents/ed7d07390d4b",
+    "https://www.shinshu-u.ac.jp/faculty/econlaw/lesson/cat10644/h30mikuro-kojima.php",
+    "https://catr.jp/companies/8f56b/245599",
+    "https://jp.linkedin.com/in/takuya-kojiima-b6a470196",
+    "https://mikuro-spring.com/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ミクロ発條 X 投稿",
+   "results": [
+    "https://mikuro-spring.com/",
+    "https://www.instagram.com/p/DTkGbimAWuF/",
+    "https://www.youtube.com/watch?v=LSCF9_kj6Ro",
+    "https://www.youtube.com/channel/UCKM4-GozuBmCVAc8Hgi1PZA",
+    "https://www.instagram.com/mikuro_cafe/",
+    "https://mikuro-spring.com/en/",
+    "https://wolf-fun.secret.jp/?cmd=trader_stock&twid=957600735302004737&code=5992"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像12件／外部15頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像12件／外部15頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式20頁／PDF・画像12件／外部15頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式20頁／PDF・画像12件／外部15頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式20頁／PDF・画像12件／外部15頁・検索9回）"
+ }
+}

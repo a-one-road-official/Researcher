@@ -1,0 +1,1760 @@
+{
+ "name": "Algolia",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜日本進出済",
+ "researched_at": "2026-12-01T08:14:43.517651+00:00",
+ "official_url": "https://www.algolia.com",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$334.2M",
+    "url": "https://getlatka.com/companies/algolia",
+    "pass": 3
+   },
+   {
+    "label": "Total funding",
+    "value": "$150,000,000",
+    "url": "https://prospeo.io/c/algolia-revenue",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$89,000",
+    "url": "https://prospeo.io/c/algolia-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "3790 El Camino Real, Unit #518, Palo Alto, California 94306, US",
+    "url": "https://prospeo.io/c/algolia-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2012",
+    "url": "https://prospeo.io/c/algolia-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "How will Algolia improve our search experience and conversions?",
+    "url": "https://www.algolia.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Can Algolia help shoppers find products faster and increase sales?",
+    "url": "https://www.algolia.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Guide shoppers to a confident purchase faster with conversational and agentic experiences that provide immediate insight.",
+    "url": "https://www.algolia.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Adjust how products appear across category and collection pages. Pin items, promote campaigns, or adapt ranking strategies without engineering support.",
+    "url": "https://www.algolia.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Recognized by IDC, Gartner, Forrester, and Paradigm B2B, Algolia helps enterprises turn search into a growth engine for AI-native experiences.",
+    "url": "https://www.algolia.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Gartner 2026 Magic Quadrant for Search and Product Discovery",
+    "url": "https://www.algolia.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Algolia is recognized as a Leader in the 2026 Gartner® Magic Quadrant™ for Search and Product Discovery as the market shifts toward AI-powered, agentic discovery.",
+    "url": "https://www.algolia.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Increased Operating Profit and Improved Efficiency",
+    "url": "https://www.algolia.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A Forrester Consulting study found Algolia delivered $3.1M NPV over three years, helping commerce teams improve relevance, automate merchandising, and grow revenue",
+    "url": "https://www.algolia.com/",
+    "pass": 1
+   },
+   {
+    "quote": "IDC recognized Algolia as a leader in general-purpose knowledge discovery software, citing the growing role of search in AI-powered workflows and enterprise knowledge experiences",
+    "url": "https://www.algolia.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Algolia earned 12 medals across 12 categories in Paradigm B2B’s 2025 Enterprise Combine for Search and Discovery, with customers praising speed, transparency, analytics, and ease of use",
+    "url": "https://www.algolia.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Here are just some of the ways Algolia technology provides value from day 1.",
+    "url": "https://www.algolia.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Quickly surface the right content",
+    "url": "https://www.algolia.com/",
+    "pass": 1
+   },
+   {
+    "quote": "customers get relevant results to find precisely what they’re looking for — in milliseconds.",
+    "url": "https://www.algolia.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AI algorithms are used to predict and show results from the most likely category of content in your index.",
+    "url": "https://www.algolia.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Deliver secure, production-ready agentic capabilities to your shoppers with brand and pricing certainty.",
+    "url": "https://www.algolia.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Algolia AI is always learning what drives conversion and reranks content to push better outcomes.",
+    "url": "https://www.algolia.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Your browser does not support the video tag.",
+    "url": "https://www.algolia.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How will Algolia improve our search experience and conversions?",
+    "url": "https://www.algolia.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Can Algolia help shoppers find products faster and increase sales?",
+    "url": "https://www.algolia.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "No noise. No searching. Just the right product, the right content, the right answer—exactly when you need it.",
+    "url": "https://www.algolia.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "We are open and honest. We give each other praise and criticism because we want to challenge each other and help one another grow.",
+    "url": "https://www.algolia.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "We want our teammates to succeed as much as we do ourselves. We believe each team member is as important as the other and we approach each new challenge knowing that we may not have all the answers.",
+    "url": "https://www.algolia.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Privacy isn’t a feature. It’s a foundation.",
+    "url": "https://www.algolia.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "At Algolia, your users are yours. Always. We don’t track them. We don’t profile them. And we never sell your data.",
+    "url": "https://www.algolia.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "You’ll always know where your data is, how it’s used, and why it matters. No surprises. No fine print.",
+    "url": "https://www.algolia.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Every product we build begins with one question: how do we protect what matters? From architecture to interface, security is not added on—it’s built in.",
+    "url": "https://www.algolia.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "How will Algolia improve our search experience and conversions?",
+    "url": "https://www.algolia.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Can Algolia help shoppers find products faster and increase sales?",
+    "url": "https://www.algolia.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Join the Algolia Partner Program",
+    "url": "https://www.algolia.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Learn more about our tiers, and unlock more benefits and resources as you progress through the tiers and grow with Algolia.",
+    "url": "https://www.algolia.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Listed below, Partner Paths are optional (separate from the Algolia Partner Program) and help you build customer solutions, market, and sell with Algolia.",
+    "url": "https://www.algolia.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Earn commissions by referring our solutions to your customers and prospects. With best-in-class search and AI solutions, as well as unrivaled expertise and support, it's easy to expand your customer base and hit your growth and revenue objectives",
+    "url": "https://www.algolia.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "partners embed Algolia’s AI‑powered search directly into their SaaS platform. This allows them to drive engagement, upsell premium functionality, and create new revenue streams without diluting their brand.",
+    "url": "https://www.algolia.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "offer customers a (new) premium upsell SKU in a bundled solution.",
+    "url": "https://www.algolia.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "act as an intermediary between Algolia and our customers. They can streamline the procurement process for the customer and are often seen in cases of government and educational agencies.",
+    "url": "https://www.algolia.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Learn more about our products, features, and use cases with learning paths, certifications, and dedicated partner office hours.",
+    "url": "https://www.algolia.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Whether your software is delivered as a SaaS solution or deployed by your customers, we can help you use best practices specific to your software or solution.",
+    "url": "https://www.algolia.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "are specialized software tools designed to streamline and accelerate business processes. Think of these as starter kits to help your customers build faster.",
+    "url": "https://www.algolia.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "When ready, submit your software for Algolia’s validation process.",
+    "url": "https://www.algolia.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "If approved, you’ll get a confirmation email and be added to the marketplace.",
+    "url": "https://www.algolia.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "\"Search is one of the prime components for intuitive user experiences and in today’s world of instant gratification, the difference of a few seconds can mean the difference between a successful conversion and failure.\"",
+    "url": "https://www.algolia.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "\"We appreciate Algolia's flexibility, helping us achieve a PoC with compliance on pricing and resources. Our customers are constantly in search of improvements for their search solution. Having Algolia by our side is a key element of success in our projects.\"",
+    "url": "https://www.algolia.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Digital Marketing Personalisation Manager",
+    "url": "https://www.algolia.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Deliver expert services to clients through training, certifications, and workshops.",
+    "url": "https://www.algolia.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Streamline data preparation and enhance data quality.",
+    "url": "https://www.algolia.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Connect to your existing stack via pre-built libraries and APIs.",
+    "url": "https://www.algolia.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Compare 24 LLMs on relevance, hallucinations, speed and cost in real agent workloads.",
+    "url": "https://www.algolia.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Professional Services",
+    "url": "https://www.algolia.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "How will Algolia improve our search experience and conversions?",
+    "url": "https://www.algolia.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Can Algolia help shoppers find products faster and increase sales?",
+    "url": "https://www.algolia.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "How will Algolia improve our search experience and conversions?",
+    "url": "https://www.algolia.com/customers/fern-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Can Algolia help shoppers find products faster and increase sales?",
+    "url": "https://www.algolia.com/customers/fern-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Easy integration and reduced onboarding friction",
+    "url": "https://www.algolia.com/customers/fern-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Fern generates SDKs and API documentation that companies are proud to share with their customers. Since launching in 2023, we’ve been trusted by over 150 customers, including industry leaders like Square, Webflow, ElevenLabs, LaunchDarkly, and Intercom, to power their developer experience (DX) and agent experience (AX).",
+    "url": "https://www.algolia.com/customers/fern-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Fern’s team of under 30 people works out of headquarters in Brooklyn, New York. The company launched during the Y Combinator accelerator program in early 2023.",
+    "url": "https://www.algolia.com/customers/fern-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Frictionless onboarding",
+    "url": "https://www.algolia.com/customers/fern-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Fern started working with Algolia in April 2021 with an open-source documentation tool called Docusaurus. The company needed a search tool for documentation and DocSearch by Algolia was the recommended path.",
+    "url": "https://www.algolia.com/customers/fern-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "When Fern started growing in 2023 with it’s own API Docs product, it stuck with Algolia. Not only was it Y Combinator affiliated, but Algolia’s startup program made it easy to integrate and provided a free year of service. “The startup program made it a no-brainer to start building on Algolia from day one.” recalls Danny Sheridan, CEO of Fern. It’s what Fern continues to use exclusively.",
+    "url": "https://www.algolia.com/customers/fern-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "That early experience was impactful for Fern and Algolia has become a core part of the product. “Algolia is too far in for us to rip, which is a great place to be. It just performs.”",
+    "url": "https://www.algolia.com/customers/fern-case-study",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "A Forrester Consulting study found Algolia delivered $3.1M NPV over three years, helping commerce teams improve relevance, automate merchandising, and grow revenue",
+    "url": "https://www.algolia.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Employees advancing AI retrieval innovation",
+    "url": "https://www.algolia.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Listed below, Partner Paths are optional (separate from the Algolia Partner Program) and help you build customer solutions, market, and sell with Algolia.",
+    "url": "https://www.algolia.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Earn commissions by referring our solutions to your customers and prospects. With best-in-class search and AI solutions, as well as unrivaled expertise and support, it's easy to expand your customer base and hit your growth and revenue objectives",
+    "url": "https://www.algolia.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "partners embed Algolia’s AI‑powered search directly into their SaaS platform. This allows them to drive engagement, upsell premium functionality, and create new revenue streams without diluting their brand.",
+    "url": "https://www.algolia.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Make sure you meet the submission requirements listed in the guidelines.",
+    "url": "https://www.algolia.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "That early experience was impactful for Fern and Algolia has become a core part of the product. “Algolia is too far in for us to rip, which is a great place to be. It just performs.”",
+    "url": "https://www.algolia.com/customers/fern-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "The company thrives on having a product that its customers recommend to their friends. Its goal is to keep growing at an aggressive quarterly rate in revenue as it takes on new business.",
+    "url": "https://www.algolia.com/customers/fern-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Track how category pages and collections perform with built-in analytics like engagement, conversion, and revenue. Identify what’s working and where to optimize.",
+    "url": "https://www.algolia.com/products/ai-browse",
+    "pass": 1
+   },
+   {
+    "quote": "Test and refine browsing experiences with built-in experimentation. Optimize for metrics like engagement, conversion, or revenue.",
+    "url": "https://www.algolia.com/products/ai-browse",
+    "pass": 1
+   },
+   {
+    "quote": "Results drive revenue",
+    "url": "https://www.algolia.com/products/ai/generative-experiences",
+    "pass": 1
+   },
+   {
+    "quote": "Greater revenue from search",
+    "url": "https://www.algolia.com/customers/walgreens?utm_cta=navigationpromo",
+    "pass": 1
+   },
+   {
+    "quote": "The company investigated the Algolia API Platform for Search & Discovery, with the goal of driving conversions, cart sizes, new promotions, increasing revenue, and improving customer loyalty and the shopping experience.",
+    "url": "https://www.algolia.com/customers/walgreens?utm_cta=navigationpromo",
+    "pass": 1
+   },
+   {
+    "quote": "Increased conversions and revenue from search",
+    "url": "https://www.algolia.com/customers/walgreens?utm_cta=navigationpromo",
+    "pass": 1
+   },
+   {
+    "quote": "As a result of improving the customer journey through search, Walgreens has seen significant improvements in several key performance indicators, including increases in search conversion, revenue from search, and click-through rate. The retail pharmacy has also seen a decrease in click position, indicating that customers are finding what they are looking for in fewer steps.",
+    "url": "https://www.algolia.com/customers/walgreens?utm_cta=navigationpromo",
+    "pass": 1
+   },
+   {
+    "quote": "Fitment accuracy depends on structured, trustworthy data, but parts data rarely arrives clean. As the saying goes, garbage in, garbage out. Algolia’s Data Enrichment and Transformation are built-in to help you standardize attributes, normalize references, improve metadata, and shape records for both search and AI experiences.",
+    "url": "https://www.algolia.com/industries/auto-parts",
+    "pass": 1
+   },
+   {
+    "quote": "Average daily revenue growth",
+    "url": "https://www.algolia.com/industries/auto-parts",
+    "pass": 1
+   },
+   {
+    "quote": "Track high-revenue search terms in real time, find those that don’t return results, evaluate category performance, and plan for seasonal success with historic events insights.",
+    "url": "https://www.algolia.com/industries/b2b-ecommerce",
+    "pass": 1
+   },
+   {
+    "quote": "est. annual revenue increase",
+    "url": "https://www.algolia.com/industries/ecommerce",
+    "pass": 1
+   },
+   {
+    "quote": "Incremental annual revenue",
+    "url": "https://www.algolia.com/industries/ecommerce",
+    "pass": 1
+   },
+   {
+    "quote": "Guided selling narrows complex choices down to a confident pick.",
+    "url": "https://www.algolia.com/industries/ecommerce",
+    "pass": 1
+   },
+   {
+    "quote": "$12M revenue lift",
+    "url": "https://www.algolia.com/industries/ecommerce",
+    "pass": 1
+   },
+   {
+    "quote": "Annual increase in net revenue from faster, more relevant discovery.",
+    "url": "https://www.algolia.com/industries/ecommerce",
+    "pass": 1
+   },
+   {
+    "quote": "“Algolia is a critical part of the navigation experience on Lacoste platforms globally. Not only does it provide the stellar user experience Lacoste is known for, but it more than doubled our global sales.”",
+    "url": "https://www.algolia.com/industries/fashion",
+    "pass": 1
+   },
+   {
+    "quote": "“Algolia has transformed search from something static into a dynamic part of our customer journey. It gives us autonomy, saves us time and delivers the relevance and personalization that helps close the distance between our customers and our product.”",
+    "url": "https://www.algolia.com/industries/fashion",
+    "pass": 1
+   },
+   {
+    "quote": "Algolia has consistently been recognized by Gartner® as a Leader in the Magic Quadrant™ for Search and Product Discovery, Nasdaq, G2, and other industry publications as a top-performer in search.",
+    "url": "https://www.algolia.com/industries/grocery",
+    "pass": 1
+   },
+   {
+    "quote": "Understand what drives engagement and revenue with deeper analytics. Continuously improve performance with data-backed decisions.",
+    "url": "https://www.algolia.com/de/pricing/grow-plan",
+    "pass": 1
+   },
+   {
+    "quote": "Track how search impacts business outcomes with insights into conversions and revenue.",
+    "url": "https://www.algolia.com/de/pricing/grow-plan",
+    "pass": 1
+   },
+   {
+    "quote": "Understand what drives engagement and revenue with deeper analytics. Continuously improve performance with data-backed decisions.",
+    "url": "https://www.algolia.com/fr/pricing/grow-plan",
+    "pass": 1
+   },
+   {
+    "quote": "Track how search impacts business outcomes with insights into conversions and revenue.",
+    "url": "https://www.algolia.com/fr/pricing/grow-plan",
+    "pass": 1
+   },
+   {
+    "quote": "Understand what drives engagement and revenue with deeper analytics. Continuously improve performance with data-backed decisions.",
+    "url": "https://www.algolia.com/de/pricing/grow-plan?utm_cta=topbannerpromo",
+    "pass": 1
+   },
+   {
+    "quote": "Track how search impacts business outcomes with insights into conversions and revenue.",
+    "url": "https://www.algolia.com/de/pricing/grow-plan?utm_cta=topbannerpromo",
+    "pass": 1
+   },
+   {
+    "quote": "Understand what drives engagement and revenue with deeper analytics. Continuously improve performance with data-backed decisions.",
+    "url": "https://www.algolia.com/fr/pricing/grow-plan?utm_cta=topbannerpromo",
+    "pass": 1
+   },
+   {
+    "quote": "Track how search impacts business outcomes with insights into conversions and revenue.",
+    "url": "https://www.algolia.com/fr/pricing/grow-plan?utm_cta=topbannerpromo",
+    "pass": 1
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/algolia/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Algolia Revenue 2024: $100M Est., $334.2M Raised",
+    "url": "https://getlatka.com/companies/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "revenue, valuation & funding",
+    "url": "https://getlatka.com/companies/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "Algolia's last reported revenue was $31.4M in December 2018 (Press & News). GetLatka estimates it at about $100M a year (December 2024).",
+    "url": "https://getlatka.com/companies/algolia",
+    "pass": 3
+   },
+   {
+    "quote": ", level with 19 others. The list ranks the 1,289 companies Nathan Latka has interviewed by revenue.",
+    "url": "https://getlatka.com/companies/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "All 4 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "How Algolia Crossed $20M ARR and Scaled to 6,000 Customers with 120% to 125% Net Revenue Retention (Interview with Co-Founder Nicolas Dessaigne)",
+    "url": "https://getlatka.com/companies/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue (2017)",
+    "url": "https://getlatka.com/companies/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "$20M ARR (milestone crossed that year)",
+    "url": "https://getlatka.com/companies/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "Net revenue retention (2018)",
+    "url": "https://getlatka.com/companies/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "Employees (2018)",
+    "url": "https://getlatka.com/companies/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "Algolia CEO, founders & employees",
+    "url": "https://getlatka.com/companies/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "Nicolas Dessaigne and Julien Lemoine founded Algolia in 2012. Stephen Lynch is CEO. Algolia has 899 employees (2026, LinkedIn estimate), up from 815 a year earlier.",
+    "url": "https://getlatka.com/companies/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "What is Algolia's revenue?",
+    "url": "https://getlatka.com/companies/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Algolia's revenue at about",
+    "url": "https://getlatka.com/companies/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Algolia have?",
+    "url": "https://getlatka.com/companies/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "How Algolia Crossed $20M ARR Making Engineers Answer Support Tickets",
+    "url": "https://getlatka.com/companies/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "The Latka List ranks the private, operating companies Nathan Latka has interviewed by the latest revenue figure on each profile, reported or estimated; equal figures share a rank.",
+    "url": "https://getlatka.com/companies/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "Algolia Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/algolia-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Algolia",
+    "url": "https://prospeo.io/c/algolia-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/algolia-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/algolia-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/algolia-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Algolia?",
+    "url": "https://prospeo.io/c/algolia-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Algolia is trusted by global leaders in many industries including retail, ecommerce, SaaS, media, and more. Backed by more than a decade of innovation and scale, our AI Search platform delivers:",
+    "url": "https://www.algolia.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Fern generates SDKs and API documentation that companies are proud to share with their customers. Since launching in 2023, we’ve been trusted by over 150 customers, including industry leaders like Square, Webflow, ElevenLabs, LaunchDarkly, and Intercom, to power their developer experience (DX) and agent experience (AX).",
+    "url": "https://www.algolia.com/customers/fern-case-study",
+    "pass": 1
+   },
+   {
+    "quote": ", one of the world’s leading telecommunications operators, has begun deploying",
+    "url": "https://www.algolia.com/about/news/algolia-s-custom-guardrails-enable-orange-group-to-deploy-ai-agents?utm_cta=topbannerpromo",
+    "pass": 1
+   },
+   {
+    "quote": "Read the full Orange Group case study",
+    "url": "https://www.algolia.com/about/news/algolia-s-custom-guardrails-enable-orange-group-to-deploy-ai-agents?utm_cta=topbannerpromo",
+    "pass": 1
+   },
+   {
+    "quote": "Purpose-built for the realities of automotive catalogs",
+    "url": "https://www.algolia.com/industries/auto-parts",
+    "pass": 1
+   },
+   {
+    "quote": "Algolia’s solution is engineered for the unique complexities of the automotive catalog, driving stronger business outcomes for OEMs, aftermarket brands, and distributors.",
+    "url": "https://www.algolia.com/industries/auto-parts",
+    "pass": 1
+   },
+   {
+    "quote": "More than 1700 manufacturers and distributors choose Algolia",
+    "url": "https://www.algolia.com/industries/b2b-ecommerce",
+    "pass": 1
+   },
+   {
+    "quote": "Display inventory specific to the warehouse they buy from.",
+    "url": "https://www.algolia.com/industries/b2b-ecommerce",
+    "pass": 1
+   },
+   {
+    "quote": "Computer Hardware Manufacturing",
+    "url": "https://www.featuredcustomers.com/vendor/algolia/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Computers and Electronics Manufacturing",
+    "url": "https://www.featuredcustomers.com/vendor/algolia/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Personal Care Product Manufacturing",
+    "url": "https://www.featuredcustomers.com/vendor/algolia/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Appliances, Electrical, and Electronics Manufacturing",
+    "url": "https://www.featuredcustomers.com/vendor/algolia/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Food and Beverage Manufacturing",
+    "url": "https://www.featuredcustomers.com/vendor/algolia/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Medical Equipment Manufacturing",
+    "url": "https://www.featuredcustomers.com/vendor/algolia/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Sporting Goods Manufacturing",
+    "url": "https://www.featuredcustomers.com/vendor/algolia/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Apparel Manufacturing",
+    "url": "https://www.featuredcustomers.com/vendor/algolia/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Footwear Manufacturing",
+    "url": "https://www.featuredcustomers.com/vendor/algolia/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Machinery Manufacturing",
+    "url": "https://www.featuredcustomers.com/vendor/algolia/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/algolia/case-studies",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Join the Algolia Partner Program",
+    "url": "https://www.algolia.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Submit an application to become a partner",
+    "url": "https://www.algolia.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Listed below, Partner Paths are optional (separate from the Algolia Partner Program) and help you build customer solutions, market, and sell with Algolia.",
+    "url": "https://www.algolia.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Value added resellers (VAR)",
+    "url": "https://www.algolia.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "act as an intermediary between Algolia and our customers. They can streamline the procurement process for the customer and are often seen in cases of government and educational agencies.",
+    "url": "https://www.algolia.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "All you need is your product data and access to Algolia’s APIs. From there, you can start experimenting with ready-to-use components or build custom generative experiences tailored to your brand. Need more help?",
+    "url": "https://www.algolia.com/products/ai/generative-experiences",
+    "pass": 1
+   },
+   {
+    "quote": "Modern vehicles are complex, but finding the right part shouldn’t be. Algolia’s Intelligent Auto Parts Solution supports ACES (fitment/vehicle compatibility) and PIES (product information) data standards to help OEMs, aftermarket brands, and distributors deliver accurate results by part number, vehicle details, or natural language.",
+    "url": "https://www.algolia.com/industries/auto-parts",
+    "pass": 1
+   },
+   {
+    "quote": "Algolia’s solution is engineered for the unique complexities of the automotive catalog, driving stronger business outcomes for OEMs, aftermarket brands, and distributors.",
+    "url": "https://www.algolia.com/industries/auto-parts",
+    "pass": 1
+   },
+   {
+    "quote": "Support diverse query behaviors — from OEM references and part numbers, to natural-language queries — while keeping compatibility front and center.",
+    "url": "https://www.algolia.com/industries/auto-parts",
+    "pass": 1
+   },
+   {
+    "quote": "Improve relevance across part numbers, OEM references, and synonyms so shoppers find matches even with abbreviations, alternate naming, or incomplete queries.",
+    "url": "https://www.algolia.com/industries/auto-parts",
+    "pass": 1
+   },
+   {
+    "quote": "Ensure a positive customer experience with an intelligent Shopping Assistant personalized to your brand. Your customers get the expert consultation they need and you get a proven way to reduce time to checkout by 50%.",
+    "url": "https://www.algolia.com/industries/fashion",
+    "pass": 1
+   },
+   {
+    "quote": "Deliver generative shopping experiences unique to your brand, like personalized descriptions and richer product stories that help you establish a memorable brand and urge shoppers to spend up to 27% more per year.",
+    "url": "https://www.algolia.com/industries/fashion",
+    "pass": 1
+   },
+   {
+    "quote": "Feature your own brands",
+    "url": "https://www.algolia.com/industries/grocery",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "If approved, you’ll get a confirmation email and be added to the marketplace.",
+    "url": "https://www.algolia.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "This profit simulator provides estimates based on industry benchmarks and Algolia's impact, as reported by current subscribers of Algolia. Contact us or visit our privacy policy page for more details.",
+    "url": "https://www.algolia.com/industries/ecommerce",
+    "pass": 1
+   },
+   {
+    "quote": "This profit simulator provides estimates based on industry benchmarks and Algolia's impact, as reported by current subscribers of Algolia. Contact us or visit our privacy policy page for more details.",
+    "url": "https://www.algolia.com/industries/fashion",
+    "pass": 1
+   },
+   {
+    "quote": "This profit simulator provides estimates based on industry benchmarks and Algolia's impact, as reported by current subscribers of Algolia. Contact us or visit our privacy policy page for more details.",
+    "url": "https://www.algolia.com/industries/grocery",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/algolia/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/algolia/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/algolia-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Algolia AI Searchとは？機能・料金・導入事例 | AI実装研究所",
+    "url": "https://ai-jisso.jp/products/algolia-ai-search/",
+    "pass": 3
+   },
+   {
+    "quote": "日本から無料開始・契約でき東京を含む支援拠点を公開",
+    "url": "https://ai-jisso.jp/products/algolia-ai-search/",
+    "pass": 3
+   },
+   {
+    "quote": "日本語検索を含む多言語NLPに対応するが管理画面と主要Docsは英語",
+    "url": "https://ai-jisso.jp/products/algolia-ai-search/",
+    "pass": 3
+   },
+   {
+    "quote": "Aloglia - 株式会社デジタルキューブ",
+    "url": "https://www.digitalcube.jp/business/algolia/",
+    "pass": 3
+   },
+   {
+    "quote": "Algolia Searchの使いどころと日本での利用条件 | apihub",
+    "url": "https://apihub.lb-product.com/resources/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "Algolia は多言語に対応するが、日本語のように単語境界が明確でない言語では、形態素解析ベースの検索エンジンとは挙動が異なる",
+    "url": "https://apihub.lb-product.com/resources/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "日本語データを扱うなら、導入初期に実データで検索品質を確かめておきたい",
+    "url": "https://apihub.lb-product.com/resources/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "日本語は単語の区切りが明示されないため、検索の挙動が英語と異なる",
+    "url": "https://apihub.lb-product.com/resources/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "Algolia Search を日本で使うときの条件",
+    "url": "https://apihub.lb-product.com/resources/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "請求・契約・日本語対応など、公式ドキュメントに明記されないことが多い項目を調査してまとめています",
+    "url": "https://apihub.lb-product.com/resources/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "他のリソースと横並びで比較する（日本で使うときの条件 一覧）→",
+    "url": "https://apihub.lb-product.com/resources/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "一部（日本語ドキュメントなし、日本語検索は対応）",
+    "url": "https://apihub.lb-product.com/resources/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "移行してわかった！AlgoliaとElasticsearchの違い｜Penmark Magazine | 株式会社ペンマーク",
+    "url": "https://note.com/penmarkjp/n/n4d69756b5b2d",
+    "pass": 3
+   },
+   {
+    "quote": "Penmark Magazine | 株式会社ペンマーク",
+    "url": "https://note.com/penmarkjp/n/n4d69756b5b2d",
+    "pass": 3
+   },
+   {
+    "quote": "日本の大学のシラバスデータを集めて、簡単に検索できる機能です",
+    "url": "https://note.com/penmarkjp/n/n4d69756b5b2d",
+    "pass": 3
+   },
+   {
+    "quote": "Typesenseが日本語対応が不十分だったので、Elasticsearchってどうなんだろう",
+    "url": "https://note.com/penmarkjp/n/n4d69756b5b2d",
+    "pass": 3
+   },
+   {
+    "quote": "「形態素解析」「N-Gram」という言葉が出てきましたが、これはいずれも、日本語の全文検索の技術を語る上では常識といえる言葉なのですが、ご存知でしたか？",
+    "url": "https://note.com/penmarkjp/n/n4d69756b5b2d",
+    "pass": 3
+   },
+   {
+    "quote": "Elasticsearchで日本語の全文検索の機能を実装する",
+    "url": "https://note.com/penmarkjp/n/n4d69756b5b2d",
+    "pass": 3
+   },
+   {
+    "quote": "こんにちは、株式会社 POL でエンジニアをしている山田高寛です",
+    "url": "https://note.com/tyrwzl/n/nf36b4ec3a284",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 POL では研究を頑張る理系学生のための採用プラットフォーム LabBase を開発・運営していますが、今回はその LabBase で利用している全文検索機能をリプレイスして、Algolia を導入した取り組みについて共有したいと思います",
+    "url": "https://note.com/tyrwzl/n/nf36b4ec3a284",
+    "pass": 3
+   },
+   {
+    "quote": "この課金体系（個人的に真の従量課金と呼びたい）が、プロダクトの性質（日本の新卒採用活動は時期性がある）としてや、導入時の不確定な状況にフィットしそうと思いました",
+    "url": "https://note.com/tyrwzl/n/nf36b4ec3a284",
+    "pass": 3
+   },
+   {
+    "quote": "また、Algolia は海外のサービスとはなりますが、検索クエリも日本語文章も扱えることができます",
+    "url": "https://note.com/tyrwzl/n/nf36b4ec3a284",
+    "pass": 3
+   },
+   {
+    "quote": "今回 Algolia の利用事例として、Algolia 日本法人の篠原様に Podcast 上にてインタビューしていただきました！こちらのページから Podcast を聞くことができるのでぜひ聞いてください",
+    "url": "https://note.com/tyrwzl/n/nf36b4ec3a284",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Algolia Announces Global Expansion Into Japan — May 21, 2019 · “With six successful years under our belt, Algolia has continued to expand our footprint around the world in order to better serve our international customers,” said Nicolas Dessaigne, founder and CEO of Algolia.",
+    "url": "https://www.algolia.com/about/news/algolia-announces-global-expansion-into-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Algolia AI Searchとは？機能・料金・導入事例 | AI実装研究所 — Algolia AI Searchの機能、料金、日本語対応、セキュリティ、導入事例を公式情報に基づき整理。 キーワード検索とベクトル検索を組み合わせ、意図理解、関連性順位、パーソナライズ、推薦、分析、生成AI体験をAPIと管理画面から提供する検索基盤です。",
+    "url": "https://ai-jisso.jp/products/algolia-ai-search/",
+    "pass": 3
+   },
+   {
+    "quote": "Aloglia - 株式会社デジタルキューブAlgolia Searchの使いどころと日本での利用条件 | apihubAlgoliaを使うにあたり調べたこと - QiitaShopifyとAlgoliaの連携：コンポーザブルアーキテクチャの概要 - Shop...イケてる全文検索サービス「Algolia」を触ってみよう - Qiita — Algolia はお客様のサイトやアプリケーションに効率的、柔軟、かつ洞察力のある検索を実装するためのソフトウェアとツールを提供しています。ホスト型検索エンジン機能を持ち、フルテキスト検索を可能にし、リアルタイムでの検索結果を届ける SaaS です。検索結果はブラウザベースの管理画面からまたは Web API を通して検索ロジックを設定することが可能です。 See full list on digitalcube.jp WordPress x Algo",
+    "url": "https://www.digitalcube.jp/business/algolia/",
+    "pass": 3
+   },
+   {
+    "quote": "Algolia Searchの使いどころと日本での利用条件 | apihub — 一般的な全文検索が数百ミリ秒かけて結果を返すのに対し、Algolia はインデックス設計とインフラを検索速度に振り切っており、EC の商品検索やドキュメントサイトの検索のように、レスポンスの速さがそのまま体験の質になる用途で力を発揮する。",
+    "url": "https://apihub.lb-product.com/resources/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "Algoliaを使うにあたり調べたこと - Qiita — 全文検索のSaasであるAlgoliaを使ってみました。 本記事では使用にあたり調べたことを記載します。 Algoliaを触り始めるにあたっての参考になれば 用語 Application 最も大きな管理単位 indexの集まり index 検索対象となるデータベース Object index内の1件のデータ ...",
+    "url": "https://qiita.com/XLndt70b/items/4292190a512b9ba24f33",
+    "pass": 3
+   },
+   {
+    "quote": "Algolia Announces Global Expansion Into Japan — May 21, 2019 · Tokyo marks Algolia’s sixth office space, with existing headquarters in Paris and San Francisco, and additional locations in New York, Atlanta and London.",
+    "url": "https://www.algolia.com/about/news/algolia-announces-global-expansion-into-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Algolia - The AI search and retrieval platform - Agentic — 18,000+ organizations trust Algolia to build intuitive, adaptive, high-performing experiences with a unified AI search & retrieval platform spanning agentic, generative, and search.",
+    "url": "https://www.algolia.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Aloglia - 株式会社デジタルキューブAlgolia Japan (@AlgoliaJapan) / Posts / XAlgoliaの日本法人の設立がアナウンスされました！ | shinodogg.comAlgolia in Japan - pay with a global Visa | GetPluHow does Algolia handle tokenization for Japanese characters? — Algolia はお客様のサイトやアプリケーションに効率的、柔軟、かつ洞察力のある検索を実装するためのソフトウェアとツールを提供しています。ホスト型検索エンジン機能を持ち、フルテキスト検索を可能にし、リアルタイムでの検索結果を届ける SaaS です。検索結果はブラウザベースの管理画面からまたは Web API を通して検索ロジックを設定することが可能です。 ",
+    "url": "https://www.digitalcube.jp/business/algolia/",
+    "pass": 3
+   },
+   {
+    "quote": "Algolia Japan (@AlgoliaJapan) / Posts / X — May 28, 2019 · AlgoliaJapan Location: Japan Website: https://www.algolia.com/ Joined: May 28, 2019 117Posts 1Following 32Followers @algolia",
+    "url": "https://x.com/AlgoliaJapan",
+    "pass": 3
+   },
+   {
+    "quote": "Algoliaの日本法人の設立がアナウンスされました！ | shinodogg.com — May 22, 2019 · プレスリリース やAlgoliaのCo-founder CEOである Nicolas Dessaigneのブログ記事 にあるように、先ほどAlgoliaの日本法人の設立がアナウンスされました。 こちらに合せて、色々カワイイSwag的なモノも仕込まれています 🙂",
+    "url": "https://shinodogg.com/2019/05/22/announcing-expansion-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Customer stories - Algolia — Customer stories More than 18,000 customers across 150+ countries selected Algolia to deliver measurable results",
+    "url": "https://www.algolia.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Case study for an online clothing company - AlgoliaAlgolia B2B Case Studies & Customer Successes123 Algolia Case Studies, Success Stories, & Customer StoriesA Customer Story: Algolia – Dun & Bradstreet124 Algolia Case Studies, Success Stories, & Customer StoriesB2B Case Studies: How Algolia Uses Software & Services — Attributes are the key-value pairs that compose records, and the records compose ",
+    "url": "https://www.algolia.com/doc/guides/going-to-production/case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Algolia B2B Case Studies & Customer Successes — See how Algolia solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "123 Algolia Case Studies, Success Stories, & Customer StoriesA Customer Story: Algolia – Dun & Bradstreet124 Algolia Case Studies, Success Stories, & Customer StoriesB2B Case Studies: How Algolia Uses Software & Services — Learn what their customers think, get 123 free case studies and more. Here’s how D&B is helping Algolia and its customers transform their site search programs with the power of ",
+    "url": "https://www.featuredcustomers.com/vendor/algolia/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "A Customer Story: Algolia – Dun & Bradstreet — Here’s how D&B is helping Algolia and its customers transform their site search programs with the power of data and the help of AI.",
+    "url": "https://www.dnb.com/en-us/customer-stories/algolia.html",
+    "pass": 3
+   },
+   {
+    "quote": "Algolia - 2026 Company Profile, Team, Funding & Competitors ...Algolia – Strategic Position & Company Metrics – 2026Algolia Revenue 2024: $100M Est., $334.2M Raised - LATKAAlgolia Revenue, Funding & Valuation - prospeo.ioAlgolia 2026 Company Profile: Valuation, Funding & Investors ...Algolia Inc - $175.2 M Revenue, Employees & Growth | Kona EquityAlgolia ARR, revenue, valuation and headcount (2026",
+    "url": "https://tracxn.com/d/companies/algolia/__gF6G4WW7-0HRy1v24WfihlrDIzEEC9pXvtiFXqLm9R4",
+    "pass": 3
+   },
+   {
+    "quote": "Algolia – Strategic Position & Company Metrics – 2026 — Discover Algolia's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "Algolia Revenue 2024: $100M Est., $334.2M Raised - LATKA — Oct 29, 2026 · Algolia is an AI search and retrieval platform that developers and businesses use to add search, product discovery and recommendations to their websites and apps; it says it powers 1.75 trillion searches a year for more than 18,000 businesses.",
+    "url": "https://getlatka.com/companies/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "Algolia Revenue, Funding & Valuation - prospeo.io — Algolia has revenue of $75,000,000, estimated valuation of $240,000,000, $150,000,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/algolia-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Algolia 2026 Company Profile: Valuation, Funding & Investors ...Algolia Inc - $175.2 M Revenue, Employees & Growth | Kona EquityAlgolia ARR, revenue, valuation and headcount (2026) — Information on valuation, funding, acquisitions, investors, and executives for Algolia. Use the PitchBook Platform to explore the full profile. Algolia Inc, has an estimated annual revenue of $175.2 M, with approximat",
+    "url": "https://pitchbook.com/profiles/company/59252-32",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "移行してわかった！AlgoliaとElasticsearchの違い Sep 9, 2022 · その前提で両者を比較すると、いずれも必要十分な機能はあります。 ただし、AlgoliaはIndexの考え方が若干特殊なので、これが問題になるかもしれません。 AlgoliaではIndexを作成すると、検索対象とするフィールドや、ソートキーはIndexの属性として定義します。",
+    "url": "https://note.com/penmarkjp/n/n4d69756b5b2d",
+    "pass": 3
+   },
+   {
+    "quote": "Algolia を利用した全文検索エンジンリプレイスの取り組み静的サイトで導入するサイト内検索：Lunr.js（自力）とAlgolia（外部...戦慄かなの｜note会計事務所勤務の私が感じる富裕層との格差｜たけ厄介特撮オタクの生態｜犬 - note（ノート）女の理想はセックスできるお父さん、男の理想はセックスできる男友達 LabBase は理系学生を採用したい人事担当者の方が学生を探してスカウトを送るサービスです。LabBase では全文検索を用意していて、理系学生の研究内容などを検索できるようになっております。この全文検索機能は以前まで、MySQL の Full-Text Search 機能を利用して実装していました 。 しかし、サービスが成長し、LabBase の利用者が増えるにつれて MySQL の Full-Text Search 機能を利用した全文検索機能では下記のような課題が",
+    "url": "https://note.com/tyrwzl/n/nf36b4ec3a284",
+    "pass": 3
+   },
+   {
+    "quote": "静的サイトで導入するサイト内検索：Lunr.js（自力）とAlgolia（外部... Aug 16, 2025 · ChatGPTを活用し、ブログ記事とHTMLコードを作成しました。 25.8.16 静的サイトで導入するサイト内検索：Lunr.js（自力）とAlgolia（外部）の2パターン解説 🔎 | SideNote > yamac33.github.io #ChatGPT #AI #AI活用 #blog #ブログ",
+    "url": "https://note.com/yamac33/n/n0c98c4f2823b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "移行してわかった！AlgoliaとElasticsearchの違い｜Penmark Magazine | 株式会社ペンマーク",
+    "url": "https://note.com/penmarkjp/n/n4d69756b5b2d",
+    "pass": 3
+   },
+   {
+    "quote": "移行してわかった！AlgoliaとElasticsearchの違い",
+    "url": "https://note.com/penmarkjp/n/n4d69756b5b2d",
+    "pass": 3
+   },
+   {
+    "quote": "Penmark Magazine | 株式会社ペンマーク",
+    "url": "https://note.com/penmarkjp/n/n4d69756b5b2d",
+    "pass": 3
+   },
+   {
+    "quote": "PenmarkではFirebaseを活用してスマホアプリを開発しています。Firebaseはモバイル開発に必要な機能の殆どを提供してくれます。ただ一つ足りないのがデータベースの検索機能です。No SQLであるFirestoreはリレーショナル・データベース(以降RDBと記載)のLIKE検索のような検索機能は有りません。",
+    "url": "https://note.com/penmarkjp/n/n4d69756b5b2d",
+    "pass": 3
+   },
+   {
+    "quote": "Penmarkの最も重要な機能であるシラバス検索を行うためにAlgoliaを使っていましたが、2022年度のシラバスデータ投入のタイミングでElasticsearchに移行しました。このため、全く同じサービス・機能を両方の検索エンジンを用いて実装したわけですが、両方で構築することで、2つのサービスはかなり異なるということがわかりました。",
+    "url": "https://note.com/penmarkjp/n/n4d69756b5b2d",
+    "pass": 3
+   },
+   {
+    "quote": "今回はAlgoliaとElasticsearchの２つの検索サービスについて、何がどう違うのかを整理することで、これから検索サービスを導入しようと考えている人の参考になればと思います。",
+    "url": "https://note.com/penmarkjp/n/n4d69756b5b2d",
+    "pass": 3
+   },
+   {
+    "quote": "1章では背景として、Penmarkで何が起きたのかを簡単にご説明します。比較記事は2章になりますので、比較がすぐに見たい方は2章から読んでいただければと思います。",
+    "url": "https://note.com/penmarkjp/n/n4d69756b5b2d",
+    "pass": 3
+   },
+   {
+    "quote": "PenmarkではFirebaseを用いてスマホアプリを開発しています。最も重要な機能として「シラバス検索」機能があります。日本の大学のシラバスデータを集めて、簡単に検索できる機能です。",
+    "url": "https://note.com/penmarkjp/n/n4d69756b5b2d",
+    "pass": 3
+   },
+   {
+    "quote": "Algolia を利用した全文検索エンジンリプレイスの取り組み｜Takahiro Yamada",
+    "url": "https://note.com/tyrwzl/n/nf36b4ec3a284",
+    "pass": 3
+   },
+   {
+    "quote": "Algolia を利用した全文検索エンジンリプレイスの取り組み",
+    "url": "https://note.com/tyrwzl/n/nf36b4ec3a284",
+    "pass": 3
+   },
+   {
+    "quote": "こんにちは、株式会社 POL でエンジニアをしている山田高寛です。",
+    "url": "https://note.com/tyrwzl/n/nf36b4ec3a284",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 POL では研究を頑張る理系学生のための採用プラットフォーム LabBase を開発・運営していますが、今回はその LabBase で利用している全文検索機能をリプレイスして、Algolia を導入した取り組みについて共有したいと思います。",
+    "url": "https://note.com/tyrwzl/n/nf36b4ec3a284",
+    "pass": 3
+   },
+   {
+    "quote": "LabBase は理系学生を採用したい人事担当者の方が学生を探してスカウトを送るサービスです。LabBase では全文検索を用意していて、理系学生の研究内容などを検索できるようになっております。この全文検索機能は以前まで、MySQL の Full-Text Search 機能を利用して実装していました [1]。",
+    "url": "https://note.com/tyrwzl/n/nf36b4ec3a284",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、サービスが成長し、LabBase の利用者が増えるにつれて MySQL の Full-Text Search 機能を利用した全文検索機能では下記のような課題が浮き上がってきました。",
+    "url": "https://note.com/tyrwzl/n/nf36b4ec3a284",
+    "pass": 3
+   },
+   {
+    "quote": "・パーサーが ngram しか利用できない",
+    "url": "https://note.com/tyrwzl/n/nf36b4ec3a284",
+    "pass": 3
+   },
+   {
+    "quote": "まず、１つ目の「パフォーマンス」について、MySQL を利用した全文検索では応答時間が平均して 4 秒ほどかかっておりました。次に２つ目の「パーサーが ngram しか利用できない」についてですが、Aurora MySQL を利用していたため、MeCab Full-Text Parser Plugin といった形態素解析を利用できませんでした。これらの課題に対処するために全文検索エンジンのリプレイスに取り組むことになりました。",
+    "url": "https://note.com/tyrwzl/n/nf36b4ec3a284",
+    "pass": 3
+   },
+   {
+    "quote": "静的サイトで導入するサイト内検索：Lunr.js（自力）とAlgolia（外部）の2パターン解説 🔎｜YaMac33",
+    "url": "https://note.com/yamac33/n/n0c98c4f2823b",
+    "pass": 3
+   },
+   {
+    "quote": "静的サイトで導入するサイト内検索：Lunr.js（自力）とAlgolia（外部）の2パターン解説 🔎",
+    "url": "https://note.com/yamac33/n/n0c98c4f2823b",
+    "pass": 3
+   },
+   {
+    "quote": "ChatGPTを活用し、ブログ記事とHTMLコードを作成しました。",
+    "url": "https://note.com/yamac33/n/n0c98c4f2823b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Algolia (@algolia) / X Algolia’s built-in A/B testing lets you validate entire search strategies, not just single tweaks, with real statistical rigor so you can optimize for the KPIs that matter.",
+    "url": "https://x.com/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "Algolia on X: \"The search box isn’t going away, it’s getting ... Algolia on X: \"The search box isn’t going away, it’s getting smarter. We’re combining chat, autocomplete, and AI agents into a single experience that helps users discover, refine, and explore without losing the speed of search.",
+    "url": "https://x.com/algolia/status/2105154925613187241",
+    "pass": 3
+   },
+   {
+    "quote": "Algolia on X: \"Search is evolving. AI is changing how people ... Live from the @NYSE, Algolia CEO Stephen Lynch shared what's next for AI-powered discovery, our work with @orange, and why product intelligence is the next big opportunity in retail.",
+    "url": "https://x.com/algolia/status/2119842524886139110",
+    "pass": 3
+   },
+   {
+    "quote": "Algolia on X: \"Compilers, code generators, preprocessors ... In this #AlgoliaDevCon replay, Algolia's Marwan Burelle draws on ~35 years of coding to look back at software history and make sense of where AI coding fits next.",
+    "url": "https://x.com/algolia/status/2107179771465486442",
+    "pass": 3
+   },
+   {
+    "quote": "Algolia (@algolia) / X Algolia's @patelpk72 sat down with #Walgreens to discuss how they leverage Algolia's powerful features & ease of implementation to boost employee efficiency, UX, conversions & ROI.",
+    "url": "https://x.com/algolia",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Algolia - LinkedIn The Algolia platform turns a company's products, content, and business rules into data that humans, applications and AI agents can act upon.",
+    "url": "https://www.linkedin.com/company/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "Algolia - LinkedIn Algolia | Rapidly create and scale AI-powered search and discovery across websites and applications. Algolia is fast, customizable and secure.",
+    "url": "https://www.linkedin.com/products/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "Algolia - LinkedIn Algolia is the leading AI Search & Retrieval platform, powering 1.75T+ searches a year for 18K+ businesses worldwide. | Algolia is the retrieval intelligence layer that turns intent into...",
+    "url": "https://uk.linkedin.com/company/algolia",
+    "pass": 3
+   },
+   {
+    "quote": "Algolia - LinkedIn Algolia is the leading AI Search & Retrieval platform, powering 1.75T+ searches a year for 18K+ businesses worldwide. | Algolia is the retrieval intelligence layer that turns intent into...",
+    "url": "https://fr.linkedin.com/company/algolia",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Algolia | San Francisco CA - FacebookLife is complicated, but finding what you need shouldn’t be ...Algolia - The #AlgoliaDevCon 2026 agenda just ... - FacebookSite search is complicated. Make it simple with Algolia, the ...Life is complicated, but finding what you need shouldn’t be ...Getting your search configuration right just got easier. With ...Join 18,000+ businesses that see higher conversi",
+    "url": "https://www.facebook.com/algolia/",
+    "pass": 3
+   },
+   {
+    "quote": "Life is complicated, but finding what you need shouldn’t be ... 1 day ago · Life is complicated, but finding what you need shouldn’t be. 🔎 AI Retrieval from Algolia empowers your audience to move from query to solution instantly with agentic generative search. ⚡️ Intelligent agents.",
+    "url": "https://www.facebook.com/algolia/videos/turn-complex-searches-into-instant-answers-with-ai-retrieval-from-algolia/1462609539182483/",
+    "pass": 3
+   },
+   {
+    "quote": "Algolia - The #AlgoliaDevCon 2026 agenda just ... - Facebook Aug 14, 2026 · From Algolia taking the stage to discuss how AI agents are reshaping shopping decisions to conversations about intelligent retrieval, agentic AI, and a little Pokémon nostalgia, there was plenty to keep us busy in Orlando.",
+    "url": "https://www.facebook.com/algolia/posts/the-algoliadevcon-2026-agenda-just-dropped-our-annual-virtual-developer-conferen/2009054980047676/",
+    "pass": 3
+   },
+   {
+    "quote": "Site search is complicated. Make it simple with Algolia, the ... Oct 16, 2026 · Site search is complicated. Make it simple with Algolia, the AI search tool that understands your customers.",
+    "url": "https://www.facebook.com/algolia/videos/ai-site-search-made-simple/1403646128598428/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.algolia.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.algolia.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.algolia.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.algolia.com/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.algolia.com/customers/fern-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.algolia.com/about/news/algolia-s-custom-guardrails-enable-orange-group-to-deploy-ai-agents?utm_cta=topbannerpromo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.algolia.com/products/ai-browse",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.algolia.com/products/ai/generative-experiences",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.algolia.com/customers/walgreens?utm_cta=navigationpromo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.algolia.com/industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.algolia.com/industries/auto-parts",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.algolia.com/industries/b2b-ecommerce",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.algolia.com/industries/b2b-tech",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.algolia.com/industries/ecommerce",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.algolia.com/industries/fashion",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.algolia.com/industries/grocery",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.algolia.com/de/pricing/grow-plan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.algolia.com/fr/pricing/grow-plan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.algolia.com/de/pricing/grow-plan?utm_cta=topbannerpromo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.algolia.com/fr/pricing/grow-plan?utm_cta=topbannerpromo",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.algolia.com/files/live/sites/www/files/careers/About/our-customers.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.algolia.com/files/live/sites/www/files/Partners/Partner-header-image.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.algolia.com/files/live/sites/www/files/Logos/twillio.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.algolia.com/files/live/sites/www/files/Logos/zapier.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ai-jisso.jp/products/algolia-ai-search/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.digitalcube.jp/business/algolia/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://apihub.lb-product.com/resources/algolia",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.digitalcube.jp/business/algolia/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/AlgoliaJapan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.casestudies.com/company/algolia",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/algolia/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/algolia/__gF6G4WW7-0HRy1v24WfihlrDIzEEC9pXvtiFXqLm9R4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://compworth.com/company/algolia",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/algolia",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/algolia-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/penmarkjp/n/n4d69756b5b2d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tyrwzl/n/nf36b4ec3a284",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamac33/n/n0c98c4f2823b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/algolia",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/algolia/status/2105154925613187241",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/algolia/status/2119842524886139110",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/algolia/status/2107179771465486442",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/algolia",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/algolia",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/algolia",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/company/algolia",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/algolia/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/algolia/videos/turn-complex-searches-into-instant-answers-with-ai-retrieval-from-algolia/1462609539182483/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/algolia/posts/the-algoliadevcon-2026-agenda-just-dropped-our-annual-virtual-developer-conferen/2009054980047676/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/algolia/videos/ai-site-search-made-simple/1403646128598428/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/algolia",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Algolia 日本 導入",
+   "results": [
+    "https://www.algolia.com/about/news/algolia-announces-global-expansion-into-japan",
+    "https://ai-jisso.jp/products/algolia-ai-search/",
+    "https://www.digitalcube.jp/business/algolia/",
+    "https://apihub.lb-product.com/resources/algolia",
+    "https://qiita.com/XLndt70b/items/4292190a512b9ba24f33",
+    "https://www.shopify.com/jp/blog/shopify-algolia-composable-architecture",
+    "https://qiita.com/yoohya/items/eefbb3a0dc60cd11ab9a"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Algolia 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.redhat.com/ja/explore/information/corporate-profile"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Algolia Japan",
+   "results": [
+    "https://www.algolia.com/about/news/algolia-announces-global-expansion-into-japan",
+    "https://www.algolia.com/",
+    "https://www.digitalcube.jp/business/algolia/",
+    "https://x.com/AlgoliaJapan",
+    "https://shinodogg.com/2019/05/22/announcing-expansion-japan/",
+    "https://getplu.com/jp/pay/how-to-pay-for-algolia-in-jp",
+    "https://support.algolia.com/hc/en-us/articles/4406263275921-How-does-Algolia-handle-tokenization-for-Japanese-characters"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Algolia manufacturing customer case study",
+   "results": [
+    "https://www.algolia.com/customers",
+    "https://www.algolia.com/doc/guides/going-to-production/case-study",
+    "https://www.casestudies.com/company/algolia",
+    "https://www.featuredcustomers.com/vendor/algolia/case-studies",
+    "https://www.dnb.com/en-us/customer-stories/algolia.html",
+    "https://www.featuredcustomers.com/vendor/algolia/case-studies?p=2",
+    "https://www.casestudies.com/customer/algolia"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Algolia white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.elastic.co/partners/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Algolia founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/algolia/__gF6G4WW7-0HRy1v24WfihlrDIzEEC9pXvtiFXqLm9R4",
+    "https://compworth.com/company/algolia",
+    "https://getlatka.com/companies/algolia",
+    "https://prospeo.io/c/algolia-revenue",
+    "https://pitchbook.com/profiles/company/59252-32",
+    "https://www.konaequity.com/company/algolia-inc-4391125223/",
+    "https://ai.lounge.ai/arr/algolia"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Algolia",
+   "results": [
+    "https://note.com/penmarkjp/n/n4d69756b5b2d",
+    "https://note.com/tyrwzl/n/nf36b4ec3a284",
+    "https://note.com/yamac33/n/n0c98c4f2823b",
+    "https://note.com/fab_kanano",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Algolia",
+   "results": [
+    "https://x.com/algolia",
+    "https://x.com/algolia/status/2105154925613187241",
+    "https://x.com/algolia/status/2119842524886139110",
+    "https://x.com/algolia/status/2107179771465486442",
+    "https://x.com/algolia/status/2119795649625432148",
+    "https://x.com/algolia/status/2118007232298197076",
+    "https://x.com/algolia/status/2119974830619361510"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Algolia",
+   "results": [
+    "https://www.linkedin.com/company/algolia",
+    "https://www.linkedin.com/products/algolia",
+    "https://uk.linkedin.com/company/algolia",
+    "https://fr.linkedin.com/company/algolia",
+    "https://uk.linkedin.com/company/algolia/jobs",
+    "https://au.linkedin.com/in/hamishogilvy",
+    "https://ro.linkedin.com/in/cborodescu"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Algolia",
+   "results": [
+    "https://www.facebook.com/algolia/",
+    "https://www.facebook.com/algolia/videos/turn-complex-searches-into-instant-answers-with-ai-retrieval-from-algolia/1462609539182483/",
+    "https://www.facebook.com/algolia/posts/the-algoliadevcon-2026-agenda-just-dropped-our-annual-virtual-developer-conferen/2009054980047676/",
+    "https://www.facebook.com/algolia/videos/ai-site-search-made-simple/1403646128598428/",
+    "https://www.facebook.com/algolia/videos/life-is-complicated-but-finding-what-you-need-shouldnt-be-ai-search-and-retrieva/2063871817644986/",
+    "https://www.facebook.com/algolia/videos/getting-your-search-configuration-right-just-got-easier-with-algolia-ai-assist-y/1153415024029913/",
+    "https://www.facebook.com/algolia/videos/convert-faster-rank-smarter/1547757663149806/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Algolia note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.algolia.com/about/leadership",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.jp/n/ncc37a1d4aa0b",
+    "https://note.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Algolia X 投稿",
+   "results": [
+    "https://x.com/algolia",
+    "https://www.algolia.com/",
+    "https://www.algolia.com/doc/guides/sending-and-managing-data/send-and-update-your-data/connectors/push",
+    "https://blog.csdn.net/weixin_34111819/article/details/93881617",
+    "https://www.aiguangchang.cn/ai-tools/128",
+    "https://note.com/pocketstudio/n/n7afabea20243",
+    "https://note.com/pocketstudio/n/n07a722c739c0"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部35頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部35頁・検索12回）"
+ }
+}

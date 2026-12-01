@@ -1,0 +1,682 @@
+{
+ "name": "株式会社トチバン",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T07:36:14.775386+00:00",
+ "official_url": "https://tochiban.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "【本社工場】　〒329-4305　栃木県栃木市岩舟町静戸1529-3 【伊勢崎工場】 〒379-2202　群馬県伊勢崎市赤堀鹿島町341-1",
+    "url": "https://tochiban.co.jp/pages/3/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　須藤　隆太",
+    "url": "https://tochiban.co.jp/pages/3/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "95名",
+    "url": "https://tochiban.co.jp/pages/3/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "業務内容",
+    "value": "【プレス加工】 精度・品質・コストを追求した自動ラインプレス加工、順送プレス加工、単発プレス加工。 家電や自動車、建設など様々な分野に向けて安定した量産体制を構築しています 。 鉄・ステンレス・アルミに加え、カラー鋼板を用いた外観品質が求められる部品にも対応可能です 。 【溶接加工】 アーク溶接、TIG溶接、スポット溶接に対応し、部品加工からユニット化まで幅広く手がけています。 溶接ロボットを活用した自動化により、安定した品質と生産性を実現し、多様なニーズに対応します。 【板金加工】 タレパン加工、NCベンダー加工により、試作部品から少量多品種の量産部品まで幅広く対応しています。 自動運転による24時間稼動体制を活用し、柔軟性と安定した生産を両立しています。 【金型加工】 プレス加工に不可欠な金型の設計・製作・解析を行っています。 社内生産向けはもちろん、金型単体でのご依頼にも対応し、品質と耐久性を重視した金型づくりを行っています。",
+    "url": "https://tochiban.co.jp/pages/3/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "栃木の地で培ってきた技術力と、自動化を軸とした生産体制、そして次世代を担う若い力を融合させ、今後も高品質・低コストな製品づくりを追求してまいります",
+    "url": "https://tochiban.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動化、省力化では他社を一歩リードしていると自負し、高品質の製品をより早くお届けすることをモットーとする職場です",
+    "url": "https://tochiban.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "これら自動化のノウハウにより、高品質で安価な製品をご提供いたします",
+    "url": "https://tochiban.co.jp/pages/19/",
+    "pass": 1
+   },
+   {
+    "quote": "アーク溶接やスポット溶接、TIG溶接で製品を実現致します",
+    "url": "https://tochiban.co.jp/pages/21/",
+    "pass": 1
+   },
+   {
+    "quote": "製品がスピーディーに出来上がっていくところに格好良さを感じています",
+    "url": "https://tochiban.co.jp/pages/29/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの職場は溶接ロボットを使って、トラックに使用するマフラーなどを作っていて、ロボットに動作を覚えさせて、図面通りの製品ができることにやりがいを感じています",
+    "url": "https://tochiban.co.jp/pages/29/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2080534/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2080534/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "板金部門では、試作から少量多品種の量産まで柔軟に対応し、精度とスピードを両立しています",
+    "url": "https://tochiban.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "タレパンやNCベンダーを駆使し、試作部品や少量多品種の量産品に対応します",
+    "url": "https://tochiban.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型単品のご依頼にも責任を持って対応いたします",
+    "url": "https://tochiban.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "板金部門においては試作品はもちろんのこと、多品種少量生産の体制を備えており、試作から量産まで一貫生産が可能です",
+    "url": "https://tochiban.co.jp/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "タレパン加工、NCベンダー加工により、試作部品から少量多品種の量産部品まで幅広く対応しています",
+    "url": "https://tochiban.co.jp/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産まで、少量多品種の生産に対応致します",
+    "url": "https://tochiban.co.jp/pages/20/",
+    "pass": 1
+   },
+   {
+    "quote": "板金部門においては試作品はもちろんのこと、多品種少量生産の体制を備えており、試作から量産まで一貫生産が可能です",
+    "url": "https://mono.ipros.com/company/detail/2080534/",
+    "pass": 3
+   },
+   {
+    "quote": "・アーク溶接の単品加工はもちろん、自動車用マフラーなどユニットに",
+    "url": "https://mono.ipros.com/company/detail/2080534/",
+    "pass": 3
+   },
+   {
+    "quote": "・タレパンなどで少量品の生産や試作から量産移行まで対応",
+    "url": "https://mono.ipros.com/company/detail/2080534/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "金型設計製作からプレス・板金・溶接・組立までを一貫して手がけ、家電部品や自動車部品を中心に、多様なニーズにお応えしています",
+    "url": "https://tochiban.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、金型部門は弊社で使用する大部分の金型の設計・製作はもちろん、金型のみのご注文にも責任を持って対応いたします",
+    "url": "https://tochiban.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ラインペーサーと順送プレスを用い、主に家電・自動車向け金属部品を高精度で量産します",
+    "url": "https://tochiban.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "溶接ロボットを8台導入しており、安定した品質と生産性を両立します",
+    "url": "https://tochiban.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型単品のご依頼にも責任を持って対応いたします",
+    "url": "https://tochiban.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は昭和33年に創業して以来60年間、プレス・板金・金型・溶接・組立を主業務とした部品メーカーとして発展して参りました",
+    "url": "https://tochiban.co.jp/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "金型部門では弊社で使用する自動搬送ライン用の金型や2mを超えるような順送用の精密金型を設計から製作まで行います",
+    "url": "https://tochiban.co.jp/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "もちろん、金型のみのご用命にも対応します",
+    "url": "https://tochiban.co.jp/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "8台の溶接ロボットが自動車部品など、種々の部品を溶接し、組み上げております",
+    "url": "https://tochiban.co.jp/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "家電や自動車、建設など様々な分野に向けて安定した量産体制を構築しています",
+    "url": "https://tochiban.co.jp/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "溶接ロボットを活用した自動化により、安定した品質と生産性を実現し、多様なニーズに対応します",
+    "url": "https://tochiban.co.jp/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工に不可欠な金型の設計・製作・解析を行っています",
+    "url": "https://tochiban.co.jp/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "社内生産向けはもちろん、金型単体でのご依頼にも対応し、品質と耐久性を重視した金型づくりを行っています",
+    "url": "https://tochiban.co.jp/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "自動搬送プレスロボットの1号機を導入",
+    "url": "https://tochiban.co.jp/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "アーク溶接ロボットの1号機を導入",
+    "url": "https://tochiban.co.jp/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "・6軸ロボット VR-006 2台",
+    "url": "https://tochiban.co.jp/pages/21/",
+    "pass": 1
+   },
+   {
+    "quote": "・6軸ロボット TA-1400 2台",
+    "url": "https://tochiban.co.jp/pages/21/",
+    "pass": 1
+   },
+   {
+    "quote": "・6軸ロボット TM-1400 WGⅢ 1台",
+    "url": "https://tochiban.co.jp/pages/21/",
+    "pass": 1
+   },
+   {
+    "quote": "・6軸ロボット YA-AR81 2台",
+    "url": "https://tochiban.co.jp/pages/21/",
+    "pass": 1
+   },
+   {
+    "quote": "金型加工｜株式会社トチバン（公式ホームページ）",
+    "url": "https://tochiban.co.jp/pages/24/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作からトライまで一貫した作業が可能です",
+    "url": "https://tochiban.co.jp/pages/24/",
+    "pass": 1
+   },
+   {
+    "quote": "設計は解析ソフトも備えており、高品質の金型をご提供します",
+    "url": "https://tochiban.co.jp/pages/24/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は昭和33年に創業して以来60年間、プレス、金型、板金、溶接、組立を主な業務とする部品メーカーとして発展し業界に貢献してまいりました",
+    "url": "https://tochiban.co.jp/pages/29/",
+    "pass": 1
+   },
+   {
+    "quote": "金型部門においては全長２メートル程度の大型金型を設計から製作まで行っており、溶接組立部門においては、部品加工のみならずある程度のユニットにまとめることでお客様のご要望にお応えしております",
+    "url": "https://tochiban.co.jp/pages/29/",
+    "pass": 1
+   },
+   {
+    "quote": "【プレス課】プレスロボット担当、5年目、23歳",
+    "url": "https://tochiban.co.jp/pages/29/",
+    "pass": 1
+   },
+   {
+    "quote": "私は、エアコンの部品をプレスロボットを使ってプレス加工しています",
+    "url": "https://tochiban.co.jp/pages/29/",
+    "pass": 1
+   },
+   {
+    "quote": "【溶接課】溶接ロボット担当、6年目、24歳",
+    "url": "https://tochiban.co.jp/pages/29/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの職場は溶接ロボットを使って、トラックに使用するマフラーなどを作っていて、ロボットに動作を覚えさせて、図面通りの製品ができることにやりがいを感じています",
+    "url": "https://tochiban.co.jp/pages/29/",
+    "pass": 1
+   },
+   {
+    "quote": "家電部品・自動車部品のことなら当社にお任せください！",
+    "url": "https://mono.ipros.com/company/detail/2080534/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は創業以来68年間、プレス・板金・金型・溶接・組立を主業務とした部品メーカーとして発展して参りました",
+    "url": "https://mono.ipros.com/company/detail/2080534/",
+    "pass": 3
+   },
+   {
+    "quote": "金型部門では弊社で使用する自動搬送ライン用の金型や2mを超えるような順送用の精密金型を設計から製作まで行います",
+    "url": "https://mono.ipros.com/company/detail/2080534/",
+    "pass": 3
+   },
+   {
+    "quote": "もちろん、金型のみのご用命にも対応可能です",
+    "url": "https://mono.ipros.com/company/detail/2080534/",
+    "pass": 3
+   },
+   {
+    "quote": "8台の溶接ロボットが自動車部品など、種々の部品を溶接し、組み上げております",
+    "url": "https://mono.ipros.com/company/detail/2080534/",
+    "pass": 3
+   },
+   {
+    "quote": "・コイルレベラーフィーダーから直結した8台プレスロボットライン、",
+    "url": "https://mono.ipros.com/company/detail/2080534/",
+    "pass": 3
+   },
+   {
+    "quote": "・アーク溶接の単品加工はもちろん、自動車用マフラーなどユニットに",
+    "url": "https://mono.ipros.com/company/detail/2080534/",
+    "pass": 3
+   },
+   {
+    "quote": "・単発・順送精密金型の設計から製造まで対応",
+    "url": "https://mono.ipros.com/company/detail/2080534/",
+    "pass": 3
+   },
+   {
+    "quote": "【家電・自動車・建設向け】精度・品質・コストを追求したプレス加工",
+    "url": "https://mono.ipros.com/company/detail/2080534/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "製作の依頼・お見積りなど業務に関するお問い合わせはこちら",
+    "url": "https://tochiban.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ｜株式会社トチバン（公式ホームページ）",
+    "url": "https://tochiban.co.jp/pages/5/",
+    "pass": 1
+   },
+   {
+    "quote": "■返信メールをお受け取りいただけるよう、受信設定（迷惑メール設定）等をお確かめください",
+    "url": "https://tochiban.co.jp/pages/5/",
+    "pass": 1
+   },
+   {
+    "quote": "※こちらのお問い合わせフォームからのセールス・勧誘等（営業メール）は、お断りしております",
+    "url": "https://tochiban.co.jp/pages/5/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社 案内｜株式 会社トチバン （公式ホームページ） — 会社 案内｜株式 会社トチバン （公式ホームページ） 株式会社トチバン https://tochiban.co.jp > pages",
+    "url": "https://tochiban.co.jp/pages/3/",
+    "pass": 3
+   },
+   {
+    "quote": "トチバン | 企業情報 - イプロス ものづくり — トチバン | 企業情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2080534/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社トチバン の資料 | 加工 会社 ナビ - 営業製作所 — 株式 会社トチバン の資料 | 加工 会社 ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > ... > 資料・カタログ",
+    "url": "https://eigyo-mfg.com/service/navi/company/ujF28ZhW0XiO/documents/YINY6elC",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 トチバン の 会社概要 ・求人情報【2026年時点】 — 株式会社 トチバン の 会社概要 ・求人情報【2026年時点】 SalesNow https://salesnow.jp > トップ > 都道府県 > 栃木県",
+    "url": "https://salesnow.jp/db/companies/jcb8jrkf37ekbttbg",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ ｜株式会社 トチバン （公式ホームページ） — お問い合わせ ｜株式会社 トチバン （公式ホームページ） 株式会社トチバン https://tochiban.co.jp > pages",
+    "url": "https://tochiban.co.jp/pages/5/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 トチバン の資料 | 加工会社ナビ - 営業製作所 — 株式会社 トチバン の資料 | 加工会社ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > ... > 資料・カタログ",
+    "url": "https://eigyo-mfg.com/service/navi/company/ujF28ZhW0XiO/documents/YINY6elC",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内｜株式会社 トチバン （公式ホームページ） — 会社案内｜株式会社 トチバン （公式ホームページ） 株式会社トチバン https://tochiban.co.jp > pages",
+    "url": "https://tochiban.co.jp/pages/3/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 トチバン （栃木県栃木市）の企業情報 - 企業クリップ — 株式会社 トチバン （栃木県栃木市）の企業情報 - 企業クリップ 企業クリップ https://clip-corporation.com > ... > 企業詳細",
+    "url": "https://clip-corporation.com/company-matching/company-details/?corporate_number=7060001016487",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "金澤 宏樹 - 株式会社トチバン - 営業 | LinkedIn 株式会社トチバン - 営業 · 職歴: 株式会社トチバン · 場所: 広域東京エリア · LinkedInのつながり1人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで金澤 宏樹さんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/宏樹-金澤-a5322834b",
+    "pass": 3
+   },
+   {
+    "quote": "2 \"金澤宏樹\" profiles | LinkedIn 株式会社トチバン - 営業 Greater Tokyo Area 株式会社トチバン",
+    "url": "https://www.linkedin.com/pub/dir/宏樹/金澤",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://tochiban.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tochiban.co.jp/pages/5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tochiban.co.jp/pages/3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tochiban.co.jp/pages/4/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tochiban.co.jp/pages/18/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tochiban.co.jp/pages/19/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tochiban.co.jp/pages/21/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tochiban.co.jp/pages/20/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tochiban.co.jp/pages/24/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tochiban.co.jp/pages/29/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tochiban.co.jp/pages/5/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2080534/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eigyo-mfg.com/service/navi/company/ujF28ZhW0XiO/documents/YINY6elC",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2080534/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eigyo-mfg.com/service/navi/company/ujF28ZhW0XiO/documents/YINY6elC",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/宏樹-金澤-a5322834b",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pub/dir/宏樹/金澤",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "トチバン 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.zen.co.jp/",
+    "https://www.techno-labo.com/",
+    "https://mono.ipros.com/cg2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E7%94%9F%E7%94%A3/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "http://www.plus-atlas.co.jp/trial.php",
+    "https://www.watanabe-mfg.co.jp/business/mold/",
+    "https://tochiban.co.jp/pages/20/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "トチバン 会社概要 事業内容",
+   "results": [
+    "https://tochiban.co.jp/pages/3/",
+    "https://mono.ipros.com/company/detail/2080534/",
+    "https://eigyo-mfg.com/service/navi/company/ujF28ZhW0XiO/documents/YINY6elC",
+    "https://salesnow.jp/db/companies/jcb8jrkf37ekbttbg",
+    "https://works.aqsh.co.jp/jobs/midcareer/09030-02943261",
+    "https://tochiban.co.jp/pages/20/",
+    "https://clip-corporation.com/company-matching/company-details/?corporate_number=7060001016487",
+    "https://ja.nc-net.or.jp/company/72090/",
+    "https://jobhakase.com/archives/72531",
+    "https://tochiban.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "トチバン お問い合わせ メール",
+   "results": [
+    "https://tochiban.co.jp/pages/5/",
+    "https://mono.ipros.com/company/detail/2080534/",
+    "https://eigyo-mfg.com/service/navi/company/ujF28ZhW0XiO/documents/YINY6elC",
+    "https://tochiban.co.jp/pages/3/",
+    "https://clip-corporation.com/company-matching/company-details/?corporate_number=7060001016487",
+    "https://ja.nc-net.or.jp/company/72090/",
+    "https://www.totsuhan.co.jp/contact.html",
+    "https://salesnow.jp/db/companies/jcb8jrkf37ekbttbg",
+    "https://info.tochigiya.jp/inquiry/catalogue/index.php",
+    "https://ja.nc-net.or.jp/company/72090/inquiry/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com トチバン",
+   "results": [
+    "https://note.com/just_sloth2137/m/m42291358c1e5",
+    "https://note.com/coto_game/n/nc38b69269a8f",
+    "https://note.com/fond_impala578/n/n7e6b714b079b",
+    "https://note.com/takami111/n/n1cd67bafcbd0",
+    "https://note.com/gazou774/n/n82b99b359f2b",
+    "https://note.com/korean_idol/n/naa18582b1093",
+    "https://note.com/hanshi_kase/n/n4c8e3e119b6e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com トチバン",
+   "results": [
+    "https://x.com/",
+    "https://x.com/ROI_DU_TRAVAIL/status/2117939013994889307",
+    "https://x.com/ROI_DU_TRAVAIL/status/2112557414302322925",
+    "https://x.com/TochiongarSeven/status/2070490848589185527",
+    "https://x.com/AMSu_BKK/status/2117089808791318584",
+    "https://x.com/999GE/status/2114933340617007422",
+    "https://x.com/tochii_ac_12457/status/2092900320372470002"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com トチバン",
+   "results": [
+    "https://www.linkedin.com/pub/dir/Hiroki/Kanazawa",
+    "https://jp.linkedin.com/pub/dir/Hiroki/Kanazawa/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/in/宏樹-金澤-a5322834b",
+    "https://www.linkedin.com/pub/dir/宏樹/金澤",
+    "https://jp.linkedin.com/pub/dir/Hiroki/Kanazawa/jp-0-日本",
+    "https://pk.linkedin.com/in/babumod420",
+    "https://za.linkedin.com/company/mibfa",
+    "https://uk.linkedin.com/in/katie-stephens-84b62913"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:facebook.com トチバン",
+   "results": [
+    "https://www.facebook.com/groups/1704250339645292/posts/39232884376355084/",
+    "https://www.facebook.com/groups/1095957124171309/posts/2684458568654482/",
+    "https://www.facebook.com/countrytown.amys/posts/hi%E3%82%AB%E3%83%95%E3%82%A7-%E3%82%A8%E3%82%A4%E3%83%9F%E3%83%BC%E3%82%BA%E3%81%A7%E3%81%99%E4%BB%8A%E9%80%B1%E3%81%AF-%E9%87%91%E5%9C%9F%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%81%97%E3%81%BE%E3%81%99%E9%80%B1%E6%9B%BF%E3%82%8F%E3%82%8A%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%B9%E3%83%88%E3%83%93%E3%83%BC%E3%83%95%E3%81%AE%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%82%B5%E3%83%B3%E3%83%89%E3%82%84%E3%81%8E%E3%81%B1%E3%82%93%E3%81%95%E3%82%93%E3%81%AE%E5%B0%8F%E9%BA%A6%E9%A6%99%E3%82%8B%E3%82%AB%E3%83%B3%E3%83%91%E3%83%BC%E3%83%8B%E3%83%A5%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC-%E3%82%84%E3%81%8D%E3%82%99%E3%81%AF%E3%82%9A/1670968507763834/",
+    "https://www.facebook.com/groups/1552741578166125/posts/24246646618348965/",
+    "https://www.facebook.com/groups/964703490223080/posts/25626848263581927/",
+    "https://www.facebook.com/groups/454058715004985/posts/2143904492687057/",
+    "https://www.facebook.com/100011274665631/videos/%D8%B3%D9%8A%D9%81-%D8%A7%D9%84%D8%AC%D8%A7%D8%A8%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%AB-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A-%D9%84%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%86%D9%8A-%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85-%D8%A3%D8%B9%D9%84%D9%86-%D8%A7%D9%84%D8%AC%D8%A7%D8%A8%D8%B1%D9%8A-%D8%B9%D9%82%D8%A8-%D8%B3%D8%AD%D8%A8-%D9%82%D8%B1%D8%B9%D8%A9/4242153859395547/",
+    "https://www.facebook.com/groups/361654867555711/posts/3014378922283279/",
+    "https://www.facebook.com/groups/1877221208957189/posts/29261803226738951/",
+    "https://www.facebook.com/トチバン株式会社-127467827108000/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "トチバン note 社長",
+   "results": [
+    "https://tochiban.co.jp/pages/3/",
+    "https://note.com/shacho_homon/m/m1bd972cc202e",
+    "https://ja.nc-net.or.jp/company/72090/",
+    "https://note.com/naofumit",
+    "https://note.com/nec_iise/n/ne0379b346770",
+    "https://note.com/conextivo_tomo",
+    "https://note.com/trex_ai",
+    "https://note.com/7ms",
+    "https://note.com/touen_8070",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "トチバン X 投稿",
+   "results": [
+    "https://x.com/tonden_jp/status/1818813901653332145",
+    "https://www.instagram.com/furihatakenji/",
+    "https://ja.wikipedia.org/wiki/%E5%BD%B1%E6%AD%A6%E8%80%85X",
+    "https://ameblo.jp/toshl-official/entry-12963000371.html",
+    "https://x.com/DrawingtheNazca/status/2121757556318376081",
+    "https://x.com/tosashin1028",
+    "http://twitter.com/tachansan",
+    "https://www.sotwe.com/tossirng",
+    "https://x.com/pjt_BS?lang=ja",
+    "https://x.com/michipo5/status/2116439464570716202"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

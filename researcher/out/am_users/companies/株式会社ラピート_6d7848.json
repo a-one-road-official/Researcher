@@ -1,0 +1,1014 @@
+{
+ "name": "株式会社ラピート",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:57:27.971968+00:00",
+ "official_url": "http://www.rapiit.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　重友 卓郎",
+    "url": "https://www.rapiit.com/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "30名",
+    "url": "https://www.rapiit.com/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒709-0717 岡山県赤磐市小瀬木50-19 TEL.086-995-9123　FAX.086-995-3444",
+    "url": "https://www.rapiit.com/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "業務内容",
+    "value": "試作鈑金加工　金型の設計・製作 熱可塑性樹脂複合材料：CFRTP/GFRTPの成形及び研究試作 3次元レーザー加工、治具・検具の設計・製作 3次元CADによるデータ作成、リバースエンジニアリング 多品種少量生産にも十分に対応",
+    "url": "https://www.rapiit.com/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "自動車部品メーカー各社、宇宙、航空、炭素複合材材料メーカー各社、商社",
+    "url": "https://www.rapiit.com/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "試作板金・CFRPの社内一貫製造による高精度・短納期を実現",
+    "url": "https://www.rapiit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "熱可塑性複合材成形・試作板金・3Dスキャンなど、設計から製造までの一貫加工サービス・作業工程を紹介しています",
+    "url": "https://www.rapiit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "熱可塑性複合材成形・試作板金・3Dスキャンなど、設計から製造までの一貫加工サービス・作業工程を紹介しています",
+    "url": "https://www.rapiit.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "ガラス繊維及び炭素繊維の実績があり、メーカーからの試作を行っています",
+    "url": "https://www.rapiit.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "熱可塑性樹脂複合材料：CFRTP/GFRTPの成形及び研究試作",
+    "url": "https://www.rapiit.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品メーカー各社、宇宙、航空、炭素複合材材料メーカー各社、商社",
+    "url": "https://www.rapiit.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ガラス繊維及び炭素繊維の実績があり、メーカーからの試作を行っています",
+    "url": "https://www.rapiit.com/about/cfrp_gfrp/",
+    "pass": 1
+   },
+   {
+    "quote": "ガラス繊維及び炭素繊維の実績もあり、メーカーからの試作を多数",
+    "url": "https://mono.ipros.com/product/detail/2000283228/",
+    "pass": 3
+   },
+   {
+    "quote": "【超硬・セラミックス】超精密研削加工【保証精度±１μm】",
+    "url": "https://mono.ipros.com/product/detail/2000283228/",
+    "pass": 3
+   },
+   {
+    "quote": "強化複合材を、",
+    "url": "https://makerzukan.jp/m/rapiit/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作板金・CFRPの社内一貫製造による高精度・短納期を実現",
+    "url": "https://www.rapiit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "熱可塑性複合材成形・試作板金・3Dスキャンなど、設計から製造までの一貫加工サービス・作業工程を紹介しています",
+    "url": "https://www.rapiit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "熱可塑性複合材成形・試作板金・3Dスキャンなど、設計から製造までの一貫加工サービス・作業工程を紹介しています",
+    "url": "https://www.rapiit.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "熱可塑成形の開発研究に力をいれており、試作～少量産に対応可能",
+    "url": "https://www.rapiit.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "ガラス繊維及び炭素繊維の実績があり、メーカーからの試作を行っています",
+    "url": "https://www.rapiit.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "支給頂いた3Dモデルを元に、金型設計～製品製作までを内製化しており、短納期での多品種少生産に対応できる体制を整えています",
+    "url": "https://www.rapiit.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "これまで培ってきた、自動車試作板金の技術で、アルミ材やハイテン材にも対応可能",
+    "url": "https://www.rapiit.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "熱可塑性樹脂複合材料：CFRTP/GFRTPの成形及び研究試作",
+    "url": "https://www.rapiit.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "他社に断られた試作、受けます",
+    "url": "https://www.rapiit.com/about/prototype-development/",
+    "pass": 1
+   },
+   {
+    "quote": "熱可塑成形の開発研究に力をいれており、試作～少量産に対応可能",
+    "url": "https://www.rapiit.com/about/cfrp_gfrp/",
+    "pass": 1
+   },
+   {
+    "quote": "ガラス繊維及び炭素繊維の実績があり、メーカーからの試作を行っています",
+    "url": "https://www.rapiit.com/about/cfrp_gfrp/",
+    "pass": 1
+   },
+   {
+    "quote": "支給頂いた3Dモデルを元に、金型設計～製品製作までを内製化しており、短納期での多品種少生産に対応できる体制を整えています",
+    "url": "https://www.rapiit.com/about/tsm/",
+    "pass": 1
+   },
+   {
+    "quote": "これまで培ってきた、自動車試作板金の技術で、アルミ材やハイテン材にも対応可能となっています",
+    "url": "https://www.rapiit.com/about/tsm/",
+    "pass": 1
+   },
+   {
+    "quote": "[社内] CAE解析(プレスシミュレーション)による試作工程加速化",
+    "url": "https://www.rapiit.com/blog/",
+    "pass": 1
+   },
+   {
+    "quote": "他社は経験が無くて断られたが、経験が無いけど挑戦してくれる、意気込み、マインド、試作実施有無を迷っている所に背中を押してくれた",
+    "url": "https://www.rapiit.com/%E5%A4%A7%E5%9E%8B%E6%88%90%E5%BD%A2%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC%E3%82%B1%E3%83%BC%E3%82%B9%E3%81%AE%E8%A8%AD%E5%82%99%E8%AA%B2%E9%A1%8C%E5%85%8B%E6%9C%8D/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ラピートは、試作鈑金加工、金型の設計・製作、3次元レーザー",
+    "url": "https://mono.ipros.com/product/detail/2000283228/",
+    "pass": 3
+   },
+   {
+    "quote": "熱可塑成形の開発研究に注力しており、試作から少量産に対応可能な",
+    "url": "https://mono.ipros.com/product/detail/2000283228/",
+    "pass": 3
+   },
+   {
+    "quote": "ガラス繊維及び炭素繊維の実績もあり、メーカーからの試作を多数",
+    "url": "https://mono.ipros.com/product/detail/2000283228/",
+    "pass": 3
+   },
+   {
+    "quote": "試作板金加工では、支給いただいた3Dモデルを元に、金型設計から",
+    "url": "https://mono.ipros.com/product/detail/2000283228/",
+    "pass": 3
+   },
+   {
+    "quote": "製品製作までを内製化し、短納期での多品種少量産に対応できる体制を",
+    "url": "https://mono.ipros.com/product/detail/2000283228/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ラピートは、試作鈑金加工、金型の設計・製作、3次元レーザー加工、治具・検具の設計・製作、3次元CADによるデータ作製を行い事業を展開している会社です",
+    "url": "https://mono.ipros.com/product/detail/2000283228/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ラピート（岡山県赤磐市）の設計・試作・板金加工・プレス加工・レーザー加工・金型｜メーカー図鑑",
+    "url": "https://makerzukan.jp/m/rapiit/",
+    "pass": 3
+   },
+   {
+    "quote": "試作板金と、",
+    "url": "https://makerzukan.jp/m/rapiit/",
+    "pass": 3
+   },
+   {
+    "quote": "（治具設計・試作（1個から））、",
+    "url": "https://makerzukan.jp/m/rapiit/",
+    "pass": 3
+   },
+   {
+    "quote": "試作（1個から）",
+    "url": "https://makerzukan.jp/m/rapiit/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "ラピートの板金加工は、お客様よりいただいた希望製品形状から3次元データ作成、金型製作、製品加工までの社内一貫製作が特徴です",
+    "url": "https://www.rapiit.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "支給頂いた3Dモデルを元に、金型設計～製品製作までを内製化しており、短納期での多品種少生産に対応できる体制を整えています",
+    "url": "https://www.rapiit.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "社内だとリソース不足で、製品が出来ても、強度評価まで手が廻らない",
+    "url": "https://www.rapiit.com/about/prototype-development/",
+    "pass": 1
+   },
+   {
+    "quote": "そんな時に、製品に合わせた試験評価環境の構築をしてくれた",
+    "url": "https://www.rapiit.com/about/prototype-development/",
+    "pass": 1
+   },
+   {
+    "quote": "ラピートの板金加工は、お客様よりいただいた希望製品形状から3次元データ作成、金型製作、製品加工までの社内一貫製作が特徴です",
+    "url": "https://www.rapiit.com/about/process/",
+    "pass": 1
+   },
+   {
+    "quote": "支給頂いた3Dモデルを元に、金型設計～製品製作までを内製化しており、短納期での多品種少生産に対応できる体制を整えています",
+    "url": "https://www.rapiit.com/about/tsm/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス成型シミュレーションソフト(オートフォーム)により、PC上で製品の成形性を確認します",
+    "url": "https://www.rapiit.com/about/3d/",
+    "pass": 1
+   },
+   {
+    "quote": "現物の製品は有るが、CADモデル及び図面が無い",
+    "url": "https://www.rapiit.com/about/3d/",
+    "pass": 1
+   },
+   {
+    "quote": "製品形状の3Dカラーマップ比較",
+    "url": "https://www.rapiit.com/about/3d/",
+    "pass": 1
+   },
+   {
+    "quote": "成形品サイズが大きすぎ、国内、海外にも対応できる設備が存在せず、自社でも対応は出来ず、製品化の見通しが立たない状況だった",
+    "url": "https://www.rapiit.com/%E5%A4%A7%E5%9E%8B%E6%88%90%E5%BD%A2%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC%E3%82%B1%E3%83%BC%E3%82%B9%E3%81%AE%E8%A8%AD%E5%82%99%E8%AA%B2%E9%A1%8C%E5%85%8B%E6%9C%8D/",
+    "pass": 1
+   },
+   {
+    "quote": "製品製作までを内製化し、短納期での多品種少量産に対応できる体制を",
+    "url": "https://mono.ipros.com/product/detail/2000283228/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (4)",
+    "url": "https://mono.ipros.com/product/detail/2000283228/",
+    "pass": 3
+   },
+   {
+    "quote": "製品製作まで、",
+    "url": "https://makerzukan.jp/m/rapiit/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "ラピートの板金加工は、お客様よりいただいた希望製品形状から3次元データ作成、金型製作、製品加工までの社内一貫製作が特徴です",
+    "url": "https://www.rapiit.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "支給頂いた3Dモデルを元に、金型設計～製品製作までを内製化しており、短納期での多品種少生産に対応できる体制を整えています",
+    "url": "https://www.rapiit.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "これまで培ってきた、自動車試作板金の技術で、アルミ材やハイテン材にも対応可能",
+    "url": "https://www.rapiit.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "3次元レーザー加工、治具・検具の設計・製作",
+    "url": "https://www.rapiit.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品メーカー各社、宇宙、航空、炭素複合材材料メーカー各社、商社",
+    "url": "https://www.rapiit.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "社内一貫生産なので、治具も社内で製作なので、とても早く開発を廻してくれた",
+    "url": "https://www.rapiit.com/about/prototype-development/",
+    "pass": 1
+   },
+   {
+    "quote": "ラピートの板金加工は、お客様よりいただいた希望製品形状から3次元データ作成、金型製作、製品加工までの社内一貫製作が特徴です",
+    "url": "https://www.rapiit.com/about/process/",
+    "pass": 1
+   },
+   {
+    "quote": "支給頂いた3Dモデルを元に、金型設計～製品製作までを内製化しており、短納期での多品種少生産に対応できる体制を整えています",
+    "url": "https://www.rapiit.com/about/tsm/",
+    "pass": 1
+   },
+   {
+    "quote": "これまで培ってきた、自動車試作板金の技術で、アルミ材やハイテン材にも対応可能となっています",
+    "url": "https://www.rapiit.com/about/tsm/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作前に部品の成形性ワレ・シワを確認します",
+    "url": "https://www.rapiit.com/about/3d/",
+    "pass": 1
+   },
+   {
+    "quote": "​金型に見込み補正を行い、スプリングバックを低減させます",
+    "url": "https://www.rapiit.com/about/3d/",
+    "pass": 1
+   },
+   {
+    "quote": "成形品：自動車用バッテリーケースの実寸[2,500mm×1,500mm]",
+    "url": "https://www.rapiit.com/%E5%A4%A7%E5%9E%8B%E6%88%90%E5%BD%A2%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC%E3%82%B1%E3%83%BC%E3%82%B9%E3%81%AE%E8%A8%AD%E5%82%99%E8%AA%B2%E9%A1%8C%E5%85%8B%E6%9C%8D/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ラピートは、試作鈑金加工、金型の設計・製作、3次元レーザー",
+    "url": "https://mono.ipros.com/product/detail/2000283228/",
+    "pass": 3
+   },
+   {
+    "quote": "加工、治具・検具の設計・製作、3次元CADによるデータ作製を行い",
+    "url": "https://mono.ipros.com/product/detail/2000283228/",
+    "pass": 3
+   },
+   {
+    "quote": "試作板金加工では、支給いただいた3Dモデルを元に、金型設計から",
+    "url": "https://mono.ipros.com/product/detail/2000283228/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ラピートは、試作鈑金加工、金型の設計・製作、3次元レーザー加工、治具・検具の設計・製作、3次元CADによるデータ作製を行い事業を展開している会社です",
+    "url": "https://mono.ipros.com/product/detail/2000283228/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ラピート（岡山県赤磐市）の設計・試作・板金加工・プレス加工・レーザー加工・金型｜メーカー図鑑",
+    "url": "https://makerzukan.jp/m/rapiit/",
+    "pass": 3
+   },
+   {
+    "quote": "（治具設計・試作（1個から））、",
+    "url": "https://makerzukan.jp/m/rapiit/",
+    "pass": 3
+   },
+   {
+    "quote": "（金型の製作から）、",
+    "url": "https://makerzukan.jp/m/rapiit/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "また、スキャニングした3Dデータは「CAM・データ分析・調査・確認用」などさまざまな用途に応用する事が出来ま",
+    "url": "https://www.rapiit.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "3D-CAD／CAM",
+    "url": "https://www.rapiit.com/about/technique/",
+    "pass": 1
+   },
+   {
+    "quote": "3D-CAD/CAM",
+    "url": "https://www.rapiit.com/about/technique/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター",
+    "url": "https://www.rapiit.com/about/technique/",
+    "pass": 1
+   },
+   {
+    "quote": "X7 (カーボンファイバー造形)",
+    "url": "https://www.rapiit.com/about/technique/",
+    "pass": 1
+   },
+   {
+    "quote": "Mark Two(卓上カーボンファイバー造形)",
+    "url": "https://www.rapiit.com/about/technique/",
+    "pass": 1
+   },
+   {
+    "quote": "Anisoprint Composer(卓上3Dプリンター)",
+    "url": "https://www.rapiit.com/about/technique/",
+    "pass": 1
+   },
+   {
+    "quote": "また、スキャニングした3Dデータは「CAM・データ分析・調査・確認用」などさまざまな用途に応用する事が出来ます",
+    "url": "https://www.rapiit.com/about/3d/",
+    "pass": 1
+   },
+   {
+    "quote": "カーボンファイバー3Dプリンター",
+    "url": "https://www.rapiit.com/about/3d/",
+    "pass": 1
+   },
+   {
+    "quote": "爆乳2次元バーチャルアイドルシンガー中村P子[Pieko Nakamura](Vtuber)",
+    "url": "https://note.com/tag/%E3%83%A9%E3%83%94%E3%83%BC%E3%83%88",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.instagram.com/agg_railroad/",
+    "url": "https://note.com/agg_railroad/n/nfab0ed21d64f",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "応募に関するお問い合わせは、下記のエントリーフォームよりお送りください",
+    "url": "https://www.rapiit.com/recruit/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社ラピート | チャレンジマインドあふれる技術者集団 — ラピートがモットーとしているのは、ユーザー各位から寄せられるご要望に対し、創意と工夫をもって積極果敢にチャレンジすることです。 技術をよりいっそう高め、ユーザー各位にとって真の頼れるパートナーへ…私たちの新たな決意です。",
+    "url": "http://www.rapiit.com/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ラピート 事業紹介 ラピート | イプロスものづくり — 株式会社ラピートは、試作鈑金加工、金型の設計・製作、3次元レーザー加工、治具・検具の設計・製作、3次元CADによるデータ作製を行い事業を展開している会社です。 一貫製作体制を整えているのでスピーディーな対応が可能です。",
+    "url": "https://mono.ipros.com/product/detail/2000283228/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ラピート（岡山県赤磐市）の設計・試作・板金加工・プレス加... — 株式会社ラピート とは？ ラピート の特徴 赤磐市で 金属部品の 板金加工を 受託する会社。 受けている 加工は 設計・ 試作・板金加工・ プレス加工・ レーザー 加工・ 金型です。",
+    "url": "https://makerzukan.jp/m/rapiit/",
+    "pass": 3
+   },
+   {
+    "quote": "試作板金 | 株式会社ラピート — 支給頂いた3Dモデルを元に、金型設計～製品製作までを内製化しており、短納期での多品種少生産に対応できる体制を整えています。 これまで培ってきた、自動車試作板金の技術で、アルミ材やハイテン材にも対応可能となっています。",
+    "url": "https://www.rapiit.com/about/tsm/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社ラピート — CONTACT お問い合わせ CASE STUDY 事例紹介 株式会社ラピート 〒709-0717 岡山県赤磐市小瀬木50-19 TEL : 086-995-9123 FAX : 086-995-3444 アクセスマップはこちら",
+    "url": "https://www.rapiit.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ 確認 | 株式会社ラピート — CONTACT お問い合わせ CASE STUDY 事例紹介 株式会社ラピート 〒709-0717 岡山県赤磐市小瀬木50-19 TEL : 086-995-9123 FAX : 086-995-3444 アクセスマップはこちら",
+    "url": "https://www.rapiit.com/contact/confirmation/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社ラピート — 御社名および担当者様のお名前 (必須) メールアドレス (必須) お問い合わせ内容 誤送信防止の為、上に表示されている英数字を下の欄に入力ください 休業日や繁忙期などはお返事が遅くなる場合がありますことをご了承ください。",
+    "url": "http://rapiit.jp/contactform",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | ラピート行政書士事務所 — May 23, 2023 · 氏名 電話番号 メールアドレス 会社名 題名 メッセージ本文 (任意)",
+    "url": "https://office-rapito.com/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "ラピートの人気・新着記事まとめ｜note 南海電鉄の特急ラピートは、独特なデザインで関西国際空港と市内を結ぶ象徴的な列車です。 新型車両の導入計画やラッピング列車の記録、乗車体験などの記事が集まっています。",
+    "url": "https://note.com/tag/ラピート",
+    "pass": 3
+   },
+   {
+    "quote": "【南海】特急「ラピート」後継導入、デザインはフェラーリなどのピニ... Aug 6, 2026 · 南海電鉄が発表した新型空港特急「ラピート」の後継車両。 そのデザインを手掛けるのは、なんとフェラーリなどで知られるイタリアのピニンファリーナ社。 世界のトップデザインが日本の鉄路にどう融合するのか。 贅沢なプロジェクトの幕開けです！",
+    "url": "https://note.com/azumakanako/n/nefd8c4d72b96",
+    "pass": 3
+   },
+   {
+    "quote": "南海「ラピート」の生きる道 新型空港特急登場でどうなる？ Aug 9, 2026 · 新型空港特急の登場は、 ラピートの終わりではなく、 ラピートの「次の仕事」を考える きっかけなのかもしれない。 新型車両が走り始める その日までに、ラピートの 「もう一つの生きる道」が 見つかっていることを期待したい ところです。",
+    "url": "https://note.com/takanobu1026/n/nf69866ef95a1",
+    "pass": 3
+   },
+   {
+    "quote": "ラピート（南海電鉄） v.s ハローキティはるか（JR西日本） 関西国際... May 1, 2022 · それが、関西国際空港アクセス特急のラピート（南海電鉄）とハローキティはるか（JR西日本）です。 私は山口県で生まれ育ち、大学から上京して東京近辺に住んでいるので、いわゆる関西圏に住んだ事がありません。",
+    "url": "https://note.com/agg_railroad/n/nfab0ed21d64f",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "南海電鉄の特急ラピートは、独特なデザインで関西国際空港と市内を結ぶ象徴的な列車です。",
+    "url": "https://note.com/tag/%E3%83%A9%E3%83%94%E3%83%BC%E3%83%88",
+    "pass": 3
+   },
+   {
+    "quote": "新型車両の導入計画やラッピング列車の記録、乗車体験などの記事が集まっています。",
+    "url": "https://note.com/tag/%E3%83%A9%E3%83%94%E3%83%BC%E3%83%88",
+    "pass": 3
+   },
+   {
+    "quote": "南海電鉄の特急ラピートは、独特なデザインで関西国際空港と市内を結ぶ象徴的な列…",
+    "url": "https://note.com/tag/%E3%83%A9%E3%83%94%E3%83%BC%E3%83%88",
+    "pass": 3
+   },
+   {
+    "quote": "南海本線（泉佐野～和歌山港）・多奈川線・加太線のホームの長さ～四国への玄関口だったのはもう過去の話～",
+    "url": "https://note.com/tag/%E3%83%A9%E3%83%94%E3%83%BC%E3%83%88",
+    "pass": 3
+   },
+   {
+    "quote": "ボツ下書きを供養する（2021年２、３月）",
+    "url": "https://note.com/tag/%E3%83%A9%E3%83%94%E3%83%BC%E3%83%88",
+    "pass": 3
+   },
+   {
+    "quote": "岸和田で撮ったキン肉マン車両（2019年7月）",
+    "url": "https://note.com/tag/%E3%83%A9%E3%83%94%E3%83%BC%E3%83%88",
+    "pass": 3
+   },
+   {
+    "quote": "『平行と垂直』 大貴にとっての【ラピート】を詳しく考察〜そしてロケ地 居酒屋とカステラも",
+    "url": "https://note.com/tag/%E3%83%A9%E3%83%94%E3%83%BC%E3%83%88",
+    "pass": 3
+   },
+   {
+    "quote": "爆乳2次元バーチャルアイドルシンガー中村P子[Pieko Nakamura](Vtuber)",
+    "url": "https://note.com/tag/%E3%83%A9%E3%83%94%E3%83%BC%E3%83%88",
+    "pass": 3
+   },
+   {
+    "quote": "【南海】特急「ラピート」後継導入、デザインはフェラーリなどのピニンファリーナ社〜2026/8/7注目の鉄道ニュース｜東 香名子's note",
+    "url": "https://note.com/azumakanako/n/nefd8c4d72b96",
+    "pass": 3
+   },
+   {
+    "quote": "【南海】特急「ラピート」後継導入、デザインはフェラーリなどのピニンファリーナ社〜2026/8/7注目の鉄道ニュース",
+    "url": "https://note.com/azumakanako/n/nefd8c4d72b96",
+    "pass": 3
+   },
+   {
+    "quote": "※各ニュースリンクは上記ページに掲載されています。メルマガに登録すると、読みやすい形で記事が届きます。",
+    "url": "https://note.com/azumakanako/n/nefd8c4d72b96",
+    "pass": 3
+   },
+   {
+    "quote": "本日の鉄道ニュース。南海電鉄が発表した新型空港特急「ラピート」の後継車両。そのデザインを手掛けるのは、なんとフェラーリなどで知られるイタリアのピニンファリーナ社。世界のトップデザインが日本の鉄路にどう融合するのか。贅沢なプロジェクトの幕開けです！",
+    "url": "https://note.com/azumakanako/n/nefd8c4d72b96",
+    "pass": 3
+   },
+   {
+    "quote": "【南海】特急「ラピート」後継導入、デザインはフェラーリなどのピニンファリーナ社",
+    "url": "https://note.com/azumakanako/n/nefd8c4d72b96",
+    "pass": 3
+   },
+   {
+    "quote": "【東武】FRUITS ZIPPERコラボ初日に注意喚起「スピーカーに録音機器を近づける行為」",
+    "url": "https://note.com/azumakanako/n/nefd8c4d72b96",
+    "pass": 3
+   },
+   {
+    "quote": "【予約】JR東海「EXサービス」JR西日本「e5489」10月から連携、機能拡充へ",
+    "url": "https://note.com/azumakanako/n/nefd8c4d72b96",
+    "pass": 3
+   },
+   {
+    "quote": "【787系】宮崎駅で「スワローおひさま」ひなたフェス開催日に夜間滞在イベント",
+    "url": "https://note.com/azumakanako/n/nefd8c4d72b96",
+    "pass": 3
+   },
+   {
+    "quote": "南海「ラピート」の生きる道 新型空港特急登場でどうなる？｜つばめ すわろう",
+    "url": "https://note.com/takanobu1026/n/nf69866ef95a1",
+    "pass": 3
+   },
+   {
+    "quote": "南海「ラピート」の生きる道 新型空港特急登場でどうなる？",
+    "url": "https://note.com/takanobu1026/n/nf69866ef95a1",
+    "pass": 3
+   },
+   {
+    "quote": "「新型車両」と「ラピート」の共存に期待したい",
+    "url": "https://note.com/takanobu1026/n/nf69866ef95a1",
+    "pass": 3
+   },
+   {
+    "quote": "【みんなで創る】クロサキナオの運営マガジン",
+    "url": "https://note.com/takanobu1026/n/nf69866ef95a1",
+    "pass": 3
+   },
+   {
+    "quote": "ラピート（南海電鉄） v.s ハローキティはるか（JR西日本） 関西国際空港アクセス特急撮り比べ｜映像クリエイターの「撮り鉄」ここだけの話",
+    "url": "https://note.com/agg_railroad/n/nfab0ed21d64f",
+    "pass": 3
+   },
+   {
+    "quote": "ラピート（南海電鉄） v.s ハローキティはるか（JR西日本） 関西国際空港アクセス特急撮り比べ",
+    "url": "https://note.com/agg_railroad/n/nfab0ed21d64f",
+    "pass": 3
+   },
+   {
+    "quote": "4月初めの西日本ロケは、桜と鉄道が主なテーマだったわけですが、唯一、電車だけを目的に撮影した場所があります。",
+    "url": "https://note.com/agg_railroad/n/nfab0ed21d64f",
+    "pass": 3
+   },
+   {
+    "quote": "それが、関西国際空港アクセス特急のラピート（南海電鉄）とハローキティはるか（JR西日本）です。",
+    "url": "https://note.com/agg_railroad/n/nfab0ed21d64f",
+    "pass": 3
+   },
+   {
+    "quote": "私は山口県で生まれ育ち、大学から上京して東京近辺に住んでいるので、いわゆる関西圏に住んだ事がありません。",
+    "url": "https://note.com/agg_railroad/n/nfab0ed21d64f",
+    "pass": 3
+   },
+   {
+    "quote": "「隣の芝は青い」ということわざがあるように、「関西圏を走る列車が魅力的」に見えるのです。",
+    "url": "https://note.com/agg_railroad/n/nfab0ed21d64f",
+    "pass": 3
+   },
+   {
+    "quote": "今年１月に西日本を周った帰りには、JR京都線（東海道本線）の「山崎のサントリーカーブ」へ行きました。",
+    "url": "https://note.com/agg_railroad/n/nfab0ed21d64f",
+    "pass": 3
+   },
+   {
+    "quote": "関東圏では見る事の無い、さまざまな列車を撮影できて、「鉄道ファン」として純粋に楽しい経験ができました。",
+    "url": "https://note.com/agg_railroad/n/nfab0ed21d64f",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "株式会社ラピート (@rapiit_okayama_) / Posts / X 株式会社ラピート (@rapiit_okayama_) - Posts - 金型設計から成形まで社内一貫生産をしており、 部品形状・構造等の成形性や生産性に対する問題解決の提案型企業です。 リアルドライビングシミュレーター『Drive-X』を製造しております。",
+    "url": "https://x.com/rapiit_okayama_",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ラピート【公式】 (@rapiit_kappa) / X コタロウに会いにきてくれて大大大感謝です！！ 次回は 12/12.13泉佐野フェスと 12/20のファニコンファンミでお会いしましょう！ ハッピーナッツ🥜！！",
+    "url": "https://x.com/rapiit_kappa",
+    "pass": 3
+   },
+   {
+    "quote": "ラピートα (@alpha_rapit) / X 関西生まれ、元・鹿児島離島の民、今は四国は高松に転職。 お出かけを兼ねYouTubeにて、「乗り物ぶらぶら徘徊」シリーズ動画とショートを細々とUP中♪ 駅メモは路線乗車記録がメイン。 最近VTuber観始めた。",
+    "url": "https://x.com/alpha_rapit",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ラピート【公式】 on X: \"お知らせ 本日20時より発売となりま... お知らせ 本日20時より発売となります🌈 よろしくお願い申し上げます🍔 ふなっしートークショーin横須賀『これっきりナシスカ』 9/22 (火・祝) 2026年9月22日 (火) #LivePocket",
+    "url": "https://x.com/rapiit_kappa/status/2086727014338429379",
+    "pass": 3
+   },
+   {
+    "quote": "ラピート (@dakachan) / Posts and Replies / X Feb 3, 2010 · グループ共通商品券が70名様に当たる🎉 🔽応募方法 ① @shimamura_gr をフォロー ②この投稿をリポスト ③特設ページの応募要項同意ボタンにチェック ④当落を確認 ※非公開アカウントでの参加は不可 11/26 (日)まで！ 👇特設ページは画像をTAP！",
+    "url": "https://x.com/dakachan/with_replies",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ラピート【公式】 (@rapiit_kappa) / X Jul 30, 2010 · グッズ製作会社、コンサート、スポーツ、映画、ノベルティ、キャラクター等のグッズデザイン、開発、製造、輸入。商品等のお問合せは当社までご連絡ください。自社キャラのじゅっけんカッパのコタロウ、下町人情剣士スミダー、ライセンスキャラのふなっしー、カパル等々",
+    "url": "https://x.com/rapiit_kappa",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "重友 健吾 - 株式会社ラピート - 役員 | LinkedInLinkedIn Login, Sign in | LinkedInLinkedIn 日本: ログインまたはメンバー登録Tabarak Zitawi - Software Engineering Student | Aspiring Full ...Katie Stephens - Chief People Officer at Partnering Health ...Michael Cole - -- | LinkedIn 株式会社ラピート - 役員 · 職歴: 株式会社ラピート · 場所: 1000001。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで重友 健吾さんのプロフィールを閲覧しましょう。 Login to LinkedIn to keep in touch with peop",
+    "url": "https://jp.linkedin.com/in/健吾-重友-5624322aa",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "南海電鉄 - \\ラピートのデザイン資料初公開！髙島屋大阪店で「南海ラ... Aug 4, 2024 · さらに「南海ラピート30周年展」に合わせ、8月7日（ 水）に演歌歌手 徳永ゆうきさんを難波駅の1日駅長に任命します。 当 日は、特急ラピートのお見送り、南海ラピート30周年 展特設ステージで電車トークやじゃんけん大会、歌謡 ショーを行います。",
+    "url": "https://www.facebook.com/nankairailway/photos/ラピートのデザイン資料初公開髙島屋大阪店で南海ラピート３０周年展開催8月7日水12日月髙島屋大阪店7階グランドホールで空港特急ラピートが9月4日に運行開始30周/873733964788263/",
+    "pass": 3
+   },
+   {
+    "quote": "Facebook 【スーパーシートに座れるチャンス到来！ 】 ラピートのスーパーシートにご乗車されたことはありますか？ エグゼクティブなひとときを味わうことができる特別な空間ですが、なんと8/1（月）からレギュラーシートの料金でご乗車できます！",
+    "url": "https://www.facebook.com/nankairailway/photos/スーパーシートに座れるチャンス到来ラピートのスーパーシートにご乗車されたことはありますかエグゼクティブなひとときを味わうことができる特別な空間ですがなんと81月/1081650015235851/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.rapiit.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rapiit.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rapiit.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rapiit.com/about/technique/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rapiit.com/about/prototype-development/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rapiit.com/about/process/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rapiit.com/about/cfrp_gfrp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rapiit.com/about/tsm/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rapiit.com/about/3d/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rapiit.com/blog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rapiit.com/%E5%A4%A7%E5%9E%8B%E6%88%90%E5%BD%A2%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC%E3%82%B1%E3%83%BC%E3%82%B9%E3%81%AE%E8%A8%AD%E5%82%99%E8%AA%B2%E9%A1%8C%E5%85%8B%E6%9C%8D/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rapiit.com/recruit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.rapiit.com/wp/wp-content/uploads/2026/03/%E8%A3%BD%E5%93%81%E7%94%A8%E9%80%94%E3%81%AB%E5%90%88%E3%82%8F%E3%81%9B%E3%81%9F%E5%BC%B7%E5%BA%A6%E8%A9%A6%E9%A8%93-770x520.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.rapiit.com/wp/wp-content/uploads/2026/03/%E8%A3%BD%E5%93%81%E7%94%A8%E9%80%94%E3%81%AB%E5%90%88%E3%82%8F%E3%81%9B%E3%81%9F%E5%BC%B7%E5%BA%A6%E8%A9%A6%E9%A8%93-380x380.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/product/detail/2000283228/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://makerzukan.jp/m/rapiit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://rapiit.jp/contactform",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/%E3%83%A9%E3%83%94%E3%83%BC%E3%83%88",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/azumakanako/n/nefd8c4d72b96",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/takanobu1026/n/nf69866ef95a1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/agg_railroad/n/nfab0ed21d64f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/rapiit_okayama_",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/rapiit_kappa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/alpha_rapit",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/rapiit_kappa/status/2086727014338429379",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/健吾-重友-5624322aa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nankairailway/photos/ラピートのデザイン資料初公開髙島屋大阪店で南海ラピート３０周年展開催8月7日水12日月髙島屋大阪店7階グランドホールで空港特急ラピートが9月4日に運行開始30周/873733964788263/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nankairailway/photos/スーパーシートに座れるチャンス到来ラピートのスーパーシートにご乗車されたことはありますかエグゼクティブなひとときを味わうことができる特別な空間ですがなんと81月/1081650015235851/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/dakachan/with_replies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/rapiit_kappa",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ラピート 取扱製品 試作 小ロット",
+   "results": [
+    "http://www.rapiit.com/",
+    "https://mono.ipros.com/product/detail/2000283228/",
+    "https://makerzukan.jp/m/rapiit/",
+    "https://3d-moroto.com/prototype/",
+    "https://www.rapiit.com/about/tsm/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://mono.ipros.com/company/detail/2055014/category/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ラピート 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ラピート お問い合わせ メール",
+   "results": [
+    "https://www.rapiit.com/contact/",
+    "https://www.rapiit.com/contact/confirmation/",
+    "http://rapiit.jp/contactform",
+    "https://office-rapito.com/contact/",
+    "https://www.marriott.com/ja/marriott/contact.mi",
+    "http://rapiit.jp/funassy",
+    "https://www.nankai.co.jp/traffic/digital/rapit.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ラピート",
+   "results": [
+    "https://note.com/tag/ラピート",
+    "https://note.com/azumakanako/n/nefd8c4d72b96",
+    "https://note.com/takanobu1026/n/nf69866ef95a1",
+    "https://note.com/agg_railroad/n/nfab0ed21d64f",
+    "https://note.com/yk317ss/n/n3b4ea5807000",
+    "https://note.com/dentetsuplus/n/na85baac7e5e9",
+    "https://note.com/tetsuji_kita/n/n65a36e02a515"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ラピート",
+   "results": [
+    "https://x.com/rapiit_okayama_",
+    "https://x.com/rapiit_kappa",
+    "https://x.com/alpha_rapit",
+    "https://x.com/rapiit_kappa/status/2086727014338429379",
+    "https://x.com/rapiit_kappa/status/2113155309112115447",
+    "https://x.com/rapiit_kappa/status/2112429793203601645",
+    "https://help.x.com/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ラピート",
+   "results": [
+    "https://jp.linkedin.com/in/健吾-重友-5624322aa",
+    "https://www.linkedin.com/login/",
+    "https://jp.linkedin.com/",
+    "https://uk.linkedin.com/in/michael-cole-6b6965369",
+    "https://www.linkedin.com/",
+    "https://ps.linkedin.com/in/tabarak-zitawi",
+    "https://uk.linkedin.com/in/katie-stephens-84b62913"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ラピート",
+   "results": [
+    "https://www.facebook.com/nankairailway/photos/ラピートのデザイン資料初公開髙島屋大阪店で南海ラピート３０周年展開催8月7日水12日月髙島屋大阪店7階グランドホールで空港特急ラピートが9月4日に運行開始30周/873733964788263/",
+    "https://www.facebook.com/nankairailway/photos/スーパーシートに座れるチャンス到来ラピートのスーパーシートにご乗車されたことはありますかエグゼクティブなひとときを味わうことができる特別な空間ですがなんと81月/1081650015235851/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/61573455039757/videos/993567823492695/",
+    "https://www.facebook.com/p/ラピート行政書士事務所-61563651251414/",
+    "https://www.facebook.com/peach.aviation/photos/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ラピート note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/sadaaki",
+    "http://rapiit.jp/",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ラピート X 投稿",
+   "results": [
+    "https://search.yahoo.co.jp/realtime/search/ラピート/",
+    "https://x.com/dakachan/with_replies",
+    "https://x.com/rapiit_kappa",
+    "https://labomipost.com/",
+    "https://help.x.com/ja/using-x/how-to-post",
+    "https://note.com/mgane/n/n1c0d7384c8a0",
+    "https://help.x.com/ja/using-x/posting-gifs-and-pictures"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式12頁／PDF・画像2件／外部16頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式12頁／PDF・画像2件／外部16頁・検索9回）"
+ }
+}

@@ -1,0 +1,1051 @@
+{
+ "name": "Botika",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T07:29:59.463589+00:00",
+ "official_url": "https://botika.io",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Prints stay aligned, logos stay placed, texture stays readable. Botika pays attention to the small details.",
+    "url": "https://botika.com/",
+    "pass": 1
+   },
+   {
+    "quote": "48 products arrived at the warehouse",
+    "url": "https://botika.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Accelerate your production cycles and deliver new collections in days. Update looks and refresh images without sacrificing quality.",
+    "url": "https://botika.com/",
+    "pass": 1
+   },
+   {
+    "quote": "90% ↓ lower production costs",
+    "url": "https://botika.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Studio-quality fashion shots without inflating budgets. The same professional look, minus the production overhead.",
+    "url": "https://botika.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A dedicated Botika team builds your brand book and custom models with you. You direct and approve, and every image is reviewed before it goes live.",
+    "url": "https://botika.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Start on your own products",
+    "url": "https://botika.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Pick your models, backgrounds and poses, and get publish-ready images of your products, on brand every time. Nothing to set up or prompt.",
+    "url": "https://botika.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Using Botika's AI models has transformed our approach to fashion photography.\"",
+    "url": "https://botika.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Executive Vice President",
+    "url": "https://botika.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Realism is a set of small checks, not one quality. Here is a five-point test you can run on your own products in an afternoon.",
+    "url": "https://botika.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Make AI Jewellery And Fashion Ads In Minutes! (SellerPic AI Tutorial)",
+    "url": "https://www.youtube.com/watch?v=p27-P2FYSb4&vl=ja",
+    "pass": 3
+   },
+   {
+    "quote": "How To Start Making AI Videos in 2026 (Beginner Guide)",
+    "url": "https://www.youtube.com/watch?v=dtCygTT1D9U",
+    "pass": 3
+   },
+   {
+    "quote": "shopioso-shop.fourthwall.com/products/shopioso-vault-access?variant=4489cc53-df3f-4ba5-9f8a-3e9921c2cbf0",
+    "url": "https://www.youtube.com/watch?v=dtCygTT1D9U",
+    "pass": 3
+   },
+   {
+    "quote": "Previewing a Project on Botika: AI Fashion Photoshoot",
+    "url": "https://www.youtube.com/watch?v=dtCygTT1D9U",
+    "pass": 3
+   },
+   {
+    "quote": "How to Use the Botika Shopify App for AI Product Photos",
+    "url": "https://www.youtube.com/watch?v=dtCygTT1D9U",
+    "pass": 3
+   },
+   {
+    "quote": "Previewing Generated Images on a Botika Free Account",
+    "url": "https://www.youtube.com/watch?v=dtCygTT1D9U",
+    "pass": 3
+   },
+   {
+    "quote": "Previewing Women’s AI Fashion Photoshoot Results",
+    "url": "https://www.youtube.com/watch?v=dtCygTT1D9U",
+    "pass": 3
+   },
+   {
+    "quote": "https://shopioso.com/shopify-pre-buil...",
+    "url": "https://www.youtube.com/watch?v=dtCygTT1D9U",
+    "pass": 3
+   },
+   {
+    "quote": "How Do SellerPic and Botika Pricing Models Compare?",
+    "url": "https://www.sellerpic.ai/jp/blog/sellerpic-vs-botika-ai-fashion-model-generator",
+    "pass": 3
+   },
+   {
+    "quote": "Pricing Comparison Table",
+    "url": "https://www.sellerpic.ai/jp/blog/sellerpic-vs-botika-ai-fashion-model-generator",
+    "pass": 3
+   },
+   {
+    "quote": "The AI fashion model generator market is booming, with brands seeking cost-effective solutions to create stunning product visuals without expensive photoshoots.",
+    "url": "https://www.sellerpic.ai/jp/blog/sellerpic-vs-botika-ai-fashion-model-generator",
+    "pass": 3
+   },
+   {
+    "quote": "An AI fashion model generator creates on-model product imagery from flat-lay clothing photos using artificial intelligence. These platforms eliminate traditional photoshoot costs while producing professional e-commerce visuals in minutes.",
+    "url": "https://www.sellerpic.ai/jp/blog/sellerpic-vs-botika-ai-fashion-model-generator",
+    "pass": 3
+   },
+   {
+    "quote": "AI-powered on-model photos are reshaping fashion e-commerce. We compared SellerPic and Botika head-to-head SellerPic offers fast on-model generation from packshots or prior shoots, while Botika focuses on speed from packshots or existing on-model images. Using the same product image, our head-to-head test surfaced clear differences in user experience, realism, and final image quality.",
+    "url": "https://www.sellerpic.ai/jp/blog/sellerpic-vs-botika-ai-fashion-model-generator",
+    "pass": 3
+   },
+   {
+    "quote": "SellerPic produces superior image quality compared to Botika across photorealism, garment accuracy, and detail rendering.",
+    "url": "https://www.sellerpic.ai/jp/blog/sellerpic-vs-botika-ai-fashion-model-generator",
+    "pass": 3
+   },
+   {
+    "quote": "SellerPic renders natural skin textures with visible pores, subtle variations, and anatomically correct proportions. The platform integrates upscaling technology that enhances facial details, fabric weaves, and accessory textures without post-production editing.",
+    "url": "https://www.sellerpic.ai/jp/blog/sellerpic-vs-botika-ai-fashion-model-generator",
+    "pass": 3
+   },
+   {
+    "quote": "Botika generates overly smooth skin lacking natural texture variation. The platform produces models with disproportionate features including inconsistent limb proportions and unnatural facial structures.",
+    "url": "https://www.sellerpic.ai/jp/blog/sellerpic-vs-botika-ai-fashion-model-generator",
+    "pass": 3
+   },
+   {
+    "quote": "SellerPic maintains precise garment reproduction including:",
+    "url": "https://www.sellerpic.ai/jp/blog/sellerpic-vs-botika-ai-fashion-model-generator",
+    "pass": 3
+   },
+   {
+    "quote": "Collar shape preservation at 98% accuracy",
+    "url": "https://www.sellerpic.ai/jp/blog/sellerpic-vs-botika-ai-fashion-model-generator",
+    "pass": 3
+   },
+   {
+    "quote": "Botika distorts product attributes in 34% of generated images. Common distortions include misplaced buttons, altered collar shapes, flattened fabric textures, and color shifts exceeding.",
+    "url": "https://www.sellerpic.ai/jp/blog/sellerpic-vs-botika-ai-fashion-model-generator",
+    "pass": 3
+   },
+   {
+    "quote": "Cost-effectiveness determines platform accessibility for different business sizes. Both platforms offer distinct pricing approaches targeting different market segments. However SellerPic offers flexible pricing with a free tier. Botika requires paid subscriptions starting at $33 monthly.",
+    "url": "https://www.sellerpic.ai/jp/blog/sellerpic-vs-botika-ai-fashion-model-generator",
+    "pass": 3
+   },
+   {
+    "quote": "SellerPic functions as a comprehensive visual content platform. Botika specializes exclusively in model generation.",
+    "url": "https://www.sellerpic.ai/jp/blog/sellerpic-vs-botika-ai-fashion-model-generator",
+    "pass": 3
+   },
+   {
+    "quote": "Product Image Enhancement",
+    "url": "https://www.sellerpic.ai/jp/blog/sellerpic-vs-botika-ai-fashion-model-generator",
+    "pass": 3
+   },
+   {
+    "quote": "SellerPic emerges as the superior choice for comprehensive fashion e-commerce needs. The platform combines",
+    "url": "https://www.sellerpic.ai/jp/blog/sellerpic-vs-botika-ai-fashion-model-generator",
+    "pass": 3
+   },
+   {
+    "quote": "Comprehensive editing toolkit",
+    "url": "https://www.sellerpic.ai/jp/blog/sellerpic-vs-botika-ai-fashion-model-generator",
+    "pass": 3
+   },
+   {
+    "quote": "Flexible pricing options",
+    "url": "https://www.sellerpic.ai/jp/blog/sellerpic-vs-botika-ai-fashion-model-generator",
+    "pass": 3
+   },
+   {
+    "quote": "transforms product photos into professional lifestyle scenes without additional shoots.",
+    "url": "https://www.sellerpic.ai/jp/blog/sellerpic-vs-botika-ai-fashion-model-generator",
+    "pass": 3
+   },
+   {
+    "quote": "The comparison reveals SellerPic as the more versatile and cost-effective solution for fashion e-commerce. While Botika specializes in fashion model generation, SellerPic provides comprehensive visual content creation tools.",
+    "url": "https://www.sellerpic.ai/jp/blog/sellerpic-vs-botika-ai-fashion-model-generator",
+    "pass": 3
+   },
+   {
+    "quote": "SellerPic's superior image quality, accurate garment representation, and flexible pricing make it the recommended choice for businesses of all sizes. The AI fashion model generator market will continue evolving rapidly. Choose platforms that offer comprehensive features, accurate results, and flexible pricing to future-proof your visual marketing strategy.",
+    "url": "https://www.sellerpic.ai/jp/blog/sellerpic-vs-botika-ai-fashion-model-generator",
+    "pass": 3
+   },
+   {
+    "quote": "Ready to transform your fashion photography? Start with SellerPic's AI photo editor today and experience the difference professional-quality AI generation makes for your e-commerce success.",
+    "url": "https://www.sellerpic.ai/jp/blog/sellerpic-vs-botika-ai-fashion-model-generator",
+    "pass": 3
+   },
+   {
+    "quote": "SellerPic is the best AI fashion model generator for small businesses, offering a free plan and professional-quality results ideal for startups and growing fashion brands seeking affordability and flexibility.",
+    "url": "https://www.sellerpic.ai/jp/blog/sellerpic-vs-botika-ai-fashion-model-generator",
+    "pass": 3
+   },
+   {
+    "quote": "AI-generated fashion models reach 85–90% accuracy, with SellerPic maintaining precise textures, colors, and garment fit for highly realistic and reliable product representation.",
+    "url": "https://www.sellerpic.ai/jp/blog/sellerpic-vs-botika-ai-fashion-model-generator",
+    "pass": 3
+   },
+   {
+    "quote": "AI fashion models can replace traditional photography for e-commerce product images, but not for creative or high-end fashion shoots requiring human emotion and artistic styling.",
+    "url": "https://www.sellerpic.ai/jp/blog/sellerpic-vs-botika-ai-fashion-model-generator",
+    "pass": 3
+   },
+   {
+    "quote": "SellerPic is ideal for startups needing flexible pricing and editing tools, while Botika suits larger fashion brands focused solely on consistent AI model generation.",
+    "url": "https://www.sellerpic.ai/jp/blog/sellerpic-vs-botika-ai-fashion-model-generator",
+    "pass": 3
+   },
+   {
+    "quote": "mission to simplify the process of creating professional, on-brand images for fashion e-commerce",
+    "url": "https://seedcamp.com/views/botika-launches-ai-generated-fashion-model-mobile-app-with-8m-in-seed-funding/",
+    "pass": 3
+   },
+   {
+    "quote": ", alongside a stellar team of experts with vast experience in Computer vision, AI, and Media, aim to provide an accessible, cost-effective solution to enable online clothing brands to enhance their visual content, improve sales, and reduce production costs.",
+    "url": "https://seedcamp.com/views/botika-launches-ai-generated-fashion-model-mobile-app-with-8m-in-seed-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "transforming basic product images",
+    "url": "https://seedcamp.com/views/botika-launches-ai-generated-fashion-model-mobile-app-with-8m-in-seed-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "into professional, studio-quality shots, complete with AI-generated models and backgrounds that reflect each brand’s aesthetic, with the company also training its own custom foundation models.",
+    "url": "https://seedcamp.com/views/botika-launches-ai-generated-fashion-model-mobile-app-with-8m-in-seed-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Delivering on its promise to",
+    "url": "https://seedcamp.com/views/botika-launches-ai-generated-fashion-model-mobile-app-with-8m-in-seed-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "On why we partnered with Botika, our Principal",
+    "url": "https://seedcamp.com/views/botika-launches-ai-generated-fashion-model-mobile-app-with-8m-in-seed-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "We are delighted to be part of Botika’s journey from Day One and participate in their $8 million seed funding round alongside Stardom and Secret Chord Ventures. The funding will drive continued product innovation and support the company’s expansion in the fashion industry.",
+    "url": "https://seedcamp.com/views/botika-launches-ai-generated-fashion-model-mobile-app-with-8m-in-seed-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "See how our clients transformed their fashion brands with Botika. From cutting production costs to speeding up time to market, these stories highlight the real impact of our AI-generated fashion models.",
+    "url": "https://botika.com/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "JUAN & ME scales content with Botika’s AI and sees 128% more conversions",
+    "url": "https://botika.com/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "collaborating closely with our local clients, we develop practical use",
+    "url": "https://botika.online/clients/",
+    "pass": 3
+   },
+   {
+    "quote": "community level. Whether it’s optimizing processes or enhancing customer",
+    "url": "https://botika.online/clients/",
+    "pass": 3
+   },
+   {
+    "quote": "Government should provide free medicines  survey",
+    "url": "https://growjo.com/company/Botika",
+    "pass": 3
+   },
+   {
+    "quote": "The present administration, for its part, revived Botika ng Bayan, now called FOURmula One Plus Botika ng Bayan. It also has a free medicine...",
+    "url": "https://growjo.com/company/Botika",
+    "pass": 3
+   },
+   {
+    "quote": "Apollo.io API Pricing",
+    "url": "https://growjo.com/company/Botika",
+    "pass": 3
+   },
+   {
+    "quote": "Botika harnesses the power of Generative AI to help fashion retailers create stunning product photos.",
+    "url": "https://getlatka.com/companies/botika.io",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing and social media tools",
+    "url": "https://getlatka.com/companies/botika.io",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by world-class fashion brands",
+    "url": "https://botika.com/",
+    "pass": 1
+   },
+   {
+    "quote": "48 products arrived at the warehouse",
+    "url": "https://botika.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From warehouse to online in",
+    "url": "https://botika.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by industry-leading companies around the globe",
+    "url": "https://botika.online/clients/",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Find your brand's face",
+    "url": "https://botika.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A dedicated Botika team builds your brand book and custom models with you. You direct and approve, and every image is reviewed before it goes live.",
+    "url": "https://botika.com/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "48 products arrived at the warehouse",
+    "url": "https://botika.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Kim and Garrett Make It!",
+    "url": "https://www.youtube.com/watch?v=dtCygTT1D9U",
+    "pass": 3
+   },
+   {
+    "quote": "The company’s fashion models have reduced their customer’s photoshoot costs by 90% and sped up the time to market by 3X. Serving over 1000 brands in the US and Europe, Botika has already achieved remarkable growth, multiplying its revenue by nine times and its customer base by 11 times in the past year.",
+    "url": "https://seedcamp.com/views/botika-launches-ai-generated-fashion-model-mobile-app-with-8m-in-seed-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "We are delighted to be part of Botika’s journey from Day One and participate in their $8 million seed funding round alongside Stardom and Secret Chord Ventures. The funding will drive continued product innovation and support the company’s expansion in the fashion industry.",
+    "url": "https://seedcamp.com/views/botika-launches-ai-generated-fashion-model-mobile-app-with-8m-in-seed-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Botika: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/Botika",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/Botika",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/Botika",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/Botika",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/Botika",
+    "pass": 3
+   },
+   {
+    "quote": "Botika Revenue 2025: $3M Est.",
+    "url": "https://getlatka.com/companies/botika.io",
+    "pass": 3
+   },
+   {
+    "quote": "Botika has not published its revenue. GetLatka estimates it at about $3M a year (July 2025).",
+    "url": "https://getlatka.com/companies/botika.io",
+    "pass": 3
+   },
+   {
+    "quote": "Botika CEO & employees",
+    "url": "https://getlatka.com/companies/botika.io",
+    "pass": 3
+   },
+   {
+    "quote": "Eran Dagan is CEO of Botika. Botika has 27 employees (July 2025, LinkedIn).",
+    "url": "https://getlatka.com/companies/botika.io",
+    "pass": 3
+   },
+   {
+    "quote": "What is Botika's revenue?",
+    "url": "https://getlatka.com/companies/botika.io",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Botika's revenue at about",
+    "url": "https://getlatka.com/companies/botika.io",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Botika have?",
+    "url": "https://getlatka.com/companies/botika.io",
+    "pass": 3
+   },
+   {
+    "quote": "employees as of July 2025, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/botika.io",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/botika.io",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/botika.io",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "► これが私のShopify開発およびコンサルティング代理店です",
+    "url": "https://www.youtube.com/watch?v=dtCygTT1D9U",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AI Fashion Model Generator: Flat Lay to On-Model | Botika — AI Fashion Model Generator: Flat Lay to On-Model | Botika Botika https://botika.com",
+    "url": "https://botika.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Botika • AI FASHION STUDIO (@botika_com) - Instagram — Botika • AI FASHION STUDIO (@botika_com) - Instagram Instagram https://www.instagram.com > botika_...",
+    "url": "https://www.instagram.com/botika_com/",
+    "pass": 3
+   },
+   {
+    "quote": "AI Fashion Models for Your E-Commerce Brand with Botika AI — AI Fashion Models for Your E-Commerce Brand with Botika AI YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=dtCygTT1D9U",
+    "pass": 3
+   },
+   {
+    "quote": "How Botika is transforming brand content creation with AI ... — How Botika is transforming brand content creation with AI ... Fashion United https://fashionunited.uk > Business",
+    "url": "https://fashionunited.uk/news/business/how-botika-is-transforming-brand-content-creation-with-ai-powered-fashion-photography/2025090583782",
+    "pass": 3
+   },
+   {
+    "quote": "SellerPic vs Botika : The Ultimate AI Fashion Model Generator ... — SellerPic vs Botika : The Ultimate AI Fashion Model Generator ... SellerPic https://www.sellerpic.ai > blog > sellerpic-vs-botika-ai-fas...",
+    "url": "https://www.sellerpic.ai/jp/blog/sellerpic-vs-botika-ai-fashion-model-generator",
+    "pass": 3
+   },
+   {
+    "quote": "Botika vs Krea：料金と評判 2026年 - Photta — Botika vs Krea：料金と評判 2026年 - Photta Photta https://www.photta.app > レビューと価格",
+    "url": "https://www.photta.app/ja/pricing-and-reviews/botika-vs-krea-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Botika - AI Models for Fashion - App Store - Apple — Botika - AI Models for Fashion - App Store - Apple Apple https://apps.apple.com > app > botika...",
+    "url": "https://apps.apple.com/pl/app/botika-ai-models-for-fashion/id6498935043",
+    "pass": 3
+   },
+   {
+    "quote": "Botika launches AI-generated fashion model mobile app with ... — Botika launches AI-generated fashion model mobile app with ... Seedcamp https://seedcamp.com > views > botik...",
+    "url": "https://seedcamp.com/views/botika-launches-ai-generated-fashion-model-mobile-app-with-8m-in-seed-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Fashion Brand Case Studies | Botika — Fashion Brand Case Studies | Botika Botika https://botika.com > case-studies",
+    "url": "https://botika.com/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Clients | Botika — Clients | Botika botika.online https://botika.online > clients",
+    "url": "https://botika.online/clients/",
+    "pass": 3
+   },
+   {
+    "quote": "Botika Creative Partner Program Launches for AI-Powered ... — Botika Creative Partner Program Launches for AI-Powered ... LinkedIn https://www.linkedin.com > posts > er...",
+    "url": "https://www.linkedin.com/posts/eran-dagan_we-built-botika-to-help-fashion-brands-produce-activity-7444745883826671617-jboh",
+    "pass": 3
+   },
+   {
+    "quote": "Botika : Revenue , Competitors, Alternatives - Growjo — Botika : Revenue , Competitors, Alternatives - Growjo Growjo https://growjo.com > company > Botika",
+    "url": "https://growjo.com/company/Botika",
+    "pass": 3
+   },
+   {
+    "quote": "Botika Revenue 2025: $3M Est. - GetLatka — Botika Revenue 2025: $3M Est. - GetLatka GetLatka https://getlatka.com > botika",
+    "url": "https://getlatka.com/companies/botika.io",
+    "pass": 3
+   },
+   {
+    "quote": "Botika - Crunchbase Company Profile & Funding — Botika - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > botika...",
+    "url": "https://www.crunchbase.com/organization/botika-3b34",
+    "pass": 3
+   },
+   {
+    "quote": "A big step forward: Botika's mobile app and $8M seed round — A big step forward: Botika's mobile app and $8M seed round Botika https://botika.com > thethread > a-big...",
+    "url": "https://botika.com/resources/thethread/a-big-step-forward-botikas-mobile-app-and-8m-seed-round",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Email (business hours)",
+    "url": "https://www.sellerpic.ai/jp/blog/sellerpic-vs-botika-ai-fashion-model-generator",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/Botika",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/Botika",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "ボチカ@青森最高レート (@BOTika_LOL) / X ボチカ@青森最高レート (@BOTika_LOL) / X X https://x.com > BOTika_LOL",
+    "url": "https://x.com/BOTika_LOL",
+    "pass": 3
+   },
+   {
+    "quote": "ABS-CBN News on X: \"Pambansang Botika launched at SSS ... ABS-CBN News on X: \"Pambansang Botika launched at SSS ... X https://x.com > @ABSCBNNews",
+    "url": "https://x.com/ABSCBNNews/status/2104837752248586429",
+    "pass": 3
+   },
+   {
+    "quote": "Blanca Urgell on X: \"Hizkuntzalarientzako botika #lexema\" / X Blanca Urgell on X: \"Hizkuntzalarientzako botika #lexema\" / X X https://x.com > @b_urgell",
+    "url": "https://x.com/b_urgell/status/2064232262623801545",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Botika - LinkedIn Botika - LinkedIn LinkedIn https://il.linkedin.com > botika-com",
+    "url": "https://il.linkedin.com/company/botika-com",
+    "pass": 3
+   },
+   {
+    "quote": "Botika Creative Partner Program Launches for AI-Powered ... Botika Creative Partner Program Launches for AI-Powered ... LinkedIn https://www.linkedin.com > posts > er...",
+    "url": "https://www.linkedin.com/posts/eran-dagan_we-built-botika-to-help-fashion-brands-produce-activity-7444745883826671617-jboh",
+    "pass": 3
+   },
+   {
+    "quote": "‏Eran Dagan‏ - ‏ Botika ‏ | LinkedIn ‏Eran Dagan‏ - ‏ Botika ‏ | LinkedIn LinkedIn https://il.linkedin.com > eran-dagan",
+    "url": "https://il.linkedin.com/in/eran-dagan",
+    "pass": 3
+   },
+   {
+    "quote": "Avi Friedman‏ - ‏VP Sales & Marketing at Botika - LinkedIn Avi Friedman‏ - ‏VP Sales & Marketing at Botika - LinkedIn LinkedIn https://il.linkedin.com > avi-friedman",
+    "url": "https://il.linkedin.com/in/avi-friedman",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Botika (@ Botika .io) - Facebook Botika (@ Botika .io) - Facebook Facebook https://www.facebook.com > ... > Software Company",
+    "url": "https://www.facebook.com/Botika.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Botika Restaurant | San Antonio TX - Facebook Botika Restaurant | San Antonio TX - Facebook Facebook https://www.facebook.com > ... > Food & beverage > Bar",
+    "url": "https://www.facebook.com/botikarestaurant/",
+    "pass": 3
+   },
+   {
+    "quote": "How Botika Handles Model Swaps Compared to Other AI ... How Botika Handles Model Swaps Compared to Other AI ... Facebook https://www.facebook.com > fb-answers > how-does-boti...",
+    "url": "https://www.facebook.com/fb-answers/how-does-botika-handle-model-swaps-compared-to-other-ai-imagery-platforms/",
+    "pass": 3
+   },
+   {
+    "quote": "Botika | Airlie Beach QLD - Facebook Botika | Airlie Beach QLD - Facebook Facebook https://www.facebook.com > ... > Clothing store",
+    "url": "https://www.facebook.com/BotikaAirlieBeach/",
+    "pass": 3
+   },
+   {
+    "quote": "Botika | Qormi - Facebook Botika | Qormi - Facebook Facebook https://www.facebook.com > healthtalkmalta",
+    "url": "https://www.facebook.com/healthtalkmalta/?locale=ja_JP",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://botika.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://botika.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=p27-P2FYSb4&vl=ja",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.instagram.com/botika_com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dtCygTT1D9U",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sellerpic.ai/jp/blog/sellerpic-vs-botika-ai-fashion-model-generator",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botica.co.jp/company",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.bostec.jp/distributor-form",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botika.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/botika_com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://apps.apple.com/pl/app/botika-ai-models-for-fashion/id6498935043",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://seedcamp.com/views/botika-launches-ai-generated-fashion-model-mobile-app-with-8m-in-seed-funding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botika.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.qbotica.com/resources/agentic-ai-use-cases/manufacturing-industry-4-0-agentic-ai-use-cases",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botika.online/clients/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.qbotica.com/case-studies/how-qbotica-helped-a-leading-manufacturer-get-faster-month-end-closures-with-99-reduction-in-errors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/eran-dagan_we-built-botika-to-help-fashion-brands-produce-activity-7444745883826671617-jboh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Botika",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/botika.io",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://seedcamp.com/views/botika-launches-ai-generated-fashion-model-mobile-app-with-8m-in-seed-funding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/botika-3b34",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/BOTika_LOL",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ABSCBNNews/status/2104837752248586429",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/b_urgell/status/2064232262623801545",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://il.linkedin.com/company/botika-com",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/eran-dagan_we-built-botika-to-help-fashion-brands-produce-activity-7444745883826671617-jboh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://il.linkedin.com/in/eran-dagan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://il.linkedin.com/in/avi-friedman",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Botika.io/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/botikarestaurant/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fb-answers/how-does-botika-handle-model-swaps-compared-to-other-ai-imagery-platforms/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BotikaAirlieBeach/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/healthtalkmalta/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Botika 日本 導入",
+   "results": [
+    "https://botika.com/",
+    "https://www.youtube.com/watch?v=p27-P2FYSb4&vl=ja",
+    "https://www.instagram.com/botika_com/",
+    "https://www.youtube.com/watch?v=dtCygTT1D9U",
+    "https://fashionunited.uk/news/business/how-botika-is-transforming-brand-content-creation-with-ai-powered-fashion-photography/2025090583782",
+    "https://www.myaimatch.ai/tools/botika",
+    "https://gamesbeat.com/botika-raises-8m-to-change-fashion-photography-with-ai-generated-fashion-models/",
+    "https://petapixel.com/2025/01/16/ai-company-aims-to-remove-photographers-and-models-from-fashion/",
+    "https://botikaai.com/home",
+    "https://generative-ai.co.jp/usecase/video-creative-ai/ai-startup-usecase-botika/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Botika 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.sellerpic.ai/jp/blog/sellerpic-vs-botika-ai-fashion-model-generator",
+    "https://botica.co.jp/company",
+    "https://www.bostec.jp/distributor-form",
+    "https://b-seeds.com/",
+    "https://www.photta.app/ja/pricing-and-reviews/botika-vs-krea-ai",
+    "https://www.bgent.net/",
+    "https://www.youtube.com/watch?v=Gcr01pLRick",
+    "https://ecnomikata.com/blog/51120/",
+    "https://fc-kamei.net/ID30/KW7",
+    "https://biz.moneyforward.com/contract/basic/8378/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Botika Japan",
+   "results": [
+    "https://botika.com/",
+    "https://www.instagram.com/botika_com/",
+    "https://apps.apple.com/pl/app/botika-ai-models-for-fashion/id6498935043",
+    "https://seedcamp.com/views/botika-launches-ai-generated-fashion-model-mobile-app-with-8m-in-seed-funding/",
+    "https://www.youtube.com/watch?v=p27-P2FYSb4&vl=ja",
+    "https://www.facebook.com/Botika.io/",
+    "https://www.reddit.com/user/Botika_AI/",
+    "https://platform.botika.online/",
+    "https://botika.com/about",
+    "https://botika.com/pricing"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Botika manufacturing customer case study",
+   "results": [
+    "https://botika.com/resources/case-studies",
+    "https://www.qbotica.com/resources/agentic-ai-use-cases/manufacturing-industry-4-0-agentic-ai-use-cases",
+    "https://botika.online/clients/",
+    "https://www.qbotica.com/case-studies/how-qbotica-helped-a-leading-manufacturer-get-faster-month-end-closures-with-99-reduction-in-errors",
+    "https://www.casestudies.com/customer/biotika",
+    "https://botika.com/resources/thethread/inside-botikas-2025-year-of-building",
+    "https://www.bostik.com/global/en/case-studies/",
+    "https://www.qbotica.com/usecases",
+    "https://blog.lnsresearch.com/blog/bid/193623/5-lessons-from-bostik-s-quality-culture-transformation-case-study"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Botika white label OR reseller OR partner program",
+   "results": [
+    "https://www.linkedin.com/posts/eran-dagan_we-built-botika-to-help-fashion-brands-produce-activity-7444745883826671617-jboh",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://webinone.com/reseller-program",
+    "https://www.cloudoffix.com/white-label-partner",
+    "https://www.cloudcampaign.com/smm-tips/best-white-label-saas-companies-to-partner-with",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Botika founded funding employees revenue",
+   "results": [
+    "https://growjo.com/company/Botika",
+    "https://getlatka.com/companies/botika.io",
+    "https://seedcamp.com/views/botika-launches-ai-generated-fashion-model-mobile-app-with-8m-in-seed-funding/",
+    "https://www.crunchbase.com/organization/botika-3b34",
+    "https://botika.com/resources/thethread/a-big-step-forward-botikas-mobile-app-and-8m-seed-round",
+    "https://www.caplight.com/company/botika",
+    "https://pitchbook.com/profiles/company/471795-22",
+    "https://app.dealroom.co/companies/jiggy",
+    "https://finder.startupnationcentral.org/company_page/botika",
+    "https://compworth.com/company/botika"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com Botika",
+   "results": [
+    "https://note.com/globalconsumer/n/n5eb70b885ed1",
+    "https://note.com/paloma_199804/n/n6f4912f26030",
+    "https://note.com/sana_mexico_nn/n/n6d3f5212a79d",
+    "https://note.com/gen_ai/n/n6fffa6b1fe13",
+    "https://note.com/k_may/n/nbd3645c1de7f",
+    "https://note.com/cozuun/n/n4c0787fae92e",
+    "https://note.com/npgrsf/n/nb1bae5d7d196",
+    "https://note.com/tabitoca/n/n56e0428872d7",
+    "https://note.com/atsukino44/n/n9c1b9d588500",
+    "https://note.com/kai_claudecode/n/n3bdaa6a38382"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com Botika",
+   "results": [
+    "https://x.com/BOTika_LOL",
+    "https://x.com/ABSCBNNews/status/2104837752248586429",
+    "https://x.com/b_urgell/status/2064232262623801545",
+    "https://x.com/imfarmacias/status/2126289005889094142",
+    "https://x.com/FranoBotica",
+    "https://x.com/ANCALERTS/status/2104834573301596457",
+    "https://x.com/pnagovph/status/1975107171395461572",
+    "https://x.com/pineynz/status/2078354555675566162",
+    "https://x.com/LaBoticaIndiana/status/2127415604365983798",
+    "https://x.com/Botika_com"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com Botika",
+   "results": [
+    "https://il.linkedin.com/company/botika-com",
+    "https://www.linkedin.com/posts/eran-dagan_we-built-botika-to-help-fashion-brands-produce-activity-7444745883826671617-jboh",
+    "https://il.linkedin.com/in/eran-dagan",
+    "https://il.linkedin.com/in/avi-friedman",
+    "https://id.linkedin.com/company/botika",
+    "https://il.linkedin.com/in/yarin-didi-meir-5366a5144",
+    "https://il.linkedin.com/jobs/view/generative-ai-researcher-at-botika-4073558042",
+    "https://www.linkedin.com/jobs/view/pharmacist-at-botika-di-servisio-4464071376",
+    "https://www.linkedin.com/posts/eran-dagan_not-having-a-frontier-lab-budget-turned-out-activity-7533208101072609280-YXuu",
+    "https://www.linkedin.com/company/botika-com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Botika",
+   "results": [
+    "https://www.facebook.com/Botika.io/",
+    "https://www.facebook.com/botikarestaurant/",
+    "https://www.facebook.com/fb-answers/how-does-botika-handle-model-swaps-compared-to-other-ai-imagery-platforms/",
+    "https://www.facebook.com/BotikaAirlieBeach/",
+    "https://www.facebook.com/botikaskincare/",
+    "https://www.facebook.com/groups/baddiesinai/posts/923890957297596/",
+    "https://www.facebook.com/LaBotikaLiquorStore/",
+    "https://www.facebook.com/BotikadiServisio/",
+    "https://www.facebook.com/trendingpilipinasandaroundtheworld/",
+    "https://www.facebook.com/botikaph/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Botika note 社長",
+   "results": [
+    "https://note.com/notion_dx",
+    "https://note.com/hitoriiceo",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://note.com/ai_buka9",
+    "https://www.instagram.com/p/DgKX2CvHN4h/",
+    "https://note.com/hitoritonananin",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://dot.asahi.com/articles/-/292205?page=2",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Botika X 投稿",
+   "results": [
+    "https://botika.com/models",
+    "https://www.instagram.com/botika_com/",
+    "https://x.com/furoku/status/2117756581064667400",
+    "https://www.facebook.com/healthtalkmalta/?locale=ja_JP",
+    "https://k-tai.watch.impress.co.jp/docs/news/2078522.html",
+    "https://botikaai.com/home",
+    "https://qiita.com/tomoro999/items/d8ea8476ff93a5197588",
+    "https://zenn.dev/ats030/articles/how-to-operate-posting-bot",
+    "https://www.youtube.com/watch?v=wyJDHXOeKqc",
+    "https://x.com/Botika_com"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）"
+ }
+}

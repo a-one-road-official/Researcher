@@ -1,0 +1,828 @@
+{
+ "name": "新潟三吉工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T08:04:14.746405+00:00",
+ "official_url": "http://www.miyoshi-ltd.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒",
+    "url": "https://www.miyoshi-ltd.com/pages/3/",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "〒949-7226 新潟県南魚沼市山崎新田980番地",
+    "url": "https://www.miyoshi-ltd.com/pages/2/",
+    "pass": 1
+   },
+   {
+    "label": "住所/地図",
+    "value": "〒949-7226 新潟県 南魚沼市 山崎新田980番地 Googleマップで表示",
+    "url": "https://houjin.jp/c/7110001028246",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　平 雅吉",
+    "url": "https://www.miyoshi-ltd.com/pages/2/",
+    "pass": 1
+   },
+   {
+    "label": "社長/代表者",
+    "value": "平雅吉",
+    "url": "https://houjin.jp/c/7110001028246",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "64名",
+    "url": "https://www.miyoshi-ltd.com/pages/2/",
+    "pass": 1
+   },
+   {
+    "label": "社員数",
+    "value": "71名（2025年2月1日現在）",
+    "url": "https://www.miyoshi-ltd.com/pages/49/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "精密板金加工 板金組立 精密プレス加工 精密金型加工 組立二次加工 開発品",
+    "url": "https://www.miyoshi-ltd.com/pages/2/",
+    "pass": 1
+   },
+   {
+    "label": "事業概要",
+    "value": "金属プレス金型設計製作及びプレス部品加工各種板金試作、治具設計製作OA機器の機構部品の組み立て",
+    "url": "https://houjin.jp/c/7110001028246",
+    "pass": 3
+   },
+   {
+    "label": "事業概要",
+    "value": "金属プレス金型設計製作及びプレス部品加工各種板金試作、治具...",
+    "url": "https://houjin.jp/c/7110001028246",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "開発、製品設計から試作・量産・組立までのワンストップオペレーション体制",
+    "url": "https://www.miyoshi-ltd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "単発型で加工する製品も、ロボットライン化する事で、製品価格のコストダウンにつながります",
+    "url": "https://www.miyoshi-ltd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "加工ロット数量の多い製品については、基本順送型にて対応致します",
+    "url": "https://www.miyoshi-ltd.com/pages/6/",
+    "pass": 1
+   },
+   {
+    "quote": "作業者ひとりが、製品の完成まで組み立てる、セル生産方式を導入しており、多品種小ロットの組立に対応する事が可能です",
+    "url": "https://www.miyoshi-ltd.com/pages/13/",
+    "pass": 1
+   },
+   {
+    "quote": "洗浄には、炭化水素系の洗浄装置を使用、乾燥工程は、真空乾燥の為、製品同士の狭い隙間の溶剤も乾燥させることが可能です",
+    "url": "https://www.miyoshi-ltd.com/pages/13/",
+    "pass": 1
+   },
+   {
+    "quote": "202X年のある日、顧客とのWeb会議で新製品の立上げについて打合せをし、",
+    "url": "https://www.miyoshi-ltd.com/pages/49/",
+    "pass": 1
+   },
+   {
+    "quote": "しかし製品となって輝き、活躍している一端を担っていることに誇りを持っています",
+    "url": "https://www.miyoshi-ltd.com/pages/49/",
+    "pass": 1
+   },
+   {
+    "quote": "ご要望に応えようとするあまり、通常取り扱っている製品とは趣の異なる案件ですが、機能を満足して頂けましたので結果良かったです",
+    "url": "https://www.miyoshi-ltd.com/pages/47/detail=1/b_id=266/block266_limit=10/p266=1",
+    "pass": 1
+   },
+   {
+    "quote": "新潟三吉工業の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2091623/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(5)",
+    "url": "https://mono.ipros.com/company/detail/2091623/category/",
+    "pass": 3
+   },
+   {
+    "quote": "単発型で加工する製品も、ロボットライン化する事で、経費削減により、",
+    "url": "https://mono.ipros.com/company/detail/2091623/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■大ロットの製品については、順送型にて対応",
+    "url": "https://mono.ipros.com/company/detail/2091623/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(5)",
+    "url": "https://mono.ipros.com/company/detail/2091623/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・研究開発（建築・土木・プラント・設備）",
+    "url": "https://ja.nc-net.or.jp/company/94868/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "新潟三吉工業株式会社｜新潟県南魚沼市｜精密金属プレス金型設計・製作及びプレス部品の量産加工｜板金試作｜冶具設計製作と機構部品組立",
+    "url": "https://www.miyoshi-ltd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "開発、製品設計から試作・量産・組立までのワンストップオペレーション体制",
+    "url": "https://www.miyoshi-ltd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ｜ 新潟三吉工業株式会社｜新潟県南魚沼市｜精密金属プレス金型設計・製作及びプレス部品の量産加工｜板金試作｜冶具設計製作と機構部品組立",
+    "url": "https://www.miyoshi-ltd.com/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要｜ 新潟三吉工業株式会社｜新潟県南魚沼市｜精密金属プレス金型設計・製作及びプレス部品の量産加工｜板金試作｜冶具設計製作と機構部品組立",
+    "url": "https://www.miyoshi-ltd.com/pages/2/",
+    "pass": 1
+   },
+   {
+    "quote": "会社沿革｜ 新潟三吉工業株式会社｜新潟県南魚沼市｜精密金属プレス金型設計・製作及びプレス部品の量産加工｜板金試作｜冶具設計製作と機構部品組立",
+    "url": "https://www.miyoshi-ltd.com/pages/17/",
+    "pass": 1
+   },
+   {
+    "quote": "交通アクセス｜ 新潟三吉工業株式会社｜新潟県南魚沼市｜精密金属プレス金型設計・製作及びプレス部品の量産加工｜板金試作｜冶具設計製作と機構部品組立",
+    "url": "https://www.miyoshi-ltd.com/pages/32/",
+    "pass": 1
+   },
+   {
+    "quote": "事業内容｜ 新潟三吉工業株式会社｜新潟県南魚沼市｜精密金属プレス金型設計・製作及びプレス部品の量産加工｜板金試作｜冶具設計製作と機構部品組立",
+    "url": "https://www.miyoshi-ltd.com/pages/6/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産まで一環で管理できる体制と加工設備を保有",
+    "url": "https://www.miyoshi-ltd.com/pages/6/",
+    "pass": 1
+   },
+   {
+    "quote": "積み上げた経験値からの開発試作段階からの技術提案",
+    "url": "https://www.miyoshi-ltd.com/pages/6/",
+    "pass": 1
+   },
+   {
+    "quote": "試作時からの介入により各部品の特性を考慮しているため、量産初期流動時のトラブルを未然回避",
+    "url": "https://www.miyoshi-ltd.com/pages/6/",
+    "pass": 1
+   },
+   {
+    "quote": "精密板金加工｜ 新潟三吉工業株式会社｜新潟県南魚沼市｜精密金属プレス金型設計・製作及びプレス部品の量産加工｜板金試作｜冶具設計製作と機構部品組立",
+    "url": "https://www.miyoshi-ltd.com/pages/9/",
+    "pass": 1
+   },
+   {
+    "quote": "試作対応では、基本レーザー加工機とプレスブレーキを使用し対応しています",
+    "url": "https://www.miyoshi-ltd.com/pages/9/",
+    "pass": 1
+   },
+   {
+    "quote": "昔ながらの蹴飛ばしというのも試作時に利用しています",
+    "url": "https://www.miyoshi-ltd.com/pages/9/",
+    "pass": 1
+   },
+   {
+    "quote": "最近では、電極に使用される銅材料のバスバーの試作依頼も増えてきました",
+    "url": "https://www.miyoshi-ltd.com/pages/9/",
+    "pass": 1
+   },
+   {
+    "quote": "二次加工｜ 新潟三吉工業株式会社｜新潟県南魚沼市｜精密金属プレス金型設計・製作及びプレス部品の量産加工｜板金試作｜冶具設計製作と機構部品組立",
+    "url": "https://www.miyoshi-ltd.com/pages/13/",
+    "pass": 1
+   },
+   {
+    "quote": "作業者ひとりが、製品の完成まで組み立てる、セル生産方式を導入しており、多品種小ロットの組立に対応する事が可能です",
+    "url": "https://www.miyoshi-ltd.com/pages/13/",
+    "pass": 1
+   },
+   {
+    "quote": "主要設備一覧｜ 新潟三吉工業株式会社｜新潟県南魚沼市｜精密金属プレス金型設計・製作及びプレス部品の量産加工｜板金試作｜冶具設計製作と機構部品組立",
+    "url": "https://www.miyoshi-ltd.com/pages/35/",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報｜ 新潟三吉工業株式会社｜新潟県南魚沼市｜精密金属プレス金型設計・製作及びプレス部品の量産加工｜板金試作｜冶具設計製作と機構部品組立",
+    "url": "https://www.miyoshi-ltd.com/pages/51/",
+    "pass": 1
+   },
+   {
+    "quote": "採用メッセージ｜ 新潟三吉工業株式会社｜新潟県南魚沼市｜精密金属プレス金型設計・製作及びプレス部品の量産加工｜板金試作｜冶具設計製作と機構部品組立",
+    "url": "https://www.miyoshi-ltd.com/pages/49/",
+    "pass": 1
+   },
+   {
+    "quote": "生産現場では試作から型設計、製作がプログラムされたシステムによって生産準備が進められ、",
+    "url": "https://www.miyoshi-ltd.com/pages/49/",
+    "pass": 1
+   },
+   {
+    "quote": "採用Q&A｜ 新潟三吉工業株式会社｜新潟県南魚沼市｜精密金属プレス金型設計・製作及びプレス部品の量産加工｜板金試作｜冶具設計製作と機構部品組立",
+    "url": "https://www.miyoshi-ltd.com/pages/50/",
+    "pass": 1
+   },
+   {
+    "quote": "ユニットでも生産可能でお客様の管理工数大幅ダウン！試作調達は異業種部品も可能です！",
+    "url": "https://mono.ipros.com/company/detail/2091623/category/",
+    "pass": 3
+   },
+   {
+    "quote": "試作調達は、異業種部品(プラ・シャフト・ゴム・電気部品等)も可能と",
+    "url": "https://mono.ipros.com/company/detail/2091623/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■試作調達は、異業種部品(プラ・シャフト・ゴム・電気部品等)も可能",
+    "url": "https://mono.ipros.com/company/detail/2091623/category/",
+    "pass": 3
+   },
+   {
+    "quote": "短納期試作品は、昔ながらの蹴飛ばし等も使用して対応しており、",
+    "url": "https://mono.ipros.com/company/detail/2091623/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■試作からの介入により各部品の特性を考慮しているため、",
+    "url": "https://mono.ipros.com/company/detail/2091623/category/",
+    "pass": 3
+   },
+   {
+    "quote": "金属プレス金型設計製作及びプレス部品加工各種板金試作、治具...",
+    "url": "https://houjin.jp/c/7110001028246",
+    "pass": 3
+   },
+   {
+    "quote": "金属プレス金型設計製作及びプレス部品加工各種板金試作、治具設計製作OA機器の機構部品の組み立て",
+    "url": "https://houjin.jp/c/7110001028246",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "新潟三吉工業株式会社｜新潟県南魚沼市｜精密金属プレス金型設計・製作及びプレス部品の量産加工｜板金試作｜冶具設計製作と機構部品組立",
+    "url": "https://www.miyoshi-ltd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "1947年の創業以来、精密金属プレスの金型の設計から、金属部品加工及び組立まで、総合的な金属加工技術で産業界に貢献しております",
+    "url": "https://www.miyoshi-ltd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "大物の曲げ工程もロボットベンダーを使用し、安定供給実績あります",
+    "url": "https://www.miyoshi-ltd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "単発型で加工する製品も、ロボットライン化する事で、製品価格のコストダウンにつながります",
+    "url": "https://www.miyoshi-ltd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ｜ 新潟三吉工業株式会社｜新潟県南魚沼市｜精密金属プレス金型設計・製作及びプレス部品の量産加工｜板金試作｜冶具設計製作と機構部品組立",
+    "url": "https://www.miyoshi-ltd.com/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要｜ 新潟三吉工業株式会社｜新潟県南魚沼市｜精密金属プレス金型設計・製作及びプレス部品の量産加工｜板金試作｜冶具設計製作と機構部品組立",
+    "url": "https://www.miyoshi-ltd.com/pages/2/",
+    "pass": 1
+   },
+   {
+    "quote": "昨今の大競争時代に対応し、精密金属プレスの金型設計・製造から量産・組立までの一貫生産を行う他、革新的技術開発や生産プロセスの革新に挑戦しています",
+    "url": "https://www.miyoshi-ltd.com/pages/2/",
+    "pass": 1
+   },
+   {
+    "quote": "会社沿革｜ 新潟三吉工業株式会社｜新潟県南魚沼市｜精密金属プレス金型設計・製作及びプレス部品の量産加工｜板金試作｜冶具設計製作と機構部品組立",
+    "url": "https://www.miyoshi-ltd.com/pages/17/",
+    "pass": 1
+   },
+   {
+    "quote": "交通アクセス｜ 新潟三吉工業株式会社｜新潟県南魚沼市｜精密金属プレス金型設計・製作及びプレス部品の量産加工｜板金試作｜冶具設計製作と機構部品組立",
+    "url": "https://www.miyoshi-ltd.com/pages/32/",
+    "pass": 1
+   },
+   {
+    "quote": "事業内容｜ 新潟三吉工業株式会社｜新潟県南魚沼市｜精密金属プレス金型設計・製作及びプレス部品の量産加工｜板金試作｜冶具設計製作と機構部品組立",
+    "url": "https://www.miyoshi-ltd.com/pages/6/",
+    "pass": 1
+   },
+   {
+    "quote": "PCサーバーのような比較的小さな筐体から、医療機器検体装置まで比較的大きな筐体の生産対応が可能",
+    "url": "https://www.miyoshi-ltd.com/pages/6/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作は、単発金型、順送金型の対応が可能",
+    "url": "https://www.miyoshi-ltd.com/pages/6/",
+    "pass": 1
+   },
+   {
+    "quote": "精密板金加工｜ 新潟三吉工業株式会社｜新潟県南魚沼市｜精密金属プレス金型設計・製作及びプレス部品の量産加工｜板金試作｜冶具設計製作と機構部品組立",
+    "url": "https://www.miyoshi-ltd.com/pages/9/",
+    "pass": 1
+   },
+   {
+    "quote": "大物（1000mmX600mm) の曲げ工程もロボットベンダーを使用し、安定供給実績あります",
+    "url": "https://www.miyoshi-ltd.com/pages/9/",
+    "pass": 1
+   },
+   {
+    "quote": "二次加工｜ 新潟三吉工業株式会社｜新潟県南魚沼市｜精密金属プレス金型設計・製作及びプレス部品の量産加工｜板金試作｜冶具設計製作と機構部品組立",
+    "url": "https://www.miyoshi-ltd.com/pages/13/",
+    "pass": 1
+   },
+   {
+    "quote": "ブラケット部品や、ユニット部品には不可欠なカシメ加工も、自社で対応しています",
+    "url": "https://www.miyoshi-ltd.com/pages/13/",
+    "pass": 1
+   },
+   {
+    "quote": "プレート式カシメ治具により、品質安定と効率化",
+    "url": "https://www.miyoshi-ltd.com/pages/13/",
+    "pass": 1
+   },
+   {
+    "quote": "主要設備一覧｜ 新潟三吉工業株式会社｜新潟県南魚沼市｜精密金属プレス金型設計・製作及びプレス部品の量産加工｜板金試作｜冶具設計製作と機構部品組立",
+    "url": "https://www.miyoshi-ltd.com/pages/35/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットライン 300-15",
+    "url": "https://www.miyoshi-ltd.com/pages/35/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットライン 200-8",
+    "url": "https://www.miyoshi-ltd.com/pages/35/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット付プレスブレーキ 100t",
+    "url": "https://www.miyoshi-ltd.com/pages/35/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットライン300t～150tライン(300t ×1 150t ×4）",
+    "url": "https://www.miyoshi-ltd.com/pages/35/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットライン200t～80tライン(200t ×1 80t ×4）",
+    "url": "https://www.miyoshi-ltd.com/pages/35/",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報｜ 新潟三吉工業株式会社｜新潟県南魚沼市｜精密金属プレス金型設計・製作及びプレス部品の量産加工｜板金試作｜冶具設計製作と機構部品組立",
+    "url": "https://www.miyoshi-ltd.com/pages/51/",
+    "pass": 1
+   },
+   {
+    "quote": "採用メッセージ｜ 新潟三吉工業株式会社｜新潟県南魚沼市｜精密金属プレス金型設計・製作及びプレス部品の量産加工｜板金試作｜冶具設計製作と機構部品組立",
+    "url": "https://www.miyoshi-ltd.com/pages/49/",
+    "pass": 1
+   },
+   {
+    "quote": "採用Q&A｜ 新潟三吉工業株式会社｜新潟県南魚沼市｜精密金属プレス金型設計・製作及びプレス部品の量産加工｜板金試作｜冶具設計製作と機構部品組立",
+    "url": "https://www.miyoshi-ltd.com/pages/50/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、精密金属プレス金型設計・製作及びプレス部品の量産加工などを",
+    "url": "https://mono.ipros.com/company/detail/2091623/category/",
+    "pass": 3
+   },
+   {
+    "quote": "単発型で加工する製品も、ロボットライン化する事で、経費削減により、",
+    "url": "https://mono.ipros.com/company/detail/2091623/category/",
+    "pass": 3
+   },
+   {
+    "quote": "金属プレス金型設計製作及びプレス部品加工各種板金試作、治具...",
+    "url": "https://houjin.jp/c/7110001028246",
+    "pass": 3
+   },
+   {
+    "quote": "金属プレス金型設計製作及びプレス部品加工各種板金試作、治具設計製作OA機器の機構部品の組み立て",
+    "url": "https://houjin.jp/c/7110001028246",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ｜ 新潟三吉工業株式会社｜新潟県南魚沼市｜精密金属プレス金型設計・製作及びプレス部品の量産加工｜板金試作｜冶具設計製作と機構部品組立",
+    "url": "https://www.miyoshi-ltd.com/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "採用について寄せられたご質問のなかから、とくに多いお問い合わせおよびその回答を掲載いたします",
+    "url": "https://www.miyoshi-ltd.com/pages/50/",
+    "pass": 1
+   },
+   {
+    "quote": "こちらの回答以外にもご不明な点がありましたら、お問い合わせフォームもしくはお電話にてお気軽におたずねください",
+    "url": "https://www.miyoshi-ltd.com/pages/50/",
+    "pass": 1
+   },
+   {
+    "quote": "休業期間中にいただいたお問い合わせやご注文につきましては、11月24日（火）以降に順次対応いたします",
+    "url": "https://www.miyoshi-ltd.com/pages/47/detail=1/b_id=266/block266_limit=10/p266=1",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ - 新潟三吉工業株式会社 新潟県 南魚沼市山崎新田",
+    "url": "https://ja.nc-net.or.jp/company/94868/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/94868/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/94868/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/94868/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "SPCC、SECC等の鉄系、ステンレス、アルミ、銅、チタン等",
+    "url": "https://www.miyoshi-ltd.com/pages/6/",
+    "pass": 1
+   },
+   {
+    "quote": "SPCC、SECC等の鉄系、ステンレス、アルミ、銅、チタン等、",
+    "url": "https://mono.ipros.com/company/detail/2091623/category/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "CAD/CAMよる設計 STEP IGES 対応",
+    "url": "https://www.miyoshi-ltd.com/pages/6/",
+    "pass": 1
+   },
+   {
+    "quote": "板金加工フロア内 AMADA F1",
+    "url": "https://www.miyoshi-ltd.com/pages/9/",
+    "pass": 1
+   },
+   {
+    "quote": "Tuesday, November 24 at 8:30 AM.",
+    "url": "https://www.miyoshi-ltd.com/pages/47/detail=1/b_id=266/block266_limit=10/p266=1",
+    "pass": 1
+   },
+   {
+    "quote": "While it fell outside our standard product lineup, our team stepped up to deliver a custom solution—",
+    "url": "https://www.miyoshi-ltd.com/pages/47/detail=1/b_id=266/block266_limit=10/p266=1",
+    "pass": 1
+   },
+   {
+    "quote": "機種はAMADA製 「BREVIS 1212AJ」でございます",
+    "url": "https://www.miyoshi-ltd.com/pages/47/detail=1/b_id=266/block266_limit=10/p266=1",
+    "pass": 1
+   },
+   {
+    "quote": "the AMADA BREVIS 1212AJ.",
+    "url": "https://www.miyoshi-ltd.com/pages/47/detail=1/b_id=266/block266_limit=10/p266=1",
+    "pass": 1
+   },
+   {
+    "quote": "AMADA製 BREVIS 1212AJについてはこちら",
+    "url": "https://www.miyoshi-ltd.com/pages/47/detail=1/b_id=266/block266_limit=10/p266=1",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "精密板金加工｜ 新潟三吉工業株式会社｜新潟県南魚沼市｜精密金属プレ...こだわり板金屋さん | 三吉工業株式会社 精密板金試作加工、薄板精密...組立・二次加工・開発部品 | 三吉工業株式会社 精密板金試作加工、薄...新潟三吉工業の製品・サービス一覧｜イプロスものづくり新潟三吉工業のカタログ一覧 | イプロスものづくり精密試作板金は時吉工業株式会社におまかせください。 — 試作対応エリア 試作対応では、基本レーザー加工機とプレスブレーキを使用し対応しています。 昔ながらの蹴飛ばしというのも試作時に利用しています。 最近では、電極に使用される銅材料のバスバーの試作依頼も増えてきました。 昭和22年4月設立。 試作から量産・組立までの一貫生産設備を保有し、定評ある高度な製造技術と最新鋭の設備、ISOシステムに基づいた標準化作業による品質保証体制で、品質向上・価格低減・納期確保に効果を上げてい",
+    "url": "https://www.miyoshi-ltd.com/pages/9/",
+    "pass": 3
+   },
+   {
+    "quote": "新潟三吉工業の製品・サービス一覧｜イプロスものづくり — Jul 2, 2012 · 日本国内での製造をサポート致します。 当社は、新潟県南魚沼市に工場のある金属加工を主とする製造会社です。 小ロット生産対応の板金加工から、数量が増えた場合やリピート性が出てきた場合でのプレス加工まで幅広く支援できる体制を整えております。",
+    "url": "https://mono.ipros.com/company/detail/2091623/category/",
+    "pass": 3
+   },
+   {
+    "quote": "新潟三吉工業のカタログ一覧 | イプロスものづくり — Jul 2, 2012 · 当社は、新潟県南魚沼市に工場のある金属加工を主とする製造会社です。 小ロット生産対応の板金加工から、数量が増えた場合やリピート性が出てきた場合でのプレス加工まで幅広く支援できる体制を整えております。",
+    "url": "https://mono.ipros.com/company/detail/2091623/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "新潟三吉工業株式会社｜新潟県南魚沼市｜精密金属プレス金型設計・製... — Nov 24, 2026 · 開発、製品設計から試作・量産・組立までのワンストップオペレーション体制 東南アジア 3拠点（シンガポール、タイ、フィリピン)、中国 2拠点（恵州、無錫)にひろがる海外生産ネットワーク Business 事業内容",
+    "url": "https://www.miyoshi-ltd.com/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜ 新潟三吉工業株式会社｜新潟県南魚沼市｜精密金属プレス金...会社概要 | 三吉工業株式会社 精密板金試作加工、薄板精密プレス加工...新潟三吉工業 株式会社 - 南魚沼市MIYOSHIネットワーク | 三吉工業株式会社 横浜本社・新潟事業所・シン...新潟三吉工業株式会社 | 加工会社ナビ新潟三吉工業株式会社 (新潟県南魚沼市)の企業詳細 - 全国法人リスト — 更にODMに着手し自社商品の開発・製造にも力を注いでいます。 総合的なエンジニアリング企業として、国内並びに海外関連会社との連携を図り、求められるニーズに高付加価値を提供し、挑戦し続けています。 更にODMに着手し自社商品の開発・製造にも力を注いでいます。 総合的なエンジニアリング企業として、国内並びに海外関連会社との連携を図り、求められるニーズに高付加価値を提供し、挑戦し続けています。 弊社は、精密ブレス加工、精密板",
+    "url": "https://www.miyoshi-ltd.com/pages/2/",
+    "pass": 3
+   },
+   {
+    "quote": "新潟三吉工業株式会社 | 加工会社ナビ — 新潟三吉工業株式会社の 概要 同社は精密金属プレスの金型設計・製造から、金属部品の加工、組立まで一貫して手がけています。 精密板金加工やプレス加工を主力とし、試作加工にも対応しています。",
+    "url": "https://eigyo-mfg.com/service/navi/company/AdESd9bIfGdE",
+    "pass": 3
+   },
+   {
+    "quote": "新潟三吉工業株式会社 (新潟県南魚沼市)の企業詳細 - 全国法人リスト — 2012年07月に設立され、平雅吉が社長/代表を務める法人番号7110001028246の新潟三吉工業株式会社の住所/地図、業種、売上/利益/資本金、電話番号、サイト情報、求人を始め、全国法人リストでは全国500万件の様々な企業/法人の情報を掲載。",
+    "url": "https://houjin.jp/c/7110001028246",
+    "pass": 3
+   },
+   {
+    "quote": "新潟三吉工業株式会社｜新潟県南魚沼市｜精密金属プレス金型設計・製... — Nov 24, 2026 · About us 会社案内 優れた技術による高付加価値の創造 1947年の創業以来、精密金属プレスの金型の設計から、金属部品加工及び組立まで、総合的な金属加工技術で産業界に貢献しております。",
+    "url": "https://www.miyoshi-ltd.com/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜ 新潟三吉工業株式会社｜新潟県南魚沼市｜精密金属プレ...お問い合わせ - 新潟三吉工業株式会社お問い合わせ - 新潟三吉工業株式会社 新潟県 南魚沼市山崎新田お問い合わせ - 三喜工業株式会社お問い合わせ – 三喜工業株式会社【関東一円対応】デジタル証明写真機事業 | お問い合わせ | 三吉工業株式会社 証明写真...お問い合わせ・資料請求 - 三機工業株式会社 — 営業目的でのご連絡はお控えください。 お問い合わせの際は「個人情報保護方針」をお読みになり、同意のうえご記入ください。 電話番号欄には、必ず連絡の取れる電話番号（自宅もしくは携帯電話）をご入力ください。 FAX番号 メールアドレス ※必須 ご希望の返信先 ※必須 お電話 メール 弊社を知ったきっかけ (複数選択可) ※必須 紹介 インスタグラム Facebook インターネット検索 Oct 29, 2020 ·",
+    "url": "https://www.miyoshi-ltd.com/pages/3/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 新潟三吉工業株式会社お問い合わせ - 新潟三吉工業株式会社 新潟県 南魚沼市山崎新田お問い合わせ - 三喜工業株式会社お問い合わせ – 三喜工業株式会社【関東一円対応】デジタル証明写真機事業 | お問い合わせ | 三吉工業株式会社 証明写真...お問い合わせ・資料請求 - 三機工業株式会社 — FAX番号 メールアドレス ※必須 ご希望の返信先 ※必須 お電話 メール 弊社を知ったきっかけ (複数選択可) ※必須 紹介 インスタグラム Facebook インターネット検索 Oct 29, 2020 · 当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします。 かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします。 ダクトや周辺機器、ダクト工作機械など空調資材の総合",
+    "url": "https://www.miyoshi-ltd.com/pages/3/detail=1/b_id=7/r_id=1/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 新潟三吉工業株式会社 新潟県 南魚沼市山崎新田 — Oct 29, 2020 · 当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします。 かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします。",
+    "url": "https://ja.nc-net.or.jp/company/94868/inquiry/input/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.miyoshi-ltd.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.miyoshi-ltd.com/pages/3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.miyoshi-ltd.com/pages/2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.miyoshi-ltd.com/pages/17/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.miyoshi-ltd.com/pages/32/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.miyoshi-ltd.com/pages/6/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.miyoshi-ltd.com/pages/9/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.miyoshi-ltd.com/pages/13/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.miyoshi-ltd.com/pages/35/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.miyoshi-ltd.com/pages/51/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.miyoshi-ltd.com/pages/49/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.miyoshi-ltd.com/pages/50/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.miyoshi-ltd.com/pages/47/detail=1/b_id=266/block266_limit=10/p266=1",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.miyoshi-ltd.com/files/libs/801/20260114131643381.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2091623/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2091623/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eigyo-mfg.com/service/navi/company/AdESd9bIfGdE",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://houjin.jp/c/7110001028246",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/94868/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "新潟三吉工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.miyoshi-ltd.com/pages/9/",
+    "https://mono.ipros.com/company/detail/2091623/category/",
+    "https://mono.ipros.com/company/detail/2091623/catalog/",
+    "https://www.miyoshi-ltd.com/",
+    "https://www.miyoshi-jp.com/processing_sheetmetal/index.html",
+    "https://www.miyoshi-jp.com/processing_assy/index.html",
+    "https://www.tokiyoshi.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新潟三吉工業 会社概要 事業内容",
+   "results": [
+    "https://www.miyoshi-ltd.com/pages/2/",
+    "https://eigyo-mfg.com/service/navi/company/AdESd9bIfGdE",
+    "https://houjin.jp/c/7110001028246",
+    "https://www.miyoshi-ltd.com/",
+    "http://www.miyoshi-jp.com/aboutus/",
+    "https://www.city.minamiuonuma.niigata.jp/webkigyougaido/docs/4318.html",
+    "https://miyoshi-jp.com/network/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新潟三吉工業 お問い合わせ メール",
+   "results": [
+    "https://www.miyoshi-ltd.com/pages/3/",
+    "https://www.miyoshi-ltd.com/pages/3/detail=1/b_id=7/r_id=1/",
+    "https://ja.nc-net.or.jp/company/94868/inquiry/input/",
+    "https://www.sankikogyo.co.jp/contact/",
+    "https://sanki-industry.co.jp/inquiry/",
+    "https://www.miyoshi-jp.com/photograph_contact/index.html",
+    "https://www.sanki.co.jp/inquiry/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 新潟三吉工業",
+   "results": [
+    "https://note.com/raiga_",
+    "https://note.com/kinggegg",
+    "https://note.com/masakomiyoshi",
+    "https://note.com/",
+    "https://note.com/horieconsul/n/nd77119e6b88b",
+    "https://note.com/top_tools/n/n40ae67cae1fe",
+    "https://note.com/showcase/n/nc671a586d9cc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 新潟三吉工業",
+   "results": [
+    "https://jf.x.com/images/media-preview/2117830570260697244",
+    "https://x.com/NiiPure",
+    "https://x.com/zajirogh/status/1845297051229409612",
+    "https://x.com/bass_mini4wd/status/2123645593755209828",
+    "https://x.com/norabalwks/status/2124079745298248128",
+    "https://x.com/Kackky_/status/606080296270856192",
+    "https://x.com/meiwa_corp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 新潟三吉工業",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 新潟三吉工業",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "新潟三吉工業 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.miyoshi-ltd.com/pages/2/",
+    "https://compalyze.co.jp/company/7110001028246",
+    "https://houjin.jp/c/7110001028246",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.miyoshi-ltd.com/",
+    "http://www.miyoshi-jp.com/aboutus/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新潟三吉工業 X 投稿",
+   "results": [
+    "https://www.miyoshi-ltd.com/pages/11/",
+    "https://www.instagram.com/niigatamiyoshi/",
+    "https://www.instagram.com/p/DZg9lQgEk1k/",
+    "https://www.miyoshi-ltd.com/",
+    "https://x.com/yui344_",
+    "https://x.com/kapyalbLIFE/status/2127550502716223636",
+    "https://search.yahoo.co.jp/realtime/search/三吉/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像1件／外部5頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式13頁／PDF・画像1件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式13頁／PDF・画像1件／外部5頁・検索9回）"
+ }
+}

@@ -1,0 +1,1285 @@
+{
+ "name": "Meticulous",
+ "aliases": [],
+ "context": "旧営業リスト｜Software Testing / Quality Assurance｜未接触",
+ "researched_at": "2026-12-01T07:42:27.813600+00:00",
+ "official_url": "https://www.meticulous.ai",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/meticulous-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$4,000,000",
+    "url": "https://prospeo.io/c/meticulous-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "United States",
+    "url": "https://prospeo.io/c/meticulous-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Add a script tag to your and your agents' local development, staging, and preview environments to record sessions for enhanced coverage, or rely purely on agent-generated sessions.",
+    "url": "https://www.meticulous.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Meticulous will post a comment on every pull request that allows you to preview the summarized impacts on existing workflows and the behavior of new features, split out by edge case. Agents see a similar view and can iterate on the code change before it is pushed to you for review.",
+    "url": "https://www.meticulous.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "\"We piloted the tool, were immediately impressed and rolled it out across the entire engineering organization. Meticulous is unlike anything else, developers love it and it is now an essential guardrail of our software development process.\"",
+    "url": "https://www.meticulous.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Principal Software Engineer at Engine",
+    "url": "https://www.meticulous.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "// Record all sessions on localhost, staging stacks and preview URLs",
+    "url": "https://www.meticulous.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "if (!isProduction()) {",
+    "url": "https://www.meticulous.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "(\"your-production-site.com\") > -1;",
+    "url": "https://www.meticulous.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "[\"data-is-production-environment\"]",
+    "url": "https://www.meticulous.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "!import.meta.env.PROD}",
+    "url": "https://www.meticulous.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "data-is-production-environment",
+    "url": "https://www.meticulous.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Colin Hanna, Principal Software Engineer at Engine",
+    "url": "https://www.meticulous.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "\"We piloted the tool, were immediately impressed and rolled it out across the entire engineering organization. Meticulous is unlike anything else, developers love it and it is now an essential guardrail of our software development process.\"",
+    "url": "https://www.meticulous.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "We relentlessly focus on the #1 highest impact task to drive our business forward. We push ourselves to think strategically about what truly matters: it's too easy to fall into working on the most noticeable & immediate next thing without thinking from first principles on what actually moves Meticulous closer to achieving our mission, or helps us discover the path to do so.",
+    "url": "https://www.meticulous.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "In addition we want to solve a few problems extremely well. It’s dangerously easy to fall into the trap of trying to solve everything for everyone.",
+    "url": "https://www.meticulous.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "“Meticulous has assembled one of the strongest software engineering teams that we've seen, and I’m excited to see them build a product that automatically detects regressions in web applications, so that engineers can go back to focusing on what they do best: building.”",
+    "url": "https://www.meticulous.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "「Precise」は「正確な」という意味で、特にミスや誤差がないことを強調します",
+    "url": "https://binge-reading.com/archives/5339",
+    "pass": 3
+   },
+   {
+    "quote": "例文: The measurements must be precise.",
+    "url": "https://binge-reading.com/archives/5339",
+    "pass": 3
+   },
+   {
+    "quote": "特に私が実際に通ったPROGRITでは以下のカウンセリングをしてくれました！",
+    "url": "https://binge-reading.com/archives/5339",
+    "pass": 3
+   },
+   {
+    "quote": "© Cambridge University Press)",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/meticulous",
+    "pass": 3
+   },
+   {
+    "quote": "examination, by dissecting microscope, added around 4 % to the prevalence estimate.",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/meticulous",
+    "pass": 3
+   },
+   {
+    "quote": "care by both sides to preserve the forms and honour of parole, in transactions of mutual trust, that made the system work.",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/meticulous",
+    "pass": 3
+   },
+   {
+    "quote": "Since the early 1990s, improving school performance has been understood to require the",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/meticulous",
+    "pass": 3
+   },
+   {
+    "quote": "in its documentation and use of primary and secondary sources.",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/meticulous",
+    "pass": 3
+   },
+   {
+    "quote": "cross-linguistic comparison, this contribution has the potential to prompt substantial rethinking in many areas of phonological theory.",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/meticulous",
+    "pass": 3
+   },
+   {
+    "quote": "These examples are from corpora and from sources on the web. Any opinions in the examples do not represent the opinion of the Cambridge Dictionary editors or of Cambridge University Press or its licensors.",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/meticulous",
+    "pass": 3
+   },
+   {
+    "quote": "What is the pronunciation of",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/meticulous",
+    "pass": 3
+   },
+   {
+    "quote": "to change completely the appearance or character of something or someone, especially so that that thing or person is improved",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/meticulous",
+    "pass": 3
+   },
+   {
+    "quote": "British and American pronunciations with audio",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/meticulous",
+    "pass": 3
+   },
+   {
+    "quote": "English Pronunciation",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/meticulous",
+    "pass": 3
+   },
+   {
+    "quote": "After all, language is a tool used to exchange ideas. Communication in a second language is not easy, but we must remember that the aim is to be understood and making mistakes in the process is natural.",
+    "url": "https://www.tailormadejp.com/post/meticulous-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Japan is a country that prides itself on being meticulous. This is evident when we look at the",
+    "url": "https://www.tailormadejp.com/post/meticulous-japan",
+    "pass": 3
+   },
+   {
+    "quote": "intricate designs of kimono, the folds of paper to make origami, and the way products are",
+    "url": "https://www.tailormadejp.com/post/meticulous-japan",
+    "pass": 3
+   },
+   {
+    "quote": "world. The same can be said in the Japanese approach to learning. People strive for",
+    "url": "https://www.tailormadejp.com/post/meticulous-japan",
+    "pass": 3
+   },
+   {
+    "quote": "be understood and making mistakes in the process is natural. In recent weeks, much",
+    "url": "https://www.tailormadejp.com/post/meticulous-japan",
+    "pass": 3
+   },
+   {
+    "quote": "attention has been given to a get well message sent via Twitter to US President Trump from",
+    "url": "https://www.tailormadejp.com/post/meticulous-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Prime Minister Suga. Critics went on the attack, some saying the grammar tense",
+    "url": "https://www.tailormadejp.com/post/meticulous-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Need help with your next presentation or do you simply want to brush up before your next business trip? Get in touch today.",
+    "url": "https://www.tailormadejp.com/post/meticulous-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Reimagining Ruby on Rails' first impression for the next generation of developers.",
+    "url": "https://meticulous.com/work",
+    "pass": 3
+   },
+   {
+    "quote": "Product design for an OSINT and geospatial analysis platform.",
+    "url": "https://meticulous.com/work",
+    "pass": 3
+   },
+   {
+    "quote": "Case studies in progress. Rough sheets, still being drawn up.",
+    "url": "https://meticulous.com/work",
+    "pass": 3
+   },
+   {
+    "quote": "Xirgo — Carveout Through Product",
+    "url": "https://meticulous.com/work",
+    "pass": 3
+   },
+   {
+    "quote": "Xirgo — 3D Product Visualization",
+    "url": "https://meticulous.com/work",
+    "pass": 3
+   },
+   {
+    "quote": "Meticulous auto-generates and auto-maintains visual frontend browser tests, providing a level of coverage that is unattainable with manually written tests.",
+    "url": "https://prospeo.io/c/meticulous-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/meticulous-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Meticulous has approximately",
+    "url": "https://prospeo.io/c/meticulous-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/meticulous-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/meticulous-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/meticulous-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "meticulous = [Paying attention to details] - Pronunciation, Meaning, Etymology, Example Sentences, and Collocations - A thorough explanation of Eiken Grade 1 and TOEIC 900 level vocabulary｜Lexicon Forge",
+    "url": "https://note.com/bakanote/n/ne213bb743c0c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "meticulous = [Paying attention to details] - Pronunciation, Meaning, Etymology, Example Sentences, and Collocations - A thorough explanation of Eiken Grade 1 and TOEIC 900 level vocabulary",
+    "url": "https://note.com/bakanote/n/ne213bb743c0c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "- Pronunciation, Meaning, Etymology, Example Sentences, and Collocations -",
+    "url": "https://note.com/bakanote/n/ne213bb743c0c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ": approx. 3.4",
+    "url": "https://note.com/bakanote/n/ne213bb743c0c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ": approx. 13,000th–18,000th",
+    "url": "https://note.com/bakanote/n/ne213bb743c0c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "👉 From precise research to meticulous craftsmanship and detailed planning",
+    "url": "https://note.com/bakanote/n/ne213bb743c0c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "the comprehensiveness of verification",
+    "url": "https://note.com/bakanote/n/ne213bb743c0c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ". It is because the certainty of details is prioritized over speed.",
+    "url": "https://note.com/bakanote/n/ne213bb743c0c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When explaining a new product or service,",
+    "url": "https://note.com/kshirakami/n/n50596b1c54a0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "that people often fall into when trying to communicate the appeal of a new product or service to others.",
+    "url": "https://note.com/kshirakami/n/n50596b1c54a0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "That company is extremely particular about its manufacturing process.",
+    "url": "https://note.com/kshirakami/n/n50596b1c54a0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "and bring dedication and technique to every other process as well.",
+    "url": "https://note.com/kshirakami/n/n50596b1c54a0?hl=en",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by over 100 organizations including...",
+    "url": "https://www.meticulous.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by organizations including...",
+    "url": "https://www.meticulous.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "The other day, I had the opportunity to consult with a regional food manufacturer.",
+    "url": "https://note.com/kshirakami/n/n50596b1c54a0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "That company is extremely particular about its manufacturing process.",
+    "url": "https://note.com/kshirakami/n/n50596b1c54a0?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "meticulous 日本語 | Goong.com - 新世代の辞書",
+    "url": "https://goong.com/ja/word/meticulous_%E6%97%A5%E6%9C%AC%E8%AA%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "日本語WordNet(英和)での「meticulous」の意味",
+    "url": "https://ejje.weblio.jp/content/meticulous",
+    "pass": 3
+   },
+   {
+    "quote": "日本画はやり直しがきかないので細心の注意が必要だ.",
+    "url": "https://ejje.weblio.jp/content/meticulous",
+    "pass": 3
+   },
+   {
+    "quote": "METICULOUS in Japanese - Cambridge Dictionary",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/meticulous",
+    "pass": 3
+   },
+   {
+    "quote": "– English–Japanese dictionary",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/meticulous",
+    "pass": 3
+   },
+   {
+    "quote": "Cambridge English–Japanese Dictionary",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/meticulous",
+    "pass": 3
+   },
+   {
+    "quote": "Japan is a country that prides itself on being meticulous. This is evident when we look at the",
+    "url": "https://www.tailormadejp.com/post/meticulous-japan",
+    "pass": 3
+   },
+   {
+    "quote": "character of this country, and is one of the reasons Japan is loved and respected around the",
+    "url": "https://www.tailormadejp.com/post/meticulous-japan",
+    "pass": 3
+   },
+   {
+    "quote": "world. The same can be said in the Japanese approach to learning. People strive for",
+    "url": "https://www.tailormadejp.com/post/meticulous-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Prime Minister Suga. Critics went on the attack, some saying the grammar tense",
+    "url": "https://www.tailormadejp.com/post/meticulous-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo-to, Chiyoda-Ku,",
+    "url": "https://www.tailormadejp.com/post/meticulous-japan",
+    "pass": 3
+   },
+   {
+    "quote": "How to say meticulous in Japanese",
+    "url": "https://www.wordhippo.com/what-is/the/japanese-word-for-2dcefcb7f77ed2dc412bf08200e6cb30e0bd31db.html",
+    "pass": 3
+   },
+   {
+    "quote": "More Japanese words for meticulous",
+    "url": "https://www.wordhippo.com/what-is/the/japanese-word-for-2dcefcb7f77ed2dc412bf08200e6cb30e0bd31db.html",
+    "pass": 3
+   },
+   {
+    "quote": "Translate to Japanese",
+    "url": "https://www.wordhippo.com/what-is/the/japanese-word-for-2dcefcb7f77ed2dc412bf08200e6cb30e0bd31db.html",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "She arranged her library in a meticulous manner, categorizing each book.",
+    "url": "https://goong.com/ja/word/meticulous_%E6%97%A5%E6%9C%AC%E8%AA%9E/",
+    "pass": 3
+   },
+   {
+    "quote": "Click on the arrows to change the translation direction.",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/meticulous",
+    "pass": 3
+   },
+   {
+    "quote": "Meticulous Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/meticulous-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Meticulous",
+    "url": "https://prospeo.io/c/meticulous-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/meticulous-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/meticulous-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/meticulous-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Meticulous?",
+    "url": "https://prospeo.io/c/meticulous-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Meticulous generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/meticulous-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/meticulous-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/meticulous-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Meticulous have?",
+    "url": "https://prospeo.io/c/meticulous-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/meticulous-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "meticulous 日本語 | Goong.com - 新世代の辞書 — meticulous 日本語 meticulous の詳細な説明 定義: “meticulous\"は、非常に注意深く、細部にわたって丁寧に物事を行う様子を指します。 特に、正確さや完璧さを求める姿勢が強調される場合に用いられます。 使用法: 形容詞として使用される。",
+    "url": "https://goong.com/ja/word/meticulous_日本語/",
+    "pass": 3
+   },
+   {
+    "quote": "ネイティブに聞いた「Meticulous」の意味 ネイティブの実際の使いから... — May 19, 2024 · まずは「Meticulous」の意味について1分で理解しよう！ 「Meticulous」は形容詞で、「非常に細かいところまで気を配る」、「慎重な」、「入念な」などの意味を持ちます。 細部まで注意を払い、完璧を追求する姿勢を表すことが多いです。",
+    "url": "https://binge-reading.com/archives/5339",
+    "pass": 3
+   },
+   {
+    "quote": "meticulous - ウィクショナリー日本語版 — meticulous (比較級 more meticulous, 最上級 most meticulous) 細心 の。 類義語: painstaking, fastidious 対義語: sloppy, careless, slapdash (古語・廃語) 臆病 な。 対義語: aggressive, carefree",
+    "url": "https://ja.wiktionary.org/wiki/meticulous",
+    "pass": 3
+   },
+   {
+    "quote": "英語「meticulous」の意味・読み方・表現 | Weblio英和辞書 — 「meticulous」の意味・翻訳・日本語 - 細かいことによく気を配る、きちょうめんな、小心な、 (…に)きわめて慎重で、極端に細かすぎて｜Weblio英和・和英辞書",
+    "url": "https://ejje.weblio.jp/content/meticulous",
+    "pass": 3
+   },
+   {
+    "quote": "meticulous＝【細部に気を配った】－発音・意味・語源・例文・コロケ... — Oct 11, 2026 · meticulous －発音・意味・語源・例文・コロケーション－ 英検1級・TOEIC900レベルの英単語を徹底解説 今回取り上げる単語は meticulous です。 「細心の」と訳されることが多いですが、それだけで覚えると実際の英語で使いこなすのは難しい。",
+    "url": "https://note.com/bakanote/n/ne213bb743c0c",
+    "pass": 3
+   },
+   {
+    "quote": "METICULOUS in Japanese - Cambridge Dictionary — METICULOUS translate: 細心な. Learn more in the Cambridge English-Japanese Dictionary.",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/meticulous",
+    "pass": 3
+   },
+   {
+    "quote": "Meticulous Japan - tailormadejp.com — Nov 3, 2020 · Japan is a country that prides itself on being meticulous. This is evident when we look at theintricate designs of kimono, the folds of paper to make origami, and the way products arepackaged and wrapped. The attention given to even the smallest of details is an endearingcharacter of this country.",
+    "url": "https://www.tailormadejp.com/post/meticulous-japan",
+    "pass": 3
+   },
+   {
+    "quote": "How to say meticulous in Japanese - WordHippo — Need to translate \"meticulous\" to Japanese? Here are 6 ways to say it.",
+    "url": "https://www.wordhippo.com/what-is/the/japanese-word-for-2dcefcb7f77ed2dc412bf08200e6cb30e0bd31db.html",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Translation of “METICULOUS” | Collins English ... — If you describe someone as meticulous, you mean that they do things very carefully and with great attention to detail. He was so meticulous about everything.",
+    "url": "https://www.collinsdictionary.com/dictionary/english-japanese/meticulous",
+    "pass": 3
+   },
+   {
+    "quote": "Our Work — Case Studies · Meticulous — Explore Meticulous case studies in Rails consulting, design systems, product UX, and branding for Procore, Navanti, and the Rails Foundation.",
+    "url": "https://meticulous.com/work",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDIES - meticulous.ai — Learn how Meticulous has transformed testing at leading engineering organizations. \"Engineers loved it instantly—no more debugging after merge, zero maintenance, and no flakes. Once we started using Meticulous, we couldn't imagine working without it.\"",
+    "url": "https://www.meticulous.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Meticulous Revenue, Funding & Valuation - prospeo.io — Meticulous has revenue of $1,283,325, estimated valuation of $4,200,000, $4,000,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/meticulous-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Meticulous 2026 Company Profile: Valuation, Funding ...Meticulous — Funding, Investors & Team | SeedtableMeticulous - 2026 Company Profile, Team, Funding ... - TracxnMeticulous Digital Revenue, Funding & ValuationMeticulous Stock Price, Funding, Valuation, Revenue ...Meticulous: Funding, Investors & Team (Nov 2026) | FundedIQ — Information on valuation, funding, cap tables, investors, and executiv",
+    "url": "https://pitchbook.com/profiles/company/489055-33",
+    "pass": 3
+   },
+   {
+    "quote": "Meticulous — Funding, Investors & Team | Seedtable — Oct 25, 2026 · Meticulous: Software testing platform to test and verify AI-generated code. View funding, investors, and team on Seedtable.",
+    "url": "https://seedtable.com/companies/meticulous",
+    "pass": 3
+   },
+   {
+    "quote": "Meticulous - 2026 Company Profile, Team, Funding ... - Tracxn — Mar 15, 2026 · Explore Meticulous' in-depth company profile, including funding details, key investors, leadership, and competitors.",
+    "url": "https://tracxn.com/d/companies/meticulous/__a2ejVJnqq5mR207EZNnJiByRaRJlG2C2d12XdiNEGN8",
+    "pass": 3
+   },
+   {
+    "quote": "Meticulous Digital Revenue, Funding & Valuation — Our lack of internal complexity and meticulous hiring process are key ingredients that enable us to stay agile, competitive, quality-, and client-oriented. We like to keep things lean and simple.",
+    "url": "https://prospeo.io/c/meticulous-digital-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/meticulous-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "* Primis Co., Ltd. publishes a weekly email newsletter.",
+    "url": "https://note.com/kshirakami/n/n50596b1c54a0?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "meticulous = [Paying attention to details] - Pronunciation ... Oct 11, 2026 · It is often translated as \"meticulous\" or \"scrupulous,\" but if you learn it only as that, it is difficult to master in actual English. This time, I will thoroughly explain the \"core\" of this word, which appears widely in work, research, news reports, and daily conversation.",
+    "url": "https://note.com/bakanote/n/ne213bb743c0c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "meticulous＝【細部に気を配った】－発音・意味・語源・例文・コロケ... Oct 11, 2026 · meticulous －発音・意味・語源・例文・コロケーション－ 英検1級・TOEIC900レベルの英単語を徹底解説 今回取り上げる単語は meticulous です。 「細心の」と訳されることが多いですが、それだけで覚えると実際の英語で使いこなすのは難しい。",
+    "url": "https://note.com/bakanote/n/ne213bb743c0c",
+    "pass": 3
+   },
+   {
+    "quote": "meticulous の意味と由来｜ゆーとの辞書 Apr 3, 2021 · 例文： you're telling me that the most meticulous woman on the upper west side only has a list of two? 「NYで一番几帳面な君が2つだけ？ 」 自己紹介 毎日Instagramで「ネトフリで英語」を軸に発信をしてます！ ストーリーズでクイズ投稿もしてるので、覗いてくれると嬉しいです！",
+    "url": "https://note.com/higohashi_jisyo/n/n945923de773c",
+    "pass": 3
+   },
+   {
+    "quote": "Before Talking About Your \"Meticulous Standards,\" Talk About ... When explaining a new product or service, we tend to want to talk about how superior the technology is. Of course, technology and meticulous attention to detail are important. However, that alone rarely moves people's hearts. This time, I'd like to share a common pitfall that people often fall into ...",
+    "url": "https://note.com/kshirakami/n/n50596b1c54a0?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "meticulous = [Paying attention to details] - Pronunciation, Meaning, Etymology, Example Sentences, and Collocations - A thorough explanation of Eiken Grade 1 and TOEIC 900 level vocabulary｜Lexicon Forge",
+    "url": "https://note.com/bakanote/n/ne213bb743c0c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "meticulous = [Paying attention to details] - Pronunciation, Meaning, Etymology, Example Sentences, and Collocations - A thorough explanation of Eiken Grade 1 and TOEIC 900 level vocabulary",
+    "url": "https://note.com/bakanote/n/ne213bb743c0c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "- Pronunciation, Meaning, Etymology, Example Sentences, and Collocations -",
+    "url": "https://note.com/bakanote/n/ne213bb743c0c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A thorough explanation of Eiken Grade 1 and TOEIC 900 level vocabulary",
+    "url": "https://note.com/bakanote/n/ne213bb743c0c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The word we are covering this time is",
+    "url": "https://note.com/bakanote/n/ne213bb743c0c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "It is often translated as \"meticulous\" or \"scrupulous,\" but if you learn it only as that, it is difficult to master in actual English. This time, I will thoroughly explain the \"core\" of this word, which appears widely in work, research, news reports, and daily conversation.",
+    "url": "https://note.com/bakanote/n/ne213bb743c0c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ": Nature > Thoroughness of attention > Performed carefully without cutting corners even on small details",
+    "url": "https://note.com/bakanote/n/ne213bb743c0c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "🔑 Not \"polite,\" but \"obsession with details\"",
+    "url": "https://note.com/bakanote/n/ne213bb743c0c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "meticulous＝【細部に気を配った】－発音・意味・語源・例文・コロケーション－英検1級・TOEIC900レベルの英単語を徹底解説｜Lexicon Forge",
+    "url": "https://note.com/bakanote/n/ne213bb743c0c",
+    "pass": 3
+   },
+   {
+    "quote": "meticulous＝【細部に気を配った】－発音・意味・語源・例文・コロケーション－英検1級・TOEIC900レベルの英単語を徹底解説",
+    "url": "https://note.com/bakanote/n/ne213bb743c0c",
+    "pass": 3
+   },
+   {
+    "quote": "－発音・意味・語源・例文・コロケーション－",
+    "url": "https://note.com/bakanote/n/ne213bb743c0c",
+    "pass": 3
+   },
+   {
+    "quote": "英検1級・TOEIC900レベルの英単語を徹底解説",
+    "url": "https://note.com/bakanote/n/ne213bb743c0c",
+    "pass": 3
+   },
+   {
+    "quote": "「細心の」と訳されることが多いですが、それだけで覚えると実際の英語で使いこなすのは難しい。仕事・研究・報道・日常会話まで幅広く登場するこの単語の「核心」を、今回は徹底的に解説します。",
+    "url": "https://note.com/bakanote/n/ne213bb743c0c",
+    "pass": 3
+   },
+   {
+    "quote": "：性質 ＞ 注意の徹底 ＞ 小さな細部まで手を抜かず、注意深く行われている",
+    "url": "https://note.com/bakanote/n/ne213bb743c0c",
+    "pass": 3
+   },
+   {
+    "quote": "✗ He was meticulous about the big picture and ignored the details.（矛盾）",
+    "url": "https://note.com/bakanote/n/ne213bb743c0c",
+    "pass": 3
+   },
+   {
+    "quote": "○ She was meticulous about checking every figure in the report.",
+    "url": "https://note.com/bakanote/n/ne213bb743c0c",
+    "pass": 3
+   },
+   {
+    "quote": "meticulous の意味と由来｜ゆーとの辞書",
+    "url": "https://note.com/higohashi_jisyo/n/n945923de773c",
+    "pass": 3
+   },
+   {
+    "quote": "語源はラテン語の metus 「恐れ」から来ており、そこから「極めて注意深い」という意味になりました。",
+    "url": "https://note.com/higohashi_jisyo/n/n945923de773c",
+    "pass": 3
+   },
+   {
+    "quote": "you're telling me that the most",
+    "url": "https://note.com/higohashi_jisyo/n/n945923de773c",
+    "pass": 3
+   },
+   {
+    "quote": "woman on the upper west side only has a list of two?",
+    "url": "https://note.com/higohashi_jisyo/n/n945923de773c",
+    "pass": 3
+   },
+   {
+    "quote": "毎日Instagramで「ネトフリで英語」を軸に発信をしてます！",
+    "url": "https://note.com/higohashi_jisyo/n/n945923de773c",
+    "pass": 3
+   },
+   {
+    "quote": "ストーリーズでクイズ投稿もしてるので、覗いてくれると嬉しいです！",
+    "url": "https://note.com/higohashi_jisyo/n/n945923de773c",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.instagram.com/yuto_higohashi/",
+    "url": "https://note.com/higohashi_jisyo/n/n945923de773c",
+    "pass": 3
+   },
+   {
+    "quote": "以下のnoteでは、作品ごとにまとめているので、特定の作品で英語を学びたい方はこちらを見てくれると嬉しいです！",
+    "url": "https://note.com/higohashi_jisyo/n/n945923de773c",
+    "pass": 3
+   },
+   {
+    "quote": "Before Talking About Your \"Meticulous Standards,\" Talk About \"Value\" for Customers and Society! #277｜白神敬太（新規事業･商品開発プロジェクトチームコーチ/国際コーチング連盟プロフェッショナルコーチ）",
+    "url": "https://note.com/kshirakami/n/n50596b1c54a0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Before Talking About Your \"Meticulous Standards,\" Talk About \"Value\" for Customers and Society! #277",
+    "url": "https://note.com/kshirakami/n/n50596b1c54a0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "白神敬太（新規事業･商品開発プロジェクトチームコーチ/国際コーチング連盟プロフェッショナルコーチ）",
+    "url": "https://note.com/kshirakami/n/n50596b1c54a0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When explaining a new product or service,",
+    "url": "https://note.com/kshirakami/n/n50596b1c54a0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "we tend to want to talk about how superior the technology is.",
+    "url": "https://note.com/kshirakami/n/n50596b1c54a0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Of course, technology and meticulous attention to detail are important.",
+    "url": "https://note.com/kshirakami/n/n50596b1c54a0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "However, that alone rarely moves people's hearts.",
+    "url": "https://note.com/kshirakami/n/n50596b1c54a0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This time, I'd like to share a common pitfall",
+    "url": "https://note.com/kshirakami/n/n50596b1c54a0?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Meticulous. (@meticulous_home) / X Last week, the Meticulous team took a well-deserved break and went to the movies together to watch the latest Disney Pixar film, Elemental🍿. It was an amazing opportunity for us to strengthen our bonds and ignite our creative sparks.",
+    "url": "https://x.com/meticulous_home",
+    "pass": 3
+   },
+   {
+    "quote": "Meticulous Skin (@MeticulousSkin) / X It's the time again... Mother’s Day Baskets🎉 You know we are the bee's knees 🐝, the cat's pajamas 🐱, and the elephant's eyebrows 🐘, of Mothers Day Gifts 🎁. Flowers are nice, but step up your game. Give her something she can actually use. meticulousllc.com/products/mothe… #MothersDay Meticulous Skin @MeticulousSkin Jan 19, 2022",
+    "url": "https://x.com/meticulousskin",
+    "pass": 3
+   },
+   {
+    "quote": "MeticulousManicurist (@meticulousnails) / X Invest in the best offer for Pedicure Education on the market today! Download the Meticulous Manicurist App to take the course with you anywhere",
+    "url": "https://x.com/meticulousnails",
+    "pass": 3
+   },
+   {
+    "quote": "Meticulous Designs (@MeticulousGfx) / X #Meticulous #Designs is a Southern California based #design #studio offering well rounded solutions to small businesses in #web + #print + #photography",
+    "url": "https://x.com/MeticulousGfx",
+    "pass": 3
+   },
+   {
+    "quote": "METICULOUS (@METICULOUSgox) / X 3 followers · 76 following. Joined Jul 2026. See the latest conversations with @METICULOUSgox",
+    "url": "https://x.com/METICULOUSgox",
+    "pass": 3
+   },
+   {
+    "quote": ". (@_meticulousx) / Posts / X _meticulousx Location: Earth Joined: Jan 14, 2016 286Posts 1Following 232Followers",
+    "url": "https://x.com/_meticulousx",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Meticulous - LinkedIn Meticulous enables teams to leverage AI agents to ship fast without breaking things. As agents write more of the codebase, the bottleneck has shifted from writing code to trusting it.",
+    "url": "https://www.linkedin.com/company/alwaysmeticulous",
+    "pass": 3
+   },
+   {
+    "quote": "Meticulous, LLC - LinkedIn Meticulous is a multi-disciplinary design firm primarily focused on fixing bad experiences, be it in an application, a website, a print piece, a film/video, in audio, or in a space.",
+    "url": "https://www.linkedin.com/company/meticulous-llc",
+    "pass": 3
+   },
+   {
+    "quote": "Meticulous Research® | LinkedIn Meticulous Research® | 12,758 followers on LinkedIn. Your trusted partner for driving revenue transformations | We are the trusted research partners for leading businesses around the world,...",
+    "url": "https://in.linkedin.com/company/meticulous-research",
+    "pass": 3
+   },
+   {
+    "quote": "Meticulous General Insurance Company Limited | LinkedIn Meticulous General Insurance Company Limited | 1,021 followers on LinkedIn. Together We Will | Meticulously we offer General Insurance Services to Individual and Corporate Clients.",
+    "url": "https://tz.linkedin.com/company/meticulous-general-insurance-company-limited",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Meticulous Detailing Inc. - FacebookMETICULOUS Design + Architecture | Indianapolis IN - FacebookVanagon Owners | FacebookTikis and Retro Art and Jewelry Marketplace | FacebookMeticulous LLC | Rutland (town) VT - FacebookMeticulous. This describes someone who is extremely careful ...The Meticulous Manicurist Nail Tutorials | Surprise AZ - Facebook Aug 20, 2026 · Meticulous Detailing Inc. 8,123 lik",
+    "url": "https://www.facebook.com/meticulousdetailinginc/",
+    "pass": 3
+   },
+   {
+    "quote": "METICULOUS Design + Architecture | Indianapolis IN - FacebookVanagon Owners | FacebookTikis and Retro Art and Jewelry Marketplace | FacebookMeticulous LLC | Rutland (town) VT - FacebookMeticulous. This describes someone who is extremely careful ...The Meticulous Manicurist Nail Tutorials | Surprise AZ - Facebook Dec 24, 2025 · METICULOUS celebrates the grand opening of the Grassy Creek Park Nature",
+    "url": "https://www.facebook.com/meticulousda/",
+    "pass": 3
+   },
+   {
+    "quote": "Vanagon Owners | Facebook Always kept meticulous documentation and receipts for every service, repair, \"upgrade\", down to the speeding ticket he received on a cross country trip. It was serviced by one mechanic its entire life besides a first few initial services done at a stealership.",
+    "url": "https://business.facebook.com/groups/154433611260033/",
+    "pass": 3
+   },
+   {
+    "quote": "Tikis and Retro Art and Jewelry Marketplace | Facebook Perfect for any occasion for those who cherish individuality and style. Each piece is a testament to meticulous craftsmanship and artistic vision. Perfect for yourself or as a gift. D.M. for details on how to order. Starting at $40 and going up $120 for my deluxe light up necklaces. I offer a wide price range for all budgets...",
+    "url": "https://business.facebook.com/groups/tikicrafts/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.meticulous.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meticulous.ai/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meticulous.ai/about-us",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://goong.com/ja/word/meticulous_%E6%97%A5%E6%9C%AC%E8%AA%9E/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://binge-reading.com/archives/5339",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wiktionary.org/wiki/meticulous",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/meticulous",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%84%E3%83%88%E3%83%A8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sidebizz.net/blog/agent/general-agency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unival.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/meticulous",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tailormadejp.com/post/meticulous-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wordhippo.com/what-is/the/japanese-word-for-2dcefcb7f77ed2dc412bf08200e6cb30e0bd31db.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/meticulous",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://meticulous.com/work",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.logicmonitor.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/meticulous-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/489055-33",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://seedtable.com/companies/meticulous",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/meticulous/__a2ejVJnqq5mR207EZNnJiByRaRJlG2C2d12XdiNEGN8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/bakanote/n/ne213bb743c0c?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/bakanote/n/ne213bb743c0c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/higohashi_jisyo/n/n945923de773c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kshirakami/n/n50596b1c54a0?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/meticulous_home",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/meticulousskin",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/meticulousnails",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/MeticulousGfx",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/alwaysmeticulous",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/meticulous-llc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/meticulous-research",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tz.linkedin.com/company/meticulous-general-insurance-company-limited",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/meticulousdetailinginc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/meticulousda/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://business.facebook.com/groups/154433611260033/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://business.facebook.com/groups/tikicrafts/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/meticulous_home",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/METICULOUSgox",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/_meticulousx",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Meticulous 日本 導入",
+   "results": [
+    "https://goong.com/ja/word/meticulous_日本語/",
+    "https://binge-reading.com/archives/5339",
+    "https://ja.wiktionary.org/wiki/meticulous",
+    "https://ejje.weblio.jp/content/meticulous",
+    "https://note.com/bakanote/n/ne213bb743c0c",
+    "https://dictionary.cambridge.org/ja/dictionary/english-japanese/meticulous",
+    "https://jp.kurasu.kyoto/blogs/brand/meticulous"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Meticulous 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ミツトヨ",
+    "https://www.sidebizz.net/blog/agent/general-agency/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://www.unival.jp/",
+    "https://www.cosmetecjapan.com/english/",
+    "https://www.okmetic.com/ja/",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Meticulous Japan",
+   "results": [
+    "https://dictionary.cambridge.org/dictionary/english-japanese/meticulous",
+    "https://www.tailormadejp.com/post/meticulous-japan",
+    "https://www.wordhippo.com/what-is/the/japanese-word-for-2dcefcb7f77ed2dc412bf08200e6cb30e0bd31db.html",
+    "https://ejje.weblio.jp/content/meticulous",
+    "https://www.collinsdictionary.com/dictionary/english-japanese/meticulous",
+    "https://dictionary.cambridge.org/us/dictionary/english-japanese/meticulous",
+    "https://binge-reading.com/archives/5339"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Meticulous manufacturing customer case study",
+   "results": [
+    "https://meticulous.com/work",
+    "https://www.meticulous.ai/case-studies",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.customermfg.com/wpfiles/csbpi.pdf",
+    "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "https://www.grantthornton.com/insights/case-studies/manufacturing/2025/customer-experience-transformation-at-a-global-manufacturer"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Meticulous white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.seoreseller.com/",
+    "https://www.logicmonitor.com/partners",
+    "https://www.canva.com/partners/reseller/",
+    "https://business.google.com/us/support/become-a-partner/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Meticulous founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/meticulous-revenue",
+    "https://pitchbook.com/profiles/company/489055-33",
+    "https://seedtable.com/companies/meticulous",
+    "https://tracxn.com/d/companies/meticulous/__a2ejVJnqq5mR207EZNnJiByRaRJlG2C2d12XdiNEGN8",
+    "https://prospeo.io/c/meticulous-digital-revenue",
+    "https://www.cbinsights.com/company/meticulous/financials",
+    "https://fundediq.co/meticulous-meticulous-ai-funding/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Meticulous",
+   "results": [
+    "https://note.com/bakanote/n/ne213bb743c0c?hl=en",
+    "https://note.com/bakanote/n/ne213bb743c0c",
+    "https://note.com/higohashi_jisyo/n/n945923de773c",
+    "https://note.com/kshirakami/n/n50596b1c54a0?hl=en",
+    "https://note.com/forestpub/n/n5037197a536e?hl=en",
+    "https://note.com/ely3e/n/n1546be8ee2c3",
+    "https://note.com/kdtakagi/n/n3669fb66f81a?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Meticulous",
+   "results": [
+    "https://x.com/meticulous_home",
+    "https://x.com/meticulousskin",
+    "https://x.com/meticulousnails",
+    "https://x.com/MeticulousGfx",
+    "https://x.com/meticulousbevs",
+    "https://x.com/Meticulous_LLC",
+    "https://x.com/meticulousr123"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Meticulous",
+   "results": [
+    "https://www.linkedin.com/company/alwaysmeticulous",
+    "https://www.linkedin.com/company/meticulous-llc",
+    "https://in.linkedin.com/company/meticulous-research",
+    "https://tz.linkedin.com/company/meticulous-general-insurance-company-limited",
+    "https://hk.linkedin.com/company/meticulous-solution",
+    "https://in.linkedin.com/company/meticulous-advisory-solutions-p-ltd-",
+    "https://ca.linkedin.com/company/meticulous-books"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Meticulous",
+   "results": [
+    "https://www.facebook.com/meticulousdetailinginc/",
+    "https://www.facebook.com/meticulousda/",
+    "https://business.facebook.com/groups/154433611260033/",
+    "https://business.facebook.com/groups/tikicrafts/",
+    "https://www.facebook.com/meticulous802/",
+    "https://www.facebook.com/harrietenglishtutor/videos/meticulous-this-describes-someone-who-is-extremely-careful-precise-and-thorough/2108029309852066/",
+    "https://www.facebook.com/MeticulousManicurist/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Meticulous note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/saiyou_dekirukun/all",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/ceo_fukutoku/n/n7f6f2f2c93d6?hl=en-US",
+    "https://woman.nikkei.com/atcl/doors/cc/wom/100200005/012100013/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Meticulous X 投稿",
+   "results": [
+    "https://x.com/meticulous_home",
+    "https://x.com/METICULOUSgox",
+    "https://x.com/_meticulousx",
+    "https://www.instagram.com/meticulous_x_/",
+    "https://www.tiktok.com/@meticulous_x_",
+    "https://www.instagram.com/meticulous.home/",
+    "https://www.tumblr.com/meticulousx"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部42頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部42頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部42頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部42頁・検索12回）"
+ }
+}

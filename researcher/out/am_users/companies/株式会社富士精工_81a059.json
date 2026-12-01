@@ -1,0 +1,1226 @@
+{
+ "name": "株式会社富士精工",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:32:01.760213+00:00",
+ "official_url": "http://www.fuji-gr.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "昭和53年（1978年）の創業以来、家電製品を中心に多くの樹脂成形金型を手掛け、近年は自動車業界、医療機器関係を中心に一般の樹脂成形金型、ヒート＆クール金型、マグネシウム成形金型、ダイキャスト金型など様々なジャンルの射出金型を手掛けてきました",
+    "url": "https://www.fuji-gr.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "FUJIグループでは家電製品や自動車の外装・内装や、携帯電話、OA機器、カメラなど様々な製品の金型製作に携わっております",
+    "url": "https://www.fuji-gr.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、カメラ・携帯電話・パソコン・タブレット自動車部品など様々な製品を製作しています",
+    "url": "https://www.fuji-gr.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、カメラ・携帯電話・パソコン・タブレット・自動車部品など様々な製品を制作しています",
+    "url": "https://www.fuji-gr.co.jp/production",
+    "pass": 1
+   },
+   {
+    "quote": "製品形状が3Dの場合でも、通常では直線的な媒体通路しか加工できません",
+    "url": "https://www.fuji-gr.co.jp/hc",
+    "pass": 1
+   },
+   {
+    "quote": "それでは製品面からの距離が変わってしまい、温度分布がバラバラになってしまいます",
+    "url": "https://www.fuji-gr.co.jp/hc",
+    "pass": 1
+   },
+   {
+    "quote": "従来、革製だったものを樹脂に置き換えたり、樹脂製品のデザイン性向上が望めます",
+    "url": "https://www.fuji-gr.co.jp/%E3%83%86%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3%E3%83%BC/",
+    "pass": 1
+   },
+   {
+    "quote": "あなたの身近な製品にも、当社の技術が活かされています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91951/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "自分の設計した製品が世界中で使われるやりがいを、ぜひ体感してください！",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91951/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "富士精工(株)は1947年に設立以来、ベローズとワックスエレメント（サーモペレット）の製法技術とその応用製品の研究・開発に力を注いでまいりました",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91951/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "自動車、航空宇宙機器、住宅設備機器用部品、ベローズ及びベローズ応用製品の設計、製造、販売",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91951/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "神奈川県大和市に相模工場を新設、ベローズ及びベローズ応用製品の量産体制を確立",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91951/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "金融機関向けセキュリティ製品、止水製品、原子力関連設備、",
+    "url": "https://www.fujiseiko.co.jp/about-us/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "製品供給への影響についても、当初懸念された素材不足に起因するリスクは低下していると認識",
+    "url": "https://note.com/sankituushin/n/n35b1e899f532",
+    "pass": 3
+   },
+   {
+    "quote": "一方で、超硬素材価格は引き続き高水準で推移しており、製品原価への影響は継続している",
+    "url": "https://note.com/sankituushin/n/n35b1e899f532",
+    "pass": 3
+   },
+   {
+    "quote": "富士精工の現状がどんな感じかというと、そもそも同社はドリルなどの超硬切削工具を製造販売したり、他社製品を卸す商社的なビジネスを行っている訳ですが、顧客は自動車産業が中心で、中でもトヨタグループは売上の大半を占めるほど重要な顧客となっています",
+    "url": "https://note.com/teruvalue/n/nfd701a67bbd1",
+    "pass": 3
+   },
+   {
+    "quote": "また、国内でも顧客の拡大、電動車向け製品の拡大、他社との協業の拡大、自動化の推進などを計画しているようです",
+    "url": "https://note.com/teruvalue/n/nfd701a67bbd1",
+    "pass": 3
+   },
+   {
+    "quote": "タングステンついでに書くと、同社は2026年4月14日にタングステンの調達難から売上の3割にあたる製品が影響を受けると発表しましたが、これは売上が３割減るという訳ではありません",
+    "url": "https://note.com/teruvalue/n/nfd701a67bbd1",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "昭和53年（1978年）の創業以来、家電製品を中心に多くの樹脂成形金型を手掛け、近年は自動車業界、医療機器関係を中心に一般の樹脂成形金型、ヒート＆クール金型、マグネシウム成形金型、ダイキャスト金型など様々なジャンルの射出金型を手掛けてきました",
+    "url": "https://www.fuji-gr.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ヒート&クールの特徴としては、プラスチック射出成形の諸問題であるウェルドライン、フローマーク、ジェティング、シルバーなどが発生しない、さらにガラス・カーボンフィラー入りの樹脂でもフィラーが表面に露出せず、生地品のまま高光沢が得られる事などが挙げられます",
+    "url": "https://www.fuji-gr.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "流動性の悪い樹脂や厚肉成形、薄肉成形、微細模様を転写させたいなども効果を発揮しています",
+    "url": "https://www.fuji-gr.co.jp/hc",
+    "pass": 1
+   },
+   {
+    "quote": "ヒート＆クール金型を使用しますと、微細な模様まで樹脂が流れこむためグロスを落とすことが可能になります",
+    "url": "https://www.fuji-gr.co.jp/hc",
+    "pass": 1
+   },
+   {
+    "quote": "・ハイグロス、マット、また樹脂を変える事により様々な質感が出せる",
+    "url": "https://www.fuji-gr.co.jp/hc",
+    "pass": 1
+   },
+   {
+    "quote": "・従来、革製のものを樹脂に置き換えられる",
+    "url": "https://www.fuji-gr.co.jp/hc",
+    "pass": 1
+   },
+   {
+    "quote": "・メタリック系樹脂でも配向のない成型品のため塗装が不要",
+    "url": "https://www.fuji-gr.co.jp/hc",
+    "pass": 1
+   },
+   {
+    "quote": "・金属で造られていた部品を樹脂に置き換える事が可能",
+    "url": "https://www.fuji-gr.co.jp/hc",
+    "pass": 1
+   },
+   {
+    "quote": "・1次品と2次品の樹脂の融合性向上",
+    "url": "https://www.fuji-gr.co.jp/hc",
+    "pass": 1
+   },
+   {
+    "quote": "（型内急冷---型温、樹脂温を下げて2色目成形）",
+    "url": "https://www.fuji-gr.co.jp/hc",
+    "pass": 1
+   },
+   {
+    "quote": "ヒート＆クール金型を使用しますと、微細な模様まで樹脂が流れこむためグロスを落とすことが可能になります",
+    "url": "https://www.fuji-gr.co.jp/%E3%83%86%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3%E3%83%BC/",
+    "pass": 1
+   },
+   {
+    "quote": "ハイグロスからマット、また樹脂を変えることによって様々な質感を出せます",
+    "url": "https://www.fuji-gr.co.jp/%E3%83%86%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3%E3%83%BC/",
+    "pass": 1
+   },
+   {
+    "quote": "従来、革製だったものを樹脂に置き換えたり、樹脂製品のデザイン性向上が望めます",
+    "url": "https://www.fuji-gr.co.jp/%E3%83%86%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3%E3%83%BC/",
+    "pass": 1
+   },
+   {
+    "quote": "・ハイグロス、マット、また樹脂を変える事により様々な質感が出せる",
+    "url": "https://www.fuji-gr.co.jp/%E3%83%86%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3%E3%83%BC/",
+    "pass": 1
+   },
+   {
+    "quote": "・従来、革製のものを樹脂に置き換えられる",
+    "url": "https://www.fuji-gr.co.jp/%E3%83%86%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3%E3%83%BC/",
+    "pass": 1
+   },
+   {
+    "quote": "そこでヒート＆クール成形技術を用いれば樹脂の流動性が良くなり、高品質でより鮮明な、成形品を造ることが可能になりました",
+    "url": "https://www.fuji-gr.co.jp/%E5%8A%A0%E9%A3%BE%E9%87%91%E5%9E%8B%E3%83%BB%E6%88%90%E5%BD%A2/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "我々の目標は、量産立ち上げが早く、生産中のトラブルが無い金型づくりです",
+    "url": "https://www.fuji-gr.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "昭和53年（1978年）の創業以来、家電製品を中心に多くの樹脂成形金型を手掛け、近年は自動車業界、医療機器関係を中心に一般の樹脂成形金型、ヒート＆クール金型、マグネシウム成形金型、ダイキャスト金型など様々なジャンルの射出金型を手掛けてきました",
+    "url": "https://www.fuji-gr.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また業務拡大や専業化により、㈱フジ ㈱富士工業 ㈱大和製作所の参入を経て、共にグループ全体で最新の設備と古き良き技術の融合で意志のこもった金型をご提供いたします",
+    "url": "https://www.fuji-gr.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "2D・3Dウェルドレス金型",
+    "url": "https://www.fuji-gr.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dウェルドレス金型",
+    "url": "https://www.fuji-gr.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "この様な成形を可能にするのがヒート＆クール成形、2D・3Dウェルドレス金型です",
+    "url": "https://www.fuji-gr.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ヒート&クール成形とその金型、さらに各技術を合わせることで、成形サイクルの短縮だけでなく、外観（装飾性）の向上など、様々なメリットが得られます",
+    "url": "https://www.fuji-gr.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "FUJIグループでは家電製品や自動車の外装・内装や、携帯電話、OA機器、カメラなど様々な製品の金型製作に携わっております",
+    "url": "https://www.fuji-gr.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "近年ではハイサイクル金型にも力を入れており、実績も増えました",
+    "url": "https://www.fuji-gr.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、カメラ・携帯電話・パソコン・タブレット自動車部品など様々な製品を製作しています",
+    "url": "https://www.fuji-gr.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は長年ハイサイクル射出成形用金型を製作しております",
+    "url": "https://www.fuji-gr.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、金型の成形寿命に関しても200万ショット以上の物があります",
+    "url": "https://www.fuji-gr.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ハイサイクル金型は、成形サイクルが10％～50％短縮され、さらにソリ変形が大きく低減されるというメリットがあります",
+    "url": "https://www.fuji-gr.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型部品や自動車部品、バイクのパーツなど",
+    "url": "https://www.fuji-gr.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "成形のハイサイクル化を目的とした金型造りを行っています",
+    "url": "https://www.fuji-gr.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "☆チクソレーション用金型の製作も行っています.",
+    "url": "https://www.fuji-gr.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "2色成形金型",
+    "url": "https://www.fuji-gr.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "主に自動車部品、OA、遊技機、家庭用品等の金型を製作しており、近年では、自動車部品の軽量化を図るための電子部品のインサート金型や、ハイサイクル金型、環境にやさしいウェルドレス（ヒート＆クール）金型などのお客様のトータルコストダウンにつながる、金型の製造に力を入れております",
+    "url": "https://www.fuji-gr.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "インサート金型 2色成形金型",
+    "url": "https://www.fuji-gr.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "富士工業ではプラスチック金型用モールドベースの製作販売を行っております",
+    "url": "https://www.fuji-gr.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "大型金型用ベース（7ｔ）",
+    "url": "https://www.fuji-gr.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社大和製作所は金属加工全般、専用機設計・製作、射出成形金型設計・製作を行っています",
+    "url": "https://www.fuji-gr.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "3：射出成形金型設計・製作",
+    "url": "https://www.fuji-gr.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "自動車関連、カメラ筐体、携帯電話、OA機器、家電、医療",
+    "url": "https://www.fuji-gr.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、カメラ・携帯電話・パソコン・タブレット・自動車部品など様々な製品を制作しています",
+    "url": "https://www.fuji-gr.co.jp/production",
+    "pass": 1
+   },
+   {
+    "quote": "当社は長年ハイサイクル射出成形用金型を製作しております",
+    "url": "https://www.fuji-gr.co.jp/production",
+    "pass": 1
+   },
+   {
+    "quote": "また、金型の成形寿命に関しても200万ショット以上の物があります",
+    "url": "https://www.fuji-gr.co.jp/production",
+    "pass": 1
+   },
+   {
+    "quote": "ハイサイクル金型は、成形サイクルが10％～50％短縮され、さらにソリ変形が大きく低減されるというメリットがあります",
+    "url": "https://www.fuji-gr.co.jp/production",
+    "pass": 1
+   },
+   {
+    "quote": "金型部品や自動車部品、バイクのパーツなど",
+    "url": "https://www.fuji-gr.co.jp/production",
+    "pass": 1
+   },
+   {
+    "quote": "2D・3Dウェルドレス金型",
+    "url": "https://www.fuji-gr.co.jp/hc",
+    "pass": 1
+   },
+   {
+    "quote": "ですが弊社の金型ではキャビティを2分割することにより、3D形状に沿った形で媒体通路を形成できます",
+    "url": "https://www.fuji-gr.co.jp/hc",
+    "pass": 1
+   },
+   {
+    "quote": "また弊社の金型の特徴は同じ媒体通路に昇温用媒体（蒸気180℃）と冷却用媒体（常温水）を交互に流せる事です",
+    "url": "https://www.fuji-gr.co.jp/hc",
+    "pass": 1
+   },
+   {
+    "quote": "家電、携帯電話、自動車など",
+    "url": "https://www.fuji-gr.co.jp/hc",
+    "pass": 1
+   },
+   {
+    "quote": "ヒート＆クール金型を使用しますと、微細な模様まで樹脂が流れこむためグロスを落とすことが可能になります",
+    "url": "https://www.fuji-gr.co.jp/hc",
+    "pass": 1
+   },
+   {
+    "quote": "これは金型に直接、模様を切削加工しています",
+    "url": "https://www.fuji-gr.co.jp/%E3%83%86%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3%E3%83%BC/",
+    "pass": 1
+   },
+   {
+    "quote": "ヒート＆クール金型を使用しますと、微細な模様まで樹脂が流れこむためグロスを落とすことが可能になります",
+    "url": "https://www.fuji-gr.co.jp/%E3%83%86%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3%E3%83%BC/",
+    "pass": 1
+   },
+   {
+    "quote": "今回、金型に直接、加飾・微細模様を機械加工することで、シートを貼ったものと同様の模様を付けることができました",
+    "url": "https://www.fuji-gr.co.jp/%E5%8A%A0%E9%A3%BE%E9%87%91%E5%9E%8B%E3%83%BB%E6%88%90%E5%BD%A2/",
+    "pass": 1
+   },
+   {
+    "quote": "超硬工具、ダイヤモンド工具、その他切削工具、工具保持具及び治具の製造販売",
+    "url": "https://www.c-max.co.jp/profile/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "中古設備及び関連する各種機械、装置、治具、その他工具類の中古品の買取と販売",
+    "url": "https://www.c-max.co.jp/profile/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "上記工具類、機械及び自動車部品の輸出入",
+    "url": "https://www.c-max.co.jp/profile/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "通信情報処理機器、自動設計製図システム、半導体集積回路の設計及びソフトウエアーの開発設計並びに製造販売",
+    "url": "https://www.c-max.co.jp/profile/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "『H3ロケット』『はやぶさ』の部品製造、『下町ロケット』の技術指導を担当",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91951/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "神奈川県で創業79年を迎える、航空宇宙・自動車部品の製造メーカー",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91951/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社では自動車部品、住宅設備、航空・宇宙機器、ベローズの設計から製造、販売に至るまで一貫して請け負っています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91951/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "#技術職 #自動車 #機械 ＃秋採用募集開始",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91951/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "70年以上にわたって培った温度・流量・圧力をコントロールする高い技術力で、自動車、航空・宇宙、住宅設備業界の発展に貢献",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91951/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "自動車開発やロケット開発などの上流工程からメーカーのパートナーとして活躍できるので、大きなやりがいを抱いて働ける",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91951/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "自動車、航空・宇宙、住宅設備業界の最前線を支える技術者として活躍！",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91951/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "自動車・住宅設備・航空宇宙など多彩な分野で活躍する部品を開発・製造しています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91951/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "この仕事の醍醐味は、大手自動車メーカーとやりとりしながら、開発の上流工程に携われることです",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91951/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "＜自動車事業部 技術開発課／Aさん／2019年入社＞",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91951/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "●\"はやぶさ\"…当社の作った部品が搭載され、宇宙を旅しました",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91951/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "●\"H3ロケット\"…H3ロケットには当社の部品がたくさん搭載されています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91951/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "●\"下町ロケット\"…実際にロケットの燃料バルブの開発に携わっていることから、ドラマの技術指導を担当しました",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91951/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社の温度と圧力と流体を制御する応用技術は今日の技術革新において自動車、住宅設備機器、航空・宇宙機器、家電・重電・原子力機器、計測・事務機器など幅広い分野に活躍しております",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91951/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "自動車、航空宇宙機器、住宅設備機器用部品、ベローズ及びベローズ応用製品の設計、製造、販売",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91951/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "いすゞ自動車(株) (株)井関松山製造所 川崎重工業(株) Astemo（株） (株)神戸製鋼所 (株)小松製作所 (株)IJTT スズキ(株) ダイハツ工業(株) (株)ティラド (株)デンソー (株)東京濾器 トーハツ(株) トヨタ自動車(株) (株)豊田自動織機 (株)ニッキ 日産自動車(株) 日野自動車(株) (株)AIRMAN VOLVO 本田技研工業(株) マツダ(株) (株)ミクニ 三菱自動車工業(株) 三菱重工業(株) 三菱重工エンジン＆ターボチャージャ(株) 三菱ふそうトラック・バス(株) ヤマハ発動機(株) ヤンマー(株) (株)ユーシン (株)ユタカ技研 UDトラックス(株) (株)ベン",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91951/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "(株) I H I (株) I H I エアロスペース 岡野バルブ製造(株) キヤノンアネルバ(株) 住友精密工業(株) セイコーエプソン(株) 双日エアロスペース(株) 東郷産業(株) (株)東芝 日本電子(株) (株)日立ハイテクノロジーズ 藤田金属(株) フシマン(株) フシマン販売(株) 防衛省 三菱重工業(株) 矢崎エナジーシステム(株) 横河電機(株)",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91951/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "理学部物理学科、工学部機械工学科、工学部航空工学科、工学部電気工学科、",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91951/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "3.プレス金型製造",
+    "url": "https://www.f-sk.co.jp/pages/18/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "以下より、お問い合わせフォームに",
+    "url": "https://www.fuji-gr.co.jp/form",
+    "pass": 1
+   },
+   {
+    "quote": "本ウェブサイトでは、お客様からのお問い合わせ時に、お名前、e-mail アドレス, 電話番号等の個人情報をご登録いただく場合がございますが、これらの個人情報はご提供い ただく際の目的以外では利用いたしません",
+    "url": "https://www.fuji-gr.co.jp/form",
+    "pass": 1
+   },
+   {
+    "quote": "お客さまからお預かりした個人情報は、お見積のご依頼・ご相談に対する回答及び資料送付、ご要望いただいたサンプルの発送、セミナー情報、各種サービスに関する情報提 供として、電子メールや資料のご送付に利用いたします",
+    "url": "https://www.fuji-gr.co.jp/form",
+    "pass": 1
+   },
+   {
+    "quote": "e-Mail: fuji-s@fuji-gr.co.jp",
+    "url": "https://www.fuji-gr.co.jp/form",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail：fuji-s@fuji-gr.co.jp",
+    "url": "https://www.fuji-gr.co.jp/form",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail：fuji-s@fuji-gr.co.jp",
+    "url": "https://www.fuji-gr.co.jp/sand/%E3%82%B5%E3%83%93%E8%90%BD%E3%81%A8%E3%81%97%E4%BA%8B%E4%BE%8B2%E3%82%AB%E3%83%AF%E3%82%B5%E3%82%ADz1%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%E9%83%A8%E5%93%81/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail：fuji-s@fuji-gr.co.jp",
+    "url": "https://www.fuji-gr.co.jp/sand/%E5%A1%97%E8%A3%85%E8%90%BD%E3%81%A8%E3%81%97%E4%BA%8B%E4%BE%8B1/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail：fuji-s@fuji-gr.co.jp",
+    "url": "https://www.fuji-gr.co.jp/sand/%E3%82%B5%E3%83%93%E8%90%BD%E3%81%A8%E3%81%97%E4%BA%8B%E4%BE%8B1/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ - C-max 富士精工株式会社",
+    "url": "https://www.c-max.co.jp/contact/index.php",
+    "pass": 3
+   },
+   {
+    "quote": "※セキュリティ対策の一環として、自動返信メールを送信いたしませんので予めご了承ください",
+    "url": "https://www.c-max.co.jp/contact/index.php",
+    "pass": 3
+   },
+   {
+    "quote": "富士精工株式会社へお問い合わせ、誠にありがとうございます",
+    "url": "https://www.f-sk.co.jp/pages/18/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、当社の営業活動に利用する目的で、氏名・会社名・電話番号・電子メールアドレス等、個人を特定し得る情報（以下「個人情報」と表記）を、指定の問い合わせフォームにて収集いたします",
+    "url": "https://www.f-sk.co.jp/pages/18/",
+    "pass": 3
+   },
+   {
+    "quote": "ご登録いただいた個人情報について、開示・訂正・削除を請求される場合、下記お問い合わせ窓口までご連絡下さい",
+    "url": "https://www.f-sk.co.jp/pages/18/",
+    "pass": 3
+   },
+   {
+    "quote": "電話でのお問い合わせは営業時間内のみとなります",
+    "url": "https://fujiseikoh.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "メールでのお問い合わせは24時間受け付けております",
+    "url": "https://fujiseikoh.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "メールアドレス fseiko@sage.ocn.ne.jp",
+    "url": "https://fujiseikoh.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お客さまからお預かりした個人情報は、当社からのご連絡や業務のご案内やご質問に対する回答として、電子メールや資料のご送付に利用いたします",
+    "url": "https://fujiseikoh.com/contact/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "http://www.yamato.aizu.or.jp/",
+    "url": "https://www.fuji-gr.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "牧野フライス様のSTL CAMを使用して加工し、",
+    "url": "https://www.fuji-gr.co.jp/%E3%83%86%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3%E3%83%BC/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "お客様ニーズに合わせた樹脂を調達・射出成形でものづくり — お客様ニーズに合わせた樹脂を調達・射出成形でものづくり C-max 富士精工株式会社 https://www.c-max.co.jp > ...",
+    "url": "https://www.c-max.co.jp/j&d/top%20page.html",
+    "pass": 3
+   },
+   {
+    "quote": "新しいヒート＆クール 成形技術を 試作 体験 - 富士精工 — 新しいヒート＆クール 成形技術を 試作 体験 - 富士精工 fuji-gr.co.jp https://www.fuji-gr.co.jp > trial",
+    "url": "https://www.fuji-gr.co.jp/trial/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリント造形サービス： 製品 ・サービス - 富士精工 株式会社 — 3Dプリント造形サービス： 製品 ・サービス - 富士精工 株式会社 C-max 富士精工株式会社 https://www.c-max.co.jp > products",
+    "url": "https://www.c-max.co.jp/products/3dprint.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 ：企業情報 - C-max 富士精工 株式会社 — 会社概要 ：企業情報 - C-max 富士精工 株式会社 C-max 富士精工株式会社 https://www.c-max.co.jp > profile > outline",
+    "url": "https://www.c-max.co.jp/profile/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "富士精工 (株)の新卒採用・ 会社概要 | マイナビ2027 — 富士精工 (株)の新卒採用・ 会社概要 | マイナビ2027 マイナビ https://job.mynavi.jp > search > corp91951 > outline",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91951/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 ・沿革｜株式会社 富士精工 本社 — 会社概要 ・沿革｜株式会社 富士精工 本社 株式会社 富士精工本社 https://www.fujiseiko.co.jp > about-us > outline",
+    "url": "https://www.fujiseiko.co.jp/about-us/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "【 富士精工 】[6142]企業 概要 社員数や役員報酬・資本金 | 日経 ... — 【 富士精工 】[6142]企業 概要 社員数や役員報酬・資本金 | 日経 ... 日本経済新聞 https://www.nikkei.com > nkd > company > gaiyo",
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=6142",
+    "pass": 3
+   },
+   {
+    "quote": "環境･品質方針COMPANY / CSR / POLICY - 富士精工 株式会社 — 環境･品質方針COMPANY / CSR / POLICY - 富士精工 株式会社 fuji-seiko.co.jp https://fuji-seiko.co.jp > company",
+    "url": "https://fuji-seiko.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - C-max 富士精工 株式会社 — お問い合わせ - C-max 富士精工 株式会社 C-max 富士精工株式会社 https://www.c-max.co.jp > contact",
+    "url": "https://www.c-max.co.jp/contact/index.php",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合せ 〜 富士精工 株式会社 - 自動車部品｜精密プレス — お問い合せ 〜 富士精工 株式会社 - 自動車部品｜精密プレス f-sk.co.jp https://www.f-sk.co.jp > pages",
+    "url": "https://www.f-sk.co.jp/pages/18/",
+    "pass": 3
+   },
+   {
+    "quote": "Contact お問い合わせ - 富士精工株式会社 — Contact お問い合わせ - 富士精工株式会社 fujiseikoh.com https://fujiseikoh.com > contact",
+    "url": "https://fujiseikoh.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 富士精工 株式会社 — お問い合わせ - 富士精工 株式会社 fpw.co.jp https://fpw.co.jp > contact",
+    "url": "https://fpw.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ CONTACT - 富士精工 株式会社 — お問い合わせ CONTACT - 富士精工 株式会社 fuji-seiko.co.jp https://fuji-seiko.co.jp > contact",
+    "url": "https://fuji-seiko.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "入社2年目からは、試作品の組み立てや試験結果の報告書作成も任されています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91951/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "私が開発に携わっているサーモスタットはまだ試作段階ですが、自分が関わった部品を搭載した車が街じゅうを走るようになると思うと、とてもワクワクします",
+    "url": "https://job.mynavi.jp/27/pc/search/corp91951/outline.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "富士精工 （6142）株価・今後の見通し・予想 - note 富士精工 （6142）株価・今後の見通し・予想 - note note https://note.com > noteマネー",
+    "url": "https://note.com/tag/vm/investment_money/company-6142",
+    "pass": 3
+   },
+   {
+    "quote": "富士精工 、中国輸出規制影響の超硬素材調達に目途 - note 富士精工 、中国輸出規制影響の超硬素材調達に目途 - note note https://note.com > ビジネス > 経営・マネジメント",
+    "url": "https://note.com/sankituushin/n/n35b1e899f532",
+    "pass": 3
+   },
+   {
+    "quote": "富士精工 （NSE:6142）｜teru - note 富士精工 （NSE:6142）｜teru - note note https://note.com > 投資・マネー > 日本株",
+    "url": "https://note.com/teruvalue/n/nfd701a67bbd1",
+    "pass": 3
+   },
+   {
+    "quote": "富士精工 、熊本工場が地震で操業停止、人的被害なし - note 富士精工 、熊本工場が地震で操業停止、人的被害なし - note note https://note.com > ビジネス > 経営・マネジメント",
+    "url": "https://note.com/sankituushin/n/ne56d53cbfa4f",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "富士精工（6142）株価・今後の見通し・予想｜noteマネー",
+    "url": "https://note.com/tag/vm/investment_money/company-6142",
+    "pass": 3
+   },
+   {
+    "quote": "富士精工、中国輸出規制影響の超硬素材調達に目途 ｜kikai-news.net 産機通信",
+    "url": "https://note.com/sankituushin/n/n35b1e899f532",
+    "pass": 3
+   },
+   {
+    "quote": "富士精工、中国輸出規制影響の超硬素材調達に目途",
+    "url": "https://note.com/sankituushin/n/n35b1e899f532",
+    "pass": 3
+   },
+   {
+    "quote": "富士精工（愛知県豊田市）は10月13日、中国政府による重要鉱物の輸出規制強化を受けて生じていた超硬素材の調達不透明感について、複数の調達先確保と代替調達先の開拓により必要数量の確保に一定の目途が立ったと発表した。2026年11月以降、超硬素材の供給は順次安定化する見込みとなった。",
+    "url": "https://note.com/sankituushin/n/n35b1e899f532",
+    "pass": 3
+   },
+   {
+    "quote": "同社は2026年4月14日付で「中国における輸出規制に伴う切削工具の供給に関するお知らせ」を公表し、中国の輸出規制強化の影響で超硬素材の調達に不透明感が生じている状況を明らかにした。その後、従来の仕入先に加え複数の調達ルートの確保と代替先の開拓を進めた結果、必要数量を確保できる見通しが立ったという。",
+    "url": "https://note.com/sankituushin/n/n35b1e899f532",
+    "pass": 3
+   },
+   {
+    "quote": "中国における輸出規制の影響は現在も継続しているが、複数の調達ルート確保により2026年4月時点で想定していた供給不足リスクは低減。11月以降は素材供給が順次安定化するとしている。",
+    "url": "https://note.com/sankituushin/n/n35b1e899f532",
+    "pass": 3
+   },
+   {
+    "quote": "製品供給への影響についても、当初懸念された素材不足に起因するリスクは低下していると認識。一方で、超硬素材価格は引き続き高水準で推移しており、製品原価への影響は継続している。同社は販売価格への適切な反映などに取り組むが、今後の原材料市況の動向によっては業績に影響を及ぼす可能性があるとしている。",
+    "url": "https://note.com/sankituushin/n/n35b1e899f532",
+    "pass": 3
+   },
+   {
+    "quote": "同社は引き続き原材料調達の多様化を進め、安定供給の維持と収益性の確保に努める方針。現時点で本件による連結業績予想の修正はなく、今後開示すべき事項が生じた場合には速やかに公表するとしている。",
+    "url": "https://note.com/sankituushin/n/n35b1e899f532",
+    "pass": 3
+   },
+   {
+    "quote": "kikai-news.net note版（産機通信）",
+    "url": "https://note.com/sankituushin/n/n35b1e899f532",
+    "pass": 3
+   },
+   {
+    "quote": "今回取り上げる富士精工は、自分のポートフォリオの中では「シケモクバスケット」にカテゴライズされる銘柄です。",
+    "url": "https://note.com/teruvalue/n/nfd701a67bbd1",
+    "pass": 3
+   },
+   {
+    "quote": "そもそもシケモク銘柄とは、本業の稼ぐ力には信頼があまり置けないけれども精算価値に比べれば異常に安い値段で放置されているような銘柄の総称で、市場からは見放されているような銘柄です。",
+    "url": "https://note.com/teruvalue/n/nfd701a67bbd1",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、多くの人の見立てに反して業績が回復したり、経営者が株主還元に目覚めたり、MBOやTOBが為されたりといったキッカケで株価が跳ねる事もシケモク銘柄ではよく起きます。",
+    "url": "https://note.com/teruvalue/n/nfd701a67bbd1",
+    "pass": 3
+   },
+   {
+    "quote": "もちろん、何も変わらず株価が低迷を続ける事もありますし、最悪倒産という自体も時には起こりますが、そこまで悪いケースはむしろ稀です。",
+    "url": "https://note.com/teruvalue/n/nfd701a67bbd1",
+    "pass": 3
+   },
+   {
+    "quote": "このような銘柄に集中投資をして資産を失うリスクは避けつつも、一般的には株価が上がる事が多いというシケモクの性質を最大限活かす方法として、同じようなシケモク銘柄のバスケット買いが有効です。",
+    "url": "https://note.com/teruvalue/n/nfd701a67bbd1",
+    "pass": 3
+   },
+   {
+    "quote": "今だと、自分のポートフォリオの大体1/4が「シケモクバスケット」となっていて、その中には10銘柄ほどが入っています。一時期は20銘柄ほどあったので、大分減りました。。",
+    "url": "https://note.com/teruvalue/n/nfd701a67bbd1",
+    "pass": 3
+   },
+   {
+    "quote": "富士精工の現状がどんな感じかというと、そもそも同社はドリルなどの超硬切削工具を製造販売したり、他社製品を卸す商社的なビジネスを行っている訳ですが、顧客は自動車産業が中心で、中でもトヨタグループは売上の大半を占めるほど重要な顧客となっています。そのため、中国での日本車の不振や、国内では認証不正問題、そして部品数の少ないEVへのシフトという潮流の中、ここ数年は売上、利益ともに低下し、2025年2月期には多額の減損を計上しました。そのため、同社の継続企業の前提に関しては重要な疑義が生じています。",
+    "url": "https://note.com/teruvalue/n/nfd701a67bbd1",
+    "pass": 3
+   },
+   {
+    "quote": "大規模な減損により減価償却費が大幅に減った事で、2026年2月期はわずかながら黒字を計上しましたが、今度は超硬工具の素材となるタングステンが中国によって輸出規制されるなど、経営環境はいまだにかなり厳しい状況です。",
+    "url": "https://note.com/teruvalue/n/nfd701a67bbd1",
+    "pass": 3
+   },
+   {
+    "quote": "富士精工、熊本工場が地震で操業停止、人的被害なし、生産設備の点検・復旧を進める｜kikai-news.net 産機通信",
+    "url": "https://note.com/sankituushin/n/ne56d53cbfa4f",
+    "pass": 3
+   },
+   {
+    "quote": "富士精工、熊本工場が地震で操業停止、人的被害なし、生産設備の点検・復旧を進める",
+    "url": "https://note.com/sankituushin/n/ne56d53cbfa4f",
+    "pass": 3
+   },
+   {
+    "quote": "（愛知県豊田市）は7月30日、7月28日に発生した「令和8年熊本地震」の影響について公表し、",
+    "url": "https://note.com/sankituushin/n/ne56d53cbfa4f",
+    "pass": 3
+   },
+   {
+    "quote": "にある熊本工場で操業を停止していることを明らかにした。社員に人的被害はなく、建屋や生産設備にも大きな損害は確認されていないが、生産設備に地震の揺れによる位置ずれが発生しており、安全を最優先に点検・復旧作業を進めている。",
+    "url": "https://note.com/sankituushin/n/ne56d53cbfa4f",
+    "pass": 3
+   },
+   {
+    "quote": "同社によると、熊本工場に勤務する社員の人的被害は発生していない。また、建屋の一部に損傷が確認されたものの、現時点では重大な物的被害は確認されていないとしている。",
+    "url": "https://note.com/sankituushin/n/ne56d53cbfa4f",
+    "pass": 3
+   },
+   {
+    "quote": "一方で、生産設備については地震による位置ずれが発生したことから、安全確認を優先しながら設備の点検および復旧作業を実施している。このため、同工場は現在操業を停止している。",
+    "url": "https://note.com/sankituushin/n/ne56d53cbfa4f",
+    "pass": 3
+   },
+   {
+    "quote": "生産再開時期については、余震が続いていることから現時点では未定としており、復旧の見通しなど開示すべき事項が生じた場合には速やかに公表する方針である。",
+    "url": "https://note.com/sankituushin/n/ne56d53cbfa4f",
+    "pass": 3
+   },
+   {
+    "quote": "業績への影響については現段階で未定としており、今後、業績に重要な影響を及ぼすことが判明した場合には、速やかに開示するとしている。",
+    "url": "https://note.com/sankituushin/n/ne56d53cbfa4f",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "富士精工 、タングステンに調達不安 中国の輸出規制余波 - X 富士精工 、タングステンに調達不安 中国の輸出規制余波 - X X https://x.com > @nikkei_business",
+    "url": "https://x.com/nikkei_business/status/2043997836434649416",
+    "pass": 3
+   },
+   {
+    "quote": "日本経済新聞 名古屋編集部 on X: \" 富士精工 、超硬合金原料 ... 日本経済新聞 名古屋編集部 on X: \" 富士精工 、超硬合金原料 ... X https://x.com > @nikkeinagoya",
+    "url": "https://x.com/nikkeinagoya/status/2109926558513476036",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "dexin zhou - 富士精工 本社 - 技術部 - LinkedIn dexin zhou - 富士精工 本社 - 技術部 - LinkedIn LinkedIn https://jp.linkedin.com > ...",
+    "url": "https://jp.linkedin.com/in/dexin-zhou-21a7a687",
+    "pass": 3
+   },
+   {
+    "quote": "Setsuko Kamiya - 富士精工 （株）の主幹 - LinkedIn Setsuko Kamiya - 富士精工 （株）の主幹 - LinkedIn LinkedIn https://jp.linkedin.com > ...",
+    "url": "https://jp.linkedin.com/in/setsuko-kamiya-b33b65232",
+    "pass": 3
+   },
+   {
+    "quote": "苏州 富士精工 电梯有限公司 - LinkedIn 苏州 富士精工 电梯有限公司 - LinkedIn LinkedIn https://fr.linkedin.com > company",
+    "url": "https://fr.linkedin.com/company/%E8%8B%8F%E5%B7%9E%E5%AF%8C%E5%A3%AB%E7%B2%BE%E5%B7%A5%E7%94%B5%E6%A2%AF%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "富士精工 株式会社 - Home | Facebook 富士精工 株式会社 - Home | Facebook Facebook https://www.facebook.com > pages > 富士精工株式会社",
+    "url": "https://www.facebook.com/pages/%E5%AF%8C%E5%A3%AB%E7%B2%BE%E5%B7%A5%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/114588615222593",
+    "pass": 3
+   },
+   {
+    "quote": "富士精工 株式会社様【6142】へ取材に伺いました ... - Facebook 富士精工 株式会社様【6142】へ取材に伺いました ... - Facebook Facebook https://www.facebook.com > posts > 富士精工株式会社様...",
+    "url": "https://www.facebook.com/61568875966378/posts/%E5%AF%8C%E5%A3%AB%E7%B2%BE%E5%B7%A5%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%A7%986142%E3%81%B8%E5%8F%96%E6%9D%90%E3%81%AB%E4%BC%BA%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F%E8%A9%B3%E3%81%97%E3%81%8F%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89-%E7%89%87%E9%87%8E%E6%BA%90%E4%B9%9F%E5%90%8D%E5%9F%8E%E5%A4%A7%E5%AD%A6-3%E5%B9%B4-%E8%A7%92%E7%94%B0%E5%84%AA%E5%AE%99%E5%8D%97%E5%B1%B1%E5%A4%A7%E5%AD%A6-2%E5%B9%B4-%E5%A2%83%E9%87%8C%E7%B4%97%E6%84%9B%E7%9F%A5%E5%A4%A7%E5%AD%A6-1%E5%B9%B4%E5%AF%8C%E5%A3%AB%E7%B2%BE%E5%B7%A5%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E4%B8%8A%E5%A0%B4%E4%BC%81%E6%A5%AD%E6%9C%AA%E6%9D%A5%E9%87%91%E8%9E%8D/122158846604629198/",
+    "pass": 3
+   },
+   {
+    "quote": "富士精工 株式会社 | Nagoya-shi Aichi - Facebook 富士精工 株式会社 | Nagoya-shi Aichi - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/p/%E5%AF%8C%E5%A3%AB%E7%B2%BE%E5%B7%A5%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-100072436024986/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.fuji-gr.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-gr.co.jp/form",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-gr.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-gr.co.jp/production",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-gr.co.jp/form",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-gr.co.jp/production",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-gr.co.jp/hc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-gr.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-gr.co.jp/sand/%E3%82%B5%E3%83%93%E8%90%BD%E3%81%A8%E3%81%97%E4%BA%8B%E4%BE%8B2%E3%82%AB%E3%83%AF%E3%82%B5%E3%82%ADz1%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%E9%83%A8%E5%93%81/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-gr.co.jp/sand/%E5%A1%97%E8%A3%85%E8%90%BD%E3%81%A8%E3%81%97%E4%BA%8B%E4%BE%8B1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-gr.co.jp/sand/%E3%82%B5%E3%83%93%E8%90%BD%E3%81%A8%E3%81%97%E4%BA%8B%E4%BE%8B1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-gr.co.jp/%E3%83%86%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3%E3%83%BC/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-gr.co.jp/%E5%8A%A0%E9%A3%BE%E9%87%91%E5%9E%8B%E3%83%BB%E6%88%90%E5%BD%A2/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://pr.mono.ipros.com/fuji-seiko-j/product/detail/2001671931/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.c-max.co.jp/j&d/top%20page.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.c-max.co.jp/profile/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp91951/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujiseiko.co.jp/about-us/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.c-max.co.jp/contact/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.f-sk.co.jp/pages/18/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fujiseikoh.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/vm/investment_money/company-6142",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sankituushin/n/n35b1e899f532",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/teruvalue/n/nfd701a67bbd1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sankituushin/n/ne56d53cbfa4f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/nikkei_business/status/2043997836434649416",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nikkeinagoya/status/2109926558513476036",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/dexin-zhou-21a7a687",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/setsuko-kamiya-b33b65232",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/company/%E8%8B%8F%E5%B7%9E%E5%AF%8C%E5%A3%AB%E7%B2%BE%E5%B7%A5%E7%94%B5%E6%A2%AF%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/%E5%AF%8C%E5%A3%AB%E7%B2%BE%E5%B7%A5%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/114588615222593",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61568875966378/posts/%E5%AF%8C%E5%A3%AB%E7%B2%BE%E5%B7%A5%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%A7%986142%E3%81%B8%E5%8F%96%E6%9D%90%E3%81%AB%E4%BC%BA%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F%E8%A9%B3%E3%81%97%E3%81%8F%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89-%E7%89%87%E9%87%8E%E6%BA%90%E4%B9%9F%E5%90%8D%E5%9F%8E%E5%A4%A7%E5%AD%A6-3%E5%B9%B4-%E8%A7%92%E7%94%B0%E5%84%AA%E5%AE%99%E5%8D%97%E5%B1%B1%E5%A4%A7%E5%AD%A6-2%E5%B9%B4-%E5%A2%83%E9%87%8C%E7%B4%97%E6%84%9B%E7%9F%A5%E5%A4%A7%E5%AD%A6-1%E5%B9%B4%E5%AF%8C%E5%A3%AB%E7%B2%BE%E5%B7%A5%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E4%B8%8A%E5%A0%B4%E4%BC%81%E6%A5%AD%E6%9C%AA%E6%9D%A5%E9%87%91%E8%9E%8D/122158846604629198/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/%E5%AF%8C%E5%A3%AB%E7%B2%BE%E5%B7%A5%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-100072436024986/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/teruvalue/n/nfd701a67bbd1",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "富士精工 取扱製品 試作 小ロット",
+   "results": [
+    "https://pr.mono.ipros.com/fuji-seiko-j/product/detail/2001671931/",
+    "https://www.c-max.co.jp/j&d/top%20page.html",
+    "https://www.fuji-gr.co.jp/trial/",
+    "https://www.fujiss.net/line/",
+    "https://www.c-max.co.jp/products/3dprint.html",
+    "https://www.fujiseikou-co.jp/product/",
+    "https://www.c-max.co.jp/products/index.html",
+    "https://www.joyobank.co.jp/enterpri/monozukuri/2020/119.html",
+    "https://pr.mono.ipros.com/fuji-seiko-j/product/detail/2001670554/",
+    "https://www.ftcj.co.jp/products/film-prototype/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "富士精工 会社概要 事業内容",
+   "results": [
+    "https://www.c-max.co.jp/profile/outline.html",
+    "https://job.mynavi.jp/27/pc/search/corp91951/outline.html",
+    "https://www.fujiseiko.co.jp/about-us/outline/",
+    "https://www.nikkei.com/nkd/company/gaiyo/?scode=6142",
+    "https://fuji-seiko.co.jp/company/",
+    "https://pr.mono.ipros.com/c-max_fujiseiko/information/",
+    "https://doda.jp/DodaFront/View/Company/j_id__00009681992/",
+    "https://kitaishihon.com/company/6142/business",
+    "https://fpw.co.jp/company/",
+    "https://www.fujiseikou.co.jp/about/kaisyagaiyou/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "富士精工 お問い合わせ メール",
+   "results": [
+    "https://www.c-max.co.jp/contact/index.php",
+    "https://www.f-sk.co.jp/pages/18/",
+    "https://fujiseikoh.com/contact/",
+    "https://fpw.co.jp/contact/",
+    "https://fuji-seiko.co.jp/contact/",
+    "https://www.fujiseikou.co.jp/mail/",
+    "https://okukuji-tokei.com/contact/contact-private-customer/",
+    "https://www.c-max.co.jp/",
+    "https://www.fujiseiko.co.jp/contact/",
+    "https://www.fujiseikou.jp/お問い合わせ"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com 富士精工",
+   "results": [
+    "https://note.com/tag/vm/investment_money/company-6142",
+    "https://note.com/sankituushin/n/n35b1e899f532",
+    "https://note.com/teruvalue/n/nfd701a67bbd1",
+    "https://note.com/sankituushin/n/ne56d53cbfa4f",
+    "https://note.com/moririn_7027/n/naa7abfc0df7f",
+    "https://note.com/kabu_suki_/n/n9d98b0054e3e",
+    "https://note.com/iceman_23/n/n536201254ff2",
+    "https://note.com/aiinveststation/n/nf6ac68a5ebf8",
+    "https://note.com/iceman_23/n/n38ddea0fa1b2",
+    "https://note.com/lucid_lotus6287/n/n03b3a9aeea1e"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com 富士精工",
+   "results": [
+    "https://x.com/nikkei_business/status/2043997836434649416",
+    "https://x.com/nikkeinagoya/status/2109926558513476036",
+    "https://x.com/IGoldeneggs/status/2111292472152261046",
+    "https://x.com/i/trending/2043986783067877473",
+    "https://x.com/ReutersJapan/status/2043961518224556055",
+    "https://x.com/akikankeri/status/2043949382798848455",
+    "https://x.com/FujiSeiko56780",
+    "https://x.com/shoogoo0/status/1869140521953681429",
+    "https://x.com/kabutan_jp/status/2011321150157238514",
+    "https://x.com/PapalotX/status/2044361614917509568"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:linkedin.com 富士精工",
+   "results": [
+    "https://jp.linkedin.com/in/dexin-zhou-21a7a687",
+    "https://jp.linkedin.com/pulse/%E5%8C%BB%E7%99%82%E3%82%B0%E3%83%AC%E3%83%BC%E3%83%89%E3%81%AE%E3%82%B9%E3%83%86%E3%83%B3%E3%83%AC%E3%82%B9%E9%8B%BC%E7%AE%A1%E5%9B%BD%E5%86%85%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E3%81%A8%E3%82%B7%E3%82%A7%E3%82%A2-vortex-values-0x8oe",
+    "https://jp.linkedin.com/in/setsuko-kamiya-b33b65232",
+    "https://fr.linkedin.com/company/%E8%8B%8F%E5%B7%9E%E5%AF%8C%E5%A3%AB%E7%B2%BE%E5%B7%A5%E7%94%B5%E6%A2%AF%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8",
+    "https://jp.linkedin.com/in/dexin-zhou-46137287",
+    "https://cn.linkedin.com/company/%E8%8B%8F%E5%B7%9E%E5%AF%8C%E5%A3%AB%E7%B2%BE%E5%B7%A5%E7%94%B5%E6%A2%AF%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8",
+    "https://jp.linkedin.com/pub/dir/Setsuko/Kamiya/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/in/%E6%98%AD%E5%A4%AB-%E5%B0%8F%E6%9C%A8%E6%9B%BD-70a088205",
+    "https://www.linkedin.com/pub/dir/%E5%A5%87%E6%B6%9B/%E8%94%A1"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com 富士精工",
+   "results": [
+    "https://www.facebook.com/pages/%E5%AF%8C%E5%A3%AB%E7%B2%BE%E5%B7%A5%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/114588615222593",
+    "https://www.facebook.com/61568875966378/posts/%E5%AF%8C%E5%A3%AB%E7%B2%BE%E5%B7%A5%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%A7%986142%E3%81%B8%E5%8F%96%E6%9D%90%E3%81%AB%E4%BC%BA%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F%E8%A9%B3%E3%81%97%E3%81%8F%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89-%E7%89%87%E9%87%8E%E6%BA%90%E4%B9%9F%E5%90%8D%E5%9F%8E%E5%A4%A7%E5%AD%A6-3%E5%B9%B4-%E8%A7%92%E7%94%B0%E5%84%AA%E5%AE%99%E5%8D%97%E5%B1%B1%E5%A4%A7%E5%AD%A6-2%E5%B9%B4-%E5%A2%83%E9%87%8C%E7%B4%97%E6%84%9B%E7%9F%A5%E5%A4%A7%E5%AD%A6-1%E5%B9%B4%E5%AF%8C%E5%A3%AB%E7%B2%BE%E5%B7%A5%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E4%B8%8A%E5%A0%B4%E4%BC%81%E6%A5%AD%E6%9C%AA%E6%9D%A5%E9%87%91%E8%9E%8D/122158846604629198/",
+    "https://www.facebook.com/p/%E5%AF%8C%E5%A3%AB%E7%B2%BE%E5%B7%A5%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-100072436024986/",
+    "https://www.facebook.com/p/%E4%B8%AD%E8%B6%8A%E9%9B%85%E6%A8%B9-100029825100877/",
+    "https://www.facebook.com/yasufumi.ogawa.5/",
+    "https://www.facebook.com/100032204535595/",
+    "https://www.facebook.com/public/%E5%B1%B1%E6%9C%AC-%E7%9C%9F%E7%94%9F/",
+    "https://www.facebook.com/HashimamoaFC/posts/%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E7%B7%B4%E7%BF%92%E4%BC%9A%E5%8D%88%E5%BE%8C%E3%81%8B%E3%82%89%E3%81%AF%E3%83%95%E3%83%AB%E3%83%BC%E3%83%AC%E5%85%A8%E3%81%A6%E4%B8%8D%E4%BA%8C%E7%B2%BE%E5%B7%A5%E6%9C%AC%E7%A4%BE%E5%86%85%E3%82%B3%E3%83%B3%E3%83%99%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%AB%E3%83%BC%E3%83%A0%E3%81%A7%E7%B7%B4%E7%BF%92%E5%87%BA%E6%9D%A5%E3%81%BE%E3%81%99%E3%82%B5%E3%83%BC%E3%83%96%E3%83%AB%E3%81%AF%E4%B8%8D%E4%BA%8C%E7%BE%BD%E5%B3%B6%E8%AC%9B%E5%A0%82%E3%81%A7%E3%81%99%E5%AE%9C%E3%81%97%E3%81%8F%E3%81%8A%E9%A1%98%E3%81%84%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%99%E8%8D%B7%E7%89%A9%E3%81%AE%E7%A2%BA%E8%AA%8D%E3%82%92%E3%81%8A%E9%A1%98%E3%81%84%E3%81%97%E3%81%BE%E3%81%9912/787097203445061/",
+    "https://www.facebook.com/sigamachine/?locale=ja_JP",
+    "https://www.facebook.com/aikoudai/posts/%E9%9B%BB%E6%B0%97%E5%AD%A6%E7%A7%91%E4%B8%BB%E5%82%AC-%E5%9C%B0%E5%85%83%E4%BC%81%E6%A5%AD%E8%A6%8B%E5%AD%A6%E4%BC%9A%E5%AF%BE%E8%B1%A1%E9%9B%BB%E6%B0%97%E5%B7%A5%E5%AD%A6%E5%B0%82%E6%94%BB2%E5%B9%B4%E7%94%9F%E3%82%92%E9%96%8B%E5%82%AC-%E4%BB%A4%E5%92%8C8%E5%B9%B410%E6%9C%8816%E6%97%A5%E9%87%91%E5%8F%8A%E3%81%B322%E6%97%A5%E6%9C%A8%E3%81%AE2%E6%97%A5%E3%81%AB%E5%88%86%E3%81%91%E3%81%A6%E8%B1%8A%E7%94%B0%E5%B8%82%E5%8F%8A%E3%81%B3%E3%81%BF%E3%82%88%E3%81%97%E5%B8%82%E5%86%85%E3%81%AB%E4%BA%8B%E6%A5%AD%E6%89%80%E3%82%92%E7%BD%AE%E3%81%8F26%E7%A4%BE%E3%81%AB%E3%82%88%E3%82%8B%E5%9C%B0%E5%85%83%E4%BC%81%E6%A5%AD/1566534735277046/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "富士精工 note 社長",
+   "results": [
+    "https://www.nikkei.com/article/DGXZQODZ00030_T10C26A2000000/",
+    "https://www.c-max.co.jp/profile/message.html",
+    "https://note.com/teruvalue/n/nfd701a67bbd1",
+    "https://www.c-max.co.jp/profile/index.html",
+    "https://fuji-seiko.co.jp/news/2025/06/02/838/",
+    "https://kitaishihon.com/company/6142/board-of-director",
+    "https://www.c-max.co.jp/profile/outline.html",
+    "https://www.fujiseikou.co.jp/about/greeting/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "富士精工 X 投稿",
+   "results": [
+    "https://newspicks.com/news/3727032/",
+    "https://www.fujiseikou.co.jp/post/",
+    "https://www.c-max.co.jp/news/index.php",
+    "https://s.kabutan.jp/stocks/6142/news/",
+    "https://syukatsu-kaigi.jp/companies/49011/word_mouths",
+    "https://report-k.pdcp.jp/6142/",
+    "https://fuji-seiko.co.jp/news/",
+    "https://en-hyouban.com/company/10008021596/",
+    "https://x.com/hashtag/富士精工",
+    "https://fuji-seiko.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部21頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部21頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部21頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部21頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部21頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部21頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部21頁・検索9回）"
+ }
+}

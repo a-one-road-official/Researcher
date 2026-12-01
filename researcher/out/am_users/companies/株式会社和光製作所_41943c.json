@@ -1,0 +1,793 @@
+{
+ "name": "株式会社和光製作所",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T07:55:40.829556+00:00",
+ "official_url": "http://www.wako-ss.com",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "事業内容 -高精度・品質保証・多品種-",
+    "value": "詳しくはこちら",
+    "url": "http://www.wako-ss.com/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "宮城県遠田郡涌谷町涌谷字上谷地九113",
+    "url": "http://www.wako-ss.com/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "いかなるニーズにもお応えできるよう万全の社内体制を整え製品つくりに昼夜取り組んでおります",
+    "url": "http://www.wako-ss.com/",
+    "pass": 1
+   },
+   {
+    "quote": "常に高品質で信頼の高い製品をお届けできるよう、高精度の測定器にて製品の検査を実施しています",
+    "url": "http://www.wako-ss.com/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社ではこれに応えるべき新たな技術を掘り起こし、開発意欲をいかに引き出させ、現在まで蓄積した技術と供用し多種多様化に即応可能な社内体制を確立させ、生産される製品に徹底した品質管理を行い、皆様方のニーズにお応えする覚悟で社員一同頑張りたいと考えております",
+    "url": "http://www.wako-ss.com/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "設計のスペシャリストとして技術の提供をもってお客様のニーズに応える事を目的として設計から製品完成までの業務を行うエンジニアリング会社を目指します",
+    "url": "http://www.wako-ss.com/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "長年蓄積された技術によりさらに多くのニーズにお応えできるよう万全の社内体制を整え製品づくりに昼夜取り組んでおります",
+    "url": "http://www.wako-ss.com/biz/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、常に高品質で信頼の高い製品をご提供できるよう、高精度の測定機にて製品の検査を実施しております",
+    "url": "http://www.wako-ss.com/biz/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品形状によっては、従来よりコストを抑えられる新製法をご提案できます",
+    "url": "https://www.wakoseisakusyo.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "高品質・高精度な製品造りに取り組んでおります",
+    "url": "https://www.wakoseisakusyo.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "WAKOについて｜ステンレス・SUS加工・製品「WAKO（ワコー・和光製作所）」",
+    "url": "https://www.wako-ss.co.jp/company/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "WAKOについて｜ステンレス・SUS加工・製品「WAKO（ワコー・和光製作所）」",
+    "url": "https://www.wako-ss.co.jp/company/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "高水準のステンレス技術を持ち、広く海外にまで製品を展開しているWAKOグループ（ワコー・和光製作所・和光エンジニアリング）",
+    "url": "https://www.wako-ss.co.jp/company/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "試行錯誤を繰り返しながら、ステンレス製品メーカーの先駆者と呼ばれるようになるまでの沿革と会社情報、そしてWAKOグループを統括する代表取締役のご挨拶を掲載しています",
+    "url": "https://www.wako-ss.co.jp/company/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "WAKOグループは、開発指向型のステンレス製品メーカーです",
+    "url": "https://www.wako-ss.co.jp/company/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "高度な技術力と、蓄積されたノウハウから生まれるWAKO製品は、高品質でコストパフォーマンスに優れた製品として、高い信頼を獲得しています",
+    "url": "https://www.wako-ss.co.jp/company/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "ステンレスによる製品企画から、設計・製造まで展開する当社を詳しくご紹介します",
+    "url": "https://www.wako-ss.co.jp/company/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "伸長流動分散による超微分散技術の開発によって姫路市新製品技術開発等奨励賞を受賞",
+    "url": "https://www.wakoseisakusyo.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜ステンレス・SUS加工・製品「WAKO（ワコー・和光製作所）」",
+    "url": "https://www.wako-ss.co.jp/form/index.html",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "弊社では、多品種、短納期、量産での生産にもお応えしております",
+    "url": "http://www.wako-ss.com/",
+    "pass": 1
+   },
+   {
+    "quote": "マシニング・多品種・電気設計│和光製作所-宮城",
+    "url": "http://www.wako-ss.com/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工、組立、電気機械、試作│和光製作所",
+    "url": "http://www.wako-ss.com/biz/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工[マシニング・NC旋盤]、電気設計・配線、多品種小ロット、品質保証",
+    "url": "http://www.wako-ss.com/biz/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "多品種・短納期・量産などにもご対応致しております",
+    "url": "http://www.wako-ss.com/biz/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ダイハツ工業（株）三輪・四輪自動車の外板部品の鈑金加工および試作開発部品の鈑金加工を行う",
+    "url": "https://www.wako-ss.co.jp/company/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "以来今日まで、自動車ボディー・試作にはじまり、産業用プラント・ステンレス浴槽および住設機器・FA・原子力産業・食品機械など、身近な暮らしの必需品から最先端分野まで幅広く活躍し、着実な発展を遂げています",
+    "url": "https://www.wako-ss.co.jp/company/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Pascut方式によるゴム成形品の製造方法開発に着手（「平成24年度ものづくり中小企業・小規模事業者試作開発等支援補助金」の採択を受け）",
+    "url": "https://www.wakoseisakusyo.jp/company",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "冶工具、自動機、省力化装置の設備機械は設計から製作まで一貫生産金型部品",
+    "url": "http://www.wako-ss.com/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型製造や部品製造、治工具製造などを主に生産しております",
+    "url": "http://www.wako-ss.com/biz/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ダイハツ工業（株）三輪・四輪自動車の外板部品の鈑金加工および試作開発部品の鈑金加工を行う",
+    "url": "https://www.wako-ss.co.jp/company/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "自動車部品のステンレス化に注目、バンパーの製造を開始しダイハツ工業（株）に納入",
+    "url": "https://www.wako-ss.co.jp/company/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "以来今日まで、自動車ボディー・試作にはじまり、産業用プラント・ステンレス浴槽および住設機器・FA・原子力産業・食品機械など、身近な暮らしの必需品から最先端分野まで幅広く活躍し、着実な発展を遂げています",
+    "url": "https://www.wako-ss.co.jp/company/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "工作機械導入により、金型内製化に着手",
+    "url": "https://www.wakoseisakusyo.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "自動車電装品ディストリビュータに当社TPE成形品をゴム代替により採用（世界初）",
+    "url": "https://www.wakoseisakusyo.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "自動車電装品スタータに当社TPE成形品をゴム代替により採用（世界初）",
+    "url": "https://www.wakoseisakusyo.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "厚生省より医療用具製造業としての許可を受ける",
+    "url": "https://www.wakoseisakusyo.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "当社独自の金型製作技術による「再圧縮発泡射出成形金型」と当社独自開発し導入した「電気制御式再圧縮発泡射出成形機」によりゴムの軽量化に着手し、「平成29年度 ものづくり・商業・サービス経営力向上支援補助金」を採択",
+    "url": "https://www.wakoseisakusyo.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "いわき半導体株式会社 | 福島県いわき市好間町上好間字岸ノ上６番地 →",
+    "url": "https://note.com/clipcorporation/n/n14319f645b80",
+    "pass": 3
+   },
+   {
+    "quote": "弘前航空電子株式会社 | 青森県弘前市大字清野袋５丁目５番地の１ →",
+    "url": "https://note.com/clipcorporation/n/n14319f645b80",
+    "pass": 3
+   },
+   {
+    "quote": "山形航空電子株式会社 | 山形県新庄市大字泉田字高台新田４１０２番地６ →",
+    "url": "https://note.com/clipcorporation/n/n14319f645b80",
+    "pass": 3
+   },
+   {
+    "quote": "半導体・フラットパネルディスプレイ製造装置製造業",
+    "url": "https://note.com/clipcorporation/n/n8cec65888b0e",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材料もアルミ、ステンレスからチタンなどの硬質・軟質材料の加工も行っております",
+    "url": "http://www.wako-ss.com/biz/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "汎用プラスチック・エンプラ・ポリウレタン樹脂等を取り扱っています",
+    "url": "https://www.wakoseisakusyo.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "フェノール・メラミン樹脂等を取り扱っています",
+    "url": "https://www.wakoseisakusyo.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "人造大理石（セラミックマーブル）バスの製造を鳥羽工場にて開始、サンウェーブ工業（株）・（株）ミカドをはじめ、主要得意先に納入",
+    "url": "https://www.wako-ss.co.jp/company/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "人造大理石（セラミックマーブル）バスの製造を長浜工場に移し、量産体制を整備",
+    "url": "https://www.wako-ss.co.jp/company/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "アクリル樹脂バス製造ラインを長浜工場に開発し発売",
+    "url": "https://www.wako-ss.co.jp/company/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "雄勝セラミックス株式会社 | 秋田県湯沢市寺沢字本郷８２番地の１ →",
+    "url": "https://note.com/clipcorporation/n/n14319f645b80",
+    "pass": 3
+   },
+   {
+    "quote": "福島セラミック株式会社 | 福島県伊達市保原町字千刈１７番地の１ →",
+    "url": "https://note.com/clipcorporation/n/n14319f645b80",
+    "pass": 3
+   },
+   {
+    "quote": "日本ファインセラミックス株式会社 | 宮城県仙台市泉区明通３丁目１０番 →",
+    "url": "https://note.com/clipcorporation/n/n14319f645b80",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "設計、試作、NC旋盤、熱処理、組立│和光製作所 — 和光製作所は、マシニング、NC旋盤、ワイヤー放電、フライスなどによる機械加工を行っております。一貫生産、短納期、多品種小ロットなどにもご対応。",
+    "url": "http://www.wako-ss.com/contact/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社和光製作所│姫路市のゴム・プラスチック・TPE射出成形 — 和光製作所は、TPE（熱可塑性エラストマー）成形・ゴム成形・プラスチック成形のエキスパートです。 自社で金型製造もおこなうので、試作金型も低コスト・丁寧。 コストカットをお考えの方は是非ご検討ください。",
+    "url": "http://wakoseisakusyo.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "機械加工、組立、電気機械、試作│和光製作所 — シーケンサー・電子回路設計・電気設計、制御盤設計などの設計を行い配線・組立まで行っております。 長年蓄積された技術によりさらに多くのニーズにお応えできるよう万全の社内体制を整え製品づくりに昼夜取り組んでおります。",
+    "url": "http://www.wako-ss.com/biz/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "【公式】和光製作所 - 埼玉県越谷市｜オリジナル照明・特注・試作 — あらゆる段階で、経験豊かな技術スタッフがきめ細かく対応させていただき、必ずご満足いただける質の高い製品を制作いたします。 1．照明器具の企画製造 ※シャンデリア・蛍光灯器具・電球器具・LED器具等",
+    "url": "https://www.wakoseisakusyo.com/",
+    "pass": 3
+   },
+   {
+    "quote": "TPEは和光製作所へ │エラストマー射出成形の和光製作所 — 素早く大量に、高品質な製品を生産できるのがTPEの魅力のひとつですね。 日本でもフィリピンでも、熟練したスタッフが心をこめて承っております。 既存製品からの図面起こしもお任せください。",
+    "url": "https://www.wakoseisakusyo.jp/landing_a",
+    "pass": 3
+   },
+   {
+    "quote": "WAKOについて｜ステンレス・SUS加工・製品「WAKO（ワコー・和光製作所... — WAKOについて｜ステンレス・SUS加工・ステンレス・SUS製品開発のパイオニアメーカー、WAKOグループ（ワコー・和光製作所・和光エンジニアリング）",
+    "url": "https://www.wako-ss.co.jp/company/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "WAKOについて｜ステンレス・SUS加工・製品「WAKO（ワコー・和光製作所... — WAKOグループ（ワコー・和光製作所・和光エンジニアリング）のグループ全体における会社概要と、沿革を掲載しています。 ステンレスによる製品企画から、設計・製造まで展開する当社を詳しくご紹介します。",
+    "url": "https://www.wako-ss.co.jp/company/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 │エラストマー射出成形の和光製作所マシニング・多品種・電気設計│和光製作所-宮城会社概要 | 和光製作所 - スチール家具製作・産業機器全般/大阪・枚方企業情報｜和光株式会社和光について │エラストマー射出成形の和光製作所 — 会社概要 COMPANY 会社概要 沿革 所在地 Company Profile 会社概要 ... History 沿革 ... Location 所在地 本社工場（姫路市大津区） 〒671-1132 兵庫県姫路市大津区勘兵衛町1丁目158-4 TEL（079）236-3009（代） 「デザイン」という視点 設計のスペシャリストとして技術の提供をもってお客様のニーズに応える事を目的として設計から製品完成までの業務を行うエンジニアリング会社を目指します。 Greeting ごあいさつ 昭和47年創業以来、空調機器関連・鋼製家具関連等を中心に事業展開をして参り",
+    "url": "https://www.wakoseisakusyo.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 和光製作所 - スチール家具製作・産業機器全般/大阪・枚方企業情報｜和光株式会社和光について │エラストマー射出成形の和光製作所 — Greeting ごあいさつ 昭和47年創業以来、空調機器関連・鋼製家具関連等を中心に事業展開をして参りました。 お客様から技術力・管理力のご指導を受け、企業体質の強化、板金加工と設計開発、設備の充実・拡大に工夫と改善を推進してまいりました。 企業情報｜和光は、日東精工グループならではの調達力を活かし、ねじ、締結部品、樹脂、アッセンブリ、ダイキャスト、産業機械など、様々な分野のお客様のニーズに、最適な製品とサービスをご提供いたします。 和光製作所は2021年7月1日に創立59周年を迎えます。 この約60年近くの間に、当社事業はゴム成形やプラスチック成形から金型製造まで一貫した体制での内製化にも取り組み、日々技術力の向上と革新に全力で励んでおりま",
+    "url": "http://www.wakouss.co.jp/company.php",
+    "pass": 3
+   },
+   {
+    "quote": "和光について │エラストマー射出成形の和光製作所 — 和光製作所は2021年7月1日に創立59周年を迎えます。 この約60年近くの間に、当社事業はゴム成形やプラスチック成形から金型製造まで一貫した体制での内製化にも取り組み、日々技術力の向上と革新に全力で励んでおります。",
+    "url": "https://www.wakoseisakusyo.jp/company/aboutus",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ │エラストマー射出成形の和光製作所 — WEBからのお問い合わせは下記入力フォームに必要事項をご記入のうえ、『送信内容を確認する』ボタンをクリックしてください。 自動処理で返信メールをお送りいたします。 後ほど、メールまたはお電話で折り返しご連絡させて頂きます。",
+    "url": "https://www.wakoseisakusyo.jp/inquiry",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜ステンレス・SUS加工・製品「WAKO（ワコー・和光製作所... — お問い合わせフォーム ステンレス・SUS加工・製造のWAKOグループのウェブサイトをご覧いただき、誠にありがとうございます。 こちらのフォームにて、各資材の見積り依頼（無料）を承っています。",
+    "url": "https://www.wako-ss.co.jp/form/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 和光製作所 - スチール家具製作・産業機器全般/大阪・... — Precise sheet processing 品質第一主義を貫く。 NC 精密板金加工の 株式会社和光製作所 本社 〒573-0094 大阪府枚方市南中振3丁目2番1 TEL / 072-802-0070 FAX / 072-802-0080 トップページ 会社概要 主要生産設備 商品紹介 アクセス 主要取引先リンク お問い合わせ",
+    "url": "http://wakouss.co.jp/check.php",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "フィリピン工場「First Calamba WAKO Philippines Corporation」開設",
+    "url": "https://www.wako-ss.co.jp/company/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "受付時間 AM9:00 ～ PM5:00（土日祝除く）",
+    "url": "https://www.wakoseisakusyo.jp/inquiry",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ │エラストマー射出成形の和光製作所",
+    "url": "https://www.wakoseisakusyo.jp/inquiry",
+    "pass": 3
+   },
+   {
+    "quote": "お客様が迷惑メール対策等で、ドメイン指定受信を設定されている場合に、メールが正しく届かないことがございます",
+    "url": "https://www.wakoseisakusyo.jp/inquiry",
+    "pass": 3
+   },
+   {
+    "quote": "【@wakoseisakusyo.jp】【@wakoseisakusyo.co.jp】からのメールを受信できるように設定してください",
+    "url": "https://www.wakoseisakusyo.jp/inquiry",
+    "pass": 3
+   },
+   {
+    "quote": "WEBからのお問い合わせは下記入力フォームに必要事項をご記入のうえ、『送信内容を確認する』ボタンをクリックしてください",
+    "url": "https://www.wakoseisakusyo.jp/inquiry",
+    "pass": 3
+   },
+   {
+    "quote": "後ほど、メールまたはお電話で折り返しご連絡させて頂きます",
+    "url": "https://www.wakoseisakusyo.jp/inquiry",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜ステンレス・SUS加工・製品「WAKO（ワコー・和光製作所）」",
+    "url": "https://www.wako-ss.co.jp/form/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜ステンレス・SUS溶接・加工・製造「株式会社ワコー」",
+    "url": "https://www.wako-ss.co.jp/form/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "また、当社に関するご質問やご意見、ご相談などがございましたら、お問い合わせフォームよりお気軽にご連絡ください",
+    "url": "https://www.wako-ss.co.jp/form/index.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "東北地方の主要な電子部品・デバイス・電子回路製造業関連企業一覧 Aug 3, 2025 · 株式会社和光製作所 | 宮城県遠田郡涌谷町涌谷字上谷地九113番地 → https://clip-corporation.com/c/1370201002212 由利工業株式会社 | 秋田県由利本荘市西目町沼田字新道下2番地の659 → https://clip-corporation.com/c/7410001004968",
+    "url": "https://note.com/clipcorporation/n/n14319f645b80",
+    "pass": 3
+   },
+   {
+    "quote": "宮城県の主要な生産用機械器具製造業関連企業一覧 Jul 30, 2025 · 株式会社和光製作所 | 宮城県遠田郡涌谷町涌谷字上谷地九113番地 株式会社ヒューテック | 宮城県遠田郡涌谷町字花勝山一号68番地1 株式会社ニューテック | 宮城県大崎市田尻沼部字富岡前7番地の1",
+    "url": "https://note.com/clipcorporation/n/n8cec65888b0e",
+    "pass": 3
+   },
+   {
+    "quote": "関西地方の主要な家具・装備品製造業関連企業一覧｜企業クリップ Jul 23, 2025 · 株式会社和光製作所 | 京都府京都市伏見区横大路柿ノ本町7番地 アラオ株式会社 | 大阪府大阪市天王寺区国分町3番30号 徳岡工業株式会社 | 京都府亀岡市宮前町宮川奧小谷8番地 パネフリ工業株式会社 | 京都府京都市下京区神明町724",
+    "url": "https://note.com/clipcorporation/n/n2eed937f0987",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "東北地方の主要な電子部品・デバイス・電子回路製造業関連企業一覧｜企業クリップ",
+    "url": "https://note.com/clipcorporation/n/n14319f645b80",
+    "pass": 3
+   },
+   {
+    "quote": "東北地方の主要な電子部品・デバイス・電子回路製造業関連企業一覧",
+    "url": "https://note.com/clipcorporation/n/n14319f645b80",
+    "pass": 3
+   },
+   {
+    "quote": "https://clip-corporation.com/list/",
+    "url": "https://note.com/clipcorporation/n/n14319f645b80",
+    "pass": 3
+   },
+   {
+    "quote": "キオクシア岩手株式会社 | 岩手県北上市北工業団地６番６号 →",
+    "url": "https://note.com/clipcorporation/n/n14319f645b80",
+    "pass": 3
+   },
+   {
+    "quote": "https://clip-corporation.com/c/9400001013976",
+    "url": "https://note.com/clipcorporation/n/n14319f645b80",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社トップパーツ | 山形県西置賜郡飯豊町大字添川３５１４番地７２ →",
+    "url": "https://note.com/clipcorporation/n/n14319f645b80",
+    "pass": 3
+   },
+   {
+    "quote": "https://clip-corporation.com/c/6390001011126",
+    "url": "https://note.com/clipcorporation/n/n14319f645b80",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社江袋製作所 | 山形県東置賜郡川西町大字高豆?８５６番地 →",
+    "url": "https://note.com/clipcorporation/n/n14319f645b80",
+    "pass": 3
+   },
+   {
+    "quote": "宮城県の主要な生産用機械器具製造業関連企業一覧｜企業クリップ",
+    "url": "https://note.com/clipcorporation/n/n8cec65888b0e",
+    "pass": 3
+   },
+   {
+    "quote": "宮城県の主要な生産用機械器具製造業関連企業一覧",
+    "url": "https://note.com/clipcorporation/n/n8cec65888b0e",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社皆川製作所 | 宮城県登米市中田町上沼字境後７番地５",
+    "url": "https://note.com/clipcorporation/n/n8cec65888b0e",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社後藤製作所 | 宮城県仙台市宮城野区扇町７丁目２番２７号",
+    "url": "https://note.com/clipcorporation/n/n8cec65888b0e",
+    "pass": 3
+   },
+   {
+    "quote": "郷機械鋼業株式会社 | 宮城県仙台市青葉区本町２丁目１０番３３号第２日本オフィスビル",
+    "url": "https://note.com/clipcorporation/n/n8cec65888b0e",
+    "pass": 3
+   },
+   {
+    "quote": "サンドビックツーリングサプライジャパン株式会社 | 宮城県栗原市瀬峰新田沢２４",
+    "url": "https://note.com/clipcorporation/n/n8cec65888b0e",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社プロスパイン | 宮城県大崎市松山次橋字新千刈田１１７番地",
+    "url": "https://note.com/clipcorporation/n/n8cec65888b0e",
+    "pass": 3
+   },
+   {
+    "quote": "東北技研株式会社 | 宮城県亘理郡亘理町逢隈中泉字本木５２番地１",
+    "url": "https://note.com/clipcorporation/n/n8cec65888b0e",
+    "pass": 3
+   },
+   {
+    "quote": "関西地方の主要な家具・装備品製造業関連企業一覧｜企業クリップ",
+    "url": "https://note.com/clipcorporation/n/n2eed937f0987",
+    "pass": 3
+   },
+   {
+    "quote": "関西地方の主要な家具・装備品製造業関連企業一覧",
+    "url": "https://note.com/clipcorporation/n/n2eed937f0987",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社Ｃｅｎｔｒａｌ Ｒｉｖｅｒ | 滋賀県蒲生郡日野町大字鎌掛２３１２番地",
+    "url": "https://note.com/clipcorporation/n/n2eed937f0987",
+    "pass": 3
+   },
+   {
+    "quote": "久保産業株式会社 | 大阪府東大阪市中石切町４丁目１１番１５号",
+    "url": "https://note.com/clipcorporation/n/n2eed937f0987",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社浦政建具 | 大阪府八尾市北木の本３丁目５４番地",
+    "url": "https://note.com/clipcorporation/n/n2eed937f0987",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サンミ | 奈良県桜井市大字大西３３４番地２",
+    "url": "https://note.com/clipcorporation/n/n2eed937f0987",
+    "pass": 3
+   },
+   {
+    "quote": "クラフト・コフナヤ株式会社 | 三重県松阪市船江町８８０番地の７",
+    "url": "https://note.com/clipcorporation/n/n2eed937f0987",
+    "pass": 3
+   },
+   {
+    "quote": "滋賀立川布帛工業株式会社 | 滋賀県愛知郡愛荘町東円堂９２３番地１",
+    "url": "https://note.com/clipcorporation/n/n2eed937f0987",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社和光製作所 | Koshigaya-shi Saitama - Facebookゴム・プラスチック成型及び金型製造の 株式会社 和光製作所 | Himeji...出展製品紹介⑭ 株式会社 和光製作所 @spiritualmode_official 古の都...株式会社 和光製作所 - Facebook株式会社和光製作所 - Facebook和光製作所 - Facebook株式会社和光製作所 - Facebook Jul 28, 2025 · 和光製作所は、オリジナル照明の基本構造設計から製 作・取付施工・アフターフォローまで、自社一貫体制 ですべての工程を行っております。 また、アンティーク照明のリニューアル・修理・LED 化もお任せください。 Apr 17, 2023 · This content isn't available right now ゴム・プラスチック成型及び金型",
+    "url": "https://www.facebook.com/wako1976/",
+    "pass": 3
+   },
+   {
+    "quote": "ゴム・プラスチック成型及び金型製造の 株式会社 和光製作所 | Himeji...出展製品紹介⑭ 株式会社 和光製作所 @spiritualmode_official 古の都...株式会社 和光製作所 - Facebook株式会社和光製作所 - Facebook和光製作所 - Facebook株式会社和光製作所 - Facebook Apr 17, 2023 · This content isn't available right now ゴム・プラスチック成型及び金型製造の 株式会社 和光製作所 updated their status. どう ぞお楽しみに！ TBP2026公式サイト https://thebathroomproject.jp #TBP2026 #thebathroomproject2026 #five #和光製作所 出展製品紹介⑭ 株式会社 和光製作所 @spirit",
+    "url": "https://www.facebook.com/wakoseisakusyo/",
+    "pass": 3
+   },
+   {
+    "quote": "出展製品紹介⑭ 株式会社 和光製作所 @spiritualmode_official 古の都... どう ぞお楽しみに！ TBP2026公式サイト https://thebathroomproject.jp #TBP2026 #thebathroomproject2026 #five #和光製作所 出展製品紹介⑭ 株式会社 和光製作所 @spiritualmode_official 古の都京都の静謐な風土に根差した株式会社和光製作 所。",
+    "url": "https://www.facebook.com/thebrpjt/videos/出展製品紹介⑭-株式会社-和光製作所spiritualmode_official古の都京都の静謐な風土に根差した株式会社和光製作所-65年という長い歴史の中で培/4532131470448814/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 和光製作所 - Facebook 株式会社 和光製作所",
+    "url": "https://www.facebook.com/株式会社-和光製作所-408532775948617/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.wako-ss.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.wako-ss.com/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.wako-ss.com/biz/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.wako-ss.com/machine/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.wakoseisakusyo.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wako-ss.co.jp/company/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wako-ss.co.jp/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wakoseisakusyo.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wakoseisakusyo.jp/inquiry",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wako-ss.co.jp/form/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/clipcorporation/n/n14319f645b80",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/clipcorporation/n/n8cec65888b0e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/clipcorporation/n/n2eed937f0987",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/wako1976/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/wakoseisakusyo/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/thebrpjt/videos/出展製品紹介⑭-株式会社-和光製作所spiritualmode_official古の都京都の静謐な風土に根差した株式会社和光製作所-65年という長い歴史の中で培/4532131470448814/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株式会社-和光製作所-408532775948617/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "和光製作所 取扱製品 試作 小ロット",
+   "results": [
+    "http://www.wako-ss.com/contact/index.html",
+    "http://wakoseisakusyo.jp/",
+    "http://www.wako-ss.com/biz/index.html",
+    "https://www.wakoseisakusyo.com/",
+    "https://www.wakoseisakusyo.jp/landing_a",
+    "https://kouno-ss.com/small-lot/",
+    "https://www.wako-ss.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "和光製作所 会社概要 事業内容",
+   "results": [
+    "https://www.wako-ss.co.jp/company/outline.html",
+    "https://www.wako-ss.co.jp/company/index.html",
+    "https://www.wakoseisakusyo.jp/company",
+    "http://www.wakouss.co.jp/company.php",
+    "https://www.wakoseisakusyo.jp/company/aboutus",
+    "http://www.wako-ss.com/company/",
+    "https://www.wacohkk.co.jp/company.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "和光製作所 お問い合わせ メール",
+   "results": [
+    "https://www.wakoseisakusyo.jp/inquiry",
+    "https://www.wako-ss.co.jp/form/index.html",
+    "http://www.wako-ss.com/contact/index.html",
+    "https://www.wako-g.jp/contact/",
+    "http://wakouss.co.jp/check.php",
+    "https://www.wako.co.jp/f/inquiries/",
+    "https://wako-u.com/contact.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 和光製作所",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/clipcorporation/n/n14319f645b80",
+    "https://note.com/clipcorporation/n/n8cec65888b0e",
+    "https://note.com/clipcorporation/n/n2eed937f0987",
+    "https://note.com/ai_brochure/n/n7590d26121e1",
+    "https://note.com/hiro_ai_note/n/n2f508205b982",
+    "https://tales.note.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 和光製作所",
+   "results": [
+    "https://jf.x.com/images/media-preview/2112816164716085386",
+    "https://jf.x.com/images/media-preview/2121559041717719273",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/wakosangyo",
+    "https://x.com/wako_ginza",
+    "https://x.com/wako_seiki",
+    "https://x.com/wakoindustry"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 和光製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 和光製作所",
+   "results": [
+    "https://www.facebook.com/wako1976/",
+    "https://www.facebook.com/wakoseisakusyo/",
+    "https://www.facebook.com/thebrpjt/videos/出展製品紹介⑭-株式会社-和光製作所spiritualmode_official古の都京都の静謐な風土に根差した株式会社和光製作所-65年という長い歴史の中で培/4532131470448814/",
+    "https://www.facebook.com/株式会社-和光製作所-408532775948617/",
+    "https://www.facebook.com/people/株式会社和光製作所/100063019759449/",
+    "https://www.facebook.com/和光製作所-255520154486510/",
+    "https://www.facebook.com/株式会社和光製作所-195847667092929/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "和光製作所 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.nikkan.co.jp/articles/view/27870",
+    "https://www.wacohkk.co.jp/company/greeting.html",
+    "http://www.wako-ss.com/company/",
+    "https://www.wako-ss.co.jp/company/index.html",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://www.wakou-kk.co.jp/president-blog"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "和光製作所 X 投稿",
+   "results": [
+    "http://wakoseisakusyo.jp/",
+    "https://www.youtube.com/channel/UCOtuW22aRzKmsD9HbvhjGMA/featured",
+    "https://www.instagram.com/p/DL2ATtQz-s3/",
+    "https://www.instagram.com/p/DSSaet_CR7J/",
+    "https://www.wako-ss.co.jp/",
+    "https://x.com/wakouXV",
+    "https://x.com/hashtag/和光堂ベビー飲料キャンペーン"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部13頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部13頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部13頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部13頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部13頁・検索9回）"
+ }
+}

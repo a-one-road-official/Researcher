@@ -1,0 +1,532 @@
+{
+ "name": "有限会社ハンダ・エムデー・ピー",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:34:46.861508+00:00",
+ "official_url": "https://www.handa-md-p.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表",
+    "value": "半田 國男",
+    "url": "https://www.handa-md-p.co.jp/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒374-0012　群馬県館林市羽附旭町535-2",
+    "url": "https://www.handa-md-p.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "日本 群馬県 館林市 [地図を見る] 担当者 半田　國男",
+    "url": "https://ja.nc-net.or.jp/company/79467/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "10名",
+    "url": "https://www.handa-md-p.co.jp/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "【プレス金型】 絞り型/曲げ型/打抜き型/フォーミング型/トランスファー型/順送型/単発型/プレスロボット型/サッシ加工型/コンパウンド型 【プレス加工】 絞り/曲げ/打抜き/フォーミング 【機械加工】 マシニング加工/NCフライス加工/汎用フライス加工/ワイヤー加工 【主要製品一例】 自動車部品/電子機器部品/熱交換器部品/弱電部品",
+    "url": "https://www.handa-md-p.co.jp/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "納期・ロット等は製品により異なりますので、まずはお問合せ下さい",
+    "url": "https://www.handa-md-p.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様にご満足して頂ける製品提供のために試作から量産まで、用途は熱交換器部品から事務機部品、自動車部品等、短納期にて対応致します",
+    "url": "https://www.handa-md-p.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様にご満足して頂ける製品提供のために試作から量産まで、用途は自動車部品から熱交換器部品、事務機部品等、短納期にて対応致します",
+    "url": "https://ja.nc-net.or.jp/company/79467/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様にご満足して頂ける製品提供のために試作から量産まで、用途は自動車部品から熱交換器部品・事務機部品等、短納期にて対応いたします",
+    "url": "https://ja.nc-net.or.jp/company/79467/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2083081/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様にご満足して頂ける製品提供のために試作から量産まで、用途は",
+    "url": "https://mono.ipros.com/company/detail/2083081/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2083081/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "弊社は鉄・ステンレス・アルミ・銅・真鍮・リン青銅・メッキ鋼板・ステンバネなど多種多様な材質のプレス加工に対応しております",
+    "url": "https://www.handa-md-p.co.jp/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "お客様にご満足して頂ける製品提供のために試作から量産まで、用途は熱交換器部品から事務機部品、自動車部品等、短納期にて対応致します",
+    "url": "https://www.handa-md-p.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様にご満足して頂ける製品提供のために試作から量産まで、用途は自動車部品から熱交換器部品、事務機部品等、短納期にて対応致します",
+    "url": "https://ja.nc-net.or.jp/company/79467/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様にご満足して頂ける製品提供のために試作から量産まで、用途は自動車部品から熱交換器部品・事務機部品等、短納期にて対応いたします",
+    "url": "https://ja.nc-net.or.jp/company/79467/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様にご満足して頂ける製品提供のために試作から量産まで、用途は",
+    "url": "https://mono.ipros.com/company/detail/2083081/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "金型設計から製作、プレス加工、金型のメンテナンス",
+    "url": "https://www.handa-md-p.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型～順送型、単発型、絞り型、コンパウンド型～",
+    "url": "https://www.handa-md-p.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型の設計から製作、プレス加工まで一貫生産に対応しております",
+    "url": "https://www.handa-md-p.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の用途は自動車部品、事務機部品、電子機器部品、弱電部品等、多岐に渡ります",
+    "url": "https://www.handa-md-p.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAMを用いて金型設計から製作、プレス加工、金型のメンテナンスまで一貫して対応しております",
+    "url": "https://www.handa-md-p.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様にご満足して頂ける製品提供のために試作から量産まで、用途は熱交換器部品から事務機部品、自動車部品等、短納期にて対応致します",
+    "url": "https://www.handa-md-p.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型の設計・製作から、プレス加工による量産までご相談下さい",
+    "url": "https://www.handa-md-p.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "絞り型/曲げ型/打抜き型/フォーミング型/トランスファー型/順送型/単発型/プレスロボット型/サッシ加工型/コンパウンド型",
+    "url": "https://www.handa-md-p.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品/電子機器部品/熱交換器部品/弱電部品",
+    "url": "https://www.handa-md-p.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAMを用いて金型設計から製作、プレス加工、金型のメンテナンスまで一貫して対応しております",
+    "url": "https://ja.nc-net.or.jp/company/79467/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様にご満足して頂ける製品提供のために試作から量産まで、用途は自動車部品から熱交換器部品、事務機部品等、短納期にて対応致します",
+    "url": "https://ja.nc-net.or.jp/company/79467/",
+    "pass": 3
+   },
+   {
+    "quote": "CAD/CAMを用いて、金型設計から製作、プレス加工、金型のメンテナンスまで一貫して対応しております",
+    "url": "https://ja.nc-net.or.jp/company/79467/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様にご満足して頂ける製品提供のために試作から量産まで、用途は自動車部品から熱交換器部品・事務機部品等、短納期にて対応いたします",
+    "url": "https://ja.nc-net.or.jp/company/79467/",
+    "pass": 3
+   },
+   {
+    "quote": "プレス金型の設計・製作から、プレス加工による量産までご相談下さい！",
+    "url": "https://mono.ipros.com/company/detail/2083081/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、CAD/CAMを用いて金型設計から製作、プレス加工、金型の",
+    "url": "https://mono.ipros.com/company/detail/2083081/",
+    "pass": 3
+   },
+   {
+    "quote": "熱交換器部品から事務機部品、自動車部品等、短納期にて対応致します",
+    "url": "https://mono.ipros.com/company/detail/2083081/",
+    "pass": 3
+   },
+   {
+    "quote": "単発型/プレスロボット型/サッシ加工型/コンパウンド型",
+    "url": "https://mono.ipros.com/company/detail/2083081/",
+    "pass": 3
+   },
+   {
+    "quote": "■自動車部品/電子機器部品/熱交換器部品/弱電部品",
+    "url": "https://mono.ipros.com/company/detail/2083081/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "CAD/CAMを用いて金型設計から製作、プレス加工、金型のメンテナンスまで一貫して対応しております",
+    "url": "https://www.handa-md-p.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAMを用いて金型設計から製作、プレス加工、金型のメンテナンスまで一貫して対応しております",
+    "url": "https://ja.nc-net.or.jp/company/79467/",
+    "pass": 3
+   },
+   {
+    "quote": "CAD/CAMを用いて、金型設計から製作、プレス加工、金型のメンテナンスまで一貫して対応しております",
+    "url": "https://ja.nc-net.or.jp/company/79467/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、CAD/CAMを用いて金型設計から製作、プレス加工、金型の",
+    "url": "https://mono.ipros.com/company/detail/2083081/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "熱交換器の事なら群馬県館林市｜ ハンダ ・ エムデー ・ ピー — 熱交換器の事なら群馬県館林市｜ ハンダ ・ エムデー ・ ピー ハンダ・エムデー・ピー https://www.handa-md-p.co.jp",
+    "url": "https://www.handa-md-p.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 ハンダ ・ エムデー ・ ピー - NCネットワーク — 有限会社 ハンダ ・ エムデー ・ ピー - NCネットワーク エミダス https://ja.nc-net.or.jp > company",
+    "url": "https://ja.nc-net.or.jp/company/79467/",
+    "pass": 3
+   },
+   {
+    "quote": "ハンダ ・ エムデー ・ ピー | 企業情報 | イプロスものづくり — ハンダ ・ エムデー ・ ピー | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2083081/",
+    "pass": 3
+   },
+   {
+    "quote": "有限 会社 ハンダ ・ エムデー ・ ピー - NCネットワーク — 有限 会社 ハンダ ・ エムデー ・ ピー - NCネットワーク エミダス https://ja.nc-net.or.jp > company",
+    "url": "https://ja.nc-net.or.jp/company/79467/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 ハンダ ・ エムデー ・ ピー （群馬県）の 会社概要 ・役員 — 有限会社 ハンダ ・ エムデー ・ ピー （群馬県）の 会社概要 ・役員 Compalyze https://compalyze.co.jp > 企業検索 > 鉄鋼・金属",
+    "url": "https://compalyze.co.jp/company/6070002033804",
+    "pass": 3
+   },
+   {
+    "quote": "有限 会社ハンダ ・ エムデー ・ ピー | 加工 会社 ナビ - 営業製作所 — 有限 会社ハンダ ・ エムデー ・ ピー | 加工 会社 ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 群馬県の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/6OJduvtGiayI",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ ｜有限会社 ハンダ ・ エムデー ・ ピー — お問い合わせ ｜有限会社 ハンダ ・ エムデー ・ ピー ハンダ・エムデー・ピー https://www.handa-md-p.co.jp > contact",
+    "url": "https://www.handa-md-p.co.jp/contact/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.handa-md-p.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.handa-md-p.co.jp/admin/wp-content/uploads/2018/10/business_03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.handa-md-p.co.jp/admin/wp-content/uploads/2018/10/business_04-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.handa-md-p.co.jp/admin/wp-content/uploads/2018/10/business_05-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.handa-md-p.co.jp/admin/wp-content/uploads/2018/10/business_06.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.handa-md-p.co.jp/admin/wp-content/uploads/2018/10/business_07.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.handa-md-p.co.jp/admin/wp-content/uploads/2018/10/business_08.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.handa-md-p.co.jp/admin/wp-content/uploads/2018/10/business_09.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.handa-md-p.co.jp/admin/wp-content/uploads/2018/10/business_10.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.handa-md-p.co.jp/admin/wp-content/uploads/2018/10/business_11.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.handa-md-p.co.jp/admin/wp-content/uploads/2018/10/business_12.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.handa-md-p.co.jp/admin/wp-content/uploads/2018/10/company_pic.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.nc-net.or.jp/company/79467/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2083081/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/79467/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/79467/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ハンダ・エムデー・ピー 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.handa-md-p.co.jp/",
+    "https://ja.nc-net.or.jp/company/79467/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://orangedesign.co.jp/business_content/production/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://fukuda-kk.com/service/",
+    "https://www.youtube.com/watch?v=hUn4tT9VgWU",
+    "https://mono.ipros.com/company/detail/2083081/category/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ハンダ・エムデー・ピー 会社概要 事業内容",
+   "results": [
+    "https://www.handa-md-p.co.jp/",
+    "https://mono.ipros.com/company/detail/2083081/",
+    "https://ja.nc-net.or.jp/company/79467/",
+    "https://compalyze.co.jp/company/6070002033804",
+    "https://eigyo-mfg.com/service/navi/company/6OJduvtGiayI",
+    "https://www.buffett-code.com/company/93seg5n72f/",
+    "https://www.office-gunma-japan.com/corporate/",
+    "https://www.handa-md-p.co.jp/contact/",
+    "https://data-link-plus.com/jp/corporation/6070002033804",
+    "https://baseconnect.in/companies/adc27a6a-0183-4641-bb15-accee09509bb"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "ハンダ・エムデー・ピー お問い合わせ メール",
+   "results": [
+    "https://www.handa-md-p.co.jp/",
+    "https://www.handa-md-p.co.jp/contact/",
+    "https://ja.nc-net.or.jp/company/79467/",
+    "https://hakodate-handa.jp/contact",
+    "https://www.pmda.go.jp/review-services/drug-reviews/procedures/0024.html",
+    "https://www.otsuka-shokai.co.jp/contact/form/A0540/?pid=0053&cat=&p_question=&02=82_h_h_contact&sbj=",
+    "https://www.mt.com/jp/ja/home/site_content/contact_us?sbu=PI-MD.html",
+    "https://metoree.com/categories/2914/",
+    "https://www.e-nacalai.jp/Contact/gl-D-ContactA.cfm?hid=C021",
+    "https://zen.solentiname.org/お問い合わせ有限会社ハンタ・エムテー・ヒー-有/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com ハンダ・エムデー・ピー",
+   "results": [
+    "https://note.com/zenkok/n/ned5502efd3c5",
+    "https://note.com/nn1112/n/ndedc25a534a4",
+    "https://note.com/clipcorporation/n/n98b93209203e",
+    "https://note.com/watabin/n/ne50e82735217",
+    "https://note.com/hoshiyomi_yakata/n/nc7302039e01c",
+    "https://note.com/clipcorporation/n/n14bf3106f8ce",
+    "https://note.com/clipcorporation/n/nc74cb8b1c855",
+    "https://note.com/heliumhce/n/n88475d56768f",
+    "https://note.com/zenkok/n/n5c18b94b5621",
+    "https://note.com/virtualinlimbo/n/n5f27d1342c99"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com ハンダ・エムデー・ピー",
+   "results": [
+    "https://x.com/ColourHdr",
+    "https://x.com/try_ymk2025",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/duchess_salty",
+    "https://x.com/nitora/status/2127234559725178945",
+    "https://x.com/pometosarada/status/2110025970635923789",
+    "https://x.com/hashtag/shraddha",
+    "https://x.com/ebisu1984",
+    "https://x.com/byousatu/status/2125199239768862887"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com ハンダ・エムデー・ピー",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com ハンダ・エムデー・ピー",
+   "results": [
+    "https://www.facebook.com/groups/170403241884214/posts/1513139927610532/",
+    "https://www.facebook.com/groups/destinationjapan/posts/4428945510658186/",
+    "https://www.facebook.com/groups/109624893057880/posts/2019625835391100/",
+    "https://www.facebook.com/groups/2963160117280869/posts/4474200266176839/",
+    "https://www.facebook.com/groups/932880967935611/posts/1654830022407365/",
+    "https://www.facebook.com/groups/284212994571953/posts/1174952378831339/",
+    "https://www.facebook.com/BBCnewsHindi/videos/%E0%A4%B8%E0%A4%B0%E0%A4%B8%E0%A5%8B%E0%A4%82-%E0%A4%A4%E0%A5%87%E0%A4%B2-%E0%A4%AF%E0%A4%BE-%E0%A4%B0%E0%A4%BF%E0%A4%AB%E0%A4%BE%E0%A4%87%E0%A4%82%E0%A4%A1-%E0%A4%91%E0%A4%AF%E0%A4%B2-%E0%A4%B5%E0%A5%87%E0%A4%9F-%E0%A4%B2%E0%A5%89%E0%A4%B8-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A4%BE-%E0%A4%AC%E0%A5%87%E0%A4%B9%E0%A4%A4%E0%A4%B0-%E0%A4%B9%E0%A5%88-%E0%A4%B0%E0%A5%8B%E0%A4%9F%E0%A5%80-%E0%A4%AF%E0%A4%BE-%E0%A4%9A%E0%A4%BE%E0%A4%B5%E0%A4%B2-%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A4%BE-%E0%A4%96%E0%A4%BE%E0%A4%A8%E0%A4%BE-%E0%A4%9C%E0%A4%BC%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A6/1799630004637694/",
+    "https://www.facebook.com/100089305810782/videos/roman-rmg6032-twin-48v6kw-hybrid-inverter-roman-512v100ah-byd-cells-tc-%E1%80%90%E1%80%AE%E1%80%A1%E1%80%94%E1%80%BA%E1%80%85%E1%80%AE-%E1%81%81/1523047649214152/",
+    "https://www.facebook.com/DWAR1494/videos/panoorin-kaanak-ng-pinaslang-na-driver-sa-caloocan-nananawagan-ng-hustisya-ito-a/1986108016112214/",
+    "https://www.facebook.com/groups/747112806246587/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "ハンダ・エムデー・ピー note 社長",
+   "results": [
+    "https://www.handa-md-p.co.jp/",
+    "https://ja.nc-net.or.jp/company/79467/",
+    "https://note.jp/n/nf306b2428e18",
+    "https://www.handa-md-p.co.jp/contact/",
+    "https://note.com/sheep_ceosyatyo/m/m3b1b25ff3e7e",
+    "https://global.honda/jp/technical-review/papers/10003507/",
+    "https://note.com/yukinakai1020/n/nb554354ebea6",
+    "https://note.com/tag/%E8%87%AA%E7%A4%BE%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/owner_md"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ハンダ・エムデー・ピー X 投稿",
+   "results": [
+    "https://www.handa-md-p.co.jp/",
+    "https://ja.nc-net.or.jp/company/79467/",
+    "https://www.handa-md-p.co.jp/contact/",
+    "https://jp.ifixit.com/Guide/iPhone+X%E3%81%AEPMU%E3%81%AE%E3%83%8F%E3%83%B3%E3%83%80%E9%99%A4%E5%8E%BB%E3%81%8A%E3%82%88%E3%81%B3%E3%83%8F%E3%83%B3%E3%83%80%E4%BB%98%E3%81%91/144880",
+    "https://x.com/Godhanda13/status/1168748799935692801",
+    "https://www.reddit.com/r/soldering/comments/1rqxqeu/need_advice_on_how_to_use_hot_air_station_and/?tl=ja",
+    "https://www.youtube.com/watch?v=p195kkL6pT4",
+    "https://www.matsuo21.com/news/",
+    "https://www.youtube.com/watch?v=HG9yZWizaUo",
+    "https://mono.ipros.com/company/detail/2083081/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部5頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部5頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部5頁・検索9回）"
+ }
+}

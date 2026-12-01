@@ -1,0 +1,962 @@
+{
+ "name": "Agilemd",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T08:08:08.267216+00:00",
+ "official_url": "https://agilemd.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Standardize & Improve",
+    "url": "https://www.agilemd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Give care teams immediate access to the most updated protocols, streamlining order entry and documentation directly in their workflows.",
+    "url": "https://www.agilemd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Rely on tested tools and proven results with 85+ medical journal publications.",
+    "url": "https://www.agilemd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Understand and drive practice patterns at the health system, facility, unit, and provider level.",
+    "url": "https://www.agilemd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Understand and drive practice patterns",
+    "url": "https://www.agilemd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Timely and appropriate",
+    "url": "https://www.agilemd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "When clinical staff struggle to adopt the most updated medical evidence and facility protocols, patient care suffers and clinical resources get strained.",
+    "url": "https://www.agilemd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Link to Training and References",
+    "url": "https://www.agilemd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Timely and appropriate diagnostics, medication and discharge",
+    "url": "https://www.agilemd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“We had developed a ton of clinical variation reduction pathways over the course of time but it was very difficult to get those into workflows. We felt they were collecting dust and not being utilized to the maximum capacity. [Pathways] really allowed us to get our evidence-based practice into practice faster and more reliably.”",
+    "url": "https://www.agilemd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"We have driven adherence rates to guideline best practices through the roof with this pathway.”",
+    "url": "https://www.agilemd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Secure, pragmatic, built to the toughest CIO standards",
+    "url": "https://www.agilemd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our hosted platform requires no on-site hardware and operates behind multiple layers of protection, encryption and network security, with advanced audit logging and monitoring services. Our technical team has worked with many premier IT quality control processes and is ready to collaborate with your IT team to configure the right security framework.",
+    "url": "https://www.agilemd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "”) carefully because they govern your use of www.agilemd.com, including any content, functionality, and services offered on or through www.agilemd.com (the “",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "By using our Services, you agree to be bound by these Terms. If you don’t agree to be bound by these Terms, do not use the Services. If you are accessing and using the Services on behalf of a company (such as your employer) or other legal entity, you represent and warrant that you have the authority to bind that entity to these Terms. In that case, “you” and “your” will refer to that entity.",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "2. Privacy Notice.",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "You may use the Services only if you are 18 years or older. By using this Services, you represent and warrant that you are of legal age to form a binding contract with Agile, meet all of the foregoing eligibility requirements, and are not otherwise barred from using theServices under applicable law. If you do not meet all of these requirements, you must not access or use the Services.",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "We appreciate feedback, comments, ideas, proposals and suggestions for improvements to the Services (“",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "Agile isa technology company that provides a platform, including the Site and applications which makes available to individuals (including a physician, nurse, nurse practitioner, or similar professional) (“",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "HealthCare Professionals",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "”) and professional organizations that employ, contract or otherwise affiliate withHealth Care Professionals (“Organizations”) various technological services, including authoring tools and content, as well as cloud-based interactive information access, storage and management tools (the “",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "”). Agile acts solely as a technology platform and does not control or interfere with the practice of medicine, nursing or any other licensed professional services by Organizations or any Health Care Professionals, each of whom is solely responsible for the medical care and treatment he or she provides.",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "”) in response to User Content (defined below)uploaded to influence the behavior of the Output (collectively, “",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "8. Your Content.",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "Posting Content. Our Services may allow you to store or share content such as text (in posts or communications with others), files, documents, graphics, images, music, software, audio and video. Anything (other than Feedback) that you post or otherwise make available through the Services is referred to as “",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "” Agile does not claim any ownership rights in any User Content and nothing in these Terms will be deemed to restrict any rights that you may have to your User Content.",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "Agile’s Intellectual Property. We may make available through the Services content that is, including Output, subject to intellectual property rights. We retain all rights to that content.",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "9. General Prohibitions and Agile’sEnforcement Rights",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "Use the Services (including any AI models or derivatives thereof), documentation, Input or Output to train, improve or have trained or improved an AI model (e.g., engage in “model scraping”);",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "Use, display, mirror or frame the Services or any individual element within the Services, Agile’s name, any Agile trademark, logo or other proprietary information, or the layout and design of any page or form contained on a page, without Agile’s express written consent;",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "Access, tamper with, or use non-public areas of the Services, Agile’s computer systems, or the technical delivery systems of Agile’s providers;",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "Attempt to probe, scan or test the vulnerability of any Agile system or network or breach any security or authentication measures;",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "Avoid, bypass, remove, deactivate, impair, descramble or otherwise circumvent any technological measure implemented by Agile or any of Agile’s providers or any other third party (including another user) to protect the Services;",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "Attempt to access or search the Services or download content from the Services using any engine, software, tool, agent, device or mechanism (including spiders, robots, crawlers, data mining tools or the like) other than the software and/or search agents provided by Agile or other generally available third-party web browsers;",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "Send any unsolicited or unauthorized advertising, promotional materials, email, junk mail, spam, chain letters or other form of solicitation;",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "Use any meta tags or other hidden text or metadata utilizing an Agile trademark, logo URL or product name without Agile’s express written consent;",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "Attempt to decipher, decompile, disassemble, reverse engineer, engage in any of the adversarial attacks set forth in the NIST AI 100-2 E2023 publication available at https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2023.pdf, or otherwise attempt to derive or gain improper access to any of the software, components, models, algorithms or systems used to provide the Services;",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "Collect or store any personally identifiable information from the Services from other users of the Services without their express permission;",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "AgileMD Terms of Service • Last updated: April 4th, 2017",
+    "url": "https://www.agilemd.com/about/terms-and-conditions-for-organizations",
+    "pass": 1
+   },
+   {
+    "quote": "Restricted Uses. Customer will not (i) sell, resell, or lease the Services or (ii) use the Services for activities where use or failure of the Services could lead to a violation of the AgileMD Terms of Service (including the restrictions provided under \"Member Conduct\" section) or physical damage, death, or personal injury.",
+    "url": "https://www.agilemd.com/about/terms-and-conditions-for-organizations",
+    "pass": 1
+   },
+   {
+    "quote": "6. INTELLECTUAL PROPERTY RIGHTS.",
+    "url": "https://www.agilemd.com/about/terms-and-conditions-for-organizations",
+    "pass": 1
+   },
+   {
+    "quote": "Suggestions. We appreciate it when users send us feedback. We may, at our discretion and for any purpose, use, modify, and incorporate into our products and services, license and sublicense, any feedback, comments, or suggestions Customer or Authorized Users send Agile without any obligation to Customer or Authorized Users.",
+    "url": "https://www.agilemd.com/about/terms-and-conditions-for-organizations",
+    "pass": 1
+   },
+   {
+    "quote": "If Customer uses any third-party service with the Services, (a) the service may access or use Customer's or Authorized User's information; (b) Agile will not be responsible for any act or omission of the third party, including the third party's use of Customer's or Authorized User's information; and (c) Agile does not warrant or support any service provided by the third party.",
+    "url": "https://www.agilemd.com/about/terms-and-conditions-for-organizations",
+    "pass": 1
+   },
+   {
+    "quote": "YOU AGREE THAT THE LICENSORS, CONTENT PROVIDERS AND PARTNERS OF AGILE ARE THIRD PARTY BENEFICIARIES OF THE DISCLAIMER OF WARRANTIES IN THIS SECTION 8.",
+    "url": "https://www.agilemd.com/about/terms-and-conditions-for-organizations",
+    "pass": 1
+   },
+   {
+    "quote": "YOU AGREE THAT THE LICENSORS, CONTENT PROVIDERS AND PARTNERS OF AGILE ARE THIRD PARTY BENEFICIARIES OF THE LIMITATION OF LIABILITY IN THIS SECTION 12.",
+    "url": "https://www.agilemd.com/about/terms-and-conditions-for-organizations",
+    "pass": 1
+   },
+   {
+    "quote": "Entire Agreement. These Terms, including the AgileMD Terms of Service constitute the entire agreement between you and Agile with respect to its subject matter of this Agreement, and supersedes and replaces any prior or contemporaneous understandings and agreements, whether written or oral, with respect to the subject matter of this Agreement.",
+    "url": "https://www.agilemd.com/about/terms-and-conditions-for-organizations",
+    "pass": 1
+   },
+   {
+    "quote": "Governing Law. THE AGREEMENT AND SERVICES WILL BE GOVERNED BY CALIFORNIA LAW EXCEPT FOR ITS CONFLICTS OF LAWS PRINCIPLES. ALL CLAIMS ARISING OUT OF OR RELATED TO THIS AGREEMENT OR THE SERVICES MUST BE LITIGATED EXCLUSIVELY IN THE FEDERAL OR STATE COURTS OF SAN FRANCISCO COUNTY, CALIFORNIA, AND THE PARTIES CONSENT TO VENUE AND PERSONAL JURISDICTION THERE.",
+    "url": "https://www.agilemd.com/about/terms-and-conditions-for-organizations",
+    "pass": 1
+   },
+   {
+    "quote": "Severability. Unenforceable provisions will be modified to reflect the parties' intention and only to the extent necessary to make them enforceable, and remaining provisions of these Terms will remain in full effect.",
+    "url": "https://www.agilemd.com/about/terms-and-conditions-for-organizations",
+    "pass": 1
+   },
+   {
+    "quote": "No Third-Party Beneficiaries. There are no third-party beneficiaries to this Agreement, except for AgileC\"b\u0002,b\u0004\"s licensors, Content Providers and Partners. Without limiting this section, a Customer's Authorized Users are not third party beneficiaries to Customer's rights under this Agreement.",
+    "url": "https://www.agilemd.com/about/terms-and-conditions-for-organizations",
+    "pass": 1
+   },
+   {
+    "quote": "\"). Agile provides this Forum as a resource for its users and customers to exchange ideas, questions, tips, information, and techniques related to our services and their respective operations and experiences. These usage guidelines (\"",
+    "url": "https://www.agilemd.com/about/agilemd-forum-guidelines",
+    "pass": 1
+   },
+   {
+    "quote": "\").Like any online community, the Forum is most valuable when everyone follows certain basic guidelines and rules for online behavior. These Guidelines are presented here to highlight what is expected of you and what you can expect from other participants when using the Forum. Your usage is also subject to theAgileMD Terms of Service (\"",
+    "url": "https://www.agilemd.com/about/agilemd-forum-guidelines",
+    "pass": 1
+   },
+   {
+    "quote": "To contribute to the Forum, you must be authorized by Agile and will be required to register to create a Forum member profile (\"",
+    "url": "https://www.agilemd.com/about/agilemd-forum-guidelines",
+    "pass": 1
+   },
+   {
+    "quote": "Keep it Relevant and Appropriate",
+    "url": "https://www.agilemd.com/about/agilemd-forum-guidelines",
+    "pass": 1
+   },
+   {
+    "quote": "For everyone's benefit, please stay on topic. The Forum is provided to encourage knowledge-sharing of Agile products and services. Please refrain from discussing personal matters or posting content unrelated to Agile products and services. Other inappropriate or unacceptable behavior includes:",
+    "url": "https://www.agilemd.com/about/agilemd-forum-guidelines",
+    "pass": 1
+   },
+   {
+    "quote": "Discussing how to violate any policy or agreement entered into with Agile for any product or service.",
+    "url": "https://www.agilemd.com/about/agilemd-forum-guidelines",
+    "pass": 1
+   },
+   {
+    "quote": "Posting content created solely to \"bump\" an existing topic or to evade the word filter or site logic.",
+    "url": "https://www.agilemd.com/about/agilemd-forum-guidelines",
+    "pass": 1
+   },
+   {
+    "quote": "The Forum is not a venue for discussion of legal matters. Therefore, no such discussions are permitted. We reserve the right to delete inappropriate material.",
+    "url": "https://www.agilemd.com/about/agilemd-forum-guidelines",
+    "pass": 1
+   },
+   {
+    "quote": "The Forum is provided as a convenience toAgile customers and users and is not to be used for the promotion of third-party services, products, websites, or organizations. Please refrain from posting content that would constitute advertising, junk mail, spam, chain letters, or any other form of unauthorized solicitation.",
+    "url": "https://www.agilemd.com/about/agilemd-forum-guidelines",
+    "pass": 1
+   },
+   {
+    "quote": "Most people are happy to assist others within the Forum. Please remember that their advice is theirs only and that you are responsible for deciding whether or not to follow it. If the advice given by a user sounds wrong to you, do not follow it. Use common sense when providing or receiving assistance from other Forum participants.",
+    "url": "https://www.agilemd.com/about/agilemd-forum-guidelines",
+    "pass": 1
+   },
+   {
+    "quote": "Never post personally identifiable information on the Forum. This includes your personal information as well as anyone else's personal information, including any patient Protected Health Information.",
+    "url": "https://www.agilemd.com/about/agilemd-forum-guidelines",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "By using our Services, you agree to be bound by these Terms. If you don’t agree to be bound by these Terms, do not use the Services. If you are accessing and using the Services on behalf of a company (such as your employer) or other legal entity, you represent and warrant that you have the authority to bind that entity to these Terms. In that case, “you” and “your” will refer to that entity.",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "You may use the Services only if you are 18 years or older. By using this Services, you represent and warrant that you are of legal age to form a binding contract with Agile, meet all of the foregoing eligibility requirements, and are not otherwise barred from using theServices under applicable law. If you do not meet all of these requirements, you must not access or use the Services.",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "Forge any TCP/IP packet header or any part of the header information in any email or newsgroup posting, or in any way use the Services to send altered, deceptive or false source-identifying information;",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "13. Warranty Disclaimers.",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "”),if an arbitrator or court of competent jurisdiction decides that any part of these Terms is invalid or unenforceable, the other parts of these Terms will still apply.",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "If Customer uses any third-party service with the Services, (a) the service may access or use Customer's or Authorized User's information; (b) Agile will not be responsible for any act or omission of the third party, including the third party's use of Customer's or Authorized User's information; and (c) Agile does not warrant or support any service provided by the third party.",
+    "url": "https://www.agilemd.com/about/terms-and-conditions-for-organizations",
+    "pass": 1
+   },
+   {
+    "quote": "YOU AGREE THAT THE LICENSORS, CONTENT PROVIDERS AND PARTNERS OF AGILE ARE THIRD PARTY BENEFICIARIES OF THE DISCLAIMER OF WARRANTIES IN THIS SECTION 8.",
+    "url": "https://www.agilemd.com/about/terms-and-conditions-for-organizations",
+    "pass": 1
+   },
+   {
+    "quote": "Disclaimer of Warranties and Limitation ofLiability",
+    "url": "https://www.agilemd.com/about/agilemd-forum-guidelines",
+    "pass": 1
+   },
+   {
+    "quote": "AgileMD Revenue 2024: $5M Est.",
+    "url": "https://getlatka.com/companies/agilemd.com",
+    "pass": 3
+   },
+   {
+    "quote": "AgileMD has not published its revenue. GetLatka estimates it at about $5M a year (June 2024).",
+    "url": "https://getlatka.com/companies/agilemd.com",
+    "pass": 3
+   },
+   {
+    "quote": "AgileMD CEO, founders & employees",
+    "url": "https://getlatka.com/companies/agilemd.com",
+    "pass": 3
+   },
+   {
+    "quote": "Borna Safabakhsh founded AgileMD in 2011 and runs it as CEO. AgileMD had 18 employees (December 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/agilemd.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is AgileMD's revenue?",
+    "url": "https://getlatka.com/companies/agilemd.com",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates AgileMD's revenue at about",
+    "url": "https://getlatka.com/companies/agilemd.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does AgileMD have?",
+    "url": "https://getlatka.com/companies/agilemd.com",
+    "pass": 3
+   },
+   {
+    "quote": "employees in December 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/agilemd.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/agilemd.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/agilemd.com",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Send any unsolicited or unauthorized advertising, promotional materials, email, junk mail, spam, chain letters or other form of solicitation;",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "Forge any TCP/IP packet header or any part of the header information in any email or newsgroup posting, or in any way use the Services to send altered, deceptive or false source-identifying information;",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "Notices. Any notices or other communications provided by Agile under these Terms will be given: (i) via email; or(ii) by posting to the Services. For notices made by email, the date of receipt will be deemed the date on which such notice is transmitted.",
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "pass": 1
+   },
+   {
+    "quote": "Notice. Notices must be sent via first class, airmail, or overnight courier and are deemed given when received. Notices to you may also be sent to the applicable account email address, and are deemed given when sent. Notices to Agile must be sent to AgileMD, Inc., 301 Howard St, Suite 950, San Francisco, CA 94105.",
+    "url": "https://www.agilemd.com/about/terms-and-conditions-for-organizations",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us and let us know how we can help you",
+    "url": "https://www.agilemd.com/contact-us",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Force Majeure. Neither Agile nor Customer will be liable for inadequate performance to the extent caused by a condition that was beyond the party's reasonable control (for example, natural disaster, act of war or terrorism, riot, labor condition, governmental action, and Internet disturbance).",
+    "url": "https://www.agilemd.com/about/terms-and-conditions-for-organizations",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AgileMD — Learn how AgileMD provides clinical pathways and clinical deterioration early warning software (eCART) that directly integrates into the health system’s EHR workflows. Backed by more than 13 years of research and live at more than 200 U.S. hospitals.",
+    "url": "https://www.agilemd.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Contact Us - AgileMD — Learn how AgileMD provides clinical pathways and clinical deterioration early warning software (eCART) that directly integrates into the health system’s EHR workflows. Backed by more than 13 years of research and live at more than 200 U.S. hospitals.",
+    "url": "https://www.agilemd.com/contact-us",
+    "pass": 3
+   },
+   {
+    "quote": "AgileMD - 2026 Company Profile, Team, Funding & Competitors ...AgileMD – Financial Footprint & Growth Factors – 2026AgileMD 2026 Company Profile: Valuation, Funding & Investors ...AgileMD Revenue 2024: $5M Est. - getlatka.comAgileMD - Products, Competitors, Financials, Employees ...AgileMD - Overview, News & Similar companies | ZoomInfo.comHow AgileMD hit $5M revenue with a 18 person team in 2024.",
+    "url": "https://tracxn.com/d/companies/agilemd/__wY7pGSrKWCIO-EUnT_M6tGeaVmRZc3uqLVVKfDr4JSI",
+    "pass": 3
+   },
+   {
+    "quote": "AgileMD – Financial Footprint & Growth Factors – 2026 — Discover AgileMD's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/agilemd",
+    "pass": 3
+   },
+   {
+    "quote": "AgileMD 2026 Company Profile: Valuation, Funding & Investors ...AgileMD Revenue 2024: $5M Est. - getlatka.comAgileMD - Products, Competitors, Financials, Employees ...AgileMD - Overview, News & Similar companies | ZoomInfo.comHow AgileMD hit $5M revenue with a 18 person team in 2024. — Information on valuation, funding, cap tables, investors, and executives for AgileMD. Use the PitchBook Platform ",
+    "url": "https://pitchbook.com/profiles/company/54662-50",
+    "pass": 3
+   },
+   {
+    "quote": "AgileMD Revenue 2024: $5M Est. - getlatka.com — Oct 30, 2026 · AgileMD is a Clinical Decision Support company based in San Francisco, founded in 2011.",
+    "url": "https://getlatka.com/companies/agilemd.com",
+    "pass": 3
+   },
+   {
+    "quote": "AgileMD - Products, Competitors, Financials, Employees ... — AgileMD's products aim to address issues related to healthcare utilization and medical errors. AgileMD was formerly known as Agile Diagnosis. It was founded in 2011 and is based in San Francisco, California.",
+    "url": "https://www.cbinsights.com/company/agile-diagnosis",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "神戸からのデジタルヘルスレポート #1 （Nutrafol / AgileMD / Bodypo... Jun 10, 2019 · 1. Nutrafol：処方箋なしで購入可能なヘア増強サプリ 2. AgileMD：最新・正確な医療情報プラットフォーム 3. Bodyport：心臓病リスクを算出するスマート体重計 4. MyClinicalPro： 印尼・美容クリニック向けCRM 5. koekoetech：国を良くするソフトウェア企業",
+    "url": "https://note.com/noxomi/n/n650b7c474d6b",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "日本でも電カルデータの活用や医療者向けの支援ツールを開発するスタートアップがぽこぽこあるという認識なんですが、はて、米国ではどうなんでしょうかね...",
+    "url": "https://note.com/noxomi/n/n650b7c474d6b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "神戸からのデジタルヘルスレポート #1 （Nutrafol / AgileMD / Bodyport / MyClinicalPro / koekoetech）｜田中志",
+    "url": "https://note.com/noxomi/n/n650b7c474d6b",
+    "pass": 3
+   },
+   {
+    "quote": "神戸からのデジタルヘルスレポート #1 （Nutrafol / AgileMD / Bodyport / MyClinicalPro / koekoetech）",
+    "url": "https://note.com/noxomi/n/n650b7c474d6b",
+    "pass": 3
+   },
+   {
+    "quote": "ここ数年来、デジタルヘルスが盛り上がっています。",
+    "url": "https://note.com/noxomi/n/n650b7c474d6b",
+    "pass": 3
+   },
+   {
+    "quote": "がレポートをだしたり、ヘルスケアメディアの大御所・Answer newsさんもDRGのデジタルヘルストレンドを",
+    "url": "https://note.com/noxomi/n/n650b7c474d6b",
+    "pass": 3
+   },
+   {
+    "quote": "わたしもいまいくつかデジタルヘルス関連のプロジェクトに関わっていて、インターンの子たちと一緒に、国内外のデジタルヘルススタートアップをリサーチして知見をためていっています。日々勉強。",
+    "url": "https://note.com/noxomi/n/n650b7c474d6b",
+    "pass": 3
+   },
+   {
+    "quote": "その中で、おもしろいなぁと思ったスタートアップ事例をご紹介します。網羅性はちょっと...ですが、RockHealthだったりヘルスケアアクセラレーターのポートフォリオだったり、TechCrunchに登場したスタートアップだったりをひろって、深掘りしてます。また、欧米の事例だけではなく、アジアの事例もたくさん扱いたいなと思っています。",
+    "url": "https://note.com/noxomi/n/n650b7c474d6b",
+    "pass": 3
+   },
+   {
+    "quote": "URL：nutrafol.com/products.html",
+    "url": "https://note.com/noxomi/n/n650b7c474d6b",
+    "pass": 3
+   },
+   {
+    "quote": "\"Hair Wellness\"を提唱する2016年設立のスタートアップで、毛髪の成長を促進するパーソナライズされた発毛サプリメントを提供してます。",
+    "url": "https://note.com/noxomi/n/n650b7c474d6b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "AgileMD (@agilediagnosis) / X @agilediagnosis Nov 5, 2012 Check out how AgileDiagnosis (booth102) uses cutting-edge web/mobile tech to teach clinical reasoning with EBM at point of care #aamc12 AgileMD @agilediagnosis Nov 4, 2012 Don't miss your chance at free month trial with hottest EBM clinical reasoning tool- interactive algorithms #aamc12 Booth102FrontLeft corner",
+    "url": "https://x.com/agilediagnosis",
+    "pass": 3
+   },
+   {
+    "quote": "#AgileMD - Search / X Wolters Kluwer Acquires Clinical AI Platform AgileMD to Expand Hospital Decision Tools. Wolters Kluwer integrates real-time predictive clinical AI platform AgileMD into UpToDate healthcare suite.",
+    "url": "https://x.com/hashtag/AgileMD",
+    "pass": 3
+   },
+   {
+    "quote": "agilemdq (@agilemdq) / X Vivís en #MDQ y te interesa aprender sobre Metodologías Ágiles. ¡Sumate a la Comunidad!. También estamos en Facebook: https://t.co/FyBGpO7L4Z",
+    "url": "https://x.com/agilemdq",
+    "pass": 3
+   },
+   {
+    "quote": "#AgileMD - Search / X Vivís en #MDQ y te interesa aprender sobre Metodologías Ágiles. ¡Sumate a la Comunidad!. También estamos en Facebook: facebook.com/agilemdq AgileMD @agilemd",
+    "url": "https://x.com/hashtag/AgileMD?f=user",
+    "pass": 3
+   },
+   {
+    "quote": "@agilemd | X The latest posts from @agilemd",
+    "url": "https://x.com/agilemd",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "AgileMD - LinkedIn AgileMD | 3,262 followers on LinkedIn. EHR-integrated clinical decision support | Healthcare providers are overwhelmed and medical protocols change fast.",
+    "url": "https://www.linkedin.com/company/agilemd",
+    "pass": 3
+   },
+   {
+    "quote": "Borna Safabakhsh - AgileMD | LinkedInAgileMeds - LinkedInColin FX Garstka, MBA - AgileMD | LinkedInDana P. Edelson, MD, MS - Physician Scientist and ... - LinkedInMeghan Kinney - AgileMD | LinkedInZack Liston - Head of Engineering at AgileMD | LinkedIn Experience: AgileMD · Education: Y Combinator · Location: San Francisco Bay Area · 500+ connections on LinkedIn. AgileMeds | 251 followers on Linke",
+    "url": "https://www.linkedin.com/in/bornas",
+    "pass": 3
+   },
+   {
+    "quote": "Colin FX Garstka, MBA - AgileMD | LinkedInDana P. Edelson, MD, MS - Physician Scientist and ... - LinkedInMeghan Kinney - AgileMD | LinkedInZack Liston - Head of Engineering at AgileMD | LinkedIn Experience: AgileMD · Location: Los Angeles · 500+ connections on LinkedIn. View Colin FX Garstka, MBA’s profile on LinkedIn, a professional community of 1 billion members. Physician Scientist and Entrepr",
+    "url": "https://www.linkedin.com/in/colinfx",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "AgileMD | San Francisco CA - FacebookAgile Occupational Medicine | Costa Mesa CA - FacebookAgileMD - Try our newest resource. An anatomy reference...AgileMD - Looking for even more reasons to check AgileMD ...Be: Agile - FacebookAgileMD - New material on AgileMD from popular site 2...MD Agile - Facebook Sep 19, 2020 · AgileMD, San Francisco. 116 likes · 2 were here. Trusted mobile medical knowledg",
+    "url": "https://www.facebook.com/agilemd/",
+    "pass": 3
+   },
+   {
+    "quote": "Agile Occupational Medicine | Costa Mesa CA - FacebookAgileMD - Try our newest resource. An anatomy reference...AgileMD - Looking for even more reasons to check AgileMD ...Be: Agile - FacebookAgileMD - New material on AgileMD from popular site 2...MD Agile - Facebook Agile Occupational Medicine, Costa Mesa. 44 followers · 3 talking about this · 19 were here. Agile is focused on keeping your workfo",
+    "url": "https://www.facebook.com/agileoccmed/",
+    "pass": 3
+   },
+   {
+    "quote": "AgileMD - Try our newest resource. An anatomy reference... Nov 4, 2014 · Try our newest resource. An anatomy reference with mobile in mind. agilemd.ghost.io TeachMeAnatomy: Your New Anatomy Solution",
+    "url": "https://www.facebook.com/agilemd/posts/try-our-newest-resource-an-anatomy-reference-with-mobile-in-mind/523474764422657/",
+    "pass": 3
+   },
+   {
+    "quote": "AgileMD - Looking for even more reasons to check AgileMD ... Oct 6, 2014 · Happy Thanksgiving from AgileMD. Check out our new release Poisoning and Overdose Quick Reference. AGILEMD.GHOST.IO",
+    "url": "https://www.facebook.com/agilemd/posts/looking-for-even-more-reasons-to-check-agilemd-here-are-200-morehttpsagilemdghos/513216398781827/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.agilemd.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agilemd.com/about/terms-of-service",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agilemd.com/about/terms-and-conditions-for-organizations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agilemd.com/about/agilemd-forum-guidelines",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%A8%E3%83%A0%E3%83%BB%E3%83%87%E3%82%A3%E3%83%BB%E3%82%A8%E3%83%A0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agilemd.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.allm.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gilead.com/ja-jp/company/gilead-in-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agilemd.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://agilemanufacturing.weebly.com/case-studies.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agilepoint.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agilemd.com/contact-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/agilemd/__wY7pGSrKWCIO-EUnT_M6tGeaVmRZc3uqLVVKfDr4JSI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://compworth.com/company/agilemd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/54662-50",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/agilemd.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/noxomi/n/n650b7c474d6b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/agilediagnosis",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/AgileMD",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/agilemdq",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/AgileMD?f=user",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/agilemd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/bornas",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/colinfx",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/agilemd/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/agileoccmed/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/agilemd/posts/try-our-newest-resource-an-anatomy-reference-with-mobile-in-mind/523474764422657/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/agilemd/posts/looking-for-even-more-reasons-to-check-agilemd-here-are-200-morehttpsagilemdghos/513216398781827/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/agilediagnosis",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/agilemd",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Agilemd 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Agilemd 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本エム・ディ・エム",
+    "https://www.agilemd.com/",
+    "https://www.allm.net/",
+    "https://www.gilead.com/ja-jp/company/gilead-in-japan",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.aiag.org/international/japan",
+    "https://www.jmdm.co.jp/products/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://taimen-eigyo.com/words/so-dairiten/",
+    "https://partner-prop.com/lab/partner-business/agency/256/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Agilemd Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Agilemd manufacturing customer case study",
+   "results": [
+    "https://www.agilemd.com/",
+    "https://agilemanufacturing.weebly.com/case-studies.html",
+    "https://www.agilepoint.com/case-studies",
+    "https://www.agilemd.com/contact-us",
+    "https://agilar.com/case-studies/implementing-agile-on-the-factory-floor-of-a-manufacturing-network",
+    "https://www.knowledgehut.com/blog/agile/agile-case-study",
+    "https://www.wolterskluwer.com/en/news/wolters-kluwer-to-acquire-ai-powered-clinical-decision-support-platform-agilemd"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Agilemd white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.spectrum.com/",
+    "https://www.thenationalcouncil.org/get-involved/partner-with-us/partnership-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Agilemd founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/agilemd/__wY7pGSrKWCIO-EUnT_M6tGeaVmRZc3uqLVVKfDr4JSI",
+    "https://compworth.com/company/agilemd",
+    "https://pitchbook.com/profiles/company/54662-50",
+    "https://getlatka.com/companies/agilemd.com",
+    "https://www.cbinsights.com/company/agile-diagnosis",
+    "https://www.zoominfo.com/c/agilemd-inc/357309634",
+    "https://getlatka.com/companies/agilemd.com/customer"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Agilemd",
+   "results": [
+    "https://note.com/noxomi/n/n650b7c474d6b",
+    "https://note.com/tag/SOE",
+    "https://note.com/agile_emu1798/n/n380dc63d7589?hl=en",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/dashboard",
+    "https://note.com/agile_nerine3657/n/nbb36e7781d80?hl=en",
+    "https://note.com/agile_marten2810/n/nfd0dce2048a7"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Agilemd",
+   "results": [
+    "https://x.com/agilediagnosis",
+    "https://x.com/hashtag/AgileMD",
+    "https://x.com/agilemdq",
+    "https://x.com/hashtag/AgileMD?f=user",
+    "https://x.com/HealthAINav/status/2122085986263871617",
+    "https://x.com/AgileMdawg",
+    "https://x.com/agiledefense"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Agilemd",
+   "results": [
+    "https://www.linkedin.com/company/agilemd",
+    "https://www.linkedin.com/in/bornas",
+    "https://pk.linkedin.com/company/agilemeds",
+    "https://www.linkedin.com/in/colinfx",
+    "https://www.linkedin.com/in/dana-p-edelson-md-ms-9599b080",
+    "https://www.linkedin.com/in/meghan-kinney-b792a0b",
+    "https://www.linkedin.com/in/zackliston"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Agilemd",
+   "results": [
+    "https://www.facebook.com/agilemd/",
+    "https://www.facebook.com/agileoccmed/",
+    "https://www.facebook.com/agilemd/posts/try-our-newest-resource-an-anatomy-reference-with-mobile-in-mind/523474764422657/",
+    "https://www.facebook.com/agilemd/posts/looking-for-even-more-reasons-to-check-agilemd-here-are-200-morehttpsagilemdghos/513216398781827/",
+    "https://www.facebook.com/BeAgileMD/",
+    "https://www.facebook.com/agilemd/posts/new-material-on-agilemd-from-popular-site-2-minute-medicinehttpagilemdghostio201/531176266985840/",
+    "https://www.facebook.com/md.agile/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Agilemd note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://www.agilemd.com/",
+    "https://note.com/sadaaki",
+    "https://www.theofficialboard.com/org-chart/agilemd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Agilemd X 投稿",
+   "results": [
+    "https://x.com/agilediagnosis",
+    "https://www.agilemd.com/",
+    "https://x.com/agilemd",
+    "https://support.agilemd.com/",
+    "https://agilemd.github.io/",
+    "https://www.agilemd.com/publications-clinical-pathways",
+    "https://www.wolterskluwer.com/en/news/wolters-kluwer-to-acquire-ai-powered-clinical-decision-support-platform-agilemd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部30頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部30頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部30頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部30頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部30頁・検索12回）"
+ }
+}

@@ -1,0 +1,508 @@
+{
+ "name": "Anfin",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T07:54:54.139407+00:00",
+ "official_url": "https://anfin.vn/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "List products, optimize inventory, discover growth opportunities, and more.",
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "pass": 3
+   },
+   {
+    "quote": "Sellers use it to handle everyday operations like managing orders and inventory, tracking sales, and running promotions—all while accessing tools and insights designed to help fuel their growth.",
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "pass": 3
+   },
+   {
+    "quote": "Enroll a brand in Amazon Brand Registry to become eligible to access specialized tools and programs for establishing and growing a brand:",
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "pass": 3
+   },
+   {
+    "quote": "Enhance product listings with",
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "pass": 3
+   },
+   {
+    "quote": "You can also monitor metrics and run branded advertising campaigns. Brand Registry is a free program that can help you build and protect your brand.",
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "pass": 3
+   },
+   {
+    "quote": "process, you’ll provide us with details about your business and products, in addition to contact and billing information. You’ll also verify your identity.",
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "pass": 3
+   },
+   {
+    "quote": "Configure your account settings based on your business and preferences. For example, you can adjust your Amazon Seller Central login settings, notification preferences, shipping settings, and more.",
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "pass": 3
+   },
+   {
+    "quote": "After you’ve signed up, you can log in to Seller Central and start using its dashboards, tools, and features to sell products with Amazon and run your business.",
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "pass": 3
+   },
+   {
+    "quote": "You can rearrange many components within Seller Central to meet your preferences. Here’s an overview of what you can find inside Seller Central, plus guidance on how to use key features.",
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "pass": 3
+   },
+   {
+    "quote": "When you first log in, your homepage provides a snapshot of what’s happening with your business. You can customize your homepage with charts and digests showing sales, orders, news, and more. Think of your homepage as a starting point for taking action with areas like products and promotions. You can also download a variety of reports to analyze your operations at any point in time.",
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "pass": 3
+   },
+   {
+    "quote": "Use these tabs to jump to dedicated workspaces that collect related charts, tools, and resources for a key area of operations like products, orders, or finances.",
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "pass": 3
+   },
+   {
+    "quote": "Select the hamburger icon (three horizontal lines in the top-left corner) to explore the Seller Central main menu. Here you can access tools and programs for selling globally, running promotions, and more.",
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "pass": 3
+   },
+   {
+    "quote": "This collapsible left panel surfaces important alerts that may require your attention. It also prioritizes tailored recommendations to improve your selling experience. Select the Ask Seller Assistant button to chat with our AI-powered Seller Assistant, which can help you streamline and grow your business with data-driven insights and expert guidance.",
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "pass": 3
+   },
+   {
+    "quote": "or match an offer to a product that’s already listed in the Amazon store, select",
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "pass": 3
+   },
+   {
+    "quote": "in the top menu. This launches the List Your Products workflow, which has options for adding products using keywords, spreadsheets, and other methods. You can also add variations of a product.",
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "pass": 3
+   },
+   {
+    "quote": "All sellers can add products one at a time, and sellers with a Professional plan can list products in bulk.",
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "pass": 3
+   },
+   {
+    "quote": "The AI-powered Enhance My Listing tool can additionally help speed up listing creation and optimization. Review, customize, and publish listing content informed by Amazon’s AI insights to resonate with customers.",
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "pass": 3
+   },
+   {
+    "quote": "Intro to listing products in the Amazon store",
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "pass": 3
+   },
+   {
+    "quote": "Learn what you need before you list products and how to match offers and create product detail pages both one at a time and in bulk.",
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "pass": 3
+   },
+   {
+    "quote": "How to price products",
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "pass": 3
+   },
+   {
+    "quote": "You can enter an offer price when you first add a product to your inventory. You can also update and adjust prices across your inventory using multiple tools like Manage pricing in the top menu. A Professional selling plan also gives you the option to automatically update prices across your entire catalog based on rules you manage using the",
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "pass": 3
+   },
+   {
+    "quote": "Product Opportunity Explorer",
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "pass": 3
+   },
+   {
+    "quote": "Invest in new product ideas with confidence using exclusive product and purchasing insights to uncover opportunities with unmet customer demand and high sales potential.",
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "pass": 3
+   },
+   {
+    "quote": "Marketplace Product Guidance",
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "pass": 3
+   },
+   {
+    "quote": "Compare global demand for the products you offer (as well as related products) through sales forecasts in different countries.",
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "is by invitation only from Amazon. It’s a first-party vendor relationship. Instead of selling directly to customers, vendors sell in bulk (wholesale) to Amazon. Amazon then provides distribution of a brand or manufacturer’s product.",
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "You can also monitor metrics and run branded advertising campaigns. Brand Registry is a free program that can help you build and protect your brand.",
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "pass": 3
+   },
+   {
+    "quote": "If you’ve enrolled a brand in Brand Registry, offer discounts for specific audiences like recent, repeat, and high-spend customers who’ve interacted with your brand.",
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "You can rearrange many components within Seller Central to meet your preferences. Here’s an overview of what you can find inside Seller Central, plus guidance on how to use key features.",
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "pass": 3
+   },
+   {
+    "quote": "or match an offer to a product that’s already listed in the Amazon store, select",
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "pass": 3
+   },
+   {
+    "quote": "Seller Central has a wide array of help content, tutorials, and more to assist you with every stage of your selling journey. Here are several key resources:",
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://anfin.vn/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.microsoft.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://account.microsoft.com/account",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://myaccount.microsoft.com/login",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://translate.google.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://translate.google.com/intl/en-GB/about/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://translate.google.com/websitetranslationui",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://translate.google.com/intl/lt/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tools.usps.com/go/TrackConfirmAction!input.action",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.net54baseball.com/index.php/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.net54baseball.com/showthread.php?t=359669",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.net54baseball.com/showthread.php?t=352846",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wilderssecurity.com/threads/windows-update-kb-976902.285312/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wilderssecurity.com/threads/how-can-i-stop-yahoo-mail-from-demanding-a-new-password.386104/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wilderssecurity.com/threads/yahoo-mail-new-privacy-and-terms-can-you-decline.402626/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.microsoft.com/ja-jp/answers/questions/7ffe7a9b-d0cf-454c-b3db-731542747656/%C3%83%C6%92%C3%82%C2%A3%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%E2%80%9A%C3%82%C2%A3%C3%83%C6%92%C3%82%C2%A3%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%82%C2%A0%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%82%AC%C5%A1%C3%82%C2%AC%C3%83%C2%A2%C3%A2%E2%82%AC%C5%BE%C3%82%C2%A2%C3%83%C6%92%C3%82%C2%A3%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%82%C2%A2%C3%83%E2%80%9A%C3%82%C2%A6%C3%83%C6%92%C3%82%C2%A3%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%E2%80%9A%C3%82%C2%A3%C3%83%C6%92%C3%82%C2%A3%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%82%C2%A0%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%82%AC%C5%A1%C3%82%C2%AC%C3%83%C2%A2%C3%A2%E2%82%AC%C5%BE%C3%82%C2%A2%C3%83%C6%92%C3%82%C2%A3%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%82%C2%A2%C3%83%E2%80%9A%C3%82%C2%BC%C3%83%C6%92%C3%82%C2%A3%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%E2%80%9A%C3%82%C2%A3%C3%83%C6%92%C3%82%C2%A3%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%E2%80%9A%C3%82%C2%AC%C3%83%C6%92%C3%82%C2%A5%C3%83%E2%80%9A%C3%82%C2%A1%C3%83%C6%92%C3%82%C2%A3%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%82%C2%A2%C3%83%E2%80%9A%C3%82%C2%B6%C3%83%C6%92%C3%82%C2%A3%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%E2%80%9A%C3%82%C2%A3%C3%83%C6%92%C3%82%C2%A3%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%82%C2%A0%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%82%AC%C5%A1%C3%82%C2%AC%C3%83%C2%A2%C3%A2%E2%82%AC%C5%BE%C3%82%C2%A2%C3%83%C6%92%C3%82%C2%A3%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%82%C2%A2%C3%83%E2%80%9A%C3%82%C2%BC%C3%83%C6%92%C3%82%C2%A3%C3%83%E2%80%A0%C3%A2%E2%82%AC%E2%84%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%E2%80%9A%C3%82%C2%A3%C3%83%C6%92%C3%82%C2%A3%C3%83%E2%80%9A%C3%82%C2%A2%C3%83%C6%92%C3%82%C2%A2%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%E2%80%9A%C3%82%C2%AC%C3%83%C6%92%C3%82%C2%A5%C3%83%E2%80%9A%C3%82%C2%A1%C3%83%C6%92%C3%82%C2%A3%C3%83%C2%A2%C3%A2%E2%80%9A%C2%AC%C3%85%C2%A1%C3%83%C6%92%C3%82%C2%A2%C3%83%E2%80%9A%C3%82%C2%A2?forum=windows-windows_7-security&referrer=answers",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.amazon.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amazon.com/-/es/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://sell.amazon.com/tools/seller-central",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://business.amazon.com/en/login",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Anfin 日本 導入",
+   "results": [
+    "https://www.microsoft.com/en-us/",
+    "https://www.microsoft.com/",
+    "https://account.microsoft.com/account",
+    "https://myaccount.microsoft.com/login",
+    "https://support.microsoft.com/en-us/",
+    "https://m365.cloud.microsoft/",
+    "https://apps.microsoft.com/",
+    "https://myaccount.microsoft.com/",
+    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "https://account.microsoft.com/account-checkup"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "Anfin 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://translate.google.com/",
+    "https://translate.google.com/intl/en-GB/about/index.html",
+    "https://translate.google.com/websitetranslationui",
+    "https://translate.google.com/intl/lt/about/",
+    "https://translate.google.com/intl/et/about/",
+    "https://translate.google.com/intl/ro/about/",
+    "https://translate.google.com/intl/bg/about/",
+    "https://translate.google.com/intl/am/about/",
+    "https://translate.google.com/intl/mn/about/",
+    "https://translate.google.com/intl/uk/about/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "Anfin Japan",
+   "results": [
+    "https://tools.usps.com/go/TrackConfirmAction!input.action",
+    "https://www.net54baseball.com/index.php/",
+    "https://www.net54baseball.com/showthread.php?t=359669",
+    "https://www.net54baseball.com/showthread.php?t=352846",
+    "https://www.net54baseball.com/faq.php",
+    "https://www.net54baseball.com/forumdisplay.php?f=2",
+    "https://www.net54baseball.com/archive/index.php",
+    "https://www.net54baseball.com/showthread.php?p=2256480",
+    "https://www.net54baseball.com/forumdisplay.php?f=44",
+    "https://www.net54baseball.com/showthread.php?t=375220"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "Anfin manufacturing customer case study",
+   "results": [
+    "https://www.wilderssecurity.com/threads/windows-update-kb-976902.285312/",
+    "https://www.wilderssecurity.com/threads/how-can-i-stop-yahoo-mail-from-demanding-a-new-password.386104/",
+    "https://www.wilderssecurity.com/threads/yahoo-mail-new-privacy-and-terms-can-you-decline.402626/",
+    "https://www.answers.microsoft.com/ja-jp/windows/forum/windows_7-security/ÃƒÂ£Ã†â€™ÃƒÂ¢Ã‚Â£ÃƒÂ£Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÂ£Ã¢â‚¬Å¡ÃƒÂ¢Ã‚Â¦ÃƒÂ£Ã†â€™ÃƒÂ¢Ã‚Â£ÃƒÂ£Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÂ£Ã¢â‚¬Å¡ÃƒÂ¢Ã‚Â¼ÃƒÂ£Ã†â€™ÃƒÂ¢Ã‚Â£ÃƒÂ£Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¥Ã‚Â¡ÃƒÂ£Ã¢â‚¬Å¡ÃƒÂ¢Ã‚Â¶ÃƒÂ£Ã†â€™ÃƒÂ¢Ã‚Â£ÃƒÂ£Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÂ£Ã¢â‚¬Å¡ÃƒÂ¢Ã‚Â¼ÃƒÂ£Ã†â€™ÃƒÂ¢Ã‚Â£ÃƒÂ£Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¥Ã‚Â¡ÃƒÂ£Ã¢â‚¬Å¡ÃƒÂ¢Ã‚Â¢/7ffe7a9b-d0cf-454c-b3db-731542747656",
+    "https://www.answers.microsoft.com/ja-jp/windows/forum/all/ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â©ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¹ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚Â ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â®ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£/b45f8dde-aa4a-4598-ab6e-21a67f8b6ec2",
+    "https://www.wilderssecurity.com/threads/vmware-workstation-7-1-1-build-282343.279445/",
+    "https://www.wilderssecurity.com/threads/yahoo-mail-login-security-certificate-has-expired.305789/",
+    "https://www.wilderssecurity.com/threads/annoying-home-page-url.452571/",
+    "https://www.wilderssecurity.com/threads/dnscrypt-simple-messes-screws-yahoo-mail.403195/",
+    "https://www.wilderssecurity.com/threads/upcoming-yahoo-mail-change-for-third-party-email.431965/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Anfin white label OR reseller OR partner program",
+   "results": [
+    "https://www.amazon.com/",
+    "https://www.amazon.com/-/es/",
+    "https://sell.amazon.com/tools/seller-central",
+    "https://business.amazon.com/en/login",
+    "https://hiring.amazon.com/",
+    "https://vendorcentral.amazon.com/",
+    "https://amc.amazon.com/",
+    "https://read.amazon.com/landing",
+    "https://selection.amazon.com/sign-in?redirect_to=/&mons_redirect=sign_in",
+    "https://pharmacy.amazon.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "Anfin founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Anfin",
+   "results": [
+    "https://www.horoscope.com/us/horoscopes/chinese/horoscope-chinese-daily-today.aspx?sign=11",
+    "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=5",
+    "https://www.horoscope.com/us/index.aspx",
+    "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=4",
+    "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=10",
+    "https://www.horoscope.com/us/horoscopes/general/horoscope-general-daily-today.aspx?sign=11",
+    "https://www.horoscope.com/us/tarot/tarot-daily.aspx",
+    "https://www.horoscope.com/us/horoscopes/general/index-horoscope-general-daily.aspx",
+    "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=11",
+    "https://www.horoscope.com/us/horoscopes/career/horoscope-career-daily-today.aspx?sign=8"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com Anfin",
+   "results": [
+    "https://techcommunity.microsoft.com/category/microsoft365/discussions/word",
+    "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "https://techcommunity.microsoft.com/category/windows/discussions/windowsinsiderprogram",
+    "https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-12-64-bit-download/4023313",
+    "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128",
+    "https://support.microsoft.com/en-us/forms/sign-in-to-microsoft-forms",
+    "https://support.microsoft.com/en-gb/contactus",
+    "https://www.microsoft.com/en-us/",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:linkedin.com Anfin",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Anfin",
+   "results": [
+    "https://en.wikipedia.org/wiki/Walmart",
+    "https://www.walmart.com/browse",
+    "https://www.walmart.com/",
+    "https://my.walmart.com/home",
+    "https://corporate.walmart.com/about/location-facts/united-states",
+    "https://careers.walmart.com/us/en",
+    "https://corporate.walmart.com/",
+    "https://creator.walmart.com/account/login",
+    "https://www.storeshours.com/walmart/texas/falfurrias/rtboxushwy",
+    "https://www.hoursguide.com/walmart/falfurrias/4065205/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "Anfin note 社長",
+   "results": [
+    "https://en.m.wikipedia.org/wiki/DuckDuckGo",
+    "https://es.m.wikipedia.org/wiki/DuckDuckGo",
+    "https://duckduckgo.com/",
+    "https://noai.duckduckgo.com/",
+    "https://duckduckgo.com/windows",
+    "https://dd53jyxmgchu8.cloudfront.net/",
+    "https://duckduckgo.com/about",
+    "https://duckduckgo.com/settings",
+    "https://duck.ai/",
+    "https://github.com/duckduckgo"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 22
+  },
+  {
+   "query": "Anfin X 投稿",
+   "results": [
+    "https://www.reddit.com/r/legaladvice/comments/24mnae/questionable_materials_on_xvideos/",
+    "https://www.reddit.com/r/techsupport/comments/1o0jtq/xvideos_xhamster_tube8_etc_can_you_get_an/",
+    "https://info.xvideos.red/faq",
+    "https://info.xvideos.red/xvideos-red",
+    "https://www.reddit.com/domain/xvideos.com/",
+    "https://www.reddit.com/r/CreatorsAdvice/comments/1dfwz85/how_much_does_xvideos_pay/",
+    "https://www.reddit.com/r/Virginia/comments/14oe2jz/is_xvideos_staying_up/",
+    "https://www.reddit.com/r/NoStupidQuestions/comments/4gc3p5/why_is_xvideos_so_much_more_popular_than_sites/",
+    "https://www.reddit.com/r/techsupport/comments/1cd9cj/videos_on_specific_websites_wont_load/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）"
+ }
+}

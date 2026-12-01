@@ -1,0 +1,341 @@
+{
+ "name": "株式会社雀宮産業",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:35:23.846410+00:00",
+ "official_url": "https://suzumenomiya.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "ウォータージェット,難削材加工,CFRP,ろう付け,マシニング,チタン,クレス,インコネル,雀宮産業,宇都宮市,栃木県",
+    "url": "https://suzumenomiya.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "長年の経験と技術による飛行機のチタン材加工",
+    "url": "https://mono.ipros.com/company/detail/2112028/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2112028/",
+    "pass": 3
+   },
+   {
+    "quote": "おいて、「お客様第一主義」に基づき、 常により良い製品を提供し",
+    "url": "https://mono.ipros.com/company/detail/2112028/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2112028/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "■3Dプリンターによる部品、試作品製造",
+    "url": "https://mono.ipros.com/company/detail/2112028/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "当社は、1964年、航空機部品の機械加工会社として創業し、",
+    "url": "https://mono.ipros.com/company/detail/2112028/",
+    "pass": 3
+   },
+   {
+    "quote": "航空機部品等の機械加工及び温度調節弁等の組立・溶接加工に",
+    "url": "https://mono.ipros.com/company/detail/2112028/",
+    "pass": 3
+   },
+   {
+    "quote": "■医療機器補助具、設計製造",
+    "url": "https://mono.ipros.com/company/detail/2112028/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "■3Dプリンターによる部品、試作品製造",
+    "url": "https://mono.ipros.com/company/detail/2112028/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 - 株式会社雀宮産業 — 会社概要 - 株式会社雀宮産業 株式会社雀宮産業 https://suzumenomiya.jp > ...",
+    "url": "https://suzumenomiya.jp/s01.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 雀宮産業 （栃木県）の 会社概要 ・役員 | Compalyze — 株式会社 雀宮産業 （栃木県）の 会社概要 ・役員 | Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 機械・設備",
+    "url": "https://compalyze.co.jp/company/4060001005253",
+    "pass": 3
+   },
+   {
+    "quote": "雀宮産業 | 企業 情報 - イプロス ものづくり — 雀宮産業 | 企業 情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2112028/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社 雀宮産業 - おもちゃのまちサイト — 株式 会社 雀宮産業 - おもちゃのまちサイト おもちゃのまちサイト https://www.omochadanchi.or.jp > 株式会社雀宮産業",
+    "url": "https://www.omochadanchi.or.jp/company/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E9%9B%80%E5%AE%AE%E7%94%A3%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 雀宮産業 （栃木県）の会社概要・役員 | Compalyze — 株式会社 雀宮産業 （栃木県）の会社概要・役員 | Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 機械・設備",
+    "url": "https://compalyze.co.jp/company/4060001005253",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://suzumenomiya.jp/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://suzumenomiya.jp/pict/bt03.gif",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/4060001005253",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2112028/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seika.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsuda-sangyo.co.jp/ja/contact/contact5.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "雀宮産業 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.zen.co.jp/",
+    "https://kyoeidesign.co.jp/lot-production/",
+    "https://kishimotokogyo.co.jp/archives/prototype/",
+    "https://www.daytech.co.jp/reason/development",
+    "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C/%E6%A8%B9%E8%84%82/",
+    "https://www.minamidesign.co.jp/review/984/",
+    "https://www.suzumenomiya.jp/index.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "雀宮産業 会社概要 事業内容",
+   "results": [
+    "https://suzumenomiya.jp/s01.html",
+    "https://compalyze.co.jp/company/4060001005253",
+    "https://mono.ipros.com/company/detail/2112028/",
+    "https://chizai-portal.inpit.go.jp/supportcase/files/docs/tochigi_suzumenomiya_rev.pdf",
+    "https://www.omochadanchi.or.jp/company/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E9%9B%80%E5%AE%AE%E7%94%A3%E6%A5%AD",
+    "https://suzumenomiya.jp/s04.html",
+    "https://eigyo-mfg.com/service/navi/company/ScJ00RRILci2",
+    "https://www.buffett-code.com/company/2qu1gyyn2a/",
+    "https://www.finetech.jtekt.co.jp/aboutus/corporate.html",
+    "https://www.suzumenomiya.jp/index.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "雀宮産業 お問い合わせ メール",
+   "results": [
+    "https://suzumenomiya.jp/s01.html",
+    "https://www.seika.com/contact/",
+    "https://www.matsuda-sangyo.co.jp/ja/contact/contact5.html",
+    "https://compalyze.co.jp/company/4060001005253",
+    "https://inquiry-fec-form.spiral-site.com/company?_ifbs-company=s1_input",
+    "https://www.big-advance.site/c/143/1791",
+    "https://www.omochadanchi.or.jp/company/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E9%9B%80%E5%AE%AE%E7%94%A3%E6%A5%AD",
+    "https://www.nip.co.jp/inquiry/",
+    "https://www.zaohnet.co.jp/contact/",
+    "https://suzumenomiya.jp/toiawase.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 雀宮産業",
+   "results": [
+    "https://note.com/labtama/n/n4b155f0d38e1",
+    "https://note.com/seankawakami/n/nbabccdcdbab7",
+    "https://note.com/bassjunkie/n/nc1c470080e13",
+    "https://note.com/japan_maturi/n/n3882299b5d28",
+    "https://note.com/tunanokanzume326/n/nfad3b19ea552",
+    "https://note.com/tokai6484/n/nd353fc940724",
+    "https://note.com/lovely_knot888/n/n120260888e4c",
+    "https://note.com/takemaru_17/n/ndecb32a5d355",
+    "https://note.com/sh173/n/nb4993d1579d6",
+    "https://note.com/strings_travel/n/na4d7c8d2c936"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 雀宮産業",
+   "results": [
+    "https://x.com/nogunogubee/status/2124509541622804816",
+    "https://x.com/blitzen_PR/status/2123353486113022369",
+    "https://x.com/KCR20110106/status/1255862720718462976",
+    "https://x.com/yorii_official",
+    "https://x.com/yorii_official/all",
+    "https://x.com/CerejeiraMbpw/reposts",
+    "https://x.com/nikuno_karyudo",
+    "https://x.com/kuriharayuna0",
+    "https://x.com/Kwt_Kth",
+    "https://x.com/suzumiyasuzume/status/2025111654716100774"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com 雀宮産業",
+   "results": [
+    "https://jp.linkedin.com/pub/dir/%E7%A7%80%E5%92%8C/%E9%AB%98%E6%A9%8B/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/pub/dir/%E5%8A%9F/%E9%81%A0%E8%97%A4/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/pub/dir/%E3%81%BE%E3%81%95/%E3%81%8F%E3%82%8D/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/in/gerardo-cortez-bernabe-4b4270160",
+    "https://jp.linkedin.com/in/tetsuji-hamada-7b965610a",
+    "https://jp.linkedin.com/in/yusuke-makino-7046221a",
+    "https://jp.linkedin.com/in/fujipon1973",
+    "https://jp.linkedin.com/in/久義-蒲田-266b6775",
+    "https://www.linkedin.com/login/",
+    "https://www.linkedin.com/check/en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com 雀宮産業",
+   "results": [
+    "https://www.facebook.com/dentalnewspress/posts/1%E6%9C%8826%E6%97%A5%E4%BB%98%E3%81%AE%E6%97%A5%E6%9C%AC%E6%AD%AF%E7%A7%91%E6%96%B0%E8%81%9E%E3%81%8C%E5%88%B7%E3%82%8A%E4%B8%8A%E3%81%8C%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%EF%BC%91%E9%9D%A2%E3%81%A7%E3%81%AF4%E6%9C%88%E3%81%AE%E4%BB%8B%E8%AD%B7%E5%A0%B1%E9%85%AC%E6%94%B9%E5%AE%9A%E3%81%A7%E6%AD%AF%E7%A7%91%E5%8C%BB%E3%81%AE%E5%B1%85%E5%AE%85%E7%99%82%E9%A4%8A%E7%AE%A1%E7%90%86%E6%8C%87%E5%B0%8E%E8%B2%BB%E3%81%AE%E5%8D%98%E4%B8%80%E5%BB%BA%E7%89%A91%E4%BA%BA%E3%81%8C7%E5%8D%98%E4%BD%8D%E5%A2%97%E3%81%AE516%E5%8D%98%E4%BD%8D%E3%81%AB%E3%81%AA%E3%82%8B%E3%81%A8%E3%81%AE%E8%A8%98%E4%BA%8B%E3%82%92%E6%8E%B2%E8%BC%89%E3%81%97%E3%81%A6%E3%81%84/3754206654633696/",
+    "https://www.facebook.com/murasuzume2023/posts/2025%E3%83%A0%E3%83%A9%E3%82%B9%E3%82%BA%E3%83%A1%E3%81%A7%E3%81%AF%E5%BD%93%E6%97%A52%E7%A8%AE%E9%A1%9E%E3%81%AEt%E3%82%B7%E3%83%A3%E3%83%84%E3%82%92%E8%B2%A9%E5%A3%B2%E4%BA%88%E5%AE%9A-1%E3%83%A0%E3%83%A9%E3%82%B9%E3%82%BA%E3%83%A12025%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B7%E3%83%A3%E3%83%ABt%E3%82%B7%E3%83%A3%E3%83%84-%E3%82%B5%E3%82%A4%E3%82%BAsmlxl2xl-%E4%BE%A1%E6%A0%BC3000%E5%86%86-2%E3%83%A0%E3%83%A9%E3%82%B9%E3%82%BA%E3%83%A1-beer%E3%82%B3/122278641542023014/",
+    "https://www.facebook.com/yorii.town/posts/%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%99-%E9%9B%80%E5%AE%AE%E5%85%AC%E5%9C%92%E3%83%95%E3%82%A9%E3%83%88%E3%82%B3%E3%83%B3%E3%83%86%E3%82%B9%E3%83%882026%E7%94%BA%E3%81%A7%E3%81%AFinstagram%E3%81%A7%E9%9B%80%E5%AE%AE%E5%85%AC%E5%9C%92%E3%83%95%E3%82%A9%E3%83%88%E3%82%B3%E3%83%B3%E3%83%86%E3%82%B9%E3%83%882026%E3%82%92%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%99%E5%BF%9C%E5%8B%9F%E6%9C%9F%E9%96%93%E3%81%AF11%E6%9C%8820%E6%97%A5%E9%87%91%E3%81%8B%E3%82%8912%E6%9C%8810%E6%97%A5%E6%9C%A8%E3%81%BE%E3%81%A7/1458063513088047/",
+    "https://www.facebook.com/murasuzume2023/?locale=ja_JP",
+    "https://www.facebook.com/blitzen.official/posts/%E5%9C%B0%E5%9F%9F%E8%B2%A2%E7%8C%AE%E6%B4%BB%E5%8B%95-20261119%E6%9C%A8%E5%AE%87%E9%83%BD%E5%AE%AE%E5%B8%82%E7%AB%8B%E9%9B%80%E5%AE%AE%E4%B8%AD%E5%AD%A6%E6%A0%A1%E3%81%AB%E3%81%A6astemo%E8%87%AA%E8%BB%A2%E8%BB%8A%E5%AE%89%E5%85%A8%E6%95%99%E5%AE%A4%E3%82%92%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E5%AE%AE%E5%B4%8E%E6%B3%B0%E5%8F%B2-%E9%81%B8%E6%89%8B%E3%81%A8%E5%BB%A3%E7%80%ACgm%E3%81%8C%E8%AC%9B%E5%B8%AB%E3%82%92%E5%8B%99%E3%82%81%E4%B8%AD%E5%AD%A613%E5%B9%B4%E7%94%9F504%E5%90%8D%E3%82%92%E5%AF%BE%E8%B1%A1%E3%81%AB/1685113782984376/",
+    "https://www.facebook.com/murasuzume2023/posts/%E5%8D%83%E5%8E%9F%E9%9D%96%E8%B3%A2-%E5%85%AC%E9%96%8B%E5%8F%8E%E9%8C%B2%E3%81%8A%E6%82%A9%E3%81%BF%E7%9B%B8%E8%AB%87in%E3%83%A0%E3%83%A9%E3%82%B9%E3%82%BA%E3%83%A1%E5%8D%83%E5%8E%9F%E9%9D%96%E8%B3%A2%E3%81%A1%E3%81%AF%E3%82%89%E3%81%9B%E3%81%84%E3%81%91%E3%82%93%E3%81%8C%E7%9A%86%E3%81%95%E3%82%93%E3%81%AE%E7%9B%B8%E8%AB%87%E3%81%AB%E3%81%8A%E7%AD%94%E3%81%88%E3%81%99%E3%82%8B%E5%85%AC%E9%96%8B%E3%81%8A%E6%82%A9%E3%81%BF%E7%9B%B8%E8%AB%87%E4%BC%9A%E4%BA%BA%E7%94%9F%E7%9B%B8%E8%AB%87%E3%81%8B%E3%82%89%E6%97%A5%E5%B8%B8%E3%81%AE%E3%81%A1%E3%82%87%E3%81%A3%E3%81%A8%E3%81%97%E3%81%9F%E3%81%8A%E6%82%A9%E3%81%BF%E3%81%BE%E3%81%A7%E6%9D%A5%E5%A0%B4%E8%80%85%E3%81%AE%E7%9A%86%E6%A7%98%E3%81%A8/122333445134023014/",
+    "https://www.facebook.com/murasuzume2023/posts/%E3%83%A0%E3%83%A9%E3%82%B9%E3%82%BA%E3%83%A1%E5%87%BA%E6%BC%94%E3%82%A2%E3%83%BC%E3%83%86%E3%82%A3%E3%82%B9%E3%83%88-%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E8%BF%BD%E5%8A%A0%E3%82%A2%E3%83%BC%E3%83%86%E3%82%A3%E3%82%B9%E3%83%88%E7%AD%89%E3%81%AE%E8%A9%B3%E7%B4%B0%E3%81%AF%E8%BF%91%E6%97%A5%E4%B8%AD%E3%81%AB%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%99-%E3%83%A0%E3%83%A9%E3%82%B9%E3%82%BA%E3%83%A1-2024-1019sat-1200-2000-%E9%9B%80%E5%AE%AE%E9%A7%85%E6%9D%B1%E5%8F%A3%E9%80%9A%E3%82%8A/122203839746023014/",
+    "https://www.facebook.com/murasuzume2023/videos/%E3%83%A0%E3%83%A9%E3%82%B9%E3%82%BA%E3%83%A12026102412002000%E4%BA%88%E5%AE%9A%E9%80%9A%E3%82%8A%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%81%82%E3%81%84%E3%81%AB%E3%81%8F%E3%81%AE%E5%A4%A9%E6%B0%97%E3%81%A7%E3%81%97%E3%81%9F%E3%81%8C3%E5%9B%9E%E7%9B%AE%E3%81%AE%E9%9B%A8%E3%81%AF%E3%81%A9%E3%81%93%E3%81%A8%E3%81%AA%E3%81%8F%E3%81%BF%E3%82%93%E3%81%AA%E6%85%A3%E3%82%8C%E3%81%A6%E3%81%8D%E3%81%9F%E9%9B%B0%E5%9B%B2%E6%B0%97%E6%9C%80%E5%BE%8C%E3%81%BE%E3%81%A7%E3%81%9F%E3%81%8F%E3%81%95%E3%82%93%E3%81%AE%E6%9D%A5%E5%A0%B4%E8%80%85%E3%81%A7%E8%B3%91%E3%82%8F%E3%81%84/987356577093162/",
+    "https://www.facebook.com/yorii.town/posts/%E7%AC%AC50%E5%9B%9E%E5%AF%84%E5%B1%85%E7%94%BA%E7%94%A3%E6%A5%AD%E6%96%87%E5%8C%96%E7%A5%AD%E3%82%92%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%99-%E3%81%8A%E3%81%84%E3%81%97%E3%81%84%E6%A5%BD%E3%81%97%E3%81%84%E3%81%8C%E5%A4%A7%E9%9B%86%E5%90%88-11%E6%9C%887%E6%97%A5%E5%9C%9F8%E6%97%A5%E6%97%A5%E3%81%AB%E7%AC%AC50%E5%9B%9E%E5%AF%84%E5%B1%85%E7%94%BA%E7%94%A3%E6%A5%AD%E6%96%87%E5%8C%96%E7%A5%AD%E3%82%92%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%99%E5%AF%84%E5%B1%85%E7%94%BA%E3%81%AE%E3%81%8A%E3%81%84%E3%81%97%E3%81%84%E6%A5%BD%E3%81%97%E3%81%84%E3%81%8C%E5%B8%82%E8%A1%97%E5%9C%B0%E3%81%AB%E5%A4%A7%E9%9B%86%E5%90%88-%E7%B7%8F/1472601918300873/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "雀宮産業 note 社長",
+   "results": [
+    "https://www.nikkei.com/article/DGKKZO77218900S1A101C2L60000/",
+    "https://note.com/tag/%E9%9B%80%E5%AE%AE",
+    "https://note.com/sundred/n/n95f6623b90a7",
+    "https://www.buffett-code.com/company/2qu1gyyn2a/",
+    "https://note.com/tsugiyuki_toppa",
+    "https://baseconnect.in/companies/61eab9b7-8c74-48b7-a15e-9a9d996503d4",
+    "https://chubu-meti-gov.note.jp/m/md78e185175ea",
+    "https://www.creators-station.jp/interview/legends/6857",
+    "https://suzumenomiya.jp/s01.html",
+    "https://www.suzumenomiya.jp/index.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "雀宮産業 X 投稿",
+   "results": [
+    "https://x.com/suzumiyasuzume",
+    "https://kyodonewsprwire.jp/release/202012108408",
+    "https://x.com/murasuzume_",
+    "https://www.instagram.com/p/Dd2h5VwgaQT/",
+    "https://jp.indeed.com/l-%E6%A0%83%E6%9C%A8%E7%9C%8C-%E5%AE%87%E9%83%BD%E5%AE%AE%E5%B8%82-%E9%9B%80%E3%81%AE%E5%AE%AE-%E6%B1%82%E4%BA%BA.html",
+    "https://www.city.utsunomiya.lg.jp/kurashi/kankyo/1034538/ondanka/1032256.html",
+    "https://www.facebook.com/murasuzume2023/",
+    "https://www.suzumenomiya.jp/index.html",
+    "https://suzumenomiya.jp/s01.html",
+    "https://bakusai.com/sch_all/acode=15/word=雀宮産業/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部7頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部7頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部7頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部7頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部7頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部7頁・検索9回）"
+ }
+}

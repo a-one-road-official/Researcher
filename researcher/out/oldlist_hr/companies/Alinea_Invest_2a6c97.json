@@ -1,0 +1,846 @@
+{
+ "name": "Alinea Invest",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T07:30:07.556720+00:00",
+ "official_url": "https://alinea-invest.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Portfolios are matched to you by algorithm based on your questionnaire responses. Investing involves risk, including loss of principal.",
+    "url": "https://www.alinea-invest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AI Allie is automated and provides educational information only, not investment advice. Responses may be inaccurate.",
+    "url": "https://www.alinea-invest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Example app views for illustration only. Figures shown are not actual results and are not a prediction or guarantee of future performance. App screens shown to illustrate the interface",
+    "url": "https://www.alinea-invest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Disclaimer: The projected values shown are hypothetical and for illustrative purposes only based on historical returns of the S&P 500. They do not guarantee future performance and are not investment advice. Actual returns will vary based on market conditions. Investing involves risk, including possible loss of principal.",
+    "url": "https://www.alinea-invest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SSL and 256-bit encryption are used to help protect your data.",
+    "url": "https://www.alinea-invest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bank-level encryption - SSL and 256-bit encryption are used to protect your data.",
+    "url": "https://www.alinea-invest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SIPC protection for brokerage securities",
+    "url": "https://www.alinea-invest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SIPC protection does not apply to cryptocurrency, which is held with Zero Hash, or to cash swept to program banks. FDIC insurance on swept cash is subject to per-bank limits.",
+    "url": "https://www.alinea-invest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Biometric login and two-factor authentication help protect access to your account.",
+    "url": "https://www.alinea-invest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We take a community-first approach to everything we do. Feel free to reach out to ask any more questions.",
+    "url": "https://www.alinea-invest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Alinea is an automated investing app. Answer a few questions about your goals, and we’ll match you to a model portfolio of ETFs, then invest and rebalance it for you. Investing involves risk, including loss of principal.",
+    "url": "https://www.alinea-invest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Existing Privacy Settings Found",
+    "url": "https://www.alinea-invest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Edit Privacy Settings",
+    "url": "https://www.alinea-invest.com/",
+    "pass": 1
+   },
+   {
+    "quote": "your objectives and risk tolerance, while Allie, our AI-powered assistant, provides educational insights to",
+    "url": "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "pass": 3
+   },
+   {
+    "quote": "support your decisions. All investing involves risk, including the possible loss of principal.",
+    "url": "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "pass": 3
+   },
+   {
+    "quote": "• Professionally Managed Portfolios: Constructed by Alinea's investment team based on your",
+    "url": "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "pass": 3
+   },
+   {
+    "quote": "stated goals and risk profile.",
+    "url": "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "pass": 3
+   },
+   {
+    "quote": "• AI-Powered Insights: Allie provides educational information about your portfolio's performance",
+    "url": "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "pass": 3
+   },
+   {
+    "quote": "and composition. Allie does not provide personalized investment advice or recommendations.",
+    "url": "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "pass": 3
+   },
+   {
+    "quote": "• Investing Playlists: Discover thematic investment collections. Playlists are provided for",
+    "url": "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "pass": 3
+   },
+   {
+    "quote": "• Daily Briefing: Financial news summaries relevant to your holdings. Content is for informational",
+    "url": "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "pass": 3
+   },
+   {
+    "quote": "• Goal Projections: Illustrate hypothetical outcomes based on assumptions you select.",
+    "url": "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "pass": 3
+   },
+   {
+    "quote": "Projections are hypothetical, do not reflect actual performance, and are not guarantees of future",
+    "url": "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "pass": 3
+   },
+   {
+    "quote": "SECURITY AND PRIVACY:",
+    "url": "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "pass": 3
+   },
+   {
+    "quote": "At Alinea, we take the security and privacy of your information seriously. We use SSL and 256-bit",
+    "url": "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "pass": 3
+   },
+   {
+    "quote": "encryption to help protect your data. Bank accounts are linked through Plaid, a third-party account-linking",
+    "url": "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "pass": 3
+   },
+   {
+    "quote": "Securities Investor Protection Corporation (SIPC), which protects securities customers of its members up",
+    "url": "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "pass": 3
+   },
+   {
+    "quote": "to $500,000 (including $250,000 for claims for cash). SIPC protection covers the custody of your securities",
+    "url": "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "pass": 3
+   },
+   {
+    "quote": "and cash if the brokerage firm fails financially — it does not protect against a decline in the market value of",
+    "url": "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "pass": 3
+   },
+   {
+    "quote": "Commission. Registration does not imply a certain level of skill or training. Alinea provides digital",
+    "url": "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "pass": 3
+   },
+   {
+    "quote": "probability projections are hypothetical, are based on assumptions that may not occur, and may not reflect",
+    "url": "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "pass": 3
+   },
+   {
+    "quote": "investment recommendations. Brokerage services are provided by DriveWealth LLC, member",
+    "url": "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "pass": 3
+   },
+   {
+    "quote": "Venture capital used to be invite-only. Now you can invest in private startups with USVC, right alongside your stocks.",
+    "url": "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "pass": 3
+   },
+   {
+    "quote": ", indicated that the app’s privacy practices may include handling of data as described below. This information has not been verified by Apple. For more information, see the",
+    "url": "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "pass": 3
+   },
+   {
+    "quote": "developer’s privacy policy",
+    "url": "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "pass": 3
+   },
+   {
+    "quote": "Privacy Definitions and Examples",
+    "url": "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "pass": 3
+   },
+   {
+    "quote": "Privacy practices may vary, for example, based on the features you use or your age.",
+    "url": "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "pass": 3
+   },
+   {
+    "quote": ", indicated that the app’s privacy practices may include handling of data as described below. For more information, see the",
+    "url": "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "pass": 3
+   },
+   {
+    "quote": ". For Alinea, the opportunity was clear: launch crypto trading as a seamless extension of its long-term investing experience. The challenge was delivering enterprise-grade execution, custody, compliance, and 24/7 market access without building a complex crypto brokerage stack in-house.",
+    "url": "https://zerohash.com/case-studies/alinea-invest",
+    "pass": 3
+   },
+   {
+    "quote": "zerohash became Alinea Invest’s crypto infrastructure provider, delivering regulated brokerage infrastructure that supports 24/7 crypto trading, multiple order types, and wide access to token support.",
+    "url": "https://zerohash.com/case-studies/alinea-invest",
+    "pass": 3
+   },
+   {
+    "quote": "zerohash provides licensing coverage across 52 U.S. jurisdictions,along with a global regulatory footprint. APIs and developer tooling allows Public to expand functionality without rebuilding its core stack. The result is a unified trade lifecycle: execution, settlement, custody, and compliance managed within one institutional framework.",
+    "url": "https://zerohash.com/case-studies/alinea-invest",
+    "pass": 3
+   },
+   {
+    "quote": "Crypto trading became Alinea’s most popular product release in the past year based on early engagement. Users can now build diversified portfolios that include equities, ETFs, and digital assets within one app.",
+    "url": "https://zerohash.com/case-studies/alinea-invest",
+    "pass": 3
+   },
+   {
+    "quote": "The launch positions Alinea to serve a generation that views crypto not as speculation, but as a core portfolio component. Based on user engagement at launch, the inclusion of crypto trading marks the platform’s most popular product release in the past year.",
+    "url": "https://zerohash.com/case-studies/alinea-invest",
+    "pass": 3
+   },
+   {
+    "quote": "Alinea’s app has been downloaded more than 2 million times as of [date], primarily by Gen Z users. Downloads are not the same as funded accounts.",
+    "url": "https://www.alinea-invest.com/press/wealth-management-platform-alinea-secures-22-5-million-in-user-acquisition-financing-from-financial-services-firm-pvx-partners",
+    "pass": 3
+   },
+   {
+    "quote": "\"Securing this line of credit will allow us to amplify our marketing spend and serve our mission of helping first-time investors get started as quickly as possible,\" Alinea Cofounder and Co-CEO Anam Lakhani said. \"Having a partner in PvX that provides us access to strategic capital and shares in our vision will fuel the next phase of growth for our company.\"",
+    "url": "https://www.alinea-invest.com/press/wealth-management-platform-alinea-secures-22-5-million-in-user-acquisition-financing-from-financial-services-firm-pvx-partners",
+    "pass": 3
+   },
+   {
+    "quote": "Alinea is a graduate of the Y Combinator accelerator program.",
+    "url": "https://www.alinea-invest.com/press/wealth-management-platform-alinea-secures-22-5-million-in-user-acquisition-financing-from-financial-services-firm-pvx-partners",
+    "pass": 3
+   },
+   {
+    "quote": "Alinea Invest, Inc. offers a mobile investing app. Investment advisory services are provided by Alinea Advisory Services LLC, an SEC-registered investment adviser and a wholly owned subsidiary of Alinea Invest, Inc. SEC registration does not imply a certain level of skill or training.",
+    "url": "https://www.alinea-invest.com/press/wealth-management-platform-alinea-secures-22-5-million-in-user-acquisition-financing-from-financial-services-firm-pvx-partners",
+    "pass": 3
+   },
+   {
+    "quote": "Advisory services are provided by Alinea Advisory Services LLC, an SEC-registered investment adviser and a wholly owned subsidiary of Alinea Invest, Inc. SEC registration does not imply a certain level of skill or training. Brokerage and custody services are provided by DriveWealth LLC, an unaffiliated registered broker-dealer and member of FINRA/SIPC.",
+    "url": "https://www.alinea-invest.com/press/wealth-management-platform-alinea-secures-22-5-million-in-user-acquisition-financing-from-financial-services-firm-pvx-partners",
+    "pass": 3
+   },
+   {
+    "quote": "See our Form ADV Part 2A, Wrap Program Brochure, and Form CRS at www.alinea-invest.com/legal/home. For more on Allie, see AI Allie – Disclosures & Terms of Use at www.alinea-invest.com/legal/ai-allie-disclosures-terms-of-use.",
+    "url": "https://www.alinea-invest.com/press/wealth-management-platform-alinea-secures-22-5-million-in-user-acquisition-financing-from-financial-services-firm-pvx-partners",
+    "pass": 3
+   },
+   {
+    "quote": "Existing Privacy Settings Found",
+    "url": "https://www.alinea-invest.com/press/wealth-management-platform-alinea-secures-22-5-million-in-user-acquisition-financing-from-financial-services-firm-pvx-partners",
+    "pass": 3
+   },
+   {
+    "quote": "Edit Privacy Settings",
+    "url": "https://www.alinea-invest.com/press/wealth-management-platform-alinea-secures-22-5-million-in-user-acquisition-financing-from-financial-services-firm-pvx-partners",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@alinea-invest.com",
+    "url": "https://www.alinea-invest.com/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Alinea Invest — Next Gen Investing — Alinea Invest — Next Gen Investing Alinea Invest https://www.alinea-invest.com",
+    "url": "https://www.alinea-invest.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Alinea Invest の詐欺からどうやって抜け出せばいいの？ - Reddit — Alinea Invest の詐欺からどうやって抜け出せばいいの？ - Reddit Reddit https://www.reddit.com > personalfinance > comments > h...",
+    "url": "https://www.reddit.com/r/personalfinance/comments/1obo2u8/how_do_i_get_out_of_the_alinea_invest_scam/?tl=ja",
+    "pass": 3
+   },
+   {
+    "quote": "Alinea (@alineainvest) • Instagram photos and videos — Alinea (@alineainvest) • Instagram photos and videos Instagram https://www.instagram.com > alineain...",
+    "url": "https://www.instagram.com/alineainvest/",
+    "pass": 3
+   },
+   {
+    "quote": "Alinea Invest - LinkedIn — Alinea Invest - LinkedIn LinkedIn https://www.linkedin.com > alineainvest",
+    "url": "https://www.linkedin.com/company/alineainvest",
+    "pass": 3
+   },
+   {
+    "quote": "Fintech Alinea Invest Raises $10.4 Million For Gen Z ... - Forbes — Fintech Alinea Invest Raises $10.4 Million For Gen Z ... - Forbes Forbes https://www.forbes.com > ... > Fintech",
+    "url": "https://www.forbes.com/sites/nicolecasperson/2025/04/09/how-fintech-alinea-invest-used-storytelling-to-raise-104-million/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study : Learn How Alinea Invest Went From Zero To ... — Case Study : Learn How Alinea Invest Went From Zero To ... Substack https://f2f.substack.com > case-study-...",
+    "url": "https://f2f.substack.com/p/case-study-learn-how-alinea-invest",
+    "pass": 3
+   },
+   {
+    "quote": "Alinea Invest Crypto Case Study : 24/7 Trading for Gen Z ... — Alinea Invest Crypto Case Study : 24/7 Trading for Gen Z ... zerohash https://zerohash.com > alinea-invest",
+    "url": "https://zerohash.com/case-studies/alinea-invest",
+    "pass": 3
+   },
+   {
+    "quote": "Alinea Invest Secures $10.4 Million to Empower Gen Z ... — Alinea Invest Secures $10.4 Million to Empower Gen Z ... FinTech Weekly https://www.fintechweekly.com > news",
+    "url": "https://www.fintechweekly.com/news/alinea-invest-raises-10m-to-empower-gen-z-investors",
+    "pass": 3
+   },
+   {
+    "quote": "Alinea Secures $22.5 Million in User Acquisition Financing ... — Alinea Secures $22.5 Million in User Acquisition Financing ... Alinea Invest https://www.alinea-invest.com > press",
+    "url": "https://www.alinea-invest.com/press/wealth-management-platform-alinea-secures-22-5-million-in-user-acquisition-financing-from-financial-services-firm-pvx-partners",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "service also used by other financial applications. Plaid is not affiliated with Alinea, and its use by other",
+    "url": "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "pass": 3
+   },
+   {
+    "quote": "Alinea Invest Crypto Case Study: 24/7 Trading for Gen Z Investors | zerohash",
+    "url": "https://zerohash.com/case-studies/alinea-invest",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "The following data may be used to track you across apps and websites owned by other companies:",
+    "url": "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "pass": 3
+   },
+   {
+    "quote": "Alinea Invest — Alinea Secures $22.5 Million in User Acquisition Financing From PvX Partners",
+    "url": "https://www.alinea-invest.com/press/wealth-management-platform-alinea-secures-22-5-million-in-user-acquisition-financing-from-financial-services-firm-pvx-partners",
+    "pass": 3
+   },
+   {
+    "quote": "NEW YORK (February 4, 2026) – Alinea, a mobile investing app for first-time investors, announced today that it secured $22.5 million in user acquisition financing (UA) from financial services firm PvX Partners.",
+    "url": "https://www.alinea-invest.com/press/wealth-management-platform-alinea-secures-22-5-million-in-user-acquisition-financing-from-financial-services-firm-pvx-partners",
+    "pass": 3
+   },
+   {
+    "quote": "Alinea Invest, Inc. offers a mobile investing app. Investment advisory services are provided by Alinea Advisory Services LLC, an SEC-registered investment adviser and a wholly owned subsidiary of Alinea Invest, Inc. SEC registration does not imply a certain level of skill or training.",
+    "url": "https://www.alinea-invest.com/press/wealth-management-platform-alinea-secures-22-5-million-in-user-acquisition-financing-from-financial-services-firm-pvx-partners",
+    "pass": 3
+   },
+   {
+    "quote": "Advisory services are provided by Alinea Advisory Services LLC, an SEC-registered investment adviser and a wholly owned subsidiary of Alinea Invest, Inc. SEC registration does not imply a certain level of skill or training. Brokerage and custody services are provided by DriveWealth LLC, an unaffiliated registered broker-dealer and member of FINRA/SIPC.",
+    "url": "https://www.alinea-invest.com/press/wealth-management-platform-alinea-secures-22-5-million-in-user-acquisition-financing-from-financial-services-firm-pvx-partners",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Alinea (@alineainvest_) / X Alinea (@alineainvest_) / X X https://x.com > alineainvest_",
+    "url": "https://x.com/alineainvest_",
+    "pass": 3
+   },
+   {
+    "quote": "Alinea on X Alinea on X X https://x.com > @alineainvest_",
+    "url": "https://x.com/alineainvest_/status/2120560946464591984",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Alinea Invest - LinkedIn Alinea Invest - LinkedIn LinkedIn https://www.linkedin.com > alineainvest",
+    "url": "https://www.linkedin.com/company/alineainvest",
+    "pass": 3
+   },
+   {
+    "quote": "Gracie Wang - Alinea Invest - LinkedIn Gracie Wang - Alinea Invest - LinkedIn LinkedIn https://www.linkedin.com > graciezw...",
+    "url": "https://www.linkedin.com/in/graciezwang",
+    "pass": 3
+   },
+   {
+    "quote": "Jose Avila - Alinea Invest - LinkedIn Jose Avila - Alinea Invest - LinkedIn LinkedIn https://www.linkedin.com > ...",
+    "url": "https://www.linkedin.com/in/jose-avila-21b1b454",
+    "pass": 3
+   },
+   {
+    "quote": "Quinn Alfaro - Head of Data at Alinea Invest | LinkedIn Quinn Alfaro - Head of Data at Alinea Invest | LinkedIn LinkedIn https://www.linkedin.com > ...",
+    "url": "https://www.linkedin.com/in/quinn-alfaro-04034b176",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "We build personalized investing portfolios for you. Download ... We build personalized investing portfolios for you. Download ... Facebook https://www.facebook.com > ... > Alinea > Videos",
+    "url": "https://www.facebook.com/alineainvest/videos/investing-made-simple/3219455338254989/",
+    "pass": 3
+   },
+   {
+    "quote": "Stop thinking about investing . Just start with Alinea . | Alinea Stop thinking about investing . Just start with Alinea . | Alinea Facebook https://www.facebook.com > ... > Alinea > Videos",
+    "url": "https://www.facebook.com/alineainvest/videos/investing-made-simple/1513412384009114/",
+    "pass": 3
+   },
+   {
+    "quote": "Stop thinking about investing . Just start with Alinea . - Facebook Stop thinking about investing . Just start with Alinea . - Facebook Facebook https://www.facebook.com > alineainvest > posts > stop-th...",
+    "url": "https://www.facebook.com/alineainvest/posts/stop-thinking-about-investing-just-start-with-alinea/1760592776007009/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.alinea-invest.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.alinea-invest.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blog-ja.allganize.ai/casestudy_nomura2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aswbe.ana.co.jp/webapps/exchange/involuntary-completed",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://startuplog.com/n/n1bc07c129042?gs=c8715f735aa07482dce0bd2bf94b7458",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/personalfinance/comments/1obo2u8/how_do_i_get_out_of_the_alinea_invest_scam/?tl=ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.alinea-invest.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/ext_images/_Reports/02/2021/d217e4717752cffe/space_eu_2021.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.folk.app/ja/angel-investors/consumer-angel-investors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.alinea-invest.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/alineainvest/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/alineainvest",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://f2f.substack.com/p/case-study-learn-how-alinea-invest",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://zerohash.com/case-studies/alinea-invest",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://massive.com/blog/case-study-how-alinea-scaled-to-126m-requests-a-month-with-massive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alinea-partners.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.alinea-invest.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alinea-partners.com/channel-development-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://optimized-marketing.com/harnessing-ai-for-gen-z-investing-alineas-innovative-approach/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/nicole-casperson-0820a5133_exclusive-alinea-invest-just-raised-a-104m-activity-7315707579702083584-i3uE",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.forbes.com/sites/nicolecasperson/2025/04/09/how-fintech-alinea-invest-used-storytelling-to-raise-104-million/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/alinea/__6J6cNE51Za0y6MlSJ-Cf46QJ5qNJ5X6zhpMHQk9ehyc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.alinea-invest.com/press/wealth-management-platform-alinea-secures-22-5-million-in-user-acquisition-financing-from-financial-services-firm-pvx-partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/alineainvest_",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/alineainvest_/status/2120560946464591984",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/alineainvest",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/graciezwang",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/jose-avila-21b1b454",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/quinn-alfaro-04034b176",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/alineainvest/videos/investing-made-simple/3219455338254989/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/alineainvest/videos/investing-made-simple/1513412384009114/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/alineainvest/posts/stop-thinking-about-investing-just-start-with-alinea/1760592776007009/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/alineainvest_",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Alinea Invest 日本 導入",
+   "results": [
+    "https://www.alinea-invest.com/",
+    "https://blog-ja.allganize.ai/casestudy_nomura2/",
+    "https://aswbe.ana.co.jp/webapps/exchange/involuntary-completed",
+    "https://startuplog.com/n/n1bc07c129042",
+    "https://www.nomura.co.jp/wealthstyle/article/0752/",
+    "https://play.google.com/store/apps/details?id=com.ilinkinvestment.nihonkabuai",
+    "https://jp.allianzgi.com/ja-jp/jp-insights/outlook-and-commentary/rise-of-generative-ai",
+    "https://www.alternabank.jp/",
+    "https://diamond.jp/articles/-/336846",
+    "https://ainiche.net/ja/tools/alinea"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Alinea Invest 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.reddit.com/r/personalfinance/comments/1obo2u8/how_do_i_get_out_of_the_alinea_invest_scam/?tl=ja",
+    "https://www.alinea-invest.com/",
+    "https://www.jetro.go.jp/ext_images/_Reports/02/2021/d217e4717752cffe/space_eu_2021.pdf",
+    "https://www.folk.app/ja/angel-investors/consumer-angel-investors",
+    "https://service.onecareer.jp/saiyo-ultra-camp-2026/kyoto/",
+    "https://jp.linkedin.com/in/shinyutawada",
+    "https://note.com/tck/n/n95812964bcbb",
+    "https://www.scribd.com/document/920391971/%E5%95%86%E4%B8%9A%E6%A8%A1%E5%BC%8F2-0%E5%9B%BE%E9%89%B4-%E5%BF%85%E7%9C%8B",
+    "https://jp.allianzgi.com/ja-jp/our-firm/aboutus",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Alinea Invest Japan",
+   "results": [
+    "https://www.alinea-invest.com/",
+    "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "https://www.instagram.com/alineainvest/",
+    "https://www.linkedin.com/company/alineainvest",
+    "https://www.forbes.com/sites/nicolecasperson/2025/04/09/how-fintech-alinea-invest-used-storytelling-to-raise-104-million/",
+    "https://www.ycombinator.com/companies/alinea",
+    "https://www.facebook.com/alineainvest/",
+    "https://www.fintechweekly.com/news/alinea-invest-raises-10m-to-empower-gen-z-investors",
+    "https://www.trustpilot.com/review/www.alinea-invest.com",
+    "https://jp.linkedin.com/company/alineainvest"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Alinea Invest manufacturing customer case study",
+   "results": [
+    "https://f2f.substack.com/p/case-study-learn-how-alinea-invest",
+    "https://zerohash.com/case-studies/alinea-invest",
+    "https://massive.com/blog/case-study-how-alinea-scaled-to-126m-requests-a-month-with-massive/",
+    "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "https://www.alinea-invest.com/",
+    "https://ads.tiktok.com/business/ja/inspiration/alinea-smart-plus-app-campaigns",
+    "https://www.nowsecure.com/marc-app/alinea-personalized-investing-ios/",
+    "https://www.fintechfutures.com/wealthtech/alinea-invest-scores-22-5m-in-user-acquisition-financing",
+    "https://www.linkedin.com/company/alineainvest",
+    "https://www.casestudies.com/company/txt-retail/case-study/alinea-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Alinea Invest white label OR reseller OR partner program",
+   "results": [
+    "https://alinea-partners.com/",
+    "https://www.alinea-invest.com/",
+    "https://alinea-partners.com/channel-development-programs/",
+    "https://optimized-marketing.com/harnessing-ai-for-gen-z-investing-alineas-innovative-approach/",
+    "https://www.fintechweekly.com/news/alinea-invest-raises-10m-to-empower-gen-z-investors",
+    "https://www.forbes.com/sites/nicolecasperson/2025/04/09/how-fintech-alinea-invest-used-storytelling-to-raise-104-million/",
+    "https://www.youtube.com/watch?v=PPJoOnT0_Fs",
+    "https://www.alineacf.co.uk/services",
+    "https://www.linkedin.com/company/alineainvest",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Alinea Invest founded funding employees revenue",
+   "results": [
+    "https://www.linkedin.com/posts/nicole-casperson-0820a5133_exclusive-alinea-invest-just-raised-a-104m-activity-7315707579702083584-i3uE",
+    "https://www.forbes.com/sites/nicolecasperson/2025/04/09/how-fintech-alinea-invest-used-storytelling-to-raise-104-million/",
+    "https://tracxn.com/d/companies/alinea/__6J6cNE51Za0y6MlSJ-Cf46QJ5qNJ5X6zhpMHQk9ehyc",
+    "https://www.alinea-invest.com/press/wealth-management-platform-alinea-secures-22-5-million-in-user-acquisition-financing-from-financial-services-firm-pvx-partners",
+    "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "https://www.crunchbase.com/organization/alinea-34ff",
+    "https://www.ycombinator.com/companies/alinea",
+    "https://www.youtube.com/watch?v=AEanuLfL_s4",
+    "https://www.extruct.ai/hub/alinea-invest-com/",
+    "https://prospeo.io/c/alinea-invest-revenue"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Alinea Invest",
+   "results": [
+    "https://note.com/ukyousan/n/n145534ab4e57?hl=en",
+    "https://note.com/yuzu_milk_ice/n/ndfdda7e8551d",
+    "https://note.com/travelingfoodlab/n/na20bde1035de?hl=en",
+    "https://note.com/joho_no_todai/n/n54ee2ed7ac09?hl=en",
+    "https://note.com/toshironagano/n/n9fcd83b9be12?hl=en",
+    "https://note.com/cocomi3/n/n4e5194346a85?hl=en",
+    "https://note.com/futoshi_yamazoe/n/n7f782b5fe7b0?hl=en",
+    "https://note.com/chikahitujiya/n/n11f03a9ebbd1?hl=en",
+    "https://note.com/lafee/n/n7e5edf81063a?hl=en",
+    "https://note.com/chikahitujiya/n/na572a7c1d9da?hl=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com Alinea Invest",
+   "results": [
+    "https://x.com/alineainvest_",
+    "https://x.com/eve_halimi",
+    "https://x.com/ankurnagpal/status/2120564005869879468",
+    "https://x.com/alineainvest_/status/2120560946464591984",
+    "https://x.com/ankurnagpal",
+    "https://x.com/alineaanalytics",
+    "https://x.com/avlok",
+    "https://x.com/Alinea_Ideas",
+    "https://x.com/superhys/status/2098098655613817142",
+    "https://x.com/Sheets24K"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com Alinea Invest",
+   "results": [
+    "https://www.linkedin.com/company/alineainvest",
+    "https://www.linkedin.com/in/graciezwang",
+    "https://www.linkedin.com/in/jose-avila-21b1b454",
+    "https://www.linkedin.com/in/quinn-alfaro-04034b176",
+    "https://www.linkedin.com/posts/nicole-casperson-0820a5133_exclusive-alinea-invest-just-raised-a-104m-activity-7315707579702083584-i3uE",
+    "https://www.linkedin.com/in/anam-lakhani-443032134",
+    "https://www.linkedin.com/jobs/view/director-growth-creative-at-alinea-invest-4467800546",
+    "https://www.linkedin.com/posts/daniel-nissenbaum_after-four-incredible-years-as-cto-and-co-founder-activity-7378453065886240769-Kjcj",
+    "https://www.linkedin.com/jobs/view/founding-ai-engineer-at-alinea-invest-4381636424",
+    "https://www.linkedin.com/posts/y-combinator_alinea-invest-has-raised-104-million-in-activity-7315773014678114304-pzBs"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Alinea Invest",
+   "results": [
+    "https://www.facebook.com/alineainvest/",
+    "https://www.facebook.com/alineainvest/videos/investing-made-simple/3219455338254989/",
+    "https://www.facebook.com/alineainvest/videos/investing-made-simple/1513412384009114/",
+    "https://www.facebook.com/alineainvest/posts/stop-thinking-about-investing-just-start-with-alinea/1760592776007009/",
+    "https://www.facebook.com/alineainvest/videos/no-charts-no-stressjust-simple-investing-get-started-with-alinea-today/1662827148896749/",
+    "https://www.facebook.com/alineainvest/videos/you-dont-need-another-investing-app-you-need-the-right-one-thats-alinea-alineaap/2626092957786700/",
+    "https://www.facebook.com/alineainvest/videos/you-dont-need-to-know-everything-to-make-a-good-choice-you-just-need-to-start/3262636490748592/",
+    "https://www.facebook.com/alineainvest/posts/stop-thinking-about-investing-just-start-with-alinea/1760657509333869/",
+    "https://www.facebook.com/61583111032336/",
+    "https://www.facebook.com/p/Alinea-Your-AI-Investing-Companion-61583111032336/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Alinea Invest note 社長",
+   "results": [
+    "https://www.alinea-invest.com/legal/alinea-invest-inc-mobile-messaging-terms-and-conditions",
+    "https://www.acorns.com/learn/investing/acorns-vs-alinea/",
+    "https://www.forbes.com/sites/nicolecasperson/2025/04/09/how-fintech-alinea-invest-used-storytelling-to-raise-104-million/",
+    "https://www.businessinsider.com/personal-finance/gen-zalinea-founder-explains-how-to-connect-with-investors-2026-4",
+    "https://finance.yahoo.com/video/alinea-helping-gen-z-started-100000839.html",
+    "https://www.youtube.com/watch?v=lKBMAkkiU-c",
+    "https://www.instagram.com/alineainvest/",
+    "https://foundersx.com/news/alinea-invest-co-founders-featured-on-forbes-30-under-30",
+    "https://schedule.sxsw.com/2026/contributors/2238778",
+    "https://www.alinea-invest.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Alinea Invest X 投稿",
+   "results": [
+    "https://www.alinea-invest.com/",
+    "https://apps.apple.com/us/app/alinea-automated-investing/id1554623825",
+    "https://x.com/alineainvest_",
+    "https://www.fintechweekly.com/news/alinea-invest-raises-10m-to-empower-gen-z-investors",
+    "https://www.instagram.com/alineainvest/",
+    "https://www.facebook.com/alineainvest/videos/you-dont-need-another-investing-app-you-need-the-right-one-thats-alinea-alineaap/2626092957786700/",
+    "https://finance.yahoo.com/video/alinea-helping-gen-z-started-100000839.html",
+    "https://www.forbes.com/sites/frederickdaso/2021/04/05/alinea-invest-a-y-combinator-fintech-startup-empowers-gen-zers-to-invest-in-the-stock-market/",
+    "https://www.fintechfutures.com/wealthtech/alinea-invest-scores-22-5m-in-user-acquisition-financing",
+    "https://www.alinea-invest.com/press"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）"
+ }
+}

@@ -1,0 +1,966 @@
+{
+ "name": "Buildtrayd",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T08:09:28.969952+00:00",
+ "official_url": "https://www.buildtrayd.com/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/trayd-construction-payroll-hr-compliance-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$7,000,000",
+    "url": "https://prospeo.io/c/trayd-construction-payroll-hr-compliance-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Manhattan, New York, United States",
+    "url": "https://prospeo.io/c/trayd-construction-payroll-hr-compliance-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2021",
+    "url": "https://prospeo.io/c/trayd-construction-payroll-hr-compliance-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Built for union & prevailing wage",
+    "url": "https://www.buildtrayd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "You'll always know Trayd's true cost upfront. We offer transparent pricing for the complete suite of tools needed to run compliant payroll.",
+    "url": "https://www.buildtrayd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Manager, Workforce Development, Tompkins Excavating",
+    "url": "https://www.buildtrayd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Construction tech leaders highlight how AI can improve tracking, reduce scope surprises.",
+    "url": "https://www.buildtrayd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "After auditing 19 construction projects over three years…",
+    "url": "https://www.buildtrayd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "What Is Prevailing Wage?",
+    "url": "https://www.buildtrayd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "What is Real Property Tax Law § 485-x?",
+    "url": "https://www.buildtrayd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A deep dive into the Affordable Neighborhoods for New Yorkers (ANNY) tax incentive program.",
+    "url": "https://www.buildtrayd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sign up for our product updates newsletter.",
+    "url": "https://www.buildtrayd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Tompkins Excavating scaled jobsite operations by 40% while keeping back-office headcount flat — all with faster payroll approvals and streamlined reporting.",
+    "url": "https://www.buildtrayd.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "How a Multi-State Structural Contractor Cut Payroll Processing Time by 97%",
+    "url": "https://www.buildtrayd.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Titan Structural Group reduced weekly payroll and reporting from 40+ hours to 1 hour a week — while supporting multi-union, multi-state infrastructure and federal projects with real-time job costing and automated certified reporting.",
+    "url": "https://www.buildtrayd.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Sign up for our product updates newsletter.",
+    "url": "https://www.buildtrayd.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "still running on spreadsheets, legacy payroll systems, and manual back-office processes.",
+    "url": "https://www.buildtrayd.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Business Development Representative",
+    "url": "https://www.buildtrayd.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Sign up for our product updates newsletter.",
+    "url": "https://www.buildtrayd.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "How a Multi-State Structural Contractor Cut Payroll Processing Time by 97%",
+    "url": "https://www.buildtrayd.com/case-studies/titan",
+    "pass": 1
+   },
+   {
+    "quote": "Titan Structural Group reduced weekly payroll and reporting from 40+ hours to 1 hour a week — while supporting multi-union, multi-state infrastructure and federal projects with real-time job costing and automated certified reporting.",
+    "url": "https://www.buildtrayd.com/case-studies/titan",
+    "pass": 1
+   },
+   {
+    "quote": "is a multi-trade contractor operating across Virginia and neighboring states, supporting large-scale infrastructure and federal projects. Their portfolio includes",
+    "url": "https://www.buildtrayd.com/case-studies/titan",
+    "pass": 1
+   },
+   {
+    "quote": "(including Local 7, Local 28, and DC51), with crews ranging from just a few workers to more than 40 on a single project. Every job demands strict certified payroll reporting, precise union wage compliance, and clear visibility into labor costs.",
+    "url": "https://www.buildtrayd.com/case-studies/titan",
+    "pass": 1
+   },
+   {
+    "quote": "\"We started with Trayd when we had just three workers in the field. Today, we’re 42 union employees strong and Trayd has been a major driver of that growth. Payroll and reporting once took over 40 hours every week. Now, our entire back office runs in under an hour, freeing us to focus on growth, operations, and better project execution.\"",
+    "url": "https://www.buildtrayd.com/case-studies/titan",
+    "pass": 1
+   },
+   {
+    "quote": "With labor representing the majority of back-office spend, delayed and fragmented data made it difficult to understand project performance and nearly impossible to make proactive decisions.",
+    "url": "https://www.buildtrayd.com/case-studies/titan",
+    "pass": 1
+   },
+   {
+    "quote": "Improve job-level tracking",
+    "url": "https://www.buildtrayd.com/case-studies/titan",
+    "pass": 1
+   },
+   {
+    "quote": "Eliminate manual processes",
+    "url": "https://www.buildtrayd.com/case-studies/titan",
+    "pass": 1
+   },
+   {
+    "quote": "Scale with increasingly complex projects",
+    "url": "https://www.buildtrayd.com/case-studies/titan",
+    "pass": 1
+   },
+   {
+    "quote": "Titan implemented Trayd to replace spreadsheets and disconnected tools, consolidating payroll, compliance, and reporting into a single system.",
+    "url": "https://www.buildtrayd.com/case-studies/titan",
+    "pass": 1
+   },
+   {
+    "quote": "Project-level labor tracking",
+    "url": "https://www.buildtrayd.com/case-studies/titan",
+    "pass": 1
+   },
+   {
+    "quote": "The operational impact was immediate. What previously required more than 40 hours per week across payroll and reporting now takes approximately one hour.",
+    "url": "https://www.buildtrayd.com/case-studies/titan",
+    "pass": 1
+   },
+   {
+    "quote": "Simplified tracking across multi-state, multi-trade projects",
+    "url": "https://www.buildtrayd.com/case-studies/titan",
+    "pass": 1
+   },
+   {
+    "quote": "Sign up for our product updates newsletter.",
+    "url": "https://www.buildtrayd.com/case-studies/titan",
+    "pass": 1
+   },
+   {
+    "quote": "Automated prevailing wage calculations and overrides",
+    "url": "https://www.buildtrayd.com/case-studies/boston",
+    "pass": 1
+   },
+   {
+    "quote": "Ease of use for project-based field employees",
+    "url": "https://www.buildtrayd.com/case-studies/boston",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time labor visibility by project and cost code",
+    "url": "https://www.buildtrayd.com/case-studies/boston",
+    "pass": 1
+   },
+   {
+    "quote": "Certified payroll reports produced automatically, minimizing compliance risk",
+    "url": "https://www.buildtrayd.com/case-studies/boston",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time labor data improved oversight of job costs",
+    "url": "https://www.buildtrayd.com/case-studies/boston",
+    "pass": 1
+   },
+   {
+    "quote": "Consolidated back-office system prepared MOCC for future ERP integration",
+    "url": "https://www.buildtrayd.com/case-studies/boston",
+    "pass": 1
+   },
+   {
+    "quote": "Sign up for our product updates newsletter.",
+    "url": "https://www.buildtrayd.com/case-studies/boston",
+    "pass": 1
+   },
+   {
+    "quote": "Tompkins Excavating scaled jobsite operations by 40% while keeping back-office headcount flat — all with faster payroll approvals and streamlined reporting.",
+    "url": "https://www.buildtrayd.com/case-studies/nystate",
+    "pass": 1
+   },
+   {
+    "quote": "certified MWBE (Minority- and Women-Owned Business Enterprise)",
+    "url": "https://www.buildtrayd.com/case-studies/nystate",
+    "pass": 1
+   },
+   {
+    "quote": "serving commercial, municipal, and residential clients throughout the Hudson Valley for over four decades. Founded originally as a landscaping company, it expanded into full excavation, site infrastructure, utilities, grading, and mass earthwork projects across Westchester, Putnam, Rockland, Orange, and Dutchess Counties.",
+    "url": "https://www.buildtrayd.com/case-studies/nystate",
+    "pass": 1
+   },
+   {
+    "quote": "Standardized workflows and improved field adoption reduced administrative friction while supporting continued growth.",
+    "url": "https://www.buildtrayd.com/case-studies/nystate",
+    "pass": 1
+   },
+   {
+    "quote": "As Tompkins Excavating expanded its New York public-sector work, certified payroll and prevailing wage requirements increased administrative strain.",
+    "url": "https://www.buildtrayd.com/case-studies/nystate",
+    "pass": 1
+   },
+   {
+    "quote": "Legacy tools like ExakTime and Paychex created fragmented workflows and offered limited language support for field crews, leading to manual corrections and approval delays. Leadership needed to support a growing, multilingual workforce across more jobsites—without adding back-office headcount or increasing compliance risk.",
+    "url": "https://www.buildtrayd.com/case-studies/nystate",
+    "pass": 1
+   },
+   {
+    "quote": "Tompkins Excavating updated its back-office operations to better support continued growth across New York public-sector projects. Core capabilities included:",
+    "url": "https://www.buildtrayd.com/case-studies/nystate",
+    "pass": 1
+   },
+   {
+    "quote": "Multilingual time entry, supporting their workforce language plus eight additional languages",
+    "url": "https://www.buildtrayd.com/case-studies/nystate",
+    "pass": 1
+   },
+   {
+    "quote": "Automated certified payroll and prevailing wage calculations for NY public-sector work",
+    "url": "https://www.buildtrayd.com/case-studies/nystate",
+    "pass": 1
+   },
+   {
+    "quote": "Streamlined payroll approvals with real-time visibility",
+    "url": "https://www.buildtrayd.com/case-studies/nystate",
+    "pass": 1
+   },
+   {
+    "quote": "Weekly payroll approval time dropped by",
+    "url": "https://www.buildtrayd.com/case-studies/nystate",
+    "pass": 1
+   },
+   {
+    "quote": ", shrinking a full-day process to just a few hours",
+    "url": "https://www.buildtrayd.com/case-studies/nystate",
+    "pass": 1
+   },
+   {
+    "quote": "Sign up for our product updates newsletter.",
+    "url": "https://www.buildtrayd.com/case-studies/nystate",
+    "pass": 1
+   },
+   {
+    "quote": "For trade contractors managing 50 or 500 field employees, the payroll process touches almost every part of the business, from field operations to compliance to job costing. Getting each step right protects your margins, keeps your crews paid accurately, and prevents the compliance violations that can cost thousands. Here's how to do construction payroll from start to finish.",
+    "url": "https://www.buildtrayd.com/blog/how-to-do-payroll-for-a-construction-company",
+    "pass": 1
+   },
+   {
+    "quote": "Accurate payroll starts with accurate time data. Every hour needs to be tagged to the right worker, the right project, and the right classification before it reaches the office.",
+    "url": "https://www.buildtrayd.com/blog/how-to-do-payroll-for-a-construction-company",
+    "pass": 1
+   },
+   {
+    "quote": "The project or job site where the work was performed",
+    "url": "https://www.buildtrayd.com/blog/how-to-do-payroll-for-a-construction-company",
+    "pass": 1
+   },
+   {
+    "quote": "The worker's classification (laborer, journeyman, foreman, apprentice) for that specific shift",
+    "url": "https://www.buildtrayd.com/blog/how-to-do-payroll-for-a-construction-company",
+    "pass": 1
+   },
+   {
+    "quote": "that captures clock-in/out data on a mobile device, with project and classification tagging at the point of entry, eliminates the rounding, misattribution, and missing detail that paper creates.",
+    "url": "https://www.buildtrayd.com/blog/how-to-do-payroll-for-a-construction-company",
+    "pass": 1
+   },
+   {
+    "quote": "Foreman Review and Approval",
+    "url": "https://www.buildtrayd.com/blog/how-to-do-payroll-for-a-construction-company",
+    "pass": 1
+   },
+   {
+    "quote": "Time data should be reviewed and approved daily, not weekly. A ​",
+    "url": "https://www.buildtrayd.com/blog/how-to-do-payroll-for-a-construction-company",
+    "pass": 1
+   },
+   {
+    "quote": "that lets supervisors verify crew hours each day catches discrepancies while the information is still fresh. Approving five days of crew time from memory on Friday afternoon is guessing, not verifying.",
+    "url": "https://www.buildtrayd.com/blog/how-to-do-payroll-for-a-construction-company",
+    "pass": 1
+   },
+   {
+    "quote": "Once approved hours reach the office, the ​",
+    "url": "https://www.buildtrayd.com/blog/how-to-do-payroll-for-a-construction-company",
+    "pass": 1
+   },
+   {
+    "quote": "Base classification rate: Each trade and classification carries a defined wage. A journeyman electrician earns a different rate than an apprentice or a foreman.",
+    "url": "https://www.buildtrayd.com/blog/how-to-do-payroll-for-a-construction-company",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Used and trusted by hundreds of contractors across trades",
+    "url": "https://www.buildtrayd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Tompkins Excavating Case Study: Certified Payroll | Trayd",
+    "url": "https://www.buildtrayd.com/case-studies/nystate",
+    "pass": 1
+   },
+   {
+    "quote": "Classifying a skilled tradesperson at a lower wage classification, or classifying a W-2 employee as a ​",
+    "url": "https://www.buildtrayd.com/blog/how-to-do-payroll-for-a-construction-company",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "“We started with 3 employees and are at 42 today. Trayd has been a major driver of our growth.”",
+    "url": "https://www.buildtrayd.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"We started with Trayd when we had just three workers in the field. Today, we’re 42 union employees strong and Trayd has been a major driver of that growth. Payroll and reporting once took over 40 hours every week. Now, our entire back office runs in under an hour, freeing us to focus on growth, operations, and better project execution.\"",
+    "url": "https://www.buildtrayd.com/case-studies/titan",
+    "pass": 1
+   },
+   {
+    "quote": "Ease of use for project-based field employees",
+    "url": "https://www.buildtrayd.com/case-studies/boston",
+    "pass": 1
+   },
+   {
+    "quote": "For trade contractors managing 50 or 500 field employees, the payroll process touches almost every part of the business, from field operations to compliance to job costing. Getting each step right protects your margins, keeps your crews paid accurately, and prevents the compliance violations that can cost thousands. Here's how to do construction payroll from start to finish.",
+    "url": "https://www.buildtrayd.com/blog/how-to-do-payroll-for-a-construction-company",
+    "pass": 1
+   },
+   {
+    "quote": "Base classification rate: Each trade and classification carries a defined wage. A journeyman electrician earns a different rate than an apprentice or a foreman.",
+    "url": "https://www.buildtrayd.com/blog/how-to-do-payroll-for-a-construction-company",
+    "pass": 1
+   },
+   {
+    "quote": "Union dues (for union employees), calculated per the local's specific method",
+    "url": "https://www.buildtrayd.com/blog/how-to-do-payroll-for-a-construction-company",
+    "pass": 1
+   },
+   {
+    "quote": "Annual returns (Form 940 for FUTA, W-2s for employees, 1099s for contractors) are due in January/February",
+    "url": "https://www.buildtrayd.com/blog/how-to-do-payroll-for-a-construction-company",
+    "pass": 1
+   },
+   {
+    "quote": "Running payroll on Thursday from timesheets submitted the previous Friday means the data is nearly a week old. Late-arriving corrections, missed hours, and forgotten project changes all get baked into the pay run. Daily time capture and approval shortens the gap between field activity and payroll data.",
+    "url": "https://www.buildtrayd.com/blog/how-to-do-payroll-for-a-construction-company",
+    "pass": 1
+   },
+   {
+    "quote": "How does construction payroll processing work for both field and office employees?",
+    "url": "https://www.buildtrayd.com/blog/how-to-do-payroll-for-a-construction-company",
+    "pass": 1
+   },
+   {
+    "quote": "Trayd Revenue 2024: $1.5M Est.",
+    "url": "https://getlatka.com/companies/buildtrayd.com",
+    "pass": 3
+   },
+   {
+    "quote": "Trayd has not published its revenue. GetLatka estimates it at about $1.5M a year (June 2024).",
+    "url": "https://getlatka.com/companies/buildtrayd.com",
+    "pass": 3
+   },
+   {
+    "quote": "Trayd CEO, founders & employees",
+    "url": "https://getlatka.com/companies/buildtrayd.com",
+    "pass": 3
+   },
+   {
+    "quote": "Anna Berger founded Trayd in 2022 and runs it as CEO. Trayd had 4–10 employees (June 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/buildtrayd.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is Trayd's revenue?",
+    "url": "https://getlatka.com/companies/buildtrayd.com",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Trayd's revenue at about",
+    "url": "https://getlatka.com/companies/buildtrayd.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Trayd have?",
+    "url": "https://getlatka.com/companies/buildtrayd.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/buildtrayd.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/buildtrayd.com",
+    "pass": 3
+   },
+   {
+    "quote": "Trayd: Construction Payroll, HR, & Compliance Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/trayd-construction-payroll-hr-compliance-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Trayd: Construction Payroll, HR, & Compliance Revenue",
+    "url": "https://prospeo.io/c/trayd-construction-payroll-hr-compliance-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Trayd: Construction Payroll, HR, & Compliance",
+    "url": "https://prospeo.io/c/trayd-construction-payroll-hr-compliance-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/trayd-construction-payroll-hr-compliance-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/trayd-construction-payroll-hr-compliance-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/trayd-construction-payroll-hr-compliance-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Trayd: Construction Payroll, HR, & Compliance?",
+    "url": "https://prospeo.io/c/trayd-construction-payroll-hr-compliance-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Trayd: Construction Payroll, HR, & Compliance generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/trayd-construction-payroll-hr-compliance-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/trayd-construction-payroll-hr-compliance-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/trayd-construction-payroll-hr-compliance-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Trayd: Construction Payroll, HR, & Compliance have?",
+    "url": "https://prospeo.io/c/trayd-construction-payroll-hr-compliance-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/trayd-construction-payroll-hr-compliance-revenue",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Standardized compliance reporting for audits and agencies",
+    "url": "https://www.buildtrayd.com/case-studies/nystate",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Traydの資金調達・投資家情報 | 海外スタートアップ | FIRST CVC — 出典・生成情報 本ページの企業情報は、公式サイト（https://buildtrayd.com）および公開情報（報道・プレスリリース等）をもとにAIが調査・要約したものです。 内容の正確性については公式サイト・出典をご確認ください。",
+    "url": "https://www.firstcvc.jp/global/buildtrayd.com",
+    "pass": 3
+   },
+   {
+    "quote": "Meet the Team Building Trayd | Trayd - buildtrayd.com — We strive for excellence in customer support. Construction payroll and compliance. 'Trayd is built by Anna Berger and Cara Kessler, backed by construction-industry experience and engineering depth. Meet the team.",
+    "url": "https://www.buildtrayd.com/people",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/trayd-construction-payroll-hr-compliance-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "@tough_leaf Payroll is one of the most complex aspects of ... BuildTrayd (Trayd). 1 likes 0 replies. @tough_leaf Payroll is one of the most complex aspects of construction. Prevailing wage. Certified Payroll. Union. Multi-state. Multi-trade. The contractors doing this work deserve systems that actually simplify the process.",
+    "url": "https://x.com/BuildTrayd/status/2060062152883372329",
+    "pass": 3
+   },
+   {
+    "quote": "Trayd is an all-in-one system for payroll, HR, and compliance ... BuildTrayd (Trayd). 1 likes 0 replies. Trayd is an all-in-one system for payroll, HR, and compliance— where AI reduces manual work and increases accuracy. Less time on corrections. More time on the business. 💪",
+    "url": "https://x.com/BuildTrayd/status/2052384771339104348",
+    "pass": 3
+   },
+   {
+    "quote": "Union payroll isn’t complicated because of the work. It’s ... BuildTrayd (Trayd). 1 likes 1 replies. Union payroll isn’t complicated because of the work. It’s complicated because of everything around it. - Wage cards that change mid-period - Benefits remittance across multiple locals - Certified payroll every single pay cycle This is where most systems break. Trayd doesn’t.",
+    "url": "https://x.com/BuildTrayd/status/2051654723346804852",
+    "pass": 3
+   },
+   {
+    "quote": "@BuildTrayd | X The latest posts from @BuildTrayd",
+    "url": "https://x.com/BuildTrayd",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Trayd: Construction Payroll & Accounting | LinkedIn Website www.buildtrayd.com External link for Trayd: Construction Payroll & Accounting",
+    "url": "https://www.linkedin.com/company/traydinc",
+    "pass": 3
+   },
+   {
+    "quote": "Anna Berger - Founder & CEO @ Trayd: Construction Payroll ...BuildTrade Solutions Limited - LinkedInSteve Hamnett - Managing Director, BuildTrade Solutions ...Ma Rowena Corpuz - BUILDTRADE VENTURES CORP | LinkedInKoh hansen - Sales Manager at Buildtrade Plus Trading | LinkedInBuildtrayd Jobs in United States (2,000+ Open Roles) | LinkedIn About 2x tech founder currently building Trayd, the all-in-",
+    "url": "https://www.linkedin.com/in/annajberger",
+    "pass": 3
+   },
+   {
+    "quote": "Steve Hamnett - Managing Director, BuildTrade Solutions ...Ma Rowena Corpuz - BUILDTRADE VENTURES CORP | LinkedInKoh hansen - Sales Manager at Buildtrade Plus Trading | LinkedInBuildtrayd Jobs in United States (2,000+ Open Roles) | LinkedIn Managing Director, BuildTrade Solutions · Experience: BuildTrade Solutions Limited · Education: Princethorpe College · Location: Oldbury · 500+ connections on ",
+    "url": "https://uk.linkedin.com/in/steve-hamnett-b19134258",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.buildtrayd.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.buildtrayd.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.buildtrayd.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.buildtrayd.com/case-studies/titan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.buildtrayd.com/case-studies/boston",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.buildtrayd.com/case-studies/nystate",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.buildtrayd.com/blog/how-to-do-payroll-for-a-construction-company",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.firstcvc.jp/global/buildtrayd.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hiro_kamishimo/n/nf63f680817cc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://service.buildee.jp/customer/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkhashi.com/blogs/detail/145/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sidebizz.net/blog/agent/general-agency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japan-build.jp/hub/ja-jp.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japan-build.jp/tokyo/ja-jp/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trane.com/commercial/north-america/us/en/about-us/newsroom/case-studies.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/buildtrayd.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/trayd-construction-payroll-hr-compliance-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.owler.com/company/buildtrayd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/trayd/__LBzZfOlQqIrzYgPg0eBSbEFAj6mSFnSAkgnwF4bjbr8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BuildTrayd/status/2060062152883372329",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BuildTrayd/status/2052384771339104348",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BuildTrayd/status/2051654723346804852",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/traydinc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/annajberger",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/steve-hamnett-b19134258",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BuildTrayd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BuildTrayd/status/2052384771339104348",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BuildTrayd/status/2051654723346804852",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BuildTrayd/status/2060062152883372329",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Buildtrayd 日本 導入",
+   "results": [
+    "https://www.firstcvc.jp/global/buildtrayd.com",
+    "https://www.buildtrayd.com/",
+    "https://note.com/hiro_kamishimo/n/nf63f680817cc",
+    "https://service.buildee.jp/customer/case/",
+    "https://www.buildtrayd.com/products/accounting",
+    "https://buildtray.com/",
+    "https://car.watch.impress.co.jp/docs/news/2153280.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Buildtrayd 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://www.sidebizz.net/blog/agent/general-agency/",
+    "https://www.buildtrayd.com/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://brady.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Buildtrayd Japan",
+   "results": [
+    "https://www.japan-build.jp/hub/ja-jp.html",
+    "https://www.japan-build.jp/tokyo/ja-jp/about.html",
+    "https://www.buildtrayd.com/",
+    "https://www.buildtrayd.com/products/scheduling/construction-crew-scheduling",
+    "https://www.buildtrayd.com/products/accounting",
+    "https://buildtray.com/",
+    "https://www.buildtrayd.com/products/payroll/construction-payroll"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Buildtrayd manufacturing customer case study",
+   "results": [
+    "https://www.trane.com/commercial/north-america/us/en/about-us/newsroom/case-studies.html",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.buildtrayd.com/people",
+    "https://www.buildtrayd.com/case-studies",
+    "https://www.buildtrayd.com/payroll",
+    "https://www.buildtrayd.com/",
+    "https://www.buildtrayd.com/reporting"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Buildtrayd white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.buildtrayd.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Buildtrayd founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/buildtrayd.com",
+    "https://prospeo.io/c/trayd-construction-payroll-hr-compliance-revenue",
+    "https://www.owler.com/company/buildtrayd",
+    "https://tracxn.com/d/companies/trayd/__LBzZfOlQqIrzYgPg0eBSbEFAj6mSFnSAkgnwF4bjbr8",
+    "https://pitchbook.com/profiles/company/534513-43",
+    "https://indexed.vc/companies/traydinc",
+    "https://www.zoominfo.com/c/trayd-inc/5000049171"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Buildtrayd",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/rinmon/n/n445148aafbf1?hl=en",
+    "https://note.com/hirokimiyano",
+    "https://note.com/tag/工藤公康",
+    "https://note.com/glossy_pika3109/n/n85e1eafab62a",
+    "https://note.com/matsuda_mdfarm/n/n579f66efa982",
+    "https://note.com/mork_studio/n/nc0da03ff6caf?hl=en"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Buildtrayd",
+   "results": [
+    "https://x.com/BuildTrayd/status/2060062152883372329",
+    "https://x.com/BuildTrayd/status/2052384771339104348",
+    "https://x.com/BuildTrayd/status/2051654723346804852",
+    "https://help.x.com/en",
+    "https://x.com/hashtag/Trayd",
+    "https://x.com/buildtray",
+    "https://x.com/buildtrade"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Buildtrayd",
+   "results": [
+    "https://www.linkedin.com/company/traydinc",
+    "https://www.linkedin.com/in/annajberger",
+    "https://uk.linkedin.com/company/buildtrade-solutions-limited",
+    "https://uk.linkedin.com/in/steve-hamnett-b19134258",
+    "https://ph.linkedin.com/in/ma-rowena-corpuz-78a9b249",
+    "https://bn.linkedin.com/in/koh-hansen-7536a197",
+    "https://www.linkedin.com/jobs/buildtrayd-jobs"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Buildtrayd",
+   "results": [
+    "https://www.facebook.com/profile.php/?id=61590153132476",
+    "https://secure.facebook.com/login/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/p/Buildtrade-Construction-100063732833445/",
+    "https://www.facebook.com/people/Buildtrade-Construction/100063732833445/",
+    "https://www.facebook.com/buildtradeservices/",
+    "https://www.facebook.com/buildtrade/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Buildtrayd note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/sadaaki",
+    "https://www.buildtrayd.com/people",
+    "https://www.buildtrayd.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Buildtrayd X 投稿",
+   "results": [
+    "https://x.com/BuildTrayd",
+    "https://x.com/BuildTrayd/status/2052384771339104348",
+    "https://x.com/BuildTrayd/status/2051654723346804852",
+    "https://x.com/BuildTrayd/status/2060062152883372329",
+    "https://x.com/BuildTrayd/status/2052774602087010661",
+    "https://www.buildtrayd.com/",
+    "https://x.com/buildtray"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部29頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部29頁・検索12回）"
+ }
+}

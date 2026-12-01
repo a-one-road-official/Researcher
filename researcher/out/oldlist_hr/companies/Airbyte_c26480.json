@@ -1,0 +1,1028 @@
+{
+ "name": "Airbyte",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T08:06:35.318937+00:00",
+ "official_url": "https://airbyte.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "AI problems are data problems. Airbyte solves them.",
+    "url": "https://airbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "On-prem and private databases",
+    "url": "https://airbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "In production, at scale.",
+    "url": "https://airbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Manage your Airbyte deployment from your preferred interface.",
+    "url": "https://airbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Syncs run in your cloud account, VPC, or data center. Add a data plane per region and assign workspaces to it, so EU data is processed in Frankfurt and Canadian data in Toronto.",
+    "url": "https://airbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Source credentials stay in your own secrets manager, such as HashiCorp Vault. Your team signs in through your identity provider with role-based access per workspace, and connectivity stays private over PrivateLink.",
+    "url": "https://airbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every config change and sync is logged with who ran it and which data plane it ran on. Pin connector versions so upgrades reach production on your schedule.",
+    "url": "https://airbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Michel Tricot spent seven years at LiveRamp building and scaling over 1,000 data connectors that moved hundreds of terabytes every day. The pattern was always the same: every company rebuilt the same integrations from scratch, maintained the same brittle scripts, and lost the same engineering hours to the same solved problems. Data integration was the plumbing that every data team needed",
+    "url": "https://airbyte.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "They bet on open source. From July to September 2020, they built an MVP with 6 connectors and shipped it. The thesis: only an open-source approach could solve the long tail of data integration, because it lets the community build and maintain connectors that no single vendor would ever prioritize. Usage doubled every month.",
+    "url": "https://airbyte.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "The world is changing. AI agents are becoming the primary consumers of enterprise data, not just analysts and dashboards. Airbyte is meeting that shift head-on with MCP, the Context Store, and agent connectors that give AI agents the ability to access data at production scale. The mission is the same: make data available and actionable to everyone, everywhere. \"Everyone\" now includes agents.",
+    "url": "https://airbyte.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "in Paris in 2008, then moved to San Francisco in 2011 to join Rapleaf, which became LiveRamp. Over seven years there, he built and scaled over 1,000 data connectors moving hundreds of terabytes daily, and watched every company he worked with solve the same integration problems from scratch.",
+    "url": "https://airbyte.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "That pattern became the motivation for Airbyte: an open-source platform that could solve data integration once and let the community maintain it forever. Today he leads the company's expansion from data replication into agentic data infrastructure, and writes regularly about where data movement is headed.",
+    "url": "https://airbyte.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Jean is a serial entrepreneur",
+    "url": "https://airbyte.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": ", he's channeled that range of experience into building the go-to-market engine that took the company from an open-source project to an enterprise platform used by thousands of companies worldwide.",
+    "url": "https://airbyte.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "With our legacy framework, if one of the pipelines fails for one client, it will stop everything for the rest of our clients. But with Airbyte, things are run in parallel because of the platform’s distributed nature, which means that we can process multiple clients at the same time without impacting performance.",
+    "url": "https://airbyte.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "FTE engineer in productivity efficiency",
+    "url": "https://airbyte.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Unlike Fivetran's credit-based system that created budget uncertainty, Airbyte's pricing model allows Kuda to forecast expenses accurately and avoid surprise bills.",
+    "url": "https://airbyte.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Product Manager at Drivepoint",
+    "url": "https://airbyte.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Airbyte allows us to stay flexible while scaling from hundred-million to billion-dollar enterprise clients.",
+    "url": "https://airbyte.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "of customers increased profitability",
+    "url": "https://airbyte.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We are a small team in San Francisco, working in person, because the hardest problems get solved faster when we are in the same room. Everyone here takes real ownership, moves with urgency, and holds a high bar for the work and for each other, with our users at the center of every decision. It is a lean team where your work matters and the pace is real.",
+    "url": "https://airbyte.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "AI agents are rapidly becoming the primary consumers of enterprise data. We started in 2020 by bringing data to humans through open source, and grew to 700+ connectors trusted by thousands of companies. Now we are building the context layer that lets agents access that data at production scale. What we build shapes how the next generation of software gets made.",
+    "url": "https://airbyte.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We take ownership from end to end, prioritizing outcomes over activity. We act with urgency. We ship, learn, and adjust rather than waiting for perfect answers.",
+    "url": "https://airbyte.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We build scalable systems and continuously improve our work. We optimize for efficiency and stay accountable. Everyone uses AI as a core tool.",
+    "url": "https://airbyte.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We obsess over our users' success and look for every opportunity to delight them. We prioritize simple, usable solutions rather than over-engineering.",
+    "url": "https://airbyte.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Our team works onsite four days a week in San Francisco. We believe great products are built through close collaboration, rapid iteration, and shared ownership. That's why we spend most of the week together in person, while keeping Friday an optional work-from-home day to support the balance and autonomy that help exceptional people do their best work.",
+    "url": "https://airbyte.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive health coverage",
+    "url": "https://airbyte.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Professional development",
+    "url": "https://airbyte.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "A pre-tax commuter FSA with an Airbyte contribution for our FiDi HQ.",
+    "url": "https://airbyte.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Airbyte Pricing | Open-Source Data Integration & AI Context",
+    "url": "https://airbyte.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "For large organizations with higher data volumes, Airbyte provides enterprise plans that price on compute capacity. Scale your pipelines without scaling your bill.",
+    "url": "https://airbyte.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "A better pricing model",
+    "url": "https://airbyte.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "The Pro and Enterprise Flex plans use capacity-based pricing built on Data Workers, the dedicated compute units that power your pipelines.",
+    "url": "https://airbyte.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "You scale by adding capacity, not by worrying about volume spikes. Costs stay predictable as your workloads grow.",
+    "url": "https://airbyte.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "A note on volume-based pricing",
+    "url": "https://airbyte.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "For smaller teams with predictable data volumes, pay-per-use still makes sense. That's what Standard and Plus are for.",
+    "url": "https://airbyte.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Pick the model that fits: fixed capacity on Pro and Enterprise Flex, or volume-based on Standard and Plus.",
+    "url": "https://airbyte.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise Connectors",
+    "url": "https://airbyte.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Integration with Airflow, Dagster, Prefect",
+    "url": "https://airbyte.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise support (add-on)",
+    "url": "https://airbyte.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Airbyte Core is the free, self-hosted version. It is free to use and modify under the Elastic License 2.0, and you run and maintain it yourself. The paid plans add hosting, upgrades, and support. Pro and Enterprise Flex add capacity pricing, role-based access, and hybrid deployment.",
+    "url": "https://airbyte.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Airbyte credits are used to pay for Airbyte resources when you run a sync. Credits are used to unify pricing across multiple types of sources. Credit metering differs across source types, and for more details on this, please consult our",
+    "url": "https://airbyte.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "What is capacity-based pricing (Data Workers)?",
+    "url": "https://airbyte.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Airbyte’s Pro and Enterprise Flex plans are priced by Data Workers, a unit of capacity that powers your pipelines. There are multiple variables that we use to determine the cost of a Data Worker.",
+    "url": "https://airbyte.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "This model gives you predictable spend, guaranteed performance, and no charges based on data volume.",
+    "url": "https://airbyte.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "How is capacity-based pricing different from usage or volume-based?",
+    "url": "https://airbyte.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Usage or volume-based pricing bills you by rows, GBs, or events. Costs grow as data grows and we know that not all data is equally valuable.",
+    "url": "https://airbyte.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Airbyte uses capacity-based pricing, so you can control spend up-front, avoid surprise bills and can scale only when needed, so your data can grow without inflating your bill.",
+    "url": "https://airbyte.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Fivetran alternatives and pricing",
+    "url": "https://airbyte.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "What is the Pro plan?",
+    "url": "https://airbyte.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Pro includes everything in Plus, with capacity-based pricing, premium support, and enhanced platform features like RBAC, row filtering, hashing & encryption, and support for multiple data regions. It’s built for production workloads that require reliability, control, and guaranteed performance.",
+    "url": "https://airbyte.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "What is Enterprise Flex?",
+    "url": "https://airbyte.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise Flex is for enterprises that need sovereign data movement inside their own boundary, with deployment options including on-premises and multi-region, plus a hybrid model with an Airbyte managed control plane. It includes all Airbyte Pro features, including premium support.",
+    "url": "https://airbyte.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "We typically recommend starting with Standard (fully managed, volume-based) if you want zero infrastructure overhead and pay-as-you-go billing. If your monthly usage is 40+ credits, you should consider Plus as it is more cost effective. Plus also comes with SSO, 15-minute syncs, field renaming, or credit packages. You can always move to Pro or Enterprise Flex as you scale and your needs change.",
+    "url": "https://airbyte.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "With our legacy framework, if one of the pipelines fails for one client, it will stop everything for the rest of our clients. But with Airbyte, things are run in parallel because of the platform’s distributed nature, which means that we can process multiple clients at the same time without impacting performance.",
+    "url": "https://airbyte.com/company/talk-to-sales",
+    "pass": 1
+   },
+   {
+    "quote": "Unlike Fivetran's credit-based system that created budget uncertainty, Airbyte's pricing model allows Kuda to forecast expenses accurately and avoid surprise bills.",
+    "url": "https://airbyte.com/company/talk-to-sales",
+    "pass": 1
+   },
+   {
+    "quote": "Press & Media Kit | Airbyte - Open-source Data Integration",
+    "url": "https://airbyte.com/company/press",
+    "pass": 1
+   },
+   {
+    "quote": "Press, podcasts, and videos featuring Airbyte news and updates.",
+    "url": "https://airbyte.com/company/press",
+    "pass": 1
+   },
+   {
+    "quote": "Airbyte is the modern open-source ELT standard that replicates data from the long tail of APIs, databases & files to data warehouses, lakes and other destinations. Airbyte Cloud disrupts the ELT market with its transparent volume-based pricing and open-source extensibility.",
+    "url": "https://airbyte.com/company/press",
+    "pass": 1
+   },
+   {
+    "quote": "Airbyte was co-founded by Michel Tricot (ex-director of engineering and head of integrations at Liveramp and RideOS) and John Lafleur (serial entrepreneur on dev tools & B2B).",
+    "url": "https://airbyte.com/company/press",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Turn your warehouse into the context layer for your agents, with inherited access controls.",
+    "url": "https://airbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": ", he's channeled that range of experience into building the go-to-market engine that took the company from an open-source project to an enterprise platform used by thousands of companies worldwide.",
+    "url": "https://airbyte.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by AI and Data leaders",
+    "url": "https://airbyte.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "AI agents are rapidly becoming the primary consumers of enterprise data. We started in 2020 by bringing data to humans through open source, and grew to 700+ connectors trusted by thousands of companies. Now we are building the context layer that lets agents access that data at production scale. What we build shapes how the next generation of software gets made.",
+    "url": "https://airbyte.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Airbyte is the modern open-source ELT standard that replicates data from the long tail of APIs, databases & files to data warehouses, lakes and other destinations. Airbyte Cloud disrupts the ELT market with its transparent volume-based pricing and open-source extensibility.",
+    "url": "https://airbyte.com/company/press",
+    "pass": 1
+   },
+   {
+    "quote": "\"Airbyte aims to kill proprietary ETL data warehouse feed pipelines\"",
+    "url": "https://airbyte.com/company/press",
+    "pass": 1
+   },
+   {
+    "quote": "The Line Between Data Warehouses And Data Lakes Will Become Blurry | 2023 Prediction By Airbyte",
+    "url": "https://airbyte.com/company/press",
+    "pass": 1
+   },
+   {
+    "quote": "Your software is freaking great. I'm using it to sync signed up users, segment form traces, api usage logs from Google Sheets, RDS, and Redshift into a centralized Redshift DB. Absolutely thrilled. This lets our marketing and BD guys make dashboards in Metabase across all our data sources without having to get someone to also push the data to this warehouse.",
+    "url": "https://airbyte.com/company/press",
+    "pass": 1
+   },
+   {
+    "quote": "The cool thing with Airbyte is that there is this neutrality. With Airbyte there’s a push to do things outside of the warehouse. Fivetran and Stitch have a warehouse centric mentality.",
+    "url": "https://airbyte.com/company/press",
+    "pass": 1
+   },
+   {
+    "quote": "\"The cool thing with Airbyte is that there is this neutrality. With Airbyte there's a push to do things outside of the warehouse. Fivetran and Stitch have a warehouse centric mentality.\"",
+    "url": "https://airbyte.com/company/press",
+    "pass": 1
+   },
+   {
+    "quote": "5.4 Airbyte will remain liable for any breaches of this DPA caused by its Subprocessors.",
+    "url": "https://airbyte.com/company/terms",
+    "pass": 1
+   },
+   {
+    "quote": "Airbyte will remain liable for any breaches of this DPA caused by its Subprocessors.",
+    "url": "https://airbyte.com/company/terms-airbyte-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Symend originally built its EL layer using Microsoft Azure Data Factory (ADF). But as the company scaled, the team quickly ran into significant challenges with the Microsoft platform regarding performance, scalability, cost, usability, and support.",
+    "url": "https://airbyte.com/success-stories/symend",
+    "pass": 1
+   },
+   {
+    "quote": "annually by migrating from Azure Data Factory to Airbyte.",
+    "url": "https://airbyte.com/success-stories/symend",
+    "pass": 1
+   },
+   {
+    "quote": "\"My team focuses on managing the data warehouse and ingesting data from all of our products. It's primarily our own unique product data, internally managed and defined by our software,\" Sean explained. With so much variety across their systems, maintaining reliable data pipelines was becoming a significant challenge.",
+    "url": "https://airbyte.com/success-stories/petvisor",
+    "pass": 1
+   },
+   {
+    "quote": "The company adopted a federated analytics model, with \"player coaches\" embedded throughout the business in sales, manufacturing, and live operations, teaching business users to build their own analytics and reporting using tools like Snowflake, Power BI, and Dataiku.",
+    "url": "https://airbyte.com/success-stories/food-agriculture-company",
+    "pass": 1
+   },
+   {
+    "quote": "The data infrastructure powered by Airbyte supports the company's federated analytics model. Player coaches partner with business users throughout the organization—in sales, manufacturing, and live operations—teaching them to build their own analysis and reporting using the analytics ecosystem.",
+    "url": "https://airbyte.com/success-stories/food-agriculture-company",
+    "pass": 1
+   },
+   {
+    "quote": "GitHub - airbytehq/airbyte: Open-source data movement for ELT pipelines and AI agents — from APIs, databases & files to warehouses, lakes, and AI applications. Both self-hosted and Cloud. · GitHub",
+    "url": "https://github.com/airbytehq/airbyte",
+    "pass": 3
+   },
+   {
+    "quote": "Open-source data movement for ELT pipelines and AI agents — from APIs, databases & files to warehouses, lakes, and AI applications",
+    "url": "https://github.com/airbytehq/airbyte",
+    "pass": 3
+   },
+   {
+    "quote": "can cover the long tail of data sources while empowering data engineers to customize existing connectors. Our ultimate vision is to help you move data from any source to any destination — whether that destination is a data warehouse, a data lake, or an AI agent through the Airbyte MCP. Airbyte provides a",
+    "url": "https://github.com/airbytehq/airbyte",
+    "pass": 3
+   },
+   {
+    "quote": "of 700+ connectors for APIs, databases, data warehouses, data lakes, and AI applications.",
+    "url": "https://github.com/airbytehq/airbyte",
+    "pass": 3
+   },
+   {
+    "quote": "for APIs, databases, warehouses, lakes, and other data systems.",
+    "url": "https://github.com/airbytehq/airbyte",
+    "pass": 3
+   },
+   {
+    "quote": "Open-source data movement for ELT pipelines and AI agents — from APIs, databases & files to warehouses, lakes, and AI applications. Both self-hosted and Cloud.",
+    "url": "https://github.com/airbytehq/airbyte",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Fortune 500 companies",
+    "url": "https://airbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "who co-founded four startups before Airbyte, two of which were acquired, including CodinGame. He studied mathematics and physics at École Polytechnique, earned a Master of Philosophy from the University of Cambridge, and served as an officer in the French Navy.",
+    "url": "https://airbyte.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "20% of the Fortune 500",
+    "url": "https://airbyte.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "\"The 10 Hottest Big Data Startups of 2021 (So Far)\" with Airbyte listed first",
+    "url": "https://airbyte.com/company/press",
+    "pass": 1
+   },
+   {
+    "quote": "THIS AGREEMENT CONTAINS A BINDING, INDIVIDUAL ARBITRATION AND CLASS-ACTION WAIVER PROVISION. IF YOU ACCEPT THESE TERMS, YOU AND AIRBYTE AGREE TO RESOLVE DISPUTES IN BINDING, INDIVIDUAL ARBITRATION AND EACH GIVE UP THE RIGHT TO GO TO COURT INDIVIDUALLY OR AS PART OF A CLASS ACTION (SEE SECTION 19, BELOW).",
+    "url": "https://airbyte.com/company/terms",
+    "pass": 1
+   },
+   {
+    "quote": "” are those source connectors and destination connectors listed on our website located at airbyte.io (the “",
+    "url": "https://airbyte.com/company/terms",
+    "pass": 1
+   },
+   {
+    "quote": ". Airbyte and the Airbyte Hosted Services are operated from the United States. Airbyte does not make any representations or warranties that the Airbyte Hosted Services will meet all of the legal and/or regulatory requirements of any non-U.S. jurisdiction and Airbyte expressly disclaims all liability in connection with the foregoing.",
+    "url": "https://airbyte.com/company/terms",
+    "pass": 1
+   },
+   {
+    "quote": "Your use of certain features of Airbyte Hosted Services may be subject to additional terms and conditions that Airbyte will disclose to you through the Airbyte Hosted Services or that you otherwise acknowledge as part of your downloading of any applicable software or applications related to the Airbyte Hosted Services (the “",
+    "url": "https://airbyte.com/company/terms",
+    "pass": 1
+   },
+   {
+    "quote": "You agree that you will be responsible for your use of the Airbyte Hosted Services, and you agree to defend, indemnify, and hold harmless Airbyte and its officers, directors, employees, consultants, affiliates, subsidiaries and agents (collectively, the “",
+    "url": "https://airbyte.com/company/terms",
+    "pass": 1
+   },
+   {
+    "quote": "16. Warranty Disclaimers.",
+    "url": "https://airbyte.com/company/terms",
+    "pass": 1
+   },
+   {
+    "quote": "b. SOME JURISDICTIONS DO NOT PERMIT THE DISCLAIMER OF CERTAIN IMPLIED WARRANTIES, SO CERTAIN OF THE FOREGOING DISCLAIMERS MAY NOT APPLY TO YOU. TO THE EXTENT THAT AIRBYTE CANNOT DISCLAIM ANY SUCH WARRANTY AS A MATTER OF APPLICABLE LAW, THE SCOPE AND DURATION OF SUCH WARRANTY WILL BE THE MINIMUM PERMITTED UNDER SUCH LAW.",
+    "url": "https://airbyte.com/company/terms",
+    "pass": 1
+   },
+   {
+    "quote": ". Neither party may assign or transfer this Agreement, in whole or in part, by operation of law or otherwise, without the other party’s prior written consent; provided that each party may assign this Agreement to an affiliate or in connection with a merger, acquisition, or sale of all or substantially all of its stock, business or assets related to this Agreement.",
+    "url": "https://airbyte.com/company/terms",
+    "pass": 1
+   },
+   {
+    "quote": "”) amends and forms part of the written agreement between Customer and Airbyte, Inc. (“",
+    "url": "https://airbyte.com/company/terms",
+    "pass": 1
+   },
+   {
+    "quote": "5.1 Customer agrees that Airbyte may use the third-party suppliers listed on its website at",
+    "url": "https://airbyte.com/company/terms",
+    "pass": 1
+   },
+   {
+    "quote": "b. carry out a data protection impact assessment related to the services, where Client does not otherwise have access to the relevant information necessary to perform such assessment.",
+    "url": "https://airbyte.com/company/terms",
+    "pass": 1
+   },
+   {
+    "quote": "Airbyte shall implement and maintain the controls listed in this Annex II in accordance with industry standards generally accepted by information security professionals as necessary to reasonably protect Personal Data during storage, processing and transmission.",
+    "url": "https://airbyte.com/company/terms",
+    "pass": 1
+   },
+   {
+    "quote": "THIS AGREEMENT CONTAINS A BINDING, INDIVIDUAL ARBITRATION AND CLASS-ACTION WAIVER PROVISION. IF YOU ACCEPT THESE TERMS, YOU AND AIRBYTE AGREE TO RESOLVE DISPUTES IN BINDING, INDIVIDUAL ARBITRATION AND EACH GIVE UP THE RIGHT TO GO TO COURT INDIVIDUALLY OR AS PART OF A CLASS ACTION (SEE SECTION 19, BELOW).",
+    "url": "https://airbyte.com/company/terms-airbyte-agents",
+    "pass": 1
+   },
+   {
+    "quote": "”), which are licensed separately under open source licenses and are not governed by these Terms of Service. Your use of any Airbyte Connectors is subject solely to the terms of the applicable open source license accompanying such connectors. Airbyte makes no warranties with respect to Airbyte Connectors and assumes no liability arising from your use of them.",
+    "url": "https://airbyte.com/company/terms-airbyte-agents",
+    "pass": 1
+   },
+   {
+    "quote": ". Airbyte and the Airbyte agentic services are operated from the United States. Airbyte does not make any representations or warranties that the Airbyte agentic services will meet all of the legal and/or regulatory requirements of any non-U.S. jurisdiction and Airbyte expressly disclaims all liability in connection with the foregoing.",
+    "url": "https://airbyte.com/company/terms-airbyte-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Your use of certain features of Airbyte agentic services may be subject to additional terms and conditions that Airbyte will disclose to you through the Airbyte agentic services or that you otherwise acknowledge as part of your downloading of any applicable software or applications related to the Airbyte agentic services (the “",
+    "url": "https://airbyte.com/company/terms-airbyte-agents",
+    "pass": 1
+   },
+   {
+    "quote": "You agree that you will be responsible for your use of the Airbyte agentic services, and you agree to defend, indemnify, and hold harmless Airbyte and its officers, directors, employees, consultants, affiliates, subsidiaries and agents (collectively, the “",
+    "url": "https://airbyte.com/company/terms-airbyte-agents",
+    "pass": 1
+   },
+   {
+    "quote": "16. Warranty Disclaimers.",
+    "url": "https://airbyte.com/company/terms-airbyte-agents",
+    "pass": 1
+   },
+   {
+    "quote": "b. SOME JURISDICTIONS DO NOT PERMIT THE DISCLAIMER OF CERTAIN IMPLIED WARRANTIES, SO CERTAIN OF THE FOREGOING DISCLAIMERS MAY NOT APPLY TO YOU. TO THE EXTENT THAT AIRBYTE CANNOT DISCLAIM ANY SUCH WARRANTY AS A MATTER OF APPLICABLE LAW, THE SCOPE AND DURATION OF SUCH WARRANTY WILL BE THE MINIMUM PERMITTED UNDER SUCH LAW.",
+    "url": "https://airbyte.com/company/terms-airbyte-agents",
+    "pass": 1
+   },
+   {
+    "quote": ". Neither party may assign or transfer this Agreement, in whole or in part, by operation of law or otherwise, without the other party’s prior written consent; provided that each party may assign this Agreement to an affiliate or in connection with a merger, acquisition, or sale of all or substantially all of its stock, business or assets related to this Agreement.",
+    "url": "https://airbyte.com/company/terms-airbyte-agents",
+    "pass": 1
+   },
+   {
+    "quote": "This Data Processing Addendum (“DPA”) amends and forms part of the written agreement between Customer and Airbyte, Inc. (“Airbyte”) (collectively, “the parties”) for the provision of services to Customer (the “Agreement”). This DPA prevails over any conflicting term of the Agreement but does not otherwise modify the Agreement.",
+    "url": "https://airbyte.com/company/terms-airbyte-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Carry out a data protection impact assessment related to the services, where Customer does not otherwise have access to the relevant information necessary to perform such assessment.",
+    "url": "https://airbyte.com/company/terms-airbyte-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Customer’s employees, contractors and personnel who are users of the Airbyte agentic services and other data subjects as determined by Customer and its users.",
+    "url": "https://airbyte.com/company/terms-airbyte-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Airbyte shall implement and maintain the controls listed in this Annex II in accordance with industry standards generally accepted by information security professionals as necessary to reasonably protect Personal Data during storage, processing and transmission.",
+    "url": "https://airbyte.com/company/terms-airbyte-agents",
+    "pass": 1
+   },
+   {
+    "quote": "Symend transforms delinquency management by combining AI and behavioral science to address psychological barriers that prevent customers from resolving debt. This innovative approach surpasses traditional methods relying on credit data and call centers. By creating personalized digital experiences, Symend improves collection rates, lowers cost-to-collect, and increases customer lifetime value.",
+    "url": "https://airbyte.com/success-stories/symend",
+    "pass": 1
+   },
+   {
+    "quote": "\"We basically short-listed a few potential vendors in this space. After some discussions, we did a three month, deep-dive POC with Airbyte, just to test all the functionalities and understand how it works,” Raman says of his evaluation process.",
+    "url": "https://airbyte.com/success-stories/symend",
+    "pass": 1
+   },
+   {
+    "quote": "The true value of Airbyte became clear during a critical finance initiative. \"We had a project where we integrate order data and payment information so that we can analyze which orders are closed, and calculate revenue. The data is stored in two different tools, Shopify and Stripe.”",
+    "url": "https://airbyte.com/success-stories/peloton",
+    "pass": 1
+   },
+   {
+    "quote": "Making matters worse, many of the company's data sources were highly specialized—including Carrier and Thermo King (providers of refrigeration units for the fleet), along with various fleet management, time tracking, and logistics systems.",
+    "url": "https://airbyte.com/success-stories/food-agriculture-company",
+    "pass": 1
+   },
+   {
+    "quote": "Carrier and Thermo King API data for refrigeration unit monitoring and temperature tracking",
+    "url": "https://airbyte.com/success-stories/food-agriculture-company",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "”). For more information on how Airbyte handles registration information, such as name, location, e-mail address or other contact information, and billing information, relating to Customer and any Authorized Users (“",
+    "url": "https://airbyte.com/company/terms",
+    "pass": 1
+   },
+   {
+    "quote": "”). For more information on how Airbyte handles registration information, such as name, location, e-mail address or other contact information, and billing information, relating to Customer and any Authorized Users (“",
+    "url": "https://airbyte.com/company/terms-airbyte-agents",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Airbyte - Wikipedia — Airbyte is an open-source data integration platform that allows organizations to recompile and synchronize multi-source data in places such as data warehouses, data lakes or databases.",
+    "url": "https://en.wikipedia.org/wiki/Airbyte",
+    "pass": 3
+   },
+   {
+    "quote": "Airbyte | Open-Source Data Integration Platform for AI Agents — Open-source data integration and ELT pipelines for 700+ sources. Run in your VPC or on Airbyte Cloud, and give your AI agents context you own.",
+    "url": "https://airbyte.com/",
+    "pass": 3
+   },
+   {
+    "quote": "GitHub - airbytehq/airbyte: Open-source data movement for ELT... — Open-source data movement for ELT pipelines and AI agents — from APIs, databases & files to warehouses, lakes, and AI applications. Both self-hosted and Cloud. - airbytehq/airbyte",
+    "url": "https://github.com/airbytehq/airbyte",
+    "pass": 3
+   },
+   {
+    "quote": "Airbyte Data Integration Platform: Cloud, On-Prem & More — Discover Airbyte’s data integration platform for cloud, on-premise, hybrid, and embedded use cases.",
+    "url": "https://airbyte.com/product/platform",
+    "pass": 3
+   },
+   {
+    "quote": "Airbyte Docs — Airbyte is an open source data replication platform and context layer for AI agents. Move your data from hundreds of sources into warehouses, data lakes, and databases, and equip your agents to query, search, and act on your data in real time.",
+    "url": "https://docs.airbyte.com/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://airbyte.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airbyte.com/company/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airbyte.com/company/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airbyte.com/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airbyte.com/company/talk-to-sales",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airbyte.com/company/press",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airbyte.com/success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airbyte.com/company/terms",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airbyte.com/company/terms-airbyte-agents",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airbyte.com/success-stories/symend",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airbyte.com/success-stories/petvisor",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airbyte.com/success-stories/kuda",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airbyte.com/success-stories/peloton",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airbyte.com/success-stories/drivepoint",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airbyte.com/company/talk-to-sales?plan=pro",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airbyte.com/company/talk-to-sales?plan=enterprise-flex",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airbyte.com/success-stories/food-agriculture-company",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Airbyte",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://github.com/airbytehq/airbyte",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Airbyte",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://github.com/airbytehq/airbyte",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Airbyte",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://github.com/airbytehq/airbyte",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Airbyte",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://github.com/airbytehq/airbyte",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Airbyte",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://github.com/airbytehq/airbyte",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Airbyte",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://github.com/airbytehq/airbyte",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Airbyte 日本 導入",
+   "results": [
+    "https://en.wikipedia.org/wiki/Airbyte",
+    "https://airbyte.com/",
+    "https://github.com/airbytehq/airbyte",
+    "https://airbyte.com/product/platform",
+    "https://docs.airbyte.com/",
+    "https://github.com/airbytehq",
+    "https://cloud.airbyte.com/login",
+    "https://docs.airbyte.com/platform/using-airbyte/getting-started/oss-quickstart",
+    "https://airbyte.com/pricing",
+    "https://github.com/airbytehq/airbyte/releases"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Airbyte 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Airbyte",
+    "https://airbyte.com/",
+    "https://github.com/airbytehq/airbyte",
+    "https://airbyte.com/product/platform",
+    "https://docs.airbyte.com/",
+    "https://github.com/airbytehq",
+    "https://cloud.airbyte.com/login",
+    "https://docs.airbyte.com/platform/using-airbyte/getting-started/oss-quickstart",
+    "https://airbyte.com/pricing",
+    "https://github.com/airbytehq/airbyte/releases"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Airbyte Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Airbyte",
+    "https://airbyte.com/",
+    "https://github.com/airbytehq/airbyte",
+    "https://airbyte.com/product/platform",
+    "https://docs.airbyte.com/",
+    "https://github.com/airbytehq",
+    "https://cloud.airbyte.com/login",
+    "https://docs.airbyte.com/platform/using-airbyte/getting-started/oss-quickstart",
+    "https://airbyte.com/pricing",
+    "https://github.com/airbytehq/airbyte/releases"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Airbyte manufacturing customer case study",
+   "results": [
+    "https://en.wikipedia.org/wiki/Airbyte",
+    "https://airbyte.com/",
+    "https://github.com/airbytehq/airbyte",
+    "https://airbyte.com/product/platform",
+    "https://docs.airbyte.com/",
+    "https://github.com/airbytehq",
+    "https://cloud.airbyte.com/login",
+    "https://docs.airbyte.com/platform/using-airbyte/getting-started/oss-quickstart",
+    "https://airbyte.com/pricing",
+    "https://github.com/airbytehq/airbyte/releases"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Airbyte white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Airbyte",
+    "https://airbyte.com/",
+    "https://github.com/airbytehq/airbyte",
+    "https://airbyte.com/product/platform",
+    "https://docs.airbyte.com/",
+    "https://github.com/airbytehq",
+    "https://cloud.airbyte.com/login",
+    "https://docs.airbyte.com/platform/using-airbyte/getting-started/oss-quickstart",
+    "https://airbyte.com/pricing",
+    "https://github.com/airbytehq/airbyte/releases"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Airbyte founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Airbyte",
+    "https://airbyte.com/",
+    "https://github.com/airbytehq/airbyte",
+    "https://airbyte.com/product/platform",
+    "https://docs.airbyte.com/",
+    "https://github.com/airbytehq",
+    "https://cloud.airbyte.com/login",
+    "https://docs.airbyte.com/platform/using-airbyte/getting-started/oss-quickstart",
+    "https://airbyte.com/pricing",
+    "https://github.com/airbytehq/airbyte/releases"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com Airbyte",
+   "results": [
+    "https://en.wikipedia.org/wiki/Airbyte",
+    "https://airbyte.com/",
+    "https://github.com/airbytehq/airbyte",
+    "https://airbyte.com/product/platform",
+    "https://docs.airbyte.com/",
+    "https://github.com/airbytehq",
+    "https://cloud.airbyte.com/login",
+    "https://docs.airbyte.com/platform/using-airbyte/getting-started/oss-quickstart",
+    "https://airbyte.com/pricing",
+    "https://github.com/airbytehq/airbyte/releases"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com Airbyte",
+   "results": [
+    "https://en.wikipedia.org/wiki/Airbyte",
+    "https://airbyte.com/",
+    "https://github.com/airbytehq/airbyte",
+    "https://airbyte.com/product/platform",
+    "https://docs.airbyte.com/",
+    "https://github.com/airbytehq",
+    "https://cloud.airbyte.com/login",
+    "https://docs.airbyte.com/platform/using-airbyte/getting-started/oss-quickstart",
+    "https://airbyte.com/pricing",
+    "https://github.com/airbytehq/airbyte/releases"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com Airbyte",
+   "results": [
+    "https://en.wikipedia.org/wiki/Airbyte",
+    "https://airbyte.com/",
+    "https://github.com/airbytehq/airbyte",
+    "https://airbyte.com/product/platform",
+    "https://docs.airbyte.com/",
+    "https://github.com/airbytehq",
+    "https://cloud.airbyte.com/login",
+    "https://docs.airbyte.com/platform/using-airbyte/getting-started/oss-quickstart",
+    "https://airbyte.com/pricing",
+    "https://github.com/airbytehq/airbyte/releases"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com Airbyte",
+   "results": [
+    "https://en.wikipedia.org/wiki/Airbyte",
+    "https://airbyte.com/",
+    "https://github.com/airbytehq/airbyte",
+    "https://airbyte.com/product/platform",
+    "https://docs.airbyte.com/",
+    "https://github.com/airbytehq",
+    "https://cloud.airbyte.com/login",
+    "https://docs.airbyte.com/platform/using-airbyte/getting-started/oss-quickstart",
+    "https://airbyte.com/pricing",
+    "https://github.com/airbytehq/airbyte/releases"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Airbyte note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/Airbyte",
+    "https://airbyte.com/",
+    "https://github.com/airbytehq/airbyte",
+    "https://airbyte.com/product/platform",
+    "https://docs.airbyte.com/",
+    "https://github.com/airbytehq",
+    "https://cloud.airbyte.com/login",
+    "https://docs.airbyte.com/platform/using-airbyte/getting-started/oss-quickstart",
+    "https://airbyte.com/pricing",
+    "https://github.com/airbytehq/airbyte/releases"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Airbyte X 投稿",
+   "results": [
+    "https://en.wikipedia.org/wiki/Airbyte",
+    "https://airbyte.com/",
+    "https://github.com/airbytehq/airbyte",
+    "https://airbyte.com/product/platform",
+    "https://docs.airbyte.com/",
+    "https://github.com/airbytehq",
+    "https://cloud.airbyte.com/login",
+    "https://docs.airbyte.com/platform/using-airbyte/getting-started/oss-quickstart",
+    "https://airbyte.com/pricing",
+    "https://github.com/airbytehq/airbyte/releases"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部12頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部12頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部12頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部12頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部12頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部12頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部12頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部12頁・検索12回）"
+ }
+}

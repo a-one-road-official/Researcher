@@ -1,0 +1,408 @@
+{
+ "name": "Bbymilk",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T07:30:27.412482+00:00",
+ "official_url": "http://www.bbymilk.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "For 70 years, hospitals have stored their milk the exact same way: in a freezer. What if milk needn’t be frozen? Our team has created a method to shelf stabilize and condense human milk, without losing its nutrition or immunological properties. Eliminating the need for huge freezers and allowing nurses to administer milk quickly and effectively.",
+    "url": "https://bbyworld.com",
+    "pass": 1
+   },
+   {
+    "quote": "Our revolutionary condenser removes unbound water from the milk, creating a condensed product that is easy to store at room temperature and reconstituted with water. Condensed milk is 1:1 the same as uncondensed milk when reconstituted, no quality loss.",
+    "url": "https://bbyworld.com",
+    "pass": 1
+   },
+   {
+    "quote": "Condensed milk does not need to be defrosted, meaning there is less time a health care provider needs to spend preparing the milk for administration. Shelf stabile milk does not need to be frozen. Less electricity use, less time,",
+    "url": "https://bbyworld.com",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://bbyworld.com",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.youtube.com/watch?v=cMlhRpMeob4",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://jhmba.or.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.webcg.net/articles/-/53200",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.kakaku.com/prdnews/cd=kuruma/ctcd=7010/id=148494/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=DBK9vqrcDaY",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.bgent.net/plus/list/keyword/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japanesetaste.com/products/meiji-hohoemi-infant-formula-baby-milk-easy-cubes-20-pouches",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/japanresidents/comments/199btr5/im_looking_for_the_best_formula_milk_and_diapers/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.morinagamilk.co.jp/english/products/jp/infantformula.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meiji.com/global/food/milk-formula/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.xometry.com/resources/case-studies/numilk/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elementaryml.com/success-stories/case-study-automated-inspection-dairy-packaging",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.brandshare.us/case-study-baby",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.babybots.ai/case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.owler.com/company/primarykids",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://techcrunch.com/2022/03/15/bobbie-50m-infant-formula/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=iLJrM3LALeU",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://finance.yahoo.com/news/exclusive-infant-formula-startup-bobbie-125832566.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Bbymilk 日本 導入",
+   "results": [
+    "https://www.youtube.com/watch?v=cMlhRpMeob4",
+    "https://jhmba.or.jp/",
+    "https://www.webcg.net/articles/-/53200",
+    "https://news.kakaku.com/prdnews/cd=kuruma/ctcd=7010/id=148494/",
+    "https://xtech.nikkei.com/atcl/nxt/column/18/00001/10183/",
+    "https://bsrweb.jp/article/001024?srsltid=AY6E960Ch7o9R4UnGQBYGds-rWsnYX87lxAFVaDgrPDqi7t-cQGwnaHP",
+    "https://www.sbbit.jp/article/st/186286",
+    "https://bestcarweb.jp/feature/column/1465294"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Bbymilk 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.youtube.com/watch?v=DBK9vqrcDaY",
+    "https://www.bgent.net/plus/list/keyword/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "https://b-seeds.com/",
+    "https://dairitenboshu.com/",
+    "https://egg-to-communication.co.jp/agent/",
+    "https://ecnomikata.com/blog/51120/",
+    "https://www.bbbank.jp/service/agency/",
+    "https://bizresearch.net/blog/article/54",
+    "https://fc-kamei.net/CT2",
+    "https://partner-prop.com/lab/partner-business/agency/256/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Bbymilk Japan",
+   "results": [
+    "https://japanesetaste.com/products/meiji-hohoemi-infant-formula-baby-milk-easy-cubes-20-pouches",
+    "https://www.reddit.com/r/japanresidents/comments/199btr5/im_looking_for_the_best_formula_milk_and_diapers/",
+    "https://www.morinagamilk.co.jp/english/products/jp/infantformula.php",
+    "https://www.meiji.com/global/food/milk-formula/",
+    "https://www.facebook.com/groups/japanwithkids/posts/1982443495697056/",
+    "https://japanwithlovestore.com/de-ca/blogs/blogs/japanese-formula-milk",
+    "https://www.thetokyochapter.com/where-to-buy-baby-food-in-japan/",
+    "https://wafuu.com/en-us/collections/milk-formula",
+    "https://japanwithlovestore.com/blogs/blogs/japanese-formula-milk",
+    "https://www.instagram.com/ggmilkk/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "Bbymilk manufacturing customer case study",
+   "results": [
+    "https://www.xometry.com/resources/case-studies/numilk/",
+    "https://www.elementaryml.com/success-stories/case-study-automated-inspection-dairy-packaging",
+    "https://www.brandshare.us/case-study-baby",
+    "https://www.babybots.ai/case-study",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13263454/",
+    "https://motherduck.com/case-studies/",
+    "https://www.mdpi.com/2071-1050/15/1/243",
+    "https://www.demanddriveninstitute.com/case-studies",
+    "https://nutritionstudies.org/the-big-business-of-infant-formula-a-case-study-of-industry-funded-research/",
+    "https://www.researchgate.net/publication/379574353_FACILITY_LAYOUT_OF_A_MILK_DAIRY-A_CASE_STUDY"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Bbymilk white label OR reseller OR partner program",
+   "results": [
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://webinone.com/reseller-program",
+    "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "https://www.agentz.ai/partners",
+    "https://intandem.vcita.com/blog/partners/different-types-of-white-label-partnerships",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://www.partner.io/glossary/white-label",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Bbymilk founded funding employees revenue",
+   "results": [
+    "https://www.owler.com/company/primarykids",
+    "https://techcrunch.com/2022/03/15/bobbie-50m-infant-formula/",
+    "https://www.youtube.com/watch?v=iLJrM3LALeU",
+    "https://finance.yahoo.com/news/exclusive-infant-formula-startup-bobbie-125832566.html",
+    "https://growjo.com/company/ByHeart",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11650021/",
+    "https://www.siliconrepublic.com/start-ups/milk-video-1-5m-seed-funding",
+    "https://www.forbes.com/sites/gemmaallen/2024/09/24/how-two-founders-turned-motherhood-into-a-388-million-movement/",
+    "https://ysph.yale.edu/news-article/five-things-infant-formula-companies-dont-want-you-to-know/",
+    "https://en.wikipedia.org/wiki/Dairy_Farmers_of_America"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Bbymilk",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/kosodatelab71/n/nc689835e70cb?hl=en",
+    "https://note.com/sensei_norimaki/n/ndf206b753182?hl=en",
+    "https://note.com/milkprincess17/n/nb74e37ba00c0"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Bbymilk",
+   "results": [
+    "https://x.com/babymilkaction",
+    "https://x.com/search?q=%23babyMilk&src=hashtag_click",
+    "https://x.com/arabtimeskuwait/status/2031117827659411561",
+    "https://x.com/IndiGo6E/status/1889198343991296226",
+    "https://x.com/pium__official/status/2078797312147775512",
+    "https://x.com/EN7ernally/status/2121789812088979855",
+    "https://x.com/milkmochabear/status/1243184346132934657",
+    "https://x.com/rabnbaloch/status/1485985947229601794?lang=bn",
+    "https://x.com/jakeforita/status/2121792479565684950",
+    "https://x.com/pium__official/status/2040383972514164869"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com Bbymilk",
+   "results": [
+    "https://my.linkedin.com/company/the-milk-inc",
+    "https://www.linkedin.com/in/vansh-langer-md",
+    "https://vn.linkedin.com/in/bao-anh-phung-dang-76b94a150",
+    "https://www.linkedin.com/company/bby-inc",
+    "https://www.linkedin.com/jobs/bbymilk-product-launch-jobs",
+    "https://et.linkedin.com/posts/mariabwest_bby-device-turns-breast-milk-into-powder-activity-7067857195840778240-r_16",
+    "https://kr.linkedin.com/in/subha-m-roy-7481a696",
+    "https://hu.linkedin.com/in/judit-csenge-vizi",
+    "https://uk.linkedin.com/in/hallymk1",
+    "https://cn.linkedin.com/in/sunny-meng-b088206b"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com Bbymilk",
+   "results": [
+    "https://www.facebook.com/bbycares/",
+    "https://www.facebook.com/groups/1205267774606612/posts/1599315588535160/",
+    "https://www.facebook.com/august.king.172939/posts/i-na-trust-this-collaboration-la-meeting-to-overthrow-le-bby-milk-money-chairman/764536349838417/",
+    "https://www.facebook.com/groups/168075449671060/posts/539938539151414/",
+    "https://www.facebook.com/groups/588134628374389/posts/1705794286608412/",
+    "https://www.facebook.com/officialbenshapiro/videos/the-bbc-reported-that-male-breast-milk-is-just-as-good-for-babies-as-female-brea/3298020457033281/",
+    "https://www.facebook.com/groups/732483874661331/posts/1855029639073410/",
+    "https://www.facebook.com/photo.php?fbid=2465470550923713&set=gm.1868713477662143&type=3",
+    "https://www.facebook.com/CBSAustin/posts/as-the-shortage-of-baby-formula-continues-parents-are-feeling-desperate-to-provi/10151645524569996/",
+    "https://www.facebook.com/100090602829666/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Bbymilk note 社長",
+   "results": [
+    "https://mainichi.jp/articles/20230120/ddm/008/020/086000c",
+    "https://note.com/vinc_note/n/nee7791612e8b",
+    "https://note.com/tokuriki/n/n45695af86894",
+    "https://kabumatome.doorblog.jp/archives/66031168.html",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.instagram.com/___bbymilk/",
+    "https://www.instagram.com/ggmilkk/",
+    "https://www.instagram.com/bbymilk___/",
+    "https://note.com/ryonishihara",
+    "https://www.youtube.com/channel/UCiYLf695dMwDphmETpora5g"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "Bbymilk X 投稿",
+   "results": [
+    "https://x.com/Bbymexicooo_",
+    "https://x.com/not_enough_milk",
+    "https://fansly.com/bbyyukki",
+    "https://x.com/BbyMiloxx",
+    "https://x.com/UnattendedMilk/status/1750072125484896547",
+    "https://www.sotwe.com/_biancamilk_",
+    "https://x.com/BbyMae02/status/1807123836384764404",
+    "https://www.xfree.com/video?id=1368957&title=bbymy-of-for-you",
+    "https://x.com/bbymilky_",
+    "https://www.instagram.com/___bbymilk/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

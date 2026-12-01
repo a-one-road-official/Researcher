@@ -1,0 +1,1593 @@
+{
+ "name": "Artie",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T07:47:14.253543+00:00",
+ "official_url": "https://www.artie.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Your production data,",
+    "url": "https://www.artie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Artie streams every change from your production databases to Snowflake, BigQuery, Iceberg, and more. Sub-minute latency, exactly-once delivery, no batch windows.",
+    "url": "https://www.artie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Production to Snowflake",
+    "url": "https://www.artie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Managed CDC for production databases. Every insert, update, and delete lands in Snowflake, BigQuery, Databricks, Iceberg, and more, in real time.",
+    "url": "https://www.artie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "production in real time.",
+    "url": "https://www.artie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Artie reads the transaction log, not your tables. Backfills don't block writes.",
+    "url": "https://www.artie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise reliability",
+    "url": "https://www.artie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Pick the tables and columns you need, mask sensitive fields before they leave production, and keep every change with SCD Type 2 history.",
+    "url": "https://www.artie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Postgres streams into Redshift and Snowflake in real time, feeding Alloy's fraud-detection models and a compliance product its customers pay for.",
+    "url": "https://www.artie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Reporting across every product",
+    "url": "https://www.artie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Databases from every acquired product flow into one Iceberg lakehouse on S3 Tables, kept fresh for reporting.",
+    "url": "https://www.artie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Analytics, experiments, recommendation models and trust and safety all read a Snowflake that's minutes behind production, not hours.",
+    "url": "https://www.artie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Run Artie where your data lives, hear about problems before your dashboards do, and manage it like the rest of your stack.",
+    "url": "https://www.artie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Artie Cloud, or BYOC in your own cloud on Enterprise.",
+    "url": "https://www.artie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Deploy Artie within your own cloud account or on-premise",
+    "url": "https://www.artie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sleeping Duck future proofs their data platform with Artie",
+    "url": "https://www.artie.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Artie delivers fast, reliable CDC replication from our relational databases, which has made stale or missing data a thing of the past for both customer-facing products and internal products. We no longer have to worry about the complications or liabilities of managing our own replication infrastructure.",
+    "url": "https://www.artie.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Artie Pricing: Data Replication and Managed Kafka",
+    "url": "https://www.artie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Managed CDC for production databases, priced on the rows you sync. Backfills are free.",
+    "url": "https://www.artie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Best for growing teams that need proactive monitoring, compliance, and reliable support.",
+    "url": "https://www.artie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "See the pricing calculator",
+    "url": "https://www.artie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Proactive monitoring by Artie",
+    "url": "https://www.artie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "PrivateLink available ($500/month per connection)",
+    "url": "https://www.artie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Bring your own cloud and on-premise deployments",
+    "url": "https://www.artie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "PrivateLink included, unlimited",
+    "url": "https://www.artie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "White glove onboarding with dedicated solutions engineer",
+    "url": "https://www.artie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Start with the essentials, then add production controls and deployment flexibility as your workload grows.",
+    "url": "https://www.artie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Swipe to compare Growth and Enterprise",
+    "url": "https://www.artie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Feature comparison for Artie Free, Growth, and Enterprise plans",
+    "url": "https://www.artie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Usage and production readiness",
+    "url": "https://www.artie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Dedicated Slack or Teams channel, 24/7 support, white glove onboarding",
+    "url": "https://www.artie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "AWS's price for the infrastructure, plus 25% on brokers, waived if you run Artie CDC in your own cloud.",
+    "url": "https://www.artie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Growth pricing calculator",
+    "url": "https://www.artie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Estimate your usage-based Growth price. Backfills are always included.",
+    "url": "https://www.artie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Free includes up to 1M rows at no cost. Enterprise pricing is custom.",
+    "url": "https://www.artie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Put Artie towards your AWS or Snowflake committed spend. No new procurement cycle needed.",
+    "url": "https://www.artie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Free is $0/mo for up to 1M billable rows a month and 2 active pipelines. Growth pricing is usage-based, starting at $500/month, based on the billable rows processed after your initial backfill. Enterprise pricing is custom –",
+    "url": "https://www.artie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Usage is based on billable rows processed after your initial snapshot. Backfills are free.",
+    "url": "https://www.artie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "What happens if I exceed my Growth or Enterprise plan limits?",
+    "url": "https://www.artie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "On the Growth plan, usage beyond your committed volume is billed at your per-unit rate with automatic volume discounts as you scale. On the Enterprise plan, we'll work with you before you exceed the capacity included in your plan so your pipelines keep running.",
+    "url": "https://www.artie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Artie is available on AWS Marketplace and Snowflake Marketplace to consolidate billing and simplify procurement.",
+    "url": "https://www.artie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Growth features for 14 days, with up to 5 active pipelines and PrivateLink access during the trial.",
+    "url": "https://www.artie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Hi, I’m Robin, Co-Founder and CTO of Artie. At 22, I built my first large-scale ingestion pipeline while working at a startup in San Francisco. We processed billions of events daily and had to keep everything lean to save time and money – a challenge that shaped my approach to data pipelines.",
+    "url": "https://www.artie.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "At a real estate tech startup, I saw firsthand how delays in data ingestion and processing errors hindered productivity. These inefficiencies didn’t just frustrate us – it was clear they were driving up operational costs and holding us back from creating truly powerful data products. That’s when it hit me: unreliable pipelines weren’t just an annoyance; they were a bottleneck for innovation.",
+    "url": "https://www.artie.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "To turn this vision into reality, I teamed up with Jacqueline, my Co-Founder, who took charge of company building and go-to-market strategy while I focused on the product. Together, we joined Y Combinator, onboarded dozens of customers, and received the support of world-class investors.",
+    "url": "https://www.artie.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "The problems haven't gotten simpler, but we've gotten a lot better at solving them. We're still a lean team, still based in San Francisco, and still obsessed with making real-time data replication easy for the engineers who build on it.",
+    "url": "https://www.artie.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "At Artie, we’re all about playing the long game – building products customers will love for years and a team that makes us wonder how we ever got so lucky. We prioritize sustainability over shortcuts, freedom over micromanagement, and results over fluff.",
+    "url": "https://www.artie.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "With a no-ego culture, a bias for action, and a commitment to getting 1% better every day, you’ve got a team that’s not just solving tough problems together but having fun doing it. Join us – whether as a customer or a teammate – and let’s create something extraordinary.",
+    "url": "https://www.artie.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise Account Executive",
+    "url": "https://www.artie.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Sales Development Representative",
+    "url": "https://www.artie.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time CDC from your production database to your warehouse.",
+    "url": "https://www.artie.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Substack is a subscription media platform where writers, podcasters, and video creators build direct relationships with their audiences. It began with paid newsletters and has expanded into an app and social network, but its core remains creator-owned subscriptions and the trust between creators and their subscribers.",
+    "url": "https://www.artie.com/customer-stories/substack",
+    "pass": 1
+   },
+   {
+    "quote": "It was exactly the way I sort of dreamed or imagined a product would work. That's exactly what I want, and exactly what I don't have in this batch solution.",
+    "url": "https://www.artie.com/customer-stories/substack",
+    "pass": 1
+   },
+   {
+    "quote": "Substack's production stack is mainly one Postgres database, plus some DynamoDB added over time. The rule at Substack is that nobody queries production. Analytics, business questions, experiments, models: all of it comes out of Snowflake. Which makes the thing that gets data from one to the other the kind of system nobody thinks about until it stops.",
+    "url": "https://www.artie.com/customer-stories/substack",
+    "pass": 1
+   },
+   {
+    "quote": "It was hands-off and it mostly worked. When it missed an update, Mike had redundancies. Row-count checks compared prod against Snowflake. When a row didn't show up, he had a script that would set",
+    "url": "https://www.artie.com/customer-stories/substack",
+    "pass": 1
+   },
+   {
+    "quote": "on that row in production to force it to sync.",
+    "url": "https://www.artie.com/customer-stories/substack",
+    "pass": 1
+   },
+   {
+    "quote": "The key thing I wanted was CDC because I was like, this will enable real time. But I don't even think I really knew at that point what that would be like, because I never had that in any previous job either.",
+    "url": "https://www.artie.com/customer-stories/substack",
+    "pass": 1
+   },
+   {
+    "quote": "We intend for Snowflake to mirror prod completely.",
+    "url": "https://www.artie.com/customer-stories/substack",
+    "pass": 1
+   },
+   {
+    "quote": "What won him over was not a benchmark or a security review. It was a short demo video on Artie's website: a row inserted in Postgres appeared in the destination, an update was reflected, a delete was gone. It was the product he had been picturing.",
+    "url": "https://www.artie.com/customer-stories/substack",
+    "pass": 1
+   },
+   {
+    "quote": "Artie applies the merge inside the pipeline, so inserts, updates, and deletes land applied and the destination table holds source state rather than a log of changes. That is the whole product difference, and for Mike it was the whole decision.",
+    "url": "https://www.artie.com/customer-stories/substack",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Changes land within a minute with exactly-once delivery, and schema changes carry over on their own.",
+    "url": "https://www.artie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Databases from every acquired product flow into one Iceberg lakehouse on S3 Tables, kept fresh for reporting.",
+    "url": "https://www.artie.com/",
+    "pass": 1
+   },
+   {
+    "quote": "to get one in place. On Enterprise, the BAA is included as part of your contracting process.",
+    "url": "https://www.artie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "No. Data transfer is billed at AWS's own per-GB rates, listed under the calculator. It isn't in the calculator's total, since it depends on how much you read.",
+    "url": "https://www.artie.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "After the startup was acquired by Zendesk, I helped lay the foundation for their CRM offering. We relied heavily on Change Data Capture (CDC) and Kafka, which became integral to Zendesk’s architecture. Zendesk invested in CDC and created Maxwell, an open-source CDC tool for MySQL binlogs, now widely used across the industry.",
+    "url": "https://www.artie.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Then the tool the sync relied on was acquired and set to be sunset, and Mike had a six-month timeline to find something else and move every table onto it.",
+    "url": "https://www.artie.com/customer-stories/substack",
+    "pass": 1
+   },
+   {
+    "quote": "What he wanted was narrower than \"move the data.\" He wanted Snowflake to reflect Postgres and nothing else. When someone at Substack asked him what Artie is actually for, he answered in one line:",
+    "url": "https://www.artie.com/customer-stories/substack",
+    "pass": 1
+   },
+   {
+    "quote": "Microsharding improves application performance by splitting customer data into smaller partitions. From the analytics side, tables that were previously ingested as a single unit would now arrive as multiple fragments that needed to be reassembled into a single logical table downstream.",
+    "url": "https://www.artie.com/customer-stories/clickup-ai-ready-data-platform",
+    "pass": 1
+   },
+   {
+    "quote": "The team evaluated several vendors through technical questionnaires and proofs of concept, eventually narrowing the field to two candidates, including Artie.",
+    "url": "https://www.artie.com/customer-stories/clickup-ai-ready-data-platform",
+    "pass": 1
+   },
+   {
+    "quote": "Artie was deployed in the existing sharded environment and carried forward into microsharding. Fragmented source data could be reliably unified into analytics tables in Snowflake across both setups without rearchitecting pipelines at each stage.",
+    "url": "https://www.artie.com/customer-stories/clickup-ai-ready-data-platform",
+    "pass": 1
+   },
+   {
+    "quote": "With ingestion stabilized, downstream teams were able to act on fresher, more complete data. This enabled new operational initiatives, including personalized outbound motions that contributed to revenue generation, while improving business-as-usual reporting and establishing an AI-ready Snowflake-native platform.",
+    "url": "https://www.artie.com/customer-stories/clickup-ai-ready-data-platform",
+    "pass": 1
+   },
+   {
+    "quote": "Firecrawl runs lean. About 40 people support those 1.5 million users, and the data infrastructure is managed by one person. Rahul Singh joined as Firecrawl's data engineer, he inherited the Artie pipeline when he arrived and has run it solo since.",
+    "url": "https://www.artie.com/customer-stories/firecrawl",
+    "pass": 1
+   },
+   {
+    "quote": "Leadership checks dashboards and reports constantly. With the data arriving in real time, the number on the dashboard reflects the business as it is right now, so decisions about spend and priorities are made on current information.",
+    "url": "https://www.artie.com/customer-stories/firecrawl",
+    "pass": 1
+   },
+   {
+    "quote": "Some workflows are event-driven and only work if the data arrives quickly. That includes customer-facing workflows, like checking whether an account needs to be upgraded, which run off this data.",
+    "url": "https://www.artie.com/customer-stories/firecrawl",
+    "pass": 1
+   },
+   {
+    "quote": "Firecrawl also uses the same pipeline to understand where its own growth is coming from. Usage from agent tools like Hermes and OpenClaw is tracked in BigQuery, on data that comes through Artie, so the team can see how much of its growth is arriving through agents.",
+    "url": "https://www.artie.com/customer-stories/firecrawl",
+    "pass": 1
+   },
+   {
+    "quote": "On the Snowflake side, the data supported BI, internal QA, and billing. Less latency-sensitive, but accuracy still mattered. Replication was managed by a small number of engineers as part of a distributed function, with much of the day-to-day pipeline work falling to one or two people.",
+    "url": "https://www.artie.com/customer-stories/alloy",
+    "pass": 1
+   },
+   {
+    "quote": "The bigger concern was Artie's stage as a company. At the time, Artie was an early-stage startup. The team worried about longevity, acquisition risk, and whether their scale (billions of rows per month) would exceed Artie's production capabilities over time. A bad outcome would mean going back to DMS and starting the evaluation over, likely under different leadership.",
+    "url": "https://www.artie.com/customer-stories/alloy",
+    "pass": 1
+   },
+   {
+    "quote": "We knew DMS was going to fail. The problem was we didn't know when. We actually had to set aside part of our budget for when we'd have to reprocess data due to DMS failures.",
+    "url": "https://www.artie.com/customer-stories/vector-reliable-cdc-iceberg",
+    "pass": 1
+   },
+   {
+    "quote": "The challenge was the heterogeneity of Vector's environment. Every acquired application brought its own database – MySQL, SQL Server, Oracle, Azure SQL – each with its own schema and data model. DMS had to handle all of them, transporting hundreds of millions of rows per month into the data lake.",
+    "url": "https://www.artie.com/customer-stories/vector-reliable-cdc-iceberg",
+    "pass": 1
+   },
+   {
+    "quote": "When Schwegler first evaluated Artie, the architecture and transparent pricing stood out. But Vector's CTO had concerns: Artie was a small, young company. The concern was straightforward: what if the company doesn't exist in a year? What if they get acquired? What would the fallback be?",
+    "url": "https://www.artie.com/customer-stories/vector-reliable-cdc-iceberg",
+    "pass": 1
+   },
+   {
+    "quote": "The capability that mattered most was native data types. Artie carries Engage3's Postgres types end to end, into Snowflake and into Postgres, rather than coercing them through an intermediate universal type model. Engage3's schemas are built on those types. That one capability collapsed two replication products into a single tool.",
+    "url": "https://www.artie.com/customer-stories/engage3",
+    "pass": 1
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/artie/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "the people who own a data pipeline rarely carry the title. Messaging had stayed broad because nobody could tell who ran Postgres and Snowflake.",
+    "url": "https://thegrowthdna.com/case-studies/artie",
+    "pass": 3
+   },
+   {
+    "quote": "We checked the mail provider behind every one of 2,160 target accounts: 63% on clean Google Workspace domains, 18% Outlook-only, 19% behind Barracuda, Mimecast or Proofpoint. The last group never sees cold email. Each segment got its own treatment: full sequences, under-40-word emails for Outlook, and LinkedIn or calls for the gateway-protected accounts.",
+    "url": "https://thegrowthdna.com/case-studies/artie",
+    "pass": 3
+   },
+   {
+    "quote": "HeyReach sequences from the CTO’s account carried the same first line and bullets as the email, aimed at the accounts email could not reach, with a live dashboard showing accounts and contacts touched.",
+    "url": "https://thegrowthdna.com/case-studies/artie",
+    "pass": 3
+   },
+   {
+    "quote": "Barracuda, Mimecast, Proofpoint. Cold email never lands, so these accounts went to LinkedIn and calls.",
+    "url": "https://thegrowthdna.com/case-studies/artie",
+    "pass": 3
+   },
+   {
+    "quote": "Lists, lookalike workflows and sending infrastructure were built so Artie could carry them in-house, which is exactly what happened.",
+    "url": "https://thegrowthdna.com/case-studies/artie",
+    "pass": 3
+   },
+   {
+    "quote": "13–15 employees",
+    "url": "https://thegrowthdna.com/case-studies/artie",
+    "pass": 3
+   },
+   {
+    "quote": "$500K in net-new revenue from cold email, for a company that had never run outbound",
+    "url": "https://thegrowthdna.com/case-studies/artie",
+    "pass": 3
+   },
+   {
+    "quote": "Net new recurring revenue",
+    "url": "https://thegrowthdna.com/case-studies/artie",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "What started as an MVP is now a platform trusted by companies moving hundreds of billions of rows – with sub-minute latency, zero data loss, and none of the pipeline babysitting. We raised a $12M Series A led by Dalton Caldwell at Standard Capital, and now any team can get started without talking to us first.",
+    "url": "https://www.artie.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time CDC from your database to your warehouse",
+    "url": "https://www.artie.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time CDC from your production database to your warehouse.",
+    "url": "https://www.artie.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Artie replicates your production database into your warehouse with change data capture and applies inserts, updates, and deletes in place, so the destination reflects source state rather than a log of changes.",
+    "url": "https://www.artie.com/customer-stories/substack",
+    "pass": 1
+   },
+   {
+    "quote": "Artie is a fully managed platform for real-time replication from databases to warehouses and data lakes using change data capture (CDC). It provides sub-minute latency, exactly-once delivery, and automatic schema evolution without requiring teams to operate streaming infrastructure.",
+    "url": "https://www.artie.com/customer-stories/substack",
+    "pass": 1
+   },
+   {
+    "quote": "is a real-time data replication solution for databases and data warehouses. Artie leverages change data capture (CDC) and stream processing to perform data syncs in a more efficient way, which enables sub-minute latency and helps optimize compute costs. With Artie, any company can set up streaming pipelines in minutes without coding.",
+    "url": "https://www.artie.com/customer-stories/clickup-ai-ready-data-platform",
+    "pass": 1
+   },
+   {
+    "quote": "is a real-time data replication solution for databases and data warehouses. Artie leverages change data capture (CDC) and stream processing to perform data syncs in a more efficient way, which enables sub-minute latency and helps optimize compute costs. With Artie, any company can set up streaming pipelines in minutes.",
+    "url": "https://www.artie.com/customer-stories/firecrawl",
+    "pass": 1
+   },
+   {
+    "quote": "is a real-time data replication solution for databases and data warehouses. Artie leverages change data capture (CDC) and stream processing to perform data syncs in a more efficient way, which enables sub-minute latency and helps optimize compute costs. With Artie, any company can set up streaming pipelines in minutes without coding.",
+    "url": "https://www.artie.com/customer-stories/alloy",
+    "pass": 1
+   },
+   {
+    "quote": "Iceberg was not particularly tied like that. It was pretty much a standalone data standard that could be used by a lot of different consumers.",
+    "url": "https://www.artie.com/customer-stories/vector-reliable-cdc-iceberg",
+    "pass": 1
+   },
+   {
+    "quote": "is a real-time data replication solution for databases and data warehouses. Artie leverages change data capture (CDC) and stream processing to perform data syncs in a more efficient way, which enables sub-minute latency and helps optimize compute costs. With Artie, any company can set up streaming pipelines in minutes without coding.",
+    "url": "https://www.artie.com/customer-stories/vector-reliable-cdc-iceberg",
+    "pass": 1
+   },
+   {
+    "quote": "is an AI-enabled workforce management platform trusted by over 24,000 organizations. The company provides learning management, safety management, workforce scheduling, and operational tools for industries including higher education, K-12, public safety, manufacturing, and government.",
+    "url": "https://www.artie.com/customer-stories/vector-reliable-cdc-iceberg",
+    "pass": 1
+   },
+   {
+    "quote": "Artie runs on an Extra Small warehouse that is suspended most of the time. Pipelines sync about every 15 minutes and most operations finish in under 10 seconds. A 200-million-row bulk load that used to take about 20 minutes now takes about 25 seconds. Snowflake compute for replication dropped by roughly three quarters, and the dedicated replication servers are gone entirely.",
+    "url": "https://www.artie.com/customer-stories/engage3",
+    "pass": 1
+   },
+   {
+    "quote": "is a real-time data replication solution for databases and data warehouses. Artie leverages change data capture (CDC) and stream processing to perform data syncs in a more efficient way, which enables sub-minute latency and helps optimize compute costs. With Artie, any company can set up streaming pipelines in minutes.",
+    "url": "https://www.artie.com/customer-stories/engage3",
+    "pass": 1
+   },
+   {
+    "quote": ": Artie is a real time data replication solution for databases and data warehouses. Artie leverages change data capture (CDC) and stream processing to perform data syncs in a more efficient way, which enables sub-minute latency and helps optimize compute costs. With Artie, any company can set up streaming pipelines in minutes without coding.",
+    "url": "https://www.artie.com/customer-stories/sleeping-duck",
+    "pass": 1
+   },
+   {
+    "quote": "We’re trusted by teams like Substack, Alloy, ClickUp, and Polymarket and raised a Series A from top-tier investors including Standard Capital, Y Combinator, General Catalyst, Pathlight, and the founders of Dropbox and Mode.",
+    "url": "https://www.artie.com/careers/9ed7587a-0653-4e81-ab50-5136a2516639",
+    "pass": 1
+   },
+   {
+    "quote": "Map those architectures to Artie's capabilities with clarity and confidence (CDC, Kafka, cloud data warehouses, replication patterns)",
+    "url": "https://www.artie.com/careers/9ed7587a-0653-4e81-ab50-5136a2516639",
+    "pass": 1
+   },
+   {
+    "quote": "Working knowledge of at least one cloud data warehouse (Snowflake, Iceberg, Databricks, Redshift)",
+    "url": "https://www.artie.com/careers/9ed7587a-0653-4e81-ab50-5136a2516639",
+    "pass": 1
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/artie/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Artie Case Study: Mapping a Data TAM | The Growth DNA",
+    "url": "https://thegrowthdna.com/case-studies/artie",
+    "pass": 3
+   },
+   {
+    "quote": "Artie is a Y Combinator-backed data infrastructure company in San Francisco. Its platform replicates production databases into data warehouses in seconds using change data capture, so teams at companies like Substack, ClickUp and Alloy stop maintaining batch pipelines.",
+    "url": "https://thegrowthdna.com/case-studies/artie",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "started as a newsletter email sending platform and has evolved into an app with a social layer. The core business is still subscriptions, and the trust between subscribers and the people they subscribe to.",
+    "url": "https://www.artie.com/customer-stories/substack",
+    "pass": 1
+   },
+   {
+    "quote": "Automatic email notifications",
+    "url": "https://www.artie.com/customer-stories/vector-reliable-cdc-iceberg",
+    "pass": 1
+   },
+   {
+    "quote": "Have questions before you apply? Email",
+    "url": "https://www.artie.com/careers/9ed7587a-0653-4e81-ab50-5136a2516639",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/artie/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/artie/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "How we mapped Artie's market and showed which accounts email could never reach",
+    "url": "https://thegrowthdna.com/case-studies/artie",
+    "pass": 3
+   },
+   {
+    "quote": "A dead email channel and a LinkedIn cap: 62,808 leads qualified and every account routed to the channel that could reach it",
+    "url": "https://thegrowthdna.com/case-studies/artie",
+    "pass": 3
+   },
+   {
+    "quote": "Of target accounts unreachable or limited by email",
+    "url": "https://thegrowthdna.com/case-studies/artie",
+    "pass": 3
+   },
+   {
+    "quote": "cold email worked in 2023, then slid into spam folders through 2024. By late 2025 the founders called it “completely useless to us right now” and had stopped using it.",
+    "url": "https://thegrowthdna.com/case-studies/artie",
+    "pass": 3
+   },
+   {
+    "quote": "Artie did not know how many accounts existed, how many had a data team, or how many could be emailed at all.",
+    "url": "https://thegrowthdna.com/case-studies/artie",
+    "pass": 3
+   },
+   {
+    "quote": "Artie’s website-visitor flow emailed at most two people a day. We rebuilt it in Clay: qualify the visiting company, find 20 to 50 lookalikes with Ocean.io, find the data people at each with Surfe, Icypeas, Prospeo and Leadmagic, validate twice, and run them in their own evergreen campaign. One visitor became 80 to 200 reachable people, with 5,000 leads queued.",
+    "url": "https://thegrowthdna.com/case-studies/artie",
+    "pass": 3
+   },
+   {
+    "quote": "We checked the mail provider behind every one of 2,160 target accounts: 63% on clean Google Workspace domains, 18% Outlook-only, 19% behind Barracuda, Mimecast or Proofpoint. The last group never sees cold email. Each segment got its own treatment: full sequences, under-40-word emails for Outlook, and LinkedIn or calls for the gateway-protected accounts.",
+    "url": "https://thegrowthdna.com/case-studies/artie",
+    "pass": 3
+   },
+   {
+    "quote": "HeyReach sequences from the CTO’s account carried the same first line and bullets as the email, aimed at the accounts email could not reach, with a live dashboard showing accounts and contacts touched.",
+    "url": "https://thegrowthdna.com/case-studies/artie",
+    "pass": 3
+   },
+   {
+    "quote": "Deliverability uncertain. Stripped-down emails under 40 words, one question, no signature.",
+    "url": "https://thegrowthdna.com/case-studies/artie",
+    "pass": 3
+   },
+   {
+    "quote": "Barracuda, Mimecast, Proofpoint. Cold email never lands, so these accounts went to LinkedIn and calls.",
+    "url": "https://thegrowthdna.com/case-studies/artie",
+    "pass": 3
+   },
+   {
+    "quote": "Email never became a volume channel for Artie. The map of the market did its job.",
+    "url": "https://thegrowthdna.com/case-studies/artie",
+    "pass": 3
+   },
+   {
+    "quote": "blocked or limited on email before a send went out",
+    "url": "https://thegrowthdna.com/case-studies/artie",
+    "pass": 3
+   },
+   {
+    "quote": "→ the visitor flow went from two emails a day to an evergreen lookalike engine with 5,000 leads ready.",
+    "url": "https://thegrowthdna.com/case-studies/artie",
+    "pass": 3
+   },
+   {
+    "quote": "Knowing what email cannot reach.",
+    "url": "https://thegrowthdna.com/case-studies/artie",
+    "pass": 3
+   },
+   {
+    "quote": "If your buyer is hard to see, your email lands in spam, and your only working channel has a daily cap, this is the exact gap we close. We map the market from the company down, find the people who own the problem, and route every account to the channel that can actually reach it.",
+    "url": "https://thegrowthdna.com/case-studies/artie",
+    "pass": 3
+   },
+   {
+    "quote": "$500K in net-new revenue from cold email, for a company that had never run outbound",
+    "url": "https://thegrowthdna.com/case-studies/artie",
+    "pass": 3
+   },
+   {
+    "quote": "Trigger-based cold email aimed at premium annual plans: Pipedrive's full quota of 10 new paying customers a month, 90% annual.",
+    "url": "https://thegrowthdna.com/case-studies/artie",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "大日本プロレスコラボ / BJW Collaboration | ARTie-カスタムスニーカーショップアーティ",
+    "url": "https://artie.base.shop/categories/7770188",
+    "pass": 3
+   },
+   {
+    "quote": "大日本プロレスコラボ / BJW Collaboration",
+    "url": "https://artie.base.shop/categories/7770188",
+    "pass": 3
+   },
+   {
+    "quote": "大日本プロレス公式コラボカスタム｜エア フォース 1 ’07 ベース（ホワイト）",
+    "url": "https://artie.base.shop/categories/7770188",
+    "pass": 3
+   },
+   {
+    "quote": "大日本プロレスの力強さを、あなたの一足に",
+    "url": "https://artie.base.shop/categories/7770188",
+    "pass": 3
+   },
+   {
+    "quote": "本商品は、大日本プロレスとの公式コラボレーションモデルです",
+    "url": "https://artie.base.shop/categories/7770188",
+    "pass": 3
+   },
+   {
+    "quote": "ナイキ エア フォース 1 ’07を正規品代行購入し、大日本プロレスのロゴを取り入れたオリジナル柄の生地でカスタムしてお届けします",
+    "url": "https://artie.base.shop/categories/7770188",
+    "pass": 3
+   },
+   {
+    "quote": "現在、当サイトでのご注文・配送は日本国内のみ承っております",
+    "url": "https://artie.base.shop/categories/7770188",
+    "pass": 3
+   },
+   {
+    "quote": "・本商品はARTieによるカスタム品であり、大日本プロレスとの公式コラボレーション商品です",
+    "url": "https://artie.base.shop/categories/7770188",
+    "pass": 3
+   },
+   {
+    "quote": "View traditional Japanese patterns on the official ARTie shop",
+    "url": "https://note.com/artie1050/n/n2e919ac57578?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Traditional Japanese Aesthetics × Sneakers | Toko New Business",
+    "url": "https://note.com/artie1050/n/n2e919ac57578?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "#sneakers #camellia #japanesepattern",
+    "url": "https://note.com/artie1050/n/n2e919ac57578?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ARTieは、物流会社のアーティクルキャリー株式会社トーコーから生まれたカスタムスニーカー事業です",
+    "url": "https://note.com/artie1050/n/n34b50ce556b5",
+    "pass": 3
+   },
+   {
+    "quote": "江崎グループの一つである静活株式会社が運営している映画館",
+    "url": "https://note.com/shizuoka_pr/n/nb59151565785",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ARTIE｜アートでつながる、 人とつながる。｜静岡市 — アートで、人と人がつながる。それがARTIE（アルティエ）。音楽をはじめとするエンターテイメントを発信する場所、そして人が集まる場所として、静岡市七間町にオープンです。",
+    "url": "https://www.artie-info.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Artie | 高級アウトドア家具専門店 - Artie Garden — Artie Garden International Ltd.は1999年に設立されました。20年間、Artieは高級屋外用家具の開発、製造、販売に専念してきました。",
+    "url": "https://www.artiegarden.com/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "ARTie（アーティ） | ・ 【モダンを揺るがす、日本の色彩。】 2026年... — Jun 8, 2026 · 8likes artie_toko ・【モダンを揺るがす、日本の色彩。 】2026年夏のブランドオープンに向けて、制作を重ねているカスタムスニーカー「ARTie（アーティ）」です。 今回ご紹介するのは、左右、そして角度によって大胆に表情を変える、エネルギッシュな一足。",
+    "url": "https://www.instagram.com/p/DZTy_YBEpZU/",
+    "pass": 3
+   },
+   {
+    "quote": "大日本プロレスコラボ / BJW Collaboration | ARTie-カスタムスニーカ... — ARTie × 大日本プロレス 大日本プロレス公式コラボカスタム｜エア フォース 1 ’07 ベース（ホワイト） スニーカー本体＋カスタム加工込み 大日本プロレスの力強さを、あなたの一足に。",
+    "url": "https://artie.base.shop/categories/7770188",
+    "pass": 3
+   },
+   {
+    "quote": "代表者挨拶 - 【Artie Shop】アーティーショップ — Artie Japan Projectを 応援してくださる皆様へ 平素より格別のお引き立てを賜り厚く御礼申し上げます。 さてこの度Artie Japan Projectの出店サイトの設立となりました。 Artie® [アーティー]とは、 『アート(Art)』を通じて人と人との「つながり(Tie)」を創造するプロジェクトです。 理念にもあります ...",
+    "url": "https://www.artieshop.com/artie/代表者挨拶/",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Stories for Real-Time CDC and AI Teams | Artie — Real teams. Real-time data. From fraud detection to AI features to customer-facing analytics, see how teams rebuilt their data pipelines with Artie.",
+    "url": "https://www.artie.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Artie B2B Case Studies & Customer Successes — See how Artie solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/artie",
+    "pass": 3
+   },
+   {
+    "quote": "6 Artie Case Studies, Success Stories, & Customer Stories — Artie has a 4.8/5 star rating. Learn what their customers think, get 6 free case studies and more.",
+    "url": "https://www.featuredcustomers.com/vendor/artie/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Artie Case Study: Mapping a Data TAM | The Growth DNA — Artie is a Y Combinator-backed data infrastructure company in San Francisco. Its platform replicates production databases like Postgres, MySQL and MongoDB into warehouses such as Snowflake in seconds, using change data capture, so data teams stop maintaining batch pipelines.",
+    "url": "https://thegrowthdna.com/case-studies/artie",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Sleeping Duck achieves fresher data and lower ... — By implementing Artie, Sleeping Duck reduced their data latency from one hour to just fifteen minutes, a fourfold increase in data update frequency. Artie's unique Eco Mode allowed them to adjust replication schedules, slashing their Snowflake ingestion costs by 51%. The plug-and-play solution required zero maintenance and provided th",
+    "url": "https://www.casestudies.com/company/artie/case-study/sleeping-duck-future-proofs-their-data-platform-with-artie",
+    "pass": 3
+   },
+   {
+    "quote": "Artie 2026 Company Profile: Valuation, Funding & Investors ...Artie – Revenue, Valuation & Top Competitors – 2026Artie - 2026 Company Profile, Funding & Investors | The ...Artie. 2026 Company Profile: Valuation, Funding & Investors ...Artie Revenue 2024: $3.7M Est. ARR, $11.1M ValuationArtie — Company Profile | The Company CheckArtie - 2026 Company Profile, Team, Funding & Competitors ... — Artie ",
+    "url": "https://pitchbook.com/profiles/company/528677-20",
+    "pass": 3
+   },
+   {
+    "quote": "Artie – Revenue, Valuation & Top Competitors – 2026 — Discover Artie's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/artie",
+    "pass": 3
+   },
+   {
+    "quote": "Artie - 2026 Company Profile, Funding & Investors | The ... — Oct 15, 2026 · Artie is a Media & Entertainment company based in San Francisco (United States) founded in 2017. Free-to-play battle games are developed by Artie. It operates on a SaaS (Software-as-a-Service) model. Artie has raised $57.9 million across 4 funding rounds from investors including Warner Music, Susquehanna and Harris Blitze",
+    "url": "https://www.thecompanycheck.com/company/b/artie/5x963fds4my5lg72i",
+    "pass": 3
+   },
+   {
+    "quote": "Artie. 2026 Company Profile: Valuation, Funding & Investors ...Artie Revenue 2024: $3.7M Est. ARR, $11.1M ValuationArtie — Company Profile | The Company CheckArtie - 2026 Company Profile, Team, Funding & Competitors ... — What is the size of Artie.? Artie. has 17 total employees. What industry is Artie. in? Artie.’s primary industry is Entertainment Software. Is Artie. a private or public company?",
+    "url": "https://pitchbook.com/profiles/company/235060-75",
+    "pass": 3
+   },
+   {
+    "quote": "Artie Revenue 2024: $3.7M Est. ARR, $11.1M Valuation — Oct 30, 2026 · What is Artie's revenue? Artie generates an estimated $3.7M in annual revenue. Who founded Artie? Artie was founded by Jacqueline Cheong. Who is the CEO of Artie? The CEO of Artie is Jacqueline Cheong. How much funding does Artie have? Artie raised $0. How many employees does Artie have? Artie has 8 employees. Where is Artie hea",
+    "url": "https://getlatka.com/companies/artie.com",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "ARTie (アーティ）スニーカーカスタムショップ｜note Nov 4, 2026 · ARTie (アーティ）スニーカーカスタムショップ ARTie（アーティ）は、アーティクルキャリー株式会社トーコーの新事業です。 葛飾北斎の波や椿、金魚などの和柄を取り入れたカスタムスニーカーを、一足ずつ手作業で仕上げています。",
+    "url": "https://note.com/artie1050",
+    "pass": 3
+   },
+   {
+    "quote": "동백꽃 무늬 스니커즈. 발끝과 스우시로 보는 「빨강: 동백」｜ARTie(... 발끝에는 둥근 꽃이 여러 송이. 옆면에는 꽃잎과 잎사귀가 가느다란 라인을 따라 늘어서 있습니다. 오늘은 ARTie(아티)의 「빨강: 동백」을 한 켤레 속 두 곳의 시선에서 바라봅니다.발끝에서는 꽃의 형태와 색채의 겹침이 보인다둥그스름한 발끝에는 하얗고 분홍빛인 꽃, 초록색 잎이 한데 어우러져 ...",
+    "url": "https://note.com/artie1050/n/n2e919ac57578?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "Camellia Pattern Sneakers: Looking at \"Red: Camellia\" through ... On the toe, multiple rounded flowers gather. Along the side, petals and leaves trace a sleek, slender line. Today, let's take a look at ARTie's \"Red: Camellia\" from two different vantage points on a single pair.At the toe, overlapping floral shapes and colors come into viewOn the rounded toe are",
+    "url": "https://note.com/artie1050/n/n2e919ac57578?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "一足を包む、赤い風呂敷。和柄スニーカーに込めた「結ぶ、繋ぐ」｜ART... ARTieは、物流会社のアーティクルキャリー株式会社トーコーから生まれたカスタムスニーカー事業です。 和柄やアートを取り入れたスニーカーを、一足ずつ手作業で仕上げています。 初めて履く前に、少しだけ靴を手に取って、波の線や富士山を眺める。",
+    "url": "https://note.com/artie1050/n/n34b50ce556b5",
+    "pass": 3
+   },
+   {
+    "quote": "江 グループ社長 ... - note（ノート）note：役員一覧 | 社長・取締役の合計7名加藤 貞顕（note 創業社長）の経歴・出身・人となり｜社長JP江 グループ社長 ... - note（ノート）note 社長｜加藤貞顕氏と歴代社長の一覧 ARTIE（アルティエ）の最終段階でコロナがやってきた。静活の中心事業である映画館事業も閉鎖で売上高97%減の月もあった。あらゆる企業がコロナのダメージを受けて、設備投資を諦めてどれだけ節約していくかって時分に、ARTIEをやるかやらないかの決断を迫られた。結局、計画通りにやることにしたんだけど。 理由は三つある。 一つ目は、前のボウリング場をコロナが流行り始める2カ月前に解体しちゃっていたから。もしコロナが半年先にきてたら壊せなかったよね。しばらく様子を見よう、となる。ただもう、壊しちゃったからには次を建てなければ利益が出ない。 二つめ目は、",
+    "url": "https://note.com/shizuoka_pr/n/nb59151565785",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "ARTie(アーティ）スニーカーカスタムショップ｜note",
+    "url": "https://note.com/artie1050",
+    "pass": 3
+   },
+   {
+    "quote": "つま先に、富士山。「白：葛飾北斎」の和柄スニーカー",
+    "url": "https://note.com/artie1050",
+    "pass": 3
+   },
+   {
+    "quote": "ARTie(アーティ）スニーカーカスタムショップ",
+    "url": "https://note.com/artie1050",
+    "pass": 3
+   },
+   {
+    "quote": "一足を包む、赤い風呂敷。和柄スニーカーに込めた「結ぶ、繋ぐ」",
+    "url": "https://note.com/artie1050",
+    "pass": 3
+   },
+   {
+    "quote": "椿柄のスニーカー。つま先とスウッシュで見る「赤：椿」",
+    "url": "https://note.com/artie1050",
+    "pass": 3
+   },
+   {
+    "quote": "川島町から、和柄を日常の足元へ。ARTieの柄選びの出発点",
+    "url": "https://note.com/artie1050",
+    "pass": 3
+   },
+   {
+    "quote": "동백꽃 무늬 스니커즈. 발끝과 스우시로 보는 「빨강: 동백」｜ARTie(アーティ）スニーカーカスタムショップ",
+    "url": "https://note.com/artie1050/n/n2e919ac57578?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "동백꽃 무늬 스니커즈. 발끝과 스우시로 보는 「빨강: 동백」",
+    "url": "https://note.com/artie1050/n/n2e919ac57578?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "ARTie(アーティ）スニーカーカスタムショップ",
+    "url": "https://note.com/artie1050/n/n2e919ac57578?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "발끝에는 둥근 꽃이 여러 송이. 옆면에는 꽃잎과 잎사귀가 가느다란 라인을 따라 늘어서 있습니다. 오늘은 ARTie(아티)의 「빨강: 동백」을 한 켤레 속 두 곳의 시선에서 바라봅니다.",
+    "url": "https://note.com/artie1050/n/n2e919ac57578?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "발끝에서는 꽃의 형태와 색채의 겹침이 보인다",
+    "url": "https://note.com/artie1050/n/n2e919ac57578?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "둥그스름한 발끝에는 하얗고 분홍빛인 꽃, 초록색 잎이 한데 어우러져 보입니다. 사진의 좌우를 비교해 보면 흰 꽃이 눈에 들어오는 위치도, 분홍빛 꽃이 보이는 모습도 조금씩 다릅니다.",
+    "url": "https://note.com/artie1050/n/n2e919ac57578?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "스우시에서는 꽃잎과 잎사귀가 가느다란 라인을 따라 보인다",
+    "url": "https://note.com/artie1050/n/n2e919ac57578?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "옆면의 스우시로 시선을 옮기면, 뒤꿈치로 뻗어 나가는 라인 안으로 꽃잎과 잎사귀의 일부분이 보이기 시작합니다. 앞쪽 신발에서는 스우시의 둥근 부분에 분홍빛 꽃이 보이고, 가늘어지는 끝부분을 향해 잎사귀와 꽃잎이 이어집니다.",
+    "url": "https://note.com/artie1050/n/n2e919ac57578?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "Camellia Pattern Sneakers: Looking at \"Red: Camellia\" through the Toe and Swoosh｜ARTie(アーティ）スニーカーカスタムショップ",
+    "url": "https://note.com/artie1050/n/n2e919ac57578?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Camellia Pattern Sneakers: Looking at \"Red: Camellia\" through the Toe and Swoosh",
+    "url": "https://note.com/artie1050/n/n2e919ac57578?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ARTie(アーティ）スニーカーカスタムショップ",
+    "url": "https://note.com/artie1050/n/n2e919ac57578?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On the toe, multiple rounded flowers gather. Along the side, petals and leaves trace a sleek, slender line. Today, let's take a look at ARTie's \"Red: Camellia\" from two different vantage points on a single pair.",
+    "url": "https://note.com/artie1050/n/n2e919ac57578?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "At the toe, overlapping floral shapes and colors come into view",
+    "url": "https://note.com/artie1050/n/n2e919ac57578?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On the rounded toe area, white and pink flowers mingle with green leaves in a cohesive cluster. Comparing the left and right shoes in the photo, where the white blossoms catch your eye and how the pink petals appear differ slightly between each side.",
+    "url": "https://note.com/artie1050/n/n2e919ac57578?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Along the Swoosh, petals and leaves flow along a slender line",
+    "url": "https://note.com/artie1050/n/n2e919ac57578?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Shift your focus to the side Swoosh, and fragments of petals and leaves emerge within the line extending back toward the heel. On the shoe in the foreground, a pink bloom sits within the curved sweep of the Swoosh, followed by leaves and petals tracing the tapering tail.",
+    "url": "https://note.com/artie1050/n/n2e919ac57578?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "一足を包む、赤い風呂敷。和柄スニーカーに込めた「結ぶ、繋ぐ」｜ARTie(アーティ）スニーカーカスタムショップ",
+    "url": "https://note.com/artie1050/n/n34b50ce556b5",
+    "pass": 3
+   },
+   {
+    "quote": "一足を包む、赤い風呂敷。和柄スニーカーに込めた「結ぶ、繋ぐ」",
+    "url": "https://note.com/artie1050/n/n34b50ce556b5",
+    "pass": 3
+   },
+   {
+    "quote": "ARTie(アーティ）スニーカーカスタムショップ",
+    "url": "https://note.com/artie1050/n/n34b50ce556b5",
+    "pass": 3
+   },
+   {
+    "quote": "赤い布を結ぶと、正面にはARTieのロゴ。その手前に、和柄のスニーカーが並んでいます。",
+    "url": "https://note.com/artie1050/n/n34b50ce556b5",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、スニーカーの隣に写っている赤い包みから、ARTie（アーティ）が大切にしている「結ぶ、繋ぐ」という言葉をご紹介します。",
+    "url": "https://note.com/artie1050/n/n34b50ce556b5",
+    "pass": 3
+   },
+   {
+    "quote": "布の上には、きゅっと結ばれた結び目。その下には、いくつもの線が重なり合うARTieのマークがあります。写真の中に、布の結び目とロゴの結び目が並んでいます。",
+    "url": "https://note.com/artie1050/n/n34b50ce556b5",
+    "pass": 3
+   },
+   {
+    "quote": "「結ぶ、繋ぐ」は、ARTieが掲げている言葉です。昔から親しまれてきた和柄を、普段の装いで楽しめるスニーカーへ。赤い包みを眺めていると、その言葉を「手に取るまでの時間」にも重ねたくなります。",
+    "url": "https://note.com/artie1050/n/n34b50ce556b5",
+    "pass": 3
+   },
+   {
+    "quote": "もう一枚の写真では、白いスニーカーが手前にあります。つま先には青い波と富士山。赤い布が奥に回ると、今度は白と青が目に入ります。",
+    "url": "https://note.com/artie1050/n/n34b50ce556b5",
+    "pass": 3
+   },
+   {
+    "quote": "理念や街への想いから導かれる戦略 | 江﨑グループ社長インタビュー（後編）｜静岡みんなの広報 | まちづくり・地方創生メディア",
+    "url": "https://note.com/shizuoka_pr/n/nb59151565785",
+    "pass": 3
+   },
+   {
+    "quote": "理念や街への想いから導かれる戦略 | 江﨑グループ社長インタビュー（後編）",
+    "url": "https://note.com/shizuoka_pr/n/nb59151565785",
+    "pass": 3
+   },
+   {
+    "quote": "静岡みんなの広報 | まちづくり・地方創生メディア",
+    "url": "https://note.com/shizuoka_pr/n/nb59151565785",
+    "pass": 3
+   },
+   {
+    "quote": "静岡みんなの広報編集部は、江崎グループの江﨑和明社長に",
+    "url": "https://note.com/shizuoka_pr/n/nb59151565785",
+    "pass": 3
+   },
+   {
+    "quote": "をオープンした経緯やまちづくりに対する考えを伺いました。",
+    "url": "https://note.com/shizuoka_pr/n/nb59151565785",
+    "pass": 3
+   },
+   {
+    "quote": "コロナで既存事業の売上高97%減。迫られる決断。",
+    "url": "https://note.com/shizuoka_pr/n/nb59151565785",
+    "pass": 3
+   },
+   {
+    "quote": "静岡市七間町のエンターテイメント施設「ARTIE」",
+    "url": "https://note.com/shizuoka_pr/n/nb59151565785",
+    "pass": 3
+   },
+   {
+    "quote": "の最終段階でコロナがやってきた。静活の中心事業である映画館事業も閉鎖で売上高97%減の月もあった。あらゆる企業がコロナのダメージを受けて、設備投資を諦めてどれだけ節約していくかって時分に、ARTIEをやるかやらないかの決断を迫られた。結局、計画通りにやることにしたんだけど。",
+    "url": "https://note.com/shizuoka_pr/n/nb59151565785",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Artie Lange (@artiequitter) / X Artie Lange @artiequitter Tour, podcast, contact and more at ArtieLange.com artielange.com",
+    "url": "https://x.com/artiequitter",
+    "pass": 3
+   },
+   {
+    "quote": "Artie (@Artie_P) / X Artie @Artie_P Arctic fox character and mascot performer appearing at various conventions and events! | Fursuit V1 by @ Onefurallstudio, V2 by @ MadeFurYou Virginia, USA twitch.tv/artie_p",
+    "url": "https://x.com/Artie_P",
+    "pass": 3
+   },
+   {
+    "quote": "Artie (@artiewellness) / X Artie @artiewellness Oct 28 If you’re seeing this, this is the sign you needed to give yourself a treat",
+    "url": "https://x.com/artiewellness",
+    "pass": 3
+   },
+   {
+    "quote": "Artie Ike (@ArtieIkeelgt) / X Artie Ike, your friendly blue jaguar. 3D AI image & video creator (SFW Only). Paid commissions & auctions coming soon.",
+    "url": "https://x.com/ArtieIkeelgt",
+    "pass": 3
+   },
+   {
+    "quote": "artie on X: \"あれ、もしかして投稿タイミング人の心無いやつだったり... artie on X: \"あれ、もしかして投稿タイミング人の心無いやつだったりします？\" / X",
+    "url": "https://x.com/artie44307081/status/2126925859592507478",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Artie - LinkedIn Artie | 5,918 followers on LinkedIn. Power your AI with real-time data. Sub-minute replication to Snowflake, Databricks, Redshift, and more. | Data loses value the second it goes stale. Artie ...",
+    "url": "https://www.linkedin.com/company/artie-labs",
+    "pass": 3
+   },
+   {
+    "quote": "artie - LinkedIn Artie is a commercial infrastructure company built to help creators get more premium projects made. Founded by former Google and YouTube executives Matt McDonald and Derek Scobie, Artie bridges ...",
+    "url": "https://www.linkedin.com/company/artieco",
+    "pass": 3
+   },
+   {
+    "quote": "Artie - LinkedIn Artie | Artie automates the entire data ingestion lifecycle, from capturing changes to merges, advanced backfill methodologies, and observability, and scales to billions of change events per day. We eliminate brittle orchestration, manual backfill logic, and silent failures by delivering production-grade infrastructure you can trust. Set up in <1 day with no ongoing maintenance re",
+    "url": "https://na.linkedin.com/products/artie-technologies-artie-yc-s23/",
+    "pass": 3
+   },
+   {
+    "quote": "Artie Laing - Director at A List Entertainment | LinkedInArtie Gindidis - Partner | Human Capital at Deloitte | LinkedInArtie Roth - LinkedInArtie Ioakim - CEO & Co-Founder at NVELOP Real Estate | LinkedIn Director at A List Entertainment · Experience: A LIst Entertainment · Education: Canberra Grammar · Location: Greater Sydney Area · 500+ connections on LinkedIn. View Artie Laing’s profile on Li",
+    "url": "https://au.linkedin.com/in/artielaing",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Artie Lange - FacebookArtie Garden - FacebookArtie - FacebookArtie Kassimis - FacebookArtie Abrams (Glee) - FacebookArtie Parker - Facebook阿堤 Artie - Facebook Oct 11, 2023 · Artie Lange. 246,489 followers · 23 talking about this. Welcome to the Official Facebook page of Artie Lange. Go to the events tab and buy tickets to see Artie, perform, live! Oct 21, 2026 · Artie Garden. 88,966 followers · 5,",
+    "url": "https://www.facebook.com/artiequitter/",
+    "pass": 3
+   },
+   {
+    "quote": "Artie Garden - FacebookArtie - FacebookArtie Kassimis - FacebookArtie Abrams (Glee) - FacebookArtie Parker - Facebook阿堤 Artie - Facebook Oct 21, 2026 · Artie Garden. 88,966 followers · 5,674 talking about this. ARTIE | Est. 1999 Devoted to handcrafted outdoor furniture, supply for patios, hotels and cruises. Sep 1, 2026 · Artie. 4,690 followers. Warm meals. Exceptional nutrition. Made beautifully ",
+    "url": "https://www.facebook.com/ArtieGarden/",
+    "pass": 3
+   },
+   {
+    "quote": "Artie - FacebookArtie Kassimis - FacebookArtie Abrams (Glee) - FacebookArtie Parker - Facebook阿堤 Artie - Facebook Sep 1, 2026 · Artie. 4,690 followers. Warm meals. Exceptional nutrition. Made beautifully simple. Oct 25, 2026 · Artie Kassimis. 5,433 followers · 315 talking about this. My real name is Aristotle but I have always been known as Artie. In Freshman year of High School, I asked Brother S",
+    "url": "https://www.facebook.com/feedartie/",
+    "pass": 3
+   },
+   {
+    "quote": "Artie Kassimis - Facebook Oct 25, 2026 · Artie Kassimis. 5,433 followers · 315 talking about this. My real name is Aristotle but I have always been known as Artie. In Freshman year of High School, I asked Brother Sumner to call me Artie...",
+    "url": "https://www.facebook.com/artiek1/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.artie.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.artie.com/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.artie.com/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.artie.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.artie.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.artie.com/customer-stories/substack",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.artie.com/customer-stories/clickup-ai-ready-data-platform",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.artie.com/customer-stories/firecrawl",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.artie.com/customer-stories/alloy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.artie.com/customer-stories/vector-reliable-cdc-iceberg",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.artie.com/customer-stories/engage3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.artie.com/customer-stories/sleeping-duck",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.artie.com/careers/9ed7587a-0653-4e81-ab50-5136a2516639",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.artie.com/customer-stories/logos/engage3.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.artie.com/customer-stories/logos/firecrawl.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.artie.com/customer-stories/logos/clickup.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.artie.com/customer-stories/logos/vector-solutions.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.artie-info.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.artiegarden.com/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/p/DZTy_YBEpZU/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://artie.base.shop/categories/7770188",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arterior.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/Active_JAPAN",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/artie",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/artie/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://thegrowthdna.com/case-studies/artie",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/528677-20",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/artie",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/artie/5x963fds4my5lg72i",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/235060-75",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/artie1050",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/artie1050/n/n2e919ac57578?hl=ko",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/artie1050/n/n2e919ac57578?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/artie1050/n/n34b50ce556b5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/artiequitter",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Artie_P",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/artiewellness",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ArtieIkeelgt",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/artie-labs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/artieco",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://na.linkedin.com/products/artie-technologies-artie-yc-s23/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://au.linkedin.com/in/artielaing",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/artiequitter/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ArtieGarden/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/feedartie/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/artiek1/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/shizuoka_pr/n/nb59151565785",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/artie44307081/status/2126925859592507478",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Artie 日本 導入",
+   "results": [
+    "https://www.artie-info.com/",
+    "https://www.artiegarden.com/ja/",
+    "https://www.instagram.com/p/DZTy_YBEpZU/",
+    "https://artie.base.shop/categories/7770188",
+    "https://www.artieshop.com/artie/代表者挨拶/",
+    "https://note.com/artie1050/n/nf4941219101e",
+    "https://www.arti-tokyo.com/service/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Artie 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://www.arterior.co.jp/",
+    "https://arte-japan.com/",
+    "http://jp-arte.com/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Artie Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Active_JAPAN"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 1
+  },
+  {
+   "query": "Artie manufacturing customer case study",
+   "results": [
+    "https://www.artie.com/customers",
+    "https://www.casestudies.com/company/artie",
+    "https://www.featuredcustomers.com/vendor/artie/case-studies",
+    "https://thegrowthdna.com/case-studies/artie",
+    "https://www.casestudies.com/company/artie/case-study/sleeping-duck-future-proofs-their-data-platform-with-artie",
+    "https://www.featuredcustomers.com/vendor/artie",
+    "https://www.artie.com/customer-stories/alloy"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Artie white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://creators.riotgames.com/en-us",
+    "https://partner.microsoft.com/en-US/partnership/partner-benefits-guide"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Artie founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/528677-20",
+    "https://compworth.com/company/artie",
+    "https://www.thecompanycheck.com/company/b/artie/5x963fds4my5lg72i",
+    "https://pitchbook.com/profiles/company/235060-75",
+    "https://getlatka.com/companies/artie.com",
+    "https://www.thecompanycheck.com/company/b/artie/tmcoau0c2hitqr0ks",
+    "https://tracxn.com/d/companies/artie/__oZiz_kC4fssK74j8KmS2kNeE4SEPfjFiQFmNY8ZO7wo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Artie",
+   "results": [
+    "https://note.com/artie1050",
+    "https://note.com/artie1050/n/n2e919ac57578?hl=ko",
+    "https://note.com/artie1050/n/n2e919ac57578?hl=en",
+    "https://note.com/artie1050/n/n34b50ce556b5",
+    "https://note.com/shizuoka_pr/n/na58c72276e3b",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/takamartie/n/n2b6418ee4a5a"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Artie",
+   "results": [
+    "https://x.com/artiequitter",
+    "https://x.com/Artie_P",
+    "https://x.com/artiewellness",
+    "https://x.com/ArtieIkeelgt",
+    "https://x.com/artie_stico",
+    "https://x.com/Strelitzia21_",
+    "https://x.com/ArtieDoko"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Artie",
+   "results": [
+    "https://www.linkedin.com/company/artie-labs",
+    "https://www.linkedin.com/company/artieco",
+    "https://na.linkedin.com/products/artie-technologies-artie-yc-s23/",
+    "https://au.linkedin.com/in/artielaing",
+    "https://au.linkedin.com/in/artie-gindidis-54a35b7",
+    "https://ca.linkedin.com/in/artie-roth-8b7025b4",
+    "https://je.linkedin.com/in/artie-ioakim-51a414101"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Artie",
+   "results": [
+    "https://www.facebook.com/artiequitter/",
+    "https://www.facebook.com/ArtieGarden/",
+    "https://www.facebook.com/feedartie/",
+    "https://www.facebook.com/artiek1/",
+    "https://www.facebook.com/ArtieAbramsGLEE/",
+    "https://www.facebook.com/artie.b.parker/",
+    "https://www.facebook.com/ArtiexSinger/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Artie note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/shizuoka_pr/n/nb59151565785",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://shachojp.com/p/note/",
+    "https://note.com/shizuoka_pr/n/na58c72276e3b",
+    "https://the-shashi.com/tse/5243/ceo/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Artie X 投稿",
+   "results": [
+    "https://x.com/artie44307081/status/2126925859592507478",
+    "https://www.patreon.com/cw/artie52/posts?l=ja-JP",
+    "https://www.instagram.com/artiexhouse/",
+    "https://www.instagram.com/x_x.artie.x_x/",
+    "https://x.com/artie44307081",
+    "https://www.artie.com/",
+    "https://www.youtube.com/@Artie_x"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式13頁／PDF・画像4件／外部38頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式13頁／PDF・画像4件／外部38頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式13頁／PDF・画像4件／外部38頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像4件／外部38頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式13頁／PDF・画像4件／外部38頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式13頁／PDF・画像4件／外部38頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式13頁／PDF・画像4件／外部38頁・検索12回）"
+ }
+}

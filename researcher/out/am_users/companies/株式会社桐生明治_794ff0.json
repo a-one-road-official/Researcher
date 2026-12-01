@@ -1,0 +1,953 @@
+{
+ "name": "株式会社桐生明治",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T07:44:06.457256+00:00",
+ "official_url": "http://k-meiji.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "■所在地",
+    "value": "[太田事業所]〒373-0019　群馬県太田市吉沢町929-1 [本社工場]〒376-0013　群馬県桐生市広沢町5丁目1122番地 [R&D] 〒376-0013　群馬県桐生市広沢町5丁目1277－2 [総務部]〒376-0013　群馬県桐生市広沢町5丁目1381-1",
+    "url": "https://k-meiji.jp/pages/2/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒",
+    "url": "https://k-meiji.jp/pages/77/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒",
+    "url": "https://k-meiji.jp/pages/78/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "■代表者",
+    "value": "代表取締役社長　川中子雅夫 取締役常務　川中子　忍",
+    "url": "https://k-meiji.jp/pages/2/",
+    "pass": 1
+   },
+   {
+    "label": "代表責任者",
+    "value": "代表取締役社長 川中子 雅夫",
+    "url": "https://k-meiji.jp/files/libs/2942/202509101013029786.pdf",
+    "pass": 2
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "■従業員数",
+    "value": "各拠点合計96名・令和6年4月時点",
+    "url": "https://k-meiji.jp/pages/2/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "■業務内容",
+    "value": "各種精密部品（半導体・医療機・電子部品・建機・遊技機・OA機器シャフト） 各種自動車部品加工、製造 組立業務など",
+    "url": "https://k-meiji.jp/pages/2/",
+    "pass": 1
+   },
+   {
+    "label": "太田事業所",
+    "value": "群馬県太田市吉沢町 929-1",
+    "url": "https://k-meiji.jp/files/libs/2512/202407221705466567.pdf",
+    "pass": 2
+   }
+  ],
+  "取引先": [
+   {
+    "label": "■主要取引先",
+    "value": "（1）株式会社山田製作所 （2）株式会社小倉クラッチ （3）バンドー化学株式会社 その他150社以上 （順不同）",
+    "url": "https://k-meiji.jp/pages/2/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "■関連会社",
+    "value": "有限会社明治パーツ",
+    "url": "https://k-meiji.jp/pages/2/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "「高品質な製品をお客様にお届けしたい」この精神は昔も今も変わっていません",
+    "url": "https://k-meiji.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "我々の第一の責任は我々の製品及びサービスを",
+    "url": "https://k-meiji.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "洗練された製品は、最新鋭の生産設備と測定機器、厳格な品質管理のもと生まれています",
+    "url": "https://k-meiji.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "モノづくりを支える精密部品製造のスペシャリストとして、「良い製品を早くそして安く」お届けする",
+    "url": "https://k-meiji.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社桐生明治は、最新の精密機械と共に技術の向上と精神を高めて、品質と信頼を製品に込めて作り続けます",
+    "url": "https://k-meiji.jp/pages/38/",
+    "pass": 1
+   },
+   {
+    "quote": "１・ 地域住民の皆様の生活環境、また当社製品の有害化学部質や工程から排出される廃油・廃液に",
+    "url": "https://k-meiji.jp/pages/38/",
+    "pass": 1
+   },
+   {
+    "quote": "平成29年2月14日創業者逝去により専務取締役で長男の川中子雅夫が代表取締役社長に就任と同時に新工場「太田事業所」立ち上げと社名を「株式会社桐生明治」となりました、今後は技術の向上と品質の安定に力を注ぎながら若手の育成とより多くのお客様に愛されるよう社員一丸と成って「良い製品を早くそして安く」をモットーに一歩一歩前進して行きたいと思います、今後とも皆様の変わらぬご指導となお一層のお引き立て賜りますよう宜しくお願い申し上げましてご挨拶とさせていただききます",
+    "url": "https://k-meiji.jp/pages/2/",
+    "pass": 1
+   },
+   {
+    "quote": "こちらでは、当社選りすぐりの製品群をご紹介いたします",
+    "url": "https://k-meiji.jp/pages/11/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介【1】",
+    "url": "https://k-meiji.jp/pages/11/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介【2】（※クリックすると画像が拡大します）",
+    "url": "https://k-meiji.jp/pages/11/",
+    "pass": 1
+   },
+   {
+    "quote": "製品につきまして、納期、仕様等、詳しくお知りになりたい方は、",
+    "url": "https://k-meiji.jp/pages/11/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度な製品やプレート加工などの測定で使用しています",
+    "url": "https://k-meiji.jp/pages/9/",
+    "pass": 1
+   },
+   {
+    "quote": "カメラ倍率2000倍と高画質で製品分析や非接触での粗さ測定も可能です",
+    "url": "https://k-meiji.jp/pages/9/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの事業の本質は、社会の変化に創造的に適応し、世界中で必要とされる製品を創る企業から持ち込まれる、難易度の高い「困った」を最新の設備・圧倒的な切削加工技術と、試行錯誤の手間を惜しまない「自営業者的技術者集団」で「良かったに変える」ことです",
+    "url": "https://k-meiji.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "モノづくりを支える精密部品製造のスペシャリストとして、「良い製品を早くそして安く」お届けする",
+    "url": "https://k-meiji.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "■仕 様：シャフトなど長尺製品や短いカラーなど変幻自在です",
+    "url": "https://k-meiji.jp/pages/11/detail=1/b_id=17/r_id=5/",
+    "pass": 1
+   },
+   {
+    "quote": "1. 地域住民の皆様の生活環境、また当社製品の有害化学物質や",
+    "url": "https://k-meiji.jp/files/libs/2942/202509101013029786.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "遊戯機器関連/ヒンジ部品・インサート部品・アウトサート部品/樹脂製品加工/マシニング加工",
+    "url": "https://mono.ipros.com/product/detail/2000521691/",
+    "pass": 3
+   },
+   {
+    "quote": "今後は技術の向上と品質の安定に力を注ぎながら若手の育成とより多くのお客様に愛されるよう社員一丸と成って「良い製品を早くそして安く」をモットーに一歩一歩前進して行きたいと思います",
+    "url": "https://mono.ipros.com/product/detail/2000521691/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (14)",
+    "url": "https://mono.ipros.com/product/detail/2000521691/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "自動車業界の大転換期の中、EV・PHEV・FCVなどの超精密部品に対応すべく社員一丸となって品質レベルの向上を目指しています",
+    "url": "https://k-meiji.jp/pages/38/",
+    "pass": 1
+   },
+   {
+    "quote": "各種精密部品（半導体・医療機・電子部品・建機・遊技機・OA機器シャフト）",
+    "url": "https://k-meiji.jp/pages/2/",
+    "pass": 1
+   },
+   {
+    "quote": "各種自動車部品加工、製造",
+    "url": "https://k-meiji.jp/pages/2/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器関連部品（人工呼吸器、内視鏡、歯科医療器具、マンモグラフィ、ハンドピース部品など）",
+    "url": "https://k-meiji.jp/pages/11/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社の医療機器関連部品は大手医療機器製造メーカーとも取引があり、",
+    "url": "https://k-meiji.jp/pages/11/",
+    "pass": 1
+   },
+   {
+    "quote": "人工呼吸器、内視鏡、歯科医療器具、マンモグラフィ、ハンドピース部品などがございます",
+    "url": "https://k-meiji.jp/pages/11/",
+    "pass": 1
+   },
+   {
+    "quote": "※新型コロナウイルス感染拡大の影響で、医療機器の部品調達が困難となっておりますが、",
+    "url": "https://k-meiji.jp/pages/11/",
+    "pass": 1
+   },
+   {
+    "quote": "ステアリングコラム部品や自動車用空調機部品・車載チューナー・CVT関連部品・ターボチャージャー部品などの重要保安部品を加工しています",
+    "url": "https://k-meiji.jp/pages/11/",
+    "pass": 1
+   },
+   {
+    "quote": "産業用ロボットやポンプなどのモーターシャフト",
+    "url": "https://k-meiji.jp/pages/11/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット産業用モーターシャフトやオイルポンプ、ウオーターポンプ、コーヒーミル用モーターなどのシャフトを加工",
+    "url": "https://k-meiji.jp/pages/11/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体装置部品です、非常に厳しい精度が要求されます",
+    "url": "https://k-meiji.jp/pages/11/",
+    "pass": 1
+   },
+   {
+    "quote": "※自動車関連（電気自動車：BEV、プラグインハイブリット：PHV、燃料電池車：FCV）医療関連、OA機器関連、遊技機関連など、各種精密部品を切削加工している会社です",
+    "url": "https://k-meiji.jp/pages/77/",
+    "pass": 1
+   },
+   {
+    "quote": "※自動車関連（電気自動車：BEV、プラグインハイブリット：PHV、燃料電池車：FCV）医療関連、OA機器関連、遊技機関連など、各種精密部品を切削加工している会社です",
+    "url": "https://k-meiji.jp/pages/78/",
+    "pass": 1
+   },
+   {
+    "quote": "各種精密部品(半導体、医療機、 電子部品、建機、遊技機、OA 機器)",
+    "url": "https://k-meiji.jp/files/libs/2512/202407221705466567.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "各種精密部品(半導体、医療機、 電子部品、建機、遊技機、OA 機器)及び各種自動車部品の製造及び加工",
+    "url": "https://k-meiji.jp/files/libs/2512/202407221705466567.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "各種精密部品(半導体、医療機、電子部品、建機、遊技機、OA 機器)及び各種自動車部品の製造及び加工",
+    "url": "https://k-meiji.jp/files/libs/2512/202407221705466567.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "事 業 A H 精密部品・自動車部品の製造及び加工",
+    "url": "https://k-meiji.jp/files/libs/2972/202510141730066228.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "『製作事例』治具部品 切削加工 (アルミ、A2017材)",
+    "url": "https://mono.ipros.com/product/detail/2000521691/",
+    "pass": 3
+   },
+   {
+    "quote": "砂型アルミ鋳物 ブラケット｜1個から月産30個まで 木型から一貫",
+    "url": "https://mono.ipros.com/product/detail/2000521691/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミ金型鋳物｜砂型では多くダイカストでは少ない数量に",
+    "url": "https://mono.ipros.com/product/detail/2000521691/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ｜群馬県桐生市の株式会社桐生明治（公式ホームページ）",
+    "url": "https://k-meiji.jp/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "メールでのお問い合わせ・資料請求はこちらから",
+    "url": "https://k-meiji.jp/pages/11/",
+    "pass": 1
+   },
+   {
+    "quote": "▼お問い合わせは、下記電話番号までお寄せください",
+    "url": "https://k-meiji.jp/pages/11/detail=1/b_id=17/r_id=1/",
+    "pass": 1
+   },
+   {
+    "quote": "▼お問い合わせは、下記電話番号までお寄せください",
+    "url": "https://k-meiji.jp/pages/11/detail=1/b_id=17/r_id=4/",
+    "pass": 1
+   },
+   {
+    "quote": "▼お問い合わせは、下記電話番号までお寄せください",
+    "url": "https://k-meiji.jp/pages/11/detail=1/b_id=17/r_id=5/",
+    "pass": 1
+   },
+   {
+    "quote": "Validity may be confirmed via email at certificate.validation@intertek.com or by scanning the code to the right with a smartphone. The certificate remains the",
+    "url": "https://k-meiji.jp/files/libs/2512/202407221705466567.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "certificate’s validity is subject to the organization maintaining their system in accordance with Intertek’s requirements for systems certification. Validity may be confirmed via email at",
+    "url": "https://k-meiji.jp/files/libs/2513/202407221706505387.pdf",
+    "pass": 2
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "当時の生産量に合わせて、カム式自動盤を導入し時代の変化と共に様々な部品を手掛けて参りましたのちに、高精度、高品質を求められＮＣ自動盤加工を軸にシャフトや精密部品を手掛け近年では難削材や高精密部品の少量多品種にも挑戦して参りました",
+    "url": "https://k-meiji.jp/pages/2/",
+    "pass": 1
+   },
+   {
+    "quote": "量産品はもとより、客先開発からの試作品にも取り組んでいます",
+    "url": "https://k-meiji.jp/pages/78/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット、試作・量産OK",
+    "url": "https://mono.ipros.com/product/detail/2000521691/",
+    "pass": 3
+   },
+   {
+    "quote": "当時の生産量に合わせて、カム式自動盤を導入し時代の変化と共に様々な部品を手掛けて参りましたのちに、高精度、高品質を求められＮＣ自動盤加工を軸にシャフトや精密部品を手掛け、近年では難削材や高精密部品の少量多品種にも挑戦して参りました",
+    "url": "https://mono.ipros.com/product/detail/2000521691/",
+    "pass": 3
+   },
+   {
+    "quote": "木型費で断られた試作鋳物を1個から｜オイルフィルター事例",
+    "url": "https://mono.ipros.com/product/detail/2000521691/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "建機部品、材質はＳＣＭ４１５，ＳＣＭ４３５，Ｓ４５Ｃ調質、など",
+    "url": "https://k-meiji.jp/pages/11/",
+    "pass": 1
+   },
+   {
+    "quote": "材質C3604・アルミ・SUSなど",
+    "url": "https://k-meiji.jp/pages/11/",
+    "pass": 1
+   },
+   {
+    "quote": "材質SUM+KN・SUS303・SUS304など",
+    "url": "https://k-meiji.jp/pages/11/",
+    "pass": 1
+   },
+   {
+    "quote": "材質、SUS304，A6061，SUS316，",
+    "url": "https://k-meiji.jp/pages/11/",
+    "pass": 1
+   },
+   {
+    "quote": "材質SUS310S・SUS316・SUS430など",
+    "url": "https://k-meiji.jp/pages/11/",
+    "pass": 1
+   },
+   {
+    "quote": "遊戯機器関連/ヒンジ部品・インサート部品・アウトサート部品/樹脂製品加工/マシニング加工",
+    "url": "https://mono.ipros.com/product/detail/2000521691/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "群馬県桐生市の株式会社桐生明治（公式ホームページ） — Nov 20, 2026 · 群馬県桐生市で医療機器部品、自動車部品や機械部品、遊技機の部品などをお求めの方は是非、株式会社桐生明治にお越しください。 MC加工・旋盤加工・治具など試作から量産まで対応いたします！",
+    "url": "https://k-meiji.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "よくあるご質問｜群馬県桐生市の株式会社桐生明治（公式ホームページ... — A：材質はもとより形状の難しい部品が得意です。 短納期の特急ロット、連休前後に何とかしたいなど。 数量が多いロットの安定供給と小ロット多品種の点数が多いロットでも一手に引き受けます。",
+    "url": "https://k-meiji.jp/pages/23/",
+    "pass": 3
+   },
+   {
+    "quote": "マシニング加工 桐生明治 | イプロスものづくり — 精密部品製造は当社にお任せ！平板加工や大型カット材からの複合加工ができます 株式会社桐生明治は、『マシニング加工』を行っております。 平板加工や大型カット材からの複合加工などが可能です。 小ロット、試作・量産OK。精密部品製造ならぜひ当社に お任せください。 ※詳しくはPDF ...",
+    "url": "https://mono.ipros.com/product/detail/2000521691/",
+    "pass": 3
+   },
+   {
+    "quote": "桐生明治の製品・サービス一覧｜イプロスものづくり — Jun 10, 2020 · 株式会社桐生明治は、『流体継ぎ手関連部品』を取り扱っております。 様々な分野で使用されているカプラなどの流体継ぎ手構成部品の加工です。 材質は真鍮やSUS304、SUS316などを加工しております。 小ロット、試作・量産可能。",
+    "url": "https://mono.ipros.com/company/detail/2046955/category/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内｜群馬県桐生市の株式会社桐生明治（公式ホームページ） — 株式会社桐生明治の会社案内です 私共、株式会社桐生明治は創業者川中子幸夫が個人創業の川中子製作所を昭和42年にスタート、当初2次加工を中心にロクロやペンチレース、フライス盤等、を使い技術を高めて参りました。昭和55年に以前幸夫が、勤めていた株式会社明治製作所様の明治に地元 ...",
+    "url": "https://k-meiji.jp/pages/2/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 明治 会社概要｜明治グループについて｜明治ホールディング...事業領域｜明治グループについて｜明治ホールディングス株式会社株式会社桐生明治（群馬県桐生市）の企業情報 - 企業クリップ — 株式会社 明治 会社概要 ... アクセス 京橋エドグラン Google Map 東京メトロ 銀座線 京橋駅 7番・8番出口：直結 有楽町線 銀座一丁目駅 7番出口：徒歩8分 都営地下鉄 浅草線 宝町駅 A5番・A6番出口：徒歩6分 JR 東京駅 八重洲地下街5番出口：徒歩6分 明治グループでは、人々の健康と安心への期待に応えていくという使命のもと、食品事業、医薬品事業の2事業を展開しています。本ページに各事業の主な事業展開やシナジー展開についての概略を掲載しています。 会社概要 法人番号 6070002023169 商号または名称 株式会社桐生明治 本店又は主たる 事務所の所在地 群馬県桐生市",
+    "url": "https://www.meiji.com/corporate/meiji/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社桐生明治（群馬県桐生市）の企業情報 - 企業クリップ — 会社概要 法人番号 6070002023169 商号または名称 株式会社桐生明治 本店又は主たる 事務所の所在地 群馬県桐生市広沢町5丁目1122番地 電話番号 0276-55-8383 従業員数 94人 企業規模詳細 男性：75 女性：20 創業設立年（西暦） 昭和26年 設立年月日 1980年 資本金 1,000万円 代表者名 川中子 雅夫 事業内容 ...",
+    "url": "https://clip-corporation.com/company-matching/company-details/?corporate_number=6070002023169",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜群馬県桐生市の株式会社桐生明治（公式ホームページ） — 〒373-0019 群馬県太田市吉沢町929-1 TEL.0276-55-8383 FAX.0276-55-8863",
+    "url": "https://k-meiji.jp/pages/3/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "廃城令が招いた高崎・前橋の対立（番外編 桐生明治館）｜埋木 Jun 26, 2022 · 桐生明治館の概要 東武桐生線・わたらせ渓谷鉄道の相生駅または上毛電鉄天王宿駅から徒歩10分もかからない場所に「桐生明治館」という建物がある。 この建物は明治11年、前橋市（現在、群馬会館がある場所）に「群馬県衛生所兼医学校」として建てられ ...",
+    "url": "https://note.com/umoregi01/n/n38740b56f47e",
+    "pass": 3
+   },
+   {
+    "quote": "【鉛筆画】上毛電気鉄道の謎なおでかけ★ 桐生明治館の鉛筆画が凄かっ... Jul 21, 2025 · 桐生明治館（旧群馬県衛生所） 国指定重要文化財で旧群馬県衛生所、1878年竣工の手入れが行き届いた美しい建物です 入館料150円を支払って中に入ります 典型的な擬洋風建物で、小屋組は和風で外観の装飾により洋風になっています",
+    "url": "https://note.com/kind_agapan6799/n/n56bb0d59fc46",
+    "pass": 3
+   },
+   {
+    "quote": "2024/6/23 桐生明治館｜iAM Digiana Senju／乙膳念誦2.0 Jun 23, 2024 · 奥の赤い椅子は、明治35年に後の大正天皇が行啓された折に使われた、昭和9年に行幸された昭和天皇が再び使用されたとのことだ。 直接、この建物と関係はないが桐生市に保管されていたものを展示している。 会議室に入る。",
+    "url": "https://note.com/fit_fairy4977/n/nc662a9ca74d2",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "廃城令が招いた高崎・前橋の対立（番外編 桐生明治館）｜埋木",
+    "url": "https://note.com/umoregi01/n/n38740b56f47e",
+    "pass": 3
+   },
+   {
+    "quote": "廃城令が招いた高崎・前橋の対立（番外編 桐生明治館）",
+    "url": "https://note.com/umoregi01/n/n38740b56f47e",
+    "pass": 3
+   },
+   {
+    "quote": "前回まで３回にわたって、群馬の県庁所在地が高崎ではなく前橋になった経緯を解説してきた。（思いのほか長文記事になってしまったが・・・）",
+    "url": "https://note.com/umoregi01/n/n38740b56f47e",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、番外編として前橋に県庁が置かれた頃の遺構が桐生市に移築・保存されているので紹介しておきたい。",
+    "url": "https://note.com/umoregi01/n/n38740b56f47e",
+    "pass": 3
+   },
+   {
+    "quote": "東武桐生線・わたらせ渓谷鉄道の相生駅または上毛電鉄天王宿駅から徒歩10分もかからない場所に「桐生明治館」という建物がある。",
+    "url": "https://note.com/umoregi01/n/n38740b56f47e",
+    "pass": 3
+   },
+   {
+    "quote": "この建物は明治11年、前橋市（現在、群馬会館がある場所）に「群馬県衛生所兼医学校」として建てられた。ただ、衛生所は翌12年、医学校も明治14年に廃止され、その後は学校や物産陳列館、農会事務所などに転用され、昭和４年に相生村役場として払い下げ、現在の場所に移築された。なお、相生村は、昭和の大合併で桐生市と合併している。",
+    "url": "https://note.com/umoregi01/n/n38740b56f47e",
+    "pass": 3
+   },
+   {
+    "quote": "正面より、門扉が復元され「群馬県衛生所」「医学校」と掲げられている",
+    "url": "https://note.com/umoregi01/n/n38740b56f47e",
+    "pass": 3
+   },
+   {
+    "quote": "国の重要文化財にも指定されているこの建物は和洋折衷の擬洋風建築と呼ばれる建築様式が採用されており、同時期の他の官公庁建築の様式とよく似ている。",
+    "url": "https://note.com/umoregi01/n/n38740b56f47e",
+    "pass": 3
+   },
+   {
+    "quote": "【鉛筆画】上毛電気鉄道の謎なおでかけ★ 桐生明治館の鉛筆画が凄かった｜そよかぜ",
+    "url": "https://note.com/kind_agapan6799/n/n56bb0d59fc46",
+    "pass": 3
+   },
+   {
+    "quote": "【鉛筆画】上毛電気鉄道の謎なおでかけ★ 桐生明治館の鉛筆画が凄かった",
+    "url": "https://note.com/kind_agapan6799/n/n56bb0d59fc46",
+    "pass": 3
+   },
+   {
+    "quote": "昨日は群馬県桐生市から栃木県日光市足尾地区を結ぶ「わたらせ渓谷鉄道」沿線を観光しました",
+    "url": "https://note.com/kind_agapan6799/n/n56bb0d59fc46",
+    "pass": 3
+   },
+   {
+    "quote": "東京に帰ることもできましたが桐生に宿泊しました",
+    "url": "https://note.com/kind_agapan6799/n/n56bb0d59fc46",
+    "pass": 3
+   },
+   {
+    "quote": "本日は群馬県桐生市と前橋市を結ぶローカル私鉄「上毛電鉄」の旅をします",
+    "url": "https://note.com/kind_agapan6799/n/n56bb0d59fc46",
+    "pass": 3
+   },
+   {
+    "quote": "上毛電鉄は赤城山の麓を走行する23駅25.4kmの路線で1928年に開業しました",
+    "url": "https://note.com/kind_agapan6799/n/n56bb0d59fc46",
+    "pass": 3
+   },
+   {
+    "quote": "ちょっと遅めの10時前に本日の旅スタート！",
+    "url": "https://note.com/kind_agapan6799/n/n56bb0d59fc46",
+    "pass": 3
+   },
+   {
+    "quote": "上毛電鉄の終点の駅ですが、レトロな駅舎です",
+    "url": "https://note.com/kind_agapan6799/n/n56bb0d59fc46",
+    "pass": 3
+   },
+   {
+    "quote": "2024/6/23 桐生明治館｜iAM Digiana Senju／乙膳念誦2.0",
+    "url": "https://note.com/fit_fairy4977/n/nc662a9ca74d2",
+    "pass": 3
+   },
+   {
+    "quote": "iAM Digiana Senju／乙膳念誦2.0",
+    "url": "https://note.com/fit_fairy4977/n/nc662a9ca74d2",
+    "pass": 3
+   },
+   {
+    "quote": "桐生明治館は桐生市駅から西へ少し行ったところにある。もとは群馬県の衛生行政と医学教育の中心として前橋市に建設されたものであるが、当時の相生村が県から払い下げて村役場として現在の場所に移築された。なかなか立派な外観である。どれどれ中を覗いてみよう。",
+    "url": "https://note.com/fit_fairy4977/n/nc662a9ca74d2",
+    "pass": 3
+   },
+   {
+    "quote": "入り口には医学校と群馬県衛生所だった時の看板が両脇に置かれている。この建物が辿ってきた歴史を醸し出している。",
+    "url": "https://note.com/fit_fairy4977/n/nc662a9ca74d2",
+    "pass": 3
+   },
+   {
+    "quote": "この時はうっかりして2階から見学してしまったのだが、貴賓室と会議室がある。奥の赤い椅子は、明治35年に後の大正天皇が行啓された折に使われた、昭和9年に行幸された昭和天皇が再び使用されたとのことだ。直接、この建物と関係はないが桐生市に保管されていたものを展示している。",
+    "url": "https://note.com/fit_fairy4977/n/nc662a9ca74d2",
+    "pass": 3
+   },
+   {
+    "quote": "会議室に入る。茜色に少し青味が入ったテーブルクロスのテーブルで会議をしていたということだろうか？飲食もしていたんだろうな、きっと。部屋の端には黒板が見える。",
+    "url": "https://note.com/fit_fairy4977/n/nc662a9ca74d2",
+    "pass": 3
+   },
+   {
+    "quote": "1Fに降りると明治時代の家具や調度品を置いている部屋がある。",
+    "url": "https://note.com/fit_fairy4977/n/nc662a9ca74d2",
+    "pass": 3
+   },
+   {
+    "quote": "なかでもここに置かれているピアノは幻の初代周ピアノである。周ピアノ？これは明治後期、中華街にあった日本屈指のピアノ専門店のことである。",
+    "url": "https://note.com/fit_fairy4977/n/nc662a9ca74d2",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "2024/6/23 桐生明治館｜iAM Digiana Senju／乙膳念誦2.0",
+    "url": "https://note.com/fit_fairy4977/n/nc662a9ca74d2",
+    "pass": 3
+   },
+   {
+    "quote": "iAM Digiana Senju／乙膳念誦2.0",
+    "url": "https://note.com/fit_fairy4977/n/nc662a9ca74d2",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "株式会社桐生明治 (@FEk7BDhInFwQPji) / Posts / X 群馬県桐生市の株式会社桐生明治（公式ホームページ） 群馬県桐生市で医療機器部品、自動車部品や機械部品、遊技機の部品などをお求めの方は是非、株式会社桐生明治にお越しください。 MC加工・旋盤加工・治具など試作から量産まで対応いたします！",
+    "url": "https://x.com/FEk7BDhInFwQPji",
+    "pass": 3
+   },
+   {
+    "quote": "桐生明治様へ訪問し、25年大会の報告と26年シーズンの企画説明をさせ... 桐生明治様へ訪問し、25年大会の報告と26年シーズンの企画説明をさせていただきました。 私達のマシンを大変興味深くご覧いただきご質問も頂戴して励みになりました！ 精一杯頑張ってまいります。",
+    "url": "https://x.com/GUFormulaTeam/status/2063819554653106228",
+    "pass": 3
+   },
+   {
+    "quote": "桐生明治館（旧群馬県衛生所）。1878年建築。木造、建築面積255.7㎡、... 木造、建築面積255.7㎡、二階建、桟瓦葺、南面玄関ポーチ付。 1976年桐生市重要文化財に指定。 洋風の外観と和風の建築技術が融合した「擬洋風建築」の代表例で、白壁のモダンなポーチやテラスと、瓦屋根や格子窓が調和したレトロな佇まいが最大の特徴。",
+    "url": "https://x.com/Sayulist1/status/2058514105510863264",
+    "pass": 3
+   },
+   {
+    "quote": "明治初期の建物の中でレコードを聴きながらコーヒーやお菓子を楽しむ... ともひこ (なべ文系) (@damebunkei). 134 views. 明治初期の建物の中でレコードを聴きながらコーヒーやお菓子を楽しむ、そんな夢のような体験をしてきました。 建物好きな方、歴史好きな方、音楽好きな方、ぜひ訪れてみてはいかがでしょうか🌸 桐生明治館訪問記～SPレコードを聴きながらコーヒー ...",
+    "url": "https://x.com/damebunkei/status/2036071317091549326",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社桐生明治 (@FEk7BDhInFwQPji) / Posts / X Feb 2, 2021 · 群馬県桐生市の株式会社桐生明治（公式ホームページ） 群馬県桐生市で医療機器部品、自動車部品や機械部品、遊技機の部品などをお求めの方は是非、株式会社桐生明治にお越しください。 MC加工・旋盤加工・治具など試作から量産まで対応いたします！",
+    "url": "https://x.com/FEk7BDhInFwQPji",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社桐生明治 | Ota-shi Gunma - Facebook株式会社桐生明治 - ブログを更新しました。 | Facebook明治プリント - Facebook株式会社桐生明治 - ブログを更新しました。 | Facebook桐生明治館 - Facebook株式会社桐生明治 - Facebook11 reactions | 「相老」で降りて… 桐生明治館てとこに来ました。 昔... Sep 23, 2026 · 株式会社桐生明治, Ota. 26 followers · 2 talking about this. 群馬県桐生市と太田市に工場を持つ金属加工の会社です。24時間体制で金 Sep 23, 2026 · ブログを更新しました。 本日は9月度の安全衛生パトロールを実施致しまし... Mar 30, 2021 · 明治プリント. 1 like. 群馬県桐生市でTシャツ等のプリ",
+    "url": "https://www.facebook.com/KIRYUMEIJI/",
+    "pass": 3
+   },
+   {
+    "quote": "明治プリント - Facebook株式会社桐生明治 - ブログを更新しました。 | Facebook桐生明治館 - Facebook株式会社桐生明治 - Facebook11 reactions | 「相老」で降りて… 桐生明治館てとこに来ました。 昔... Mar 30, 2021 · 明治プリント. 1 like. 群馬県桐生市でTシャツ等のプリントをしています！ 社用品／販促品／ク ブログを更新しました。 K-MEIJI.JP 9月度 安全衛生パトロール Posts about 桐生明治館 高橋徹 is at 桐生明治館. January 4 at 7:26 PM · Kiryu, Gunma, Japan · Dance Hall · Mrs. GREEN APPLE · 「ハタチの集い」を Feb 1, 2021 · 株式会社桐生明治 · February 1, 2021 · S",
+    "url": "https://www.facebook.com/meijiprint/",
+    "pass": 3
+   },
+   {
+    "quote": "桐生明治館 - Facebook Posts about 桐生明治館 高橋徹 is at 桐生明治館. January 4 at 7:26 PM · Kiryu, Gunma, Japan · Dance Hall · Mrs. GREEN APPLE · 「ハタチの集い」を",
+    "url": "https://www.facebook.com/pages/桐生明治館/162108847203224/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社桐生明治 - Facebook Feb 1, 2021 · 株式会社桐生明治 · February 1, 2021 · Shared with Public 株式会社桐生明治 updated their phone number.",
+    "url": "https://www.facebook.com/KIRYUMEIJI/posts/167170731595180/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://k-meiji.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-meiji.jp/pages/38/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-meiji.jp/pages/3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-meiji.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-meiji.jp/pages/2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-meiji.jp/pages/11/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-meiji.jp/pages/9/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-meiji.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-meiji.jp/pages/77/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-meiji.jp/pages/78/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-meiji.jp/pages/11/detail=1/b_id=17/r_id=1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-meiji.jp/pages/11/detail=1/b_id=17/r_id=4/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-meiji.jp/pages/11/detail=1/b_id=17/r_id=5/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://k-meiji.jp/files/libs/2942/202509101013029786.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://k-meiji.jp/files/libs/2512/202407221705466567.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://k-meiji.jp/files/libs/2513/202407221706505387.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://k-meiji.jp/files/libs/2972/202510141730066228.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://k-meiji.jp/files/libs/350/202001141026049360.png?1680833268",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://k-meiji.jp/files/libs/415/s/202002041451104624.jpg?1680833268",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://k-meiji.jp/files/libs/203/s/201808241051568561.jpg?1680833268",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://k-meiji.jp/files/libs/414/s/201808241629237022.jpg?1680833267",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/product/detail/2000521691/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meiji.com/corporate/meiji/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meiji.com/contact-us/inquiry/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meiji.co.jp/support/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meiji.com/contact-us/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/umoregi01/n/n38740b56f47e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kind_agapan6799/n/n56bb0d59fc46",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/fit_fairy4977/n/nc662a9ca74d2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/FEk7BDhInFwQPji",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/GUFormulaTeam/status/2063819554653106228",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Sayulist1/status/2058514105510863264",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/damebunkei/status/2036071317091549326",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KIRYUMEIJI/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/meijiprint/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/桐生明治館/162108847203224/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KIRYUMEIJI/posts/167170731595180/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/FEk7BDhInFwQPji",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "桐生明治 取扱製品 試作 小ロット",
+   "results": [
+    "https://k-meiji.jp/",
+    "https://k-meiji.jp/pages/23/",
+    "https://mono.ipros.com/product/detail/2000521691/",
+    "https://mono.ipros.com/company/detail/2046955/category/",
+    "https://mixercoltd.com/production-system/",
+    "https://www.ipros.com/cg1/成形/小ロット/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "桐生明治 会社概要 事業内容",
+   "results": [
+    "https://k-meiji.jp/pages/2/",
+    "https://k-meiji.jp/",
+    "https://www.meiji.com/corporate/meiji/",
+    "https://clip-corporation.com/company-matching/company-details/?corporate_number=6070002023169",
+    "https://www.kiryu-corp.co.jp/事業内容/",
+    "https://www.kiryu-corp.co.jp/",
+    "https://www.meiji.com/corporate/business/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "桐生明治 お問い合わせ メール",
+   "results": [
+    "https://www.meiji.com/contact-us/inquiry/",
+    "https://www.meiji.co.jp/support/inquiry/",
+    "https://www.meiji.com/contact-us/",
+    "https://k-meiji.jp/",
+    "https://k-meiji.jp/pages/3/",
+    "https://meijijp.com/feedback/",
+    "https://www.meiji.co.jp/support/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 桐生明治",
+   "results": [
+    "https://note.com/umoregi01/n/n38740b56f47e",
+    "https://note.com/kind_agapan6799/n/n56bb0d59fc46",
+    "https://note.com/fit_fairy4977/n/nc662a9ca74d2",
+    "https://note.com/sensou188/n/ne8ca05fe3a04",
+    "https://note.com/biketsu/n/nb722d9704bc0",
+    "https://note.com/proper_snake4320/n/n6d3523eff76b",
+    "https://note.com/proper_snake4320/n/ncff05fb53de5"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 桐生明治",
+   "results": [
+    "https://x.com/FEk7BDhInFwQPji",
+    "https://x.com/GUFormulaTeam/status/2063819554653106228",
+    "https://x.com/Sayulist1/status/2058514105510863264",
+    "https://x.com/damebunkei/status/2036071317091549326",
+    "https://x.com/AKAGI_Night_Exp/status/2091497436057653317",
+    "https://x.com/mubc_Official/status/2093534504216580571",
+    "https://x.com/AKAGI_Night_Exp/status/2127401956771787230"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 桐生明治",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 桐生明治",
+   "results": [
+    "https://www.facebook.com/KIRYUMEIJI/",
+    "https://www.facebook.com/meijiprint/",
+    "https://www.facebook.com/pages/桐生明治館/162108847203224/",
+    "https://www.facebook.com/KIRYUMEIJI/posts/167170731595180/",
+    "https://www.facebook.com/junko.koyanagi.96/videos/相老で降りて桐生明治館てとこに来ました昔衛生検査所兼医学校だったそうです建築様式は当時の日本建築の職人が欧風を真似て造った擬洋風建築というらしいです/1351434243601499/",
+    "https://www.facebook.com/KIRYUMEIJI/posts/ブログを更新しました/1542430011233952/",
+    "https://www.facebook.com/KIRYUMEIJI/posts/ブログを更新しました/1542425911234362/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "桐生明治 note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "桐生明治 X 投稿",
+   "results": [
+    "https://x.com/FEk7BDhInFwQPji",
+    "https://k-meiji.jp/",
+    "https://www.instagram.com/kiryu_meiji/",
+    "https://k-meiji.jp/pages/2/",
+    "https://www.instagram.com/p/DClBeE0Twbs/",
+    "https://x.com/kiryu_meiko",
+    "https://addness.co.jp/media/x-publishing-post/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像8件／外部17頁・検索9回）"
+ }
+}

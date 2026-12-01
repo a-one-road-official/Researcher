@@ -1,0 +1,473 @@
+{
+ "name": "株式会社島田製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:33:41.836037+00:00",
+ "official_url": "http://www.shimadaworks.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "中西　隆之",
+    "url": "https://shimadaworks.jp/about/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地/電話番号",
+    "value": "【本社（茨城工場）】 〒303-0042 茨城県常総市坂手町5655-8 TEL：0297-27-1372 【長野工場】 〒399-4601 長野県上伊那郡箕輪町大字中箕輪1572-3 TEL:0265-79-3860 【タイ工場】 SHIMADA WORKS (THAILAND) Co., Ltd. 98/11 Moo2, Tambol Nongchak, Amphur Banbueng, Chonburi 20170, THAILAND TEL:+66-33-006123~6",
+    "url": "https://shimadaworks.jp/about/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "100名",
+    "url": "https://shimadaworks.jp/about/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "プレス加工/プレス金型設計/製造、プレス周辺機器、トランスファーロボット製造・販売",
+    "url": "https://shimadaworks.jp/about/",
+    "pass": 1
+   },
+   {
+    "label": "業務内容",
+    "value": "【本社工場（茨城）】 ・金属プレス加工・マシンオペレーター ・金型メンテナンス技術者 【長野工場】 ・ロボット組立・機械設計・電気設計・PLCプログラミング ・外観検査 ※ものづくりや機械に興味のある方歓迎 ※未経験者も歓迎（意欲を重視します） ※適性やご希望に応じて業務をお任せします",
+    "url": "https://shimadaworks.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "Astemo(株)、三菱重工エンジン＆ターボチャージャ(株)、マーレエレクトリックドライブズジャパン(株)　他　大手自動車部品メーカー",
+    "url": "https://shimadaworks.jp/about/",
+    "pass": 1
+   },
+   {
+    "label": "取引先銀行",
+    "value": "常陽銀行、三井住友銀行、日本政策金融公庫、商工中金",
+    "url": "https://shimadaworks.jp/about/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "関連会社",
+    "value": "住野工業株式会社",
+    "url": "https://shimadaworks.jp/about/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "ユーザーの操作性を最重要視し、直感的かつ使いやすい製品を追求し、お客様のニーズに応えるトランスファーロボットを提供します",
+    "url": "https://shimadaworks.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "○大小様々な製品のプレス加工を行うことが可能です",
+    "url": "https://shimadaworks.jp/business/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社島田製作所 – 金属プレス加工・金型製作・トランスファーロボット",
+    "url": "https://shimadaworks.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金属プレス加工・金型製作・トランスファーロボット",
+    "url": "https://shimadaworks.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金属プレス加工とロボット技術で次世代の生産を支える",
+    "url": "https://shimadaworks.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社のトランスファーロボットは、設計から製造、さらには導入支援までを一貫して行うことで、顧客の生産効率を向上させ、省力化を実現しています",
+    "url": "https://shimadaworks.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ユーザーの操作性を最重要視し、直感的かつ使いやすい製品を追求し、お客様のニーズに応えるトランスファーロボットを提供します",
+    "url": "https://shimadaworks.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金属プレス加工・金型製作・トランスファーロボット",
+    "url": "https://shimadaworks.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "金属プレス加工・金型製作・トランスファーロボット",
+    "url": "https://shimadaworks.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工/プレス金型設計/製造、プレス周辺機器、トランスファーロボット製造・販売",
+    "url": "https://shimadaworks.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Astemo(株)、三菱重工エンジン＆ターボチャージャ(株)、マーレエレクトリックドライブズジャパン(株) 他 大手自動車部品メーカー",
+    "url": "https://shimadaworks.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工、金型製作の専門工場として坂手工場（現：本社、茨城工場）を新設",
+    "url": "https://shimadaworks.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "金属プレス加工・金型製作・トランスファーロボット",
+    "url": "https://shimadaworks.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "・ロボット組立・機械設計・電気設計・PLCプログラミング",
+    "url": "https://shimadaworks.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "98/11 Moo2, Tambol Nongchak, Amphur Banbueng, Chonburi 20170, THAILAND",
+    "url": "https://shimadaworks.jp/about/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社情報 – 株式会社 島田製作所 — 会社情報 – 株式会社 島田製作所 shimadaworks.jp https://shimadaworks.jp > about",
+    "url": "https://shimadaworks.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社 島田製作所 — 会社概要 | 株式会社 島田製作所 株式会社島田製作所 https://k-shimada-ss.com > company",
+    "url": "https://k-shimada-ss.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社 島田製作所 - Big Advance — 株式 会社 島田製作所 - Big Advance big-advance.site https://www.big-advance.site > profile",
+    "url": "https://www.big-advance.site/c/156/2009/profile",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社 島田製作所 — お問い合わせ | 株式会社 島田製作所 株式会社島田製作所 https://k-shimada-ss.com > otoiawase",
+    "url": "https://k-shimada-ss.com/otoiawase/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ | 株式会社 島田製作所 株式会社 島田製作所",
+    "url": "https://www.big-advance.site/c/156/2009/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "シマダ企画部 【 島田製作所 】 (@shimadasns) / X シマダ企画部 【 島田製作所 】 (@shimadasns) / X X https://x.com > shimadasns",
+    "url": "https://x.com/shimadasns",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 島田製作所 (@shimadass1954) - Facebook 株式会社 島田製作所 (@shimadass1954) - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/shimadass1954/",
+    "pass": 3
+   },
+   {
+    "quote": "10月5日のWARABIYAは… 矢崎計器（株） 島田製作所 構内で ... 10月5日のWARABIYAは… 矢崎計器（株） 島田製作所 構内で ... Facebook https://www.facebook.com > posts > 10月5日のwarabiya...",
+    "url": "https://www.facebook.com/61563089788511/posts/10%E6%9C%885%E6%97%A5%E3%81%AEwarabiya%E3%81%AF-%E7%9F%A2%E5%B4%8E%E8%A8%88%E5%99%A8%E6%A0%AA%E5%B3%B6%E7%94%B0%E8%A3%BD%E4%BD%9C%E6%89%80%E6%A7%8B%E5%86%85%E3%81%A7%E3%81%AE%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88-%E7%9F%A2%E5%B4%8E%E3%81%B5%E3%82%8C%E3%81%82%E3%81%84%E3%83%95%E3%82%A7%E3%82%B9%E3%82%BF%E3%81%B8%E3%81%AE%E5%87%BA%E5%BA%97%E3%81%95%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%99-%E3%81%84%E3%81%A4%E3%82%82%E3%81%8A%E4%B8%96%E8%A9%B1%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6%E3%82%8B%E7%9F%A2%E5%B4%8E%E7%B7%8F%E6%A5%AD%E3%81%95%E3%82%93-%E4%B8%80%E5%A4%A7%E3%82%A4/122176012490436326/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://shimadaworks.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shimadaworks.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shimadaworks.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shimadaworks.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.shimadzu.co.jp/aboutus/company/business.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shimadaworks.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-shimada-ss.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shimada.cc/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-shimada-ss.com/otoiawase/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.big-advance.site/c/156/2009/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/shimadasns",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/shimadass1954/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61563089788511/posts/10%E6%9C%885%E6%97%A5%E3%81%AEwarabiya%E3%81%AF-%E7%9F%A2%E5%B4%8E%E8%A8%88%E5%99%A8%E6%A0%AA%E5%B3%B6%E7%94%B0%E8%A3%BD%E4%BD%9C%E6%89%80%E6%A7%8B%E5%86%85%E3%81%A7%E3%81%AE%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88-%E7%9F%A2%E5%B4%8E%E3%81%B5%E3%82%8C%E3%81%82%E3%81%84%E3%83%95%E3%82%A7%E3%82%B9%E3%82%BF%E3%81%B8%E3%81%AE%E5%87%BA%E5%BA%97%E3%81%95%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%99-%E3%81%84%E3%81%A4%E3%82%82%E3%81%8A%E4%B8%96%E8%A9%B1%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6%E3%82%8B%E7%9F%A2%E5%B4%8E%E7%B7%8F%E6%A5%AD%E3%81%95%E3%82%93-%E4%B8%80%E5%A4%A7%E3%82%A4/122176012490436326/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "島田製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/download/1955-2.html",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://san-ss.co.jp/service/plastickanagata/flow-injectionmolding-mold",
+    "http://www.agata-ss.co.jp/small/",
+    "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "https://kakounosusume.com/product/epomold/",
+    "https://mono.ipros.com/cg2/%E7%9C%9F%E7%A9%BA%E6%B3%A8%E5%9E%8B/",
+    "http://www.shimada-seiyaku.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "島田製作所 会社概要 事業内容",
+   "results": [
+    "https://www.shimadzu.co.jp/aboutus/company/business.html",
+    "https://shimadaworks.jp/about/",
+    "https://k-shimada-ss.com/company/",
+    "https://www.shimada.cc/about",
+    "https://www.big-advance.site/c/156/2009/profile",
+    "https://www.shimadzu.co.jp/aboutus/company/profile.html",
+    "http://www.shimada-elec.co.jp/history.html",
+    "https://integrity-sbp.com/media/contents/shimada-elec-part1",
+    "https://metoree.com/companies/45891/",
+    "http://www.shimada-ss.co.jp/sub1.htm"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "島田製作所 お問い合わせ メール",
+   "results": [
+    "https://www.shimada.cc/contact",
+    "https://k-shimada-ss.com/otoiawase/",
+    "https://www.big-advance.site/c/156/2009/contact",
+    "https://www.shimadzu.co.jp/contact/index.html",
+    "https://www.shimada-shokai.co.jp/contact/",
+    "https://www.shimada-group.co.jp/contact/",
+    "https://shimada-elec-co-jp.secure-web.jp/secure/forms/inquiry/",
+    "http://www.shimada-ss.co.jp/sub6.htm",
+    "https://www.shimaseiki.co.jp/irj/inquiry.php",
+    "https://www.shima-seisakusyo.com/contact.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com 島田製作所",
+   "results": [
+    "https://note.com/hasshinkaigi/n/n5ee77eda23d0",
+    "https://note.com/tokoshie/n/n47c7c9f166db?sub_rt=share_pb",
+    "https://note.com/ceo_offrecord/n/n0e21ffe320ef",
+    "https://note.com/hyakkei2025/n/n36b17734b598",
+    "https://note.com/nimo505/n/n1207f8474014",
+    "https://note.com/sachiko3976/n/n13f1ba073717",
+    "https://note.com/goodaction/n/nc2bf1ce3fa9a",
+    "https://note.com/nimo505/n/nbc80cbc6e080",
+    "https://note.com/shim_a_/n/n5c93fd750489",
+    "https://note.com/tokoshie/n/n47c7c9f166db"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:x.com 島田製作所",
+   "results": [
+    "https://x.com/shimax_hachioji",
+    "https://x.com/shimadasns",
+    "https://x.com/shimax_hachioji/status/2123713913128935865",
+    "https://x.com/shimax_hachioji/status/2070336406497735137",
+    "https://x.com/shimax_hachioji/status/2028750556081356976",
+    "https://x.com/shimax_hachioji/status/1990592922136555765",
+    "https://x.com/shimax_hachioji/status/2123287554875359236",
+    "https://x.com/shimax_hachioji/status/2013489366996246710",
+    "https://x.com/SHIMBA_OFFICE/status/1149439350851035136",
+    "https://x.com/shimax_hachioji/status/2120432448622460972"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com 島田製作所",
+   "results": [
+    "https://jp.linkedin.com/in/tamio-shimada-bba96b89",
+    "https://www.linkedin.com/pub/dir/Kazuhiko/Shimada",
+    "https://jp.linkedin.com/pulse/%E6%97%A5%E6%9C%ACcnc%E5%88%87%E6%96%AD%E6%A9%9F%E5%B8%82%E5%A0%B4%E3%81%AE%E6%B3%A8%E7%9B%AE%E4%BC%81%E6%A5%AD10%E7%A4%BE-pavilion-pace-ueawe",
+    "https://jp.linkedin.com/pub/dir/Kazuhiko/Shimada/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://www.linkedin.com/pub/dir/Takafumi/Shimada",
+    "https://jp.linkedin.com/in/%E8%BF%85%E4%BA%BA-%E5%B3%B6%E7%94%B0-073896343",
+    "https://jp.linkedin.com/in/kenji-minefuji-069482199",
+    "https://www.linkedin.com/pub/dir/Kazuki/Shimada/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://www.linkedin.com/pub/dir/Shun/Shimada"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com 島田製作所",
+   "results": [
+    "https://www.facebook.com/shimadass1954/",
+    "https://www.facebook.com/757211197775065",
+    "https://www.facebook.com/61563089788511/posts/10%E6%9C%885%E6%97%A5%E3%81%AEwarabiya%E3%81%AF-%E7%9F%A2%E5%B4%8E%E8%A8%88%E5%99%A8%E6%A0%AA%E5%B3%B6%E7%94%B0%E8%A3%BD%E4%BD%9C%E6%89%80%E6%A7%8B%E5%86%85%E3%81%A7%E3%81%AE%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88-%E7%9F%A2%E5%B4%8E%E3%81%B5%E3%82%8C%E3%81%82%E3%81%84%E3%83%95%E3%82%A7%E3%82%B9%E3%82%BF%E3%81%B8%E3%81%AE%E5%87%BA%E5%BA%97%E3%81%95%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%99-%E3%81%84%E3%81%A4%E3%82%82%E3%81%8A%E4%B8%96%E8%A9%B1%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6%E3%82%8B%E7%9F%A2%E5%B4%8E%E7%B7%8F%E6%A5%AD%E3%81%95%E3%82%93-%E4%B8%80%E5%A4%A7%E3%82%A4/122176012490436326/",
+    "https://www.facebook.com/photo.php?fbid=1619814626613506&set=a.524894096105570&type=3",
+    "https://m.facebook.com/kinseisangyo/photos/metalex-%E9%AB%98%E5%B4%8E%E5%B8%82%E3%83%96%E3%83%BC%E3%82%B9%E5%87%BA%E5%B1%95%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99/833143055273974/",
+    "https://www.facebook.com/shimadass1954/posts/%E6%9C%AC%E6%BC%86%E8%92%94%E7%B5%B5%E3%83%9C%E3%83%BC%E3%83%AB%E3%83%9A%E3%83%B3%E4%BC%9D%E7%B5%B1%E5%B7%A5%E8%8A%B8%E3%82%92%E6%B5%B7%E5%A4%96%E3%81%AB%E5%BA%83%E3%82%81%E3%81%9F%E3%81%84%E3%81%9D%E3%82%93%E3%81%AA%E6%9C%AA%E6%9D%A5%E3%81%AE%E3%83%87%E3%82%B6%E3%82%A4%E3%83%8A%E3%83%BC%E7%9B%AE%E6%8C%87%E3%81%99%E8%8B%A5%E3%81%84%E5%AD%A6%E7%94%9F%E3%81%AE%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E3%81%93%E3%81%AE%E6%80%9D%E3%81%84%E3%82%92%E5%BD%A2%E3%81%AB%E3%81%99%E3%82%8B%E7%82%BAmakuake%E3%81%A7%E6%94%AF%E6%8F%B4%E8%80%85%E3%82%92%E5%8B%9F%E9%9B%86%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99/824982664789276/",
+    "https://www.facebook.com/webterada.jp/",
+    "https://www.facebook.com/kinseisangyo/posts/2025new%E7%92%B0%E5%A2%83%E5%B1%95%E3%81%AB%E5%87%BA%E5%B1%95%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%81%9C%E3%81%B2%E3%81%8A%E8%B6%8A%E3%81%97%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%81%BE%E3%81%9B2025%E5%B9%B45%E6%9C%8828%E6%97%A5%E6%B0%B45%E6%9C%8830%E6%97%A5%E9%87%913%E6%97%A5%E9%96%93%E6%9D%B1%E4%BA%AC%E3%83%93%E3%83%83%E3%82%B0%E3%82%B5%E3%82%A4%E3%83%88/1204323324822610/",
+    "https://www.facebook.com/BUNKYOPHOTO/posts/%E3%81%93%E3%81%AE%E6%97%A5%E3%81%8A%E4%B8%96%E8%A9%B1%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E5%B3%B6%E7%94%B0%E9%9B%BB%E6%A9%9F%E8%A3%BD%E4%BD%9C%E6%89%80-oseba%E3%81%95%E3%82%93%E3%82%88%E3%82%8A%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%81%8C%E6%9D%A5%E3%81%BE%E3%81%97%E3%81%9F-11%E6%9C%8814%E6%97%A5%E5%9C%9F2000nhk-e%E3%83%86%E3%83%AC%E6%B2%BC%E3%81%AB%E3%83%8F%E3%83%9E%E3%81%A3%E3%81%A6%E3%81%8D%E3%81%84%E3%81%A6%E3%81%BF%E3%81%9F%E3%81%ABoseba%E3%81%95%E3%82%93%E3%81%8C%E7%99%BB%E5%A0%B4%E3%81%99%E3%82%8B%E3%81%9D/1609771867614543/",
+    "https://www.facebook.com/kaiyogakuen/posts/%E5%B7%A5%E5%A0%B4%E8%A6%8B%E5%AD%A6%E5%AE%9F%E6%96%BD%EF%BC%91%EF%BC%91%E6%9C%88%EF%BC%96%E6%97%A5%E6%B0%B4%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%81%AE%E6%9C%80%E5%89%8D%E7%B7%9A%E3%81%A7%E5%83%8D%E3%81%8F%E4%BA%BA%E3%81%9F%E3%81%A1%E3%81%A8%E8%A7%A6%E3%82%8C%E5%90%88%E3%81%84%E5%B0%86%E6%9D%A5%E3%81%AE%E9%80%B2%E8%B7%AF%E3%82%92%E5%85%B7%E4%BD%93%E7%9A%84%E3%81%AB%E3%82%A4%E3%83%A1%E3%83%BC%E3%82%B8%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8%E3%82%92%E7%9B%AE%E7%9A%84%E3%81%A8%E3%81%97%E3%81%9F%E5%B7%A5%E5%A0%B4%E8%A6%8B%E5%AD%A6%E3%82%92%E5%AE%9F%E6%96%BD%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E5%90%88%E8%A8%88%EF%BC%91%EF%BC%92%E7%A4%BE%E3%81%AE%E4%BC%81%E6%A5%AD%E6%A7%98%E3%81%AB%E3%81%94%E5%8D%94%E5%8A%9B%E3%81%84/458660214541500/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "島田製作所 note 社長",
+   "results": [
+    "https://note.com/ceo_offrecord/n/n0e21ffe320ef",
+    "https://note.com/hyakkei2025/n/n36b17734b598",
+    "https://note.com/hasshinkaigi/n/n5ee77eda23d0",
+    "https://note.com/bookdam/n/nbf48383bd589",
+    "https://note.com/goodaction/n/nc2bf1ce3fa9a",
+    "https://business.nikkei.com/atcl/seminar/21nv/00066/103000004/",
+    "https://note.seig.ac.jp/n/n8d04767a025e",
+    "https://note.com/hasshinkaigi/n/na8628d89091c",
+    "https://www.shimada.cc/media/yffqvt_s0d",
+    "https://the-shashi.com/tse/5243/ceo/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "島田製作所 X 投稿",
+   "results": [
+    "https://x.com/shimax_hachioji?lang=ja",
+    "https://k-shimada-ss.com/",
+    "https://www.shimada.cc/",
+    "https://www.youtube.com/channel/UCoZqgeTw-m8Vl7tm0sGpAFw",
+    "https://www.youtube.com/watch?v=V43DdjFBLSY",
+    "https://integrity-sbp.com/media/contents/shimada-elec-part1",
+    "https://shimadaworks.jp/",
+    "https://x.com/shimadasns",
+    "https://www.instagram.com/p/DYyoFm0p9ub/",
+    "https://www.instagram.com/p/DaRm1GOJe6x/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部12頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部12頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部12頁・検索9回）"
+ }
+}

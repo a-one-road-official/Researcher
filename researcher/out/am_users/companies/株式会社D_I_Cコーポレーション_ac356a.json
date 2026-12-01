@@ -1,0 +1,496 @@
+{
+ "name": "株式会社D.I.Cコーポレーション",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:53:13.221379+00:00",
+ "official_url": "http://www.d-i-c.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所 ※必須",
+    "value": "〒",
+    "url": "https://d-i-c.co.jp/pages/4/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "本社： 〒372-0013　群馬県伊勢崎市上植木本町2741-2 TEL 0270-24-1739 FAX 0270-25-2192 第2工場： 〒379-2231　群馬県伊勢崎市東町2449 TEL 0270-61-8820 FAX 0270-61-8821",
+    "url": "https://d-i-c.co.jp/pages/2/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒372-0013 群馬県伊勢崎市上植木本町2741-2",
+    "url": "https://d-i-c.co.jp/pages/2/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒379-2231 群馬県伊勢崎市東町2449",
+    "url": "https://d-i-c.co.jp/pages/2/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　青木　眞澄 取締役社長　森田　康弘",
+    "url": "https://d-i-c.co.jp/pages/2/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "23名",
+    "url": "https://d-i-c.co.jp/pages/2/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "業務内容",
+    "value": "自動車部品における ◆検具・治具・金型の製作 ◆及び、試作・三次元レーザー加工",
+    "url": "https://d-i-c.co.jp/pages/2/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主な取引先",
+    "value": "株式会社深井製作所 株式会社協豊製作所 株式会社ジーテクト 株式会社エイチワン 株式会社SUBARU 三池工業株式会社 フクダエンジニアリング株式会社 千代田工業株式会社 株式会社廣澤精機製作所 東プレ株式会社 …etc　順不同",
+    "url": "https://d-i-c.co.jp/pages/2/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "株式会社D.I.Cコーポレーション｜群馬県｜伊勢崎市｜検具・治具・金型製作｜試作・三次元レーザー加工",
+    "url": "https://d-i-c.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は自動車部品における検具・治具・金型製作、及び三次元レーザー加工と試作を行っている会社です",
+    "url": "https://d-i-c.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "充実の設備のもと、試作部品から検査治具、プレス金型まで一貫して制作いたします",
+    "url": "https://d-i-c.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ｜株式会社D.I.Cコーポレーション｜群馬県｜伊勢崎市｜検具・治具・金型製作｜試作・三次元レーザー加工",
+    "url": "https://d-i-c.co.jp/pages/4/",
+    "pass": 1
+   },
+   {
+    "quote": "会社案内｜株式会社D.I.Cコーポレーション｜群馬県｜伊勢崎市｜検具・治具・金型製作｜試作・三次元レーザー加工",
+    "url": "https://d-i-c.co.jp/pages/2/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちのミッションは、革新的な技術と卓越した品質で、自動車部品業界における検具・治具・金型の製作、三次元レーザー加工、試作などのサービスを提供することです",
+    "url": "https://d-i-c.co.jp/pages/2/",
+    "pass": 1
+   },
+   {
+    "quote": "◆及び、試作・三次元レーザー加工",
+    "url": "https://d-i-c.co.jp/pages/2/",
+    "pass": 1
+   },
+   {
+    "quote": "設備紹介｜株式会社D.I.Cコーポレーション｜群馬県｜伊勢崎市｜検具・治具・金型製作｜試作・三次元レーザー加工",
+    "url": "https://d-i-c.co.jp/pages/24/",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報｜株式会社D.I.Cコーポレーション｜群馬県｜伊勢崎市｜検具・治具・金型製作｜試作・三次元レーザー加工",
+    "url": "https://d-i-c.co.jp/pages/31/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社D.I.Cコーポレーションは創業の昭和59年以来、主に工業製品の試作品、試作型、検具、治具等を製作してきました",
+    "url": "https://mono.ipros.com/company/detail/2044379/category/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社D.I.Cコーポレーション｜群馬県｜伊勢崎市｜検具・治具・金型製作｜試作・三次元レーザー加工",
+    "url": "https://d-i-c.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は自動車部品における検具・治具・金型製作、及び三次元レーザー加工と試作を行っている会社です",
+    "url": "https://d-i-c.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "充実の設備のもと、試作部品から検査治具、プレス金型まで一貫して制作いたします",
+    "url": "https://d-i-c.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ｜株式会社D.I.Cコーポレーション｜群馬県｜伊勢崎市｜検具・治具・金型製作｜試作・三次元レーザー加工",
+    "url": "https://d-i-c.co.jp/pages/4/",
+    "pass": 1
+   },
+   {
+    "quote": "会社案内｜株式会社D.I.Cコーポレーション｜群馬県｜伊勢崎市｜検具・治具・金型製作｜試作・三次元レーザー加工",
+    "url": "https://d-i-c.co.jp/pages/2/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちのミッションは、革新的な技術と卓越した品質で、自動車部品業界における検具・治具・金型の製作、三次元レーザー加工、試作などのサービスを提供することです",
+    "url": "https://d-i-c.co.jp/pages/2/",
+    "pass": 1
+   },
+   {
+    "quote": "設備紹介｜株式会社D.I.Cコーポレーション｜群馬県｜伊勢崎市｜検具・治具・金型製作｜試作・三次元レーザー加工",
+    "url": "https://d-i-c.co.jp/pages/24/",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報｜株式会社D.I.Cコーポレーション｜群馬県｜伊勢崎市｜検具・治具・金型製作｜試作・三次元レーザー加工",
+    "url": "https://d-i-c.co.jp/pages/31/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社D.I.Cコーポレーションは創業の昭和59年以来、主に工業製品の試作品、試作型、検具、治具等を製作してきました",
+    "url": "https://mono.ipros.com/company/detail/2044379/category/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ｜株式会社D.I.Cコーポレーション｜群馬県｜伊勢崎市｜検具・治具・金型製作｜試作・三次元レーザー加工",
+    "url": "https://d-i-c.co.jp/pages/4/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせの際は「個人情報保護方針」をお読みになり、同意のうえご記入ください",
+    "url": "https://d-i-c.co.jp/pages/4/",
+    "pass": 1
+   },
+   {
+    "quote": "返信メールをお受け取りいただけるよう、受信設定（迷惑メール設定）等をお確かめください",
+    "url": "https://d-i-c.co.jp/pages/4/",
+    "pass": 1
+   },
+   {
+    "quote": "ご利用者様からご提供いただいた個人情報に関して、紹介、訂正、削除を要望される場合は、お問い合わせ先窓口までご請求ください",
+    "url": "https://d-i-c.co.jp/pages/4/",
+    "pass": 1
+   },
+   {
+    "quote": "詳しくはお問い合わせ、またはカタログをダウンロードしてください",
+    "url": "https://mono.ipros.com/company/detail/2044379/category/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "私たちの事業は、CAD/CAMプログラミング、NCマシニングセンター加工、各種機械加工、樹脂モデル、石膏モデル、木型モデルなど、幅広い製品とサービスを提供しています",
+    "url": "https://d-i-c.co.jp/pages/2/",
+    "pass": 1
+   },
+   {
+    "quote": "D.I.Cコーポレーションの製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2044379/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2044379/category/",
+    "pass": 3
+   },
+   {
+    "quote": "D.I.Cコーポレーションの製品ラインアップ",
+    "url": "https://mono.ipros.com/company/detail/2044379/category/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社D.I.Cコーポレーションは創業の昭和59年以来、主に工業製品の試作品、試作型、検具、治具等を製作してきました",
+    "url": "https://mono.ipros.com/company/detail/2044379/category/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "私たちの事業は、CAD/CAMプログラミング、NCマシニングセンター加工、各種機械加工、樹脂モデル、石膏モデル、木型モデルなど、幅広い製品とサービスを提供しています",
+    "url": "https://d-i-c.co.jp/pages/2/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "私たちの事業は、CAD/CAMプログラミング、NCマシニングセンター加工、各種機械加工、樹脂モデル、石膏モデル、木型モデルなど、幅広い製品とサービスを提供しています",
+    "url": "https://d-i-c.co.jp/pages/2/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社D.I.Cコーポレーション｜群馬県｜伊勢崎市｜検具・治具・金型... — Jan 23, 2025 · 株式会社D.I.Cコーポレーションは、群馬県伊勢崎市にて、自動車部品業界における検具・治具・金型の製作、三次元レーザー加工、試作などのサービスを提供しています。",
+    "url": "https://d-i-c.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内｜株式会社D.I.Cコーポレーション｜群馬県｜伊勢崎市｜検具・...D.I.Cコーポレーションの製品・サービス一覧｜イプロスものづくり株式会社ダイコー 各種ガスケット・パッキン・工業製品の製造販売D.I.Cコーポレーションのカタログ一覧 | イプロスものづくり小ロット製作・試作品 - ドッコーホーム手袋・バッグのOEM製造なら｜企画から小ロット・量産まで対応する縫製... — 私たちのミッションは、革新的な技術と卓越した品質で、自動車部品業界における検具・治具・金型の製作、三次元レーザー加工、試作などのサービスを提供することです。1984年の創業以来、私たちは持続可能な成長と進化を続け、お客様の信頼を築き上げてまいりました。 Aug 4, 2014 · D.I.Cコーポレーション の製品・サービス一覧です。 もっと役に立てる事、さらに努力すべき事が必ずあるはず 株式会社D.I.Cコ",
+    "url": "https://d-i-c.co.jp/pages/2/",
+    "pass": 3
+   },
+   {
+    "quote": "D.I.Cコーポレーションの製品・サービス一覧｜イプロスものづくり — Aug 4, 2014 · D.I.Cコーポレーション の製品・サービス一覧です。 もっと役に立てる事、さらに努力すべき事が必ずあるはず 株式会社D.I.Cコーポレーションは創業の昭和59年以来、主に工業製品の試作品、試作型、検具、治具等を製作してきました。",
+    "url": "https://mono.ipros.com/company/detail/2044379/category/",
+    "pass": 3
+   },
+   {
+    "quote": "D.I.Cコーポレーションのカタログ一覧 | イプロスものづくり — Aug 4, 2014 · 無料でダウンロードできます。 D.I.Cコーポレーションは、もっと役に立てる事、さらに努力すべき事が必ずあるはず株式会社D.I.Cコーポレーションは創業の昭和59年以来、主に工業製品の試作品、試作型、検具、治具等を製作してきました。",
+    "url": "https://mono.ipros.com/company/detail/2044379/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要、事業案内、本社へのアクセスなど | 株式会社ディックコーポ...会社案内｜株式会社D.I.Cコーポレーション｜群馬県｜伊勢崎市｜検具・...DIC株式会社事業内容｜株式会社D.I.Cコーポレーション｜群馬県｜伊勢崎市｜検具・...株式会社ディックコーポレーション会社概要 | 会社情報 | 株式会社ディスコ - DISCO — 株式会社ディックコーポレーションの事業案内ページです。本社へのアクセス方法、沿革、製品情報など。 私たちのミッションは、革新的な技術と卓越した品質で、自動車部品業界における検具・治具・金型の製作、三次元レーザー加工、試作などのサービスを提供することです。1984年の創業以来、私たちは持続可能な成長と進化を続け、お客様の信頼を築き上げてまいりました。 DIC（ディーアイシー）は、印刷インキで世界トップシェア、有機顔料やPPSコンパウンドなどさまざまな製品や技術",
+    "url": "https://www.dic-corp.co.jp/contents/service.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内｜株式会社D.I.Cコーポレーション｜群馬県｜伊勢崎市｜検具・...DIC株式会社事業内容｜株式会社D.I.Cコーポレーション｜群馬県｜伊勢崎市｜検具・...株式会社ディックコーポレーション会社概要 | 会社情報 | 株式会社ディスコ - DISCO — 私たちのミッションは、革新的な技術と卓越した品質で、自動車部品業界における検具・治具・金型の製作、三次元レーザー加工、試作などのサービスを提供することです。1984年の創業以来、私たちは持続可能な成長と進化を続け、お客様の信頼を築き上げてまいりました。 DIC（ディーアイシー）は、印刷インキで世界トップシェア、有機顔料やPPSコンパウンドなどさまざまな製品や技術においても世界のリーディングポジションを誇るグローバルな化学メーカーです。（旧社名：大日本インキ化学工業） 株式会社ディー・アイ・シー・コーポレーション 〒 372-001",
+    "url": "https://d-i-c.co.jp/pages/2/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容｜株式会社D.I.Cコーポレーション｜群馬県｜伊勢崎市｜検具・...株式会社ディックコーポレーション会社概要 | 会社情報 | 株式会社ディスコ - DISCO — 株式会社ディー・アイ・シー・コーポレーション 〒 372-0013 群馬県伊勢崎市上植木本町2741-2 TEL：0270-24-1739 FAX：0270-25-2192 働く人を「守る」をテーマに機能性商品を企画・販売するメーカーです。蜂防護服「ラプター®」や安全靴対応ソックス「IMPACT LOCK®」など、ハードな現場の命と安全を守る確かな製品をお届けします。 会社概要 会社概要 役員 会社概要 会社の商号 株式会社ディスコ DISCO CORPORATION 本社所在地 〒143-8580 東京都大田区大森北2-13-11 アクセスマップはこちら 創業年月日 1937年5月5日 設立年月日 1940年3月2日",
+    "url": "https://d-i-c.co.jp/pages/23/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社D.I.Cコーポレーション｜群馬県｜伊勢崎市｜検...お問い合わせ | DIC株式会社お問い合わせ | 株式会社ディスコ - DISCOお問合せ | 株式会社Dコーポレーションお問い合わせについて | 株式会社ディックコーポレーションお問い合わせ – ダイチ・コーポレーションお問い合わせ - DICグラフィックス株式会社 — お問い合わせの際は「個人情報保護方針」をお読みになり、同意のうえご記入ください。 電話番号欄には、必ず連絡の取れる電話番号をご入力ください。 回答に時間がかかる場合がありますので、お急ぎの方はお電話にてお問い合わせください。 返信メールをお受け取りいただけるよう、受信 ... お問い合わせ 当社製品についてのお問い合わせ 該当する製品情報ページ内の「お問い合わせフォーム」ボタンからお問い合わせください。担当部署よりご回答いたします。 SDS、ch",
+    "url": "https://d-i-c.co.jp/pages/4/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://d-i-c.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://d-i-c.co.jp/pages/4/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://d-i-c.co.jp/pages/2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://d-i-c.co.jp/pages/24/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://d-i-c.co.jp/pages/31/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://d-i-c.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://d-i-c.co.jp/pages/2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2044379/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dic-global.com/ja/about/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dic-corp.co.jp/contents/service.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://d-i-c.co.jp/pages/2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://d-i-c.co.jp/pages/4/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dic-global.com/ja/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dic-corp.co.jp/contents/contact.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "D.I.Cコーポレーション 取扱製品 試作 小ロット",
+   "results": [
+    "https://d-i-c.co.jp/",
+    "https://d-i-c.co.jp/pages/2/",
+    "https://mono.ipros.com/company/detail/2044379/category/",
+    "https://mono.ipros.com/company/detail/2044379/catalog/",
+    "https://www.dokko.com/product.html",
+    "https://daiko-product.com/",
+    "https://www.daiko-jp.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "D.I.Cコーポレーション 会社概要 事業内容",
+   "results": [
+    "https://www.dic-global.com/ja/about/outline.html",
+    "https://www.dic-corp.co.jp/contents/service.html",
+    "https://d-i-c.co.jp/pages/2/",
+    "https://d-i-c.co.jp/pages/23/",
+    "https://www.disco.co.jp/jp/corporate/outline/index.html",
+    "https://www.dic-global.com/ja/",
+    "https://www.dic-corp.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "D.I.Cコーポレーション お問い合わせ メール",
+   "results": [
+    "https://d-i-c.co.jp/pages/4/",
+    "https://www.dic-global.com/ja/contact/",
+    "https://dic-corp.co.jp/contents/contact.html",
+    "https://www.daichi-net.com/contact-us/",
+    "https://www.disco.co.jp/jp/contact/index.html",
+    "https://www.dic-graphics.co.jp/contact/form.html",
+    "https://www.d-corpo.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com D.I.Cコーポレーション",
+   "results": [
+    "https://note.com/hunter_5160/n/n46b45d7f8537",
+    "https://note.com/capital_democra/n/n4688d316d91c",
+    "https://note.com/insityceo/n/n1aaf7b49cc59",
+    "https://note.com/neo_research/n/na3feda5c1949",
+    "https://note.com/tim15/n/n1c3390fe3950",
+    "https://note.com/concan/n/nf0d5688484ba",
+    "https://note.com/ir_growthlab/n/ndf61ac9eb1bc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com D.I.Cコーポレーション",
+   "results": [
+    "https://x.com/infotaurus",
+    "https://x.com/nishiki_cp",
+    "https://x.com/fit7377",
+    "https://x.com/kyoritsucorp",
+    "https://x.com/ram_ramcorp",
+    "https://x.com/ash_and_d/status/2072969895927496906",
+    "https://x.com/trigger_corp"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com D.I.Cコーポレーション",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com D.I.Cコーポレーション",
+   "results": [
+    "https://www.facebook.com/daicorporation/",
+    "https://www.facebook.com/dicdiamonds/",
+    "https://www.facebook.com/SandCCorporation/",
+    "https://www.facebook.com/fujicorporation/",
+    "https://www.facebook.com/people/株式会社-Diコーポレーション/100064074250671/",
+    "https://www.facebook.com/toyoc1388/",
+    "https://www.facebook.com/p/株式会社DAIコーポレーション-61553111335664/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "D.I.Cコーポレーション note 社長",
+   "results": [
+    "https://the-shashi.com/tse/4631/executives/ceo/ikeda-takashi/",
+    "https://the-shashi.com/tse/4631/ceo/",
+    "https://open-keieisha-db.com/executives/ikeda-takashi",
+    "https://www.dic-global.com/ja/about/officer/officer002.html",
+    "https://www.dic-global.com/ja/about/officers.html",
+    "https://jp.linkedin.com/in/takashi-i-4b2300309",
+    "https://net.keizaikai.co.jp/archives/2752"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "D.I.Cコーポレーション X 投稿",
+   "results": [
+    "https://d-i-c.co.jp/",
+    "https://www.dc-st.co.jp/",
+    "https://x.com/ash_and_d/status/2094368465612382263",
+    "https://x.com/ash_and_d/status/2123193768631587154",
+    "https://www.coat.co.jp/",
+    "https://www.google.com/",
+    "https://www.d-corpo.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

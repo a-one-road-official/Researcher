@@ -1,0 +1,465 @@
+{
+ "name": "有限会社堀川工業",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T07:50:02.282182+00:00",
+ "official_url": "http://www.horikawa-kg.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "〒394‐0045 長野県岡谷市川岸東三丁目13-7",
+    "url": "https://www.horikawa-kg.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "20名",
+    "url": "https://www.horikawa-kg.jp/company/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場",
+    "value": "箕輪工場(東信鋼鉄敷地内) 〒399-4605 長野県上伊那郡箕輪町大字中曽根530-3 TEL 0265-79-8788 FAX 0265-79-8788",
+    "url": "https://www.horikawa-kg.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "関連会社",
+    "value": "株式会社東信鋼鉄 有限会社センタープロセス",
+    "url": "https://www.horikawa-kg.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "技術革新の激しい金属加工業界において、お客様から高い技術力と製品の品質に評価を頂いております",
+    "url": "https://www.horikawa-kg.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社で加工した製品は、全国各地1000社を超えるお客様との取引実績がございます",
+    "url": "https://www.horikawa-kg.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では製品ごとの要求に合わせた検査環境を構築し、外観や寸法精度といった万が一の不良を検出する基準を設けております",
+    "url": "https://www.horikawa-kg.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "3次元測定機をはじめとした様々な計測機器を用いて、お客様に信頼していただける製品をお届けします",
+    "url": "https://www.horikawa-kg.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "普段の生活では目にすることのない製造用機器の部品や、製品を作るために必要なプレートなどの加工が主な仕事になるので、皆様にはイメージしにくいかもしれませんが、自動車やスマホ・ボールペンなどの普段当たり前に目にしている製品に携わっています",
+    "url": "https://www.horikawa-kg.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "FA装置をはじめ、さまざまな製品を生産・製造する機械に欠かせない精密部品を加工・製作する仕事です",
+    "url": "https://www.horikawa-kg.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "ＳＳ素材・ステンレス・特殊鋼材の曲げ加工なら堀川工業｜製品情報",
+    "url": "https://www.k-horikawa.com/product.html",
+    "pass": 3
+   },
+   {
+    "quote": "ステンレス鋼の製品、加工",
+    "url": "https://www.k-horikawa.com/product.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "採用に関するご質問や、当社へのお問い合わせはこちらからお願いします",
+    "url": "https://www.horikawa-kg.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "採用に関するご質問や、当社へのお問い合わせはこちらからお願いします",
+    "url": "https://www.horikawa-kg.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "採用に関するご質問や、当社へのお問い合わせはこちらからお願いします",
+    "url": "https://www.horikawa-kg.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "採用に関するお問い合わせ・エントリーはこちら",
+    "url": "https://www.horikawa-kg.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "採用に関するご質問や、当社へのお問い合わせはこちらからお願いします",
+    "url": "https://www.horikawa-kg.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "堀川工業へのご連絡は、お問い合わせフォームまたはお電話（080-7840-2504）にて承っております",
+    "url": "https://www.horikawa-kogyo2024.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "堀川工業では、メールやお電話での求人ご応募・お問い合わせを承っております",
+    "url": "https://www.horikawa-kogyo2024.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせの際は下記の「個人情報保護方針」をご確認ください",
+    "url": "https://www.horikawa-kogyo2024.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "個人情報の利用目的：お問い合わせへの回答にご利用させていただく場合があります",
+    "url": "https://www.horikawa-kogyo2024.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容の詳細についてご興味をお持ちの方は、ぜひお問い合わせフォームまたはお電話にてご連絡ください",
+    "url": "https://www.horikawa-kogyo2024.com/business",
+    "pass": 3
+   },
+   {
+    "quote": "堀川工業では、メールやお電話での求人ご応募・お問い合わせを承っております",
+    "url": "https://www.horikawa-kogyo2024.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせの際は下記の「個人情報保護方針」をご確認ください",
+    "url": "https://www.horikawa-kogyo2024.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "個人情報の利用目的：お問い合わせへの回答にご利用させていただく場合があります",
+    "url": "https://www.horikawa-kogyo2024.com/contact",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "治工具、金型、機械部品など、お客様の幅広いニーズにお答えし続けることで、技術の研鑽と設備の充実を図ってまいりました",
+    "url": "https://www.horikawa-kg.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "当社はFA装置や工作機械の部品、治工具や金型の加工を行う金属加工メーカーです",
+    "url": "https://www.horikawa-kg.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "普段の生活では目にすることのない製造用機器の部品や、製品を作るために必要なプレートなどの加工が主な仕事になるので、皆様にはイメージしにくいかもしれませんが、自動車やスマホ・ボールペンなどの普段当たり前に目にしている製品に携わっています",
+    "url": "https://www.horikawa-kg.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "当社のものづくりは受注生産のため全てがオリジナル",
+    "url": "https://www.horikawa-kg.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "微細から大型の金属部品・機械部品加工｜有限会社堀川工業 — 金属部品や機械部品の加工を専門に行う有限会社堀川工業の企業サイトです。 長野県箕輪町にて、微細部品から大型部品まで幅広い加工に対応し、ものづくりの原点を支えています。",
+    "url": "https://www.horikawa-kg.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "SS素材・ステンレス・特殊鋼材の曲げ加工なら堀川工業｜製品情報 — お問い合わせ先 〒850-0976 長崎県長崎市毛井首町1 TEL：095-879-5540 FAX：095-879-5543 Mail： toiawase@k-horikawa.com 有限会社 堀川工業",
+    "url": "https://www.k-horikawa.com/product.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 堀川工業 — 堀川工業は、東京都板橋区を拠点にタイル改修工事を行っております。 建物の安全性や美観を守るため、細部まで丁寧な施工を心掛け、一つひとつの現場に責任を持って対応しています。",
+    "url": "https://www.horikawa-kogyo2024.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "企業概要・沿革 ｜ 株式会社 堀川事業内容 | 堀川工業会社概要 | 株式会社 プロダクト企業情報 ｜ 株式会社 堀川長野県岡谷市と箕輪町を中心に幅広い金属加工ニーズに対応｜有限会社...微細から大型の金属部品・機械部品加工｜有限会社堀川工業 — 堀川は家族みんなで同じものを食べていただけるよう、食物アレルギーに配慮した商品作りに取り組んでいます。 東京都板橋区を拠点にタイル改修工事を行う堀川工業では、建物の安全性と美観を支える施工を大切にしています。 現場では細かな確認や丁寧な作業を徹底し、一つひとつの工事に責任を持って対応しています。 会社概要 | 株式会社 プロダクトは宜野湾市にて空調設備工事・ダクト工事・ステンレス工事をおこなっております。 ダクト工事では、沖縄県内の公共施設等、数多くの実績がございます。 かまぼこの産地別特色 かまぼこの一般的な製造方法 冷凍すり身の時代 企業情報",
+    "url": "https://www.horikawa-corp.co.jp/outline/company/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 | 堀川工業 — 東京都板橋区を拠点にタイル改修工事を行う堀川工業では、建物の安全性と美観を支える施工を大切にしています。 現場では細かな確認や丁寧な作業を徹底し、一つひとつの工事に責任を持って対応しています。",
+    "url": "https://www.horikawa-kogyo2024.com/business",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社 プロダクト企業情報 ｜ 株式会社 堀川長野県岡谷市と箕輪町を中心に幅広い金属加工ニーズに対応｜有限会社...微細から大型の金属部品・機械部品加工｜有限会社堀川工業 — 会社概要 | 株式会社 プロダクトは宜野湾市にて空調設備工事・ダクト工事・ステンレス工事をおこなっております。 ダクト工事では、沖縄県内の公共施設等、数多くの実績がございます。 かまぼこの産地別特色 かまぼこの一般的な製造方法 冷凍すり身の時代 企業情報 ご挨拶 企業概要・沿革 営業所・工場所在地 企業紹介・企業理念 安全・安心への取り組み 各部署紹介 堀川テレビCM集 個人情報保護方針 SDGsへの取り組み 企業情報 採用情報 お ... 会社紹介 TOP 会社紹介 greeting 会社代表あいさつ 当社は昭和46年創業以来、関連技術の向上と生産設備の拡充を計り、幾多の経済変革を乗り越え、技術力と",
+    "url": "https://www.horikawa-kogyo.com/company.php",
+    "pass": 3
+   },
+   {
+    "quote": "微細から大型の金属部品・機械部品加工｜有限会社堀川工業 — 堀川工業は、マシニング・フライス加工を中心に、コインサイズの微細部品～たたみ2畳ほどの大型部品まで、幅広く加工しています。 全国1000社以上の取引実績に裏打ちされた技術力で、お客様のニーズにお答えします。",
+    "url": "https://www.horikawa-kg.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 有限会社 堀川工業 — 下記フォームへ必要事項入力してください。 メールお問い合せ後、弊社担当より2営業日以内にご連絡させていただきます。 取得した個人情報に関しましては弊社にて責任を持って管理いたします。 詳しくは プライバシーポリシー をご覧ください。",
+    "url": "https://www.horikawa-kg.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 堀川工業 — 東京都板橋区を拠点にタイル改修工事を行う堀川工業では、建物の安全性と美観を支える施工を大切にしています。 現場では細かな確認や丁寧な作業を徹底し、一つひとつの工事に責任を持って対応しています。",
+    "url": "https://www.horikawa-kogyo2024.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "SS素材・ステンレス・特殊鋼材の曲げ加工なら堀川工業｜会社情報 — 業務内容 普通鋼、特殊鋼、 ステンレス鋼の製品、加工 製缶及び金属プレス加工 プロテクター特殊曲げ加工 お問い合わせ先 〒850-0976 長崎県長崎市毛井首町1 TEL：095-879-5540 FAX：095-879-5543 Mail： toiawase@k-horikawa.com 有限会社 堀川工業",
+    "url": "http://www.k-horikawa.com/company.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "有限会社堀川電機工業 | Samukawa-machi Koza-gun Nagano堀川オート工業株式会社 | Miyazu-shi Kyoto - Facebook堀川工業所 - Facebook有限会社 堀川工業所 - Facebook堀川オート工業株式会社 | Miyazu-shi Kyoto - FacebookAtsushi Horikawa - Facebook有限会社堀川電機工業 - Facebook Jun 30, 2025 · 有限会社堀川電機工業, Samukawa-machi Koza-gun. 83 likes. 制御屋です。 装置の自動制御システムを設計したり制御盤を製作しております。 Sep 14, 2016 · 堀川オート工業株式会社 Sep 14, 2016 このたび、光岡自動車EV事業部との代理店契約が出来 ました。 タウンコミュニティヴィークルの電気バ",
+    "url": "https://www.facebook.com/horikawa.electric/",
+    "pass": 3
+   },
+   {
+    "quote": "堀川工業所 - Facebook 堀川工業所 is on Facebook. Join Facebook to connect with 堀川工業所 and others you may know. Facebook gives people the power to share and makes the world more open...",
+    "url": "https://www.facebook.com/people/堀川工業所/100010833196307/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 堀川工業所 - Facebook 有限会社 堀川工業所",
+    "url": "https://www.facebook.com/pages/有限会社-堀川工業所/289093137872618/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.horikawa-kg.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.horikawa-kg.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.horikawa-kg.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.horikawa-kg.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://fukuda-kk.com/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.k-horikawa.com/product.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.horikawa-kogyo2024.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.horikawa-corp.co.jp/outline/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.horikawa-kogyo2024.com/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.horikawa-kogyo2024.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.horikawa-kogyo.com/contact.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/horikawa.electric/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/堀川工業所/100010833196307/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/有限会社-堀川工業所/289093137872618/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "堀川工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.horikawa-kg.jp/",
+    "https://fukuda-kk.com/service/",
+    "https://www.k-horikawa.com/product.html",
+    "https://morpha.co.jp/work/precision/",
+    "https://image-khobho.jp/home/list-of-services/prototypes-smalllots-models/",
+    "http://www.horikawa-s.jp/",
+    "https://k-horikawa.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "堀川工業 会社概要 事業内容",
+   "results": [
+    "https://www.horikawa-kogyo2024.com/company",
+    "https://www.horikawa-corp.co.jp/outline/company/",
+    "https://www.horikawa-kogyo2024.com/business",
+    "https://www.horikawa-kogyo.com/company.php",
+    "https://www.horikawa-kg.jp/",
+    "https://www.horikawa-corp.co.jp/outline/",
+    "https://www.horikawa-kg.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "堀川工業 お問い合わせ メール",
+   "results": [
+    "https://www.horikawa-kg.jp/contact/",
+    "https://www.horikawa-kogyo2024.com/contact",
+    "https://www.horikawa-kogyo.com/contact.php",
+    "https://horikawakohki.co.jp/inquiry/",
+    "http://www.k-horikawa.com/company.html",
+    "https://horikawa-corp.sakura.ne.jp/contact/mpmail.cgi",
+    "https://www.horikawa-corp.co.jp/inquiry/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 堀川工業",
+   "results": [
+    "https://note.com/ayumuhorikawa/n/n6d1f26df0b1e?hl=en",
+    "https://note.com/ayumuhorikawa",
+    "https://note.com/horikawahari/n/ne367871f093e",
+    "https://note.com/p_occhi",
+    "https://note.com/bago/n/nee29064665ab",
+    "https://note.com/bago/n/n029ef4b82642",
+    "https://note.com/jsce_hyoden/n/nc16183d34277"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 堀川工業",
+   "results": [
+    "https://x.com/mariohorikawa",
+    "https://x.com/horikawaseigyo",
+    "https://x.com/horikawakoubou",
+    "https://x.com/gatatetsu/status/2102195955588317541",
+    "https://x.com/Siryu_Horikawa",
+    "https://x.com/dealersticker/status/2126981005642985657",
+    "https://x.com/horikawa_4daime"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 堀川工業",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 堀川工業",
+   "results": [
+    "https://www.facebook.com/horikawa.electric/",
+    "https://www.facebook.com/people/堀川工業所/100010833196307/",
+    "https://www.facebook.com/pages/有限会社-堀川工業所/289093137872618/",
+    "https://www.facebook.com/people/堀川オート工業株式会社/100083660340137/",
+    "https://www.facebook.com/p/堀川オート工業株式会社-100083660340137/",
+    "https://www.facebook.com/atsushi.horikawa.315/",
+    "https://www.facebook.com/pages/有限会社堀川電機工業/156256687775450/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "堀川工業 note 社長",
+   "results": [
+    "https://www.duct-jp.net/member-list/677",
+    "https://www.horikawa-kogyo.com/company.php",
+    "https://note.com/n_horikawa",
+    "https://note.com/ayumuhorikawa",
+    "https://www.horikawa-kg.jp/company/",
+    "https://www.horikawa-corp.co.jp/outline/greeting/",
+    "https://www.tokyoink.co.jp/news/detail/20240530154409.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "堀川工業 X 投稿",
+   "results": [
+    "https://x.com/horikawaseigyo",
+    "https://x.com/horikawakoubou/status/2091208048497115160",
+    "https://x.com/horikawa_botx",
+    "https://x.com/Siryu_Horikawa",
+    "https://x.com/MHI_GroupJP/status/2127253914517176526",
+    "https://x.com/akikohorikawa11",
+    "https://x.com/horikawa1120/status/2044333935614980263"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部10頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部10頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部10頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部10頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部10頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部10頁・検索9回）"
+ }
+}

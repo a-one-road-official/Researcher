@@ -1,0 +1,798 @@
+{
+ "name": "Canopi",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Logistics / SCM｜未接触",
+ "researched_at": "2026-12-01T07:30:13.080769+00:00",
+ "official_url": "https://canopi.cash",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Brand Consistency Improved by 65%: Unified identity applied across branches, digital platforms, and patient touchpoints. Employee Alignment Increased by 75%: Team members adopted the new brand values, tone, and service behavior. Boosted Lead Conversion Efficiency by 22%: Clearer messaging and structured processes improved lead handling.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing & Funnel Audit - Dermatology Clinic",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "A reputed Dermatology Clinic in Hyderabad had marketing managed by an external vendor with limited visibility into performance and revenue outcomes, leading to wasteful spend and poor lead utilization.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Cost Efficiency: Achieved 24% reduction in CAC by eliminating wasteful spend. Lead Utilization: Improved lead monetization by 2×. Marketing Inefficiencies: Reduced by 32% through audit-led fixes, funnel visibility, KPI tracking, and spend rationalization.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "A specialty hospital in Hyderabad suffered from centralized decision-making, process delays, lack of clear accountability, and operational inconsistencies impacting patient satisfaction.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "38% Increase in Operational Efficiency: Decentralized decision-making reduced internal friction. 42% Reduction in Process Delays: Structured workflows accelerated operations. 40+ SOPs Across Departments: Enhanced quality assurance and reduced operational inconsistencies. 24% Improvement in Patient Satisfaction: Smoother patient journeys and reduced waiting times.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Multi-Treatment Post-Op Care AI Bot: Deployed an AI-powered conversational bot to automate follow-up conversations across varied procedures, ensuring timely recovery checks and personalized care prompts. Escalation Framework: Designed a triage-based escalation system to route non-responsive or high-risk cases to clinical staff based on severity, symptom flags, or missed milestones.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Follow-Up Adherence Boost: Improved from 58% to 81% over a 3-month period, reducing missed recovery checks. Operational Load Reduced: 22% drop in support call volume by handling FAQs and routine care tracking through the bot.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "A leading Pharma Manufacturing Company in Visakhapatnam faced inventory inefficiencies, stockouts, raw-material wastage, and manual process dependencies affecting production planning.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Cut inventory carrying costs by 32% and raw-material wastage by 35%. Stock Accuracy: Achieved 96% inventory accuracy and reduced human-error mismatches by 70%. Eliminated stockouts for critical SKUs, reducing production delays by 25%. Improved demand-planning accuracy by 3.3×, reducing urgent procurement by 55%.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Predictive Maintenance Engine",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing operations suffered from unplanned machine downtime, costly emergency repairs, and shortened equipment lifespan due to reactive maintenance approaches.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Sales Force Design & MR Training - Pharma",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "A pharmaceutical company needed to boost prescription-driven sales through improved Medical Representative (MR) effectiveness and doctor engagement strategies.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "34% increase in prescriptions for priority brands within the first 4 months. Enhanced MR effectiveness by 2.6×, with 41% rise in high-quality doctor interactions. 28% increase in repeat prescribers and stronger brand recall.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "4.2× stronger brand recall within the target segment. 3.1× increase in monthly online revenue in the first 90 days. Reduced customer acquisition cost by 28%. Boosted product page conversion rate from 1.9% → 4.8%.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "An AI-powered digital health platform needed a comprehensive go-to-market strategy across B2B, B2G, and NGO channels to scale community health screening capabilities.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Validated Market-Ready Digital Health Stack for last-mile, low-bandwidth environments. Supported pilot execution targeting 15 million individuals across Andhra Pradesh & Telangana for scalable early diagnosis and chronic disease monitoring.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Identified 227 high-opportunity towers enabling 49% more cost-efficient FWA rollout. 71% of businesses open to switching if reliability & speed standards were met. 31% improvement in B2B acquisition rates projected.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "A leading education technology company faced growth bottlenecks in revenue, GTM execution, and digital platform scaling that limited user acquisition and retention.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Market & Ecosystem Research: Conducted secondary research on market size, growth trends, competition, and global EdTech best practices. Revenue & Growth Engine Diagnostic: Assessed pricing architecture, monetization models, funnel performance, and unit economics. Data-Backed GTM Strategy: Defined target segments, value propositions, channel mix, and sequencing of GTM initiatives.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Identified pricing and monetization levers for 15–25% revenue uplift. Redesigned GTM strategy projected to improve acquisition rates by 15-25%. Delivered platform growth blueprint targeting 2× increase in active users with 25-40% improvement in retention.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "A K-12 school in Andhra Pradesh faced declining enrollment and perception issues in a high-competition market, requiring market repositioning and growth strategy.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Identified 4 critical growth blockers impacting enrollment and perception. Repositioning projected to improve parent trust and recall by 30-40%. 10-20% improvement in student retention projected.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "\"They brought clarity to a complex problem and helped us accelerate our digital transformation in record time.\"",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "How we approach each project is just as important as the beauty, quality and longevity of our canopies.",
+    "url": "https://mapescanopies.com/case-study/page/2/",
+    "pass": 3
+   },
+   {
+    "quote": "Get the look of real wood with the advantages of pre-finished aluminum! The look & aesthetic of a woodgrain soffit along with the durability & maintenance free benefits of extruded aluminum on a Mapes Super Lumideck canopy is tough to beat. Mapes offers a specialty wood grain finish to our…",
+    "url": "https://mapescanopies.com/case-study/page/2/",
+    "pass": 3
+   },
+   {
+    "quote": "Pre-fab & Pre-assembly for Safety, Quality, & Speed",
+    "url": "https://mapescanopies.com/case-study/page/2/",
+    "pass": 3
+   },
+   {
+    "quote": "One of the primary advantages of receiving a Mapes canopy fully pre-assembled is to reduce the least efficient part of the canopy installation, the field assembly of the canopy. Many times, a working construction site is less than an ideal environment to assemble a pre-fabricated canopy system. Working around ongoing…",
+    "url": "https://mapescanopies.com/case-study/page/2/",
+    "pass": 3
+   },
+   {
+    "quote": "Now is the time to literally think outside of the box. The need for functional open-air spaces has never been more important to businesses whose seating has been restricted. By adding a Mapes Canopy, you can provide a covered area to protect customers and expand the outdoor seating for your…",
+    "url": "https://mapescanopies.com/case-study/page/2/",
+    "pass": 3
+   },
+   {
+    "quote": "Deep Projection Canopies Capable of Meeting High-Load Requirements",
+    "url": "https://mapescanopies.com/case-study/page/2/",
+    "pass": 3
+   },
+   {
+    "quote": "Weather protected access to dock doors requires deep projection canopies to protect door openings and truck loading / unloading.",
+    "url": "https://mapescanopies.com/case-study/page/2/",
+    "pass": 3
+   },
+   {
+    "quote": "Deep projection canopies at 8ft projection and long runs along multiple dock doors requires a unified canopy system design that can be confidently engineered to meet heavy snow and drift loads at this location. Mapes has a proven reputation for that capability over many years and many installations.",
+    "url": "https://mapescanopies.com/case-study/page/2/",
+    "pass": 3
+   },
+   {
+    "quote": "Also necessary and provided are the materials and methods and experience to anchor deep projection/high-load canopies to specially engineered precast building wall panels. Again, years of experience are critical to a successful, long term install.",
+    "url": "https://mapescanopies.com/case-study/page/2/",
+    "pass": 3
+   },
+   {
+    "quote": "It’s a given that mixed use building environments can have a variety of visual architectural cues to mark the primary entry point of a building. If the building environment has several accessible facades, the question of what activity or business is accessible from where become an important consideration. If the…",
+    "url": "https://mapescanopies.com/case-study/page/2/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Brand Reinvention - Skin & Hair Transplant Clinic",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "A leading skin & hair transplant clinic in Hyderabad faced fragmented communication, inconsistent brand identity across branches, and misaligned internal culture, hindering patient trust and growth.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "AI Inventory Intelligence Platform - Pharma Manufacturing",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "A leading Pharma Manufacturing Company in Visakhapatnam faced inventory inefficiencies, stockouts, raw-material wastage, and manual process dependencies affecting production planning.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing operations suffered from unplanned machine downtime, costly emergency repairs, and shortened equipment lifespan due to reactive maintenance approaches.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Trusted by leaders across industries",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study | Mapes Canopies",
+    "url": "https://mapescanopies.com/case-study/page/2/",
+    "pass": 3
+   },
+   {
+    "quote": "Download this Case Study THE IMPORTANCE OF WHAT, WHERE AND HOW When you specify an architectural canopy, you know it’s an investment that must withstand the test of time and weather, which is why every material must be considered––from the substrate to the finish. Paint is an essential element when…",
+    "url": "https://mapescanopies.com/case-study/page/2/",
+    "pass": 3
+   },
+   {
+    "quote": "Showcasing a standard Mapes flat-soffit canopy in three different wall façade treatments. Architectural styles often change with the introduction of newer materials or methods of manufacturing and construction. It can be difficult to create a harmonious mix of materials while specifying a combination of these materials and methods. It’s possible…",
+    "url": "https://mapescanopies.com/case-study/page/2/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "A reputed Dermatology Clinic in Hyderabad had marketing managed by an external vendor with limited visibility into performance and revenue outcomes, leading to wasteful spend and poor lead utilization.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Cut inventory carrying costs by 32% and raw-material wastage by 35%. Stock Accuracy: Achieved 96% inventory accuracy and reduced human-error mismatches by 70%. Eliminated stockouts for critical SKUs, reducing production delays by 25%. Improved demand-planning accuracy by 3.3×, reducing urgent procurement by 55%.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "A nutraceutical company needed to build a high-trust brand identity and execute a successful e-commerce go-to-market strategy for sustainable revenue growth.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "4.2× stronger brand recall within the target segment. 3.1× increase in monthly online revenue in the first 90 days. Reduced customer acquisition cost by 28%. Boosted product page conversion rate from 1.9% → 4.8%.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Identified 227 high-opportunity towers enabling 49% more cost-efficient FWA rollout. 71% of businesses open to switching if reliability & speed standards were met. 31% improvement in B2B acquisition rates projected.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "EdTech Revenue & Digital Growth Transformation",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "A leading education technology company faced growth bottlenecks in revenue, GTM execution, and digital platform scaling that limited user acquisition and retention.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Market & Ecosystem Research: Conducted secondary research on market size, growth trends, competition, and global EdTech best practices. Revenue & Growth Engine Diagnostic: Assessed pricing architecture, monetization models, funnel performance, and unit economics. Data-Backed GTM Strategy: Defined target segments, value propositions, channel mix, and sequencing of GTM initiatives.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Identified pricing and monetization levers for 15–25% revenue uplift. Redesigned GTM strategy projected to improve acquisition rates by 15-25%. Delivered platform growth blueprint targeting 2× increase in active users with 25-40% improvement in retention.",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "One of the primary advantages of receiving a Mapes canopy fully pre-assembled is to reduce the least efficient part of the canopy installation, the field assembly of the canopy. Many times, a working construction site is less than an ideal environment to assemble a pre-fabricated canopy system. Working around ongoing…",
+    "url": "https://mapescanopies.com/case-study/page/2/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Case Studies - Dermatology Clinic - Canopi | Strategy Partners — Case Studies - Dermatology Clinic - Canopi | Strategy Partners Canopi | Strategy Partners https://www.thecanopi.ai > case-studies",
+    "url": "https://www.thecanopi.ai/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study | Mapes Canopies — Case Study | Mapes Canopies Mapes Canopies https://mapescanopies.com > page",
+    "url": "https://mapescanopies.com/case-study/page/2/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - Canopi — Case Studies - Canopi canopi.org.uk https://canopi.org.uk > case-studies",
+    "url": "https://canopi.org.uk/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Canopi - 2026 Company Profile & Team - Tracxn — Canopi - 2026 Company Profile & Team - Tracxn Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/canopi/__HA7O-K9VuFpiwguR8oUzsPPy2qlQ9M-dJbp2BSj-PwA",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "樹冠 canopi (@canopytw) / X 樹冠 canopi (@canopytw) / X X https://x.com > canopytw",
+    "url": "https://x.com/canopytw?lang=de",
+    "pass": 3
+   },
+   {
+    "quote": "Kanopi Jogja on X: \" Canopi minimalis\" / X Kanopi Jogja on X: \" Canopi minimalis\" / X X https://x.com > @KanopiJogja",
+    "url": "https://x.com/KanopiJogja/status/1191706707015061504",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Canopi - LinkedIn Canopi - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/canopiforwork",
+    "pass": 3
+   },
+   {
+    "quote": "Canopi - LinkedIn Canopi - LinkedIn LinkedIn https://uk.linkedin.com > wearecanopi",
+    "url": "https://uk.linkedin.com/company/wearecanopi",
+    "pass": 3
+   },
+   {
+    "quote": "Canopi Logistics - LinkedIn Canopi Logistics - LinkedIn LinkedIn https://uk.linkedin.com > company",
+    "url": "https://uk.linkedin.com/company/canopi-logistics",
+    "pass": 3
+   },
+   {
+    "quote": "Bionka Randolph - Founder & CEO, Canopi - LinkedIn Bionka Randolph - Founder & CEO, Canopi - LinkedIn LinkedIn https://www.linkedin.com > bionka-ra...",
+    "url": "https://www.linkedin.com/in/bionka-randolph",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Canopi (@CanopiCymru) - Mentions | Facebook Canopi (@CanopiCymru) - Mentions | Facebook Facebook https://www.facebook.com > ... > Canopi",
+    "url": "https://www.facebook.com/CanopiCymru/mentions/",
+    "pass": 3
+   },
+   {
+    "quote": "Canopi India Private Limited | Bangalore - Facebook Canopi India Private Limited | Bangalore - Facebook Facebook https://www.facebook.com > ... > Financial service",
+    "url": "https://www.facebook.com/Canopifinance/",
+    "pass": 3
+   },
+   {
+    "quote": "Canopi (@CanopiCymru) - Facebook Canopi (@CanopiCymru) - Facebook Facebook https://www.facebook.com > ... > Mental health service",
+    "url": "https://www.facebook.com/CanopiCymru/",
+    "pass": 3
+   },
+   {
+    "quote": "Canopi (@wearecanopi) - Facebook Canopi (@wearecanopi) - Facebook Facebook https://www.facebook.com > wearecanopi",
+    "url": "https://www.facebook.com/wearecanopi/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://canopi.cash",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://pressnow.jp/2026/07/29/canopy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://canopy.im/ja/inquiry",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mec.co.jp/news/detail/2025/04/25_mec250425_akasaka2-6_canopy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pr-free.jp/2026/176717/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ppsystems.com/soil-and-canopy-flux/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://canopy.im/ja/inquiry",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.booking.com/hotel/us/canopy-by-hilton-san-francisco-soma.ja.html",
+    "status": "http_202",
+    "method": "http"
+   },
+   {
+    "url": "https://corp.kamometour.co.jp/service/wholesale/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hilton.com/en/hotels/osapypy-canopy-osaka-umeda/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tripadvisor.com/Hotel_Review-g298566-d27951898-Reviews-Canopy_by_Hilton_Osaka_Umeda-Osaka_Osaka_Prefecture_Kinki.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hilton.com/en/locations/japan/canopy-by-hilton/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://theluxuryeditor.com/review/canopy-by-hilton-osaka-umeda-review/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecanopi.ai/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mapescanopies.com/case-study/page/2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://goodfolks.com/work/canopy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://canopi.org.uk/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.getcanopy.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kannect.co/partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finance.yahoo.com/technology/ai/articles/canopy-joins-oracles-partner-program-130000357.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://multiples.vc/private-comps/canopy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/canopy-tax",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/canopi/__HA7O-K9VuFpiwguR8oUzsPPy2qlQ9M-dJbp2BSj-PwA",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.internationalaccountingbulletin.com/news/canopy-secures-70m-series-c/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/canopytw?lang=de",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/KanopiJogja/status/1191706707015061504",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/canopiforwork",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/wearecanopi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/canopi-logistics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/bionka-randolph",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CanopiCymru/mentions/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Canopifinance/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CanopiCymru/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/wearecanopi/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Canopi 日本 導入",
+   "results": [
+    "https://pressnow.jp/2026/07/29/canopy/",
+    "https://www.canopy.im/ja/inquiry",
+    "https://www.mec.co.jp/news/detail/2025/04/25_mec250425_akasaka2-6_canopy",
+    "https://pr-free.jp/2026/176717/",
+    "https://www.canopy.cloud/ja/",
+    "https://www.value-press.com/pressrelease/377802",
+    "https://canopy-osaka.hiltonjapan.co.jp/",
+    "https://ecosystem.hubspot.com/ja/marketplace/solutions/canopy",
+    "https://www.linkedin.com/posts/akiko-takahashi-85694164_the-first-canopy-by-hilton-in-japan-opened-activity-7237735834110566402-1d6Y",
+    "https://canopilog.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "Canopi 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ppsystems.com/soil-and-canopy-flux/",
+    "https://www.canopy.im/ja/inquiry",
+    "https://www.booking.com/hotel/us/canopy-by-hilton-san-francisco-soma.ja.html",
+    "https://corp.kamometour.co.jp/service/wholesale/",
+    "https://pressnow.jp/2026/07/29/canopy/",
+    "https://dairitenboshu.com/",
+    "https://sjscanopy.com/sjs-japan/",
+    "https://b-seeds.com/business/use/workstyle/startup",
+    "https://www.kaking.jp/agent/",
+    "https://canopilog.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "Canopi Japan",
+   "results": [
+    "https://www.hilton.com/en/hotels/osapypy-canopy-osaka-umeda/",
+    "https://www.tripadvisor.com/Hotel_Review-g298566-d27951898-Reviews-Canopy_by_Hilton_Osaka_Umeda-Osaka_Osaka_Prefecture_Kinki.html",
+    "https://www.hilton.com/en/locations/japan/canopy-by-hilton/",
+    "https://theluxuryeditor.com/review/canopy-by-hilton-osaka-umeda-review/",
+    "https://canopyjapan.jp/",
+    "https://www.instagram.com/canopy.collection/",
+    "https://ney.partners/project/misumi-canopy/",
+    "https://www.expedia.com/Canopy-By-Hilton-Osaka-Umeda.h103395600.Hotel-Information",
+    "https://canopilog.com/",
+    "http://projectcanopi.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "Canopi manufacturing customer case study",
+   "results": [
+    "https://www.thecanopi.ai/case-studies",
+    "https://mapescanopies.com/case-study/page/2/",
+    "https://goodfolks.com/work/canopy",
+    "https://canopi.org.uk/case-studies/",
+    "https://www.getcanopy.com/resources/customer-stories/",
+    "https://www.southernpatioenclosures.com/case-study-canopy-by-hilton/",
+    "https://www.usecanopy.com/customers",
+    "https://www.gocanopy.com/resources/case-studies",
+    "https://dclcorp.com/customers/case-study/canopy/",
+    "https://canopilog.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "Canopi white label OR reseller OR partner program",
+   "results": [
+    "https://www.getcanopy.com/",
+    "https://kannect.co/partner/",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://finance.yahoo.com/technology/ai/articles/canopy-joins-oracles-partner-program-130000357.html",
+    "https://canopy.us/partner/",
+    "https://www.canopussoft.com/white-label-partnership/",
+    "https://ecosystem.hubspot.com/marketplace/solutions/canopy",
+    "https://www.linkedin.com/posts/go-canopy_canopy-joins-oracles-partner-program-activity-7508153526267637760-H1S2",
+    "https://naxonify.com/become-a-partner/",
+    "https://canopilog.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "Canopi founded funding employees revenue",
+   "results": [
+    "https://multiples.vc/private-comps/canopy",
+    "https://getlatka.com/companies/canopy-tax",
+    "https://tracxn.com/d/companies/canopi/__HA7O-K9VuFpiwguR8oUzsPPy2qlQ9M-dJbp2BSj-PwA",
+    "https://www.internationalaccountingbulletin.com/news/canopy-secures-70m-series-c/",
+    "https://www.crunchbase.com/organization/beanstalk-tax",
+    "https://www.linkedin.com/posts/111%C2%B0-west-capital_we-are-thrilled-to-announce-that-we-led-canopys-activity-7415179794318913536-Bxnc",
+    "https://www.linkedin.com/posts/canopy-inc_canopy-just-raised-70m-in-series-c-funding-activity-7320808735373672449-Sd5F",
+    "https://www.getcanopy.com/resources/press-room/canopy-extends-latest-funding-42-million/",
+    "https://business.utah.gov/news/continued-growth-in-silicon-slopes-canopy-chooses-utah/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com Canopi",
+   "results": [
+    "https://note.com/home_architect/n/nd03a1644f4c5",
+    "https://note.com/glistenphobia/n/neeaee925145a",
+    "https://note.com/tsuujiimot/n/nf3047bbf458e",
+    "https://note.com/takekatsu/n/ne2ddc5d278f9",
+    "https://note.com/naho_picdiary/n/n528a36295ad0",
+    "https://note.com/rich_koala2898/n/n0dd6b23f5103",
+    "https://note.com/703sky_high/n/n35907af14d2f?magazine_key=m870c5ea1eb90",
+    "https://canopilog.com/",
+    "http://projectcanopi.com/",
+    "https://www.canopi.work/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com Canopi",
+   "results": [
+    "https://x.com/canopytw?lang=de",
+    "https://x.com/lotusjuice/status/2058166526466031916",
+    "https://x.com/enzobianchi7/status/1108873475870113792",
+    "https://x.com/KanopiJogja/status/1191706707015061504",
+    "https://x.com/agriculturasv/status/1248053529060786182",
+    "https://x.com/IgboHistoFacts/status/1917966576411627976",
+    "https://x.com/hashtag/AllForTheTaking?src=hashtag_click",
+    "https://x.com/glynmottershead?lang=en",
+    "https://x.com/beto_caiafa/status/1797686772656419239",
+    "https://x.com/CFGtweets"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:linkedin.com Canopi",
+   "results": [
+    "https://www.linkedin.com/company/canopiforwork",
+    "https://uk.linkedin.com/company/wearecanopi",
+    "https://uk.linkedin.com/company/canopi-logistics",
+    "https://www.linkedin.com/in/bionka-randolph",
+    "https://in.linkedin.com/company/canopi-india-private-ltd",
+    "https://nz.linkedin.com/showcase/canopishade/",
+    "https://au.linkedin.com/company/canopionline",
+    "https://in.linkedin.com/company/canopiai",
+    "https://uk.linkedin.com/in/marc-greene",
+    "https://canopilog.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:facebook.com Canopi",
+   "results": [
+    "https://www.facebook.com/CanopiCymru/mentions/",
+    "https://www.facebook.com/Canopifinance/",
+    "https://www.facebook.com/CanopiCymru/",
+    "https://www.facebook.com/wearecanopi/",
+    "https://www.facebook.com/canopi.spencer/",
+    "https://www.facebook.com/TheCanopi/",
+    "https://www.facebook.com/fb-answers/canopi-windpro-umbrella-reviews/",
+    "https://www.facebook.com/CanopiCymru/posts/canopi-is-now-on-linktree-all-our-links-in-one-place-making-it-easier-than-ever-/1236546411806557/",
+    "https://www.facebook.com/events/the-canopi-59-61-tudor-st-cardiff-cf11-6ad/crux-the-canopi-cardiff-260926-audiovisual-performances/898098066691787/",
+    "https://canopilog.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "Canopi note 社長",
+   "results": [
+    "https://canopyplanet.org/about-us/our-people/michael-nakamoto",
+    "https://mycanopy.store/pages/a-note-from-the-founders",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://www.getcanopy.com/resources/press-room/canopy-announces-new-ceo/",
+    "https://canopyteam.com/team/fran-weld/",
+    "https://canopy.org/blog/welcoming-jp-renaud/",
+    "https://x.com/sadaaki",
+    "https://canopyinsights.substack.com/",
+    "https://canopilog.com/",
+    "http://projectcanopi.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "Canopi X 投稿",
+   "results": [
+    "https://x.com/canopyxyz",
+    "https://x.com/canopy_studio",
+    "https://x.com/canopy_studio/status/1667155445352480768",
+    "https://www.canopyx.io/",
+    "https://canopyx.net/",
+    "https://x.com/CanopyGrowth",
+    "https://www.reddit.com/r/Python/comments/1c3dam/enthought_canopy_python_analysis_environment_is/?tl=ja",
+    "https://www.youtube.com/watch?v=U0qbUNRaeIM",
+    "https://canopilog.com/",
+    "http://projectcanopi.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）"
+ }
+}

@@ -1,0 +1,1569 @@
+{
+ "name": "Akeneo",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T08:01:55.160481+00:00",
+ "official_url": "https://www.akeneo.com",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$61.4M",
+    "url": "https://getlatka.com/companies/akeneo.com",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Akeneo - Product data that powers commerce",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "DAM - Manage product assets",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Centralize Product Information",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Supplier Data Onboarding",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Professional Services",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Training & Certification",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Put AI Agents to Work Across Product Data, With Control Built In",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Product data that powers commerce",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Turn trusted product data into governed AI action.",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect and extend your product ecosystem with a flexible foundation",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-grade security, privacy, compliance, and operational best practices.",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The best of breed PIM for enterprise businesses.",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Organize, edit, and deliver product assets.",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Collect product information from suppliers with ease.",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Activate your product catalog across 500+ retailers and marketplaces.",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Turn product data into your strongest sales asset.",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Centralize product data for efficient omnichannel management.",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Deliver winning product experiences on leading retailers and marketplaces.",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Streamline supplier product onboarding at scale",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Address product data challenges and implement strong data governance",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Scale sustainable, consistent fashion experiences with trusted product data",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Accelerate growth with optimized data collection, enrichment, and syndication processes",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Streamline requirements for different channels for consistent product experiences",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Take control of your product information to win in an ever-evolving market",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trends, best practices and announcements",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "DAM - Manage product assets",
+    "url": "https://www.akeneo.com/akeneo-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Centralize Product Information",
+    "url": "https://www.akeneo.com/akeneo-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Supplier Data Onboarding",
+    "url": "https://www.akeneo.com/akeneo-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Professional Services",
+    "url": "https://www.akeneo.com/akeneo-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Training & Certification",
+    "url": "https://www.akeneo.com/akeneo-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Put AI Agents to Work Across Product Data, With Control Built In",
+    "url": "https://www.akeneo.com/akeneo-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Product data that powers commerce",
+    "url": "https://www.akeneo.com/akeneo-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Turn trusted product data into governed AI action.",
+    "url": "https://www.akeneo.com/akeneo-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect and extend your product ecosystem with a flexible foundation",
+    "url": "https://www.akeneo.com/akeneo-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-grade security, privacy, compliance, and operational best practices.",
+    "url": "https://www.akeneo.com/akeneo-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "The best of breed PIM for enterprise businesses.",
+    "url": "https://www.akeneo.com/akeneo-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Organize, edit, and deliver product assets.",
+    "url": "https://www.akeneo.com/akeneo-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Collect product information from suppliers with ease.",
+    "url": "https://www.akeneo.com/akeneo-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Activate your product catalog across 500+ retailers and marketplaces.",
+    "url": "https://www.akeneo.com/akeneo-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Turn product data into your strongest sales asset.",
+    "url": "https://www.akeneo.com/akeneo-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Centralize product data for efficient omnichannel management.",
+    "url": "https://www.akeneo.com/akeneo-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Deliver winning product experiences on leading retailers and marketplaces.",
+    "url": "https://www.akeneo.com/akeneo-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Streamline supplier product onboarding at scale",
+    "url": "https://www.akeneo.com/akeneo-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Address product data challenges and implement strong data governance",
+    "url": "https://www.akeneo.com/akeneo-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Scale sustainable, consistent fashion experiences with trusted product data",
+    "url": "https://www.akeneo.com/akeneo-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Accelerate growth with optimized data collection, enrichment, and syndication processes",
+    "url": "https://www.akeneo.com/akeneo-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Streamline requirements for different channels for consistent product experiences",
+    "url": "https://www.akeneo.com/akeneo-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Take control of your product information to win in an ever-evolving market",
+    "url": "https://www.akeneo.com/akeneo-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Trends, best practices and announcements",
+    "url": "https://www.akeneo.com/akeneo-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "eBooks, infographics, survey reports, and analyst content",
+    "url": "https://www.akeneo.com/akeneo-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "DAM - Manage product assets",
+    "url": "https://www.akeneo.com/akeneo-pim-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Centralize Product Information",
+    "url": "https://www.akeneo.com/akeneo-pim-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Supplier Data Onboarding",
+    "url": "https://www.akeneo.com/akeneo-pim-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Professional Services",
+    "url": "https://www.akeneo.com/akeneo-pim-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Training & Certification",
+    "url": "https://www.akeneo.com/akeneo-pim-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Put AI Agents to Work Across Product Data, With Control Built In",
+    "url": "https://www.akeneo.com/akeneo-pim-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Product data that powers commerce",
+    "url": "https://www.akeneo.com/akeneo-pim-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Turn trusted product data into governed AI action.",
+    "url": "https://www.akeneo.com/akeneo-pim-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect and extend your product ecosystem with a flexible foundation",
+    "url": "https://www.akeneo.com/akeneo-pim-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-grade security, privacy, compliance, and operational best practices.",
+    "url": "https://www.akeneo.com/akeneo-pim-partners/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "B2B Manufacturers",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Brand & Manufacturers",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the World’s Leading Brands",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted By Industry Experts",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Reduce return rates caused by inaccurate information",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Akeneo is used by mid-market and enterprise brands, manufacturers, distributors, and retailers that manage large, complex product catalogs across multiple sales channels.",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industries commonly using Akeneo include retail, fashion and apparel, consumer goods, manufacturing, automotive, home and garden, electronics, food and beverage, and B2B distribution.",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "B2B Manufacturers",
+    "url": "https://www.akeneo.com/akeneo-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Brand & Manufacturers",
+    "url": "https://www.akeneo.com/akeneo-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "B2B Manufacturers",
+    "url": "https://www.akeneo.com/akeneo-pim-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Brand & Manufacturers",
+    "url": "https://www.akeneo.com/akeneo-pim-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "B2B Manufacturers",
+    "url": "https://www.akeneo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Brand & Manufacturers",
+    "url": "https://www.akeneo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "B2B Manufacturers",
+    "url": "https://www.akeneo.com/technology-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Brand & Manufacturers",
+    "url": "https://www.akeneo.com/technology-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "B2B Manufacturers",
+    "url": "https://www.akeneo.com/supplier-data-onboarding-solutions-akeneo/",
+    "pass": 1
+   },
+   {
+    "quote": "Brand & Manufacturers",
+    "url": "https://www.akeneo.com/supplier-data-onboarding-solutions-akeneo/",
+    "pass": 1
+   },
+   {
+    "quote": "Product data for B2B manufacturers and distributors | Akeneo",
+    "url": "https://www.akeneo.com/b2b-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "B2B Manufacturers",
+    "url": "https://www.akeneo.com/b2b-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Brand & Manufacturers",
+    "url": "https://www.akeneo.com/b2b-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Product data for B2B manufacturers and distributors",
+    "url": "https://www.akeneo.com/b2b-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "A product information management (PIM) system for manufacturers should model variants, configurations, and component links, and add attributes without a rebuild. In Akeneo Product Cloud, the PIM runs on the Adaptive Data Model, so the model changes as your catalog does.",
+    "url": "https://www.akeneo.com/b2b-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "When a buyer’s AI agent asks whether your valve is rated for their production line, the answer has to be right. Publish specs as structured attributes, not only as PDFs. Akeneo sends consistent specs to your website, technical data sheets, and personalized product portals through Shared Catalogs.",
+    "url": "https://www.akeneo.com/b2b-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Akeneo drives results for B2B Manufacturing",
+    "url": "https://www.akeneo.com/b2b-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "What B2B Manufacturers are saying about Akeneo",
+    "url": "https://www.akeneo.com/b2b-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Dodge Industrial Sets New Standard of B2B Manufacturing Excellence with Akeneo",
+    "url": "https://www.akeneo.com/b2b-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how Dodge Industrial, a leading manufacturer of mechanical power transmission products,…",
+    "url": "https://www.akeneo.com/b2b-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "What is product information management (PIM) for manufacturers?",
+    "url": "https://www.akeneo.com/b2b-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "FAB-DIS is a format for exchanging product data between manufacturers and distributors in electrical, plumbing, HVAC, and construction supplies. It carries commercial, logistics, media, and regulatory…",
+    "url": "https://www.akeneo.com/b2b-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "FAB-DIS is a format for exchanging product data between manufacturers and distributors in electrical, plumbing, HVAC, and construction supplies. It carries commercial, logistics, media, and regulatory data, and distributors such as Rexel expect ETIM classes inside it. Classify with ETIM first, then exchange in FAB-DIS.",
+    "url": "https://www.akeneo.com/b2b-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "B2B Manufacturers",
+    "url": "https://www.akeneo.com/compare-packages/",
+    "pass": 1
+   },
+   {
+    "quote": "Brand & Manufacturers",
+    "url": "https://www.akeneo.com/compare-packages/",
+    "pass": 1
+   },
+   {
+    "quote": "D2C, B2C, B2B2C, B2B; brands, manufacturers, distributors all use Akeneo",
+    "url": "https://www.akeneo.com/compare-packages/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted By Industry Experts",
+    "url": "https://www.akeneo.com/compare-packages/",
+    "pass": 1
+   },
+   {
+    "quote": "B2B Manufacturers",
+    "url": "https://www.akeneo.com/become-an-akeneo-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Brand & Manufacturers",
+    "url": "https://www.akeneo.com/become-an-akeneo-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "B2B Manufacturers",
+    "url": "https://www.akeneo.com/customer-story/",
+    "pass": 1
+   },
+   {
+    "quote": "Brand & Manufacturers",
+    "url": "https://www.akeneo.com/customer-story/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing, Industrial & Scientific",
+    "url": "https://www.akeneo.com/customer-story/",
+    "pass": 1
+   },
+   {
+    "quote": "Enthusiast Automotive Holdings",
+    "url": "https://www.akeneo.com/customer-story/",
+    "pass": 1
+   },
+   {
+    "quote": "How Enthusiast Automotive Holdings centralized up to 35,000 SKUs and over 4,100 complex bundle…",
+    "url": "https://www.akeneo.com/customer-story/",
+    "pass": 1
+   },
+   {
+    "quote": "How Lordco Auto Parts used Akeneo PIM to turn fragmented automotive product and fitment data into a…",
+    "url": "https://www.akeneo.com/customer-story/",
+    "pass": 1
+   },
+   {
+    "quote": "B2B Manufacturers",
+    "url": "https://www.akeneo.com/akeneo-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Brand & Manufacturers",
+    "url": "https://www.akeneo.com/akeneo-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "B2B Manufacturers",
+    "url": "https://www.akeneo.com/white-paper/2026-gartner-magic-quadrant-pim-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Brand & Manufacturers",
+    "url": "https://www.akeneo.com/white-paper/2026-gartner-magic-quadrant-pim-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "B2B Manufacturers",
+    "url": "https://www.akeneo.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Brand & Manufacturers",
+    "url": "https://www.akeneo.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Through the integration of PricingHUB, Akeneo unifies product data and pricing to drive discovery, conversion, and business performance. This enables brands, manufacturers, distributors, and retailers to govern and orchestrate these signals, while helping them move from simply managing product information to making more informed decisions.",
+    "url": "https://www.akeneo.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "B2B Manufacturers",
+    "url": "https://www.akeneo.com/blog/pricinghub-acquisition/",
+    "pass": 1
+   },
+   {
+    "quote": "Brand & Manufacturers",
+    "url": "https://www.akeneo.com/blog/pricinghub-acquisition/",
+    "pass": 1
+   },
+   {
+    "quote": "B2B Manufacturers",
+    "url": "https://www.akeneo.com/white-paper/why-pricing-and-product-data-can-no-longer-live-apart/",
+    "pass": 1
+   },
+   {
+    "quote": "Brand & Manufacturers",
+    "url": "https://www.akeneo.com/white-paper/why-pricing-and-product-data-can-no-longer-live-apart/",
+    "pass": 1
+   },
+   {
+    "quote": "B2B Manufacturers",
+    "url": "https://www.akeneo.com/blog/gartner-magic-quadrant-product-information-management-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Brand & Manufacturers",
+    "url": "https://www.akeneo.com/blog/gartner-magic-quadrant-product-information-management-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "in manufacturing noted:",
+    "url": "https://www.akeneo.com/blog/gartner-magic-quadrant-product-information-management-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "manufacturers, distributors, and retailers to accelerate growth,",
+    "url": "https://www.akeneo.com/wp-content/uploads/2024/11/Akeneo_Company_OnePager_EN_1261x1792_V1.2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Computers and Electronics Manufacturing",
+    "url": "https://www.featuredcustomers.com/vendor/akeneo/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Appliances, Electrical, and Electronics Manufacturing",
+    "url": "https://www.featuredcustomers.com/vendor/akeneo/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Food and Beverage Manufacturing",
+    "url": "https://www.featuredcustomers.com/vendor/akeneo/case-studies",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Unlock revenue growth across retailers and marketplaces",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "By streamlining product data management and enrichment, Akeneo enables teams to work more efficiently while delivering better product experiences that drive conversion and revenue.",
+    "url": "https://www.akeneo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock revenue growth across retailers and marketplaces",
+    "url": "https://www.akeneo.com/akeneo-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock revenue growth across retailers and marketplaces",
+    "url": "https://www.akeneo.com/akeneo-pim-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock revenue growth across retailers and marketplaces",
+    "url": "https://www.akeneo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock revenue growth across retailers and marketplaces",
+    "url": "https://www.akeneo.com/technology-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock revenue growth across retailers and marketplaces",
+    "url": "https://www.akeneo.com/supplier-data-onboarding-solutions-akeneo/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock revenue growth across retailers and marketplaces",
+    "url": "https://www.akeneo.com/b2b-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The Calago ETIM App builds ETIM classes into Akeneo as families and attributes in minutes, and keeps them current. Supplier Data Manager suggests ETIM classes for products that arrive without them.",
+    "url": "https://www.akeneo.com/b2b-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "“Since we’ve had Akeneo, launching a product has been significantly easier. Our Product Management and Engineering teams can easily go into the PIM, create the new attribute values and roll it out easily to our eCommerce websites. What used to be a big blocker for us, right now is the easiest part of launching a new product.”",
+    "url": "https://www.akeneo.com/b2b-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "FAB-DIS is a format for exchanging product data between manufacturers and distributors in electrical, plumbing, HVAC, and construction supplies. It carries commercial, logistics, media, and regulatory…",
+    "url": "https://www.akeneo.com/b2b-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "FAB-DIS is a format for exchanging product data between manufacturers and distributors in electrical, plumbing, HVAC, and construction supplies. It carries commercial, logistics, media, and regulatory data, and distributors such as Rexel expect ETIM classes inside it. Classify with ETIM first, then exchange in FAB-DIS.",
+    "url": "https://www.akeneo.com/b2b-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock revenue growth across retailers and marketplaces",
+    "url": "https://www.akeneo.com/compare-packages/",
+    "pass": 1
+   },
+   {
+    "quote": "With a strong PIM as its foundation, PXM helps businesses of all sizes scale, drive revenue, and create engaging, high-performing product experiences.",
+    "url": "https://www.akeneo.com/compare-packages/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock revenue growth across retailers and marketplaces",
+    "url": "https://www.akeneo.com/become-an-akeneo-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock revenue growth across retailers and marketplaces",
+    "url": "https://www.akeneo.com/customer-story/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock revenue growth across retailers and marketplaces",
+    "url": "https://www.akeneo.com/akeneo-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock revenue growth across retailers and marketplaces",
+    "url": "https://www.akeneo.com/white-paper/2026-gartner-magic-quadrant-pim-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "strategic acquisitions",
+    "url": "https://www.akeneo.com/white-paper/2026-gartner-magic-quadrant-pim-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "This graphic was published by Gartner, Inc. as part of a larger research document and should be evaluated in the context of the entire document. The Gartner document is available upon request from Akeneo.",
+    "url": "https://www.akeneo.com/white-paper/2026-gartner-magic-quadrant-pim-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock revenue growth across retailers and marketplaces",
+    "url": "https://www.akeneo.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "400+ employees worldwide",
+    "url": "https://www.akeneo.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "– Revenue Tech & Operations",
+    "url": "https://www.akeneo.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock revenue growth across retailers and marketplaces",
+    "url": "https://www.akeneo.com/blog/pricinghub-acquisition/",
+    "pass": 1
+   },
+   {
+    "quote": "Akeneo's acquisition of PricingHUB marks an exciting new chapter in our mission to help brands and retailers create exceptional product experiences. By bringing product data and pricing intelligence together, organizations can make smarter decisions, react faster to market changes, and build the trusted data foundation needed to thrive in an increasingly AI-driven commerce landscape.",
+    "url": "https://www.akeneo.com/blog/pricinghub-acquisition/",
+    "pass": 1
+   },
+   {
+    "quote": "Akeneo has acquired PricingHUB",
+    "url": "https://www.akeneo.com/blog/pricinghub-acquisition/",
+    "pass": 1
+   },
+   {
+    "quote": "But product data tells only part of the story.",
+    "url": "https://www.akeneo.com/blog/pricinghub-acquisition/",
+    "pass": 1
+   },
+   {
+    "quote": "This acquisition is especially important because commerce itself is changing.",
+    "url": "https://www.akeneo.com/blog/pricinghub-acquisition/",
+    "pass": 1
+   },
+   {
+    "quote": "As AI becomes a larger part of the buying journey, organizations will need more than disconnected systems and fragmented data sources. They will need a unified decision layer where product information and pricing work together.",
+    "url": "https://www.akeneo.com/blog/pricinghub-acquisition/",
+    "pass": 1
+   },
+   {
+    "quote": "For Akeneo customers, this acquisition opens the door to exciting new possibilities.",
+    "url": "https://www.akeneo.com/blog/pricinghub-acquisition/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock revenue growth across retailers and marketplaces",
+    "url": "https://www.akeneo.com/white-paper/why-pricing-and-product-data-can-no-longer-live-apart/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock revenue growth across retailers and marketplaces",
+    "url": "https://www.akeneo.com/blog/gartner-magic-quadrant-product-information-management-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore the first Gartner® Magic Quadrant™ for Product Information Management Solutions and see how Akeneo is positioned in the market amidst a year of major momentum, including two acquisitions, the launch of Agentic Ziggy, and continued expansion in the U.S.",
+    "url": "https://www.akeneo.com/blog/gartner-magic-quadrant-product-information-management-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "This year has already brought strategic acquisitions, new customers, expanded capabilities, and an entirely new agentic layer within Akeneo Product Cloud.",
+    "url": "https://www.akeneo.com/blog/gartner-magic-quadrant-product-information-management-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Gartner, Magic Quadrant™ for Product Information Management Solutions, Andrew Davies, Eric Ahlm, Angel Berrios, Darren Livingstone, 12 October 2026.",
+    "url": "https://www.akeneo.com/blog/gartner-magic-quadrant-product-information-management-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "400+ employees worldwide",
+    "url": "https://www.akeneo.com/wp-content/uploads/2024/11/Akeneo_Company_OnePager_EN_1261x1792_V1.2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/akeneo/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Akeneo Revenue 2024: $53.2M Est., $61.4M Raised",
+    "url": "https://getlatka.com/companies/akeneo.com",
+    "pass": 3
+   },
+   {
+    "quote": "revenue, acquisition & funding",
+    "url": "https://getlatka.com/companies/akeneo.com",
+    "pass": 3
+   },
+   {
+    "quote": "Akeneo has not published its revenue. GetLatka estimates it at about $53.2M a year (October 2024).",
+    "url": "https://getlatka.com/companies/akeneo.com",
+    "pass": 3
+   },
+   {
+    "quote": "All 3 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/akeneo.com",
+    "pass": 3
+   },
+   {
+    "quote": "Akeneo raised $61.4M across four rounds between 2013 and 2019, before it was acquired. The last was a $46M funding round in September 2019.",
+    "url": "https://getlatka.com/companies/akeneo.com",
+    "pass": 3
+   },
+   {
+    "quote": "Akeneo CEO, founders & employees",
+    "url": "https://getlatka.com/companies/akeneo.com",
+    "pass": 3
+   },
+   {
+    "quote": "Yoav Kutner founded Akeneo in 2012. Fred Gombert was CEO. Akeneo had 434 employees (December 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/akeneo.com",
+    "pass": 3
+   },
+   {
+    "quote": "What was Akeneo's revenue?",
+    "url": "https://getlatka.com/companies/akeneo.com",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Akeneo's revenue at about",
+    "url": "https://getlatka.com/companies/akeneo.com",
+    "pass": 3
+   },
+   {
+    "quote": "across four funding rounds before it was acquired. The last was a $46M funding round in September 2019.",
+    "url": "https://getlatka.com/companies/akeneo.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Akeneo have?",
+    "url": "https://getlatka.com/companies/akeneo.com",
+    "pass": 3
+   },
+   {
+    "quote": "employees in December 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/akeneo.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/akeneo.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/akeneo.com",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "The Premier Tier is our highest rank of the Akeneo Technology Partner Program. This invitation-only tier is designed for technology partners with a proven track record of joint references, and that are willing to shape the future of product experiences together with us.",
+    "url": "https://www.akeneo.com/technology-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "– Your PIM should easily aggregate product data from ERPs, PLMs, spreadsheets, suppliers, agencies, and more, mapping it into an organized, flexible product catalog.",
+    "url": "https://www.akeneo.com/compare-packages/",
+    "pass": 1
+   },
+   {
+    "quote": "With a wide range of capabilities, Akeneo can support your organization’s goals, whether that means migrating your eCommerce platform, activating your product story across all your channels, or incorporating your brand values into your product offering.",
+    "url": "https://www.akeneo.com/akeneo-solutions/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "80% of suppliers and distributors complain about their current onboarding process: messy spreadsheets exchanged via email, FTP, or API, followed by time-consuming manual reviews.",
+    "url": "https://www.akeneo.com/supplier-data-onboarding-solutions-akeneo/",
+    "pass": 1
+   },
+   {
+    "quote": "CONTACT US FOR MORE INFO ⋅",
+    "url": "https://kemana.com/jp/news/what-is-akeneo-product-data-strategy-pim-in-the-age-of-ai-commerce-features-case-studies-and-implementation-guide",
+    "pass": 3
+   },
+   {
+    "quote": "CONTACT US FOR MORE INFO ⋅",
+    "url": "https://kemana.com/jp/platforms/akeneo",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/akeneo/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/akeneo/case-studies",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Akeneo（アケネオ）とは？AIコマース時代のPIM・商品データ戦略――機能・導入事例・選び方を解説 | Kemana.com",
+    "url": "https://kemana.com/jp/news/what-is-akeneo-product-data-strategy-pim-in-the-age-of-ai-commerce-features-case-studies-and-implementation-guide",
+    "pass": 3
+   },
+   {
+    "quote": "Akeneo（アケネオ）とは？AIコマース時代のPIM・商品データ戦略――機能・導入事例・選び方を解説",
+    "url": "https://kemana.com/jp/news/what-is-akeneo-product-data-strategy-pim-in-the-age-of-ai-commerce-features-case-studies-and-implementation-guide",
+    "pass": 3
+   },
+   {
+    "quote": "本記事では、なぜ世界中のトップブランドがAkeneoを選ぶのか、その主要機能や導入成果、Shopify・Adobe Commerce・ERPとの実践的な連携設計、そして日本企業が失敗しないためのパートナー選定のポイントまで解説します",
+    "url": "https://kemana.com/jp/news/what-is-akeneo-product-data-strategy-pim-in-the-age-of-ai-commerce-features-case-studies-and-implementation-guide",
+    "pass": 3
+   },
+   {
+    "quote": "失敗しないPIM導入とKemana TOKYOの強み",
+    "url": "https://kemana.com/jp/news/what-is-akeneo-product-data-strategy-pim-in-the-age-of-ai-commerce-features-case-studies-and-implementation-guide",
+    "pass": 3
+   },
+   {
+    "quote": "東京拠点のバイリンガルコンサルタントが要件定義を主導し、アジアの開発拠点を活用した高品質・高コストパフォーマンスな開発体制を提供します",
+    "url": "https://kemana.com/jp/news/what-is-akeneo-product-data-strategy-pim-in-the-age-of-ai-commerce-features-case-studies-and-implementation-guide",
+    "pass": 3
+   },
+   {
+    "quote": "EC構築とデータ統合のスペシャリストであるKemana TOKYOが、貴社に最適なデータアーキテクチャをご提案します",
+    "url": "https://kemana.com/jp/news/what-is-akeneo-product-data-strategy-pim-in-the-age-of-ai-commerce-features-case-studies-and-implementation-guide",
+    "pass": 3
+   },
+   {
+    "quote": "1-18-1 Nishi-Shinjuku, Shinjuku-ku, Tokyo",
+    "url": "https://kemana.com/jp/news/what-is-akeneo-product-data-strategy-pim-in-the-age-of-ai-commerce-features-case-studies-and-implementation-guide",
+    "pass": 3
+   },
+   {
+    "quote": "160-0023, Japan",
+    "url": "https://kemana.com/jp/news/what-is-akeneo-product-data-strategy-pim-in-the-age-of-ai-commerce-features-case-studies-and-implementation-guide",
+    "pass": 3
+   },
+   {
+    "quote": "Akeneo PIM 商品情報管理システム（PIM）の導入事例一覧｜ITトレンド",
+    "url": "https://it-trend.jp/pim/23049/case",
+    "pass": 3
+   },
+   {
+    "quote": "1-18-1 Nishi-Shinjuku, Shinjuku-ku, Tokyo",
+    "url": "https://kemana.com/jp/platforms/akeneo",
+    "pass": 3
+   },
+   {
+    "quote": "160-0023, Japan",
+    "url": "https://kemana.com/jp/platforms/akeneo",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Akeneo（アケネオ）とは？AIコマース時代のPIM・商品データ戦略――機能... — 本記事では、なぜ世界中のトップブランドがAkeneoを選ぶのか、その主要機能や導入成果、Shopify・Adobe Commerce・ERPとの実践的な連携設計、そして日本企業が失敗しないためのパートナー選定のポイントまで解説します。",
+    "url": "https://kemana.com/jp/news/what-is-akeneo-product-data-strategy-pim-in-the-age-of-ai-commerce-features-case-studies-and-implementation-guide",
+    "pass": 3
+   },
+   {
+    "quote": "Akeneo Product Cloudとは？ | 機能や料金、導入事例をご紹介【キャプ... — Akeneo Product Cloudを実際に使用したユーザーのレビューから、製品の機能や価格、メリットデメリットをご覧いただけます。 類似製品との比較も簡単、ぴったりのSaaSが見つかるはず！",
+    "url": "https://www.capterra.jp/software/151863/akeneo-pim",
+    "pass": 3
+   },
+   {
+    "quote": "Akeneo PIM 商品情報管理システム（PIM）の導入事例一覧｜ITトレンド — Akeneo PIM 商品情報管理システム（PIM）の導入事例の一覧を紹介します。 導入企業による成功事例や導入効果、選定ポイントのインタビューを紹介します。 業界や従業員規模など自社に合う事例を見てみましょう。",
+    "url": "https://it-trend.jp/pim/23049/case",
+    "pass": 3
+   },
+   {
+    "quote": "Akeneo - Product data that powers commerce — Akeneo is used by mid-market and enterprise brands, manufacturers, distributors, and retailers that manage large, complex product catalogs across multiple sales channels.",
+    "url": "https://www.akeneo.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Akeneo PIMとは？価格・機能・使い方を解説｜ITトレンド — Akeneo PIMの紹介ページです。 （提供元：Akeneo）価格（料金プラン）や機能・満足度を掲載しています。 ITトレンドでは他社が提供する商品情報管理システム（PIM）と比較ができ、自社にあった製品を見つけることができます。",
+    "url": "https://it-trend.jp/pim/23049",
+    "pass": 3
+   },
+   {
+    "quote": "Akeneo PIM & Product Data Management | Kemana Product ... — KemanaとともにAkeneoを探索し、AIと自動化された商品データワークフローを使用して、チャネル全体で商品情報を一元化、充実、そして配信しましょう。",
+    "url": "https://kemana.com/jp/platforms/akeneo",
+    "pass": 3
+   },
+   {
+    "quote": "Akeneo. 概要、コネクタ、統合 — Akeneoは、製品情報を一元管理・最適化・配信するためのPIM（Product Information Management）プラットフォームであり、企業が複数の販売チャネルやマーケティングチャネルで正確かつ一貫性のある商品体験を提供することを可能にします。",
+    "url": "https://hellip.com/ja/product/akeneo.html",
+    "pass": 3
+   },
+   {
+    "quote": "Akeneo PIM - Principleworks — 様々な形式のオリジナルデータを取り込み、必要なデータを追加したうえで、販売チャネルに適合した形でエクスポートする。 Akeneo PIMには情報を集約するハブとしての機能が備わっています。",
+    "url": "https://principle-works.jp/about-akeneo",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Stories | Akeneo — Real success stories from real Akeneo customers, compiled into a succinct summary with key takeaways and advice.",
+    "url": "https://www.akeneo.com/customer-story/",
+    "pass": 3
+   },
+   {
+    "quote": "The Top 10 Akeneo Case Studies of 2023 — From medical equipment to apparel to office supplies retailers, we compiled 10 customer case studies that exemplify the power of exceptional product experiences.",
+    "url": "https://www.akeneo.com/blog/10-customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Client Case: Akeneo | TransPerfect — Akeneo faced a significant challenge in helping clients — particularly luxury brands — adapt its product information to different global markets. The outdated product information severely impacted the brand's ability to stay current in fast-moving global markets.",
+    "url": "https://www.transperfect.com/insights/case-studies/akeneo/",
+    "pass": 3
+   },
+   {
+    "quote": "101 Akeneo Case Studies, Success Stories, & Customer StoriesAkeneo Case Studies & Customer Success | CusperaAkeneo Project Case Studies - kt.teamAkeneo B2B Case Studies & Customer Successes — Learn what their customers think, get 101 free case studies and more. Akeneo enabled fast localization for six countries and three languages, improving customer experience. The company saw a 10.2% increase in",
+    "url": "https://www.featuredcustomers.com/vendor/akeneo/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Akeneo Case Studies & Customer Success | CusperaAkeneo Project Case Studies - kt.teamAkeneo B2B Case Studies & Customer Successes — Akeneo enabled fast localization for six countries and three languages, improving customer experience. The company saw a 10.2% increase in product conversion on their webshops and a 5.7% increase on bol.com. Faster time-to-market and better asset management supported ",
+    "url": "https://www.cuspera.com/products/akeneo-x-17219/customer-story",
+    "pass": 3
+   },
+   {
+    "quote": "Akeneo - Wikipedia — In September 2014, Akeneo received initial funding of $2.3 million led by Alven Capital. [19] The company raised a Series B funding round of $13 million led by Partech Ventures in March 2017. [20]",
+    "url": "https://en.wikipedia.org/wiki/Akeneo",
+    "pass": 3
+   },
+   {
+    "quote": "Akeneo – Valuation, Revenue & Market Scope – 2026 – Nantes — Akeneo is seeing growth with estimated revenue of $86.2M, team of around 400+ employees, based in Nantes, pushing forward with smart strategies.",
+    "url": "https://compworth.com/company/akeneo",
+    "pass": 3
+   },
+   {
+    "quote": "Akeneo Revenue 2024: $53.2M Est., $61.4M Raised — Oct 30, 2026 · Akeneo 2024 estimated revenue: $53.2M (up from $28.6M in 2023). Total funding: $61.4M across 4 rounds. 60K customers, 434 employees. Updated Oct 30, 2026.",
+    "url": "https://getlatka.com/companies/akeneo.com",
+    "pass": 3
+   },
+   {
+    "quote": "Akeneo - 2026 Company Profile, Funding & Investors | The ... — Oct 15, 2026 · Akeneo is a Transportation, Automotive & Logistics company based in Nantes, France, founded in 2013. It has raised $196.8M across 6 funding rounds.",
+    "url": "https://www.thecompanycheck.com/company/b/akeneo/khv0g6xdvqsf8ygej",
+    "pass": 3
+   },
+   {
+    "quote": "Akeneo 2026 Company Profile: Valuation, Funding & Investors ...Akeneo - 2026 Company Profile, Team, Funding & Competitors ...Akeneo - WikipediaAkeneo: Revenue, Competitors, Alternatives - Growjo — Information on valuation, funding, cap tables, investors, and executives for Akeneo. Use the PitchBook Platform to explore the full profile. Mar 5, 2026 · Akeneo is a series D company based in Nantes (Fr",
+    "url": "https://pitchbook.com/profiles/company/62510-41",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Akeneo (@akeneopim) / Posts / X Akeneo (@akeneopim) - Posts - Global leader in #PIM , enabling organizations to build & deliver world-class #ProductExperience ... | X (formerly Twitter)",
+    "url": "https://x.com/akeneopim",
+    "pass": 3
+   },
+   {
+    "quote": "Akeneo Labs (@AkeneoLabs) / X The first part of this series provides some context and explanation for how the frontend of Akeneo PIM works internally.",
+    "url": "https://x.com/AkeneoLabs",
+    "pass": 3
+   },
+   {
+    "quote": "Register for Unlock Digital 2026! Akeneo’s premier virtual # ... Register for Unlock Digital 2026!🌟Akeneo’s premier virtual #ProductExperience event will be streamed April 21–22 with on-demand access through April 30. Experience the strategic vision and innovation of Unlock Chicago fully online.",
+    "url": "https://x.com/akeneopim/status/2029242753494790391",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Akeneo - LinkedIn Leading brands, manufacturers, distributors, and retailers, including Chico’s, TaylorMade Golf, Rail Europe, Kering, and more, trust Akeneo to scale their commerce initiatives.",
+    "url": "https://www.linkedin.com/company/akeneo",
+    "pass": 3
+   },
+   {
+    "quote": "Akeneo | LinkedIn Akeneo is the Product Experience (PX) company and global leader in Product Information Management (PIM). We help brands, manufacturers, distributors, and retailers turn fragmented product data...",
+    "url": "https://in.linkedin.com/company/akeneo",
+    "pass": 3
+   },
+   {
+    "quote": "Akeneo - LinkedIn Akeneo is the Product Experience (PX) company and global leader in Product Information Management (PIM). We help brands, manufacturers, distributors, and retailers turn fragmented product data...",
+    "url": "https://uk.linkedin.com/company/akeneo",
+    "pass": 3
+   },
+   {
+    "quote": "Akeneo: Jobs | LinkedIn Agentic by design. Driven by governance. Product data that powers commerce. | Akeneo is the Product Experience (PX) company and global leader in Product Information Management (PIM).",
+    "url": "https://www.linkedin.com/company/akeneo/jobs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Akeneo | Boston MA - FacebookAkeneo - Turn product data into a visual sales engine with ...Akeneo - Until the end of the year, our beloved... | FacebookAkeneo - Get to know #lifeatakeneo with Carolina,... | FacebookAkeneo Unlock 2026! Save the Date! Connect ... - FacebookMeet the Winners of the Akeneo Partner Awards ... - FacebookAkeneo - Meet our PX experts at Shoptalk Las Vegas in ... Sep 9, 202",
+    "url": "https://www.facebook.com/akeneopim/",
+    "pass": 3
+   },
+   {
+    "quote": "Akeneo - Turn product data into a visual sales engine with ... 📊 New Head-to-Head Comparison: Akeneo Product Cloud vs. Contentserv SoftwareReviews has published a new analysis comparing two leading platforms Akeneo Product Cloud and Contentserv, based on verified user feedback and real-world usage.",
+    "url": "https://www.facebook.com/akeneopim/photos/turn-product-data-into-a-visual-sales-engine-with-digital-showroom-as-part-of-ou/1468935285231605/",
+    "pass": 3
+   },
+   {
+    "quote": "Akeneo - Until the end of the year, our beloved... | Facebook Nov 9, 2022 · Today, Akeneo acquires PricingHUB, an AI-driven dynamic pricing platform already trusted by Decathlon, Leroy Merlin, and FNAC, and brings pricing intelligence into the Akeneo Product Cloud.",
+    "url": "https://www.facebook.com/akeneopim/posts/until-the-end-of-the-year-our-beloved-three-headed-mascot-ziggy-has-decided-to-o/569039325221210/",
+    "pass": 3
+   },
+   {
+    "quote": "Akeneo - Get to know #lifeatakeneo with Carolina,... | Facebook Nov 7, 2023 · In our latest report, we show how a modern PIM, like Akeneo, connects teams and technology around accurate, consistent product data, enabling better customer experiences, stronger personalization, and scalable growth.",
+    "url": "https://www.facebook.com/akeneopim/posts/836369448488195/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.akeneo.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akeneo.com/akeneo-partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akeneo.com/akeneo-pim-partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akeneo.com/solution-partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akeneo.com/technology-partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akeneo.com/supplier-data-onboarding-solutions-akeneo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akeneo.com/b2b-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akeneo.com/compare-packages/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akeneo.com/become-an-akeneo-partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akeneo.com/customer-story/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akeneo.com/akeneo-solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akeneo.com/white-paper/2026-gartner-magic-quadrant-pim-solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akeneo.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akeneo.com/blog/pricinghub-acquisition/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akeneo.com/white-paper/why-pricing-and-product-data-can-no-longer-live-apart/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akeneo.com/blog/gartner-magic-quadrant-product-information-management-solutions/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.akeneo.com/wp-content/uploads/2024/11/Akeneo_Company_OnePager_EN_1261x1792_V1.2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.akeneo.com/wp-content/uploads/2023/05/Akeneo_Partners_hero_1010x1080.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.akeneo.com/wp-content/uploads/2022/01/web-assets-Akeneo-Partners-Solution-Partners-1200x1200.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.akeneo.com/wp-content/uploads/2022/01/web-assets-Akeneo-Partners-Technology-Partners-1200x1200.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.akeneo.com/wp-content/uploads/2023/06/Akeneo_Partners_eCommerce_1200x1200.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://kemana.com/jp/news/what-is-akeneo-product-data-strategy-pim-in-the-age-of-ai-commerce-features-case-studies-and-implementation-guide",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.capterra.jp/software/151863/akeneo-pim",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://it-trend.jp/pim/23049/case",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kemana.com/jp/platforms/akeneo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hellip.com/ja/product/akeneo.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://principle-works.jp/about-akeneo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.transperfect.com/insights/case-studies/akeneo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/akeneo/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Akeneo",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/akeneo",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/akeneo.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/akeneo/khv0g6xdvqsf8ygej",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/akeneopim",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AkeneoLabs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/akeneopim/status/2029242753494790391",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/akeneo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/akeneo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/akeneo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/akeneo/jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/akeneopim/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/akeneopim/photos/turn-product-data-into-a-visual-sales-engine-with-digital-showroom-as-part-of-ou/1468935285231605/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/akeneopim/posts/until-the-end-of-the-year-our-beloved-three-headed-mascot-ziggy-has-decided-to-o/569039325221210/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/akeneopim/posts/836369448488195/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/akeneopim",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Akeneo 日本 導入",
+   "results": [
+    "https://kemana.com/jp/news/what-is-akeneo-product-data-strategy-pim-in-the-age-of-ai-commerce-features-case-studies-and-implementation-guide",
+    "https://www.capterra.jp/software/151863/akeneo-pim",
+    "https://it-trend.jp/pim/23049/case",
+    "https://www.akeneo.com/",
+    "https://it-trend.jp/pim/23049",
+    "https://kemana.com/jp/platforms/akeneo",
+    "https://www.itreview.jp/products/akeneo-pim/profile"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Akeneo 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Akeneo Japan",
+   "results": [
+    "https://www.akeneo.com/",
+    "https://kemana.com/jp/platforms/akeneo",
+    "https://hellip.com/ja/product/akeneo.html",
+    "https://principle-works.jp/about-akeneo",
+    "https://it-trend.jp/pim/23049",
+    "https://www.capterra.jp/software/151863/akeneo-pim",
+    "https://storeleads.app/reports/technology/Akeneo/country/JP"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Akeneo manufacturing customer case study",
+   "results": [
+    "https://www.akeneo.com/customer-story/",
+    "https://www.akeneo.com/blog/10-customer-case-studies/",
+    "https://www.transperfect.com/insights/case-studies/akeneo/",
+    "https://www.featuredcustomers.com/vendor/akeneo/case-studies",
+    "https://www.cuspera.com/products/akeneo-x-17219/customer-story",
+    "https://kt.team/cases/akeneo",
+    "https://www.casestudies.com/company/akeneo"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Akeneo white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.canva.com/partners/reseller/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Akeneo founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Akeneo",
+    "https://compworth.com/company/akeneo",
+    "https://getlatka.com/companies/akeneo.com",
+    "https://www.thecompanycheck.com/company/b/akeneo/khv0g6xdvqsf8ygej",
+    "https://pitchbook.com/profiles/company/62510-41",
+    "https://tracxn.com/d/companies/akeneo/__OL9KkFuoCjQkWQAf4WWunxK8WID7WAd6kbJJU7m8BfU",
+    "https://growjo.com/company/Akeneo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Akeneo",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/winracingclub",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/terrakei07",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/take1029tomar/n/necbf91c49751"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Akeneo",
+   "results": [
+    "https://x.com/akeneopim",
+    "https://x.com/AkeneoLabs",
+    "https://x.com/akeneopim/status/2029242753494790391",
+    "https://x.com/",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://help.x.com/en",
+    "https://x.com/51tr0n_2nd/status/2127576239246651638"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Akeneo",
+   "results": [
+    "https://www.linkedin.com/company/akeneo",
+    "https://in.linkedin.com/company/akeneo",
+    "https://uk.linkedin.com/company/akeneo",
+    "https://www.linkedin.com/company/akeneo/jobs",
+    "https://nl.linkedin.com/company/akeneo",
+    "https://au.linkedin.com/company/akeneo/jobs",
+    "https://uk.linkedin.com/in/justinthomasuk"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Akeneo",
+   "results": [
+    "https://www.facebook.com/akeneopim/",
+    "https://www.facebook.com/akeneopim/photos/turn-product-data-into-a-visual-sales-engine-with-digital-showroom-as-part-of-ou/1468935285231605/",
+    "https://www.facebook.com/akeneopim/posts/until-the-end-of-the-year-our-beloved-three-headed-mascot-ziggy-has-decided-to-o/569039325221210/",
+    "https://www.facebook.com/akeneopim/posts/836369448488195/",
+    "https://www.facebook.com/akeneopim/videos/-akeneo-unlock-2026-save-the-dateconnect-learn-and-lead-in-the-evolving-world-of/1362106635579364/",
+    "https://www.facebook.com/akeneopim/posts/meet-the-winners-of-the-akeneo-partner-awards-this-year-at-unlock-boston-we-anno/918740426917763/",
+    "https://www.facebook.com/akeneopim/posts/meet-our-px-experts-at-shoptalk-las-vegas-in-booth-1373-stop-by-to-learn-how-you/906307941494345/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Akeneo note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Akeneo X 投稿",
+   "results": [
+    "https://x.com/akeneopim",
+    "https://www.akeneo.com/",
+    "https://www.akeneo.com/akeneo-x-pricinghub/",
+    "https://api.akeneo.com/event-platform/getting-started.html",
+    "https://akademy.akeneo.com/",
+    "https://krohne.cloud.akeneo.com/user/login",
+    "https://x.com/akino_omks/status/2125972419395637291"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式16頁／PDF・画像5件／外部28頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式16頁／PDF・画像5件／外部28頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式16頁／PDF・画像5件／外部28頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式16頁／PDF・画像5件／外部28頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式16頁／PDF・画像5件／外部28頁・検索12回）"
+ }
+}

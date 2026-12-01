@@ -1,0 +1,1175 @@
+{
+ "name": "タカハ機工株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:42:55.730521+00:00",
+ "official_url": "http://www.takaha.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒820-0111福岡県飯塚市有安958-9",
+    "url": "https://www.takaha.co.jp/co/cmpny/",
+    "pass": 1
+   },
+   {
+    "label": "本社郵便番号",
+    "value": "820-0111",
+    "url": "https://job.mynavi.jp/28/pc/search/corp92310/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社所在地",
+    "value": "福岡県飯塚市有安958-9",
+    "url": "https://job.mynavi.jp/28/pc/search/corp92310/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社電話番号",
+    "value": "0948-82-3222",
+    "url": "https://job.mynavi.jp/28/pc/search/corp92310/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "本社",
+    "value": "福岡県",
+    "url": "https://job.mynavi.jp/28/pc/search/corp92310/outline.html",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "1）DCソレノイドの製造・販売 2）ソレノイド電気錠の製造・販売 3）ソレノイドの直販サイトの経営 4）工作キット「SOLEKIT」及びソレノイド制御基板の製造・販売 5) スタートアップ支援事業「拍手ロボット ビッグクラッピー」量産",
+    "url": "https://www.takaha.co.jp/co/cmpny/",
+    "pass": 1
+   },
+   {
+    "label": "適格請求書発行事業者番号",
+    "value": "T9290001046328",
+    "url": "https://www.takaha.co.jp/co/cmpny/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "社員はMVP(Minimum Viable Product)room、TIP(Takaha Innovation Park)のデジタル機器を使いプロトタイプなどの製作もできます。機械が好きな方、大歓迎です！ ■DCソレノイドの開発・製造・販売 ■上記部品を含むアッセンブリ品の製造・販売 ■金型の設計・製造 ■電気工作キット、電気錠、ソレノイド専用基板の製造・販売 ■DCソレノイドのネットショップ経営 ■ベンチャー企業の商品製造支援 ベンチャーの製造工場として、開発の技術相談から量産に至るまでサポートしています。 バイバイワールド(株)の拍手ロボット「ビッグクラッピー」は当社のソレノイドを使用。設計・開発はバイバイワールド(株)、量産はタカハ機工(株)です。",
+    "url": "https://job.mynavi.jp/28/pc/search/corp92310/outline.html",
+    "pass": 3
+   },
+   {
+    "label": "MVP事業",
+    "value": "スタートアップとって大きな壁は「量産」です。 日本国内で試作品まではできても商品化に至るのはごくわずか。 ここでは価値あるプロダクトを市場に出すため、スタートアップ企業の量産支援をしています。 2019年、当社にオープンした“MVP Room”は、限られた予算や時間の中で、試作から小ロット量産までができる施設。 拍手ロボット「ビッグクラッピー」はバイバイワールド様のこのロボットを量産化した第1号製品です。（MVPとは「Minimum Viable Product＝実用最小限の製品」）",
+    "url": "https://job.mynavi.jp/28/pc/search/corp92310/outline.html",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "80名",
+    "url": "https://www.takaha.co.jp/co/cmpny/",
+    "pass": 1
+   },
+   {
+    "label": "従業員",
+    "value": "90名",
+    "url": "https://job.mynavi.jp/28/pc/search/corp92310/outline.html",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役社長",
+    "value": "大久保 千穂",
+    "url": "https://www.takaha.co.jp/co/cmpny/",
+    "pass": 1
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "7億2000万円（2024年3月31日実績）",
+    "url": "https://job.mynavi.jp/28/pc/search/corp92310/outline.html",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "OEM製品をはじめカスタム品や試作製品にもスピーディに対応します",
+    "url": "https://www.takaha.co.jp/co/products/",
+    "pass": 1
+   },
+   {
+    "quote": "・製品規格以上での電圧電流の印加はソレノイドの焼損の原因となりますので必ず、規格内でご使用ください",
+    "url": "https://www.takaha.co.jp/co/products/",
+    "pass": 1
+   },
+   {
+    "quote": "・製品規格以上での通電時間はソレノイドの焼損の原因となりますので必ず、規格内でご使用ください",
+    "url": "https://www.takaha.co.jp/co/products/",
+    "pass": 1
+   },
+   {
+    "quote": "これからは、その技術を部品づくりだけにとどめることなく、新しい製品やサービス、新しい市場の創造へと挑戦し続けます",
+    "url": "https://www.takaha.co.jp/co/cmpny/",
+    "pass": 1
+   },
+   {
+    "quote": "・ものづくり中小企業製品開発等支援補助金（試作開発等支援事業）に認定される",
+    "url": "https://www.takaha.co.jp/co/cmpny/history/",
+    "pass": 1
+   },
+   {
+    "quote": "ON-OFFサイクルのON時間が100％(連続通電）の製品",
+    "url": "https://www.takaha.co.jp/co/ca/",
+    "pass": 1
+   },
+   {
+    "quote": "ON-OFFサイクルのON時間が6％の製品",
+    "url": "https://www.takaha.co.jp/co/ca/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介(ヘラクレスソレノイド) – タカハ機工",
+    "url": "https://www.takaha.co.jp/co/product-ce/",
+    "pass": 1
+   },
+   {
+    "quote": "OEM製品をはじめカスタム品や試作製品にもスピーディに対応します",
+    "url": "https://www.takaha.co.jp/co/product-ce/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介(TPPソレノイド) – タカハ機工",
+    "url": "https://www.takaha.co.jp/co/product-cg/",
+    "pass": 1
+   },
+   {
+    "quote": "OEM製品をはじめカスタム品や試作製品にもスピーディに対応します",
+    "url": "https://www.takaha.co.jp/co/product-cg/",
+    "pass": 1
+   },
+   {
+    "quote": "ON-OFFサイクルのON時間が10％(連続通電）の製品",
+    "url": "https://www.takaha.co.jp/co/product-cg/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介(ホールソレノイド) – タカハ機工",
+    "url": "https://www.takaha.co.jp/co/product-hall/",
+    "pass": 1
+   },
+   {
+    "quote": "OEM製品をはじめカスタム品や試作製品にもスピーディに対応します",
+    "url": "https://www.takaha.co.jp/co/product-hall/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介(格安ソレノイド) – タカハ機工",
+    "url": "https://www.takaha.co.jp/co/product-cf/",
+    "pass": 1
+   },
+   {
+    "quote": "OEM製品をはじめカスタム品や試作製品にもスピーディに対応します",
+    "url": "https://www.takaha.co.jp/co/product-cf/",
+    "pass": 1
+   },
+   {
+    "quote": "ON-OFFサイクルのON時間が100％(連続通電）の製品",
+    "url": "https://www.takaha.co.jp/co/product-cf/",
+    "pass": 1
+   },
+   {
+    "quote": "ON-OFFサイクルのON時間が6％の製品",
+    "url": "https://www.takaha.co.jp/co/product-cf/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介(ロングストロークソレノイド) – タカハ機工",
+    "url": "https://www.takaha.co.jp/co/product-ch/",
+    "pass": 1
+   },
+   {
+    "quote": "OEM製品をはじめカスタム品や試作製品にもスピーディに対応します",
+    "url": "https://www.takaha.co.jp/co/product-ch/",
+    "pass": 1
+   },
+   {
+    "quote": "ON-OFFサイクルのON時間が100％(連続通電）の製品",
+    "url": "https://www.takaha.co.jp/co/product-ch/",
+    "pass": 1
+   },
+   {
+    "quote": "ON-OFFサイクルのON時間が50％の製品",
+    "url": "https://www.takaha.co.jp/co/product-ch/",
+    "pass": 1
+   },
+   {
+    "quote": "OEM製品をはじめカスタム品や試作製品にもスピーディに対応します",
+    "url": "https://www.takaha.co.jp/co/product-spring/",
+    "pass": 1
+   },
+   {
+    "quote": "18種ラインナップ",
+    "url": "https://www.takaha.co.jp/co/product-spring/",
+    "pass": 1
+   },
+   {
+    "quote": "・製品規格以上での電圧電流の印加はソレノイドの焼損の原因となりますので必ず、規格内でご使用ください",
+    "url": "https://www.takaha.co.jp/co/product-spring/",
+    "pass": 1
+   },
+   {
+    "quote": "・製品規格以上での通電時間はソレノイドの焼損の原因となりますので必ず、規格内でご使用ください",
+    "url": "https://www.takaha.co.jp/co/product-spring/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介(ソレノイド制御基板) – タカハ機工",
+    "url": "https://www.takaha.co.jp/co/product-control/",
+    "pass": 1
+   },
+   {
+    "quote": "OEM製品をはじめカスタム品や試作製品にもスピーディに対応します",
+    "url": "https://www.takaha.co.jp/co/product-control/",
+    "pass": 1
+   },
+   {
+    "quote": "現在はDEMとしてだけでなく、80種類280製品を超える弊社の標準品を製造、多くのメー",
+    "url": "https://www.takaha.co.jp/co/wp-content/uploads/2025/06/company2024.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "OEM製品をはじめカスタム品や試作製品にもスピーディに対応します",
+    "url": "https://www.takaha.co.jp/co/wp-content/uploads/2025/06/company2024.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "86機種290製品の自社標準品と0EM製品",
+    "url": "https://www.takaha.co.jp/co/wp-content/uploads/2025/06/company2024.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品紹介 P ソレノイド電気錠「 タカハロック」",
+    "url": "https://www.takaha.co.jp/co/wp-content/uploads/2025/06/company2024.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "どなたでもタカハ機工の製品を1台からご購入可能で",
+    "url": "https://www.takaha.co.jp/co/wp-content/uploads/2025/06/company2024.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "・86種290製品の自社製品を常時在庫化!",
+    "url": "https://www.takaha.co.jp/co/wp-content/uploads/2025/06/company2024.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "・製品5台までレンタル可能!",
+    "url": "https://www.takaha.co.jp/co/wp-content/uploads/2025/06/company2024.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "また、最終的に当社で働こうと強く思ったのは、入社するかわからない学生の自分に対して、取締役自らが工場や製品の案内を率先してくださったこと",
+    "url": "https://job.mynavi.jp/28/pc/search/corp92310/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "現在は主に顧客への新製品の提案をしています",
+    "url": "https://job.mynavi.jp/28/pc/search/corp92310/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "ベースがなくゼロからの設計なので難しいですが、自分のアイディアが製品になるのが楽しみです",
+    "url": "https://job.mynavi.jp/28/pc/search/corp92310/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "ソレノイドでは他社品との差別化を図りオリジナル製品を開発してきました",
+    "url": "https://job.mynavi.jp/28/pc/search/corp92310/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "拍手ロボット「ビッグクラッピー」はバイバイワールド様のこのロボットを量産化した第1号製品です",
+    "url": "https://job.mynavi.jp/28/pc/search/corp92310/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "（MVPとは「Minimum Viable Product＝実用最小限の製品」）",
+    "url": "https://job.mynavi.jp/28/pc/search/corp92310/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "・経済産業省「ものづくり中小企業製品開発等支援補助金」採択企業に認定",
+    "url": "https://job.mynavi.jp/28/pc/search/corp92310/outline.html",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "OEM製品をはじめカスタム品や試作製品にもスピーディに対応します",
+    "url": "https://www.takaha.co.jp/co/products/",
+    "pass": 1
+   },
+   {
+    "quote": "・ものづくり中小企業製品開発等支援補助金（試作開発等支援事業）に認定される",
+    "url": "https://www.takaha.co.jp/co/cmpny/history/",
+    "pass": 1
+   },
+   {
+    "quote": "・「ものづくり中小企業・小規模事業者試作開発等支援補助金事業」に認定される",
+    "url": "https://www.takaha.co.jp/co/cmpny/history/",
+    "pass": 1
+   },
+   {
+    "quote": "OEM製品をはじめカスタム品や試作製品にもスピーディに対応します",
+    "url": "https://www.takaha.co.jp/co/product-ce/",
+    "pass": 1
+   },
+   {
+    "quote": "OEM製品をはじめカスタム品や試作製品にもスピーディに対応します",
+    "url": "https://www.takaha.co.jp/co/product-cg/",
+    "pass": 1
+   },
+   {
+    "quote": "OEM製品をはじめカスタム品や試作製品にもスピーディに対応します",
+    "url": "https://www.takaha.co.jp/co/product-hall/",
+    "pass": 1
+   },
+   {
+    "quote": "OEM製品をはじめカスタム品や試作製品にもスピーディに対応します",
+    "url": "https://www.takaha.co.jp/co/product-cf/",
+    "pass": 1
+   },
+   {
+    "quote": "OEM製品をはじめカスタム品や試作製品にもスピーディに対応します",
+    "url": "https://www.takaha.co.jp/co/product-ch/",
+    "pass": 1
+   },
+   {
+    "quote": "OEM製品をはじめカスタム品や試作製品にもスピーディに対応します",
+    "url": "https://www.takaha.co.jp/co/product-spring/",
+    "pass": 1
+   },
+   {
+    "quote": "OEM製品をはじめカスタム品や試作製品にもスピーディに対応します",
+    "url": "https://www.takaha.co.jp/co/product-control/",
+    "pass": 1
+   },
+   {
+    "quote": "OEM製品をはじめカスタム品や試作製品にもスピーディに対応します",
+    "url": "https://www.takaha.co.jp/co/wp-content/uploads/2025/06/company2024.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "商品化を視野に入れた試作や開発を支援する\"ものづくりのプラットフォーム”",
+    "url": "https://www.takaha.co.jp/co/wp-content/uploads/2025/06/company2024.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "樹脂や金属部品に金型を必要としない小ロット生産が可能です",
+    "url": "https://www.takaha.co.jp/co/wp-content/uploads/2025/06/company2024.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "日本国内で試作品まではできても商品化に至るのはごくわずか",
+    "url": "https://job.mynavi.jp/28/pc/search/corp92310/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "2019年、当社にオープンした“MVP Room”は、限られた予算や時間の中で、試作から小ロット量産までができる施設",
+    "url": "https://job.mynavi.jp/28/pc/search/corp92310/outline.html",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "部品の品質を支える金型、治工具から部品まで自社で製造する“一貫生産”により",
+    "url": "https://www.takaha.co.jp/co/products/",
+    "pass": 1
+   },
+   {
+    "quote": "5) スタートアップ支援事業「拍手ロボット ビッグクラッピー」量産",
+    "url": "https://www.takaha.co.jp/co/cmpny/",
+    "pass": 1
+   },
+   {
+    "quote": "・拍手ロボット「ビッグクラッピー（バイバイワールド株式会社）」の量産化を決定",
+    "url": "https://www.takaha.co.jp/co/cmpny/history/",
+    "pass": 1
+   },
+   {
+    "quote": "・拍手ロボット「ビッグクラッピー」が福岡デザインアワード 佳作 受賞",
+    "url": "https://www.takaha.co.jp/co/cmpny/history/",
+    "pass": 1
+   },
+   {
+    "quote": "・コロナ感染防止用にフェイスシールドとゴーグルを製作し、大阪市、福岡県内の医療機関、飯塚市内のボランティア団体等に寄贈",
+    "url": "https://www.takaha.co.jp/co/cmpny/history/",
+    "pass": 1
+   },
+   {
+    "quote": "・「水素自動車工作教室」(九州経済産業局開催)をタカハ機工にて開催",
+    "url": "https://www.takaha.co.jp/co/cmpny/history/",
+    "pass": 1
+   },
+   {
+    "quote": "部品の品質を支える金型、治工具から部品まで自社で製造する“一貫生産”により",
+    "url": "https://www.takaha.co.jp/co/product-ce/",
+    "pass": 1
+   },
+   {
+    "quote": "部品の品質を支える金型、治工具から部品まで自社で製造する“一貫生産”により",
+    "url": "https://www.takaha.co.jp/co/product-cg/",
+    "pass": 1
+   },
+   {
+    "quote": "部品の品質を支える金型、治工具から部品まで自社で製造する“一貫生産”により",
+    "url": "https://www.takaha.co.jp/co/product-hall/",
+    "pass": 1
+   },
+   {
+    "quote": "部品の品質を支える金型、治工具から部品まで自社で製造する“一貫生産”により",
+    "url": "https://www.takaha.co.jp/co/product-cf/",
+    "pass": 1
+   },
+   {
+    "quote": "部品の品質を支える金型、治工具から部品まで自社で製造する“一貫生産”により",
+    "url": "https://www.takaha.co.jp/co/product-ch/",
+    "pass": 1
+   },
+   {
+    "quote": "部品の品質を支える金型、治工具から部品まで自社で製造する“一貫生産”により",
+    "url": "https://www.takaha.co.jp/co/product-spring/",
+    "pass": 1
+   },
+   {
+    "quote": "部品の品質を支える金型、治工具から部品まで自社で製造する“一貫生産”により",
+    "url": "https://www.takaha.co.jp/co/product-control/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は金型からすべての部品を社内で製造する「一貫生産システム」で圧倒的優位な品",
+    "url": "https://www.takaha.co.jp/co/wp-content/uploads/2025/06/company2024.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "部品の品質を支える金型、治工具から部品まで自社で製造する\"一貫生産\"によりソレノイドにおけるお客様満足度ナンバー1を",
+    "url": "https://www.takaha.co.jp/co/wp-content/uploads/2025/06/company2024.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "100 t 射出成形機、50 t 射出成形機、30 t 射出成形機、取出ロボット、乾燥",
+    "url": "https://www.takaha.co.jp/co/wp-content/uploads/2025/06/company2024.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "マシン、エアープレス機、ネジ締めロボット 他",
+    "url": "https://www.takaha.co.jp/co/wp-content/uploads/2025/06/company2024.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "樹脂や金属部品に金型を必要としない小ロット生産が可能です",
+    "url": "https://www.takaha.co.jp/co/wp-content/uploads/2025/06/company2024.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "バイバイワールド(株)の拍手ロボット「ビッグクラッピー」は当社のソレノイドを使用",
+    "url": "https://job.mynavi.jp/28/pc/search/corp92310/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "拍手ロボット「ビッグクラッピー」はバイバイワールド様のこのロボットを量産化した第1号製品です",
+    "url": "https://job.mynavi.jp/28/pc/search/corp92310/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "九州経済産業局・トヨタ自動車様と小学生向け「水素自動車工作教室」を開催",
+    "url": "https://job.mynavi.jp/28/pc/search/corp92310/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "・コロナ感染防止用にフェイスシールドとゴーグルを製作し、大阪市、福岡県内の医療機関、飯塚市内のボランティア団体等に寄贈",
+    "url": "https://job.mynavi.jp/28/pc/search/corp92310/outline.html",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "(Arduino,micro:bit,Grove,Raspberry Pi,Ichigojam)",
+    "url": "https://www.takaha.co.jp/co/product-control/",
+    "pass": 1
+   },
+   {
+    "quote": "24GB, 75-1 AMR, RA, EN, HE ET",
+    "url": "https://www.takaha.co.jp/co/wp-content/uploads/2025/06/company2024.pdf",
+    "pass": 2
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "樹脂や金属部品に金型を必要としない小ロット生産が可能です",
+    "url": "https://www.takaha.co.jp/co/wp-content/uploads/2025/06/company2024.pdf",
+    "pass": 2
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "小ロット 生産工場 – タカハ機工 — 小ロット 生産工場 – タカハ機工 タカハ機工 https://www.takaha.co.jp > factory",
+    "url": "https://www.takaha.co.jp/co/factory/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - タカハ機工 — 会社概要 - タカハ機工 タカハ機工 https://www.takaha.co.jp > cmpny",
+    "url": "https://www.takaha.co.jp/co/cmpny/",
+    "pass": 3
+   },
+   {
+    "quote": "タカハ機工 (株)の2027年度 会社概要 | マイナビ2028 — タカハ機工 (株)の2027年度 会社概要 | マイナビ2028 マイナビ https://job.mynavi.jp > search > corp92310 > outline",
+    "url": "https://job.mynavi.jp/28/pc/search/corp92310/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "タカハ機工 株式会社の 会社概要 ・製品情報 | Metoree — タカハ機工 株式会社の 会社概要 ・製品情報 | Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/2987/",
+    "pass": 3
+   },
+   {
+    "quote": "事業概要 と生産システム｜ソレノイドメーカーの タカハ機工 — 事業概要 と生産システム｜ソレノイドメーカーの タカハ機工 タカハ機工 https://www.takaha.co.jp > corporate > system",
+    "url": "https://www.takaha.co.jp/corporate/system.html",
+    "pass": 3
+   },
+   {
+    "quote": "タカハ機工 株式 会社 – 高専ナビ — タカハ機工 株式 会社 – 高専ナビ 株式会社H&Sパートナーズ https://hands-partners.co.jp > タカハ機工株式会社",
+    "url": "https://hands-partners.co.jp/kousennavi/%E3%82%BF%E3%82%AB%E3%83%8F%E6%A9%9F%E5%B7%A5%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - タカハ機工 — お問い合わせ - タカハ機工 タカハ機工 https://www.takaha.co.jp > inquiry",
+    "url": "https://www.takaha.co.jp/co/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ フォーム｜ソレノイドメーカーの タカハ機工 — お問い合わせ フォーム｜ソレノイドメーカーの タカハ機工 タカハ機工 https://www.takaha.co.jp > inquiry",
+    "url": "https://www.takaha.co.jp/inquiry/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "「 タカハ機工 」の代理店・取扱店 - indexPro — 「 タカハ機工 」の代理店・取扱店 - indexPro indexPro https://www.indexpro.co.jp > ... > メーカー名から探す",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=2498",
+    "pass": 3
+   },
+   {
+    "quote": "タカハ機工 | 企業情報 | イプロスものづくり — タカハ機工 | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 電子部品・半導体",
+    "url": "https://mono.ipros.com/company/detail/291318/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "当社のことを知ったのはマイナビを通じての一通のWEBメールでした",
+    "url": "https://job.mynavi.jp/28/pc/search/corp92310/outline.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "タカハ機工 株式会社【公式】 (@takahakiko) / X タカハ機工 株式会社【公式】 (@takahakiko) / X X https://x.com > takahakiko",
+    "url": "https://x.com/takahakiko",
+    "pass": 3
+   },
+   {
+    "quote": "ソレコン事務局【 タカハ機工 公式】 (@solecon_tk) / X ソレコン事務局【 タカハ機工 公式】 (@solecon_tk) / X X https://x.com > solecon_tk",
+    "url": "https://x.com/solecon_tk",
+    "pass": 3
+   },
+   {
+    "quote": "ソレコン事務局【 タカハ機工 公式】 - X ソレコン事務局【 タカハ機工 公式】 - X X https://x.com > @solecon_tk",
+    "url": "https://x.com/solecon_tk/status/2114882658635599896?utm_source=yjrealtime&utm_medium=search",
+    "pass": 3
+   },
+   {
+    "quote": "ソレコン事務局【 タカハ機工 公式】 on X: \"準備完了！ 有明 ... ソレコン事務局【 タカハ機工 公式】 on X: \"準備完了！ 有明 ... X https://x.com > @solecon_tk",
+    "url": "https://x.com/solecon_tk/status/2008747177892606289",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "タカハ機工 株式会社 - LinkedIn タカハ機工 株式会社 - LinkedIn LinkedIn https://jp.linkedin.com > company > takahakiko",
+    "url": "https://jp.linkedin.com/company/takahakiko",
+    "pass": 3
+   },
+   {
+    "quote": "茶園 千恵子 - タカハ機工 （株） - 広報 - LinkedIn 茶園 千恵子 - タカハ機工 （株） - 広報 - LinkedIn LinkedIn https://jp.linkedin.com > cchaen",
+    "url": "https://jp.linkedin.com/in/cchaen",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "タカハ機工 株式会社 (@solenoid.takaha) - Facebook タカハ機工 株式会社 (@solenoid.takaha) - Facebook Facebook https://www.facebook.com > ... > Brand > Electronics",
+    "url": "https://www.facebook.com/solenoid.takaha/",
+    "pass": 3
+   },
+   {
+    "quote": "タカハ機工 株式会社 - Facebook タカハ機工 株式会社 - Facebook Facebook https://www.facebook.com > solenoid.takaha > posts > ris...",
+    "url": "https://www.facebook.com/solenoid.takaha/posts/riscon-tokyo-2026-3%E6%97%A5%E9%96%93%E7%84%A1%E4%BA%8B%E7%B5%82%E4%BA%86%E8%87%B4%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%83%96%E3%83%BC%E3%82%B9%E3%81%AB%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E3%81%AB%E3%81%8A%E8%B6%8A%E3%81%97%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E3%81%99%E3%81%B9%E3%81%A6%E3%81%AE%E7%9A%86%E6%A7%98%E3%81%AB%E5%BF%83%E3%82%88%E3%82%8A%E5%BE%A1%E7%A4%BC%E7%94%B3%E3%81%97%E4%B8%8A%E3%81%92%E3%81%BE%E3%81%99%E3%82%AB%E3%82%B6%E3%82%B9%E3%83%88%E3%83%89%E3%83%AD%E3%83%BC%E3%83%B3%E6%8A%95%E4%B8%8B%E8%A3%85%E7%BD%AE%E3%81%AB/1532129168929778/",
+    "pass": 3
+   },
+   {
+    "quote": "タカハ機工 のソレノイドは国内一貫生産。 設計・部品加工 ... タカハ機工 のソレノイドは国内一貫生産。 設計・部品加工 ... Facebook https://www.facebook.com > solenoid.takaha > posts > タ...",
+    "url": "https://www.facebook.com/solenoid.takaha/posts/%E3%82%BF%E3%82%AB%E3%83%8F%E6%A9%9F%E5%B7%A5%E3%81%AE%E3%82%BD%E3%83%AC%E3%83%8E%E3%82%A4%E3%83%89%E3%81%AF%E5%9B%BD%E5%86%85%E4%B8%80%E8%B2%AB%E7%94%9F%E7%94%A3%E8%A8%AD%E8%A8%88%E9%83%A8%E5%93%81%E5%8A%A0%E5%B7%A5%E7%B5%84%E7%AB%8B%E6%A4%9C%E6%9F%BB%E3%81%BE%E3%81%A7%E3%81%99%E3%81%B9%E3%81%A6%E7%A6%8F%E5%B2%A1%E7%9C%8C%E9%A3%AF%E5%A1%9A%E5%B8%82%E3%81%AE%E8%87%AA%E7%A4%BE%E5%B7%A5%E5%A0%B4%E3%81%A7%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E9%AB%98%E5%93%81%E8%B3%AA%E5%AE%89%E5%BF%83%E5%AF%BE%E5%BF%9C%E3%81%A7%E3%83%A2%E3%83%8E%E3%81%A5%E3%81%8F%E3%82%8A%E3%82%92%E6%94%AF%E3%81%88%E3%81%BE%E3%81%99-100-made-i/1141478544661511/",
+    "pass": 3
+   },
+   {
+    "quote": "タカハ機工 株式会社 added a new photo. - Facebook タカハ機工 株式会社 added a new photo. - Facebook Facebook https://www.facebook.com > solenoid.takaha > photos",
+    "url": "https://www.facebook.com/solenoid.takaha/photos/1438741508268545/",
+    "pass": 3
+   },
+   {
+    "quote": "タカハ機工 株式会社 (@solenoid.takaha) - Facebook タカハ機工 株式会社 (@solenoid.takaha) - Facebook Facebook https://www.facebook.com > ... > Brand > Electronics",
+    "url": "https://www.facebook.com/solenoid.takaha/?locale=ja_JP",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.takaha.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/rental_od/rental_hd/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/cmpny/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/cmpny/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/ca/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/dp/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/product-ce/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/product-cg/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/product-hall/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/product-cf/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/product-ch/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/product-spring/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/product-control/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/number/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/cmpny/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/cmpny/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/ca/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/product-cg/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/product-ch/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/product-cg/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/dp/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/product-ce/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/product-hall/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/product-cf/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/product-ch/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/product-spring/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/spring/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/product-control/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.takaha.co.jp/co/wp-content/uploads/2025/06/company2024.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.takaha.co.jp/product/cf/pdf/CFA0622.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.takaha.co.jp/product/cf/pdf/CFA0625.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.takaha.co.jp/product/cf/pdf/CFB0622.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.takaha.co.jp/product/cf/pdf/CFB0625.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.takaha.co.jp/product/cf/pdf/CFC0622.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.takaha.co.jp/product/cf/pdf/CFC0625.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.takaha.co.jp/product/cf/pdf/CFD0622.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/wp-content/themes/takaha-co2023v2/images/product/list1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/wp-content/themes/takaha-co2023v2/images/product/list2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/wp-content/themes/takaha-co2023v2/images/product/list3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/wp-content/themes/takaha-co2023v2/images/product/list4.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/wp-content/themes/takaha-co2023v2/images/product/list5.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/wp-content/themes/takaha-co2023v2/images/product/list6.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/wp-content/themes/takaha-co2023v2/images/product/list13.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/wp-content/themes/takaha-co2023v2/images/product/list7.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/wp-content/themes/takaha-co2023v2/images/product/list8.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/wp-content/themes/takaha-co2023v2/images/product/list10.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/wp-content/themes/takaha-co2023v2/images/product/list11.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.takaha.co.jp/co/wp-content/themes/takaha-co2023v2/images/product/list12.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/28/pc/search/corp92310/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/2987/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://takaha-store.com/pages/contact?srsltid=AY6E961F3m-ejNd-SzzCmAjYMFovmIkfYXUVRFVvXFCpBZ6pyATCcuDn",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/takahakiko",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/solecon_tk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/solecon_tk/status/2114882658635599896?utm_source=yjrealtime&utm_medium=search",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/solecon_tk/status/2008747177892606289",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/takahakiko",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/cchaen",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/solenoid.takaha/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/solenoid.takaha/posts/riscon-tokyo-2026-3%E6%97%A5%E9%96%93%E7%84%A1%E4%BA%8B%E7%B5%82%E4%BA%86%E8%87%B4%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%83%96%E3%83%BC%E3%82%B9%E3%81%AB%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E3%81%AB%E3%81%8A%E8%B6%8A%E3%81%97%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E3%81%99%E3%81%B9%E3%81%A6%E3%81%AE%E7%9A%86%E6%A7%98%E3%81%AB%E5%BF%83%E3%82%88%E3%82%8A%E5%BE%A1%E7%A4%BC%E7%94%B3%E3%81%97%E4%B8%8A%E3%81%92%E3%81%BE%E3%81%99%E3%82%AB%E3%82%B6%E3%82%B9%E3%83%88%E3%83%89%E3%83%AD%E3%83%BC%E3%83%B3%E6%8A%95%E4%B8%8B%E8%A3%85%E7%BD%AE%E3%81%AB/1532129168929778/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/solenoid.takaha/posts/%E3%82%BF%E3%82%AB%E3%83%8F%E6%A9%9F%E5%B7%A5%E3%81%AE%E3%82%BD%E3%83%AC%E3%83%8E%E3%82%A4%E3%83%89%E3%81%AF%E5%9B%BD%E5%86%85%E4%B8%80%E8%B2%AB%E7%94%9F%E7%94%A3%E8%A8%AD%E8%A8%88%E9%83%A8%E5%93%81%E5%8A%A0%E5%B7%A5%E7%B5%84%E7%AB%8B%E6%A4%9C%E6%9F%BB%E3%81%BE%E3%81%A7%E3%81%99%E3%81%B9%E3%81%A6%E7%A6%8F%E5%B2%A1%E7%9C%8C%E9%A3%AF%E5%A1%9A%E5%B8%82%E3%81%AE%E8%87%AA%E7%A4%BE%E5%B7%A5%E5%A0%B4%E3%81%A7%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E9%AB%98%E5%93%81%E8%B3%AA%E5%AE%89%E5%BF%83%E5%AF%BE%E5%BF%9C%E3%81%A7%E3%83%A2%E3%83%8E%E3%81%A5%E3%81%8F%E3%82%8A%E3%82%92%E6%94%AF%E3%81%88%E3%81%BE%E3%81%99-100-made-i/1141478544661511/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/solenoid.takaha/photos/1438741508268545/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/solenoid.takaha/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/takahakiko",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/solecon_tk",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "タカハ機工 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/download/1955-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.takaha.co.jp/co/factory/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://kanto-seisakusyo.jp/en/information/%E3%80%90youtube%E6%9B%B4%E6%96%B0%E3%80%91%E3%80%8C%E7%B7%8F%E9%9B%86%E7%B7%A8%EF%BC%9A%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E3%81%AE%E6%88%90%E5%BD%A2%E4%B8%8D%E8%89%AF%E3%80%8D.html",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://www.youtube.com/watch?v=hUn4tT9VgWU",
+    "https://kishimotokogyo.co.jp/archives/prototype/",
+    "https://www.takaha.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "タカハ機工 会社概要 事業内容",
+   "results": [
+    "https://www.takaha.co.jp/co/cmpny/",
+    "https://job.mynavi.jp/28/pc/search/corp92310/outline.html",
+    "https://metoree.com/companies/2987/",
+    "https://www.takaha.co.jp/corporate/system.html",
+    "https://hands-partners.co.jp/kousennavi/%E3%82%BF%E3%82%AB%E3%83%8F%E6%A9%9F%E5%B7%A5%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/",
+    "https://job.mynavi.jp/27/pc/search/corp92310/outline.html",
+    "https://compalyze.co.jp/company/9290001046328",
+    "https://x.com/takahakiko",
+    "https://mono.ipros.com/company/detail/291318/",
+    "http://www.takaha-shop.com/corporate/overview.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "タカハ機工 お問い合わせ メール",
+   "results": [
+    "https://www.takaha.co.jp/co/inquiry/",
+    "https://www.takaha.co.jp/inquiry/index.html",
+    "https://takaha-store.com/pages/contact?srsltid=AY6E961F3m-ejNd-SzzCmAjYMFovmIkfYXUVRFVvXFCpBZ6pyATCcuDn",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=2498",
+    "https://mono.ipros.com/company/detail/291318/",
+    "https://takaha-lock.com/contact/",
+    "https://www.facebook.com/solenoid.takaha/?locale=ja_JP",
+    "https://sugusuto.com/legal/commercial-transactions",
+    "https://www.takadakiko.com/contact/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com タカハ機工",
+   "results": [
+    "https://note.com/life_as_woman/n/nc3b4b419ac7d",
+    "https://note.com/hpn571/n/nf0ded1225de6",
+    "https://note.com/keitafukui/n/nec0d7bd43eaa",
+    "https://note.com/hashtag/%E7%AC%91%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E7%88%B6%E8%A6%AA%E3%82%92%E5%A2%97%E3%82%84%E3%81%9D%E3%81%86?f=new",
+    "https://note.com/dr4102002/n/n3b4c812e7230",
+    "https://note.com/wildriver/n/nfb8e41c22e74",
+    "https://note.com/keitafukui/n/nd85e518f19ed",
+    "https://note.com/kumin/n/n357cd5486b13",
+    "https://note.com/kuriyamamon/n/n38b070f7d0df",
+    "https://note.com/solenoijo/n/n58db9e025a33"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com タカハ機工",
+   "results": [
+    "https://x.com/takahakiko",
+    "https://x.com/solecon_tk",
+    "https://x.com/solecon_tk/status/2114882658635599896?utm_source=yjrealtime&utm_medium=search",
+    "https://x.com/solecon_tk/status/2008747177892606289",
+    "https://x.com/cubic9com/status/2117458682225271172",
+    "https://x.com/solecon_tk/status/2022531029869998258",
+    "https://x.com/solecon_tk/status/2118144000037409054",
+    "https://x.com/solecon_tk/status/1932664182958403892",
+    "https://x.com/takahakiko/status/2001443354991825407",
+    "https://x.com/solecon_tk/status/2077552632449875969"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:linkedin.com タカハ機工",
+   "results": [
+    "https://jp.linkedin.com/company/takahakiko",
+    "https://jp.linkedin.com/in/cchaen",
+    "https://sg.linkedin.com/in/okamu",
+    "https://jp.linkedin.com/in/yukikazu-konomi",
+    "https://jp.linkedin.com/company/ntds-youth-organization-japan",
+    "https://www.linkedin.com/company/allway-company",
+    "https://jp.linkedin.com/company/tgo-partners",
+    "https://www.linkedin.com/company/technicalfine",
+    "https://jp.linkedin.com/company/%E4%B8%80%E8%88%AC%E7%A4%BE%E5%9B%A3%E6%B3%95%E4%BA%BA%E6%97%A5%E6%9C%AC%E5%85%AC%E8%AA%8D%E4%B8%8D%E6%AD%A3%E6%A4%9C%E6%9F%BB%E5%A3%AB%E5%8D%94%E4%BC%9A%EF%BC%88acfe-japan%EF%BC%89%E4%BA%8B%E5%8B%99%E5%B1%80"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com タカハ機工",
+   "results": [
+    "https://www.facebook.com/solenoid.takaha/",
+    "https://www.facebook.com/solenoid.takaha/posts/riscon-tokyo-2026-3%E6%97%A5%E9%96%93%E7%84%A1%E4%BA%8B%E7%B5%82%E4%BA%86%E8%87%B4%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%83%96%E3%83%BC%E3%82%B9%E3%81%AB%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E3%81%AB%E3%81%8A%E8%B6%8A%E3%81%97%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E3%81%99%E3%81%B9%E3%81%A6%E3%81%AE%E7%9A%86%E6%A7%98%E3%81%AB%E5%BF%83%E3%82%88%E3%82%8A%E5%BE%A1%E7%A4%BC%E7%94%B3%E3%81%97%E4%B8%8A%E3%81%92%E3%81%BE%E3%81%99%E3%82%AB%E3%82%B6%E3%82%B9%E3%83%88%E3%83%89%E3%83%AD%E3%83%BC%E3%83%B3%E6%8A%95%E4%B8%8B%E8%A3%85%E7%BD%AE%E3%81%AB/1532129168929778/",
+    "https://www.facebook.com/solenoid.takaha/posts/%E3%82%BF%E3%82%AB%E3%83%8F%E6%A9%9F%E5%B7%A5%E3%81%AE%E3%82%BD%E3%83%AC%E3%83%8E%E3%82%A4%E3%83%89%E3%81%AF%E5%9B%BD%E5%86%85%E4%B8%80%E8%B2%AB%E7%94%9F%E7%94%A3%E8%A8%AD%E8%A8%88%E9%83%A8%E5%93%81%E5%8A%A0%E5%B7%A5%E7%B5%84%E7%AB%8B%E6%A4%9C%E6%9F%BB%E3%81%BE%E3%81%A7%E3%81%99%E3%81%B9%E3%81%A6%E7%A6%8F%E5%B2%A1%E7%9C%8C%E9%A3%AF%E5%A1%9A%E5%B8%82%E3%81%AE%E8%87%AA%E7%A4%BE%E5%B7%A5%E5%A0%B4%E3%81%A7%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E9%AB%98%E5%93%81%E8%B3%AA%E5%AE%89%E5%BF%83%E5%AF%BE%E5%BF%9C%E3%81%A7%E3%83%A2%E3%83%8E%E3%81%A5%E3%81%8F%E3%82%8A%E3%82%92%E6%94%AF%E3%81%88%E3%81%BE%E3%81%99-100-made-i/1141478544661511/",
+    "https://www.facebook.com/solenoid.takaha/photos/1438741508268545/",
+    "https://www.facebook.com/solenoid.takaha/photos/1579431154199579/",
+    "https://www.facebook.com/solenoid.takaha/photos/%E8%BF%91%E7%95%BF%E5%A4%A7%E5%AD%A6%E3%81%AE%E9%87%91%E5%AD%90%E6%95%99%E6%8E%88%E3%81%AB%E3%81%94%E6%9D%A5%E7%A4%BE%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E7%AC%AC14%E5%9B%9E%E3%82%BD%E3%83%AC%E3%82%B3%E3%83%B3%E3%81%AE%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC%E3%81%AF%E3%81%AA%E3%82%93%E3%81%A8%E8%BF%91%E7%95%BF%E5%A4%A7%E5%AD%A6%E3%81%AE%E5%AD%A6%E7%94%9F%E3%81%95%E3%82%93%E3%81%8C%E5%88%B6%E4%BD%9C%E3%81%97%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%A3%E3%81%9F%E4%BD%9C%E5%93%81%E3%81%A7%E3%81%99%E8%BF%91%E7%95%BF%E5%A4%A7%E5%AD%A6%E3%81%8B%E3%82%89%E3%81%AF%E6%AF%8E%E5%B9%B4%E3%81%9F%E3%81%8F%E3%81%95%E3%82%93%E3%81%AE%E5%AD%A6%E7%94%9F%E3%81%95%E3%82%93%E3%81%AB%E3%81%94/1579210760888285/",
+    "https://www.facebook.com/solenoid.takaha/videos/1645348669645284/",
+    "https://www.facebook.com/solenoid.takaha/photos/1542633134546048/",
+    "https://www.facebook.com/solenoid.takaha/posts/%E3%81%84%E3%82%88%E3%81%84%E3%82%88%E6%9D%A5%E9%80%B1%E6%97%A5%E6%9B%9C%E6%97%A5%E3%81%AB%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%99%E4%BB%8A%E5%9B%9E%E3%81%AE%E8%A6%8B%E3%81%A9%E3%81%93%E3%82%8D1%E9%9B%BB%E5%AD%90%E6%A5%BD%E5%99%A8%E3%82%A2%E3%83%BC%E3%83%86%E3%82%A3%E3%82%B9%E3%83%88-%E6%98%8E%E5%92%8C%E9%9B%BB%E6%A9%9F%E3%81%A8%E5%A4%A9%E6%89%8D%E3%83%94%E3%82%A2%E3%83%8B%E3%82%B9%E3%83%88-%E6%96%B0%E5%9E%A3%E9%9A%86%E3%81%A8%E6%BC%AB%E7%94%BB%E5%AE%B6-%E8%A6%8B%E3%83%AB%E9%87%8E%E6%A0%84%E5%8F%B8%E3%81%8C%E5%8D%B3%E8%88%88%E3%82%B3%E3%83%A9%E3%83%9C2%E3%82%AA%E3%82%BF%E3%83%9E%E3%83%88%E3%83%BC%E3%83%B3%E6%8C%81%E3%81%A3%E3%81%A6%E3%82%8B%E4%BA%BA%E5%A4%A7%E9%9B%86/1254444290031602/",
+    "https://www.facebook.com/solenoid.takaha/posts/5460374343999100/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "タカハ機工 note 社長",
+   "results": [
+    "https://note.com/life_as_woman/n/nc3b4b419ac7d",
+    "https://www.takaha.co.jp/corporate/history.html",
+    "https://job.mynavi.jp/28/pc/search/corp92310/outline.html",
+    "https://www.facebook.com/solenoid.takaha/?locale=ja_JP",
+    "https://x.com/takahakiko",
+    "https://prtimes.jp/main/html/searchrlp/company_id/6967",
+    "https://journal.meti.go.jp/future/12335/",
+    "https://www.youtube.com/watch?v=jaLihUITIVE",
+    "https://note.com/chiho_okubo",
+    "https://www.takaha.co.jp/co/代表取締役社長交代のお知らせ/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "タカハ機工 X 投稿",
+   "results": [
+    "https://x.com/takahakiko",
+    "https://x.com/solecon_tk",
+    "https://solekit.net/campagne/",
+    "https://www.takaha.co.jp/co/solacv_tm/%E7%AC%AC12%E5%9B%9E%E3%82%BD%E3%83%AC%E3%82%B3%E3%83%B3-2025%E5%B9%B4/",
+    "https://blog.memetan.dev/entry/2024/02/18/211603",
+    "https://journal.meti.go.jp/future/12335/",
+    "https://www.facebook.com/solenoid.takaha/?locale=ja_JP",
+    "https://www.instagram.com/reel/DT2nro3EqpQ/",
+    "https://www.takaha.co.jp/",
+    "https://www.facebook.com/solenoid.takaha/mentions/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "取引先": "記載なし（3回確認済み：公式30頁／PDF・画像20件／外部19頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式30頁／PDF・画像20件／外部19頁・検索9回）"
+ }
+}

@@ -1,0 +1,345 @@
+{
+ "name": "Alldata",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜リマイン1",
+ "researched_at": "2026-12-01T07:59:51.164475+00:00",
+ "official_url": "https://www.alldata.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "We're the industry's #1 choice for OEM-accurate mechanical and collision repair information, shop management software and support services, trusted by more than 400,000 technicians in over 115,000 shops worldwide.",
+    "url": "https://www.alldata.com/en",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "OEM Mechanical and Collision Information | ALLDATA",
+    "url": "https://www.alldata.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "We're the industry's #1 choice for OEM-accurate mechanical and collision repair information, shop management software and support services, trusted by more than 400,000 technicians in over 115,000 shops worldwide.",
+    "url": "https://www.alldata.com/en",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ALLDATA - Login — Login Remember me Password Reset Log In By signing in to ALLDATA, you agree to our Terms and Conditions of Use Cookie Settings Privacy Statement Do Not Sell My Personal Information",
+    "url": "https://my.alldata.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ALLDATA USA | ALLDATA — ALLDATA is the industry’s #1 choice for unedited mechanical and collision OEM repair information, diagnostic solutions, shop management software, and support services, trusted by more than 400,000 technicians in over 115,000 shops worldwide.",
+    "url": "https://www.alldata.com/us/en",
+    "pass": 3
+   },
+   {
+    "quote": "OEM Mechanical and Collision Information | ALLDATA — welcome to alldata We're the industry's #1 choice for OEM-accurate mechanical and collision repair information, shop management software and support services, trusted by more than 400,000 technicians in over 115,000 shops worldwide.",
+    "url": "https://www.alldata.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "ALLDATA - Manage Online — ALLDATA Manage Online provides shop management solutions, streamlining operations for automotive repair professionals.",
+    "url": "https://manageonline.alldata.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ALLDATA - Login — Login Remember me Password Reset Log In By signing in to ALLDATA, you agree to our Terms and Conditions of Use Cookie Settings Privacy Statement",
+    "url": "https://my.alldata.com/migrate/quote/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.alldata.com/en",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://my.alldata.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://manageonline.alldata.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://my.alldata.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://manageonline.alldata.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://my.alldata.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://manageonline.alldata.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://my.alldata.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://manageonline.alldata.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://my.alldata.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://manageonline.alldata.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://my.alldata.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://manageonline.alldata.com/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Alldata 日本 導入",
+   "results": [
+    "https://my.alldata.com/",
+    "https://www.alldata.com/us/en",
+    "https://www.alldata.com/en",
+    "https://manageonline.alldata.com/",
+    "https://my.alldata.com/migrate/quote/",
+    "https://www.alldata.com/us/en/user/login",
+    "https://www.alldata.com/us/en/home-us",
+    "https://my.alldata.com/diydemo/",
+    "https://www.alldata.com/diy-us/en/diy/login",
+    "https://manageonline.alldata.com/Alldata/login.aspx"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Alldata 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://my.alldata.com/",
+    "https://www.alldata.com/us/en",
+    "https://www.alldata.com/en",
+    "https://manageonline.alldata.com/",
+    "https://my.alldata.com/migrate/quote/",
+    "https://www.alldata.com/us/en/user/login",
+    "https://www.alldata.com/us/en/home-us",
+    "https://my.alldata.com/diydemo/",
+    "https://www.alldata.com/diy-us/en/diy/login",
+    "https://manageonline.alldata.com/Alldata/login.aspx"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Alldata Japan",
+   "results": [
+    "https://my.alldata.com/",
+    "https://www.alldata.com/us/en",
+    "https://www.alldata.com/en",
+    "https://manageonline.alldata.com/",
+    "https://my.alldata.com/migrate/quote/",
+    "https://www.alldata.com/us/en/user/login",
+    "https://www.alldata.com/us/en/home-us",
+    "https://my.alldata.com/diydemo/",
+    "https://www.alldata.com/diy-us/en/diy/login",
+    "https://manageonline.alldata.com/Alldata/login.aspx"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Alldata manufacturing customer case study",
+   "results": [
+    "https://my.alldata.com/",
+    "https://www.alldata.com/us/en",
+    "https://www.alldata.com/en",
+    "https://manageonline.alldata.com/",
+    "https://my.alldata.com/migrate/quote/",
+    "https://www.alldata.com/us/en/user/login",
+    "https://www.alldata.com/us/en/home-us",
+    "https://my.alldata.com/diydemo/",
+    "https://www.alldata.com/diy-us/en/diy/login",
+    "https://manageonline.alldata.com/Alldata/login.aspx"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Alldata white label OR reseller OR partner program",
+   "results": [
+    "https://my.alldata.com/",
+    "https://www.alldata.com/us/en",
+    "https://www.alldata.com/en",
+    "https://manageonline.alldata.com/",
+    "https://my.alldata.com/migrate/quote/",
+    "https://www.alldata.com/us/en/user/login",
+    "https://www.alldata.com/us/en/home-us",
+    "https://my.alldata.com/diydemo/",
+    "https://www.alldata.com/diy-us/en/diy/login",
+    "https://manageonline.alldata.com/Alldata/login.aspx"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Alldata founded funding employees revenue",
+   "results": [
+    "https://my.alldata.com/",
+    "https://www.alldata.com/us/en",
+    "https://www.alldata.com/en",
+    "https://manageonline.alldata.com/",
+    "https://my.alldata.com/migrate/quote/",
+    "https://www.alldata.com/us/en/user/login",
+    "https://www.alldata.com/us/en/home-us",
+    "https://my.alldata.com/diydemo/",
+    "https://www.alldata.com/diy-us/en/diy/login",
+    "https://manageonline.alldata.com/Alldata/login.aspx"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com Alldata",
+   "results": [
+    "https://my.alldata.com/",
+    "https://www.alldata.com/us/en",
+    "https://www.alldata.com/en",
+    "https://manageonline.alldata.com/",
+    "https://my.alldata.com/migrate/quote/",
+    "https://www.alldata.com/us/en/user/login",
+    "https://www.alldata.com/us/en/home-us",
+    "https://my.alldata.com/diydemo/",
+    "https://www.alldata.com/diy-us/en/diy/login",
+    "https://manageonline.alldata.com/Alldata/login.aspx"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com Alldata",
+   "results": [
+    "https://my.alldata.com/",
+    "https://www.alldata.com/us/en",
+    "https://www.alldata.com/en",
+    "https://manageonline.alldata.com/",
+    "https://my.alldata.com/migrate/quote/",
+    "https://www.alldata.com/us/en/user/login",
+    "https://www.alldata.com/us/en/home-us",
+    "https://my.alldata.com/diydemo/",
+    "https://www.alldata.com/diy-us/en/diy/login",
+    "https://manageonline.alldata.com/Alldata/login.aspx"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com Alldata",
+   "results": [
+    "https://my.alldata.com/",
+    "https://www.alldata.com/us/en",
+    "https://www.alldata.com/en",
+    "https://manageonline.alldata.com/",
+    "https://my.alldata.com/migrate/quote/",
+    "https://www.alldata.com/us/en/user/login",
+    "https://www.alldata.com/us/en/home-us",
+    "https://my.alldata.com/diydemo/",
+    "https://www.alldata.com/diy-us/en/diy/login",
+    "https://manageonline.alldata.com/Alldata/login.aspx"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com Alldata",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Alldata note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Alldata X 投稿",
+   "results": [
+    "https://my.alldata.com/",
+    "https://www.alldata.com/us/en",
+    "https://www.alldata.com/en",
+    "https://manageonline.alldata.com/",
+    "https://my.alldata.com/migrate/quote/",
+    "https://www.alldata.com/us/en/user/login",
+    "https://www.alldata.com/us/en/home-us",
+    "https://my.alldata.com/diydemo/",
+    "https://www.alldata.com/diy-us/en/diy/login",
+    "https://manageonline.alldata.com/Alldata/login.aspx"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）"
+ }
+}

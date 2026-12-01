@@ -1,0 +1,1791 @@
+{
+ "name": "Camber",
+ "aliases": [],
+ "context": "旧営業リスト｜Healthcare IT / Admin Automation｜未接触",
+ "researched_at": "2026-12-01T08:04:56.596057+00:00",
+ "official_url": "https://www.camber.health/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Claims processed to date:",
+    "url": "https://www.camber.health/",
+    "pass": 1
+   },
+   {
+    "quote": "rebuilt from first principles",
+    "url": "https://www.camber.health/",
+    "pass": 1
+   },
+   {
+    "quote": "Every year, healthcare providers lose billions in legitimate revenue. The care was delivered, but the systems underneath reimbursement were never designed to collect it.",
+    "url": "https://www.camber.health/",
+    "pass": 1
+   },
+   {
+    "quote": "Labor can chase cash but cannot compress time. Static rules cannot keep pace with dynamic payer behavior. And no effort downstream resolves problems that originate upstream. As a result, a revenue gap widens: between what providers think they collect, and what they actually receive.",
+    "url": "https://www.camber.health/",
+    "pass": 1
+   },
+   {
+    "quote": "Checking Provider Taxonomy, NPI...",
+    "url": "https://www.camber.health/",
+    "pass": 1
+   },
+   {
+    "quote": "Most practices know revenue is slipping, but not why or where. Pinpoint root causes with a free diagnostic built on your real claims data.",
+    "url": "https://www.camber.health/",
+    "pass": 1
+   },
+   {
+    "quote": "Cash arrives on a predictable timeline.",
+    "url": "https://www.camber.health/",
+    "pass": 1
+   },
+   {
+    "quote": "YoY improvement in First Pass Paid Rate",
+    "url": "https://www.camber.health/",
+    "pass": 1
+   },
+   {
+    "quote": "\"We know what the problem is, and how to solve it. We used to put a lot of legwork into figuring out why claims were getting denied before we even got to figure out how to solve it.\"",
+    "url": "https://www.camber.health/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven in clinics and boardrooms",
+    "url": "https://www.camber.health/",
+    "pass": 1
+   },
+   {
+    "quote": "How a multi-state ABA clinic fixed its billing struggles by replacing its RCM vendor with problem solvers",
+    "url": "https://www.camber.health/",
+    "pass": 1
+   },
+   {
+    "quote": "How a multi-state ABA provider increased its first pass paid rate by 15%",
+    "url": "https://www.camber.health/",
+    "pass": 1
+   },
+   {
+    "quote": "Healthcare providers should not lose revenue because infrastructure failed to evolve. Camber exists to rebuild the systems modern healthcare depends on.",
+    "url": "https://www.camber.health/",
+    "pass": 1
+   },
+   {
+    "quote": "Camber helps growth partners standardize billing performance, benchmark across portfolio companies, and make RCM a predictable driver of clinic value.",
+    "url": "https://www.camber.health/solutions/by-stage/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Camber gives growth partners a single platform to standardize RCM performance across every portfolio company. Collections become predictable, cost-to-collect drops, and EBITDA expands without adding headcount. The kind of operational infrastructure that shows up in your next exit multiple.",
+    "url": "https://www.camber.health/solutions/by-stage/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Improve outcomes across your business.",
+    "url": "https://www.camber.health/solutions/by-stage/partners",
+    "pass": 1
+   },
+   {
+    "quote": "YoY improvement in First Pass Paid Rate",
+    "url": "https://www.camber.health/solutions/by-stage/partners",
+    "pass": 1
+   },
+   {
+    "quote": "\"We know what the problem is, and how to solve it. We used to put a lot of legwork into figuring out why claims were getting denied before we even got to figure out how to solve it.\"",
+    "url": "https://www.camber.health/solutions/by-stage/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Proven in clinics and boardrooms",
+    "url": "https://www.camber.health/solutions/by-stage/partners",
+    "pass": 1
+   },
+   {
+    "quote": "How a multi-state ABA clinic fixed its billing struggles by replacing its RCM vendor with problem solvers",
+    "url": "https://www.camber.health/solutions/by-stage/partners",
+    "pass": 1
+   },
+   {
+    "quote": "How a multi-state ABA provider increased its first pass paid rate by 15%",
+    "url": "https://www.camber.health/solutions/by-stage/partners",
+    "pass": 1
+   },
+   {
+    "quote": "How a Multi-State ABA Provider Increased Its First Pass Paid Rate by 15%",
+    "url": "https://www.camber.health/customers/stories/intercare",
+    "pass": 1
+   },
+   {
+    "quote": "Of director's time previously spent on billing -- now freed up",
+    "url": "https://www.camber.health/customers/stories/intercare",
+    "pass": 1
+   },
+   {
+    "quote": "Established in 1970 by a speech pathologist who went on to focus on pediatric autism services, Intercare is a family-run, family-focused ABA provider that serves hundreds of families with clinics operating in California and Colorado.",
+    "url": "https://www.camber.health/customers/stories/intercare",
+    "pass": 1
+   },
+   {
+    "quote": "Intercare's previous billing workflow used unstructured billing labels and manual Excel spreadsheets in an attempt to account for held or denied claims. The lack of cohesion made it difficult to understand what actions to take and when, leading to unidentified and unresolved problems that would cascade into more significant issues.",
+    "url": "https://www.camber.health/customers/stories/intercare",
+    "pass": 1
+   },
+   {
+    "quote": "The team now uses Camber tasks to understand each specific action they need to take to resolve would-be denials, before they even happen. Each task is generated by smart, payor-specific billing rules that do much more than simply scrub for basic errors -- they proactively prevent denials according to an engine trained on millions of other claims.",
+    "url": "https://www.camber.health/customers/stories/intercare",
+    "pass": 1
+   },
+   {
+    "quote": "Tasks are also highly collaborative, with flexible assignment and open communication threads between teammates. Direct integration with their EHR connects each task to its respective session to triage and resolve the issue quickly, then enables Camber's system to re-ingest the sessions for resubmission automatically once ready.",
+    "url": "https://www.camber.health/customers/stories/intercare",
+    "pass": 1
+   },
+   {
+    "quote": "Switching to Camber made a stark contrast. While the automation was an invaluable asset for preventing denials proactively and processing claims seamlessly, having a close partner to communicate the higher-level, big-picture trends and escalate high-priority tasks proved to be just as important.",
+    "url": "https://www.camber.health/customers/stories/intercare",
+    "pass": 1
+   },
+   {
+    "quote": "The Intercare team manages several priorities besides billing and collections across the full spectrum of managed care. Prior to Camber, Tammy felt they were dedicating too much time to billing and less to other priorities that still needed attention.",
+    "url": "https://www.camber.health/customers/stories/intercare",
+    "pass": 1
+   },
+   {
+    "quote": "Since bringing Camber on board, Tammy and the rest of her team have been able to free up their time for more important priorities. Instead of having every billing-related issue on her plate to delegate, the Camber task system easily routes different types of action items through the organization and gives her the peace of mind that open issues are being resolved effectively.",
+    "url": "https://www.camber.health/customers/stories/intercare",
+    "pass": 1
+   },
+   {
+    "quote": "Just having the tool to be able to easily work claims cuts the work in half. We know what the problem is, and how to solve it. We used to put a lot of legwork into figuring out why claims were getting denied before we even got to figure out how to solve it.",
+    "url": "https://www.camber.health/customers/stories/intercare",
+    "pass": 1
+   },
+   {
+    "quote": "Over the course of their partnership with Camber, Intercare has continued to see the rate of new product development and continued improvement, especially as their own needs change over time. Tammy and her team continue to meet with the Camber team frequently to review both detailed, specific cases and high-level strategic insights.",
+    "url": "https://www.camber.health/customers/stories/intercare",
+    "pass": 1
+   },
+   {
+    "quote": "You're adaptable to what we need -- as big picture or as granular as can be. I really appreciate how Camber helps us out.",
+    "url": "https://www.camber.health/customers/stories/intercare",
+    "pass": 1
+   },
+   {
+    "quote": "How a Multi-State ABA Clinic Fixed Its Billing Struggles by Replacing Its RCM Vendor with Problem Solvers",
+    "url": "https://www.camber.health/customers/stories/lacuna",
+    "pass": 1
+   },
+   {
+    "quote": "Recognized by Anthem as Nevada's top Medicaid provider",
+    "url": "https://www.camber.health/customers/stories/lacuna",
+    "pass": 1
+   },
+   {
+    "quote": "From day one, Camber wasn't just another vendor -- they were part of our team. They understood our problems, worked side-by-side with us, and helped us build a system that actually works.",
+    "url": "https://www.camber.health/customers/stories/lacuna",
+    "pass": 1
+   },
+   {
+    "quote": "Recurring Issues with Previous Vendors",
+    "url": "https://www.camber.health/customers/stories/lacuna",
+    "pass": 1
+   },
+   {
+    "quote": "Adding to the frustration, denied claims were rarely investigated and prior authorization issues were mismanaged, forcing Lacuna to navigate constant delays and resubmissions. Past vendors operated reactively, providing no proactive guidance to prevent problems before they escalated.",
+    "url": "https://www.camber.health/customers/stories/lacuna",
+    "pass": 1
+   },
+   {
+    "quote": "Every single time we came to the table, every single week, it wasn't, 'Hey, you guys need to do this. Hey, you guys need to do that.' It was like, 'Here's the problem identified. Here's three solutions. Do you guys have any other ideas?'",
+    "url": "https://www.camber.health/customers/stories/lacuna",
+    "pass": 1
+   },
+   {
+    "quote": "Making Billing Transparent and Predictable",
+    "url": "https://www.camber.health/customers/stories/lacuna",
+    "pass": 1
+   },
+   {
+    "quote": "In that moment, I was like, 'okay, the amount of information they came back with was essentially the three years of struggling that we've been going through, and they provided a solution.'",
+    "url": "https://www.camber.health/customers/stories/lacuna",
+    "pass": 1
+   },
+   {
+    "quote": "With real-time claims tracking, Lacuna could see exactly where revenue was getting lost. Our automation tools didn't just clean up claims -- they prevented denials before they even happened. And with a smart task management system, the team could now tackle issues before they spiraled into bigger problems.",
+    "url": "https://www.camber.health/customers/stories/lacuna",
+    "pass": 1
+   },
+   {
+    "quote": "Our task management system and real-time dashboards provide visibility into potential issues before they become critical",
+    "url": "https://www.camber.health/customers/stories/lacuna",
+    "pass": 1
+   },
+   {
+    "quote": "By mid-2024, Anthem recognized Lacuna as the #1 Medicaid provider in the state of Nevada, awarding them a sizable reimbursement check for their operational improvements. With us in their corner, Lacuna is primed for sustainable, scalable growth.",
+    "url": "https://www.camber.health/customers/stories/lacuna",
+    "pass": 1
+   },
+   {
+    "quote": "It wasn't a package -- it was, 'Let's go solve these problems together,' and that's what's evolved over time.",
+    "url": "https://www.camber.health/customers/stories/lacuna",
+    "pass": 1
+   },
+   {
+    "quote": "If you're hoping to scale and expand quality care while improving your revenue cycle, get in touch with us today. Schedule a call to hear how a partnership with Camber can help you transform your billing operations.",
+    "url": "https://www.camber.health/customers/stories/lacuna",
+    "pass": 1
+   },
+   {
+    "quote": "We felt a strong philosophical alignment with Camber from the start. They understood our approach to growth and problem-solving, and they shared our belief that success comes from continuously iterating and improving together. It wasn't just about fixing immediate issues; it was about building a long-term solution.",
+    "url": "https://www.camber.health/customers/stories/gracent",
+    "pass": 1
+   },
+   {
+    "quote": "Their reliance on a conventional outsourced billing vendor led to mounting inefficiencies, particularly as labor market fluctuations impacted vendor staffing. Leadership needed a partner capable of managing billing operations at scale while also providing visibility into financial performance.",
+    "url": "https://www.camber.health/customers/stories/gracent",
+    "pass": 1
+   },
+   {
+    "quote": "After evaluating multiple solutions, including an in-house approach and other service-driven vendors, Gracent selected Camber for our ability to blend automation with hands-on strategic support. Unlike traditional billing providers, Camber operates as a technology-enabled service partner, allowing Gracent to achieve financial stability while positioning the organization for continued expansion.",
+    "url": "https://www.camber.health/customers/stories/gracent",
+    "pass": 1
+   },
+   {
+    "quote": "Gracent's previous billing partner struggled with workforce disruptions, leading to inconsistent cash flow and operational bottlenecks. Without a strong technology backbone, their revenue cycle was heavily dependent on manual processes, making it difficult to scale efficiently.",
+    "url": "https://www.camber.health/customers/stories/gracent",
+    "pass": 1
+   },
+   {
+    "quote": "Camber implemented a technology-driven RCM model that automated key billing workflows, reducing reliance on manual labor while improving efficiency for over 2,500 patients. Tasks such as claims submission, denials management, payment posting, and patient invoicing were streamlined, allowing Gracent's internal RCM team to scale without significantly increasing headcount.",
+    "url": "https://www.camber.health/customers/stories/gracent",
+    "pass": 1
+   },
+   {
+    "quote": "In addition to automation, Camber enhanced patient collections by enabling automated weekly invoicing and auto-charging. This eliminated administrative burdens while ensuring a seamless, predictable payment experience for both parents and staff.",
+    "url": "https://www.camber.health/customers/stories/gracent",
+    "pass": 1
+   },
+   {
+    "quote": "Lack of Transparency and Proactive Revenue Cycle Management",
+    "url": "https://www.camber.health/customers/stories/gracent",
+    "pass": 1
+   },
+   {
+    "quote": "Camber deployed a reporting module and dynamic task management system that provided real-time visibility into financial performance. With proactive tracking tools, leadership could identify revenue cycle bottlenecks before they impacted cash flow.",
+    "url": "https://www.camber.health/customers/stories/gracent",
+    "pass": 1
+   },
+   {
+    "quote": "They hear our feedback and do something with it. We can say, 'This process isn't working,' or 'We need to revamp this entirely,' and they take that and implement it.",
+    "url": "https://www.camber.health/customers/stories/gracent",
+    "pass": 1
+   },
+   {
+    "quote": "This level of transparency not only improved operational efficiency but also strengthened financial planning, allowing Gracent to allocate resources more effectively as they scaled.",
+    "url": "https://www.camber.health/customers/stories/gracent",
+    "pass": 1
+   },
+   {
+    "quote": "The partnership gives Gracent real-time data visibility, automated revenue cycle processes, and a proactive compliance framework — taking their mission, \"Together, we grow potential,\" to the next level.",
+    "url": "https://www.camber.health/customers/stories/gracent",
+    "pass": 1
+   },
+   {
+    "quote": "If you're looking to scale and expand quality care while improving your revenue cycle, get in touch with us today.",
+    "url": "https://www.camber.health/customers/stories/gracent",
+    "pass": 1
+   },
+   {
+    "quote": "Wild Sun Behavioral Services was founded based on Dan's personal experience in ABA, where he recognized opportunities to better support both BCBAs and families. With little background in business or marketing, Alexis and Dan bootstrapped the clinic in Colorado with a singular mission: to create a platform where BCBAs could practice on their own terms while truly meeting families' needs.",
+    "url": "https://www.camber.health/customers/stories/wild-sun",
+    "pass": 1
+   },
+   {
+    "quote": "Rather than expanding geographically, Wild Sun Behavioral Services focused on diversifying its programs to better serve clients -- all while growing rapidly and building a dedicated team that now numbers 30 strong.",
+    "url": "https://www.camber.health/customers/stories/wild-sun",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Reimbursement rules update continuously. Patient eligibility shifts mid-treatment. Documentation standards tighten. Multi-site operators run on data that lives across five systems and reconciles in none. The infrastructure built for yesterday's volume cannot keep pace with today's complexity.",
+    "url": "https://www.camber.health/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue infrastructure trusted by",
+    "url": "https://www.camber.health/",
+    "pass": 1
+   },
+   {
+    "quote": "Read the case study >",
+    "url": "https://www.camber.health/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue infrastructure trusted by",
+    "url": "https://www.camber.health/solutions/by-stage/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Read the case study >",
+    "url": "https://www.camber.health/solutions/by-stage/partners",
+    "pass": 1
+   },
+   {
+    "quote": "How Intercare Reduced ABA Claim Denials by 80% with Camber | Case Study",
+    "url": "https://www.camber.health/customers/stories/intercare",
+    "pass": 1
+   },
+   {
+    "quote": "How Lacuna Autism Services Boosted ABA Collections to 95% | Case Study",
+    "url": "https://www.camber.health/customers/stories/lacuna",
+    "pass": 1
+   },
+   {
+    "quote": "How Gracent Scaled 60% in Two Years with Camber RCM | Case Study",
+    "url": "https://www.camber.health/customers/stories/gracent",
+    "pass": 1
+   },
+   {
+    "quote": "How Wild Sun Stabilized ABA Billing Operations with Camber | Case Study",
+    "url": "https://www.camber.health/customers/stories/wild-sun",
+    "pass": 1
+   },
+   {
+    "quote": "We're hiring operators, engineers, designers, and policy minds who treat craft as a non-negotiable and who enjoy complex, ever-evolving challenges.",
+    "url": "https://www.camber.health/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Operators who've seen the problem from inside",
+    "url": "https://www.camber.health/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue infrastructure trusted by",
+    "url": "https://www.camber.health/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Read the case study >",
+    "url": "https://www.camber.health/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Read the Case Study >",
+    "url": "https://www.camber.health/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue infrastructure trusted by",
+    "url": "https://www.camber.health/customers",
+    "pass": 1
+   },
+   {
+    "quote": "About Camber | ABA Billing Company Built by Operators",
+    "url": "https://www.camber.health/company",
+    "pass": 1
+   },
+   {
+    "quote": "Our clients are lean operators who hold themselves accountable to outcomes. We hold ourselves to the same standard: clear metrics, honest reporting, no noise.",
+    "url": "https://www.camber.health/company",
+    "pass": 1
+   },
+   {
+    "quote": "We're hiring operators who care about healthcare",
+    "url": "https://www.camber.health/company",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue infrastructure trusted by",
+    "url": "https://www.camber.health/solutions/by-stage/large-group-practices",
+    "pass": 1
+   },
+   {
+    "quote": "Read the case study >",
+    "url": "https://www.camber.health/solutions/by-stage/large-group-practices",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue infrastructure trusted by",
+    "url": "https://www.camber.health/solutions/by-vertical/aba",
+    "pass": 1
+   },
+   {
+    "quote": "Read the case study >",
+    "url": "https://www.camber.health/solutions/by-vertical/aba",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue infrastructure trusted by",
+    "url": "https://www.camber.health/solutions/by-vertical/pt",
+    "pass": 1
+   },
+   {
+    "quote": "Read the case study >",
+    "url": "https://www.camber.health/solutions/by-vertical/pt",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue infrastructure trusted by",
+    "url": "https://www.camber.health/solutions/by-vertical/ent-allergy",
+    "pass": 1
+   },
+   {
+    "quote": "Read the case study >",
+    "url": "https://www.camber.health/solutions/by-vertical/ent-allergy",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue infrastructure trusted by",
+    "url": "https://www.camber.health/solutions/by-vertical/cardiology",
+    "pass": 1
+   },
+   {
+    "quote": "Read the case study >",
+    "url": "https://www.camber.health/solutions/by-vertical/cardiology",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue infrastructure trusted by",
+    "url": "https://www.camber.health/solutions/by-vertical/sud",
+    "pass": 1
+   },
+   {
+    "quote": "Read the case study >",
+    "url": "https://www.camber.health/solutions/by-vertical/sud",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue infrastructure trusted by",
+    "url": "https://www.camber.health/solutions/by-stage/growing-clinics",
+    "pass": 1
+   },
+   {
+    "quote": "Read the case study >",
+    "url": "https://www.camber.health/solutions/by-stage/growing-clinics",
+    "pass": 1
+   },
+   {
+    "quote": "Industry: Aerospace and Defense",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/deltek_camber-corporation_47201.pdf",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Healthcare revenue infrastructure,",
+    "url": "https://www.camber.health/",
+    "pass": 1
+   },
+   {
+    "quote": "Healthcare revenue faces new systemic challenges",
+    "url": "https://www.camber.health/",
+    "pass": 1
+   },
+   {
+    "quote": "Every year, healthcare providers lose billions in legitimate revenue. The care was delivered, but the systems underneath reimbursement were never designed to collect it.",
+    "url": "https://www.camber.health/",
+    "pass": 1
+   },
+   {
+    "quote": "Labor can chase cash but cannot compress time. Static rules cannot keep pace with dynamic payer behavior. And no effort downstream resolves problems that originate upstream. As a result, a revenue gap widens: between what providers think they collect, and what they actually receive.",
+    "url": "https://www.camber.health/",
+    "pass": 1
+   },
+   {
+    "quote": "Purpose-built for healthcare revenue",
+    "url": "https://www.camber.health/",
+    "pass": 1
+   },
+   {
+    "quote": "See what's leaking from your revenue cycle.",
+    "url": "https://www.camber.health/",
+    "pass": 1
+   },
+   {
+    "quote": "Most practices know revenue is slipping, but not why or where. Pinpoint root causes with a free diagnostic built on your real claims data.",
+    "url": "https://www.camber.health/",
+    "pass": 1
+   },
+   {
+    "quote": "for healthcare revenue",
+    "url": "https://www.camber.health/",
+    "pass": 1
+   },
+   {
+    "quote": "Cash arrives on a predictable timeline.",
+    "url": "https://www.camber.health/",
+    "pass": 1
+   },
+   {
+    "quote": "Implement a revenue cycle platform that submits accurately, runs automatically, and gets smarter with every claim.",
+    "url": "https://www.camber.health/",
+    "pass": 1
+   },
+   {
+    "quote": "Growing clinics hit a billing ceiling when revenue cycle relies on people. Camber scales with your caseload without adding headcount.",
+    "url": "https://www.camber.health/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue infrastructure trusted by",
+    "url": "https://www.camber.health/",
+    "pass": 1
+   },
+   {
+    "quote": "Healthcare providers should not lose revenue because infrastructure failed to evolve. Camber exists to rebuild the systems modern healthcare depends on.",
+    "url": "https://www.camber.health/",
+    "pass": 1
+   },
+   {
+    "quote": "revenue cycle value creation",
+    "url": "https://www.camber.health/solutions/by-stage/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue infrastructure trusted by",
+    "url": "https://www.camber.health/solutions/by-stage/partners",
+    "pass": 1
+   },
+   {
+    "quote": "See how Camber turns revenue cycle into a portfolio-wide performance lever.",
+    "url": "https://www.camber.health/solutions/by-stage/partners",
+    "pass": 1
+   },
+   {
+    "quote": "From day one, Camber wasn't just another vendor -- they were part of our team. They understood our problems, worked side-by-side with us, and helped us build a system that actually works.",
+    "url": "https://www.camber.health/customers/stories/lacuna",
+    "pass": 1
+   },
+   {
+    "quote": "With real-time claims tracking, Lacuna could see exactly where revenue was getting lost. Our automation tools didn't just clean up claims -- they prevented denials before they even happened. And with a smart task management system, the team could now tackle issues before they spiraled into bigger problems.",
+    "url": "https://www.camber.health/customers/stories/lacuna",
+    "pass": 1
+   },
+   {
+    "quote": "Now that Lacuna's billing is running smoothly, the focus is on expansion. With our trusted partnership, they're exploring multidisciplinary services like PT, OT, and speech therapy -- without worrying about revenue bottlenecks.",
+    "url": "https://www.camber.health/customers/stories/lacuna",
+    "pass": 1
+   },
+   {
+    "quote": "Ready to transform your revenue cycle?",
+    "url": "https://www.camber.health/customers/stories/lacuna",
+    "pass": 1
+   },
+   {
+    "quote": "If you're hoping to scale and expand quality care while improving your revenue cycle, get in touch with us today. Schedule a call to hear how a partnership with Camber can help you transform your billing operations.",
+    "url": "https://www.camber.health/customers/stories/lacuna",
+    "pass": 1
+   },
+   {
+    "quote": "Between 2023 and 2024, Gracent experienced rapid growth — 30% in 2023 and 25% in 2024 — resulting in a 60% expansion over two years. However, as Gracent scaled, its revenue cycle management (RCM) infrastructure struggled to keep pace.",
+    "url": "https://www.camber.health/customers/stories/gracent",
+    "pass": 1
+   },
+   {
+    "quote": "Gracent's previous billing partner struggled with workforce disruptions, leading to inconsistent cash flow and operational bottlenecks. Without a strong technology backbone, their revenue cycle was heavily dependent on manual processes, making it difficult to scale efficiently.",
+    "url": "https://www.camber.health/customers/stories/gracent",
+    "pass": 1
+   },
+   {
+    "quote": "Lack of Transparency and Proactive Revenue Cycle Management",
+    "url": "https://www.camber.health/customers/stories/gracent",
+    "pass": 1
+   },
+   {
+    "quote": "Gracent's leadership lacked real-time insight into its revenue cycle. Without a structured reporting system, executives were left making decisions based on incomplete or outdated data.",
+    "url": "https://www.camber.health/customers/stories/gracent",
+    "pass": 1
+   },
+   {
+    "quote": "Camber deployed a reporting module and dynamic task management system that provided real-time visibility into financial performance. With proactive tracking tools, leadership could identify revenue cycle bottlenecks before they impacted cash flow.",
+    "url": "https://www.camber.health/customers/stories/gracent",
+    "pass": 1
+   },
+   {
+    "quote": "Gracent's decision to partner with Camber was not just about fixing short-term inefficiencies — it was about building a sustainable, scalable revenue cycle strategy to support long-term growth. With a modernized RCM infrastructure in place, the company is now focused on expanding its multidisciplinary services while maintaining a high standard of patient-centered care.",
+    "url": "https://www.camber.health/customers/stories/gracent",
+    "pass": 1
+   },
+   {
+    "quote": "The partnership gives Gracent real-time data visibility, automated revenue cycle processes, and a proactive compliance framework — taking their mission, \"Together, we grow potential,\" to the next level.",
+    "url": "https://www.camber.health/customers/stories/gracent",
+    "pass": 1
+   },
+   {
+    "quote": "Seeing similar inefficiencies in your revenue cycle?",
+    "url": "https://www.camber.health/customers/stories/gracent",
+    "pass": 1
+   },
+   {
+    "quote": "If you're looking to scale and expand quality care while improving your revenue cycle, get in touch with us today.",
+    "url": "https://www.camber.health/customers/stories/gracent",
+    "pass": 1
+   },
+   {
+    "quote": "For eight years, the clinic navigated a series of billing challenges, cycling through four to five different setups as they struggled to manage rapid growth and complex insurance reimbursements. Despite their passion and clinical expertise, financial instability threatened their ability to retain employees.",
+    "url": "https://www.camber.health/customers/stories/wild-sun",
+    "pass": 1
+   },
+   {
+    "quote": "With billing stabilized, Wild Sun has shifted its attention to what truly matters: expanding and enhancing care. Over the past year, they have successfully launched an adult program, stabilized their revenue cycle, and offloaded the day-to-day billing burdens.",
+    "url": "https://www.camber.health/customers/stories/wild-sun",
+    "pass": 1
+   },
+   {
+    "quote": "Their mission remains unchanged -- to create a platform that empowers BCBAs and enriches the lives of families. The journey has not been without challenges, including staff turnover and the pressures of carrying business liabilities, but the unwavering passion of their team continues to drive them forward.",
+    "url": "https://www.camber.health/customers/stories/wild-sun",
+    "pass": 1
+   },
+   {
+    "quote": "Build the revenue infrastructure",
+    "url": "https://www.camber.health/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "American healthcare loses more than $125 billion annually in legitimate revenue to denied, underpaid, or unrecovered claims. The standard response has been more labor: more billers, more audits, more tools layered on top of broken systems. It works briefly, then regresses. We're building the replacement, not another layer.",
+    "url": "https://www.camber.health/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "In legitimate provider revenue lost annually",
+    "url": "https://www.camber.health/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Backed by a16z and Y Combinator. $50M raised. 500+ providers across 50 states. Growing from ABA leadership into PT, ENT/Allergy, and broader specialty care. We have product-market fit, a repeating revenue model, and a roadmap that gets more interesting every quarter.",
+    "url": "https://www.camber.health/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Not patch it. Not work around it. Build the thing that makes the workaround obsolete. We're rebuilding revenue infrastructure from first principles, and the people who thrive here have that instinct.",
+    "url": "https://www.camber.health/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Implement a predictable, low-touch, self-managing revenue cycle with industry-leading, payer-specific rules.",
+    "url": "https://www.camber.health/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Scale your revenue operations across locations without adding headcount, with consistent performance reporting across every site.",
+    "url": "https://www.camber.health/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Give your portfolio companies a revenue infrastructure that performs consistently and delivers reportable financial metrics.",
+    "url": "https://www.camber.health/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue infrastructure trusted by",
+    "url": "https://www.camber.health/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Camber helps care providers automate the revenue cycle so they can collect more revenue, faster, while freeing their teams to focus on patient care.",
+    "url": "https://www.camber.health/customers",
+    "pass": 1
+   },
+   {
+    "quote": "from every stage of your revenue cycle",
+    "url": "https://www.camber.health/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Manual billing processes slow down teams and increase the risk of costly errors. Camber automates key steps across the revenue cycle, from claim validation to submission and tracking, reducing the need for repetitive administrative work.",
+    "url": "https://www.camber.health/customers",
+    "pass": 1
+   },
+   {
+    "quote": "See your revenue clearly",
+    "url": "https://www.camber.health/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue infrastructure trusted by",
+    "url": "https://www.camber.health/customers",
+    "pass": 1
+   },
+   {
+    "quote": "See how Camber's revenue infrastructure can generate the same results for your practice. Get a free diagnostic built on your real claims data.",
+    "url": "https://www.camber.health/customers",
+    "pass": 1
+   },
+   {
+    "quote": "who couldn't accept how broken healthcare revenue had become",
+    "url": "https://www.camber.health/company",
+    "pass": 1
+   },
+   {
+    "quote": "Camber is operator-founded and investor-backed. We build the revenue infrastructure that specialty care practices depend on.",
+    "url": "https://www.camber.health/company",
+    "pass": 1
+   },
+   {
+    "quote": "Employees and growing",
+    "url": "https://www.camber.health/company",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue infrastructure for specialty care",
+    "url": "https://www.camber.health/company",
+    "pass": 1
+   },
+   {
+    "quote": "Clients gain faster and more reliable revenue cycle management while simultaneously relieving workload. Our model is partnership and infrastructure, not BPO.",
+    "url": "https://www.camber.health/company",
+    "pass": 1
+   },
+   {
+    "quote": "Started with a single ABA therapy clinic as a proof of concept that revenue cycle could be rebuilt from first principles.",
+    "url": "https://www.camber.health/company",
+    "pass": 1
+   },
+   {
+    "quote": "Every payer is different. Every specialty has its own reimbursement logic. Generalist tools fail at the margins where revenue gets lost. Our RCM solutions are custom-built for specialty care.",
+    "url": "https://www.camber.health/company",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Revenue Operations",
+    "url": "https://www.camber.health/company",
+    "pass": 1
+   },
+   {
+    "quote": "We're looking for an operator who has managed complex revenue workflows in a high-growth environment. You'll own the systems, processes, and team that keep Camber's revenue engine running as we scale into new verticals and geographies.",
+    "url": "https://www.camber.health/company",
+    "pass": 1
+   },
+   {
+    "quote": "Camber consolidates revenue operations across every location into a single platform. Claim workflows run consistently, denials get worked the same way everywhere, and your team gets full visibility across the entire organization.",
+    "url": "https://www.camber.health/solutions/by-stage/large-group-practices",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue infrastructure trusted by",
+    "url": "https://www.camber.health/solutions/by-stage/large-group-practices",
+    "pass": 1
+   },
+   {
+    "quote": "ABA Billing Software & Revenue Cycle Management | Camber",
+    "url": "https://www.camber.health/solutions/by-vertical/aba",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "For media inquiries, email us at",
+    "url": "https://www.camber.health/company/news",
+    "pass": 1
+   },
+   {
+    "quote": "For press inquiries, interview requests, or access to our press kit, email us at",
+    "url": "https://www.camber.health/company/news",
+    "pass": 1
+   },
+   {
+    "quote": "Email Protection | Cloudflare",
+    "url": "https://www.camber.health/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "You are unable to access this email address",
+    "url": "https://www.camber.health/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "The website from which you got to this page is protected by Cloudflare. Email addresses on that page have been hidden in order to keep them from being accessed by malicious bots.",
+    "url": "https://www.camber.health/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "You must enable Javascript in your browser in order to decode the e-mail address",
+    "url": "https://www.camber.health/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "How does Cloudflare protect email addresses on website from spammers?",
+    "url": "https://www.camber.health/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/camber-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Extreme Camber in Japanese Cars | Japan Car Direct",
+    "url": "https://www.japancardirect.com/japan-car-news/japanese-cars-extreme-camber/",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Domestic Market",
+    "url": "https://www.japancardirect.com/japan-car-news/japanese-cars-extreme-camber/",
+    "pass": 3
+   },
+   {
+    "quote": "German Cars From Japan",
+    "url": "https://www.japancardirect.com/japan-car-news/japanese-cars-extreme-camber/",
+    "pass": 3
+   },
+   {
+    "quote": "Vehicles Available In Japan",
+    "url": "https://www.japancardirect.com/japan-car-news/japanese-cars-extreme-camber/",
+    "pass": 3
+   },
+   {
+    "quote": "Aston Martin is Huge in Japan",
+    "url": "https://www.japancardirect.com/japan-car-news/japanese-cars-extreme-camber/",
+    "pass": 3
+   },
+   {
+    "quote": "Extreme Camber in Japanese Cars",
+    "url": "https://www.japancardirect.com/japan-car-news/japanese-cars-extreme-camber/",
+    "pass": 3
+   },
+   {
+    "quote": "Some souped up Japanese cars are known for having extreme amounts of Extreme Camber. Japan Car Direct can source monster drift cars like the",
+    "url": "https://www.japancardirect.com/japan-car-news/japanese-cars-extreme-camber/",
+    "pass": 3
+   },
+   {
+    "quote": "…..in great condition from the Japanese dealer auctions.",
+    "url": "https://www.japancardirect.com/japan-car-news/japanese-cars-extreme-camber/",
+    "pass": 3
+   },
+   {
+    "quote": "There’s even a Japanese term for this called 鬼キャン or “oni kyan”. “Oni kyan” is short for oni = demon and kyan = camber.",
+    "url": "https://www.japancardirect.com/japan-car-news/japanese-cars-extreme-camber/",
+    "pass": 3
+   },
+   {
+    "quote": "There are three factors that brought about extreme camber: Performance, Japanese laws, and Looks.",
+    "url": "https://www.japancardirect.com/japan-car-news/japanese-cars-extreme-camber/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Car Direct Facebook",
+    "url": "https://www.japancardirect.com/japan-car-news/japanese-cars-extreme-camber/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Car Direct Instagram",
+    "url": "https://www.japancardirect.com/japan-car-news/japanese-cars-extreme-camber/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Car Direct provides friendly, honest, efficient service.",
+    "url": "https://www.japancardirect.com/japan-car-news/japanese-cars-extreme-camber/",
+    "pass": 3
+   },
+   {
+    "quote": "Read reviews from real customers who have experienced the excellent service offered by Japan Car Direct",
+    "url": "https://www.japancardirect.com/japan-car-news/japanese-cars-extreme-camber/",
+    "pass": 3
+   },
+   {
+    "quote": "Was my first time buying a car from Japan. They made it an easy process and helped with any questions I had. Very smooth process. Will use again if I need another car.",
+    "url": "https://www.japancardirect.com/japan-car-news/japanese-cars-extreme-camber/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Car Direct is fantastic! I worked with them to import my 1996 Toyota Supra. They helped and guided me through the whole process.",
+    "url": "https://www.japancardirect.com/japan-car-news/japanese-cars-extreme-camber/",
+    "pass": 3
+   },
+   {
+    "quote": "Met with Matt who showed me around the auction yard when I was recently in Japan on holidays. Then Jake helped to find the perfect vehicle to suit my needs. Very quick with responses and great communication. Starting to put the truck to work. Cheers JCD.",
+    "url": "https://www.japancardirect.com/japan-car-news/japanese-cars-extreme-camber/",
+    "pass": 3
+   },
+   {
+    "quote": "Mike Nguyen at Japan Car Direct did a great job at helping me find and import my Kei truck. This was my first time importing a vehicle and this team made it happen. I would highly recommend them. I hope to import another vehicle again through this company.",
+    "url": "https://www.japancardirect.com/japan-car-news/japanese-cars-extreme-camber/",
+    "pass": 3
+   },
+   {
+    "quote": ": 10-4-204 Takadacho, Ibaraki-shi, Osaka, 〒 567-0011",
+    "url": "https://www.japancardirect.com/japan-car-news/japanese-cars-extreme-camber/",
+    "pass": 3
+   },
+   {
+    "quote": "JPキャンバー (JP Camber) | JP Golf Japan 公式オンラインショップ",
+    "url": "https://jpgolf.co.jp/pages/jp-camber",
+    "pass": 3
+   },
+   {
+    "quote": "Demystifying Onikyan Style: Japan’s Car Camber Culture | Low Offset",
+    "url": "https://low-offset.com/guides/onikyan/",
+    "pass": 3
+   },
+   {
+    "quote": "Demystifying Onikyan Style: Japan’s Car Camber Culture",
+    "url": "https://low-offset.com/guides/onikyan/",
+    "pass": 3
+   },
+   {
+    "quote": "The same holds true for other outlandish Japanese styles like Shakotan and Bosozoku. None of these styles have to make sense; they’re open to interpretation.",
+    "url": "https://low-offset.com/guides/onikyan/",
+    "pass": 3
+   },
+   {
+    "quote": ": A demon, ogre, or troll in Japanese folklore",
+    "url": "https://low-offset.com/guides/onikyan/",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese laws,",
+    "url": "https://low-offset.com/guides/onikyan/",
+    "pass": 3
+   },
+   {
+    "quote": "The Japanese racing community’s strong bias towards touge and drifting meant that wider wheels, tires, and negative camber were a staple. Everyone in the scene modified their cars this way.",
+    "url": "https://low-offset.com/guides/onikyan/",
+    "pass": 3
+   },
+   {
+    "quote": "Somewhere along the line, these cars would have to pass Japan’s Shaken (車検) inspection. One of the many criteria to pass this test was to ensure that your wheels and tires do not stick out past the fenders.",
+    "url": "https://low-offset.com/guides/onikyan/",
+    "pass": 3
+   },
+   {
+    "quote": "To pass this criterion, racers who had their wheels sticking out beyond the bodyline simply increased negative camber until the tops of their tires were tucked inside the fenders. This is why some people refer to this style as ‘Japan oni camber’.",
+    "url": "https://low-offset.com/guides/onikyan/",
+    "pass": 3
+   },
+   {
+    "quote": "Back in 2012, at the Nagoya Exciting Car Showdown, also known as the underground version of Tokyo Auto Salon, people saw the Kawashima Celica for the first time.",
+    "url": "https://low-offset.com/guides/onikyan/",
+    "pass": 3
+   },
+   {
+    "quote": "」はアメリカサイズ表記なので、日本人が着るとワンサイズ大きく感じることが多いです",
+    "url": "https://note.com/koichi1978/n/n6f063dc5592b",
+    "pass": 3
+   },
+   {
+    "quote": "A. 日本ではセレクトショップや輸入代理店、オンライン通販で購入できます",
+    "url": "https://note.com/koichi1978/n/n6f063dc5592b",
+    "pass": 3
+   },
+   {
+    "quote": "USAサイズなので、日本ブランドよりやや大きめです",
+    "url": "https://note.com/koichi1978/n/na5cfc269bf36",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Extreme Camber in Japanese Cars - Japan Car Direct — There are three factors that brought about extreme camber: Performance, Japanese laws, and Looks. Negative camber is the tilt of the tops of your wheels towards the centerline of the car. Having negative camber increases grip under corning by offsetting the tendency of your tires to roll sideways.",
+    "url": "https://www.japancardirect.com/japan-car-news/japanese-cars-extreme-camber/",
+    "pass": 3
+   },
+   {
+    "quote": "JPキャンバー (JP Camber) | JP Golf Japan 公式オンラインショップ — JP Golf JAPANの公式ホームページです。 キャンバーがすべてを制す。 このページではJP Golf ウェッジの特徴でもある湾曲した独自のソールについてご紹介します。",
+    "url": "https://jpgolf.co.jp/pages/jp-camber",
+    "pass": 3
+   },
+   {
+    "quote": "Demystifying Onikyan Style: Japan’s Car Camber CultureCamber stores in Japan | SHOPenauerCAMBER｜キャンバーの通販 USA製ヘビーウエイトTシャツ＆スウェット各...Camper Shoes - Official Online Shop JapanJP Camber - JP Golf Japan — The term “Onikyan” is a mash-up of two words: 1. Oni: A demon, ogre, or troll in Japanese folklore 2. Kyanba: Camber Camber refers to the angle at which the wheels of your car stand relative to the gro",
+    "url": "https://low-offset.com/guides/onikyan/",
+    "pass": 3
+   },
+   {
+    "quote": "Camber stores in Japan | SHOPenauer — All stores selling Camber in Japan with addresses, opening hours, phone, map to reach them and more. Find your store!",
+    "url": "https://www.shopenauer.com/en/vbrand/camber/country/japan",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies Featuring Camber Corporation as the Customer — Explore case studies featuring Camber Corporation as the customer — learn how vendors and partners helped Camber Corporation solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/camber-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Specialty Care Customer Success Stories | Camber — See how ABA, ENT, Allergy and Physical Therapy specialty care providers use Camber to reduce claim denials, increase first-pass paid rates, and scale revenue operations.",
+    "url": "https://www.camber.health/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study Camber Corporation - cdn.featuredcustomers.com — The Challenge intain operational readiness. Camber provides operational, technical, engineering and logistics services to commercial enterprises and U.S. federal agencies, includ he continental United States. While the new company was a technological leader, their systems were ill-prepared to manage their business – or mesh w",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/deltek_camber-corporation_47201.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CAMBER CASE STUDY — Camber recommended replacing the failed pedestals with Power Electronics DC chargers, citing strong warranty backing and industry reputation, and proposed reusing existing conduit and civil work to avoid disturbing the heated paver system at the transit center.",
+    "url": "https://cambercharging.com/wp-content/uploads/2026/06/Tahoe-Case-Study_SM.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "How Intercare Reduced ABA Claim Denials by 80% with Camber ... — Multi-state ABA provider Intercare used Camber's billing software and revenue cycle management services to increase its first-pass paid rate by 15% and reduce initial denials by over 80%.",
+    "url": "https://camber.health/customers/stories/intercare",
+    "pass": 3
+   },
+   {
+    "quote": "Camber – Revenue Estimate & Market Landscape – 2026 — Discover Camber's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/camber",
+    "pass": 3
+   },
+   {
+    "quote": "Camber - 2026 Company Profile, Team, Funding & Competitors ... — Feb 25, 2026 · Camber - About the company Camber is a series B company based in United States, founded in 2021 by Christophe Rimann, Nathan Lee and Celina Qi. It operates as a Provider of healthcare reimbursement system for healthcare clinics and families. Camber has raised $50M in funding from Andreessen Horowitz.",
+    "url": "https://tracxn.com/d/companies/camber/__QUd5gTIeKDn4sulyH-mHw2Rrgwt8hqUueTQhOmElrvA",
+    "pass": 3
+   },
+   {
+    "quote": "Camber Revenue, Funding & Valuation - prospeo.io — What are the revenues of Camber? Camber generates an estimated annual revenue of $256,665. This revenue figure reflects the company's market position and business performance in its industry. What is the valuation of Camber? Camber has an estimated valuation of $821,328.",
+    "url": "https://prospeo.io/c/camber-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "About Camber | ABA Billing Company Built by Operators — Camber is operator-founded and investor-backed. We build the revenue infrastructure that specialty care practices depend on. We started this company because we spent years inside healthcare operations watching providers lose money they had earned. Not to fraud, not to waste, not to mismanagement.",
+    "url": "https://www.camber.health/company",
+    "pass": 3
+   },
+   {
+    "quote": "Camber — Company Profile, Funding & Investors — Nov 19, 2026 · Camber company profile with $5.5M raised across 2 funding rounds, HQ in San Francisco, United States, founded 2024. Explore its acquisitions, funding rounds, investors, key people and contacts on Acquirezy — updated 2026.",
+    "url": "https://acquirezy.com/organization/camber",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Corporation helps federal agencies maintain",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/deltek_camber-corporation_47201.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "federal agencies, including the Department of",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/deltek_camber-corporation_47201.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Spohr advises other agencies to stage",
+    "url": "https://cambercharging.com/wp-content/uploads/2026/06/Tahoe-Case-Study_SM.pdf",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【CAMBER Tシャツ】アメリカ製ヘビーウェイトの魅力とサイズ選びのコ... Aug 23, 2025 · アメリカ・ペンシルバニア州で生まれた「CAMBER（キャンバー）」は、ヘビーウェイトTシャツの代名詞といわれる存在です。 厚みのある生地、無骨なシルエット、そして使い込むほどに愛着が増していく質感。",
+    "url": "https://note.com/koichi1978/n/n6f063dc5592b",
+    "pass": 3
+   },
+   {
+    "quote": "A Discussion on Alignment in GT7｜ぺけ - note（ノート） Camber Setting aside the talk of 'oni-kyan' (extreme camber) when it comes to lowered cars with flush fitment, I think many car enthusiasts, even those in the motorsport camp, are particular about camber, even just for the look.",
+    "url": "https://note.com/xpeke33456/n/nbba4b2c56801?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "CAMBER 701 FINEST Tシャツ レビュー｜USA製らしい丈夫さと着心地を両... Jul 11, 2026 · 「USA製の無地Tシャツが欲しいけれど、硬すぎる生地は苦手。 」 そんな人に人気なのが、CAMBER（キャンバー）の「701 FINEST」です。 キャンバーといえば8オンスのMAX WEIGHTシリーズが有名ですが、701は6オンス生地を採用し、より快適な着心地を追求したモデル。",
+    "url": "https://note.com/koichi1978/n/na5cfc269bf36",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【CAMBER Tシャツ】アメリカ製ヘビーウェイトの魅力とサイズ選びのコツ｜Koichi",
+    "url": "https://note.com/koichi1978/n/n6f063dc5592b",
+    "pass": 3
+   },
+   {
+    "quote": "【CAMBER Tシャツ】アメリカ製ヘビーウェイトの魅力とサイズ選びのコツ",
+    "url": "https://note.com/koichi1978/n/n6f063dc5592b",
+    "pass": 3
+   },
+   {
+    "quote": "Tシャツは誰もが持っている服ですが、すべてが同じではありません。",
+    "url": "https://note.com/koichi1978/n/n6f063dc5592b",
+    "pass": 3
+   },
+   {
+    "quote": "」は、ヘビーウェイトTシャツの代名詞といわれる存在です。",
+    "url": "https://note.com/koichi1978/n/n6f063dc5592b",
+    "pass": 3
+   },
+   {
+    "quote": "厚みのある生地、無骨なシルエット、そして使い込むほどに愛着が増していく質感。",
+    "url": "https://note.com/koichi1978/n/n6f063dc5592b",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、CAMBER Tシャツの特徴やサイズ感といった基本情報から、日常の着こなしに溶け込む魅力までを解説します。",
+    "url": "https://note.com/koichi1978/n/n6f063dc5592b",
+    "pass": 3
+   },
+   {
+    "quote": "」はアメリカ・ペンシルバニア州の工場で生産されるカットソーブランドです。",
+    "url": "https://note.com/koichi1978/n/n6f063dc5592b",
+    "pass": 3
+   },
+   {
+    "quote": "「MADE IN USA」を守り続け、ヘビーウェイトTシャツやスウェットで知られています。",
+    "url": "https://note.com/koichi1978/n/n6f063dc5592b",
+    "pass": 3
+   },
+   {
+    "quote": "A Discussion on Alignment in GT7｜ぺけ",
+    "url": "https://note.com/xpeke33456/n/nbba4b2c56801?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A Discussion on Alignment in GT7",
+    "url": "https://note.com/xpeke33456/n/nbba4b2c56801?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I understand that minimizing attitude changes is important, but...",
+    "url": "https://note.com/xpeke33456/n/nbba4b2c56801?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In my notes, I have consistently written about adjusting to minimize attitude changes using springs and ride height, but this time, I want to talk about using alignment to make more effective use of the contact patch—that is, the tire's ground contact area—in conjunction with that.",
+    "url": "https://note.com/xpeke33456/n/nbba4b2c56801?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When it comes to alignment, anyone with even a little knowledge of cars likely has the impression that the fine adjustments are complicated, but fortunately in GT7, you can set camber and toe independently, making it very easy.",
+    "url": "https://note.com/xpeke33456/n/nbba4b2c56801?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "While it is easy to adjust, the content this time is a bit complex, so I recommend reading this only after you have become interested in refining your suspension settings lol",
+    "url": "https://note.com/xpeke33456/n/nbba4b2c56801?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Setting aside the talk of 'oni-kyan' (extreme camber) when it comes to lowered cars with flush fitment, I think many car enthusiasts, even those in the motorsport camp, are particular about camber, even just for the look.",
+    "url": "https://note.com/xpeke33456/n/nbba4b2c56801?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "As you know, it is common knowledge in sports driving to apply a camber angle in advance to maximize the contact area of the outer wheel, which is under load during a roll.",
+    "url": "https://note.com/xpeke33456/n/nbba4b2c56801?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "CAMBER 701 FINEST Tシャツ レビュー｜USA製らしい丈夫さと着心地を両立した定番Tシャツ｜Koichi",
+    "url": "https://note.com/koichi1978/n/na5cfc269bf36",
+    "pass": 3
+   },
+   {
+    "quote": "CAMBER 701 FINEST Tシャツ レビュー｜USA製らしい丈夫さと着心地を両立した定番Tシャツ",
+    "url": "https://note.com/koichi1978/n/na5cfc269bf36",
+    "pass": 3
+   },
+   {
+    "quote": "「USA製の無地Tシャツが欲しいけれど、硬すぎる生地は苦手。」",
+    "url": "https://note.com/koichi1978/n/na5cfc269bf36",
+    "pass": 3
+   },
+   {
+    "quote": "そんな人に人気なのが、CAMBER（キャンバー）の「701 FINEST」です。",
+    "url": "https://note.com/koichi1978/n/na5cfc269bf36",
+    "pass": 3
+   },
+   {
+    "quote": "キャンバーといえば8オンスのMAX WEIGHTシリーズが有名ですが、701は6オンス生地を採用し、より快適な着心地を追求したモデル。",
+    "url": "https://note.com/koichi1978/n/na5cfc269bf36",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、CAMBER 701の特徴や着心地、メリット・デメリットを詳しくレビューします。",
+    "url": "https://note.com/koichi1978/n/na5cfc269bf36",
+    "pass": 3
+   },
+   {
+    "quote": "CAMBERは1948年創業のアメリカブランド。",
+    "url": "https://note.com/koichi1978/n/na5cfc269bf36",
+    "pass": 3
+   },
+   {
+    "quote": "現在でもMADE IN USAにこだわり、ワークウェアやスウェット、Tシャツを生産しています。",
+    "url": "https://note.com/koichi1978/n/na5cfc269bf36",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Camber (@CamberCaelia) / X 00:00 150 Camber @CamberCaelia Sep 3 🎨 Professional Stream Designer | Graphics Artist Creating custom Twitch overlays, logos, banners & animations to bring your channel vision to life. 🎮 Helping streamers build a unique brand & stand out. 📩 DM for custom designs & collaborations #Twitch #Streamer #Gaming",
+    "url": "https://x.com/CamberCaelia",
+    "pass": 3
+   },
+   {
+    "quote": "Viking Global Technologies (@Camber_Energy) / X Yesterday, Camber announced ESG Clean Energy’s Carbon Capture System achieves 100% removal from fossil fuel power plant emissions...but what does this mean for Camber and what makes ESG's system superior to others? $ CEI #carboncapture #CarbonZero #CarbonTax #CarbonCredits",
+    "url": "https://x.com/camber_energy",
+    "pass": 3
+   },
+   {
+    "quote": "Camber (@UseCamber) / X Camber automates allocation while every movement remains visible onchain. The difference: a simple fintech experience powered by transparent Robinhood Chain infrastructure—without managing every step yourself.",
+    "url": "https://x.com/UseCamber",
+    "pass": 3
+   },
+   {
+    "quote": "Camber Systems (@CamberSystems) / Posts / X Camber was founded to empower leaders with the high-quality data and insights they need to build a safer and more equitable world. Whatever else can be said of 2020, it was a year of opportunities to do just this.",
+    "url": "https://x.com/CamberSystems",
+    "pass": 3
+   },
+   {
+    "quote": "Camber Press (@CamberPress) / X We have a winner for the 6th Annual Camber Press Poetry Award. Awaiting judge's quotes for press release. Stay tuned.",
+    "url": "https://x.com/CamberPress",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Camber - LinkedIn Camber closes that gap. We are the intelligence layer that sits on top of your revenue infrastructure: submitting clean claims, catching denials before they happen, and giving operators real-time...",
+    "url": "https://www.linkedin.com/company/camberhealth/",
+    "pass": 3
+   },
+   {
+    "quote": "Camber Pharmaceuticals Inc - LinkedIn For over 18 years Camber Pharmaceuticals has been one of the fastest-growing generics companies in the United States. | Camber is made up of three groups with one common goal: to be the best ...",
+    "url": "https://www.linkedin.com/company/camber-pharmaceuticals",
+    "pass": 3
+   },
+   {
+    "quote": "Camber Racing | LinkedIn Camber Racing comprises of undergraduate students from a broad range of engineering disciplines, who apply their collective intelligence to engineer the ultimate racing machine.",
+    "url": "https://in.linkedin.com/company/camber-racing",
+    "pass": 3
+   },
+   {
+    "quote": "Camber Farmacêutica Ltda | LinkedIn Camber Farmacêutica Ltda | 7.322 seguidores no LinkedIn. Terapias com a origem, estrutura e precisão de um gigante. | A Camber é a afiliada brasileira da Hetero, uma das maiores empresas...",
+    "url": "https://br.linkedin.com/company/camber-farmacêutica-ltda",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Camber. - FacebookCamber Mental Health - FacebookCamber Pharmaceuticals Inc. - PH | Makati - FacebookCamber Community Newsletter - FacebookCamber Mental Health: A new, 77-bed hospital dedicated to ...Camber Outdoors - FacebookCamber Coffee - Facebook Oct 20, 2026 · Posts Three piece wheels in the snow. Something you don’t see everyday. Camber Basecamp 9. & 10th of January 2027 🏎️ — Are you ready f",
+    "url": "https://www.facebook.com/camberinc/",
+    "pass": 3
+   },
+   {
+    "quote": "Camber Mental Health - FacebookCamber Pharmaceuticals Inc. - PH | Makati - FacebookCamber Community Newsletter - FacebookCamber Mental Health: A new, 77-bed hospital dedicated to ...Camber Outdoors - FacebookCamber Coffee - Facebook Nov 18, 2026 · The way you’re treated at work matters. 💜 One Camber team member shared what they appreciate about working here, including fair compensation and a workp",
+    "url": "https://www.facebook.com/cambermentalhealth/",
+    "pass": 3
+   },
+   {
+    "quote": "Camber Pharmaceuticals Inc. - PH | Makati - Facebook Camber joins urology specialists and healthcare professionals for meaningful discussions, shared learning, and connections that move urologic care forward. Together, we’re helping reach more patients and creating more reasons to smile. 💙 #iChannelizeiMaximize #BillionReachZillionSmiles #CamberPharmaceuticalsIncPH",
+    "url": "https://www.facebook.com/CamberPharmaceuticalsIncPH/",
+    "pass": 3
+   },
+   {
+    "quote": "Camber Community Newsletter - FacebookCamber Mental Health: A new, 77-bed hospital dedicated to ...Camber Outdoors - FacebookCamber Coffee - Facebook Just some of the amazingly generous raffle prizes donated by local businesses to the Camber Community Christmas fayre. Get your raffle tickets on the day, from any of the team or at the Rye Bay on Friday 27/11. Nov 18, 2026 · A new, 77-bed hospital d",
+    "url": "https://www.facebook.com/CamberCommunityNewsletter/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.camber.health/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.camber.health/solutions/by-stage/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.camber.health/customers/stories/intercare",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.camber.health/customers/stories/lacuna",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.camber.health/customers/stories/gracent",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.camber.health/customers/stories/wild-sun",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.camber.health/company/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.camber.health/solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.camber.health/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.camber.health/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.camber.health/solutions/by-stage/large-group-practices",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.camber.health/solutions/by-vertical/aba",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.camber.health/solutions/by-vertical/pt",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.camber.health/solutions/by-vertical/ent-allergy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.camber.health/solutions/by-vertical/cardiology",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.camber.health/solutions/by-vertical/sud",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.camber.health/resources?filter=Customer+Stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.camber.health/company/news",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.camber.health/solutions/by-stage/growing-clinics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.camber.health/cdn-cgi/l/email-protection",
+    "status": "http_404",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.camber.health/images/9abf5a4d48b66215ffbb315b58c3d3abda4fd24f.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.webcartop.jp/2026/11/1898763/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vague.style/post/478468/2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://response.jp/article/2026/11/25/419419.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://carislife.hatenablog.com/entry/2022/01/07/203000",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/CYBERJAPAN",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japancardirect.com/japan-car-news/japanese-cars-extreme-camber/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jpgolf.co.jp/pages/jp-camber",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://low-offset.com/guides/onikyan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/camber-corporation",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/deltek_camber-corporation_47201.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://cambercharging.com/wp-content/uploads/2026/06/Tahoe-Case-Study_SM.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sap.com/partners/partner-program.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/camber",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/camber/__QUd5gTIeKDn4sulyH-mHw2Rrgwt8hqUueTQhOmElrvA",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://prospeo.io/c/camber-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/koichi1978/n/n6f063dc5592b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/xpeke33456/n/nbba4b2c56801?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/koichi1978/n/na5cfc269bf36",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/CamberCaelia",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/camber_energy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/UseCamber",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CamberSystems",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/camberhealth/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/camber-pharmaceuticals",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/camber-racing",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://br.linkedin.com/company/camber-farmacêutica-ltda",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/camberinc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/cambermentalhealth/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CamberPharmaceuticalsIncPH/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CamberCommunityNewsletter/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CamberPress",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Camber 日本 導入",
+   "results": [
+    "https://www.webcartop.jp/2026/11/1898763/",
+    "https://vague.style/post/478468/2",
+    "https://response.jp/article/2026/11/25/419419.html",
+    "https://carislife.hatenablog.com/entry/2022/01/07/203000",
+    "https://www.gqjapan.jp/article/20261125-toyota-camry-news",
+    "https://news.yahoo.co.jp/articles/bdbcf43ed215032cb7908c78d061b193d797f419",
+    "https://www.automatch-jp.com/toyota-camry-2026-japan/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Camber 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Camber Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/CYBERJAPAN",
+    "https://www.japancardirect.com/japan-car-news/japanese-cars-extreme-camber/",
+    "https://jpgolf.co.jp/pages/jp-camber",
+    "https://low-offset.com/guides/onikyan/",
+    "https://www.shopenauer.com/en/vbrand/camber/country/japan",
+    "https://www.jalana-web.com/c/brand/br-c/camber",
+    "https://www.camper.com/en_JP",
+    "https://jpgolf.co.jp/pages/jpcamber"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Camber manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/customer/camber-corporation",
+    "https://www.camber.health/customers",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/deltek_camber-corporation_47201.pdf",
+    "https://cambercharging.com/wp-content/uploads/2026/06/Tahoe-Case-Study_SM.pdf",
+    "https://camber.health/customers/stories/intercare",
+    "https://www.casestudies.com/company/anthem-branding/case-study/camber-outdoors-customer-case-study",
+    "https://www.camberadvisorsllc.com/cambercasestudies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Camber white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.sap.com/partners/partner-program.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.spectrum.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Camber founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/camber",
+    "https://tracxn.com/d/companies/camber/__QUd5gTIeKDn4sulyH-mHw2Rrgwt8hqUueTQhOmElrvA",
+    "https://prospeo.io/c/camber-revenue",
+    "https://www.camber.health/company",
+    "https://acquirezy.com/organization/camber",
+    "https://prospeo.io/c/camber-development-revenue",
+    "https://www.konaequity.com/company/camber-4848573920/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Camber",
+   "results": [
+    "https://note.com/koichi1978/n/n6f063dc5592b",
+    "https://note.com/xpeke33456/n/nbba4b2c56801?hl=en",
+    "https://note.com/koichi1978/n/na5cfc269bf36",
+    "https://note.com/fab_kanano",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/mamecorocoron/n/n77ce916141f6?hl=en",
+    "https://note.com/take1029tomar/n/necbf91c49751"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Camber",
+   "results": [
+    "https://x.com/CamberCaelia",
+    "https://x.com/camber_energy",
+    "https://x.com/UseCamber",
+    "https://x.com/CamberSystems",
+    "https://x.com/camberdraws",
+    "https://x.com/camber26826",
+    "https://x.com/UseCamber/article/2101998419308867776"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Camber",
+   "results": [
+    "https://www.linkedin.com/company/camberhealth/",
+    "https://www.linkedin.com/company/camber-pharmaceuticals",
+    "https://in.linkedin.com/company/camber-racing",
+    "https://br.linkedin.com/company/camber-farmacêutica-ltda",
+    "https://in.linkedin.com/company/camber-aeroparts",
+    "https://ca.linkedin.com/company/camberaviation",
+    "https://ph.linkedin.com/in/cambervincent"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Camber",
+   "results": [
+    "https://www.facebook.com/camberinc/",
+    "https://www.facebook.com/cambermentalhealth/",
+    "https://www.facebook.com/CamberPharmaceuticalsIncPH/",
+    "https://www.facebook.com/CamberCommunityNewsletter/",
+    "https://www.facebook.com/CamberOutdoors1996/",
+    "https://www.facebook.com/cambercoffee/",
+    "https://www.facebook.com/cambermentalhealth/posts/1859150792883626/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Camber note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://note.jp/n/n51b6ea4b0bd6"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Camber X 投稿",
+   "results": [
+    "https://x.com/CamberPress",
+    "https://www.instagram.com/_camberx_/",
+    "https://www.tiktok.com/@camber_x",
+    "https://www.tiktok.com/@camberxz_",
+    "https://www.youtube.com/@camberx",
+    "https://x.com/oni_camberz/status/2126982904190537775",
+    "https://www.instagram.com/cambrtt.x/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部38頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部38頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部38頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部38頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部38頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部38頁・検索12回）"
+ }
+}

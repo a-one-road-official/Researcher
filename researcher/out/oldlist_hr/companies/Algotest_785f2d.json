@@ -1,0 +1,1015 @@
+{
+ "name": "Algotest",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T07:53:46.744734+00:00",
+ "official_url": "https://algotest.in",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "A suite of products covering testing on historical data, execution in the live market, analysis, and algo trading in India—available on a single platform.",
+    "url": "https://algotest.in/",
+    "pass": 1
+   },
+   {
+    "quote": "the preferred software for algo trading in India.",
+    "url": "https://algotest.in/",
+    "pass": 1
+   },
+   {
+    "quote": "3. Is Algo Trading Profitable?",
+    "url": "https://algotest.in/",
+    "pass": 1
+   },
+   {
+    "quote": "*All trade marks, logos, and brand names displayed on this platform are the property of their respective owners and are used here strictly for informational purposes.",
+    "url": "https://algotest.in/",
+    "pass": 1
+   },
+   {
+    "quote": "Get tailored integration, white-labelling, and pricing information",
+    "url": "https://algotest.in/partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing - Algo Trading Software in India | Backtest, Paper Trade & Automate Strategies - AlgoTest",
+    "url": "https://algotest.in/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Payments to AlgoTest will be billed in Indian Rupees and are subject to government tax and other prevailing charges.",
+    "url": "https://algotest.in/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "The mentioned prices are exclusive of 18% GST",
+    "url": "https://algotest.in/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Titan Company Option Chain Live: Call/Put Price | AlgoTest",
+    "url": "https://algotest.in/nse-option-chain/titan-company",
+    "pass": 1
+   },
+   {
+    "quote": "Titan Company Option Chain Live Call/Put Price | Free on AlgoTest",
+    "url": "https://algotest.in/nse-option-chain/titan-company",
+    "pass": 1
+   },
+   {
+    "quote": "is an essential resource for traders and investors who want to make informed decisions in the options market for Titan Company Limited, a leading lifestyle and consumer products company from the Tata Group. At AlgoTest, we provide the Titan option chain for",
+    "url": "https://algotest.in/nse-option-chain/titan-company",
+    "pass": 1
+   },
+   {
+    "quote": ", giving you real-time data on options contracts—strike prices, open interest (OI), expiry dates, and more.",
+    "url": "https://algotest.in/nse-option-chain/titan-company",
+    "pass": 1
+   },
+   {
+    "quote": "This page provides live insights into how the market views Titan—whether driven by festive jewellery demand, consumer spending trends, or macroeconomic developments.",
+    "url": "https://algotest.in/nse-option-chain/titan-company",
+    "pass": 1
+   },
+   {
+    "quote": "A Titan Company option chain lists all available options contracts for Titan and provides key trading data such as:",
+    "url": "https://algotest.in/nse-option-chain/titan-company",
+    "pass": 1
+   },
+   {
+    "quote": "Bid-Ask Spreads (B-A)",
+    "url": "https://algotest.in/nse-option-chain/titan-company",
+    "pass": 1
+   },
+   {
+    "quote": "Titan Company Limited, part of the Tata Group, is India’s leading lifestyle company with businesses spanning jewellery (Tanishq, Mia, CaratLane), watches (Fastrack, Titan, Sonata), eyewear, and accessories. It is a key player in India’s premium consumer goods segment and a barometer for discretionary spending.",
+    "url": "https://algotest.in/nse-option-chain/titan-company",
+    "pass": 1
+   },
+   {
+    "quote": "As a Nifty 50 constituent, Titan’s stock is influenced by consumer demand patterns, gold prices, festive and wedding season trends, and currency movements. Events like quarterly earnings, gold price fluctuations, or major brand campaigns often drive changes in implied volatility and open interest in the Titan option chain.",
+    "url": "https://algotest.in/nse-option-chain/titan-company",
+    "pass": 1
+   },
+   {
+    "quote": "AlgoTest provides a live Titan option chain displaying all call and put options across strike prices and expiry dates, enabling traders to create and execute strategies with real-time data.",
+    "url": "https://algotest.in/nse-option-chain/titan-company",
+    "pass": 1
+   },
+   {
+    "quote": "Bid-Ask Spread (B-A):",
+    "url": "https://algotest.in/nse-option-chain/titan-company",
+    "pass": 1
+   },
+   {
+    "quote": "Reflects liquidity; tighter spreads mean more efficient execution.",
+    "url": "https://algotest.in/nse-option-chain/titan-company",
+    "pass": 1
+   },
+   {
+    "quote": "Last Traded Price (LTP):",
+    "url": "https://algotest.in/nse-option-chain/titan-company",
+    "pass": 1
+   },
+   {
+    "quote": "Shows the most recent traded price of each option.",
+    "url": "https://algotest.in/nse-option-chain/titan-company",
+    "pass": 1
+   },
+   {
+    "quote": "Price Change & % Change:",
+    "url": "https://algotest.in/nse-option-chain/titan-company",
+    "pass": 1
+   },
+   {
+    "quote": "Differentiates between fresh positions and profit-taking.",
+    "url": "https://algotest.in/nse-option-chain/titan-company",
+    "pass": 1
+   },
+   {
+    "quote": "Captures market expectations for price swings—especially relevant during festive seasons or when gold prices fluctuate.",
+    "url": "https://algotest.in/nse-option-chain/titan-company",
+    "pass": 1
+   },
+   {
+    "quote": "Quantify risk from price changes, time decay, and volatility.",
+    "url": "https://algotest.in/nse-option-chain/titan-company",
+    "pass": 1
+   },
+   {
+    "quote": "Crucial for planning trade entries and exits as contracts approach expiration.",
+    "url": "https://algotest.in/nse-option-chain/titan-company",
+    "pass": 1
+   },
+   {
+    "quote": "Underlying (Spot) Price:",
+    "url": "https://algotest.in/nse-option-chain/titan-company",
+    "pass": 1
+   },
+   {
+    "quote": "The current Titan share price.",
+    "url": "https://algotest.in/nse-option-chain/titan-company",
+    "pass": 1
+   },
+   {
+    "quote": "Strike vs Underlying Price",
+    "url": "https://algotest.in/nse-option-chain/titan-company",
+    "pass": 1
+   },
+   {
+    "quote": "– Focus on strikes with strong volume and narrow bid-ask spreads.",
+    "url": "https://algotest.in/nse-option-chain/titan-company",
+    "pass": 1
+   },
+   {
+    "quote": "– Prepare for price swings during festivals, gold price shifts, or earnings announcements.",
+    "url": "https://algotest.in/nse-option-chain/titan-company",
+    "pass": 1
+   },
+   {
+    "quote": "– Manage time decay and positioning as expiry approaches.",
+    "url": "https://algotest.in/nse-option-chain/titan-company",
+    "pass": 1
+   },
+   {
+    "quote": "What happens when institutional traders build products for retail?",
+    "url": "https://algotest.in/aboutus",
+    "pass": 1
+   },
+   {
+    "quote": "On September 3, 2021, the 37100 PUT was sold by a lot of retail traders, they thought that they were protected with stop losses in the system.",
+    "url": "https://algotest.in/aboutus",
+    "pass": 1
+   },
+   {
+    "quote": "This incident was a wake-up call for us. We saw how existing backtesting and execution tools were misleading retail traders, offering incomplete information and presenting a rosy picture that backtested strategies would always be profitable live. But as any experienced trader knows, trading isn’t that simple.",
+    "url": "https://algotest.in/aboutus",
+    "pass": 1
+   },
+   {
+    "quote": "With backgrounds in professional trading and technology, we skipped building a social media presence and went straight to building a solution. Just three months later, we launched India’s first free options backtester.",
+    "url": "https://algotest.in/aboutus",
+    "pass": 1
+   },
+   {
+    "quote": "Hedge funds may have the best tools, but retail traders deserve the same. Still, trading success isn’t about flashy dashboards, it’s about following a disciplined process.",
+    "url": "https://algotest.in/aboutus",
+    "pass": 1
+   },
+   {
+    "quote": "A Proven Track Record",
+    "url": "https://algotest.in/aboutus",
+    "pass": 1
+   },
+   {
+    "quote": "of AlgoTest users were profitable during the 2023-24 fiscal year",
+    "url": "https://algotest.in/aboutus",
+    "pass": 1
+   },
+   {
+    "quote": "—a stark contrast to SEBI’s report indicating that only 11% of traders were profitable this year.",
+    "url": "https://algotest.in/aboutus",
+    "pass": 1
+   },
+   {
+    "quote": "This isn’t a fluke, but the result of a disciplined, process-first approach that helps traders make better decisions and manage risk.",
+    "url": "https://algotest.in/aboutus",
+    "pass": 1
+   },
+   {
+    "quote": "Our Process in Action",
+    "url": "https://algotest.in/aboutus",
+    "pass": 1
+   },
+   {
+    "quote": "Pre-Seed（2022-08）",
+    "url": "https://www.firstcvc.jp/global/algotest.in",
+    "pass": 3
+   },
+   {
+    "quote": "AlgoTest: pricing, free plan and features (Nov 2026)",
+    "url": "https://tradingtoolsdirectory.com/tools/algotest/",
+    "pass": 3
+   },
+   {
+    "quote": "Credit prices exclude 18% GST and are billed in Indian rupees; zero-cost access is limited to BTC and ETH via Delta Exchange India",
+    "url": "https://tradingtoolsdirectory.com/tools/algotest/",
+    "pass": 3
+   },
+   {
+    "quote": "Credits are spent to activate plans: algo execution 100 credits per strategy for 28 days, forward test 50 credits for 28 days. Credits do not expire; prices exclude 18% GST",
+    "url": "https://tradingtoolsdirectory.com/tools/algotest/",
+    "pass": 3
+   },
+   {
+    "quote": "We offer a free access for teachers and professors.",
+    "url": "https://algotester.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "AI-Powered Technical Hiring",
+    "url": "https://algotest.online/",
+    "pass": 3
+   },
+   {
+    "quote": "From coding tests and AI-driven live interviews to frontend UIs and hardware verification — evaluate the full engineering spectrum with execution-based assessments.",
+    "url": "https://algotest.online/",
+    "pass": 3
+   },
+   {
+    "quote": "Hiring teams onboarded in our first 6 months",
+    "url": "https://algotest.online/",
+    "pass": 3
+   },
+   {
+    "quote": "Build multi-section assessments, run AI-powered live interviews, and let our platform grade everything — so your team can focus on the final decision.",
+    "url": "https://algotest.online/",
+    "pass": 3
+   },
+   {
+    "quote": "Meet Vivaan — Your AI Interviewer",
+    "url": "https://algotest.online/",
+    "pass": 3
+   },
+   {
+    "quote": "Vivaan conducts real-time voice interviews with candidates, asking technical questions tailored to your job description and topics. It probes deeper on weak answers, enforces anti-gaming rules, and produces a complete transcript with AI-graded evaluation — all without a human interviewer.",
+    "url": "https://algotest.online/",
+    "pass": 3
+   },
+   {
+    "quote": "Don't settle for just coding. Mix coding challenges, MCQ aptitude tests, manual/essay questions, and AI voice interviews into a single assessment — mirroring the real complexity of the roles you're hiring for.",
+    "url": "https://algotest.online/",
+    "pass": 3
+   },
+   {
+    "quote": "Stop manually reviewing submissions. Our AI evaluates every answer instantly — providing aggregate scores, per-question feedback, failure reasoning, and even suggested code solutions. Results arrive in seconds, not hours.",
+    "url": "https://algotest.online/",
+    "pass": 3
+   },
+   {
+    "quote": "Test real React, HTML/CSS, and JavaScript skills with live-preview challenges — candidates build working UIs, not pseudocode.",
+    "url": "https://algotest.online/",
+    "pass": 3
+   },
+   {
+    "quote": "Proctoring & Anti-Cheat",
+    "url": "https://algotest.online/",
+    "pass": 3
+   },
+   {
+    "quote": "Collaborative Interviewing",
+    "url": "https://algotest.online/",
+    "pass": 3
+   },
+   {
+    "quote": "Pair-program with candidates in a real-time code editor with a shared drawing board and live chat built in.",
+    "url": "https://algotest.online/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "One of the big differentiator between HFT and non-HFT first is the tools and technology used by HFT.",
+    "url": "https://algotest.in/",
+    "pass": 1
+   },
+   {
+    "quote": "Founder - MoneyPlant Wealth Management",
+    "url": "https://algotest.in/",
+    "pass": 1
+   },
+   {
+    "quote": "AlgoTest Growth Strategy Case Study",
+    "url": "https://cynyassy.github.io/projects/algotest.html",
+    "pass": 3
+   },
+   {
+    "quote": "AlgoTest — Case Study | Yasin Junet",
+    "url": "https://yasinjunet.com/case-studies/algotest/",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Get tailored integration, white-labelling, and pricing information",
+    "url": "https://algotest.in/partnership",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Titan Company Limited, part of the Tata Group, is India’s leading lifestyle company with businesses spanning jewellery (Tanishq, Mia, CaratLane), watches (Fastrack, Titan, Sonata), eyewear, and accessories. It is a key player in India’s premium consumer goods segment and a barometer for discretionary spending.",
+    "url": "https://algotest.in/nse-option-chain/titan-company",
+    "pass": 1
+   },
+   {
+    "quote": "– Focus on strikes with strong volume and narrow bid-ask spreads.",
+    "url": "https://algotest.in/nse-option-chain/titan-company",
+    "pass": 1
+   },
+   {
+    "quote": "Stop manually reviewing submissions. Our AI evaluates every answer instantly — providing aggregate scores, per-question feedback, failure reasoning, and even suggested code solutions. Results arrive in seconds, not hours.",
+    "url": "https://algotest.online/",
+    "pass": 3
+   },
+   {
+    "quote": "In no event shall algoTest Analytics, nor its directors, employees, partners, agents, suppliers, or affiliates, be liable for any indirect, incidental, special, consequential or punitive damages, including without limitation, loss of profits, data, use, goodwill, or other intangible losses, resulting from your access to or use of or inability to access or use the Service.",
+    "url": "https://algotest.online/",
+    "pass": 3
+   },
+   {
+    "quote": "Monthly company revenue",
+    "url": "https://cynyassy.github.io/projects/algotest.html",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue grew alongside this work. It is a company-level result, rather than a measure of documentation’s contribution on its own.",
+    "url": "https://cynyassy.github.io/projects/algotest.html",
+    "pass": 3
+   },
+   {
+    "quote": "AlgoTest Revenue 2024: $6.9M Est.",
+    "url": "https://getlatka.com/companies/algotest.in",
+    "pass": 3
+   },
+   {
+    "quote": "AlgoTest has not published its revenue. GetLatka estimates it at about $6.9M a year (June 2024).",
+    "url": "https://getlatka.com/companies/algotest.in",
+    "pass": 3
+   },
+   {
+    "quote": "AlgoTest CEO, founders & employees",
+    "url": "https://getlatka.com/companies/algotest.in",
+    "pass": 3
+   },
+   {
+    "quote": "Raghav Malik founded AlgoTest in 2021 and runs it as CEO. AlgoTest had 12–46 employees (June 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/algotest.in",
+    "pass": 3
+   },
+   {
+    "quote": "What is AlgoTest's revenue?",
+    "url": "https://getlatka.com/companies/algotest.in",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates AlgoTest's revenue at about",
+    "url": "https://getlatka.com/companies/algotest.in",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does AlgoTest have?",
+    "url": "https://getlatka.com/companies/algotest.in",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/algotest.in",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/algotest.in",
+    "pass": 3
+   },
+   {
+    "quote": "AlgoTest — Funding, Revenue & Investors (2026) | Inc42",
+    "url": "https://inc42.com/company/algotest/",
+    "pass": 3
+   },
+   {
+    "quote": "What is AlgoTest's revenue?",
+    "url": "https://inc42.com/company/algotest/",
+    "pass": 3
+   },
+   {
+    "quote": "AlgoTest reported revenue of ₹5.3 Cr in FY25, an increase of 65.8% from FY24 (₹3.2 Cr).",
+    "url": "https://inc42.com/company/algotest/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AlgoTestの資金調達・投資家情報 | 海外スタートアップ | FIRST CVC — AlgoTestは、インドの個人投資家（リテールトレーダー）向けにノーコード型アルゴリズム取引およびオプション分析プラットフォームを提供するフィンテック企業です。 2021年...",
+    "url": "https://www.firstcvc.jp/global/algotest.in",
+    "pass": 3
+   },
+   {
+    "quote": "AlgoTest: pricing, free plan and features (Nov 2026) — Nov 16, 2026 · AlgoTest is an Indian algo trading platform for backtesting, forward testing (paper trading) and automating strategies, plus indicator-based algos, TradingView signal automation and a ClickTrade strategy builder.",
+    "url": "https://tradingtoolsdirectory.com/tools/algotest/",
+    "pass": 3
+   },
+   {
+    "quote": "AlgoTest — AlgoTest is a no-code algo trading software in India for retail traders to build, backtest, paper trade, and automate algo trading strategies.",
+    "url": "https://algotest.in/",
+    "pass": 3
+   },
+   {
+    "quote": "Mac・Windows・Linux向けAlgoTest - WebCatalog — AlgoTestのデスクトップアプリをMac、Windows、Linux向けにダウンロード。 Algotestは、インドの小口トレーダー向けのアルゴリズム取引プラットフォームで、取引戦略の開発・テストが可能です。",
+    "url": "https://webcatalog.io/ja/apps/algotest",
+    "pass": 3
+   },
+   {
+    "quote": "AlgoTest: インドにおけるオプション取引のエコシステム — AlgoTestは、インドの個人投資家向けのアルゴリズムベースのオプション取引プラットフォームです。 世界で最も優れたヘッジファンドや高頻度取引会社と同じテクノロジーを使用して取引できます。",
+    "url": "https://huntscreens.com/ja/products/algotest",
+    "pass": 3
+   },
+   {
+    "quote": "Algotester — Algotester is a modern competitive programming platform, with a large archive of algorithmic problems, educational content, and regular competitions for high school and university students",
+    "url": "https://algotester.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Algotester — We offer a free access for teachers and professors. To get started click here and send us your requirement details. Please, also include information about the school and yourself. © 2013-2026 - algotester.com . All rights reserved.",
+    "url": "https://algotester.com/",
+    "pass": 3
+   },
+   {
+    "quote": "algoTest - AI-Powered Technical Assessments — algoTest was founded by a team of engineers and recruiters who experienced firsthand the inefficiencies and biases of traditional technical hiring. We grew tired of sifting through resumes that didn't reflect a candidate's true ability. Our solution prioritizes skill over pedigree.",
+    "url": "https://algotest.online/",
+    "pass": 3
+   },
+   {
+    "quote": "AlgoTest’s Edge – The 45% Advantage | AlgoTest Blog — Oct 8, 2024 · AlgoTest is on a mission to democratise information and technology for the Indian retail trader . And we believe it starts with fixing informational and knowledge asymmetry in the financial world.",
+    "url": "https://algotest.in/blog/algo-trading-edge/",
+    "pass": 3
+   },
+   {
+    "quote": "AlgoTest Growth Strategy Case Study - cynyassy.github.io — AlgoTest was a powerful trading and backtesting platform. Growth stalled at several points because customers could not easily access the knowledge required to reach value.",
+    "url": "https://cynyassy.github.io/projects/algotest.html",
+    "pass": 3
+   },
+   {
+    "quote": "AlgoTest — Case Study | Yasin Junet — AlgoTest gives retail traders a single platform to move from idea to validated strategy to automated execution. The Prismic-backed landing page keeps marketing copy current as features and pricing evolve, while the React product UI supports the core workflows: strategy builder, backtesting, forward testing, broker API connections, and live algo ...",
+    "url": "https://yasinjunet.com/case-studies/algotest/",
+    "pass": 3
+   },
+   {
+    "quote": "customer care number. - AlgoTest Community - Answering all ... — Aug 11, 2023 · AlgoTest Community – Want to learn more about Backtesting and Algo Trading for the Indian markets? Join our open community here for free to get started!",
+    "url": "https://algotest.in/forum/d/296-customer-care-number",
+    "pass": 3
+   },
+   {
+    "quote": "AlgoTest 2026 Company Profile: Valuation, Funding & Investors ...AlgoTest Revenue 2024: $6.9M Est. - getlatka.comAlgoTest - 2026 Company Profile, Team, Funding & Financials ...AlgoTest — Funding, Revenue & Investors (2026) | Inc42AlgoTest — Funding, Investors & Team | SeedtableAlgoTest Financials 2026 – Revenue, P&L & Cash FlowAlgoTest Funding | $6.9M Revenue | Complete Analysis — Information on v",
+    "url": "https://pitchbook.com/profiles/company/507142-36",
+    "pass": 3
+   },
+   {
+    "quote": "AlgoTest Revenue 2024: $6.9M Est. - getlatka.com — Oct 7, 2026 · Who is the CEO of AlgoTest? Raghav Malik is the CEO of AlgoTest and founded the company in 2021.",
+    "url": "https://getlatka.com/companies/algotest.in",
+    "pass": 3
+   },
+   {
+    "quote": "AlgoTest - 2026 Company Profile, Team, Funding & Financials ...AlgoTest — Funding, Revenue & Investors (2026) | Inc42AlgoTest — Funding, Investors & Team | SeedtableAlgoTest Financials 2026 – Revenue, P&L & Cash FlowAlgoTest Funding | $6.9M Revenue | Complete Analysis — Aug 18, 2026 · AlgoTest - About the company AlgoTest is a seed company based in Delhi (India), founded in 2021 by Rajat Jaiswal a",
+    "url": "https://tracxn.com/d/companies/algotest/__y-C5IoZb7HNH_ADpxbZYhbAfbiwxpHCQlF_5jwoHz_A",
+    "pass": 3
+   },
+   {
+    "quote": "AlgoTest — Funding, Revenue & Investors (2026) | Inc42 — Aug 21, 2022 · Founded in 2021, AlgoTest operates in Fintech industry. Initially targeting retail investors, the company provided tools for options analysis and backtesting. Over time, the platform has ...",
+    "url": "https://inc42.com/company/algotest/",
+    "pass": 3
+   },
+   {
+    "quote": "AlgoTest — Funding, Investors & Team | Seedtable — Oct 8, 2026 · View funding, investors, and team on Seedtable.",
+    "url": "https://seedtable.com/companies/algotest",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Generate professional candidate reports with a single click. Auto-email them to your team or the candidate directly.",
+    "url": "https://algotest.online/",
+    "pass": 3
+   },
+   {
+    "quote": "We collect several different types of information for various purposes to provide and improve our Service to you. This may include, but is not limited to, email address, first name and last name, and usage data.",
+    "url": "https://algotest.online/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "AlgoTest | Free Backtesting | Algo Trading India With Watchlists on AlgoTest, you can test the same strategy across stocks, indices or crypto, compare signals and review win rate, expectancy, drawdown and more.",
+    "url": "https://x.com/algotest_in",
+    "pass": 3
+   },
+   {
+    "quote": "Algo Test (@AlgoTest) / Posts / X Algo Test. AlgoTest. Joined: Feb 25, 2011. 0 Posts. 0 Following. 13 Followers. Posts. Explore Trending Stories Go to Home Search X News",
+    "url": "https://x.com/AlgoTest",
+    "pass": 3
+   },
+   {
+    "quote": "AlgoTest | Free Backtesting | Algo Trading India on X: \"A ... A proud moment for AlgoTest! 🙌 Our CEO, Raghav Malik @rogue_hft joined industry leaders at Global Fintech Fest 2026 to discuss “Data as the New Financial Infrastructure.”",
+    "url": "https://x.com/AlgoTest_in/status/2097658000651718847",
+    "pass": 3
+   },
+   {
+    "quote": "AlgoTest | Free Backtesting | Algo Trading India on X ... AlgoTest is coming to @ OfficialAnmi FinTech 2026! 👋 Meet our co-founder, Chintan Singh Jaggi @ Seajays_ at the AlgoTest stall on 26 September at The Ashok Hotel, New Delhi.",
+    "url": "https://x.com/AlgoTest_in/status/2102059175346123127",
+    "pass": 3
+   },
+   {
+    "quote": "Algo Test (@AlgoTest) / Posts / X Feb 25, 2011 · Algo Test. AlgoTest. Joined: Feb 25, 2011. 0 Posts. 0 Following. 13 Followers. Posts. Explore Trending Stories Go to Home Search X News",
+    "url": "https://x.com/AlgoTest",
+    "pass": 3
+   },
+   {
+    "quote": "AlgoTest | Free Backtesting | Algo Trading India - x.com With Watchlists on AlgoTest, you can test the same strategy across stocks, indices or crypto, compare signals and review win rate, expectancy, drawdown and more.",
+    "url": "https://x.com/algotest_in",
+    "pass": 3
+   },
+   {
+    "quote": "AlgoTest | Free Backtesting | Algo Trading India on X: \"A ... Sep 9, 2026 · A proud moment for AlgoTest! 🙌 Our CEO, Raghav Malik @rogue_hft joined industry leaders at Global Fintech Fest 2026 to discuss “Data as the New Financial Infrastructure.”",
+    "url": "https://x.com/AlgoTest_in/status/2097658000651718847",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "AlgoTest (YC S22) | LinkedIn AlgoTest is India’s most complete trading platform for both Algorithmic and Discretionary/Manual traders, built around one core principle: test first, then trade.",
+    "url": "https://in.linkedin.com/company/algotest",
+    "pass": 3
+   },
+   {
+    "quote": "Atul Sharma - Founding Engineer @ AlgoTest(YC S22) || prev ...ALGOTEX - LinkedIn2 \"Algo Test\" profiles | LinkedInFounding Frontend Engineer (ReactJS) at AlgoTest (YC S22 ...Saumya Singh - Product Manager @AlgoTest (YC S22) | LinkedInDivvy Gala - B2B Growth Head @ AlgoTest (YC-backed) | From ... At AlgoTest, I am leading engineering across signals, backtesting, and trade execution, building systems",
+    "url": "https://in.linkedin.com/in/1220atul",
+    "pass": 3
+   },
+   {
+    "quote": "2 \"Algo Test\" profiles | LinkedIn View the profiles of professionals named \"Algo Test\" on LinkedIn. There are 2 professionals named \"Algo Test\", who use LinkedIn to exchange information, ideas, and opportunities.",
+    "url": "https://www.linkedin.com/pub/dir/ALGO/TEST",
+    "pass": 3
+   },
+   {
+    "quote": "Chintan Singh Jaggi - Proprietary Trader | Options Strategist ...AlgoTest - Products, Competitors, Financials, Employees ...加藤貞顕 - Wikipedia会社概要 | AlgoNote株式会社AlgoTest CEO, Founder, Key Executive Team, Board of Directors ...AlgoTest | Free Backtesting | Algo Trading India on X: \"A ...AlgoTest - Quant Firm Profile | AlgoTradingMap Proprietary Trader | Options Strategist · Experience: AlgoTest (YC S",
+    "url": "https://in.linkedin.com/in/chintan-singh-jaggi-65464137",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "AlgoTest India | Delhi - Facebook Dec 4, 2025 · 🚨 Momentum Trading 🚨 Here’s a quick demonstration of how you can use AlgoTest’s simple momentum feature to develop directional and non-directional strategies which you can backtest and deploy in the live market on the AlgoTest platform!",
+    "url": "https://www.facebook.com/AlgoTestIndia/",
+    "pass": 3
+   },
+   {
+    "quote": "AlgoTest - Facebook Oct 31, 2020 · AlgoTest. 6 followers. Test for Algo",
+    "url": "https://www.facebook.com/p/AlgoTest-100067555046096/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://algotest.in/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://algotest.in/partnership",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://algotest.in/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://algotest.in/nse-option-chain/titan-company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://algotest.in/aboutus",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://bat.bing.com/action/0?ti=187073597&tm=gtm002&Ver=2&mid=d44b31a2-0478-40e3-806e-60001d88f99d&bo=1&sid=5b39bae0ed5c11f19bec2531ccb89d25&vid=5b39e3c0ed5c11f1ad33a972f86602c0&vids=1&msclkid=N&gtm_tag_source=1&pi=0&lg=ja-JP&sw=1280&sh=720&sc=24&nwd=1&tl=Partner%20with%20us%20%7C%20AlgoTest&p=https%3A%2F%2Falgotest.in%2Fpartnership&r=&lt=4295&evt=pageLoad&sv=2&cdb=AQAQ&rn=958743",
+    "status": "http_204",
+    "method": "http"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.firstcvc.jp/global/algotest.in",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tradingtoolsdirectory.com/tools/algotest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webcatalog.io/ja/apps/algotest",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://algotester.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://chigai-hikaku.com/?p=36920",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tradingtoolsdirectory.com/tools/algotest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://algotester.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://algotest.online/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cynyassy.github.io/projects/algotest.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://yasinjunet.com/case-studies/algotest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.canva.com/partners/reseller/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ibm.com/partnerplus",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/507142-36",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/algotest.in",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/algotest/__y-C5IoZb7HNH_ADpxbZYhbAfbiwxpHCQlF_5jwoHz_A",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://inc42.com/company/algotest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/algotest_in",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AlgoTest",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AlgoTest_in/status/2097658000651718847",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AlgoTest_in/status/2102059175346123127",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/algotest",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/in/1220atul",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pub/dir/ALGO/TEST",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AlgoTestIndia/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/AlgoTest-100067555046096/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/in/chintan-singh-jaggi-65464137",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AlgoTest",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/algotest_in",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AlgoTest_in/status/2097658000651718847",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Algotest 日本 導入",
+   "results": [
+    "https://www.firstcvc.jp/global/algotest.in",
+    "https://tradingtoolsdirectory.com/tools/algotest/",
+    "https://algotest.in/",
+    "https://webcatalog.io/ja/apps/algotest",
+    "https://huntscreens.com/ja/products/algotest",
+    "https://prtimes.jp/main/html/rd/p/000000015.000169742.html",
+    "https://www.sankei.com/article/20261008-J77JF4PUWRM7DMODADRWHKIOFM/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Algotest 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://algotester.com/",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://chigai-hikaku.com/?p=36920",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://intertekjp.com/",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Algotest Japan",
+   "results": [
+    "https://tradingtoolsdirectory.com/tools/algotest/",
+    "https://algotest.in/",
+    "https://algotester.com/",
+    "https://algotest.online/",
+    "https://algotest.in/blog/algo-trading-edge/",
+    "https://algotest.in/discretionary",
+    "https://www.algotests.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Algotest manufacturing customer case study",
+   "results": [
+    "https://cynyassy.github.io/projects/algotest.html",
+    "https://yasinjunet.com/case-studies/algotest/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://algotest.in/forum/d/296-customer-care-number",
+    "https://www.casestudies.com/",
+    "https://www.algotest.in/forum/t/general",
+    "https://www.algo.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Algotest white label OR reseller OR partner program",
+   "results": [
+    "https://www.canva.com/partners/reseller/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.ibm.com/partnerplus",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.nutanix.com/partners/resellers",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Algotest founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/507142-36",
+    "https://getlatka.com/companies/algotest.in",
+    "https://tracxn.com/d/companies/algotest/__y-C5IoZb7HNH_ADpxbZYhbAfbiwxpHCQlF_5jwoHz_A",
+    "https://inc42.com/company/algotest/",
+    "https://seedtable.com/companies/algotest",
+    "https://inc42.com/company/algotest/financials/",
+    "https://www.extruct.ai/hub/algotest-in-funding/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Algotest",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/urumaicizhi",
+    "https://note.com/nice_falcon1638",
+    "https://note.com/dashboard",
+    "https://note.com/akasakaakino",
+    "https://note.com/as_joekun/n/n1685b6d5df77",
+    "https://note.com/take1029tomar/n/necbf91c49751"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Algotest",
+   "results": [
+    "https://x.com/algotest_in",
+    "https://x.com/AlgoTest",
+    "https://x.com/AlgoTest_in/status/2097658000651718847",
+    "https://x.com/AlgoTest_in/status/2102059175346123127",
+    "https://x.com/AlgoTest_in/status/2069382482437542097",
+    "https://x.com/hashtag/algotest",
+    "https://x.com/AlgoTest_in/status/2038858852758945984"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Algotest",
+   "results": [
+    "https://in.linkedin.com/company/algotest",
+    "https://in.linkedin.com/in/1220atul",
+    "https://www.linkedin.com/company/algotex",
+    "https://www.linkedin.com/pub/dir/ALGO/TEST",
+    "https://in.linkedin.com/jobs/view/founding-frontend-engineer-reactjs-at-algotest-yc-s22-4457963178",
+    "https://in.linkedin.com/in/saumyasingh07",
+    "https://in.linkedin.com/in/divvy-gala-a6513b1bb"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Algotest",
+   "results": [
+    "https://www.facebook.com/AlgoTestIndia/",
+    "https://www.facebook.com/p/AlgoTest-100067555046096/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/algotest-connect-zerodha-broker/",
+    "https://www.facebook.com/AlgoTestIndia/videos/1067463212274343/",
+    "https://www.facebook.com/AlgoTestIndia/videos/5-july-access-crypto-algo-trading-masterclass/2767692050269389/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Algotest note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://in.linkedin.com/in/chintan-singh-jaggi-65464137",
+    "https://www.cbinsights.com/company/algotest",
+    "https://algo-note.co.jp/company",
+    "https://www.cbinsights.com/company/algotest/people",
+    "https://x.com/AlgoTest_in/status/2097658000651718847",
+    "https://algotradingmap.com/firms/algotest"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Algotest X 投稿",
+   "results": [
+    "https://x.com/AlgoTest",
+    "https://x.com/algotest_in",
+    "https://x.com/AlgoTest_in/status/2097658000651718847",
+    "https://algotest.in/",
+    "https://algotester.com/",
+    "https://x.com/Shannu__07/status/2079163993412043092",
+    "https://t.me/AlgoTest_Crypto_x"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部34頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部34頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部34頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部34頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部34頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部34頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部34頁・検索12回）"
+ }
+}

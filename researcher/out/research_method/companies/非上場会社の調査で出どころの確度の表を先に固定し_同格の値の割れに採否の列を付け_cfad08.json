@@ -8,38 +8,78 @@
  ],
  "context": "手法・企業調査",
  "kind": "market",
- "researched_at": "2026-11-09T19:27:38.888758+00:00",
+ "researched_at": "2026-12-01T07:30:15.813203+00:00",
  "evidence": {},
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/bloomo_economics/n/ncd864eb73506",
+    "url": "https://www.niterragroup.com/ir/stocks_bonds/analyst_coverage.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/itlawyer/n/nc19c68acbc52",
+    "url": "https://www.marr.jp/genre/other/pr/entry/62541",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.nomuraholdings.com/jp/services/global_research/zaikai/news20180401102894.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saa.or.jp/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/hanei_kabulabo/n/nf86d2741690e",
+    "url": "https://www.nri.com/jp/knowledge/publication/kinyu_itf_201609/files/itf_201609_3.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.fsa.go.jp/singi/singi_kigyou/gijiroku/soukai/20120417.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/nus_cpa/n/n537f048fe885",
+    "url": "https://www.jsda.or.jp/about/kaigi/chousa/JCMF/takahashironbun5.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.jardis.org/publications/cdr/14/cdr-14-article2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nikkei.com/article/DGXZQOUB164H60W6A111C2000000/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kyoki_labo/n/na1f6d6b90e9b",
+    "url": "https://www.nomura.co.jp/wealthstyle/article/0150/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/regal_gerbil9620/n/n02a8295d3bb7",
+    "url": "https://www.saa.or.jp/ethics/pdf/kiritsuanalystreport.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://note.com/nakanoam/n/nc638baf1b1d1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nomura-am.co.jp/market/report/invest/pdf/326.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jpx.co.jp/corporate/news/news-releases/1020/20260812-01.html",
     "status": "ok",
     "method": "http"
    },
@@ -49,44 +89,44 @@
     "method": "http"
    },
    {
-    "url": "https://bbc-tokyo.com/2026/09/12/hijoujou-kabushiki-junshisan-kagaku/",
+    "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/index.htm",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://tax-ms.jp/zaisannhyoukatuutati-179-189-7/",
+    "url": "https://tax.prime-partners.co.jp/hijojo-kabushiki-hyoka-meisaisho/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://inukai-cpa-tax-media.com/column/unlisted-shares-tax-fair-value/",
+    "url": "https://templ.minoria.jp/jishakabu-hyoka-gaisan-excel/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://taxjudge.com/2026/07/19/ipo-unlisted-stock-valuation/",
+    "url": "https://www.dir.co.jp/report/research/law-research/securities/20161021_011341.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.pictet.co.jp/investment-information/market/deep-insight/20240130.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://kmp.or.jp/jishakabu-hyoka-minaoshi-yushikisha-kaigi/",
+    "url": "https://www.saa.or.jp/learning/journal/each_title/2022/06.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://souzokusoudan-bengoshi.com/column-unlistedstock-tax02/",
+    "url": "https://note.com/nakanoam/n/nafb26eef1ed8",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.pwc.com/jp/ja/knowledge/news/tax-estate-taxation/eth-20260526.html",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://mise-tax.com/2026/08/31/unlisted-stock-valuation-reform/",
+    "url": "https://www.nishi.or.jp/kurashi/gomi/shisetsu/seibuc/syokyaku_sentei.files/gijututaiwa_kaitou_kouhyou.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
     "url": "https://otemachiprep.com/pe-040-fair-value-ipev/",
@@ -94,14 +134,34 @@
     "method": "http"
    },
    {
-    "url": "https://taxjudge.com/2026/06/21/kaisha-kibo-hantei-shinshakuritsu/",
+    "url": "https://case.fiu.edu/writingcenter/online-resources/_assets/synthesis-matrix-2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://my.cgu.edu/writing-rhetoric/wp-content/uploads/sites/9/2021/11/CGU-CWR-Developing-Using-Source-Matrices.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.brandeis.edu/writing-program/resources/faculty/handouts/matrix-method-literature-reviews.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.atlasworkspace.ai/blog/synthesis-matrix-generator",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://prust.jp/column/unlisted-share-valuation-methods/",
+    "url": "https://www.scribelabwriter.com/blog/the-synthesis-matrix-in-doctoral-research-structure-method-and-application",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://www.johncabot.edu/academics/files/source-evaluation-matrix.pdf",
+    "status": "ok",
+    "method": "pdf"
    }
   ]
  },
@@ -109,115 +169,125 @@
   {
    "query": "非上場会社の調査で出どころの確度の表を先に固定し、同格の値の割れに採否の列を付ける実務（投資家・アナリストの手順書） site:note.com",
    "results": [
-    "https://note.com/bloomo_economics/n/ncd864eb73506",
-    "https://note.com/itlawyer/n/nc19c68acbc52",
-    "https://note.com/hanei_kabulabo/n/nf86d2741690e",
-    "https://note.com/nus_cpa/n/n537f048fe885",
-    "https://note.com/kyoki_labo/n/na1f6d6b90e9b",
-    "https://note.com/regal_gerbil9620/n/n02a8295d3bb7",
-    "https://note.com/modern_broom713/n/nb04999dcc689"
+    "https://www.niterragroup.com/ir/stocks_bonds/analyst_coverage.html",
+    "https://www.marr.jp/genre/other/pr/entry/62541",
+    "https://www.nomuraholdings.com/jp/services/global_research/zaikai/news20180401102894.html",
+    "https://www.saa.or.jp/",
+    "https://www.nri.com/jp/knowledge/publication/kinyu_itf_201609/files/itf_201609_3.pdf",
+    "https://www.fsa.go.jp/singi/singi_kigyou/gijiroku/soukai/20120417.html",
+    "https://da.lib.kobe-u.ac.jp/da/kernel/81008478/81008478.pdf",
+    "http://www.jardis.org/publications/cdr/14/cdr-14-article2.pdf",
+    "https://www.jsda.or.jp/houdou/kaiken/files/160921shiryou1-2.pdf"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "非上場会社の調査で出どころの確度の表を先に固定し、同格の値の割れに採否の列を付ける実務（投資家・アナリストの手順書） note",
    "results": [
-    "https://bbc-tokyo.com/2026/09/18/hijoujou-kabushiki-hyoka-meisaisho-kakikata/",
-    "https://bbc-tokyo.com/2026/09/12/hijoujou-kabushiki-junshisan-kagaku/",
-    "https://tax-ms.jp/zaisannhyoukatuutati-179-189-7/",
-    "https://inukai-cpa-tax-media.com/column/unlisted-shares-tax-fair-value/",
-    "https://taxjudge.com/2026/07/19/ipo-unlisted-stock-valuation/",
-    "https://kmp.or.jp/jishakabu-hyoka-minaoshi-yushikisha-kaigi/",
-    "https://prust.jp/column/unlisted-share-valuation-methods/"
+    "https://www.jsda.or.jp/about/kaigi/chousa/JCMF/takahashironbun5.pdf",
+    "https://www.nri.com/jp/knowledge/publication/kinyu_itf_201609/files/itf_201609_3.pdf",
+    "http://www.jardis.org/publications/cdr/14/cdr-14-article2.pdf",
+    "https://www.nikkei.com/article/DGXZQOUB164H60W6A111C2000000/",
+    "https://www.nomura.co.jp/wealthstyle/article/0150/",
+    "https://www.saa.or.jp/ethics/pdf/kiritsuanalystreport.pdf",
+    "https://note.com/nakanoam/n/nc638baf1b1d1",
+    "https://www.nomura-am.co.jp/market/report/invest/pdf/326.pdf",
+    "https://www.jpx.co.jp/corporate/news/news-releases/1020/20260812-01.html"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "非上場会社の調査で出どころの確度の表を先に固定し、同格の値の割れに採否の列を付ける実務（投資家・アナリストの手順書） やり方",
    "results": [
-    "https://bbc-tokyo.com/2026/09/18/hijoujou-kabushiki-hyoka-meisaisho-kakikata/",
-    "https://bbc-tokyo.com/2026/09/12/hijoujou-kabushiki-junshisan-kagaku/",
-    "https://tax-ms.jp/zaisannhyoukatuutati-179-189-7/",
-    "https://kmp.or.jp/jishakabu-hyoka-minaoshi-yushikisha-kaigi/",
-    "https://souzokusoudan-bengoshi.com/column-unlistedstock-tax02/",
-    "https://www.pwc.com/jp/ja/knowledge/news/tax-estate-taxation/eth-20260526.html",
-    "https://mise-tax.com/2026/08/31/unlisted-stock-valuation-reform/"
+    "https://www.jsda.or.jp/about/kaigi/chousa/JCMF/takahashironbun5.pdf",
+    "https://www.nri.com/jp/knowledge/publication/kinyu_itf_201609/files/itf_201609_3.pdf",
+    "http://www.jardis.org/publications/cdr/14/cdr-14-article2.pdf",
+    "https://www.nikkei.com/article/DGXZQOUB164H60W6A111C2000000/",
+    "https://www.nomura.co.jp/wealthstyle/article/0150/",
+    "https://www.saa.or.jp/ethics/pdf/kiritsuanalystreport.pdf",
+    "https://note.com/nakanoam/n/nc638baf1b1d1",
+    "https://www.nomura-am.co.jp/market/report/invest/pdf/326.pdf",
+    "https://www.jpx.co.jp/corporate/news/news-releases/1020/20260812-01.html",
+    "https://bbc-tokyo.com/2026/09/18/hijoujou-kabushiki-hyoka-meisaisho-kakikata/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "非上場会社の調査で出どころの確度の表を先に固定し、同格の値の割れに採否の列を付ける実務（投資家・アナリストの手順書） 事例",
    "results": [
-    "https://bbc-tokyo.com/2026/09/18/hijoujou-kabushiki-hyoka-meisaisho-kakikata/",
-    "https://bbc-tokyo.com/2026/09/12/hijoujou-kabushiki-junshisan-kagaku/",
-    "https://tax-ms.jp/zaisannhyoukatuutati-179-189-7/",
-    "https://otemachiprep.com/pe-040-fair-value-ipev/",
-    "https://taxjudge.com/2026/06/21/kaisha-kibo-hantei-shinshakuritsu/",
-    "https://inukai-cpa-tax-media.com/column/unlisted-shares-tax-fair-value/",
-    "https://prust.jp/column/unlisted-share-valuation-methods/"
+    "https://www.jsda.or.jp/about/kaigi/chousa/JCMF/takahashironbun5.pdf",
+    "https://www.dir.co.jp/report/research/law-research/securities/20161021_011341.pdf",
+    "https://www.pictet.co.jp/investment-information/market/deep-insight/20240130.html",
+    "https://www.nri.com/jp/knowledge/publication/kinyu_itf_201609/files/itf_201609_3.pdf",
+    "https://www.saa.or.jp/learning/journal/each_title/2022/06.html",
+    "http://www.jardis.org/publications/cdr/14/cdr-14-article2.pdf",
+    "https://note.com/nakanoam/n/nafb26eef1ed8",
+    "https://www.nikkei.com/article/DGXZQOUB164H60W6A111C2000000/",
+    "https://www.nishi.or.jp/kurashi/gomi/shisetsu/seibuc/syokyaku_sentei.files/gijututaiwa_kaitou_kouhyou.pdf",
+    "https://otemachiprep.com/pe-040-fair-value-ipev/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "private company research source matrix confidence levels conflicting sources adoption judgment",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://case.fiu.edu/writingcenter/online-resources/_assets/synthesis-matrix-2.pdf",
+    "https://my.cgu.edu/writing-rhetoric/wp-content/uploads/sites/9/2021/11/CGU-CWR-Developing-Using-Source-Matrices.pdf",
+    "https://www.brandeis.edu/writing-program/resources/faculty/handouts/matrix-method-literature-reviews.html",
+    "https://www.atlasworkspace.ai/blog/synthesis-matrix-generator",
+    "https://www.scribelabwriter.com/blog/the-synthesis-matrix-in-doctoral-research-structure-method-and-application",
+    "https://www.johncabot.edu/academics/files/source-evaluation-matrix.pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8816392/",
+    "https://www.sciencedirect.com/science/article/pii/S0963868724000672",
+    "https://otio.ai/blog/how-to-build-an-evidence-matrix-multiple-sources",
+    "https://databasein.com/insights/company-research-methods"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
   },
   {
    "query": "site:note.com 非上場会社の調査で出どころの確度の表を先に固定し、同格の値の割れに採否の列を付ける実務（投資家・アナリストの手順書）",
    "results": [
-    "https://note.com/hirokimiyano/n/nf56f7e6de1a5",
     "https://note.com/nus_cpa/n/n537f048fe885",
-    "https://note.com/ngraph/n/ndff4e080a926",
-    "https://note.com/bloomo_economics/n/ncd864eb73506",
+    "https://note.com/hirokimiyano/n/nf56f7e6de1a5",
+    "https://note.com/ngtlegal/n/n37dc210a553d",
     "https://note.com/hanei_kabulabo/n/nf86d2741690e",
-    "https://note.com/regal_gerbil9620/n/n02a8295d3bb7",
-    "https://note.com/kyoki_labo/n/n7a54dbfff94e"
+    "https://note.com/bloomo_economics/n/ncd864eb73506",
+    "https://note.com/hanei_kabulabo/n/n4a1b297ca7c2",
+    "https://note.com/itlawyer/n/nc19c68acbc52"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
    "query": "site:x.com 非上場会社の調査で出どころの確度の表を先に固定し、同格の値の割れに採否の列を付ける実務（投資家・アナリストの手順書）",
    "results": [
-    "https://x.com/satsukikatayama/status/2107460032245985397",
-    "https://x.com/PwC_Japan/status/2115949357208138036",
-    "https://x.com/alyoltudesuyo/status/2098757118371446953",
+    "https://x.com/AlphaSeeker_jp/status/2091769977842098678",
+    "https://x.com/dataneko_invest/status/2103682219940143506",
+    "https://x.com/ymorii47/status/2121255611702677940",
     "https://x.com/realKYSG/status/2088280823783100698",
-    "https://x.com/nmn_kio/status/2097639388482342956",
-    "https://x.com/Sokichi_Hoshino/status/2112826221335662699",
-    "https://x.com/dataneko_invest/status/2103682219940143506"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:linkedin.com 非上場会社の調査で出どころの確度の表を先に固定し、同格の値の割れに採否の列を付ける実務（投資家・アナリストの手順書）",
-   "results": [
-    "https://jp.linkedin.com/directory/articles",
-    "https://jp.linkedin.com/pulse/学びの窓-72-確度と精度-誠一郎-眞部-xxr7c",
-    "https://www.linkedin.com/feed/update/urn:li:activity:7006916466314805248/",
-    "https://jp.linkedin.com/company/ipo-todoroki",
-    "https://jp.linkedin.com/pulse/韓国における企業信用調査-hiroyuki-nakamura",
-    "https://www.linkedin.com/posts/tanveer-ulhaq_mylan-nashik-form-483-observations-data-activity-7468124265662316544-KSoV",
-    "https://jp.linkedin.com/posts/yoshihiroenami_配当金を出すときに忘れがちな注意点３選-非上場会社で社長兼株主だと自由に配当を-activity-7378367978544951296-VT1m"
+    "https://x.com/junyatanimoto/status/2114221506805002252",
+    "https://x.com/PwC_Japan/status/2115949357208138036",
+    "https://x.com/kazuOMG19/status/2107989520906076369"
    ],
    "engines": [
     "ddgs:google"
@@ -225,78 +295,94 @@
    "n_hits": 7
   },
   {
-   "query": "site:facebook.com 非上場会社の調査で出どころの確度の表を先に固定し、同格の値の割れに採否の列を付ける実務（投資家・アナリストの手順書）",
+   "query": "site:linkedin.com 非上場会社の調査で出どころの確度の表を先に固定し、同格の値の割れに採否の列を付ける実務（投資家・アナリストの手順書）",
    "results": [
-    "https://www.facebook.com/excel.sozoku/posts/上場株式の評価明細書をエクセルで作成するシステムファイルが完成しました-単純なテンプレートですので無料で公開しております私のhpに無料版をアップしてありますので/2998721613507803/",
-    "https://www.facebook.com/shikihojp/posts/専門家も活用する増益確度の高い企業を探し出す方法-アクルアル比率を使った銘柄選別術①-有料会員限定記事です-会社四季報オンライン/771177714255061/",
-    "https://www.facebook.com/motokokuzei/posts/類似業種比準方式の非経常な利益金額に関する判例固定資産売却益でも該当しない場合がありますあくまでも実態に応じて非経常かどうかを判断しなければなりませんただ問題の/2070546889739605/",
-    "https://www.facebook.com/reel/1509965053034463/",
-    "https://www.facebook.com/tsrnet/posts/上場したい企業は全国2667社前回調査より大幅増東京商工リサーチtsrが保有する企業データベースからipo新規株式公開の予定や意向がある企業が全国で2667社あ/1692899832013446/",
-    "https://www.facebook.com/JAFCO.PR/photos/投資調査レポート公開-コンテンツ業界の起業家が知っておくべき競争環境動画ゲーム音楽書籍を中心に業界動向と直近10年間に上場した企業の特徴等について70ページに渡/952937693510721/",
-    "https://www.facebook.com/funaisoken/videos/100億企業に導く10の羅針盤-無料ダウンロード/3403579636476773/"
+    "https://de.linkedin.com/company/tso-deutschland",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7006916466314805248/",
+    "https://jp.linkedin.com/pulse/学びの窓-72-確度と精度-誠一郎-眞部-xxr7c",
+    "https://uk.linkedin.com/in/niki-karavitaki-5033643b5",
+    "https://jp.linkedin.com/posts/好征-長瀬-4597b8369_目標を紙に書けば叶うは本当か3の調査の出どころと経営でゴールを置く場所-activity-7530789951878377473-Clxb",
+    "https://jp.linkedin.com/posts/宏徳-高木-69a109108_経営分析の業界平均はaiに聞かずに自分で取ってくる-顧問先との面談を受-activity-7532233063951388672-mWSv",
+    "https://www.linkedin.com/posts/enmus-aitani_資金調達の確度を高める方法⑤-⑤周辺状況の調査をやってみる-創業の動機をアピール-activity-7004369571642052608-mZQL"
    ],
    "engines": [
     "ddgs:bing"
    ],
    "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 非上場会社の調査で出どころの確度の表を先に固定し、同格の値の割れに採否の列を付ける実務（投資家・アナリストの手順書）",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "非上場会社の調査で出どころの確度の表を先に固定し、同格の値の割れに採否の列を付ける実務（投資家・アナリストの手順書） note 社長",
    "results": [
-    "https://bbc-tokyo.com/2026/09/18/hijoujou-kabushiki-hyoka-meisaisho-kakikata/",
-    "https://bbc-tokyo.com/2026/09/12/hijoujou-kabushiki-junshisan-kagaku/",
-    "https://tax-ms.jp/zaisannhyoukatuutati-179-189-7/",
-    "https://otemachiprep.com/pe-040-fair-value-ipev/",
-    "https://taxjudge.com/2026/07/19/ipo-unlisted-stock-valuation/",
-    "https://inukai-cpa-tax-media.com/column/unlisted-shares-tax-fair-value/",
-    "https://kmp.or.jp/jishakabu-hyoka-minaoshi-yushikisha-kaigi/"
+    "https://www.jsda.or.jp/about/kaigi/chousa/JCMF/takahashironbun5.pdf",
+    "https://www.dir.co.jp/report/research/law-research/securities/20161021_011341.pdf",
+    "https://www.nri.com/jp/knowledge/publication/kinyu_itf_201609/files/itf_201609_3.pdf",
+    "https://www.saa.or.jp/learning/journal/each_title/2022/06.html",
+    "https://www.pictet.co.jp/investment-information/market/deep-insight/20240130.html",
+    "http://www.jardis.org/publications/cdr/14/cdr-14-article2.pdf",
+    "https://www.nikkei.com/article/DGXZQOUB164H60W6A111C2000000/",
+    "https://note.com/nakanoam/n/nafb26eef1ed8",
+    "https://www.nomura.co.jp/wealthstyle/article/0150/"
    ],
    "engines": [
-    "ddgs:bing"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "非上場会社の調査で出どころの確度の表を先に固定し、同格の値の割れに採否の列を付ける実務（投資家・アナリストの手順書） X 投稿",
    "results": [
-    "https://tax-ms.jp/zaisannhyoukatuutati-179-189-7/",
-    "https://taxjudge.com/2026/07/19/ipo-unlisted-stock-valuation/",
-    "https://otemachiprep.com/pe-040-fair-value-ipev/",
-    "https://inukai-cpa-tax-media.com/column/unlisted-shares-tax-fair-value/",
-    "https://prime-partners.co.jp/「市場価格のない株式等」の会計処理と減損判定/",
-    "https://www.mt-tax.com/tax-news-150/",
-    "https://bbc-tokyo.com/2026/09/18/hijoujou-kabushiki-hyoka-meisaisho-kakikata/"
+    "https://www.jsda.or.jp/about/kaigi/chousa/JCMF/takahashironbun5.pdf",
+    "https://www.nri.com/jp/knowledge/publication/kinyu_itf_201609/files/itf_201609_3.pdf",
+    "http://www.jardis.org/publications/cdr/14/cdr-14-article2.pdf",
+    "https://www.nikkei.com/article/DGXZQOUB164H60W6A111C2000000/",
+    "https://www.nomura.co.jp/wealthstyle/article/0150/",
+    "https://www.saa.or.jp/ethics/pdf/kiritsuanalystreport.pdf",
+    "https://note.com/nakanoam/n/nc638baf1b1d1",
+    "https://www.nomura-am.co.jp/market/report/invest/pdf/326.pdf",
+    "https://www.jpx.co.jp/corporate/news/news-releases/1020/20260812-01.html",
+    "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/index.htm"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "private company research source matrix confidence levels conflicting sources adoption judgment site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/advice/3/your-research-sources-give-conflicting-data-how-zcqac",
-    "https://www.linkedin.com/advice/0/youre-faced-conflicting-data-sources-during-research-analysis-llsuf",
-    "https://pe.linkedin.com/advice/0/youre-midst-complex-research-study-how-do-you-make-sense-g6lef",
-    "https://pe.linkedin.com/advice/1/youre-faced-conflicting-data-sources-how-do-qj7je",
-    "https://www.linkedin.com/advice/1/youre-faced-conflicting-data-sources-market-research-tsjaf",
-    "https://www.linkedin.com/advice/0/youre-faced-conflicting-data-from-multiple-sources-g8h8c",
-    "https://www.linkedin.com/advice/1/youre-navigating-conflicting-data-sources-your-research-2694c"
+    "https://www.linkedin.com/in/nitish-shrivastava",
+    "https://www.linkedin.com/in/neelima-verma-data-science",
+    "https://www.linkedin.com/pulse/ai-news-week-44-anthropic-files-go-public-experts-lukauskas-phd-esnqf",
+    "https://www.linkedin.com/posts/jasonmoccia_learning-about-ai-shouldnt-feel-overwhelming-activity-7402693286232227842-KPwc",
+    "https://www.linkedin.com/in/gary-frazier-215995",
+    "https://www.linkedin.com/in/timmy-wong",
+    "https://www.linkedin.com/in/lilimlau",
+    "https://www.linkedin.com/in/sifanliu",
+    "https://www.linkedin.com/in/punitkhanolkar",
+    "https://www.linkedin.com/in/mark-zandi-667086350"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   }
  ],
  "missing": {
-  "手順・やり方": "記載なし（読んだ18頁・検索12回）",
-  "突き合わせ・推定": "記載なし（読んだ18頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ18頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ18頁・検索12回）",
-  "実例": "記載なし（読んだ18頁・検索12回）"
+  "手順・やり方": "記載なし（読んだ30頁・検索12回）",
+  "突き合わせ・推定": "記載なし（読んだ30頁・検索12回）",
+  "一次情報の探し方": "記載なし（読んだ30頁・検索12回）",
+  "失敗・落とし穴": "記載なし（読んだ30頁・検索12回）",
+  "実例": "記載なし（読んだ30頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 4,
+ "runs": 5,
  "first_researched_at": "2026-11-08T12:04:46.166152+00:00"
 }

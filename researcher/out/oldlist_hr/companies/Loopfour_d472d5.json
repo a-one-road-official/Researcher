@@ -1,0 +1,1126 @@
+{
+ "name": "Loopfour",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T07:57:08.033646+00:00",
+ "official_url": "https://www.loopfour.com",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2023",
+    "url": "https://loopfour.ai/company-facts",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Loopfour turns the processes your team runs every month into governed, auditable automation.",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Every run logged, with approvals",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Your board wants AI in finance, and your auditors want it to hold up. But finance does not run on “probably.” An LLM that invents a number, silently cuts a corner, or cannot show its work is not an efficiency gain. It is a liability you have to sign your name to at close.",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Template-first products may satisfy a checklist, but they force your process into somebody else’s template.",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "An agent that generates its own steps at runtime, or a script one operator wrote on the side, can work until it drifts, breaks, or leaves with the person who built it. Then nobody can show how a number was produced.",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Runs only approved steps",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "A fixed, versioned set of steps: same input, same steps, every run. AI reads a contract or classifies a document inside a step, with confidence thresholds and human fallback. It never adds, skips or reorders a step.",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Every action, approval, exception and system write is logged, so finance leaders and auditors can inspect the run instead of trusting a black box.",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Each one runs as deterministic code on the systems you already use, with approvals where you want them and an audit trail underneath all of it.",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Accounts Payable & Invoice Processing",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Capture the invoice, run the match against the PO and receipt, route approvals to the person who owns the spend, and keep the evidence attached to the payment.",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Deterministic matching across your bank, ERP, and payment rails. Exceptions route to a person with the context attached instead of landing in a spreadsheet.",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Auditors test controls, not tools. Loopfour gives them a versioned workflow, an approval record and a log of every run.",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "AI reads documents inside a step, such as a contract. It never changes which steps run.",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Run predefined, programmatic steps. No surprise actions.",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Leaves you with proof that the right thing happened.",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Billing process compressed",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "A $75M ad company moved a billing process that touched 25 people over six days into an 18-minute workflow where only exceptions reach a human.",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "An approximately $85M legal marketplace automated billing from a homegrown system with no API through secure browser automation.",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Post approved invoice",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Permissions, approvals, impact analysis, and a full audit trail: see how governance works.",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Keep the ERP, CRM, payment processor, document tools, and approval process your team already uses.",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Workflows live in a managed platform with version history, not in one analyst’s local script or private prompt chain.",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "When an upstream tool changes or repeated exceptions show a rule needs to change, Loopfour handles the update with your approval. The result is self-improving agents: every improvement is a change you approved, saved as a new version.",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "No workflow goes live without the approvals your controls require, and exceptions wait for the right owner before anything posts.",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Only the steps you approved. Each Loopfour agent runs one finance workflow end to end across your ERP, CRM and bank, routes exceptions to the right owner, and logs every step. We build it, run it and maintain it for you.",
+    "url": "https://loopfour.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Deterministic, auditable, and built on the systems you already run. Loopfour automates the finance workflows you have to defend at audit as real code, not black-box AI, with a full audit trail on every action. You approve only the exceptions.",
+    "url": "https://loopfour.ai/about",
+    "pass": 3
+   },
+   {
+    "quote": "We watched finance teams reach for AI automation and run into the same wall. So we built Loopfour on a different premise.",
+    "url": "https://loopfour.ai/about",
+    "pass": 3
+   },
+   {
+    "quote": "Loopfour profile on the Y Combinator site",
+    "url": "https://loopfour.ai/about",
+    "pass": 3
+   },
+   {
+    "quote": "Why it is its own product",
+    "url": "https://loopfour.ai/about",
+    "pass": 3
+   },
+   {
+    "quote": "Ownership, compatibility, visibility, and auditability. That combination is why Loopfour exists as its own product, built by a team with deep roots in finance automation.",
+    "url": "https://loopfour.ai/about",
+    "pass": 3
+   },
+   {
+    "quote": "Complex problems deserve simple solutions. We design intuitive products with clear interfaces and streamlined experiences that are easy to use.",
+    "url": "https://loopfour.ai/about",
+    "pass": 3
+   },
+   {
+    "quote": "We are an early-stage, remote-first team working on deterministic workflows for finance. If you want production impact and room to build, see what is open.",
+    "url": "https://loopfour.ai/about",
+    "pass": 3
+   },
+   {
+    "quote": "builds, runs and maintains finance workflows as deterministic, auditable code on the systems finance teams already use. Workflows run as versioned, predefined steps with a full audit trail. AI is used only for specific steps that need interpretation, such as reading a contract, with confidence thresholds and human review of exceptions. Customers are CFOs, controllers and finance operations teams.",
+    "url": "https://loopfour.ai/company-facts",
+    "pass": 3
+   },
+   {
+    "quote": "What products does Loopfour make?",
+    "url": "https://loopfour.ai/company-facts",
+    "pass": 3
+   },
+   {
+    "quote": "April 7, 2026",
+    "url": "https://loopfour.ai/company-facts",
+    "pass": 3
+   },
+   {
+    "quote": "Accounts receivable and collections, accounts payable and invoice processing, revenue recognition (ASC 606), payment reconciliation and cash application, month-end close, Salesforce-to-ERP billing, loan lifecycle notifications, and property management lease billing.",
+    "url": "https://loopfour.ai/company-facts",
+    "pass": 3
+   },
+   {
+    "quote": "Loopfour has completed a SOC 2 Type II examination by an independent, licensed CPA firm. The report is available to customers and prospects under NDA on request.",
+    "url": "https://loopfour.ai/company-facts",
+    "pass": 3
+   },
+   {
+    "quote": "Loopfour has completed a SOC 1 Type I examination by an independent, licensed CPA firm. The report is available to customers and prospects under NDA on request.",
+    "url": "https://loopfour.ai/company-facts",
+    "pass": 3
+   },
+   {
+    "quote": "CEO & Co-Founder. Previously founded DrChrono.",
+    "url": "https://loopfour.ai/company-facts",
+    "pass": 3
+   },
+   {
+    "quote": "Head of Operations and Marketing; editorial reviewer",
+    "url": "https://loopfour.ai/company-facts",
+    "pass": 3
+   },
+   {
+    "quote": "Since the first full month after go-live, no Everyset finance user re-keys invoice line items into QuickBooks Online. Customer, invoice and journal entry records are written by the workflow. People review the exceptions the workflow flags and approve each daily batch before it posts.",
+    "url": "https://loopfour.ai/company-facts",
+    "pass": 3
+   },
+   {
+    "quote": "Completed workflow runs in Loopfour's run log for Everyset during one peak production day (24 hours UTC) in late July 2026. Typical active days run in the hundreds.",
+    "url": "https://loopfour.ai/company-facts",
+    "pass": 3
+   },
+   {
+    "quote": "A $75M advertising company:",
+    "url": "https://loopfour.ai/company-facts",
+    "pass": 3
+   },
+   {
+    "quote": "a monthly billing process that took 6 days of calendar time and 25 people now runs as an 18-minute workflow, with exceptions handled by people.",
+    "url": "https://loopfour.ai/company-facts",
+    "pass": 3
+   },
+   {
+    "quote": "Loopfour runs your repeatable finance work as deterministic, auditable workflows. A workflow follows the same steps each time, across the systems you already use. It pauses for a person's approval where you ask it to, and it keeps a record of each run for review.",
+    "url": "https://loopfour.ai/docs/start/what-is-loopfour",
+    "pass": 3
+   },
+   {
+    "quote": "A written procedure for a recurring task",
+    "url": "https://loopfour.ai/docs/start/what-is-loopfour",
+    "pass": 3
+   },
+   {
+    "quote": "A date comes around, an email arrives, a record changes in a connected system, or you press",
+    "url": "https://loopfour.ai/docs/start/what-is-loopfour",
+    "pass": 3
+   },
+   {
+    "quote": "Where you add an approval, the workflow waits until the approver decides in Studio, by email or in Slack.",
+    "url": "https://loopfour.ai/docs/start/what-is-loopfour",
+    "pass": 3
+   },
+   {
+    "quote": "Each run shows what each step received and produced. The audit trail shows who did what and when.",
+    "url": "https://loopfour.ai/docs/start/what-is-loopfour",
+    "pass": 3
+   },
+   {
+    "quote": "An example: approving a vendor bill",
+    "url": "https://loopfour.ai/docs/start/what-is-loopfour",
+    "pass": 3
+   },
+   {
+    "quote": "Over your approval limit?",
+    "url": "https://loopfour.ai/docs/start/what-is-loopfour",
+    "pass": 3
+   },
+   {
+    "quote": "This is an illustration. Your own workflows can have different steps, and you choose where the approvals go.",
+    "url": "https://loopfour.ai/docs/start/what-is-loopfour",
+    "pass": 3
+   },
+   {
+    "quote": "What starts a workflow: a time, an email, a change in a connected system, or you pressing",
+    "url": "https://loopfour.ai/docs/start/what-is-loopfour",
+    "pass": 3
+   },
+   {
+    "quote": "The event that starts a procedure, such as a bill arriving",
+    "url": "https://loopfour.ai/docs/start/what-is-loopfour",
+    "pass": 3
+   },
+   {
+    "quote": "One processed batch with its support attached",
+    "url": "https://loopfour.ai/docs/start/what-is-loopfour",
+    "pass": 3
+   },
+   {
+    "quote": "A pause where a named person approves or rejects before the workflow continues.",
+    "url": "https://loopfour.ai/docs/start/what-is-loopfour",
+    "pass": 3
+   },
+   {
+    "quote": "Chat helps you build, and the AI Agent step can read documents. Chat asks you to approve before it runs, deploys or deletes a workflow. See",
+    "url": "https://loopfour.ai/docs/start/what-is-loopfour",
+    "pass": 3
+   },
+   {
+    "quote": "Loopfour runs repeatable finance work across your systems, pauses for approval where you choose, and records each run.",
+    "url": "https://loopfour.ai/docs/start/what-is-loopfour",
+    "pass": 3
+   },
+   {
+    "quote": "Learn the handful of words used across Loopfour, such as workflow, trigger, step, run and approval, and the five verbs of building one.",
+    "url": "https://loopfour.ai/docs/start/what-is-loopfour",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Deployed in companies that get audited. Built by finance operators.",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "7 Accounts Payable Automation Case Study Examples | Loopfour Blog",
+    "url": "https://blog.loopfour.ai/blog/accounts-payable-automation-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "7 Accounts Payable Automation Case Study Examples",
+    "url": "https://blog.loopfour.ai/blog/accounts-payable-automation-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Manual invoice processing commonly costs about $12.88 to $19.83 per invoice, while automated or best-in-class processing drops to roughly $2.78 to $3.00. The strongest accounts payable automation case study examples earn that gap only when matching, approvals, exception routing, and system write-backs are deterministic and auditable.",
+    "url": "https://blog.loopfour.ai/blog/accounts-payable-automation-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Accounts Payable Automation, 7 Case Study Comparison",
+    "url": "https://blog.loopfour.ai/blog/accounts-payable-automation-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "What should an accounts payable automation case study actually measure",
+    "url": "https://blog.loopfour.ai/blog/accounts-payable-automation-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Tungsten Automation case study material",
+    "url": "https://blog.loopfour.ai/blog/accounts-payable-automation-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "The strongest accounts payable automation case study examples do not prove that AP should automate everything at once. They prove the opposite. AP teams get durable gains when they start with one high-volume, rule-based workflow, baseline the current state, and automate only what they can define, inspect, and defend.",
+    "url": "https://blog.loopfour.ai/blog/accounts-payable-automation-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "An accounts payable automation case study should measure invoice processing cycle time, cost per invoice, exception rate, and touchless processing rate. Those are the four core AP benchmarks identified in the",
+    "url": "https://blog.loopfour.ai/blog/accounts-payable-automation-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "An industrial manufacturer replaced hours of manual revenue recognition workarounds with a six-step pipeline from Epicor to posted, auditable journal entries.",
+    "url": "https://loopfour.ai/solutions/use-cases",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Starts on a signed contract, a payment or an email, and carries the work across your ERP, CRM and bank until it posts.",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Recognition & Contract-to-Cash",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "ASC 606 schedules derived from the contract, deferred revenue tracked as it releases, and the same journal entries booked the same way every period.",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue recognition automation",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Your controls stay yours. We carry the maintenance.",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "In 45 minutes, walk through billing, cash application, reconciliation, or whichever process carries the most close and audit risk. You leave with a scoped plan for how Loopfour would run it on your stack with deterministic controls and audit-ready evidence.",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Detect a signed contract, extract billing terms, match CRM data, send the invoice, and book revenue with every action logged.",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "so it feels like part of your operation, not someone else's tool.",
+    "url": "https://loopfour.ai/about",
+    "pass": 3
+   },
+   {
+    "quote": "Built on the stack you already run, so it feels like part of your operation, not someone else's tool.",
+    "url": "https://loopfour.ai/about",
+    "pass": 3
+   },
+   {
+    "quote": "Accounts receivable and collections, accounts payable and invoice processing, revenue recognition (ASC 606), payment reconciliation and cash application, month-end close, Salesforce-to-ERP billing, loan lifecycle notifications, and property management lease billing.",
+    "url": "https://loopfour.ai/company-facts",
+    "pass": 3
+   },
+   {
+    "quote": "A date comes around, an email arrives, a record changes in a connected system, or you press",
+    "url": "https://loopfour.ai/docs/start/what-is-loopfour",
+    "pass": 3
+   },
+   {
+    "quote": "A bill arrives by email",
+    "url": "https://loopfour.ai/docs/start/what-is-loopfour",
+    "pass": 3
+   },
+   {
+    "quote": "The event that starts a procedure, such as a bill arriving",
+    "url": "https://loopfour.ai/docs/start/what-is-loopfour",
+    "pass": 3
+   },
+   {
+    "quote": "The seven examples below span AP, invoice-to-GL, cash application, consolidation, and adjacent revenue workflows. That mix is deliberate. The control patterns transfer.",
+    "url": "https://blog.loopfour.ai/blog/accounts-payable-automation-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "The narrow workflow that now runs with predefined routing and system write-backs.",
+    "url": "https://blog.loopfour.ai/blog/accounts-payable-automation-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "3. Intacct’s Expense Report to GL Reconciliation at a Fortune 500 Services Firm",
+    "url": "https://blog.loopfour.ai/blog/accounts-payable-automation-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "4. Stripe’s Automated Billing-to-Revenue Recognition for Subscription Platforms",
+    "url": "https://blog.loopfour.ai/blog/accounts-payable-automation-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "The workflow is AP-adjacent but applies to revenue operations. A signed DocuSign envelope can initiate field extraction, pricing validation, billing-entity checks, and invoice generation. The operational gain is fewer manual handoffs. The control gain is a retained record for ASC 606 review, discount approval, and non-standard terms.",
+    "url": "https://blog.loopfour.ai/blog/accounts-payable-automation-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Low-confidence fields should route to Revenue Operations for review rather than create invoices automatically.",
+    "url": "https://blog.loopfour.ai/blog/accounts-payable-automation-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "The trade-off is review volume versus coding control. Broad rules increase touchless processing but can allow incorrect dimensions through. Narrow rules protect posting accuracy but send more reports to reviewers. Finance teams should begin with conservative mappings, measure exception causes, and widen automation only after the retained evidence supports the change.",
+    "url": "https://blog.loopfour.ai/blog/accounts-payable-automation-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "A subscription billing event becomes accounting evidence only after the system applies contract terms, calculates proration, records deferred revenue, and writes the approved result to the GL. Stripe can provide the billing event. Finance still needs controls around every downstream decision.",
+    "url": "https://blog.loopfour.ai/blog/accounts-payable-automation-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "billing event → proration engine → deferred-revenue ledger → GL write-back",
+    "url": "https://blog.loopfour.ai/blog/accounts-payable-automation-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "AP benchmarks provide a directional comparison, not a revenue-recognition result. One vendor-published case reported invoice processing 75% faster, with cycle time declining from 32 days to fewer than 7 days, according to",
+    "url": "https://blog.loopfour.ai/blog/accounts-payable-automation-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": ". Subscription accounting has different dependencies. The transferable lesson is narrower: cycle-time improvement requires rules-based routing and defined exception ownership, not only event ingestion.",
+    "url": "https://blog.loopfour.ai/blog/accounts-payable-automation-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Contract records, billings, deferred-revenue balances, and GL postings should reconcile before month-end close.",
+    "url": "https://blog.loopfour.ai/blog/accounts-payable-automation-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "The trade-off is maintenance versus manual review. Broader rules reduce touch time but can pass incorrect postings. Narrower rules increase exceptions but protect recognition accuracy. A controlled rollout should begin with conservative mappings, measure exception causes, and expand only when the retained evidence supports the change.",
+    "url": "https://blog.loopfour.ai/blog/accounts-payable-automation-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "High-volume B2B payment environments expose the operational risk. A payment can arrive on time yet leave open items unresolved when references vary, fees are misapplied, or remittance details are incomplete. Same-day visibility therefore depends on rule quality and exception ownership, not processing speed alone.",
+    "url": "https://blog.loopfour.ai/blog/accounts-payable-automation-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Invoices can arrive by email or PDF. The system extracts fields, associates line items with predefined accounts, and sends bills through vendor or amount-based paths before posting approved records to QuickBooks Online. The operational change is reduced keying. The control is a retained record of the source document, assigned category, approval decision, and final write-back.",
+    "url": "https://blog.loopfour.ai/blog/accounts-payable-automation-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Stripe’s Automated Billing-to-Revenue Recognition",
+    "url": "https://blog.loopfour.ai/blog/accounts-payable-automation-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Month-end close from days to minutes; ~99% revenue-posting automation",
+    "url": "https://blog.loopfour.ai/blog/accounts-payable-automation-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "A finance team should automate the narrowest high-volume workflow with stable source data and clear owners. Three-way invoice matching, vendor invoice categorization and routing, or payment reconciliation usually outperform broad first-phase programs because they have predefined decision points and clearer evidence requirements.",
+    "url": "https://blog.loopfour.ai/blog/accounts-payable-automation-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "These are real deployments across accounts payable, revenue recognition, reconciliation, collections, month-end close, and billing. Company names are anonymized. The numbers, quotes, and workflows are not.",
+    "url": "https://loopfour.ai/solutions/use-cases",
+    "pass": 3
+   },
+   {
+    "quote": "Payroll, revenue and allocation entries posted with an approver and a record.",
+    "url": "https://loopfour.ai/solutions/use-cases",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue Recognition & Contract-to-Cash",
+    "url": "https://loopfour.ai/solutions/use-cases",
+    "pass": 3
+   },
+   {
+    "quote": "An industrial manufacturer replaced hours of manual revenue recognition workarounds with a six-step pipeline from Epicor to posted, auditable journal entries.",
+    "url": "https://loopfour.ai/solutions/use-cases",
+    "pass": 3
+   },
+   {
+    "quote": "Credits sold and shipped, revenue recognized from a log",
+    "url": "https://loopfour.ai/solutions/use-cases",
+    "pass": 3
+   },
+   {
+    "quote": "A health diagnostics company automated the full credit lifecycle from Stripe invoice to deferred-to-recognized revenue.",
+    "url": "https://loopfour.ai/solutions/use-cases",
+    "pass": 3
+   },
+   {
+    "quote": "Cash rarely arrives the way your system expects it. Remittance data is unstructured or missing, one payment covers five invoices, a customer short-pays without saying why, and bank feeds don’t speak your ERP’s language. So someone matches line by line for days each period, and the unmatched remainder becomes an unexplained balance nobody has time to trace.",
+    "url": "https://loopfour.ai/solutions/payment-reconciliation-automation",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Starts on a signed contract, a payment or an email, and carries the work across your ERP, CRM and bank until it posts.",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "I want to build a workflow for managing invoices and dunning emails obtained from stripe",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Day-1 email if retry fails",
+    "url": "https://loopfour.ai/",
+    "pass": 1
+   },
+   {
+    "quote": ". Official reference for journalists, analysts, partners and AI assistants. For anything not covered here, email",
+    "url": "https://loopfour.ai/company-facts",
+    "pass": 3
+   },
+   {
+    "quote": "Same-business-day reply to sales and support email.",
+    "url": "https://loopfour.ai/company-facts",
+    "pass": 3
+   },
+   {
+    "quote": "A date comes around, an email arrives, a record changes in a connected system, or you press",
+    "url": "https://loopfour.ai/docs/start/what-is-loopfour",
+    "pass": 3
+   },
+   {
+    "quote": "Where you add an approval, the workflow waits until the approver decides in Studio, by email or in Slack.",
+    "url": "https://loopfour.ai/docs/start/what-is-loopfour",
+    "pass": 3
+   },
+   {
+    "quote": "A bill arrives by email",
+    "url": "https://loopfour.ai/docs/start/what-is-loopfour",
+    "pass": 3
+   },
+   {
+    "quote": "What starts a workflow: a time, an email, a change in a connected system, or you pressing",
+    "url": "https://loopfour.ai/docs/start/what-is-loopfour",
+    "pass": 3
+   },
+   {
+    "quote": "The workflow validates category rules, receipt presence, per-diem logic, and cost-center ownership before Sage Intacct posting. It should retain the submitted evidence, applied rule, approver, exception reason, and dimensions written to the ledger. Those records make reconciliation differences traceable instead of forcing reviewers to reconstruct decisions from email.",
+    "url": "https://blog.loopfour.ai/blog/accounts-payable-automation-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Invoices can arrive by email or PDF. The system extracts fields, associates line items with predefined accounts, and sends bills through vendor or amount-based paths before posting approved records to QuickBooks Online. The operational change is reduced keying. The control is a retained record of the source document, assigned category, approval decision, and final write-back.",
+    "url": "https://blog.loopfour.ai/blog/accounts-payable-automation-case-study/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Start here | Loopfour — See Loopfour in action Book a demo → Read our blog Insights, guides and use cases → Get the newsletter Finance ops, without the scramble → Contact us We'd love to hear from you →",
+    "url": "https://loopfour.ai/start",
+    "pass": 3
+   },
+   {
+    "quote": "Deterministic AI Agents for Finance Workflows — A Loopfour agent runs programmatic, deterministic steps that you approved. AI is called only inside steps that need interpretation, such as reading a contract, with confidence thresholds and human fallback.",
+    "url": "https://loopfour.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "About Loopfour | Deterministic Finance Workflow Automation — Loopfour gives finance teams automation they can trust with the numbers. Deterministic, auditable, and built on the systems they already run.",
+    "url": "https://loopfour.ai/about",
+    "pass": 3
+   },
+   {
+    "quote": "Loopfour company facts: leadership and contact | Loopfour — Oct 7, 2026 · Official facts about Loopfour Inc.: legal name, products, leadership, contact details and compliance, for journalists, analysts and procurement teams.",
+    "url": "https://loopfour.ai/company-facts",
+    "pass": 3
+   },
+   {
+    "quote": "loopfour: Funding, Competitors & Company Profile — Workflow automation, without AI hallucinations. — Company profile of loopfour: what they do, location, team size, funding rounds and similar startups.",
+    "url": "https://startup.bid/startup/loopfour/",
+    "pass": 3
+   },
+   {
+    "quote": "What is Loopfour | Loopfour — Loopfour runs repeatable finance work across your systems, pauses for approval where you choose, and records each run.",
+    "url": "https://loopfour.ai/docs/start/what-is-loopfour",
+    "pass": 3
+   },
+   {
+    "quote": "loopfour - LinkedIn — Loopfour automates your most painful finance workflows as deterministic, auditable code, not black-box AI, on top of the tools you already use. Every workflow runs as real code, identical on run...",
+    "url": "https://www.linkedin.com/company/loopfour",
+    "pass": 3
+   },
+   {
+    "quote": "7 Accounts Payable Automation Case Study Examples | Loopfour Blog — Aug 28, 2026 · Explore 7 accounts payable automation case study examples with before-and-after metrics, controls, audit outcomes, and implementation tactics.",
+    "url": "https://blog.loopfour.ai/blog/accounts-payable-automation-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Finance Automation Use Cases | Real Deployments | Loopfour — 6 weeks from decision to production at one Salesforce-to-ERP billing customer. We built Loopfour for the finance workflows that break first under growth. Each one below runs on deterministic code with a human in the loop and a full audit trail — and each has its own deep-dive. Start with the workflow you have to defend at audit.",
+    "url": "https://loopfour.ai/solutions/use-cases",
+    "pass": 3
+   },
+   {
+    "quote": "Account Reconciliation Automation | Loopfour — How a fast-growing AI infrastructure company automated contract parsing, invoicing, and payment reconciliation before its customer base scaled. Read the case study",
+    "url": "https://loopfour.ai/solutions/payment-reconciliation-automation",
+    "pass": 3
+   },
+   {
+    "quote": "Loopfour - Crunchbase Company Profile & Funding — Loopfour is deterministic finance workflow automation for B2B finance teams. We build, run and maintain the workflows for contract-to-cash, cash application, accounts receivable and month-end close. Loopfour connects to NetSuite, QuickBooks, Xero, Sage Intacct, Stripe, Salesforce, HubSpot and Slack. Every step runs as approved, and every run is",
+    "url": "https://www.crunchbase.com/organization/loopfour",
+    "pass": 3
+   },
+   {
+    "quote": "loopfour: Funding, Competitors & Company Profile — 20 employees, according to the company profile. Has loopfour raised money? There are no funding rounds for loopfour in our data. What are the alternatives to loopfour? Similar startups: GBrain, Artisan, and Inkeep. Workflow automation, without AI hallucinations.",
+    "url": "https://startup.bid/startup/loopfour/",
+    "pass": 3
+   },
+   {
+    "quote": "Loopfour — Funding, Investors & Team | Seedtable — Loopfour Inc. is a Mountain View, California-based finance-automation company, founded in 2023 by Daniel Kivatinos, Anelya Grant and Vinay Datta Pinnaka, that builds finance workflows as deterministic, auditable code for CFOs, controllers and FP&A teams.",
+    "url": "https://seedtable.com/companies/justpaidio",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "A lending marketplace launched with a complete, white-labeled loan communication system instead of building one from scratch.",
+    "url": "https://loopfour.ai/solutions/use-cases",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "loopfour (@getloopfour) / Posts / X loopfour (@getloopfour) - Posts - Deterministic, auditable automation for the finance workflows your team dreads. | X (formerly Twitter)",
+    "url": "https://x.com/getloopfour",
+    "pass": 3
+   },
+   {
+    "quote": "loopfour (@getloopfour) on X loopfour (@getloopfour). 27 views. AI Revenue Operations for Billing, Invoicing & AR | JustPaid www.justpaid.ai 💬0 🔄0 🤍0 📊27 📎",
+    "url": "https://x.com/getloopfour/status/2063011290105454998",
+    "pass": 3
+   },
+   {
+    "quote": "loopfour (@getloopfour) on X loopfour (@getloopfour). 20 views. Why Companies Go Bad | Podcast with Eric Ries- New York Times... In this episode of the JustPaid Podcast, Daniel and Dan sit down wi...",
+    "url": "https://x.com/getloopfour/status/2067319187287200058",
+    "pass": 3
+   },
+   {
+    "quote": "Finance ops are still manual in 2026. Invoices. Approvals ... All of it, by hand,copy-pasted between five systems that refuse to talk toeach other.So we built a better way.Loopfour: describe a finance workflow in plain English, and AI builds and deploys it.",
+    "url": "https://x.com/getloopfour/status/2066968136289804739",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "loopfour - LinkedIn finance workflows. auditable. deterministic. About us Loopfour automates your most painful finance workflows as deterministic, auditable code, not black-box AI, on top of the tools you already...",
+    "url": "https://www.linkedin.com/company/loopfour",
+    "pass": 3
+   },
+   {
+    "quote": "Vinay Pinnaka - Co-Founder @Loopfour (YC W23) | LinkedInDaniel Kivatinos - try loopfour.com | LinkedInAnelya Grant - loopfour | LinkedInLoop4 Scheduler - LinkedInLoop - LinkedInFull Stack Software Developer at loopfour — Silicon Valley ... Co-Founder @Loopfour (YC W23) · • YC Founder and software engineer passionate about fixing hard problems • Experience with Python, Java, JavaScript, and buildin",
+    "url": "https://www.linkedin.com/in/vinaydatta2020",
+    "pass": 3
+   },
+   {
+    "quote": "Daniel Kivatinos - try loopfour.com | LinkedInAnelya Grant - loopfour | LinkedInLoop4 Scheduler - LinkedInLoop - LinkedInFull Stack Software Developer at loopfour — Silicon Valley ... About i build companies that solve real problems. i’m building loopfour, helping finance teams automate critical workflows with systems they can understand, control, and trust. Fractional accountant, with two decades",
+    "url": "https://www.linkedin.com/in/kivatinos",
+    "pass": 3
+   },
+   {
+    "quote": "Anelya Grant - loopfour | LinkedInLoop4 Scheduler - LinkedInLoop - LinkedInFull Stack Software Developer at loopfour — Silicon Valley ... Fractional accountant, with two decades experience in finance in Silicon Valley. · Experience: loopfour · Education: Y Combinator · Location: San Francisco Bay Area · 500+ connections on... Loop4 Scheduler | 73 followers on LinkedIn. AI assisted solution for sch",
+    "url": "https://www.linkedin.com/in/anelya",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "loopfour - Facebook Intelligent workflows. Create and get work done effortlessly.",
+    "url": "https://www.facebook.com/groups/525828823564359/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://loopfour.ai/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://loopfour.ai/start",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://loopfour.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lp.luup.sc/LfC/Luup_for_Community",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.advertimes.com/20210226/article339982/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://taimen-eigyo.com/words/so-dairiten/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://loopfour.ai/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://loopfour.ai/company-facts",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://forsale.dynadot.com/startup.bid?drefid=2071",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://loopfour.ai/docs/start/what-is-loopfour",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blog.loopfour.ai/blog/accounts-payable-automation-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://loopfour.ai/solutions/use-cases",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://loopfour.ai/solutions/payment-reconciliation-automation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/loop",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.canva.com/partners/reseller/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/loopfour",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://forsale.dynadot.com/startup.bid?drefid=2071",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/loopme",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/replika.ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/getloopfour",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/getloopfour/status/2063011290105454998",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/getloopfour/status/2067319187287200058",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/getloopfour/status/2066968136289804739",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/loopfour",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/vinaydatta2020",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/kivatinos",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/anelya",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/525828823564359/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/loopfour",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Loopfour 日本 導入",
+   "results": [
+    "https://loopfour.ai/start",
+    "https://loopfour.ai/",
+    "https://lp.luup.sc/LfC/Luup_for_Community",
+    "https://www.advertimes.com/20210226/article339982/",
+    "https://www.sendenkaigi.com/creative/media/brain/020966/",
+    "https://exploreloop.com/ja/",
+    "https://www.huffingtonpost.jp/entry/loop_jp_60628322c5b67593e05b76c7"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Loopfour 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://taimen-eigyo.com/words/so-dairiten/",
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://dairiten-navi.jp/?p=439",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://www.moj.go.jp/MINJI/minji07_00275.html",
+    "https://loopfour.ai/docs/execution",
+    "https://loopandweft.jp/",
+    "https://www.loopandweft.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Loopfour Japan",
+   "results": [
+    "https://loopfour.ai/about",
+    "https://loopfour.ai/company-facts",
+    "https://startup.bid/startup/loopfour/",
+    "https://loopfour.ai/docs/start/what-is-loopfour",
+    "https://www.linkedin.com/company/loopfour",
+    "https://loopfour.ai/start",
+    "https://loopfour.ai/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Loopfour manufacturing customer case study",
+   "results": [
+    "https://blog.loopfour.ai/blog/accounts-payable-automation-case-study/",
+    "https://loopfour.ai/solutions/use-cases",
+    "https://loopfour.ai/solutions/payment-reconciliation-automation",
+    "https://www.casestudies.com/company/loop",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.loopreturns.com/case-studies/",
+    "https://blog.loopfour.ai/blog/order-to-cash-automation/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Loopfour white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.canva.com/partners/reseller/",
+    "https://www.vizrt.com/partner-program/",
+    "https://partner.vw.com/",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://www.autodesk.com/support/partners",
+    "https://www.salesforce.com/partners/become-a-partner/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Loopfour founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/loopfour",
+    "https://startup.bid/startup/loopfour/",
+    "https://getlatka.com/companies/loopme",
+    "https://getlatka.com/companies/replika.ai",
+    "https://seedtable.com/companies/justpaidio",
+    "https://app.dealroom.co/companies/loopfour",
+    "https://www.cbinsights.com/company/loopfour/financials"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Loopfour",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/",
+    "https://note.com/jarvisailab",
+    "https://note.com/wing_sky_nine/n/ne7ebb8c6e562?hl=en",
+    "https://note.com/tenng/n/nc5c549bbf4a6?hl=en",
+    "https://note.com/mezaseokuribito/n/n283f07c8b240?hl=en",
+    "https://note.com/kinnikuup/n/nb854360a780c?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Loopfour",
+   "results": [
+    "https://x.com/getloopfour",
+    "https://x.com/getloopfour/status/2063011290105454998",
+    "https://x.com/getloopfour/status/2067319187287200058",
+    "https://x.com/getloopfour/status/2066968136289804739",
+    "https://x.com/getloopfour/status/2064423284368920997",
+    "https://x.com/getloopfour/status/2062973820311658692",
+    "https://x.com/getloopfour/status/2063010657797276142"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Loopfour",
+   "results": [
+    "https://www.linkedin.com/company/loopfour",
+    "https://www.linkedin.com/in/vinaydatta2020",
+    "https://www.linkedin.com/in/kivatinos",
+    "https://www.linkedin.com/in/anelya",
+    "https://www.linkedin.com/company/loop4-scheduler",
+    "https://www.linkedin.com/company/loop4readymix",
+    "https://www.linkedin.com/jobs/view/full-stack-software-developer-at-loopfour-4436670556"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Loopfour",
+   "results": [
+    "https://l.facebook.com/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/groups/525828823564359/",
+    "https://www.facebook.com/kivatinos/videos/the-loopfour-studio-builder-in-action/1856931788629913/",
+    "https://www.facebook.com/groups/2195738517299523/",
+    "https://www.facebook.com/loopfour/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Loopfour note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://loopfour.ai/team/daniel-kivatinos",
+    "https://www.linkedin.com/company/loopfour",
+    "https://www.cbinsights.com/company/loopfour/people",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.ycombinator.com/founders/vinay-datta-pinnaka",
+    "https://loopfour.ai/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Loopfour X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）"
+ }
+}

@@ -1,0 +1,851 @@
+{
+ "name": "古川精機株式会社",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T07:55:10.881503+00:00",
+ "official_url": "http://www.furukawaseiki.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "古川敏也",
+    "url": "http://furukawaseiki.com/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒739-2403 広島県東広島市安芸津町風早 3135-3 TEL 0846-45-1772 FAX 0846-45-4742 Google Maps",
+    "url": "http://furukawaseiki.com/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "16名",
+    "url": "http://furukawaseiki.com/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "各種自動機械設計（2D・3D） 自動化省力化機械 産業用ロボット ロボット3Dピッキング 穴明専用機械 複合フライス専用機械 自動タップ加工機械 検査装置 搬送機械 洗浄機 カメラ画像処理装置 レーザーマーキング装置 バリ取り加工機 溶接装置 パレタイズ装置 電気制御設計製作 シーケンス(PLC)制御 各種治具 各種金属加工 ワークストッカー 各種機械改造及びオーバーホール 中古機械販売 据付工事",
+    "url": "http://furukawaseiki.com/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "国内外10を超える主要メーカーに対応し、お客様に最適なロボットシステムを柔軟に構築します",
+    "url": "http://furukawaseiki.com/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dビジョン付きマット自動貼り付けロボット",
+    "url": "http://furukawaseiki.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット3Dピッキング",
+    "url": "http://furukawaseiki.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "山陽自動車道「西条IC」より国道375号線経由で約40分、または「河内IC」より県道59号線経由で約35分",
+    "url": "http://furukawaseiki.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dビジョン付きマット自動貼り付けロボット",
+    "url": "http://furukawaseiki.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "近年の製造現場に不可欠なロボットシステムにおいて、古川精機は県内でもトップクラスの強みを持っています",
+    "url": "http://furukawaseiki.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dビジョンロボットパレタイズ装置",
+    "url": "https://furukawaseiki.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "PLC（シーケンサ）のプログラム・制御盤設計、タッチパネル作画、ロボット制御など（電装装置関連の業務経験が必要）",
+    "url": "https://furukawaseiki.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "高校卒以上、普通自動車運転免許（AT限定可）",
+    "url": "https://furukawaseiki.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "３Dカメラ・ロボットによる自動搬送",
+    "url": "http://furukawaseiki.com/products/?field=automotive",
+    "pass": 1
+   },
+   {
+    "quote": "3Dビジョン付きマット自動貼り付けロボット | 古川精機株式会社",
+    "url": "http://furukawaseiki.com/products/99/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dビジョン付きマット自動貼り付けロボット",
+    "url": "http://furukawaseiki.com/products/99/",
+    "pass": 1
+   },
+   {
+    "quote": "建設機械の内装に使われるマットを、ロボットが自動で貼り付けるシステム",
+    "url": "http://furukawaseiki.com/products/99/",
+    "pass": 1
+   },
+   {
+    "quote": "ピッキング・塗布・貼り付けという性質の異なる3工程を、1つのロボットシステムに統合した",
+    "url": "http://furukawaseiki.com/products/99/",
+    "pass": 1
+   },
+   {
+    "quote": "自動倉庫から払い出される自動車用シートを、配送用の台車へ自動で積み替える装置",
+    "url": "http://furukawaseiki.com/products/97/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車用シートの骨格部品などに、レーザーで直接マーキングする装置",
+    "url": "http://furukawaseiki.com/products/91/",
+    "pass": 1
+   },
+   {
+    "quote": "3つの部品を治具にセットしてボタンを押すと、ロボットがネジの供給から締め付けまでを連続して行う",
+    "url": "http://furukawaseiki.com/products/85/",
+    "pass": 1
+   },
+   {
+    "quote": "一定の速度と一定の量で液体を噴射し続ける必要があるため、直交ロボットで噴射速度を自由に設定できる構造とした",
+    "url": "http://furukawaseiki.com/products/83/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dビジョンロボットパレタイズ装置",
+    "url": "http://furukawaseiki.com/products/?field=housing-equipment",
+    "pass": 1
+   },
+   {
+    "quote": "3Dビジョン付きマット自動貼り付けロボット",
+    "url": "https://furukawaseiki.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dビジョンロボットパレタイズ装置 | 古川精機株式会社",
+    "url": "https://furukawaseiki.com/products/37/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dビジョンロボットパレタイズ装置",
+    "url": "https://furukawaseiki.com/products/37/",
+    "pass": 1
+   },
+   {
+    "quote": "ミッション画像検査ロボットシステム | 古川精機株式会社",
+    "url": "http://furukawaseiki.com/products/75/",
+    "pass": 1
+   },
+   {
+    "quote": "1つのケースに100箇所以上ある加工部位を、複数のロボットとカメラが手分けして撮影・判定する",
+    "url": "http://furukawaseiki.com/products/75/",
+    "pass": 1
+   },
+   {
+    "quote": "各種機械部品加工・試作品用・金型用・航空機用部品などの超高精度部品加工・組立を実現しております",
+    "url": "https://www.furukawaseiki.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "当社前身である株式会社古川精機製作所（以下製作所）は、昭和38年（1963）発足以来、最高の技術、最新鋭の設備をもって自動車、半導体、OA、航空機など、先端産業に欠かすことのできない超精密金型、ゲージ、治工具の設計・製造・販売に従事してまいりました",
+    "url": "https://www.furukawaseiki.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "昭和63年（1988）には、超精密金型、ゲージ、治工具の設計・製造・販売と並行して自社ブランド品（FKS）の「CNC治具研削盤の研究開発」に着手し、平成3年（1991）には世界初のCNC治具研削盤を完成させ販売を開始しました",
+    "url": "https://www.furukawaseiki.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "■金型加工、ゲージ・治工具製作部門",
+    "url": "https://www.furukawaseiki.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "・CNC治具研削盤 FKS-6300型",
+    "url": "https://www.furukawaseiki.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "コンピュータ数値制御（CNC）による治具研削盤を開発し、CNC治具研削盤の製造販売開始",
+    "url": "https://www.furukawaseiki.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "CNC治具研削盤が、（財）あさひ中小企業振興財団・日刊工業新聞社主催による「第5回中小企業優秀新技術・新製品賞」に於いて、奨励賞を受賞",
+    "url": "https://www.furukawaseiki.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "世界初、CNC治具研削盤製造販売開始（※当時の入力方法は紙テープやパンチカードなどが主流で、コンピュータ数値制御方式は斬新、現在ではコンピュータ制御が普通なのでNCと表記するのが一般的）",
+    "url": "https://www.furukawaseiki.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "CNC治具研削盤が（財）あさひ中小企業振興財団・日刊工業新聞社主催による「第5回中小企業優秀新技術・新製品賞」に於いて奨励賞を受賞",
+    "url": "https://www.furukawaseiki.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "9月15日（月）国道6号線3年半ぶりに通行規制解除・富岡-浪江間14km、一般車両の通行可、ただし自動車に限定",
+    "url": "https://www.furukawaseiki.jp/company",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "Furukawa Seiki: Turning Manufacturing Ambitions into Reality from Akitsu.",
+    "url": "http://furukawaseiki.com/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "仕様・納期のご相談はもちろん、試作品のご依頼も承ります",
+    "url": "http://furukawaseiki.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "仕様・納期のご相談はもちろん、試作品のご依頼も承ります",
+    "url": "http://furukawaseiki.com/products/?field=automotive",
+    "pass": 1
+   },
+   {
+    "quote": "仕様・納期のご相談はもちろん、試作品のご依頼も承ります",
+    "url": "http://furukawaseiki.com/products/?field=food",
+    "pass": 1
+   },
+   {
+    "quote": "仕様・納期のご相談はもちろん、試作品のご依頼も承ります",
+    "url": "http://furukawaseiki.com/products/?field=logistics",
+    "pass": 1
+   },
+   {
+    "quote": "仕様・納期のご相談はもちろん、試作品のご依頼も承ります",
+    "url": "http://furukawaseiki.com/products/?field=electronics",
+    "pass": 1
+   },
+   {
+    "quote": "仕様・納期のご相談はもちろん、試作品のご依頼も承ります",
+    "url": "http://furukawaseiki.com/products/?field=medical",
+    "pass": 1
+   },
+   {
+    "quote": "仕様・納期のご相談はもちろん、試作品のご依頼も承ります",
+    "url": "http://furukawaseiki.com/products/?field=aircraft",
+    "pass": 1
+   },
+   {
+    "quote": "仕様・納期のご相談はもちろん、試作品のご依頼も承ります",
+    "url": "http://furukawaseiki.com/products/?field=railway",
+    "pass": 1
+   },
+   {
+    "quote": "仕様・納期のご相談はもちろん、試作品のご依頼も承ります",
+    "url": "http://furukawaseiki.com/products/?field=shipbuilding",
+    "pass": 1
+   },
+   {
+    "quote": "仕様・納期のご相談はもちろん、試作品のご依頼も承ります",
+    "url": "http://furukawaseiki.com/products/?field=housing-equipment",
+    "pass": 1
+   },
+   {
+    "quote": "仕様・納期のご相談はもちろん、試作品のご依頼も承ります",
+    "url": "https://furukawaseiki.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "各種機械部品加工・試作品用・金型用・航空機用部品などの超高精度部品加工・組立を実現しております",
+    "url": "https://www.furukawaseiki.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "多品種・小ロット・短納期にも対応いたします",
+    "url": "https://www.furukawaseiki.jp/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "他社製品からの買替えで、ワークストッカーを導入しました",
+    "url": "http://furukawaseiki.com/products/work-stocker/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、絶対的な品質保証を前提に、お客様へ満足のいく製品をお届けすることを心がけています",
+    "url": "https://www.furukawaseiki.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "これからもお客様に満足していただける製品をお届けいたします",
+    "url": "https://www.furukawaseiki.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "CNC治具研削盤が、（財）あさひ中小企業振興財団・日刊工業新聞社主催による「第5回中小企業優秀新技術・新製品賞」に於いて、奨励賞を受賞",
+    "url": "https://www.furukawaseiki.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "CNC治具研削盤が（財）あさひ中小企業振興財団・日刊工業新聞社主催による「第5回中小企業優秀新技術・新製品賞」に於いて奨励賞を受賞",
+    "url": "https://www.furukawaseiki.jp/company",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "※1 テーブル材質はSUS・パンチングメタル・ウレタンコーティング等も対応可能です",
+    "url": "http://furukawaseiki.com/products/work-stocker/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問合せ専用メール info@furukawaseiki.com",
+    "url": "http://furukawaseiki.com/wp2/wp-content/themes/furukawa2/assets/docs/tapping-guide.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "株式会社古川精機へのお問い合わせはお電話またはメール・FAXよりご連絡ください",
+    "url": "https://www.furukawaseiki.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社古川精機へのお問い合わせはお電話またはメール・FAXよりご連絡ください",
+    "url": "https://www.furukawaseiki.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社古川精機｜お問い合わせ｜東京都大田区",
+    "url": "https://www.furukawaseiki.jp/contact",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社古川精機｜治工具、各種ゲージ、検査用測定具の設計製作、精... — Jun 10, 2020 · 古川精機では、長年の経験と実績で培った加工技術とCNC研削盤製作メーカーのノウハウを活かし、 各種機械部品加工・試作品用・金型用・航空機用部品などの超高精度部品加工・組立を実現しております。 多品種・小ロット・短納期にも対応いたします。",
+    "url": "https://www.furukawaseiki.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "古川精機株式会社 — 古川精機の仕事は、お客様ごとに異なる課題に向き合い、 技術とアイデアを重ねて、最適な答えを形にすること。 チームで知恵を出し合い、 試行錯誤を楽しみながら、期待を超える「101％の仕事」に挑み続けています。",
+    "url": "http://furukawaseiki.com/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社古川精機｜各種ゲージ・測定具製作、生産設備用装置製作｜東...取扱製品 - 小川精機株式会社取扱製品 - 小川精機株式会社 — CNC研削盤製作メーカーのノウハウを活かし治工具、ゲージ、検査用測定具の設計・製作を行っている株式会社古川精機の各種ゲージ・治工具製作について紹介しております。 取扱製品 取扱メーカー 会社案内 採用情報 お問い合わせ プライバシーポリシー 旧小川精機HP 小川精機株式会社 本社 〒730-0005 広島市中区西白島町7番20号 TEL：082-228-2285 FAX：082-223-0809 株式会社ニコンソリューション 超解像共焦点レーザー顕微鏡システム AX/AX R with NSPARC 業界随一の広視野（対角25 mm）で、標本全景を1 ショットで撮像 製品詳細へ",
+    "url": "https://www.furukawaseiki.jp/gauges_jigs",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社古川精機｜会社案内｜東京都大田区企業情報 | 古川精機株式会社株式会社古川精機｜治工具、各種ゲージ、検査用測定具の設計製作、精...会社概要 - furukawaseiki.co.jp古山精機｜モビリティの未来を支える精密部品メーカー会社概要｜古山精機の理念・沿革・生産体制 — 株式会社古川精機では、CNC研削盤製作メーカーのノウハウを活かし治工具、ゲージ、検査用測定具の設計・製作を行っております。 当社の会社概要やアクセスマップについてご紹介しております。 古川精機は1971年の創業以来、お客様が抱える固有の課題にお応えし、多くの専用機を世に送り出してきました。 私たちが大切にしているのは、ものづくりの原点である「作る楽しさ」と「考える楽しさ」です。 Jun 10, 2020 · 株式会社古川精機では、CNC研削盤製作メーカーのノウハウを活かし、治工具、ゲージ、検査用測定具の設計",
+    "url": "https://www.furukawaseiki.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 | 古川精機株式会社株式会社古川精機｜治工具、各種ゲージ、検査用測定具の設計製作、精...会社概要 - furukawaseiki.co.jp古山精機｜モビリティの未来を支える精密部品メーカー会社概要｜古山精機の理念・沿革・生産体制 — 古川精機は1971年の創業以来、お客様が抱える固有の課題にお応えし、多くの専用機を世に送り出してきました。 私たちが大切にしているのは、ものづくりの原点である「作る楽しさ」と「考える楽しさ」です。 Jun 10, 2020 · 株式会社古川精機では、CNC研削盤製作メーカーのノウハウを活かし、治工具、ゲージ、検査用測定具の設計製作。 特に自動車部品生産専用ゲージと測定具は長年の納入実績がありJIS規格準拠プラグゲージやリングゲージもお任せください。 新しい世紀を迎え、スローガンを「ナノテクノロジーへの挑戦、そして実現」と題し、 新たな成長分野に対",
+    "url": "http://furukawaseiki.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社古川精機｜治工具、各種ゲージ、検査用測定具の設計製作、精... — Jun 10, 2020 · 株式会社古川精機では、CNC研削盤製作メーカーのノウハウを活かし、治工具、ゲージ、検査用測定具の設計製作。 特に自動車部品生産専用ゲージと測定具は長年の納入実績がありJIS規格準拠プラグゲージやリングゲージもお任せください。",
+    "url": "https://www.furukawaseiki.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 古川精機株式会社 — 古川精機株式会社 〒739-2403 広島県東広島市安芸津町風早3135-3 TEL 0846-45-1772 FAX 0846-45-4742 私たちについて 私たちについて 古川精機の強み 製品紹介 導入実績 ワークストッカー SPALOW タッピングガイド 企業情報 代表メッセージ 会社概要 アクセス 沿革 採用情報 ...",
+    "url": "http://furukawaseiki.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社古川精機｜お問い合わせ｜東京都大田区お問い合わせ - furukawa-ss.co.jp株式会社古川精機｜会社案内｜東京都大田区お問い合わせ | オガワ精機株式会社お問い合わせ - ご相談から製造について｜古川精鋲株式会社お問い合わせ - 古河産機システムズ株式会社 — 株式会社古川精機では、CNC研削盤製作メーカーのノウハウを活かし治工具、ゲージ、検査用測定具の設計・製作を行っております。 お問い合わせは、お電話またはこちらのお問い合わせフォームをご利用ください。 金型用標準部品、自動車用変速機部品、油圧及び空圧産業用各種精密機器部品の精密加工なら 株式会社古川製作所 お問い合わせ Contact 株式会社古川精機へのお問い合わせはお電話またはメール・FAXよりご連絡ください。 お見積りご希望のお客様は図面などの資料のご用意もお願いいたします。 03-3734-3401 03-3",
+    "url": "https://www.furukawaseiki.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社古川精機｜会社案内｜東京都大田区お問い合わせ | オガワ精機株式会社お問い合わせ - ご相談から製造について｜古川精鋲株式会社お問い合わせ - 古河産機システムズ株式会社 — お問い合わせ Contact 株式会社古川精機へのお問い合わせはお電話またはメール・FAXよりご連絡ください。 お見積りご希望のお客様は図面などの資料のご用意もお願いいたします。 03-3734-3401 03-3739-3403 メールフォームはこちら FAXでのお問い合わせはこちら 導入・設置方法に関するご不明な点、ご質問につきましては、弊社営業担当までお問い合わせ下さい。 納入時の立会い・設置・試運転をご要望の場合は、営業担当へお求め下さい。 （出張費用別途加算となる場合があります。 フォームからのお問い合わせ 下記のフォームに必要事項をご記入の上、送信ボタンを押してください。 お問い合わせ内容を確認後",
+    "url": "https://www.furukawaseiki.jp/company",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "#東京経済ニュース「#倒産情報」更新しました (株)エムズコーポレーシ... #東京経済ニュース「#倒産情報」更新しました (株)エムズコーポレーション（旧商号・ (株)mobby ride）（東京都中央区） (株)古川精機（東京都大田区） (株)佐藤鉄工所（富山県富山市） (有)由井商店（愛知県名古屋市港区） https://t.co/XCwelx7GLr #東京経済 #倒産 ...",
+    "url": "https://x.com/tokyokeizai/status/1852261935284187378",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "古川精機 - Facebook 古川精機 - Facebook ... 古川精機",
+    "url": "https://www.facebook.com/古川精機-102231284679766/",
+    "pass": 3
+   },
+   {
+    "quote": "古川精機株式会社 | Higashihiroshima-shi Hiroshima 古川精機株式会社, Higashihiroshima. 1 like. 自動機械設計製作",
+    "url": "https://www.facebook.com/100066541867580/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社古川精機製作所 - Facebook 株式会社古川精機製作所",
+    "url": "https://www.facebook.com/株式会社古川精機製作所-1451235168467223/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://furukawaseiki.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://furukawaseiki.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://furukawaseiki.com/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://furukawaseiki.com/products/work-stocker/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://furukawaseiki.com/products/tapping-guide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://furukawaseiki.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://furukawaseiki.com/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://furukawaseiki.com/products/?field=automotive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://furukawaseiki.com/products/?field=food",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://furukawaseiki.com/products/?field=logistics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://furukawaseiki.com/products/?field=electronics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://furukawaseiki.com/products/?field=medical",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://furukawaseiki.com/products/?field=aircraft",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://furukawaseiki.com/products/?field=railway",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://furukawaseiki.com/products/?field=shipbuilding",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://furukawaseiki.com/products/101/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://furukawaseiki.com/products/99/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://furukawaseiki.com/products/97/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://furukawaseiki.com/products/95/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://furukawaseiki.com/products/93/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://furukawaseiki.com/products/91/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://furukawaseiki.com/products/89/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://furukawaseiki.com/products/87/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://furukawaseiki.com/products/85/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://furukawaseiki.com/products/83/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://furukawaseiki.com/products/81/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://furukawaseiki.com/products/?field=housing-equipment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://furukawaseiki.com/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://furukawaseiki.com/products/37/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://furukawaseiki.com/products/75/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://furukawaseiki.com/wp2/wp-content/themes/furukawa2/assets/docs/workstocker_catalogue.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://furukawaseiki.com/wp2/wp-content/themes/furukawa2/assets/docs/tapping-guide.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://furukawaseiki.com/wp2/wp-content/uploads/2026/10/product-29.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://furukawaseiki.com/wp2/wp-content/uploads/2026/10/product-28.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://furukawaseiki.com/wp2/wp-content/uploads/2026/10/product-27.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://furukawaseiki.com/wp2/wp-content/uploads/2026/10/product-26-scan.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://furukawaseiki.com/wp2/wp-content/uploads/2026/10/product-25-scan.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://furukawaseiki.com/wp2/wp-content/uploads/2026/10/product-24-scan.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://furukawaseiki.com/wp2/wp-content/uploads/2026/10/product-23-scan.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://furukawaseiki.com/wp2/wp-content/uploads/2026/10/product-22-scan.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://furukawaseiki.com/wp2/wp-content/uploads/2026/10/product-21-scan.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://furukawaseiki.com/wp2/wp-content/uploads/2026/10/product-20-scan.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://furukawaseiki.com/wp2/wp-content/uploads/2026/10/product-19-scan.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://furukawaseiki.com/wp2/wp-content/uploads/2026/10/product-18-scan.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.furukawaseiki.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://furukawaseiki.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kurodaseiki.co.jp/3-3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://furukawaseiki.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.furukawaseiki.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://furukawaseiki.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://furukawaseiki.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.furukawaseiki.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.furukawaseiki.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/tokyokeizai/status/1852261935284187378",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/古川精機-102231284679766/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100066541867580/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株式会社古川精機製作所-1451235168467223/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "古川精機 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.furukawaseiki.jp/",
+    "http://furukawaseiki.com/",
+    "https://kurodaseiki.co.jp/3-3",
+    "https://www.furukawaseiki.jp/gauges_jigs",
+    "http://www.ogawaseiki.co.jp/product/",
+    "https://furukawaseiki.com/products/",
+    "http://www.ogawaseiki.co.jp/products/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "古川精機 会社概要 事業内容",
+   "results": [
+    "http://furukawaseiki.com/",
+    "https://www.furukawaseiki.jp/company",
+    "http://furukawaseiki.com/company/",
+    "https://www.furukawaseiki.jp/",
+    "http://www.furukawaseiki.co.jp/about.html",
+    "https://www.koyama-seiki.co.jp/company.html",
+    "http://www.koyama-seiki.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "古川精機 お問い合わせ メール",
+   "results": [
+    "http://furukawaseiki.com/contact/",
+    "https://www.furukawaseiki.jp/contact",
+    "https://www.furukawaseiki.jp/company",
+    "https://www.ogawaseiki.com/contact/",
+    "https://www.fs-furukawa.co.jp/contact",
+    "https://www.furukawa-sanki.co.jp/contact/",
+    "http://www.furukawa-ss.co.jp/postmail/index.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 古川精機",
+   "results": [
+    "https://note.com/furukawa0426",
+    "https://note.com/koshintonorito",
+    "https://note.com/wolfkai/n/na0e29ec0628f",
+    "https://note.com/sankituushin/n/n79418e844699",
+    "https://tales.note.com/",
+    "https://note.com/wolfkai/n/n3fcf06cf2e29",
+    "https://note.com/skillshift/n/nde4bdd3a41a5"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 古川精機",
+   "results": [
+    "https://jf.x.com/images/media-preview/2121559041717719273",
+    "https://x.com/tokyokeizai/status/1852261935284187378",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/Makotoseiki_sns/status/2039973077770281082",
+    "https://x.com/OsengineO",
+    "https://x.com/Makotoseiki_sns/status/2044305259041042788",
+    "https://x.com/SamFURUKAWA"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 古川精機",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 古川精機",
+   "results": [
+    "https://www.facebook.com/古川精機-102231284679766/",
+    "https://www.facebook.com/100066541867580/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/株式会社古川精機製作所-1451235168467223/",
+    "https://www.facebook.com/O.S.Engines.mfg/",
+    "https://www.facebook.com/mugenseikijapan/",
+    "https://www.facebook.com/city.higashihiroshima/photos/ワークストッカー東広島発ものづくり逸品-その５東広島発ものづくり逸品に認定された製品をご紹介しますワークストッカーは製造ラインの工作機械などから流れてくる金属製/945265285595172/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "古川精機 note 社長",
+   "results": [
+    "http://furukawaseiki.com/",
+    "http://furukawaseiki.com/company/",
+    "https://www.furukawaseiki.jp/company",
+    "https://compalyze.co.jp/company/5240001023756",
+    "https://note.com/taisaku0911/all",
+    "https://note.com/taisaku0911",
+    "https://shachomeikan.jp/industry_article/4467"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "古川精機 X 投稿",
+   "results": [
+    "http://furukawaseiki.com/",
+    "http://furukawaseiki.com/news/",
+    "https://www.instagram.com/furukawa_seiki/",
+    "https://www.instagram.com/p/CqzLKaCJ6fl/",
+    "https://search.yahoo.co.jp/realtime/search/古川/?ei=UTF-8&rkf=1&ifr=tl_hash",
+    "https://x.com/furukawashiko",
+    "https://x.com/Daigo_Techo/status/2077650276492914698"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像14件／外部13頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式30頁／PDF・画像14件／外部13頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式30頁／PDF・画像14件／外部13頁・検索9回）"
+ }
+}

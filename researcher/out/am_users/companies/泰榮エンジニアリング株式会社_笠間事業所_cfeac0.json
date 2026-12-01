@@ -1,0 +1,610 @@
+{
+ "name": "泰榮エンジニアリング株式会社 笠間事業所",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T07:35:02.233087+00:00",
+ "official_url": "http://www.taiei-eng.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "〒101-0063 東京都千代田区神田淡路町1丁目3番地2号",
+    "url": "https://www.taiei-eng.co.jp/aboutus_description.html",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "〒101-0063 東京都千代田区神田淡路町1丁目3番地2号",
+    "url": "https://www.taiei-eng.co.jp/aboutus_description",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒317-0065　茨城県日立市助川町1丁目13番23号　泰榮エンジニアリング日立ビル",
+    "url": "https://www.taiei-eng.co.jp/kunren/access.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長 長尾 丈男",
+    "url": "https://www.taiei-eng.co.jp/aboutus_description.html",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役社長 長尾 丈男",
+    "url": "https://www.taiei-eng.co.jp/aboutus_description",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "522名 (令和7年4月現在)",
+    "url": "https://www.taiei-eng.co.jp/aboutus_description.html",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "522名 (令和7年4月現在)",
+    "url": "https://www.taiei-eng.co.jp/aboutus_description",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "会社名・事業所名",
+    "value": "泰榮エンジニアリング株式会社　日立事業所",
+    "url": "https://www.taiei-eng.co.jp/kunren/access.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "エネルギー設備・エレベータ・鉄道・自動車などの領域で電気・制御システム、機械構造、ソフトウエアの開発・設計を対応しています",
+    "url": "https://www.taiei-eng.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "常磐自動車道 日立中央インターチェンジから7分",
+    "url": "https://www.taiei-eng.co.jp/aboutus_office.html",
+    "pass": 1
+   },
+   {
+    "quote": "常磐自動車道 日立中央インターチェンジから6分",
+    "url": "https://www.taiei-eng.co.jp/aboutus_office.html",
+    "pass": 1
+   },
+   {
+    "quote": "常磐自動車道 日立中央インターチェンジから10分",
+    "url": "https://www.taiei-eng.co.jp/aboutus_office.html",
+    "pass": 1
+   },
+   {
+    "quote": "常磐自動車道 日立南太田インターチェンジから13分",
+    "url": "https://www.taiei-eng.co.jp/aboutus_office.html",
+    "pass": 1
+   },
+   {
+    "quote": "北関東自動車道 友部インターチェンジから15分",
+    "url": "https://www.taiei-eng.co.jp/aboutus_office.html",
+    "pass": 1
+   },
+   {
+    "quote": "常磐自動車道 水戸北スマートインターチェンジから15分",
+    "url": "https://www.taiei-eng.co.jp/aboutus_office.html",
+    "pass": 1
+   },
+   {
+    "quote": "常磐自動車道 那珂インターチェンジから20分",
+    "url": "https://www.taiei-eng.co.jp/aboutus_office.html",
+    "pass": 1
+   },
+   {
+    "quote": "常磐自動車道 日立中央インターチェンジから7分",
+    "url": "https://www.taiei-eng.co.jp/kunren/access.html",
+    "pass": 1
+   },
+   {
+    "quote": "壁掛けブラケット ●OXYMAN シリーズ壁掛け用、取付ネジ付き",
+    "url": "https://www.taiei-eng.co.jp/product/oxyman/pdf/oxyman_siryou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "●点検用（医療行為では使用しないでください）",
+    "url": "https://www.taiei-eng.co.jp/product/oxyman/pdf/oxyman_siryou.pdf",
+    "pass": 2
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "JIS Q 9001:2025(ISO 9001:2015+Amd 1:2024)",
+    "url": "https://www.taiei-eng.co.jp/aboutus_qualified.html",
+    "pass": 1
+   },
+   {
+    "quote": "JIS Q 27001:2025 (ISO/IEC 27001:2022＋Amd 1:2024)",
+    "url": "https://www.taiei-eng.co.jp/aboutus_qualified.html",
+    "pass": 1
+   },
+   {
+    "quote": "酸素モニタ OX Yル4 AM シリーズ",
+    "url": "https://www.taiei-eng.co.jp/product/oxyman/images/title_image.jpg",
+    "pass": 2
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品概要｜酸素モニタOXYMANシリーズ｜製品情報｜泰榮エンジニアリング株式会社",
+    "url": "https://www.taiei-eng.co.jp/product/oxyman/",
+    "pass": 1
+   },
+   {
+    "quote": "標準タイプのOXYMANと高機能タイプのOXYMAN Plusをラインナップしています",
+    "url": "https://www.taiei-eng.co.jp/product/oxyman/",
+    "pass": 1
+   },
+   {
+    "quote": "製品概要｜食品包装用酸素濃度計 OXYringe｜製品情報｜泰榮エンジニアリング株式会社",
+    "url": "https://www.taiei-eng.co.jp/product/oxyringe/",
+    "pass": 1
+   },
+   {
+    "quote": "製品概要｜ピコアンメータ IDCシリーズ｜製品情報｜泰榮エンジニアリング株式会社",
+    "url": "https://www.taiei-eng.co.jp/product/pico/",
+    "pass": 1
+   },
+   {
+    "quote": "製品&オプション品一覧（定価掲載）｜製品情報｜泰榮エンジニアリング株式会社",
+    "url": "https://www.taiei-eng.co.jp/product/price.html",
+    "pass": 1
+   },
+   {
+    "quote": "■本カタログに記載されている内容は製品改良に伴い予告なく変更する場合があります",
+    "url": "https://www.taiei-eng.co.jp/product/oxyman/pdf/oxyman_catalog.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "２．製品に関するご質問・お見積りなどにつきましては、下記までお問合せください",
+    "url": "https://www.taiei-eng.co.jp/product/oxyringe/pdf/oxyringe_catalog.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "本製品で採用している酸素センサは炭酸ガス（CO2）の影響を受けませんので、被測定気体に炭酸ガス（CO2）が含まれて",
+    "url": "https://www.taiei-eng.co.jp/product/oxyringe/pdf/oxyringe_catalog.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "■本カタログに記載されている内容は製品改良に伴い予告なく変更する場合があります",
+    "url": "https://www.taiei-eng.co.jp/product/pico/pdf/pico_catalog.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "■製品に関するご質問・お見積りなどにつきましては、下記までお気軽にお問合せください",
+    "url": "https://www.taiei-eng.co.jp/product/pico/pdf/pico_catalog.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "■本カタログに記載されている内容は製品改良に伴い予告なく変更する場合があります",
+    "url": "https://www.taiei-eng.co.jp/product/oxyman/pdf/oxyman_siryou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "■本カタログに記載されている内容は製品改良に伴い予告なく変更する場合があります",
+    "url": "https://www.taiei-eng.co.jp/product/oxyman/pdf/unit_catalog.pdf",
+    "pass": 2
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "わずか5ccの少量ガスの酸素濃度を測定できます",
+    "url": "https://www.taiei-eng.co.jp/product/oxyringe/",
+    "pass": 1
+   },
+   {
+    "quote": "■5ml の少量サンプル測定が可能",
+    "url": "https://www.taiei-eng.co.jp/product/oxyringe/pdf/oxyringe_catalog.pdf",
+    "pass": 2
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Email： taiei-eng-ms-hanbai＠taieieng-gr.com",
+    "url": "https://www.taiei-eng.co.jp/product/oxyman/pdf/oxyman_catalog.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Email： taiei-eng-ms-hanbai@taieieng-gr.com",
+    "url": "https://www.taiei-eng.co.jp/product/oxyringe/pdf/oxyringe_catalog.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Email： k_hanbai＠taiei-eng.co.jp",
+    "url": "https://www.taiei-eng.co.jp/product/pico/pdf/pico_catalog.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Email: taiei-eng-ms-hanbai＠taieieng-gr.com",
+    "url": "https://www.taiei-eng.co.jp/product/oxyman/pdf/oxyman_siryou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Email： taiei-eng-ms-hanbai＠taieieng-gr.com",
+    "url": "https://www.taiei-eng.co.jp/product/oxyman/pdf/oxyman_siryou.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Email： taiei-eng-ms-hanbai＠taieieng-gr.com",
+    "url": "https://www.taiei-eng.co.jp/product/oxyman/pdf/unit_catalog.pdf",
+    "pass": 2
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.taiei-eng.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taiei-eng.co.jp/aboutus.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taiei-eng.co.jp/business.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taiei-eng.co.jp/aboutus_description.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taiei-eng.co.jp/aboutus_office.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taiei-eng.co.jp/aboutus_qualified.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taiei-eng.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taiei-eng.co.jp/kunren/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taiei-eng.co.jp/aboutus_description",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taiei-eng.co.jp/product/oxyman/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taiei-eng.co.jp/product/oxyringe/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taiei-eng.co.jp/product/pico/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taiei-eng.co.jp/product/price.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taiei-eng.co.jp/kunren/info.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taiei-eng.co.jp/kunren/access.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.taiei-eng.co.jp/product/oxyman/pdf/oxyman_catalog.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.taiei-eng.co.jp/product/oxyringe/pdf/oxyringe_catalog.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.taiei-eng.co.jp/product/pico/pdf/pico_catalog.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.taiei-eng.co.jp/product/oxyman/pdf/oxyman_siryou.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.taiei-eng.co.jp/product/oxyman/pdf/unit_catalog.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.taiei-eng.co.jp/product/images/oxyman_image.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.taiei-eng.co.jp/product/images/oxyringe_image.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.taiei-eng.co.jp/product/images/pico_image.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.taiei-eng.co.jp/common/images/phone_products.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.taiei-eng.co.jp/product/oxyman/images/title_image.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.taiei-eng.co.jp/product/oxyman/images/sensor_02.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.taiei-eng.co.jp/product/oxyman/images/image2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.taiei-eng.co.jp/product/oxyman/images/siyourei1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.taiei-eng.co.jp/product/oxyman/images/siyourei2.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.taiei-eng.co.jp/product/oxyman/images/lineup_oxyman.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.taiei-eng.co.jp/product/oxyman/images/oxyman.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.taiei-eng.co.jp/product/oxyman/images/lineup_oxymanplus.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://metoree.com/companies/9279/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ipros.com/company/detail/6577/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/9279/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.taiei-mito.com/corporate/group/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/company/detail/6577/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/9279/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "泰榮エンジニアリング 笠間事業所 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.taiei-eng.co.jp/product/contact.html",
+    "https://metoree.com/companies/9279/",
+    "https://www.ipros.com/company/detail/6577/",
+    "https://www.taiei-mito.com/corporate/group/",
+    "https://www.youtube.com/watch?v=me_UMJWGxxY",
+    "https://internship.hits.or.jp/offers/taiei-eng/",
+    "https://www.city.hitachi.lg.jp/koyotaga/kigyojoho/1005473/1005507.html",
+    "https://www.r-agent.com/company/b1023/",
+    "https://job.mynavi.jp/27/pc/search/corp225061/recruiting_course27023670/recruiting_course.html?func=corpinfo"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "泰榮エンジニアリング 笠間事業所 会社概要 事業内容",
+   "results": [
+    "https://metoree.com/companies/9279/",
+    "https://www.taiei-eng.co.jp/aboutus_office.html",
+    "https://www.taiei-mito.com/corporate/group/",
+    "https://job.mynavi.jp/28/pc/search/corp225061/outline.html",
+    "https://www.ipros.com/company/detail/6577/",
+    "https://www.r-agent.com/company/b1023/",
+    "https://arwrk.net/recruit/taiei-eng/",
+    "https://www.city.hitachi.lg.jp/koyotaga/kigyojoho/1005473/1005507.html",
+    "https://doda.jp/DodaFront/View/Company/j_id__10102397938/",
+    "https://www.taiei-eng.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "泰榮エンジニアリング 笠間事業所 お問い合わせ メール",
+   "results": [
+    "https://www.taiei-eng.co.jp/product/contact.html",
+    "https://www.ipros.com/company/detail/6577/",
+    "https://metoree.com/companies/9279/",
+    "https://www.taiei-mito.com/corporate/group/",
+    "https://www.city.hitachi.lg.jp/koyotaga/kigyojoho/1005473/1005507.html",
+    "https://www.r-agent.com/viewjob/jkac0202e4d8e93bc6/",
+    "https://arwrk.net/recruit/taiei-eng/",
+    "https://job.mynavi.jp/27/pc/search/corp225061/outline.html",
+    "https://www.pref.ibaraki.jp/shokorodo/rosei/rodo/documents/41-1taiei.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com 泰榮エンジニアリング 笠間事業所",
+   "results": [
+    "https://note.com/apako_news/n/nbb10051fed91",
+    "https://note.com/clipcorporation/n/na436b705ea10",
+    "https://note.com/apako_news/n/naf4abc6fa198",
+    "https://note.com/clipcorporation/n/n3e97ca1309a7",
+    "https://note.com/clipcorporation/n/nee52a3a16393",
+    "https://note.com/clipcorporation/n/n878435cdfdd7",
+    "https://note.com/clipcorporation/n/na10fa0c54203",
+    "https://note.com/clipcorporation/n/n789dfc79b761",
+    "https://note.com/keniki_sdgs/n/n8dac028befa2",
+    "https://note.com/treng657"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com 泰榮エンジニアリング 笠間事業所",
+   "results": [
+    "https://x.com/taiei_eng",
+    "https://x.com/taiei_eng/status/2122268441151181114",
+    "https://jf.x.com/images/media-preview/2121444234058490314",
+    "https://jf.x.com/images/media-preview/2120958227940774385",
+    "https://x.com/taiei_eng/status/2122185428833038757",
+    "https://x.com/taiei_eng/with_replies",
+    "https://x.com/taiei_eng/status/2123325414273872107"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 泰榮エンジニアリング 笠間事業所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 泰榮エンジニアリング 笠間事業所",
+   "results": [
+    "https://www.facebook.com/groups/1567102243562353/",
+    "https://www.facebook.com/tairong168/about/",
+    "https://www.facebook.com/taylong8/",
+    "https://www.facebook.com/photo/?fbid=1341692624665287",
+    "https://www.facebook.com/pages/泰栄エンジニアリング株式会社/1579005318996312/",
+    "https://www.facebook.com/tairong168/posts/hondarebel500安裝白鐵頭段賽用觸媒/1433913778738507/",
+    "https://www.facebook.com/pages/泰榮室內裝修設計工程行/656422971100131/",
+    "https://www.facebook.com/TAILONG.MIT/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "泰榮エンジニアリング 笠間事業所 note 社長",
+   "results": [
+    "https://www.taiei-eng.co.jp/aboutus_office.html",
+    "https://job.mynavi.jp/28/pc/search/corp225061/outline.html",
+    "https://www.ipros.com/company/detail/6577/",
+    "https://metoree.com/companies/9279/",
+    "https://www.taiei-mito.com/corporate/group/",
+    "https://note.com/mystar_group/n/n71657bc63530",
+    "https://www.jil.go.jp/event/ro_forum/20250115/houkoku/04-panel1-taieieng.html",
+    "https://x.com/taiei_eng?lang=ja",
+    "https://syukatsu-kaigi.jp/companies/119962/post_items/11/word_mouths",
+    "https://www.taiei-eng.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "泰榮エンジニアリング 笠間事業所 X 投稿",
+   "results": [
+    "https://www.taiei-eng.co.jp/aboutus_office.html",
+    "https://x.com/taiei_eng?lang=ja",
+    "https://www.youtube.com/watch?v=me_UMJWGxxY",
+    "https://www.ipros.com/company/detail/6577/",
+    "https://metoree.com/companies/9279/",
+    "https://www.city.hitachi.lg.jp/koyotaga/kigyojoho/1005473/1005507.html",
+    "https://www.taiei-mito.com/corporate/group/",
+    "https://www.youtube.com/watch?v=pB_b8srQbqo",
+    "https://baseconnect.in/branch_offices/c1459a84-b062-4a2b-94d8-f4ec54e2cbfe",
+    "https://x.com/taiei_eng"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式15頁／PDF・画像17件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式15頁／PDF・画像17件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式15頁／PDF・画像17件／外部6頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式15頁／PDF・画像17件／外部6頁・検索9回）"
+ }
+}

@@ -1,0 +1,936 @@
+{
+ "name": "Mindsethealth",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T07:37:57.109542+00:00",
+ "official_url": "https://www.mindsethealth.com",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/mindset-health-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$12,000,000",
+    "url": "https://prospeo.io/c/mindset-health-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "620 Church St, Cremorne, Victoria 3121, AU",
+    "url": "https://prospeo.io/c/mindset-health-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2018",
+    "url": "https://prospeo.io/c/mindset-health-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "What the brain does, the body feels. Clinically validated programs for the chronic conditions drugs weren’t built for.",
+    "url": "https://www.mindsethealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "20,000+ referring providers",
+    "url": "https://www.mindsethealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "live with chronic pain (CDC, 2024). 1 in 5 with anxiety or depression (NIMH).",
+    "url": "https://www.mindsethealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Programs built on techniques that address the",
+    "url": "https://www.mindsethealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Each program is built with the academic centre that wrote the original protocol, tested in randomised trials, and run from a phone. Same brain–body approach. Different conditions.",
+    "url": "https://www.mindsethealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A six-week gut-brain behavioral program for people with IBS. Eighty-one percent of participants reported significant improvement in a peer-reviewed trial (AJG 2025).",
+    "url": "https://www.mindsethealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A five-week, hormone-free program for hot flashes, night sweats and broken sleep. Built with Dr Gary Elkins from Baylor University Mind-Body Research Lab.",
+    "url": "https://www.mindsethealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Short, daily sessions that help you manage the autonomic and cognitive patterns behind anxiety, depression, and the everyday weight of stress. Developed with Dr. Michael Yapko.",
+    "url": "https://www.mindsethealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Pain reprocessing program for chronic back pain. Developed with NeuRA.",
+    "url": "https://www.mindsethealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A program shaped to you",
+    "url": "https://www.mindsethealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every audio session, lesson and exercise adapts to your progress. No two programs run the same.",
+    "url": "https://www.mindsethealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "03 · Improve",
+    "url": "https://www.mindsethealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Continuous feedback drives the model, and clinically meaningful improvement, week over week.",
+    "url": "https://www.mindsethealth.com/",
+    "pass": 1
+   },
+   {
+    "quote": "IBS, chronic primary pain, hot flashes, anxiety, depression. Together they drive a meaningful share of the chronic disease budget, and pharmacology has done relatively little for many of them. The solutions that have, clinical hypnotherapy, pain reprocessing, autonomic regulation, are real, validated, and unreachable.",
+    "url": "https://www.mindsethealth.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "AI changes that. We can now take a published academic protocol and turn it into a personalised digital therapeutic, validated in its own randomised trial, and improving every day.",
+    "url": "https://www.mindsethealth.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "350,000+ people in. 10+ published studies. Four shipped therapeutic areas. Our mission is to empower a billion people to improve their health with their mind.",
+    "url": "https://www.mindsethealth.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Nerva content founder",
+    "url": "https://www.mindsethealth.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Psychophysiologist and founder of the Mind + Gut Clinic. Conducts research with Alfred Health and Monash University. Created the gut-directed hypnotherapy protocol that became Nerva.",
+    "url": "https://www.mindsethealth.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Claria content founder",
+    "url": "https://www.mindsethealth.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Evia & Finito content founder",
+    "url": "https://www.mindsethealth.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Professor of Psychology and Neuroscience at Baylor University, where he directs the Mind-Body Medicine Research Laboratory. Senior author of the foundational hypnosis trials for hot flashes.",
+    "url": "https://www.mindsethealth.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Practising clinicians and academic researchers from the leading gastroenterology, behavioural health, and digital medicine programs in the world. They guide our science, our protocols, and how we measure outcomes in the field.",
+    "url": "https://www.mindsethealth.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "University of Michigan · ACG President 2025-2026",
+    "url": "https://www.mindsethealth.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "H. Marvin Pollard Professor of Gastroenterology, joint Professor of Nutrition Sciences, and Chief of the Division of Gastroenterology at the University of Michigan. 2025-2026 President of the American College of Gastroenterology.",
+    "url": "https://www.mindsethealth.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Vice Chief of the Manoukian Division of Digestive Diseases at UCLA. Co-Director of the G. Oppenheimer Center for Neurobiology of Stress & Resilience. Program Director of the UCLA GI Fellowship.",
+    "url": "https://www.mindsethealth.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Professor of Medicine and Director of the Functional Bowel Center at Baylor Scott and White at the Baylor University Medical Center, Dallas.",
+    "url": "https://www.mindsethealth.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Associate Professor in Medicine and Clinical Director of GI Behavioral Health at the University of Michigan.",
+    "url": "https://www.mindsethealth.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "GI Program Director for the Neuro-Gastroenterology Fellowship at Stanford. Director of the Neurogastroenterology & Motility Unit and the GI Pelvic Health Center.",
+    "url": "https://www.mindsethealth.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Founder and Director of the GI Nutrition Program within UCLA's Division of Digestive Diseases.",
+    "url": "https://www.mindsethealth.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Director of the GI Motility Laboratory at Massachusetts General Hospital. Associate Professor of Medicine at Harvard Medical School.",
+    "url": "https://www.mindsethealth.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Senior Advanced Practice Provider in GI care at Capital Digestive Care, focused on IBD and IBS patient management.",
+    "url": "https://www.mindsethealth.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Professor of Gastroenterology at Monash University. Co-developer of the low-FODMAP diet and a leader of luminal GI research in Australia.",
+    "url": "https://www.mindsethealth.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Professor of Medicine and Vice Chair of Care Innovation at the University of North Carolina.",
+    "url": "https://www.mindsethealth.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Associate Professor of gastroenterology research and senior research dietitian at Monash University and Alfred Health.",
+    "url": "https://www.mindsethealth.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Director of Health Services Research at Cedars-Sinai. Director of the Cedars-Sinai Master's Degree Program in Health Delivery Science. George and Dorothy Gourrich Chair in Digital Health Ethics.",
+    "url": "https://www.mindsethealth.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Founder and Clinical Director of the Pediatric Mind-Body Medicine Program at Mass General Brigham for Children. Assistant Professor of Pediatrics at Harvard Medical School.",
+    "url": "https://www.mindsethealth.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "03 / Press",
+    "url": "https://www.mindsethealth.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Our users are everywhere. Mindset programs ship to people in 70+ countries through the App Store, Google Play, and our health-plan partners.",
+    "url": "https://www.mindsethealth.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "We come from startups, big tech, hospitals, research labs, and consumer product. What we share is energy, care, and the conviction that brain–body therapy belongs in the hands of every person who needs it. We’ve been at it for seven years. We’ve helped 350,000+ people. We’re going after the next billion.",
+    "url": "https://www.mindsethealth.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We’re building the company that proves brain–body therapy can scale. That standard belongs in everything we ship: every program, every email, every line of code, every interview.",
+    "url": "https://www.mindsethealth.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "One day, you’re shaping the next trial protocol with researchers at Monash or Baylor. The next, running an A/B test on signup, filming a patient story in our studio, or pushing a model update that personalises every session. The work is wide. The pace is fast.",
+    "url": "https://www.mindsethealth.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We’re not actively hiring at the moment. But if you think you could help us build the largest brain–body therapy company in the world, we’d still like to hear from you.",
+    "url": "https://www.mindsethealth.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Programs, masterclasses and events",
+    "url": "https://www.monash.edu/monash-innovation/impact/generator-founders/mindset-health",
+    "pass": 3
+   },
+   {
+    "quote": "They're creating a new normal. Giving people the power to improve their health with a touch of a button, and putting condition management at their fingertips for the first time in their lives.",
+    "url": "https://www.monash.edu/monash-innovation/impact/generator-founders/mindset-health",
+    "pass": 3
+   },
+   {
+    "quote": "They're putting the mind back into medicine and improving the world's health one session at a time. Because at Mindset Health, minds matter.",
+    "url": "https://www.monash.edu/monash-innovation/impact/generator-founders/mindset-health",
+    "pass": 3
+   },
+   {
+    "quote": "TEQSA Provider ID: PRV12140",
+    "url": "https://www.monash.edu/monash-innovation/impact/generator-founders/mindset-health",
+    "pass": 3
+   },
+   {
+    "quote": "CRICOS Provider Number",
+    "url": "https://www.monash.edu/monash-innovation/impact/generator-founders/mindset-health",
+    "pass": 3
+   },
+   {
+    "quote": "Executive Director, Marketing",
+    "url": "https://www.monash.edu/monash-innovation/impact/generator-founders/mindset-health",
+    "pass": 3
+   },
+   {
+    "quote": "Data privacy & cyber security",
+    "url": "https://www.monash.edu/monash-innovation/impact/generator-founders/mindset-health",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing and social media tools",
+    "url": "https://getlatka.com/companies/mindsethealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "Productivity, Hypnotherapy, Psychology, Depression, Hypnosis, Anxiety, Chronic Pain, Sleep, IBS, Self-Esteem, Cognitive Behavioural Therapy, Erectile Dysfunction, CBT, Irritable Bowel Syndrome, Digital Therapeutics",
+    "url": "https://prospeo.io/c/mindset-health-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Our first product, Nerva, helps healthcare providers care for their GI patients with brain-gut therapy delivered through software. Backed by a randomized controlled trial in which 81% of patients saw meaningful improvement in their symptom management, Nerva has grown to help more than 300,000 people and become trusted by thousands of clinicians.",
+    "url": "https://prospeo.io/c/mindset-health-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Behind it is the world’s largest proprietary dataset in gut-brain therapy — millions of hypnotherapy sessions, real consult transcripts, paired symptom data, and proven clinical protocols. By applying AI to this foundation, we’re creating personalized AI therapeutics that can match - and sometimes exceed - the outcomes and personal connection of human care.",
+    "url": "https://prospeo.io/c/mindset-health-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Our vision is simple: when someone is diagnosed with a condition like IBS, their doctor won’t just prescribe a pill — they’ll prescribe an AI therapeutic that taps into the power of the mind to treat the body.",
+    "url": "https://prospeo.io/c/mindset-health-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/mindset-health-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Mindset Health has approximately",
+    "url": "https://prospeo.io/c/mindset-health-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/mindset-health-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/mindset-health-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/mindset-health-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Direct, candid, and kind. We disagree in writing, in meetings, and on Slack, then we commit. Being clear is part of being kind.",
+    "url": "https://www.mindsethealth.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Mindset Health Revenue 2024: $6.8M Est.",
+    "url": "https://getlatka.com/companies/mindsethealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "Mindset Health revenue",
+    "url": "https://getlatka.com/companies/mindsethealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "Mindset Health has not published its revenue. GetLatka estimates it at about $6.8M a year (December 2024).",
+    "url": "https://getlatka.com/companies/mindsethealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "All 2 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/mindsethealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "Mindset Health CEO, founders & employees",
+    "url": "https://getlatka.com/companies/mindsethealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "Alex Naoumidis founded Mindset Health in 2018 and runs it as CEO. Mindset Health had 45 employees (December 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/mindsethealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is Mindset Health's revenue?",
+    "url": "https://getlatka.com/companies/mindsethealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Mindset Health's revenue at about",
+    "url": "https://getlatka.com/companies/mindsethealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Mindset Health have?",
+    "url": "https://getlatka.com/companies/mindsethealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "employees in December 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/mindsethealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/mindsethealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/mindsethealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "Mindset Health Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/mindset-health-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Mindset Health Revenue",
+    "url": "https://prospeo.io/c/mindset-health-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Mindset Health",
+    "url": "https://prospeo.io/c/mindset-health-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/mindset-health-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/mindset-health-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/mindset-health-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Mindset Health?",
+    "url": "https://prospeo.io/c/mindset-health-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Mindset Health generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/mindset-health-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/mindset-health-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/mindset-health-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Mindset Health have?",
+    "url": "https://prospeo.io/c/mindset-health-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/mindset-health-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "We’re building the company that proves brain–body therapy can scale. That standard belongs in everything we ship: every program, every email, every line of code, every interview.",
+    "url": "https://www.mindsethealth.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/mindset-health-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Mindset Health: AI therapeutics — Mindset Health programs have not been evaluated by the FDA, TGA, MHRA or similar regulatory bodies. Users are directed to not make any changes to their prescribed medication or other type of medical treatment without seeking professional medical advice.",
+    "url": "https://www.mindsethealth.com/",
+    "pass": 3
+   },
+   {
+    "quote": "About | Mindset Health — We started Mindset Health in 2019 because an entire category of medicine, the kind that works through the brain instead of the bloodstream, sat untouched while drug pipelines failed the same conditions over and over.",
+    "url": "https://www.mindsethealth.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "Mindset Healthの資金調達・投資家情報 | 海外スタートアップ | FIRST... — Fifty Years、Y Combinator、Alumni Venturesのポートフォリオに掲載される海外スタートアップMindset Healthの企業プロフィール。 Mindset Healthは、脳と身体の神経伝達経路（心身医学・脳腸相関）に着目し、科学的根拠に基づくデジタル催眠療法アプリケーションを開...",
+    "url": "https://www.firstcvc.jp/global/mindsethealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "Mindset HealthがElevenLabsでデジタル治療をパーソナライズ — Jan 20, 2026 · これらの治療モデルは、これまで人間の専門家の数に制限されていましたが、Mindset Healthはそのスケール化を実現しています。 ElevenLabsを使うことで、各ユーザーの症状や音声の好みに合わせてセッションを柔軟に調整できるようになりました。",
+    "url": "https://elevenlabs.io/ja/blog/mindset-health",
+    "pass": 3
+   },
+   {
+    "quote": "Mindset Health: AI therapeutics — Clinically validated programs for the chronic conditions drugs weren't built for. Built with Monash, Baylor, and 20,000+ providers.",
+    "url": "https://www.mindsethealth.com/",
+    "pass": 3
+   },
+   {
+    "quote": "About | Mindset Health — Clinically validated programs for the chronic conditions drugs weren't built for. Built with Monash, Baylor, and 20,000+ providers.",
+    "url": "https://www.mindsethealth.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "Mindset Health - Monash Innovation — At Mindset Health, they believe that access to better health doesn't just belong in your hands - it starts in your mind. They don't come in a bottle, a pill, or a salve. They don't have black box labels or long lists of side-effects. What they do have is a strong evidence base. A focus on helping ...",
+    "url": "https://www.monash.edu/monash-innovation/impact/generator-founders/mindset-health",
+    "pass": 3
+   },
+   {
+    "quote": "Mindset Health (@mindsethealth) • Instagram photos and videos — 3,236 Followers, 4,598 Following, 24 Posts - Mindset Health (@mindsethealth) on Instagram: \"‘A river cuts through a rock not because of its power but it’s persistence.'",
+    "url": "https://www.instagram.com/mindsethealth/",
+    "pass": 3
+   },
+   {
+    "quote": "Mindset Health: AI therapeutics — Short, daily sessions that help you manage the autonomic and cognitive patterns behind anxiety, depression, and the everyday weight of stress. Developed with Dr. Michael Yapko. Pain reprocessing program for chronic back pain. Developed with NeuRA.",
+    "url": "https://www.mindsethealth.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Mindset Health | LinkedIn — Mindset is building AI therapeutics for physical health conditions, powered by a specialized model for psychophysiology. Our first product, Nerva, helps healthcare providers care for their GI...",
+    "url": "https://jp.linkedin.com/company/mindsethealth",
+    "pass": 3
+   },
+   {
+    "quote": "Mindset Health Revenue, Valuation & Funding History (2024) — Sep 2, 2026 · Mindset Health's revenue history, valuation, funding rounds and customer growth for 2024 — see the full breakdown on GetLatka. Updated Apr 10, 2025.",
+    "url": "https://getlatka.com/companies/mindsethealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "Mindset Health Revenue, Funding & Valuation - prospeo.io — Mindset Health has revenue of $3,678,865, estimated valuation of $11,800,000, $12,000,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/mindset-health-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Mindset Health 2026 Company Profile: Valuation, Funding ...Mindset Health - 2026 Company Profile, Team, Funding ... - TracxnMindset Health Company Profile - Office Locations ... - CraftMindset Revenue, Funding & ValuationMindset Health - Crunchbase Company Profile & Funding — Information on valuation, funding, cap tables, investors, and executives for Mindset Health. Use the PitchBook Platform to ",
+    "url": "https://pitchbook.com/profiles/company/279563-86",
+    "pass": 3
+   },
+   {
+    "quote": "Mindset Health - 2026 Company Profile, Team, Funding ... - Tracxn — Mar 24, 2026 · Mindset Health has raised $18.3M in funding from investors like Y Combinator, Giant Leap Fund and Fifty Years. The company has 183 active competitors, including 22 funded and 6 that have exited.",
+    "url": "https://tracxn.com/d/companies/mindsethealth/__KVrKHBLfJO4HTcA9mofUecHdXvr5JX3UiB8GgY2vG5k",
+    "pass": 3
+   },
+   {
+    "quote": "Mindset Health Company Profile - Office Locations ... - CraftMindset Revenue, Funding & ValuationMindset Health - Crunchbase Company Profile & Funding — Mindset Health is a company developing a mobile app for maintaining and improving mental and physical health. It provides a range of hypnotherapy programs targeting health problems such as anxiety, IBS (irritable bowel syndrome), pain, and sleep. ",
+    "url": "https://craft.co/mindset-health",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Our first product, Nerva, helps healthcare providers care for their GI patients with brain-gut therapy delivered through software. Backed by a randomized controlled trial in which 81% of patients saw meaningful improvement in their symptom management, Nerva has grown to help more than 300,000 people and become trusted by thousands of clinicians.",
+    "url": "https://prospeo.io/c/mindset-health-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Scott Kitchell (@ScottKitchell) / X Mindset Health is excited to announce our US$12m ($17.8m) Series A fundraise 🎉 Led by King River Capital with participation from a group of amazing investors. This funding enables us to scale our impact to help millions of people. afr.com/technology/mel…",
+    "url": "https://x.com/ScottKitchell",
+    "pass": 3
+   },
+   {
+    "quote": "@mindsethealth | X The latest posts from @mindsethealth",
+    "url": "https://x.com/mindsethealth",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Mindset Health - LinkedIn Mindset Health | 6,636 followers on LinkedIn. AI therapeutics for physical health conditions. | Mindset is building AI therapeutics for physical health conditions, powered by a specialized...",
+    "url": "https://www.linkedin.com/company/mindsethealth",
+    "pass": 3
+   },
+   {
+    "quote": "Chris Naoumidis - Co-founder & Co-CEO at Mindset Health ...Mindset Medical - LinkedInSimon Raik-Allen - Mindset Health | LinkedInMindset - Mental Health Services - LinkedInMindset First Mental Health & Performance Inc. | LinkedIn Mindset Health builds AI care programs for chronic conditions like IBS (Nerva), chronic pain (Relio), menopause (Evia) and anxiety (Claria). Decades of research show the ",
+    "url": "https://au.linkedin.com/in/chrisnaoumidis",
+    "pass": 3
+   },
+   {
+    "quote": "Simon Raik-Allen - Mindset Health | LinkedInMindset - Mental Health Services - LinkedInMindset First Mental Health & Performance Inc. | LinkedIn Experience: Mindset Health · Education: Monash University · Location: Greater Melbourne Area · 500+ connections on LinkedIn. View Simon Raik-Allen’s profile on LinkedIn, a professional... Mindset - Mental Health Services | 46 followers on LinkedIn. Fast, ",
+    "url": "https://au.linkedin.com/in/simonraikallen",
+    "pass": 3
+   },
+   {
+    "quote": "Chris Naoumidis - Co-founder & Co-CEO at Mindset Health ...Alex Naoumidis - Co-Founder & Co-CEO @ Mindset Health ...加藤貞顕 - Wikipedianote 社長｜加藤貞顕氏と歴代社長の一覧 Mind over matter. Mindset Health builds AI care programs for chronic conditions like IBS (Nerva), chronic pain (Relio), menopause (Evia) and anxiety (Claria). Decades of research show the mind... Alex Naoumidis is the Co-Founder & Co-CEO at Minds",
+    "url": "https://au.linkedin.com/in/chrisnaoumidis",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Mindset Health - FacebookMindSet Healthcare | Fayetteville GA - FacebookFacebook - log in or sign upLog Into FacebookMindset Care - FacebookMindset - Mental Health Matters - FacebookMindset Health - Videos - Facebook May 7, 2025 · Mindset Health. 3,560 likes. Mindset Health designs digital therapeutics for chronic health issues like anxiety & IBS. We help people manage their... Jun 25, 2026 · Mind",
+    "url": "https://www.facebook.com/mindsethealthapp/",
+    "pass": 3
+   },
+   {
+    "quote": "MindSet Healthcare | Fayetteville GA - FacebookFacebook - log in or sign upLog Into FacebookMindset Care - FacebookMindset - Mental Health Matters - FacebookMindset Health - Videos - Facebook Jun 25, 2026 · MindSet Healthcare, Fayetteville. 205 followers · 1 talking about this · 130 were here. Board Certified Psychiatric Nurse Practitioner with a passion for mental health. Advocating to eradi Conn",
+    "url": "https://www.facebook.com/MindSetHealthcare/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.mindsethealth.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mindsethealth.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mindsethealth.com/careers",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.firstcvc.jp/global/mindsethealth.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mindset.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toshin-dental.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.monash.edu/monash-innovation/impact/generator-founders/mindset-health",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.instagram.com/mindsethealth/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mindset.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/mindsethealth.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/mindset-health-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/279563-86",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/mindsethealth/__KVrKHBLfJO4HTcA9mofUecHdXvr5JX3UiB8GgY2vG5k",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ScottKitchell",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/mindsethealth",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://au.linkedin.com/in/chrisnaoumidis",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://au.linkedin.com/in/simonraikallen",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/mindsethealthapp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MindSetHealthcare/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://au.linkedin.com/in/chrisnaoumidis",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/mindsethealth",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Mindsethealth 日本 導入",
+   "results": [
+    "https://www.mindsethealth.com/",
+    "https://www.mindsethealth.com/about",
+    "https://www.firstcvc.jp/global/mindsethealth.com",
+    "https://mindset.co.jp/",
+    "https://elevenlabs.io/ja/blog/mindset-health",
+    "https://prtimes.jp/main/html/rd/p/000000002.000083310.html",
+    "https://prtimes.jp/main/html/rd/p/000000009.000083310.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mindsethealth 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.toshin-dental.com/",
+    "https://www.mindsethealth.com/",
+    "https://www.mindsethealth.com/about",
+    "https://www.monash.edu/monash-innovation/impact/generator-founders/mindset-health",
+    "https://www.ipsen.com/japan/会社/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://jsm-db.info/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mindsethealth Japan",
+   "results": [
+    "https://www.instagram.com/mindsethealth/",
+    "https://www.mindsethealth.com/",
+    "https://www.mindsethealth.com/about",
+    "https://mindset.co.jp/",
+    "https://jp.linkedin.com/company/mindsethealth",
+    "https://www.monash.edu/monash-innovation/impact/generator-founders/mindset-health",
+    "https://elevenlabs.io/ja/blog/mindset-health"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mindsethealth manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Mindsethealth white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://www.autodesk.com/support/partners",
+    "https://www.datto.com/partners/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mindsethealth founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/mindsethealth.com",
+    "https://prospeo.io/c/mindset-health-revenue",
+    "https://pitchbook.com/profiles/company/279563-86",
+    "https://tracxn.com/d/companies/mindsethealth/__KVrKHBLfJO4HTcA9mofUecHdXvr5JX3UiB8GgY2vG5k",
+    "https://craft.co/mindset-health",
+    "https://prospeo.io/c/mindset-revenue",
+    "https://www.crunchbase.com/organization/mindset-e7e8"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Mindsethealth",
+   "results": [
+    "https://note.com/minori_holistic/n/n0def82accdeb?hl=en",
+    "https://note.com/hare9914/n/neeb98511ae38?hl=en",
+    "https://note.com/kenko_renkin/n/n8dbf1639163a?hl=en",
+    "https://note.com/stress_check/n/nfbc6d79d6443?hl=en",
+    "https://note.com/smatsuguma/n/n5ec79b980448?hl=en",
+    "https://note.com/roku_health/n/nbf2046286113?hl=en",
+    "https://note.com/morichanbeta/n/nf56e1a552330?hl=en",
+    "https://note.com/mindset18/n/n8f6f25204b11?hl=en",
+    "https://note.com/marumaru53/n/n8aa30bbd609f?hl=en",
+    "https://note.com/shimidaki/n/nded690718020?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:x.com Mindsethealth",
+   "results": [
+    "https://x.com/mindset_health",
+    "https://x.com/ScottKitchell",
+    "https://x.com/MINDSETUKHQ",
+    "https://x.com/thealphamind_",
+    "https://x.com/mindsetmachine",
+    "https://x.com/wise_mindset",
+    "https://x.com/MindsetMona"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Mindsethealth",
+   "results": [
+    "https://www.linkedin.com/company/mindsethealth",
+    "https://au.linkedin.com/in/chrisnaoumidis",
+    "https://nz.linkedin.com/company/mindsetmedical",
+    "https://au.linkedin.com/in/simonraikallen",
+    "https://uk.linkedin.com/company/mindset-mental-health-services",
+    "https://ca.linkedin.com/company/mindset-first-mental-health-performance-inc",
+    "https://www.linkedin.com/company/mindsetcare"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Mindsethealth",
+   "results": [
+    "https://www.facebook.com/mindsethealthapp/",
+    "https://www.facebook.com/MindSetHealthcare/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/mindsetcare/",
+    "https://www.facebook.com/MindsetMentalHealth/",
+    "https://www.facebook.com/mindsethealthapp/videos/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mindsethealth note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://au.linkedin.com/in/chrisnaoumidis",
+    "https://www.crunchbase.com/person/alexander-naoumidis",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.mindsethealth.com/about",
+    "https://www.mindsethealth.com/",
+    "https://www.cbinsights.com/company/mindset-health/people"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mindsethealth X 投稿",
+   "results": [
+    "https://x.com/mindsethealth",
+    "https://x.com/mindset_health",
+    "https://www.mindsethealth.com/",
+    "https://x.com/Healthy_Mindset",
+    "https://www.mindsethealth.com/about",
+    "https://x.com/mindset_j",
+    "https://x.com/mindset_guide"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部22頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部22頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部22頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部22頁・検索12回）"
+ }
+}

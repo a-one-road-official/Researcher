@@ -1,0 +1,1272 @@
+{
+ "name": "Blueonion",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T07:37:10.421227+00:00",
+ "official_url": "https://www.blueonion.ai/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Before any module runs, Blue Onion builds your source of truth - reconciled across every system and shaped by deep e-commerce expertise. Without it, AI agents hallucinate, margin questions go unanswered and reconciliation becomes an endless project. With it, your team and your agents operate from the same, reliable foundation.",
+    "url": "https://www.blueonion.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Your controller comes in to review - not to rebuild. Month-end becomes a one-day formality instead of a five-day project.",
+    "url": "https://www.blueonion.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "From days to hours. From spreadsheet chaos to a single reconciled truth. See what Blue Onion looks like in practice.",
+    "url": "https://www.blueonion.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Month-end used to be a project.",
+    "url": "https://www.blueonion.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Every story starts the same way: too many spreadsheets, too much time, too little confidence in the number. Here's what changed.",
+    "url": "https://www.blueonion.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "I don't need to question the revenue number. I know it's going to be right because it comes pre-reconciled, straight from Blue Onion.",
+    "url": "https://www.blueonion.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "The best feature of Blue Onion is its ability to provide order-level detail in an organized manner. It enhances accuracy, transparency, and efficiency in revenue recording and reconciliation.",
+    "url": "https://www.blueonion.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "When a brand sells on Shopify, Amazon Seller, TikTok Shop, and in retail, and settles through several payment processors, the cash arrives days later in net amounts that look nothing like the sales behind them. Fees, refunds, chargebacks, reserves, and currency conversion all get bundled into a single deposit.",
+    "url": "https://www.blueonion.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Most finance teams close that gap by hand, in spreadsheets, every single month. And that is not a staffing problem. It is a data problem.",
+    "url": "https://www.blueonion.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Reconciles every payout automatically and produces ERP-ready journal entries, so month-end close becomes a review instead of a rebuild.",
+    "url": "https://www.blueonion.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Explains what moved and why, decomposing margin shifts by channel mix, returns, fees, currency, and product.",
+    "url": "https://www.blueonion.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Behind them is a remote-first team of engineers, accountants, and data scientists spread across several countries. If that sounds like a group you want to work with,",
+    "url": "https://www.blueonion.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Blue Onion has raised 17.6 million USD to date, including a 10 million USD Series A led by Viola FinTech in April 2025. Our investors include angels who have built and run payments businesses at scale, among them Joe Saunders, former Chairman and Chief Executive Officer of Visa.",
+    "url": "https://www.blueonion.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We build with our customers, not just for them, focused on the problems that matter, with efficiency and humility.",
+    "url": "https://www.blueonion.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We show up. We are accountable, approachable, responsive, and helpful.",
+    "url": "https://www.blueonion.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We solve problems together and communicate often. Every voice is equal and every opinion encouraged.",
+    "url": "https://www.blueonion.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We're solving hard financial-data problems together. We're curious people who care about getting the details right.",
+    "url": "https://www.blueonion.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We build with our customers, not just for them, focused on the problems that matter, with efficiency and humility.",
+    "url": "https://www.blueonion.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We show up. We're accountable, approachable, responsive, and helpful.",
+    "url": "https://www.blueonion.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We solve problems together and communicate often. Every voice is equal and every opinion encouraged.",
+    "url": "https://www.blueonion.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "View all open roles on our job board →",
+    "url": "https://www.blueonion.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "The process is described.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "Connect fund discovery to the evidence behind approval, onboarding and continuing review.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "Agents help examine and organize the evidence. People retain the professional judgment.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "Consider the findings, limitations and follow-up context before approving, rejecting or watchlisting a fund.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "Examine investment approach, portfolio management, risk, stewardship and corporate strength. Compare the capability profile, outcome evidence and open questions in context.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "Connect manager responses, source documents and assessment findings to the due-diligence report. Keep evidence gaps, analyst challenge and follow-up in view for the product committee.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "No. Assistance organizes evidence and surfaces questions. The responsible committee retains the decision on approval, rejection or watchlisting.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "The completed diligence record, outstanding questions and review dates provide the context for follow-up and the next annual review.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "BlueOnion is a global, profit-for-purpose applied intelligence company, built for the responsibilities of sustainability and finance across international markets. Commercial discipline supports the people, relationships and capabilities that make our work possible.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "We want capital to reward honest progress, for people and for the planet. That purpose guides what we build and how we work. It is a continuing responsibility, carried through decisions made today and improved as we learn.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "We prioritize anti-bribery/anti-corruption, anti-money laundering, human rights, tax evasion, sanctions, and trade controls. In line with this dedication, we expect our partners, suppliers, and customers to conduct business ethically and in compliance with relevant laws and regulations.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "Beyond compliance, BlueOnion strongly emphasizes responsible business practices and transparency. We strive to uphold the highest standards of integrity and promote accountability while respecting human rights. We proactively address emerging risks and challenges by continuously assessing and updating our policies and procedures.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "Our commitment to ethical conduct and responsible practices mitigates risks, builds trust, and fosters long-term relationships with clients and stakeholders. BlueOnion believes that conducting business with integrity and a solid commitment to responsible practices drives sustainable growth and creates value for all.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "Hong Kong Code of Conduct for ESG Ratings & Data Products Providers",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "This Self-Attestation Document is prepared pursuant to paragraph 2.3 of the Code of Conduct for ESG Ratings and Data Products Providers, developed under the sponsorship of the Hong Kong Securities and Futures Commission through the Hong Kong ESG Ratings and Data Products Providers Voluntary Code of Conduct Working Group.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "1. Principle on Good Governance",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "Principles and Actions",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "1.1 ESG ratings and data products providers should ensure appropriate governance arrangements are in place that enable them to promote and uphold the Principles and overall objectives of the Code of Conduct.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "Governance arrangements for ESG Ratings and Data Products are embedded within BlueOnion's existing corporate and data governance policies, with oversight provided by the senior management team through established processes, controls, and periodic reviews.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "ESG ratings and data products providers should have appropriate governance arrangements in place that:",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "1.4 (A) include a clear organizational structure with well-defined, transparent and consistent roles and responsibilities for personnel involved in the determination, publication, or oversight, as appropriate, of an ESG rating or of an ESG data product; and which",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "BlueOnion maintains a documented organizational structure, with defined roles and responsibilities for ESG Ratings and Data Products functions, ensuring that teams responsible for data, research, product, and compliance are operationally separated to promote independence and integrity.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "1.5 (B) enable them to follow the Principles set out in this Code of Conduct.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "BlueOnion ensures compliance with the Code through its established corporate and data governance policies, supported by internal controls and documented procedures. These cover key areas such as quality assurance, conflicts of interest, transparency, confidentiality, and stakeholder engagement, with all controls subject to periodic review and continuous improvement.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "2. Principle on Securing Quality (Systems and Controls)",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "Add to your account Favorites for quick pattern access and to receive updates and/or promotions by email and/or mail.",
+    "url": "https://www.replacements.com/china-japan-blue-onion/c/44724?srsltid=AY6E962XC_pF2NklUEF6ekeQQ_BKl69TH56nLyhcQre2qVSTgl-hc8U1",
+    "pass": 3
+   },
+   {
+    "quote": "See Very Attractive Price in Cart",
+    "url": "https://www.replacements.com/china-japan-blue-onion/c/44724?srsltid=AY6E962XC_pF2NklUEF6ekeQQ_BKl69TH56nLyhcQre2qVSTgl-hc8U1",
+    "pass": 3
+   },
+   {
+    "quote": "The inventory for the requested item has changed since you viewed this page. This page will be refreshed to show current product availability.",
+    "url": "https://www.replacements.com/china-japan-blue-onion/c/44724?srsltid=AY6E962XC_pF2NklUEF6ekeQQ_BKl69TH56nLyhcQre2qVSTgl-hc8U1",
+    "pass": 3
+   },
+   {
+    "quote": "Privacy Preference Center",
+    "url": "https://www.replacements.com/china-japan-blue-onion/c/44724?srsltid=AY6E962XC_pF2NklUEF6ekeQQ_BKl69TH56nLyhcQre2qVSTgl-hc8U1",
+    "pass": 3
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://www.replacements.com/china-japan-blue-onion/c/44724?srsltid=AY6E962XC_pF2NklUEF6ekeQQ_BKl69TH56nLyhcQre2qVSTgl-hc8U1",
+    "pass": 3
+   },
+   {
+    "quote": "クラウド上でclaude.aiの「Projects」という機能の中にも、同じ名前の知識ベースがあったのです",
+    "url": "https://note.com/lively_fowl6148/n/n6c2f122c6dc7",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by 200+ Leading Retail & E-commerce Brands",
+    "url": "https://www.blueonion.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by Hundreds of Leading E-commerce Brands",
+    "url": "https://www.blueonion.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Exposes clean, reconciled financial data through APIs and event streams, so warehouses, BI tools, and AI agents run on numbers that already tie out.",
+    "url": "https://www.blueonion.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "NEITHER PARTY EXCLUDES LIABILITY FOR DEATH OR PERSONAL INJURY CAUSED BY THAT PARTY'S NEGLIGENCE OR FOR FRAUDULENT MISREPRESENTATION. NO PARTY AFFILIATED WITH BlueOnion SHALL HAVE ANY LIABILITY TO ANY MAMBER, AUTHORIZED USER(S), CLIENTS OR ANY OTHER THIRD PARTY UNDER THE AGREEMENT.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "- The pieces in this section are handcrafted and made by our craftsmen at the time of order using components from this manufacturer.",
+    "url": "https://www.replacements.com/china-japan-blue-onion/c/44724?srsltid=AY6E962XC_pF2NklUEF6ekeQQ_BKl69TH56nLyhcQre2qVSTgl-hc8U1",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Hours / month on revenue accounting",
+    "url": "https://www.blueonion.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Share of revenue discrepancies you catch in time to act on. Conservative to start. Many find it higher.",
+    "url": "https://www.blueonion.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "At the end of the day, revenue should just be revenue — and Blue Onion makes that possible. It cleans the data so we can spend our time analyzing it instead of cleaning it. It makes your life a whole lot easier.",
+    "url": "https://www.blueonion.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "I don't need to question the revenue number. I know it's going to be right because it comes pre-reconciled, straight from Blue Onion.",
+    "url": "https://www.blueonion.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "The best feature of Blue Onion is its ability to provide order-level detail in an organized manner. It enhances accuracy, transparency, and efficiency in revenue recording and reconciliation.",
+    "url": "https://www.blueonion.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "When a brand sells on Shopify, Amazon Seller, TikTok Shop, and in retail, and settles through several payment processors, the cash arrives days later in net amounts that look nothing like the sales behind them. Fees, refunds, chargebacks, reserves, and currency conversion all get bundled into a single deposit.",
+    "url": "https://www.blueonion.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We want capital to reward honest progress, for people and for the planet. That purpose guides what we build and how we work. It is a continuing responsibility, carried through decisions made today and improved as we learn.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "1.1 ESG ratings and data products providers should ensure appropriate governance arrangements are in place that enable them to promote and uphold the Principles and overall objectives of the Code of Conduct.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "Governance arrangements for ESG Ratings and Data Products are embedded within BlueOnion's existing corporate and data governance policies, with oversight provided by the senior management team through established processes, controls, and periodic reviews.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "ESG ratings and data products providers should have appropriate governance arrangements in place that:",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "BlueOnion has implemented a Conflicts of Interest (COI) Policy designed to ensure decisions are independent and free from political or economic interference. The policy covers the identification, management, and disclosure of actual and potential conflicts that may arise from organizational structure, business activities, or financial interests of the company and its employees.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "3.9 (B) structuring reporting lines for such staff and their compensation arrangements to eliminate or appropriately manage actual and potential conflicts of interest related to their ESG ratings and data products;",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "ESG Ratings teams are structurally separated from commercial functions, with compensation based on objective performance metrics rather than client revenue.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "3.10 (C) not compensating or evaluating such staff on the basis of the amount of revenue that an ESG rating and data products provider derives from an entity for which such staff provides ESG ratings and data products, or with which such staff regularly interact regarding such ESG ratings and data products; and",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "Staff involved in ESG Ratings are not compensated or evaluated on the basis of revenue generated from rated entities, ensuring independence and integrity of assessments.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "3.11 (D) where consistent with confidentiality, contractual and other business, legal and regulatory requirements, disclosing in respect of such staff the general nature of the compensation arrangement or any other business or financial relationships that exist with an entity for which the ESG ratings and data products provider provides ESG ratings or data products.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "5.5 (B) adopt and implement written policies and procedures designed to address the use of non-public information only for purposes related to their ESG ratings and data products or otherwise in accordance with their confidentiality arrangements with the entity; and",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "All trademarks and service marks, including but not limited to BlueOnion.Today, BlueConnect, BlueOnion FundBase, and BlueOnion DueD Vault are owned by BlueOnion Group Holdings Limited, a company registered in the Cayman Islands. The lack of explicit trademark symbols here does not imply relinquishment of any intellectual property rights by BlueOnion.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "reply to your inquiry and arrange a guided tour or demonstration",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "a buyer or investor, if all or part of our business is reorganized, merged or sold, under confidentiality terms",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "You can also contact the data protection authority where you live, listed in section 12.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "Product Output(s) (or materially similar versions of those Product Output(s)) in print or static electronic format may not be distributed to more than twenty-five (25) individuals in total (such individuals must be employees of the Customer) and, unless a separate license is obtained from BlueOnion, these persons may not redistribute those Product Output(s) to anyone;",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "Representations and Warranties by the Customer and Authorized User(s). By the entering into the Agreement by the Customer, the Customer and Authorized User(s) each represent, warrant and covenant to BlueOnion that:",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "BlueOnion DOES NOT WARRANT THAT THIS PLATFORM COMPLIES WITH THE SECURITIES LAWS OF ANY JURISDICTION OR WITH THE REQUIREMENTS OF ANY OTHER REGULATORY BODY IN ANY JURISDICTION IN WHICH THE PLATFORM IS ACCESSED OR USED.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "Customers and banks need information about the businesses in their supply chains and portfolios. Start organizing the evidence once, then draw on it when the next question arrives.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "PART OF THE BLUEONION ECOSYSTEM",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Email contact@blueonion.today",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "Where information requests are made, BlueOnion provides clear resources or a dedicated email to ensure consistent communication.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "Where information requests are made, BlueOnion provides clear resources or a dedicated email to inform covered entities of requests and relevant data categories.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "Where information requests are made, BlueOnion provides clear resources or a dedicated email for covered entities to raise factual errors or omissions.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "Where information requests are made, BlueOnion provides clear resources or a dedicated email describing the process of interaction and opportunities for review.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "This policy explains how we collect, use, share and protect personal data when you visit our website, contact us, attend our events or use our platform.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "Contact details: your name, company email address, phone number, company or organization, job title, and country or region",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "We send marketing only to people who choose to receive it. You can change your mind at any time by clicking \"unsubscribe\" in any email or by writing to us at the address below. We respect Singapore's Do Not Call Registry for calls and messages to Singapore numbers.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "service providers who host our website and platform, send our emails, or help us understand website use, under contracts that require them to protect your data",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "16. Contact us",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "Data Protection Officer, BlueOnion Pte. Ltd. Email:",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "contact@blueonion.today",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "\"BlueOnion Sales Representative\" shall mean the sales representative of BlueOnion whose name and email address are provided against the sub-heading BlueOnion Sales Representative in Section C of the Form.",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "Add to your account Favorites for quick pattern access and to receive updates and/or promotions by email and/or mail.",
+    "url": "https://www.replacements.com/china-japan-blue-onion/c/44724?srsltid=AY6E962XC_pF2NklUEF6ekeQQ_BKl69TH56nLyhcQre2qVSTgl-hc8U1",
+    "pass": 3
+   },
+   {
+    "quote": "The pieces below are not currently in stock. Click the \"Find This for Me\" button and either sign in or create an account to add pieces to your request list. We will notify you via email once we have stock.",
+    "url": "https://www.replacements.com/china-japan-blue-onion/c/44724?srsltid=AY6E962XC_pF2NklUEF6ekeQQ_BKl69TH56nLyhcQre2qVSTgl-hc8U1",
+    "pass": 3
+   },
+   {
+    "quote": "Please email an update if you find the following piece:",
+    "url": "https://www.replacements.com/china-japan-blue-onion/c/44724?srsltid=AY6E962XC_pF2NklUEF6ekeQQ_BKl69TH56nLyhcQre2qVSTgl-hc8U1",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "blue onion - Mount-O Design — blue onion - Mount-O Design mount-o.com https://www.mount-o.com > blueonion",
+    "url": "https://www.mount-o.com/blueonion",
+    "pass": 3
+   },
+   {
+    "quote": "BLUE ONION （ブルーオニオン） | 事業再構築補助金の成功事例 — BLUE ONION （ブルーオニオン） | 事業再構築補助金の成功事例 補助金コネクト https://financeinjapan.com > 支援サービス > 事例",
+    "url": "https://financeinjapan.com/case/blue-onion-saikochiku",
+    "pass": 3
+   },
+   {
+    "quote": "Financial Intelligence Platform for E-commerce | Blue Onion — Financial Intelligence Platform for E-commerce | Blue Onion Blue Onion Labs https://www.blueonion.ai",
+    "url": "https://www.blueonion.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "BlueOnion — Stand behind every decision. — BlueOnion — Stand behind every decision. BlueOnion https://www.blueonion.today",
+    "url": "https://www.blueonion.today/",
+    "pass": 3
+   },
+   {
+    "quote": "フラワーショップ | ブルーオニオン: BLUE ONION | 大阪市 — フラワーショップ | ブルーオニオン: BLUE ONION | 大阪市 blueonion-osaka.com https://www.blueonion-osaka.com",
+    "url": "https://www.blueonion-osaka.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Blue Onion 株式会社（閉鎖） | Gビズインフォ — Blue Onion 株式会社（閉鎖） | Gビズインフォ info.gbiz.go.jp https://info.gbiz.go.jp > hojin > ichiran",
+    "url": "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=6011001109914",
+    "pass": 3
+   },
+   {
+    "quote": "CONTACT | BLUE ONION — CONTACT | BLUE ONION blueonion-osaka.com https://www.blueonion-osaka.com > contact",
+    "url": "https://www.blueonion-osaka.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "Japan , Blue Onion | Replacements, Ltd. — Japan , Blue Onion | Replacements, Ltd. Replacements, Ltd. https://www.replacements.com > chin...",
+    "url": "https://www.replacements.com/china-japan-blue-onion/c/44724?srsltid=AY6E962XC_pF2NklUEF6ekeQQ_BKl69TH56nLyhcQre2qVSTgl-hc8U1",
+    "pass": 3
+   },
+   {
+    "quote": "Blue Onion Japan - Etsy — Blue Onion Japan - Etsy Etsy https://www.etsy.com > market > blue...",
+    "url": "https://www.etsy.com/market/blue_onion_japan",
+    "pass": 3
+   },
+   {
+    "quote": "Blue Onion - Wikipedia — Blue Onion - Wikipedia Wikipedia https://en.wikipedia.org > Blue_Onion",
+    "url": "https://en.wikipedia.org/wiki/Blue_Onion",
+    "pass": 3
+   },
+   {
+    "quote": "Blue Onion , Japan , White w/Blue Flowers,Innerband ... - eBay — Blue Onion , Japan , White w/Blue Flowers,Innerband ... - eBay eBay https://www.ebay.com > ... > Plates",
+    "url": "https://www.ebay.com/itm/153797888495",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Stories : E-commerce Finance Teams | Blue Onion — Customer Stories : E-commerce Finance Teams | Blue Onion Blue Onion Labs https://www.blueonion.ai > customers",
+    "url": "https://www.blueonion.ai/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Blue Onion | LinkedIn — Blue Onion | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/blue-onion-fintech",
+    "pass": 3
+   },
+   {
+    "quote": "Blue Onion 2026 Company Profile - PitchBook — Blue Onion 2026 Company Profile - PitchBook PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/439353-82",
+    "pass": 3
+   },
+   {
+    "quote": "Blue Onion Labs - Crunchbase Company Profile & Funding — Blue Onion Labs - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > blue-o...",
+    "url": "https://www.crunchbase.com/organization/blue-onion-labs",
+    "pass": 3
+   },
+   {
+    "quote": "E-commerce Financial Intelligence: FAQ | Blue Onion — E-commerce Financial Intelligence: FAQ | Blue Onion Blue Onion Labs https://www.blueonion.ai > faq",
+    "url": "https://www.blueonion.ai/faq",
+    "pass": 3
+   },
+   {
+    "quote": "Blue Onion Raises $10 Million Series A-Building The ... — Blue Onion Raises $10 Million Series A-Building The ... PR Newswire https://www.prnewswire.com > blue-o...",
+    "url": "https://www.prnewswire.com/news-releases/blue-onion-raises-10-million-series-abuilding-the-financial-data-infrastructure-layer-that-cfos-will-rely-on-to-power-the-next-generation-of-ai-302429944.html",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Ｂｌｕｅ Ｏｎｉｏｎ株式会社（閉鎖） | 6011001109914 | Gビズインフォ",
+    "url": "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=6011001109914",
+    "pass": 3
+   },
+   {
+    "quote": "東京都渋谷区渋谷３丁目１－９ＹＡＺＡＷＡビル３階",
+    "url": "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=6011001109914",
+    "pass": 3
+   },
+   {
+    "quote": "東京都 渋谷区 渋谷 ３－１－９ ＹＡＺＡＷＡビル３階",
+    "url": "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=6011001109914",
+    "pass": 3
+   },
+   {
+    "quote": "Japan, Blue Onion | Replacements, Ltd.",
+    "url": "https://www.replacements.com/china-japan-blue-onion/c/44724?srsltid=AY6E962XC_pF2NklUEF6ekeQQ_BKl69TH56nLyhcQre2qVSTgl-hc8U1",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "久保田大悟｜ BlueOnion 店主の商品一覧 - note 久保田大悟｜ BlueOnion 店主の商品一覧 - note note https://note.com > lively_fowl6148 > store",
+    "url": "https://note.com/lively_fowl6148/store",
+    "pass": 3
+   },
+   {
+    "quote": "第二の脳」をつくり始めた｜久保田大悟｜ BlueOnion 店主 - note 第二の脳」をつくり始めた｜久保田大悟｜ BlueOnion 店主 - note note https://note.com > コンピュータ・IT > AI",
+    "url": "https://note.com/lively_fowl6148/n/n6c2f122c6dc7",
+    "pass": 3
+   },
+   {
+    "quote": "久保田大悟｜ BlueOnion 店主｜note - たまねぎ、AIたちと組む。 久保田大悟｜ BlueOnion 店主｜note - たまねぎ、AIたちと組む。 note https://note.com > lively_fowl6148",
+    "url": "https://note.com/lively_fowl6148/m/m23b786f99228",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "久保田大悟｜BlueOnion店主の商品一覧｜note",
+    "url": "https://note.com/lively_fowl6148/store",
+    "pass": 3
+   },
+   {
+    "quote": "https://blueonion.theshop.jp",
+    "url": "https://note.com/lively_fowl6148/store",
+    "pass": 3
+   },
+   {
+    "quote": "★直近ご予約★お取り寄せ12月上旬お届け★Vネックプルオーバー 720009 flamingo farm",
+    "url": "https://note.com/lively_fowl6148/store",
+    "pass": 3
+   },
+   {
+    "quote": "★直近ご予約★お取り寄せ12月上旬お届け★ワッフルニットクルーネック 720008 flamingo farm",
+    "url": "https://note.com/lively_fowl6148/store",
+    "pass": 3
+   },
+   {
+    "quote": "★再入荷★入荷即完売★大人気★爆暖裏起毛マイクロリブスカート 80269522 Dignité Collier",
+    "url": "https://note.com/lively_fowl6148/store",
+    "pass": 3
+   },
+   {
+    "quote": "こちらは2026年11月29日にお問い合わせ頂きましたM.Yさまに向けて限定で設定した特別ページです。こちらでのM.Yさまさま以外のお客様からのご注文はご遠慮ください。",
+    "url": "https://note.com/lively_fowl6148/store",
+    "pass": 3
+   },
+   {
+    "quote": "★ M.Yさま以外からのお支払いについてはキャンセル・ご返金には応じかねますので、ご注意ください。",
+    "url": "https://note.com/lively_fowl6148/store",
+    "pass": 3
+   },
+   {
+    "quote": "●またどなた様も、ご決済いただきました後の自己都合による納品前キャンセル・納品後返品、ならびに決済内容の変更・交換等には応じかねますのでご了承の上、ご決済ください。",
+    "url": "https://note.com/lively_fowl6148/store",
+    "pass": 3
+   },
+   {
+    "quote": "だから、「第二の脳」をつくり始めた｜久保田大悟｜BlueOnion店主",
+    "url": "https://note.com/lively_fowl6148/n/n6c2f122c6dc7",
+    "pass": 3
+   },
+   {
+    "quote": "「second-brain」というフォルダを作りました。",
+    "url": "https://note.com/lively_fowl6148/n/n6c2f122c6dc7",
+    "pass": 3
+   },
+   {
+    "quote": "決めたことを、ただしまっておくためではありません。",
+    "url": "https://note.com/lively_fowl6148/n/n6c2f122c6dc7",
+    "pass": 3
+   },
+   {
+    "quote": "次に判断するとき、そこへ戻って、もう一度使うための場所です。",
+    "url": "https://note.com/lively_fowl6148/n/n6c2f122c6dc7",
+    "pass": 3
+   },
+   {
+    "quote": "この第二の脳が、一つではなかったと分かります。",
+    "url": "https://note.com/lively_fowl6148/n/n6c2f122c6dc7",
+    "pass": 3
+   },
+   {
+    "quote": "信州・諏訪湖のほとりで、四代続くレディースセレクトショップ、",
+    "url": "https://note.com/lively_fowl6148/n/n6c2f122c6dc7",
+    "pass": 3
+   },
+   {
+    "quote": "GPTとClaudeに分けて任せています。",
+    "url": "https://note.com/lively_fowl6148/n/n6c2f122c6dc7",
+    "pass": 3
+   },
+   {
+    "quote": "入力の手間は減った一方で、確認したり、直したり、",
+    "url": "https://note.com/lively_fowl6148/n/n6c2f122c6dc7",
+    "pass": 3
+   },
+   {
+    "quote": "長野県岡谷市で、創業120年ほどの洋服屋「ブルーオニオン」を営んでいます。",
+    "url": "https://note.com/lively_fowl6148/m/m23b786f99228",
+    "pass": 3
+   },
+   {
+    "quote": "AIの専門家でも、情報システムの担当者でもない店主が、GPTやClaudeたちと仕事を始めてから起きたことを綴る実録で…",
+    "url": "https://note.com/lively_fowl6148/m/m23b786f99228",
+    "pass": 3
+   },
+   {
+    "quote": "GPTを編集者に、Claudeを執筆者に。服屋がAIたちに「持ち場」を作った理由",
+    "url": "https://note.com/lively_fowl6148/m/m23b786f99228",
+    "pass": 3
+   },
+   {
+    "quote": "「TOMOKOらしさ」をAIへ伝えようとして、12年分の店の言葉を読み直すことになった",
+    "url": "https://note.com/lively_fowl6148/m/m23b786f99228",
+    "pass": 3
+   },
+   {
+    "quote": "GPT・Claude・自分の仕事分担をつくる実践シート――答えが食い違ったときの確認表つき",
+    "url": "https://note.com/lively_fowl6148/m/m23b786f99228",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "The Blue Onion (@BlueOnionResto) / X The Blue Onion (@BlueOnionResto) / X X https://x.com > BlueOnionResto",
+    "url": "https://x.com/BlueOnionResto",
+    "pass": 3
+   },
+   {
+    "quote": "久保田大悟｜ BlueOnion 店主｜たまねぎ、AIたちと組む。 - X 久保田大悟｜ BlueOnion 店主｜たまねぎ、AIたちと組む。 - X X https://x.com > daigokubota",
+    "url": "https://x.com/daigokubota",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "BlueOnion - LinkedIn BlueOnion - LinkedIn LinkedIn https://hk.linkedin.com > blueonion",
+    "url": "https://hk.linkedin.com/company/blueonion",
+    "pass": 3
+   },
+   {
+    "quote": "Blue Onion | LinkedIn Blue Onion | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/blue-onion-fintech",
+    "pass": 3
+   },
+   {
+    "quote": "Elsa Pau - Founder and CEO at BlueOnion , a fintech that ... Elsa Pau - Founder and CEO at BlueOnion , a fintech that ... LinkedIn https://hk.linkedin.com > elsa-pau-ba...",
+    "url": "https://hk.linkedin.com/in/elsa-pau-ba279210",
+    "pass": 3
+   },
+   {
+    "quote": "Lyndsey Bunting - CEO/Co-Founder @ Blue Onion - LinkedIn Lyndsey Bunting - CEO/Co-Founder @ Blue Onion - LinkedIn LinkedIn https://www.linkedin.com > lyndseyb...",
+    "url": "https://www.linkedin.com/in/lyndseybunting",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "The Blue Onion (@TheBlueOnion) - Facebook The Blue Onion (@TheBlueOnion) - Facebook Facebook https://www.facebook.com > ... > New American Restaurant",
+    "url": "https://www.facebook.com/TheBlueOnion/",
+    "pass": 3
+   },
+   {
+    "quote": "BlueOnion Andover - Facebook BlueOnion Andover - Facebook Facebook https://www.facebook.com > ... > Cafe > Coffee shop",
+    "url": "https://www.facebook.com/p/BlueOnion-Andover-61577068081529/",
+    "pass": 3
+   },
+   {
+    "quote": "Blue onion quilt pattern review - Facebook Blue onion quilt pattern review - Facebook Facebook https://www.facebook.com > quiltersparadise > posts",
+    "url": "https://www.facebook.com/groups/quiltersparadise/posts/1542286403876441/",
+    "pass": 3
+   },
+   {
+    "quote": "The Blue Onion | Blissfield MI - Facebook The Blue Onion | Blissfield MI - Facebook Facebook https://www.facebook.com > ... > Antique Store",
+    "url": "https://www.facebook.com/p/The-Blue-Onion-61557209252900/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.blueonion.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.blueonion.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.blueonion.ai/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.blueonion.ai/careers",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.blueonion.ai/Logos/dossier-logo.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.blueonion.ai/Logos/supergoop_logo_desktop.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.blueonion.ai/Logos/CSE_LongLogo_Black_2025_360x30.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.mount-o.com/blueonion",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://financeinjapan.com/case/blue-onion-saikochiku",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.blueonion.today/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.blueonion-osaka.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://item.rakuten.co.jp/livingwell-de/cb060/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=6011001109914",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.blueonion-osaka.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.replacements.com/china-japan-blue-onion/c/44724?srsltid=AY6E962XC_pF2NklUEF6ekeQQ_BKl69TH56nLyhcQre2qVSTgl-hc8U1",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.etsy.com/market/blue_onion_japan",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Blue_Onion",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ebay.com/itm/153797888495",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.blueprism.com/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://c3.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.10comwebdevelopment.com/whitelabel-reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/blue-onion-fintech",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/439353-82",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/blue-onion-labs",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/lively_fowl6148/store",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/lively_fowl6148/n/n6c2f122c6dc7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/lively_fowl6148/m/m23b786f99228",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/BlueOnionResto",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/daigokubota",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://hk.linkedin.com/company/blueonion",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/blue-onion-fintech",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://hk.linkedin.com/in/elsa-pau-ba279210",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/lyndseybunting",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TheBlueOnion/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/BlueOnion-Andover-61577068081529/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/quiltersparadise/posts/1542286403876441/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/The-Blue-Onion-61557209252900/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/daigokubota",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Blueonion 日本 導入",
+   "results": [
+    "https://www.mount-o.com/blueonion",
+    "https://financeinjapan.com/case/blue-onion-saikochiku",
+    "https://www.blueonion.ai/",
+    "https://www.blueonion.today/",
+    "https://www.blueonion-osaka.com/",
+    "https://www.instagram.com/blueonion_flower/",
+    "https://www.instagram.com/reel/Db7RWsSvE42/",
+    "https://www.etsy.com/jp/market/blue_onion_japan",
+    "https://hk.linkedin.com/company/blueonion",
+    "https://blueonion.theshop.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Blueonion 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.blueonion-osaka.com/",
+    "https://item.rakuten.co.jp/livingwell-de/cb060/",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=6011001109914",
+    "https://www.blueonion-osaka.com/contact",
+    "https://www.emmywash.com/pages/4090686/page_202007272304",
+    "https://www.bizloop.jp/c00001132/",
+    "https://entrenet.jp/dokuritsu/Y1300-Y1400/PF48/",
+    "https://miyatake-law.com/companies-detail-07.html",
+    "https://www.blueskyinc.jp/",
+    "https://dolphin-s.co.jp.siteindices.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Blueonion Japan",
+   "results": [
+    "https://www.replacements.com/china-japan-blue-onion/c/44724?srsltid=AY6E962XC_pF2NklUEF6ekeQQ_BKl69TH56nLyhcQre2qVSTgl-hc8U1",
+    "https://www.etsy.com/market/blue_onion_japan",
+    "https://en.wikipedia.org/wiki/Blue_Onion",
+    "https://www.ebay.com/itm/153797888495",
+    "https://www.mount-o.com/blueonion",
+    "https://hk.linkedin.com/company/blueonion",
+    "https://poshmark.com/listing/Blue-Onion-Vintage-Sugar-Bowl-Japan-5dfce63c3f79ea6e0bb683e8?srsltid=AY6E961y-w3IT5eiij8YWXzmMv9oaMS40aks5SXo3dALpk6z6x7-Lfvz",
+    "https://tabelog.com/en/kyoto/A2601/A260403/26006290/",
+    "https://www.blueonion.ai/",
+    "https://www.blueonion.today/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Blueonion manufacturing customer case study",
+   "results": [
+    "https://www.blueprism.com/resources/case-studies/",
+    "https://c3.ai/customers",
+    "https://www.blueonion.ai/customers",
+    "https://www.factbird.com/resources/case-studies",
+    "https://www.globalshopsolutions.com/manufacturing-case-studies",
+    "https://www.fergusonindustrial.com/case-studies/",
+    "https://f7i.ai/case-studies",
+    "https://go.perceptyx.com/customer-stories",
+    "https://www.hpe.com/us/en/customer-case-studies.html",
+    "https://www.casestudies.com/company/fantich-media/case-study/blue-onion-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Blueonion white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://webinone.com/reseller-program",
+    "https://www.10comwebdevelopment.com/whitelabel-reseller-program",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "https://www.agencyplatform.com/seo-reseller-program/",
+    "https://wayfront.com/features/resellers",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Blueonion founded funding employees revenue",
+   "results": [
+    "https://www.linkedin.com/company/blue-onion-fintech",
+    "https://pitchbook.com/profiles/company/439353-82",
+    "https://www.crunchbase.com/organization/blue-onion-labs",
+    "https://www.blueonion.ai/faq",
+    "https://www.prnewswire.com/news-releases/blue-onion-raises-10-million-series-abuilding-the-financial-data-infrastructure-layer-that-cfos-will-rely-on-to-power-the-next-generation-of-ai-302429944.html",
+    "https://exa.ai/websets/directory/blue-onion-executives",
+    "https://www.ycombinator.com/companies/blue-onion",
+    "https://yespress.io/blue-onion",
+    "https://www.fureyfs.com/partners/https-partners-fureyfs-com-blue-onion-labs-inc",
+    "https://prospeo.io/c/blue-onion-revenue"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Blueonion",
+   "results": [
+    "https://note.com/lively_fowl6148/store",
+    "https://note.com/lively_fowl6148/n/n6c2f122c6dc7",
+    "https://note.com/lively_fowl6148/m/m23b786f99228",
+    "https://note.com/lively_fowl6148/n/nafb9ed6485d0",
+    "https://note.com/lively_fowl6148/n/n50ac5f281139",
+    "https://note.com/lively_fowl6148/n/nc8f894431d95",
+    "https://note.com/chocolat22/n/nbf774116e84b?hl=en",
+    "https://note.com/lively_fowl6148/m/m23b786f99228/hashtag/%E3%82%A2%E3%83%91%E3%83%AC%E3%83%AB",
+    "https://note.com/lively_fowl6148/n/nf4c5066e11a9",
+    "https://note.com/lively_fowl6148"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com Blueonion",
+   "results": [
+    "https://x.com/BlueOnionResto",
+    "https://x.com/daigokubota",
+    "https://x.com/11mB763Tbn23Xi/status/2126447245772120140",
+    "https://x.com/11mB763Tbn23Xi/status/2116539851294052758",
+    "https://x.com/SilverbergJapan/status/2022233617041420796",
+    "https://x.com/suicidetoto",
+    "https://x.com/getvent",
+    "https://x.com/WildcardWares",
+    "https://x.com/Jojomama38/status/2126165961262960752",
+    "https://x.com/OnmyojigameJP/status/1050310155378806785"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com Blueonion",
+   "results": [
+    "https://hk.linkedin.com/company/blueonion",
+    "https://www.linkedin.com/company/blue-onion-fintech",
+    "https://hk.linkedin.com/in/elsa-pau-ba279210",
+    "https://www.linkedin.com/in/lyndseybunting",
+    "https://uk.linkedin.com/company/blue-onion-ai",
+    "https://www.linkedin.com/company/blueonionmedia",
+    "https://www.linkedin.com/posts/y-combinator_blue-onion-has-raised-10m-in-series-a-funding-activity-7318326061811777537-2tZO",
+    "https://www.linkedin.com/in/roigavrieli",
+    "https://my.linkedin.com/in/khairol-izwan",
+    "https://www.linkedin.com/company/blueonion"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:facebook.com Blueonion",
+   "results": [
+    "https://www.facebook.com/TheBlueOnion/",
+    "https://www.facebook.com/p/BlueOnion-Andover-61577068081529/",
+    "https://www.facebook.com/groups/quiltersparadise/posts/1542286403876441/",
+    "https://www.facebook.com/p/The-Blue-Onion-61557209252900/",
+    "https://www.facebook.com/groups/ScrappyGirlsClub/posts/4399852996952793/",
+    "https://www.facebook.com/thebrooklynteacup/posts/imagine-being-a-peach-for-hundreds-of-years-and-having-everyone-insist-youre-an-/1737784805022773/",
+    "https://www.facebook.com/groups/58137761192/posts/10159067914151193/",
+    "https://www.facebook.com/groups/58137761192/posts/10159116820551193/",
+    "https://www.facebook.com/p/BlueOnion-Creation-61559137440089/",
+    "https://www.facebook.com/BlueOnion/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Blueonion note 社長",
+   "results": [
+    "https://www.udiscovermusic.jp/stories/blue-note-president-don-was-interview",
+    "https://www.j-wave.co.jp/original/tokyounited/archives/feature-focus/2025/07/04-071659.html",
+    "https://www.facebook.com/BLUE.NOTE.TOKYO.official/videos/special-message-don-was-from-blue-note-records/1164238092173415/",
+    "https://rollingstonejapan.com/articles/detail/43225",
+    "https://note.com/lively_fowl6148/m/m23b786f99228/hashtag/%E3%82%A2%E3%83%91%E3%83%AC%E3%83%AB",
+    "https://www.instagram.com/p/DN2QJ9Z0k0X/",
+    "https://brutus.jp/post-318693/",
+    "https://www.bluenote.co.jp/jp/artists/don-was/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.blueonion.today/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Blueonion X 投稿",
+   "results": [
+    "https://x.com/daigokubota",
+    "https://www.instagram.com/reel/C6BIWtDpz1D/",
+    "https://www.pixiv.net/users/117403538/illustrations",
+    "https://en.wikipedia.org/wiki/X_Corp._v._Operation_Bluebird",
+    "https://www.ekiten.jp/shop_5689761/",
+    "https://www.instagram.com/reel/DBX-mpdpAkH/",
+    "https://www.itmedia.co.jp/news/article/2608/27/2000000842/",
+    "https://www.nikkei.com/article/DGXZQOGN18DYN0Y4A011C2000000/",
+    "https://x.com/_BlueOnion/status/2116591601749565691",
+    "https://x.com/BlueOnion350"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像3件／外部35頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式4頁／PDF・画像3件／外部35頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像3件／外部35頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像3件／外部35頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像3件／外部35頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像3件／外部35頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式4頁／PDF・画像3件／外部35頁・検索12回）"
+ }
+}

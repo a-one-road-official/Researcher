@@ -1,0 +1,628 @@
+{
+ "name": "株式会社メムス・コア",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:45:31.734813+00:00",
+ "official_url": "http://mems-core.com",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "MEMSの設計・開発、試作及び製造 MEMS製造技術の開発 MEMS開発受託サービス",
+    "url": "https://www.mems-core.com/about/corporate-profile.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長 蔡　正茂",
+    "url": "https://www.mems-core.com/about/corporate-profile.html",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役社長",
+    "value": "蔡　正茂",
+    "url": "https://www.mems-core.com/about/corporate-profile.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社・泉工場： 〒981-3206　宮城県仙台市泉区明通3-11-1 TEL : 022-777-8717 FAX : 022-777-8718",
+    "url": "https://www.mems-core.com/about/corporate-profile.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "新世代MEMS製品の開発・製品化などフレキシブルに対応",
+    "url": "https://www.mems-core.com/",
+    "pass": 1
+   },
+   {
+    "quote": "その技術は、プリンターヘッド、自動車のエアバッグ、携帯電話やゲーム機等で使われる加速度センサーや、プロジェクターで光を制御するミラーデバイスなど、幅広い分野における多様な製品の高付加価値化(高機能化、安全化等)を支える必要不可欠なデバイスとして活用されています",
+    "url": "https://www.mems-core.com/service/mems.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の製品コンセプトに基づき当社がデバイス及びプロセス設計をお受けいたします",
+    "url": "https://www.mems-core.com/service/original.html",
+    "pass": 3
+   },
+   {
+    "quote": "製品コンセプト検討段階からご相談をお受けいたします",
+    "url": "https://www.mems-core.com/service/original.html",
+    "pass": 3
+   },
+   {
+    "quote": "私たちの製品についてのお問い合わせをお待ちしております",
+    "url": "https://www.mems-core.com/about/inquiry.html",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "量産、試作の受託はもちろん、設計から量産までトータルでサポート",
+    "url": "https://www.mems-core.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ご相談受付から、プロセス提案、見積提示、試作まで経験豊富なスタッフが迅速にご対応",
+    "url": "https://www.mems-core.com/",
+    "pass": 1
+   },
+   {
+    "quote": "パターン転写技術により、必要十分な少量の金材料の使用で接合・気密封止を実現",
+    "url": "https://www.mems-core.com/service/jirei/jirei12.html",
+    "pass": 1
+   },
+   {
+    "quote": "デバイス設計からプロトデバイスまでトータルサポートするメムス・コアの受託開発の特徴、研究開発・試作環境やサービスフローについて",
+    "url": "https://www.mems-core.com/service/entrust/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "単一工程は勿論のこと、デバイス設計・シミュレーション・原理試作・プロトデバイス試作・量産までをトータルでサポートいたします",
+    "url": "https://www.mems-core.com/service/entrust/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ回答、見積り提示、プロセス提案、試作（加工）までをお待たせすることなく迅速に対応いたします",
+    "url": "https://www.mems-core.com/service/entrust/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "メムス・コアではお客様のご希望に応えられますよう、多種多様なプロセスニーズに対応したMEMSフィールドを確立し、さまざまなMEMSデバイスの試作開発に対応いたします",
+    "url": "https://www.mems-core.com/service/entrust/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "すべてのお客様の要望に応えるべく、絶縁膜形成やレジスト塗布、ドライエッチングなど、豊富な試作プロセスメニューをご用意しています",
+    "url": "https://www.mems-core.com/service/entrust/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "さまざまな試作手法から最適な方法を選択できます",
+    "url": "https://www.mems-core.com/service/entrust/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "メムス・コアの開発では、デバイス設計からシミュレーション、試作・評価までサポート",
+    "url": "https://www.mems-core.com/service/entrust/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "厚膜レジスト SU-8を使った試作例",
+    "url": "https://www.mems-core.com/service/jirei/jirei08.html",
+    "pass": 1
+   },
+   {
+    "quote": "MEMSの設計・開発、試作及び製造",
+    "url": "https://www.mems-core.com/about/corporate-profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "■ケース1．試作受託",
+    "url": "https://www.mems-core.com/service/original.html",
+    "pass": 3
+   },
+   {
+    "quote": "設計結果がお客様のニーズ、仕様に合えば試作へと進みます",
+    "url": "https://www.mems-core.com/service/original.html",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "半導体プロセス技術を核にして、１デバイス１プロセスと言われるほど多種多様なMEMSプロセス技術を保有",
+    "url": "https://www.mems-core.com/",
+    "pass": 1
+   },
+   {
+    "quote": "その技術は、プリンターヘッド、自動車のエアバッグ、携帯電話やゲーム機等で使われる加速度センサーや、プロジェクターで光を制御するミラーデバイスなど、幅広い分野における多様な製品の高付加価値化(高機能化、安全化等)を支える必要不可欠なデバイスとして活用されています",
+    "url": "https://www.mems-core.com/service/mems.html",
+    "pass": 1
+   },
+   {
+    "quote": "主要部分は半導体集積回路作製技術から作りますが、立体形状や可動構造を形成するための犠牲層エッチングプロセスをも含むまでMEMSとなります",
+    "url": "https://www.mems-core.com/service/mems.html",
+    "pass": 1
+   },
+   {
+    "quote": "一般の半導体素子との違いは構造が立体的であり、可動部を有するという点です",
+    "url": "https://www.mems-core.com/service/mems.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体市場調査会社である仏Yole Developpementが '2019.5月末に発行したMEMS市場に関するレポートによると、2018〜2023年のMEMS市場の年平均成長率は17.5%となり、2023年には310億ドルに達するという予測が示されています",
+    "url": "https://www.mems-core.com/service/mems.html",
+    "pass": 1
+   },
+   {
+    "quote": "今後もMEMS市場はこれらの他、家電、医療、バイオなど民生・産業用を中心に様々な分野で幅広い適用拡大が見込まれています",
+    "url": "https://www.mems-core.com/service/mems.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体プロセス技術ではなしえないMEMS製造特有のプロセス（マイクロマシニング）を保有します",
+    "url": "https://www.mems-core.com/service/entrust/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "無給電でも使用可能なため、産業用ロボットの位置メモリとして活躍しています",
+    "url": "https://www.mems-core.com/service/jirei/jirei14.html",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ回答、見積り提示、プロセス提案、試作（加工）までをお待たせすることなく迅速に対応いたします",
+    "url": "https://www.mems-core.com/service/entrust/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社メムス・コア 安藤（E-mail. ando@mems-core.com）",
+    "url": "https://www.mems-core.com/service/entrust/process/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "•Non-contact profile meters",
+    "url": "https://www.mems-core.com/images/en-introduce.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "私たちの製品についてのお問い合わせをお待ちしております",
+    "url": "https://www.mems-core.com/about/inquiry.html",
+    "pass": 3
+   },
+   {
+    "quote": "公正な研究活動に関するお問い合わせもこちらで受け付けます",
+    "url": "https://www.mems-core.com/about/inquiry.html",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "President: James Tsai（CEO)",
+    "url": "https://www.mems-core.com/images/en-introduce.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "As a group of hands-on makers creating new-generation MEMS, we turn dreams into reality by flexible",
+    "url": "https://www.mems-core.com/images/en-introduce.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "•Draft chambers for inorganic work",
+    "url": "https://www.mems-core.com/images/en-introduce.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "•Draft chambers for organic work",
+    "url": "https://www.mems-core.com/images/en-introduce.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "・Minimum diameter: 2 μm～ ・Aspect ratio: ～50",
+    "url": "https://www.mems-core.com/images/en-introduce.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "STEALTHDICING/SDE are registered trademarks of HAMAMATSU PHOTONICS K.K.",
+    "url": "https://www.mems-core.com/images/en-introduce.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Hamamatsu Photonics K.K. We also offer cutting-only services.",
+    "url": "https://www.mems-core.com/images/en-introduce.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "By Sendai Subway Namboku Line",
+    "url": "https://www.mems-core.com/images/en-introduce.pdf",
+    "pass": 2
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "開発委託サービス｜株式会社メムス・コア — 開発委託サービス お客様のニーズ・仕様に合わせて全方位でご対応いたします。 経験豊富なスタッフがご要求に応じて検討しご提案いたします。 小ロットの試作から量産まで対応いたしますので是非一度お気軽にお問い合わせください。",
+    "url": "https://www.mems-core.com/service/original.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社メムス・コア [開発支援・受託] — 多種多様なMEMS特有プロセスに対応 半導体プロセス技術を核にして、1デバイス1プロセスと言われるほど多種多様なMEMSプロセス技術を保有。 スピーディーな対応 ご相談受付から、プロセス提案、見積提示、試作まで経験豊富なスタッフが迅速にご対応。",
+    "url": "https://www.mems-core.com/",
+    "pass": 3
+   },
+   {
+    "quote": "メムス・コア 開発受託サービス メムス・コア | イプロスものづくり — 新世代MEMS製品の開発・製品化を進めております 単一工程は勿論のこと、デバイス設計・シミュレーション・原理試作・プロトデバイス試作・量産までをトータルでサポートいたします。",
+    "url": "https://mono.ipros.com/product/detail/2000032662/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜株式会社メムス・コア - mems-core.com株式会社メムス・コア [開発支援・受託]会社概要｜会社情報｜株式会社MCOR（エムコア）事業内容 | 株式会社コア会社概要 - 株式会社コア事業内容｜株式会社MCOR（エムコア）株式会社 メムス・コア（宮城県）の会社概要・役員 | Compalyze — トップページ お知らせ MEMSとは？ 開発支援・受託 開発事例 ダイシング拠点 企業情報 お問い合わせ Copyright MEMS CORE Co., Ltd. All rights reserved. 多種多様なMEMS特有プロセスに対応 半導体プロセス技術を核にして、1デバイス1プロセスと言われるほど多種多様なMEMSプロセス技術を保有。 スピーディーな対応 ご相談受付から、プロセス提案、見積提示、試作まで経験豊富なスタッフが迅速にご対応。 企業が環境保護を見据えた活動",
+    "url": "https://www.mems-core.com/about/corporate-profile.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜会社情報｜株式会社MCOR（エムコア）事業内容 | 株式会社コア会社概要 - 株式会社コア事業内容｜株式会社MCOR（エムコア）株式会社 メムス・コア（宮城県）の会社概要・役員 | Compalyze — 企業が環境保護を見据えた活動を経営課題としている現在、私たちはITソリューション活用による経済活動・事業展開を推進し、環境保全や生活の質の向上に取り組んでいます。 サーバの統合化による電力低減など環境に配慮した製品・サービスの提供 30年間にわたるデータセンター事業で培った技術力とノウハウに裏打ちされたお客さまからの信頼をベースに、これからの時代に即した安心・安全なデータセンターサービスを安価にご提供いたします。 株式会社コアは、「ソーシャル・ソリューションメーカー」としてICTで社会課題を解決し、価値を共創する企業としてSX ... 事業内容 Business Content",
+    "url": "https://www.mcor.co.jp/mcor_corp/company/overview/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社コア事業内容｜株式会社MCOR（エムコア）株式会社 メムス・コア（宮城県）の会社概要・役員 | Compalyze — 株式会社コアは、「ソーシャル・ソリューションメーカー」としてICTで社会課題を解決し、価値を共創する企業としてSX ... 事業内容 Business Contents エンジニアリング分野を中心に、総合ITソリューションをご提供します。 MCOR（エムコア）は自動車メーカーのシステム関連会社として創業し、自動車業界の発展とともに最先端の技術力とノウハウを蓄積して参りました。 〒981-3206 宮城県仙台市泉区に本社を置く株式会社 メムス・コアの企業情報。 株式会社メムス・コアは、MEMSの設計・開発、試作・製造、MEMS製造技術の開発。 製造業 (半導体・電子部品)、2001年設立、社会保険被保険者数37名。 純利益2,017万円。 代表者 蔡正",
+    "url": "https://www.core.co.jp/company/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 メムス・コア（宮城県）の会社概要・役員 | Compalyze — 〒981-3206 宮城県仙台市泉区に本社を置く株式会社 メムス・コアの企業情報。 株式会社メムス・コアは、MEMSの設計・開発、試作・製造、MEMS製造技術の開発。 製造業 (半導体・電子部品)、2001年設立、社会保険被保険者数37名。 純利益2,017万円。 代表者 蔡正茂。",
+    "url": "https://compalyze.co.jp/company/1370001012246",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社メムス・コア - MEMS CORE — トップページ お知らせ MEMSとは？ 開発支援・受託 開発事例 ダイシング拠点 企業情報 お問い合わせ Copyright MEMS CORE Co., Ltd. All rights reserved.",
+    "url": "https://www.mems-core.com/about/inquiry.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ・資料請求｜メムス・コア — トップページ MEMSとは？ 開発支援・受託 開発事例 最新ダイシング拠点 企業情報 お問い合わせ Copyright MEMS CORE Co., Ltd. All rights reserved.",
+    "url": "https://www.mems-core.com/cgi-bin/form/toiawase.cgi",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "風の道＠伊勢 on X: \"令和8年第一次お木曳行事が行われますが、その中... 令和8年第一次お木曳行事が行われますが、その中で唯一宮川から内宮まで奉曳する「磯町慶光院曳(内宮領)」が5月31日に行われます。慶光院曳の由来として名前がある慶光院利映(よしてる)さんは慶光院家直系の方で、現在株式会社メムス・コアの代表取締役社長をされています。 #磯神社 #慶光 ...",
+    "url": "https://x.com/dOVUzMMY0bvKRCK/status/2044078663810068629",
+    "pass": 3
+   },
+   {
+    "quote": "\"#慶光院曳\" - Results on X | Live Posts & Updates 慶光院曳の由来として名前がある慶光院利映 (よしてる)さんは慶光院家直系の方で、現在株式会社メムス・コアの代表取締役社長をされています。 #磯神社 #慶光院曳 💬1 🔄0 🤍1 📊91 📎",
+    "url": "https://x.com/hashtag/慶光院曳",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社メムス・コア - Facebook 株式会社メムス・コア",
+    "url": "https://www.facebook.com/株式会社メムスコア-369212186974963/",
+    "pass": 3
+   },
+   {
+    "quote": "三森健一 - Facebook 株式会社メムス・コア · 東北大学 Works at 株式会社メムス・コア Studied 大学院工学研究科電子工学専攻 at東北大学 Studied 工学部応用化学 at 山梨大学 Went to 山梨県立日川高等学校",
+    "url": "https://www.facebook.com/p/三森健一-100030453284170/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "MEMS Core Ogirima - （株）メムス・コア - 代表取締役専務 | LinkedI...代表取締役社長 《 信条 》 の新接合技術で未来を拓く株式会社 メムス・コア（宮城県）の会社概要・役員 | Compalyzeオンライン診療を当たり前の世の中に。遠隔診療向け聴診器メーカーが... （株）メムス・コア - 代表取締役専務 · 職歴: （株）メムス・コア · 場所: 東京 · LinkedInのつながり4人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでMEMS Core Ogirimaさんのプロフィールを閲覧しましょう。 MEMS分野における次代のニーズについて、代表取締役社長の本間孝治氏は次のように語る。 そこで、同社では産業用貴金属製品製造会社が開発した微細金粒子を用いた低温接合プロセス技術の移管を受け、現在注目されている 〒981",
+    "url": "https://jp.linkedin.com/in/mems-core-ogirima-a6462556",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.mems-core.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mems-core.com/about/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mems-core.com/service/jirei/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mems-core.com/service/jirei/jirei06.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mems-core.com/service/jirei/jirei12.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mems-core.com/service/jirei/jirei13.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mems-core.com/service/mems.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mems-core.com/service/entrust/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mems-core.com/service/jirei/jirei15.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mems-core.com/service/jirei/jirei07.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mems-core.com/service/jirei/jirei08.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mems-core.com/service/jirei/jirei10.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mems-core.com/service/jirei/jirei14.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mems-core.com/service/entrust/process/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mems-core.com/about/corporate-profile.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.mems-core.com/images/en-introduce.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.mems-core.com/service/images/mems01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.mems-core.com/service/original.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mixercoltd.com/production-system/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mems-core.com/about/corporate-profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mcor.co.jp/mcor_corp/company/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.core.co.jp/company/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mems-core.com/about/inquiry.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mems-core.com/cgi-bin/form/toiawase.cgi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://memos.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/dOVUzMMY0bvKRCK/status/2044078663810068629",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/慶光院曳",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株式会社メムスコア-369212186974963/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/三森健一-100030453284170/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/mems-core-ogirima-a6462556",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "メムス・コア 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.mems-core.com/service/original.html",
+    "https://mixercoltd.com/production-system/",
+    "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "https://www.mems-core.com/",
+    "https://mono.ipros.com/product/detail/2000032662/",
+    "https://www.zen.co.jp/",
+    "https://bizexpo.jp/companies/mems-core"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "メムス・コア 会社概要 事業内容",
+   "results": [
+    "https://www.mems-core.com/about/corporate-profile.html",
+    "https://www.mcor.co.jp/mcor_corp/company/overview/",
+    "https://www.core.co.jp/company/company",
+    "https://www.mcor.co.jp/mcor_corp/business/",
+    "https://compalyze.co.jp/company/1370001012246",
+    "https://www.mems-core.com/",
+    "https://www.core.co.jp/company/activity"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "メムス・コア お問い合わせ メール",
+   "results": [
+    "https://www.mems-core.com/about/inquiry.html",
+    "https://www.mems-core.com/cgi-bin/form/toiawase.cgi",
+    "https://memos.co.jp/contact/",
+    "https://www.menicon.co.jp/ask/",
+    "https://www.jms.cc/contact/select.html",
+    "https://support.beams.co.jp/s/contact",
+    "https://koseholdings.co.jp/ja/inquiry/",
+    "https://www.melth.co.jp/contact"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:note.com メムス・コア",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com メムス・コア",
+   "results": [
+    "https://x.com/dOVUzMMY0bvKRCK/status/2044078663810068629",
+    "https://x.com/hashtag/慶光院曳",
+    "https://x.com/meshucore",
+    "https://x.com/mik_closet",
+    "https://x.com/m89oumasan/status/2058453889989685713",
+    "https://x.com/emeth03/status/2124484519608873031",
+    "https://x.com/CERO_METAL"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com メムス・コア",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com メムス・コア",
+   "results": [
+    "https://www.facebook.com/株式会社メムスコア-369212186974963/",
+    "https://www.facebook.com/people/三森健一/100030453284170/",
+    "https://www.facebook.com/p/三森健一-100030453284170/",
+    "https://www.facebook.com/memuorc/",
+    "https://www.facebook.com/manycoretokyo/",
+    "https://www.facebook.com/memuearthlab/",
+    "https://www.facebook.com/mesmTokyo/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "メムス・コア note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/慶光院利映",
+    "https://www.mems-core.com/about/corporate-profile.html",
+    "https://jp.linkedin.com/in/mems-core-ogirima-a6462556",
+    "https://compalyze.co.jp/company/1370001012246",
+    "https://www.mems-core.com/",
+    "https://portal.monodukuri-hojo.jp/pdf/2504210218.pdf",
+    "https://note.com/techsta_miyagi/n/nc18a1b05275b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "メムス・コア X 投稿",
+   "results": [
+    "https://ja.wikipedia.org/wiki/慶光院利映",
+    "https://www.mems-core.com/about/company.html",
+    "https://www.pixiv.net/tags/メムス・コア",
+    "https://www.mems-core.com/",
+    "https://x.com/dOVUzMMY0bvKRCK/status/2044078663810068629",
+    "https://x.com/m_Cos_ro18/status/2127351220738412574",
+    "https://gamerch.com/mixmasterjp/131227"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式15頁／PDF・画像2件／外部14頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式15頁／PDF・画像2件／外部14頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式15頁／PDF・画像2件／外部14頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式15頁／PDF・画像2件／外部14頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式15頁／PDF・画像2件／外部14頁・検索9回）"
+ }
+}

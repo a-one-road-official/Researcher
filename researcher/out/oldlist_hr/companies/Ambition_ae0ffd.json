@@ -1,0 +1,1791 @@
+{
+ "name": "Ambition",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜リマイン1",
+ "researched_at": "2026-12-01T07:47:54.557443+00:00",
+ "official_url": "https://ambition.com",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue run rate",
+    "value": "$5M+",
+    "url": "https://getlatka.com/companies/ambition",
+    "pass": 3
+   },
+   {
+    "label": "Revenue per employee",
+    "value": "$57,000",
+    "url": "https://prospeo.io/c/ambition-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$21.3M",
+    "url": "https://getlatka.com/companies/ambition",
+    "pass": 3
+   },
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/ambition-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "200 George St, Suite 10, Level 31, Sydney, New South Wales 2000, AU",
+    "url": "https://prospeo.io/c/ambition-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1999",
+    "url": "https://prospeo.io/c/ambition-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Your browser doesn't support HTML5 video tag.",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "I want to solve a specific problem",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The problem I need to solve is",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Scale Enterprise Programs",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Reinforce the seller behaviors proven to drive bookings.",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ENTERPRISE PROOFPOINTS",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See how Ambition drives performance and productivity with structured, scalable revenue motions.",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "New SDR hires hit onboarding quotas",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Make your revenue strategy a frontline reality with repeatable daily activations, clear pipeline insights, and early risk detection.",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Predict revenue with high confidence",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Transform coaching from one-off meetings into a measurable rhythm that reinforces the right behaviors and drives performance improvement that lasts.",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Close the gap between program creation and frontline execution",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Guaranteed revenue predictability",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Inform productive sales conversations",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Access our robust content library, featuring insights from thought leaders, operational best practices, expert strategies on sales culture, and action-ready templates and worksheets.",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The Guide to Revenue Predictability",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Stop micromanaging deals. Start developing frontline leaders.",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Real time performance management with AI Skills, Procedures, & Workflows",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Drive Enterprise Performance",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Configure forecasts, processes, and commit frameworks into one clear view",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise Coaching Programs",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Run consistent, scalable coaching programs across teams, roles, and departments",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Deliver zero-prep coaching with recurring briefs, seller evaluations, and action items",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Analyze opportunities against existing processes to spot risk and act quickly",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Limit visibility and protect sensitive data at the user, object, or segment layer",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Drive retention and expansion consistently",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Build habits that improve performance",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Improve execution across every rep",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Scale enablement programs across teams",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Protect sensitive revenue performance data",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Our mission to improve revenue performance",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Leading revenue teams use ambition to improve sales productivity and build operational excellence from the top down. By unifying your team’s coaching and activity data in a single AI-driven platform, Ambition creates org-wide visibility and drives successful outcomes for every rep and manager.",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Stop chasing targets, start predicting revenue",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "For high-volume sales teams, understanding the difference between \"busy\" reps and \"productive\" ones is the key to success. Managers need ways to hold reps accountable without micromanaging, keep motivation high, and know exactly which behaviors lead to revenue outcomes.",
+    "url": "https://ambition.com/solutions/industries/logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Give managers instant insight into who’s prospecting, building pipeline, and closing business so they can coach proactively and keep teams on track.",
+    "url": "https://ambition.com/solutions/industries/logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Double down on performance and productivity with a unified execution system",
+    "url": "https://ambition.com/solutions/industries/logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Productivity Quadrants",
+    "url": "https://ambition.com/solutions/industries/logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Eliminate forecasting surprises with reliable, at-a-glance performance intelligence",
+    "url": "https://ambition.com/solutions/industries/logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Surface the metrics that matter most so leaders can track progress and teams can stay engaged. Clear visibility empowers every level of the organization to take action.",
+    "url": "https://ambition.com/solutions/industries/logistics",
+    "pass": 1
+   },
+   {
+    "quote": "ENTERPRISE VALIDATION",
+    "url": "https://ambition.com/solutions/industries/logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Hear how industry leaders achieve predictable revenue",
+    "url": "https://ambition.com/solutions/industries/logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Visit the curated content hub for revenue leaders and explore benchmarks, proven strategies, and ready-to-use templates.",
+    "url": "https://ambition.com/solutions/industries/logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Can we deploy different coaching programs for AEs, SDRs, and CSMs?",
+    "url": "https://ambition.com/solutions/industries/logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Yes! Ambition coaching programs are flexible and allow you to deploy custom programs for each team, group, or employee.",
+    "url": "https://ambition.com/solutions/industries/logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Is the platform secure enough for enterprise-grade technology companies?",
+    "url": "https://ambition.com/solutions/industries/logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Equip managers with performance insights and structured coaching tools to help sellers improve faster and reach quota more consistently, no matter where they're located.",
+    "url": "https://ambition.com/solutions/industries/telecommunications",
+    "pass": 1
+   },
+   {
+    "quote": "Double down on performance and productivity with a unified execution system",
+    "url": "https://ambition.com/solutions/industries/telecommunications",
+    "pass": 1
+   },
+   {
+    "quote": "Productivity Quadrants",
+    "url": "https://ambition.com/solutions/industries/telecommunications",
+    "pass": 1
+   },
+   {
+    "quote": "Eliminate forecasting surprises with reliable, at-a-glance performance intelligence",
+    "url": "https://ambition.com/solutions/industries/telecommunications",
+    "pass": 1
+   },
+   {
+    "quote": "Track daily sales activity and reinforce the behaviors that lead to higher conversion rates, stronger pipelines, and predictable revenue.",
+    "url": "https://ambition.com/solutions/industries/telecommunications",
+    "pass": 1
+   },
+   {
+    "quote": "When priorities change, your systems should keep up. Instantly update scorecards, goals, and initiatives to align global teams with your latest GTM strategy.",
+    "url": "https://ambition.com/solutions/industries/telecommunications",
+    "pass": 1
+   },
+   {
+    "quote": "Empower managers with consistent, AI-supported coaching frameworks that help mid-tier reps improve faster and contribute more revenue.",
+    "url": "https://ambition.com/solutions/industries/telecommunications",
+    "pass": 1
+   },
+   {
+    "quote": "Keep the spirit of a high-energy sales floor alive across offices, branches, or remote teams while celebrating progress and key milestones together.",
+    "url": "https://ambition.com/solutions/industries/telecommunications",
+    "pass": 1
+   },
+   {
+    "quote": "ENTERPRISE VALIDATION",
+    "url": "https://ambition.com/solutions/industries/telecommunications",
+    "pass": 1
+   },
+   {
+    "quote": "Hear how industry leaders achieve predictable revenue",
+    "url": "https://ambition.com/solutions/industries/telecommunications",
+    "pass": 1
+   },
+   {
+    "quote": "Visit the curated content hub for revenue leaders and explore benchmarks, proven strategies, and ready-to-use templates.",
+    "url": "https://ambition.com/solutions/industries/telecommunications",
+    "pass": 1
+   },
+   {
+    "quote": "Zoom looked to evolve their brand beyond just “video”, which included an emphasis on diversifying product portfolio",
+    "url": "https://ambition.com/solutions/industries/telecommunications",
+    "pass": 1
+   },
+   {
+    "quote": "Can we deploy different coaching programs for AEs, SDRs, and CSMs?",
+    "url": "https://ambition.com/solutions/industries/telecommunications",
+    "pass": 1
+   },
+   {
+    "quote": "Yes! Ambition coaching programs are flexible and allow you to deploy custom programs for each team, group, or employee.",
+    "url": "https://ambition.com/solutions/industries/telecommunications",
+    "pass": 1
+   },
+   {
+    "quote": "Is the platform secure enough for enterprise-grade technology companies?",
+    "url": "https://ambition.com/solutions/industries/telecommunications",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by leading companies",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Logistics & Manufacturing",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industry Case Study: HowTransportation and Logistics Companies Grow Pipeline and Reduce Ramp Time",
+    "url": "https://ambition.com/solutions/industries/logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Ambition <> Zoom Case Study",
+    "url": "https://ambition.com/solutions/industries/telecommunications",
+    "pass": 1
+   },
+   {
+    "quote": "Ambition <> T-Mobile Case Study",
+    "url": "https://ambition.com/solutions/industries/telecommunications",
+    "pass": 1
+   },
+   {
+    "quote": "Ambition <> ADP Case Study",
+    "url": "https://ambition.com/solutions/industries/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "Ambition <> Dallas Mavericks Case Study",
+    "url": "https://ambition.com/solutions/industries/sports-teams",
+    "pass": 1
+   },
+   {
+    "quote": "Ambition <> Thryv Case Study",
+    "url": "https://ambition.com/solutions/industries/technology",
+    "pass": 1
+   },
+   {
+    "quote": "A simple framework for identifying whether a performance gap is caused by skill, will, or process",
+    "url": "https://ambition.com/partners/30mpc",
+    "pass": 1
+   },
+   {
+    "quote": "Logistics & Manufacturing",
+    "url": "https://ambition.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Logistics & Manufacturing",
+    "url": "https://ambition.com/solutions/roles/cro-vp",
+    "pass": 1
+   },
+   {
+    "quote": "Access the playbooks and frameworks used by elite sales managers to reclaim their capacity and develop world-class teams.",
+    "url": "https://ambition.com/solutions/roles/cro-vp",
+    "pass": 1
+   },
+   {
+    "quote": "Logistics & Manufacturing",
+    "url": "https://ambition.com/solutions/roles/rev-enablement",
+    "pass": 1
+   },
+   {
+    "quote": "Access the playbooks and frameworks used by elite enablement managers to reclaim their capacity and develop world-class teams.",
+    "url": "https://ambition.com/solutions/roles/rev-enablement",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by leading companies",
+    "url": "https://ambition.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "https://venturetimes.jp/venture-news/manufacturing/45344.html",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%93%E3%82%B7%E3%83%A7%E3%83%B3DX%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Execution Operating System for Revenue Teams | Ambition",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PERFORMANCE ORCHESTRATION FOR REVENUE TEAMS",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ambition's Performance Graph model unifies your revenue strategy and activity data to deliver context-rich recommendations and actionable insights.",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Acceleration Manager",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Operationalize performance across the revenue org",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Go beyond traditional revenue",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See how Ambition drives performance and productivity with structured, scalable revenue motions.",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ambition delivers measurable ROI for revenue through automated workflows, reduced manual work, and AI-powered analysis.",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "THE EXECUTION HUB FOR REVENUE TEAMS",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Serving revenue orgs from the top down",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Create clarity and alignment across revenue leadership with a unified system that goes beyone traditional enablement and tracking.",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Make your revenue strategy a frontline reality with repeatable daily activations, clear pipeline insights, and early risk detection.",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Predict revenue with high confidence",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Guaranteed revenue predictability",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ambition was built by experience, designed to handle the unique needs and nuances of real revenue teams across sectors.",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "RESOURCES FOR REVENUE TEAMS",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The Guide to Revenue Predictability",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Making your revenue strategy a reality: How to spot risk before the plan breaks down.",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue thought leaders explore how AI-enabled sales teams can reinvest time in ways that make sellers more effective and increase win rates.",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Transform your revenue org into a high-performing growth engine with structured insights, top-down visibility, and built-in consistency.",
+    "url": "https://ambition.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industry | Ambition's Revenue Execution System",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Centralize revenue signals with the Ambition Performance Graph and AI harness",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Solutions for every revenue role",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Turn revenue strategy into execution",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Built for complex revenue organizations",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Protect sensitive revenue performance data",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Connect sales activity to ticket revenue",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Scale high-performing revenue teams",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Guides and tools for revenue teams",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Our mission to improve revenue performance",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Help revenue teams perform at their best",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Leading revenue teams use ambition to improve sales productivity and build operational excellence from the top down. By unifying your team’s coaching and activity data in a single AI-driven platform, Ambition creates org-wide visibility and drives successful outcomes for every rep and manager.",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Performance intelligence and scalable revenue execution for high-performing sales teams.",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Stop chasing targets, start predicting revenue",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Transform your revenue org into a high-performing growth engine with structured insights, top-down visibility, and built-in consistency.",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Execution System",
+    "url": "https://ambition.com/solutions/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Transportation & Logistics | Ambition's Revenue Execution System",
+    "url": "https://ambition.com/solutions/industries/logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Turn daily sales activity into measurable revenue outcomes",
+    "url": "https://ambition.com/solutions/industries/logistics",
+    "pass": 1
+   },
+   {
+    "quote": "For high-volume sales teams, understanding the difference between \"busy\" reps and \"productive\" ones is the key to success. Managers need ways to hold reps accountable without micromanaging, keep motivation high, and know exactly which behaviors lead to revenue outcomes.",
+    "url": "https://ambition.com/solutions/industries/logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Performance intelligence for busy revenue teams",
+    "url": "https://ambition.com/solutions/industries/logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Investing in your reps' skill development and reinforcing winning behaviors is the most direct path to driving revenue outcomes.",
+    "url": "https://ambition.com/solutions/industries/logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Create a shared sense of performance and celebration across your entire revenue organization, no matter where teams are based.",
+    "url": "https://ambition.com/solutions/industries/logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Hear how industry leaders achieve predictable revenue",
+    "url": "https://ambition.com/solutions/industries/logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Acceleration Manager",
+    "url": "https://ambition.com/solutions/industries/logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Resources for revenue leaders and managers",
+    "url": "https://ambition.com/solutions/industries/logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Visit the curated content hub for revenue leaders and explore benchmarks, proven strategies, and ready-to-use templates.",
+    "url": "https://ambition.com/solutions/industries/logistics",
+    "pass": 1
+   },
+   {
+    "quote": "How sales, enablement, and revops leaders can spot execution risk before the revenue strategy breaks down.",
+    "url": "https://ambition.com/solutions/industries/logistics",
+    "pass": 1
+   },
+   {
+    "quote": "The modern revenue leader's guide to using gamification as a strategic tool to drive rep behaviors and create reliable outcomes.",
+    "url": "https://ambition.com/solutions/industries/logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Common questions for revenue leaders",
+    "url": "https://ambition.com/solutions/industries/logistics",
+    "pass": 1
+   },
+   {
+    "quote": "Telecommunications | Ambition's Revenue Execution System",
+    "url": "https://ambition.com/solutions/industries/telecommunications",
+    "pass": 1
+   },
+   {
+    "quote": "Driving revenue in telecom requires consistent activity, strong pipelines, and motivated sellers across distributed teams. Yet many organizations lack the visibility and performance infrastructure needed to maintain accountability and sustain high-performing sales cultures at scale.",
+    "url": "https://ambition.com/solutions/industries/telecommunications",
+    "pass": 1
+   },
+   {
+    "quote": "The world's largest telecom companies use Ambition to drive seller activation across every revenue team.",
+    "url": "https://ambition.com/solutions/industries/telecommunications",
+    "pass": 1
+   },
+   {
+    "quote": "Investing in your reps' skill development and reinforcing winning behaviors is the most direct path to driving revenue outcomes.",
+    "url": "https://ambition.com/solutions/industries/telecommunications",
+    "pass": 1
+   },
+   {
+    "quote": "Built for scalable revenue execution",
+    "url": "https://ambition.com/solutions/industries/telecommunications",
+    "pass": 1
+   },
+   {
+    "quote": "Track daily sales activity and reinforce the behaviors that lead to higher conversion rates, stronger pipelines, and predictable revenue.",
+    "url": "https://ambition.com/solutions/industries/telecommunications",
+    "pass": 1
+   },
+   {
+    "quote": "Empower managers with consistent, AI-supported coaching frameworks that help mid-tier reps improve faster and contribute more revenue.",
+    "url": "https://ambition.com/solutions/industries/telecommunications",
+    "pass": 1
+   },
+   {
+    "quote": "Hear how industry leaders achieve predictable revenue",
+    "url": "https://ambition.com/solutions/industries/telecommunications",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Acceleration Manager",
+    "url": "https://ambition.com/solutions/industries/telecommunications",
+    "pass": 1
+   },
+   {
+    "quote": "Resources for telecom revenue teams",
+    "url": "https://ambition.com/solutions/industries/telecommunications",
+    "pass": 1
+   },
+   {
+    "quote": "Visit the curated content hub for revenue leaders and explore benchmarks, proven strategies, and ready-to-use templates.",
+    "url": "https://ambition.com/solutions/industries/telecommunications",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Something went wrong. Please check your email address and try again.",
+    "url": "https://ambition.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/ambition-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "東京23区内の",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%93%E3%82%B7%E3%83%A7%E3%83%B3DX%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "東京23区を中心として、借り上げたマンションを転貸するサブリース事業および賃貸仲介を行う",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%93%E3%82%B7%E3%83%A7%E3%83%B3DX%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "2015年、神奈川県で賃貸仲介店舗を展開する株式会社VALORを",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%93%E3%82%B7%E3%83%A7%E3%83%B3DX%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "2018年には不動産向けのシステム開発を手掛ける株式会社 PC-DOCTORSをM&Aで100%子会社化した",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%93%E3%82%B7%E3%83%A7%E3%83%B3DX%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "3月 - 本社を東京都",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%93%E3%82%B7%E3%83%A7%E3%83%B3DX%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "にて賃貸仲介店舗を展開する株式会社VALOR（現・株式会社アンビション・バロー）をM&Aで100%子会社化",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%93%E3%82%B7%E3%83%A7%E3%83%B3DX%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "11月 - 本社を東京都渋谷区",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%93%E3%82%B7%E3%83%A7%E3%83%B3DX%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "10月 - 投資用デザイナーズマンションの開発、売買、賃貸借、管理及び仲介を業とする株式会社ヴェリタス・インベストメントをM&Aで100%子会社化",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%93%E3%82%B7%E3%83%A7%E3%83%B3DX%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社AMBITIONと民泊事業において業務提携のお知らせ",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%93%E3%82%B7%E3%83%A7%E3%83%B3DX%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "イタンジ株式会社は株式会社AMBITIONと共同開発した、人工知能を用いた自動接客システム「AIチャット ルームピア」のサービス提供を開始しました",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%93%E3%82%B7%E3%83%A7%E3%83%B3DX%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "」日本経済新聞2020年8月13日付",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%93%E3%82%B7%E3%83%A7%E3%83%B3DX%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "RPAテクノロジーズ「BizRobo!」×AMBITION不動産業界向けRPA・AIサービスを提供する「株式会社Re-TechRaaS(リテックラース)」を設立」Venture Times 2019年7月19日付",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%93%E3%82%B7%E3%83%A7%E3%83%B3DX%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "2007年設立の日本企業",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%93%E3%82%B7%E3%83%A7%E3%83%B3DX%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "日本語WordNet(英和)での「Ambition」の意味",
+    "url": "https://ejje.weblio.jp/content/Ambition",
+    "pass": 3
+   },
+   {
+    "quote": "日本と英国、２つの国の声を反映してつくられたコンパクトモデル",
+    "url": "https://www.makiclub-stove.com/?p=2984",
+    "pass": 3
+   },
+   {
+    "quote": "取り回しのよいサイズ、使える機能は日本のユーザーの大望（アンビション）を叶えます",
+    "url": "https://www.makiclub-stove.com/?p=2984",
+    "pass": 3
+   },
+   {
+    "quote": "煙制限区域でも使用できるクリーンな排気は、日本の住宅街にもお薦めできます",
+    "url": "https://www.makiclub-stove.com/?p=2984",
+    "pass": 3
+   },
+   {
+    "quote": "「薪クラブ」および「薪Club」は石谷林業株式会社の登録商標です",
+    "url": "https://www.makiclub-stove.com/?p=2984",
+    "pass": 3
+   },
+   {
+    "quote": "日本と英国、２つの国の声を反映してつくられたコンパクトモデル",
+    "url": "https://www.firesidestove.com/products/ambition",
+    "pass": 3
+   },
+   {
+    "quote": "取り回しのよいサイズ、使える機能は日本のユーザーの大望（アンビション）を叶えます",
+    "url": "https://www.firesidestove.com/products/ambition",
+    "pass": 3
+   },
+   {
+    "quote": "日本の声を形にした容量の大きな燃焼室は、薪の投入量も十分で",
+    "url": "https://www.firesidestove.com/products/ambition",
+    "pass": 3
+   },
+   {
+    "quote": "煙制限区域でも使用できるクリーンな排気は、日本の住宅街にもお薦めできます",
+    "url": "https://www.firesidestove.com/products/ambition",
+    "pass": 3
+   },
+   {
+    "quote": "AMBITION in Japanese - Cambridge Dictionary",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/ambition",
+    "pass": 3
+   },
+   {
+    "quote": "– English–Japanese dictionary",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/ambition",
+    "pass": 3
+   },
+   {
+    "quote": "Cambridge English–Japanese Dictionary",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/ambition",
+    "pass": 3
+   },
+   {
+    "quote": "| GLOBAL English–Japanese Dictionary",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/ambition",
+    "pass": 3
+   },
+   {
+    "quote": "GLOBAL English–Japanese",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/ambition",
+    "pass": 3
+   },
+   {
+    "quote": "I Want to Become the Japanese Pieter Levels",
+    "url": "https://note.com/darumaya_my_life/n/n762cfc30225e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "the Japanese Pieter Levels",
+    "url": "https://note.com/darumaya_my_life/n/n762cfc30225e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "My ambitions: a final moment witnessed even by people I've never met, creating something played by a million people, preserving words in a book, a world where your status is visible, and becoming the Japanese Pieter Levels",
+    "url": "https://note.com/darumaya_my_life/n/n762cfc30225e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "日本の美しい四季には、その季節にしかとれない食材であふれて...",
+    "url": "https://note.com/ambtion0615/store",
+    "pass": 3
+   },
+   {
+    "quote": "昔から日本酒職人さんの手は美しいと言われていることをヒントに",
+    "url": "https://note.com/ambtion0615/store",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "英語「Ambition」の意味・使い方・読み方 | Weblio英和辞書 — an ambition for political power 政権 への 野心. fulfill one's ambitions 大望 を 実現する, 野心 を 果たす. His ambition is to become a nuclear physicist. 彼の 野心 は 原子物理学者 に なるこ と である.",
+    "url": "https://ejje.weblio.jp/content/Ambition",
+    "pass": 3
+   },
+   {
+    "quote": "ヒタ HETA アンビション ambition | 薪クラブのストーブ導入ガイドTOP | 株式会社Ambition22企業情報 - 株式会社アンビション DX ホールディングス — 洗練のシンプルデザイン 日本と英国、2つの国の声を反映してつくられたコンパクトモデル。 取り回しのよいサイズ、使える機能は日本のユーザーの大望（アンビション）を叶えます。 緻密なエアーコントロールが生み出す優雅な焔の眺め。 きっかけを日々の行動や意思決定に、 根付かせていく中長期の伴走コンサル支援「ivica partnership」。 10名程度の組織から大企業の特定チームまで、 現場に深く入り込みながら、 強みが循環し続ける組織基盤を共に築いていきます。 当社 株式会社AMBITION（現株式会社アンビション DX ホールディングス）設立（東京都渋谷区） 本社を東京都目黒区に移転 宅地建物取引業者免許を取",
+    "url": "https://www.makiclub-stove.com/?p=2984",
+    "pass": 3
+   },
+   {
+    "quote": "ambition（アンビション） | ファイヤーサイド - 薪ストーブと焚き火... — 煙制限区域でも使用できるクリーンな排気は、日本の住宅街にもお薦めできます。 また、変化する住宅環境を踏まえ、密閉性の高いストーブとして、高気密・高断熱住宅への導入に対応しています。",
+    "url": "https://www.firesidestove.com/products/ambition",
+    "pass": 3
+   },
+   {
+    "quote": "Ambition株式会社 — ブランドバッグ・腕時計のグローバルリユース — 一点ずつ真贋と状態を確認し、日本品質の安心を支える管理を徹底します。 eBayをはじめとする越境ECを活用し、各市場のニーズに合わせて販売・マーケティングを行います。",
+    "url": "https://ambition-japan.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "AMBITION in Japanese - Cambridge Dictionary — (Translation of ambition from the Cambridge English–Japanese Dictionary © Cambridge University Press)",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/ambition",
+    "pass": 3
+   },
+   {
+    "quote": "AMBITIOUS JAPAN! - TOKIO - YouTubeAmbition - Your Publisher In Japan職 員 紹 介-アンビションジャパングループ株式会社Japan Ambition Training Center — Jan 19, 2022 · 冬がはじまるよ - 槇原敬之 • 冬がはじまるよ - 槇原敬之（フル） Don't say \"lazy\" けいおん! 桜高軽音部 • Don't say \"lazy\" けいおん! We have over a decade of experience developing and publishing our own titles in Japan, with tens of millions of downloads, spin-off anime and theatre productions, parti",
+    "url": "https://www.youtube.com/watch?v=4Ag24GBUFg0",
+    "pass": 3
+   },
+   {
+    "quote": "Ambition - Your Publisher In Japan — We have over a decade of experience developing and publishing our own titles in Japan, with tens of millions of downloads, spin-off anime and theatre productions, participation in events and expos both at home and overseas, and so much more.",
+    "url": "https://www.ambition.ne.jp/en/publishing.php",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Ambition Training Center — Join our upcoming workshops and seminars to enhance your skills and knowledge about Japan.",
+    "url": "https://japanambition.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Ambition B2B Case Studies & Customer Successes — See how Ambition solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/ambition",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How Ambition Uses Software & Services — Explore case studies featuring Ambition as the customer — learn how vendors and partners helped Ambition solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/ambition",
+    "pass": 3
+   },
+   {
+    "quote": "Ambition Ryder Case Study — Learn how Ryder reps take ownership of their success with Ambition, reducing new rep ramp time by 33%. Drive sales performance, promote from within, and build a winning culture.",
+    "url": "https://ambition.com/customers/ryder",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY - Ambition — With Ambition, they were able to see tangible results across several activity types and increase growth towards high priority goals. Continued coaching and clear visibility provide the Waste Management leadership team with a means of controlling outcomes and maintaining accountability.",
+    "url": "https://hub.ambition.com/hubfs/Customer+Stories/Waste+Management+Customer+Story.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Ambition Revenue 2019: $5.1M, $21.3M Raised - LATKA — Ambition 2019 revenue: $5.1M. Total funding: $21.3M across 4 rounds. 250 customers, 70 employees. Founded 2014. HQ: United States. Updated Oct 29, 2026.",
+    "url": "https://getlatka.com/companies/ambition",
+    "pass": 3
+   },
+   {
+    "quote": "Ambition – Company Profile & Market Insights – 2026 — Ambition's operations are expected to yield yearly revenues near $11.5M. The company’s workforce productivity is estimated at $140K in annual revenue per employee. Funding raised by Ambition over the years amounts to $21.2M. There are currently more than 80+ employees working at Ambition.",
+    "url": "https://compworth.com/company/ambition",
+    "pass": 3
+   },
+   {
+    "quote": "Ambition 2026 Company Profile: Valuation, Funding & Investors ...Ambition Revenue, Funding & Valuation - prospeo.ioAmbition - 2026 Company Profile, Team, Funding & Competitors ...Ambition — Funding, Investors & Signals 2026 - Bounce WatchAmbition Fitness Revenue, Funding & Valuation - prospeo.io — Information on valuation, funding, cap tables, investors, and executives for Ambition. Use the PitchB",
+    "url": "https://pitchbook.com/profiles/company/61662-79",
+    "pass": 3
+   },
+   {
+    "quote": "Ambition Revenue, Funding & Valuation - prospeo.io — Ambition is an international recruitment firm with offices in Sydney, Melbourne, Singapore, Hong Kong, Kuala Lumpur, London and New York. We also cover locations across Europe, the Middle East, the Caribbean, US and India.",
+    "url": "https://prospeo.io/c/ambition-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Ambition - 2026 Company Profile, Team, Funding & Competitors ...Ambition — Funding, Investors & Signals 2026 - Bounce WatchAmbition Fitness Revenue, Funding & Valuation - prospeo.io — Mar 3, 2026 · Ambition is a series B company based in Chattanooga (United States), founded in 2013 by Jared Houghton, Brian Trautschold and Travis Truett. It operates as a Platform offering software for sales analyti",
+    "url": "https://tracxn.com/d/companies/ambition/__bJdtx11QUF05bEIi64WPJQ6_EtmTzaDguCfJ3up-pE0",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "今日の英単語#99 - ambition｜Tatsuo - note（ノート） Jun 19, 2025 · 学習のポイント 単語のイメージ \"ambition\" はラテン語の ambitio（人の支持を求めて歩き回ること）に由来し、元々は公職を得るために奔走することを意味していました。 現在では、キャリアや人生における「成し遂げたい願望」という意味で広く使われます。",
+    "url": "https://note.com/cloudavenue/n/nbdfe5fa165d2",
+    "pass": 3
+   },
+   {
+    "quote": "What Is Ambition? My True Goal Discovered Through Reading ... Do you have an ambition that you haven't told anyone about yet? Today, I want to talk about putting into words for the first time the \"ambition that feels a bit embarrassing to say out loud,\" something I have kept inside my heart for a long time. Previously, when talking about my vision of the ...",
+    "url": "https://note.com/darumaya_my_life/n/n762cfc30225e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Is Ambition Necessary?｜eiko_ichikawa - note（ノート） Ambition refers to the desire or mindset of not being satisfied with the status quo, constantly guiding oneself in a better direction, setting goals, and achieving them . That is truly wonderful. Having ambition is a \"strength\", isn't it? \"A strength\"? Hmm. Is that really the case? Let's examine this from the perspective of yoga philosophy.",
+    "url": "https://note.com/eiko_takeoff/n/nbf0c290a0059?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Ambition〜アンビシャン〜の商品一覧｜note つくし石鹸Ambition 夢を見るくらいずっと作りたかった「つくし石鹸Ambition」 2024年11月に特許を取得した時の従来品と比べてつくしの胞子配合量が2倍にアップ。 つくし120本の胞子を贅沢に使用しています。 （この製造をするために2026年今年の春はつくし...",
+    "url": "https://note.com/ambtion0615/store",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "今日の英単語#99 - ambition｜Tatsuo",
+    "url": "https://note.com/cloudavenue/n/nbdfe5fa165d2",
+    "pass": 3
+   },
+   {
+    "quote": "個人が達成したいと願う強い目的や目標、特に地位や成功に関するものを指します。",
+    "url": "https://note.com/cloudavenue/n/nbdfe5fa165d2",
+    "pass": 3
+   },
+   {
+    "quote": ": 特定の目標や願望を示すときに使われます。",
+    "url": "https://note.com/cloudavenue/n/nbdfe5fa165d2",
+    "pass": 3
+   },
+   {
+    "quote": "例文: \"Her ambition is to become a doctor.\"（彼女の野心は医者になることです）",
+    "url": "https://note.com/cloudavenue/n/nbdfe5fa165d2",
+    "pass": 3
+   },
+   {
+    "quote": ": 一般的な向上心・野心の概念を示すときに使われます。",
+    "url": "https://note.com/cloudavenue/n/nbdfe5fa165d2",
+    "pass": 3
+   },
+   {
+    "quote": "例文: \"He has ambition and drive.\"（彼には野心とやる気がある）",
+    "url": "https://note.com/cloudavenue/n/nbdfe5fa165d2",
+    "pass": 3
+   },
+   {
+    "quote": "\"ambition\" は一般にポジティブな意味合いで使われますが、文脈によっては過剰な野心や利己的な願望を暗示することもあります。その場合は否定的なニュアンスになります。",
+    "url": "https://note.com/cloudavenue/n/nbdfe5fa165d2",
+    "pass": 3
+   },
+   {
+    "quote": "\"She has the ambition to succeed in business.\"",
+    "url": "https://note.com/cloudavenue/n/nbdfe5fa165d2",
+    "pass": 3
+   },
+   {
+    "quote": "What Is Ambition? My True Goal Discovered Through Reading \"Death\"｜達磨屋（だるまや）",
+    "url": "https://note.com/darumaya_my_life/n/n762cfc30225e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What Is Ambition? My True Goal Discovered Through Reading \"Death\"",
+    "url": "https://note.com/darumaya_my_life/n/n762cfc30225e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Do you have an ambition that you haven't told anyone about yet?",
+    "url": "https://note.com/darumaya_my_life/n/n762cfc30225e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Today, I want to talk about putting into words for the first time the \"ambition that feels a bit embarrassing to say out loud,\" something I have kept inside my heart for a long time.",
+    "url": "https://note.com/darumaya_my_life/n/n762cfc30225e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Previously, when talking about my vision of the future ten years from now, I mentioned figures like 100 million yen a month and the shape of my family.",
+    "url": "https://note.com/darumaya_my_life/n/n762cfc30225e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "However, that was merely an outward-facing goal that I could comfortably share in front of others.",
+    "url": "https://note.com/darumaya_my_life/n/n762cfc30225e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This time, I will write down the true feelings that lie deeper beneath, just as they are.",
+    "url": "https://note.com/darumaya_my_life/n/n762cfc30225e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In trying to talk through it, something surprised even me.",
+    "url": "https://note.com/darumaya_my_life/n/n762cfc30225e?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Is Ambition Necessary?｜eiko_ichikawa",
+    "url": "https://note.com/eiko_takeoff/n/nbf0c290a0059?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Is Ambition Necessary?",
+    "url": "https://note.com/eiko_takeoff/n/nbf0c290a0059?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When someone says, \"You have ambition,\"",
+    "url": "https://note.com/eiko_takeoff/n/nbf0c290a0059?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "doesn't it sound like something amazing?",
+    "url": "https://note.com/eiko_takeoff/n/nbf0c290a0059?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Don't you think, \"Wow, that person is wonderful\"?",
+    "url": "https://note.com/eiko_takeoff/n/nbf0c290a0059?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "the desire or mindset of not being satisfied with the status quo, constantly guiding oneself in a better direction, setting goals, and achieving them",
+    "url": "https://note.com/eiko_takeoff/n/nbf0c290a0059?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "That is truly wonderful.",
+    "url": "https://note.com/eiko_takeoff/n/nbf0c290a0059?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Is that really the case?",
+    "url": "https://note.com/eiko_takeoff/n/nbf0c290a0059?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Ambition〜アンビシャン〜の商品一覧｜note",
+    "url": "https://note.com/ambtion0615/store",
+    "pass": 3
+   },
+   {
+    "quote": "Ambition Shop | 人にも環境にもやさしい商品",
+    "url": "https://note.com/ambtion0615/store",
+    "pass": 3
+   },
+   {
+    "quote": "https://ambition.shop-pro.jp/",
+    "url": "https://note.com/ambtion0615/store",
+    "pass": 3
+   },
+   {
+    "quote": "5月よもぎの新芽がでたやわらかいその時期だけ",
+    "url": "https://note.com/ambtion0615/store",
+    "pass": 3
+   },
+   {
+    "quote": "採取した後は洗浄したっぷりの重曹湯にサッとくぐらせて",
+    "url": "https://note.com/ambtion0615/store",
+    "pass": 3
+   },
+   {
+    "quote": "お客様から「重曹は添加物よね?大丈夫なの?」と...",
+    "url": "https://note.com/ambtion0615/store",
+    "pass": 3
+   },
+   {
+    "quote": "無添加手作りどくだみ茶2g×20P 急須用",
+    "url": "https://note.com/ambtion0615/store",
+    "pass": 3
+   },
+   {
+    "quote": "6月白い花が咲いている一番栄養分が高いその時期だけ",
+    "url": "https://note.com/ambtion0615/store",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Ambition (@AmbitionTheFilm) / Posts / X Ambition – Epilogue After her long, arduous training, our young Apprentice is now a fully fledged Master of cosmic origins, exploring an alien planet rich with water and life. B...",
+    "url": "https://x.com/AmbitionTheFilm",
+    "pass": 3
+   },
+   {
+    "quote": "AMBITION MUSIK (@ambition_musik) / X 〈AMBITION 10〉 – 10th Digital Single Nosun, untell, TRADE L, MilliMax, ZENE THE ZILLA, DON MALIK, The Quiett “NEW AMBITION” October 10, 6 PM (KST) on all streaming platforms.",
+    "url": "https://x.com/ambition_musik",
+    "pass": 3
+   },
+   {
+    "quote": "Victor Baez | Club Ambition (@itsavibe) / X 4 1.6K Victor Baez | Club Ambition @itsavibe Nov 26 Travis Scott's having a great year man the more I think about it, from acting in The Odyssey to the GTA 6 collaboration, his artist aka 'Don Toliver' going crazy all year... back to back to back peak moments 👏🏽",
+    "url": "https://x.com/itsavibe",
+    "pass": 3
+   },
+   {
+    "quote": "The Ambition Index (@DAmbitionIndex) / X Think beyond Tomorrow. Capital, technology, commerce and modern ambition. A forward-looking publication for a world in motion.",
+    "url": "https://x.com/DAmbitionIndex",
+    "pass": 3
+   },
+   {
+    "quote": "Ambition (@ambitionlabsinc) / X Can an edtech founder build a mineral refinery? Can an artist shoot 3-pointers like Steph Curry? Can a CS grad understand how the human brain works? Can a designer heal people through music? Ambition set out to find out - starting in Toronto, with Catalyst.",
+    "url": "https://x.com/ambitionlabsinc",
+    "pass": 3
+   },
+   {
+    "quote": "ambition採用担当＠アンビション_ゲーム会社 on X: \" note投稿 年始一... Jan 5, 2024 · 久々のオフライン開催に、ゲーム大会に、ビンゴ大会も、皆さん盛り上がってくれました😊 やっぱり顔を合わせてやる忘年会はいいですね😁 #新卒 #採用 #25卒 #ゲーム #ゲーム会社 note.com/ambition_jp/n/… 9:17 AM · Jan 5, 2024 · 1,011 Views 2",
+    "url": "https://x.com/ambitionsaiyou/status/1743200035519762711",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Ambition - LinkedIn With Ambition, you can coach every rep with custom coaching cadences, track performance improvements and employee development over time, and achieve better sales outcomes through consistent ...",
+    "url": "https://www.linkedin.com/company/ambition-llc",
+    "pass": 3
+   },
+   {
+    "quote": "Ambition - LinkedIn Ambition is an international recruitment firm with offices in Sydney, Melbourne, Singapore, Hong Kong, Kuala Lumpur, London and New York. We also cover locations across Europe, the Middle East ...",
+    "url": "https://www.linkedin.com/company/ambitionrecruitment",
+    "pass": 3
+   },
+   {
+    "quote": "Ambition - LinkedIn Ambition is an international recruitment firm with offices in Sydney, Melbourne, Singapore, Hong Kong, Kuala Lumpur, London and New York. We also cover locations across Europe, the Middle East,...",
+    "url": "https://sg.linkedin.com/company/ambitionrecruitment",
+    "pass": 3
+   },
+   {
+    "quote": "Ambition - LinkedIn Ambition is an international recruitment firm with offices in Sydney, Melbourne, Singapore, Hong Kong, Kuala Lumpur, London and New York. We also cover locations across Europe, the Middle East,...",
+    "url": "https://uk.linkedin.com/company/ambitionrecruitment",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Ambition - FacebookAmbition Asia - FacebookAmbition | Chattanooga TN - FacebookAmbition Strikes - FacebookAmbition Group, LLC | Fort Worth TX - FacebookAmbition College | Kathmandu - FacebookAmbition Institute | London - Facebook Ambition. 18,218 followers · 2 talking about this. Ambition is an Pop/R&B solo artist, formerly known as 4Play, lead singer of \"Pretty Ricky” Oct 19, 2026 · At Ambition A",
+    "url": "https://www.facebook.com/officialambition/",
+    "pass": 3
+   },
+   {
+    "quote": "Ambition Asia - FacebookAmbition | Chattanooga TN - FacebookAmbition Strikes - FacebookAmbition Group, LLC | Fort Worth TX - FacebookAmbition College | Kathmandu - FacebookAmbition Institute | London - Facebook Oct 19, 2026 · At Ambition Asia, learning and development are more than programmes, they’re part of our culture 💚. Over the past quarter, our teams across Asia completed 500+ hours of learn",
+    "url": "https://www.facebook.com/AmbitionAsia/",
+    "pass": 3
+   },
+   {
+    "quote": "Ambition | Chattanooga TN - FacebookAmbition Strikes - FacebookAmbition Group, LLC | Fort Worth TX - FacebookAmbition College | Kathmandu - FacebookAmbition Institute | London - Facebook Jul 22, 2025 · We talked about Ambition, growth, and the vision we hoped to build together. Since then, Wes has made a meaningful impact—bringing clarity, drive, and leadership to everything he touches. 1 day ago ",
+    "url": "https://www.facebook.com/AmbitionSales/",
+    "pass": 3
+   },
+   {
+    "quote": "Ambition Strikes - FacebookAmbition Group, LLC | Fort Worth TX - FacebookAmbition College | Kathmandu - FacebookAmbition Institute | London - Facebook 1 day ago · Ambition Strikes. 680,572 followers · 174,906 talking about this. Off-Grid | North Idaho | Building Our Dream Feb 16, 2026 · Ambition Group, LLC, Fort Worth. 723 followers · 88 were here. Ambition Group was created to offer opportunities",
+    "url": "https://www.facebook.com/ambitionstrikes/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://ambition.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ambition.com/solutions/industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ambition.com/solutions/industries/logistics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ambition.com/solutions/industries/telecommunications",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ambition.com/solutions/industries/financial-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ambition.com/solutions/industries/sports-teams",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ambition.com/solutions/industries/technology",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ambition.com/partners/30mpc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ambition.com/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ambition.com/solutions/industries/technology",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ambition.com/solutions/industries/logistics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ambition.com/solutions/industries/financial-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ambition.com/product/capability-ai-procedures",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ambition.com/solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ambition.com/solutions/roles/cro-vp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ambition.com/solutions/roles/rev-enablement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ambition.com/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ambition.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ambition.com/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ambition.com/customers",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/6984499d58b4a2c470a1db24/698727833892804bbbf1a05f_Logos%20(1).svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/6984499d58b4a2c470a1db24/698729dace94e3df925649ff_Logos%20(2).svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/6984499d58b4a2c470a1db24/698722fa5e9693a3af7e6b33_Logos.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%93%E3%82%B7%E3%83%A7%E3%83%B3DX%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/Ambition",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makiclub-stove.com/?p=2984",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.firesidestove.com/products/ambition",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%BF%E3%82%BF%E3%83%BB%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%82%B7%E3%83%BC%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B7%E3%82%BA",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://str.toyokeizai.net/databook/dbs_kaigaishin_country/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://context.reverso.net/%E7%BF%BB%E8%A8%B3/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%8B%B1%E8%AA%9E/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/AMBITIOUS_JAPAN!",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/ambition",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=4Ag24GBUFg0",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://vitalify.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/ambition",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/ambition",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.autodesk.com/customer-stories/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ibm.com/partnerplus",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/ambition",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/ambition",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/61662-79",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/ambition-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/cloudavenue/n/nbdfe5fa165d2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/darumaya_my_life/n/n762cfc30225e?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/eiko_takeoff/n/nbf0c290a0059?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ambtion0615/store",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/AmbitionTheFilm",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ambition_musik",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/itsavibe",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/DAmbitionIndex",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/ambition-llc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/ambitionrecruitment",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://sg.linkedin.com/company/ambitionrecruitment",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/ambitionrecruitment",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/officialambition/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AmbitionAsia/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AmbitionSales/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ambitionstrikes/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ambitionlabsinc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ambitionsaiyou/status/1743200035519762711",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Ambition 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/アンビションDXホールディングス",
+    "https://ejje.weblio.jp/content/Ambition",
+    "https://www.makiclub-stove.com/?p=2984",
+    "https://www.firesidestove.com/products/ambition",
+    "https://ambition-japan.co.jp/",
+    "https://ambition22.co.jp/",
+    "https://am-bition.jp/corporate/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ambition 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本タタ・コンサルタンシー・サービシズ",
+    "https://str.toyokeizai.net/databook/dbs_kaigaishin_country/",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://am-bition.jp/",
+    "https://www.jetro.go.jp/invest/setting_up/section1/page1.html",
+    "https://biz.toyokeizai.net/data/service/detail/id=418"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ambition Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/AMBITIOUS_JAPAN!",
+    "https://dictionary.cambridge.org/dictionary/english-japanese/ambition",
+    "https://www.youtube.com/watch?v=4Ag24GBUFg0",
+    "https://www.ambition.ne.jp/en/publishing.php",
+    "https://japanambition.com/",
+    "https://ambition-japan.co.jp/",
+    "https://ambitionjapangroup.com/About.aspx?ClassID=39"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ambition manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/ambition",
+    "https://www.casestudies.com/customer/ambition",
+    "https://ambition.com/customers/ryder",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://hub.ambition.com/hubfs/Customer+Stories/Waste+Management+Customer+Story.pdf",
+    "https://hub.ambition.com/hubfs/Ambition-CaseStudy-Ryder.pdf",
+    "https://www.featuredcustomers.com/vendor/ambition/case-studies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ambition white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.ibm.com/partnerplus",
+    "https://www.seoreseller.com/",
+    "https://www.sap.com/partners/partner-program",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://partners.adobe.com/s/directory/channel?lang=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ambition founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/ambition",
+    "https://compworth.com/company/ambition",
+    "https://pitchbook.com/profiles/company/61662-79",
+    "https://prospeo.io/c/ambition-revenue",
+    "https://tracxn.com/d/companies/ambition/__bJdtx11QUF05bEIi64WPJQ6_EtmTzaDguCfJ3up-pE0",
+    "https://bouncewatch.com/company/ambition",
+    "https://prospeo.io/c/ambition-fitness-revenue"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Ambition",
+   "results": [
+    "https://note.com/cloudavenue/n/nbdfe5fa165d2",
+    "https://note.com/darumaya_my_life/n/n762cfc30225e?hl=en",
+    "https://note.com/eiko_takeoff/n/nbf0c290a0059?hl=en",
+    "https://note.com/ambtion0615/store",
+    "https://note.com/kaketani/n/n8714f78ae75c",
+    "https://note.com/sanaga_ambition",
+    "https://note.com/ambition4869/n/n9f8532cabc17"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Ambition",
+   "results": [
+    "https://x.com/AmbitionTheFilm",
+    "https://x.com/ambition_musik",
+    "https://x.com/itsavibe",
+    "https://x.com/DAmbitionIndex",
+    "https://x.com/Ambition_Inst",
+    "https://x.com/inc_ambition",
+    "https://x.com/_1_ambition/status/2127605876995563770"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Ambition",
+   "results": [
+    "https://www.linkedin.com/company/ambition-llc",
+    "https://www.linkedin.com/company/ambitionrecruitment",
+    "https://sg.linkedin.com/company/ambitionrecruitment",
+    "https://uk.linkedin.com/company/ambitionrecruitment",
+    "https://ar.linkedin.com/company/somosambition",
+    "https://in.linkedin.com/company/ambition-manpower",
+    "https://my.linkedin.com/company/ambitionrecruitment"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Ambition",
+   "results": [
+    "https://www.facebook.com/officialambition/",
+    "https://www.facebook.com/AmbitionAsia/",
+    "https://www.facebook.com/AmbitionSales/",
+    "https://www.facebook.com/ambitionstrikes/",
+    "https://www.facebook.com/AmbitionGroupLLC/",
+    "https://www.facebook.com/ambition.college/",
+    "https://www.facebook.com/people/Ambition-Institute/100063471463993/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ambition note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/saiyou_dekirukun/all",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://ambitionweb.jp/about",
+    "https://note.com/vsakimoto"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ambition X 投稿",
+   "results": [
+    "https://x.com/ambitionlabsinc",
+    "https://ambitionx.com/",
+    "https://www.instagram.com/ambition__x/",
+    "https://x.com/ambitionsaiyou/status/1743200035519762711",
+    "https://ambition.com/",
+    "https://ambitionxpr.com/",
+    "https://www.douyin.com/user/MS4wLjABAAAAx2hKOhPggBE2-XoLk-CSBaMTpTyR96xkL3MWfBQ3OANJQ_T4jOxeu3KfwQSP7NCn"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像3件／外部41頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像3件／外部41頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式20頁／PDF・画像3件／外部41頁・検索12回）"
+ }
+}

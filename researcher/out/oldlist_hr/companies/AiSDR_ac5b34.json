@@ -1,0 +1,1969 @@
+{
+ "name": "AiSDR",
+ "aliases": [],
+ "context": "旧営業リスト｜Standalone AI SDR — Outbound｜商談中",
+ "researched_at": "2026-12-01T08:09:50.019287+00:00",
+ "official_url": "https://aisdr.com",
+ "identified_by": "given",
+ "profile": {
+  "料金": [
+   {
+    "label": "料金モデル",
+    "value": "subscription",
+    "url": "https://saasmap.jp/tools/aisdr",
+    "pass": 3
+   },
+   {
+    "label": "料金",
+    "value": "https://aisdr.com/pricing/",
+    "url": "https://saasmap.jp/tools/aisdr",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$1,000",
+    "url": "https://prospeo.io/c/aisdr-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$6,000,000",
+    "url": "https://prospeo.io/c/aisdr-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "2261 Market St, San Francisco, California 94114, US",
+    "url": "https://prospeo.io/c/aisdr-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2023",
+    "url": "https://prospeo.io/c/aisdr-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "AiSDR is an AI SDR platform that focuses on lead quality over volume. It finds people across the web with problems you can solve and reaches out with messages that sound like your best rep wrote them, driving pipeline with qualified meetings that show up.",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "I appreciate the hyper-personalization and complete automation of the business development outreach workflow",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "All the features I need to cover the outbound process from end to end is under one roof making it easy to spin up and launch new campaigns in 30-60 minutes.",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "I am the only SDR at our startup and I do not have capacity to tailor each message to a prospect but understand the importance of doing so. AISDR takes away the pain of this and is running automatically all day to personalize emails to 600+ leads at a time.",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "This is an excellent tool and goes above and beyond! It’s one of the best ways to run email campaigns especially for warmer leads and leads that have context!",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing & advertising",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Communication and Digital Marketing Specialist",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AiSDR is very useful for finding contacts that match our target audience. It significantly reduces the time spent on prospecting because it handles the whole process automatically.",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Booked with Enterprises",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Overall I am truly impressed with the platform, the team and the service.”",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Senior Director Product Marketing",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“AiSDR delivers exactly what it promises—AI-driven outreach over email and LinkedIn. The ability to craft prompts that control how the tool engages on my behalf has been a game-changer.”",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“It’s only been a month and we’ve already seen an increase in reply rates, decrease in bounce rates, and booked a handful of meetings. The team has been great to work with as they offer constant support and best practices.”",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The AI SDR market has a trust problem, and most platforms earned it.",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AiSDR moves you past “scraping bios” to “credibility at scale”. We book qualified meetings with prospects who show up.",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "An AI SDR (AI sales development representative) is software that helps find and research prospects, send outreach, handle replies, and book meetings for your sales team. What it can do on its own, and what still needs your approval, varies by product.",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "While competitors burn your lists to hit activity targets, AiSDR optimizes for surgical precision and",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "pretend personalization fixes bad timing",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Target pain, not just profiles",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Find prospects who match your ICP and use buying signals to prioritize who to contact now. Ami, our AI GTM agent, helps you choose your audience and signals.",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "With Live AI search, describe your ideal prospects and buying signals in plain English.",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Target LinkedIn profile and post engagement, or track keywords in LinkedIn posts to find relevant conversations and the people engaging with them.",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "It reads their recent posts, checks company news, looks at what’s happening in their industry, and figures out what challenges they’re likely dealing with. Then it writes a message that proves you’ve done your homework and connected the dots.",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Combine email and LinkedIn, add call tasks for your team, and include personalized videos or voice notes.",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prioritize your pipeline targets over sends",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AiSDR Partner Program | Resell & refer AI sales outreach",
+    "url": "https://aisdr.com/aisdr-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Provide a wider and better client service. Let AI take care of sales outreach so you can focus on more complex tasks that only humans can do.",
+    "url": "https://aisdr.com/aisdr-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "You’ll have easy access to all product and training information, FAQs, links, and all partnership details in one place.",
+    "url": "https://aisdr.com/aisdr-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "We’ll make sure all leads that come from your network are tracked as yours only thanks to a custom link we provide.",
+    "url": "https://aisdr.com/aisdr-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Keep track of your revenue, milestones, client retention, payment schedule, and amounts – all in one place.",
+    "url": "https://aisdr.com/aisdr-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Join forces with our marketing team to grow awareness, generate more leads, create unique content, or run research. Anything you have in mind, we’re game!",
+    "url": "https://aisdr.com/aisdr-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "We’ll provide you with all supporting resources on using AiSDR, which you can share with your audience to help them make a decision.",
+    "url": "https://aisdr.com/aisdr-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Smart small. Grow with confidence. We provide straightforward ways to get more revenue out of partnerships as you go.",
+    "url": "https://aisdr.com/aisdr-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Brian Halligan, the CEO and Co-Founder of HubSpot, recently shared his take on the future of the solution partnership program, suggesting companies who built a business around HubSpot implementation to:",
+    "url": "https://aisdr.com/aisdr-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Run AI audits for clients and find processes that AI could lift up",
+    "url": "https://aisdr.com/aisdr-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Focus on support and content creation",
+    "url": "https://aisdr.com/aisdr-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "For affiliate partners, we recommend having a network of people who are interested in sales, marketing, AI, or a mix of all.",
+    "url": "https://aisdr.com/aisdr-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Not necessarily. You’ll have all the training materials handy so you can get to know the platform’s capabilities.",
+    "url": "https://aisdr.com/aisdr-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Will you provide any resources to get started?",
+    "url": "https://aisdr.com/aisdr-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Absolutely! You’ll get a playbook that has all the training information, links to materials, FAQs, and more.",
+    "url": "https://aisdr.com/aisdr-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Partner. Promote. Profit.",
+    "url": "https://aisdr.com/aisdr-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "“AiSDR delivers exactly what it promises—AI-driven outreach over email and LinkedIn. The ability to craft prompts that control how the tool engages on my behalf has been a game-changer.” – Director of Demand Generation",
+    "url": "https://aisdr.com/case-study-fortune-500-company/",
+    "pass": 1
+   },
+   {
+    "quote": ". They work with enterprise teams to build and manage data systems, with deep expertise in Snowflake and AWS.",
+    "url": "https://aisdr.com/case-study-fortune-500-company/",
+    "pass": 1
+   },
+   {
+    "quote": "The company was recently named a 2025 IDC Innovator for AI Professional Services.",
+    "url": "https://aisdr.com/case-study-fortune-500-company/",
+    "pass": 1
+   },
+   {
+    "quote": "With a growing client base, our client needed a way to reach enterprise prospects without hurting deliverability or brand reputation.",
+    "url": "https://aisdr.com/case-study-fortune-500-company/",
+    "pass": 1
+   },
+   {
+    "quote": "through email, pointing to the need for a scalable approach that could stay personalized without requiring constant manual work.",
+    "url": "https://aisdr.com/case-study-fortune-500-company/",
+    "pass": 1
+   },
+   {
+    "quote": "Generic messaging risked damaging credibility with enterprise prospects",
+    "url": "https://aisdr.com/case-study-fortune-500-company/",
+    "pass": 1
+   },
+   {
+    "quote": "Generic messages hurt enterprise trust",
+    "url": "https://aisdr.com/case-study-fortune-500-company/",
+    "pass": 1
+   },
+   {
+    "quote": "“I’ve been particularly impressed with the team’s responsiveness over Slack and their commitment to rolling out new features quickly.” – Director of Demand Generation",
+    "url": "https://aisdr.com/case-study-fortune-500-company/",
+    "pass": 1
+   },
+   {
+    "quote": "to identify ready-to-talk prospects.",
+    "url": "https://aisdr.com/case-study-fortune-500-company/",
+    "pass": 1
+   },
+   {
+    "quote": ", inviting prospects to closed, invite-only events. Their best-performing campaign hit a",
+    "url": "https://aisdr.com/case-study-fortune-500-company/",
+    "pass": 1
+   },
+   {
+    "quote": "AiSDR Pricing | Outreach at $1.50 per person contacted",
+    "url": "https://aisdr.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing that respects",
+    "url": "https://aisdr.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Transparent pricing tailored to your growth. $1.50 per person prospected. Everything included in one platform built for high-performance outbound.",
+    "url": "https://aisdr.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "See the real difference behind the AI SDR price tags",
+    "url": "https://aisdr.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "2B+ profiles from LinkedIn and more",
+    "url": "https://aisdr.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Live signals (job changes, new hires, funding, and more)",
+    "url": "https://aisdr.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Waterfall enrichment using 20 data providers",
+    "url": "https://aisdr.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": ", with hands-on support and predictable pricing.",
+    "url": "https://aisdr.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing is based on your volume",
+    "url": "https://aisdr.com/pricing/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by 250+ companies",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "read the Medisafe case study",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AiSDR case study | A Fortune 500 company scaled outbound with 8000+ emails using AiSDR",
+    "url": "https://aisdr.com/case-study-fortune-500-company/",
+    "pass": 1
+   },
+   {
+    "quote": "The case study nobody asks for",
+    "url": "https://aisdr.com/ai-case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by 250+ companies",
+    "url": "https://aisdr.com/aisdr-vs-sdr-agency/",
+    "pass": 1
+   },
+   {
+    "quote": "Life before AiSDR, we were a lawyer, novelist, graveyard cleaner, lifeguard, waiter, ballet dancer, aerospace engineer, & church cook",
+    "url": "https://aisdr.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: How Medisafe booked 29 meetings in 30 days | AiSDR",
+    "url": "https://aisdr.com/case-study-medisafe/",
+    "pass": 1
+   },
+   {
+    "quote": "Medisafe is a medication management platform used by patients and providers to track appointments, monitor vitals, join clinical trials, and receive medication reminders — all in one place.",
+    "url": "https://aisdr.com/case-study-medisafe/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: How Dry runZ booked meetings hands-off with AiSDR",
+    "url": "https://aisdr.com/case-study-podiumx/",
+    "pass": 1
+   },
+   {
+    "quote": "AiSDR case study | Our client booked 18 meetings and 29.5x ROI",
+    "url": "https://aisdr.com/case-study-electronics-engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: How Archangel Group runs outreach for 7 clients | AiSDR",
+    "url": "https://aisdr.com/case-study-archangel-group/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: How Classter booked 175 meetings using outbound, inbound, and intent signals | AiSDR",
+    "url": "https://aisdr.com/case-study-classter/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: How Xcela scaled outbound sales with AiSDR",
+    "url": "https://aisdr.com/case-study-xcela/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: How Mary Technology scaled email outreach | AiSDR",
+    "url": "https://aisdr.com/case-study-mary-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "Puzzle Ring Factory (PRF)",
+    "url": "https://note.com/puzzle_ring/n/na719fb1159ec?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Puzzle Ring Factory （PRF)",
+    "url": "https://note.com/puzzle_ring/n/na719fb1159ec",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "AiSDR vs Outreach Agencies",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AI that burns your domain and tanks your brand isn’t saving you money. It’s costing you deals you’ll never know you lost.",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AiSDR only triggers outreach when there is a verifiable reason to talk. By combining intent data with high-quality personalization, we maintain your brand reputation while delivering results that matter.",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AiSDR Partner Program | Resell & refer AI sales outreach",
+    "url": "https://aisdr.com/aisdr-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "AiSDR vs Outreach Agencies",
+    "url": "https://aisdr.com/aisdr-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "How do I become a partner?",
+    "url": "https://aisdr.com/aisdr-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "For agencies, you need to work with B2B clients.",
+    "url": "https://aisdr.com/aisdr-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Nope. You can become a partner in (almost) any corner of the world.",
+    "url": "https://aisdr.com/aisdr-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "AiSDR vs Outreach Agencies",
+    "url": "https://aisdr.com/case-study-fortune-500-company/",
+    "pass": 1
+   },
+   {
+    "quote": "AiSDR vs Outreach Agencies",
+    "url": "https://aisdr.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, AiSDR has a native, two-way HubSpot integration and works closely with several agencies and partners who rely on HubSpot as their CRM. You can sync lists, personalize with HubSpot properties, log activity, create and save call scripts, track intent, and even score accounts.",
+    "url": "https://aisdr.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "AiSDR vs Outreach Agencies",
+    "url": "https://aisdr.com/ai-case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "AiSDR vs SDR Agencies | AI outbound vs outsourced sales",
+    "url": "https://aisdr.com/aisdr-vs-sdr-agency/",
+    "pass": 1
+   },
+   {
+    "quote": "AiSDR vs Outreach Agencies",
+    "url": "https://aisdr.com/aisdr-vs-sdr-agency/",
+    "pass": 1
+   },
+   {
+    "quote": "AiSDR vs Outreach agencies",
+    "url": "https://aisdr.com/aisdr-vs-sdr-agency/",
+    "pass": 1
+   },
+   {
+    "quote": "Agencies rent you a team for $5K–$12K/month and take 2-4 weeks to launch.",
+    "url": "https://aisdr.com/aisdr-vs-sdr-agency/",
+    "pass": 1
+   },
+   {
+    "quote": "Agencies front-load strategy over weeks. AiSDR puts strategy and execution into one session, then iterates live with real data.",
+    "url": "https://aisdr.com/aisdr-vs-sdr-agency/",
+    "pass": 1
+   },
+   {
+    "quote": "Agencies help you figure out positioning and ICP before scaling.",
+    "url": "https://aisdr.com/aisdr-vs-sdr-agency/",
+    "pass": 1
+   },
+   {
+    "quote": "When internal bandwidth is zero, agencies absorb the entire workflow.",
+    "url": "https://aisdr.com/aisdr-vs-sdr-agency/",
+    "pass": 1
+   },
+   {
+    "quote": "Agencies manage infrastructure for you. Less hassle day-to-day.",
+    "url": "https://aisdr.com/aisdr-vs-sdr-agency/",
+    "pass": 1
+   },
+   {
+    "quote": "Agencies own the infrastructure and signed DPAs.",
+    "url": "https://aisdr.com/aisdr-vs-sdr-agency/",
+    "pass": 1
+   },
+   {
+    "quote": "Agencies report monthly. We publish every test we run.",
+    "url": "https://aisdr.com/aisdr-vs-sdr-agency/",
+    "pass": 1
+   },
+   {
+    "quote": "Common myths about AI SDRs vs outreach agencies",
+    "url": "https://aisdr.com/aisdr-vs-sdr-agency/",
+    "pass": 1
+   },
+   {
+    "quote": "“Agencies handle everything while AI SDR requires constant management.”",
+    "url": "https://aisdr.com/aisdr-vs-sdr-agency/",
+    "pass": 1
+   },
+   {
+    "quote": "Beginners often hire agencies expecting expertise, but 70% of those engagements fail to deliver ROI.",
+    "url": "https://aisdr.com/aisdr-vs-sdr-agency/",
+    "pass": 1
+   },
+   {
+    "quote": "Agencies still have the edge on enterprise deals where humans need to build relationships across multiple stakeholders over months.",
+    "url": "https://aisdr.com/aisdr-vs-sdr-agency/",
+    "pass": 1
+   },
+   {
+    "quote": "AiSDR vs Outreach Agencies",
+    "url": "https://aisdr.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "AiSDR vs Outreach Agencies",
+    "url": "https://aisdr.com/case-study-medisafe/",
+    "pass": 1
+   },
+   {
+    "quote": "AiSDR vs Outreach Agencies",
+    "url": "https://aisdr.com/case-study-podiumx/",
+    "pass": 1
+   },
+   {
+    "quote": "AiSDR vs Outreach Agencies",
+    "url": "https://aisdr.com/case-study-electronics-engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "AiSDR vs Outreach Agencies",
+    "url": "https://aisdr.com/case-study-archangel-group/",
+    "pass": 1
+   },
+   {
+    "quote": "AiSDR vs Outreach Agencies",
+    "url": "https://aisdr.com/case-study-classter/",
+    "pass": 1
+   },
+   {
+    "quote": "AiSDR vs Outreach Agencies",
+    "url": "https://aisdr.com/case-study-xcela/",
+    "pass": 1
+   },
+   {
+    "quote": "AiSDR vs Outreach Agencies",
+    "url": "https://aisdr.com/case-study-mary-technology/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "J.P.Morgan, Travelers, CNB, Nasdaq",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue team that needs pipeline without adding headcount",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Founder who needs revenue yesterday and can’t wait 6+ months for inbound",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sales leader tired of AI activity that results in 0 revenue",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The average SDR spends 70% of their day on “grunt work”: prospecting, list cleaning, research, manual follow-ups. AiSDR automates the manual so your SDRs get to focus on conversations that drive revenue.",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "With great referrals comes great revenue",
+    "url": "https://aisdr.com/aisdr-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "The demand for AI SDRs is growing FAST, and AiSDR is among the top 5 players who deliver the best results. Benefit from the hype and unlock new revenue streams for yourself.",
+    "url": "https://aisdr.com/aisdr-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Keep track of your revenue, milestones, client retention, payment schedule, and amounts – all in one place.",
+    "url": "https://aisdr.com/aisdr-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue expansion opportunities",
+    "url": "https://aisdr.com/aisdr-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Smart small. Grow with confidence. We provide straightforward ways to get more revenue out of partnerships as you go.",
+    "url": "https://aisdr.com/aisdr-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Come up with an AI transformation plan as part of the service offering",
+    "url": "https://aisdr.com/aisdr-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "All payment links you share with your audience (or we share with folks referred by you) will be tracked so that no revenue goes missing.",
+    "url": "https://aisdr.com/aisdr-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "AiSDR case study | A Fortune 500 company scaled outbound with 8000+ emails using AiSDR",
+    "url": "https://aisdr.com/case-study-fortune-500-company/",
+    "pass": 1
+   },
+   {
+    "quote": "Our client is, a Fortune 500 company in data consultancy industry focused on",
+    "url": "https://aisdr.com/case-study-fortune-500-company/",
+    "pass": 1
+   },
+   {
+    "quote": "Fortune 500 company turned outbound into a steady pipeline driver, not a resource drain.",
+    "url": "https://aisdr.com/case-study-fortune-500-company/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue and Operations Team Lead,",
+    "url": "https://aisdr.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "In the first month, we spent X on AiSDR and closed 1.8x in revenue on deals that were sourced via AiSDR.",
+    "url": "https://aisdr.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Rollover rules depend on your subscription. Our sales team will explain what carries over and when it expires before you sign up. With pay-as-you-go, you pay per person prospected rather than buying a quarterly allowance of messages.",
+    "url": "https://aisdr.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Fortune 500 company sent 8,000+ emails in 4.5 months, hitting reply rates up to 6.19%",
+    "url": "https://aisdr.com/ai-case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Metal closed 1.8x more revenue with cold outreach powered by AiSDR",
+    "url": "https://aisdr.com/ai-case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "“In the first month, we spent X on AiSDR and closed 1.8x in revenue on deals that were sourced via AiSDR.”",
+    "url": "https://aisdr.com/ai-case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue and Operations Team Lead",
+    "url": "https://aisdr.com/ai-case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "J.P.Morgan, Travelers, CNB, Nasdaq",
+    "url": "https://aisdr.com/aisdr-vs-sdr-agency/",
+    "pass": 1
+   },
+   {
+    "quote": "Carry out high-volume phone outreach as a primary channel",
+    "url": "https://aisdr.com/aisdr-vs-sdr-agency/",
+    "pass": 1
+   },
+   {
+    "quote": "You know your product cold, and AiSDR carries that founder voice across hundreds of prospects in days.",
+    "url": "https://aisdr.com/aisdr-vs-sdr-agency/",
+    "pass": 1
+   },
+   {
+    "quote": "revenue/client after 6 months",
+    "url": "https://aisdr.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "automate the process of booking meetings and use signal-based approaches that empower predictable conversion rates, lower acquisition costs, and greater efficiency.",
+    "url": "https://aisdr.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "After Demo Day, AiSDR raised a $3M seed round led by Y Combinator, Flyer One Ventures, SID Venture, and others. Revenue hit $500k ARR, customers grew to 50, and MoM growth reached 65%. The funding accelerated hiring and product development for Q4.",
+    "url": "https://aisdr.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "April ended with strong performance across 160+ customers. Clients secured meetings with Fortune 500 companies, including Walmart, Cloudflare, and others.",
+    "url": "https://aisdr.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Top-quality AI messages that wow, hook, and convert. And a GTM Engineer team that carries you to it at warp speed.",
+    "url": "https://aisdr.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "By the time he was 25, Yuriy was a top-tier corporate lawyer turned founder after launching AXDRAFT in 2017 (acquired by Onit in 2020). After 6 years running AXDRAFT’s sales plus 1 successful exit, his desire to address challenges he faced kickstarted his next venture – AiSDR.",
+    "url": "https://aisdr.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "“The onboarding experience has been excellent. We were assigned a designated account manager who assisted me with the entire onboading process.” – Brian Carr, SVP Marketing",
+    "url": "https://aisdr.com/case-study-medisafe/",
+    "pass": 1
+   },
+   {
+    "quote": "Metal closed 1.8x more revenue with cold outreach powered by AiSDR",
+    "url": "https://aisdr.com/case-study-electronics-engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "potential revenue left on the table",
+    "url": "https://aisdr.com/case-study-archangel-group/",
+    "pass": 1
+   },
+   {
+    "quote": "– Harry Raworth, Co-Founder",
+    "url": "https://aisdr.com/case-study-mary-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "After identifying the right leads using AiSDR lead database, Harry launched Mary Technology’s first campaign.",
+    "url": "https://aisdr.com/case-study-mary-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "AiSDR's Ami can use your website and business context to propose an audience, an angle, message copy and sequence steps. It also carries context such as tone preferences and campaign history into later work, according to the",
+    "url": "https://omidsaffari.com/blog/aisdr-review",
+    "pass": 3
+   },
+   {
+    "quote": ". It also describes controls over how much autonomy Ami receives. That is useful, but it is narrower than proof that every future message or campaign change must pass through a mandatory approval queue. The same",
+    "url": "https://omidsaffari.com/blog/aisdr-review",
+    "pass": 3
+   },
+   {
+    "quote": "This is calculated campaign cost, not a prediction of replies, meetings or revenue. Confirm how duplicate contacts and repeat campaigns are treated before using an imported list size as your bill estimate; the main pricing card does not resolve every billing edge case.",
+    "url": "https://omidsaffari.com/blog/aisdr-review",
+    "pass": 3
+   },
+   {
+    "quote": "AiSDR's limitations are most consequential where broad automation claims meet a specific operating requirement. These are reasons to narrow the deployment or choose another approach.",
+    "url": "https://omidsaffari.com/blog/aisdr-review",
+    "pass": 3
+   },
+   {
+    "quote": "AiSDR documents first-launch review, but its proactive Ami description also includes automated fixes and new plays under existing guardrails. If your founder or sales lead must approve every send or every targeting change, make that exact requirement part of the evaluation. A visible activity history is not the same control as a mandatory pre-send approval.",
+    "url": "https://omidsaffari.com/blog/aisdr-review",
+    "pass": 3
+   },
+   {
+    "quote": "As part of its outreach automation capabilities, AiSDR streamlines",
+    "url": "https://www.salesforge.ai/blog/aisdr-reviews",
+    "pass": 3
+   },
+   {
+    "quote": ", targeting your existing customers with relevant offers to maximize revenue.",
+    "url": "https://www.salesforge.ai/blog/aisdr-reviews",
+    "pass": 3
+   },
+   {
+    "quote": ": AiSDR was frequently praised for reducing manual workload by handling lead generation, email personalization, and follow-up management, allowing users to focus on other tasks. Users also valued the multi-channel outreach capabilities, including the integration of LinkedIn messages as part of their outreach strategy.",
+    "url": "https://www.salesforge.ai/blog/aisdr-reviews",
+    "pass": 3
+   },
+   {
+    "quote": "For sales teams seeking to streamline their sales outreach, improve efficiency, and leverage the latest in AI technology, AiSDR offers a compelling solution. Its strengths in automation, scalability, and data-driven targeting make it particularly well-suited for teams focused on driving revenue growth and optimizing their sales process.",
+    "url": "https://www.salesforge.ai/blog/aisdr-reviews",
+    "pass": 3
+   },
+   {
+    "quote": "10 Best Outbound AI Sales Agents to Scale Revenue in 2026",
+    "url": "https://www.salesforge.ai/blog/aisdr-reviews",
+    "pass": 3
+   },
+   {
+    "quote": "Looking for outbound AI sales agents? Here are 10 tools to scale revenue, automate prospecting, and boost conversions in 2026.",
+    "url": "https://www.salesforge.ai/blog/aisdr-reviews",
+    "pass": 3
+   },
+   {
+    "quote": "AiSDR Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/aisdr-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At AiSDR",
+    "url": "https://prospeo.io/c/aisdr-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/aisdr-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/aisdr-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/aisdr-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of AiSDR?",
+    "url": "https://prospeo.io/c/aisdr-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "AiSDR generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/aisdr-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/aisdr-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/aisdr-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does AiSDR have?",
+    "url": "https://prospeo.io/c/aisdr-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/aisdr-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Our Best AI Emails (Wall of Love)",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "This email booked meetings with",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "I am the only SDR at our startup and I do not have capacity to tailor each message to a prospect but understand the importance of doing so. AISDR takes away the pain of this and is running automatically all day to personalize emails to 600+ leads at a time.",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "This is an excellent tool and goes above and beyond! It’s one of the best ways to run email campaigns especially for warmer leads and leads that have context!",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“AiSDR delivers exactly what it promises—AI-driven outreach over email and LinkedIn. The ability to craft prompts that control how the tool engages on my behalf has been a game-changer.”",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Your top performers wouldn’t email a random list of names. Nor will we.",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "blast 10,000 emails and call it a strategy",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Combine email and LinkedIn, add call tasks for your team, and include personalized videos or voice notes.",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Measure success in emails sent",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Runs email and LinkedIn sequences daily",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Teams that want AI on email while reps take calls",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prospecting, emails, follow-ups, booking",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Lead finding, email and social campaigns, replies, booking; calls queued for reps",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Research, email and social sequences, replies; voice agents for inbound",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Lead finding and research, email and LinkedIn sequences, call tasks, replies, booking",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Demo required; quarterly billing; email infrastructure costs extra; no free trial",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The average success rate is < 1% for cold email. We get you 1-3 meetings per 100 leads.",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See some of our successful emails",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AiSDR is an AI SDR that fills your sales pipeline with qualified meetings that show up. It combines signal-based targeting, live AI list building, campaign planning with Ami, and omnichannel outreach over email, phone, and LinkedIn. Messages are researched for each person and can include videos, memes, and voice notes.",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "). An AI SDR is a poor fit if your ICP is a guess, your offer isn’t working, or you want to email your whole market to see what sticks.",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Metrics vary by industry, but common benchmarks include 40-50 calls per day, 10-40 emails per day, and booking at least 10-15 qualified meetings per month. A fully-ramped SDR should start hitting 5x their salary within 3-4 months to be cost-effective.",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Depending on lead quality and process efficiency, an SDR can typically work ~15 leads per day, including calls, emails, and follow-ups.",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Share your email and we'll launch the demo and send you the recap",
+    "url": "https://aisdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our Best AI Emails (Wall of Love)",
+    "url": "https://aisdr.com/aisdr-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Share your email and we'll launch the demo and send you the recap",
+    "url": "https://aisdr.com/aisdr-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "AiSDR case study | A Fortune 500 company scaled outbound with 8000+ emails using AiSDR",
+    "url": "https://aisdr.com/case-study-fortune-500-company/",
+    "pass": 1
+   },
+   {
+    "quote": "Our Best AI Emails (Wall of Love)",
+    "url": "https://aisdr.com/case-study-fortune-500-company/",
+    "pass": 1
+   },
+   {
+    "quote": "Our client sent 8,000+ emails in 4.5 months, with the best campaign hitting a 6.19% positive reply rate",
+    "url": "https://aisdr.com/case-study-fortune-500-company/",
+    "pass": 1
+   },
+   {
+    "quote": "“AiSDR delivers exactly what it promises—AI-driven outreach over email and LinkedIn. The ability to craft prompts that control how the tool engages on my behalf has been a game-changer.” – Director of Demand Generation",
+    "url": "https://aisdr.com/case-study-fortune-500-company/",
+    "pass": 1
+   },
+   {
+    "quote": "through email, pointing to the need for a scalable approach that could stay personalized without requiring constant manual work.",
+    "url": "https://aisdr.com/case-study-fortune-500-company/",
+    "pass": 1
+   },
+   {
+    "quote": "Outbound emails weren’t getting enough responses",
+    "url": "https://aisdr.com/case-study-fortune-500-company/",
+    "pass": 1
+   },
+   {
+    "quote": "across email and LinkedIn. Later, AiSDR introduced",
+    "url": "https://aisdr.com/case-study-fortune-500-company/",
+    "pass": 1
+   },
+   {
+    "quote": "more than 8,000 emails",
+    "url": "https://aisdr.com/case-study-fortune-500-company/",
+    "pass": 1
+   },
+   {
+    "quote": "using AiSDR. Their team continues to run new campaigns, leveraging built-in email frameworks, social signal triggers, and experimenting with different LLMs available in AiSDR.",
+    "url": "https://aisdr.com/case-study-fortune-500-company/",
+    "pass": 1
+   },
+   {
+    "quote": "Archangel Group runs cold outreach for 7 clients, sending 25K+ emails without growing headcount",
+    "url": "https://aisdr.com/case-study-fortune-500-company/",
+    "pass": 1
+   },
+   {
+    "quote": "Share your email and we'll launch the demo and send you the recap",
+    "url": "https://aisdr.com/case-study-fortune-500-company/",
+    "pass": 1
+   },
+   {
+    "quote": "Our Best AI Emails (Wall of Love)",
+    "url": "https://aisdr.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Email infrastructure with lookalike domains",
+    "url": "https://aisdr.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Unified inbox for all email and LinkedIn messages",
+    "url": "https://aisdr.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Email infrastructure setup",
+    "url": "https://aisdr.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Email messages (via Gmail/Outlook)",
+    "url": "https://aisdr.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "GTM Engineer support via Slack/email",
+    "url": "https://aisdr.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "AI email/LinkedIn message writer",
+    "url": "https://aisdr.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Share 1 real email so Ami AI can learn your voice",
+    "url": "https://aisdr.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Can you automate LinkedIn messages the same way as emails?",
+    "url": "https://aisdr.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "We also warm all your connected inboxes up in the background, fresh or seasoned, so you won’t ever have to worry about email deliverability.",
+    "url": "https://aisdr.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Share your email and we'll launch the demo and send you the recap",
+    "url": "https://aisdr.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Our Best AI Emails (Wall of Love)",
+    "url": "https://aisdr.com/ai-case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Archangel Group runs cold outreach for 7 clients, sending 25K+ emails without growing headcount",
+    "url": "https://aisdr.com/ai-case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "personalized emails sent",
+    "url": "https://aisdr.com/ai-case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "The Archangel Group runs outreach for 7 clients using AiSDR, and they’ve sent over 25,000 personalized emails across industries like legaltech, construction, and healthcare. Cold campaigns reach up to a 7.12% reply rate, with LinkedIn follow-ups adding lift.",
+    "url": "https://aisdr.com/ai-case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Fortune 500 company sent 8,000+ emails in 4.5 months, hitting reply rates up to 6.19%",
+    "url": "https://aisdr.com/ai-case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "“AiSDR delivers exactly what it promises—AI-driven outreach over email and LinkedIn. The ability to craft prompts that control how the tool engages on my behalf has been a game-changer.”",
+    "url": "https://aisdr.com/ai-case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "AiSDR ran 6 email campaigns for Dry runZ (previously PodiumX), each targeting a small segment. The top campaign hit a 9.41% response rate.",
+    "url": "https://aisdr.com/ai-case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "In their first month with AiSDR, Xcela booked 7 meetings from 400 cold leads, replicating their best-performing frameworks and personalizing emails with LinkedIn data.",
+    "url": "https://aisdr.com/ai-case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "meetings from 882 emails",
+    "url": "https://aisdr.com/ai-case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "In the first two weeks after launch, Eber booked 2 meetings from their initial campaign. After refining their approach, they booked 4 more in just three weeks, sending a total of 882 emails.",
+    "url": "https://aisdr.com/ai-case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "“The email content is creative yet simple, and the AiSDR team has been very helpful in reviewing campaigns before launch and adding potential leads.”",
+    "url": "https://aisdr.com/ai-case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "“We save a lot of time and effort on outreach since we don’t need to create the emails and manage campaigns ourselves.”",
+    "url": "https://aisdr.com/ai-case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Satchel Pulse scaled reactivation & cold outreach with AiSDR, sending 25,000+ emails",
+    "url": "https://aisdr.com/ai-case-studies/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "SaaS MAPでは、単に有名かどうかではなく、AI機能、Agent Ready、料金、日本からの使いやすさ、外部連携の観点から導入判断に必要な情報を整理しています",
+    "url": "https://saasmap.jp/tools/aisdr",
+    "pass": 3
+   },
+   {
+    "quote": "日本からの利用ではJCB決済に対応している点が確認材料になります",
+    "url": "https://saasmap.jp/tools/aisdr",
+    "pass": 3
+   },
+   {
+    "quote": "用途、料金、日本対応、外部連携をあわせて見ると判断しやすくなります",
+    "url": "https://saasmap.jp/tools/aisdr",
+    "pass": 3
+   },
+   {
+    "quote": "日本語UIや日本語ドキュメントは限定的な可能性があります",
+    "url": "https://saasmap.jp/tools/aisdr",
+    "pass": 3
+   },
+   {
+    "quote": "日本円請求書や支払い条件は導入前に確認したい",
+    "url": "https://saasmap.jp/tools/aisdr",
+    "pass": 3
+   },
+   {
+    "quote": "営業メールは日本語でも生成可能ですが、AIの精度は英語で運用した方が高い傾向があります",
+    "url": "https://www.2525sensei.com/eng_to_jap/aisdr-guide/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AiSDRの使い方・料金・MCP対応｜セールスエンゲージメント・商談支援... — SaaS MAPで見るAiSDRの判断ポイント 向いているケース AiSDRは、セールスエンゲージメント・商談支援領域で機能要件を整理してから比較したい候補です。 用途、料金、日本対応、外部連携をあわせて見ると判断しやすくなります。",
+    "url": "https://saasmap.jp/tools/aisdr",
+    "pass": 3
+   },
+   {
+    "quote": "AiSDR完全ガイド | 海外最先端サービス研究所 — Sep 6, 2026 · AiSDRはAIで営業活動を自動化する次世代のAI営業SDRツール。HubSpotとの連携、メール自動送信、アポイント設定までを自動化。本記事では料金、機能、メリット、導入効果を解説します。【2026年版】AI SDRとは？営業自動化の最前...",
+    "url": "https://www.2525sensei.com/eng_to_jap/aisdr-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "AI SDR for deeply researched sales outreach | AiSDR — AiSDR is an AI SDR that fills your sales pipeline with qualified meetings that show up. It combines signal-based targeting, live AI list building, campaign planning with Ami, and omnichannel outreach over email, phone, and LinkedIn.",
+    "url": "https://aisdr.com/",
+    "pass": 3
+   },
+   {
+    "quote": "AI営業ツールAiSDRレビュー｜料金・機能・導入前の注意点 | Omid Saff... — Oct 19, 2026 · AI営業ツール「AiSDR」レビュー：料金・機能と導入判断 AI営業ツールAiSDRを、調査・文面作成・送信・返信対応・商談予約までの業務範囲から評価。 500人へのアプローチ費用、Apollo・Amplemarketとの違い、承認機能やHubSpot連携の制約を解説します。",
+    "url": "https://omidsaffari.com/ja/blog/aisdr-review-ja",
+    "pass": 3
+   },
+   {
+    "quote": "AiSDR導入支援サービスを大幅強化！ — 課題解決に直結するAiSDRの4つの導入支援サービス 日本市場で効果的に営業活動を展開するためには、単にメールの質を高めるだけでなく、「誰に対して送るか（ターゲティング）」と「どう伝えるか（メッセージング）」が同時に必要です。",
+    "url": "https://www.puzzle-ring-factory.com/post/aisdr_install",
+    "pass": 3
+   },
+   {
+    "quote": "AiSDR Blog | AI sales, GTM strategy & outreach insights — Oct 15, 2025 · Practical insights on AI sales outreach, GTM strategy, signal-based prospecting, and cold email - grounded in AiSDRs own campaign data and team experience.",
+    "url": "https://aisdr.com/blog/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - アライドテレシス外国企業の日本法人設立・支店設立サービスAiSDR Pricing | Outreach at $1.50 per person contactedデル・テクノロジーズ株式会社 企業情報 | Dell 日本エイエスアール株式会社｜ISO審査・認証機関 ASR — 情報のデジタル化が進む中で、ネットワークは今後より一層強化していかなければならない水、ガス、電気に次ぐ第４のインフラです。 その中でアライドテレシスは、ネットワークを主軸に30年以上に渡ってユーザーに寄り添い、ユーザーの声や評価を取り入れながら、ハード・ソフトの研究開発を進めてきました。さらには、それら実績を基に時代とユーザーニーズに合わせ、さまざまなビジネスへの課題を解決へと導くITやセキュリティ、コンサルティングサービスの提供へと事業を拡大しています。 お客様の課題を解決するネットワークスペシャリ",
+    "url": "https://www.allied-telesis.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "AiSDR Pricing | Outreach at $1.50 per person contacted — Start AI outreach at $1.50 per person prospected, with no monthly fee. Or talk to sales about monthly, quarterly, and annual subscriptions.",
+    "url": "https://aisdr.com/pricing/",
+    "pass": 3
+   },
+   {
+    "quote": "About AiSDR | Team, vision, mission, what we stand for & more — AiSDR was built on a belief that outbound should be precise - not loud. Meet the team behind the AI booking meetings with Google, Boeing, and more.",
+    "url": "https://aisdr.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "AI SDR for deeply researched sales outreach | AiSDR — AiSDR finds in-market buyers using real-time signals, then reaches out with messages that sound like your best rep wrote them. Pay $1.50 per person prospected.",
+    "url": "https://aisdr.com/",
+    "pass": 3
+   },
+   {
+    "quote": "AiSDR Reviews: 5 Things To Know Before Buying - salesforge.ai — Discover the pros, features, pricing, and user insights of AiSDR. Compare AiSDR vs. Salesforge to find the best AI tool for smarter sales outreach.",
+    "url": "https://www.salesforge.ai/blog/aisdr-reviews",
+    "pass": 3
+   },
+   {
+    "quote": "AiSDR Revenue, Funding & Valuation - prospeo.io — AiSDR has revenue of $32,300, estimated valuation of $103,360, $6,000,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/aisdr-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "AISDR – Industry Ranking & Company Valuation – 2026 — About This Data Revenue, valuation, and funding figures for AISDR are estimates based on publicly available information, industry analysis, regulatory filings, company-provided profile updates, and proprietary data aggregation methods. Employee counts are derived from professional networks and company disclosures. Data Accuracy: While we strive",
+    "url": "https://compworth.com/company/aisdr",
+    "pass": 3
+   },
+   {
+    "quote": "AiSDR 2026 Company Profile: Valuation, Funding & Investors ...AiSDR - 2026 Company Profile, Team, Funding & Competitors ...AiSDR Revenue 2024: $500K Est. - getlatka.comAiSDR — Company Profile | The Company CheckAbout AiSDR | Team, vision, mission, what we stand for & more — Information on valuation, funding, cap tables, investors, and executives for AiSDR. Use the PitchBook Platform to explore the",
+    "url": "https://pitchbook.com/profiles/company/528810-85",
+    "pass": 3
+   },
+   {
+    "quote": "AiSDR - 2026 Company Profile, Team, Funding & Competitors ...AiSDR Revenue 2024: $500K Est. - getlatka.comAiSDR — Company Profile | The Company CheckAbout AiSDR | Team, vision, mission, what we stand for & more — Mar 24, 2026 · AiSDR is a seed company based in San Francisco (United States), founded in 2023 by Yuriy Zaremba and Oleg Zaremba. It operates as an AI based sales prospecting platform. Ai",
+    "url": "https://tracxn.com/d/companies/aisdr/__WreewBxBhrOB_8mLF30UNFTCEiRRvOh38_1buV04F70",
+    "pass": 3
+   },
+   {
+    "quote": "AiSDR Revenue 2024: $500K Est. - getlatka.com — Oct 30, 2026 · AiSDR 2024 estimated revenue: $500K (down from $3M in 2023). 21 employees. Industry: Sales AI Agents. Founded 2023. Updated Oct 30, 2026.",
+    "url": "https://getlatka.com/companies/aisdr.com",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Benefits of Creating Personalized Call Scripts with AiSDR Summary: Overcome dependency on individual skills and maximize results with AiSDR The greatest benefit of using AiSDR for inside sales is that anyone can easily use high-quality, personalized call scripts.",
+    "url": "https://note.com/puzzle_ring/n/na719fb1159ec?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AISDRが変える営業の未来｜インサイドセールスは「AIでは動かせない人... Jan 23, 2025 · AISDRとは？営業の自動化を加速させるAIエージェント 「個別化された提案」が当たり前になる時代 テキストだけでは人は動かない──購買行動の進化 AISDRが進化させる“次世代インサイドセールス”像 1. AI提案を理解し、再構築できる思考力 2. 共感・信頼を築くコミュニケーション力 3. 人間 ...",
+    "url": "https://note.com/logotoru/n/nb256e65717b7",
+    "pass": 3
+   },
+   {
+    "quote": "AiSDRでパーソナライズ・コールスクリプトを作成するメリット Mar 11, 2025 · AiSDRというと「パーソナライズされたメール作成ツール」というイメージが強いかもしれません。 しかし実は、AiSDRはコールスクリプトの作成にも非常に優れています。 その理由の1つが、 CRMやMAのデータと自動連携 し、最適なスクリプトを作成します。",
+    "url": "https://note.com/puzzle_ring/n/na719fb1159ec",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Benefits of Creating Personalized Call Scripts with AiSDR｜謎のおじさんTK （通称：謎オジ）",
+    "url": "https://note.com/puzzle_ring/n/na719fb1159ec?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Benefits of Creating Personalized Call Scripts with AiSDR",
+    "url": "https://note.com/puzzle_ring/n/na719fb1159ec?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In inside sales, the ability to conduct effective interviews during calls significantly impacts results.",
+    "url": "https://note.com/puzzle_ring/n/na719fb1159ec?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Especially when there is a gap in sales representative skills, the quality and content of interviews vary, making it difficult to stabilize performance.",
+    "url": "https://note.com/puzzle_ring/n/na719fb1159ec?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Therefore, this time, we will introduce the benefits of \"creating call scripts using AiSDR,\" which solves these challenges unique to inside sales.",
+    "url": "https://note.com/puzzle_ring/n/na719fb1159ec?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Automatically linked with various data and optimized for specific purposes",
+    "url": "https://note.com/puzzle_ring/n/na719fb1159ec?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "You might have a strong image of AiSDR as a \"personalized email creation tool.\" However, in reality, AiSDR is also excellent for creating call scripts.",
+    "url": "https://note.com/puzzle_ring/n/na719fb1159ec?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "One of the reasons is that it",
+    "url": "https://note.com/puzzle_ring/n/na719fb1159ec?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AISDRが変える営業の未来｜インサイドセールスは「AIでは動かせない人」を動かす職種へ｜橋本 周平 | LOGOTORU",
+    "url": "https://note.com/logotoru/n/nb256e65717b7",
+    "pass": 3
+   },
+   {
+    "quote": "AISDRが変える営業の未来｜インサイドセールスは「AIでは動かせない人」を動かす職種へ",
+    "url": "https://note.com/logotoru/n/nb256e65717b7",
+    "pass": 3
+   },
+   {
+    "quote": "2025年、営業の現場においてAIエージェント（AISDR: AI Sales Development Representative）が急速に普及しています。",
+    "url": "https://note.com/logotoru/n/nb256e65717b7",
+    "pass": 3
+   },
+   {
+    "quote": "AIが24時間稼働し、個別化されたメッセージを生成・送信。",
+    "url": "https://note.com/logotoru/n/nb256e65717b7",
+    "pass": 3
+   },
+   {
+    "quote": "フォーム営業からCxOレター、メールまで自動化され、商談獲得までを完結できる仕組みが現実になりました。",
+    "url": "https://note.com/logotoru/n/nb256e65717b7",
+    "pass": 3
+   },
+   {
+    "quote": "営業活動は効率化され、人間が介在しなくても成果が出せる──",
+    "url": "https://note.com/logotoru/n/nb256e65717b7",
+    "pass": 3
+   },
+   {
+    "quote": "まさに“AI営業時代”が到来したと言えます。",
+    "url": "https://note.com/logotoru/n/nb256e65717b7",
+    "pass": 3
+   },
+   {
+    "quote": "本記事では、AISDRがもたらす変化と「人間の営業」が担う未来を考察します。",
+    "url": "https://note.com/logotoru/n/nb256e65717b7",
+    "pass": 3
+   },
+   {
+    "quote": "AiSDRでパーソナライズ・コールスクリプトを作成するメリット｜謎のおじさんTK （通称：謎オジ）",
+    "url": "https://note.com/puzzle_ring/n/na719fb1159ec",
+    "pass": 3
+   },
+   {
+    "quote": "AiSDRでパーソナライズ・コールスクリプトを作成するメリット",
+    "url": "https://note.com/puzzle_ring/n/na719fb1159ec",
+    "pass": 3
+   },
+   {
+    "quote": "インサイドセールスの現場では、「架電時のヒアリング力」によって成果が大きく左右されます。",
+    "url": "https://note.com/puzzle_ring/n/na719fb1159ec",
+    "pass": 3
+   },
+   {
+    "quote": "特に営業担当者のスキルに差がある場合、ヒアリングの質や内容にばらつきが出るため、成果を安定させることが難しくなります。",
+    "url": "https://note.com/puzzle_ring/n/na719fb1159ec",
+    "pass": 3
+   },
+   {
+    "quote": "そこで今回は、こうしたインサイドセールス特有の課題を解決する「AiSDRを活用したコールスクリプト作成」のメリットをご紹介します。",
+    "url": "https://note.com/puzzle_ring/n/na719fb1159ec",
+    "pass": 3
+   },
+   {
+    "quote": "AiSDRというと「パーソナライズされたメール作成ツール」というイメージが強いかもしれません。しかし実は、AiSDRはコールスクリプトの作成にも非常に優れています。",
+    "url": "https://note.com/puzzle_ring/n/na719fb1159ec",
+    "pass": 3
+   },
+   {
+    "quote": "CRMやMAツールに蓄積された商談ログやメールログ",
+    "url": "https://note.com/puzzle_ring/n/na719fb1159ec",
+    "pass": 3
+   },
+   {
+    "quote": "インテントデータ（購買意図）や展示会参加・資料DL履歴",
+    "url": "https://note.com/puzzle_ring/n/na719fb1159ec",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Yuriy Zaremba (@yz_aisdr) / X AiSDR is looking for software engineers to join our Lviv office Experience is plus, but hunger and AI-native coding is a must. You will be working with the best engineering team in Ukraine on one of the top-3 AI SDR products in the world.",
+    "url": "https://x.com/yz_aisdr",
+    "pass": 3
+   },
+   {
+    "quote": "Yuriy Zaremba on X: \"Today AiSDR is disrupting pricing for ... Today AiSDR is disrupting pricing for outbound sales. $1.5 per person prospected, unlimited touchpoints, EVERYTHING included. No minimum. We will take care of email infra, warmup, leads (2B+ contacts, including off-LinkedIn), enrichment (waterfall of 10+ providers), AI-researched, unique multi-ch…",
+    "url": "https://x.com/yz_aisdr/status/2110732455330103726",
+    "pass": 3
+   },
+   {
+    "quote": "AiSDR is now THE AI SDR - we've received a patent for the ... Yuriy Zaremba (@yz_aisdr). 187 views. AiSDR is now THE AI SDR - we've received a patent for the technology!!! If you're looking for a technology that can (1) generate emails using an LLM; (2) send them and (3) once somebody responds - evaluate and correspond with them autonomously - there is only one company, who can do it - AiSDR. Anyo",
+    "url": "https://x.com/yz_aisdr/status/2031065883863351336",
+    "pass": 3
+   },
+   {
+    "quote": "elvis on X: \"@yz_aisdr Pay-as-you-go makes so much sense for ... @yz_aisdr Pay-as-you-go makes so much sense for agents like this. Congrats on shipping!",
+    "url": "https://x.com/omarsar0/status/2111087575523897754",
+    "pass": 3
+   },
+   {
+    "quote": "Ai'tuty mujahid sdr. (@AiSdr) / X Mar 28, 2017 · 1 followers · 0 following. Joined Mar 2017. See the latest conversations with @AiSdr",
+    "url": "https://x.com/aisdr",
+    "pass": 3
+   },
+   {
+    "quote": "Yuriy Zaremba (@yz_aisdr) / X Co-founder & CEO at AiSDR | 2x Y Combinator alumni | 2x Forbes cover | 1 exit | building the leading AI sales platform in the world and sharing the journey",
+    "url": "https://x.com/yz_aisdr",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "AiSDR - LinkedIn AiSDR is an AI sales development platform that automates outbound and inbound sales with outreach powered by real-time buyer intent signals and deep research on each lead and account.",
+    "url": "https://www.linkedin.com/company/aisdrapp",
+    "pass": 3
+   },
+   {
+    "quote": "AiSDR - LinkedIn AiSDR | AiSDR is an AI sales development platform that automates outbound and inbound sales with outreach powered by real-time buyer intent signals and deep research on each lead and account. The ...",
+    "url": "https://www.linkedin.com/products/aisdrapp-aisdr/",
+    "pass": 3
+   },
+   {
+    "quote": "Clara (AI SDR) | LinkedIn Clara (AI SDR) is the best sales rep you’ll ever hire and she works 24/7. She lives on your website, inside your product, and in every deal room — qualifying leads, answering hard questions, and booking meetings the moment intent strikes. No missed signals. Just pipeline. Clara combines human presence with a powerful GTM brain to engage visitors, qualify prospects, answer",
+    "url": "https://in.linkedin.com/company/clara-ai-sdr",
+    "pass": 3
+   },
+   {
+    "quote": "Anna Rozhkova – Founder #23 at AiSDR | LinkedInLuka Ulic - Account Executive at AiSDR - AE with 1.8 million ...Alina Karnaukh – AiSDR | LinkedInYevhen H. – AiSDR | LinkedIn Founder #23 at AiSDR · I work at the intersection of Customer Success and Operations at AiSDR, where my main focus is helping customers grow with the platform, improve adoption, and drive long-term retention and upgrade opportu",
+    "url": "https://ua.linkedin.com/in/aniarozhkova",
+    "pass": 3
+   },
+   {
+    "quote": "Yuriy Zaremba - CEO at AiSDR | AI outbound that works - LinkedIn人を雇うか、AIを雇うか──社長自ら試した営業DXの最前線AiSDR Org Chart, Leadership & Team (2026) | InsideOrgAiSDR - LinkedInAiSDR Reviews November 2026: Details, Pricing, & Features | G2 CEO at AiSDR | AI outbound that works | $150M+ sales pipeline generated for customers per month | 2x YC founder | 2x Forbes cover · We've booked meetings with Disney, Delta, B",
+    "url": "https://www.linkedin.com/in/yuriy-zaremba",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "AISDR | San Francisco CA - FacebookAisdr Aisdr - FacebookFacebook - log in or sign up17K+ campaigns run and counting. Ami puts AiSDR’s track ...Skip the SDR ramp. Ami handles targeting, messaging, and ...Asian Interdisciplinary and Sustainability Review - Facebook“Previously on: our company…” A perfectly good opening for a ... AISDR, San Francisco. 202 likes · 8 talking about this. AI that sells. ",
+    "url": "https://www.facebook.com/aisdrapp/",
+    "pass": 3
+   },
+   {
+    "quote": "Aisdr Aisdr - Facebook Aisdr Aisdr is on Facebook. Join Facebook to connect with Aisdr Aisdr and others you may know. Facebook gives people the power to share and makes the world more open and connected.",
+    "url": "https://www.facebook.com/aisdr.aisdr/",
+    "pass": 3
+   },
+   {
+    "quote": "17K+ campaigns run and counting. Ami puts AiSDR’s track ... 17K+ campaigns run and counting. Ami puts AiSDR’s track record to work on your outbound.",
+    "url": "https://www.facebook.com/aisdrapp/videos/aisdr-19k-meetings-booked/1471176681784119/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://aisdr.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aisdr.com/aisdr-partnership/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aisdr.com/case-study-fortune-500-company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aisdr.com/pricing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aisdr.com/ai-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aisdr.com/aisdr-vs-sdr-agency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aisdr.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aisdr.com/case-study-medisafe/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aisdr.com/case-study-podiumx/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aisdr.com/case-study-electronics-engineering/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aisdr.com/case-study-archangel-group/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aisdr.com/case-study-classter/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aisdr.com/case-study-xcela/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aisdr.com/case-study-mary-technology/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjUwIDU0IiB3aWR0aD0iMjUwIiBoZWlnaHQ9IjU0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==",
+    "status": "error",
+    "method": ""
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://saasmap.jp/tools/aisdr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.2525sensei.com/eng_to_jap/aisdr-guide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://omidsaffari.com/blog/aisdr-review",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.idrugstore.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.allied-telesis.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gaishikei.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Air_Japan",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.air-japan.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.salesforge.ai/blog/aisdr-reviews",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/aisdr-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/aisdr",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/528810-85",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/aisdr/__WreewBxBhrOB_8mLF30UNFTCEiRRvOh38_1buV04F70",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/puzzle_ring/n/na719fb1159ec?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/logotoru/n/nb256e65717b7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/puzzle_ring/n/na719fb1159ec",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/yz_aisdr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/yz_aisdr/status/2110732455330103726",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/yz_aisdr/status/2031065883863351336",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/omarsar0/status/2111087575523897754",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/aisdrapp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/aisdrapp-aisdr/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/clara-ai-sdr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ua.linkedin.com/in/aniarozhkova",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/aisdrapp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/aisdr.aisdr/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/aisdrapp/videos/aisdr-19k-meetings-booked/1471176681784119/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/yuriy-zaremba",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/aisdr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/yz_aisdr",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "AiSDR 日本 導入",
+   "results": [
+    "https://saasmap.jp/tools/aisdr",
+    "https://www.2525sensei.com/eng_to_jap/aisdr-guide/",
+    "https://aisdr.com/",
+    "https://omidsaffari.com/ja/blog/aisdr-review-ja",
+    "https://www.puzzle-ring-factory.com/post/aisdr_install",
+    "https://saasnavi.net/tools/aisdr/",
+    "https://www.chinouken.com/tools/aisdr"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AiSDR 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://aisdr.com/blog/",
+    "https://www.idrugstore.jp/",
+    "https://www.allied-telesis.co.jp/company/",
+    "https://www.gaishikei.net/",
+    "https://aisdr.com/pricing/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.armsr.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AiSDR Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Air_Japan",
+    "https://aisdr.com/",
+    "https://aisdr.com/about-us/",
+    "https://www.air-japan.co.jp/en/",
+    "https://www.air-japan.co.jp/",
+    "https://www.aist.go.jp/index_en.html",
+    "https://www.jal.co.jp/en-jp/",
+    "https://ja.wikipedia.org/wiki/Air_Japan"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "AiSDR manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "AiSDR white label OR reseller OR partner program",
+   "results": [
+    "https://aisdr.com/",
+    "https://partner.vw.com/",
+    "https://www.salesforge.ai/blog/aisdr-reviews",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "https://www.superantispyware.com/reseller-program"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AiSDR founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/aisdr-revenue",
+    "https://compworth.com/company/aisdr",
+    "https://pitchbook.com/profiles/company/528810-85",
+    "https://tracxn.com/d/companies/aisdr/__WreewBxBhrOB_8mLF30UNFTCEiRRvOh38_1buV04F70",
+    "https://getlatka.com/companies/aisdr.com",
+    "https://www.thecompanycheck.com/company/b/aisdr/7br5ar6ydvs9kacz6",
+    "https://aisdr.com/about-us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com AiSDR",
+   "results": [
+    "https://note.com/puzzle_ring/n/na719fb1159ec?hl=en",
+    "https://note.com/aisr",
+    "https://note.com/logotoru/n/nb256e65717b7",
+    "https://note.com/puzzle_ring/n/na719fb1159ec",
+    "https://note.com/tongho",
+    "https://note.com/puzzle_ring/n/n133306e9d0d6?hl=en",
+    "https://note.com/puzzle_ring/n/n8117ca3d3ba1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com AiSDR",
+   "results": [
+    "https://x.com/yz_aisdr",
+    "https://x.com/yz_aisdr/status/2110732455330103726",
+    "https://x.com/yz_aisdr/status/2031065883863351336",
+    "https://x.com/omarsar0/status/2111087575523897754",
+    "https://x.com/yz_aisdr/status/2122764393998176511",
+    "https://x.com/yz_aisdr/status/2097686999117316355",
+    "https://x.com/AISRiyadh"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com AiSDR",
+   "results": [
+    "https://www.linkedin.com/company/aisdrapp",
+    "https://www.linkedin.com/products/aisdrapp-aisdr/",
+    "https://in.linkedin.com/company/clara-ai-sdr",
+    "https://ua.linkedin.com/in/aniarozhkova",
+    "https://rs.linkedin.com/in/luka-ulic-32b3271b5",
+    "https://ua.linkedin.com/in/alinakarnaukh",
+    "https://pl.linkedin.com/in/yevhenhav"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com AiSDR",
+   "results": [
+    "https://www.facebook.com/aisdrapp/",
+    "https://www.facebook.com/aisdr.aisdr/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/aisdrapp/videos/aisdr-19k-meetings-booked/1471176681784119/",
+    "https://www.facebook.com/aisdrapp/videos/previously-on-our-company-a-perfectly-good-opening-for-a-tv-episode-less-fun-whe/1577501470362035/",
+    "https://www.facebook.com/AISR.ALPS/",
+    "https://www.facebook.com/aisdrapp/videos/test-outbound-like-ads/1620443026292012/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AiSDR note 社長",
+   "results": [
+    "https://aisdr.com/",
+    "https://aisdr.com/about-us/",
+    "https://www.linkedin.com/in/yuriy-zaremba",
+    "https://www.insideorg.com/org/aisdr",
+    "https://www.linkedin.com/company/aisdrapp",
+    "https://www.g2.com/products/aisdr-inc-aisdr/reviews",
+    "https://www.puzzle-ring-factory.com/post/aisdr-in-may"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AiSDR X 投稿",
+   "results": [
+    "https://aisdr.com/",
+    "https://x.com/aisdr",
+    "https://x.com/yz_aisdr",
+    "https://www.instagram.com/aisdrapp/",
+    "https://arr.aisdr.com/login",
+    "https://aisdr.com/platform/",
+    "https://help.aisdr.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式14頁／PDF・画像1件／外部32頁・検索12回）"
+ }
+}

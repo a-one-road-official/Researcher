@@ -1,0 +1,1217 @@
+{
+ "name": "Aampe",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜リマイン1",
+ "researched_at": "2026-12-01T07:46:08.911798+00:00",
+ "official_url": "https://aampe.com/",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$25.5M",
+    "url": "https://getlatka.com/companies/aampe.com",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Aampe: Agentic AI for Personalized Marketing",
+    "url": "https://aampe.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect data, content, and channels",
+    "url": "https://aampe.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Turn behavior into product insight",
+    "url": "https://aampe.com/",
+    "pass": 1
+   },
+   {
+    "quote": "You must stay on top of your users' evolving language and preferences",
+    "url": "https://aampe.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Access a rich library of content variants without compromising brand integrity",
+    "url": "https://aampe.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore Aampe for Marketing ›",
+    "url": "https://aampe.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore Aampe for Product ›",
+    "url": "https://aampe.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Develop products faster with actionable insights",
+    "url": "https://aampe.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aampe is simple, enterprise-ready,",
+    "url": "https://aampe.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Does Aampe replace my current CRM platform or CPaaS provider?",
+    "url": "https://aampe.com/",
+    "pass": 1
+   },
+   {
+    "quote": "It doesn't have to! Aampe can work right alongside your current CRM platform or CPaaS provider, making them function better by producing much better results more efficiently. With a simple API connection, you can enable new levels of messaging personalization without having to spend time and effort building rigid segments and static, over-generalized user journeys.",
+    "url": "https://aampe.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aampe doesn't need a large number of users to operate. We have apps with fewer than 10,000 users already seeing impressive results. If you write quality messages, we can use them to engage an audience of any size.",
+    "url": "https://aampe.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our app is already instrumented and an external provider captures our events, do we need to integrate Aampe within our app?",
+    "url": "https://aampe.com/",
+    "pass": 1
+   },
+   {
+    "quote": ". Cannot find your preferred method for data sharing? Let us know and we'll be happy to figure it out with your team.",
+    "url": "https://aampe.com/",
+    "pass": 1
+   },
+   {
+    "quote": "No. Aampe uses semantic content labels and per-user learning rather than relying on broad predefined buckets.",
+    "url": "https://aampe.com/",
+    "pass": 1
+   },
+   {
+    "quote": "No. The internal materials position Aampe as learning across multiple horizons and using reward functions to connect short-term signals with longer-term outcomes such as retention, revenue timing, and sustained engagement.",
+    "url": "https://aampe.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aampe learns from real user behavior using tagged content, reward signals, abstraction layers, social calibration, and next-best-action policy selection to update what each agent believes from real user behavior.",
+    "url": "https://aampe.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aampe frees your data science team to work on more productive things. Instead of bogging them down with requests for reports or messaging A/B tests, they can spend their time running more valuable analyses, doing the kinds of work that only they can do.",
+    "url": "https://aampe.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Can Aampe help generate content or does it just select and schedule it?",
+    "url": "https://aampe.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We sure can! Aampe is designed to help you build a messaging library of thousands of unique and instrumented messages in minutes in a Bring Your Own Model approach.",
+    "url": "https://aampe.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Why should I trust Aampe's product and technology?",
+    "url": "https://aampe.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect data, content, and channels",
+    "url": "https://aampe.com/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Turn behavior into product insight",
+    "url": "https://aampe.com/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Despite the wealth of user data available, most companies struggle to effectively engage customers through digital channels. Current strategies rely on rigid, rule-based systems that can't adapt to evolving user preferences, limiting personalization and responsiveness.",
+    "url": "https://aampe.com/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Aampe's AI-driven approach revolutionizes customer engagement by learning from each interaction. It personalizes experiences across all touchpoints, enabling businesses to adapt in real-time and focus on creating diverse content that truly meets customer needs.",
+    "url": "https://aampe.com/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "We strive to learn quickly and effectively—both in our roles and as we build the product. If there’s a skill you want to grow, speak up; we’ll support you.",
+    "url": "https://aampe.com/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Over-communicate rather than under-communicate. Our team is distributed, so clarity in Slack, email, project management comments, and documentation is crucial.",
+    "url": "https://aampe.com/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Work smarter, not harder. We believe in a healthy work-life balance. If you find yourself consistently overloaded, let’s figure out if we’re working on the wrong thing or if we need to shift priorities.",
+    "url": "https://aampe.com/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "For our dev team, but it applies beyond code: We seek elegant solutions, robust processes, and clarity in everything we produce.",
+    "url": "https://aampe.com/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "From Berlin to Taiwan, we collaborate in Amsterdam, celebrate in Prague, and share stories in Sri Lanka. Wherever we are, we stay close.",
+    "url": "https://aampe.com/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Does Aampe replace my current CRM platform or CPaaS provider?",
+    "url": "https://aampe.com/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "It doesn't have to! Aampe can work right alongside your current CRM platform or CPaaS provider, making them function better by producing much better results more efficiently. With a simple API connection, you can enable new levels of messaging personalization without having to spend time and effort building rigid segments and static, over-generalized user journeys.",
+    "url": "https://aampe.com/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Aampe doesn't need a large number of users to operate. We have apps with fewer than 10,000 users already seeing impressive results. If you write quality messages, we can use them to engage an audience of any size.",
+    "url": "https://aampe.com/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Our app is already instrumented and an external provider captures our events, do we need to integrate Aampe within our app?",
+    "url": "https://aampe.com/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": ". Cannot find your preferred method for data sharing? Let us know and we'll be happy to figure it out with your team.",
+    "url": "https://aampe.com/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "No. Aampe uses semantic content labels and per-user learning rather than relying on broad predefined buckets.",
+    "url": "https://aampe.com/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "No. The internal materials position Aampe as learning across multiple horizons and using reward functions to connect short-term signals with longer-term outcomes such as retention, revenue timing, and sustained engagement.",
+    "url": "https://aampe.com/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Aampe learns from real user behavior using tagged content, reward signals, abstraction layers, social calibration, and next-best-action policy selection to update what each agent believes from real user behavior.",
+    "url": "https://aampe.com/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Aampe frees your data science team to work on more productive things. Instead of bogging them down with requests for reports or messaging A/B tests, they can spend their time running more valuable analyses, doing the kinds of work that only they can do.",
+    "url": "https://aampe.com/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Can Aampe help generate content or does it just select and schedule it?",
+    "url": "https://aampe.com/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "We sure can! Aampe is designed to help you build a messaging library of thousands of unique and instrumented messages in minutes in a Bring Your Own Model approach.",
+    "url": "https://aampe.com/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Why should I trust Aampe's product and technology?",
+    "url": "https://aampe.com/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect data, content, and channels",
+    "url": "https://aampe.com/solutions/teams/data-science/",
+    "pass": 1
+   },
+   {
+    "quote": "Turn behavior into product insight",
+    "url": "https://aampe.com/solutions/teams/data-science/",
+    "pass": 1
+   },
+   {
+    "quote": "With Aampe, non-technical teams deploy communications that build structured datasets as they work, converting everyday messaging into a continuous source of reliable training data for data science. It's a human-in-the-loop engine for data generation.",
+    "url": "https://aampe.com/solutions/teams/data-science/",
+    "pass": 1
+   },
+   {
+    "quote": "Adaptive feature flagging that learns user preferences across models",
+    "url": "https://aampe.com/solutions/teams/data-science/",
+    "pass": 1
+   },
+   {
+    "quote": "Aampe replaces binary feature flags with agents that experiment continuously across tagged variants—even competing models—discovering which data-generating process best matches each user's preferences and evolving as those preferences change.",
+    "url": "https://aampe.com/solutions/teams/data-science/",
+    "pass": 1
+   },
+   {
+    "quote": "Every user interaction feeds into a Beta distribution representing the causal strength of that action. These distributions allow teams to simulate new policies, compare hypothetical interventions, and quantify uncertainty — turning experimentation data into a flexible substrate for policy design and evaluation.",
+    "url": "https://aampe.com/solutions/teams/data-science/",
+    "pass": 1
+   },
+   {
+    "quote": "Aampe's agentic infrastructure orchestrates experiments intelligently, so marketing and product teams can launch new ideas without disrupting active tests.",
+    "url": "https://aampe.com/solutions/teams/data-science/",
+    "pass": 1
+   },
+   {
+    "quote": "Data scientists can deploy updated models directly into the same interface, where agents route predictions into clean, abstracted features that other teams can use immediately.",
+    "url": "https://aampe.com/solutions/teams/data-science/",
+    "pass": 1
+   },
+   {
+    "quote": "Does Aampe replace my current CRM platform or CPaaS provider?",
+    "url": "https://aampe.com/solutions/teams/data-science/",
+    "pass": 1
+   },
+   {
+    "quote": "It doesn't have to! Aampe can work right alongside your current CRM platform or CPaaS provider, making them function better by producing much better results more efficiently. With a simple API connection, you can enable new levels of messaging personalization without having to spend time and effort building rigid segments and static, over-generalized user journeys.",
+    "url": "https://aampe.com/solutions/teams/data-science/",
+    "pass": 1
+   },
+   {
+    "quote": "Aampe doesn't need a large number of users to operate. We have apps with fewer than 10,000 users already seeing impressive results. If you write quality messages, we can use them to engage an audience of any size.",
+    "url": "https://aampe.com/solutions/teams/data-science/",
+    "pass": 1
+   },
+   {
+    "quote": "Our app is already instrumented and an external provider captures our events, do we need to integrate Aampe within our app?",
+    "url": "https://aampe.com/solutions/teams/data-science/",
+    "pass": 1
+   },
+   {
+    "quote": ". Cannot find your preferred method for data sharing? Let us know and we'll be happy to figure it out with your team.",
+    "url": "https://aampe.com/solutions/teams/data-science/",
+    "pass": 1
+   },
+   {
+    "quote": "No. Aampe uses semantic content labels and per-user learning rather than relying on broad predefined buckets.",
+    "url": "https://aampe.com/solutions/teams/data-science/",
+    "pass": 1
+   },
+   {
+    "quote": "No. The internal materials position Aampe as learning across multiple horizons and using reward functions to connect short-term signals with longer-term outcomes such as retention, revenue timing, and sustained engagement.",
+    "url": "https://aampe.com/solutions/teams/data-science/",
+    "pass": 1
+   },
+   {
+    "quote": "Aampe learns from real user behavior using tagged content, reward signals, abstraction layers, social calibration, and next-best-action policy selection to update what each agent believes from real user behavior.",
+    "url": "https://aampe.com/solutions/teams/data-science/",
+    "pass": 1
+   },
+   {
+    "quote": "Aampe frees your data science team to work on more productive things. Instead of bogging them down with requests for reports or messaging A/B tests, they can spend their time running more valuable analyses, doing the kinds of work that only they can do.",
+    "url": "https://aampe.com/solutions/teams/data-science/",
+    "pass": 1
+   },
+   {
+    "quote": "Can Aampe help generate content or does it just select and schedule it?",
+    "url": "https://aampe.com/solutions/teams/data-science/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Aampe is trusted by world’s most forward-thinking companies",
+    "url": "https://aampe.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aampe is trusted by world’s most forward-thinking companies",
+    "url": "https://aampe.com/book-a-demo/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study Archives - Aampe by Moengage",
+    "url": "https://aampe.com/blog/topic/case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Aampe Case Study • How we made Aampe's agentic superpowers shine",
+    "url": "https://www.galvanite.io/case-study/aampe",
+    "pass": 3
+   },
+   {
+    "quote": "Quotient AI Case Study",
+    "url": "https://www.galvanite.io/case-study/aampe",
+    "pass": 3
+   },
+   {
+    "quote": "LumenStream Case Study",
+    "url": "https://www.galvanite.io/case-study/aampe",
+    "pass": 3
+   },
+   {
+    "quote": "Start2Coin Case Study",
+    "url": "https://www.galvanite.io/case-study/aampe",
+    "pass": 3
+   },
+   {
+    "quote": "Day by Day Case Study",
+    "url": "https://www.galvanite.io/case-study/aampe",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "No. The internal materials position Aampe as learning across multiple horizons and using reward functions to connect short-term signals with longer-term outcomes such as retention, revenue timing, and sustained engagement.",
+    "url": "https://aampe.com/",
+    "pass": 1
+   },
+   {
+    "quote": "No. The internal materials position Aampe as learning across multiple horizons and using reward functions to connect short-term signals with longer-term outcomes such as retention, revenue timing, and sustained engagement.",
+    "url": "https://aampe.com/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "No. The internal materials position Aampe as learning across multiple horizons and using reward functions to connect short-term signals with longer-term outcomes such as retention, revenue timing, and sustained engagement.",
+    "url": "https://aampe.com/solutions/teams/data-science/",
+    "pass": 1
+   },
+   {
+    "quote": "No. The internal materials position Aampe as learning across multiple horizons and using reward functions to connect short-term signals with longer-term outcomes such as retention, revenue timing, and sustained engagement.",
+    "url": "https://aampe.com/solutions/teams/lifecycle-marketing/",
+    "pass": 1
+   },
+   {
+    "quote": "No. The internal materials position Aampe as learning across multiple horizons and using reward functions to connect short-term signals with longer-term outcomes such as retention, revenue timing, and sustained engagement.",
+    "url": "https://aampe.com/solutions/teams/product-management/",
+    "pass": 1
+   },
+   {
+    "quote": "No. The internal materials position Aampe as learning across multiple horizons and using reward functions to connect short-term signals with longer-term outcomes such as retention, revenue timing, and sustained engagement.",
+    "url": "https://aampe.com/book-a-demo/",
+    "pass": 1
+   },
+   {
+    "quote": "Far more than an information portal, Aampe's new website became a narrative platform that communicated Aampe’s superpowers, and their ethos of innovation. The website earned multiple awards in the process and was a pivotal component of Aampe's new digital strategy.",
+    "url": "https://www.galvanite.io/case-study/aampe",
+    "pass": 3
+   },
+   {
+    "quote": "How the Tobiko rebrand primed a niche data startup for rapid growth & acquisition",
+    "url": "https://www.galvanite.io/case-study/aampe",
+    "pass": 3
+   },
+   {
+    "quote": "Acquired by Databricks",
+    "url": "https://www.galvanite.io/case-study/aampe",
+    "pass": 3
+   },
+   {
+    "quote": "Aampe Revenue 2025: $5.1M Est., $25.5M Raised",
+    "url": "https://getlatka.com/companies/aampe.com",
+    "pass": 3
+   },
+   {
+    "quote": "Aampe has not published its revenue. GetLatka estimates it at about $5.1M a year (July 2025).",
+    "url": "https://getlatka.com/companies/aampe.com",
+    "pass": 3
+   },
+   {
+    "quote": "Aampe CEO & employees",
+    "url": "https://getlatka.com/companies/aampe.com",
+    "pass": 3
+   },
+   {
+    "quote": "Paul Meinshausen is CEO of Aampe. Aampe has 46 employees (July 2025, LinkedIn).",
+    "url": "https://getlatka.com/companies/aampe.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is Aampe's revenue?",
+    "url": "https://getlatka.com/companies/aampe.com",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Aampe's revenue at about",
+    "url": "https://getlatka.com/companies/aampe.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Aampe have?",
+    "url": "https://getlatka.com/companies/aampe.com",
+    "pass": 3
+   },
+   {
+    "quote": "employees as of July 2025, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/aampe.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/aampe.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/aampe.com",
+    "pass": 3
+   },
+   {
+    "quote": "Last week, the Indian marketing SaaS company MoEngage acquired the startup Aampe. While undisclosed, the deal is reportedly in the \"tens of millions of dollars\" range. MoEngage itself is a company with 820 employees, operating in 75 countries, and serving over 1,350 brands.",
+    "url": "https://note.com/jikkenlab/n/n8c769beba8ab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Brands like Swiggy, Grab, and Taxfix are already running this in production. ARR has grown 150% in one year. The number of customers is still around 30.",
+    "url": "https://note.com/jikkenlab/n/n8c769beba8ab?hl=en",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Over-communicate rather than under-communicate. Our team is distributed, so clarity in Slack, email, project management comments, and documentation is crucial.",
+    "url": "https://aampe.com/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "配信チャネルとしてBraze（Push, Emailなど）を選択します",
+    "url": "https://skywork.ai/skypage/ja/ai-customer-engagement-braze/1985175560465489920",
+    "pass": 3
+   },
+   {
+    "quote": "To be honest, the first thing I thought when reading this was, \"What is the basis for the notifications and emails we send?\"",
+    "url": "https://note.com/jikkenlab/n/n8c769beba8ab?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "出典: IDC Japan, magicmoment.jp Aampe vs 競合：Brazeとの連携・比較を徹底分析 Aampeを評価する上で避けて通れないのが、BrazeやIterableといった既存の顧客エンゲージメントプラットフォーム（CEP）との比較です",
+    "url": "https://skywork.ai/skypage/ja/ai-customer-engagement-braze/1985175560465489920",
+    "pass": 3
+   },
+   {
+    "quote": "Q3: 日本語のサポートはありますか？ A3: Aampeはグローバルに展開する企業であり、導入プロセスにおいては英語でのコミュニケーションが基本となる可能性があります",
+    "url": "https://skywork.ai/skypage/ja/ai-customer-engagement-braze/1985175560465489920",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、近年日本市場での注目度も高まっており、代理店などを通じたサポート体制が整備されつつあります",
+    "url": "https://skywork.ai/skypage/ja/ai-customer-engagement-braze/1985175560465489920",
+    "pass": 3
+   },
+   {
+    "quote": "#MoEngage #Aampe #エージェントA｜ポス鳥（ビジネス＆投資NEWS解説）おそらく日本で１番「事業の失敗例を載せているnoteアカウント」",
+    "url": "https://note.com/glad_auklet4142/n/nf3f99aea4672",
+    "pass": 3
+   },
+   {
+    "quote": "ポス鳥（ビジネス＆投資NEWS解説）おそらく日本で１番「事業の失敗例を載せているnoteアカウント」",
+    "url": "https://note.com/glad_auklet4142/n/nf3f99aea4672",
+    "pass": 3
+   },
+   {
+    "quote": "世界で1,350社以上が使っていて、お客さんの中には、日本でもおなじみのドミノ・ピザ(Domino’s)やネスレ(Nestle)も並びます",
+    "url": "https://note.com/glad_auklet4142/n/nf3f99aea4672",
+    "pass": 3
+   },
+   {
+    "quote": "第5章では、この買収が私たち日本の消費者・働く人に何を意味するのかを考えます",
+    "url": "https://note.com/glad_auklet4142/n/nf3f99aea4672",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Aampe: Agentic AI for Personalized Marketing — Aampe is designed to help you build a messaging library of thousands of unique and instrumented messages in minutes in a Bring Your Own Model approach. Check out how it works.",
+    "url": "https://aampe.com/",
+    "pass": 3
+   },
+   {
+    "quote": "【2025年最新】Aampe徹底解説：AIが変える顧客エンゲージメントとBraz... — Nov 4, 2025 · Aampeは、AIを活用した個別最適化された顧客エンゲージメントを実現します。Brazeとの連携で、マーケティングを次のレベル ...",
+    "url": "https://skywork.ai/skypage/ja/ai-customer-engagement-braze/1985175560465489920",
+    "pass": 3
+   },
+   {
+    "quote": "Aampe:顧客エンゲージメントプラットフォームで、チャネル全体でメッ... — イベントとCRMデータと統合することで、Aampeはユーザーの行動と好みを分析し、メール、プッシュ、SMS、アプリ内チャネルを通じてカスタマイズされたメッセージを配信します。",
+    "url": "https://moge.ai/ja/product/aampe",
+    "pass": 3
+   },
+   {
+    "quote": "MoEngageがAampeを買収、AIが顧客ごとに自動でメッセージを最適化 | ... — Jun 24, 2026 · MoEngageはもともと、Merlin AIというAI機能を自社プラットフォームに組み込んでいましたが、今回Aampeの決定エンジンと統合することで、エンゲージメントの「提案」から「自律的な実行」へと機能を拡張します。",
+    "url": "https://ai-flow-lab.com/moengage-aampe-acquisition-ai-personalization/",
+    "pass": 3
+   },
+   {
+    "quote": "MoEngage Acquires Aampe to Build the Agentic CEP, Powered by ... — Jun 24, 2026 · MoEngage Acquires Aampe, creating the first engagement platform for workflow agents and decisioning agents.",
+    "url": "https://www.moengage.com/blog/moengage-acquires-aampe/",
+    "pass": 3
+   },
+   {
+    "quote": "MoEngage Acquires Aampe to Bring 1:1 Agentic ... - Newswire — Jun 24, 2026 · /CNW/ -- MoEngage, the agentic customer engagement platform trusted by over 1,350 consumer brands, today announced the acquisition of San...",
+    "url": "https://www.newswire.ca/news-releases/moengage-acquires-aampe-to-bring-1-1-agentic-decisioning-to-b2c-marketing-teams-828163060.html",
+    "pass": 3
+   },
+   {
+    "quote": "Aampe: Agentic AI for Personalized Marketing — Meet Aampe by MoEngage, where agentic AI helps marketers understand customer preferences and deliver more relevant, personalized marketing experiences.",
+    "url": "https://aampe.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Product Overview - Aampe by Moengage — Aampe is designed to help you build a messaging library of thousands of unique and instrumented messages in minutes in a Bring Your Own Model approach. Check out how it works.",
+    "url": "https://aampe.com/product/overview/",
+    "pass": 3
+   },
+   {
+    "quote": "Aampe - LinkedIn — Built by a team of empathetic and experienced data scientists and engineers, Aampe serves marketing, growth, and product teams at consumer and prosumer technology companies.",
+    "url": "https://www.linkedin.com/company/aampe",
+    "pass": 3
+   },
+   {
+    "quote": "Aampe B2B Case Studies & Customer Successes — See how Aampe solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/aampe",
+    "pass": 3
+   },
+   {
+    "quote": "Aampe Case Study - agaevsky.com — Message creation is Aampe's core functionality, but the interface had grown crowded as features were added. Rather than a disruptive redesign, I applied the principle of \"recognition over recall\" by introducing a consolidated tool panel that grouped related actions logically.",
+    "url": "https://agaevsky.com/aampe.html",
+    "pass": 3
+   },
+   {
+    "quote": "Aampe: Agentic AI for Personalized Marketing — Aampe Agentic AI learns and adapts to customer behavior automatically, allowing teams to deliver impactful and personalized experiences. It automates experimentation and delivers actionable insights with no manual modeling required.",
+    "url": "https://aampe.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Aampe Case Study • How we made Aampe's agentic superpowers shine — By focusing on their customers' pressing needs, we created a compelling story about how Aampe increases the effectiveness and engagement of their messaging, and simplifies day-to-day operations.",
+    "url": "https://www.galvanite.io/case-study/aampe",
+    "pass": 3
+   },
+   {
+    "quote": "Aampe Design Case Study - Eleken — Discover how Eleken’s designer seamlessly integrated with Aampe’s team, driving a comprehensive platform redesign for their AI-powered marketing message tool.",
+    "url": "https://www.eleken.co/cases/aampe",
+    "pass": 3
+   },
+   {
+    "quote": "Aampe – Revenue, Valuation & Top Competitors – 2026 — Discover Aampe's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/aampe",
+    "pass": 3
+   },
+   {
+    "quote": "Aampe - 2026 Company Profile, Team, Funding & Competitors ...Aampe Revenue 2025: $5.1M Est., $25.5M RaisedAampe - 2026 Company Profile, Funding & Investors | The ...Aampe — company profile, headcount and funding | InvenAampe 2026 Company Profile: Valuation, Investors, Acquisition ...Aampe Stock Price, Funding, Valuation, Revenue & Financial ... — Jan 19, 2026 · Aampe has raised $27.3M in funding f",
+    "url": "https://tracxn.com/d/companies/aampe/__SYNhXC1o2iby1dRsYx9JgO-I_9fXAYK8KnPAeW3ReNQ",
+    "pass": 3
+   },
+   {
+    "quote": "Aampe Revenue 2025: $5.1M Est., $25.5M Raised — Oct 30, 2026 · Aampe 2025 estimated revenue: $5.1M. Total funding: $25.5M across 2 rounds. 46 employees. Industry: Marketing AI Agents. Updated Oct 30, 2026.",
+    "url": "https://getlatka.com/companies/aampe.com",
+    "pass": 3
+   },
+   {
+    "quote": "Aampe - 2026 Company Profile, Funding & Investors | The ... — Aampe has raised $27.3 million across 3 funding rounds from investors including MoEngage, Peak XV Partners and Theory Ventures. Its chief executive, as recorded, is Paul Meinshausen.",
+    "url": "https://www.thecompanycheck.com/company/b/aampe/nok290um69l21hz85",
+    "pass": 3
+   },
+   {
+    "quote": "Aampe — company profile, headcount and funding | Inven — Aampe is a technology company specializing in AI-driven customer engagement solutions. They offer personalized messaging and data integration services to businesses, helping them enhance customer interactions and drive revenue.",
+    "url": "https://www.inven.ai/data/companies/aampe-com",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "How the Tobiko rebrand primed a niche data startup for rapid growth & acquisition",
+    "url": "https://www.galvanite.io/case-study/aampe",
+    "pass": 3
+   },
+   {
+    "quote": "Quotient AI: From rebrand to successful exit in under two months",
+    "url": "https://www.galvanite.io/case-study/aampe",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "One Agent for Every Person—The Marketing Shift Has Begun Jun 24, 2026 · Last week, the Indian marketing SaaS company MoEngage acquired the startup Aampe. While undisclosed, the deal is reportedly in the \"tens of millions of dollars\" range.",
+    "url": "https://note.com/jikkenlab/n/n8c769beba8ab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "【あなたのスマホに届く通知が、週2,000億回のAIに選ばれていた】イン... Jun 29, 2026 · 2026年6月24日、インドのソフト会社、モーエンゲージ (MoEngage)が、米国サンフランシスコの新しいAI企業、アンペ (Aampe)を買収したと発表しました。 長くて固い話なので、まず「誰が、何をする会社なのか」から、ゆっくり噛み砕いていきます。",
+    "url": "https://note.com/glad_auklet4142/n/nf3f99aea4672",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "One Agent for Every Person—The Marketing Shift Has Begun｜AI仕事実験室",
+    "url": "https://note.com/jikkenlab/n/n8c769beba8ab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "One Agent for Every Person—The Marketing Shift Has Begun",
+    "url": "https://note.com/jikkenlab/n/n8c769beba8ab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I have always felt uneasy about the word \"segment\".",
+    "url": "https://note.com/jikkenlab/n/n8c769beba8ab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Grouping a million users by attributes and deciding, \"Send notifications to this group on Wednesday nights.\" That has been called marketing optimization. But wait, is that really reaching each individual?",
+    "url": "https://note.com/jikkenlab/n/n8c769beba8ab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Last week, the Indian marketing SaaS company MoEngage acquired the startup Aampe. While undisclosed, the deal is reportedly in the \"tens of millions of dollars\" range. MoEngage itself is a company with 820 employees, operating in 75 countries, and serving over 1,350 brands.",
+    "url": "https://note.com/jikkenlab/n/n8c769beba8ab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "🤖 One agent for every person",
+    "url": "https://note.com/jikkenlab/n/n8c769beba8ab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What Aampe was doing was fundamentally different.",
+    "url": "https://note.com/jikkenlab/n/n8c769beba8ab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Assign a dedicated AI agent to every single customer. That agent learns and decides for itself \"what to send, when to send it, and through which channel.\" Segments do not exist.",
+    "url": "https://note.com/jikkenlab/n/n8c769beba8ab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "【あなたのスマホに届く通知が、週2,000億回のAIに選ばれていた】インドが米国を現金一括で買い取った日、マーケティングの「人間の天井」が静かに壊れた。#MoEngage #Aampe #エージェントA｜ポス鳥（ビジネス＆投資NEWS解説）おそらく日本で１番「事業の失敗例を載せているnoteアカウント」",
+    "url": "https://note.com/glad_auklet4142/n/nf3f99aea4672",
+    "pass": 3
+   },
+   {
+    "quote": "【あなたのスマホに届く通知が、週2,000億回のAIに選ばれていた】インドが米国を現金一括で買い取った日、マーケティングの「人間の天井」が静かに壊れた。#MoEngage #Aampe #エージェントAI #マーケティングテック #インドスタートアップ #M&A #顧客エンゲージメント #SaaS #AIエージェント #海外スタートアップ",
+    "url": "https://note.com/glad_auklet4142/n/nf3f99aea4672",
+    "pass": 3
+   },
+   {
+    "quote": "ポス鳥（ビジネス＆投資NEWS解説）おそらく日本で１番「事業の失敗例を載せているnoteアカウント」",
+    "url": "https://note.com/glad_auklet4142/n/nf3f99aea4672",
+    "pass": 3
+   },
+   {
+    "quote": "2026年6月24日、インドのソフト会社、モーエンゲージ(MoEngage)が、米国サンフランシスコの新しいAI企業、アンペ(Aampe)を買収したと発表しました。",
+    "url": "https://note.com/glad_auklet4142/n/nf3f99aea4672",
+    "pass": 3
+   },
+   {
+    "quote": "長くて固い話なので、まず「誰が、何をする会社なのか」から、ゆっくり噛み砕いていきます。",
+    "url": "https://note.com/glad_auklet4142/n/nf3f99aea4672",
+    "pass": 3
+   },
+   {
+    "quote": "これは、企業が「お客さんに、いつ・どんなメッセージを送るか」を裏側で管理する道具を作っている会社です。",
+    "url": "https://note.com/glad_auklet4142/n/nf3f99aea4672",
+    "pass": 3
+   },
+   {
+    "quote": "たとえば、あなたのスマホに届く、出前アプリの「今なら30%オフ」という通知。",
+    "url": "https://note.com/glad_auklet4142/n/nf3f99aea4672",
+    "pass": 3
+   },
+   {
+    "quote": "ネット通販の「カゴに入れたままですよ」というお知らせ。",
+    "url": "https://note.com/glad_auklet4142/n/nf3f99aea4672",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Ampe AMPE AMPE ampe (@AAmpe) / Posts / X Ampe AMPE AMPE ampe (@AAmpe) - Posts - | X (formerly Twitter)",
+    "url": "https://x.com/AAmpe",
+    "pass": 3
+   },
+   {
+    "quote": "nao on X: \"de jong jgn aampe injured \" / X de jong jgn aampe injured😰 29 Nov 2026 16:49:04",
+    "url": "https://x.com/justoneped/status/2127082425444610225",
+    "pass": 3
+   },
+   {
+    "quote": "nanda on X: \"kengen di entod aampe lemes apalagi pas memek ku ... Post nanda @citraaone kengen di entod aampe lemes apalagi pas memek ku di jilat di emutin 3:12 AM · Nov 20, 2026 · 842 Views",
+    "url": "https://x.com/citraaone/status/2123615387455726078",
+    "pass": 3
+   },
+   {
+    "quote": "Paul Meinshausen (@PMeins) / Posts / X Meet @PMeins at #SuperAI Singapore. Paul is the CEO of Aampe, which is using AI to fundamentally change the way that businesses engage their customers. Connect with people making strides in AI this June.",
+    "url": "https://x.com/PMeins",
+    "pass": 3
+   },
+   {
+    "quote": "Ampe AMPE AMPE ampe (@AAmpe) / Posts / X - x.com Ampe AMPE AMPE ampe (@AAmpe) - Posts - | X (formerly Twitter)",
+    "url": "https://x.com/AAmpe",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Aampe - LinkedIn Built by a team of empathetic and experienced data scientists and engineers, Aampe serves marketing, growth, and product teams at consumer and prosumer technology companies.",
+    "url": "https://www.linkedin.com/company/aampe",
+    "pass": 3
+   },
+   {
+    "quote": "Aampe - LinkedIn Built by a team of empathetic and experienced data scientists and engineers, Aampe serves marketing, growth, and product teams at consumer and prosumer technology companies. Aampe has...",
+    "url": "https://sg.linkedin.com/company/aampe",
+    "pass": 3
+   },
+   {
+    "quote": "Aampe - LinkedIn Built by a team of empathetic and experienced data scientists and engineers, Aampe serves marketing, growth, and product teams at consumer and prosumer technology companies. Aampe has...",
+    "url": "https://be.linkedin.com/company/aampe",
+    "pass": 3
+   },
+   {
+    "quote": "Paul Meinshausen - Aampe | LinkedInSami Abboud - Aampe | LinkedInPatricia Lazatin - Product Marketing and Growth @ Aampe ...Vineesha Raheja - Senior Data Scientist at Aampe | LinkedIn Co-Founder at Aampe, a B2B SaaS product that embeds routine customer messaging within… · Expérience : Aampe · Formation : Sorbonne University · Lieu : Paris et périphérie · 500 relations ou plus sur LinkedIn. Consult",
+    "url": "https://www.linkedin.com/in/paulmeinshausen",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Aampe - Facebook Nov 15, 2021 · Posts Aampe Nov 15, 2021 Check out how Aampe creates thousands of combinations from one message to personalize the copy, timing, and channel for your customers with our proprietary Rapid Notifications Personalization tool! AAMPE.COM Aampe’s Product | Rapid communication personalization",
+    "url": "https://www.facebook.com/aampetech/",
+    "pass": 3
+   },
+   {
+    "quote": "Aampe - Facebook Feb 10, 2021 · Aampe. 1 follower. Art This content isn't available right now When this happens, it's usually because the owner only shared it with a small group of people, changed who can see it or it's been deleted.",
+    "url": "https://www.facebook.com/p/Aampe-100070201910697/",
+    "pass": 3
+   },
+   {
+    "quote": "NEW EPISODE: One Amazing Thing About Aampe ... - Facebook Learn more at moengage.com Welcome to One Amazing About Aampe by MoEngage. Today we’re talking with ZachDorner, Lead - Solutions Consulting and he will be sharing one amazing thing about their platform with us today.",
+    "url": "https://www.facebook.com/theagilebrand/videos/one-amazing-thing-about-aampe-with-zachary-dorner/1120432267203772/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://aampe.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aampe.com/company/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aampe.com/solutions/teams/data-science/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aampe.com/solutions/teams/lifecycle-marketing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aampe.com/solutions/teams/product-management/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aampe.com/book-a-demo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aampe.com/blog/topic/case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aampe.com/blog/topic/case-study/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://skywork.ai/skypage/ja/ai-customer-engagement-braze/1985175560465489920",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://moge.ai/ja/product/aampe",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ai-flow-lab.com/moengage-aampe-acquisition-ai-personalization/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koaglobal.com/corporate/offices/distributors1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.newswire.ca/news-releases/moengage-acquires-aampe-to-bring-1-1-agentic-decisioning-to-b2c-marketing-teams-828163060.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sampejapan.gr.jp/english/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sampejapan.gr.jp/japanese_site.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/aampe",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://agaevsky.com/aampe.html",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.galvanite.io/case-study/aampe",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/aampe",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/aampe/__SYNhXC1o2iby1dRsYx9JgO-I_9fXAYK8KnPAeW3ReNQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://getlatka.com/companies/aampe.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/aampe/nok290um69l21hz85",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/jikkenlab/n/n8c769beba8ab?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/glad_auklet4142/n/nf3f99aea4672",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/AAmpe",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/justoneped/status/2127082425444610225",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/citraaone/status/2123615387455726078",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/PMeins",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/aampe",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://sg.linkedin.com/company/aampe",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://be.linkedin.com/company/aampe",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/paulmeinshausen",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/aampetech/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Aampe-100070201910697/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/theagilebrand/videos/one-amazing-thing-about-aampe-with-zachary-dorner/1120432267203772/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AAmpe",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/aampe",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Aampe 日本 導入",
+   "results": [
+    "https://aampe.com/",
+    "https://skywork.ai/skypage/ja/ai-customer-engagement-braze/1985175560465489920",
+    "https://moge.ai/ja/product/aampe",
+    "https://ai-flow-lab.com/moengage-aampe-acquisition-ai-personalization/",
+    "https://www.moengage.com/blog/moengage-acquires-aampe/",
+    "https://mezha.net/jp/news/b48808c8_moengage_acquires_aampe/",
+    "https://india-marketing.jp/india-news/moengage-aampe-acquisition/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aampe 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://www.newswire.ca/news-releases/moengage-acquires-aampe-to-bring-1-1-agentic-decisioning-to-b2c-marketing-teams-828163060.html",
+    "https://www.atlassian.com/ja/blog/atlassian-japan-launched",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aampe Japan",
+   "results": [
+    "https://aampe.com/",
+    "https://www.sampejapan.gr.jp/english/",
+    "https://www.sampejapan.gr.jp/japanese_site.html",
+    "https://aampe.com/product/overview/",
+    "https://www.linkedin.com/company/aampe",
+    "https://biz.nikkan.co.jp/eve/sampe/",
+    "https://www.moengage.com/blog/moengage-acquires-aampe/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aampe manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/aampe",
+    "https://agaevsky.com/aampe.html",
+    "https://aampe.com/",
+    "https://www.galvanite.io/case-study/aampe",
+    "https://www.eleken.co/cases/aampe",
+    "https://aampe.com/blog/tag/featured-case-study/",
+    "https://www.casestudies.com/company/aampe/case-study/how-thecut-successfully-integrated-aampe-to-hyper-personalize-outreach-and-optimize-user-experiences"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aampe white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://www.veeam.com/partners/become-a-partner.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aampe founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/aampe",
+    "https://tracxn.com/d/companies/aampe/__SYNhXC1o2iby1dRsYx9JgO-I_9fXAYK8KnPAeW3ReNQ",
+    "https://getlatka.com/companies/aampe.com",
+    "https://www.thecompanycheck.com/company/b/aampe/nok290um69l21hz85",
+    "https://www.inven.ai/data/companies/aampe-com",
+    "https://pitchbook.com/profiles/company/454597-12",
+    "https://www.cbinsights.com/company/aampe/financials"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Aampe",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/jikkenlab/n/n8c769beba8ab?hl=en",
+    "https://note.com/glad_auklet4142/n/nf3f99aea4672",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/yk7yuki/n/n07588411a2fa",
+    "https://note.com/tsukune64__/n/ncd50947830b8"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Aampe",
+   "results": [
+    "https://x.com/AAmpe",
+    "https://x.com/justoneped/status/2127082425444610225",
+    "https://x.com/citraaone/status/2123615387455726078",
+    "https://x.com/PMeins",
+    "https://x.com/schaunw",
+    "https://x.com/iruhdam24",
+    "https://x.com/raviteja2007"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Aampe",
+   "results": [
+    "https://www.linkedin.com/company/aampe",
+    "https://sg.linkedin.com/company/aampe",
+    "https://be.linkedin.com/company/aampe",
+    "https://www.linkedin.com/in/paulmeinshausen",
+    "https://fr.linkedin.com/in/sami-abboud-3489303",
+    "https://au.linkedin.com/in/patricialazatin",
+    "https://in.linkedin.com/in/vineesharaheja"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Aampe",
+   "results": [
+    "https://www.facebook.com/aampetech/",
+    "https://www.facebook.com/p/Aampe-100070201910697/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/theagilebrand/videos/one-amazing-thing-about-aampe-with-zachary-dorner/1120432267203772/",
+    "https://www.facebook.com/aampe/",
+    "https://www.facebook.com/people/AAMPE/100092153443622/",
+    "https://www.facebook.com/adom106.3fm/videos/ampe-is-a-traditional-ghanaian-street-game-played-mostly-by-girls-passed-down-fo/1100325155568815/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aampe note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://aampe.com/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://www.linkedin.com/company/aampe"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aampe X 投稿",
+   "results": [
+    "https://x.com/AAmpe",
+    "https://aampe.com/",
+    "https://www.linkedin.com/company/aampe",
+    "https://aampe.com/company/about/",
+    "https://compose.aampe.com/",
+    "https://jp.xhamster.com/tags/amateur-submissions",
+    "https://x.com/aipensyosetu"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部35頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部35頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部35頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部35頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部35頁・検索12回）"
+ }
+}

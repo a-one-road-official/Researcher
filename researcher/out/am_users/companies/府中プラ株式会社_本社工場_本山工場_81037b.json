@@ -1,0 +1,952 @@
+{
+ "name": "府中プラ株式会社 本社工場・本山工場",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:59:01.128978+00:00",
+ "official_url": "https://injection-fuchu.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　関 真一 ＜代表者　経歴＞ 日系汎用樹脂メーカーおよび外資系エンプラメーカーにて24年間、マーケティング（スーパーエンプラ・特殊コンパウンド材のマーケティング責任者）、営業、管理業務（営業統括、業務変革、組織運営、経営戦略の推進）に従事。アジアパシフィック本社（中国）に駐在し、海外市場の開拓や地域戦略の策定、現地マネジメントに携わる。その後、医薬品メーカーにて新規事業開発・製品開発の担当役員を歴任。経営学修士（MBA）。 ＜外部メディア連載・掲載情報＞ 当サイトを開設して以来、業界専門メディアからもご注目いただき、2025年10月より長瀬産業株式会社が運営する技術情報サイト「plaplat」にて、射出成形現場の技術課題を解説する当社コラムが【連載企画】として転載・紹介されています。 ＜外部連載ページ＞ 樹脂成形トラブル、ここで解決！～「射出成形の駆け込み寺」～Vol.1 https://division.nagase.co.jp/plaplat/sustainable_solution/manufacturing/fuchu01/",
+    "url": "https://injection-fuchu.com/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "【本社】 〒726-0002　広島県府中市鵜飼町800-132 【本山工場】 〒726-0001　広島県府中市本山町530-149",
+    "url": "https://injection-fuchu.com/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "34名（2026年10月時点）",
+    "url": "https://injection-fuchu.com/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "機械部品、ポンプ部品、医療部品、電機部品等の射出成形",
+    "url": "https://injection-fuchu.com/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先 (敬称略・順不同)",
+    "value": "・ 株式会社ミツトヨ ・ イーグル工業株式会社 ・ ニデック株式会社 ・ 株式会社モルテン ・ 株式会社リョービ ・ 株式会社協和製作所 ・ 協和ファインテック株式会社 その他、上場企業を中心に産業器機メーカー150社",
+    "url": "https://injection-fuchu.com/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "材質提案、金属製品の樹脂化、部品統合、設計変更などを通して、お客様の課題を解決いたします",
+    "url": "https://injection-fuchu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "本製品は、工場や室内のスプリンクラーに使用される部品で、天井に取り付け、7か所の穴に噴水用ノズルを取り…",
+    "url": "https://injection-fuchu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "サイズ違いの製品も金型の駒交換で対応し、生産効率を向上させています",
+    "url": "https://injection-fuchu.com/case/688/",
+    "pass": 1
+   },
+   {
+    "quote": "3.生産効率の向上：金型駒交換によるサイズ違い製品への柔軟な対応",
+    "url": "https://injection-fuchu.com/case/688/",
+    "pass": 1
+   },
+   {
+    "quote": "金属製品の樹脂化による軽量化・コストダウン",
+    "url": "https://injection-fuchu.com/case/741/",
+    "pass": 1
+   },
+   {
+    "quote": "本製品には、勾配なしのストレートネジであることや、パーティングライン（PL面）なしでの製作といった厳しい条件が求められており、従来の設計ではこれらの条件を満たすことが困難でした",
+    "url": "https://injection-fuchu.com/case/741/",
+    "pass": 1
+   },
+   {
+    "quote": "これにより、金属製品と同等の機能を維持しつつ、軽量化とコストダウンを両立する製品を提供しました",
+    "url": "https://injection-fuchu.com/case/741/",
+    "pass": 1
+   },
+   {
+    "quote": "3.軽量化：樹脂化により製品の軽量化を実現",
+    "url": "https://injection-fuchu.com/case/741/",
+    "pass": 1
+   },
+   {
+    "quote": "金属製品の樹脂化による軽量化・コストダウン",
+    "url": "https://injection-fuchu.com/case/",
+    "pass": 1
+   },
+   {
+    "quote": "金属製品の樹脂化による軽量化・コストダウン | 射出成形の駆け込み寺.com",
+    "url": "https://injection-fuchu.com/case/category/converting-cost-reduction/",
+    "pass": 1
+   },
+   {
+    "quote": "金属製品の樹脂化による軽量化・コストダウン",
+    "url": "https://injection-fuchu.com/case/category/converting-cost-reduction/",
+    "pass": 1
+   },
+   {
+    "quote": "その後、医薬品メーカーにて新規事業開発・製品開発の担当役員を歴任",
+    "url": "https://injection-fuchu.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "金属製品の樹脂化による軽量化・コストダウン",
+    "url": "https://injection-fuchu.com/case/701/",
+    "pass": 1
+   },
+   {
+    "quote": "本製品は、工場や室内のスプリンクラーに使用される部品で、天井に取り付け、7か所の穴に噴水用ノズルを取り付けることで完成します",
+    "url": "https://injection-fuchu.com/case/701/",
+    "pass": 1
+   },
+   {
+    "quote": "金属製品の樹脂化による軽量化・コストダウン",
+    "url": "https://injection-fuchu.com/case/724/",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、金属製品特有の錆の発生や重量の問題が課題とされており、耐久性向上と軽量化を目的とした樹脂化の検討が求められていました",
+    "url": "https://injection-fuchu.com/case/724/",
+    "pass": 1
+   },
+   {
+    "quote": "最後に、真鍮製のビットを熱カシメすることで、接合部の耐久性を確保し、信頼性の高い製品を提供しています",
+    "url": "https://injection-fuchu.com/case/724/",
+    "pass": 1
+   },
+   {
+    "quote": "1.金属から樹脂への転換：金属製品をPPA アモデルに樹脂化することで、錆の防止、軽量化、耐薬品性の向上を実現",
+    "url": "https://injection-fuchu.com/case/724/",
+    "pass": 1
+   },
+   {
+    "quote": "金属製品の樹脂化による軽量化・コストダウン",
+    "url": "https://injection-fuchu.com/case/323/",
+    "pass": 1
+   },
+   {
+    "quote": "ポンプ用インペラと回転用マグネット部品を一体成形することで、部品点数を削減し、組立工程の効率化と製品全体のコストダウンを実現しました",
+    "url": "https://injection-fuchu.com/case/323/",
+    "pass": 1
+   },
+   {
+    "quote": "3.品質向上：インサート成形と超音波溶着を組み合わせることで、高精度かつ信頼性の高い製品を実現",
+    "url": "https://injection-fuchu.com/case/323/",
+    "pass": 1
+   },
+   {
+    "quote": "金属製品の樹脂化による軽量化・コストダウン",
+    "url": "https://injection-fuchu.com/case/729/",
+    "pass": 1
+   },
+   {
+    "quote": "また、優れた成形性を活かして複雑な形状でも高精度に量産できるため、製品の品質と設計自由度を大幅に向上させることに成功しました",
+    "url": "https://injection-fuchu.com/case/2905/",
+    "pass": 1
+   },
+   {
+    "quote": "金属製品の樹脂化による軽量化・コストダウン",
+    "url": "https://injection-fuchu.com/case/2908/",
+    "pass": 1
+   },
+   {
+    "quote": "また、肉厚0.2mm、穴径1mmといった薄肉・微細形状の製品だったため、従来の加工方法では寸法ズレや破損が多発し、不良率の高さと生産の不安定さが、月産数百万個という大量生産の大きな障壁となっていました",
+    "url": "https://injection-fuchu.com/case/2723/",
+    "pass": 1
+   },
+   {
+    "quote": "金属製品の樹脂化による軽量化・コストダウン",
+    "url": "https://injection-fuchu.com/case/2897/",
+    "pass": 1
+   },
+   {
+    "quote": "また、加工時の摩擦熱や、作業環境で使われる潤滑油・洗浄剤による材質劣化も、製品の寿命と信頼性を損なう大きな原因となっていました",
+    "url": "https://injection-fuchu.com/case/2897/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "エンプラ・スーパーエンプラの射出成形｜射出成形の駆け込み寺.com",
+    "url": "https://injection-fuchu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "エンプラ・スーパーエンプラを中心に、",
+    "url": "https://injection-fuchu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "エンプラ・スーパーエンプラを中心に、約900種のグレード使用実績と、3,000型を超える金型の起工実績があります",
+    "url": "https://injection-fuchu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "材料選定から部品形状、金型構造、量産までを一貫して検討し、金属部品の樹脂化（金属代替）や複数部品の一体化（部品統合）、他社で量産が難しかった部品の課題解決を支援しています",
+    "url": "https://injection-fuchu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "1971年からはGF強化PCで電動工具ハウジングの樹脂化を、1980年からはMXD6（レニー™）のGF強化グレードで金属代替部品の量産を手がけてきました",
+    "url": "https://injection-fuchu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "材質提案、金属製品の樹脂化、部品統合、設計変更などを通して、お客様の課題を解決いたします",
+    "url": "https://injection-fuchu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "耐熱・耐薬品性が求められる「配管継手部品」の樹脂化",
+    "url": "https://injection-fuchu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "「4条ネジ」の樹脂化",
+    "url": "https://injection-fuchu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "材質提案による、お客様ニーズの実現",
+    "url": "https://injection-fuchu.com/case/688/",
+    "pass": 1
+   },
+   {
+    "quote": "この材質は優れた耐熱性と耐加水分解性を持ち、過酷な環境でも長期間性能を維持します",
+    "url": "https://injection-fuchu.com/case/688/",
+    "pass": 1
+   },
+   {
+    "quote": "「4条ネジ」の樹脂化 | 射出成形の駆け込み寺.com",
+    "url": "https://injection-fuchu.com/case/741/",
+    "pass": 1
+   },
+   {
+    "quote": "金属製品の樹脂化による軽量化・コストダウン",
+    "url": "https://injection-fuchu.com/case/741/",
+    "pass": 1
+   },
+   {
+    "quote": "「4条ネジ」の樹脂化",
+    "url": "https://injection-fuchu.com/case/741/",
+    "pass": 1
+   },
+   {
+    "quote": "本事例の「4条ネジ」は従来、金属製の8条ネジ部品が採用されていましたが、軽量化とコストダウン削減を目指し、樹脂化についてのご相談をいただきました",
+    "url": "https://injection-fuchu.com/case/741/",
+    "pass": 1
+   },
+   {
+    "quote": "この設計変更により、勾配なしのストレートネジとPL面なしの製作という条件を満たしながら、樹脂化を実現しました",
+    "url": "https://injection-fuchu.com/case/741/",
+    "pass": 1
+   },
+   {
+    "quote": "1.設計変更で樹脂化を実現：8条ネジから4条ネジへの設計変更を提案し、勾配なし・PL面なしという条件をクリア",
+    "url": "https://injection-fuchu.com/case/741/",
+    "pass": 1
+   },
+   {
+    "quote": "2.最適な材料選定：メスネジ部の高い寸法精度に対応するため、非晶性樹脂であるPCのガラス繊維強化グレードを採用し、耐久性と精度",
+    "url": "https://injection-fuchu.com/case/741/",
+    "pass": 1
+   },
+   {
+    "quote": "3.軽量化：樹脂化により製品の軽量化を実現",
+    "url": "https://injection-fuchu.com/case/741/",
+    "pass": 1
+   },
+   {
+    "quote": "材質提案による、お客様ニーズの実現",
+    "url": "https://injection-fuchu.com/case/",
+    "pass": 1
+   },
+   {
+    "quote": "金属製品の樹脂化による軽量化・コストダウン",
+    "url": "https://injection-fuchu.com/case/",
+    "pass": 1
+   },
+   {
+    "quote": "ABS樹脂の採用による「エアコンフィルター部品」の軽量化と耐久性向上",
+    "url": "https://injection-fuchu.com/case/",
+    "pass": 1
+   },
+   {
+    "quote": "ASA樹脂の採用による精密部品「弁体」の高耐候性と高精度成形の実現",
+    "url": "https://injection-fuchu.com/case/",
+    "pass": 1
+   },
+   {
+    "quote": "PA66樹脂の採用による「ドアローラー」の高耐久化と長寿命化",
+    "url": "https://injection-fuchu.com/case/",
+    "pass": 1
+   },
+   {
+    "quote": "MXD6樹脂の採用による「高強度樹脂ビス」の金属代替と高機能化",
+    "url": "https://injection-fuchu.com/case/",
+    "pass": 1
+   },
+   {
+    "quote": "PEEK樹脂への材質変更と金型改良による「産業用ロボット 球部品」の高性能化と安定生産",
+    "url": "https://injection-fuchu.com/case/",
+    "pass": 1
+   },
+   {
+    "quote": "金属製品の樹脂化による軽量化・コストダウン | 射出成形の駆け込み寺.com",
+    "url": "https://injection-fuchu.com/case/category/converting-cost-reduction/",
+    "pass": 1
+   },
+   {
+    "quote": "材質提案による、お客様ニーズの実現",
+    "url": "https://injection-fuchu.com/case/category/converting-cost-reduction/",
+    "pass": 1
+   },
+   {
+    "quote": "金属製品の樹脂化による軽量化・コストダウン",
+    "url": "https://injection-fuchu.com/case/category/converting-cost-reduction/",
+    "pass": 1
+   },
+   {
+    "quote": "MXD6樹脂の採用による「高強度樹脂ビス」の金属代替と高機能化",
+    "url": "https://injection-fuchu.com/case/category/converting-cost-reduction/",
+    "pass": 1
+   },
+   {
+    "quote": "ASA樹脂の採用による精密部品「弁体」の高耐候性と高精度成形の実現",
+    "url": "https://injection-fuchu.com/case/category/converting-cost-reduction/",
+    "pass": 1
+   },
+   {
+    "quote": "PA66樹脂の採用による「ドアローラー」の高耐久化と長寿命化",
+    "url": "https://injection-fuchu.com/case/category/converting-cost-reduction/",
+    "pass": 1
+   },
+   {
+    "quote": "PBT樹脂の採用による「チューブベンダー部品」の高耐久化と設計自由度向上",
+    "url": "https://injection-fuchu.com/case/category/converting-cost-reduction/",
+    "pass": 1
+   },
+   {
+    "quote": "日系汎用樹脂メーカーおよび外資系エンプラメーカーにて24年間、マーケティング（スーパーエンプラ・特殊コンパウンド材のマーケティング責任者）、営業、管理業務（営業統括、業務変革、組織運営、経営戦略の推進）に従事",
+    "url": "https://injection-fuchu.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成形トラブル、ここで解決！～「射出成形の駆け込み寺」～Vol.1",
+    "url": "https://injection-fuchu.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "金属製品の樹脂化による軽量化・コストダウン",
+    "url": "https://injection-fuchu.com/case/701/",
+    "pass": 1
+   },
+   {
+    "quote": "材料を樹脂に変更し、一体成形を実施",
+    "url": "https://injection-fuchu.com/case/701/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂への置換により、軽量化も図られ、取り付け作業もよりスムーズになっています",
+    "url": "https://injection-fuchu.com/case/701/",
+    "pass": 1
+   },
+   {
+    "quote": "3.軽量化：金属から樹脂への変更で、部品全体を軽量化",
+    "url": "https://injection-fuchu.com/case/701/",
+    "pass": 1
+   },
+   {
+    "quote": "耐熱・耐薬品性が求められる「配管継手部品」の樹脂化 | 射出成形の駆け込み寺.com",
+    "url": "https://injection-fuchu.com/case/724/",
+    "pass": 1
+   },
+   {
+    "quote": "金属製品の樹脂化による軽量化・コストダウン",
+    "url": "https://injection-fuchu.com/case/724/",
+    "pass": 1
+   },
+   {
+    "quote": "耐熱・耐薬品性が求められる「配管継手部品」の樹脂化",
+    "url": "https://injection-fuchu.com/case/724/",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、金属製品特有の錆の発生や重量の問題が課題とされており、耐久性向上と軽量化を目的とした樹脂化の検討が求められていました",
+    "url": "https://injection-fuchu.com/case/724/",
+    "pass": 1
+   },
+   {
+    "quote": "配管継手部品の素材を金属から高耐熱性・高強度、さらに優れた耐薬品性を持つPPA アモデルに変更する提案を行い、樹脂化を実現しました",
+    "url": "https://injection-fuchu.com/case/724/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂化により、錆の発生を防止し、耐久性の向上と軽量化を同時に実現しました",
+    "url": "https://injection-fuchu.com/case/724/",
+    "pass": 1
+   },
+   {
+    "quote": "1.金属から樹脂への転換：金属製品をPPA アモデルに樹脂化することで、錆の防止、軽量化、耐薬品性の向上を実現",
+    "url": "https://injection-fuchu.com/case/724/",
+    "pass": 1
+   },
+   {
+    "quote": "金属製品の樹脂化による軽量化・コストダウン",
+    "url": "https://injection-fuchu.com/case/323/",
+    "pass": 1
+   },
+   {
+    "quote": "「消火器の蓋部品」の樹脂化 | 射出成形の駆け込み寺.com",
+    "url": "https://injection-fuchu.com/case/729/",
+    "pass": 1
+   },
+   {
+    "quote": "金属製品の樹脂化による軽量化・コストダウン",
+    "url": "https://injection-fuchu.com/case/729/",
+    "pass": 1
+   },
+   {
+    "quote": "また、中国での試作段階で金属から樹脂への置き換えを試みましたが、量産化の際に破損リスクが高まる箇所が発生し、品質の確保が困難となっていました",
+    "url": "https://injection-fuchu.com/case/729/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形が可能な高強度の樹脂を使用することを提案し、耐久性と軽量化を両立しました",
+    "url": "https://injection-fuchu.com/case/729/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、樹脂化を進める過程で従来3部品で構成されていた蓋を1部品に統合",
+    "url": "https://injection-fuchu.com/case/729/",
+    "pass": 1
+   },
+   {
+    "quote": "1.金属から樹脂への転換：金属製蓋部品を高強度の樹脂へ置き換え、軽量化と耐久性の両立を達成",
+    "url": "https://injection-fuchu.com/case/729/",
+    "pass": 1
+   },
+   {
+    "quote": "ABS樹脂の採用による「エアコンフィルター部品」の軽量化と耐久性向上 | 射出成形の駆け込み寺.com",
+    "url": "https://injection-fuchu.com/case/2906/",
+    "pass": 1
+   },
+   {
+    "quote": "材質提案による、お客様ニーズの実現",
+    "url": "https://injection-fuchu.com/case/2906/",
+    "pass": 1
+   },
+   {
+    "quote": "ABS樹脂の採用による「エアコンフィルター部品」の軽量化と耐久性向上",
+    "url": "https://injection-fuchu.com/case/2906/",
+    "pass": 1
+   },
+   {
+    "quote": "家庭用エアコンのフィルター部品において、従来の汎用樹脂では、衝撃や熱に対する強度が不足しており、変形やひび割れによって隙間が生じ、冷暖房効率を低下させる原因となっていました",
+    "url": "https://injection-fuchu.com/case/2906/",
+    "pass": 1
+   },
+   {
+    "quote": "軽量でありながら高い衝撃強度と剛性を持ち、成形性やコスト効率にも優れるABS樹脂への材質変更をご提案しました",
+    "url": "https://injection-fuchu.com/case/2906/",
+    "pass": 1
+   },
+   {
+    "quote": "ASA樹脂の採用による精密部品「弁体」の高耐候性と高精度成形の実現 | 射出成形の駆け込み寺.com",
+    "url": "https://injection-fuchu.com/case/2905/",
+    "pass": 1
+   },
+   {
+    "quote": "材質提案による、お客様ニーズの実現",
+    "url": "https://injection-fuchu.com/case/2905/",
+    "pass": 1
+   },
+   {
+    "quote": "ASA樹脂の採用による精密部品「弁体」の高耐候性と高精度成形の実現",
+    "url": "https://injection-fuchu.com/case/2905/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "旭化成のトポロジー最適化技術と、府中プラが培ってきた射出成形・材料・金型の実務知見を融合",
+    "url": "https://injection-fuchu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "最適な材料選定・金型設計によるVE提案を実施",
+    "url": "https://injection-fuchu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "材料選定・金型設計・成形不良・加工条件までを網羅",
+    "url": "https://injection-fuchu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "エンプラ・スーパーエンプラを中心に、約900種のグレード使用実績と、3,000型を超える金型の起工実績があります",
+    "url": "https://injection-fuchu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "材料選定から部品形状、金型構造、量産までを一貫して検討し、金属部品の樹脂化（金属代替）や複数部品の一体化（部品統合）、他社で量産が難しかった部品の課題解決を支援しています",
+    "url": "https://injection-fuchu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "こうした提案と安定供給を支えるのが、「材料コンサルティング」、「成形技術」、「金型技術」、「設計支援」、「安定量産」の5つの理由です",
+    "url": "https://injection-fuchu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "サイズ違いの製品も金型の駒交換で対応し、生産効率を向上させています",
+    "url": "https://injection-fuchu.com/case/688/",
+    "pass": 1
+   },
+   {
+    "quote": "3.生産効率の向上：金型駒交換によるサイズ違い製品への柔軟な対応",
+    "url": "https://injection-fuchu.com/case/688/",
+    "pass": 1
+   },
+   {
+    "quote": "金型メーカーと協議を重ね、8条ネジから4条ネジへの設計変更を提案しました",
+    "url": "https://injection-fuchu.com/case/741/",
+    "pass": 1
+   },
+   {
+    "quote": "PEEK樹脂への材質変更と金型改良による「産業用ロボット 球部品」の高性能化と安定生産",
+    "url": "https://injection-fuchu.com/case/",
+    "pass": 1
+   },
+   {
+    "quote": "難燃性PBTの採用と精密金型技術による「ハードディスク内臓 絶縁ブッシュ」の安定量産化",
+    "url": "https://injection-fuchu.com/case/",
+    "pass": 1
+   },
+   {
+    "quote": "PEEK（CF30）の採用による「半導体装置用レチクルパッド」の高剛性化と寸法安定性向上",
+    "url": "https://injection-fuchu.com/case/category/converting-cost-reduction/",
+    "pass": 1
+   },
+   {
+    "quote": "機械部品、ポンプ部品、医療部品、電機部品等の射出成形",
+    "url": "https://injection-fuchu.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、多方スライドを活用した複雑形状の金型設計を製作し、バリの発生を最小限に抑えることで、外観品質に対する厳しい要求にも対応しました",
+    "url": "https://injection-fuchu.com/case/724/",
+    "pass": 1
+   },
+   {
+    "quote": "2.高度な成形技術で高品質を確保：アモデル特有の成形難易度に対応するため、当社の蓄積された技術と多方スライドを活用した金型設計により、外観品質と量産性を両立",
+    "url": "https://injection-fuchu.com/case/724/",
+    "pass": 1
+   },
+   {
+    "quote": "難燃性PBTの採用と精密金型技術による「ハードディスク内臓 絶縁ブッシュ」の安定量産化 | 射出成形の駆け込み寺.com",
+    "url": "https://injection-fuchu.com/case/2723/",
+    "pass": 1
+   },
+   {
+    "quote": "難燃性PBTの採用と精密金型技術による「ハードディスク内臓 絶縁ブッシュ」の安定量産化",
+    "url": "https://injection-fuchu.com/case/2723/",
+    "pass": 1
+   },
+   {
+    "quote": "材質の特性を活かすため、8個取りの精密金型を設計し、射出条件を最適化することで、微細形状でも高い再現性と歩留まりを実現しました",
+    "url": "https://injection-fuchu.com/case/2723/",
+    "pass": 1
+   },
+   {
+    "quote": "3.大量生産と歩留まりの両立：精密金型設計により細かなバリや金型破損を抑え、信頼性高く低コストに製造可能",
+    "url": "https://injection-fuchu.com/case/2723/",
+    "pass": 1
+   },
+   {
+    "quote": "また、形状上の課題であったエッジや偏肉によるクラックには、成形時の金型設計（R付け形状への変更）で対応することで、歩留まりと品質向上も達成することができました",
+    "url": "https://injection-fuchu.com/case/2713/",
+    "pass": 1
+   },
+   {
+    "quote": "PEEK（CF30）の採用による「半導体装置用レチクルパッド」の高剛性化と寸法安定性向上 | 射出成形の駆け込み寺.com",
+    "url": "https://injection-fuchu.com/case/2898/",
+    "pass": 1
+   },
+   {
+    "quote": "PEEK（CF30）の採用による「半導体装置用レチクルパッド」の高剛性化と寸法安定性向上",
+    "url": "https://injection-fuchu.com/case/2898/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置に用いられる全長160mmの長尺なレチクルパッドにおいて、金属からの樹脂化が求められていました",
+    "url": "https://injection-fuchu.com/case/2898/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、難燃性（UL94 V-0）やクリーン性にも優れるため、半導体製造装置に求められる高い信頼性と安全性を確保することに成功しました",
+    "url": "https://injection-fuchu.com/case/2898/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ・ご相談は、",
+    "url": "https://injection-fuchu.com/case/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ・ご相談は、",
+    "url": "https://injection-fuchu.com/case/category/converting-cost-reduction/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "RAMCOM-3",
+    "url": "https://injection-fuchu.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "CAM/BASE3D",
+    "url": "https://injection-fuchu.com/equipment/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "また、中国での試作段階で金属から樹脂への置き換えを試みましたが、量産化の際に破損リスクが高まる箇所が発生し、品質の確保が困難となっていました",
+    "url": "https://injection-fuchu.com/case/729/",
+    "pass": 1
+   },
+   {
+    "quote": "試作段階で課題となっていた破損リスクについては、形状変更による再設計を実施",
+    "url": "https://injection-fuchu.com/case/729/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://injection-fuchu.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-fuchu.com/case/688/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-fuchu.com/case/741/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-fuchu.com/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-fuchu.com/case/category/converting-cost-reduction/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-fuchu.com/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-fuchu.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-fuchu.com/case/701/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-fuchu.com/case/724/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-fuchu.com/case/323/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-fuchu.com/case/729/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-fuchu.com/case/2906/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-fuchu.com/case/2905/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-fuchu.com/case/2903/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-fuchu.com/case/2908/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-fuchu.com/case/2723/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-fuchu.com/case/2713/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-fuchu.com/case/2897/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-fuchu.com/case/2898/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://injection-fuchu.com/cms/wp-content/themes/fuchu-pla/assets/images/common/icon-arrow.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.fuchu-pla.com/motoyama-factory",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/302287/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/302287/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuchu-pla.com/aboutus",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuchu-pla.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/302287/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuchu-pla.com/motoyama-factory",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ccnet21.ne.jp/company/5048",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/302287/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "府中プラ 本社工場・本山工場 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.fuchu-pla.com/motoyama-factory",
+    "https://mono.ipros.com/company/detail/302287/category/",
+    "https://mono.ipros.com/company/detail/302287/catalog/",
+    "https://ja.nc-net.or.jp/company/79402/",
+    "https://www.ipros.com/company/detail/302287/category/",
+    "https://www.ipros.com/company/detail/302287/category/36902/",
+    "https://www.fuchu-pla.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "府中プラ 本社工場・本山工場 会社概要 事業内容",
+   "results": [
+    "https://www.fuchu-pla.com/aboutus",
+    "https://www.fuchu-pla.com/about",
+    "https://mono.ipros.com/company/detail/302287/",
+    "https://www.ipros.com/company/detail/302287/",
+    "https://www.atengineer.com/pr/fuchu-pla/company",
+    "https://hiroshima-kigyo-zukan.vercel.app/company/7290001100953",
+    "https://mono.ipros.com/product/detail/2000480093/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "府中プラ 本社工場・本山工場 お問い合わせ メール",
+   "results": [
+    "https://www.fuchu-pla.com/motoyama-factory",
+    "https://www.ccnet21.ne.jp/company/5048",
+    "https://mono.ipros.com/company/detail/302287/",
+    "https://baseconnect.in/branch_offices/bbe46361-ac1f-4ce1-a7ad-199a54fca5ea",
+    "https://injection-fuchu.com/contact/",
+    "https://www.fuchu-pla.com/",
+    "https://mono.ipros.com/product/detail/2000480093/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 府中プラ 本社工場・本山工場",
+   "results": [
+    "https://note.com/aokiya/m/m0b9163d891b4",
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/semicontimes/n/n0ec8962447d2",
+    "https://note.com/hamily/n/n5ad22abdd240",
+    "https://note.com/clear_rose6293/n/n782a76af1272",
+    "https://note.com/connect_cohho/n/nc168e3aa519a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 府中プラ 本社工場・本山工場",
+   "results": [
+    "https://x.com/PRTIMES_BIZ/status/2113075314561851456",
+    "https://x.com/trussfuchu",
+    "https://x.com/TRUSSFUCHU/with_replies",
+    "https://x.com/hashtag/apologies",
+    "https://x.com/popbase/status/2115027390334386543",
+    "https://x.com/TheArchivistLC/status/2124685679187939650",
+    "https://x.com/bynoahfurtado/status/2124658398352548230"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 府中プラ 本社工場・本山工場",
+   "results": [
+    "https://jp.linkedin.com/company/府中プラ（株）",
+    "https://jp.linkedin.com/company/エンドレスハウザージャパン（株）",
+    "https://www.linkedin.com/in/john-danka-65b28614",
+    "https://api.linkedin.com/checkpoint/rp/request-password-reset?trk=reset_password",
+    "https://business.linkedin.com/hire/customer/admin-center",
+    "https://www.linkedin.com/",
+    "https://hu.linkedin.com/in/judit-csenge-vizi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 府中プラ 本社工場・本山工場",
+   "results": [
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/people/オガワエコノス本山工場/100063762334676/",
+    "https://www.facebook.com/hanae.kawauchi/posts/三原市-可燃物不燃物処理場見学プラは袋全て開いて全て目視で異物確認プラ紐は回収業者がひきとってくれないそうなので手でとりのぞいていました細くて長いと破砕機で切る/10241233448204766/",
+    "https://www.facebook.com/necjapan/posts/社史44府中工場の建設1964年-necの社史-こんばんは-本日は金曜日今週もまたnecの社史から意外に知られていないnecのへぇ-を紹介します-1964年5月/672280289461379/",
+    "https://www.facebook.com/necjapan/photos/necヒストリー45府中工場の建設1964年1964年5月necは三田玉川相模原に続く第4の工場として府中事業所を新設しました-日進月歩のエレクトロニクス部門を/2599924890030233/",
+    "https://www.facebook.com/shinwakinzoku/videos/新和金属オーダーメイド編めっきのお問合せは新和金属へ新和金属本社府中工場735-0029広島県安芸郡府中町茂陰1丁目8-23tel-082-282-5537高屋/1207888577378219/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "府中プラ 本社工場・本山工場 note 社長",
+   "results": [
+    "https://www.fuchu-pla.com/motoyama-factory",
+    "https://compalyze.co.jp/company/7290001100953",
+    "https://injection-fuchu.com/company/",
+    "https://mono.ipros.com/en/company/detail/302287/",
+    "https://www.fuchu-pla.com/",
+    "https://ja.nc-net.or.jp/company/79402/history/",
+    "https://smart-factory.funaisoken.co.jp/blogs/case-study/case14837"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "府中プラ 本社工場・本山工場 X 投稿",
+   "results": [
+    "https://www.fuchu-pla.com/motoyama-factory",
+    "https://www.fuchu-pla.com/",
+    "https://map.yahoo.co.jp/v3/place/nl2URNJOBMY",
+    "https://mono.ipros.com/product/detail/2000480093/",
+    "https://ja.nc-net.or.jp/company/79402/map/",
+    "https://injection-fuchu.com/column/",
+    "https://x.com/platz_info/status/2126888890594398439"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式19頁／PDF・画像1件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式19頁／PDF・画像1件／外部9頁・検索9回）"
+ }
+}

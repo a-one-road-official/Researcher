@@ -1,0 +1,594 @@
+{
+ "name": "Aiosmedical",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T07:58:51.349720+00:00",
+ "official_url": "https://www.aiosmedical.com/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "Headquarters conflict",
+    "value": "Company channels state San Francisco. App store developer records and PitchBook’s corporate office field both give Austin, Texas. Differs across sources",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue claim",
+    "value": "Market-analytics profile states over $50 million ARR and 24 months cashflow positive; no audited or filed figure confirms it. Unverified claim",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Our overarching mission is to accelerate the mass-market adoption of consumer biotech products so every human can live at least 100 healthy years.",
+    "url": "https://loice.ai/company-search/medical-practices/aios-medical-fella-health/",
+    "pass": 3
+   },
+   {
+    "quote": "Our infrastructure will have served 100 million patients worldwide by 2035. We’ll then use that direct-to-patient infrastructure to serve next-gen biotech products at-scale to increase the proportion of humans living at least 100 healthy years.",
+    "url": "https://loice.ai/company-search/medical-practices/aios-medical-fella-health/",
+    "pass": 3
+   },
+   {
+    "quote": "Aios Medical (Fella Health) has approximately 96 employees.",
+    "url": "https://loice.ai/company-search/medical-practices/aios-medical-fella-health/",
+    "pass": 3
+   },
+   {
+    "quote": "AI agent for lead generation",
+    "url": "https://loice.ai/company-search/medical-practices/aios-medical-fella-health/",
+    "pass": 3
+   },
+   {
+    "quote": "AIOS Funding Profile: No Form D, Three Conflicting Seed Figures | Healthcare Venture Capital Fund",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   },
+   {
+    "quote": "Company Funding Profiles",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   },
+   {
+    "quote": "Funding profile · Digital health, GLP-1 telemedicine",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   },
+   {
+    "quote": "Seed round amount, per a separate market-analytics profile",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   },
+   {
+    "quote": "per a separate market profile",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   },
+   {
+    "quote": "BrandProject, F6S, Fitt Capital, Global Founders Capital, Interact Software (PitchBook); Y Combinator, Global Founders Capital, AngelList, and individual founders of Indeed, Curative and Alan (market profile, LinkedIn)",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook dates a seed close to October 7, 2021 at $75,000 with $225,000 raised in total. A separate market-analytics brand profile puts the seed at $130,000 from an overlapping but not identical investor list. BrandProject, one of the named investors, confirms only that it led a 2021 seed, with no amount stated. None of the three cites the others or a filing.",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   },
+   {
+    "quote": "An eyewitness post from HF0’s June 24, 2026 demo day described Cartwright presenting an “AI Doctor” product with active European sales and investors lining up to meet him. No press release, funding announcement or Form D has followed as of this writing.",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   },
+   {
+    "quote": "Market-analytics profile states over $50 million ARR and 24 months cashflow positive; no audited or filed figure confirms it.",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   },
+   {
+    "quote": "2026 product pivot",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   },
+   {
+    "quote": "Live homepage now reads only “The first vertically integrated AI doctor in Europe,” a change from the infrastructure pitch still shown on the company’s Y Combinator listing.",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   },
+   {
+    "quote": "A Form D under AIOS Medical, Fella Health, or a newly disclosed entity name tied to the 2026 AI doctor product.",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   },
+   {
+    "quote": "Whether PitchBook’s or the market-analytics profile’s funding total gets confirmed or corrected by a primary filing.",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   },
+   {
+    "quote": "Named European customers or a disclosed revenue figure for the AI doctor product shown at HF0.",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   },
+   {
+    "quote": "Investors With HVCF Profiles",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   },
+   {
+    "quote": "profile on this site, with its healthcare deals, focus and sources.",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   },
+   {
+    "quote": ": Also in Consumer Health and Wellness. A Quito startup that promised prescription and over the counter medicine delivered from neighborhood dark stores in 30 minutes across Ecuador and Mexico",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   },
+   {
+    "quote": "Fella 2026 company profile, funding and investor table",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   },
+   {
+    "quote": "Fella Health revenue and market profile",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   },
+   {
+    "quote": "aeo.sig.ai brand profile · captured Sep 23, 2026",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   },
+   {
+    "quote": "AIOS (Prev. Fella) investor profile, seed round statement",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   },
+   {
+    "quote": "BrandProject · captured Apr 24, 2026",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   },
+   {
+    "quote": "Healthcare Company Funding Profiles",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   },
+   {
+    "quote": "Update Your Company Profile",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Aios Medical (Fella Health) - Revenue, Funding, Valuation, Employees, Emails, Phones",
+    "url": "https://loice.ai/company-search/medical-practices/aios-medical-fella-health/",
+    "pass": 3
+   },
+   {
+    "quote": "96 employees",
+    "url": "https://loice.ai/company-search/medical-practices/aios-medical-fella-health/",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Aios Medical (Fella Health)?",
+    "url": "https://loice.ai/company-search/medical-practices/aios-medical-fella-health/",
+    "pass": 3
+   },
+   {
+    "quote": "Aios Medical (Fella Health) generates an estimated annual revenue of $8,213,280.",
+    "url": "https://loice.ai/company-search/medical-practices/aios-medical-fella-health/",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Aios Medical (Fella Health) have?",
+    "url": "https://loice.ai/company-search/medical-practices/aios-medical-fella-health/",
+    "pass": 3
+   },
+   {
+    "quote": "Aios Medical (Fella Health) has approximately 96 employees.",
+    "url": "https://loice.ai/company-search/medical-practices/aios-medical-fella-health/",
+    "pass": 3
+   },
+   {
+    "quote": "Y Combinator, batch listed as W20/S21 on a jobs board",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   },
+   {
+    "quote": "Market-analytics profile states over $50 million ARR and 24 months cashflow positive; no audited or filed figure confirms it.",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   },
+   {
+    "quote": "Named European customers or a disclosed revenue figure for the AI doctor product shown at HF0.",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   },
+   {
+    "quote": "Fella Health revenue and market profile",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   },
+   {
+    "quote": "AIOS Medical Unveils AI Doctor at HF0 Demo Day with $350M ARR Target",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Aios Medical (Fella Health) - Revenue, Funding, Valuation, Employees, Emails, Phones",
+    "url": "https://loice.ai/company-search/medical-practices/aios-medical-fella-health/",
+    "pass": 3
+   },
+   {
+    "quote": "Aios Medical (Fella Health) uses 2 known email formats.",
+    "url": "https://loice.ai/company-search/medical-practices/aios-medical-fella-health/",
+    "pass": 3
+   },
+   {
+    "quote": "Loice finds the right people at Aios Medical (Fella Health) and verifies their emails and phone numbers. 150 free points, no credit card required.",
+    "url": "https://loice.ai/company-search/medical-practices/aios-medical-fella-health/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Both flagged filings trace to Japanese office buildings that happen to be named “AIOS,” a common commercial building name in Tokyo. Neither fund’s related persons list, industry group, or business description has any tie to healthcare, GLP-1 medicine or a US-based operating company.",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Aios Medical (Fella Health) - Revenue, Funding, Valuation ... — Find verified emails and phone numbers for Aios Medical (Fella Health) employees, free to start.",
+    "url": "https://loice.ai/company-search/medical-practices/aios-medical-fella-health/",
+    "pass": 3
+   },
+   {
+    "quote": "Aios Medical: Funding, Team & Investors | Startup Intros — Apr 20, 2026 · Backed by early seed funding from Y Combinator to support nationwide expansion, Aios Medical was officially founded in 2021 by Richie Cartwright and Luke Harries.",
+    "url": "https://startupintros.com/orgs/aios-medical",
+    "pass": 3
+   },
+   {
+    "quote": "AIOS Funding Profile: No Form D, Three Conflicting Seed ... — Reading the primary documents on EDGAR confirms both funds are Japan-focused pooled investment vehicles with no named connection to AIOS Medical, its founders or its brands.",
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "AIOS - LinkedIn Website https://aiosmedical.notion.site/ Industry Technology, Information and Internet Company size 51-200 employees Headquarters San Francisco",
+    "url": "https://www.linkedin.com/company/aios-tech",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.aiosmedical.com/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://airsmed.com/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/biznews/2026/03/acae2ecee0af690d.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ainos.com/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toshin-dental.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/aios-tech",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://aiosmedical.notion.site/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airsmed.com/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aios.health/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aiosbio.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aios.digital/case-studies/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sartorius.com/en/applications/applied-industries/medical-devices/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://azure.microsoft.com/en-us/resources/customer-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.salesforce.com/partners/become-a-partner/?bc=OTH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.logicmonitor.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://loice.ai/company-search/medical-practices/aios-medical-fella-health/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://app.dealroom.co/companies/aios_4",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://startupintros.com/orgs/aios-medical",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://healthcareventurecapitalfund.com/companies/aios/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/aios-tech",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/aios-tech",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Aiosmedical 日本 導入",
+   "results": [
+    "https://airsmed.com/jp/",
+    "https://www.jetro.go.jp/biznews/2026/03/acae2ecee0af690d.html",
+    "https://www.aiosmedical.com/",
+    "https://www.ainos.com/jp/",
+    "https://prtimes.jp/main/html/rd/p/000000015.000169742.html",
+    "https://www.pmda.go.jp/files/000271690.pdf",
+    "https://aiosbio.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aiosmedical 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.toshin-dental.com/",
+    "https://www.aiosmedical.com/",
+    "https://www.linkedin.com/company/aios-tech",
+    "https://aiosmedical.notion.site/",
+    "https://aillis.jp/",
+    "https://hiossen.com/",
+    "https://gaia-biomed.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aiosmedical Japan",
+   "results": [
+    "https://airsmed.com/jp/",
+    "https://www.aiosmedical.com/",
+    "https://aios.health/",
+    "https://aiosbio.com/",
+    "https://airosmedical.com/",
+    "https://www.linkedin.com/company/aios-tech",
+    "https://aiosmedical.notion.site/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aiosmedical manufacturing customer case study",
+   "results": [
+    "https://aios.digital/case-studies/",
+    "https://www.sartorius.com/en/applications/applied-industries/medical-devices/case-studies",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://azure.microsoft.com/en-us/resources/customer-stories/",
+    "https://www.casestudies.com/",
+    "https://aios.tech/case-studies/",
+    "https://www.aiosmedical.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aiosmedical white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.logicmonitor.com/partners",
+    "https://www.bartendersoftware.com/partners",
+    "https://www.techtarget.com/searchitchannel/definition/reseller",
+    "https://www.canva.com/partners/reseller/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aiosmedical founded funding employees revenue",
+   "results": [
+    "https://loice.ai/company-search/medical-practices/aios-medical-fella-health/",
+    "https://app.dealroom.co/companies/aios_4",
+    "https://startupintros.com/orgs/aios-medical",
+    "https://healthcareventurecapitalfund.com/companies/aios/",
+    "https://seedtable.com/companies/aios",
+    "https://finance.yahoo.com/quote/AIOS/profile/?fr=sycsrp_catchall",
+    "https://stockanalysis.com/stocks/aios/financials/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Aiosmedical",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/magic_pipit7038/n/nf6c88ee54fe4",
+    "https://note.com/magic_pipit7038/n/n48197b4b7cba",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/draft_hakkutsu/n/n67da7a62cc3e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Aiosmedical",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Aiosmedical",
+   "results": [
+    "https://www.linkedin.com/company/aios-tech",
+    "https://www.linkedin.com/company/airos-medical",
+    "https://in.linkedin.com/in/aios-scientific-committee-139644177",
+    "https://sg.linkedin.com/company/atosmedicalcom",
+    "https://de.linkedin.com/company/atosmedicalcom",
+    "https://uk.linkedin.com/jobs/view/clinical-pharmacist-independent-prescriber-at-aios-medical-remote-£45-hr-inc-equity-at-aios-4476983264",
+    "https://www.linkedin.com/jobs/aios-medical-jobs"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Aiosmedical",
+   "results": [
+    "https://www.facebook.com/AIOSSC/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/aiosphilippines/",
+    "https://www.facebook.com/AtosMedicalUS/",
+    "https://www.facebook.com/aiosoffice/",
+    "https://www.facebook.com/aios.hq/",
+    "https://www.facebook.com/p/Atos-Medical-61559952411795/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aiosmedical note 社長",
+   "results": [
+    "https://www.linkedin.com/company/aios-tech",
+    "https://medicalnote.co.jp/posts/407A52Wp",
+    "https://www.aiosmedical.com/",
+    "https://www.ycombinator.com/companies/aios",
+    "https://www.linkedin.com/in/richard-cartwright",
+    "https://aiosmedical.notion.site/",
+    "https://wellfound.com/company/aios-tech/people"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aiosmedical X 投稿",
+   "results": [
+    "https://www.linkedin.com/company/aios-tech",
+    "https://www.aiosmedical.com/",
+    "https://x.com/syuichiao89/status/2127164092830114036",
+    "https://aiosmedical.notion.site/",
+    "https://x.com/elonmusk/status/2126785312546275631",
+    "https://aios.health/",
+    "https://airosmedical.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）"
+ }
+}

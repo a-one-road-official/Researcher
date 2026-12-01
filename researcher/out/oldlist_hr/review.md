@@ -2177,6 +2177,10 @@
 - 「Nango — Japan Ski Resorts — The Japow Project」（https://japowproject.com/en/resorts/nango）
 - 「Built from Japan GSI survey elevation data and aerial photos. Runs are coloured by the resort’s official difficulty. Height is exaggerated 1.3× so the slopes read clearly.」（https://japowproject.com/en/resorts/nango）
 
+## Mypetrolpump（https://mypetrolpump.com/）
+- 「Mumbai-based fintech startup Cashcow has raised a seed round led by Astarc Ventures and participation from Yes Bank’s family office, ValPro Capital and a Japanese Fund apart from some HNIs. Enablers, a unit of ValPro was the sole advisor on the deal. The proceeds from the round will be used to incre」（https://enablersinvestment.com/fuel-delivery-startup-fuelbuddy-buys-yc-backed-peer-mypetrolpump/）
+- 「Bite Club, listed on Enablers, raises Pre Series A funding from GrowX Ventures, The Phoenix Fund and Powai Lake Ventures」（https://enablersinvestment.com/fuel-delivery-startup-fuelbuddy-buys-yc-backed-peer-mypetrolpump/）
+
 ## My AI Front Desk（https://www.myaifrontdesk.com）
 - 「Support customers in multiple languages including English, Spanish, German, Japanese, and more.」（https://opentools.ai/tools/my-ai-front-desk）
 - 「The AI receptionist supports English, Spanish, French, German, Portuguese, Japanese, Mandarin, Arabic, Russian, and Hindi.」（https://opentools.ai/tools/my-ai-front-desk）
@@ -2223,6 +2227,11 @@
 - 「SaaS MAPでは、単に有名かどうかではなく、AI機能、Agent Ready、料金、日本からの使いやすさ、外部連携の観点から導入判断に必要な情報を整理しています」（https://saasmap.jp/tools/metoro）
 - 「日本語UI、JCB決済、日本円請求書などの国内対応は導入前に公式情報で確認したい項目です」（https://saasmap.jp/tools/metoro）
 - 「日本語UIや日本語ドキュメントは限定的な可能性があります」（https://saasmap.jp/tools/metoro）
+
+## Meticulous（https://www.meticulous.ai）
+- 「meticulous 日本語 | Goong.com - 新世代の辞書」（https://goong.com/ja/word/meticulous_%E6%97%A5%E6%9C%AC%E8%AA%9E/）
+- 「日本語WordNet(英和)での「meticulous」の意味」（https://ejje.weblio.jp/content/meticulous）
+- 「日本画はやり直しがきかないので細心の注意が必要だ.」（https://ejje.weblio.jp/content/meticulous）
 
 ## Metal（https://metal.ai/）
 - 「Metal Gathering Tour Live in Japan 2010 — Grokipedia」（https://grokipedia.com/page/metal_gathering_tour_live_in_japan_2010）
@@ -2468,6 +2477,10 @@
 - 「実証1と実証2は、Japan Inflation Nowcall（JIN）を販売する仕組みの実証である」（https://note.com/x402inc/n/n832fe623f599?hl=en）
 - 「日本の居住者が使えるかは、2点を確認する必要がある」（https://note.com/x402inc/n/n832fe623f599?hl=en）
 
+## Craniometrix（https://www.theneuromedicalcenter.com/）
+- 「Daruma Hosts Grand Opening for Japanese BBQ Restaurant」（https://businesswest.com/blog/category/departments/page/7/）
+- 「The following real estate transactions (latest available) were compiled by Banker & Tradesman and are published as they were received. Only transactions exceeding $115,000 are listed. Buyer and seller fields contain only the first name listed on the deed.」（https://businesswest.com/blog/category/departments/page/7/）
+
 ## Coursedog（https://www.coursedog.com）
 - 「日本や中国の大学からもお問い合わせをいただいていますが、言葉の違いや、現地で使われているシステム上でCoursedogのプラットフォームが問題なく動作するかなど、課題があります」（https://techblitz.com/startup-interview/coursedog/）
 - 「当社が、日本で展開する場合も、米国版をそのまま導入するやり方ではなく、現地の文化をよく理解しているネイティブスタッフを採用し、現地のニーズに合わせ、場合によっては日本市場に合わせた製品開発を行うことも考えています」（https://techblitz.com/startup-interview/coursedog/）
@@ -2478,6 +2491,16 @@
 - 「全員ルールガン無視のOne Bite Challenge【CORTIS/日本語字幕】」（https://www.youtube.com/watch?v=_k0mhOl5zOc）
 - 「気を抜くとパンツが消えるCORTIS宿舎集【CORTIS/日本語字幕】」（https://www.youtube.com/watch?v=_k0mhOl5zOc）
 - 「Don't miss out on having your company listed on the world's」（https://www.featuredcustomers.com/vendor/corti/case-studies）
+
+## Collectpure（https://www.collectpure.com/）
+- 「The loudest prayer in Japan, from Kuwana」（https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en）
+- 「Because of the thunderous sound that resonates to the pit of your stomach, it has been called the "loudest festival in Japan" and a "unique festival of the world."」（https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en）
+- 「Then, in 2016 (Heisei 28), it was inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity as one of 33 "Yama, Hoko, Yatai, float festivals" across Japan.」（https://note.com/memento_morijp/n/n3eac57c9d9e1?hl=en）
+
+## Clearly Ai（https://clearly-ai.com）
+- 「There are no unified rules in Japan, but the industry is beginning to move」（https://note.com/makino777/n/n707467a5b016?hl=en）
+- 「In Japan, there are currently no official rules or laws requiring books or Kindle books to explicitly state」（https://note.com/makino777/n/n707467a5b016?hl=en）
+- 「For example, the Japan Electronic Publishing Association (JEPA) announced its 'Thoughts on the Use of Generative AI' in July 2023, in which it states the following:」（https://note.com/makino777/n/n707467a5b016?hl=en）
 
 ## Chargerhelp（https://chargerhelp.com）
 - 「EV充電ステーションの稼働を支援するChargerHelp!が約3億円を調達 | TechCrunch Japan Archive」（https://techcrunchjapan.com/2021/03/31/2021-03-29-chargerhelp-raises-2-75m-to-keep-ev-chargers-working/）
@@ -2548,11 +2571,61 @@
 - 「労働力不足が深刻化する日本において、人事が担うべき真のミッションは、データ活用による「ワークフォース・リデザイン（労働力の再設計）」を主導することである」（https://www.works-i.com/research/labour/column/roundup/detail057.html）
 - 「Don't miss out on having your company listed on the world's」（https://www.featuredcustomers.com/vendor/beamery/case-studies）
 
+## Autocalls.ai（https://autocalls.ai）
+- 「Yes. The AI supports 100+ languages with auto-detection — it identifies the caller's language within seconds and switches naturally mid-call. Critical for restaurants in tourist-heavy locations where French, Spanish, Mandarin, Japanese, or other languages represent a significant share of your guests」（https://autocalls.ai/industries/restaurant）
+- 「アシスタントの役割を定義するプロンプトを、平易な日本語で入力します」（https://skywork.ai/skypage/ja/autocaller-ai-guide/1985212028135854080）
+- 「このセクションでは、「グローバルな主要競合」と「日本国内のソリューション」という2つの軸で、Autocalls.aiの立ち位置を客観的に分析します」（https://skywork.ai/skypage/ja/autocalls-ai-tools/1985521475286650880）
+
 ## Authy（http://authy.com）
 - 「検索の傾向を見ても、日本ではGoogle AuthenticatorやMicrosoft Authenticatorに比べてAuthyの検索はかなり少なく、」（https://passwordmanager.jp/2026/10/23/authy-guide/）
 - 「日本ではAuthyの知名度はまだ低いことがうかがえます」（https://passwordmanager.jp/2026/10/23/authy-guide/）
 - 「世界的にはAuthyも広く利用されていますが、日本語情報の少なさが普及の壁になっているようです」（https://passwordmanager.jp/2026/10/23/authy-guide/）
 - 「また、開発元であるTwilio Inc.（米国・サンフランシスコ）は、企業向けコミュニケーションAPIで知られる上場企業です」（https://passwordmanager.jp/2026/10/23/authy-guide/）
+
+## Armilla（http://www.armilla.ai）
+- 「AIツールの情報を、日本のユーザーに向けて紹介しませんか」（https://my-best.ai/ai-tools/armilla-ai/）
+
+## Arintra（https://arintra.com）
+- 「ポス鳥（ビジネス＆投資NEWS解説）おそらく日本で１番「事業の失敗例を載せているnoteアカウント」」（https://note.com/glad_auklet4142/n/nd52c1309c68c?hl=en）
+- 「Japan's GDP (Gross Domestic Product, the amount the entire country earns in one year) is about $4.2 trillion, so it is larger than that.」（https://note.com/glad_auklet4142/n/nd52c1309c68c?hl=en）
+- 「While the lingering summer heat continues in Japan, the accounting departments of American hospitals have no concept of 'seasons'.」（https://note.com/glad_auklet4142/n/nd52c1309c68c?hl=en）
+- 「Don't miss out on having your company listed on the world's」（https://www.featuredcustomers.com/vendor/arintra/case-studies）
+
+## Akeneo（https://www.akeneo.com）
+- 「本記事では、なぜ世界中のトップブランドがAkeneoを選ぶのか、その主要機能や導入成果、Shopify・Adobe Commerce・ERPとの実践的な連携設計、そして日本企業が失敗しないためのパートナー選定のポイントまで解説します」（https://kemana.com/jp/news/what-is-akeneo-product-data-strategy-pim-in-the-age-of-ai-commerce-features-case-studies-and-implementation-guide）
+- 「160-0023, Japan」（https://kemana.com/jp/news/what-is-akeneo-product-data-strategy-pim-in-the-age-of-ai-commerce-features-case-studies-and-implementation-guide）
+- 「160-0023, Japan」（https://kemana.com/jp/platforms/akeneo）
+- 「Don't miss out on having your company listed on the world's」（https://www.featuredcustomers.com/vendor/akeneo/case-studies）
+
+## Aiosmedical（https://www.aiosmedical.com/）
+- 「Both flagged filings trace to Japanese office buildings that happen to be named “AIOS,” a common commercial building name in Tokyo. Neither fund’s related persons list, industry group, or business description has any tie to healthcare, GLP-1 medicine or a US-based operating company.」（https://healthcareventurecapitalfund.com/companies/aios/）
+
+## Aiinsurance（https://www.aiinsurance.io）
+- 「一方で、同じ投資規模・同じガバナンス体制を日本の中堅・中小企業がそのまま真似ることは現実的ではありません」（https://blackford.co.jp/columns/0117-global-insurance-ai-deployment-2026）
+- 「日本市場の保険会社や中堅企業に同水準の成果が出るとは限りません」（https://blackford.co.jp/columns/0117-global-insurance-ai-deployment-2026）
+- 「エージェンティックコマースとは？Meta Muse首位(2026年11月版)と日本企業の対応を解説」（https://blackford.co.jp/columns/0117-global-insurance-ai-deployment-2026）
+
+## Agilemd（https://agilemd.com）
+- 「日本でも電カルデータの活用や医療者向けの支援ツールを開発するスタートアップがぽこぽこあるという認識なんですが、はて、米国ではどうなんでしょうかね...」（https://note.com/noxomi/n/n650b7c474d6b）
+- 「Forge any TCP/IP packet header or any part of the header information in any email or newsgroup posting, or in any way use the Services to send altered, deceptive or false source-identifying information;」（https://www.agilemd.com/about/terms-of-service）
+
+## Aftership（https://www.aftership.com）
+- 「配達追跡 - 日本郵便 佐川急便, ヤマト, 宅急便,ヤマト, DHL, UPS, Fedex, TNT & 2000+国際配送サービス」（https://play.google.com/store/apps/details?id=com.aftership.AfterShip&hl=ja）
+- 「配達追跡 - 日本郵便, 佐川急便, ヤマト & 2000+ 国際配送サービス」（https://play.google.com/store/apps/details?id=com.aftership.AfterShip&hl=ja）
+- 「配達追跡 - 日本郵便 佐川急便, ヤマト, 宅急便,ヤマト, DHL, UPS, Fedex, TNT & 600+国際配送サービス」（https://play.google.com/store/apps/details?id=com.aftership.AfterShip&hl=ja）
+
+## Activeloop（https://activeloop.ai/）
+- 「AIツールの情報を、日本のユーザーに向けて紹介しませんか」（https://my-best.ai/ai-tools/activeloop-ai/）
+- 「Don't miss out on having your company listed on the world's」（https://www.featuredcustomers.com/vendor/activeloop/case-studies）
+
+## Aampe（https://aampe.com/）
+- 「出典: IDC Japan, magicmoment.jp Aampe vs 競合：Brazeとの連携・比較を徹底分析 Aampeを評価する上で避けて通れないのが、BrazeやIterableといった既存の顧客エンゲージメントプラットフォーム（CEP）との比較です」（https://skywork.ai/skypage/ja/ai-customer-engagement-braze/1985175560465489920）
+- 「Q3: 日本語のサポートはありますか？ A3: Aampeはグローバルに展開する企業であり、導入プロセスにおいては英語でのコミュニケーションが基本となる可能性があります」（https://skywork.ai/skypage/ja/ai-customer-engagement-braze/1985175560465489920）
+- 「しかし、近年日本市場での注目度も高まっており、代理店などを通じたサポート体制が整備されつつあります」（https://skywork.ai/skypage/ja/ai-customer-engagement-braze/1985175560465489920）
+
+## NKE Austria GmbH（https://www.nke.at/）
+- 「NKE AUSTRIA bearings-承格軸承股份有限公司│JNS日本滾針軸承、STIEBER德國單向軸承、HEPHAIST日本直線軸承 台灣總代理」（https://www.hklbearings.com/en/products/27DZz8arU0IzEtI8）
+- 「Today, as part of the Fersa corporate group, we combine our rich Austrian heritage with Fersa´s global manufacturing and quality capabilities to deliver exceptional industrial bearing solutions worldwide.」（https://industry.fersa.com/about_us）
 
 ## Metalpine GmbH（https://www.metalpine.at）
 - 「METALPINE is part of the internationally represented htm Group (hightech metal invest) with locations in Germany, Austria, Bahrain and Japan.」（https://metalpine.at/）

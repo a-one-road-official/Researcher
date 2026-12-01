@@ -1,0 +1,1435 @@
+{
+ "name": "Clearly Ai",
+ "aliases": [],
+ "context": "旧営業リスト｜Security｜未接触",
+ "researched_at": "2026-12-01T07:45:49.641201+00:00",
+ "official_url": "https://clearly-ai.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Threat models, privacy impact assessments, vendor risk reviews, and AI governance evaluations all run on the same agents, the same policies, and the same audit trail.",
+    "url": "https://clearly-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Contact Enterprise Sales",
+    "url": "https://clearly-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ingest the information provided by the business and feed it into the right structured intake for your team. The enterprise context graph links the design docs, repos, tickets, and policies behind every system under review, so no one rebuilds the architecture from scratch.",
+    "url": "https://clearly-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Structured assessments, drafted by agents. Findings arrive pre-populated, with sources cited and gaps flagged. Engineers can review through configurable workflows, or bring Clearly AI into the IDE and AI coding tools over MCP.",
+    "url": "https://clearly-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every finding carries its source: the document, ticket, or code that supports it. Your reviewers can challenge it, push back, and sign it. Review templates are versioned, so results stay consistent and auditable against a specific project state. That's what makes the output defensible in an audit or a regulator conversation.",
+    "url": "https://clearly-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Centralize security and privacy",
+    "url": "https://clearly-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Security teams do more than just threat modeling. They review vendors, assess data flows, evaluate AI systems, and map controls against compliance frameworks. Most tools cover one of those things well and leave the rest to a separate process, a separate configuration, and a separate license.",
+    "url": "https://clearly-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "privacy impact assessments",
+    "url": "https://clearly-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "When you use Clearly AI for threat modeling, your privacy team and GRC function benefit, too. One investment extends across functions that were previously siloed.",
+    "url": "https://clearly-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "With Clearly AI, we provided the documentation for the product and within a minute, here's all that documentation generated that would've taken developers weeks to create. We're seeing immediate impact with the threat modeling...weeks reduced down to minutes, literally.",
+    "url": "https://clearly-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sr. Director of Product Security and Privacy, HID Global",
+    "url": "https://clearly-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Clearly AI allowed us to condense what would otherwise take weeks or sometimes months into a matter of days, if not hours. We quadrupled the number of PIAs that we could complete in a given year with Clearly AI. It accelerated that process and at the same time gave us something that was a much higher quality.",
+    "url": "https://clearly-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sr. Director Privacy & AI Governance, Rivian",
+    "url": "https://clearly-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Assess vendor security with the same rigor as your own products.",
+    "url": "https://clearly-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "With Clearly AI we immediately get the initial analysis for us to look at and it saves us a ton of time and a ton of CMD+F. Clearly AI has definitely helped us prioritize our security risks and really focus our resources on the most impactful ones.",
+    "url": "https://clearly-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Assess third party and in-house AI, agents, and LLMs for security, privacy, risk, and compliance.",
+    "url": "https://clearly-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Clearly AI enabled us to have faster, more consistent, and more transparent reviews across Privacy Operations and AI governance, turning a historically manual, high-variability process into a trust-preserving, automated pipeline that reduces backlog, elevates risk visibility, and accelerates safe innovation.",
+    "url": "https://clearly-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sr. Privacy Program Manager, Ericsson",
+    "url": "https://clearly-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Predicted and resolved critical issues",
+    "url": "https://clearly-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Customers see a ~90% reduction in time per review and 4x review capacity with the same team. That holds across threat modeling, privacy, and vendor risk workflows, not just one assessment type. When coverage expands that way, it's because the output is reliable enough to stake a decision on.",
+    "url": "https://clearly-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Senior Director of Privacy, Trust and AI Governance",
+    "url": "https://clearly-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Privacy and AI Governance",
+    "url": "https://clearly-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sr. Director of Product Security and Privacy",
+    "url": "https://clearly-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Product security, privacy, and GRC teams at mid-size and large enterprises, including Rivian, HID Global, and Ericsson. Security engineers, compliance analysts, and risk owners work on the same platform under the same license.",
+    "url": "https://clearly-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Traditional tools require manual architecture diagramming and configuration before they produce anything. Clearly AI starts from the artifacts you already have. It also goes beyond threat models: privacy, vendor risk, AI risk, and compliance reviews all run on the same platform and audit trail.",
+    "url": "https://clearly-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Contact Enterprise Sales | Clearly AI",
+    "url": "https://clearly-ai.com/demo",
+    "pass": 1
+   },
+   {
+    "quote": "Contact Enterprise Sales",
+    "url": "https://clearly-ai.com/demo",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us how your team handles security and privacy reviews today. We'll show you how Clearly AI automates them, scope pricing to your volume, and answer your security team's questions. Expect a reply within one business day.",
+    "url": "https://clearly-ai.com/demo",
+    "pass": 1
+   },
+   {
+    "quote": "Automate the security and privacy reviews that pile up in your queue, so launches stop waiting on a reviewer.",
+    "url": "https://clearly-ai.com/demo",
+    "pass": 1
+   },
+   {
+    "quote": "Assess new AI and agent features for security and privacy risk before they ship, with the same rigor as everything else.",
+    "url": "https://clearly-ai.com/demo",
+    "pass": 1
+   },
+   {
+    "quote": "First, let us know a little bit about you. Then click “proceed” and a scheduling link will appear to book a time that’s convenient for you.",
+    "url": "https://clearly-ai.com/demo",
+    "pass": 1
+   },
+   {
+    "quote": "For press and media inquiries, contact",
+    "url": "https://clearly-ai.com/demo",
+    "pass": 1
+   },
+   {
+    "quote": "Clearly AI builds threat models from the Jira tickets, design docs, and code your teams already have, then reruns them every time the system changes or on a schedule you set. Each rerun shows what changed since the last approved version, with sources cited and gaps flagged. Your reviewers spend their time on the decisions that need them.",
+    "url": "https://clearly-ai.com/solutions/continuous-threat-modeling",
+    "pass": 1
+   },
+   {
+    "quote": "A threat model takes days to build. Someone schedules the meeting, draws the architecture, works through the threat categories, and writes it up. By the time it's approved, the design has moved on. A new API ships, an auth flow changes, a dependency gets swapped, and the threat model on file still describes last quarter's system.",
+    "url": "https://clearly-ai.com/solutions/continuous-threat-modeling",
+    "pass": 1
+   },
+   {
+    "quote": "Most teams can't afford to redo that work for every change, so they don't. Security teams formally review 10–15% of what ships, and the threat models they do have drift further from reality every sprint. AI-generated code is widening that gap.",
+    "url": "https://clearly-ai.com/solutions/continuous-threat-modeling",
+    "pass": 1
+   },
+   {
+    "quote": "Point Clearly AI at a Jira ticket, design doc, GitHub repo, or intake request. It gathers the context it needs from the enterprise context graph and drafts the first threat model, with findings pre-populated and sources cited.",
+    "url": "https://clearly-ai.com/solutions/continuous-threat-modeling",
+    "pass": 1
+   },
+   {
+    "quote": "Compare against the last approved version",
+    "url": "https://clearly-ai.com/solutions/continuous-threat-modeling",
+    "pass": 1
+   },
+   {
+    "quote": "Each rerun shows new, changed, and resolved findings since the threat model your team last approved, so reviewers confirm the difference instead of rereading the whole model.",
+    "url": "https://clearly-ai.com/solutions/continuous-threat-modeling",
+    "pass": 1
+   },
+   {
+    "quote": "Design docs, Jira tickets, wiki pages, architecture diagrams, repos, and infrastructure configs. Clearly AI reads them, so no one has to redraw the system from memory.",
+    "url": "https://clearly-ai.com/solutions/continuous-threat-modeling",
+    "pass": 1
+   },
+   {
+    "quote": "The enterprise context graph links each system to the docs, tickets, code, vendors, and past reviews behind it, so every rerun starts from the full picture",
+    "url": "https://clearly-ai.com/solutions/continuous-threat-modeling",
+    "pass": 1
+   },
+   {
+    "quote": "See how the enterprise context graph works",
+    "url": "https://clearly-ai.com/solutions/continuous-threat-modeling",
+    "pass": 1
+   },
+   {
+    "quote": "Spoofing, tampering, repudiation, information disclosure, denial of service, and elevation of privilege. The most widely used way to find threats component by component in software systems.",
+    "url": "https://clearly-ai.com/solutions/continuous-threat-modeling",
+    "pass": 1
+   },
+   {
+    "quote": "The Process for Attack Simulation and Threat Analysis. A seven-stage, risk-centric method that ties technical threats to business impact.",
+    "url": "https://clearly-ai.com/solutions/continuous-threat-modeling",
+    "pass": 1
+   },
+   {
+    "quote": "A privacy threat modeling framework covering linking, identifying, non-repudiation, detecting, data disclosure, unawareness, and non-compliance. Use it where personal data is involved, alongside your privacy reviews.",
+    "url": "https://clearly-ai.com/solutions/continuous-threat-modeling",
+    "pass": 1
+   },
+   {
+    "quote": "Catch drift between what was approved and what was built",
+    "url": "https://clearly-ai.com/solutions/continuous-threat-modeling",
+    "pass": 1
+   },
+   {
+    "quote": "Checked against the approved review",
+    "url": "https://clearly-ai.com/solutions/continuous-threat-modeling",
+    "pass": 1
+   },
+   {
+    "quote": "Reviewers see exactly what moved since the last approved version",
+    "url": "https://clearly-ai.com/solutions/continuous-threat-modeling",
+    "pass": 1
+   },
+   {
+    "quote": "Triage and prioritization",
+    "url": "https://clearly-ai.com/solutions/continuous-threat-modeling",
+    "pass": 1
+   },
+   {
+    "quote": "See Product security assurance",
+    "url": "https://clearly-ai.com/solutions/continuous-threat-modeling",
+    "pass": 1
+   },
+   {
+    "quote": "The same inputs reviewed against the same template produce the same findings, and each review records which version it ran",
+    "url": "https://clearly-ai.com/solutions/continuous-threat-modeling",
+    "pass": 1
+   },
+   {
+    "quote": "Clearly AI records who approved each threat model, when, and against which project state",
+    "url": "https://clearly-ai.com/solutions/continuous-threat-modeling",
+    "pass": 1
+   },
+   {
+    "quote": "Sr. Director of Product Security and Privacy",
+    "url": "https://clearly-ai.com/solutions/continuous-threat-modeling",
+    "pass": 1
+   },
+   {
+    "quote": "Continuous threat modeling keeps a threat model current as a system changes, instead of building it once and filing it. Clearly AI is a continuous threat modeling platform: threat models rerun when a ticket, pull request, or design changes, or on a schedule you set, and each rerun shows what changed since the last approved version.",
+    "url": "https://clearly-ai.com/solutions/continuous-threat-modeling",
+    "pass": 1
+   },
+   {
+    "quote": "Drift is the gap between the system your team reviewed and the system that actually shipped. Clearly AI checks implementation changes against the approved design, ticket, and existing threat model, and updates the threat model for changes that affect security.",
+    "url": "https://clearly-ai.com/solutions/continuous-threat-modeling",
+    "pass": 1
+   },
+   {
+    "quote": "No. Workflows can send changes that don't affect security to a lighter review or resolve them automatically, findings are rated against your risk thresholds, and reruns show only what's new or changed since the last approved version.",
+    "url": "https://clearly-ai.com/solutions/continuous-threat-modeling",
+    "pass": 1
+   },
+   {
+    "quote": "No. Clearly AI gathers context and drafts the threat model. A reviewer on your team challenges, edits, and approves it, and Clearly AI records who approved it and when.",
+    "url": "https://clearly-ai.com/solutions/continuous-threat-modeling",
+    "pass": 1
+   },
+   {
+    "quote": "Clearly AI reads the vendor package for you: statements of work, security questionnaires, audit reports, contracts, and public documentation. It applies your review criteria and drafts the findings and a recommendation in your team's format, with every answer cited to its source. Your analyst gets a completed review to confirm, and nothing closes without their approval.",
+    "url": "https://clearly-ai.com/solutions/third-party-risk",
+    "pass": 1
+   },
+   {
+    "quote": "Every new vendor, renewal, and statement of work lands in the same queue. Analysts read questionnaires, SOC 2 reports, pen test summaries, and contracts line by line, checking each one against a long list of required controls. The process is well defined. The volume is high. And the security value of any single review rarely justifies the hours it takes.",
+    "url": "https://clearly-ai.com/solutions/third-party-risk",
+    "pass": 1
+   },
+   {
+    "quote": "The work also stalls before it starts. Questionnaires sit with business owners for weeks, and the answers that come back are their best guess at what the vendor does. Two analysts can read the same package and reach different conclusions. Review criteria change while old reviews still reflect the old standard. Meanwhile procurement waits, and the business looks for a way around security.",
+    "url": "https://clearly-ai.com/solutions/third-party-risk",
+    "pass": 1
+   },
+   {
+    "quote": "A new request in ServiceNow, Jira, or your procurement intake starts the review. Clearly AI pulls in the attachments, then fills in context from the vendor's website, trust center, and public documentation. If evidence is still missing, invite the vendor to the vendor portal from the review.",
+    "url": "https://clearly-ai.com/solutions/third-party-risk",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by the companies you trust the most",
+    "url": "https://clearly-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the companies you trust the most",
+    "url": "https://clearly-ai.com/solutions/continuous-threat-modeling",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the companies you trust the most",
+    "url": "https://clearly-ai.com/solutions/third-party-risk",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the companies you trust the most",
+    "url": "https://clearly-ai.com/solutions/ai-agentic-security",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the companies you trust the most",
+    "url": "https://clearly-ai.com/solutions/compliance",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the companies you trust the most",
+    "url": "https://clearly-ai.com/solutions/product-security-assurance",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive and Mobility",
+    "url": "https://clearly-ai.com/customer-stories/rivian",
+    "pass": 1
+   },
+   {
+    "quote": "Rivian is an electric vehicle manufacturer building connected trucks, SUVs, and delivery vans. Their privacy team supports global product launches, expanding data flows, and evolving regulatory expectations.",
+    "url": "https://clearly-ai.com/customer-stories/rivian",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by product security, privacy, and GRC teams across automotive, telecom, fintech, and more",
+    "url": "https://clearly-ai.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Led Alexa AI Security at Amazon, then owned data security and privacy at Moveworks (acquired by ServiceNow). Hundreds of security and privacy reviews, from AI data lifecycles to an ML compute platform used by 5,000+ scientists. Computer Science, High Honors, Dartmouth.",
+    "url": "https://clearly-ai.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "People join Clearly AI to use AI to improve security across the industries everyone depends on: financial services, energy, telecom, automotive, and more.",
+    "url": "https://clearly-ai.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the companies you trust the most",
+    "url": "https://clearly-ai.com/solutions/design-and-architecture-reviews",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the companies you trust the most",
+    "url": "https://clearly-ai.com/solutions/compliance/cyber-resilience-act",
+    "pass": 1
+   },
+   {
+    "quote": "The CRA applies product by product. For each product with digital elements, a manufacturer has to assess its cybersecurity risks, show how it meets the essential requirements, document how it handles vulnerabilities, and keep all of it current for the product's support period.",
+    "url": "https://clearly-ai.com/solutions/compliance/cyber-resilience-act",
+    "pass": 1
+   },
+   {
+    "quote": "For a manufacturer with a large portfolio, that's hundreds of risk assessments and technical files. Done by hand, the work lands on product engineers who should be building, and it takes months. Reporting obligations already apply, and the rest of the CRA applies in December 2027. That leaves limited time to find and fix gaps across the portfolio.",
+    "url": "https://clearly-ai.com/solutions/compliance/cyber-resilience-act",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturers must report actively exploited vulnerabilities and severe incidents (Article 14)",
+    "url": "https://clearly-ai.com/solutions/compliance/cyber-resilience-act",
+    "pass": 1
+   },
+   {
+    "quote": "The Cyber Resilience Act (Regulation (EU) 2024/2847) sets cybersecurity requirements for products with digital elements sold in the EU, including connected hardware and software. Manufacturers must assess cybersecurity risks, meet the essential requirements, handle vulnerabilities, and document conformity before placing products on the market.",
+    "url": "https://clearly-ai.com/solutions/compliance/cyber-resilience-act",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturers must send an early warning within 24 hours of becoming aware of an actively exploited vulnerability or severe incident, and a notification within 72 hours. A final report follows within 14 days of a fix being available for a vulnerability, or within one month for a severe incident. Reports go to the coordinating national CSIRT and ENISA through a single reporting platform.",
+    "url": "https://clearly-ai.com/solutions/compliance/cyber-resilience-act",
+    "pass": 1
+   },
+   {
+    "quote": "Fines for breaching the essential requirements or manufacturer obligations can reach EUR 15 million or 2.5% of worldwide annual turnover, whichever is higher.",
+    "url": "https://clearly-ai.com/solutions/compliance/cyber-resilience-act",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the companies you trust the most",
+    "url": "https://clearly-ai.com/platform/quality",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the companies you trust the most",
+    "url": "https://clearly-ai.com/platform/security-intake",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Determine whether an employee question, new code change, or new feature ticket needs security’s eyes. Give employees answers quickly and auto-resolve low-risk changes.",
+    "url": "https://clearly-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Structured assessments, drafted by agents. Findings arrive pre-populated, with sources cited and gaps flagged. Engineers can review through configurable workflows, or bring Clearly AI into the IDE and AI coding tools over MCP.",
+    "url": "https://clearly-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every finding carries its source: the document, ticket, or code that supports it. Your reviewers can challenge it, push back, and sign it. Review templates are versioned, so results stay consistent and auditable against a specific project state. That's what makes the output defensible in an audit or a regulator conversation.",
+    "url": "https://clearly-ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Clearly AI can do every part of a vendor or SOW review. It can't approve one. A person on your team makes the decision of record, every time.",
+    "url": "https://clearly-ai.com/solutions/third-party-risk",
+    "pass": 1
+   },
+   {
+    "quote": "Analysts can change any answer, ask the Clearly AI agent why it reached a finding, or rerun the review when new documents arrive",
+    "url": "https://clearly-ai.com/solutions/third-party-risk",
+    "pass": 1
+   },
+   {
+    "quote": "No. Clearly AI can complete every part of a vendor review, but a named analyst must take an explicit approval action to close each request. Clearly AI records who approved it, when, and against which criteria version.",
+    "url": "https://clearly-ai.com/solutions/third-party-risk",
+    "pass": 1
+   },
+   {
+    "quote": "AI is writing your code, running inside your products, and arriving through your vendors. Clearly AI reviews all three: security requirements in your coding agents' plans, MAESTRO threat models for the agents you build, and risk reviews for the AI models and vendors you buy. Every finding is cited to its source, and your security and AI governance teams make the call.",
+    "url": "https://clearly-ai.com/solutions/ai-agentic-security",
+    "pass": 1
+   },
+   {
+    "quote": "The review process hasn't caught up. Threat models are still built by hand, often with frameworks designed for web services rather than autonomous agents. AI risk questionnaires run through a separate process, owned by a separate team. Developers working with coding agents get security feedback after the code is written, if they get it at all.",
+    "url": "https://clearly-ai.com/solutions/ai-agentic-security",
+    "pass": 1
+   },
+   {
+    "quote": "When an AI agent writes the code, your security requirements need to be part of what it knows. Clearly AI puts them there.",
+    "url": "https://clearly-ai.com/solutions/ai-agentic-security",
+    "pass": 1
+   },
+   {
+    "quote": "Cybersecurity requirements for internet-connected radio equipment, set to move under the CRA in December 2027. Assess radio products now and carry the work into your CRA assessment.",
+    "url": "https://clearly-ai.com/solutions/compliance",
+    "pass": 1
+   },
+   {
+    "quote": "Regulations call for threat models, privacy impact assessments, vendor risk assessments, and AI risk reviews. Clearly AI runs all of them on one platform and one license, so the context and evidence gathered for one regulation carry into the next.",
+    "url": "https://clearly-ai.com/solutions/compliance",
+    "pass": 1
+   },
+   {
+    "quote": "What if our regulation isn't listed here?",
+    "url": "https://clearly-ai.com/solutions/compliance",
+    "pass": 1
+   },
+   {
+    "quote": "Ericsson Enterprise Wireless Solutions (formerly Cradlepoint®, acquired by Ericsson in 2020) delivers purpose-built wireless infrastructure that keeps enterprise operations running reliably. Their solutions combine hardware, software orchestration, and a growing ecosystem of AI-powered applications to manage devices and policies across complex business environments.",
+    "url": "https://clearly-ai.com/customer-stories/ericsson",
+    "pass": 1
+   },
+   {
+    "quote": "For the privacy team, each review ran one to three hours. Product reviews could stretch from two weeks to a month depending on scope and complexity. Vendor privacy threshold assessments carried a 15-day SLA and still often ran long because intake sat with business owners for 30 days or more.",
+    "url": "https://clearly-ai.com/customer-stories/ericsson",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Clearly AI starts reviews from Jira, GitHub, ServiceNow, Azure DevOps, and Linear, and gathers context from the linked tickets, design docs, and documentation. At Rivian, reviews start automatically when a new intake ticket arrives. See privacy impact assessments and",
+    "url": "https://clearly-ai.com/customer-stories/rivian",
+    "pass": 1
+   },
+   {
+    "quote": "Emily and Joe met in 2019 on the same Alexa security review at Amazon. Hundreds of reviews later, they got married and started a company to fix the process they'd both been stuck in.",
+    "url": "https://clearly-ai.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Led Alexa AI Security at Amazon, then owned data security and privacy at Moveworks (acquired by ServiceNow). Hundreds of security and privacy reviews, from AI data lifecycles to an ML compute platform used by 5,000+ scientists. Computer Science, High Honors, Dartmouth.",
+    "url": "https://clearly-ai.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Respect is non-negotiable. Talent never excuses arrogance or intolerance.",
+    "url": "https://clearly-ai.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Already working on RED? Carry it forward to the CRA.",
+    "url": "https://clearly-ai.com/solutions/compliance/cyber-resilience-act",
+    "pass": 1
+   },
+   {
+    "quote": "The product context and evidence from your RED work carry into your CRA assessment, so your team doesn't start over",
+    "url": "https://clearly-ai.com/solutions/compliance/cyber-resilience-act",
+    "pass": 1
+   },
+   {
+    "quote": "RED cybersecurity requirements have applied to internet-connected radio equipment since 1 August 2025. Delegated Regulation (EU) 2026/339 repeals them from 11 December 2027, when the CRA applies in full, so radio products move under the CRA. Clearly AI assesses products against both, and the evidence from your RED work carries into your CRA assessment.",
+    "url": "https://clearly-ai.com/solutions/compliance/cyber-resilience-act",
+    "pass": 1
+   },
+   {
+    "quote": "People ask in the tools they already use, like Slack and Microsoft Teams. Teams that want a dedicated front door can share the Clearly AI web portal. Give it your own name and branding, so it feels like part of your security program, not another vendor tool. Every request lands in the same queue and runs against the same review templates.",
+    "url": "https://clearly-ai.com/platform/conversational-intake",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. You can give Clearly AI's conversational intake your own name and branding, so the business sees it as part of your security program. It runs on the same Clearly AI platform, policies, and review templates behind the scenes.",
+    "url": "https://clearly-ai.com/platform/conversational-intake",
+    "pass": 1
+   },
+   {
+    "quote": "Determine whether an employee question, new code change, or new feature ticket needs security’s eyes. Give employees answers quickly and auto-resolve low-risk changes.",
+    "url": "https://clearly-ai.com/platform/security-intake",
+    "pass": 1
+   },
+   {
+    "quote": "Employees get answers grounded in policy",
+    "url": "https://clearly-ai.com/platform/security-intake",
+    "pass": 1
+   },
+   {
+    "quote": "Clearly AI Revenue 2025: $330K Est.",
+    "url": "https://getlatka.com/companies/clearly-ai.com",
+    "pass": 3
+   },
+   {
+    "quote": "Clearly AI has not published its revenue. GetLatka estimates it at about $330K a year (September 2025).",
+    "url": "https://getlatka.com/companies/clearly-ai.com",
+    "pass": 3
+   },
+   {
+    "quote": "Clearly AI CEO, founders & employees",
+    "url": "https://getlatka.com/companies/clearly-ai.com",
+    "pass": 3
+   },
+   {
+    "quote": "Emily Choi-Greene founded Clearly AI in 2024 and runs it as CEO. Clearly AI had 3 employees (June 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/clearly-ai.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is Clearly AI's revenue?",
+    "url": "https://getlatka.com/companies/clearly-ai.com",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Clearly AI's revenue at about",
+    "url": "https://getlatka.com/companies/clearly-ai.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Clearly AI have?",
+    "url": "https://getlatka.com/companies/clearly-ai.com",
+    "pass": 3
+   },
+   {
+    "quote": "employees in June 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/clearly-ai.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/clearly-ai.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/clearly-ai.com",
+    "pass": 3
+   },
+   {
+    "quote": "even individuals and small companies can easily carry out tasks that were previously difficult",
+    "url": "https://note.com/junpin0/n/n567af2e2c7f3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In the next installment, we will cover \"The Barrier of Acceptance and Purchase Intent: How Do Fans React to AI Use by Their Favorite Authors?\"",
+    "url": "https://note.com/fujoshimarke_lab/n/n2a1547a76b4d?hl=en",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "For technical or channel partnerships, contact",
+    "url": "https://clearly-ai.com/demo",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "partnerships@clearly-ai.com",
+    "url": "https://clearly-ai.com/demo",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Invite a vendor to a review by email or with a shareable link, and they upload documents such as SOC 2 reports, policies, and pen test results through the vendor portal. Vendors only see the review they were invited to, and the documents they submit are labeled as vendor-supplied sources. Your analysts check every answer before the review is approved.",
+    "url": "https://clearly-ai.com/solutions/third-party-risk",
+    "pass": 1
+   },
+   {
+    "quote": "; they are adept at interacting with the outside world, such as searching, sending emails, checking calendars, reading files, performing spreadsheet calculations, querying databases, and executing programs.",
+    "url": "https://note.com/junpin0/n/n567af2e2c7f3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "so it is necessary to design a workflow that includes human approval for high-impact actions such as sending emails, making payments, signing contracts, or communicating externally.",
+    "url": "https://note.com/junpin0/n/n567af2e2c7f3?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Clearly AI | Threat model everything that ships — Review 100% of what ships. Clearly AI automates threat modeling for product security teams, so risks get found, fixed, and verified before launch.",
+    "url": "https://clearly-ai.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Continuous Threat Modeling Platform | Clearly AI — Clearly AI supports STRIDE, MITRE ATT&CK, and MAESTRO for threat modeling and is deeply engrained in the market to track up and coming approaches. It also runs reviews against your own custom policies, control sets, and compliance frameworks.",
+    "url": "https://clearly-ai.com/platform",
+    "pass": 3
+   },
+   {
+    "quote": "Clearly AI - LinkedIn — When developers ship in minutes, your reviews can’t take months. Clearly AI is a continuous threat modeling platform that automates the full security review workflow.",
+    "url": "https://www.linkedin.com/company/clearly-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "HID Global Customer Story | Clearly AI — Behind every product was a growing load of security documentation that pulled engineers away from real problem solving. With Clearly AI handling the heavy lift, that work now takes minutes, not weeks, and HID can move faster while gearing up for new regulations like the EU Radio Equipment Directive.",
+    "url": "https://clearly-ai.com/customer-stories/hid-global",
+    "pass": 3
+   },
+   {
+    "quote": "HID Global - clearly-ai.com — Behind every product was a growing load of security documentation that pulled engineers away from real problem solving. With Clearly AI handling the heavy lift, that work now takes minutes, not weeks, and HID can move faster while gearing up for new regulations like the EU Cyber Resilience Act.",
+    "url": "https://clearly-ai.com/case-study/hid-global",
+    "pass": 3
+   },
+   {
+    "quote": "Clearly AI 2026 Company Profile: Valuation, Funding ...Clearly AI Revenue 2025: $330K Est. ARR - getlatka.comClearly AI: $8.4M Funding, 25 Employees & Latest News | MandosClearly Technologies 2026 Company Profile: Valuation, Funding ...Clearly Revenue, Funding & ValuationClearly - 2026 Company Profile, Team, Funding, Competitors ...Clearly – Industry Ranking & Company Valuation – 2026 — Informatio",
+    "url": "https://pitchbook.com/profiles/company/640033-30",
+    "pass": 3
+   },
+   {
+    "quote": "Clearly AI Revenue 2025: $330K Est. ARR - getlatka.com — Oct 30, 2026 · Explore the complete funding history and valuation milestones for this company. Below you will find information about each funding round and key financial metrics that shaped the company's growth trajectory.",
+    "url": "https://getlatka.com/companies/clearly-ai.com",
+    "pass": 3
+   },
+   {
+    "quote": "Clearly AI: $8.4M Funding, 25 Employees & Latest News | Mandos — Nov 18, 2026 · Clearly AI is a cybersecurity company specializing in GRC, founded in 2024 and headquartered in Seattle, United States. It has raised $8.4M in equity across 2 priced rounds, plus $5M convertible & hybrid, employs about 25 people, and is privately held.",
+    "url": "https://mandos.io/data/companies/clearly-ai",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Clearly Labeling 'AI-Authored' Books: What We Can Do Now to ... Jun 18, 2025 · That is precisely why I believe clearly stating the presence or absence of AI use in advance is essential to protecting the trust of readers. Readers can choose after understanding 'what kind of book it is'—I believe that transparency is the responsibility required of publishing from now on.",
+    "url": "https://note.com/makino777/n/n707467a5b016?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Good News] AI Agents That Get Work Done - note（ノート） Oct 15, 2026 · For beginners, the important thing is not to leave everything to the AI agent, but to follow a process where you clearly communicate your objectives, confirm the approach, and make the final decisions yourself.",
+    "url": "https://note.com/junpin0/n/n567af2e2c7f3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Part 2: English-Speaking Users Disapprove of Using AI Even ... 1 day ago · Part 2: English-Speaking Users Disapprove of Using AI Even for Translation and Proofreading—Results Clearly Reveal Regional Disparities",
+    "url": "https://note.com/fujoshimarke_lab/n/n2a1547a76b4d?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "There are no unified rules in Japan, but the industry is beginning to move",
+    "url": "https://note.com/makino777/n/n707467a5b016?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In Japan, there are currently no official rules or laws requiring books or Kindle books to explicitly state",
+    "url": "https://note.com/makino777/n/n707467a5b016?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "For example, the Japan Electronic Publishing Association (JEPA) announced its 'Thoughts on the Use of Generative AI' in July 2023, in which it states the following:",
+    "url": "https://note.com/makino777/n/n707467a5b016?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "At Japanese universities as well, policies stating that reports and papers created solely by AI will not be accepted are becoming widespread",
+    "url": "https://note.com/makino777/n/n707467a5b016?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Electronic Publishing Association 'Thoughts on the Use of Generative AI' (July 2023)",
+    "url": "https://note.com/makino777/n/n707467a5b016?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Survey on AI Ghostwriting in Japan and China (2024)",
+    "url": "https://note.com/makino777/n/n707467a5b016?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese-speaking sphere: 4.1%",
+    "url": "https://note.com/fujoshimarke_lab/n/n2a1547a76b4d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Japan occupied a middle ground between the two, showing an attitude that was neither excessively proactive nor overly passive.",
+    "url": "https://note.com/fujoshimarke_lab/n/n2a1547a76b4d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In the Japanese-speaking sphere, a tendency to accept AI use for auxiliary processes such as checking typos and proofreading can be seen. In comparative data, the proportion accepting \"typo and grammar checks, etc.\" was 53.4%. Compared to the 4.1% for generating entire works, there is a wide gap.",
+    "url": "https://note.com/fujoshimarke_lab/n/n2a1547a76b4d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This survey compiles responses from 877 Japanese, 1,943 English, and 260 Chinese participants. Recruitment channels and timing differed, so the results do not represent each language sphere as a whole. Questions regarding individual processes allowed multiple responses. Additionally, the compilation of the 69 negative respondents has a different sample size from the total Chinese respondents.",
+    "url": "https://note.com/fujoshimarke_lab/n/n2a1547a76b4d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Source: Materials prepared by Sandias Co., Ltd. (October 2026), \"Attitudes Toward Commercial BL, Fan Works, and Generative AI: Analysis of Regional Differences Between Japan and Overseas\"",
+    "url": "https://note.com/fujoshimarke_lab/n/n2a1547a76b4d?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Clearly Labeling 'AI-Authored' Books: What We Can Do Now to Protect the Trust of Publishing Culture｜牧野真（まこと）│公式note",
+    "url": "https://note.com/makino777/n/n707467a5b016?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Clearly Labeling 'AI-Authored' Books: What We Can Do Now to Protect the Trust of Publishing Culture",
+    "url": "https://note.com/makino777/n/n707467a5b016?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "(*June 21, 2025: Added overseas case studies and other information)",
+    "url": "https://note.com/makino777/n/n707467a5b016?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hello, I am the author, Shin Makino. I have published many books through major publishers such as Diamond, Inc. (including translated works I have supervised).",
+    "url": "https://note.com/makino777/n/n707467a5b016?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "As books written by AI increase, readers may be 'being made to read them without knowing'",
+    "url": "https://note.com/makino777/n/n707467a5b016?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Recently, in e-books—especially on Amazon Kindle—books written using generative AI such as ChatGPT have been increasing rapidly.",
+    "url": "https://note.com/makino777/n/n707467a5b016?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "While some contain content of value to readers, it is also a reality that",
+    "url": "https://note.com/makino777/n/n707467a5b016?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "a large number of low-quality books",
+    "url": "https://note.com/makino777/n/n707467a5b016?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Good News] AI Agents That Get Work Done｜JAXSAN/コンサルタント",
+    "url": "https://note.com/junpin0/n/n567af2e2c7f3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Good News] AI Agents That Get Work Done",
+    "url": "https://note.com/junpin0/n/n567af2e2c7f3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hello. I am JAXSAN, a consultant.",
+    "url": "https://note.com/junpin0/n/n567af2e2c7f3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Most generative AI until now has been of the instruction-following type, primarily creating text just once in response to a question. If you asked an AI to summarize a document, it would simply return the summary, and the subsequent work would be performed by a human.",
+    "url": "https://note.com/junpin0/n/n567af2e2c7f3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Recent AI agents, when given a goal, will think of the necessary steps, use external tools, and proceed with the work while checking the results.",
+    "url": "https://note.com/junpin0/n/n567af2e2c7f3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "They go beyond simply providing an answer to continuing to act until the objective is achieved.",
+    "url": "https://note.com/junpin0/n/n567af2e2c7f3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This AI agent operates by",
+    "url": "https://note.com/junpin0/n/n567af2e2c7f3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "breaking down goals, planning, executing tools, observing results, and iterating",
+    "url": "https://note.com/junpin0/n/n567af2e2c7f3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Part 2: English-Speaking Users Disapprove of Using AI Even for Translation and Proofreading—Results Clearly Reveal Regional Disparities｜オタ活マーケ研究所",
+    "url": "https://note.com/fujoshimarke_lab/n/n2a1547a76b4d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Part 2: English-Speaking Users Disapprove of Using AI Even for Translation and Proofreading—Results Clearly Reveal Regional Disparities",
+    "url": "https://note.com/fujoshimarke_lab/n/n2a1547a76b4d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In recent years, along with the development of AI technology, the use of AI has also been spreading across creative fields; however, readers' perceptions are by no means uniform. Particularly in the BL (Boys' Love) genre, where fan sentiment and attachment to artistic style are strong, how do readers view AI?",
+    "url": "https://note.com/fujoshimarke_lab/n/n2a1547a76b4d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Based on survey data conducted in the autumn of 2026 by Sandias Inc., which operates the BL information portal Chil-Chil, this three-part series explains key takeaways that creators should know. Part 2 focuses on \"Acceptability by Process.\"",
+    "url": "https://note.com/fujoshimarke_lab/n/n2a1547a76b4d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Even when we speak of \"using AI,\" the methods vary widely—from auxiliary uses like translation and proofreading to the generation of entire works. How do readers perceive these differences?",
+    "url": "https://note.com/fujoshimarke_lab/n/n2a1547a76b4d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "1. Generating Entire Works (Extremely Low Acceptance Rate)",
+    "url": "https://note.com/fujoshimarke_lab/n/n2a1547a76b4d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese-speaking sphere: 4.1%",
+    "url": "https://note.com/fujoshimarke_lab/n/n2a1547a76b4d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "English-speaking sphere: 0.2%",
+    "url": "https://note.com/fujoshimarke_lab/n/n2a1547a76b4d?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Clearly AI (@ItsClearlyAI) / X So excited to share that Clearly AI was selected as a finalist in the 2025 @okta Startup Challenge! We’ll be on stage next week at #Oktane25 to highlight how Clearly AI helps enterprises move faster by automating security and privacy reviews.",
+    "url": "https://x.com/ItsClearlyAI",
+    "pass": 3
+   },
+   {
+    "quote": "𝕳𝖔𝖔𝖑𝖎𝖌𝖆𝖓 on X: \"@pursuitgroyper Clearly AI\" / X @pursuitgroyper Clearly AI Jewish synagogue in GTA 6 ️",
+    "url": "https://x.com/FThooligan/status/2123274695357186115",
+    "pass": 3
+   },
+   {
+    "quote": "lia on X: \"this is so clearly ai.. omg get a hobby\" / X this is so clearly ai.. omg get a hobby 01 Dec 2026 01:10:10",
+    "url": "https://x.com/ycndanii/status/2127570918977438014",
+    "pass": 3
+   },
+   {
+    "quote": "piss . ̫. on X: \"@AhriHikari 6 fingers? clearly ai\" @AhriHikari 6 fingers? clearly ai HI GUYS I JUST DRAW A HAND! :3",
+    "url": "https://x.com/pisscupine/status/2126879669630755119",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Clearly AI - LinkedIn Founded by security engineers who ran hundreds of critical reviews at Amazon, Clearly AI is trusted by leading security and privacy teams at Ericsson, HID Global, Rivian, PayPal, and many...",
+    "url": "https://www.linkedin.com/company/clearly-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Emily Choi-Greene - Co-Founder & CEO @ Clearly AI (YC-backed ... At Clearly AI, we automate software security and privacy reviews. I'm on a mission to reduce manual toil, so that security and privacy engineers get to work on novel challenges.",
+    "url": "https://www.linkedin.com/in/emilycg",
+    "pass": 3
+   },
+   {
+    "quote": "Clearly Local - LinkedIn Clearly Local combines human expertise and AI to deliver multilingual content solutions, localization, LQA + user testing, and AI training data for global success",
+    "url": "https://hk.linkedin.com/company/clearly-local",
+    "pass": 3
+   },
+   {
+    "quote": "Clearly - LinkedIn Clearly is one of the largest online retailers of prescription glasses, sunglasses, and contact lenses in the world. We carry glasses from designer brands and exclusive in-house labels alike, as...",
+    "url": "https://ca.linkedin.com/company/clearly",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Its Clearly AI - Facebook Jan 5, 2026 · Discover how Clair, our advanced Voice AI assistant, can help you increase conversions, eliminate missed leads, and finally turn your website into the 24/7 sales machine it was meant to be.",
+    "url": "https://www.facebook.com/p/Its-Clearly-AI-61556331418860/",
+    "pass": 3
+   },
+   {
+    "quote": "Clearly - Facebook14IP | Appleton WIDouble XP weekend is over. Clearly AI. | Kurt Benkert - FacebookClearly - FacebookClearly AI, clearly Satire, just a joke. But hits home!Clearly AI who does stuff like this | Noplatedrew - Facebook Jan 5, 2022 · 📚 This Universal Children's Day, Clearly is launching a new campaign - Glasses in Classes. 👀 Recent studies show that by 2050, around 500 million childr",
+    "url": "https://www.facebook.com/ClearlyWorld/",
+    "pass": 3
+   },
+   {
+    "quote": "14IP | Appleton WIDouble XP weekend is over. Clearly AI. | Kurt Benkert - FacebookClearly - FacebookClearly AI, clearly Satire, just a joke. But hits home!Clearly AI who does stuff like this | Noplatedrew - Facebook From reliability and ROI to integrations, guest experience and actionable insights, one message was clear: AI needs to deliver practical outcomes, not just promises. Double XP weekend ",
+    "url": "https://www.facebook.com/clearlyip/",
+    "pass": 3
+   },
+   {
+    "quote": "Double XP weekend is over. Clearly AI. | Kurt Benkert - Facebook Double XP weekend is over. Clearly AI. #nfl #memes #vikings Double XP weekend is over. Clearly AI.#nfl#memes#vikings",
+    "url": "https://www.facebook.com/100081865608591/videos/1113422101592146/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://clearly-ai.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://clearly-ai.com/demo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://clearly-ai.com/solutions/continuous-threat-modeling",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://clearly-ai.com/solutions/third-party-risk",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://clearly-ai.com/solutions/ai-agentic-security",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://clearly-ai.com/solutions/compliance",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://clearly-ai.com/solutions/product-security-assurance",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://clearly-ai.com/customer-stories/ericsson",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://clearly-ai.com/customer-stories/rivian",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://clearly-ai.com/customer-stories/hid-global",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://clearly-ai.com/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://clearly-ai.com/solutions/design-and-architecture-reviews",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://clearly-ai.com/solutions/compliance/cyber-resilience-act",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://clearly-ai.com/platform/quality",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://clearly-ai.com/platform/conversational-intake",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://clearly-ai.com/platform/security-intake",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jobs.ashbyhq.com/clearly-ai",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://clearly-ai.com/logos/clearlyai_logo.svg?dpl=dpl_8N7faQ6nrKjY2TKcWUfHWdUx2XnE",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://clearly-ai.com/logos/clearlyai_logo_all_white.svg?dpl=dpl_8N7faQ6nrKjY2TKcWUfHWdUx2XnE",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://clearly-ai.com/logos/logo-moveworks.png?dpl=dpl_8N7faQ6nrKjY2TKcWUfHWdUx2XnE",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://clearly-ai.com/logos/logo-moveworks.png?dpl=dpl_8N7faQ6nrKjY2TKcWUfHWdUx2XnE",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ai-hikari.com/ja/products/clearly",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000004.000176359.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://clearly.oversee.ai-hikari.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://clarity.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ai-hikari.com/ja/products/clearly",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ai-hikari.com/en/products/clearly",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.clearlyrated.ai/case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://c3.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.strikingly.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/640033-30",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/clearly-ai.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mandos.io/data/companies/clearly-ai",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/495906-67",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/makino777/n/n707467a5b016?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/junpin0/n/n567af2e2c7f3?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/fujoshimarke_lab/n/n2a1547a76b4d?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ItsClearlyAI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/FThooligan/status/2123274695357186115",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ycndanii/status/2127570918977438014",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/pisscupine/status/2126879669630755119",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/clearly-ai/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/emilycg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://hk.linkedin.com/company/clearly-local",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/clearly",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Its-Clearly-AI-61556331418860/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ClearlyWorld/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/clearlyip/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100081865608591/videos/1113422101592146/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/emilycg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ItsClearlyAI",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Clearly Ai 日本 導入",
+   "results": [
+    "https://ai-hikari.com/ja/products/clearly",
+    "https://clearly-ai.com/",
+    "https://prtimes.jp/main/html/rd/p/000000004.000176359.html",
+    "https://clearly.oversee.ai-hikari.com/",
+    "https://www.deloitte.com/jp/ja/services/consulting/research/generative-ai-survey.html",
+    "https://note.com/ai_labo26/n/nb6bdbf2c36a2",
+    "https://techblitz.com/startup-interview/cleerly/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Clearly Ai 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://clarity.ai/",
+    "https://www.clearize.co.jp/",
+    "https://www.getclarity.ai/",
+    "https://www.glean.com/jp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Clearly Ai Japan",
+   "results": [
+    "https://clearly-ai.com/",
+    "https://ai-hikari.com/ja/products/clearly",
+    "https://clearly-ai.com/platform",
+    "https://ai-hikari.com/en/products/clearly",
+    "https://www.linkedin.com/company/clearly-ai/",
+    "https://www.basisset.com/portfolio-companies/clearly-ai",
+    "https://huntscreens.com/ja/products/clearly-ai"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Clearly Ai manufacturing customer case study",
+   "results": [
+    "https://clearly-ai.com/customer-stories/hid-global",
+    "https://www.clearlyrated.ai/case-study",
+    "https://clearly-ai.com/case-study/hid-global",
+    "https://c3.ai/customers",
+    "https://aiformanufacturing.org/case-studies",
+    "https://www.sotatek.com/blogs/ai-and-machine-learning/ai-in-manufacturing-case-study/",
+    "https://insights.rstartec.com/eight-ai-case-studies-demonstrate-the-potential-of-ai-in-manufacturing"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Clearly Ai white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.strikingly.com/reseller-program",
+    "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://partner.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Clearly Ai founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/640033-30",
+    "https://getlatka.com/companies/clearly-ai.com",
+    "https://mandos.io/data/companies/clearly-ai",
+    "https://pitchbook.com/profiles/company/495906-67",
+    "https://prospeo.io/c/clearly-revenue",
+    "https://tracxn.com/d/companies/clearly/__wKHJdDUEfSoRlAqWcsGzwSXchDrMWV8mJcnzUFZS6Cg",
+    "https://compworth.com/company/clearly"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Clearly Ai",
+   "results": [
+    "https://note.com/makino777/n/n707467a5b016?hl=en",
+    "https://note.com/piftee/n/n45d3508ca6b1?hl=en",
+    "https://note.com/junpin0/n/n567af2e2c7f3?hl=en",
+    "https://note.com/fujoshimarke_lab/n/n2a1547a76b4d?hl=en",
+    "https://note.com/edwardcyber/n/n97192a0661a6?hl=en",
+    "https://note.com/akkiy_0707/n/n1b9a8037f85f?hl=en",
+    "https://note.com/supersonic_ai/n/nd6635cdea016?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Clearly Ai",
+   "results": [
+    "https://x.com/ItsClearlyAI",
+    "https://x.com/FThooligan/status/2123274695357186115",
+    "https://x.com/ycndanii/status/2127570918977438014",
+    "https://x.com/pisscupine/status/2126879669630755119",
+    "https://x.com/sighyam/status/2022971042617229550",
+    "https://x.com/KylieJaneKremer/status/2127120264718684497",
+    "https://x.com/AwardsWatchErik/status/2091627780064899308"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Clearly Ai",
+   "results": [
+    "https://www.linkedin.com/company/clearly-ai/",
+    "https://www.linkedin.com/in/emilycg",
+    "https://hk.linkedin.com/company/clearly-local",
+    "https://ca.linkedin.com/company/clearly",
+    "https://uk.linkedin.com/in/alex-tomlinson-70143b15",
+    "https://in.linkedin.com/company/clarity-ai",
+    "https://in.linkedin.com/company/clearly-blue-digital"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Clearly Ai",
+   "results": [
+    "https://www.facebook.com/p/Its-Clearly-AI-61556331418860/",
+    "https://www.facebook.com/ClearlyWorld/",
+    "https://www.facebook.com/clearlyip/",
+    "https://www.facebook.com/100081865608591/videos/1113422101592146/",
+    "https://www.facebook.com/Clearly.ca/",
+    "https://www.facebook.com/edmundtom.maciejewski/videos/clearly-ai-clearly-satire-just-a-joke-but-hits-home-justajoke-satire/1103468665783413/",
+    "https://www.facebook.com/Noplatedrew/videos/clearly-ai-who-does-stuff-like-this-/2183792535516447/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Clearly Ai note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://clearly-ai.com/",
+    "https://www.linkedin.com/in/emilycg",
+    "https://note.com/yuruhitori/n/n3f421fc65210",
+    "https://clearly-ai.com/product",
+    "https://note.com/claudeceo",
+    "https://www.crunchbase.com/person/emily-choi-greene"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Clearly Ai X 投稿",
+   "results": [
+    "https://x.com/ItsClearlyAI",
+    "https://clearly-ai.com/",
+    "https://clearly-ai.com/platform",
+    "https://www.clearly.sh/",
+    "https://www.learnaiclearly.com/",
+    "https://agihunt.info/p/1a1165a580524195f0624c5c765",
+    "https://www.clearai.tech/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式17頁／PDF・画像4件／外部36頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式17頁／PDF・画像4件／外部36頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式17頁／PDF・画像4件／外部36頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式17頁／PDF・画像4件／外部36頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式17頁／PDF・画像4件／外部36頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式17頁／PDF・画像4件／外部36頁・検索12回）"
+ }
+}

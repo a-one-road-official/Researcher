@@ -1,0 +1,925 @@
+{
+ "name": "有限会社茅野工業",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T08:07:27.232828+00:00",
+ "official_url": "http://www.chino-i.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒391-0001 長野県茅野市ちの２６６２－１ 電話・FAX TEL: 0266-72-6630 FAX: 0266-72-6699",
+    "url": "https://suwa.monozukuri.or.jp/hitowaza/02213/",
+    "pass": 3
+   },
+   {
+    "label": "所在地",
+    "value": "〒391-0001 長野県茅野市ちの２６６２－１",
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "pass": 3
+   },
+   {
+    "label": "住所",
+    "value": "〒391-0001 長野県茅野市ちの2692-4",
+    "url": "https://www.atengineer.com/pr/chino-i/company",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "小川　武彦 Takehiko OGAWA",
+    "url": "https://suwa.monozukuri.or.jp/hitowaza/02213/",
+    "pass": 3
+   },
+   {
+    "label": "代表者",
+    "value": "小川　武彦 Takehiko OGAWA",
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "pass": 3
+   },
+   {
+    "label": "代表メールアドレス",
+    "value": "ci@chino-i.co.jp",
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "12名",
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "に努めており、最近ではバサルトファイバーの取扱も始め新しい製品開発もしています",
+    "url": "http://www.chino-i.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "長年培った技術で様々なものを製品開発、研究しております",
+    "url": "http://www.chino-i.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計製作及びプレス加工、タップによる後加工、バサルトを使用した製品作製・販売、高機能塗料での後処理、ものづくり・コトづくり",
+    "url": "http://www.chino-i.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "産学連携で製品を10",
+    "url": "http://www.chino-i.co.jp/img/portfolio/SDGs%E9%81%94%E6%88%90%E3%81%AB%E5%90%91%E3%81%91%E3%81%9F%E5%AE%A3%E8%A8%80%E6%9B%B8.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "した製品を30アイテ",
+    "url": "http://www.chino-i.co.jp/img/portfolio/SDGs%E9%81%94%E6%88%90%E3%81%AB%E5%90%91%E3%81%91%E3%81%9F%E5%AE%A3%E8%A8%80%E6%9B%B8.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "玄武岩からできた繊維バサルト ファイバーの製品作",
+    "url": "http://www.chino-i.co.jp/img/chinopanfu.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "金型及各種プレス加工・バサルト繊維の製品製造",
+    "url": "http://www.chino-i.co.jp/img/chinopanfu.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "１．プレス金型設計・製品開発から量産まで、あらゆる市場の多品種小ロットや大量生産にも対応",
+    "url": "https://suwa.monozukuri.or.jp/hitowaza/02213/",
+    "pass": 3
+   },
+   {
+    "quote": "５．サーボプレスをはじめ各種能力のプレス機を有し、幅広い大きさの製品製造にご利用頂けます",
+    "url": "https://suwa.monozukuri.or.jp/hitowaza/02213/",
+    "pass": 3
+   },
+   {
+    "quote": "・自社独自製品販売サイト『茅野工業金属市場』でオリジナル商品も取り扱っております",
+    "url": "https://suwa.monozukuri.or.jp/hitowaza/02213/",
+    "pass": 3
+   },
+   {
+    "quote": "最終製品のパートナーとしても、ものづくりさせて頂きます",
+    "url": "https://suwa.monozukuri.or.jp/hitowaza/02213/",
+    "pass": 3
+   },
+   {
+    "quote": "曲げ箇所が多い、パンチが入り難い、素材のバネ特性等による寸法バラツキ、しかも少数“ちょっと手の掛かった製品”の一例です",
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "pass": 3
+   },
+   {
+    "quote": "製品の一部（比較的にタップ加工が多い製品ですが、他にサラ加工、カシメ加工、スポット溶接等の後加工まで可能です）",
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "pass": 3
+   },
+   {
+    "quote": "曲げ箇所が多い、パンチが入り難い、素材のバネ特性等で寸法がバラツクなど“ちょっと手の掛かった製品”の一例です",
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "pass": 3
+   },
+   {
+    "quote": "プレス関連製品（部品）を必要とする企業及び研究機関等",
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "pass": 3
+   },
+   {
+    "quote": "A１．プレス金型設計・製品開発から量産まで、あらゆる市場の多品種小ロットや大量生...",
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "pass": 3
+   },
+   {
+    "quote": "１．プレス金型設計・製品開発から量産まで、あらゆる市場の多品種小ロットや大量生産...",
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "pass": 3
+   },
+   {
+    "quote": "勿論、製品は、管理部門での検査器機により、出荷検査をして、お客様に敏速にお届けいたします",
+    "url": "https://www.atengineer.com/pr/chino-i/company",
+    "pass": 3
+   },
+   {
+    "quote": "独自システムの採用により過去の作業の履歴(不良など)が瞬時に確認でき、より良い製品をお約束します",
+    "url": "https://www.ipros.com/product/detail/2000343325/",
+    "pass": 3
+   },
+   {
+    "quote": "また玄武岩から出来たバサルトファイバーの取扱、製品開発も行っております",
+    "url": "https://www.ipros.com/product/detail/2000343325/",
+    "pass": 3
+   },
+   {
+    "quote": "プリプレグの作製や、最終製品の加工まで一貫してお任せいただけます",
+    "url": "https://www.ipros.com/product/detail/2000343325/",
+    "pass": 3
+   },
+   {
+    "quote": "■金型設計製作及びプレス加工・バサルトファイバー販売・加工・製品開発はじめ関連業務",
+    "url": "https://www.ipros.com/product/detail/2000343325/",
+    "pass": 3
+   },
+   {
+    "quote": "最近では、バサルトファイバーを利用した製品試作、カーボンファイバーを利用した成型品の取扱をしております",
+    "url": "https://www.ipros.com/product/detail/2000343325/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (5)",
+    "url": "https://www.ipros.com/product/detail/2000343325/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "加工材料はチタン、SUS、SK、焼き入れ鋼、(600HV程度)、銅、銅合金、アルミ、アルミ合金、積層材、ゴムからプラスチック等、厚さは普通鋼板でt6.0，SUSｔ４.0程度まで加工実績が有ります",
+    "url": "http://www.chino-i.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "バサルトファイバーを利用した樹脂成型の試作、量産受託受け入れも承ります",
+    "url": "http://www.chino-i.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂との複合材と し て、 また各部分の補強材と し て、",
+    "url": "http://www.chino-i.co.jp/img/chinopanfu.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "３．厚物プレス部品の高精度の抜き・曲げ加工及びチタン、ステンレスなど多様な材料へ対応",
+    "url": "https://suwa.monozukuri.or.jp/hitowaza/02213/",
+    "pass": 3
+   },
+   {
+    "quote": "その他に樹脂のインサート部品等、多岐に渡っている",
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "pass": 3
+   },
+   {
+    "quote": "様々な試作を協力会社と行っており、複合材を利用した自動車のフレーム作製実績、軽量コンテナ作製実績がございます",
+    "url": "https://www.ipros.com/product/detail/2000343325/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "１５トンから２００トンまでのプレス機と、ワイヤーカット、簡易治具等での試作から単型での集約的手作業が得意とします",
+    "url": "http://www.chino-i.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "企画設計での綿密な打ち合わせ～試作→量産型の設計製作→プレス(金型レス含む）加工→後処理(皿,タップ加工、溶接等→塗装、メッキ、熱処理等)まで一貫して受注が可能です",
+    "url": "http://www.chino-i.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "バサルトファイバーを利用した樹脂成型の試作、量産受託受け入れも承ります",
+    "url": "http://www.chino-i.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "手の掛かるもの、小ロット、特急品も応談致します",
+    "url": "http://www.chino-i.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "（金型・治工具・板金・試作・スポット溶接・バレル、メッキ、塗装等後処理・組み立て他）",
+    "url": "http://www.chino-i.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3アイテム製造販売,新規試作",
+    "url": "http://www.chino-i.co.jp/img/portfolio/SDGs%E9%81%94%E6%88%90%E3%81%AB%E5%90%91%E3%81%91%E3%81%9F%E5%AE%A3%E8%A8%80%E6%9B%B8.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "試作・量産・治工具・板金・スポット溶接・タップ",
+    "url": "http://www.chino-i.co.jp/img/chinopanfu.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "多品種・小ロットの厚物・曲げ複雑形状のプレス部品 | 有限会社茅野工業 Chino industry Inc. | NAGANOものづくり 諏訪圏企業ガイド",
+    "url": "https://suwa.monozukuri.or.jp/hitowaza/02213/",
+    "pass": 3
+   },
+   {
+    "quote": "多品種・小ロットの厚物・曲げ複雑形状のプレス部品",
+    "url": "https://suwa.monozukuri.or.jp/hitowaza/02213/",
+    "pass": 3
+   },
+   {
+    "quote": "１．プレス金型設計・製品開発から量産まで、あらゆる市場の多品種小ロットや大量生産にも対応",
+    "url": "https://suwa.monozukuri.or.jp/hitowaza/02213/",
+    "pass": 3
+   },
+   {
+    "quote": "15トンから200トンまで25台のプレス機により、小ロットでも独自システムで素早い対応が可能です",
+    "url": "https://suwa.monozukuri.or.jp/hitowaza/02213/",
+    "pass": 3
+   },
+   {
+    "quote": "順送型による大量生産ばかりでなく、単型による加工が得意で試作～金型設計製作、プレス加工、後処理等まで移管型にも応ずる、提案型職人集団は50年の節目に向かって邁進しております",
+    "url": "https://suwa.monozukuri.or.jp/hitowaza/02213/",
+    "pass": 3
+   },
+   {
+    "quote": "・15トンから200トンまで25台のプレス機により、小ロットでも独自システムで素早い対応が可能です",
+    "url": "https://suwa.monozukuri.or.jp/hitowaza/02213/",
+    "pass": 3
+   },
+   {
+    "quote": "・順送型による大量生産ばかりでなく、単型による加工が得意で試作～金型設計製作、プレス加工、後処理等まで移管型にも応じます",
+    "url": "https://suwa.monozukuri.or.jp/hitowaza/02213/",
+    "pass": 3
+   },
+   {
+    "quote": "昨今の主流であります、多品種・小ロットでの加工はお任せください",
+    "url": "https://suwa.monozukuri.or.jp/hitowaza/02213/",
+    "pass": 3
+   },
+   {
+    "quote": "プレス、金型、加工、治工具、絞り、曲、コイニング、バーリング、ワイヤーカット、順送、設計、板金、雪、長野県、諏訪、茅野、ちの、蓼科、工房、精密、除雪、環境、孔、皿、タップ、溶接、Press、chino、Dies、技術、小ロット、外注、組立",
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "pass": 3
+   },
+   {
+    "quote": "15トンから200トンまで25台のプレス機により、小ロットでも独自システムで素早い対応が可能です",
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "pass": 3
+   },
+   {
+    "quote": "順送型による大量生産ばかりでなく、単型による加工が得意で試作～金型設計製作、プレス加工、後処理等まで移管型にも応ずる、提案型職人集団は50年の節目に向かって邁進しております",
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "pass": 3
+   },
+   {
+    "quote": "プレスのイメージは大量生産ですが「多品種小ロット」や「困ったな、どうしようの解決」など、“ちょっと手の掛かる”ことに 当社独自のシステムでお応え致します",
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "pass": 3
+   },
+   {
+    "quote": "また、板物を主にワイヤーカットやベンダー、簡易型はじめ手作り等により商品の企画や試作段階より、素材選定やつくり込み方法等の提言も可能です",
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "pass": 3
+   },
+   {
+    "quote": "＊試作、金型設計製作、プレス加工、後処理迄の一環受注可能です",
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "pass": 3
+   },
+   {
+    "quote": "移管型、小ロット対応 新素材による脱炭素にも挑戦",
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "pass": 3
+   },
+   {
+    "quote": "A１．プレス金型設計・製品開発から量産まで、あらゆる市場の多品種小ロットや大量生...",
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "pass": 3
+   },
+   {
+    "quote": "多品種・小ロットの厚物・曲げ複雑形状のプレス部品",
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "pass": 3
+   },
+   {
+    "quote": "１．プレス金型設計・製品開発から量産まで、あらゆる市場の多品種小ロットや大量生産...",
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "pass": 3
+   },
+   {
+    "quote": "その他、スケヤーシャー、ベンダー等で、板金、試作にも答えられますよ",
+    "url": "https://www.atengineer.com/pr/chino-i/company",
+    "pass": 3
+   },
+   {
+    "quote": "での試作から単型での集約的手作業加工が得意で、後加工まで一貫して",
+    "url": "https://www.ipros.com/product/detail/2000343325/",
+    "pass": 3
+   },
+   {
+    "quote": "大量生産はもちろん、「多品種少量ロットのプレス加工」や“ちょっと手の",
+    "url": "https://www.ipros.com/product/detail/2000343325/",
+    "pass": 3
+   },
+   {
+    "quote": "(金型・治工具・板金・試作・スポット溶接・タップ・バレル、メッキ、",
+    "url": "https://www.ipros.com/product/detail/2000343325/",
+    "pass": 3
+   },
+   {
+    "quote": "最近では、バサルトファイバーを利用した製品試作、カーボンファイバーを利用した成型品の取扱をしております",
+    "url": "https://www.ipros.com/product/detail/2000343325/",
+    "pass": 3
+   },
+   {
+    "quote": "バサルトファイバーは各種素材販売から、成型試作を行っております",
+    "url": "https://www.ipros.com/product/detail/2000343325/",
+    "pass": 3
+   },
+   {
+    "quote": "様々な試作を協力会社と行っており、複合材を利用した自動車のフレーム作製実績、軽量コンテナ作製実績がございます",
+    "url": "https://www.ipros.com/product/detail/2000343325/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "１５トンから２００トンまでのプレス機と、ワイヤーカット、簡易治具等での試作から単型での集約的手作業が得意とします",
+    "url": "http://www.chino-i.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "企画設計での綿密な打ち合わせ～試作→量産型の設計製作→プレス(金型レス含む）加工→後処理(皿,タップ加工、溶接等→塗装、メッキ、熱処理等)まで一貫して受注が可能です",
+    "url": "http://www.chino-i.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "取引先はIT関連、 自動車関連、電機関連、物流関連、建築関連、医療機器関連等、多岐にわたっています",
+    "url": "http://www.chino-i.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計製作及びプレス加工、タップによる後加工、バサルトを使用した製品作製・販売、高機能塗料での後処理、ものづくり・コトづくり",
+    "url": "http://www.chino-i.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "（金型・治工具・板金・試作・スポット溶接・バレル、メッキ、塗装等後処理・組み立て他）",
+    "url": "http://www.chino-i.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "アイダ製150tプレス(専用ロボットライン)",
+    "url": "http://www.chino-i.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAMシステム＆CNCワイヤーカット、研削盤＆治具フライス盤 凡庸旋盤、コンターマシン他",
+    "url": "http://www.chino-i.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "1985年 金型分野内製化",
+    "url": "http://www.chino-i.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型及各種プレス加工・バサルト繊維の製品製造",
+    "url": "http://www.chino-i.co.jp/img/chinopanfu.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "1985年 金型分野内製化",
+    "url": "http://www.chino-i.co.jp/img/chinopanfu.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "1991年 ロボット・中型プレス導入",
+    "url": "http://www.chino-i.co.jp/img/chinopanfu.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "１．プレス金型設計・製品開発から量産まで、あらゆる市場の多品種小ロットや大量生産にも対応",
+    "url": "https://suwa.monozukuri.or.jp/hitowaza/02213/",
+    "pass": 3
+   },
+   {
+    "quote": "順送型による大量生産ばかりでなく、単型による加工が得意で試作～金型設計製作、プレス加工、後処理等まで移管型にも応ずる、提案型職人集団は50年の節目に向かって邁進しております",
+    "url": "https://suwa.monozukuri.or.jp/hitowaza/02213/",
+    "pass": 3
+   },
+   {
+    "quote": "・順送型による大量生産ばかりでなく、単型による加工が得意で試作～金型設計製作、プレス加工、後処理等まで移管型にも応じます",
+    "url": "https://suwa.monozukuri.or.jp/hitowaza/02213/",
+    "pass": 3
+   },
+   {
+    "quote": "従来の自動車、精密機器の他、医療や環境関連の分野ばかりでなく、航空、建設、土木等々、あらゆる分野に寄与します",
+    "url": "https://suwa.monozukuri.or.jp/hitowaza/02213/",
+    "pass": 3
+   },
+   {
+    "quote": "プレス、金型、加工、治工具、絞り、曲、コイニング、バーリング、ワイヤーカット、順送、設計、板金、雪、長野県、諏訪、茅野、ちの、蓼科、工房、精密、除雪、環境、孔、皿、タップ、溶接、Press、chino、Dies、技術、小ロット、外注、組立",
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "pass": 3
+   },
+   {
+    "quote": "順送型による大量生産ばかりでなく、単型による加工が得意で試作～金型設計製作、プレス加工、後処理等まで移管型にも応ずる、提案型職人集団は50年の節目に向かって邁進しております",
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "pass": 3
+   },
+   {
+    "quote": "金型及び各種プレス加工主体の業務で様々な分野に弊社のプレス部品が使用されており、業種も様々です",
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "pass": 3
+   },
+   {
+    "quote": "＊試作、金型設計製作、プレス加工、後処理迄の一環受注可能です",
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "pass": 3
+   },
+   {
+    "quote": "情報関連(半導体関連、カードリーダー、通信機器他)、精密機器(電池接点、各種接触片他)、自動車(ボディ内電磁部品、ベアリング部品、ミッション部品他)、電機、機械(モータ関連、各種端子類、駆動部品、カバー類)、マリンスポーツ、遊技、レジャー、セキュリティー部品及びシリンダーキーブランク、医療機器(金属部品使用箇所) 農業用機械",
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "pass": 3
+   },
+   {
+    "quote": "（教育、福祉、環境、医療関連分野興味あり）",
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "pass": 3
+   },
+   {
+    "quote": "A１．プレス金型設計・製品開発から量産まで、あらゆる市場の多品種小ロットや大量生...",
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "pass": 3
+   },
+   {
+    "quote": "１．プレス金型設計・製品開発から量産まで、あらゆる市場の多品種小ロットや大量生産...",
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "pass": 3
+   },
+   {
+    "quote": "200トン、150トン リンクプレスをはじめ各種プレスを取り揃え、付帯設備もロボット、NCレベラーフィード等により、品物に応じた最適な機種で加工致します",
+    "url": "https://www.atengineer.com/pr/chino-i/company",
+    "pass": 3
+   },
+   {
+    "quote": "金型部門も、CNCワイヤーカット他一通りの金型製作設備が揃っております",
+    "url": "https://www.atengineer.com/pr/chino-i/company",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社茅野工業は、金型設計製作及び、プレス加工はじめ、ものづくり・コトづくり全般業務を",
+    "url": "https://www.ipros.com/product/detail/2000343325/",
+    "pass": 3
+   },
+   {
+    "quote": "15トンから200トンまで25台のプレス機と、ワイヤーカット、簡易治具等",
+    "url": "https://www.ipros.com/product/detail/2000343325/",
+    "pass": 3
+   },
+   {
+    "quote": "■金型設計製作及びプレス加工・バサルトファイバー販売・加工・製品開発はじめ関連業務",
+    "url": "https://www.ipros.com/product/detail/2000343325/",
+    "pass": 3
+   },
+   {
+    "quote": "(金型・治工具・板金・試作・スポット溶接・タップ・バレル、メッキ、",
+    "url": "https://www.ipros.com/product/detail/2000343325/",
+    "pass": 3
+   },
+   {
+    "quote": "■研削盤&治具フライス盤、汎用旋盤、コンターマシン他",
+    "url": "https://www.ipros.com/product/detail/2000343325/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社茅野工業は、金型設計製作およびプレス加工はじめ関連業務を",
+    "url": "https://www.ipros.com/product/detail/2000343325/",
+    "pass": 3
+   },
+   {
+    "quote": "様々な試作を協力会社と行っており、複合材を利用した自動車のフレーム作製実績、軽量コンテナ作製実績がございます",
+    "url": "https://www.ipros.com/product/detail/2000343325/",
+    "pass": 3
+   },
+   {
+    "quote": "【自動車部品向け】技術伝承を動画マニュアルで｜熟練工の技を残す",
+    "url": "https://www.ipros.com/product/detail/2000343325/",
+    "pass": 3
+   },
+   {
+    "quote": "【自動車部品向け】安全教育・作業手順を動画に｜新人・外国人にも",
+    "url": "https://www.ipros.com/product/detail/2000343325/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "CAD/CAMシステム＆CNCワイヤーカット、研削盤＆治具フライス盤 凡庸旋盤、コンターマシン他",
+    "url": "http://www.chino-i.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "2000年 CAD/CAMシステム導入",
+    "url": "http://www.chino-i.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAM システム＆CNC ワイヤーカット",
+    "url": "http://www.chino-i.co.jp/img/chinopanfu.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "2000年 CAD/CAMシステム導入",
+    "url": "http://www.chino-i.co.jp/img/chinopanfu.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "■CAD/CAMシステム&CNCワイヤーカット",
+    "url": "https://www.ipros.com/product/detail/2000343325/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "下記お問い合わせフォームまたはfacebook よりお願いします",
+    "url": "http://www.chino-i.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "mail. ci-kanri@chino-i.co.jp",
+    "url": "http://www.chino-i.co.jp/img/chinopanfu.pdf",
+    "pass": 2
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "有限会社茅野工業 | NAGANOものづくり 諏訪圏企業ガイド有限会社茅野工業 | 加工会社ナビものづくりネット茅野｜ (有)茅野工業有限会社茅野工業 会社案内 茅野工業 | イプロスものづくり茅野工業の製品・サービス一覧｜イプロスものづくり — 茅野工業＠「信州蓼科高原プレス工房」はプレス加工主体に「ものづくり」で諏訪地域と共創、共生を願って邁進中です 15トンから200トンまで25台のプレス機により、小ロットでも独自システムで素早い対応が可能です。「貴社のプレス工場」として気軽に使って下さい 順送型による大量生産ばかりでなく、単型による加工が得意で試作～金型設計製作、プレス加工、後処理等まで移管型にも応ずる、提案型職人集団は50年の節目に向かって邁進しております See full list on suwa.monozukuri.or.jp 金型及び各種プレス加工主体の業務で様々な分野に",
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社茅野工業 | 加工会社ナビ — バサルト繊維の取り扱いと、同素材を用いた樹脂成型の試作・量産受託も展開しています。 IT、自動車、電機、医療機器など幅広い業界向けに、小ロットや特殊加工にも柔軟に対応しています。",
+    "url": "https://eigyo-mfg.com/service/navi/company/Tc4YRTL2td5L",
+    "pass": 3
+   },
+   {
+    "quote": "ものづくりネット茅野｜ (有)茅野工業 — 15トンから200トン迄、サーボプレス機をはじめ各種プレス機25台により順送加工はもとより、単型加工が得意で小ロットでも独自システムの素早い対応で「貴社のプレス工場」として気軽に利用して頂けます。",
+    "url": "https://kougyou.chinoshi.jp/search/search.cgi?page=details&tn=2675",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社茅野工業 会社案内 茅野工業 | イプロスものづくり — Jan 25, 2021 · 有限会社茅野工業は、金型設計製作およびプレス加工はじめ関連業務を 行っている会社です。 最近では、バサルトファイバーを利用した製品試作、カーボンファイバーを利用した成型品の取扱をしております。",
+    "url": "https://mono.ipros.com/product/detail/2000582183/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社茅野工業 - 会社概要 — 有限会社茅野工業の事業概要 200トン、150トン リンクプレスをはじめ各種プレスを取り揃え、付帯設備もロボット、NCレベラーフィード等により、品物に応じた最適な機種で加工致します。",
+    "url": "https://www.atengineer.com/pr/chino-i/company",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社茅野工業 | NAGANOものづくり 諏訪圏企業ガイド有限会社茅野工業 事業紹介 茅野工業 | イプロス有限会社茅野工業の会社概要・製品情報 | Metoree有限会社茅野工業 事業紹介 茅野工業 | イプロスものづくり有限会社茅野工業 - Mitsuri — 茅野工業＠「信州蓼科高原プレス工房」はプレス加工主体に「ものづくり」で諏訪地域と共創、共生を願って邁進中です 15トンから200トンまで25台のプレス機により、小ロットでも独自システムで素早い対応が可能です。「貴社のプレス工場」として気軽に使って下さい 順送型による大量生産ばかりでなく、単型による加工が得意で試作～金型設計製作、プレス加工、後処理等まで移管型にも応ずる、提案型職人集団は50年の節目に向かって邁進しております See full list on suwa.monozukuri.or.jp 金型及び各種プレス加工主",
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社茅野工業 事業紹介 茅野工業 | イプロス — 有限会社茅野工業は、金型設計製作およびプレス加工はじめ関連業務を 行っている会社です。 最近では、バサルトファイバーを利用した製品試作、カーボンファイバーを利用した成型品の取扱をしております。",
+    "url": "https://www.ipros.com/product/detail/2000343325/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社茅野工業の会社概要・製品情報 | Metoree有限会社茅野工業 事業紹介 茅野工業 | イプロスものづくり有限会社茅野工業 - Mitsuri — 有限会社茅野工業は1971年に設立された長野県茅野市ちの2662-1に本社が所在する会社です。 スポット溶接、メッキ加工、プレス加工、タップ加工等を取り扱っています。 有限会社茅野工業の基本情報や取り扱い製品などの情報を掲載中です Jan 20, 2021 · 有限会社茅野工業は、金型設計製作およびプレス加工はじめ関連業務を 行っている会社です。 最近では、バサルトファイバーを利用した製品試作、カーボンファイバーを利用した成型品の取扱をしております。 事業内容 Business Overview 担当者からのPR Message from Representative 工場の強み Factory Strengths 対応可能な加工方法",
+    "url": "https://metoree.com/companies/46184/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社茅野工業 事業紹介 茅野工業 | イプロスものづくり — Jan 20, 2021 · 有限会社茅野工業は、金型設計製作およびプレス加工はじめ関連業務を 行っている会社です。 最近では、バサルトファイバーを利用した製品試作、カーボンファイバーを利用した成型品の取扱をしております。",
+    "url": "https://mono.ipros.com/product/detail/2000343325/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "有限会社茅野工業 (@chinoindustry) / X 事業用太陽光パネルを設置しましたがまったく効果がない。 かなりの額かかりましたが。 欺されたのでしょうか？ 中小企業を欺くとは。 30 有限会社茅野工業 @chinoindustry Jun 22, 2024",
+    "url": "https://x.com/chinoindustry",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社茅野工業 (@chinoindustry) / X May 7, 2020 · 事業用太陽光パネルを設置しましたがまったく効果がない。 かなりの額かかりましたが。 欺されたのでしょうか？ 中小企業を欺くとは。 30 有限会社茅野工業 @chinoindustry Jun 22, 2024",
+    "url": "https://x.com/chinoindustry",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "有限会社茅野工業 | Chino-shi Nagano - Facebook有限会社茅野工業 | Facebook有限会社茅野工業 | Facebook有限会社茅野工業 - プレス加工をメインの有限会社茅野工業 (Chino in...有限会社茅野工業 - 社員、お客様共々となりますが、快適に使用頂ける...有限会社茅野工業 Reels - Facebook有限会社茅野工業 - ご来場をお待ちしてます 弊社ブースは日本金属プ... Aug 22, 2026 · 有限会社茅野工業, Chino-shi. 106 followers · 5 were here. 金型及び各種プレス製品総合メーカー バサルト繊維取扱、製品作製 Dec 6, 2025 · 有限会社茅野工業, Chino-shi. 104 likes · 5 talking about this · 5 were here. 金型",
+    "url": "https://www.facebook.com/ChinoIndustry/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社茅野工業 | Facebook Dec 6, 2025 · 有限会社茅野工業, Chino-shi. 104 likes · 5 talking about this · 5 were here. 金型及び各種プレス製品総合メーカー バサルト繊維取扱、製品作製",
+    "url": "https://www.facebook.com/ChinoIndustry/posts/1426269949508481/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社茅野工業 - プレス加工をメインの有限会社茅野工業 (Chino in... Dec 31, 2024 · プレス加工をメインの有限会社茅野工業 (Chino inc.)は Challenge＆Ideaの頭文字でもある、CとIを プレス抜き後のスケルトンをイメージにデザイン化 「チャレンジとアイデアをモットーにより良い製品を より速く！",
+    "url": "https://www.facebook.com/ChinoIndustry/posts/プレス加工をメインの有限会社茅野工業chino-incはchallengeideaの頭文字でもあるcとiをプレス抜き後のスケルトンをイメージにデザイン化チャレン/1126528206149325/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社茅野工業 Reels - Facebook 有限会社茅野工業 Reels, Chino, Nagano. 68 likes · 5 were here. 金型及び各種プレス製品総合メーカー及びバサルト繊維取扱、製品作製、 . Watch the latest reel from 有限会社茅野工業 (ChinoIndustry)",
+    "url": "https://www.facebook.com/ChinoIndustry/reels/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "小川 武彦 - 有限会社茅野工業 - 取締役 | LinkedIn 有限会社茅野工業 - 取締役 · 職歴: 有限会社茅野工業 · 場所: 3910211。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで小川 武彦さんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/武彦-小川-629b6837b",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.chino-i.co.jp/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.chino-i.co.jp/img/portfolio/SDGs%E9%81%94%E6%88%90%E3%81%AB%E5%90%91%E3%81%91%E3%81%9F%E5%AE%A3%E8%A8%80%E6%9B%B8.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.chino-i.co.jp/img/chinopanfu.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.chino-i.co.jp/img/portfolio/basaltproduct.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://suwa.monozukuri.or.jp/hitowaza/02213/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eigyo-mfg.com/service/navi/company/Tc4YRTL2td5L",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/chino-i/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suwa.monozukuri.or.jp/detail/00037/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/product/detail/2000343325/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://makino-kg.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mino-in.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.makino-kogyo.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/chinoindustry",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ChinoIndustry/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ChinoIndustry/posts/1426269949508481/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ChinoIndustry/posts/プレス加工をメインの有限会社茅野工業chino-incはchallengeideaの頭文字でもあるcとiをプレス抜き後のスケルトンをイメージにデザイン化チャレン/1126528206149325/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ChinoIndustry/reels/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/武彦-小川-629b6837b",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/chinoindustry",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "茅野工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://suwa.monozukuri.or.jp/hitowaza/02213/",
+    "https://suwa.monozukuri.or.jp/detail/00037/",
+    "https://eigyo-mfg.com/service/navi/company/Tc4YRTL2td5L",
+    "https://kougyou.chinoshi.jp/search/search.cgi?page=details&tn=2675",
+    "https://mono.ipros.com/product/detail/2000582183/",
+    "https://mono.ipros.com/company/detail/2063011/category/",
+    "http://chino-i.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "茅野工業 会社概要 事業内容",
+   "results": [
+    "https://www.atengineer.com/pr/chino-i/company",
+    "https://suwa.monozukuri.or.jp/detail/00037/",
+    "https://www.ipros.com/product/detail/2000343325/",
+    "https://metoree.com/companies/46184/",
+    "https://mono.ipros.com/product/detail/2000343325/",
+    "https://app.mitsu-ri.net/pblc/profiles/T5KNY2C7R",
+    "http://chino-i.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "茅野工業 お問い合わせ メール",
+   "results": [
+    "https://makino-kg.co.jp/contact/",
+    "https://www.mino-in.co.jp/contact",
+    "http://www.makino-kogyo.jp/contact/",
+    "https://www.takano-mfg.com/contact.html",
+    "http://chino-i.co.jp/",
+    "https://mskcg.jp/form",
+    "http://www.matumura-industry.co.jp/mail.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 茅野工業",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/koheirobert",
+    "https://note.com/sankituushin/n/nf246bd4afe0f",
+    "https://note.com/dbcat/n/n60c1c4926a62",
+    "https://note.com/clipcorporation/n/n33e3f4368755",
+    "https://note.com/8peaksfamily/n/n0bc20549493f",
+    "https://note.com/urarireki/n/nd32390262fe3"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 茅野工業",
+   "results": [
+    "https://x.com/chinoindustry",
+    "https://x.com/chino_ori",
+    "https://x.com/shinobukayano",
+    "https://x.com/Koreanpo28",
+    "https://x.com/michihamono3331/status/2104430005161967840",
+    "https://x.com/humilliatedTina",
+    "https://x.com/semi_journal_jp/status/2033506384885813636"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 茅野工業",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 茅野工業",
+   "results": [
+    "https://www.facebook.com/ChinoIndustry/",
+    "https://www.facebook.com/ChinoIndustry/posts/1426269949508481/",
+    "https://www.facebook.com/ChinoIndustry/posts/プレス加工をメインの有限会社茅野工業chino-incはchallengeideaの頭文字でもあるcとiをプレス抜き後のスケルトンをイメージにデザイン化チャレン/1126528206149325/",
+    "https://www.facebook.com/ChinoIndustry/reels/",
+    "https://www.facebook.com/ChinoIndustry/posts/2288141731282590/",
+    "https://www.facebook.com/ChinoIndustry/posts/社員お客様共々となりますが快適に使用頂けるようトイレが新しくなりましたこれまでのトイレ室は工作室に繋いで拡張ですここは3世代目ワイヤカット放電加工機設置場所とな/1637439551724852/",
+    "https://www.facebook.com/ChinoIndustry/posts/ご来場をお待ちしてます弊社ブースは日本金属プレス工業会です/1212414734227338/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "茅野工業 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://compalyze.co.jp/company/3100002030180",
+    "https://suwa.monozukuri.or.jp/detail/00037/",
+    "https://jp.linkedin.com/in/武彦-小川-629b6837b",
+    "https://www.facebook.com/ChinoIndustry/posts/-今朝の信濃毎日新聞諏訪版社長載ってましたよ社員からline数日前の取材記事だ歳バレたぁ-まっ弊社を知って貰えればok仕事って楽しくなくちゃね/1776244379138997/",
+    "https://www.atengineer.com/pr/chino-i/company",
+    "http://chino-i.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "茅野工業 X 投稿",
+   "results": [
+    "https://x.com/chinoindustry",
+    "https://x.com/kayano_U_U",
+    "https://x.com/08thmsteam/status/2110953623761072361",
+    "https://x.com/kayanoai_0913/status/2125928369263181907",
+    "https://x.com/shinobukayano/status/2076239680807596120",
+    "https://x.com/WCBF1189/status/2126890520450580654",
+    "https://x.com/unendending/status/2116499720550158745"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像3件／外部16頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像3件／外部16頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像3件／外部16頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像3件／外部16頁・検索9回）"
+ }
+}

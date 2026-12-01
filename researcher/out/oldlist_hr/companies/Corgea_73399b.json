@@ -1,0 +1,1236 @@
+{
+ "name": "Corgea",
+ "aliases": [],
+ "context": "旧営業リスト｜Application Security｜状態なし",
+ "researched_at": "2026-12-01T07:36:18.120896+00:00",
+ "official_url": "https://corgea.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Corgea Q3 2026 product update: AI pentesting, triage governance, and 52 releases",
+    "url": "https://corgea.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PROVEN ON THE TOUGHEST OF CODEBASES",
+    "url": "https://corgea.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Catch risky code paths early and ship precise, review-ready fixes.",
+    "url": "https://corgea.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prioritize exploitable packages and upgrade safely.",
+    "url": "https://corgea.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Stop exposed keys before they spread.",
+    "url": "https://corgea.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prevent cloud misconfigurations before merge.",
+    "url": "https://corgea.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prioritize what attackers can actually reach",
+    "url": "https://corgea.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industry experts and customers share their experience with Corgea's approach to modern application security.",
+    "url": "https://corgea.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Corgea is one of the more exciting companies in application security as AI reshapes what is possible across detection, prioritization, and remediation.”",
+    "url": "https://corgea.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“This is why I am really excited about and impressed with Corgea AI code scanning capabilities, as it adds coverage for a blind spot which SAST and current security tooling can't overcome.”",
+    "url": "https://corgea.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fresh from the Corgea team across research advisories, learning guides, and product writing.",
+    "url": "https://corgea.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Secure the software inside your products and supply chain",
+    "url": "https://corgea.com/solutions/hardware-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Protect embedded, firmware, and operational software with reachability-aware risk and audit-ready supply chain visibility.",
+    "url": "https://corgea.com/solutions/hardware-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Security challenges across the product lifecycle",
+    "url": "https://corgea.com/solutions/hardware-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Products live for years",
+    "url": "https://corgea.com/solutions/hardware-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "SBOM generation and clear inventory let you answer 'what's in this product?' in seconds.",
+    "url": "https://corgea.com/solutions/hardware-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Prioritize reachable risk",
+    "url": "https://corgea.com/solutions/hardware-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Catch restricted licenses and risky components before they ship inside long-lived products.",
+    "url": "https://corgea.com/solutions/hardware-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Enforce license policy before components ship in products.",
+    "url": "https://corgea.com/solutions/hardware-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "How does Corgea prioritize dependency risk?",
+    "url": "https://corgea.com/solutions/hardware-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Corgea enforces approved and restricted license rules before problematic components spread further into long-lived products.",
+    "url": "https://corgea.com/solutions/hardware-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Review-ready remediation lets the engineers you already have close more risk across more code, no hiring required.",
+    "url": "https://corgea.com/solutions/cisos",
+    "pass": 1
+   },
+   {
+    "quote": "Exploitability-based prioritization",
+    "url": "https://corgea.com/solutions/security-engineers",
+    "pass": 1
+   },
+   {
+    "quote": "Right inside PRs and IDEs",
+    "url": "https://corgea.com/solutions/security-engineers",
+    "pass": 1
+   },
+   {
+    "quote": "Separate code, dependency, and IaC scanners make consistent triage and prioritization nearly impossible.",
+    "url": "https://corgea.com/solutions/security-engineers",
+    "pass": 1
+   },
+   {
+    "quote": "Why security usually feels like someone else's problem",
+    "url": "https://corgea.com/solutions/developers",
+    "pass": 1
+   },
+   {
+    "quote": "Secrets caught before they spread",
+    "url": "https://corgea.com/solutions/devops",
+    "pass": 1
+   },
+   {
+    "quote": "Container risk, prioritized",
+    "url": "https://corgea.com/solutions/devops",
+    "pass": 1
+   },
+   {
+    "quote": "Misconfigs reach production",
+    "url": "https://corgea.com/solutions/devops",
+    "pass": 1
+   },
+   {
+    "quote": "Guardrails that catch real problems and stay out of the happy path.",
+    "url": "https://corgea.com/solutions/devops",
+    "pass": 1
+   },
+   {
+    "quote": "Stop misconfigs at the PR",
+    "url": "https://corgea.com/solutions/devops",
+    "pass": 1
+   },
+   {
+    "quote": "IaC and cloud policy checks run during review, so risky infrastructure never makes it to production.",
+    "url": "https://corgea.com/solutions/devops",
+    "pass": 1
+   },
+   {
+    "quote": "Noisy image findings become a short, prioritized list that supports a clean go / no-go call.",
+    "url": "https://corgea.com/solutions/devops",
+    "pass": 1
+   },
+   {
+    "quote": "Stop misconfigurations before they become production incidents.",
+    "url": "https://corgea.com/solutions/devops",
+    "pass": 1
+   },
+   {
+    "quote": "Without secure-coding guidance, an agent happily reproduces the insecure patterns it learned from public code.",
+    "url": "https://corgea.com/solutions/agents",
+    "pass": 1
+   },
+   {
+    "quote": "Teams either slow agents down with manual gates or let unverified, AI-written code reach production.",
+    "url": "https://corgea.com/solutions/agents",
+    "pass": 1
+   },
+   {
+    "quote": "Catch vulnerabilities in AI-written code before they reach production.",
+    "url": "https://corgea.com/solutions/agents",
+    "pass": 1
+   },
+   {
+    "quote": "Corgea provides an MCP server that delivers secure-coding context and remediation to MCP-connected agents and tools, so agents can write and fix code more securely.",
+    "url": "https://corgea.com/solutions/agents",
+    "pass": 1
+   },
+   {
+    "quote": "Protect sensitive financial data, generate the evidence auditors expect, and keep velocity high with high-signal findings and trusted fixes.",
+    "url": "https://corgea.com/solutions/fintech-financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "Protects sensitive financial data",
+    "url": "https://corgea.com/solutions/fintech-financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "The pressure to ship features collides head-on with the need to keep regulated systems airtight.",
+    "url": "https://corgea.com/solutions/fintech-financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "Business-logic and reachability analysis prioritize the exploitable issues most likely to put customer data at risk.",
+    "url": "https://corgea.com/solutions/fintech-financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "Produce compliance evidence and SBOMs without manual effort.",
+    "url": "https://corgea.com/solutions/fintech-financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "AI AppSec for Enterprise SaaS | Corgea",
+    "url": "https://corgea.com/solutions/enterprise-saas",
+    "pass": 1
+   },
+   {
+    "quote": "Protect tenant data, prioritize exploitable risk across every service, and hand enterprise buyers the posture they demand.",
+    "url": "https://corgea.com/solutions/enterprise-saas",
+    "pass": 1
+   },
+   {
+    "quote": "Multi-tenant data protection",
+    "url": "https://corgea.com/solutions/enterprise-saas",
+    "pass": 1
+   },
+   {
+    "quote": "Exploitability-based prioritization",
+    "url": "https://corgea.com/solutions/enterprise-saas",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise buyers want proof of a mature program, and every gap adds weeks to procurement.",
+    "url": "https://corgea.com/solutions/enterprise-saas",
+    "pass": 1
+   },
+   {
+    "quote": "Services and engineers outpace security hires, and the coverage gap quietly widens.",
+    "url": "https://corgea.com/solutions/enterprise-saas",
+    "pass": 1
+   },
+   {
+    "quote": "Answer the questionnaire with proof",
+    "url": "https://corgea.com/solutions/enterprise-saas",
+    "pass": 1
+   },
+   {
+    "quote": "See how Corgea works for Enterprise SaaS",
+    "url": "https://corgea.com/solutions/enterprise-saas",
+    "pass": 1
+   },
+   {
+    "quote": "Move enterprise security reviews forward faster.",
+    "url": "https://corgea.com/solutions/enterprise-saas",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise SaaS questions teams ask before they buy",
+    "url": "https://corgea.com/solutions/enterprise-saas",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Corgea covers more than 20 languages and frameworks, which makes it practical to secure the many services in a modern SaaS platform.",
+    "url": "https://corgea.com/solutions/enterprise-saas",
+    "pass": 1
+   },
+   {
+    "quote": "Corgea gives teams high-signal findings, fast remediation, and unified reporting that demonstrate a mature AppSec program to enterprise buyers.",
+    "url": "https://corgea.com/solutions/enterprise-saas",
+    "pass": 1
+   },
+   {
+    "quote": "Protect patient and research data like lives depend on it",
+    "url": "https://corgea.com/solutions/healthcare-biotech",
+    "pass": 1
+   },
+   {
+    "quote": "Secure sensitive health systems, satisfy strict compliance, and close exploitable risk before it ever reaches production.",
+    "url": "https://corgea.com/solutions/healthcare-biotech",
+    "pass": 1
+   },
+   {
+    "quote": "Protects patient and research data",
+    "url": "https://corgea.com/solutions/healthcare-biotech",
+    "pass": 1
+   },
+   {
+    "quote": "Strict regulations demand rigorous, current evidence that manual processes struggle to keep up with.",
+    "url": "https://corgea.com/solutions/healthcare-biotech",
+    "pass": 1
+   },
+   {
+    "quote": "Business-logic and reachability analysis surface the exploitable flaws most likely to put protected data at risk.",
+    "url": "https://corgea.com/solutions/healthcare-biotech",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "scans every month - Trusted by thousands of devs",
+    "url": "https://corgea.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AI AppSec for Hardware & Manufacturing | Corgea",
+    "url": "https://corgea.com/solutions/hardware-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "For Hardware & Manufacturing",
+    "url": "https://corgea.com/solutions/hardware-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "scans every month - Trusted by thousands of devs",
+    "url": "https://corgea.com/solutions/hardware-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "See how Corgea works for Hardware & Manufacturing",
+    "url": "https://corgea.com/solutions/hardware-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Why hardware and manufacturing teams choose Corgea",
+    "url": "https://corgea.com/solutions/hardware-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Hardware & Manufacturing questions teams ask before they buy",
+    "url": "https://corgea.com/solutions/hardware-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "scans every month - Trusted by thousands of devs",
+    "url": "https://corgea.com/solutions/cisos",
+    "pass": 1
+   },
+   {
+    "quote": "scans every month - Trusted by thousands of devs",
+    "url": "https://corgea.com/solutions/security-engineers",
+    "pass": 1
+   },
+   {
+    "quote": "scans every month - Trusted by thousands of devs",
+    "url": "https://corgea.com/solutions/developers",
+    "pass": 1
+   },
+   {
+    "quote": "scans every month - Trusted by thousands of devs",
+    "url": "https://corgea.com/solutions/devops",
+    "pass": 1
+   },
+   {
+    "quote": "scans every month - Trusted by thousands of devs",
+    "url": "https://corgea.com/solutions/agents",
+    "pass": 1
+   },
+   {
+    "quote": "scans every month - Trusted by thousands of devs",
+    "url": "https://corgea.com/solutions/fintech-financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "scans every month - Trusted by thousands of devs",
+    "url": "https://corgea.com/solutions/enterprise-saas",
+    "pass": 1
+   },
+   {
+    "quote": "scans every month - Trusted by thousands of devs",
+    "url": "https://corgea.com/solutions/healthcare-biotech",
+    "pass": 1
+   },
+   {
+    "quote": "scans every month - Trusted by thousands of devs",
+    "url": "https://corgea.com/solutions/energy",
+    "pass": 1
+   },
+   {
+    "quote": "scans every month - Trusted by thousands of devs",
+    "url": "https://corgea.com/solutions/startups",
+    "pass": 1
+   },
+   {
+    "quote": "scans every month - Trusted by thousands of devs",
+    "url": "https://corgea.com/solutions/consumer-retail",
+    "pass": 1
+   },
+   {
+    "quote": "Hardware & Manufacturing",
+    "url": "https://corgea.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Corgea is supported by investors and operators with deep experience across security,",
+    "url": "https://corgea.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "scans every month - Trusted by thousands of devs",
+    "url": "https://corgea.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "epilot customer case study | Corgea",
+    "url": "https://corgea.com/customers/epilot",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Yes. Corgea focuses on exploitable risk and remediation outcomes, which gives security leaders a clearer narrative than raw finding counts.",
+    "url": "https://corgea.com/solutions/cisos",
+    "pass": 1
+   },
+   {
+    "quote": "Patient records and research data carry severe consequences if exposed, raising the stakes on every release.",
+    "url": "https://corgea.com/solutions/healthcare-biotech",
+    "pass": 1
+   },
+   {
+    "quote": "Software behind energy and infrastructure carries outsized consequences when an exploitable flaw slips through.",
+    "url": "https://corgea.com/solutions/energy",
+    "pass": 1
+   },
+   {
+    "quote": "Business-logic awareness finds the authorization and pricing issues that put customer data and revenue at risk.",
+    "url": "https://corgea.com/solutions/consumer-retail",
+    "pass": 1
+   },
+   {
+    "quote": "Corgea Revenue 2025: $440K Est.",
+    "url": "https://getlatka.com/companies/corgea.com",
+    "pass": 3
+   },
+   {
+    "quote": "Corgea has not published its revenue. GetLatka estimates it at about $440K a year (September 2025).",
+    "url": "https://getlatka.com/companies/corgea.com",
+    "pass": 3
+   },
+   {
+    "quote": "Corgea CEO, founders & employees",
+    "url": "https://getlatka.com/companies/corgea.com",
+    "pass": 3
+   },
+   {
+    "quote": "Ahmad Sadeddin founded Corgea in 2023 and runs it as CEO. Corgea had 4 employees (June 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/corgea.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is Corgea's revenue?",
+    "url": "https://getlatka.com/companies/corgea.com",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Corgea's revenue at about",
+    "url": "https://getlatka.com/companies/corgea.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Corgea have?",
+    "url": "https://getlatka.com/companies/corgea.com",
+    "pass": 3
+   },
+   {
+    "quote": "employees in June 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/corgea.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/corgea.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/corgea.com",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Get new advisories by email or plug the feed into your RSS reader.",
+    "url": "https://corgea.com/about",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "コーギア株式会社 | CORGEAR Co.Ltd",
+    "url": "https://www.corgear.co.jp/business",
+    "pass": 3
+   },
+   {
+    "quote": "コーギア株式会社 | CORGEAR Co.Ltd 読み込まれました",
+    "url": "https://www.corgear.co.jp/business",
+    "pass": 3
+   },
+   {
+    "quote": "国内で日本円ベースのステーブルコイン発行が進んでいく中で、ステーブルコインと車の両輪を成す、アセットのトークン化をご支援致します",
+    "url": "https://www.corgear.co.jp/business",
+    "pass": 3
+   },
+   {
+    "quote": "コーギア株式会社 | CORGEAR Co.Ltd",
+    "url": "https://www.corgear.co.jp/1",
+    "pass": 3
+   },
+   {
+    "quote": "コーギア株式会社 | CORGEAR Co.Ltd 読み込まれました",
+    "url": "https://www.corgear.co.jp/1",
+    "pass": 3
+   },
+   {
+    "quote": "新しい価値を生み続ける日本の新規事業開発部になる",
+    "url": "https://www.corgear.co.jp/1",
+    "pass": 3
+   },
+   {
+    "quote": "この繰り返しが日本そして世界を元気にして行く、という信念の元、web3を中心としたテクノロジーとエンターテインメントを活用したイノベーション創出に取り組みます",
+    "url": "https://www.corgear.co.jp/1",
+    "pass": 3
+   },
+   {
+    "quote": "帰国後も、グローバルなビジネス環境で挑戦しようと考えていましたが、変わらない日本社会の閉塞感に強い危機感を感じる一方、「日本社会のアップデートに貢献したい」という想いを持つようになり、色々な方々からご支援を頂くことで、CORGEARを設立しました",
+    "url": "https://www.corgear.co.jp/1",
+    "pass": 3
+   },
+   {
+    "quote": "多くの方と日本社会の未来を作るプロジェクトをご一緒できればと願っています",
+    "url": "https://www.corgear.co.jp/1",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Open Chain ブロックチェーンの社会実装と利活用",
+    "url": "https://www.corgear.co.jp/1",
+    "pass": 3
+   },
+   {
+    "quote": "第31回 CORGEAR Night～ゴールドから始まるRWA — NERO Chainが描くオンチェーン金融のかたち～｜CORGEAR / コーギア株式会社",
+    "url": "https://note.com/corgear/n/na0457e9ce7fa",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、NERO Chainが早い段階から日本市場に取り組んできた理由についても、「規制が厳しい市場で成立するものを作れば、長期的にはグローバルでも戦いやすい」という話がありました",
+    "url": "https://note.com/corgear/n/na0457e9ce7fa",
+    "pass": 3
+   },
+   {
+    "quote": "目指しているのは、オーストラリアと日本の間などで、ステーブルコインを使って価値を移動させること",
+    "url": "https://note.com/corgear/n/na0457e9ce7fa",
+    "pass": 3
+   },
+   {
+    "quote": "「なぜNERO Chainは日本市場を重視しているのか？」",
+    "url": "https://note.com/corgear/n/na0457e9ce7fa",
+    "pass": 3
+   },
+   {
+    "quote": "Web3において、日本は規制が厳しいと言われることも多い市場です",
+    "url": "https://note.com/corgear/n/na0457e9ce7fa",
+    "pass": 3
+   },
+   {
+    "quote": "それでもNERO Chainは創業初期から日本で活動してきました",
+    "url": "https://note.com/corgear/n/na0457e9ce7fa",
+    "pass": 3
+   },
+   {
+    "quote": "今はオーストラリアなどにも展開が広がっていますが、日本で積み上げてきた経験が、結果としてグローバル展開にもつながっているという話でした",
+    "url": "https://note.com/corgear/n/na0457e9ce7fa",
+    "pass": 3
+   },
+   {
+    "quote": "話題はNERO Chainが日本向けに展開する「NERO予想」にも広がりました",
+    "url": "https://note.com/corgear/n/na0457e9ce7fa",
+    "pass": 3
+   },
+   {
+    "quote": "日本では海外と同じ形でお金を直接賭ける予測市場を展開することは難しいため、ポイントを使って予想に参加する設計になっています",
+    "url": "https://note.com/corgear/n/na0457e9ce7fa",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "アプリケーションセキュリティプラットフォーム - Corgea — アプリケーションセキュリティプラットフォーム - Corgea Corgea https://corgea.com > ...",
+    "url": "https://corgea.com/ja",
+    "pass": 3
+   },
+   {
+    "quote": "BUSINESS事業内容 - コーギア株式会社 | CORGEAR Co.Ltd — BUSINESS事業内容 - コーギア株式会社 | CORGEAR Co.Ltd コーギア株式会社 https://www.corgear.co.jp > business",
+    "url": "https://www.corgear.co.jp/business",
+    "pass": 3
+   },
+   {
+    "quote": "Corgea | Application Security Platform — Corgea | Application Security Platform Corgea https://corgea.com",
+    "url": "https://corgea.com/",
+    "pass": 3
+   },
+   {
+    "quote": "スケジュールスキャン - Corgea Documentation — スケジュールスキャン - Corgea Documentation Corgea Documentation https://docs.corgea.app > 主な機能 > セキュリティスキャン",
+    "url": "https://docs.corgea.app/ja/scheduled-scans",
+    "pass": 3
+   },
+   {
+    "quote": "Realize Your Destination - コーギア株式会社 — Realize Your Destination - コーギア株式会社 コーギア株式会社 https://www.corgear.co.jp > ...",
+    "url": "https://www.corgear.co.jp/1",
+    "pass": 3
+   },
+   {
+    "quote": "トリアージの理由 - Corgea Documentation - Mintlify — トリアージの理由 - Corgea Documentation - Mintlify Corgea Documentation https://corgea.mintlify.app > ... > トリアージの理由",
+    "url": "https://corgea.mintlify.app/ja/triage_justifications",
+    "pass": 3
+   },
+   {
+    "quote": "epilot customer case study | Corgea — epilot customer case study | Corgea Corgea https://corgea.com > customers > epilot",
+    "url": "https://corgea.com/customers/epilot",
+    "pass": 3
+   },
+   {
+    "quote": "Corgea Revenue 2025: $440K Est. - GetLatka — Corgea Revenue 2025: $440K Est. - GetLatka GetLatka https://getlatka.com > corgea",
+    "url": "https://getlatka.com/companies/corgea.com",
+    "pass": 3
+   },
+   {
+    "quote": "Corgea - Crunchbase Company Profile & Funding — Corgea - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > corgea",
+    "url": "https://www.crunchbase.com/organization/corgea",
+    "pass": 3
+   },
+   {
+    "quote": "Corgea 2026 Company Profile: Valuation, Funding & Investors — Corgea 2026 Company Profile: Valuation, Funding & Investors PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/529110-73",
+    "pass": 3
+   },
+   {
+    "quote": "Corgea raises $2.5M in Seed funding - Dealroom.co — Corgea raises $2.5M in Seed funding - Dealroom.co Dealroom https://app.dealroom.co > news > feed",
+    "url": "https://app.dealroom.co/news/feed/corgea-raises-2-5m-in-seed-funding",
+    "pass": 3
+   },
+   {
+    "quote": "Newsroom: Press Coverage & Analyst Research - Corgea — Newsroom: Press Coverage & Analyst Research - Corgea Corgea https://corgea.com > newsroom",
+    "url": "https://corgea.com/newsroom",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "第31回 CORGEAR Night～ゴールドから始まるRWA - note 第31回 CORGEAR Night～ゴールドから始まるRWA - note note https://note.com > コンピュータ・IT > インターネットビジネス",
+    "url": "https://note.com/corgear/n/na0457e9ce7fa",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "第31回 CORGEAR Night～ゴールドから始まるRWA — NERO Chainが描くオンチェーン金融のかたち～｜CORGEAR / コーギア株式会社",
+    "url": "https://note.com/corgear/n/na0457e9ce7fa",
+    "pass": 3
+   },
+   {
+    "quote": "第31回 CORGEAR Night～ゴールドから始まるRWA — NERO Chainが描くオンチェーン金融のかたち～",
+    "url": "https://note.com/corgear/n/na0457e9ce7fa",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、第31回 CORGEAR Nightのイベントレポートをお届けします。",
+    "url": "https://note.com/corgear/n/na0457e9ce7fa",
+    "pass": 3
+   },
+   {
+    "quote": "今回のゲストは、NERO Chain CBO 森園氏。",
+    "url": "https://note.com/corgear/n/na0457e9ce7fa",
+    "pass": 3
+   },
+   {
+    "quote": "「ゴールドから始まるRWA — NERO Chainが描くオンチェーン金融のかたち」。",
+    "url": "https://note.com/corgear/n/na0457e9ce7fa",
+    "pass": 3
+   },
+   {
+    "quote": "「RWA」という言葉を聞く機会は増えましたが、実際に何をオンチェーン化して、その先でどんな金融サービスを作るのか。",
+    "url": "https://note.com/corgear/n/na0457e9ce7fa",
+    "pass": 3
+   },
+   {
+    "quote": "今回はゴールド、GPU、水力発電、ステーブルコイン、予測市場と、一見バラバラに見えるテーマを通して、現実の価値をオンチェーンにつないだ先に何を作ろうとしているのかを聞いていきました。",
+    "url": "https://note.com/corgear/n/na0457e9ce7fa",
+    "pass": 3
+   },
+   {
+    "quote": "NERO Chainが目指しているのは、チェーンそのものを作ることではなく、その上で実際に使われるオンチェーン金融を作ること。",
+    "url": "https://note.com/corgear/n/na0457e9ce7fa",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Corgea | LinkedIn Corgea | LinkedIn LinkedIn https://www.linkedin.com > corgea",
+    "url": "https://www.linkedin.com/company/corgea",
+    "pass": 3
+   },
+   {
+    "quote": "Ahmad Sadeddin - CEO - Corgea - Ship code, not vulnerabilities Ahmad Sadeddin - CEO - Corgea - Ship code, not vulnerabilities LinkedIn https://www.linkedin.com > asadeddin",
+    "url": "https://www.linkedin.com/in/asadeddin",
+    "pass": 3
+   },
+   {
+    "quote": "Demo of Corgea in GitHub - LinkedIn Demo of Corgea in GitHub - LinkedIn LinkedIn https://www.linkedin.com > posts > corgea_demo-of-corg...",
+    "url": "https://www.linkedin.com/posts/corgea_demo-of-corgea-in-github-activity-7290110125841821696-VhWv",
+    "pass": 3
+   },
+   {
+    "quote": "Ahmad Sadeddin - Corgea - LinkedIn Ahmad Sadeddin - Corgea - LinkedIn LinkedIn https://www.linkedin.com > posts > as...",
+    "url": "https://www.linkedin.com/posts/asadeddin_were-launching-code-quality-reviews-activity-7434286693094141953-lokc",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Corgea (YC S23) (@CorgeaInc) / Posts / X Sep 2, 2020 · We’re thrilled to share that Corgea has been recognized as the best SAST auto-fixing solution in the latest Actually Useful Product Guide for Q1 2025 from Latio Tech! 🎉",
+    "url": "https://x.com/CorgeaInc",
+    "pass": 3
+   },
+   {
+    "quote": "Marysia (@corgea) / Posts / X Jan 27, 2010 · corgea Location: Olsztyn/Elbląg/Golub-Dobrzyń Website: http://corgea.deviantart.com Joined: Jan 27, 2010 5Posts 0Following 1Followers",
+    "url": "https://x.com/corgea",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://corgea.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corgea.com/solutions/hardware-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corgea.com/solutions/cisos",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corgea.com/solutions/security-engineers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corgea.com/solutions/developers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corgea.com/solutions/devops",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corgea.com/solutions/agents",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corgea.com/solutions/fintech-financial-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corgea.com/solutions/enterprise-saas",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corgea.com/solutions/healthcare-biotech",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corgea.com/solutions/energy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corgea.com/solutions/startups",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corgea.com/solutions/consumer-retail",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corgea.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corgea.com/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corgea.com/customers/epilot",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://corgea.com/customer-logos/zapier.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://corgea.com/customer-logos/epilot.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://corgea.com/customer-logos/yageo-group.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://corgea.com/customer-logos/speechlab.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.corgear.co.jp/business",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://kirifuda.io/bci/dashboard/onchain-finance-db/events/ev-7cfb1468",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://weavai.app/blog/ja/2026/05/01/2026%E5%B9%B4snyk%E4%BB%A3%E6%9B%BF%E6%A1%8810%E9%81%B8%EF%BC%9Adevsecops%E3%83%84%E3%83%BC%E3%83%AB%E6%AF%94%E8%BC%83/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.udc-synchro.co.jp/partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koaglobal.com/corporate/offices/distributors1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ftsafe.co.jp/contactpartners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rpc.ricoh.com/products/computing_distributors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.corgear.co.jp/business",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://docs.corgea.app/ja/scheduled-scans",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.corgear.co.jp/1",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://c3.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.darktrace.com/blog/customer-case-study-leading-petrochemical-manufacturer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://orca.security/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.globaltechpartners.com.au/white-label-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://logix.in/white-label-partnership-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/corgea.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/corgea",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/529110-73",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://app.dealroom.co/news/feed/corgea-raises-2-5m-in-seed-funding",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/corgear/n/na0457e9ce7fa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/corgea",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/asadeddin",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/corgea_demo-of-corgea-in-github-activity-7290110125841821696-VhWv",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/asadeddin_were-launching-code-quality-reviews-activity-7434286693094141953-lokc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CorgeaInc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/corgea",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Corgea 日本 導入",
+   "results": [
+    "https://corgea.com/ja",
+    "https://www.corgear.co.jp/business",
+    "https://kirifuda.io/bci/dashboard/onchain-finance-db/events/ev-7cfb1468",
+    "https://weavai.app/blog/ja/2026/05/01/2026%E5%B9%B4snyk%E4%BB%A3%E6%9B%BF%E6%A1%8810%E9%81%B8%EF%BC%9Adevsecops%E3%83%84%E3%83%BC%E3%83%AB%E6%AF%94%E8%BC%83/",
+    "https://www.mordorintelligence.com/ja/industry-reports/middle-east-cybersecurity-market",
+    "https://weavai.app/blog/2026/05/01/corgea-review-2026/",
+    "https://www.linkedin.com/in/bassem-gouty",
+    "https://agriknowledge.affrc.go.jp/RN/2030820930.pdf",
+    "https://corgea.com/ja/solutions/developers",
+    "https://docs.corgea.app/ja/quickstart"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Corgea 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.udc-synchro.co.jp/partner",
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://ftsafe.co.jp/contactpartners/",
+    "https://rpc.ricoh.com/products/computing_distributors",
+    "https://tigereye.ai/partners/",
+    "https://kyodonewsprwire.jp/corp/partner/",
+    "https://www.souken.co.jp/products/authorized-distributor/",
+    "https://www.scskminori.co.jp/product/sales-partner-information/partner/",
+    "https://cornestech.co.jp/manufacturer",
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Corgea Japan",
+   "results": [
+    "https://corgea.com/",
+    "https://www.corgear.co.jp/business",
+    "https://docs.corgea.app/ja/scheduled-scans",
+    "https://www.corgear.co.jp/1",
+    "https://corgea.mintlify.app/ja/triage_justifications",
+    "https://corgea.com/about",
+    "https://corgea.softonic.jp/web",
+    "https://x.com/corgear_jp",
+    "https://docs.corgea.app/ja/api-reference/%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%B3/%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%82%92%E5%8F%96%E5%BE%97",
+    "https://ja.wikipedia.org/wiki/コレガ"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Corgea manufacturing customer case study",
+   "results": [
+    "https://corgea.com/customers/epilot",
+    "https://c3.ai/customers",
+    "https://www.darktrace.com/blog/customer-case-study-leading-petrochemical-manufacturer",
+    "https://orca.security/resources/case-studies/",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://www.prnewswire.com/news-releases/corgea-launches-blast-transforming-cybersecurity-with-ai-driven-code-security-platform-302416100.html",
+    "https://www.netdata.cloud/case-studies/manufacturing/food-ingredients-manufacturer/",
+    "https://safetychain.com/resources/case-studies",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://corgea.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Corgea white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.globaltechpartners.com.au/white-label-program",
+    "https://corgea.com/",
+    "https://logix.in/white-label-partnership-program/",
+    "https://go-safe.ai/blog/the-best-cyber-security-to-white-label/",
+    "https://journeybee.io/resources/top-100-reseller-programs",
+    "https://wolfbot.ai/partners",
+    "https://cyberaware.com/partner-program",
+    "https://elioplus.com/white-label/vendors/compliance",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Corgea founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/corgea.com",
+    "https://www.crunchbase.com/organization/corgea",
+    "https://pitchbook.com/profiles/company/529110-73",
+    "https://app.dealroom.co/news/feed/corgea-raises-2-5m-in-seed-funding",
+    "https://corgea.com/newsroom",
+    "https://gaps.com/cybersecurity/",
+    "https://fintech.global/2024/11/08/ai-driven-cybersecurity-startup-corgea-raises-2-6m-in-seed-round/",
+    "https://tracxn.com/d/companies/corgea/__tVQirgzDI_eIN0Zq7fdekvn3I3tsmMsbQOKauIkqRvI/funding-and-investors",
+    "https://growjo.com/",
+    "https://www.thecompanycheck.com/company/b/corgea/zee9ht4qzhm01ik65"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com Corgea",
+   "results": [
+    "https://note.com/good_cosmos169/n/n5be98524bdca",
+    "https://note.com/zephel01/n/n7019ed2d0e1d",
+    "https://note.com/good_cosmos169/n/n5be98524bdca?hl=ko",
+    "https://note.com/corgear/n/na0457e9ce7fa",
+    "https://note.com/lucid_lily5988/n/neef99def8a1f",
+    "https://note.com/joc_official/n/n3a929dbd3e8c",
+    "https://note.com/h_a_t_a_r_a_k_e/n/n6621d03322ea",
+    "https://note.com/corgear/n/n9acea397ec2a",
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com Corgea",
+   "results": [
+    "https://x.com/AppSecPodcast",
+    "https://x.com/AndreGironda/status/2127425774001217783",
+    "https://x.com/AndreGironda",
+    "https://x.com/h_a_t_a_r_a_k_e/status/2122832345346793660",
+    "https://x.com/rst_cloud",
+    "https://x.com/Sujeet/status/2122861912878989343",
+    "https://x.com/rst_cloud/status/2127068726482632996",
+    "https://x.com/ScalingDevTools",
+    "https://x.com/h_a_t_a_r_a_k_e/status/2123058900727717920",
+    "https://x.com/owasp/status/2118402089827070021"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com Corgea",
+   "results": [
+    "https://www.linkedin.com/company/corgea",
+    "https://www.linkedin.com/in/asadeddin",
+    "https://www.linkedin.com/posts/corgea_demo-of-corgea-in-github-activity-7290110125841821696-VhWv",
+    "https://www.linkedin.com/posts/asadeddin_were-launching-code-quality-reviews-activity-7434286693094141953-lokc",
+    "https://www.linkedin.com/in/allenjanian",
+    "https://www.linkedin.com/posts/application-security-podcast_corgea-application-security-platform-activity-7500991276893249536-HU4f",
+    "https://jo.linkedin.com/in/ibrahim-rahhal",
+    "https://ca.linkedin.com/in/informationsecuritymanager",
+    "https://www.linkedin.com/posts/abu-dhabi-islamic-bank_adib-uae-cybersecurity-innovation-challenge-activity-7405156899802968064-YdRr",
+    "https://es.linkedin.com/in/jgv"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Corgea",
+   "results": [
+    "https://www.facebook.com/ExpressComputerOnline/posts/coforge-expands-nuuron-with-ai-led-vulnerability-remediation-technews-technology/1839681824830615/",
+    "https://www.facebook.com/AIForDevs/",
+    "https://www.facebook.com/csacloudfiles/posts/is-your-security-solution-frontier-readysubmit-to-pitchapalooza-2026-and-show-ho/1534478128720495/",
+    "https://www.facebook.com/schooldistrictofleecounty/videos/nihal-gelli-has-won-the-2026-lee-county-spelling-bee-he-will-represent-lee-count/1603696377371338/",
+    "https://www.facebook.com/groups/vegsocsg/posts/10165108546098864/",
+    "https://www.facebook.com/YagaBurundi/videos/-ku-bwawe-kworosha-umutima-yoba-imwe-mu-nzira-yo-gutorera-inyishu-amatati-yamato/699999536225332/",
+    "https://www.facebook.com/groups/213301817255080/posts/1794439705807942/",
+    "https://www.facebook.com/propellerincme/",
+    "https://www.facebook.com/BGGateway/videos/prepare-for-alien-invasion-game-phases-explained/1722747615379020/",
+    "https://www.facebook.com/coreliane.corega/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Corgea note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://note.com/sadaaki",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.jp/n/ncc37a1d4aa0b",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://note.com/pico_shacho",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://www.youtube.com/watch?v=xPafg3yYObE",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Corgea X 投稿",
+   "results": [
+    "https://x.com/CorgeaInc",
+    "https://x.com/corgea",
+    "https://corgea.com/",
+    "https://corgea.com/blog",
+    "https://corgea.com/research",
+    "https://x.com/Pembroke__Corgi",
+    "https://x.com/Corgi_Terrier/status/2116691601573699733"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式16頁／PDF・画像4件／外部27頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式16頁／PDF・画像4件／外部27頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式16頁／PDF・画像4件／外部27頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式16頁／PDF・画像4件／外部27頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式16頁／PDF・画像4件／外部27頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式16頁／PDF・画像4件／外部27頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式16頁／PDF・画像4件／外部27頁・検索12回）"
+ }
+}

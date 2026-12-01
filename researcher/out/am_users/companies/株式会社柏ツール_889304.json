@@ -1,0 +1,505 @@
+{
+ "name": "株式会社柏ツール",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T07:35:10.118124+00:00",
+ "official_url": "http://www.kashiwatool.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒370-1201　群馬県高崎市倉賀野町2987-3 TEL：027-347-1301(代)　FAX：027-347-1306",
+    "url": "https://kashiwatool.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒370-1201 群馬県高崎市倉賀野町2987-3",
+    "url": "https://www.atengineer.com/pr/kashiwatool/company",
+    "pass": 3
+   },
+   {
+    "label": "所在地",
+    "value": "高崎市倉賀野町2987-3",
+    "url": "https://www.takasakicci.or.jp/monozukuri/company/21/",
+    "pass": 3
+   },
+   {
+    "label": "住所",
+    "value": "群馬県高崎市問屋町2-7-8 Web：",
+    "url": "https://www.takasakicci.or.jp/monozukuri/company/21/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表",
+    "value": "上原 正行",
+    "url": "https://kashiwatool.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表者名",
+    "value": "上原　健嗣",
+    "url": "https://www.atengineer.com/pr/kashiwatool/company",
+    "pass": 3
+   },
+   {
+    "label": "代表者",
+    "value": "上原 正行",
+    "url": "https://www.takasakicci.or.jp/monozukuri/company/21/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業案内",
+    "value": "産業用切削工具の製造販売 生産財（工作機械・機械工具・省力機器）の販売",
+    "url": "https://kashiwatool.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "20名",
+    "url": "https://mono.ipros.com/company/detail/326275/",
+    "pass": 3
+   },
+   {
+    "label": "従業員",
+    "value": "31名",
+    "url": "https://www.takasakicci.or.jp/monozukuri/company/21/",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "守秘義務契約により不掲載 (順不同・敬称略) ※守秘義務契約により不掲載",
+    "url": "https://mono.ipros.com/company/detail/326275/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "信頼され、心から満足していただける製品をご提供させていただきたい",
+    "url": "https://kashiwatool.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "これからもずっと「ものづくり」現場の繁栄のため、単なる製品の販売にとどまらず、工具製造との連動を計り、お客様のご要望にお応えできるようご提案を続けて参ります",
+    "url": "https://kashiwatool.co.jp/works/",
+    "pass": 1
+   },
+   {
+    "quote": "「ロー付バイト」からスタートして「インサート交換式工具」までの時代の返還と共に変化に対応し今日まで培ってきた「切削工具製造」によるノウハウを「製品」に変えて提供させて頂いています",
+    "url": "https://kashiwatool.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "これからも「お役に立てる価値ある製品づくり」に努力して進んでゆきたいと考えています",
+    "url": "https://kashiwatool.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "部分加工だけではなく製品まで、社内にて全加工を行っております",
+    "url": "https://kashiwatool.co.jp/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(2)",
+    "url": "https://mono.ipros.com/company/detail/326275/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (2)",
+    "url": "https://mono.ipros.com/company/detail/326275/",
+    "pass": 3
+   },
+   {
+    "quote": "、製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/kashiwatool/company",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "「柔軟な発想」をモットーに、超硬工具業界をはじめとし、自動車・建機・金型・プラスチック・航空などあらゆる部品加工業の多くのお客様に確かな信頼をいただいてきました",
+    "url": "https://kashiwatool.co.jp/works/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車業界はじめ、建築機械業界、航空業界、エネルギー業界、半導体業界・・・ゴルフ場やスタジアムまで「刃具」という接点で結ばれたお客様の顔ぶれも本当に様々です",
+    "url": "https://kashiwatool.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "時にそれは特殊切削工具提案であり治具製作のサポートであり",
+    "url": "https://kashiwatool.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "治具は設計のセンスが大きく左右される商品の一つです",
+    "url": "https://kashiwatool.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "治具部品、部品加工",
+    "url": "https://mono.ipros.com/company/detail/326275/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "事業内容 - 株式 会社 柏ツール — 事業内容 - 株式 会社 柏ツール 株式会社 柏ツール https://kashiwatool.co.jp > works",
+    "url": "https://kashiwatool.co.jp/works/",
+    "pass": 3
+   },
+   {
+    "quote": "柏ツール | 企業 情報 | イプロスものづくり — 柏ツール | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 産業用機械",
+    "url": "https://mono.ipros.com/company/detail/326275/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 柏ツール - 会社概要 - engineer — 株式会社 柏ツール - 会社概要 - engineer atengineer.com https://www.atengineer.com > kashiwatool > company",
+    "url": "https://www.atengineer.com/pr/kashiwatool/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 柏ツール の 会社概要 ・製品情報 | Metoree — 株式会社 柏ツール の 会社概要 ・製品情報 | Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/47198/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社 柏ツール - 群馬県高崎市で産業用切削工具/関連機材 ... — 株式 会社 柏ツール - 群馬県高崎市で産業用切削工具/関連機材 ... 株式会社 柏ツール https://kashiwatool.co.jp",
+    "url": "https://kashiwatool.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 柏ツール — お問い合わせ - 株式会社 柏ツール 株式会社 柏ツール https://kashiwatool.co.jp > contact",
+    "url": "https://kashiwatool.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 柏ツール ｜ものづくり工業ビジネス交流会 — 株式会社 柏ツール ｜ものづくり工業ビジネス交流会 高崎商工会議所 https://www.takasakicci.or.jp > monozukuri > company",
+    "url": "https://www.takasakicci.or.jp/monozukuri/company/21/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 柏ツール の会社概要・製品情報 | Metoree — 株式会社 柏ツール の会社概要・製品情報 | Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/47198/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://kashiwatool.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kashiwatool.co.jp/works/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kashiwatool.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kashiwatool.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kashiwatool.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kashiwatool.co.jp/works/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kashiwatool.co.jp/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kashiwatool.co.jp/news/%E7%B5%8C%E5%96%B6%E9%9D%A9%E6%96%B0%E8%A8%88%E7%94%BB%E6%89%BF%E8%AA%8D%E4%BA%8B%E6%A5%AD%E3%81%AB%E8%AA%8D%E5%AE%9A%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kashiwatool.co.jp/terms-of-service/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://kashiwatool.co.jp/cms/wp-content/uploads/2018/06/pixta_18419217_M_resaize.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kashiwatool.co.jp/cms/wp-content/uploads/2020/01/c_head_products.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kashiwatool.co.jp/cms/wp-content/uploads/2018/06/products1-1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kashiwatool.co.jp/cms/wp-content/uploads/2018/06/products1-2-1.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kashiwatool.co.jp/works/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/326275/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/kashiwatool/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kashiwatool.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takasakicci.or.jp/monozukuri/company/21/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/47198/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "柏ツール 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.zen.co.jp/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://metoree.com/companies/47198/",
+    "https://jp.arrk.com/service/lvp/",
+    "http://www.plus-atlas.co.jp/trial.php",
+    "https://mono.ipros.com/company/detail/326275/category/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "柏ツール 会社概要 事業内容",
+   "results": [
+    "https://kashiwatool.co.jp/works/",
+    "https://mono.ipros.com/company/detail/326275/",
+    "https://www.atengineer.com/pr/kashiwatool/company",
+    "https://metoree.com/companies/47198/",
+    "https://kashiwatool.co.jp/",
+    "https://www.takasakicci.or.jp/monozukuri/company/21/",
+    "https://baseconnect.in/companies/304585cb-089c-4129-a395-14a83cb5265c",
+    "https://www.nikkan.co.jp/articles/view/498351",
+    "https://toolnavi.jp/machinenews/newslist/15-3",
+    "https://ja.nc-net.or.jp/company/47746/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "柏ツール お問い合わせ メール",
+   "results": [
+    "https://kashiwatool.co.jp/contact/",
+    "https://www.takasakicci.or.jp/monozukuri/company/21/",
+    "https://metoree.com/companies/47198/",
+    "https://www.bosch-professional.jp/jp/ja/service/after-sales-service/contact/",
+    "https://www.besttool.co.jp/contact",
+    "https://www.city.kashiwa.lg.jp/kohokocho/koho/tool/mail/index.html",
+    "https://greentool.jp/contact",
+    "https://www.bosch.co.jp/pt/contact/",
+    "https://ssl.attend.jp/e13122/contact/",
+    "https://mytool-co-jp.secure-web.jp/contact.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 柏ツール",
+   "results": [
+    "https://note.com/kashiwaguchi/n/n01db61ce5f53",
+    "https://note.com/homesickdesign/n/n3864d53ce7df",
+    "https://note.com/kashiwaguchi/n/n84c636d1913f",
+    "https://note.com/yosuke232/n/n45baf62f4a6c",
+    "https://note.com/mytool/n/n7300042acf65",
+    "https://note.com/jafanalysisroom/n/nc85a01f58aa3",
+    "https://note.com/kashiwaguchi/n/n49439c1e1304",
+    "https://note.com/kashiwashobho/n/n4ff25de2db40",
+    "https://note.com/science_arts/n/ncc8bc1fe7aa3",
+    "https://note.com/kashiwaguchi/n/n513836b955bb"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com 柏ツール",
+   "results": [
+    "https://x.com/actool_2go",
+    "https://x.com/tool_off/status/1346636187868430336",
+    "https://x.com/kashiwa_saiyou/status/2127231705987809711",
+    "https://x.com/actool_2go/status/1355390125677527043",
+    "https://x.com/kashiwa_3r/status/2076449024798765399",
+    "https://x.com/kashiwa_saiyou/status/2109475391748415693",
+    "https://x.com/Taito_Kashiwa/status/2060600087613735300",
+    "https://x.com/bic_kashiwa/status/2106278075663085951",
+    "https://x.com/actool_2go/status/1306850249105838081",
+    "https://x.com/Ricokawoff/status/2123303985033699576"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com 柏ツール",
+   "results": [
+    "https://jp.linkedin.com/in/brian-chen-21a586296/ja",
+    "https://jp.linkedin.com/jobs/view/%E3%82%B7%E3%83%95%E3%83%88%E3%82%A2%E3%82%B7%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%88-qkj3-at-amazon-4377561472",
+    "https://jp.linkedin.com/in/kayoko-osawa-3254b5200",
+    "https://jp.linkedin.com/in/kassy-kk",
+    "https://jp.linkedin.com/in/%E5%8C%A1%E5%8F%B2-%E5%85%AB%E9%87%8D%E6%9F%8F-820b961a3",
+    "https://jp.linkedin.com/in/%E7%BF%94%E5%A4%A7-%E6%9F%8F%E6%9C%AC-3b9055190",
+    "https://jp.linkedin.com/jobs/view/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%BC-at-surg-storage-co-ltd-4464837681",
+    "https://jp.linkedin.com/in/%E9%9C%8A%E7%85%A7-%E6%9F%8F%E5%A5%B3-573b17185",
+    "https://www.linkedin.com/company/xinobi-ai"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com 柏ツール",
+   "results": [
+    "https://www.facebook.com/MilwaukeeToolJP/posts/9%E6%9C%88%E3%81%AEred-express%E5%91%8A%E7%9F%A5%E6%9D%A5%E6%9C%88%E6%9C%80%E5%88%9D%E3%81%AF93%E5%9C%9F%E3%81%A7%E3%83%9F%E3%83%AB%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AD%E3%83%BC%E3%83%84%E3%83%BC%E3%83%AB%E5%8F%96%E6%89%B1%E8%B2%A9%E5%A3%B2%E5%BA%97%E3%82%B3%E3%83%BC%E3%83%8A%E3%83%B3%E3%83%97%E3%83%AD%E6%9F%8F%E6%9D%BE%E3%82%B1%E5%B4%8E%E5%BA%97%E3%81%A7%E3%81%9910001800%E3%83%9F%E3%83%AB%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AD%E3%83%BC%E3%83%84%E3%83%BC%E3%83%AB%E3%81%AE%E8%A3%BD%E5%93%81%E3%81%AF%E3%82%82%E3%81%A1%E3%82%8D%E3%82%93%E4%BA%BA/1176396586251288/?locale=ms_MY",
+    "https://www.facebook.com/actoolkashiwa/",
+    "https://www.facebook.com/FACTORY.GEAR/posts/9%E6%9C%88%E3%82%82red-express%E3%81%8C%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%83%AA%E3%83%BC%E3%82%AE%E3%82%A2%E3%81%AB%E3%82%84%E3%81%A3%E3%81%A6%E3%81%8F%E3%82%8B-%E3%83%9F%E3%83%AB%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AD%E3%83%BC%E3%83%84%E3%83%BC%E3%83%AB%E3%81%AE%E5%B0%82%E9%96%80%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95%E3%81%8C%E5%BA%97%E8%88%97%E3%81%B8%E5%87%BA%E5%BC%B5-%E6%B0%97%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6%E3%81%84%E3%81%9F%E3%81%82%E3%81%AE%E5%B7%A5%E5%85%B7%E3%82%92-%E5%AE%9F%E9%9A%9B%E3%81%AB%E8%A6%8B%E3%81%A6%E8%A7%A6%E3%81%A3%E3%81%A6%E8%A9%A6%E3%81%9B%E3%82%8B%E5%AE%9F%E6%BC%94/1494834792664308/",
+    "https://www.facebook.com/p/%E3%82%B1%E3%82%A2%E3%82%AB%E3%83%95%E3%82%A7%E3%81%8B%E3%81%97%E3%82%8F-100076435494565/",
+    "https://www.facebook.com/UTokyoKashiwaLibrary/photos/%E5%AD%A6%E5%86%85%E3%81%AE%E7%9A%86%E6%A7%98%E3%81%B8%E6%9F%8F%E5%9B%B3%E6%9B%B8%E9%A4%A8%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC11%E6%9C%88%E3%81%AE%E9%96%8B%E5%82%AC-%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6%E3%81%AB%E5%9C%A8%E7%B1%8D%E4%B8%AD%E3%81%AE%E6%96%B9%E3%81%A7%E3%81%82%E3%82%8C%E3%81%B0%E3%81%A9%E3%81%AA%E3%81%9F%E3%81%A7%E3%82%82%E3%81%94%E5%8F%82%E5%8A%A0%E3%81%84%E3%81%9F%E3%81%A0%E3%81%91%E3%81%BE%E3%81%99-%E3%81%8A%E6%99%82%E9%96%93%E3%81%AE%E3%81%82%E3%82%8B%E6%96%B9%E3%81%AF%E6%98%AF%E9%9D%9E%E3%81%94%E5%8F%82%E5%8A%A0%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84-111/1078240818890388/",
+    "https://www.facebook.com/SnapOnToolsSeki/",
+    "https://www.facebook.com/100075593211067/videos/%E6%96%B0%E8%A3%BD%E5%93%81%E5%85%A5%E8%8D%B7%E6%83%85%E5%A0%B1varivas%E3%83%84%E3%83%BC%E3%83%AB%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9%E3%81%8C%E5%85%A5%E8%8D%B7%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%82%B8%E3%82%B0%E3%82%84%E3%83%AB%E3%82%A2%E3%83%BC%E3%81%AA%E3%81%A9%E8%89%B2%E3%80%85%E5%85%A5%E3%82%8C%E3%82%8C%E3%81%A1%E3%82%83%E3%81%84%E3%81%BE%E3%81%99%EF%B8%8F%E3%81%A4%E3%82%8A%E5%85%B7%E3%81%AE%E3%83%96%E3%83%B3%E3%83%96%E3%83%B3%E6%9F%8F%E5%BA%97%E5%96%B6%E6%A5%AD%E6%99%82%E9%96%93-10002200%E5%8D%83%E8%91%89%E7%9C%8C%E6%9F%8F%E5%B8%82%E9%A2%A8%E6%97%A91-6/1134707552273853/",
+    "https://www.facebook.com/takahiro.seki.94/videos/%E4%BB%8A%E6%97%A5%E3%81%8B%E3%82%892%E6%97%A5%E9%96%93%E5%8D%83%E8%91%89%E3%83%84%E3%83%BC%E3%83%AB%E3%82%B7%E3%83%A7%E3%83%BC%E9%96%8B%E5%82%AC%E3%81%A7%E3%81%99-10910-11002100-%E5%8D%83%E8%91%89%E7%9C%8C%E9%95%B7%E7%94%9F%E9%83%A1%E9%95%B7%E6%9F%84%E7%94%BA%E5%B1%B1%E4%B9%8B%E9%83%B767-1-%E3%83%AD%E3%83%B3%E3%82%B0%E3%82%A6%E3%83%83%E3%83%89%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-snapon-snaponto/1182674799358497/",
+    "https://www.facebook.com/actoolkashiwa/posts/%E5%A3%8A%E3%82%8C%E3%81%9F%E5%B7%A5%E5%85%B7%E3%81%AF%E3%81%A9%E3%81%86%E3%81%97%E3%81%9F%E3%82%89%E3%81%84%E3%81%84%E3%81%AE%E5%A3%8A%E3%82%8C%E3%81%A6%E3%81%97%E3%81%BE%E3%81%A3%E3%81%9F%E5%B7%A5%E5%85%B7-%E3%81%A9%E3%81%86%E3%81%97%E3%81%9F%E3%82%89%E3%81%84%E3%81%84%E3%81%AE%E3%81%A8%E3%81%8A%E5%9B%B0%E3%82%8A%E3%81%AE%E6%96%B9%E3%81%84%E3%81%BE%E3%81%9B%E3%82%93%E3%81%8B%E5%87%A6%E5%88%86%E6%96%B9%E6%B3%95%E3%81%AE%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%A7%E3%81%99%E4%B8%8D%E7%87%83%E3%81%94%E3%81%BF%E3%81%AB%E5%87%BA%E3%81%99%E5%9F%BA%E6%9C%AC%E7%9A%84%E3%81%AB%E6%9C%89%E6%96%99%E3%81%A7%E4%BA%88%E7%B4%84%E3%82%92%E3%81%99%E3%82%8B%E5%BF%85%E8%A6%81%E3%81%AF%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%81%8C/936015022046768/",
+    "https://www.facebook.com/people/アクトツール柏店/100069148353925/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "柏ツール note 社長",
+   "results": [
+    "https://note.com/fuchifriend/n/nf0b3fa19c5d4",
+    "https://www.nikkan.co.jp/articles/view/498351",
+    "https://note.com/m_takanokura/n/nd47bf0b2f7f5",
+    "https://doda.jp/DodaFront/View/Company/j_id__10000146473/",
+    "https://x.com/sadaaki",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/kashiwaguchi",
+    "https://kashiwatool.co.jp/contact/",
+    "https://diamond.jp/articles/-/388572",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "柏ツール X 投稿",
+   "results": [
+    "https://lifrell-tech.com/950/",
+    "https://note.com/dx_ai_tools/n/nd831ea9143ab",
+    "https://x.com/gas93740656/status/1905757688241516665",
+    "https://idealump.com/service/stories-works/achievements/310",
+    "https://sananeblog.com/x-twitter-automation/",
+    "https://twitterapi.io/ja/tools",
+    "https://programming-zero.net/twitter-bot-with-image-manual/",
+    "https://zenn.dev/spacemarket/articles/9fbff59b801631",
+    "https://www.city.kashiwa.lg.jp/kohokocho/koho/tool/sns.html",
+    "https://kashiwatool.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部9頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部9頁・検索9回）"
+ }
+}

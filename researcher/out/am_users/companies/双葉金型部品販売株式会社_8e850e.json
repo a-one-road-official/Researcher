@@ -1,0 +1,575 @@
+{
+ "name": "双葉金型部品販売株式会社",
+ "aliases": [],
+ "context": "ipros_all:特注",
+ "researched_at": "2026-12-01T07:43:14.178410+00:00",
+ "official_url": "http://www.fkh-futaba.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表",
+    "value": "今井 英夫",
+    "url": "https://www.fkh-futaba.jp/companyoverview.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本所在地",
+    "value": "群馬県高崎市矢中町315-3 TEL 027-353-0067 FAX 027-353-0931 E-MAIL",
+    "url": "https://www.fkh-futaba.jp/companyoverview.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場",
+    "value": "群馬県高崎市柴崎町60番地5号",
+    "url": "https://www.fkh-futaba.jp/companyoverview.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "取扱品目",
+    "value": "プレス及びプラスチックの金型用標準及び特殊部品 特殊プレート・特殊ダイセット・金型治具・部品・工具",
+    "url": "https://www.fkh-futaba.jp/companyoverview.html",
+    "pass": 1
+   },
+   {
+    "label": "適格請求書発行事業者登録番号",
+    "value": "T2-0700-0100-8257",
+    "url": "https://www.fkh-futaba.jp/companyoverview.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "25名",
+    "url": "https://www.fkh-futaba.jp/companyoverview.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "“ 環境にやさしい製品とサービスの提供を目指して ”",
+    "url": "https://www.fkh-futaba.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "長年蓄積された技術力とノウハウで「高品質」な製品を提供します",
+    "url": "https://www.fkh-futaba.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "営業品目 | 金型部品の製造及び販売 双葉金型部品販売株式会社",
+    "url": "https://www.fkh-futaba.jp/businessline.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2076227/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様のニーズに応える高品質な製品とサービスを提供することを目指しています",
+    "url": "https://salesnow.jp/db/companies/jcbm0565a1fuua65",
+    "pass": 3
+   },
+   {
+    "quote": "双葉金型部品販売株式会社は機械系 / 製造（細分類: 金型製造、工具製造、金属製品製造）に関連する企業として掲載されています",
+    "url": "https://salesnow.jp/db/companies/jcbm0565a1fuua65",
+    "pass": 3
+   },
+   {
+    "quote": "双葉金型部品販売株式会社には金型部品製造事業、金型製品販売事業、測定器販売事業、治具製作事業などの事業タグが紐づいています",
+    "url": "https://salesnow.jp/db/companies/jcbm0565a1fuua65",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "他社では困難とされる特注品もおまかせください",
+    "url": "https://www.fkh-futaba.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "※ その他、特注ダイセットも承りますので、お気軽にお問い合せください",
+    "url": "https://www.fkh-futaba.jp/businessline.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "金型部品の製造及び販売 双葉金型部品販売株式会社",
+    "url": "https://www.fkh-futaba.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、プレス及びモールド金型の部品及び材料を販売しております",
+    "url": "https://www.fkh-futaba.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "双葉金型部品販売株式会社は三本柱を基本としています",
+    "url": "https://www.fkh-futaba.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 | 金型部品の製造及び販売 双葉金型部品販売株式会社",
+    "url": "https://www.fkh-futaba.jp/companyoverview.html",
+    "pass": 1
+   },
+   {
+    "quote": "プレス及びプラスチックの金型用標準及び特殊部品 特殊プレート・特殊ダイセット・金型治具・部品・工具",
+    "url": "https://www.fkh-futaba.jp/companyoverview.html",
+    "pass": 1
+   },
+   {
+    "quote": "会社沿革 | 金型部品の製造及び販売 双葉金型部品販売株式会社",
+    "url": "https://www.fkh-futaba.jp/companyhistory.html",
+    "pass": 1
+   },
+   {
+    "quote": "高崎市中居町3丁目29-11番地にて金型メーカーの双葉電子工業株式会社と金型標準及び特殊部品メーカー、株式会社サンセイの代理店として始める",
+    "url": "https://www.fkh-futaba.jp/companyhistory.html",
+    "pass": 1
+   },
+   {
+    "quote": "業務拡大に伴い機械加工と金型及び治具部品加工を協力会社を得て開始",
+    "url": "https://www.fkh-futaba.jp/companyhistory.html",
+    "pass": 1
+   },
+   {
+    "quote": "双葉金型部品販売株式会社を資本金1,000万円で法人設立",
+    "url": "https://www.fkh-futaba.jp/companyhistory.html",
+    "pass": 1
+   },
+   {
+    "quote": "社内設備をし、金型及び治具部品加工を社内製造に切り替える",
+    "url": "https://www.fkh-futaba.jp/companyhistory.html",
+    "pass": 1
+   },
+   {
+    "quote": "双葉金型部品販売株式会社を資本金2,000万円に増資",
+    "url": "https://www.fkh-futaba.jp/companyhistory.html",
+    "pass": 1
+   },
+   {
+    "quote": "営業品目 | 金型部品の製造及び販売 双葉金型部品販売株式会社",
+    "url": "https://www.fkh-futaba.jp/businessline.html",
+    "pass": 1
+   },
+   {
+    "quote": "主な設備 | 金型部品の製造及び販売 双葉金型部品販売株式会社",
+    "url": "https://www.fkh-futaba.jp/themainequipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "双葉金型部品販売のカタログ一覧 | イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2076227/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "双葉金型部品販売株式会社の会社概要・求人情報【2026年時点】| SalesNow DB",
+    "url": "https://salesnow.jp/db/companies/jcbm0565a1fuua65",
+    "pass": 3
+   },
+   {
+    "quote": "双葉金型部品販売株式会社の比較検討に使える企業情報",
+    "url": "https://salesnow.jp/db/companies/jcbm0565a1fuua65",
+    "pass": 3
+   },
+   {
+    "quote": "双葉金型部品販売株式会社の高崎市・金型製造・正社員規模（推定）17名に基づき、群馬県・機械系で近い規模の企業母数と比較検討に使える手がかりを整理しています",
+    "url": "https://salesnow.jp/db/companies/jcbm0565a1fuua65",
+    "pass": 3
+   },
+   {
+    "quote": "双葉金型部品販売株式会社の高崎市・金型製造・正社員規模（推定）17名と求人情報・ニュースの公開状況から、群馬県・機械系における採用活動・広報活動の動きを確認できます",
+    "url": "https://salesnow.jp/db/companies/jcbm0565a1fuua65",
+    "pass": 3
+   },
+   {
+    "quote": "双葉金型部品販売株式会社と比較しやすい企業群",
+    "url": "https://salesnow.jp/db/companies/jcbm0565a1fuua65",
+    "pass": 3
+   },
+   {
+    "quote": "双葉金型部品販売株式会社と近い企業を探すために、所在地・業界・小業界・規模など既存データで比較可能な切り口を整理しています",
+    "url": "https://salesnow.jp/db/companies/jcbm0565a1fuua65",
+    "pass": 3
+   },
+   {
+    "quote": "双葉金型部品販売株式会社の会社情報に関するよくある質問",
+    "url": "https://salesnow.jp/db/companies/jcbm0565a1fuua65",
+    "pass": 3
+   },
+   {
+    "quote": "双葉金型部品販売株式会社の正社員規模（推定）は？",
+    "url": "https://salesnow.jp/db/companies/jcbm0565a1fuua65",
+    "pass": 3
+   },
+   {
+    "quote": "双葉金型部品販売株式会社の正社員規模（推定）は17名です",
+    "url": "https://salesnow.jp/db/companies/jcbm0565a1fuua65",
+    "pass": 3
+   },
+   {
+    "quote": "双葉金型部品販売株式会社の登記所在地はどこですか？",
+    "url": "https://salesnow.jp/db/companies/jcbm0565a1fuua65",
+    "pass": 3
+   },
+   {
+    "quote": "双葉金型部品販売株式会社の登記所在地は群馬県高崎市矢中町３１５番地３です",
+    "url": "https://salesnow.jp/db/companies/jcbm0565a1fuua65",
+    "pass": 3
+   },
+   {
+    "quote": "双葉金型部品販売株式会社はいつ設立されましたか？",
+    "url": "https://salesnow.jp/db/companies/jcbm0565a1fuua65",
+    "pass": 3
+   },
+   {
+    "quote": "双葉金型部品販売株式会社は1984年8月に設立されました",
+    "url": "https://salesnow.jp/db/companies/jcbm0565a1fuua65",
+    "pass": 3
+   },
+   {
+    "quote": "双葉金型部品販売株式会社はどの業界に属していますか？",
+    "url": "https://salesnow.jp/db/companies/jcbm0565a1fuua65",
+    "pass": 3
+   },
+   {
+    "quote": "双葉金型部品販売株式会社は機械系 / 製造（細分類: 金型製造、工具製造、金属製品製造）に関連する企業として掲載されています",
+    "url": "https://salesnow.jp/db/companies/jcbm0565a1fuua65",
+    "pass": 3
+   },
+   {
+    "quote": "双葉金型部品販売株式会社に関連する事業タグは？",
+    "url": "https://salesnow.jp/db/companies/jcbm0565a1fuua65",
+    "pass": 3
+   },
+   {
+    "quote": "双葉金型部品販売株式会社には金型部品製造事業、金型製品販売事業、測定器販売事業、治具製作事業などの事業タグが紐づいています",
+    "url": "https://salesnow.jp/db/companies/jcbm0565a1fuua65",
+    "pass": 3
+   },
+   {
+    "quote": "双葉金型部品販売株式会社の求人情報はありますか？",
+    "url": "https://salesnow.jp/db/companies/jcbm0565a1fuua65",
+    "pass": 3
+   },
+   {
+    "quote": "双葉金型部品販売株式会社の公開求人情報として1件を確認できます",
+    "url": "https://salesnow.jp/db/companies/jcbm0565a1fuua65",
+    "pass": 3
+   },
+   {
+    "quote": "双葉金型部品販売株式会社についてAIに聞く",
+    "url": "https://salesnow.jp/db/companies/jcbm0565a1fuua65",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "ジグフライス盤 AM-103PV-D",
+    "url": "https://www.fkh-futaba.jp/themainequipment.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "営業品目 | 金型部品の製造及び販売 双葉金型部品販売株式会社 — 群馬県優良企業表彰を受賞しました 双葉金型部品販売株式会社 〒370-1203 群馬県高崎市矢中町315-3 TEL 027-353-0067 FAX 027-353-0931 E-MAIL",
+    "url": "https://www.fkh-futaba.jp/Businessline.html",
+    "pass": 3
+   },
+   {
+    "quote": "双葉金型部品販売のカタログ一覧 | イプロスものづくり — Dec 21, 2018 · 双葉金型部品販売のカタログ一覧です。 無料でダウンロードできます。 双葉金型部品販売は、環境にやさしい製品とサービスの提供を目指して双葉金型部品販売株式会社は、プレス及びモールド金型の部品及び材料を販売しております。",
+    "url": "https://mono.ipros.com/company/detail/2076227/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "金型部品の製造及び販売 双葉金型部品販売株式会社 — 金型部品の専門業者 当社は、プレス及びモールド金型の部品及び材料を販売しております。 特に特注関係が得意です。 社内でも機械設備をして、緊急品に対応しておりますのでお気軽にお問い合わせください。",
+    "url": "https://www.fkh-futaba.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 金型部品の製造及び販売 双葉金型部品販売株式会社会社概要 | 株式会社ステップ・株式会社双葉製作所会社情報 - 機構金具の製造販売 双葉コーポレーション株式会社双葉金型部品販売株式会社の会社概要・求人情報【2026年時点】| Sales...双葉金型部品販売株式会社（群馬県）の会社概要・役員 | Compalyze双葉金型部品販売株式会社 (群馬県高崎市/未上場)の評判・口コミ・イ... — 群馬県優良企業表彰を受賞しました 双葉金型部品販売株式会社 〒370-1203 群馬県高崎市矢中町315-3 TEL 027-353-0067 FAX 027-353-0931 E-MAIL アクセス 新潟空港から 車で約20分 JR新潟駅から 車で約30分 JR豊栄駅から 車で約10分 STEP 株式会社 ステップ TEL 025-257-4681FAX 025-257-4683 〒9",
+    "url": "https://www.fkh-futaba.jp/Companyoverview.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 - 機構金具の製造販売 双葉コーポレーション株式会社双葉金型部品販売株式会社の会社概要・求人情報【2026年時点】| Sales...双葉金型部品販売株式会社（群馬県）の会社概要・役員 | Compalyze双葉金型部品販売株式会社 (群馬県高崎市/未上場)の評判・口コミ・イ... — 『常にパイオニア精神を持ち、新しい商品開発にチャレンジする』 この2つを基本方針とし、産業機器業界をはじめ、医療機器、自動車・輸送機器、建設業界等に様々な機能部品を海外の安価で高品質なサプライヤーと共に開発・生産販売してまいりました。 Nov 9, 2026 · 双葉金型部品販売株式会社の会社概要・法人情報。 求人情報も確認できます。 所在地は群馬県高崎市、正社員規模（推定）は約17名。 SalesNow DBで企業データを無料で確認。 事業概要 双葉金型部品販売株式会社は、プレス金型およびモール",
+    "url": "https://www.futabakinzoku.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "双葉金型部品販売株式会社の会社概要・求人情報【2026年時点】| Sales... — Nov 9, 2026 · 双葉金型部品販売株式会社の会社概要・法人情報。 求人情報も確認できます。 所在地は群馬県高崎市、正社員規模（推定）は約17名。 SalesNow DBで企業データを無料で確認。",
+    "url": "https://salesnow.jp/db/companies/jcbm0565a1fuua65",
+    "pass": 3
+   },
+   {
+    "quote": "双葉金型部品販売株式会社（群馬県）の会社概要・役員 | Compalyze — 事業概要 双葉金型部品販売株式会社は、プレス金型およびモールド金型に使用される部品と材料の製造・販売を専門とする企業です。 特に、顧客の多様なニーズに応える特注品の製造を得意としており、社内設備を活用した緊急対応体制を構築しています。",
+    "url": "https://compalyze.co.jp/company/2070001008257",
+    "pass": 3
+   },
+   {
+    "quote": "双葉金型部品販売株式会社 (群馬県高崎市/未上場)の評判・口コミ・イ... — プレス金型及びモールド金型の部品の販売。 社内でも機械設備をして部品等の製作をしております。 双葉金型部品販売株式会社の特徴は、金型部品の製造と販売を専門とする企業で、特注品において高い技術力を誇ります。",
+    "url": "https://houjin.goo.to/corporations/2070001008257",
+    "pass": 3
+   },
+   {
+    "quote": "所在地 | 金型部品の製造及び販売 双葉金型部品販売株式会社 — 群馬県優良企業表彰を受賞しました 双葉金型部品販売株式会社 〒370-1203 群馬県高崎市矢中町315-3 TEL 027-353-0067 FAX 027-353-0931 E-MAIL",
+    "url": "https://www.fkh-futaba.jp/Access.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "双葉金型部品販売株式会社 - Facebook 双葉金型部品販売株式会社",
+    "url": "https://www.facebook.com/双葉金型部品販売株式会社-193437047464097/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.fkh-futaba.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fkh-futaba.jp/companyoverview.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fkh-futaba.jp/companyhistory.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fkh-futaba.jp/businessline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fkh-futaba.jp/themainequipment.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.fkh-futaba.jp/pdf/ssmigaki.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.fkh-futaba.jp/pdf/ss.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.fkh-futaba.jp/pdf/sc.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.fkh-futaba.jp/pdf/sk.sks.skd.dc.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://morpha.co.jp/work/precision/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2076227/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.futabakinzoku.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://salesnow.jp/db/companies/jcbm0565a1fuua65",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://futaba-corp.biz/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/双葉金型部品販売株式会社-193437047464097/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "双葉金型部品販売 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.fkh-futaba.jp/Businessline.html",
+    "https://morpha.co.jp/work/precision/",
+    "https://mono.ipros.com/company/detail/2076227/catalog/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.fkh-futaba.jp/",
+    "https://www.futaba.co.jp/product/precision/components",
+    "https://www.futaba.co.jp/product/precision/components/mold"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "双葉金型部品販売 会社概要 事業内容",
+   "results": [
+    "https://www.fkh-futaba.jp/Companyoverview.html",
+    "https://www.futabakinzoku.co.jp/company/",
+    "https://salesnow.jp/db/companies/jcbm0565a1fuua65",
+    "https://compalyze.co.jp/company/2070001008257",
+    "https://houjin.goo.to/corporations/2070001008257",
+    "https://www.fkh-futaba.jp/",
+    "https://www.step-futaba.co.jp/company"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "双葉金型部品販売 お問い合わせ メール",
+   "results": [
+    "https://www.fkh-futaba.jp/",
+    "https://futaba-corp.biz/contact/",
+    "https://www.fkh-futaba.jp/Access.html",
+    "https://www.futaba.co.jp/inquiry",
+    "https://www.futaba.co.jp/product/precision/contact",
+    "https://futaba-t.jp/content/mform?pt=1",
+    "https://www.futabakinzoku.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 双葉金型部品販売",
+   "results": [
+    "https://note.com/user230154/n/n74f7081a204b",
+    "https://note.com/user230154/n/ne9c11b1ee931",
+    "https://note.com/open_azalea2045/n/n950d658c32fd",
+    "https://note.com/nininbaori_memo/n/n3c7163f8b01c",
+    "https://note.com/kakuka0904/n/nfde177d2ed37",
+    "https://note.com/fasmcckd/n/nabb30d694401",
+    "https://note.com/3n7no_tech_pr/n/n0a7336f235ac"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 双葉金型部品販売",
+   "results": [
+    "https://x.com/futaba6986/status/2039140565154169320",
+    "https://x.com/futaba6986",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/RyosukeUjita/status/1730571023400292512",
+    "https://x.com/futaba6986/status/2040957757856333927",
+    "https://x.com/RyosukeUjita/status/1714604864725217718",
+    "https://x.com/futaba6986/status/2068886746822222315"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 双葉金型部品販売",
+   "results": [
+    "https://jp.linkedin.com/in/株式会社双葉機工",
+    "https://jp.linkedin.com/in/修-渡部-2764a6285",
+    "https://au.linkedin.com/in/rheeley",
+    "https://www.linkedin.com/in/anne-bramman-254307138",
+    "https://es.linkedin.com/in/aristide-andrea-d-b03228102",
+    "https://ie.linkedin.com/company/linkedin",
+    "https://www.linkedin.com/home?originalSubdomain=co"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 双葉金型部品販売",
+   "results": [
+    "https://www.facebook.com/双葉金型部品販売株式会社-193437047464097/",
+    "https://www.facebook.com/futabakougyou/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/johsyu/",
+    "https://www.facebook.com/PROSHOP.FUTABA/",
+    "https://www.facebook.com/login.php/",
+    "https://www.facebook.com/tanklorrycar/posts/タンクローリーの部品の事なら双葉へジョイントアダプターホースなど/797888242342355/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "双葉金型部品販売 note 社長",
+   "results": [
+    "https://www.fkh-futaba.jp/Companyoverview.html",
+    "https://compalyze.co.jp/company/2070001008257",
+    "https://houjin.jp/c/2070001008257",
+    "https://www.fkh-futaba.jp/",
+    "https://www.towanewsis.net/corporate/双葉金型部品販売-株式会社/",
+    "https://www.step-futaba.co.jp/company",
+    "https://www.futabakinzoku.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "双葉金型部品販売 X 投稿",
+   "results": [
+    "https://www.fkh-futaba.jp/",
+    "https://www.fkh-futaba.jp/Companyoverview.html",
+    "https://houjin.goo.to/corporations/2070001008257",
+    "https://x.com/futaba6986/status/2126201911665914268",
+    "https://www.futaba.co.jp/product/precision/components",
+    "https://www.futaba.co.jp/product/precision/kanagata/press",
+    "https://www.futabaordersite.jp/categories?id=2"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部6頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部6頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部6頁・検索9回）"
+ }
+}

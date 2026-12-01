@@ -1,0 +1,489 @@
+{
+ "name": "ケイコムエンジアリング株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:39:53.306878+00:00",
+ "official_url": "http://www.kcomeg.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒373-0015 群馬県太田市東新町６６０−２番地 地図はこちらです",
+    "url": "https://www.kcomeg.co.jp/company/outline.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場施設",
+    "value": "敷地　　２５００�u 建屋　　１３００�u",
+    "url": "https://www.kcomeg.co.jp/company/outline.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "「試作部材から量産までの機械部品」、「治具や設備の製作」、「設計し組立て納入するOEM生産」等、お客様の御要求に合わせた形でお役に立ちたいと思います",
+    "url": "https://www.kcomeg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "1.金属、プラスチック部品の試作、量産用機械加工",
+    "url": "https://www.kcomeg.co.jp/company/profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "４ 試作から量産までの金属及びプラスチック加工と組み立て",
+    "url": "https://www.kcomeg.co.jp/company/greetings.html",
+    "pass": 1
+   },
+   {
+    "quote": "という４つの機能を持ち、一個の試作から生産の省力化そして量産加工までの物作りの守備範囲の広さを持っております",
+    "url": "https://www.kcomeg.co.jp/company/greetings.html",
+    "pass": 1
+   },
+   {
+    "quote": "部品の試作及び量産加工や各種専用機・検査機器の設計・製造はお任せください",
+    "url": "https://mono.ipros.com/product/detail/2000363157/",
+    "pass": 3
+   },
+   {
+    "quote": "「試作部材から量産までの機械部品」、「治具や設備の製作」、",
+    "url": "https://mono.ipros.com/product/detail/2000363157/",
+    "pass": 3
+   },
+   {
+    "quote": "■少量製作に慣れているので、数少ない面倒な部品も対応",
+    "url": "https://mono.ipros.com/product/detail/2000363157/",
+    "pass": 3
+   },
+   {
+    "quote": "金属・プラスチック・ゴム等の部品の試作及び量産加工",
+    "url": "https://mono.ipros.com/product/detail/2000363157/",
+    "pass": 3
+   },
+   {
+    "quote": "検査機器、省力化設備）・金属、プラスチック等の切削機械加工・試作から",
+    "url": "https://mono.ipros.com/product/detail/2000363157/",
+    "pass": 3
+   },
+   {
+    "quote": "【製作事例】カップリング部品 試作＜外径φ193mm＞",
+    "url": "https://mono.ipros.com/product/detail/2000363157/",
+    "pass": 3
+   },
+   {
+    "quote": "木型費で断られた試作鋳物を1個から｜オイルフィルター事例",
+    "url": "https://mono.ipros.com/product/detail/2000363157/",
+    "pass": 3
+   },
+   {
+    "quote": "部品の試作及び量産加工や各種専用機・検査機器の設計・製造はお任せください",
+    "url": "https://mono.ipros.com/company/detail/2067488/category/",
+    "pass": 3
+   },
+   {
+    "quote": "「試作部材から量産までの機械部品」、「治具や設備の製作」、",
+    "url": "https://mono.ipros.com/company/detail/2067488/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■少量製作に慣れているので、数少ない面倒な部品も対応",
+    "url": "https://mono.ipros.com/company/detail/2067488/category/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "「試作部材から量産までの機械部品」、「治具や設備の製作」、「設計し組立て納入するOEM生産」等、お客様の御要求に合わせた形でお役に立ちたいと思います",
+    "url": "https://www.kcomeg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3.事務機器、医療用機器、ゲーム機、通信機器、建築用機器の設計・加工・組立て（受託開発生産）",
+    "url": "https://www.kcomeg.co.jp/company/profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "4.プレス及びプラスチックの金型設計・製作",
+    "url": "https://www.kcomeg.co.jp/company/profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "貴社で使用する治具や設備を設計組立いたします",
+    "url": "https://www.kcomeg.co.jp/company/profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "２ 道具立て（治工具、金型、検査機器、省力化設備）",
+    "url": "https://www.kcomeg.co.jp/company/greetings.html",
+    "pass": 1
+   },
+   {
+    "quote": "- 治具・設備開発 - ケイコムエンジニアリング��",
+    "url": "https://www.kcomeg.co.jp/equ/equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社では貴社で使用する治具や設備を設計組立をして納入するお手伝いをさせて頂きます",
+    "url": "https://www.kcomeg.co.jp/equ/equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "是非、ラインの設備はもとより、身の回りの実験設備、連続テスト装置などの治具まで何なりとご相談下さい",
+    "url": "https://www.kcomeg.co.jp/equ/equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "・東北道自動車道 佐野ICより 車で30分",
+    "url": "https://www.kcomeg.co.jp/company/access.html",
+    "pass": 1
+   },
+   {
+    "quote": "・北関東自動車道 伊勢崎ICより 車で30分",
+    "url": "https://www.kcomeg.co.jp/company/access.html",
+    "pass": 1
+   },
+   {
+    "quote": "「試作部材から量産までの機械部品」、「治具や設備の製作」、",
+    "url": "https://mono.ipros.com/product/detail/2000363157/",
+    "pass": 3
+   },
+   {
+    "quote": "■事務機器、家庭用・事務用電気機器、医療用機器、ゲーム機、通信機、",
+    "url": "https://mono.ipros.com/product/detail/2000363157/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、受注開発生産（メカ、エレキ、ソフト）・道具立て（治工具、金型、",
+    "url": "https://mono.ipros.com/product/detail/2000363157/",
+    "pass": 3
+   },
+   {
+    "quote": "中国から部品や治具等、加工品の調達を致します",
+    "url": "https://mono.ipros.com/product/detail/2000363157/",
+    "pass": 3
+   },
+   {
+    "quote": "砂型アルミ鋳物 ブラケット｜1個から月産30個まで 木型から一貫",
+    "url": "https://mono.ipros.com/product/detail/2000363157/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミ金型鋳物｜砂型では多くダイカストでは少ない数量に",
+    "url": "https://mono.ipros.com/product/detail/2000363157/",
+    "pass": 3
+   },
+   {
+    "quote": "「試作部材から量産までの機械部品」、「治具や設備の製作」、",
+    "url": "https://mono.ipros.com/company/detail/2067488/category/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "設計から担当し、製品で納入が可能です",
+    "url": "https://www.kcomeg.co.jp/company/profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "■部品加工、製品組立ていずれも対応可能",
+    "url": "https://mono.ipros.com/product/detail/2000363157/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (1)",
+    "url": "https://mono.ipros.com/product/detail/2000363157/",
+    "pass": 3
+   },
+   {
+    "quote": "ケイコムエンジアリングの製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2067488/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2067488/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■部品加工、製品組立ていずれも対応可能",
+    "url": "https://mono.ipros.com/company/detail/2067488/category/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ケイコムエンジアリング株式会社 事業紹介 | イプロスものづくり — 「試作部材から量産までの機械部品」、「治具や設備の製作」、 「設計し組立て納入するOEM生産」等、お客様の御要求に合わせた形で お役に立ちたいと思います。 ご要望の際はお気軽にご相談ください。",
+    "url": "https://mono.ipros.com/product/detail/2000363157/",
+    "pass": 3
+   },
+   {
+    "quote": "ケイコムエンジアリングの製品・サービス一覧｜イプロスものづくり — Mar 27, 2018 · 「試作部材から量産までの機械部品」、「治具や設備の製作」、 「設計し組立て納入するOEM生産」等、お客様の御要求に合わせた形で お役に立ちたいと思います。 ご要望の際はお気軽にご相談ください。",
+    "url": "https://mono.ipros.com/company/detail/2067488/category/",
+    "pass": 3
+   },
+   {
+    "quote": "- 会社概要 - ケイコムエンジニアリング㈱会社概要 - ケイエムエンジニアリング株式会社ケイコムエンジアリング株式会社 事業紹介 | イプロスものづくり会社概要 – 株式会社ケーオーエンジニアリング会社情報 - ケイコン株式会社-Kcon- プレキャストコンクリート二次製...会社概要｜共栄エンジニアリング株式会社｜KYOEI ENGINEERING — ケイコムの会社概要です トップ 会社概要 挨拶 事業案内 機械加工 部材調達 受託開発生産 治具・設備開発 保有設備 アクセス 関連企業 お問合せ 会社概要 COMPANY 商号 ケイエムエンジニアリング株式会社 代表取締役 寺田 倫康 本社所在地 〒162-0824 東京都新宿区揚場町2番12号 セントラルコーポラス605号 →アクセス（本社） TEL 03-6228-1635 FAX 03-6228-1659 e-mail： sou",
+    "url": "https://kcomeg.co.jp/company/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "ケイコムエンジアリング株式会社 事業紹介 | イプロスものづくり — ケイコムエンジアリングのケイコムエンジアリング株式会社 事業紹介の技術や価格情報などをご紹介。 部品の試作及び量産加工や各種専用機・検査機器の設計・製造はお任せくださいイプロスものづくりでは 加工受託など製造業向けの情報を多数掲載。",
+    "url": "https://mono.ipros.com/product/detail/2000363157/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kcomeg.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kcomeg.co.jp/company/profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kcomeg.co.jp/company/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kcomeg.co.jp/pro/products.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kcomeg.co.jp/company/plant.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kcomeg.co.jp/company/greetings.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kcomeg.co.jp/equ/equipment.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kcomeg.co.jp/company/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kcomeg.co.jp/company/info.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kcomeg.co.jp/company/access.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.ipros.com/cg1/%E6%88%90%E5%BD%A2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000363157/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2067488/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kcomeg.co.jp/company/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://km-eng.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000363157/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ko-eng.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.keng.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cmeng.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ケイコムエンジアリング 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.ipros.com/cg1/成形/小ロット/",
+    "https://mono.ipros.com/product/detail/2000363157/",
+    "https://mono.ipros.com/company/detail/2067488/category/",
+    "https://keicom.jp/portfolio/小ロット真空注型製品/",
+    "https://www.kcomeg.co.jp/",
+    "http://www.kcomeg.co.jp/parts/parts.html",
+    "https://jgoodtech.smrj.go.jp/corp/info/JC0000000018250?preview=false&createdLocale=ja_JP"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ケイコムエンジアリング 会社概要 事業内容",
+   "results": [
+    "https://kcomeg.co.jp/company/outline.html",
+    "http://km-eng.co.jp/company.html",
+    "https://mono.ipros.com/product/detail/2000363157/",
+    "https://www.ko-eng.com/company/",
+    "https://kyoeieng.co.jp/profile",
+    "https://www.kcomeg.co.jp/",
+    "https://www.kcon.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ケイコムエンジアリング お問い合わせ メール",
+   "results": [
+    "https://www.ko-eng.com/contact/",
+    "https://www.keng.co.jp/contact/",
+    "https://cmeng.co.jp/contact/",
+    "https://cmengineering.co.jp/contact/",
+    "https://kyoeieng.co.jp/contact",
+    "https://kcomeg.co.jp/company/info.html",
+    "https://www.kcmm.net/lib/contact/form.php"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ケイコムエンジアリング",
+   "results": [
+    "https://note.com/lithe_guppy9742",
+    "https://note.com/kent_prompt/all",
+    "https://note.com/kent_prompt",
+    "https://note.com/kent_prompt/n/n35c785ded6e6",
+    "https://note.com/hashimoto_eg33/n/n7c03409ba418",
+    "https://note.com/obikonkuma/n/n782259c16804",
+    "https://note.com/fjch/n/n21fee74e8ad0"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ケイコムエンジアリング",
+   "results": [
+    "https://x.com/ketsukom",
+    "https://x.com/keicom512x",
+    "https://x.com/keicomix",
+    "https://x.com/ketsukom/status/1668944810789711872",
+    "https://x.com/ketsukom/status/1542503167576776709",
+    "https://x.com/keikohaaaaaan",
+    "https://x.com/keikojumbo1108/status/2125908331168674158"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ケイコムエンジアリング",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com ケイコムエンジアリング",
+   "results": [
+    "https://www.facebook.com/kspeng.co.jp/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/keikodeco/",
+    "https://www.facebook.com/ケイコムエンジニアリング株式会社-147419365370839/",
+    "https://www.facebook.com/kondoengineering/",
+    "https://www.facebook.com/people/Keiko-Takahashi/100010043745385/",
+    "https://www.facebook.com/株式会社コスモエンジアリング-293896930713929/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ケイコムエンジアリング note 社長",
+   "results": [
+    "https://note.com/zelk/n/n366e8c320493",
+    "https://kcomeg.co.jp/company/outline.html",
+    "https://note.com/move_create_fun",
+    "https://www.kcomeg.co.jp/",
+    "https://compalyze.co.jp/company/9070001019207",
+    "https://www.sancom-eng.co.jp/company-info/message/",
+    "http://km-eng.co.jp/company.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ケイコムエンジアリング X 投稿",
+   "results": [
+    "https://x.com/keicom512x",
+    "https://www.kcomeg.co.jp/",
+    "https://x.com/kei_comet212/status/2127350274482417677",
+    "https://km-eng.co.jp/index.html",
+    "https://www.k-eng.co.jp/",
+    "https://eng-cc.com/",
+    "https://keicom.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部9頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部9頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

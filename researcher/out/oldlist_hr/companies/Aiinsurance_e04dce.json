@@ -1,0 +1,1034 @@
+{
+ "name": "Aiinsurance",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T08:20:22.789167+00:00",
+ "official_url": "https://www.aiinsurance.io",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Automate Commercial & Specialty insurance programs with AI",
+    "url": "https://aiinsurance.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Power every aspect of your MGA or insurance program with AI – automate underwriting, claims, submission processing, billing, and more with one platform.",
+    "url": "https://aiinsurance.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted & loved by over 100 insurance programs",
+    "url": "https://aiinsurance.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Accelerated Premium Growth",
+    "url": "https://aiinsurance.io/",
+    "pass": 1
+   },
+   {
+    "quote": "average growth in annual premiums with AI Insurance",
+    "url": "https://aiinsurance.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Faster Program Go-Live",
+    "url": "https://aiinsurance.io/",
+    "pass": 1
+   },
+   {
+    "quote": "get programs live in under 1 month",
+    "url": "https://aiinsurance.io/",
+    "pass": 1
+   },
+   {
+    "quote": "More Productive Teams",
+    "url": "https://aiinsurance.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Prevent over payments and process applications in seconds. AI Insurance provides intelligent automation to every corner of your insurance operations.",
+    "url": "https://aiinsurance.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Process bordereaux reports in minutes, not hours. Our AI automatically extracts policy and claims data from any format, validates it against your rules, and imports it into your system.",
+    "url": "https://aiinsurance.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn more about AI Claims Processing →",
+    "url": "https://aiinsurance.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Calculate precise premiums tailored to your rules to quickly quote and issue policies.",
+    "url": "https://aiinsurance.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Collect and track premiums, pay claims, and stay on top of your finances.",
+    "url": "https://aiinsurance.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Bordereaux Processing Software",
+    "url": "https://aiinsurance.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Run entire insurance programs with fewer staff",
+    "url": "https://aiinsurance.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Automate underwriting, bind faster, and manage every program from one platform.",
+    "url": "https://aiinsurance.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Get enterprise functionality without the enterprise cost",
+    "url": "https://aiinsurance.io/",
+    "pass": 1
+   },
+   {
+    "quote": "AI-powered bordereaux processing, program audits, and portfolio visibility–all in one place.",
+    "url": "https://aiinsurance.io/",
+    "pass": 1
+   },
+   {
+    "quote": "I have been doing insurance technology work for more than 20 years and yours was the best presentation I have seen. Been through Guidewire, DuckCreek, every agency management system one can imagine, plus implementations with EY, Cognizant, IBM et al. I'm sure you know it already, but you are onto something very big. I was very impressed with your facility with both tech and insurance.",
+    "url": "https://aiinsurance.io/",
+    "pass": 1
+   },
+   {
+    "quote": "President, Westwood Insurance Group",
+    "url": "https://aiinsurance.io/",
+    "pass": 1
+   },
+   {
+    "quote": "In record time, AI Insurance delivered an intuitive, easy-to-navigate platform that allows us to view, edit, manipulate, and understand all of our data with a minimal amount of clicks. My first impression was \"it's beautiful!\"",
+    "url": "https://aiinsurance.io/",
+    "pass": 1
+   },
+   {
+    "quote": "I have only glowing things to say about the company, its CEO, and their dedication to our industry, innovation and providing the most high-quality software to meet our evolving needs.",
+    "url": "https://aiinsurance.io/",
+    "pass": 1
+   },
+   {
+    "quote": "After 18 years in the industry, as a Program Manager and TPA for several PL/GL programs, AI Insurance has proven to be the best choice for the software system for Magnolia and its clients. We have no regrets and have found the staff at AI to be phenomenally responsive in addressing any questions or issues and I can heartily recommend AI.",
+    "url": "https://aiinsurance.io/",
+    "pass": 1
+   },
+   {
+    "quote": "President of Magnolia LTC",
+    "url": "https://aiinsurance.io/",
+    "pass": 1
+   },
+   {
+    "quote": "President, Caitlin Morgan Insurance Services",
+    "url": "https://aiinsurance.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Founded in 2004, PCH Mutual is a member-owned Risk Retention Group (RRG) that insures residential care facility owners–such as assisted living, personal care homes, and adult family homes. PCH provides both general and professional liability coverage.",
+    "url": "https://aiinsurance.io/customers/pch-mutual",
+    "pass": 1
+   },
+   {
+    "quote": "55% improvement in reserve accuracy",
+    "url": "https://aiinsurance.io/customers/pch-mutual",
+    "pass": 1
+   },
+   {
+    "quote": "using AI-powered predictive analysis to inform financial decisions.",
+    "url": "https://aiinsurance.io/customers/pch-mutual",
+    "pass": 1
+   },
+   {
+    "quote": "–new hires up and running in minutes with easy-to-use workflows & responsive human support.",
+    "url": "https://aiinsurance.io/customers/pch-mutual",
+    "pass": 1
+   },
+   {
+    "quote": "Frustrating legacy systems, limited visibility across the enterprise, high admin overhead.",
+    "url": "https://aiinsurance.io/customers/pch-mutual",
+    "pass": 1
+   },
+   {
+    "quote": "After being approached by newly formed AI Insurance , PCH Mutual decided to partner with them to centralize their entire workflow and eliminate the friction of working across multiple vendors.",
+    "url": "https://aiinsurance.io/customers/pch-mutual",
+    "pass": 1
+   },
+   {
+    "quote": "Even onboarding new team members was easy. With no steep learning curve, PCH was able to move claims in-house and their new claims director up and running with no hassle.",
+    "url": "https://aiinsurance.io/customers/pch-mutual",
+    "pass": 1
+   },
+   {
+    "quote": "\"I took 5 minutes to explain AI to [our new claims director]. We haven't had any problems. There's not a learning curve for understanding the software, and that's huge.\"",
+    "url": "https://aiinsurance.io/customers/pch-mutual",
+    "pass": 1
+   },
+   {
+    "quote": "With self-serve reporting, centralized data, and intuitive workflows, the PCH team is no longer chasing vendors for updates or manually entering data into spreadsheets.",
+    "url": "https://aiinsurance.io/customers/pch-mutual",
+    "pass": 1
+   },
+   {
+    "quote": "Improved reserve accuracy by 55%",
+    "url": "https://aiinsurance.io/customers/pch-mutual",
+    "pass": 1
+   },
+   {
+    "quote": "After switching to AI Insurance's claims system, PCH has improved its reserve accuracy by 55%. Using AI for claims analysis has empowered PCH to make data-driven decisions for financial risk management.",
+    "url": "https://aiinsurance.io/customers/pch-mutual",
+    "pass": 1
+   },
+   {
+    "quote": "With such an intuitive design, AI Insurance made it easy for PCH's small team to scale with confidence. It was a seamless transition from their previous system and ultimately enhanced the org's productivity and reduced training overhead.",
+    "url": "https://aiinsurance.io/customers/pch-mutual",
+    "pass": 1
+   },
+   {
+    "quote": "A big part of PCH's success with AI Insurance has been the team's responsiveness & personalized support. From late-night form uploads to directly collaborating on new features, Julie's experience has been defined by hands-on partnership rather than support tickets.",
+    "url": "https://aiinsurance.io/customers/pch-mutual",
+    "pass": 1
+   },
+   {
+    "quote": "From faster claims processing to smarter financial decisions, AI Insurance gives your team the tools to scale without the stress. Experience a platform that's built for insurers—secure, intuitive, and ready to grow with you.",
+    "url": "https://aiinsurance.io/customers/pch-mutual",
+    "pass": 1
+   },
+   {
+    "quote": "Most AMS platforms were built decades ago for agents selling auto and homeowners policies, not complex MGA programs.",
+    "url": "https://aiinsurance.io/use-cases/agency-management-software",
+    "pass": 1
+   },
+   {
+    "quote": "Implementation can take 6-12 months and still require expensive custom development, often by third-party service providers.",
+    "url": "https://aiinsurance.io/use-cases/agency-management-software",
+    "pass": 1
+   },
+   {
+    "quote": "Designed specifically for commercial and specialty lines, including property, liability, excess and niche programs.",
+    "url": "https://aiinsurance.io/use-cases/agency-management-software",
+    "pass": 1
+   },
+   {
+    "quote": "AI Insurance is flexible and cloud-based, so you can be up and running in weeks—not quarters. Plus have new programs go live in less than 30 days.",
+    "url": "https://aiinsurance.io/use-cases/agency-management-software",
+    "pass": 1
+   },
+   {
+    "quote": "AI Insurance isn't just another insurance agency management system. It's a full-stack platform purpose-built for MGA, Wholesalers, and program managers writing commercial and specialty lines.",
+    "url": "https://aiinsurance.io/use-cases/agency-management-software",
+    "pass": 1
+   },
+   {
+    "quote": "Quote, bind, issue policies, and manage all financials in one platform. AI Insurance comes complete with built-in premium and commission tracking, and integrates with your accounting system.",
+    "url": "https://aiinsurance.io/use-cases/agency-management-software",
+    "pass": 1
+   },
+   {
+    "quote": "Upload your bordereaux files and let AI extract, validate, and map data regardless of formatting. No more costly and lengthy bordereaux processing cycles.",
+    "url": "https://aiinsurance.io/use-cases/agency-management-software",
+    "pass": 1
+   },
+   {
+    "quote": "Configure rating rules, underwriting logic, and quote approvals in a single, unified workbench. Tailored to your programs",
+    "url": "https://aiinsurance.io/use-cases/agency-management-software",
+    "pass": 1
+   },
+   {
+    "quote": "Handle 3x more quotes with the same team. AI Insurance automates repetitive tasks so your producers can focus on building relationships and closing deals.",
+    "url": "https://aiinsurance.io/use-cases/agency-management-software",
+    "pass": 1
+   },
+   {
+    "quote": "Track policies, manage renewals, and service accounts from one modern dashboard. No more spreadsheets or switching between carrier systems.",
+    "url": "https://aiinsurance.io/use-cases/agency-management-software",
+    "pass": 1
+   },
+   {
+    "quote": "AI Insurance provides real-time insights on your book, identifies cross-sell opportunities, and helps you proactively retain clients before they shop around.",
+    "url": "https://aiinsurance.io/use-cases/agency-management-software",
+    "pass": 1
+   },
+   {
+    "quote": "White-Glove Onboarding",
+    "url": "https://aiinsurance.io/use-cases/agency-management-software",
+    "pass": 1
+   },
+   {
+    "quote": "AI Insurance was founded in 2018 after discovering that most insurance companies, especially small ones, lacked adequate software to effectively run their businesses. Smaller companies were stuck with clunky spreadsheets and old-fashioned filing cabinets, while bigger ones were using expensive, obsolete systems quite literally from the 70s, 80s, and 90s.",
+    "url": "https://aiinsurance.io/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Determined to revolutionize the industry, we embarked on a mission to digitize and automate the policy, insured, and claims management process.",
+    "url": "https://aiinsurance.io/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "AI Insurance supports program managers, MGAs, and TPAs in the specialty insurance space. We offer free logins, allowing all involved parties to access data securely. This means that auditors, reinsurers, fronting carriers, investment managers, and more all are users of AI Insurance.",
+    "url": "https://aiinsurance.io/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "The AI Insurance platform is highly configurable and can be adapted to your business objectives. Our customer success and support team provide guidance during implementation, ensuring you make the most of our platform's features.",
+    "url": "https://aiinsurance.io/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We set you up for success and provide you with implementation, training, and post-go-live support.",
+    "url": "https://aiinsurance.io/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We partner with you to manage the day-to-day onboarding process and get you live on to the platform as quickly as possible. Following onboarding, we stay in touch to ensure you get the most out of our platform. A live person is just one click away!",
+    "url": "https://aiinsurance.io/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Send submission emails to your unique AI Insurance inbox and kick off the quoting process instantly.",
+    "url": "https://aiinsurance.io/features/submission-parsing",
+    "pass": 1
+   },
+   {
+    "quote": "AI Insurance maps parsed data to your rating engine and generates draft quotes automatically. Your underwriters can focus on pricing and risk–not rekeying forms.",
+    "url": "https://aiinsurance.io/features/submission-parsing",
+    "pass": 1
+   },
+   {
+    "quote": "Skip the manual entry. Just forward your client's submission via email and AI Insurance preps the quote.",
+    "url": "https://aiinsurance.io/features/submission-parsing",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Small Liability Carriers",
+    "url": "https://aiinsurance.io/",
+    "pass": 1
+   },
+   {
+    "quote": "With over 3,600 members across 47 states, PCH runs lean, with a core team of 3 employees and a strong network of 3rd party partners.",
+    "url": "https://aiinsurance.io/customers/pch-mutual",
+    "pass": 1
+   },
+   {
+    "quote": "A big part of PCH's success with AI Insurance has been the team's responsiveness & personalized support. From late-night form uploads to directly collaborating on new features, Julie's experience has been defined by hands-on partnership rather than support tickets.",
+    "url": "https://aiinsurance.io/customers/pch-mutual",
+    "pass": 1
+   },
+   {
+    "quote": "Empower your team with tools to quote faster, serve more clients, and compete with direct carriers—all from one modern platform.",
+    "url": "https://aiinsurance.io/use-cases/agency-management-software",
+    "pass": 1
+   },
+   {
+    "quote": "Quote multiple carriers in seconds",
+    "url": "https://aiinsurance.io/use-cases/agency-management-software",
+    "pass": 1
+   },
+   {
+    "quote": "AI Insurance connects to your carrier partners and automates comparative rating. Get accurate quotes from multiple carriers with a single entry—no more toggling between portals.",
+    "url": "https://aiinsurance.io/use-cases/agency-management-software",
+    "pass": 1
+   },
+   {
+    "quote": "Track policies, manage renewals, and service accounts from one modern dashboard. No more spreadsheets or switching between carrier systems.",
+    "url": "https://aiinsurance.io/use-cases/agency-management-software",
+    "pass": 1
+   },
+   {
+    "quote": "Instant Carrier Connections",
+    "url": "https://aiinsurance.io/use-cases/agency-management-software",
+    "pass": 1
+   },
+   {
+    "quote": "Connect to your appointed carriers through secure APIs. Quote, bind, and service policies without leaving our platform.",
+    "url": "https://aiinsurance.io/use-cases/agency-management-software",
+    "pass": 1
+   },
+   {
+    "quote": "AI Insurance supports program managers, MGAs, and TPAs in the specialty insurance space. We offer free logins, allowing all involved parties to access data securely. This means that auditors, reinsurers, fronting carriers, investment managers, and more all are users of AI Insurance.",
+    "url": "https://aiinsurance.io/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Recover revenue blocked by bad data",
+    "url": "https://aiinsurance.io/features/bordereaux-parsing",
+    "pass": 1
+   },
+   {
+    "quote": "Tailor-made for fronting carriers & reinsurers",
+    "url": "https://aiinsurance.io/features/bordereaux-parsing",
+    "pass": 1
+   },
+   {
+    "quote": "Automate policy and claims ingestion from carriers & MGUs",
+    "url": "https://aiinsurance.io/features/bordereaux-parsing",
+    "pass": 1
+   },
+   {
+    "quote": "Here's what most carriers and reinsurers ask us before they start.",
+    "url": "https://aiinsurance.io/features/bordereaux-parsing",
+    "pass": 1
+   },
+   {
+    "quote": "Here's what most carriers and TPAs ask us before they start.",
+    "url": "https://aiinsurance.io/features/claims-management-software",
+    "pass": 1
+   },
+   {
+    "quote": "AI Insurance Revenue 2024: $673.4K Est.",
+    "url": "https://getlatka.com/companies/ai-insurance",
+    "pass": 3
+   },
+   {
+    "quote": "AI Insurance has not published its revenue. GetLatka estimates it at about $673.4K a year (October 2024).",
+    "url": "https://getlatka.com/companies/ai-insurance",
+    "pass": 3
+   },
+   {
+    "quote": "All 3 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/ai-insurance",
+    "pass": 3
+   },
+   {
+    "quote": "AI Insurance CEO, founders & employees",
+    "url": "https://getlatka.com/companies/ai-insurance",
+    "pass": 3
+   },
+   {
+    "quote": "Cameron MacArthur founded AI Insurance in 2019 and runs it as CEO. AI Insurance had 21 employees (October 2024, LinkedIn), up from 18 a year earlier.",
+    "url": "https://getlatka.com/companies/ai-insurance",
+    "pass": 3
+   },
+   {
+    "quote": "What is AI Insurance's revenue?",
+    "url": "https://getlatka.com/companies/ai-insurance",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates AI Insurance's revenue at about",
+    "url": "https://getlatka.com/companies/ai-insurance",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does AI Insurance have?",
+    "url": "https://getlatka.com/companies/ai-insurance",
+    "pass": 3
+   },
+   {
+    "quote": "employees in October 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/ai-insurance",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/ai-insurance",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/ai-insurance",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Forward email submissions to AI Insurance and our AI will read the email, download and read all of the files, extracting data, and build out your quote automatically.",
+    "url": "https://aiinsurance.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Received an invoice from defense counsel? Forward the email to AI Insurance and we'll read it, parse it, and upload it.",
+    "url": "https://aiinsurance.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Email in Bordereaux, Monthly Loss Runs, and Submissions, and have AI do all the data updates.",
+    "url": "https://aiinsurance.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Turn broker emails into structured submissions & draft quotes automatically.",
+    "url": "https://aiinsurance.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Be free of manual data entry. AI Insurance lets you auto-ingest emails and PDFs, extract submission data, and instantly generate quotes.",
+    "url": "https://aiinsurance.io/use-cases/agency-management-software",
+    "pass": 1
+   },
+   {
+    "quote": "You can contact us at",
+    "url": "https://aiinsurance.io/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Automate your quoting workflow from inbox to bound. AI Insurance parses email submissions, extracts key data and builds draft quotes automatically–no manual entry required.",
+    "url": "https://aiinsurance.io/features/submission-parsing",
+    "pass": 1
+   },
+   {
+    "quote": "Just forward submission emails to AI Insurance. Our system will analyze and extract data, then build a draft submission and quote ready for your review.",
+    "url": "https://aiinsurance.io/features/submission-parsing",
+    "pass": 1
+   },
+   {
+    "quote": "Send submission emails to your unique AI Insurance inbox and kick off the quoting process instantly.",
+    "url": "https://aiinsurance.io/features/submission-parsing",
+    "pass": 1
+   },
+   {
+    "quote": "With one dashboard in AI Insurance, everyone sees the same structured submission. No more long email chains or version control chaos.",
+    "url": "https://aiinsurance.io/features/submission-parsing",
+    "pass": 1
+   },
+   {
+    "quote": "Submissions come in all formats. AI Insurance captures them all–from emails to PDFs to ACORDs–and turns them into clean, structured intake entries.",
+    "url": "https://aiinsurance.io/features/submission-parsing",
+    "pass": 1
+   },
+   {
+    "quote": "Skip the manual entry. Just forward your client's submission via email and AI Insurance preps the quote.",
+    "url": "https://aiinsurance.io/features/submission-parsing",
+    "pass": 1
+   },
+   {
+    "quote": "AI Insurance supports email-based submissions containing any files in any formats including PDFs, Word Docs, spreadsheets and ACORD forms. Our system extracts the relevant data all the way down to handwritten loss runs.",
+    "url": "https://aiinsurance.io/features/submission-parsing",
+    "pass": 1
+   },
+   {
+    "quote": "Just upload your claims files or forward the emails to AI Insurance, and we'll use AI to extract, validate, and route the claims data.",
+    "url": "https://aiinsurance.io/features/claims-management-software",
+    "pass": 1
+   },
+   {
+    "quote": "Upload files or forward emails, and AI Insurance will extract claims data and categorize each submission by severity, policy terms, and risk level.",
+    "url": "https://aiinsurance.io/features/claims-management-software",
+    "pass": 1
+   },
+   {
+    "quote": "Get instant access to relevant claims information and documentation. No more chasing emails or searching shared drives.",
+    "url": "https://aiinsurance.io/features/claims-management-software",
+    "pass": 1
+   },
+   {
+    "quote": "Let claimants submit & track claims via a self-serve broker portal. And get real-time status updates without the email back-and-forth.",
+    "url": "https://aiinsurance.io/features/claims-management-software",
+    "pass": 1
+   },
+   {
+    "quote": "AI Insurance allows adjusters and TPAs to focus on faster claims resolutions and better outcomes for policyholders. Our system reduces manual data entry by auto-extracting claims information from emails and files. It also centralizes claims documentation, assigns handlers, and provides real-time access to claims data.",
+    "url": "https://aiinsurance.io/features/claims-management-software",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "AI INSURANCE FOR AGENCIES",
+    "url": "https://aiinsurance.io/use-cases/agency-management-software",
+    "pass": 1
+   },
+   {
+    "quote": "Say goodbye to outdated AMS tools. AI Insurance is built specifically for agencies in the commercial and specialty space.",
+    "url": "https://aiinsurance.io/use-cases/agency-management-software",
+    "pass": 1
+   },
+   {
+    "quote": "Today's insurance agencies need more than a traditional AMS",
+    "url": "https://aiinsurance.io/use-cases/agency-management-software",
+    "pass": 1
+   },
+   {
+    "quote": "AI Insurance doesn't just replace outdated systems, it unlocks speed, accuracy, and scale for MGAs and insurance agencies.",
+    "url": "https://aiinsurance.io/use-cases/agency-management-software",
+    "pass": 1
+   },
+   {
+    "quote": "AI Insurance: the modern operating system for agencies",
+    "url": "https://aiinsurance.io/use-cases/agency-management-software",
+    "pass": 1
+   },
+   {
+    "quote": "Give retail agencies a dedicated portal for self serving. Let brokers and policyholders view policy details, pay invoices, and submit claims on their own terms.",
+    "url": "https://aiinsurance.io/use-cases/agency-management-software",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "海外保険大手のAI導入事例2026 — AllianzとAXAに学ぶエージェント型AIの実装現場",
+    "url": "https://blackford.co.jp/columns/0117-global-insurance-ai-deployment-2026",
+    "pass": 3
+   },
+   {
+    "quote": "一方で、同じ投資規模・同じガバナンス体制を日本の中堅・中小企業がそのまま真似ることは現実的ではありません",
+    "url": "https://blackford.co.jp/columns/0117-global-insurance-ai-deployment-2026",
+    "pass": 3
+   },
+   {
+    "quote": "日本市場の保険会社や中堅企業に同水準の成果が出るとは限りません",
+    "url": "https://blackford.co.jp/columns/0117-global-insurance-ai-deployment-2026",
+    "pass": 3
+   },
+   {
+    "quote": "エージェンティックコマースとは？Meta Muse首位(2026年11月版)と日本企業の対応を解説",
+    "url": "https://blackford.co.jp/columns/0117-global-insurance-ai-deployment-2026",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AI Insurance 2026 Company Profile: Valuation, Funding ...AI Insurance - 2025 Company Profile, Team & Funding - TracxnAI Insurance Revenue 2024: $673.4K Est. - LATKAInsurance AI Revenue, Funding & ValuationAI Insurance — Company Profile & Funding (2026) | Indexed.vcAI Insurance – Financial Footprint & Growth Factors – 2026 — Information on valuation, funding, cap tables, investors, and executives f",
+    "url": "https://pitchbook.com/profiles/company/268534-45",
+    "pass": 3
+   },
+   {
+    "quote": "AI Insurance - 2025 Company Profile, Team & Funding - Tracxn — Oct 14, 2025 · AI Insurance is a seed company based in Mountain View (United States), founded in 2018 by Thomas Piccirello and Cameron MacArthur. It operates as an AI-powered insurance software automating underwriting, claims, and policy management. AI Insurance has raised $150K in funding from Y Combinator.",
+    "url": "https://tracxn.com/d/companies/ai-insurance/__rOGjnT1YbzXyRkbYBxJqBJkh8Nd1iDL7gJhwj3q1cRk",
+    "pass": 3
+   },
+   {
+    "quote": "AI Insurance Revenue 2024: $673.4K Est. - LATKA — Oct 30, 2026 · AI Insurance has not published its revenue. GetLatka estimates it at about $673.4K a year (October 2024). Cameron MacArthur founded AI Insurance in 2019 and runs it as CEO. AI Insurance had 21 employees (October 2024, LinkedIn), up from 18 a year earlier. What is AI Insurance's revenue?",
+    "url": "https://getlatka.com/companies/ai-insurance",
+    "pass": 3
+   },
+   {
+    "quote": "Insurance AI Revenue, Funding & ValuationAI Insurance — Company Profile & Funding (2026) | Indexed.vcAI Insurance – Financial Footprint & Growth Factors – 2026 — How many employees does Insurance AI have? Insurance AI has approximately 501-1000 employees. The company continues to grow its workforce to support its business operations and expansion. AI Insurance is an Artificial Intelligence company",
+    "url": "https://prospeo.io/c/insurance-ai-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "AI Insurance Svs (@AIInsurance) / Posts / X AI Insurance Svs (@AIInsurance) - Posts - A I Insurance Services, LLC is an independent, full service insurance company. | X (formerly Twitter)",
+    "url": "https://x.com/AIInsurance",
+    "pass": 3
+   },
+   {
+    "quote": "Ai insurance on X: \"Even if the sky is clear, an independent ... Ai insurance @agentsinc Even if the sky is clear, an independent insurance agent helps you stay protected. #flood #floodinsurance #aiinsurance #intelligentchoice #ncbusinessinsurance Contact us at 910-223-3066 or [email protected] Visit our website at aiins.us 12:01 PM · Oct 23, 2026 · 3 Views",
+    "url": "https://x.com/agentsinc/status/2113601657112043784",
+    "pass": 3
+   },
+   {
+    "quote": "AI Insurance Svs (@AIInsurance) / Posts / X Mar 31, 2009 · AI Insurance Svs (@AIInsurance) - Posts - A I Insurance Services, LLC is an independent, full service insurance company. | X (formerly Twitter)",
+    "url": "https://x.com/AIInsurance",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Ai Insurance Services - LinkedIn Ai Insurance Services is a veteran owned and operated, independent insurance and financial services company offering products nationwide. We have branch offices located in SC, NC, GA, TX and VA ...",
+    "url": "https://www.linkedin.com/company/ai-insurance-services",
+    "pass": 3
+   },
+   {
+    "quote": "Insurance Representative at AIinsurance - LinkedIn Insurance Representative at AIinsurance · AI Insurance is a next-generation insurance solutions provider, combining artificial intelligence, data-driven insights, and customer-centric services to make insurance smarter, faster, and more reliable. We simplify complex policies, ensure transparency, and empower individuals and businesses with the rig",
+    "url": "https://in.linkedin.com/in/ai-insurance-4a6a18383",
+    "pass": 3
+   },
+   {
+    "quote": "Ai Insurance Organization Inc. - LinkedIn Ai Insurance Organization Inc. is an award-winning Canadian Insurance Brokerage located in Oakville, Ontario. We proudly serve clients all over Canada (except for Quebec and the Territories). We are Canada's leading surety bond broker and contractor insurance provider. Our surety bonding programs service companies of all sizes; from start-ups to tenured co",
+    "url": "https://ca.linkedin.com/company/ai-insurance-organization",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Ai Insurance | Fayetteville NC - FacebookAI Insurance Center | Houston TX - FacebookFacebook - log in or sign upLog Into FacebookAffordable American Insurance - FacebookAi Insurance Services Texas | Houston TX - FacebookAi Insurance Services | North Charleston SC - Facebook Oct 21, 2026 · Ai Insurance, Fayetteville. 460 followers · 7 talking about this · 163 were here. Ai insurance is the \"Intelli",
+    "url": "https://www.facebook.com/aiins.us/",
+    "pass": 3
+   },
+   {
+    "quote": "AI Insurance Center | Houston TX - Facebook Nov 5, 2026 · NOW HIRING IN 25 STATES: 📍 Illinois (IL) 📍 Maryland (MD) 📍 Massachusetts (MA) 📍 Minnesota (MN) 📍 Mississippi (MS) 📍 New Jersey (NJ) 📍 New York (NY) 📍 Ohio (OH) 📍 North Carolina (NC) 📍 Oregon (OR) 📍 Pennsylvania (PA) 📍 Texas (TX) 📍 Virginia (VA) 📍 Florida (FL) 📍 Georgia (GA) 📍 California (CA) 📍 Washington (WA) 📍 Michigan (MI) 📍 Nevada (NV) 📍",
+    "url": "https://www.facebook.com/aiinsurancecenter/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://aiinsurance.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aiinsurance.io/customers/pch-mutual",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aiinsurance.io/use-cases/agency-management-software",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aiinsurance.io/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aiinsurance.io/features/submission-parsing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aiinsurance.io/features/bordereaux-parsing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aiinsurance.io/features/claims-management-software",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://j-aix.or.jp/journal/826/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://uravation.com/media/insurance-industry-ai-complete-guide-2026/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blackford.co.jp/columns/0117-global-insurance-ai-deployment-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.labz-inc.com/post/%E4%BF%9D%E9%99%BA%E6%A5%AD%E7%95%8C%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%94%9F%E6%88%90ai%E6%B4%BB%E7%94%A8%E4%BA%8B%E4%BE%8B30%E9%81%B8%E3%83%A6%E3%83%BC%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%B92026%E5%B9%B4%E6%9C%80%E6%96%B0%E7%89%88/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.6wresearch.com/industry-report/japan-ai-in-insurance-market",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japantimes.co.jp/business/2026/11/21/ai-property-insurer-claims-surge/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aig.co.jp/sonpo/military",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hbr.org/sponsored/2025/08/driving-digital-transformation-in-japans-insurance-sector",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://insights.rstartec.com/eight-ai-case-studies-demonstrate-the-potential-of-ai-in-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sciente.com/insurance-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cognizant.com/us/en/case-studies/ai-analytics-platform-insurance-customer-service",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://claude.com/ja/customers/aig-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.microsoft.com/en-US/partnership/partner-benefits-guide",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/a-i-insurance",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/268534-45",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/ai-insurance/__rOGjnT1YbzXyRkbYBxJqBJkh8Nd1iDL7gJhwj3q1cRk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://getlatka.com/companies/ai-insurance",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/AIInsurance",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/agentsinc/status/2113601657112043784",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/ai-insurance-services",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/in/ai-insurance-4a6a18383",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/ai-insurance-organization",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/aiins.us/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/aiinsurancecenter/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AIInsurance",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Aiinsurance 日本 導入",
+   "results": [
+    "https://j-aix.or.jp/journal/826/",
+    "https://uravation.com/media/insurance-industry-ai-complete-guide-2026/",
+    "https://blackford.co.jp/columns/0117-global-insurance-ai-deployment-2026",
+    "https://www.labz-inc.com/post/保険業界における生成ai活用事例30選ユースケース2026年最新版/",
+    "https://ai-keiei.shift-ai.co.jp/ai-insuranse-company-example/",
+    "https://ninthcode.net/260905-insurance-genai-case-studies/",
+    "https://www.optimax.co.jp/ai-information/insurtech-guide/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aiinsurance 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Aiinsurance Japan",
+   "results": [
+    "https://www.6wresearch.com/industry-report/japan-ai-in-insurance-market",
+    "https://www.japantimes.co.jp/business/2026/11/21/ai-property-insurer-claims-surge/",
+    "https://www.aig.co.jp/sonpo/military",
+    "https://hbr.org/sponsored/2025/08/driving-digital-transformation-in-japans-insurance-sector",
+    "https://www.nri.com/en/media/column/nri_finsights/20240530.html",
+    "https://aiinsurance.io/",
+    "https://aioinissaydowa.co.jp/english/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aiinsurance manufacturing customer case study",
+   "results": [
+    "https://insights.rstartec.com/eight-ai-case-studies-demonstrate-the-potential-of-ai-in-manufacturing",
+    "https://sciente.com/insurance-case-studies/",
+    "https://www.cognizant.com/us/en/case-studies/ai-analytics-platform-insurance-customer-service",
+    "https://claude.com/customers/aig-case-study",
+    "https://inoxoft.com/blog/exploring-ai-use-cases-in-insurance/",
+    "https://www.bain.com/client-results/reimagining-insurance-for-the-ai-era/",
+    "https://www.researchgate.net/publication/382881151_Generative_AI_in_Insurance_Industries_Transforming_Workflows_and_Enhancing_Customer_Experience"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aiinsurance white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.microsoft.com/en-US/partnership/partner-benefits-guide",
+    "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "https://www.servicenow.com/partners.html",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aiinsurance founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/a-i-insurance",
+    "https://pitchbook.com/profiles/company/268534-45",
+    "https://tracxn.com/d/companies/ai-insurance/__rOGjnT1YbzXyRkbYBxJqBJkh8Nd1iDL7gJhwj3q1cRk",
+    "https://getlatka.com/companies/ai-insurance",
+    "https://prospeo.io/c/insurance-ai-revenue",
+    "https://indexed.vc/companies/a-i-insurance",
+    "https://compworth.com/company/ai-insurance"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Aiinsurance",
+   "results": [
+    "https://note.com/mosir/n/n9810a1ed80bb?hl=en",
+    "https://note.com/atosantasan/n/n9724deb16ab8?hl=en",
+    "https://note.com/hiroko_washiyama/n/n99ad6a3b0ef0?hl=en",
+    "https://note.com/legit_cobra5046/n/n95f9b8052f92?hl=en",
+    "https://note.com/usamihoai/n/n79b2e7eda1fa?hl=en",
+    "https://note.com/yondo/n/n440c899b0c39?hl=en",
+    "https://note.com/harusa_note/n/ne4ebf3a510a4?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Aiinsurance",
+   "results": [
+    "https://x.com/AIInsurance",
+    "https://x.com/agentsinc/status/2113601657112043784",
+    "https://x.com/AAInsurancePlc",
+    "https://x.com/IndemInsure",
+    "https://x.com/AIOLInsu",
+    "https://x.com/AAInsured",
+    "https://x.com/AGTPinsights/status/2110904888192639345"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Aiinsurance",
+   "results": [
+    "https://www.linkedin.com/company/ai-insurance-services",
+    "https://in.linkedin.com/in/ai-insurance-4a6a18383",
+    "https://ca.linkedin.com/company/ai-insurance-organization",
+    "https://uk.linkedin.com/company/aa-insurance",
+    "https://sg.linkedin.com/in/aa-aa-a5199b45",
+    "https://www.linkedin.com/company/a-i-insurance",
+    "https://uk.linkedin.com/in/andrew-peet-7382079"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Aiinsurance",
+   "results": [
+    "https://www.facebook.com/aiins.us/",
+    "https://www.facebook.com/aiinsurancecenter/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/AAInsurance/",
+    "https://www.facebook.com/AiInsuranceServicesTX/",
+    "https://www.facebook.com/AiInsuranceServicesSC/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aiinsurance note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://x.com/ai_ceo_note",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/claudeceo",
+    "https://note.com/ai_ceo_kei",
+    "https://aiinsurance.io/",
+    "https://www.theofficialboard.com/org-chart/ai-insurance"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aiinsurance X 投稿",
+   "results": [
+    "https://x.com/AIInsurance",
+    "https://aiinsurance.io/",
+    "https://x.com/keita_roboin/article/2036836895381180508",
+    "https://note.com/texture_lora_lab/n/ndb6699fb9c5c",
+    "https://note.com/munou_ac/n/n3489f9572885",
+    "https://xboost.now/notes/x-post-automation-tools-2026",
+    "https://www.pixiv.net/artworks/152680508"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部28頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部28頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部28頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部28頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部28頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部28頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部28頁・検索12回）"
+ }
+}

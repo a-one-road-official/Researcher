@@ -1,0 +1,1280 @@
+{
+ "name": "Almetra",
+ "aliases": [],
+ "context": "旧営業リスト｜Inspection / Quality / Metrology｜未接触",
+ "researched_at": "2026-12-01T07:57:10.073221+00:00",
+ "official_url": "https://www.almetra.ai/",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Seed",
+    "value": "2024-04-26 $4.8M No reliable source found",
+    "url": "https://lossless.group/toolkit/vertical/industrialtech/almetra",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Almetra Raises $19M to Boost Factory Productivity With AI",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Almetra helps manufacturing teams understand what's really happening on the production line, identify what's holding performance back, and make improvements with confidence instead of assumptions.",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "The problem is the same. Engineers spend time searching instead of improving.",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Using privacy-preserving video and AI, we continuously capture what's really happening across your production lines. Then, unlike most software, we work alongside your team to turn that insight into action and measurable results on the floor.",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Production Data Tracking",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Almetra turns production data into daily guidance—helping teams start informed, stay ahead of issues, and act before small losses become bigger problems.",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Automated morning briefings summarize yesterday’s performance, rank the biggest losses, and prepare managers to ask the right questions in the stand-up.",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Track hourly output, cycle times, staffing, and progress against target—without waiting for an end-of-shift report.",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Recurring losses. Evidence. A practical next step.",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Almetra combines video, machine data, AI agents, and employee feedback into one living model of how production actually runs.",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Connects orders, inventory, and production plans.",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Every signal is connected, interpreted, and checked against manufacturing reality. The result is not another generic answer, but guidance your teams can trust and act on.",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Prove root causes, prioritize fixes, and track the gains.",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven on real shop floors.",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Start with agents based on proven customer use cases and designed by senior shop-floor and engineering experts.",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Summarizes the previous shift, ranks the largest losses, and gives line managers a focused agenda for the daily stand-up.",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Live production monitoring; Target tracking; Shift management",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Combines video and production signals to identify the station currently limiting throughput, including bottlenecks that shift during the day.",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Constraint detection; Line balancing; Throughput improvement",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Correlates PLC states, fault codes, video, and operator input to classify stoppages and identify the most likely root cause.",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Downtime classification; Root-cause analysis; OEE improvement",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Don't get stuck with pre-built agents. Built tailored and customise around your use case, systems, data, and shop-floor setup.",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Ask follow-up questions, explore best practices, change the structure, or add shop-floor context by text or voice. Your agent responds, updates the report, and becomes better aligned with how your team works.",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Delivered within weeks of deployment without disrupting production.",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Project Manager, Grundfos",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Almetra Raises $19M to Boost Factory Productivity With AI",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "After various improvement workshops - eight kaizens, tighter 5S, and optimized flow - the line had reached one of the factory’s highest efficiency levels. It was running so well that new improvement opportunities were hard to find, yet cost pressure kept rising as wages grew, absenteeism increased, and skilled operators became harder to hire.",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "On paper, the team was doing everything right - following proven CI methods. But were they really seeing the whole picture?",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Tracked output, not process - the small inefficiencies stayed invisible.",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "The team wasn’t out of improvements - they were out of visibility.",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Activity-time and presence views detected idle pockets when stations lacked either an operator or a product. This exposed recurring issues such as carts occasionally locking, extra motion, and materials not always within reach.",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Standardized Best Operator Practices",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Almetra identified the fastest repeatable cycles and surfaced click-to-video best practices. It also revealed where assembly steps were being skipped - the source of several quality issues.",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Digitized tracking and error-proofing with AI checks and live feedback",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "82% All-time high OPR",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "For the first time since launch, the line’s OPR exceeded 80%.",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Teams no longer spend hours doing time studies - AI now captures everything automatically, saving time and improving accuracy.",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "15% productivity jump in one quarter",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Fluidra has a 3.5% yearly improvement target. See how they are 4x'ing this with Almetra.",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "20% productivity increase since installation",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "How one of Europe’s leading heat pump manufacturers replaced manual time tracking with AI and lifted productivity by 20% at its Legnica plant.",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "From insight to improvement on your floor",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Apr 12, 2024",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "How Manual Process Intelligence Improves Manufacturing Efficiency",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Apr 26, 2024",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "What is Almetra and how is it different from a camera or video analytics system?",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "What kinds of factories and production environments does Almetra work in?",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "How does Almetra handle data privacy and worker concerns?",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Is Almetra only useful for improving existing lines, or can it help with new products and ramp-ups?",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Almetra Raises $19M to Boost Factory Productivity With AI",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "“We could see how much they produced, but not how they were producing it - and that was missing.”",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "In Bosch’s Miskolc plant in Hungary, four identical manual assembly lines produce e-bike batteries, each designed to deliver 1,500 units per shift. Performance reports were consistently positive: targets met, minimal interruptions, stable output. Yet on the shop floor, the story felt different.",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Operators and supervisors noticed irregular rhythms in the process. Some stations seemed perpetually busy, while others showed long idle times. Despite the green indicators, the line did not feel balanced. The Continuous Improvement (CI) team suspected untapped potential.",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Tracked what the line produced, but not how work actually flowed. Cycle time variation, walking and reaching motions between stations, and micro-delays were invisible.",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Since targets were technically being met, there was no automatic trigger to challenge the status quo. The CI team suspected that hidden waste was being masked by overstaffing, uneven workloads, or inefficient operator motion.",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "The suspicion was there - but proof was not. To move forward, the Miskolc team needed something they had never had before: a way to see the real process continuously, not just in occasional checks or time-study snapshots.",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "The system automatically analysed the video streams, detecting operator presence, motion patterns and activity levels, and correlating these behaviours directly with station-level output. Suddenly, everything that had been hidden - micro-delays, motion between stations, real cycle-time variation - came into view.",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Inefficiencies surfaced immediately, backed by video-based evidence rather than assumptions or gut feeling.",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "For the first time, the team could see how production changed depending on how many operators were active on the line. The line consistently met - and often exceeded - output targets with four operators instead of five. In several cases, operators stepped away from the line and production still stayed on target, revealing significant unused capacity.",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "2. Uneven workloads between stations",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Almetra Raises $19M to Boost Factory Productivity With AI",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Almetra helps manufacturing teams understand what's really happening on the production line, identify what's holding performance back, and make improvements with confidence instead of assumptions.",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Many factories have dashboards, MES systems, and OEE reports",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Using privacy-preserving video and AI, we continuously capture what's really happening across your production lines. Then, unlike most software, we work alongside your team to turn that insight into action and measurable results on the floor.",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "COMPLETE FACTORY CONTEXT",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Every signal is connected, interpreted, and checked against manufacturing reality. The result is not another generic answer, but guidance your teams can trust and act on.",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven on real shop floors.",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "What happens when the world's largest pump manufacturer uses AI to uncover what no one else could see?",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "How one of Europe’s leading heat pump manufacturers replaced manual time tracking with AI and lifted productivity by 20% at its Legnica plant.",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "— Christian Steinler, Factory Manager",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "What kinds of factories and production environments does Almetra work in?",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Almetra Raises $19M to Boost Factory Productivity With AI",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "What happens when the world's largest pump manufacturer uses AI to uncover what no one else could see?",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "After various improvement workshops - eight kaizens, tighter 5S, and optimized flow - the line had reached one of the factory’s highest efficiency levels. It was running so well that new improvement opportunities were hard to find, yet cost pressure kept rising as wages grew, absenteeism increased, and skilled operators became harder to hire.",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "The system continuously tracked how operators, tools, and materials moved, revealing what was really happening inside each cycle.",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Grundfos was able to maintain the same output while using 14% fewer labour hours, allowing the team to reallocate operators to other lines where additional capacity was needed.",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "How one of Europe’s leading heat pump manufacturers replaced manual time tracking with AI and lifted productivity by 20% at its Legnica plant.",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Almetra raises $19M on a breakthrough others missed: the AI that diagnoses manufacturing failure and the people who fix it",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "How Manual Process Intelligence Improves Manufacturing Efficiency",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "What kinds of factories and production environments does Almetra work in?",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Almetra Raises $19M to Boost Factory Productivity With AI",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "E-bike battery manufacturing",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "In Bosch’s Miskolc plant in Hungary, four identical manual assembly lines produce e-bike batteries, each designed to deliver 1,500 units per shift. Performance reports were consistently positive: targets met, minimal interruptions, stable output. Yet on the shop floor, the story felt different.",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Operators and supervisors noticed irregular rhythms in the process. Some stations seemed perpetually busy, while others showed long idle times. Despite the green indicators, the line did not feel balanced. The Continuous Improvement (CI) team suspected untapped potential.",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "The Miskolc team wanted to answer two critical questions: Could the same output be achieved with fewer operators? Or could higher throughput be reached with the same resources?",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "For the first time, the team could see how production changed depending on how many operators were active on the line. The line consistently met - and often exceeded - output targets with four operators instead of five. In several cases, operators stepped away from the line and production still stayed on target, revealing significant unused capacity.",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "The activity-per-station view showed that some operators were working close to full capacity while others had long idle periods. Almetra also revealed why: operators frequently left their stations to fetch materials or support neighbouring stations. This unnecessary motion amplified the imbalance and helped the team pinpoint exactly where layout adjustments and clearer task boundaries were needed.",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "3. Operators not always following standard work",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Cycle-time variance charts highlighted abnormal rhythms - short cycles mixed with long ones. When the team reviewed the automatically linked video clips, they saw that some operators weren’t following the defined SOP. This objective visibility made retraining straightforward and brought the line back to standard.",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Almetra’s cycle-time view showed frequent short cycles followed by longer pauses, a clear sign that operators were building buffers ahead of slower stations. Video clips confirmed the pattern and helped the team visualise how work was being unevenly distributed across the line.",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "After reviewing the data and retraining operators, the line became noticeably more stable and efficient. Cycle times moved closer to the defined standard, and buffering between stations dropped sharply. Almetra helped the team prove that the line could reach higher output with less resources.",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Operators required went from 5 to 4 (validated potential).",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "The project changed how the Miskolc plant approached continuous improvement. Instead of relying on spot checks, assumptions, or operator memory, the team gained continuous evidence of how the line actually operated. The change was simple but fundamental: the plant now had real data - showing what happened between cycles, where time was lost, and how staffing changes affected output.",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "INDUSTRIALIZATION ENGINEER, BOSCH",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "With that visibility, the team uncovered 19 percent hidden capacity, stabilised cycle times, reduced buffers, and validated that the line could run with fewer operators. None of this came from guesses or stopwatch snapshots; it came from continuously observing the real process and acting on what the data revealed.",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "For plants with manual or semi-manual work, the lesson is straightforward: you can’t improve what you can’t see.",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "What happens when the world's largest pump manufacturer uses AI to uncover what no one else could see?",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "How one of Europe’s leading heat pump manufacturers replaced manual time tracking with AI and lifted productivity by 20% at its Legnica plant.",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Almetra raises $19M on a breakthrough others missed: the AI that diagnoses manufacturing failure and the people who fix it",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "How Manual Process Intelligence Improves Manufacturing Efficiency",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "What kinds of factories and production environments does Almetra work in?",
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Almetra Raises $19M to Boost Factory Productivity With AI",
+    "url": "https://www.almetra.ai/customer-stories/viessmann-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "How one of Europe’s leading heat pump manufacturers replaced manual time tracking with AI and lifted productivity by 20% at its Legnica plant.",
+    "url": "https://www.almetra.ai/customer-stories/viessmann-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Heat pump manufacturing",
+    "url": "https://www.almetra.ai/customer-stories/viessmann-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Viessmann · Legnica plant, Poland",
+    "url": "https://www.almetra.ai/customer-stories/viessmann-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Before Almetra, employees at Viessmann’s Legnica plant had to record by hand how long each individual work step took. Today, cameras and AI capture that data continuously and objectively - and productivity on the equipped lines is up 20%.",
+    "url": "https://www.almetra.ai/customer-stories/viessmann-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Viessmann, the German heating technology group, produces heat pumps and heating systems at its plant in Legnica, Poland. With demand for heat pumps surging across Europe, the plant was under pressure to get more output from its existing manual assembly lines - without simply adding headcount in a tight labour market.",
+    "url": "https://www.almetra.ai/customer-stories/viessmann-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Manual recording by operators",
+    "url": "https://www.almetra.ai/customer-stories/viessmann-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Almetra connected the manual assembly areas in Legnica to standard industrial cameras - covering the work of 45 employees - and used AI to turn the video feeds into continuous process data. No special cameras, complex calibration or dedicated lighting were required.",
+    "url": "https://www.almetra.ai/customer-stories/viessmann-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Instead of a stopwatch and a clipboard, the plant now had an automatic, continuous record of every cycle: how long each step took, how often operators had to walk or wait, and where cycle times deviated from the standard.",
+    "url": "https://www.almetra.ai/customer-stories/viessmann-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Each deviation was linked to a short, anonymised video clip, so engineers and operators could review the root cause together and agree on the fix. Raw footage is deleted; only anonymised snippets are retained.",
+    "url": "https://www.almetra.ai/customer-stories/viessmann-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "The fastest repeatable cycles were identified and used as reference for onboarding and retraining operators.",
+    "url": "https://www.almetra.ai/customer-stories/viessmann-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Achieved on the lines equipped with Almetra since installation at the Legnica plant.",
+    "url": "https://www.almetra.ai/customer-stories/viessmann-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Up to 50% expected plant-wide",
+    "url": "https://www.almetra.ai/customer-stories/viessmann-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Plant manager Bartłomiej Magiera expects productivity to rise by up to 50% once the technology is rolled out across all of the plant’s lines.",
+    "url": "https://www.almetra.ai/customer-stories/viessmann-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Operators no longer record step times by hand - the AI captures everything automatically and objectively.",
+    "url": "https://www.almetra.ai/customer-stories/viessmann-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "What happens when the world's largest pump manufacturer uses AI to uncover what no one else could see?",
+    "url": "https://www.almetra.ai/customer-stories/viessmann-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Almetra raises $19M on a breakthrough others missed: the AI that diagnoses manufacturing failure and the people who fix it",
+    "url": "https://www.almetra.ai/customer-stories/viessmann-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "How Manual Process Intelligence Improves Manufacturing Efficiency",
+    "url": "https://www.almetra.ai/customer-stories/viessmann-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "What kinds of factories and production environments does Almetra work in?",
+    "url": "https://www.almetra.ai/customer-stories/viessmann-case-study",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Most AI tools arrive at the works council as a problem to manage. Almetra is designed so they become advocates not obstacles.",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Before Almetra, employees at Viessmann’s Legnica plant had to record by hand how long each individual work step took. Today, cameras and AI capture that data continuously and objectively - and productivity on the equipped lines is up 20%.",
+    "url": "https://www.almetra.ai/customer-stories/viessmann-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Almetra connected the manual assembly areas in Legnica to standard industrial cameras - covering the work of 45 employees - and used AI to turn the video feeds into continuous process data. No special cameras, complex calibration or dedicated lighting were required.",
+    "url": "https://www.almetra.ai/customer-stories/viessmann-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Every work step was timed automatically, replacing the paper-based recording that employees had previously done themselves.",
+    "url": "https://www.almetra.ai/customer-stories/viessmann-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Thomas is a seasoned entrepreneur and investor. After a successful exit of his company to a Fortune 500 firm, he led the establishment of the Venture Capital arm for 3M.",
+    "url": "https://www.almetra.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Manual processes are still a core part of the manufacturing industry. But advances in AI and computer vision hold the key to operational efficiency and digital transformation.",
+    "url": "https://www.almetra.ai/blog/manual-processes-in-the-era-of-ai-how-computer-vision-gives-manufacturers-an-edge",
+    "pass": 1
+   },
+   {
+    "quote": "Despite what many would assume, manual processes are still a core part of the manufacturing industry. From manual assembly and machine setups to material delivery and logistics, human work on the shop floor is critical to delivery, and for many industries, that’s unlikely to change soon.",
+    "url": "https://www.almetra.ai/blog/manual-processes-in-the-era-of-ai-how-computer-vision-gives-manufacturers-an-edge",
+    "pass": 1
+   },
+   {
+    "quote": "“With advancements in artificial intelligence (AI), computer vision is at a stage to become an industry-shaping technology and has exceptional promise along the supply chain – for our customers, employees, partners, and certainly the environment.” – Katja Busch, Chief Commercial Officer DHL & Head of DHL Customer Solutions and Innovation",
+    "url": "https://www.almetra.ai/blog/manual-processes-in-the-era-of-ai-how-computer-vision-gives-manufacturers-an-edge",
+    "pass": 1
+   },
+   {
+    "quote": "Most AI tools arrive at the works council as a problem to manage. Almetra is designed so they become advocates not obstacles.",
+    "url": "https://www.almetra.ai/blog/manual-processes-in-the-era-of-ai-how-computer-vision-gives-manufacturers-an-edge",
+    "pass": 1
+   },
+   {
+    "quote": "“Adherence to AI development standards is not only a horizontal and sectoral regulatory obligation, but should also be part of every company's software quality assurance. Testing and certification of complex applications play a central role in QA processes.” –",
+    "url": "https://www.almetra.ai/blog/bringing-reliable-and-trustworthy-ai-solutions-to-manufacturing-processes-almetra-certifai",
+    "pass": 1
+   },
+   {
+    "quote": "Most AI tools arrive at the works council as a problem to manage. Almetra is designed so they become advocates not obstacles.",
+    "url": "https://www.almetra.ai/blog/bringing-reliable-and-trustworthy-ai-solutions-to-manufacturing-processes-almetra-certifai",
+    "pass": 1
+   },
+   {
+    "quote": "broadly defines smart factories as being structured in three parts: data acquisition, data analysis, and intelligent factory automation.",
+    "url": "https://www.almetra.ai/blog/digital-transformation-and-smart-factories-embracing-modern-technologies-in-the-manufacturing-industry",
+    "pass": 1
+   },
+   {
+    "quote": "Most AI tools arrive at the works council as a problem to manage. Almetra is designed so they become advocates not obstacles.",
+    "url": "https://www.almetra.ai/blog/digital-transformation-and-smart-factories-embracing-modern-technologies-in-the-manufacturing-industry",
+    "pass": 1
+   },
+   {
+    "quote": "Most AI tools arrive at the works council as a problem to manage. Almetra is designed so they become advocates not obstacles.",
+    "url": "https://www.almetra.ai/blog/unlocking-the-power-of-almetra-ai-four-transformative-use-cases-for-computer-vision-in-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Most AI tools arrive at the works council as a problem to manage. Almetra is designed so they become advocates not obstacles.",
+    "url": "https://www.almetra.ai/blog/manufacturing-intelligence-almetra-delivers-assembly-line-gains-with-nvidia-metropolis-and-jetson",
+    "pass": 1
+   },
+   {
+    "quote": "How many employees does Almetra have?",
+    "url": "https://fundediq.co/almetra-almetra-ai-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "the disclosed figures only — a round announced without a number is listed and excluded from",
+    "url": "https://fundediq.co/almetra-almetra-ai-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Employee counts are reported bands, not exact headcounts. Founder and executive names carry",
+    "url": "https://fundediq.co/almetra-almetra-ai-funding/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Almetra detects meaningful deviations and sends contextual alerts through Microsoft Teams or email, so the right people can respond quickly.",
+    "url": "https://www.almetra.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "day 15, and we email you 3 days before that. Need something specific?",
+    "url": "https://fundediq.co/almetra-almetra-ai-funding/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Almetra - Turn every shift into a smarter decision — An agent is only as smart as its context. Almetra combines video, machine data, AI agents, and employee feedback into one living model of how production actually runs.",
+    "url": "https://www.almetra.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "About Almetra — Built for the Factories That Keep the World ... — Built from the Factory floor up. Almetra was founded on a simple belief: factories already hold the answers to many of their biggest challenges, but too much of that knowledge is still hidden in manual work, fragmented systems, and everyday shopfloor complexity.",
+    "url": "https://www.almetra.ai/about",
+    "pass": 3
+   },
+   {
+    "quote": "Almetraは、工場の生産ラインをプライバシーに配慮した映像解析とAIで... — Almetraは、工場の生産ラインをプライバシーに配慮した映像解析とAIで可視化し、作業の停滞や停止、実際のサイクル時間を把握するソフトを提供します。 原因分析から改善案の作成、効果の継続監視まで支援し、製造現場の生産性向上を後押しします。",
+    "url": "https://www.blackcrow.jp/38a67c1256d8802dafdce5cf1105165f",
+    "pass": 3
+   },
+   {
+    "quote": "工場の「見える化」を実現するAI——Almetraが16.3百万ユーロ調達、生産... — Jun 30, 2026 · ベルリン拠点のマニュファクチャリング・インテリジェンススタートアップ Almetra （旧社名Deltia）が、シリーズAラウンドで1,630万ユーロ（約1,900万ドル）を調達したことを発表した。",
+    "url": "https://www.studioglobal.ai/ja/discover/answers/search-fact-check-with-cited-sources-for-6a43bab1d5eb7b43b03bd35b",
+    "pass": 3
+   },
+   {
+    "quote": "アルメトラ、よりスマートな製造を推進するためにシリーズ A で 1,630... — Jun 25, 2026 · ベルリンに本拠を置く製造インテリジェンス企業 Almetra (旧名 Deltia) は、NAP、Merantix Capital、Robin Capital、Underline、Critical Ventures、およびビジネスエンジェルのグループの参加を得て、blisce/ が主導するシリーズ A 資金調達ラウンドで 1,630 万ユーロを調達しました。",
+    "url": "https://www3.to/アルメトラ、よりスマートな製造を推進するため/",
+    "pass": 3
+   },
+   {
+    "quote": "Almetra in Japanese: アルメトラ — Almetra as a first name in Japanese: アルメトラ (katakana), あるめとら (hiragana). Explore kanji variations, meanings, and pronunciation for the given name Almetra.",
+    "url": "https://japanese-names.info/my-name-in-japanese/first-name/almetra/",
+    "pass": 3
+   },
+   {
+    "quote": "Almetra - lossless.group — Almetra is an AI-based process-analytics platform for Advanced Manufacturing that aims to give teams continuous visibility into manual shop-floor operations. It uses cameras and flexible AI analysis to identify productivity, quality, and process-improvement opportunities.",
+    "url": "https://www.lossless.group/toolkit/vertical/industrialtech/almetra",
+    "pass": 3
+   },
+   {
+    "quote": "Grundfos x Almetra - Customer Story — What happens when the world's largest pump manufacturer uses AI to uncover what no one else could see? “We’d already driven huge gains manually - but eventually hit a wall. Almetra showed us what we couldn’t see and helped us increase output again.”",
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Stories — Results from the Factory Floor — Almetra — How world-leading manufacturers use Almetra to close the gap between reported data and reality — and the measurable results they achieved when they did.",
+    "url": "https://www.almetra.ai/customer-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Almetra x Fluidra Case Study - YouTube — Nov 10, 2026 · At Fluidra’s Idegis plant in Alicante, Spain, using Almetra in daily shop-floor operations helped increase assembly-line productivity by 15%.",
+    "url": "https://www.youtube.com/watch?v=4GGbPAYZayM",
+    "pass": 3
+   },
+   {
+    "quote": "Almetra: Factory Intelligence Rebrand | Allsite Studio — Rebrand, website design, and Framer development for the manufacturing intelligence platform formerly known as Deltia. Explore the Almetra case study by…",
+    "url": "https://www.allsite.pro/work/almetra",
+    "pass": 3
+   },
+   {
+    "quote": "Almetra AI: Enterprise AI Product Design | Grauberg — Case study: designing Almetra AI's enterprise product from 0 to 1, turning computer-vision data from assembly lines into insights line leads act on.",
+    "url": "https://grauberg.co/work/almetra-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Almetra 2026 Company Profile: Valuation, Funding & Investors ...Almetra: Funding, Investors & Team (Nov 2026) | FundedIQAlmetra — Funding, Investors & Team | SeedtableAbout Almetra — Built for the Factories That Keep the World ...Maximilian Fischer - Almetra | FounderlandAlmetra €16.3M Series A Funding (2026) | Fundup AIAlmetra Stock Price, Funding, Valuation, Revenue & Financial ... — Information",
+    "url": "https://pitchbook.com/profiles/company/518402-08",
+    "pass": 3
+   },
+   {
+    "quote": "Almetra: Funding, Investors & Team (Nov 2026) | FundedIQ — Almetra is an Artificial Intelligence company in Berlin, Germany. Raised $18.5M across 1 round; latest a Series A in Jun 2026. Investors and funding history.",
+    "url": "https://fundediq.co/almetra-almetra-ai-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Almetra — Funding, Investors & Team | Seedtable — Sep 19, 2026 · What changed at Almetra recently — detected automatically from funding, hiring and leadership data.",
+    "url": "https://seedtable.com/companies/almetra",
+    "pass": 3
+   },
+   {
+    "quote": "About Almetra — Built for the Factories That Keep the World ... — Almetra was founded to close the gap between what manufacturing systems report and what actually happens on the floor. This is who we are and why it matters.",
+    "url": "https://www.almetra.ai/about",
+    "pass": 3
+   },
+   {
+    "quote": "Maximilian Fischer - Almetra | Founderland — Almetra has grown to around 40 employees, counts Bosch, Siemens Energy, ABB, and Aumovio among its clients, and has raised over 20M euros in total funding, with customers reporting productivity gains of up to 20 percent.",
+    "url": "https://www.founderland.ai/founder/maximilian-fischer",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Almetra: Factory Intelligence Rebrand | Allsite Studio",
+    "url": "https://www.allsite.pro/work/almetra",
+    "pass": 3
+   },
+   {
+    "quote": "Factory Intelligence Rebrand",
+    "url": "https://www.allsite.pro/work/almetra",
+    "pass": 3
+   },
+   {
+    "quote": "We developed the rebrand, website design, and Framer implementation around the idea of making real shop-floor work visible without turning the product into surveillance software. The experience explains how privacy-preserving video, machine data, and operational context become measurable improvements in productivity, cycle time, and automation readiness.",
+    "url": "https://www.allsite.pro/work/almetra",
+    "pass": 3
+   },
+   {
+    "quote": "Almetra (formerly Deltia) is a Series A manufacturing intelligence company in Berlin that has raised $19M. Allsite led the rebrand, website design and Framer build as the company moved from process analytics to a full manufacturing intelligence layer.",
+    "url": "https://www.allsite.pro/work/almetra",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Almetra Official (@Almetra_ai) / X We're building a community for people who make AI work in the physical world. 💬 Join us: discord.gg/9Q95TXjBK 🏭 About: almetra.ai 🛠️ Careers: almetra.ai/careers",
+    "url": "https://x.com/Almetra_ai",
+    "pass": 3
+   },
+   {
+    "quote": "Replies by Almetra Official (@Almetra_ai) / X Timeline @Almetra_ai hasn’t replied When they reply, their replies will show up here.",
+    "url": "https://x.com/Almetra_ai/with_replies",
+    "pass": 3
+   },
+   {
+    "quote": "#Almetra, the #Berlin-based manufacturing intelligence ... #Almetra, the #Berlin -based manufacturing intelligence company formerly known as #Deltia, today announced a €16 million #SeriesA funding round to accelerate product development and international expansion 🇩🇪 🌟",
+    "url": "https://x.com/EU_Startups/status/2070153544909336908",
+    "pass": 3
+   },
+   {
+    "quote": "Almetra Lashara (@reahard_johnyy) / X Almetra Lashara @reahard_johnyy businessperson Moldova #PIECE #BITCOIN 🧑🎤 Miramar Joined February 2023",
+    "url": "https://x.com/reahard_johnyy",
+    "pass": 3
+   },
+   {
+    "quote": "Almetra Official (@Almetra_ai) / X Nov 24, 2026 · We're building a community for people who make AI work in the physical world. 💬 Join us: discord.gg/9Q95TXjBK 🏭 About: almetra.ai 🛠️ Careers: almetra.ai/careers",
+    "url": "https://x.com/Almetra_ai",
+    "pass": 3
+   },
+   {
+    "quote": "Dreams (@almetra92) / X 0 followers · 83 following. Joined Sep 2015. See the latest conversations with @almetra92",
+    "url": "https://x.com/almetra92",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Almetra - LinkedIn Almetra | 6,032 followers on LinkedIn. Unlocking a new level of productivity in manual assembly with the power of computer vision and AI-based analytics | Deltia is now Almetra!",
+    "url": "https://www.linkedin.com/company/almetra-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Almetra W. - Greater Phoenix Area | Professional Profile ...Almetra Bethlehem - Advocate | LinkedInAmetra | LinkedInAlmetra Ries - Customer Service Rep at GT&T (Mobile Money ...Anton Rimbau - Almetra | LinkedInAmetra Group - LinkedIn Location: Greater Phoenix Area · 454 connections on LinkedIn. View Almetra W.’s profile on LinkedIn, a professional community of 1 billion members. · Experience: Advo",
+    "url": "https://www.linkedin.com/in/almetra-w-89393744",
+    "pass": 3
+   },
+   {
+    "quote": "Almetra Bethlehem - Advocate | LinkedInAmetra | LinkedInAlmetra Ries - Customer Service Rep at GT&T (Mobile Money ...Anton Rimbau - Almetra | LinkedInAmetra Group - LinkedIn · Experience: Advocare Incorporated · Education: Murdoch University · Location: Australia · 500+ connections on LinkedIn. View Almetra Bethlehem’s profile on LinkedIn, a professional... Ametra | 2,861 followers on LinkedIn. In",
+    "url": "https://au.linkedin.com/in/almetra-bethlehem-30053123",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.almetra.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.almetra.ai/customer-stories/bosch-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.almetra.ai/customer-stories/viessmann-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.almetra.ai/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.almetra.ai/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.almetra.ai/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.almetra.ai/blog/manual-processes-in-the-era-of-ai-how-computer-vision-gives-manufacturers-an-edge",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.almetra.ai/customer-stories/fluidra-video-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.almetra.ai/blog/bringing-reliable-and-trustworthy-ai-solutions-to-manufacturing-processes-almetra-certifai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.almetra.ai/blog/digital-transformation-and-smart-factories-embracing-modern-technologies-in-the-manufacturing-industry",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.almetra.ai/blog/unlocking-the-power-of-almetra-ai-four-transformative-use-cases-for-computer-vision-in-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.almetra.ai/blog/manufacturing-intelligence-almetra-delivers-assembly-line-gains-with-nvidia-metropolis-and-jetson",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.blackcrow.jp/38a67c1256d8802dafdce5cf1105165f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.studioglobal.ai/ja/discover/answers/search-fact-check-with-cited-sources-for-6a43bab1d5eb7b43b03bd35b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ametektest.com/contactus/international-distributors",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.plamatels.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metragroup.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ametek.com/contact-us/global-locations",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://japanese-names.info/my-name-in-japanese/first-name/almetra/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://lossless.group/toolkit/vertical/industrialtech/almetra",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=4GGbPAYZayM",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.allsite.pro/work/almetra",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/518402-08",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://fundediq.co/almetra-almetra-ai-funding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://seedtable.com/companies/almetra",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Almetra_ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Almetra_ai/with_replies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/EU_Startups/status/2070153544909336908",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/reahard_johnyy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/almetra-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/almetra-w-89393744",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://au.linkedin.com/in/almetra-bethlehem-30053123",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Almetra_ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/almetra92",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Almetra 日本 導入",
+   "results": [
+    "https://www.almetra.ai/",
+    "https://www.almetra.ai/about",
+    "https://www.blackcrow.jp/38a67c1256d8802dafdce5cf1105165f",
+    "https://www.studioglobal.ai/ja/discover/answers/search-fact-check-with-cited-sources-for-6a43bab1d5eb7b43b03bd35b",
+    "https://www3.to/アルメトラ、よりスマートな製造を推進するため/",
+    "https://news.mynavi.jp/article/20261120-alpine-a290/",
+    "https://allmetra.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Almetra 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.ametektest.com/contactus/international-distributors",
+    "https://www.plamatels.com/",
+    "https://metragroup.com/",
+    "https://www.ametek.com/contact-us/global-locations",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.analog.com/jp/who-we-are/corporate-information.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Almetra Japan",
+   "results": [
+    "https://www.almetra.ai/",
+    "https://www.almetra.ai/about",
+    "https://japanese-names.info/my-name-in-japanese/first-name/almetra/",
+    "https://www.lossless.group/toolkit/vertical/industrialtech/almetra",
+    "https://www.arkema.com/japan/ja/",
+    "https://allmetra.com/",
+    "https://allmetra.com/about-us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Almetra manufacturing customer case study",
+   "results": [
+    "https://www.almetra.ai/customer-stories/grundfos-case-study",
+    "https://www.almetra.ai/customer-stories",
+    "https://www.youtube.com/watch?v=4GGbPAYZayM",
+    "https://www.allsite.pro/work/almetra",
+    "https://grauberg.co/work/almetra-ai",
+    "https://allmetra.com/",
+    "https://critical-ventures.com/news/almetra-builders-chair-2026"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Almetra white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.spectrum.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Almetra founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/518402-08",
+    "https://fundediq.co/almetra-almetra-ai-funding/",
+    "https://seedtable.com/companies/almetra",
+    "https://www.almetra.ai/about",
+    "https://www.founderland.ai/founder/maximilian-fischer",
+    "https://fundup.ai/recently-funded-startups/company/1982b92efbc1f0c661b2586c7f3f365256d44c62c5cb5fc1a5fc031e00225596/almetra",
+    "https://www.cbinsights.com/company/deltia/financials"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Almetra",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/tsukune64__/n/ncd50947830b8",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/gusaoyukkuri/n/na20719adee3f",
+    "https://note.com/ipusiro/n/nc92ad555b463"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Almetra",
+   "results": [
+    "https://x.com/Almetra_ai",
+    "https://x.com/Almetra_ai/with_replies",
+    "https://x.com/EU_Startups/status/2070153544909336908",
+    "https://x.com/reahard_johnyy",
+    "https://x.com/tech_eu/status/2070039517533254107",
+    "https://x.com/TFNBreakingNews/status/2070060434720428518",
+    "https://x.com/AlmetaH36681"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Almetra",
+   "results": [
+    "https://www.linkedin.com/company/almetra-ai",
+    "https://www.linkedin.com/in/almetra-w-89393744",
+    "https://au.linkedin.com/in/almetra-bethlehem-30053123",
+    "https://in.linkedin.com/company/ametraalpha",
+    "https://gy.linkedin.com/in/almetra-ries-8515a082",
+    "https://es.linkedin.com/in/antonrimbau",
+    "https://fr.linkedin.com/company/ametra"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Almetra",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Almetra note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.almetra.ai/",
+    "https://www.almetra.ai/about",
+    "https://www.founderland.ai/founder/maximilian-fischer",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Almetra X 投稿",
+   "results": [
+    "https://x.com/Almetra_ai",
+    "https://www.almetra.ai/",
+    "https://x.com/almetra92",
+    "https://www.instagram.com/almetra.almetra/",
+    "https://www.instagram.com/almetra__s/",
+    "https://www.almetra.ai/customer-stories",
+    "https://allmetra.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部26頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部26頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部26頁・検索12回）"
+ }
+}

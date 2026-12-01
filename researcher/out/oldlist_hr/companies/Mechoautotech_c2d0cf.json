@@ -1,0 +1,793 @@
+{
+ "name": "Mechoautotech",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Logistics / SCM｜未接触",
+ "researched_at": "2026-12-01T07:47:19.458384+00:00",
+ "official_url": "https://mechoautotech.com/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$15,000",
+    "url": "https://prospeo.io/c/mecho-autotech-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/mecho-autotech-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "4 Harvey Road Alagomeji, Yaba, Lagos 100001, NG",
+    "url": "https://prospeo.io/c/mecho-autotech-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2021",
+    "url": "https://prospeo.io/c/mecho-autotech-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Contact your hosting provider letting them know your web server is not completing requests. An Error 522 means that the request was able to connect to your web server, but that the request didn't finish. The most likely cause is that something on your server is hogging resources.",
+    "url": "https://mechoautotech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Pre-Series A（2023-09）",
+    "url": "https://www.firstcvc.jp/global/mechoautotech.com",
+    "pass": 3
+   },
+   {
+    "quote": "© Newspaper WordPress Theme by TagDiv",
+    "url": "https://eletsu.jp/5354/",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive, Vehicle Maintenance Service, Vehicle Inspection Service, Mecho Autotech Mobile App, Vehicle Diagnostic Report, Vehicle Diagnostic Service, Vehicle Pre-Purchase Inspection, Vehicle Repair Service, Vehicle Subscription Plan",
+    "url": "https://prospeo.io/c/mecho-autotech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/mecho-autotech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/mecho-autotech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Mecho Autotech has approximately",
+    "url": "https://prospeo.io/c/mecho-autotech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/mecho-autotech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/mecho-autotech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/mecho-autotech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing and social media tools",
+    "url": "https://getlatka.com/companies/mechoautotech.com#funding",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "ナイジェリアの小売消費者は、自動車の修理を実施するためにOEMの整備士、アフターマーケットの技術者、または道路上の整備士の3つの選択肢を持っています",
+    "url": "https://eletsu.jp/5354/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車部品が自社製造されているため、OEMの技術者は高品質ながら高額なサービスを提供します",
+    "url": "https://eletsu.jp/5354/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Mecho Autotechは、東京のベンチャーキャピタル企業であるGlobal Brain Corporationとパートナーシップを築き、アフターセールス予備部品の輸入と流通の管理をサポートします",
+    "url": "https://eletsu.jp/5354/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Mechoの資金調達・投資家情報 | 海外スタートアップ | FIRST CVC — Mecho（Mecho Autotech）は、ナイジェリアのラゴスを拠点とするオートテック企業です。 アフリカにおける自動車整備業界の断片化や品質の不透明さ、部品不足といった課題を解決するため、オンデマンドの車両点検...",
+    "url": "https://www.firstcvc.jp/global/mechoautotech.com",
+    "pass": 3
+   },
+   {
+    "quote": "Mecho Autotechに関するプレスリリース・ニュースリリースのPR TIMES — Apr 27, 2023 · 「Mecho Autotech」に関するプレスリリース一覧 表示切替 サムネイルビューに切り替え",
+    "url": "https://prtimes.jp/topics/keywords/Mecho+Autotech",
+    "pass": 3
+   },
+   {
+    "quote": "【予想を超える勢い！】Mecho Autotechが2.4億ドル調達！卸売り自動車... — Sep 15, 2023 · スタートアップのMecho Autotechは、自動車の予備部品、車両の修理およびメンテナンスサービスを提供する企業であり、2.4百万ドルのプリシリーズAラウンドを調達しました。",
+    "url": "https://eletsu.jp/5354/",
+    "pass": 3
+   },
+   {
+    "quote": "Mecho Autotechが240万ドルを調達し、卸売りのスペアパーツ配布に進出... — Mecho Autotechは、スマートな自動車部品の製造と販売に特化した企業です。 最近の報道によると、同社は240万ドルの資金調達を行い、スマートな自動車部品の卸売り事業に進出する計画を明らかにした。",
+    "url": "https://uniqorns.jp/news/mecho-autotechが240万ドルを調達し、卸売りのスペアパーツ配/",
+    "pass": 3
+   },
+   {
+    "quote": "Mecho Autotech Ltd | LinkedIn — Mecho Autotech Ltd | 3,194 followers on LinkedIn. Automobile Maintenance | Automobile Repair | Automobile Spare Parts | www.mechoautotech.com | We are a company with a large network of seasoned technicians available for all your vehicle Repair and Maintenance needs.",
+    "url": "https://ng.linkedin.com/company/mechoautocare",
+    "pass": 3
+   },
+   {
+    "quote": "Mecho Autotech Ltd | LinkedIn — Automobile Maintenance | Automobile Repair | Automobile Spare Parts | www.mechoautotech.com | We are a company with a large network of seasoned technicians available for all your vehicle Repair...",
+    "url": "https://jp.linkedin.com/company/mechoautocare",
+    "pass": 3
+   },
+   {
+    "quote": "【予想を超える勢い！】Mecho Autotechが2.4億ドル調達！卸売り自動車... — Sep 15, 2023 · Mecho Autotechは、東京のベンチャーキャピタル企業であるGlobal Brain Corporationとパートナーシップを築き、アフターセールス予備部品の輸入と流通の管理をサポートします。",
+    "url": "https://eletsu.jp/5354/",
+    "pass": 3
+   },
+   {
+    "quote": "アフリカの自動車修理を簡単にするMecho Autotech — Mecho Autotechは、車両のメンテナンスと修理を簡素化する役割を担います。 本プラットフォームを利用することで、整備士との迅速な接続、車両費用の追跡、メンテナンス履歴の管理が容易になり、日々の業務効率が向上します。",
+    "url": "https://huntscreens.com/ja/products/mecho-autotech",
+    "pass": 3
+   },
+   {
+    "quote": "How Mecho Autotech is going from a vehicle repair and ... — Oct 16, 2023 · After maintaining and repairing cars for two years, Mecho discovered that 80% of the time, vehicles need new spare parts whenever they enter a mechanic workshop, and when these parts are not readily available, cars are not fixed on time and customers are dissatisfied.",
+    "url": "https://techpoint.africa/insight/mecho-autotech-from-vehicle-repair-to-data-company/",
+    "pass": 3
+   },
+   {
+    "quote": "Mecho Autotech Revenue, Funding & Valuation - prospeo.io — When was Mecho Autotech founded? Mecho Autotech was founded in 2021, making it 5 years old. The company has established itself as a significant player in its industry over this time.",
+    "url": "https://prospeo.io/c/mecho-autotech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Mecho Autotech Ltd – Revenue, Valuation & Top Competitors – 2026 — Revenue, valuation, and funding figures for Mecho Autotech Ltd are estimates based on publicly available information, industry analysis, regulatory filings, company-provided profile updates, and proprietary data aggregation methods.",
+    "url": "https://compworth.com/company/mecho-autotech-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Mecho Autotech - 2026 Company Profile, Team, Funding ... - Tracxn — Feb 13, 2026 · Mecho Autotech is a seed company based in Lagos (Nigeria), founded in 2021 by Ayoola Akinkunmi and Olusegun Owoade. It operates as a Provider of repair and maintenance services aggregator.",
+    "url": "https://tracxn.com/d/companies/mechoautotech/___eFgp0Bgz-wdl2OrZUaz1LU_I_S_Qhu0dtjvi0JSq_0",
+    "pass": 3
+   },
+   {
+    "quote": "How Mecho Autotech hit $12.8M revenue with a 87 person team in... — Explore the complete funding history and valuation milestones for this company. Below you'll find detailed information about each funding round, including investment amounts, lead investors, and key financial metrics that have shaped the company's growth trajectory.",
+    "url": "https://getlatka.com/companies/mechoautotech.com/funding",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Automotive, Vehicle Maintenance Service, Vehicle Inspection Service, Mecho Autotech Mobile App, Vehicle Diagnostic Report, Vehicle Diagnostic Service, Vehicle Pre-Purchase Inspection, Vehicle Repair Service, Vehicle Subscription Plan",
+    "url": "https://prospeo.io/c/mecho-autotech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "We are a company with a large network of seasoned technicians available for all your vehicle Repair and Maintenance needs.",
+    "url": "https://prospeo.io/c/mecho-autotech-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Mecho Autotech Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/mecho-autotech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Mecho Autotech Revenue",
+    "url": "https://prospeo.io/c/mecho-autotech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Mecho Autotech",
+    "url": "https://prospeo.io/c/mecho-autotech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/mecho-autotech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/mecho-autotech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/mecho-autotech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Mecho Autotech?",
+    "url": "https://prospeo.io/c/mecho-autotech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Mecho Autotech generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/mecho-autotech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/mecho-autotech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/mecho-autotech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Mecho Autotech have?",
+    "url": "https://prospeo.io/c/mecho-autotech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/mecho-autotech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Mecho Autotech Revenue 2024: $12.8M Est.",
+    "url": "https://getlatka.com/companies/mechoautotech.com#funding",
+    "pass": 3
+   },
+   {
+    "quote": "Mecho Autotech revenue",
+    "url": "https://getlatka.com/companies/mechoautotech.com#funding",
+    "pass": 3
+   },
+   {
+    "quote": "Mecho Autotech has not published its revenue. GetLatka estimates it at about $12.8M a year (December 2024).",
+    "url": "https://getlatka.com/companies/mechoautotech.com#funding",
+    "pass": 3
+   },
+   {
+    "quote": "All 2 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/mechoautotech.com#funding",
+    "pass": 3
+   },
+   {
+    "quote": "Mecho Autotech CEO, founders & employees",
+    "url": "https://getlatka.com/companies/mechoautotech.com#funding",
+    "pass": 3
+   },
+   {
+    "quote": "Olusegun Owoade founded Mecho Autotech in 2021 and runs it as CEO. Mecho Autotech had 87 employees (December 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/mechoautotech.com#funding",
+    "pass": 3
+   },
+   {
+    "quote": "What is Mecho Autotech's revenue?",
+    "url": "https://getlatka.com/companies/mechoautotech.com#funding",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Mecho Autotech's revenue at about",
+    "url": "https://getlatka.com/companies/mechoautotech.com#funding",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Mecho Autotech have?",
+    "url": "https://getlatka.com/companies/mechoautotech.com#funding",
+    "pass": 3
+   },
+   {
+    "quote": "employees in December 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/mechoautotech.com#funding",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/mechoautotech.com#funding",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/mechoautotech.com#funding",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/mecho-autotech-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Say goodbye to past problems and hello to smooth rides. At ... Mecho Autotech Ltd (@mechoautocare). 34 views. Say goodbye to past problems and hello to smooth rides. At Mecho, we help you focus on what’s ahead. Book a session for a fresh tune-up. #car #mechanicsinLagos #mechoautotech #carservice",
+    "url": "https://x.com/mechoautocare/status/1822923203481911710",
+    "pass": 3
+   },
+   {
+    "quote": "Do you remember our solution for you? Download Mecho App to ... Mecho Autotech Ltd (@mechoautocare). Do you remember our solution for you? Download Mecho App to check it out. #mechoautotech #mechoapp",
+    "url": "https://x.com/mechoautocare/status/1603060827208179713",
+    "pass": 3
+   },
+   {
+    "quote": "Every car owner should have these 5 essential tools in their ... Mecho Autotech Ltd (@mechoautocare). 4 likes 336 views. Every car owner should have these 5 essential tools in their toolkit! #mechoautotech #cartools #driverstools",
+    "url": "https://x.com/mechoautocare/status/1654500192626913289",
+    "pass": 3
+   },
+   {
+    "quote": "Here is a piece of advice for everyone whose car was affected ... Mecho Autotech Ltd (@mechoautocare). Here is a piece of advice for everyone whose car was affected by the flood this month. Take caution, so you don't cause more damage. #floodedcars #mechoautotech",
+    "url": "https://x.com/mechoautocare/status/1548999852008390657",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Mecho Autotech Ltd | LinkedIn Mecho Autotech Ltd | 3,194 followers on LinkedIn. Automobile Maintenance | Automobile Repair | Automobile Spare Parts | www.mechoautotech.com | We are a company with a large network of...",
+    "url": "https://ng.linkedin.com/company/mechoautocare",
+    "pass": 3
+   },
+   {
+    "quote": "#mechoautotech | Mecho Autotech Ltd | 10 comments - LinkedIn We have moved!!! Our corporate office is now located at No. 4 Harvey Road, St. Agnes, Herbert Macaulay Road, Yaba, Lagos state. #mechoautotech | 10 comments on LinkedIn",
+    "url": "https://www.linkedin.com/posts/mechoautocare_mechoautotech-activity-6928267173253529601-ivbM",
+    "pass": 3
+   },
+   {
+    "quote": "Ishola Bukola - Mecho Autotech Limited | LinkedIn Mecho Autotech Limited · Experience: Mecho Autotech Ltd · Education: Ekiti state university · Location: Surulere · 300 connections on LinkedIn. View Ishola Bukola’s profile on LinkedIn,...",
+    "url": "https://ng.linkedin.com/in/ishola-bukola-4b477b19a",
+    "pass": 3
+   },
+   {
+    "quote": "#mechoautotech | Mecho Autotech Ltd - LinkedIn Servicing, repairs, maintenance, and inspections. Everything from the comfort of your home but even BETTER! Update your app to see new features guaranteed to make any car owner dance...",
+    "url": "https://www.linkedin.com/posts/mechoautocare_mechoautotech-activity-7302990736851898368-Q7XC",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Mecho Autotech Ltd | Lagos - FacebookMecho Autocare | Lagos - FacebookMecho Autotech - FacebookHi, welcome to Mecho Autotech where... - Mecho Autotech Ltd ...Avoid unexpected breakdowns, costly repairs and unreliable ...Mecho Autotech is always the right... - Mecho Autotech LtdThis year, many people will aspire to be better, build larger ... Dec 4, 2024 · Here’s why people trust us: Affordable pri",
+    "url": "https://www.facebook.com/mechoautocare/",
+    "pass": 3
+   },
+   {
+    "quote": "Hi, welcome to Mecho Autotech where... - Mecho Autotech Ltd ... Jun 21, 2021 · Hi, welcome to Mecho Autotech where we offer the best automobile repair service you could ever think of. We will be our glad to do business with you.",
+    "url": "https://www.facebook.com/mechoautocare/posts/hi-welcome-to-mecho-autotech-where-we-offer-the-best-automobile-repair-service-y/100440318965316/",
+    "pass": 3
+   },
+   {
+    "quote": "Mecho Autocare | Lagos - Facebook Mar 10, 2025 · Mecho Autotech Accelerates Automotive Revolution with $2.4 Million Pre-Series A Funding - Mecho Blog",
+    "url": "https://www.facebook.com/mechoautotechltd/",
+    "pass": 3
+   },
+   {
+    "quote": "Mecho Autotech - Facebook Mecho Autotech. 32 followers. Mecho Autotech is a digital technology driven platform for vehicle repair and maintenance needs. We",
+    "url": "https://www.facebook.com/mechoautotech/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://mechoautotech.com/",
+    "status": "http_522",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.firstcvc.jp/global/mechoautotech.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/topics/keywords/Mecho+Autotech",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://eletsu.jp/5354/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atotech.com/japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ng.linkedin.com/company/mechoautocare",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.mevotech.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mechoshade.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meikoh.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atotech.com/japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/mechoautocare",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://eletsu.jp/5354/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/topics/keywords/Mecho+Autotech",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/gwp-inc/case-study/mecho-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.youtube.com/playlist?list=PLqIawOCUEG3IUCQIDyy2XQWHu-myWraVy",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mechoshade.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.salesforce.com/partners/become-a-partner/?bc=OTH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://medium.com/blog/partner-program-update-starting-june-1-were-rewarding-editors-for-stories-they-edit-aaec12a97cea",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.autodesk.com/support/partners",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/mecho-autotech-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/mecho-autotech-ltd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/mechoautotech/___eFgp0Bgz-wdl2OrZUaz1LU_I_S_Qhu0dtjvi0JSq_0",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://getlatka.com/companies/mechoautotech.com#funding",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/mechoautocare/status/1822923203481911710",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/mechoautocare/status/1603060827208179713",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/mechoautocare/status/1654500192626913289",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/mechoautocare/status/1548999852008390657",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ng.linkedin.com/company/mechoautocare",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/mechoautocare_mechoautotech-activity-6928267173253529601-ivbM",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ng.linkedin.com/in/ishola-bukola-4b477b19a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/mechoautocare_mechoautotech-activity-7302990736851898368-Q7XC",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/mechoautocare/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/mechoautocare/posts/hi-welcome-to-mecho-autotech-where-we-offer-the-best-automobile-repair-service-y/100440318965316/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/mechoautotechltd/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/mechoautotech/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ng.linkedin.com/company/mechoautocare",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Mechoautotech 日本 導入",
+   "results": [
+    "https://www.firstcvc.jp/global/mechoautotech.com",
+    "https://prtimes.jp/topics/keywords/Mecho+Autotech",
+    "https://eletsu.jp/5354/",
+    "https://www.atotech.com/japan/",
+    "https://uniqorns.jp/news/mecho-autotechが240万ドルを調達し、卸売りのスペアパーツ配/",
+    "https://prtimes.jp/main/html/rd/p/000000279.000047342.html",
+    "https://globalbrains.com/posts/invested-in-mecho-autotech"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mechoautotech 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ng.linkedin.com/company/mechoautocare",
+    "https://www.mevotech.com/",
+    "https://www.mechoshade.com/",
+    "https://www.meikoh.com/",
+    "https://mecatech.co.uk/",
+    "https://www.rockauto.com/en/parts/mevotech",
+    "https://www.autotechnic.co.jp/",
+    "https://www.digitalorigin.tw/global/ja/taiwan-distributor/",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://www.facebook.com/gaggiajapan/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Mechoautotech Japan",
+   "results": [
+    "https://www.atotech.com/japan/",
+    "https://jp.linkedin.com/company/mechoautocare",
+    "https://eletsu.jp/5354/",
+    "https://prtimes.jp/topics/keywords/Mecho+Autotech",
+    "https://huntscreens.com/ja/products/mecho-autotech",
+    "https://uniqorns.jp/news/mecho-autotechが240万ドルを調達し、卸売りのスペアパーツ配/",
+    "https://www.mevotech.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mechoautotech manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/gwp-inc/case-study/mecho-customer-case-study",
+    "https://www.casestudies.com/",
+    "https://www.youtube.com/playlist?list=PLqIawOCUEG3IUCQIDyy2XQWHu-myWraVy",
+    "https://www.mechoshade.com/case-studies/",
+    "https://techpoint.africa/insight/mecho-autotech-from-vehicle-repair-to-data-company/",
+    "https://techcrunch.com/2022/02/09/mecho-autotech-gets-2-15m-to-expand-vehicle-maintenance-and-repair-services-in-nigeria/",
+    "https://techcrunch.com/2023/09/14/mecho-autotech-raises-2-4m-ventures-into-wholesale-spare-parts-distribution/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mechoautotech white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://medium.com/blog/partner-program-update-starting-june-1-were-rewarding-editors-for-stories-they-edit-aaec12a97cea",
+    "https://www.autodesk.com/support/partners",
+    "https://partners.adobe.com/digitalexperience/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.disneyplus.com/welcome/partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mechoautotech founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/mecho-autotech-revenue",
+    "https://compworth.com/company/mecho-autotech-ltd",
+    "https://tracxn.com/d/companies/mechoautotech/___eFgp0Bgz-wdl2OrZUaz1LU_I_S_Qhu0dtjvi0JSq_0",
+    "https://getlatka.com/companies/mechoautotech.com/funding",
+    "https://startupintros.com/orgs/mecho",
+    "https://pitchbook.com/profiles/company/471001-96",
+    "https://getlatka.com/companies/mechoautotech.com/team"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Mechoautotech",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/winracingclub",
+    "https://note.com/tag/長野旅行",
+    "https://note.com/tag/緊急要請",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Mechoautotech",
+   "results": [
+    "https://x.com/mechoautocare/status/1822923203481911710",
+    "https://x.com/mechoautocare/status/1603060827208179713",
+    "https://x.com/mechoautocare/status/1654500192626913289",
+    "https://x.com/mechoautocare/status/1548999852008390657",
+    "https://x.com/mechoautocare/status/1864246268765327453",
+    "https://x.com/mechoautocare/status/1734845650708377953",
+    "https://x.com/mechoautocare/status/1849785462925426863"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Mechoautotech",
+   "results": [
+    "https://ng.linkedin.com/company/mechoautocare",
+    "https://www.linkedin.com/posts/mechoautocare_mechoautotech-activity-6928267173253529601-ivbM",
+    "https://ng.linkedin.com/in/ishola-bukola-4b477b19a",
+    "https://www.linkedin.com/posts/mechoautocare_mechoautotech-activity-7302990736851898368-Q7XC",
+    "https://www.linkedin.com/posts/mechoautocare_iusemecho-mechoautotech-freevehiclescan-activity-6914567920576585728-Ozqy",
+    "https://www.linkedin.com/posts/mechoautocare_mechoautotech-website-activity-7056990443728683008-aWLP",
+    "https://www.linkedin.com/posts/mechoautocare_mecho-autotech-accelerates-automotive-revolution-activity-7108062774961840128-gtJv"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Mechoautotech",
+   "results": [
+    "https://www.facebook.com/mechoautocare/",
+    "https://www.facebook.com/mechoautocare/posts/hi-welcome-to-mecho-autotech-where-we-offer-the-best-automobile-repair-service-y/100440318965316/",
+    "https://www.facebook.com/mechoautotechltd/",
+    "https://www.facebook.com/mechoautotech/",
+    "https://www.facebook.com/mechoautocare/videos/299483725654525/",
+    "https://www.facebook.com/mechoautocare/videos/this-year-many-people-will-aspire-to-be-better-build-larger-earn-more-and-grow-b/5397496080263953/",
+    "https://www.facebook.com/mechoautocare/posts/mecho-autotech-is-always-the-right-place-to-service-your-car-dont-look-too-far-d/381079847565660/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mechoautotech note 社長",
+   "results": [
+    "https://rocketreach.co/mecho-autotech-ltd-management_b7bdee76c53a12f0",
+    "https://www.cbinsights.com/company/mecho-autotech/people",
+    "https://ng.linkedin.com/company/mechoautocare",
+    "https://www.crunchbase.com/person/olusegun-owoade",
+    "https://rocketreach.co/mecho-autotech-ltd-management_b7f311d9c25d99bb",
+    "https://b2bhint.com/en/company/ng/mecho-autotech-limited--RC-1726817",
+    "https://getlatka.com/companies/mechoautotech.com/funding"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mechoautotech X 投稿",
+   "results": [
+    "https://linktr.ee/mechoautotech",
+    "https://x.com/motoha_muse_ai/status/2125515678778343809",
+    "https://x.com/mecho_stayblue/status/2110375232527888845",
+    "https://blog.youtube/",
+    "https://www.facebook.com/mechoautotech/",
+    "https://cg-method.com/ai/muse-x-auto-post/",
+    "https://www.linkedin.com/posts/mechoautocare_welcome-to-our-beta-program-activity-7070427552409882624-IBGB"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）"
+ }
+}

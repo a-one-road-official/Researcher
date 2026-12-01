@@ -1,0 +1,1990 @@
+{
+ "name": "Attentive",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T07:35:22.637567+00:00",
+ "official_url": "https://www.attentive.com/",
+ "identified_by": "search:yahoo_jp:Attentive",
+ "profile": {
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$863M",
+    "url": "https://getlatka.com/companies/attentive-1",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "HQ Country",
+    "value": "",
+    "url": "https://multiples.vc/private-comps/attentive",
+    "pass": 3
+   },
+   {
+    "label": "HQ City",
+    "value": "Boston, MA Boston, MA",
+    "url": "https://multiples.vc/private-comps/attentive",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Attentive | AI-Powered SMS and Email Marketing Platform",
+    "url": "https://www.attentive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Choose from flexible pricing based on:",
+    "url": "https://www.attentive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Put your strategy to work for every customer with AI that makes decisions, takes action, and improves performance—all within the rules you set",
+    "url": "https://www.attentive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Get a clearer picture of each customer based on their behavior, preferences, and interactions with your brand",
+    "url": "https://www.attentive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Create content effortlessly",
+    "url": "https://www.attentive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Simplify the process of crafting personalized, targeted, media-rich messages for every subscriber",
+    "url": "https://www.attentive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Increase engagement with unique experiences based on individual preferences and history",
+    "url": "https://www.attentive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Run your program with tools designed to help protect against risk",
+    "url": "https://www.attentive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Build and scale your program with specialized guidance from our in-house experts",
+    "url": "https://www.attentive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Run your program with tools designed to protect you from potential risk",
+    "url": "https://www.attentive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Director of Marketing, Clove",
+    "url": "https://www.attentive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“What I think sets Attentive apart is that new products never get in the way of overall goals. They are focused on building and retaining customers.\"",
+    "url": "https://www.attentive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Your Pre-BFCM Messaging Tune-Up",
+    "url": "https://www.attentive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Frye US already trusted Attentive for SMS. Expanding into email was the next step in creating a unified customer engagement strategy that could drive both acquisition and retention.",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "The timing was critical. Their previous email provider offered robust features but came with steep costs and a roadmap that didn’t always prioritize revenue. Renewal deadlines were approaching, leaving little time to make a change. Frye US needed a provider that could execute a seamless migration ahead of peak season, ensure deliverability from day one, and provide long-term ROI.",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "The migration was completed seamlessly and on time, removing the risk of entering peak season with an unstable program. Since migrating, Frye US has dramatically scaled its program:",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "For Frye US, success meant more than sending campaigns; it meant reliably reaching the inbox and driving sales. Attentive’s deliverability approach went beyond warm-up guidance. The team created a tailored plan based on subscriber engagement, staged sending volumes to protect reputation, and established custom deliverability reporting so results could be tracked daily.",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "This transparency gave Frye US confidence that the migration didn’t just avoid problems. Rather, it actively built a stronger foundation for revenue. Since moving to Attentive:",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "Journey conversion rate improved by 124%",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "Campaign conversion rate improved by 59%",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "“What I think sets Attentive apart is that new products never get in the way of overall goals. They are focused on building and retaining customers.”",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "Frye US has built its digital program around a simple principle: every interaction should capture value and move the customer closer to purchase. Attentive makes this possible by connecting acquisition, automation, campaigns, and segmentation into a single, orchestrated strategy.",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "The relationship begins at sign-up, where Frye US collects both SMS and email consent through a mobile unit offering $30 off a first purchase. By capturing not only contact information but also shopper preferences, the team ensures that future campaigns and journeys are tailored from the very first touchpoint.",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "Shopify, AfterShip, Facebook Ads",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "This connected approach reflects Frye US’s broader strategy: leveraging Attentive to orchestrate the right channel, the right message, and the right moment (with revenue growth and customer retention at the center of it all!)",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "AI Pro unlocked measurable lifts",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": ", proving its ability to identify high-value audiences and lift revenue.",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "This success is rooted in Attentive’s Identity capabilities. By recognizing more opted-in subscribers on-site and connecting them to email and SMS profiles, Attentive has helped Frye US grow its subscriber base to over",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "13% overall revenue lift from AI Pro",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "Beyond the technology, Frye US credits Attentive’s partnership as a critical part of its success. The team consistently receives quick responses, proactive solutions, and white-glove service. Attentive team members don’t just provide recommendations—they jump in alongside Frye US to build journeys, optimize campaigns, and ensure the work gets done.",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "This level of support makes Attentive feel like an extension of the Frye US marketing team, offering not just strategy but executional help when it matters most.",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "Get our monthly newsletter and marketing tips, straight to your inbox",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "Efficiency was always AI's first promise for support teams. The more interesting story is what comes next.",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "How SwimOutlet Turns Marketing Questions Into Answers in Minutes With Attentive MCP",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how Cozy Earth achieves standout results using Attentive’s full product suite",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "increase in sessions compared to previous provider",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Director of Customer Retention",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Cozy Earth is a luxury home goods brand famous for its ultra-soft bedding and a coveted spot on Oprah’s Favorite Things list.",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "When the pandemic hit in 2020, Cozy Earth saw a chance to boost its digital marketing efforts. Traditional channels were getting crowded, and they needed a direct, personalized way to connect with their customers. Enter…. Attentive’s SMS and Email solutions.",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "The results were clear and impressive. SMS provided a direct line to customers, allowing Cozy Earth to send timely and relevant messages.",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "By 2023, they saw such great results with SMS that they decided to give Attentive Email a try. The switch allowed the brand to send more abandoned cart emails and improve their deliverability compared to their prior provider—and streamlined communications into one far more efficient platform: Attentive.",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "The brand’s SMS program sees a 69x all-time ROI. For SMS, their journey messages have achieved a strong 17% all-time CVR and a 13% all-time CTR, while maintaining an impressive 515x all time ROI. Both the welcome journey and cart abandonment journey have individually surpassed a 900x ROI. The welcome journey alone boasts a 27% CVR, and the abandoned cart journey achieves a 32% CVR.",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Initially, Cozy Earth's SMS marketing strategy focused on rapid subscriber growth, sending frequent text messages to capture customer attention without overwhelming them.",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "- Weston Clark, Director of Customer Retention, Cozy Earth",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Weston shared that their focus evolved to prioritize not just revenue but also profitability and customer satisfaction. This meant sending more targeted, relevant messages that resonated with their audience, rather than bombarding them with frequent texts.",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Attentive’s advanced segmentation and targeting tools helped the brand in this strategic shift. By understanding customer behavior and preferences, Cozy Earth could tailor their messages to ensure they were relevant and engaging. This approach improved the brand’s ROI but also helped in building stronger, more positive relationships. The result? Long term retention.",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Cozy Earth’s switch to Attentive Email led to immediate, impressive gains",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Due to the success Cozy Earth experienced with SMS, the brand was curious to give Attentive Email a try. This transition would mark a significant step in their marketing evolution, as they had been with their previous email provider for four years already.",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "“We conducted thorough A/B tests as we slowly migrated a couple of our abandoned flows over to Attentive—we compared the performance of our previous provider and Attentive for around two consecutive months. And the results were striking. It was insane how many more abandoned emails and how many more customers Attentive was identifying.”",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "The impact was immediate. Anytime you move products or switch tools, there’s a learning curve. However, Cozy Earth’s familiarity with Attentive’s intuitive UI made the transition seamless. Managing both emails and texts in one comprehensive platform ensured they maintained their marketing momentum.",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Email campaigns now drive 214% more sessions than their previous provider, highlighting Attentive’s effectiveness in increasing traffic and engagement. Deliverability and engagement metrics also saw substantial improvements, with a 99% delivery rate, a 59% unique open rate, and a 6.5% unique click rate.",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Initially, the idea of integrating Attentive AI™ was a bit daunting for Cozy Earth. However, with the comprehensive support from Attentive, they were able to navigate the implementation smoothly and effectively. Now, they’re harnessing the power of tools like Send Time AI and Audience AI to supercharge their marketing efforts.",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "“We've run probably six or seven different A/B tests just to verify the results. Every time we use Send Time AI and/or Audience AI, it outperforms our traditional methods.”",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "This impressive success led them to incorporate these AI features into nearly every campaign, ensuring their messages reach the right customers at the optimal times.",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Attentive’s hands-on support was crucial in building Cozy Earth's confidence with these AI tools. By providing guidance and reassurance, Attentive helped Cozy Earth feel comfortable and confident in their targeting strategies. The more they utilized these features, the more assured they became in their capabilities—allowing them to send the right message to the right person, every time.",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "With both email and SMS under the Attentive platform, Cozy Earth has honed its approach to personalization and promotions, leveraging data-driven segmentation to tailor messages to individual customer interests.",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "For instance, if a customer frequently visits the bedding and women’s sections on the Cozy Earth website, the marketing team focuses on promoting bedding and women’s products to that customer, such as pajamas and sheet sets. Over time, they might introduce other categories, like bath products or Father's Day gifts, to gauge interest.",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Or, campaigns might focus on buyers who have opened or clicked on previous messages within different timeframes, ensuring they reach users who are already engaged. They also exclude users who are currently in email welcome flows or have recently made a purchase, preventing message fatigue and maintaining a positive customer experience.",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "For Austin Pratte, Retention Marketing Lead at Cozy Earth, reporting rarely stops at one question. A campaign question can lead to a product-level question, then to a closer look at an A/B test.",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Attentive Partner Program | Agency & Tech Partners",
+    "url": "https://www.attentive.com/partners",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Get a clearer picture of each customer based on their behavior, preferences, and interactions with your brand",
+    "url": "https://www.attentive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Attentive Partner Program | Agency & Tech Partners",
+    "url": "https://www.attentive.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Attentive Partner Program",
+    "url": "https://www.attentive.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Apply to become an agency partner",
+    "url": "https://www.attentive.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Explore Agency Partners",
+    "url": "https://www.attentive.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Agency Partner Program",
+    "url": "https://www.attentive.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Great marketing takes strong partnerships. The Attentive Agency Partner Program gives your team training, support, and opportunities to help shared customers get more from SMS, email, RCS, push, and the broader Attentive platform.",
+    "url": "https://www.attentive.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Register as an agency partner",
+    "url": "https://www.attentive.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Signature Partners are a curated group of top-performing agencies recognized for customer results, strategic impact, and Attentive platform expertise.",
+    "url": "https://www.attentive.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Technology Partner Program",
+    "url": "https://www.attentive.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "The Attentive Technology Partner Program is designed to help our teams and technologies work better together, so shared customers can get more from the tools they already use",
+    "url": "https://www.attentive.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Attentive works with agencies, technology providers, systems integrators, and ecommerce experts to help brands create more connected customer experiences and stronger marketing programs. Choose the partner path that fits your business to get started.",
+    "url": "https://www.attentive.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Connect with one of our platform experts to find the best solution for your brand",
+    "url": "https://www.attentive.com/messaging",
+    "pass": 1
+   },
+   {
+    "quote": "Exceed growth goals with guidance from our agency partners",
+    "url": "https://www.attentive.com/travel-hospitality-marketing",
+    "pass": 1
+   },
+   {
+    "quote": "Enlist the expert guidance of an Attentive agency partner",
+    "url": "https://www.attentive.com/travel-hospitality-marketing",
+    "pass": 1
+   },
+   {
+    "quote": "Exceed growth goals with guidance from our agency partners",
+    "url": "https://www.attentive.com/fitness-wellness-marketing",
+    "pass": 1
+   },
+   {
+    "quote": "Enlist the expert guidance of an Attentive agency partner",
+    "url": "https://www.attentive.com/fitness-wellness-marketing",
+    "pass": 1
+   },
+   {
+    "quote": "Exceed growth goals with guidance from our agency partners",
+    "url": "https://www.attentive.com/global-sms-and-email-services",
+    "pass": 1
+   },
+   {
+    "quote": "Enlist the expert guidance of an Attentive agency partner",
+    "url": "https://www.attentive.com/global-sms-and-email-services",
+    "pass": 1
+   },
+   {
+    "quote": "The introduction of SMS into their marketing tech stack—and the channel’s effective coordination with email—contributed to a notable increase in CRM revenue for Emma Sleep. (Note: CRM revenue is defined here as revenue from ​​email, SMS, WhatsApp, and referral programs.)",
+    "url": "https://www.attentive.com/case-studies/how-emma-the-sleep-company-grew-their-crm-global-revenue-by-19-with-sms",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Understand every customer, personalize every message, and drive revenue and loyalty across SMS, email, RCS, and push",
+    "url": "https://www.attentive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Drive loyalty and revenue with relevant SMS messages",
+    "url": "https://www.attentive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Capture the attention of high-quality site visitors to grow your list and increase revenue",
+    "url": "https://www.attentive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "50% revenue increased",
+    "url": "https://www.attentive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "increase in welcome UI revenue across SMS + Email with AI Grow",
+    "url": "https://www.attentive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "campaign revenue growth from email",
+    "url": "https://www.attentive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How The Frye Company US Unified SMS and Email with Attentive to Drive 560%+ Revenue Growth | Attentive",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "How The Frye Company US Unified SMS and Email with Attentive to Drive 560%+ Revenue Growth",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "campaign revenue growth from email",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "Frye US already trusted Attentive for SMS. Expanding into email was the next step in creating a unified customer engagement strategy that could drive both acquisition and retention.",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "The timing was critical. Their previous email provider offered robust features but came with steep costs and a roadmap that didn’t always prioritize revenue. Renewal deadlines were approaching, leaving little time to make a change. Frye US needed a provider that could execute a seamless migration ahead of peak season, ensure deliverability from day one, and provide long-term ROI.",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "Attentive safeguarded deliverability while fueling revenue growth",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "This transparency gave Frye US confidence that the migration didn’t just avoid problems. Rather, it actively built a stronger foundation for revenue. Since moving to Attentive:",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "Journey attributable revenue grew by 562%",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "Campaign attributable revenue grew by 576%",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "Lifecycle strategy built on acquisition, journeys, and campaigns",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "Frye US has built its digital program around a simple principle: every interaction should capture value and move the customer closer to purchase. Attentive makes this possible by connecting acquisition, automation, campaigns, and segmentation into a single, orchestrated strategy.",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "This connected approach reflects Frye US’s broader strategy: leveraging Attentive to orchestrate the right channel, the right message, and the right moment (with revenue growth and customer retention at the center of it all!)",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": ", proving its ability to identify high-value audiences and lift revenue.",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "to unlock incremental revenue:",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "13% overall revenue lift from AI Pro",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "24% revenue lift from SMS Audiences AI",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "21% revenue lift from Email Audiences AI",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "17% revenue lift from Identity AI in SMS abandonment flows",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "16% revenue lift from Identity AI in email abandonment flows",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "8–9% more revenue from enhanced tagging in welcome journeys",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "6–9% more subscriber acquisition from enhanced tagging",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "914% week-over-week revenue lift from an SMS Audiences AI test in June 2025",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "30%+ incremental revenue lift in multiple months from Email Audiences AI, especially in abandonment journeys",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "Beyond the technology, Frye US credits Attentive’s partnership as a critical part of its success. The team consistently receives quick responses, proactive solutions, and white-glove service. Attentive team members don’t just provide recommendations—they jump in alongside Frye US to build journeys, optimize campaigns, and ensure the work gets done.",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "increase in revenue for abandonment email journeys",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "However, as the SMS landscape became more crowded, Cozy Earth needed to adapt to stand out, especially during busy sale months or holidays. As a result, they shifted their strategy to find a balance between driving revenue and maintaining a positive customer relationship.",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "“We shifted from heavy revenue targets to a good balance between revenue and ROI.\"",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Weston shared that their focus evolved to prioritize not just revenue but also profitability and customer satisfaction. This meant sending more targeted, relevant messages that resonated with their audience, rather than bombarding them with frequent texts.",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "With more efficient tools and better integration, Cozy Earth could focus on delivering high-quality, personalized communications to their subscribers. Cart abandonment and browse abandonment email journeys saw a 214% increase in sessions and a 192% increase in revenue, significantly recovering lost sales and driving additional revenue.",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "How Poplight Drove 274% SMS Revenue Growth and 247% Email Revenue Lift by Unifying Channels with Attentive",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "How Yankee Candle Returned to Attentive and Grew SMS From 8% to 17% of DTC Revenue",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Earn revenue share when you refer new customers to Attentive. Choose to keep your share, or pass the savings along to your customers.",
+    "url": "https://www.attentive.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "“Attentive has been an exceptional partner for Power Digital, helping us realize brand and revenue growth for our shared clients. Attentive's solutions play an integral role in the digital marketing strategies we create and launch for leading and emerging brands.”",
+    "url": "https://www.attentive.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Officer, MuteSix",
+    "url": "https://www.attentive.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "increase in welcome UI revenue across SMS + Email with AI Grow",
+    "url": "https://www.attentive.com/messaging",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how top brands use text messaging to engage consumers and drive revenue",
+    "url": "https://www.attentive.com/messaging",
+    "pass": 1
+   },
+   {
+    "quote": "Monitor opens, clicks, conversions, and revenue from push alongside your SMS, email, and RCS campaigns and journeys—all in",
+    "url": "https://www.attentive.com/push",
+    "pass": 1
+   },
+   {
+    "quote": "As Tapcart's preferred push notification vendor, Attentive helps brands launch faster, grow more efficiently, and drive in-app revenue from day one.",
+    "url": "https://www.attentive.com/push",
+    "pass": 1
+   },
+   {
+    "quote": "Marketers can track opens, clicks, conversions, and revenue from push notifications with Attentive. Push performance can be viewed alongside SMS, email, and RCS campaigns and journeys, making it easier to see how customers are engaging and how push contributes to the broader messaging program.",
+    "url": "https://www.attentive.com/push",
+    "pass": 1
+   },
+   {
+    "quote": "34% increase in welcome journey revenue",
+    "url": "https://www.attentive.com/case-studies/steve-madden",
+    "pass": 1
+   },
+   {
+    "quote": "26% overall revenue increase",
+    "url": "https://www.attentive.com/case-studies/steve-madden",
+    "pass": 1
+   },
+   {
+    "quote": "25% revenue increase from abandonment journeys",
+    "url": "https://www.attentive.com/case-studies/steve-madden",
+    "pass": 1
+   },
+   {
+    "quote": "112%+ revenue increase",
+    "url": "https://www.attentive.com/case-studies/steve-madden",
+    "pass": 1
+   },
+   {
+    "quote": "How Noted Aromas Turned Customer Demand Into a 30%+ CRM Revenue Engine With Attentive",
+    "url": "https://www.attentive.com/case-studies/how-the-vitamin-shoppe-prioritizes-subscriber-quality-and-retention-in-a-volume-driven-market",
+    "pass": 1
+   },
+   {
+    "quote": "The key part of their BFCM strategy, though, was to digitally mirror the kind of personalized experiences that customers enjoy in Kendra Scott’s physical stores. They wanted to create an online experience that felt as attentive (no pun intended) as an in-store visit, and",
+    "url": "https://www.attentive.com/case-studies/how-kendra-scott-blended-style-and-strategy-to-craft-personalized-holiday-shopping-experiences-with-attentive",
+    "pass": 1
+   },
+   {
+    "quote": "Part of Kendra Scott's evergreen marketing strategy is using",
+    "url": "https://www.attentive.com/case-studies/how-kendra-scott-blended-style-and-strategy-to-craft-personalized-holiday-shopping-experiences-with-attentive",
+    "pass": 1
+   },
+   {
+    "quote": "See how the brand created tailored sign-up experiences, scaled its subscriber base quickly, and turned welcome and cart abandonment journeys into major revenue drivers",
+    "url": "https://www.attentive.com/case-studies/allsaints",
+    "pass": 1
+   },
+   {
+    "quote": "That confidence carried through implementation. The migration felt seamless, and the Attentive team stood out for being responsive, flexible, and easy to work with throughout the process.",
+    "url": "https://www.attentive.com/case-studies/allsaints",
+    "pass": 1
+   },
+   {
+    "quote": "Journeys became the program’s biggest revenue driver",
+    "url": "https://www.attentive.com/case-studies/allsaints",
+    "pass": 1
+   },
+   {
+    "quote": "While campaign targeting helped elevate performance, automated journeys became the biggest revenue engine in the program.",
+    "url": "https://www.attentive.com/case-studies/allsaints",
+    "pass": 1
+   },
+   {
+    "quote": "But for AllSaints, SMS works best as part of a broader lifecycle strategy, where different channels can support different moments in the customer journey instead of operating in isolation.",
+    "url": "https://www.attentive.com/case-studies/allsaints",
+    "pass": 1
+   },
+   {
+    "quote": "growth in monthly revenue attributed to Attentive Push",
+    "url": "https://www.attentive.com/case-studies/hello-adorn",
+    "pass": 1
+   },
+   {
+    "quote": "We want to make them feel like they’re getting something special for being part of the app.",
+    "url": "https://www.attentive.com/case-studies/hello-adorn",
+    "pass": 1
+   },
+   {
+    "quote": "Growing push revenue faster than send volume",
+    "url": "https://www.attentive.com/case-studies/hello-adorn",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Attentive | AI-Powered SMS and Email Marketing Platform",
+    "url": "https://www.attentive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Understand every customer, personalize every message, and drive revenue and loyalty across SMS, email, RCS, and push",
+    "url": "https://www.attentive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Grow your list and send emails that feel relevant and personal",
+    "url": "https://www.attentive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "increase in welcome UI revenue across SMS + Email with AI Grow",
+    "url": "https://www.attentive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "campaign revenue growth from email",
+    "url": "https://www.attentive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "increase in email journey conversion rate",
+    "url": "https://www.attentive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CVR seen on high-intent triggered emails",
+    "url": "https://www.attentive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“We finally have the identity resolution, deliverability, and lifecycle orchestration we were missing—and the confidence that our messages are reaching customers exactly when and how they want to be reached. Once we rebuilt our journeys in Attentive, everything clicked, and email became a true extension of how our customers shop, learn, and engage.”",
+    "url": "https://www.attentive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn more about Attentive—the SMS and email platform that brings your customer interactions to life with advanced AI.",
+    "url": "https://www.attentive.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How The Frye Company US Unified SMS and Email with Attentive to Drive 560%+ Revenue Growth | Attentive",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "How The Frye Company US Unified SMS and Email with Attentive to Drive 560%+ Revenue Growth",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "This heritage boot brand migrated email ahead of peak season, boosting deliverability and unlocking 8–9x ROI with AI-powered tools",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "campaign revenue growth from email",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "increase in email journey conversion rate",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "growth in email campaign deliveries",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "Frye US already trusted Attentive for SMS. Expanding into email was the next step in creating a unified customer engagement strategy that could drive both acquisition and retention.",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "The timing was critical. Their previous email provider offered robust features but came with steep costs and a roadmap that didn’t always prioritize revenue. Renewal deadlines were approaching, leaving little time to make a change. Frye US needed a provider that could execute a seamless migration ahead of peak season, ensure deliverability from day one, and provide long-term ROI.",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "Migrating to Attentive Email ahead of peak season with seamless execution",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "The relationship begins at sign-up, where Frye US collects both SMS and email consent through a mobile unit offering $30 off a first purchase. By capturing not only contact information but also shopper preferences, the team ensures that future campaigns and journeys are tailored from the very first touchpoint.",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "By adjusting incentive levels, creative treatments, and channel mix, Frye US continually learns what resonates. Attentive consolidates those insights across SMS and email, making it simple to orchestrate the right channel at the right moment: without over-messaging.",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": ", these segments go beyond SMS and email: powering paid media, customer support, and post-purchase updates.",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "This success is rooted in Attentive’s Identity capabilities. By recognizing more opted-in subscribers on-site and connecting them to email and SMS profiles, Attentive has helped Frye US grow its subscriber base to over",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "21% revenue lift from Email Audiences AI",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "16% revenue lift from Identity AI in email abandonment flows",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "30%+ incremental revenue lift in multiple months from Email Audiences AI, especially in abandonment journeys",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "Frye US is positioned to keep growing with unified SMS, email, and AI",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "Frye US continues to honor its heritage while embracing innovation. With SMS, email, and AI tools consolidated under Attentive, the brand is positioned to engage customers across every season while staying true to the authenticity that defines its legacy.",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "How Natural Life Brings Its Personality Across AI-Powered SMS, Email, and RCS With Attentive",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "How Beach Riot Unified Email and SMS to Build a Smarter Lifecycle Strategy With Attentive",
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "pass": 1
+   },
+   {
+    "quote": "How Cozy Earth Boosted Growth with Attentive's SMS, Email, and AI Solutions | Attentive",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "How Cozy Earth Boosted Growth with Attentive's SMS, Email, and AI Solutions",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "increase in revenue for abandonment email journeys",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "When the pandemic hit in 2020, Cozy Earth saw a chance to boost its digital marketing efforts. Traditional channels were getting crowded, and they needed a direct, personalized way to connect with their customers. Enter…. Attentive’s SMS and Email solutions.",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "By 2023, they saw such great results with SMS that they decided to give Attentive Email a try. The switch allowed the brand to send more abandoned cart emails and improve their deliverability compared to their prior provider—and streamlined communications into one far more efficient platform: Attentive.",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Cozy Earth’s switch to Attentive Email led to immediate, impressive gains",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Due to the success Cozy Earth experienced with SMS, the brand was curious to give Attentive Email a try. This transition would mark a significant step in their marketing evolution, as they had been with their previous email provider for four years already.",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "“We conducted thorough A/B tests as we slowly migrated a couple of our abandoned flows over to Attentive—we compared the performance of our previous provider and Attentive for around two consecutive months. And the results were striking. It was insane how many more abandoned emails and how many more customers Attentive was identifying.”",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Seeing the clear benefits, Cozy Earth decided to migrate all their email flows to Attentive. They completed the migration by the end of the year and began sending their campaigns exclusively through Attentive at the start of 2024.",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "The impact was immediate. Anytime you move products or switch tools, there’s a learning curve. However, Cozy Earth’s familiarity with Attentive’s intuitive UI made the transition seamless. Managing both emails and texts in one comprehensive platform ensured they maintained their marketing momentum.",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "With more efficient tools and better integration, Cozy Earth could focus on delivering high-quality, personalized communications to their subscribers. Cart abandonment and browse abandonment email journeys saw a 214% increase in sessions and a 192% increase in revenue, significantly recovering lost sales and driving additional revenue.",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Email campaigns now drive 214% more sessions than their previous provider, highlighting Attentive’s effectiveness in increasing traffic and engagement. Deliverability and engagement metrics also saw substantial improvements, with a 99% delivery rate, a 59% unique open rate, and a 6.5% unique click rate.",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "With both email and SMS under the Attentive platform, Cozy Earth has honed its approach to personalization and promotions, leveraging data-driven segmentation to tailor messages to individual customer interests.",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Or, campaigns might focus on buyers who have opened or clicked on previous messages within different timeframes, ensuring they reach users who are already engaged. They also exclude users who are currently in email welcome flows or have recently made a purchase, preventing message fatigue and maintaining a positive customer experience.",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "How Levenger Co. Brought Email, SMS, and AI Together to Build More Intentional Customer Journeys with Attentive",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "How Poplight Drove 274% SMS Revenue Growth and 247% Email Revenue Lift by Unifying Channels with Attentive",
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Help brands create more connected customer experiences across SMS, email, RCS, and push—and grow your business, too",
+    "url": "https://www.attentive.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Great marketing takes strong partnerships. The Attentive Agency Partner Program gives your team training, support, and opportunities to help shared customers get more from SMS, email, RCS, push, and the broader Attentive platform.",
+    "url": "https://www.attentive.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "As a Signature Partner, your team gets added visibility and opportunities to expand services, deepen customer relationships, and grow with Attentive across SMS, email, RCS, push, and Attentive AI™.",
+    "url": "https://www.attentive.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "SMS and email, working better together",
+    "url": "https://www.attentive.com/messaging",
+    "pass": 1
+   },
+   {
+    "quote": "increase in welcome UI revenue across SMS + Email with AI Grow",
+    "url": "https://www.attentive.com/messaging",
+    "pass": 1
+   },
+   {
+    "quote": "How SMS, email, RCS, and push work together",
+    "url": "https://www.attentive.com/messaging",
+    "pass": 1
+   },
+   {
+    "quote": "SMS & Email Marketing",
+    "url": "https://www.attentive.com/messaging",
+    "pass": 1
+   },
+   {
+    "quote": "Best times to send SMS & email marketing",
+    "url": "https://www.attentive.com/messaging",
+    "pass": 1
+   },
+   {
+    "quote": "Combining SMS & email for better engagement",
+    "url": "https://www.attentive.com/messaging",
+    "pass": 1
+   },
+   {
+    "quote": "Can I use Attentive SMS alongside email, RCS, and push notifications?",
+    "url": "https://www.attentive.com/messaging",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. SMS, email, RCS, and push can work together in Attentive, so activity in one channel can help inform what a customer receives in another. Attentive can also",
+    "url": "https://www.attentive.com/messaging",
+    "pass": 1
+   },
+   {
+    "quote": ", including email providers, ecommerce platforms, customer data platforms, and customer service tools.",
+    "url": "https://www.attentive.com/messaging",
+    "pass": 1
+   },
+   {
+    "quote": "from one intuitive composer. Add images and GIFs to push notifications that grab attention, then coordinate them with SMS, email, and RCS to create more connected experiences.",
+    "url": "https://www.attentive.com/push",
+    "pass": 1
+   },
+   {
+    "quote": "Coordinate push with email and text",
+    "url": "https://www.attentive.com/push",
+    "pass": 1
+   },
+   {
+    "quote": "Monitor opens, clicks, conversions, and revenue from push alongside your SMS, email, and RCS campaigns and journeys—all in",
+    "url": "https://www.attentive.com/push",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by leading retail brands",
+    "url": "https://www.attentive.com/retail-ecommerce-marketing",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the world’s most innovative companies",
+    "url": "https://www.attentive.com/travel-hospitality-marketing",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the world’s most innovative companies",
+    "url": "https://www.attentive.com/fitness-wellness-marketing",
+    "pass": 1
+   },
+   {
+    "quote": "Emma – The Sleep Company is the world’s largest DTC sleep company. Their mission is to help people understand the importance of sleep and continue creating products that combine world-class design and manufacturing. Founded in 2013, the brand is active in more than 30 markets worldwide, selling their products through an omni-channel approach that includes online, marketplaces, and retail.",
+    "url": "https://www.attentive.com/case-studies/how-emma-the-sleep-company-grew-their-crm-global-revenue-by-19-with-sms",
+    "pass": 1
+   },
+   {
+    "quote": "Fivetran's Attentive connector is a fully managed data integration. Our ELT connector extracts a deep level of data from the source, replicates and loads that data in your centralized data warehouse or data lake, represented in an easy-to-navigate schema, where analysts can easily access and query it alongside the rest of your organization's critical information.",
+    "url": "https://www.fivetran.com/ja/connectors/attentive",
+    "pass": 3
+   },
+   {
+    "quote": "attentive and satisfactory",
+    "url": "https://www.wordhippo.com/what-is/the/japanese-word-for-65b65874449a690c40dae9a38ce265f0556c0e64.html",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Attentive — Fluvio",
+    "url": "https://www.fluviomarketing.com/blog-summary/case-study-attentive",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Attentive",
+    "url": "https://www.fluviomarketing.com/blog-summary/case-study-attentive",
+    "pass": 3
+   },
+   {
+    "quote": "a cease-and-desist letter to Postscript over a case study with an ex-Attentive client. Furthermore, the commoditization of SMS has led to consolidation across the space. Smaller players, such as",
+    "url": "https://research.contrary.com/company/attentive",
+    "pass": 3
+   },
+   {
+    "quote": "for substantial ROI in SMS marketing. Lastly, Attentive’s product is a personalized but also simplistic no-code solution that can be used by",
+    "url": "https://research.contrary.com/company/attentive",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "3,000社以上のマーケターと代理店に選ばれています",
+    "url": "https://segmetrics.io/jp/integration/attentive/",
+    "pass": 3
+   },
+   {
+    "quote": "日本語WordNet(英和)での「attentive」の意味",
+    "url": "https://ejje.weblio.jp/content/attentive",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ATTENTIVE｜AIG損保・大同生命 保険代理店",
+    "url": "https://attentive.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ATTENTIVEは、AIG損保および大同生命の商品を取り扱う保険代理店です",
+    "url": "https://attentive.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ATTENTIVEは、お客さま一人ひとりのライフステージや企業のフェーズに寄り添う総合保険代理店です",
+    "url": "https://attentive.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "取扱保険会社：AIG損害保険株式会社／大同生命保険株式会社",
+    "url": "https://attentive.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都港区麻布台1-3-1 麻布台ヒルズ森JPタワー51階",
+    "url": "https://attentive.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "AIG損害保険株式会社／大同生命保険株式会社",
+    "url": "https://attentive.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都港区麻布台1-3-1",
+    "url": "https://attentive.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "東京メトロ日比谷線「神谷町駅」徒歩6分",
+    "url": "https://attentive.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "東京メトロ南北線「六本木一丁目駅」徒歩7分",
+    "url": "https://attentive.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "2022年12月1日制定 損害保険募集代理店／生命保険募集代理店 株式会社ATTENTIVE 代表取締役 小島 直樹",
+    "url": "https://attentive.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "また、当社は保険代理店業を営んでおり、当該業務の遂行に必要な範囲でも利用します",
+    "url": "https://attentive.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "AIG損害保険株式会社（http://www.aig.co.jp）、大同生命保険株式会社（http://daido-life.co.jp）",
+    "url": "https://attentive.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "2022年12月1日制定 株式会社ATTENTIVE 代表取締役 小島 直樹",
+    "url": "https://attentive.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "How to say attentive in Japanese",
+    "url": "https://www.wordhippo.com/what-is/the/japanese-word-for-65b65874449a690c40dae9a38ce265f0556c0e64.html",
+    "pass": 3
+   },
+   {
+    "quote": "More Japanese words for attentive",
+    "url": "https://www.wordhippo.com/what-is/the/japanese-word-for-65b65874449a690c40dae9a38ce265f0556c0e64.html",
+    "pass": 3
+   },
+   {
+    "quote": "Translate to Japanese",
+    "url": "https://www.wordhippo.com/what-is/the/japanese-word-for-65b65874449a690c40dae9a38ce265f0556c0e64.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Attentive のアトリビューションを、最も簡単にダッシュボード化 — Attentive のアトリビューションを、最も簡単にダッシュボード化 SegMetrics https://segmetrics.io > ホーム > 連携",
+    "url": "https://segmetrics.io/jp/integration/attentive/",
+    "pass": 3
+   },
+   {
+    "quote": "\" Attentive の代替ツール11選（2026年版）：ミッドマーケット ... — \" Attentive の代替ツール11選（2026年版）：ミッドマーケット ... Rework https://resources.rework.com > best-attentive-alternatives",
+    "url": "https://resources.rework.com/ja/tools/messaging-sms/best-attentive-alternatives",
+    "pass": 3
+   },
+   {
+    "quote": "Attentive - Fivetran — Attentive - Fivetran Fivetran https://www.fivetran.com > connectors > attentive",
+    "url": "https://www.fivetran.com/ja/connectors/attentive",
+    "pass": 3
+   },
+   {
+    "quote": "英語「 attentive 」の意味・読み方・表現 | Weblio英和辞書 — 英語「 attentive 」の意味・読み方・表現 | Weblio英和辞書 Weblio辞書 https://ejje.weblio.jp > 英和辞典・和英辞典 > 英和辞典",
+    "url": "https://ejje.weblio.jp/content/attentive",
+    "pass": 3
+   },
+   {
+    "quote": "SMSマーケティングツール「 Attentive 」とは？基本機能や ... — SMSマーケティングツール「 Attentive 」とは？基本機能や ... MarTechLab https://martechlab.gaprise.jp > MarTechLab編集部",
+    "url": "https://martechlab.gaprise.jp/archives/mtl/attentive/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ATTENTIVE ｜AIG損保・大同生命 保険 代理店 — 株式会社 ATTENTIVE ｜AIG損保・大同生命 保険 代理店 attentive.jp https://attentive.jp",
+    "url": "https://attentive.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ATTENTIVE (アテンティブ) - シェフコレ — ATTENTIVE (アテンティブ) - シェフコレ シェフコレ https://www.chef-colle.com > ... > 港北区のケータリング",
+    "url": "https://www.chef-colle.com/attentive/",
+    "pass": 3
+   },
+   {
+    "quote": "高級ケータリングなら ATTENTIVE ｜周年イベント・海外VIP ... — 高級ケータリングなら ATTENTIVE ｜周年イベント・海外VIP ... attentive-catering.com https://www.attentive-catering.com",
+    "url": "https://www.attentive-catering.com/",
+    "pass": 3
+   },
+   {
+    "quote": "How to say attentive in Japanese - WordHippo — How to say attentive in Japanese - WordHippo WordHippo https://www.wordhippo.com > what-is > the > japanese-w...",
+    "url": "https://www.wordhippo.com/what-is/the/japanese-word-for-65b65874449a690c40dae9a38ce265f0556c0e64.html",
+    "pass": 3
+   },
+   {
+    "quote": "Attentive | AI-Powered SMS and Email Marketing Platform — Attentive | AI-Powered SMS and Email Marketing Platform Attentive https://www.attentive.com",
+    "url": "https://www.attentive.com/",
+    "pass": 3
+   },
+   {
+    "quote": "attentive の意味・使い方・読み方 - 英辞郎 — attentive の意味・使い方・読み方 - 英辞郎 英辞郎 https://eow.alc.co.jp > search > q=attentive",
+    "url": "https://eow.alc.co.jp/search?q=attentive",
+    "pass": 3
+   },
+   {
+    "quote": "ATTENTIVE | 意味, Cambridge 英語辞書での定義 — ATTENTIVE | 意味, Cambridge 英語辞書での定義 Cambridge Dictionary https://dictionary.cambridge.org > english > attentive",
+    "url": "https://dictionary.cambridge.org/ja/dictionary/english/attentive",
+    "pass": 3
+   },
+   {
+    "quote": "Attentive Ground: A photographic Journey through Japan — Attentive Ground: A photographic Journey through Japan HELENA CONNOLLY https://helenaconnolly.com > attentive...",
+    "url": "https://helenaconnolly.com/2025/12/22/attentive-ground-a-photographic-journey-through-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Attentive Case Studies | SMS, Email & AI Marketing Success ... — Attentive Case Studies | SMS, Email & AI Marketing Success ... Attentive https://www.attentive.com > case-stud...",
+    "url": "https://www.attentive.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study : Attentive - Fluvio — Case Study : Attentive - Fluvio Product Marketing Consultancy https://www.fluviomarketing.com > c...",
+    "url": "https://www.fluviomarketing.com/blog-summary/case-study-attentive",
+    "pass": 3
+   },
+   {
+    "quote": "Attentive (company) - Wikipedia — Attentive (company) - Wikipedia Wikipedia https://en.wikipedia.org > wiki > Atte...",
+    "url": "https://en.wikipedia.org/wiki/Attentive_(company)",
+    "pass": 3
+   },
+   {
+    "quote": "Report: Attentive Business Breakdown & Founding Story — Report: Attentive Business Breakdown & Founding Story contrary.com https://research.contrary.com > attentive",
+    "url": "https://research.contrary.com/company/attentive",
+    "pass": 3
+   },
+   {
+    "quote": "Attentive Revenue 2024: $308.7M Est., $863M Raised — Attentive Revenue 2024: $308.7M Est., $863M Raised GetLatka https://getlatka.com > attentive-1",
+    "url": "https://getlatka.com/companies/attentive-1",
+    "pass": 3
+   },
+   {
+    "quote": "Attentive Revenue , Valuation, Funding & Investors - Multiples.vc — Attentive Revenue , Valuation, Funding & Investors - Multiples.vc Multiples.vc https://multiples.vc > Companies",
+    "url": "https://multiples.vc/private-comps/attentive",
+    "pass": 3
+   },
+   {
+    "quote": "Attentive : Employees , Headcount Growth, Org ... - 6figr.com — Attentive : Employees , Headcount Growth, Org ... - 6figr.com 6figr.com https://6figr.com > company > attentive",
+    "url": "https://6figr.com/company/attentive",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "A hot spring inn so attentive you might think the rainbow is part ... A hot spring inn so attentive you might think the rainbow is part ... note https://note.com > ... > 温泉・サウナ",
+    "url": "https://note.com/omiyagemorimori/n/n21eb4963ba90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I was hands-on, but not attentive enough: My second son's ... I was hands-on, but not attentive enough: My second son's ... note https://note.com > 育児・教育 > 子育て",
+    "url": "https://note.com/run_away1996/n/n8c05a47e4327?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "[Funayama Onsen] Nanbu Town, Yamanashi Prefecture ~A hot spring inn so attentive you might think the rainbow is part of the service~｜お土産買いすぎ",
+    "url": "https://note.com/omiyagemorimori/n/n21eb4963ba90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Funayama Onsen] Nanbu Town, Yamanashi Prefecture ~A hot spring inn so attentive you might think the rainbow is part of the service~",
+    "url": "https://note.com/omiyagemorimori/n/n21eb4963ba90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Deep in the mountains of Yamanashi Prefecture,",
+    "url": "https://note.com/omiyagemorimori/n/n21eb4963ba90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "there is a hot spring inn tucked away quietly.",
+    "url": "https://note.com/omiyagemorimori/n/n21eb4963ba90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This is a record of a truly luxurious holiday",
+    "url": "https://note.com/omiyagemorimori/n/n21eb4963ba90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "spent in quiet, carefree solitude without meeting a soul.",
+    "url": "https://note.com/omiyagemorimori/n/n21eb4963ba90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Do you know about Oshino Hakkai? 🏔",
+    "url": "https://note.com/omiyagemorimori/n/n21eb4963ba90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I didn't know it. It's read as 'Oshino Hakkai'.",
+    "url": "https://note.com/omiyagemorimori/n/n21eb4963ba90?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I was hands-on, but not attentive enough: My second son's illness｜リクソラのまま𓅸",
+    "url": "https://note.com/run_away1996/n/n8c05a47e4327?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I was hands-on, but not attentive enough: My second son's illness",
+    "url": "https://note.com/run_away1996/n/n8c05a47e4327?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I try to treat my two sons equally every day,",
+    "url": "https://note.com/run_away1996/n/n8c05a47e4327?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "but even so, I feel a bit sorry for my second son,",
+    "url": "https://note.com/run_away1996/n/n8c05a47e4327?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "and I'd like to put those feelings into words.",
+    "url": "https://note.com/run_away1996/n/n8c05a47e4327?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Perhaps it's because they are born in consecutive years,",
+    "url": "https://note.com/run_away1996/n/n8c05a47e4327?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "but my second son's primary mode of transport is being carried (in a carrier).",
+    "url": "https://note.com/run_away1996/n/n8c05a47e4327?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Whether it's cold or hot, he can't walk yet,",
+    "url": "https://note.com/run_away1996/n/n8c05a47e4327?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Attentive (@attentiveHQ) / X Attentive (@attentiveHQ) / X X https://x.com > attentiveHQ",
+    "url": "https://x.com/attentiveHQ",
+    "pass": 3
+   },
+   {
+    "quote": "将吉【DKbyATTENTIVE】 on X: \"久々の投稿 来月でプレイス3周年 1年経... Nov 23, 2026 · Conversation 将吉【DKbyATTENTIVE】 @ATTENTIVE_shoki Show translation 久々の投稿😌 来月でプレイス3周年🥳 1年経つの早すぎる💦 #錦三 #メンパブ #ホスト 10:19 AM · Nov 23, 2026 · 8 Views 2",
+    "url": "https://x.com/ATTENTIVE_shoki/status/2124810066117464380",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Attentive - LinkedIn Attentive - LinkedIn LinkedIn https://www.linkedin.com > attentivehq",
+    "url": "https://www.linkedin.com/company/attentivehq",
+    "pass": 3
+   },
+   {
+    "quote": "Attentive .ai - LinkedIn Attentive .ai - LinkedIn LinkedIn https://www.linkedin.com > attentive",
+    "url": "https://www.linkedin.com/company/attentive.ai",
+    "pass": 3
+   },
+   {
+    "quote": "James Ells - VP of North America Sales @ Attentive - LinkedIn James Ells - VP of North America Sales @ Attentive - LinkedIn LinkedIn https://www.linkedin.com > jamesells",
+    "url": "https://www.linkedin.com/in/jamesells",
+    "pass": 3
+   },
+   {
+    "quote": "Attentive | LinkedIn Attentive | LinkedIn LinkedIn https://www.linkedin.com > products",
+    "url": "https://www.linkedin.com/products/attentivemobile-attentive/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Attentive | Coloma MI - Facebook Attentive | Coloma MI - Facebook Facebook https://www.facebook.com > ... > Other > Brand > Software",
+    "url": "https://www.facebook.com/attentiveai/",
+    "pass": 3
+   },
+   {
+    "quote": "Attentive Teaching (@AttentiveTeachers) - Facebook Attentive Teaching (@AttentiveTeachers) - Facebook Facebook https://www.facebook.com > ... > Educational Consultant",
+    "url": "https://www.facebook.com/AttentiveTeachers/",
+    "pass": 3
+   },
+   {
+    "quote": "What Does It Mean to Be Attentive - Facebook What Does It Mean to Be Attentive - Facebook Facebook https://www.facebook.com > fb-answers > what-does-it-m...",
+    "url": "https://www.facebook.com/fb-answers/what-does-it-mean-to-be-attentive/",
+    "pass": 3
+   },
+   {
+    "quote": "Attentative Vs Attentive - Facebook Attentative Vs Attentive - Facebook Facebook https://www.facebook.com > attentative-vs-attentive",
+    "url": "https://www.facebook.com/fb-answers/attentative-vs-attentive/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.attentive.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.attentive.com/case-studies/how-the-frye-company-us-unified-sms-and-email-with-attentive-to-drive-560-revenue-growth",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.attentive.com/case-studies/how-cozy-earth-boosted-growth-with-attentives-sms-email-and-ai-solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.attentive.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.attentive.com/messaging",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.attentive.com/push",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.attentive.com/case-studies/steve-madden",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.attentive.com/case-studies/how-the-vitamin-shoppe-prioritizes-subscriber-quality-and-retention-in-a-volume-driven-market",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.attentive.com/case-studies/how-kendra-scott-blended-style-and-strategy-to-craft-personalized-holiday-shopping-experiences-with-attentive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.attentive.com/case-studies/allsaints",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.attentive.com/case-studies/hello-adorn",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.attentive.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.attentive.com/blog/bfcm-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.attentive.com/retail-ecommerce-marketing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.attentive.com/travel-hospitality-marketing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.attentive.com/fitness-wellness-marketing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.attentive.com/global-sms-and-email-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.attentive.com/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.attentive.com/case-studies/how-emma-the-sleep-company-grew-their-crm-global-revenue-by-19-with-sms",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/684306b795a2c402456e92ba/6aea4f4a0a9927834e37f56d_Logos.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/684306b795a2c402456e92ba/6aea4f4ab3157d27ae76684e_Logos-1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/684306b795a2c402456e92ba/6a0f628840f45f0e5ef5c4ab_homepage%20rcs%20mobile.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://segmetrics.io/jp/integration/attentive/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://resources.rework.com/ja/tools/messaging-sms/best-attentive-alternatives",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fivetran.com/ja/connectors/attentive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/attentive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://segmetrics.io/jp/integration/attentive/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://attentive.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chef-colle.com/attentive/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wordhippo.com/what-is/the/japanese-word-for-65b65874449a690c40dae9a38ce265f0556c0e64.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eow.alc.co.jp/search?q=attentive",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://dictionary.cambridge.org/ja/dictionary/english/attentive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fluviomarketing.com/blog-summary/case-study-attentive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ivisionmobile.com/white-label/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Attentive_(company)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://research.contrary.com/company/attentive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/attentive-1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://multiples.vc/private-comps/attentive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/omiyagemorimori/n/n21eb4963ba90?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/run_away1996/n/n8c05a47e4327?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/attentiveHQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/attentivehq",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/attentive.ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/jamesells",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/attentivemobile-attentive/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/attentiveai/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AttentiveTeachers/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fb-answers/what-does-it-mean-to-be-attentive/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fb-answers/attentative-vs-attentive/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ATTENTIVE_shoki/status/2124810066117464380",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Attentive",
+   "results": [
+    "https://www.attentive.com/",
+    "https://www.merriam-webster.com/dictionary/attentive",
+    "https://www.dictionary.com/browse/attentive",
+    "https://dictionary.cambridge.org/us/dictionary/english/attentive",
+    "https://www.linkedin.com/company/attentivehq",
+    "https://ja.wikipedia.org/wiki/Attention_Is_All_You_Need",
+    "https://grokipedia.com/page/hms_attentive",
+    "https://attentive.ai/",
+    "https://getattentive.com/",
+    "https://www.attentivepath.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "Attentive 日本 導入",
+   "results": [
+    "https://segmetrics.io/jp/integration/attentive/",
+    "https://resources.rework.com/ja/tools/messaging-sms/best-attentive-alternatives",
+    "https://www.fivetran.com/ja/connectors/attentive",
+    "https://ejje.weblio.jp/content/attentive",
+    "https://martechlab.gaprise.jp/archives/mtl/attentive/",
+    "https://www.macnica.co.jp/business/healthcare/nursing_care/attentiveconnect/",
+    "https://context.reverso.net/translation/english-japanese/attentive",
+    "https://www.wordhippo.com/what-is/the/japanese-word-for-74b0c2bfeea240d251534880b2a65bc858e18379.html",
+    "https://resources.rework.com/ja/tools/messaging-sms/attentive-vs-postscript",
+    "https://hapaeikaiwa.com/blog/2025/05/15/英語でattentiveってどんな性格？/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Attentive 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://segmetrics.io/jp/integration/attentive/",
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://attentive.jp/",
+    "https://www.chef-colle.com/attentive/",
+    "https://www.attentive-catering.com/",
+    "https://www.hits-company.co.jp/alliance/column/agency-business/",
+    "https://www.youtube.com/watch?v=DBK9vqrcDaY",
+    "https://www.persol-bd.co.jp/service/salesmarketing/s-smkt/column/ai-agent/sentei-kasseika/",
+    "https://b-seeds.com/column/referral-agency-guide",
+    "https://kathalo.com/kathalog/import-business/1027/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Attentive Japan",
+   "results": [
+    "https://www.wordhippo.com/what-is/the/japanese-word-for-65b65874449a690c40dae9a38ce265f0556c0e64.html",
+    "https://www.attentive.com/",
+    "https://eow.alc.co.jp/search?q=attentive",
+    "https://dictionary.cambridge.org/ja/dictionary/english/attentive",
+    "https://helenaconnolly.com/2025/12/22/attentive-ground-a-photographic-journey-through-japan/",
+    "https://www.facebook.com/groups/1295229930684157/posts/3343915969148866/",
+    "https://ui.attentivemobile.com/home",
+    "https://hapaeikaiwa.com/blog/2025/05/15/%E8%8B%B1%E8%AA%9E%E3%81%A7attentive%E3%81%A3%E3%81%A6%E3%81%A9%E3%82%93%E3%81%AA%E6%80%A7%E6%A0%BC%EF%BC%9F/",
+    "https://segmetrics.io/jp/integration/attentive/",
+    "https://dictionary.cambridge.org/dictionary/english-japanese/attentive"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Attentive manufacturing customer case study",
+   "results": [
+    "https://www.attentive.com/case-studies",
+    "https://www.fluviomarketing.com/blog-summary/case-study-attentive",
+    "https://www.factbird.com/resources/case-studies",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://appliedmfg.com/case-studies/",
+    "https://www.anyscale.com/resources/case-study/attentive",
+    "https://www.adaptivesecurity.com/case-studies/attentive",
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E961KjbB2TtyAEYUmsB3ijw5zYUaC8G5GFJQ4j0LgyroT09diL2UD",
+    "https://goamplifi.com/knowledge-base/case-study-6-case-studies-of-data-management-success-in-manufacturing",
+    "https://www.casestudies.com/company/attentive/case-study/made-in-cookware-drives-108x-sms-roi-with-attentive"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Attentive white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://ivisionmobile.com/white-label/",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://journeybee.io/resources/top-100-reseller-programs",
+    "https://go.attentivemobile.com/hubfs/Attentive%20Tech%20Partner%20Program/Partner-Tech-Partner-Program_External%20(1).pdf",
+    "https://docs.attentive.com/docs/partner-with-attentive",
+    "https://kannect.co/partner/",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Attentive founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Attentive_(company)",
+    "https://research.contrary.com/company/attentive",
+    "https://getlatka.com/companies/attentive-1",
+    "https://multiples.vc/private-comps/attentive",
+    "https://6figr.com/company/attentive",
+    "https://tracxn.com/d/companies/attentive/__dXzGkA7Uwnub-vHnho9Z4eMv-zvYe8Q4-20W316Uerk",
+    "https://equitybee.com/companies/company?company=attentive",
+    "https://pitchbook.com/profiles/company/225695-62",
+    "https://www.attentive.com/about",
+    "https://compworth.com/company/attentive"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com Attentive",
+   "results": [
+    "https://note.com/sagamikeizai/n/n427eb81f123b?hl=en",
+    "https://note.com/satoshi_n/n/n6afffe125961?hl=en",
+    "https://note.com/omiyagemorimori/n/n21eb4963ba90?hl=en",
+    "https://note.com/run_away1996/n/n8c05a47e4327?hl=en",
+    "https://note.com/kishkyouiku/n/n38045dce6b12?hl=en",
+    "https://note.com/english_freak536/n/n4ee966c9e7a3",
+    "https://note.com/agile_crow6461/n/ne8196d4557ef?hl=en",
+    "https://note.com/64personalities/n/na5f6ec262a11?hl=en",
+    "https://note.com/homma_atsuko/n/nccc2d33eae69?hl=en",
+    "https://note.com/conone/n/nb6b86b9cb3a5?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com Attentive",
+   "results": [
+    "https://x.com/attentiveHQ",
+    "https://x.com/cxtodaynews/status/2126332589581447660",
+    "https://x.com/PHSNewbury/status/2126285062735872012",
+    "https://x.com/zigpoll/status/2061545826871091283",
+    "https://x.com/NYMag/status/2124970926072893934",
+    "https://x.com/NellyKapo/status/2127061519653314623",
+    "https://blog.x.com/en_gb/topics/marketing/2017/twitter-is-where-people-come-to-discover-whats-happening",
+    "https://x.com/ComplexMusic/status/2121687784595366217",
+    "https://x.com/CatholicSat/status/2036756194769936472",
+    "https://x.com/attentive"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com Attentive",
+   "results": [
+    "https://www.linkedin.com/company/attentivehq",
+    "https://www.linkedin.com/company/attentive.ai",
+    "https://www.linkedin.com/in/jamesells",
+    "https://www.linkedin.com/products/attentivemobile-attentive/",
+    "https://www.linkedin.com/in/andy-jones-6b12b58",
+    "https://www.linkedin.com/company/attentivehq/life/product-at-attentive",
+    "https://www.linkedin.com/company/attentivehq/jobs",
+    "https://www.linkedin.com/in/eric-miao-62313b9",
+    "https://www.linkedin.com/in/marleyna-mohler",
+    "https://au.linkedin.com/company/attentivehq"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Attentive",
+   "results": [
+    "https://www.facebook.com/attentiveai/",
+    "https://www.facebook.com/AttentiveTeachers/",
+    "https://www.facebook.com/fb-answers/what-does-it-mean-to-be-attentive/",
+    "https://www.facebook.com/fb-answers/attentative-vs-attentive/",
+    "https://www.facebook.com/AttentiveAndAttuned/",
+    "https://www.facebook.com/AttentiveCareNewYork/",
+    "https://www.facebook.com/AmericanEnglishatState/photos/attentive-can-be-used-to-describe-how-a-person-acts-in-certain-situations-or-how/10159019639884123/",
+    "https://www.facebook.com/groups/541108569267853/posts/1757954730916558/",
+    "https://www.facebook.com/ivpworld/posts/being-attentive-to-details-and-to-those-around-you-is-one-of-the-most-important/1174923204434954/",
+    "https://www.facebook.com/attentiveHQ/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Attentive note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://help.attentive.com/hc/en-us/categories/41723953371028-Release-Notes-Betas",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://diamond.jp/articles/-/388572",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://note.com/sadaaki",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Attentive X 投稿",
+   "results": [
+    "https://x.com/ATTENTIVE_shoki/status/2124810066117464380",
+    "https://www.attentive.com/",
+    "https://x.com/AttentionAgents",
+    "https://www.instagram.com/attentionx___/",
+    "https://scrollx.ink/",
+    "https://www.attentionx.org/",
+    "https://www.xvideos.com/tags/素人-投稿"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式19頁／PDF・画像3件／外部34頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式19頁／PDF・画像3件／外部34頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式19頁／PDF・画像3件／外部34頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式19頁／PDF・画像3件／外部34頁・検索13回）"
+ }
+}

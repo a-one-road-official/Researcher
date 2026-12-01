@@ -1,0 +1,906 @@
+{
+ "name": "株式会社モハラテクニカ",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:31:28.845333+00:00",
+ "official_url": "http://www.moharatechnica.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　茂原 亮太",
+    "url": "https://www.moharatechnica.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "社員数",
+    "value": "48名",
+    "url": "https://www.moharatechnica.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "約20人",
+    "url": "https://www.moharatechnica.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "約3,000人",
+    "url": "https://www.moharatechnica.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "約50人",
+    "url": "https://www.moharatechnica.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "約200人",
+    "url": "https://www.moharatechnica.co.jp/case/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社工場　：〒370-0016　群馬県高崎市矢島町326-1 上大類工場：〒370-0031　群馬県高崎市上大類町405-2",
+    "url": "https://www.moharatechnica.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "〒370-0016 群馬県高崎市矢島町326-1",
+    "url": "https://www.moharatechnica.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒370-0016　群馬県高崎市矢島町326-1",
+    "url": "https://emidas-magazine.nc-net.com/strategy/10241/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "精密板金、アルミ溶接、パンチ・レーザー複合加工、ステンレス溶接、製缶加工、各種治具設計製作、金属金型の設計・製作",
+    "url": "https://www.moharatechnica.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "上大類工場",
+    "value": "〒370-0031 群馬県高崎市上大類町405-2",
+    "url": "https://www.moharatechnica.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "精密板金加工と機械加工の複合技術を強みとし、多品種少量生産、超短納期対応、高品質な製品を通して、お客様のニーズにお応えします",
+    "url": "https://www.moharatechnica.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "精密板金加工と機械加工の複合加工技術をベースに、多品種少量生産、超短納期対応、高品質なものづくり技術で、半導体、インフラ、産業機械など様々な分野に高品位な製品を提供しています",
+    "url": "https://www.moharatechnica.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "また、自社商品を通して、社会問題解決に役立つ製品を開発し、世の中のお役に立てるよう、更なる技術開発に取り組んでまいります",
+    "url": "https://www.moharatechnica.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は法令を遵守し、「顧客満足」を得る製品を作る事を最重要方針とする",
+    "url": "https://www.moharatechnica.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "顧客が安心して使える品質の良い製品を生産し、顧客に提供する",
+    "url": "https://www.moharatechnica.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種少量生産の板金製品において高品質、短納期にて対応しています",
+    "url": "https://www.moharatechnica.co.jp/strength/composite-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "※100個以上の製品も対応可能です",
+    "url": "https://www.moharatechnica.co.jp/technology/sheet-metal-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "また、レーザ加工による製品の反りや焼けを軽減し、ハイレベルな微細加工を可能としました",
+    "url": "https://www.moharatechnica.co.jp/technology/sheet-metal-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "ファイバーレーザー、微細レーザー、CO2レーザーなどバリエーション豊かなラインナップ",
+    "url": "https://www.moharatechnica.co.jp/technology/laser-cutting/",
+    "pass": 1
+   },
+   {
+    "quote": "※100個以上の製品も対応可能です",
+    "url": "https://www.moharatechnica.co.jp/technology/laser-cutting/",
+    "pass": 1
+   },
+   {
+    "quote": "・パンチ加工を多数行うパンチングメタルのような製品において極限まで反りを無くした加工を実現バリレス、反りレス、歪みなし！で高精度加工が可能",
+    "url": "https://www.moharatechnica.co.jp/technology/laser-cutting/",
+    "pass": 1
+   },
+   {
+    "quote": "最新のパネルベンダーと豊富なNCベンダーラインナップによる、",
+    "url": "https://www.moharatechnica.co.jp/technology/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "※100個以上の製品も対応可能です",
+    "url": "https://www.moharatechnica.co.jp/technology/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "板金加工との複合加工によるVA提案で、製品の",
+    "url": "https://www.moharatechnica.co.jp/technology/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "※100個以上の製品も対応可能です",
+    "url": "https://www.moharatechnica.co.jp/technology/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "寸法公差が厳しく、難易度が高い製品にも対応いたします",
+    "url": "https://www.moharatechnica.co.jp/technology/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "新品で製品を購入すると数百万円してしまうが、部品製作により少ない費用のみで、同じ仕事が継続してできると喜んでいただきました",
+    "url": "https://www.moharatechnica.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "大型部品の溶接+切削工程など複雑形状品を組立する技術が必要な製品であった",
+    "url": "https://www.moharatechnica.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置をはじめ、産業機械、民生機械などさまざまな分野の製品組立、配線、電子部品の組込み、サブアッセンブリを行っています",
+    "url": "https://www.moharatechnica.co.jp/technology/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "製品図面、3Dデータ（2D可）をお送りください",
+    "url": "https://www.moharatechnica.co.jp/technology/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "保護シート付、洗浄、溶接焼け取り、電解研磨、酸洗いなど製品の品質要求に合わせて対応します",
+    "url": "https://www.moharatechnica.co.jp/technology/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の条件（大きさ、重量）や、納品場所によっては、自社便トラックと配送会社を使い分けます",
+    "url": "https://www.moharatechnica.co.jp/technology/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2095912/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2095912/",
+    "pass": 3
+   },
+   {
+    "quote": "三面図と製品現物を見比べて測定することで、板金に特化した図面に慣れることからのスタートだった",
+    "url": "https://emidas-magazine.nc-net.com/strategy/10241/",
+    "pass": 3
+   },
+   {
+    "quote": "TruBend Center 5030 セミオート旋回式プレス機 精密製品～大物部品まで",
+    "url": "https://emidas-magazine.nc-net.com/strategy/10241/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "鉄、ステンレス、アルミ、チタンなど幅広く加工しています",
+    "url": "https://www.moharatechnica.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "材質・板厚・加工精度に合わせて、最適な加工方法の選定を行い、高品質な加工を提案します",
+    "url": "https://www.moharatechnica.co.jp/strength/composite-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "銅、真鍮、リン青銅、チタン、純ニッケル、ハステロイ",
+    "url": "https://www.moharatechnica.co.jp/technology/sheet-metal-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "銅、真鍮、リン青銅、チタン、純ニッケル、ハステロイ",
+    "url": "https://www.moharatechnica.co.jp/technology/laser-cutting/",
+    "pass": 1
+   },
+   {
+    "quote": "銅、真鍮、リン青銅、チタン、純ニッケル、ハステロイ",
+    "url": "https://www.moharatechnica.co.jp/technology/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "厚さや材質に応じて、精密な曲げ加工を実現します",
+    "url": "https://www.moharatechnica.co.jp/technology/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "銅、真鍮、リン青銅、チタン、純ニッケル、ハステロイ",
+    "url": "https://www.moharatechnica.co.jp/technology/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "食品ラインということで使う材質は全てSUS304で対応した",
+    "url": "https://www.moharatechnica.co.jp/case/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "また、少量多品種生産を得意としており、一括受注体制で設計から材料調達、加工、溶接、表面処理・塗装、組立まで対応します",
+    "url": "https://www.moharatechnica.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自社内にて、板金設計、板金加工、切削加工、溶接、組立まで一貫生産体制を構築し、多品種・小ロット・短納期に対応します",
+    "url": "https://www.moharatechnica.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "精密板金加工と機械加工の複合技術を強みとし、多品種少量生産、超短納期対応、高品質な製品を通して、お客様のニーズにお応えします",
+    "url": "https://www.moharatechnica.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "精密板金加工と機械加工の複合加工技術をベースに、多品種少量生産、超短納期対応、高品質なものづくり技術で、半導体、インフラ、産業機械など様々な分野に高品位な製品を提供しています",
+    "url": "https://www.moharatechnica.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種少量生産の板金製品において高品質、短納期にて対応しています",
+    "url": "https://www.moharatechnica.co.jp/strength/composite-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "少量プレス形状部品の板金化、",
+    "url": "https://www.moharatechnica.co.jp/technology/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "1個の少量から、月産数十～100個程度の中ロット量産品の納品にも定評があります",
+    "url": "https://www.moharatechnica.co.jp/technology/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "ステンレス溶接の試作や金型製作で培った技術力を活かして板金加工や",
+    "url": "https://mono.ipros.com/company/detail/2095912/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "【TVで紹介されました】群馬産業技術センターとの共同開発「クマ追い払いロボット」の取り組みについて",
+    "url": "https://www.moharatechnica.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "2021年、コロナショックで全世界の産業が大打撃を受け、半導体や部品の不足、材料の高騰など、製造業は大きな試練を迎えました",
+    "url": "https://www.moharatechnica.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "モハラテクニカは、昭和33年、自動車部品のステンレス溶接事業で創業し、積極的な技術開発と最新鋭の設備導入を続けてまいりました",
+    "url": "https://www.moharatechnica.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "精密板金加工と機械加工の複合加工技術をベースに、多品種少量生産、超短納期対応、高品質なものづくり技術で、半導体、インフラ、産業機械など様々な分野に高品位な製品を提供しています",
+    "url": "https://www.moharatechnica.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "精密板金、アルミ溶接、パンチ・レーザー複合加工、ステンレス溶接、製缶加工、各種治具設計製作、金属金型の設計・製作",
+    "url": "https://www.moharatechnica.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "第一期工場拡張、金型製作開始",
+    "url": "https://www.moharatechnica.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型のノウハウを応用して、動力は手曲げで対応します",
+    "url": "https://www.moharatechnica.co.jp/technology/sheet-metal-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型だとイニシャルコストが大きく掛かってしまいますがハンドプレス用の金型であればイニシャルコストを低減できます",
+    "url": "https://www.moharatechnica.co.jp/technology/sheet-metal-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "また金型製作のリードタイムも短縮できるためコストダウンと納期短縮を実現します",
+    "url": "https://www.moharatechnica.co.jp/technology/sheet-metal-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "一般的な金型では対応できない難しい形状を特殊な曲げ金型を社内で製作して加工します",
+    "url": "https://www.moharatechnica.co.jp/technology/sheet-metal-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "メーカーに特殊金型を頼むと高額で納期がかかりますが、 社内で製作することにより、コストダウンと納期短縮を提案します",
+    "url": "https://www.moharatechnica.co.jp/technology/sheet-metal-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "10μの加工精度は従来のプレス加工に匹敵するため、プレス金型が不要となり開発期間の大幅な短縮が可能となりました",
+    "url": "https://www.moharatechnica.co.jp/technology/sheet-metal-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "長年培って取りそろえた豊富な金型と冶具で難しい形状の曲げ加工も対応しています",
+    "url": "https://www.moharatechnica.co.jp/technology/bending/",
+    "pass": 1
+   },
+   {
+    "quote": "創業期より金属プレスにおける金型製作を行ってきた",
+    "url": "https://www.moharatechnica.co.jp/technology/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "創業期より金属プレスにおける金型製作を行っており、寸法精度の厳しい切削加工、ワイヤー加工、研磨加工を行ってきました",
+    "url": "https://www.moharatechnica.co.jp/technology/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "社内で製作する曲げ金型やプレス金型の金型部品加工にも研磨加工を行うことができます",
+    "url": "https://www.moharatechnica.co.jp/technology/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "出力3kw ロボット、ポジショナーテーブル",
+    "url": "https://www.moharatechnica.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "関越自動車道 高崎IC より約5分",
+    "url": "https://www.moharatechnica.co.jp/access/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置をはじめ、産業機械、民生機械などさまざまな分野の製品組立、配線、電子部品の組込み、サブアッセンブリを行っています",
+    "url": "https://www.moharatechnica.co.jp/technology/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "金型レスで難形状曲げを行い、コストダウンにも貢献します",
+    "url": "https://www.moharatechnica.co.jp/technology/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は昭和33年、自動車部品のステンレス溶接で事業をスタートし、",
+    "url": "https://mono.ipros.com/company/detail/2095912/",
+    "pass": 3
+   },
+   {
+    "quote": "ステンレス溶接の試作や金型製作で培った技術力を活かして板金加工や",
+    "url": "https://mono.ipros.com/company/detail/2095912/",
+    "pass": 3
+   },
+   {
+    "quote": "ターニングポイントとなったのは展示会出展と半導体への挑戦",
+    "url": "https://emidas-magazine.nc-net.com/strategy/10241/",
+    "pass": 3
+   },
+   {
+    "quote": "モハラテクニカは、かつて半導体関連の仕事を受けていたが、売り上げが大きく落ち込んだことで倒産の危機を経験",
+    "url": "https://emidas-magazine.nc-net.com/strategy/10241/",
+    "pass": 3
+   },
+   {
+    "quote": "先代社長はリスクが大きすぎるとして半導体には消極的であったという",
+    "url": "https://emidas-magazine.nc-net.com/strategy/10241/",
+    "pass": 3
+   },
+   {
+    "quote": "しかし茂原社長は、「半導体に今食い込んでいかなければ、成長産業に入り込むことはできない」と考え、父親の反対を押し切って半導体に挑戦することを決めた",
+    "url": "https://emidas-magazine.nc-net.com/strategy/10241/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "まずは弊社採用担当者にメールか電話でご連絡ください",
+    "url": "https://www.moharatechnica.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "その他、個人情報に関するお問合せは電子メールもしくはお電話にて下記までお願いいたします",
+    "url": "https://u-sonic.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "短納期 - 株式会社モハラテクニカ — 短納期 - 株式会社モハラテクニカ 株式会社モハラテクニカ https://www.moharatechnica.co.jp > 選ばれる理由",
+    "url": "https://www.moharatechnica.co.jp/strength/delivery/",
+    "pass": 3
+   },
+   {
+    "quote": "企業 情報 - 株式会社モハラテクニカ — 企業 情報 - 株式会社モハラテクニカ 株式会社モハラテクニカ https://www.moharatechnica.co.jp > company",
+    "url": "https://www.moharatechnica.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "モハラテクニカ | 企業 情報 | イプロスものづくり — モハラテクニカ | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2095912/",
+    "pass": 3
+   },
+   {
+    "quote": "挑む経営者特集 第2回 - モハラテクニカ 茂原 亮太氏 — 挑む経営者特集 第2回 - モハラテクニカ 茂原 亮太氏 エミダスマガジンWEB https://emidas-magazine.nc-net.com > strategy",
+    "url": "https://emidas-magazine.nc-net.com/strategy/10241/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 モハラテクニカ （群馬県）の 会社概要 ・役員 — 株式会社 モハラテクニカ （群馬県）の 会社概要 ・役員 Compalyze https://compalyze.co.jp > 企業検索 > 機械・設備",
+    "url": "https://compalyze.co.jp/company/9070001008597",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社モハラテクニカ - 群馬中小企業家同友会事業所紹介 — 株式 会社モハラテクニカ - 群馬中小企業家同友会事業所紹介 グンブロ https://companyintroduction.gunmablog.net > Introduction",
+    "url": "https://companyintroduction.gunmablog.net/web/Introduction/intro_moharatechnica.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社モハラテクニカ — お問い合わせ - 株式会社モハラテクニカ 株式会社モハラテクニカ https://www.moharatechnica.co.jp > contact",
+    "url": "https://www.moharatechnica.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ | 株式会社 モハラテクニカ U-SONIC事業部 — お問合せ | 株式会社 モハラテクニカ U-SONIC事業部 u-sonic.jp https://u-sonic.jp > contact",
+    "url": "https://u-sonic.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "モハラテクニカ | 企業情報 | イプロスものづくり — モハラテクニカ | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2095912/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 モハラテクニカ - GUNMA VIRTUAL EXPO — 株式会社 モハラテクニカ - GUNMA VIRTUAL EXPO GUNMA VIRTUAL EXPO https://www.gunma-virtualexpo.jp > company > detail",
+    "url": "https://www.gunma-virtualexpo.jp/company/detail.cgi?id=1058",
+    "pass": 3
+   },
+   {
+    "quote": "プライバシーポリシー 株式会社 モハラテクニカ の転職求人情報 — プライバシーポリシー 株式会社 モハラテクニカ の転職求人情報 moharatechnica-recruit.com https://moharatechnica-recruit.com > privacy",
+    "url": "https://moharatechnica-recruit.com/privacy.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 モハラテクニカ | Takasaki-shi Gunma - Facebook 株式会社 モハラテクニカ | Takasaki-shi Gunma - Facebook Facebook https://www.facebook.com > moharatechnica",
+    "url": "https://www.facebook.com/moharatechnica/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 モハラテクニカ (@moharatechnica) - Mentions 株式会社 モハラテクニカ (@moharatechnica) - Mentions Facebook https://www.facebook.com > moharatechnica > mentions",
+    "url": "https://www.facebook.com/moharatechnica/mentions/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 モハラテクニカ - ＜BCPが商工高崎に紹介された ... 株式会社 モハラテクニカ - ＜BCPが商工高崎に紹介された ... Facebook https://www.facebook.com > moharatechnica > photos > b...",
+    "url": "https://www.facebook.com/moharatechnica/photos/bcp%E3%81%8C%E5%95%86%E5%B7%A5%E9%AB%98%E5%B4%8E%E3%81%AB%E7%B4%B9%E4%BB%8B%E3%81%95%E3%82%8C%E3%81%9F-2011%E5%B9%B43%E6%9C%8811%E6%97%A5%E9%87%91%E6%9D%B1%E6%97%A5%E6%9C%AC%E5%A4%A7%E9%9C%87%E7%81%BD%E5%AE%B3%E3%81%AB%E3%82%88%E3%82%8A%E5%8D%B1%E6%A9%9F%E7%AE%A1%E7%90%86%E3%81%8C%E9%87%8D%E8%A6%81%E8%A6%96%E3%81%95%E3%82%8C%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F-%E3%83%A2%E3%83%8F%E3%83%A9%E3%83%86%E3%82%AF%E3%83%8B%E3%82%AB%E3%81%AF2013%E5%B9%B4%E3%81%AB%E4%BA%8B%E6%A5%AD%E7%B6%99%E7%B6%9A%E8%A8%88%E7%94%BBbusine/1037458092946080/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.moharatechnica.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moharatechnica.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moharatechnica.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moharatechnica.co.jp/strength/composite-processing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moharatechnica.co.jp/technology/sheet-metal-processing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moharatechnica.co.jp/technology/laser-cutting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moharatechnica.co.jp/technology/bending/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moharatechnica.co.jp/technology/machining/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moharatechnica.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moharatechnica.co.jp/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moharatechnica.co.jp/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moharatechnica.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moharatechnica.co.jp/technology/assembly/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moharatechnica.co.jp/product/product-24/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moharatechnica.co.jp/product/product-20/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moharatechnica.co.jp/product/product-14/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moharatechnica.co.jp/product/product-10/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moharatechnica.co.jp/product/product-6/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.moharatechnica.co.jp/wordpress/wp-content/uploads/2024/12/product-35.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.moharatechnica.co.jp/wordpress/wp-content/uploads/2024/12/product-34.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.moharatechnica.co.jp/wordpress/wp-content/uploads/2024/12/product-33.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.moharatechnica.co.jp/wordpress/wp-content/uploads/2024/12/product-32.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.moharatechnica.co.jp/wordpress/wp-content/uploads/2024/12/product-31.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.moharatechnica.co.jp/wordpress/wp-content/uploads/2024/12/product-30.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.moharatechnica.co.jp/wordpress/wp-content/uploads/2024/12/product-29.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.moharatechnica.co.jp/wordpress/wp-content/uploads/2024/12/product-28.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.moharatechnica.co.jp/wordpress/wp-content/uploads/2024/12/product-27.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.moharatechnica.co.jp/wordpress/wp-content/uploads/2024/12/product-26.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.moharatechnica.co.jp/wordpress/wp-content/uploads/2024/12/product-25.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.moharatechnica.co.jp/wordpress/wp-content/uploads/2024/12/product-24.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2095912/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://emidas-magazine.nc-net.com/strategy/10241/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://u-sonic.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2095912/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/moharatechnica/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/moharatechnica/mentions/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/moharatechnica/photos/bcp%E3%81%8C%E5%95%86%E5%B7%A5%E9%AB%98%E5%B4%8E%E3%81%AB%E7%B4%B9%E4%BB%8B%E3%81%95%E3%82%8C%E3%81%9F-2011%E5%B9%B43%E6%9C%8811%E6%97%A5%E9%87%91%E6%9D%B1%E6%97%A5%E6%9C%AC%E5%A4%A7%E9%9C%87%E7%81%BD%E5%AE%B3%E3%81%AB%E3%82%88%E3%82%8A%E5%8D%B1%E6%A9%9F%E7%AE%A1%E7%90%86%E3%81%8C%E9%87%8D%E8%A6%81%E8%A6%96%E3%81%95%E3%82%8C%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F-%E3%83%A2%E3%83%8F%E3%83%A9%E3%83%86%E3%82%AF%E3%83%8B%E3%82%AB%E3%81%AF2013%E5%B9%B4%E3%81%AB%E4%BA%8B%E6%A5%AD%E7%B6%99%E7%B6%9A%E8%A8%88%E7%94%BBbusine/1037458092946080/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "モハラテクニカ 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.moharatechnica.co.jp/strength/delivery/",
+    "https://injection-lab.com/download/1955-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://jp.arrk.com/service/lvp/",
+    "https://asiaplanning.com/machining/column/column-4733/",
+    "https://www.zen.co.jp/area/tokyo/",
+    "https://www.daytech.co.jp/prototype-mold-technology",
+    "https://www.moharatechnica.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "モハラテクニカ 会社概要 事業内容",
+   "results": [
+    "https://www.moharatechnica.co.jp/company/",
+    "https://mono.ipros.com/company/detail/2095912/",
+    "https://emidas-magazine.nc-net.com/strategy/10241/",
+    "https://compalyze.co.jp/company/9070001008597",
+    "https://companyintroduction.gunmablog.net/web/Introduction/intro_moharatechnica.html",
+    "https://u-sonic.jp/operation/",
+    "https://ja.nc-net.or.jp/knowledge/style/style_104.html",
+    "https://www.moharatechnica.co.jp/recruit/",
+    "https://metoree.com/companies/46321/",
+    "https://www.moharatechnica.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "モハラテクニカ お問い合わせ メール",
+   "results": [
+    "https://www.moharatechnica.co.jp/contact/",
+    "https://u-sonic.jp/contact/",
+    "https://mono.ipros.com/company/detail/2095912/",
+    "https://www.gunma-virtualexpo.jp/company/detail.cgi?id=1058",
+    "https://moharatechnica-recruit.com/privacy.html",
+    "https://www.takasakicci.or.jp/monozukuri/company/17/",
+    "https://compalyze.co.jp/company/9070001008597",
+    "https://kotolabosti.co.jp/example/baton/4318/",
+    "https://www.moharatechnica.co.jp/recruit/",
+    "https://www.moharatechnica.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com モハラテクニカ",
+   "results": [
+    "https://note.com/gunmaforum_2026/n/nd7bc4683ce01",
+    "https://note.com/gunmaforum_2026/n/n805e76e43e94",
+    "https://note.com/ryumai204f/n/n1a0b82161372",
+    "https://note.com/nayurusan/n/n6e2f34db76d1",
+    "https://note.com/mohala_whitening/n/n59af1e777c58",
+    "https://note.com/mana_pilialoha/m/mefa737863bd4",
+    "https://note.com/earhug/n/n0ffd5bd00041",
+    "https://note.com/mocchan/n/na2a2be4dae79"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com モハラテクニカ",
+   "results": [
+    "https://x.com/shunote1105",
+    "https://x.com/ZanEngineer/status/2118414263266202060/photo/4",
+    "https://x.com/ZanEngineer/status/2118414263266202060/photo/3",
+    "https://x.com/ZanEngineer/status/2118414263266202060/photo/2",
+    "https://x.com/Semicon_Academy/status/1810076942026281382",
+    "https://x.com/HexagonScrew/status/2093080757933834733",
+    "https://x.com/Makoto1987/status/980395849782931457",
+    "https://x.com/yosuke03031",
+    "https://x.com/mogiharasu",
+    "https://x.com/mogiharasu/status/2079525261822103599"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:linkedin.com モハラテクニカ",
+   "results": [
+    "https://in.linkedin.com/company/technica-engineering-inc",
+    "https://www.linkedin.com/company/technica-international",
+    "https://www.linkedin.com/company/gotechnica",
+    "https://ca.linkedin.com/company/technica-international",
+    "https://fo.linkedin.com/company/technica-electronics",
+    "https://jp.linkedin.com/company/microtechnica",
+    "https://cn.linkedin.com/company/technica-engineering-gmbh"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com モハラテクニカ",
+   "results": [
+    "https://www.facebook.com/moharatechnica/",
+    "https://www.facebook.com/moharatechnica/mentions/",
+    "https://www.facebook.com/moharatechnica/photos/bcp%E3%81%8C%E5%95%86%E5%B7%A5%E9%AB%98%E5%B4%8E%E3%81%AB%E7%B4%B9%E4%BB%8B%E3%81%95%E3%82%8C%E3%81%9F-2011%E5%B9%B43%E6%9C%8811%E6%97%A5%E9%87%91%E6%9D%B1%E6%97%A5%E6%9C%AC%E5%A4%A7%E9%9C%87%E7%81%BD%E5%AE%B3%E3%81%AB%E3%82%88%E3%82%8A%E5%8D%B1%E6%A9%9F%E7%AE%A1%E7%90%86%E3%81%8C%E9%87%8D%E8%A6%81%E8%A6%96%E3%81%95%E3%82%8C%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F-%E3%83%A2%E3%83%8F%E3%83%A9%E3%83%86%E3%82%AF%E3%83%8B%E3%82%AB%E3%81%AF2013%E5%B9%B4%E3%81%AB%E4%BA%8B%E6%A5%AD%E7%B6%99%E7%B6%9A%E8%A8%88%E7%94%BBbusine/1037458092946080/",
+    "https://www.facebook.com/ncnetwork/posts/710%E6%AC%A1%E4%B8%96%E4%BB%A3%E7%B5%8C%E5%96%B6%E8%80%85%E3%83%AA%E3%82%A2%E3%83%AB%E5%AF%BE%E8%AB%87%E3%82%BB%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E7%99%BB%E5%A3%87%E8%80%85%E7%B4%B9%E4%BB%8B-%E5%BE%AE%E7%B4%B0%E6%8A%80%E8%A1%93%E3%81%A7%E4%B8%96%E7%95%8C%E5%B8%82%E5%A0%B4%E3%82%92%E6%8B%93%E3%81%8F%E4%B8%89%E4%BB%A3%E7%9B%AE%E3%81%AE%E6%B1%BA%E6%96%AD-%E7%8B%AD%E5%B1%B1%E9%87%91%E5%9E%8B%E8%A3%BD%E4%BD%9C%E6%89%80-%E5%A4%A7%E5%A0%B4-%E7%B7%8F%E4%B8%80%E9%83%8E%E6%B0%8F-%E9%9B%BB%E5%AD%90%E9%83%A8%E5%93%81%E3%82%84%E5%8C%BB%E7%99%82%E5%88%86%E9%87%8E%E3%81%A7%E6%B1%82%E3%82%81%E3%82%89%E3%82%8C%E3%82%8B%E5%BE%AE%E7%B4%B0%E5%8A%A0%E5%B7%A5%E6%8A%80/1620411156752936/",
+    "https://www.facebook.com/gunmadoyu/posts/27%E6%97%A5%E6%9C%A8%E9%96%8B%E5%82%AC%E3%81%AE%E9%AB%98%E5%B4%8E%E6%94%AF%E9%83%A8%E4%BE%8B%E4%BC%9A%E3%81%AF%E7%B5%8C%E5%96%B6%E6%8C%87%E9%87%9D%E3%81%A7%E5%85%A8%E5%93%A1%E5%8F%82%E7%94%BB%E3%81%AE%E4%BC%9A%E7%A4%BE%E3%81%A5%E3%81%8F%E3%82%8A%E3%81%A8%E9%A1%8C%E3%81%97%E3%81%A6%E4%BB%8A%E5%B9%B4%E5%BA%A6%E3%81%AE%E7%B5%8C%E5%96%B6%E6%8C%87%E9%87%9D%E3%82%92%E3%81%A4%E3%81%8F%E3%82%8B%E4%BC%9A%E3%81%AB%E5%88%9D%E5%8F%82%E5%8A%A0%E3%81%97%E3%81%9F%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E3%83%A2%E3%83%8F%E3%83%A9%E3%83%86%E3%82%AF%E3%83%8B%E3%82%AB%E3%81%AE%E8%8C%82%E5%8E%9Fshingo%E5%B8%B8%E5%8B%99%E3%81%A8%E7%B5%8C%E5%96%B6%E6%8C%87%E9%87%9D/2856971421036455/",
+    "https://www.facebook.com/moharatechnica/posts/2019%E5%B9%B43%E6%9C%887%E6%97%A5%E3%81%90%E3%82%93%E3%81%BE%E7%B5%8C%E6%B8%88%E6%96%B0%E8%81%9E%E3%81%AB%E9%B3%A5%E7%8D%A3%E6%92%83%E9%80%80%E3%83%89%E3%83%AD%E3%83%BC%E3%83%B3%E9%96%8B%E7%99%BA%E3%81%8C%E6%8E%B2%E8%BC%89%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F/2820838821274656/",
+    "https://www.facebook.com/100068336286496/posts/%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A46%E6%9C%883%E5%B9%B4%E7%B7%B4%E7%BF%92%E8%A9%A6%E5%90%88vs%E3%83%AA%E3%83%83%E3%82%BF%E3%83%BC%E3%83%A6%E3%83%8A%E3%82%A4%E3%83%86%E3%83%83%E3%83%89%E5%9F%BC%E7%8E%89%E7%9C%8C%E6%98%A5%E4%BC%91%E3%81%BF%E6%9C%80%E7%B5%82%E6%97%A5%E3%82%82%EF%B8%8F%E5%BC%B7%E5%8C%96%E3%82%92%E5%AE%9F%E6%96%BD%EF%B8%8F%E3%83%9F%E3%82%B9%E3%82%82%E3%81%9F%E3%81%8F%E3%81%95%E3%82%93%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%81%8C%E3%83%97%E3%83%AC%E3%83%BC%E3%81%AE%E8%B3%AA%E3%82%84%E3%82%BF%E3%83%95%E3%81%95%E3%82%82%E5%BE%90%E3%80%85%E3%81%AB%E5%A4%A7%E3%81%8D%E3%81%8F%E3%81%AA%E3%81%A3%E3%81%A6%E3%81%8D%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E9%80%B1%E6%9C%AB/1256893066598558/",
+    "https://www.facebook.com/ncnetwork/posts/710%E6%AC%A1%E4%B8%96%E4%BB%A3%E7%B5%8C%E5%96%B6%E8%80%85%E3%83%AA%E3%82%A2%E3%83%AB%E5%AF%BE%E8%AB%87%E3%82%BB%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E7%99%BB%E5%A3%87%E8%80%85%E7%B4%B9%E4%BB%8B3%E7%99%BA%E4%BF%A1%E8%80%85%E3%81%A8%E3%81%97%E3%81%A6%E6%B4%BB%E8%BA%8D%E3%81%AE%E5%A0%B4%E3%82%92%E5%BA%83%E3%81%92%E3%82%8B%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%81%AE%E5%BA%83%E5%A0%B1%E3%83%9E%E3%83%B3%E5%B9%B3%E5%B2%A1%E5%B7%A5%E6%A5%AD-%E5%B9%B3%E5%B2%A1-%E8%89%AF%E4%BB%8B-%E6%B0%8F%E5%B9%B3%E5%B2%A1%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%AF%E5%BA%83%E5%B3%B6%E7%9C%8C%E3%81%AE%E3%82%B4%E3%83%A0%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0%E4%BC%9A%E7%A4%BE/1621331806660871/",
+    "https://www.facebook.com/100068336286496/posts/%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A-420%E5%9C%9F-2%E5%B9%B4-growth-league-u-14-%E7%AC%AC1%E7%AF%80-vs-%E9%82%A3%E9%A0%88%E9%87%8E%E3%83%B6%E5%8E%9Ffc-%E6%A0%83%E6%9C%A8%E7%9C%8C-6-0%E5%8B%9D%E5%88%A9-%E5%BE%97%E7%82%B9%E8%80%85-2%E5%BB%A3%E4%B8%8A%E6%99%B4%E7%90%89%E3%82%B8%E3%82%A7%E3%83%80%E3%83%AA%E3%82%B9%E3%82%BF-2%E5%8E%9F%E6%BE%A4%E6%85%B6%E5%A4%AA%E9%87%8C%E6%9D%B1/745166114437925/",
+    "https://www.facebook.com/100068336286496/photos/d41d8cd9/1274509551503576/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "モハラテクニカ note 社長",
+   "results": [
+    "https://kotolabosti.co.jp/example/baton/4318/",
+    "https://emidas-magazine.nc-net.com/strategy/10241/",
+    "https://www.moharatechnica.co.jp/company/",
+    "https://note.com/gunmaforum_2026/n/nd7bc4683ce01",
+    "https://www.sanpo-pub.co.jp/welding_mate/2023/12/3620231212/",
+    "https://www.nikkei.com/article/DGKKZO81943500Y4A700C2L60000/",
+    "https://jfn-pods.com/program/100000435/voice/NhMmaUeBC5",
+    "https://www.youtube.com/watch?v=gpipgrI-J-I",
+    "https://www.moharatechnica.co.jp/",
+    "https://smbexcellentcompany.com/2025-2/moharatechnica"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "モハラテクニカ X 投稿",
+   "results": [
+    "https://www.moharatechnica.co.jp/",
+    "https://emidas-magazine.nc-net.com/strategy/10241/",
+    "https://www.instagram.com/mohara_bankin/",
+    "https://ja.nc-net.or.jp/company/73776/product/detail/168383/",
+    "https://mono.ipros.com/company/detail/2095912/",
+    "https://www.youtube.com/watch?v=tMrAbnY91so",
+    "https://www.takasakicci.or.jp/monozukuri/company/17/",
+    "https://companyintroduction.gunmablog.net/web/Introduction/intro_moharatechnica.html",
+    "https://www.nikkei.com/article/DGKKZO81943500Y4A700C2L60000/",
+    "https://x.com/HexagonScrew/status/2093080757933834733"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式18頁／PDF・画像12件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式18頁／PDF・画像12件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式18頁／PDF・画像12件／外部9頁・検索9回）"
+ }
+}

@@ -1,0 +1,1514 @@
+{
+ "name": "Apideck",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜状態なし",
+ "researched_at": "2026-12-01T07:43:01.445849+00:00",
+ "official_url": "https://www.apideck.com/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue",
+    "value": "€4,182,900",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "label": "Cost of sales",
+    "value": "−€1,624,110",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "label": "Revenue run rate",
+    "value": "$600K",
+    "url": "https://getlatka.com/companies/apideck",
+    "pass": 3
+   }
+  ],
+  "料金": [
+   {
+    "label": "Flexible Pricing",
+    "value": "Plans that scale with you. 30-day free trial, then flexible pricing for all company sizes.",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "label": "Pricing Model",
+    "value": "Best For Limitations",
+    "url": "https://www.apideck.com/blog/breaking-down-unified-api-pricing-why-api-call-pricing-stands-out",
+    "pass": 1
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$1M",
+    "url": "https://getlatka.com/companies/apideck",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2018",
+    "url": "https://startupintros.com/orgs/apideck",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "HQ",
+    "value": "San Francisco, CA, USA",
+    "url": "https://startupintros.com/orgs/apideck",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "GET /accounting/profit-and-loss",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Profit & loss · FY2026 to date",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "product & engineering teams",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sync vendor bills, approvals & payments across accounting systems in real time.",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Skip API research and streamline partner onboarding. Read and write standardized accounting data across 55+ different platforms.",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Reduce support time and improve reliability for your users",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "For cloud platforms, API calls pass through to your app in real time and we keep no synced copy of your customers’ records. QuickBooks Desktop, which runs on-premises, may hold records temporarily to sync.",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Consumer-based pricing",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise level reliability",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"We like that Apideck covers various domains as well as the flexibility and modularity of the product. Apideck also aligns with our security & compliance policies, has little latency overhead and provides the operational tools to monitor individual connectors.\"",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Need a connector we don't support yet? We'll build it for you as part of your enterprise plan (~30 days).",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We don't store your data — all API calls are processed in real time, reducing latency and security risk.",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Plans that scale with you. 30-day free trial, then flexible pricing for all company sizes.",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Apideck provides unified APIs that connect your product to 200+ platforms through a single integration. Accounting is the most popular: one integration reaches 55+ accounting and ERP platforms, including QuickBooks, Xero, Sage, and NetSuite. The same approach covers Apideck's other Unified APIs, including ERP, HRIS, CRM, ATS, File Storage, Ecommerce, and Issue Tracking.",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sync vendor bills, approvals, and payments",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "With one common data model, prebuilt connectors, an embedded white-label auth UI, and centralized error logging, your team avoids months of API research, custom integration logic, and ongoing maintenance.",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We provide an embedded white-label UI that handles:",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "This reduces support time, makes integration bugs easier to resolve, and improves reliability for your customers.",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "All API calls are processed in real time and passed directly from the source to your app, avoiding caching delays, reducing latency, and minimizing data breach risk. We follow best-in-class security practices and are SOC 2 Type II certified and GDPR-compliant.",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How is Apideck priced?",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Apideck offers flexible pricing models to fit your business needs:",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Consumer-based pricing (default): Pay per active consumer, which is each customer connected through Apideck whose end user actively uses an integrated platform that month. Best for predictable billing and most SaaS integration patterns.",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "API call-based pricing (opt-in): Pay based on actual API usage. Available on request for teams with high connection counts and variable customer activity.",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We intentionally avoid \"per-connector\" pricing, which penalizes growth and limits flexibility.",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Compare pricing models →",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise ERP connectivity",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "Bank-side workflows and product integration",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "Practitioners with banking and treasury expertise",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "Five workflows. One stronger FI proposition.",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "Give business banking, payments and treasury teams a shared foundation for retaining activity and deepening client relationships. Start with one priority workflow.",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "Turn ERP bills into payment proposals. Your client reviews and approves, your bank executes, and the payment status is written back to the accounting system.",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "Approval journeys, beneficiary handling and integration with bank rails.",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "Combine ERP receivables, payables and historic patterns with bank balances. Give clients a forward cash view without another spreadsheet upload.",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "Bring foreign-currency invoices and purchase orders into view. Turn underlying business exposure into informed hedging proposals on your bank’s platform.",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "Bring deposits and investment products into the daily workflow.",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "Liquidity views, cash management workflows and bank product integration.",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "The risk for your FI: a client can keep an account with you while moving daily payments and financial decisions elsewhere. Bring those workflows into your own channels before another provider becomes their daily finance hub.",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "Built-in Bill Pay lets US business customers approve and send vendor payments by ACH or check straight from their Mercury account, no separate AP tool required.",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "Our continuously updated Index maps 6,000+ embedded-finance companies across verified providers, infrastructure layers and regions.",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "Public product examples, reviewed September 2026. Availability varies by plan and market.",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "Protect payment and FX activity",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "Start with a defined client segment and one valuable workflow. Align the controls, prove adoption and expand across your business banking proposition.",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "Product & business banking",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "Prioritize a client segment and first module. Measure connected-client adoption and repeat use of your digital channels.",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "Bring payments, FX and liquidity products into daily workflows. Track product usage and the activity retained with your FI.",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "A few practical details",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "Everything starts with your institution’s priorities.",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "Financial institutions serving business clients. Business banking, payments and treasury leaders can bring ERP-connected workflows into their existing channels, with digital, engineering and risk teams involved in the rollout. The institution provides the branded experience and banking services; its business clients use the connected workspace.",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "Apideck uses a pass-through architecture for accounting data rather than maintaining a replicated accounting database. Credential handling, operational logging, TreasurUp data processing and bank-specific retention requirements are reviewed separately as part of solution design.",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Discuss an API-led implementation with the joint team. Apideck provides the unified ERP gateway, with API and MCP access options, while TreasurUp works with your FI on channel integration and deployment. The exact architecture and controls are scoped to your institution.",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "From First API Call to a Production-Ready Accounting Integration Draft in Two Weeks",
+    "url": "https://www.apideck.com/customer-cases",
+    "pass": 1
+   },
+   {
+    "quote": "Derive: simplifying Procurement & AP through integrations",
+    "url": "https://www.apideck.com/customer-cases",
+    "pass": 1
+   },
+   {
+    "quote": "Kikin is a UK-based fintech platform that provides non-dilutive funding to sustainability-focused SMBs. Their mission is to help purpose-led businesses grow without giving up equity.",
+    "url": "https://www.apideck.com/customer-cases",
+    "pass": 1
+   },
+   {
+    "quote": "WeThrive is an employee engagement platform that helps companies improve performance, wellbeing, and inclusion by turning HR data into clear, actionable insights.",
+    "url": "https://www.apideck.com/customer-cases",
+    "pass": 1
+   },
+   {
+    "quote": "How Praiz scales CRM integrations for their video intelligence platform",
+    "url": "https://www.apideck.com/customer-cases",
+    "pass": 1
+   },
+   {
+    "quote": "Praiz is an AI-powered CRM platform that extracts actionable insights from customer conversations and automatically updates your CRM.",
+    "url": "https://www.apideck.com/customer-cases",
+    "pass": 1
+   },
+   {
+    "quote": "How IT asset management platform Setyl leverages HRIS integrations for better onboarding",
+    "url": "https://www.apideck.com/customer-cases",
+    "pass": 1
+   },
+   {
+    "quote": "Setyl allows companies to track assets and software subscription renewals, improve onboarding and offboarding processes, analyze spend and stay compliant, in one comprehensive platform.",
+    "url": "https://www.apideck.com/customer-cases",
+    "pass": 1
+   },
+   {
+    "quote": "Welcome (recently acquired by Optimizely) brings marketing teams together in a single workspace to share plans, collaborate on assets, and flawlessly execute campaigns.",
+    "url": "https://www.apideck.com/customer-cases",
+    "pass": 1
+   },
+   {
+    "quote": "How Salesflare uses their integration marketplace to generate new leads.",
+    "url": "https://www.apideck.com/customer-cases",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by fast-moving",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by fast-moving",
+    "url": "https://www.apideck.com/customer-cases",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by fast-moving",
+    "url": "https://www.apideck.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by fast-moving",
+    "url": "https://www.apideck.com/industries/fintech",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by fast-moving",
+    "url": "https://www.apideck.com/industries/banking",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by fast-moving",
+    "url": "https://www.apideck.com/industries/taxtech",
+    "pass": 1
+   },
+   {
+    "quote": "Connect to accounting systems used by international businesses for VAT, GST, and other indirect tax compliance.",
+    "url": "https://www.apideck.com/industries/taxtech",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by fast-moving",
+    "url": "https://www.apideck.com/industries/vertical-saas",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by fast-moving",
+    "url": "https://www.apideck.com/industries/constructiontech",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by fast-moving",
+    "url": "https://www.apideck.com/industries/hrtech",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by fast-moving",
+    "url": "https://www.apideck.com/blog/breaking-down-unified-api-pricing-why-api-call-pricing-stands-out",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by fast-moving",
+    "url": "https://www.apideck.com/industries/agtech",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by fast-moving",
+    "url": "https://www.apideck.com/customer-cases/kadonation-hris-integration-employee-onboarding",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by fast-moving",
+    "url": "https://www.apideck.com/industries/salestech",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Our easily embedded white-label interface gives users a simple and secure connection experience.",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "With one common data model, prebuilt connectors, an embedded white-label auth UI, and centralized error logging, your team avoids months of API research, custom integration logic, and ongoing maintenance.",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We provide an embedded white-label UI that handles:",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A white-labeled auth flow",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "that strategy: payments, operating balances and treasury conversations connected to 55+ ERP and accounting systems—under your brand, on your banking rails.",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "Your brand. Your client relationship.",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "Your brand. Your channels. Your client relationship.",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "One connected foundation. Delivered in your brand.",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "Premium support, a dedicated CSM, white-label Vault, SSO, sandboxes and connector prioritization.",
+    "url": "https://www.apideck.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Customize the Vault interface with your own branding, colors, and logo for a seamless user experience.",
+    "url": "https://www.apideck.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise is defined by what it includes, not by a consumer count. On top of everything in Scale you get premium support (a private Slack channel, faster response times and calls with our support team), a dedicated Customer Success Manager, white-label Vault, single sign-on, vendor sandboxes such as Workday and NetSuite, configurable log retention, connector prioritization and an uptime SLA.",
+    "url": "https://www.apideck.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Build integrations that look and feel like a native part of your application. Customize the UI to match your brand and user experience.",
+    "url": "https://www.apideck.com/industries/vertical-saas",
+    "pass": 1
+   },
+   {
+    "quote": ", a white-label integration marketplace. We're SOC 2 Type II certified, and Apideck Zero Data Retention processes integration payloads in memory without persisting customer data by default — see",
+    "url": "https://www.apideck.com/about",
+    "pass": 1
+   },
+   {
+    "quote": ", by read calls through the Intuit App Partner Program",
+    "url": "https://www.apideck.com/accounting-api-pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Sage Intacct (marketplace partner program), Exact Online (developer subscription) and SnelStart (permanent production key after certification)",
+    "url": "https://www.apideck.com/accounting-api-pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Intuit App Partner Program Guide v1.2 (03/2026)",
+    "url": "https://www.apideck.com/accounting-api-pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Intuit App Partner Program benefits",
+    "url": "https://www.apideck.com/accounting-api-pricing",
+    "pass": 1
+   },
+   {
+    "quote": "MRI Software: Become a Partner",
+    "url": "https://www.apideck.com/accounting-api-pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Workday Partner Program: from USD 15,000 a year",
+    "url": "https://www.apideck.com/accounting-api-pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Acumatica Partner Program",
+    "url": "https://www.apideck.com/accounting-api-pricing",
+    "pass": 1
+   },
+   {
+    "quote": "AFAS partner program: fee not published",
+    "url": "https://www.apideck.com/accounting-api-pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Xero API pricing and the App Partner Program",
+    "url": "https://www.apideck.com/accounting-api-pricing",
+    "pass": 1
+   },
+   {
+    "quote": "QuickBooks API pricing and the Intuit App Partner Program",
+    "url": "https://www.apideck.com/accounting-api-pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Sage Intacct requires its Marketplace Partner Program. The fee is USD 2,500 a year, which includes about 66,666 API calls a month (a USD 1,000 monthly credit at USD 0.015 a call). Higher volumes are agreed with Sage. Sage confirmed these figures to Apideck in October 2026; it does not publish them.",
+    "url": "https://www.apideck.com/accounting-api-pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Your brand name, logo and login address. Platforms that power several brands get one listing per brand.",
+    "url": "https://www.apideck.com/plaid-bank-feeds",
+    "pass": 1
+   },
+   {
+    "quote": "Your brand name and logo",
+    "url": "https://www.apideck.com/plaid-bank-feeds",
+    "pass": 1
+   },
+   {
+    "quote": "Your brand and logo in every bank list, and customers sign in on your own login.",
+    "url": "https://www.apideck.com/plaid-bank-feeds",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "lower customer acquisition cost at Kikin",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Need a connector we don't support yet? We'll build it for you as part of your enterprise plan (~30 days).",
+    "url": "https://www.apideck.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Make your FI part of the client’s daily finance routine.",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "Apideck uses a pass-through architecture for accounting data rather than maintaining a replicated accounting database. Credential handling, operational logging, TreasurUp data processing and bank-specific retention requirements are reviewed separately as part of solution design.",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "Welcome (recently acquired by Optimizely) brings marketing teams together in a single workspace to share plans, collaborate on assets, and flawlessly execute campaigns.",
+    "url": "https://www.apideck.com/customer-cases",
+    "pass": 1
+   },
+   {
+    "quote": "A contractual uptime commitment for the Apideck platform, agreed as part of your Enterprise contract.",
+    "url": "https://www.apideck.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Because it takes dedicated time from our team, we agree managed POCs case-by-case as part of an Enterprise conversation. If you'd rather just try things out, use our 30-day free trial with full access. Talk to sales to discuss whether a managed POC fits your evaluation.",
+    "url": "https://www.apideck.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "We prioritize new connectors based on customer demand. If you're on a paid plan, you can request a connector, and we'll work with you to deliver what you need. Requests from our Enterprise customers carry more weight in what we prioritize, including extra endpoints on existing connectors. A committed or net-new connector build is priced separately and subject to our approval.",
+    "url": "https://www.apideck.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Build lending, expense management, and financial analytics products with access to accounting data from 55+ platforms. Underwrite loans, verify revenue, and automate financial workflows.",
+    "url": "https://www.apideck.com/industries/fintech",
+    "pass": 1
+   },
+   {
+    "quote": "Build integrations that look and feel like a native part of your application. Customize the UI to match your brand and user experience.",
+    "url": "https://www.apideck.com/industries/vertical-saas",
+    "pass": 1
+   },
+   {
+    "quote": ", and open roles are listed at",
+    "url": "https://www.apideck.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "No fee; revenue share 3% of sales through Microsoft Marketplace",
+    "url": "https://www.apideck.com/accounting-api-pricing",
+    "pass": 1
+   },
+   {
+    "quote": "No fee; revenue share 30% of app sales through Odoo Apps (25% of in-app purchases)",
+    "url": "https://www.apideck.com/accounting-api-pricing",
+    "pass": 1
+   },
+   {
+    "quote": "No fee; revenue share 25% of payments collected through Fortnox billing (you keep 75%, standard rate)",
+    "url": "https://www.apideck.com/accounting-api-pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Can my app be listed on Xero, QuickBooks and other app marketplaces if I integrate through Apideck?",
+    "url": "https://www.apideck.com/accounting-api-pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Account-based pricing charges more for customers who connect multiple services, even when that's exactly the behavior you want to encourage. API-call pricing charges more for heavier usage even when that usage serves the same number of customers generating the same revenue.",
+    "url": "https://www.apideck.com/blog/breaking-down-unified-api-pricing-why-api-call-pricing-stands-out",
+    "pass": 1
+   },
+   {
+    "quote": "Sync crop revenue, input costs, and operational expenses with QuickBooks, Xero, and 55+ accounting platforms automatically.",
+    "url": "https://www.apideck.com/industries/agtech",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue tracking by crop/field",
+    "url": "https://www.apideck.com/industries/agtech",
+    "pass": 1
+   },
+   {
+    "quote": "Companies want seamless onboarding of their employees for any new product they deploy across the organization. Additionally, they want these products to stay in sync whenever they hire new employees or have to let go of existing ones. An added benefit of syncing with HRIS platforms is you have the employee's birthday in case you'd like to send them a gift.",
+    "url": "https://www.apideck.com/customer-cases/kadonation-hris-integration-employee-onboarding",
+    "pass": 1
+   },
+   {
+    "quote": "As soon as Kadonation completed its vendor due diligence, the team got to work building their first integration on the platform. Since Kadonation operates locally in the EU, Apideck added two additional local HR connectors to the Unified HRIS API as part of the agreement. This way, Kadonation could serve its local customers as well.",
+    "url": "https://www.apideck.com/customer-cases/kadonation-hris-integration-employee-onboarding",
+    "pass": 1
+   },
+   {
+    "quote": "Accelerate revenue growth with CRM, sales enablement, and revenue operations integrations. Give your sales teams the connected tools they need to close deals faster.",
+    "url": "https://www.apideck.com/industries/salestech",
+    "pass": 1
+   },
+   {
+    "quote": "Scale revenue operations",
+    "url": "https://www.apideck.com/industries/salestech",
+    "pass": 1
+   },
+   {
+    "quote": "Build a connected revenue tech stack that scales with your business. Add new integrations as your needs grow.",
+    "url": "https://www.apideck.com/industries/salestech",
+    "pass": 1
+   },
+   {
+    "quote": "Listed as Your Application, with your logo, not as Apideck",
+    "url": "https://www.apideck.com/plaid-bank-feeds",
+    "pass": 1
+   },
+   {
+    "quote": "Apideck is never in the money path. A bank feed carries data; money stays with",
+    "url": "https://www.apideck.com/plaid-bank-feeds",
+    "pass": 1
+   },
+   {
+    "quote": "Transactions arrive in the app",
+    "url": "https://www.apideck.com/plaid-bank-feeds",
+    "pass": 1
+   },
+   {
+    "quote": "or use the arrow keys",
+    "url": "https://www.apideck.com/plaid-bank-feeds",
+    "pass": 1
+   },
+   {
+    "quote": "Money. A feed carries data. What an app does with a linked account is its own product.",
+    "url": "https://www.apideck.com/plaid-bank-feeds",
+    "pass": 1
+   },
+   {
+    "quote": "How does my second brand get listed?",
+    "url": "https://www.apideck.com/plaid-bank-feeds",
+    "pass": 1
+   },
+   {
+    "quote": "Listed under your own name",
+    "url": "https://www.apideck.com/plaid-bank-feeds",
+    "pass": 1
+   },
+   {
+    "quote": "No. A bank feed carries data: accounts, balances, transactions and account details. Plaid does not move money through Core Exchange. If an app on the Plaid network offers transfers from a linked account, that is the app’s own product, running on its own payment rails.",
+    "url": "https://www.apideck.com/plaid-bank-feeds",
+    "pass": 1
+   },
+   {
+    "quote": "Plaid Exchange vs Core Exchange, and how platforms get listed on the Plaid network",
+    "url": "https://www.apideck.com/plaid-bank-feeds",
+    "pass": 1
+   },
+   {
+    "quote": "Apideck Revenue 2023: $600K Run Rate, $1M Raised",
+    "url": "https://getlatka.com/companies/apideck",
+    "pass": 3
+   },
+   {
+    "quote": "revenue, valuation & funding",
+    "url": "https://getlatka.com/companies/apideck",
+    "pass": 3
+   },
+   {
+    "quote": "Apideck's revenue run rate was about $600K (March 2023): calculated by GetLatka from what was said, from what GJ De Wilde said on camera.",
+    "url": "https://getlatka.com/companies/apideck",
+    "pass": 3
+   },
+   {
+    "quote": ", level with ten others. The list ranks the 1,289 companies Nathan Latka has interviewed by revenue.",
+    "url": "https://getlatka.com/companies/apideck",
+    "pass": 3
+   },
+   {
+    "quote": "All 3 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/apideck",
+    "pass": 3
+   },
+   {
+    "quote": "How Apideck Hit $600K ARR with 100% Year-Over-Year Growth and 75 Customers (Interview with CEO Gertjan De Wilde)",
+    "url": "https://getlatka.com/companies/apideck",
+    "pass": 3
+   },
+   {
+    "quote": "Apideck competes most directly with Postman, Zapier, Tray.io, RapidAPI and 1 other. It is the smallest of the six by revenue.",
+    "url": "https://getlatka.com/companies/apideck",
+    "pass": 3
+   },
+   {
+    "quote": "Apideck CEO, founders & employees",
+    "url": "https://getlatka.com/companies/apideck",
+    "pass": 3
+   },
+   {
+    "quote": "GJ De Wilde founded Apideck in 2020 and runs it as CEO. Apideck had 13 employees (October 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/apideck",
+    "pass": 3
+   },
+   {
+    "quote": "What is Apideck's revenue?",
+    "url": "https://getlatka.com/companies/apideck",
+    "pass": 3
+   },
+   {
+    "quote": "Apideck's revenue run rate was about",
+    "url": "https://getlatka.com/companies/apideck",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Apideck have?",
+    "url": "https://getlatka.com/companies/apideck",
+    "pass": 3
+   },
+   {
+    "quote": "employees in October 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/apideck",
+    "pass": 3
+   },
+   {
+    "quote": "Apideck Hit $600K ARR With Nine Engineers and One Salesperson",
+    "url": "https://getlatka.com/companies/apideck",
+    "pass": 3
+   },
+   {
+    "quote": "The Latka List ranks the private, operating companies Nathan Latka has interviewed by the latest revenue figure on each profile, reported or estimated; equal figures share a rank.",
+    "url": "https://getlatka.com/companies/apideck",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/apideck",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/apideck",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/467758-18",
+    "pass": 3
+   },
+   {
+    "quote": "Acquisitions (1)",
+    "url": "https://pitchbook.com/profiles/company/467758-18",
+    "pass": 3
+   },
+   {
+    "quote": "Apideck’s most recent deal was a Merger/Acquisition with",
+    "url": "https://pitchbook.com/profiles/company/467758-18",
+    "pass": 3
+   },
+   {
+    "quote": "To view Apideck’s complete acquisitions history, request access »",
+    "url": "https://pitchbook.com/profiles/company/467758-18",
+    "pass": 3
+   },
+   {
+    "quote": "Apideck has 33 total employees.",
+    "url": "https://pitchbook.com/profiles/company/467758-18",
+    "pass": 3
+   },
+   {
+    "quote": "What is Apideck’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/467758-18",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Apideck is",
+    "url": "https://pitchbook.com/profiles/company/467758-18",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "We scope the first module around your client segment, priority ERPs and existing banking infrastructure. The team then proposes a rollout plan and commercial terms based on your modules and expected connected-client volume. Contact us for a proposal tailored to your institution.",
+    "url": "https://www.apideck.com/partners/treasurup",
+    "pass": 1
+   },
+   {
+    "quote": "Documentation, implementation guides and email support.",
+    "url": "https://www.apideck.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Connect CRM, email, calendar, and sales engagement tools to eliminate manual data entry and speed up deal cycles.",
+    "url": "https://www.apideck.com/industries/salestech",
+    "pass": 1
+   },
+   {
+    "quote": "Account holder name, email and address",
+    "url": "https://www.apideck.com/plaid-bank-feeds",
+    "pass": 1
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/467758-18",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Japan Accounting Integrations | Apideck — Apideck's Unified Accounting API lets you integrate with 7+ Japan accounting platforms through a single API. Sign up, enable the connectors you need, and use one standardized data model to read and write invoices, payments, contacts, and more.",
+    "url": "https://www.apideck.com/integrations/country/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Apideck - DXies — 製品ウェブサイト: https://www.apideck.com/ 販売元企業: Apideck 製品ウェブサイト: https://www.apideck.com/ 販売元企業: Apideck",
+    "url": "https://dxies.com/products/apideck-/",
+    "pass": 3
+   },
+   {
+    "quote": "Apideck MCP Server：ツール・導入・設定 — Apideck MCP Server is a single Model Context Protocol server that connects MCP clients (Claude, Codex, Cursor, and others) to over 200 apps across Accounting, CRM, HRIS, and four more unified API categories.",
+    "url": "https://mcp.so/ja/servers/mcp-apideck-libraries",
+    "pass": 3
+   },
+   {
+    "quote": "Connectors - Apideck — Browse 230 connectors across 21 Apideck Unified APIs, from QuickBooks, Xero and NetSuite to HubSpot and Salesforce: status, authentication and setup for each.",
+    "url": "https://developers.apideck.com/connectors",
+    "pass": 3
+   },
+   {
+    "quote": "Guides & tutorials - Apideck — SDK migration guide How to migrate to the new Apideck SDKs including new SDKs for Typescript, PHP, Python, and more.",
+    "url": "https://developers.apideck.com/guides",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Accounting Integrations | Apideck — Connect to Japan's most popular accounting software: QuickBooks, Xero, Zoho Books, FreshBooks and more. One unified API, 7+ connectors. Build accounting integrations in minutes.",
+    "url": "https://www.apideck.com/integrations/country/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Apideck — You integrate once with Apideck and instantly offer your customers the ability to connect the platforms they already use. We handle all the heavy lifting: authentication, data normalization, error handling, logging, and maintenance.",
+    "url": "https://www.apideck.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ApiDeck — ApiDeck currently supports Node.js (Express.js framework). Support for additional frameworks such as Fastify, Koa, and NestJS, as well as other languages like Python and Go, is planned for future updates.",
+    "url": "https://apideck.site/",
+    "pass": 3
+   },
+   {
+    "quote": "Apideck tours — one integration, every ledger your customers ... — Interactive tours of Apideck's Accounting API for fintechs, banks and vertical SaaS: read and write invoices, bills, payments and journal entries across QuickBooks, NetSuite, Xero, Sage Intacct and 45 accounting systems through one integration.",
+    "url": "https://tour.apideck.dev/",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Success Stories - Apideck — Discover how leading companies use Apideck to build powerful integrations and streamline their workflows. Read real customer success stories and case studies.",
+    "url": "https://www.apideck.com/customer-cases",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Apideck Achieves Rapid Integration Marketplace ... — Apideck (Software Development) partnered with Vercel (Software Development) to solve key challenges. \"Apideck - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/vercel/case-study/apideck-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Apideck B2B Case Studies & Customer Successes — See how Apideck solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/apideck",
+    "pass": 3
+   },
+   {
+    "quote": "Derive Technologies Customer Case - How They Built ... — After evaluating several unified API and iPaaS vendors (including Merge and Hot Glue), Derive chose Apideck. CTO Kogulan Ledanan noted that Apideck stood out primarily due to its superior latency and speed, which aligned with Derive's obsession with high-quality user experience.",
+    "url": "https://www.apideck.com/customer-cases/derive-erp-accounting-integration",
+    "pass": 3
+   },
+   {
+    "quote": "Apideck Case Studies & Customer Success | Cuspera16 Apideck Case Studies, Success Stories, & Customer StoriesList of Apideck Customers - Apps Run The World — With Apideck, Kikin launched its first integration in three months and now runs all accounting integrations through Apideck. The switch cut customer acquisition cost by 50% and improved user onboarding by keeping the process inside the Kikin ",
+    "url": "https://www.cuspera.com/products/apideck-x-18185/customer-story",
+    "pass": 3
+   },
+   {
+    "quote": "Apideck Revenue 2023: $600K Run Rate, $1M Raised — Nov 24, 2026 · Apideck 2023 revenue run rate: $600K. Valuation (2022): $13M. Total funding: $1M across 1 round. 75 customers, 13 employees. Updated Nov 24, 2026.",
+    "url": "https://getlatka.com/companies/apideck",
+    "pass": 3
+   },
+   {
+    "quote": "Apideck: Funding, Team & Investors | Startup Intros — Jul 13, 2026 · Operating with an estimated 10 to 50 employees and generating approximately $600,000 in annual recurring revenue, the venture-backed firm secured a $3 million seed round led by Point Nine Capital before raising $7.5 million in Series A funding.",
+    "url": "https://startupintros.com/orgs/apideck",
+    "pass": 3
+   },
+   {
+    "quote": "Apideck 2026 Company Profile: Valuation, Funding & Investors ...Apideck — Company Profile | The Company CheckApideck — AI Infrastructure Revenue, Funding & DataApideck - 2025 Company Profile, Team, Funding & Competitors ...Apideck – Market Position & Workforce Comparison – 2026 — Information on valuation, funding, cap tables, investors, and executives for Apideck. Use the PitchBook Platform to exp",
+    "url": "https://pitchbook.com/profiles/company/467758-18",
+    "pass": 3
+   },
+   {
+    "quote": "Apideck — Company Profile | The Company Check — Apideck is a company based in Antwerp (Belgium) founded in 2018 by Gertjan De Wilde. Apideck has raised $7.5 million across 1 funding round from investors including PMV and Airbridge Equity Partners.",
+    "url": "https://www.thecompanycheck.com/company/b/apideck/1nnitin9til7wos7p",
+    "pass": 3
+   },
+   {
+    "quote": "Apideck — AI Infrastructure Revenue, Funding & Data — Unified API platform that gives AI agents access to real-time data across 200+ apps. Revenue: $1.3M ARR. Funding: $7.5M Series A from PMV and Airbridge Equity Partners. Team: 25 employees. Users: 75+ customers. Source-verified data from IntelPilot.ai.",
+    "url": "https://www.intelpilot.ai/company/apideck/69b8b8a5c9a22c3a273103bf",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Apideck (@apideck) / Posts / X The Apideck MCP Server gives AI agents access to 200+ apps (QuickBooks, Xero, Workday, etc.) in minutes. One server, normalized data, managed auth. Support us now 👇 producthunt.com/products/apide…",
+    "url": "https://x.com/apideck",
+    "pass": 3
+   },
+   {
+    "quote": "GJ on X: \".@elsmr_ just released the get started guide for ... .@elsmr_ just released the get started guide for the @apideck APIs. Couldn't be happier with the result! 🤩 The power of great documentation shouldn't be underestimated.",
+    "url": "https://x.com/gertjanwilde/status/1451280329491222540",
+    "pass": 3
+   },
+   {
+    "quote": "𝚂𝚊𝚞𝚛𝚊𝚋𝚑 𝚁𝚊𝚒 (@srbhrr) / X Beautiful, agentic-friendly CLI for Apideck Unified API. No SDK, no code generation, OpenAPI is the source of truth. 17x cheaper than MCP for AI agent operations.",
+    "url": "https://x.com/srbhrr",
+    "pass": 3
+   },
+   {
+    "quote": "Apideck (@apideck) / Posts / X Nov 5, 2016 · Apideck (@apideck) - Posts - Build B2B SaaS integrations times faster w/ Apideck #OpenAPI #DX #integrations | X (formerly Twitter)",
+    "url": "https://x.com/apideck",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Apideck - LinkedIn Apideck handles authentication, token management, data mapping and upstream API changes on every platform. In total, Apideck connects to 200+ platforms, including HRIS, CRM, ATS, file storage...",
+    "url": "https://www.linkedin.com/company/apideck/",
+    "pass": 3
+   },
+   {
+    "quote": "Unified API - LinkedIn Apideck’s Unified API eliminates the complexity of managing multiple integrations by providing a single, standardized API that connects to 135+ platforms across CRM, Accounting, HRIS, eCommerce...",
+    "url": "https://www.linkedin.com/products/apideck-unified-api/",
+    "pass": 3
+   },
+   {
+    "quote": "Gertjan \"GJ\" De Wilde - Apideck | LinkedInNick Lloyd - Apideck | LinkedInAdi Boghawala - SE @Apideck | GSoC’25 @AsyncAPI | Maintainer ...Kate Poryvay - Growth Marketing Manager | Marketing ...HRIS API - LinkedIn Experience: Apideck · Education: Autodidact · Location: Antwerp · 500+ connections on LinkedIn. View Gertjan \"GJ\" De Wilde’s profile on LinkedIn, a professional community of 1 billion memb",
+    "url": "https://be.linkedin.com/in/gertjandewilde",
+    "pass": 3
+   },
+   {
+    "quote": "Nick Lloyd - Apideck | LinkedInAdi Boghawala - SE @Apideck | GSoC’25 @AsyncAPI | Maintainer ...Kate Poryvay - Growth Marketing Manager | Marketing ...HRIS API - LinkedIn Experience: Apideck · Location: Antwerp Metropolitan Area · 500+ connections on LinkedIn. View Nick Lloyd’s profile on LinkedIn, a professional community of 1 billion members. · Experience: Apideck · Education: Indian Institute of",
+    "url": "https://be.linkedin.com/in/nicholaslloyd",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Apideck - Facebook Mar 25, 2025 · Apideck. 85 likes · 5 talking about this. Hosted platform solution for SaaS companies to build their own integrations, marketplace & partner portal.",
+    "url": "https://www.facebook.com/apideck/",
+    "pass": 3
+   },
+   {
+    "quote": "Gertjan De Wilde - Facebook Aug 29, 2022 · SaaS Blocks by Apideck - +120 tools to build and augment your SaaS application | Product Hunt",
+    "url": "https://www.facebook.com/gertjan.dewilde/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.apideck.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apideck.com/partners/treasurup",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apideck.com/customer-cases",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apideck.com/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apideck.com/industries/fintech",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apideck.com/industries/banking",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apideck.com/industries/taxtech",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apideck.com/industries/vertical-saas",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apideck.com/industries/constructiontech",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apideck.com/industries/hrtech",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apideck.com/industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apideck.com/field-mapping",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.apideck.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apideck.com/accounting-api-pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apideck.com/blog/breaking-down-unified-api-pricing-why-api-call-pricing-stands-out",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apideck.com/industries/agtech",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apideck.com/customer-cases/kadonation-hris-integration-employee-onboarding",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apideck.com/demo-request?from=pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apideck.com/industries/salestech",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apideck.com/plaid-bank-feeds",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.apideck.com/_next/image?url=%2Flogos%2Ftreasurup.svg&w=384&q=75",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.apideck.com/_next/image?url=%2Flogos%2Ftreasurup-on-dark.svg&w=384&q=75",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.apideck.com/_next/image?url=%2Flogos%2Fclients%2Fbonsai-zoom.png&w=384&q=75",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.apideck.com/_next/image?url=%2Flogos%2Fclients%2Fjobnimbus.png&w=384&q=75",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://dxies.com/products/apideck-/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mcp.so/ja/servers/mcp-apideck-libraries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://developers.apideck.com/connectors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/ADK%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.apides.co.jp/giftcatalog.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adeka.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ndec.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://developers.apideck.com/connectors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://apideck.site/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/vercel/case-study/apideck-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/apideck",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/blog/introducing-new-databricks-partner-program-and-well-architected-framework-isvs-and-data",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/apideck",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://startupintros.com/orgs/apideck",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/467758-18",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/apideck/1nnitin9til7wos7p",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/apideck",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/gertjanwilde/status/1451280329491222540",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/srbhrr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/apideck/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/apideck-unified-api/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://be.linkedin.com/in/gertjandewilde",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://be.linkedin.com/in/nicholaslloyd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/apideck/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/gertjan.dewilde/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/apideck",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Apideck 日本 導入",
+   "results": [
+    "https://www.apideck.com/integrations/country/japan",
+    "https://dxies.com/products/apideck-/",
+    "https://mcp.so/ja/servers/mcp-apideck-libraries",
+    "https://developers.apideck.com/connectors",
+    "https://developers.apideck.com/guides",
+    "https://www.apideck.com/integrations/country/japan/lang/ja",
+    "https://prtimes.jp/main/html/rd/p/000000046.000052438.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Apideck 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ADKホールディングス",
+    "https://www.apides.co.jp/giftcatalog.html",
+    "https://www.adeka.co.jp/en/",
+    "https://www.ndec.com/",
+    "https://ndbnet.co.jp/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Apideck Japan",
+   "results": [
+    "https://www.apideck.com/integrations/country/japan",
+    "https://www.apideck.com/",
+    "https://developers.apideck.com/connectors",
+    "https://apideck.site/",
+    "https://tour.apideck.dev/",
+    "https://developers.apideck.com/",
+    "https://demos.apideck.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Apideck manufacturing customer case study",
+   "results": [
+    "https://www.apideck.com/customer-cases",
+    "https://www.casestudies.com/company/vercel/case-study/apideck-customer-case-study",
+    "https://www.casestudies.com/company/apideck",
+    "https://www.apideck.com/customer-cases/derive-erp-accounting-integration",
+    "https://www.cuspera.com/products/apideck-x-18185/customer-story",
+    "https://www.featuredcustomers.com/vendor/apideck/case-studies",
+    "https://www.appsruntheworld.com/customers-database/products/view/apideck"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Apideck white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.databricks.com/blog/introducing-new-databricks-partner-program-and-well-architected-framework-isvs-and-data",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "https://www.autodesk.com/support/partners",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.apideck.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Apideck founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/apideck",
+    "https://startupintros.com/orgs/apideck",
+    "https://pitchbook.com/profiles/company/467758-18",
+    "https://www.thecompanycheck.com/company/b/apideck/1nnitin9til7wos7p",
+    "https://www.intelpilot.ai/company/apideck/69b8b8a5c9a22c3a273103bf",
+    "https://tracxn.com/d/companies/apideck/__Bu-lYxuFHYh1BXTKb-ladchrIVaF8B30NVGme5b8HMg",
+    "https://compworth.com/company/apideck"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Apideck",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/seigo77",
+    "https://note.com/dashboard",
+    "https://note.com/diparururun",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/tsukune64__/n/ncd50947830b8",
+    "https://note.com/taida_reizi/n/nce434b91bd49"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Apideck",
+   "results": [
+    "https://x.com/apideck",
+    "https://x.com/",
+    "https://x.com/gertjanwilde/status/1451280329491222540",
+    "https://x.com/srbhrr",
+    "https://x.com/ajsharp/status/1420164522422280194",
+    "https://x.com/Didiss_15/status/2105919191639380435",
+    "https://x.com/jarworq/status/2127445551797174288"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Apideck",
+   "results": [
+    "https://www.linkedin.com/company/apideck/",
+    "https://www.linkedin.com/products/apideck-unified-api/",
+    "https://be.linkedin.com/in/gertjandewilde",
+    "https://be.linkedin.com/in/nicholaslloyd",
+    "https://in.linkedin.com/in/adi-boghawala",
+    "https://www.linkedin.com/products/apideck-hris-api/",
+    "https://pt.linkedin.com/in/katerynaporyvay"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Apideck",
+   "results": [
+    "https://www.facebook.com/apideck/",
+    "https://www.facebook.com/gertjan.dewilde/",
+    "https://secure.facebook.com/login/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/fb-answers/api-integration-for-startup-funding/",
+    "https://www.facebook.com/PuertoRicoStatus/",
+    "https://www.facebook.com/groups/WaveAccountingUserGroup/posts/1785342238756251/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Apideck note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.apideck.com/",
+    "https://www.cbinsights.com/company/apideck/people",
+    "https://rocketreach.co/apideck-management_b455f2cbfc8bdcc3",
+    "https://www.apideck.com/about",
+    "https://help.apideck.com/en",
+    "https://the-shashi.com/tse/5243/ceo/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Apideck X 投稿",
+   "results": [
+    "https://x.com/apideck",
+    "https://www.apideck.com/",
+    "https://platform.apideck.com/",
+    "https://developers.apideck.com/",
+    "https://github.com/apideck-io",
+    "https://www.apideck.com/faq",
+    "https://requests.apideck.io/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部29頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部29頁・検索12回）"
+ }
+}

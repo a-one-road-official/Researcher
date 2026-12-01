@@ -1,0 +1,1282 @@
+{
+ "name": "Aftership",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T07:35:23.959870+00:00",
+ "official_url": "https://www.aftership.com",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$69M",
+    "url": "https://getlatka.com/companies/aftership",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2012",
+    "url": "https://list.agilebrandguide.com/companies/aftership-inc",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "- DHL Express International, DHL Global Mail, DHL Benelux, DHL Poland, DHL Netherlands",
+    "url": "https://play.google.com/store/apps/details?id=com.aftership.AfterShip&hl=ja",
+    "pass": 3
+   },
+   {
+    "quote": "- SF Express, SF Express International",
+    "url": "https://play.google.com/store/apps/details?id=com.aftership.AfterShip&hl=ja",
+    "pass": 3
+   },
+   {
+    "quote": "- SkyNet Worldwide Express",
+    "url": "https://play.google.com/store/apps/details?id=com.aftership.AfterShip&hl=ja",
+    "pass": 3
+   },
+   {
+    "quote": "生成AIで制作された恋愛リアリティーショー『デヴ上等 Prime』が話題を集めている",
+    "url": "https://36kr.jp/9839/",
+    "pass": 3
+   },
+   {
+    "quote": "Get enterprise-ready AI.",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Protect your users, data, and apps.",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Productivity and collaboration",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Explore case studies and videos.",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Solutions for content production and distribution operations.",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Teaching tools to provide more engaging learning experiences.",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Modernize, automate, and scale your application and data portfolio using enterprise AI, intelligent engineering practices, and cloud-native infrastructure.",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Unified program and AI-powered tools for end-to-end cloud migration and modernization.",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Gemini for enterprise",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise-ready generative AI and agents to accelerate innovation across your organization.",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Integrated supercomputing architecture to train, tune, and serve AI workloads.",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Fully managed database services to migrate, manage, and modernize enterprise data.",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Migrate and modernize your enterprise data warehouse for serverless analytics and AI.",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "DevOps Best Practices",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Processes and resources for implementing DevOps in your org.",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Google-quality search and product recommendations for retailers.",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Insights from ingesting, processing, and analyzing event streams.",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Data from Google, public, and commercial providers to enrich your analytics and AI initiatives.",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "A comprehensive platform to solve for geospatial use cases at scale.",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Migrate and manage enterprise data with security, reliability, high availability, and fully managed data services.",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Migrate Oracle workloads to Google Cloud",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Rehost, replatform, rewrite your Oracle workloads.",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Fully managed open source databases with enterprise-grade support.",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Migrate core systems rapidly and modernize enterprise workloads with AI-powered infrastructure and automated cloud solutions.",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Rapid Migration and Modernization Program (RaMP)",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "AfterShip Partner Program (2026) | xAmplify",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "AfterShip Partner Program",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "What is the AfterShip partner program?",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "AfterShip provides tracking, notifications, and returns and runs agency, technology, and affiliate programs.",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "How the program works",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "Partners refer and implement AfterShip products for commission/rewards; tech partners integrate.",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "Partners win by improving delivery experience and earning referral revenue across multiple products.",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "Multiple products mean incentives vary by module.",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "Everything a healthy partner program needs",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "The capabilities behind the grader — from onboarding to attribution — in one platform.",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "Partner onboarding & enablement",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "Register deals with conflict protection — protect margin and grow partner-sourced pipeline.",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "Through-channel marketing",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "Launch co-branded campaigns partners actually run, with content built for them.",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "Fund, manage, and measure MDF and incentives without spreadsheets.",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "Related partner programs in E-commerce Software",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "Comparing options? These e-commerce software programs sit in the same category as AfterShip — a useful shortlist when weighing where to build a partnership.",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "Affiliate, Agency/Partner Program",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "Affiliate, Circle Partner Program",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "Apply to the AfterShip partner program →",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "See how xAmplify helps programs like AfterShip",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "Drop your work email and book a 20-minute walkthrough tailored to your partner program — or grade yours free first.",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "No spam. Prefer a score first? Take the",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "Through-Channel Marketing",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "Does AfterShip have a partner program?",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "AfterShip is a post-purchase customer experience platform. Their comprehensive suite of eCommerce products and services offer branded shipment tracking, returns management, product discovery personalization and more.",
+    "url": "https://www.vesyl.com/partners/tech-partners/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "While you will primarily use VESYL within the AfterShip platform, when by creating the VESYL account will get access to all features within the free Basic Plan. Start saving on returns today.",
+    "url": "https://www.vesyl.com/partners/tech-partners/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "and create a new account. This is your first step to getting started with VESYL's comprehensive shipping solution.",
+    "url": "https://www.vesyl.com/partners/tech-partners/aftership",
+    "pass": 3
+   },
+   {
+    "quote": ". All package and shipment details will be sent to VESYL. The cost of the label will be deducted from your meter, making the process seamless and efficient.",
+    "url": "https://www.vesyl.com/partners/tech-partners/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Apr 2021",
+    "url": "https://getlatka.com/companies/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "AfterShip has raised $69M across three rounds since 2014. The latest was a $66M funding round in April 2021.",
+    "url": "https://getlatka.com/companies/aftership",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "配達追跡 - 日本郵便 佐川急便, ヤマト, 宅急便,ヤマト, DHL, UPS, Fedex, TNT & 2000+国際配送サービス",
+    "url": "https://play.google.com/store/apps/details?id=com.aftership.AfterShip&hl=ja",
+    "pass": 3
+   },
+   {
+    "quote": "配達追跡 - 日本郵便, 佐川急便, ヤマト & 2000+ 国際配送サービス",
+    "url": "https://play.google.com/store/apps/details?id=com.aftership.AfterShip&hl=ja",
+    "pass": 3
+   },
+   {
+    "quote": "配達追跡 - 日本郵便 佐川急便, ヤマト, 宅急便,ヤマト, DHL, UPS, Fedex, TNT & 600+国際配送サービス",
+    "url": "https://play.google.com/store/apps/details?id=com.aftership.AfterShip&hl=ja",
+    "pass": 3
+   },
+   {
+    "quote": "今まで日本語表示に問題はなく大変便利に利用してきましたが、最近、日本語漢字ではなく、部分的に中国語漢字(簡体字)で表示されるようになって読めない",
+    "url": "https://play.google.com/store/apps/details?id=com.aftership.AfterShip&hl=ja",
+    "pass": 3
+   },
+   {
+    "quote": "世界を席巻する荷物一括追跡サービス「AfterShip」、中国のIT技術が海を渡る時代へ - 36Kr Japan | 最大級の中国テック・スタートアップ専門メディア",
+    "url": "https://36kr.jp/9839/",
+    "pass": 3
+   },
+   {
+    "quote": "日本企業のDXを促進するプラットフォーム「CONNECTO」",
+    "url": "https://36kr.jp/9839/",
+    "pass": 3
+   },
+   {
+    "quote": "中国のロボット・AI企業、日本市場に攻勢 AgiBotの売上高は30億円超",
+    "url": "https://36kr.jp/9839/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "本アプリにおける政府関連情報の出典はこちらです：https://carriers.aftership.com",
+    "url": "https://play.google.com/store/apps/details?id=com.aftership.AfterShip&hl=ja",
+    "pass": 3
+   },
+   {
+    "quote": "公的な郵便事業者を含む対応配送業者の一覧と各社公式サイトへのリンク（政府関連情報の出典）：https://carriers.aftership.com",
+    "url": "https://play.google.com/store/apps/details?id=com.aftership.AfterShip&hl=ja",
+    "pass": 3
+   },
+   {
+    "quote": "Secure platform to discover, create, run, and govern AI agents for employees.",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Ingests data to improve subscriber acquisition and retention.",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Partners win by improving delivery experience and earning referral revenue across multiple products.",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "Track partner-sourced revenue end to end so you can double down on what works.",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "EasyPost is a shipping API that enables businesses to buy labels, track shipments, and integrate with multiple carriers effortlessly.",
+    "url": "https://www.vesyl.com/partners/tech-partners/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Add a Carrier Account",
+    "url": "https://www.vesyl.com/partners/tech-partners/aftership",
+    "pass": 3
+   },
+   {
+    "quote": ". Search for VESYL, and paste in your API Key. Once completed correctly, you'll see VESYL listed as a carrier in AfterShip.",
+    "url": "https://www.vesyl.com/partners/tech-partners/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "AfterShip Revenue 2024: $85M Est., $69M Raised",
+    "url": "https://getlatka.com/companies/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "AfterShip has not published its revenue. GetLatka estimates it at about $85M a year (October 2024).",
+    "url": "https://getlatka.com/companies/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "All 3 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "AfterShip CEO & employees",
+    "url": "https://getlatka.com/companies/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Teddy Chan is CEO of AfterShip. AfterShip had 335 employees (December 2024, LinkedIn), up from 252 a year earlier.",
+    "url": "https://getlatka.com/companies/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "What is AfterShip's revenue?",
+    "url": "https://getlatka.com/companies/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates AfterShip's revenue at about",
+    "url": "https://getlatka.com/companies/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does AfterShip have?",
+    "url": "https://getlatka.com/companies/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "employees in December 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Multicarrier Parcel Management Solutions Software",
+    "url": "https://getlatka.com/companies/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue: 25m_100m",
+    "url": "https://list.agilebrandguide.com/companies/aftership-inc",
+    "pass": 3
+   },
+   {
+    "quote": "Employees: 51_200",
+    "url": "https://list.agilebrandguide.com/companies/aftership-inc",
+    "pass": 3
+   },
+   {
+    "quote": "Carrier Integrations: 1,100+ global carriers (per AfterShip product documentation)",
+    "url": "https://list.agilebrandguide.com/companies/aftership-inc",
+    "pass": 3
+   },
+   {
+    "quote": ". Its product suite includes shipment tracking, returns management, multi-carrier shipping label generation, AI-powered delivery-date estimates, email and SMS marketing, product reviews, and shipping protection",
+    "url": "https://list.agilebrandguide.com/companies/aftership-inc",
+    "pass": 3
+   },
+   {
+    "quote": ". The company positions itself as a one-stop platform for the post-purchase phase of the customer journey, targeting brands that need to automate and centralise order-status visibility across a large number of carriers",
+    "url": "https://list.agilebrandguide.com/companies/aftership-inc",
+    "pass": 3
+   },
+   {
+    "quote": ". AfterShip's tracking infrastructure supports connections to over 1,100 global logistics carriers, and its Shopify-native apps have earned \"Built for Shopify\" status as of March 2026",
+    "url": "https://list.agilebrandguide.com/companies/aftership-inc",
+    "pass": 3
+   },
+   {
+    "quote": ". In May 2014, AfterShip raised a US$1 million Series A investment from IDG-Accel; at that time TechCrunch reported the platform had integrated with 183 carriers, had more than 15,000 users, and was tracking approximately three million active shipments per month",
+    "url": "https://list.agilebrandguide.com/companies/aftership-inc",
+    "pass": 3
+   },
+   {
+    "quote": ". The company's Shopify app carries a 4.6 rating across more than 1,500 reviews in the Shopify App Store",
+    "url": "https://list.agilebrandguide.com/companies/aftership-inc",
+    "pass": 3
+   },
+   {
+    "quote": ". AfterShip is characterised by third-party reviewers as well-suited for scaling small and mid-size businesses that need automated tracking across many carriers, with its strengths noted as branded tracking pages and status notifications; recurring criticisms on review platforms include billing practices around quota overages and the need for engineering resources during integration",
+    "url": "https://list.agilebrandguide.com/companies/aftership-inc",
+    "pass": 3
+   },
+   {
+    "quote": "AfterShip Shipping: Multi-Carrier Shipping Software",
+    "url": "https://list.agilebrandguide.com/companies/aftership-inc",
+    "pass": 3
+   },
+   {
+    "quote": "AfterShip's Competitors, Revenue, Number of Employees, Funding, Acquisitions & News",
+    "url": "https://list.agilebrandguide.com/companies/aftership-inc",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "グローバルパッケージ Tracking - AfterShip — グローバルパッケージ Tracking - AfterShip AfterShip https://www.aftership.com > track",
+    "url": "https://www.aftership.com/ja/track",
+    "pass": 3
+   },
+   {
+    "quote": "AfterShip 荷物問い合わせ - Google Play のアプリ — AfterShip 荷物問い合わせ - Google Play のアプリ Google Play https://play.google.com > store > apps > details > id=com....",
+    "url": "https://play.google.com/store/apps/details?id=com.aftership.AfterShip&hl=ja",
+    "pass": 3
+   },
+   {
+    "quote": "世界を席巻する荷物一括追跡サービス「 AfterShip 」、中国のIT ... — 世界を席巻する荷物一括追跡サービス「 AfterShip 」、中国のIT ... 36Kr Japan https://36kr.jp > new-cat > スタートアップ",
+    "url": "https://36kr.jp/9839/",
+    "pass": 3
+   },
+   {
+    "quote": "日本 郵便追跡 - AfterShip - Carriers — 日本 郵便追跡 - AfterShip - Carriers AfterShip https://carriers.aftership.com > Carriers",
+    "url": "https://carriers.aftership.com/ja/japan-post",
+    "pass": 3
+   },
+   {
+    "quote": "AfterShip とは？ | 機能や料金、 導入 事例をご紹介【キャプテラ】 — AfterShip とは？ | 機能や料金、 導入 事例をご紹介【キャプテラ】 capterra.jp https://www.capterra.jp > ... > シッピングソフト > AfterShip",
+    "url": "https://www.capterra.jp/software/178663/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "GlobalTranz 追跡 - Carriers - AfterShip — GlobalTranz 追跡 - Carriers - AfterShip AfterShip https://carriers.aftership.com > Carriers",
+    "url": "https://carriers.aftership.com/ja/globaltranz",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - AfterShip — お問い合わせ - AfterShip AfterShip https://www.aftership.com > contact-us",
+    "url": "https://www.aftership.com/ja/contact-us",
+    "pass": 3
+   },
+   {
+    "quote": "Carriers 追跡 - AfterShip — Carriers 追跡 - AfterShip AfterShip https://carriers.aftership.com > Carriers",
+    "url": "https://carriers.aftership.com/ja/carriers",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Post Tracking - AfterShip - Carriers — Japan Post Tracking - AfterShip - Carriers AfterShip https://carriers.aftership.com > japan-...",
+    "url": "https://carriers.aftership.com/japan-post",
+    "pass": 3
+   },
+   {
+    "quote": "Global Package Tracking - AfterShip — Global Package Tracking - AfterShip AfterShip https://www.aftership.com > track",
+    "url": "https://www.aftership.com/track",
+    "pass": 3
+   },
+   {
+    "quote": "AfterShip Customers & Case Studies — AfterShip Customers & Case Studies AfterShip https://www.aftership.com > customers",
+    "url": "https://www.aftership.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Juniper Creates Customer Story - AfterShip — Juniper Creates Customer Story - AfterShip AfterShip https://www.aftership.com > customers",
+    "url": "https://www.aftership.com/customers/juniper-creates",
+    "pass": 3
+   },
+   {
+    "quote": "AfterShip Case Study | Google Cloud — AfterShip Case Study | Google Cloud Google Cloud https://cloud.google.com > aftership",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "AfterShip Turns Post-Purchase From a Cost Center Into an AI ... — AfterShip Turns Post-Purchase From a Cost Center Into an AI ... Supply & Demand Chain Executive https://www.sdcexec.com > news > aft...",
+    "url": "https://www.sdcexec.com/sourcing-procurement/reverse-logistics/news/22973284/aftership-aftership-turns-postpurchase-from-a-cost-center-into-an-aipowered-revenue-engine",
+    "pass": 3
+   },
+   {
+    "quote": "Fellow Customer Story - AfterShip — Fellow Customer Story - AfterShip AfterShip https://www.aftership.com > fellow",
+    "url": "https://www.aftership.com/customers/fellow",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Tracking - AfterShip — White Label Tracking - AfterShip AfterShip https://www.aftership.com > glossary",
+    "url": "https://www.aftership.com/glossary/white-label-tracking",
+    "pass": 3
+   },
+   {
+    "quote": "AfterShip Partner Program (2026) - xAmplify — AfterShip Partner Program (2026) - xAmplify xamplify.com https://xamplify.com > aftership",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "Become a Partner - AfterShip — Become a Partner - AfterShip AfterShip https://www.aftership.com > partners",
+    "url": "https://www.aftership.com/partners",
+    "pass": 3
+   },
+   {
+    "quote": "VESYL Partners | AfterShip — VESYL Partners | AfterShip VESYL https://www.vesyl.com > ... > AfterShip",
+    "url": "https://www.vesyl.com/partners/tech-partners/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Join the AfterShip Technology Partner Program — Join the AfterShip Technology Partner Program Amazon Web Services http://www.aftership.io.s3-website-us-east-1.amazonaws.com > ...",
+    "url": "http://www.aftership.io.s3-website-us-east-1.amazonaws.com/partners/technology-program/",
+    "pass": 3
+   },
+   {
+    "quote": "AfterShip Revenue 2024: $85M Est., $69M Raised - GetLatka — AfterShip Revenue 2024: $85M Est., $69M Raised - GetLatka GetLatka https://getlatka.com > aftership",
+    "url": "https://getlatka.com/companies/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "AfterShip's Competitors, Revenue , Number of Employees ... — AfterShip's Competitors, Revenue , Number of Employees ... Owler https://www.owler.com > aftership",
+    "url": "https://www.owler.com/company/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Aftership Inc. | MarTech AI CX Platforms Companies — Aftership Inc. | MarTech AI CX Platforms Companies The Agile Brand Guide https://list.agilebrandguide.com > afte...",
+    "url": "https://list.agilebrandguide.com/companies/aftership-inc",
+    "pass": 3
+   },
+   {
+    "quote": "AfterShip 2026 Company Profile: Valuation, Funding & Investors — AfterShip 2026 Company Profile: Valuation, Funding & Investors PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/63306-82",
+    "pass": 3
+   },
+   {
+    "quote": "AfterShip - 2026 Company Profile, Team, Funding & Competitors — AfterShip - 2026 Company Profile, Team, Funding & Competitors Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/aftership/__BUz11vVs4lMllE4J5DuD91hqFbhMsiTHxN7Zpf6UXCE",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "AfterShip Case Study | Google Cloud",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Migration and AI tools to optimize the manufacturing value chain.",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Data Warehouse Modernization",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Migrate and modernize your enterprise data warehouse for serverless analytics and AI.",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Simulate, train, and operate the next generation of robots, autonomous vehicles, industrial devices, and machines.",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Migrate and modernize your data warehouse and data lakes with AI-powered migration services.",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Streamlined data warehouse and data lake migration tooling and incentives.",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "From warehouse management to eCommerce storefronts, integrate your entire eCommerce workflow onto one simple platform. Start streamlining your fulfillment experience today with VESYL.",
+    "url": "https://www.vesyl.com/partners/tech-partners/aftership",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Data storage, AI, and analytics solutions for government agencies.",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "AfterShip Partner Program (2026) | xAmplify",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "AfterShip Partner Program",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "Agency Partner, Technology Partner, Affiliate",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "Affiliates and agency partners earn commission/rewards on referred merchants; technology partners integrate across the post-purchase suite.",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "Logistics and post-purchase agencies and complementary apps.",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "What is the AfterShip partner program?",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "Everything a healthy partner program needs",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "Related partner programs in E-commerce Software",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "Affiliate, Agency/Partner Program",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "Affiliate, Circle Partner Program",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "Affiliate, Reseller/Partner",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "Apply to the AfterShip partner program →",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "Drop your work email and book a 20-minute walkthrough tailored to your partner program — or grade yours free first.",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "Does AfterShip have a partner program?",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "Yes — a Agency Partner, Technology Partner, Affiliate program.",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "How does the AfterShip partner program pay?",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "How do I join the AfterShip partner program?",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Google Cloud's pay-as-you-go pricing offers automatic savings based on monthly usage and discounted rates for prepaid resources. Contact us today to get a quote.",
+    "url": "https://cloud.google.com/customers/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "Drop your work email and book a 20-minute walkthrough tailored to your partner program — or grade yours free first.",
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": ". Its product suite includes shipment tracking, returns management, multi-carrier shipping label generation, AI-powered delivery-date estimates, email and SMS marketing, product reviews, and shipping protection",
+    "url": "https://list.agilebrandguide.com/companies/aftership-inc",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Status Is DOWN on X: \" AfterShip is reportedly down for some ... Status Is DOWN on X: \" AfterShip is reportedly down for some ... X https://x.com > @statusisdown",
+    "url": "https://x.com/statusisdown/status/2127260535561310289",
+    "pass": 3
+   },
+   {
+    "quote": "Status Is DOWN on X: \" AfterShip is reportedly down for some ... Status Is DOWN on X: \" AfterShip is reportedly down for some ... X https://x.com > @statusisdown",
+    "url": "https://x.com/statusisdown/status/2127323955690172765",
+    "pass": 3
+   },
+   {
+    "quote": "Status Is DOWN on X: \" Aftership down for you? Reply ALERT ... Status Is DOWN on X: \" Aftership down for you? Reply ALERT ... X https://x.com > @statusisdown",
+    "url": "https://x.com/statusisdown/status/2125871701724463463",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "AfterShip | LinkedIn AfterShip | LinkedIn LinkedIn https://ca.linkedin.com > aftership",
+    "url": "https://ca.linkedin.com/company/aftership",
+    "pass": 3
+   },
+   {
+    "quote": "AfterShip : Jobs - LinkedIn AfterShip : Jobs - LinkedIn LinkedIn https://www.linkedin.com > jobs",
+    "url": "https://www.linkedin.com/company/aftership/jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Teddy Chan - CEO & Co-Founder, AfterShip - LinkedIn Teddy Chan - CEO & Co-Founder, AfterShip - LinkedIn LinkedIn https://www.linkedin.com > teddychan",
+    "url": "https://www.linkedin.com/in/teddychan",
+    "pass": 3
+   },
+   {
+    "quote": "Aftership Jobs in United States (11,000+ Open Roles) | LinkedIn Aftership Jobs in United States (11,000+ Open Roles) | LinkedIn LinkedIn https://www.linkedin.com > jobs > aft...",
+    "url": "https://www.linkedin.com/jobs/aftership-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "AfterShip | LinkedIn AfterShip | LinkedIn LinkedIn https://jp.linkedin.com > company > aftership",
+    "url": "https://jp.linkedin.com/company/aftership?trk=public_profile_experience-group-header",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "AfterShip - Facebook AfterShip - Facebook Facebook https://www.facebook.com > ... > Entrepreneur",
+    "url": "https://www.facebook.com/aftership/",
+    "pass": 3
+   },
+   {
+    "quote": "AfterShip Parcel Tracking: How It Works and What People Are ... AfterShip Parcel Tracking: How It Works and What People Are ... Facebook https://www.facebook.com > aftership-parcel-tracking",
+    "url": "https://www.facebook.com/fb-answers/aftership-parcel-tracking/",
+    "pass": 3
+   },
+   {
+    "quote": "AfterShip - Add Google Translate to AfterShip Tracking Page ... AfterShip - Add Google Translate to AfterShip Tracking Page ... Facebook https://www.facebook.com > aftership > photos > add-goo...",
+    "url": "https://www.facebook.com/aftership/photos/add-google-translate-to-aftership-tracking-page-looking-great-and-it-takes-5-min/723811610992436/",
+    "pass": 3
+   },
+   {
+    "quote": "Can yall stop removing AfterShip and getting upset when your ... Can yall stop removing AfterShip and getting upset when your ... Facebook https://www.facebook.com > DariusCooksToo > posts > c...",
+    "url": "https://www.facebook.com/DariusCooksToo/posts/can-yall-stop-removing-aftership-and-getting-upset-when-your-package-is-lost-sto/1214627080026147/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.aftership.com/",
+    "status": "http_403",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.aftership.AfterShip&hl=ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://36kr.jp/9839/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://carriers.aftership.com/ja/japan-post",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://carriers.aftership.com/ja/globaltranz",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://36kr.jp/9839/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://carriers.aftership.com/ja/carriers",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://carriers.aftership.com/japan-post",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.aftership.AfterShip&hl=ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.post.japanpost.jp/index_en.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cloud.google.com/customers/aftership",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sdcexec.com/sourcing-procurement/reverse-logistics/news/22973284/aftership-aftership-turns-postpurchase-from-a-cost-center-into-an-aipowered-revenue-engine",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://xamplify.com/partner-programs/aftership/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vesyl.com/partners/tech-partners/aftership",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/aftership",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.owler.com/company/aftership",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://list.agilebrandguide.com/companies/aftership-inc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/63306-82",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/statusisdown/status/2127260535561310289",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/statusisdown/status/2127323955690172765",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/statusisdown/status/2125871701724463463",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/aftership",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/aftership/jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/teddychan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/aftership-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/aftership/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fb-answers/aftership-parcel-tracking/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/aftership/photos/add-google-translate-to-aftership-tracking-page-looking-great-and-it-takes-5-min/723811610992436/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DariusCooksToo/posts/can-yall-stop-removing-aftership-and-getting-upset-when-your-package-is-lost-sto/1214627080026147/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/aftership?trk=public_profile_experience-group-header",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/aftership/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Aftership 日本 導入",
+   "results": [
+    "https://www.aftership.com/ja/track",
+    "https://play.google.com/store/apps/details?id=com.aftership.AfterShip&hl=ja",
+    "https://36kr.jp/9839/",
+    "https://carriers.aftership.com/ja/japan-post",
+    "https://www.capterra.jp/software/178663/aftership",
+    "https://apps.apple.com/jp/app/aftership-%E8%8D%B7%E7%89%A9%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/id507014023",
+    "https://www.reddit.com/r/ecommerce/comments/ep3wxp/is_aftership_tracking_worth_it/?tl=ja",
+    "https://electric-blue-industries.com/2019/10/01/shipping-aftership/",
+    "https://www.aftership.com/ja",
+    "https://www.aftership.com/ja/shipping"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Aftership 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://carriers.aftership.com/ja/globaltranz",
+    "https://www.aftership.com/ja/contact-us",
+    "https://36kr.jp/9839/",
+    "https://carriers.aftership.com/ja/carriers",
+    "https://baike.baidu.com/ja/item/%E3%82%A2%E3%83%95%E3%82%BF%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97/3764703",
+    "https://www.youtube.com/watch?v=Gcr01pLRick",
+    "https://www.infodeliver-jbp.com/company/",
+    "https://dairitenboshu.com/",
+    "https://www.jafsa.jp/file/Roster.pdf",
+    "https://en.wikipedia.org/wiki/AfterShip"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Aftership Japan",
+   "results": [
+    "https://carriers.aftership.com/japan-post",
+    "https://www.aftership.com/track",
+    "https://play.google.com/store/apps/details?id=com.aftership.AfterShip&hl=ja",
+    "https://www.post.japanpost.jp/index_en.html",
+    "https://www.aftership.com/ja/track",
+    "https://www.capterra.jp/software/178663/aftership",
+    "https://www.aftership.com/ja",
+    "https://carriers.aftership.com/taqbin-jp",
+    "https://www.aftership.com/integrations/carriers/japan-post",
+    "https://www.aftership.com/integrations/carriers/japan-post/shipping"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "Aftership manufacturing customer case study",
+   "results": [
+    "https://www.aftership.com/customers",
+    "https://www.aftership.com/customers/juniper-creates",
+    "https://cloud.google.com/customers/aftership",
+    "https://www.sdcexec.com/sourcing-procurement/reverse-logistics/news/22973284/aftership-aftership-turns-postpurchase-from-a-cost-center-into-an-aipowered-revenue-engine",
+    "https://www.aftership.com/customers/fellow",
+    "https://www.elpdata.com/app/aftership",
+    "https://wwd.com/sourcing-journal/industry-news/how-afterships-founder-powers-global-e-commerce-1239343691/",
+    "https://www.virtualstock.com/aftership",
+    "https://www.cwill.com/blogs/aftership-vs-parcellab/",
+    "https://www.featuredcustomers.com/vendor/aftership/case-studies"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Aftership white label OR reseller OR partner program",
+   "results": [
+    "https://www.aftership.com/glossary/white-label-tracking",
+    "https://xamplify.com/partner-programs/aftership/",
+    "https://www.aftership.com/partners",
+    "https://www.vesyl.com/partners/tech-partners/aftership",
+    "http://www.aftership.io.s3-website-us-east-1.amazonaws.com/partners/technology-program/",
+    "https://www.capterra.com/p/178663/AfterShip/",
+    "https://www.businesswire.com/news/home/20230308005188/en/AfterShip-Launches-Personalization-as-a-Shopify-Checkout-Extensibility-Launch-Partner-to-Provide-New-Upsell-and-Cross-sell-Solutions",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.polaris7.io/companies/aftership",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Aftership founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/aftership",
+    "https://www.owler.com/company/aftership",
+    "https://list.agilebrandguide.com/companies/aftership-inc",
+    "https://pitchbook.com/profiles/company/63306-82",
+    "https://tracxn.com/d/companies/aftership/__BUz11vVs4lMllE4J5DuD91hqFbhMsiTHxN7Zpf6UXCE",
+    "https://teddy.aftership.com/saas-102-41-how-one-raas-company-achieved-a-1-billion-usd-valuation-in-3-years/",
+    "https://www.cbinsights.com/company/aftership/financials",
+    "https://growjo.com/company/AfterShip",
+    "https://www.crunchbase.com/organization/aftership",
+    "https://compworth.com/company/aftership"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com Aftership",
+   "results": [
+    "https://note.com/okb777/n/n3b8f9cad5311",
+    "https://note.com/tachibana192/n/nd0f9f56c9b08?hl=ko",
+    "https://note.com/umesan7716/n/ndf6e99dc7d0e",
+    "https://note.com/ysk3/n/ncecb1305cfd5",
+    "https://note.com/tomo_saka/n/n0059dbc63a91",
+    "https://note.com/kaaay/n/ne8631da29616",
+    "https://note.com/hicage_store/n/n94baee636220",
+    "https://note.com/team240/n/ncf04b2b10061",
+    "https://note.com/gashisunzen_/n/n5458e1cc455b",
+    "https://note.com/pana_shop/n/n88949ee1f8df"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com Aftership",
+   "results": [
+    "https://x.com/statusisdown/status/2127260535561310289",
+    "https://x.com/statusisdown/status/2127323955690172765",
+    "https://x.com/statusisdown/status/2125871701724463463",
+    "https://x.com/AFP/status/2126350378882998556",
+    "https://x.com/BenAmanna",
+    "https://x.com/aijesinfo/status/2126385741181898810",
+    "https://x.com/daichilawyer/status/2126881392554574123",
+    "https://x.com/CTVNews/status/2126081174850154638",
+    "https://x.com/adaderana/status/2127593004102021405",
+    "https://x.com/straits_times/status/2126098329318637852"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com Aftership",
+   "results": [
+    "https://ca.linkedin.com/company/aftership",
+    "https://www.linkedin.com/company/aftership/jobs",
+    "https://www.linkedin.com/in/teddychan",
+    "https://www.linkedin.com/jobs/aftership-jobs",
+    "https://www.linkedin.com/in/george-samuel-lopez",
+    "https://ca.linkedin.com/in/ed-leurebourg",
+    "https://www.linkedin.com/in/josephdwyatt",
+    "https://www.linkedin.com/in/aasifosmany",
+    "https://www.linkedin.com/in/jameshong08",
+    "https://ca.linkedin.com/in/jdotkim"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com Aftership",
+   "results": [
+    "https://www.facebook.com/aftership/",
+    "https://www.facebook.com/fb-answers/aftership-parcel-tracking/",
+    "https://www.facebook.com/aftership/photos/add-google-translate-to-aftership-tracking-page-looking-great-and-it-takes-5-min/723811610992436/",
+    "https://www.facebook.com/DariusCooksToo/posts/can-yall-stop-removing-aftership-and-getting-upset-when-your-package-is-lost-sto/1214627080026147/",
+    "https://www.facebook.com/fb-answers/aftership-customer-service-contact/",
+    "https://www.facebook.com/StatusIsDown/posts/aftership-is-reportedly-down-for-some-users-right-now-are-you-one-of-them-afters/1191734596759331/",
+    "https://www.facebook.com/aftership/photos/?locale=ja_JP",
+    "https://www.facebook.com/groups/967724415958377/posts/1137375488993268/",
+    "https://www.facebook.com/ShipStallionExpress/photos/today-were-happy-to-announce-our-partnership-with-aftership-this-partnership-wil/2766919656898072/",
+    "https://www.facebook.com/NOLAnews/posts/creole-queen-captain-recounts-rescues-on-mississippi-river-after-ship-collision/1602717061884365/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Aftership note 社長",
+   "results": [
+    "https://list.agilebrandguide.com/companies/aftership-inc",
+    "https://teddy.aftership.com/aftership-10th-anniversary-speech/",
+    "https://aws.amazon.com/blogs/startups/aftership-ceo-teddy-chan-on-his-companys-origins-top-features-and-future-plans/",
+    "https://en.wikipedia.org/wiki/AfterShip",
+    "https://www.youtube.com/watch?v=KqMp0LtKoKw",
+    "https://medium.com/authority-magazine/andrew-chan-of-aftership-five-things-you-need-to-create-a-highly-successful-startup-260757f8af36",
+    "https://wwd.com/sourcing-journal/industry-news/how-afterships-founder-powers-global-e-commerce-1239343691/",
+    "https://www.youtube.com/watch?v=QxDe3B9dyxo",
+    "https://www.polyu.edu.hk/kteo/entrepreneurship/start-ups/polyu-start-ups-list/mf/2012/aftership-limited/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Aftership X 投稿",
+   "results": [
+    "https://carriers.aftership.com/ja/shiprocket",
+    "https://jp.linkedin.com/company/aftership?trk=public_profile_experience-group-header",
+    "https://www.facebook.com/aftership/",
+    "https://www.youtube.com/watch?v=xmfd-Dbwobk",
+    "https://www.instagram.com/aftership/",
+    "https://support.aftership.com/en/tracking/articles/15441494-add-tracking-clips-to-your-store-and-shipping-notifications",
+    "https://www.reddit.com/r/ecommerce/comments/ep3wxp/is_aftership_tracking_worth_it/?tl=ja",
+    "https://github.com/aftership",
+    "https://www.youtube.com/watch?v=FqtDI7yQNnA",
+    "https://x.com/aftership"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）"
+ }
+}

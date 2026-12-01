@@ -1,0 +1,632 @@
+{
+ "name": "株式会社星本製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:31:54.859615+00:00",
+ "official_url": "https://www.hoshimoto-ss.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒376-0002　群馬県桐生市境野町7丁目1722番地の2 TEL　 0277-43-1541 FAX　0277-43-1543 MAIL h-ss@hoshimoto.co.jp",
+    "url": "https://www.hoshimoto-ss.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "11名",
+    "url": "https://www.hoshimoto-ss.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "各種プレス金型設計製作（順送型 ロボット型 単発型 特殊型） ［弱電関連・自動車関連・住宅関連・紙容器関連］ 治工具設計製作 試作品、WC,MC加工等、依頼晶製作",
+    "url": "https://www.hoshimoto-ss.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "金型設計・製作を始め、プレート加工、治具、試作品、3次元測定・解析等、迅速に対応致します",
+    "url": "https://www.hoshimoto-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "量産金型を考慮した試作金型の作製、試作品製作を開始",
+    "url": "https://www.hoshimoto-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "量産金型を考慮した試作金型の作製、試作品製作を開始",
+    "url": "https://www.hoshimoto-ss.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品、WC，MC加工等、依頼加工製作を行ってまいりました",
+    "url": "https://www.hoshimoto-ss.co.jp/production/",
+    "pass": 1
+   },
+   {
+    "quote": "◇小ロット多品種、試作品等の組立にもフレキシブルに対応いたします",
+    "url": "https://www.hoshimoto-ss.co.jp/production/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品、WC,MC加工等、依頼晶製作",
+    "url": "https://www.hoshimoto-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計・製作を始め、プレート加工、治具、試作品、3次元測定・解析等、迅速に対応致します",
+    "url": "https://www.hoshimoto-ss.co.jp/product/individual/",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計・製作を始め、プレート加工、治具、試作品、3次元測定・解析等、",
+    "url": "https://www.hoshimoto-ss.co.jp/product/individual/",
+    "pass": 1
+   },
+   {
+    "quote": "量産金型を考慮した試作金型の作製、試作品製作を開始 | 株式会社星本製作所",
+    "url": "https://www.hoshimoto-ss.co.jp/2009/02/01/product001/",
+    "pass": 1
+   },
+   {
+    "quote": "量産金型を考慮した試作金型の作製、試作品製作を開始",
+    "url": "https://www.hoshimoto-ss.co.jp/2009/02/01/product001/",
+    "pass": 1
+   },
+   {
+    "quote": "量産金型を考慮した試作金型の作製、試作品製作を開始",
+    "url": "https://www.hoshimoto-ss.co.jp/category/facility-info/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社星本製作所｜プレス金型の設計・製作",
+    "url": "https://www.hoshimoto-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "各種プレス金型設計製作を中心に、部品の依頼加工までお承りしております",
+    "url": "https://www.hoshimoto-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "超精密プレス金型. 弱電・電子部品向けの精密順送金型や自動機用精密金型の設計製作",
+    "url": "https://www.hoshimoto-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "部品や部材を製作時に使用されるプレス金型など",
+    "url": "https://www.hoshimoto-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計・製作を始め、プレート加工、治具、試作品、3次元測定・解析等、迅速に対応致します",
+    "url": "https://www.hoshimoto-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "量産金型を考慮した試作金型の作製、試作品製作を開始",
+    "url": "https://www.hoshimoto-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ワイヤーカット放電加工機を導入して金型加工に応用",
+    "url": "https://www.hoshimoto-ss.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "マシニングセンターを導入して 金型加工に応用",
+    "url": "https://www.hoshimoto-ss.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "ワイヤーカット放電加工機を追加導入して金型加工に応用",
+    "url": "https://www.hoshimoto-ss.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD，CAMを導入して金型加工に応用",
+    "url": "https://www.hoshimoto-ss.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "3D－CAD，CAMを導入して金型加工に応用",
+    "url": "https://www.hoshimoto-ss.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "3D展開付2DCAD，CAMを導入して金型加工に応用",
+    "url": "https://www.hoshimoto-ss.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "中型マシニングセンターを導入して金型加工に応用",
+    "url": "https://www.hoshimoto-ss.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "量産金型を考慮した試作金型の作製、試作品製作を開始",
+    "url": "https://www.hoshimoto-ss.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "星本製作所では創業以来、弱電関連・自動車関連・住宅関連・紙容器関連を中心とした",
+    "url": "https://www.hoshimoto-ss.co.jp/production/",
+    "pass": 1
+   },
+   {
+    "quote": "各種プレス金型の設計・製作（順送型 ロボット型 単発型 特殊型）、治工具設計製作",
+    "url": "https://www.hoshimoto-ss.co.jp/production/",
+    "pass": 1
+   },
+   {
+    "quote": "また、社員一人一人の努力により、日々高精度品質の金型を",
+    "url": "https://www.hoshimoto-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "各種プレス金型設計製作（順送型 ロボット型 単発型 特殊型）",
+    "url": "https://www.hoshimoto-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "［弱電関連・自動車関連・住宅関連・紙容器関連］",
+    "url": "https://www.hoshimoto-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "超精密プレス金型. 弱電・電子部品向けの精密順送金型や自動機用精密金型の設計製作",
+    "url": "https://www.hoshimoto-ss.co.jp/product/weak-electricity/",
+    "pass": 1
+   },
+   {
+    "quote": "超精密プレス金型. 弱電・電子部品向けの精密順送金型や 生産ラインに組み込まれる自動機用精密金型の設計製作を行っています",
+    "url": "https://www.hoshimoto-ss.co.jp/product/weak-electricity/",
+    "pass": 1
+   },
+   {
+    "quote": "部品や部材を製作時に使用されるプレス金型など",
+    "url": "https://www.hoshimoto-ss.co.jp/product/housing/",
+    "pass": 1
+   },
+   {
+    "quote": "給湯器関連などの部品や部材を製作時に使用されるプレス金型などを製作させて頂いております",
+    "url": "https://www.hoshimoto-ss.co.jp/product/housing/",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計・製作を始め、プレート加工、治具、試作品、3次元測定・解析等、迅速に対応致します",
+    "url": "https://www.hoshimoto-ss.co.jp/product/individual/",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計・製作を始め、プレート加工、治具、試作品、3次元測定・解析等、",
+    "url": "https://www.hoshimoto-ss.co.jp/product/individual/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度な金型製作から一般部品加工等、幅広く対応可能です",
+    "url": "https://www.hoshimoto-ss.co.jp/product/individual/",
+    "pass": 1
+   },
+   {
+    "quote": "量産金型を考慮した試作金型の作製、試作品製作を開始 | 株式会社星本製作所",
+    "url": "https://www.hoshimoto-ss.co.jp/2009/02/01/product001/",
+    "pass": 1
+   },
+   {
+    "quote": "量産金型を考慮した試作金型の作製、試作品製作を開始",
+    "url": "https://www.hoshimoto-ss.co.jp/2009/02/01/product001/",
+    "pass": 1
+   },
+   {
+    "quote": "量産金型を考慮した試作金型の作製、試作品製作を開始",
+    "url": "https://www.hoshimoto-ss.co.jp/category/facility-info/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "CAD，CAMを導入して金型加工に応用",
+    "url": "https://www.hoshimoto-ss.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "3D－CAD，CAMを導入して金型加工に応用",
+    "url": "https://www.hoshimoto-ss.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "3D展開付2DCAD，CAMを導入して金型加工に応用",
+    "url": "https://www.hoshimoto-ss.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "3D－CAM",
+    "url": "https://www.hoshimoto-ss.co.jp/company/maschine-list/",
+    "pass": 1
+   },
+   {
+    "quote": "2D-CAM",
+    "url": "https://www.hoshimoto-ss.co.jp/company/maschine-list/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "MAIL h-ss@hoshimoto.co.jp",
+    "url": "https://www.hoshimoto-ss.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "「こんな製品を作って欲しいのだけど・・・」",
+    "url": "https://www.hoshimoto-ss.co.jp/product/individual/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "事業内容 - 株式会社星本製作所 — 事業内容 - 株式会社星本製作所 株式会社星本製作所 https://www.hoshimoto-ss.co.jp > production",
+    "url": "https://www.hoshimoto-ss.co.jp/production/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 - 株式会社星本製作所 — 会社情報 - 株式会社星本製作所 株式会社星本製作所 https://www.hoshimoto-ss.co.jp > company",
+    "url": "https://www.hoshimoto-ss.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社星本製作所 | 加工 会社 ナビ — 株式 会社星本製作所 | 加工 会社 ナビ 営業製作所株式会社 https://eigyo-mfg.com > TOP > 群馬県の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/3zOWb0OK90Aq",
+    "pass": 3
+   },
+   {
+    "quote": "星本製作所 | 企業 情報 - イプロス ものづくり — 星本製作所 | 企業 情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2105568/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 星本製作所 の 会社概要 ・製品情報 - Metoree — 株式会社 星本製作所 の 会社概要 ・製品情報 - Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/1051726/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社星本製作所 — お問い合わせ - 株式会社星本製作所 株式会社星本製作所 https://www.hoshimoto-ss.co.jp > contact",
+    "url": "https://www.hoshimoto-ss.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 星本製作所 ｜プレス金型の設計・製作 — 株式会社 星本製作所 ｜プレス金型の設計・製作 株式会社星本製作所 https://www.hoshimoto-ss.co.jp",
+    "url": "https://www.hoshimoto-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 星本製作所 | 加工会社ナビ — 株式会社 星本製作所 | 加工会社ナビ 営業製作所株式会社 https://eigyo-mfg.com > TOP > 群馬県の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/3zOWb0OK90Aq",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.hoshimoto-ss.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hoshimoto-ss.co.jp/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hoshimoto-ss.co.jp/company/maschine-list/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hoshimoto-ss.co.jp/production/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hoshimoto-ss.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hoshimoto-ss.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hoshimoto-ss.co.jp/reverse-engineering/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hoshimoto-ss.co.jp/product/car/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hoshimoto-ss.co.jp/product/weak-electricity/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hoshimoto-ss.co.jp/product/housing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hoshimoto-ss.co.jp/product/individual/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hoshimoto-ss.co.jp/category/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hoshimoto-ss.co.jp/2009/02/01/product001/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hoshimoto-ss.co.jp/category/facility-info/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.hoshimoto-ss.co.jp/hoshimoto/wp-content/uploads/2017/10/products-230x140.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hoshimoto-ss.co.jp/hoshimoto/wp-content/uploads/2017/10/products-680x340.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hoshimoto-ss.co.jp/hoshimoto/wp-content/uploads/2017/10/product002-330x210.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hoshimoto-ss.co.jp/hoshimoto/wp-content/uploads/tcd-w/products.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hoshimoto-ss.co.jp/hoshimoto/wp-content/uploads/2017/10/product002-72x72.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eigyo-mfg.com/service/navi/company/3zOWb0OK90Aq",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hoshimoto.co.jp/corporate/history.php?srsltid=AY6E963f0rq9nfnYxoRtP3FRfiDnWyi-ZSADvxK3r9zyTPb32TM-sA-s",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "星本製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.hoshimoto-ss.co.jp/production/",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://san-ss.co.jp/service/plastickanagata/plasticseikeihin-ryousan",
+    "http://www.agata-ss.co.jp/small/",
+    "https://mono.ipros.com/cg2/%E7%B0%A1%E6%98%93%E9%87%91%E5%9E%8B/",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://www.hoshimoto-ss.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "星本製作所 会社概要 事業内容",
+   "results": [
+    "https://www.hoshimoto-ss.co.jp/production/",
+    "https://www.hoshimoto-ss.co.jp/company/",
+    "https://eigyo-mfg.com/service/navi/company/3zOWb0OK90Aq",
+    "https://mono.ipros.com/company/detail/2105568/",
+    "https://metoree.com/companies/1051726/",
+    "https://www.hoshimoto.co.jp/corporate/history.php?srsltid=AY6E963mjZjYiBeBLOyHtakKLDIruw_dz_U0Xz_abZh81CeWtUTZPlpL",
+    "https://www.buffett-code.com/company/9lzwi8ejjh/",
+    "https://compalyze.co.jp/company/7070001027054",
+    "https://www.hoshimoto-ss.co.jp/",
+    "https://hoshiseisakusyo.com/company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "星本製作所 お問い合わせ メール",
+   "results": [
+    "https://www.hoshimoto-ss.co.jp/contact/",
+    "https://www.hoshimoto.co.jp/corporate/history.php?srsltid=AY6E963f0rq9nfnYxoRtP3FRfiDnWyi-ZSADvxK3r9zyTPb32TM-sA-s",
+    "https://www.hoshimoto-ss.co.jp/",
+    "https://eigyo-mfg.com/service/navi/company/3zOWb0OK90Aq",
+    "https://www.shinkumi.jp/ssl/24421s/inquiry_mo/mailform.php",
+    "https://www.yoshimoto-fc.co.jp/contact/",
+    "https://ssl.attend.jp/e13122/contact/",
+    "https://www.otsuka-shokai.co.jp/contact/form/A0540/?sbj=&cat=&p_question=&02=82_h_h_contact",
+    "https://form.shikaku.co.jp/webapp/form/12729_pvs_23/index.do?mid=corp_rec",
+    "https://www.hoshimoto-ss.co.jp/contact2/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 星本製作所",
+   "results": [
+    "https://note.com/mainiti_tanosiku/n/n7fb421c5b85f",
+    "https://note.com/kira_star11/n/nd0e2ab03d814",
+    "https://note.com/keibunshabooks/n/nac9a7d1457a8",
+    "https://note.com/mu25/n/n9a63723d901e",
+    "https://note.com/kira_star11/n/nae261b865f83",
+    "https://note.com/tokyosogensha/n/nac8753c54acd",
+    "https://note.com/ideal_shrew8865/n/n7cf6ff4f69ec",
+    "https://note.com/leadstar/n/nc72f876b2ba8",
+    "https://note.com/kabubake/n/n2a9aa7c27ea0",
+    "https://note.com/kosei358"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com 星本製作所",
+   "results": [
+    "https://x.com/seiyou_sya/status/2120414762362446101",
+    "https://x.com/kinnohoshi/status/1172360250554339330",
+    "https://x.com/EBARA_OFFICIAL",
+    "https://x.com/MaestroWork",
+    "https://x.com/sayama_mold",
+    "https://x.com/seiyou_sya/status/1927994820729131212",
+    "https://x.com/ken360dsb/status/1188126783784095744",
+    "https://x.com/HKDMarathon/status/1952221783249297831",
+    "https://x.com/supin_HBR/status/857377414569115648",
+    "https://x.com/pupumumumu/status/1853688488253890954"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com 星本製作所",
+   "results": [
+    "https://www.linkedin.com/pub/dir/%E7%A5%90%E4%BD%B3/+",
+    "https://jp.linkedin.com/in/%E5%9B%BD%E8%8F%AF-%E6%9D%8E-b64b409a",
+    "https://jp.linkedin.com/in/%E5%B7%8C-%E6%9C%A8%E5%B9%A1-a19bb541",
+    "https://www.linkedin.com/posts/muratec-machine-tools_we-visited-tsukiboshi-manufacturing-co-activity-7485242195575320576-dK6U",
+    "https://www.linkedin.com/pub/dir/%E3%81%8D/%E3%82%82",
+    "https://www.linkedin.com/pub/dir/+/Sakuramoto/jp-0-Japan",
+    "https://jp.linkedin.com/in/masao-iguchi-b4bb477a",
+    "https://jp.linkedin.com/in/yoshihiro-kawai-a8750959",
+    "https://jp.linkedin.com/in/naoko-kajiyama-41026a6b",
+    "https://jp.linkedin.com/in/takashi-kanamori-862b4898"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com 星本製作所",
+   "results": [
+    "https://www.facebook.com/kiwaseisakujo/videos/pick-up%E6%98%9F%E3%83%A2%E3%83%81%E3%83%BC%E3%83%95%E3%81%AE%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0%E3%82%92%E6%9C%AC%E5%BA%97%E3%81%A7%E6%8E%A2%E3%81%97%E3%81%9F%E3%82%88-%E3%83%96%E3%83%AC%E3%82%B9%E3%83%AC%E3%83%83%E3%83%88%E3%81%AE%E3%83%81%E3%83%A3%E3%83%BC%E3%83%A0%E3%81%AB%E6%98%9F%E3%81%AF%E5%A4%A7%E4%BA%BA%E6%B0%97%E0%A9%88-%CC%8A-%E6%B5%81%E8%A1%8C%E3%82%8A%E3%81%AEbedazzling%E3%81%AB%E3%81%8A%E3%81%99%E3%81%99%E3%82%81%E3%81%AE%E3%82%AF%E3%83%AA%E3%82%B9%E3%82%BF%E3%83%AB%E3%82%82%E3%81%82%E3%82%8B%E3%82%88-%E8%B2%B4%E5%92%8C%E8%A3%BD/27894159243600316/",
+    "https://www.facebook.com/EBARACORPORATION1912/posts/%E7%94%BA%E7%94%B0%E5%95%93%E5%A4%AA-%E3%81%95%E3%82%93%E5%87%BA%E6%BC%94%E3%81%AE%E6%96%B0webcm%E7%B4%A0%E6%99%B4%E3%82%89%E3%81%97%E3%81%84%E6%98%9F%E3%81%AB%E3%81%97%E3%82%88%E3%81%86-%E3%81%AE%E5%BA%83%E5%91%8A%E5%B1%95%E9%96%8B%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88-%E5%9C%B0%E7%90%83%E3%81%AB%E4%B8%8D%E5%8F%AF%E6%AC%A0%E3%81%AA%E6%B5%81%E4%BD%93%E5%88%B6%E5%BE%A1%E6%8A%80%E8%A1%93%E3%81%A7%E6%8C%81%E7%B6%9A%E5%8F%AF%E8%83%BD%E3%81%AA%E6%9C%AA%E6%9D%A5%E3%82%92%E7%9B%AE%E6%8C%87-%E8%8D%8F%E5%8E%9F%E8%A3%BD%E4%BD%9C%E6%89%80-%E7%94%BA%E7%94%B0%E3%81%95%E3%82%93%E3%81%8C%E5%BD%93%E7%A4%BE%E3%82%92%E6%93%AC%E4%BA%BA%E5%8C%96%E3%81%97/1682561493879003/",
+    "https://www.facebook.com/EBARACORPORATION1912/",
+    "https://www.facebook.com/EBARACORPORATION1912/videos/%E7%94%BA%E7%94%B0%E5%95%93%E5%A4%AA-%E3%81%95%E3%82%93%E5%87%BA%E6%BC%94%E3%81%AE%E6%96%B0webcm%E7%B4%A0%E6%99%B4%E3%82%89%E3%81%97%E3%81%84%E6%98%9F%E3%81%AB%E3%81%97%E3%82%88%E3%81%86-%E3%81%AE%E5%BA%83%E5%91%8A%E5%B1%95%E9%96%8B%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88-%E5%9C%B0%E7%90%83%E3%81%AB%E4%B8%8D%E5%8F%AF%E6%AC%A0%E3%81%AA%E6%B5%81%E4%BD%93%E5%88%B6%E5%BE%A1%E6%8A%80%E8%A1%93%E3%81%A7%E6%8C%81%E7%B6%9A%E5%8F%AF%E8%83%BD%E3%81%AA%E6%9C%AA%E6%9D%A5%E3%82%92%E7%9B%AE%E6%8C%87-%E8%8D%8F%E5%8E%9F%E8%A3%BD%E4%BD%9C%E6%89%80-%E7%94%BA%E7%94%B0%E3%81%95%E3%82%93%E3%81%8C%E5%BD%93%E7%A4%BE%E3%82%92%E6%93%AC%E4%BA%BA%E5%8C%96%E3%81%97/1537042977290607/",
+    "https://www.facebook.com/nejibane.news/posts/%E6%9C%88%E6%98%9F%E8%A3%BD%E4%BD%9C%E6%89%802028%E5%B9%B4%E5%BA%A6%E3%81%AB%E5%A3%B2%E4%B8%8A150%E5%84%84%E5%86%86%E3%81%B8-%E6%9C%88%E6%98%9F%E8%A3%BD%E4%BD%9C%E6%89%80%E7%9F%B3%E5%B7%9D%E7%9C%8C%E5%8A%A0%E8%B3%80%E5%B8%82%E3%81%AF2025%E5%B9%B4%E5%BA%A62026%E5%B9%B43%E6%9C%88%E6%9C%9F%E3%81%AE%E5%A3%B2%E4%B8%8A%E9%AB%98%E3%81%8C%E5%89%8D%E6%9C%9F%E6%AF%9461%E5%A2%97%E3%81%AE145%E5%84%84%E5%86%86%E3%81%A8%E3%81%AA%E3%82%8A2%E6%9C%9F%E9%80%A3%E7%B6%9A%E3%81%A7%E9%81%8E%E5%8E%BB%E6%9C%80%E9%AB%98%E3%82%92%E6%9B%B4%E6%96%B0%E3%81%97/1665356408260163/",
+    "https://www.facebook.com/61586933916808/posts/jbws-at-%EF%BD%8C%EF%BD%81%EF%BD%8B%EF%BD%85biwa-with-jwsa20261025counter-culture-cup%E3%83%9E%E3%83%AA%E3%83%BC%E3%83%8A%E9%9B%84%E7%90%B4%E5%A4%A7%E4%BC%9A%E7%B5%90%E6%9E%9C%E3%83%97%E3%83%AD%E3%83%A1%E3%83%B3%E5%84%AA%E5%8B%9D%E9%AB%98%E5%A1%9A%E5%BA%B7%E8%A3%95%E6%BA%96%E5%84%AA%E5%8B%9D%E6%98%9F%E6%9C%AC%E5%9C%AD%E4%BD%91/122147671443231130/",
+    "https://www.facebook.com/kk.yamaboshi/",
+    "https://www.facebook.com/tsuchiyakasho/videos/%E5%9C%9F%E5%B1%8B%E8%8F%AF%E7%AB%A0%E8%A3%BD%E4%BD%9C%E6%89%80-%E7%94%B2%E5%B7%9E%E6%B0%B4%E6%99%B6%E8%B2%B4%E7%9F%B3%E7%B4%B0%E5%B7%A5-%E7%94%B2%E5%B7%9E%E6%B0%B4%E6%99%B6%E8%B2%B4%E7%9F%B3%E7%B4%B0%E5%B7%A5%E4%BC%9D%E7%B5%B1%E5%B7%A5%E8%8A%B8%E5%A3%AB-%E5%B2%A9%E7%94%B0%E5%B1%8B%E6%96%B0%E9%A4%A8%E3%83%AA%E3%83%93%E3%83%B3%E3%82%B0/806009208453967/",
+    "https://www.facebook.com/anteroom/videos/homo-ludens-%E9%81%8A%E3%81%B6%E4%BA%BA%E5%B1%95-%E6%9C%AC%E6%97%A5%E3%82%88%E3%82%8A%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E6%9C%AC%E5%B1%95%E3%81%AFnue%E3%81%AE%E6%9D%BE%E5%80%89%E6%97%A9%E6%98%9F%E3%81%95%E3%82%93%E3%81%A8%E5%B1%95%E8%A6%A7%E4%BC%9A%E3%82%92%E3%82%BC%E3%83%AD%E3%83%99%E3%83%BC%E3%82%B9%E3%81%A7%E8%80%83%E3%81%88%E7%A7%81%E9%81%94%E3%81%AE%E6%B4%BB%E5%8B%95%E3%81%AE%E6%A0%B9%E5%BA%95%E3%81%AB%E3%81%82%E3%82%8B%E9%81%8A%E3%81%B3%E3%82%92%E3%82%AD%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%89%E3%81%AB%E3%82%AD%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%84%E3%82%A2/398719317485027/",
+    "https://www.facebook.com/hokkaidomarathon/posts/%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%83%87%E3%83%9D%E6%8B%9B%E5%BE%85%E3%83%A9%E3%83%B3%E3%83%8A%E3%83%BC%E6%96%B0%E3%81%9F%E3%81%AB5%E4%BA%BA%E6%B1%BA%E5%AE%9A-%E6%9C%AC%E5%A4%A7%E4%BC%9A%E3%81%AE%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%89%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E3%82%A2%E3%83%AB%E3%83%9A%E3%83%B3%E6%A7%98%E3%81%8C%E5%A4%A7%E4%BC%9A%E3%82%92%E3%82%88%E3%82%8A%E7%9B%9B%E3%82%8A%E4%B8%8A%E3%81%92%E3%82%8B%E3%81%9F%E3%82%81%E3%82%A4%E3%83%B3%E3%83%95%E3%83%AB%E3%82%A8%E3%83%B3%E3%82%B5%E3%83%BC%E3%82%92%E8%BF%BD%E5%8A%A0%E3%81%97%E3%81%A6%E3%81%8F%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F-%E9%AB%98%E6%A9%8B%E8%97%8D%E5%AD%90%E3%81%95%E3%82%93-%E6%98%9F%E8%8A%B1%E3%81%95/1228061275789600/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "星本製作所 note 社長",
+   "results": [
+    "https://www.hoshimoto-ss.co.jp/company/",
+    "https://www.buffett-code.com/company/9lzwi8ejjh/",
+    "https://note.com/mystar_group/n/n71657bc63530",
+    "https://eigyo-mfg.com/service/navi/company/3zOWb0OK90Aq",
+    "https://www.hoshimoto-ss.co.jp/",
+    "https://compalyze.co.jp/company/7070001027054",
+    "https://note.com/gridpredict/n/n2d419f74b962",
+    "https://www.fooma.or.jp/%E6%96%B0%E4%BA%BA%E4%BA%8B%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-49/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "星本製作所 X 投稿",
+   "results": [
+    "https://www.hoshimoto-ss.co.jp/production/",
+    "https://x.com/Sho_HOSHIMOTO",
+    "https://www.hoshimoto-ss.co.jp/company/",
+    "https://metoree.com/categories/9056/",
+    "https://www.web.nhk/tv/pl/series-tep-P1124VMJ6R",
+    "https://www.hoshimoto-ss.co.jp/contact/",
+    "http://www.hoshimfg.com/",
+    "https://www.kyokutouseiki.co.jp/",
+    "https://www.hoshimoto-ss.co.jp/",
+    "https://www.hoshimoto-ss.co.jp/products/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式14頁／PDF・画像5件／外部4頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式14頁／PDF・画像5件／外部4頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式14頁／PDF・画像5件／外部4頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式14頁／PDF・画像5件／外部4頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式14頁／PDF・画像5件／外部4頁・検索9回）"
+ }
+}

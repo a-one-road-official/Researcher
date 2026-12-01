@@ -1,0 +1,1013 @@
+{
+ "name": "Ansabio",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T07:51:37.534865+00:00",
+ "official_url": "http://ansabio.com",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "4. Seed Round",
+    "value": "09-Jul-2020    Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/327491-02",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "At Ansa, you don’t have to design your project around what DNA vendors can or can’t build. You can design the biology you actually want—and get it synthesized the first time. Our enzymatic DNA synthesis platform removes the constraints of assembly-based methods, enabling direct synthesis of complex sequences up to 900 bp and seamless delivery of constructs up to 50 kb.",
+    "url": "https://ansabio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "When your DNA arrives exactly as designed, your team spends less time troubleshooting and more time generating data that moves your program forward.",
+    "url": "https://ansabio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Professor, Harvard Medical School and Massachusetts Institute of Technology",
+    "url": "https://ansabio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ansa has provided us with extremely long and complex constructs we couldn't get anywhere else.",
+    "url": "https://ansabio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "For these types of sequences, as long as 50 kb, other providers often reject or quote an extremely long ETA.",
+    "url": "https://ansabio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The CRISPR arrays worked like a charm.",
+    "url": "https://ansabio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The cloning into the destination vectors to create the CRISPR/Cas9 system for tomato transformation took less than 7 days (as opposed to 3-4 months).",
+    "url": "https://ansabio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Progress lead candidates without delays caused by synthesis failures or sequence compromises.",
+    "url": "https://ansabio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Deliver on timelines and customer expectations without the unpredictability of outsourced DNA assembly workflows.",
+    "url": "https://ansabio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "On-demand: Codon Optimization Isn’t Equal – Benchmarking Gene Design for Antibody Expression",
+    "url": "https://ansabio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Get our latest news and product updates.",
+    "url": "https://ansabio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ansa Biotechnologies is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, disability, veteran status, or any other characteristic protected by applicable law.",
+    "url": "https://ansabio.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "At Ansa, we are building a high-performing team focused on changing how scientists access DNA. We look for people who are curious, rigorous, accountable, and excited to work on hard problems. Our hiring decisions are based on merit, qualifications, experience, and the needs of the business.",
+    "url": "https://ansabio.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Our compensation packages include industry competitive and experience commensurate base salaries and stock options. Ansa offers a benefit package including comprehensive medical, dental and vision plans for employees and dependents, 401k retirement planning, company holidays, flexible and company encouraged vacation time, and parental leave.",
+    "url": "https://ansabio.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "On-demand: Codon Optimization Isn’t Equal – Benchmarking Gene Design for Antibody Expression",
+    "url": "https://ansabio.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Get our latest news and product updates.",
+    "url": "https://ansabio.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "At Ansa Biotechnologies, we’ve established a new way to manufacture synthetic DNA that overcomes the limitations of traditional DNA synthesis methods. We envision a future where our technology empowers scientists to develop solutions for the world’s biggest problems in health and sustainability.",
+    "url": "https://ansabio.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Pre-seed round led by 50 Years",
+    "url": "https://ansabio.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "April 2022",
+    "url": "https://ansabio.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Early Access Program of 600 bp first customer ship",
+    "url": "https://ansabio.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Commercial availability of Ansa DNA Fragments and Ansa Clonal DNA products ≤ 600 bp",
+    "url": "https://ansabio.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "April 2025",
+    "url": "https://ansabio.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Early Access program of Clonal DNA up to 50 kb",
+    "url": "https://ansabio.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "On-demand: Codon Optimization Isn’t Equal – Benchmarking Gene Design for Antibody Expression",
+    "url": "https://ansabio.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Get our latest news and product updates.",
+    "url": "https://ansabio.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "We’re proud of our highly interdisciplinary team and their incredible accomplishments in developing Ansa’s innovative technology.",
+    "url": "https://ansabio.com/company/team/",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President, Strategic Marketing",
+    "url": "https://ansabio.com/company/team/",
+    "pass": 1
+   },
+   {
+    "quote": "Senior Vice President, Informatics",
+    "url": "https://ansabio.com/company/team/",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President, Legal",
+    "url": "https://ansabio.com/company/team/",
+    "pass": 1
+   },
+   {
+    "quote": "Nick Hurt brings more than 15 years of experience as a life sciences intellectual property attorney. At Ansa, he leads the company’s legal and intellectual property strategy. Previously, Dr. Hurt practiced at Goodwin and at Fenwick & West, advising biotechnology and life science companies on patent strategy, intellectual property portfolio development, and complex transactions.",
+    "url": "https://ansabio.com/company/team/",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President, Finance",
+    "url": "https://ansabio.com/company/team/",
+    "pass": 1
+   },
+   {
+    "quote": "John Trust has more than a decade of experience in financial planning and analysis in the life sciences sector. Prior to joining Ansa, he served as director of FP&A at Freenome, a company focused on early cancer detection. Previously, he held finance leadership roles at Tandem Diabetes Care and Illumina.",
+    "url": "https://ansabio.com/company/team/",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President, Program Management",
+    "url": "https://ansabio.com/company/team/",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President, Global Commercial Operations",
+    "url": "https://ansabio.com/company/team/",
+    "pass": 1
+   },
+   {
+    "quote": "On-demand: Codon Optimization Isn’t Equal – Benchmarking Gene Design for Antibody Expression",
+    "url": "https://ansabio.com/company/team/",
+    "pass": 1
+   },
+   {
+    "quote": "Get our latest news and product updates.",
+    "url": "https://ansabio.com/company/team/",
+    "pass": 1
+   },
+   {
+    "quote": "At Ansa Biotechnologies, we’ve established a new way to manufacture synthetic DNA that overcomes the limitations of traditional DNA synthesis methods. We envision a future where our technology empowers scientists to develop solutions for the world’s biggest problems in health and sustainability.",
+    "url": "https://ansabio.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Pre-seed round led by 50 Years",
+    "url": "https://ansabio.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "April 2022",
+    "url": "https://ansabio.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Early Access Program of 600 bp first customer ship",
+    "url": "https://ansabio.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Commercial availability of Ansa DNA Fragments and Ansa Clonal DNA products ≤ 600 bp",
+    "url": "https://ansabio.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "April 2025",
+    "url": "https://ansabio.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Early Access program of Clonal DNA up to 50 kb",
+    "url": "https://ansabio.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "On-demand: Codon Optimization Isn’t Equal – Benchmarking Gene Design for Antibody Expression",
+    "url": "https://ansabio.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Get our latest news and product updates.",
+    "url": "https://ansabio.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Press again to continue 0/1",
+    "url": "https://ansabio.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Akron BioProducts LLC",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   },
+   {
+    "quote": "Bio-X Diagnostics,Sprl",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   },
+   {
+    "quote": "Bradley Products, Inc.",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   },
+   {
+    "quote": "MP Biomedicals,LLC-Cappel Products (Former ICN Pharmaceuticals, Inc.)",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   },
+   {
+    "quote": "Elastin Products Company, Inc.",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   },
+   {
+    "quote": "Hypoxyprobe, Inc.",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   },
+   {
+    "quote": "American Research Products, Inc.",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   },
+   {
+    "quote": "Thermo Fisher Scientific Inc. (Former Molecular Bio Products)",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   },
+   {
+    "quote": "MedChemexpress Co., limited",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   },
+   {
+    "quote": "AVS Bio Netherlands B.V. (Former ImmunoPrecise Antibodies B.V.)",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   },
+   {
+    "quote": "Nanoprobes, Inc.",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   },
+   {
+    "quote": "Novapure Healthcare Private Limited",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   },
+   {
+    "quote": "Bon Opus Biosciences, LLC (Former Novoprotein Scientific Inc.)",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   },
+   {
+    "quote": "Oxford Expression Technologies",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "caused by repeats, GC-rich regions, or unstable elements.",
+    "url": "https://ansabio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "in particular their 7.5kb - 50kb clonal gene offering enables us to push the limits of mRNA design and manufacturing",
+    "url": "https://ansabio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Progress lead candidates without delays caused by synthesis failures or sequence compromises.",
+    "url": "https://ansabio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Animal and Plant Health Agency (Former Animal Health and Veterinary Laboratories Agency)",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   },
+   {
+    "quote": "What makes a DNA sequence hard to synthesize? Two constructs of identical length can take very different paths through a manufacturing workflow. Read the DNA Synthesis 101 blog:",
+    "url": "https://teapaw.org/AnsaBio",
+    "pass": 3
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/ansa-biotechnologies",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "When your DNA arrives exactly as designed, your team spends less time troubleshooting and more time generating data that moves your program forward.",
+    "url": "https://ansabio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The CRISPR arrays worked like a charm.",
+    "url": "https://ansabio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our compensation packages include industry competitive and experience commensurate base salaries and stock options. Ansa offers a benefit package including comprehensive medical, dental and vision plans for employees and dependents, 401k retirement planning, company holidays, flexible and company encouraged vacation time, and parental leave.",
+    "url": "https://ansabio.com/company/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "TissueArray.Com LLC (Former US BIOMAX, INC.)",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   },
+   {
+    "quote": "Quickarrays, Inc. (Former Pantomics, Inc.)",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/ansa-biotechnologies",
+    "pass": 3
+   },
+   {
+    "quote": "Ansa Biotechnologies Revenue 2024: $2M Est.",
+    "url": "https://getlatka.com/companies/ansabio.com",
+    "pass": 3
+   },
+   {
+    "quote": "Ansa Biotechnologies revenue",
+    "url": "https://getlatka.com/companies/ansabio.com",
+    "pass": 3
+   },
+   {
+    "quote": "Ansa Biotechnologies has not published its revenue. GetLatka estimates it at about $2M a year (June 2024).",
+    "url": "https://getlatka.com/companies/ansabio.com",
+    "pass": 3
+   },
+   {
+    "quote": "Ansa Biotechnologies CEO, founders & employees",
+    "url": "https://getlatka.com/companies/ansabio.com",
+    "pass": 3
+   },
+   {
+    "quote": "Dan Lin-Arlow founded Ansa Biotechnologies in 2018 and runs it as CEO. Ansa Biotechnologies had 82 employees (December 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/ansabio.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is Ansa Biotechnologies' revenue?",
+    "url": "https://getlatka.com/companies/ansabio.com",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Ansa Biotechnologies' revenue at about",
+    "url": "https://getlatka.com/companies/ansabio.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Ansa Biotechnologies have?",
+    "url": "https://getlatka.com/companies/ansabio.com",
+    "pass": 3
+   },
+   {
+    "quote": "employees in December 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/ansabio.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/ansabio.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/ansabio.com",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/327491-02",
+    "pass": 3
+   },
+   {
+    "quote": "Ansa Biotechnologies has 59 total employees.",
+    "url": "https://pitchbook.com/profiles/company/327491-02",
+    "pass": 3
+   },
+   {
+    "quote": "What is Ansa Biotechnologies’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/327491-02",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Ansa Biotechnologies is",
+    "url": "https://pitchbook.com/profiles/company/327491-02",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Ansa Biotechnologies Raises $71.5 Million in Oversubscribed ... — Nov 13, 2026 · Discover more at ansabio.com or follow the company on X, Bluesky, and LinkedIn. Ansa Biotechnologies and the Ansa Biotechnologies logo are trademarks of Ansa Biotechnologies, Inc.",
+    "url": "https://ansabio.com/news-events/pr/series-c-press-release/",
+    "pass": 3
+   },
+   {
+    "quote": "Ansa Biotechnologiesの資金調達・投資家情報 | 海外スタートアップ |... — 出典・生成情報 本ページの企業情報は、公式サイト（https://ansabio.com）および公開情報（報道・プレスリリース等）をもとにAIが調査・要約したものです。 内容の正確性については公式サイト・出典をご確認ください。",
+    "url": "https://www.firstcvc.jp/global/ansabio.com",
+    "pass": 3
+   },
+   {
+    "quote": "Custom DNA Synthesis | Ansa Biotechnologies — Unlock scientific breakthroughs with our custom DNA synthesis. As a leading enzymatic DNA synthesis company, we deliver speed, accuracy, and longer sequences for biology innovation.",
+    "url": "https://ansabio.com/",
+    "pass": 3
+   },
+   {
+    "quote": "酵素でDNAを作るAnsa Biotechnologiesに7,150万ドル 製造能力を拡大 — 6 days ago · Ansa Biotechnologiesが7,150万ドルを調達。酵素で塩基を一つずつ付け加え、長く複雑なDNAを作る技術を解説する。最大5万塩基対の製品、出荷期日の保証、製造能力拡大の方針も紹介。",
+    "url": "https://www.atx-research.co.jp/contents/1246",
+    "pass": 3
+   },
+   {
+    "quote": "The Ansa Team | Ansa Biotechnologies — We’re proud of our highly interdisciplinary team and their incredible accomplishments in developing Ansa’s innovative technology. Jason T. Gammack Chief Executive Officer Jason Gammack brings more than 30 years of leadership experience in the life sciences industry, with a proven track record of building and scaling high-impact biotechnology businesses. Prior",
+    "url": "https://ansabio.com/company/team/",
+    "pass": 3
+   },
+   {
+    "quote": "Ansa Biotechnologies (@AnsaBio) | teapawt — With IDT and @AnsaBio, there’s a better path forward. ⏩ Our “No Loose Ends” workflow helps guide complex designs beyond fragment fit—toward fully assembled clonal genes, without losing momentum. 🧬 So when your project gets more ambitious, your workflow doesn’t stall.",
+    "url": "https://teapaw.org/AnsaBio",
+    "pass": 3
+   },
+   {
+    "quote": "Custom DNA Synthesis | Ansa Biotechnologies — As a leading enzymatic DNA synthesis company, we deliver speed, accuracy, and longer sequences for biology innovation.",
+    "url": "https://ansabio.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Whole Plasmid Synthesis Early Access | Ansa Biotechnologies — Ansa’s platform is built to handle these complex sequences, and we are now accepting Early Access orders for our Whole Plasmid Synthesis Service. Send us your sequence and we’ll synthesize, assemble, and verify your complete plasmid, ready for your next experiment. Sign up.",
+    "url": "https://ansabio.com/products/wholeplasmid/",
+    "pass": 3
+   },
+   {
+    "quote": "Ansa Case Study - ansabio.com — By pairing advanced codon optimization with Ansa’s ability to synthesize complex DNA sequences that other vendors may reject, customers can pursue high-expression antibody candidates with greater confidence and fewer redesigns driven by manufacturing constraints.",
+    "url": "https://ansabio.com/wp-content/uploads/2026/10/Ansa-Case-Study-01.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "3 Ansa Biotechnologies Customer Reviews & References — Learn more about Ansa Biotechnologies - use cases, approaches, & end results from real customers; read customer reviews including 3 testimonials, videos, and case studies.",
+    "url": "https://www.featuredcustomers.com/vendor/ansa-biotechnologies",
+    "pass": 3
+   },
+   {
+    "quote": "Ansa Biotechnologies Customers - CB Insights — The company provides custom oligonucleotides, CRISPR gene editing tools, gene synthesis, next-generation sequencing solutions, and manufacturing for clinical applications.",
+    "url": "https://www.cbinsights.com/company/ansa-biotechnologies/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Ansa Biotechnologies – Revenue, Valuation & Top Competitors – … — Ansa Biotechnologies has completed 2 funding rounds, raising $211M in total. With 80 employees generating $246.1K in revenue per person, the company shows strong productivity metrics.",
+    "url": "https://compworth.com/company/ansa-biotechnologies",
+    "pass": 3
+   },
+   {
+    "quote": "Ansa Biotechnologies Revenue 2024: $2M Est. - getlatka.comAnsa Biotechnologies 2026 Company Profile: Valuation, Funding ...Ansa Biotechnologies - 2026 Company Profile, Team, Funding ...Ansa Biotechnologies Stock Price, Funding, Valuation, Revenue ...Ansa Biotechnologies — Company Profile & Funding | Indexed.vcAnaBios 2026 Company Profile: Valuation, Funding & Investors ... — Aug 10, 2026 · Who fou",
+    "url": "https://getlatka.com/companies/ansabio.com",
+    "pass": 3
+   },
+   {
+    "quote": "Ansa Biotechnologies 2026 Company Profile: Valuation, Funding ...Ansa Biotechnologies - 2026 Company Profile, Team, Funding ...Ansa Biotechnologies Stock Price, Funding, Valuation, Revenue ...Ansa Biotechnologies — Company Profile & Funding | Indexed.vcAnaBios 2026 Company Profile: Valuation, Funding & Investors ... — Information on valuation, funding, cap tables, investors, and executives for Ans",
+    "url": "https://pitchbook.com/profiles/company/327491-02",
+    "pass": 3
+   },
+   {
+    "quote": "Ansa Biotechnologies - 2026 Company Profile, Team, Funding ... — Mar 7, 2026 · Ansa Biotechnologies is a series B company based in Berkeley (United States), founded in 2017 by Daniel Lin-Arlow, Sebastian Palluk and Jared Ellefson. It operates as a Provider of DNA synthesis technology using enzymes. Ansa Biotechnologies has raised $177M in funding from investors like Horizons Ventures, Fifty Years ",
+    "url": "https://tracxn.com/d/companies/ansabiotechnologies/__yMNHgtJ62xE2enRBGNMuWJ_bo98PcuJGDhN1q0_ChqA",
+    "pass": 3
+   },
+   {
+    "quote": "Ansa Biotechnologies Stock Price, Funding, Valuation, Revenue ... — Nov 18, 2026 · It was founded in 2010 and is based in Bedford, Massachusetts. See Ansa Biotechnologies funding rounds, investors, investments, exits and more. Evaluate their financials based on Ansa Biotechnologies's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/ansa-biotechnologies/financials",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "メーカー略号順 [全件] | コスモ・バイオ株式会社",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   },
+   {
+    "quote": "メーカー・代理店の一覧をご確認いただけます",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   },
+   {
+    "quote": "コーニングジャパン株式会社（旧 コーニングインターナショナル株式会社）",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   },
+   {
+    "quote": "キヤノンメディカルシステムズ株式会社 (旧 キヤノンメドテックサプライ株式会社)",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   },
+   {
+    "quote": "トスク株式会社（旧 十慈フィールド株式会社）",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   },
+   {
+    "quote": "キヤノンメディカルダイアグノスティックス株式会社（旧 ミナリスメディカル株式会社）",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   },
+   {
+    "quote": "サーモフィッシャーサイエンティフィック株式会社 ラボプロダクツ事業本部",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社京都医療設計（旧 株式会社ニッケ・メディカル）",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   },
+   {
+    "quote": "HOYA Technosurgical 株式会社 (ホーヤ テクノサージカル)",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社PhotoQ3",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   },
+   {
+    "quote": "サーモフィッシャーサイエンティフィック株式会社(Former Pepro Tech Inc.)",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   },
+   {
+    "quote": "積水マテリアルソリューションズ株式会社（旧 積水ポリマテック株式会社）",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   },
+   {
+    "quote": "エスケーバイオ・インターナショナル株式会社",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   },
+   {
+    "quote": "ザルトリウス・ステディム・ジャパン株式会社",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   },
+   {
+    "quote": "ソニック・バイオ株式会社 (旧製造元：東湘電機株式会社)",
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/ansa-biotechnologies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/ansa-biotechnologies",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/327491-02",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Ansa Biotechnologies (@AnsaBio) / X Announcing Early Access orders for Whole Plasmid Synthesis at Ansa. We synthesize, assemble, and verify your full plasmid, including complex GC-rich and repetitive sequences. See the full details and get started with Early Access: ansabio.bio/4A19OOC",
+    "url": "https://x.com/AnsaBio",
+    "pass": 3
+   },
+   {
+    "quote": "Reposts by Ansa Biotechnologies (@AnsaBio) / X Grateful for the support of @ AnsaBio, Gold Sponsor of iGEM! Ansa Biotechnologies is redefining DNA synthesis with a commitment to quality, innovation and customer success.",
+    "url": "https://x.com/AnsaBio/reposts",
+    "pass": 3
+   },
+   {
+    "quote": "Ansa Biotechnologies on X: \" A partnership worth watching ... IDT’s trusted expertise 🤝 @ AnsaBio ’s enzymatic DNA synthesis platform Push boundaries with longer DNA constructs, up to 50kb, challenging motifs, and higher complexity backed by a partner trusted for consistency and accuracy.",
+    "url": "https://x.com/AnsaBio/status/2076645064420536480",
+    "pass": 3
+   },
+   {
+    "quote": "Ansa Biotechnologies on X: \"We just extended direct synthesis ... We just extended direct synthesis of fragments to 900 bp including high GC content, repetitive regions, and strong secondary structures, delivered in as little as 4 days. One fragment. No workarounds. Shipping time guaranteed. 👉 ansabio.com/products/dna-f…",
+    "url": "https://x.com/AnsaBio/status/2065091574921408539",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Ansa Biotechnologies, Inc. - LinkedIn Note that Ansa does not conduct any employment discussions via LinkedIn. All official Ansa career openings are exclusively listed on our website careers page.",
+    "url": "https://www.linkedin.com/company/ansabio",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://ansabio.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ansabio.com/company/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ansabio.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ansabio.com/company/team/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ansabio.com/company",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.firstcvc.jp/global/ansabio.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.subaru.co.jp/news/2026_06_06_101600/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://teapaw.org/AnsaBio",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanbio.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anabio.ie/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anabio.ie/case-studies-1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/ansa-biotechnologies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.superantispyware.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/ansa-biotechnologies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/ansabio.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/327491-02",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/ansabiotechnologies/__yMNHgtJ62xE2enRBGNMuWJ_bo98PcuJGDhN1q0_ChqA",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AnsaBio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AnsaBio/reposts",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AnsaBio/status/2076645064420536480",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AnsaBio/status/2065091574921408539",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/ansabio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AnsaBio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AnsaBio/reposts",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AnsaBio/status/2065091574921408539",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AnsaBio/status/2076645064420536480",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Ansabio 日本 導入",
+   "results": [
+    "https://ansabio.com/news-events/pr/series-c-press-release/",
+    "https://www.firstcvc.jp/global/ansabio.com",
+    "https://ansabio.com/",
+    "https://www.subaru.co.jp/news/2026_06_06_101600/",
+    "https://www.atx-research.co.jp/contents/1246",
+    "https://response.jp/article/2026/11/19/419217.html",
+    "https://en.firstcvc.jp/global/ansabio.com"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ansabio 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://ansabio.com/",
+    "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "https://ansabio.com/company/team/",
+    "https://www.amsbio.com/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.aon.com/japan/company-overview",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://taimen-eigyo.com/words/so-dairiten/",
+    "https://www.sidebizz.net/blog/agent/general-agency/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Ansabio Japan",
+   "results": [
+    "https://teapaw.org/AnsaBio",
+    "https://ansabio.com/",
+    "https://ansabio.com/products/wholeplasmid/",
+    "https://www.sanbio.com/en/",
+    "http://www.anbio.com/about",
+    "https://www.linkedin.com/company/ansabio",
+    "https://anbio.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ansabio manufacturing customer case study",
+   "results": [
+    "https://ansabio.com/wp-content/uploads/2026/10/Ansa-Case-Study-01.pdf",
+    "https://www.anabio.ie/case-studies",
+    "https://www.anabio.ie/case-studies-1",
+    "https://www.featuredcustomers.com/vendor/ansa-biotechnologies",
+    "https://www.cbinsights.com/company/ansa-biotechnologies/customers",
+    "https://portal.ansabio.com/AnsaBiotechnologiesCustomerPortal/project-detail",
+    "https://ansabio.com/resources/downloads/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ansabio white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.superantispyware.com/reseller-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ansabio founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/ansa-biotechnologies",
+    "https://getlatka.com/companies/ansabio.com",
+    "https://pitchbook.com/profiles/company/327491-02",
+    "https://tracxn.com/d/companies/ansabiotechnologies/__yMNHgtJ62xE2enRBGNMuWJ_bo98PcuJGDhN1q0_ChqA",
+    "https://www.cbinsights.com/company/ansa-biotechnologies/financials",
+    "https://indexed.vc/companies/ansabio",
+    "https://pitchbook.com/profiles/company/51748-21"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Ansabio",
+   "results": [
+    "https://note.com/love02899487488/all",
+    "https://note.com/akiman/n/n71cff9589662",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/goku1up/n/n664f4cfd41e1",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/kaho_yukiguni/n/nbaa4a7a83bf3"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Ansabio",
+   "results": [
+    "https://x.com/AnsaBio",
+    "https://x.com/AnsaBio/reposts",
+    "https://x.com/AnsaBio/status/2076645064420536480",
+    "https://x.com/AnsaBio/status/2065091574921408539",
+    "https://x.com/anabio_tech",
+    "https://x.com/Ansabbio",
+    "https://x.com/anabioteclab"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Ansabio",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Ansabio",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Ansabio note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.linkedin.com/company/ansabio",
+    "https://www.theofficialboard.com/org-chart/ansa-biotechnologies",
+    "https://ansabio.com/company/team/",
+    "https://ansabio.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ansabio X 投稿",
+   "results": [
+    "https://x.com/AnsaBio",
+    "https://x.com/AnsaBio/reposts",
+    "https://x.com/AnsaBio/status/2065091574921408539",
+    "https://x.com/AnsaBio/status/2076645064420536480",
+    "https://ansabio.com/",
+    "https://www.xvideos.com/?k=素人投稿日本人最新"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 6
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部26頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部26頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部26頁・検索12回）"
+ }
+}

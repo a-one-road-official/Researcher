@@ -1,0 +1,877 @@
+{
+ "name": "株式会社スペック",
+ "aliases": [],
+ "context": "ipros_all:単品",
+ "researched_at": "2026-12-01T07:46:03.067500+00:00",
+ "official_url": "http://www.spec-com.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者名",
+    "value": "代表取締役　伊藤 乃",
+    "url": "http://spec-com.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "〒024-0051 岩手県北上市相去町西裏63-33",
+    "url": "http://spec-com.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "・コールドスプレー皮膜作成 ・精密ハードクロムめっき ・バフ研磨、ブラスト処理",
+    "url": "http://spec-com.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "大谷地工場",
+    "value": "〒024-0051 岩手県北上市相去町上大谷地77-10",
+    "url": "http://spec-com.co.jp/about/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "小ロット・単品1個から対応",
+    "url": "http://spec-com.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "どこで買う？BTO（受注生産）メーカーの選び方",
+    "url": "https://note.com/pcselect/n/n1e8bf8c26462",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社スペック - 硬質クロム鍍金・KFコート、ハードクロムメッキ・コールドスプレー、精密金型メッキ、金属皮膜",
+    "url": "http://spec-com.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "業務内容｜株式会社スペック - 硬質クロム鍍金・KFコート、ハードクロムメッキ・コールドスプレー、精密金型メッキ、金属皮膜",
+    "url": "http://spec-com.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "ロール･シリンダ･シャフト・軸受･ドリル･金型等",
+    "url": "http://spec-com.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車のシート等のウレタン成型金型等への適用",
+    "url": "http://spec-com.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "エンプラ、エポキシ樹脂成型金型への適用",
+    "url": "http://spec-com.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "塗装工程治具への付着防止、搬送ラインの すべり性改善",
+    "url": "http://spec-com.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要｜株式会社スペック - 硬質クロム鍍金・KFコート、ハードクロムメッキ・コールドスプレー、精密金型メッキ、金属皮膜",
+    "url": "http://spec-com.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "設備紹介｜株式会社スペック - 硬質クロム鍍金・KFコート、ハードクロムメッキ・コールドスプレー、精密金型メッキ、金属皮膜",
+    "url": "http://spec-com.co.jp/machinery/",
+    "pass": 1
+   },
+   {
+    "quote": "ハードクロムメッキでは、特にメッキ厚1-2μ程度の薄いメッキを得意とし、半導体封止金型や熱硬化性樹脂金型、ゴム金型などの精密金型へのメッキを得意としています",
+    "url": "http://spec-com.co.jp/machinery/",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "研磨材は使いますが、フェルトや軟らかい布、布製の研磨製品を使って、磨きこむ工程です",
+    "url": "http://spec-com.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のニーズを理解し、適切なサービスと製品を提供することを第一に考えます",
+    "url": "https://www.spec-lab.net/company/",
+    "pass": 3
+   },
+   {
+    "quote": "個別の製品紹介ではなく、「パーツごとに何を見ればいいか」という視点で書いています",
+    "url": "https://note.com/pcselect/n/n1e8bf8c26462",
+    "pass": 3
+   },
+   {
+    "quote": "もラインナップが豊富で、特に初心者向けの構成が充実しています",
+    "url": "https://note.com/pcselect/n/n1e8bf8c26462",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "エンプラ、エポキシ樹脂成型金型への適用",
+    "url": "http://spec-com.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "ハードクロムメッキでは、特にメッキ厚1-2μ程度の薄いメッキを得意とし、半導体封止金型や熱硬化性樹脂金型、ゴム金型などの精密金型へのメッキを得意としています",
+    "url": "http://spec-com.co.jp/machinery/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-mail dito@spec-com.co.jp",
+    "url": "http://spec-com.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ | 株式会社スペック【公式】",
+    "url": "https://www.spec-lab.net/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "後日、改めて担当者より電子メールまたはお電話にてご連絡をさせていただきます",
+    "url": "https://www.spec-lab.net/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | SPEC｜株式会社スペック｜建築資材を中心に海外・国内のサービスを繋ぐ事業を展開",
+    "url": "http://www.spec.to/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お客さまからのご質問やお問い合わせはメール、もしくは電話にて受け付けております",
+    "url": "http://www.spec.to/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "メールの場合、お返事を差し上げるまでにお時間がかかる場合があります",
+    "url": "http://www.spec.to/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "この4点を満たしていれば、一般的な仕事用途（メール、Excel、Teams、ブラウザ、生成AI利用）で困ることはまずありません",
+    "url": "https://note.com/practicalcompass/n/n00983cfb635b",
+    "pass": 3
+   },
+   {
+    "quote": "多くのビジネスパーソンは上から2〜3番目の「メール・Excel・Teams」「在宅ワーク・複数アプリ」のどちらかに当てはまります",
+    "url": "https://note.com/practicalcompass/n/n00983cfb635b",
+    "pass": 3
+   },
+   {
+    "quote": "メモリ8GBモデルは慎重に判断する（ブラウザ・メール中心なら使えるが、Teams・Excel・生成AI・複数タブ利用まで考えるなら16GBを選ぶ方が安心）",
+    "url": "https://note.com/practicalcompass/n/n00983cfb635b",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "コールドスプレー装置では、Heガスを使い、1Mpa以下の圧力と400℃以下のノズル温度、600m/s以上の速度で粉末を吹き付けることにより、熱による材料の特性変化や皮膜中の酸化を最小限に抑え、かつ気孔の少ない緻密な金属皮膜や有機皮膜の開発を行っています",
+    "url": "http://spec-com.co.jp/machinery/",
+    "pass": 1
+   },
+   {
+    "quote": "diener Plasma Beam PC",
+    "url": "http://spec-com.co.jp/machinery/",
+    "pass": 1
+   },
+   {
+    "quote": "・ RISE & WIN KAMIKATZ事業（クラフトビール製造販売、宿泊・観光業）",
+    "url": "https://www.spec-lab.net/company/",
+    "pass": 3
+   },
+   {
+    "quote": "RISE&WIN KAMIKATZ BUSINESS",
+    "url": "https://www.spec-lab.net/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "AMD Ryzen 5 5600G",
+    "url": "https://note.com/josys_toolbox/n/n428050de6223",
+    "pass": 3
+   },
+   {
+    "quote": "「実装RAM」と表示されているのが、PCに搭載されているメモリ容量です",
+    "url": "https://note.com/josys_toolbox/n/n428050de6223",
+    "pass": 3
+   },
+   {
+    "quote": "AMD Radeon RXシリーズもありますが、対応ソフトの幅広さやDLSSなどの独自技術を考えると、初めての1台ならRTXシリーズを選んでおくのが無難でしょう",
+    "url": "https://note.com/pcselect/n/n1e8bf8c26462",
+    "pass": 3
+   },
+   {
+    "quote": "VRAM 8GBがやや心もとない",
+    "url": "https://note.com/pcselect/n/n1e8bf8c26462",
+    "pass": 3
+   },
+   {
+    "quote": "16GB版を選べばVRAMの不安が減る",
+    "url": "https://note.com/pcselect/n/n1e8bf8c26462",
+    "pass": 3
+   },
+   {
+    "quote": "VRAM 16GBで長く戦える",
+    "url": "https://note.com/pcselect/n/n1e8bf8c26462",
+    "pass": 3
+   },
+   {
+    "quote": "フルHDでとりあえず遊べればOKという人はRTX 5060でも十分ですが、VRAMが8GBしかない点は知っておいてください",
+    "url": "https://note.com/pcselect/n/n1e8bf8c26462",
+    "pass": 3
+   },
+   {
+    "quote": "最近のゲームはテクスチャが年々重くなっていて、VRAM不足で設定を落とさざるを得ない場面が増えてきています",
+    "url": "https://note.com/pcselect/n/n1e8bf8c26462",
+    "pass": 3
+   },
+   {
+    "quote": "最新のDLSS 4ではMulti Frame Generationにも対応していて、実質的なフレームレートを大幅に底上げできます",
+    "url": "https://note.com/pcselect/n/n1e8bf8c26462",
+    "pass": 3
+   },
+   {
+    "quote": "なお、AMD Radeon RX 9060 XTのようにVRAM 16GBを搭載しつつ価格を抑えたGPUも登場しています",
+    "url": "https://note.com/pcselect/n/n1e8bf8c26462",
+    "pass": 3
+   },
+   {
+    "quote": "NVIDIA一択というわけではないので、VRAM容量を重視するならRadeonも比較対象に入れてみてください",
+    "url": "https://note.com/pcselect/n/n1e8bf8c26462",
+    "pass": 3
+   },
+   {
+    "quote": "：Intel Core i5（14400F）/ AMD Ryzen 5 7600 クラス",
+    "url": "https://note.com/pcselect/n/n1e8bf8c26462",
+    "pass": 3
+   },
+   {
+    "quote": "：Intel Core Ultra 7 265K / AMD Ryzen 7 9700X クラス",
+    "url": "https://note.com/pcselect/n/n1e8bf8c26462",
+    "pass": 3
+   },
+   {
+    "quote": "当時の上司に「PCくらい自分で選べ」と言われて適当に量販店で買ったら、Excelを開きながらTeamsを立ち上げた瞬間にフリーズする、なんとも使えない1台を掴まされました",
+    "url": "https://note.com/practicalcompass/n/n00983cfb635b",
+    "pass": 3
+   },
+   {
+    "quote": "この4点を満たしていれば、一般的な仕事用途（メール、Excel、Teams、ブラウザ、生成AI利用）で困ることはまずありません",
+    "url": "https://note.com/practicalcompass/n/n00983cfb635b",
+    "pass": 3
+   },
+   {
+    "quote": "IntelのCoreシリーズやAMDのRyzenシリーズが代表的で、数字が大きいほど（Core i5よりCore i7、など）性能が高い傾向があります",
+    "url": "https://note.com/practicalcompass/n/n00983cfb635b",
+    "pass": 3
+   },
+   {
+    "quote": "ただし、IntelはCore / Core Ultraブランドへの移行、AMDはRyzen AIシリーズの追加など、型番の体系が変化しています",
+    "url": "https://note.com/practicalcompass/n/n00983cfb635b",
+    "pass": 3
+   },
+   {
+    "quote": "多くのビジネスパーソンは上から2〜3番目の「メール・Excel・Teams」「在宅ワーク・複数アプリ」のどちらかに当てはまります",
+    "url": "https://note.com/practicalcompass/n/n00983cfb635b",
+    "pass": 3
+   },
+   {
+    "quote": "メモリ8GBモデルは慎重に判断する（ブラウザ・メール中心なら使えるが、Teams・Excel・生成AI・複数タブ利用まで考えるなら16GBを選ぶ方が安心）",
+    "url": "https://note.com/practicalcompass/n/n00983cfb635b",
+    "pass": 3
+   },
+   {
+    "quote": "IntelはCore / Core Ultra、AMDはRyzen / Ryzen AIなど、型番体系が変化しています",
+    "url": "https://note.com/practicalcompass/n/n00983cfb635b",
+    "pass": 3
+   },
+   {
+    "quote": "Amazonや公式サイトのオンラインショップは価格が安いことが多い反面、型落ちモデルや旧世代品が紛れ込んでいることがあります",
+    "url": "https://note.com/practicalcompass/n/n00983cfb635b",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要（企業データ） | 株式会社スペック | 学童保育、資格教育、... — 事業内容 ストーリーデザイン・ブランディングサービス （商標ブランディング ® 、 ビジネスシナリオ作成） 合格するまで面倒みます！ ® シリーズ資格講習会 （資格スクール 、 研修、資格者派遣 、 教育図書出版） スペックスタッフ・人材サービス",
+    "url": "https://specgroup.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社スペック【公式】会社概要 | 株式会社SPECスペックについて : スペック株式会社事業内容 | スペック株式会社会社概要 | 株式会社SPECK(スペック) — 会社概要 ABOUT US TOPメッセージ VUCAの時代を共に歩み、 確かな技術と 情熱のあるクリエイティビティで、 持続可能な未来へ 今日、私たちはVUCA（不安定性、不確実性、複雑性、曖昧性）の時代に生きています。 中途採用 福利厚生 研修制度 会社概要 社長挨拶 企業情報 アクセス 沿革 サービス WEBアプリケーション開発 スマートフォンアプリ開発 サーバレス導入サービス 業務アプリケーション開発 ソリューションサービス プロジェクトマネジメント 弊社 ... 私たちは、その“心”を大切にします。 音楽を愛する人に、今までにない感動を伝えたい！ 『心を震わす、リアリズム』 SPECはオーディオマ",
+    "url": "https://www.spec-lab.net/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社SPECK(スペック) — 会社概要 企業理念 PHILOSOPY 地域社会に貢献し 地球環境と人に優しい企業を目指します。 常に学び、成長して、信頼できる技術で 高品質なサービスを提供します。 誰もが、幸せ・ゆとり・豊かさを感じられ 安心して働ける職場を創ります。",
+    "url": "https://speck.co.jp/company-outline/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ : スペック株式会社お問い合わせ | 株式会社スペック【公式】お問い合わせ | SPEC｜株式会社スペック｜建築資材を中心に海外・国内...お問い合わせ - 株式会社スペック株式会社スペック｜お問い合わせお問い合わせ | 株式会社SPEC — スペックの会社情報ページです お問い合わせは以下までお願いいたします。 下記フォームに必要事項を入力の上、送信をお願いいたします。 後日、改めて担当者より電子メールまたはお電話にてご連絡をさせていただきます。 3営業日以内にお返事が届かない場合は、恐れ入りますがメールにてお問い合わせください。 spec@spec-lab.net お問い合わせ お客さまからのご質問やお問い合わせはメール、もしくは電話にて受け付けております。 メールの場合、お返事を差し上げるまでにお時間がかかる場合があります。 お急ぎの方は電話にてお問い合わせください。 ",
+    "url": "https://www.spec-corp.co.jp/contact/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社スペック【公式】 — 下記フォームに必要事項を入力の上、送信をお願いいたします。 後日、改めて担当者より電子メールまたはお電話にてご連絡をさせていただきます。 3営業日以内にお返事が届かない場合は、恐れ入りますがメールにてお問い合わせください。 spec@spec-lab.net",
+    "url": "https://www.spec-lab.net/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | SPEC｜株式会社スペック｜建築資材を中心に海外・国内... — お問い合わせ お客さまからのご質問やお問い合わせはメール、もしくは電話にて受け付けております。 メールの場合、お返事を差し上げるまでにお時間がかかる場合があります。 お急ぎの方は電話にてお問い合わせください。",
+    "url": "http://www.spec.to/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社スペック株式会社スペック｜お問い合わせお問い合わせ | 株式会社SPEC — 電話: 0836-35-3610（月～金 9:00～17：30） FAX: 0836-35-3611 e-mail: spec@spec-net.co.jp このサイトについて、SPECについてご意見・ご質問等ありましたら上記お問い合わせ先または下記フォームにてお気軽にお問い合わせください。 お問い合わせ WEBでのお問い合わせ お問い合わせメールフォームへ お電話でのお問い合わせ TEL. 0859-23-6600 受付時間／9：00～17：00【土日祝休】 開発 (開発支援/受託開発/オフショア開発) ヘルスケア (「カラダノミライ」/「カラダからだ」他) その他 (宣伝・営業の際もこちらをご選択ください) お名前 (必須) メールアドレス (必須) 題名 メッセージ本文 (必須)",
+    "url": "http://spec-net.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社スペック｜お問い合わせ — お問い合わせ WEBでのお問い合わせ お問い合わせメールフォームへ お電話でのお問い合わせ TEL. 0859-23-6600 受付時間／9：00～17：00【土日祝休】",
+    "url": "https://www.web-spec.co.jp/contents/contact.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "PCのスペック確認方法｜CPU・メモリ・Windows情報を初心者向けにわか... Sep 1, 2026 · PCのハードウェア・Windows情報をまとめて取得し、結果をファイルとして保存できる「PCスペック一括取得ツール」も添付予定です。 PCの買い替え比較、トラブル相談、ソフトの動作環境確認などで使える形にする予定です。",
+    "url": "https://note.com/josys_toolbox/n/n428050de6223",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年版】ゲーミングPCのおすすめスペックを用途別に整理してみた Apr 22, 2026 · この記事では、ゲーミングPCのスペックをどう読めばいいのか、そして2026年現在で「これくらいあれば大丈夫」というラインはどこなのかを、できるだけわかりやすくまとめました。",
+    "url": "https://note.com/pcselect/n/n1e8bf8c26462",
+    "pass": 3
+   },
+   {
+    "quote": "パソコンのスペックの基礎知識｜みぃ Jan 19, 2025 · パソコンのスペックってよくわからない… 前回まで、パソコンの選び方や 動画編集、Canvaで使うパソコンについてを書いてきましたが… そもそも 「 スペック って、よく聞くけど、何のことかよくわからない…」",
+    "url": "https://note.com/midori2828/n/n3feadcda57dc",
+    "pass": 3
+   },
+   {
+    "quote": "失敗しないPC選びの基本｜スペックの読み方と用途別の目安 Jun 4, 2026 · この記事では、この2つの失敗を避けるための「スペックの読み方」と「用途別の目安」を整理します。 まず知っておきたいスペック用語4つ PCのスペック表には専門用語が並んでいて、最初は何が何だか分からないですよね。",
+    "url": "https://note.com/practicalcompass/n/n00983cfb635b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "PCのスペック確認方法｜CPU・メモリ・Windows情報を初心者向けにわかりやすく解説｜情シス工具箱",
+    "url": "https://note.com/josys_toolbox/n/n428050de6223",
+    "pass": 3
+   },
+   {
+    "quote": "PCのスペック確認方法｜CPU・メモリ・Windows情報を初心者向けにわかりやすく解説",
+    "url": "https://note.com/josys_toolbox/n/n428050de6223",
+    "pass": 3
+   },
+   {
+    "quote": "PCが遅いけれど、そもそも性能が足りているの？",
+    "url": "https://note.com/josys_toolbox/n/n428050de6223",
+    "pass": 3
+   },
+   {
+    "quote": "問い合わせで「PCのスペックを教えてください」と言われた",
+    "url": "https://note.com/josys_toolbox/n/n428050de6223",
+    "pass": 3
+   },
+   {
+    "quote": "「スペック」と聞くと難しそうですが、Windowsでは特別なソフトをインストールしなくても、CPUやメモリ、Windowsのバージョンなどを簡単に確認できます。",
+    "url": "https://note.com/josys_toolbox/n/n428050de6223",
+    "pass": 3
+   },
+   {
+    "quote": "今回はパソコン初心者の方でも分かるように、",
+    "url": "https://note.com/josys_toolbox/n/n428050de6223",
+    "pass": 3
+   },
+   {
+    "quote": "PCスペックとは何なのか、どこを見ればいいのか、各項目が何を意味しているのか",
+    "url": "https://note.com/josys_toolbox/n/n428050de6223",
+    "pass": 3
+   },
+   {
+    "quote": "そのパソコンにどのくらいの性能・構成があるのかを表す情報",
+    "url": "https://note.com/josys_toolbox/n/n428050de6223",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年版】ゲーミングPCのおすすめスペックを用途別に整理してみた｜まる@パソコンセレクト",
+    "url": "https://note.com/pcselect/n/n1e8bf8c26462",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年版】ゲーミングPCのおすすめスペックを用途別に整理してみた",
+    "url": "https://note.com/pcselect/n/n1e8bf8c26462",
+    "pass": 3
+   },
+   {
+    "quote": "※この記事はアフィリエイトプログラムを利用しています",
+    "url": "https://note.com/pcselect/n/n1e8bf8c26462",
+    "pass": 3
+   },
+   {
+    "quote": "PCゲームを始めたいけど、スペックの見方がよくわからない。ネットで調べても情報が多すぎて、結局なにを基準に選べばいいのかわからない",
+    "url": "https://note.com/pcselect/n/n1e8bf8c26462",
+    "pass": 3
+   },
+   {
+    "quote": "そんな人、けっこう多いんじゃないかと思います。",
+    "url": "https://note.com/pcselect/n/n1e8bf8c26462",
+    "pass": 3
+   },
+   {
+    "quote": "ゲーミングPCのスペックをどう読めばいいのか",
+    "url": "https://note.com/pcselect/n/n1e8bf8c26462",
+    "pass": 3
+   },
+   {
+    "quote": "2026年現在で「これくらいあれば大丈夫」というラインはどこなのか",
+    "url": "https://note.com/pcselect/n/n1e8bf8c26462",
+    "pass": 3
+   },
+   {
+    "quote": "を、できるだけわかりやすくまとめました。個別の製品紹介ではなく、「パーツごとに何を見ればいいか」という視点で書いています。",
+    "url": "https://note.com/pcselect/n/n1e8bf8c26462",
+    "pass": 3
+   },
+   {
+    "quote": "動画編集、Canvaで使うパソコンについてを書いてきましたが…",
+    "url": "https://note.com/midori2828/n/n3feadcda57dc",
+    "pass": 3
+   },
+   {
+    "quote": "「❝スペック❞って、よく聞くけど、何のことかよくわからない…」",
+    "url": "https://note.com/midori2828/n/n3feadcda57dc",
+    "pass": 3
+   },
+   {
+    "quote": "「CPUとかメモリとか、よくわからない単語ばかりで、選んでるうちに混乱しちゃった…」",
+    "url": "https://note.com/midori2828/n/n3feadcda57dc",
+    "pass": 3
+   },
+   {
+    "quote": "って怒られちゃう気がしたので、ここで基礎知識をご紹介します！",
+    "url": "https://note.com/midori2828/n/n3feadcda57dc",
+    "pass": 3
+   },
+   {
+    "quote": "第1章：CPU - パソコンの頭脳！ 処理能力の要！",
+    "url": "https://note.com/midori2828/n/n3feadcda57dc",
+    "pass": 3
+   },
+   {
+    "quote": "パソコンが様々な処理を行うために、最も重要な役割を担っています。",
+    "url": "https://note.com/midori2828/n/n3feadcda57dc",
+    "pass": 3
+   },
+   {
+    "quote": "複数の作業を同時に行っても、スムーズに動作する",
+    "url": "https://note.com/midori2828/n/n3feadcda57dc",
+    "pass": 3
+   },
+   {
+    "quote": "ゲームや動画編集などの重い処理も快適にこなせる",
+    "url": "https://note.com/midori2828/n/n3feadcda57dc",
+    "pass": 3
+   },
+   {
+    "quote": "失敗しないPC選びの基本｜スペックの読み方と用途別の目安｜Practical Compass Lab｜明日から使えるデジタル仕事術",
+    "url": "https://note.com/practicalcompass/n/n00983cfb635b",
+    "pass": 3
+   },
+   {
+    "quote": "失敗しないPC選びの基本｜スペックの読み方と用途別の目安",
+    "url": "https://note.com/practicalcompass/n/n00983cfb635b",
+    "pass": 3
+   },
+   {
+    "quote": "Practical Compass Lab｜明日から使えるデジタル仕事術",
+    "url": "https://note.com/practicalcompass/n/n00983cfb635b",
+    "pass": 3
+   },
+   {
+    "quote": "※本記事には広告・アフィリエイトリンクを含みます。紹介内容は、実務上の使いやすさや選定観点をもとに整理しています。",
+    "url": "https://note.com/practicalcompass/n/n00983cfb635b",
+    "pass": 3
+   },
+   {
+    "quote": "「とにかく安いやつでいい」と思って買ったPCが、半年後には重くて使い物にならなくなっていた——そんな経験、一度くらいはありませんか？",
+    "url": "https://note.com/practicalcompass/n/n00983cfb635b",
+    "pass": 3
+   },
+   {
+    "quote": "筆者も若い頃に一度やらかしています。当時の上司に「PCくらい自分で選べ」と言われて適当に量販店で買ったら、Excelを開きながらTeamsを立ち上げた瞬間にフリーズする、なんとも使えない1台を掴まされました。あの頃もっとスペックの読み方を知っていれば……と今でも思います。",
+    "url": "https://note.com/practicalcompass/n/n00983cfb635b",
+    "pass": 3
+   },
+   {
+    "quote": "この記事を読むと、PCのスペック表を見ても「何がどこに効くのか」が分かるようになります。「自分の使い方ならどのレベルを選べばいいか」を自分で判断できるようになることが、この記事の一番のゴールです。",
+    "url": "https://note.com/practicalcompass/n/n00983cfb635b",
+    "pass": 3
+   },
+   {
+    "quote": "細かい説明に入る前に、結論を先に書きます。",
+    "url": "https://note.com/practicalcompass/n/n00983cfb635b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Spec (スペック) (@MaridoAstolfo) / X Fans of many things, mostly niche medias. Seiyuu enthusiast 翻訳者を使用する日本外の話者 Artist in training. AI - 🚫",
+    "url": "https://x.com/MaridoAstolfo",
+    "pass": 3
+   },
+   {
+    "quote": "新作完成しました☠ - マキシマムスペックのアジトの投稿｜ファンティ... Apr 28, 2026 · 新作完成しました☠ - マキシマムスペックのアジトの投稿｜ファンティア [Fantia] fantia.jp/posts/4020732 fantiaでもサンプル画像とサンプルボイス置いてます📣 よしなに (*´꒳`*)",
+    "url": "https://x.com/maximumspec/status/2049065513423405378",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "【韓国では「人」にもスペックを使います】 日本ではパソコンやスマホ... 【韓国では「人」にもスペックを使います】 日本ではパソコンやスマホに使う「スペック」という言葉。 韓国では、就活生に対しても普通に使います。すでに標準装備であるもの、みたいなイメージです。 学歴、成績、TOEIC、留学、資格、インターン、ボランティア、受賞歴。 これをまとめて ...",
+    "url": "https://jp.linkedin.com/posts/masashi-kato-26282465_韓国では人にもスペックを使います-日本ではパソコンやスマホに使うスペック-activity-7531492137113264128-cXUQ",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "スペック株式会社 spec corporation | Chuo-ku Tokyo株式会社スペック | Yonago-shi Tottori - FacebookFacebookスペックコンピュータ株式会社 - FacebookシアターSPEC（株式会社スペック） - Facebook株式会社スペック SPEC-BioLaboratory inc. | Tokushima-shi Tokushim...SPEC Design Company - Facebook Jul 15, 2026 · 今回の比較試聴を通じて、演奏者の息づかいや音楽の 躍動感をありのままに伝える、SPECが目指す「リアル サウンド」の魅力をご体感いただけましたら幸いです 。 今後も各地で試聴の機会を設けてまいります。 Nov 15, 2020 · あらゆるモノがインターネットにつながる「IoT（モ ノのインターネット",
+    "url": "https://www.facebook.com/SPEC.CORP/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社スペック | Yonago-shi Tottori - FacebookFacebookスペックコンピュータ株式会社 - FacebookシアターSPEC（株式会社スペック） - Facebook株式会社スペック SPEC-BioLaboratory inc. | Tokushima-shi Tokushim...SPEC Design Company - Facebook Nov 15, 2020 · あらゆるモノがインターネットにつながる「IoT（モ ノのインターネット）」が推進される現代で、Javaは 大活躍なのです。 株式会社スペックでは、そんなJavaを体験できる無料 体験会を開催します。 ぜひ、参加してJavaに触れてみてください。 Log into Facebook to connect with friends, family, and people you kno",
+    "url": "https://www.facebook.com/specict/",
+    "pass": 3
+   },
+   {
+    "quote": "スペックコンピュータ株式会社 - FacebookシアターSPEC（株式会社スペック） - Facebook株式会社スペック SPEC-BioLaboratory inc. | Tokushima-shi Tokushim...SPEC Design Company - Facebook Jun 24, 2015 · 【ニュースリリース】 この度、スペックコンピュータ株式会社は、0.4倍超広 角レンズでワイドな自撮り撮影が可能なセルカレンズ 『FUN-TA-STICK セルフィーレンズ』を、平成27年5月21日 (木)より販 売開始いたします。 Sep 3, 2021 · さて、そんな3月上旬のシアターSPECは、「架け橋～ きこえなかった3.11～」を応援上映いたします。 東日本大震災で被災した耳の不自由な人たちの状況を 、同じろう者の今村彩子監督が現地取材したTVドキュ メンタリーの劇",
+    "url": "https://www.facebook.com/speccomputer/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://spec-com.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://spec-com.co.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://spec-com.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://spec-com.co.jp/machinery/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://spec-com.co.jp/wp-content/uploads/2025/12/2026%E3%82%B9%E3%83%9A%E3%83%83%E3%82%AF%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://spec-com.co.jp/media/common/nav3.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://spec-com.co.jp/media/service/20170906-title3.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://spec-com.co.jp/media/service/title6.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://spec-com.co.jp/media/about/h2.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://spec-com.co.jp/media/about/title1.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.furutaka-netsel.co.jp/utility/elec_26_small-lot",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://newji.ai/procurement-purchasing/case-studies-of-prototype-processing-for-small-lot-production/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://newji.ai/procurement-purchasing/manufacturing-methods-and-considerations-for-small-batch-prototyping/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.spec.jp/company/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://specgroup.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.spec-lab.net/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.spec-corp.co.jp/contact/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.spec-lab.net/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.spec.to/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/josys_toolbox/n/n428050de6223",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/pcselect/n/n1e8bf8c26462",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/midori2828/n/n3feadcda57dc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/practicalcompass/n/n00983cfb635b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/MaridoAstolfo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/posts/masashi-kato-26282465_韓国では人にもスペックを使います-日本ではパソコンやスマホに使うスペック-activity-7531492137113264128-cXUQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SPEC.CORP/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/specict/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/speccomputer/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/maximumspec/status/2049065513423405378",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "スペック 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.furutaka-netsel.co.jp/utility/elec_26_small-lot",
+    "https://newji.ai/procurement-purchasing/case-studies-of-prototype-processing-for-small-lot-production/",
+    "https://newji.ai/procurement-purchasing/manufacturing-methods-and-considerations-for-small-batch-prototyping/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://www.miyamaseiki.co.jp/lot/",
+    "https://www.bane-shisaku.com/products/",
+    "https://bdash.net/column/kiban-shisaku-shou-lot/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "スペック 会社概要 事業内容",
+   "results": [
+    "https://www.spec.jp/company/about-us/",
+    "https://specgroup.jp/about/",
+    "https://www.spec-lab.net/company/",
+    "https://www.spec.jp/company/",
+    "https://speck.co.jp/company-outline/",
+    "https://www.spec-corp.co.jp/corp/about.html",
+    "https://www.spec-j.co.jp/service/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "スペック お問い合わせ メール",
+   "results": [
+    "https://www.spec-corp.co.jp/contact/index.html",
+    "https://www.spec-lab.net/contact/",
+    "http://www.spec.to/contact/",
+    "http://spec-net.co.jp/contact/",
+    "https://www.web-spec.co.jp/contents/contact.html",
+    "https://www.spec.jp/お問い合わせ/",
+    "https://www.spec-j.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com スペック",
+   "results": [
+    "https://note.com/josys_toolbox/n/n428050de6223",
+    "https://note.com/pcselect/n/n1e8bf8c26462",
+    "https://note.com/midori2828/n/n3feadcda57dc",
+    "https://note.com/practicalcompass/n/n00983cfb635b",
+    "https://note.com/suzukh2/n/na1161c8cbc29",
+    "https://note.com/252562/n/n4637d40d71d4",
+    "https://note.com/full_analysis00/n/n9a73cb1fdee0"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com スペック",
+   "results": [
+    "https://x.com/MaridoAstolfo",
+    "https://api.x.com/2/openapi.json",
+    "https://help.x.com/en/business-and-advertising/creative-ad-specifications",
+    "https://docs.x.com/x-api/general/get-openapi-spec",
+    "https://business.x.com/en/help/campaign-setup/creative-ad-specifications-old",
+    "https://x.com/spec_channel",
+    "https://help.x.com/en/using-x/x-videos"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com スペック",
+   "results": [
+    "https://www.linkedin.com/company/specprotected",
+    "https://uk.linkedin.com/company/specstudio",
+    "https://ng.linkedin.com/company/sigmaspec-electromechanical-ltd",
+    "https://jp.linkedin.com/posts/masashi-kato-26282465_韓国では人にもスペックを使います-日本ではパソコンやスマホに使うスペック-activity-7531492137113264128-cXUQ",
+    "https://www.linkedin.com/company/spec-engineering-pllc",
+    "https://in.linkedin.com/company/spec-engineering-consultant",
+    "https://in.linkedin.com/company/spec-engineerings-and-infras-private-limited"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com スペック",
+   "results": [
+    "https://www.facebook.com/SPEC.CORP/",
+    "https://www.facebook.com/specict/",
+    "https://l.facebook.com/",
+    "https://www.facebook.com/speccomputer/",
+    "https://www.facebook.com/specgroup/",
+    "https://www.facebook.com/SPECBioLaboratory/",
+    "https://www.facebook.com/SPECdesigncompany/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "スペック note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/sadaaki",
+    "https://note.com/specholder",
+    "https://www.spec.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "スペック X 投稿",
+   "results": [
+    "https://xboost.now/tools/x-video-checker",
+    "https://x.com/maximumspec/status/2049065513423405378",
+    "https://x.com/spec_channel/status/2038821867449139518",
+    "https://tweetan.net/x-4k-high-quality-upload/",
+    "https://hasshin-lab.comtri.jp/x-image-size-guide/",
+    "https://gaiax-socialmedialab.jp/post-1111/",
+    "https://www.comnico.jp/we-love-social/social-media-image-sizes-guide"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像6件／外部19頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像6件／外部19頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像6件／外部19頁・検索9回）"
+ }
+}

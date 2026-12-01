@@ -1,0 +1,197 @@
+{
+ "name": "有限会社ナカヤマ製作所",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T07:42:54.767824+00:00",
+ "official_url": "http://nakayamass.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "AM関連": [
+   {
+    "quote": "Ｕ Ｒ Ｌ https://nakayamass.com/",
+    "url": "https://www.town.shirataka.lg.jp/secure/4303/202414.pdf",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "有限会社ナカヤマ製作所 — 社員の大半が未経験から、先輩方に指導してもらいながら、技術を磨き精進しています。 是非一緒にナカヤマ製作所で働いてみませんか？ 製造スタッフの一日を採用情報ページで公開中です。 ぜひご覧ください！",
+    "url": "https://nakayamass.com/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社ナカヤマ｜トムソン刃の製造・販売及び関連副資材...株式会社 ナカヤマ製作所会社案内｜株式会社ナカヤマ会社概要 | ナカヤマ精密株式会社 — ナカヤマのメンバーが幸せな状態に在ることが、お客様に高品質な製品やサービスを提供することに直結します。 そのため経営理念を「全メンバーの幸せを追求し、人生を豊かなものにする。 」と掲げそれを日々追求しております。 製品および会社の特色・事業内容 各種自動機、省力機等の設備用部品の製造をしている会社です。お客様より頂いた図面を基にカスタムオーダーの受注を承っております。搬送用シャフト&ローラー、駆動シャフト、ハウジング、フランジ関係の回転部にご使用される丸物の機械加工部品を得意 ... 株式会社ナカヤマは、現在のグローバル化を始め、各業種の変化スピードが求められている中で、お客様の要求・希望に添えるべく、技術革新・品質向上に取り組",
+    "url": "https://nakayama21.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ナカヤマ製作所 — 製品および会社の特色・事業内容 各種自動機、省力機等の設備用部品の製造をしている会社です。お客様より頂いた図面を基にカスタムオーダーの受注を承っております。搬送用シャフト&ローラー、駆動シャフト、ハウジング、フランジ関係の回転部にご使用される丸物の機械加工部品を得意 ...",
+    "url": "https://www.town.shirataka.lg.jp/secure/4303/202414.pdf",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://nakayamass.com/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://nakayama21.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.town.shirataka.lg.jp/secure/4303/202414.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ナカヤマ製作所 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ナカヤマ製作所 会社概要 事業内容",
+   "results": [
+    "https://nakayamass.com/",
+    "https://nakayama21.co.jp/company/",
+    "https://www.town.shirataka.lg.jp/secure/4303/202414.pdf",
+    "https://www.nakayama-pre.co.jp/company.html",
+    "https://nakayamass.com/about",
+    "https://nakayama-meps.co.jp/company/",
+    "https://www.gl-nkym.co.jp/about/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ナカヤマ製作所 お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com ナカヤマ製作所",
+   "results": [
+    "https://note.com/akira_nakayama",
+    "https://note.com/akira_nakayama/n/n07e4ac2bdaa5",
+    "https://note.com/yushonakayama/all",
+    "https://note.com/sugiyamass/all",
+    "https://note.com/akira_nakayama/n/n9dbc28ec8b06",
+    "https://note.com/kasumi_s/n/n8521968cef07",
+    "https://note.com/sugiyamass/n/n3338ce2f8bcf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ナカヤマ製作所",
+   "results": [
+    "https://x.com/nkym_since1960",
+    "https://x.com/nakayama_1969",
+    "https://x.com/nakayama_1969/status/2115235930516893754",
+    "https://x.com/nakayama_1969/status/2122213957947785283",
+    "https://x.com/nakayama_1969/with_replies",
+    "https://x.com/Nakayama_LD",
+    "https://x.com/nakayama_1969/status/2112336780431442404"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ナカヤマ製作所",
+   "results": [
+    "https://jp.linkedin.com/in/ヒカリ-ナカヤマ-b329132a4",
+    "https://www.linkedin.com/in/masakina",
+    "https://jp.linkedin.com/in/130195nkozue",
+    "https://www.linkedin.com/pub/dir/ryo/nakayama",
+    "https://in.linkedin.com/company/linkedin",
+    "https://mx.linkedin.com/company/arcademymx",
+    "https://pk.linkedin.com/in/abu-bakr-aman-46818b38a"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ナカヤマ製作所",
+   "results": [
+    "https://www.facebook.com/nakayanma6796/",
+    "https://www.facebook.com/nakayamakikai/",
+    "https://www.facebook.com/nakayama.industry.robotengineering/",
+    "https://www.facebook.com/people/株式会社ナカヤマ/100091524593898/",
+    "https://www.facebook.com/p/Bpナカヤマ-100059757925061/",
+    "https://www.facebook.com/pages/株式会社ナカヤマ/318765874833469/",
+    "https://www.facebook.com/nakayamakigata/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ナカヤマ製作所 note 社長",
+   "results": [
+    "https://nakayamass.com/",
+    "https://compalyze.co.jp/company/6390002015183",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/naka_68",
+    "https://nakayamass.com/about-company",
+    "https://the-shashi.com/tse/9830/executives/ceo/nakayama-tetsuya/",
+    "http://www.nakayama-pre.co.jp/message.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ナカヤマ製作所 X 投稿",
+   "results": [
+    "https://nakayamass.com/",
+    "https://x.com/nakayama_1969/status/2114976480812036368",
+    "https://x.com/727kvWg/status/2090738962809999711",
+    "https://x.com/nayamiyakyu/status/2118311477639843921",
+    "https://x.com/drdrkuzu/status/2127325573932568696",
+    "https://x.com/AN_PT_official/status/2121341597002629252",
+    "https://x.com/yushonakayama/with_replies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部2頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部2頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部2頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部2頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部2頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部2頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部2頁・検索9回）",
+  "取扱製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部2頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部2頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部2頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部2頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部2頁・検索9回）"
+ }
+}

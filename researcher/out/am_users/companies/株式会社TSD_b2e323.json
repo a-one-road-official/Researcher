@@ -1,0 +1,643 @@
+{
+ "name": "株式会社TSD",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:53:11.630805+00:00",
+ "official_url": "http://www.tsdc.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "224名（社員：142名　パート：22名　派遣従業員：60名）",
+    "url": "http://www.tsdc.co.jp/about/index.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "ワイヤーハーネスの製造 各種電気制御盤の組立及び調整検査 プリント基板実装",
+    "url": "http://www.tsdc.co.jp/about/index.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "東京エレクトロンテクノロジーソリューションズ株式会社 東京エレクトン宮城株式会社 株式会社宮城ニコンプレシジョン 株式会社ニコン 横河ソリューションズ株式会社 株式会社東北精密 スズデン株式会社",
+    "url": "http://www.tsdc.co.jp/about/index.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "半導体製造装置のワイヤーハーネス設計・製造及びプリント基板の実装、各種制御装置の組立配線・調整検査を主に事業展開を進めております",
+    "url": "http://www.tsdc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "民生品、自動車向けのワイヤーハーネスの製造では自動化が進んできていますが、産業機械向けは少量多品種という事もあり現在においても人手による作業が大部分を占めています",
+    "url": "http://www.tsdc.co.jp/business/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置のワイヤーハーネス設計・製造及びプリント基板の実装、各種制御装置の組立配線・調整検査を主に事業展開を進めております",
+    "url": "http://tsdc.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "●南港ATCロボットストリート/子供教育用実物体験VR・AR・MRアプリケーション制作（実物大の街と恐竜）",
+    "url": "https://t-s-d.jp/company-profile/",
+    "pass": 3
+   },
+   {
+    "quote": "●医療機器メーカー様/製品紹介映像CGパート制作",
+    "url": "https://t-s-d.jp/company-profile/",
+    "pass": 3
+   },
+   {
+    "quote": "●大阪府歯科医師会/歯周病予防啓発映像制作",
+    "url": "https://t-s-d.jp/company-profile/",
+    "pass": 3
+   },
+   {
+    "quote": "●大阪市立総合医療センター様/院内技術紹介印刷用テクニカルイラスト制作",
+    "url": "https://t-s-d.jp/company-profile/",
+    "pass": 3
+   },
+   {
+    "quote": "■ 宇宙開発協同組合SOHLA ■ 大阪市立総合医療センター ■ 大阪公立大学大学院",
+    "url": "https://t-s-d.jp/company-profile/",
+    "pass": 3
+   },
+   {
+    "quote": "■ 株式会社 松屋（松屋銀座） ■ MIST学会（MIST学会医療機器委員会）■ 株式会社 村田制作所 ■ 株式会社 未来新社",
+    "url": "https://t-s-d.jp/company-profile/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "当社はお客様より受注した製品を、お客様の要求事項を満足するように作ります",
+    "url": "http://www.tsdc.co.jp/about/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社はお客様より受注した製品を、お客様の要求事項を満足するように作ります",
+    "url": "http://tsdc.co.jp/about/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "●製造業様/製品紹介3DCG映像制作",
+    "url": "https://t-s-d.jp/company-profile/",
+    "pass": 3
+   },
+   {
+    "quote": "●医療機器メーカー様/製品紹介映像CGパート制作",
+    "url": "https://t-s-d.jp/company-profile/",
+    "pass": 3
+   },
+   {
+    "quote": "/製品紹介印刷用3DCG素材制作",
+    "url": "https://t-s-d.jp/company-profile/",
+    "pass": 3
+   },
+   {
+    "quote": "●家電メーカー様/ベーカリマシン（海外向け製品）PR用CG制作",
+    "url": "https://t-s-d.jp/company-profile/",
+    "pass": 3
+   },
+   {
+    "quote": "●家電メーカー様/加熱水蒸気オーブンレンジ（海外向け製品）PR用CG制作",
+    "url": "https://t-s-d.jp/company-profile/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "産業機械向け少量多品種生産を得意としています",
+    "url": "http://www.tsdc.co.jp/business/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "民生品、自動車向けのワイヤーハーネスの製造では自動化が進んできていますが、産業機械向けは少量多品種という事もあり現在においても人手による作業が大部分を占めています",
+    "url": "http://www.tsdc.co.jp/business/index.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要｜株式会社TSD — About “TSD” 会社概要 会社名 株式会社TSD 設立 1996年（平成8年）2月 資本金 1000万円 従業員数 224名（社員：142名 パート：22名 派遣従業員：60名） 事業内容 ワイヤーハーネスの製造 各種電気制御盤の組立及び調整検査 プリント基板実装 主要取引先",
+    "url": "http://tsdc.co.jp/about/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社TSD — 会社概要 About“TSD” 半導体製造装置のワイヤーハーネス設計・製造及びプリント基板の実装、各種制御装置の組立配線・調整検査を主に事業展開を進めております。",
+    "url": "http://tsdc.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要・アクセス | Techno Support Design情報開示｜株式会社TSD - tsdc.co.jp株式会社TSD 事業紹介 TSD | イプロスものづくりTSDトレーディング株式会社｜会社概要 — MISSION・使命 人と人、人ともの、人と社会のコミュニケーションの問題をデザインとテクノロジーで解決する実績を積み重ねどのような時代にも対応可能なソリューションを蓄積し、何時にも最適なクリエィティブを安定供給いたします。 VISION・未来 デザインとテクノロジーで創造するクリエ ... 企業の社会的責任 私たちTSDはものづくりの会社ではありますが、 「社会」や「環境」と共存し、その中で社会的責任を果たしていく存在でもあります。 TSDでは以下の取り組みを継続的に行うことで、よりよい社会の実現を目指してまいります。 株式会社TSD（ティー・エス・ディー）は、産業設備等のワ",
+    "url": "https://t-s-d.jp/company-profile/",
+    "pass": 3
+   },
+   {
+    "quote": "情報開示｜株式会社TSD - tsdc.co.jp — 企業の社会的責任 私たちTSDはものづくりの会社ではありますが、 「社会」や「環境」と共存し、その中で社会的責任を果たしていく存在でもあります。 TSDでは以下の取り組みを継続的に行うことで、よりよい社会の実現を目指してまいります。",
+    "url": "http://tsdc.co.jp/informationdisclosure/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社TSD 事業紹介 TSD | イプロスものづくり — 株式会社TSD（ティー・エス・ディー）は、産業設備等のワイヤーハーネス専門の製造・販売会社として、平成8年4月に操業を開始いたしました。 お客様からの要求事項に対して、迅速・丁寧な製品を供給し、品質・納期・価格で高い評価を頂いております。",
+    "url": "https://mono.ipros.com/product/detail/2000180689/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - tsd-50.com — 弊社へのお問い合わせは、お電話もしくは下記のフォームから送信してください。 電話でのお問い合わせ 代表直通：090-3085-0232 メールでのお問い合わせ 下記メールフォームに必要事項を入力し、送信してください。",
+    "url": "https://tsd-50.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社TSD — 以下のフォームに必要事項と内容を入力し、送信ください。 ※お問い合わせについては、返答に数日かかる場合がございます。 お急ぎの場合や、お問い合わせフォームが動作しない場合は、恐れ入りますがお電話にてお問い合わせください。",
+    "url": "http://www.tsdc.co.jp/contact/index.php",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社TSDエンジニアリング — 株式会社TSDエンジニアリングのお問い合わせです。 株式会社TSDエンジニアリングは、木質構造物の構造設計及び木質構造に関する技術サポート及び工法開発を行っています。 木造建築の構造設計や工法開発を通じて、持続可能な社会を、構造技術で支えます。",
+    "url": "https://tsd-eng.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - ja.hi-tsd.com — すぐにお問い合わせください！ 電子メール： desn.aire@gmail.com モバイル：+86 188 1899 5566 ギニアパートナー：00224-621117090 追加：1002-F9、10階、青海ビル、No。 7043Beihuan Road、Kangxin Community、Lianhua Street、Futian District、Shenzhen お問い合わせください 私たちとしゃべる",
+    "url": "https://ja.hi-tsd.com/contact-us.html",
+    "pass": 3
+   },
+   {
+    "quote": "TSDに連絡 | 世界をリードするインテリジェントディスプレイソリュー... — 本日すぐにTSDの専門エンジニアリングチームおよびサポートチームへお問い合わせください。 24時間365日対応、グローバルサービス（50カ国以上）、およびエンドツーエンドのOEM／ODMディスプレイソリューション支援を提供しています。",
+    "url": "https://www.lcdlcm.com/ja/contact-us",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "弊社へのお問い合わせは、お電話もしくは下記のフォームから送信してください",
+    "url": "https://tsd-50.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "下記メールフォームに必要事項を入力し、送信してください",
+    "url": "https://tsd-50.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "メールフォームの「お問い合わせ内容」の項目に、ご要望などをご入力ください",
+    "url": "https://tsd-50.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ内容を確認後、担当者より折り返しご連絡いたします",
+    "url": "https://tsd-50.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "数日経っても折り返しがない場合、システムの不具合によりお問い合わせメールが正常に届いていない可能性がございます",
+    "url": "https://tsd-50.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社TSDエンジニアリング",
+    "url": "https://tsd-eng.com/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "しゃべるtsd｜fmGIG TOKYO渋谷ステーション｜note Nov 11, 2026 · このマガジンは毎週水曜日23:30からfmGIG Cチャンネルにて放送している「しゃべるtsd」のアーカイブマガジンです。",
+    "url": "https://note.com/fmgig_tokyo/m/m6c5c6115fea1",
+    "pass": 3
+   },
+   {
+    "quote": "Tetris: My Personal Way of Memorizing Perfect Clears for Lime ... Tetris: My Personal Way of Memorizing Perfect Clears for Lime DPC / TSD DPC",
+    "url": "https://note.com/wehqi/n/nb87274d30a3d?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "このマガジンは毎週水曜日23:30からfmGIG Cチャンネルにて放送している「しゃべるtsd」のアーカイブマガジンです。",
+    "url": "https://note.com/fmgig_tokyo/m/m6c5c6115fea1",
+    "pass": 3
+   },
+   {
+    "quote": "【しゃべるtsd】2026年11月25日 第64回放送",
+    "url": "https://note.com/fmgig_tokyo/m/m6c5c6115fea1",
+    "pass": 3
+   },
+   {
+    "quote": "【しゃべるtsd】2026年11月18日 第63回放送",
+    "url": "https://note.com/fmgig_tokyo/m/m6c5c6115fea1",
+    "pass": 3
+   },
+   {
+    "quote": "【しゃべるtsd】2026年11月11日 第62回放送",
+    "url": "https://note.com/fmgig_tokyo/m/m6c5c6115fea1",
+    "pass": 3
+   },
+   {
+    "quote": "【しゃべるtsd】2026年11月4日 第61回放送",
+    "url": "https://note.com/fmgig_tokyo/m/m6c5c6115fea1",
+    "pass": 3
+   },
+   {
+    "quote": "Tetris: My Personal Way of Memorizing Perfect Clears for Lime DPC / TSD DPC｜wehqi",
+    "url": "https://note.com/wehqi/n/nb87274d30a3d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Tetris: My Personal Way of Memorizing Perfect Clears for Lime DPC / TSD DPC",
+    "url": "https://note.com/wehqi/n/nb87274d30a3d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I saw someone struggling with this, so I decided to write it down in a note.",
+    "url": "https://note.com/wehqi/n/nb87274d30a3d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This is knowledge acquired back when major DPCs didn't have names,",
+    "url": "https://note.com/wehqi/n/nb87274d30a3d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "in the era before Truck and JB rose to prominence",
+    "url": "https://note.com/wehqi/n/nb87274d30a3d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ", so I think... it holds a fair amount of reliability.",
+    "url": "https://note.com/wehqi/n/nb87274d30a3d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Please keep in mind that these are just the setups I personally memorize and use when stacking; they aren't minimal solutions, and there are patterns where a PC is theoretically possible but cannot be achieved this way.",
+    "url": "https://note.com/wehqi/n/nb87274d30a3d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Basically, I decide how to build the remaining field by thinking about",
+    "url": "https://note.com/wehqi/n/nb87274d30a3d?hl=en",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "This is knowledge acquired back when major DPCs didn't have names,",
+    "url": "https://note.com/wehqi/n/nb87274d30a3d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ", so I think... it holds a fair amount of reliability.",
+    "url": "https://note.com/wehqi/n/nb87274d30a3d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "(In terms of required memorization, it's actually simpler than Lime or Truck, but I get the impression that a lot of people struggle with it, so I put it together in the same article.",
+    "url": "https://note.com/wehqi/n/nb87274d30a3d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This one is famous, huh? (ﾉ)`ω´(ヾ)",
+    "url": "https://note.com/wehqi/n/nb87274d30a3d?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "We Are TSD (@TSD_Main) / X @ TSD_Main and New Mexico School for the Deaf issued a joint statement following an incident at TSD’s Homecoming football game. Both schools expressed regret, emphasized sportsmanship and respect, and are reviewing the matter to prevent future issues. #DeafEducation",
+    "url": "https://x.com/TSD_Main",
+    "pass": 3
+   },
+   {
+    "quote": "TSD Mobility Solutions (@TSD_Rental) / X Car Rental Software | Dealership Software. TSD powers dealerships, OEMs, auto groups & rental companies. 16K+ customers. Telematics, tolls, fuel, & fleet mgmt.",
+    "url": "https://x.com/tsd_rental",
+    "pass": 3
+   },
+   {
+    "quote": "TSD Inc. (@TSDLean) / Posts / X TSD Inc. (@TSDLean) - Posts - We provide consulting, coaching & training services to enable your organization to meet it's strateg... | X (formerly Twitter)",
+    "url": "https://x.com/TSDLean",
+    "pass": 3
+   },
+   {
+    "quote": "TSD Group (@GroupTSD) / Posts / X TSD Group (@GroupTSD) - Posts - A group of companies with an IT focus specialized in #softwaredevelopment and #IToutsourcing ser... | X (formerly Twitter)",
+    "url": "https://x.com/GroupTSD",
+    "pass": 3
+   },
+   {
+    "quote": "Tsd (@Tsd73x) / X Feb 8, 2026 · 【速報】イーロン・マスク率いるNeuralink、完全失明した人の視力を回復させる技術を発表 ・第2号製品の名称は「Blindsight」 ・生まれつき目が見えない人にも視覚を提供できるという ・マスク氏によると技術開発は完了し、規制当局の承認待ち 1 422 Tsd @Tsd73x ...",
+    "url": "https://x.com/Tsd73x",
+    "pass": 3
+   },
+   {
+    "quote": "Tsd on X: \"ワタシね、どこから来た方かは存じませんが、そちらの方々... Oct 25, 2026 · Tsd on X: \"ワタシね、どこから来た方かは存じませんが、そちらの方々にお店の商品を好き勝手させないで、店のオーナーも生命財産を守る行為をされたらいい、日本でもそれは認められますよ。 と以前投稿しましたら某SNS大手さんから警告来ましたの。",
+    "url": "https://x.com/Tsd73x/status/2114319235967308085",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "TSD Global - LinkedIn TSD Global Telecommunications Indianapolis, Indiana 2,928 followers 30+ years as experts in customer experience, sales, technology, quality, and dependability.",
+    "url": "https://www.linkedin.com/company/tsd-global",
+    "pass": 3
+   },
+   {
+    "quote": "Technology & Security Developments | LinkedIn TSD - Technology and Security Developments - es un proveedor de referencia mundial en sistemas innovadores de Defensa y Seguridad. Con alta capacidad técnica para desarrollar soluciones de ...",
+    "url": "https://www.linkedin.com/company/tsdinternational",
+    "pass": 3
+   },
+   {
+    "quote": "TSD Global | LinkedIn TSD Global | 2,929 (na) tagasubaybay sa LinkedIn. 30+ years as experts in customer experience, sales, technology, quality, and dependability. | TeleServices Direct has been rebranded as TSD Global. The company was established in 1989 as a direct marketing company. Today, TSD Global is a leading international BPO providing customer care, inside sales and back office support to",
+    "url": "https://ph.linkedin.com/company/tsd-global",
+    "pass": 3
+   },
+   {
+    "quote": "Executive - TSD at Piramal Pharma Ltd — Kohir, Telangana ... Apply for Executive - TSD at Piramal Pharma Ltd in Kohir, Telangana, India. Full-time Mid-Senior level role. See responsibilities, qualifications, and similar jobs on LinkedIn.",
+    "url": "https://in.linkedin.com/jobs/view/executive-tsd-at-piramal-pharma-ltd-4488295387",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Truck Source Diesel & Off-Road | San Antonio TX - FacebookTSD - FacebookLog Into FacebookFacebook - log in or sign upTSD Global | Indianapolis IN - FacebookFacebookTSD Group - Facebook Nov 12, 2026 · Truck Source Diesel & Off-Road, San Antonio. 23,835 followers · 79 talking about this · 581 were here. Repair, maintenance, performance, and off-road. From minor repairs to major custom builds, TSD...",
+    "url": "https://www.facebook.com/TruckSource/",
+    "pass": 3
+   },
+   {
+    "quote": "TSD - Facebook Nov 12, 2026 · TSD. 6,361 followers · 15 talking about this. Una Organización deportiva que provee el desarrollo de nuestro jóvenes y niños con un equipo de",
+    "url": "https://www.facebook.com/p/TSD-100063772914415/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.tsdc.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tsdc.co.jp/about/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tsdc.co.jp/business/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://tsdc.co.jp/about/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://tsdc.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://t-s-d.jp/company-profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tsd-50.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tsd-eng.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/fmgig_tokyo/m/m6c5c6115fea1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/wehqi/n/nb87274d30a3d?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/TSD_Main",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/tsd_rental",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/TSDLean",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/GroupTSD",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/tsd-global",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/tsdinternational",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ph.linkedin.com/company/tsd-global",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/jobs/view/executive-tsd-at-piramal-pharma-ltd-4488295387",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TruckSource/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/TSD-100063772914415/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Tsd73x",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Tsd73x/status/2114319235967308085",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "TSD 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "TSD 会社概要 事業内容",
+   "results": [
+    "http://tsdc.co.jp/about/index.html",
+    "http://tsdc.co.jp/",
+    "https://t-s-d.jp/company-profile/",
+    "http://tsdc.co.jp/informationdisclosure/index.html",
+    "https://mono.ipros.com/product/detail/2000180689/",
+    "https://tsd-trading.co.jp/company.html",
+    "http://www.tsdc.co.jp/business/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TSD お問い合わせ メール",
+   "results": [
+    "https://tsd-50.com/contact",
+    "http://www.tsdc.co.jp/contact/index.php",
+    "https://tsd-eng.com/contact/",
+    "https://ja.hi-tsd.com/contact-us.html",
+    "https://www.lcdlcm.com/ja/contact-us",
+    "https://www.tsd.gunma-u.ac.jp/inquiry/",
+    "http://tsd-hoken2025.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com TSD",
+   "results": [
+    "https://note.com/fmgig_tokyo/m/m6c5c6115fea1",
+    "https://note.com/tsd_349",
+    "https://note.com/wehqi/n/nb87274d30a3d?hl=en",
+    "https://note.com/tsd_349/n/ndc697cb8c039",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/tsd7/n/n353b4743951a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com TSD",
+   "results": [
+    "https://x.com/TSD_Main",
+    "https://x.com/tsd_rental",
+    "https://x.com/TSDLean",
+    "https://x.com/GroupTSD",
+    "https://x.com/tsdlogistics",
+    "https://x.com/TSD_CirclEyes",
+    "https://help.x.com/en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com TSD",
+   "results": [
+    "https://www.linkedin.com/company/tsd-global",
+    "https://www.linkedin.com/company/tsdinternational",
+    "https://ph.linkedin.com/company/tsd-global",
+    "https://in.linkedin.com/jobs/view/executive-tsd-at-piramal-pharma-ltd-4488295387",
+    "https://in.linkedin.com/jobs/view/chief-manager-tsd-at-piramal-pharma-ltd-4488909221",
+    "https://gy.linkedin.com/company/tsdlal",
+    "https://cn.linkedin.com/jobs/view/tsd-manager-hpc-sea-at-arxada-4480396279"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com TSD",
+   "results": [
+    "https://www.facebook.com/TruckSource/",
+    "https://www.facebook.com/p/TSD-100063772914415/",
+    "https://secure.facebook.com/login/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/TSDGlobalOfficial/",
+    "https://www.facebook.com/TSDGroup/",
+    "https://www.facebook.com/TSDGlobalPH/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TSD note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sanshita_note/n/n06e080c63da4",
+    "https://note.com/sadaaki",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TSD X 投稿",
+   "results": [
+    "https://x.com/Tsd73x",
+    "https://x.com/Tsd73x/status/2114319235967308085",
+    "https://www.youtube.com/@Tsd__x",
+    "https://www.instagram.com/tsd.x/",
+    "https://www.tiktok.com/@tsd.x",
+    "https://www.instagram.com/tsd_x3/",
+    "https://tsd.fanbox.cc/posts?sort=newest"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部19頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部19頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部19頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部19頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部19頁・検索9回）"
+ }
+}

@@ -1,0 +1,909 @@
+{
+ "name": "株式会社呉匠",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:58:49.925928+00:00",
+ "official_url": "http://kuresho.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役社長",
+    "value": "角 彩香",
+    "url": "https://kuresho.com/company",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "21名",
+    "url": "https://kuresho.com/company",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒737-2212　広島県江田島市大柿町大君1462-6",
+    "url": "https://kuresho.com/company",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "日本 広島県 江田島市 [地図を見る] 担当者 角　秀司",
+    "url": "https://ja.nc-net.or.jp/company/91777/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "● 金属・樹脂の切削加工、試作部品の製作 ● 曲げ型・検査治具・装置の設計・製作",
+    "url": "https://kuresho.com/company",
+    "pass": 1
+   },
+   {
+    "label": "主な取扱品目",
+    "value": "半導体製造設備 航空宇宙精密部品 エネルギー・プラント設備部品 検査装置、検査治工具 医療機器 工作機械",
+    "url": "https://kuresho.com/company",
+    "pass": 1
+   },
+   {
+    "label": "業務内容",
+    "value": "受注製品の設計・製作・製造新商品の企画・開発",
+    "url": "https://kuresho.com/recruit",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "株式会社IHI 株式会社北川鉄工所 株式会社サタケ 住友金属鉱山株式会社 住友重機械イオンテクノロジー株式会社 住友重機械工業株式会社 中国化薬株式会社 株式会社ディスコ 株式会社ニッポーシルバービルト事業所 三國重工業株式会社 三菱重工業株式会社 （あいうえお順） マツダ一次サプライヤー5社 他、250社以上",
+    "url": "https://kuresho.com/company",
+    "pass": 1
+   },
+   {
+    "label": "主要取引先",
+    "value": "自動車ドアメーカー 各種工作機械メーカー 各種搬送機メーカー 原発廃炉ロボット関係メーカー",
+    "url": "https://ja.nc-net.or.jp/company/91777/",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "年間売上高",
+    "value": "28,000 万円 エミダス会員番号 91777",
+    "url": "https://ja.nc-net.or.jp/company/91777/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "難作材加工 インコネル ハステロイ チタン",
+    "url": "https://kuresho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "●材質： SUS304（SCM440も実績あり）",
+    "url": "https://kuresho.com/works",
+    "pass": 1
+   },
+   {
+    "quote": "●材質： A7075",
+    "url": "https://kuresho.com/works",
+    "pass": 1
+   },
+   {
+    "quote": "●材質：SKD11",
+    "url": "https://kuresho.com/works",
+    "pass": 1
+   },
+   {
+    "quote": "●材質： C1020 無酸素銅",
+    "url": "https://kuresho.com/works",
+    "pass": 1
+   },
+   {
+    "quote": "●材質：SKD11 HRC60",
+    "url": "https://kuresho.com/works",
+    "pass": 1
+   },
+   {
+    "quote": "● 金属・樹脂の切削加工、試作部品の製作",
+    "url": "https://kuresho.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "難作材加工 インコネル ハステロイ チタン｜広島県呉市で試作部品、鉄工加工、精密部品加工、金型、真空部品のことなら株式会社 呉匠にお任せ！",
+    "url": "https://kuresho.com/blog/%E9%9B%A3%E4%BD%9C%E6%9D%90%E5%8A%A0%E5%B7%A5%E3%80%80%E3%82%A4%E3%83%B3%E3%82%B3%E3%83%8D%E3%83%AB%E3%80%80%E3%83%8F%E3%82%B9%E3%83%86%E3%83%AD%E3%82%A4%E3%80%80%E3%83%81%E3%82%BF%E3%83%B3.html",
+    "pass": 1
+   },
+   {
+    "quote": "難作材加工 インコネル ハステロイ チタン",
+    "url": "https://kuresho.com/blog/%E9%9B%A3%E4%BD%9C%E6%9D%90%E5%8A%A0%E5%B7%A5%E3%80%80%E3%82%A4%E3%83%B3%E3%82%B3%E3%83%8D%E3%83%AB%E3%80%80%E3%83%8F%E3%82%B9%E3%83%86%E3%83%AD%E3%82%A4%E3%80%80%E3%83%81%E3%82%BF%E3%83%B3.html",
+    "pass": 1
+   },
+   {
+    "quote": "＞難作材加工 インコネル ハステロイ チタン",
+    "url": "https://kuresho.com/blog/%E9%9B%A3%E4%BD%9C%E6%9D%90%E5%8A%A0%E5%B7%A5%E3%80%80%E3%82%A4%E3%83%B3%E3%82%B3%E3%83%8D%E3%83%AB%E3%80%80%E3%83%8F%E3%82%B9%E3%83%86%E3%83%AD%E3%82%A4%E3%80%80%E3%83%81%E3%82%BF%E3%83%B3.html",
+    "pass": 1
+   },
+   {
+    "quote": "難作材と言えば何を想像しますか？弊社ではインコネル ハステロイなどの耐熱金属 チタンなどの合金などでしょうか",
+    "url": "https://kuresho.com/blog/%E9%9B%A3%E4%BD%9C%E6%9D%90%E5%8A%A0%E5%B7%A5%E3%80%80%E3%82%A4%E3%83%B3%E3%82%B3%E3%83%8D%E3%83%AB%E3%80%80%E3%83%8F%E3%82%B9%E3%83%86%E3%83%AD%E3%82%A4%E3%80%80%E3%83%81%E3%82%BF%E3%83%B3.html",
+    "pass": 1
+   },
+   {
+    "quote": "⑤豊富な材種に対応・・・鉄、ステンレス、アルミは勿論、銅、真鍮等の色物、対応したがらない業者さんの多い鋳物、チタン、インコネル、ハステロイ等の難削材、HRC60焼き入れ後の仕上げ加工など多くの材質に対応可能です！",
+    "url": "https://ja.nc-net.or.jp/company/91777/",
+    "pass": 3
+   },
+   {
+    "quote": "○金属・樹脂の切削加工、試作部品の製作",
+    "url": "https://mono.ipros.com/company/detail/2045629/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "広島県呉市で試作部品、鉄工加工、精密部品加工、金型、真空部品のことなら株式会社 呉匠にお任せ！",
+    "url": "https://kuresho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "加工事業｜広島県呉市で試作部品、鉄工加工、精密部品加工、金型、真空部品のことなら株式会社 呉匠にお任せ！",
+    "url": "https://kuresho.com/works",
+    "pass": 1
+   },
+   {
+    "quote": "広島県呉市で試作部品、鉄工加工、精密部品加工、金型、真空部品のことなら株式会社 呉匠にお任せ！",
+    "url": "https://kuresho.com/works",
+    "pass": 1
+   },
+   {
+    "quote": "自動車試作部品、検査具、産業用ロボット部品、大学・防衛関係のオーダー部品、真空部品、クランプ部品、治具など技術力に裏付けされた提案力と確かな品質で、多様なニーズにお応えします",
+    "url": "https://kuresho.com/works",
+    "pass": 1
+   },
+   {
+    "quote": "このような体制により単品加工、特急への対応が可能となっています",
+    "url": "https://kuresho.com/works",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要｜広島県呉市で試作部品、鉄工加工、精密部品加工、金型、真空部品のことなら株式会社 呉匠にお任せ！",
+    "url": "https://kuresho.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "広島県呉市で試作部品、鉄工加工、精密部品加工、金型、真空部品のことなら株式会社 呉匠にお任せ！",
+    "url": "https://kuresho.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "冷暖房完備の新工場「江田島工場」に製造拠点を移し、「世界の試作工場」に向けてスタートを切り、現在に至ります",
+    "url": "https://kuresho.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "試作部品の発注など誰もが要件を決めるのに戸惑うものです",
+    "url": "https://kuresho.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "それらは、呉匠が今日までに手掛けてきた、自動車駆動部の試作部品の製作、検査具・冶具・装置の設計製作、精密部品加工、金型、真空部品、電極の製作、製造設備の保守部品など多種多様な実績に裏づけされています",
+    "url": "https://kuresho.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "● 金属・樹脂の切削加工、試作部品の製作",
+    "url": "https://kuresho.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "難作材加工 インコネル ハステロイ チタン｜広島県呉市で試作部品、鉄工加工、精密部品加工、金型、真空部品のことなら株式会社 呉匠にお任せ！",
+    "url": "https://kuresho.com/blog/%E9%9B%A3%E4%BD%9C%E6%9D%90%E5%8A%A0%E5%B7%A5%E3%80%80%E3%82%A4%E3%83%B3%E3%82%B3%E3%83%8D%E3%83%AB%E3%80%80%E3%83%8F%E3%82%B9%E3%83%86%E3%83%AD%E3%82%A4%E3%80%80%E3%83%81%E3%82%BF%E3%83%B3.html",
+    "pass": 1
+   },
+   {
+    "quote": "広島県呉市で試作部品、鉄工加工、精密部品加工、金型、真空部品のことなら株式会社 呉匠にお任せ！",
+    "url": "https://kuresho.com/blog/%E9%9B%A3%E4%BD%9C%E6%9D%90%E5%8A%A0%E5%B7%A5%E3%80%80%E3%82%A4%E3%83%B3%E3%82%B3%E3%83%8D%E3%83%AB%E3%80%80%E3%83%8F%E3%82%B9%E3%83%86%E3%83%AD%E3%82%A4%E3%80%80%E3%83%81%E3%82%BF%E3%83%B3.html",
+    "pass": 1
+   },
+   {
+    "quote": "製造設備｜広島県呉市で試作部品、鉄工加工、精密部品加工、金型、真空部品のことなら株式会社 呉匠にお任せ！",
+    "url": "https://kuresho.com/machine",
+    "pass": 1
+   },
+   {
+    "quote": "広島県呉市で試作部品、鉄工加工、精密部品加工、金型、真空部品のことなら株式会社 呉匠にお任せ！",
+    "url": "https://kuresho.com/machine",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報｜広島県呉市で試作部品、鉄工加工、精密部品加工、金型、真空部品のことなら株式会社 呉匠にお任せ！",
+    "url": "https://kuresho.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "広島県呉市で試作部品、鉄工加工、精密部品加工、金型、真空部品のことなら株式会社 呉匠にお任せ！",
+    "url": "https://kuresho.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "-世界シェアの試作工場 ia ミン < By",
+    "url": "https://kuresho.com/wp-content/uploads/sites/23/MITS-manga.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "A5052 単品少ロット 五軸加工ブラ…",
+    "url": "https://ja.nc-net.or.jp/company/91777/product/",
+    "pass": 3
+   },
+   {
+    "quote": "1個（単品）",
+    "url": "https://ja.nc-net.or.jp/company/91777/product/",
+    "pass": 3
+   },
+   {
+    "quote": "A5052 単品少ロット 五軸加工ブラケット 広島県 短納期",
+    "url": "https://ja.nc-net.or.jp/company/91777/",
+    "pass": 3
+   },
+   {
+    "quote": "A5052 単品少ロット...",
+    "url": "https://ja.nc-net.or.jp/company/91777/",
+    "pass": 3
+   },
+   {
+    "quote": "（ 試作開発・少量生産 / ＮＣ機械加工 ）",
+    "url": "https://ja.nc-net.or.jp/company/91777/",
+    "pass": 3
+   },
+   {
+    "quote": "機械加工／小ロット（1個から）対応",
+    "url": "https://ja.nc-net.or.jp/company/91777/",
+    "pass": 3
+   },
+   {
+    "quote": "射出成型機スクリュー、ケーシング、自動車試作部品、生産設備、検査用治具設計製作、半導体製造設備部品、航空機部品、医療機器部品、食品製造梱包機器部品、真空部品、防衛関連",
+    "url": "https://ja.nc-net.or.jp/company/91777/",
+    "pass": 3
+   },
+   {
+    "quote": "「世界の試作工場になるモノつくり集団」 これが呉匠のコンセプトです",
+    "url": "https://ja.nc-net.or.jp/company/91777/",
+    "pass": 3
+   },
+   {
+    "quote": "この度、冷暖房完備の新工場「江田島工場」に製造拠点を移し、「世界の試作工場」に向けスタートしました",
+    "url": "https://ja.nc-net.or.jp/company/91777/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車の駆動部品の試作や、企業の製造設備部品、医療器具部品、大学の研究開発に必要な部品に至る幅広い分野の精密部品を提供しています",
+    "url": "https://mono.ipros.com/company/detail/2045629/",
+    "pass": 3
+   },
+   {
+    "quote": "特に試作部品の発注などは、発注者の求める物が見えているようで、見えていません",
+    "url": "https://mono.ipros.com/company/detail/2045629/",
+    "pass": 3
+   },
+   {
+    "quote": "さらに技術革新に力を注ぎ、「世界の試作工場になるモノづくり集団」をコンセプトに進化して行きます",
+    "url": "https://mono.ipros.com/company/detail/2045629/",
+    "pass": 3
+   },
+   {
+    "quote": "○金属・樹脂の切削加工、試作部品の製作",
+    "url": "https://mono.ipros.com/company/detail/2045629/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "広島県呉市で試作部品、鉄工加工、精密部品加工、金型、真空部品のことなら株式会社 呉匠にお任せ！",
+    "url": "https://kuresho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "加工事業｜広島県呉市で試作部品、鉄工加工、精密部品加工、金型、真空部品のことなら株式会社 呉匠にお任せ！",
+    "url": "https://kuresho.com/works",
+    "pass": 1
+   },
+   {
+    "quote": "広島県呉市で試作部品、鉄工加工、精密部品加工、金型、真空部品のことなら株式会社 呉匠にお任せ！",
+    "url": "https://kuresho.com/works",
+    "pass": 1
+   },
+   {
+    "quote": "自動車試作部品、検査具、産業用ロボット部品、大学・防衛関係のオーダー部品、真空部品、クランプ部品、治具など技術力に裏付けされた提案力と確かな品質で、多様なニーズにお応えします",
+    "url": "https://kuresho.com/works",
+    "pass": 1
+   },
+   {
+    "quote": "5軸加工機による金型加工サンプル",
+    "url": "https://kuresho.com/works",
+    "pass": 1
+   },
+   {
+    "quote": "最新のドイツ製5軸加工機とワールドスタンダードのＣＡＤＣＡＭで複雑形状から超精密金型、インペラ、スクリューあらゆる加工物を提供します",
+    "url": "https://kuresho.com/works",
+    "pass": 1
+   },
+   {
+    "quote": "DMU 65 monoBLOCKは航空宇宙、エネルギー、医療部品、自動車など、多用なワーク対応を可能にした同時5軸加工機",
+    "url": "https://kuresho.com/works",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要｜広島県呉市で試作部品、鉄工加工、精密部品加工、金型、真空部品のことなら株式会社 呉匠にお任せ！",
+    "url": "https://kuresho.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "広島県呉市で試作部品、鉄工加工、精密部品加工、金型、真空部品のことなら株式会社 呉匠にお任せ！",
+    "url": "https://kuresho.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "それらは、呉匠が今日までに手掛けてきた、自動車駆動部の試作部品の製作、検査具・冶具・装置の設計製作、精密部品加工、金型、真空部品、電極の製作、製造設備の保守部品など多種多様な実績に裏づけされています",
+    "url": "https://kuresho.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "難作材加工 インコネル ハステロイ チタン｜広島県呉市で試作部品、鉄工加工、精密部品加工、金型、真空部品のことなら株式会社 呉匠にお任せ！",
+    "url": "https://kuresho.com/blog/%E9%9B%A3%E4%BD%9C%E6%9D%90%E5%8A%A0%E5%B7%A5%E3%80%80%E3%82%A4%E3%83%B3%E3%82%B3%E3%83%8D%E3%83%AB%E3%80%80%E3%83%8F%E3%82%B9%E3%83%86%E3%83%AD%E3%82%A4%E3%80%80%E3%83%81%E3%82%BF%E3%83%B3.html",
+    "pass": 1
+   },
+   {
+    "quote": "広島県呉市で試作部品、鉄工加工、精密部品加工、金型、真空部品のことなら株式会社 呉匠にお任せ！",
+    "url": "https://kuresho.com/blog/%E9%9B%A3%E4%BD%9C%E6%9D%90%E5%8A%A0%E5%B7%A5%E3%80%80%E3%82%A4%E3%83%B3%E3%82%B3%E3%83%8D%E3%83%AB%E3%80%80%E3%83%8F%E3%82%B9%E3%83%86%E3%83%AD%E3%82%A4%E3%80%80%E3%83%81%E3%82%BF%E3%83%B3.html",
+    "pass": 1
+   },
+   {
+    "quote": "製造設備｜広島県呉市で試作部品、鉄工加工、精密部品加工、金型、真空部品のことなら株式会社 呉匠にお任せ！",
+    "url": "https://kuresho.com/machine",
+    "pass": 1
+   },
+   {
+    "quote": "広島県呉市で試作部品、鉄工加工、精密部品加工、金型、真空部品のことなら株式会社 呉匠にお任せ！",
+    "url": "https://kuresho.com/machine",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報｜広島県呉市で試作部品、鉄工加工、精密部品加工、金型、真空部品のことなら株式会社 呉匠にお任せ！",
+    "url": "https://kuresho.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "広島県呉市で試作部品、鉄工加工、精密部品加工、金型、真空部品のことなら株式会社 呉匠にお任せ！",
+    "url": "https://kuresho.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "自動車関連(8)",
+    "url": "https://ja.nc-net.or.jp/company/91777/product/",
+    "pass": 3
+   },
+   {
+    "quote": "SKD11 パイプ曲げ金型 3Dマシニング…",
+    "url": "https://ja.nc-net.or.jp/company/91777/product/",
+    "pass": 3
+   },
+   {
+    "quote": "A5052 単品少ロット 五軸加工ブラケット 広島県 短納期",
+    "url": "https://ja.nc-net.or.jp/company/91777/",
+    "pass": 3
+   },
+   {
+    "quote": "射出成型機スクリュー、ケーシング、自動車試作部品、生産設備、検査用治具設計製作、半導体製造設備部品、航空機部品、医療機器部品、食品製造梱包機器部品、真空部品、防衛関連",
+    "url": "https://ja.nc-net.or.jp/company/91777/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車の駆動部品の試作や、企業の製造設備部品、医療器具部品、大学の研究開発に必要な部品に至る幅広い分野の精密部品を提供しています",
+    "url": "https://mono.ipros.com/company/detail/2045629/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "呉匠では、新規ソフトウェア「5軸加工向けCADCAM_HYPERMILL」を導入いたしました",
+    "url": "https://kuresho.com/",
+    "pass": 1
+   },
+   {
+    "quote": "加工現場には「Mastercam」3台、「hyperMILL」1台と3D CAD CAMがあり、加工者が3DモデルをCAMに読み込み、加工プログラムを作ります",
+    "url": "https://kuresho.com/works",
+    "pass": 1
+   },
+   {
+    "quote": "全世界で5軸加工対応CAMとして高い評価と実績を誇るhyperMILLを採用",
+    "url": "https://kuresho.com/works",
+    "pass": 1
+   },
+   {
+    "quote": "2次元加工、3次元加工はもちろん5軸加工〜複合加工まであらゆる加工に対応するCAMシステム",
+    "url": "https://kuresho.com/works",
+    "pass": 1
+   },
+   {
+    "quote": "１ ）3次元CAM,CAD",
+    "url": "https://kuresho.com/machine",
+    "pass": 1
+   },
+   {
+    "quote": "２ ）3次元CAM,CAD",
+    "url": "https://kuresho.com/machine",
+    "pass": 1
+   },
+   {
+    "quote": "ューAmS |] 上田上KJHihyS [AL",
+    "url": "https://kuresho.com/wp-content/uploads/sites/23/MITS-manga.pdf",
+    "pass": 2
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "複雑な形状の製品を品質を落とすことなく短納期での納入を実現",
+    "url": "https://kuresho.com/works",
+    "pass": 1
+   },
+   {
+    "quote": "受注製品の設計・製作・製造新商品の企画・開発",
+    "url": "https://kuresho.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "技術・製品 - 同時五軸加工・複雑加工なら、株式会社呉匠 広島県",
+    "url": "https://ja.nc-net.or.jp/company/91777/product/",
+    "pass": 3
+   },
+   {
+    "quote": "技術・製品情報(40)",
+    "url": "https://ja.nc-net.or.jp/company/91777/product/",
+    "pass": 3
+   },
+   {
+    "quote": "④提案力・・・年間およそ3,000点以上の製品を加工し続け蓄積された知識とノウハウで、より高機能な製品、コストダウンの提案も致します！",
+    "url": "https://ja.nc-net.or.jp/company/91777/",
+    "pass": 3
+   },
+   {
+    "quote": "製品、部品設計",
+    "url": "https://ja.nc-net.or.jp/company/91777/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2045629/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2045629/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・研究開発（建築・土木・プラント・設備）",
+    "url": "https://ja.nc-net.or.jp/company/91777/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "「早速面談希望です！」という気持ちを持って下さった方、メール、問い合わせフォームからいつでもご連絡ください",
+    "url": "https://kuresho.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ - 同時五軸加工・複雑加工なら、株式会社呉匠 広島県",
+    "url": "https://ja.nc-net.or.jp/company/91777/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/91777/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/91777/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/91777/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "技術・製品 - 同時五軸加工・複雑加工なら、株式会社呉匠 広島県 — マシニングセンタ、NC複合旋盤等を使い金属部品の試作・単品・小ロット加工をしております。 スクリュー、インペラ加工等同時五軸加工対応！ 鉄、ステンレス (SUS)、アルミは勿論、多種多様な素材にも対応実績豊富！",
+    "url": "https://ja.nc-net.or.jp/company/91777/product/",
+    "pass": 3
+   },
+   {
+    "quote": "同時五軸加工・複雑加工なら、株式会社呉匠 広島県 — マシニングセンタ、NC複合旋盤等を使い金属部品の試作・単品・小ロット加工をしております。 スクリュー、インペラ加工等同時五軸加工対応！ 鉄、ステンレス (SUS)、アルミは勿論、多種多様な素材にも対応実績豊富！",
+    "url": "https://ja.nc-net.or.jp/company/91777/",
+    "pass": 3
+   },
+   {
+    "quote": "呉匠 ホームページ : 呉匠の製品・サービス一覧｜イプロスものづくり — 呉匠の製品・サービス一覧｜イプロスものづくり マシニングセンタ、NC複合旋盤等を使い金属部品の試作・単品・小ロット加工をしております。 スクリュー、インペラ加工等同時五軸加工対応！",
+    "url": "https://moment.emanuelerighi.com/呉匠-ホームヘーシ-呉匠の製品・サーヒス一覧イ/",
+    "pass": 3
+   },
+   {
+    "quote": "広島県呉市で試作部品、鉄工加工、精密部品加工、金型、真空部品のこ... — 広島県呉市で試作部品、鉄工加工、精密部品加工、金型、真空部品のことなら株式会社 呉匠にお任せ！ 呉匠の事業 Technology movie 呉匠の製造設備 ブログ 難作材加工 インコネル ハステロイ チタン 難削材 インコネル ハステロイ チタン",
+    "url": "https://kuresho.com/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜広島県呉市で試作部品、鉄工加工、精密部品加工、金型、真... — これまで会社を築き上げてくださった皆様に、心より感謝申し上げます。 呉匠が大切にしてきたのは、これまで培ってきた技術を守るだけではなく、時代の変化に合わせて新しいことに挑戦し、技術を次の世代へ受け継いでいくことです。",
+    "url": "https://kuresho.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社呉匠（広島県）の会社概要・役員 | Compalyze — Aug 26, 2026 · 事業概要 株式会社呉匠は、広島県江田島市を拠点に、金属および樹脂の切削加工、試作部品の製作、曲げ型・検査治具・装置の設計・製作を主要事業とする精密機械加工メーカーです。",
+    "url": "https://compalyze.co.jp/company/5240002034703",
+    "pass": 3
+   },
+   {
+    "quote": "呉匠 | 企業情報 | イプロスものづくり — Feb 10, 2015 · 呉匠の会社概要 呉匠は匠の技術で人に喜んでもらえる本物の「モノづくり」を目指す会社です。 株式会社呉匠は、3次元キャド、キャムでプログラムを作成し、工作機械で特殊金属などを切削加工する精密部品製造を手掛けています。",
+    "url": "https://mono.ipros.com/company/detail/2045629/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社呉匠（広島県呉市） 概要 - 企業情報 — Oct 5, 2015 · 職業安定局（厚生労働省）が運営しており、事業者が許認可情報の公開や報告を行うために活用され、労働者派遣会社、転職支援会社といった人材サービス業を行う事業者について、信頼性や実績を確認しながら探すことができます。",
+    "url": "https://data-link-plus.com/jp/corporation/5240002034703",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 同時五軸加工・複雑加工なら、株式会社呉匠 広島県 — 当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします。 かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします。",
+    "url": "https://ja.nc-net.or.jp/company/91777/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 呉匠 (@wvktOPaaovJ40H2) / X なんとか重工（NHI）様 ありがとうございます。 株式会社呉匠では、精密部品加工 シャフト フランジ形状など マシニング 旋盤 複合旋盤 5軸加工機 ワイヤーカット 多彩な機械で加工します。 困りごとなどは是非ともご相談ください。",
+    "url": "https://x.com/wvktopaaovj40h2",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 呉匠 （人材募集中） (@hiroshima_5axis) / X 広島県江田 島市にある精密部品加工 株式会社 呉匠のアカウント 世界中に発信します！ 金型や精密部品加工 半導体製造設備など。 5軸複合旋盤や5軸MCなど最先端の加工機で精密部品を提供する技術集団です。",
+    "url": "https://x.com/hiroshima_5axis",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 呉匠 （人材募集中） on X: \"色んな会社さんが新機種として... 色んな会社さんが新機種として多連パレチェンを出していたけども、今の会社の問題点は多連では解決しないんだなと改めて思いました。 それだけでも成果です。明日から取りあえず報告と現場や経営層ともいろいろ話したいですね。 週明けからはインテさんがどうなることやら。",
+    "url": "https://x.com/hiroshima_5axis/status/2116849933869273456",
+    "pass": 3
+   },
+   {
+    "quote": "\"#呉匠\" - Results on X | Live Posts & Updates Results for \"#呉匠\" on X (Twitter). Find the latest posts, discussions, and updates about #呉匠. 19 results found.",
+    "url": "https://x.com/hashtag/呉匠",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 呉匠 （人材募集中） on X: \"@nantoke6 この機械は加工中にC... 3 days ago · @nantoke6 この機械は加工中にC軸が手前に回転する仕様なので加工中の視認性が正面から悪く右側から目視しながら操作できるように操作パネルは正面と右サイドに動きます。",
+    "url": "https://x.com/hiroshima_5axis/status/2126470394094010860",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 呉匠 （人材募集中） on X: \"@MACHINE_LEMON 小さな部品はこ... 4 days ago · 小さな部品はこの子にやってもらいます。 ありがとうございます！ 広島県江田 島市にある精密部品加工 株式会社呉匠のアカウント 世界中に発信します！ 金型や精密部品加工 半導体製造設備など。5軸複合旋盤や5軸MCなど ...",
+    "url": "https://x.com/hiroshima_5axis/status/2126455646757466144",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 呉匠 （人材募集中） on X: \"SUS304ブロック削り出し。 うち... Oct 21, 2026 · SUS304ブロック削り出し。 うちにしては大きなワークです。 半分以上キリコになります。 相変わらずこの機械強いです。 HSKA63なんだけも、かなりゴリゴリ行けます。",
+    "url": "https://x.com/hiroshima_5axis/status/2112858836029886564",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社呉匠 - Facebook Jan 4, 2021 · 終業前に少しずつラインを引き直したりしてます。 ... Tetsuya Kawahara 1 株式会社呉匠 Sep 25, 2020 AMEBLO.JP 『ワイヤーカット』",
+    "url": "https://www.facebook.com/people/株式会社呉匠/100063453708261/",
+    "pass": 3
+   },
+   {
+    "quote": "(株) 呉匠 - Facebook (株) 呉匠",
+    "url": "https://www.facebook.com/pages/株-呉匠/437432226299727/",
+    "pass": 3
+   },
+   {
+    "quote": "呉工業 株式会社 - Facebook月刊くれえばん - くれえばん6月号のゲンバ男子はオトコマエ （有）カ...呉支部青年部会（広島県中小企業家同友会） | 2班の班会活動報告 | Fa...呉匠のブログが更新されました。 - Npo法人中小企業ビジネスエンジン... Aug 2, 2026 · #呉工業 ＃kure #kure556 みなさんこんにちは！ KURE 5-56の新テレビCM「北斗の拳 開かない扉」篇が公開となりました！ 現在TOKYO MX、BS11、Prime Videoで放送・配信中の『北斗の拳-FIST OF THE NORTH STAR- 』に登場するおなじみのキャラクターたちを起用した CMです！ May 24, 2015 · くれえばん6月号のゲンバ男子はオトコマエ （有）カネイシ自動車 木場翔太さん、（株）呉匠 レ・トゥアン・ダットさん、（有）栄晃 加澤宏明",
+    "url": "https://www.facebook.com/kurekogyo/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://kuresho.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kuresho.com/works",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kuresho.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kuresho.com/blog/%E9%9B%A3%E4%BD%9C%E6%9D%90%E5%8A%A0%E5%B7%A5%E3%80%80%E3%82%A4%E3%83%B3%E3%82%B3%E3%83%8D%E3%83%AB%E3%80%80%E3%83%8F%E3%82%B9%E3%83%86%E3%83%AD%E3%82%A4%E3%80%80%E3%83%81%E3%82%BF%E3%83%B3.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kuresho.com/machine",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kuresho.com/recruit",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://kuresho.com/wp-content/uploads/sites/23/MITS-manga.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://kuresho.com/wp-content/uploads/sites/23/8656d7c5b3390dd6157c40e19f0043a2.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kuresho.com/wp-content/uploads/sites/23/e647b1226efa5e328352b386f16bd3ae.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://takumigura.com/trouble/small.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/91777/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/91777/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/5240002034703",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2045629/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/91777/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.k-takumi.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuretake.co.jp/inquiry/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/wvktopaaovj40h2",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hiroshima_5axis",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hiroshima_5axis/status/2116849933869273456",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/株式会社呉匠/100063453708261/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/株-呉匠/437432226299727/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kurekogyo/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/呉匠",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hiroshima_5axis/status/2126470394094010860",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hiroshima_5axis/status/2126455646757466144",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hiroshima_5axis/status/2112858836029886564",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "呉匠 取扱製品 試作 小ロット",
+   "results": [
+    "https://takumigura.com/trouble/small.html",
+    "https://ja.nc-net.or.jp/company/91777/product/",
+    "https://ja.nc-net.or.jp/company/91777/",
+    "https://moment.emanuelerighi.com/呉匠-ホームヘーシ-呉匠の製品・サーヒス一覧イ/",
+    "https://kuresho.com/",
+    "https://kuresho.com/works",
+    "https://mono.ipros.com/company/detail/2045629/category/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "呉匠 会社概要 事業内容",
+   "results": [
+    "https://kuresho.com/company",
+    "https://compalyze.co.jp/company/5240002034703",
+    "https://mono.ipros.com/company/detail/2045629/",
+    "https://kuresho.com/",
+    "https://data-link-plus.com/jp/corporation/5240002034703",
+    "https://ja.nc-net.or.jp/company/91777/",
+    "https://eigyo-mfg.com/service/navi/company/uFzqJN6O6yIU"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "呉匠 お問い合わせ メール",
+   "results": [
+    "https://ja.nc-net.or.jp/company/91777/inquiry/input/",
+    "https://www.k-takumi.co.jp/contact/",
+    "https://www.kuretake.co.jp/inquiry/",
+    "https://takamatsu-store.com/contact.html",
+    "https://kuresho.com/contactus",
+    "https://www.kure.com/contact/",
+    "https://kuresho.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 呉匠",
+   "results": [
+    "https://note.com/",
+    "https://note.com/fuku_rou/n/n8c1b8ff513f8",
+    "https://note.com/asiaandarts/n/nca94e7ae0bfa",
+    "https://tales.note.com/",
+    "https://note.com/genmyo/n/n055c7ae659f5",
+    "https://note.com/seegaru20/n/nc68f80aee804",
+    "https://note.com/shozushikko/n/n4272700e7bd6"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 呉匠",
+   "results": [
+    "https://jf.x.com/images/media-preview/2124030073296859516",
+    "https://x.com/wvktopaaovj40h2",
+    "https://x.com/hiroshima_5axis",
+    "https://x.com/hiroshima_5axis/status/2116849933869273456",
+    "https://x.com/wvktOPaaovJ40H2/with_replies",
+    "https://x.com/hiroshima_5axis/status/2110728761180303677",
+    "https://x.com/hiroshima_5axis/status/2078344743101272177"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 呉匠",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 呉匠",
+   "results": [
+    "https://www.facebook.com/",
+    "https://www.facebook.com/people/株式会社呉匠/100063453708261/",
+    "https://www.facebook.com/pages/株-呉匠/437432226299727/",
+    "https://www.facebook.com/kurekogyo/",
+    "https://www.facebook.com/kureeban/photos/くれえばん６月号のゲンバ男子はオトコマエ有カネイシ自動車-木場翔太さん株呉匠-レトゥアンダットさん有栄晃-加澤宏明さん泊野工業株-松原俊さん/903424503037384/",
+    "https://www.facebook.com/groups/4059009170862172/posts/26049773954692378/",
+    "https://www.facebook.com/GOGOengine/posts/呉匠のブログが更新されました/738594302829951/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "呉匠 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://kuresho.com/company",
+    "https://tsudass.com/2026/08/post-4378/",
+    "https://kuresho.com/",
+    "https://compalyze.co.jp/company/5240002034703",
+    "https://x.com/hiroshima_5axis/status/2073010110625169880",
+    "https://tsudass.com/2026/08/post-4405/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "呉匠 X 投稿",
+   "results": [
+    "https://x.com/hashtag/呉匠",
+    "https://x.com/hiroshima_5axis/status/2126470394094010860",
+    "https://x.com/hiroshima_5axis/status/2126455646757466144",
+    "https://x.com/hiroshima_5axis/status/2112858836029886564",
+    "https://x.com/hiroshima_5axis/status/2116849933869273456",
+    "https://x.com/hiroshima_5axis/status/2106168500423458832",
+    "https://x.com/hiroshima_5axis/status/2044355388632645874"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像3件／外部18頁・検索9回）"
+ }
+}

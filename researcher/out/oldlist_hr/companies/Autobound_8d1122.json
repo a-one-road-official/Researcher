@@ -1,0 +1,1326 @@
+{
+ "name": "Autobound",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T07:39:54.672068+00:00",
+ "official_url": "https://www.autobound.ai",
+ "identified_by": "given",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "Contacts Monitored",
+    "value": "4M+",
+    "url": "https://www.autobound.ai/signals/twitter-x-posts",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Know when a company raises money, hires for the roles you sell to, changes leaders, or makes news.",
+    "url": "https://www.autobound.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Find companies and people by what just happened, like a funding round, a new leader or a hiring push. Searching is free.",
+    "url": "https://www.autobound.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "A feed is one source we watch, from 10-K filings to Reddit threads to podcast transcripts. Every feed lands in the same record shape, with",
+    "url": "https://www.autobound.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Product Reviews (G2)",
+    "url": "https://www.autobound.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Form D Private Funding",
+    "url": "https://www.autobound.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Hiring patterns, organizational changes, and talent movement across 21M+ companies",
+    "url": "https://www.autobound.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "News, website changes, traffic trends, IP activity, product launches, government contracts, and new business registrations",
+    "url": "https://www.autobound.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Product Hunt Launches",
+    "url": "https://www.autobound.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "What a prospect posts on LinkedIn: pain points with intensity, initiatives with urgency, technologies mentioned.",
+    "url": "https://www.autobound.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "REST API for your apps. File push for batch pipelines. OEM for embedding into your product. MCP for ChatGPT and Claude. Pick what fits.",
+    "url": "https://www.autobound.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Embed the data in your own product under your brand, with custom SLAs.",
+    "url": "https://www.autobound.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "This partnership strengthens the foundation of our AI strategy. By combining high-quality contact data, insights from millions of users, and hundreds of signals, we are giving customers greater visibility into what matters most across their target prospects",
+    "url": "https://www.autobound.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Know when a company raises money, launches a product, or changes leaders.",
+    "url": "https://www.autobound.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "hiring records on 441K companies in the last 28 days",
+    "url": "https://www.autobound.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Know when a contact starts a new job or gets promoted.",
+    "url": "https://www.autobound.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Know when a company changes its pricing, product, or compliance pages.",
+    "url": "https://www.autobound.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Know within two days when a company files a Form D for a private securities offering, most often a funding round.",
+    "url": "https://www.autobound.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "-H \"Content-Type: application/json\" \\",
+    "url": "https://www.autobound.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "\"signal_types\": [\"hiring-trends\"],",
+    "url": "https://www.autobound.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "\"signal_subtypes\": [\"hiringEngineeringRoles\"],",
+    "url": "https://www.autobound.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Three ways agencies activate the data. Each demo runs on real records from the public sample files; the client filters and prompts are yours to configure.",
+    "url": "https://www.autobound.ai/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Each client has a different ICP, but the triggers repeat: hiring, new leaders, funding, expansion. Save one filter set per client and get a fresh list every morning. The list narrows on fields the record already carries.",
+    "url": "https://www.autobound.ai/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Promoted to Sales Director",
+    "url": "https://www.autobound.ai/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Promoted to Sr Director, IT Business Enablement, Commercial",
+    "url": "https://www.autobound.ai/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "The records are real, from the public sample files for work milestones and hiring velocity. The filter set is yours to configure; each chip maps to one field on the record.",
+    "url": "https://www.autobound.ai/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Every client email needs a real reason to write. The record hands the writer the event, the person, the headline, and the source, so one prompt template fills itself per contact and the first line survives a fact check.",
+    "url": "https://www.autobound.ai/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Prompt slots · executive hire",
+    "url": "https://www.autobound.ai/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Procore Technologies, Inc.",
+    "url": "https://www.autobound.ai/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Procore Technologies, Inc. hired Walt Hearn as CFO Designate on Mar 11th '26.",
+    "url": "https://www.autobound.ai/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Headline: Procore appoints CFO, CRO",
+    "url": "https://www.autobound.ai/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "News / hires (HR and finance leaders)",
+    "url": "https://www.autobound.ai/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "News / hires (CISO, CIO)",
+    "url": "https://www.autobound.ai/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "A CISO hire, a reported incident, or a new cyber risk disclosure.",
+    "url": "https://www.autobound.ai/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Companies opening or expanding physical footprint.",
+    "url": "https://www.autobound.ai/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Credits are pooled on the agency account and spent per record returned, whichever client the request is for. Contact sales for volume pricing.",
+    "url": "https://www.autobound.ai/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Present signals in your own reports, dashboards, and sequences for the clients you serve. Reselling the raw feed as a data product needs a platform license.",
+    "url": "https://www.autobound.ai/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Today's intent data is a topic score with no reason behind it. We're building the engine that reads",
+    "url": "https://www.autobound.ai/intent-partners",
+    "pass": 1
+   },
+   {
+    "quote": "- so it can tell you who's in market, and the exact signals that prove it.",
+    "url": "https://www.autobound.ai/intent-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Hiring, funding, tech adoption, leadership moves, launches, and",
+    "url": "https://www.autobound.ai/intent-partners",
+    "pass": 1
+   },
+   {
+    "quote": "In-market companies, ranked, with the exact signals that prove it.",
+    "url": "https://www.autobound.ai/intent-partners",
+    "pass": 1
+   },
+   {
+    "quote": "- hiring, tech adoption, funding, leadership moves, product launches, and more - on",
+    "url": "https://www.autobound.ai/intent-partners",
+    "pass": 1
+   },
+   {
+    "quote": ": which of those signal patterns actually preceded a purchase. Layer real closed-won and closed-lost data on top of a billion signals, and you can finally answer who is in market, at what stage, and which specific signals prove it.",
+    "url": "https://www.autobound.ai/intent-partners",
+    "pass": 1
+   },
+   {
+    "quote": "No black box. Every prediction comes with the breadcrumbs.",
+    "url": "https://www.autobound.ai/intent-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Read the patterns across won deals, layer billions of signals on top, and find the companies exhibiting the same fingerprint today. Here's how that looks.",
+    "url": "https://www.autobound.ai/intent-partners",
+    "pass": 1
+   },
+   {
+    "quote": "The buying fingerprint",
+    "url": "https://www.autobound.ai/intent-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise · Logistics",
+    "url": "https://www.autobound.ai/intent-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise · Analytics",
+    "url": "https://www.autobound.ai/intent-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Before asking anyone to contribute, we ran the thesis end to end. We trained gradient-boosted models on 14 months of our signal history - 82.8M signals across 31 types - against real technology-adoption outcomes, then measured how well the signals predicted who would adopt within 90 days. They predicted it exceptionally well.",
+    "url": "https://www.autobound.ai/intent-partners",
+    "pass": 1
+   },
+   {
+    "quote": "forward prediction window",
+    "url": "https://www.autobound.ai/intent-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Predicting adoption, by category",
+    "url": "https://www.autobound.ai/intent-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Top-decile lift: the top 10% of predictions contained 4–7.6× more actual adopters than you'd hit by targeting at random.",
+    "url": "https://www.autobound.ai/intent-partners",
+    "pass": 1
+   },
+   {
+    "quote": "The strongest predictors, in order.",
+    "url": "https://www.autobound.ai/intent-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Intent vendors sit on oceans of signals but no labels - they never learn which patterns actually ended in a purchase. The co-op is a privacy-safe stream of real closed-won and closed-lost outcomes: the training labels that turn signals into predictions. It compounds with every contributor, and it can't be back-filled or scraped.",
+    "url": "https://www.autobound.ai/intent-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Sharper, higher-confidence fingerprints",
+    "url": "https://www.autobound.ai/intent-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Higher in-market precision for everyone",
+    "url": "https://www.autobound.ai/intent-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Every contributor sharpens every prediction. The lead compounds and can't be back-filled.",
+    "url": "https://www.autobound.ai/intent-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Privacy-safe by design",
+    "url": "https://www.autobound.ai/intent-partners",
+    "pass": 1
+   },
+   {
+    "quote": "We profile buyer patterns, not customer lists. That's exactly why contributors say yes.",
+    "url": "https://www.autobound.ai/intent-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us which signals matter for your market and how this plugs into your stack. Design partners set the priorities.",
+    "url": "https://www.autobound.ai/intent-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Independently audited security controls. Enterprise-grade data protection.",
+    "url": "https://www.autobound.ai/intent-partners",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by leading data platforms",
+    "url": "https://www.autobound.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "GCS push, weekly, into the client's warehouse.",
+    "url": "https://www.autobound.ai/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Data teams that want the full data set in their own warehouse, refreshed weekly.",
+    "url": "https://www.autobound.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "We build proprietary signal extraction infrastructure, monitoring SEC filings, earnings transcripts, hiring patterns, funding events, job changes, and more. Platforms like ZoomInfo, 6sense, and RocketReach build our signals into their products. Data teams use our API to enrich their warehouses.",
+    "url": "https://www.autobound.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "we work with some large operators like Argus. We're one of their exclusive tech partners and they have, you know, 200, 300 facilities and we love them.",
+    "url": "https://www.autobound.ai/signals/podcast-company",
+    "pass": 1
+   },
+   {
+    "quote": "At that size, small gaps at each site add up fast. We help multi-site operators see occupancy and pricing for every facility in one place.",
+    "url": "https://www.autobound.ai/signals/podcast-company",
+    "pass": 1
+   },
+   {
+    "quote": "Motor Vehicle Manufacturing",
+    "url": "https://www.autobound.ai/signal-coverage",
+    "pass": 1
+   },
+   {
+    "quote": "Data platforms ship our signals inside their own products. Data teams load them into their warehouses. Developers call the Signal API from their code and their AI assistants.",
+    "url": "https://www.autobound.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Pharmaceutical Manufacturing",
+    "url": "https://www.autobound.ai/signals/10k-annual-reports",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. The API supports filtering by industry, sector, employee count, ticker, and company domain. GCS deliveries include all fields so you can filter downstream in your data warehouse.",
+    "url": "https://www.autobound.ai/signals/10k-annual-reports",
+    "pass": 1
+   },
+   {
+    "quote": "GCS push in Parquet or JSONL into your warehouse, keyed on company domain.",
+    "url": "https://www.autobound.ai/for-platforms",
+    "pass": 1
+   },
+   {
+    "quote": "Bulk exports for evaluation, backfills, and warehouse loads.",
+    "url": "https://www.autobound.ai/for-platforms",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "REST API for your apps. File push for batch pipelines. OEM for embedding into your product. MCP for ChatGPT and Claude. Pick what fits.",
+    "url": "https://www.autobound.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Embed the data in your own product under your brand, with custom SLAs.",
+    "url": "https://www.autobound.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "REST API and MCP server on one account. Built for GTM teams, OEM partners, and anyone building with LLMs: Claude Code, AI SDRs, n8n workflows, and internal agents.",
+    "url": "https://www.autobound.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "For Agencies: One Signal Account, Every Client | Autobound",
+    "url": "https://www.autobound.ai/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Three ways agencies activate the data. Each demo runs on real records from the public sample files; the client filters and prompts are yours to configure.",
+    "url": "https://www.autobound.ai/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Warmly (OEM) | Case Studies | Autobound",
+    "url": "https://www.autobound.ai/case-study/warmly",
+    "pass": 1
+   },
+   {
+    "quote": "Success Stories: Signal Data via API and OEM | Autobound",
+    "url": "https://www.autobound.ai/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "data sources into their products, via API, file delivery, and OEM data licensing.",
+    "url": "https://www.autobound.ai/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "data sources. REST API, file delivery, GCS push, or OEM licensing, however your team needs the data.",
+    "url": "https://www.autobound.ai/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "companies, and deliver that data via API, file push, or OEM licensing to enterprise GTM teams and platforms.",
+    "url": "https://www.autobound.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "OEM & Platform Partners",
+    "url": "https://www.autobound.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "White-label signal data via API or file delivery. Power your platform with our infrastructure.",
+    "url": "https://www.autobound.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Know when a company raises money, hires for the roles you sell to, changes leaders, or makes news. License 700+ signals across 35+ feeds and ship them as filters, personalization, scoring inputs, or a full catalog under your own brand. Coverage measured weekly and published.",
+    "url": "https://www.autobound.ai/for-platforms",
+    "pass": 1
+   },
+   {
+    "quote": "The full catalog under your brand",
+    "url": "https://www.autobound.ai/for-platforms",
+    "pass": 1
+   },
+   {
+    "quote": "REST API. Users bring their own key, or you meter it under your brand.",
+    "url": "https://www.autobound.ai/for-platforms",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Warmly embeds the full catalog, 700+ signals across 35+ feeds, into its own API and MCP server and resells them to its customers under its own brand. A platform license covers white-label use.",
+    "url": "https://www.autobound.ai/for-platforms",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "What every record carries",
+    "url": "https://www.autobound.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "of sampled records carry a source link",
+    "url": "https://www.autobound.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Know when a public company reports a material event: a leadership change, an acquisition, or a material agreement.",
+    "url": "https://www.autobound.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Each client has a different ICP, but the triggers repeat: hiring, new leaders, funding, expansion. Save one filter set per client and get a fresh list every morning. The list narrows on fields the record already carries.",
+    "url": "https://www.autobound.ai/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "SVP & Chief Sales Officer to Chief Revenue Officer",
+    "url": "https://www.autobound.ai/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Orchestration & De-anonymization",
+    "url": "https://www.autobound.ai/case-study/warmly",
+    "pass": 1
+   },
+   {
+    "quote": "Warmly gives revenue teams the who: person-level website de-anonymization. By embedding Autobound's 700+ buying signals, Warmly now gives customers the why: what's happening at every account, queryable by an agent, whether they visit your site or not.",
+    "url": "https://www.autobound.ai/case-study/warmly",
+    "pass": 1
+   },
+   {
+    "quote": "That promise has made RocketReach a daily tool for sales, recruiting, and business development teams who live and die by the quality of their contact data. But great contact data answers part of the outreach question: it tells you who to reach, not when.",
+    "url": "https://www.autobound.ai/case-study/rocketreach",
+    "pass": 1
+   },
+   {
+    "quote": "RocketReach already understood the value of timing, and customers were asking for signals. Years earlier the team had built a simple in-house system that tracked three event types, funding, mergers and acquisitions, and executive changes, by polling a hand-maintained list of RSS feeds hourly. It worked and proved the value to customers.",
+    "url": "https://www.autobound.ai/case-study/rocketreach",
+    "pass": 1
+   },
+   {
+    "quote": "3 events (funding, mergers and acquisitions, exec changes)",
+    "url": "https://www.autobound.ai/case-study/rocketreach",
+    "pass": 1
+   },
+   {
+    "quote": "Hourly polling, but narrow",
+    "url": "https://www.autobound.ai/case-study/rocketreach",
+    "pass": 1
+   },
+   {
+    "quote": "Owned by RocketReach's small data team",
+    "url": "https://www.autobound.ai/case-study/rocketreach",
+    "pass": 1
+   },
+   {
+    "quote": "“RocketReach has built a strong foundation around trusted data and ease of use. Together, we are enabling revenue teams to turn relevant signals into timely, authentic outreach powered by AI.”",
+    "url": "https://www.autobound.ai/case-study/rocketreach",
+    "pass": 1
+   },
+   {
+    "quote": "data where users already work: as filters in Person and Company Search. A user picks a signal type, say a funding round or an executive change, pairs it with a time range, and the results narrow to the people or companies that triggered that event in that window. The who and the when collapse into a single query.",
+    "url": "https://www.autobound.ai/case-study/rocketreach",
+    "pass": 1
+   },
+   {
+    "quote": "SaaS companies, 50-500 employees",
+    "url": "https://www.autobound.ai/case-study/rocketreach",
+    "pass": 1
+   },
+   {
+    "quote": "Supply Chain · 210 employees",
+    "url": "https://www.autobound.ai/case-study/rocketreach",
+    "pass": 1
+   },
+   {
+    "quote": "Healthcare SaaS · 140 employees",
+    "url": "https://www.autobound.ai/case-study/rocketreach",
+    "pass": 1
+   },
+   {
+    "quote": "Cybersecurity · 320 employees",
+    "url": "https://www.autobound.ai/case-study/rocketreach",
+    "pass": 1
+   },
+   {
+    "quote": "See how leading platforms and revenue teams embed Autobound's",
+    "url": "https://www.autobound.ai/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Orchestration & De-anonymization",
+    "url": "https://www.autobound.ai/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Intelligence & Forecasting",
+    "url": "https://www.autobound.ai/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Former high-performing sales manager at Yelp who co-founded Autobound with childhood friend Daniel Wiener. Leads revenue and partnerships, helping GTM platforms and data teams put verified signal data to work. Based in New York.",
+    "url": "https://www.autobound.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Intelligence & Forecasting",
+    "url": "https://www.autobound.ai/case-study/kaypo",
+    "pass": 1
+   },
+   {
+    "quote": "Kaypo's founder, Daniel Stone, spent more than a decade in revenue operations and go-to-market before building Kaypo in Denver, Colorado.",
+    "url": "https://www.autobound.ai/case-study/kaypo",
+    "pass": 1
+   },
+   {
+    "quote": "Use cases that drive revenue",
+    "url": "https://www.autobound.ai/signals/linkedin-company-posts",
+    "pass": 1
+   },
+   {
+    "quote": "https://marracxhub.com/about-2/brave-brand-decisions-clear-strategy-and-the-trus…",
+    "url": "https://www.autobound.ai/signals/podcast-company",
+    "pass": 1
+   },
+   {
+    "quote": "Use cases that drive revenue",
+    "url": "https://www.autobound.ai/signals/podcast-company",
+    "pass": 1
+   },
+   {
+    "quote": "Podcast appearances track people: who appeared on which episode and what they said. Podcast mentions track companies: every business claim made about a company on air, by anyone, plus sponsor reads. Both carry the same episode, so you can join them.",
+    "url": "https://www.autobound.ai/signals/podcast-company",
+    "pass": 1
+   },
+   {
+    "quote": "Every signal carries the episode's publish date, the date of the event it describes, and how sure we are of that date.",
+    "url": "https://www.autobound.ai/signals/podcast-company",
+    "pass": 1
+   },
+   {
+    "quote": "Patent signals carry the USPTO assignee, the event date, a summary and detail, and subtype-specific fields. The record below is a real portfolioVelocity signal.",
+    "url": "https://www.autobound.ai/signals/patent-filings",
+    "pass": 1
+   },
+   {
+    "quote": "Samsung is a multinational corporation that manufactures a wide array of…",
+    "url": "https://www.autobound.ai/signals/patent-filings",
+    "pass": 1
+   },
+   {
+    "quote": "Use cases that drive revenue",
+    "url": "https://www.autobound.ai/signals/patent-filings",
+    "pass": 1
+   },
+   {
+    "quote": "Filter by category or status. Lag shows when the signal type carries a real event date; otherwise the promised refresh is shown.",
+    "url": "https://www.autobound.ai/signal-coverage",
+    "pass": 1
+   },
+   {
+    "quote": "New data arrives on the promised cadence.",
+    "url": "https://www.autobound.ai/signal-coverage",
+    "pass": 1
+   },
+   {
+    "quote": "Loads in a batch about once a month. Records can carry event dates from before the load.",
+    "url": "https://www.autobound.ai/signal-coverage",
+    "pass": 1
+   },
+   {
+    "quote": "Trend: records per month by record date, up to the last 24 full months. A blank month is a month the report does not carry.",
+    "url": "https://www.autobound.ai/signal-coverage",
+    "pass": 1
+   },
+   {
+    "quote": "Lag is the time from the real event (a filing date, a launch, a post) to the moment the record is loaded, shown as the median and the 90th percentile. Some signal types carry only the date our pipeline found the record, not the date of the event. For those we show the promised refresh instead of a lag, because a lag from our own run date would flatter us.",
+    "url": "https://www.autobound.ai/signal-coverage",
+    "pass": 1
+   },
+   {
+    "quote": "Share of the newest records that carry a link to the original source (the filing, the post, the article). Measured on a sample of the newest records per type, because a full payload scan is too slow to run every week. \"No link field\" means the signal type has no source link by design.",
+    "url": "https://www.autobound.ai/signal-coverage",
+    "pass": 1
+   },
+   {
+    "quote": "Open with the fact, then the ask. The record carries the headline, the quote from the call, the speaker, and the date, so your prompt fills its slots from fields and the first line holds up when the prospect checks it.",
+    "url": "https://www.autobound.ai/solutions/sdrs-and-aes",
+    "pass": 1
+   },
+   {
+    "quote": "earnings-transcript / revenueAcceleration",
+    "url": "https://www.autobound.ai/solutions/sdrs-and-aes",
+    "pass": 1
+   },
+   {
+    "quote": "A revenue band, when we have it.",
+    "url": "https://www.autobound.ai/data/domain-to-company",
+    "pass": 1
+   },
+   {
+    "quote": "Every role comes with competitive pay, a published salary range and equity. You help build the company, and you own part of it.",
+    "url": "https://www.autobound.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Regis acquired its largest franchisee, Alline Salon Group, in Dec 2024,…",
+    "url": "https://www.autobound.ai/signals/10k-annual-reports",
+    "pass": 1
+   },
+   {
+    "quote": "This strategic acquisition of 314 salons (261 remaining) creates a…",
+    "url": "https://www.autobound.ai/signals/10k-annual-reports",
+    "pass": 1
+   },
+   {
+    "quote": "In December 2024, the Company acquired Super C Group, LLC, doing business as…",
+    "url": "https://www.autobound.ai/signals/10k-annual-reports",
+    "pass": 1
+   },
+   {
+    "quote": "Increase in company-owned salon revenue due to the Alline Acquisition",
+    "url": "https://www.autobound.ai/signals/10k-annual-reports",
+    "pass": 1
+   },
+   {
+    "quote": "Increase in company-owned salon revenue",
+    "url": "https://www.autobound.ai/signals/10k-annual-reports",
+    "pass": 1
+   },
+   {
+    "quote": "On April 23, 2026, Treasure Global completed the acquisition of Tazte…",
+    "url": "https://www.autobound.ai/signals/10k-annual-reports",
+    "pass": 1
+   },
+   {
+    "quote": "On April 23, 2026, we completed the acquisition of Tazte, and Tazte became our…",
+    "url": "https://www.autobound.ai/signals/10k-annual-reports",
+    "pass": 1
+   },
+   {
+    "quote": "acquired equity of Tazte Technology",
+    "url": "https://www.autobound.ai/signals/10k-annual-reports",
+    "pass": 1
+   },
+   {
+    "quote": "BOSS Revolution revenue fell 14.6% to $180.3M amid pressure from OTT apps and…",
+    "url": "https://www.autobound.ai/signals/10k-annual-reports",
+    "pass": 1
+   },
+   {
+    "quote": "BOSS Revolution’s revenues were $180.3 million in fiscal 2026 compared to…",
+    "url": "https://www.autobound.ai/signals/10k-annual-reports",
+    "pass": 1
+   },
+   {
+    "quote": "Year-over-year revenue decline for BOSS Revolution segment ($211.2M in 2025 to…",
+    "url": "https://www.autobound.ai/signals/10k-annual-reports",
+    "pass": 1
+   },
+   {
+    "quote": "Year-over-year percentage revenue decline for BOSS Revolution segment",
+    "url": "https://www.autobound.ai/signals/10k-annual-reports",
+    "pass": 1
+   },
+   {
+    "quote": "Accenture invested $4.9 billion across 17 strategic acquisitions in fiscal 2026",
+    "url": "https://www.autobound.ai/signals/10k-annual-reports",
+    "pass": 1
+   },
+   {
+    "quote": "In fiscal 2026, we invested $4.9 billion across 17 strategic acquisitions, $1.0…",
+    "url": "https://www.autobound.ai/signals/10k-annual-reports",
+    "pass": 1
+   },
+   {
+    "quote": "invested across 17 strategic acquisitions",
+    "url": "https://www.autobound.ai/signals/10k-annual-reports",
+    "pass": 1
+   },
+   {
+    "quote": "Cloud Memory Unit revenue surged over 200% to $43B in 2026, driven by strong AI…",
+    "url": "https://www.autobound.ai/signals/10k-annual-reports",
+    "pass": 1
+   },
+   {
+    "quote": "Micron's Cloud Memory Business Unit (CMBU) revenue grew from $13.52B to $43.09B…",
+    "url": "https://www.autobound.ai/signals/10k-annual-reports",
+    "pass": 1
+   },
+   {
+    "quote": "Cloud Memory Business Unit (CMBU) revenue in fiscal 2026",
+    "url": "https://www.autobound.ai/signals/10k-annual-reports",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Pick the companies to watch, or a HubSpot list. Get new signals daily, weekly, every 2 weeks or monthly, by email, Slack or a HubSpot note.",
+    "url": "https://www.autobound.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Every client email needs a real reason to write. The record hands the writer the event, the person, the headline, and the source, so one prompt template fills itself per contact and the first line survives a fact check.",
+    "url": "https://www.autobound.ai/solutions/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Query the signals for accounts that fit, filter in the API or Claude Code, and push straight into LinkedIn, Meta, and email.",
+    "url": "https://www.autobound.ai/case-study/warmly",
+    "pass": 1
+   },
+   {
+    "quote": ", is one of the world's largest contact-data platforms, spanning more than 700 million professionals and 60 million companies. Its promise is simple and hard to beat: find the right person and the right way to reach them, whether that's a verified email, a phone number, or a social profile.",
+    "url": "https://www.autobound.ai/case-study/rocketreach",
+    "pass": 1
+   },
+   {
+    "quote": "See a free preview of every match. Unlock a full record for 2 credits, once. A work email is 3 more.",
+    "url": "https://www.autobound.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "If you need to enrich or search 100K+ records regularly, Flat File is usually cheaper and simpler. Contact us to compare costs for your use case.",
+    "url": "https://www.autobound.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "→ Suggested next step: exec intro email.",
+    "url": "https://www.autobound.ai/case-study/kaypo",
+    "pass": 1
+   },
+   {
+    "quote": "Artificial Intelligence; Communications; Email; Product Launch",
+    "url": "https://www.autobound.ai/signals/linkedin-company-posts",
+    "pass": 1
+   },
+   {
+    "quote": "Elastic Email addresses challenges in AI app email delivery and deployment.",
+    "url": "https://www.autobound.ai/signals/linkedin-company-posts",
+    "pass": 1
+   },
+   {
+    "quote": "topic=delay in AI app email deployment intensity=0.6 | topic=AI app email…",
+    "url": "https://www.autobound.ai/signals/linkedin-company-posts",
+    "pass": 1
+   },
+   {
+    "quote": "topic=providing setup guides for AI email integration urgency=0.7 |…",
+    "url": "https://www.autobound.ai/signals/linkedin-company-posts",
+    "pass": 1
+   },
+   {
+    "quote": "Elastic Email provides a communication platform designed for small and medium…",
+    "url": "https://www.autobound.ai/signals/linkedin-company-posts",
+    "pass": 1
+   },
+   {
+    "quote": "Open the email with their own launch post. It shows you follow what they ship.",
+    "url": "https://www.autobound.ai/signals/linkedin-company-posts",
+    "pass": 1
+   },
+   {
+    "quote": "Open the email with what a partner said about them on air. Few sellers will have heard it.",
+    "url": "https://www.autobound.ai/signals/podcast-company",
+    "pass": 1
+   },
+   {
+    "quote": "Paste any URL or email address and the tool keeps only the domain. It strips https://, www. and the path. Other subdomains, such as jobs.example.com, are looked up as typed and usually have no record.",
+    "url": "https://www.autobound.ai/data/domain-to-company",
+    "pass": 1
+   },
+   {
+    "quote": "Do not see your role? We always want to hear from strong people in data, sales, marketing and engineering. Email us and tell us what you would own.",
+    "url": "https://www.autobound.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Companies match on domain or LinkedIn URL. Contacts match on email or LinkedIn URL. Once joined, every record brings fields that already carry a weight: relevance, sentiment, confidence, and a plain-English sales relevance line for your scoring model.",
+    "url": "https://www.autobound.ai/for-platforms",
+    "pass": 1
+   },
+   {
+    "quote": "company: domain or LinkedIn URL · contact: email or LinkedIn URL",
+    "url": "https://www.autobound.ai/for-platforms",
+    "pass": 1
+   },
+   {
+    "quote": "Real record from content/samples/work-milestones.csv; the email is masked. Every company record carries the domain, and contact records add the LinkedIn URL and email where available. Keep signal_id for deduplication.",
+    "url": "https://www.autobound.ai/for-platforms",
+    "pass": 1
+   },
+   {
+    "quote": "Every record carries the company domain. Contact-level records add the LinkedIn URL and email where available. Most platforms match on domain and keep the signal_id for deduplication.",
+    "url": "https://www.autobound.ai/for-platforms",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.autobound.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autobound.ai/solutions/agencies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autobound.ai/intent-partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autobound.ai/case-study/warmly",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autobound.ai/case-study/rocketreach",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autobound.ai/case-study/oppy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autobound.ai/success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autobound.ai/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autobound.ai/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autobound.ai/case-study/kaypo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autobound.ai/signals/linkedin-company-posts",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autobound.ai/signals/podcast-company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autobound.ai/signals/patent-filings",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autobound.ai/signal-coverage",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autobound.ai/solutions/sdrs-and-aes",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autobound.ai/data/domain-to-company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autobound.ai/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autobound.ai/signals/10k-annual-reports",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autobound.ai/for-platforms",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autobound.ai/signals/twitter-x-posts",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.autobound.ai/_next/image?url=%2Fgenerated%2Fcase-warmly-oem-hero-v2.webp&w=1920&q=75",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.autobound.ai/_next/image?url=%2Fgenerated%2Fcase-oppy-hero.webp&w=1920&q=75",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.autobound.ai/_next/image?url=%2Flogos%2Foptimized%2Frocketreach.webp&w=96&q=75",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.autobound.ai/_next/image?url=%2Flogos%2Foptimized%2F6sense.webp&w=384&q=75",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.microsoft.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/category/microsoft365/discussions/word",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Syracuse_Orange",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Syracuse_Orange_football",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cuse.com/sports/football/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cuse.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://telahdewasa.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cersex.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cersex.net/browse",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ngocoks.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shop.detroitlions.com/detroit-lions-golf-merchandise/t-92715742+c-92579234+z-89-3204417076",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://shop.detroitlions.com/detroit-lions-golf-and-more/t-36710297+d-92664373+z-932-2372781663",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://shop.detroitlions.com/detroit-lions-men-accessories/t-36593575+ga-34+d-70991923+z-99-466908367",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://shop.detroitlions.com/detroit-lions-disney/t-25827986+c-3402948963+z-8-2349922902",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Google_Translate",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://translate.google.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://translate.google.com/details",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.google.com/inputtools/services/products/translate.html",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Autobound 日本 導入",
+   "results": [
+    "https://www.microsoft.com/en-us/",
+    "https://techcommunity.microsoft.com/category/microsoft365/discussions/word",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128",
+    "https://techcommunity.microsoft.com/category/windows/discussions/windowsinsiderprogram",
+    "https://support.microsoft.com/en-us/forms/sign-in-to-microsoft-forms",
+    "https://support.microsoft.com/en-gb/contactus",
+    "https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-12-64-bit-download/4023313"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "Autobound 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Syracuse_Orange",
+    "https://en.wikipedia.org/wiki/Syracuse_Orange_football",
+    "https://cuse.com/sports/football/",
+    "https://cuse.com/",
+    "https://www.syracuse.com/orangebasketball/2026/10/syracuse-basketball-roster-2026-27-bios-outlook-for-each-player.html",
+    "https://www.espn.com/college-football/team/_/id/183/syracuse-orange",
+    "https://sports.yahoo.com/ncaaf/teams/syracuse/?fr=sycsrp_catchall",
+    "https://community.smartsheet.com/en/discussion/112445/how-to-format-specific-named-date-in-if-then-formula",
+    "https://community.smartsheet.com/en/discussion/53706/convert-date-format-to-yyyy-mm-dd-in-formula-that-combines-date-and-text",
+    "https://help.smartsheet.com/function/if"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "Autobound Japan",
+   "results": [
+    "https://telahdewasa.com/",
+    "https://cersex.net/",
+    "https://cersex.net/browse",
+    "https://ngocoks.com/",
+    "https://www.cerita18plus.org/",
+    "https://susubiru.com/",
+    "http://www.tantepanas.org/",
+    "https://emikoblue.com/",
+    "https://ngeringerisedep.wordpress.com/category/cerita-dewasa/",
+    "https://www.penana.com/story/164305/cerita-sex-dewasa-terpopuler/issue/11"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Autobound manufacturing customer case study",
+   "results": [
+    "https://shop.detroitlions.com/detroit-lions-golf-merchandise/t-92715742+c-92579234+z-89-3204417076",
+    "https://shop.detroitlions.com/detroit-lions-golf-and-more/t-36710297+d-92664373+z-932-2372781663",
+    "https://shop.detroitlions.com/detroit-lions-men-accessories/t-36593575+ga-34+d-70991923+z-99-466908367",
+    "https://shop.detroitlions.com/detroit-lions-disney/t-25827986+c-3402948963+z-8-2349922902",
+    "https://shop.detroitlions.com/detroit-lions-new-era/t-36482420+br-452485+z-9771-400342883",
+    "https://shop.detroitlions.com/detroit-lions/t-14046864+z-9723586-51128511",
+    "https://shop.detroitlions.com/detroit-lions-home-office-and-school/t-36598064+d-14117629+z-962-1451483828",
+    "https://shop.detroitlions.com/detroit-lions-baby/t-92375753+ga-48+z-88944-1914905271",
+    "https://shop.detroitlions.com/detroit-lions-holiday-essentials/t-14596853+c-7888867280+z-97-2542473867",
+    "https://shop.detroitlions.com/detroit-lions-autographed-memorabilia/t-36042475+c-80160803+z-918-1027347324"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "Autobound white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Google_Translate",
+    "https://translate.google.com/",
+    "https://translate.google.com/details",
+    "https://www.google.com/inputtools/services/products/translate.html",
+    "https://chromewebstore.google.com/detail/google-translate/aapbdbdomjkkjkaonfhkkikfgjllcleb?hl=en",
+    "https://translate.google.com.pl/",
+    "https://translate.google.ca/details"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Autobound founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Autobound",
+   "results": [
+    "https://market.tutorialspoint.com/course/sql-made-easy-for-beginners/index.asp",
+    "https://www.tutorialspoint.com/sql/index.htm",
+    "https://www.tutorialspoint.com/sql/sql-self-joins.htm",
+    "https://www.tutorialspoint.com/sql/sql-overview.htm",
+    "https://www.tutorialspoint.com/sql/sql-rdbms-concepts.htm",
+    "https://www.tutorialspoint.com/plsql/plsql_triggers.htm",
+    "https://www.tutorialspoint.com/plsql/plsql_basic_syntax.htm",
+    "https://market.tutorialspoint.com/latest/certifications",
+    "https://www.tutorialspoint.com/sql/sql-syntax.htm",
+    "https://www.tutorialspoint.com/sql/sql_pdf_version.htm"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:x.com Autobound",
+   "results": [
+    "https://m.cricbuzz.com/cricket-series",
+    "https://www.cricinfo.com/live-cricket-score",
+    "https://www.cricbuzz.com/cricket-match/live-scores/recent-matches",
+    "https://www.cricbuzz.com/cricket-match/live-scores/upcoming-matches",
+    "https://m.cricbuzz.com/cricket-schedule/upcoming-series/all",
+    "https://www.cricbuzz.co.in/",
+    "https://cricbuzz.co.uk/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Autobound",
+   "results": [
+    "http://www.thesaurus.com/",
+    "https://www.powerthesaurus.org/",
+    "https://thesaurus.yourdictionary.com/",
+    "https://www.merriam-webster.com/thesaurus",
+    "https://www.merriam-webster.com/thesaurus/thesaurus",
+    "https://dictionary.cambridge.org/thesaurus/",
+    "https://www.wordhippo.com/",
+    "https://www.collinsdictionary.com/dictionary/english-thesaurus",
+    "https://www.onelook.com/thesaurus/",
+    "https://dictionary.cambridge.org/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:facebook.com Autobound",
+   "results": [
+    "https://www.showmelocal.com/profile.aspx?bid=9078846",
+    "https://www.reliatex.com/contact-us/",
+    "https://www.reliatex.com/contact/",
+    "https://www.yellowpages.com/miami-fl/mip/reliatex-inc-21761768",
+    "https://www.superpages.com/miami-fl/bpp/reliatex-inc-21761768",
+    "https://www.chamberofcommerce.com/business-directory/florida/miami/fabric-wholesaler/3244192-reliatex-inc",
+    "https://www.allbiz.com/business/reliatex-inc_1H-305-592-3220",
+    "http://www.virtuosoundstudio.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Autobound note 社長",
+   "results": [
+    "https://www.leboncoin.fr/",
+    "https://www.leboncoin.fr/ck/bricolage/groupe-électrogène",
+    "https://immobilierneuf.leboncoin.fr/outils-services/annuaires-promoteurs/",
+    "https://immobilierneuf.leboncoin.fr/",
+    "https://www.leboncoin.fr/l/rp_bretagne",
+    "https://www.leboncoin.fr/l/rp_poitou-charentes",
+    "https://www.leboncoin.fr/c/animaux",
+    "https://www.leboncoin.fr/c/nautisme",
+    "https://www.leboncoin.fr/c/bureaux_commerces",
+    "https://www.leboncoin.fr/l/rp_pays-de-la-loire"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 30
+  },
+  {
+   "query": "Autobound X 投稿",
+   "results": [
+    "https://www.microsoft.com/en-us/",
+    "https://www.microsoft.com/",
+    "https://account.microsoft.com/account",
+    "https://m365.cloud.microsoft/",
+    "https://myaccount.microsoft.com/",
+    "https://myaccount.microsoft.com/login",
+    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "https://account.microsoft.com/account-checkup",
+    "https://support.microsoft.com/en-us/",
+    "https://apps.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部20頁・検索12回）"
+ }
+}

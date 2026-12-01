@@ -1,0 +1,837 @@
+{
+ "name": "コガックス株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:36:59.584866+00:00",
+ "official_url": "https://www.kogax.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "31億円（令和6年1月期）",
+    "url": "https://www.kogax.co.jp/publics/index/3/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "124名（令和6年1月現在）",
+    "url": "https://www.kogax.co.jp/publics/index/3/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "124名（令和6年1月現在）",
+    "url": "https://dwp.jp/proguide/kogax_lp2/",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先 （敬称略）",
+    "value": "サンデン株式会社 株式会社ミツバ 株式会社タツミ 株式会社イチタン 日立Astemo株式会社 株式会社日立ハイテクネクサス ユアサネオテック株式会社 三井物産マシンテック株式会社 佐藤商事株式会社 株式会社コーセー コーセーインダストリーズ株式会社 他",
+    "url": "https://www.kogax.co.jp/publics/index/3/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "カーエアコン用コンプレッサー部品 燃料制御部品・電子部品の製造 専用機・省力機器の開発・設計製作 試作・金型製作",
+    "url": "https://www.kogax.co.jp/publics/index/3/",
+    "pass": 1
+   },
+   {
+    "label": "業務内容",
+    "value": "・カーエアコン用コンプレッサー部品 ・燃料制御部品・電子部品の製造・専用機・省力機器の開発・設計製作 ・試作・金型製作",
+    "url": "https://dwp.jp/proguide/kogax_lp2/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒379-2221 群馬県伊勢崎市国定町1丁目104番地11 TEL 0270-62-7811 FAX 0270-62-8585",
+    "url": "https://dwp.jp/proguide/kogax_lp2/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長 松本 隆司",
+    "url": "https://dwp.jp/proguide/kogax_lp2/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "治具の設計製作から製品の寸法出し、現地据付工事まで、ニーズに合わせた最適なプランをご提案いたします",
+    "url": "https://www.kogax.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "治具の設計製作から製品の寸法出し、現地据付工事まで",
+    "url": "https://www.kogax.co.jp/publics/index/17/",
+    "pass": 1
+   },
+   {
+    "quote": "コガックスの鍛造製品｜群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛造｜難削｜切削｜試作｜部品加工｜金型｜治具｜セットアップ｜省力化機器",
+    "url": "https://www.kogax.co.jp/publics/index/36/",
+    "pass": 1
+   },
+   {
+    "quote": "「コガックスの製品はやはり違う」とお客様に喜んでいただけるよう、日々の技術革新に取り組むと同時に、製品に愛情と熱意を込めて、High Quality・Low Costに全社一丸となり取り組んでおります",
+    "url": "https://www.kogax.co.jp/publics/index/22/",
+    "pass": 1
+   },
+   {
+    "quote": "自社開発の専用設備により最新鋭の自動化システムを構築しているコガックスでは、 品質や生産性を向上するための自動化とともに、より精度に優れた高品質な製品を 製造するためクリーン化に挑戦しています",
+    "url": "https://www.kogax.co.jp/publics/index/22/",
+    "pass": 1
+   },
+   {
+    "quote": "コガックスの製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2079239/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(4)",
+    "url": "https://mono.ipros.com/company/detail/2079239/category/",
+    "pass": 3
+   },
+   {
+    "quote": "熟成された冷間鍛造技術による、高精度の銅製品",
+    "url": "https://mono.ipros.com/company/detail/2079239/category/",
+    "pass": 3
+   },
+   {
+    "quote": "冷間鍛造40年の歴史を誇る、コガックスならではの高精度アルミニウム鍛造製品",
+    "url": "https://mono.ipros.com/company/detail/2079239/category/",
+    "pass": 3
+   },
+   {
+    "quote": "高い技術力を持つスタッフが、お客様のご要望にお応えし、想いを製品（かたち）に致します",
+    "url": "https://mono.ipros.com/company/detail/2079239/category/",
+    "pass": 3
+   },
+   {
+    "quote": "工程設計、金型設計、金型製作は自社で行う事でスピーディな製品化を最も得意としているメーカーでございます",
+    "url": "https://mono.ipros.com/company/detail/2079239/category/",
+    "pass": 3
+   },
+   {
+    "quote": "熟成された冷間鍛造技術による、高精度アルミニウム製品",
+    "url": "https://mono.ipros.com/company/detail/2079239/category/",
+    "pass": 3
+   },
+   {
+    "quote": "金属製品の試作・金型治具作成から鍛造加工・切削加工までの一貫加工が特徴です",
+    "url": "https://dwp.jp/proguide/kogax_lp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様の立場に立ってお客様の満足する製品を提供する",
+    "url": "https://dwp.jp/proguide/kogax_lp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "当社が作る製品が使われるのは、かつてない激しい変化が起きている自動車産業です",
+    "url": "https://dwp.jp/proguide/kogax_lp2/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、お客様からの依頼を受けて図面から製品に加工していきます",
+    "url": "https://dwp.jp/proguide/kogax_lp2/",
+    "pass": 3
+   },
+   {
+    "quote": "金属製品の試作・金型治具作成から鍛造加工・切削加工までの一貫加工が特徴です",
+    "url": "https://dwp.jp/proguide/kogax_lp2/",
+    "pass": 3
+   },
+   {
+    "quote": "治具の設計製作から製品の寸法出し、現地据付工事",
+    "url": "https://dwp.jp/proguide/kogax_lp2/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛造｜難削｜切削｜試作｜部品加工｜金型｜治具｜セットアップ｜省力化機器",
+    "url": "https://www.kogax.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ｜群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛造｜難削｜切削｜試作｜部品加工｜金型｜治具｜セットアップ｜省力化機器",
+    "url": "https://www.kogax.co.jp/publics/index/5/",
+    "pass": 1
+   },
+   {
+    "quote": "治具・セットアップ・自動化｜群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛造｜難削｜切削｜試作｜部品加工｜金型｜治具｜セットアップ｜省力化機器",
+    "url": "https://www.kogax.co.jp/publics/index/17/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要｜群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛造｜難削｜切削｜試作｜部品加工｜金型｜治具｜セットアップ｜省力化機器",
+    "url": "https://www.kogax.co.jp/publics/index/3/",
+    "pass": 1
+   },
+   {
+    "quote": "沿革｜群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛造｜難削｜切削｜試作｜部品加工｜金型｜治具｜セットアップ｜省力化機器",
+    "url": "https://www.kogax.co.jp/publics/index/64/",
+    "pass": 1
+   },
+   {
+    "quote": "一般事業主行動計画｜群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛造｜難削｜切削｜試作｜部品加工｜金型｜治具｜セットアップ｜省力化機器",
+    "url": "https://www.kogax.co.jp/publics/index/33/",
+    "pass": 1
+   },
+   {
+    "quote": "コガックスの鍛造製品｜群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛造｜難削｜切削｜試作｜部品加工｜金型｜治具｜セットアップ｜省力化機器",
+    "url": "https://www.kogax.co.jp/publics/index/36/",
+    "pass": 1
+   },
+   {
+    "quote": "試作・部品加工｜群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛造｜難削｜切削｜試作｜部品加工｜金型｜治具｜セットアップ｜省力化機器",
+    "url": "https://www.kogax.co.jp/publics/index/18/",
+    "pass": 1
+   },
+   {
+    "quote": "保有設備一覧｜群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛造｜難削｜切削｜試作｜部品加工｜金型｜治具｜セットアップ｜省力化機器",
+    "url": "https://www.kogax.co.jp/publics/index/42/",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報｜群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛造｜難削｜切削｜試作｜部品加工｜金型｜治具｜セットアップ｜省力化機器",
+    "url": "https://www.kogax.co.jp/publics/index/44/",
+    "pass": 1
+   },
+   {
+    "quote": "鍛造・切削｜群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛造｜難削｜切削｜試作｜部品加工｜金型｜治具｜セットアップ｜省力化機器",
+    "url": "https://www.kogax.co.jp/publics/index/22/",
+    "pass": 1
+   },
+   {
+    "quote": "金属製品の試作・金型治具作成から鍛造加工・切削加工までの一貫加工が特徴です",
+    "url": "https://dwp.jp/proguide/kogax_lp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "金属製品の試作・金型治具作成から鍛造加工・切削加工までの一貫加工が特徴です",
+    "url": "https://dwp.jp/proguide/kogax_lp2/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛造｜難削｜切削｜試作｜部品加工｜金型｜治具｜セットアップ｜省力化機器",
+    "url": "https://www.kogax.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "精密部品加工、金型加工、3D加工、鋳型・製缶品加工を中心に、お客様のご要望に合わせた最適なプランでお応えいたします",
+    "url": "https://www.kogax.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "省人化したい、自動化したい、加工・検査・測定治具が欲しい",
+    "url": "https://www.kogax.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "治具の設計製作から製品の寸法出し、現地据付工事まで、ニーズに合わせた最適なプランをご提案いたします",
+    "url": "https://www.kogax.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ｜群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛造｜難削｜切削｜試作｜部品加工｜金型｜治具｜セットアップ｜省力化機器",
+    "url": "https://www.kogax.co.jp/publics/index/5/",
+    "pass": 1
+   },
+   {
+    "quote": "治具・セットアップ・自動化｜群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛造｜難削｜切削｜試作｜部品加工｜金型｜治具｜セットアップ｜省力化機器",
+    "url": "https://www.kogax.co.jp/publics/index/17/",
+    "pass": 1
+   },
+   {
+    "quote": "コガックスは長年、切削・冷間鍛造の量産加工用の自動化による省力化ライン、加工治具の設計・製作、専用機の設計・製作を独自に開発して参りました",
+    "url": "https://www.kogax.co.jp/publics/index/17/",
+    "pass": 1
+   },
+   {
+    "quote": "治具の設計製作から製品の寸法出し、現地据付工事まで",
+    "url": "https://www.kogax.co.jp/publics/index/17/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要｜群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛造｜難削｜切削｜試作｜部品加工｜金型｜治具｜セットアップ｜省力化機器",
+    "url": "https://www.kogax.co.jp/publics/index/3/",
+    "pass": 1
+   },
+   {
+    "quote": "沿革｜群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛造｜難削｜切削｜試作｜部品加工｜金型｜治具｜セットアップ｜省力化機器",
+    "url": "https://www.kogax.co.jp/publics/index/64/",
+    "pass": 1
+   },
+   {
+    "quote": "金型加工機を導入（CAD・CAMによる3次元加工）する",
+    "url": "https://www.kogax.co.jp/publics/index/64/",
+    "pass": 1
+   },
+   {
+    "quote": "一般事業主行動計画｜群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛造｜難削｜切削｜試作｜部品加工｜金型｜治具｜セットアップ｜省力化機器",
+    "url": "https://www.kogax.co.jp/publics/index/33/",
+    "pass": 1
+   },
+   {
+    "quote": "コガックスの鍛造製品｜群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛造｜難削｜切削｜試作｜部品加工｜金型｜治具｜セットアップ｜省力化機器",
+    "url": "https://www.kogax.co.jp/publics/index/36/",
+    "pass": 1
+   },
+   {
+    "quote": "試作・部品加工｜群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛造｜難削｜切削｜試作｜部品加工｜金型｜治具｜セットアップ｜省力化機器",
+    "url": "https://www.kogax.co.jp/publics/index/18/",
+    "pass": 1
+   },
+   {
+    "quote": "保有設備一覧｜群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛造｜難削｜切削｜試作｜部品加工｜金型｜治具｜セットアップ｜省力化機器",
+    "url": "https://www.kogax.co.jp/publics/index/42/",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報｜群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛造｜難削｜切削｜試作｜部品加工｜金型｜治具｜セットアップ｜省力化機器",
+    "url": "https://www.kogax.co.jp/publics/index/44/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体関係や家電部品まで幅広く取り扱っています",
+    "url": "https://www.kogax.co.jp/publics/index/44/",
+    "pass": 1
+   },
+   {
+    "quote": "鍛造・切削｜群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛造｜難削｜切削｜試作｜部品加工｜金型｜治具｜セットアップ｜省力化機器",
+    "url": "https://www.kogax.co.jp/publics/index/22/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社が日々生産しております自動車部品の鍛造・切削・研削加工などの加工過程で出た銅の端材を使い、消臭、カビやぬめりを防止する商品「 CU agein 」を開発・販売いたしました",
+    "url": "https://mono.ipros.com/company/detail/2079239/category/",
+    "pass": 3
+   },
+   {
+    "quote": "工程設計、金型設計、金型製作は自社で行う事でスピーディな製品化を最も得意としているメーカーでございます",
+    "url": "https://mono.ipros.com/company/detail/2079239/category/",
+    "pass": 3
+   },
+   {
+    "quote": "金属製品の試作・金型治具作成から鍛造加工・切削加工までの一貫加工が特徴です",
+    "url": "https://dwp.jp/proguide/kogax_lp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "近年は、自動車関連だけでなく、半導体関係や家電部品などのお客様へもご提供を始めました",
+    "url": "https://dwp.jp/proguide/kogax_lp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "当社が作る製品が使われるのは、かつてない激しい変化が起きている自動車産業です",
+    "url": "https://dwp.jp/proguide/kogax_lp2/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車メーカーの合従連衡は同業だけでなく家電メーカーや携帯メーカーに及んでいます",
+    "url": "https://dwp.jp/proguide/kogax_lp2/",
+    "pass": 3
+   },
+   {
+    "quote": "金属製品の試作・金型治具作成から鍛造加工・切削加工までの一貫加工が特徴です",
+    "url": "https://dwp.jp/proguide/kogax_lp2/",
+    "pass": 3
+   },
+   {
+    "quote": "近年は、自動車関連だけでなく、半導体関係や家電部品などのお客様へもご提供を始めました",
+    "url": "https://dwp.jp/proguide/kogax_lp2/",
+    "pass": 3
+   },
+   {
+    "quote": "精密部品加工、金型加工、3D加工、鋳型・製缶品加工",
+    "url": "https://dwp.jp/proguide/kogax_lp2/",
+    "pass": 3
+   },
+   {
+    "quote": "治具の設計製作から製品の寸法出し、現地据付工事",
+    "url": "https://dwp.jp/proguide/kogax_lp2/",
+    "pass": 3
+   },
+   {
+    "quote": "営業 - 自動車部品を中心とした金属加工の営業",
+    "url": "https://dwp.jp/proguide/kogax_lp2/",
+    "pass": 3
+   },
+   {
+    "quote": "治具の組み立て、配線、配管、製図等を行っています",
+    "url": "https://dwp.jp/proguide/kogax_lp2/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ｜群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛造｜難削｜切削｜試作｜部品加工｜金型｜治具｜セットアップ｜省力化機器",
+    "url": "https://www.kogax.co.jp/publics/index/5/",
+    "pass": 1
+   },
+   {
+    "quote": "■返信メールをお受け取りいただけるよう、受信設定（迷惑メール設定）等をお確かめください",
+    "url": "https://www.kogax.co.jp/publics/index/5/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "金型加工機を導入（CAD・CAMによる3次元加工）する",
+    "url": "https://www.kogax.co.jp/publics/index/64/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質：C2700（真鍮）",
+    "url": "https://www.kogax.co.jp/publics/index/36/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SCM415",
+    "url": "https://www.kogax.co.jp/publics/index/36/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：S25C",
+    "url": "https://www.kogax.co.jp/publics/index/36/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：A6061",
+    "url": "https://www.kogax.co.jp/publics/index/36/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：A6063",
+    "url": "https://www.kogax.co.jp/publics/index/36/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SUS304 SUS430",
+    "url": "https://www.kogax.co.jp/publics/index/36/",
+    "pass": 1
+   },
+   {
+    "quote": "材質 SKS3 15×120",
+    "url": "https://www.kogax.co.jp/publics/index/18/",
+    "pass": 1
+   },
+   {
+    "quote": "材質 SCM415 φ26",
+    "url": "https://www.kogax.co.jp/publics/index/18/",
+    "pass": 1
+   },
+   {
+    "quote": "材質 デンスバー 40",
+    "url": "https://www.kogax.co.jp/publics/index/18/",
+    "pass": 1
+   },
+   {
+    "quote": "材質 NAK55 φ15",
+    "url": "https://www.kogax.co.jp/publics/index/18/",
+    "pass": 1
+   },
+   {
+    "quote": "材質 A7050 φ60",
+    "url": "https://www.kogax.co.jp/publics/index/18/",
+    "pass": 1
+   },
+   {
+    "quote": "材質 DC53 φ120",
+    "url": "https://www.kogax.co.jp/publics/index/18/",
+    "pass": 1
+   },
+   {
+    "quote": "材質 DC53 φ65",
+    "url": "https://www.kogax.co.jp/publics/index/18/",
+    "pass": 1
+   },
+   {
+    "quote": "材質 DC53 36",
+    "url": "https://www.kogax.co.jp/publics/index/18/",
+    "pass": 1
+   },
+   {
+    "quote": "材質 S50C 400",
+    "url": "https://www.kogax.co.jp/publics/index/18/",
+    "pass": 1
+   },
+   {
+    "quote": "材質 S50C 40×300×400",
+    "url": "https://www.kogax.co.jp/publics/index/18/",
+    "pass": 1
+   },
+   {
+    "quote": "材質 SUS304 φ100×400",
+    "url": "https://www.kogax.co.jp/publics/index/18/",
+    "pass": 1
+   },
+   {
+    "quote": "幅広いアルミ材質の冷間鍛造の実績がございます",
+    "url": "https://mono.ipros.com/company/detail/2079239/category/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "試作・部品加工｜群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛造｜...事業内容｜コガックス株式会社 - dwp.jp【小ロット対応】プリプレグの少量試作開発の流れと相談 ポイント | ...コガックスの製品・サービス一覧｜イプロスものづくりKOVAX（株式会社コバックス）｜研磨布紙・研磨用品の総合メーカー製品紹介 | 小ロット量産 | 株式会社トピア「試作」のリーディングカ... — | トップページ | 会社概要 | 鍛造・切削 | 試作・部品加工 | 治具・セットアップ・自動化 | 保有設備一覧 | 採用情報 | お問い合わせ | 〒379-2221 群馬県伊勢崎市国定町1丁目104番地11 TEL：0270-62-7811 FAX：0270-62-8585 試作・部品加工 精密部品加工、金型加工、3D加工、鋳型・製缶品加工を中心に、お客様のご要望に合わせた最適なプランでお応えいたしま",
+    "url": "https://www.kogax.co.jp/publics/index/18/",
+    "pass": 3
+   },
+   {
+    "quote": "コガックスの製品・サービス一覧｜イプロスものづくり — May 8, 2019 · コガックス の製品・サービス一覧です。 金属部品の加工の事なら当社にお任せください！ 当社は、自動車向けを中心とした冷・温間鍛造、切削加工部品をお客様に 満足していただける製品としてお届けしてまいりました。",
+    "url": "https://mono.ipros.com/company/detail/2079239/category/",
+    "pass": 3
+   },
+   {
+    "quote": "群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛造｜難削｜切削｜試作... — 5 days ago · 精密部品加工、金型加工、3D加工、鋳型・製缶品加工を中心に、お客様のご要望に合わせた最適なプランでお応えいたします。 一品ものから小中ロットまで、何でもご相談ください。",
+    "url": "https://www.kogax.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容｜コガックス株式会社 - dwp.jp — 試作・部品加工 精密部品加工、金型加工、3D加工、鋳型・製缶品加工を中心に、お客様のご要望に合わせた最適なプランでお応えいたします。 一品ものから小中ロットまで、何でもご相談ください。",
+    "url": "https://dwp.jp/proguide/kogax_lp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛造｜難削｜...会社概要｜コガックス株式会社 - dwp.jp企業情報｜コガックス株式会社 - dwp.jpコガックス株式会社 - 会社概要コガックス株式会社 | 加工会社ナビ国内拠点・関連企業｜群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛...会社概要 | KOVAX（株式会社コバックス）｜研磨布紙・研磨用品の総合... — インスタアカウント：cuagainkogax 大きな地図で見る コガックス株式会社 〒379-2221 群馬県伊勢崎市 国定町1丁目104番地11 TEL.0270-62-7811 FAX.0270-62-8585 カーエアコン用コンプレッサー部品 燃料制御部品・電子部品の製造 専用機・省力機器の開発・設計製作 試作 ... また、量産加工を行う中で、設計開発から生産工程の構築ノウハウを活かしたサービス「工作機械",
+    "url": "https://www.kogax.co.jp/publics/index/3/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜コガックス株式会社 - dwp.jp企業情報｜コガックス株式会社 - dwp.jpコガックス株式会社 - 会社概要コガックス株式会社 | 加工会社ナビ国内拠点・関連企業｜群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛...会社概要 | KOVAX（株式会社コバックス）｜研磨布紙・研磨用品の総合... — また、量産加工を行う中で、設計開発から生産工程の構築ノウハウを活かしたサービス「工作機械のセットアップ事業」を2013年から開始し、お客様から好評を得ています。 会社概要 金属製品の試作・金型治具作成から鍛造加工・切削加工までの一貫加工が特徴です。 近年は、自動車関連だけでなく、半導体関係や家電部品などのお客様へもご提供を始めました。 コガックス株式会社の事業概要 自動車部品製造及び製造設備周辺補助機器の設計製造販売を行っております。 自社設計製作専用機設備による柔軟で合理的な生産",
+    "url": "https://dwp.jp/proguide/kogax_lp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報｜コガックス株式会社 - dwp.jp — 会社概要 金属製品の試作・金型治具作成から鍛造加工・切削加工までの一貫加工が特徴です。 近年は、自動車関連だけでなく、半導体関係や家電部品などのお客様へもご提供を始めました。",
+    "url": "https://dwp.jp/proguide/kogax_lp2/",
+    "pass": 3
+   },
+   {
+    "quote": "コガックス株式会社 - 会社概要 — コガックス株式会社の事業概要 自動車部品製造及び製造設備周辺補助機器の設計製造販売を行っております。 自社設計製作専用機設備による柔軟で合理的な生産体制が当社の特長です。",
+    "url": "https://www.atengineer.com/pr/kogax/company",
+    "pass": 3
+   },
+   {
+    "quote": "国内拠点・関連企業｜群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛... — すぐれた殺菌性 大きな地図で見る コガックス株式会社 〒379-2221 群馬県伊勢崎市 国定町1丁目104番地11 TEL.0270-62-7811 FAX.0270-62-8585 カーエアコン用コンプレッサー部品 燃料制御部品・電子部品の製造 専用機・省力機器の開発・設計製作 試作・金型製作",
+    "url": "https://www.kogax.co.jp/publics/index/30/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛造｜難...群馬県｜伊勢崎市｜コガックス株式会社｜冷間鍛造｜難削｜切削｜試作...お問い合わせ| 株式会社 コクゴ - KOKUGOお問い合わせTOP – 株式会社コガネイ - KOGANEIメールで問い合わせをしたが返信が来ない。 | 製造業の技術者研修のコ...お問い合わせ | KAGOYAお問い合わせ｜株式会社コックス — 回答に時間がかかる場合がありますので、お急ぎの方はお電話にてお問い合わせください。 返信メールをお受け取りいただけるよう、受信設定（迷惑メール設定）等をお確かめください。 5 days ago · 精密部品加工、金型加工、3D加工、鋳型・製缶品加工を中心に、お客様のご要望に合わせた最適なプランでお応えいたします。 一品ものから小中ロットまで、何でもご相談ください。 SSLの利用について 当サイトでは、個人情",
+    "url": "https://www.kogax.co.jp/publics/index/5/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "コガックス on X: \"このブルーアイズはやってた時代のせいかレア度が... コガックス @koga_2126 Show translation このブルーアイズはやってた時代のせいかレア度が低くてすぐ手に入るブルーアイズってイメージがある🤣 TAKA @6GXVhg0rnYhuMeF Apr 2, 2022 結局は青眼の白龍が最強だった時代の遊戯王が1番好きなんだよね😘👍 10:42 PM · Apr 3, 2022 · 1",
+    "url": "https://x.com/koga_2126/status/1510749629356584960",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "コガックス株式会社 | Isesaki-shi Gunma - Facebookコガックス株式会社 - FacebookFacebook - log in or sign upコガックス かぶしきかいしゃ - FacebookTakashi Matsumoto - Facebook古川/こがわです - Facebookコガックス株式会社 - ほぼ完売致しました。 大変好評いただいており... コガックス株式会社, Isesaki-shi. 5 followers · 1 talking about this. 弊社は1947年の創業以来、幾多の技術を積み重ねて参りました。 金属製品の試作・金型治具作成から鍛造加工・切削加工までの一貫加工が特徴です。 コガックス株式会社 Connect with friends and the world around you on Facebook. コガ",
+    "url": "https://www.facebook.com/kogaxcojp/",
+    "pass": 3
+   },
+   {
+    "quote": "コガックス株式会社 - Facebook コガックス株式会社",
+    "url": "https://www.facebook.com/コガックス株式会社-714716365221352/",
+    "pass": 3
+   },
+   {
+    "quote": "コガックス かぶしきかいしゃ - Facebook コガックス かぶしきかいしゃ is on Facebook. Join Facebook to connect with コガックス かぶしきかいしゃ and others you may know. Facebook gives people the power to share and makes...",
+    "url": "https://www.facebook.com/61561356247633/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kogax.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogax.co.jp/publics/index/5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogax.co.jp/publics/index/17/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogax.co.jp/publics/index/3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogax.co.jp/publics/index/64/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogax.co.jp/publics/index/33/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogax.co.jp/publics/index/36/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogax.co.jp/publics/index/18/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogax.co.jp/publics/index/42/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogax.co.jp/publics/index/44/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogax.co.jp/publics/index/22/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.kogax.co.jp/files/libs/938/202302020951277506.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.kogax.co.jp/files/libs/1192/202507241508397519.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.kogax.co.jp/files/libs/1193/202507241508549962.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.kubo-co.net/column/3572.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2079239/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dwp.jp/proguide/kogax_lp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dwp.jp/proguide/kogax_lp2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corporate.kokugo.co.jp/inquiry",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cogaku.co.jp/faq/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/koga_2126/status/1510749629356584960",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kogaxcojp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/コガックス株式会社-714716365221352/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61561356247633/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "コガックス 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.kogax.co.jp/publics/index/18/",
+    "https://www.kubo-co.net/column/3572.html",
+    "https://mono.ipros.com/company/detail/2079239/category/",
+    "https://www.kogax.co.jp/",
+    "https://dwp.jp/proguide/kogax_lp/service/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://www.kovax.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "コガックス 会社概要 事業内容",
+   "results": [
+    "https://www.kogax.co.jp/publics/index/3/",
+    "https://dwp.jp/proguide/kogax_lp/about/",
+    "https://dwp.jp/proguide/kogax_lp2/",
+    "https://www.atengineer.com/pr/kogax/company",
+    "https://www.kogax.co.jp/publics/index/30/",
+    "https://eigyo-mfg.com/service/navi/company/SO2C44eknbvz",
+    "https://www.kovax.com/company/profile/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "コガックス お問い合わせ メール",
+   "results": [
+    "https://www.kogax.co.jp/publics/index/5/",
+    "https://corporate.kokugo.co.jp/inquiry",
+    "https://www.cogaku.co.jp/faq/inquiry/",
+    "https://www.kagoya.jp/support/inquiry/",
+    "https://www.cox-online.co.jp/contact/",
+    "https://www.kogax.co.jp/",
+    "https://www.koganei.co.jp/inquiries/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com コガックス",
+   "results": [
+    "https://note.com/kogattuo",
+    "https://note.com/kogattuo/all",
+    "https://note.com/kogat",
+    "https://note.com/kogattuo/n/n37294de057a4",
+    "https://note.com/kagox/n/n7250d2b0d7a2",
+    "https://tales.note.com/",
+    "https://note.com/fasmcckd/n/n48921bb215da"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com コガックス",
+   "results": [
+    "https://x.com/koga_2126/status/1510749629356584960",
+    "https://x.com/kogattuo",
+    "https://x.com/_kogax_",
+    "https://x.com/kogattuo/status/2108189899413455329",
+    "https://x.com/kogagako",
+    "https://x.com/rocketkoga",
+    "https://x.com/kogattuo/status/2117635213845270744"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com コガックス",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com コガックス",
+   "results": [
+    "https://www.facebook.com/kogaxcojp/",
+    "https://www.facebook.com/コガックス株式会社-714716365221352/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/61561356247633/",
+    "https://www.facebook.com/takashi.matsumoto.9674/",
+    "https://www.facebook.com/61550067504472/",
+    "https://www.facebook.com/kogaxcojp/posts/ほぼ完売致しました大変好評いただいております銅パワーを実感してください道の駅-水紀行館-みなかみ-抗菌銅/732353905559961/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "コガックス note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.kogax.co.jp/publics/index/73/",
+    "https://www.nikkan.co.jp/articles/view/00786003",
+    "https://www.kogax.co.jp/publics/index/25/",
+    "https://article.wn.com/view/WNAT09311c7d09d9572f8c08eb132a3dad8d/",
+    "https://www.smi.or.jp/members/detail.php?id=11",
+    "https://note.com/mikasaxray/n/n17ba1d4a55f2"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "コガックス X 投稿",
+   "results": [
+    "https://www.kogax.co.jp/",
+    "https://x.com/kogattuo/status/2108190570007191844",
+    "https://x.com/kogattuo/status/2098005393305972911",
+    "https://x.com/_kogax_",
+    "https://x.com/kogattuo/status/2117635213845270744",
+    "https://x.com/kogattuo/status/2108189899413455329",
+    "https://x.com/kogattuo/status/2099453696753250786"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "拠点": "記載なし（3回確認済み：公式11頁／PDF・画像3件／外部10頁・検索9回）"
+ }
+}

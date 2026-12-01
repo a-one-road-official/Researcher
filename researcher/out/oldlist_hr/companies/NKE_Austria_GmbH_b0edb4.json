@@ -1,0 +1,886 @@
+{
+ "name": "NKE Austria GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜Industrial Components / Bearings｜AUMS不適合",
+ "researched_at": "2026-12-01T08:02:02.461993+00:00",
+ "official_url": "https://www.nke.at/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "Address",
+    "value": "Im Stadtgut Zone C 4 A - 4407 Steyr",
+    "url": "https://www.metalltechnischeindustrie.at/en/firms-products/details/nke-austria-gmbh/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Your browser does not support the video tag.",
+    "url": "https://industry.fersa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision industrial bearing solutions",
+    "url": "https://industry.fersa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bearings have driven the evolution of industries, transformed transportation, and improved the quality of human life. With our rich heritage of precision engineering and manufacturing, we have been a cornerstone in this journey.",
+    "url": "https://industry.fersa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "At NKE we are experts in industrial applications, and we pride ourselves on pushing the limits of industrial motion, as we continue to deliver",
+    "url": "https://industry.fersa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "that enhance efficiency, reliability, and performance across various industries. Our commitment to excellence and innovation ensures that our premium quality bearings are designed to excel under the most demanding conditions, helping to shape a better and more sustainable world.",
+    "url": "https://industry.fersa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We manufacture high-precision, custom-made bearing solutions for industrial OEMs, and a wide range of top-performance bearings for the industrial aftermarket.",
+    "url": "https://industry.fersa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our advanced engineering capabilities and commitment to innovation drive us to develop new bearing technologies that improve bearing performance, connectivity, durability, efficiency, and insulation.",
+    "url": "https://industry.fersa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "NKE: Austrian Engineering Excellence in Premium Bearings | Global Solutions",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "At NKE, we carry forward a proud Austrian legacy of precision engineering and manufacturing excellence that dates back to 1996.",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "Founded by senior experts from the renowned Steyr Wälzlager, we have established ourselves as a premium bearing manufacturer, offering innovative solutions that drive industries forward.",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "Engineering precision, powering industries",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "s a manufacturer of premium bearings, we specialize in delivering high-performance solutions across critical sectors:",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "Quality without compromise",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "Prestigious Austria Quality Seal (awarded 2021",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "These founders brought with them decades of bearing manufacturing experience and a commitment to premium quality that would define our future.",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "•Development of our initial product portfolio",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "•Creation of our core engineering and quality processes",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "•Recognition as a premium-class bearing manufacturer",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "•Expansion of product lines across industrial sectors",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "•Enhancement of production capacity",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "•Strengthening of global market presence",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "•Development of new product lines",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "Present Day: A Global Force in Motion",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "•6 state-of-the-art production centers",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "•A workforce of over 1000 skilled professionals",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "•Global OEM and aftermarket footprint",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "Our history is not just a timeline of events – it's a story of continuous improvement, innovation, and dedication to excellence.",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "From our Austrian roots to our global presence today, every step in our journey has strengthened our commitment to delivering premium bearing solutions that power industry worldwide.",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "Centrifugal Lift Sprags Flywheel",
+    "url": "https://www.hklbearings.com/en/products/27DZz8arU0IzEtI8",
+    "pass": 3
+   },
+   {
+    "quote": "Linear Bearing (Cylindrical) Products",
+    "url": "https://www.hklbearings.com/en/products/27DZz8arU0IzEtI8",
+    "pass": 3
+   },
+   {
+    "quote": "High-precision positioning stage",
+    "url": "https://www.hklbearings.com/en/products/27DZz8arU0IzEtI8",
+    "pass": 3
+   },
+   {
+    "quote": "Umbrella Organization Energy-Climate Protection",
+    "url": "https://www.metalltechnischeindustrie.at/en/firms-products/details/nke-austria-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Working group: pumps and compressors",
+    "url": "https://www.metalltechnischeindustrie.at/en/firms-products/details/nke-austria-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Search for companies & products",
+    "url": "https://www.metalltechnischeindustrie.at/en/firms-products/details/nke-austria-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Database for products and companies of Metaltechnology Industries in Austria",
+    "url": "https://www.metalltechnischeindustrie.at/en/firms-products/details/nke-austria-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "\"Cool Apprenticeship with Heavy Metal\" - campaign for apprentices initiated by Metaltechnology Austria",
+    "url": "https://www.metalltechnischeindustrie.at/en/firms-products/details/nke-austria-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Your privacy settings",
+    "url": "https://www.metalltechnischeindustrie.at/en/firms-products/details/nke-austria-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Your data protection settings",
+    "url": "https://www.metalltechnischeindustrie.at/en/firms-products/details/nke-austria-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Contains the ID of the TYPO3 backend login provider used.",
+    "url": "https://www.metalltechnischeindustrie.at/en/firms-products/details/nke-austria-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing & Analytics",
+    "url": "https://www.metalltechnischeindustrie.at/en/firms-products/details/nke-austria-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "https://matomo.org/privacy-policy/",
+    "url": "https://www.metalltechnischeindustrie.at/en/firms-products/details/nke-austria-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.yumpu.com/de/info/privacy_policy",
+    "url": "https://www.metalltechnischeindustrie.at/en/firms-products/details/nke-austria-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "NKE AUSTRIA GmbH is a manufacturer of rolling bearings in the premium class with around 100 employees and export to more than 60 countries. As a part of the Fersa Group with production and R&D sites in Austria, Spain and China, and additional logistic centers in Brasil and USA we are selling EUR 70 million in the automotive, agri-tech, mechanical and electrical drives sectors.",
+    "url": "https://growjo.com/company/NKE_AUSTRIA_GmbH",
+    "pass": 3
+   },
+   {
+    "quote": "Apollo.io API Pricing",
+    "url": "https://growjo.com/company/NKE_AUSTRIA_GmbH",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Experience Austrian Quality & Industrial Bearing Excellence",
+    "url": "https://industry.fersa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision industrial bearing solutions",
+    "url": "https://industry.fersa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bearings have driven the evolution of industries, transformed transportation, and improved the quality of human life. With our rich heritage of precision engineering and manufacturing, we have been a cornerstone in this journey.",
+    "url": "https://industry.fersa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "At NKE we are experts in industrial applications, and we pride ourselves on pushing the limits of industrial motion, as we continue to deliver",
+    "url": "https://industry.fersa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We manufacture high-precision, custom-made bearing solutions for industrial OEMs, and a wide range of top-performance bearings for the industrial aftermarket.",
+    "url": "https://industry.fersa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We deliver value and reliability to several industries including wind energy, railway, electric motors and general industrial applications with a wide range of solutions.",
+    "url": "https://industry.fersa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "At NKE, we carry forward a proud Austrian legacy of precision engineering and manufacturing excellence that dates back to 1996.",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "Founded by senior experts from the renowned Steyr Wälzlager, we have established ourselves as a premium bearing manufacturer, offering innovative solutions that drive industries forward.",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "Today, as part of the Fersa corporate group, we combine our rich Austrian heritage with Fersa´s global manufacturing and quality capabilities to deliver exceptional industrial bearing solutions worldwide.",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "s a manufacturer of premium bearings, we specialize in delivering high-performance solutions across critical sectors:",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Applications",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "These founders brought with them decades of bearing manufacturing experience and a commitment to premium quality that would define our future.",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "•Recognition as a premium-class bearing manufacturer",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "•Expansion of product lines across industrial sectors",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "•Integration with Fersa's global manufacturing network",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "•Integration of advanced manufacturing technologies",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "A crowning achievement in our quality journey was the awarding of the Austria Quality Seal, recognizing our unwavering commitment to excellence in manufacturing and service.",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "Today, NKE stands as the Industrial Division of Fersa Group, combining:",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive wheel drum bearings",
+    "url": "https://www.hklbearings.com/en/products/27DZz8arU0IzEtI8",
+    "pass": 3
+   },
+   {
+    "quote": "Federation of the Austrian Automotive Industry and its Component Suppliers",
+    "url": "https://www.metalltechnischeindustrie.at/en/firms-products/details/nke-austria-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Working group: Austrian Steel Pipe Manufacturers",
+    "url": "https://www.metalltechnischeindustrie.at/en/firms-products/details/nke-austria-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Working group: Industrial furnaces",
+    "url": "https://www.metalltechnischeindustrie.at/en/firms-products/details/nke-austria-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Working group: Locks and Building Hardware Manufacturers",
+    "url": "https://www.metalltechnischeindustrie.at/en/firms-products/details/nke-austria-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Working group: Machine Tools Manufacturers",
+    "url": "https://www.metalltechnischeindustrie.at/en/firms-products/details/nke-austria-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "NKE AUSTRIA GmbH is a manufacturer of rolling bearings in the premium class with around 100 employees and export to more than 60 countries. As a part of the Fersa Group with production and R&D sites in Austria, Spain and China, and additional logistic centers in Brasil and USA we are selling EUR 70 million in the automotive, agri-tech, mechanical and electrical drives sectors.",
+    "url": "https://growjo.com/company/NKE_AUSTRIA_GmbH",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Powering OEMs and MRO Specialists",
+    "url": "https://industry.fersa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We manufacture high-precision, custom-made bearing solutions for industrial OEMs, and a wide range of top-performance bearings for the industrial aftermarket.",
+    "url": "https://industry.fersa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "•Global OEM and aftermarket footprint",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "At NKE, we carry forward a proud Austrian legacy of precision engineering and manufacturing excellence that dates back to 1996.",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "Today, as part of the Fersa corporate group, we combine our rich Austrian heritage with Fersa´s global manufacturing and quality capabilities to deliver exceptional industrial bearing solutions worldwide.",
+    "url": "https://industry.fersa.com/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "NKE AUSTRIA GmbH: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/NKE_AUSTRIA_GmbH",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/NKE_AUSTRIA_GmbH",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/NKE_AUSTRIA_GmbH",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/NKE_AUSTRIA_GmbH",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/NKE_AUSTRIA_GmbH",
+    "pass": 3
+   },
+   {
+    "quote": "NKE AUSTRIA GmbH is a manufacturer of rolling bearings in the premium class with around 100 employees and export to more than 60 countries. As a part of the Fersa Group with production and R&D sites in Austria, Spain and China, and additional logistic centers in Brasil and USA we are selling EUR 70 million in the automotive, agri-tech, mechanical and electrical drives sectors.",
+    "url": "https://growjo.com/company/NKE_AUSTRIA_GmbH",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "NKE AUSTRIA bearings-承格軸承股份有限公司│JNS日本滾針軸承、STIEBER德國單向軸承、HEPHAIST日本直線軸承 台灣總代理",
+    "url": "https://www.hklbearings.com/en/products/27DZz8arU0IzEtI8",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "NKE AUSTRIA GmbH - Company Profile & Staff Directory | ContactOut — NKE AUSTRIA GmbH is a Mechanical Or Industrial Engineering company with 57 employees. Access NKE AUSTRIA GmbH's email format and NKE AUSTRIA GmbH staff directory for direct contact details of 57 employees.",
+    "url": "https://contactout.com/company/NKE-AUSTRIA-GmbH-37085",
+    "pass": 3
+   },
+   {
+    "quote": "NKE Austria GmbH — NKE Austria GmbH ... Products All types of roller bearings AI-translated Angular contact ball bearings AI-translated Axial ball bearing AI-translated Bearing housing AI-translated Bearing housing, also with a built-in rolling bearing AI-translated Bearings for machines AI-translated Components for wind turbines AI-translated",
+    "url": "https://www.metalltechnischeindustrie.at/en/firms-products/details/nke-austria-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "NKE Austria GmbH — NKE AUSTRIA GmbH is a premium bearing manufacturer with headquarters in Steyr, Austria. The company was founded in 1996 by a group of senior staff members of the former Steyr Wälzlager. The company offers both standard and special bearings for all industrial applications.",
+    "url": "https://www.metalltechnischeindustrie.at/en/firms-products/details/nke-austria-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "NKE Austria GmbH - Bearing-Expo.com — Bearing manufacturer NKE Austria GmbH has developed hybrid bearings for precisely these applications. NKE hybrid bearings consist of ultrapure steel bearing rings and ceramic rolling elements made of bearing grade silicon nitride Si3N4 .",
+    "url": "https://www.bearing-expo.com/exhibits/112-hybrid-bearings-from-nke-are-suitable-for-tough-industrial-applications",
+    "pass": 3
+   },
+   {
+    "quote": "NKE AUSTRIA GmbH – Market Position & Workforce Comparison – 2026 — Revenue, valuation, and funding figures for NKE AUSTRIA GmbH are estimates based on publicly available information, industry analysis, regulatory filings, company-provided profile updates, and proprietary data aggregation methods.",
+    "url": "https://compworth.com/company/nke-austria-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "NKE AUSTRIA GmbH Information - RocketReachNKE AUSTRIA GmbH: Revenue, Competitors, Alternatives - GrowjoNKE AUSTRIA - Overview, News & Similar companies | ZoomInfo.comNKE Austria GmbH - Firmenbuch & Jahresabschlüsse kostenlosNKE Revenue, Funding & ValuationNKE Austria GmbH, Steyr-Gleink, Austria - North Data — NKE AUSTRIA GmbH is a Machinery Manufacturing, Industrial Machinery & Equipment, and Manu",
+    "url": "https://rocketreach.co/nke-austria-gmbh-profile_b5d3684af42e4654",
+    "pass": 3
+   },
+   {
+    "quote": "NKE AUSTRIA GmbH: Revenue, Competitors, Alternatives - Growjo — As a part of the Fersa Group with production and R&D sites in Austria, Spain and China, and additional logistic centers in Brasil and USA we are selling EUR 70 million in the automotive, agri-tech, mechanical and electrical drives sectors.",
+    "url": "https://growjo.com/company/NKE_AUSTRIA_GmbH",
+    "pass": 3
+   },
+   {
+    "quote": "NKE Austria GmbH - Firmenbuch & Jahresabschlüsse kostenlos — NKE Austria GmbH ist im österreichischen Firmenbuch unter FN 145391k als Gesellschaft mit beschränkter Haftung mit Sitz in Steyr eingetragen.",
+    "url": "https://www.firmenatlas.com/firma/145391k",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Questions? – Send an E-Mail to",
+    "url": "https://www.metalltechnischeindustrie.at/en/firms-products/details/nke-austria-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "E-Mail: office@fmti.at",
+    "url": "https://www.metalltechnischeindustrie.at/en/firms-products/details/nke-austria-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/NKE_AUSTRIA_GmbH",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/NKE_AUSTRIA_GmbH",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "NKE AUSTRIA GmbH on LinkedIn: #nkeaustria #nke #nkebearings # ... NKE collaborates with wind turbine manufacturers, generator manufacturers and service providers worldwide to develop and implement the best possible bearing solutions for their specific...",
+    "url": "https://www.linkedin.com/posts/nke-austria-gmbh_nkeaustria-nke-nkebearings-activity-7037346081302528000-gmMR",
+    "pass": 3
+   },
+   {
+    "quote": "Veronika Krempl – Head of Information Management at NKE ...NKE AUSTRIA GmbH auf LinkedIn: #nkeaustria #campussteyr # ...NKE Bearings Indonesia Region - Made in AustriaRoberto Elgorriaga - Gerente superior de ingeniería en NKE ... Head of Information Management at NKE AUSTRIA GmbH · Berufserfahrung: NKE AUSTRIA GmbH · Standort: Österreich · 335 Kontakte auf LinkedIn. Sehen Sie sich das Profil von V",
+    "url": "https://at.linkedin.com/in/veronika-krempl-763625122",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "NKE Austria GmbH - Facebook Aug 30, 2013 · Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/NKE-Austria-GmbH-334356320032964/",
+    "pass": 3
+   },
+   {
+    "quote": "NKE Austria GmbH - Facebook NKE Austria GmbH",
+    "url": "https://www.facebook.com/NKE-Austria-GmbH-107785118754914/",
+    "pass": 3
+   },
+   {
+    "quote": "NKE Bearings | Dhaka - FacebookRamsis Engineering Co. is an Authorized Distributor for NKE ...NKE Bearings - NKE BEARING FROM AUSTRIA AUTHORIZED: MOTION...This content isn't available right now - FacebookRodamientos NKE - Austria | NKE desarrolla, fabrica y ... Oct 22, 2021 · High class industrial Braring NKE FROM ASUTRIA AUTHORIZED Distributor :MOTION ENGINEERING LTD, UTTARA, Dhaka, Bangladesh Ap",
+    "url": "https://www.facebook.com/nkebearing/",
+    "pass": 3
+   },
+   {
+    "quote": "Ramsis Engineering Co. is an Authorized Distributor for NKE ... Apr 14, 2026 · NKE Bearings NKE AUSTRIA GmbH – a manufacturer of premium bearings – was founded in 1996 by a group of senior staff members of the former company Steyr Wälzlager. Within a decade, the NKE brand has emerged on the world bearing market as a significant alternative in the premium class. Ramsis Engineering Co. is an Authori",
+    "url": "https://www.facebook.com/RECbearings/videos/ramsis-engineering-co-is-an-authorized-distributor-for-nke-bearingsnke-austria-g/1498459615028063/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://industry.fersa.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.nke.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nke.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://industry.fersa.com/about_us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hklbearings.com/en/products/27DZz8arU0IzEtI8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nke.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://industry.fersa.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nke.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nke.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://industry.fersa.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://industry.fersa.com/about_us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://industry.fersa.com/about_us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.metalltechnischeindustrie.at/en/firms-products/details/nke-austria-gmbh/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.leaders21.com/en/success-stories/nke-austria/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://industry.fersa.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/nke-austria-gmbh",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/nke-austria-gmbh-profile_b5d3684af42e4654",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/NKE_AUSTRIA_GmbH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/nke-austria-gmbh/351644875",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/nke-austria-gmbh_nkeaustria-nke-nkebearings-activity-7037346081302528000-gmMR",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://at.linkedin.com/in/veronika-krempl-763625122",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/NKE-Austria-GmbH-334356320032964/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/NKE-Austria-GmbH-107785118754914/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nkebearing/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/RECbearings/videos/ramsis-engineering-co-is-an-authorized-distributor-for-nke-bearingsnke-austria-g/1498459615028063/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "NKE Austria GmbH 日本 導入",
+   "results": [
+    "https://www.nke.co.jp/",
+    "https://www.nke.co.jp/en/",
+    "https://industry.fersa.com/about_us",
+    "https://www.hklbearings.com/en/products/27DZz8arU0IzEtI8",
+    "https://rikeino-shigoto.jp/story/85",
+    "https://pdf.directindustry.com/ja/pdf/nke-austria-gmbh-26921.html",
+    "https://www.fersa.com/en/news/fersa-bearings-and-nke-austria-gmbh-form-strategic-alliance/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NKE Austria GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://www.nke.co.jp/",
+    "https://industry.fersa.com/",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://contactout.com/company/NKE-AUSTRIA-GmbH-37085",
+    "https://aftermarket.fersa.com/en/fersa-group",
+    "https://www.metalltechnischeindustrie.at/en/firms-products/details/nke-austria-gmbh/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NKE Austria GmbH Japan",
+   "results": [
+    "https://www.nke.co.jp/en/",
+    "https://www.nke.co.jp/",
+    "https://industry.fersa.com/",
+    "https://industry.fersa.com/about_us",
+    "https://www.metalltechnischeindustrie.at/en/firms-products/details/nke-austria-gmbh/",
+    "https://www.hklbearings.com/en/products/27DZz8arU0IzEtI8",
+    "https://www.metalltechnischeindustrie.at/ueber-uns/firmen-produkte/details/nke-austria-gmbh/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NKE Austria GmbH manufacturing customer case study",
+   "results": [
+    "https://industry.fersa.com/about_us",
+    "https://www.metalltechnischeindustrie.at/en/firms-products/details/nke-austria-gmbh/",
+    "https://www.leaders21.com/en/success-stories/nke-austria/",
+    "https://industry.fersa.com/",
+    "https://www.bearing-expo.com/exhibits/112-hybrid-bearings-from-nke-are-suitable-for-tough-industrial-applications",
+    "https://www.bearing-expo.com/companies/987-nke-austria-gmbh",
+    "https://www.advantageaustria.org/gn/company/en/nke-austria-gmbh-2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NKE Austria GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.servicenow.com/partners.html",
+    "https://www.mycompanyworks.com/reseller"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NKE Austria GmbH founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/nke-austria-gmbh",
+    "https://rocketreach.co/nke-austria-gmbh-profile_b5d3684af42e4654",
+    "https://growjo.com/company/NKE_AUSTRIA_GmbH",
+    "https://www.zoominfo.com/c/nke-austria-gmbh/351644875",
+    "https://www.firmenatlas.com/firma/145391k",
+    "https://prospeo.io/c/nke-revenue",
+    "https://www.northdata.com/NKE+Austria+GmbH,+Steyr-Gleink/145391k"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com NKE Austria GmbH",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/dashboard",
+    "https://note.com/r_i1356/n/neaf7d2b8eb4b",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com NKE Austria GmbH",
+   "results": [
+    "https://x.com/hashtag/nkeaustria",
+    "https://x.com/nke_kyoto",
+    "https://x.com/",
+    "https://x.com/EconomyApp/status/2072055028207251944",
+    "https://x.com/JesseRogersESPN/status/2126779497932579082",
+    "https://x.com/ByRobertMurray/status/2126423613406691718",
+    "https://x.com/7NewsBrisbane/status/2125869220307091754"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com NKE Austria GmbH",
+   "results": [
+    "https://at.linkedin.com/company/nke-fersa",
+    "https://www.linkedin.com/posts/nke-austria-gmbh_nkebearings-austrianquality-manufacturer-activity-6900433383357317120-nGne",
+    "https://www.linkedin.com/posts/nke-austria-gmbh_nkeaustria-nke-nkebearings-activity-7037346081302528000-gmMR",
+    "https://at.linkedin.com/in/veronika-krempl-763625122",
+    "https://de.linkedin.com/posts/nke-austria-gmbh_nkeaustria-campussteyr-fhooe-activity-6977579067231338496-3tnz",
+    "https://id.linkedin.com/in/nkeindonesia",
+    "https://ar.linkedin.com/in/roberto-elgorriaga-41541aa4"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com NKE Austria GmbH",
+   "results": [
+    "https://www.facebook.com/NKE-Austria-GmbH-334356320032964/",
+    "https://www.facebook.com/NKE-Austria-GmbH-107785118754914/",
+    "https://www.facebook.com/nkebearing/",
+    "https://www.facebook.com/RECbearings/videos/ramsis-engineering-co-is-an-authorized-distributor-for-nke-bearingsnke-austria-g/1498459615028063/",
+    "https://www.facebook.com/nkebearing/posts/nke-bearing-from-austriaauthorized-motion-engineering-ltd-should-be-solutionwwwm/812074745584074/",
+    "https://www.facebook.com/rodamientostiti/posts/nke-desarrolla-fabrica-y-comercializa-rodamientos-estándar-y-especiales-para-tod/809624892778461/",
+    "https://www.facebook.com/NKEBearings/posts/stay-tuned-exciting-insights-into-the-world-of-nke-austria-gmbh-coming-soonwe-ha/487990819993431/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NKE Austria GmbH note 社長",
+   "results": [
+    "https://www.metalltechnischeindustrie.at/en/firms-products/details/nke-austria-gmbh/",
+    "https://www.nke.co.jp/en/corporate/",
+    "https://www.qcc.com/firm/z0523909b9d37b09b6efd042b6bd946d.html",
+    "https://industry.fersa.com/about_us",
+    "https://www.evi.gv.at/f/145391k",
+    "https://contactout.com/company/NKE-AUSTRIA-GmbH-37085",
+    "https://www.metalltechnischeindustrie.at/ueber-uns/firmen-produkte/details/nke-austria-gmbh/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NKE Austria GmbH X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）"
+ }
+}

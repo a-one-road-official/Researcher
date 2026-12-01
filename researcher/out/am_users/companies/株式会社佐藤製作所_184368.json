@@ -1,0 +1,1007 @@
+{
+ "name": "株式会社佐藤製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:47:20.769884+00:00",
+ "official_url": "http://www.k-sato-ss.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "事業所名",
+    "value": "株式会社佐藤製作所",
+    "url": "http://www.k-sato-ss.co.jp/company/about.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒308-0827 茨城県筑西市市野辺160 TEL： 0296-24-5548 FAX：0296-24-5549 E-Mail： info@k-sato-ss.co.jp HP： http://www.k-sato-ss.co.jp",
+    "url": "http://www.k-sato-ss.co.jp/company/about.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "佐藤 隆一",
+    "url": "http://www.k-sato-ss.co.jp/company/about.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "納入先",
+    "value": "日立オートモティブシステムズ株式会社 株式会社日立カーエンジニアリング 株式会社礒野製作所 リューベ株式会社 株式会社レヨーン工業 伸栄工業株式会社　その他",
+    "url": "http://www.k-sato-ss.co.jp/company/about.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "小物精密部品加工を得意としており、試作、小ロット（１個）から量産品まで幅広く対応します",
+    "url": "http://www.k-sato-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作、小ロット（１個）から量産品まで、幅広く対応いたします",
+    "url": "http://www.k-sato-ss.co.jp/service/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作、一点もの製作いたします！",
+    "url": "http://www.k-sato-ss.co.jp/service/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作・少ロット・量産対応｜数量に応じた加工｜佐藤製作所",
+    "url": "https://satoss.co.jp/capabilities/lot-production/",
+    "pass": 3
+   },
+   {
+    "quote": "試作品や少ロット品から、数万個規模の量産品まで、",
+    "url": "https://satoss.co.jp/capabilities/lot-production/",
+    "pass": 3
+   },
+   {
+    "quote": "試作から量産まで、数量に応じた加工に対応",
+    "url": "https://satoss.co.jp/capabilities/lot-production/",
+    "pass": 3
+   },
+   {
+    "quote": "佐藤製作所では、φ2〜φ25の小径部品を中心に、試作品や少ロット品から数万個規模の量産品までご相談いただけます",
+    "url": "https://satoss.co.jp/capabilities/lot-production/",
+    "pass": 3
+   },
+   {
+    "quote": "研究開発や製品開発などで使用する試作品の加工をご相談いただけます",
+    "url": "https://satoss.co.jp/capabilities/lot-production/",
+    "pass": 3
+   },
+   {
+    "quote": "少量で必要となる部品や、継続的に少数が必要となる部品についてもご相談いただけます",
+    "url": "https://satoss.co.jp/capabilities/lot-production/",
+    "pass": 3
+   },
+   {
+    "quote": "趣味のものづくりや試作、研究・開発など、個人の方からの精密部品加工もご相談いただけます",
+    "url": "https://satoss.co.jp/capabilities/lot-production/",
+    "pass": 3
+   },
+   {
+    "quote": "試作品や少ロット品から数万個規模の量産品まで、数量や加工内容に応じてご相談いただけます",
+    "url": "https://satoss.co.jp/capabilities/lot-production/",
+    "pass": 3
+   },
+   {
+    "quote": "大量生産だけでなく多品種小ロットの製品の自動生産も行っております",
+    "url": "http://satoh-s.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "試作のご依頼、見積もり、",
+    "url": "https://satou-ssweb.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "はんだの成分はSn（スズ）が殆どで、他にAg（銀）やCu（銅）などが少量含まれている合金です",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "そして、少量多品種の試作に柔軟に対応できることから、",
+    "url": "https://note.com/just_ixora8135/n/n45657d886b44",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "自動車部品、OA機器部品、油圧・潤滑油装置部品、その他",
+    "url": "http://www.k-sato-ss.co.jp/company/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "佐藤製作所では、新しい分野への取り組みも積極的に行っており、自動車部品、油圧部品の他に、原子力部品、医療機器部品、食品機器部品、航空・船舶部品、自転車部品、玩具など、あらゆる産業の部品加工をおこなっております",
+    "url": "http://www.k-sato-ss.co.jp/product/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車、カメラ用部品",
+    "url": "http://www.k-sato-ss.co.jp/service/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "佐藤製作所は徹底した自動化と独自の治具製作、金型設計で、品質と生産の安定を実現しました",
+    "url": "http://satoh-s.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "長年、自動車部品製造に培ったノウハウを活かして高精度な加工",
+    "url": "http://satoh-s.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "自社での加工に使用する金型や治具、検具設計に伴う工程削減で低コストの生産",
+    "url": "http://satoh-s.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "治具作成には自社の３Dプリンターを使用することでリードタイムの削減、精度向上が他社製品との大きな差である",
+    "url": "http://satoh-s.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "パイプ加工メーカーが自社の生産工程で使用する治具として使用しているノウハウを活かして治具を製作している",
+    "url": "http://satoh-s.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "自社の生産ラインの金型製作で培ったノウハウを生かした設計",
+    "url": "http://satoh-s.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "工数削減など独自の加工工程を生かした金型の販売(いくつかの特許を保有)",
+    "url": "http://satoh-s.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "ISO9001・日本溶接協会ろう付認定・医療機器製造業・放射線管理手帳",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体から出る熱を金属に伝え、熱による空気の対流を促進、放熱し、半導体の熱を下げる役割をする機構部品の一つ",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "自らの熱によって半導体の性能低下、更には故障へつながる危険性があります",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "したがって、その熱を速やかに逃がし、半導体の熱を下げる必要があります",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体から出た熱をヒートシンクに伝熱し、さらにヒートシンクの熱を空気に伝熱するには表面積が多い方が有利になります",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "また、半導体の熱が金属中を伝わる能力にも限界があります",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "実際にヒートシンクを選ぶ際に検討しなければならないのは半導体が許容される上限温度になります",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "その半導体の上限温度と周囲の空気の温度との差を半導体の発熱量で割ると必要熱抵抗となります",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "例えば 半導体が許容される上限温度が125℃で周囲温度が35℃の場合、その差（Δｔ）は90℃",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体の発熱量が30Wであれば、ヒートシンクに求められる必要熱抵抗は 90℃÷30W＝３℃/Wとなります",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "熱抵抗3℃/Wのヒートシンクを使って、周囲温度が40℃ 半導体の発熱量が20Wの場合、１W当たり3℃上昇すると考えられるヒートシンクですので、20W×3℃＝60℃上昇",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "よって周囲温度40℃＋20W当たりの上昇60℃で、この半導体は100℃まで上昇すると考えられます",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "話を簡単に説明するために、半導体のケース熱抵抗やヒートシンクと半導体ケース温度などの熱抵抗は無視しています",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "１．電磁波とは 電磁波は、携帯電話やスマートフォンなどの無線機器、医療機器や電子レンジ，ＩＨ調理器などの家電製品、電力設備や鉄道、テレビやラジオ放送局など、現在生活においてわれわれの身近に多数存在します",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "大きな電流が人体の近くを流れる電気自動車，ハイブリッド車では電磁波（とくに低周波磁界）が問題になってきており、また今後普及していく自動運転車などでは電子制御などに使われている半導体の故障やセンサー類の誤作動による事故などが懸念されています",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "衛星通信機器や精密医療機器など、",
+    "url": "https://note.com/just_ixora8135/n/n45657d886b44",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "私たちは、金属部品加工の製造、販売を通して顧客の要求に適合する品質の製品を約束に従い供給致します",
+    "url": "http://www.k-sato-ss.co.jp/company/greeting.html",
+    "pass": 1
+   },
+   {
+    "quote": "顧客第一とし、信頼性ある満足度の高いより良い製品を提供します",
+    "url": "http://www.k-sato-ss.co.jp/company/greeting.html",
+    "pass": 1
+   },
+   {
+    "quote": "製造した製品には責任を持ち、規則を守り、安全な物作りを目指します",
+    "url": "http://www.k-sato-ss.co.jp/company/greeting.html",
+    "pass": 1
+   },
+   {
+    "quote": "研究開発や製品開発などで使用する試作品の加工をご相談いただけます",
+    "url": "https://satoss.co.jp/capabilities/lot-production/",
+    "pass": 3
+   },
+   {
+    "quote": "人の手を介さない自動生産を行い月産200万本のパイプ製品をお客様に供給しております",
+    "url": "http://satoh-s.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "大量生産だけでなく多品種小ロットの製品の自動生産も行っております",
+    "url": "http://satoh-s.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "治具作成には自社の３Dプリンターを使用することでリードタイムの削減、精度向上が他社製品との大きな差である",
+    "url": "http://satoh-s.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "よって、製品や用途によって最適な銀ロウを選定する必要がある",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "製品の用途や対象金属の種類によって、方法を選択します",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "製品の用途によって、リーク試験の内容を設定する必要がある",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "１．電磁波とは 電磁波は、携帯電話やスマートフォンなどの無線機器、医療機器や電子レンジ，ＩＨ調理器などの家電製品、電力設備や鉄道、テレビやラジオ放送局など、現在生活においてわれわれの身近に多数存在します",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "、製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/sato-web/company",
+    "pass": 3
+   },
+   {
+    "quote": "⑤長年培った技術力と製造力を活かし、お客様の製品（機器、設備）の",
+    "url": "https://www.atengineer.com/pr/sato-web/company",
+    "pass": 3
+   },
+   {
+    "quote": "製品の売値もどんぶり勘定で決められていて、コストを考えると原価割れしているものがいくつもあった",
+    "url": "https://note.com/goodaction/n/na2e923ff72e7",
+    "pass": 3
+   },
+   {
+    "quote": "彼女の頑張りにより、製品の不良や納期遅延がさらに減少した",
+    "url": "https://note.com/goodaction/n/na2e923ff72e7",
+    "pass": 3
+   },
+   {
+    "quote": "広報の仕事を任されていることも嬉しいですが、自分がロウ付けした製品が出荷されていくのを見ると、ものづくりに関われている喜びとやりがいを感じます",
+    "url": "https://note.com/goodaction/n/na2e923ff72e7",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "試作・少ロット・量産対応｜数量に応じた加工｜佐藤製作所 — Production Flexibility 試作から量産まで、数量に応じた加工に対応 佐藤製作所では、φ2〜φ25の小径部品を中心に、試作品や少ロット品から数万個規模の量産品までご相談いただけます。 カム式旋盤、NC・CNC旋盤などを保有し、部品の形状や数量、加工内容を確認したうえで、使用する設備や対応 ...",
+    "url": "https://satoss.co.jp/capabilities/lot-production/",
+    "pass": 3
+   },
+   {
+    "quote": "製品紹介：株式会社 佐藤製作所 — 佐藤製作所は徹底した自動化と独自の治具製作、金型設計で、品質と生産の安定を実現しました。 人の手を介さない自動生産を行い月産200万本のパイプ製品をお客様に供給しております。 大量生産だけでなく多品種小ロットの製品の自動生産も行っております。",
+    "url": "http://satoh-s.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社佐藤製作所 — 佐藤製作所トップページ 特徴 試作品・小ロット用設備と、量産用設備の割合を、4：6分け試作品、単品物の短納期への対応を しております。 材料は、S45C、SCM435、HSK1215、SUS303、SUS304等のφ16～φ80を 常備しております。 加工においては、SS材から熱処理材（～HRC63）の旋盤加工をしております。",
+    "url": "https://www.satoseisakusyo.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "製品 - 有限会社佐藤製作所 — 試作品・小ロット用設備と、量産用設備の割合を4：6に分け、試作品・単品物の短納期への対応をしております。 材料は、S45C、SCM435、HSK1215、SUS303、SUS304等のφ16～φ80を常備しております。 加工においては、SS材から熱処理材（～HRC63）の旋盤加工をしております。",
+    "url": "https://www.satoseisakusyo.co.jp/product.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 – 株式会社佐藤製作所オフィシャルサイト — 1977年創業、宮城県伊具郡丸森町で精密金属部品の機械加工を営む株式会社佐藤製作所の会社概要・沿革です。代表挨拶や資本金などの基本情報のほか、第2工場やマグネシウム工場の増設、ISO9001取得などの歩み、アクセスマップを掲載しています。",
+    "url": "https://satou-ssweb.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "佐藤製作所｜銀ロウ付け半田付け・ヒートシンク・アルミロー付け | 株...株式会社佐藤製作所 - 会社概要会社概要 | 佐藤製作所公式サイト会社概要 – 株式会社 佐藤製作所事業内容 - 佐藤製作所 — 弊社の基本情報や事業内容についてです。（ISO9001取得済み）主な事業内容は金属のロウ付けと呼ばれる特殊な加工で、弊社では気密試験やリークテストといった品質保証体制まで一貫して整えております。個人依頼も対応しており、金属加工や材料購入・販売、メッキ処理まで可能です。 株式会社佐藤製作所の事業概要 代表あいさつ 創業より70年。 モノづくりで産業に貢献し、納入実績は世界中におよびます。 私たちはお客様のご要望に、形という満足でお応えしてきました。 そのためには、幾多の困難をも乗り越えていきます。 忍耐強く真面目ながら、しなやかさも ... ご挨拶 弊社は昭和36年（1961年）東京都大田区",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社佐藤製作所 - 会社概要 — 株式会社佐藤製作所の事業概要 代表あいさつ 創業より70年。 モノづくりで産業に貢献し、納入実績は世界中におよびます。 私たちはお客様のご要望に、形という満足でお応えしてきました。 そのためには、幾多の困難をも乗り越えていきます。 忍耐強く真面目ながら、しなやかさも ...",
+    "url": "https://www.atengineer.com/pr/sato-web/company",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 佐藤製作所公式サイト会社概要 – 株式会社 佐藤製作所事業内容 - 佐藤製作所 — ご挨拶 弊社は昭和36年（1961年）東京都大田区にて、先代佐藤勇二が廃バスの中でガスボンベ1本、溶接機1台で創業しました。 【品質は人質（ひとのしつ）】の信念のもと、様々な業種にかかわりお客様の叱咤激励に応えながら技術を高めてまいりました。 創業から60年以上過ぎた現在も、創業 ... 会社紹介 Company Profile 会社概要 社名 株式会社 佐藤製作所 所在地 〒959-0161 新潟県長岡市寺泊竹森2206 TEL & FAX TEL：0256-97-4410 FAX：0256- […] 当社は行動指針に沿って環境保護の取組みを積極的に行っております。2004年1月には環境マネジメントシステムに関する規格であるISO14001の認証を取得しており、仕入、生産、物流、リサイクルな",
+    "url": "https://www.satou-ss.co.jp/SATOU-SS_GAIYO/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 – 株式会社 佐藤製作所 — 会社紹介 Company Profile 会社概要 社名 株式会社 佐藤製作所 所在地 〒959-0161 新潟県長岡市寺泊竹森2206 TEL & FAX TEL：0256-97-4410 FAX：0256- […]",
+    "url": "http://sato-psm.jp/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせフォーム | 有限会社佐藤製作所 — Aug 2, 2017 · お問い合わせフォーム HOME お問い合わせフォーム 会社名・役職・氏名（必須） メールアドレス（必須） 電話番号（必須） 題名（必須） メッセージ本文 Δ",
+    "url": "https://www.satoseisakusho.com/お問い合わせフォーム/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ：株式会社 佐藤製作所 — メールアドレス 必須 電話番号（半角数字） 必須 FAX番号（半角数字） お問い合わせ内容 必須 送信内容確認 お電話でのお問い合わせ 052-612-8881 （受付時間：平日 8：30 ～ 17：30）",
+    "url": "https://www.satoh-s.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 佐藤製作所 — 〒350-0833 埼玉県川越市芳野台1丁目103-3 TEL 049-223-3124 佐藤製作所について こだわりと実績 製作事例 会社概要 技術と設備 旋盤加工 ワイヤー放電加工 フライス加工 マシニング加工 お問い合わせ プライバシーポリシー サイトマップ",
+    "url": "https://sato-seisakujo.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 佐藤製作所公式サイト — 神奈川・新潟で精密板金加工を手がける佐藤製作所公式サイトです。精密板金の加工をしています。筐体フレーム製作,車両部品,制御盤,装置物組立,非鉄金属加工,レーザ加工他など板金加工ならお任せください。",
+    "url": "https://www.satou-ss.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ – 株式会社佐藤製作所オフィシャルサイト — 回答に時間がかかる場合がありますので、お急ぎの方はお電話にてお問い合わせください。 返信メールをお受け取りいただけるよう、受信設定（迷惑メール設定）等をお確かめください。",
+    "url": "https://satou-ssweb.com/contact/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "ご相談、お問い合わせを",
+    "url": "https://satou-ssweb.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせフォーム | 有限会社佐藤製作所",
+    "url": "https://www.satoseisakusho.com/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "※写真や図面のやり取りは弊社からの連絡後、直接メールで行うことも可能です",
+    "url": "https://sato-seisakujo.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "ロウ付け基礎知識(銀ロウ付け・アルミロウ付け・セラミックロウ付け・真空ロウ付け)",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "・セラミックと金属のろう付け、ハンダ付け",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミニウムの中にも材質の種類があり、A1100、A5052、A6063、などがあります",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "金属そのものが持つ熱伝導率と、成形、加工の特徴、また要求される予算や生産数量より最適な材質が決まってきます",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "電界については、銅、アルミニウムなどの金属や電気が流れやすい（導電性を有する）樹脂などをシールド材に使うことで遮蔽できますが、磁界は透過するため遮蔽できません",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "\" しかしアモルファスやフェライト焼結材は非常に脆く強度がないため構造物としてそのまま使うことは難しく、構造物の表面に貼り付けたり酸化物粉末を樹脂などに混ぜて塗布されます",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "以下、一般的なはんだ付けの解説 ↓ AWS(American Welding Society:アメリカ溶接協会)の定義によれば、 液相線温度が450℃以上で母材の固相線温度よりも低い充填用金属(以下、ロウ材という)を用いて、金属を接合させる一群の溶接方法であり、上記のロウ材は近接した接合面間に毛管作用によって行き渡る",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "AWS(American Welding Society:アメリカ溶接協会)の定義によれば、 液相線温度が450℃以上で母材の固相線温度よりも低い充填用金属(以下、ロウ材という)を用いて、金属を接合させる一群の溶接方法であり、上記のロウ材は近接した接合面間に毛管作用によって行き渡る",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "・3Dプリンター造形",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "\"軟磁性材としては、アモルファス（結晶構造をもたない粒子または微細な結晶状態），フ ェライト焼結材（遷移金属のニッケル，亜鉛，マンガン，鉄などの酸化物粉末を焼き固めたもの），珪素鋼板（鉄に珪素を添加した合金）やパーマロイ（ニッケルと鉄の合金）などが知られています",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "\" しかしアモルファスやフェライト焼結材は非常に脆く強度がないため構造物としてそのまま使うことは難しく、構造物の表面に貼り付けたり酸化物粉末を樹脂などに混ぜて塗布されます",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "しかし粉末状の軟磁性材は、透磁率が小さいため人体に影響を及ぼす可能性のある低周波数帯や強い磁界においては十分なシールド効果が得られません",
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "平均年齢約60歳、男性職人のみ、10年連続赤字で倒産寸前の町工場が新... Mar 3, 2025 · 株式会社佐藤製作所 取り組みの概要 創業66年の町工場。今の常務である佐藤さんが入社した2014年時点では、平均年齢約60歳の「おじさん職人」ばかりだった。会社の業績は右肩下がりで10年連続の赤字、昇給もボーナスもなく、不平不満ばかりが飛び交う社内。社員のモチベーションダウンに ...",
+    "url": "https://note.com/goodaction/n/na2e923ff72e7",
+    "pass": 3
+   },
+   {
+    "quote": "崖っぷちの町工場が“若手50％・取引先100倍”に生まれ変わるまで Jan 6, 2026 · こんにちは。「走り出した企業内診断士」です。 小さな佐藤製作所が見つけた、町工場再生のリアル 1956年創業の金属加工会社・佐藤製作所は、数年前まで“町工場の限界”そのものだった。 高齢化、人手不足、10年連続赤字。 入社してもすぐ辞める。 取引先もわずか5社。 工場に漂うのは ...",
+    "url": "https://note.com/just_ixora8135/n/n45657d886b44",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "平均年齢約60歳、男性職人のみ、10年連続赤字で倒産寸前の町工場が新卒採用を決断。「銀ロウ溶接女子」が社内コミュニケーション活性化を促し会社復活の起爆剤に｜GOOD ACTION AWARD",
+    "url": "https://note.com/goodaction/n/na2e923ff72e7",
+    "pass": 3
+   },
+   {
+    "quote": "平均年齢約60歳、男性職人のみ、10年連続赤字で倒産寸前の町工場が新卒採用を決断。「銀ロウ溶接女子」が社内コミュニケーション活性化を促し会社復活の起爆剤に",
+    "url": "https://note.com/goodaction/n/na2e923ff72e7",
+    "pass": 3
+   },
+   {
+    "quote": "創業66年の町工場。今の常務である佐藤さんが入社した2014年時点では、平均年齢約60歳の「おじさん職人」ばかりだった。会社の業績は右肩下がりで10年連続の赤字、昇給もボーナスもなく、不平不満ばかりが飛び交う社内。社員のモチベーションダウンにより、納期は遅延が続き、不良品も多発するという絶望的な状況にあった。次世代を担う若い人材、特に女性社員に入ってもらうことで社内の雰囲気を変えようと、佐藤常務主導で会社史上初の新卒採用に踏み切り、人事制度や労務環境を一から見直し、新卒採用に絞ってアプローチしたことで、2015年以降継続的に若手社員の採用を行うと共に、離職者ゼロを実現。 はじめは反発していたベテラン職人たちも、若手がまじめに仕事に取り組む姿を見て徐々に意識が変化、暗かった職場に笑顔と会話が生まれるようになった。社内コミュニケーションが活発化したことで仕事もスムーズに進むようになり、ミスや不",
+    "url": "https://note.com/goodaction/n/na2e923ff72e7",
+    "pass": 3
+   },
+   {
+    "quote": "はじめは、業務改善などを提案しても頭ごなしに否定されるのが辛くて、「未来に向けて一緒に頑張ってくれる仲間が欲しい」と思ったのがきっかけ。職人のほとんどが60代以上であり、今後たとえ赤字が解消できても、若い人を採用しないと事業継続そのものが難しいとの危機感もありました。 若手、特に女性社員が入社したことで、社内の雰囲気はがらりと変わりました。今まで不平不満しか言わなかったベテラン男性職人が皆笑顔になり、社内に前向きな雑談が生まれ、コミュニケーションも円滑になりました。女性視点での新規事業や業務改善策も次々と生まれ、業績の安定に繋がっています。 （常務取締役／佐藤 修哉さん）",
+    "url": "https://note.com/goodaction/n/na2e923ff72e7",
+    "pass": 3
+   },
+   {
+    "quote": "1.男性中心な町工場の職場環境を打破するため、積極的に女性社員の採用を進めた 2.若い世代の仕事に向き合う姿勢から、ベテラン社員の意識改革、コミュニケーション改善につながっている 3.モノづくりに興味のある女性が働きやすい職場として、新卒での女性の応募希望者が増加",
+    "url": "https://note.com/goodaction/n/na2e923ff72e7",
+    "pass": 3
+   },
+   {
+    "quote": "10年連続の赤字 会社の雰囲気を変えるため、新卒採用を決意",
+    "url": "https://note.com/goodaction/n/na2e923ff72e7",
+    "pass": 3
+   },
+   {
+    "quote": "佐藤製作所は、従業員数20名ほどの町工場。佐藤さんの祖父が立ち上げた町工場だ。",
+    "url": "https://note.com/goodaction/n/na2e923ff72e7",
+    "pass": 3
+   },
+   {
+    "quote": "銀ロウ付け、アルミロウ付け、ハンダ付けといった金属加工の仕事で高い技術力を持ち、創業以来、大手メーカーから労せず仕事が舞い込む状態が続いていた。",
+    "url": "https://note.com/goodaction/n/na2e923ff72e7",
+    "pass": 3
+   },
+   {
+    "quote": "崖っぷちの町工場が“若手50％・取引先100倍”に生まれ変わるまで｜走り出した企業内診断士",
+    "url": "https://note.com/just_ixora8135/n/n45657d886b44",
+    "pass": 3
+   },
+   {
+    "quote": "崖っぷちの町工場が“若手50％・取引先100倍”に生まれ変わるまで",
+    "url": "https://note.com/just_ixora8135/n/n45657d886b44",
+    "pass": 3
+   },
+   {
+    "quote": "こんにちは。「走り出した企業内診断士」です。",
+    "url": "https://note.com/just_ixora8135/n/n45657d886b44",
+    "pass": 3
+   },
+   {
+    "quote": "小さな佐藤製作所が見つけた、町工場再生のリアル",
+    "url": "https://note.com/just_ixora8135/n/n45657d886b44",
+    "pass": 3
+   },
+   {
+    "quote": "1956年創業の金属加工会社・佐藤製作所は、数年前まで“町工場の限界”そのものだった。",
+    "url": "https://note.com/just_ixora8135/n/n45657d886b44",
+    "pass": 3
+   },
+   {
+    "quote": "しかし今、この町工場は別の景色を見ている。",
+    "url": "https://note.com/just_ixora8135/n/n45657d886b44",
+    "pass": 3
+   },
+   {
+    "quote": "取引先は5社から500社へと“100倍”。",
+    "url": "https://note.com/just_ixora8135/n/n45657d886b44",
+    "pass": 3
+   },
+   {
+    "quote": "ついには「勇気ある経営大賞」まで受賞した。",
+    "url": "https://note.com/just_ixora8135/n/n45657d886b44",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "佐藤製作所の研究レポート (@satoseisaku) / X 佐藤製作所の研究レポート @satoseisaku Apr 2 今年は新卒社員が3名も入社してくれまして、3名同時は会社史上初のことで、社内もてんやわんやしておりますが、先輩社員の方々がとても優しくて、なんとかなっております😂",
+    "url": "https://x.com/satoseisaku",
+    "pass": 3
+   },
+   {
+    "quote": "#佐藤製作所 - Search / X 佐藤製作所がどのようにうつるか全く知らされてなかったので、みんなで笑ってしまいました😂 体験教室のこともかいてあり、編集の方々には感謝です！ sato-ss.co.jp/taiken/ セシタマン頑張れ #冒険少年 #佐藤製作所 5 25 ヴィアティン三重 【公式】 @Veertien_TSC",
+    "url": "https://x.com/hashtag/佐藤製作所",
+    "pass": 3
+   },
+   {
+    "quote": "佐藤製作所＠修理を頼める町工場 (@sato_ss_repair) / Posts / X Posts 📌 Pinned Post 佐藤製作所＠修理を頼める町工場 sato_ss_repair Nov 30 現在、佐藤製作所の修理サービスでは ・自転車🚲 ・自動車🚗 ・キックボード🛴 など″乗り物類″に関する品の修理、改造を一切お受けしておりません。",
+    "url": "https://x.com/sato_ss_repair",
+    "pass": 3
+   },
+   {
+    "quote": "(株)佐藤製作所【公式】-京都でオーダーメイド産業機械製作 (@sato_ky... 創立80年。「挑戦と創造」を掲げ、大型装置からちょっとした機械まで色んなモノづくりをしていて、社員はモノづくり大好き人間の集まり。 投稿は担当者の個人的見解でゆるいつぶやき多め。機械好きさんはもちろん、様々な方とつながりたいです！ （運営上コメント・DMには返答できず ...",
+    "url": "https://x.com/sato_kyoto1946",
+    "pass": 3
+   },
+   {
+    "quote": "#佐藤製作所 - Search / X See posts about #佐藤製作所 on X. See what people are saying and join the conversation.",
+    "url": "https://x.com/hashtag/佐藤製作所",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "（株）佐藤製作所 | LinkedIn （株）佐藤製作所 | 3 followers on LinkedIn. （株）佐藤製作所 Machinery Manufacturing 倉敷市, 岡山県 3 followers",
+    "url": "https://www.linkedin.com/company/（株）佐藤製作所",
+    "pass": 3
+   },
+   {
+    "quote": "佐藤 修哉 - 常務取締役営業部長 | LinkedIn佐藤 豊 - 株式会社佐藤製作所 - 取締役部長 | LinkedIn10+ \"佐藤友彦\" profiles | LinkedIn佐藤 創 - Kentasu Inc. | LinkedInJudit Csenge Vizi - AI Enablement Coach | Change Management ...佐藤 繁博 - 株式会社 江藤製作所 | LinkedIn 常務取締役営業部長 · 職歴: （株）佐藤製作所 · 学歴: 慶應義塾大学 · 場所: 東京 · LinkedInのつながり6人。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで佐藤 修哉さんのプロフィールを閲覧しましょう。 株式会社佐藤製作所 - 取締役部長 · 職歴: 株式会社佐藤製作所 · 場所: 横浜 · LinkedInのつ",
+    "url": "https://jp.linkedin.com/in/修哉-佐藤-6101a3bb",
+    "pass": 3
+   },
+   {
+    "quote": "佐藤 豊 - 株式会社佐藤製作所 - 取締役部長 | LinkedIn10+ \"佐藤友彦\" profiles | LinkedIn佐藤 創 - Kentasu Inc. | LinkedInJudit Csenge Vizi - AI Enablement Coach | Change Management ...佐藤 繁博 - 株式会社 江藤製作所 | LinkedIn 株式会社佐藤製作所 - 取締役部長 · 職歴: 株式会社佐藤製作所 · 場所: 横浜 · LinkedInのつながり1人。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで佐藤 豊さんのプロフィールを閲覧しましょう。 View the profiles of professionals named \"佐藤友彦\" on LinkedIn. There are 10+ professionals",
+    "url": "https://jp.linkedin.com/in/豊-佐藤-bb8229195",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ロウ付け＠佐藤製作所 | Meguro-ku Tokyo - Facebook株）佐藤製作所 | Toyokawa-shi Aichi - Facebook有限会社佐藤木型製作所 | Komaki-shi Aichi - Facebook佐藤製作所SATO Manufactuaring 佐藤製作所SATO Manufactuaring 佐藤製作所株式会社佐藤電機製作所 | Yamanashi-shi Yamanashi Jun 1, 2026 · ロウ付け＠佐藤製作所, Meguro. 377 likes. 銅や真鍮などの「銀ロウ付け」と呼ばれる、特殊な金属溶接を得意として Feb 24, 2021 · 株）佐藤製作所, Toyokawa-shi. 41 likes. 豊川にある溶接会社です。 共に助け合える新規取引先/協力会社を募集し Posts 有限会社佐藤木型製作所 1w · Pub",
+    "url": "https://www.facebook.com/satofactory/",
+    "pass": 3
+   },
+   {
+    "quote": "株）佐藤製作所 | Toyokawa-shi Aichi - Facebook Feb 24, 2021 · 株）佐藤製作所, Toyokawa-shi. 41 likes. 豊川にある溶接会社です。 共に助け合える新規取引先/協力会社を募集し",
+    "url": "https://www.facebook.com/satouseisakusyoooo/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社佐藤木型製作所 | Komaki-shi Aichi - Facebook佐藤製作所SATO Manufactuaring 佐藤製作所SATO Manufactuaring 佐藤製作所株式会社佐藤電機製作所 | Yamanashi-shi Yamanashi Posts 有限会社佐藤木型製作所 1w · Public 【イベント出展のお知らせ】 このたび、クリエイターズマーケット vol.55 に出展いたします！ 佐藤製作所 is on Facebook. Join Facebook to connect with 佐藤製作所 and others you may know. Facebook gives people the power to share and makes the world more open and connected. Feb 4, 2026 · SATO",
+    "url": "https://www.facebook.com/satokigata/",
+    "pass": 3
+   },
+   {
+    "quote": "佐藤製作所 佐藤製作所 is on Facebook. Join Facebook to connect with 佐藤製作所 and others you may know. Facebook gives people the power to share and makes the world more open and connected.",
+    "url": "https://www.facebook.com/p/佐藤製作所-61587406649420/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.k-sato-ss.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.k-sato-ss.co.jp/company/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.k-sato-ss.co.jp/product/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.k-sato-ss.co.jp/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.k-sato-ss.co.jp/company/facilities.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.k-sato-ss.co.jp/service/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.k-sato-ss.co.jp/recruit/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.k-sato-ss.co.jp/company/greeting.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.k-sato-ss.co.jp/product/img/pic_01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.k-sato-ss.co.jp/product/img/pic_02.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.k-sato-ss.co.jp/product/img/pic_03.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.k-sato-ss.co.jp/product/img/pic_04.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.k-sato-ss.co.jp/product/img/pic_05.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.k-sato-ss.co.jp/product/img/pic_06.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.k-sato-ss.co.jp/company/img/pic_01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.k-sato-ss.co.jp/service/img/pic_04.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://satoss.co.jp/capabilities/lot-production/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://satoh-s.com/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://satou-ssweb.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sato-ss.co.jp/company/companyoutline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/sato-web/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.satoseisakusho.com/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.satoh-s.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sato-seisakujo.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/goodaction/n/na2e923ff72e7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/just_ixora8135/n/n45657d886b44",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/satoseisaku",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/佐藤製作所",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/sato_ss_repair",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/sato_kyoto1946",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/（株）佐藤製作所",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/修哉-佐藤-6101a3bb",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/豊-佐藤-bb8229195",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/satofactory/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/satouseisakusyoooo/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/satokigata/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/佐藤製作所-61587406649420/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/佐藤製作所",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/sato_kyoto1946",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "佐藤製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://satoss.co.jp/capabilities/lot-production/",
+    "http://satoh-s.com/products/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.satoseisakusyo.co.jp/",
+    "https://www.satoseisakusyo.co.jp/product.html",
+    "https://satoss.co.jp/processing/nc-lathe/",
+    "https://sato-seisakusyo.jp/product"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "佐藤製作所 会社概要 事業内容",
+   "results": [
+    "https://satou-ssweb.com/about/",
+    "https://sato-ss.co.jp/company/companyoutline/",
+    "https://www.atengineer.com/pr/sato-web/company",
+    "https://www.satou-ss.co.jp/SATOU-SS_GAIYO/",
+    "http://sato-psm.jp/profile/",
+    "https://sato-ss.jp/company/about/",
+    "https://sato-ss.jp/work/work1/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "佐藤製作所 お問い合わせ メール",
+   "results": [
+    "https://www.satoseisakusho.com/お問い合わせフォーム/",
+    "https://www.satoh-s.com/contact/",
+    "https://sato-seisakujo.co.jp/contact/",
+    "https://www.satou-ss.co.jp/contact/",
+    "https://satou-ssweb.com/contact/",
+    "http://www.syaan.com/sato/inquiry.html",
+    "https://sato-ss.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 佐藤製作所",
+   "results": [
+    "https://note.com/shuho_sato",
+    "https://note.com/goodaction/n/na2e923ff72e7",
+    "https://note.com/just_ixora8135/n/n45657d886b44",
+    "https://note.com/archnote/n/nefcc229ec501",
+    "https://note.com/voyagerjapan/n/n410405f05910",
+    "https://note.com/xaiondata/n/naccc47fdb61c",
+    "https://note.com/shuho_sato/n/naee3aa7bdbb2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 佐藤製作所",
+   "results": [
+    "https://x.com/satoseisaku",
+    "https://x.com/hashtag/佐藤製作所",
+    "https://x.com/sato_ss_repair",
+    "https://x.com/sato_kyoto1946",
+    "https://x.com/sato_kyoto1946/status/2084434397114388805",
+    "https://x.com/sato_odayakani",
+    "https://x.com/m_sato_eigyo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 佐藤製作所",
+   "results": [
+    "https://www.linkedin.com/company/（株）佐藤製作所",
+    "https://jp.linkedin.com/in/修哉-佐藤-6101a3bb",
+    "https://jp.linkedin.com/in/豊-佐藤-bb8229195",
+    "https://www.linkedin.com/pub/dir/友彦/佐藤",
+    "https://my.linkedin.com/in/hajime-sato/ja",
+    "https://jp.linkedin.com/in/繁博-佐藤-41756a256",
+    "https://hu.linkedin.com/in/judit-csenge-vizi"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 佐藤製作所",
+   "results": [
+    "https://www.facebook.com/satofactory/",
+    "https://www.facebook.com/satouseisakusyoooo/",
+    "https://www.facebook.com/satokigata/",
+    "https://www.facebook.com/p/佐藤製作所-61587406649420/",
+    "https://www.facebook.com/100088631335055/",
+    "https://www.facebook.com/p/SATO-Manufactuaring-佐藤製作所-100088631335055/",
+    "https://www.facebook.com/sds.corpotation/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "佐藤製作所 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://shachomeikan.jp/industry_article/3639",
+    "https://shachomeikan.jp/corporations/23847",
+    "https://sato-ss.jp/company/about/",
+    "https://note.com/goodaction/n/na2e923ff72e7",
+    "https://www.sato-works.com/c-01",
+    "https://sato-ss.co.jp/information/meikan/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "佐藤製作所 X 投稿",
+   "results": [
+    "https://x.com/hashtag/佐藤製作所",
+    "https://www.instagram.com/310_motors/",
+    "https://www.satoh-s.com/",
+    "https://x.com/sato_kyoto1946",
+    "https://satoaki-touhou.booth.pm/items/8295133",
+    "https://www.nikkansports.com/entertainment/news/202607150000875.html",
+    "https://news.yahoo.co.jp/articles/ecd6b61c0c73ddc22f1e59dcd831ad35404f0ce1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式8頁／PDF・画像8件／外部24頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像8件／外部24頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式8頁／PDF・画像8件／外部24頁・検索9回）"
+ }
+}

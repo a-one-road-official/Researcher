@@ -1,0 +1,1258 @@
+{
+ "name": "Anjuna",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T07:58:16.640503+00:00",
+ "official_url": "https://www.anjuna.io",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$42.1M",
+    "url": "https://getlatka.com/companies/anjuna",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2018",
+    "url": "https://startupintros.com/orgs/anjuna",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "HQ",
+    "value": "Palo Alto, CA, USA",
+    "url": "https://startupintros.com/orgs/anjuna",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Cloud Data Security & Privacy Preserving AI | Anjuna",
+    "url": "https://www.anjuna.io/",
+    "pass": 1
+   },
+   {
+    "quote": "The hardest threats to stop are the ones with legitimate access. Anjuna isolates sensitive data, models, inference, and agents in hardware-based secure enclaves. Not even administrators, cloud operators, or a compromised host can see them. Remote attestation verifies that protection is in place, so your security posture rests on proof rather than policy.",
+    "url": "https://www.anjuna.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Protect AI Inference, Models, Codes, Other IP End-to-end",
+    "url": "https://www.anjuna.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Run Sensitive Workloads in Cloud",
+    "url": "https://www.anjuna.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Protect Workloads in Private Datacenters",
+    "url": "https://www.anjuna.io/",
+    "pass": 1
+   },
+   {
+    "quote": "With Anjuna Northstar, we can deliver tailored customer service solutions that respect privacy requirements. The platform provides the security and flexibility needed to process sensitive information from multiple sources, driving both compliance and customer satisfaction.",
+    "url": "https://www.anjuna.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Anjuna's Clean Room allows the model to be fully trained in the virtual room. This way, although both the code and data are in the same space, each company only has access to its own information. This is challenging with conventional solutions because they often rely on less secure methods that do not fully isolate data during the collaborative process.",
+    "url": "https://www.anjuna.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Generative AI, which has raised legal and ethical questions about who owns what data for what purpose, looks like a problem for Confidential Computing. One problem: All the varying approaches by different companies aren’t always compatible. Anjuna attempts to tear through the mess by virtualizing Confidential Computing CPUs within a single software stack.",
+    "url": "https://www.anjuna.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Financial Institutions Secure Sensitive/Regulated Workloads in the Cloud with Anjuna Seaglass",
+    "url": "https://www.anjuna.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Abstract the instantiation of a TEE (secure enclave) to isolate data, code, and secrets. Anjuna Seaglass virtualizes modern CPUs and cloud infrastructure services to offer hardware-enforced isolation that protects from unauthorized access by users or software, regardless of privilege level.",
+    "url": "https://www.anjuna.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Use Anjuna's cloud data security and privacy preserving AI to secure sensitive workloads by ensuring that data is always encrypted. Anjuna Seaglass implements a confidential runtime to enable data-in-use encryption inside the TEE, and control at-rest and in-transit encryption to prevent vulnerabilities as data leaves the confidential computing environment.",
+    "url": "https://www.anjuna.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Make data privacy intrinsic to your public cloud environment.",
+    "url": "https://www.anjuna.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Establish operational consistency without compromising security.",
+    "url": "https://www.anjuna.io/",
+    "pass": 1
+   },
+   {
+    "quote": "AI agents now act with privileged access to data and systems. Without hardware-rooted trust, they are vulnerable to memory poisoning, tool misuse, and identity spoofing. Anjuna eliminates these risks with Confidential Computing.",
+    "url": "https://www.anjuna.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Anjuna allows businesses to navigate the complexities of AI adoption with unparalleled security, compliance, and innovation, all while preserving data privacy and integrity.",
+    "url": "https://www.anjuna.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Run any application with intrinsic security and always-on confidentiality—no code changes required. Built on hardware-rooted trust, Seaglass makes cloud and AI workloads provably secure.",
+    "url": "https://www.anjuna.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock safe collaboration with AI agents and sensitive data. Northstar enables multi-party data fusion, privacy-preserving workflows, and secure AI-driven insights—all inside a Confidential Clean Room.",
+    "url": "https://www.anjuna.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Data Privacy Solution of the Year",
+    "url": "https://www.anjuna.io/",
+    "pass": 1
+   },
+   {
+    "quote": "\"With Anjuna, we were not only able to move to the cloud while protecting customer data, but we could also do it in a fraction of the time and a fraction of the operating costs. An absolute game-changer that helped us stay on top of our cloud-first mandate.\"",
+    "url": "https://www.anjuna.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Enclave-level Protection for Multi-Party Computation for Digital Asset Custody",
+    "url": "https://www.anjuna.io/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Anjuna provided the level of security we envisioned for our Parfin MPC Custody system. Now, we can ensure our customers’ distributed key shares are protected by an additional layer of secure enclaves that wasn’t possible without Anjuna.\"",
+    "url": "https://www.anjuna.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Confidential Computing uses hardware-rooted Trusted Execution Environments (TEEs), also called secure enclaves, to isolate code, data, and secrets at runtime. This means data is protected not just when stored or in transit, but also while it's actively being processed.",
+    "url": "https://www.anjuna.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Most security solutions protect data at rest (stored on disk) and in transit (moving across a network), but leave data exposed while it's being processed in memory. Anjuna adds data-in-use encryption by running workloads inside TEEs, ensuring sensitive information is never exposed in plaintext at any stage of its lifecycle.",
+    "url": "https://www.anjuna.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Attestation is the process of cryptographically verifying that a piece of code is exactly what it claims to be, running in a genuine hardware enclave, before any secrets are released to it. Anjuna's policy-based attestation manager orchestrates this process, so applications can establish a verified chain of trust before they're allowed to boot or access sensitive data.",
+    "url": "https://www.anjuna.io/",
+    "pass": 1
+   },
+   {
+    "quote": "How does Anjuna secure agentic AI workloads specifically?",
+    "url": "https://www.anjuna.io/",
+    "pass": 1
+   },
+   {
+    "quote": "This interview by theCube highlights how Anjuna partners with AWS to streamline the deployment of Confidential Computing on AWS Nitro Enclaves.",
+    "url": "https://www.anjuna.io/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "Arvind Raghu, Principal Specialist EC2 Confidential Computing, AWS",
+    "url": "https://www.anjuna.io/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "Complete Data Protection",
+    "url": "https://www.anjuna.io/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "Ensure the complete protection of your data with Anjuna Always-on Encryption.",
+    "url": "https://www.anjuna.io/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "Protect data-in-use with AWS Nitro Enclaves.",
+    "url": "https://www.anjuna.io/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "Extend protection to data-at-rest with secure file options.",
+    "url": "https://www.anjuna.io/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "Extend protection to data-in-transit with secure networking options.",
+    "url": "https://www.anjuna.io/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "Quickly and easily protect your apps.",
+    "url": "https://www.anjuna.io/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "Use the Anjuna Confidential Runtime and minimize performance impacts commonly associated with DIY approaches.",
+    "url": "https://www.anjuna.io/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "Run Trusted Workloads",
+    "url": "https://www.anjuna.io/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "Build and maintain trusted workloads with Anjuna Always-on Trust.",
+    "url": "https://www.anjuna.io/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "Prove code authenticity and AWS hardware trustworthiness.",
+    "url": "https://www.anjuna.io/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "See the power of protection for yourself",
+    "url": "https://www.anjuna.io/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "“Anjuna Confidential Computing software brings simplicity and security to Azure, enabling enterprises to securely run even the most sensitive applications, powered by the Azure confidential computing infrastructure to protect data in use in the cloud.”",
+    "url": "https://www.anjuna.io/partners/microsoft-azure",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Product for Azure Confidential Computing",
+    "url": "https://www.anjuna.io/partners/microsoft-azure",
+    "pass": 1
+   },
+   {
+    "quote": "Complete Data Protection",
+    "url": "https://www.anjuna.io/partners/microsoft-azure",
+    "pass": 1
+   },
+   {
+    "quote": "Protect data-in-use with Azure Confidential Computing",
+    "url": "https://www.anjuna.io/partners/microsoft-azure",
+    "pass": 1
+   },
+   {
+    "quote": "Extend protection to data-at-rest with secure file options",
+    "url": "https://www.anjuna.io/partners/microsoft-azure",
+    "pass": 1
+   },
+   {
+    "quote": "Extend protection to data-in-transit with secure networking options",
+    "url": "https://www.anjuna.io/partners/microsoft-azure",
+    "pass": 1
+   },
+   {
+    "quote": "Quickly and easily protect your apps.",
+    "url": "https://www.anjuna.io/partners/microsoft-azure",
+    "pass": 1
+   },
+   {
+    "quote": "Establish trusted workloads with Anjuna Always-on Trust.",
+    "url": "https://www.anjuna.io/partners/microsoft-azure",
+    "pass": 1
+   },
+   {
+    "quote": "Prove code authenticity and Azure hardware trustworthiness",
+    "url": "https://www.anjuna.io/partners/microsoft-azure",
+    "pass": 1
+   },
+   {
+    "quote": "See the power of protection for yourself",
+    "url": "https://www.anjuna.io/partners/microsoft-azure",
+    "pass": 1
+   },
+   {
+    "quote": "This video demonstrates how the Anjuna Seaglass supports Google Cloud Confidential Computing powered by AMD SEV infrastructure and explains the benefits it offers.",
+    "url": "https://www.anjuna.io/partners/google-cloud",
+    "pass": 1
+   },
+   {
+    "quote": "With this solution, Anjuna and Google Cloud customers can fast-track secure cloud adoption, eliminate barriers for lift-and-shift initiatives, address private AI processing security concerns, and channel resources toward innovation, all while enjoying this state-of-the-art hardware-backed security.",
+    "url": "https://www.anjuna.io/partners/google-cloud",
+    "pass": 1
+   },
+   {
+    "quote": "Protect from OS vulnerabilities and minimize attack surfaces.",
+    "url": "https://www.anjuna.io/partners/google-cloud",
+    "pass": 1
+   },
+   {
+    "quote": "Achieve precise application-level attestation, and securely deliver keys and secrets to designated workloads.",
+    "url": "https://www.anjuna.io/partners/google-cloud",
+    "pass": 1
+   },
+   {
+    "quote": "Built-in attestation captures precise measurements for code integrity and trust.",
+    "url": "https://www.anjuna.io/partners/google-cloud",
+    "pass": 1
+   },
+   {
+    "quote": "See the power of protection for yourself",
+    "url": "https://www.anjuna.io/partners/google-cloud",
+    "pass": 1
+   },
+   {
+    "quote": "The Anjuna Seaglass platform removes the need to learn the different implementation patterns for AMD SEV across clouds and on-premises environments. Enterprises can harness AMD SEV anywhere with the same unified experience and the same ease of use.",
+    "url": "https://www.anjuna.io/partners/amd",
+    "pass": 1
+   },
+   {
+    "quote": "As well, enterprises that are orchestrating workloads at scale with Kubernetes can easily extend the protection over them using AMD SEV. With Anjuna Seaglass, teams can launch a pod as a Confidential Pod, protecting its code and data from a malicious cluster admin or from a node breached through a backdoor vulnerability.",
+    "url": "https://www.anjuna.io/partners/amd",
+    "pass": 1
+   },
+   {
+    "quote": "Anjuna Seaglass supports the most secure on-premises environments, including those where access to external networks and the internet is not allowed. Even in air-gapped environments, Anjuna Seaglass provides the mechanism to run and verify the validity of.",
+    "url": "https://www.anjuna.io/partners/amd",
+    "pass": 1
+   },
+   {
+    "quote": "See the power of protection for yourself",
+    "url": "https://www.anjuna.io/partners/amd",
+    "pass": 1
+   },
+   {
+    "quote": "Experience the simplicity of protecting at the virtual machine level without security compromises. The seamless integration of Anjuna Seaglass enhances Intel TDX with reduced trust boundary of app-level confidentiality.",
+    "url": "https://www.anjuna.io/partners/intel",
+    "pass": 1
+   },
+   {
+    "quote": "Bank safeguards AI processing to boost financial insights",
+    "url": "https://www.anjuna.io/partners/intel",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "The hardest threats to stop are the ones with legitimate access. Anjuna isolates sensitive data, models, inference, and agents in hardware-based secure enclaves. Not even administrators, cloud operators, or a compromised host can see them. Remote attestation verifies that protection is in place, so your security posture rests on proof rather than policy.",
+    "url": "https://www.anjuna.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by Top Tech Companies Across the Globe | Anjuna",
+    "url": "https://www.anjuna.io/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Anjuna Case Study: International Bank",
+    "url": "https://www.anjuna.io/case-studies/international-bank",
+    "pass": 1
+   },
+   {
+    "quote": "Anjuna Case Study: Parfin",
+    "url": "https://www.anjuna.io/case-studies/parfin",
+    "pass": 1
+   },
+   {
+    "quote": "Anjuna Case Study: United States Navy",
+    "url": "https://www.anjuna.io/case-studies/united-states-navy",
+    "pass": 1
+   },
+   {
+    "quote": "Davi has served as head of security across multiple industries, including data storage and management vendors (EMC, MongoDB, Yahoo!), one of the world’s largest investment fund managers (BGI), an international retailer/wholesaler (West Marine), and higher education and aerospace (UCSC, UARC, U Iowa).",
+    "url": "https://www.anjuna.io/our-team",
+    "pass": 1
+   },
+   {
+    "quote": "Collaborates with leading cloud providers, chip manufacturers, and government agencies, enhancing credibility and integration[1][2][3][4][6].",
+    "url": "https://startupintros.com/orgs/anjuna",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "With this solution, Anjuna and Google Cloud customers can fast-track secure cloud adoption, eliminate barriers for lift-and-shift initiatives, address private AI processing security concerns, and channel resources toward innovation, all while enjoying this state-of-the-art hardware-backed security.",
+    "url": "https://www.anjuna.io/partners/google-cloud",
+    "pass": 1
+   },
+   {
+    "quote": "Ayal has 20 years of experience in the enterprise security market, serving most recently as VP of Product Management at SafeBreach. Prior to that, he led the Umbrella product management team at OpenDNS, which was acquired by Cisco in 2015 for $635M. Ayal has also held senior product management positions at Lookout and Imperva, and he was part of Imperva's IPO in 2011.",
+    "url": "https://www.anjuna.io/our-team",
+    "pass": 1
+   },
+   {
+    "quote": "and joined the firm in 2017. He was previously the CEO of Insight portfolio company Syncsort (now part of Precisely), which he joined in 2013 after serving as the senior vice president for corporate strategy at CA Technologies. Prior to CA, Lonne spent over a decade at IBM, where he led a number of sizable software acquisitions and held various technology strategy and operating executive roles.",
+    "url": "https://www.anjuna.io/our-team",
+    "pass": 1
+   },
+   {
+    "quote": "Peter Barrett is a founder and CTO of",
+    "url": "https://www.anjuna.io/our-team",
+    "pass": 1
+   },
+   {
+    "quote": "Widely considered one of the originators of the data-centric security model, Voltage was acquired in 2015 by HP Enterprise. Matt is the author of more than two dozen cryptography, security, and payments patents and was a key contributor in the development of several NIST & IETF security standards. He holds a BS in Computer Science from Stanford.",
+    "url": "https://www.anjuna.io/our-team",
+    "pass": 1
+   },
+   {
+    "quote": "I joined Anjuna for three reasons: the technology, the people, and the ability to be a part of something new from its beginning. The Anjuna team is small and highly professional. There’s an atmosphere of “everything is possible.” Whenever there’s a technical challenge, I know that I can trust the engineering team to find the best solution.\"",
+    "url": "https://www.anjuna.io/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Anjuna Revenue 2024: $11.3M Est., $42.1M Raised",
+    "url": "https://getlatka.com/companies/anjuna",
+    "pass": 3
+   },
+   {
+    "quote": "Anjuna has not published its revenue. GetLatka estimates it at about $11.3M a year (October 2024).",
+    "url": "https://getlatka.com/companies/anjuna",
+    "pass": 3
+   },
+   {
+    "quote": "All 3 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/anjuna",
+    "pass": 3
+   },
+   {
+    "quote": "Anjuna CEO & employees",
+    "url": "https://getlatka.com/companies/anjuna",
+    "pass": 3
+   },
+   {
+    "quote": "Ayal Yogev is CEO of Anjuna. Anjuna had 47 employees (December 2024, LinkedIn), down from 52 a year earlier.",
+    "url": "https://getlatka.com/companies/anjuna",
+    "pass": 3
+   },
+   {
+    "quote": "What is Anjuna's revenue?",
+    "url": "https://getlatka.com/companies/anjuna",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Anjuna's revenue at about",
+    "url": "https://getlatka.com/companies/anjuna",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Anjuna have?",
+    "url": "https://getlatka.com/companies/anjuna",
+    "pass": 3
+   },
+   {
+    "quote": "employees in December 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/anjuna",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/anjuna",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/anjuna",
+    "pass": 3
+   },
+   {
+    "quote": "Anjuna Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/anjuna-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Anjuna",
+    "url": "https://prospeo.io/c/anjuna-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/anjuna-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/anjuna-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Anjuna?",
+    "url": "https://prospeo.io/c/anjuna-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Anjuna generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/anjuna-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/anjuna-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/anjuna-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Anjuna have?",
+    "url": "https://prospeo.io/c/anjuna-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/anjuna-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Business Email Address",
+    "url": "https://www.anjuna.io/resources/confidential-computing-summit-2024-fireside-chat-with-industry-leaders",
+    "pass": 1
+   },
+   {
+    "quote": "info@anjunacollection.com",
+    "url": "https://www.anjunacollection.com/?lang=en/",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/anjuna-revenue",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Cybersecurity threats and restrictions on data sharing and analysis pose ongoing challenges for government agencies. Anjuna can help by creating a secure and trusted execution environment (TEE) that enables agencies to operate with sensitive data and share it securely.",
+    "url": "https://www.anjuna.io/industry-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Build confidential MPC clean rooms to enable secure data sharing, analysis, and collaboration across agencies.",
+    "url": "https://www.anjuna.io/industry-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "また、合弁会社やOEMという関係性も面白いと考えています",
+    "url": "https://techblitz.com/startup-interview/anjuna/",
+    "pass": 3
+   },
+   {
+    "quote": "Collaborates with leading cloud providers, chip manufacturers, and government agencies, enhancing credibility and integration[1][2][3][4][6].",
+    "url": "https://startupintros.com/orgs/anjuna",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "日本は非常に大きな市場で、私たちも進出したいと思っています",
+    "url": "https://techblitz.com/startup-interview/anjuna/",
+    "pass": 3
+   },
+   {
+    "quote": "ただ、日本市場ではローカライゼーションが必須ですよね",
+    "url": "https://techblitz.com/startup-interview/anjuna/",
+    "pass": 3
+   },
+   {
+    "quote": "会社名は出せませんが、日本の銀行もすでに私たちの顧客にいます",
+    "url": "https://techblitz.com/startup-interview/anjuna/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の大企業に向けて製品を売る場合、商習慣や日本の大企業の動向を知り尽くしたパートナーの存在は非常に重要になってきます",
+    "url": "https://techblitz.com/startup-interview/anjuna/",
+    "pass": 3
+   },
+   {
+    "quote": "いずれにせよ、日本のように自由経済と表現の自由を保障している国においては、データの暗号化は民間企業に任されています",
+    "url": "https://techblitz.com/startup-interview/anjuna/",
+    "pass": 3
+   },
+   {
+    "quote": "独裁国家は私企業によるデータ保護を認めない傾向にありますが、日本はそうではありません",
+    "url": "https://techblitz.com/startup-interview/anjuna/",
+    "pass": 3
+   },
+   {
+    "quote": "Anjunaも日本で求められるようになるでしょう",
+    "url": "https://techblitz.com/startup-interview/anjuna/",
+    "pass": 3
+   },
+   {
+    "quote": "How to sell on BUYMA JAPAN?",
+    "url": "https://www.buyma.com/brand/ANJUNA-%E3%82%A2%E3%83%B3%E3%82%B8%E3%83%A5%E3%83%8A.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Cloud Data Security & Privacy Preserving AI | Anjuna — Anjuna delivers cloud data security for agentic AI by isolating agents, enforcing runtime policy, and blocking unauthorized data exposure. Start free here.",
+    "url": "https://www.anjuna.io/",
+    "pass": 3
+   },
+   {
+    "quote": "【楽天市場】ブランド一覧 > Anjuna (アンジュナ)：ケーエスインタ... — 楽天市場:ケーエスインターナショナルのブランド一覧 >Anjuna(アンジュナ)一覧。楽天市場は、セール商品や送料無料商品など取扱商品数が日本最大級のインターネット通販サイト",
+    "url": "https://item.rakuten.co.jp/ksinteronline/c/0000000284/",
+    "pass": 3
+   },
+   {
+    "quote": "Anjuna Security | Microsoft Learnクラウド全盛時代の新常識？CPU・GPUが利用データを暗号化 Anjuna – T...ANJUNA (アンジュナ) - ブランド通販のBUYMAAIモデルを安全な「部屋」で訓練可能にする米新興企業Anjuna、36億円...Ai Anjuna導入… Avo Key来た… - イギリス製コンソール サポートページ — Anjuna の目標は、企業が完全なデータ セキュリティとプライバシーを備えたクラウドでアプリケーションを自由に実行できるようにすることです。 Anjuna は、コンフィデンシャル コンピューティングがクラウドの基盤となるべきであり、あらゆる種類の組織にとって、安全で信頼性の高い運用を促進する必要があると考えています。 Microsoft Azure とのコラボレーションを通じて、Anjuna はセキュリティを",
+    "url": "https://learn.microsoft.com/ja-jp/azure/confidential-computing/partner-pages/anjuna",
+    "pass": 3
+   },
+   {
+    "quote": "クラウド全盛時代の新常識？CPU・GPUが利用データを暗号化 Anjuna – T... — Nov 8, 2024 · ・ 創業者2人が新技術に「興奮」したワケ ・ 日本市場ではローカライゼーションが鍵 CPUがデータを暗号化する必要性とは ―Anjunaはどのような課題を解決しようとしているのでしょうか。 Anjunaのコアプロダクトは「Anjuna Seaglass」というプラットフォームです。",
+    "url": "https://techblitz.com/startup-interview/anjuna/",
+    "pass": 3
+   },
+   {
+    "quote": "ANJUNA (アンジュナ) - ブランド通販のBUYMA — 【BUYMA】ANJUNA (アンジュナ)の最新作から定番人気アイテムまで徹底網羅。日本未入荷や入手困難なレアアイテムも全世界のパーソナルショッパーからいますぐ買える！",
+    "url": "https://www.buyma.com/brand/ANJUNA-アンジュナ.html",
+    "pass": 3
+   },
+   {
+    "quote": "Anjunastore — The Official Merchandise and Apparel Store of Above & Beyond, Anjunabeats, Anjunadeep and Group Therapy Radio. Shop now.",
+    "url": "https://store.anjunabeats.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Anjunastore — Anjunastore ... Music Merch",
+    "url": "https://anjunastore.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Anjunabeats — The official home of Anjunabeats, Above & Beyond's record label. Releases info, music downloads, playlists, a super-popular forum and more.",
+    "url": "https://anjunabeats.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Events - Anjunadeep — Jody Wisternoff, ALLKNIGHT, Because of Art, Braxton, Calcou, Leaving Laurel, Molo, Nicky Elisabeth, Nordfold, Nox Vahn, Proff, Quivver, Rezident",
+    "url": "https://anjunadeep.com/events",
+    "pass": 3
+   },
+   {
+    "quote": "Anjuna — e-shop Customer Care: anjunacollection@gmail.com e-mail : info@anjunacollection.com",
+    "url": "https://www.anjunacollection.com/?lang=en/",
+    "pass": 3
+   },
+   {
+    "quote": "ANJUNA INTERNATIONAL LIMITED LIABILITY COMPANYCloud Data Security & Privacy Preserving AI | AnjunaANJUNA (アンジュナ) - ブランド通販のBUYMAアンジュナ (ANJUNA)レディース通販｜YOOX (ユークス)【楽天市場】ブランド一覧 > Anjuna (アンジュナ)：ケーエスインタ...Events - Anjunadeep — Find company research, competitor information, contact details & financial data for ANJUNA INTERNATIONAL LIMITED LIABILITY COMPANY of TOMISATO, CHIBA. Get the latest business ins",
+    "url": "https://www.dnb.com/business-directory/company-profiles.anjuna_international_limited_liability_company.eb7f6b14a80e705f9c80142b4053072d.html",
+    "pass": 3
+   },
+   {
+    "quote": "アンジュナ (ANJUNA)レディース通販｜YOOX (ユークス) — ANJUNAのレディースアイテムを集めた幅広いセレクションをYOOXでチェックして、お気に入りをショッピング！ 安心のお支払いシステム 迅速なお届け 簡単な返品",
+    "url": "https://www.yoox.com/jp/レディース/shoponline/anjuna_d",
+    "pass": 3
+   },
+   {
+    "quote": "Anjuna Case Study: International Bank — A multinational bank headquartered in London experienced significant growth in its customer-facing digital services during the pandemic as more customers opted to bank online.",
+    "url": "https://www.anjuna.io/case-studies/international-bank",
+    "pass": 3
+   },
+   {
+    "quote": "Anjuna Security B2B Case Studies & Customer Successes — See how Anjuna Security solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/anjuna-security",
+    "pass": 3
+   },
+   {
+    "quote": "Trusted by Top Tech Companies Across the Globe | Anjuna — International Bank Securely Scales Customer-Facing Cloud Service with Anjuna Read Case Study",
+    "url": "https://www.anjuna.io/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Anjuna Security Case Study: Large International Bank ... — Large International Bank (Banking) partnered with Anjuna Security (Computer & Network Security) to solve key challenges. \"International Bank Securely Scales Customer-Facing Cloud Service with Anjuna\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/anjuna-security/case-study/international-bank-securely-scales-customer-facing-cloud-service-with-anjuna",
+    "pass": 3
+   },
+   {
+    "quote": "2 Anjuna Security Case Studies, Success Stories, & Customer ... — Narrow down 2 case studies by company size & industry to find out how Anjuna Security works for a business like yours.",
+    "url": "https://www.featuredcustomers.com/vendor/anjuna-security/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Anjuna Revenue 2024: $11.3M Est., $42.1M Raised - LATKA — Oct 30, 2026 · Anjuna 2024 estimated revenue: $11.3M (down from $12.2M in 2023). Total funding: $42.1M across 4 rounds. 500 customers, 47 employees. Updated Oct 30, 2026.",
+    "url": "https://getlatka.com/companies/anjuna",
+    "pass": 3
+   },
+   {
+    "quote": "Anjuna 2026 Company Profile: Valuation, Funding & Investors ...Anjuna: Funding, Team & Investors | Startup IntrosAnjuna Revenue, Funding & Valuation - prospeo.ioAnjuna People Revenue, Funding & Valuation - prospeo.ioAnjuna Security: $67.12M Funding & 35 Employees | MandosAnjuna Stock Price, Funding, Valuation, Revenue & Financial ... — Information on valuation, funding, cap tables, investors, and ",
+    "url": "https://pitchbook.com/profiles/company/224418-25",
+    "pass": 3
+   },
+   {
+    "quote": "Anjuna: Funding, Team & Investors | Startup Intros — Jul 13, 2026 · Operating with a team of 60 employees, the software provider generates an estimated $12.6 million in revenue through its B2B enterprise licensing model. Anjuna has raised $55.1 million in total venture funding, including a $25 million Series B2 round, backed by prominent investors such as Insight Partners, Forgepoint Capital, and ",
+    "url": "https://startupintros.com/orgs/anjuna",
+    "pass": 3
+   },
+   {
+    "quote": "Anjuna Revenue, Funding & Valuation - prospeo.io — Anjuna has revenue of $256,665, estimated valuation of $821,328. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/anjuna-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Anjuna People Revenue, Funding & Valuation - prospeo.io — Anjuna People has revenue of $171,110, estimated valuation of $547,552. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/anjuna-people-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Anjuna (@anjuna_security) / X Anjuna @anjuna_security Apr 25, 2025 At #RSAC2025, Anjuna will be showcasing how organizations are turning sensitive data into a competitive advantage—with #UniversalConfidentialComputing and #AIDataFusion #CleanRooms. 📍 Moscone Center, San Francisco 📅 April 28 – May 1, 2025 🧊 Booth #3310 1 3 291",
+    "url": "https://x.com/anjuna_security",
+    "pass": 3
+   },
+   {
+    "quote": "Anjunabeats (@Anjunabeats) / X This year, Anjuna marks our 25th anniversary with a series of curated mixes spanning our Anjunabeats, @anjunadeep and @anjunachill labels. Our selection of artists will each tell the story of Anjuna through our series of monthly mixes. First up @sonata_therio...",
+    "url": "https://x.com/anjunabeats",
+    "pass": 3
+   },
+   {
+    "quote": "Anjuna Radio (@AnjunaRadio) / Posts / X Anjuna Radio (@AnjunaRadio) - Posts - The official Twitter for Anjuna's radio shows and playlists. Find our playlists on Spotify and Apple... | X (formerly Twitter)",
+    "url": "https://x.com/AnjunaRadio",
+    "pass": 3
+   },
+   {
+    "quote": "Anjunadeep (@Anjunadeep) / X “Anjunadeep is simply soulful, meaningful, emotional...deep.” - Clash Magazine. Check out all of our latest releases here ffm.bio/anjunadeep",
+    "url": "https://x.com/Anjunadeep",
+    "pass": 3
+   },
+   {
+    "quote": "あ (@Anjuna05) / X These posts are protected Only approved followers can see @Anjuna05’s posts.",
+    "url": "https://x.com/Anjuna05",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Anjuna Security - LinkedIn Anjuna created the first Universal Confidential Computing Platform to run applications in any cloud with complete data security and privacy. Anjuna Seaglass isolates workloads in a hardware ...",
+    "url": "https://www.linkedin.com/company/anjuna-security",
+    "pass": 3
+   },
+   {
+    "quote": "Anjuna Group - LinkedIn Anjuna is a global travel representation and service solutions group supporting airlines, tourism boards, hotels and customer service operations through four specialized pillars: Anjuna Airline ...",
+    "url": "https://www.linkedin.com/company/anjunagsa",
+    "pass": 3
+   },
+   {
+    "quote": "Anjuna Group - LinkedIn Anjuna is a global travel representation and service solutions group supporting airlines, tourism boards, hotels and customer service operations through four specialized pillars: Anjuna Airline Solutions, Anjuna Service Center+, Anjuna Destination Solutions and Anjuna Hotel Solutions.",
+    "url": "https://ca.linkedin.com/company/anjunagsa",
+    "pass": 3
+   },
+   {
+    "quote": "Anjuna Group | LinkedIn Anjuna is a global travel representation and service solutions group supporting airlines, tourism boards, hotels and customer service operations through four specialized pillars: Anjuna Airline Solutions, Anjuna Service Center+, Anjuna Destination Solutions and Anjuna Hotel Solutions.",
+    "url": "https://br.linkedin.com/company/anjunagsa",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Anjunabeats - FacebookAnjuna Collection - FacebookAnjuna Ice Pops - FacebookANJUNA BIJOUX - FacebookAnjunafamily: Official Anjunabeats & Anjunadeep Fan GroupAnjunachill - FacebookAnjuna Open Air | Strohkirchen - Facebook Nov 18, 2026 · Anjunabeats. 341,246 followers · 3,638 talking about this. Anjunabeats is the electronic music label owned and A&R'ed by Above & Beyond. Nov 20, 2026 · Anjuna Colle",
+    "url": "https://www.facebook.com/anjunabeats/",
+    "pass": 3
+   },
+   {
+    "quote": "Anjuna Collection - FacebookAnjuna Ice Pops - FacebookANJUNA BIJOUX - FacebookAnjunafamily: Official Anjunabeats & Anjunadeep Fan GroupAnjunachill - FacebookAnjuna Open Air | Strohkirchen - Facebook Nov 20, 2026 · Anjuna Collection. 18,050 followers · 69 talking about this. Made in Italy, designed by Emanuela Corvo www.anjunacollection.com Nov 3, 2026 · Anjuna Ice Pops. 28,998 followers · 186 talk",
+    "url": "https://www.facebook.com/AnjunaCollection/",
+    "pass": 3
+   },
+   {
+    "quote": "Anjuna Ice Pops - FacebookANJUNA BIJOUX - FacebookAnjunafamily: Official Anjunabeats & Anjunadeep Fan GroupAnjunachill - FacebookAnjuna Open Air | Strohkirchen - Facebook Nov 3, 2026 · Anjuna Ice Pops. 28,998 followers · 186 talking about this. Plant-based ice pop-, acai, and smoothie bar in the heart of Budapest. #summerisalifestyle Sep 8, 2026 · ANJUNA BIJOUX. 6,540 followers · 1 talking about t",
+    "url": "https://www.facebook.com/AnjunaPops/",
+    "pass": 3
+   },
+   {
+    "quote": "ANJUNA BIJOUX - FacebookAnjunafamily: Official Anjunabeats & Anjunadeep Fan GroupAnjunachill - FacebookAnjuna Open Air | Strohkirchen - Facebook Sep 8, 2026 · ANJUNA BIJOUX. 6,540 followers · 1 talking about this. Contact: anjunabea@gmail.com instagram :Anjunabijoux An official Facebook Group for Anjunalovers created by Anjuna HQ in London and maintained by a team of Community Moderators from arou",
+    "url": "https://www.facebook.com/anjunabijoux/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.anjuna.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anjuna.io/partners/aws",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anjuna.io/partners/microsoft-azure",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anjuna.io/partners/google-cloud",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anjuna.io/partners/amd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anjuna.io/partners/intel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anjuna.io/partners/nvidia",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anjuna.io/partners/redis",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anjuna.io/partners/hashicorp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anjuna.io/strategic-partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anjuna.io/product/seaglass",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anjuna.io/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anjuna.io/case-studies/international-bank",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anjuna.io/case-studies/parfin",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anjuna.io/resources/confidential-computing-summit-2024-fireside-chat-with-industry-leaders",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anjuna.io/case-studies/united-states-navy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anjuna.io/industry-solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anjuna.io/our-team",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anjuna.io/use-case-solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anjuna.io/careers",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/63f08d2744acc65d1d4d6d85/6758cb3e17da0338cd62a89d_us-navy-explores-llm-trust-and-performance-with-nvidia-anjuna-1200-630.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.anjuna.io/partners/aws",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anjuna.io/partners/microsoft-azure",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anjuna.io/partners/google-cloud",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://item.rakuten.co.jp/ksinteronline/c/0000000284/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://learn.microsoft.com/ja-jp/azure/confidential-computing/partner-pages/anjuna",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techblitz.com/startup-interview/anjuna/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://store.anjunabeats.com/password",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://anjunastore.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://anjunabeats.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toshin-dental.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anjunacollection.com/?lang=en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.anjuna_international_limited_liability_company.eb7f6b14a80e705f9c80142b4053072d.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.buyma.com/brand/ANJUNA-%E3%82%A2%E3%83%B3%E3%82%B8%E3%83%A5%E3%83%8A.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/anjuna-security",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/anjuna-security/case-study/international-bank-securely-scales-customer-facing-cloud-service-with-anjuna",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://getlatka.com/companies/anjuna",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/224418-25",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://startupintros.com/orgs/anjuna",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/anjuna-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/anjuna_security",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/anjunabeats",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AnjunaRadio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Anjunadeep",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/anjuna-security",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/anjunagsa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/anjunagsa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://br.linkedin.com/company/anjunagsa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/anjunabeats/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AnjunaCollection/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AnjunaPops/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/anjunabijoux/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Anjuna05",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Anjuna 日本 導入",
+   "results": [
+    "https://www.anjuna.io/",
+    "https://item.rakuten.co.jp/ksinteronline/c/0000000284/",
+    "https://learn.microsoft.com/ja-jp/azure/confidential-computing/partner-pages/anjuna",
+    "https://techblitz.com/startup-interview/anjuna/",
+    "https://www.buyma.com/brand/ANJUNA-アンジュナ.html",
+    "https://forbesjapan.com/articles/detail/73346",
+    "https://www.facebook.com/avolitesjapan/posts/2328959587193857/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Anjuna 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://store.anjunabeats.com/",
+    "https://anjunastore.com/",
+    "https://anjunabeats.com/",
+    "https://www.toshin-dental.com/",
+    "https://anjunadeep.com/events",
+    "https://www.unival.jp/",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Anjuna Japan",
+   "results": [
+    "https://www.anjunacollection.com/?lang=en/",
+    "https://www.dnb.com/business-directory/company-profiles.anjuna_international_limited_liability_company.eb7f6b14a80e705f9c80142b4053072d.html",
+    "https://www.anjuna.io/",
+    "https://www.buyma.com/brand/ANJUNA-アンジュナ.html",
+    "https://www.yoox.com/jp/レディース/shoponline/anjuna_d",
+    "https://item.rakuten.co.jp/ksinteronline/c/0000000284/",
+    "https://anjunadeep.com/events"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Anjuna manufacturing customer case study",
+   "results": [
+    "https://www.anjuna.io/case-studies/international-bank",
+    "https://www.casestudies.com/company/anjuna-security",
+    "https://www.anjuna.io/customers",
+    "https://www.casestudies.com/company/anjuna-security/case-study/international-bank-securely-scales-customer-facing-cloud-service-with-anjuna",
+    "https://www.featuredcustomers.com/vendor/anjuna-security/case-studies",
+    "https://astoundgroup.com/case-studies/anjuna-rsa",
+    "https://www.anjunagsa.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Anjuna white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.spectrum.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Anjuna founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/anjuna",
+    "https://pitchbook.com/profiles/company/224418-25",
+    "https://startupintros.com/orgs/anjuna",
+    "https://prospeo.io/c/anjuna-revenue",
+    "https://prospeo.io/c/anjuna-people-revenue",
+    "https://mandos.io/data/companies/anjuna-security",
+    "https://www.cbinsights.com/company/anjuna-security/financials"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Anjuna",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Anjuna",
+   "results": [
+    "https://x.com/anjuna_security",
+    "https://x.com/anjunabeats",
+    "https://x.com/AnjunaRadio",
+    "https://x.com/Anjunadeep",
+    "https://x.com/anjuna18",
+    "https://x.com/AnjunaTomo71/status/2127504056298176826",
+    "https://x.com/AnjunaTomo71/status/2127369906887000370"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Anjuna",
+   "results": [
+    "https://www.linkedin.com/company/anjuna-security",
+    "https://www.linkedin.com/company/anjunagsa",
+    "https://ca.linkedin.com/company/anjunagsa",
+    "https://br.linkedin.com/company/anjunagsa",
+    "https://uk.linkedin.com/in/anjuna-kalsi-1a97182",
+    "https://ar.linkedin.com/company/anjunagsa",
+    "https://in.linkedin.com/in/anjunavk"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Anjuna",
+   "results": [
+    "https://www.facebook.com/anjunabeats/",
+    "https://www.facebook.com/AnjunaCollection/",
+    "https://www.facebook.com/AnjunaPops/",
+    "https://www.facebook.com/anjunabijoux/",
+    "https://www.facebook.com/groups/anjunafamily/",
+    "https://www.facebook.com/anjunachill/",
+    "https://www.facebook.com/AnjunaOpenAir/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Anjuna note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/藤原岳史",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.anjuna.io/our-team",
+    "https://www.anjuna.io/",
+    "https://ir.note.jp/message",
+    "https://note.com/koala_president"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Anjuna X 投稿",
+   "results": [
+    "https://x.com/Anjuna05",
+    "https://www.instagram.com/anjuna_x/",
+    "https://www.instagram.com/_anjuna/",
+    "https://www.bilibili.com/video/BV1PQEYzaE82/",
+    "https://www.douyin.com/video/7504239054226050313",
+    "https://x.com/AnjunaTomo71/status/2126828183349841970",
+    "https://www.labelradar.com/labels/anjunadeep/portal"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部33頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部33頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部33頁・検索12回）"
+ }
+}

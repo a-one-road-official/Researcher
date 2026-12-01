@@ -1,0 +1,1142 @@
+{
+ "name": "Ballerine",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜返信あり",
+ "researched_at": "2026-12-01T07:38:25.996247+00:00",
+ "official_url": "http://www.ballerine.com",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$15,000",
+    "url": "https://prospeo.io/c/ballerine-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$18,500,000",
+    "url": "https://prospeo.io/c/ballerine-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Manhattan, New York, United States",
+    "url": "https://prospeo.io/c/ballerine-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2023",
+    "url": "https://prospeo.io/c/ballerine-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Lumio Goods sells home and wellness products online, mainly to UK customers. Registered in 2019, two owners, no sanctions or adverse media.",
+    "url": "https://ballerine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Confirm product range and CBD licensing",
+    "url": "https://ballerine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Storefronts, registry documents and ownership structures are now generated with prompts and off-the-shelf tools, while review is still manual. A merchant that slips through becomes a channel for financial crime: it is how money laundering, terrorist financing and human trafficking reach the payment system.",
+    "url": "https://ballerine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Helping you adopt AI across your risk and compliance processes.",
+    "url": "https://ballerine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Each workflow is handed over to your team once it runs in production. Deployment then continues across the lifecycle until the operation runs on agents end to end.",
+    "url": "https://ballerine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Merchant onboarding and ongoing portfolio review for one of Asia's largest banks.",
+    "url": "https://ballerine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Onboarding and ongoing review teams work from one platform, with scheme compliance reporting delivered every month.",
+    "url": "https://ballerine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Merchant onboarding built on EBANX's own risk policies.",
+    "url": "https://ballerine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bringing together Digital Footprint analysis, ongoing monitoring and tailored task management to streamline merchant risk workflows and workload allocation across teams.",
+    "url": "https://ballerine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Approve with conditions",
+    "url": "https://ballerine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The moment an application lands, agents pull registry data, corporate filings and web presence from the merchant's legal name and URL. Your team never re-keys a field.",
+    "url": "https://ballerine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Each new applicant is checked against your merchant book for duplicate entities, shared UBOs, overlapping addresses or known risk patterns.",
+    "url": "https://ballerine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Agents search and verify across the open web: product listings, social profiles, review sites, and marketing claims, the way an analyst would but across every page.",
+    "url": "https://ballerine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Review video evidence",
+    "url": "https://ballerine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Store walkthroughs, product demonstrations, and video documentation watched and logged. Visual claims compared to what was declared in the application.",
+    "url": "https://ballerine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every finding is scored against the customer's own acceptable use policy. The agent maps observed goods, services, and business practices to specific policy clauses and flags mismatches.",
+    "url": "https://ballerine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The agent produces a structured decision recommendation: risk level, reason codes, supporting evidence with citations, and the specific policy clauses that apply.",
+    "url": "https://ballerine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Declared merchant category codes are compared to what the agent actually observed on the site: products, pricing, subscription models, and checkout flows.",
+    "url": "https://ballerine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Risk-tiered onboarding routing",
+    "url": "https://ballerine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Based on the risk assessment, merchants are automatically routed to the right onboarding path: auto-approve, enhanced review, or manual escalation.",
+    "url": "https://ballerine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Agents re-crawl merchant sites on a schedule. Content changes, new product categories, checkout flow modifications, and policy violations are flagged as they appear.",
+    "url": "https://ballerine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "When a merchant's risk profile changes, the agent re-tests the finding against the full portfolio. New syndicate indicators, shared infrastructure, or linked entities surfaced automatically.",
+    "url": "https://ballerine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Review video and visual evidence",
+    "url": "https://ballerine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Store walkthroughs, product videos, and visual documentation reviewed on schedule. Changes in physical presence or product displays compared against prior checks.",
+    "url": "https://ballerine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "When a dispute or scheme inquiry arrives, the agent compiles the relevant evidence package: onboarding records, monitoring history, merchant communications, and prior decisions.",
+    "url": "https://ballerine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Stop known bad merchants before onboarding",
+    "url": "https://ballerine.com/solutions/partner-oversight",
+    "pass": 1
+   },
+   {
+    "quote": "Instant merchant pre-qualification analysis for ISOs, payfacs, and acquirers",
+    "url": "https://ballerine.com/solutions/partner-oversight",
+    "pass": 1
+   },
+   {
+    "quote": "That Detect Fake Merchants before onboarding",
+    "url": "https://ballerine.com/solutions/partner-oversight",
+    "pass": 1
+   },
+   {
+    "quote": "Try Our Free Web Presence Analysis",
+    "url": "https://ballerine.com/solutions/partner-oversight",
+    "pass": 1
+   },
+   {
+    "quote": "explore how we can help protect your business from risk",
+    "url": "https://ballerine.com/solutions/partner-oversight",
+    "pass": 1
+   },
+   {
+    "quote": "Ability to press digits to navigate IVR",
+    "url": "https://ballerine.com/solutions/partner-oversight",
+    "pass": 1
+   },
+   {
+    "quote": "Prevent being marked as spam",
+    "url": "https://ballerine.com/solutions/partner-oversight",
+    "pass": 1
+   },
+   {
+    "quote": "Ballerine automatically aggregates merchant data from each partner into a unified dashboard. You can view detailed risk insights by partner, segment, or individual merchant, including prohibited content, brand violations, MCC mismatches, or reputational risks - all presented in a single, auditable view.",
+    "url": "https://ballerine.com/solutions/partner-oversight",
+    "pass": 1
+   },
+   {
+    "quote": "Can I configure the oversight program to match my risk appetite and regulatory requirements?",
+    "url": "https://ballerine.com/solutions/partner-oversight",
+    "pass": 1
+   },
+   {
+    "quote": "Data can be collected through secure API connections, batch uploads, or partner-provided files. Integration is designed to be straightforward and doesn’t require extensive development work. Once connected, merchant portfolios are automatically refreshed and analyzed on a recurring basis.",
+    "url": "https://ballerine.com/solutions/partner-oversight",
+    "pass": 1
+   },
+   {
+    "quote": "Ready to oversee your partners’ risk profiles instantly and accurately?",
+    "url": "https://ballerine.com/solutions/partner-oversight",
+    "pass": 1
+   },
+   {
+    "quote": "Get 5 free web presence reports",
+    "url": "https://ballerine.com/solutions/partner-oversight",
+    "pass": 1
+   },
+   {
+    "quote": "and explore how we can help protect your business from risk",
+    "url": "https://ballerine.com/solutions/partner-oversight",
+    "pass": 1
+   },
+   {
+    "quote": "Financial institutions, payment providers, and fintechs face constant pressure from fraud, scams, and complex compliance requirements. Legacy tools are rigid, slow, and fragmented, leaving risk teams bogged down by manual work and blind spots.",
+    "url": "https://ballerine.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "that turns fragmented merchant data into a single, dynamic risk profile.",
+    "url": "https://ballerine.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Our trained agents analyze digital footprints, documents, transactions signals, and behavioral patterns to uncover hidden risks and deliver explainable, context-aware assessments in minutes.",
+    "url": "https://ballerine.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Product Development",
+    "url": "https://ballerine.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Product Officer",
+    "url": "https://ballerine.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Risk Product Specialist",
+    "url": "https://ballerine.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Product & Data Science",
+    "url": "https://ballerine.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Inside Ballerine’s pioneering approach to merchant risk assessment",
+    "url": "https://ballerine.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Stop known bad merchants before onboarding",
+    "url": "https://ballerine.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Instant merchant pre-qualification analysis for ISOs, payfacs, and acquirers",
+    "url": "https://ballerine.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "That Detect Fake Merchants before onboarding",
+    "url": "https://ballerine.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Try Our Free Web Presence Analysis",
+    "url": "https://ballerine.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "explore how we can help protect your business from risk",
+    "url": "https://ballerine.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Ability to press digits to navigate IVR",
+    "url": "https://ballerine.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Prevent being marked as spam",
+    "url": "https://ballerine.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We tackle problems others avoid. We're not afraid to challenge the status quo or build things that haven't been done before.",
+    "url": "https://ballerine.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Get 5 free web presence reports",
+    "url": "https://ballerine.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "and explore how we can help protect your business from risk",
+    "url": "https://ballerine.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Get 5 digital footprint reports for free",
+    "url": "https://ballerine.com/solutions/merchant-underwriting",
+    "pass": 1
+   },
+   {
+    "quote": "Eliminate noise and speed up approvals with AI-powered context analysis that transforms unstructured data into a clear picture of merchant activity while dramatically reducing false positives.",
+    "url": "https://ballerine.com/solutions/merchant-underwriting",
+    "pass": 1
+   },
+   {
+    "quote": "Ensure access to gated content and membership areas to maintain full compliance with the new MMSP requirements.",
+    "url": "https://ballerine.com/solutions/merchant-underwriting",
+    "pass": 1
+   },
+   {
+    "quote": "AI-Powered Web Analysis of Restricted and Prohibited Content",
+    "url": "https://ballerine.com/solutions/merchant-underwriting",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Every merchant workflow is different by business model, vertical, geography, and risk policy. Ballerine supports that variation with configurable checks, decision logic, and evidence collection built around how your team already operates. Each agent carries what Ballerine has learned about scheme rules, local regulation and fraud patterns across markets.",
+    "url": "https://ballerine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Risk narrative with evidence",
+    "url": "https://ballerine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "When a dispute or scheme inquiry arrives, the agent compiles the relevant evidence package: onboarding records, monitoring history, merchant communications, and prior decisions.",
+    "url": "https://ballerine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "- including Delta‑8, Delta‑9, THC‑A, HHC, THC‑P, kratom, kava and “mushroom” blends - clearly listed in its shop‑by‑ingredient menu.",
+    "url": "https://ballerine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Get a PDF file you can save as part of the merchant’s file, or share with other organizations when needed",
+    "url": "https://ballerine.com/solutions/merchant-underwriting",
+    "pass": 1
+   },
+   {
+    "quote": "Get a PDF file you can save as part of the merchant’s file, or share with other organizations when needed",
+    "url": "https://ballerine.com/solutions/merchant-monitoring",
+    "pass": 1
+   },
+   {
+    "quote": "Get a PDF file you can save as part of the merchant’s file, or share with other organizations when needed",
+    "url": "https://ballerine.com/company-analysis",
+    "pass": 1
+   },
+   {
+    "quote": "Faster Merchant Onboarding = Faster Revenue",
+    "url": "https://ballerine.com/industries/fintech",
+    "pass": 1
+   },
+   {
+    "quote": "Get a PDF file you can save as part of the merchant’s file, or share with other organizations when needed",
+    "url": "https://ballerine.com/solutions/merchant-onboarding",
+    "pass": 1
+   },
+   {
+    "quote": "narrows that gap by identifying who actually controls the applicant.",
+    "url": "https://ballerine.com/blog/how-underwriters-catch-phoenix-merchants-by-tracing-the-old-company",
+    "pass": 1
+   },
+   {
+    "quote": "A related dissolved company is a reason to look closer, but on its own it carries little weight. The case strengthens when independent signals show both continuity and avoidance.",
+    "url": "https://ballerine.com/blog/how-underwriters-catch-phoenix-merchants-by-tracing-the-old-company",
+    "pass": 1
+   },
+   {
+    "quote": "Why legitimate successors still warrant enhanced due diligence",
+    "url": "https://ballerine.com/blog/how-underwriters-catch-phoenix-merchants-by-tracing-the-old-company",
+    "pass": 1
+   },
+   {
+    "quote": "A phoenix merchant can change its legal name, processor, and storefront, but the people, infrastructure, and obligations it carries forward remain traceable for teams that review across entities and across time. Ballerine brings KYB and ownership data together with website, domain, transaction, and portfolio signals across onboarding, underwriting, and monitoring.",
+    "url": "https://ballerine.com/blog/how-underwriters-catch-phoenix-merchants-by-tracing-the-old-company",
+    "pass": 1
+   },
+   {
+    "quote": "Ballerina Pointe Shoes Earrings (Pair)【Japan Jewelry】",
+    "url": "https://intl.q-pot.jp/collections/ballerine",
+    "pass": 3
+   },
+   {
+    "quote": "Ballerina Pointe Shoes Earrings (Black Swan / Pair)【Japan Jewelry】",
+    "url": "https://intl.q-pot.jp/collections/ballerine",
+    "pass": 3
+   },
+   {
+    "quote": "Ballerina Pointe Shoes Earrings (White Swan / Pair)【Japan Jewelry】",
+    "url": "https://intl.q-pot.jp/collections/ballerine",
+    "pass": 3
+   },
+   {
+    "quote": "Detachable Umbrella Charm Ver. 3 (Starry Sky)【Japan Jewelry】",
+    "url": "https://intl.q-pot.jp/collections/ballerine",
+    "pass": 3
+   },
+   {
+    "quote": "Ballerine Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/ballerine-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Ballerine",
+    "url": "https://prospeo.io/c/ballerine-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/ballerine-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/ballerine-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/ballerine-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Ballerine?",
+    "url": "https://prospeo.io/c/ballerine-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Ballerine generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/ballerine-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/ballerine-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/ballerine-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Ballerine have?",
+    "url": "https://prospeo.io/c/ballerine-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/ballerine-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Ballerine Revenue 2024: $3.2M Est.",
+    "url": "https://getlatka.com/companies/ballerine.com",
+    "pass": 3
+   },
+   {
+    "quote": "Ballerine has not published its revenue. GetLatka estimates it at about $3.2M a year (December 2024).",
+    "url": "https://getlatka.com/companies/ballerine.com",
+    "pass": 3
+   },
+   {
+    "quote": "Ballerine CEO, founders & employees",
+    "url": "https://getlatka.com/companies/ballerine.com",
+    "pass": 3
+   },
+   {
+    "quote": "Noam Izhaki founded Ballerine in 2022 and runs it as CEO. Ballerine had 21 employees (December 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/ballerine.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is Ballerine's revenue?",
+    "url": "https://getlatka.com/companies/ballerine.com",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Ballerine's revenue at about",
+    "url": "https://getlatka.com/companies/ballerine.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Ballerine have?",
+    "url": "https://getlatka.com/companies/ballerine.com",
+    "pass": 3
+   },
+   {
+    "quote": "employees in December 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/ballerine.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/ballerine.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/ballerine.com",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Outreach emails, document requests, and follow-ups generated in the right tone for the situation. The agent handles the sequence; the team reviews before sending.",
+    "url": "https://ballerine.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/ballerine-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by investors from",
+    "url": "https://ballerine.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by Leaders in the Payments Ecosystem",
+    "url": "https://ballerine.com/industries/merchant-acquiring",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by Leaders in the Payments Ecosystem",
+    "url": "https://ballerine.com/industries/banking",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by Leaders in the Payments Ecosystem",
+    "url": "https://ballerine.com/industries/fintech",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by Leaders in the Payments Ecosystem",
+    "url": "https://ballerine.com/industries/marketplaces",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Risk teams call this a phoenix merchant. The term comes from corporate insolvency, where Australian government agencies describe",
+    "url": "https://ballerine.com/blog/how-underwriters-catch-phoenix-merchants-by-tracing-the-old-company",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "アライア アライア日本公式新着商品：デザイナードレス、バッグ、シューズなど | アライア日本公式 | アライア日本公式",
+    "url": "https://www.maison-alaia.com/ja-jp/cat/%E3%82%B7%E3%83%A5%E3%83%BC%E3%82%BA/la-ballerine/",
+    "pass": 3
+   },
+   {
+    "quote": "Ballerine – Q-pot. International Online Shop | Japan Jewelry Made to Bring Smile and Happiness",
+    "url": "https://intl.q-pot.jp/collections/ballerine",
+    "pass": 3
+   },
+   {
+    "quote": "Ballerina Pointe Shoes Necklace【Japan Jewelry】",
+    "url": "https://intl.q-pot.jp/collections/ballerine",
+    "pass": 3
+   },
+   {
+    "quote": "Ballerina Pointe Shoes Necklace (Black Swan)【Japan Jewelry】",
+    "url": "https://intl.q-pot.jp/collections/ballerine",
+    "pass": 3
+   },
+   {
+    "quote": "Ballerina Pointe Shoes Necklace (White Swan)【Japan Jewelry】",
+    "url": "https://intl.q-pot.jp/collections/ballerine",
+    "pass": 3
+   },
+   {
+    "quote": "Ballerina Pointe Shoes Earrings (Pair)【Japan Jewelry】",
+    "url": "https://intl.q-pot.jp/collections/ballerine",
+    "pass": 3
+   },
+   {
+    "quote": "Ballerina Pointe Shoes Earrings (Black Swan / Pair)【Japan Jewelry】",
+    "url": "https://intl.q-pot.jp/collections/ballerine",
+    "pass": 3
+   },
+   {
+    "quote": "Ballerina Pointe Shoes Earrings (White Swan / Pair)【Japan Jewelry】",
+    "url": "https://intl.q-pot.jp/collections/ballerine",
+    "pass": 3
+   },
+   {
+    "quote": "Madeleine et Ballerine Yukata (Princess Pink)【Japan Jewelry】",
+    "url": "https://intl.q-pot.jp/collections/ballerine",
+    "pass": 3
+   },
+   {
+    "quote": "Madeleine et Ballerine Tiered Shirt Dress (Princess Pink)【Japan Jewelry】",
+    "url": "https://intl.q-pot.jp/collections/ballerine",
+    "pass": 3
+   },
+   {
+    "quote": "Madeleine et Ballerine Bell Sleeve Dress (Princess Pink)【Japan Jewelry】",
+    "url": "https://intl.q-pot.jp/collections/ballerine",
+    "pass": 3
+   },
+   {
+    "quote": "Madeleine et Ballerine Skirt (Moonlight Gray)【Japan Jewelry】",
+    "url": "https://intl.q-pot.jp/collections/ballerine",
+    "pass": 3
+   },
+   {
+    "quote": "Madeleine et Ballerine Skirt (Princess Pink)【Japan Jewelry】",
+    "url": "https://intl.q-pot.jp/collections/ballerine",
+    "pass": 3
+   },
+   {
+    "quote": "Detachable Umbrella Charm Ver. 4 (Holiday)【Japan Jewelry】",
+    "url": "https://intl.q-pot.jp/collections/ballerine",
+    "pass": 3
+   },
+   {
+    "quote": "Detachable Umbrella Charm Ver. 3 (Starry Sky)【Japan Jewelry】",
+    "url": "https://intl.q-pot.jp/collections/ballerine",
+    "pass": 3
+   },
+   {
+    "quote": "Chocolate Tile Sticker【Japan Jewelry】",
+    "url": "https://intl.q-pot.jp/collections/ballerine",
+    "pass": 3
+   },
+   {
+    "quote": "Teddy Bear Pin Badge【Japan Jewelry】",
+    "url": "https://intl.q-pot.jp/collections/ballerine",
+    "pass": 3
+   },
+   {
+    "quote": "Rabbit Pin Badge【Japan Jewelry】",
+    "url": "https://intl.q-pot.jp/collections/ballerine",
+    "pass": 3
+   },
+   {
+    "quote": "Q-pot. Burger Acrylic Keychain【Japan Jewelry】",
+    "url": "https://intl.q-pot.jp/collections/ballerine",
+    "pass": 3
+   },
+   {
+    "quote": "Melty Chocolate Pen Pouch【Japan Jewelry】",
+    "url": "https://intl.q-pot.jp/collections/ballerine",
+    "pass": 3
+   },
+   {
+    "quote": "Melty Chocolate Square Cosmetic Pouch【Japan Jewelry】",
+    "url": "https://intl.q-pot.jp/collections/ballerine",
+    "pass": 3
+   },
+   {
+    "quote": "Melty Mint Chocolate Lunch Tote Bag【Japan Jewelry】",
+    "url": "https://intl.q-pot.jp/collections/ballerine",
+    "pass": 3
+   },
+   {
+    "quote": "Q-pot CAFE. Whipped Cream Washer Fabric Tote Bag【Japan Jewelry】",
+    "url": "https://intl.q-pot.jp/collections/ballerine",
+    "pass": 3
+   },
+   {
+    "quote": "Bitter Chocolate Washer Fabric Tote Bag【Japan Jewelry】",
+    "url": "https://intl.q-pot.jp/collections/ballerine",
+    "pass": 3
+   },
+   {
+    "quote": "Strawberry Chocolate Washer Fabric Tote Bag【Japan Jewelry】",
+    "url": "https://intl.q-pot.jp/collections/ballerine",
+    "pass": 3
+   },
+   {
+    "quote": "Melty Chocolate Cosmetic Pouch【Japan Jewelry】",
+    "url": "https://intl.q-pot.jp/collections/ballerine",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Agentic AI for Merchant Risk & Compliance | Ballerine — Agentic AI transformation for merchant risk & compliance Ballerine redesigns merchant risk operations around AI agents, deployed alongside your team, so the portfolio scales and the headcount doesn't.",
+    "url": "https://ballerine.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Ballerine japon - Etsy 日本 — Etsy の バレエシューズ ショップから、世界にたったひとつの商品やオーダーメイド、ハンドメイドの厳選商品が見つかる ballerine japon セレクションをチェックしましょう。",
+    "url": "https://www.etsy.com/jp/market/ballerine_japon",
+    "pass": 3
+   },
+   {
+    "quote": "レディース La Ballerine ｜ アライア日本公式 — アライア(Alaïa)の上質なレディース La Ballerine 。JP オンラインストアで今すぐショッピングをお楽しみください。通常配送無料。",
+    "url": "https://www.maison-alaia.com/jp/shop/レディース/la-ballerine?page=2",
+    "pass": 3
+   },
+   {
+    "quote": "Ballerine – Japan Jewelry Brand Q-pot. International Online Shop — First Japan sweets jewelry brand. We create “positive jewelries”, so people can smile and feel happy while wearing and looking at Japan jewelry from Q-pot.",
+    "url": "https://intl.q-pot.jp/collections/ballerine",
+    "pass": 3
+   },
+   {
+    "quote": "Agentic AI for Merchant Risk & Compliance | Ballerine — Ballerine redesigns merchant risk and compliance operations around AI agents for PSPs, banks and fintechs, so the portfolio scales and the headcount doesn't.",
+    "url": "https://ballerine.com/",
+    "pass": 3
+   },
+   {
+    "quote": "BALLERINE — フェイラージャパン株式会社 FEILERブランドオフィシャルウェブサイトです。ドイツ・フェイラー(FEILER)社 総輸入元。FEILERブランドを紹介しています。",
+    "url": "https://www.feiler-jp.com/collection/detail/44",
+    "pass": 3
+   },
+   {
+    "quote": "Ballerine 2026 Company Profile: Valuation, Funding ...Ballerine Revenue, Funding & Valuation - prospeo.ioBallerine - 2026 Company Profile, Team, Funding & Competitors ...Ballerine Revenue 2024: $3.2M Est. - getlatka.comBallerine - Overview, News & Similar companies | ZoomInfo.comBallerine — Company Profile & Funding | Indexed.vcBallerine Stock Price, Funding, Valuation, Revenue ... — The current r",
+    "url": "https://pitchbook.com/profiles/company/507423-07",
+    "pass": 3
+   },
+   {
+    "quote": "Ballerine Revenue, Funding & Valuation - prospeo.io — Ballerine has revenue of $500,000, estimated valuation of $1,600,000, $18,500,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/ballerine-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Ballerine - 2026 Company Profile, Team, Funding & Competitors ...Ballerine Revenue 2024: $3.2M Est. - getlatka.comBallerine - Overview, News & Similar companies | ZoomInfo.comBallerine — Company Profile & Funding | Indexed.vcBallerine Stock Price, Funding, Valuation, Revenue ... — Mar 22, 2026 · Ballerine is a seed company based in New York City (United States), founded in 2022 by Noam Izhaki and ",
+    "url": "https://tracxn.com/d/companies/ballerine/__iAdO1bMbyczkYYVV5rYDCrkjm09NhisLpVldnVw59cE",
+    "pass": 3
+   },
+   {
+    "quote": "Ballerine Revenue 2024: $3.2M Est. - getlatka.com — Aug 10, 2026 · Ballerine 2024 estimated revenue: $3.2M. 21 employees. Industry: Anti Money Laundering Software. Founded 2022. HQ: United States. Updated Aug 10, 2026.",
+    "url": "https://getlatka.com/companies/ballerine.com",
+    "pass": 3
+   },
+   {
+    "quote": "Ballerine - Overview, News & Similar companies | ZoomInfo.com — View Ballerine (www.ballerine.com) location in Delaware, United States , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/ballerine/566152775",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Malu Marcondes F... (@_malumarco) / X Ballerine classique- chorégraphe. Attitude..Équilibre. Les danseurs sont des poètes du geste, pénétrant le monde dans sa transformation avec élan et sensualité.",
+    "url": "https://x.com/_malumarco",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Ballerine - FacebookMy Ballerine - FacebookBallerina - FacebookBallerì - FacebookMy Ballerine.SG - FacebookMy Ballerine - FacebookBallerine Atelier - Facebook Ballerine. 1,019 followers · 2 talking about this. Et si on prenait le temps de ralentir? Slow - Mini-album 4 JUIN 2021 Nov 7, 2026 · My Ballerine. 307,123 followers · 88 talking about this. My Ballerine is a e-commerce fashion brand based i",
+    "url": "https://www.facebook.com/b4llerine/",
+    "pass": 3
+   },
+   {
+    "quote": "My Ballerine - FacebookBallerina - FacebookBallerì - FacebookMy Ballerine.SG - FacebookMy Ballerine - FacebookBallerine Atelier - Facebook Nov 7, 2026 · My Ballerine. 307,123 followers · 88 talking about this. My Ballerine is a e-commerce fashion brand based in Malaysia. The brand believes in designing shoes that don’t sacrifice comfort for style,... May 2, 2023 · Ballerina. 4,299 followers · 22 t",
+    "url": "https://www.facebook.com/myballerine/",
+    "pass": 3
+   },
+   {
+    "quote": "Ballerina - FacebookBallerì - FacebookMy Ballerine.SG - FacebookMy Ballerine - FacebookBallerine Atelier - Facebook May 2, 2023 · Ballerina. 4,299 followers · 22 talking about this. You are so beautiful my ballerina girl Dancing sweetly since age four Tiptoe, twirl, swirl Always dancing in and out the door Your lovely teachers... Ballerì. 10,273 followers · 54 talking about this · 38 were here. Ba",
+    "url": "https://www.facebook.com/Ballerinalovers/",
+    "pass": 3
+   },
+   {
+    "quote": "Ballerì - FacebookMy Ballerine.SG - FacebookMy Ballerine - FacebookBallerine Atelier - Facebook Ballerì. 10,273 followers · 54 talking about this · 38 were here. Ballerine, mocassini e borse artigianali dal design unico. Realizzate a mano in Italia, con la cura dei maestri artigiani. Boutique... My Ballerine.SG. 845 followers · 2 talking about this. My Ballerine is a e-commerce fashion brand based",
+    "url": "https://www.facebook.com/ballerimadeinitaly/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://ballerine.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ballerine.com/solutions/partner-oversight",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ballerine.com/company/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ballerine.com/company/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ballerine.com/solutions/merchant-underwriting",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ballerine.com/solutions/merchant-monitoring",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ballerine.com/company-analysis",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ballerine.com/solutions/mmp-standards",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ballerine.com/industries/merchant-acquiring",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ballerine.com/industries/banking",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ballerine.com/industries/fintech",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ballerine.com/industries/marketplaces",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ballerine.com/solutions/merchant-onboarding",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ballerine.com/blog/how-underwriters-catch-phoenix-merchants-by-tracing-the-old-company",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ballerine.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.etsy.com/jp/market/ballerine_japon",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.maison-alaia.com/ja-jp/cat/%E3%82%B7%E3%83%A5%E3%83%BC%E3%82%BA/la-ballerine/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.feiler-jp.com/collection/detail/44",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Category:Japanese_ballerinas",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ebay.com/sch/i.html?_nkw=vintage+japan+ballerina&_sop=12",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://intl.q-pot.jp/collections/ballerine",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ballerine.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/507423-07",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/ballerine-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/ballerine/__iAdO1bMbyczkYYVV5rYDCrkjm09NhisLpVldnVw59cE",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://getlatka.com/companies/ballerine.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/_malumarco",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/b4llerine/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/myballerine/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Ballerinalovers/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ballerimadeinitaly/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Ballerine 日本 導入",
+   "results": [
+    "https://ballerine.com/",
+    "https://www.etsy.com/jp/market/ballerine_japon",
+    "https://www.maison-alaia.com/jp/shop/レディース/la-ballerine?page=2",
+    "https://www.feiler-jp.com/collection/detail/44",
+    "https://www.maison-alaia.com/ja-jp/cat/シューズ/la-ballerine/",
+    "https://amorevintagejapan.com/collections/ballerina",
+    "https://www.autocar.jp/post/1288754"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ballerine 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ballerine Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Category:Japanese_ballerinas",
+    "https://www.ebay.com/sch/i.html?_nkw=vintage+japan+ballerina&_sop=12",
+    "https://intl.q-pot.jp/collections/ballerine",
+    "https://ballerine.com/",
+    "https://www.feiler-jp.com/collection/detail/44",
+    "https://maisonnakamoto.com/products/tabi-ballerine-omotesando-1",
+    "https://amorevintagejapan.com/collections/ballerina"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ballerine manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Ballerine white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Ballerine founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/507423-07",
+    "https://prospeo.io/c/ballerine-revenue",
+    "https://tracxn.com/d/companies/ballerine/__iAdO1bMbyczkYYVV5rYDCrkjm09NhisLpVldnVw59cE",
+    "https://getlatka.com/companies/ballerine.com",
+    "https://www.zoominfo.com/c/ballerine/566152775",
+    "https://indexed.vc/companies/ballerine-inc",
+    "https://www.cbinsights.com/company/ballerine/financials"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Ballerine",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/hirokimiyano",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/minam_oto/n/n6e436359bf96",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/quruli/n/n35d2b6cdc37a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Ballerine",
+   "results": [
+    "https://about.x.com/en",
+    "https://jf.x.com/images/media-preview/2095828865230979258",
+    "https://x.com/_malumarco",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x/about-grok",
+    "https://x.com/AmberTorres85",
+    "https://x.com/ProsperineFlats"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Ballerine",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Ballerine",
+   "results": [
+    "https://www.facebook.com/b4llerine/",
+    "https://www.facebook.com/myballerine/",
+    "https://www.facebook.com/Ballerinalovers/",
+    "https://www.facebook.com/ballerimadeinitaly/",
+    "https://www.facebook.com/myballerine.sg/",
+    "https://www.facebook.com/myballerine/reels/",
+    "https://www.facebook.com/ballerineatelier/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ballerine note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://ballerine.com/company/about",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://ballerine.com/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/yoheionishi_ine"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ballerine X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部21頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部21頁・検索12回）"
+ }
+}

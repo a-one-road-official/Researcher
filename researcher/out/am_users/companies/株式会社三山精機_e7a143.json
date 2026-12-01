@@ -1,0 +1,418 @@
+{
+ "name": "株式会社三山精機",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:33:08.014058+00:00",
+ "official_url": "http://www.miyamaseiki.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "日本 群馬県 甘楽郡 [地図を見る] 担当者 高橋英樹",
+    "url": "https://ja.nc-net.or.jp/company/79747/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "小ロット試作 と大量生産 - 精密部品等の製造は三山精機 — 小ロット試作 と大量生産 - 精密部品等の製造は三山精機 株式会社 三山精機 https://www.miyamaseiki.co.jp > lot",
+    "url": "https://www.miyamaseiki.co.jp/lot/",
+    "pass": 3
+   },
+   {
+    "quote": "プレス金型なら 三山精機 — プレス金型なら 三山精機 株式会社 三山精機 https://www.miyamaseiki.co.jp > seisakujirei2",
+    "url": "https://www.miyamaseiki.co.jp/seisakujirei2.html",
+    "pass": 3
+   },
+   {
+    "quote": "三山精機 | 企業 情報 | イプロスものづくり — 三山精機 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2007144/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社 三山精機 群馬県 甘楽郡 - NCネットワーク — 株式 会社 三山精機 群馬県 甘楽郡 - NCネットワーク エミダス https://ja.nc-net.or.jp > company",
+    "url": "https://ja.nc-net.or.jp/company/79747/",
+    "pass": 3
+   },
+   {
+    "quote": "三山精機 の特徴や品質に対する取り組みについて解説 - ダイマガ — 三山精機 の特徴や品質に対する取り組みについて解説 - ダイマガ ダイマガ https://www.daimaga.com > プレス金型メーカー一覧",
+    "url": "https://www.daimaga.com/list/miyamaseiki.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 三山精機 （群馬県）の 会社概要 ・役員 | Compalyze — 株式会社 三山精機 （群馬県）の 会社概要 ・役員 | Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 鉄鋼・金属",
+    "url": "https://compalyze.co.jp/company/4070001011952",
+    "pass": 3
+   },
+   {
+    "quote": "金型業界をリードする/ 三山精機 お問い合わせ — 金型業界をリードする/ 三山精機 お問い合わせ 株式会社 三山精機 https://www.miyamaseiki.co.jp > htm > mail",
+    "url": "https://www.miyamaseiki.co.jp/cx/htm/mail.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 三山精機 への お問い合わせ - NCネットワーク — 株式会社 三山精機 への お問い合わせ - NCネットワーク エミダス https://ja.nc-net.or.jp > company > inquiry > input",
+    "url": "https://ja.nc-net.or.jp/company/79747/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "三山精機 | 企業情報 | イプロスものづくり — 三山精機 | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2007144/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品・サービス(4)",
+    "url": "https://mono.ipros.com/company/detail/2007144/",
+    "pass": 3
+   },
+   {
+    "quote": "プレス金型、NC旋盤、マシニングによる自動車部品製造などの金属製品加工は三山精機におまかせください",
+    "url": "https://mono.ipros.com/company/detail/2007144/",
+    "pass": 3
+   },
+   {
+    "quote": "最新の機械と熟練の技で、高精度の製品を・短納期でお約束します",
+    "url": "https://mono.ipros.com/company/detail/2007144/",
+    "pass": 3
+   },
+   {
+    "quote": "現在に至るまで、様々な金属部品加工をお請けさせていただき、その一つ一つに最大の誠意と熱意を込めて金型及び自動車部品をはじめとする様々な製品を製造させていただいております",
+    "url": "https://mono.ipros.com/company/detail/2007144/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (4)",
+    "url": "https://mono.ipros.com/company/detail/2007144/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・研究開発（建築・土木・プラント・設備）",
+    "url": "https://ja.nc-net.or.jp/company/79747/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "自動車部品や外装品などの金属部品の試作品や量産に至るまで、ぜひ弊社にお任せください",
+    "url": "https://mono.ipros.com/company/detail/2007144/",
+    "pass": 3
+   },
+   {
+    "quote": "主にマシニング、ワイヤーカット、NC旋盤による自動車部品 、機械部品等の加工、試作部品の加工などを行っています",
+    "url": "https://ja.nc-net.or.jp/company/79747/",
+    "pass": 3
+   },
+   {
+    "quote": "弱電部品から自動車部品などの順送型、単発型の設計、製造、試作部品の加工などを行っています",
+    "url": "https://ja.nc-net.or.jp/company/79747/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "プレス金型、NC旋盤、マシニングによる自動車部品製造などの金属製品加工は三山精機におまかせください",
+    "url": "https://mono.ipros.com/company/detail/2007144/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社は、金型設計・製作、精密プレス加工、精密切削加工を得意としております",
+    "url": "https://mono.ipros.com/company/detail/2007144/",
+    "pass": 3
+   },
+   {
+    "quote": "現在に至るまで、様々な金属部品加工をお請けさせていただき、その一つ一つに最大の誠意と熱意を込めて金型及び自動車部品をはじめとする様々な製品を製造させていただいております",
+    "url": "https://mono.ipros.com/company/detail/2007144/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車部品や外装品などの金属部品の試作品や量産に至るまで、ぜひ弊社にお任せください",
+    "url": "https://mono.ipros.com/company/detail/2007144/",
+    "pass": 3
+   },
+   {
+    "quote": "○自動車部品、付属品製造",
+    "url": "https://mono.ipros.com/company/detail/2007144/",
+    "pass": 3
+   },
+   {
+    "quote": "○医療機機具、同部品製造",
+    "url": "https://mono.ipros.com/company/detail/2007144/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、自動車部品、弱電部品の・精密プレス金型設計製作・プレス加工技術を得意としております",
+    "url": "https://ja.nc-net.or.jp/company/79747/",
+    "pass": 3
+   },
+   {
+    "quote": "主にマシニング、ワイヤーカット、NC旋盤による自動車部品 、機械部品等の加工、試作部品の加工などを行っています",
+    "url": "https://ja.nc-net.or.jp/company/79747/",
+    "pass": 3
+   },
+   {
+    "quote": "弱電部品から自動車部品などの順送型、単発型の設計、製造、試作部品の加工などを行っています",
+    "url": "https://ja.nc-net.or.jp/company/79747/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "https://www.miyamaseiki.co.jp/",
+    "url": "https://ja.nc-net.or.jp/company/79747/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ - 株式会社 三山精機 群馬県 甘楽郡",
+    "url": "https://ja.nc-net.or.jp/company/79747/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/79747/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/79747/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/79747/inquiry/input/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.miyamaseiki.co.jp",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2007144/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/79747/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.miyama-seiko.co.jp/contact/form/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/79747/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "三山精機 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.miyamaseiki.co.jp/lot/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.zen.co.jp/",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://www.gunma-virtualexpo.jp/company/detail.cgi?id=1236",
+    "https://mono.ipros.com/company/detail/2007144/",
+    "https://kanto-seisakusyo.jp/en/information/%E3%80%90youtube%E6%9B%B4%E6%96%B0%E3%80%91%E3%80%8C%E7%B7%8F%E9%9B%86%E7%B7%A8%EF%BC%9A%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E3%81%AE%E6%88%90%E5%BD%A2%E4%B8%8D%E8%89%AF%E3%80%8D.html",
+    "https://kanto-seisakusyo.jp/service/prototypes.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "三山精機 会社概要 事業内容",
+   "results": [
+    "https://www.miyamaseiki.co.jp/seisakujirei2.html",
+    "https://mono.ipros.com/company/detail/2007144/",
+    "https://ja.nc-net.or.jp/company/79747/",
+    "https://www.daimaga.com/list/miyamaseiki.html",
+    "https://compalyze.co.jp/company/4070001011952",
+    "https://www.gunma-virtualexpo.jp/company/detail.cgi?id=1236",
+    "https://www.miyama-seiko.co.jp/recruit/index.html",
+    "https://metoree.com/companies/46045/",
+    "https://miyakeseiki.com/company/index.html",
+    "https://www.miyamaseiki.co.jp/profile/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "三山精機 お問い合わせ メール",
+   "results": [
+    "https://www.miyamaseiki.co.jp/cx/htm/mail.html",
+    "https://www.miyama-seiko.co.jp/contact/form/index.html",
+    "https://ja.nc-net.or.jp/company/79747/inquiry/input/",
+    "https://mono.ipros.com/company/detail/2007144/",
+    "https://mie-seiki.co.jp/inquiry/",
+    "https://www.gunma-virtualexpo.jp/company/detail.cgi?id=1236",
+    "https://www.ss-sanei.co.jp/contact/",
+    "https://www.mitsuiseiki.co.jp/customerservice/machine/",
+    "https://k-sankyoseiki.com/%E7%94%9F%E7%94%A3%E7%AE%A1%E7%90%86/",
+    "https://www.sun-seiki.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 三山精機",
+   "results": [
+    "https://note.com/apako_news/n/n96f9d099694d",
+    "https://note.com/kyoto_wr/n/ne3b8b90a6311",
+    "https://note.com/yoimonchy/n/nd9a47eac5069",
+    "https://note.com/minamina_minami/n/n8ec1cf91bb67",
+    "https://note.com/butaton/n/n3a253d086a1b",
+    "https://note.com/apako_news/n/nb4998d85b026",
+    "https://note.com/musicbird/n/n3848631eb0de",
+    "https://note.com/yuta_hosoi/n/n186d6d001a02",
+    "https://note.com/apako_news/n/ne8a4ed1077e8",
+    "https://note.com/omusubisuzume/n/n4cc0daf49af1"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 三山精機",
+   "results": [
+    "https://x.com/abulasumasi/status/2024328932129136863",
+    "https://x.com/family_auto_ky/status/2099724299506770427",
+    "https://x.com/umahirokun/status/2123016661670515125",
+    "https://x.com/GUFormulaTeam",
+    "https://x.com/makikocafe/status/2124627174032552083",
+    "https://x.com/fukuokakankyou/status/1962735701604368885",
+    "https://x.com/iirotorii/status/2017145769002697208",
+    "https://x.com/kyohei0901/with_replies",
+    "https://x.com/kasseiken_kira",
+    "https://x.com/nikkan_bz4356"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com 三山精機",
+   "results": [
+    "https://jp.linkedin.com/in/hayato-karube-1b546a153",
+    "https://jp.linkedin.com/pub/dir/Hirotaro/+/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/directory/companies/s-2",
+    "https://jp.linkedin.com/pub/dir/%E3%81%B2%E3%82%8D/%E3%81%8A%E3%81%A1/jp-0-%E6%97%A5%E6%9C%AC"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 4
+  },
+  {
+   "query": "site:facebook.com 三山精機",
+   "results": [
+    "https://www.facebook.com/SOICInfo/posts/%E8%A5%BF%E8%BB%BD%E7%B2%BE%E6%A9%9F%E6%A7%98-security-action-%E4%BA%8C%E3%81%A4%E6%98%9F%E5%AE%A3%E8%A8%80%E6%9C%AC%E6%97%A5%E8%A5%BF%E8%BB%BD%E7%B2%BE%E6%A9%9F%E6%A7%98%E3%81%AB%E3%81%A6%E5%85%A8%E5%BE%93%E6%A5%AD%E5%93%A1%E3%81%AE%E6%96%B9%E3%82%92%E5%AF%BE%E8%B1%A1%E3%81%AB%E6%83%85%E5%A0%B1%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E7%A0%94%E4%BF%AE%E3%82%92%E8%A1%8C%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F%E7%B6%9A%E3%81%84%E3%81%A6%E5%85%88%E6%9C%88%E6%9D%A5%E6%BA%96%E5%82%99%E3%81%97%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9Fipa/985956227346651/",
+    "https://www.facebook.com/kyotoshimbun/posts/%E9%87%91%E5%9E%8B%E8%A3%BD%E9%80%A0%E3%81%AE%E8%8F%85%E5%8E%9F%E7%B2%BE%E6%A9%9F%E4%BA%AC%E9%83%BD%E5%B8%82%E5%B1%B1%E7%A7%91%E5%8C%BA%E3%81%8C%E8%87%AA%E7%A4%BE%E3%81%AE%E8%A3%BD%E9%80%A0%E7%8F%BE%E5%A0%B4%E3%82%92%E5%85%AC%E9%96%8B%E3%81%99%E3%82%8B%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%83%AA%E3%83%BC%E3%81%AE%E5%8F%96%E3%82%8A%E7%B5%84%E3%81%BF%E3%82%92%EF%BC%98%E6%9C%88%E3%81%8B%E3%82%89%E5%A7%8B%E3%82%81%E3%82%8B%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%83%E3%83%97%E3%82%84%E4%B8%80%E8%88%AC%E3%81%AE/1674343238027480/",
+    "https://www.facebook.com/masahiro.yoneta.3/posts/%E4%B8%89%E5%8D%94%E7%B2%BE%E6%A9%9F%E6%97%A5%E6%9C%AC%E9%9B%BB%E7%94%A3%E3%82%B5%E3%83%B3%E3%82%AD%E3%83%A7%E3%83%BC%E3%81%95%E3%82%93%E3%81%AE%E3%81%93%E3%81%A8%E3%81%AF%E4%BB%8A%E3%81%BE%E3%81%A7%E3%81%AB%E3%82%82%E3%81%95%E3%82%93%E3%81%96%E3%82%93%E6%9B%B8%E3%81%8B%E3%81%9B%E3%81%A6%E3%82%82%E3%82%89%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%81%8C%E5%A4%A7%E8%8F%85%E5%B0%8F%E7%99%BE%E5%90%88%E3%81%AB%E8%A1%9D%E6%92%83%E3%82%92%E5%8F%97%E3%81%91%E3%81%9F%E3%81%AE%E3%81%8C%E3%81%8D%E3%81%A3%E3%81%8B%E3%81%91%E3%81%A7%E3%81%84%E3%82%8D%E3%81%84%E3%82%8D10%E5%B9%B4%E3%81%8F%E3%82%89%E3%81%84%E3%81%8A%E3%81%A4%E3%81%8D%E5%90%88%E3%81%84%E3%82%92%E3%81%95%E3%81%9B%E3%81%A6%E9%A0%82%E3%81%84/26299266229775385/",
+    "https://www.facebook.com/media/set/?set=a.398477866901691.98162.164998713582942&type=3",
+    "https://www.facebook.com/takadaminoru/posts/%E8%B3%87%E3%81%95%E3%82%93%E3%81%86%E3%81%A9%E3%82%93%E5%A4%A7%E4%B8%88%E5%A4%AB%EF%B8%8F-%E4%B9%9D%E5%B7%9E%E3%81%A7%E3%81%AF%E3%81%95%E3%82%93%E3%81%96%E3%82%93%E3%81%8A%E4%B8%96%E8%A9%B1%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%81%8C%E3%81%99%E3%81%8B%E3%81%84%E3%82%89%E3%83%BC%E3%81%8F%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%AB%E3%81%AA%E3%82%8A%E5%85%A8%E5%9B%BD%E5%8C%BA%E3%81%A8%E3%81%AA%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%81%8C%E5%80%8B%E4%BA%BA%E7%9A%84%E3%81%AB%E3%81%AF%E9%A3%9F%E6%96%87%E5%8C%96%E3%82%92%E5%85%A8%E5%9B%BD%E5%8C%BA%E3%81%AF%E3%81%A9%E3%81%86%E3%81%8B%E3%81%AA%E3%81%81%E3%83%BC%E3%83%BC%EF%B8%8F/10163944256501531/",
+    "https://m.facebook.com/kmaegaki/photos/%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E3%82%AB%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%89%E5%B1%B1%E8%84%88%E3%81%AE%E7%8B%AC%E7%AB%8B%E5%B3%B0%E4%B8%89%E5%B1%B1%E5%B7%A6%E3%81%8B%E3%82%89mt-rainiermt-st-helensmt-hood%E5%AF%8C%E5%A3%AB%E5%B1%B1%E3%81%8C%EF%BC%93%E3%81%A4%E3%81%82%E3%82%8B%E3%82%88%E3%81%86%E3%81%A7%E3%81%99/6737998896281847/",
+    "https://www.facebook.com/shimaseiki.official/posts/%E3%83%8B%E3%83%83%E3%83%88%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB%E7%B4%B9%E4%BB%8B%E3%81%8F%E3%82%8B%E3%81%B6%E3%81%97%E4%B8%88%E3%81%AE%E4%BA%94%E6%9C%AC%E6%8C%87%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%82%BD%E3%83%83%E3%82%AF%E3%82%B9%E3%82%92%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%BE%E3%81%99%E3%82%BD%E3%83%83%E3%82%AF%E3%82%B9%E3%81%AE%E4%B8%AD%E9%96%93%E9%83%A8%E3%81%AB%E3%81%AF%E3%82%B4%E3%83%A0%E7%B3%B8%E3%82%92%E3%82%BF%E3%83%83%E3%82%AF%E7%B7%A8%E6%88%90%E3%81%97%E4%BC%B8%E7%B8%AE%E6%80%A7%E3%82%92%E5%87%BA%E3%81%99%E3%81%93%E3%81%A8%E3%81%A7%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E6%A9%9F%E8%83%BD%E3%82%92%E5%82%99%E3%81%88%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%EF%B8%8F%E6%8C%87%E8%82%A1%E9%83%A8%E3%81%A8/1329010671995270/",
+    "https://www.facebook.com/p/Kei-Yi-Precision-Co-Ltd-%E5%87%B1%E4%B8%80%E7%B2%BE%E6%A9%9F%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-100067786731610/",
+    "https://www.facebook.com/akira.ooya.9/posts/%E5%8E%BB%E5%B9%B4%E3%81%AB%E5%BC%95%E3%81%8D%E7%B6%9A%E3%81%8D%E3%83%A1%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%9D%E3%83%B3%E3%82%B5%E3%83%BC-jkjo20%E5%9B%9E%E8%A8%98%E5%BF%B5%E5%A4%A7%E4%BC%9Ain%E5%9B%BD%E7%AB%8B%E4%BB%A3%E3%80%85%E6%9C%A8%E4%BD%93%E8%82%B2%E9%A4%A8-%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E3%82%BApresents%E7%AC%AC5%E5%9B%9E%E5%85%A8%E6%97%A5%E6%9C%AC%E5%AD%A6%E7%94%9F%E3%83%95%E3%83%AB%E3%82%B3%E3%83%B3%E3%82%BF%E3%82%AF%E3%83%88%E7%A9%BA%E6%89%8B%E9%81%93%E9%81%B8%E6%89%8B%E6%A8%A9%E5%A4%A7%E4%BC%9A/28890243394005402/",
+    "https://www.facebook.com/p/三山寛-100011171986462/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "三山精機 note 社長",
+   "results": [
+    "https://www.miyamaseiki.co.jp/profile/",
+    "https://www.daimaga.com/list/miyamaseiki.html",
+    "https://note.com/minamina_minami/n/n66ff93339d8a",
+    "https://note.com/go_nakajima/n/ncecb9de48cb4",
+    "https://www.miyamaseiki.co.jp/innovation/",
+    "https://note.com/sanyo_industry",
+    "https://takumi-force.jp/case-study/miharaseiki",
+    "https://www.miyama-seiko.co.jp/corporate/message/index.html",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "三山精機 X 投稿",
+   "results": [
+    "https://www.miyamaseiki.co.jp/",
+    "https://mono.ipros.com/company/detail/2007144/",
+    "https://www.gunma-virtualexpo.jp/company/detail.cgi?id=1236",
+    "https://x.com/dmgmorijapan",
+    "https://ja.nc-net.or.jp/company/79747/",
+    "https://www.daimaga.com/list/miyamaseiki.html",
+    "https://www.youtube.com/watch?v=N5zs9wdQC7k",
+    "https://www.miyamaseiki.co.jp/innovation/",
+    "https://www.miyamaseiki.co.jp/profile/",
+    "https://www.instagram.com/miyamaseiki_/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）"
+ }
+}

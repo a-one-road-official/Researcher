@@ -1,0 +1,591 @@
+{
+ "name": "株式会社佐藤電機製作所 山梨工場",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T08:10:30.123566+00:00",
+ "official_url": "https://s-d-s.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　佐藤薫宏",
+    "url": "https://s-d-s.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "80名",
+    "url": "https://s-d-s.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "医療機器、半導体製造・検査装置、通信機器、航空機等の精密板金筐体・部品の設計・製造・組立",
+    "url": "https://s-d-s.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "〒181-0005　東京都三鷹市中原3-1-53 TEL：0422-45-3241　FAX：0422-45-4239",
+    "url": "https://s-d-s.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "山梨工場",
+    "value": "〒405-0021　山梨県山梨市中村772-1 TEL：0553-23-0037　FAX：0553-23-0067",
+    "url": "https://s-d-s.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "山梨第二工場",
+    "value": "〒405-0014　山梨県山梨市上石森480 TEL：050-5806-6310",
+    "url": "https://s-d-s.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "装置向けのフレームなどの大型製品の製造実績も豊富にあります",
+    "url": "https://s-d-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "延床面積約3,000㎡の工場で、最新鋭の設備をラインナップ",
+    "url": "https://s-d-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品事例 Archive | 株式会社 佐藤電機製作所",
+    "url": "https://s-d-s.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の活動、製品及びサービスに係わる環境影響を常に意識し、環境汚染の予防及び環境保護を推進すると共に、環境マネジメント活動の継続的改善を図ります",
+    "url": "https://s-d-s.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の活動、製品及びサービスに係わる環境関連の法的及びその他の要求事項を順守します",
+    "url": "https://s-d-s.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の活動、製品及びサービスに係わる環境影響のうち、次の項目を環境管理重点テーマとして取組みます",
+    "url": "https://s-d-s.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の開発段階やライフサイクルに合わせて、最適な生産体制を柔軟に組み立てます",
+    "url": "https://s-d-s.co.jp/strength/production/",
+    "pass": 1
+   },
+   {
+    "quote": "切断（ブランク）、曲げ、溶接、組立まで一貫生産の現場で、高品質な製品づくりを支える仕事です",
+    "url": "https://s-d-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器や半導体装置向け製品では高い精度と清浄度が求められるため、細部まで妥協しない姿勢が大切です",
+    "url": "https://s-d-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "トレーサビリティやデータ管理にも関わり、安心して使われる製品づくりを支えます",
+    "url": "https://s-d-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "医療・半導体分野など高精度が求められる製品に対し、VA／VE提案や課題解決を通じて信頼関係を築きます",
+    "url": "https://s-d-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(104)",
+    "url": "https://mono.ipros.com/company/detail/2071035/",
+    "pass": 3
+   },
+   {
+    "quote": "ブランク・曲げ・溶接に特に力を入れ、レーザー・パンチ複合機、自動金型交換ベンディングマシン、ファイバーレーザーロボット溶接機などの最新設備の導入により、精度や外観品質の高い製品を製作しています",
+    "url": "https://mono.ipros.com/company/detail/2071035/",
+    "pass": 3
+   },
+   {
+    "quote": "この一貫生産体制により、高品質かつ低価格な製品の提供が可能になっています",
+    "url": "https://mono.ipros.com/company/detail/2071035/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (104)",
+    "url": "https://mono.ipros.com/company/detail/2071035/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "医療機器・半導体装置・通信機器など、",
+    "url": "https://s-d-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "昨今では医療機、航空機分野にも進出、さらなる成長に向け、2020年4月に代表取締役社長に就任いたしました",
+    "url": "https://s-d-s.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器、半導体製造・検査装置、通信機器、航空機等の精密板金筐体・部品の設計・製造・組立",
+    "url": "https://s-d-s.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器や半導体装置など、高い品質が求められる分野のものづくりを支えています",
+    "url": "https://s-d-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "DXやロボット導入など、新しい挑戦にも前向きな文化",
+    "url": "https://s-d-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器や半導体装置など高い精度が求められる分野にも携わり、最新設備と職人技を活かしながら技術を磨いていきます",
+    "url": "https://s-d-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器や半導体装置向け製品では高い精度と清浄度が求められるため、細部まで妥協しない姿勢が大切です",
+    "url": "https://s-d-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "医療・半導体分野など高精度が求められる製品に対し、VA／VE提案や課題解決を通じて信頼関係を築きます",
+    "url": "https://s-d-s.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器・半導体装置メーカーが求める厳格な調達要件にも応えられる体制を整えています",
+    "url": "https://s-d-s.co.jp/strength/sustainability/",
+    "pass": 1
+   },
+   {
+    "quote": "ブランク・曲げ・溶接に特に力を入れ、レーザー・パンチ複合機、自動金型交換ベンディングマシン、ファイバーレーザーロボット溶接機などの最新設備の導入により、精度や外観品質の高い製品を製作しています",
+    "url": "https://mono.ipros.com/company/detail/2071035/",
+    "pass": 3
+   },
+   {
+    "quote": "【医療機器向け】溶接ナットからカシメへの工法転換",
+    "url": "https://mono.ipros.com/company/detail/2071035/",
+    "pass": 3
+   },
+   {
+    "quote": "【医療機器向け】塗装レス化で大幅コストダウン",
+    "url": "https://mono.ipros.com/company/detail/2071035/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作1個から量産まで、変化に応える生産力",
+    "url": "https://s-d-s.co.jp/strength/production/",
+    "pass": 1
+   },
+   {
+    "quote": "試作1個から、少ロット、量産立ち上げまで",
+    "url": "https://s-d-s.co.jp/strength/production/",
+    "pass": 1
+   },
+   {
+    "quote": "試作と量産では、求められる考え方も管理方法も異なります",
+    "url": "https://s-d-s.co.jp/strength/production/",
+    "pass": 1
+   },
+   {
+    "quote": "試作と量産で品質やコストが大きく変わってしまう",
+    "url": "https://s-d-s.co.jp/strength/production/",
+    "pass": 1
+   },
+   {
+    "quote": "試作1個から対応可能",
+    "url": "https://s-d-s.co.jp/strength/production/",
+    "pass": 1
+   },
+   {
+    "quote": "「試作は試作、量産は量産」と切り分けず、",
+    "url": "https://s-d-s.co.jp/strength/production/",
+    "pass": 1
+   },
+   {
+    "quote": "試作段階から量産プロセスの作りこみを行い、",
+    "url": "https://s-d-s.co.jp/strength/production/",
+    "pass": 1
+   },
+   {
+    "quote": "最新鋭の設備と一貫生産体制に加え、3D-CADによる設計、部品展開、生産管理システムによる生産スケジュールの策定、納期管理、タブレット端末による進捗実績管理、図面閲覧(ペーパーレス化)、トレーサビィリティの確保などの工場IT化の推進により、多品種少量から量産まで、幅広い生産が可能です",
+    "url": "https://mono.ipros.com/company/detail/2071035/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3Dプリンター",
+    "url": "https://s-d-s.co.jp/facility/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "70年という年月で蓄積された技術と3D-CADの活用により、設計段階から最適な材質、板厚、加工方法などを検討し、VEをご提案します",
+    "url": "https://mono.ipros.com/company/detail/2071035/",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂フィルム積層鋼板の板金加工｜塗装工程を無くしてコスト削減",
+    "url": "https://mono.ipros.com/company/detail/2071035/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "佐藤電機製作所 | 企業情報 | イプロスものづくり企業情報 | 佐藤電機製作所 山梨工場 - Powered by イプロスものづく...株式会社佐藤電機製作所の会社概要・製品情報 | Metoree会社案内 | 佐藤電機会社概要 | 株式会社加藤電器製作所 — May 27, 2026 · 佐藤電機製作所の企業情報や製品・サービス、関連カタログをご紹介。 設計から板金・塗装・組立までワンストップ生産に対応します！ イプロスものづくりでは、製造・加工受託など製造業向けの情報を多数掲載。 事業内容 【営業品目】 板金加工事業 ・筐体、シャーシ、フレーム、カバーの板金プレス加工および組立 電池・電源販売事業 ・バッテリー、整流器、AC/DC、DC/DC 株式会社佐藤電機製作所は1951年に設立された山梨県山梨市中村772-1に本社が所在する会社です。 溶接加工等を取り扱っています。 株式会社",
+    "url": "https://mono.ipros.com/company/detail/2071035/",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 | 佐藤電機製作所 山梨工場 - Powered by イプロスものづく... — 事業内容 【営業品目】 板金加工事業 ・筐体、シャーシ、フレーム、カバーの板金プレス加工および組立 電池・電源販売事業 ・バッテリー、整流器、AC/DC、DC/DC",
+    "url": "https://pr.mono.ipros.com/s-d-s/information/",
+    "pass": 3
+   },
+   {
+    "quote": "佐藤電機製作所 | 企業情報 | イプロスものづくり株式会社 佐藤製作所 ｜お問い合わせお問い合わせ - 佐藤電機株式会社製品・サービス | 佐藤電機製作所 山梨工場 - Powered by イプロスも...お問い合わせ｜サトー - SATO — May 27, 2026 · 佐藤電機製作所の企業情報や製品・サービス、関連カタログをご紹介。 設計から板金・塗装・組立までワンストップ生産に対応します！ イプロスものづくりでは、製造・加工受託など製造業向けの情報を多数掲載。 福岡・北九州・直方 製鉄機械、一般産業機械、環境、石油化学、電力、セメント産業向け機械部品の設計製作。株式会社 ... 〒114-0003 東京都北区豊島1-30-3 TEL 03-3912-2111 FAX 03-3919-8341 弊社の加工事例でございます。 筐体加工のご要望がありましたら、お問い合わせフォームをご",
+    "url": "https://mono.ipros.com/company/detail/2071035/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス | 佐藤電機製作所 山梨工場 - Powered by イプロスも... — 弊社の加工事例でございます。 筐体加工のご要望がありましたら、お問い合わせフォームをご記入ください。 コストダウン提案 (28) VA/VEによるコストダウン事例をご紹介いたします。 品質向上事例 (4) VA/VEによる品質向上事例をご紹介いたします。 納期短縮 ...",
+    "url": "https://pr.mono.ipros.com/s-d-s/product/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社佐藤電機製作所 | Yamanashi-shi Yamanashi株式会社佐藤電機製作所 - 2025年3月3日大安に山梨新工場の竣工式を執...| Facebook株式会社佐藤電機製作所 - #佐藤電機製作所 #精密板金 #三鷹 #山梨 #2...株式会社佐藤電機製作所 | Yamanashi-shi Yamanashi株式会社佐藤電機製作所 - こんにちは！佐藤電機製作所です。... | Fa...株式会社佐藤電機製作所 - 山梨県主催の企業見学会で山梨大学さんから... Apr 11, 2026 · 高木市長はじめ山梨市役所の方々が弊社山梨工場の視 察にお越しくださいました🏭️🚶♂️ 今回一番ご注目いただいたのは、弊社の主力である「 ACIES-AJe」！ Mar 14, 2025 · 2025年3月3日大安に山梨新工場の竣工式を執り行いました。 当日はあいにくの天候でしたが",
+    "url": "https://www.facebook.com/sds.corpotation/",
+    "pass": 3
+   },
+   {
+    "quote": "| Facebook Feb 10, 2019 · 株式会社佐藤電機製作所 28w · Public 高木市長はじめ山梨市役所の方々が弊社山梨工場の視 察にお越しくださいました🏭️🚶♂️ 今回一番ご注目いただいたのは、弊社の主力である「A CIES-AJe」！ ⚙️👀 最新設備の稼働スピードや、ロボットによる曲げや溶",
+    "url": "https://www.facebook.com/sds.corpotation/posts/7215ee9c/378097102739800/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社佐藤電機製作所 - #佐藤電機製作所 #精密板金 #三鷹 #山梨 #2... Feb 2, 2026 · 高木市長はじめ山梨市役所の方々が弊社山梨工場の視 察にお越しくださいました🏭️🚶♂️ 今回一番ご注目いただいたのは、弊社の主力である「 ACIES-AJe」！ ⚙️👀 最新設備の稼働スピードや、ロボットによる曲げや溶",
+    "url": "https://www.facebook.com/sds.corpotation/posts/佐藤電機製作所-精密板金-三鷹-山梨-2025年-令和7年-元旦-巳年/1191101643009865/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://s-d-s.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://s-d-s.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://s-d-s.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://s-d-s.co.jp/company/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://s-d-s.co.jp/strength/production/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://s-d-s.co.jp/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://s-d-s.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://s-d-s.co.jp/strength/sustainability/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://s-d-s.co.jp/strength/production/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://s-d-s.co.jp/wp-content/themes/satodenki/assets/images/title/title-product.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://s-d-s.co.jp/wp-content/uploads/2026/09/product-10-640x640.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://s-d-s.co.jp/wp-content/uploads/2026/09/product-03-640x640.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://s-d-s.co.jp/wp-content/uploads/2026/09/product-02-640x640.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://s-d-s.co.jp/wp-content/uploads/2026/09/product-01-640x640.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://s-d-s.co.jp/wp-content/uploads/2026/09/product-06-640x640.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://s-d-s.co.jp/wp-content/uploads/2026/09/product-05-640x640.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://s-d-s.co.jp/wp-content/uploads/2026/09/product-04-640x640.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://s-d-s.co.jp/wp-content/uploads/2026/09/product-07-640x640.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://s-d-s.co.jp/wp-content/themes/satodenki/assets/images/page/product/product_sub-01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://s-d-s.co.jp/wp-content/themes/satodenki/assets/images/page/product/product_sub-02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://s-d-s.co.jp/wp-content/themes/satodenki/assets/images/page/product/product_sub-03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://hikaku-hub.com/sheet-metal-prototype/list/sato-denki/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2071035/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2071035/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/sds.corpotation/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sds.corpotation/posts/7215ee9c/378097102739800/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sds.corpotation/posts/佐藤電機製作所-精密板金-三鷹-山梨-2025年-令和7年-元旦-巳年/1191101643009865/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "佐藤電機製作所 山梨工場 取扱製品 試作 小ロット",
+   "results": [
+    "https://s-d-s.co.jp/",
+    "https://s-d-s.co.jp/products/",
+    "https://hikaku-hub.com/sheet-metal-prototype/list/sato-denki/",
+    "https://pr.mono.ipros.com/s-d-s/catalog/",
+    "https://mono.ipros.com/company/detail/2071035/",
+    "https://pr.mono.ipros.com/s-d-s/product/",
+    "https://mono.ipros.com/company/detail/2071035/category/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "佐藤電機製作所 山梨工場 会社概要 事業内容",
+   "results": [
+    "https://s-d-s.co.jp/company/",
+    "https://s-d-s.co.jp/",
+    "https://mono.ipros.com/company/detail/2071035/",
+    "https://pr.mono.ipros.com/s-d-s/information/",
+    "https://metoree.com/companies/51758/",
+    "http://www.kdg.co.jp/katoh/company/aboutus",
+    "https://satoelectric.com/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "佐藤電機製作所 山梨工場 お問い合わせ メール",
+   "results": [
+    "https://s-d-s.co.jp/contact/",
+    "https://s-d-s.co.jp/",
+    "https://mono.ipros.com/company/detail/2071035/",
+    "https://pr.mono.ipros.com/s-d-s/product/",
+    "https://www.sato.co.jp/contact/",
+    "http://www.syaan.com/sato/inquiry.html",
+    "https://www.satodenki.net/contact"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 佐藤電機製作所 山梨工場",
+   "results": [
+    "https://note.com/satodenki/all",
+    "https://note.com/brave_zebra16",
+    "https://note.com/softbankrobotics/n/nf00cb7d2b0dd",
+    "https://note.com/shoeiseiki/n/n26013fc16be2",
+    "https://note.com/goodaction/n/na2e923ff72e7",
+    "https://note.com/just_ixora8135/n/n45657d886b44",
+    "https://note.com/tfm2734/n/nf02701331426"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 佐藤電機製作所 山梨工場",
+   "results": [
+    "https://x.com/sato_kyoto1946",
+    "https://x.com/fujielectric_jp/status/1891276373932577183",
+    "https://x.com/satodenkiosaka",
+    "https://x.com/sato_kyoto1946/status/2084434397114388805",
+    "https://x.com/satodenkioffice",
+    "https://x.com/m_sato_eigyo",
+    "https://x.com/sansha_PR"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 佐藤電機製作所 山梨工場",
+   "results": [
+    "https://jp.linkedin.com/in/薫宏-佐藤-513095172",
+    "https://jp.linkedin.com/in/守-佐藤-b2b64b117",
+    "https://www.linkedin.com/pub/dir/薫/佐藤/jp-0-日本",
+    "https://ie.linkedin.com/company/linkedin",
+    "https://in.linkedin.com/in/manju-ab-52832b22",
+    "https://fr.linkedin.com/in/simonpaulwhittaker",
+    "https://il.linkedin.com/in/ilana-kolodkin-gal-4a377b86"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 佐藤電機製作所 山梨工場",
+   "results": [
+    "https://www.facebook.com/sds.corpotation/",
+    "https://www.facebook.com/sds.corpotation/posts/7215ee9c/378097102739800/",
+    "https://www.facebook.com/sds.corpotation/posts/佐藤電機製作所-精密板金-三鷹-山梨-2025年-令和7年-元旦-巳年/1191101643009865/",
+    "https://www.facebook.com/sds.corpotation/reels/",
+    "https://www.facebook.com/sds.corpotation/posts/こんにちは佐藤電機製作所です先日生産設備会社のアマダさんからツアーとして中国から製造業の方々が見学に来社されました大変ご満足いただいてお帰りになりました下記は頂/1191100706343292/",
+    "https://www.facebook.com/sds.corpotation/posts/山梨県主催の企業見学会で山梨大学さんから日本の製造業の未来を担う12名の学生さんに来社いただきました工場案内の説明に皆さん真剣に聞き入っていました佐藤電機製作所/475631972986312/",
+    "https://www.facebook.com/sds.corpotation/posts/2025年3月3日大安に山梨新工場の竣工式を執り行いました当日はあいにくの天候でしたが山梨市の高木市長はじめ多くのご来賓の方々にご出席いただきました改めて厚く御/952876820165683/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "佐藤電機製作所 山梨工場 note 社長",
+   "results": [
+    "https://s-d-s.co.jp/company/",
+    "https://s-d-s.co.jp/",
+    "https://dentou-chousen.jp/company/1894/",
+    "https://mono.ipros.com/company/detail/2071035/",
+    "http://www.kdg.co.jp/katoh/company/aboutus",
+    "https://www.machinist.co.jp/wp/wp-content/themes/machinist/images/upload/1906_inte_01.pdf",
+    "https://www.machinist.co.jp/2017/06/5844/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "佐藤電機製作所 山梨工場 X 投稿",
+   "results": [
+    "https://s-d-s.co.jp/",
+    "https://www.instagram.com/reel/DMhY5GZCH32/",
+    "https://s-d-s.co.jp/company/",
+    "https://www.instagram.com/p/De8XMTZkwyM/",
+    "https://www.facebook.com/sds.corpotation/",
+    "https://www.youtube.com/watch?v=ItZ-soSOsHs",
+    "https://www.facebook.com/sds.corpotation/posts/7215ee9c/378097102739800/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像12件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式9頁／PDF・画像12件／外部6頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式9頁／PDF・画像12件／外部6頁・検索9回）"
+ }
+}

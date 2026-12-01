@@ -1,0 +1,966 @@
+{
+ "name": "有限会社アルフ",
+ "aliases": [],
+ "context": "ipros_all:特注",
+ "researched_at": "2026-12-01T07:44:34.679986+00:00",
+ "official_url": "http://alf-m.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "室蘭本社：〒050-0061　北海道室蘭市八丁平1丁目49-1 米沢工場：〒992-0021　山形県米沢市花沢3123-18",
+    "url": "https://alf-m.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "室蘭本社",
+    "value": "〒050-0061 北海道室蘭市八丁平1丁目49-1",
+    "url": "https://alf-m.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "室蘭本社",
+    "value": "0143-41-1330/0143-41-1350",
+    "url": "https://alf-m.com/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "渡部 厚",
+    "url": "https://alf-m.com/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "超硬精密部品加工/半導体生産設備部品/治工具製作/試作用精密部品/研削加工を中心とした高精度微細加工",
+    "url": "https://alf-m.com/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "16人",
+    "url": "https://alf-m.com/company/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "米沢工場",
+    "value": "〒992-0021 山形県米沢市花沢3123-18",
+    "url": "https://alf-m.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "米沢工場",
+    "value": "0238-49-7561/0238-49-7562",
+    "url": "https://alf-m.com/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "「はばたく中小企業・小規模事業者３００社」とは革新的な製品開発、創造的なサービスの提供等を通じて、地域経済の活性化や海外での積極的な販路展開に取り組む中小企業・小規模事業者、また、地域の特性・ニーズを把握し創意工夫を凝らした取り組みにより、地域コミュニティの担い手として商店街の活性化や地域の発展に貢献している商店街の取り組み事例を「がんばる中小企業・小規模事業者300社」として選定するものです",
+    "url": "https://alf-m.com/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介 | 研削加工のパイオニア 有限会社 アルフ ALF 公式サイト",
+    "url": "https://alf-m.com/product/",
+    "pass": 1
+   },
+   {
+    "quote": "現在は、砂糖・国産小麦・乳製品などの原材料卸を通じて、全国の食品メーカーのインフラを支えています",
+    "url": "https://note.com/firebrand/n/n4aabfa361319",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "また特注金型部品を数多く手掛けており、多種多様なお客様のオーダーに信頼性の高い加工技術でお応えしています",
+    "url": "https://alf-m.com/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度オーダーメイド研削加工を北海道から全国へ",
+    "url": "https://alf-m.com/",
+    "pass": 1
+   },
+   {
+    "quote": "超硬精密部品加工/半導体生産設備部品/治工具製作/試作用精密部品/研削加工を中心とした高精度微細加工",
+    "url": "https://alf-m.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "また特注金型部品を数多く手掛けており、多種多様なお客様のオーダーに信頼性の高い加工技術でお応えしています",
+    "url": "https://alf-m.com/product/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "当社では、プロファイルグラインダー、研削盤、ＮＣ工作機、超微細砥粒を使用した研磨機操作等による、公差がミクロン・オーダーの精密金型の加工・製作に係わってまいりました",
+    "url": "https://alf-m.com/",
+    "pass": 1
+   },
+   {
+    "quote": "また特注金型部品を数多く手掛けており、多種多様なお客様のオーダーに信頼性の高い加工技術でお応えしています",
+    "url": "https://alf-m.com/",
+    "pass": 1
+   },
+   {
+    "quote": "超硬精密部品加工/半導体生産設備部品/治工具製作/試作用精密部品/研削加工を中心とした高精度微細加工",
+    "url": "https://alf-m.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "新千歳空港→室蘭IC（道央自動車道経由）80.9km(52分)",
+    "url": "https://alf-m.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、プロファイルグラインダー、研削盤、ＮＣ工作機、超微細砥粒を使用した研磨機操作等による、公差がミクロン・オーダーの精密金型の加工・製作に係わってまいりました",
+    "url": "https://alf-m.com/product/",
+    "pass": 1
+   },
+   {
+    "quote": "また特注金型部品を数多く手掛けており、多種多様なお客様のオーダーに信頼性の高い加工技術でお応えしています",
+    "url": "https://alf-m.com/product/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の作業所において、プロファイルグラインダー、研削盤、ＮＣ工作機、超微細砥粒を使用した研磨機操作等により、公差がミクロン・オーダーの精密金型の加工・製作に係わる業務に従事していただきます",
+    "url": "https://alf-m.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "＊当社の作業所において、プロファイルグラインダー、研削盤、ＮＣ工作機、超微細砥粒を使用した研磨機操作等により、公差がミクロン・オーダーの精密金型の加工・製作に係わる業務ができるようになるまで、ＯＪＴ（実務実施による研修）を含めながら技術習得をしていただきます",
+    "url": "https://alf-m.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "普通自動車免許（ＡＴ車限定可：業務での社用車使用あり）",
+    "url": "https://alf-m.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "＊当社の作業所において、プロファイルグラインダー、研削盤、ＮＣ工作機、超微細砥粒を使用した研磨機操作等により、公差がミクロン・オーダーの精密金型の加工・製作に係わる業務に従事していただきます",
+    "url": "https://alf-m.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "アルフについて簡単に説明すると、ある日突然タナー家のガレージに宇宙船が墜落する",
+    "url": "https://note.com/aki_yagi/n/nde8fb2b775ba",
+    "pass": 3
+   },
+   {
+    "quote": "その宇宙船の操縦士が毛モジャの宇宙人アルフである",
+    "url": "https://note.com/aki_yagi/n/nde8fb2b775ba",
+    "pass": 3
+   },
+   {
+    "quote": "宇宙船を直せたとしても果てしない宇宙を彷徨いつづけるしかないアルフはそのままタナー家に居着くことになる",
+    "url": "https://note.com/aki_yagi/n/nde8fb2b775ba",
+    "pass": 3
+   },
+   {
+    "quote": "毎回粋なアメリカンジョークが飛び交いタナー家以外には秘密の存在であった宇宙人アルフもシーズンを重ねるにつれその存在を知る仲間も現れる設定が長続きのひとつのポイントだったと思う",
+    "url": "https://note.com/aki_yagi/n/nde8fb2b775ba",
+    "pass": 3
+   },
+   {
+    "quote": "またメルマックの仲間が宇宙船で迎えにくるというのだがこれは本当の本当に地球から去ってしまうのだなという流れで話は進んでいく",
+    "url": "https://note.com/aki_yagi/n/nde8fb2b775ba",
+    "pass": 3
+   },
+   {
+    "quote": "が、エイリアン調査機関なるものが情報を突き止め宇宙船の光がアルフを連れていく寸前のところで捕獲されてしまうという最後で終わる",
+    "url": "https://note.com/aki_yagi/n/nde8fb2b775ba",
+    "pass": 3
+   },
+   {
+    "quote": "アルフはずっと宇宙に帰る帰ると言いながら帰らないというダチョウ倶楽部的なネタを繰り返して一旦幕を下ろしておいた方が無難だったと思えて仕方ない",
+    "url": "https://note.com/aki_yagi/n/nde8fb2b775ba",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "超硬材（WC）/高硬度スチール（SKH/SKD/SUS）/セラミック",
+    "url": "https://alf-m.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "材質硬度 HRC58～64",
+    "url": "https://alf-m.com/product/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "企業概要 | スマートデバイスのアルフ — Apr 12, 1993 · 株式会社アルフは「経営に情報のちから」をモットーにスマートデバイス商品を提供しております。 流通、物流の分野では、抜群の機動力と迅速な処理能力を誇るモバイル端末機が、小売店舗やルートセールスを中心に高い評価を頂いております。",
+    "url": "https://www.alf-net.co.jp/company/corporate_p/",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 | スマートデバイスのアルフ — 株式会社アルフは「経営に情報のちから」をモットーにスマートデバイス商品を提供しております。 流通、物流の分野では、抜群の機動力と迅速な処理能力を誇るモバイル端末機が、小売店舗やルートセールスを中心に高い評価を頂いております。",
+    "url": "https://www.alf-net.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 研削加工のパイオニア 有限会社 アルフ ALF 公式サイト — 概要 社名 有限会社 アルフ 所在地 室蘭本社：〒050-0061 北海道室蘭市八丁平1丁目49-1 米沢工場",
+    "url": "https://alf-m.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アルフ (東京都)の会社概要・製品情報 | Metoree — 会社概要 株式会社アルフは東京都世田谷区に本社を置き、スマートデバイスの販売やアプリケーションの開発およびソリューションの提案を事業内容とする企業である。 1993年に会社を設立。 その後、2010年に現在の東京都世田谷区へ本社を移転した。",
+    "url": "https://metoree.com/companies/774/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜企業情報｜株式会社アルファ — 株式会社アルファ ALPHA Corporation 〒236-0004 神奈川県横浜市金沢区福浦1-6-8 TEL 045-787-8400 (代表) このページでは株式会社アルファの会社概要についてご案内しています。",
+    "url": "https://www.kk-alpha.com/cp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "サポート・お問い合わせ | 株式会社アルフ — メールでのお問い合わせ メールでのお問い合わせは株式会社アルフ ホームページより受け付けております。 下記お問い合わせフォームに必要項目を入力の上ご送信ください。 通常翌営業日までにご返信させていただきます。",
+    "url": "https://datalogic.alf-net.co.jp/support",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | スマートデバイスのアルフ — 送信完了後、ご入力いただいたメールアドレス宛に自動返信メールをお送りいたします。 万が一メールが届かない場合は、メールアドレスに誤りがないかご確認いただくか、迷惑メールフォルダ等をご確認ください。",
+    "url": "https://www.alf-net.co.jp/support/inquire/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜1984年創業のアレフは制御機器、電動/空圧/油圧機器、...お問合せ - 株式会社アルフォお問い合わせ |株式会社アルフホールディングス | トロピカルリーフ,...修理受付／修理お問い合わせ | スマートデバイスのアルフ — 回答に時間がかかる場合がありますので、お急ぎの方はお電話にてお問い合わせください。 返信メールをお受け取りいただけるよう、受信設定（迷惑メール設定）等をお確かめください。 以下のフォームにご記入、内容ご確認の上、送信ボタンをおしてください。 ご返信に2営業日ほど頂く場合が在ります。 数日経っても回答がない場合は、お手数ですがメールを再送いただくか、お電話にてご連絡いただきますようお願いいたします。 個人情報の利用目的 お客さまからお預かりした個人情報は、当社からのご連絡や業務のご案内やご質問に対する回答として、電子メールや資料のご送付に利用いたします",
+    "url": "https://alf1984.jp/pages/5/",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ - 株式会社アルフォ — 以下のフォームにご記入、内容ご確認の上、送信ボタンをおしてください。 ご返信に2営業日ほど頂く場合が在ります。 数日経っても回答がない場合は、お手数ですがメールを再送いただくか、お電話にてご連絡いただきますようお願いいたします。",
+    "url": "https://www.alfo.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ | THE ALFEE Mobile",
+    "url": "https://s.alfee.com/contact.asp",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせの内容を以下より選択してください",
+    "url": "https://s.alfee.com/contact.asp",
+    "pass": 3
+   },
+   {
+    "quote": "迷惑メール等の設定をされている方は「@alfee.com」ドメインからのメールを受信できるよう設定をお願いします",
+    "url": "https://s.alfee.com/contact.asp",
+    "pass": 3
+   },
+   {
+    "quote": "アルフィーマニアに関するお問い合わせは、",
+    "url": "https://s.alfee.com/contact.asp",
+    "pass": 3
+   },
+   {
+    "quote": "※回答のメールをお送りしてもエラーで戻ってくるケースが大変増えております",
+    "url": "https://s.alfee.com/contact.asp",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "海外ドラマ『アルフ』と日本の記憶｜おとみしん Sep 25, 2025 · タナー家の末っ子。 素直で天真爛漫、アルフに一番懐いている。 アルフとのやり取りは純粋さと笑いを生む重要なパート。 折笠愛が演じた子どもらしい声が印象的。 この布陣が作る“ゆるさと温かみ”が、日本人のアルフ像を決定づけた。",
+    "url": "https://note.com/otomisin22/n/n2b81b210006b",
+    "pass": 3
+   },
+   {
+    "quote": "【コラム】長寿番組の宿命。海外ドラマ「アルフ」の終わり方 Jul 17, 2024 · はちゃめちゃだが心根の優しいユーモアあふれるアルフとタナー家の人々との暮らしを面白おかしく、時に心温まるエピソードで描いた20分ちょっとの1話完結のドラマである。 アルフの日本語吹き替えを担当したのが所ジョージさんであった。",
+    "url": "https://note.com/aki_yagi/n/nde8fb2b775ba",
+    "pass": 3
+   },
+   {
+    "quote": "アルフの人気・新着記事まとめ｜note 海外ドラマの「アルフ」や最新のAI技術、ファンタジー作品など、多様な文脈で語られる名前です。 作品への愛着やAIとの交流、キャラクターの考察など、様々な切り口の記事が集まっています。",
+    "url": "https://note.com/tag/アルフ",
+    "pass": 3
+   },
+   {
+    "quote": "アルフ｜note アルフの裏側へようこそ！ ここでは、普段Xでは伝えきれない『就活・転職・副業・起業・モテ/恋愛・Xの伸ばし方/マネタイズ・TOEIC900点勉強法』など私の実体験を幅広く小出しにしていきます。 ※過去の有料記事が読み放題 ※毎月3-4本目安に更新していき ...",
+    "url": "https://note.com/shukatsu_0707",
+    "pass": 3
+   },
+   {
+    "quote": "次の100年へ繋ぐ輪～アルファフードスタッフ社長note～ Apr 18, 2025 · 皆さん、こんにちは！ アルファフードスタッフ株式会社の浅井です。 前回の社長noteでは、当社が歩んできた歴史と、未来に向けた挑戦についてお話ししました。 今回は、当社の事業モデルの全体像についてご紹介します。",
+    "url": "https://note.com/firebrand/n/n4aabfa361319",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "海外ドラマ『アルフ』と日本の記憶｜おとみしん",
+    "url": "https://note.com/otomisin22/n/n2b81b210006b",
+    "pass": 3
+   },
+   {
+    "quote": "1986年にアメリカNBCで放送開始したシットコム『ALF』。",
+    "url": "https://note.com/otomisin22/n/n2b81b210006b",
+    "pass": 3
+   },
+   {
+    "quote": "“Alien Life Form”の頭字語で、アフル(異星人ゴードン・シャムウェイ)がタンナー家に転がり込み、家族とのドタバタ生活を描くコメディだ。米国では全4シーズン・97話が制作され、1990年に放送終了した。",
+    "url": "https://note.com/otomisin22/n/n2b81b210006b",
+    "pass": 3
+   },
+   {
+    "quote": "でスタート。ここでの吹替版が視聴者に強烈な印象を残した。",
+    "url": "https://note.com/otomisin22/n/n2b81b210006b",
+    "pass": 3
+   },
+   {
+    "quote": "メルマック星からやってきた異星人。皮肉屋でお調子者、食欲旺盛で猫が大好物（ただしギャグとして扱われる）。地球の文化やテレビに夢中になり、しばしばトラブルメーカーに。日本語吹替では所ジョージの声がユルくて親しみやすく、キャラの魅力をさらに引き立てた。",
+    "url": "https://note.com/otomisin22/n/n2b81b210006b",
+    "pass": 3
+   },
+   {
+    "quote": "タンナー家の父。社会福祉局に勤める真面目な人物。几帳面で気弱なところもあり、アルフの無茶ぶりに振り回される日々。小松政夫の吹替によるユーモラスで人情味ある演技が印象的。",
+    "url": "https://note.com/otomisin22/n/n2b81b210006b",
+    "pass": 3
+   },
+   {
+    "quote": "タンナー家の母。しっかり者で現実的、家庭を守る頼れる存在。時には厳しく、時には優しく、アルフにとっては“母”的な立場でもある。吉田理保子の声で柔らかさと強さが共存した。",
+    "url": "https://note.com/otomisin22/n/n2b81b210006b",
+    "pass": 3
+   },
+   {
+    "quote": "長女のティーンエイジャー。ファッションや恋に関心を持つ普通の高校生だが、アルフとの交流を通じて少しずつ成長していく。岡本麻弥の声が青春らしい軽やかさを加えた。",
+    "url": "https://note.com/otomisin22/n/n2b81b210006b",
+    "pass": 3
+   },
+   {
+    "quote": "【コラム】長寿番組の宿命。海外ドラマ「アルフ」の終わり方｜山羊アキミチ",
+    "url": "https://note.com/aki_yagi/n/nde8fb2b775ba",
+    "pass": 3
+   },
+   {
+    "quote": "【コラム】長寿番組の宿命。海外ドラマ「アルフ」の終わり方",
+    "url": "https://note.com/aki_yagi/n/nde8fb2b775ba",
+    "pass": 3
+   },
+   {
+    "quote": "海外ドラマ（アメリカのドラマ）にはじめて触れるのは大半がNHKからではないだろうか。",
+    "url": "https://note.com/aki_yagi/n/nde8fb2b775ba",
+    "pass": 3
+   },
+   {
+    "quote": "中でも「フルハウス」と「アルフ」は僕の世代では気づいたら観ていたというくらいのはじめての海外ドラマの教材的作品だと思う。",
+    "url": "https://note.com/aki_yagi/n/nde8fb2b775ba",
+    "pass": 3
+   },
+   {
+    "quote": "アメリカのホームコメディと向田邦子や橋田壽賀子ドラマを比べて日米の文化の違いを肌で感じたといえば少し大袈裟かもしれないが共通するのは極力外ロケをしない。である。",
+    "url": "https://note.com/aki_yagi/n/nde8fb2b775ba",
+    "pass": 3
+   },
+   {
+    "quote": "固定のセットで繰り広げられる会話劇。その所作にも笑える要素はあるが基本耳だけでも楽しめるラジオドラマのようなものだと僕は受け取っている。",
+    "url": "https://note.com/aki_yagi/n/nde8fb2b775ba",
+    "pass": 3
+   },
+   {
+    "quote": "とにかく根強い人気のある「フルハウス」しかり「アルフ」。それは吹き替えの存在も大きい。",
+    "url": "https://note.com/aki_yagi/n/nde8fb2b775ba",
+    "pass": 3
+   },
+   {
+    "quote": "今回は「アルフ」について思ったことを少し書いてみたい。",
+    "url": "https://note.com/aki_yagi/n/nde8fb2b775ba",
+    "pass": 3
+   },
+   {
+    "quote": "海外ドラマの「アルフ」や最新のAI技術、ファンタジー作品など、多様な文脈で語られる名前です。",
+    "url": "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%83%95",
+    "pass": 3
+   },
+   {
+    "quote": "作品への愛着やAIとの交流、キャラクターの考察など、様々な切り口の記事が集まっています。",
+    "url": "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%83%95",
+    "pass": 3
+   },
+   {
+    "quote": "海外ドラマの「アルフ」や最新のAI技術、ファンタジー作品など、多様な文脈で語ら…",
+    "url": "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%83%95",
+    "pass": 3
+   },
+   {
+    "quote": "蛍ンクエストⅢ そして伝説へ(1と2はどこ行った？)",
+    "url": "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%83%95",
+    "pass": 3
+   },
+   {
+    "quote": "猫飼い目線で選ぶ！「猫好きなら絶対ハマる」おすすめ映画・ドラマ3選",
+    "url": "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%83%95",
+    "pass": 3
+   },
+   {
+    "quote": "知の翻訳家を名乗る理由とは【アルフでございます】",
+    "url": "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%83%95",
+    "pass": 3
+   },
+   {
+    "quote": "ファイアーエムブレム万紫千紅を遊んでみた。その1",
+    "url": "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%83%95",
+    "pass": 3
+   },
+   {
+    "quote": "「芸能人吹き替えへの賛否両論」 でも、所ジョージの『アルフ』は最高だったよなって話",
+    "url": "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%83%95",
+    "pass": 3
+   },
+   {
+    "quote": "インターン全落ち→大手内定獲得で得た失敗しないための就活Tips",
+    "url": "https://note.com/shukatsu_0707",
+    "pass": 3
+   },
+   {
+    "quote": "強みは、慣れてしまった仕事にもある。「自分に強みなんてない」と思う人が、「助かった」と言われた場面から強みの1文を作る4つのSTEP",
+    "url": "https://note.com/shukatsu_0707",
+    "pass": 3
+   },
+   {
+    "quote": "「表情が硬い」「自信なさそう」と言われる人へ。最終面接官が教える、性格を変えずに「笑顔とハキハキ」を準備する4つのSTEP",
+    "url": "https://note.com/shukatsu_0707",
+    "pass": 3
+   },
+   {
+    "quote": "「自己PR何書けばいいのか」が決まる、強みの配分表の作り方。GAFAの最終面接官が著書で勧める、ガクチカとは「別の強み」の見せ方",
+    "url": "https://note.com/shukatsu_0707",
+    "pass": 3
+   },
+   {
+    "quote": "自分の就活は「1/10000くらい」しかやっていなかった。そう思った僕が勧める、「就活って何すればいいんだ。」から抜け出す「使い倒しリスト」",
+    "url": "https://note.com/shukatsu_0707",
+    "pass": 3
+   },
+   {
+    "quote": "面接で「抽象的すぎる」と言われたら。最終面接官が教える、答えを「誰でもわかる」言葉に置き換える3つのSTEP",
+    "url": "https://note.com/shukatsu_0707",
+    "pass": 3
+   },
+   {
+    "quote": "面接で「何をアピールしていいのか」迷っていませんか？最終面接官が教える、「求める人物像」から逆算して話すエピソードの選び方",
+    "url": "https://note.com/shukatsu_0707",
+    "pass": 3
+   },
+   {
+    "quote": "時代とともに進化する、私たちの事業モデル｜次の100年へ繋ぐ輪～アルファフードスタッフ社長note～",
+    "url": "https://note.com/firebrand/n/n4aabfa361319",
+    "pass": 3
+   },
+   {
+    "quote": "次の100年へ繋ぐ輪～アルファフードスタッフ社長note～",
+    "url": "https://note.com/firebrand/n/n4aabfa361319",
+    "pass": 3
+   },
+   {
+    "quote": "皆さん、こんにちは！アルファフードスタッフ株式会社の浅井です。前回の社長noteでは、当社が歩んできた歴史と、未来に向けた挑戦についてお話ししました。",
+    "url": "https://note.com/firebrand/n/n4aabfa361319",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、当社の事業モデルの全体像についてご紹介します。",
+    "url": "https://note.com/firebrand/n/n4aabfa361319",
+    "pass": 3
+   },
+   {
+    "quote": "特に各フェーズにおける「時代背景」「先読みとこだわり」を丁寧に振り返りながら、なぜその意思決定がなされたのか、そしてどのように現在へとつながっているのかを紐解いていきたいと思います。",
+    "url": "https://note.com/firebrand/n/n4aabfa361319",
+    "pass": 3
+   },
+   {
+    "quote": "フェーズごとの進化とビジネスモデルの全体像",
+    "url": "https://note.com/firebrand/n/n4aabfa361319",
+    "pass": 3
+   },
+   {
+    "quote": "各フェーズの決断には、「誰もやっていないからこそやる」という",
+    "url": "https://note.com/firebrand/n/n4aabfa361319",
+    "pass": 3
+   },
+   {
+    "quote": "が通っています。 それはただの先駆性ではなく、常に課題解決に根ざした選択でした。",
+    "url": "https://note.com/firebrand/n/n4aabfa361319",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "アルフ (@Shukatsu_0707) / X 7 183 393K アルフ @Shukatsu_0707 Nov 19 最終面接官やってわかった本質 ・受かる人は30秒以上話し続けない ・受かる人は前提を丁寧かつ端的に話す ・落ちる人は2分以上話すときがある ・落ちる人は専門用語を連発する ・面接官は最初の10分で9割判断する",
+    "url": "https://x.com/Shukatsu_0707",
+    "pass": 3
+   },
+   {
+    "quote": "アルフ名言集 (@alf_bot) / X 海外ドラマ「アルフ」の劇中に登場する名言・迷言・珍言を一日四回ツイートします。 アルフファンの方は気軽にフォローしてみてください。 単純にツイートするだけの全自動ボットなのでフォロー返しはいたしません。",
+    "url": "https://x.com/alf_bot",
+    "pass": 3
+   },
+   {
+    "quote": "アルフ (@arufu) / Posts / X アルフ (@arufu) - Posts - 自作曲とか作っておりましたが最近は全く。 早くリア充になりたい・・・漫画ゲームアニメ音楽ネタに食いつきます。 フォローリムーブご自由に。 自作曲 nicovideo.jp/mylist/34449782 | X (formerly Twitter)",
+    "url": "https://x.com/ARUFU",
+    "pass": 3
+   },
+   {
+    "quote": "アルフ隊長 (@ALF_Captain) / X みなさんこんにちは！ アルフ隊長です ゲーム実況としてYouTube配信をしています。 最近は、ライブ配信も最近始めましたので、見に来てね！ 自由気ままなライブ配信です。 よかったらチャンネル登録よろしくお願いします😊 #YouTube #マイクラ #ポケモン",
+    "url": "https://x.com/alf_captain",
+    "pass": 3
+   },
+   {
+    "quote": "ALF on X: \"画像20枚投稿できるようになったの？！ あかちゃんアルフ... 画像20枚投稿できるようになったの？！ あかちゃんアルフから最近アルフまで一気投稿🥰🥰🥰 13 Nov 2026 06:04:21",
+    "url": "https://x.com/ALF_Golden/status/2121121972184862846",
+    "pass": 3
+   },
+   {
+    "quote": "アルフ on X: \"動画投稿しました！ 流歌の記憶について少しわかってき... Jan 9, 2024 · アルフ on X: \"動画投稿しました！ 流歌の記憶について少しわかってきました🦝 次の投稿は金曜日くらいになると思います🙇♀️ twitch配信は木か金くらいにやります！",
+    "url": "https://x.com/oroshipons_alf/status/1744697296565174428",
+    "pass": 3
+   },
+   {
+    "quote": "アルフ隊長 on X: \"本日のライブ配信を見逃された方は、下記の投稿か... Oct 13, 2026 · アルフ隊長 @ALF_Captain Show translation 本日のライブ配信を見逃された方は、下記の投稿からご視聴いただけます😊 #エルデンリング アルフ隊長 @ALF_Captain 4h",
+    "url": "https://x.com/ALF_Captain/status/2109893081567019458",
+    "pass": 3
+   },
+   {
+    "quote": "アルフ on X: \"ツイッターで画像を20枚まで投稿できるようになった～... アルフ on X: \"ツイッターで画像を20枚まで投稿できるようになった～て騒がれてるけど、これ外で見たら通信料ドーンじゃないの！ \" / X ツイッターで画像を20枚まで投稿できるようになった～て騒がれてるけど、これ外で見たら通信料ドーンじゃないの！",
+    "url": "https://x.com/ARUFUAMERI/status/2121156978630340701",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Alf Naman - New York City Metropolitan Area | Professional ...ALF ENGINEERING PRIVATE LIMITED | LinkedIn馬場 進 - 株式会社 アルフテクノ - 代表取締役社長 | LinkedInALF Engineering Pvt Ltd | LinkedInAlfredo (Alf) Barrios - Singapore | Professional Profile ...アルフゾシン塩酸塩徐放性錠剤国内メーカーとシェア Location: New York City Metropolitan Area · 500+ connections on LinkedIn. View Alf Naman’s profile on LinkedIn, a professional community o",
+    "url": "https://www.linkedin.com/in/alf-naman-2521342",
+    "pass": 3
+   },
+   {
+    "quote": "馬場 進 - 株式会社 アルフテクノ - 代表取締役社長 | LinkedInALF Engineering Pvt Ltd | LinkedInAlfredo (Alf) Barrios - Singapore | Professional Profile ...アルフゾシン塩酸塩徐放性錠剤国内メーカーとシェア 株式会社 アルフテクノ - 代表取締役社長 · 職歴: 株式会社 アルフテクノ · 場所: 大阪府 · LinkedInのつながり1人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで馬場 進さんのプロフィールを閲覧しましょう。 ALF Engineering Pvt Ltd | 2,690 followers on LinkedIn. ALF Engineering Pvt Ltd is an automotive company based ",
+    "url": "https://jp.linkedin.com/in/進-馬場-4847a7183",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Alf - Facebook所ジョージさん吹き替えの宇宙人が愛くるしい 名作海外ドラマ「アルフ...ALF ITO (伊藤アルフ）official - Facebook所ジョージさん吹き替えの宇宙人が愛くるしい 名作海外ドラマ「アルフ...The beginning of it all! | Alf - FacebookGordon \"ALF\" Shumway - Facebookアルフレックス ジャパン - Facebook Sep 22, 2026 · ALF reads a tabloid article about a couple in Barstow who live with a space alien, who sounds to ALF like his cousin Blinky. ALF persuades Willie to drive him there and ",
+    "url": "https://www.facebook.com/AlfMovieOfficial/",
+    "pass": 3
+   },
+   {
+    "quote": "所ジョージさん吹き替えの宇宙人が愛くるしい 名作海外ドラマ「アルフ... Jul 19, 2016 · 今すぐ見る https://abema.tv/now-on-air/foreign- drama 所ジョージさん吹き替えの宇宙人が愛くるしい 名作海外ドラマ「アルフ」放送開始！",
+    "url": "https://www.facebook.com/ABEMAofficial/videos/所ジョージさん吹き替えの宇宙人が愛くるしい名作海外ドラマアルフ放送開始視聴予約-httpsabematvchannelsforeign-dramaslotspb/853512281449283/",
+    "pass": 3
+   },
+   {
+    "quote": "ALF ITO (伊藤アルフ）official - Facebook所ジョージさん吹き替えの宇宙人が愛くるしい 名作海外ドラマ「アルフ...The beginning of it all! | Alf - FacebookGordon \"ALF\" Shumway - Facebookアルフレックス ジャパン - Facebook Sep 24, 2022 · 一部キャスト変更はあ りますが、2日の本公演と同じ内容です。 伊藤アルフは、両公演共にポール役で出演致します。 公演会場 銀座博品館劇場 東京都中央区銀座8-8-11 チケット料金 8,000円 (全席指定・税込) Jul 19, 2016 · 今すぐ見る https://abema.tv/now-on-air/foreign- drama 所ジョージさん吹き替えの宇宙人が愛くるしい 名作海外ドラマ「アルフ」放送開始！ I remem",
+    "url": "https://www.facebook.com/alfi2u/",
+    "pass": 3
+   },
+   {
+    "quote": "所ジョージさん吹き替えの宇宙人が愛くるしい 名作海外ドラマ「アルフ... Jul 19, 2016 · 今すぐ見る https://abema.tv/now-on-air/foreign- drama 所ジョージさん吹き替えの宇宙人が愛くるしい 名作海外ドラマ「アルフ」放送開始！",
+    "url": "https://www.facebook.com/ABEMAofficial/videos/所ジョージさん吹き替えの宇宙人が愛くるしい-名作海外ドラマアルフ放送開始-視聴予約-本日のみ-1650放送-毎週火金曜-1630放送-abema-tvの海外ドラ/853512281449283/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://alf-m.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alf-m.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alf-m.com/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alf-m.com/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alf-m.com/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alf-m.com/slider/pic2/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://alf-m.com/wp-content/gallery/product/thumbs/thumbs_product_22.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://alf-m.com/wp-content/gallery/product/thumbs/thumbs_product_05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://alf-m.com/wp-content/gallery/product/thumbs/thumbs_product_05-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://alf-m.com/wp-content/gallery/product/thumbs/thumbs_product_03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://alf-m.com/wp-content/gallery/product/thumbs/thumbs_product_04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://alf-m.com/wp-content/gallery/product/thumbs/thumbs_product_08.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://alf-m.com/wp-content/gallery/product/thumbs/thumbs_product_09.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://alf-m.com/wp-content/gallery/product/thumbs/thumbs_product_10.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://alf-m.com/wp-content/gallery/product/thumbs/thumbs_product_11.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://alf-m.com/wp-content/gallery/product/thumbs/thumbs_product_12.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://alf-m.com/wp-content/gallery/product/thumbs/thumbs_product_13.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://alf-m.com/wp-content/gallery/product/thumbs/thumbs_product_14.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.ariel-inc.jp/manufacturing/cutting/prototype-small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/cg1/%E6%88%90%E5%BD%A2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.alf-net.co.jp/company/corporate_p/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.alf-net.co.jp/company/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://datalogic.alf-net.co.jp/support",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.alf-net.co.jp/support/inquire/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://s.alfee.com/contact.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/otomisin22/n/n2b81b210006b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/aki_yagi/n/nde8fb2b775ba",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%83%95",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/shukatsu_0707",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Shukatsu_0707",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/alf_bot",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ARUFU",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/alf_captain",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/alf-naman-2521342",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/進-馬場-4847a7183",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AlfMovieOfficial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ABEMAofficial/videos/所ジョージさん吹き替えの宇宙人が愛くるしい名作海外ドラマアルフ放送開始視聴予約-httpsabematvchannelsforeign-dramaslotspb/853512281449283/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/alfi2u/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ABEMAofficial/videos/所ジョージさん吹き替えの宇宙人が愛くるしい-名作海外ドラマアルフ放送開始-視聴予約-本日のみ-1650放送-毎週火金曜-1630放送-abema-tvの海外ドラ/853512281449283/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/firebrand/n/n4aabfa361319",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ALF_Golden/status/2121121972184862846",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/oroshipons_alf/status/1744697296565174428",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ALF_Captain/status/2109893081567019458",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ARUFUAMERI/status/2121156978630340701",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アルフ 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.ariel-inc.jp/manufacturing/cutting/prototype-small-lot/",
+    "https://www.watanabe-mfg.co.jp/business/mold/",
+    "https://www.ipros.com/cg1/成形/小ロット/",
+    "https://san-kk.co.jp/technical/item/test/",
+    "https://arumiimono.com/blog/2401/",
+    "https://newji.ai/procurement-purchasing/small-batch-aluminum-casting-prototyping/",
+    "https://www.mtm-al.com/introduce/little.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アルフ 会社概要 事業内容",
+   "results": [
+    "https://www.alf-net.co.jp/company/corporate_p/",
+    "https://www.alf-net.co.jp/company/",
+    "https://alf-m.com/company/",
+    "https://metoree.com/companies/774/",
+    "https://www.kk-alpha.com/cp/about/",
+    "https://www.aleph-inc.co.jp/company/overview/",
+    "https://alit-fusion.com/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アルフ お問い合わせ メール",
+   "results": [
+    "https://datalogic.alf-net.co.jp/support",
+    "https://www.alf-net.co.jp/support/inquire/",
+    "https://s.alfee.com/contact.asp",
+    "https://alf1984.jp/pages/5/",
+    "https://www.alfo.co.jp/contact/",
+    "https://www.alf-hld.com/contact.html",
+    "https://www.alf-net.co.jp/support/repair/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com アルフ",
+   "results": [
+    "https://note.com/otomisin22/n/n2b81b210006b",
+    "https://note.com/aki_yagi/n/nde8fb2b775ba",
+    "https://note.com/tag/アルフ",
+    "https://note.com/shukatsu_0707",
+    "https://note.com/ameranze/n/nd77a8dd6c274",
+    "https://note.com/soumi/n/nb5f33b3ea1d3",
+    "https://note.com/otomisin22/n/n2b81b210006b?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com アルフ",
+   "results": [
+    "https://x.com/Shukatsu_0707",
+    "https://x.com/alf_bot",
+    "https://x.com/ARUFU",
+    "https://x.com/alf_captain",
+    "https://x.com/ALF_Golden",
+    "https://x.com/Alf_1_",
+    "https://x.com/ALFforreal"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com アルフ",
+   "results": [
+    "https://www.linkedin.com/company/alfgreen",
+    "https://www.linkedin.com/in/alf-naman-2521342",
+    "https://in.linkedin.com/company/alf-engineering-private-limited",
+    "https://jp.linkedin.com/in/進-馬場-4847a7183",
+    "https://in.linkedin.com/company/alf-engineering-pvt-ltd",
+    "https://jp.linkedin.com/pulse/アルフゾシン塩酸塩徐放性錠剤国内メーカーとシェア-analytics-rus-38sae",
+    "https://sg.linkedin.com/in/alfbarrios"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com アルフ",
+   "results": [
+    "https://www.facebook.com/AlfMovieOfficial/",
+    "https://www.facebook.com/ABEMAofficial/videos/所ジョージさん吹き替えの宇宙人が愛くるしい名作海外ドラマアルフ放送開始視聴予約-httpsabematvchannelsforeign-dramaslotspb/853512281449283/",
+    "https://www.facebook.com/alfi2u/",
+    "https://www.facebook.com/ABEMAofficial/videos/所ジョージさん吹き替えの宇宙人が愛くるしい-名作海外ドラマアルフ放送開始-視聴予約-本日のみ-1650放送-毎週火金曜-1630放送-abema-tvの海外ドラ/853512281449283/",
+    "https://www.facebook.com/AlfMovieOfficial/videos/alf-season-1-episode-1/1671511566852883/",
+    "https://www.facebook.com/alftvsite/",
+    "https://www.facebook.com/arflexjapan/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アルフ note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/firebrand/n/n4aabfa361319",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.kk-alpha.com/cp/officer.html",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アルフ X 投稿",
+   "results": [
+    "https://x.com/ALF_Golden/status/2121121972184862846",
+    "https://x.com/oroshipons_alf/status/1744697296565174428",
+    "https://x.com/ALF_Captain/status/2109893081567019458",
+    "https://x.com/ARUFUAMERI/status/2121156978630340701",
+    "https://x.com/phntom_alf3/status/2096475873440588205",
+    "https://x.com/Alfort_Alf/status/2123074300756537393",
+    "https://x.com/Alfort_Alf/status/2108755856938709130"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部27頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部27頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部27頁・検索9回）"
+ }
+}

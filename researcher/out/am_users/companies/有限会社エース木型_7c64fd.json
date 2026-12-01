@@ -1,0 +1,568 @@
+{
+ "name": "有限会社エース木型",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:38:19.780630+00:00",
+ "official_url": "https://ace-kigata.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒370-0046\n群馬県高崎市江木町992-3",
+    "url": "https://ace-kigata.com/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "砂型鋳造用木型 ZAS型 リバースエンジニアリング 部品設計　砂型鋳造 他幅広い製作に対応",
+    "url": "https://ace-kigata.com/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役 町田直樹",
+    "url": "https://ace-kigata.com/company/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場概況",
+    "value": "敷地/920平方M　建物/468平方M",
+    "url": "https://ace-kigata.com/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "9名",
+    "url": "https://ace-kigata.com/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "少量ロット品や試作品の鋳造用として、さらには工業用デザインモデル等で不可欠なのが木型の製作です",
+    "url": "https://ace-kigata.com/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は鋳造用木型のスペシャリストとして「高品質で低コストな鋳物」と「試作開発のリードタイム短縮」をサポートします",
+    "url": "https://ace-kigata.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ギガキャスト品など深堀形状にはエンドミルを特注製作し、R1ボールエンドミルで200mm以上の立ち壁も１工程で加工可能です",
+    "url": "https://ace-kigata.com/products-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "当社が手がけているのは、高い精度が要求される自動車試作品のほか、オートバイ、産業用ロボット等の高度な技術を要する木型です",
+    "url": "https://ace-kigata.com/products-technology/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "それらに加え、CATIA V5による迅速な設計変更への対応、金型加工用のマシニングセンターを使った高精度・高速加工、組立工程における木型データの共有化です",
+    "url": "https://ace-kigata.com/",
+    "pass": 1
+   },
+   {
+    "quote": "当社が手がけているのは、高い精度が要求される自動車試作品のほか、オートバイ、産業用ロボット等の高度な技術を要する木型です",
+    "url": "https://ace-kigata.com/products-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "例えば、主要なフィールドとなる自動車部品では、特に精度が問われるエンジン関連のシリンダーブロックやシリンダーヘッドの木型を手がけているほか、極限のスピードを競うレーシングカーや、近年では、ＥＶ、ＰＨＶ、次世代自動車のギガキャスト部品も製作しています",
+    "url": "https://ace-kigata.com/products-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "また、半導体製造装置・建設機械、水道管・マンホールでは、造型機を用いた大量生産に耐える高密度ケミカルウッドの木型を提供しています",
+    "url": "https://ace-kigata.com/products-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "この手法は金型製作には流用できず、木型のみで実現できる手法です",
+    "url": "https://ace-kigata.com/reverse-engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度である必要はないので、安く治具を作りたい",
+    "url": "https://ace-kigata.com/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "簡易的な木型として利用するだけでなく、中子砂をセットするゲージ、溶接用の治具としても利用できます",
+    "url": "https://ace-kigata.com/3d-printer/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3Dプリンター木型事業",
+    "url": "https://ace-kigata.com/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター技術を活用した低コストな木型作成サービス",
+    "url": "https://ace-kigata.com/",
+    "pass": 1
+   },
+   {
+    "quote": "従来、木型製作は1形状につき1人の職人が手作業で取り組んでいましたが、当社では3次元CAD/CAM、NC加工、仕上げ、組付け、検査までの一貫体制を構築し、さらに、社員1人1人が2工程以上を担当できるマルチ技能者を育成しています",
+    "url": "https://ace-kigata.com/products-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "お客さまの高度化するニーズに応えるためには、CAD/CAMやNC加工機など機械化に取り組むとともに、技能者を育成することも非常に重要です",
+    "url": "https://ace-kigata.com/products-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "5S(整理,整頓,清掃,清潔,しつけ)や社内業務の見える化による品質管理・納期管理はもちろん、TeamViewerやSkypeなどオンライン画面共有ツールを社内・社外で活用し、お客様へのCAD画面の形状確認・承認に関わる時間を極限まで圧縮します",
+    "url": "https://ace-kigata.com/products-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "自動造型機（APS・KDM・AMF等）パターンプレート、モールディング、木枠・金枠、Ｆ１、現型の製作も可能です",
+    "url": "https://ace-kigata.com/products-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター導入",
+    "url": "https://ace-kigata.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター",
+    "url": "https://ace-kigata.com/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター Raise3D N2 dual",
+    "url": "https://ace-kigata.com/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター木型事業 - 木型製作・砂型鋳造・リバースエンジニアリング・3Dデジタル測定｜有限会社エース木型",
+    "url": "https://ace-kigata.com/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター木型事業",
+    "url": "https://ace-kigata.com/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の3Dプリンター造形はＦＤＭ方式の３Ｄプリンターを使用します",
+    "url": "https://ace-kigata.com/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "造形開始まで数分で完了し、ランニングコスト・イニシャルコストの面でも有利です",
+    "url": "https://ace-kigata.com/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンターで造形することで、長時間かけて作っていた複雑な鋳造方案もCADデータに準じた造形が可能となります",
+    "url": "https://ace-kigata.com/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "近年ではCAEに基づく複雑な鋳造方案の再現は木型製作費のコストUP要因でもあり、これらの問題を３Dプリンターで解消し、複数パターンの鋳造方案を試す際にも造形で対応します",
+    "url": "https://ace-kigata.com/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "2010年より砂型積層造形装置向けのSTL方式のCADデータ作成事業にも取組んでました",
+    "url": "https://ace-kigata.com/3d-printer/",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品・技術紹介 - 木型製作・砂型鋳造・リバースエンジニアリング・3Dデジタル測定｜有限会社エース木型",
+    "url": "https://ace-kigata.com/products-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "エース木型独自工法による製品スピード復元と測定サービス",
+    "url": "https://ace-kigata.com/reverse-engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "昔作った製品の部品がもう在庫がわずかしかない",
+    "url": "https://ace-kigata.com/reverse-engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、鋳造品の特性を理解していないと、製品本来の形状とは異なる「鋳造品のクセを含めた形状」をCADデータ化していることになります",
+    "url": "https://ace-kigata.com/reverse-engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "ＰＣ環境の中で忠実に復元されても、お客様の手元に渡る鋳造製品が、本来の形状に復元されてこそ、リバースエンジニアリングです",
+    "url": "https://ace-kigata.com/reverse-engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "現在持っている製品を3Dデータ化したい",
+    "url": "https://ace-kigata.com/castings-measurement/",
+    "pass": 1
+   },
+   {
+    "quote": "１つの製品を構成する、多数の鋳型が正しくセットされていることも、精度検証には重要であると当社は考えます",
+    "url": "https://ace-kigata.com/castings-measurement/",
+    "pass": 1
+   },
+   {
+    "quote": "ハンディタイプを使用するため、生産中の製品の比較検査や、運送不可能な製品も現地で測定及び検証が可能です",
+    "url": "https://ace-kigata.com/castings-measurement/",
+    "pass": 1
+   },
+   {
+    "quote": "製品モデルのサンプルを出力したいが、切削加工は高すぎる",
+    "url": "https://ace-kigata.com/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "通常と異なる形状の製品が、一つだけ欲しい",
+    "url": "https://ace-kigata.com/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "エース木型の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2051645/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2051645/category/",
+    "pass": 3
+   },
+   {
+    "quote": "木型のスペシャリスト！お客様の製品開発リードタイム短縮をサポートします",
+    "url": "https://mono.ipros.com/company/detail/2051645/category/",
+    "pass": 3
+   },
+   {
+    "quote": "エース木型はお客様製品の開発リードタイム短縮を様々な側面から",
+    "url": "https://mono.ipros.com/company/detail/2051645/category/",
+    "pass": 3
+   },
+   {
+    "quote": "また、製品形状部分の修正を行わず、鋳造方案の修正で、製品形状の精度と",
+    "url": "https://mono.ipros.com/company/detail/2051645/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・研究開発（建築・土木・プラント・設備）",
+    "url": "https://ja.nc-net.or.jp/company/79646/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "アルミ、マグネシウム、鋳鉄（FC・FCD）、鋳鋼、クローム鋼、ＺＡＳ他、様々な材質に対応",
+    "url": "https://ace-kigata.com/products-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "ＦＤＭ方式の特徴は、ABSやポリカーボネートといった耐久性や耐熱性に優れた材質を使用するため、過酷な状況にある砂型鋳造にも対応します",
+    "url": "https://ace-kigata.com/3d-printer/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "まずは、お電話、Eメールにてご連絡下さい",
+    "url": "https://ace-kigata.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ - 有限会社 エース木型 群馬県 高崎市",
+    "url": "https://ja.nc-net.or.jp/company/79646/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/79646/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/79646/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/79646/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "有限会社エース木型／木型製作・砂型鋳造・鋳物・ZAS型・3Dモデリング — 有限会社エース木型／木型製作・砂型鋳造・鋳物・ZAS型・3Dモデリング 木型製作・砂型鋳造・リバースエンジニアリング ...",
+    "url": "http://ace-kigata.xsrv.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "エース木型 - 木型製作・砂型鋳造・リバースエンジニアリング・3Dデジ... — Dec 21, 2023 · 木型の使命は、お客様の鋳造工程において「最適な木型設計」と「必要な条件を整える」ことと考えております。 当社は鋳造用木型のスペシャリストとして「高品質で低コストな鋳物」と「試作開発のリードタイム短縮」をサポートします。",
+    "url": "https://ace-kigata.com/",
+    "pass": 3
+   },
+   {
+    "quote": "エース木型の製品・サービス一覧｜イプロスものづくり — Mar 27, 2018 · 自動車、オートバイの試作開発向け鋳造用木型、ロボットアーム、医療機器、マンホール、水道管の量産鋳物用の木型、工業用デザインモデル、FRPマスターモデル等を製作しております。 短期製作、設計変更に迅速に対応します。",
+    "url": "https://mono.ipros.com/company/detail/2051645/category/",
+    "pass": 3
+   },
+   {
+    "quote": "エース木型のカタログ一覧 | イプロスものづくり — Mar 27, 2018 · 自動車、オートバイの試作開発向け鋳造用木型、ロボットアーム、医療機器、マンホール、水道管の量産鋳物用の木型、工業用デザインモデル、FRPマスターモデル等を製作しております。 短期製作、設計変更に迅速に対応します。",
+    "url": "https://mono.ipros.com/company/detail/2051645/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "技術・製品 - 有限会社 エース木型 群馬県 高崎市 — May 27, 2025 · 自社開発の冶具・工具により、短期製作、設計変更に対応します。 主に自動車部品の試作鋳造用木型の製作大型機械、ダクタイル鋳鉄管、マンホール等の鋳造用木型、プレスZAS型、F",
+    "url": "https://ja.nc-net.or.jp/company/79646/product/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 木型製作・砂型鋳造・リバースエンジニアリング・3Dデ... — 木型製作・砂型鋳造・リバースエンジニアリング・3Dモデリング HOME エース木型TOP FEATURES 特徴と強み PRODUCTS/TECH 製品と技術 FACILITIES 設備紹介 COMPANY 会社案内 CONTACT お問い合わせ",
+    "url": "https://ace-kigata.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 有限会社 エース木型 群馬県 高崎市 — 当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること その他、必要に応じて当社の定める入会に関する規約・規則に従うこと 第6条 (契約申込の承諾)",
+    "url": "https://ja.nc-net.or.jp/company/79646/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "エース木型 - 木型製作・砂型鋳造・リバースエンジニアリング・3Dデジ... — Dec 21, 2023 · 木型パーツの組付け精度、鋳造方案（鋳造品を作る上で、必要な仕掛けの部分）を含めた、砂型鋳造の特性を理解した上での木型設計。 木型のスペシャリストとして、お客様の製品開発リードタイム短縮をサポートします。",
+    "url": "https://ace-kigata.com/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://ace-kigata.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ace-kigata.com/products-technology/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ace-kigata.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ace-kigata.com/facilities/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ace-kigata.com/reverse-engineering/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ace-kigata.com/castings-measurement/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ace-kigata.com/3d-printer/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ace-kigata.com/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ace-kigata.com/reverse-engineering/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://ace-kigata.xsrv.jp/index.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2051645/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ace-repair.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/79646/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "エース木型 取扱製品 試作 小ロット",
+   "results": [
+    "http://ace-kigata.xsrv.jp/index.html",
+    "https://ace-kigata.com/",
+    "https://mono.ipros.com/company/detail/2051645/category/",
+    "https://mono.ipros.com/company/detail/2051645/catalog/",
+    "https://ja.nc-net.or.jp/company/79646/product/",
+    "https://ace-kigata.com/products-technology/",
+    "https://ja.nc-net.or.jp/company/79646/product/detail/40364/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エース木型 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "エース木型 お問い合わせ メール",
+   "results": [
+    "https://ace-kigata.com/contact/",
+    "https://www.ace-repair.co.jp/contact/",
+    "https://ja.nc-net.or.jp/company/79646/inquiry/input/",
+    "https://acegroup.co.jp/contact/",
+    "https://ace-kigata.com/",
+    "https://ace-company.jp/contact/",
+    "https://aceco.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com エース木型",
+   "results": [
+    "https://note.com/monochromer/n/n4af3000e4597",
+    "https://note.com/monochromer/n/nffb340b41469",
+    "https://note.com/riccca/n/n2c7b6c3108f6",
+    "https://note.com/lobbster1866/n/nb0ed2c901e50",
+    "https://note.com/cornoblu/n/n89eebf9d970a",
+    "https://note.com/benchworkstudy/n/ne13e730fce92",
+    "https://note.com/hukahire1017/n/nb12328eb4eac"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com エース木型",
+   "results": [
+    "https://x.com/hashtag/エースクラフト",
+    "https://x.com/s07190222/status/2115010883797868630",
+    "https://x.com/ayasekaz/status/2107001456180310155",
+    "https://x.com/hashtag/acecraft",
+    "https://x.com/s07190222/status/2020321674848280988",
+    "https://x.com/ace_Akira_",
+    "https://x.com/keibaace"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com エース木型",
+   "results": [
+    "https://www.linkedin.com/in/hassan-kariem",
+    "https://www.linkedin.com/in/john-danka-65b28614",
+    "https://ch.linkedin.com/in/melissa-mulholland",
+    "https://in.linkedin.com/in/dhankhar",
+    "https://gb.linkedin.com/company/linkedin",
+    "https://ro.linkedin.com/in/silvia-maican-0989a117",
+    "https://at.linkedin.com/in/philipp-smole-a3932b18"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com エース木型",
+   "results": [
+    "https://www.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/acedotjapan/",
+    "https://www.facebook.com/login.php/",
+    "https://www.facebook.com/mickeystopsirloin/",
+    "https://www.facebook.com/bgolay/",
+    "https://www.facebook.com/people/内藤木型製作所/100063528818054/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エース木型 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://ace-kigata.com/",
+    "https://compalyze.co.jp/company/3070002008932",
+    "https://note.com/kitano_ace/n/n1cfb42046924",
+    "https://ace-kigata.com/company/",
+    "https://note.com/ace_tech/n/n5b3848568b97"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エース木型 X 投稿",
+   "results": [
+    "http://ace-kigata.xsrv.jp/index.html",
+    "https://ace-kigata.com/",
+    "https://x.com/ace_mokei/status/2124127478407135348",
+    "https://x.com/Ace_Figure/status/2105477803709739306",
+    "https://ace-kigata.com/facilities/",
+    "https://kigatame.com/",
+    "https://kakuyomu.jp/users/Ace-red/news/11054822668029581223"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部4頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部4頁・検索9回）"
+ }
+}

@@ -1,0 +1,805 @@
+{
+ "name": "株式会社共伸",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:41:32.051424+00:00",
+ "official_url": "http://www.ksn-g.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒325-0033　栃木県那須塩原市埼玉1番地 TEL/FAX 0287-63-3238 / 0287-63-3230",
+    "url": "https://ksn-g.co.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "中国汪蘇省丹陽経済開発区通港西路68号26棟",
+    "url": "https://ksn-g.co.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "連絡先住所",
+    "value": "〒325-0033 栃木県那須塩原市埼玉1番地",
+    "url": "https://ksn-g.co.jp/recruit/detail",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "前田　真作",
+    "url": "https://ksn-g.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "123名",
+    "url": "https://ksn-g.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "超精密連続金型設計製作及びプレス部品加工、医療機器部品及び特殊針の製造",
+    "url": "https://ksn-g.co.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "営業品目",
+    "value": "一般電気漏電遮断器部品、自動車用薄板バネ、コネクタ等の電子機器部品",
+    "url": "https://ksn-g.co.jp/company",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "蓄積した技術と充実した設備で「多品種・少量生産」が可能",
+    "url": "https://ksn-g.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "平成24年度補正ものづくり中小企業・小規模事業者試作開発等支援補助金採択",
+    "url": "https://ksn-g.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "様々な設備を所有するため「多品種・少量生産」が可能です",
+    "url": "https://ksn-g.co.jp/solution",
+    "pass": 1
+   },
+   {
+    "quote": "この工業用ブラシを特注で１個から製造販売しているのが(株)共伸技研になります",
+    "url": "https://note.com/kyoushingiken/n/nb54f8fffa02d",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "熱処理、金型の製作を行う",
+    "url": "https://ksn-g.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品、電子部品、電気機器部品",
+    "url": "https://ksn-g.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "共伸は精密部品のプレス加工や熱処理、金型の製作を行う「総合部品メーカー」です",
+    "url": "https://ksn-g.co.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品や電子部品、電気機器部品、医療機器部品の製造を行っています",
+    "url": "https://ksn-g.co.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作から組立まで一貫生産する事で納期の短縮、コストの削減を実現します",
+    "url": "https://ksn-g.co.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "超精密連続金型設計製作及びプレス部品加工、医療機器部品及び特殊針の製造",
+    "url": "https://ksn-g.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "一般電気漏電遮断器部品、自動車用薄板バネ、コネクタ等の電子機器部品",
+    "url": "https://ksn-g.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "主要生産部品は自動車用の板バネをメインとし、材料受入れからプレス加工〜熱処理〜バレル処理〜ASSyまで一貫生産が可能です",
+    "url": "https://ksn-g.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社共伸は、精密連続金型設計製作及びプレス部品加工、医療機器部品及び特殊針の製造を主体とした総合パーツメーカーであり、この事業活動の中で、環境マネジメントシステムを継続的に維持・改善し、地球環境保全を推進していきます",
+    "url": "https://ksn-g.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "他の加工方法より、金型が焼き付きやすい傾向があります",
+    "url": "https://ksn-g.co.jp/technology/drawing",
+    "pass": 1
+   },
+   {
+    "quote": "板厚より厚くする増厚加工や狭い箇所に充填させる加工は難易度が高く、材料の流れを把握し、金型への負担を最小限に抑えた設計が重要となります",
+    "url": "https://ksn-g.co.jp/technology/cold_forging",
+    "pass": 1
+   },
+   {
+    "quote": "金型の材質、加工油、工程設計を工夫して金型の耐久性向上を図りました",
+    "url": "https://ksn-g.co.jp/technology/cold_forging",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品、電子部品、医療機器部品など幅広い分野で多くの実績がある、共伸ならではのご提案をお約束します",
+    "url": "https://ksn-g.co.jp/solution",
+    "pass": 1
+   },
+   {
+    "quote": "2023年4月入社金型設計製造課",
+    "url": "https://ksn-g.co.jp/recruit/about",
+    "pass": 1
+   },
+   {
+    "quote": "1990年4月入社金型設計製作課",
+    "url": "https://ksn-g.co.jp/recruit/about",
+    "pass": 1
+   },
+   {
+    "quote": "2015年入社医療機器課",
+    "url": "https://ksn-g.co.jp/recruit/about",
+    "pass": 1
+   },
+   {
+    "quote": "新規プレス金型の組立及びトライアルが主なお仕事です",
+    "url": "https://ksn-g.co.jp/recruit/detail",
+    "pass": 1
+   },
+   {
+    "quote": "本社・第2・第3工場の工場間を2tトラックや貨物車で移動し材料・金型・製品を運搬するお仕事です",
+    "url": "https://ksn-g.co.jp/recruit/detail",
+    "pass": 1
+   },
+   {
+    "quote": "三陸沿岸道路/三陸縦貫自動車道 大谷海岸ICから車で約8分",
+    "url": "https://kyoshin-net.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車部品工場、半導体工場、パン工場など、多くの生産の現場で製品や製造設備をキレイにするために使用されるブラシが工業用ブラシになります",
+    "url": "https://note.com/kyoushingiken/n/nb54f8fffa02d",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品及びサービスに係わる環境汚染予防と負荷の低減活動を推進します",
+    "url": "https://ksn-g.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、設計・開発、製造する製品に関する環境側面を的確に把握し、環境マネジメントシステムの継続的改善を図っていきます",
+    "url": "https://ksn-g.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "パイプ加工品と外形加工品を別々に成形し、溶接をして一体化していた製品をプレス加工のみで対応することにより、従来品より30％のコストダウンに成功",
+    "url": "https://ksn-g.co.jp/technology/drawing",
+    "pass": 1
+   },
+   {
+    "quote": "円筒の内側で相手物が摺動しますので内径精度が重要な製品です",
+    "url": "https://ksn-g.co.jp/technology/drawing",
+    "pass": 1
+   },
+   {
+    "quote": "真鍮の丸棒材を切削、穴加工をして、かまぼこ形状にしていた製品を、SUS材（ステンレス）材を使用してプレス加工に変更し、従来品より20％のコストダウンに成功",
+    "url": "https://ksn-g.co.jp/technology/cold_forging",
+    "pass": 1
+   },
+   {
+    "quote": "従来、切削加工で対応していた製品をプレス加工に工法転換することにより、大幅なコストダウンを実現",
+    "url": "https://ksn-g.co.jp/technology/cold_forging",
+    "pass": 1
+   },
+   {
+    "quote": "良い製品を作る為、メンバー全員日々努力しております",
+    "url": "https://ksn-g.co.jp/recruit/about",
+    "pass": 1
+   },
+   {
+    "quote": "プレス機を操作し、金属製品を加工するお仕事です",
+    "url": "https://ksn-g.co.jp/recruit/detail",
+    "pass": 1
+   },
+   {
+    "quote": "本社・第2・第3工場の工場間を2tトラックや貨物車で移動し材料・金型・製品を運搬するお仕事です",
+    "url": "https://ksn-g.co.jp/recruit/detail",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品工場、半導体工場、パン工場など、多くの生産の現場で製品や製造設備をキレイにするために使用されるブラシが工業用ブラシになります",
+    "url": "https://note.com/kyoushingiken/n/nb54f8fffa02d",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "射出成形機導入、金属及び樹脂複合加工開始",
+    "url": "https://ksn-g.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "その為、工具材質、仕上げ方法、表面処理、加工油の選定が量産を成功させるポイントです",
+    "url": "https://ksn-g.co.jp/technology/drawing",
+    "pass": 1
+   },
+   {
+    "quote": "・材質真鍮（Ｃ2680−Ｏ）",
+    "url": "https://ksn-g.co.jp/technology/drawing",
+    "pass": 1
+   },
+   {
+    "quote": "金型の材質、加工油、工程設計を工夫して金型の耐久性向上を図りました",
+    "url": "https://ksn-g.co.jp/technology/cold_forging",
+    "pass": 1
+   },
+   {
+    "quote": "・材質ステンレス（NSS304ES）",
+    "url": "https://ksn-g.co.jp/technology/cold_forging",
+    "pass": 1
+   },
+   {
+    "quote": "・材質ステンレス（SUS304）",
+    "url": "https://ksn-g.co.jp/technology/cold_forging",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3D-CAM",
+    "url": "https://ksn-g.co.jp/solution",
+    "pass": 1
+   },
+   {
+    "quote": "2D-CAD/CAM",
+    "url": "https://ksn-g.co.jp/solution",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせいただきました内容は、",
+    "url": "https://www.kyosin.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お電話のお問い合わせは、",
+    "url": "https://kyoshin-net.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "メールでのお問い合わせは、下記のフォームに必要事項をご記入の上、送信ボタンをクリックしてください",
+    "url": "https://kyoshin-net.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "広告または宣伝、アンケート、営業を目的とする内容のメールは、固くお断りいたします",
+    "url": "https://kyoshin-net.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜共伸プラスチック株式会社 KYOSHIN PLASTIC CO.,LTD.",
+    "url": "https://kyoshin-plastic.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "当お問い合わせフォームでご入力頂いた個人情報は、当社担当部門で安全措置を徹底し、厳重に管理致します",
+    "url": "https://kyoshin-plastic.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "ご入力頂きました個人情報につきましては、当社よりお客様からのお問い合わせやご相談にお答えすることを目的として利用致します",
+    "url": "https://kyoshin-plastic.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "なお、お問い合わせの内容に関し、後日改めてご連絡差し上げる事もございます",
+    "url": "https://kyoshin-plastic.co.jp/contact",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 | 株式会社共伸事業内容｜株式会社共伸 - kyou-shin.net会社概要 - kk-kyoshin.co.jp会社概要 | 共伸化成株式会社 — 会社概要 ... 交通アクセス 株式会社共伸 〒988-0241 気仙沼市波路上岩井崎37 TEL：0226-27-3146 三陸沿岸道路/三陸縦貫自動車道 大谷海岸ICから車で約8分 株式会社共伸の事業内容ページ。 株式会社共伸は、広島県福山市の配管・製缶の製作取付一式、プラント工事一式を行う会社です。 全国出張対応可ですので、お気軽にお声がけください。 また、業務拡大のため、スタッフを募集しております。 株式会社共伸の製品販売窓口代理店の K&M.factoryのホームページです ＊-【速報】-＊ K＆Mが遂にNET･SHOPをオープン NET上でしかGETできないオリジナル･グッズ、 あなただけのワンオフオリジナル！ 随時配",
+    "url": "https://kyoshin-net.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容｜株式会社共伸 - kyou-shin.net — 株式会社共伸の事業内容ページ。 株式会社共伸は、広島県福山市の配管・製缶の製作取付一式、プラント工事一式を行う会社です。 全国出張対応可ですので、お気軽にお声がけください。 また、業務拡大のため、スタッフを募集しております。",
+    "url": "https://www.kyou-shin.net/business/",
+    "pass": 3
+   },
+   {
+    "quote": "当社の事業内容及び各事業部の紹介をしています。｜株式会社共伸 (a) — 会社案内 株式会社共伸は、 我々が培ったノウハウを生かし、 より安くより早く、 より安全に創造することを経営理念とし、 信頼される企業を目指し、 地域に貢献する企業を目指します。",
+    "url": "https://www.kyosin.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 | 株式会社共伸／栃木県那須塩原市の総合部品メーカー — 共伸は精密部品のプレス加工や熱処理、金型の製作を行う「総合部品メーカー」です。 自動車部品や電子部品、電気機器部品、医療機器部品の製造を行っています。 金型製作から組立まで一貫生産する事で納期の短縮、コストの削減を実現します。 自動車 ...",
+    "url": "https://ksn-g.co.jp/business",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - kk-kyoshin.co.jp — 株式会社共伸の製品販売窓口代理店の K&M.factoryのホームページです ＊-【速報】-＊ K＆Mが遂にNET･SHOPをオープン NET上でしかGETできないオリジナル･グッズ、 あなただけのワンオフオリジナル！ 随時配信！ ！",
+    "url": "http://www.kk-kyoshin.co.jp/001.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社共伸 — 株式会社共伸へのお問合せありがとうございます。 お電話のお問い合わせは、 0226-27-3146 へ、 メールでのお問い合わせは、下記のフォームに必要事項をご記入の上、送信ボタンをクリックしてください。",
+    "url": "https://kyoshin-net.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜共伸プラスチック株式会社 KYOSHIN PLASTIC CO.,LTD. — ご入力頂きました個人情報につきましては、当社よりお客様からのお問い合わせやご相談にお答えすることを目的として利用致します。 なお、お問い合わせの内容に関し、後日改めてご連絡差し上げる事もございます。",
+    "url": "https://kyoshin-plastic.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 共伸家具サービス — お名前（必須） ふりがな（必須） メールアドレス（必須） 御社名（必須） 電話番号（必須） 件名（必須） お問い合わせ ...",
+    "url": "https://furniture-kyoshin.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社共伸設備設計事務所（公式ホームページ） — 回答に時間がかかる場合がありますので、お急ぎの方はお電話にてお問い合わせください。 返信メールをお受け取りいただけるよう、受信設定（迷惑メール設定）等をお確かめください。",
+    "url": "https://ss-kyoshin.co.jp/pages/5/",
+    "pass": 3
+   },
+   {
+    "quote": "新潟市：共伸グループ>>お問い合わせ（共伸商会） — 共伸商会にご関心をお寄せいただき、ありがとうございます。 以下のフォームよりお問い合わせやご相談を承っております。 どんなことでもお気軽にご連絡ください。 ... ※IPアドレスを記録しております。 いたずらや嫌がらせ等はご遠慮ください",
+    "url": "https://global-kyoshin.com/04contact.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "ブラシ製造メーカーがnoteを始めた理由｜工業用ブラシの共伸技研 Dec 7, 2022 · この工業用ブラシを特注で1個から製造販売しているのが (株)共伸技研になります。 年間で400社のお客様に9000種類のブラシをお届けしています。 世の中の縁の下を支えている工業用ブラシのメーカーです。",
+    "url": "https://note.com/kyoushingiken/n/nb54f8fffa02d",
+    "pass": 3
+   },
+   {
+    "quote": "工業用ブラシの共伸技研｜note 工業用ブラシの共伸技研 工業用ブラシの多品種少量生産が得意な大阪門真の企業です。 只今、一緒に働く仲間を積極採用中です！ ！ 働く人が知りたい情報を書いています。 社内の様子をぜひ知って下さい。 公式HP https://www.kyoushingiken.co.jp/",
+    "url": "https://note.com/kyoushingiken",
+    "pass": 3
+   },
+   {
+    "quote": "工業用ブラシの共伸技研の記事一覧｜note（ノート） 工業用ブラシの共伸技研さんの記事一覧です。",
+    "url": "https://note.com/kyoushingiken/all",
+    "pass": 3
+   },
+   {
+    "quote": "石川 伸太郎｜note 北海道札幌市でトレーラーハウス・ユニットハウスの制作と販売を手掛ける共伸工業株式会社の代表取締役。 北海道一のトレーラーハウス会社を目指しています。 https://kyoshin.biz/",
+    "url": "https://note.com/ishikawa_shin",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "ブラシ製造メーカーがnoteを始めた理由｜工業用ブラシの共伸技研",
+    "url": "https://note.com/kyoushingiken/n/nb54f8fffa02d",
+    "pass": 3
+   },
+   {
+    "quote": "初めまして！大阪府門真市で工業用ブラシを作り続けて40年。(株)共伸技研です。",
+    "url": "https://note.com/kyoushingiken/n/nb54f8fffa02d",
+    "pass": 3
+   },
+   {
+    "quote": "工業用ブラシって何？と思われる方が大半かと思います。",
+    "url": "https://note.com/kyoushingiken/n/nb54f8fffa02d",
+    "pass": 3
+   },
+   {
+    "quote": "自動車部品工場、半導体工場、パン工場など、多くの生産の現場で製品や製造設備をキレイにするために使用されるブラシが工業用ブラシになります。機械の中で働いているので、普段目に触れることはほとんど無いと思います。",
+    "url": "https://note.com/kyoushingiken/n/nb54f8fffa02d",
+    "pass": 3
+   },
+   {
+    "quote": "この工業用ブラシを特注で１個から製造販売しているのが(株)共伸技研になります。年間で400社のお客様に9000種類のブラシをお届けしています。世の中の縁の下を支えている工業用ブラシのメーカーです。",
+    "url": "https://note.com/kyoushingiken/n/nb54f8fffa02d",
+    "pass": 3
+   },
+   {
+    "quote": "そんな地味な(株)共伸技研に興味を持っていただき、ありがとうございます！普段は目立たない我々がnoteを使って、わざわざ情報発信をする理由は…採用活動のためです。",
+    "url": "https://note.com/kyoushingiken/n/nb54f8fffa02d",
+    "pass": 3
+   },
+   {
+    "quote": "欠員が出たのは2年前の2020年。そこから2年間も欠員状態で会社を回しております。採用→離職→採用→離職と繰り返される試練。しかも今回は募集を出しても全くといってよい程に応募がありません。",
+    "url": "https://note.com/kyoushingiken/n/nb54f8fffa02d",
+    "pass": 3
+   },
+   {
+    "quote": "これまでハローワークに求人を出したり、募集広告で求人募集をしていましたが、正直「この人はぜひ欲しい！」と思うような人からの応募はほとんどありませんでした。",
+    "url": "https://note.com/kyoushingiken/n/nb54f8fffa02d",
+    "pass": 3
+   },
+   {
+    "quote": "【採用情報】モノづくりが好きな人を探しています！ 編集中",
+    "url": "https://note.com/kyoushingiken",
+    "pass": 3
+   },
+   {
+    "quote": "工場内の様子が動画で良くわかります！その②",
+    "url": "https://note.com/kyoushingiken",
+    "pass": 3
+   },
+   {
+    "quote": "【採用情報】モノづくりが好きな人を探しています！",
+    "url": "https://note.com/kyoushingiken",
+    "pass": 3
+   },
+   {
+    "quote": "工業用ブラシの共伸技研の記事一覧｜note",
+    "url": "https://note.com/kyoushingiken/all",
+    "pass": 3
+   },
+   {
+    "quote": "【採用情報】モノづくりが好きな人を探しています！ 編集中",
+    "url": "https://note.com/kyoushingiken/all",
+    "pass": 3
+   },
+   {
+    "quote": "工場内の様子が動画で良くわかります！その②",
+    "url": "https://note.com/kyoushingiken/all",
+    "pass": 3
+   },
+   {
+    "quote": "【採用情報】モノづくりが好きな人を探しています！",
+    "url": "https://note.com/kyoushingiken/all",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "工業用ブラシの共伸技研 - Facebook共伸紙工 - Facebook共伸工業株式会社 - Facebook 共伸技研のオーダーメイドブラシは、用途に応じてブ ラシの形状や寸法、毛材、線径、毛丈などを変更して 製作できることが特長です。 そのため、除去したいバリだけでなく、ワーク材質、 設備構造、使用条件などを確認しながら仕様を検討し ます。 Nov 23, 2026 · 共伸紙工. 80 followers · 1 talking about this. 愛知県蒲郡市でダンボール製品を製造する「㈱共伸紙工」公式Facebookです。 「コンポごん」等オリジナルダンボール製品の紹介や、会社の情報をお伝えします。 共伸工業のユニット ハウスは、北海道の冬を想定した断熱材をしっかり封 入。 エアコン1台で1年中快適に過ごせます。 「離れを作りたいけど、家を建てるほど予算はない… 」「急ぎで",
+    "url": "https://www.facebook.com/kyoushingiken/",
+    "pass": 3
+   },
+   {
+    "quote": "共伸紙工 - Facebook Nov 23, 2026 · 共伸紙工. 80 followers · 1 talking about this. 愛知県蒲郡市でダンボール製品を製造する「㈱共伸紙工」公式Facebookです。 「コンポごん」等オリジナルダンボール製品の紹介や、会社の情報をお伝えします。",
+    "url": "https://www.facebook.com/profile.php/?id=61552410967694",
+    "pass": 3
+   },
+   {
+    "quote": "共伸 - Facebook Jan 12, 2026 · このたび共伸では、 狭小地での解体工事における安全性と作業効率を高め るため、 新しい解体仕様の重機を導入しました。 井原市をはじめとした地域では、 敷地が狭く重機が入りにくい現場や、 2階部分の解体に手間がかかる現場が増えています。",
+    "url": "https://www.facebook.com/p/共伸-61586515230110/",
+    "pass": 3
+   },
+   {
+    "quote": "共伸貿易株式会社 (Kyoshin Trading Co., LTD.) - Facebook Aug 5, 2026 · 共伸貿易株式会社 (Kyoshin Trading Co., LTD.) 共伸貿易は、飼料・肥料・木質ペレット及びRDF/RP Fの加工用機械・部品を輸入販売する専門商社です。",
+    "url": "https://www.facebook.com/p/共伸貿易株式会社Kyoshin-Trading-Co-LTD-100057189230783/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://ksn-g.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ksn-g.co.jp/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ksn-g.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ksn-g.co.jp/technology/drawing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ksn-g.co.jp/technology/cold_forging",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ksn-g.co.jp/recruit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ksn-g.co.jp/technology",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ksn-g.co.jp/solution",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ksn-g.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ksn-g.co.jp/archives/879",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ksn-g.co.jp/recruit/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ksn-g.co.jp/recruit/detail",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ksn-g.co.jp/technology/drawing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ksn-g.co.jp/technology/cold_forging",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ksn-g.co.jp/recruit",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/cg2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E9%87%8F%E7%94%A3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/cg1/%E6%88%90%E5%BD%A2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoshin-net.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyou-shin.net/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyosin.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoshin-net.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoshin-plastic.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://furniture-kyoshin.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kyoushingiken/n/nb54f8fffa02d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kyoushingiken",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kyoushingiken/all",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ishikawa_shin",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/kyoushingiken/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/profile.php/?id=61552410967694",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/共伸-61586515230110/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/共伸貿易株式会社Kyoshin-Trading-Co-LTD-100057189230783/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "共伸 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/cg2/小ロット量産/",
+    "https://www.zen.co.jp/",
+    "https://www.ipros.com/cg1/成形/小ロット/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://www.bane-shisaku.com/products/",
+    "https://mono.ipros.com/product/detail/2000220537/",
+    "https://kyoshin-plastic.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "共伸 会社概要 事業内容",
+   "results": [
+    "https://kyoshin-net.com/company/",
+    "https://www.kyou-shin.net/business/",
+    "https://www.kyosin.jp/",
+    "https://ksn-g.co.jp/business",
+    "http://www.kk-kyoshin.co.jp/001.html",
+    "https://www.kyoushin-3373.com/company",
+    "https://ksn-g.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "共伸 お問い合わせ メール",
+   "results": [
+    "https://kyoshin-net.com/contact/",
+    "https://kyoshin-plastic.co.jp/contact",
+    "https://furniture-kyoshin.com/contact/",
+    "https://ss-kyoshin.co.jp/pages/5/",
+    "https://global-kyoshin.com/04contact.html",
+    "http://www.kk-kyoshin.co.jp/category04/index.html",
+    "https://www.e-ksc.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 共伸",
+   "results": [
+    "https://note.com/kyoushingiken/n/nb54f8fffa02d",
+    "https://note.com/kyoushingiken",
+    "https://note.com/kyoushingiken/all",
+    "https://note.com/ishikawa_shin",
+    "https://note.com/kyoushingiken/n/n9a8ddedbfdb7",
+    "https://note.com/kyoushingiken/n/n8ecd1b06543d",
+    "https://note.com/kyoushingiken/n/n2ca6a1447b21"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 共伸",
+   "results": [
+    "https://jf.x.com/images/media-preview/2124142541297897750",
+    "https://jf.x.com/images/media-preview/2123613028721766587",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://help.x.com/en/using-x",
+    "https://x.com/kyoshin_18",
+    "https://x.com/HChiyuuhi/status/2099648137413697719",
+    "https://x.com/ks310jp"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 共伸",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 共伸",
+   "results": [
+    "https://www.facebook.com/kyoushingiken/",
+    "https://www.facebook.com/profile.php/?id=61552410967694",
+    "https://www.facebook.com/p/共伸-61586515230110/",
+    "https://www.facebook.com/p/共伸貿易株式会社Kyoshin-Trading-Co-LTD-100057189230783/",
+    "https://www.facebook.com/people/共伸貿易株式会社Kyoshin-Trading-Co-LTD/100057189230783/",
+    "https://www.facebook.com/profile.php/?id=61586515230110",
+    "https://www.facebook.com/800336299833821/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "共伸 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/sadaaki",
+    "https://www.facebook.com/koushingroup/photos/社長の宮澤がnoteをはじめました弊社代表の宮澤がこのたびnoteでブログを開始いたしました記念すべき最初のテーマは百尺竿頭一歩を進む宮澤が日頃どのようなことを/1240213821139230/",
+    "https://www.facebook.com/koushingroup/posts/宮澤noteブログより多くの方と想いを共有したいという気持ちから弊社代表の宮澤がnoteでブログを始めました社長の視点から見た経営の話や事業にかける想いそして日/1240767031083909/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "共伸 X 投稿",
+   "results": [
+    "https://x.com/inoueshin0/status/2121853140609982628",
+    "https://x.com/i/trending/2056857573471445434",
+    "https://www.pixiv.net/artworks/152639808",
+    "https://twiranking.net/",
+    "https://note.com/mgane/n/n1c0d7384c8a0",
+    "https://ksn-g.co.jp/zh/",
+    "https://www.xvideos.com/tags/素人-投稿"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部17頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部17頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部17頁・検索9回）"
+ }
+}

@@ -1,0 +1,294 @@
+{
+ "name": "株式会社丸範",
+ "aliases": [],
+ "context": "ipros_all:受注生産",
+ "researched_at": "2026-12-01T07:56:08.254345+00:00",
+ "official_url": "http://www.maruhan-ind.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "山形県山形市大字十文字字韮窪北３４４０番地",
+    "url": "https://xtox.co.jp/kakouba/company/32e0a7886c/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "21 人",
+    "url": "https://xtox.co.jp/kakouba/company/32e0a7886c/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Maruhan Industries Co., Ltd.｜株式会社 丸範｜5軸マシニング・立型... — 航空宇宙品質を確保した一貫受注生産体制─CAD/CAMによる精密機械加工部品を提供いたします。[5軸マシニング 立型 ...",
+    "url": "http://www.maruhan-ind.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社丸範（山形県）の会社概要・役員 | Compalyze — 〒990-2211 山形県山形市に本社を置く株式会社丸範の企業情報。株式会社丸範は、精密加工部品の一貫受注生産を主力とし、航空機・鉄道車両の内装部品加工および組立を手掛ける。製造業 (機械・設備)、1978年設立、社会保険被保険者数23名。代表者 伊藤洋輔。役員1名。",
+    "url": "https://compalyze.co.jp/company/3390001001815",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内｜株式会社 丸範｜5軸マシニング・立型マシニング・ワイヤカ... — 会社概要 会社名 株式会社 丸範 所在地 山形県山形市十文字韮窪北3440 設立 昭和53年8月 事業内容 精密加工部品の一貫受注生産 航空、鉄道の内装品加工および組立 資本金 1,500万円 従業員数 21名 取締役会長 伊藤 隆 代表取締役社長 伊藤 洋輔 取引銀行 山形 ...",
+    "url": "http://maruhan-ind.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社丸範｜山形県山形市の切削会社｜カコウバ — 株式会社丸範の事業内容 精密加工部品の一貫受注生産 航空、鉄道の内装品加工および組立 株式会社丸範の分類 加工方法 切削 研削・研磨 組立・検査 ねじ 分野 航空・宇宙 鉄道車両 株式会社丸範の詳細情報 所在地 山形県山形市大字十文字字韮窪北3440番地 業種 金属部品 製造業界 設立 1978 年8 ...",
+    "url": "https://xtox.co.jp/kakouba/company/32e0a7886c/",
+    "pass": 3
+   },
+   {
+    "quote": "（株）丸範 | 山形県山形市 | 金属切削加工 - 山形マシニング旋盤.com株式会社丸範 | 加工会社ナビやまがた企業等情報データベース — Oct 24, 2023 · 5軸マシニングセンタを8台保有しており、三次元形状の加工や精密加工が可能で、協力会社様との連携により、加工から表面処理、塗装、組み立てまでの一貫生産が可能です。 その他単品加工もお客様のご要望にお応え致しますので、お気軽にお問合せください。 株式会社丸範の 概要 同社は精密加工部品の一貫受注生産を手がけています。航空機用座席部品の機械加工および組立、鉄道の内装品加工および組立を主力事業としています。航空・宇宙分野や鉄道分野の社会インフラを支える部品を提供しています。JIS Q 9100などの国際認定に基づく品質 ... 企業詳細情報／製造業 <<--クリックで拡大 最終更新：2025/07/15",
+    "url": "https://www.yamagata-mono.website/machining-3/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "航空・宇宙、鉄道車両向けの製品を手がけています",
+    "url": "https://xtox.co.jp/kakouba/company/32e0a7886c/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "精密加工部品の一貫受注生産 航空、鉄道の内装品加工および組立",
+    "url": "https://xtox.co.jp/kakouba/company/32e0a7886c/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "航空・宇宙、鉄道車両向けの製品を手がけています",
+    "url": "https://xtox.co.jp/kakouba/company/32e0a7886c/",
+    "pass": 3
+   },
+   {
+    "quote": "精密加工部品の一貫受注生産 航空、鉄道の内装品加工および組立",
+    "url": "https://xtox.co.jp/kakouba/company/32e0a7886c/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.maruhan-ind.co.jp",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://morpha.co.jp/work/precision/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pr.mono.ipros.com/maruto/product/detail/2000116930/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3d-moroto.com/prototype/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/3390001001815",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "http://maruhan-ind.co.jp/about/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://xtox.co.jp/kakouba/company/32e0a7886c/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mkgr.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marushinkk.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-maruman.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "丸範 取扱製品 試作 小ロット",
+   "results": [
+    "https://morpha.co.jp/work/precision/",
+    "https://pr.mono.ipros.com/maruto/product/detail/2000116930/",
+    "https://3d-moroto.com/prototype/",
+    "https://www.marubun.co.jp/products/use/small_lot_components/",
+    "http://www.maruhan-ind.co.jp/",
+    "https://www.maruhan-ind.co.jp/other-parts/",
+    "https://mono.ipros.com/company/detail/2044097/category/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "丸範 会社概要 事業内容",
+   "results": [
+    "https://compalyze.co.jp/company/3390001001815",
+    "http://maruhan-ind.co.jp/about/",
+    "https://xtox.co.jp/kakouba/company/32e0a7886c/",
+    "http://www.maruhan-ind.co.jp/",
+    "https://www.yamagata-mono.website/machining-3/",
+    "https://eigyo-mfg.com/service/navi/company/o6ei05ypGmRn",
+    "http://kigyou.ynet.or.jp/searchDetail.php?s=2477"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "丸範 お問い合わせ メール",
+   "results": [
+    "https://www.mkgr.jp/contact/",
+    "https://marushinkk.co.jp/contact/",
+    "https://www.e-maruman.co.jp/contact/",
+    "https://www.marubun.co.jp/contact/",
+    "https://marushin-gyoumu.com/pages/contact-us",
+    "https://g-marusen.jp/contact/",
+    "http://maruhan-ind.co.jp/inquiry/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 丸範",
+   "results": [
+    "https://note.com/1220_1120/n/n0c270eb4bf52",
+    "https://note.com/1220_1120/n/nac277729e686",
+    "https://note.com/slot_nike/n/ned35a6297343",
+    "https://note.com/crane5556/n/n70dec50475d6",
+    "https://note.com/suke_minpass/n/ne111cb547d1b",
+    "https://note.com/slot_bu_/n/n168bd226ec3b",
+    "https://note.com/pokoblog/n/n2ace0d28d5de"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 丸範",
+   "results": [
+    "https://x.com/MaruhanOfficial",
+    "https://x.com/maruhan_hino",
+    "https://x.com/MARUHANooyama",
+    "https://x.com/mitomaruhan",
+    "https://x.com/maruhan_sagami",
+    "https://x.com/maruhan_bukuro",
+    "https://x.com/ichiharaMARUHAN"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 丸範",
+   "results": [
+    "https://jp.linkedin.com/in/晃範様-丸山-0351aa8b",
+    "https://jp.linkedin.com/company/astroscale",
+    "https://www.linkedin.com/in/ramonanee",
+    "https://tw.linkedin.com/in/fabian-王鐘範-62758476",
+    "https://www.linkedin.com/",
+    "https://fr.linkedin.com/in/bruno-hohmann-5b08172",
+    "https://cn.linkedin.com/in/範-范-09488bba"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 丸範",
+   "results": [
+    "https://www.facebook.com/",
+    "https://www.facebook.com/people/丸開邦範/100046826952825/",
+    "https://www.facebook.com/people/丸目和範/100025315710331/",
+    "https://www.facebook.com/public/丸岡-範子/",
+    "https://www.facebook.com/p/丸山晃範-100001592300037/",
+    "https://www.facebook.com/matsuuramc/videos/株式会社丸範様は精密加工部品の一貫受注生産を行っており航空鉄道の内装品加工および組立を中心に事業を行うお客様です-同社は以前より人を増やさずに生産効率を上げるこ/1187415896430523/",
+    "https://www.facebook.com/100057153382047/posts/funxtron-範丸-f16-查詢-whatsapp-63448821-funxtron範丸-f-16-349鋁合金輕量三摺前後避震單車亮點carbon前後叉/1644462650802165/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "丸範 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/marunage_ceo",
+    "https://note.com/marunage_shacho",
+    "https://x.com/marunage_ceo",
+    "http://maruhan-ind.co.jp/about/",
+    "https://compalyze.co.jp/company/3390001001815",
+    "http://www.maruhan-ind.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "丸範 X 投稿",
+   "results": [
+    "https://x.com/marushin_0214",
+    "https://x.com/marusyamo/status/2078051189435113590",
+    "https://x.com/10komori",
+    "https://myfans.jp/posts/36af545f-13b2-4f9a-8255-02c3100be2eb",
+    "https://x.com/maruhan_namba",
+    "https://fantia.jp/fanclubs/2379/posts",
+    "https://maruchan.fanbox.cc/posts"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

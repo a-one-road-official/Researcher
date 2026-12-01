@@ -1,0 +1,1119 @@
+{
+ "name": "Armilla",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T07:38:00.244398+00:00",
+ "official_url": "http://www.armilla.ai",
+ "identified_by": "given",
+ "profile": {
+  "料金": [
+   {
+    "label": "料金プラン",
+    "value": "4 種類（無料プランあり）",
+    "url": "https://my-best.ai/ai-tools/armilla-ai/",
+    "pass": 3
+   },
+   {
+    "label": "料金",
+    "value": "無料プランあり（有料プランは月額59ドル〜）",
+    "url": "https://my-best.ai/ai-tools/armilla-ai/",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2020",
+    "url": "https://startupintros.com/orgs/armilla-ai",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "HQ",
+    "value": "Toronto, Canada",
+    "url": "https://startupintros.com/orgs/armilla-ai",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Affirmative AI liability coverage for companies that build and deploy AI, from predictive models to generative AI and agents. Armilla is a Lloyd's Coverholder and MGA.",
+    "url": "https://www.armilla.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Non-Breach Privacy & Data Leakage",
+    "url": "https://www.armilla.ai/",
+    "pass": 1
+   },
+   {
+    "quote": ": Damage to third-party property caused by an underperforming AI system.",
+    "url": "https://www.armilla.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "You sell AI products and services. Your customers want guarantees, and proof your AI risk is insured before they sign.",
+    "url": "https://www.armilla.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "You use AI in your products or operations, built in-house or bought. Your board and regulators want to know who pays when AI fails.",
+    "url": "https://www.armilla.ai/",
+    "pass": 1
+   },
+   {
+    "quote": ": Financial services, insurance, HR and hiring, telecommunications, retail and e-commerce, professional services, and software.",
+    "url": "https://www.armilla.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Our underwriters price AI risk from a technical review of each system, plus data from the Armilla AI Risk Hub.",
+    "url": "https://www.armilla.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise buyers now ask AI vendors for proof of insurance. You place the cover they ask for.",
+    "url": "https://www.armilla.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "A dedicated contact, training and co-marketing.",
+    "url": "https://www.armilla.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "A retailer's chatbot starts quoting a refund policy the retailer doesn't offer. Customers bring a class action for the promised refunds. The policy covers the settlement and agreed defense costs, above the deductible and within the limit.",
+    "url": "https://www.armilla.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "A lender's loan model misclassifies applicants after a shift in its input data. A partner bank claims losses from the approvals. The policy responds to the third-party claim.",
+    "url": "https://www.armilla.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "A procurement firm's AI agent, scheduled with an order-accuracy Model Metric, falls below it and places client orders with the wrong suppliers. Clients claim their extra costs, and the policy responds to those claims.",
+    "url": "https://www.armilla.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "“We needed absolute certain that our AI capability could process employee feedback accurately and without bias. Going through the Armilla process gave us the confidence to launch this capability across our customer base, knowing we were delivering a solution that truly serves our customers and their employees.”",
+    "url": "https://www.armilla.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "“At Chaucer, we’re delighted to partner with Armilla to bring this new innovative product to the market, helping to close an ever-increasing AI protection gap.”",
+    "url": "https://www.armilla.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Engaging Armilla AI to evaluate our generative AI support tool improved our confidence in the quality and safety of the service we provide to our customers. Trust is our priority and Armilla AI’s efforts help us ensure that our leading responsible AI frameworks are effective, comply with global standards and are ethically sound.\"",
+    "url": "https://www.armilla.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "help our customers identify, protect against, and respond to AI risks. Our technical underwriting, built on years of evaluating AI systems, lets us understand and price AI risk that others leave silent.",
+    "url": "https://www.armilla.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "Our underwriters price AI risk from a technical evaluation, governance documentation, plus litigation, incident and regulatory data from the Armilla AI Risk Hub.",
+    "url": "https://www.armilla.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "Those evaluations showed us where AI fails in production. We also saw how rarely existing insurance answered for those failures. Traditional policies were written before generative AI. Most are silent on AI failure modes, and some insurers have started adding AI exclusions.",
+    "url": "https://www.armilla.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "We built Armilla to insure those failures directly. In 2023 we joined Lloyd's Lab. In 2024 Armilla became the first Lloyd's Coverholder dedicated solely to AI liability insurance. In April 2025 we launched a standalone, affirmative AI liability policy. In January 2026 we raised limits to US$25 million.",
+    "url": "https://www.armilla.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "Our job is to make AI adoption insurable, so your company deploys AI with the protection your customers and board expect.",
+    "url": "https://www.armilla.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Product & Technology",
+    "url": "https://www.armilla.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "Armilla is a scaling, venture backed startup on a mission to enable enterprises to safely deploy cutting edge AI.",
+    "url": "https://www.armilla.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We graduated Y-Combinator and Lloyd’s Lab and were named to CBInsight's Insurtech 50 2026, FinTech Global's Insurtech100 and InsureTechConnect's Forward50, and are winners of the Responsible AI Institute’s award for most outstanding product.",
+    "url": "https://www.armilla.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "and provide consent to receive updates from our company, including the Armilla Review newsletter.",
+    "url": "https://www.armilla.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "A. 有料プランは Startupプラン（月額59ドル）、Businessプラン（月額229ドル）、Enterpriseプラン（個別見積もり） が用意されています",
+    "url": "https://my-best.ai/ai-tools/armilla-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Toggle the table of contents",
+    "url": "https://en.wikipedia.org/wiki/Armilla,_Granada",
+    "pass": 3
+   },
+   {
+    "quote": "km from the provincial capital's city centre. Armilla limits with the municipalities of",
+    "url": "https://en.wikipedia.org/wiki/Armilla,_Granada",
+    "pass": 3
+   },
+   {
+    "quote": "Green Twinning project",
+    "url": "https://en.wikipedia.org/wiki/Armilla,_Granada",
+    "pass": 3
+   },
+   {
+    "quote": "This article about a location in the province of Granada is a",
+    "url": "https://en.wikipedia.org/wiki/Armilla,_Granada",
+    "pass": 3
+   },
+   {
+    "quote": "Municipalities in the Province of Granada",
+    "url": "https://en.wikipedia.org/wiki/Armilla,_Granada",
+    "pass": 3
+   },
+   {
+    "quote": "Province of Granada geography stubs",
+    "url": "https://en.wikipedia.org/wiki/Armilla,_Granada",
+    "pass": 3
+   },
+   {
+    "quote": ", a non-profit organization.",
+    "url": "https://en.wikipedia.org/wiki/Armilla,_Granada",
+    "pass": 3
+   },
+   {
+    "quote": "Residual risk remains one of the biggest barriers to responsible artificial intelligence (AI) adoption. AI systems promise major efficiency and productivity gains, yet even small failures can lead to costly legal, financial, or reputational harm. For businesses, the challenge is not just how to adopt AI, but how to manage its risks.",
+    "url": "https://www.ivey.uwo.ca/lawrencecentre/research/2025/10/case-study-virtually-guaranteed-by-armilla-ai-market-solutions-for-responsible-ai/",
+    "pass": 3
+   },
+   {
+    "quote": ", developed by Nuria Teodorescu (MBA '25) and Romel Mostafa (Professor and LNC Director), explores how Toronto-based start-up",
+    "url": "https://www.ivey.uwo.ca/lawrencecentre/research/2025/10/case-study-virtually-guaranteed-by-armilla-ai-market-solutions-for-responsible-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "is building a market-driven approach to AI safety. Founded by Karthik Ramakrishnan, Armilla provides independent AI assurance—auditing models for reliability, fairness, and regulatory compliance, and is pioneering the use of AI warranties and insurance to protect organizations from AI-related failures.",
+    "url": "https://www.ivey.uwo.ca/lawrencecentre/research/2025/10/case-study-virtually-guaranteed-by-armilla-ai-market-solutions-for-responsible-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "The case follows Armilla’s strategic journey in a fast-moving and rapidly evolving market. With three offerings at different stages of maturity, Karthik must decide whether to focus on Armilla’s proven AI assurance product or invest in the emerging AI insurance market, or attempt to do both.",
+    "url": "https://www.ivey.uwo.ca/lawrencecentre/research/2025/10/case-study-virtually-guaranteed-by-armilla-ai-market-solutions-for-responsible-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "For instructors and practitioners, the case offers a timely teaching tool at the intersection of strategy, innovation, finance, and public policy. It highlights how market solutions can complement regulation, strengthen trust in AI systems, and advance responsible deployment across industries.",
+    "url": "https://www.ivey.uwo.ca/lawrencecentre/research/2025/10/case-study-virtually-guaranteed-by-armilla-ai-market-solutions-for-responsible-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Generous support from the Lawrence Family, Baran Family Foundation, the Canada Life Research Fund, and Power Corporation of Canada is gratefully acknowledged. This case was featured in the 2025 Scotiabank International Case Competition, which is presented by the",
+    "url": "https://www.ivey.uwo.ca/lawrencecentre/research/2025/10/case-study-virtually-guaranteed-by-armilla-ai-market-solutions-for-responsible-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Entrepreneurship, Strategy",
+    "url": "https://www.iveypublishing.ca/s/product/virtually-guaranteed-by-armilla-ai-market-solutions-for-responsible-ai/01tOF00000A1V5dYAF",
+    "pass": 3
+   },
+   {
+    "quote": "Discounted academic price",
+    "url": "https://www.iveypublishing.ca/s/product/virtually-guaranteed-by-armilla-ai-market-solutions-for-responsible-ai/01tOF00000A1V5dYAF",
+    "pass": 3
+   },
+   {
+    "quote": "This case is well-suited for use in courses focused on strategy, entrepreneurship, and technology management in undergraduate, master of science, and master of business administration programs. It also offers a valuable opportunity to explore financial modelling and valuation in emerging markets—making it a strong fit for finance, entrepreneurial finance, and innovation strategy courses.",
+    "url": "https://www.iveypublishing.ca/s/product/virtually-guaranteed-by-armilla-ai-market-solutions-for-responsible-ai/01tOF00000A1V5dYAF",
+    "pass": 3
+   },
+   {
+    "quote": "Assess the effectiveness of private-sector solutions, such as certification, assurance, and insurance in addressing gaps left by public regulation in AI adoption",
+    "url": "https://www.iveypublishing.ca/s/product/virtually-guaranteed-by-armilla-ai-market-solutions-for-responsible-ai/01tOF00000A1V5dYAF",
+    "pass": 3
+   },
+   {
+    "quote": "Develop strategic recommendations that consider trade-offs between product focus and portfolio diversification in a fast-evolving market landscape",
+    "url": "https://www.iveypublishing.ca/s/product/virtually-guaranteed-by-armilla-ai-market-solutions-for-responsible-ai/01tOF00000A1V5dYAF",
+    "pass": 3
+   },
+   {
+    "quote": "Armilla: Armilla Guaranteed - AI Product Verification and Guarantee - GOV.UK",
+    "url": "https://www.gov.uk/ai-assurance-techniques/armilla-armilla-guaranteed-ai-product-verification-and-guarantee",
+    "pass": 3
+   },
+   {
+    "quote": "Armilla: Armilla Guaranteed - AI Product Verification and Guarantee",
+    "url": "https://www.gov.uk/ai-assurance-techniques/armilla-armilla-guaranteed-ai-product-verification-and-guarantee",
+    "pass": 3
+   },
+   {
+    "quote": "Natural language processing and generation",
+    "url": "https://www.gov.uk/ai-assurance-techniques/armilla-armilla-guaranteed-ai-product-verification-and-guarantee",
+    "pass": 3
+   },
+   {
+    "quote": "Professional, Scientific & Professional Activities (SIC Code Section M)",
+    "url": "https://www.gov.uk/ai-assurance-techniques/armilla-armilla-guaranteed-ai-product-verification-and-guarantee",
+    "pass": 3
+   },
+   {
+    "quote": "Appropriate transparency and explainability",
+    "url": "https://www.gov.uk/ai-assurance-techniques/armilla-armilla-guaranteed-ai-product-verification-and-guarantee",
+    "pass": 3
+   },
+   {
+    "quote": "Assurance Technique Approach:",
+    "url": "https://www.gov.uk/ai-assurance-techniques/armilla-armilla-guaranteed-ai-product-verification-and-guarantee",
+    "pass": 3
+   },
+   {
+    "quote": "How this technique applies to the AI White Paper Regulatory Principles",
+    "url": "https://www.gov.uk/ai-assurance-techniques/armilla-armilla-guaranteed-ai-product-verification-and-guarantee",
+    "pass": 3
+   },
+   {
+    "quote": "More information on the AI White Paper Regulatory Principles.",
+    "url": "https://www.gov.uk/ai-assurance-techniques/armilla-armilla-guaranteed-ai-product-verification-and-guarantee",
+    "pass": 3
+   },
+   {
+    "quote": "Prior to providing a warranty on a customer AI solution, Armilla conducts a holistic evaluation and verification of the following dimensions that are critical to assuring and, ultimately guaranteeing, product performance.",
+    "url": "https://www.gov.uk/ai-assurance-techniques/armilla-armilla-guaranteed-ai-product-verification-and-guarantee",
+    "pass": 3
+   },
+   {
+    "quote": "Robustness testing is critical to ensuring that an AI model can be relied upon to produce accurate and reliable results in a variety of real-world scenarios, or that it is not overly sensitive to small variations or errors in the input data. Some of the approaches we have employed to evaluate robustness include looking at:",
+    "url": "https://www.gov.uk/ai-assurance-techniques/armilla-armilla-guaranteed-ai-product-verification-and-guarantee",
+    "pass": 3
+   },
+   {
+    "quote": "Appropriate Transparency & Explainability",
+    "url": "https://www.gov.uk/ai-assurance-techniques/armilla-armilla-guaranteed-ai-product-verification-and-guarantee",
+    "pass": 3
+   },
+   {
+    "quote": "We rely on a variety of techniques and approaches to evaluate and increase the transparency and explainability of machine learning models, including techniques such as feature importance analysis, visualisation tools, and model interpretability algorithms:",
+    "url": "https://www.gov.uk/ai-assurance-techniques/armilla-armilla-guaranteed-ai-product-verification-and-guarantee",
+    "pass": 3
+   },
+   {
+    "quote": ": A Partial Dependence Plot (PDP) is a visualisation that shows the impact of a feature on the predicted outcome. It shows the dependence between the target response and a set of input features of interest, marginalising the values of all other input features. It can be used to analyse the interaction between the target response and a set of input features.",
+    "url": "https://www.gov.uk/ai-assurance-techniques/armilla-armilla-guaranteed-ai-product-verification-and-guarantee",
+    "pass": 3
+   },
+   {
+    "quote": ": We use a variety of sensitivity analysis approaches (including SOBOL, FAST and RBD FAST). These global sensitivity analyses work within a probabilistic framework, decomposing the variance of the output of a model or system into fractions which can be attributed to inputs or sets of inputs. These methods are often used to identify key parameters that drive model output.",
+    "url": "https://www.gov.uk/ai-assurance-techniques/armilla-armilla-guaranteed-ai-product-verification-and-guarantee",
+    "pass": 3
+   },
+   {
+    "quote": "Fingerprint comparability",
+    "url": "https://www.gov.uk/ai-assurance-techniques/armilla-armilla-guaranteed-ai-product-verification-and-guarantee",
+    "pass": 3
+   },
+   {
+    "quote": ": An approach to reverse-engineer the model into an inherently explainable model. Simpler models are more successfully reverse-engineered, and regions, where the models disagree, correspond to risk in complexity corresponding to the lack of understanding of those regions.",
+    "url": "https://www.gov.uk/ai-assurance-techniques/armilla-armilla-guaranteed-ai-product-verification-and-guarantee",
+    "pass": 3
+   },
+   {
+    "quote": "Fingerprint complexity analysis",
+    "url": "https://www.gov.uk/ai-assurance-techniques/armilla-armilla-guaranteed-ai-product-verification-and-guarantee",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": ": Damage to third-party property caused by an underperforming AI system.",
+    "url": "https://www.armilla.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study - Virtually Guaranteed by Armilla AI: Market Solutions for Responsible AI | Lawrence National Centre for Policy and Management",
+    "url": "https://www.ivey.uwo.ca/lawrencecentre/research/2025/10/case-study-virtually-guaranteed-by-armilla-ai-market-solutions-for-responsible-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study - Virtually Guaranteed by Armilla AI: Market Solutions for Responsible AI",
+    "url": "https://www.ivey.uwo.ca/lawrencecentre/research/2025/10/case-study-virtually-guaranteed-by-armilla-ai-market-solutions-for-responsible-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Virtually Guaranteed by Armilla AI: Market Solutions for Responsible AI (English version) | Ivey Publishing",
+    "url": "https://www.iveypublishing.ca/s/product/virtually-guaranteed-by-armilla-ai-market-solutions-for-responsible-ai/01tOF00000A1V5dYAF",
+    "pass": 3
+   },
+   {
+    "quote": "Case study from Armilla.",
+    "url": "https://www.gov.uk/ai-assurance-techniques/armilla-armilla-guaranteed-ai-product-verification-and-guarantee",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing (SIC Code Section C)",
+    "url": "https://www.gov.uk/ai-assurance-techniques/armilla-armilla-guaranteed-ai-product-verification-and-guarantee",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "The traditional insurance policies most companies carry were written before generative AI. They are silent on AI failure modes, and some insurers have started adding AI exclusions. Armilla names those failure modes in a standalone policy, so you can deploy AI with coverage in writing.",
+    "url": "https://www.armilla.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "How MKIII backed its loan model's accuracy with a performance warranty insured through Armilla's CLIP, giving lenders a guarantee they can contract on.",
+    "url": "https://www.armilla.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "“We needed absolute certain that our AI capability could process employee feedback accurately and without bias. Going through the Armilla process gave us the confidence to launch this capability across our customer base, knowing we were delivering a solution that truly serves our customers and their employees.”",
+    "url": "https://www.armilla.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Alpujarra de la Sierra",
+    "url": "https://en.wikipedia.org/wiki/Armilla,_Granada",
+    "pass": 3
+   },
+   {
+    "quote": "Residual risk remains one of the biggest barriers to responsible artificial intelligence (AI) adoption. AI systems promise major efficiency and productivity gains, yet even small failures can lead to costly legal, financial, or reputational harm. For businesses, the challenge is not just how to adopt AI, but how to manage its risks.",
+    "url": "https://www.ivey.uwo.ca/lawrencecentre/research/2025/10/case-study-virtually-guaranteed-by-armilla-ai-market-solutions-for-responsible-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "is building a market-driven approach to AI safety. Founded by Karthik Ramakrishnan, Armilla provides independent AI assurance—auditing models for reliability, fairness, and regulatory compliance, and is pioneering the use of AI warranties and insurance to protect organizations from AI-related failures.",
+    "url": "https://www.ivey.uwo.ca/lawrencecentre/research/2025/10/case-study-virtually-guaranteed-by-armilla-ai-market-solutions-for-responsible-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Prior to providing a warranty on a customer AI solution, Armilla conducts a holistic evaluation and verification of the following dimensions that are critical to assuring and, ultimately guaranteeing, product performance.",
+    "url": "https://www.gov.uk/ai-assurance-techniques/armilla-armilla-guaranteed-ai-product-verification-and-guarantee",
+    "pass": 3
+   },
+   {
+    "quote": "Our AI warranty, which is an insurance-backed performance guarantee on the quality and reliability of the AI solution, has proven to be a powerful quality assurance and risk mitigation tool for both vendors of AI solutions and enterprises that procure them.",
+    "url": "https://www.gov.uk/ai-assurance-techniques/armilla-armilla-guaranteed-ai-product-verification-and-guarantee",
+    "pass": 3
+   },
+   {
+    "quote": "Lock in revenue and secure long-term customer relationships",
+    "url": "https://www.gov.uk/ai-assurance-techniques/armilla-armilla-guaranteed-ai-product-verification-and-guarantee",
+    "pass": 3
+   },
+   {
+    "quote": "Armilla Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/armilla-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Armilla",
+    "url": "https://prospeo.io/c/armilla-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/armilla-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/armilla-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/armilla-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Armilla?",
+    "url": "https://prospeo.io/c/armilla-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Armilla generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/armilla-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/armilla-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/armilla-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Armilla have?",
+    "url": "https://prospeo.io/c/armilla-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/armilla-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Third-Party AI Assessment & Warranty:",
+    "url": "https://startupintros.com/orgs/armilla-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Armilla AI uniquely combines rigorous AI model evaluation with warranty-backed assurances, providing clients with guarantees on model KPIs and performance.",
+    "url": "https://startupintros.com/orgs/armilla-ai",
+    "pass": 3
+   },
+   {
+    "quote": "trustworthy AI through independent verification and insurance-backed warranties",
+    "url": "https://startupintros.com/orgs/armilla-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Armilla AI Revenue 2024: $800K Est.",
+    "url": "https://getlatka.com/companies/armilla.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Armilla AI has not published its revenue. GetLatka estimates it at about $800K a year (June 2024).",
+    "url": "https://getlatka.com/companies/armilla.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Armilla AI CEO, founders & employees",
+    "url": "https://getlatka.com/companies/armilla.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Dan Adamson founded Armilla AI in 2020 and runs it as CEO. Armilla AI had 20 employees (December 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/armilla.ai",
+    "pass": 3
+   },
+   {
+    "quote": "What is Armilla AI's revenue?",
+    "url": "https://getlatka.com/companies/armilla.ai",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Armilla AI's revenue at about",
+    "url": "https://getlatka.com/companies/armilla.ai",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Armilla AI have?",
+    "url": "https://getlatka.com/companies/armilla.ai",
+    "pass": 3
+   },
+   {
+    "quote": "employees in December 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/armilla.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/armilla.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/armilla.ai",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Talk to our underwriting team about appetite, limits and submissions. Building or deploying AI yourself? Ask your broker to contact us or ask us to connect you with an appointed broker.",
+    "url": "https://www.armilla.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Talk to our underwriting team about appetite, limits and submissions. Building or deploying AI yourself? Ask your broker to contact us or ask us to connect you with an appointed broker.",
+    "url": "https://www.armilla.ai/company",
+    "pass": 1
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/armilla-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "AIツールの情報を、日本のユーザーに向けて紹介しませんか",
+    "url": "https://my-best.ai/ai-tools/armilla-ai/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Armilla AIとは｜料金・機能・評判｜MY-BEST.AI — Oct 18, 2026 · Armillaは自律行動AIエージェント専用のセキュリティ管理ツールです。 主にAIエージェント開発・運用チーム、自動業務処理AIを導入する企業に向いています。 料金プラン・使い方・メリット/デメリット・評判・代替ツールまで本記事で徹底解説します。",
+    "url": "https://my-best.ai/ai-tools/armilla-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Armilla AI | Purpose-Built AI Liability Insurance — Going through the Armilla process gave us the confidence to launch this capability across our customer base, knowing we were delivering a solution that truly serves our customers and their employees.”",
+    "url": "https://www.armilla.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Armilla AI：AIモデル評価とガバナンスで業界をリードするカナダの注... — Dec 23, 2024 · Armilla AIは、AIモデルのリスク評価および保証を専門とするカナダのAIスタートアップ企業です。 2020年に設立され、AIモデルの性能、公平性、堅牢性を独立して検証し、企業がAIソリューションを安全に導入できるよう支援しています。",
+    "url": "https://generative-ai.co.jp/usecase/ai-startup-usecase-armilla-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Armilla, Granada - Wikipedia — Armilla is a municipality of Spain located in the province of Granada, in the autonomous community of Andalusia. It lies on the Vega de Granada, 4 km from the provincial capital's city centre.",
+    "url": "https://en.wikipedia.org/wiki/Armilla,_Granada",
+    "pass": 3
+   },
+   {
+    "quote": "Armilla AI | Purpose-Built AI Liability Insurance — Affirmative AI liability insurance for companies building and deploying AI. Limits up to US$25M aggregate per insured. Armilla AI, Lloyd's coverholder.",
+    "url": "https://www.armilla.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "THE 5 BEST Japanese Restaurants in Armilla (Updated 2026) — Best Japanese Restaurants in Armilla, Province of Granada: Find Tripadvisor traveller reviews of Armilla Japanese restaurants and search by price, location, and more.",
+    "url": "https://www.tripadvisor.com/Restaurants-g1989939-c27-Armilla_Province_of_Granada_Andalucia.html",
+    "pass": 3
+   },
+   {
+    "quote": "armilla translation — English-Japanese dictionary — Understand the exact meaning of \"armilla\" and learn how to use it correctly in any context. Examples come from millions of authentic texts: movie dialogues, news articles, official documents, and more.",
+    "url": "https://dictionary.reverso.net/english-japanese/armilla",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study - Virtually Guaranteed by Armilla AI: Market ... — Oct 14, 2025 · The case follows Armilla’s strategic journey in a fast-moving and rapidly evolving market. With three offerings at different stages of maturity, Karthik must decide whether to focus on Armilla’s proven AI assurance product or invest in the emerging AI insurance market, or attempt to do both.",
+    "url": "https://www.ivey.uwo.ca/lawrencecentre/research/2025/10/case-study-virtually-guaranteed-by-armilla-ai-market-solutions-for-responsible-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Virtually Guaranteed by Armilla AI: Market ... — Oct 14, 2025 · Should Armilla focus on a single product line or continue pursuing multiple offerings? As he prepared for a major investor meeting, Ramakrishnan had to decide how best to scale the business while navigating complex regulatory and market dynamics.",
+    "url": "https://www.iveypublishing.ca/s/product/virtually-guaranteed-by-armilla-ai-market-solutions-for-responsible-ai/01tOF00000A1V5dYAF",
+    "pass": 3
+   },
+   {
+    "quote": "Armilla: Armilla Guaranteed - AI Product Verification and ...Virtually Guaranteed by Armilla AI: Market Solutions for ...Armilla AI | Purpose-Built AI Liability InsuranceWSJ Features Armilla AI & AI Insurance Giants | VSCArmilla AI Completes Bilingual, Third-Party Evaluation of ... — Armilla Guaranteed, Armilla’s warranty for AI-powered products, empowers enterprises to assure the quality and reli",
+    "url": "https://www.gov.uk/ai-assurance-techniques/armilla-armilla-guaranteed-ai-product-verification-and-guarantee",
+    "pass": 3
+   },
+   {
+    "quote": "Virtually Guaranteed by Armilla AI: Market Solutions for ... — Oct 14, 2025 · Abstract On January 6, 2025, Karthik Ramakrishnan, founder and chief executive officer of Armilla AI (Armilla), a Toronto-based start-up offering AI assurance, warranties, and insurance, faced a critical strategic decision.",
+    "url": "https://www.thecasecentre.org/products/view?id=210619",
+    "pass": 3
+   },
+   {
+    "quote": "Armilla Revenue, Funding & Valuation - prospeo.io — Armilla Partners LLC, is a leading Alternative Investment Strategy & Risk Advisory firm based in California. The firm is focused on providing services to institutional investors and fund managers.",
+    "url": "https://prospeo.io/c/armilla-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Armilla AI 2026 Company Profile: Valuation, Funding ...Armilla AI: Funding, Team & Investors | Startup IntrosArmilla AI Revenue 2024: $800K Est. ARR (Bootstrapped)Armilla AI – Strategic Position & Company Metrics – 2026Armilla AI Profile 2026: Financials, AI Strategy & ComparisonArmilla AI - 2026 Company Profile, Team, Funding ... - Tracxn — Information on valuation, funding, cap tables, investors",
+    "url": "https://pitchbook.com/profiles/company/455128-12",
+    "pass": 3
+   },
+   {
+    "quote": "Armilla AI: Funding, Team & Investors | Startup Intros — Jul 13, 2026 · Operating with a dedicated team of 14 employees, the firm generates under $5 million in annual revenue through its business-to-business software and warranty premiums. The organization has raised $6 million CAD in total venture funding, including a seed round backed by Mistral Venture Partners, Y Combinator, and Yoshua Bengio.",
+    "url": "https://startupintros.com/orgs/armilla-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Armilla AI Revenue 2024: $800K Est. ARR (Bootstrapped) — Aug 10, 2026 · Armilla AI 2024 estimated revenue: $800K ARR. Bootstrapped (no outside funding). 20 employees. Industry: Other Analytics Software Updated Aug 10, 2026.",
+    "url": "https://getlatka.com/companies/armilla.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Armilla AI – Strategic Position & Company Metrics – 2026 — Armilla AI Revenue & Valuation An estimated $1.8M in revenue is attributed to Armilla AI each year. The company’s workforce productivity is estimated at $96K in annual revenue per employee. Funding raised by Armilla AI over the years amounts to $5M.",
+    "url": "https://compworth.com/company/armilla-ai",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Adverse impact is defined as “a selection rate for any race, sex or ethnic group which is less than four-fifths of the rate for the group with the highest will generally be regarded by the Federal enforcement agencies as evidence of adverse impact.”",
+    "url": "https://www.gov.uk/ai-assurance-techniques/armilla-armilla-guaranteed-ai-product-verification-and-guarantee",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Ayto. Armilla (@AytoArmilla) / Posts / X El Ayuntamiento de Armilla te invita a seguir en directo el partido de la final nacional del play-off de ascenso del @ArenasOficial en Ibiza a través de una gran pantalla que se instalará en el Complejo Deportivo Rafael Machado Villar.",
+    "url": "https://x.com/AytoArmilla",
+    "pass": 3
+   },
+   {
+    "quote": "Arenas Armilla CyD (@ArenasOficial) / X Cuenta oficial Arenas de Armilla Cultura y Deporte | Tercera RFEF Grupo 9 | #SomosArenas desde 1931 📩 prensaarenasdearmilla@gmail.com",
+    "url": "https://x.com/ArenasOficial",
+    "pass": 3
+   },
+   {
+    "quote": "Diario infoCiudad Armilla (@InfoCiudadMetro) / X Diario informativo Independiente InfoCiudad Armilla - Noticias y actualidad de última hora en la Ciudad de #Armilla / #Granada",
+    "url": "https://x.com/InfoCiudadMetro",
+    "pass": 3
+   },
+   {
+    "quote": "Ayto Armilla (@ArmillaAyto) / X Ayto Armilla’s posts @ArmillaAyto hasn’t posted When they do, their posts will show up here.",
+    "url": "https://x.com/ArmillaAyto",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Armilla AI - LinkedIn Armilla AI is a Lloyd’s Coverholder and MGA providing purpose-built AI liability insurance and AI software performance warranties for generative AI and AI agents.",
+    "url": "https://www.linkedin.com/company/armilla-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Armilla - LinkedIn Armilla Partners LLC, is a leading Alternative Investment Strategy & Risk Advisory firm based in California. The firm is focused on providing services to institutional investors and fund managers.",
+    "url": "https://www.linkedin.com/company/armilla-partners",
+    "pass": 3
+   },
+   {
+    "quote": "Philip Dawson - Founding team @ Armilla AI (YC W22) | OECD ...Lance Heron - CEO at Armilla Tech Ltd | LinkedInJoseph Armilla - SGV & Co. | LinkedInVicky Armilla - Synergeia Foundation, Inc. | LinkedInNicolas Armilla - Global CTO of Digital Workplace at ... Philip Dawson is Head of Distribution at Armilla AI, an MGA backed by Lloyd’s and a leading provider of AI insurance. Philip is a recognized ex",
+    "url": "https://ca.linkedin.com/in/philip-dawson-5972abb",
+    "pass": 3
+   },
+   {
+    "quote": "Lance Heron - CEO at Armilla Tech Ltd | LinkedInJoseph Armilla - SGV & Co. | LinkedInVicky Armilla - Synergeia Foundation, Inc. | LinkedInNicolas Armilla - Global CTO of Digital Workplace at ... CEO at Armilla Tech Ltd · Since becoming seriously injured in an accident. Lance has coached American football around the world. Lance had a dream of a new sports technology wearable, which has... Karanasa",
+    "url": "https://ca.linkedin.com/in/lance-heron-314a4541",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Armilla Tech - FacebookArmilla Profiles - FacebookFeria de Muestras Armilla - Granada (FERMASA) - FacebookArmilla Jewellery | Somerset West - FacebookLibrería Papelería Búhos | Armilla - FacebookPolicía Local de Armilla - FacebookEl Pescaito de Armilla - Facebook Jun 30, 2026 · Play on the wrist. 🏈 The Armilla wrist receiver doesn't care about the weather, the score, or the pressure. It delivers t",
+    "url": "https://www.facebook.com/ArmillaTech/",
+    "pass": 3
+   },
+   {
+    "quote": "Armilla Profiles - Facebook View the profiles of people named Armilla. Join Facebook to connect with Armilla and others you may know. Facebook gives people the power to share and...",
+    "url": "https://www.facebook.com/public/Armilla/",
+    "pass": 3
+   },
+   {
+    "quote": "Feria de Muestras Armilla - Granada (FERMASA) - FacebookArmilla Jewellery | Somerset West - FacebookLibrería Papelería Búhos | Armilla - FacebookPolicía Local de Armilla - FacebookEl Pescaito de Armilla - Facebook Nov 20, 2026 · El primer fin de semana de NOVIEMBRE celebramos en Feria de Muestras Armilla - Granada (FERMASA) Belmoda, Salón Andaluz de la Boda y la Comunión. May 27, 2025 · Armilla Je",
+    "url": "https://www.facebook.com/fermasa.armilla/",
+    "pass": 3
+   },
+   {
+    "quote": "Armilla Jewellery | Somerset West - Facebook May 27, 2025 · Armilla Jewellery, Somerset West. 349 likes. Ethical jewellery for women with a sense of adventure. Something special about Africa touches the soul......",
+    "url": "https://www.facebook.com/armillajewellery2019/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.armilla.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.armilla.ai/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.armilla.ai/careers",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://my-best.ai/ai-tools/armilla-ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://generative-ai.co.jp/usecase/ai-startup-usecase-armilla-ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kuhl-japan.com/vrarvablog/104475/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Andy_Serkis",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wilmarjapan.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.umamill.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.anthropic.com/news/opening-our-tokyo-office",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/Ariola_Japan",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Armilla,_Granada",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tripadvisor.com/Restaurants-g1989939-c27-Armilla_Province_of_Granada_Andalucia.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ivey.uwo.ca/lawrencecentre/research/2025/10/case-study-virtually-guaranteed-by-armilla-ai-market-solutions-for-responsible-ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iveypublishing.ca/s/product/virtually-guaranteed-by-armilla-ai-market-solutions-for-responsible-ai/01tOF00000A1V5dYAF",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.gov.uk/ai-assurance-techniques/armilla-armilla-guaranteed-ai-product-verification-and-guarantee",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecasecentre.org/products/view?id=210619",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.t-mobile.com/business/partner-recruitment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/armilla-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/455128-12",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://startupintros.com/orgs/armilla-ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/armilla.ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/AytoArmilla",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ArenasOficial",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/InfoCiudadMetro",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ArmillaAyto",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/armilla-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/armilla-partners",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/in/philip-dawson-5972abb",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/in/lance-heron-314a4541",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ArmillaTech/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/public/Armilla/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fermasa.armilla/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/armillajewellery2019/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AytoArmilla",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Armilla 日本 導入",
+   "results": [
+    "https://my-best.ai/ai-tools/armilla-ai/",
+    "https://www.armilla.ai/",
+    "https://generative-ai.co.jp/usecase/ai-startup-usecase-armilla-ai/",
+    "https://kuhl-japan.com/vrarvablog/104475/",
+    "https://newsdig.tbs.co.jp/articles/-/3006298",
+    "https://ai-work-lab-jp.com/palantir-technologies-japan-defense-sompo-2026/",
+    "https://car.watch.impress.co.jp/docs/news/2153280.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Armilla 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Andy_Serkis",
+    "https://www.wilmarjapan.com/",
+    "https://www.umamill.jp/",
+    "https://www.anthropic.com/news/opening-our-tokyo-office",
+    "https://www.millerjapan.com/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://westarpos.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Armilla Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Ariola_Japan",
+    "https://en.wikipedia.org/wiki/Armilla,_Granada",
+    "https://www.armilla.ai/",
+    "https://www.tripadvisor.com/Restaurants-g1989939-c27-Armilla_Province_of_Granada_Andalucia.html",
+    "https://dictionary.reverso.net/english-japanese/armilla",
+    "https://japanese-names.info/my-name-in-japanese/first-name/armilla/",
+    "https://www.armillapartners.com/",
+    "https://www.ancient-symbols.com/japanese/list-of-all-symbols/armilla-symbol"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Armilla manufacturing customer case study",
+   "results": [
+    "https://www.ivey.uwo.ca/lawrencecentre/research/2025/10/case-study-virtually-guaranteed-by-armilla-ai-market-solutions-for-responsible-ai/",
+    "https://www.iveypublishing.ca/s/product/virtually-guaranteed-by-armilla-ai-market-solutions-for-responsible-ai/01tOF00000A1V5dYAF",
+    "https://www.gov.uk/ai-assurance-techniques/armilla-armilla-guaranteed-ai-product-verification-and-guarantee",
+    "https://www.thecasecentre.org/products/view?id=210619",
+    "https://www.armilla.ai/",
+    "https://vsc.co/case-study/armilla",
+    "https://www.armilla.ai/resources/armilla-ai-completes-bilingual-third-party-evaluation-of-telus-generative-ai-customer-service-application"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Armilla white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://support.spotify.com/us/creators/article/spotify-partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Armilla founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/armilla-revenue",
+    "https://pitchbook.com/profiles/company/455128-12",
+    "https://startupintros.com/orgs/armilla-ai",
+    "https://getlatka.com/companies/armilla.ai",
+    "https://compworth.com/company/armilla-ai",
+    "https://dexteragent.ai/companies/armilla-ai-1771598674",
+    "https://tracxn.com/d/companies/armillaai/__1gBc2zEoJFKkZwFjZ_Cx2KQlgExrhFH-slb2UkdFUKU"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Armilla",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/diparururun",
+    "https://note.com/winracingclub",
+    "https://note.com/processon2025/n/n7e0c3ced2828",
+    "https://note.com/yasaitokudamono_/n/n55d5f026f21a",
+    "https://note.com/suzukan01/n/n03dd42e7794c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Armilla",
+   "results": [
+    "https://x.com/AytoArmilla",
+    "https://x.com/ArenasOficial",
+    "https://x.com/InfoCiudadMetro",
+    "https://x.com/ArmillaAyto",
+    "https://x.com/armillacb",
+    "https://x.com/de_armilla",
+    "https://x.com/ArenasOficial/status/2127387336212201857"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Armilla",
+   "results": [
+    "https://www.linkedin.com/company/armilla-ai",
+    "https://www.linkedin.com/company/armilla-partners",
+    "https://ca.linkedin.com/in/philip-dawson-5972abb",
+    "https://ca.linkedin.com/in/lance-heron-314a4541",
+    "https://ph.linkedin.com/in/joseph-armilla-419888339",
+    "https://ph.linkedin.com/in/vicky-armilla-a75b942b",
+    "https://es.linkedin.com/in/nicolasarmilla"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Armilla",
+   "results": [
+    "https://www.facebook.com/ArmillaTech/",
+    "https://www.facebook.com/public/Armilla/",
+    "https://www.facebook.com/fermasa.armilla/",
+    "https://www.facebook.com/armillajewellery2019/",
+    "https://www.facebook.com/p/Librería-Papelería-Búhos-100063665553982/",
+    "https://www.facebook.com/policiaarmilla/",
+    "https://www.facebook.com/elpescaitodearmilla/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Armilla note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/armyshacho/",
+    "https://plus-note.jp/message.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Armilla X 投稿",
+   "results": [
+    "https://www.instagram.com/armilla.x/",
+    "https://www.instagram.com/armilla_x/",
+    "https://x.com/AytoArmilla",
+    "https://www.instagram.com/x.armilla/",
+    "https://www.instagram.com/armillaaurea.x/",
+    "https://x.com/ArenasOficial/status/2127387336212201857",
+    "https://x.com/thegirlidol"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部35頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部35頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部35頁・検索12回）"
+ }
+}

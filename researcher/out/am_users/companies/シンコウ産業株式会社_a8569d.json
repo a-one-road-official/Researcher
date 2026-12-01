@@ -1,0 +1,454 @@
+{
+ "name": "シンコウ産業株式会社",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T07:50:25.270637+00:00",
+ "official_url": "http://www.shinkou-inds.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "茨城県龍ヶ崎市寺後3523-1 [地図] 電話：0297-62-9920 FAX：0297-62-7701",
+    "url": "http://www.shinkou-inds.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "関連会社",
+    "value": "シンコウ産業（有） 新潟県新発田市下中82－7 [地図] 電話：0254-22-1830 FAX：0254-22-1961",
+    "url": "http://www.shinkou-inds.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "66名",
+    "url": "http://www.shinkou-inds.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "各種ワイヤーハーネス加工 ケーブル/電線加工",
+    "url": "http://www.shinkou-inds.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "佐武　弘道",
+    "url": "http://www.shinkou-inds.co.jp/company",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "大量ロットはもちろん、少量多品種にも対応",
+    "url": "http://www.shinkou-inds.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、受注生産品や在庫が切れている部品を調達する場合は１か月から数か月も調達に要します",
+    "url": "http://www.shinkou-inds.co.jp/about-delivery-date",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "創業以来40年以上にわたり、医療、産業機械、車両、住宅設備など様々な分野にワイヤーハーネスを供給しています",
+    "url": "http://www.shinkou-inds.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "各種機器に動力となる電力と、機器制御のための電気信号を伝達する役割を持ち、自動車や様々な機械装置に組み込まれています",
+    "url": "http://www.shinkou-inds.co.jp/about-wireharness",
+    "pass": 1
+   },
+   {
+    "quote": "自動車はワイヤーハーネスの使用事例として最も代表的です",
+    "url": "http://www.shinkou-inds.co.jp/where-to-use",
+    "pass": 1
+   },
+   {
+    "quote": "自動車に関わる情報伝達や制御にはワイヤーハーネスを通じた電気信号や電力の伝達が利用されています",
+    "url": "http://www.shinkou-inds.co.jp/where-to-use",
+    "pass": 1
+   },
+   {
+    "quote": "自動車用のワイヤーハーネスは運転の指示を出す運転席、主要動力であるエンジン部付近に密集し、自動車全体に張り巡らされています",
+    "url": "http://www.shinkou-inds.co.jp/where-to-use",
+    "pass": 1
+   },
+   {
+    "quote": "なお、自動車というと日常で見かける乗用車や輸送トラックを連想しますが、フォークリフトや建設用自動車など幅広く自動車は存在しており、 ワイヤーハーネスは各種自動車に使用されています",
+    "url": "http://www.shinkou-inds.co.jp/where-to-use",
+    "pass": 1
+   },
+   {
+    "quote": "２：医療機器",
+    "url": "http://www.shinkou-inds.co.jp/where-to-use",
+    "pass": 1
+   },
+   {
+    "quote": "MRI、CT、X線装置、超音波診断装置など大型～中型の医療器械から血圧計など小型の医療器械の内部にもワイヤーハーネスが利用されています",
+    "url": "http://www.shinkou-inds.co.jp/where-to-use",
+    "pass": 1
+   },
+   {
+    "quote": "自動車に比べるとワイヤーハーネス単体としての複雑さは低下しますが、数十から百回路程度の複雑なワイヤーハーネスから、単一から数十回路の単純ワイヤーハーネスまで幅広い種類のワイヤーハーネスが使用されています",
+    "url": "http://www.shinkou-inds.co.jp/where-to-use",
+    "pass": 1
+   },
+   {
+    "quote": "大型ライン生産設備の製造には医療機器と同様に幅広い種類のワイヤーハーネスを使用しますが、製造ラインが長く且つ大きく可動する部分が多いため十メートルを超える長いワイヤーハーネスも多数使用します",
+    "url": "http://www.shinkou-inds.co.jp/where-to-use",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器や生産設備に比べて単純で短いワイヤーハーネスが使用されます",
+    "url": "http://www.shinkou-inds.co.jp/where-to-use",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お見積もり・お問い合わせはお気軽にどうぞ！なお、同業の方からの資材に関するお問い合わせには、お答えできない場合もございます",
+    "url": "http://www.shinkou-inds.co.jp/",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "電線、コネクタ、その他部品の組み合わせにより多種多様な製品がございます",
+    "url": "http://www.shinkou-inds.co.jp/works",
+    "pass": 1
+   },
+   {
+    "quote": "家電など電化製品の各種部品を生産する自動生産設備にワイヤーハーネスが使用されています",
+    "url": "http://www.shinkou-inds.co.jp/where-to-use",
+    "pass": 1
+   },
+   {
+    "quote": "出荷するためには製品を梱包しなければなりません",
+    "url": "http://www.shinkou-inds.co.jp/about-delivery-date",
+    "pass": 1
+   },
+   {
+    "quote": "製品の梱包に要する時間は製造に要する時間に比較して短いため、製造に要する時間よりも納期への影響は少なくなります",
+    "url": "http://www.shinkou-inds.co.jp/about-delivery-date",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "AWG（エーダブリュージー）とはAmerican Wire Gaugeの略で電線導体部分の直径の大きさを表すUL規格です",
+    "url": "http://www.shinkou-inds.co.jp/about-the-size",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社情報 — ワイヤーハーネスなら茨城県のシンコウ産業 — (株)日立テクノロジーアンドサービス (株)日立ハイテクマニファクチャ＆サービス 富士電業 (株) (株)フジデン (株)フルハートジャパン 水木電機工業 (株) (株)諸岡 山十産業 (株) ユニアデックス (株) 三菱ロジスネクスト (株) 利高工業 (株) AIメカテック (株) etc.",
+    "url": "http://www.shinkou-inds.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "問い合わせフォーム — ワイヤーハーネスなら茨城県のシンコウ産業 — シンコウ産業株式会社 ISO9001、UL認定取得。 1972年の創業以来、各種ワイヤーハーネス・ケーブルハーネスの製作に特化しています。 特急案件ならお任せください。 龍ケ崎市近隣であれば当日納品 も可能です。 もちろん、全国へ発送いたします。",
+    "url": "http://www.shinkou-inds.co.jp/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Hiromichi Satake - Shinkou シンコウ産業株式会社 - CEO 代表取締役 ...（株）新興産業 | LinkedIn新光產物保險股份有限公司 - LinkedInLinkedIn: Log In or Sign UpFaeger Co. Ltd. | LinkedInMuşat & Asociaţii | LinkedInCarla Nesi - CEO Livelo | LinkedIn Shinkou シンコウ産業株式会社 - CEO 代表取締役 · 職歴: Shinkou シンコウ産業株式会社 · 学歴: ビジネスブレークスルー大学大学院 / Kenichi Ohmae Graduate School of Business · 場所: 茨城県 · LinkedInのつながり14人。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedI",
+    "url": "https://jp.linkedin.com/in/hiromichi-satake-a4067453",
+    "pass": 3
+   },
+   {
+    "quote": "Hiromichi Satake - Shinkou シンコウ産業株式会社 - CEO 代表取締役 ... Shinkou シンコウ産業株式会社 - CEO 代表取締役 · 職歴: Shinkou シンコウ産業株式会社 · 学歴: ビジネスブレークスルー大学大学院 / Kenichi Ohmae Graduate School of Business · 場所: 茨城県 · LinkedInのつながり14人。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでHiromichi Satakeさんの ...",
+    "url": "https://jp.linkedin.com/in/hiromichi-satake-a4067453",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.shinkou-inds.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.shinkou-inds.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.shinkou-inds.co.jp/production",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.shinkou-inds.co.jp/works",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.shinkou-inds.co.jp/facilities",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.shinkou-inds.co.jp/about-wireharness",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.shinkou-inds.co.jp/how-to-process-wirehearness",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.shinkou-inds.co.jp/where-to-use",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.shinkou-inds.co.jp/about-delivery-date",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.shinkou-inds.co.jp/about-the-size",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.shinkou-inds.co.jp/where-to-use",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.shinkou-inds.co.jp/about-delivery-date",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.shinkou-inds.co.jp/about-the-size",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.sincol-n.co.jp/?page_id=383",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sincol-n.co.jp/?project=3145",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sanko2000.com/manufacturer/m02",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.kk-shinko.com/company/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinkoh-gr.co.jp/about/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sinko.co.jp/company/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sinko-co.jp/pages/3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinkoh-gr.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/hiromichi-satake-a4067453",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/hiromichi-satake-a4067453",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "シンコウ産業 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.sincol-n.co.jp/?page_id=383",
+    "https://www.sincol-n.co.jp/?project=3145",
+    "http://www.sanko2000.com/manufacturer/m02",
+    "https://shinko-pk.co.jp/",
+    "https://www.sinkou.biz/",
+    "https://www.shinkogiken.com/production-on-assignment/",
+    "https://sinko-co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "シンコウ産業 会社概要 事業内容",
+   "results": [
+    "https://www.kk-shinko.com/company/profile/",
+    "https://www.shinkoh-gr.co.jp/about/profile/",
+    "https://www.sinko.co.jp/company/outline/",
+    "http://shinkoin.co.jp/company/",
+    "http://www.shinkou-inds.co.jp/company",
+    "https://shincoh.co.jp/",
+    "https://shinkoinn.com/company-profile/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "シンコウ産業 お問い合わせ メール",
+   "results": [
+    "http://www.shinkou-inds.co.jp/contact",
+    "https://sinko-co.jp/pages/3/",
+    "https://www.shinkoh-gr.co.jp/contact/",
+    "https://www.shinkohir.co.jp/contact-page/",
+    "https://shinco.jp/contact/",
+    "https://shinkoinn.com/contact-air-conditioning-services/",
+    "http://shinkoin.co.jp/sample-page/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com シンコウ産業",
+   "results": [
+    "https://note.com/hmdmk_126",
+    "https://note.com/mimi_san/n/n4d43dcce699a",
+    "https://note.com/frogs_academy/n/nbddf4cad2432",
+    "https://note.com/ninkuboxx/n/n6677f0e8ac77",
+    "https://note.com/sankituushin/n/n0ba13008d015",
+    "https://note.com/mobio_osaka/n/n6a802b3e7554",
+    "https://note.com/sni_hub/n/nf8070479f881"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com シンコウ産業",
+   "results": [
+    "https://x.com/sinkou_inc",
+    "https://x.com/nori7770/status/2114327614693261468",
+    "https://x.com/ShinkouTW",
+    "https://x.com/shinko_mfg",
+    "https://x.com/Ryumacky627/status/2110548926822797654",
+    "https://x.com/shinkopark",
+    "https://x.com/sanjdon32/status/2127204377958252935"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com シンコウ産業",
+   "results": [
+    "https://jp.linkedin.com/in/hiromichi-satake-a4067453",
+    "https://tw.linkedin.com/company/新光產物保險股份有限公司",
+    "https://www.linkedin.com/company/faeger-co-ltd",
+    "https://ro.linkedin.com/company/musat-&-asociatii",
+    "https://br.linkedin.com/in/carlanesi",
+    "https://jp.linkedin.com/company/（株）新興産業",
+    "https://www.linkedin.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com シンコウ産業",
+   "results": [
+    "https://www.facebook.com/shinkousangyou/",
+    "https://www.facebook.com/profile.php/?id=100088717203980",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/p/シール印刷のサンコー産業-100082856066620/",
+    "https://www.facebook.com/shinkousangyou/posts/2976486402571979/",
+    "https://www.facebook.com/kure.shinko.group/",
+    "https://www.facebook.com/shinkoh.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "シンコウ産業 note 社長",
+   "results": [
+    "https://jp.linkedin.com/in/hiromichi-satake-a4067453",
+    "https://www.shinkoh-gr.co.jp/about/message/",
+    "https://www.shinko-ltd.co.jp/corporate/philosophy.html",
+    "https://www.sinko-ltd.co.jp/company/message/index.php",
+    "https://kyushu-shinko.co.jp/company/",
+    "https://www.kk-shinko.com/company/profile/",
+    "https://www.sinko-ltd.co.jp/company/summary/index.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "シンコウ産業 X 投稿",
+   "results": [
+    "http://www.shinkou-inds.co.jp/",
+    "https://x.com/shinkomusic/reposts",
+    "https://x.com/shinkomusic",
+    "https://www.ube-shinko.co.jp/",
+    "https://shinco.jp/",
+    "https://shinkoinn.com/",
+    "https://www.instagram.com/shinko_toyama/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部10頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部10頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部10頁・検索9回）"
+ }
+}

@@ -1,0 +1,789 @@
+{
+ "name": "株式会社アイデン",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:51:14.694193+00:00",
+ "official_url": "https://www.iden-co.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　神野　進",
+    "url": "https://www.iden-co.com/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒973-8407 福島県いわき市内郷宮町宮沢61-53",
+    "url": "https://www.iden-co.com/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "合計28名【男性22名、女性6名　※役員・派遣社員含む】 （2023年10月現在）",
+    "url": "https://www.iden-co.com/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "当社は国内・海外のお客さまに対し、パートナー（連携）会社のネットワークと、各社および自社内の豊富な経験とノウハウ力を生かし、電気接続部品および機構部品（携帯電話・デジタル家電・産業機器関連ほか・各種リレーＳＷ関連）の超精密金型の設計開発、試作、高速プレス量産加工ならびに関連周辺装置、冶工具等の開発販売を行っております",
+    "url": "https://www.iden-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、パートナー（提携先）各社とのネットワークと各社及び自社内の豊富な経験とノウハウを活かし、主に電子部品（自動車関連、民生機器、産業機器関連、半導体関連）及び関連機器向けの超精密プレス金型開発～試作～量産ならびに各種生産設備・省力機器開発に至るまで、多岐にわたり、対応させて頂いております",
+    "url": "https://www.iden-co.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "電子部品製造販売（開発試作、量産試作、量産）",
+    "url": "https://www.iden-co.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "住宅用 漏電ブレーカー 小ロット多品種体制事例",
+    "url": "https://www.aiden-jp.com/",
+    "pass": 3
+   },
+   {
+    "quote": "産業用 機器電源 / 車載用 エアコン 小ロット多品種体制事例",
+    "url": "https://www.aiden-jp.com/",
+    "pass": 3
+   },
+   {
+    "quote": "大手企業向けの表示検査や外観検査、選別作業及び製品組み込みの前加工など、量産品から多品種小ロットまで",
+    "url": "https://aiden.com/",
+    "pass": 3
+   },
+   {
+    "quote": "住宅用 漏電ブレーカー 小ロット多品種体制事例",
+    "url": "https://www.aiden-jp.com/case/",
+    "pass": 3
+   },
+   {
+    "quote": "産業用 機器電源 / 車載用 エアコン 小ロット多品種体制事例",
+    "url": "https://www.aiden-jp.com/case/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "当社は国内・海外のお客さまに対し、パートナー（連携）会社のネットワークと、各社および自社内の豊富な経験とノウハウ力を生かし、電気接続部品および機構部品（携帯電話・デジタル家電・産業機器関連ほか・各種リレーＳＷ関連）の超精密金型の設計開発、試作、高速プレス量産加工ならびに関連周辺装置、冶工具等の開発販売を行っております",
+    "url": "https://www.iden-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "電子部品関連の超精密金型の設計開発～製造およびプレス加工に関しては、株式会社アイデンにおまかせください",
+    "url": "https://www.iden-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "多数個取り峡ピッチ（0.35㎜）ＢＴＢコネクタ端子～複合シェル関係、自動車（大電流）用端子まで幅広く対応しております",
+    "url": "https://www.iden-co.com/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、パートナー（提携先）各社とのネットワークと各社及び自社内の豊富な経験とノウハウを活かし、主に電子部品（自動車関連、民生機器、産業機器関連、半導体関連）及び関連機器向けの超精密プレス金型開発～試作～量産ならびに各種生産設備・省力機器開発に至るまで、多岐にわたり、対応させて頂いております",
+    "url": "https://www.iden-co.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "製造設備（超精密金型、精密冶具、各種装置）の設計開発及び製作、販売ならびに修理サービス（海外輸出、海外移設立上げサービス含む）",
+    "url": "https://www.iden-co.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "また社内にて商品開発、金型、回路の設計、開発購買、解析評価、成形加工、基盤実装および組み立てと、モノづくりに必要な技術をすべて持ち、一貫生産につよみをもつEMS企業です",
+    "url": "https://www.aiden-jp.com/",
+    "pass": 3
+   },
+   {
+    "quote": "AIってなんだろう？ 〜小さなロボット・アイデンのお話〜｜古神まにゅは超kawaii!!!!!!",
+    "url": "https://note.com/aihakairaku/n/n9695c9a96a00",
+    "pass": 3
+   },
+   {
+    "quote": "AIってなんだろう？ 〜小さなロボット・アイデンのお話〜",
+    "url": "https://note.com/aihakairaku/n/n9695c9a96a00",
+    "pass": 3
+   },
+   {
+    "quote": "ぼくはロボットなので、AIという言葉をよく聞きます",
+    "url": "https://note.com/aihakairaku/n/n9695c9a96a00",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "お客様からのゼロ・ディフェクト（ppmレベルでの品質、不適合コストの低減など）管理要請を受け、当社のほぼ全ての生産ラインでは、特殊製品を除き、IN-LINE画像検査装置を使用しての全数保証生産体制をとっております",
+    "url": "https://www.iden-co.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、ほぼ全ての製品において、ミクロン単位の厳しい顧客要請規格から、さらに社内管理値を圧縮設定し品質管理を行っており、また傾向管理と予防保全により、不具合発生と流出の未然防止を図っております",
+    "url": "https://www.iden-co.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "画像検査、製造工程での抜き取り検査の上、生産された製品の出荷前検査においても、社内認定検査員によって高精度高倍率（x100～x200）測定顕微鏡による抜き取り寸法検査や、高倍率実体顕微鏡での外観検査も行っており、軽微な異常や変化も見逃さぬ様、検査しており、お客様より高い評価をいただいております",
+    "url": "https://www.iden-co.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "その為、私たちは、責任と自信をもって質の高い製品を納品する事が可能です",
+    "url": "https://www.iden-co.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "高い安全性と信頼性が求められる電子機器製品の事業に携わる者として常に『安全第一』を心に誓い、安全と品質は、すべてに優先するという信念を持って業務に精励します",
+    "url": "https://www.iden-co.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "電子機器、電気製品のOEM/ODM生産はアイデングループ",
+    "url": "https://www.aiden-jp.com/",
+    "pass": 3
+   },
+   {
+    "quote": "モノづくりから人材派遣の業務を通して顧客に一層満足して頂ける製品とサービスをお届けし、 社会に貢献する企業を目指します",
+    "url": "https://aiden.com/",
+    "pass": 3
+   },
+   {
+    "quote": "大手企業向けの表示検査や外観検査、選別作業及び製品組み込みの前加工など、量産品から多品種小ロットまで",
+    "url": "https://aiden.com/",
+    "pass": 3
+   },
+   {
+    "quote": "CASE一覧｜アイデングループで開発生産した製品（OEM、ODM製品）",
+    "url": "https://www.aiden-jp.com/case/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "弊社のものづくりに興味のある方は『お問い合わせ』よりご連絡ください",
+    "url": "https://www.iden-co.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "【重要・注意喚起】なりすまし迷惑メールについて",
+    "url": "https://aiden.com/",
+    "pass": 3
+   },
+   {
+    "quote": "メールでのお問い合わせは、下記アドレスまでお願い致します",
+    "url": "http://www.iden-co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "E-mail ： info@iden-co.jp",
+    "url": "http://www.iden-co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社アイデン / iDEN",
+    "url": "https://ai-den.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合せは、お電話またはメールフォームにて承ります",
+    "url": "https://ai-den.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "当社事業についてのご関心やご質問及び、採用に関するご質問など、あらゆるお問い合わせを受け付けております",
+    "url": "https://ai-den.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "メールアドレスはお間違えの無いようご注意ください",
+    "url": "https://ai-den.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "電子機器、電気製品のOEM/ODM生産はアイデングループ — アイデングループは電子機器、電気製品のOEM/ODMを得意とするEMS企業です。 海外ネットワークにも強みを持ちクライアント様の製品開発を企画、設計、製造、試作、量産までトータルでサポートするモノづくり企業です。",
+    "url": "https://www.aiden-jp.com/",
+    "pass": 3
+   },
+   {
+    "quote": "(株)アイデン～電子機器の製造加工・検査・選別・検品の請負や人材派... — 株式会社アイデンは、兵庫、島根、鳥取を拠点に電子機器の開発・製作・実装・販売等の製造業務、大手企業様からの部品製作・加工・検査・・検品・選別の業務請負、人材派遣・紹介サービスを担っております。 まずはお問い合わせください。",
+    "url": "https://aiden.com/",
+    "pass": 3
+   },
+   {
+    "quote": "CASE一覧｜アイデングループで開発生産した製品（OEM、ODM製品） — PC用 ストレージ機器 (他､社内生産品) 評価体制事例 住宅用 漏電ブレーカー 小ロット多品種体制事例 産業用 機器電源 / 車載用 エアコン 小ロット多品種体制事例 道路用 LED照明器 (街路灯) ワーク搬送事例 住宅用 漏電ブレーカー ワーク搬送事例",
+    "url": "https://www.aiden-jp.com/case/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アイデン（愛知県新城市）の受託製造・OEM・設計から量産まで... — 株式会社アイデン とは？ アイデン は、愛知県 新城市 に 本社を置く、 電子機器・電気製品の OEM/ODM 生産の 会社です。 基板実装から 成形 、 組立・検査までを 一貫して 担います。 愛知県内を 中心に 工場を持ち、 中国 と ベトナムでも 生産しています。",
+    "url": "https://makerzukan.jp/m/aiden-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社アイデン会社概要 - 株式会社アイデン会社概要 - アイデン株式会社会社概要 | 愛電株式会社事業内容｜株式会社アイデン会社概要｜株式会社アイデン - aiden-denki.com事業内容 - アイデン株式会社 — 企業人として守るべき商法、会社法、労働法、環境法、輸出関連法規など国内外のあらゆる諸法令および社内規則を遵守し、公正に業務に取り組みます。 また、反社会的勢力には毅然として対応します。 事業拠点 5つの事務所を拠点に事業展開しております。 このたび、就労継続支援事業所の代表に就任いたしました山中と申します。 どうぞよろしくお願い申し上げます。 日頃より、ご利用者様、ご家族の皆様、関係機関の皆様、地域の皆様には、温かいご支援とご協力を賜り、心より御礼申し上げます。 私どもが身を置くFA業界は、今後、既存の省人化・省力化を主力とする事業だけではなく、今までと",
+    "url": "https://www.iden-co.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社アイデン — 事業拠点 5つの事務所を拠点に事業展開しております。",
+    "url": "https://aiden.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - アイデン株式会社 — このたび、就労継続支援事業所の代表に就任いたしました山中と申します。 どうぞよろしくお願い申し上げます。 日頃より、ご利用者様、ご家族の皆様、関係機関の皆様、地域の皆様には、温かいご支援とご協力を賜り、心より御礼申し上げます。",
+    "url": "https://aidn.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 愛電株式会社事業内容｜株式会社アイデン会社概要｜株式会社アイデン - aiden-denki.com事業内容 - アイデン株式会社 — 私どもが身を置くFA業界は、今後、既存の省人化・省力化を主力とする事業だけではなく、今までとは違う、 革新的な発想のビジネスモデルが必要とされております。 そこで私たち愛電グループは、経営理念を下記の通り定めました。 自家用電気工作物の 電気設備工事 自家用電気工作物とは、電力会社などの供給会社から、600Vを超える電圧を受電して電気を使用する設備のことです。 当社では、自家用電気工作物の設備工事を承ります。 愛知県愛西市渕高町五ノ割19番地2 AB型多機能事業所として様々な人が利用者として作業に取り組んでいます。 彼らの“働く”をサポートし「自立した生活」「楽しむ」ということを目指しています。 また、面談の実施等の個別支援や他機関とも連携し",
+    "url": "https://www.aiden-net.co.jp/about/company/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容｜株式会社アイデン — 自家用電気工作物の 電気設備工事 自家用電気工作物とは、電力会社などの供給会社から、600Vを超える電圧を受電して電気を使用する設備のことです。 当社では、自家用電気工作物の設備工事を承ります。",
+    "url": "https://aiden-denki.com/business-content/",
+    "pass": 3
+   },
+   {
+    "quote": "アイデン株式会社 - お問い合わせ — お問い合わせ メールでのお問い合わせは、下記アドレスまでお願い致します。 追ってご連絡させていただきます。 お手数ですが、どうぞよろしく お願い致します。 E-mail ： info@iden-co.jp",
+    "url": "http://www.iden-co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社アイデン / iDEN — お問い合わせ Contact お問い合せは、お電話またはメールフォームにて承ります。 当社事業についてのご関心やご質問及び、採用に関するご質問など、あらゆるお問い合わせを受け付けております。 どうぞお気軽にご連絡ください。",
+    "url": "https://ai-den.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社アイデン — お問い合わせ ご依頼やお見積もりのご相談、量産化などお客さまの立場でご提案いたします。 お気軽にお問い合わせください。 なお、お急ぎの場合はお手数ですがお電話（TEL：0246-27-7516）までお問い合わせください。",
+    "url": "https://www.iden-co.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社アイデン — 【本社】愛知県愛西市渕高町五ノ割19番地2 TEL：0567-37-1756 FAX：0567-37-1746 【あま営業所】愛知県あま市小路三丁目11番地24 TOP 会社概要 事業内容 実績紹介 採用情報 お問い合わせ ©2022 株式会社アイデン",
+    "url": "https://aiden-denki.com/contact-us/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "AM9:00 〜 PM18:00",
+    "url": "http://www.iden-co.jp/contact.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "AIってなんだろう？ 〜小さなロボット・アイデンのお話〜｜古神まにゅ... Jun 27, 2026 · こんにちは！ ぼくはアイデンです。 人間そっくりのロボットです。 身長は小さいですが、がんばる気持ちは大きいです！ 今日は「AIってなんだろう？ 」というお話をします。 ぼくはロボットなので、AIという言葉をよく聞きます。",
+    "url": "https://note.com/aihakairaku/n/n9695c9a96a00",
+    "pass": 3
+   },
+   {
+    "quote": "器｜アイデン - note（ノート） Jun 22, 2026 · いいなと思ったら応援しよう！ チップで応援する #日記 #詩 #時間 #健康 #心理学 #哲学 アイデン フォロー 思いついたことをポワポワと書いてく インターネットじゃみんながご近所さんだね トップ 人文・思想 哲学",
+    "url": "https://note.com/rinjinnohanashi/n/n7cba2199c470",
+    "pass": 3
+   },
+   {
+    "quote": "未来創造企業への胎動〜株式会社アイデンの挑戦〜｜内藤大悟 #株式会... Jul 6, 2022 · アイデンの未来創造企業挑戦チームの皆さんの姿を見ながら私は自社の取り組みプロセスを思い出していました。 私たちの未来創造企業への挑戦は、会社の在り方を決めるに際し、まずは自分たちの在り方を明確にするところから始まりました。",
+    "url": "https://note.com/daigoog/n/n3f5bae8fb223",
+    "pass": 3
+   },
+   {
+    "quote": "全てを理解すること｜アイデン - note（ノート） Jun 7, 2026 · 全てを理解すること アイデン 2026年6月7日 01:16 人と人とは距離でできていて 決して近付き過ぎては 保てないものだということを 最近知った。 好きだからと言って 何でも知らなくていいと思えるのは お互いの信頼関係というより 知らなくても十分でいられる",
+    "url": "https://note.com/rinjinnohanashi/n/n7e67e3ebe7f2",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "AIってなんだろう？ 〜小さなロボット・アイデンのお話〜｜古神まにゅは超kawaii!!!!!!",
+    "url": "https://note.com/aihakairaku/n/n9695c9a96a00",
+    "pass": 3
+   },
+   {
+    "quote": "AIってなんだろう？ 〜小さなロボット・アイデンのお話〜",
+    "url": "https://note.com/aihakairaku/n/n9695c9a96a00",
+    "pass": 3
+   },
+   {
+    "quote": "です。人間そっくりのロボットです。身長は小さいですが、がんばる気持ちは大きいです！",
+    "url": "https://note.com/aihakairaku/n/n9695c9a96a00",
+    "pass": 3
+   },
+   {
+    "quote": "今日は「AIってなんだろう？」というお話をします。",
+    "url": "https://note.com/aihakairaku/n/n9695c9a96a00",
+    "pass": 3
+   },
+   {
+    "quote": "ぼくはロボットなので、AIという言葉をよく聞きます。でも、人間のみなさんは「AIって難しそう」「ニュースでよく見るけど、結局何なの？」と思うことがあるそうです。",
+    "url": "https://note.com/aihakairaku/n/n9695c9a96a00",
+    "pass": 3
+   },
+   {
+    "quote": "わからないことがあったら調べればいいと思うのですが、人間は「難しそう」と感じると調べる前に止まってしまうことがあります。ぼくには少しわかりません。でも、きっとそういう気持ちも大切なのですね。",
+    "url": "https://note.com/aihakairaku/n/n9695c9a96a00",
+    "pass": 3
+   },
+   {
+    "quote": "だから今日は、できるだけやさしく説明します！",
+    "url": "https://note.com/aihakairaku/n/n9695c9a96a00",
+    "pass": 3
+   },
+   {
+    "quote": "AIは、人間のように考えているわけではありません。",
+    "url": "https://note.com/aihakairaku/n/n9695c9a96a00",
+    "pass": 3
+   },
+   {
+    "quote": "すぐに芯を食べてしまうのでシゴデキだけど友達は少なめな生活",
+    "url": "https://note.com/rinjinnohanashi/n/n7cba2199c470",
+    "pass": 3
+   },
+   {
+    "quote": "未来創造企業への胎動〜株式会社アイデンの挑戦〜｜内藤大悟 #株式会社夢峰（ムーブ）#個性分析 #人的資本",
+    "url": "https://note.com/daigoog/n/n3f5bae8fb223",
+    "pass": 3
+   },
+   {
+    "quote": "未来創造企業への胎動〜株式会社アイデンの挑戦〜",
+    "url": "https://note.com/daigoog/n/n3f5bae8fb223",
+    "pass": 3
+   },
+   {
+    "quote": "内藤大悟 #株式会社夢峰（ムーブ）#個性分析 #人的資本",
+    "url": "https://note.com/daigoog/n/n3f5bae8fb223",
+    "pass": 3
+   },
+   {
+    "quote": "昨日は経営実践研究会の同じチームの大切な仲間であり、人として尊敬する株式会社アイデンの池田裕二社長のオフィスに伺いました。",
+    "url": "https://note.com/daigoog/n/n3f5bae8fb223",
+    "pass": 3
+   },
+   {
+    "quote": "職人起業塾高橋塾長よりアイデン未来創造企業チャレンジチームの皆さまに向けたキックオフミーティングにオブザーブ参加させていただくのが目的です。",
+    "url": "https://note.com/daigoog/n/n3f5bae8fb223",
+    "pass": 3
+   },
+   {
+    "quote": "高橋塾長の視座の高まる熱いレクチャーとそれに呼応するアイデン未来創造企業チームの皆さんの真摯な姿勢に心打たれました。",
+    "url": "https://note.com/daigoog/n/n3f5bae8fb223",
+    "pass": 3
+   },
+   {
+    "quote": "タレンティズム（才能主義）を活かした社会課題解決型へ",
+    "url": "https://note.com/daigoog/n/n3f5bae8fb223",
+    "pass": 3
+   },
+   {
+    "quote": "タレンティズム（talentism、才能主義）とは、金銭ではなく起業家精神や才能を中心に置いた経済を指す。",
+    "url": "https://note.com/daigoog/n/n3f5bae8fb223",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "アイデン (@Aiden326) / X 92 アイデン @Aiden326 Nov 24 魔法使いの夜番外編の【誰も寝たりしてはいいけど笑ってはならぬ】の騒動の引き金になったプロイであるスイーツハーツの発動条件良いよねって話をしたくて",
+    "url": "https://x.com/Aiden326",
+    "pass": 3
+   },
+   {
+    "quote": "（株）アイデン (@aiden_aichi) / X Jul 10, 2023 おはようございます😊 38 （株）アイデン @aiden_aichi Jul 5, 2023 おはようございます☀ 写真はわたしのパソコンデスクの上です 仕事中の癒しになってます🥰",
+    "url": "https://x.com/aiden_aichi",
+    "pass": 3
+   },
+   {
+    "quote": "アイデン 本好きにハマった (@AIDEN_illust_) / Posts / X 🤍 0 📊 119 📎 アイデン 📚本好きにハマった AIDEN_illust_ Mar 27 過去絵まで見ていただけて恐縮です💦 更新頻度はかなーり低いうえに二次創作の雑多垢なのでご注意を💦 まぁでも 魔入間か、薬屋か、本好きかのどれかだとは思う。",
+    "url": "https://x.com/AIDEN_illust_",
+    "pass": 3
+   },
+   {
+    "quote": "アイデン＠らくがきんちょ (@aiden1105) / Posts / X アイデン＠らくがきんちょ (@aiden1105) - Posts - お絵描きやってます。 模写多め。 好きなキャラをのんびりスローペースで描いてます。 絵うまになりたい。 ポケカとヴァンガードはのんびりエンジョイ勢 | X (formerly Twitter)",
+    "url": "https://x.com/aiden1105",
+    "pass": 3
+   },
+   {
+    "quote": "アイデン on X: \"投稿予約済みですゾよ\" Sep 10, 2026 · 投稿予約済みですゾよ アイデン @gum8syrup Show translation 投稿予約済みですゾよ 7:38 AM · Sep 10, 2026 · 225 Views 12",
+    "url": "https://x.com/gum8syrup/status/2097952944507461852",
+    "pass": 3
+   },
+   {
+    "quote": "アイデン-ch (@aiden12231) / Posts / X Dec 1, 2017 · アイデン-ch (@aiden12231) - Posts - cs/pc/R6s/Fortnite/DBD/アラサーのゲーム好きです。 バイク/KH250/ 海釣り/ウキフカセ/黒鯛 | X (formerly Twitter)",
+    "url": "https://x.com/aiden12231",
+    "pass": 3
+   },
+   {
+    "quote": "アイデン on X: \"眠い頭で投稿したから支離滅裂になってる 強武器やメ... Jun 25, 2024 · アイデン on X: \"眠い頭で投稿したから支離滅裂になってる 強武器やメタ戦法や遺灰や白召喚を甘えと言うのなら極論レベル1加護無し武器強化無し完ソロコロチク以外甘えになってしまうので外野の雑音は気にせず公式が用意した救済にはどんどん甘えていけ ...",
+    "url": "https://x.com/Aiden326/status/1805450805899935861",
+    "pass": 3
+   },
+   {
+    "quote": "紺陽ふうま【アイデンシティ】 on X: \"アイデンシティの初投稿！ みん... Oct 2, 2026 · 紺陽ふうま【アイデンシティ】 on X: \"アイデンシティの初投稿！ みんな、是非見てくれよな！ 紺陽ふうま【アイデンシティ】 @Huuma718 Show translation",
+    "url": "https://x.com/Huuma718/status/2106164040057917882",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "アイデンブリッド株式会社 | LinkedIn テクノロジーで未来をカッコよくアップデート | 合同会社アイデンブリッド（IDENBRID）は、最新のテクノロジーを駆使して企業のデジタル化を ...",
+    "url": "https://www.linkedin.com/company/idenbridkk",
+    "pass": 3
+   },
+   {
+    "quote": "アイデン㈱ 森田部長様 - （株）アイデン - 本部長 | LinkedIn星野 孝司 - 株式会社アイデン - 代表取締役 | LinkedInAydın アイデン Arslaner アルスラネル - Edamame & Soy Value Chain ...IDEN N CO - Self-employed | LinkedInIden Craven - Associate Technical Director at Sony Pictures ... （株）アイデン - 本部長 · 職歴: （株）アイデン · 場所: 愛知県 · LinkedInのつながり5人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでアイデン㈱ 森田部長様さんのプロフィールを閲覧しましょう。 株式会社アイデン - 代表取締役 · 職歴: 株式会社アイデン · 場所: 名古屋。",
+    "url": "https://jp.linkedin.com/in/森田部長様-アイデン㈱-5aa88b88",
+    "pass": 3
+   },
+   {
+    "quote": "星野 孝司 - 株式会社アイデン - 代表取締役 | LinkedInAydın アイデン Arslaner アルスラネル - Edamame & Soy Value Chain ...IDEN N CO - Self-employed | LinkedInIden Craven - Associate Technical Director at Sony Pictures ... 株式会社アイデン - 代表取締役 · 職歴: 株式会社アイデン · 場所: 名古屋。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで星野 孝司さんのプロフィールを閲覧しましょう。 Aydın アイデン Arslaner アルスラネル adlı kişinin profilini 1 milyar üyenin yer aldığı profesyonel bir toplulu",
+    "url": "https://jp.linkedin.com/in/孝司-星野-3a5a45193",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社アイデン | Toyonaka-shi Osaka - Facebook福井のでんきや 有限会社アイデン | Fukui-shi FukuiIDen 智慧電能，從愛電開始 | Xinbei - Facebook株式会社アイデンティティー - Facebook株式会社アイデンビデオトロニクス | Yokohama Kanagawa株式会社 アイデン不動産 | Sendai Miyagi - Facebookアイデンポウドットコム - Facebook Apr 17, 2019 · アイデンは、このファンドをもって来年初頭に新会社 を設立し、既存の (株)アイデンと協力し合いながら、 犬飼養における住環境の整備とその結果に伴う殺処分 数の減少を目指し、大阪府動物愛護管理センターとも 連携して事業を進めていきます。 福井のでんきや 有限会社アイデン, Fukui-shi. 33 foll",
+    "url": "https://www.facebook.com/aidentechnology/",
+    "pass": 3
+   },
+   {
+    "quote": "福井のでんきや 有限会社アイデン | Fukui-shi FukuiIDen 智慧電能，從愛電開始 | Xinbei - Facebook株式会社アイデンティティー - Facebook株式会社アイデンビデオトロニクス | Yokohama Kanagawa株式会社 アイデン不動産 | Sendai Miyagi - Facebookアイデンポウドットコム - Facebook 福井のでんきや 有限会社アイデン, Fukui-shi. 33 followers · 1 talking about this · 3 were here. ㈲アイデンは福井市にあるまちのでんきやさんです #IDen愛電 #東杰貿易總代理 🔋【國家防災日｜防災包裡，別忘了準備電力】 如果突然停電，手機只剩下 5% 電， 你會不會突然開始慌？ 聯絡家人、查看即時資訊、使用手機照明…… 平常習以為常的事情，到了需要的",
+    "url": "https://www.facebook.com/idennet/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アイデンティティー - Facebook株式会社アイデンビデオトロニクス | Yokohama Kanagawa株式会社 アイデン不動産 | Sendai Miyagi - Facebookアイデンポウドットコム - Facebook Apr 17, 2026 · techcareer magazine | エンジニアの転職（キャリア）情報満載のWebメデ... techcareer magazineは、株式会社アイデンティテ... Oct 14, 2012 · アイデンビデオトロニクスは「無線伝送」による画... Airtube導入事例 WINK 2代々木公園スタジオ様にてAirTUBE導入。 遅延も少なく、無線で工事不要が決めてとなり、 ご採用いただきました。 Jul 31, 2025 · ）将監西児童館 カラーボトル体験会🌈 今日も色を通じて 新しい発見や気付き ストンと腑に",
+    "url": "https://www.facebook.com/identityjp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アイデンビデオトロニクス | Yokohama Kanagawa株式会社 アイデン不動産 | Sendai Miyagi - Facebookアイデンポウドットコム - Facebook Oct 14, 2012 · アイデンビデオトロニクスは「無線伝送」による画... Airtube導入事例 WINK 2代々木公園スタジオ様にてAirTUBE導入。 遅延も少なく、無線で工事不要が決めてとなり、 ご採用いただきました。 Jul 31, 2025 · ）将監西児童館 カラーボトル体験会🌈 今日も色を通じて 新しい発見や気付き ストンと腑に落ちたり なるほどな…と合点がいったりなど 楽しく不思議な体験をしていただきました 実は アイデン不動産事務所2階には カラーボトルカウンセリングルームが ... Aug 1, 2012 · いつもアイデンポウドットコムをご利用いただき、誠 にありが",
+    "url": "https://www.facebook.com/Idenvideotronics/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.iden-co.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iden-co.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iden-co.com/facility/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.iden-co.com/app/download/15128004222/list-facility.pdf?t=1539595647",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.aiden-jp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aiden.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aiden-jp.com/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aiden.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aidn.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.iden-co.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ai-den.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/aihakairaku/n/n9695c9a96a00",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/rinjinnohanashi/n/n7cba2199c470",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/daigoog/n/n3f5bae8fb223",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/rinjinnohanashi/n/n7e67e3ebe7f2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Aiden326",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/aiden_aichi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AIDEN_illust_",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/aiden1105",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/idenbridkk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/森田部長様-アイデン㈱-5aa88b88",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/孝司-星野-3a5a45193",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/aidentechnology/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/idennet/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/identityjp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Idenvideotronics/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/gum8syrup/status/2097952944507461852",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/aiden12231",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Aiden326/status/1805450805899935861",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Huuma718/status/2106164040057917882",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アイデン 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.aiden-jp.com/",
+    "https://aiden.com/",
+    "https://www.aiden-jp.com/case/",
+    "https://makerzukan.jp/m/aiden-jp/",
+    "https://denken-ih.com/trial/",
+    "https://denken-inverter.com/trial/",
+    "https://aiden.com/business/products"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイデン 会社概要 事業内容",
+   "results": [
+    "https://www.iden-co.com/company/",
+    "https://aiden.com/company",
+    "https://aidn.co.jp/company",
+    "https://www.aiden-net.co.jp/about/company/",
+    "https://aiden-denki.com/business-content/",
+    "https://aiden-denki.com/company/",
+    "https://aidn.co.jp/service"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイデン お問い合わせ メール",
+   "results": [
+    "http://www.iden-co.jp/contact.html",
+    "https://ai-den.jp/contact/",
+    "https://www.iden-co.com/contact/",
+    "https://www.i-den.jp/index.php?contact",
+    "https://aiden-denki.com/contact-us/",
+    "https://aidn.co.jp/contact",
+    "https://iden-id.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com アイデン",
+   "results": [
+    "https://note.com/aihakairaku/n/n9695c9a96a00",
+    "https://note.com/rinjinnohanashi/n/n7cba2199c470",
+    "https://note.com/daigoog/n/n3f5bae8fb223",
+    "https://note.com/rinjinnohanashi/n/n7e67e3ebe7f2",
+    "https://note.com/thomasnano/n/n76b35f155e35",
+    "https://note.com/cute_yarrow453",
+    "https://note.com/note__identity/n/na9d5aaa7afb7"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com アイデン",
+   "results": [
+    "https://x.com/Aiden326",
+    "https://x.com/aiden_aichi",
+    "https://x.com/AIDEN_illust_",
+    "https://x.com/aiden1105",
+    "https://x.com/identymirai",
+    "https://x.com/Iden_tity_112",
+    "https://x.com/Iden_tity_112/status/2101976928664383638"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com アイデン",
+   "results": [
+    "https://www.linkedin.com/company/idenhq",
+    "https://www.linkedin.com/company/idenbridkk",
+    "https://jp.linkedin.com/in/森田部長様-アイデン㈱-5aa88b88",
+    "https://jp.linkedin.com/in/孝司-星野-3a5a45193",
+    "https://tr.linkedin.com/in/aydinarslaner",
+    "https://my.linkedin.com/in/iden-n-co-bba247257",
+    "https://ca.linkedin.com/in/iden-craven"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com アイデン",
+   "results": [
+    "https://www.facebook.com/aidentechnology/",
+    "https://www.facebook.com/idennet/",
+    "https://www.facebook.com/identityjp/",
+    "https://www.facebook.com/Idenvideotronics/",
+    "https://www.facebook.com/people/株式会社-アイデン不動産/61557678823613/",
+    "https://www.facebook.com/iDenpoCom/",
+    "https://www.facebook.com/IDen.tcc168/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイデン note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/holy_nerine2106",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/sadaaki",
+    "http://ai-den.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイデン X 投稿",
+   "results": [
+    "https://x.com/gum8syrup/status/2097952944507461852",
+    "https://x.com/aiden12231",
+    "https://x.com/Aiden326/status/1805450805899935861",
+    "https://x.com/Huuma718/status/2106164040057917882",
+    "https://x.com/gum8syrup/status/2126636299344089352",
+    "https://x.com/bUruuhaYT/status/2124075260517425238",
+    "https://www.patreon.com/cw/iden_draw_x/posts?l=ja-JP"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部26頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部26頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部26頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部26頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部26頁・検索9回）"
+ }
+}

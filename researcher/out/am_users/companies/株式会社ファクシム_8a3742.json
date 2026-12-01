@@ -1,0 +1,331 @@
+{
+ "name": "株式会社ファクシム",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T07:40:06.430873+00:00",
+ "official_url": "http://www.faxcim.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品・サービス(3)",
+    "url": "https://mono.ipros.com/company/detail/2046844/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (3)",
+    "url": "https://mono.ipros.com/company/detail/2046844/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社ファクシムは、医療機器・医薬・食品・化学工場等のクリーン環境におけるFAシステムを提供する会社です",
+    "url": "https://mono.ipros.com/company/detail/2046844/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは、食品・化学工場等の無人ロボットシステム、医療機器の自動組立機、箱詰めロボットを中心に、小規模メーカーの得意なきめ細かいサービスで、クリーン環境におけるFAシステムの開発、設計、製造設備をご提供いたします",
+    "url": "https://mono.ipros.com/company/detail/2046844/",
+    "pass": 3
+   },
+   {
+    "quote": "医療関連器具の自動組立装置、包装箱詰装置等の製造ならびに販売",
+    "url": "https://mono.ipros.com/company/detail/2046844/",
+    "pass": 3
+   },
+   {
+    "quote": "・医療器具、食品工場の包装材料、包装加工、包装機械の製造販売",
+    "url": "https://mono.ipros.com/company/detail/2046844/",
+    "pass": 3
+   },
+   {
+    "quote": "自動集積ロボットシステム『FA1500K』",
+    "url": "https://mono.ipros.com/company/detail/2046844/",
+    "pass": 3
+   },
+   {
+    "quote": "多関節ロボット トレイ箱詰め装置『FA1300K』",
+    "url": "https://mono.ipros.com/company/detail/2046844/",
+    "pass": 3
+   },
+   {
+    "quote": "食品・医療機器・医薬・化学工場等の無人化ロボットシステム、各種包装機、包装機投入装置、函詰めロボット、無人搬送車（AGVシステム）を中心に、小規模メーカーの得意なきめ細かいサービスで、クリーン環境におけるFAシステムの設計、製造をご提供いたします",
+    "url": "https://www.fooma.or.jp/introduce/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%95%E3%82%A1%E3%82%AF%E3%82%B7%E3%83%A0/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社案内｜ 会社概要 ｜株式会社 ファクシム 食品工場、医療 ... — 会社案内｜ 会社概要 ｜株式会社 ファクシム 食品工場、医療 ... faxcim.co.jp http://www.faxcim.co.jp > company_profile",
+    "url": "http://www.faxcim.co.jp/company_profile.html",
+    "pass": 3
+   },
+   {
+    "quote": "ファクシム | 企業情報 - イプロス ものづくり — ファクシム | 企業情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 産業用機械",
+    "url": "https://mono.ipros.com/company/detail/2046844/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社ファクシム | 日本食品機械工業会 FOOMA — 株式 会社ファクシム | 日本食品機械工業会 FOOMA 日本食品機械工業会 FOOMA https://www.fooma.or.jp > 日食工とは [会員名簿]",
+    "url": "https://www.fooma.or.jp/introduce/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%95%E3%82%A1%E3%82%AF%E3%82%B7%E3%83%A0/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社ファクシム | 企業詳細 - FOOD TOWN — 株式 会社ファクシム | 企業詳細 - FOOD TOWN food-town.jp https://food-town.jp > customer > corporation > detail",
+    "url": "https://food-town.jp/customer/corporation/detail/m578/",
+    "pass": 3
+   },
+   {
+    "quote": "会社 案内｜企業理念｜株式 会社ファクシム 食品工場、医療 ... — 会社 案内｜企業理念｜株式 会社ファクシム 食品工場、医療 ... faxcim.co.jp http://www.faxcim.co.jp > company_idea",
+    "url": "http://www.faxcim.co.jp/company_idea.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ ｜株式会社 ファクシム 食品工場 — お問い合わせ ｜株式会社 ファクシム 食品工場 faxcim.co.jp http://www.faxcim.co.jp > contact",
+    "url": "http://www.faxcim.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "プライバシーポリシー｜株式会社 ファクシム 食品工場 — プライバシーポリシー｜株式会社 ファクシム 食品工場 faxcim.co.jp http://www.faxcim.co.jp > privacypolicy",
+    "url": "http://www.faxcim.co.jp/privacypolicy.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ファクシム - 福岡県・産業用ロボット・ファクトリー ... — 株式会社 ファクシム - 福岡県・産業用ロボット・ファクトリー ... Baseconnect https://baseconnect.in > companies",
+    "url": "https://baseconnect.in/companies/9863c4b3-defc-4182-b3bd-6d56e9fc2808",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "FOOMA JAPAN - FOOMA JAPAN 2016 /... | Facebook Jun 7, 2016 · FOOMA JAPAN Jun 7, 2016 FOOMA JAPAN 2016 / 株式会社ファクシム「自動集積ロボットシステム」【 2Q-23】https://youtu.be/RpKyllwmSOU YOUTUBE.COM FOOMA JAPAN 2016 /",
+    "url": "https://www.facebook.com/FOOMAJAPAN/posts/fooma-japan-2016-株式会社ファクシム自動集積ロボットシステム2q-23-httpsyoutuberpkyllwmsou/518109775063216/",
+    "pass": 3
+   },
+   {
+    "quote": "FOOMA JAPAN - FOOMA JAPAN 2017 /... | Facebook FOOMA JAPAN June 14, 2017 · FOOMA JAPAN 2017 / ファクシム「ロボットパッキングシステム」【5Q-02】 https://youtu.be/Tu1-T1WpVa0 youtube.com FOOMA JAPAN 2017 / ファクシム「ロボットパッキングシステム」【5Q-02】",
+    "url": "https://www.facebook.com/FOOMAJAPAN/posts/fooma-japan-2017-ファクシムロボットパッキングシステム5q-02httpsyoutubetu1-t1wpva0/717489885125203/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.faxcim.co.jp",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://seikosan.com/products/compact-vaccum/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shokuhin-oem.jp/specialcontent/lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2046844/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fooma.or.jp/introduce/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%95%E3%82%A1%E3%82%AF%E3%82%B7%E3%83%A0/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://baseconnect.in/companies/9863c4b3-defc-4182-b3bd-6d56e9fc2808",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/FOOMAJAPAN/posts/fooma-japan-2016-株式会社ファクシム自動集積ロボットシステム2q-23-httpsyoutuberpkyllwmsou/518109775063216/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/FOOMAJAPAN/posts/fooma-japan-2017-ファクシムロボットパッキングシステム5q-02httpsyoutubetu1-t1wpva0/717489885125203/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ファクシム 取扱製品 試作 小ロット",
+   "results": [
+    "https://seikosan.com/products/compact-vaccum/",
+    "https://shokuhin-oem.jp/specialcontent/lot/",
+    "http://www.faxcim.co.jp/product_fooma2017.html",
+    "https://www.fujigom.co.jp/manufacturing/medical-device-rubber-parts-small-lot-prototype/",
+    "https://asiaplanning.com/machining/column/column-4733/",
+    "https://www.firms.co.jp/trial/",
+    "http://www.faxcim.co.jp/product.html",
+    "https://mono.ipros.com/cg1/%E8%87%AA%E5%8B%95%E5%8C%96%E8%A3%85%E7%BD%AE/",
+    "https://injection-fuchu.com/column/1203/",
+    "https://www.few.co.jp/small-lot/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ファクシム 会社概要 事業内容",
+   "results": [
+    "http://www.faxcim.co.jp/company_profile.html",
+    "https://mono.ipros.com/company/detail/2046844/",
+    "https://www.fooma.or.jp/introduce/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%95%E3%82%A1%E3%82%AF%E3%82%B7%E3%83%A0/",
+    "https://food-town.jp/customer/corporation/detail/m578/",
+    "http://www.faxcim.co.jp/company_idea.html",
+    "https://www.atengineer.com/pr/faxcim/company",
+    "https://www.buffett-code.com/company/0mmz8fdu1n/",
+    "https://baseconnect.in/companies/9863c4b3-defc-4182-b3bd-6d56e9fc2808",
+    "https://www.youtube.com/watch?v=-fy-7ZQrFgM",
+    "https://mono.ipros.com/product/detail/2000218917/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ファクシム お問い合わせ メール",
+   "results": [
+    "http://www.faxcim.co.jp/contact.html",
+    "http://www.faxcim.co.jp/privacypolicy.html",
+    "https://baseconnect.in/companies/9863c4b3-defc-4182-b3bd-6d56e9fc2808",
+    "https://firstsystem.jp/contact/",
+    "https://www.fat-system.jp/wp-content/themes/No1_theme01/pdf/fax-application-form.pdf",
+    "https://www.edicworks.com/service/faximo/",
+    "https://www.fujifilm.com/fb/ja/support/callcenter/ccfaq-fax",
+    "http://www.faxcim.co.jp/",
+    "https://www.shinkumi.jp/ssl/24421s/inquiry_mo/mailform.php",
+    "https://factem.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com ファクシム",
+   "results": [
+    "https://note.com/shizuoka_factory",
+    "https://note.com/",
+    "https://note.com/shizuoka_factory/n/n2f5afc412635",
+    "https://note.com/fushinshathomas/n/na4626541c88c",
+    "https://note.com/shizuoka_factory/n/nec8b6f3f4cf9",
+    "https://note.com/shizuoka_factory/n/n9e821f68ae82",
+    "https://note.com/shizuoka_pr/n/nd7c63c3ffc37"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ファクシム",
+   "results": [
+    "https://x.com/foomajapan",
+    "https://x.com/famitsu/status/1785611022218465338",
+    "https://x.com/kemokemo_furket/status/2119724175996682657",
+    "https://x.com/rie36",
+    "https://x.com/LIXIM_",
+    "https://x.com/gamespark/status/1983382010044584366",
+    "https://x.com/itsuka_yume/status/2074305881949556925"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ファクシム",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com ファクシム",
+   "results": [
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/FOOMAJAPAN/posts/fooma-japan-2016-株式会社ファクシム自動集積ロボットシステム2q-23-httpsyoutuberpkyllwmsou/518109775063216/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/FOOMAJAPAN/posts/fooma-japan-2017-ファクシムロボットパッキングシステム5q-02httpsyoutubetu1-t1wpva0/717489885125203/",
+    "https://www.facebook.com/FOOMAJAPAN/posts/fooma-japan-2018-ファクシムボトル高さ自動判別移載ロボット1k-23httpsyoutubemhhjeh5cwa0/927972447410278/",
+    "https://www.facebook.com/ofasim/",
+    "https://www.facebook.com/facimJP/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ファクシム note 社長",
+   "results": [
+    "http://www.faxcim.co.jp/company_profile.html",
+    "https://www.fooma.or.jp/introduce/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%95%E3%82%A1%E3%82%AF%E3%82%B7%E3%83%A0/",
+    "https://note.com/firebrand",
+    "https://note.com/third_party",
+    "https://www.alpha-food.co.jp/news/detail.php?pkId=71",
+    "https://office.cybozu.co.jp/cases/faxcim/index.html",
+    "https://note.com/fastdoctor",
+    "https://note.com/adworks_id/n/n63bd0bada651",
+    "https://x.com/picapicapero",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ファクシム X 投稿",
+   "results": [
+    "http://www.faxcim.co.jp/company_profile.html",
+    "http://www.faxcim.co.jp/product_fooma.html",
+    "https://app.fax.plus/iframe/upload",
+    "https://www.fujifilm-x.com/ja-jp/sns/",
+    "https://takumi-senpai.com/blog/cutting-industry-x-usage/",
+    "https://www.youtube.com/shorts/Xj4aB2rHOgA",
+    "https://www.watch.impress.co.jp/docs/series/nishida/1582359.html",
+    "https://lp.yoom.fun/blog-posts/x-oauth-how-to-auto-post-on-weekly-integration-no-programming",
+    "http://www.faxcim.co.jp/",
+    "https://x.com/Robuste_Facteur/status/2126274746476363795"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）"
+ }
+}

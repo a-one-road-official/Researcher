@@ -1,0 +1,680 @@
+{
+ "name": "株式会社ワークステーション",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:40:22.581347+00:00",
+ "official_url": "http://www2.ai-link.ne.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "看護師・保健師・助産師・薬剤師・臨床検査技師・看護助手・介護職員など医療・介護・福祉の人材派遣、人材紹介",
+    "url": "https://www.workstation.co.jp/company/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "一般事務・医療事務・学校事務・経理・軽作業・営業・販売・OA 技術者の人材派遣、人材紹介",
+    "url": "https://www.workstation.co.jp/company/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "東九州自動車道「国分」ICより車で約10分",
+    "url": "https://work-station.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 | 【ワークステーション】人材派遣・人材紹介会社サイト — 関西・大阪の人材派遣、人材紹介会社、株式会社ワークステーションの会社概要ページです。",
+    "url": "https://www.workstation.co.jp/company/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 | 【ワークステーション】人材派遣・人材紹介会社サイト — ワークステーションの会社情報ページ。人材派遣・紹介を行う企業で、幅広い職種やサービスを提供しています。",
+    "url": "https://www.workstation.co.jp/company/index.html?lang=ja",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 有限会社 ワークステーション(株)ワークステーションの会社概要 | マイナビ2028株式会社ワークステーション｜精密板金加工｜3次元レーザー剥離加工｜... — 霧島の清掃業、警備業、一般廃棄物処理業、産業廃棄物処理業なら｜有限会社ワークステーションまで 0995-45-3577 〒899-4322 鹿児島県霧島市国分福島1-4-18 6 days ago · (株)ワークステーションの会社概要ページです。 マイナビ2028は、インターンシップ＆キャリア、前年の採用データ、エントリー情報を公開しており、自己分析や企業研究、皆さんの就職活動をサポートします。 株式会社ワークステーションの会社概要です。 創業より精密板金加工を行っており、各分野における部品製造の実績や経営方針について。 3次元レーザー剥離加工の新技術開発に成功、優れたサービスの提供に努めています",
+    "url": "https://work-station.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "(株)ワークステーションの会社概要 | マイナビ2028 — 6 days ago · (株)ワークステーションの会社概要ページです。 マイナビ2028は、インターンシップ＆キャリア、前年の採用データ、エントリー情報を公開しており、自己分析や企業研究、皆さんの就職活動をサポートします。",
+    "url": "https://job.mynavi.jp/28/pc/search/corp63844/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ワークステーション｜精密板金加工｜3次元レーザー剥離加工｜... — 株式会社ワークステーションの会社概要です。 創業より精密板金加工を行っており、各分野における部品製造の実績や経営方針について。 3次元レーザー剥離加工の新技術開発に成功、優れたサービスの提供に努めています",
+    "url": "http://www2.ai-link.ne.jp/workstation/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社ワークステーション — お問い合わせ ご意見・ご質問など、お問い合わせは、下記フォームからお願いいたします。 土・日、祝日、年末年始休業期間等は、翌営業日以降の対応とさせていただくことがございます。 あらかじめご了承ください。",
+    "url": "https://workstation-inc.net/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ（総合窓口） | 【ワークステーション】人材派遣・人材紹... — お問い合わせ（総合窓口）派遣スタッフ・求職者の皆様 法人窓口...",
+    "url": "https://www.workstation.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "コンテンツ制作・クリエイター向けHPワークステーション – お問い合わ... — ワークステーション導入にあたってのご相談、ご質問やご希望事項がございましたら簡単にご記載ください。 後日、担当者より連絡させていただきます。 現在ご利用のアプリケーションをご記載ください。",
+    "url": "https://jp.ext.hp.com/prod/workstations/solutions/form/creative_pros_mws/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ - 株式会社ワークステーション",
+    "url": "https://workstation-inc.net/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "ご意見・ご質問など、お問い合わせは、下記フォームからお願いいたします",
+    "url": "https://workstation-inc.net/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ（総合窓口） | 【ワークステーション】人材派遣・人材紹介会社サイト",
+    "url": "https://www.workstation.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "ミニワークステーション ミニPCのおすすめ10選 ローカルAIからCAD・映... Aug 8, 2026 · そんな悩みを持つ人は増えています。 ここ1〜2年で、手のひらサイズの筐体に16コアCPUや128GBメモリを積んだ機種が一気に増えました。 この記事では、ローカルAI・CAD・映像編集といった用途別に、ミニワークステーションとして使えるミニPCを10台整理します。",
+    "url": "https://note.com/mocchan/n/n9d727d1238b2",
+    "pass": 3
+   },
+   {
+    "quote": "ワークステーション｜note noteプレミアム note pro ヘルプ プライバシー クリエイターへのお問い合わせ フィードバック ご利用規約 通常ポイント利用 ...",
+    "url": "https://note.com/workstation",
+    "pass": 3
+   },
+   {
+    "quote": "ワークステーションとは？｜おむすび Oct 21, 2025 · 普通のPC（パーソナルコンピュータ）がオフィス作業やネット閲覧を想定しているのに対し、ワークステーションは、科学計算・機械学習・映像制作・3Dモデリングなど、膨大な処理を必要とする業務に使われます。 普通のパソコンと何が違うの？",
+    "url": "https://note.com/dear_zephyr4669/n/ncaa86442ad56",
+    "pass": 3
+   },
+   {
+    "quote": "ワークステーションとは｜ゆな@株式会社インフラニア Mar 21, 2024 · 今回はワークステーションについての投稿です。 ワークステーションとは ワークステーション（以下WS）とは前回の投稿で登場したパソコンよりも高性能なコンピュータのことを指します。 業務用として安定性や速度を重視された設計が特徴的です。",
+    "url": "https://note.com/infrania_yuna/n/n0e767882b19b",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "は同APUについて、現行最強のWindows APUでApple M4 Maxに匹敵する唯一無二の製品と総括しています",
+    "url": "https://note.com/mocchan/n/n9d727d1238b2",
+    "pass": 3
+   },
+   {
+    "quote": "旧Intel NUC事業を引き継いだ製品であり、法人導入実績と長期供給の安心感がある点も、業務用途では見逃せません",
+    "url": "https://note.com/mocchan/n/n9d727d1238b2",
+    "pass": 3
+   },
+   {
+    "quote": "「こっちの製品も比較してほしい」「こんな使い方どう？」などコメントでリクエストもお待ちしています",
+    "url": "https://note.com/mocchan/n/n9d727d1238b2",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "ローカルでLLMを動かしたいけれど、専用GPUのVRAM 24GBという壁に何度もぶつかった",
+    "url": "https://note.com/mocchan/n/n9d727d1238b2",
+    "pass": 3
+   },
+   {
+    "quote": "AMD Ryzen AI Max+ 395に128GBのLPDDR5X-8000をオンボード実装し、CPU・GPU・NPUで共有できる構成にしています",
+    "url": "https://note.com/mocchan/n/n9d727d1238b2",
+    "pass": 3
+   },
+   {
+    "quote": ": AMD Ryzen AI Max+ 395（16コア32スレッド・Zen 5）",
+    "url": "https://note.com/mocchan/n/n9d727d1238b2",
+    "pass": 3
+   },
+   {
+    "quote": "Llama 3.1 70Bクラスをローカル実行でき、推論速度は最大61トークン/秒という数値も挙げられています",
+    "url": "https://note.com/mocchan/n/n9d727d1238b2",
+    "pass": 3
+   },
+   {
+    "quote": "Amazonでミニワークステーション ミニPCを探す",
+    "url": "https://note.com/mocchan/n/n9d727d1238b2",
+    "pass": 3
+   },
+   {
+    "quote": ": AMD Ryzen AI Max+ 395（16コア32スレッド・最大5.1GHz、TDP 140W運用）",
+    "url": "https://note.com/mocchan/n/n9d727d1238b2",
+    "pass": 3
+   },
+   {
+    "quote": "Amazon上には同型番の出品が複数あるため、構成と販売元の確認は必須です",
+    "url": "https://note.com/mocchan/n/n9d727d1238b2",
+    "pass": 3
+   },
+   {
+    "quote": "Amazon.co.jpの出品は並行輸入的な価格設定で、時期によって実勢価格と大きく乖離します",
+    "url": "https://note.com/mocchan/n/n9d727d1238b2",
+    "pass": 3
+   },
+   {
+    "quote": ": AMD Ryzen AI Max PRO 395（PRO版）",
+    "url": "https://note.com/mocchan/n/n9d727d1238b2",
+    "pass": 3
+   },
+   {
+    "quote": ": AMD Radeon 8060S Graphics",
+    "url": "https://note.com/mocchan/n/n9d727d1238b2",
+    "pass": 3
+   },
+   {
+    "quote": ": 128GB RAM＋1TB NVMe SSD（2TB構成モデルもあり）",
+    "url": "https://note.com/mocchan/n/n9d727d1238b2",
+    "pass": 3
+   },
+   {
+    "quote": "同等スペックの自作系ブランドより高く、Amazon掲載価格は100万円を超えることがあります",
+    "url": "https://note.com/mocchan/n/n9d727d1238b2",
+    "pass": 3
+   },
+   {
+    "quote": "国内Amazonの出品は英語キーボードモデルなど構成が混在しているため、配列の確認は必須です",
+    "url": "https://note.com/mocchan/n/n9d727d1238b2",
+    "pass": 3
+   },
+   {
+    "quote": "楽天市場では本体の取り扱いが確認できず、購入導線はAmazonまたはHP直販に限られます",
+    "url": "https://note.com/mocchan/n/n9d727d1238b2",
+    "pass": 3
+   },
+   {
+    "quote": "なおAmazon価格は楽天公式店より5万円ほど高いことがあるため、購入先の比較はしておきたいところです",
+    "url": "https://note.com/mocchan/n/n9d727d1238b2",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "ミニワークステーション ミニPCのおすすめ10選 ローカルAIからCAD・映像編集まで小型機で選ぶ｜ガジェット沼｜デスクすっきり環境",
+    "url": "https://note.com/mocchan/n/n9d727d1238b2",
+    "pass": 3
+   },
+   {
+    "quote": "ミニワークステーション ミニPCのおすすめ10選 ローカルAIからCAD・映像編集まで小型機で選ぶ",
+    "url": "https://note.com/mocchan/n/n9d727d1238b2",
+    "pass": 3
+   },
+   {
+    "quote": "デスクにタワー型ワークステーションを置く余裕はないけれど、性能は妥協したくない。そんな悩みを持つ人は増えています。",
+    "url": "https://note.com/mocchan/n/n9d727d1238b2",
+    "pass": 3
+   },
+   {
+    "quote": "ここ1〜2年で、手のひらサイズの筐体に16コアCPUや128GBメモリを積んだ機種が一気に増えました。",
+    "url": "https://note.com/mocchan/n/n9d727d1238b2",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、ローカルAI・CAD・映像編集といった用途別に、ミニワークステーションとして使えるミニPCを10台整理します。",
+    "url": "https://note.com/mocchan/n/n9d727d1238b2",
+    "pass": 3
+   },
+   {
+    "quote": "総合おすすめのミニワークステーション ミニPC",
+    "url": "https://note.com/mocchan/n/n9d727d1238b2",
+    "pass": 3
+   },
+   {
+    "quote": "まず1台選ぶなら、性能・拡張性・電源まわりのバランスがもっとも良い機種から見ていきます。",
+    "url": "https://note.com/mocchan/n/n9d727d1238b2",
+    "pass": 3
+   },
+   {
+    "quote": "ローカルでLLMを動かしたいけれど、専用GPUのVRAM 24GBという壁に何度もぶつかった。そんな経験をした方は多いのではないでしょうか。",
+    "url": "https://note.com/mocchan/n/n9d727d1238b2",
+    "pass": 3
+   },
+   {
+    "quote": "」です。普通のPC（パーソナルコンピュータ）がオフィス作業やネット閲覧を想定しているのに対し、ワークステーションは、科学計算・機械学習・映像制作・3Dモデリングなど、",
+    "url": "https://note.com/dear_zephyr4669/n/ncaa86442ad56",
+    "pass": 3
+   },
+   {
+    "quote": "🌾 バイオインフォマティクス（遺伝子解析・ゲノム解析）",
+    "url": "https://note.com/dear_zephyr4669/n/ncaa86442ad56",
+    "pass": 3
+   },
+   {
+    "quote": "🧱 建築・機械設計（CAD, FEM解析）",
+    "url": "https://note.com/dear_zephyr4669/n/ncaa86442ad56",
+    "pass": 3
+   },
+   {
+    "quote": "ワークステーションは高価で長期間運用する設備です。性能を最大限発揮するには、",
+    "url": "https://note.com/dear_zephyr4669/n/ncaa86442ad56",
+    "pass": 3
+   },
+   {
+    "quote": "セキュリティ対策（リモートアクセス、暗号化）",
+    "url": "https://note.com/dear_zephyr4669/n/ncaa86442ad56",
+    "pass": 3
+   },
+   {
+    "quote": "必要な性能を明確化する（CPUコア数・メモリ量・GPUメモリなど）",
+    "url": "https://note.com/dear_zephyr4669/n/ncaa86442ad56",
+    "pass": 3
+   },
+   {
+    "quote": "保守サポートのあるメーカーを選ぶ（DELL、HP、サイコムなど）",
+    "url": "https://note.com/dear_zephyr4669/n/ncaa86442ad56",
+    "pass": 3
+   },
+   {
+    "quote": "バックアップ体制を整備する（NASやクラウドと連携）",
+    "url": "https://note.com/dear_zephyr4669/n/ncaa86442ad56",
+    "pass": 3
+   },
+   {
+    "quote": "ワークステーションとは｜ゆな@株式会社インフラニア",
+    "url": "https://note.com/infrania_yuna/n/n0e767882b19b",
+    "pass": 3
+   },
+   {
+    "quote": "今回はワークステーションについての投稿です。",
+    "url": "https://note.com/infrania_yuna/n/n0e767882b19b",
+    "pass": 3
+   },
+   {
+    "quote": "ワークステーション（以下WS）とは前回の投稿で登場したパソコンよりも高性能なコンピュータのことを指します。",
+    "url": "https://note.com/infrania_yuna/n/n0e767882b19b",
+    "pass": 3
+   },
+   {
+    "quote": "業務用として安定性や速度を重視された設計が特徴的です。",
+    "url": "https://note.com/infrania_yuna/n/n0e767882b19b",
+    "pass": 3
+   },
+   {
+    "quote": "引用：ワークステーション wikipedia",
+    "url": "https://note.com/infrania_yuna/n/n0e767882b19b",
+    "pass": 3
+   },
+   {
+    "quote": "近年のパソコンはとても有能なため、パソコンがWSのスペックに近づいており境目が分かりづらくなっています。",
+    "url": "https://note.com/infrania_yuna/n/n0e767882b19b",
+    "pass": 3
+   },
+   {
+    "quote": "そのため、WSは動作の信頼やCPUなど様々な部分がパソコンよりも性能が高いという認識をしておくと良さそうです。",
+    "url": "https://note.com/infrania_yuna/n/n0e767882b19b",
+    "pass": 3
+   },
+   {
+    "quote": "WSもサーバーもどちらも高性能なコンピュータです。",
+    "url": "https://note.com/infrania_yuna/n/n0e767882b19b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "ワークステーションさいたま (@WS_Saitama) / X さいたま市と埼玉労働局が協働で運営する就労支援施設「ワークステーションさいたま」の公式アカウントです。 ワークステーションさいたまのイベント等に関する情報をお知らせします。 なお、返信に対する回答は行っておりません。",
+    "url": "https://x.com/WS_Saitama",
+    "pass": 3
+   },
+   {
+    "quote": "ワークステーションあおば（就労継続支援B型事業所） (@wsaoba) / X 趣味の世界へようこそ👏 タミヤ 1/24 スポーツカーシリーズ№.110 アンフィニ RX‐7 タイプR🚗💨 利用者さんが作ったのを預かって 無いパーツを取り寄せて コナンの佐藤刑事のFDを目指して改修してみました👮♀️ いい感じの赤を塗るのが難しかったです😆 #ワークステーションあおば #八戸",
+    "url": "https://x.com/wsaoba",
+    "pass": 3
+   },
+   {
+    "quote": "アプライド HPC・AIソリューション【公式】 (@applied_HPC_AI) on X 【MSI XpertStation WS300 の内部をご紹介】 これが MSI XpertStation WS300 の心臓部です。 中央に見えるのは NVIDIA Grace CPU Superchip。 一般的なワークステーションとは一線を画す、NVIDIA DGX Station Architecture ベースのAIワークステーションです。",
+    "url": "https://x.com/applied_HPC_AI/status/2066392750833160287",
+    "pass": 3
+   },
+   {
+    "quote": "Minisforum Japan【公式】 on X: \"自分だけのスタジオがここから始ま... 自分だけのスタジオがここから始まる🎬 今年7月に発売したばかりのMS-03 ワークステーションの開封の儀です🧙♂️ コンテンツ制作やローカルAIプロジェクトなどに最適な、コンパクトなAIミニワークステーションです😎 🔗 詳細はこちら： minisforum.jp ...",
+    "url": "https://x.com/Minisforum_JP/status/2108018517979361742",
+    "pass": 3
+   },
+   {
+    "quote": "ワークステーションあおば（就労継続支援B型事業所） on X: \"おはよう... ワクステです😀 お久しぶりの薪つくり作業🪓の投稿です😘 これだけ積んでいても1シーズンでなくなるんです😆 薪ストーブの暖炉がご家庭の笑顔をつないでくれたら嬉しいですね♪ ＃階上町 ＃ワークステーションあおば\"",
+    "url": "https://x.com/wsaoba/status/2107240666598121727",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "（株）ワークステーション | LinkedIn 概要 ウェブサイト http://www.workstation.co.jp （株）ワークステーションの外部リンク 業種 業務請負 会社規模 社員 201-500名 本社 大阪市 西区、大阪府 創立 1984",
+    "url": "https://jp.linkedin.com/company/（株）ワークステーション",
+    "pass": 3
+   },
+   {
+    "quote": "Workstation JobShare - LinkedIn Recruitment powered by Community & AI For agent: https://ws-jobshare.com/landing/collaborator For candidate: https://ws- | 株式会社ワークステーション（Workstation）は、外国人 ...",
+    "url": "https://www.linkedin.com/company/workstation-jobshare",
+    "pass": 3
+   },
+   {
+    "quote": "2026年から2033年までの10％のCAGRでの高性能ワークステーション Mark... Aug 11, 2026 · 高性能ワークステーション 市場の展望 はじめに 高性能ワークステーション市場は、通常、パフォーマンス、信頼性、処理能力の高い計算リソースを提供するコンピュータシステムとして定義され、特に科学研究、エンジニアリング、デジタルメディア制作 ...",
+    "url": "https://jp.linkedin.com/pulse/2026年から2033年までの10のcagrでの高性能ワークステーション-market-jcfae",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ワークステーション - Facebook Jan 18, 2026 · 当社の 物品販売事業部では抗原キットの販売をしております 品薄が続いていますが当社ではまだ在庫がございま すので卸し販売可能です。 1個1100円の100個入り ワンセットでございます。 ご要望あればご連絡下さい 。 ワークステーション Jul 16, 2022",
+    "url": "https://www.facebook.com/p/ワークステーション-100063733953220/",
+    "pass": 3
+   },
+   {
+    "quote": "ワークステーション | Aomori-shi Aomori - FacebookFacebook - log in or sign up株式会社ワークステーション | Osaka Osaka - Facebookワークステーションわかたけ - Facebookおたるワークステーション - FacebookWorkstation.com.inc | Davao City - Facebook ワークステーション 7y · Public 新年明けましておめでとうございます。 久しぶりの投稿です。 今日は仕事始めで昨年からの仕掛かりの作業が山の様 にあります。 仕事がある事は嬉しい事ですが、お正月休みで鈍った Connect with friends and the world around you on Facebook. Jun 1, 2023 · 株式会社ワークステーション, Osaka.",
+    "url": "https://www.facebook.com/workstationaomori/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ワークステーション | Osaka Osaka - Facebookワークステーションわかたけ - Facebookおたるワークステーション - FacebookWorkstation.com.inc | Davao City - Facebook Jun 1, 2023 · 株式会社ワークステーション, Osaka. 53 likes. 医療福祉の人材紹介・派遣、ゴルフ場キャディ及び旅館仲居の正社員採用。 関西で38年の実績。 face to face を大切に、一人一人に向き合う会社です。 採用求人サイトからご応募できます！ ワークステーションから就職をされた方が今日、一人 暮らしをスタートされました。 頑張ってください。 応 援しています。 たび丸君が来てくれました。 草津市パワフル交流イベントで出張販売です。 メンバーさんのお母さんの素敵な作品です。 10月17日（13時3",
+    "url": "https://www.facebook.com/workstation.corp/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www2.ai-link.ne.jp/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.few.co.jp/small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.workstation.co.jp/company/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.workstation.co.jp/company/index.html?lang=ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://work-station.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://workstation-inc.net/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.workstation.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blog.form-mailer.jp/useful/howto_write_inquirymail/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mocchan/n/n9d727d1238b2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/workstation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/dear_zephyr4669/n/ncaa86442ad56",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/infrania_yuna/n/n0e767882b19b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/WS_Saitama",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/wsaoba",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/applied_HPC_AI/status/2066392750833160287",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Minisforum_JP/status/2108018517979361742",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/（株）ワークステーション",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/workstation-jobshare",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/pulse/2026年から2033年までの10のcagrでの高性能ワークステーション-market-jcfae",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/ワークステーション-100063733953220/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/workstationaomori/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/workstation.corp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/wsaoba",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/wsaoba/status/2107240666598121727",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ワークステーション 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "https://eht.co.jp/small-lot/",
+    "https://www.few.co.jp/small-lot/",
+    "https://kiban-implementation.com/genre/small-lot-best3/",
+    "https://arrow-sg.co.jp/prototype/",
+    "https://kouno-ss.com/small-lot/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ワークステーション 会社概要 事業内容",
+   "results": [
+    "https://www.workstation.co.jp/company/outline/",
+    "https://www.workstation.co.jp/company/index.html?lang=ja",
+    "https://work-station.co.jp/company/",
+    "https://job.mynavi.jp/28/pc/search/corp63844/outline.html",
+    "http://www2.ai-link.ne.jp/workstation/company.html",
+    "https://workstation-inc.net/company/",
+    "https://workstation-inc.net/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ワークステーション お問い合わせ メール",
+   "results": [
+    "https://workstation-inc.net/contact/",
+    "https://www.workstation.co.jp/contact/",
+    "https://blog.form-mailer.jp/useful/howto_write_inquirymail/",
+    "https://jp.ext.hp.com/prod/workstations/solutions/form/creative_pros_mws/",
+    "https://pcsupport.lenovo.com/jp/ja/products/workstations/contactus",
+    "https://www.dell.com/ja-jp/shop/lp/contact-us",
+    "https://www.dell.com/support/incidents-online/ja-jp/contactus/dynamic"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ワークステーション",
+   "results": [
+    "https://note.com/mocchan/n/n9d727d1238b2",
+    "https://note.com/workstation",
+    "https://note.com/dear_zephyr4669/n/ncaa86442ad56",
+    "https://note.com/infrania_yuna/n/n0e767882b19b",
+    "https://note.com/ragemax/n/n724e9f703076",
+    "https://note.com/gadge_log/n/nba6f8a7f8513",
+    "https://note.com/icchi_thoughts/n/ncf9fccb966e9"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ワークステーション",
+   "results": [
+    "https://x.com/WS_Saitama",
+    "https://x.com/wsaoba",
+    "https://x.com/applied_HPC_AI/status/2066392750833160287",
+    "https://x.com/Minisforum_JP/status/2108018517979361742",
+    "https://x.com/ottoserver",
+    "https://help.x.com/en/using-x/create-x-account",
+    "https://x.com/applied_HPC_AI/status/2119686427352969269"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ワークステーション",
+   "results": [
+    "https://jp.linkedin.com/company/（株）ワークステーション",
+    "https://www.linkedin.com/company/workstation-jobshare",
+    "https://www.linkedin.com/showcase/zbyhp/",
+    "https://jp.linkedin.com/pulse/2026年から2033年までの10のcagrでの高性能ワークステーション-market-jcfae",
+    "https://uk.linkedin.com/in/benm81",
+    "https://ga.linkedin.com/products/nowsecure-workstation/",
+    "https://in.linkedin.com/in/techez-care"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ワークステーション",
+   "results": [
+    "https://www.facebook.com/p/ワークステーション-100063733953220/",
+    "https://www.facebook.com/workstationaomori/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/workstation.corp/",
+    "https://www.facebook.com/p/ワークステーションわかたけ-100057389541061/",
+    "https://www.facebook.com/p/おたるワークステーション-61564918292473/",
+    "https://www.facebook.com/p/Workstationcominc-61566602894180/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ワークステーション note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/藤原岳史",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://plus-note.jp/message.html",
+    "https://note.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ワークステーション X 投稿",
+   "results": [
+    "https://x.com/wsaoba",
+    "https://x.com/wsaoba/status/2107240666598121727",
+    "https://search.yahoo.co.jp/realtime/search/ワークステーション/",
+    "https://help.x.com/ja/using-x/edit-post",
+    "https://www.koukoku.jp/service/suketto/marketer/learn/【x｜投稿作成】xで投稿してみよう/",
+    "https://help.x.com/ja/using-x/how-to-post",
+    "https://www.ownly.jp/sslab/x-scheduled-post-procedure"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索9回）"
+ }
+}

@@ -1,0 +1,1013 @@
+{
+ "name": "Arva",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T07:39:19.246366+00:00",
+ "official_url": "https://www.arva.ai",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Reviews processed every month",
+    "url": "https://arva.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Increase in straight-through processing",
+    "url": "https://arva.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Alert resolution across production deployment",
+    "url": "https://arva.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "AgentCore turns analyst feedback and real-world decisions into continuous, controlled improvements to Arva’s AI Agents. Every change is tested, versioned and validated before reaching production.",
+    "url": "https://arva.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Proprietary models built for accuracy",
+    "url": "https://arva.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Arva trains proprietary models to solve the repeatable weak points where general-purpose models fall short. The first is Arva Intel, built for high-accuracy entity enrichment and research.",
+    "url": "https://arva.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Production-ready agents, each held to a measurable accuracy standard and deployed into your existing systems with no minimal lift. Each agent seamlessly works with AgentCore, our continuous learning infrastructure.",
+    "url": "https://arva.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Turn banking processes and procedures into production-ready AI Agents.",
+    "url": "https://arva.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Continuously improves Agents from analyst feedback, with every change tested and controlled.",
+    "url": "https://arva.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Automates customer and business onboarding, verification and risk assessment.",
+    "url": "https://arva.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Our CDD and EDD processes are powered by Arva, the quality of analysis across entity type, ownership and business activities is consistently high, and our team is onboarding clients considerably faster than before.\"",
+    "url": "https://arva.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Senior Director Client Onboarding & TM",
+    "url": "https://arva.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "When critical information is missing, most compliance teams fall back on manual requests, slowing onboarding and investigations. Arva automates EDD checks end-to-end, ensuring nothing slips through the cracks while reducing case-handling time.",
+    "url": "https://arva.ai/agents/enhance-due-diligence",
+    "pass": 1
+   },
+   {
+    "quote": "All results are packaged into a clear, auditable profile that analysts can act on immediately, turning what used to take days into minutes.",
+    "url": "https://arva.ai/agents/enhance-due-diligence",
+    "pass": 1
+   },
+   {
+    "quote": "The outcome: faster resolution, fewer RFIs, and a defensible, regulator-ready EDD process.",
+    "url": "https://arva.ai/agents/enhance-due-diligence",
+    "pass": 1
+   },
+   {
+    "quote": "We enrich and decide against your procedure — and show our working.",
+    "url": "https://arva.ai/agents/enhance-due-diligence",
+    "pass": 1
+   },
+   {
+    "quote": "Prove it's correct. Then automate it.",
+    "url": "https://arva.ai/agents/enhance-due-diligence",
+    "pass": 1
+   },
+   {
+    "quote": "\"Our CDD and EDD processes are powered by Arva, the quality of analysis across entity type, ownership and business activities is consistently high, and our team is onboarding clients considerably faster than before.\"",
+    "url": "https://arva.ai/agents/enhance-due-diligence",
+    "pass": 1
+   },
+   {
+    "quote": "Senior Director Client Onboarding & TM",
+    "url": "https://arva.ai/agents/enhance-due-diligence",
+    "pass": 1
+   },
+   {
+    "quote": "Risk Profiling + Contextual Flags",
+    "url": "https://arva.ai/agents/enhance-due-diligence",
+    "pass": 1
+   },
+   {
+    "quote": "Verify work and professional backgrounds. Arva checks employment records, affiliations, and career timelines to validate claims and spot anomalies.",
+    "url": "https://arva.ai/agents/enhance-due-diligence",
+    "pass": 1
+   },
+   {
+    "quote": "Preserve prior findings while adding new sources and review outcomes over time.",
+    "url": "https://arva.ai/agents/enhance-due-diligence",
+    "pass": 1
+   },
+   {
+    "quote": "Risk-Based Prioritisation",
+    "url": "https://arva.ai/agents/enhance-due-diligence",
+    "pass": 1
+   },
+   {
+    "quote": "Fits your existing review programme.",
+    "url": "https://arva.ai/agents/enhance-due-diligence",
+    "pass": 1
+   },
+   {
+    "quote": "Connect ongoing diligence to the customer data, case tools, and review processes your team already uses—without replacing the full compliance stack.",
+    "url": "https://arva.ai/agents/enhance-due-diligence",
+    "pass": 1
+   },
+   {
+    "quote": "Because it's one of the largest, least-solved problems in the global economy — and because the stakes are human. Money laundering is what makes fraud, trafficking, and organised crime pay. Stopping the money is how you stop the harm.",
+    "url": "https://arva.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "That asymmetry is the point. Criminal networks already operate at machine speed — automated, adaptive, borderless. The teams defending against them have been left with checklists, swivel-chair reviews, and copy-paste. We started Arva because the people protecting the financial system deserve better tools than the people attacking it.",
+    "url": "https://arva.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Built by people who've lived the problem",
+    "url": "https://arva.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Arva was founded in 2024 by Rhim Shah and Oli Wales, and brings together operators, compliance practitioners, and engineers from fintech, banking, and AI research. We work from London and New York, close to the customers and regulators we build for.",
+    "url": "https://arva.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Rhim previously advised on product at Revolut Business, where he saw first-hand how manual verification throttles onboarding and buries compliance teams. He founded Arva to close the gap between what regulation demands and what technology delivers.",
+    "url": "https://arva.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Oli was previously Chief Product Engineer at Seal, building applied AI systems in regulated environments. At Arva he leads research and engineering — and the evaluation discipline that makes our agents deployable in banks.",
+    "url": "https://arva.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Backed by investors who bet on hard problems",
+    "url": "https://arva.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Our security and AI-risk programmes are documented openly — see our Security Center and AI Risk Management.",
+    "url": "https://arva.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Our first priority is creating value for customers. Our second is building a team people genuinely grow in. Ego comes last — collective success is the point.",
+    "url": "https://arva.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We're a small team taking on one of the biggest problems in finance — and we hire people who want the responsibility that comes with that. Arvanauts get real ownership from day one, sit beside the founders and our customers, and ship work that matters in weeks, not quarters.",
+    "url": "https://arva.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Real problems, real accountability, no waiting your turn.",
+    "url": "https://arva.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Research notes, product updates, and company developments — straight from the team.",
+    "url": "https://arva.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Today we're launching Arva Research, the research lab inside Arva AI dedicated to closing that gap. The lab builds the proprietary models and infrastructure that let banks automate their highest-risk decisions and its first outputs are already running in production at global financial institutions, including a top-10 US bank.",
+    "url": "https://arva.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Writing about Arva? Access high-resolution founder photos, brand marks, and our company boilerplate in our Media Kit. For press inquiries:",
+    "url": "https://arva.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "What impressed us most wasn’t the speed, it was the depth of the investigations!",
+    "url": "https://arva.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "What impressedwas the depth of the investigations. Arva consistently surfaces relationships, ownership structures, that would take an analyst significantly longer to uncover manually.",
+    "url": "https://arva.ai/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Our operating principles",
+    "url": "https://arva.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We hold a high bar in every detail, from product quality to how we communicate and support customers, even when no one is watching. We make an intense effort to learn and expand our knowledge, and redefine what excellence means as we grow.",
+    "url": "https://arva.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We take initiative without waiting to be asked, communicate early and clearly, are always curious, and continuously improve what we build and how we work.",
+    "url": "https://arva.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We know how to be resourceful, creative, and find unconventional ways to get things done. We love to challenge the default, move fast, experiment, and find a way around obstacles rather than accepting them. Whether it’s building product, solving customer problems, or closing deals, we are always thinking: there’s got to be a smarter, faster way to do this.",
+    "url": "https://arva.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Writing about Arva? Access high-resolution founder photos, brand marks, and our company boilerplate in our Media Kit. For press inquiries:",
+    "url": "https://arva.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "In a world where manufacturing gets more and more blurred, Arva continues to develop and manufacture in France. The proximity of their factories with their users, and the respect for the environment and working conditions, translate into high-quality products.",
+    "url": "https://gear.lacolinaretreat.jp/arva/",
+    "pass": 3
+   },
+   {
+    "quote": "SKITRIP 240 probe",
+    "url": "https://gear.lacolinaretreat.jp/arva/",
+    "pass": 3
+   },
+   {
+    "quote": "ACCESS 240 probe",
+    "url": "https://gear.lacolinaretreat.jp/arva/",
+    "pass": 3
+   },
+   {
+    "quote": "Arva Bivy Pro ビバーク バッグ",
+    "url": "https://www.mgaffaires.com/ja/41_arva",
+    "pass": 3
+   },
+   {
+    "quote": "Bivy Pro Arva ビバーク バッグ Bivy Pro Arva は、他のバッグのような Bivy バッグではなく、非常に技術的で、静的にだけでなく移動中でも Bivy で使用できるように設計されています",
+    "url": "https://www.mgaffaires.com/ja/41_arva",
+    "pass": 3
+   },
+   {
+    "quote": "腕と脚の開口部のおかげで、Bivy Pro をサーマルポンチョのように着用できます",
+    "url": "https://www.mgaffaires.com/ja/41_arva",
+    "pass": 3
+   },
+   {
+    "quote": "ArvaProマスクマスク/ノーズマスク Pro Mask Arvaは、鼻と口を保護する100％ネオプレンマスクです",
+    "url": "https://www.mgaffaires.com/ja/41_arva",
+    "pass": 3
+   },
+   {
+    "quote": "Bag Rescuer 25 Pro Arva",
+    "url": "https://www.mgaffaires.com/ja/41_arva",
+    "pass": 3
+   },
+   {
+    "quote": "バックパックRescuer25Pro Arva Rescuer 25 Proは、ハイキングやデイスキーに最適なバックパックです",
+    "url": "https://www.mgaffaires.com/ja/41_arva",
+    "pass": 3
+   },
+   {
+    "quote": "コーデュラ強化生地で設計されたRescuerProは、集中的な使用に適しています",
+    "url": "https://www.mgaffaires.com/ja/41_arva",
+    "pass": 3
+   },
+   {
+    "quote": "Bag Rescuer 32 Pro Arva",
+    "url": "https://www.mgaffaires.com/ja/41_arva",
+    "pass": 3
+   },
+   {
+    "quote": "バックパックRescuer32Pro Arva Rescuer 32 Proは、冬の日帰り旅行に最適なバックパックです",
+    "url": "https://www.mgaffaires.com/ja/41_arva",
+    "pass": 3
+   },
+   {
+    "quote": "Neo BT Pro Arva 雪崩被害者探知機Arva シリーズの最新製品である Neo BT Pro は、最高級のプロフェッショナル向けアナログ/デジタル雪崩被害者探知機です",
+    "url": "https://www.mgaffaires.com/ja/41_arva",
+    "pass": 3
+   },
+   {
+    "quote": "DVA Neo BT Pro は最大 4 人の犠牲者を識別でき、4 人を超えると「+」という表示が表示されます",
+    "url": "https://www.mgaffaires.com/ja/41_arva",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Arva was founded in 2024 by Rhim Shah and Oli Wales, and brings together operators, compliance practitioners, and engineers from fintech, banking, and AI research. We work from London and New York, close to the customers and regulators we build for.",
+    "url": "https://arva.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "An applied research lab, not a feature factory",
+    "url": "https://arva.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "In a world where manufacturing gets more and more blurred, Arva continues to develop and manufacture in France. The proximity of their factories with their users, and the respect for the environment and working conditions, translate into high-quality products.",
+    "url": "https://gear.lacolinaretreat.jp/arva/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "— carrying connotations of versatility and power.",
+    "url": "https://arva.ai/about-us",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "√ Expert-curated √ Guide-tested √ Delivery to all ski resorts in Japan",
+    "url": "https://gear.lacolinaretreat.jp/arva/",
+    "pass": 3
+   },
+   {
+    "quote": "国籍や人種の隔たりをなくし、日本を愛する多国籍企業として全事業を通して縁する全ての人、地域、社会に幸せの循環を築いて参ります",
+    "url": "https://www.arvas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ARVASは、人材派遣事業・日本語学校事業などを通じて外国人の方々が日本で生活する上で不安に感じられる様々な要素を一貫してサポートし続け、約10年経過いたしました",
+    "url": "https://www.arvas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "実際に日本企業で就労経験があるスタッフが言語や日本の文化や生活習慣について、理解を深められるようサポートし、即戦力として業績に貢献できるよう指導しております",
+    "url": "https://www.arvas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本での就労を諦めてしまう原因の一つである語学を習得させると共に、働く上で必要になる文化の違いまで教育していきます",
+    "url": "https://www.arvas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "また、親切・丁寧を前提とした上で、専門学校から大学院まで多様な目標に向かって、正しい日本語を身に付けていきます",
+    "url": "https://www.arvas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "合わせて、日本での生活や就職、文化の違いなどを踏まえた上で、日系企業への就職を考えている方へ、日本語の運用力を高め、「使える日本語・就業能力」の習得を目指します",
+    "url": "https://www.arvas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "「日本」を感じていただけるコースをご用意してお待ちしております",
+    "url": "https://www.arvas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本と海外の両者に無い価値を提供することでお互いの利益につながる活動をしていきます",
+    "url": "https://www.arvas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都台東区北上野1丁目5-3",
+    "url": "https://www.arvas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Italian restaurant in Tokyo – Arva – Aman Tokyo",
+    "url": "https://www.aman.com/hotels/aman-tokyo/dining/arva",
+    "pass": 3
+   },
+   {
+    "quote": "Kyoto, Japan",
+    "url": "https://www.aman.com/hotels/aman-tokyo/dining/arva",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo, Japan",
+    "url": "https://www.aman.com/hotels/aman-tokyo/dining/arva",
+    "pass": 3
+   },
+   {
+    "quote": "Ise-Shima, Japan",
+    "url": "https://www.aman.com/hotels/aman-tokyo/dining/arva",
+    "pass": 3
+   },
+   {
+    "quote": "Derived from the Latin word for ‘arable’ or ‘cultivated,’ Arva embodies the essence of ‘cucina del raccolto’—Italy’s harvest cuisine. Rooted in tradition, Arva at Aman Tokyo transforms the finest seasonal ingredients into simple yet flavourful dishes, curating a dining experience that is comforting, classic and deeply connected to Italian culinary heritage.",
+    "url": "https://www.aman.com/hotels/aman-tokyo/dining/arva",
+    "pass": 3
+   },
+   {
+    "quote": "Celebrating Italian heritage and tradition, Arva at Aman Tokyo honours time-tested recipes, remaining true to the essence of each dish.",
+    "url": "https://www.aman.com/hotels/aman-tokyo/dining/arva",
+    "pass": 3
+   },
+   {
+    "quote": "Aman Kyoto, Japan",
+    "url": "https://www.aman.com/hotels/aman-tokyo/dining/arva",
+    "pass": 3
+   },
+   {
+    "quote": "Amanemu, Japan",
+    "url": "https://www.aman.com/hotels/aman-tokyo/dining/arva",
+    "pass": 3
+   },
+   {
+    "quote": "Aman Residences, Tokyo, Japan",
+    "url": "https://www.aman.com/hotels/aman-tokyo/dining/arva",
+    "pass": 3
+   },
+   {
+    "quote": "Aman Tokyo, Japan",
+    "url": "https://www.aman.com/hotels/aman-tokyo/dining/arva",
+    "pass": 3
+   },
+   {
+    "quote": "ARVA - GIOIA JAPAN -イタリアワイン・ジオイアジャパン-",
+    "url": "https://www.gioiajp.com/restaurantandbar/arva/",
+    "pass": 3
+   },
+   {
+    "quote": "GIOIA JAPAN -イタリアワイン・ジオイアジャパン-",
+    "url": "https://www.gioiajp.com/restaurantandbar/arva/",
+    "pass": 3
+   },
+   {
+    "quote": "アマン東京 33F",
+    "url": "https://www.gioiajp.com/restaurantandbar/arva/",
+    "pass": 3
+   },
+   {
+    "quote": "住所：東京都千代田区大手町1-5-6 大手町タワー",
+    "url": "https://www.gioiajp.com/restaurantandbar/arva/",
+    "pass": 3
+   },
+   {
+    "quote": "ホームページ：https://www.aman.com/ja-jp/resorts/aman-tokyo/arva-the-restaurant",
+    "url": "https://www.gioiajp.com/restaurantandbar/arva/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Arva Avalanche Gear | La Colina Outdoor Gear — From avalanche transceivers to beacons, shovels, probes, backpacks, back protectors, and accessories, ARVA’s main focus has always been to provide a safe and fun experience in the mountains.",
+    "url": "https://gear.lacolinaretreat.jp/arva/",
+    "pass": 3
+   },
+   {
+    "quote": "【楽天市場】雪崩ビーコン バックカントリー アルバ ARVA EVO5+ エボ... — 雪崩安全対策品の老舗フランスアルプス 信頼のトップブランド ARVA（アルバ） アルバ エボ5 コンパクトアバランチビーコン ARVA製史上最小のアバランチビーコン 捜索受信幅（横）：50m 超ウルトラコンパクト なんと、手のひらサイズのビーコンが登場！",
+    "url": "https://item.rakuten.co.jp/100mvolt/arva-evo-5/",
+    "pass": 3
+   },
+   {
+    "quote": "雪崩被害者検出器のフランスのメーカー、Arva — Arva \"Snow Safety Equipment\"は、雪崩の犠牲者、特にDVA（雪崩犠牲者検出器）を見つけるための最先端の装置を開発および製造しています。 Arvaブランドは、愛好家や専門の救助者によって世界中で認められています。 私たちのeショップには、次のものがあります。",
+    "url": "https://www.mgaffaires.com/ja/41_arva",
+    "pass": 3
+   },
+   {
+    "quote": "【楽天市場】雪崩ビーコン バックカントリー アルバ ARVA EVO5 エボフ... — 商品説明 arva アルバ ビーコン EVO5+ / EVO5P 最大限のパフォーマンスで最小限のサイズ FEATURES 50mのサーチ・ストリップ幅 3つのアンテナを備え、信号サーチの精度とファインサーチの検出の可能性を高めています オートテストモードにより、主要機能の正しい ...",
+    "url": "https://item.rakuten.co.jp/auc-bayleaf/arva_evo5/",
+    "pass": 3
+   },
+   {
+    "quote": "ARVA | 山とアウトドア専門店 ロッジ — 山とアウトドア専門店 ロッジ 3,980円（税込）以上お買い上げで 送料無料! 用品から探す ブランドから探す メニュー 検索",
+    "url": "https://www.e-lodge.jp/brand/arva",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ARVAS — ARVASに関わる全ての人が 幸せであることを維持しつつ、 企業価値の最大化・事業拡大を目指します。 ARVASは、人材派遣事業・日本語学校事業などを通じて外国人の方々が日本で生活する上で不安に感じられる様々な要素を一貫してサポートし続け、約10年経過いたしました。今日に至っては ...",
+    "url": "https://www.arvas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Italian restaurant in Tokyo – Arva – Aman Tokyo — Arva at Aman Tokyo offers seasonal Italian dishes with panoramic city views, curating a dining experience that is comforting and classic. Book today.",
+    "url": "https://www.aman.com/hotels/aman-tokyo/dining/arva",
+    "pass": 3
+   },
+   {
+    "quote": "Arva – Tokyo - a MICHELIN Guide Restaurantアマン東京 イタリアンレストラン アルヴァ - AmanARVA - GIOIA JAPAN -イタリアワイン・ジオイアジャパン-株式会社ARVASArva - Tokyo Japan Restaurant GuideArva — Tokyo Modern Italian with Japanese Influences — His work is a cross-fertilization of the knowledge of Japanese farmers with his own experience in Italy, particularly in the Veneto region. Vegetables and fruit bring lively colour to simple, mo",
+    "url": "https://guide.michelin.com/is/en/tokyo-region/tokyo/restaurant/arva-1207977",
+    "pass": 3
+   },
+   {
+    "quote": "ARVA - GIOIA JAPAN -イタリアワイン・ジオイアジャパン- — ARVA アルヴァ 季節の恵みを活かしたシンプルで誠実なイタリア料理をご堪能ください。 アルヴァは、アマンがグループとしてスタートしたイタリア料理の新しいコンセプトです。",
+    "url": "https://www.gioiajp.com/restaurantandbar/arva/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ARVAS — JAPANESE LANGUAGE SCHOOL 「日本を感じる」現場主義の 即戦力となる人材を育てる。 日本での就労を諦めてしまう原因の一つである語学を習得させると共に、働く上で必要になる文化の違いまで教育していきます。落ち着いた雰囲気の兵庫県加東市に校舎を置くことで、学習に集中できる環境を整えて ...",
+    "url": "https://www.arvas.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Arva - Tokyo Japan Restaurant Guide — Located on the 33rd floor with views of the Imperial Palace Gardens and Mount Fuji in the distance, the restaurant Arva, a newly launched in January 2018, offers bold, creative and heart-warming Italian dishes using the freshest ingredients from Japan, Italy and around the world.",
+    "url": "https://japanrestaurant.net/en/shop/arva/",
+    "pass": 3
+   },
+   {
+    "quote": "Sample Case Study Report (ARVA) - MGMT 6091- Operations ... — Arva’s concern about the ordering and warehousing of the required material (treated maple) can be addressed by adopting a balanced inventory practice that optimizes total inventory costs.",
+    "url": "https://www.studocu.com/en-ca/document/fanshawe-college/operations-management/sample-case-study-report-arva/49577936",
+    "pass": 3
+   },
+   {
+    "quote": "SAMPLE Case Study Report ARVA .docx - MGMT 6091-...Sample CASE Study (ARVA) - Case Study 1 – Arva Furniture Ron ...SAMPLE CASE STUDY (ARVA) W24.docx - Case Study 1 - Arva ...Case Study-2 MGMT6091.docx - MGMT 6091- Operations...Arva Industries case study - Rebuilding a fixture nobody had ...Case Study Analysis: Operations Management at Arva Furniture — Nov 21, 2021 · Arva’s concern about the orderi",
+    "url": "https://www.coursehero.com/file/118309520/SAMPLE-Case-Study-Report-ARVA-docx/",
+    "pass": 3
+   },
+   {
+    "quote": "Sample CASE Study (ARVA) - Case Study 1 – Arva Furniture Ron ... — Ron Hill and his wife Debora have are the founders of Arva Furniture, a small-sized company in Arva, north of London Ontario that produces wooden yard and patio furniture.",
+    "url": "https://www.studocu.com/en-ca/document/fanshawe-college/operations-management/sample-case-study-arva/49577928",
+    "pass": 3
+   },
+   {
+    "quote": "SAMPLE CASE STUDY (ARVA) W24.docx - Case Study 1 - Arva ... — Case Study 1 - Arva Furniture Ron Hill and his wife Debora have are the founders of Arva Furniture, a small-sized company in Arva, north of London Ontario that produces wooden yard and patio furniture.",
+    "url": "https://www.collegesidekick.com/study-docs/5175428",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Arva (@ArvaIntel) / X Arva is at The Iowa Renewable Fuels Summit, the Midwest’s largest biofuels policy conference. We’re looking forward to conversations on CI scoring, traceability, and operationalizing 45Z from field to facility.",
+    "url": "https://x.com/ArvaIntel",
+    "pass": 3
+   },
+   {
+    "quote": "Arva (@Arva_2008) / X 55 532 Arva @Arva_2008 14h taking her out to see a migrating herd of tectonic beetle Shrimp Rider 🇭🇹 🇩🇴 🏳️⚧",
+    "url": "https://x.com/Arva_2008",
+    "pass": 3
+   },
+   {
+    "quote": "Arva (@arva_co) / X 𝐀𝐑𝐕𝐀.𝐂𝐎 | Jewellery from Singapore (@arva.co) • Instagram photo From instagram.com Arva @arva_co",
+    "url": "https://x.com/arva_co",
+    "pass": 3
+   },
+   {
+    "quote": "Arva Rice (@arvarice) / X Arva Rice is President and CEO, New York Urban League, advocate for women and girl issues, proud Harlemite, and even prouder Auntie.",
+    "url": "https://x.com/arvarice",
+    "pass": 3
+   },
+   {
+    "quote": "Arva (@Arva_) / X 1 12 Arva @Arva_ Nov 12, 2024 The Kandi Shop: Sweater Weather with Kandi Burruss amazon.com",
+    "url": "https://x.com/Arva_",
+    "pass": 3
+   },
+   {
+    "quote": "或葉@長期卓 ️ (@arva_EMT) / X 固定用 全身立ち絵練習中の万年初心者です🎲 🔄 どちらものんびり巡回 無言フォローにてお迎えにいきます！ リトリン lit.link/arva_EMT #TRPG自己紹介カード #TRPG好きと繋がりたい",
+    "url": "https://x.com/arva_EMT",
+    "pass": 3
+   },
+   {
+    "quote": "えりぴよ (@a_arva) / Posts / X Dec 30, 2022 · えりぴよ (@a_arva) - Posts - ギャンデミあいすちゃん推しです | X (formerly Twitter)",
+    "url": "https://x.com/a_arva",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Arva - LinkedIn Arva is an environmental intelligence (EI) engine linking agriculture and the corporations that depend on it - supporting profitable farms, resilient supply chains, and defensible reporting.",
+    "url": "https://www.linkedin.com/company/arva-intelligence",
+    "pass": 3
+   },
+   {
+    "quote": "Arva AI - LinkedIn Arva AI is a Google-backed research company deploying AI agents with industry-leading accuracy across critical banking operations, from financial crime compliance to lending.",
+    "url": "https://www.linkedin.com/company/arva-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Arva Industries - LinkedIn Arva Industries Inc. (ARVA) designs and builds heavy equipment products for mining, rail maintenance, defense, and other sectors including construction, industrial, utilities, and marine.",
+    "url": "https://ca.linkedin.com/company/arva",
+    "pass": 3
+   },
+   {
+    "quote": "ARVA Laboratorio de Análisis Industriales, S.A. de C.V ... ARVA Laboratorio de Análisis Industriales, S.A. de C.V. | 82 seguidores en LinkedIn. Laboratorio acreditado en análisis de agua, alimentos, metales y estudios microbiológicos. | Análisis de agua...",
+    "url": "https://mx.linkedin.com/company/arvalaboratorio",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Arva Area Development Association - Facebook Oct 5, 2026 · From 26th July – 2nd August, Arva will come alive with a week of fun, community spirit and unforgettable moments. Whether you’re joining us with family, friends or simply looking to enjoy the festival atmosphere,there’s something for everyone.",
+    "url": "https://www.facebook.com/p/Arva-Area-Development-Association-100064939620521/",
+    "pass": 3
+   },
+   {
+    "quote": "Arva Intelligence | Houston TX - FacebookArva Snow Safety Equipment | Annecy-le-Vieux - FacebookArkansas Virtual Academy at K12 | Little Rock AR - FacebookArva Management Services | Hyderabad - FacebookArva.co | Singapore Singapore - FacebookAʀᴠᴀ | Dhaka - Facebook Oct 22, 2026 · Arva's CropForce™ platform combines primary field- level data with scientific models and AI-driven analysis to help qua",
+    "url": "https://www.facebook.com/arvaintelligence/",
+    "pass": 3
+   },
+   {
+    "quote": "Arva Snow Safety Equipment | Annecy-le-Vieux - FacebookArkansas Virtual Academy at K12 | Little Rock AR - FacebookArva Management Services | Hyderabad - FacebookArva.co | Singapore Singapore - FacebookAʀᴠᴀ | Dhaka - Facebook Nov 23, 2026 · At ARVA, we're proud to support this behind-the-scenes work: 🔧 Around 1,500 airbags serviced every year. 📡 1,200 - 1,500 avalanche beacons checked for professio",
+    "url": "https://www.facebook.com/Arvasnowsafetyequipment/",
+    "pass": 3
+   },
+   {
+    "quote": "Arkansas Virtual Academy at K12 | Little Rock AR - FacebookArva Management Services | Hyderabad - FacebookArva.co | Singapore Singapore - FacebookAʀᴠᴀ | Dhaka - Facebook Fall fun is coming to ARVA! Join us on October 30th for an Adventure Day outing in your area. We’ll enjoy fall- themed activities while connecting with ARVA students, Instead of choosing randomly, find the option that matches your",
+    "url": "https://www.facebook.com/ArkansasVirtualAcademy/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://arva.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arva.ai/agents/enhance-due-diligence",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arva.ai/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arva.ai/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arva.ai/careers",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://gear.lacolinaretreat.jp/arva/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://item.rakuten.co.jp/100mvolt/arva-evo-5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mgaffaires.com/ja/41_arva",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://item.rakuten.co.jp/auc-bayleaf/arva_evo5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arvas.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aman.com/hotels/aman-tokyo/dining/arva",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://guide.michelin.com/is/en/tokyo-region/tokyo/restaurant/arva-1207977",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.gioiajp.com/restaurantandbar/arva/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arvas.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.studocu.com/en-ca/document/fanshawe-college/operations-management/sample-case-study-report-arva/49577936",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.coursehero.com/file/118309520/SAMPLE-Case-Study-Report-ARVA-docx/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.studocu.com/en-ca/document/fanshawe-college/operations-management/sample-case-study-arva/49577928",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.collegesidekick.com/study-docs/5175428",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/ArvaIntel",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Arva_2008",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/arva_co",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/arvarice",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/arva-intelligence",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/arva-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/arva",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mx.linkedin.com/company/arvalaboratorio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Arva-Area-Development-Association-100064939620521/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/arvaintelligence/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Arvasnowsafetyequipment/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ArkansasVirtualAcademy/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Arva_",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/arva_EMT",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/a_arva",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Arva 日本 導入",
+   "results": [
+    "https://gear.lacolinaretreat.jp/arva/",
+    "https://item.rakuten.co.jp/100mvolt/arva-evo-5/",
+    "https://www.mgaffaires.com/ja/41_arva",
+    "https://item.rakuten.co.jp/auc-bayleaf/arva_evo5/",
+    "https://www.e-lodge.jp/brand/arva",
+    "https://response.jp/article/2026/11/21/419303.html",
+    "https://www.subaru.co.jp/news/2026_06_06_101600/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arva 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.arvas.co.jp/",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arva Japan",
+   "results": [
+    "https://www.aman.com/hotels/aman-tokyo/dining/arva",
+    "https://guide.michelin.com/is/en/tokyo-region/tokyo/restaurant/arva-1207977",
+    "https://www.gioiajp.com/restaurantandbar/arva/",
+    "https://www.arvas.co.jp/",
+    "https://japanrestaurant.net/en/shop/arva/",
+    "https://madebymagazine.com/places/arva-tokyo-restaurant",
+    "https://www.aman.com/ja-jp/hotels/aman-tokyo/dining/arva"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arva manufacturing customer case study",
+   "results": [
+    "https://www.studocu.com/en-ca/document/fanshawe-college/operations-management/sample-case-study-report-arva/49577936",
+    "https://www.coursehero.com/file/118309520/SAMPLE-Case-Study-Report-ARVA-docx/",
+    "https://www.studocu.com/en-ca/document/fanshawe-college/operations-management/sample-case-study-arva/49577928",
+    "https://www.collegesidekick.com/study-docs/5175428",
+    "https://www.coursehero.com/file/101462590/Case-Study-2/",
+    "https://jyotenterprise.in/case-studies/arva-industries/",
+    "https://desklib.com/study-documents/operations-management-arva/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arva white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://creators.riotgames.com/en-us"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arva founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Arva",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Arva",
+   "results": [
+    "https://x.com/ArvaIntel",
+    "https://x.com/Arva_2008",
+    "https://x.com/arva_co",
+    "https://x.com/arvarice",
+    "https://x.com/ARVA_Industries",
+    "https://x.com/arvadin",
+    "https://x.com/arva61138"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Arva",
+   "results": [
+    "https://www.linkedin.com/company/arva-intelligence",
+    "https://www.linkedin.com/company/arva-ai",
+    "https://ca.linkedin.com/company/arva",
+    "https://mx.linkedin.com/company/arvalaboratorio",
+    "https://it.linkedin.com/company/arva-srl",
+    "https://hk.linkedin.com/company/arvahk",
+    "https://id.linkedin.com/company/goarva"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Arva",
+   "results": [
+    "https://www.facebook.com/p/Arva-Area-Development-Association-100064939620521/",
+    "https://www.facebook.com/arvaintelligence/",
+    "https://www.facebook.com/Arvasnowsafetyequipment/",
+    "https://www.facebook.com/ArkansasVirtualAcademy/",
+    "https://www.facebook.com/arvamanagementservices.overseas/",
+    "https://www.facebook.com/arvastore/",
+    "https://www.facebook.com/arvafashionhouse/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arva note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/藤原岳史",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/tkawamori",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://plus-note.jp/message.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arva X 投稿",
+   "results": [
+    "https://x.com/Arva_",
+    "https://x.com/arva_EMT",
+    "https://www.patreon.com/cw/arvamera/posts?l=ja-JP",
+    "https://x.com/a_arva",
+    "https://x.com/arva_alpha",
+    "https://www.instagram.com/arva__x/",
+    "https://x.com/arva_EMT/status/2121055343325454734"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部35頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部35頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部35頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部35頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部35頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部35頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部35頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部35頁・検索12回）"
+ }
+}

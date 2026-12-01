@@ -1,0 +1,993 @@
+{
+ "name": "Activeloop",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T07:41:04.601439+00:00",
+ "official_url": "https://activeloop.ai/",
+ "identified_by": "given",
+ "profile": {
+  "料金": [
+   {
+    "label": "料金プラン",
+    "value": "3 種類（無料プランあり）",
+    "url": "https://my-best.ai/ai-tools/activeloop-ai/",
+    "pass": 3
+   },
+   {
+    "label": "料金",
+    "value": "無料プランあり（有料プランは月額49ドル〜）",
+    "url": "https://my-best.ai/ai-tools/activeloop-ai/",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "4. Seed Round",
+    "value": "30-Jun-2023    Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/232143-31",
+    "pass": 3
+   },
+   {
+    "label": "3. Seed Round",
+    "value": "02-Nov-2021    Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/232143-31",
+    "pass": 3
+   },
+   {
+    "label": "2. Seed Round",
+    "value": "28-Mar-2019 $1.1M $1.22M  Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/232143-31",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Deployed in production by",
+    "url": "https://www.activeloop.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Three ways to put active loop into your production.",
+    "url": "https://www.activeloop.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "The factory that turns feedback into production by continuous learning.",
+    "url": "https://www.activeloop.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Teams observe production, remember what happened, improve the next attempt, and verify before shipping. Activeloop makes that loop explicit across data, memory, and software.",
+    "url": "https://www.activeloop.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Production work leaves traces, evals, profiles, prompts, and outcomes.",
+    "url": "https://www.activeloop.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Those trajectories become shared memory instead of private notes.",
+    "url": "https://www.activeloop.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Only benchmarked, regression-checked improvements move forward.",
+    "url": "https://www.activeloop.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Verified improvement over cycles",
+    "url": "https://www.activeloop.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Our platform intuitively indexes, searches, and organizes billions of documents, images, and videos using natural language and large language models. We revolutionize AI data infrastructure with Deep Lake and Multimodal AI Search.",
+    "url": "https://www.activeloop.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Activeloop nets $11M to give enterprises a better way to leverage multimodal data for AI",
+    "url": "https://www.activeloop.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "We're hiring across engineering, research, and go-to-market. Help us make intelligence compound.",
+    "url": "https://www.activeloop.ai/about/",
+    "pass": 1
+   },
+   {
+    "quote": "A. 有料プランは Proプラン（月額49ドル） が用意されています",
+    "url": "https://my-best.ai/ai-tools/activeloop-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "無料のCommunityプランから始められ、Proプランは月額49ドル、Enterpriseプランはカスタムプライシングで提供されます",
+    "url": "https://my-best.ai/ai-tools/activeloop-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Deeplake is AI Data Runtime for Agents. It provides serverless postgres with a multimodal datalake, enabling scalable retrieval and training.",
+    "url": "https://github.com/activeloopai",
+    "pass": 3
+   },
+   {
+    "quote": "fast random access on videos over http",
+    "url": "https://github.com/activeloopai",
+    "pass": 3
+   },
+   {
+    "quote": "Apr 9, 2026",
+    "url": "https://github.com/activeloopai",
+    "pass": 3
+   },
+   {
+    "quote": "Apr 2, 2026",
+    "url": "https://github.com/activeloopai",
+    "pass": 3
+   },
+   {
+    "quote": "Pinecone is a fully managed vector database that makes it easy to add vector search to production applications. It combines state-of-the-art vector search libraries, advanced features such as filtering, and …",
+    "url": "https://www.featuredcustomers.com/vendor/activeloop/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "LanceDB is a developer-friendly, open source database for multimodal AI. From hyper scalable vector search to advanced retrieval for RAG, from streaming training data to interactive exploration of large scale …",
+    "url": "https://www.featuredcustomers.com/vendor/activeloop/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Let potential prospects find you on the world's only",
+    "url": "https://www.featuredcustomers.com/vendor/activeloop/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/activeloop/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "FREE and learn about our upgraded profile options to",
+    "url": "https://www.featuredcustomers.com/vendor/activeloop/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "unlock all of your customer references for prospects",
+    "url": "https://www.featuredcustomers.com/vendor/activeloop/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/activeloop/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "See why customers chose Activeloop's products and services. Activeloop's customers include",
+    "url": "https://www.cbinsights.com/company/snark-ai/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Bayer operates in life sciences, specifically in healthcare and nutrition. The company offers products and services related to health and nutrition, w…",
+    "url": "https://www.cbinsights.com/company/snark-ai/customers",
+    "pass": 3
+   },
+   {
+    "quote": "CoStar Group provides online real estate marketplaces, information, and analytics solutions. The company offers a database of commercial real estate i…",
+    "url": "https://www.cbinsights.com/company/snark-ai/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Hercules is a company that focuses on automating workflows across various industries. The company provides a platform for data extraction, transformat…",
+    "url": "https://www.cbinsights.com/company/snark-ai/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Activeloop vs. Preferred Networks",
+    "url": "https://www.cbinsights.com/company/snark-ai/customers",
+    "pass": 3
+   },
+   {
+    "quote": "DeCenter AI focuses on AI operations infrastructure within the technology sector. The company provides a platform that integrates and manages AI tools for businesses, aiming to simplify infrastructure requirements. It serves both Web2 and Web3 organizations, offering no-code and low-code solutions to facilitate AI operations. It was founded in 2023 and is based in Gregory Hills, Australia.",
+    "url": "https://www.cbinsights.com/company/snark-ai/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Firebolt is an analytical database designed for real-time applications, offering a Postgres-compatible SQL interface and support for Iceberg. The company provides solutions for low latency queries, complex joins, and heavy batch ELT, all managed within a mixed workload environment. It was founded in 2019 and is based in Tel Aviv-Yafo, Israel.",
+    "url": "https://www.cbinsights.com/company/snark-ai/customers",
+    "pass": 3
+   },
+   {
+    "quote": "permits us to improve and customize your experience. You can read more about your",
+    "url": "https://www.cbinsights.com/company/snark-ai/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Activeloop 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/232143-31",
+    "pass": 3
+   },
+   {
+    "quote": "Business/Productivity Software",
+    "url": "https://pitchbook.com/profiles/company/232143-31",
+    "pass": 3
+   },
+   {
+    "quote": "Privately Held (backing)",
+    "url": "https://pitchbook.com/profiles/company/232143-31",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/232143-31",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/232143-31",
+    "pass": 3
+   },
+   {
+    "quote": "Calculated using Exit Type probabilities, the company’s stage, and PitchBook’s historical returns data.",
+    "url": "https://pitchbook.com/profiles/company/232143-31",
+    "pass": 3
+   },
+   {
+    "quote": "Systems and methods for improved search on object storage",
+    "url": "https://pitchbook.com/profiles/company/232143-31",
+    "pass": 3
+   },
+   {
+    "quote": "Systems and methods for trained embedding mappings for improved retrieval augmented generation",
+    "url": "https://pitchbook.com/profiles/company/232143-31",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/232143-31",
+    "pass": 3
+   },
+   {
+    "quote": "Activeloop’s primary industry is Business/Productivity Software.",
+    "url": "https://pitchbook.com/profiles/company/232143-31",
+    "pass": 3
+   },
+   {
+    "quote": "Is Activeloop a private or public company?",
+    "url": "https://pitchbook.com/profiles/company/232143-31",
+    "pass": 3
+   },
+   {
+    "quote": "Activeloop is a Private company.",
+    "url": "https://pitchbook.com/profiles/company/232143-31",
+    "pass": 3
+   },
+   {
+    "quote": "Opt out of sale of personal data and targeted advertising",
+    "url": "https://pitchbook.com/profiles/company/232143-31",
+    "pass": 3
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://pitchbook.com/profiles/company/232143-31",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/232143-31",
+    "pass": 3
+   },
+   {
+    "quote": "Project / Operations Manager",
+    "url": "https://growjo.com/company/Activeloop",
+    "pass": 3
+   },
+   {
+    "quote": "An extended conformation of SARS-CoV-2 main protease ...",
+    "url": "https://growjo.com/company/Activeloop",
+    "pass": 3
+   },
+   {
+    "quote": "Apollo.io API Pricing",
+    "url": "https://growjo.com/company/Activeloop",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "The factory that turns feedback into production by continuous learning.",
+    "url": "https://www.activeloop.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Software Factory chart",
+    "url": "https://www.activeloop.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/activeloop/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "See why customers chose Activeloop's products and services. Activeloop's customers include",
+    "url": "https://www.cbinsights.com/company/snark-ai/customers",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Fortune 500",
+    "url": "https://www.activeloop.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/activeloop/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/232143-31",
+    "pass": 3
+   },
+   {
+    "quote": "Activeloop has 23 total employees.",
+    "url": "https://pitchbook.com/profiles/company/232143-31",
+    "pass": 3
+   },
+   {
+    "quote": "What is Activeloop’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/232143-31",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Activeloop is",
+    "url": "https://pitchbook.com/profiles/company/232143-31",
+    "pass": 3
+   },
+   {
+    "quote": "Activeloop: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/Activeloop",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/Activeloop",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/Activeloop",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/Activeloop",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/Activeloop",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "AIツールの情報を、日本のユーザーに向けて紹介しませんか",
+    "url": "https://my-best.ai/ai-tools/activeloop-ai/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Activeloop | Continual Learning Infrastructure — Build with Activeloop Start compounding every cycle. Whether you're shipping software, agents, or data pipelines, we'll meet you on the surface you're already running on and put a continuous-learning loop underneath it.",
+    "url": "https://www.activeloop.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Activeloop：AI エージェント向けのベクトルデータベース — 4agent — Activeloop は、マルチモーダル AI データの保存、バージョン管理、ストリーミング、検索に対応するオープンソースのデータベース Deep Lake を開発しています。",
+    "url": "https://4agent.dev/ja/tools/activeloop",
+    "pass": 3
+   },
+   {
+    "quote": "ActiveLoop.aiとは｜料金・機能・評判｜MY-BEST.AI — Oct 18, 2026 · Activeloopは、ベクトルデータベースとLLMアプリ開発の全プロセスを支援するプラットフォームです。 主にLLMアプリケーションを開発する個人開発者、RAGシステムを構築する企業のAに向いています。",
+    "url": "https://my-best.ai/ai-tools/activeloop-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "About Us - Activeloop — Activeloop replaces complex data infrastructure with Database for AI Whether you're answering critical business questions or searching across vast repositories of scientific papers, we are transforming the way organizations harness their data for AI.",
+    "url": "https://www.activeloop.ai/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Activeloop: AIのためのデータベース | マルチモーダルデータとRAG - ... — Aug 7, 2025 · 煩雑なデータパイプラインを置き換えることで、Activeloopは開発者や企業が、大規模言語モデル（LLM）やRAGシステムなどの高度なAIモデルやアプリケーションを、より迅速かつ効率的に構築、トレーニング、展開できるようにします。",
+    "url": "https://www.toolmage.com/ja/tool/activeloop/",
+    "pass": 3
+   },
+   {
+    "quote": "Activeloop | Continual Learning Infrastructure — Activeloop is the company behind Deeplake, the GPU database for agents. Explore Deeplake at deeplake.ai.",
+    "url": "https://www.activeloop.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "About Us - Activeloop — Meet Activeloop, makers of Deep Lake, the data lake for deep learning. Learn about us & how we help firms like Google, Intel, & Matterport ship AI products fast.",
+    "url": "https://www.activeloop.ai/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Activeloop · GitHub — Stream, visualize, query, version all AI data - embeddings, images, video, text, etc. & use it with LLMs - Activeloop.",
+    "url": "https://github.com/activeloopai",
+    "pass": 3
+   },
+   {
+    "quote": "Activeloop — Learn about LLMs, LangChain, and Deep Lake vector database for all AI data with Activeloop, TowardsAI, & Intel Disruptor Initiative. Create efficient LLM-enabled apps in real-world scenarios.",
+    "url": "https://learn.activeloop.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "activeloop llc | LinkedIn — We are a small application development company headquartered in Seattle Washington. activeloop has experience developing web applications for Fortune 500 companies including GE Capital and GE...",
+    "url": "https://jp.linkedin.com/company/activeloop-llc",
+    "pass": 3
+   },
+   {
+    "quote": "6 Activeloop Case Studies, Success Stories, & Customer ... — Narrow down 6 case studies by company size & industry to find out how Activeloop works for a business like yours.",
+    "url": "https://www.featuredcustomers.com/vendor/activeloop/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Activeloop B2B Case Studies & Customer Successes — See how Activeloop solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/activeloop",
+    "pass": 3
+   },
+   {
+    "quote": "Activeloop Case Study: Intelinair – IntelinAir faster ... — Intelinair (Farming) partnered with Activeloop (Computer Software) to solve key challenges. \"IntelinAir faster AgriTech with aerial machine learning data pipelines\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/activeloop/case-study/intelinair-faster-agritech-with-aerial-machine-learning-data-pipelines",
+    "pass": 3
+   },
+   {
+    "quote": "Activeloop Customers - CB Insights — How Activeloop benefits their customers Customers evaluate the quality of Activeloop’s products using the following success metrics.",
+    "url": "https://www.cbinsights.com/company/snark-ai/customers",
+    "pass": 3
+   },
+   {
+    "quote": "17 Activeloop Customer Reviews & References | FeaturedCustomers — Discover what Featured Customers are saying about Activeloop through testimonials, reviews, & case studies.",
+    "url": "https://www.featuredcustomers.com/vendor/activeloop",
+    "pass": 3
+   },
+   {
+    "quote": "Activeloop – Company Profile & Market Insights – 2026 — Activeloop Revenue & Valuation Activeloop's current yearly revenue estimate totals $7.9M. This translates to an estimated $246.5K in revenue per employee for Activeloop. Across all rounds, Activeloop has brought in $20M in funding.",
+    "url": "https://compworth.com/company/activeloop",
+    "pass": 3
+   },
+   {
+    "quote": "Activeloop 2026 Company Profile: Valuation, Funding ...Activeloop: Revenue, Competitors, Alternatives - GrowjoActiveloop - 2025 Company Profile, Team, Funding ... - TracxnActiveloop Revenue 2023: $2.2M Est. - LATKAActiveloop — venture-backed company profile | DealroomActiveloop Stock Price, Funding, Valuation, Revenue ... — Information on valuation, funding, cap tables, investors, and executives f",
+    "url": "https://pitchbook.com/profiles/company/232143-31",
+    "pass": 3
+   },
+   {
+    "quote": "Activeloop: Revenue, Competitors, Alternatives - Growjo — Activeloop is founded by PhDs from Princeton University, ex-Google, and ex-Twitter employees. We are backed by Y Combinator and other prominent investors from Silicon Valley.",
+    "url": "https://growjo.com/company/Activeloop",
+    "pass": 3
+   },
+   {
+    "quote": "Activeloop - 2025 Company Profile, Team, Funding ... - TracxnActiveloop Revenue 2023: $2.2M Est. - LATKAActiveloop — venture-backed company profile | DealroomActiveloop Stock Price, Funding, Valuation, Revenue ... — Sep 6, 2025 · Activeloop has raised $20M in funding from investors like Y Combinator, Fenox Venture Capital and Dispersion Capital. The company has 216 active competitors, including 35",
+    "url": "https://tracxn.com/d/companies/activeloop/__FtYZ98pyc2t6aczn7IsCVi0xzGK6l5yA4-bxGPMznIs",
+    "pass": 3
+   },
+   {
+    "quote": "Activeloop Revenue 2023: $2.2M Est. - LATKA — Oct 30, 2026 · Activeloop was acquired. ActiveLoop.ai is an AI-powered data management platform that enables organizations to efficiently store, analyze, and extract insights from large volumes of structured and unstructured data.",
+    "url": "https://getlatka.com/companies/activeloop.ai",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/activeloop/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/activeloop/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/232143-31",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/Activeloop",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/Activeloop",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Activeloop (@activeloop) / X @ activeloop and Pinkbot achieved 9× faster VLM reasoning throughput with @ intel newest chips, unveiled at #CES2026. As Physical AI takes on increasingly complex tasks, vision-language models enable robots not just to see, but to perceive and reason.",
+    "url": "https://x.com/activeloop",
+    "pass": 3
+   },
+   {
+    "quote": "Activeloop on X: \"Just launched: Advanced Retrieval Augmented ... Also, get a free trial of Activeloop Enterprise Plans. Access advanced features like Optimized Index for faster and less costly search and Deep Memory for increased retrieval accuracy by up to 22% on average.",
+    "url": "https://x.com/activeloopai/status/1737139862208123277",
+    "pass": 3
+   },
+   {
+    "quote": "How Hivemind turns Hermes runs into a compounding asset ... Activeloop (@activeloop). 7 likes. How Hivemind turns Hermes runs into a compounding asset: • Every run gets traced (tools, files, outcomes) • Successful traces get promoted to skills • Next session loads them automatically Continual learning now Open Source for Claude Code, Codex, Cursor, Hermes, Pi.",
+    "url": "https://x.com/activeloop/status/2057577372338278480",
+    "pass": 3
+   },
+   {
+    "quote": "@activeloop and Pinkbot achieved 9× faster VLM reasoning ... At @activeloop we were among the first partners to run on Intel Corporation Panther Lake. Intel's Panther Lake combined with Activeloop's Deep Lake multimodal storage enables fast perception with deep reasoning, making VLM-driven intelligence practical for last-mile robots.",
+    "url": "https://x.com/DBuniatyan/status/2008964602084905380",
+    "pass": 3
+   },
+   {
+    "quote": "Activeloop (@activeloop) / X Apr 29, 2020 · @ activeloop and Pinkbot achieved 9× faster VLM reasoning throughput with @ intel newest chips, unveiled at #CES2026. As Physical AI takes on increasingly complex tasks, vision-language models enable robots not just to see, but to perceive and reason.",
+    "url": "https://x.com/activeloop",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Activeloop - LinkedIn Activeloop Software Development Mountain View, California 6,484 followers Building Deeplake: the GPU-native, sandboxed Postgres for AI agents. → deeplake.ai About us",
+    "url": "https://www.linkedin.com/company/activeloop/",
+    "pass": 3
+   },
+   {
+    "quote": "Davit Buniatyan - Activeloop | LinkedInactiveloop llc - LinkedInMadison Jacob - Activeloop | LinkedInAnthony Dellos - Founder at activeloop, llc | LinkedInSasun Hambardzumyan - CTO at Activeloop | LinkedInDan Walker - Revenue Builder — AI & Cloud Infrastructure ... Experience: Activeloop · Education: Princeton University · Location: San Francisco Bay Area · 500+ connections on LinkedIn. We are a s",
+    "url": "https://www.linkedin.com/in/davidbuniatyan",
+    "pass": 3
+   },
+   {
+    "quote": "activeloop llc - LinkedIn We are a small application development company headquartered in Seattle Washington. activeloop has experience developing web applications for Fortune 500 companies including GE Capital and GE ...",
+    "url": "https://www.linkedin.com/company/activeloop-llc",
+    "pass": 3
+   },
+   {
+    "quote": "Madison Jacob - Activeloop | LinkedIn Global business leader. · Experience: Activeloop · Education: University of California, Los Angeles · Location: San Francisco · 63 connections on LinkedIn.",
+    "url": "https://www.linkedin.com/in/007mj",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Activeloop | San Francisco CA - FacebookActivLoop - FacebookCoding agents that actually get better the more your team ...Activeloop - He spends $30K a month on AI tokens. Hivemind ...Activeloop - Activeloop team is going to talk about... | FacebookActiveloop - We are #hiring! The landscape of computation...Our open source package Hub, the Docker Hub for ... - Facebook Jun 25, 2026 · Activeloop, Sa",
+    "url": "https://www.facebook.com/activeloopai/",
+    "pass": 3
+   },
+   {
+    "quote": "Activeloop - He spends $30K a month on AI tokens. Hivemind ... Jun 25, 2026 · Activeloop - He spends $30K a month on AI tokens. Hivemind... | Facebook Activeloop Jun 25",
+    "url": "https://www.facebook.com/activeloopai/posts/he-spends-30k-a-month-on-ai-tokens-hivemind-cut-a-third-of-itone-of-our-hivemind/1611591847641099/",
+    "pass": 3
+   },
+   {
+    "quote": "Activeloop - Activeloop team is going to talk about... | Facebook Oct 28, 2021 · Such a pleasure to talk at ISTC about the work we do at Activeloop! Tune in to listen to why we do what we do, and how we've brought together the brightest engineers from all around the world to build the simplest open- source dataset API. :) ISTC was live.",
+    "url": "https://www.facebook.com/activeloopai/posts/activeloop-team-is-going-to-talk-about-building-the-open-source-dataset-api/4353327204787135/",
+    "pass": 3
+   },
+   {
+    "quote": "Activeloop - We are #hiring! The landscape of computation... Activeloop sotoepSnrdim2h0886,8i2M31lccac401rhct2f68l001l9hhl6uh1h700 · Shared with Public",
+    "url": "https://www.facebook.com/activeloopai/posts/we-are-hiringthe-landscape-of-computation-resources-has-become-increasingly-frag/2062044407248771/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.activeloop.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.activeloop.ai/about/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.activeloop.ai/static/zeroPartners-5a22439725e267093fcfbe9e612b8170.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.activeloop.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://4agent.dev/ja/tools/activeloop",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://my-best.ai/ai-tools/activeloop-ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.activeloop.ai/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/INTLOOP",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mcra.com/japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.activeloop.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.activeloop.ai/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://github.com/activeloopai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.activeloop.ai/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/activeloop/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/activeloop",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/activeloop/case-study/intelinair-faster-agritech-with-aerial-machine-learning-data-pipelines",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/snark-ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/activeloop",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/232143-31",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://growjo.com/company/Activeloop",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/activeloop/__FtYZ98pyc2t6aczn7IsCVi0xzGK6l5yA4-bxGPMznIs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/activeloop",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/activeloopai/status/1737139862208123277",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/activeloop/status/2057577372338278480",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/DBuniatyan/status/2008964602084905380",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/activeloop/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/davidbuniatyan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/activeloop-llc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/007mj",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/activeloopai/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/activeloopai/posts/he-spends-30k-a-month-on-ai-tokens-hivemind-cut-a-third-of-itone-of-our-hivemind/1611591847641099/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/activeloopai/posts/activeloop-team-is-going-to-talk-about-building-the-open-source-dataset-api/4353327204787135/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/activeloopai/posts/we-are-hiringthe-landscape-of-computation-resources-has-become-increasingly-frag/2062044407248771/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/activeloop",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Activeloop 日本 導入",
+   "results": [
+    "https://www.activeloop.ai/",
+    "https://4agent.dev/ja/tools/activeloop",
+    "https://my-best.ai/ai-tools/activeloop-ai/",
+    "https://www.activeloop.ai/about/",
+    "https://www.toolmage.com/ja/tool/activeloop/",
+    "https://huntscreens.com/ja/products/activeloop",
+    "https://marketplace.microsoft.com/ja-jp/product/activeloop.deeplake"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Activeloop 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/INTLOOP",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.cosmobio.co.jp/agency/brevitycode.asp",
+    "https://www.mcra.com/japan",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Activeloop Japan",
+   "results": [
+    "https://www.activeloop.ai/",
+    "https://www.activeloop.ai/about/",
+    "https://github.com/activeloopai",
+    "https://learn.activeloop.ai/",
+    "https://jp.linkedin.com/company/activeloop-llc",
+    "https://www.linkedin.com/company/activeloop/",
+    "https://activloop.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Activeloop manufacturing customer case study",
+   "results": [
+    "https://www.featuredcustomers.com/vendor/activeloop/case-studies",
+    "https://www.casestudies.com/company/activeloop",
+    "https://www.casestudies.com/company/activeloop/case-study/intelinair-faster-agritech-with-aerial-machine-learning-data-pipelines",
+    "https://www.cbinsights.com/company/snark-ai/customers",
+    "https://www.featuredcustomers.com/vendor/activeloop",
+    "https://www.activeloop.ai/",
+    "https://www.activeloop.ai/usecase/medtech/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Activeloop white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.teachable.com/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Activeloop founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/activeloop",
+    "https://pitchbook.com/profiles/company/232143-31",
+    "https://growjo.com/company/Activeloop",
+    "https://tracxn.com/d/companies/activeloop/__FtYZ98pyc2t6aczn7IsCVi0xzGK6l5yA4-bxGPMznIs",
+    "https://getlatka.com/companies/activeloop.ai",
+    "https://dealroom.co/companies/activeloop/",
+    "https://www.cbinsights.com/company/snark-ai/financials"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Activeloop",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/",
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/ai_0049/n/n2e8126c99287?hl=en",
+    "https://note.com/feat_official/n/n8aec3736eb17",
+    "https://note.com/aruimimiura/n/n7c21b2de633e?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Activeloop",
+   "results": [
+    "https://x.com/activeloop",
+    "https://x.com/activeloopai/status/1737139862208123277",
+    "https://x.com/activeloop/status/2057577372338278480",
+    "https://x.com/DBuniatyan/status/2008964602084905380",
+    "https://x.com/activeloop/status/1819402824545100148",
+    "https://x.com/activeloop/status/2057929424717361411",
+    "https://x.com/activeloop/status/2064352247610261861"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Activeloop",
+   "results": [
+    "https://www.linkedin.com/company/activeloop/",
+    "https://www.linkedin.com/in/davidbuniatyan",
+    "https://www.linkedin.com/company/activeloop-llc",
+    "https://www.linkedin.com/in/007mj",
+    "https://www.linkedin.com/in/anthonydellos",
+    "https://www.linkedin.com/in/sasunhambardzumyan",
+    "https://www.linkedin.com/in/danieljwalker"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Activeloop",
+   "results": [
+    "https://www.facebook.com/activeloopai/",
+    "https://www.facebook.com/activeloopai/posts/he-spends-30k-a-month-on-ai-tokens-hivemind-cut-a-third-of-itone-of-our-hivemind/1611591847641099/",
+    "https://www.facebook.com/activeloopai/posts/activeloop-team-is-going-to-talk-about-building-the-open-source-dataset-api/4353327204787135/",
+    "https://www.facebook.com/activeloopai/posts/we-are-hiringthe-landscape-of-computation-resources-has-become-increasingly-frag/2062044407248771/",
+    "https://www.facebook.com/activeloopai/videos/our-open-source-package-hub-the-docker-hub-for-datasets-hit-250-stars-next-step-/669578280401218/",
+    "https://www.facebook.com/activloop/",
+    "https://www.facebook.com/activeloopai/videos/coding-agents-that-actually-get-better-the-more-your-team-uses-themintroducing-h/1552445696271699/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Activeloop note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/mijinko_ol",
+    "https://www.activeloop.ai/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.active-note.jp/nagasehayumi/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Activeloop X 投稿",
+   "results": [
+    "https://x.com/activeloop",
+    "https://www.activeloop.ai/",
+    "https://github.com/activeloopai",
+    "https://learn.activeloop.ai/",
+    "https://docs.activeloop.ai/",
+    "https://x.com/ishida_chatgpt/article/2066323646180954330",
+    "https://note.com/papayota/n/n029f9004774d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部37頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部37頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部37頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部37頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部37頁・検索12回）"
+ }
+}

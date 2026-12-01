@@ -1,0 +1,1018 @@
+{
+ "name": "株式会社野口製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:30:08.498480+00:00",
+ "official_url": "https://noguchi-ss.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "野口 大輔",
+    "url": "https://noguchi-ss.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "野口 大輔",
+    "url": "https://tenshoku.mynavi.jp/company/381097/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社・工場",
+    "value": "〒370-2462 群馬県富岡市下丹生1494-3",
+    "url": "https://noguchi-ss.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "群馬県富岡市下丹生1494-3",
+    "url": "https://tenshoku.mynavi.jp/company/381097/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "株式会社野口製作所は、金属プレス加工を中心に、成形加工や金型製作など幅広いものづくりを行う企業です。 金型の設計・製作から試作、量産まで一貫対応できる体制を整え、スピードと品質を強みにお客様の課題解決に貢献しています。 現在は以下の事業を展開しています。 ・金属プレス加工（試作・量産） ・成形加工（樹脂成形など） ・金型設計・製作・メンテナンス ・動物用医療機器の開発 ・システムの開発",
+    "url": "https://tenshoku.mynavi.jp/company/381097/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "金型費が高く感じる人へ｜樹脂金型のコスト構造を技術的に読み解く",
+    "url": "https://noguchi-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成形の見積りを見たとき、「思っていたより金型費が高い」と…",
+    "url": "https://noguchi-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成形品の寸法精度は、なぜ金属より難しいのか",
+    "url": "https://noguchi-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成形のご相談を受けていると、「この寸法、±0.05mm…",
+    "url": "https://noguchi-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂加工（射出成型、インサート成形、切削加工）",
+    "url": "https://noguchi-ss.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "金属部品と樹脂を一体化するインサート成形は、設計理解・加工精度・成形条件のすべてが品質に直結する加工技術です",
+    "url": "https://noguchi-ss.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、金属プレス加工から樹脂成形までを一貫して行う体制のもと、量産を前提とした安定したインサート成形を提供しています",
+    "url": "https://noguchi-ss.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の強みである金属プレス加工に加え、樹脂成形（インサート成形）まで社内で対応できることで、金属部品と樹脂部品を組み合わせた部品製作をワンストップでご相談いただけます",
+    "url": "https://noguchi-ss.co.jp/2026/02/20/%E3%82%A4%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%88%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-%E9%96%8B%E5%A7%8B%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%EF%BC%88%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5%E3%83%9A/",
+    "pass": 1
+   },
+   {
+    "quote": "・材料対応：ステンレスを中心に、アルミ・真鍮・鉄・コバール・洋白、チタンなど多材質に対応",
+    "url": "https://noguchi-ss.co.jp/2025/11/03/%E5%B1%95%E7%A4%BA%E4%BC%9A%E5%87%BA%E5%B1%95%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%EF%BD%9C%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%83%BB%E9%9B%A3%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%952025/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成形品の寸法精度は、なぜ金属より難しいのか - 野口製作所",
+    "url": "https://noguchi-ss.co.jp/blog_post/resin-molded-products/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成形品の寸法精度は、なぜ金属より難しいのか",
+    "url": "https://noguchi-ss.co.jp/blog_post/resin-molded-products/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成形のご相談を受けていると、 「この寸法、±0.05mmで出ますか？」 という質問をいただくことがあります",
+    "url": "https://noguchi-ss.co.jp/blog_post/resin-molded-products/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成形で寸法精度を出すことが難しいのには、明確な理由があります",
+    "url": "https://noguchi-ss.co.jp/blog_post/resin-molded-products/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成形で「精度が出やすい寸法／出にくい寸法」",
+    "url": "https://noguchi-ss.co.jp/blog_post/resin-molded-products/",
+    "pass": 1
+   },
+   {
+    "quote": "▶ プレス加工・樹脂成型加工でお困りの方へ：無料相談を実施中",
+    "url": "https://noguchi-ss.co.jp/blog_post/resin-molded-products/",
+    "pass": 1
+   },
+   {
+    "quote": "一方、樹脂成形では溶けた材料を金型に流し込み、冷えて固まる過程を経ます",
+    "url": "https://noguchi-ss.co.jp/blog_post/resin-molded-products/",
+    "pass": 1
+   },
+   {
+    "quote": "このとき、樹脂は必ず収縮します",
+    "url": "https://noguchi-ss.co.jp/blog_post/resin-molded-products/",
+    "pass": 1
+   },
+   {
+    "quote": "非晶性樹脂で1-2%、結晶性樹脂で1-3%程度が目安",
+    "url": "https://noguchi-ss.co.jp/blog_post/resin-molded-products/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成形の難しさは、 「製品全体が均一に縮むわけではない」 という点にあります",
+    "url": "https://noguchi-ss.co.jp/blog_post/resin-molded-products/",
+    "pass": 1
+   },
+   {
+    "quote": "金属の熱膨張率に対し樹脂は10倍以上で、水分吸収も寸法を変動させます",
+    "url": "https://noguchi-ss.co.jp/blog_post/resin-molded-products/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成形でよくある失敗が、 「全部の寸法を厳しく指定してしまう」 ことです",
+    "url": "https://noguchi-ss.co.jp/blog_post/resin-molded-products/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成形では、 「一発で寸法が出る」 という考え方は現実的ではありません",
+    "url": "https://noguchi-ss.co.jp/blog_post/resin-molded-products/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成形の寸法精度が難しいのは、技術が未熟だからではありません",
+    "url": "https://noguchi-ss.co.jp/blog_post/resin-molded-products/",
+    "pass": 1
+   },
+   {
+    "quote": "これを理解したうえで設計・発注を行うことで、 「樹脂成形は不安定」という印象は大きく変わります",
+    "url": "https://noguchi-ss.co.jp/blog_post/resin-molded-products/",
+    "pass": 1
+   },
+   {
+    "quote": "をコア技術とし、ステンレス・アルミ・真鍮・鉄など多様な材質に対応可能",
+    "url": "https://noguchi-ss.co.jp/blog_post/resin-molded-products/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "深絞り加工とは？試作から量産まで対応する深絞り加工の専門メーカーが解説",
+    "url": "https://noguchi-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作・開発から量産加工まで一貫対応致します",
+    "url": "https://noguchi-ss.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "また、トランスファ加工においては金型段取り方法を確立することでプレス機及び装置の専用機化をせずに、深絞り製品の小ロット生産が可能となっております",
+    "url": "https://noguchi-ss.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "また、当社の豊富な標準金型を使用すれば、金型を一から製作する必要がないため試作から量産にも対応します",
+    "url": "https://noguchi-ss.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、金型の設計・製作から試作、量産加工までを一貫して手掛ける金属加工メーカーとして、車載分野をはじめとする高難度なモノづくりで培ったノウハウと対応力をご紹介いたします",
+    "url": "https://noguchi-ss.co.jp/2026/10/05/%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%83%BB%E9%9B%A3%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%952026/",
+    "pass": 1
+   },
+   {
+    "quote": "「加工精度が出ず困っている」「形状が複雑で他社に断られた」「試作段階から量産性を考慮して進めたい」といった課題をお持ちでしたら、ぜひ当社ブースまでお気軽にご相談ください",
+    "url": "https://noguchi-ss.co.jp/2026/10/05/%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%83%BB%E9%9B%A3%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%952026/",
+    "pass": 1
+   },
+   {
+    "quote": "当日は、当社が強みとする「量産を見据えた試作開発」「品質・精度と納期を両立する加工体制」「お客様の製品課題に寄り添った金型・工法提案」について、具体的な加工事例やサンプルを交えてご紹介いたします",
+    "url": "https://noguchi-ss.co.jp/2026/10/05/%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%83%BB%E9%9B%A3%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%952026/",
+    "pass": 1
+   },
+   {
+    "quote": "部品間の取り合い検討や仕様すり合わせがスムーズになり、試作から量産までのリードタイム短縮、品質の安定化、コストの最適化にもつながります",
+    "url": "https://noguchi-ss.co.jp/2026/02/20/%E3%82%A4%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%88%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-%E9%96%8B%E5%A7%8B%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%EF%BC%88%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5%E3%83%9A/",
+    "pass": 1
+   },
+   {
+    "quote": "・試作～量産の一貫対応：金型設計・製作から量産立ち上げまで、短納期での検証・改良対応",
+    "url": "https://noguchi-ss.co.jp/2025/11/03/%E5%B1%95%E7%A4%BA%E4%BC%9A%E5%87%BA%E5%B1%95%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%EF%BD%9C%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%83%BB%E9%9B%A3%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%952025/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社野口製作所は、金型設計・製作から試作・開発、量産まで一貫して担う",
+    "url": "https://noguchi-ss.co.jp/blog_post/resin-molded-products/",
+    "pass": 1
+   },
+   {
+    "quote": "プレスやモノづくりの課題を解決！開発や試作品制作に関する内容はこちらをご確認ください！試作品・開発に関するページを見る",
+    "url": "https://noguchi-ss.co.jp/blog_post/resin-molded-products/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の設計・製作から試作、量産まで一貫対応できる体制を整え、スピードと品質を強みにお客様の課題解決に貢献しています",
+    "url": "https://tenshoku.mynavi.jp/company/381097/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "貴社が抱える難題を紐解き、豊富な実績とノウハウを生かし金型を設計",
+    "url": "https://noguchi-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "それを実現する「金型技術」「深絞り加工技術」の豊富なノウハウと実績、 そして「開発提案力」こそが私達の力の源泉です",
+    "url": "https://noguchi-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型費が高く感じる人へ｜樹脂金型のコスト構造を技術的に読み解く",
+    "url": "https://noguchi-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成形の見積りを見たとき、「思っていたより金型費が高い」と…",
+    "url": "https://noguchi-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "現在は電子機器部品、医療用部品、車載部品と幅広い市場ニーズにお応えする部品製作をしております",
+    "url": "https://noguchi-ss.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "その他 車載部品、電子部品、医療機器部品、OA機器部品",
+    "url": "https://noguchi-ss.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計は”学びの連続” 全部やるから全部学べる！",
+    "url": "https://noguchi-ss.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "ステンレス鋼は加工硬化が大きく、焼付きや割れの発生などプレス加工において難加工材の１つですが、高い金型製造技術と量産化技術、そして受け継がれてきたノウハウにより多くのお客様に提供させて頂いております",
+    "url": "https://noguchi-ss.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "また、トランスファ加工においては金型段取り方法を確立することでプレス機及び装置の専用機化をせずに、深絞り製品の小ロット生産が可能となっております",
+    "url": "https://noguchi-ss.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "順送金型プレスは最も生産性の良い加工方法です",
+    "url": "https://noguchi-ss.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "複数の工程を単一の金型一面にて分離せず均等ピッチで配置します",
+    "url": "https://noguchi-ss.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "大変複雑な構造の型になるため、熟練された金型設計技術が必要となります",
+    "url": "https://noguchi-ss.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "また、当社の豊富な標準金型を使用すれば、金型を一から製作する必要がないため試作から量産にも対応します",
+    "url": "https://noguchi-ss.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "1枚の金属の薄板にプレス機を使用し、金型の形状を転写することで円筒や角筒等様々な形状の製品を作る加工方法を「絞り加工」と言います",
+    "url": "https://noguchi-ss.co.jp/tech/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器メーカー様、電子部品メーカー様、車載部品メーカー様等、あらゆる業界で私たちの深絞り技術を使用頂いています",
+    "url": "https://noguchi-ss.co.jp/tech/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、金型の設計・製作から試作、量産加工までを一貫して手掛ける金属加工メーカーとして、車載分野をはじめとする高難度なモノづくりで培ったノウハウと対応力をご紹介いたします",
+    "url": "https://noguchi-ss.co.jp/2026/10/05/%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%83%BB%E9%9B%A3%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%952026/",
+    "pass": 1
+   },
+   {
+    "quote": "当日は、当社が強みとする「量産を見据えた試作開発」「品質・精度と納期を両立する加工体制」「お客様の製品課題に寄り添った金型・工法提案」について、具体的な加工事例やサンプルを交えてご紹介いたします",
+    "url": "https://noguchi-ss.co.jp/2026/10/05/%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%83%BB%E9%9B%A3%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%952026/",
+    "pass": 1
+   },
+   {
+    "quote": "・試作～量産の一貫対応：金型設計・製作から量産立ち上げまで、短納期での検証・改良対応",
+    "url": "https://noguchi-ss.co.jp/2025/11/03/%E5%B1%95%E7%A4%BA%E4%BC%9A%E5%87%BA%E5%B1%95%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%EF%BD%9C%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%83%BB%E9%9B%A3%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%952025/",
+    "pass": 1
+   },
+   {
+    "quote": "一方、樹脂成形では溶けた材料を金型に流し込み、冷えて固まる過程を経ます",
+    "url": "https://noguchi-ss.co.jp/blog_post/resin-molded-products/",
+    "pass": 1
+   },
+   {
+    "quote": "つまり、金型寸法＝製品寸法ではありません",
+    "url": "https://noguchi-ss.co.jp/blog_post/resin-molded-products/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社野口製作所は、金型設計・製作から試作・開発、量産まで一貫して担う",
+    "url": "https://noguchi-ss.co.jp/blog_post/resin-molded-products/",
+    "pass": 1
+   },
+   {
+    "quote": "また、医療機器として 製作している製品の中には、これまで実現できなかった非常に微細で薄肉の製品を深絞 り加工技術により製作に成功したものもあり、お客様の事業拡大に大きく貢献しまし た",
+    "url": "https://noguchi-ss.co.jp/blog_post/resin-molded-products/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社野口製作所は、金属プレス加工を中心に、成形加工や金型製作など幅広いものづくりを行う企業です",
+    "url": "https://tenshoku.mynavi.jp/company/381097/",
+    "pass": 3
+   },
+   {
+    "quote": "金型の設計・製作から試作、量産まで一貫対応できる体制を整え、スピードと品質を強みにお客様の課題解決に貢献しています",
+    "url": "https://tenshoku.mynavi.jp/company/381097/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "ご相談、お問い合わせは無料",
+    "url": "https://noguchi-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ご相談、お問い合わせは無料",
+    "url": "https://noguchi-ss.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "ご相談、お問い合わせは無料",
+    "url": "https://noguchi-ss.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "ご相談、お問い合わせは無料",
+    "url": "https://noguchi-ss.co.jp/tech/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "ご相談、お問い合わせは無料",
+    "url": "https://noguchi-ss.co.jp/products01/",
+    "pass": 1
+   },
+   {
+    "quote": "ご相談、お問い合わせは無料",
+    "url": "https://noguchi-ss.co.jp/products02/",
+    "pass": 1
+   },
+   {
+    "quote": "ご相談、お問い合わせは無料",
+    "url": "https://noguchi-ss.co.jp/products03/",
+    "pass": 1
+   },
+   {
+    "quote": "ご相談、お問い合わせは無料",
+    "url": "https://noguchi-ss.co.jp/products04/",
+    "pass": 1
+   },
+   {
+    "quote": "ご相談、お問い合わせは無料",
+    "url": "https://noguchi-ss.co.jp/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "ご相談、お問い合わせは無料",
+    "url": "https://noguchi-ss.co.jp/2026/10/05/%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%83%BB%E9%9B%A3%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%952026/",
+    "pass": 1
+   },
+   {
+    "quote": "ご相談、お問い合わせは無料",
+    "url": "https://noguchi-ss.co.jp/2026/02/20/%E3%82%A4%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%88%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-%E9%96%8B%E5%A7%8B%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%EF%BC%88%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5%E3%83%9A/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせフォーム、メール、お電話のいずれかで「来場日時・ご相談内容（図面や課題メモがあれば併せて）」をお知らせください",
+    "url": "https://noguchi-ss.co.jp/2025/11/03/%E5%B1%95%E7%A4%BA%E4%BC%9A%E5%87%BA%E5%B1%95%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%EF%BD%9C%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%83%BB%E9%9B%A3%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%952025/",
+    "pass": 1
+   },
+   {
+    "quote": "メールアドレス：office（アットマーク）noguchi-ss.co.jp",
+    "url": "https://noguchi-ss.co.jp/2025/11/03/%E5%B1%95%E7%A4%BA%E4%BC%9A%E5%87%BA%E5%B1%95%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%EF%BD%9C%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%83%BB%E9%9B%A3%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%952025/",
+    "pass": 1
+   },
+   {
+    "quote": "ご相談、お問い合わせは無料",
+    "url": "https://noguchi-ss.co.jp/2025/11/03/%E5%B1%95%E7%A4%BA%E4%BC%9A%E5%87%BA%E5%B1%95%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%EF%BD%9C%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%83%BB%E9%9B%A3%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%952025/",
+    "pass": 1
+   },
+   {
+    "quote": "またお困りごとや相談したい内容がございましたら、HP の画面最下部の「お問い合わせ」からご相談ください",
+    "url": "https://noguchi-ss.co.jp/blog_post/resin-molded-products/",
+    "pass": 1
+   },
+   {
+    "quote": "ご相談、お問い合わせは無料",
+    "url": "https://noguchi-ss.co.jp/blog_post/resin-molded-products/",
+    "pass": 1
+   },
+   {
+    "quote": "「掲載お知らせ」に登録しておくと、この企業が求人を再開した際にメールでお知らせします",
+    "url": "https://tenshoku.mynavi.jp/company/381097/",
+    "pass": 3
+   },
+   {
+    "quote": "この企業の「掲載お知らせ」メールを受けとる",
+    "url": "https://tenshoku.mynavi.jp/company/381097/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、本サイトのお問い合わせフォームやメール等を通じて、主に以下の個人情報を取得します",
+    "url": "https://noguchi-sss.co.jp/privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ、ご相談、お見積り等へのご対応のため",
+    "url": "https://noguchi-sss.co.jp/privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "ご請求は、本ポリシー末尾のお問い合わせ窓口までご連絡ください",
+    "url": "https://noguchi-sss.co.jp/privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "9. お問い合わせ窓口",
+    "url": "https://noguchi-sss.co.jp/privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "個人情報の取扱いに関するお問い合わせ、および開示等のご請求については、本サイトのお問い合わせフォームよりご連絡ください",
+    "url": "https://noguchi-sss.co.jp/privacy-policy/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3Dプリンター",
+    "url": "https://noguchi-ss.co.jp/profile/",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "これまでトランスファ加工による深絞り製品やさまざまなサイズ・",
+    "url": "https://noguchi-ss.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "また、トランスファ加工においては金型段取り方法を確立することでプレス機及び装置の専用機化をせずに、深絞り製品の小ロット生産が可能となっております",
+    "url": "https://noguchi-ss.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "1枚の金属の薄板にプレス機を使用し、金型の形状を転写することで円筒や角筒等様々な形状の製品を作る加工方法を「絞り加工」と言います",
+    "url": "https://noguchi-ss.co.jp/tech/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "だからこそ絞り加工でしか実現できない製品があります",
+    "url": "https://noguchi-ss.co.jp/tech/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "板厚が薄く、異形状をした製品は切削等の他の加工方法では製造することが出来ません",
+    "url": "https://noguchi-ss.co.jp/tech/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "ステンレス鋼は加工硬化が大きく、焼き付きや割れの発生がしやすい難加工材の一つですが、これまで培った技術と経験により高品質な製品を提供しております",
+    "url": "https://noguchi-ss.co.jp/tech/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "たとえば、板厚の均質化など、精度が厳しい製品にも対応する品質で、コストの圧縮や歩留まり率の改善などの大きな生産管理の見直しをお手伝いいたします",
+    "url": "https://noguchi-ss.co.jp/tech/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "これまでには切削加工でしか実現できなかった必要精度の厳しい製品製造を、",
+    "url": "https://noguchi-ss.co.jp/tech/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちはお客様に安心して製品を購入して頂くため、徹底した現場主義、製品を注視することを心がけております",
+    "url": "https://noguchi-ss.co.jp/tech/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "トランスファープレス|製品実績｜株式会社野口製作所",
+    "url": "https://noguchi-ss.co.jp/products01/",
+    "pass": 1
+   },
+   {
+    "quote": "当日は、当社が強みとする「量産を見据えた試作開発」「品質・精度と納期を両立する加工体制」「お客様の製品課題に寄り添った金型・工法提案」について、具体的な加工事例やサンプルを交えてご紹介いたします",
+    "url": "https://noguchi-ss.co.jp/2026/10/05/%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%83%BB%E9%9B%A3%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%952026/",
+    "pass": 1
+   },
+   {
+    "quote": "同じ製品でも、場所によって寸法が変わる",
+    "url": "https://noguchi-ss.co.jp/blog_post/resin-molded-products/",
+    "pass": 1
+   },
+   {
+    "quote": "つまり、金型寸法＝製品寸法ではありません",
+    "url": "https://noguchi-ss.co.jp/blog_post/resin-molded-products/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成形の難しさは、 「製品全体が均一に縮むわけではない」 という点にあります",
+    "url": "https://noguchi-ss.co.jp/blog_post/resin-molded-products/",
+    "pass": 1
+   },
+   {
+    "quote": "この深絞り加工技術で 製作した製品を電子機器部品、車載部品で使って頂いています",
+    "url": "https://noguchi-ss.co.jp/blog_post/resin-molded-products/",
+    "pass": 1
+   },
+   {
+    "quote": "また、医療機器として 製作している製品の中には、これまで実現できなかった非常に微細で薄肉の製品を深絞 り加工技術により製作に成功したものもあり、お客様の事業拡大に大きく貢献しまし た",
+    "url": "https://noguchi-ss.co.jp/blog_post/resin-molded-products/",
+    "pass": 1
+   },
+   {
+    "quote": "このように私たちは幅広い市場ニーズにお応えする製品製作をしております",
+    "url": "https://noguchi-ss.co.jp/blog_post/resin-molded-products/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の製造・開発に関するご依頼への対応、お打ち合わせおよびご提案のため",
+    "url": "https://noguchi-sss.co.jp/privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "当社の製品・サービスに関するご案内・ご連絡のため",
+    "url": "https://noguchi-sss.co.jp/privacy-policy/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "試作 開発支援サービス - 野口製作所 — 試作 開発支援サービス - 野口製作所 野口製作所 https://noguchi-ss.co.jp > preparation",
+    "url": "https://noguchi-ss.co.jp/preparation/",
+    "pass": 3
+   },
+   {
+    "quote": "製品 紹介｜株式会社 野口製作所 ｜茨城県 熱硬化性 ... - NOGUCHI — 製品 紹介｜株式会社 野口製作所 ｜茨城県 熱硬化性 ... - NOGUCHI noguchi-s.net https://noguchi-s.net > pages",
+    "url": "https://noguchi-s.net/pages/23/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 ｜株式会社 野口製作所 — 会社概要 ｜株式会社 野口製作所 野口製作所 https://noguchi-ss.co.jp > profile",
+    "url": "https://noguchi-ss.co.jp/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 野口製作所 の 会社概要 - マイナビ転職 — 株式会社 野口製作所 の 会社概要 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > company",
+    "url": "https://tenshoku.mynavi.jp/company/381097/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 野口製作所 (愛知県)の 会社概要 ・製品情報 - Metoree — 株式会社 野口製作所 (愛知県)の 会社概要 ・製品情報 - Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/67700/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社野口製作所 ・公式ホームページ — 株式 会社野口製作所 ・公式ホームページ noguchi31.com https://noguchi31.com",
+    "url": "https://noguchi31.com/",
+    "pass": 3
+   },
+   {
+    "quote": "【株式 会社野口製作所 】の採用サイト — 【株式 会社野口製作所 】の採用サイト arwrk.net https://arwrk.net > recruit",
+    "url": "https://arwrk.net/recruit/tnr12l0npi7h65r/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 野口製作所 — お問い合わせ - 野口製作所 noguchi-factory.co.jp https://noguchi-factory.co.jp > inquiry",
+    "url": "https://noguchi-factory.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ ｜お見積もり｜株式会社 野口製作所 — お問い合わせ ｜お見積もり｜株式会社 野口製作所 野口製作所 https://noguchi-ss.co.jp > contact",
+    "url": "https://noguchi-ss.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "プライバシーポリシー | 野口製作所 — プライバシーポリシー | 野口製作所 noguchi-sss.co.jp https://noguchi-sss.co.jp > privacy-policy",
+    "url": "https://noguchi-sss.co.jp/privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 野口製作所 ・公式ホームページ — 株式会社 野口製作所 ・公式ホームページ noguchi31.com https://noguchi31.com",
+    "url": "https://noguchi31.com/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 野口製作所 (@noguchiss_works) / X 株式会社 野口製作所 (@noguchiss_works) / X X https://x.com > noguchiss_works",
+    "url": "https://x.com/noguchiss_works",
+    "pass": 3
+   },
+   {
+    "quote": "NOGUCHI.mfg.ltd/ 野口製作所 /綾瀬 (@NoguchiMfg) / X NOGUCHI.mfg.ltd/ 野口製作所 /綾瀬 (@NoguchiMfg) / X X https://x.com > NoguchiMfg",
+    "url": "https://x.com/NoguchiMfg",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 野口製作所 | Tomioka-shi Gunma - Facebook 株式会社 野口製作所 | Tomioka-shi Gunma - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/ngc.ss/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 野口製作所 (@ngc.ss) Reels | Facebook 株式会社 野口製作所 (@ngc.ss) Reels | Facebook Facebook https://www.facebook.com > ngc.ss > reels",
+    "url": "https://www.facebook.com/ngc.ss/reels/",
+    "pass": 3
+   },
+   {
+    "quote": "Post di 株式会社 野口製作所 - Facebook Post di 株式会社 野口製作所 - Facebook Facebook https://www.facebook.com > ngc.ss > posts > さつきランア...",
+    "url": "https://www.facebook.com/ngc.ss/posts/%E3%81%95%E3%81%A4%E3%81%8D%E3%83%A9%E3%83%B3%E3%82%A2%E3%83%B3%E3%83%89%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AF%E3%81%AE%E4%BC%81%E6%A5%AD%E5%AF%BE%E6%8A%97%E6%88%A6%E3%81%AB%E3%82%A8%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E5%81%A5%E5%BA%B7%E7%B5%8C%E5%96%B6%E3%82%92%E6%8E%A8%E9%80%B2%E3%81%99%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AB%E3%82%82%E7%A9%8D%E6%A5%B5%E7%9A%84%E3%81%AB%E3%81%93%E3%81%86%E3%81%84%E3%81%A3%E3%81%9F%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AB%E3%81%AF%E5%8F%82%E5%8A%A0%E3%81%97%E3%81%A6%E8%A1%8C%E3%81%93%E3%81%86%E3%81%A8%E6%80%9D%E3%81%84%E3%81%BE%E3%81%99/2114963665337379/?locale=it_IT",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://noguchi-ss.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://noguchi-ss.co.jp/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://noguchi-ss.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://noguchi-ss.co.jp/tech/technology/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://noguchi-ss.co.jp/products01/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://noguchi-ss.co.jp/products02/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://noguchi-ss.co.jp/products03/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://noguchi-ss.co.jp/products04/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://noguchi-ss.co.jp/facilities/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://noguchi-ss.co.jp/2026/10/05/%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%83%BB%E9%9B%A3%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%952026/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://noguchi-ss.co.jp/2026/02/20/%E3%82%A4%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%88%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-%E9%96%8B%E5%A7%8B%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%EF%BC%88%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5%E3%83%9A/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://noguchi-ss.co.jp/2025/11/03/%E5%B1%95%E7%A4%BA%E4%BC%9A%E5%87%BA%E5%B1%95%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%EF%BD%9C%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%83%BB%E9%9B%A3%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%952025/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://noguchi-ss.co.jp/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://noguchi-ss.co.jp/blog_post/resin-molded-products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://noguchi-ss.co.jp/2026/10/05/%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%83%BB%E9%9B%A3%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%952026/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://noguchi-ss.co.jp/2026/02/20/%E3%82%A4%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%88%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-%E9%96%8B%E5%A7%8B%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%EF%BC%88%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5%E3%83%9A/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://noguchi-ss.co.jp/2025/11/03/%E5%B1%95%E7%A4%BA%E4%BC%9A%E5%87%BA%E5%B1%95%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%EF%BD%9C%E9%AB%98%E7%B2%BE%E5%BA%A6%E3%83%BB%E9%9B%A3%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%952025/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://noguchi-ss.co.jp/cms/wp-content/uploads/2020/11/molddesign_img02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://noguchi-ss.co.jp/cms/wp-content/uploads/2020/11/molddesign_img04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tenshoku.mynavi.jp/company/381097/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/67700/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://noguchi-factory.co.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://noguchi-sss.co.jp/privacy-policy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/noguchiss_works",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/NoguchiMfg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ngc.ss/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ngc.ss/reels/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ngc.ss/posts/%E3%81%95%E3%81%A4%E3%81%8D%E3%83%A9%E3%83%B3%E3%82%A2%E3%83%B3%E3%83%89%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AF%E3%81%AE%E4%BC%81%E6%A5%AD%E5%AF%BE%E6%8A%97%E6%88%A6%E3%81%AB%E3%82%A8%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E5%81%A5%E5%BA%B7%E7%B5%8C%E5%96%B6%E3%82%92%E6%8E%A8%E9%80%B2%E3%81%99%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AB%E3%82%82%E7%A9%8D%E6%A5%B5%E7%9A%84%E3%81%AB%E3%81%93%E3%81%86%E3%81%84%E3%81%A3%E3%81%9F%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AB%E3%81%AF%E5%8F%82%E5%8A%A0%E3%81%97%E3%81%A6%E8%A1%8C%E3%81%93%E3%81%86%E3%81%A8%E6%80%9D%E3%81%84%E3%81%BE%E3%81%99/2114963665337379/?locale=it_IT",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/noguchiss_works",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/NoguchiMfg",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "野口製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://noguchi-ss.co.jp/preparation/",
+    "https://injection-lab.com/download/1955-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://noguchi-s.net/pages/23/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.zen.co.jp/",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://www.joyobank.co.jp/enterpri/monozukuri/2018/2-04-17.html",
+    "https://noguchi-ss.co.jp/blog_post/small-lot-production/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "野口製作所 会社概要 事業内容",
+   "results": [
+    "https://noguchi-ss.co.jp/profile/",
+    "https://tenshoku.mynavi.jp/company/381097/",
+    "https://metoree.com/companies/67700/",
+    "https://noguchi31.com/",
+    "https://arwrk.net/recruit/tnr12l0npi7h65r/",
+    "https://noguchi-s.net/pages/2/",
+    "https://noguchi-seisakujyo.com/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "https://www.ayase-kougyoudanchi.jp/member/noguti/noguti.html",
+    "https://www.noguchi-net.co.jp/about/",
+    "http://www.noguchi-ss.com/corporate/index.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "野口製作所 お問い合わせ メール",
+   "results": [
+    "https://noguchi-factory.co.jp/inquiry/",
+    "https://noguchi-ss.co.jp/contact/",
+    "https://noguchi-sss.co.jp/privacy-policy/",
+    "https://noguchi31.com/",
+    "https://www.noguchi-net.co.jp/contact/",
+    "https://www.noguchi-mfg.co.jp/sitepolicy/",
+    "https://noguchi-seisakujyo.com/22-2/",
+    "https://nk-co.jp/contact/",
+    "https://www.noguchi-hw.com/contact.html",
+    "https://noguchi-ss.co.jp/contact-check/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 野口製作所",
+   "results": [
+    "https://note.com/fujii_page/n/n63124d413dc6",
+    "https://note.com/pro_j/n/ne679427d8fae",
+    "https://note.com/owaraib_itiran/n/n2a4d6653fbfb",
+    "https://note.com/yukionoguchi/n/ndaa5bece2191",
+    "https://note.com/office_screate/n/n58374ab0bac1",
+    "https://note.com/first_automation/n/n4ddd328e9049",
+    "https://note.com/nogutara/n/n92b2a1ae031f",
+    "https://note.com/clipcorporation/n/n1c9bfdb464b5",
+    "https://note.com/yukionoguchi/n/n4307bd02761a",
+    "https://note.com/sanplatec/n/n3327dc1a2a47"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com 野口製作所",
+   "results": [
+    "https://x.com/noguchiss_works",
+    "https://x.com/NoguchiMfg",
+    "https://x.com/terashimajun/status/1990808424440082623",
+    "https://x.com/forcelabo/with_replies",
+    "https://x.com/ayase_labo",
+    "https://x.com/SAITAMATOBU1191/status/1886367122265366690",
+    "https://x.com/uchibari555",
+    "https://x.com/_kaorimori",
+    "https://x.com/SAITAMATOBU1191/status/1894873976951972207",
+    "https://x.com/kanasho_FD/status/1993968107522806082"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com 野口製作所",
+   "results": [
+    "https://www.linkedin.com/pub/dir/%E9%87%8E%E5%8F%A3/+",
+    "https://www.linkedin.com/pub/dir/+/%E5%A4%A7%E8%BC%94",
+    "https://jp.linkedin.com/pub/dir/%E8%B2%B4%E8%A3%95/%E5%B0%8F%E5%B7%9D/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://www.linkedin.com/pub/dir/Tomomi/Noguchi",
+    "https://www.linkedin.com/pub/dir/Hideki/Noguchi",
+    "https://www.linkedin.com/pub/dir/Hirofumi/Noguchi",
+    "https://www.linkedin.com/pub/dir/Tomohiko/Noguchi",
+    "https://jp.linkedin.com/pub/dir/Nozomi/Noguchi/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://www.linkedin.com/in/takashi-noguchi-795968200/ja"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com 野口製作所",
+   "results": [
+    "https://www.facebook.com/ngc.ss/",
+    "https://www.facebook.com/ngc.ss/reels/",
+    "https://www.facebook.com/ngc.ss/posts/%E3%81%95%E3%81%A4%E3%81%8D%E3%83%A9%E3%83%B3%E3%82%A2%E3%83%B3%E3%83%89%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AF%E3%81%AE%E4%BC%81%E6%A5%AD%E5%AF%BE%E6%8A%97%E6%88%A6%E3%81%AB%E3%82%A8%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E5%81%A5%E5%BA%B7%E7%B5%8C%E5%96%B6%E3%82%92%E6%8E%A8%E9%80%B2%E3%81%99%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AB%E3%82%82%E7%A9%8D%E6%A5%B5%E7%9A%84%E3%81%AB%E3%81%93%E3%81%86%E3%81%84%E3%81%A3%E3%81%9F%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AB%E3%81%AF%E5%8F%82%E5%8A%A0%E3%81%97%E3%81%A6%E8%A1%8C%E3%81%93%E3%81%86%E3%81%A8%E6%80%9D%E3%81%84%E3%81%BE%E3%81%99/2114963665337379/?locale=it_IT",
+    "https://www.facebook.com/hideo.fujii.777/",
+    "https://www.facebook.com/ngc.ss/posts/%E4%B9%85%E3%81%97%E3%81%B6%E3%82%8A%E3%81%AE%E3%83%AA%E3%82%A2%E3%83%AB%E5%B1%95%E7%A4%BA%E4%BC%9A%E3%81%A7%E3%81%99%E6%9D%B1%E4%BA%AC%E3%83%93%E3%83%83%E3%82%B0%E3%82%B5%E3%82%A4%E3%83%88%E8%A5%BF%E5%81%B4%E5%B1%95%E7%A4%BA%E6%A3%9F%E7%AC%AC4%E3%83%9B%E3%83%BC%E3%83%AB%E7%BE%A4%E9%A6%AC%E7%9C%8C%E3%83%96%E3%83%BC%E3%82%B9%E5%86%85%E3%81%AB%E5%87%BA%E5%B1%95%E4%B8%AD%E3%81%A7%E3%81%99%E3%81%8A%E6%99%82%E9%96%93%E3%81%8C%E3%81%82%E3%82%8B%E6%96%B9%E3%81%AF%E3%81%9C%E3%81%B2%E3%81%8A%E8%B6%8A%E3%81%97%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84/1826132534220495/",
+    "https://www.facebook.com/jobsuginami/posts/624%E9%96%8B%E5%82%AC%E3%81%8A%E3%81%97%E3%81%94%E3%81%A8%E7%9B%B8%E8%AB%87%E4%BC%9A%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E8%A3%BD%E9%80%A0it%E8%AA%BF%E7%90%86%E8%A3%9C%E5%8A%A9%E3%81%99%E3%81%8Ejob%E4%B8%BB%E5%82%AC%E3%81%A7%E3%81%AE%E4%BB%8A%E5%B9%B4%E5%BA%A6%E6%9C%80%E5%88%9D%E3%81%AE%E3%81%8A%E3%81%97%E3%81%94%E3%81%A8%E7%9B%B8%E8%AB%87%E4%BC%9A%E3%81%A7%E3%81%996%E6%9C%8824%E6%97%A5%E6%B0%B4%E6%9D%89%E4%B8%A6%E4%BC%81%E6%A5%AD4%E7%A4%BE%E3%81%8C%E5%8F%82%E5%8A%A0%E5%8D%88%E5%89%8D%E3%81%AE%E9%83%A81000-1230%E5%8D%88%E5%BE%8C%E3%81%AE/1281874427472522/",
+    "https://www.facebook.com/maeni065/mentions/",
+    "https://www.facebook.com/npo.maebashi.chuo.bbc/posts/%E9%B7%BA%E5%AE%AE%E8%A3%BD%E4%BD%9C%E6%89%8016%E6%9C%9F%E7%94%9F-%E9%87%8E%E5%8F%A3-%E4%BA%AE%E5%A4%AA-47%E5%89%8D%E6%A9%8B%E5%95%86%E6%A5%AD-%E4%BB%99%E5%8F%B0%E5%A4%A7%E5%AD%A6%E9%83%BD%E5%B8%82%E5%AF%BE%E6%8A%97%E9%87%8E%E7%90%83%E3%82%82%E7%9B%9B%E3%82%8A%E4%B8%8A%E3%81%8C%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99/2364906553556894/",
+    "https://www.facebook.com/jobsuginami/posts/%E4%BC%81%E6%A5%AD%E7%B4%B9%E4%BB%8B%E2%91%A4-3-%E3%82%B8%E3%83%BC%E3%82%A8%E3%82%B9%E3%82%B1%E3%82%A4%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE1127%E3%82%8F%E3%81%8B%E3%82%82%E3%81%AE%E5%B0%B1%E8%81%B7%E5%BF%9C%E6%8F%B4%E3%83%95%E3%82%A7%E3%82%A2-%E4%BC%81%E6%A5%AD%E5%90%8D%E3%82%B8%E3%83%BC%E3%82%A8%E3%82%B9%E3%82%B1%E3%82%A4%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%A5%AD%E7%A8%AE%E3%83%86%E3%83%BC%E3%83%9E%E9%81%8B%E9%80%81%E4%BA%BA%E6%9D%90%E6%B4%BE%E9%81%A3%E5%8B%9F%E9%9B%86%E8%81%B7%E7%A8%AE%E7%B7%8F%E5%8B%99-%E7%B5%8C%E7%90%86%E3%81%AE%E7%B7%8F%E5%90%88%E8%81%B7%E4%BA%8B%E5%8B%99%E6%AD%A3%E7%A4%BE%E5%93%A1%E3%83%91%E3%83%BC%E3%83%88%E6%B1%82/1145871627739470/",
+    "https://www.facebook.com/naoki.noguchi/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "野口製作所 note 社長",
+   "results": [
+    "https://noguchi-ss.com/philosophy/index.html",
+    "https://syukatsu-kaigi.jp/companies/47370/word_mouths",
+    "https://note.com/yukionoguchi",
+    "https://www.kairosmarketing.net/kairos3/showcase/noguchi-ss",
+    "https://note.com/satc_values/n/n1a074b0633c6",
+    "https://www.ayase-kougyoudanchi.jp/member/noguti/noguti.html",
+    "https://noguchi-factory.co.jp/message/",
+    "https://noguchi-sss.co.jp/company/",
+    "https://www.noguchi-mfg.co.jp/社長/",
+    "https://noguchi-ss.co.jp/profile/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "野口製作所 X 投稿",
+   "results": [
+    "https://x.com/noguchiss_works",
+    "https://x.com/NoguchiKiyoto/status/1421060795899650048",
+    "https://noguchi-ss.co.jp/",
+    "https://x.com/NoguchiMfg",
+    "https://syukatsu-kaigi.jp/companies/47370/word_mouths/employee/ages/40",
+    "https://www.openwork.jp/one_answer.php?vid=a0A2x00000Fq66E&qco=1",
+    "https://syukatsu-kaigi.jp/companies/47370/word_mouths/employee/job_small_categories/17",
+    "https://www.ekiten.jp/shop_4489774/",
+    "https://noguchi-ss.co.jp/information/",
+    "http://noguchi-ss.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式17頁／PDF・画像2件／外部13頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式17頁／PDF・画像2件／外部13頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式17頁／PDF・画像2件／外部13頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式17頁／PDF・画像2件／外部13頁・検索9回）"
+ }
+}

@@ -1,0 +1,1268 @@
+{
+ "name": "Arintra",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T07:58:57.181681+00:00",
+ "official_url": "https://arintra.com",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "7. Seed Round",
+    "value": "11-Aug-2023    Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/459584-74",
+    "pass": 3
+   },
+   {
+    "label": "4. Seed Round",
+    "value": "01-Jan-2022    Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/459584-74",
+    "pass": 3
+   },
+   {
+    "label": "1. Seed Round",
+    "value": "30-Oct-2020 $500K   Cancelled Startup",
+    "url": "https://pitchbook.com/profiles/company/459584-74",
+    "pass": 3
+   },
+   {
+    "label": "Seed-2",
+    "value": "832,491 $0.001000 6% $0.15 $0.15 1x $0.15 1.44%",
+    "url": "https://pitchbook.com/profiles/company/459584-74",
+    "pass": 3
+   },
+   {
+    "label": "Seed-1",
+    "value": "4,504,738 $0.001000 6% $0.89 $0.89 1x $0.89 7.8%",
+    "url": "https://pitchbook.com/profiles/company/459584-74",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Read the full press release →",
+    "url": "https://www.arintra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-grade AI for revenue assurance.",
+    "url": "https://www.arintra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by health systems and provider groups on",
+    "url": "https://www.arintra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-level support and partnership",
+    "url": "https://www.arintra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Audit results approximately 50% faster.”",
+    "url": "https://www.arintra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“AI offers an opportunity to scale operations, improve productivity, and reduce administrative burden. … This combination of human expertise, explainable AI, and streamlined workflows has enabled our teams to audit results approximately 50% faster than traditional manual processes while preserving coding quality, compliance, and clinical integrity.”",
+    "url": "https://www.arintra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“We chose Arintra because it integrates deeply with Epic and changed how we code without disrupting providers. We went from billing delays and high denials to faster A/R, better charge capture, and 100% chart review. It’s one of the few AI tools that delivers hard ROI, fast.”",
+    "url": "https://www.arintra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"The really important part of Arintra is the audit trail. Providers are nervous about audits and denials but Arintra provides an audit trail that, if you do get a denial you can pull it up and it has the reasoning why it made the decision it did. It's not a black box, it’s defensible.”",
+    "url": "https://www.arintra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Arintra delivered more than automation—it improved compliance, drove measurable revenue uplift, and ran flawlessly within Athena from day one. The team’s close collaboration ensured a smooth rollout and set us up for lasting success.”",
+    "url": "https://www.arintra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“We have seen a significant increase in level of service coding accuracy with our providers, and reallocated five FTEs, which is a tremendous value-add for a smaller organization. Arintra was honest and clear from the beginning. It made us confident we were choosing the right partner.”",
+    "url": "https://www.arintra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Arintra supports compliance and clinician education by generating accurate, guideline-based coding and documentation — helping providers stay compliant while improving care access and reducing administrative workload.”",
+    "url": "https://www.arintra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Provider closes encounter",
+    "url": "https://www.arintra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Providers document as they always have — no new tool, no extra clicks. The moment the encounter closes, Arintra picks up the chart. Zero added physician burden — and in many settings, providers can step back from coding their own charts entirely.",
+    "url": "https://www.arintra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "No more provider coding or charge entry: Vanova health captures every dollar earned with Arintra.",
+    "url": "https://www.arintra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "April 23, 2026",
+    "url": "https://www.arintra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "April 1, 2026",
+    "url": "https://www.arintra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "April 23, 2026",
+    "url": "https://www.arintra.com/resources/press-release/arintra-receives-a-partnership-rating-in-klas-emerging-company-spotlight-report",
+    "pass": 1
+   },
+   {
+    "quote": "SAN FRANCISCO, April 23, 2026",
+    "url": "https://www.arintra.com/resources/press-release/arintra-receives-a-partnership-rating-in-klas-emerging-company-spotlight-report",
+    "pass": 1
+   },
+   {
+    "quote": ", is based on interviews with Arintra customers across large health systems, physician groups, and more.",
+    "url": "https://www.arintra.com/resources/press-release/arintra-receives-a-partnership-rating-in-klas-emerging-company-spotlight-report",
+    "pass": 1
+   },
+   {
+    "quote": "One director interviewed by KLAS spoke to the strength of the partnership: \"Arintra's strength is their interactive support or their reaction to support. Their turnaround times are really good, and the quality of the outcomes is very strong. My account manager does an excellent job. They are great to work with, and they really partner with us well.\"",
+    "url": "https://www.arintra.com/resources/press-release/arintra-receives-a-partnership-rating-in-klas-emerging-company-spotlight-report",
+    "pass": 1
+   },
+   {
+    "quote": "Everton Santos, Vice President of Client Engagement at KLAS Research",
+    "url": "https://www.arintra.com/resources/press-release/arintra-receives-a-partnership-rating-in-klas-emerging-company-spotlight-report",
+    "pass": 1
+   },
+   {
+    "quote": "Read the full press release",
+    "url": "https://www.arintra.com/resources/press-release/arintra-receives-a-partnership-rating-in-klas-emerging-company-spotlight-report",
+    "pass": 1
+   },
+   {
+    "quote": "Explore All Press Releases",
+    "url": "https://www.arintra.com/resources/press-release/arintra-receives-a-partnership-rating-in-klas-emerging-company-spotlight-report",
+    "pass": 1
+   },
+   {
+    "quote": "Start Smart- A Practical Guide to Adopting Autonomous Medical Coding",
+    "url": "https://www.arintra.com/resources/press-release/arintra-receives-a-partnership-rating-in-klas-emerging-company-spotlight-report",
+    "pass": 1
+   },
+   {
+    "quote": "April 29, 2025",
+    "url": "https://www.arintra.com/resources/press-release/arintra-receives-a-partnership-rating-in-klas-emerging-company-spotlight-report",
+    "pass": 1
+   },
+   {
+    "quote": "KLAS’s report builds on the research and insights firm’s Emerging Company Spotlight released in April, which recognized Arintra for improving coding accuracy and efficiency with AI-driven automation. In the spotlight report, Arintra earned an overall performance score of 93/100* with an A+ for partnership*.",
+    "url": "https://www.arintra.com/resources/press-release/arintra-recognized-as-one-of-the-top-5-emerging-solutions-for-reducing-the-cost-of-care-in-2026-klas-report",
+    "pass": 1
+   },
+   {
+    "quote": "“When we were first live, we saw immediate outcomes with our providers where they were falling short on documentation, but we also saw a revenue uplift and a reduction in work queues. Our pre-A/R days also reduced significantly within the first several months,” said a director that KLAS interviewed for the spotlight report.",
+    "url": "https://www.arintra.com/resources/press-release/arintra-recognized-as-one-of-the-top-5-emerging-solutions-for-reducing-the-cost-of-care-in-2026-klas-report",
+    "pass": 1
+   },
+   {
+    "quote": "approximately $18 billion overturning claims denials and an estimated $43 billion working to collect payments insurers owe for care already delivered.",
+    "url": "https://www.arintra.com/resources/press-release/arintra-recognized-as-one-of-the-top-5-emerging-solutions-for-reducing-the-cost-of-care-in-2026-klas-report",
+    "pass": 1
+   },
+   {
+    "quote": "Every year, Arintra processes $10 billion in claim value across more than 30 specialties, and extends beyond autonomous coding to clinical documentation integrity (CDI) and denials prevention. The company's approach helps health systems improve their financial performance with a 5.1% increase in compliant revenue capture, 32% reduction in coding costs, and 43% decrease in coding-related denials.",
+    "url": "https://www.arintra.com/resources/press-release/arintra-recognized-as-one-of-the-top-5-emerging-solutions-for-reducing-the-cost-of-care-in-2026-klas-report",
+    "pass": 1
+   },
+   {
+    "quote": "Explore All Press Releases",
+    "url": "https://www.arintra.com/resources/press-release/arintra-recognized-as-one-of-the-top-5-emerging-solutions-for-reducing-the-cost-of-care-in-2026-klas-report",
+    "pass": 1
+   },
+   {
+    "quote": "Start Smart- A Practical Guide to Adopting Autonomous Medical Coding",
+    "url": "https://www.arintra.com/resources/press-release/arintra-recognized-as-one-of-the-top-5-emerging-solutions-for-reducing-the-cost-of-care-in-2026-klas-report",
+    "pass": 1
+   },
+   {
+    "quote": "April 29, 2025",
+    "url": "https://www.arintra.com/resources/press-release/arintra-recognized-as-one-of-the-top-5-emerging-solutions-for-reducing-the-cost-of-care-in-2026-klas-report",
+    "pass": 1
+   },
+   {
+    "quote": "Arintra Case Studies | Proven Healthcare Results",
+    "url": "https://www.arintra.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Med First Finds Its ‘Easy Button’ With Arintra: Over 6% Revenue Uplift, Stronger Compliance, and Reduced Provider Burden in One Solution",
+    "url": "https://www.arintra.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "We’re on a mission to ensure every healthcare enterprise is paid accurately, promptly, and fairly for the care they deliver.",
+    "url": "https://www.arintra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Every year, U.S. health systems fail to collect billions for care they've already provided. The revenue cycle behind it runs as a set of disconnected functions — coding, documentation, denials — each manual, each expensive, and each losing something in the handoff to the next.",
+    "url": "https://www.arintra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "We built Arintra to close that gap at the source. Our agentic platform codes every chart explainably, across 23 specialties and all four care settings, then applies what it learns upstream to prevent denials and downstream to overturn them. It runs inside Epic and athenahealth, with no change to how clinicians work.",
+    "url": "https://www.arintra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Today Arintra processes more than $5 billion in annual claim value for leading healthcare enterprises. We're building toward something simpler than that number suggests: providers paid accurately, promptly, and fairly for the care they deliver.",
+    "url": "https://www.arintra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "A single coding error turned a routine emergency room visit into a months-long billing problem, revealing just how fragmented the systems between care delivered and payment had become.",
+    "url": "https://www.arintra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "in annual claim value processed",
+    "url": "https://www.arintra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Discover documentation gaps and improve physician knowledge and clinical documentation",
+    "url": "https://www.arintra.com/resources/case-study/mercyhealth-boosts-revenue-by-5-and-cuts-aging-days-by-over-50-while-supporting-accelerated-growth",
+    "pass": 1
+   },
+   {
+    "quote": "Process more than 112,000 charts in five months",
+    "url": "https://www.arintra.com/resources/case-study/mercyhealth-boosts-revenue-by-5-and-cuts-aging-days-by-over-50-while-supporting-accelerated-growth",
+    "pass": 1
+   },
+   {
+    "quote": "No more provider coding or charge entry: Vanova health captures every dollar earned with Arintra.",
+    "url": "https://www.arintra.com/resources/case-study/mercyhealth-boosts-revenue-by-5-and-cuts-aging-days-by-over-50-while-supporting-accelerated-growth",
+    "pass": 1
+   },
+   {
+    "quote": "April 29, 2026",
+    "url": "https://www.arintra.com/resources/case-study/mercyhealth-boosts-revenue-by-5-and-cuts-aging-days-by-over-50-while-supporting-accelerated-growth",
+    "pass": 1
+   },
+   {
+    "quote": "Physicians Don't Have to Code Anymore: How Athena Practices Are Reclaiming Valuable Hours",
+    "url": "https://www.arintra.com/resources/case-study/mercyhealth-boosts-revenue-by-5-and-cuts-aging-days-by-over-50-while-supporting-accelerated-growth",
+    "pass": 1
+   },
+   {
+    "quote": "Med First Finds Its ‘Easy Button’ With Arintra: Over 6% Revenue Uplift, Stronger Compliance, and Reduced Provider Burden in One Solution",
+    "url": "https://www.arintra.com/resources/case-study/medfirst-finds-its-easy-button-with-arintra-over-6-revenue-uplift-stronger-compliance-and-reduced-provider-burden-in-one-solution",
+    "pass": 1
+   },
+   {
+    "quote": "Ease provider burden without disrupting workflows",
+    "url": "https://www.arintra.com/resources/case-study/medfirst-finds-its-easy-button-with-arintra-over-6-revenue-uplift-stronger-compliance-and-reduced-provider-burden-in-one-solution",
+    "pass": 1
+   },
+   {
+    "quote": "Improve clinical documentation with provider-specific feedback",
+    "url": "https://www.arintra.com/resources/case-study/medfirst-finds-its-easy-button-with-arintra-over-6-revenue-uplift-stronger-compliance-and-reduced-provider-burden-in-one-solution",
+    "pass": 1
+   },
+   {
+    "quote": "No more provider coding or charge entry: Vanova health captures every dollar earned with Arintra.",
+    "url": "https://www.arintra.com/resources/case-study/medfirst-finds-its-easy-button-with-arintra-over-6-revenue-uplift-stronger-compliance-and-reduced-provider-burden-in-one-solution",
+    "pass": 1
+   },
+   {
+    "quote": "April 29, 2026",
+    "url": "https://www.arintra.com/resources/case-study/medfirst-finds-its-easy-button-with-arintra-over-6-revenue-uplift-stronger-compliance-and-reduced-provider-burden-in-one-solution",
+    "pass": 1
+   },
+   {
+    "quote": "Physicians Don't Have to Code Anymore: How Athena Practices Are Reclaiming Valuable Hours",
+    "url": "https://www.arintra.com/resources/case-study/medfirst-finds-its-easy-button-with-arintra-over-6-revenue-uplift-stronger-compliance-and-reduced-provider-burden-in-one-solution",
+    "pass": 1
+   },
+   {
+    "quote": "April 23, 2026",
+    "url": "https://www.arintra.com/resources/blog/arintra-scores-93-out-of-100-in-klas-emerging-company-spotlight-report-exceeding-the-81-1-best-in-klas-average",
+    "pass": 1
+   },
+   {
+    "quote": "Autonomous coding vendors all have a version of very similar-sounding pitches. Everyone promises the same combination of accuracy, speed, and financial impact. The claims overlap so much that evaluating one platform against another based on vendor materials alone is genuinely difficult for buyers.",
+    "url": "https://www.arintra.com/resources/blog/arintra-scores-93-out-of-100-in-klas-emerging-company-spotlight-report-exceeding-the-81-1-best-in-klas-average",
+    "pass": 1
+   },
+   {
+    "quote": "Arintra Autonomous Medical Coding 2026: Improving Coding Accuracy & Efficiency with AI-Driven Automation",
+    "url": "https://www.arintra.com/resources/blog/arintra-scores-93-out-of-100-in-klas-emerging-company-spotlight-report-exceeding-the-81-1-best-in-klas-average",
+    "pass": 1
+   },
+   {
+    "quote": ", is based on interviews with customers across large health systems, physician groups, and more, evaluating their experiences in categories including partnership, solution capabilities, supports integration goals, and likelihood to recommend. Arintra received an overall performance score of 93* out of 100, above the 2026 Best in KLAS software average of 81.1.",
+    "url": "https://www.arintra.com/resources/blog/arintra-scores-93-out-of-100-in-klas-emerging-company-spotlight-report-exceeding-the-81-1-best-in-klas-average",
+    "pass": 1
+   },
+   {
+    "quote": "The report captures something vendors rarely get independent data on: why customers chose them in the first place. The top reasons Arintra's customers gave to KLAS included a detailed product roadmap, an AI-centric approach, vendor honesty, the ability to grow with the solution, and a straightforward product that's easy to understand.",
+    "url": "https://www.arintra.com/resources/blog/arintra-scores-93-out-of-100-in-klas-emerging-company-spotlight-report-exceeding-the-81-1-best-in-klas-average",
+    "pass": 1
+   },
+   {
+    "quote": "Accuracy and automation rates, the metrics most commonly associated with autonomous coding, are not on that list. Customers didn't dismiss those factors, but when asked why they chose Arintra, they talked about confidence in where the platform is headed and trust in the people building it. One director described the evaluation process this way:",
+    "url": "https://www.arintra.com/resources/blog/arintra-scores-93-out-of-100-in-klas-emerging-company-spotlight-report-exceeding-the-81-1-best-in-klas-average",
+    "pass": 1
+   },
+   {
+    "quote": "“Arintra was set apart from other vendors for a couple of reasons. One was their honesty and approach to what their current capabilities were versus their road map. They seemed to be a lot more realistic than other vendors and were not trying to oversell in any way. Some of the functionality they had was ahead of the functionality from some of the other vendors that we looked at.”",
+    "url": "https://www.arintra.com/resources/blog/arintra-scores-93-out-of-100-in-klas-emerging-company-spotlight-report-exceeding-the-81-1-best-in-klas-average",
+    "pass": 1
+   },
+   {
+    "quote": "Full adoption across every interviewed customer signals that these organizations are using autonomous coding as their primary coding workflow. The majority of customers also reported adopting chart-level audit trails and explainability.",
+    "url": "https://www.arintra.com/resources/blog/arintra-scores-93-out-of-100-in-klas-emerging-company-spotlight-report-exceeding-the-81-1-best-in-klas-average",
+    "pass": 1
+   },
+   {
+    "quote": "As one VP told KLAS: “We expected Arintra Autonomous Medical Coding to improve compliance and coding accuracy while expediting encounters so that appropriate cases can move directly out the door. We are achieving those outcomes.”",
+    "url": "https://www.arintra.com/resources/blog/arintra-scores-93-out-of-100-in-klas-emerging-company-spotlight-report-exceeding-the-81-1-best-in-klas-average",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by health systems and provider groups on",
+    "url": "https://www.arintra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How Mercyhealth Drove 5.1% Revenue Uplift [Case Study]",
+    "url": "https://www.arintra.com/resources/case-study/mercyhealth-boosts-revenue-by-5-and-cuts-aging-days-by-over-50-while-supporting-accelerated-growth",
+    "pass": 1
+   },
+   {
+    "quote": "Mercyhealth has delivered quality care to their communities since 1883. But, with upwards of 130,000 claims each month flowing in, coder burnout, and a sizable backlog, something had to give. Read this case study and see how Arintra helped them:",
+    "url": "https://www.arintra.com/resources/case-study/mercyhealth-boosts-revenue-by-5-and-cuts-aging-days-by-over-50-while-supporting-accelerated-growth",
+    "pass": 1
+   },
+   {
+    "quote": "How Med First Acheived a 6%+ Revenue Uplift [Case Study]",
+    "url": "https://www.arintra.com/resources/case-study/medfirst-finds-its-easy-button-with-arintra-over-6-revenue-uplift-stronger-compliance-and-reduced-provider-burden-in-one-solution",
+    "pass": 1
+   },
+   {
+    "quote": "Med First’s mission is worthy: to exceed patients’ expectations by putting patient care first. But as the multi-state urgent care operation expanded, mounting challenges threatened that mission. Read this case study to learn how Arintra helped them:",
+    "url": "https://www.arintra.com/resources/case-study/medfirst-finds-its-easy-button-with-arintra-over-6-revenue-uplift-stronger-compliance-and-reduced-provider-burden-in-one-solution",
+    "pass": 1
+   },
+   {
+    "quote": "Mercyhealth serves 55 communities across northern Illinois and southern Wisconsin, processing over 130,000 charts monthly. But rapid growth was stretching their coding team to the breaking point: coders could only review about 30% of outpatient charts, leaving revenue on the table and compliance at risk. Read this case study to learn how Arintra helped them:",
+    "url": "https://www.arintra.com/resources/case-study/arintra-is-doing-the-heavy-lifting-mercyhealth-transforms-a-coding-capacity-challenge-into-revenue-integrity-at-scale",
+    "pass": 1
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/arintra/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Arintra is a healthcare technology company specializing in autonomous medical coding solutions. They provide AI-driven software that automates the coding process for healthcare organizations, enhancing accuracy and efficiency in revenue cycle management. Their customers include hospitals and health systems seeking to optimize their coding operations and reduce administrative burdens.",
+    "url": "https://www.inven.ai/data/companies/arintra-com",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Enterprise-grade AI for revenue assurance.",
+    "url": "https://www.arintra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "An agentic platform that powers medical coding — the one place every dollar flows through — and carries that intelligence across the revenue cycle.",
+    "url": "https://www.arintra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue-cycle leaders on the record.",
+    "url": "https://www.arintra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Executive Director, Mid-Revenue Cycle, UC Davis Health",
+    "url": "https://www.arintra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"The really important part of Arintra is the audit trail. Providers are nervous about audits and denials but Arintra provides an audit trail that, if you do get a denial you can pull it up and it has the reasoning why it made the decision it did. It's not a black box, it’s defensible.”",
+    "url": "https://www.arintra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Director of Revenue Cycle",
+    "url": "https://www.arintra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“It’s more than coding - it’s revenue assurance.”",
+    "url": "https://www.arintra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Arintra delivered more than automation—it improved compliance, drove measurable revenue uplift, and ran flawlessly within Athena from day one. The team’s close collaboration ensured a smooth rollout and set us up for lasting success.”",
+    "url": "https://www.arintra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Accurate, compliant codes mean cleaner claims the first time — fewer denials, faster A/R, more revenue captured. Your EHR submits as it always has; Arintra makes sure every claim is right before it goes out.",
+    "url": "https://www.arintra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Compliant revenue, captured.",
+    "url": "https://www.arintra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“With Arintra, we’re ensuring compliance, simplifying our auditing with a solid reporting structure in place, and increasing revenue that depends on the documentation”.",
+    "url": "https://www.arintra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "increase in compliant revenue capture",
+    "url": "https://www.arintra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "2026 State of AI in Revenue Cycle: Findings from 21 Health Systems at Becker's",
+    "url": "https://www.arintra.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“When we were first live, we saw immediate outcomes with our providers where they were falling short on documentation, but we also saw a revenue uplift and a reduction in work queues. Our pre-A/R days also reduced significantly within the first several months,” said a director that KLAS interviewed for the spotlight report.",
+    "url": "https://www.arintra.com/resources/press-release/arintra-recognized-as-one-of-the-top-5-emerging-solutions-for-reducing-the-cost-of-care-in-2026-klas-report",
+    "pass": 1
+   },
+   {
+    "quote": "Every year, Arintra processes $10 billion in claim value across more than 30 specialties, and extends beyond autonomous coding to clinical documentation integrity (CDI) and denials prevention. The company's approach helps health systems improve their financial performance with a 5.1% increase in compliant revenue capture, 32% reduction in coding costs, and 43% decrease in coding-related denials.",
+    "url": "https://www.arintra.com/resources/press-release/arintra-recognized-as-one-of-the-top-5-emerging-solutions-for-reducing-the-cost-of-care-in-2026-klas-report",
+    "pass": 1
+   },
+   {
+    "quote": "Explore real-world success stories and see how organizations enhance efficiency and revenue with Arintra’s AI-powered coding",
+    "url": "https://www.arintra.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "\"Arintra is Doing the Heavy Lifting\" Mercyhealth Transforms a Coding Capacity Challenge into Revenue Integrity at Scale",
+    "url": "https://www.arintra.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "See how Mercyhealth turned a coding capacity challenge into scalable revenue integrity with AI-powered automation.",
+    "url": "https://www.arintra.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "2026 State of AI in Revenue Cycle: Insights from HFMA Executive Roundtables with 7 Health Systems",
+    "url": "https://www.arintra.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Med First Finds Its ‘Easy Button’ With Arintra: Over 6% Revenue Uplift, Stronger Compliance, and Reduced Provider Burden in One Solution",
+    "url": "https://www.arintra.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Mercyhealth boosts revenue by 5% and cuts aging days by over 50% while supporting accelerated growth",
+    "url": "https://www.arintra.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "About Arintra | Revenue Assurance for Healthcare",
+    "url": "https://www.arintra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "A new era of revenue assurance.",
+    "url": "https://www.arintra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Getting paid accurately shouldn't be the hardest part of delivering care.",
+    "url": "https://www.arintra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Every year, U.S. health systems fail to collect billions for care they've already provided. The revenue cycle behind it runs as a set of disconnected functions — coding, documentation, denials — each manual, each expensive, and each losing something in the handoff to the next.",
+    "url": "https://www.arintra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Transforming the revenue cycle with measurable impact.",
+    "url": "https://www.arintra.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "How Mercyhealth Drove 5.1% Revenue Uplift [Case Study]",
+    "url": "https://www.arintra.com/resources/case-study/mercyhealth-boosts-revenue-by-5-and-cuts-aging-days-by-over-50-while-supporting-accelerated-growth",
+    "pass": 1
+   },
+   {
+    "quote": "Mercyhealth boosts revenue by 5% and cuts aging days by over 50% while supporting accelerated growth",
+    "url": "https://www.arintra.com/resources/case-study/mercyhealth-boosts-revenue-by-5-and-cuts-aging-days-by-over-50-while-supporting-accelerated-growth",
+    "pass": 1
+   },
+   {
+    "quote": "Achieve 5.1% revenue uplift",
+    "url": "https://www.arintra.com/resources/case-study/mercyhealth-boosts-revenue-by-5-and-cuts-aging-days-by-over-50-while-supporting-accelerated-growth",
+    "pass": 1
+   },
+   {
+    "quote": "How Med First Acheived a 6%+ Revenue Uplift [Case Study]",
+    "url": "https://www.arintra.com/resources/case-study/medfirst-finds-its-easy-button-with-arintra-over-6-revenue-uplift-stronger-compliance-and-reduced-provider-burden-in-one-solution",
+    "pass": 1
+   },
+   {
+    "quote": "Med First Finds Its ‘Easy Button’ With Arintra: Over 6% Revenue Uplift, Stronger Compliance, and Reduced Provider Burden in One Solution",
+    "url": "https://www.arintra.com/resources/case-study/medfirst-finds-its-easy-button-with-arintra-over-6-revenue-uplift-stronger-compliance-and-reduced-provider-burden-in-one-solution",
+    "pass": 1
+   },
+   {
+    "quote": "Achieve 6%-8% revenue uplift, doubling expectations",
+    "url": "https://www.arintra.com/resources/case-study/medfirst-finds-its-easy-button-with-arintra-over-6-revenue-uplift-stronger-compliance-and-reduced-provider-burden-in-one-solution",
+    "pass": 1
+   },
+   {
+    "quote": "Read together, the findings tell a specific story. Customers selected Arintra for its vision and transparency, validated that bet through real-world results, and have committed to the long term. These are organizations that have chosen to build around Arintra and see it as part of their future.",
+    "url": "https://www.arintra.com/resources/blog/arintra-scores-93-out-of-100-in-klas-emerging-company-spotlight-report-exceeding-the-81-1-best-in-klas-average",
+    "pass": 1
+   },
+   {
+    "quote": "100%** of respondents told KLAS that Arintra is part of their long-term plans, and said that they would purchase the solution again, earning Arintra A+** grades on both indicators. Arintra also received an A* grade on likelihood to recommend.",
+    "url": "https://www.arintra.com/resources/blog/arintra-scores-93-out-of-100-in-klas-emerging-company-spotlight-report-exceeding-the-81-1-best-in-klas-average",
+    "pass": 1
+   },
+   {
+    "quote": "The majority of customers reported seeing outcomes immediately, while the rest achieved them within six months, including revenue uplift, reduction in pre-A/R days, and improved visibility into areas where providers were falling short on documentation. One director described the early experience this way:",
+    "url": "https://www.arintra.com/resources/blog/arintra-scores-93-out-of-100-in-klas-emerging-company-spotlight-report-exceeding-the-81-1-best-in-klas-average",
+    "pass": 1
+   },
+   {
+    "quote": "“When we were first live, we saw immediate outcomes with our providers where they were falling short on documentation, but we also saw a revenue uplift and a reduction in work queues. Our pre-A/R days also reduced significantly within the first several months.”",
+    "url": "https://www.arintra.com/resources/blog/arintra-scores-93-out-of-100-in-klas-emerging-company-spotlight-report-exceeding-the-81-1-best-in-klas-average",
+    "pass": 1
+   },
+   {
+    "quote": "From Coding Bottleneck to Revenue Integrity | Mercyhealth",
+    "url": "https://www.arintra.com/resources/case-study/arintra-is-doing-the-heavy-lifting-mercyhealth-transforms-a-coding-capacity-challenge-into-revenue-integrity-at-scale",
+    "pass": 1
+   },
+   {
+    "quote": "\"Arintra is Doing the Heavy Lifting\" Mercyhealth Transforms a Coding Capacity Challenge into Revenue Integrity at Scale",
+    "url": "https://www.arintra.com/resources/case-study/arintra-is-doing-the-heavy-lifting-mercyhealth-transforms-a-coding-capacity-challenge-into-revenue-integrity-at-scale",
+    "pass": 1
+   },
+   {
+    "quote": "Mercyhealth serves 55 communities across northern Illinois and southern Wisconsin, processing over 130,000 charts monthly. But rapid growth was stretching their coding team to the breaking point: coders could only review about 30% of outpatient charts, leaving revenue on the table and compliance at risk. Read this case study to learn how Arintra helped them:",
+    "url": "https://www.arintra.com/resources/case-study/arintra-is-doing-the-heavy-lifting-mercyhealth-transforms-a-coding-capacity-challenge-into-revenue-integrity-at-scale",
+    "pass": 1
+   },
+   {
+    "quote": "Achieve 5.1% revenue uplift with accurate, compliant, and consistent coding",
+    "url": "https://www.arintra.com/resources/case-study/arintra-is-doing-the-heavy-lifting-mercyhealth-transforms-a-coding-capacity-challenge-into-revenue-integrity-at-scale",
+    "pass": 1
+   },
+   {
+    "quote": "How Med First Unlocked Over 6% Compliant Revenue with Arintra",
+    "url": "https://www.arintra.com/resources/case-study/arintra-is-doing-the-heavy-lifting-mercyhealth-transforms-a-coding-capacity-challenge-into-revenue-integrity-at-scale",
+    "pass": 1
+   },
+   {
+    "quote": "2026 State of AI in Revenue Cycle: Insights from HFMA Executive Roundtables with 7 Health Systems",
+    "url": "https://www.arintra.com/resources/case-study/2026-state-of-ai-in-revenue-cycle-insights-from-hfma-executive-roundtables-with-7-health-systems",
+    "pass": 1
+   },
+   {
+    "quote": "Arintra partnered with HFMA to host an executive roundtable on AI in the revenue cycle. Eight revenue cycle leaders from 7 health systems across 6 states took part, including Mount Sinai Health System, Inova Health, Columbia University and CaroMont Health. They shared where AI is paying off, what's slowing them down, and what it takes to earn trust in automation.",
+    "url": "https://www.arintra.com/resources/case-study/2026-state-of-ai-in-revenue-cycle-insights-from-hfma-executive-roundtables-with-7-health-systems",
+    "pass": 1
+   },
+   {
+    "quote": "Arintra earns a top 5 spot for reducing the cost of care in the 2026 KLAS Emerging Solutions Top 20 Report, recognized for autonomous coding and revenue assurance.",
+    "url": "https://www.arintra.com/resources/press-releases",
+    "pass": 3
+   },
+   {
+    "quote": "Arintra banks $25M series B funding round for AI-driven revenue assurance platform",
+    "url": "https://www.arintra.com/resources/press-releases",
+    "pass": 3
+   },
+   {
+    "quote": "Autonomous Coding Tech Boosts Revenue 5.1% at Mercyhealth",
+    "url": "https://www.arintra.com/resources/press-releases",
+    "pass": 3
+   },
+   {
+    "quote": "Automation, Outsourcing Drive Smarter Revenue Cycle Management",
+    "url": "https://www.arintra.com/resources/press-releases",
+    "pass": 3
+   },
+   {
+    "quote": "The Revenue Cycle Needs Surgery, Not Band-Aids",
+    "url": "https://www.arintra.com/resources/press-releases",
+    "pass": 3
+   },
+   {
+    "quote": "How Arintra's Coding AI Helped Mercyhealth Boost Revenue by 5%",
+    "url": "https://www.arintra.com/resources/press-releases",
+    "pass": 3
+   },
+   {
+    "quote": "385+ Revenue Cycle Management Companies to Know",
+    "url": "https://www.arintra.com/resources/press-releases",
+    "pass": 3
+   },
+   {
+    "quote": "Arintra Cuts Coding Costs by Nearly One-Third for Customers, Driving Industry-Leading Retention and 8X Revenue Growth",
+    "url": "https://www.arintra.com/resources/press-releases",
+    "pass": 3
+   },
+   {
+    "quote": "Med First Sees Revenue Uplift with AI Coding Solution, Setting Financial Groundwork to Expand Footprint by Nearly 2X",
+    "url": "https://www.arintra.com/resources/press-releases",
+    "pass": 3
+   },
+   {
+    "quote": "Mercyhealth Transforms Revenue Cycle Management With Arintra's Autonomous Coding Solution",
+    "url": "https://www.arintra.com/resources/press-releases",
+    "pass": 3
+   },
+   {
+    "quote": "Arintra Raises $21M Series A to Expand Beyond Autonomous Medical Coding and Build the Future of Healthcare Revenue Assurance",
+    "url": "https://www.arintra.com/resources/press-releases",
+    "pass": 3
+   },
+   {
+    "quote": "GeBBS Healthcare Solutions is a leading technology-enabled provider of revenue cycle management (RCM) solutions. GeBBS’ innovative technology, combined with its over 6,000-strong global workforce, helps clients improve financial performance, compliance, …",
+    "url": "https://www.featuredcustomers.com/vendor/arintra/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "AKASA Healthcare revenue cycle teams are strained. Volumes are rising, margins are constricting, and hiring and retaining enough staff is impossible. That’s why you need technology. It’s the only way …",
+    "url": "https://www.featuredcustomers.com/vendor/arintra/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/arintra/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Arintra is a healthcare technology company specializing in autonomous medical coding solutions. They provide AI-driven software that automates the coding process for healthcare organizations, enhancing accuracy and efficiency in revenue cycle management. Their customers include hospitals and health systems seeking to optimize their coding operations and reduce administrative burdens.",
+    "url": "https://www.inven.ai/data/companies/arintra-com",
+    "pass": 3
+   },
+   {
+    "quote": "Unlock filed revenue history, with growth over every year.",
+    "url": "https://www.inven.ai/data/companies/arintra-com",
+    "pass": 3
+   },
+   {
+    "quote": "Arintra raises $25M to pioneer revenue assurance for america's health systems.",
+    "url": "https://www.inven.ai/data/companies/arintra-com",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Arintra — We chose Arintra because of the breadth of its platform, its ability to support multiple specialties, and its proven experience with complex health systems. We began with a high-volume specialty, where we’ve already seen meaningful results, and are now expanding into additional areas.\"",
+    "url": "https://www.arintra.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Automated Medical Coding for Practices | Arintra — Arintra reads the signed chart, assigns supported CPT and ICD-10 codes, and writes them into the EHR. Billing teams review exceptions instead of every claim.",
+    "url": "https://arintrahq.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Arintra Press Releases | Company News & Updates — Nov 18, 2026 · Explore Arintra press releases, including funding news, product updates, and company milestones in healthcare innovation.",
+    "url": "https://www.arintra.com/resources/press-releases",
+    "pass": 3
+   },
+   {
+    "quote": "Arintra - LinkedIn — Arintra is an enterprise AI platform for revenue assurance in healthcare, empowering health systems to get paid accurately, promptly, and fairly.",
+    "url": "https://www.linkedin.com/company/arintra",
+    "pass": 3
+   },
+   {
+    "quote": "Arintra | Funding Rounds & Investor Information (Global ... — 会社概要 Arintraは、生成AIネイティブおよび自律型AI技術を活用した医療機関向けメディカルコーディングおよびレベニュー・アシュアランス（収益適正化）プラットフォームを提供する医療テック企業です。",
+    "url": "https://en.firstcvc.jp/global/arintra.com",
+    "pass": 3
+   },
+   {
+    "quote": "Arintra Case Studies | Proven Healthcare Results — See how healthcare organizations use Arintra to improve coding accuracy, reduce denials, and drive measurable revenue growth.",
+    "url": "https://www.arintra.com/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Arintra B2B Case Studies & Customer Successes — See how Arintra solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/arintra",
+    "pass": 3
+   },
+   {
+    "quote": "How Mercyhealth Drove 5.1% Revenue Uplift [Case Study] — See how Mercyhealth boosted revenue 5.1%, cut A/R aging in half, and scaled growth with autonomous coding from Arintra.",
+    "url": "https://www.arintra.com/resources/case-study/mercyhealth-boosts-revenue-by-5-and-cuts-aging-days-by-over-50-while-supporting-accelerated-growth",
+    "pass": 3
+   },
+   {
+    "quote": "1 Arintra Case Study, Success Story, & Customer Story — Discover how other companies use Arintra, get inspired, and find ways to improve your business.",
+    "url": "https://www.featuredcustomers.com/vendor/arintra/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Arintra Customers - CB Insights — After piloting Arintra with 2 providers in 1 specialty, Mercyhealth expanded autonomous coding to 10 specialties. Results: 5.1% revenue uplift, 50% reduction in AR days, and the equivalent of 8 FTEs of coding capacity freed up.",
+    "url": "https://www.cbinsights.com/company/arintra/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Arintra — company profile, headcount and funding | Inven — Arintra raises $25M to pioneer revenue assurance for america's health systems. Doubling down on our investment in Arintra. Arintra expands autonomous coding platform with documentation improvement capability. How the team has changed month by month — joiners, leavers and where the hiring is going.",
+    "url": "https://www.inven.ai/data/companies/arintra-com",
+    "pass": 3
+   },
+   {
+    "quote": "Arintra 2026 Company Profile: Valuation, Funding & Investors ...Arintra - Crunchbase Company Profile & FundingArintra - 2026 Company Profile, Funding & Competitors - TracxnArintra — Funding, Investors & Team | SeedtableArintra: Funding, Team & Investors | Startup IntrosArintra Revenue 2024: $5M Est. - getlatka.com — Information on valuation, funding, cap tables, investors, and executives for Arint",
+    "url": "https://pitchbook.com/profiles/company/459584-74",
+    "pass": 3
+   },
+   {
+    "quote": "Arintra - Crunchbase Company Profile & FundingArintra - 2026 Company Profile, Funding & Competitors - TracxnArintra — Funding, Investors & Team | SeedtableArintra: Funding, Team & Investors | Startup IntrosArintra Revenue 2024: $5M Est. - getlatka.com — Leading enterprise health systems including UC Davis Health, Mercyhealth, Meritus Health, Rochester Regional Health, Reid Health, Mercy Medical Ce",
+    "url": "https://www.crunchbase.com/organization/arintra",
+    "pass": 3
+   },
+   {
+    "quote": "Arintra - 2026 Company Profile, Funding & Competitors - TracxnArintra — Funding, Investors & Team | SeedtableArintra: Funding, Team & Investors | Startup IntrosArintra Revenue 2024: $5M Est. - getlatka.com — Sep 3, 2026 · Arintra - About the company Arintra is a series B company based in Austin (United States), founded in 2020. It operates as an AI powered autonomous medical coding solution for ho",
+    "url": "https://tracxn.com/d/companies/arintra/__12qFexRr_Nk9hXKHD6SCvQ-vGZO-Qhrvhw-mwJ7keZU",
+    "pass": 3
+   },
+   {
+    "quote": "Arintra — Funding, Investors & Team | Seedtable — Sep 2, 2026 · Arintra builds AI software for healthcare revenue cycle management. Arintra, founded by Nitesh Shroff and Preeti Bhargava, will use the $21M Series A to expand from autonomous medical coding into healthcare revenue assurance, scale adoption across US health systems and open a Bay Area headquarters.",
+    "url": "https://seedtable.com/companies/arintra",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/arintra/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/arintra/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/459584-74",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "[Hospitals 'treated' patients but 'cannot collect payment']—A ... Sep 9, 2026 · On August 26, 2026, the American medical AI company Arintra announced a $25 million (approximately 3.7 billion yen) funding round. This is a growth-stage funding round known as 'Series B,' a mechanism for raising capital from investors by issuing company shares. This round was led by Define Ventures, an investment fund",
+    "url": "https://note.com/glad_auklet4142/n/nd52c1309c68c?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "ポス鳥（ビジネス＆投資NEWS解説）おそらく日本で１番「事業の失敗例を載せているnoteアカウント」",
+    "url": "https://note.com/glad_auklet4142/n/nd52c1309c68c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Japan's GDP (Gross Domestic Product, the amount the entire country earns in one year) is about $4.2 trillion, so it is larger than that.",
+    "url": "https://note.com/glad_auklet4142/n/nd52c1309c68c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "While the lingering summer heat continues in Japan, the accounting departments of American hospitals have no concept of 'seasons'.",
+    "url": "https://note.com/glad_auklet4142/n/nd52c1309c68c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In Chapter 5, I will consider what this means for our readers in Japan.",
+    "url": "https://note.com/glad_auklet4142/n/nd52c1309c68c?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "[Hospitals 'treated' patients but 'cannot collect payment']—A company using AI to capture those 'missed opportunities' has raised $25 million. US hospitals lose 7.2 trillion yen annually due to billing errors. Why are investors rushing to fund the AI that plugs this hole, and what is the structure that the brain refuses to comprehend? #AI #MedicalAI #Startup #Fundraising #USHealthcare #HospitalMan",
+    "url": "https://note.com/glad_auklet4142/n/nd52c1309c68c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ポス鳥（ビジネス＆投資NEWS解説）おそらく日本で１番「事業の失敗例を載せているnoteアカウント」",
+    "url": "https://note.com/glad_auklet4142/n/nd52c1309c68c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hello, this is PosuTori.",
+    "url": "https://note.com/glad_auklet4142/n/nd52c1309c68c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Here is today's news.",
+    "url": "https://note.com/glad_auklet4142/n/nd52c1309c68c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "📰 Today's 1-minute news summary",
+    "url": "https://note.com/glad_auklet4142/n/nd52c1309c68c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On August 26, 2026, the American medical AI company Arintra announced a $25 million (approximately 3.7 billion yen) funding round.",
+    "url": "https://note.com/glad_auklet4142/n/nd52c1309c68c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This is a growth-stage funding round known as 'Series B,' a mechanism for raising capital from investors by issuing company shares.",
+    "url": "https://note.com/glad_auklet4142/n/nd52c1309c68c?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Arintra Parial (@002Parial) / X @002Parial Mar 21, 2015 Twitter Buttons about.twitter.com/resources/butt… via @ twitter Arintra Parial @002Parial Mar 21, 2015 . @ realmadrid My support is for Cristiano Ronaldo #HalaMadrid #ElClásico",
+    "url": "https://x.com/002Parial",
+    "pass": 3
+   },
+   {
+    "quote": "Y Combinator on X: \"Congrats to @ArintraHealth (W22) on their ... Arintra codes charts autonomously across inpatient, outpatient, ambulatory, and emergency care. They work with large health systems representing more than $50 billion in combined patient revenue and process over $5 billion in claims a year.",
+    "url": "https://x.com/ycombinator/status/2094545729352315248",
+    "pass": 3
+   },
+   {
+    "quote": "#arintra - Search / X See posts about #arintra on X. See what people are saying and join the conversation.",
+    "url": "https://x.com/hashtag/arintra",
+    "pass": 3
+   },
+   {
+    "quote": "Rajan Anandan on X: \"Fastest growing AI native company in the ... Huge congrats to Preeti, Nitesh and the team #Arintra on the series B! The pace at which large US hospital systems are choosing to partner with Arintra is simply staggering! @peakxvpartners @_surgeahead @mobhat\"",
+    "url": "https://x.com/RajanAnandan/status/2092831075861242054",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Arintra | Austin TX - FacebookArintra - FacebookArintra Poddoja (@Itsarintrahere) • Facebook, Connect with ...Arintra Panit - FacebookBest Arintra - FacebookArintra Parial - FacebookArintra - Facebook Apr 29, 2021 · Arintra auto-populates the screeners, medications, custom intake questionnaire, etc. in your EHR using patient-reported data. Arintra boosts staff efficiency by 30% and helps staff pre",
+    "url": "https://www.facebook.com/ArintraHealth/",
+    "pass": 3
+   },
+   {
+    "quote": "Arintra - Facebook Arintra is on Facebook. Join Facebook to connect with Arintra and others you may know. Facebook gives people the power to share and makes the world more...",
+    "url": "https://www.facebook.com/arintra.arintra/",
+    "pass": 3
+   },
+   {
+    "quote": "Arintra Poddoja (@Itsarintrahere) • Facebook, Connect with ... Arintra Poddoja is on Facebook. Join Facebook to connect with Arintra Poddoja and others you may know. Facebook gives people the power to share and makes...",
+    "url": "https://www.facebook.com/Itsarintrahere/",
+    "pass": 3
+   },
+   {
+    "quote": "Arintra Panit - Facebook Oct 23, 2026 · RCL Logistics Co.,Ltd. · วิทยาลัยอาชีวศึกษาชลบุรี · arintra_a · Arintra_a All Reels Photos",
+    "url": "https://www.facebook.com/ArintraPa/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.arintra.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arintra.com/resources/press-release/arintra-receives-a-partnership-rating-in-klas-emerging-company-spotlight-report",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arintra.com/resources/press-release/arintra-recognized-as-one-of-the-top-5-emerging-solutions-for-reducing-the-cost-of-care-in-2026-klas-report",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arintra.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arintra.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arintra.com/resources/case-study/mercyhealth-boosts-revenue-by-5-and-cuts-aging-days-by-over-50-while-supporting-accelerated-growth",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arintra.com/resources/case-study/medfirst-finds-its-easy-button-with-arintra-over-6-revenue-uplift-stronger-compliance-and-reduced-provider-burden-in-one-solution",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arintra.com/resources/blog/arintra-scores-93-out-of-100-in-klas-emerging-company-spotlight-report-exceeding-the-81-1-best-in-klas-average",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arintra.com/resources/case-study/arintra-is-doing-the-heavy-lifting-mercyhealth-transforms-a-coding-capacity-challenge-into-revenue-integrity-at-scale",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arintra.com/resources/case-study/2026-state-of-ai-in-revenue-cycle-insights-from-hfma-executive-roundtables-with-7-health-systems",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gaishikei.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arintra.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arintrahq.com/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arintra.com/resources/press-releases",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/arintra",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.arintra.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/arintra",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.arintra.com/resources/case-study/mercyhealth-boosts-revenue-by-5-and-cuts-aging-days-by-over-50-while-supporting-accelerated-growth",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/arintra/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.inven.ai/data/companies/arintra-com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/459584-74",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/arintra",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/arintra/__12qFexRr_Nk9hXKHD6SCvQ-vGZO-Qhrvhw-mwJ7keZU",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/glad_auklet4142/n/nd52c1309c68c?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/002Parial",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ycombinator/status/2094545729352315248",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/arintra",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/RajanAnandan/status/2092831075861242054",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ArintraHealth/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/arintra.arintra/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Itsarintrahere/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ArintraPa/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Arintra 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Arintra 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://www.gaishikei.net/",
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://www.ishibashi-legal.com/f_corp/",
+    "https://www.arintra.com/",
+    "https://www.irs.gov/individuals/international-taxpayers/acceptance-agents-japan"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arintra Japan",
+   "results": [
+    "https://www.arintra.com/",
+    "https://arintrahq.com/",
+    "https://www.arintra.com/resources/press-releases",
+    "https://www.linkedin.com/company/arintra",
+    "https://en.firstcvc.jp/global/arintra.com",
+    "https://yespress.io/arintra",
+    "https://www.inven.ai/data/companies/arintra-com"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arintra manufacturing customer case study",
+   "results": [
+    "https://www.arintra.com/resources/case-studies",
+    "https://www.casestudies.com/company/arintra",
+    "https://www.arintra.com/resources/case-study/mercyhealth-boosts-revenue-by-5-and-cuts-aging-days-by-over-50-while-supporting-accelerated-growth",
+    "https://www.featuredcustomers.com/vendor/arintra/case-studies",
+    "https://www.cbinsights.com/company/arintra/customers",
+    "https://escalatepr.com/case-study/health-tech-pr-case-study-arintra/",
+    "https://www.arista.com/en/company/customer-testimonials"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arintra white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arintra founded funding employees revenue",
+   "results": [
+    "https://www.inven.ai/data/companies/arintra-com",
+    "https://pitchbook.com/profiles/company/459584-74",
+    "https://www.crunchbase.com/organization/arintra",
+    "https://tracxn.com/d/companies/arintra/__12qFexRr_Nk9hXKHD6SCvQ-vGZO-Qhrvhw-mwJ7keZU",
+    "https://seedtable.com/companies/arintra",
+    "https://startupintros.com/orgs/arintra",
+    "https://getlatka.com/companies/arintra.com"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Arintra",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/winracingclub",
+    "https://note.com/glad_auklet4142/n/nd52c1309c68c?hl=en",
+    "https://note.com/glad_auklet4142/n/nd52c1309c68c",
+    "https://note.com/rk611/n/n56e6db823eb1",
+    "https://note.com/hayakawagomi/n/n682bacc31330"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Arintra",
+   "results": [
+    "https://x.com/002Parial",
+    "https://x.com/ycombinator/status/2094545729352315248",
+    "https://x.com/hashtag/arintra",
+    "https://x.com/RajanAnandan/status/2092831075861242054",
+    "https://x.com/sahildabasss/status/2094304188608266550",
+    "https://x.com/",
+    "https://x.com/hcittoday/status/2097312881213591803"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Arintra",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Arintra",
+   "results": [
+    "https://www.facebook.com/ArintraHealth/",
+    "https://www.facebook.com/arintra.arintra/",
+    "https://www.facebook.com/Itsarintrahere/",
+    "https://www.facebook.com/ArintraPa/",
+    "https://www.facebook.com/best.arintra/photos/",
+    "https://www.facebook.com/arintra.parial/",
+    "https://www.facebook.com/arintra.official/photos/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arintra note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Arintra X 投稿",
+   "results": [
+    "https://www.arintra.com/",
+    "https://www.arintra.com/product/arintra",
+    "https://arintrahq.com/",
+    "https://foundersx.com/portfolio/arintra",
+    "https://www.linkedin.com/company/arintra",
+    "https://x.com/RajanAnandan/status/2092831075861242054",
+    "https://www.instagram.com/p/Df806zno4fX/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部29頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部29頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部29頁・検索12回）"
+ }
+}

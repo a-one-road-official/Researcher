@@ -1,0 +1,623 @@
+{
+ "name": "有限会社竹沢アルミ工業所",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T07:30:07.846687+00:00",
+ "official_url": "http://www.takezawa-alm.net",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "（本社・第1工場）〒322-0252　栃木県鹿沼市加園1408-1 （第2工場）〒322-0252　栃木県鹿沼市加園1484-1 （第3工場）〒322-0252　栃木県鹿沼市加園4143",
+    "url": "https://www.takezawa-alm.net/company.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "栃木県鹿沼市加園１４０８－１",
+    "url": "https://en-gage.net/takezawa-alm_saiyo/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　竹澤 拓也",
+    "url": "https://www.takezawa-alm.net/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "25名",
+    "url": "https://www.takezawa-alm.net/company.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "航空機、新幹線、自動車、半導体、その他一般産業用向けアルミ製品の精密加工",
+    "url": "https://www.takezawa-alm.net/company.html",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "航空機、新幹線、自動車、半導体、その他一般産業用向けアルミ製品の精密加工",
+    "url": "https://en-gage.net/takezawa-alm_saiyo/",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主な取引先",
+    "value": "（株）UACJ、レオン自動機（株）、Astemo（株）",
+    "url": "https://www.takezawa-alm.net/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "航空機、新幹線、半導体向けアルミ製品の精密加工メーカー",
+    "url": "https://www.takezawa-alm.net/",
+    "pass": 1
+   },
+   {
+    "quote": "高品質な製品を短納期で提供することで、多くのお客様から信頼を得ています",
+    "url": "https://www.takezawa-alm.net/",
+    "pass": 1
+   },
+   {
+    "quote": "『栃木県フロンティア企業』とは、SDGsの達成に資する新規性や独自性を有する高度な技術や製品を保有するとともに、他の模範となる環境・社会活動を実践し、県内産業振興への貢献が認められる企業として知事が認証したものです",
+    "url": "https://www.takezawa-alm.net/",
+    "pass": 1
+   },
+   {
+    "quote": "航空機、新幹線、半導体向けアルミ製品の精密加工メーカー",
+    "url": "https://www.takezawa-alm.net/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "これまでの製品だけでは不十分であり、他社にはない競争力が必須条件になっています",
+    "url": "https://www.takezawa-alm.net/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社としても、付加価値のある製品づくり、多品種少量の生産体制、短納期対応、顧客要望に応じた柔軟な対応に取り組み、今後ともお客様に信頼され選ばれる企業を目指して参ります",
+    "url": "https://www.takezawa-alm.net/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "航空機、新幹線、自動車、半導体、その他一般産業用向けアルミ製品の精密加工",
+    "url": "https://www.takezawa-alm.net/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "CADCAM、マシニングセンタの導入（精密製品の加工を開始）",
+    "url": "https://www.takezawa-alm.net/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "以下の方針のもと、継続的改善をもって品質の維持・向上を図り、お客様から信頼され喜んでいただける製品を提供します",
+    "url": "https://www.takezawa-alm.net/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "１．社員一同 心を一つにして、法令・規則を遵守し、顧客に信頼・満足して頂く高品質の製品を提供する",
+    "url": "https://www.takezawa-alm.net/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "航空機、新幹線、半導体向けアルミ製品の精密加工メーカー",
+    "url": "https://www.takezawa-alm.net/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社はマシニングやNC旋盤を複数所有し、精密な製品を小ロットから量産まで対応できる体制を整えております",
+    "url": "https://www.takezawa-alm.net/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は、創業から継続して手仕上げ加工を行っており、熟練の技術により高品質な製品をご提供します",
+    "url": "https://www.takezawa-alm.net/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "航空機、新幹線、半導体向けアルミ製品の精密加工メーカー",
+    "url": "https://www.takezawa-alm.net/machinery.html",
+    "pass": 1
+   },
+   {
+    "quote": "航空機、新幹線、半導体向けアルミ製品の精密加工メーカー",
+    "url": "https://www.takezawa-alm.net/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "航空機、新幹線、半導体向けアルミ製品の精密加工メーカー",
+    "url": "https://www.takezawa-alm.net/movie.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様に選ばれる企業を目指し、付加価値のある製品づくりに取り組んで参ります",
+    "url": "https://en-gage.net/takezawa-alm_saiyo/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社は、創業から継続して手仕上げ加工を行っております、熟練の技術と経験により高品質な製品をご提供します",
+    "url": "https://en-gage.net/takezawa-alm_saiyo/",
+    "pass": 3
+   },
+   {
+    "quote": "航空機、新幹線、自動車、半導体、その他一般産業用向けアルミ製品の精密加工",
+    "url": "https://en-gage.net/takezawa-alm_saiyo/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2068617/",
+    "pass": 3
+   },
+   {
+    "quote": "航空機、新幹線、半導体向けアルミ製品の精密加工メーカー",
+    "url": "https://mono.ipros.com/company/detail/2068617/",
+    "pass": 3
+   },
+   {
+    "quote": "付加価値のある製品づくり、多品種少量の生産体制、短納期対応、",
+    "url": "https://mono.ipros.com/company/detail/2068617/",
+    "pass": 3
+   },
+   {
+    "quote": "■航空機、新幹線、自動車、半導体、その他一般産業用向けアルミ製品の精密加工",
+    "url": "https://mono.ipros.com/company/detail/2068617/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2068617/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "航空機、新幹線、半導体向けアルミ製品の精密加工メーカー",
+    "url": "https://www.takezawa-alm.net/",
+    "pass": 1
+   },
+   {
+    "quote": "竹沢アルミ工業所は、主に航空機や新幹線等のアルミ部品加工を約50年にわたり手掛けてきた精密加工メーカーです",
+    "url": "https://www.takezawa-alm.net/",
+    "pass": 1
+   },
+   {
+    "quote": "航空機、新幹線、半導体向けアルミ製品の精密加工メーカー",
+    "url": "https://www.takezawa-alm.net/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "竹沢アルミ工業所は、創業以来、航空機や鉄道向けアルミ部品の精密加工を手掛けてきました",
+    "url": "https://www.takezawa-alm.net/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "航空機、新幹線、自動車、半導体、その他一般産業用向けアルミ製品の精密加工",
+    "url": "https://www.takezawa-alm.net/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "各種工作機械の導入（航空機材の中間機械加工の開始）",
+    "url": "https://www.takezawa-alm.net/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "航空機、新幹線、半導体向けアルミ製品の精密加工メーカー",
+    "url": "https://www.takezawa-alm.net/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "航空機、鉄道、自動車、半導体などのアルミ部品の機械加工を行っております",
+    "url": "https://www.takezawa-alm.net/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "またお客様からの要望に応じて、機械加工に必要な治具の製作も行ってます",
+    "url": "https://www.takezawa-alm.net/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "航空機、新幹線、半導体向けアルミ製品の精密加工メーカー",
+    "url": "https://www.takezawa-alm.net/machinery.html",
+    "pass": 1
+   },
+   {
+    "quote": "航空機、新幹線、半導体向けアルミ製品の精密加工メーカー",
+    "url": "https://www.takezawa-alm.net/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "航空機、新幹線、半導体向けアルミ製品の精密加工メーカー",
+    "url": "https://www.takezawa-alm.net/movie.html",
+    "pass": 1
+   },
+   {
+    "quote": "創業以来、航空機や鉄道向けアルミ部品の切削加工や手仕上げ加工を手掛けてきました",
+    "url": "https://en-gage.net/takezawa-alm_saiyo/",
+    "pass": 3
+   },
+   {
+    "quote": "航空機、鉄道、自動車、半導体などのアルミ部品の機械加工を行っております",
+    "url": "https://en-gage.net/takezawa-alm_saiyo/",
+    "pass": 3
+   },
+   {
+    "quote": "またお客様からの要望に応じて、機械加工に必要な治具の製作も行ってます",
+    "url": "https://en-gage.net/takezawa-alm_saiyo/",
+    "pass": 3
+   },
+   {
+    "quote": "航空機、新幹線、自動車、半導体、その他一般産業用向けアルミ製品の精密加工",
+    "url": "https://en-gage.net/takezawa-alm_saiyo/",
+    "pass": 3
+   },
+   {
+    "quote": "航空機、新幹線、半導体向けアルミ製品の精密加工メーカー",
+    "url": "https://mono.ipros.com/company/detail/2068617/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社竹沢アルミ工業所は創業以来、航空機や鉄道向けアルミ部品の",
+    "url": "https://mono.ipros.com/company/detail/2068617/",
+    "pass": 3
+   },
+   {
+    "quote": "■航空機、新幹線、自動車、半導体、その他一般産業用向けアルミ製品の精密加工",
+    "url": "https://mono.ipros.com/company/detail/2068617/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "弊社としても、付加価値のある製品づくり、多品種少量の生産体制、短納期対応、顧客要望に応じた柔軟な対応に取り組み、今後ともお客様に信頼され選ばれる企業を目指して参ります",
+    "url": "https://www.takezawa-alm.net/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社はマシニングやNC旋盤を複数所有し、精密な製品を小ロットから量産まで対応できる体制を整えております",
+    "url": "https://www.takezawa-alm.net/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "マシニングやNC旋盤を複数所有し、精密加工品を小ロットから量産まで対応できる体制を整えております",
+    "url": "https://en-gage.net/takezawa-alm_saiyo/",
+    "pass": 3
+   },
+   {
+    "quote": "付加価値のある製品づくり、多品種少量の生産体制、短納期対応、",
+    "url": "https://mono.ipros.com/company/detail/2068617/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "CADCAM、マシニングセンタの導入（精密製品の加工を開始）",
+    "url": "https://www.takezawa-alm.net/company.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "事業内容 - 竹沢アルミ工業所 — 事業内容 - 竹沢アルミ工業所 有限会社竹沢アルミ工業所 https://www.takezawa-alm.net > service",
+    "url": "https://www.takezawa-alm.net/service.html",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 竹沢アルミ工業所 の採用・求人情報 - エンゲージ — 有限会社 竹沢アルミ工業所 の採用・求人情報 - エンゲージ エンゲージ https://en-gage.net > takezawa-alm_saiyo",
+    "url": "https://en-gage.net/takezawa-alm_saiyo/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 竹沢アルミ工業所 | 加工会社ナビ - 営業製作所 — 有限会社 竹沢アルミ工業所 | 加工会社ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 栃木県の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/okLTDjf0O5P6",
+    "pass": 3
+   },
+   {
+    "quote": "会社 案内 - 有限会社竹沢アルミ工業所 — 会社 案内 - 有限会社竹沢アルミ工業所 有限会社竹沢アルミ工業所 https://www.takezawa-alm.net > company",
+    "url": "https://www.takezawa-alm.net/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "有限 会社竹沢アルミ工業所 の採用・求人 情報 - エンゲージ — 有限 会社竹沢アルミ工業所 の採用・求人 情報 - エンゲージ エンゲージ https://en-gage.net > takezawa-alm_saiyo",
+    "url": "https://en-gage.net/takezawa-alm_saiyo/",
+    "pass": 3
+   },
+   {
+    "quote": "竹沢アルミ工業所 | 企業 情報 | イプロスものづくり — 竹沢アルミ工業所 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2068617/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 竹沢アルミ工業所 （栃木県）の 会社概要 ・役員 — 有限会社 竹沢アルミ工業所 （栃木県）の 会社概要 ・役員 Compalyze https://compalyze.co.jp > 企業検索 > 鉄鋼・金属",
+    "url": "https://compalyze.co.jp/company/9060002020453",
+    "pass": 3
+   },
+   {
+    "quote": "有限 会社竹沢アルミ工業所 | 加工 会社 ナビ - 営業製作所 — 有限 会社竹沢アルミ工業所 | 加工 会社 ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 栃木県の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/okLTDjf0O5P6",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 有限会社竹沢アルミ工業所 — お問い合わせ - 有限会社竹沢アルミ工業所 有限会社竹沢アルミ工業所 https://www.takezawa-alm.net > contact",
+    "url": "https://www.takezawa-alm.net/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "竹沢アルミ工業所 | 企業情報 | イプロスものづくり — 竹沢アルミ工業所 | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2068617/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 竹沢アルミ工業所 （栃木県）の会社概要・役員 — 有限会社 竹沢アルミ工業所 （栃木県）の会社概要・役員 Compalyze https://compalyze.co.jp > 企業検索 > 鉄鋼・金属",
+    "url": "https://compalyze.co.jp/company/9060002020453",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 竹沢アルミ工業所 第3工場 — 有限会社 竹沢アルミ工業所 第3工場 横河ブリッジシステム建築 https://www.yokogawa-yess.co.jp > yessシステム建築",
+    "url": "https://www.yokogawa-yess.co.jp/archives/production/6805",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.takezawa-alm.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takezawa-alm.net/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takezawa-alm.net/service.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takezawa-alm.net/machinery.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takezawa-alm.net/recruit.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takezawa-alm.net/movie.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en-gage.net/takezawa-alm_saiyo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en-gage.net/takezawa-alm_saiyo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2068617/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2068617/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en-gage.net/takezawa-alm_saiyo/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "竹沢アルミ工業所 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.takezawa-alm.net/service.html",
+    "https://en-gage.net/takezawa-alm_saiyo/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C/%E3%82%A2%E3%83%AB%E3%83%9F%E9%8B%B3%E9%80%A0/",
+    "https://eigyo-mfg.com/service/navi/company/okLTDjf0O5P6",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://compalyze.co.jp/company/9060002020453",
+    "https://kishimotokogyo.co.jp/archives/prototype/",
+    "http://takezawa-alm.net/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "竹沢アルミ工業所 会社概要 事業内容",
+   "results": [
+    "https://www.takezawa-alm.net/company.html",
+    "https://en-gage.net/takezawa-alm_saiyo/",
+    "https://mono.ipros.com/company/detail/2068617/",
+    "https://compalyze.co.jp/company/9060002020453",
+    "https://eigyo-mfg.com/service/navi/company/okLTDjf0O5P6",
+    "https://www.takezawa-alm.net/recruit.html",
+    "https://www.yokogawa-yess.co.jp/archives/production/6805",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=9060002020453",
+    "https://www.buffett-code.com/company/byo403rahm/",
+    "http://takezawa-alm.net/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "竹沢アルミ工業所 お問い合わせ メール",
+   "results": [
+    "https://www.takezawa-alm.net/contact.html",
+    "https://mono.ipros.com/company/detail/2068617/",
+    "https://en-gage.net/takezawa-alm_saiyo/",
+    "https://compalyze.co.jp/company/9060002020453",
+    "https://www.yokogawa-yess.co.jp/archives/production/6805",
+    "https://eigyo-mfg.com/service/navi/company/okLTDjf0O5P6",
+    "https://www.takezawa-alm.net/company.html",
+    "https://baseconnect.in/branch_offices/657ee0cc-8bb1-40ec-9ae1-b76816fc6c07",
+    "https://tomida-iw.com/contact",
+    "http://takezawa-alm.net/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 竹沢アルミ工業所",
+   "results": [
+    "https://note.com/clipcorporation/n/na89263303839",
+    "https://note.com/hirono2020kk/n/n65e1a2bdcd89",
+    "https://note.com/hirono2020kk/n/nf5267847a644",
+    "https://note.com/hirono2020kk/n/n04e5e64c0dab",
+    "https://note.com/hirono2020kk/n/n270f593e2955",
+    "https://note.com/takezawaatusi",
+    "https://note.com/tatsuya_sabato/n/nc988b1404e88",
+    "https://note.com/gentle_ixora67/n/n1b34fc29cea0",
+    "https://note.com/clipcorporation/n/n1f234f5622bb",
+    "https://note.com/kagakudojin_edit/n/n42fdb9a13140"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:x.com 竹沢アルミ工業所",
+   "results": [
+    "https://x.com/konkoninari2300",
+    "https://x.com/yamatoalumi",
+    "https://x.com/takezawa1129",
+    "https://x.com/KitazawaAlumi",
+    "https://x.com/kyoshinalumi",
+    "https://x.com/takezawa1129/status/987572540053774336",
+    "https://x.com/bike_met",
+    "https://x.com/ex_takezawa"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com 竹沢アルミ工業所",
+   "results": [
+    "https://jp.linkedin.com/in/俊二-竹澤-89b651136",
+    "https://jp.linkedin.com/in/広-竹沢-01362187",
+    "https://www.linkedin.com/pub/dir/+/竹澤",
+    "https://za.linkedin.com/in/charlotte-tibana-32626527a",
+    "https://co.linkedin.com/in/santiagoromeroherrera-sales-manager/en",
+    "https://uk.linkedin.com/in/michael-cole-6b6965369",
+    "https://www.linkedin.com/company/takezawa-technology-transfer-industrial-consultancy-inc-ttt-ici"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 竹沢アルミ工業所",
+   "results": [
+    "https://www.facebook.com/KMC.UTSUNOMIYA/",
+    "https://www.facebook.com/p/%E5%8A%A0%E8%98%87%E3%82%B5%E3%83%9E%E3%83%BC%E3%83%95%E3%82%A7%E3%82%B9%E3%82%BF-100068022111642/",
+    "https://www.facebook.com/kanbanya.nakajima1/",
+    "https://www.facebook.com/p/%E5%8A%A0%E8%98%87%E5%9C%B0%E5%8C%BA%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E3%81%A5%E3%81%8F%E3%82%8A%E5%8D%94%E8%AD%B0%E4%BC%9A-100071232211494/",
+    "https://www.facebook.com/taketakekabu/",
+    "https://www.facebook.com/p/株式会社竹澤鉄工所-100063693415030/",
+    "https://www.facebook.com/pages/竹沢ウォール工業/122607091152023/",
+    "https://www.facebook.com/ai.takezawa.3/",
+    "https://www.facebook.com/ayuriakiyuki/videos/アルミ鋳物-金型鋳造-低圧鋳造方-低圧鋳造金型製作-金型-アルミ鋳物-鋳造-発想する金型-誉工業所-誉工業所ホームページ-lineで気軽に聞いてみる-誉のあきち/1460526002858659/",
+    "https://www.facebook.com/almite284231/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "竹沢アルミ工業所 note 社長",
+   "results": [
+    "https://www.takezawa-alm.net/company.html",
+    "https://eigyo-mfg.com/service/navi/company/okLTDjf0O5P6",
+    "https://compalyze.co.jp/company/9060002020453",
+    "https://www.yokogawa-yess.co.jp/archives/production/6805",
+    "https://note.com/kabu_memo911/n/n1bd34baf98e5",
+    "https://www.takezawa-alm.net/",
+    "https://note.com/takumigiken/n/n6e5050022e07",
+    "https://www.dik-net.com/company/message/",
+    "https://note.com/shin_tigerjet",
+    "http://takezawa-alm.net/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "竹沢アルミ工業所 X 投稿",
+   "results": [
+    "https://www.takezawa-alm.net/",
+    "https://www.yokogawa-yess.co.jp/archives/production/6805",
+    "https://mono.ipros.com/company/detail/2068617/",
+    "https://www.takezawa-alm.net/movie.html",
+    "https://x.com/moritaalumi",
+    "https://www.hellowork.careers/%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E3%80%80%E7%AB%B9%E6%B2%A2%E3%82%A2%E3%83%AB%E3%83%9F%E5%B7%A5%E6%A5%AD%E6%89%80%E3%81%A7%E3%81%AE%E3%80%90%E8%A3%BD%E9%80%A0%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95%E3%80%91%E3%82%A2%E3%83%AB%E3%83%9F%E9%83%A8%E5%93%81%E3%81%AE%E6%A9%9F%E3%81%AE%E3%83%8F%E3%83%AD%E3%83%BC%E3%83%AF%E3%83%BC%E3%82%AF%E6%B1%82%E4%BA%BA%E6%83%85%E5%A0%B1%EF%BC%88%E6%A0%83%E6%9C%A8%E7%9C%8C%E3%80%80%E9%B9%BF%E6%B2%BC%E5%B8%82%EF%BC%89-%2009020-03259361/",
+    "https://baseconnect.in/branch_offices/657ee0cc-8bb1-40ec-9ae1-b76816fc6c07",
+    "https://www.tomida-tookakai.com/author/tomitetsu",
+    "https://www.takezawa-alm.net/service.html",
+    "http://takezawa-alm.net/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部6頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部6頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部6頁・検索9回）"
+ }
+}

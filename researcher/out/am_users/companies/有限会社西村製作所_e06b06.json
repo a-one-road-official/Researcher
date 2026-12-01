@@ -1,0 +1,833 @@
+{
+ "name": "有限会社西村製作所",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T08:00:36.144052+00:00",
+ "official_url": "https://nishimuraseisaku.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表",
+    "value": "西村 靖斉",
+    "url": "https://nishimuraseisaku.com/about/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒722-2213 広島県尾道市因島外浦町1008-3",
+    "url": "https://nishimuraseisaku.com/about/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "マシニングセンター・NC旋盤加工、研磨加工、溶接加工 【加工部品例】 半導体製造装置部品／医療機器部品／船舶エンジン部品／自動車設備ロボット部品／減速機部品",
+    "url": "https://nishimuraseisaku.com/about/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "●株式会社SHIイオンテクノロジー ●株式会社住友重機械工業 新居浜工場・玉島工場 ●株式会社ディーゼルユナイテッド ●株式会社コアテック",
+    "url": "https://nishimuraseisaku.com/about/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "これまで加工した製品を写真とともにご紹介します",
+    "url": "https://nishimuraseisaku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "貴社の製品の仕様や細かなご希望を踏まえ、オーダーメイドの加工サービスをご提供いたします",
+    "url": "https://nishimuraseisaku.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種、量産物、新規開発、試作品や修理部品などの小ロット製品のご要望にも柔軟に対応しております",
+    "url": "https://nishimurass.com/product/",
+    "pass": 3
+   },
+   {
+    "quote": "長年培った確かな技術力で加工時間の削減、低コスト化を図ることで他社では困難とされる複雑形状品、高精度製品などにも対応しています",
+    "url": "https://nishimurass.com/product/",
+    "pass": 3
+   },
+   {
+    "quote": "一貫した製品作りで、短納期を実現",
+    "url": "https://osaka-takumi-monodzukuri.com/wp/wp-content/uploads/2026/07/P33-%E8%A5%BF%E6%9D%91%E8%A3%BD%E4%BD%9C%E6%89%80.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 西村製作所 新製品開発に欠かせない試作品を手がける技術者集団",
+    "url": "https://osaka-takumi-monodzukuri.com/wp/wp-content/uploads/2026/07/P33-%E8%A5%BF%E6%9D%91%E8%A3%BD%E4%BD%9C%E6%89%80.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社西村製作所 | 新製品の開発に不可欠な試作品の製作スペシャリスト集団",
+    "url": "https://nishimura-seisakusyo.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社西村製作所はスリッター（自動切断巻取機）の設計・製造・販売・メンテナンスに係わる全ての活動、製品及びサービスの環境影響を低減するために次の方針に基づき環境マネジメント活動を推進して地球環境との調和を目指します",
+    "url": "https://www.ns-slitter.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "当社の活動、製品及びサービスに係わる環境影響を常に認識し、環境汚染の予防及び環境保護を推進するとともに、環境マネジメント活動の継続的改善を図ります",
+    "url": "https://www.ns-slitter.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "当社の活動、製品及びサービスに係わる環境関連の法的及びその他の要求事項を順守します",
+    "url": "https://www.ns-slitter.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "当社の活動、製品及びサービスに係わる環境影響のうち、以下の項目を環境管理重点テーマとして取り組みます",
+    "url": "https://www.ns-slitter.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "作業場にある旋盤・フライス盤に対応できる図面であれば、どんな金属製品でも製作可能です",
+    "url": "https://nishi-ss.net/",
+    "pass": 3
+   },
+   {
+    "quote": "スマートフォンや電気自動車に使われるリチウムイオン電池，ラップフィルム，マスク，おむつなど身の周りの多くの製品を製造する際に不可欠な機械です",
+    "url": "https://note.com/minamina_minami/n/nb2bb8432cbd8",
+    "pass": 3
+   },
+   {
+    "quote": "フリーハンドから製品づくりができるのは、試作品や多品種少量生産を実施している企業だから",
+    "url": "https://note.com/mobio_osaka/n/n65a34ba22a15",
+    "pass": 3
+   },
+   {
+    "quote": "あったらいいなとの発想から生みだす自社製品",
+    "url": "https://note.com/mobio_osaka/n/n65a34ba22a15",
+    "pass": 3
+   },
+   {
+    "quote": "『イチ推し』製品の説明は、動画をご覧ください",
+    "url": "https://note.com/mobio_osaka/n/n65a34ba22a15",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質や完成品の用途などに合わせて、さまざまな精密加工を施すことができます",
+    "url": "https://nishimuraseisaku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "材質や形状に合わせて緻密に条件を設定し、厚みや寸法を整えながら、高精度かつハイクオリティの仕上がりをご提供します",
+    "url": "https://nishimuraseisaku.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "母材の材質や完成品の機能・用途を踏まえて接合方法を選び、熟練の技術を活かして、高い品質・強度の溶接加工を叶えます",
+    "url": "https://nishimuraseisaku.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "材質や完成品の用途を踏まえて、最適な方法で加工を進めていきます",
+    "url": "https://nishimuraseisaku.com/service_post/mc-nc-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "材質や形状に合わせて緻密に条件を設定し、厚みや寸法を整えながら、高精度かつハイクオリティの仕上がりをご提供します",
+    "url": "https://nishimuraseisaku.com/service_post/polishing/",
+    "pass": 1
+   },
+   {
+    "quote": "材質や完成品の用途を踏まえて、最適な方法で加工を進めていきます",
+    "url": "https://nishimuraseisaku.com/service_post/polishing/",
+    "pass": 1
+   },
+   {
+    "quote": "母材の材質や完成品の機能・用途を踏まえて接合方法を選び、熟練の技術を活かして、高い品質・強度の溶接加工を叶えます",
+    "url": "https://nishimuraseisaku.com/service_post/welding/",
+    "pass": 1
+   },
+   {
+    "quote": "材質や完成品の用途を踏まえて、最適な方法で加工を進めていきます",
+    "url": "https://nishimuraseisaku.com/service_post/welding/",
+    "pass": 1
+   },
+   {
+    "quote": "作品を手がけており、精密板金加工や、樹脂切削加工、金属切削加工を強みとする",
+    "url": "https://osaka-takumi-monodzukuri.com/wp/wp-content/uploads/2026/07/P33-%E8%A5%BF%E6%9D%91%E8%A3%BD%E4%BD%9C%E6%89%80.pdf",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "多品種小ロットOK！広島県尾道市で部品加工 | 有限会社西村製作所",
+    "url": "https://nishimuraseisaku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "一貫生産だからこその徹底した品質管理、オーダーメイドの加工技術が当社の強み",
+    "url": "https://nishimuraseisaku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種小ロット生産にもご対応しているため、「ほかでは断られた」といった精密部品の加工も、まずは当社にご相談を",
+    "url": "https://nishimuraseisaku.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "貴社の製品の仕様や細かなご希望を踏まえ、オーダーメイドの加工サービスをご提供いたします",
+    "url": "https://nishimuraseisaku.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種、量産物、新規開発、試作品や修理部品などの小ロット製品のご要望にも柔軟に対応しております",
+    "url": "https://nishimurass.com/product/",
+    "pass": 3
+   },
+   {
+    "quote": "のの、１個からの小ロ ットでの試作も対応するため、幅広い業種の要望に応える",
+    "url": "https://osaka-takumi-monodzukuri.com/wp/wp-content/uploads/2026/07/P33-%E8%A5%BF%E6%9D%91%E8%A3%BD%E4%BD%9C%E6%89%80.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "技術者同士の連携力により、高精度な試作品を作る",
+    "url": "https://osaka-takumi-monodzukuri.com/wp/wp-content/uploads/2026/07/P33-%E8%A5%BF%E6%9D%91%E8%A3%BD%E4%BD%9C%E6%89%80.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "同社の強みである短納期で高品質な試作品づくりに欠かせない のは、 技術力と技術者間の連携だ",
+    "url": "https://osaka-takumi-monodzukuri.com/wp/wp-content/uploads/2026/07/P33-%E8%A5%BF%E6%9D%91%E8%A3%BD%E4%BD%9C%E6%89%80.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、ＩｏＴ（モノのインターネット）機器の導入も検討するなど、短納期で高品質な試作品作りに余念がない",
+    "url": "https://osaka-takumi-monodzukuri.com/wp/wp-content/uploads/2026/07/P33-%E8%A5%BF%E6%9D%91%E8%A3%BD%E4%BD%9C%E6%89%80.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 西村製作所 新製品開発に欠かせない試作品を手がける技術者集団",
+    "url": "https://osaka-takumi-monodzukuri.com/wp/wp-content/uploads/2026/07/P33-%E8%A5%BF%E6%9D%91%E8%A3%BD%E4%BD%9C%E6%89%80.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "事務機等の精密試作板金、",
+    "url": "https://osaka-takumi-monodzukuri.com/wp/wp-content/uploads/2026/07/P33-%E8%A5%BF%E6%9D%91%E8%A3%BD%E4%BD%9C%E6%89%80.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "昭和 ４ １ 年の創業か ら ５ ０年、 精密加工部品の試作品加工業",
+    "url": "https://osaka-takumi-monodzukuri.com/wp/wp-content/uploads/2026/07/P33-%E8%A5%BF%E6%9D%91%E8%A3%BD%E4%BD%9C%E6%89%80.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "加工が特徴で 、 高品質 ・ 短納期の試作部品作り を強みと し て",
+    "url": "https://osaka-takumi-monodzukuri.com/wp/wp-content/uploads/2026/07/P33-%E8%A5%BF%E6%9D%91%E8%A3%BD%E4%BD%9C%E6%89%80.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社西村製作所 | 新製品の開発に不可欠な試作品の製作スペシャリスト集団",
+    "url": "https://nishimura-seisakusyo.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "試作加工会社だから可能な技の数々！今月は、株式会社西村製作所の「うそをつかないスゴ技」を展示｜MOBIO（ものづくりビジネスセンター大阪）公式note",
+    "url": "https://note.com/mobio_osaka/n/n65a34ba22a15",
+    "pass": 3
+   },
+   {
+    "quote": "試作加工会社だから可能な技の数々！今月は、株式会社西村製作所の「うそをつかないスゴ技」を展示",
+    "url": "https://note.com/mobio_osaka/n/n65a34ba22a15",
+    "pass": 3
+   },
+   {
+    "quote": "フリーハンドから製品づくりができるのは、試作品や多品種少量生産を実施している企業だから",
+    "url": "https://note.com/mobio_osaka/n/n65a34ba22a15",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "半導体製造装置や医療機器、船舶エンジン、自動車設備、減速機などの部品製作をお考えの方は、当社におまかせください",
+    "url": "https://nishimuraseisaku.com/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置部品／医療機器部品／船舶エンジン部品／自動車設備ロボット部品／減速機部品",
+    "url": "https://nishimuraseisaku.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "西瀬戸自動車道「因島北IC」より車で7分",
+    "url": "https://nishimuraseisaku.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体や医療機器などの部品の精密加工をお考えの方は、当社におまかせください",
+    "url": "https://nishimuraseisaku.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体や医療機器などの部品の精密加工をお考えの方は、当社におまかせください",
+    "url": "https://nishimuraseisaku.com/service_post/mc-nc-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "コ ストや納期がかかる金型は、独自開発の簡易金型で対応し、 コ ストを削減する",
+    "url": "https://osaka-takumi-monodzukuri.com/wp/wp-content/uploads/2026/07/P33-%E8%A5%BF%E6%9D%91%E8%A3%BD%E4%BD%9C%E6%89%80.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "医療分野は、厳しい安全基準や品質基準が求められるため進出は容易ではない",
+    "url": "https://osaka-takumi-monodzukuri.com/wp/wp-content/uploads/2026/07/P33-%E8%A5%BF%E6%9D%91%E8%A3%BD%E4%BD%9C%E6%89%80.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "今後は医療分野や航空機な ど 異業種へ も参 入に挑戦 し",
+    "url": "https://osaka-takumi-monodzukuri.com/wp/wp-content/uploads/2026/07/P33-%E8%A5%BF%E6%9D%91%E8%A3%BD%E4%BD%9C%E6%89%80.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "国立天文台、国立研究開発法人 宇宙航空研究開発機構、国立研究開発法人 情報通信研究機構、海上保安庁 海洋情報部、気象研究所、日本宇宙フォーラム、北海道大学、東京大学、名古屋大学、京都大学、兵庫県立大学、広島大学、鹿児島大学、京都産業大学、なよろ天文台、",
+    "url": "https://www.nishimura-opt.co.jp/company/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "理容・美容／エステティック／ネイル・フットケア／医療・介護器具製造卸売メーカー",
+    "url": "https://www.nishimura-mfg.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "スマートフォンや電気自動車に使われるリチウムイオン電池，ラップフィルム，マスク，おむつなど身の周りの多くの製品を製造する際に不可欠な機械です",
+    "url": "https://note.com/minamina_minami/n/nb2bb8432cbd8",
+    "pass": 3
+   },
+   {
+    "quote": "最近では，電気自動車の急速な普及により，中国やヨーロッパからの受注が急増，昨年度，過去最高利益を記録するなど，今非常に勢いのある企業です",
+    "url": "https://note.com/minamina_minami/n/nb2bb8432cbd8",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "不明点がありましたら、お電話またはお問い合わせフォームよりご連絡ください",
+    "url": "https://nishimuraseisaku.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、ユーザーが利用登録をする際に氏名、生年月日、住所、電話番号、メールアドレス、銀行口座番号、クレジットカード番号、運転免許証番号などの個人情報をお尋ねすることがあります",
+    "url": "https://nishimuraseisaku.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "ユーザーにお知らせや連絡をするためにメールアドレスを利用する場合やユーザーに商品を送付したり必要に応じて連絡したりするため、氏名や住所などの連絡先情報を利用する目的",
+    "url": "https://nishimuraseisaku.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "ユーザーからのお問い合わせに対応するために、お問い合わせ内容や代金の請求に関する情報など当社がユーザーに対してサービスを提供するにあたって必要となる情報や、ユーザーのサービス利用状況、連絡先情報などを利用する目的",
+    "url": "https://nishimuraseisaku.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の個人情報の取扱いに関するご相談や苦情等のお問い合わせ、及び、第6条、7条、8条の請求については、末尾記載の窓口までご連絡いただきますよう、お願い申し上げます",
+    "url": "https://nishimuraseisaku.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "メールアドレス：nishimuraseisaku720@bridge.ocn.ne.jp",
+    "url": "https://nishimuraseisaku.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "まずはお電話またはお問い合わせフォームより、ご連絡をお願いいたします",
+    "url": "https://nishimuraseisaku.com/service_post/mc-nc-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "まずはお電話またはお問い合わせフォームより、ご連絡をお願いいたします",
+    "url": "https://nishimuraseisaku.com/service_post/polishing/",
+    "pass": 1
+   },
+   {
+    "quote": "まずはお電話またはお問い合わせフォームより、ご連絡をお願いいたします",
+    "url": "https://nishimuraseisaku.com/service_post/welding/",
+    "pass": 1
+   },
+   {
+    "quote": "フォームからのお問い合わせは24時間受け付け",
+    "url": "https://nishi-ss.net/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社 西村製作所 | スリッターの総合メーカー",
+    "url": "https://www.ns-slitter.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "各種ご相談・お問い合わせは、下記のフォームよりお気軽にご相談ください",
+    "url": "https://www.ns-slitter.co.jp/contact",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "製品情報 | 合資会社西村製作所 — 短納期・小ロットのご依頼も承ります。 西村製作所の3つの特徴 小ロットのご依頼にも対応可能 多品種、量産物、新規開発、試作品や修理部品などの小ロット製品のご要望にも柔軟に対応しております。",
+    "url": "https://nishimurass.com/product/",
+    "pass": 3
+   },
+   {
+    "quote": "西村製作所 試作品を手がける技術者集団 新製品開発に欠かせない — の小ロットでの試作も対応するため、幅広い業種の要望に応える。発信機を2台使って材料や板厚の違いなどで使い分けるファイバーレーザーや、YAG(イットリウム・アルミニウム・ガーネット)溶接といった最新鋭の設備と、26名の職人ともいえる技術",
+    "url": "https://osaka-takumi-monodzukuri.com/wp/wp-content/uploads/2026/07/P33-西村製作所.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社西村製作所 | 新製品の開発に不可欠な試作品の製作スペシャリ... — 高精度・高品質な部品加工、試作品製作のスペシャリスト集団株式会社西村製作所のホームページ。 複合加工（板金加工、溶接加工、切削加工、各種特殊加工）により高精度・高品質な試作品をどこよりもスピーディーに製作します。",
+    "url": "https://nishimura-seisakusyo.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "多品種小ロットOK！広島県尾道市で部品加工 | 有限会社西村製作所 — 「有限会社西村製作所」は広島県尾道市で部品加工を行っています。 多品種小ロットの生産も可能。 マシニングセンターやNC旋盤による精密加工から研磨、溶接まで、自社一貫で対応します。",
+    "url": "https://nishimuraseisaku.com/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要・沿革 | サイエンスに貢献できるプロフェッショナル集団| 株... — 1926年から2000台以上の天体観測機器の製作経験を持つ歴史をご覧いただけます。 株式会社西村製作所は天体観測機器の専門メーカーとして国内外100以上の教育・研究機関にてご利用いただいております。",
+    "url": "https://www.nishimura-opt.co.jp/company/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社 西村製作所 | スリッターの総合メーカー — 会社概要 | 西村製作所は紙やフィルム、金属箔などの材料を一定の幅に切断し巻取る機械「スリッター」の総合メーカーです。 スリッター以外にも巻替機、トラバースワインダー、テークアップワインダーなども製作しております。",
+    "url": "https://www.ns-slitter.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 西村製作所 — 事業内容 柱状の金属に凹凸加工・穴開けする「旋盤」 四角状の金属の削り出し・穴開けする「フライス盤」 これらを使って、工作機械を作るための機械の部品や、食べ物・飲み物の成分を分析する機械に使われる部品をメインに製作しています。",
+    "url": "https://nishi-ss.net/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社西村製作所 会社概要 - nishimura-mfg.co.jp — （1）お客様の期待を上回る製品の提供に努めます。 （2）高難度・高精度加工に毎年挑戦して行きます。 2017年5月1日制定 株式会社西村製作所 代表取締役 西村勝美 ※情報とは（コスト、品質、技術的な・・）ものづくりに対する提案",
+    "url": "https://nishimura-mfg.co.jp/aboutus.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 西村製作所 | スリッターの総合メーカー — 1946年、京都で機械修理と部品加工の会社として創業した西村製作所は1950年代、客先からドイツ製スリッターのオーバーホールを依頼されたことをきっかけに、研究・開発を重ね、日本で初めてスリッターの製造を開始。",
+    "url": "https://www.ns-slitter.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜有限会社 西村製作所 — メールでのお問い合わせ info@nishimura-mfg.jp お電話でのお問い合わせ 0475-55-1370",
+    "url": "http://www.nishimura-mfg.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ---株式会社西村製作所 — お問い合わせ---株式会社西村製作所 下記フォームに必要事項を入力後、確認ボタンを押してください。 お電話でのお問い合せは、本社（072-881-5788）まで お願い致します。",
+    "url": "https://nishimura-mfg.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社 西村製作所 | スリッターの総合メーカー — お問い合わせ | 西村製作所は紙やフィルム、金属箔などの材料を一定の幅に切断し巻取る機械「スリッター」の総合メーカーです。 スリッター以外にも巻替機、トラバースワインダー、テークアップワインダーなども製作しております。",
+    "url": "https://www.ns-slitter.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "（株）西村製作所-メールでのお問い合わせ — （株）西村製作所 〒375-0055 群馬県藤岡市白石798番地 [TEL] 0274-23-9119 [FAX] 0274-23-9142 © 2020 Nishimura-factory Co., Ltd.",
+    "url": "http://www.nishimura-ss.co.jp/mail.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | ご質問・ご相談はこちらから| 株式会社西村製作所 — 営業時間 8:30～17:00（土日祝を除く） 採用エントリーフォームへ 株式会社西村製作所 〒520-0357 滋賀県大津市山百合の丘10-39 TEL.077-598-3100 FAX.077-598-3101 西村製作所とは 製品情報 納入実績 採用情報 会社案内 お知らせ プライバシーポリシー",
+    "url": "https://www.nishimura-opt.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "障害者とともに働くなかで見えてきたこと／株式会社西村製作所 Nov 30, 2021 · 京都市営地下鉄十条駅をご利用された方であれば，ご覧になったことがあるであろうこちらの駅名標「NSスリッター 西村製作所前」。 「何をしている会社？ 」「そもそもスリッターって何？ 」 そう思われている方も多いかもしれません。",
+    "url": "https://note.com/minamina_minami/n/nb2bb8432cbd8",
+    "pass": 3
+   },
+   {
+    "quote": "試作加工会社だから可能な技の数々！今月は、株式会社西村製作所の「... Jul 3, 2025 · ミニ四駆のレースコースもあるなど、遊び心もある展示です。 株式会社西村製作所 Nスタイル あったらいいなとの発想から生みだす自社製品。 展示は水耕栽培の容器、工具ケースなど。 汎用MCによる独自の高精度鏡面加工・「SABA加工」",
+    "url": "https://note.com/mobio_osaka/n/n65a34ba22a15",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "障害者とともに働くなかで見えてきたこと／株式会社西村製作所｜京都市南区 - みなみなみなみオンライン",
+    "url": "https://note.com/minamina_minami/n/nb2bb8432cbd8",
+    "pass": 3
+   },
+   {
+    "quote": "障害者とともに働くなかで見えてきたこと／株式会社西村製作所",
+    "url": "https://note.com/minamina_minami/n/nb2bb8432cbd8",
+    "pass": 3
+   },
+   {
+    "quote": "南区情報ステーション「みなみなみなみオンライン」は，京都市南区役所が，南区に関わる誰もが南区をもっと知って・学んで・楽しんで・好きになってもらうことを目的に，南区の皆様によるまちづくり活動の紹介，区役所からのお知らせ等を，SNS等を用いて配信するWebサイトです。このnoteでは，まちづくり活動に取り組む方々，地域貢献活動などに取り組む企業・事業者の方への深堀りインタビューを掲載していきます。",
+    "url": "https://note.com/minamina_minami/n/nb2bb8432cbd8",
+    "pass": 3
+   },
+   {
+    "quote": "京都市営地下鉄十条駅をご利用された方であれば，ご覧になったことがあるであろうこちらの駅名標「NSスリッター 西村製作所前」。",
+    "url": "https://note.com/minamina_minami/n/nb2bb8432cbd8",
+    "pass": 3
+   },
+   {
+    "quote": "「何をしている会社？」「そもそもスリッターって何？」",
+    "url": "https://note.com/minamina_minami/n/nb2bb8432cbd8",
+    "pass": 3
+   },
+   {
+    "quote": "上鳥羽にある㈱西村製作所は，日本で初めてスリッターを製造した企業で，2021年に創業75周年を迎えました。国内スリッターメーカーではシェアNo.1を誇ります。",
+    "url": "https://note.com/minamina_minami/n/nb2bb8432cbd8",
+    "pass": 3
+   },
+   {
+    "quote": "スリッターとは，紙やフィルムなどシート状になったロールを繰り出し，切断し，再びロール状に巻き取る機械のこと。スマートフォンや電気自動車に使われるリチウムイオン電池，ラップフィルム，マスク，おむつなど身の周りの多くの製品を製造する際に不可欠な機械です。",
+    "url": "https://note.com/minamina_minami/n/nb2bb8432cbd8",
+    "pass": 3
+   },
+   {
+    "quote": "最近では，電気自動車の急速な普及により，中国やヨーロッパからの受注が急増，昨年度，過去最高利益を記録するなど，今非常に勢いのある企業です。",
+    "url": "https://note.com/minamina_minami/n/nb2bb8432cbd8",
+    "pass": 3
+   },
+   {
+    "quote": "試作加工会社だから可能な技の数々！今月は、株式会社西村製作所の「うそをつかないスゴ技」を展示｜MOBIO（ものづくりビジネスセンター大阪）公式note",
+    "url": "https://note.com/mobio_osaka/n/n65a34ba22a15",
+    "pass": 3
+   },
+   {
+    "quote": "試作加工会社だから可能な技の数々！今月は、株式会社西村製作所の「うそをつかないスゴ技」を展示",
+    "url": "https://note.com/mobio_osaka/n/n65a34ba22a15",
+    "pass": 3
+   },
+   {
+    "quote": "MOBIO（ものづくりビジネスセンター大阪）公式note",
+    "url": "https://note.com/mobio_osaka/n/n65a34ba22a15",
+    "pass": 3
+   },
+   {
+    "quote": "MOBIO常設展示場では、ビックリするスゴ技を発見できます。",
+    "url": "https://note.com/mobio_osaka/n/n65a34ba22a15",
+    "pass": 3
+   },
+   {
+    "quote": "出展企業の『イチ推し』情報を紹介するコーナーに今月展示されたのは、株式会社西村製作所。",
+    "url": "https://note.com/mobio_osaka/n/n65a34ba22a15",
+    "pass": 3
+   },
+   {
+    "quote": "フリーハンドから製品づくりができるのは、試作品や多品種少量生産を実施している企業だから。",
+    "url": "https://note.com/mobio_osaka/n/n65a34ba22a15",
+    "pass": 3
+   },
+   {
+    "quote": "ミニ四駆のレースコースもあるなど、遊び心もある展示です。",
+    "url": "https://note.com/mobio_osaka/n/n65a34ba22a15",
+    "pass": 3
+   },
+   {
+    "quote": "あったらいいなとの発想から生みだす自社製品。",
+    "url": "https://note.com/mobio_osaka/n/n65a34ba22a15",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "西村製作所 15cm反射経緯台の買取ご依頼、誠にありがとうございます‼️... 西村製作所 15cm反射経緯台の買取ご依頼、誠にありがとうございます‼️反射式望遠鏡のパイオニアとして知られ、現在は教育・研究用製品のみを手掛けている西村製作所の希少な一般向け反射経緯台です‼️西村製作所の望遠鏡買取なら当店にお任せ ...",
+    "url": "https://x.com/scopekaitori/status/1423310839986020354",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "西村製作所 Nov 18, 2021 · Posts about 西村製作所 Noboru Nishida is at 西村製作所. November 18, 2021 · Ota-ku, Tokyo, Japan ·",
+    "url": "https://www.facebook.com/pages/西村製作所/241665429340550/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 西村製作所 Feb 22, 2024 · 有限会社 西村製作所. 5 followers · 1 talking about this. 有限会社 西村製作所は、理容・美容／エステティック／ネイル・フットケア／医療・介護 用品、器具の製造メーカーです。",
+    "url": "https://www.facebook.com/p/有限会社-西村製作所-100054542526096/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 西村製作所 | Togane-shi Chiba - Facebook Feb 22, 2024 · 有限会社 西村製作所, Togane-shi. 1 like. 有限会社 西村製作所は、理容・美容／エステティック／ネイル・フットケア／医療・介護 用品、器具の製造メーカーです。",
+    "url": "https://www.facebook.com/people/有限会社-西村製作所/100054542526096/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://nishimuraseisaku.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nishimuraseisaku.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nishimuraseisaku.com/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nishimuraseisaku.com/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nishimuraseisaku.com/service_post/mc-nc-processing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nishimuraseisaku.com/service_post/polishing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nishimuraseisaku.com/service_post/welding/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://nishimurass.com/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://osaka-takumi-monodzukuri.com/wp/wp-content/uploads/2026/07/P33-%E8%A5%BF%E6%9D%91%E8%A3%BD%E4%BD%9C%E6%89%80.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://nishimura-seisakusyo.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nishimura-opt.co.jp/company/corporate/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ns-slitter.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nishi-ss.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nishimura-mfg.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nishimura-mfg.co.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ns-slitter.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/minamina_minami/n/nb2bb8432cbd8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mobio_osaka/n/n65a34ba22a15",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/scopekaitori/status/1423310839986020354",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/西村製作所/241665429340550/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/有限会社-西村製作所-100054542526096/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/有限会社-西村製作所/100054542526096/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "西村製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://nishimurass.com/product/",
+    "https://osaka-takumi-monodzukuri.com/wp/wp-content/uploads/2026/07/P33-西村製作所.pdf",
+    "https://nishimura-seisakusyo.jp/",
+    "https://nishimuraseisaku.com/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "http://nishimura-ss.jp/index.html",
+    "https://www.ns-slitter.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "西村製作所 会社概要 事業内容",
+   "results": [
+    "https://www.nishimura-opt.co.jp/company/corporate/",
+    "https://www.ns-slitter.co.jp/company",
+    "https://nishi-ss.net/",
+    "https://nishimura-mfg.co.jp/aboutus.html",
+    "https://www.ns-slitter.co.jp/",
+    "https://nishimura-seisakusyo.jp/company/outline/",
+    "https://nishimurass.com/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "西村製作所 お問い合わせ メール",
+   "results": [
+    "http://www.nishimura-mfg.jp/contact.html",
+    "https://nishimura-mfg.co.jp/contact.html",
+    "https://www.ns-slitter.co.jp/contact",
+    "http://www.nishimura-ss.co.jp/mail.html",
+    "https://www.nishimura-opt.co.jp/contact/",
+    "https://nishi-ss.net/contacts/",
+    "https://www.nishimura-mfg.co.jp/mail.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 西村製作所",
+   "results": [
+    "https://note.com/minamina_minami/n/nb2bb8432cbd8",
+    "https://note.com/mobio_osaka/n/n65a34ba22a15",
+    "https://note.com/nishimatsu_mfg",
+    "https://note.com/nishimurashouten",
+    "https://note.com/mobio_osaka/n/n8593ee315cf0",
+    "https://note.com/mobio_osaka/n/n0bd5821965eb",
+    "https://tales.note.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 西村製作所",
+   "results": [
+    "https://x.com/scopekaitori/status/1423310839986020354",
+    "https://x.com/nishimuraresin",
+    "https://x.com/nishitate_s",
+    "https://x.com/nakamurans",
+    "https://x.com/nakamuraseisaku",
+    "https://x.com/makimura_mfg",
+    "https://x.com/tss_nishimura"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 西村製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 西村製作所",
+   "results": [
+    "https://www.facebook.com/pages/西村製作所/241665429340550/",
+    "https://www.facebook.com/p/有限会社-西村製作所-100054542526096/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/people/有限会社-西村製作所/100054542526096/",
+    "https://www.facebook.com/株式会社-西村製作所-257692387736104/",
+    "https://www.facebook.com/pages/西村機械製作所/155636214508576/",
+    "https://www.facebook.com/p/有限会社-西村製材所-100054600422783/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "西村製作所 note 社長",
+   "results": [
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://homarenote.com/people/nishimura-takaaki-360d4a514416",
+    "https://www.ns-slitter.co.jp/recruit/info/590/",
+    "https://nishimura-seisakusyo.jp/company/message/",
+    "https://www.nishimura-opt.co.jp/company/corporate/",
+    "https://www.ns-slitter.co.jp/news/3984",
+    "https://note.com/mobio_osaka/n/n8593ee315cf0"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "西村製作所 X 投稿",
+   "results": [
+    "https://www.nishimura-mfg.jp/",
+    "https://www.ns-slitter.co.jp/",
+    "https://nishimura-seisakusyo.jp/",
+    "https://nishimura-mfg-news.blogspot.com/",
+    "https://x.com/tss_nishimura",
+    "https://x.com/nina_nishimura",
+    "https://www.pixiv.net/artworks/152639808"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部15頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部15頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部15頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部15頁・検索9回）"
+ }
+}

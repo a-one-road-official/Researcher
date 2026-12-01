@@ -1,0 +1,873 @@
+{
+ "name": "ハトリバンテック株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:33:36.192334+00:00",
+ "official_url": "https://hatori-v.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　羽鳥直孝",
+    "url": "https://hatori-v.jp/about.html",
+    "pass": 1
+   },
+   {
+    "label": "代表者名",
+    "value": "羽鳥 直孝 資本金 30000",
+    "url": "https://www.isesaki-monodukuri.jp/pages/53/",
+    "pass": 3
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役　羽鳥直孝",
+    "url": "https://www.hatori-v.jp/about.html",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "45名（男性38名・女性7名）",
+    "url": "https://hatori-v.jp/about.html",
+    "pass": 1
+   },
+   {
+    "label": "従業員（常勤）",
+    "value": "46人 従業員（非常勤） 6人",
+    "url": "https://www.isesaki-monodukuri.jp/pages/53/",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "45名（男性38名・女性7名）",
+    "url": "https://www.hatori-v.jp/about.html",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "株式会社ＳＵＢＡＲＵ、東亜工業株式会社、株式会社ＳＡＮＫＹＯ、サンデン株式会社",
+    "url": "https://hatori-v.jp/about.html",
+    "pass": 1
+   },
+   {
+    "label": "主要取引先",
+    "value": "株式会社ＳＵＢＡＲＵ、東亜工業株式会社、株式会社ＳＡＮＫＹＯ、サンデン株式会社",
+    "url": "https://www.hatori-v.jp/about.html",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "＜本　社＞ 〒379-2235 　群馬県伊勢崎市三室町5852－4 TEL0270-63-3356　FAX0270-63-3358　e-mail:info@hatori-v.jp ＜太田工場＞ 〒373-0819 　群馬県太田市新島町284-1 TEL0276-45-3741　FAX0276-45-3940  e-mail:info_ota@hatori-v.jp",
+    "url": "https://hatori-v.jp/about.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "＜本　社＞ 〒379-2235 　群馬県伊勢崎市三室町5852－4 TEL0270-63-3356　FAX0270-63-3358　e-mail:info@hatori-v.jp ＜太田工場＞ 〒373-0819 　群馬県太田市新島町284-1 TEL0276-45-3741　FAX0276-45-3940  e-mail:info_ota@hatori-v.jp",
+    "url": "https://www.hatori-v.jp/about.html",
+    "pass": 3
+   },
+   {
+    "label": "本社所在地",
+    "value": "〒379-2235 群馬県伊勢崎市三室町5852-4",
+    "url": "https://www.gunma-virtualexpo.jp/company/detail.cgi?id=1233",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業所名",
+    "value": "ハトリバンテック㈱",
+    "url": "https://www.isesaki-monodukuri.jp/pages/53/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "デザイン性と高度な機能性が要求される工業製品の開発に不可欠な立体モデルを提供し続けて半世紀",
+    "url": "https://hatori-v.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂切削加工をメインにプラスチック試作品・真空注型・成型品の追加工・自動車内外装検査治具等様々な製品開発に携わらせて頂き、年間約5,000種類10000部品の樹脂切削部品、約200種類の検査治具製作の実績がございます",
+    "url": "https://hatori-v.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック製品の設計段階での試作品を切削加工にて行う",
+    "url": "https://hatori-v.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "シリコンゴム型によりプラスチック試作品や製品を複製",
+    "url": "https://hatori-v.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "自社開発製品｜ハトリバンテック株式会社 創業77年！ 年間約5,000種類10000部品の樹脂切削部品、約200種類の検査治具製作の実績を誇る群馬県伊勢崎市の試作会社",
+    "url": "https://hatori-v.jp/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "現在は、樹脂切削加工をメインにプラスチックによる試作品・真空注型・成形品の追加工・自動車内外装の検査治具等々、様々な製品開発に携わらせて頂いております",
+    "url": "https://hatori-v.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車準備工事製品の設計製作及び試作プラスチック製品の製造",
+    "url": "https://www.isesaki-monodukuri.jp/pages/53/",
+    "pass": 3
+   },
+   {
+    "quote": "現在は、樹脂切削加工をメインにプラスチックによる試作品・真空注型・成形品の追加工・自動車内外装の検査治具等々、様々な製品開発に携わらせて頂いております",
+    "url": "https://www.hatori-v.jp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2092684/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、デザイン性と高度な機能性が要求される工業製品の開発に不可欠な",
+    "url": "https://mono.ipros.com/company/detail/2092684/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2092684/",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂切削加工をメインにプラスチックによる試作品・真空注型・成形品の追加工・自動車内外装の検査治具等々、様々な製品開発に携わらせて頂いております",
+    "url": "https://www.gunma-virtualexpo.jp/company/detail.cgi?id=1233",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "ハトリバンテック株式会社 創業77年！ 年間約5,000種類10000部品の樹脂切削部品、約200種類の検査治具製作の実績を誇る群馬県伊勢崎市の試作会社",
+    "url": "https://hatori-v.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "サービス紹介｜ハトリバンテック株式会社 創業77年！ 年間約5,000種類10000部品の樹脂切削部品、約200種類の検査治具製作の実績を誇る群馬県伊勢崎市の試作会社",
+    "url": "https://hatori-v.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂切削加工をメインにプラスチック試作品・真空注型・成型品の追加工・自動車内外装検査治具等様々な製品開発に携わらせて頂き、年間約5,000種類10000部品の樹脂切削部品、約200種類の検査治具製作の実績がございます",
+    "url": "https://hatori-v.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "自社開発製品｜ハトリバンテック株式会社 創業77年！ 年間約5,000種類10000部品の樹脂切削部品、約200種類の検査治具製作の実績を誇る群馬県伊勢崎市の試作会社",
+    "url": "https://hatori-v.jp/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要｜ハトリバンテック株式会社 創業77年！ 年間約5,000種類10000部品の樹脂切削部品、約200種類の検査治具製作の実績を誇る群馬県伊勢崎市の試作会社",
+    "url": "https://hatori-v.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "現在は、樹脂切削加工をメインにプラスチックによる試作品・真空注型・成形品の追加工・自動車内外装の検査治具等々、様々な製品開発に携わらせて頂いております",
+    "url": "https://hatori-v.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "おかげさまで年間約5,000種類10,000部品以上の樹脂切削部品、約200種類の検査治具製作の実績がございます",
+    "url": "https://hatori-v.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "設備｜ハトリバンテック株式会社 創業77年！ 年間約5,000種類10000部品の樹脂切削部品、約200種類の検査治具製作の実績を誇る群馬県伊勢崎市の試作会社",
+    "url": "https://hatori-v.jp/facility.html",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報｜ハトリバンテック株式会社 創業77年！ 年間約5,000種類10000部品の樹脂切削部品、約200種類の検査治具製作の実績を誇る群馬県伊勢崎市の試作会社",
+    "url": "https://hatori-v.jp/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車用各種モデル、検査治具、プラスチック各種試作品モデル、シリコンゴム型、プラスチック量産試作品、ウレタン量産試作品、樹脂型・金型・FMC鋳型・射出成型用樹脂型、紙造形品",
+    "url": "https://www.isesaki-monodukuri.jp/pages/53/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜ハトリバンテック株式会社 創業77年！ 年間約5,000種類10000部品の樹脂切削部品、約200種類の検査治具製作の実績を誇る群馬県伊勢崎市の試作会社",
+    "url": "https://www.hatori-v.jp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "現在は、樹脂切削加工をメインにプラスチックによる試作品・真空注型・成形品の追加工・自動車内外装の検査治具等々、様々な製品開発に携わらせて頂いております",
+    "url": "https://www.hatori-v.jp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "おかげさまで年間約5,000種類10,000部品以上の樹脂切削部品、約200種類の検査治具製作の実績がございます",
+    "url": "https://www.hatori-v.jp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂切削加工をメインにプラスチックによる試作品・真空注型・成形品の追加工・自動車内外装の検査治具等々、様々な製品開発に携わらせて頂いております",
+    "url": "https://www.gunma-virtualexpo.jp/company/detail.cgi?id=1233",
+    "pass": 3
+   },
+   {
+    "quote": "主に試作品・モックアップ等で使われる汎用プラスチックのABS・PP・PMMAやエンプラ・スーパーエンプラであるPC・POM・PA6・PA66・PBT・PPS・PEEKなどの様々な樹脂切削部品を短納期で加工しております",
+    "url": "https://www.gunma-virtualexpo.jp/company/detail.cgi?id=1233",
+    "pass": 3
+   },
+   {
+    "quote": "プレス板金されたパネルや射出成形された樹脂部品などの精度確認を行う為の治具の製作をしております",
+    "url": "https://www.gunma-virtualexpo.jp/company/detail.cgi?id=1233",
+    "pass": 3
+   },
+   {
+    "quote": "切削、プラスチック・樹脂・ゴム、金型・治工具",
+    "url": "https://www.gunma-virtualexpo.jp/company/detail.cgi?id=1233",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "ハトリバンテック株式会社 創業77年！ 年間約5,000種類10000部品の樹脂切削部品、約200種類の検査治具製作の実績を誇る群馬県伊勢崎市の試作会社",
+    "url": "https://hatori-v.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "サービス紹介｜ハトリバンテック株式会社 創業77年！ 年間約5,000種類10000部品の樹脂切削部品、約200種類の検査治具製作の実績を誇る群馬県伊勢崎市の試作会社",
+    "url": "https://hatori-v.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂切削加工をメインにプラスチック試作品・真空注型・成型品の追加工・自動車内外装検査治具等様々な製品開発に携わらせて頂き、年間約5,000種類10000部品の樹脂切削部品、約200種類の検査治具製作の実績がございます",
+    "url": "https://hatori-v.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック製品の設計段階での試作品を切削加工にて行う",
+    "url": "https://hatori-v.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "シリコンゴム型によりプラスチック試作品や製品を複製",
+    "url": "https://hatori-v.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "板金パネルを試作として少量生産する為のプレス型や鋳物型を製作する為の発泡スチロール型",
+    "url": "https://hatori-v.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "自社開発製品｜ハトリバンテック株式会社 創業77年！ 年間約5,000種類10000部品の樹脂切削部品、約200種類の検査治具製作の実績を誇る群馬県伊勢崎市の試作会社",
+    "url": "https://hatori-v.jp/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要｜ハトリバンテック株式会社 創業77年！ 年間約5,000種類10000部品の樹脂切削部品、約200種類の検査治具製作の実績を誇る群馬県伊勢崎市の試作会社",
+    "url": "https://hatori-v.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は、昭和２０年の創業以来、自動車・家電・精密機械分野の試作品作りを行って参りましたが、日々移り行くニーズの中で技術の研鑽に努め、技術革新とともに木型から培った造形ノウハウと先進技術・設備の導入、そして創業者・諸先輩方の人財育成によって常に顧客の皆様の信頼にお応えできる基盤づくりに力を注いで参りました",
+    "url": "https://hatori-v.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "現在は、樹脂切削加工をメインにプラスチックによる試作品・真空注型・成形品の追加工・自動車内外装の検査治具等々、様々な製品開発に携わらせて頂いております",
+    "url": "https://hatori-v.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "設備｜ハトリバンテック株式会社 創業77年！ 年間約5,000種類10000部品の樹脂切削部品、約200種類の検査治具製作の実績を誇る群馬県伊勢崎市の試作会社",
+    "url": "https://hatori-v.jp/facility.html",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報｜ハトリバンテック株式会社 創業77年！ 年間約5,000種類10000部品の樹脂切削部品、約200種類の検査治具製作の実績を誇る群馬県伊勢崎市の試作会社",
+    "url": "https://hatori-v.jp/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車準備工事製品の設計製作及び試作プラスチック製品の製造",
+    "url": "https://www.isesaki-monodukuri.jp/pages/53/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車用各種モデル、検査治具、プラスチック各種試作品モデル、シリコンゴム型、プラスチック量産試作品、ウレタン量産試作品、樹脂型・金型・FMC鋳型・射出成型用樹脂型、紙造形品",
+    "url": "https://www.isesaki-monodukuri.jp/pages/53/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜ハトリバンテック株式会社 創業77年！ 年間約5,000種類10000部品の樹脂切削部品、約200種類の検査治具製作の実績を誇る群馬県伊勢崎市の試作会社",
+    "url": "https://www.hatori-v.jp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "弊社は、昭和２０年の創業以来、自動車・家電・精密機械分野の試作品作りを行って参りましたが、日々移り行くニーズの中で技術の研鑽に努め、技術革新とともに木型から培った造形ノウハウと先進技術・設備の導入、そして創業者・諸先輩方の人財育成によって常に顧客の皆様の信頼にお応えできる基盤づくりに力を注いで参りました",
+    "url": "https://www.hatori-v.jp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "現在は、樹脂切削加工をメインにプラスチックによる試作品・真空注型・成形品の追加工・自動車内外装の検査治具等々、様々な製品開発に携わらせて頂いております",
+    "url": "https://www.hatori-v.jp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂切削加工をメインにプラスチックによる試作品・真空注型・成形品の追加工・自動車内外装の検査治具等々、様々な製品開発に携わらせて頂いております",
+    "url": "https://www.gunma-virtualexpo.jp/company/detail.cgi?id=1233",
+    "pass": 3
+   },
+   {
+    "quote": "主に試作品・モックアップ等で使われる汎用プラスチックのABS・PP・PMMAやエンプラ・スーパーエンプラであるPC・POM・PA6・PA66・PBT・PPS・PEEKなどの様々な樹脂切削部品を短納期で加工しております",
+    "url": "https://www.gunma-virtualexpo.jp/company/detail.cgi?id=1233",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "ハトリバンテック株式会社 創業77年！ 年間約5,000種類10000部品の樹脂切削部品、約200種類の検査治具製作の実績を誇る群馬県伊勢崎市の試作会社",
+    "url": "https://hatori-v.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "サービス紹介｜ハトリバンテック株式会社 創業77年！ 年間約5,000種類10000部品の樹脂切削部品、約200種類の検査治具製作の実績を誇る群馬県伊勢崎市の試作会社",
+    "url": "https://hatori-v.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂切削加工をメインにプラスチック試作品・真空注型・成型品の追加工・自動車内外装検査治具等様々な製品開発に携わらせて頂き、年間約5,000種類10000部品の樹脂切削部品、約200種類の検査治具製作の実績がございます",
+    "url": "https://hatori-v.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "プレス板金されたパネルなどの精度確認を行う為の治具",
+    "url": "https://hatori-v.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "いくつかの部品を結合する際に決まった位置に部品を固定する為の治具",
+    "url": "https://hatori-v.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "自社開発製品｜ハトリバンテック株式会社 創業77年！ 年間約5,000種類10000部品の樹脂切削部品、約200種類の検査治具製作の実績を誇る群馬県伊勢崎市の試作会社",
+    "url": "https://hatori-v.jp/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要｜ハトリバンテック株式会社 創業77年！ 年間約5,000種類10000部品の樹脂切削部品、約200種類の検査治具製作の実績を誇る群馬県伊勢崎市の試作会社",
+    "url": "https://hatori-v.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は、昭和２０年の創業以来、自動車・家電・精密機械分野の試作品作りを行って参りましたが、日々移り行くニーズの中で技術の研鑽に努め、技術革新とともに木型から培った造形ノウハウと先進技術・設備の導入、そして創業者・諸先輩方の人財育成によって常に顧客の皆様の信頼にお応えできる基盤づくりに力を注いで参りました",
+    "url": "https://hatori-v.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "現在は、樹脂切削加工をメインにプラスチックによる試作品・真空注型・成形品の追加工・自動車内外装の検査治具等々、様々な製品開発に携わらせて頂いております",
+    "url": "https://hatori-v.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "おかげさまで年間約5,000種類10,000部品以上の樹脂切削部品、約200種類の検査治具製作の実績がございます",
+    "url": "https://hatori-v.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "太田工場 重切削機(ＲＢ-３)導入、金型加工着手",
+    "url": "https://hatori-v.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "設備｜ハトリバンテック株式会社 創業77年！ 年間約5,000種類10000部品の樹脂切削部品、約200種類の検査治具製作の実績を誇る群馬県伊勢崎市の試作会社",
+    "url": "https://hatori-v.jp/facility.html",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報｜ハトリバンテック株式会社 創業77年！ 年間約5,000種類10000部品の樹脂切削部品、約200種類の検査治具製作の実績を誇る群馬県伊勢崎市の試作会社",
+    "url": "https://hatori-v.jp/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車準備工事製品の設計製作及び試作プラスチック製品の製造",
+    "url": "https://www.isesaki-monodukuri.jp/pages/53/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車用各種モデル、検査治具、プラスチック各種試作品モデル、シリコンゴム型、プラスチック量産試作品、ウレタン量産試作品、樹脂型・金型・FMC鋳型・射出成型用樹脂型、紙造形品",
+    "url": "https://www.isesaki-monodukuri.jp/pages/53/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜ハトリバンテック株式会社 創業77年！ 年間約5,000種類10000部品の樹脂切削部品、約200種類の検査治具製作の実績を誇る群馬県伊勢崎市の試作会社",
+    "url": "https://www.hatori-v.jp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "弊社は、昭和２０年の創業以来、自動車・家電・精密機械分野の試作品作りを行って参りましたが、日々移り行くニーズの中で技術の研鑽に努め、技術革新とともに木型から培った造形ノウハウと先進技術・設備の導入、そして創業者・諸先輩方の人財育成によって常に顧客の皆様の信頼にお応えできる基盤づくりに力を注いで参りました",
+    "url": "https://www.hatori-v.jp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "現在は、樹脂切削加工をメインにプラスチックによる試作品・真空注型・成形品の追加工・自動車内外装の検査治具等々、様々な製品開発に携わらせて頂いております",
+    "url": "https://www.hatori-v.jp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "おかげさまで年間約5,000種類10,000部品以上の樹脂切削部品、約200種類の検査治具製作の実績がございます",
+    "url": "https://www.hatori-v.jp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "太田工場 重切削機(ＲＢ-３)導入、金型加工着手",
+    "url": "https://www.hatori-v.jp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂切削加工をメインにプラスチックによる試作品・真空注型・成形品の追加工・自動車内外装の検査治具等々、様々な製品開発に携わらせて頂いております",
+    "url": "https://www.gunma-virtualexpo.jp/company/detail.cgi?id=1233",
+    "pass": 3
+   },
+   {
+    "quote": "プレス板金されたパネルや射出成形された樹脂部品などの精度確認を行う為の治具の製作をしております",
+    "url": "https://www.gunma-virtualexpo.jp/company/detail.cgi?id=1233",
+    "pass": 3
+   },
+   {
+    "quote": "切削、プラスチック・樹脂・ゴム、金型・治工具",
+    "url": "https://www.gunma-virtualexpo.jp/company/detail.cgi?id=1233",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "2次元データをより完璧な3次元データへと “カタチ”づくるHATORIの造形技術は、次代を先見した豊かな発想力と顧客ニーズを満足させる確かな技術力をベースに、常に進化し続けています",
+    "url": "https://hatori-v.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "その他、協力会社にて3Dスキャナ・3Dプリンタ等の実績あり",
+    "url": "https://hatori-v.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は、昭和２０年の創業以来、自動車・家電・精密機械分野の試作品作りを行って参りましたが、日々移り行くニーズの中で技術の研鑽に努め、技術革新とともに木型から培った造形ノウハウと先進技術・設備の導入、そして創業者・諸先輩方の人財育成によって常に顧客の皆様の信頼にお応えできる基盤づくりに力を注いで参りました",
+    "url": "https://hatori-v.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "本社 ３次元紙造形システム(ＬＯＭ）導入",
+    "url": "https://hatori-v.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "3次元CAD/CAM",
+    "url": "https://hatori-v.jp/facility.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車用各種モデル、検査治具、プラスチック各種試作品モデル、シリコンゴム型、プラスチック量産試作品、ウレタン量産試作品、樹脂型・金型・FMC鋳型・射出成型用樹脂型、紙造形品",
+    "url": "https://www.isesaki-monodukuri.jp/pages/53/",
+    "pass": 3
+   },
+   {
+    "quote": "・最新の３次元CAD/CAMと伝統の匠の業で融合させ顧客の要望にお答します",
+    "url": "https://www.isesaki-monodukuri.jp/pages/53/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社は、昭和２０年の創業以来、自動車・家電・精密機械分野の試作品作りを行って参りましたが、日々移り行くニーズの中で技術の研鑽に努め、技術革新とともに木型から培った造形ノウハウと先進技術・設備の導入、そして創業者・諸先輩方の人財育成によって常に顧客の皆様の信頼にお応えできる基盤づくりに力を注いで参りました",
+    "url": "https://www.hatori-v.jp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "本社 ３次元紙造形システム(ＬＯＭ）導入",
+    "url": "https://www.hatori-v.jp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "2次元データをより完璧な3次元データへと“カタチ”づくるHATORIの造形技術は、",
+    "url": "https://mono.ipros.com/company/detail/2092684/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "TEL0270-63-3356 FAX0270-63-3358 e-mail:info@hatori-v.jp",
+    "url": "https://hatori-v.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "TEL0276-45-3741 FAX0276-45-3940 e-mail:info_ota@hatori-v.jp",
+    "url": "https://hatori-v.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "TEL0270-63-3356 FAX0270-63-3358 e-mail:info@hatori-v.jp",
+    "url": "https://www.hatori-v.jp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "TEL0276-45-3741 FAX0276-45-3940 e-mail:info_ota@hatori-v.jp",
+    "url": "https://www.hatori-v.jp/about.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ハトリバンテック ｜製造業をお探しなら — ハトリバンテック ｜製造業をお探しなら いせさきものづくりネット https://www.isesaki-monodukuri.jp > pages",
+    "url": "https://www.isesaki-monodukuri.jp/pages/53/",
+    "pass": 3
+   },
+   {
+    "quote": "ハトリバンテック 株式会社 創業77年！ 年間約5,000種類10000 ... — ハトリバンテック 株式会社 創業77年！ 年間約5,000種類10000 ... ハトリバンテック https://hatori-v.jp",
+    "url": "https://hatori-v.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ハトリバンテック （株）｜群馬伊勢崎商工会の公式ホームページ — ハトリバンテック （株）｜群馬伊勢崎商工会の公式ホームページ 群馬伊勢崎商工会 https://www.g-is.or.jp > smarts > index",
+    "url": "https://www.g-is.or.jp/smarts/index/100/",
+    "pass": 3
+   },
+   {
+    "quote": "約200種類の検査治具製作の実績を誇る群馬県伊勢崎市の試作 ... — 約200種類の検査治具製作の実績を誇る群馬県伊勢崎市の試作 ... ハトリバンテック https://www.hatori-v.jp > about",
+    "url": "https://www.hatori-v.jp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "ハトリバンテック | 企業情報 | イプロスものづくり — ハトリバンテック | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2092684/",
+    "pass": 3
+   },
+   {
+    "quote": "ハトリバンテック 株式会社（群馬県）の 会社概要 ・役員 — ハトリバンテック 株式会社（群馬県）の 会社概要 ・役員 Compalyze https://compalyze.co.jp > 企業検索 > 機械・設備",
+    "url": "https://compalyze.co.jp/company/9070001014018",
+    "pass": 3
+   },
+   {
+    "quote": "ハトリバンテック 株式 会社 の企業情報 | バフェット・コード — ハトリバンテック 株式 会社 の企業情報 | バフェット・コード バフェット・コード https://www.buffett-code.com > company",
+    "url": "https://www.buffett-code.com/company/3pd20nw6im/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合せ - ハトリバンテック — お問い合せ - ハトリバンテック ハトリバンテック https://hatori-v.jp > inquiry",
+    "url": "https://hatori-v.jp/inquiry.html",
+    "pass": 3
+   },
+   {
+    "quote": "ハトリバンテック 株式会社 - GUNMA VIRTUAL EXPO — ハトリバンテック 株式会社 - GUNMA VIRTUAL EXPO GUNMA VIRTUAL EXPO https://www.gunma-virtualexpo.jp > company > detail",
+    "url": "https://www.gunma-virtualexpo.jp/company/detail.cgi?id=1233",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "ハトリバンテック株式会社 (@hatorivantec) / Posts / X ハトリバンテック株式会社 (@hatorivantec) - Posts - 創業77年 群馬県伊勢崎市にある試作&検査治具加工屋です。 弊社は2次元データをより完璧な3次元データへと “カタチ”づくる造形技術によって、自動車や、遊技機、設備分野など様々な産業... | X (formerly Twitter)",
+    "url": "https://x.com/hatorivantec",
+    "pass": 3
+   },
+   {
+    "quote": "ハトリバンテック株式会社 ハトリバンテック株式会社 (@hatorivantec). ⚙️切削加工 社員のお孫さんが大好きな「しましまぐるぐる」‼️ いい感じに出来たのでプレゼント🎁 #こどもの本の日",
+    "url": "https://x.com/hatorivantec/status/1510059443592998914",
+    "pass": 3
+   },
+   {
+    "quote": "⚙️切削加工 すみっコぐらし 流し絵風塗り絵を削ってみた♪ ハトリバンテック株式会社 (@hatorivantec). ⚙️切削加工 すみっコぐらし🐻 流し絵風塗り絵を削ってみた♪",
+    "url": "https://x.com/hatorivantec/status/1538023707733438466",
+    "pass": 3
+   },
+   {
+    "quote": "⚙️門型5軸加工機 試運転中 門型ダンス ハトリバンテック株式会社hatorivantec Feb 21 ⚙️門型5軸加工機試運転中🔧門型ダンス💃 0 💬0 🔄0 🤍0 0 📎",
+    "url": "https://x.com/hatorivantec/status/1496001810133184512",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ハトリ ユカ - ハトリバンテック株式会社 - 取締役総務部長 | LinkedI...Harmattan AI | LinkedInWabtec Corporation | LinkedInVantec Corporation 株式会社バンテック - LinkedInVantec Corporation 株式会社バンテック - 领英Vantec Corporation 株式会社バンテック - LinkedInLinkedIn | LinkedIn ハトリバンテック株式会社 - 取締役総務部長 · 職歴: ハトリバンテック株式会社 · 場所: 日本。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでハトリ ユカさんのプロフィールを閲覧しましょう。 Harmattan AI is redefining how forces are built and depl",
+    "url": "https://jp.linkedin.com/in/ユカ-ハトリ-b57829120",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://hatori-v.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hatori-v.jp/service.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hatori-v.jp/product.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hatori-v.jp/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hatori-v.jp/facility.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hatori-v.jp/recruit.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.isesaki-monodukuri.jp/pages/53/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bantec2022.com/archives/1109",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hatori-v.jp/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2092684/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/9070001014018",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.isesaki-monodukuri.jp/pages/53/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gunma-virtualexpo.jp/company/detail.cgi?id=1233",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hatorivantec",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hatorivantec/status/1510059443592998914",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hatorivantec/status/1538023707733438466",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hatorivantec/status/1496001810133184512",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/ユカ-ハトリ-b57829120",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ハトリバンテック 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.isesaki-monodukuri.jp/pages/53/",
+    "https://www.bantec2022.com/archives/1109",
+    "https://hatori-v.jp/",
+    "https://www.g-is.or.jp/smarts/index/100/",
+    "https://orangedesign.co.jp/business_content/production/",
+    "https://mono.ipros.com/company/detail/2092684/",
+    "https://www.kk-torii.co.jp/technology/entry-44.html",
+    "http://www.io-web.jp/iobiznet/192_hatorivantec.html",
+    "https://www.vantech.jp/",
+    "https://www.g-is.or.jp/publics/index/100/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ハトリバンテック 会社概要 事業内容",
+   "results": [
+    "https://www.hatori-v.jp/about.html",
+    "https://mono.ipros.com/company/detail/2092684/",
+    "https://compalyze.co.jp/company/9070001014018",
+    "https://www.buffett-code.com/company/3pd20nw6im/",
+    "https://www.isesaki-monodukuri.jp/pages/53/",
+    "https://www.vantec-gl.com/jp/aboutus/profile/",
+    "https://www.atengineer.com/pr/hatori-v/company",
+    "https://www.g-is.or.jp/smarts/index/100/",
+    "https://www.imap.ne.jp/news_detail/page/80/1972",
+    "https://hatori-v.jp/about.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ハトリバンテック お問い合わせ メール",
+   "results": [
+    "https://hatori-v.jp/inquiry.html",
+    "https://www.isesaki-monodukuri.jp/pages/53/",
+    "https://www.gunma-virtualexpo.jp/company/detail.cgi?id=1233",
+    "https://mono.ipros.com/company/detail/2092684/",
+    "https://www.vantech.jp/question/form.html",
+    "https://ja.nc-net.or.jp/company/47391/",
+    "https://hatori-v.jp/",
+    "https://www.komataisen.com/%E9%81%8E%E5%8E%BB%E3%81%AE%E5%A4%A7%E4%BC%9A%E6%83%85%E5%A0%B1/%E4%B8%96%E7%95%8C%E3%82%B3%E3%83%9E%E5%A4%A7%E6%88%A62020/",
+    "https://www.atengineer.com/pr/hatori-v/company",
+    "https://www.hatori-v.jp/inquiry.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com ハトリバンテック",
+   "results": [
+    "https://note.com/clipcorporation/n/nee52a3a16393",
+    "https://note.com/hatori_ai",
+    "https://note.com/_hikaruhatori_/all",
+    "https://note.com/_hikaruhatori_",
+    "https://note.com/hachidori_solar",
+    "https://note.com/hatoriayako2123/n/n64969f1d9ae7",
+    "https://note.com/_hikaruhatori_/n/n682a4afd8b0a",
+    "https://note.com/harumigg/n/n1928475a5338"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com ハトリバンテック",
+   "results": [
+    "https://x.com/hatorivantec",
+    "https://x.com/hatorivantec/status/1510059443592998914",
+    "https://x.com/hatorivantec/status/1538023707733438466",
+    "https://x.com/hatorivantec/status/1496001810133184512",
+    "https://x.com/hatorivantec/status/1580015399873130497",
+    "https://x.com/hatori_k",
+    "https://x.com/Hatori_K/reposts"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ハトリバンテック",
+   "results": [
+    "https://jp.linkedin.com/in/ユカ-ハトリ-b57829120",
+    "https://www.linkedin.com/company/wabtec-corporation/",
+    "https://uk.linkedin.com/company/vantec-corporation",
+    "https://th.linkedin.com/company/vantec-corporation",
+    "https://in.linkedin.com/company/linkedin",
+    "https://www.linkedin.com/company/harmattan-ai/",
+    "https://cn.linkedin.com/company/vantec-corporation"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ハトリバンテック",
+   "results": [
+    "https://www.facebook.com/photo.php?fbid=873380585020064&set=a.207799864911476&type=3",
+    "https://www.facebook.com/100070443926546/posts/%E5%85%88%E6%97%A5%E3%81%AE%E7%B5%84%E3%81%BF%E7%AB%8B%E3%81%A6%E7%8F%BE%E5%A0%B4%E3%81%A7-%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%8C%E3%81%82%E3%82%8A-%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%E3%81%AE%E5%AE%9F%E7%BF%92%E7%94%9F%E3%81%AE%E7%89%B9%E9%9B%86%E3%81%8C%E3%81%82%E3%82%8B%E3%81%8B%E3%82%89-%E8%A7%A3%E4%BD%93%E6%99%82%E3%81%AB%E6%92%AE%E5%BD%B1%E3%82%92%E3%81%95%E3%81%9B%E3%81%A6%E3%81%BB%E3%81%97%E3%81%84%E3%81%A8-%E5%85%83%E8%AB%8B%E3%81%91%E3%81%95%E3%82%93%E3%81%8B%E3%82%89%E9%80%A3%E7%B5%A1%E3%81%8C%E3%81%82%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%A7-%E6%92%AE%E5%BD%B1%E3%81%97%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97/1175221181502668/",
+    "https://www.facebook.com/100070443926546/posts/869413605416762/",
+    "https://www.facebook.com/musashino1/photos/%E6%AC%A1%E3%81%AE%E8%A9%A6%E5%90%8824%E6%97%A5%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8A%E3%82%B7%E3%83%A7%E3%83%8A%E3%83%AB%E6%B1%BA%E5%8B%9D%E3%81%AF%E4%BB%8A%E6%97%A5%E3%81%AE%E3%83%91%E3%83%8A%E3%83%9E%E5%AF%BE%E3%83%A1%E3%82%AD%E3%82%B7%E3%82%B3%E3%81%AE%E5%8B%9D%E8%80%85%E3%81%A8-%E6%B1%BA%E6%88%A6%E3%81%A0%E6%95%97%E8%80%85%E3%81%AB%E3%81%BE%E3%82%8F%E3%81%A3%E3%81%9F%E3%83%A1%E3%82%AD%E3%82%B7%E3%82%B3%E3%81%A8%E3%81%AE%E5%86%8D%E6%88%A6%E3%81%8C%E4%BA%88%E6%83%B3%E3%81%95%E3%82%8C%E3%82%8B%E3%81%8C-%E3%81%93%E3%81%93%E3%81%BE%E3%81%A7%E3%81%8F%E3%82%8B%E3%81%A8%E6%AD%A3%E7%9B%B4%E3%82%8F%E3%81%8B%E3%82%89%E3%81%AA%E3%81%84-%E6%97%A5%E6%9C%AC%E3%81%A7%E3%81%AE/562367227155353/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 4
+  },
+  {
+   "query": "ハトリバンテック note 社長",
+   "results": [
+    "https://hatori-v.jp/",
+    "https://www.g-is.or.jp/smarts/index/100/",
+    "https://www.imap.ne.jp/news_detail/page/80/1972",
+    "https://mono.ipros.com/company/detail/2092684/",
+    "http://www.io-web.jp/iobiznet/192_hatorivantec.html",
+    "https://compalyze.co.jp/company/9070001014018",
+    "https://note.com/kotaro_keino/n/nf1fc9694acdc",
+    "https://eigyo-mfg.com/service/navi/company/IQx4YOcrOdwT",
+    "https://www.isesaki-monodukuri.jp/pages/53/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ハトリバンテック X 投稿",
+   "results": [
+    "https://hatori-v.jp/",
+    "https://www.g-is.or.jp/smarts/index/100/",
+    "https://mono.ipros.com/company/detail/2092684/",
+    "https://www.gunma-virtualexpo.jp/company/detail.cgi?id=1233",
+    "https://ja.nc-net.or.jp/company/47391/",
+    "https://www.isesaki-monodukuri.jp/pages/53/",
+    "https://xtox.co.jp/kakouba/company/2aa8af8334/",
+    "http://www.io-web.jp/iobiznet/192_hatorivantec.html",
+    "https://compalyze.co.jp/company/9070001014018",
+    "https://x.com/hatorivantec"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部12頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部12頁・検索9回）"
+ }
+}

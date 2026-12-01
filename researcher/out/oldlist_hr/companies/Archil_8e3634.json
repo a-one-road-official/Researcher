@@ -1,0 +1,1197 @@
+{
+ "name": "Archil",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T07:47:11.715079+00:00",
+ "official_url": "https://archil.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Illustration: one cable of fine lines, the shared data, runs unbroken across the page. Four groups of strands lift out of it and fall back in, labeled research, training, analytics, and agents. Each works from the same data and returns what it produces, notebooks, checkpoints, results, and traces, to the same cable.",
+    "url": "https://archil.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"printf 'region,revenue\\\\nwest,120\\\\neast,95\\\\nwest,80\\\\n' > /mnt/archil/sales.csv\"",
+    "url": "https://archil.com/",
+    "pass": 1
+   },
+   {
+    "quote": "// Prerequisites: ARCHIL_API_KEY in your CI secrets, an existing disk,",
+    "url": "https://archil.com/",
+    "pass": 1
+   },
+   {
+    "quote": "# Prerequisite: an existing disk, \"training-data\", that already holds",
+    "url": "https://archil.com/",
+    "pass": 1
+   },
+   {
+    "quote": "=ARCHIL_MOUNT_TOKEN archil mount myorg/training",
+    "url": "https://archil.com/",
+    "pass": 1
+   },
+   {
+    "quote": "# Your training job reads it like any local directory",
+    "url": "https://archil.com/",
+    "pass": 1
+   },
+   {
+    "quote": "They approached sandboxes from the perspective of data, not compute — and it's beautiful. This is serious engineering.",
+    "url": "https://archil.com/",
+    "pass": 1
+   },
+   {
+    "quote": "prototype to petabytes.",
+    "url": "https://archil.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See data-intensive workloads",
+    "url": "https://archil.com/",
+    "pass": 1
+   },
+   {
+    "quote": "small-file reads, even on a cache miss",
+    "url": "https://archil.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every number above is on our published limits page, with a two‑minute script that reproduces the latencies on your own account.",
+    "url": "https://archil.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Archil runs tool calls and sandboxes beside a durable, shared filesystem. Your servers and applications work on the same files: a write is durable once fsync returns, and the next client to open the file reads it.",
+    "url": "https://archil.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Archil gave us a single filesystem layer that works identically across the 10+ providers ComputeSDK orchestrates. Our users stopped thinking about where their files live — that's exactly the point.",
+    "url": "https://archil.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Biggest surprise for me was Archil's speed. Incredible tech, and it should have more visibility with AI-native teams.",
+    "url": "https://archil.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Proud to partner with our investors.",
+    "url": "https://archil.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "for details. You can change your preference anytime via the link in our footer.",
+    "url": "https://archil.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "These rates apply on Developer and Team, and count toward the plan’s monthly minimum. Tool calls include execution. Enterprise terms are custom.",
+    "url": "https://archil.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Private sandbox images",
+    "url": "https://archil.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Public, PrivateLink, or VPC peering",
+    "url": "https://archil.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Developer has a $10 monthly minimum and Team has a $500 monthly minimum. Your metered usage counts toward that amount—it isn’t a subscription fee added to usage. For example, $6 of Developer usage means a $10 bill; $18 of usage means an $18 bill. Enterprise has a custom minimum commitment.",
+    "url": "https://archil.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "On Developer and Team, data transfer out of Archil costs $0.07 per GB. Transfer within Archil, including to tool calls and sandboxes, is free. Enterprise transfer pricing is custom.",
+    "url": "https://archil.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Team supports 250 concurrent sandboxes. You can add 500 more for $500 per month. Enterprise supports unlimited concurrent sandboxes.",
+    "url": "https://archil.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Disks are generally available in AWS us-east-1 (N. Virginia), us-west-2 (Oregon), and eu-west-1 (Ireland), and in GCP us-central1 (Iowa). Other regions, including those in private preview, and dedicated fleets are available on request.",
+    "url": "https://archil.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. A two-minute script at docs.archil.com/reference/limits reproduces our published mount, read, write, checkpoint, and branch latencies on your own account, and docs.archil.com/details/comparison publishes the method and every result of our Amazon EFS benchmark, including the tests EFS won. Uptime history is public at status.archil.com.",
+    "url": "https://archil.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Enterprise customers can run Archil in their own cloud account with bring your own cloud (BYOC). Setup is straightforward, and our team can get you running in about an hour.",
+    "url": "https://archil.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Give each tenant an Archil disk that outlives the sandbox. It mounts in about 50 ms in whichever sandbox runs the agent, and your backend reads it while the agent works.",
+    "url": "https://archil.com/solutions/agent-platforms",
+    "pass": 1
+   },
+   {
+    "quote": "A memory snapshot brings back running processes; the disk keeps the files after it expires, or on another machine.",
+    "url": "https://archil.com/solutions/agent-platforms",
+    "pass": 1
+   },
+   {
+    "quote": "// A read-only token for your app's preview server, good for a day",
+    "url": "https://archil.com/solutions/agent-platforms",
+    "pass": 1
+   },
+   {
+    "quote": "Compare Archil with sandbox providers",
+    "url": "https://archil.com/solutions/agent-platforms",
+    "pass": 1
+   },
+   {
+    "quote": "Isolated, persistent storage for each customer's agent: a disk, a prefix, an access point or a bucket per tenant",
+    "url": "https://archil.com/solutions/agent-platforms",
+    "pass": 1
+   },
+   {
+    "quote": "Durable disks, provider persistence, memory stores and syncing to a bucket, for agents that lose their working files",
+    "url": "https://archil.com/solutions/agent-platforms",
+    "pass": 1
+   },
+   {
+    "quote": "One shared SSD cache over your bucket, in every ingest and query pod. Any pod reads the last few minutes; new pods start warm.",
+    "url": "https://archil.com/solutions/observability",
+    "pass": 1
+   },
+   {
+    "quote": "Mount one Archil disk over your segment bucket into every query and ingest pod. The engine reads files as before and never sees the cache.",
+    "url": "https://archil.com/solutions/observability",
+    "pass": 1
+   },
+   {
+    "quote": "Ingest writes each new segment to the disk as it arrives, so a query over the last five minutes reads it there.",
+    "url": "https://archil.com/solutions/observability",
+    "pass": 1
+   },
+   {
+    "quote": "No cap on reads per disk. The highest one-minute average seen on one disk in production is 5.9 GB/s.",
+    "url": "https://archil.com/solutions/observability",
+    "pass": 1
+   },
+   {
+    "quote": "POSIX looks up a deep path one directory at a time and splits large reads into serial ones. libarchil lets an engine skip both.",
+    "url": "https://archil.com/solutions/observability",
+    "pass": 1
+   },
+   {
+    "quote": "// Declare reads before you make them",
+    "url": "https://archil.com/solutions/observability",
+    "pass": 1
+   },
+   {
+    "quote": "The kernel looks up each directory in turn; preOpen asks for all of them at once. Illustrative.",
+    "url": "https://archil.com/solutions/observability",
+    "pass": 1
+   },
+   {
+    "quote": "As your query fleet grows, and your data set grows, the probability of the query that needs that data being routed to the correct host is very, very low.",
+    "url": "https://archil.com/solutions/observability",
+    "pass": 1
+   },
+   {
+    "quote": "On every node that reads them",
+    "url": "https://archil.com/solutions/observability",
+    "pass": 1
+   },
+   {
+    "quote": "Archil for ML training: warm data for every node, job, and cluster",
+    "url": "https://archil.com/solutions/ml-training",
+    "pass": 1
+   },
+   {
+    "quote": "Each node's loader fills its own cache from the bucket while it trains. The next job, or the next cluster, starts with empty caches and downloads again.",
+    "url": "https://archil.com/solutions/ml-training",
+    "pass": 1
+   },
+   {
+    "quote": "Each node caches shards on its own disk. The next job, a replaced node, or a cluster in another region starts empty and downloads them again.",
+    "url": "https://archil.com/solutions/ml-training",
+    "pass": 1
+   },
+   {
+    "quote": "TPU VMs have no Local SSD for a loader's cache. On GPU VMs, Google warns it can be lost when the VM stops or is preempted.",
+    "url": "https://archil.com/solutions/ml-training",
+    "pass": 1
+   },
+   {
+    "quote": "Each node reads, per job",
+    "url": "https://archil.com/solutions/ml-training",
+    "pass": 1
+   },
+   {
+    "quote": "Write the shards uncompressed",
+    "url": "https://archil.com/solutions/ml-training",
+    "pass": 1
+   },
+   {
+    "quote": "Streaming decompresses compressed shards into local first, so on a shared disk every node writes the same files. Uncompressed shards are read in place.",
+    "url": "https://archil.com/solutions/ml-training",
+    "pass": 1
+   },
+   {
+    "quote": "DALI's readers take a directory; its docs suggest dont_use_mmap on network file systems. Ray Data reads shared files mounted at the same path on every node. Hugging Face streams local files without conversion.",
+    "url": "https://archil.com/solutions/ml-training",
+    "pass": 1
+   },
+   {
+    "quote": "# Once: write MDS shards onto the disk, uncompressed,",
+    "url": "https://archil.com/solutions/ml-training",
+    "pass": 1
+   },
+   {
+    "quote": "# so every node reads them in place",
+    "url": "https://archil.com/solutions/ml-training",
+    "pass": 1
+   },
+   {
+    "quote": "Point an Archil disk at your data bucket and mount it ReadWriteMany into every training pod with the CSI driver. Loaders and training code keep reading files as before.",
+    "url": "https://archil.com/solutions/ml-training",
+    "pass": 1
+   },
+   {
+    "quote": "# Every training pod mounts the same disk",
+    "url": "https://archil.com/solutions/ml-training",
+    "pass": 1
+   },
+   {
+    "quote": "\"your-training-image\"",
+    "url": "https://archil.com/solutions/ml-training",
+    "pass": 1
+   },
+   {
+    "quote": "# One Archil disk over your training bucket",
+    "url": "https://archil.com/solutions/ml-training",
+    "pass": 1
+   },
+   {
+    "quote": "archil prefetch, or --pre-fetch at mount, loads files into a node's memory in the background, so the first read is local.",
+    "url": "https://archil.com/solutions/ml-training",
+    "pass": 1
+   },
+   {
+    "quote": "The client reads up to 4 MiB ahead. Raise --read-ahead for large shards; size --max-cache-mb to the working set.",
+    "url": "https://archil.com/solutions/ml-training",
+    "pass": 1
+   },
+   {
+    "quote": "Every pod reads and writes",
+    "url": "https://archil.com/solutions/ml-training",
+    "pass": 1
+   },
+   {
+    "quote": "Each client reads from many storage servers in parallel, like Lustre. Scale-out reads launched at 8 GiB/s per client.",
+    "url": "https://archil.com/solutions/ml-training",
+    "pass": 1
+   },
+   {
+    "quote": "Reads per disk are unlimited. The highest one-minute average seen on one disk in production is 5.9 GB/s.",
+    "url": "https://archil.com/solutions/ml-training",
+    "pass": 1
+   },
+   {
+    "quote": "How local NVMe staging, a streaming data loader, a parallel file system, FUSE over a bucket, and Archil compare for training",
+    "url": "https://archil.com/solutions/ml-training",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "\"printf 'region,revenue\\\\nwest,120\\\\neast,95\\\\nwest,80\\\\n' > /mnt/archil/sales.csv\"",
+    "url": "https://archil.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ingest writes each new segment to the disk as it arrives, so a query over the last five minutes reads it there.",
+    "url": "https://archil.com/solutions/observability",
+    "pass": 1
+   },
+   {
+    "quote": "production carries on",
+    "url": "https://archil.com/solutions/quant-research",
+    "pass": 1
+   },
+   {
+    "quote": "We explored that context alongside the identity, considering typography and imagery as part of the same decision. The brand needed room for an expressive introduction, then a quieter structure for product explanations. That range became central to how we developed the system.",
+    "url": "https://zyner.io/case-studies/archil",
+    "pass": 3
+   },
+   {
+    "quote": "This part of the work considered the relationship between the logo and the typography around it. The type had to carry a large product statement, then accommodate the smaller labels and explanations that would appear throughout Archil's materials.",
+    "url": "https://zyner.io/case-studies/archil",
+    "pass": 3
+   },
+   {
+    "quote": "The early boards explored purple, teal and blue alongside monochrome and warmer red treatments. Each palette appeared with a logo, typography and imagery, so the colour could be considered as part of the wider direction.",
+    "url": "https://zyner.io/case-studies/archil",
+    "pass": 3
+   },
+   {
+    "quote": "Showing those combinations together made their differences visible. Cooler palettes, grayscale compositions and red-led alternatives each gave the same product a different visual character. The exploration also included light and dark applications, which became part of the finished identity.",
+    "url": "https://zyner.io/case-studies/archil",
+    "pass": 3
+   },
+   {
+    "quote": "Concrette M carries the retro character in headlines. GC Nordix provides the supporting sans serif, while Fragment Mono distinguishes technical labels and system details. Each has a defined role as the content moves between a large statement and a detailed explanation.",
+    "url": "https://zyner.io/case-studies/archil",
+    "pass": 3
+   },
+   {
+    "quote": "Storage gives the imagery its recurring subject. Folders, filing drawers and archives connect the retro direction to Archil's product. A wide drawer can carry a billboard composition; a single folder can become the focus of an event graphic.",
+    "url": "https://zyner.io/case-studies/archil",
+    "pass": 3
+   },
+   {
+    "quote": "We explored that balance through several website versions, developing light and dark treatments alongside variations in buttons and individual sections. The large serif headlines, fine grids and textured imagery carried through, with simpler layouts around the more detailed content.",
+    "url": "https://zyner.io/case-studies/archil",
+    "pass": 3
+   },
+   {
+    "quote": "The website work extended into pricing, about and blog page designs. These carried the same visual language into pages with different amounts and types of information.",
+    "url": "https://zyner.io/case-studies/archil",
+    "pass": 3
+   },
+   {
+    "quote": "The connections are part of the explanation",
+    "url": "https://zyner.io/case-studies/archil",
+    "pass": 3
+   },
+   {
+    "quote": "The deck carries the brand through its typography, restrained palette and recurring layout structure. Each slide can give the technical content the space it needs while remaining part of the same presentation.",
+    "url": "https://zyner.io/case-studies/archil",
+    "pass": 3
+   },
+   {
+    "quote": "Storage history becomes part of the story",
+    "url": "https://zyner.io/case-studies/archil",
+    "pass": 3
+   },
+   {
+    "quote": "The apparel work ranged from simpler logo treatments to graphics built around the product category. Cap designs explored compact arrangements of the identity, while the T-shirts offered more room for an image or idea.",
+    "url": "https://zyner.io/case-studies/archil",
+    "pass": 3
+   },
+   {
+    "quote": "Here, the retro reference becomes part of what the artwork says. The familiar devices establish a history of storage, and the final symbol brings the sequence back to the company. The graphic carries a product idea alongside the Archil name.",
+    "url": "https://zyner.io/case-studies/archil",
+    "pass": 3
+   },
+   {
+    "quote": "Other directions explored associations around memory and computing. An anatomical brain carries Memory for machines. A perspective grid gives form to Data has gravity. A human hand and a mechanical hand bring another relationship into the work, connecting human and machine imagery.",
+    "url": "https://zyner.io/case-studies/archil",
+    "pass": 3
+   },
+   {
+    "quote": "Each composition pairs a specific idea with an image that can carry it. The shared typography and palette hold these different subjects within the same identity, while the scale allows the image or headline to become the main event.",
+    "url": "https://zyner.io/case-studies/archil",
+    "pass": 3
+   },
+   {
+    "quote": "That identity carries through the website, presentations, social media and print materials. Each application serves a different purpose while remaining recognizably Archil, creating continuity between how the company introduces itself and how it explains its technology.",
+    "url": "https://zyner.io/case-studies/archil",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Archil have?",
+    "url": "https://fundediq.co/archil-archil-com-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "the disclosed figures only — a round announced without a number is listed and excluded from",
+    "url": "https://fundediq.co/archil-archil-com-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Employee counts are reported bands, not exact headcounts. Founder and executive names carry",
+    "url": "https://fundediq.co/archil-archil-com-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Before the integration, Foodmart was under the umbrella of Holding.G, which is 100% owned by Gegenava. According to local reports, the brands and distribution network developed by Foodmart reached a scale of over 500 stores.",
+    "url": "https://note.com/syousuukabu_koho/n/n8a722a6e6749?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In August of that year, the Georgian Competition and Consumer Protection Agency approved the acquisition of a 100% stake in Foodmart by Daily. At the same time, a transaction in which Gegenava's Holding.G acquired a 30% stake in Daily was also approved.",
+    "url": "https://note.com/syousuukabu_koho/n/n8a722a6e6749?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "• Decision on Holding.G's Acquisition of 30% Stake in Daily | Georgian National Competition and Consumer Agency",
+    "url": "https://note.com/syousuukabu_koho/n/n8a722a6e6749?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "• Decision on Daily's Acquisition of 100% Stake in Foodmart | Georgian National Competition and Consumer Agency",
+    "url": "https://note.com/syousuukabu_koho/n/n8a722a6e6749?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Representatives from major retail chains such as Carrefour, Nikora, 2nabiji, and the Daily Group were invited to provide their views on price formation from procurement to retail sales, supplier contracts, and logistics costs.",
+    "url": "https://note.com/syousuukabu_koho/n/n359e3dcae108?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In 2024, while integrating Foodmart under the Daily umbrella, he acquired 30% of Daily through Holding.G, which he owns 100%. This changed his position from the founder of Foodmart to a principal shareholder of an integrated group holding multiple retail brands.",
+    "url": "https://note.com/syousuukabu_koho/n/n359e3dcae108?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・Decision on Holding.G's Acquisition of 30% Stake in Daily | Competition and Consumer Protection Agency of Georgia",
+    "url": "https://note.com/syousuukabu_koho/n/n359e3dcae108?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・Decision on Daily's Acquisition of 100% Stake in Foodmart | Competition and Consumer Protection Agency of Georgia",
+    "url": "https://note.com/syousuukabu_koho/n/n359e3dcae108?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Archil: The serverless runtime for intelligence — Inside Archil, serverless tool calls and persistent sandboxes run beside one durable shared filesystem. A request starts a tool call that runs python report.py, writes reports/report.pdf, and exits. One of your servers, connected over POSIX, runs python eval.py and adds reports/results.csv.",
+    "url": "https://archil.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Archil - Wikipedia — This page or section lists people that share the same given name. If an internal link led you here, you may wish to change that link to point directly to the intended article.",
+    "url": "https://en.wikipedia.org/wiki/Archil",
+    "pass": 3
+   },
+   {
+    "quote": "Archil: The serverless runtime for intelligence — Archil runs tool calls and sandboxes beside a durable, shared filesystem. Your servers and applications work on the same files: a write is durable once fsync returns, and the next client to open the file reads it.",
+    "url": "https://archil.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Archil: About — Archil builds sandboxes and durable disks for AI. Meet the team and the investors behind it.",
+    "url": "https://archil.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "Archil - LinkedIn — With Archil, companies can eliminate costly data movement for tasks like AI model training, data analytics, genomics, and financial analysis.",
+    "url": "https://www.linkedin.com/company/archil",
+    "pass": 3
+   },
+   {
+    "quote": "Data Sources - Archil — Archil supports concurrently modifying the disk from both the file system and from the origin data source — as long as these writes occur to different locations on the disk.",
+    "url": "https://docs.archil.com/concepts/data-sources",
+    "pass": 3
+   },
+   {
+    "quote": "Archil x Zyner: A Flexible Brand for AI Infrastructure — Archil came to us as an established, funded startup with little beyond a logo to represent it. We built a complete identity around the core ideas of its product, giving the company a visual language rooted in storage, memory and the movement of data.",
+    "url": "https://zyner.io/case-studies/archil",
+    "pass": 3
+   },
+   {
+    "quote": "Archil: The serverless runtime for intelligence — Teams build on Archil so they can stop building storage. “ Archil gave us a single filesystem layer that works identically across the 10+ providers ComputeSDK orchestrates. Our users stopped thinking about where their files live — that's exactly the point. ”",
+    "url": "https://archil.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Archil’s $6.7M Bet Against Cloud Storage's 20-Year-Old ... — Jun 3, 2025 · Archil raises $6.7M to end cloud storage's developer burden. Discover how this innovative solution tackles 20-year-old problems.",
+    "url": "https://aimmediahouse.com/manufacturing/archils-6-7m-bet-against-cloud-storages-20-year-old-problem",
+    "pass": 3
+   },
+   {
+    "quote": "Archil — Company Profile, Funding & Investors — Archil company profile with $18.2M raised across 3 funding rounds, HQ in San Francisco, United States, founded 2024. Explore its acquisitions, funding rounds, investors, key people and contacts on Acquirezy — updated 2026.",
+    "url": "https://acquirezy.com/organization/archil",
+    "pass": 3
+   },
+   {
+    "quote": "Archil 2026 Company Profile: Valuation, Funding & Investors ...Archil - 2026 Company Profile, Team, Funding & Competitors ...Archil: Funding, Investors & Team (Nov 2026) | FundedIQArchil — Funding, Investors & Team | SeedtableArchil Revenue 2025: $550K Est. - getlatka.comArchil — Funding, Valuation, Founders, Investors & Intel ... — Information on valuation, funding, cap tables, investors, and exe",
+    "url": "https://pitchbook.com/profiles/company/679531-24",
+    "pass": 3
+   },
+   {
+    "quote": "Archil - 2026 Company Profile, Team, Funding & Competitors ... — May 22, 2026 · Archil - About the company Archil is a series A company based in San Francisco (United States), founded in 2024 by Hunter Leath. It operates as a Provider of cloud volume storage solution for data-intensive applications. Archil has raised $18M in funding from Felicis Ventures and Standard Capital.",
+    "url": "https://tracxn.com/d/companies/archil/__koP2sEr5uX1J4sXGhasLY-MItCJzOedwAq6XLMutxpg",
+    "pass": 3
+   },
+   {
+    "quote": "Archil: Funding, Investors & Team (Nov 2026) | FundedIQ — Archil has raised $17.7M across 2 funding rounds on record, the most recent a Series A of $11.0M announced in Apr 2026. That round is above the $6.0M median round size for Artificial Intelligence companies tracked on FundedIQ over the last two years.",
+    "url": "https://fundediq.co/archil-archil-com-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Archil — Funding, Investors & Team | Seedtable — What changed at Archil recently — detected automatically from funding, hiring and leadership data.",
+    "url": "https://seedtable.com/companies/archil",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by Startups & Enterprises Worldwide",
+    "url": "https://zyner.io/case-studies/archil",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Firms Say AI Is Delivering Gains. Only 4% Require Human Oversight or Approval.",
+    "url": "https://aimmediahouse.com/manufacturing/archils-6-7m-bet-against-cloud-storages-20-year-old-problem",
+    "pass": 3
+   },
+   {
+    "quote": "8 Leaders Putting AI to Work in Manufacturing in 2026",
+    "url": "https://aimmediahouse.com/manufacturing/archils-6-7m-bet-against-cloud-storages-20-year-old-problem",
+    "pass": 3
+   },
+   {
+    "quote": "Where enterprise AI is heading next, read from the week’s deployments across banking, pharma, manufacturing and retail.",
+    "url": "https://aimmediahouse.com/manufacturing/archils-6-7m-bet-against-cloud-storages-20-year-old-problem",
+    "pass": 3
+   },
+   {
+    "quote": "The integrated Daily Group brought together retail brands such as Daily, Spar, Iori, Karata, Gvirila, and Magniti. Local reports state that the beverage manufacturer Georgian Beer Company, commonly known as Zedazeni, also joined the same corporate group.",
+    "url": "https://note.com/syousuukabu_koho/n/n8a722a6e6749?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Major retail chains procure goods from numerous manufacturers, importers, and wholesalers. As the number of stores increases, contract terms become more complex, and payment timing, return conditions, and the handling of sales incentives affect each company's cash flow.",
+    "url": "https://note.com/syousuukabu_koho/n/n359e3dcae108?hl=en",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Free. One email every Monday. Unsubscribe in one click.",
+    "url": "https://aimmediahouse.com/manufacturing/archils-6-7m-bet-against-cloud-storages-20-year-old-problem",
+    "pass": 3
+   },
+   {
+    "quote": "day 15, and we email you 3 days before that. Need something specific?",
+    "url": "https://fundediq.co/archil-archil-com-funding/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "What is Archil? An Explanation of Sendai City's Developmental ... Jul 18, 2026 · What is Archil? Archil is a developmental consultation and support center established by Sendai City. Its official name is the \"Sendai City Developmental Consultation and Support Center.\" There are two locations in Sendai City: one in the north and one in the south.",
+    "url": "https://note.com/miyako_mama_blog/n/n575004d52e6c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Archil Gegenava [Part 1] — From Opposition MP to Founder of a ... Aug 10, 2026 · Archil Gegenava (born March 23, 1975) is a businessman who built one of Georgia's leading food retail groups, with Foodmart as its foundation. Gegenava's achievement lies not merely in increasing the number of stores.",
+    "url": "https://note.com/syousuukabu_koho/n/n8a722a6e6749?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Archil Gegenava [Part 2] — The Daily Group's External ... Aug 10, 2026 · Archil Gegenava, Chairman of the Supervisory Board, attended on behalf of the Daily Group. Having founded Foodmart and remained on the side of the principal shareholders following the 2024 merger, he presented his specific ideas for making price formation transparent at this forum.",
+    "url": "https://note.com/syousuukabu_koho/n/n359e3dcae108?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Archil Gegenava [Part 1] — From Opposition MP to Founder of a Food Retail Empire <No. 63> | Yu Yamanaka's Forbes Georgia 100 Richest People Special｜少数株ドットコム株式会社広報部",
+    "url": "https://note.com/syousuukabu_koho/n/n8a722a6e6749?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Archil Gegenava [Part 2] — The Daily Group's External Representative Who Advocated for Transparency in Price Formation (Rank 63) | Yu Yamanaka Discusses the Forbes Georgia 100 Richest People Special｜少数株ドットコム株式会社広報部",
+    "url": "https://note.com/syousuukabu_koho/n/n359e3dcae108?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Archil Gegenava [Part 1] — From Opposition MP to Founder of a Food Retail Empire <No. 63> | Yu Yamanaka's Forbes Georgia 100 Richest People Special｜少数株ドットコム株式会社広報部",
+    "url": "https://note.com/syousuukabu_koho/n/n8a722a6e6749?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Archil Gegenava [Part 1] — From Opposition MP to Founder of a Food Retail Empire <No. 63> | Yu Yamanaka's Forbes Georgia 100 Richest People Special",
+    "url": "https://note.com/syousuukabu_koho/n/n8a722a6e6749?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Archil Gegenava (born March 23, 1975) is a businessman who built one of Georgia's leading food retail groups, with Foodmart as its foundation.",
+    "url": "https://note.com/syousuukabu_koho/n/n8a722a6e6749?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Gegenava's achievement lies not merely in increasing the number of stores. He consolidated multiple retail brands into a single business foundation, grew them into a nationwide store network, and then, through the industry restructuring of 2024, transitioned them into a larger corporate group.",
+    "url": "https://note.com/syousuukabu_koho/n/n8a722a6e6749?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Foodmart, which bundles Spar, Iori, and Karata",
+    "url": "https://note.com/syousuukabu_koho/n/n8a722a6e6749?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Foodmart was registered in 2013 and has developed retail brands such as Spar, Iori, and Karata. By bundling chains with different store formats and market areas into a single business entity, he expanded the store network from urban areas to the provinces.",
+    "url": "https://note.com/syousuukabu_koho/n/n8a722a6e6749?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Before the integration, Foodmart was under the umbrella of Holding.G, which is 100% owned by Gegenava. According to local reports, the brands and distribution network developed by Foodmart reached a scale of over 500 stores.",
+    "url": "https://note.com/syousuukabu_koho/n/n8a722a6e6749?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In Georgia, not only large-scale stores centered in the capital, Tbilisi, but also community-based small stores play an important role in food distribution. Rather than unifying stores under a single name, Gegenava expanded procurement, logistics, and store operations as a group while leveraging the brand recognition and market areas of existing brands.",
+    "url": "https://note.com/syousuukabu_koho/n/n8a722a6e6749?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Archil Gegenava [Part 2] — The Daily Group's External Representative Who Advocated for Transparency in Price Formation (Rank 63) | Yu Yamanaka Discusses the Forbes Georgia 100 Richest People Special｜少数株ドットコム株式会社広報部",
+    "url": "https://note.com/syousuukabu_koho/n/n359e3dcae108?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Archil Gegenava [Part 2] — The Daily Group's External Representative Who Advocated for Transparency in Price Formation (Rank 63) | Yu Yamanaka Discusses the Forbes Georgia 100 Richest People Special",
+    "url": "https://note.com/syousuukabu_koho/n/n359e3dcae108?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In March 2026, the Parliament of Georgia held an interim committee to investigate the price formation of food, pharmaceuticals, and fuel.",
+    "url": "https://note.com/syousuukabu_koho/n/n359e3dcae108?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Representatives from major retail chains such as Carrefour, Nikora, 2nabiji, and the Daily Group were invited to provide their views on price formation from procurement to retail sales, supplier contracts, and logistics costs.",
+    "url": "https://note.com/syousuukabu_koho/n/n359e3dcae108?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Archil Gegenava, Chairman of the Supervisory Board, attended on behalf of the Daily Group. Having founded Foodmart and remained on the side of the principal shareholders following the 2024 merger, he presented his specific ideas for making price formation transparent at this forum.",
+    "url": "https://note.com/syousuukabu_koho/n/n359e3dcae108?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Moving 'Cashback' to Net Pricing",
+    "url": "https://note.com/syousuukabu_koho/n/n359e3dcae108?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "One of the committee's main points of contention was the 'cashback' that occurs between retailers and suppliers.",
+    "url": "https://note.com/syousuukabu_koho/n/n359e3dcae108?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The cashback referred to here is not consumer-facing point rewards or refunds on purchase prices. It refers to sales incentives or rebates, also known as 'retro-bonuses,' which are paid by suppliers to retailers after the fact based on sales performance or purchase volume.",
+    "url": "https://note.com/syousuukabu_koho/n/n359e3dcae108?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Archil (@archildata) / X Archil is the simplest way to build agent workspaces that need to read/write file data, execute Linux commands, and perform search over large amounts of data. With the new Archil Python SDK, you can now easily build stateful agents with LangGraph and PydanticAI.",
+    "url": "https://x.com/archildata",
+    "pass": 3
+   },
+   {
+    "quote": "Archil (@archil1397208) / X Archil’s posts @archil1397208 hasn’t posted When they do, their posts will show up here.",
+    "url": "https://x.com/archil1397208",
+    "pass": 3
+   },
+   {
+    "quote": "Archie Cheishvili (@archil_c) / Posts / X Archie Cheishvili (@archil_c) - Posts - Alum @Harvard . Co-Founder @OfficialGenAI . Ex-Bridgewater Associates. Linkedin: linkedin.com... | X (formerly Twitter)",
+    "url": "https://x.com/archil_c",
+    "pass": 3
+   },
+   {
+    "quote": "archil (@archil) / X 7 followers · 0 following. Joined Mar 2008. See the latest conversations with @archil",
+    "url": "https://x.com/archil",
+    "pass": 3
+   },
+   {
+    "quote": "Archil (@archildata) / X Agents need structured data too. Developers are using SQLite to store agent history, state, and memories, alongside Markdown. Today, we're announcing serverless SQLite on Archil. Create unlimited databases on your disk, and use our SDK against them -- from multiple clients.",
+    "url": "https://x.com/archildata",
+    "pass": 3
+   },
+   {
+    "quote": "Archil（卜捏捏_ba） (@ArchilPolar) / X Archil（卜捏捏_ba） 1,020 posts Archil（卜捏捏_ba） @ArchilPolar 米画师唯一ID：卜捏捏_ba | Archil极地色素｜🌈EN推💜💙💚🧡💛 ️🥰🥰｜植物苦手🥺🥺｜无情的点赞转发机器🤤",
+    "url": "https://x.com/ArchilPolar",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Archil & Leon - Facebook Archil & Leon. 1,970 followers · 12 talking about this. Archil & Leon STREAM \"I SEE\" : https://tr.ee/GUNvn5S1fj",
+    "url": "https://www.facebook.com/archilandleon/",
+    "pass": 3
+   },
+   {
+    "quote": "Archil Sikharulidze (არჩილ სიხარულიძე)Archil Elashvili Videomax - FacebookArchil Jorbenadze - FacebookArchil Omiadze - FacebookArchil Elashvili - FacebookArchil Tamaradze - Facebook Oct 19, 2026 · 🔥🇬🇪 In this episode of Conversations on Groong, we speak with Archil Sikharulidze about Russia's shifting strategy in the South Caucasus and Armenia and Georgia's diverging paths. Aug 22, 2026 · Archil E",
+    "url": "https://www.facebook.com/archil.sikharulidze/",
+    "pass": 3
+   },
+   {
+    "quote": "Archil Elashvili Videomax - FacebookArchil Jorbenadze - FacebookArchil Omiadze - FacebookArchil Elashvili - FacebookArchil Tamaradze - Facebook Aug 22, 2026 · Archil Elashvili Videomax Facebook Page of Director & Videographer Archil Elashvili... See more Oct 19, 2026 · Archil Jorbenadze. 4,384 followers · 183 talking about this. Digital creator Archil Omiadze. 4,255 followers · 15 talking about th",
+    "url": "https://www.facebook.com/ArchilElashvili/",
+    "pass": 3
+   },
+   {
+    "quote": "Archil Jorbenadze - Facebook Oct 19, 2026 · Archil Jorbenadze. 4,384 followers · 183 talking about this. Digital creator",
+    "url": "https://www.facebook.com/archil.jorbenadze/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://archil.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://archil.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://archil.com/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://archil.com/solutions/agent-platforms",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://archil.com/solutions/observability",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://archil.com/solutions/ml-training",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://archil.com/solutions/quant-research",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://archil.com/solutions/document-ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://archil.com/solutions/robotics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://archil.com/solutions/life-sciences",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://archil.com/solutions/ci-builds",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://archil.com/logos/integrations/awslambda.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://archil.com/logos/clay.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://archil.com/logos/clay-dark.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://archil.com/logos/gamma.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.webcartop.jp/2026/09/1873659/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000032.000121004.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://carview.yahoo.co.jp/article/detail/dc7cb203421f2a6a75668c637cbe58ed87b10cca/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/ARCHION",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.axial-r.com/company/shops/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adm.com/en-us/standalone-pages/adm-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arc.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Archil",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/archil",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://zyner.io/case-studies/archil",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aimmediahouse.com/manufacturing/archils-6-7m-bet-against-cloud-storages-20-year-old-problem",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acquirezy.com/organization/archil",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/679531-24",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/archil/__koP2sEr5uX1J4sXGhasLY-MItCJzOedwAq6XLMutxpg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fundediq.co/archil-archil-com-funding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/miyako_mama_blog/n/n575004d52e6c?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/syousuukabu_koho/n/n8a722a6e6749?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/syousuukabu_koho/n/n359e3dcae108?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/archildata",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/archil1397208",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/archil_c",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/archil",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/archilandleon/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/archil.sikharulidze/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ArchilElashvili/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/archil.jorbenadze/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/archildata",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/archil",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/archil1397208",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ArchilPolar",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Archil 日本 導入",
+   "results": [
+    "https://archil.com/",
+    "https://www.webcartop.jp/2026/09/1873659/",
+    "https://prtimes.jp/main/html/rd/p/000000032.000121004.html",
+    "https://carview.yahoo.co.jp/article/detail/dc7cb203421f2a6a75668c637cbe58ed87b10cca/",
+    "https://graphisoft.com/ja-jp/campaigns",
+    "https://www.webcartop.jp/2026/03/1833663/",
+    "https://motor-fan.jp/article/1616149/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Archil 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ARCHION",
+    "https://www.axial-r.com/company/shops/",
+    "https://www.adm.com/en-us/standalone-pages/adm-japan/",
+    "https://www.arc.jp/",
+    "https://www.achilles.jp/english/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.miraial.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Archil Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Archil",
+    "https://archil.com/",
+    "https://archil.com/about",
+    "https://www.linkedin.com/company/archil",
+    "https://docs.archil.com/concepts/data-sources",
+    "https://www.archil-lab.com/",
+    "https://archipel.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Archil manufacturing customer case study",
+   "results": [
+    "https://zyner.io/case-studies/archil",
+    "https://archil.com/",
+    "https://aimmediahouse.com/manufacturing/archils-6-7m-bet-against-cloud-storages-20-year-old-problem",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://arahi.ai/case-study/manufacturing/customer-retention",
+    "https://archsys.io/hub/category/case-studies/",
+    "https://creativertical.com/from-factory-floor-to-case-study-showcasing-your-manufacturing-success/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Archil white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.canva.com/partners/reseller/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Archil founded funding employees revenue",
+   "results": [
+    "https://acquirezy.com/organization/archil",
+    "https://pitchbook.com/profiles/company/679531-24",
+    "https://tracxn.com/d/companies/archil/__koP2sEr5uX1J4sXGhasLY-MItCJzOedwAq6XLMutxpg",
+    "https://fundediq.co/archil-archil-com-funding/",
+    "https://seedtable.com/companies/archil",
+    "https://getlatka.com/companies/archil.com",
+    "https://startup.deeportal.tech/startups/archil"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Archil",
+   "results": [
+    "https://note.com/miyako_mama_blog/n/n575004d52e6c?hl=en",
+    "https://note.com/syousuukabu_koho/n/n8a722a6e6749?hl=en",
+    "https://note.com/syousuukabu_koho/n/n359e3dcae108?hl=en",
+    "https://note.com/dashboard",
+    "https://note.com/winracingclub",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/hayakawagomi/n/n682bacc31330"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Archil",
+   "results": [
+    "https://x.com/archildata",
+    "https://x.com/archil1397208",
+    "https://x.com/archil_c",
+    "https://x.com/archil",
+    "https://x.com/Archilinho",
+    "https://x.com/archilemb",
+    "https://x.com/aaaRt777"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Archil",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Archil",
+   "results": [
+    "https://www.facebook.com/archilandleon/",
+    "https://www.facebook.com/archil.sikharulidze/",
+    "https://www.facebook.com/ArchilElashvili/",
+    "https://www.facebook.com/archil.jorbenadze/",
+    "https://www.facebook.com/ARCHILIUS/",
+    "https://www.facebook.com/aelashvili/",
+    "https://www.facebook.com/people/Archil-Tamaradze/100095242320107/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Archil note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/藤原岳史",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://shachomeikan.jp/industry_article/5902",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://plus-note.jp/message.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Archil X 投稿",
+   "results": [
+    "https://x.com/archildata",
+    "https://x.com/archil",
+    "https://x.com/archil1397208",
+    "https://x.com/ArchilPolar",
+    "https://archil.com/",
+    "https://x.com/archil_c",
+    "https://x.com/archildata/status/2093360235180413061"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部35頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部35頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部35頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部35頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部35頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部35頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部35頁・検索12回）"
+ }
+}

@@ -1,0 +1,673 @@
+{
+ "name": "株式会社岩千精工",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:49:22.686666+00:00",
+ "official_url": "http://www.iwasen.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "千葉　美一",
+    "url": "http://www.iwasen.co.jp/page/hone2",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "千葉　美一",
+    "url": "http://iwasen.co.jp/page/hone2",
+    "pass": 3
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役 千葉 美一",
+    "url": "https://www.city.oshu.iwate.jp/kigyoshien/kigyo/18/1565.html",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒029-4208　岩手県奥州市前沢字株樹2番地",
+    "url": "http://www.iwasen.co.jp/page/hone2",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒029-4208　岩手県奥州市前沢字株樹2番地",
+    "url": "http://iwasen.co.jp/page/hone2",
+    "pass": 3
+   },
+   {
+    "label": "住所",
+    "value": "〒029-4208 奥州市前沢字株樹2",
+    "url": "https://www.city.oshu.iwate.jp/kigyoshien/kigyo/18/1565.html",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "社員数",
+    "value": "2名",
+    "url": "http://www.iwasen.co.jp/page/hone2",
+    "pass": 1
+   },
+   {
+    "label": "社員数",
+    "value": "2名",
+    "url": "http://iwasen.co.jp/page/hone2",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "4名",
+    "url": "https://mono.ipros.com/company/detail/2113776/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業所名",
+    "value": "株式会社岩千精工",
+    "url": "https://www.city.oshu.iwate.jp/kigyoshien/kigyo/18/1565.html",
+    "pass": 3
+   },
+   {
+    "label": "事業所責任者",
+    "value": "代表取締役 千葉 美一",
+    "url": "https://www.city.oshu.iwate.jp/kigyoshien/kigyo/18/1565.html",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "サンドビックTSJ株式会社",
+    "url": "https://www.city.oshu.iwate.jp/kigyoshien/kigyo/18/1565.html",
+    "pass": 3
+   },
+   {
+    "label": "主要取引先",
+    "value": "サンドビック・ツーリング・サプライ・ジャパン(株)\n(株)相澤鐵工所 (順不同・敬称略)",
+    "url": "https://mono.ipros.com/company/detail/2113776/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "私達は高精度品、高品位な製品を作ります",
+    "url": "http://www.iwasen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2113776/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "岩千精工の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2113776/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2113776/category/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車・食品・家電・医療関連の各種金型制作を行い、複雑な3D形状加工を得意とし、お客様のニーズに応えて、精度の高い製品を提供しています",
+    "url": "https://www.city.oshu.iwate.jp/kigyoshien/kigyo/18/1565.html",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2113776/",
+    "pass": 3
+   },
+   {
+    "quote": "プレス金型の設計など、様々な製品の設計・製作・加工を取り扱う企業です",
+    "url": "https://mono.ipros.com/company/detail/2113776/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2113776/",
+    "pass": 3
+   },
+   {
+    "quote": "岩手県の主要な金属製品製造業関連企業一覧｜企業クリップ",
+    "url": "https://note.com/clipcorporation/n/n997cf9277a81",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "マシニング・複合旋盤加工の精密部品・モールド・プレス金型の設計、製作",
+    "url": "http://www.iwasen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "モールド・プレス金型の設計製作は当社にお任せください",
+    "url": "https://mono.ipros.com/company/detail/2113776/category/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、マシニング・複合旋盤加工の精密部品・モールド・プレス金型の",
+    "url": "https://mono.ipros.com/company/detail/2113776/category/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車・食品・家電・医療関連の各種金型制作を行い、複雑な3D形状加工を得意とし、お客様のニーズに応えて、精度の高い製品を提供しています",
+    "url": "https://www.city.oshu.iwate.jp/kigyoshien/kigyo/18/1565.html",
+    "pass": 3
+   },
+   {
+    "quote": "金型製作、試作型の設計、製作のことなら当社にお任せください",
+    "url": "https://mono.ipros.com/company/detail/2113776/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、自動車、医療、食品、家電関連の各種金型製作や、モールド、",
+    "url": "https://mono.ipros.com/company/detail/2113776/",
+    "pass": 3
+   },
+   {
+    "quote": "プレス金型の設計など、様々な製品の設計・製作・加工を取り扱う企業です",
+    "url": "https://mono.ipros.com/company/detail/2113776/",
+    "pass": 3
+   },
+   {
+    "quote": "■自動車、医療、食品、家電関連の各種金型製作",
+    "url": "https://mono.ipros.com/company/detail/2113776/",
+    "pass": 3
+   },
+   {
+    "quote": "■モールド、プレス金型の設計、製作・インサートモールド金型、絞りプレス金型製作",
+    "url": "https://mono.ipros.com/company/detail/2113776/",
+    "pass": 3
+   },
+   {
+    "quote": "■古い金型の再製作（図面のない現物品から寸法測定、CAD化、金型製作）",
+    "url": "https://mono.ipros.com/company/detail/2113776/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社いわて金型技研 | 岩手県北上市大通り１丁目３番１号",
+    "url": "https://note.com/clipcorporation/n/n6a561195af09",
+    "pass": 3
+   },
+   {
+    "quote": "半導体・フラットパネルディスプレイ製造装置製造業",
+    "url": "https://note.com/clipcorporation/n/n6a561195af09",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "アンドール2DCAD、CAM導入",
+    "url": "http://www.iwasen.co.jp/page/hone2",
+    "pass": 1
+   },
+   {
+    "quote": "3DCAM VisualMill 導入",
+    "url": "http://www.iwasen.co.jp/page/hone2",
+    "pass": 1
+   },
+   {
+    "quote": "FF/CAM Ver8 導入",
+    "url": "http://www.iwasen.co.jp/page/hone2",
+    "pass": 1
+   },
+   {
+    "quote": "FF/CAMのベストコンビで面質、効率共に良好",
+    "url": "http://www.iwasen.co.jp/items",
+    "pass": 1
+   },
+   {
+    "quote": "ワイヤー CAD CAM ゴードーソリューション ナスカ 1",
+    "url": "http://www.iwasen.co.jp/uploads/2020/04/27/%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "旋盤 CAD CAM ゴードーソリューション ナスカ 1",
+    "url": "http://www.iwasen.co.jp/uploads/2020/04/27/%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "3D CAM 牧野 FF/CAM Ver.8 1",
+    "url": "http://www.iwasen.co.jp/uploads/2020/04/27/%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "アンドール2DCAD、CAM導入",
+    "url": "http://iwasen.co.jp/page/hone2",
+    "pass": 3
+   },
+   {
+    "quote": "3DCAM VisualMill 導入",
+    "url": "http://iwasen.co.jp/page/hone2",
+    "pass": 3
+   },
+   {
+    "quote": "FF/CAM Ver8 導入",
+    "url": "http://iwasen.co.jp/page/hone2",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質の特性、マシンの状態、特性を把握してその時に最良の条件を狙って加工する",
+    "url": "http://www.iwasen.co.jp/items",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "アルファーメール ㈱大塚商会 1セキュリティー対策",
+    "url": "http://www.iwasen.co.jp/uploads/2020/04/27/%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7.pdf",
+    "pass": 2
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "岩千精工のカタログ一覧 | イプロスものづくり — 岩千精工は、金型製作、試作型の設計、製作のことなら当社にお任せください当社は、自動車、医療、食品、家電関連の各種金型製作や、モールド、プレス金型の設計など、様々な製品の設計・製作・加工を取り扱う企業です。 高精度品は高品位が当たり前。",
+    "url": "https://mono.ipros.com/company/detail/2113776/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "岩千精工の製品・サービス一覧｜イプロスものづくり — 岩千精工 の製品・サービス一覧です。 金型製作、試作型の設計、製作のことなら当社にお任せください 当社は、自動車、医療、食品、家電関連の各種金型製作や、モールド、 プレス金型の設計など、様々な製品の設計・製作・加工を取り扱う企業です。",
+    "url": "https://mono.ipros.com/company/detail/2113776/category/",
+    "pass": 3
+   },
+   {
+    "quote": "確かな品質の裏には確かな技術がある | 【会社概要】確かな品質の裏には確かな技術がある | 【ホーム】株式会社岩千精工／奥州市公式ホームページ岩千精工 | 企業情報 | イプロスものづくり会社概要│有限会社 岩井精工 - iwaiseiko.jp岩田精工 – 岩田精工株式会社株式会社 岩千精工 岩手県 奥州市 — 岩千精工、イワセンス、高精度、加工、短納期、情熱 【ホーム】 【新着情報】 【動画】 【経営理念】 【会社概要】 【製作品目】 【設備】 【サポーター】 【アクセス】 【お問合せ】 Copyright (C)2020 Iwasen Corporation Jun 5, 2026 · 株式会社岩千精工の詳細 事業所名 株式会社岩千精工 住所 〒029-4208 奥州市前沢字株樹2 電話 0197-56-5733 ファックス 0197-56-7406 URL 株式会社岩千精工のトップ",
+    "url": "http://iwasen.co.jp/page/hone2",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社岩千精工／奥州市公式ホームページ岩千精工 | 企業情報 | イプロスものづくり会社概要│有限会社 岩井精工 - iwaiseiko.jp岩田精工 – 岩田精工株式会社株式会社 岩千精工 岩手県 奥州市 — Jun 5, 2026 · 株式会社岩千精工の詳細 事業所名 株式会社岩千精工 住所 〒029-4208 奥州市前沢字株樹2 電話 0197-56-5733 ファックス 0197-56-7406 URL 株式会社岩千精工のトップページ 事業所責任者 代表取締役 千葉 美一 従業員数（人） 男 2 女 1 パート 0 合計 3 派遣0 業種 金型製造業 操業開始 1973年7月1日 年商（万円 ... 岩千精工の会社概要 金型製作、試作型の設計、製作のことなら当社にお任せください 当社は、自動車、医療、食品、家電関連の各種金型製作や、モールド、 プレス金型の設計など、様々な製品の設",
+    "url": "https://www.city.oshu.iwate.jp/kigyoshien/kigyo/18/1565.html",
+    "pass": 3
+   },
+   {
+    "quote": "岩千精工 | 企業情報 | イプロスものづくり会社概要│有限会社 岩井精工 - iwaiseiko.jp岩田精工 – 岩田精工株式会社株式会社 岩千精工 岩手県 奥州市 — 岩千精工の会社概要 金型製作、試作型の設計、製作のことなら当社にお任せください 当社は、自動車、医療、食品、家電関連の各種金型製作や、モールド、 プレス金型の設計など、様々な製品の設計・製作・加工を取り扱う企業です。 技術を追い求め続ける人です。 これは難しい、困難だ、そんな仕事を断らずに、相談し、引き受ける。 これらを継続して、時間を重ねた結果、それは岩井精工の社風となり、お客様の信頼となり、岩井精工の今になっています。 0.01〜1ミリの板に0.4ミリ以上の穴を開けるパンチングシート加工が得意です。 Jul 4, 2024 · マシニング3D高精度加工、型彫り放電加工、電極作製、ワイヤー放電加工、金型設計などの精密",
+    "url": "https://mono.ipros.com/company/detail/2113776/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要│有限会社 岩井精工 - iwaiseiko.jp岩田精工 – 岩田精工株式会社株式会社 岩千精工 岩手県 奥州市 — 技術を追い求め続ける人です。 これは難しい、困難だ、そんな仕事を断らずに、相談し、引き受ける。 これらを継続して、時間を重ねた結果、それは岩井精工の社風となり、お客様の信頼となり、岩井精工の今になっています。 0.01〜1ミリの板に0.4ミリ以上の穴を開けるパンチングシート加工が得意です。 Jul 4, 2024 · マシニング3D高精度加工、型彫り放電加工、電極作製、ワイヤー放電加工、金型設計などの精密加工を得意としています。",
+    "url": "https://iwaiseiko.jp/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 岩千精工 岩手県 奥州市 — Jul 4, 2024 · マシニング3D高精度加工、型彫り放電加工、電極作製、ワイヤー放電加工、金型設計などの精密加工を得意としています。",
+    "url": "https://ja.nc-net.or.jp/company/76461/",
+    "pass": 3
+   },
+   {
+    "quote": "確かな品質の裏には確かな技術がある | 【会社概要】お問い合わせ - アイ精工株式会社お問い合わせ – 岩田精工お問い合せ│有限会社 岩井精工 - iwaiseiko.jp — 岩千精工、イワセンス、高精度、加工、短納期、情熱 アイ精工の公式Webサイト お名前 必須 フリガナ 必須 メールアドレス 必須 電話番号 必須 会社名 任意 お問い合わせ種別 必須 当社へのご依頼・お問い合わせはお電話、もしくはお問い合わせフォームよりご連絡ください。 他社で製作された金型でのプレス加工および金型のメンテナンスなどもご相談ください。 弊社へのお問い合せは お電話、またはFAXでお願いいたします。",
+    "url": "http://iwasen.co.jp/page/hone2",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "金型製作、試作型の設計、製作のことなら当社にお任せください",
+    "url": "https://mono.ipros.com/company/detail/2113776/",
+    "pass": 3
+   },
+   {
+    "quote": "■試作型の設計、製作",
+    "url": "https://mono.ipros.com/company/detail/2113776/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "岩手県の主要な生産用機械器具製造業関連企業一覧 Jul 29, 2025 · 株式会社岩千精工 | 岩手県奥州市前沢字株樹2番地 旭エンジニアリング株式会社 | 岩手県花巻市二枚橋第3地割120番地 阿部農機株式会社 | 岩手県二戸市福岡字下中町23番地の1 株式会社フジテック岩手 | 岩手県一関市藤沢町藤沢字大母216番地9",
+    "url": "https://note.com/clipcorporation/n/n6a561195af09",
+    "pass": 3
+   },
+   {
+    "quote": "岩手県の主要な金属製品製造業関連企業一覧｜企業クリップ Jul 25, 2025 · 株式会社岩千精工 ｜ 岩手県奥州市前沢字株樹2番地 株式会社エヅリコ・エンジニアリング ｜ 岩手県北上市滑田20地割111番地1 株式会社山岸産業 ｜ 岩手県上閉伊郡大槌町吉里吉里第30地割60番地1",
+    "url": "https://note.com/clipcorporation/n/n997cf9277a81",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "岩手県の主要な生産用機械器具製造業関連企業一覧｜企業クリップ",
+    "url": "https://note.com/clipcorporation/n/n6a561195af09",
+    "pass": 3
+   },
+   {
+    "quote": "岩手県の主要な生産用機械器具製造業関連企業一覧",
+    "url": "https://note.com/clipcorporation/n/n6a561195af09",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社コンノテック | 岩手県北上市村崎野１４地割１９番地１",
+    "url": "https://note.com/clipcorporation/n/n6a561195af09",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社コダマ | 岩手県九戸郡野田村大字野田２２地割５２番地１５",
+    "url": "https://note.com/clipcorporation/n/n6a561195af09",
+    "pass": 3
+   },
+   {
+    "quote": "双葉精密株式会社 | 岩手県釜石市甲子町第１０地割１５９番地２",
+    "url": "https://note.com/clipcorporation/n/n6a561195af09",
+    "pass": 3
+   },
+   {
+    "quote": "東北精密株式会社 | 岩手県北上市村崎野２２地割８３番地１３",
+    "url": "https://note.com/clipcorporation/n/n6a561195af09",
+    "pass": 3
+   },
+   {
+    "quote": "サタケ東北株式会社 | 岩手県北上市川岸１丁目１６番１号",
+    "url": "https://note.com/clipcorporation/n/n6a561195af09",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社東邦テクノス | 岩手県一関市滝沢字鶴ケ沢７番地６４",
+    "url": "https://note.com/clipcorporation/n/n6a561195af09",
+    "pass": 3
+   },
+   {
+    "quote": "岩手県の主要な金属製品製造業関連企業一覧｜企業クリップ",
+    "url": "https://note.com/clipcorporation/n/n997cf9277a81",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サンセイ・イサワ ｜ 岩手県奥州市胆沢小山字中油地１１９番地",
+    "url": "https://note.com/clipcorporation/n/n997cf9277a81",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社下之橋鐵工所 ｜ 岩手県盛岡市東山１丁目１１番１号",
+    "url": "https://note.com/clipcorporation/n/n997cf9277a81",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社富士工業 ｜ 岩手県下閉伊郡山田町豊間根第７地割４番地１０",
+    "url": "https://note.com/clipcorporation/n/n997cf9277a81",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ユーメリア岩手 ｜ 岩手県下閉伊郡山田町船越第９地割２１８番地１",
+    "url": "https://note.com/clipcorporation/n/n997cf9277a81",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社千代田 ｜ 岩手県奥州市江刺岩谷堂字松長根２３番地",
+    "url": "https://note.com/clipcorporation/n/n997cf9277a81",
+    "pass": 3
+   },
+   {
+    "quote": "中通貴金属工業株式会社 ｜ 岩手県胆沢郡金ケ崎町西根中ノ町６番地",
+    "url": "https://note.com/clipcorporation/n/n997cf9277a81",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ガルバート・ジャパン ｜ 岩手県釜石市鈴子町２３番１５号",
+    "url": "https://note.com/clipcorporation/n/n997cf9277a81",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社岩千精工 - Facebook 株式会社岩千精工",
+    "url": "https://www.facebook.com/株式会社岩千精工-107814364158124/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.iwasen.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.iwasen.co.jp/page/hone2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.iwasen.co.jp/items",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.iwasen.co.jp/page/hone5",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.iwasen.co.jp/uploads/2020/04/27/%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2113776/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2113776/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bane-shisaku.com/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://iwasen.co.jp/page/hone2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.city.oshu.iwate.jp/kigyoshien/kigyo/18/1565.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2113776/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iwaiseiko.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://iwasen.co.jp/page/hone2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aiseiko.co.jp/contact/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/clipcorporation/n/n6a561195af09",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/clipcorporation/n/n997cf9277a81",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/株式会社岩千精工-107814364158124/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "岩千精工 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/2113776/catalog/",
+    "https://mono.ipros.com/company/detail/2113776/category/",
+    "https://www.bane-shisaku.com/products/",
+    "http://www.iwasen.co.jp/",
+    "http://www.iwasen.co.jp/page/hone7",
+    "https://www.i-model.jp/",
+    "https://www.iwanuma-seiko.jp/service/press"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "岩千精工 会社概要 事業内容",
+   "results": [
+    "http://iwasen.co.jp/page/hone2",
+    "https://www.city.oshu.iwate.jp/kigyoshien/kigyo/18/1565.html",
+    "https://mono.ipros.com/company/detail/2113776/",
+    "https://iwaiseiko.jp/corporate/",
+    "https://ja.nc-net.or.jp/company/76461/",
+    "http://www.iwasen.co.jp/",
+    "https://www.iwataseiko.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "岩千精工 お問い合わせ メール",
+   "results": [
+    "https://iwaiseiko.jp/contact/",
+    "http://iwasen.co.jp/page/hone2",
+    "https://www.aiseiko.co.jp/contact/",
+    "https://www.iwataseiko.com/contact",
+    "https://iwasen-co-jp.secure-web.jp/contact",
+    "http://www.iwasen.co.jp/",
+    "https://iwaiseiko.jp/contact.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 岩千精工",
+   "results": [
+    "https://note.com/clipcorporation/n/n6a561195af09",
+    "https://note.com/clipcorporation/n/n997cf9277a81",
+    "https://note.com/paul1211/n/nffe9c9af75b7",
+    "https://note.com/muichiro7/n/n50613746874a",
+    "https://note.com/koma_1111/n/n5cec42eb9d1c",
+    "https://note.com/clipcorporation/n/ne91db70b35e7",
+    "https://note.com/__ensho/n/n1d8766729fad"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 岩千精工",
+   "results": [
+    "https://jf.x.com/images/media-preview/2117053454883627170",
+    "https://x.com/ponyo_maru_/status/2127351996479123639",
+    "https://x.com/sechia0208",
+    "https://x.com/chizuruiwasaki",
+    "https://x.com/Iwa_on_1000/status/2095667394488434688",
+    "https://x.com/ayumi_iwata0306/status/2043534935030632898",
+    "https://x.com/AKIYOSHI_ITILLC/status/2097475778317533675"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 岩千精工",
+   "results": [
+    "https://jp.linkedin.com/in/岩-シン-a95a03288",
+    "https://www.linkedin.com/pub/dir/岩/Yan",
+    "https://www.linkedin.com/pub/dir/岩岩/周",
+    "https://cn.linkedin.com/in/任千-荔波-3b7348150",
+    "https://cn.linkedin.com/in/岩-雷-22329b162",
+    "https://ch.linkedin.com/in/larasfadillah",
+    "https://uk.linkedin.com/in/charis-hickey-23808818"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 岩千精工",
+   "results": [
+    "https://www.facebook.com/株式会社岩千精工-107814364158124/",
+    "https://www.facebook.com/public/千葉尚樹/",
+    "https://www.facebook.com/profile.php/?id=100046216415410",
+    "https://www.facebook.com/p/株式会社-岩沼精工-100057231469362/",
+    "https://www.facebook.com/people/株式会社-岩沼精工/100057231469362/",
+    "https://www.facebook.com/Chiyodarock/",
+    "https://www.facebook.com/groups/802283104715590/permalink/1466555051621722/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "岩千精工 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "http://iwasen.co.jp/page/hone2",
+    "https://www.city.oshu.iwate.jp/kigyoshien/kigyo/18/1565.html",
+    "https://note.com/ryo_shacho",
+    "https://oh-sen.com/overview/",
+    "http://www.iwasen.co.jp/",
+    "https://www.iwataseiko.com/company"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "岩千精工 X 投稿",
+   "results": [
+    "https://www.city.oshu.iwate.jp/kigyoshien/kigyo/18/1565.html",
+    "https://oh-sen.com/overview/",
+    "https://www.instagram.com/iwsn02/",
+    "https://x.com/gansekichoco",
+    "https://x.com/ichi_x_fan/status/2127316088497275345",
+    "http://www.iwasen.co.jp/",
+    "https://www.instagram.com/reel/DC9U-SAvFIK/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部12頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部12頁・検索9回）"
+ }
+}

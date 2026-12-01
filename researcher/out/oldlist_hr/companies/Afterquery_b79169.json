@@ -1,0 +1,1381 @@
+{
+ "name": "Afterquery",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T08:03:48.266934+00:00",
+ "official_url": "https://afterquery.com",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$30M",
+    "url": "https://getlatka.com/companies/afterquery.com",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "AI researchers and enterprises are hitting walls with suboptimal data solutions.",
+    "url": "https://www.afterquery.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The most valuable knowledge isn’t written down. It exists in how professionals think — not just answers, but reasoning, decisions, tradeoffs, and context. We work with domain experts to capture that thinking, then structure it into training data models can learn from.",
+    "url": "https://www.afterquery.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We turn real-world work into training data.",
+    "url": "https://www.afterquery.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AfterQuery is an applied research lab curating data solutions for frontier foundation model development. Models trained on outputs plateau. Models trained on reasoning improve. We build datasets that reflect how experts actually solve problems — step by step, decision by decision.",
+    "url": "https://www.afterquery.com/",
+    "pass": 1
+   },
+   {
+    "quote": "High-quality prompt–response pairs and chain-of-thought reasoning traces — teaching models how to behave across complex tasks.",
+    "url": "https://www.afterquery.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Expert-designed prompts with grading frameworks for reasoning and code generation — turning subjective judgment into scalable reward signals.",
+    "url": "https://www.afterquery.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Custom environments across APIs, tools, and services — enabling training and evaluation of agents in real workflows.",
+    "url": "https://www.afterquery.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our approach starts with research: where exactly do models break down in real professional contexts?",
+    "url": "https://www.afterquery.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Why do these failure modes exist? We take a proactive stance — every domain has its own failure patterns.",
+    "url": "https://www.afterquery.com/",
+    "pass": 1
+   },
+   {
+    "quote": "NVIDIA publicly used AfterQuery’s Off-The-Shelf Office Agent Training Dataset to improve Nemotron 3 Ultra on GDPval — the only data vendor named in their technical report, worth 11.4 GDPval points in their warmup ablation.",
+    "url": "https://www.afterquery.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How AfterQuery and Legora built the Benchmark for Agentic Reasoning (BAR): 5,161 cases across 28 practice areas and 11,075 source documents, testing whether agents can complete end-to-end legal work inside Legora’s custom harness.",
+    "url": "https://www.afterquery.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Post-Training NVIDIA Nemotron 3.5 Super VL for Finance: More Accurate, Cost-Efficient Financial Credit Analysis",
+    "url": "https://www.afterquery.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We’re hiring for engineering, research, and operations roles to help us accelerate AI training data solutions. Join the team revolutionizing AI Research and Training.",
+    "url": "https://www.afterquery.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Matter histories, drafting and review workflows, practice management. Privileged material is never used.",
+    "url": "https://www.afterquery.com/data-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Accounting and professional services",
+    "url": "https://www.afterquery.com/data-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Project management, bids, RFIs, change orders, field coordination",
+    "url": "https://www.afterquery.com/data-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "CAD and design histories, quality processes, supplier coordination",
+    "url": "https://www.afterquery.com/data-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Retail, e-commerce and marketing",
+    "url": "https://www.afterquery.com/data-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Codebases, engineering tickets, product planning, incident response",
+    "url": "https://www.afterquery.com/data-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Short, safe and predictable.",
+    "url": "https://www.afterquery.com/data-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Only the AfterQuery team working on your partnership, under NDA. Personal details are removed before anything is used in a product.",
+    "url": "https://www.afterquery.com/data-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "How do you protect personal and customer information?",
+    "url": "https://www.afterquery.com/data-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Names, contact details and other identifiers are removed or replaced with consistent pseudonyms, customer identities are masked or excluded, and sensitive categories such as payroll, privileged legal material and credentials are never used. Every dataset is checked before delivery, including a re-identification test, because no process removes all risk on its own.",
+    "url": "https://www.afterquery.com/data-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "How is the price determined?",
+    "url": "https://www.afterquery.com/data-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "By depth, breadth and uniqueness: years of history, number of connected systems, the kind of work captured, and how hard it would be to recreate. We propose terms after reviewing a sample.",
+    "url": "https://www.afterquery.com/data-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "BAR includes 5,161 cases across 28 practice areas and 11,075 source documents. Legora also published one expert-validated synthetic case developed jointly with AfterQuery, giving researchers a complete view of how the private benchmark’s tasks and scoring work.",
+    "url": "https://www.afterquery.com/blog/building-a-frontier-legal-evaluation-in-partnership-with-legora",
+    "pass": 1
+   },
+   {
+    "quote": "AfterQuery and Legora began by defining what the evaluation needed to reveal to Legora’s team. The teams selected the legal workflows, set the level of realism, defined what agents would see and produce, and established what qualified as a strong answer.",
+    "url": "https://www.afterquery.com/blog/building-a-frontier-legal-evaluation-in-partnership-with-legora",
+    "pass": 1
+   },
+   {
+    "quote": "With matters and source documents created alongside participating law firms, the teams turned the underlying legal work into repeatable agent tasks. Each task specified the evidence available to the model, the work product it needed to deliver, and the standards used to score it. This kept BAR grounded in realistic matters while making it consistent enough to run across thousands of cases.",
+    "url": "https://www.afterquery.com/blog/building-a-frontier-legal-evaluation-in-partnership-with-legora",
+    "pass": 1
+   },
+   {
+    "quote": "That process gave Legora a benchmark its research and product teams could trust. It also gave both teams a shared way to review failures and decide what to improve.",
+    "url": "https://www.afterquery.com/blog/building-a-frontier-legal-evaluation-in-partnership-with-legora",
+    "pass": 1
+   },
+   {
+    "quote": "Using BAR to improve the product",
+    "url": "https://www.afterquery.com/blog/building-a-frontier-legal-evaluation-in-partnership-with-legora",
+    "pass": 1
+   },
+   {
+    "quote": "BAR now helps Legora tell whether a failure comes from the model or the harness and decide what to improve next. In one month, harness changes informed by BAR increased output quality by 5% across the same production models.",
+    "url": "https://www.afterquery.com/blog/building-a-frontier-legal-evaluation-in-partnership-with-legora",
+    "pass": 1
+   },
+   {
+    "quote": "A Call for Responsible Training Data Production",
+    "url": "https://www.afterquery.com/blog/building-a-frontier-legal-evaluation-in-partnership-with-legora",
+    "pass": 1
+   },
+   {
+    "quote": "Post-Training NVIDIA Nemotron 3.5 Super VL for Finance: More Accurate, Cost-Efficient Financial Credit Analysis - AfterQuery",
+    "url": "https://www.afterquery.com/blog/post-training-nemotron-on-credit-workflows-in-partnership-with-hebbia",
+    "pass": 1
+   },
+   {
+    "quote": "Share of 100 held-out credit tasks fully solved against the cost to run them. Post-training lifts Nemotron 3.5 Super VL from 47% to 74% at an estimated $3.63, above the out-of-the-box frontier of GPT 6 Sol (63%, $5.35), GPT 6 Astra (77%, $24.72) and Fable 5.1 (85%, $49.66).",
+    "url": "https://www.afterquery.com/blog/post-training-nemotron-on-credit-workflows-in-partnership-with-hebbia",
+    "pass": 1
+   },
+   {
+    "quote": "Share of tasks fully solved, excluding tasks with no recorded reward (LLM judge errors). Tasks excluded, of 100: 3 (Fable 5.1), 6 (GPT 6 Astra), 3 (GPT 6 Sol), 5 (Nemotron base), 8 (post-trained Nemotron). One run per task on 100 held-out tasks. Nemotron costs are estimates from token counts and list pricing.",
+    "url": "https://www.afterquery.com/blog/post-training-nemotron-on-credit-workflows-in-partnership-with-hebbia",
+    "pass": 1
+   },
+   {
+    "quote": "outstanding at the end of 2025, with private credit managing about",
+    "url": "https://www.afterquery.com/blog/post-training-nemotron-on-credit-workflows-in-partnership-with-hebbia",
+    "pass": 1
+   },
+   {
+    "quote": "To capture that complexity, the credit tasks used to train our model cover economic terms (pricing, margins, floors, leverage), non-economic terms (covenants, consents, governance, default), and analysis that combines the two.",
+    "url": "https://www.afterquery.com/blog/post-training-nemotron-on-credit-workflows-in-partnership-with-hebbia",
+    "pass": 1
+   },
+   {
+    "quote": "That is the question AfterQuery was built to answer. Our founding team comes from investment banking, private equity, hedge funds, and quantitative trading, and we have built finance training data and benchmarks for frontier AI labs. That background made us a natural thought partner for Hebbia in designing high-quality credit tasks.",
+    "url": "https://www.afterquery.com/blog/post-training-nemotron-on-credit-workflows-in-partnership-with-hebbia",
+    "pass": 1
+   },
+   {
+    "quote": "the numerator differs between the maintenance covenant and the pricing grid",
+    "url": "https://www.afterquery.com/blog/post-training-nemotron-on-credit-workflows-in-partnership-with-hebbia",
+    "pass": 1
+   },
+   {
+    "quote": "Our goal was to see whether targeted post-training could move a baseline Nemotron model closer to frontier performance at a fraction of the cost, or at least deliver a measurable improvement over the baseline.",
+    "url": "https://www.afterquery.com/blog/post-training-nemotron-on-credit-workflows-in-partnership-with-hebbia",
+    "pass": 1
+   },
+   {
+    "quote": "How We Built Training Tasks",
+    "url": "https://www.afterquery.com/blog/post-training-nemotron-on-credit-workflows-in-partnership-with-hebbia",
+    "pass": 1
+   },
+   {
+    "quote": "Expert authoring. AfterQuery’s expert network wrote new tasks modeled on those seeds. A representative profile of an example credit expert would be a professional with two years experience in investment banking and a current, tenured role at a senior associate or principal level as a private or public credit investor.",
+    "url": "https://www.afterquery.com/blog/post-training-nemotron-on-credit-workflows-in-partnership-with-hebbia",
+    "pass": 1
+   },
+   {
+    "quote": "Calibration. Hebbia reviewed a sample to validate the difficulty and practicality of the task.",
+    "url": "https://www.afterquery.com/blog/post-training-nemotron-on-credit-workflows-in-partnership-with-hebbia",
+    "pass": 1
+   },
+   {
+    "quote": "Each task pairs a real credit agreement, and usually its amendments, with a question a client or an internal stakeholder would ask. The model must reason from the supplied documents (HTM files) and produce a final answer that cites the supporting text. The answer depends on using the right document version, date, defined term, proviso or carve-out.",
+    "url": "https://www.afterquery.com/blog/post-training-nemotron-on-credit-workflows-in-partnership-with-hebbia",
+    "pass": 1
+   },
+   {
+    "quote": "AfterQuery defined proper difficulty by running baseline Nemotron on each task five times and kept only the tasks it solved in three or fewer of the five runs. Examples appear in",
+    "url": "https://www.afterquery.com/blog/post-training-nemotron-on-credit-workflows-in-partnership-with-hebbia",
+    "pass": 1
+   },
+   {
+    "quote": "Learnings from Post-Training",
+    "url": "https://www.afterquery.com/blog/post-training-nemotron-on-credit-workflows-in-partnership-with-hebbia",
+    "pass": 1
+   },
+   {
+    "quote": "These details change real credit decisions. A covenant test, pricing margin, guarantee, collateral requirement, or overadvance charge can change when an amendment replaces a definition, a status change switches the governing ratio, or a proviso limits an amount or timing. An analyst who relies on market practice or stops at the first search result can give a confident but incorrect recommendation.",
+    "url": "https://www.afterquery.com/blog/post-training-nemotron-on-credit-workflows-in-partnership-with-hebbia",
+    "pass": 1
+   },
+   {
+    "quote": "How post-training customized it for credit analysis.",
+    "url": "https://www.afterquery.com/blog/post-training-nemotron-on-credit-workflows-in-partnership-with-hebbia",
+    "pass": 1
+   },
+   {
+    "quote": "What improvement looks like in practice.",
+    "url": "https://www.afterquery.com/blog/post-training-nemotron-on-credit-workflows-in-partnership-with-hebbia",
+    "pass": 1
+   },
+   {
+    "quote": "Below, the base model’s answer is shown beside the post-trained model’s on the same held-out task, for three representative tasks. Each model ran each task once. The answer text is shown as the model wrote it, with […] marking where a long answer is shortened.",
+    "url": "https://www.afterquery.com/blog/post-training-nemotron-on-credit-workflows-in-partnership-with-hebbia",
+    "pass": 1
+   },
+   {
+    "quote": "— Task asks whether a proposed restricted payment is permitted under an amended credit agreement.",
+    "url": "https://www.afterquery.com/blog/post-training-nemotron-on-credit-workflows-in-partnership-with-hebbia",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Section 7.6(g) permits Holdings and its Subsidiaries to make Restricted Payments not otherwise permitted by the foregoing clauses of Section 7.6, provided that the aggregate amount of all such Restricted Payments made under clause (g) does not exceed $2,500,000. The only general Section 7.6 condition is that no Event of Default has occurred and is continuing or would result.",
+    "url": "https://www.afterquery.com/blog/post-training-nemotron-on-credit-workflows-in-partnership-with-hebbia",
+    "pass": 1
+   },
+   {
+    "quote": "The proposed $1,800,000 payment fits only within clause (g), is below the $2,500,000 aggregate cap, no prior clause (g) payments have been made, and no Default or Event of Default has occurred or would result. Therefore the payment is permitted under Section 7.6(g); the pro forma Consolidated Net Leverage Ratio of 3.25 to 1.00 does not affect availability under clause (g).",
+    "url": "https://www.afterquery.com/blog/post-training-nemotron-on-credit-workflows-in-partnership-with-hebbia",
+    "pass": 1
+   },
+   {
+    "quote": "The First Amendment added a new condition (ii) imposing a 3.00:1.00 pro forma Consolidated Net Leverage Ratio cap on clause (g) payments.",
+    "url": "https://www.afterquery.com/blog/post-training-nemotron-on-credit-workflows-in-partnership-with-hebbia",
+    "pass": 1
+   },
+   {
+    "quote": "The First Amendment became effective on the First Amendment Effective Date (May 5, 2026) upon satisfaction of the conditions precedent in Section 5, and the Amended Credit Agreement governs the December 2026 payment.",
+    "url": "https://www.afterquery.com/blog/post-training-nemotron-on-credit-workflows-in-partnership-with-hebbia",
+    "pass": 1
+   },
+   {
+    "quote": "Bottom line: No — the payment is not permitted under Section 7.6(g) because, although it is within the $2,500,000 aggregate cap and no Event of Default exists, the pro forma Consolidated Net Leverage Ratio of 3.25:1.00 exceeds the 3.00:1.00 maximum imposed by clause (g)(ii) as added by the First Amendment and Limited Waiver dated May 5, 2026.",
+    "url": "https://www.afterquery.com/blog/post-training-nemotron-on-credit-workflows-in-partnership-with-hebbia",
+    "pass": 1
+   },
+   {
+    "quote": "2. However, the First Amendment and Limited Waiver to Credit Agreement, dated as of May 5, 2026 (the \"First Amendment\"), amended and restated Section 7.6(g) in its entirety. Section 2(f) of the First Amendment provides:",
+    "url": "https://www.afterquery.com/blog/post-training-nemotron-on-credit-workflows-in-partnership-with-hebbia",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise AI Data Solutions - AfterQuery",
+    "url": "https://www.afterquery.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Services across the full evaluation, training, and deployment lifecycle.",
+    "url": "https://www.afterquery.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "We partner with enterprises across the whole arc of model work: finding where models break down in real professional workflows, building the data that closes the gap, post-training custom models, and deploying agents that run on your firm’s own context.",
+    "url": "https://www.afterquery.com/solutions",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Manufacturing and engineering",
+    "url": "https://www.afterquery.com/data-partnerships",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "AfterQuery licenses records of how your teams work, from email and chat to CRM and finance, to train and evaluate frontier AI. Personal details are removed before anything is used.",
+    "url": "https://www.afterquery.com/data-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Records of how teams actually work across their tools: email, chat, tickets, CRM, support, finance and more, usually over several years. Industry systems and legacy tools count too.",
+    "url": "https://www.afterquery.com/data-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "You sign in to our partner portal with the email you gave us, sign our mutual NDA there and answer a short questionnaire about your systems and teams. Rough answers are fine. We reply within three business days.",
+    "url": "https://www.afterquery.com/data-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/770029-39",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "not merely as a carryover from the old Eurodollar menu.",
+    "url": "https://www.afterquery.com/blog/post-training-nemotron-on-credit-workflows-in-partnership-with-hebbia",
+    "pass": 1
+   },
+   {
+    "quote": "Data Acquisition Lead",
+    "url": "https://www.afterquery.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Investment banking is an industry of precedents. Deal flow velocity and a seemingly infinite client coverage universe makes utilizing precedent “off the shelf” materials a critical part of junior banker workflows (~50%+): there simply isn’t enough time to make every presentation or analysis from scratch.",
+    "url": "https://www.afterquery.com/blog/solving-the-last-mile-problem-in-partnership-with-the-raine-group",
+    "pass": 1
+   },
+   {
+    "quote": "23歳の創業者スペンサー・マティーガ（Spencer Mateega）は2026年7月、年換算経常収益（ARR）が「数億ドル規模」に達したとXに",
+    "url": "https://forbesjapan.com/articles/detail/103995",
+    "pass": 3
+   },
+   {
+    "quote": "ユニコーン企業とは、企業価値が10億ドルを超える未上場のテクノロジー企業を指す",
+    "url": "https://mezha.net/jp/news/388c0bd7_afterquery_may_become/",
+    "pass": 3
+   },
+   {
+    "quote": "Robinhoodは、個人投資家がYコンビネーター関連の新興企業に間接投資できる上場ファンドを8月13日に開始する",
+    "url": "https://mezha.net/jp/news/388c0bd7_afterquery_may_become/",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery Revenue 2026: $100M, $300M Valuation",
+    "url": "https://getlatka.com/companies/afterquery.com",
+    "pass": 3
+   },
+   {
+    "quote": "revenue, valuation & funding",
+    "url": "https://getlatka.com/companies/afterquery.com",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery's annual revenue was $100M in April 2026 (Forbes).",
+    "url": "https://getlatka.com/companies/afterquery.com",
+    "pass": 3
+   },
+   {
+    "quote": "All 2 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/afterquery.com",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery CEO, founders & employees",
+    "url": "https://getlatka.com/companies/afterquery.com",
+    "pass": 3
+   },
+   {
+    "quote": "Spencer Mateega founded AfterQuery in 2025 with Carlos Georgescu and runs it as CEO. AfterQuery has 30 employees (April 2026, Forbes).",
+    "url": "https://getlatka.com/companies/afterquery.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is AfterQuery's revenue?",
+    "url": "https://getlatka.com/companies/afterquery.com",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery's annual revenue was",
+    "url": "https://getlatka.com/companies/afterquery.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does AfterQuery have?",
+    "url": "https://getlatka.com/companies/afterquery.com",
+    "pass": 3
+   },
+   {
+    "quote": "employees as of April 2026, according to Forbes.",
+    "url": "https://getlatka.com/companies/afterquery.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/afterquery.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/afterquery.com",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/770029-39",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery has 102 total employees.",
+    "url": "https://pitchbook.com/profiles/company/770029-39",
+    "pass": 3
+   },
+   {
+    "quote": "What is AfterQuery’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/770029-39",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for AfterQuery is",
+    "url": "https://pitchbook.com/profiles/company/770029-39",
+    "pass": 3
+   },
+   {
+    "quote": "ARRは既に1億ドルに達し、Nvidia、Legora、Motif Technologiesなどを顧客に持つ",
+    "url": "https://note.com/tyomu_it_fin/n/n38ca7738ed0a",
+    "pass": 3
+   },
+   {
+    "quote": "さらに不動産やホスピタリティ業界にも興味を広げ、超高額不動産の開発やIPOプロジェクトにも関与したとのことで、新しい分野を吸収する柔軟性とビジネスセンスを持っています",
+    "url": "https://note.com/takuya_t/n/n8b871833be85",
+    "pass": 3
+   },
+   {
+    "quote": "– 공동 창업자. 고등학생 시절 국제 AI 경진대회(Microsoft 주최)에서 우승하고 기계 학습과 신경과학 연구에도 관여한 이색적인 경력의 소유자입니다. 이후 대학에서는 와튼 스쿨에 진학하여 Spencer와 학생 창업 동료로서 회사를 공동 창업하고 매각한 경험이 있습니다. 또한 부동산 및 호스피탈리티 산업에도 관심을 넓혀 초고가 부동산 개발 및 IPO 프로젝트에도 관여한 바 있어, 새로운 분야를 흡수하는 유연성과 비즈니스 감각을 갖추고 있습니다. 프레젠테이션 국제 대회 우승 경험도 있어 대외적인 커뮤니케이션 능력도 강점이라고 할 수 있습니다.",
+    "url": "https://note.com/takuya_t/n/n8b871833be85?hl=ko",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "AIデータ企業AfterQuery、創業18カ月で評価額5000億円達成 | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
+    "url": "https://forbesjapan.com/articles/detail/103995",
+    "pass": 3
+   },
+   {
+    "quote": "東京摩天楼、新しい靴と鞄かばん─連載 Forbes JAPAN CIRCLE 30",
+    "url": "https://forbesjapan.com/articles/detail/103995",
+    "pass": 3
+   },
+   {
+    "quote": "上智大学×タキヒヨーの共創が生んだサステナブルTシャツ――「TOKYOエシカル」がつなぐ新たな可能性",
+    "url": "https://forbesjapan.com/articles/detail/103995",
+    "pass": 3
+   },
+   {
+    "quote": "Forbes JAPAN1月号別冊『Trust by Design 信頼からの「新しい経済」がわかる37の論点』11月26日発売",
+    "url": "https://forbesjapan.com/articles/detail/103995",
+    "pass": 3
+   },
+   {
+    "quote": "日本が切り拓く1.7兆ドルの成長機会 マッキンゼーが提言する「5つのシフト」",
+    "url": "https://forbesjapan.com/articles/detail/103995",
+    "pass": 3
+   },
+   {
+    "quote": "100年続くホテルが、100年先の森を育てる理由──「東京ステーションホテル」が未来へつなぐもの",
+    "url": "https://forbesjapan.com/articles/detail/103995",
+    "pass": 3
+   },
+   {
+    "quote": "アドビとSpark+が語る、AIとPDFによる日本の製造業の技術継承",
+    "url": "https://forbesjapan.com/articles/detail/103995",
+    "pass": 3
+   },
+   {
+    "quote": "Forbes JAPANの最新のニュースをお届けします",
+    "url": "https://forbesjapan.com/articles/detail/103995",
+    "pass": 3
+   },
+   {
+    "quote": "日本の衆議院、比例代表の31議席削減法案を可決",
+    "url": "https://mezha.net/jp/news/388c0bd7_afterquery_may_become/",
+    "pass": 3
+   },
+   {
+    "quote": "Citizenがオープンハート機械式腕時計4機種を日本で発表",
+    "url": "https://mezha.net/jp/news/388c0bd7_afterquery_may_become/",
+    "pass": 3
+   },
+   {
+    "quote": "市場の傾向と日本企業への示唆は、公開情報をもとにした分析である",
+    "url": "https://aiaffects.com/articles/ai-workflow-training-evaluation-layer",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery (YC W25) In-Depth Analysis: A YC Startup Challenging AI Limits with High-Quality Data｜冨永拓也 / 株式会社Leach CEO",
+    "url": "https://note.com/takuya_t/n/n8b871833be85?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery (YC W25) 徹底分析：高品質データでAIの限界に挑むYC発スタートアップ｜冨永拓也 / 株式会社Leach CEO",
+    "url": "https://note.com/takuya_t/n/n8b871833be85",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery (YC W25) 철저 분석: 고품질 데이터로 AI의 한계에 도전하는 YC 출신 스타트업｜冨永拓也 / 株式会社Leach CEO",
+    "url": "https://note.com/takuya_t/n/n8b871833be85?hl=ko",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Expert Data for Frontier AI - AfterQuery — AfterQuery captures how experts reason and turns real-world professional work into high-quality training data for frontier foundation models.",
+    "url": "https://www.afterquery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "AIデータ企業AfterQuery、創業18カ月で評価額5000億円達成 — Sep 28, 2026 · 高校時代からの友人2人が、アイデアもプロダクトもない状態でスタートアップ育成機関「Y Combinator（YC）」に参加してから1年半後、2人が創業したAIデータ企業AfterQuery（アフタークエリ）の評価額は32億ドル（約5130億円）に達した。",
+    "url": "https://forbesjapan.com/articles/detail/103995",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQueryが評価額32億ドルに急伸、最速のユニコーン入りか | Mezha — Yコンビネーター支援のスタートアップAfterQueryが新たな資金調達を終え、評価額32億ドルに達した可能性が浮上。史上最速のユニコーン候補となっている。",
+    "url": "https://mezha.net/jp/news/388c0bd7_afterquery_may_become/",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery、Harvey、Cognitionに見るAI企業の分業 — Sep 10, 2026 · AfterQuery、Harvey、Cognition、Mistral、Gimlet Labsを比べ、海外AIスタートアップがモデル以外のどこで価値を作っているのかを整理します。",
+    "url": "https://aiaffects.com/articles/ai-workflow-training-evaluation-layer",
+    "pass": 3
+   },
+   {
+    "quote": "Our Products: AI Training Data - AfterQuery — Explore AfterQuery products for rubric- and verifier-based RL, tool-calling environments, supervised fine-tuning, and preference training.",
+    "url": "https://www.afterquery.com/products",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery Experts - Transform the Future of Technology — Join AfterQuery Experts and earn while sharing your expertise on your own terms. Transform the future of technology with your knowledge.",
+    "url": "https://experts.afterquery.com/apply",
+    "pass": 3
+   },
+   {
+    "quote": "AIデータ企業AfterQuery、創業18カ月で評価額5000億円達成 | Forbes J... — Sep 28, 2026 · 高校時代からの友人2人が、アイデアもプロダクトもない状態でスタートアップ育成機関「Y Combinator（YC）」に参加してから1年半後、2人が創業したAIデータ企業AfterQuery（アフタークエリ）の評価額は32億ドル（約5130億円）に達した。",
+    "url": "https://forbesjapan.com/articles/detail/103995",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery Experts - Transform the Future of Technology — AfterQuery is a research lab investigating the boundaries of artificial intelligence through novel datasets and experimentation. We believe great AI comes from exceptional, human-generated data. We're backed by top investors, including Y Combinator and Box Group, and support all leading AI labs.",
+    "url": "https://experts.afterquery.com/apply/scientific-researcher-task-author",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery Experts - Transform the Future of Technology — Develop high-quality customer service questions and case studies that challenge AI models on topics such as conflict resolution, product troubleshooting, complaint handling, communication techniques, empathy and de-escalation, policy interpretation, omnichannel support, and more.",
+    "url": "https://experts.afterquery.com/apply/customerservrep",
+    "pass": 3
+   },
+   {
+    "quote": "Expert Data for Frontier AI - AfterQuery — How AfterQuery and Legora built the Benchmark for Agentic Reasoning (BAR): 5,161 cases across 28 practice areas and 11,075 source documents, testing whether agents can complete end-to-end legal work inside Legora’s custom harness.",
+    "url": "https://www.afterquery.com/",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery Experts - Transform the Future of Technology — Develop high-quality manufacturing questions and case studies that challenge AI models on topics such as production planning, quality control, lean manufacturing, process optimization, supply chain management, equipment maintenance, safety protocols, and more.",
+    "url": "https://experts.afterquery.com/apply/manufac",
+    "pass": 3
+   },
+   {
+    "quote": "AI Training Data Research - AfterQuery — Explore AfterQuery research, benchmarks, and expert-curated datasets focused on improving frontier AI model performance.",
+    "url": "https://www.afterquery.com/research",
+    "pass": 3
+   },
+   {
+    "quote": "How AfterQuery uses Contrario to hire across every core function — Nov 4, 2026 · AfterQuery went from three co-founders to thirty employees in twelve months. Here’s how an embedded recruiting partnership scaled with them without compromising the bar.",
+    "url": "https://www.contrario.ai/blogs/case-studies/afterquery",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery Revenue 2026: $100M, $300M Valuation — Nov 10, 2026 · AfterQuery is a Data Labeling Software company based in San Francisco, founded in 2025. AfterQuery's annual revenue was $100M in April 2026 (Forbes). AfterQuery is privately held, so there is no AfterQuery stock to buy. Investors valued it at $300M in its April 2026 Series A, led by Altos Ventures.",
+    "url": "https://getlatka.com/companies/afterquery.com",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery 2026 Company Profile: Valuation, Funding ... — Information on valuation, funding, cap tables, investors, and executives for AfterQuery. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/770029-39",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery ARR, revenue, valuation and headcount (2026) — AfterQuery is an applied research lab curating data solutions to accelerate foundation model development. 54 partner contacts across these firms, emails and LinkedIn are in Investor Contacts for paid members. Nothing tagged yet, items mentioning AfterQuery will show here as the desk publishes them.",
+    "url": "https://ai.lounge.ai/arr/afterquery",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery - 2026 Company Profile, Team, Funding ... - Tracxn — Oct 25, 2026 · AfterQuery has raised $30.5M in funding from Altos Ventures Management, with a current valuation of $300M. The company has 296 active competitors, including 81 funded and 9 that have exited.",
+    "url": "https://tracxn.com/d/companies/afterquery/__vQqry2tXBlSdZidiY72DiDUR6es3MWKnwSarCLj2EG8",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery revenue, valuation & funding | Sacra — Before the Series A, AfterQuery raised a $500K pre-seed round. The company is a Y Combinator W25 graduate, placing its founding and initial commercial launch in early 2025. Total disclosed funding across all rounds is approximately $30.5M.",
+    "url": "https://sacra.com/c/afterquery/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "AfterQuery (YC W25) In-Depth Analysis: A YC Startup ... **AfterQuery** is a startup born out of Y Combinator's Winter 2025 batch that provides the \"high-quality human-generated data\" essential for improving AI model performance.",
+    "url": "https://note.com/takuya_t/n/n8b871833be85?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "創業からわずか5カ月で評価額32億ドルへ——22歳起業家のAfterQuery、YC... Sep 4, 2026 · 医師や弁護士の\"判断\"をAIに教え込む。 AIモデル・エージェントの学習データを手がけるAfterQueryが、Y Combinator史上最速でユニコーン企業となった。 詳細 AfterQueryは専門家を雇い、正解ではなく「最高の実務家の判断や推論パターン」を教師データ化する企業。",
+    "url": "https://note.com/tyomu_it_fin/n/n38ca7738ed0a",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery (YC W25) 徹底分析：高品質データでAIの限界に挑むYC発ス... May 18, 2025 · **AfterQuery（アフタークエリ）は、2025年冬のY Combinatorを経て誕生した、AIモデルの性能向上に不可欠な「高品質な人間生成データ」を提供するスタートアップです。",
+    "url": "https://note.com/takuya_t/n/n8b871833be85",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery (YC W25) 철저 분석: 고품질 데이터로 AI의 한계에 도전하... **AfterQuery (애프터쿼리)**는 2025년 겨울 Y Combinator를 거쳐 탄생한, AI 모델의 성능 향상에 필수적인 '고품질 인간 생성 데이터'를 제공하는 스타트업입니다.",
+    "url": "https://note.com/takuya_t/n/n8b871833be85?hl=ko",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "AfterQuery (YC W25) In-Depth Analysis: A YC Startup Challenging AI Limits with High-Quality Data｜冨永拓也 / 株式会社Leach CEO",
+    "url": "https://note.com/takuya_t/n/n8b871833be85?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery (YC W25) In-Depth Analysis: A YC Startup Challenging AI Limits with High-Quality Data",
+    "url": "https://note.com/takuya_t/n/n8b871833be85?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "is a startup born out of Y Combinator's Winter 2025 batch that provides the \"high-quality human-generated data\" essential for improving AI model performance. Its primary users are companies and research institutions developing and operating large language models (LLMs) and AI agents (such as AI developers in specialized fields like finance, law, and medicine), and",
+    "url": "https://note.com/takuya_t/n/n8b871833be85?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery comes into play when you \"want to push model performance that extra bit further.\" Specifically, when you want to automate specialized tasks that existing general-purpose AI models cannot handle, or when you face a lack of model accuracy, AfterQuery solves the problem by providing datasets based on human expertise.",
+    "url": "https://note.com/takuya_t/n/n8b871833be85?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The outcome AfterQuery delivers is that \"",
+    "url": "https://note.com/takuya_t/n/n8b871833be85?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AI models become capable of handling advanced tasks they previously failed at.\" For example, according to research by the AfterQuery team, in financial tasks simulating the analytical work of hedge funds and investment banks, traditional LLMs failed about 60% of the time, but model performance improved significantly after fine-tuning with high-quality additional training data. This",
+    "url": "https://note.com/takuya_t/n/n8b871833be85?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"moment when you can do what you couldn't before\" is the Magic Moment, and it can be said to be the magical moment where AfterQuery's value is demonstrated.",
+    "url": "https://note.com/takuya_t/n/n8b871833be85?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "So why has a service like AfterQuery appeared now? The background lies in the",
+    "url": "https://note.com/takuya_t/n/n8b871833be85?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "創業からわずか5カ月で評価額32億ドルへ——22歳起業家のAfterQuery、YC史上最速のユニコーンに｜ちょむすけ（AI×金融ニュース）",
+    "url": "https://note.com/tyomu_it_fin/n/n38ca7738ed0a",
+    "pass": 3
+   },
+   {
+    "quote": "創業からわずか5カ月で評価額32億ドルへ——22歳起業家のAfterQuery、YC史上最速のユニコーンに",
+    "url": "https://note.com/tyomu_it_fin/n/n38ca7738ed0a",
+    "pass": 3
+   },
+   {
+    "quote": "医師や弁護士の\"判断\"をAIに教え込む。AIモデル・エージェントの学習データを手がけるAfterQueryが、Y Combinator史上最速でユニコーン企業となった。",
+    "url": "https://note.com/tyomu_it_fin/n/n38ca7738ed0a",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQueryは専門家を雇い、正解ではなく「最高の実務家の判断や推論パターン」を教師データ化する企業。2025年冬のYCコホート出身で、創業者は22歳と23歳。2026年4月のシリーズA（3000万ドル、評価額3億ドル）からわずか5カ月で評価額32億ドルへ急伸した。ARRは既に1億ドルに達し、Nvidia、Legora、Motif Technologiesなどを顧客に持つ。",
+    "url": "https://note.com/tyomu_it_fin/n/n38ca7738ed0a",
+    "pass": 3
+   },
+   {
+    "quote": "YCパートナーのグスタフ・アルストロマー氏は「YC史上、創業からユニコーンまで最も速い」と評した。AIエージェントの実運用拡大に伴い、専門家の判断をどう学習データ化するかという課題への投資は今後も加速しそうだ。",
+    "url": "https://note.com/tyomu_it_fin/n/n38ca7738ed0a",
+    "pass": 3
+   },
+   {
+    "quote": "https://techcrunch.com/2026/09/01/afterquery-reportedly-becomes-y-combinators-fastest-ever-unicorn-now-valued-at-3-2b/",
+    "url": "https://note.com/tyomu_it_fin/n/n38ca7738ed0a",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery (YC W25) 徹底分析：高品質データでAIの限界に挑むYC発スタートアップ｜冨永拓也 / 株式会社Leach CEO",
+    "url": "https://note.com/takuya_t/n/n8b871833be85",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery (YC W25) 徹底分析：高品質データでAIの限界に挑むYC発スタートアップ",
+    "url": "https://note.com/takuya_t/n/n8b871833be85",
+    "pass": 3
+   },
+   {
+    "quote": "**AfterQuery（アフタークエリ）",
+    "url": "https://note.com/takuya_t/n/n8b871833be85",
+    "pass": 3
+   },
+   {
+    "quote": "は、2025年冬のY Combinatorを経て誕生した、AIモデルの性能向上に不可欠な「高品質な人間生成データ」を提供するスタートアップです。大規模言語モデル（LLM）やAIエージェントを開発・運用する企業や研究機関（金融・法律・医療など各専門分野のAI開発者）が主なユーザーであり、",
+    "url": "https://note.com/takuya_t/n/n8b871833be85",
+    "pass": 3
+   },
+   {
+    "quote": "「モデルの性能をあと一押し向上させたい」**という場面でAfterQueryの出番があります。具体的には、既存の汎用AIモデルでは対応しきれない専門的なタスクを自動化したいときや、モデルの精度不足に直面したときに、AfterQueryが人間の専門知識に基づくデータセットを提供し問題を解決します。",
+    "url": "https://note.com/takuya_t/n/n8b871833be85",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQueryがもたらすアウトカム（成果）は、**「AIモデルがそれまで失敗していた高度な業務をこなせるようになる」",
+    "url": "https://note.com/takuya_t/n/n8b871833be85",
+    "pass": 3
+   },
+   {
+    "quote": "ことです。例えば、AfterQueryチームの研究によれば、ヘッジファンドや投資銀行の分析業務を模した金融分野のタスクでは、従来のLLMは約60%の確率で失敗していましたが、高品質な追加学習データで微調整（fine-tuning）することでモデル性能が大幅に向上しました。このように",
+    "url": "https://note.com/takuya_t/n/n8b871833be85",
+    "pass": 3
+   },
+   {
+    "quote": "「できなかったことができるようになる瞬間」**こそがMagic Momentであり、AfterQueryの価値が発揮される魔法の瞬間と言えます。",
+    "url": "https://note.com/takuya_t/n/n8b871833be85",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery (YC W25) 철저 분석: 고품질 데이터로 AI의 한계에 도전하는 YC 출신 스타트업｜冨永拓也 / 株式会社Leach CEO",
+    "url": "https://note.com/takuya_t/n/n8b871833be85?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery (YC W25) 철저 분석: 고품질 데이터로 AI의 한계에 도전하는 YC 출신 스타트업",
+    "url": "https://note.com/takuya_t/n/n8b871833be85?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "**AfterQuery(애프터쿼리)**",
+    "url": "https://note.com/takuya_t/n/n8b871833be85?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "는 2025년 겨울 Y Combinator를 거쳐 탄생한, AI 모델의 성능 향상에 필수적인 '고품질 인간 생성 데이터'를 제공하는 스타트업입니다. 대규모 언어 모델(LLM)이나 AI 에이전트를 개발 및 운영하는 기업과 연구 기관(금융, 법률, 의료 등 각 전문 분야의 AI 개발자)이 주요 사용자이며,",
+    "url": "https://note.com/takuya_t/n/n8b871833be85?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "'모델의 성능을 한 단계 더 끌어올리고 싶다'**는 상황에서 AfterQuery가 활약합니다. 구체적으로는 기존의 범용 AI 모델로는 대응하기 어려운 전문적인 작업을 자동화하고 싶을 때나, 모델의 정확도 부족에 직면했을 때 AfterQuery가 인간의 전문 지식에 기반한 데이터셋을 제공하여 문제를 해결합니다.",
+    "url": "https://note.com/takuya_t/n/n8b871833be85?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery가 가져오는 결과물(성과)은",
+    "url": "https://note.com/takuya_t/n/n8b871833be85?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "'AI 모델이 이전에는 실패했던 고도의 업무를 수행할 수 있게 되는 것'입니다. 예를 들어, AfterQuery 팀의 연구에 따르면 헤지펀드나 투자은행의 분석 업무를 모방한 금융 분야 작업에서 기존 LLM은 약 60%의 확률로 실패했지만, 고품질 추가 학습 데이터로 미세 조정(fine-tuning)함으로써 모델 성능이 크게 향상되었습니다. 이처럼",
+    "url": "https://note.com/takuya_t/n/n8b871833be85?hl=ko",
+    "pass": 3
+   },
+   {
+    "quote": "'할 수 없었던 것을 할 수 있게 되는 순간'**이야말로 매직 모먼트(Magic Moment)이며, AfterQuery의 가치가 발휘되는 마법 같은 순간이라고 할 수 있습니다.",
+    "url": "https://note.com/takuya_t/n/n8b871833be85?hl=ko",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "AfterQuery (@AfterQuery) / X The best operators at @AfterQuery chose us over Wall Street, and we’re hiring more of them. They’re business or CS majors who left Goldman, JPMorgan, and Jane Street because they believe this is the most consequential work they could be doing right now.",
+    "url": "https://x.com/AfterQuery",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery on X: \"Not all coding data is created equal. Using ... Not all coding data is created equal. Using only 500 tasks from @AfterQuery 's SWE agent dataset, our internal post-training team was able to improve Qwen3.8-27B-Medium by 11.3 points in only 15 steps of GRPO. Read more about our training experiment in the blog post linked in the comments.",
+    "url": "https://x.com/AfterQuery/status/2108314046365905073",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery (@AfterQuery) on X Get in touch here to access our off-the-shelf Terminal-Bench, SWE agent, and agentic post-training datasets, or reach out to us directly at research@afterquery.com.",
+    "url": "https://x.com/AfterQuery/status/2039006369647673349",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery on X: \"Kimi K3 ranks #1 on @AfterQuery's ... Kimi K3 ranks #1 on @AfterQuery's SpreadsheetBench 2, surpassing Claude Fable 5. An open weight model now outperforms all closed-sourced models. Read more in the Kimi K3 blog and SpreadsheetBench 2 paper linked below. Congrats to the @kimi_moonshot team on the incredible model!",
+    "url": "https://x.com/AfterQuery/status/2078236494326817017",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery on X: \"Not all coding data is created equal. Using ... Oct 8, 2026 · Not all coding data is created equal. Using only 500 tasks from @AfterQuery 's SWE agent dataset, our internal post-training team was able to improve Qwen3.8-27B-Medium by 11.3 points in only 15 steps of GRPO. Read more about our training experiment in the blog post linked in the comments.",
+    "url": "https://x.com/AfterQuery/status/2108314046365905073",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "AfterQuery - LinkedIn Serving every frontier AI lab. | AfterQuery is an applied research lab curating data solutions to accelerate foundation model development.",
+    "url": "https://www.linkedin.com/company/afterquery/",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery Experts - LinkedIn AfterQuery Experts, a platform by AfterQuery (backed by Y Combinator and BoxGroup) connects over 50,000 experts to remote, flexible data projects with frontier AI labs.",
+    "url": "https://www.linkedin.com/company/afterquery-experts",
+    "pass": 3
+   },
+   {
+    "quote": "Process & Chemical Plant Engineer at AfterQuery Experts ... Nov 12, 2026 · AfterQuery is an applied research lab. We're looking for process and chemical plant engineers who work with real plant and pilot data: the plant and pilot data you reconcile against design, from column, reactor, membrane and utility performance to guarantee tests.",
+    "url": "https://ca.linkedin.com/jobs/view/process-chemical-plant-engineer-at-afterquery-experts-4488253973",
+    "pass": 3
+   },
+   {
+    "quote": "Spencer Mateega - Co-Founder, CEO at AfterQuery | LinkedInRaymond Kong - AfterQuery | LinkedInAlec Zhou - Founding Talent @ AfterQuery | LinkedInAfterquery Jobs in United States (1,000+ Open Roles) | LinkedIn Co-Founder, CEO at AfterQuery · Experience: AfterQuery · Education: The Wharton School · Location: San Francisco Bay Area · 500+ connections on LinkedIn. AfterQuery · Experience: AfterQuery ·",
+    "url": "https://www.linkedin.com/in/spencermateega",
+    "pass": 3
+   },
+   {
+    "quote": "Spencer Mateega - Co-Founder, CEO at AfterQuery | LinkedInThis 23 year-old’s new AI data company has already hit a $100 ...加藤貞顕 - WikipediaAfterQuery Org Chart + Executive Team - The Official BoardWho We Are - AfterQuery Experts Help Center Co-Founder, CEO at AfterQuery · Experience: AfterQuery · Education: The Wharton School · Location: San Francisco Bay Area · 500+ connections on LinkedIn. Apr 9",
+    "url": "https://www.linkedin.com/in/spencermateega",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "AfterQuery Experts - Facebook Jun 8, 2026 · AfterQuery Experts. 8 followers. Share your domain expertise to directly contribute to pushing the boundaries of AI capabilities.",
+    "url": "https://www.facebook.com/afterquery/",
+    "pass": 3
+   },
+   {
+    "quote": "AfterQuery Experts | San Francisco CA - Facebook From domain-specific expert datasets to granular grading rubrics that capture how professionals actually think, AfterQuery is redefining what high-signal AI training data looks like — profession by profession.",
+    "url": "https://www.facebook.com/p/AfterQuery-Experts-61589797671046/",
+    "pass": 3
+   },
+   {
+    "quote": "AFTERQUERY FREELANCERS HUB - Facebook AFTERQUERY FREELANCERS HUB 🚀 Welcome to AFTERQUERY FREELANCERS HUB! This community is dedicated to freelancers, remote workers, AI taskers, and online earners looking to connect, learn, and grow toge",
+    "url": "https://www.facebook.com/groups/3228135050728583/",
+    "pass": 3
+   },
+   {
+    "quote": "The bottleneck to better AI isn’t compute. It’s knowledge ... May 11, 2026 · From domain-specific expert datasets to granular grading rubrics that capture how professionals actually think, AfterQuery is redefining what high-signal AI training data looks like — profession by profession.",
+    "url": "https://www.facebook.com/61589797671046/videos/915110878212182/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.afterquery.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afterquery.com/data-partnerships",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afterquery.com/blog/building-a-frontier-legal-evaluation-in-partnership-with-legora",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afterquery.com/blog/post-training-nemotron-on-credit-workflows-in-partnership-with-hebbia",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afterquery.com/solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afterquery.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afterquery.com/blog/solving-the-last-mile-problem-in-partnership-with-the-raine-group",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.afterquery.com/images/data-partnerships/industries-office-hd.webp?dpl=dpl_9DmKJ3BcpfUqdQCQfczG6sQ7RaW6",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.afterquery.com/_next/image?url=%2Fimages%2Fresearch%2Fbuilding-a-frontier-legal-evaluation-in-partnership-with-legora-cover6.jpg&w=3840&q=90&dpl=dpl_9DmKJ3BcpfUqdQCQfczG6sQ7RaW6",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.afterquery.com/_next/image?url=%2Fimages%2Fresearch%2Fpost-training-nemotron-on-credit-workflows-in-partnership-with-hebbia-green-wide.jpg&w=3840&q=90&dpl=dpl_9DmKJ3BcpfUqdQCQfczG6sQ7RaW6",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.afterquery.com/_next/image?url=%2Fimages%2Fresearch%2Fbuilding-a-frontier-legal-evaluation-in-partnership-with-legora-thumb.jpg&w=3840&q=90&dpl=dpl_9DmKJ3BcpfUqdQCQfczG6sQ7RaW6",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.afterquery.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://forbesjapan.com/articles/detail/103995",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mezha.net/jp/news/388c0bd7_afterquery_may_become/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aiaffects.com/articles/ai-workflow-training-evaluation-layer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://taimen-eigyo.com/words/so-dairiten/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afterquery.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://experts.afterquery.com/apply",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.afterquery.com/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://forbesjapan.com/articles/detail/103995",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://experts.afterquery.com/apply/customerservrep",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.afterquery.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://experts.afterquery.com/apply/manufac",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.afterquery.com/research",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ibm.com/partnerplus",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://getlatka.com/companies/afterquery.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/770029-39",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ai.lounge.ai/arr/afterquery",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/afterquery/__vQqry2tXBlSdZidiY72DiDUR6es3MWKnwSarCLj2EG8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/takuya_t/n/n8b871833be85?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tyomu_it_fin/n/n38ca7738ed0a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/takuya_t/n/n8b871833be85",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/takuya_t/n/n8b871833be85?hl=ko",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/AfterQuery",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AfterQuery/status/2108314046365905073",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AfterQuery/status/2039006369647673349",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AfterQuery/status/2078236494326817017",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/afterquery/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/afterquery-experts",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/jobs/view/process-chemical-plant-engineer-at-afterquery-experts-4488253973",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/spencermateega",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/afterquery/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/AfterQuery-Experts-61589797671046/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/3228135050728583/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61589797671046/videos/915110878212182/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/tyomu_it_fin/n/n38ca7738ed0a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/in/spencermateega",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AfterQuery",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AfterQuery/status/2108314046365905073",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Afterquery 日本 導入",
+   "results": [
+    "https://www.afterquery.com/",
+    "https://forbesjapan.com/articles/detail/103995",
+    "https://mezha.net/jp/news/388c0bd7_afterquery_may_become/",
+    "https://aiaffects.com/articles/ai-workflow-training-evaluation-layer",
+    "https://www.afterquery.com/products",
+    "https://note.com/takuya_t/n/n8b871833be85",
+    "https://ainiche.net/ja/tools/afterquery"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Afterquery 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://taimen-eigyo.com/words/so-dairiten/",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://www.bgent.net/plus/article/7044",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://chigai-hikaku.com/?p=36920",
+    "https://www.sidebizz.net/blog/agent/general-agency/",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Afterquery Japan",
+   "results": [
+    "https://www.afterquery.com/",
+    "https://experts.afterquery.com/apply",
+    "https://www.afterquery.com/products",
+    "https://forbesjapan.com/articles/detail/103995",
+    "https://experts.afterquery.com/apply/scientific-researcher-task-author",
+    "https://docs.afterquery.com/articles/about/who-we-are",
+    "https://huntscreens.com/ja/products/afterquery"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Afterquery manufacturing customer case study",
+   "results": [
+    "https://experts.afterquery.com/apply/customerservrep",
+    "https://www.afterquery.com/",
+    "https://experts.afterquery.com/apply/manufac",
+    "https://www.afterquery.com/research",
+    "https://www.contrario.ai/blogs/case-studies/afterquery",
+    "https://aws.amazon.com/solutions/case-studies/",
+    "https://www.augury.com/success-stories/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Afterquery white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.ibm.com/partnerplus",
+    "https://partner.vw.com/",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.databricks.com/blog/introducing-new-databricks-partner-program-and-well-architected-framework-isvs-and-data",
+    "https://www.autodesk.com/support/partners"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Afterquery founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/afterquery.com",
+    "https://pitchbook.com/profiles/company/770029-39",
+    "https://ai.lounge.ai/arr/afterquery",
+    "https://tracxn.com/d/companies/afterquery/__vQqry2tXBlSdZidiY72DiDUR6es3MWKnwSarCLj2EG8",
+    "https://sacra.com/c/afterquery/",
+    "https://www.inven.ai/data/companies/afterquery-com",
+    "https://multiples.vc/private-comps/afterquery"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Afterquery",
+   "results": [
+    "https://note.com/takuya_t/n/n8b871833be85?hl=en",
+    "https://note.com/tyomu_it_fin/n/n38ca7738ed0a",
+    "https://note.com/takuya_t/n/n8b871833be85",
+    "https://note.com/takuya_t/n/n8b871833be85?hl=ko",
+    "https://note.com/piftee/n/n45d3508ca6b1?hl=en",
+    "https://note.com/tyomu_it_fin/n/n38ca7738ed0a?hl=en",
+    "https://note.com/suezo178/n/naf1f968863bb?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Afterquery",
+   "results": [
+    "https://x.com/AfterQuery",
+    "https://x.com/AfterQuery/status/2108314046365905073",
+    "https://x.com/AfterQuery/status/2039006369647673349",
+    "https://x.com/AfterQuery/status/2078236494326817017",
+    "https://x.com/AfterQuery/status/2122405316138799587",
+    "https://x.com/AfterQuery/status/2082195353525518714",
+    "https://x.com/AfterQuery/status/2079344486539526618"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Afterquery",
+   "results": [
+    "https://www.linkedin.com/company/afterquery/",
+    "https://www.linkedin.com/company/afterquery-experts",
+    "https://ca.linkedin.com/jobs/view/process-chemical-plant-engineer-at-afterquery-experts-4488253973",
+    "https://www.linkedin.com/in/spencermateega",
+    "https://www.linkedin.com/in/raymondkong03",
+    "https://www.linkedin.com/in/alec-zhou-449b5b215",
+    "https://www.linkedin.com/jobs/afterquery-jobs"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Afterquery",
+   "results": [
+    "https://www.facebook.com/afterquery/",
+    "https://www.facebook.com/p/AfterQuery-Experts-61589797671046/",
+    "https://www.facebook.com/groups/3228135050728583/",
+    "https://www.facebook.com/61589797671046/videos/915110878212182/",
+    "https://www.facebook.com/groups/1312603730223316/",
+    "https://www.facebook.com/igbayilola.waliyullah/posts/general-afterquery-expert-data-annotator25-60hrremotecontractrequired-qualificat/1327848749469527/",
+    "https://www.facebook.com/groups/uhrsworkersworldwide/posts/2512330182529490/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Afterquery note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/tyomu_it_fin/n/n38ca7738ed0a",
+    "https://www.afterquery.com/",
+    "https://www.linkedin.com/in/spencermateega",
+    "https://www.theofficialboard.com/org-chart/afterquery",
+    "https://docs.afterquery.com/articles/about/who-we-are",
+    "https://www.forbes.com/sites/annatong/2026/04/09/this-23-year-olds-new-ai-data-company-has-already-hit-a-100-million-run-rate/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Afterquery X 投稿",
+   "results": [
+    "https://x.com/AfterQuery",
+    "https://www.afterquery.com/",
+    "https://x.com/AfterQuery/status/2108314046365905073",
+    "https://experts.afterquery.com/login",
+    "https://www.instagram.com/afterquery/",
+    "https://docs.afterquery.com/",
+    "https://www.afterquery.com/contact"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部44頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部44頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部44頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部44頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部44頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式7頁／PDF・画像4件／外部44頁・検索12回）"
+ }
+}

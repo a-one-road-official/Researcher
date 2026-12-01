@@ -1,0 +1,1190 @@
+{
+ "name": "Aiprise",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T07:32:37.380041+00:00",
+ "official_url": "https://aiprise.com/",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Seed",
+    "value": "Nov 1, 2022 Demo Demo Demo Demo",
+    "url": "https://www.caplight.com/company/aiprise",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "AiPrise | Global KYB, KYC and AI compliance agents",
+    "url": "https://www.aiprise.com/",
+    "pass": 1
+   },
+   {
+    "quote": "One API, 200+ countries, 500+ registries. Specialized AI agents review the case so your team only sees the hard ones. KYC and AML included, one provider.",
+    "url": "https://www.aiprise.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See AiPrise in action",
+    "url": "https://www.aiprise.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“AiPrise's data coverage and AI agents were the deciding factors for us. They've made our onboarding smoother and compliance decisions more confident at scale.”",
+    "url": "https://www.aiprise.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“AiPrise gives us the eKYC depth and country coverage we need to onboard users in any market we operate in, all through a single integration that scales with us wherever we go next.”",
+    "url": "https://www.aiprise.com/",
+    "pass": 1
+   },
+   {
+    "quote": "All five stages of business verification, from onboarding to monitoring, in a single API and dashboard. KYC and AML screening built in.",
+    "url": "https://www.aiprise.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ONBOARDING & DATA COLLECTION",
+    "url": "https://www.aiprise.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Frictionless onboarding",
+    "url": "https://www.aiprise.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Validation runs during signup, not in your queue. Customers get it right the first time with pre-fill.",
+    "url": "https://www.aiprise.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Compliance edits the onboarding flow from the dashboard. No engineering tickets, no deploys.",
+    "url": "https://www.aiprise.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Enrich each entity with web presence, documents, phone and email signals, and corporate relationships.",
+    "url": "https://www.aiprise.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Scoring drives auto-decisioning, with thresholds tunable per segment, geography, or product line.",
+    "url": "https://www.aiprise.com/",
+    "pass": 1
+   },
+   {
+    "quote": "KYB doesn't end at onboarding.",
+    "url": "https://www.aiprise.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Digital footprint signals: website status, industry changes, domain changes, social activity.",
+    "url": "https://www.aiprise.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Scales without hiring and gets sharper over time.",
+    "url": "https://www.aiprise.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every business profile holds dozens of stories: a one-month-old domain claiming millions in revenue, a website that doesn't match the government filing, an owner with nine unresolved screening hits. Athena reads them all, cross-checks every source, and hands your analyst a recommendation with the reasoning attached.",
+    "url": "https://www.aiprise.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Reviews a business's website for risk signals automatically: prohibited goods, mismatched activity, shell-company tells, connected social media such as LinkedIn and Facebook. Provides up to 250 data points per website.",
+    "url": "https://www.aiprise.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sophisticated fraud passes every individual check: a good fake, a real face, a clean name. Sherlock Agent reads the whole identity the way a fraud analyst would, links sessions and devices across signups, and returns a CLEAN or FRAUD verdict with the evidence attached.",
+    "url": "https://www.aiprise.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Also available as standalone products.",
+    "url": "https://www.aiprise.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bridge makes onboarding and compliance decisions 80% faster at scale, with greater confidence.",
+    "url": "https://www.aiprise.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Conduit cut merchant onboarding from three weeks to under 72 hours, without adding risk.",
+    "url": "https://www.aiprise.com/",
+    "pass": 1
+   },
+   {
+    "quote": "and KYC data providers",
+    "url": "https://www.aiprise.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Approve good businesses",
+    "url": "https://www.aiprise.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Customer success stories | AiPrise",
+    "url": "https://www.aiprise.com/customer-proof",
+    "pass": 1
+   },
+   {
+    "quote": "Grey is a global cross-border payments fintech providing virtual international bank accounts and multi-currency wallets in USD, EUR, and GBP for freelancers, remote workers, and small businesses worldwide. Founded in 2020 by Idorenyin Obong and Femi Aghedo, Grey serves over 2 million users and supports USD payouts across 174 countries with USDC stablecoin rails",
+    "url": "https://www.aiprise.com/customer-proof",
+    "pass": 1
+   },
+   {
+    "quote": "How Bridge scaled global onboarding with AiPrise's Website AI Agent",
+    "url": "https://www.aiprise.com/customer-proof",
+    "pass": 1
+   },
+   {
+    "quote": "Bridge is the world's leading stablecoin infrastructure provider, powering issuance and settlement for major stablecoin companies and banks.",
+    "url": "https://www.aiprise.com/customer-proof",
+    "pass": 1
+   },
+   {
+    "quote": "\"AiPrise helped us cut onboarding time from 3 weeks to 3 minutes, while ensuring compliance with embedded screening and fraud prevention tools, enabling a smooth experience for our customers across Europe and Africa.\"",
+    "url": "https://www.aiprise.com/customer-proof",
+    "pass": 1
+   },
+   {
+    "quote": "\"AiPrise's data coverage and AI agents were the deciding factors for us. They've made our onboarding 80% faster. It is also a very intuitive platform.\"",
+    "url": "https://www.aiprise.com/customer-proof",
+    "pass": 1
+   },
+   {
+    "quote": "\"The businesses we serve are spread across markets where verification works differently in every one. AiPrise gives us one platform that does it properly everywhere.\"",
+    "url": "https://www.aiprise.com/customer-proof",
+    "pass": 1
+   },
+   {
+    "quote": "\"AiPrise truly understands our business and customer needs. Their platform is easy to use, reliable, and has improved our verification rates.\"",
+    "url": "https://www.aiprise.com/customer-proof",
+    "pass": 1
+   },
+   {
+    "quote": "\"AiPrise gives us the eKYC depth and country coverage we need to onboard users in any market we operate in, all through a single integration that scales with us wherever we go next.\"",
+    "url": "https://www.aiprise.com/customer-proof",
+    "pass": 1
+   },
+   {
+    "quote": "\"Verification is essential to operating a trusted global payments network. AiPrise gives our teams a more simplified and comprehensive way to verify information while maintaining consistent standards across markets.\"",
+    "url": "https://www.aiprise.com/customer-proof",
+    "pass": 1
+   },
+   {
+    "quote": "\"AiPrise is more than just a vendor, they're a true partner in our compliance journey.\"",
+    "url": "https://www.aiprise.com/customer-proof",
+    "pass": 1
+   },
+   {
+    "quote": "\"A supply chain has a lot of parties in it, and financing it means trusting all of them. AiPrise verifies the businesses and the people behind them in one place.\"",
+    "url": "https://www.aiprise.com/customer-proof",
+    "pass": 1
+   },
+   {
+    "quote": "\"AiPrise has become a core part of Conduit's compliance infrastructure powering faster growth, cleaner data, and a smoother experience for customers worldwide.\"",
+    "url": "https://www.aiprise.com/customer-proof",
+    "pass": 1
+   },
+   {
+    "quote": "\"AiPrise's technology is simple and works efficiently, but the biggest win for us is their customer service and interest in solving our problems as fast as we need them.\"",
+    "url": "https://www.aiprise.com/customer-proof",
+    "pass": 1
+   },
+   {
+    "quote": "\"We have used AiPrise since day one for our KYC validation solution, and we later migrated our KYB process to AiPrise as well because we were very satisfied with the solution.\"",
+    "url": "https://www.aiprise.com/customer-proof",
+    "pass": 1
+   },
+   {
+    "quote": "\"What stood out the most about AiPrise was the combination of flexible technology, full coverage, and responsive support. The platform adapted to our workflow and gave us the speed we needed to scale without compromising security.\"",
+    "url": "https://www.aiprise.com/customer-proof",
+    "pass": 1
+   },
+   {
+    "quote": "your compliance program.",
+    "url": "https://www.aiprise.com/customer-proof",
+    "pass": 1
+   },
+   {
+    "quote": "Compliance for payment companies | AiPrise",
+    "url": "https://www.aiprise.com/industries/payments",
+    "pass": 1
+   },
+   {
+    "quote": "Approve merchants in seconds.",
+    "url": "https://www.aiprise.com/industries/payments",
+    "pass": 1
+   },
+   {
+    "quote": "Know exactly who you approved.",
+    "url": "https://www.aiprise.com/industries/payments",
+    "pass": 1
+   },
+   {
+    "quote": "AiPrise verifies merchants and their owners from the details you already collect, confirms from their web presence that the business is real and sells what it says it sells, and watches every merchant for drift after approval. From a sole proprietor with no website to a multinational with subsidiaries in twenty countries, on one platform.",
+    "url": "https://www.aiprise.com/industries/payments",
+    "pass": 1
+   },
+   {
+    "quote": "See AiPrise in action",
+    "url": "https://www.aiprise.com/industries/payments",
+    "pass": 1
+   },
+   {
+    "quote": "Merchant onboarding is a race and a risk at the same time.",
+    "url": "https://www.aiprise.com/industries/payments",
+    "pass": 1
+   },
+   {
+    "quote": "A clean application, a plausible website and a prohibited business behind both. Transaction laundering does not show up in registry data. It shows up in what the merchant actually sells.",
+    "url": "https://www.aiprise.com/industries/payments",
+    "pass": 1
+   },
+   {
+    "quote": "Bust-out merchants, fake sole proprietors and account takeovers skew toward the smallest applicants, who also have the least data to check.",
+    "url": "https://www.aiprise.com/industries/payments",
+    "pass": 1
+   },
+   {
+    "quote": "Restaurants, trades and local services have a digital presence on maps, reviews and social pages and no URL. Website-based checks return nothing on the fastest-growing part of your pipeline.",
+    "url": "https://www.aiprise.com/industries/payments",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise merchants arrive with layered ownership, entities in several jurisdictions and documents in five languages. Untangling who actually owns the account takes weeks of analyst time.",
+    "url": "https://www.aiprise.com/industries/payments",
+    "pass": 1
+   },
+   {
+    "quote": "The merchant who changed after you approved them",
+    "url": "https://www.aiprise.com/industries/payments",
+    "pass": 1
+   },
+   {
+    "quote": "A new owner, a new product line, a rating that collapsed, a domain that moved. Approval is a snapshot, and the portfolio drifts away from it every day.",
+    "url": "https://www.aiprise.com/industries/payments",
+    "pass": 1
+   },
+   {
+    "quote": "Onboarding merchants inside their own product",
+    "url": "https://www.aiprise.com/industries/payments",
+    "pass": 1
+   },
+   {
+    "quote": "and what happens after approval",
+    "url": "https://www.aiprise.com/industries/payments",
+    "pass": 1
+   },
+   {
+    "quote": "Registry data confirms a business exists. It does not tell you what the business does. Athena finds a merchant's digital presence from its name and location, works out what it actually sells, and checks that against the application.",
+    "url": "https://www.aiprise.com/industries/payments",
+    "pass": 1
+   },
+   {
+    "quote": "finds web, maps, review and social presence from name and location alone, including merchants with no website, and",
+    "url": "https://www.aiprise.com/industries/payments",
+    "pass": 1
+   },
+   {
+    "quote": "Detects prohibited categories, scam site patterns and high-risk addresses",
+    "url": "https://www.aiprise.com/industries/payments",
+    "pass": 1
+   },
+   {
+    "quote": "Every merchant, from a sole proprietor to a multinational",
+    "url": "https://www.aiprise.com/industries/payments",
+    "pass": 1
+   },
+   {
+    "quote": "A small merchant abandons when asked for paperwork. A large one arrives with more structure than any analyst can untangle by hand. AiPrise handles both on the same platform.",
+    "url": "https://www.aiprise.com/industries/payments",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise merchants:",
+    "url": "https://www.aiprise.com/industries/payments",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Every business profile holds dozens of stories: a one-month-old domain claiming millions in revenue, a website that doesn't match the government filing, an owner with nine unresolved screening hits. Athena reads them all, cross-checks every source, and hands your analyst a recommendation with the reasoning attached.",
+    "url": "https://www.aiprise.com/",
+    "pass": 1
+   },
+   {
+    "quote": "VelaFi · Global Head of Revenue",
+    "url": "https://www.aiprise.com/customer-proof",
+    "pass": 1
+   },
+   {
+    "quote": "\"AiPrise has become a core part of Conduit's compliance infrastructure powering faster growth, cleaner data, and a smoother experience for customers worldwide.\"",
+    "url": "https://www.aiprise.com/customer-proof",
+    "pass": 1
+   },
+   {
+    "quote": "Restaurants, trades and local services have a digital presence on maps, reviews and social pages and no URL. Website-based checks return nothing on the fastest-growing part of your pipeline.",
+    "url": "https://www.aiprise.com/industries/payments",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise merchants arrive with layered ownership, entities in several jurisdictions and documents in five languages. Untangling who actually owns the account takes weeks of analyst time.",
+    "url": "https://www.aiprise.com/industries/payments",
+    "pass": 1
+   },
+   {
+    "quote": "A small merchant abandons when asked for paperwork. A large one arrives with more structure than any analyst can untangle by hand. AiPrise handles both on the same platform.",
+    "url": "https://www.aiprise.com/industries/payments",
+    "pass": 1
+   },
+   {
+    "quote": "Thin-file customers, recent immigrants and anyone with a new address fail database matching that was built for someone else. Every failed match is an acquisition cost with nothing to show for it.",
+    "url": "https://www.aiprise.com/industries/neobanks",
+    "pass": 1
+   },
+   {
+    "quote": "“AiPrise has become a core part of Conduit’s compliance infrastructure powering faster growth,",
+    "url": "https://www.aiprise.com/industries/financial-institutions",
+    "pass": 1
+   },
+   {
+    "quote": "The guarantor is usually the founder, but the person who matters for risk is often someone the application never listed. Verifying only the names you were given misses them.",
+    "url": "https://www.aiprise.com/industries/lending",
+    "pass": 1
+   },
+   {
+    "quote": "SMB lenders and revenue-based financing",
+    "url": "https://www.aiprise.com/industries/lending",
+    "pass": 1
+   },
+   {
+    "quote": "401(k) for eligible US employees.",
+    "url": "https://www.aiprise.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "AiPrise, a Y Combinator-backed startup used by Fortune 500 Enterprises, Closes $12.5M Led by Headline to Simplify Global Compliance",
+    "url": "https://www.prnewswire.com/news-releases/aiprise-a-y-combinator-backed-startup-used-by-fortune-500-enterprises-closes-12-5m-led-by-headline-to-simplify-global-compliance-302577329.html",
+    "pass": 3
+   },
+   {
+    "quote": ": Scaling from 39 employees to support engineering, sales, and compliance expertise, targeting a 50-100% headcount increase in the next 12-18 months.",
+    "url": "https://www.techcompanynews.com/aiprise-raises-12-5m-in-series-a-funding-led-by-headline/",
+    "pass": 3
+   },
+   {
+    "quote": ": From $0 at launch in 2022 to $5.9 million in annual recurring revenue (ARR) by June 2024, implying a trajectory toward $7-8 million in 2025 absent the raise.",
+    "url": "https://www.techcompanynews.com/aiprise-raises-12-5m-in-series-a-funding-led-by-headline/",
+    "pass": 3
+   },
+   {
+    "quote": ": Over 150 enterprise clients, including six publicly traded companies and Fortune 500 names. Standouts: Nium (cross-border payments), dLocal (emerging markets processing), Meta (global ops), PingPong (e-commerce payouts), Grey (fintech banking), and Bridge (stablecoin infrastructure).",
+    "url": "https://www.techcompanynews.com/aiprise-raises-12-5m-in-series-a-funding-led-by-headline/",
+    "pass": 3
+   },
+   {
+    "quote": ": 39 employees across engineering, product, and sales; based in San Francisco with a remote-friendly model.",
+    "url": "https://www.techcompanynews.com/aiprise-raises-12-5m-in-series-a-funding-led-by-headline/",
+    "pass": 3
+   },
+   {
+    "quote": "The raise catapults AiPrise into hyper-growth mode, enabling deeper AI embeddings (e.g., real-time fraud scoring via device/email intelligence) and fallback provider networks for 99.9% uptime. In a market where 70% of firms cite compliance as a scaling barrier, AiPrise’s unified dashboard could capture 1-2% share ($300-600 million opportunity) by 2030.",
+    "url": "https://www.techcompanynews.com/aiprise-raises-12-5m-in-series-a-funding-led-by-headline/",
+    "pass": 3
+   },
+   {
+    "quote": "AiPrise Revenue 2024: $5.9M Est.",
+    "url": "https://getlatka.com/companies/aiprise.com",
+    "pass": 3
+   },
+   {
+    "quote": "AiPrise has not published its revenue. GetLatka estimates it at about $5.9M a year (June 2024).",
+    "url": "https://getlatka.com/companies/aiprise.com",
+    "pass": 3
+   },
+   {
+    "quote": "AiPrise CEO, founders & employees",
+    "url": "https://getlatka.com/companies/aiprise.com",
+    "pass": 3
+   },
+   {
+    "quote": "Chaitanya Sarda founded AiPrise in 2022 and runs it as CEO. AiPrise had 14–39 employees (June 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/aiprise.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is AiPrise's revenue?",
+    "url": "https://getlatka.com/companies/aiprise.com",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates AiPrise's revenue at about",
+    "url": "https://getlatka.com/companies/aiprise.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does AiPrise have?",
+    "url": "https://getlatka.com/companies/aiprise.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/aiprise.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/aiprise.com",
+    "pass": 3
+   },
+   {
+    "quote": "Will AiPrise IPO soon?",
+    "url": "https://www.caplight.com/company/aiprise",
+    "pass": 3
+   },
+   {
+    "quote": "No public IPO plans have been announced for AiPrise.",
+    "url": "https://www.caplight.com/company/aiprise",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Enrich each entity with web presence, documents, phone and email signals, and corporate relationships.",
+    "url": "https://www.aiprise.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fraud network detection links merchants that share a favicon, email, phone or template",
+    "url": "https://www.aiprise.com/industries/payments",
+    "pass": 1
+   },
+   {
+    "quote": "Webhook, email or chat, with a full audit trail on every change",
+    "url": "https://www.aiprise.com/industries/cross-border-payments",
+    "pass": 1
+   },
+   {
+    "quote": "Slack, email or webhook, with reliable counts for audits and bank reporting",
+    "url": "https://www.aiprise.com/industries/neobanks",
+    "pass": 1
+   },
+   {
+    "quote": "Webhook, email or straight into your case management system",
+    "url": "https://www.aiprise.com/industries/financial-institutions",
+    "pass": 1
+   },
+   {
+    "quote": "AiPrise verifies businesses and individuals from as little as a name, address, phone and email, catches fraud before money moves, and scales to the long tail of sole proprietors and small shops that traditional KYB was never built for. In 200+ countries.",
+    "url": "https://www.aiprise.com/industries/marketplaces",
+    "pass": 1
+   },
+   {
+    "quote": "Banned once, back tomorrow with a different email and a borrowed ID. Account-level checks cannot see the pattern.",
+    "url": "https://www.aiprise.com/industries/marketplaces",
+    "pass": 1
+   },
+   {
+    "quote": "Start from what you already collect at signup. From a name, address, phone and email, AiPrise matches the business to a registry, finds its web presence, checks phone, email and IP risk, and returns a decision.",
+    "url": "https://www.aiprise.com/industries/marketplaces",
+    "pass": 1
+   },
+   {
+    "quote": "Phone, email and IP risk signals on every applicant",
+    "url": "https://www.aiprise.com/industries/marketplaces",
+    "pass": 1
+   },
+   {
+    "quote": "Put the check where the money is. AiPrise runs at signup, at first payout, at a dollar threshold, or all three, and connects the dots across accounts so the same bad actor cannot come back with a new email.",
+    "url": "https://www.aiprise.com/industries/marketplaces",
+    "pass": 1
+   },
+   {
+    "quote": "Business match, tax ID validation and phone, email and address verification from signup data",
+    "url": "https://www.aiprise.com/industries/marketplaces",
+    "pass": 1
+   },
+   {
+    "quote": "The raise catapults AiPrise into hyper-growth mode, enabling deeper AI embeddings (e.g., real-time fraud scoring via device/email intelligence) and fallback provider networks for 99.9% uptime. In a market where 70% of firms cite compliance as a scaling barrier, AiPrise’s unified dashboard could capture 1-2% share ($300-600 million opportunity) by 2030.",
+    "url": "https://www.techcompanynews.com/aiprise-raises-12-5m-in-series-a-funding-led-by-headline/",
+    "pass": 3
+   },
+   {
+    "quote": "Please email us your feedback and news tips at hello(at)techcompanynews.com",
+    "url": "https://www.techcompanynews.com/aiprise-raises-12-5m-in-series-a-funding-led-by-headline/",
+    "pass": 3
+   },
+   {
+    "quote": "For institutional investors. Book with your work email.",
+    "url": "https://www.caplight.com/company/aiprise",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by the platforms that put merchants in business",
+    "url": "https://www.aiprise.com/industries/payments",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the platforms moving money between businesses across borders",
+    "url": "https://www.aiprise.com/industries/cross-border-payments",
+    "pass": 1
+   },
+   {
+    "quote": "Remittance operators and agent networks",
+    "url": "https://www.aiprise.com/industries/cross-border-payments",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the neobanks building for the next billion customers",
+    "url": "https://www.aiprise.com/industries/neobanks",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by institutions that hold their vendors to a higher standard",
+    "url": "https://www.aiprise.com/industries/financial-institutions",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the teams building the next generation of money movement",
+    "url": "https://www.aiprise.com/industries/stablecoins-crypto",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the lenders who approve faster and lose less",
+    "url": "https://www.aiprise.com/industries/lending",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the marketplaces onboarding the long tail of sellers",
+    "url": "https://www.aiprise.com/industries/marketplaces",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the platforms where millions of people trade",
+    "url": "https://www.aiprise.com/industries/trading-platforms",
+    "pass": 1
+   },
+   {
+    "quote": "AiPrise, a Y Combinator-backed startup used by Fortune 500 Enterprises, Closes $12.5M Led by Headline to Simplify Global Compliance",
+    "url": "https://www.prnewswire.com/news-releases/aiprise-a-y-combinator-backed-startup-used-by-fortune-500-enterprises-closes-12-5m-led-by-headline-to-simplify-global-compliance-302577329.html",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Onboarding SDK with your branding",
+    "url": "https://www.aiprise.com/industries/stablecoins-crypto",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AiPrise - LinkedIn — AiPrise - LinkedIn LinkedIn https://www.linkedin.com > aiprise",
+    "url": "https://www.linkedin.com/company/aiprise",
+    "pass": 3
+   },
+   {
+    "quote": "AiPrise , a Y Combinator-backed startup used by Fortune 500 ... — AiPrise , a Y Combinator-backed startup used by Fortune 500 ... PR Newswire https://www.prnewswire.com > aiprise...",
+    "url": "https://www.prnewswire.com/news-releases/aiprise-a-y-combinator-backed-startup-used-by-fortune-500-enterprises-closes-12-5m-led-by-headline-to-simplify-global-compliance-302577329.html",
+    "pass": 3
+   },
+   {
+    "quote": "Account - AiPrise — Account - AiPrise AiPrise https://docs.aiprise.com > account",
+    "url": "https://docs.aiprise.com/docs/account",
+    "pass": 3
+   },
+   {
+    "quote": "AiPrise Reviews November 2026: Details, Pricing, & Features — AiPrise Reviews November 2026: Details, Pricing, & Features G2 https://www.g2.com > aiprise > reviews",
+    "url": "https://www.g2.com/products/aiprise/reviews",
+    "pass": 3
+   },
+   {
+    "quote": "A new space. A bigger vision. A stronger future. The AiPrise ... — A new space. A bigger vision. A stronger future. The AiPrise ... Instagram https://www.instagram.com > reel",
+    "url": "https://www.instagram.com/reel/DZ6maIdR1tN/",
+    "pass": 3
+   },
+   {
+    "quote": "Customer success stories - AiPrise — Customer success stories - AiPrise AiPrise https://www.aiprise.com > customer-p...",
+    "url": "https://www.aiprise.com/customer-proof",
+    "pass": 3
+   },
+   {
+    "quote": "AiPrise Raises $12.5M In Series A Funding Led By Headline — AiPrise Raises $12.5M In Series A Funding Led By Headline techcompanynews.com https://www.techcompanynews.com > ...",
+    "url": "https://www.techcompanynews.com/aiprise-raises-12-5m-in-series-a-funding-led-by-headline/",
+    "pass": 3
+   },
+   {
+    "quote": "AiPrise 2026 Company Profile: Valuation, Funding & Investors — AiPrise 2026 Company Profile: Valuation, Funding & Investors PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/501489-19",
+    "pass": 3
+   },
+   {
+    "quote": "AiPrise Revenue 2024: $5.9M Est. - GetLatka — AiPrise Revenue 2024: $5.9M Est. - GetLatka GetLatka https://getlatka.com > aiprise",
+    "url": "https://getlatka.com/companies/aiprise.com",
+    "pass": 3
+   },
+   {
+    "quote": "AiPrise Valuation & Funding History - Caplight — AiPrise Valuation & Funding History - Caplight Caplight https://www.caplight.com > aiprise",
+    "url": "https://www.caplight.com/company/aiprise",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "AiPrise Inc. on X: \"Want to hear the full story? Watch the ... AiPrise Inc. on X: \"Want to hear the full story? Watch the ... X https://x.com > @aiprise",
+    "url": "https://x.com/aiprise/status/1978473024912327041",
+    "pass": 3
+   },
+   {
+    "quote": "Nitesh Singh on X: \" AiPrise is hiring for Software Engineer I ... Nitesh Singh on X: \" AiPrise is hiring for Software Engineer I ... X https://x.com > @nitesh_singh5",
+    "url": "https://x.com/nitesh_singh5/status/2125652299657961541",
+    "pass": 3
+   },
+   {
+    "quote": "Nitesh Singh on X: \" AiPrise is hiring for Software Engineer ... Nitesh Singh on X: \" AiPrise is hiring for Software Engineer ... X https://x.com > @nitesh_singh5",
+    "url": "https://x.com/nitesh_singh5/status/1914917888433049754",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "AiPrise - LinkedIn AiPrise - LinkedIn LinkedIn https://www.linkedin.com > aiprise",
+    "url": "https://www.linkedin.com/company/aiprise",
+    "pass": 3
+   },
+   {
+    "quote": "AiPrise - LinkedIn AiPrise - LinkedIn LinkedIn https://www.linkedin.com > aiprise-inc",
+    "url": "https://www.linkedin.com/products/aiprise-inc/",
+    "pass": 3
+   },
+   {
+    "quote": "Chaitanya Sarda - CEO @ AiPrise | AI-powered ... - LinkedIn Chaitanya Sarda - CEO @ AiPrise | AI-powered ... - LinkedIn LinkedIn https://www.linkedin.com > chaitanya...",
+    "url": "https://www.linkedin.com/in/chaitanyasarda",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "AiPrise Hiring Software Engineer I Frontend in Bangalore 15 ... AiPrise Hiring Software Engineer I Frontend in Bangalore 15 ... Facebook https://www.facebook.com > ... > Videos",
+    "url": "https://www.facebook.com/jumde.akshaykumar.9/videos/aiprise-is-hiring-freshers-for-software-engineer-i-frontend-package-15l-30l-loca/1074657595588828/",
+    "pass": 3
+   },
+   {
+    "quote": "Aiprise Office Address in Bangalore - Facebook Aiprise Office Address in Bangalore - Facebook Facebook https://www.facebook.com > fb-answers > aiprise-office-a...",
+    "url": "https://www.facebook.com/fb-answers/aiprise-office-address-in-bangalore/",
+    "pass": 3
+   },
+   {
+    "quote": "AiPrise Software Engineer I Off-Campus Hiring for Freshers 0 ... AiPrise Software Engineer I Off-Campus Hiring for Freshers 0 ... Facebook https://www.facebook.com > ... > Preetham N > Videos",
+    "url": "https://www.facebook.com/61591394162092/videos/job-link-join-our-whatsapp-channel-for-latest-job-updates-follow-for-more-job-up/1300585445542875/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.aiprise.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aiprise.com/customer-proof",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aiprise.com/industries/payments",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aiprise.com/industries/cross-border-payments",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aiprise.com/industries/neobanks",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aiprise.com/industries/financial-institutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aiprise.com/industries/stablecoins-crypto",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aiprise.com/industries/lending",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aiprise.com/industries/marketplaces",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aiprise.com/industries/trading-platforms",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aiprise.com/customer-proof/scaling-compliance-globally-for-the-worlds-leading-b2b-diamond-marketplace",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aiprise.com/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aiprise.com/careers",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/6ab386c843dcffcda20271c0/6ae0a114ac08fd1bf98471a8_Convert%20more%20customers%20and%20let%20less%20fraud%20through.avif",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://enterprisezine.jp/news/detail/25466",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://j-aix.or.jp/journal/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ai-japan-index.com/genai-adoption-dashboard/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.appier.com/ja/press-media/all",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=DBK9vqrcDaY",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://dairitenboshu.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hits-company.co.jp/alliance/column/agency-business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/aiprise",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.prnewswire.com/news-releases/aiprise-a-y-combinator-backed-startup-used-by-fortune-500-enterprises-closes-12-5m-led-by-headline-to-simplify-global-compliance-302577329.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://docs.aiprise.com/docs/account",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.g2.com/products/aiprise/reviews",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://c3.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aiprise.com/customer-proof",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://f7i.ai/blog/beyond-the-hype-successful-case-studies-of-data-science-in-manufacturing-how-to-replicate-them",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.automate.org/ai/industry-insights/case-studies-ai-advanced-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentz.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://customgpt.ai/white-label-software-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.techcompanynews.com/aiprise-raises-12-5m-in-series-a-funding-led-by-headline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/501489-19",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/aiprise.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.caplight.com/company/aiprise",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/aiprise/status/1978473024912327041",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nitesh_singh5/status/2125652299657961541",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nitesh_singh5/status/1914917888433049754",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/aiprise",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/aiprise-inc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/chaitanyasarda",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/jumde.akshaykumar.9/videos/aiprise-is-hiring-freshers-for-software-engineer-i-frontend-package-15l-30l-loca/1074657595588828/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fb-answers/aiprise-office-address-in-bangalore/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61591394162092/videos/job-link-join-our-whatsapp-channel-for-latest-job-updates-follow-for-more-job-up/1300585445542875/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Aiprise 日本 導入",
+   "results": [
+    "https://enterprisezine.jp/news/detail/25466",
+    "https://j-aix.or.jp/journal/",
+    "https://ai-japan-index.com/genai-adoption-dashboard/",
+    "https://www.appier.com/ja/press-media/all",
+    "https://prtimes.jp/main/html/rd/p/000000002.000180029.html",
+    "https://japan-ai.co.jp/case-study/",
+    "https://www.sbbit.jp/article/cont1/37786",
+    "https://it.impress.co.jp/articles/-/23192",
+    "https://www.pwc.com/jp/ja/knowledge/thoughtleadership/2022-ai-predictions.html",
+    "https://www.aiprise.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Aiprise 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://www.youtube.com/watch?v=DBK9vqrcDaY",
+    "https://dairitenboshu.com/",
+    "https://www.hits-company.co.jp/alliance/column/agency-business/",
+    "https://bizresearch.net/blog/article/128",
+    "https://b-seeds.com/column/agency-types",
+    "https://product.hiway.app/blog/distributor-business/",
+    "https://www.bgent.net/plus/list/keyword/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "https://stripe.com/jp/resources/more/how-to-start-an-agency-a-guide",
+    "https://dairitenboshu.com/column/detail/soudairiten"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "Aiprise Japan",
+   "results": [
+    "https://www.linkedin.com/company/aiprise",
+    "https://www.prnewswire.com/news-releases/aiprise-a-y-combinator-backed-startup-used-by-fortune-500-enterprises-closes-12-5m-led-by-headline-to-simplify-global-compliance-302577329.html",
+    "https://docs.aiprise.com/docs/account",
+    "https://www.g2.com/products/aiprise/reviews",
+    "https://www.instagram.com/reel/DZ6maIdR1tN/",
+    "https://iapp.org/news/a/japan-s-appi-amendment-bill-would-open-narrow-lane-for-some-ai-uses-tighten-rules-elsewhere",
+    "https://www.instagram.com/p/DPj-FS8kdLe/",
+    "https://www.mapquest.com/us/california/aiprise-inc-514426915",
+    "https://www.aippi.or.jp/en/index.html",
+    "https://www.aiprise.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Aiprise manufacturing customer case study",
+   "results": [
+    "https://c3.ai/customers",
+    "https://www.aiprise.com/customer-proof",
+    "https://f7i.ai/blog/beyond-the-hype-successful-case-studies-of-data-science-in-manufacturing-how-to-replicate-them",
+    "https://www.automate.org/ai/industry-insights/case-studies-ai-advanced-manufacturing",
+    "https://www.factbird.com/resources/case-studies",
+    "https://dataproducts.io/case-studies/?srsltid=AY6E963CRv4-e9_OrRcFiRtJrXuQqvnYlMxF1v2-bPM-BxJMy4602edy",
+    "https://www.sciencedirect.com/science/article/pii/S0164121225002286",
+    "https://www.infosys.com/industries/industrial-manufacturing/case-studies.html",
+    "https://www.controleng.com/four-ai-case-study-successes-in-industrial-manufacturing/",
+    "https://www.casestudies.com/company/aiprise"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Aiprise white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.agentz.ai/partners",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://customgpt.ai/white-label-software-to-resell/",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://partners.circle.com/partner/aiprise",
+    "https://www.ycombinator.com/companies/aiprise/jobs/dNoy89t-senior-manager-revenue-partnerships",
+    "https://wishpond.com/latest-press-release/wishpond-launches-new-white-label-reseller-program-for-salescloser-ai-empowering-businesses-with-ai-powered-sales-solutions/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Aiprise founded funding employees revenue",
+   "results": [
+    "https://www.techcompanynews.com/aiprise-raises-12-5m-in-series-a-funding-led-by-headline/",
+    "https://pitchbook.com/profiles/company/501489-19",
+    "https://getlatka.com/companies/aiprise.com",
+    "https://www.caplight.com/company/aiprise",
+    "https://www.prnewswire.com/news-releases/aiprise-a-y-combinator-backed-startup-used-by-fortune-500-enterprises-closes-12-5m-led-by-headline-to-simplify-global-compliance-302577329.html",
+    "https://dealroom.co/companies/aiprise/",
+    "https://www.linkedin.com/posts/rushabh-shah7_aiprise-startup-activity-7422717795395624960-6xp1",
+    "https://fintech.global/2025/10/08/compliance-platform-aiprise-secures-12-5m-from-headline/",
+    "https://www.crunchbase.com/organization/aiprise",
+    "https://prospeo.io/c/aiprise-revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com Aiprise",
+   "results": [
+    "https://note.com/lecoleciel/n/n1dc03788d646?hl=en",
+    "https://note.com/lecoleciel/n/n1dc03788d646",
+    "https://note.com/lecoleciel/n/n9d7bd0e876ac",
+    "https://note.com/udatuyo_agare/n/n324620bbbcc9",
+    "https://note.com/sumire_violet148/n/n22477085446b",
+    "https://note.com/amisraveljapon/n/nd1a659f6a7b1",
+    "https://note.com/furenre/n/n4787b8daeba6",
+    "https://note.com/aka_w/n/n5cc13db7ad56",
+    "https://note.com/fab_kanano",
+    "https://note.com/tag/python"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com Aiprise",
+   "results": [
+    "https://x.com/aiprise/status/1978473024912327041",
+    "https://x.com/nitesh_singh5/status/2125652299657961541",
+    "https://x.com/nitesh_singh5/status/1914917888433049754",
+    "https://x.com/FlagrightHQ/status/1965061308253880829/video/1?lang=ar",
+    "https://x.com/nitesh_singh5",
+    "https://x.com/heywowart/status/2089314952737620364",
+    "https://x.com/GeorgesLaraque/status/1667729300966232065",
+    "https://x.com/JobFound5/status/2089276295427289281",
+    "https://x.com/HeadlineVC",
+    "https://x.com/GDarmanin/status/2008834019102708154"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com Aiprise",
+   "results": [
+    "https://www.linkedin.com/company/aiprise",
+    "https://www.linkedin.com/products/aiprise-inc/",
+    "https://www.linkedin.com/in/chaitanyasarda",
+    "https://www.linkedin.com/posts/chaitanyasarda_aiprise-globalkyb-compliance-activity-7472347389962383362-xN5b",
+    "https://www.linkedin.com/in/rushabh-shah7",
+    "https://www.linkedin.com/posts/tech-funding-news_yc-backed-aiprise-scores125m-to-build-activity-7381692560693440514-M9Or",
+    "https://in.linkedin.com/jobs/view/software-engineer-i-bangalore-india-at-aiprise-4453947914",
+    "https://in.linkedin.com/in/kritika-sood-066a02140",
+    "https://in.linkedin.com/in/nigel-braganza-915929171",
+    "https://gh.linkedin.com/company/aiprise-inc"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:facebook.com Aiprise",
+   "results": [
+    "https://www.facebook.com/jumde.akshaykumar.9/videos/aiprise-is-hiring-freshers-for-software-engineer-i-frontend-package-15l-30l-loca/1074657595588828/",
+    "https://www.facebook.com/fb-answers/aiprise-office-address-in-bangalore/",
+    "https://www.facebook.com/61591394162092/videos/job-link-join-our-whatsapp-channel-for-latest-job-updates-follow-for-more-job-up/1300585445542875/",
+    "https://www.facebook.com/groups/Cypriotmemories/posts/10166186048409783/",
+    "https://www.facebook.com/groups/bluelagooniceland/posts/1457781279885855/",
+    "https://www.facebook.com/groups/292088845161153/posts/1660398254996865/",
+    "https://www.facebook.com/groups/toyotaoverlander/posts/2059567014436516/",
+    "https://www.facebook.com/groups/1399995930344037/posts/2836863219990627/",
+    "https://www.facebook.com/cavousf5/videos/bien-s%C3%BBr-quil-y-a-un-sentiment-dinachev%C3%A9-mais-je-suis-en-coh%C3%A9rence-avec-la-d%C3%A9cis/1185751397344010/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Aiprise note 社長",
+   "results": [
+    "https://note.com/ai_shacho",
+    "https://x.com/sadaaki",
+    "https://note.com/nec_iise/m/m61341f0c51c4",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://note.com/hashtag/AI%E7%A4%BE%E9%95%B7",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/trex_ai",
+    "https://note.com/holy_nerine2106",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Aiprise X 投稿",
+   "results": [
+    "https://x.com/horino_ec/article/2067354123956269057",
+    "https://www.youtube.com/watch?v=Qy8t_SK8NaA",
+    "https://apaya.com/platforms/x-twitter",
+    "https://qiita.com/sky2432/items/9a89443e08d6b77b4687",
+    "https://tech-lab.sios.jp/archives/49981",
+    "https://lp.yoom.fun/blog-posts/how-to-automatically-create-ai-content-and-post-to-x-twitter-25w22",
+    "https://www.youtube.com/watch?v=acR0qsW4B_U",
+    "https://x.com/aiprise",
+    "https://www.aiprise.com/",
+    "https://dashboard.aiprise.com/templates/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式13頁／PDF・画像1件／外部33頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式13頁／PDF・画像1件／外部33頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像1件／外部33頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式13頁／PDF・画像1件／外部33頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式13頁／PDF・画像1件／外部33頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式13頁／PDF・画像1件／外部33頁・検索12回）"
+ }
+}

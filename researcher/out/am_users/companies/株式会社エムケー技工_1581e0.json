@@ -1,0 +1,408 @@
+{
+ "name": "株式会社エムケー技工",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T07:48:06.526605+00:00",
+ "official_url": "https://www.mk-gikou.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒962-0515  岩瀬郡天栄村大字飯豊字大山10-245",
+    "url": "https://www.mk-gikou.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "医療機器、通信機器、光学機器、大型筐体インフラ機器、大型筐体 半導体製造装置部品、シルク印刷、コーキング（防水処理）",
+    "url": "https://www.mk-gikou.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "49名",
+    "url": "https://www.mk-gikou.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "当社は、お客様の多様な製品に迅速かつ柔軟に対応できる体制を整えています",
+    "url": "https://www.mk-gikou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "徹底的な品質管理体制により、製品の仕上がりに一貫性と信頼性を保ち、お客様の要件を満たします",
+    "url": "https://www.mk-gikou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "納期遵守を徹底し、迅速なサービスを提供することで、お客様の製品の生産スケジュールをサポートします",
+    "url": "https://www.mk-gikou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "天栄ハイテク工業団地に本社工場（現第一製造）を新設し、高品質製品の受注を開始する",
+    "url": "https://www.mk-gikou.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "創業を開始した工場を閉鎖し、第一製造となりに第二工場（現第二製造）を新設し、大物製品の受注を開始する",
+    "url": "https://www.mk-gikou.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "空調設備が整った製品倉庫を新設し、素材保管環境の向上を図る",
+    "url": "https://www.mk-gikou.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "品質基準と規格に厳密に従い、生産プロセスの各ステップで品質チェックポイントを設け、一貫性のある高品質な製品を確実に提供しています",
+    "url": "https://www.mk-gikou.co.jp/paint/",
+    "pass": 1
+   },
+   {
+    "quote": "粉末塗装は工業製品や建築材料など多くの分野で広く採用されており、その特性から高品質な仕上げや耐久性が求められる場面で特に有効です",
+    "url": "https://www.mk-gikou.co.jp/paint/",
+    "pass": 1
+   },
+   {
+    "quote": "特に金属製品や自動車部品など、高い耐候性と優れた耐摩耗性が求められる場面で広く使用されています",
+    "url": "https://www.mk-gikou.co.jp/paint/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の製品が一層輝くよう、私たちのプロの技術と熱意が込められた仕事をぜひご覧ください",
+    "url": "https://www.mk-gikou.co.jp/paint/",
+    "pass": 1
+   },
+   {
+    "quote": "当社で塗装した製品は、日常生活でも見かけることが多々あります",
+    "url": "https://www.mk-gikou.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "その際に、自分が携わった製品が、世の中の役に立っていることがとてもうれしく感じます",
+    "url": "https://www.mk-gikou.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様から依頼された製品の受注作業やシステムへの製品情報入力、図面注記の記載や訂正、協力工場への発注、納期管理、受入検査等の業務の仕事をしています",
+    "url": "https://www.mk-gikou.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "業務の仕事は、直接製品の携わることが少ないので、現場作業者が分かりやすく、そして見やすいよう図面注記の記載や訂正作業をするよう心がけています",
+    "url": "https://www.mk-gikou.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "後工程は、検査から出荷までの工程となるため「この製品の最終責任者」という自覚と責任感を持って仕事に取り組んでいます",
+    "url": "https://www.mk-gikou.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "当社の特徴は、少量多品種に柔軟に対応し、",
+    "url": "https://www.mk-gikou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットから大量生産まで、お客様のニーズに合わせ、最適な塗装サービスを提供します",
+    "url": "https://www.mk-gikou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の特徴は、少量多品種に柔軟に対応し、",
+    "url": "https://www.mk-gikou.co.jp/paint/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、少量多品種が中心となっているため、1日同じ作業をやりたい人やチャレンジ精神が無い人には向きません",
+    "url": "https://www.mk-gikou.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "仕事内容は少量多品種がメインということもあり、簡単で同じ仕事はありません",
+    "url": "https://www.mk-gikou.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "Instagram 投稿 18111438038304880",
+    "url": "https://www.mk-gikou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "粉体塗装（ふんたいとそう）は、物体の表面に塗料の粉末を塗布して保護や装飾を行う塗装方法",
+    "url": "https://www.mk-gikou.co.jp/paint/",
+    "pass": 1
+   },
+   {
+    "quote": "この手法では、粉末状の塗料粒子が静電気の力を利用して物体の表面に吸着し、その後加熱処理によって固化されます",
+    "url": "https://www.mk-gikou.co.jp/paint/",
+    "pass": 1
+   },
+   {
+    "quote": "粉末塗装は工業製品や建築材料など多くの分野で広く採用されており、その特性から高品質な仕上げや耐久性が求められる場面で特に有効です",
+    "url": "https://www.mk-gikou.co.jp/paint/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "医療機器、通信機器、光学機器、大型筐体インフラ機器、大型筐体",
+    "url": "https://www.mk-gikou.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置部品、シルク印刷、コーキング（防水処理）",
+    "url": "https://www.mk-gikou.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "特に金属製品や自動車部品など、高い耐候性と優れた耐摩耗性が求められる場面で広く使用されています",
+    "url": "https://www.mk-gikou.co.jp/paint/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社エムケー技工 - 技術と信頼の塗装プロフェッショナル — エムケー技工は、豊富な経験と専門知識を持つ塗装のプロ集団です。 粉体塗装や溶剤塗装において、納期と品質管理には徹底的にこだわり、お客様の期待を常に上回る仕事を追求しています。",
+    "url": "https://www.mk-gikou.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 - 株式会社エムケー技工株式会社エムケー技工 - 技術と信頼の塗装プロフェッショナル会社概要 ｜ 企業情報 ｜ エム・ケー株式会社会社概要｜会社情報｜エムケー精工株式会社(株)エムケー技工の会社概要 | マイナビ2028会社概要｜株式会社エムケー - kk-mk.co.jp会社情報｜エムケー精工株式会社 - MK SEIKO — 「エムケー技工の挑戦。 みんなで取り組むSDGs」 主な取り組み 粉体塗装の推進。 有機溶剤の使用を減らし、人体と環境への配慮。 バイオ処理材を使用し、河川や海洋汚染を低減。 電力使用量を可視化し、省エネを実現。 ペーパーレス化、電子化を推進。 エムケー技工は、豊富な経験と専門知識を持つ塗装のプロ集団です。 粉体塗装や溶剤塗装において、納期と品質管理には徹底的にこだわり、お客様の期待を常に上回る仕事を追求しています。 エム・ケーの「会社概要」のページです",
+    "url": "https://www.mk-gikou.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 ｜ 企業情報 ｜ エム・ケー株式会社会社概要｜会社情報｜エムケー精工株式会社(株)エムケー技工の会社概要 | マイナビ2028会社概要｜株式会社エムケー - kk-mk.co.jp会社情報｜エムケー精工株式会社 - MK SEIKO — エム・ケーの「会社概要」のページです。 エム・ケー株式会社は産業用地開発事業、ヘッドリース事業、分譲事業、仲介,設計,施工、賃貸管理でまちづくりに貢献し続けます。 東京支店エリア 〒125-0062 東京都葛飾区青戸8丁目3番5号 MK東京ビル TEL：03-3604-6441 FAX：03-3604-6448 ライフ&サポート事業本部B2B事業部B2B撹拌機事業部 東京営業所 〒105-0004 東京都港区新橋3丁目9番10号 天翔オフィス新橋赤レンガ通り9F 902号室 TEL：03-3436-2646 FAX：03-3436-2649 (株",
+    "url": "https://mk-corp.co.jp/company/outline",
+    "pass": 3
+   },
+   {
+    "quote": "(株)エムケー技工の会社概要 | マイナビ2028 — (株)エムケー技工の会社概要ページです。 マイナビ2028は、インターンシップ＆キャリア、前年の採用データ、エントリー情報を公開しており、自己分析や企業研究、皆さんの就職活動をサポートします。",
+    "url": "https://job.mynavi.jp/28/pc/search/corp296750/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社エムケー技工 — メールでのお問い合わせの場合、お返事につきましては、確認次第お伝えいたしますが、弊社の都合により遅れる場合がございますので、ご了承くださいますようお願い申し上げます。",
+    "url": "https://www.mk-gikou.co.jp/contact/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.mk-gikou.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mk-gikou.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mk-gikou.co.jp/paint/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mk-gikou.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mk-gikou.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.mk-gikou.co.jp/cms/wp-content/plugins/instagram-feed/img/placeholder.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.n-bareru.co.jp/glossarys/glossary-prototype-small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mk-corp.co.jp/company/outline",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mkseiko.co.jp/contact/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "エムケー技工 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.mk-gikou.co.jp/",
+    "https://www.n-bareru.co.jp/glossarys/glossary-prototype-small-lot/",
+    "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "https://umemoto-mekki.com/small-lot",
+    "https://denken-ec.com/trial/",
+    "https://www.mkseiko.co.jp/ls/business/oem/",
+    "https://mono.ipros.com/cg2/受託試作/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エムケー技工 会社概要 事業内容",
+   "results": [
+    "https://www.mk-gikou.co.jp/company/",
+    "https://www.mk-gikou.co.jp/",
+    "https://mk-corp.co.jp/company/outline",
+    "https://job.mynavi.jp/28/pc/search/corp296750/outline.html",
+    "https://www.kk-mk.co.jp/outline.html",
+    "https://www.mkseiko.co.jp/corporate/profile/",
+    "https://www.mkseiko.co.jp/corporate/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エムケー技工 お問い合わせ メール",
+   "results": [
+    "https://www.mk-gikou.co.jp/contact/",
+    "https://www.mkseiko.co.jp/contact/index.html",
+    "https://www.mk-gikou.co.jp/",
+    "https://mk-corp.co.jp/contact",
+    "https://www.mkseiko.co.jp/contact/mailform/",
+    "http://kk-mk.co.jp/contact.html",
+    "https://mkk-jp.com/お問合せ"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com エムケー技工",
+   "results": [
+    "https://money.note.com/companies/5906",
+    "https://note.com/fab_kanano",
+    "https://note.com/pocoa_420/n/nbcac641aef1f",
+    "https://note.com/addfree/n/nd7f1f2162857",
+    "https://note.com/yucky_39/n/n93507c1e3026",
+    "https://note.com/chokuzen_note/n/ne21215af1013",
+    "https://note.com/dobokutorisetsu/n/n0e58e6ebd207"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com エムケー技工",
+   "results": [
+    "https://about.x.com/en",
+    "https://help.x.com/en/using-x",
+    "https://x.com/mk_creation",
+    "https://x.com/MKindect",
+    "https://x.com/mkcgdx",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/kmk_1970"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com エムケー技工",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com エムケー技工",
+   "results": [
+    "https://www.facebook.com/mk1234mk1234/",
+    "https://www.facebook.com/mk.cera.co.jp/",
+    "https://www.facebook.com/mk.sangyo/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/login.php/",
+    "https://www.facebook.com/people/株式会社エムケー技研/100064310222605/",
+    "https://www.facebook.com/mkt1021/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エムケー技工 note 社長",
+   "results": [
+    "https://www.mk-gikou.co.jp/company/",
+    "https://www.mk-gikou.co.jp/",
+    "https://note.com/mkeng/n/n9ed02ee313b0",
+    "https://shachojp.com/p/mk-seiko",
+    "https://souken.craft-bank.com/breakthrough/mk-s-h/",
+    "https://kigyo-scope.jp/company/5906/ceo/",
+    "https://the-shashi.com/tse/5906/ceo/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エムケー技工 X 投稿",
+   "results": [
+    "https://www.mk-gikou.co.jp/",
+    "https://www.instagram.com/reel/Dfl5mvvtyDk/",
+    "https://x.com/kirikononaka/status/2126150997320024078",
+    "https://x.com/mkcgdx",
+    "https://x.com/hashtag/エムケー精工",
+    "https://x.com/mk_10_gh/status/2127169538731167788",
+    "https://x.com/mk_sub97"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部4頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部4頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部4頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部4頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部4頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部4頁・検索9回）"
+ }
+}

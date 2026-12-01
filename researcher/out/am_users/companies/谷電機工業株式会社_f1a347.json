@@ -1,0 +1,690 @@
+{
+ "name": "谷電機工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T08:00:01.812569+00:00",
+ "official_url": "http://www.tanidenki.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　谷　茂",
+    "url": "https://www.tanidenki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役　谷　茂",
+    "url": "https://tanidenki.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "126名（実習生20名含む) (2024年3月現在）",
+    "url": "https://www.tanidenki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "126名 (2024年3月現在）",
+    "url": "https://www.tanidenki.co.jp/company/factory/",
+    "pass": 1
+   },
+   {
+    "label": "従業員",
+    "value": "126名（実習生20名含む) (2024年3月現在）",
+    "url": "https://tanidenki.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "福島工場 〒963-6103　福島県東白川郡棚倉町大字逆川字背戸山1 TEL：0247-33-2190 / FAX：0247-33-2194",
+    "url": "https://www.tanidenki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "福島工場 〒963-6103　福島県東白川郡棚倉町大字逆川字背戸山1 TEL：0247-33-2190 / FAX：0247-33-2194",
+    "url": "https://tanidenki.co.jp/company/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "当社の事業を構成する、SMT関連事業・半導体関連事業・製品開発事業の3つのコア事業についてご紹介させていただきます",
+    "url": "http://www.tanidenki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・技術開発事業 - 谷電機工業株式会社",
+    "url": "https://www.tanidenki.co.jp/products/seihin/",
+    "pass": 1
+   },
+   {
+    "quote": "生産現場のニーズを100%フィードバックした、オリジナリティーの高い製品を開発します",
+    "url": "https://www.tanidenki.co.jp/products/seihin/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のニーズを100%再現した、カスタムオーダー製品の設計・開発が可能です",
+    "url": "https://www.tanidenki.co.jp/products/seihin/",
+    "pass": 1
+   },
+   {
+    "quote": "我が社の製品はその一コマを担う大事な一部だと自負しています",
+    "url": "https://www.tanidenki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "納期や製品をお客様の望むように製造するには効率や工夫が求められます",
+    "url": "https://www.tanidenki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "我が社の製品は必ずどなたかのお手元へ届きます",
+    "url": "https://www.tanidenki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の事業は、SMT（Surface Mount Technology）関連事業・半導体関連事業・製品開発事業の3つのコア事業で構成されています",
+    "url": "https://www.tanidenki.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "プリント基板実装・液晶製品の組立・リペアサービスと自社開発装置製造・",
+    "url": "https://www.tanidenki.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "ハードの両面から製品開発事業がバックアップするというビジネスモデルを展開しています",
+    "url": "https://www.tanidenki.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のニーズに応じたカスタムオーダー製品の設計・開発",
+    "url": "https://www.tanidenki.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "ホームアプライアンス製品(炊飯器・洗濯機・冷蔵庫ほか)",
+    "url": "https://www.tanidenki.co.jp/products/smt/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、マネジメントシステムに則った業務を展開することで、顧客に満足と信頼を得られる製品を提供します",
+    "url": "https://www.tanidenki.co.jp/company/iso/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器マネジメントシステムの運用による、安全な使用を目指した製品の製造を行い 医療機器分野及び患者様への製品提供をします",
+    "url": "https://www.tanidenki.co.jp/company/iso/",
+    "pass": 1
+   },
+   {
+    "quote": "その中で、通信機器、車載機器、医療機器、家電製品、産業機器、遊戯機器など様々な分野のお客様から受注を受け、プリント基板の実装、組立を柱として事業を展開しております",
+    "url": "https://www.tanidenki.co.jp/results/",
+    "pass": 1
+   },
+   {
+    "quote": "わたしたちの製造するプリント基板実装品や組立品は、様々な製品に組み込まれることをなりますの",
+    "url": "https://www.tanidenki.co.jp/results/",
+    "pass": 1
+   },
+   {
+    "quote": "クラス10,000で管理されたクリーンルーム内に装置を設置し、品質の安定した製品が提供できる環境を構築しています",
+    "url": "https://www.tanidenki.co.jp/products/seihin/presolder/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・技術開発事業 - 谷電機工業株式会社",
+    "url": "https://tanidenki.co.jp/products/seihin/",
+    "pass": 3
+   },
+   {
+    "quote": "生産現場のニーズを100%フィードバックした、オリジナリティーの高い製品を開発します",
+    "url": "https://tanidenki.co.jp/products/seihin/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様のニーズを100%再現した、カスタムオーダー製品の設計・開発が可能です",
+    "url": "https://tanidenki.co.jp/products/seihin/",
+    "pass": 3
+   },
+   {
+    "quote": "我が社の製品はその一コマを担う大事な一部だと自負しています",
+    "url": "https://tanidenki.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "納期や製品をお客様の望むように製造するには効率や工夫が求められます",
+    "url": "https://tanidenki.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "我が社の製品は必ずどなたかのお手元へ届きます",
+    "url": "https://tanidenki.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "当社の事業を構成する、SMT関連事業・半導体関連事業・製品開発事業の3つのコア事業についてご紹介させていただきます",
+    "url": "http://www.tanidenki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "電気スタンドから始まり、ラジオ、ポケベル、パソコン、携帯電話、医療機器など時代とともに成長してきました",
+    "url": "https://www.tanidenki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の事業は、SMT（Surface Mount Technology）関連事業・半導体関連事業・製品開発事業の3つのコア事業で構成されています",
+    "url": "https://www.tanidenki.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "主力のSMT関連事業と半導体関連事業を、ソフト・",
+    "url": "https://www.tanidenki.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器マネジメントシステムの運用による、安全な使用を目指した製品の製造を行い 医療機器分野及び患者様への製品提供をします",
+    "url": "https://www.tanidenki.co.jp/company/iso/",
+    "pass": 1
+   },
+   {
+    "quote": "その中で、通信機器、車載機器、医療機器、家電製品、産業機器、遊戯機器など様々な分野のお客様から受注を受け、プリント基板の実装、組立を柱として事業を展開しております",
+    "url": "https://www.tanidenki.co.jp/results/",
+    "pass": 1
+   },
+   {
+    "quote": "・部品実装後の車載／医療用基板のフラックス洗浄",
+    "url": "https://www.tanidenki.co.jp/products/seihin/presolder/",
+    "pass": 1
+   },
+   {
+    "quote": "電気スタンドから始まり、ラジオ、ポケベル、パソコン、携帯電話、医療機器など時代とともに成長してきました",
+    "url": "https://tanidenki.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車用電装機器(ATトランスミッション・ディーゼル排ガス等制御ユニット)",
+    "url": "https://www.atengineer.com/pr/tanidenki/company",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "一品物から量産品まで自社工場のリソースを最大限活用して対応",
+    "url": "https://www.tanidenki.co.jp/products/seihin/",
+    "pass": 1
+   },
+   {
+    "quote": "新鋭の機器を導入したラインを15ライン保有することで、多品種少量生産から短期大量生産までを可能にしています",
+    "url": "https://www.tanidenki.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "4T(多品種・大量・短納期・丹精)を指向した競争力のあるものづくりを追求しています",
+    "url": "https://www.tanidenki.co.jp/products/smt/",
+    "pass": 1
+   },
+   {
+    "quote": "15ラインの多彩なラインアップで試作・量産・多品種少量から大量生産まで対応可能です",
+    "url": "https://www.tanidenki.co.jp/products/smt/",
+    "pass": 1
+   },
+   {
+    "quote": "そして、ＳＭＴ実装ラインの構成は、いくつかのバリエーションを有し、大量生産から多品種少量生産まで対応可能となっています",
+    "url": "https://www.tanidenki.co.jp/products/seihin/printkiban/",
+    "pass": 1
+   },
+   {
+    "quote": "試作・多品種少量から短期大量生産までお客様のニーズに100%お応えするための生産体制を構築",
+    "url": "https://www.tanidenki.co.jp/products/seihin/presolder/",
+    "pass": 1
+   },
+   {
+    "quote": "一品物から量産品まで自社工場のリソースを最大限活用して対応",
+    "url": "https://tanidenki.co.jp/products/seihin/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Toppageの中身 - 谷電機工業株式会社 — 会社案内 役員あいさつ 経営方針 福島工場 ISO認証について 過去のお知らせ 事業紹介 SMT関連事業 半導体関連事業 製品・技術関連事業 お取引事例 リクルート トップメッセージ 社員の一日 社員の声 フォトライブラリ 数字でご紹介 職種紹介 募集要項 ...",
+    "url": "https://www.tanidenki.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・技術開発事業 - 谷電機工業株式会社 — 我社の強み 生産現場を熟知している当社の技術者ならではのMP設計が可能です。 生産現場のニーズを100%フィードバックした、オリジナリティーの高い製品を開発します。 お客様のニーズを100%再現した、カスタムオーダー製品の設計・開発が可能です。",
+    "url": "https://tanidenki.co.jp/products/seihin/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 - 谷電機工業株式会社Toppageの中身 - 谷電機工業株式会社会社概要/会社概要 : 谷機電工業株式会社時代を超える、製品開発をめざして : 谷機電工業株式会社谷電機工業株式会社 - 会社概要株式会社 谷電気 会社概要 - tani-denki.com谷電機工業株式会社（東京都）の会社概要・役員 | Compalyze — その一瞬に私達は携わっています。 創業から50数年が経ちますが、 電気スタンドから始まり、ラジオ、ポケベル、パソコン、携帯電話、医療機器など時代とともに成長してきました。 自社製品もあります。 会社案内 1967年に個人経営で設立しから52年。 現在は福島県東白川郡棚倉町に工場を構え、「物造り」を通して地域や社会に貢献する為、日々挑戦し続けています。 もっと見る 大正4年（1915年）、福岡市店屋町（現在の博多区店屋町）に機械工具商 として店舗を開設以来、",
+    "url": "https://tanidenki.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "谷電機工業株式会社 - 会社概要 — 谷電機工業株式会社の事業概要 生産設備の開発・販売 東京本社 高密度対応クリームはんだ印刷機 自動外観検査装置 ワンタッチ式プリント基板用ラック ラック用自動幅決め装置 基準変更コンベア羽立上げ式コンベア 検査コンベア（補助コンベア ...",
+    "url": "https://www.atengineer.com/pr/tanidenki/company",
+    "pass": 3
+   },
+   {
+    "quote": "谷電機工業株式会社（東京都）の会社概要・役員 | Compalyze — 谷電機工業株式会社は、SMT関連事業、半導体関連事業、製品・技術開発事業を三つの柱とする電子機器製造会社である。 同社はプリント基板の表面実装から、はんだ付け、電気検査、後加工、液晶・タッチパネルユニットの組立、リペア、出荷までを担う。",
+    "url": "https://compalyze.co.jp/company/6010601004599",
+    "pass": 3
+   },
+   {
+    "quote": "Toppageの中身 - 谷電機工業株式会社 — 会社案内 1967年に個人経営で設立しから52年。 現在は福島県東白川郡棚倉町に工場を構え、「物造り」を通して地域や社会に貢献する為、日々挑戦し続けています。 もっと見る",
+    "url": "https://www.tanidenki.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 谷電機工業株式会社 — 会社案内 役員あいさつ 経営方針 福島工場 ISO認証について 過去のお知らせ 事業紹介 SMT関連事業 半導体関連事業 製品・技術関連事業 お取引事例 リクルート トップメッセージ 社員の一日 社員の声 フォトライブラリ 数字でご紹介 職種紹介 募集要項 コンタクト",
+    "url": "https://www.tanidenki.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ内容の確認 | 谷電機工業株式会社 — 会社案内 役員あいさつ 経営方針 福島工場 ISO認証について 過去のお知らせ 事業紹介 SMT関連事業 半導体関連事業 製品・技術関連事業 お取引事例 リクルート トップメッセージ 社員の一日 社員の声 フォトライブラリ 数字でご紹介 職種紹介 募集要項 コンタクト",
+    "url": "https://www.tanidenki.co.jp/contact/confirm/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "谷 興衛 - 谷電機工業株式会社 - 代表取締役 | LinkedIn船越 宣博 - 谷電機工業 - 技術顧問 | LinkedInLinkedIn: Log In or Sign Up2 \"Hiroshi Mitsutani\" profiles | LinkedInYASH Technologies | LinkedIn陳信宏 - 華谷電機 作業員 | LinkedIn張怡寧 - 華谷電機股份有限公司技術員 | LinkedIn 谷電機工業株式会社 - 代表取締役 · 職歴: 谷電機工業株式会社 · 場所: 東京。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで谷 興衛さんのプロフィールを閲覧しましょう。 谷電機工業 - 技術顧問 · 職歴: 谷電機工業 · 場所: 東京 · LinkedInのつながり5人。 10億人のメンバーを擁するプロフェッショナル",
+    "url": "https://jp.linkedin.com/in/興衛-谷-1a956b48",
+    "pass": 3
+   },
+   {
+    "quote": "船越 宣博 - 谷電機工業 - 技術顧問 | LinkedIn 谷電機工業 - 技術顧問 · 職歴: 谷電機工業 · 場所: 東京 · LinkedInのつながり5人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで船越 宣博さんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/宣博-船越-23433857",
+    "pass": 3
+   },
+   {
+    "quote": "谷 興衛 - 谷電機工業株式会社 - 代表取締役 | LinkedInToppageの中身 - 谷電機工業株式会社会社概要/会社概要 : 谷機電工業株式会社会社案内 - 谷電機工業株式会社谷電機工業株式会社（東京都）の会社概要・役員 | Compalyze役員情報 - 会社情報 - 名古屋電機工業株式会社中部電気工業 株式会社 - 谷社長が、前回の投稿「11行のネガティブな... 谷電機工業株式会社 - 代表取締役 · 職歴: 谷電機工業株式会社 · 場所: 東京。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで谷 興衛さんのプロフィールを閲覧しましょう。 会社案内 1967年に個人経営で設立しから52年。現在は福島県東白川郡棚倉町に工場を構え、「物造り」を通して地域や社会に貢献する為、日々挑戦し続けています。 もっと見る 大正4年（1915年）、福岡市店",
+    "url": "https://jp.linkedin.com/in/興衛-谷-1a956b48",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "谷電機工業株式会社 - Facebook Sep 16, 2013 · Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/谷電機工業株式会社-494175140678062/",
+    "pass": 3
+   },
+   {
+    "quote": "谷電機工業（株） - Facebook 谷電機工業（株）",
+    "url": "https://www.facebook.com/谷電機工業株-148612451861814/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.tanidenki.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tanidenki.co.jp/products/seihin/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tanidenki.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tanidenki.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tanidenki.co.jp/products/smt/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tanidenki.co.jp/products/handotai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tanidenki.co.jp/company/iso/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tanidenki.co.jp/company/factory/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tanidenki.co.jp/results/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tanidenki.co.jp/recruit/entry",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tanidenki.co.jp/products/seihin/printkiban/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tanidenki.co.jp/products/seihin/presolder/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tanidenki.co.jp/products/results/",
+    "status": "http_404",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.tanidenki.co.jp/wp-content/themes/tanidenki/images/products/product-zu.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tanidenki.co.jp/wp-content/themes/tanidenki/images/products/flow-handotai-1.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tanidenki.co.jp/wp-content/themes/tanidenki/images/products/flow-handotai-2.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tanidenki.co.jp/wp-content/themes/tanidenki/images/products/flow-handotai-3.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tanidenki.co.jp/wp-content/themes/tanidenki/images/products/flow-handotai-4.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tanidenki.co.jp/wp-content/themes/tanidenki/images/products/pic-results-atm.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tanidenki.co.jp/wp-content/themes/tanidenki/images/products/pic-results-kenbaiki.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tanidenki.co.jp/wp-content/themes/tanidenki/images/products/pic-results-iryomonitor.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tanidenki.co.jp/wp-content/themes/tanidenki/images/products/pic-results-sangyomonitor.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tanidenki.co.jp/wp-content/themes/tanidenki/images/products/pic-results-shasaimonitor.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tanidenki.co.jp/wp-content/themes/tanidenki/images/products/pic-results-sp.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tanidenki.co.jp/wp-content/themes/tanidenki/images/products/pic-results-seizo.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://tanidenki.co.jp/products/seihin/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://denken-ec.com/trial/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tanidenki.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/tanidenki/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/6010601004599",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tanidenki.jp/form1.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tani-denki.co.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tanikiden.vit.or.jp/modules/formmail/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/興衛-谷-1a956b48",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/宣博-船越-23433857",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/谷電機工業株式会社-494175140678062/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/谷電機工業株-148612451861814/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/興衛-谷-1a956b48",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/谷電機工業株式会社-494175140678062/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "谷電機工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.tanidenki.co.jp/",
+    "https://tanidenki.co.jp/products/seihin/",
+    "https://denken-ec.com/trial/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "http://www.tanikiden.co.jp/",
+    "http://www.tanikiden.co.jp/modules/goods/",
+    "https://www.nikkodenki.com/products/products_top.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "谷電機工業 会社概要 事業内容",
+   "results": [
+    "https://tanidenki.co.jp/company/",
+    "https://www.atengineer.com/pr/tanidenki/company",
+    "https://compalyze.co.jp/company/6010601004599",
+    "https://www.tanidenki.co.jp/",
+    "https://tanikiden.co.jp/modules/outline/",
+    "http://www.tani-denki.com/profile/",
+    "https://tanikiden.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "谷電機工業 お問い合わせ メール",
+   "results": [
+    "http://www.tanidenki.jp/form1.html",
+    "http://www.tani-denki.co.jp/お問い合わせ/",
+    "https://tanikiden.vit.or.jp/modules/formmail/",
+    "https://www.tanidenki.co.jp/contact/",
+    "https://www.tanidenki.co.jp/contact/confirm/",
+    "https://www.hasegawa-elec.co.jp/contact",
+    "https://tanikiden.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 谷電機工業",
+   "results": [
+    "https://note.com/",
+    "https://note.com/clipcorporation/n/n375b6ab05403",
+    "https://note.com/arcbear/n/n46688fcc9404",
+    "https://note.com/takaoyama/n/nbc1a27d4ed0f",
+    "https://tales.note.com/ready_lotus9892",
+    "https://tales.note.com/takasaba/wqh1p61trium0",
+    "https://note.com/cameranote/n/ne50bd85731fa"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 谷電機工業",
+   "results": [
+    "https://jf.x.com/images/media-preview/2106005528241422751",
+    "https://x.com/toho_denki",
+    "https://x.com/shingouki_C",
+    "https://x.com/kanetenn",
+    "https://x.com/otowa_elec",
+    "https://x.com/akipota",
+    "https://x.com/tomiyadenki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 谷電機工業",
+   "results": [
+    "https://jp.linkedin.com/in/興衛-谷-1a956b48",
+    "https://jp.linkedin.com/in/宣博-船越-23433857",
+    "https://www.linkedin.com/pub/dir/HIROSHI/MITSUTANI",
+    "https://tw.linkedin.com/in/信宏-陳-607aaa193",
+    "https://tw.linkedin.com/in/怡寧-張-58877916b",
+    "https://www.linkedin.com/",
+    "https://in.linkedin.com/company/yash-technologies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 谷電機工業",
+   "results": [
+    "https://www.facebook.com/谷電機工業株式会社-494175140678062/",
+    "https://www.facebook.com/谷電機工業株-148612451861814/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/hiroaki.kawanishi.3/",
+    "https://www.facebook.com/digitalfarminc/posts/創業52年を誇る谷電機工業株式会社本社東京都台東区のコーポレートサイトをフルリニューアルリリースいたしましたweb制作事例httpswwwdigital-far/2787987451289550/",
+    "https://www.facebook.com/p/株式会社-谷建工業-100067771658691/",
+    "https://www.facebook.com/GUUMIN.ELECTRIC/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "谷電機工業 note 社長",
+   "results": [
+    "https://jp.linkedin.com/in/興衛-谷-1a956b48",
+    "https://tanidenki.co.jp/company/",
+    "https://compalyze.co.jp/company/6010601004599",
+    "https://www.tanidenki.co.jp/",
+    "https://tanikiden.co.jp/modules/outline/",
+    "https://www.nagoya-denki.co.jp/company/directors/",
+    "https://www.facebook.com/chubudenki/posts/谷社長が前回の投稿11行のネガティブな文章を下の行から1行ずつ読むとポジティブな内容に変わるという文章の谷真孝バージョンを作成されましたのでご紹介します-未来は/2523228484633567/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "谷電機工業 X 投稿",
+   "results": [
+    "https://www.tanidenki.co.jp/",
+    "https://tanidenki.co.jp/company/",
+    "https://www.facebook.com/谷電機工業株式会社-494175140678062/",
+    "https://x.com/yashichi_w/status/2062875290674884836",
+    "https://tanikiden.co.jp/",
+    "https://x.com/Tanigami_yamato/status/2126918998046777710",
+    "http://www.tani-denki.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式13頁／PDF・画像12件／外部14頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像12件／外部14頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式13頁／PDF・画像12件／外部14頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式13頁／PDF・画像12件／外部14頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式13頁／PDF・画像12件／外部14頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式13頁／PDF・画像12件／外部14頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式13頁／PDF・画像12件／外部14頁・検索9回）"
+ }
+}

@@ -1,0 +1,1220 @@
+{
+ "name": "Addsearch",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T08:13:33.587358+00:00",
+ "official_url": "https://www.addsearch.com",
+ "identified_by": "given",
+ "profile": {
+  "料金": [
+   {
+    "label": "Pricing published",
+    "value": "Yes, all tiers Grow/Grow Plus yes; Elevate not published",
+    "url": "https://www.addsearch.com/blog/algolia-pricing/",
+    "pass": 1
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$316,000",
+    "url": "https://prospeo.io/c/addsearch-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/addsearch-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Töölönkatu 4, Helsinki, Southern Finland 00100, FI",
+    "url": "https://prospeo.io/c/addsearch-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2013",
+    "url": "https://prospeo.io/c/addsearch-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Find the right content instantly with fast, relevant results.",
+    "url": "https://www.addsearch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Get instant answers to specific questions, grounded in your content.",
+    "url": "https://www.addsearch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Keep your data protected and responses reliable.",
+    "url": "https://www.addsearch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Experience the all-in-one AI search and conversational content discovery platform.",
+    "url": "https://www.addsearch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Read all the latest updates from our press releases",
+    "url": "https://www.addsearch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Security, privacy, and legal resources",
+    "url": "https://www.addsearch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Visitors don’t just search, they decide. AddSearch helps them find what they need from your own content, through search or conversation, and guides them along the right path to the action that matters most to your business.",
+    "url": "https://www.addsearch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Deliver Faster Content and Product Discovery",
+    "url": "https://www.addsearch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Transform how users interact with your site and help visitors find relevant content without having to dig through irrelevant results.",
+    "url": "https://www.addsearch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Lower Support and Helpdesk Pressure",
+    "url": "https://www.addsearch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Improve customer self-service by reducing the pressure on your helpdesk and inbox. Empower customers to answer their own questions through easy-to-find information.",
+    "url": "https://www.addsearch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Refine results by categories, content types, or custom metadata.",
+    "url": "https://www.addsearch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Smart AI-generated summaries based on your content",
+    "url": "https://www.addsearch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise Search, Fully Tailored to Your Needs",
+    "url": "https://www.addsearch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AddSearch is SOC 2 certified, iterating our dedication to data security and privacy. We are committed to providing a top-tier site search solution that prioritizes protecting your valuable data.",
+    "url": "https://www.addsearch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive Insights",
+    "url": "https://www.addsearch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Get insights into website user search behavior with data on keywords, clicks, and click-through rates to better understand and improve search performance.",
+    "url": "https://www.addsearch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AddSearch leverages AI to identify trending patterns and reorganize search results accordingly. Our extensive set of Ranking Tools ensure that the most popular content is prioritized according to set ranking parameters (links, pricing, etc.) to help boost visibility.",
+    "url": "https://www.addsearch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our recommendation system is a tool to assist with upselling and content discovery. It helps you personalize site search experiences by providing smart, tailored recommendations that keep visitors engaged.",
+    "url": "https://www.addsearch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Decide which content appears on top of your site based on keywords. A powerful tool to enforce more visibility to the most important content and products.",
+    "url": "https://www.addsearch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Add promotions to your search results to bring spotlight to special offers or important announcements. Promotions appear when selected keywords are used. This feature is fully customizable in design.",
+    "url": "https://www.addsearch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Please select an accordion item to view the associated video.",
+    "url": "https://www.addsearch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See how our customers improved UX and increased conversions.",
+    "url": "https://www.addsearch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Nintex switched to AddSearch for a scalable, low-maintenance search solution that empowered their team and improved user experience.",
+    "url": "https://www.addsearch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How ESAB Doubled Click-Through Rates on Key Products",
+    "url": "https://www.addsearch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Join Partner Program - AddSearch",
+    "url": "https://www.addsearch.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Find the right content instantly with fast, relevant results.",
+    "url": "https://www.addsearch.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Get instant answers to specific questions, grounded in your content.",
+    "url": "https://www.addsearch.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Keep your data protected and responses reliable.",
+    "url": "https://www.addsearch.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Experience the all-in-one AI search and conversational content discovery platform.",
+    "url": "https://www.addsearch.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Read all the latest updates from our press releases",
+    "url": "https://www.addsearch.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Security, privacy, and legal resources",
+    "url": "https://www.addsearch.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Digital agency, designer or developer? Add more value to your web projects with a customizable search solution.",
+    "url": "https://www.addsearch.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Search implementation can be a huge cost for your customer (and for you). We can create the search design and implementation for you, so you can take care of the overall customer management and website project.",
+    "url": "https://www.addsearch.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "If you decide to do everything yourself, our tools and support team ensure your project is done in no time. Search implementation is a breeze with our developer-friendly toolset:",
+    "url": "https://www.addsearch.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "All search cases are different. From various platforms to customization opportunities – AddSearch is the tool you can use for all of your customers. It works with any CMS, so you don’t need to worry if your new customer works with WordPress or an old legacy platform.",
+    "url": "https://www.addsearch.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "It also perfectly pulls in content from different platforms into one search. If you have a blog, support pages, and products on different pages, combining them into one fluent search is not a problem with AddSearch.",
+    "url": "https://www.addsearch.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Partner Program Agreement",
+    "url": "https://www.addsearch.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Our search is wonderful for websites, online catalogs, media sites, and ecommerce stores, as well as can be used in various custom projects where accurate search is important.",
+    "url": "https://www.addsearch.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": ", what kind of implementations they have had and how they have improved their website results with AddSearch.",
+    "url": "https://www.addsearch.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "“Search is often an afterthought. It’s a feature that is expected in web, but rarely gets a proper design or enough development time. For the most part, it ends up being barely functional and nearly useless for the end-user.",
+    "url": "https://www.addsearch.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Instant results with page previews alone are usually far beyond the minimal development budget for the search, but with AddSearch you can have them and give your end-user something really useful and valuable, for a change.”",
+    "url": "https://www.addsearch.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Join Agency Partner Program",
+    "url": "https://www.addsearch.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Find the right content instantly with fast, relevant results.",
+    "url": "https://www.addsearch.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Get instant answers to specific questions, grounded in your content.",
+    "url": "https://www.addsearch.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Keep your data protected and responses reliable.",
+    "url": "https://www.addsearch.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Experience the all-in-one AI search and conversational content discovery platform.",
+    "url": "https://www.addsearch.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Read all the latest updates from our press releases",
+    "url": "https://www.addsearch.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Security, privacy, and legal resources",
+    "url": "https://www.addsearch.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "From 55 sites to one unified conversational search experience: how Mettro rebuilt Carpet One’s content discovery",
+    "url": "https://www.addsearch.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "From 55 sites to one unified conversational search experience: how Mettro rebuilt Carpet One's content discovery",
+    "url": "https://www.addsearch.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "“We wanted a ready-made search product as we did...",
+    "url": "https://www.addsearch.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "We spoke with David Gladson, Director of Marketing at Point Loma Nazarene University, to learn how they upgraded their internal...",
+    "url": "https://www.addsearch.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "This case study explores how Robert Gordon University fixed its internal site search, improving user experience and driving a 30%...",
+    "url": "https://www.addsearch.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "PLNU’s Improved Site Search Sees 33% Spike in Student Engagement",
+    "url": "https://www.addsearch.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "https://www.addsearch.com/wp-content/uploads/2025/05/nintex-video.mp4",
+    "url": "https://www.addsearch.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "We spoke with Jason Miller, Corporate Marketing Web Developer...",
+    "url": "https://www.addsearch.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "How ESAB Doubled Click-Through Rates on Key Products with AddSearch",
+    "url": "https://www.addsearch.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "With 40+ localized sites and a vast product catalog, ESAB...",
+    "url": "https://www.addsearch.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Join Agency Partner Program",
+    "url": "https://www.addsearch.com/customers/",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Join Agency Partner Program",
+    "url": "https://www.addsearch.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Join Partner Program - AddSearch",
+    "url": "https://www.addsearch.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Partner Program Agreement",
+    "url": "https://www.addsearch.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Join Agency Partner Program",
+    "url": "https://www.addsearch.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Join Agency Partner Program",
+    "url": "https://www.addsearch.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Become an AddSearch Partner: Agencies & Developers",
+    "url": "https://www.addsearch.com/become-an-addsearch-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Who is the Partner Program for?",
+    "url": "https://www.addsearch.com/become-an-addsearch-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "The Solution Partner program is designed for agencies and service providers.",
+    "url": "https://www.addsearch.com/become-an-addsearch-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Who is the Affiliate Partner Program for?",
+    "url": "https://www.addsearch.com/become-an-addsearch-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you’re a business owner, a digital marketer, or a web developer, the Affiliate Partner program is for you. Join us in showcasing the potential of site search and discovery—all while establishing an additional source of income on the side.",
+    "url": "https://www.addsearch.com/become-an-addsearch-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Join Agency Partner Program",
+    "url": "https://www.addsearch.com/become-an-addsearch-partner/",
+    "pass": 1
+   },
+   {
+    "quote": "Join Agency Partner Program",
+    "url": "https://www.addsearch.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Join Agency Partner Program",
+    "url": "https://www.addsearch.com/industry/",
+    "pass": 1
+   },
+   {
+    "quote": "Customizable to match your brand and design system",
+    "url": "https://www.addsearch.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Join Agency Partner Program",
+    "url": "https://www.addsearch.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Join Agency Partner Program",
+    "url": "https://www.addsearch.com/addsearch-experience/",
+    "pass": 1
+   },
+   {
+    "quote": "Join Agency Partner Program",
+    "url": "https://www.addsearch.com/customers/nintex/",
+    "pass": 1
+   },
+   {
+    "quote": "Join Agency Partner Program",
+    "url": "https://www.addsearch.com/customers/soka-university/",
+    "pass": 1
+   },
+   {
+    "quote": "Join Agency Partner Program",
+    "url": "https://www.addsearch.com/customers/esab/",
+    "pass": 1
+   },
+   {
+    "quote": "Join Agency Partner Program",
+    "url": "https://www.addsearch.com/blog/algolia-pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Join Agency Partner Program",
+    "url": "https://www.addsearch.com/careers/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "20% Revenue Share",
+    "url": "https://www.addsearch.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Better Site Search for Barracuda",
+    "url": "https://www.addsearch.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "With over 12 years of specialized search expertise, we empower leading brands—from Fortune 500s to growing startups—to create fast, intuitive on-site search that enhances product and content discovery.",
+    "url": "https://www.addsearch.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes! AI Answers can be used independently or as part of the complete AddSearch internal search solution. Whether you're enhancing an existing search setup or starting fresh, it's flexible to your needs.",
+    "url": "https://www.addsearch.com/addsearch-experience/",
+    "pass": 1
+   },
+   {
+    "quote": "With 40+ localized sites and a vast product catalog, ESAB needed a better way to connect users with what they were looking for. We spoke with Darrin Elkins, Global Web and Digital Development Manager at ESAB, to find out how they did it with AddSearch.",
+    "url": "https://www.addsearch.com/customers/esab/",
+    "pass": 1
+   },
+   {
+    "quote": "“Recently, we started to focus heavily on the UX of our website, and search is a big part of how users feel about us. We have a wide range of products, and it’s essential that website visitors find what they need.”",
+    "url": "https://www.addsearch.com/customers/esab/",
+    "pass": 1
+   },
+   {
+    "quote": "Rohit Chavane is the Growth Marketing Manager at AddSearch. He works on driving user acquisition, improving conversion funnels, and creating strategies that help businesses get more out of site search. He has built and scaled micro-saas projects and enjoys working with early-stage founders on growth challenges.",
+    "url": "https://www.addsearch.com/blog/algolia-pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "We are a SaaS company, owned by saas.group, providing advanced and easy-to-use site search solutions for organizations of all sizes.",
+    "url": "https://www.addsearch.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Benefits for Finland-based employees",
+    "url": "https://www.addsearch.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "AddSearch Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/addsearch-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At AddSearch",
+    "url": "https://prospeo.io/c/addsearch-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/addsearch-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/addsearch-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/addsearch-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of AddSearch?",
+    "url": "https://prospeo.io/c/addsearch-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "AddSearch generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/addsearch-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/addsearch-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/addsearch-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does AddSearch have?",
+    "url": "https://prospeo.io/c/addsearch-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/addsearch-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "AddSearch Revenue 2024: $2.6M Est.",
+    "url": "https://getlatka.com/companies/addsearch",
+    "pass": 3
+   },
+   {
+    "quote": "AddSearch has not published its revenue. GetLatka estimates it at about $2.6M a year (October 2024).",
+    "url": "https://getlatka.com/companies/addsearch",
+    "pass": 3
+   },
+   {
+    "quote": "All 3 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/addsearch",
+    "pass": 3
+   },
+   {
+    "quote": "AddSearch CEO & employees",
+    "url": "https://getlatka.com/companies/addsearch",
+    "pass": 3
+   },
+   {
+    "quote": "Helena Rebane is CEO of AddSearch. AddSearch had 18 employees (October 2024, LinkedIn), down from 22 a year earlier.",
+    "url": "https://getlatka.com/companies/addsearch",
+    "pass": 3
+   },
+   {
+    "quote": "What is AddSearch's revenue?",
+    "url": "https://getlatka.com/companies/addsearch",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates AddSearch's revenue at about",
+    "url": "https://getlatka.com/companies/addsearch",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does AddSearch have?",
+    "url": "https://getlatka.com/companies/addsearch",
+    "pass": 3
+   },
+   {
+    "quote": "employees in October 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/addsearch",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/addsearch",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/addsearch",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "This case study explores how Robert Gordon University fixed its internal site search, improving user experience and driving a 30%...",
+    "url": "https://www.addsearch.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "This case study shares how Soka University of America transformed its search function with AddSearch, eliminating developer reliance and making...",
+    "url": "https://www.addsearch.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Nintex Case Study: Switching From Coveo | AddSearch",
+    "url": "https://www.addsearch.com/customers/nintex/",
+    "pass": 1
+   },
+   {
+    "quote": "Soka University Case Study: Federated Search | AddSearch",
+    "url": "https://www.addsearch.com/customers/soka-university/",
+    "pass": 1
+   },
+   {
+    "quote": "This case study shares how Soka University of America transformed its search function with AddSearch, eliminating developer reliance and making information accessible across multiple domains.",
+    "url": "https://www.addsearch.com/customers/soka-university/",
+    "pass": 1
+   },
+   {
+    "quote": "ESAB Case Study: 2-3x Search Click-Through | AddSearch",
+    "url": "https://www.addsearch.com/customers/esab/",
+    "pass": 1
+   },
+   {
+    "quote": "is a global leader in welding and cutting solutions, serving industrial customers across every continent. Their website supports over 40 localized versions, housing a wide range of product pages, technical documents, and support content.",
+    "url": "https://www.addsearch.com/customers/esab/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "All plans include standard support (email, live chat). Higher tiers may include priority or premium support with faster response times, online meetings, calls.",
+    "url": "https://www.addsearch.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "AddSearch is a search and recommendation engine for websites and online stores. It’s lightning fast, works on all devices, gives you full control and is easy to install. Our system has been built to scale to large amounts of users all across the globe. Try it out yourself or contact us for a demo and full implementation service.",
+    "url": "https://prospeo.io/c/addsearch-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/addsearch-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AddSearch: AI Site Search & Conversational Discovery — 6 days ago · How Long Does it Take to Implement AddSearch? AddSearch provides a custom search implementation that takes usually between 2-4 weeks, depending on the site complexity, how much content the site has and specific search functionalities.",
+    "url": "https://www.addsearch.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Addsearchを導入している企業一覧【6社】| BlueAIデータベース — Addsearch（Search engines）を導入している日本企業6社の一覧です。従業員数・業種・都道府県別の導入状況も確認できます。",
+    "url": "https://db.blueai.jp/technology/addsearch",
+    "pass": 3
+   },
+   {
+    "quote": "AddSearchとは？ | 機能や料金、導入事例をご紹介【キャプテラ】 — AddSearchを実際に使用したユーザーのレビューから、製品の機能や価格、メリットデメリットをご覧いただけます。 類似製品との比較も簡単、ぴったりのSaaSが見つかるはず！",
+    "url": "https://www.capterra.jp/software/172500/addsearch",
+    "pass": 3
+   },
+   {
+    "quote": "AddSearch利用状況統計：ウェブサイト・企業・国別 - StackScan — AddSearch は 1,285+ のウェブサイトで使われています。 国別の分布、AddSearch を使う主要なウェブサイトと企業を確認し、完全なリストをダウンロードできます。",
+    "url": "https://www.stackscan.com/ja/technology/addsearch",
+    "pass": 3
+   },
+   {
+    "quote": "AddSearch Docs: Install, Index and Tune Site Search — Guides for installing AddSearch, indexing your content, tuning ranking, using the REST API and reading search analytics on any website.",
+    "url": "https://www.addsearch.com/docs/addsearch-documentation/",
+    "pass": 3
+   },
+   {
+    "quote": "AddSearch - Wikipedia — AddSearch is a Helsinki -based company providing a hosted site search service that allows its users to set up a site search engine with a search API. [1][2][3][4]",
+    "url": "https://en.wikipedia.org/wiki/Addsearch",
+    "pass": 3
+   },
+   {
+    "quote": "AddSearch: AI Site Search & Conversational Discovery — 6 days ago · AddSearch Experience turns every query into a starting point, helping visitors refine, explore related topics, and dive deeper through AI guidance and conversation.",
+    "url": "https://www.addsearch.com/",
+    "pass": 3
+   },
+   {
+    "quote": "AddSearch Pricing: Search, AI Answers & Conversations — Compare AddSearch pricing for keyword search, AI Answers and AI Conversations. See starting prices per product or get custom pricing for broader needs.",
+    "url": "https://www.addsearch.com/pricing/",
+    "pass": 3
+   },
+   {
+    "quote": "AddSearch Newsroom - AddSearch — Jan 22, 2026 · Read the latest AddSearch press releases and company news, including the launch of AI Conversations for conversational website search.",
+    "url": "https://www.addsearch.com/news/",
+    "pass": 3
+   },
+   {
+    "quote": "AddSearch Customers: Case Studies & Testimonials — Real results from AddSearch customers: in-depth case studies, customer testimonials and live site search examples from education, B2B, media and ecommerce.",
+    "url": "https://www.addsearch.com/customers/",
+    "pass": 3
+   },
+   {
+    "quote": "AddSearch B2B Case Studies & Customer Successes — See how AddSearch solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/addsearch",
+    "pass": 3
+   },
+   {
+    "quote": "AddSearch Case Studies & Customer Success Stories - SourceForgeKokoro & Moi Case Study: AddSearch – AddSearch - Customer ...AddSearch: AI Site Search & Conversational Discovery13 AddSearch Case Studies, Success Stories, & Customer ...10 Manufacturing Case Studies [Detailed Review] [2026] — Read AddSearch case studies to learn how AddSearch can help your organization in 2026. Explore AddSearch cust",
+    "url": "https://sourceforge.net/software/product/AddSearch/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Kokoro & Moi Case Study: AddSearch – AddSearch - Customer ... — AddSearch (Computer Software) partnered with Kokoro & Moi (Design) to solve key challenges. \"AddSearch - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/kokoro-moi/case-study/addsearch-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "AddSearch: AI Site Search & Conversational Discovery — 6 days ago · AddSearch helps them find what they need from your own content, through search or conversation, and guides them along the right path to the action that matters most to your business.",
+    "url": "https://www.addsearch.com/",
+    "pass": 3
+   },
+   {
+    "quote": "AddSearch Revenue, Funding & Valuation - prospeo.io — Funding Data Explore AddSearch 's funding history, including investment rounds, total capital raised, and key backers.",
+    "url": "https://prospeo.io/c/addsearch-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "AddSearch 2026 Company Profile: Valuation, Funding ...AddSearch - 2026 Company Profile, Team, Funding & Competitors ...AddSearch Revenue 2024: $2.6M Est. - LATKAAddSearch Stock Price, Funding, Valuation, Revenue ...AddSearch - Crunchbase Company Profile & FundingAddSearch – Estimated Net Worth, Growth & Competitor Overview … — Information on valuation, funding, acquisitions, investors, and executi",
+    "url": "https://pitchbook.com/profiles/company/60215-95",
+    "pass": 3
+   },
+   {
+    "quote": "AddSearch - 2026 Company Profile, Team, Funding & Competitors ... — Jan 24, 2026 · AddSearch is an acquired company based in Helsinki (Finland), founded in 2013 by Mikko Nurminen and Antti Ala-Ilkka. It operates as an Instant and Visual search for websites. AddSearch has raised $680K in funding. The company has 82 active competitors, including 28 funded and 10 that have exited.",
+    "url": "https://tracxn.com/d/companies/addsearch/__w0oOb7EWXdbCOHBqFwGP0ydOW0z6lMMM94BPBFIqkx0",
+    "pass": 3
+   },
+   {
+    "quote": "AddSearch Revenue 2024: $2.6M Est. - LATKA — Sep 2, 2026 · AddSearch is an E-Commerce Search Software company based in Helsinki, founded in 2013.",
+    "url": "https://getlatka.com/companies/addsearch",
+    "pass": 3
+   },
+   {
+    "quote": "AddSearch Stock Price, Funding, Valuation, Revenue ... — Jun 28, 2023 · See AddSearch funding rounds, investors, investments, exits and more. Evaluate their financials based on AddSearch's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/addsearch/financials",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "AddSearch - LinkedIn AddSearch is a fully-featured, enterprise-level, hosted and customizable site search. We crawl your website and the installation is a breeze with our hosted results views.",
+    "url": "https://www.linkedin.com/company/addsearch",
+    "pass": 3
+   },
+   {
+    "quote": "add Search - addSearch.in | LinkedInAdsearch - LinkedInHelena Rebane - CEO at AddSearch | LinkedInIlan Steemers - AddSearch | LinkedInMurat Yamak - VP of Commercial at AddSearch | LinkedInRohit Chavane - Growth Marketing at AddSearch | Founder of ... Experience: addSearch.in · Location: Chhattisgarh. View add Search’s profile on LinkedIn, a professional community of 1 billion members. Adsearch | 7",
+    "url": "https://in.linkedin.com/in/add-search-4750431aa",
+    "pass": 3
+   },
+   {
+    "quote": "Helena Rebane - CEO at AddSearch | LinkedInIlan Steemers - AddSearch | LinkedInMurat Yamak - VP of Commercial at AddSearch | LinkedInRohit Chavane - Growth Marketing at AddSearch | Founder of ... AddSearch is a Saas company that provides site search to more than 1800 websites from all over the world. Try AddSearch and discover the full potential of site search. Experiencia: AddSearch · Ubicación: ",
+    "url": "https://fi.linkedin.com/in/helenarebane",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "AddSearch - Facebook Apr 5, 2023 · Starting with us At AddSearch, we may not be working with policy decisions and affecting education on a global scale, but we do believe in starting with us. One thing we all have in common as a team is an enthusiasm for learning and continuously educating ourselves.",
+    "url": "https://www.facebook.com/addsearch/",
+    "pass": 3
+   },
+   {
+    "quote": "AddSearch - Looking for design inspiration? We have put ... Jul 17, 2019 · Recent Posts AddSearch Apr 5, 2023 We asked our customers and prospects in the machinery and industrial equipment solutions industry what their site search concerns and challenges were. Then our team of experts addressed those in our AMA webinar. Here's a quick look at what was discussed: https:",
+    "url": "https://www.facebook.com/addsearch/posts/looking-for-design-inspiration-we-have-put-together-6-search-designs-for-you-to-/1081699745360445/",
+    "pass": 3
+   },
+   {
+    "quote": "AddSearch - We extended our REST API with a Search... | Facebook Aug 9, 2017 · AddSearch Mar 15, 2023 According to Shopify, 70% of your website's visitors will leave in a minute if they don't find what they need. Site search can help win them over by giving them the results they want - but it helps to optimize your search. Let's talk about how: https://hubs.li/Q01GYL6T0 Randhawa Bal and चैट्स ...",
+    "url": "https://www.facebook.com/addsearch/posts/we-extended-our-rest-api-with-a-search-endpoint-this-new-endpoint-makes-it-possi/671756649688092/",
+    "pass": 3
+   },
+   {
+    "quote": "AddSearch - When you want to have a search bar on your ... Sep 22, 2020 · Recent Posts AddSearch Apr 5, 2023 We asked our customers and prospects in the machinery and industrial equipment solutions industry what their site search concerns and challenges were. Then our team of experts addressed those in our AMA webinar. Here's a quick look at what was discussed: https:",
+    "url": "https://www.facebook.com/addsearch/posts/when-you-want-to-have-a-search-bar-on-your-website-what-does-it-actually-meanit-/1440355479494868/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "@AddSearch | X The latest posts from @AddSearch",
+    "url": "https://x.com/AddSearch",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.addsearch.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.addsearch.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.addsearch.com/customers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.addsearch.com/become-an-addsearch-partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.addsearch.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.addsearch.com/industry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.addsearch.com/pricing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.addsearch.com/addsearch-experience/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.addsearch.com/customers/nintex/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.addsearch.com/customers/soka-university/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.addsearch.com/customers/esab/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.addsearch.com/blog/algolia-pricing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.addsearch.com/careers/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://db.blueai.jp/technology/addsearch",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.capterra.jp/software/172500/addsearch",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stackscan.com/ja/technology/addsearch",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Addsearch",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/addsearch",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://sourceforge.net/software/product/AddSearch/case-studies/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/kokoro-moi/case-study/addsearch-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/addsearch-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/60215-95",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/addsearch/__w0oOb7EWXdbCOHBqFwGP0ydOW0z6lMMM94BPBFIqkx0",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://getlatka.com/companies/addsearch",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/addsearch",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/in/add-search-4750431aa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fi.linkedin.com/in/helenarebane",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/addsearch/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/addsearch/posts/looking-for-design-inspiration-we-have-put-together-6-search-designs-for-you-to-/1081699745360445/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/addsearch/posts/we-extended-our-rest-api-with-a-search-endpoint-this-new-endpoint-makes-it-possi/671756649688092/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/addsearch/posts/when-you-want-to-have-a-search-bar-on-your-website-what-does-it-actually-meanit-/1440355479494868/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AddSearch",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Addsearch 日本 導入",
+   "results": [
+    "https://www.addsearch.com/",
+    "https://db.blueai.jp/technology/addsearch",
+    "https://www.capterra.jp/software/172500/addsearch",
+    "https://www.stackscan.com/ja/technology/addsearch",
+    "https://www.addsearch.com/docs/addsearch-documentation/",
+    "https://my-best.ai/aeo/bot-directory/operators/addsearch/",
+    "https://car.watch.impress.co.jp/docs/news/impression/2157014.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Addsearch 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://chigai-hikaku.com/?p=36920",
+    "https://www.adm.com/en-us/standalone-pages/adm-japan/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Addsearch Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Addsearch",
+    "https://www.addsearch.com/",
+    "https://www.addsearch.com/docs/addsearch-documentation/",
+    "https://www.addsearch.com/pricing/",
+    "https://www.addsearch.com/news/",
+    "https://www.addsearch.com/about/",
+    "https://www.addsearch.com/product/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Addsearch manufacturing customer case study",
+   "results": [
+    "https://www.addsearch.com/customers/",
+    "https://www.casestudies.com/company/addsearch",
+    "https://sourceforge.net/software/product/AddSearch/case-studies/",
+    "https://www.casestudies.com/company/kokoro-moi/case-study/addsearch-customer-case-study",
+    "https://www.addsearch.com/",
+    "https://www.featuredcustomers.com/vendor/addsearch/case-studies",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Addsearch white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://aws.amazon.com/partners/programs/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Addsearch founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/addsearch-revenue",
+    "https://pitchbook.com/profiles/company/60215-95",
+    "https://tracxn.com/d/companies/addsearch/__w0oOb7EWXdbCOHBqFwGP0ydOW0z6lMMM94BPBFIqkx0",
+    "https://getlatka.com/companies/addsearch",
+    "https://www.cbinsights.com/company/addsearch/financials",
+    "https://www.crunchbase.com/organization/addsearch",
+    "https://compworth.com/company/addsearch"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Addsearch",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/tag/MTG",
+    "https://note.com/shinydd/n/nc9c8e93add7c?hl=en",
+    "https://note.com/amazon_ads_lab/n/neb4add61af90?hl=en",
+    "https://note.com/ken_adventure/n/n1c9925add530?hl=en",
+    "https://note.com/amane_marke_th/n/n0671b85b47bc?hl=en",
+    "https://note.com/take1029tomar/n/necbf91c49751"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Addsearch",
+   "results": [
+    "https://x.com/",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://blog.x.com/engineering/en_us/topics/infrastructure/2022/stability-and-scalability-for-search",
+    "https://help.x.com/en/using-x/x-advanced-search",
+    "https://x.com/hashtag/AddPoetryToNovember",
+    "https://help.x.com/en/using-x/x-search",
+    "https://business.x.com/en/advertising"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Addsearch",
+   "results": [
+    "https://www.linkedin.com/company/addsearch",
+    "https://in.linkedin.com/in/add-search-4750431aa",
+    "https://fr.linkedin.com/company/cabinet-adsearch",
+    "https://fi.linkedin.com/in/helenarebane",
+    "https://es.linkedin.com/in/ilansteemers",
+    "https://fi.linkedin.com/in/murat-yamak",
+    "https://in.linkedin.com/in/rohitchavane"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Addsearch",
+   "results": [
+    "https://www.facebook.com/addsearch/",
+    "https://www.facebook.com/addsearch/posts/looking-for-design-inspiration-we-have-put-together-6-search-designs-for-you-to-/1081699745360445/",
+    "https://www.facebook.com/addsearch/posts/we-extended-our-rest-api-with-a-search-endpoint-this-new-endpoint-makes-it-possi/671756649688092/",
+    "https://www.facebook.com/addsearch/posts/when-you-want-to-have-a-search-bar-on-your-website-what-does-it-actually-meanit-/1440355479494868/",
+    "https://www.facebook.com/addsearch/posts/addsearch-gives-you-various-tools-to-control-which-content-is-included-your-sear/235815259948902/",
+    "https://www.facebook.com/addsearch/posts/custom-site-search-up-and-running-in-a-matter-of-days-check-out-our-search-ui-li/1384832975047119/",
+    "https://www.facebook.com/sourceforgenet/videos/powerful-personalized-site-search-addsearch-sourceforge-podcast-episode-51/23984297324544258/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Addsearch note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.addsearch.com/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/sadaaki",
+    "https://www.addsearch.com/news/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Addsearch X 投稿",
+   "results": [
+    "https://www.addsearch.com/",
+    "https://x.com/AddSearch",
+    "https://www.addsearch.com/docs/api/",
+    "https://www.addsearch.com/docs/addsearch-documentation/",
+    "https://app.addsearch.com/signup/",
+    "https://www.addsearch.com/docs/indexing/choosing-index/",
+    "https://x.com/MartinShkreli/status/2126478812020179293"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部27頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部27頁・検索12回）"
+ }
+}

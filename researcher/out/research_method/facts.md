@@ -4978,6 +4978,8 @@
 ## 統計の速報と確報の改訂の大きさを測る実務（平均改訂・平均絶対改訂・片寄りの検定・日本の統計の例）（revision analysis mean revision mean absolute revision bias test preliminary estimates real-time data）
 - 文脈：突き合わせ
 - 手順・やり方：
+  - 「iii) The introduction of new methods and concepts: e.g. improvements in the estimation methods, changes in classifications, introduction of new definitions;」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「Eurostat (2014), “Memobust Handbook on Methodology of Modern Business Statistics”.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
   - 「Conceptualization, Formal analysis, Investigation, Methodology, Software, Writing – original draft, Writing – review & editing」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
   - 「Conceptualization, Methodology」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
   - 「], while the residual density method was applied to estimate the distribution of revised updates in weekly ILI data [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
@@ -4991,25 +4993,26 @@
   - 「]. However, these macroeconomic methods are not directly transferable to public health contexts. Revisions in public health data are driven by health-seeking behavior and the administrative practices of public health agencies which are influenced by operational constraints, staffing capacity, and evolving reporting protocols, etc.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
   - 「In this paper, we introduce Delphi Revision Forecast (Delphi-RF), a robust and operational framework for correcting data revisions, which is openly available at」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
   - 「Fig 1. Overview of the Delphi-RF framework.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
-  - 「(A) Preparatory step: early exploration of historical revisions to define the target lag」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
-  - 「presents the proposed model, the evaluation framework, and the adaptive modeling protocol.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
 - 突き合わせ・推定：
-  - 「to predict real GDP growth. When the model is estimated using our preferred method, its out-of-」（https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf）
-  - 「be used to estimate recursive regressions and forecasts of real GDP growth running from 1990:Q1」（https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf）
-  - 「forecasting equation is estimated is extended, the vintage of the data used to estimate the equation is」（https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf）
-  - 「estimated with 1999:Q1-vintage data, one uses the prediction of an equation estimated with」（https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf）
-  - 「1990:Q1-vintage data to forecast GDP growth in 1990:Q1, the prediction of an equation estimated」（https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf）
-  - 「Rather than use end-of-sample-vintage data to estimate their forecasting equations, we argue」（https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf）
-  - 「We further argue that first-available official estimates should be used for the left-hand-side variable」（https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf）
-  - 「when estimating the forecasting equation. First-available estimates ought to be used on the」（https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf）
-  - 「growth and early estimates of (say) employment growth will typically be different from that」（https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf）
-  - 「between GDP growth and estimates of employment growth available several years after the fact. It」（https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf）
-  - 「release is an efficient estimate of subsequent releases, meaning that revisions to the initial release」（https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf）
-  - 「assumption holds, unbiased estimates of the parameters linking true GDP growth to the real-time-」（https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf）
-  - 「hand side of the estimated equation. Less obviously, the parameter estimates obtained using initial-」（https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf）
-  - 「this additional information is extraneous noise. Even if the government’s initial estimates are not」（https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf）
-  - 「], while the residual density method was applied to estimate the distribution of revised updates in weekly ILI data [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
+  - 「Given a particular indicator (that is, a time series) and two subsequent estimates of it, which both refer to the same period」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「is a a preliminary (or earlier) estimate and」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「a later (more recent) estimate of the indicator. This definition of revision is used when dealing with indicators measured in growth rates (period-on-period or year-on-year growth rates). Instead, when dealing with revisions to values in level, we define revisions in relative terms:」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「represents the point in time when the vintage that contained that particular estimate of the indicator was released, that is, when the indicator relative to time」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「was estimated. The real-time dataset is constructed as follows.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「, from the preliminary estimates to the latest (such information is useful to assess the reliability of the earlier estimates). Finally, when triangles are read along the main diagonal (or the first sub-diagonal, or the second sub-diagonal, …), they give the time series of the first (or second, or third, …) releases. To be more specific, assuming that」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「is the preliminary estimate of the indicator relative to time」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「It is easy to understand why it is called triangle, since the grey part of the table represents forecasts and not data that is actually available at the moment of its release. The first column collects the subsequent revisions that have been made to update the estimate of the indicator relative to time」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「Correlation between revision and earlier estimate (test if revisions are "noise").」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「is statistically significant, this implies that there was information available at the time of the first estimate which was not efficiently exploited and therefore the revisions can be interpreted as "noise".」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「Correlation between revision and earlier estimate (test if revisions are "news").」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「are the standard deviations of the latest and preliminary estimates, respectively, and」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「is the proportion of MSR which is not caused by systematic differences between earlier and later estimates.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
 - 一次情報の探し方：
+  - 「https://ec.europa.eu/eurostat/cros/system/files/Quality Aspects-02-T-Revisions of Economic Official Statistics v1.0.pdf」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「https://ec.europa.eu/eurostat/documents/4031688/8971242/KS-02-18-142-EN-N.pdf/e7f85f07-91db-4312-8118-f729c75878c7?t=1528447068000」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF.pdf/42d365e5-8a65-42f4-bc0b-aacb02c93cf7?t=1558683870000」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
   - 「pcbi.1013709.s002.pdf」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
   - 「(1.4MB, pdf)」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
   - 「1) We ask that a manuscript source file is provided at Revision. Please upload your manuscript file as a .doc, .docx, .rtf or .tex. If you are providing a .tex file, please upload it under the item type u2018LaTeX Source Fileu2019 and leave your .pdf version as the item type u2018Manuscriptu2019.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
@@ -5022,10 +5025,12 @@
   - 「戦後の統計体系の見直しに向けた作業が内閣府の統計委員会を中心に行われている」（https://nira.or.jp/paper/report0810.pdf）
   - 「現在の統計体系は、戦後の混乱した日本経済を建て直し、国民生活の安定を確保する」（https://nira.or.jp/paper/report0810.pdf）
   - 「こうした中で実施された 60年ぶりの今回の統計法の全面改訂は、 新たな時代にふさ」（https://nira.or.jp/paper/report0810.pdf）
-  - 「わしい統計の構築に向けた幕開けといえるものである」（https://nira.or.jp/paper/report0810.pdf）
-  - 「本年秋には、 「公的統計の整備」（https://nira.or.jp/paper/report0810.pdf）
-  - 「時代から取り残されつつある現在の統計体系を見直すには、多様なアクターが参加」（https://nira.or.jp/paper/report0810.pdf）
 - 失敗・落とし穴：
+  - 「The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「It indicates the average size of the revisions. However, unlike the mean revision, it does not provide an indication of the directional bias and it is therefore more stable.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「Finally, this correlation measure is used to assess wether there is bias in the revision process (that is, if the revision process is in some way predictable).」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「Is the average level of revision close to zero, or is there an indication that a possible bias exists in the earlier estimate?」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
   - 「asymptotes. On the other hand, we want our model to remain adaptive. Data revision dynamics evolve over time, and training on outdated data could result in model mismatch or bias. Selecting a target lag」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
   - 「The mean revision quantifies systematic bias in the revisions:」（https://rdrr.io/cran/reviser/f/inst/doc/revision-analysis.Rmd）
   - 「\text{Bias} = \bar{r} = \frac{1}{N} \sum_{t=1}^{N} r_t^{f}」（https://rdrr.io/cran/reviser/f/inst/doc/revision-analysis.Rmd）
@@ -5036,12 +5041,10 @@
   - 「data. The study of Aruoba (2008) diagnoses revisions to US national accounts to be biased」（https://www.ifo.de/DocDL/cesifo1_wp10315.pdf）
   - 「unbiased, efficientandunpredictable. Itturnsoutthatthefirstestimatesinregionalaccounts」（https://www.ifo.de/DocDL/cesifo1_wp10315.pdf）
   - 「the exception of gross fixed capital formation—are unbiased, efficient and accurate.」（https://www.ifo.de/DocDL/cesifo1_wp10315.pdf）
-  - 「tant properties. First, they should be unbiased in the sense: E」（https://www.ifo.de/DocDL/cesifo1_wp10315.pdf）
-  - 「Unbiasedness can be investigated across the regressions by testing whetherα = 0. If up-」（https://www.ifo.de/DocDL/cesifo1_wp10315.pdf）
-  - 「and downward revisions equalize, no systematic bias in any direction exists. Efficiency of the」（https://www.ifo.de/DocDL/cesifo1_wp10315.pdf）
-  - 「together with thep-values from the tests on unbiasedness, efficiency, and predictability.」（https://www.ifo.de/DocDL/cesifo1_wp10315.pdf）
-  - 「and Saarland values for 2009 might possibly be severely biased due to the influence of general」（https://www.ifo.de/DocDL/cesifo1_wp10315.pdf）
 - 実例：
+  - 「(for example, a given month or quarter) a revision can be defined as」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「. However, most often, the real-time dataset is read diagonally, since this allows to build time series of revisions on which the descriptive analysis is carried out. For example, the main diagonal (in red) collects all the data series when it was first released, the first sub-diagonal (in orange) collects all the data series after it was revised once, and so on.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「As an example, the file below reports a revision triangle of the GDP series, and it has been published to demonstrate the reliability of the GDP estimates for the Euro area. The reported revision triangle is relative to the period 2017:Q4-2020:Q3. In particular, this example shows an application to the Quarter on Quarter percentage rates of changes of seasonally and calendar adjusted GDP.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
   - 「Several studies have addressed data revision and reporting delay issues, particularly in the context of seasonal infectious diseases with extensive weekly surveillance data. Early approaches relied on relatively simple statistical models. For instance, linear regression was used to adjust provisional data and forecast ILI case counts across 15 Latin American countries [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
   - 「]. More recent efforts have focused on probabilistic and Bayesian frameworks to better handle uncertainty and temporal variation in delays. A flexible Bayesian model, Nowcasting by Bayesian Smoothing (NobBS), was introduced to accommodate time-varying delay distributions and improve uncertainty quantification for dengue and ILI case counts [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
   - 「]. Other approaches have incorporated structured or semi-mechanistic models. For example, to nowcast delayed norovirus cases in England during winter 2023/24, three models—a generalized additive model, a Bayesian structural time series model incorporating syndromic surveillance data, and the semi-mechanistic Bayesian delay model EpiNowcast [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
@@ -5054,9 +5057,6 @@
   - 「Beyond evaluating the performance of our proposed method, we compare it against established approaches such as Epinowcast and NobBS in terms of both forecast accuracy and computational efficiency for count-type public health data. We further demonstrate the adaptability of our framework by extending it to weekly datasets, including dengue and ILI case counts.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
   - 「COVID-19 cases in MA:」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
   - 「The Massachusetts Department of Public Health (MA-DPH) provides a comprehensive revision history of COVID-19 case reporting [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
-  - 「]. This dataset includes the 7-day moving average of confirmed COVID-19 cases, updated daily from 2021-01-01, until 2022-07-08. After this date, the reporting frequency transitioned to weekly updates, occurring every Thursday. The initial release of the report for a reference date」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
-  - 「, over 90% of the confirmed cases for a given reference date are reported within 7 days. Given this pattern, developing a data revision forecasting model for weekly reports is unnecessary.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
-  - 「, across reporting lags. For count-type data (e.g., the number of confirmed cases),」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12646461/）
 
 ## 競合・非上場の売上の調べ方を手順で書いた実務記事（公開情報の組み合わせ・推定の式・失敗例）（how to research competitor revenue private company step by step sources）
 - 文脈：推定
@@ -6366,38 +6366,39 @@
 ## 統計の改訂分析の実務（平均改訂・平均絶対改訂・符号・検定）（revision analysis official statistics mean revision mean absolute revision）
 - 文脈：統計
 - 手順・やり方：
+  - 「and reliability as minimizing GDP revisions. SAs rely in one of the compilation methods described above」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「revisions should not be neglected. To that end. we follow the framework of Galvao (2017) to construct」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「3 we analyse the unconditional properties of data revisions . Section 4 outlines our theoretical framework」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「policy making purposes. In particular, we qualify methodological changes as revisions. For instance」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「ESA2010 methodology in September 2014 are both considered as data revisions.」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「period where the restrictions imposed on the movement of people aﬀected the traditional methods of data」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「and methodological notes that are available on their website. See for instance Eurostat: https://」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「Following Aruoba (2008) methodology, we start by assessing the statistical behaviour of revisions based」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「The ﬁrst step is to assess the ﬁrst statistical property, i.e. the desirability of total revisions mean to be」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「Analysis, Methods, and Applications in Macroeconomics and Finance, for comments and support. All remaining errors are our own.」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
   - 「Topic 4 Revisions Analysis | Time Series Methods for Official Statistics」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
   - 「Time Series Methods for Official Statistics」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
   - 「The introduction of new methods and concepts: e.g. improvements in the estimation methods, changes in classifications, introduction of new definitions;」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
   - 「Eurostat (2014), “Memobust Handbook on Methodology of Modern Business Statistics”.」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
   - 「Significant methodological changes, such as classification amendments or base year changes, result in revisions」（https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/20677.pdf）
-  - 「addressing various methodological aspects of STS. The first section reviews past evidence on revisions to STS」（https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/20677.pdf）
-  - 「(routine revisions), however methodological changes can also cause data revisions with later data releases. Please」（https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/20677.pdf）
-  - 「• Methodological changes and changes of the reference and base year introducemain revisionsthat may be」（https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/20677.pdf）
-  - 「Methodological changes」（https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/20677.pdf）
-  - 「Methodological changes, including changes of definitions and classifications, are important reasons for major」（https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/20677.pdf）
-  - 「In February 2012 the European Statistical System Committee (ESSC) approved guidelines on how to deal with the」（https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/20677.pdf）
-  - 「corrected immediately. Users will be informed about forthcoming major revisions (e.g. due to methodological」（https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/20677.pdf）
-  - 「methodological changes, for example changes of classifications or the base year understandably introduce」（https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/20677.pdf）
-  - 「• Methodology of short-term business statistics – interpretation and guidelines」（https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/20677.pdf）
-  - 「• Methodology of short-term business statistics – associated documents」（https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/20677.pdf）
 - 突き合わせ・推定：
-  - 「Given a particular indicator (that is, a time series) and two subsequent estimates of it, which both refer to the same period」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「is a a preliminary (or earlier) estimate and」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「a later (more recent) estimate of the indicator. This definition of revision is used when dealing with indicators measured in growth rates (period-on-period or year-on-year growth rates). Instead, when dealing with revisions to values in level, we define revisions in relative terms:」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「represents the point in time when the vintage that contained that particular estimate of the indicator was released, that is, when the indicator relative to time」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「was estimated. The real-time dataset is constructed as follows.」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「, from the preliminary estimates to the latest (such information is useful to assess the reliability of the earlier estimates). Finally, when triangles are read along the main diagonal (or the first sub-diagonal, or the second sub-diagonal, …), they give the time series of the first (or second, or third, …) releases. To be more specific, assuming that」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「is the preliminary estimate of the indicator relative to time」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「It is easy to understand why it is called triangle, since the grey part of the table represents forecasts and not data that is actually available at the moment of its release. The first column collects the subsequent revisions that have been made to update the estimate of the indicator relative to time」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「Correlation between revision and earlier estimate (test if revisions are “noise”).」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「is statistically significant, this implies that there was information available at the time of the first estimate which was not efficiently exploited and therefore the revisions can be interpreted as “noise”.」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「Correlation between revision and earlier estimate (test if revisions are “news”).」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「are the standard deviations of the latest and preliminary estimates, respectively, and」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「is the proportion of MSR which is not caused by systematic differences between earlier and later estimates.」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
+  - 「Oﬃcial estimates of economic growth are regularly revised and therefore forecasts for GDP growth are」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「the reasons for Statistical Agencies (SAs) to revise their estimates. In order to be timely and reliable,」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「SAs have an explicit interest in not revising their initial GDP estimates too much, while they are」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「Oﬃcial estimates of economic growth serve as a basis on which CBs forecast future growth. However,」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「those estimates are regularly revised and forecasts for GDP growth are done on the basis of ever-changing」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「According to our hypothesis, statisticians consider that the initial GDP growth estimates are accurate」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「Oﬃcial estimates of economic growth serve as a basis on which CBs forecast future growth. They are」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「as it comes from structural annual sources. Therefore, the quarterly data need to be partially estimated.」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「collection fosters SAs to revise the contribution of GDP expenditure components, while GDP estimates」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「be noted that we explicitly omit the GDP ﬂash releases, i.e. the very ﬁrst GDP estimates as they are not」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「As a result, our series of “ﬁrst releases (y tt+3)” coincides with the Eurostat’s estimate for GDP, which is」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「This indicates that the initial announcement is an unbiased estimate of the ﬁnal value. Second, we look at」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「why SAs are frequently updating their GDP estimates and making some assumptions for the missing」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「Nowadays the preliminary GDP ﬂash estimate for many countries is published about 30 days after the end」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「GDP estimates released about 45 days and 65 days after the end of the reference quarter t. The t + 65」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
 - 一次情報の探し方：
+  - 「PDF ISBN 978-92-899-6222-3 ISSN 1725-2806 doi:10.2866/706494 QB-AR-23-094-EN-N」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
   - 「https://ec.europa.eu/eurostat/cros/system/files/Quality Aspects-02-T-Revisions of Economic Official Statistics v1.0.pdf」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
   - 「https://ec.europa.eu/eurostat/documents/4031688/8971242/KS-02-18-142-EN-N.pdf/e7f85f07-91db-4312-8118-f729c75878c7?t=1528447068000」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
   - 「https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF.pdf/42d365e5-8a65-42f4-bc0b-aacb02c93cf7?t=1558683870000」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
@@ -6412,8 +6413,10 @@
   - 「Linde, P (Statistics Denmark) (2005). Seasonal adjustment (PDF, 688kb). Accessed 7」（https://statsnz.contentdm.oclc.org/digital/api/collection/p20045coll1/id/2747/download）
   - 「Wroblewski, M (2010). Seasonal adjustment diagnostics: Census Bureau guideline (PDF,」（https://statsnz.contentdm.oclc.org/digital/api/collection/p20045coll1/id/2747/download）
   - 「statistics institutes (PDF, 399kb). Estudios de Economia Aplicada, 28(3), 607–23.」（https://statsnz.contentdm.oclc.org/digital/api/collection/p20045coll1/id/2747/download）
-  - 「version 3.1 (PDF, 2.47mb). Accessed 7 February 2014, available from」（https://statsnz.contentdm.oclc.org/digital/api/collection/p20045coll1/id/2747/download）
 - 失敗・落とし穴：
+  - 「properties (rationality tests), i.e. revisions should not be biased and therefore present a zero mean,」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「This indicates that the initial announcement is an unbiased estimate of the ﬁnal value. Second, we look at」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「initial announcement is biased in terms of size and then subsequently reduced in following releases for」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
   - 「The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
   - 「A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
   - 「It indicates the average size of the revisions. However, unlike the mean revision, it does not provide an indication of the directional bias and it is therefore more stable.」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
@@ -6426,25 +6429,22 @@
   - 「over-estimated) then this undesirable bias should be accounted for in the test statistic. In」（https://statsnz.contentdm.oclc.org/digital/api/collection/p20045coll1/id/2747/download）
   - 「To verify that Levene’s test was not affected by underlying bias in any of the series, we」（https://statsnz.contentdm.oclc.org/digital/api/collection/p20045coll1/id/2747/download）
   - 「We found no statistically significant bias in any of the 15 series we analysed.」（https://statsnz.contentdm.oclc.org/digital/api/collection/p20045coll1/id/2747/download）
-  - 「A modified Levene’s test – for cases where there is a statistically significant bias – is」（https://statsnz.contentdm.oclc.org/digital/api/collection/p20045coll1/id/2747/download）
-  - 「undesirable bias or consistent over- or under-estimation of the final estimate. So for」（https://statsnz.contentdm.oclc.org/digital/api/collection/p20045coll1/id/2747/download）
-  - 「include the undesirable bias. Let us define the mean of the absolute deviations of」（https://statsnz.contentdm.oclc.org/digital/api/collection/p20045coll1/id/2747/download）
 - 実例：
-  - 「(for example, a given month or quarter) a revision can be defined as」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「. However, most often, the real-time dataset is read diagonally, since this allows to build time series of revisions on which the descriptive analysis is carried out. For example, the main diagonal (in red) collects all the data series when it was first released, the first sub-diagonal (in orange) collects all the data series after it was revised once, and so on.」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「As an example, the file below reports a revision triangle of the GDP series, and it has been published to demonstrate the reliability of the GDP estimates for the Euro area. The reported revision triangle is relative to the period 2017:Q4-2020:Q3. In particular, this example shows an application to the Quarter on Quarter percentage rates of changes of seasonally and calendar adjusted GDP.」（https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html）
-  - 「should be noted that revisions occur mainly between the first and second release. In this case, the later available」（https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/20677.pdf）
-  - 「differently for a growth rate of 1% than for a growth rate of 10%. As in the case of MAR, a high RMAR also indicates」（https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/20677.pdf）
-  - 「whenever indicators are subject to seasonal variation. For example retail sales in December are always higher than」（https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/20677.pdf）
-  - 「countries use quarterly national accounts, for example in estimating the labour productivity that may be used for」（https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/20677.pdf）
-  - 「they are even comparable at all. In the latter case, the users need to be informed about the break in series.」（https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/20677.pdf）
-  - 「methodological changes, for example changes of classifications or the base year understandably introduce」（https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/20677.pdf）
-  - 「the missing values are estimated. Since it is gener ally the case that the estimated values do not」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「and "practice to be avoided", following the success ful example of the ESS guidelines on seasonal」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「for users. More details, practical examples and ref erences are included in the ESS handbook on」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「in line with relevant improvements in the productio n process. This could be the case when」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「Some examples are the adoption of a new classificat ion or changes in international」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
-  - 「In case of an update of the weights of an index series, the new index using updated weights is」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf）
+  - 「for example Garrat, Lee, Mise, and Shields (2008), Clements and Galv˜ ao(2012), Clements and Galv˜ ao」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「2Another strand in the literature on revisions focused on ﬁscal variables, see for example Asimakopoulos, Paredes, and」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「for forecasting, see for example Garrat, Lee, Mise, and Shields (2008), Clements and Galv˜ ao(2012),」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「4Another strand in the literature on revisions focused on ﬁscal variables, see for example Asimakopoulos, Paredes, and」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「possible.” In our case, then the hypothesis is that SAs dislike revisions to their ﬁrst GDP release, which」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「We ﬁnd that indeed this is the case for Germany, France, Italy and Spain. The new incoming data」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「The deﬁnition of “ﬁnal” data is not a trivial one and varies across the literature. For example Aruoba」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「France and net trade in Italy are also above 1. Property (P3) would be compromised in these cases.」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「in the next section that this is not the case anymore when one considers GDP expenditure components」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「example, Kishor and Koenig (2012) is proposing a Kalman Filter approach to a state space model with」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「GDP and its revisions. For example, at any given quarter t we have one new release for t − 3 quarter (the」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「time the one quarter ahead and four quarters ahead forecast. For example, we ﬁrst estimate our CV-VAR」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「of the cases compared to the standard V-VAR model that does not utilise the expenditures components. In」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「instances these improvements are also statistically signiﬁcant and there is no case at all where the V-VAR」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「outperform our CV-VAR model in any case. We even ﬁnd that for Spain during the pre-Covid period our」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
 
 ## ウェブ本文抽出の精度の測り方（メニュー・関連記事を外す・ツールの比較）（evaluating web main text extraction boilerplate removal precision recall）
 - 文脈：抽出
@@ -7652,6 +7652,10 @@
 ## ファクトチェック団体の検証記事の検索の使い方（FIJ ファクトチェック・ナビ・Google Fact Check Explorer）と、翻訳・要約で離れた文脈を一次と見比べる手順（fact check explorer how to use verify translated summarized claims against original source）
 - 文脈：手順・やり方
 - 手順・やり方：
+  - 「【2026年最新】「Muse」とは？Meta社のAIエージェントでできること・使い方・仕事での活用ポイントを解説」（https://fungry.co.jp/cnaps/blog/fact-check/）
+  - 「グーグルトレンドの使い方（活用法）がわからない方のための入門ガイド」（https://fungry.co.jp/cnaps/blog/fact-check/）
+  - 「AI検索の回答に自社サイトを表示させる手順とは？巡回・構造・社外言及の整え方」（https://fungry.co.jp/cnaps/blog/fact-check/）
+  - 「Q．新着情報の通知を受け取る方法はありますか？」（https://navi.fij.info/about-navi/faq/）
   - 「Googleの「AI Overviews」とは？基本的な使い方からSEO・広告への影響まで徹底解説」（https://fungry.co.jp/cnaps/blog/fact-check/）
   - 「インタビューで押さえたいコツ！事前準備から当日の進行、記事公開後まで徹底解説」（https://fungry.co.jp/cnaps/blog/fact-check/）
   - 「【オンライン商談の進め方】ツール比較から資料作成のコツまでを徹底解説！」（https://fungry.co.jp/cnaps/blog/fact-check/）
@@ -7663,11 +7667,8 @@
   - 「Felo（フェロー）とは？日本発AI検索エンジンの使い方や料金、Perplexityとの違いを徹底解説」（https://fungry.co.jp/cnaps/blog/fact-check/）
   - 「AI検索「Genspark（ジェンスパーク）」の使い方！始め方や活用例なども徹底解説【2026年最新版】」（https://fungry.co.jp/cnaps/blog/fact-check/）
   - 「ターゲティングとは？マーケティング成功の鍵を握る手法とフレームワークを解説」（https://fungry.co.jp/cnaps/blog/fact-check/）
-  - 「Google AIモードの使い方と使えないときの対処法！質問のコツやSEO/LLMO戦略も解説」（https://fungry.co.jp/cnaps/blog/fact-check/）
-  - 「マンガ動画をマーケティングや広告に活用！メリットや手順、制作時の注意点を解説」（https://fungry.co.jp/cnaps/blog/fact-check/）
-  - 「【PR動画事例】阪本高生堂のクールグリースを魅力的に魅せるコツとは」（https://fungry.co.jp/cnaps/blog/fact-check/）
-  - 「【ウェビナー採録】オウンドメディア構築とコンテンツ企画で成果を出す方法」（https://fungry.co.jp/cnaps/blog/fact-check/）
 - 突き合わせ・推定：
+  - 「では、「検証対象となった情報の内容」や「誰がいつどの媒体で発したものか」、さらに＜誤り＞＜不正確＞といったような「ファクトチェックのレーティング（判定結果）」を一目でわかるようにまとめています」（https://navi.fij.info/about-navi/faq/）
   - 「公開された言説のうち、客観的に検証可能な事実について言及した事項に限定して真実性・正確性を検証し、その結果を発表する営みを指す」（https://fungry.co.jp/cnaps/blog/fact-check/）
   - 「複数の信頼できる情報源から内容をクロスチェックすることで、情報の真偽を確認しましょう」（https://fungry.co.jp/cnaps/blog/fact-check/）
   - 「Fact Check ExplorerはGoogleが提供する、世界中のファクトチェック機関による検証記事を検索できるツールです」（https://fungry.co.jp/cnaps/blog/fact-check/）
@@ -7682,8 +7683,8 @@
   - 「情報源を確認する（公的機関・公式発表との照合）」（https://www.itscom.co.jp/forbiz/column/office-environment/17399/）
   - 「政策、法律、統計、災害、健康、経済などの分野では、国や自治体、国際機関、企業の公式発表と照合することが重要」（https://www.itscom.co.jp/forbiz/column/office-environment/17399/）
   - 「複数メディア・複数ソースでクロスチェックする方法」（https://www.itscom.co.jp/forbiz/column/office-environment/17399/）
-  - 「信頼性を高めるためには、複数のメディアや情報源を比較し、内容に一貫性があるかを確認するクロスチェックが欠かせません」（https://www.itscom.co.jp/forbiz/column/office-environment/17399/）
 - 一次情報の探し方：
+  - 「【セミナー無料アーカイブ配信】採用難の救世主？ブランドを活用した採用力強化術」（https://fungry.co.jp/cnaps/blog/fact-check/）
   - 「公的機関や報道機関が発信している情報と照らし合わせてみましょう」（https://fungry.co.jp/cnaps/blog/fact-check/）
   - 「政府や官公庁、地方自治体、国内外の研究機関、学術論文データベース、公的な国際機関など」（https://fungry.co.jp/cnaps/blog/fact-check/）
   - 「ファクトチェックをする上で欠かせないのが、「一次情報」の存在です」（https://fungry.co.jp/cnaps/blog/fact-check/）
@@ -7698,8 +7699,11 @@
   - 「本記事では、ファクトチェックの基本的な考え方から、公的機関や一次情報を用いた確認手順、複数メディアでのクロスチェック方法までを詳しく解説します」（https://www.itscom.co.jp/forbiz/column/office-environment/17399/）
   - 「ここでは、公式発表との照合から、一次情報の確認、複数ソースでのクロスチェック、そして事実と意見を見分けるポイントまで、実務でそのまま使える基本的なファクトチェックのやり方を分かりやすく解説します」（https://www.itscom.co.jp/forbiz/column/office-environment/17399/）
   - 「情報源を確認する（公的機関・公式発表との照合）」（https://www.itscom.co.jp/forbiz/column/office-environment/17399/）
-  - 「政策、法律、統計、災害、健康、経済などの分野では、国や自治体、国際機関、企業の公式発表と照合することが重要」（https://www.itscom.co.jp/forbiz/column/office-environment/17399/）
 - 失敗・落とし穴：
+  - 「LLMOコンサルの失敗しない選び方！よくある5つの失敗事例と対策」（https://fungry.co.jp/cnaps/blog/fact-check/）
+  - 「LLMOコンサルの正しい選び方｜中小BtoB企業が費用・支援範囲・効果測定で失敗しない判断軸とは」（https://fungry.co.jp/cnaps/blog/fact-check/）
+  - 「では、「検証対象となった情報の内容」や「誰がいつどの媒体で発したものか」、さらに＜誤り＞＜不正確＞といったような「ファクトチェックのレーティング（判定結果）」を一目でわかるようにまとめています」（https://navi.fij.info/about-navi/faq/）
+  - 「Q．「誤り」「ミスリード」などの分類の基準は？」（https://navi.fij.info/about-navi/faq/）
   - 「海外サイトの失敗しない作り方を解説！国ごとの傾向や成功事例も紹介」（https://fungry.co.jp/cnaps/blog/fact-check/）
   - 「AIを活用したSEOコンテンツ制作｜メリットからおすすめツール選び、注意点まで解説【2026年版】」（https://fungry.co.jp/cnaps/blog/fact-check/）
   - 「マンガ動画をマーケティングや広告に活用！メリットや手順、制作時の注意点を解説」（https://fungry.co.jp/cnaps/blog/fact-check/）
@@ -7711,11 +7715,13 @@
   - 「ほかにも、「統計データやグラフが、特定の結論に誘導するように加工されている」「皮肉や冗談が事実として受け取られる」といったケースなどにも注意が必要です」（https://fungry.co.jp/cnaps/blog/fact-check/）
   - 「キーワードを入力すると、その情報の正確性を「誤り」「不正確」などの基準で判定してくれます」（https://fungry.co.jp/cnaps/blog/fact-check/）
   - 「ただし、現時点では日本の情報環境に特化している点には注意が必要です」（https://fungry.co.jp/cnaps/blog/fact-check/）
-  - 「また、信頼できそうな記事であっても、情報源が明示されていない場合は注意が必要です」（https://www.itscom.co.jp/forbiz/column/office-environment/17399/）
-  - 「AI・ツールを使う際の注意点と信頼性判断のポイント」（https://www.itscom.co.jp/forbiz/column/office-environment/17399/）
-  - 「存在しない情報源を示したり、事実と異なる内容を提示したりする場合があることに注意が必要です」（https://www.itscom.co.jp/forbiz/column/office-environment/17399/）
-  - 「AIやツールを使えば、文章内の数値や表現を学習済みデータや外部ソースをもとに、誤りや不整合の可能性がある箇所を自動で提示できます」（https://www.itscom.co.jp/forbiz/column/office-environment/17399/）
 - 実例：
+  - 「LLMOコンサルの失敗しない選び方！よくある5つの失敗事例と対策」（https://fungry.co.jp/cnaps/blog/fact-check/）
+  - 「では、「検証対象となった情報の内容」や「誰がいつどの媒体で発したものか」、さらに＜誤り＞＜不正確＞といったような「ファクトチェックのレーティング（判定結果）」を一目でわかるようにまとめています」（https://navi.fij.info/about-navi/faq/）
+  - 「ファクトチェック結果を網羅的に検索できるデータベースを目指しており、」（https://navi.fij.info/about-navi/faq/）
+  - 「すべてのファクトチェック結果を収録することを目指していますので、」（https://navi.fij.info/about-navi/faq/）
+  - 「したがって、ファクトチェックの内容・結果に疑義のあるものも登録されている可能性があります」（https://navi.fij.info/about-navi/faq/）
+  - 「収録されているファクトチェックの結果は、各メディアがFIJから独立した立場で実施、発表しているものです」（https://navi.fij.info/about-navi/faq/）
   - 「近年、インターネットの発展により多様な情報にアクセスしやすくなった一方、中には誤った情報が紛れているケースも少なくありません」（https://fungry.co.jp/cnaps/blog/fact-check/）
   - 「公開された言説のうち、客観的に検証可能な事実について言及した事項に限定して真実性・正確性を検証し、その結果を発表する営みを指す」（https://fungry.co.jp/cnaps/blog/fact-check/）
   - 「実際、悪意のある偽情報や、差別を助長しかねないプロパガンダ（政治的宣伝）は急増しており、一般ユーザーが知らないうちに情報操作されているケースも見られます」（https://fungry.co.jp/cnaps/blog/fact-check/）
@@ -7725,12 +7731,6 @@
   - 「一次情報が組み込まれていても、作為的な「切り取り」がされていたり、ないはずの情報が加えられたりといったケースも少なくありません」（https://fungry.co.jp/cnaps/blog/fact-check/）
   - 「ファクトチェックのためのリソースがない、情報の真意を確かめるスキルがない、というケースもあるでしょう」（https://fungry.co.jp/cnaps/blog/fact-check/）
   - 「例えば、非営利団体「FIJ」では「ファクトチェック・ナビ」というサービスを提供しています」（https://fungry.co.jp/cnaps/blog/fact-check/）
-  - 「情報の中には引用や要約、翻訳の過程で元の文脈から内容が大きく乖離してしまうケースが少なくありません」（https://fungry.co.jp/cnaps/blog/fact-check/）
-  - 「ほかにも、「統計データやグラフが、特定の結論に誘導するように加工されている」「皮肉や冗談が事実として受け取られる」といったケースなどにも注意が必要です」（https://fungry.co.jp/cnaps/blog/fact-check/）
-  - 「国内外のファクトチェック事例や、メディアリテラシーに関する情報を収集・公開しています」（https://fungry.co.jp/cnaps/blog/fact-check/）
-  - 「ファクトチェックの結果を確認できる記事もあるので、トレンドになっている情報の正確性を確認する際に活用しましょう」（https://fungry.co.jp/cnaps/blog/fact-check/）
-  - 「記事の中では、取り上げられているトピックの正誤判定や検証結果を確認できます」（https://fungry.co.jp/cnaps/blog/fact-check/）
-  - 「製造業のLLMO対策事例｜AI検索で引き合いを増やした具体的な施策」（https://fungry.co.jp/cnaps/blog/fact-check/）
 
 ## 名寄せで誤統合を防ぐ戻せる統合の記録（統合の履歴・番号の出どころ・番号の効く範囲）（reversible entity merge audit log identifier provenance scope entity resolution）
 - 文脈：突き合わせ・推定
@@ -10050,9 +10050,9 @@
   - 「All's well literature bias」（https://catalogofbias.org/biases/outcome-reporting-bias/）
   - 「Diagnostic access bias」（https://catalogofbias.org/biases/outcome-reporting-bias/）
   - 「Diagnostic suspicion bias」（https://catalogofbias.org/biases/outcome-reporting-bias/）
-- 突き合わせ・推定：記載なし（読んだ15頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ15頁・検索12回）
-- 実例：記載なし（読んだ15頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ22頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ22頁・検索12回）
+- 実例：記載なし（読んだ22頁・検索12回）
 
 ## 1人あたり売上の分母の数え方（期末人数・期中平均・常勤換算）と系列の途中で数え方が変わる偽の向き（revenue per employee headcount vs FTE average headcount false trend）
 - 文脈：手順
@@ -12210,38 +12210,42 @@
 ## 検索の記録を再現できる形で残す実務（PRISMA-S：データベースと入口のプラットフォームを分ける・絞り込みと件数・灰色文献・検索エンジンの個人化の偏り）（PRISMA-S reporting literature search platform database limits grey literature personalization bias reproducible）
 - 文脈：手法
 - 手順・やり方：
-  - 「Report the approach used to assess certainty of evidence, such as the GRADE framework.」（https://paperguide.ai/blog/prisma-guidelines/）
-  - 「This article sets out what the 16 PRISMA-S items require, which of them must be captured live, and how to build a log that makes the methods section close to automatic.」（https://www.scribelabwriter.com/blog/prisma-s-and-documenting-your-search-what-reproducible-reporting-actually-requires）
-  - 「A methods section describing the concepts searched, rather than supplying the lines as run, is not reproducible. The reader cannot tell how the concepts were combined, which fields were searched, or which terms were truncated.」（https://www.scribelabwriter.com/blog/prisma-s-and-documenting-your-search-what-reproducible-reporting-actually-requires）
-  - 「PRISMA-S was developed through a three-stage Delphi process followed by a consensus conference and a public comment period by a group of information specialists and systematic review methodologists and published in」（https://www.scribelabwriter.com/blog/prisma-s-and-documenting-your-search-what-reproducible-reporting-actually-requires）
-  - 「Information sources and methods」（https://www.scribelabwriter.com/blog/prisma-s-and-documenting-your-search-what-reproducible-reporting-actually-requires）
-  - 「State whether cited or citing references were examined, and describe the methods used, such as reference list browsing, a citation index, or alerts.」（https://www.scribelabwriter.com/blog/prisma-s-and-documenting-your-search-what-reproducible-reporting-actually-requires）
-  - 「Describe any additional information sources or search methods used」（https://www.scribelabwriter.com/blog/prisma-s-and-documenting-your-search-what-reproducible-reporting-actually-requires）
-  - 「Report the methods used to update the searches, including what was re-run and over what period」（https://www.scribelabwriter.com/blog/prisma-s-and-documenting-your-search-what-reproducible-reporting-actually-requires）
-  - 「Copying as you go is the only reliable method. A strategy reconstructed after the fact from notes will differ from the one that was run, usually in small ways that change the results, and the researcher will not know which version produced the counts they reported.」（https://www.scribelabwriter.com/blog/prisma-s-and-documenting-your-search-what-reproducible-reporting-actually-requires）
-  - 「There is an asymmetry worth exploiting here. Because search peer review is uncommon and its reporting is rarer still, a methods section that describes an independent assessment against a named guideline immediately distinguishes a review. What such an assessment involves and how to obtain one when your team has no second information specialist are covered in the guide to」（https://www.scribelabwriter.com/blog/prisma-s-and-documenting-your-search-what-reproducible-reporting-actually-requires）
-  - 「requires you to describe the processes and any software used. This item is more consequential than its brevity suggests, because deduplication is not a solved problem, and the practical methods for」（https://www.scribelabwriter.com/blog/prisma-s-and-documenting-your-search-what-reproducible-reporting-actually-requires）
-  - 「are what keep the reported counts honest. The default routines in reference management software have documented sensitivity limitations, and structured methods substantially outperform them. What a reader needs is the method, the software and version, the number of duplicates removed, and the number remaining, with source provenance preserved so the per-source counts still reconcile.」（https://www.scribelabwriter.com/blog/prisma-s-and-documenting-your-search-what-reproducible-reporting-actually-requires）
-  - 「the list of databases, the concepts searched, the eligibility criteria, and broadly, which supplementary methods were used.」（https://www.scribelabwriter.com/blog/prisma-s-and-documenting-your-search-what-reproducible-reporting-actually-requires）
-  - 「are the alternative the guideline explicitly supports, and depositing the search data and method descriptions in a repository produces a citable, permanent record with its own identifier, which is useful where a journal's supplementary handling is restrictive or where you want the search available independently of the paper.」（https://www.scribelabwriter.com/blog/prisma-s-and-documenting-your-search-what-reproducible-reporting-actually-requires）
-  - 「How to search grey literature for a systematic review: which sources to check (theses, trial registries, conference abstracts, preprints, government/NGO reports), how to translate a search strategy where Boolean syntax isn’t supported, and how to document the search under PRISMA-S so it satisfies PRISMA 2020 reporting.」（https://casrai.org/guides/searching-grey-literature-for-a-systematic-review）
+  - 「Clinical Research Institute, American University of Beirut, Beirut, Lebanon; Department of Health Research Methods, Evidence, and Impact, McMaster University, Hamilton, Ontario, Canada」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Methods Centre, Bruyère Research Institute, Ottawa, Ontario, Canada; School of Epidemiology and Public Health, Faculty of Medicine, University of Ottawa, Ottawa, Canada」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「We have updated the PRISMA 2009 statement (to PRISMA 2020) to ensure currency and relevance and to reflect advances in systematic review methodology and terminology.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「); a development paper (which outlines the steps taken to update the PRISMA 2009 statement and provides rationale for modifications to the original items」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「—A review that uses explicit, systematic methods to collate and synthesize findings of studies that address a clearly formulated question」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「—The combination of quantitative results of two or more studies. This encompasses meta-analysis of effect estimates (described below) and other methods, such as combining P values, calculating the range and distribution of observed effects, and vote counting based on the direction of effect (see McKenzie and Brennan」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「for a description of each method)」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Consider providing additional information in the title, such as the method of analysis used (for example, “a systematic review with meta-analysis”), the designs of included studies (for example, “a systematic review of randomised trials”), or an indication that the review is an update of an existing review or a continually updated (“living”) systematic review.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「but has been revised to make the wording consistent with the PRISMA 2020 statement and includes a new item recommending authors specify the methods used to present and synthesize results (item #6). The checklist includes the following 12 items:」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Specify the methods used to assess risk of bias in the included studies」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Specify the methods used to present and synthesise results」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「An abstract providing key information about the main objective(s) or question(s) that the review addresses, methods, results, and implications of the findings should help readers decide whether to access the full report.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「), consider presenting a logic model (sometimes referred to as a conceptual framework or theory of change) to visually display the hypothesised relationship between intervention components and outcomes.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Provide an explicit statement of all objective(s) or question(s) the review addresses, expressed in terms of a relevant question formulation framework (see Booth et al」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「for various frameworks).」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
 - 突き合わせ・推定：
-  - 「2019年の紙の出版物の推定販売金額は前年比4.3％減の1兆2,360億円、電子出版市場は23.9％増の2,593億円：紙と電子を合算した出版市場は前年比0.2％増の1兆5,432億円」（https://current.ndl.go.jp/car/43342）
-  - 「There is a figure that the developers of PRISMA-S use to explain why the guideline was necessary, and it is worth sitting with. Estimates of search reproducibility in published systematic reviews range from」（https://www.scribelabwriter.com/blog/prisma-s-and-documenting-your-search-what-reproducible-reporting-actually-requires）
-  - 「McAuley L, Pham B, Tugwell P, Moher D. Does the inclusion of grey literature influence estimates of intervention effectiveness reported in meta-analyses?」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366/）
-  - 「ファベット学習 ABC の A」に相当し，ここで仮説」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
-  - 「検証のために必要な研究を見逃した場合，すでにそ」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
-  - 「開発，検証，翻訳について報告している元の論文を」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
-  - 「テストされ，検証されているが， SR またはその他」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
-  - 「of grey literature influence estimates of intervention」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
-  - 「3ヶ月かけて収集した200件の論文が、矛盾するデータや重複情報で整理不能に」（https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/）
-  - 「医療分野では治療効果の評価に、教育現場では介入プログラムの検証に活用され、心理学領域ではメンタルヘルス介入の効果測定に応用されています」（https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/）
-  - 「RevMan Webを使用したデータ転送では、自動検証機能が入力エラーを72%削減します」（https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/）
-  - 「データ整合性維持には、3段階検証プロセス（入力時・統合時・解析前）が有効です」（https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/）
-  - 「Review Managerを活用したデータ抽出では、自動検証機能が入力ミスを72%防止するという結果が報告されています」（https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/）
-  - 「具体的な解析プロトコルでは、ノード間の一貫性検証に」（https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/）
-  - 「特に匿名化処理では、3段階検証システム（自動処理・手動確認・第三者チェック）が個人情報漏洩リスクを82%低減します」（https://editverse.com/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86%EF%BC%9Aprisma%E5%A3%B0%E6%98%8E2020%E3%81%AB/）
+  - 「—The combination of quantitative results of two or more studies. This encompasses meta-analysis of effect estimates (described below) and other methods, such as combining P values, calculating the range and distribution of observed effects, and vote counting based on the direction of effect (see McKenzie and Brennan」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Meta-analysis of effect estimates」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「—A statistical technique used to synthesize results when study effect estimates and their variances are available, yielding a quantitative summary of results」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「—The combination of a point estimate (such as a mean difference, risk ratio or proportion) and a measure of its precision (such as a confidence/credible interval) for a particular outcome」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Present results for main outcomes, preferably indicating the number of included studies and participants for each. If meta-analysis was done, report the summary estimate and confidence/credible interval. If comparing groups, indicate the direction of the effect (that is, which group is favoured)」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Furthermore, authors need to interpret effect estimates in relation to whether the effect is of importance to decision makers. For a particular outcome and effect measure, this requires specification of thresholds (or ranges) used to interpret the size of effect (such as minimally important difference; ranges for no/trivial, small, moderate, and large effects).」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「transforming effect estimates (such as converting standardised mean differences to odds ratios」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「The principal graphical method for meta-analysis is the forest plot, which displays the effect estimates and confidence intervals of each study and often the summary estimate.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Similar to tabulation, ordering the studies in the forest plot based on study characteristics (such as by size of the effect estimate, year of publication, study weight, or overall risk of bias) rather than alphabetically (as is often done) can reveal patterns in the data.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Other graphs that aim to display information about the magnitude or direction of effects might be considered when a forest plot cannot be used due to incompletely reported effect estimates (such as no measure of precision reported).」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Various statistical methods are available to synthesise results, the most common of which is meta-analysis of effect estimates (see」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「). Meta-analysis is used to synthesise effect estimates across studies, yielding a summary estimate. Different meta-analysis models are available, with the random-effects and fixed-effect models being in widespread use. Model choice can importantly affect the summary estimate and its confidence interval; hence the rationale for the selected model should be provided (see」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Meta-analysis is a statistical technique used to synthesise results when study effect estimates and their variances are available, yielding a quantitative summary of results.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「The method facilitates interpretation that would otherwise be difficult to achieve if, for example, a narrative summary of each result was presented, particularly as the number of studies increases. Furthermore, meta-analysis increases the chance of detecting a clinically important effect as statistically significant, if it exists, and increases the precision of the estimated effect.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「The summary estimate is a weighted average of the study effect estimates, where the study weights are determined primarily by the meta-analysis model. The two most common meta-analysis models are the “fixed-effect” and “random-effects” models.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
 - 一次情報の探し方：
+  - 「Specify the primary source of funding for the review」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「pagm061901.w1.pdf」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「(757.9KB, pdf)」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Drag a file here, or choose one. PDF, Word, RTF or plain text,」（https://pubrica.com/academy/systematic-review/prisma-s-checklist-literature-search-reporting/）
   - 「The PRISMA-S checklist is available for download in Word and portable document format (PDF) formats from the PRISMA Statement website [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366/）
   - 「https://www.york.ac.uk/media/crd/Systematic_Reviews.pdf」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366/）
   - 「https://eunethta.eu/wp-content/uploads/2020/01/EUnetHTA_Guideline_Information_Retrieval_v2-0.pdf」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366/）
@@ -12253,42 +12257,38 @@
   - 「善したというエビデンスは統計的に有意でないもの」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
   - 「を採用しているため，研究レジストリはますます重」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
   - 「発表された研究の大部分は，とくに研究結果が統計」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
-  - 「Cochrane Reviews 119, 120）で採用された介入（実施戦」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
-  - 「を採用する 135-138）」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
-  - 「crd/Systematic_Reviews.pdf. Accessed 31 Jan, 2020.」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
-  - 「Retrieval_v2-0.pdf. Accessed 31 Jan, 2020.」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
 - 失敗・落とし穴：
-  - 「Registry name, date searched, search terms/condition and intervention fields used, number of registered trials identified, number with no linked publication (relevant to a risk-of-bias/publication-bias assessment).」（https://casrai.org/guides/searching-grey-literature-for-a-systematic-review）
-  - 「Systematic reviews were developed to remove as much bias as possible from the literature review process. One of the most important ways they achieve this reduction in bias is by searching beyond literature databases, which are skewed toward English-language publications with positive results [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366/）
-  - 「]. Though searching a general search engine like Google or using a general search engine to search a specific website may introduce some bias into the search methodology through the personalization algorithms inherent in many of these tools [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366/）
-  - 「]. Conference proceedings are often the only way to locate these studies. Including conference proceedings in a systematic review search helps minimize bias [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366/）
-  - 「It is important for transparency and reproducibility that any database limits applied when running the search are reported accurately, as their use has high potential for introducing bias into a search [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366/）
-  - 「Song F, Parekh-Bhurke S, Hooper L, Loke YK, Ryder JJ, Sutton AJ, Hing CB, Harvey I. Extent of publication bias in different categories of research cohorts: a meta-analysis of empirical studies. BMC Med Res Methodol. 2009.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366/）
-  - 「Egger M, Zellweger-Zahner T, Schneider M, Junker C, Lengeler C, Antes G. Language bias in randomised controlled trials published in English and German. Lancet. 1997.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366/）
-  - 「Kirkham JJ, Dwan KM, Altman DG, Gamble C, Dodd S, Smyth R, Williamson PR. The impact of outcome reporting bias in randomised controlled trials on a cohort of systematic reviews. BMJ. 2010.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366/）
-  - 「バイアスを最小限に抑えるよう，頑健かつ再現性が」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
-  - 「いことを理由として，そのレビューにはバイアスが」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
-  - 「使用した場合，著者特有の検索状況によるバイアス」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
-  - 「SR 検索に学会抄録を含めると，バイアスを最小限に」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
-  - 「な限り多くのバイアスを取り除くために開発された」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
-  - 「が偏って収録されており，バイアスの削減を達成す」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
-  - 「索方法にバイアスがかかる可能性がある 67, 68） が，」（https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf）
+  - 「Specify the methods used to assess risk of bias in the included studies」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Provide a brief summary of the limitations of the evidence included in the review (such as study risk of bias, inconsistency, and imprecision)」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Findings: Of 8122 records identified, 21 were eligible and data were available for 15 RCTs, all of which had a low to moderate risk of overall bias. Anxiety (five interventions, 728 participants) showed a greater response to intervention among women reporting intimate partner violence than among those who did not (difference in standardised mean differences [dSMD] 0.31, 95% CI 0.04 to 0.57, I」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「) the study investigators considered most important (such as the study’s primary outcome). It is important to specify the methods that were used to select the results when multiple results were available so that users are able to judge the appropriateness of those methods and whether there is potential for bias in the selection of results.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Reviewers may make changes to the inclusion or definition of the outcome domains or to the importance given to them in the review (for example, an outcome listed as “important” in the protocol is considered “critical” in the review). Providing a rationale for the change allows readers to assess the legitimacy of the change and whether it has potential to introduce bias in the review process.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Study risk of bias assessment」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Item 11. Specify the methods used to assess risk of bias in the included studies, including details of the tool(s) used, how many reviewers assessed each study and whether they worked independently, and, if applicable, details of automation tools used in the process」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Users of reviews need to know the risk of bias in the included studies to appropriately interpret the evidence. Numerous tools have been developed to assess study limitations for various designs.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「However, many tools have been criticised because of their content (which may extend beyond assessing study limitations that have the potential to bias findings) and the way in which the items are combined (such as scales where items are combined to yield a numerical score) (see」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Reporting details of the selected tool enables readers to assess whether the tool focuses solely on items that have the potential to bias findings. Reporting details of how studies were assessed (such as by one or two authors) allows readers to assess the potential for errors in the assessments.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Reporting how risk of bias assessments were incorporated into the analysis is addressed in Items #13e and #13f.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Box 4. Assessment of risk of bias in studies and bias due to missing results.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「In PRISMA 2020, we distinguish “quality” from “risk of bias” and have focused the relevant items and elaborations on the latter. Risk of bias refers to the potential for study findings to systematically deviate from the truth due to methodological flaws in the design, conduct or analysis.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Quality is not well defined, but has been shown to encompass constructs beyond those that may bias the findings, including, for example, imprecision, reporting completeness, ethics, and applicability.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「In systematic reviews, focus should be given to the design, conduct, and analysis features that may lead to important bias in the findings.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
 - 実例：
-  - 「last two examples provide some justification in the」（https://jmla.mlanet.org/ojs/jmla/article/download/962/1274）
-  - 「PRISMA-S emerged from health information practice, and its examples are clinical, but its design scope is explicit: the checklist was built」（https://www.scribelabwriter.com/blog/prisma-s-and-documenting-your-search-what-reproducible-reporting-actually-requires）
-  - 「Systematic Review Abstract Example」（https://casrai.org/guides/searching-grey-literature-for-a-systematic-review）
-  - 「— A section-by-section walkthrough of the PRISMA 2020 for Abstracts checklist, with a full illustrative composite systematic review abstract example.」（https://casrai.org/guides/searching-grey-literature-for-a-systematic-review）
-  - 「A type of database or database function that enables searchers to analyze relationships between publications through citations, including what publications have cited, and which publications are citing the publication(s) you are interested in. Common examples include Science Citation Index, Scopus, and Google Scholar.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366/）
-  - 「Within PRISMA-S, this refers to a literature database designed to search journal literature. Databases may be multidisciplinary or specialized. Many include specialized search features, subject headings, and structured data designed to facilitate easy and comprehensive searching. Examples include MEDLINE, EconLit, and PsycInfo.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366/）
-  - 「Many database platforms offer more than one database on the same platform. Some platforms allow users to search these multiple databases at one time; for example, using the Ovid platform to simultaneously search MEDLINE, Embase, and the Cochrane Database of Systematic Reviews.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366/）
-  - 「Many databases are available on multiple different systems, each of which have their own specifications for how a search strategy can be constructed. The location or host system of the database is the platform. Platform is sometimes referred to as the interface or vendor. Common examples include Ovid, EBSCOhost, ProQuest, and Web of Science.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366/）
-  - 「Many institutions or their affiliated libraries host online repository systems for their faculty, staff, and students. An example is the University of Michigan's Deep Blue Data system (」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366/）
-  - 「For an example of supplementary materials related to a systematic review search, see:」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366/）
-  - 「In this example, the materials shared include a Read Me file to explain the files, EndNote (.enlx) files of screened references, the original files imported into EndNote, and the complete, reproducible search strategies for all information sources.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366/）
-  - 「). For example, the MEDLINE database is available through at least 10 different platforms, including Ovid, EBSCOhost, Web of Science, and PubMed. Each platform offers different ways of searching the databases, such as platform-specific」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366/）
-  - 「]). In these cases, authors may choose to include the web address of the database in the text or the bibliography to provide clarity for their readers.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366/）
-  - 「]. Government, nonprofit organization, and pharmaceutical company websites, for example, contain a wealth of information not published elsewhere [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366/）
-  - 「>), by citing the websites in the bibliography, or by listing the website with corresponding web address in supplementary material, as shown in the examples above.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8270366/）
+  - 「In this article we explain why reporting of each item is recommended, present bullet points that detail the reporting recommendations, and present examples from published reviews」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Consider providing additional information in the title, such as the method of analysis used (for example, “a systematic review with meta-analysis”), the designs of included studies (for example, “a systematic review of randomised trials”), or an indication that the review is an update of an existing review or a continually updated (“living”) systematic review.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Example of item 1 of PRISMA 2020 checklist.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Example of item 2 of PRISMA 2020 checklist.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Example of item 3 of PRISMA 2020 checklist.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Example of item 4 of PRISMA 2020 checklist.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「For example, in a review examining the effects of psychological interventions for smoking cessation in pregnancy, the authors specified intervention groups (counselling, health education, feedback, incentive-based interventions, social support, and exercise) and the defining components of each group.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Specify eligibility criteria with regard to report characteristics, such as year of dissemination, language, and report status (for example, whether reports such as unpublished manuscripts and conference abstracts were eligible for inclusion).」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Consider providing rationales for any notable restrictions to study eligibility. For example, authors might explain that the review was restricted to studies published from 2000 onward because that was the year the device was first available.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Example of item 5 of PRISMA 2020 checklist.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Authors should fully report the “what, when, and how” of the sources searched; the “what” and “when” are covered in item #6, and the “how” is covered in item #7. Further guidance and examples about searching can be found in PRISMA-Search, an extension to the PRISMA statement for reporting literature searches in systematic reviews.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Example of item 6 of PRISMA 2020 checklist.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「Further guidance and examples of reporting search strategies can be found in PRISMA-Search.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「If published approaches such as search filters designed to retrieve specific types of records (for example, filter for randomised trials)」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
+  - 「or search strategies from other systematic reviews, were used, cite them. If published approaches were adapted—for example, if existing search filters were amended—note the changes made.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/）
 
 ## e-Stat の統計表の前処理で単位の行・結合した見出し・注記・欠損の記号（-・***・X・秘匿）・和暦のシート名を扱い、全国の合計で原典と突き合わせる実務（stats47 の書き手）（e-Stat table preprocessing unit row merged header footnotes missing symbols japanese era year verify totals）
 - 文脈：手法
@@ -14555,11 +14555,11 @@
 
 ## 非上場会社の調査で出どころの確度の表を先に固定し、同格の値の割れに採否の列を付ける実務（投資家・アナリストの手順書）（private company research source matrix confidence levels conflicting sources adoption judgment）
 - 文脈：手法・企業調査
-- 手順・やり方：記載なし（読んだ18頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ18頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ18頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ18頁・検索12回）
-- 実例：記載なし（読んだ18頁・検索12回）
+- 手順・やり方：記載なし（読んだ30頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 実例：記載なし（読んだ30頁・検索12回）
 
 ## データ報道の記者団体・財団の検証の手引き（ICFJ・Reynolds Center・GIJN：原典を示せない統計・自社の客だけの調査・メタデータの点検）（journalism foundation guide verifying statistics sources ICFJ Reynolds Center GIJN data quality）
 - 文脈：裏取り
@@ -14598,7 +14598,7 @@
   - 「この記事では、経済統計(SNA: System of National Accounts)の体系について、家計・企業・政府の関係性を中心に図解した結果をご紹介します」（https://newspicks.com/topics/ogawa-tech/）
   - 「この記事では、中小製造業の技術を自社製品として昇華し、その販路開拓を伴走する合同会社メイクスアンドシングスと町工場プロダクツの取り組み事例をご紹介します」（https://newspicks.com/topics/ogawa-tech/）
   - 「この記事では、私たちの経済活動を体系的・網羅的に集計した経済統計であるSNAと、企業会計の類似性について、統計データで検証した結果をご紹介します」（https://newspicks.com/topics/ogawa-tech/）
-- 失敗・落とし穴：記載なし（読んだ23頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ18頁・検索12回）
 
 ## 登記簿をまたいで会社のつながり（親会社・役員・株主）をたどる実務（OpenCorporates・GIJN の企業記録の手引き・登記番号・届出の日付・住所の共有は根拠にしない）（tracing companies across corporate registries officers shareholders filing dates methodology OpenCorporates GIJN）
 - 文脈：裏取り
@@ -15760,6 +15760,9 @@
 ## 毎月勤労統計の標本交替・ベンチマーク更新の断層の読み方（1月分の段差・ギャップの要因の分け方・統計委員会の評価・4-120）（Monthly Labour Survey Japan sample rotation benchmark revision gap）
 - 文脈：統計の版
 - 手順・やり方：
+  - 「毎月勤労統計調査の労働者数推計のダメさ加減 (やりかたが統計学的に間違っており、実際にセンサスの労働者数と大きくずれるうえ、計算方法の細部がブラックボックスである) は当ブログでも指摘してきた」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
+  - 「センサスと毎月勤労統計調査の労働者数がこの20年間にどう変化してきたかを確認しておこう (方法については」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
+  - 「どうしても労働者数の推計をつづけるというのであれば、現行の方法にある問題点を洗い出して、正しい推計ができるよう改善する必要がある」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
   - 「私が考える対応方法は、2023年の各月の指数の実績値に、公表される前年同月比を掛け合わせることで2024年の各月の指数を延長することです」（https://note.com/todobuono/n/n74c5a63bfea5）
   - 「イト（ベンチマーク）更新に伴うギャップの処理方法が注目を集めた」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
   - 「労統計」の接続方法及び情報提供に係る統計委員会の評価」を取りまとめ、新旧データ接続検討ワーキンググループにおいて考え方を整理する際」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
@@ -15772,62 +15775,62 @@
   - 「）のうち、資料八−五における「ベンチマーク更新」について、これは、二〇一八年一月から適用されていますが、その適用に伴い、第百二十六回統計委員会参考一として配布された第百二十五回統計委員会での「『毎月勤労統計』の接続方法及び情報提供に係る統計委員会の評価」（以下、「統計委員会の評価」という」（https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a198054.htm）
   - 「九 「雇用者報酬推計における「毎月勤労統計調査」データの調整方法について」（二〇一八年十月三十一日、内閣府経済社会総合研究所国民経済計算部）によれば、「二〇一七年十二月以前の毎勤の賃金データに対してギャップの要因に応じた調整を施した上で、推計に利用する」とされていますが、内閣府はなぜこのような対応をしたのですか」（https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a198054.htm）
   - 「）の、第五回検討会で示された、「毎月勤労統計のサンプル入れ替え方法とギャップの補正方法の今後の方向」では、「ベンチマークの更新によるギャップは従来の三角修正をそれぞれ適用することとするが、過去の増減率については再計算せず変更しない方式が望ましいと考えられる」（https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a198054.htm）
-  - 「一方、「統計委員会の評価」では、「今回の断層には、�D標本交替による断層に加えて、�B基準改定・ウエイト更新・計算方法の変更に伴う断層も含まれている」（https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a198054.htm）
-  - 「しかし「統計委員会の評価」における「�B基準改定・ウエイト更新・計算方法の変更に伴う断層」は、［母集団情報の変更に伴う更新］に該当するものであり、それならば「断層を解消する」と結論付けられており、「統計委員会の評価」には事実誤認がありませんか」（https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a198054.htm）
-  - 「統計の作成方法を見直し、ベンチマーク更新やサンプル入れ替えによる断層を同一基準で調整した上で、過去に遡ってデータを改定すべきである」（https://www.nli-research.co.jp/report/detail/id=80142?site=nli）
 - 突き合わせ・推定：
+  - 「毎月勤労統計調査の労働者数推計のダメさ加減 (やりかたが統計学的に間違っており、実際にセンサスの労働者数と大きくずれるうえ、計算方法の細部がブラックボックスである) は当ブログでも指摘してきた」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
+  - 「毎月勤労統計調査は、産業・事業所規模別に推計した労働者数でウエイト付けして集計する方式をとっている」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
+  - 「なお、毎月勤労統計調査における労働者数推計とその問題点については、つぎの論文を参照」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
+  - 「ではなぜベンチマーク更新で労働者数が減るのかというと、毎月勤労統計調査では、労働者数を毎月推計していて、その値が、センサスを上回る勢いで増えてきたからである」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
+  - 「図1からわかるとおり、センサスによる労働者数は徐々に増えてきているのだが、毎月勤労統計調査の推計する労働者数は、それを上回って増加する傾向にある」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
+  - 「図2のように5-29人規模事業所の労働者数が大きく減ったこととあいまって、毎月勤労統計調査全体の推計に使う労働者数の分布が大規模事業所のほうに大きく傾いた」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
+  - 「毎月勤労統計調査の労働者数推計がおかしいという根本的な問題は、手つかずのまま残っている」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
+  - 「問題を根本的に解決する方向のひとつは、労働者数の推計自体をやめてしまうことだ」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
+  - 「どうしても労働者数の推計をつづけるというのであれば、現行の方法にある問題点を洗い出して、正しい推計ができるよう改善する必要がある」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
   - 「一番上の2024年１月の速報値では、資料で公表されている前年比と、当年と前年同月の指数の割り算で算出される前年比が一致しています」（https://note.com/todobuono/n/n74c5a63bfea5）
   - 「今回のベンチマーク更新では、「2021年経済センサスー活動調査」に基づいて推計された母集団が用いられています」（https://note.com/todobuono/n/n74c5a63bfea5）
   - 「５年経てば、産業・規模別の労働者の比率が変わっているのは無理もなく（もちろん、この間、変化を推計していますが）、結果として、日本全体の賃金、労働時間の集計結果が変わるのは当然でしょう」（https://note.com/todobuono/n/n74c5a63bfea5）
   - 「○ 毎月勤労統計調査の調査結果は、産業・規模別に母集団労働者数を用いた比推定により推計を行っている」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
   - 「数を更新し、実績と推計の乖離を是正 している」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
   - 「④推計比率(Ｒ)を用いて、」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
-  - 「• 毎月勤労統計調査は、産業・規模別に調査事業所の前月末労働者数の合計と母集団労働者数との比率（推計」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
-  - 「比率）を用いて集計を行っている（前月末労働者数＝母集団労働者数となるように調査した数値に推計比率」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
-  - 「このため、母集団労働者数を適切に設定することが賃金・労働時間を適切に推計するため」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
-  - 「労統計調査の労働者数の増減等により本月末労働者数を推計し、翌月の母集団労働者数とする推計方式（リ」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
-  - 「• 上記のとおり、母集団労働者数は、毎月推計により更新していくため、年月がたつにつれて、推計と実績と」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
-  - 「採用時期 バージョン モデル推計に使用する期間 先行き予測期間 後戻り予測期間 季節指数を求める期間 始期又は期間の固定の別」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
-  - 「母集団労働者数 平成28年経済センサス－活動調査等に基づき推計した母集団労働者数 令和３ 年経済センサス－活動調査に基づき推計（ベンチマーク更新）した母集団労働者数を使用」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
-  - 「平成23年12月分までの「時系列比較のための推計値」から作成した母集団労働者数と整合するよう再推計して指数を作成してるため、Ｇ３はこの再推計した結果から算定する」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
-  - 「これを基に令和５年各月の集計調査票データ及び雇用保険データを用いて各月の労働者数を推計し、その労働者数を前提に再計算する」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
 - 一次情報の探し方：
-  - 「2024年以降の指数を使ってはダメ‼～毎月勤労統計調査｜飯塚 信夫」（https://note.com/todobuono/n/n74c5a63bfea5）
-  - 「2024年以降の指数を使ってはダメ‼～毎月勤労統計調査」（https://note.com/todobuono/n/n74c5a63bfea5）
-  - 「毎月のように「毎月勤労統計調査」（厚生労働省）の速報値の動向を書かせていただいているのに、「こんな変なことが起きてるんかい」と今頃気が付きました」（https://note.com/todobuono/n/n74c5a63bfea5）
-  - 「経済分析などで「毎月勤労統計調査」の賃金、労働時間関連の指数を使う際は、2024年１月以降の値は使ってはいけないというのが結論です」（https://note.com/todobuono/n/n74c5a63bfea5）
-  - 「毎月勤労統計で調査・公表されている賃金、労働時間、労働者数のそれぞれ代表的な指数などを、厚生労働省の各時点の公表資料（概況と呼ばれます）から転記したものです」（https://note.com/todobuono/n/n74c5a63bfea5）
-  - 「ただし、毎月勤労統計調査で最も注目されるのは賃金です」（https://note.com/todobuono/n/n74c5a63bfea5）
-  - 「毎月勤労統計調査における賃金や労働時間は、産業・規模別の一人平均の賃金・労働時間を、その産業（規模別で）が日本全体に占める比率を用いて積み上げることで算出されています」（https://note.com/todobuono/n/n74c5a63bfea5）
-  - 「https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf」（https://note.com/todobuono/n/n74c5a63bfea5）
-  - 「そもそも、毎月勤労統計の各公表時点での実績値は、現金給与総額の金額、総労働時間の時間数、常用雇用の人数などです」（https://note.com/todobuono/n/n74c5a63bfea5）
-  - 「例えば、２月速報の毎月勤労統計の「概況」のトップページには以下の表が出ています」（https://note.com/todobuono/n/n74c5a63bfea5）
-  - 「以上より、今回の厚生労働省の毎月勤労統計調査担当の対応には問題があると私は考えます」（https://note.com/todobuono/n/n74c5a63bfea5）
-  - 「統計委員会は一体何をやっているのですかね？」（https://note.com/todobuono/n/n74c5a63bfea5）
-  - 「（統計・情報システム管理、労使関係担当）」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
-  - 「毎月勤労統計調査におけるベンチマーク更新等」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
-  - 「１．毎月勤労統計調査の概要」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
+  - 「毎月勤労統計調査 2026（令和８）年１月分確報の公表」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20260807.pdf）
+  - 「○ 毎月勤労統計調査では、毎年１月分調査時に 30 人以上規模の調査対象事業所の部」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20260807.pdf）
+  - 「政府統計の総合窓口（e-Stat）毎月勤労統計調査」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20260807.pdf）
+  - 「https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450071&tstat=000001011791」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20260807.pdf）
+  - 「○ 毎月勤労統計調査では、対象事業所を毎月、継続的に調査しているが、様々な理由から一定期間内に脱落するサンプルが」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20260807.pdf）
+  - 「１．毎月勤労統計調査の概要」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20260807.pdf）
+  - 「○ 毎月勤労統計調査の調査結果は、産業・規模別に母集団労働者数を用いた比推定により推計を行っている」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20260807.pdf）
+  - 「○ 賃上げや季節性の要因等もあるが、毎月勤労統計調査は、サンプルを継続的に調査していることから、生存者バイアス」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20260807.pdf）
+  - 「（参考）毎月勤労統計調査における断層の考え方について」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20260807.pdf）
+  - 「以上の検討等を踏まえ、ワーキンググループでは各種統計調査の接続方法に係る『望ましい方法 』として次のとおり結論付けた」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20260807.pdf）
+  - 「○諮問第97号の答申毎月勤労統計調査の変更について（統計委第２号平成29年1月27日）」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20260807.pdf）
+  - 「○ 毎月勤労統計調査は、サンプルを継続的に調査しているが、一定期間経過後、サンプルを入れ替えており、１月の入替」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20260807.pdf）
+  - 「○ この取り扱いは、統計委員会のワーキンググループ会合で示された方針（平成 28年８月 31日）に沿ったものであり、統」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20260807.pdf）
+  - 「（参考）毎月勤労統計調査における遡及改訂の考え方について」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20260807.pdf）
+  - 「※ 平成 31 年２月 22 日 統計委員会委員長談話」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20260807.pdf）
 - 失敗・落とし穴：
+  - 「毎月勤労統計調査の労働者数推計のダメさ加減 (やりかたが統計学的に間違っており、実際にセンサスの労働者数と大きくずれるうえ、計算方法の細部がブラックボックスである) は当ブログでも指摘してきた」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
   - 「2024年以降の指数を使ってはダメ‼～毎月勤労統計調査｜飯塚 信夫」（https://note.com/todobuono/n/n74c5a63bfea5）
   - 「2024年以降の指数を使ってはダメ‼～毎月勤労統計調査」（https://note.com/todobuono/n/n74c5a63bfea5）
   - 「○ 賃上げや季節性の要因等もあるが、毎月勤労統計調査は、サンプルを継続的に調査していることから、生存者バイアス」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20260807.pdf）
   - 「すなわち、毎月勤労統計の賃金において、「生存者バイアス」が一定程度存在することを示している」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20260807.pdf）
 - 実例：
+  - 「に基づいたベンチマーク更新がおこなわれたのだが、その結果をみると、かつて見たことがないレベルで、労働者数と平均給与が動いている」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
+  - 「今回のベンチマーク更新結果については、次の検討がすでになされている：」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
+  - 「「実数原表」の「月次」の2024年1月分から、「毎勤原表 (2024年1月確報)」と「毎勤原表 (2024年1月確報)・新サンプル・旧母集団結果」をダウンロードして使う」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
+  - 「事業所規模区分別に結果を整理したのが表1である」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
+  - 「(e-Stat掲載の「実数原表」の「月次」の2024年1月分「毎勤原表 (2024年1月確報)」「毎勤原表 (2024年1月確報)・新サンプル・旧母集団結果」の「前調査期間末」の労働者数)」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
+  - 「断層が生じて大問題になった2018年のケースでさえ、5-29人規模事業所の労働者が190万人弱の減少、全体では110万人 (2.1％) 程度の減少であった (表2)」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
+  - 「(e-Stat掲載の「【参考】従来の公表値」の「実数原表」の「月次」の2018年1月分「毎勤原表（2018年1月分確報）（従来の公表値）」「毎勤原表（2018年1月分確報・旧サンプル結果）（従来の公表値）」の「前調査期間末」の労働者数)」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
+  - 「2022年は「実数原表」の「月次」の2022年1月分「毎勤原表 (2022年1月確報)」「毎勤原表 (2022年1月確報)・新サンプル・旧母集団結果」の「前調査期間末」の労働者数」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
+  - 「厚生労働省 (2024-03-15) 毎月勤労統計調査（全国調査）の令和６年１月分調査結果の公表（ベンチマーク更新等）について」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
+  - 「毎月勤労統計調査では、ほとんど常にセンサスから大きく外れた労働者数構成によるウエイトで調査結果を集計している」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
+  - 「ベンチマーク更新は、累積したずれを数年に一度まとめて清算しているだけであって、毎月の集計結果をさかのぼって訂正するものではない」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
+  - 「偏った労働者数を使った集計結果になっているということ自体に変わりはないのである」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
+  - 「(2004年1月から2024年1月までの毎月勤労統計調査集計結果)」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
   - 「現時点で最新の結果である2024年2月の速報値でも同様です」（https://note.com/todobuono/n/n74c5a63bfea5）
   - 「この比率は、「経済センサス」など全企業（母集団）を対象に行う調査の結果などが用いられています」（https://note.com/todobuono/n/n74c5a63bfea5）
-  - 「５年経てば、産業・規模別の労働者の比率が変わっているのは無理もなく（もちろん、この間、変化を推計していますが）、結果として、日本全体の賃金、労働時間の集計結果が変わるのは当然でしょう」（https://note.com/todobuono/n/n74c5a63bfea5）
-  - 「例えば、２月速報の毎月勤労統計の「概況」のトップページには以下の表が出ています」（https://note.com/todobuono/n/n74c5a63bfea5）
-  - 「○ このため、地方調査の都道府県結果の平均をとっても、全国調査の全国平均とはならない」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
-  - 「○ 毎月勤労統計調査の調査結果は、産業・規模別に母集団労働者数を用いた比推定により推計を行っている」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
-  - 「• 母集団労働者数は、事業所の全数調査である「経済センサス－基礎調査」等の結果を用いて設定し、毎月勤」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
-  - 「結果を労働者数のベンチマーク（水準点）として、毎月勤労統計調査の集計に用いる母集団労働者数の実績」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
-  - 「は選択結果 X-11パートのオプションの選択基準又は選択結果 頻度 時期」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
-  - 「【令和６年１月分調査結果の速報と確報の集計方式の違いの概要】」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
-  - 「令和６年１月分結果速報 令和６年１月分結果確報」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
-  - 「令和４年12 月分までの結果から計算し」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
-  - 「令和５年１～12 月分の結果を含めて計」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
-  - 「平成23年12月分までの「時系列比較のための推計値」から作成した母集団労働者数と整合するよう再推計して指数を作成してるため、Ｇ３はこの再推計した結果から算定する」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
-  - 「○ 「毎月勤労統計調査の改善に関するワーキンググループ」における検討結果を踏まえ、ベンチマーク更新時の賃金、労働時間」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
+- 検索結果の抜粋：
+  - 「Monthly Labour Survey - 政府統計の総合窓口Statistics Bureau Home Page/Labour Force Survey/Monthly ResultsJapan Wages (Monthly Labour Survey) Sep 2026: avg. ¥310,651 ...Labour Force Survey Basic Tabulation Whole Japan Monthly2-4 ...Updates on the Output Gap and Potential Growth Rate, and ...Japan_Chartbook_Sep26_EN — 政府統計の総合窓口（e-Stat）は各府省等が公表する統計データを一つにまとめ、統計データを検索したり、地図上に表示できるなど、統計を利用する上で、たくさんの便利な機能を備えた政府統」（https://www.e-stat.go.jp/en/statistics/00450071）
 
 ## 外れ値の判定と報告の実務（中央値とMAD・IQRの柵・トリム平均・外れ値を消さず印す・公的統計の外れ値の審査）（robust outlier detection MAD IQR official statistics editing practice）
 - 文脈：集計

@@ -1,0 +1,960 @@
+{
+ "name": "株式会社エーゼット",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:49:41.360248+00:00",
+ "official_url": "http://www.az-dc.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒324-0003 栃木県大田原市小滝1108-78",
+    "url": "https://az-dc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒324-0003 栃木県大田原市小滝1108-78",
+    "url": "http://az-dc.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "阿久津　明",
+    "url": "https://az-dc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役",
+    "value": "阿久津　明",
+    "url": "http://az-dc.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "12名",
+    "url": "https://az-dc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "従業員",
+    "value": "12名",
+    "url": "http://az-dc.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "2015年1月28日（水）29日（木）埼玉スーパーアリーナにて3Dプリンター試作サービスの実演を行います",
+    "url": "https://az-dc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ試作サービスを導入致しました",
+    "url": "https://az-dc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ試作サービスを導入致しました",
+    "url": "https://az-dc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ試作サービスを導入致しました",
+    "url": "http://az-dc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ試作サービスを導入致しました",
+    "url": "https://az-dc.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ試作サービスを導入致しました",
+    "url": "https://az-dc.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ試作サービスを導入致しました",
+    "url": "https://az-dc.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ試作サービスを導入致しました",
+    "url": "http://az-dc.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ試作サービスを導入致しました",
+    "url": "https://az-dc.co.jp/news/83/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ試作サービスを導入致しました",
+    "url": "https://az-dc.co.jp/news/76/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ試作サービスを導入致しました",
+    "url": "https://az-dc.co.jp/news/74/",
+    "pass": 1
+   },
+   {
+    "quote": "バイク、クルマのエンジンオイルに少量添加してみた",
+    "url": "https://www.az-oil.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンタ試作サービスを導入致しました",
+    "url": "https://az-dc.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "主に3次元CADを使用して、各種機械設計（通信機器、自動機、電設機器、医療機器、プラスチック金型、その他）を行っております",
+    "url": "https://az-dc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "主に3次元CADを使用して、各種機械設計（通信機器、自動機、電設機器、医療機器、プラスチック金型、その他）を行っております",
+    "url": "https://az-dc.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器である、CT穿刺装置、放射線治療器です",
+    "url": "https://az-dc.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "・提携工場にて、金型製作＆成形トライまで可能です",
+    "url": "https://az-dc.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "・金型設計は、製品周り以外も全て3Dで行います",
+    "url": "https://az-dc.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "主に3次元CADを使用して、各種機械設計（通信機器、自動機、電設機器、医療機器、プラスチック金型、その他）を行っております",
+    "url": "http://az-dc.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器である、CT穿刺装置、放射線治療器です",
+    "url": "http://az-dc.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "・提携工場にて、金型製作＆成形トライまで可能です",
+    "url": "http://az-dc.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "・金型設計は、製品周り以外も全て3Dで行います",
+    "url": "http://az-dc.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "【法人限定】AZ エンジンオイル 200L 車用 0W-20 SQ/GF-7A 【CEG-001/HYBRID】 VHVI 100%化学合成油 自動車用 4輪用",
+    "url": "https://www.az-oil.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "【法人限定】AZ エンジンオイル 200L 車用 5W-30 SQ/RC/GF-7A 【CEB-002/CIRCUIT】 VHVI 100%化学合成油 自動車用 4輪用",
+    "url": "https://www.az-oil.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "AZ エンジンオイル 20L 車用 5W-30 SN 【CEC-002/CIRCUIT+】 VHVI+エステルオイル 100%化学合成油 自動車用 4輪用",
+    "url": "https://www.az-oil.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "【法人限定】AZ エンジンオイル 200L 車用 5W-30 SQ/RC/GF-7A 【CEB-002/CIRCUIT】 VHVI 100%化学合成油 自動車用 4輪用",
+    "url": "https://www.az-oil.jp/view/category/all_items",
+    "pass": 3
+   },
+   {
+    "quote": "AZ エンジンオイル 4L 車用 5W-30 SQ/RC/GF-7A 【CEB-001/CIRCUIT】 VHVI+エステルオイル 100%化学合成油 自動車用 4輪用",
+    "url": "https://www.az-oil.jp/view/category/all_items",
+    "pass": 3
+   },
+   {
+    "quote": "AZ エンジンオイル 1L 車用 5W-30 SQ/RC/GF-7A 【CEB-001/CIRCUIT】 VHVI(GⅢ)+エステルオイル 100%化学合成油 自動車用 4輪用",
+    "url": "https://www.az-oil.jp/view/category/all_items",
+    "pass": 3
+   },
+   {
+    "quote": "【ポイント10倍】AZ エンジンオイル 20L 車用 5W-30 SQ/RC/GF-7A 【CEB-001/CIRCUIT】 VHVI(GⅢ)+エステルオイル 100%化学合成油 自動車用 4輪用",
+    "url": "https://www.az-oil.jp/view/category/all_items",
+    "pass": 3
+   },
+   {
+    "quote": "AZ エンジンオイル 20L 車用 5W-30 SQ/GF-7A 【CEB-002/CIRCUIT】 VHVI 100%化学合成油 自動車用 4輪用",
+    "url": "https://www.az-oil.jp/view/category/all_items",
+    "pass": 3
+   },
+   {
+    "quote": "AZ エンジンオイル 20L 車用 0W-16 SQ/RC/GF-7B 【CEG-003/HYBRID】 VHVI(GⅢ) 100%化学合成油 自動車用 4輪用",
+    "url": "https://www.az-oil.jp/view/category/all_items",
+    "pass": 3
+   },
+   {
+    "quote": "AZ エンジンオイル 4L 車用 0W-16 SQ/RC/GF-7B 【CEG-003/HYBRID】 VHVI(GⅢ) 100%化学合成油 自動車用 4輪用",
+    "url": "https://www.az-oil.jp/view/category/all_items",
+    "pass": 3
+   },
+   {
+    "quote": "AZ エンジンオイル 1L 車用 0W-16 SQ/RC/GF-7B 【CEG-003/HYBRID】 VHVI 100%化学合成油 自動車用 4輪用",
+    "url": "https://www.az-oil.jp/view/category/all_items",
+    "pass": 3
+   },
+   {
+    "quote": "AZ エンジンオイル 20L 車用 0W-30 SQ/RC/GF-7A 【CEG-002/HYBRID】 グループⅢ+PAO 100%化学合成油 自動車用 4輪用",
+    "url": "https://www.az-oil.jp/view/category/all_items",
+    "pass": 3
+   },
+   {
+    "quote": "AZ エンジンオイル 1L 車用 0W-20 SQ/RC/GF-7A 【CEG-001/HYBRID】 VHVI 100%化学合成油 自動車用 4輪用",
+    "url": "https://www.az-oil.jp/view/category/all_items",
+    "pass": 3
+   },
+   {
+    "quote": "【送料無料（北海道・沖縄・離島除く）】AZ エンジンオイル 4L 車用 0W-20 SQ/RC/GF-7A 【CEG-001/HYBRID】 VHVI 100%化学合成油 自動車用 4輪用",
+    "url": "https://www.az-oil.jp/view/category/all_items",
+    "pass": 3
+   },
+   {
+    "quote": "【ポイント5倍】AZ エンジンオイル 20L 車用 0W-20 SQ/RC/GF-7A 【CEG-001/HYBRID】 グループⅢ 100%化学合成油 自動車用 4輪用",
+    "url": "https://www.az-oil.jp/view/category/all_items",
+    "pass": 3
+   },
+   {
+    "quote": "AZ エンジンオイル 1L 車用 5W-40 SQ/CF 【CEB-003/CIRCUIT】 VHVI 100%化学合成油 自動車用 4輪用",
+    "url": "https://www.az-oil.jp/view/category/all_items",
+    "pass": 3
+   },
+   {
+    "quote": "【送料無料（北海道・沖縄・離島除く）】AZ エンジンオイル 4L 車用 5W-40 SQ/CF 【CEB-003/CIRCUIT】 VHVI 100%化学合成油 自動車用 4輪用",
+    "url": "https://www.az-oil.jp/view/category/all_items",
+    "pass": 3
+   },
+   {
+    "quote": "AZ エンジンオイル 20L 車用 5W-40 SQ/CF 【CEB-003/CIRCUIT】 VHVI 100%化学合成油 自動車用 4輪用",
+    "url": "https://www.az-oil.jp/view/category/all_items",
+    "pass": 3
+   },
+   {
+    "quote": "AZ エンジンオイル 1L 車用 5W-30 SQ/RC/GF-7A 【CEB-002/CIRCUIT】 VHVI 100%化学合成油 自動車用 4輪用",
+    "url": "https://www.az-oil.jp/view/category/all_items",
+    "pass": 3
+   },
+   {
+    "quote": "AZ 空冷FLAT6専用 エンジンオイル CLASSIC 4L【15W-50/SG/CF-4/部分合成油/CEP-911】 自動車用 4輪用",
+    "url": "https://www.az-oil.jp/view/category/all_items",
+    "pass": 3
+   },
+   {
+    "quote": "AZ 空冷FLAT6専用 エンジンオイル CLASSIC 1L【15W-50/SG/CF-4/部分合成油/CEP-911】 自動車用 4輪用",
+    "url": "https://www.az-oil.jp/view/category/all_items",
+    "pass": 3
+   },
+   {
+    "quote": "AZ 911専用 トランスミッション専用ギヤオイル レーシングスペック CLASSIC 4L【80W-140/GL-5/LSD対応/CGR-911】 PAO+エステル 自動車用 4輪用 ギアオイル",
+    "url": "https://www.az-oil.jp/view/category/all_items",
+    "pass": 3
+   },
+   {
+    "quote": "AZ 旧車専用エンジンオイル CLASSIC 1L【15w-50/SL/CF-4/部分合成油/CEV-155】 自動車用 4輪用",
+    "url": "https://www.az-oil.jp/view/category/all_items",
+    "pass": 3
+   },
+   {
+    "quote": "AZ 911専用 トランスミッション専用ギヤオイル レーシングスペック CLASSIC 1L【80W-140/GL-5/LSD対応/CGR-911】PAO+エステル 自動車用 4輪用 ギアオイル",
+    "url": "https://www.az-oil.jp/view/category/all_items",
+    "pass": 3
+   },
+   {
+    "quote": "AZ 911専用 トランスミッション専用ギヤオイル レーシングスペック CLASSIC 20L【80W-140/GL-5/LSD対応/CGR-911】 PAO+エステル 自動車用 4輪用 ギアオイル",
+    "url": "https://www.az-oil.jp/view/category/all_items",
+    "pass": 3
+   },
+   {
+    "quote": "AZ 水冷FLAT6 シリンダーガード エンジンオイル 4L CLASSIC 4L【20W-60/SP/100%化学合成油/CEQ-911】 自動車用 4輪用",
+    "url": "https://www.az-oil.jp/view/category/all_items",
+    "pass": 3
+   },
+   {
+    "quote": "AZ 水冷FLAT6 シリンダーガード エンジンオイル CLASSIC 1L【20W-60/SP/100%化学合成油/CEQ-911】 自動車用 4輪用",
+    "url": "https://www.az-oil.jp/view/category/all_items",
+    "pass": 3
+   },
+   {
+    "quote": "AZ 911専用 トランスミッション専用ギヤオイル CLASSIC 1L【80W-90/GL-5/鉱物油/CGP-911】 自動車用 4輪用 ギアオイル",
+    "url": "https://www.az-oil.jp/view/category/all_items",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "2015年1月28日（水）29日（木）埼玉スーパーアリーナにて3Dプリンター試作サービスの実演を行います",
+    "url": "https://az-dc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ試作サービスを導入致しました",
+    "url": "https://az-dc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ試作サービスを導入致しました",
+    "url": "https://az-dc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ試作サービスを導入致しました",
+    "url": "http://az-dc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター導入",
+    "url": "https://az-dc.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ試作サービスを導入致しました",
+    "url": "https://az-dc.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ試作サービスを導入致しました",
+    "url": "https://az-dc.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ試作サービスを導入致しました",
+    "url": "https://az-dc.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ試作サービスを導入致しました",
+    "url": "http://az-dc.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ試作サービスを導入致しました",
+    "url": "https://az-dc.co.jp/news/83/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ試作サービスを導入致しました",
+    "url": "https://az-dc.co.jp/news/76/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ試作サービスを導入致しました",
+    "url": "https://az-dc.co.jp/news/74/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ試作サービスを導入致しました",
+    "url": "https://az-dc.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "入手ルートネットショッピング（Amazon） ※特選タイムセール",
+    "url": "https://note.com/hakoten_ranma/n/n502be71f4c81",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "弊社へのお問い合わせは、以下のページのお問い合わせフォームからお願いします",
+    "url": "https://az-dc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "【初回限定/お一人様1個限りメール便で送料無料】AZ FCR-062 PREMIUM 燃料添加剤 100ml×2本 ガソリン添加剤 ディーゼルにも",
+    "url": "https://www.az-oil.jp/view/category/all_items",
+    "pass": 3
+   },
+   {
+    "quote": "【メール便で送料無料】AZ 接点復活剤 30ml 接点復活クリーナー",
+    "url": "https://www.az-oil.jp/view/category/all_items",
+    "pass": 3
+   },
+   {
+    "quote": "内容確認後、メールにてご連絡させていただきます",
+    "url": "https://a-zet.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "【お見積り、お問い合わせ無料】",
+    "url": "https://a-zet.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | エーゼットコーポレーション | 食品包装資材総合商社",
+    "url": "https://az-corporation.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "メールによるお問い合わせは、365日、24時間受付しております",
+    "url": "https://az-corporation.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせフォームにて、ご意見、ご要望、ご質問をお待ちしております",
+    "url": "https://az-dc.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "・金型設計は、製品周り以外も全て3Dで行います",
+    "url": "https://az-dc.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "・金型設計は、製品周り以外も全て3Dで行います",
+    "url": "http://az-dc.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "ハーレー純正オイルから社外鉱物油、部分合成油、完全合成油など多数のオイルを使用してきましたが、AZの本製品は今年の酷暑でもオイルの状態が安定していると感じました",
+    "url": "https://www.az-oil.jp/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "創業1955年。潤滑油、ケミカル、洗浄剤のことなら株式会社エーゼット — モーターオイル、エンジンオイルなどの潤滑油、ケミカル、洗浄剤をお買い求めの方は株式会社エーゼットにお任せください！ 当社は高品質でリーズナブルな商品をご提供させて頂いております。",
+    "url": "https://www.az-oil.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "潤滑油,クリーナー,ケミカルの株式会社エーゼットで扱うすべての商品 — 株式会社エーゼット (AZ Official Shop)「すべての商品」カテゴリーの商品一覧",
+    "url": "https://www.az-oil.jp/view/category/all_items",
+    "pass": 3
+   },
+   {
+    "quote": "エーゼット産業・あらゆる特殊ねじ部品製造制作実績 | エーゼット産業試作・小ロット生産総合メーカーのゼン｜樹脂加工・金属加工・射出成...AZ(エーゼット) 【通販モノタロウ】 最短即日出荷 — AZ産業（エーゼット産業）では精密機械部品加工を主に短納期、多品種、小ロットを得意と致しております。 大阪の弁天町の土地柄を生かし、素材の手配から各種熱処理、表面処理加工まで一貫した加工を行っております。 AZ産業（エーゼット産業）では精密機械部品加工を主に短納期、多品種、小ロットを得意と致しております。 大阪の弁天町の土地柄を生かし、素材の手配から各種熱処理、表面処理加工まで一貫した加工を行っております。 ゼンは、お客様の様々な試作ニーズに合わせ社員一丸となり技術改革に挑戦してきました。 また、品質保証部門・検査スタッフから営業・製造といった試作品に関わる全ての部門がこだわり、高品質な試作品を提",
+    "url": "http://az-parts.com/",
+    "pass": 3
+   },
+   {
+    "quote": "制作実績 | エーゼット産業 — AZ産業（エーゼット産業）では精密機械部品加工を主に短納期、多品種、小ロットを得意と致しております。 大阪の弁天町の土地柄を生かし、素材の手配から各種熱処理、表面処理加工まで一貫した加工を行っております。",
+    "url": "https://az-parts.com/products",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社エーゼット — 株式会社エーゼットは、足場在庫を保有して手間請け仕事をマネジメントする足場会社です。 常にチャレンジする精神を忘れず、高難易度の現場にも果敢に挑戦し、最新技術と培った経験を駆使して、お客様のあらゆるニーズにお応えします。",
+    "url": "https://www.az-osk.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 | 株式会社エーゼット — 株式会社エーゼットは、足場在庫を保有して手間請け仕事をマネジメントする足場会社です。 足場一式すべての工事を手掛けており、吊り足場、橋脚のステージ作りから、特に解体養生足場にて高い評価をいただいております。",
+    "url": "https://www.az-osk.com/business",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - az-serve.co.jpエーゼット産業・あらゆる特殊ねじ部品製造会社概要 | AZismインフォメーション会社概要|エーゼットコーポレーション｜ポリウレアによる工場・倉庫・...会社概要 | 株式会社エーゼット — Sep 6, 1990 · サイトマップ Copyright 2016 AZ Service Corporation All Rights Reserved. ネジに関する総合産業部品メーカー「エーゼット産業」では、 大阪弁天町の土地柄、そして小さな製造業だからこそできる「小回りの良さ」が特徴です。 材料の手配から各種加工、熱処理、表面処理に至るまで一貫した加工を行っております。 創業41年・66店舗・グループ従業員数1177人 入社希望者へのメッセージ 企業理念 会社概要 組織図 エンタテイメント事業 飲食事業 フィットネス事業 本社アクセス お問い合わせ ",
+    "url": "http://www.az-serve.co.jp/organization.html",
+    "pass": 3
+   },
+   {
+    "quote": "エーゼット産業・あらゆる特殊ねじ部品製造会社概要 | AZismインフォメーション会社概要|エーゼットコーポレーション｜ポリウレアによる工場・倉庫・...会社概要 | 株式会社エーゼット — ネジに関する総合産業部品メーカー「エーゼット産業」では、 大阪弁天町の土地柄、そして小さな製造業だからこそできる「小回りの良さ」が特徴です。 材料の手配から各種加工、熱処理、表面処理に至るまで一貫した加工を行っております。 創業41年・66店舗・グループ従業員数1177人 入社希望者へのメッセージ 企業理念 会社概要 組織図 エンタテイメント事業 飲食事業 フィットネス事業 本社アクセス お問い合わせ 求人採用 加盟企業 有限会社アイエスホームイング フジマテリアル株式会社 有限会社ケムズ 株式会社ネクスト 有限会社アクアエンジニア 株式会社大善 株式会社バーニング 有限会社リメークペイント 会社概要",
+    "url": "https://az-parts.com/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 有限会社エーゼット — ラインでお問い合わせ メールでのお問い合わせ 下記フォームに必須項目をご記入の上、送信ください。 内容確認後、メールにてご連絡させていただきます。 （「＠a-zet.jp」からの受信許可をお願いします）",
+    "url": "https://a-zet.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | エーゼットコーポレーション | 食品包装資材総合商社 — 連絡方法 必須 メールで返信して欲しい 電話で連絡して欲しい お名前 必須 ふりがな 必須 お名前 都道府県・市区町村 メールアドレス 郵便番号 必須 都道府県・市区町村 必須 丁目・番地・建物名など",
+    "url": "https://az-corporation.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社エーゼット — 株式会社エーゼット 住所： 〒324-0003 栃木県大田原市小滝1108-78 電話： 0287-24-0885 Recent Posts 労働者派遣事業の許可を取得しました。 彩の国ビジネスアリーナ2015 出展のご案内 ホームページリニューアルのお知らせ 3Dプリンタ試作サービスを導入致しました。",
+    "url": "https://az-dc.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社エーゼット — トップページ 求人情報 事業内容 施工実績 会社概要 お問い合わせ オフィシャルブログ 〒547-0013 大阪府大阪市平野区長吉長原東2-8-36 TEL：06-6769-1153",
+    "url": "https://www.az-osk.com/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "「誰もが笑顔で堂々と”Hi!”と言い合える世界」を長野県から始めよう ...なぜAPI認証を取らないの？AZ エンジンオイルが「相当」表記にこだわ...AZ 燃料添加剤 \"FCR-062\" 使用レビュー！効能通り汚れが落ちている！...0367093874は闇金エーゼット！撃退しました【被害相談無料】03-6709-3...【パーツレビュー】AZ (エーゼット) MEO-012 バイク用4サイクルエンジ... “Hi! My name is Michiko!” はじめまして、株式会社エー・トゥー・ゼット代表の遠藤美千子です。 40年続いてきたこの会社の代表に就いたのは2021年の4月。 まだ就任2年目の新米社長ですが、多くの仲間や関係者の方々に支えられながら日々奔走しています。 私たちは「誰もが笑顔で堂々と”Hi!”と言い合える世界」を作りたい。それを長野県から始めようとしています。 どう",
+    "url": "https://note.com/atoz_official/n/n8c9dab380406",
+    "pass": 3
+   },
+   {
+    "quote": "0367093874は闇金エーゼット！撃退しました【被害相談無料】03-6709-3... Jan 8, 2024 · 0367093874（03-6709-3874)の電話番号を使う「エーゼット」は店舗を持たない闇金業者です。 当事務所では、この闇金の取り立てをストップした実績があります。 この業者に個人情報を渡すと勤務先などへ電話をかけられるなど被害に発展する恐れがあります。",
+    "url": "https://note.com/withyou01/n/nd56e2f9a4386",
+    "pass": 3
+   },
+   {
+    "quote": "【パーツレビュー】AZ (エーゼット) MEO-012 バイク用4サイクルエンジ... Jul 31, 2025 · 【パーツレビュー】AZ (エーゼット) MEO-012 バイク用4サイクルエンジンオイル 10W-40 SL/MA2 全合成油 8 ハコ点のランマ 2025年8月22日 08:01",
+    "url": "https://note.com/hakoten_ranma/n/n502be71f4c81",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "0367093874は闇金エーゼット！撃退しました【被害相談無料】03-6709-3874｜ウイズユー司法書士事務所｜最短1時間で闇金取り立てストップ",
+    "url": "https://note.com/withyou01/n/nd56e2f9a4386",
+    "pass": 3
+   },
+   {
+    "quote": "0367093874は闇金エーゼット！撃退しました【被害相談無料】03-6709-3874",
+    "url": "https://note.com/withyou01/n/nd56e2f9a4386",
+    "pass": 3
+   },
+   {
+    "quote": "ウイズユー司法書士事務所｜最短1時間で闇金取り立てストップ",
+    "url": "https://note.com/withyou01/n/nd56e2f9a4386",
+    "pass": 3
+   },
+   {
+    "quote": "0367093874（03-6709-3874)の電話番号を使う",
+    "url": "https://note.com/withyou01/n/nd56e2f9a4386",
+    "pass": 3
+   },
+   {
+    "quote": "「エーゼット」は店舗を持たない闇金業者です。",
+    "url": "https://note.com/withyou01/n/nd56e2f9a4386",
+    "pass": 3
+   },
+   {
+    "quote": "当事務所では、この闇金の取り立てをストップした実績があります。",
+    "url": "https://note.com/withyou01/n/nd56e2f9a4386",
+    "pass": 3
+   },
+   {
+    "quote": "この業者に個人情報を渡すと勤務先などへ電話をかけられるなど被害に発展する恐れがあります。",
+    "url": "https://note.com/withyou01/n/nd56e2f9a4386",
+    "pass": 3
+   },
+   {
+    "quote": "、お金を借りて支払いに悩んでいる方は被害が拡大する前にご相談ください。",
+    "url": "https://note.com/withyou01/n/nd56e2f9a4386",
+    "pass": 3
+   },
+   {
+    "quote": "【パーツレビュー】AZ(エーゼット) MEO-012 バイク用4サイクルエンジンオイル 10W-40 SL/MA2 全合成油｜ハコ点のランマ",
+    "url": "https://note.com/hakoten_ranma/n/n502be71f4c81",
+    "pass": 3
+   },
+   {
+    "quote": "【パーツレビュー】AZ(エーゼット) MEO-012 バイク用4サイクルエンジンオイル 10W-40 SL/MA2 全合成油",
+    "url": "https://note.com/hakoten_ranma/n/n502be71f4c81",
+    "pass": 3
+   },
+   {
+    "quote": "入手ルートネットショッピング（Amazon） ※特選タイムセール",
+    "url": "https://note.com/hakoten_ranma/n/n502be71f4c81",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "株式会社エーゼット (@azoil_official) / X 「ベースオイルのグループ1〜5」は数字が大きいほど高性能？ ？ エンジンオイルの8〜9割を占める土台「ベースオイル」について徹底解説した動画を公開いたしました🫡 youtube.com/watch?v=VQd1hH… #エーゼット研究室 #AZ",
+    "url": "https://x.com/azoil_official",
+    "pass": 3
+   },
+   {
+    "quote": "【公式】HOTEL AZ（ホテル エーゼット） on X: \"バイキングレストラン... Post 【公式】HOTEL AZ（ホテル エーゼット） @azhotel_chain Show translation バイキングレストラン志高 秋冬メニュー（本日より） 食べ放題1210円／飲み放題+1210円",
+    "url": "https://x.com/azhotel_chain/status/2097967815819202816",
+    "pass": 3
+   },
+   {
+    "quote": "【公式】HOTEL AZ（ホテル エーゼット） (@azhotel_chain) / X 🌈いつでも税別5800円のホテルチェーン もうすぐ100店舗！身近で安心できる宿泊インフラとして、九州から全国展開中。朝食無料・駐車場無料（一部除く）フォローで最新情報ゲット ️公式サイトのご予約は300円引き👇#ホテルAZ",
+    "url": "https://x.com/azhotel_chain",
+    "pass": 3
+   },
+   {
+    "quote": "【公式】HOTEL AZ（ホテル エーゼット） on X: \"年中5,800円（税別）... 年中5,800円（税別）の「HOTEL AZ」、2028年に関西、2030年に関東への進出を発表！",
+    "url": "https://x.com/azhotel_chain/status/2095067705938506126",
+    "pass": 3
+   },
+   {
+    "quote": "【公式】HOTEL AZ（ホテル エーゼット） on X: \"@sakayuka_chiri 申し... Nov 8, 2026 · 年間を通して税別5,800円でご提供しているHOTEL AZでは、積極的なインバウンド販売は行っておりません。 お断りではございませんが、地域の宿泊インフラとして、国内のお客様のご宿泊を最優先としております。",
+    "url": "https://x.com/azhotel_chain/status/2119376681979002993",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社エーゼット - Facebook株式会社エーゼットファクトリー | Chiba-shi Chibaエーゼットオート横浜株式会社エー・トゥー・ゼット | Matsumoto-shi Nagano創業1955年。潤滑油、ケミカルのことなら株式会社エーゼット | 株式会...株式会社エーゼット | Shinjuku-ku Tokyo - Facebook慶進塾 ／ (株)オフィス エー・ゼット | Shunan-shi Yamaguchi Feb 13, 2026 · 株式会社エーゼット. 1,286 followers · 6 talking about this. 創業1955年。 潤滑油、ケミカルのことなら株式会社エーゼット Nov 11, 2026 · 株式会社エーゼットファクトリー, Chiba. 345 followers · 16 talking about this · ",
+    "url": "https://www.facebook.com/azoil.official/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社エーゼットファクトリー | Chiba-shi Chibaエーゼットオート横浜株式会社エー・トゥー・ゼット | Matsumoto-shi Nagano創業1955年。潤滑油、ケミカルのことなら株式会社エーゼット | 株式会...株式会社エーゼット | Shinjuku-ku Tokyo - Facebook慶進塾 ／ (株)オフィス エー・ゼット | Shunan-shi Yamaguchi Nov 11, 2026 · 株式会社エーゼットファクトリー, Chiba. 345 followers · 16 talking about this · 381 were here. 自動車・販売整備業 エーゼットオート横浜. 358 likes · 8 talking about this · 19 were here. 横浜 ・都筑区に趣味性の強いモデル（イタリア車・フランス車）を中",
+    "url": "https://www.facebook.com/AZfactory/",
+    "pass": 3
+   },
+   {
+    "quote": "エーゼットオート横浜株式会社エー・トゥー・ゼット | Matsumoto-shi Nagano創業1955年。潤滑油、ケミカルのことなら株式会社エーゼット | 株式会...株式会社エーゼット | Shinjuku-ku Tokyo - Facebook慶進塾 ／ (株)オフィス エー・ゼット | Shunan-shi Yamaguchi エーゼットオート横浜. 358 likes · 8 talking about this · 19 were here. 横浜 ・都筑区に趣味性の強いモデル（イタリア車・フランス車）を中心に常時在庫数150台以上を持ち、お客様との生活をサポートさせていただいております！ 株式会社エー・トゥー・ゼット, Matsumoto-shi. 1 follower. 法人向け英語研修・学校向けプログラム May 29, 2026 · 創業1955年。潤滑油、ケミカルの",
+    "url": "https://www.facebook.com/azautoyokohama/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社エーゼット | Shinjuku-ku Tokyo - Facebook Sep 25, 2015 · Shuji Suzuki 1 株式会社エーゼット Oct 24, 2014 弊社では、この時期カレンダーの受注が多々あります 。 本日は工場で印刷されたカレンダーの紙を",
+    "url": "https://www.facebook.com/people/株式会社エーゼット/100077210276492/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://az-dc.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://az-dc.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://az-dc.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://az-dc.co.jp/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://az-dc.co.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://az-dc.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://az-dc.co.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://az-dc.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://az-dc.co.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://az-dc.co.jp/news/83/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://az-dc.co.jp/news/76/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://az-dc.co.jp/news/74/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://az-dc.co.jp/wp-content/uploads/2024/04/producteyecatch406x299.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.az-oil.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eht.co.jp/small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.az-oil.jp/view/category/all_items",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.az-osk.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.az-osk.com/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.az-serve.co.jp/organization.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://a-zet.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://az-corporation.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://az-dc.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/atoz_official/n/n8c9dab380406",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/withyou01/n/nd56e2f9a4386",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hakoten_ranma/n/n502be71f4c81",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/azoil_official",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/azhotel_chain/status/2097967815819202816",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/azhotel_chain",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/azhotel_chain/status/2095067705938506126",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/azoil.official/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AZfactory/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/azautoyokohama/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/株式会社エーゼット/100077210276492/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/azoil_official",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/azhotel_chain/status/2119376681979002993",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "エーゼット 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.az-oil.jp/",
+    "https://eht.co.jp/small-lot/",
+    "https://www.az-oil.jp/view/category/all_items",
+    "http://az-parts.com/",
+    "https://az-parts.com/products",
+    "https://www.monotaro.com/s/b-171/",
+    "http://www.zen.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エーゼット 会社概要 事業内容",
+   "results": [
+    "https://www.az-osk.com/company",
+    "https://www.az-osk.com/business",
+    "http://www.az-serve.co.jp/organization.html",
+    "https://az-parts.com/",
+    "https://www.az-zone.com/gaiyou/gaiyou-gaiyou/",
+    "https://az-dc.co.jp/company/",
+    "https://www.az-corp.net/company/data/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エーゼット お問い合わせ メール",
+   "results": [
+    "https://a-zet.jp/contact/",
+    "https://az-corporation.co.jp/contact/",
+    "https://az-dc.co.jp/contact/",
+    "https://www.az-osk.com/contact",
+    "https://za-group.com/contact/",
+    "https://az-life.com/contact/",
+    "https://zett.jp/inquiry/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com エーゼット",
+   "results": [
+    "https://note.com/atoz_official/all",
+    "https://note.com/atoz_official/n/n8c9dab380406",
+    "https://note.com/withyou01/n/nd56e2f9a4386",
+    "https://note.com/hakoten_ranma/n/n502be71f4c81",
+    "https://note.com/atoz_official/n/n3bcd2e6a7025",
+    "https://note.com/touzai_nanboku88/n/n17dae8006df4",
+    "https://note.com/mivec_turbo_2/n/ndd61571527dd"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com エーゼット",
+   "results": [
+    "https://x.com/azoil_official",
+    "https://x.com/azhotel_chain/status/2097967815819202816",
+    "https://x.com/azhotel_chain",
+    "https://x.com/azhotel_chain/status/2095067705938506126",
+    "https://x.com/azhotel_chain/status/2119365309564072047",
+    "https://x.com/azhotel_chain/status/2021510641639633351",
+    "https://help.x.com/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com エーゼット",
+   "results": [
+    "https://jp.linkedin.com/in/叶-扇山-5164831aa",
+    "https://www.linkedin.com/company/login/",
+    "https://jp.linkedin.com/in/azukizawa",
+    "https://za.linkedin.com/company/linkedin",
+    "https://www.linkedin.com/",
+    "https://uk.linkedin.com/in/charis-hickey-23808818",
+    "https://uk.linkedin.com/in/katie-stephens-84b62913"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com エーゼット",
+   "results": [
+    "https://www.facebook.com/azoil.official/",
+    "https://www.facebook.com/AZfactory/",
+    "https://www.facebook.com/azautoyokohama/",
+    "https://www.facebook.com/people/株式会社エーゼット/100077210276492/",
+    "https://www.facebook.com/azoil.official/videos/azの新燃料添加剤fcr-062-プレミアム/1919940145345066/",
+    "https://www.facebook.com/p/株式会社エートゥーゼット-61594301587516/",
+    "https://www.facebook.com/keishinjuku.official/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エーゼット note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/atoz_official/n/n8c9dab380406",
+    "https://note.com/atoz_official/n/n4c8d9fe5bce4",
+    "https://gugen.biz/archives/interview/endomichiko",
+    "https://atoz-school.com/news/other/17873/",
+    "https://atoz-ed.com/information/5668"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エーゼット X 投稿",
+   "results": [
+    "https://x.com/azoil_official",
+    "https://x.com/azhotel_chain/status/2119376681979002993",
+    "https://www.xvideos.com/tags/素人-投稿",
+    "https://xvideo-jp.com/archives/tag/投稿",
+    "https://www.xvideos.com/?k=素人投稿",
+    "https://youravhost.net/tag/投稿",
+    "https://video.dmm.co.jp/av/list/?genre=6005"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部22頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部22頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部22頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部22頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部22頁・検索9回）"
+ }
+}

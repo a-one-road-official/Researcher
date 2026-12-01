@@ -1,0 +1,774 @@
+{
+ "name": "Archform",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T07:53:54.332505+00:00",
+ "official_url": "http://archform.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Transform your Practice with Same-Day Starts, Increased Profitability, and Better Clinical Control.",
+    "url": "https://www.archform.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Transform Your Practice with ArchForm",
+    "url": "https://www.archform.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Streamline your orthodontic workflow and improve patient outcomes with our advanced technology.",
+    "url": "https://www.archform.com/",
+    "pass": 1
+   },
+   {
+    "quote": "With in-office 3D printing, you can deliver an aligner or IDB tray in as little as 30 min,",
+    "url": "https://www.archform.com/",
+    "pass": 1
+   },
+   {
+    "quote": "setting your practice apart and exceeding patient expectations.",
+    "url": "https://www.archform.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Increased Profitability",
+    "url": "https://www.archform.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ArchForm can reduce your aligner bill by over 50%, while also increasing practice efficiency and reducing delays - all of which increase your bottom line.",
+    "url": "https://www.archform.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover unparalleled flexibility in how you implement your treatment planning, allowing you to treat your patient with the right product for them. Seamlessly switch between braces and aligners, or choose your preferred aligner production method: direct print, in-office, or ready-made. Enjoy flexibility like never before.",
+    "url": "https://www.archform.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aligners made and shipped to you from our robotic factory in California at a breakthrough price. Aligner packaging can also be custom branded to your office.",
+    "url": "https://www.archform.com/",
+    "pass": 1
+   },
+   {
+    "quote": "3D print models and make aligners in your office to get patients started right away, and for maximum cost savings.",
+    "url": "https://www.archform.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Direct Print Aligners",
+    "url": "https://www.archform.com/",
+    "pass": 1
+   },
+   {
+    "quote": "3D print aligners directly with MemoryForm™ shape memory material.",
+    "url": "https://www.archform.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bond brackets with digital precision",
+    "url": "https://www.archform.com/",
+    "pass": 1
+   },
+   {
+    "quote": "At ArchForm, we believe that orthodontists should have the ability to craft treatments according to their expertise. Our software lets you design treatments, ensuring greater control over the entire process. Take advantage of ArchForm's innovative solutions to enhance patient care and achieve outstanding results.",
+    "url": "https://www.archform.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Effortlessly place orders for design services and aligners using our intuitive interface. Stay organized by tracking production, whether it's for your in-office lab or external manufacturing.",
+    "url": "https://www.archform.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Hear how ArchForm has improved the practices of our users.",
+    "url": "https://www.archform.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"For every person out there who wants to start in digital ortho, ArchForm is hands down the most user-friendly software out there, and I have tested all of them. Combining design, powerful tools, and a friendly interface is what makes ArchForm my #1 tool for my practice and for my students.\"",
+    "url": "https://www.archform.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"After testing almost every in-office aligner software, I found that Archform was the best. It’s changed the way I practice in every way. Finishing treatment after braces, hybrid treatment, and full treatment are all made easier. They are constantly improving and adding features that make treatment planning better.\"",
+    "url": "https://www.archform.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Join the community of doctors who trust ArchForm and discover for yourself why ArchForm is the preferred choice for innovation, usability, and savings.",
+    "url": "https://www.archform.com/",
+    "pass": 1
+   },
+   {
+    "quote": "*Average ArchForm price per case compared to a leading alternative aligner company.",
+    "url": "https://www.archform.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Schedule a personal onboarding meeting",
+    "url": "https://www.archform.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Join thousands of doctors all over the globe that are transforming their practice with ArchForm",
+    "url": "https://www.archform.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Scalloped trimlines increase comfort, improving patient compliance and treatment time.",
+    "url": "https://www.archform.com/form-aligners",
+    "pass": 1
+   },
+   {
+    "quote": "High resolution printing",
+    "url": "https://www.archform.com/form-aligners",
+    "pass": 1
+   },
+   {
+    "quote": "We use higher resolution 3D printers than most leading aligner manufacturers. This results in a more accurately shaped aligner with less visible layer lines.",
+    "url": "https://www.archform.com/form-aligners",
+    "pass": 1
+   },
+   {
+    "quote": "Three-layer material combines the best of stiff and flexible properties. This makes for comfortable, more continuous forces for the highest clinical predictability.",
+    "url": "https://www.archform.com/form-aligners",
+    "pass": 1
+   },
+   {
+    "quote": "Our custom thermoforming machine uses higher pressure than standard equipment, ensuring that the plastic fits around the teeth and attachments for a better fit and detail.",
+    "url": "https://www.archform.com/form-aligners",
+    "pass": 1
+   },
+   {
+    "quote": "Trimmed with robotic precision.",
+    "url": "https://www.archform.com/form-aligners",
+    "pass": 1
+   },
+   {
+    "quote": "Trimmed by robots for better precision than could be done by hand.",
+    "url": "https://www.archform.com/form-aligners",
+    "pass": 1
+   },
+   {
+    "quote": "We make aligners affordable by cutting out old-fashioned methods of aligner production and using robotic-precision engineering. We are the only company that passes the savings of robotic manufacturing onto you, instead of sacrificing high quality manufacturing.",
+    "url": "https://www.archform.com/form-aligners",
+    "pass": 1
+   },
+   {
+    "quote": "Get more predictable results with Zendura FLX, a trilayer plastic with outer firm shells and an elastometric middle layer. The flexible inner layer stretches, reducing discomfort with 40% less initial force. The firm outer layer grips teeth with 150% better retained teeth movement force. Engineered to improve translation and rotation, the elastic layer absorbs excess forces for better durability.",
+    "url": "https://www.archform.com/form-aligners",
+    "pass": 1
+   },
+   {
+    "quote": "Build brand awareness with your personalized practice name and logo on each patient’s aligner package.",
+    "url": "https://www.archform.com/form-aligners",
+    "pass": 1
+   },
+   {
+    "quote": "The lasso trimming tool allows you to trim models in ways that was not previously possible. Too much palate material? You can now simply draw a circle to cut it out.",
+    "url": "https://www.archform.com/software",
+    "pass": 1
+   },
+   {
+    "quote": "Automatic prep for 3D printing",
+    "url": "https://www.archform.com/software",
+    "pass": 1
+   },
+   {
+    "quote": "Everything you need to prepare your model for 3D printing is done for you, including adding supports for vertical printing, applying a label, preparing automatic hollowing, and applying our unique honeycomb support inside the hollow print.",
+    "url": "https://www.archform.com/software",
+    "pass": 1
+   },
+   {
+    "quote": "One click IPR adjustment",
+    "url": "https://www.archform.com/software",
+    "pass": 1
+   },
+   {
+    "quote": "Change the exact IPR amount with a single click, and the teeth wil automatically move—without manually moving each tooth.",
+    "url": "https://www.archform.com/software",
+    "pass": 1
+   },
+   {
+    "quote": "ArchForm is the treatment‑planning platform your team can master instantly, reclaiming the hours other systems waste on training. Proven across 800,000+ patient cases, it delivers the industry’s lightest labor load—so you can focus on creating smiles, not managing software.",
+    "url": "https://www.archform.com/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Automated segmentation and initial alignment with AI so your team can focus on designing the most predictable plans possible",
+    "url": "https://www.archform.com/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Streamline your production with our bulk export capabilities and specialized CAM software for 5-axis CNC milling of aligners.",
+    "url": "https://www.archform.com/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Export all the files you need to run a fully automated production line including location data for laser marking, and 3 of 5 axis data for CNC milling or laser cutting, without external CAM software.",
+    "url": "https://www.archform.com/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Leverage ArchForm's pre-built, state-of-the-art aligner manufacturing facilities and order ready-made aligners to ship to your facilities, or directly to users.",
+    "url": "https://www.archform.com/enterprise",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Aligner Manufacturing",
+    "url": "https://www.archform.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Factory-Made Aligners",
+    "url": "https://www.archform.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aligners made and shipped to you from our robotic factory in California at a breakthrough price. Aligner packaging can also be custom branded to your office.",
+    "url": "https://www.archform.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Effortlessly place orders for design services and aligners using our intuitive interface. Stay organized by tracking production, whether it's for your in-office lab or external manufacturing.",
+    "url": "https://www.archform.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Outsource Manufacturing and Setup Services",
+    "url": "https://www.archform.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We use higher resolution 3D printers than most leading aligner manufacturers. This results in a more accurately shaped aligner with less visible layer lines.",
+    "url": "https://www.archform.com/form-aligners",
+    "pass": 1
+   },
+   {
+    "quote": "We make aligners affordable by cutting out old-fashioned methods of aligner production and using robotic-precision engineering. We are the only company that passes the savings of robotic manufacturing onto you, instead of sacrificing high quality manufacturing.",
+    "url": "https://www.archform.com/form-aligners",
+    "pass": 1
+   },
+   {
+    "quote": "Automated Manufacturing Pipeline",
+    "url": "https://www.archform.com/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Export all the files you need to run a fully automated production line including location data for laser marking, and 3 of 5 axis data for CNC milling or laser cutting, without external CAM software.",
+    "url": "https://www.archform.com/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "White Label Aligner Manufacturing",
+    "url": "https://www.archform.com/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Leverage ArchForm's pre-built, state-of-the-art aligner manufacturing facilities and order ready-made aligners to ship to your facilities, or directly to users.",
+    "url": "https://www.archform.com/enterprise",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Build your brand with custom packaging",
+    "url": "https://www.archform.com/form-aligners",
+    "pass": 1
+   },
+   {
+    "quote": "Custom branding and white-labeling",
+    "url": "https://www.archform.com/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "White Label Aligner Manufacturing",
+    "url": "https://www.archform.com/enterprise",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "株式会社アーチシステムズ - 製品情報 - Arch Form Manager概要",
+    "url": "https://www.archsystem.com/product/archformmgr_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京都大田区蒲田4-39-1 ステラII 302 〒144-0052",
+    "url": "https://www.archsystem.com/product/archformmgr_1.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ArchForm — ArchForm is a Global Leader in Digital Orthodontics Join the community of doctors who trust ArchForm and discover for yourself why ArchForm is the preferred choice for innovation, usability, and savings.",
+    "url": "https://www.archform.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Archform：矯正医向けアライナー作成ソフトウェア — Archformは、矯正医がオフィス内でアライナーを作成、設計、3Dプリントできるソフトウェアで、インビザラインのコストを削減し、ダイレクトツーコンシューマー歯列矯正スタートアップに対抗できます。",
+    "url": "https://huntscreens.com/ja/products/archform",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アーチシステムズ - 製品情報 - Arch Form Manager概要 — Arch Form Manager はアンケートフォームやセミナー応募フォームなどを簡単に素早く作成することができます。操作はすべてシンプルでありながら、質問の作成や、前の質問との関連設定など複雑な質問を簡単に実現することができます。また、携帯電話にも対応したアンケートフォームやセミナー ...",
+    "url": "https://www.archsystem.com/product/archformmgr_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アーチシステムズ - 製品情報 - Arch Form Manager特長 — Webブラウザでアンケートフォームやセミナー応募フォーム等各種フォームが作成できますので、クライアントOSなどの導入環境を選びません。 回答者へのメールへの添付ファイルつけることも可能です。 高いセキュリティー性を有し、SSLによる暗号化通信に対応しています。 複数の ...",
+    "url": "https://www.archsystem.com/product/archformmgr_2.html",
+    "pass": 3
+   },
+   {
+    "quote": "Software - ArchForm — Cutouts and hooks Fully adjust placement and sizing for hooks and elastics in your treatment plans. Add an aligner cutout for hooks or elastics directly from the software.",
+    "url": "https://www.archform.com/software",
+    "pass": 3
+   },
+   {
+    "quote": "ArchForm Customer Lifecycle — ArchForm customer lifecycle and account growth workspace",
+    "url": "https://sales.archform.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise - archform.com — Leverage ArchForm's pre-built, state-of-the-art aligner manufacturing facilities and order ready-made aligners to ship to your facilities, or directly to users.",
+    "url": "https://www.archform.com/enterprise",
+    "pass": 3
+   },
+   {
+    "quote": "ArchForm MES - Manufacturing Execution System — ArchForm Manufacturing Execution System for clear aligner production tracking and quality management",
+    "url": "https://mes.archform.co/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Use your ArchForm email and password.",
+    "url": "https://sales.archform.com/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Archform Solutions (@ArchformUK) / Posts / X Archform Solutions (@ArchformUK) - Posts - We offer services which provide savings in cost and time to dental clinicians, by 3D scanning and di... | X (formerly Twitter)",
+    "url": "https://x.com/ArchformUK",
+    "pass": 3
+   },
+   {
+    "quote": "Basit A. Khan on X: \"Gave the Archform @Framer template a ... Gave the Archform @Framer template a refresh using the new Framer AI Agent 3.0. Added dynamic motion to the gallery section, updated animations, and improved responsiveness, all from a single prompt. The productivity boost is real. I never thought refreshing and iterating on an entire design coul…",
+    "url": "https://x.com/basit_designs/status/2072782635710202275",
+    "pass": 3
+   },
+   {
+    "quote": "Andrew Martz (@martz_andrew) / Posts / X Introducing ArchForm's directly 3D printed aligners Aligners have always been made by 3d printing a model of teeth, thermoforming a sheet of clear plastic over the top, and then cutting and polishing desired parts.",
+    "url": "https://x.com/martz_andrew",
+    "pass": 3
+   },
+   {
+    "quote": "@archform | X The latest posts from @archform",
+    "url": "https://x.com/archform",
+    "pass": 3
+   },
+   {
+    "quote": "ArchForm on X Sep 1, 2024 · ArchForm (@archform) on X ArchForm @archform 7:52 AM · Sep 1, 2024 · 119 Views 11 11",
+    "url": "https://x.com/archform/status/1830151679054135765",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ArchForm - LinkedIn ArchForm | 1,703 followers on LinkedIn. Simple, powerful 3D software that gives you full control of your setup. Aligners made in your office or shipped to you. | Meet ArchForm, software that lets ...",
+    "url": "https://www.linkedin.com/company/archform",
+    "pass": 3
+   },
+   {
+    "quote": "ArchFormfea - LinkedIn ArchFormfea | 151 followers on LinkedIn. Next Generation Structural Engineering Analysis and Design Software | Cloud based 2D , 3D structural analysis software.",
+    "url": "https://www.linkedin.com/company/archformfea",
+    "pass": 3
+   },
+   {
+    "quote": "Archform Orthodontics - LinkedIn Archform Orthodontics Medical Equipment Manufacturing Melbourne, Victoria 224 followers Digital Orthodontics About us Archform Orthodontics is an exclusive orthodontic laboratory for specialist Orthodontist. We specialise in Lingual and Labial Indirect Bonding, Herbsts and other niche appliances to Orthodontist in Australia and around the World.",
+    "url": "https://au.linkedin.com/company/archform-orthodontics",
+    "pass": 3
+   },
+   {
+    "quote": "Ari Sciacca - Archform Orthodontics | LinkedInArch Form - self employed at ARCHFORM visulization studio ...Giles Newton - Arcform | LinkedIn Archform Orthodontics · I began my career as an apprentice dental technician in 1980. Back then, orthodontic laboratories were built on plaster models, wire bending, soldering and craftsmanship. Over the past four decades, I’ve had the privilege of experienci",
+    "url": "https://au.linkedin.com/in/arisciacca",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ArchForm - Facebook Oct 19, 2026 · ArchForm. 1,348 followers · 9 talking about this. Easy-to-Use Orthodontic Treatment Planning Software for In-Office Aligners, Direct Print, CNC Trimming & Aligner Manufacturing",
+    "url": "https://www.facebook.com/ArchFormCo/",
+    "pass": 3
+   },
+   {
+    "quote": "ArchForm - Facebook Oct 15, 2026 · ArchForm. 11,369 followers · 2,094 talking about this. Software Company",
+    "url": "https://www.facebook.com/p/ArchForm-61589610112806/",
+    "pass": 3
+   },
+   {
+    "quote": "Archform Design Corp. - Facebook May 2, 2026 · Archform Design Corp. 60 followers. Company",
+    "url": "https://www.facebook.com/p/Archform-Design-Corp-100057494287437/",
+    "pass": 3
+   },
+   {
+    "quote": "Archform architecture & design studio | Chisinau - FacebookArchForm Community - FacebookAny Screen, Anywhere: 2D Structural Analysis for Every Device ...ArchformByte - Facebook Nov 11, 2026 · Archform architecture & design studio, Chisinau. 3,220 followers · 63 talking about this · 249 were here. Architectural concept / project Design Project Brand Identity Consulting A place for ArchForm users to",
+    "url": "https://www.facebook.com/archform.architects/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.archform.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.archform.com/form-aligners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.archform.com/software",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.archform.com/enterprise",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.archform.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://huntscreens.com/ja/products/archform",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://car.watch.impress.co.jp/docs/news/impression/2159046.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.archsystem.com/product/archformmgr_1.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/ARCHION",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ifinance.ne.jp/glossary/management/man280.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.archform.com/software",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tform.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.archform.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://archsys.io/hub/category/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sales.archform.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.archform.com/enterprise",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/ArchformUK",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/basit_designs/status/2072782635710202275",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/martz_andrew",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/archform",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/archformfea",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://au.linkedin.com/company/archform-orthodontics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://au.linkedin.com/in/arisciacca",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ArchFormCo/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/ArchForm-61589610112806/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Archform-Design-Corp-100057494287437/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/archform.architects/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/archform",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/archform/status/1830151679054135765",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Archform 日本 導入",
+   "results": [
+    "https://www.archform.com/",
+    "https://huntscreens.com/ja/products/archform",
+    "https://car.watch.impress.co.jp/docs/news/impression/2159046.html",
+    "https://www.archsystem.com/product/archformmgr_1.html",
+    "https://www.archsystem.com/product/archformmgr_2.html",
+    "https://news.yahoo.co.jp/articles/d864662b7028d07831ff2b1e7a8355d3c4f7ae06",
+    "https://www.envistaco.jp/product/ormcoproduct/wires/arch-form"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Archform 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ARCHION",
+    "https://www.ifinance.ne.jp/glossary/management/man280.html",
+    "https://www.archform.com/software",
+    "https://tform.jp/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.laforma-jp.com/",
+    "https://sculptform.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Archform Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Archform manufacturing customer case study",
+   "results": [
+    "https://www.archform.com/",
+    "https://archsys.io/hub/category/case-studies/",
+    "https://sales.archform.com/",
+    "https://www.archform.com/enterprise",
+    "https://mes.archform.co/",
+    "https://manek.tech/portfolio",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Archform white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.canva.com/partners/reseller/",
+    "https://upcloud.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Archform founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Archform",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Archform",
+   "results": [
+    "https://x.com/ArchformUK",
+    "https://x.com/basit_designs/status/2072782635710202275",
+    "https://x.com/",
+    "https://x.com/martz_andrew",
+    "https://x.com/SOLIDWORKS/status/1320877878050017280",
+    "https://x.com/7NewsBrisbane/status/2125869220307091754",
+    "https://x.com/Texas_Twins_Dad"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Archform",
+   "results": [
+    "https://www.linkedin.com/company/archform",
+    "https://www.linkedin.com/company/archformfea",
+    "https://au.linkedin.com/company/archform-orthodontics",
+    "https://au.linkedin.com/in/arisciacca",
+    "https://in.linkedin.com/in/arch-form-50117788",
+    "https://uk.linkedin.com/in/giles-newton-56750759",
+    "https://uk.linkedin.com/company/archformstudio"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Archform",
+   "results": [
+    "https://www.facebook.com/ArchFormCo/",
+    "https://www.facebook.com/p/ArchForm-61589610112806/",
+    "https://www.facebook.com/p/Archform-Design-Corp-100057494287437/",
+    "https://www.facebook.com/archform.architects/",
+    "https://www.facebook.com/groups/archform/",
+    "https://www.facebook.com/ArchformByteOrtho/",
+    "https://www.facebook.com/61589610112806/videos/1797577674900827/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Archform note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.archform.com/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.jp/n/n10ae3b3f8acd",
+    "https://www.wantedly.com/companies/company_1284824/members"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Archform X 投稿",
+   "results": [
+    "https://x.com/archform",
+    "https://www.archform.com/",
+    "https://x.com/archform/status/1830151679054135765",
+    "https://www.archform.com/signup",
+    "https://www.instagram.com/archform/",
+    "https://dashboard2.archform.com/orders",
+    "https://archiform.studio/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部29頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部29頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部29頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部29頁・検索12回）"
+ }
+}

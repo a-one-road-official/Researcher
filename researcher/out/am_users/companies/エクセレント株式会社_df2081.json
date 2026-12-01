@@ -1,0 +1,807 @@
+{
+ "name": "エクセレント株式会社",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T07:38:32.573345+00:00",
+ "official_url": "http://www.excellent.ecnet.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "いわばオーダーメイドの製品で解決して参りました",
+    "url": "https://www.exc-k.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、アッセンブリや梱包・出荷に関しても製品の仕上げとして徹底した管理が最も重要となります",
+    "url": "https://www.excellent-ex.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、｢広告宣伝物及び印刷関連製品の製作及び発送・納品代行」を実施する企業として、お客様のご期待、ニーズに対し安心してご利用頂けるサービスをご提供するために、常に品質の確保・維持・向上を目指して改善に努めます",
+    "url": "https://www.excellent-ex.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "見守り支援機器・介護記録システムなど介護ICT・介護ロボット製品の企画・開発・販売・導入支援",
+    "url": "https://www.excare.co.jp/company/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "ピーターズさんとウォーターマンさんはこの62社についてアメリカの全産業を代表するものではないとしながらも、先端技術産業、消費財産業、一般工業製品産業、サービス業、エンジニアリング会社、資源関連企業を幅広く網羅しています",
+    "url": "https://note.com/ofunato_kasseika/n/n03a033ab7ae3",
+    "pass": 3
+   },
+   {
+    "quote": "私たちが主張したのは、新基軸を打ち出せるような、つまり革新的な企業とは、新製品を出して大きく売上げを伸ばしていく能力にことに優れているばかりでなく、周囲のあらゆる変化に器用に対応していく能力がとくに秀でた企業なのである、ということだった",
+    "url": "https://note.com/ofunato_kasseika/n/n03a033ab7ae3",
+    "pass": 3
+   },
+   {
+    "quote": "・Amazon Market Place：財布を広げるラインナップ",
+    "url": "https://note.com/kozofk/n/n6dd6db4a7b78",
+    "pass": 3
+   },
+   {
+    "quote": "エイトレッドでも製品の開発や販売、お客様へのサポートを通じて、お客様が並んで待ってでも欲しいと思えるくらいの価値を提供していきたいと思ったのが、このビジョンを考えたきっかけになります",
+    "url": "https://note.com/atled_tunagari/n/nb3d3b4907696",
+    "pass": 3
+   },
+   {
+    "quote": "「使ってみてとても良かった」と思われる製品があり、ホスピタリティに溢れた販売・サポート体制がある",
+    "url": "https://note.com/atled_tunagari/n/nb3d3b4907696",
+    "pass": 3
+   },
+   {
+    "quote": "そして、良い製品やサービスを",
+    "url": "https://note.com/atled_tunagari/n/nb3d3b4907696",
+    "pass": 3
+   },
+   {
+    "quote": "また、行列に並んでいるお客様からもニーズを聞き出してそれに見合った製品やサポートを提供していくべきですね",
+    "url": "https://note.com/atled_tunagari/n/nb3d3b4907696",
+    "pass": 3
+   },
+   {
+    "quote": "マーケティングをはじめ、製品開発、営業、顧客サポートにおいては、そうした",
+    "url": "https://note.com/atled_tunagari/n/nb3d3b4907696",
+    "pass": 3
+   },
+   {
+    "quote": "「お客様が私たちの製品を笑顔でワクワクしながら、並んでも待っていただける状態」",
+    "url": "https://note.com/atled_tunagari/n/nb3d3b4907696",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "いわばオーダーメイドの製品で解決して参りました",
+    "url": "https://www.exc-k.co.jp/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "当社は兵庫県神戸市で1975年の創立以来、自動車・建設機械・製薬・医療機器・食品・飲料・半導体装置・",
+    "url": "https://www.exc-k.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "液晶・ロボット・発電タービン・船舶等、様々な業界のお客様からご愛顧を頂き、",
+    "url": "https://www.exc-k.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "介護付き有料老人ホームへ導入した見守りシステムについて、医療・福祉分野における先進的な事例として掲載",
+    "url": "https://www.excare.co.jp/company/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "見守り支援機器・介護記録システムなど介護ICT・介護ロボット製品の企画・開発・販売・導入支援",
+    "url": "https://www.excare.co.jp/company/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "高齢者向け住宅入居支援、人材紹介、医療・福祉ソリューション、イベント向けケータリングサービス",
+    "url": "https://www.excare.co.jp/company/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "正確な情報（料金や医療体制等）は必ず各施設や公式資料へ直接ご確認ください",
+    "url": "https://www.excare.co.jp/company/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "アマゾンの倉庫は、自動搬送ロボットが運び、ヒトが梱包する",
+    "url": "https://note.com/kozofk/n/n6dd6db4a7b78",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "企業 情報 - エクセレント株式会社 — 企業 情報 - エクセレント株式会社 excellent-ex.co.jp https://www.excellent-ex.co.jp > company",
+    "url": "https://www.excellent-ex.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 東京の高級賃貸・タワーマンションならエクセレント — 会社概要 - 東京の高級賃貸・タワーマンションならエクセレント excerent.jp https://excerent.jp > company",
+    "url": "https://excerent.jp/m/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社エクセレントケアシステム — 会社概要 - 株式会社エクセレントケアシステム 株式会社エクセレントケアシステム https://www.excare.co.jp > 会社案内",
+    "url": "https://www.excare.co.jp/company/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 – Excellent Holdings,Inc. — 会社概要 – Excellent Holdings,Inc. エクセレントホールディングス https://www.excellent-hd.co.jp > company",
+    "url": "https://www.excellent-hd.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "企業 情報 - エクセレントグループ — 企業 情報 - エクセレントグループ エクセレントケアシステム採用サイト https://excare-recruit.jp > company",
+    "url": "https://excare-recruit.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ ｜高級賃貸 エクセレント — お問い合わせ ｜高級賃貸 エクセレント excerent.jp https://excerent.jp > inq",
+    "url": "https://excerent.jp/m/inq/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ ｜ エクセレント 株式会社 — お問い合わせ ｜ エクセレント 株式会社 excellent-konsaru.co.jp https://www.excellent-konsaru.co.jp > contact",
+    "url": "https://www.excellent-konsaru.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社 エクセレント — お問い合わせ | 株式会社 エクセレント ex-cellent.co.jp https://ex-cellent.co.jp > inquiry",
+    "url": "https://ex-cellent.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社エクセレントコア — お問い合わせ - 株式会社エクセレントコア 株式会社エクセレントコア https://excellentcore.jp > inquiry",
+    "url": "https://excellentcore.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "CONTACT お問い合わせ - エクセレントスタッフ 株式会社 — CONTACT お問い合わせ - エクセレントスタッフ 株式会社 エクセレントスタッフ 株式会社 https://excellent-staff.jp > contact",
+    "url": "https://excellent-staff.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "※半角英数 (例：info@example.com)",
+    "url": "https://excerent.jp/m/inq/",
+    "pass": 3
+   },
+   {
+    "quote": "Amazonが書籍で始まり、物販、コンテンツまでの拡張して、コンシューマーのお財布を広げたのがお手本",
+    "url": "https://note.com/kozofk/n/n6dd6db4a7b78",
+    "pass": 3
+   },
+   {
+    "quote": "・Amazon プライム： 財布を広げるインセンティブ",
+    "url": "https://note.com/kozofk/n/n6dd6db4a7b78",
+    "pass": 3
+   },
+   {
+    "quote": "・Amazon Market Place：財布を広げるラインナップ",
+    "url": "https://note.com/kozofk/n/n6dd6db4a7b78",
+    "pass": 3
+   },
+   {
+    "quote": "・Fulfillment by Amazon: 同時購入の物流費削減",
+    "url": "https://note.com/kozofk/n/n6dd6db4a7b78",
+    "pass": 3
+   },
+   {
+    "quote": "・Amazon Pay： 複数カテゴリ決済の手間削減",
+    "url": "https://note.com/kozofk/n/n6dd6db4a7b78",
+    "pass": 3
+   },
+   {
+    "quote": "戦いの序盤は、最先端のテクノロジーやビジネスモデルがもてはやされるが、終盤(End Of The Game)は",
+    "url": "https://note.com/kozofk/n/n6dd6db4a7b78",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ | タワーマンション・高級賃貸なら「エクセレント」",
+    "url": "https://excerent.jp/m/inq/",
+    "pass": 3
+   },
+   {
+    "quote": "※以下の場合は確認メールが届かない場合がありますのでご注意ください",
+    "url": "https://www.excellent-konsaru.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "■携帯メールで迷惑メール対策をされている場合",
+    "url": "https://www.excellent-konsaru.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "■ご登録いただいたメールアドレスが間違っている場合",
+    "url": "https://www.excellent-konsaru.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "■メールボックスの容量が一杯になっている場合",
+    "url": "https://www.excellent-konsaru.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "※ドメイン指定受信を設定されている方は「excellent-1@y4.dion.ne.jp」からのメールを 受信できるように設定してください",
+    "url": "https://www.excellent-konsaru.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "※携帯電話やフリーメールのメールアドレスでのご登録で、PCメールの受信拒否設定やURL付きメールの受信拒否設定をしている場合に、受信フォルダでなく迷惑メールフォルダやゴミ箱にメールが振り分けられてしまい、確認メールの受信ができない可能性がございます",
+    "url": "https://www.excellent-konsaru.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お手数ですが、メールが届かない場合にはメール設定をご確認ください",
+    "url": "https://www.excellent-konsaru.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "メールフォームからのお問い合わせにつきましては1週間以内に担当者より折り返しご連絡させていただきます",
+    "url": "https://ex-cellent.co.jp/inquiry/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "エクセレント カンパニー 超優良企業の条件 - note エクセレント カンパニー 超優良企業の条件 - note note https://note.com > ビジネス > 経営・マネジメント",
+    "url": "https://note.com/ofunato_kasseika/n/n03a033ab7ae3",
+    "pass": 3
+   },
+   {
+    "quote": "エクセレント ケアシステム×HR - note エクセレント ケアシステム×HR - note note https://note.com > excare_hr",
+    "url": "https://note.com/excare_hr",
+    "pass": 3
+   },
+   {
+    "quote": "\" エクセレント ・プラットフォーム\"とは｜Kozo Fukushima - note \" エクセレント ・プラットフォーム\"とは｜Kozo Fukushima - note note https://note.com > Kozo Fukushima",
+    "url": "https://note.com/kozofk/n/n6dd6db4a7b78",
+    "pass": 3
+   },
+   {
+    "quote": "「行列のできる エクセレント カンパニーを目指す」の具体的な ... 「行列のできる エクセレント カンパニーを目指す」の具体的な ... note https://note.com > ... > ビジネスリーダーインタビュー",
+    "url": "https://note.com/atled_tunagari/n/nb3d3b4907696",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "エクセレントカンパニー 超優良企業の条件｜地域活性化総合研究所",
+    "url": "https://note.com/ofunato_kasseika/n/n03a033ab7ae3",
+    "pass": 3
+   },
+   {
+    "quote": "超優良企業には共通する特徴があった。数多ある企業の中で抜きん出た企業は、それぞれの分野において他とは違った強みで卓越性を示しており、一見すると共通点がないように思われます。しかし、組織という観点で俯瞰したとき、そこには共通した卓越性が浮かび上がってきます。",
+    "url": "https://note.com/ofunato_kasseika/n/n03a033ab7ae3",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、1983年発刊のＴ・Ｊ・ピーターズさんとＲ・Ｈ・ウォーターマンさんの共著「エクセレントカンパニー 超優良企業の条件」を紹介します。発刊当時、お二人はマッキンゼー・アンド・カンパニーに勤めており、その活動の中でエクセレントカンパニーの条件を調査したものです。翻訳は同じマッキンゼー出身の大前研一さんです。",
+    "url": "https://note.com/ofunato_kasseika/n/n03a033ab7ae3",
+    "pass": 3
+   },
+   {
+    "quote": "本書は、アメリカにある62社をサンプルとして調査した結果から超優良企業の条件を導き出したものです。ピーターズさんとウォーターマンさんはこの62社についてアメリカの全産業を代表するものではないとしながらも、先端技術産業、消費財産業、一般工業製品産業、サービス業、エンジニアリング会社、資源関連企業を幅広く網羅しています。また、優良さの判定基準に財務的な六つの指標を取り入れています。",
+    "url": "https://note.com/ofunato_kasseika/n/n03a033ab7ae3",
+    "pass": 3
+   },
+   {
+    "quote": "1961年から1980年までの年平均資産成長率",
+    "url": "https://note.com/ofunato_kasseika/n/n03a033ab7ae3",
+    "pass": 3
+   },
+   {
+    "quote": "1961年から1980年までの年平均資本金増加率",
+    "url": "https://note.com/ofunato_kasseika/n/n03a033ab7ae3",
+    "pass": 3
+   },
+   {
+    "quote": "1961年から1980年までの使用総資本利益率の平均",
+    "url": "https://note.com/ofunato_kasseika/n/n03a033ab7ae3",
+    "pass": 3
+   },
+   {
+    "quote": "1961年から1980年までの資本金収益率",
+    "url": "https://note.com/ofunato_kasseika/n/n03a033ab7ae3",
+    "pass": 3
+   },
+   {
+    "quote": "６０点のマネジメント⑬～人的対立をどう収めるか（後編）",
+    "url": "https://note.com/excare_hr",
+    "pass": 3
+   },
+   {
+    "quote": "【人事部コラム】〜歴史から学ぶ「人事制度」の未来〜年功主義、成果主義を経て『個』が輝く時代へ",
+    "url": "https://note.com/excare_hr",
+    "pass": 3
+   },
+   {
+    "quote": "６０点のマネジメント⑫～人的対立をどう収めるか（前編）",
+    "url": "https://note.com/excare_hr",
+    "pass": 3
+   },
+   {
+    "quote": "従業員満足度（ES）×HR PART３ 〜従業員を大切に〜",
+    "url": "https://note.com/excare_hr",
+    "pass": 3
+   },
+   {
+    "quote": "６０点のマネジメント⑪～人的対立をどうするか",
+    "url": "https://note.com/excare_hr",
+    "pass": 3
+   },
+   {
+    "quote": "採用戦略×HR〜リファラル採用のメリット・課題・成功の秘訣〜",
+    "url": "https://note.com/excare_hr",
+    "pass": 3
+   },
+   {
+    "quote": "６０点のマネジメント⑩～「板挟み」への対処術",
+    "url": "https://note.com/excare_hr",
+    "pass": 3
+   },
+   {
+    "quote": "3つのキャリアを通して見つけた「人を支える」という仕事 × HR",
+    "url": "https://note.com/excare_hr",
+    "pass": 3
+   },
+   {
+    "quote": "\"エクセレント・プラットフォーム\"とは｜Kozo Fukushima",
+    "url": "https://note.com/kozofk/n/n6dd6db4a7b78",
+    "pass": 3
+   },
+   {
+    "quote": "』でトム・ピーターズは、革新的で卓越した企業の特質を分析した。今回は、高校時代から好きな彼に習い、プラットフォームの",
+    "url": "https://note.com/kozofk/n/n6dd6db4a7b78",
+    "pass": 3
+   },
+   {
+    "quote": "で効率が高まるのは神話であり、急成長のどこかで",
+    "url": "https://note.com/kozofk/n/n6dd6db4a7b78",
+    "pass": 3
+   },
+   {
+    "quote": "Platform vs. Linear: Business Models",
+    "url": "https://note.com/kozofk/n/n6dd6db4a7b78",
+    "pass": 3
+   },
+   {
+    "quote": "経済性の指標であるユニットエコノミクスを改善する要素は、",
+    "url": "https://note.com/kozofk/n/n6dd6db4a7b78",
+    "pass": 3
+   },
+   {
+    "quote": "(a) マーケティング・エクセレンス(MKT-EX)",
+    "url": "https://note.com/kozofk/n/n6dd6db4a7b78",
+    "pass": 3
+   },
+   {
+    "quote": "(b) オペレーショナル・エクセレンス(OP-EX)",
+    "url": "https://note.com/kozofk/n/n6dd6db4a7b78",
+    "pass": 3
+   },
+   {
+    "quote": "(c) カテゴリ・イクスパンジョン (CTG-EX)",
+    "url": "https://note.com/kozofk/n/n6dd6db4a7b78",
+    "pass": 3
+   },
+   {
+    "quote": "「行列のできるエクセレントカンパニーを目指す」の具体的なイメージを持てるかどうかがビジョン達成の鍵。エイトレッドのビジョンとバリューについて、岡本社長に話をしてもらいました。（前編）｜株式会社エイトレッド",
+    "url": "https://note.com/atled_tunagari/n/nb3d3b4907696",
+    "pass": 3
+   },
+   {
+    "quote": "「行列のできるエクセレントカンパニーを目指す」の具体的なイメージを持てるかどうかがビジョン達成の鍵。エイトレッドのビジョンとバリューについて、岡本社長に話をしてもらいました。（前編）",
+    "url": "https://note.com/atled_tunagari/n/nb3d3b4907696",
+    "pass": 3
+   },
+   {
+    "quote": "こんにちは！株式会社エイトレッド広報・noteチームです。",
+    "url": "https://note.com/atled_tunagari/n/nb3d3b4907696",
+    "pass": 3
+   },
+   {
+    "quote": "についてさまざまな立場の方々にお話をお伺いしてきました。",
+    "url": "https://note.com/atled_tunagari/n/nb3d3b4907696",
+    "pass": 3
+   },
+   {
+    "quote": "エイトレッドのミッションについての社員インタビュー企画はこれからも続いていきますが、今回はミッションと同様に重要な",
+    "url": "https://note.com/atled_tunagari/n/nb3d3b4907696",
+    "pass": 3
+   },
+   {
+    "quote": "について代表の岡本さんにお話を伺いました！",
+    "url": "https://note.com/atled_tunagari/n/nb3d3b4907696",
+    "pass": 3
+   },
+   {
+    "quote": "エイトレッドカルチャーの浸透が加速するような話をたくさん聞けたので、ぜひ最後まで読んでいただけると嬉しいです。",
+    "url": "https://note.com/atled_tunagari/n/nb3d3b4907696",
+    "pass": 3
+   },
+   {
+    "quote": "・ここから株式会社エイトレッドに応募しようか考えている皆様",
+    "url": "https://note.com/atled_tunagari/n/nb3d3b4907696",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "真鍋 陽 on X: \" エクセレント 連続で当てて逃げられて誰が幸せ ... 真鍋 陽 on X: \" エクセレント 連続で当てて逃げられて誰が幸せ ... X https://x.com > @manabe822",
+    "url": "https://x.com/manabe822/status/1610091606232948736",
+    "pass": 3
+   },
+   {
+    "quote": "エクセレント ニーコ (@excellentneeko) / X エクセレント ニーコ (@excellentneeko) / X X https://x.com > excellentneeko",
+    "url": "https://x.com/excellentneeko",
+    "pass": 3
+   },
+   {
+    "quote": "エクセレント 冬野 (@ExcellentFuyu) / X エクセレント 冬野 (@ExcellentFuyu) / X X https://x.com > ExcellentFuyu",
+    "url": "https://x.com/ExcellentFuyu",
+    "pass": 3
+   },
+   {
+    "quote": "エクセレント ニーコ on X : \"写真 投稿 のチャンネルポイントの ... エクセレント ニーコ on X : \"写真 投稿 のチャンネルポイントの ... X https://x.com > @excellentneeko",
+    "url": "https://x.com/excellentneeko/status/1915226740156489811",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Toshikazu OGAWA - CPA エクセレント パートナーズ株式会社 Toshikazu OGAWA - CPA エクセレント パートナーズ株式会社 LinkedIn https://www.linkedin.com > toshikazu-ogawa-43793414",
+    "url": "https://www.linkedin.com/in/toshikazu-ogawa-43793414/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 エクセレント ケアシステム 株式会社 エクセレント ケアシステム Facebook https://www.facebook.com > excellentcaresystem",
+    "url": "https://www.facebook.com/excellentcaresystem/?locale=ja_JP",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 エクセレント (@ excellent .Co.Ltd.ex) - Facebook 株式会社 エクセレント (@ excellent .Co.Ltd.ex) - Facebook Facebook https://www.facebook.com > ... > Consulting agency",
+    "url": "https://www.facebook.com/excellent.Co.Ltd.ex/",
+    "pass": 3
+   },
+   {
+    "quote": "介護・福祉業界にまつわる記事やコラム、エクセレン ト ... 介護・福祉業界にまつわる記事やコラム、エクセレン ト ... Facebook https://www.facebook.com > excellentcaresystem > posts",
+    "url": "https://www.facebook.com/excellentcaresystem/posts/%E4%BB%8B%E8%AD%B7%E7%A6%8F%E7%A5%89%E6%A5%AD%E7%95%8C%E3%81%AB%E3%81%BE%E3%81%A4%E3%82%8F%E3%82%8B%E8%A8%98%E4%BA%8B%E3%82%84%E3%82%B3%E3%83%A9%E3%83%A0%E3%82%A8%E3%82%AF%E3%82%BB%E3%83%AC%E3%83%B3%E3%83%88%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%AE%E3%82%AB%E3%83%AB%E3%83%81%E3%83%A3%E3%83%BC%E5%8F%96%E3%82%8A%E7%B5%84%E3%81%BF%E3%82%92%E7%99%BA%E4%BF%A1%E3%81%99%E3%82%8Bex-magazine%E3%81%A7%E6%96%B0%E3%81%97%E3%81%84%E8%A8%98%E4%BA%8B%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E4%BB%8B%E8%AD%B7%E4%BA%8B%E6%A5%AD%E6%89%80%E3%81%8C%E3%81%93%E3%81%A9%E3%82%82%E9%A3%9F%E5%A0%82%E3%82%92%E7%B6%9A%E3%81%91/1604214821509207/",
+    "pass": 3
+   },
+   {
+    "quote": "エクセレント マーケット - Facebook エクセレント マーケット - Facebook Facebook https://www.facebook.com > ... > Shopping & retail",
+    "url": "https://www.facebook.com/p/%E3%82%A8%E3%82%AF%E3%82%BB%E3%83%AC%E3%83%B3%E3%83%88%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88-100061229659040/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.exc-k.co.jp/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.excellent-ex.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://excerent.jp/m/company/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.excare.co.jp/company/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://excerent.jp/m/inq/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.excellent-konsaru.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ex-cellent.co.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ofunato_kasseika/n/n03a033ab7ae3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/excare_hr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kozofk/n/n6dd6db4a7b78",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/manabe822/status/1610091606232948736",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/excellentneeko",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ExcellentFuyu",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/toshikazu-ogawa-43793414/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/excellentcaresystem/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/excellent.Co.Ltd.ex/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/excellentcaresystem/posts/%E4%BB%8B%E8%AD%B7%E7%A6%8F%E7%A5%89%E6%A5%AD%E7%95%8C%E3%81%AB%E3%81%BE%E3%81%A4%E3%82%8F%E3%82%8B%E8%A8%98%E4%BA%8B%E3%82%84%E3%82%B3%E3%83%A9%E3%83%A0%E3%82%A8%E3%82%AF%E3%82%BB%E3%83%AC%E3%83%B3%E3%83%88%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%AE%E3%82%AB%E3%83%AB%E3%83%81%E3%83%A3%E3%83%BC%E5%8F%96%E3%82%8A%E7%B5%84%E3%81%BF%E3%82%92%E7%99%BA%E4%BF%A1%E3%81%99%E3%82%8Bex-magazine%E3%81%A7%E6%96%B0%E3%81%97%E3%81%84%E8%A8%98%E4%BA%8B%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E4%BB%8B%E8%AD%B7%E4%BA%8B%E6%A5%AD%E6%89%80%E3%81%8C%E3%81%93%E3%81%A9%E3%82%82%E9%A3%9F%E5%A0%82%E3%82%92%E7%B6%9A%E3%81%91/1604214821509207/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/%E3%82%A8%E3%82%AF%E3%82%BB%E3%83%AC%E3%83%B3%E3%83%88%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88-100061229659040/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/atled_tunagari/n/nb3d3b4907696",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/excellentneeko/status/1915226740156489811",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "エクセレント 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "https://kakounosusume.com/product/epomold/",
+    "https://www.rd-stuff.com/injectionmolding-lp/",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://kishimotokogyo.co.jp/archives/original-small-lot/",
+    "https://www.minamidesign.co.jp/review/984/",
+    "https://nihonyoki.co.jp/sisaku/",
+    "https://mono.ipros.com/cg2/小ロット量産/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "エクセレント 会社概要 事業内容",
+   "results": [
+    "https://www.excellent-ex.co.jp/company.html",
+    "https://excerent.jp/m/company/",
+    "https://www.excare.co.jp/company/about.html",
+    "https://www.excellent-hd.co.jp/company/",
+    "https://excare-recruit.jp/company",
+    "https://www.excellent-tech.jp/companyoutline/",
+    "https://mono.ipros.com/company/detail/281063/",
+    "https://en-gage.net/excerent_saiyo1/",
+    "https://www.excellent-reit.co.jp/ja/outline/overview.html",
+    "https://ex-cellent.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "エクセレント お問い合わせ メール",
+   "results": [
+    "https://excerent.jp/m/inq/",
+    "https://www.excellent-konsaru.co.jp/contact/",
+    "https://ex-cellent.co.jp/inquiry/",
+    "https://excellentcore.jp/inquiry/",
+    "https://excellent-staff.jp/contact/",
+    "https://www.excellent-tech.jp/contact/",
+    "https://www.excellent-ex.co.jp/contact.html",
+    "https://www.excare.co.jp/inquiry/",
+    "https://www.est-excellent.com/contact/",
+    "https://kk-excellent.com/contact"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com エクセレント",
+   "results": [
+    "https://note.com/ofunato_kasseika/n/n03a033ab7ae3",
+    "https://note.com/excare_hr",
+    "https://note.com/kozofk/n/n6dd6db4a7b78",
+    "https://note.com/excare_hr/n/ne3a4ba9e7055",
+    "https://note.com/excare_hr/n/n015d3e15ee61",
+    "https://note.com/vivid_stork6701",
+    "https://note.com/excare_hr/n/n0be4a7a729de",
+    "https://note.com/han_gsa_ng/n/n2dbc2b81d95e",
+    "https://note.com/kotori_gadget/n/n91847a3531d7",
+    "https://note.com/excare_hr/n/n1d51e3e1f89d"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:x.com エクセレント",
+   "results": [
+    "https://x.com/Uotsumi/status/2007705087703949624",
+    "https://x.com/manabe822/status/1610091606232948736",
+    "https://x.com/excellentneeko",
+    "https://x.com/ExcellentFuyu",
+    "https://x.com/masaXwhiz/status/1960187618920104119",
+    "https://x.com/manabe822/status/1775787662324183402",
+    "https://x.com/EVEgift/status/2005208222282744110",
+    "https://x.com/tsugaru_dame",
+    "https://x.com/manabe822/status/1538488876053909504",
+    "https://x.com/takan_ina/status/1631578486958870528"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com エクセレント",
+   "results": [
+    "https://www.linkedin.com/in/toshikazu-ogawa-43793414/",
+    "https://www.linkedin.com/company/excellent-home-care-ny",
+    "https://www.linkedin.com/posts/mie-miura-18990213_english-follows-7%E6%9C%885%E6%97%A5cpa%E3%82%A8%E3%82%AF%E3%82%BB%E3%83%AC%E3%83%B3%E3%83%88%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E3%82%BA%E4%B8%BB%E5%82%AC%E4%BC%9A%E8%A8%88-activity-7482058734081351680-WRg2",
+    "https://www.linkedin.com/company/excellent-packaging-&-supply",
+    "https://www.linkedin.com/products/ctcoretechnologiegroup-4dadditive/",
+    "https://za.linkedin.com/jobs/view/%E3%80%90%E4%BA%BA%E4%BA%8B%E9%83%A8%E3%80%91%E4%BA%BA%E6%9D%90%E6%95%99%E8%82%B2%E6%8B%85%E5%BD%93%E8%80%85%EF%BC%88%E6%9C%AA%E7%B5%8C%E9%A8%93%EF%BC%89-at-cpa%E3%82%A8%E3%82%AF%E3%82%BB%E3%83%AC%E3%83%B3%E3%83%88%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E3%82%BA%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-4431265795",
+    "https://www.linkedin.com/pulse/how-excellent-employee-david-batcheller-exvac",
+    "https://ie.linkedin.com/jobs/view/spend-optimization-analyst-%E2%82%AC65k-plus-excellent-benefits-at-darwin-hawkins-4489473152?position=42&pageNum=0&refId=X7MmHwfJbIDzoUa7GMQKGg%3D%3D&trackingId=MGXWZcDAxQY%2BFBSBZkyaXA%3D%3D",
+    "https://pk.linkedin.com/jobs/view/remote-patient-scheduler-at-excellent-medical-associates-4448441726",
+    "https://www.linkedin.com/company/cpa-excellent-partners"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com エクセレント",
+   "results": [
+    "https://www.facebook.com/excellentcaresystem/?locale=ja_JP",
+    "https://www.facebook.com/excellent.Co.Ltd.ex/",
+    "https://www.facebook.com/excellentcaresystem/posts/%E4%BB%8B%E8%AD%B7%E7%A6%8F%E7%A5%89%E6%A5%AD%E7%95%8C%E3%81%AB%E3%81%BE%E3%81%A4%E3%82%8F%E3%82%8B%E8%A8%98%E4%BA%8B%E3%82%84%E3%82%B3%E3%83%A9%E3%83%A0%E3%82%A8%E3%82%AF%E3%82%BB%E3%83%AC%E3%83%B3%E3%83%88%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%AE%E3%82%AB%E3%83%AB%E3%83%81%E3%83%A3%E3%83%BC%E5%8F%96%E3%82%8A%E7%B5%84%E3%81%BF%E3%82%92%E7%99%BA%E4%BF%A1%E3%81%99%E3%82%8Bex-magazine%E3%81%A7%E6%96%B0%E3%81%97%E3%81%84%E8%A8%98%E4%BA%8B%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E4%BB%8B%E8%AD%B7%E4%BA%8B%E6%A5%AD%E6%89%80%E3%81%8C%E3%81%93%E3%81%A9%E3%82%82%E9%A3%9F%E5%A0%82%E3%82%92%E7%B6%9A%E3%81%91/1604214821509207/",
+    "https://www.facebook.com/p/%E3%82%A8%E3%82%AF%E3%82%BB%E3%83%AC%E3%83%B3%E3%83%88%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88-100061229659040/",
+    "https://www.facebook.com/excellent717/",
+    "https://www.facebook.com/excellentcaresystem/posts/%E4%BB%96%E3%81%AE%E6%8A%95%E7%A8%BF%E3%82%82%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF-%E7%A7%81%E3%81%9F%E3%81%A1%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%A8%E3%82%AF%E3%82%BB%E3%83%AC%E3%83%B3%E3%83%88%E3%82%B1%E3%82%A2%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AF-%E6%84%9F%E5%8B%95%E3%82%92%E5%89%B5%E9%80%A0%E3%81%99%E3%82%8B%E3%82%A8%E3%82%AF%E3%82%BB%E3%83%AC%E3%83%B3%E3%83%88%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%A8%E3%81%97%E3%81%A6-%E8%B3%AA%E3%81%AE%E9%AB%98%E3%81%84%E4%BB%8B%E8%AD%B7%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%82%92%E8%BF%BD%E6%B1%82%E3%81%97%E7%B6%9A%E3%81%91%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E7%94%9F%E6%B4%BB%E5%9F%BA%E7%9B%A4%E3%81%A7%E3%81%82%E3%82%8A/1561833722413984/",
+    "https://www.facebook.com/over.excellent/",
+    "https://www.facebook.com/groups/296234904061489/posts/2764114610606827/",
+    "https://www.facebook.com/groups/296234904061489/posts/2114103115607983/",
+    "https://www.facebook.com/seiichiroy/posts/%E7%96%91%E3%81%84%E3%81%AA%E3%81%8F%E5%83%95%E3%81%8C%E7%89%A9%E5%87%84%E3%81%8F%E6%84%9F%E5%8B%95%E3%81%97%E3%81%A6%E5%BD%B1%E9%9F%BF%E3%82%92%E5%8F%97%E3%81%91%E3%81%9F%E6%9C%AC%E3%81%AE%E4%B8%80%E5%86%8A%E3%81%8C%E3%81%82%E3%81%AE%E3%82%A8%E3%82%AF%E3%82%BB%E3%83%AC%E3%83%B3%E3%83%88%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8B%E3%83%BC%E3%81%9D%E3%81%AE%E7%B6%9A%E7%B7%A8%E3%81%AE%E6%8E%A8%E8%96%A6%E3%81%AE%E5%B8%AF%E3%82%92%E6%9B%B8%E3%81%84%E3%81%9F%E3%81%AE%E3%81%8C6%E5%B9%B4%E5%89%8D%E3%81%AA%E3%82%93%E3%81%A0%E3%81%93%E3%81%86%E6%9B%B8%E3%81%8F%E3%81%A8%E3%81%B0%E3%81%8B%E3%81%AB%E3%81%95%E3%82%8C%E3%82%8B%E3%82%93%E3%81%A0%E3%81%91%E3%81%A8%E3%81%82%E3%81%AE%E9%87%8E%E4%B8%AD%E9%83%81%E6%AC%A1%E9%83%8E/10162475615610765/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "エクセレント note 社長",
+   "results": [
+    "https://note.com/kazuyuki_tachi/n/n2915e4f702c6",
+    "https://note.com/tag/%E7%A4%BE%E9%95%B7%E3%83%96%E3%83%AD%E3%82%B0",
+    "https://note.com/atled_tunagari/n/nb3d3b4907696",
+    "https://www.selva-i.co.jp/article/archives/3224",
+    "https://x.com/sadaaki",
+    "https://plus-note.jp/blog-vol-0/",
+    "https://note.com/tag/%E7%A4%BE%E9%95%B7",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "エクセレント X 投稿",
+   "results": [
+    "https://www.rakuten.ne.jp/gold/pycno/cmp/info/x_cmp.html",
+    "https://x.com/excellentneeko/status/1915226740156489811",
+    "https://www.excare.co.jp/company/sns_policy.html",
+    "https://www.youtube.com/watch?v=kkDuMr0O0mg",
+    "https://note.com/yusuke_motoyama/n/n4dd3c56c7df1",
+    "https://www.enago.jp/publication-support/full-pack/",
+    "https://sogyotecho.jp/x-algorithm/",
+    "https://x.com/ExcellentFuyu",
+    "https://malna.co.jp/blog/x-kigyou-account-jirei/",
+    "https://x.com/eru_excellent"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索9回）"
+ }
+}

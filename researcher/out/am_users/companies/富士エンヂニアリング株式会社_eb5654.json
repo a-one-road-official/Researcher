@@ -1,0 +1,757 @@
+{
+ "name": "富士エンヂニアリング株式会社",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T07:36:47.145039+00:00",
+ "official_url": "http://www.fuji-eg.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "群馬県太田市寄合町19番地143",
+    "url": "https://www.fuji-eg.co.jp/company/profile",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役会長　和田　隆義 代表取締役社長　和田　泰義",
+    "url": "https://www.fuji-eg.co.jp/company/profile",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "60名",
+    "url": "https://www.fuji-eg.co.jp/company/profile",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "FA設備（省力化装置）を主軸とした総合エンジニアリング業務並びにコンサルティング業務 【装置部門】 FA設備の開発、設計、製造、設置など 【メンテナンス部門】 FA設備の移設、改造、制御更新、修繕など",
+    "url": "https://www.fuji-eg.co.jp/company/profile",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "※五十音順／敬称略 自動車 いすゞ自動車、エイチワン、三恵技研工業、ジーテクト、しげる工業、ジヤトコ、スズキ、SUBARU、ダイハツ工業、中外、東亜工業、トヨタ自動車東日本、日産自動車、日立Astemo、日野自動車、本田技研工業、マツダ、三菱自動車工業、三菱ふそうトラック・バス 鉄鋼 住友金属鉱山、大同特殊鋼、トピー工業、日本製鉄、日本鋳鉄管、プロテリアル（旧・日立金属） 電気 NEC、沖電気、ダイキン工業、パナソニック、日立グローバルライフソリューションズ、日立製作所 産業機械 IHI、アイダエンジニアリング、アミノ、エイチアンドエフ、コマツ産機、高千穂システムエンジニアリング、DMG森精機 建機・農機 クボタ、小松製作所、住友建機、日立建機 住宅・建材 三進金属工業、セキスイハイム工業、積水ハウス、タカミヤ、長府製作所、日精、日鉄建材、LIXIL 化学素材 AGC、鹿島ポリマー、コーセーインダストリーズ、住友化学、積水化学工業、日東紡績、YKK　AP 食品 味の素AGF、ヱスビー食品、相模屋食料、大黒食品工業、東洋水産、日東富士製粉、 医療 ニプロ医工、ビー・ブラウン エースクラッ",
+    "url": "https://www.fuji-eg.co.jp/company/profile",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場",
+    "value": "建屋有効面積",
+    "url": "https://www.fuji-eg.co.jp/business/equipment",
+    "pass": 1
+   },
+   {
+    "label": "第1工場（加工）",
+    "value": "12×65×6[m]",
+    "url": "https://www.fuji-eg.co.jp/business/equipment",
+    "pass": 1
+   },
+   {
+    "label": "第2工場（組立）",
+    "value": "35×35×9[m]",
+    "url": "https://www.fuji-eg.co.jp/business/equipment",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "当社ではFA装置を完全受注生産のオーダーメイドで生産し、お客様の生産工程、ご要望に合わせ、生産効率アップに貢献しています",
+    "url": "https://www.fuji-eg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "100%オーダーメイド",
+    "url": "https://www.fuji-eg.co.jp/business/strength",
+    "pass": 1
+   },
+   {
+    "quote": "富士エンヂニアリングの製品は100%オーダーメイドで、1つとして同じ製品はありません",
+    "url": "https://www.fuji-eg.co.jp/business/strength",
+    "pass": 1
+   },
+   {
+    "quote": "全製品が100%受注生産であり、全製品がオンリーワンという優位性が認められ、お取引先",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2023/08/16beeaa989d533a4de4ab6698c078953.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Fe ご要望を具現化したオーダーメイドの製品です",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2023/08/16beeaa989d533a4de4ab6698c078953.pdf",
+    "pass": 2
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "いすゞ自動車、エイチワン、三恵技研工業、ジーテクト、しげる工業、ジヤトコ、スズキ、SUBARU、ダイハツ工業、中外、東亜工業、トヨタ自動車東日本、日産自動車、日立Astemo、日野自動車、本田技研工業、マツダ、三菱自動車工業、三菱ふそうトラック・バス",
+    "url": "https://www.fuji-eg.co.jp/company/profile",
+    "pass": 1
+   },
+   {
+    "quote": "自動車集成・組立・溶接ライン・プレスラインの自動化装置制作開始",
+    "url": "https://www.fuji-eg.co.jp/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "チェコ・プラハで、開催された日本ー東欧・技術交流に「溶接の自動化・ロボット化グループ」日本代表として参加",
+    "url": "https://www.fuji-eg.co.jp/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "自動車ボディ組立FAシステム開発、納入",
+    "url": "https://www.fuji-eg.co.jp/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "初代代表取締役 和田義政 群馬県金型工業会会長に就任",
+    "url": "https://www.fuji-eg.co.jp/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "自動車インストルメンタルパネル自動装着装置開発、納入",
+    "url": "https://www.fuji-eg.co.jp/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "大型プレス高速金型交換システム開発、納入",
+    "url": "https://www.fuji-eg.co.jp/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "食品分野、医療分野取引開始",
+    "url": "https://www.fuji-eg.co.jp/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "医療器具メーカー向け、品質・生産・出荷管理システム開発、納入",
+    "url": "https://www.fuji-eg.co.jp/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "ペンダントレスのロボット簡易ティーチングシステムを開発、納入",
+    "url": "https://www.fuji-eg.co.jp/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "多形状把持ロボットハンド「フレックスハンド」開発",
+    "url": "https://www.fuji-eg.co.jp/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "弊社ではこれまで、自動車業界に始まり、重工業、家電、住宅建材、産業機械、化学素材、医療器具、食品など幅広い業界の工場へ、FA設備を納めてきました",
+    "url": "https://www.fuji-eg.co.jp/company/greeting",
+    "pass": 1
+   },
+   {
+    "quote": "加工技術を活かし、宇宙関係の品質に厳しい加工物の製作も承ります",
+    "url": "https://www.fuji-eg.co.jp/business/flow",
+    "pass": 1
+   },
+   {
+    "quote": "A級アルミ対応ロボットディスタックシートフィーダ",
+    "url": "https://www.fuji-eg.co.jp/business/strength",
+    "pass": 1
+   },
+   {
+    "quote": "医療の分野でも当社のFA技術が活躍しています",
+    "url": "https://www.fuji-eg.co.jp/business/strength",
+    "pass": 1
+   },
+   {
+    "quote": "医療製品のトレーサビリティは、非常に重要なポイントです",
+    "url": "https://www.fuji-eg.co.jp/business/strength",
+    "pass": 1
+   },
+   {
+    "quote": "1967年、業界で初めて自動車生産工場の設備製造に関する業務委託を受けて創業",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2023/08/16beeaa989d533a4de4ab6698c078953.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "は世界17カ国、事業領域も自動車か重工業、電機、住宅、化学、医療、食品にまで拡大",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2023/08/16beeaa989d533a4de4ab6698c078953.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "加工技術を活かし、宇宙関係の品質に厳しい加工物の製作も承ります",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2023/08/16beeaa989d533a4de4ab6698c078953.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "自動車の前輪側ボディへ部品を自動組み合わせ・深",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2023/08/16beeaa989d533a4de4ab6698c078953.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "溶接ロボット10台、搬送ロボット8台の計",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2023/08/16beeaa989d533a4de4ab6698c078953.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "18台のロボットにより構成",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2023/08/16beeaa989d533a4de4ab6698c078953.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "自動車足回り部品への小部品の組付けを自動で行う装置",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2023/08/16beeaa989d533a4de4ab6698c078953.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "自動車ドアフレームパレタイズ PC工場出荷・仕分け効率化",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2023/08/16beeaa989d533a4de4ab6698c078953.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "自動車パネルパレタイズ LEDシーリングライト梱包ライン",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2023/08/16beeaa989d533a4de4ab6698c078953.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ロボット・ビジョン活用 Utilizing Robot・Vision Sensor",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2023/08/16beeaa989d533a4de4ab6698c078953.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "3台のロボットにより、館の生産作業を効",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2023/08/16beeaa989d533a4de4ab6698c078953.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ロボットを使用し、汎用性を持たせながら対応",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2026/12/d508797aa9e6821b9b17273f705e97d0.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "〇異なる入数容器の積込に1台のロボットで対応",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2026/12/d508797aa9e6821b9b17273f705e97d0.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "（コンテナ/ダンボール）に対して1台のロボットで",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2026/12/d508797aa9e6821b9b17273f705e97d0.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "安川電機製ロボットを使用した自動化設備実績になります",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2026/12/d508797aa9e6821b9b17273f705e97d0.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "協働ロボットを使用し、",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2026/12/d508797aa9e6821b9b17273f705e97d0.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ロボットに走行装置を付け、",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2026/12/d508797aa9e6821b9b17273f705e97d0.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "1台のロボットで",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2026/12/d508797aa9e6821b9b17273f705e97d0.pdf",
+    "pass": 2
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品・サービス事業実績 アーカイブ - 富士エンヂニアリング株式会社｜群馬県太田市",
+    "url": "https://www.fuji-eg.co.jp/works",
+    "pass": 1
+   },
+   {
+    "quote": "富士エンヂニアリングの製品はお客様のご要望を",
+    "url": "https://www.fuji-eg.co.jp/business/flow",
+    "pass": 1
+   },
+   {
+    "quote": "動作確認、 仮運転をテストし、ご要望通りの製品となっているかを確認",
+    "url": "https://www.fuji-eg.co.jp/business/flow",
+    "pass": 1
+   },
+   {
+    "quote": "組み上がった製品に電源が入り、試運転調整が実施されます",
+    "url": "https://www.fuji-eg.co.jp/business/flow",
+    "pass": 1
+   },
+   {
+    "quote": "動作 確認、仮運転をテストし、ご要望通りの製品となっているかを確認していきます",
+    "url": "https://www.fuji-eg.co.jp/business/flow",
+    "pass": 1
+   },
+   {
+    "quote": "全工程を経て、ついに製品の完成です",
+    "url": "https://www.fuji-eg.co.jp/business/flow",
+    "pass": 1
+   },
+   {
+    "quote": "お引渡し後は長きにわたりお客様の生産向上に当社の製品が寄与してまいります",
+    "url": "https://www.fuji-eg.co.jp/business/flow",
+    "pass": 1
+   },
+   {
+    "quote": "富士エンヂニアリングの製品は100%オーダーメイドで、1つとして同じ製品はありません",
+    "url": "https://www.fuji-eg.co.jp/business/strength",
+    "pass": 1
+   },
+   {
+    "quote": "医療製品のトレーサビリティは、非常に重要なポイントです",
+    "url": "https://www.fuji-eg.co.jp/business/strength",
+    "pass": 1
+   },
+   {
+    "quote": "全製品が100%受注生産であり、全製品がオンリーワンという優位性が認められ、お取引先",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2023/08/16beeaa989d533a4de4ab6698c078953.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製造 富士テンヂデニアリングの製品はお客様の",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2023/08/16beeaa989d533a4de4ab6698c078953.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Fe ご要望を具現化したオーダーメイドの製品です",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2023/08/16beeaa989d533a4de4ab6698c078953.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "当社が生産する製品は、全てお客様のご要望に合わ",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2023/08/16beeaa989d533a4de4ab6698c078953.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "組み上がった製品に電源が入り、試運転調整が実施され",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2023/08/16beeaa989d533a4de4ab6698c078953.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "動作確認、仮運転をテストし、ご要望通りの製品となっているかを確認してい",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2023/08/16beeaa989d533a4de4ab6698c078953.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "全工程を経て、ついに製品の完成です",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2023/08/16beeaa989d533a4de4ab6698c078953.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "量産された製品を各国へ振り分けるための設備",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2023/08/16beeaa989d533a4de4ab6698c078953.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "原材料に対し、曲り矯正を行い、直線の製品へと完成させる",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2023/08/16beeaa989d533a4de4ab6698c078953.pdf",
+    "pass": 2
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "当社の業務についてのご質問・ご相談・お問い合わせがございましたら、",
+    "url": "https://www.fuji-eg.co.jp/works",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "複合・熱可塑性樹脂材料のタンデム方式全自動連続成形機を開発、納入",
+    "url": "https://www.fuji-eg.co.jp/company/history",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "構想 ロ 検討 見積作成 Design, Examination, Estimate",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2023/08/16beeaa989d533a4de4ab6698c078953.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "mechanism, and electric control engineer as electric, control diagram, control panel,",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2023/08/16beeaa989d533a4de4ab6698c078953.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "We are going to welding and framing by fusing a young new power and traditional",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2023/08/16beeaa989d533a4de4ab6698c078953.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "large part of the equipment frame, using the 5 face large machining in the processing",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2023/08/16beeaa989d533a4de4ab6698c078953.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "on the basis of in-our shop inspection table and passed the examination will be shipped",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2023/08/16beeaa989d533a4de4ab6698c078953.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Heat insulator foam type tightening device",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2023/08/16beeaa989d533a4de4ab6698c078953.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Palletizing system for Car door frame Paral Shipping Boning System for",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2023/08/16beeaa989d533a4de4ab6698c078953.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "This system straigter the material and cut in programed size and amount.",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2023/08/16beeaa989d533a4de4ab6698c078953.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "・その後ワークをコンベア搬送し、搬送機でAMRに移載",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2026/12/d508797aa9e6821b9b17273f705e97d0.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ワークを搬送し、AMRに移載を行う",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2026/12/d508797aa9e6821b9b17273f705e97d0.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "3Dプリンタにてワーク形状",
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2026/12/d508797aa9e6821b9b17273f705e97d0.pdf",
+    "pass": 2
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "富士エンヂニアリング株式会社｜群馬県太田市 — 富士エンヂニアリング株式会社は、群馬県太田市の開発先行型ファクトリーオートメーション (FA)メーカーです。",
+    "url": "http://www.fuji-eg.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "製品情報 - 富士エンヂニアリング株式会社｜群馬県太田市 — Jan 20, 2014 · 富士エンヂニアリング株式会社は、群馬県太田市の開発先行型ファクトリーオートメーション (FA)メーカーです。",
+    "url": "https://www.fuji-eg.co.jp/1",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 富士エンヂニアリング株式会社｜群馬県太田市 — 富士エンヂニアリング株式会社は、群馬県太田市の開発先行型ファクトリーオートメーション (FA)メーカーです。",
+    "url": "https://www.fuji-eg.co.jp/company/profile",
+    "pass": 3
+   },
+   {
+    "quote": "富士エンヂニアリング株式会社｜群馬県太田市 — 会社情報 代表ご挨拶 理念 中期スローガン 会社概要 沿革 事業内容 取引の流れ オンリーワンのFA技術 設備紹介 よくある質問 採用情報 メッセージ 数字で見る富士エンヂニアリング 募集職種 社員紹介 富士エンヂニアリング株式会社 〒379-2303 群馬県太田市 ...",
+    "url": "http://www.fuji-eg.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 富士エンヂニアリング株式会社｜群馬県太田市 — お問い合わせはこちらから。 富士エンヂニアリング株式会社は、群馬県太田市の開発先行型ファクトリーオートメーション ...",
+    "url": "https://www.fuji-eg.co.jp/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "0 富士エンヂニアリング株式会社 公式サイト jobs in United States Today's top 0 富士エンヂニアリング株式会社 公式サイト jobs in United States. Leverage your professional network, and get hired. New 富士エンヂニアリング株式会社 ...",
+    "url": "https://www.linkedin.com/jobs/富士エンヂニアリング株式会社-公式サイト-jobs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "富士エンジニアリング株式会社（富士 グループ）株式会社富士エンジニアリング | Takaishi-shi Osaka富士エンヂニアリング - FacebookFujii Engineering | Suzuka-shi Mie - Facebook富士 エンジニアリング (@fujienjinia) • Facebook, Connect with fri...富士エンヂニアリング株式会社 - Facebook富士エンジニアリング株式会社 - Facebook Nov 1, 2026 · 富士エンジニアリング株式会社（富士グループ）. 94 followers. 大阪の不動産企業「富士エンジニアリング」公式Facebookです！ 弊社及び富士グループのCM放映情報等、広報活動を中心に投稿しています🐞 Jul 14, 2020 · 株式会社富士エンジニアリング added 10 new ph",
+    "url": "https://www.facebook.com/FG.fujiengineering/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社富士エンジニアリング | Takaishi-shi Osaka富士エンヂニアリング - FacebookFujii Engineering | Suzuka-shi Mie - Facebook富士 エンジニアリング (@fujienjinia) • Facebook, Connect with fri...富士エンヂニアリング株式会社 - Facebook富士エンジニアリング株式会社 - Facebook Jul 14, 2020 · 株式会社富士エンジニアリング added 10 new photos. 忠岡ﾌﾟｰﾙにてﾊﾞｰﾍﾞｷｭｰ!! 創業以来初めての試み (笑) みんなでわいわい楽しい一時でした｡ お疲れ様でした!! Takayuki Kiyohara is at 米子駅. 富士エンヂニアリング - Facebook ... 富士エンヂニアリング Jun 18, 202",
+    "url": "https://www.facebook.com/fujienginia/",
+    "pass": 3
+   },
+   {
+    "quote": "富士エンヂニアリング - Facebook 富士エンヂニアリング - Facebook ... 富士エンヂニアリング",
+    "url": "https://www.facebook.com/富士エンヂニアリング-1139867082740452/",
+    "pass": 3
+   },
+   {
+    "quote": "Fujii Engineering | Suzuka-shi Mie - Facebook富士 エンジニアリング (@fujienjinia) • Facebook, Connect with fri...富士エンヂニアリング株式会社 - Facebook富士エンジニアリング株式会社 - Facebook Jun 18, 2026 · Fujii Engineering, Suzuka-shi. 453 followers · 78 were here. Fujii Engineering is Japanese racing maintenance garage to run Super FJ and other touring cars. Our workshop is located in near place of... 富士 エンジニアリング is on Facebook. Jo",
+    "url": "https://www.facebook.com/FujiiEngineering/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.fuji-eg.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-eg.co.jp/company/profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-eg.co.jp/works",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-eg.co.jp/company/history",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-eg.co.jp/business/equipment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-eg.co.jp/company/greeting",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-eg.co.jp/company/rinen",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-eg.co.jp/company/slogan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-eg.co.jp/business/flow",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-eg.co.jp/business/strength",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-eg.co.jp/business/flow",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2023/08/16beeaa989d533a4de4ab6698c078953.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.fuji-eg.co.jp/cms/wp-content/uploads/2026/12/d508797aa9e6821b9b17273f705e97d0.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.ftcj.co.jp/products/film-prototype/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-en.co.jp/company/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-eng9977.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji-engineer.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/富士エンヂニアリング株式会社-公式サイト-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/FG.fujiengineering/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fujienginia/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/富士エンヂニアリング-1139867082740452/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/FujiiEngineering/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "富士エンヂニアリング 取扱製品 試作 小ロット",
+   "results": [
+    "http://www.fuji-eg.co.jp/",
+    "https://www.fuji-eg.co.jp/1",
+    "https://www.ftcj.co.jp/products/film-prototype/",
+    "https://www.fujiink.co.jp/small_lot/",
+    "http://f-engineering.co.jp/service/machine.html",
+    "https://www.fuji-eng9977.co.jp/",
+    "https://fujieng.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "富士エンヂニアリング 会社概要 事業内容",
+   "results": [
+    "https://www.fuji-eg.co.jp/company/profile",
+    "http://www.fuji-eg.co.jp/",
+    "https://www.fuji-en.co.jp/company/",
+    "https://fujienji.jp/outline/outline.html",
+    "https://fujienji.jp/",
+    "http://www.fuji-en.co.jp/",
+    "https://www.fujieng.net/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "富士エンヂニアリング お問い合わせ メール",
+   "results": [
+    "https://www.fuji-eng9977.co.jp/contact/",
+    "https://www.fuji-eg.co.jp/contact",
+    "https://www.fuji-engineer.com/contact/",
+    "https://www.fujieng-co.jp/contact.html",
+    "https://www.fuji-en.co.jp/support/",
+    "https://www.fujieng.co.jp/contact/",
+    "https://www.fujieng.net/contact.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 富士エンヂニアリング",
+   "results": [
+    "https://note.com/company_scope/n/n6978c0d5e809",
+    "https://note.com/fudien/n/nbf8b9df0837d",
+    "https://note.com/wingarc_warp/n/n2ca62e7de512",
+    "https://note.com/fudien/n/n4a323c2cf7eb",
+    "https://note.com/kanata_group/n/ne83e6756063d",
+    "https://note.com/yoshida_fsi/n/nb93e807f5936",
+    "https://note.com/3utsu/n/n37fc2aa725e2"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 富士エンヂニアリング",
+   "results": [
+    "https://x.com/mitsurufujii",
+    "https://x.com/Fujitechno",
+    "https://x.com/feed_fujita_eng",
+    "https://x.com/feed_fujita_eng/status/2105910225626960324",
+    "https://x.com/kessan_db/status/2045126581254078651",
+    "https://x.com/FujienRacing",
+    "https://x.com/FSI_official_X/status/2079722867860943323"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 富士エンヂニアリング",
+   "results": [
+    "https://jp.linkedin.com/company/fujielectric-com",
+    "https://www.linkedin.com/jobs/富士エンヂニアリング株式会社-公式サイト-jobs",
+    "https://jp.linkedin.com/company/fujisoft-incorporated",
+    "https://jp.linkedin.com/in/健-中村-14986342",
+    "https://jp.linkedin.com/company/（株）富士エンジニアリングサービス",
+    "https://www.linkedin.com/company/富士フイルムエンジニアリング（株）",
+    "https://jp.linkedin.com/company/fuji-engineering-consulting-co-ltd-fec-japan"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 富士エンヂニアリング",
+   "results": [
+    "https://www.facebook.com/FG.fujiengineering/",
+    "https://www.facebook.com/fujienginia/",
+    "https://www.facebook.com/富士エンヂニアリング-1139867082740452/",
+    "https://www.facebook.com/FujiiEngineering/",
+    "https://www.facebook.com/fujienjinia/",
+    "https://www.facebook.com/富士エンヂニアリング株式会社-553867524660826/",
+    "https://www.facebook.com/富士エンジニアリング株式会社-102011564861297/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "富士エンヂニアリング note 社長",
+   "results": [
+    "https://www.fuji-eg.co.jp/company/greeting",
+    "http://www.fuji-eg.co.jp/",
+    "https://www.fujieng.co.jp/message/",
+    "https://www.fujieng.net/",
+    "http://www.fuji-en.co.jp/company/",
+    "https://www.fujieng.co.jp/",
+    "https://www.fuji-engineer.com/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "富士エンヂニアリング X 投稿",
+   "results": [
+    "http://www.fuji-eg.co.jp/",
+    "https://www.instagram.com/fujiengineering_offical/",
+    "https://www.fuji-eg.co.jp/topics",
+    "https://www.instagram.com/p/DdnKix4kyuI/",
+    "https://x.com/mitsurufujii",
+    "https://www.fuji-eng9977.co.jp/",
+    "https://x.com/fujisobar/status/2127644627943706740"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像2件／外部9頁・検索9回）"
+ }
+}

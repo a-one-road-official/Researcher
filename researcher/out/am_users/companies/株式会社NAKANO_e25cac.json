@@ -1,0 +1,1101 @@
+{
+ "name": "株式会社NAKANO",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:56:17.206690+00:00",
+ "official_url": "https://nakano.inc",
+ "identified_by": "given",
+ "profile": {
+  "拠点": [
+   {
+    "label": "FACTORY EQUIPMENT 工場設備",
+    "value": "5軸加工機など充実の保有設備で、高品質な製品をご提供します。",
+    "url": "https://nakano.inc/",
+    "pass": 1
+   },
+   {
+    "label": "工場規模",
+    "value": "福島本社工場　　　土地 10,699㎡　/ 建物 3,530㎡",
+    "url": "https://nakano.inc/aboutus/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社：福島工場",
+    "value": "〒960-8201 福島県福島市岡島字作田入5-7（福島工業団地内） 交通案内 TEL（024）572-4888 / FAX（024）573-8444",
+    "url": "https://nakano.inc/aboutus/",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "福島工場",
+    "url": "https://nakano.inc/aboutus/",
+    "pass": 1
+   },
+   {
+    "label": "製造所の所在地",
+    "value": "福島県福島市岡島字作田入5-7",
+    "url": "https://nakano.inc/aboutus/license/",
+    "pass": 1
+   },
+   {
+    "label": "本社：福島工場",
+    "value": "〒960-8201 福島県福島市岡島字作田入5-7（福島工業団地内） TEL（024）572-4888 / FAX（024）573-8444",
+    "url": "https://nakano.inc/aboutus/access/",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "福島工場",
+    "url": "https://nakano.inc/aboutus/access/",
+    "pass": 1
+   },
+   {
+    "label": "＜本社",
+    "value": "福島工場＞",
+    "url": "https://nakano.inc/aboutus/access/",
+    "pass": 1
+   },
+   {
+    "label": "＜本社",
+    "value": "福島工場＞",
+    "url": "https://nakano.inc/recruit/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "業務内容",
+    "value": "精密部品加工の試作及び加工 航空宇宙関係部品の試作及び加工",
+    "url": "https://nakano.inc/aboutus/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "46名(2026年6月現在）",
+    "url": "https://nakano.inc/aboutus/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "5軸加工機など充実の保有設備で、高品質な製品をご提供します",
+    "url": "https://nakano.inc/",
+    "pass": 1
+   },
+   {
+    "quote": "1mm程度の微細加工から1000mmの大きい製品まで、",
+    "url": "https://nakano.inc/aboutus/images/brochure.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "02 万全の製品チェック体制を実現",
+    "url": "https://nakano.inc/aboutus/images/brochure.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "お客様の製品品質を向上に貢献することを使命とします",
+    "url": "https://nakano.inc/aboutus/images/brochure.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "通してお客様に新しい価値と高品質の製品を提供してまい",
+    "url": "https://nakano.inc/aboutus/images/brochure.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "高品質な製品の加工には優れた性能のマシンが",
+    "url": "https://nakano.inc/aboutus/images/brochure.pdf",
+    "pass": 2
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "特にコバール、インコネル、モリブデンやステンレス、チタンなどの切削加工を得意としており、医療関連、航空・宇宙・防衛関連、光通信関連、半導体関連、自動車関連などあらゆる産業からのニーズに対応が可能です",
+    "url": "https://nakano.inc/",
+    "pass": 1
+   },
+   {
+    "quote": "加工材質｜株式会社 NAKANO｜福島県福島市",
+    "url": "https://nakano.inc/technology/material/",
+    "pass": 1
+   },
+   {
+    "quote": "コバール・インコネル・チタン等の難削材も加工可能です｡",
+    "url": "https://nakano.inc/technology/material/",
+    "pass": 1
+   },
+   {
+    "quote": "コバール、インバー、CFRPなど",
+    "url": "https://nakano.inc/technology/material/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンなどの切削加工を得意としており、",
+    "url": "https://nakano.inc/aboutus/images/brochure.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "BAVIATY アルミシリコン マグネシウム",
+    "url": "https://nakano.inc/aboutus/images/brochure.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "158 愛知県 愛知県一宮市平島二丁目６番２０号 ③GX／DX（GX）・ものづくり 株式会社鳥越樹脂工業",
+    "url": "https://nakano.inc/activity/images/habataku300.pdf",
+    "pass": 2
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "通信・医療・自動車・精密・航空宇宙関連、あらゆる産業から選ばれるNAKANOの切削技術",
+    "url": "https://nakano.inc/",
+    "pass": 1
+   },
+   {
+    "quote": "特にコバール、インコネル、モリブデンやステンレス、チタンなどの切削加工を得意としており、医療関連、航空・宇宙・防衛関連、光通信関連、半導体関連、自動車関連などあらゆる産業からのニーズに対応が可能です",
+    "url": "https://nakano.inc/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙産業の品質マネジメントシステム規格であるJIS Q 9100の認証を取得しています",
+    "url": "https://nakano.inc/",
+    "pass": 1
+   },
+   {
+    "quote": "東北大学ロケット開発チームへの技術協力が新聞各紙で紹介されました",
+    "url": "https://nakano.inc/",
+    "pass": 1
+   },
+   {
+    "quote": "福島民報さんに宇宙エレベーター開発の記事が掲載されました",
+    "url": "https://nakano.inc/",
+    "pass": 1
+   },
+   {
+    "quote": "福島テレビさんから宇宙エレベーターの取材がありました",
+    "url": "https://nakano.inc/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙品質マネジメントシステム規格 JIS Q 9100",
+    "url": "https://nakano.inc/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器製造業登録（福島県） 07BZ200088",
+    "url": "https://nakano.inc/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社NAKANOは、航空機・宇宙機器用機械加工部品に新規参入するため、航空宇宙産業の品質マネジメントシステム規格であるJIS Q 9100の認証を取得しました",
+    "url": "https://nakano.inc/aboutus/license/",
+    "pass": 1
+   },
+   {
+    "quote": "JIS Q 9100とは、航空宇宙産業における品質マネジメント規格です",
+    "url": "https://nakano.inc/aboutus/license/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙に関連する機器の製造は、製造段階からより高いレベルでの品質管理が求められており、品質マネジメントシステムとして汎用的なISO9001規格に加えて、航空宇宙産業特有の要求事項が追加されています",
+    "url": "https://nakano.inc/aboutus/license/",
+    "pass": 1
+   },
+   {
+    "quote": "メディカル分野における品質管理体制の向上を図るため、医療機器製造業登録（福島県）を取得いたしました",
+    "url": "https://nakano.inc/aboutus/license/",
+    "pass": 1
+   },
+   {
+    "quote": "・JIS Q 9100、医療機器製造業登録による高い内部管理体制の維持",
+    "url": "https://nakano.inc/aboutus/sdgs/",
+    "pass": 1
+   },
+   {
+    "quote": "・宇宙エレベーターの活動を通じて、幅広い技術の習得と新たな技術革新への挑戦",
+    "url": "https://nakano.inc/aboutus/sdgs/",
+    "pass": 1
+   },
+   {
+    "quote": "「航空宇宙関連部品調達支援」コンソーシアム",
+    "url": "https://nakano.inc/aboutus/access/",
+    "pass": 1
+   },
+   {
+    "quote": "JSEA｜一般社団法人 宇宙エレベーター協会",
+    "url": "https://nakano.inc/aboutus/access/",
+    "pass": 1
+   },
+   {
+    "quote": "福島県内企業による宇宙・航空産業ネットワーク「ふくしま創星塾」に参画しています",
+    "url": "https://nakano.inc/activity/",
+    "pass": 1
+   },
+   {
+    "quote": "東北大学のロケット開発チームや大学研究機関への技術協力、部品製作などを通じて、次世代産業の発展を支援しています",
+    "url": "https://nakano.inc/activity/",
+    "pass": 1
+   },
+   {
+    "quote": "また、企業・大学・研究機関が連携しながら宇宙関連産業の裾野を広げる取り組みに参加し、福島発のものづくり技術が新たな分野で活躍できる可能性を追求しています",
+    "url": "https://nakano.inc/activity/",
+    "pass": 1
+   },
+   {
+    "quote": "宇宙エレベーター競技会において、世界で初めて企業としてクライマー（昇降機）の開発・製作に参入しました",
+    "url": "https://nakano.inc/activity/",
+    "pass": 1
+   },
+   {
+    "quote": "「航空宇宙関連部品調達支援」コンソーシアム",
+    "url": "https://nakano.inc/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "JSEA｜一般社団法人 宇宙エレベーター協会",
+    "url": "https://nakano.inc/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "事業 内 AY 難削材、非鉄金属の精密切削加工(通信・防衛・医療・自動車・航空宇宙関連部品)",
+    "url": "https://nakano.inc/aboutus/images/outline.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "2019年 4月 / 医療機器製造業登録 アン<",
+    "url": "https://nakano.inc/aboutus/images/outline.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Pe 航空宇宙、医療、半導体など",
+    "url": "https://nakano.inc/aboutus/images/brochure.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "医療関連、航空・宇宙・防衛関連、光通信関連、",
+    "url": "https://nakano.inc/aboutus/images/brochure.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "半導体関連、自動車関連などあらゆる産業からの",
+    "url": "https://nakano.inc/aboutus/images/brochure.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "なっていた宇宙エレベーター製作に対し、",
+    "url": "https://nakano.inc/aboutus/images/brochure.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "282 福岡県 福岡県糟屋郡新宮町上府北４丁目２番１号 ①成長戦略・生産性向上・ものづくり 株式会社矢野特殊自動車",
+    "url": "https://nakano.inc/activity/images/habataku300.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "・一般貨物自動車運送事業 九運貨物第35号 東運輸第2029号 千運輸第1037号 千運輸第1118号",
+    "url": "https://nakanoshokai.jp/corporate/company/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "一品物の特注部品から大型発注まであらゆるニーズにお応えできます",
+    "url": "https://nakano.inc/aboutus/access/",
+    "pass": 1
+   },
+   {
+    "quote": "一品物の特注部品から大型発注まであらゆるニーズにお応えできます",
+    "url": "https://nakano.inc/recruit/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3Dプリンタ",
+    "url": "https://nakano.inc/manufactory/",
+    "pass": 1
+   },
+   {
+    "quote": "3次元CAM",
+    "url": "https://nakano.inc/aboutus/images/outline.pdf",
+    "pass": 2
+   },
+   {
+    "quote": ", and its second, third, and fourth floors are one of the densest concentrations of second-hand pop culture on the planet: manga, anime cels, figures, trading cards, retro games, vintage toys, idols, dolls, and — improbably, on the same floor as the action figures — some of Tokyo's best-known pre-owned luxury watch dealers.",
+    "url": "https://note.com/realjapannotes/n/n48c96b6ff718",
+    "pass": 3
+   },
+   {
+    "quote": "How to judge the condition of second-hand figures, manga, and games before you pay",
+    "url": "https://note.com/realjapannotes/n/n48c96b6ff718",
+    "pass": 3
+   },
+   {
+    "quote": "A 10 a.m. arrival buys you two hours of photographing shutters on the floors you came for; the only things alive in that window are the basement supermarket, the ground-floor shops, and — from 11:00 — the watch dealers on 3F. A noon arrival walks into a building at full strength, with eight working hours ahead. If you can choose the day as well, pick a",
+    "url": "https://note.com/realjapannotes/n/n48c96b6ff718",
+    "pass": 3
+   },
+   {
+    "quote": "Afternoon: Games and Entertainment",
+    "url": "https://note.com/tokyodayguide/n/nc192b7e1d47a",
+    "pass": 3
+   },
+   {
+    "quote": "Welcome to Nakano, a lively neighborhood just west of Shinjuku. While Tokyo is famous for its bright lights and busy shopping districts, Nakano offers a more local atmosphere, with unique shops, retro arcades, delicious food, and cozy izakaya bars.",
+    "url": "https://note.com/tokyodayguide/n/nc192b7e1d47a",
+    "pass": 3
+   },
+   {
+    "quote": "One of Nakano's biggest attractions is its mix of old and new Japanese culture. You can explore the famous Nakano Broadway, browse interesting little shops, enjoy a bowl of authentic ramen, or spend the evening relaxing at a local bar.",
+    "url": "https://note.com/tokyodayguide/n/nc192b7e1d47a",
+    "pass": 3
+   },
+   {
+    "quote": "What kind of player is Shuto Nakano? | 26-year-old defender. Playing for Sanfrecce Hiroshima (J.League), his path so far, and his role in the Japan national team [November 2026]｜恵比寿男子の憂鬱@マーケで恋愛を科学する",
+    "url": "https://note.com/tobe_pass/n/n95b1308eae6c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What kind of player is Shuto Nakano? | 26-year-old defender. Playing for Sanfrecce Hiroshima (J.League), his path so far, and his role in the Japan national team [November 2026]",
+    "url": "https://note.com/tobe_pass/n/n95b1308eae6c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In September 2026, he was selected for the first Japan national team squad after the World Cup and made his international debut in a match against Venezuela at his home stadium in Hiroshima. This marks his second call-up. In this article, I have summarized Shuto Nakano's past and present in as much detail as possible.",
+    "url": "https://note.com/tobe_pass/n/n95b1308eae6c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・Born in Ome City, Tokyo. After attending Kiryu Daiichi High School and Toin University of Yokohama, he made his J1 debut as a specially designated player in 2022 while still in college.",
+    "url": "https://note.com/tobe_pass/n/n95b1308eae6c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・Long referred to as the \"J.Leaguer closest to the senior national team,\" he was first called up to the Japan national team in September 2026 for the first squad after the World Cup.",
+    "url": "https://note.com/tobe_pass/n/n95b1308eae6c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・Career: AZ86 Tokyo Ome → Kiryu Daiichi High School → Toin University of Yokohama → Sanfrecce Hiroshima",
+    "url": "https://note.com/tobe_pass/n/n95b1308eae6c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・Japan National Team: First call-up and debut in September 2026",
+    "url": "https://note.com/tobe_pass/n/n95b1308eae6c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・University: Toin University of Yokohama. Played as a center-back",
+    "url": "https://note.com/tobe_pass/n/n95b1308eae6c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・September 17, 2026: First call-up to the Japan national team",
+    "url": "https://note.com/tobe_pass/n/n95b1308eae6c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・September 28, 2026: National team debut in a home match against Venezuela in Hiroshima",
+    "url": "https://note.com/tobe_pass/n/n95b1308eae6c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "From Ome to Gunma, and then to a university in Yokohama",
+    "url": "https://note.com/tobe_pass/n/n95b1308eae6c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "After graduating from high school, he enrolled at Toin University of Yokohama. During his university years, his primary position was center-back, where he gained experience in building up play from the back line. He is a player who did not come from a J.League club's youth system, but rather grew step by step through high school and university.",
+    "url": "https://note.com/tobe_pass/n/n95b1308eae6c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In January 2022, Sanfrecce Hiroshima announced that Nakano would join the team starting from the 2023 season. Hiroshima introduced Nakano as \"a defender with attractive qualities, including strong one-on-one ability and forward momentum. He also possesses the flexibility to play multiple positions, not just center-back, but also on the flanks and as a defensive midfielder.\"",
+    "url": "https://note.com/tobe_pass/n/n95b1308eae6c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On February 19, 2022, while still enrolled in university, he made his J1 debut as a specially designated player. He officially joined the team from the following year, 2023, and recorded his first J1 goal on November 25.",
+    "url": "https://note.com/tobe_pass/n/n95b1308eae6c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In the 2025 season, he played in 37 J1 matches, supporting Hiroshima's right flank with his abundant stamina and long throws utilizing his strong shoulder. He also contributed significantly to winning the J.League YBC Levain Cup. His total for official matches in Hiroshima is 178 games, 20 goals, and 17 assists (as of September 2026).",
+    "url": "https://note.com/tobe_pass/n/n95b1308eae6c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Meiji University Nakano Campus / Teikyo Heisei University Nakano Campus",
+    "url": "https://note.com/satoru0303/n/n3593b79acfbc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A temple famous for healing illnesses / Popular for New Year's visits",
+    "url": "https://note.com/satoru0303/n/n3593b79acfbc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Nakano Ramen Street (around the station)",
+    "url": "https://note.com/satoru0303/n/n3593b79acfbc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Nationally known as a fierce battleground for ramen",
+    "url": "https://note.com/satoru0303/n/n3593b79acfbc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Card shops / Dense concentration of game centers (around Broadway)",
+    "url": "https://note.com/satoru0303/n/n3593b79acfbc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Pay with Amazon Pay for",
+    "url": "https://note.com/satoru0303/n/n3593b79acfbc?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Nakano Broadway: The Retro Treasure Vault Beyond Akihabara You immediately enter Nakano Sun Mall, a covered shopping arcade about 224 meters long with around 110 shops, which runs like a funnel directly into Nakano Broadway's entrance. The whole walk is about 5 minutes, under a roof the entire way, which makes this one of Tokyo's most weatherproof shopping runs.",
+    "url": "https://note.com/realjapannotes/n/n48c96b6ff718",
+    "pass": 3
+   },
+   {
+    "quote": "A Day in Nakano: A Local's Guide to Exploring Tokyo You can explore the famous Nakano Broadway, browse interesting little shops, enjoy a bowl of authentic ramen, or spend the evening relaxing at a local bar. In this guide, I'll show you how to enjoy a full day in Nakano, from morning until late at night.",
+    "url": "https://note.com/tokyodayguide/n/nc192b7e1d47a",
+    "pass": 3
+   },
+   {
+    "quote": "What kind of player is Shuto Nakano? | 26-year-old defender ... After reading this: You will understand everything about Shuto Nakano's journey—from a local club in Ome, Tokyo, through Kiryu Daiichi High School in Gunma and Toin University of Yokohama, to turning pro at Sanfrecce Hiroshima—and how, after being called the \"J.Leaguer closest to the national team\" for so long, he finally made his deb",
+    "url": "https://note.com/tobe_pass/n/n95b1308eae6c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Day 233 | Nakano Ward Landmark Overview - A City Culture ... Overview of Nakano Ward ItemDetails Area Approx. 15.6 km² (7th smallest in the 23 wards) Population Approx. 330,000 Characteristics A mixed-culture city of anime, manga, and idol culture combined with parks, universities, and downtown shopping streets Main Areas Nakano, Arai-Yakushi, Higashi-Nakano, Nogata, Saginomiya, Ekoda, Numabukuro,",
+    "url": "https://note.com/satoru0303/n/n3593b79acfbc?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Nakano Broadway: The Retro Treasure Vault Beyond Akihabara｜Real Japan Notes",
+    "url": "https://note.com/realjapannotes/n/n48c96b6ff718",
+    "pass": 3
+   },
+   {
+    "quote": "Nakano Broadway: The Retro Treasure Vault Beyond Akihabara",
+    "url": "https://note.com/realjapannotes/n/n48c96b6ff718",
+    "pass": 3
+   },
+   {
+    "quote": "Real Japan Notes — No. 2",
+    "url": "https://note.com/realjapannotes/n/n48c96b6ff718",
+    "pass": 3
+   },
+   {
+    "quote": "November 2026 edition. Prices and hours checked this month; this guide is updated when rules change.",
+    "url": "https://note.com/realjapannotes/n/n48c96b6ff718",
+    "pass": 3
+   },
+   {
+    "quote": "The mall that time — and collectors — kept",
+    "url": "https://note.com/realjapannotes/n/n48c96b6ff718",
+    "pass": 3
+   },
+   {
+    "quote": "Every visitor to Tokyo hears the same advice: for anime and manga, go to Akihabara. Akihabara is fine. But ask the collectors — the people hunting a 1970s soft-vinyl monster, an out-of-print manga volume, a production cel from a show that aired before they were born — and a good number of them will quietly point you somewhere else: five minutes west of Shinjuku, to a 1966 shopping mall that looks ",
+    "url": "https://note.com/realjapannotes/n/n48c96b6ff718",
+    "pass": 3
+   },
+   {
+    "quote": ". It opened in 1966 as a combined shopping-and-apartment complex — the shops stop at the fourth floor, and people's homes begin above them — and spent its first decade and a half as an ordinary local mall. Then, in 1980, a small second-hand manga shop called",
+    "url": "https://note.com/realjapannotes/n/n48c96b6ff718",
+    "pass": 3
+   },
+   {
+    "quote": "opened inside it. Collectors started making the trip; other specialty shops followed. Today the building holds roughly",
+    "url": "https://note.com/realjapannotes/n/n48c96b6ff718",
+    "pass": 3
+   },
+   {
+    "quote": "A Day in Nakano: A Local's Guide to Exploring Tokyo｜The Real Tokyo Guide",
+    "url": "https://note.com/tokyodayguide/n/nc192b7e1d47a",
+    "pass": 3
+   },
+   {
+    "quote": "A Day in Nakano: A Local's Guide to Exploring Tokyo",
+    "url": "https://note.com/tokyodayguide/n/nc192b7e1d47a",
+    "pass": 3
+   },
+   {
+    "quote": "Basic Information about Nakano",
+    "url": "https://note.com/tokyodayguide/n/nc192b7e1d47a",
+    "pass": 3
+   },
+   {
+    "quote": "Morning: Exploring Nakano",
+    "url": "https://note.com/tokyodayguide/n/nc192b7e1d47a",
+    "pass": 3
+   },
+   {
+    "quote": "Lunch: Enjoying Japanese Yakiniku",
+    "url": "https://note.com/tokyodayguide/n/nc192b7e1d47a",
+    "pass": 3
+   },
+   {
+    "quote": "Afternoon: Games and Entertainment",
+    "url": "https://note.com/tokyodayguide/n/nc192b7e1d47a",
+    "pass": 3
+   },
+   {
+    "quote": "Evening: Discovering Local Izakaya Bars",
+    "url": "https://note.com/tokyodayguide/n/nc192b7e1d47a",
+    "pass": 3
+   },
+   {
+    "quote": "Looking for a different side of Tokyo?",
+    "url": "https://note.com/tokyodayguide/n/nc192b7e1d47a",
+    "pass": 3
+   },
+   {
+    "quote": "What kind of player is Shuto Nakano? | 26-year-old defender. Playing for Sanfrecce Hiroshima (J.League), his path so far, and his role in the Japan national team [November 2026]｜恵比寿男子の憂鬱@マーケで恋愛を科学する",
+    "url": "https://note.com/tobe_pass/n/n95b1308eae6c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What kind of player is Shuto Nakano? | 26-year-old defender. Playing for Sanfrecce Hiroshima (J.League), his path so far, and his role in the Japan national team [November 2026]",
+    "url": "https://note.com/tobe_pass/n/n95b1308eae6c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "After reading this: You will understand everything about Shuto Nakano's journey—from a local club in Ome, Tokyo, through Kiryu Daiichi High School in Gunma and Toin University of Yokohama, to turning pro at Sanfrecce Hiroshima—and how, after being called the \"J.Leaguer closest to the national team\" for so long, he finally made his debut for Japan at age 26 in his home city of Hiroshima, as well as",
+    "url": "https://note.com/tobe_pass/n/n95b1308eae6c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Shuto Nakano is a utility player who can handle right wing-back, right full-back, and positions in a back three. He was a center-back in college, and at Hiroshima, he has utilized his driving dribbling ability and long throw-ins as a wing-back.",
+    "url": "https://note.com/tobe_pass/n/n95b1308eae6c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In September 2026, he was selected for the first Japan national team squad after the World Cup and made his international debut in a match against Venezuela at his home stadium in Hiroshima. This marks his second call-up. In this article, I have summarized Shuto Nakano's past and present in as much detail as possible.",
+    "url": "https://note.com/tobe_pass/n/n95b1308eae6c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・Shuto Nakano is a 26-year-old defender. He plays as a right wing-back, right full-back, and center-back, and plays for Sanfrecce Hiroshima in J1.",
+    "url": "https://note.com/tobe_pass/n/n95b1308eae6c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・Born in Ome City, Tokyo. After attending Kiryu Daiichi High School and Toin University of Yokohama, he made his J1 debut as a specially designated player in 2022 while still in college.",
+    "url": "https://note.com/tobe_pass/n/n95b1308eae6c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・He officially joined Hiroshima in 2023. In 2024, he recorded 5 goals and 5 assists in 38 league matches, and in 2025, he contributed to winning the Levain Cup.",
+    "url": "https://note.com/tobe_pass/n/n95b1308eae6c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "📘 Day 233 | Nakano Ward Landmark Overview - A City Culture Map of 'Knowledge and Hobbies' from Nakano Broadway to Tetsugakudo Park -｜山岡さとる",
+    "url": "https://note.com/satoru0303/n/n3593b79acfbc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "📘 Day 233 | Nakano Ward Landmark Overview - A City Culture Map of 'Knowledge and Hobbies' from Nakano Broadway to Tetsugakudo Park -",
+    "url": "https://note.com/satoru0303/n/n3593b79acfbc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "✅ Overview of Nakano Ward",
+    "url": "https://note.com/satoru0303/n/n3593b79acfbc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Approx. 15.6 km² (7th smallest in the 23 wards)",
+    "url": "https://note.com/satoru0303/n/n3593b79acfbc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A mixed-culture city of anime, manga, and idol culture combined with parks, universities, and downtown shopping streets",
+    "url": "https://note.com/satoru0303/n/n3593b79acfbc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Nakano, Arai-Yakushi, Higashi-Nakano, Nogata, Saginomiya, Ekoda, Numabukuro, etc.",
+    "url": "https://note.com/satoru0303/n/n3593b79acfbc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "🌟 Nakano Ward Landmarks (20 Representative Selections)",
+    "url": "https://note.com/satoru0303/n/n3593b79acfbc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A mecca for anime, figures, and hobby shops",
+    "url": "https://note.com/satoru0303/n/n3593b79acfbc?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "nakanoart (@nakanodrawing) / X Hello! I'm NANA, a freelance illustrator who likes to draw creepycute stuff and play video games #VisibleWomen ⭐️Patreon: patreon.com/nakanoart ⭐️Wallpapers: gumroad.com/teamronin ⭐️DBH t-shirts: designbyhumans.com/shop/Nakanoart/ ⭐️Prints: inprnt.com/gallery/nakano…",
+    "url": "https://x.com/nakanodrawing",
+    "pass": 3
+   },
+   {
+    "quote": "ナカノは4番 (@nakano_4) / X 1 12 ナカノは4番 @nakano_4 May 22, 2018 Lucky Charmes ft. Andres Sierra - Under The Stars (Rocwell S Remix) youtube.com",
+    "url": "https://x.com/nakano_4",
+    "pass": 3
+   },
+   {
+    "quote": "Koichi Nakano@Progressive! Channel (@knakano1970) / X 3年半前の動画で小選挙区制による自民党政権へのシークレットブーツの上底を解説しています。 2月選挙ではすでに26.9%の得票で議席の68%を取るという史上最悪の水増し。 今回これをさらに悪化させようと悪巧み。 Koichi Nakano@Progressive! Channel",
+    "url": "https://x.com/knakano1970",
+    "pass": 3
+   },
+   {
+    "quote": "Misaki Nakano (@misaki_mofu) / X 14 89 8K Misaki Nakano @misaki_mofu Aug 9, 2024 I am exhibiting the real-time display of the shader animation and their printed versions on paper. @dialog_asia #dialog_asia",
+    "url": "https://x.com/misaki_mofu",
+    "pass": 3
+   },
+   {
+    "quote": "Replies by なかの綾 (@Aya_Nakano) / X Nov 3, 2010 · Mr.kalheman💦 (軽 肥満😅) @Aerodyne86 Nov 12 Replying to @Aya_Nakano スゴいぞ👏👏👏👏👏 よく頑張った‼️😊 ウォーク＆ラン🏃すっかり ルーティンになってるんですね〜素晴らしい ️👍 1 2",
+    "url": "https://x.com/Aya_Nakano/with_replies",
+    "pass": 3
+   },
+   {
+    "quote": "Nakano Studio on X: \"投稿スタイルを変更する理由と、理不尽な苦情に... Aug 19, 2026 · アカウントを削除してX（旧Twitter）から完全に離れることも考えました。 ですが、ここで素敵なクリエイティブな方々と出会えましたし、自分の作品を共有できる場所でもあるので、投稿は続けていこうと思います。",
+    "url": "https://x.com/NakanoStudioX/status/2089972359986040965",
+    "pass": 3
+   },
+   {
+    "quote": "Nakano Studio on X: \"@8484ff_42 素晴らしい曲ですね！（自分の投稿... 2 days ago · @8484ff_42 素晴らしい曲ですね！（自分の投稿に感想を少し書いてみたので、よかったら見てみてください〜）",
+    "url": "https://x.com/NakanoStudioX/status/2127041881679045110",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Nakano Singapore (Pte) Ltd - LinkedIn Since our establishment in Singapore on 12 November 1975 as an overseas subsidiary of Nakano Corporation, Nakano Singapore (Pte) Ltd has been privileged to contribute to the continued growth of...",
+    "url": "https://sg.linkedin.com/company/nakano-singapore",
+    "pass": 3
+   },
+   {
+    "quote": "Mark Nakano - Torrance, California, United States ... - LinkedInRhiannon Nakano - Head of Business Tax Advisory | LinkedInPedro Nakano - Public Sector Cyber & GovTech Leader (BR ...Casa Nakano | LinkedInRyosuke Nakano - Maya | LinkedInSeiji Nakano - Intercultural Consultant, Trainer & Coach and ... Location: Torrance · 500+ connections on LinkedIn. View Mark Nakano’s profile on LinkedIn, a profess",
+    "url": "https://www.linkedin.com/in/manakano",
+    "pass": 3
+   },
+   {
+    "quote": "Rhiannon Nakano - Head of Business Tax Advisory | LinkedInPedro Nakano - Public Sector Cyber & GovTech Leader (BR ...Casa Nakano | LinkedInRyosuke Nakano - Maya | LinkedInSeiji Nakano - Intercultural Consultant, Trainer & Coach and ... View Rhiannon Nakano’s profile on LinkedIn, a professional community of 1 billion members. · Experiência: Confea - Conselho Federal de Engenharia e Agronomia · Form",
+    "url": "https://www.linkedin.com/in/rhiannon-nakano",
+    "pass": 3
+   },
+   {
+    "quote": "Pedro Nakano - Public Sector Cyber & GovTech Leader (BR ...Casa Nakano | LinkedInRyosuke Nakano - Maya | LinkedInSeiji Nakano - Intercultural Consultant, Trainer & Coach and ... · Experiência: Confea - Conselho Federal de Engenharia e Agronomia · Formação acadêmica: Instituto de Gestão e Tecnologia da Informação · Localidade: Distrito Federal · + de 500 conexões no... Casa Nakano | LinkedInのフォロワー数",
+    "url": "https://br.linkedin.com/in/pknakano",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Nakano Flavors - FacebookNakano 甜點沙龍,禮盒 | Taoyüan - FacebookNakano Knives - FacebookSumiko Nakano - FacebookSushi Nakano | Phoenix AZ - FacebookNakano Art - FacebookIn this video, I’m taking a katana apart, cleaning and ... Add red onion, NAKANO® Natural Rice Vinegar, mayonnaise, greek yogurt, fresh dill, and a squeeze of lemon. Combine, and enjoy! Nakano 甜點沙龍,禮盒 added 5 new photos. Nakano 茶會甜點｜空間",
+    "url": "https://www.facebook.com/NakanoFlavors/",
+    "pass": 3
+   },
+   {
+    "quote": "Nakano 甜點沙龍,禮盒 | Taoyüan - FacebookNakano Knives - FacebookSumiko Nakano - FacebookSushi Nakano | Phoenix AZ - FacebookNakano Art - FacebookIn this video, I’m taking a katana apart, cleaning and ... Nakano 甜點沙龍,禮盒 added 5 new photos. Nakano 茶會甜點｜空間節奏 × 設計 × 多品項搭配 果物千層、燒菓子小點、角色蛋糕、鹹食塔，每一款都 由店長親手設計、主廚親手製作。 從冷藏櫃日常到活動 外燴，甜點不只是味道，更是空間裡的節奏與儀式感。 Dec 14, 2022 · And what better way to put your Nakano knife ",
+    "url": "https://www.facebook.com/nakanosweets/",
+    "pass": 3
+   },
+   {
+    "quote": "Nakano Knives - FacebookSumiko Nakano - FacebookSushi Nakano | Phoenix AZ - FacebookNakano Art - FacebookIn this video, I’m taking a katana apart, cleaning and ... Dec 14, 2022 · And what better way to put your Nakano knife to use than to prepare this delicious Salmon Tartare 😍. Nov 20, 2026 · Grand Theft Auto VI hype has reached the Nakano household. Three superpowers, one console, and a very lit",
+    "url": "https://www.facebook.com/Nakano.Knives/",
+    "pass": 3
+   },
+   {
+    "quote": "Sumiko Nakano - Facebook Nov 20, 2026 · Grand Theft Auto VI hype has reached the Nakano household. Three superpowers, one console, and a very literal approach to freeing up space.",
+    "url": "https://www.facebook.com/sumiko.nakano.art/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://nakano.inc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nakano.inc/aboutus/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nakano.inc/aboutus/philosophy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nakano.inc/aboutus/license/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nakano.inc/aboutus/sdgs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nakano.inc/aboutus/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nakano.inc/technology/material/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nakano.inc/manufactory/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nakano.inc/activity/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nakano.inc/recruit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://nakano.inc/aboutus/images/outline.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://nakano.inc/aboutus/images/brochure.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://nakano.inc/activity/images/habataku300.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://nakano.inc/activity/images/partnership.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakamoto88.co.jp/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nakano-music.co.jp/company/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nakanoshokai.jp/corporate/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nakanoya-group.jp/company/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nakano-music.co.jp/customer/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nakano-music.co.jp/customer/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakano-lunch.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/realjapannotes/n/n48c96b6ff718",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tokyodayguide/n/nc192b7e1d47a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tobe_pass/n/n95b1308eae6c?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/satoru0303/n/n3593b79acfbc?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/nakanodrawing",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nakano_4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/knakano1970",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/misaki_mofu",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://sg.linkedin.com/company/nakano-singapore",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/manakano",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/rhiannon-nakano",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://br.linkedin.com/in/pknakano",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/NakanoFlavors/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nakanosweets/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Nakano.Knives/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sumiko.nakano.art/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Aya_Nakano/with_replies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/NakanoStudioX/status/2089972359986040965",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/NakanoStudioX/status/2127041881679045110",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "NAKANO 取扱製品 試作 小ロット",
+   "results": [
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.nakamoto88.co.jp/products",
+    "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "https://www.n-bareru.co.jp/glossarys/glossary-prototype-small-lot/",
+    "https://kouno-ss.com/small-lot/",
+    "https://nakano-fct.net/prototype/",
+    "http://nakano-laser.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NAKANO 会社概要 事業内容",
+   "results": [
+    "https://nakano-music.co.jp/company/overview/",
+    "https://nakanoshokai.jp/corporate/company/",
+    "https://nakanoya-group.jp/company/overview/",
+    "http://www.nakano-lunch.co.jp/profile/",
+    "https://nakanoya-group.jp/company/",
+    "https://nakano-co.net/company/",
+    "https://nakanoshokai.jp/corporate/business/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NAKANO お問い合わせ メール",
+   "results": [
+    "https://nakano-music.co.jp/customer/contact/",
+    "https://nakano-music.co.jp/customer/",
+    "https://www.nakano-lunch.co.jp/contact/",
+    "https://www.nakano-group.com/inquiry/",
+    "http://nakanoshoji.com/contact",
+    "http://kk-nakano.com/form/contact.htm",
+    "https://www.eco-nakano.co.jp/inquiry/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com NAKANO",
+   "results": [
+    "https://note.com/realjapannotes/n/n48c96b6ff718",
+    "https://note.com/tokyodayguide/n/nc192b7e1d47a",
+    "https://note.com/tobe_pass/n/n95b1308eae6c?hl=en",
+    "https://note.com/satoru0303/n/n3593b79acfbc?hl=en",
+    "https://note.com/luxuryvisionary",
+    "https://note.com/kansaisuper/n/n537828dd86d0?hl=en",
+    "https://note.com/tokyonative/n/nd36cd94c9aaa?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com NAKANO",
+   "results": [
+    "https://x.com/nakanodrawing",
+    "https://x.com/nakano_4",
+    "https://x.com/knakano1970",
+    "https://x.com/misaki_mofu",
+    "https://x.com/nakano_is_",
+    "https://x.com/tmtmtmx",
+    "https://x.com/NakanoDenise"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com NAKANO",
+   "results": [
+    "https://sg.linkedin.com/company/nakano-singapore",
+    "https://www.linkedin.com/in/manakano",
+    "https://www.linkedin.com/in/rhiannon-nakano",
+    "https://br.linkedin.com/in/pknakano",
+    "https://jp.linkedin.com/company/casa-nakano",
+    "https://uk.linkedin.com/in/seijinakano",
+    "https://ph.linkedin.com/in/rsnakano"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com NAKANO",
+   "results": [
+    "https://www.facebook.com/NakanoFlavors/",
+    "https://www.facebook.com/nakanosweets/",
+    "https://www.facebook.com/Nakano.Knives/",
+    "https://www.facebook.com/sumiko.nakano.art/",
+    "https://www.facebook.com/sushinakanoaz/",
+    "https://www.facebook.com/nakano.art/",
+    "https://www.facebook.com/sumiko.nakano.art/videos/in-this-video-im-taking-a-katana-apart-cleaning-and-inspecting-the-blade-renewin/1466409605592141/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NAKANO note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://shachojp.com/p/note/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/sadaaki",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NAKANO X 投稿",
+   "results": [
+    "https://x.com/Aya_Nakano/with_replies",
+    "https://x-sou.com/ja/u/NinoNakanoNSFW/2125413506023387206",
+    "https://x.com/NakanoStudioX/status/2089972359986040965",
+    "https://x.com/NakanoStudioX/status/2127041881679045110",
+    "https://x.com/NakanoStudioX/status/2104759386749194587",
+    "https://x.com/nakano_link/reposts",
+    "https://x.com/tokyo_nakano/status/2125129964483928088"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部28頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部28頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部28頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部28頁・検索9回）"
+ }
+}

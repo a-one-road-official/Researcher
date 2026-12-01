@@ -1,0 +1,612 @@
+{
+ "name": "共栄ダイカスト株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:35:58.085917+00:00",
+ "official_url": "http://kyoeidc.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "東大阪市柏田西3-9-10",
+    "url": "https://osaka-takumi-monodzukuri.com/company/104040/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "金崎 竜三",
+    "url": "https://osaka-takumi-monodzukuri.com/company/104040/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "35名",
+    "url": "https://www.ipros.com/company/detail/142398/",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "井澤金属株式会社\nオルファワークス株式会社\n株式会社栃木屋\nベッセル工業株式会社\n三菱電機株式会社\nミナト医科学株式会社\nモリト株式会社グループ (順不同・敬称略) ※自動車業界、建築業界、電機(弱電)業界、医療機器業界、アパレル関連など多数に実績あり。",
+    "url": "https://www.ipros.com/company/detail/142398/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "意外と凄いダイカスト鋳造のプロ、共栄ダイカスト株式会社 | 試作モデルから金型鋳造加工まで出来る東大阪の技術工場",
+    "url": "http://kyoeidc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作モデルから金型鋳造加工まで出来る東大阪の技術工場",
+    "url": "http://kyoeidc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "最近、削り出しによる試作加工や小ロット生産の依頼があり国内工場、ベトナム工場、2体制で受注するようにしています",
+    "url": "http://kyoeidc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作モデルから金型鋳造加工まで出来る東大阪の技術工場",
+    "url": "https://kyoeidc.com/category/companyprofile/",
+    "pass": 1
+   },
+   {
+    "quote": "最近、削り出しによる試作加工や小ロット生産の依頼があり国内工場、ベトナム工場、2体制で受注するようにしています",
+    "url": "https://kyoeidc.com/category/companyprofile/",
+    "pass": 1
+   },
+   {
+    "quote": "試作モデルから金型鋳造加工まで出来る東大阪の技術工場",
+    "url": "https://kyoeidc.com/2023/01/10/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 1
+   },
+   {
+    "quote": "最近、削り出しによる試作加工や小ロット生産の依頼があり国内工場、ベトナム工場、2体制で受注するようにしています",
+    "url": "https://kyoeidc.com/2023/01/10/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 1
+   },
+   {
+    "quote": "試作モデルから金型鋳造加工まで出来る東大阪の技術工場",
+    "url": "https://kyoeidc.com/category/companyprofile/shaving/",
+    "pass": 1
+   },
+   {
+    "quote": "最近、削り出しによる試作加工や小ロット生産の依頼があり国内工場、ベトナム工場、2体制で受注するようにしています",
+    "url": "https://kyoeidc.com/category/companyprofile/shaving/",
+    "pass": 1
+   },
+   {
+    "quote": "切削、削り出し、試作 | 意外と凄いダイカスト鋳造のプロ、共栄ダイカスト株式会社",
+    "url": "https://kyoeidc.com/2023/02/20/%E5%88%87%E5%89%8A%E5%8F%97%E8%AB%BE/",
+    "pass": 1
+   },
+   {
+    "quote": "試作モデルから金型鋳造加工まで出来る東大阪の技術工場",
+    "url": "https://kyoeidc.com/2023/02/20/%E5%88%87%E5%89%8A%E5%8F%97%E8%AB%BE/",
+    "pass": 1
+   },
+   {
+    "quote": "最近、削り出しによる試作加工や",
+    "url": "https://kyoeidc.com/2023/02/20/%E5%88%87%E5%89%8A%E5%8F%97%E8%AB%BE/",
+    "pass": 1
+   },
+   {
+    "quote": "試作モデルから金型鋳造加工まで出来る東大阪の技術工場",
+    "url": "https://kyoeidc.com/2023/01/17/%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E5%85%88/",
+    "pass": 1
+   },
+   {
+    "quote": "最近、削り出しによる試作加工や小ロット生産の依頼があり国内工場、ベトナム工場、2体制で受注するようにしています",
+    "url": "https://kyoeidc.com/2023/01/17/%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E5%85%88/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産まで、社内ラインで行うダイカスト鋳造工場です",
+    "url": "https://www.ipros.com/company/detail/142398/",
+    "pass": 3
+   },
+   {
+    "quote": "ダイカスト製品、金型、試作品、切削品、鍍金や塗装",
+    "url": "https://www.ipros.com/company/detail/142398/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "意外と凄いダイカスト鋳造のプロ、共栄ダイカスト株式会社 | 試作モデルから金型鋳造加工まで出来る東大阪の技術工場",
+    "url": "http://kyoeidc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作モデルから金型鋳造加工まで出来る東大阪の技術工場",
+    "url": "http://kyoeidc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作モデルから金型鋳造加工まで出来る東大阪の技術工場",
+    "url": "https://kyoeidc.com/category/companyprofile/",
+    "pass": 1
+   },
+   {
+    "quote": "試作モデルから金型鋳造加工まで出来る東大阪の技術工場",
+    "url": "https://kyoeidc.com/2023/01/10/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト金型及び加工治具、検査治具",
+    "url": "https://kyoeidc.com/2023/01/10/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 1
+   },
+   {
+    "quote": "試作モデルから金型鋳造加工まで出来る東大阪の技術工場",
+    "url": "https://kyoeidc.com/category/companyprofile/shaving/",
+    "pass": 1
+   },
+   {
+    "quote": "試作モデルから金型鋳造加工まで出来る東大阪の技術工場",
+    "url": "https://kyoeidc.com/2023/02/20/%E5%88%87%E5%89%8A%E5%8F%97%E8%AB%BE/",
+    "pass": 1
+   },
+   {
+    "quote": "試作モデルから金型鋳造加工まで出来る東大阪の技術工場",
+    "url": "https://kyoeidc.com/2023/01/17/%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E5%85%88/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト製品、金型、試作品、切削品、鍍金や塗装",
+    "url": "https://www.ipros.com/company/detail/142398/",
+    "pass": 3
+   },
+   {
+    "quote": "■ダイカスト金型、各種治具の企画・設計及び製作",
+    "url": "https://www.ipros.com/company/detail/142398/",
+    "pass": 3
+   },
+   {
+    "quote": "※自動車業界、建築業界、電機(弱電)業界、医療機器業界、アパレル関連など多数に実績あり",
+    "url": "https://www.ipros.com/company/detail/142398/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミ・亜鉛のダイカスト鋳造、金型の設計製作",
+    "url": "https://osaka-takumi-monodzukuri.com/company/104040/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "【会社概要】■社名共栄ダイカスト株式会社Kyoei Die Cast Inc.■所在地〒577-0835大阪府東大阪市柏田西３丁目９番１０号Tel 06(6729)5555 Fax 06(6729)3355URL メール info@kyo...",
+    "url": "http://kyoeidc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "【会社概要】■社名共栄ダイカスト株式会社Kyoei Die Cast Inc.■所在地〒577-0835大阪府東大阪市柏田西３丁目９番１０号Tel 06(6729)5555 Fax 06(6729)3355URL メール info@kyo...",
+    "url": "https://kyoeidc.com/category/companyprofile/",
+    "pass": 1
+   },
+   {
+    "quote": "【会社概要】■社名共栄ダイカスト株式会社Kyoei Die Cast Inc.■所在地〒577-0835大阪府東大阪市柏田西３丁目９番１０号Tel 06(6729)5555 Fax 06(6729)3355URL メール info@kyo...",
+    "url": "https://kyoeidc.com/2023/02/20/%E5%88%87%E5%89%8A%E5%8F%97%E8%AB%BE/",
+    "pass": 1
+   },
+   {
+    "quote": "E-MAIL info@kyoeidc.com",
+    "url": "https://kyoeidc.com/2023/01/17/%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E5%85%88/",
+    "pass": 1
+   },
+   {
+    "quote": "【会社概要】■社名共栄ダイカスト株式会社Kyoei Die Cast Inc.■所在地〒577-0835大阪府東大阪市柏田西３丁目９番１０号Tel 06(6729)5555 Fax 06(6729)3355URL メール info@kyo...",
+    "url": "https://kyoeidc.com/2023/01/17/%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E5%85%88/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "３次元CADCAM：3台",
+    "url": "https://kyoeidc.com/2023/01/10/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品・サービス(2)",
+    "url": "https://www.ipros.com/company/detail/142398/",
+    "pass": 3
+   },
+   {
+    "quote": "製品図面から携わり、色々な物作りの提案もしています",
+    "url": "https://www.ipros.com/company/detail/142398/",
+    "pass": 3
+   },
+   {
+    "quote": "ダイカスト製品、金型、試作品、切削品、鍍金や塗装",
+    "url": "https://www.ipros.com/company/detail/142398/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (2)",
+    "url": "https://www.ipros.com/company/detail/142398/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "共栄ダイカスト | 企業 情報 | イプロス — 共栄ダイカスト | 企業 情報 | イプロス 製造業向け情報検索サイト イプロスものづくり https://www.ipros.com > 建材・資材・什器メーカー",
+    "url": "https://www.ipros.com/company/detail/142398/",
+    "pass": 3
+   },
+   {
+    "quote": "共栄ダイカスト 株式 会社 - OSAKA匠企業ポータル — 共栄ダイカスト 株式 会社 - OSAKA匠企業ポータル osaka-takumi-monodzukuri.com https://osaka-takumi-monodzukuri.com > ... > 部品・部材",
+    "url": "https://osaka-takumi-monodzukuri.com/company/104040/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 ／設備概要 - 共栄ダイカスト — 会社概要 ／設備概要 - 共栄ダイカスト 共栄ダイカスト株式会社 https://kyoeidc.com > 会社概要",
+    "url": "https://kyoeidc.com/2023/01/10/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 3
+   },
+   {
+    "quote": "共栄ダイカスト 株式会社（大阪府）の 会社概要 ・役員 — 共栄ダイカスト 株式会社（大阪府）の 会社概要 ・役員 Compalyze https://compalyze.co.jp > 企業検索 > 鉄鋼・金属",
+    "url": "https://compalyze.co.jp/company/4122001001952",
+    "pass": 3
+   },
+   {
+    "quote": "共栄ダイカスト 株式 会社 - 東大阪市 — 共栄ダイカスト 株式 会社 - 東大阪市 就活ファクトリー東大阪 https://shukatsu-higashiosaka.jp > 東大阪市全域",
+    "url": "https://shukatsu-higashiosaka.jp/pickup/kyoeidc/",
+    "pass": 3
+   },
+   {
+    "quote": "問い合わせ 先 - 共栄ダイカスト — 問い合わせ 先 - 共栄ダイカスト 共栄ダイカスト株式会社 https://kyoeidc.com > 問い合わせ先",
+    "url": "https://kyoeidc.com/2023/01/17/%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E5%85%88/",
+    "pass": 3
+   },
+   {
+    "quote": "共栄ダイカスト | 企業情報 | イプロス — 共栄ダイカスト | 企業情報 | イプロス 製造業向け情報検索サイト イプロスものづくり https://www.ipros.com > 建材・資材・什器メーカー",
+    "url": "https://www.ipros.com/company/detail/142398/",
+    "pass": 3
+   },
+   {
+    "quote": "共栄ダイカスト 株式会社 - OSAKA匠企業ポータル — 共栄ダイカスト 株式会社 - OSAKA匠企業ポータル osaka-takumi-monodzukuri.com https://osaka-takumi-monodzukuri.com > ... > 部品・部材",
+    "url": "https://osaka-takumi-monodzukuri.com/company/104040/",
+    "pass": 3
+   },
+   {
+    "quote": "共栄ダイカスト 株式会社 - 東大阪市 — 共栄ダイカスト 株式会社 - 東大阪市 就活ファクトリー東大阪 https://shukatsu-higashiosaka.jp > 東大阪市全域",
+    "url": "https://shukatsu-higashiosaka.jp/pickup/kyoeidc/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "二代目達が繋ぐ先代たちの夢②「 共栄ダイカスト 編」（157） 二代目達が繋ぐ先代たちの夢②「 共栄ダイカスト 編」（157） note https://note.com > 人物・社会 > 人物・社会",
+    "url": "https://note.com/naoto_kanesaka/n/nd8d73cf89ea5",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "二代目達が繋ぐ先代たちの夢②「共栄ダイカスト編」（157）｜『あそび』と『まなび』研究所",
+    "url": "https://note.com/naoto_kanesaka/n/nd8d73cf89ea5",
+    "pass": 3
+   },
+   {
+    "quote": "二代目達が繋ぐ先代たちの夢②「共栄ダイカスト編」（157）",
+    "url": "https://note.com/naoto_kanesaka/n/nd8d73cf89ea5",
+    "pass": 3
+   },
+   {
+    "quote": "早速「共栄ダイカスト」さんに電話してみた。",
+    "url": "https://note.com/naoto_kanesaka/n/nd8d73cf89ea5",
+    "pass": 3
+   },
+   {
+    "quote": "「今からでもきていいですよ」といっていただいた。",
+    "url": "https://note.com/naoto_kanesaka/n/nd8d73cf89ea5",
+    "pass": 3
+   },
+   {
+    "quote": "共栄ダイカストさんも、今まで「ベーゴマ」について調べるために尋ねてきた人はいないようで、若干面白がっていただいたと思う。",
+    "url": "https://note.com/naoto_kanesaka/n/nd8d73cf89ea5",
+    "pass": 3
+   },
+   {
+    "quote": "前回、この辺は1人で関西バイのルーツを調べるために歩いている。",
+    "url": "https://note.com/naoto_kanesaka/n/nd8d73cf89ea5",
+    "pass": 3
+   },
+   {
+    "quote": "近隣の工場もさまざまな鋳物の業者さんが多かった。",
+    "url": "https://note.com/naoto_kanesaka/n/nd8d73cf89ea5",
+    "pass": 3
+   },
+   {
+    "quote": "アルミ合金と亜鉛合金をベースとしたダイカスト鋳造をしており、ランドセルの横のフックや",
+    "url": "https://note.com/naoto_kanesaka/n/nd8d73cf89ea5",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "共栄ダイカスト 株式会社 | Higashiosaka-shi Osaka - Facebook 共栄ダイカスト 株式会社 | Higashiosaka-shi Osaka - Facebook Facebook https://www.facebook.com > ... > 商業・工業 > 製造業",
+    "url": "https://www.facebook.com/kyoeidc/?locale=ja_JP",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://kyoeidc.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoeidc.com/category/companyprofile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoeidc.com/2023/01/10/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoeidc.com/category/companyprofile/shaving/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoeidc.com/2023/02/20/%E5%88%87%E5%89%8A%E5%8F%97%E8%AB%BE/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoeidc.com/2023/01/17/%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E5%85%88/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://kyoeidesign.co.jp/lot-production/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://webinarweek.net/ww/202607GM/company/BS_vtjdeXeq",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/kyoei-design/general/101",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/company/detail/142398/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://osaka-takumi-monodzukuri.com/company/104040/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/company/detail/142398/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://osaka-takumi-monodzukuri.com/company/104040/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/naoto_kanesaka/n/nd8d73cf89ea5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/kyoeidc/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/naoto_kanesaka/n/nd8d73cf89ea5",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "共栄ダイカスト 取扱製品 試作 小ロット",
+   "results": [
+    "https://kyoeidesign.co.jp/lot-production/",
+    "https://webinarweek.net/ww/202607GM/company/BS_vtjdeXeq",
+    "https://www.atengineer.com/pr/kyoei-design/general/101",
+    "https://nac777.com/weblog/605/",
+    "https://mono.ipros.com/cg2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E7%94%9F%E7%94%A3/",
+    "https://kyoeidc.com/2023/02/20/%E5%88%87%E5%89%8A%E5%8F%97%E8%AB%BE/",
+    "https://www.ai-suzuki.co.jp/prototype.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://www.taiyoparts.co.jp/diecast-navi/column/708.html",
+    "https://kyoeidc.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "共栄ダイカスト 会社概要 事業内容",
+   "results": [
+    "https://www.ipros.com/company/detail/142398/",
+    "https://osaka-takumi-monodzukuri.com/company/104040/",
+    "https://kyoeidc.com/2023/01/10/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "https://compalyze.co.jp/company/4122001001952",
+    "https://shukatsu-higashiosaka.jp/pickup/kyoeidc/",
+    "https://www.buffett-code.com/company/0f8rtic78a/",
+    "https://smepprd-kansai-meti-gov.note.jp/n/nd74895051d4a",
+    "https://kyowa-dc.com/company",
+    "https://kyoeidc.exblog.jp/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "共栄ダイカスト お問い合わせ メール",
+   "results": [
+    "https://kyoeidc.com/2023/01/17/%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E5%85%88/",
+    "https://www.ipros.com/company/detail/142398/",
+    "https://osaka-takumi-monodzukuri.com/company/104040/",
+    "https://shukatsu-higashiosaka.jp/pickup/kyoeidc/",
+    "https://kyowa-dc.com/contact",
+    "https://www.kyouei-seisakusyo.com/contact",
+    "https://kyoei-dc.com/",
+    "https://www.janome.co.jp/diecast/inquiry/default.aspx",
+    "https://compalyze.co.jp/company/4122001001952",
+    "https://kyoeidc.com/2023/01/17/問い合わせ先/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 共栄ダイカスト",
+   "results": [
+    "https://note.com/naoto_kanesaka/n/nd8d73cf89ea5",
+    "https://note.com/naoto_kanesaka/m/m39f0e4822fee/archive/2025-07",
+    "https://note.com/naoto_kanesaka/m/m39f0e4822fee/hashtag/%E9%96%A2%E8%A5%BF",
+    "https://note.com/naoto_kanesaka/n/naa2a09a67cef",
+    "https://note.com/kurabelance/n/n6e26919602f3",
+    "https://note.com/mobio_osaka/n/n9278d2c81bd7",
+    "https://note.com/risa_italy/n/n54f5e213b87a",
+    "https://note.com/tag/CAE%E8%A7%A3%E6%9E%90",
+    "https://note.com/kkc_jinzai/n/nf3f371735160",
+    "https://note.com/kyoei_casket"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com 共栄ダイカスト",
+   "results": [
+    "https://x.com/hashtag/jdec?lang=bg",
+    "https://x.com/DISPLAYKYOEI",
+    "https://x.com/hashtag/%E3%83%86%E3%82%AF%E3%83%8E%E3%83%A1%E3%83%83%E3%82%BB%E6%9D%B1%E5%A4%A7%E9%98%AA",
+    "https://x.com/wildpippo",
+    "https://x.com/EMIDASmag_WEB",
+    "https://x.com/yonemituayako/all",
+    "https://x.com/yonemituayako",
+    "https://x.com/yonemituayako/status/2117841004309131703/video/1",
+    "https://x.com/wildpippo/status/2117908598420627697",
+    "https://x.com/Kyoei_gokin"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:linkedin.com 共栄ダイカスト",
+   "results": [
+    "https://jp.linkedin.com/in/%E5%8D%93%E5%85%89-%E6%AD%A6%E8%97%A4-a1bb861bb",
+    "https://jp.linkedin.com/in/%E6%98%8C%E7%B4%80-%E5%B1%B1%E5%8F%A3-50b06215b",
+    "https://jp.linkedin.com/in/%E5%85%8B%E5%88%A9-%E5%AE%89%E8%97%A4-428470381"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 3
+  },
+  {
+   "query": "site:facebook.com 共栄ダイカスト",
+   "results": [
+    "https://www.facebook.com/kyoeidc/?locale=ja_JP",
+    "https://www.facebook.com/OtakaFactory/videos/1202839624662747/",
+    "https://www.facebook.com/hikari.pla/posts/%E4%BB%8A%E5%B9%B4%E3%81%AF%E6%8A%80%E8%83%BD%E8%A9%A6%E9%A8%93%E3%81%AB%E5%90%88%E6%A0%BC%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E5%90%88%E6%A0%BC%E3%81%AE%E6%84%9F%E6%83%B3%E5%8D%83%E8%91%89%E7%9C%8C%E3%81%AF%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E6%8A%80%E8%83%BD%E8%A9%A6%E9%A8%93%E3%81%AB%E6%B3%A8%E5%8A%9B%E3%81%97%E3%81%A6%E3%81%84%E3%81%AA%E3%81%84%E5%AD%A6%E7%A7%91%E8%A9%A6%E9%A8%93%E3%81%AE%E9%9B%A3%E6%98%93%E5%BA%A6%E3%81%AF%E6%9C%AC%E5%BD%93%E3%81%AB%E5%9F%BA%E7%A4%8E%E3%83%AC%E3%83%99%E3%83%AB%E3%81%A7%E6%98%93%E3%81%97%E3%81%8B%E3%81%A3%E3%81%9F%E5%AE%9F%E6%8A%80%E8%A9%A6%E9%A8%93%E3%81%AF%E7%8F%BE%E5%A0%B4%E3%81%A8%E6%A4%9C%E5%AE%9A%E3%81%AE%E3%82%AE%E3%83%A3%E3%83%83%E3%83%97%E3%81%AB/1210429769025728/",
+    "https://www.facebook.com/naoto.kanesaka/posts/%E4%BA%8C%E4%BB%A3%E7%9B%AE%E9%81%94%E3%81%8C%E7%B9%8B%E3%81%90%E5%85%88%E4%BB%A3%E3%81%9F%E3%81%A1%E3%81%AE%E5%A4%A21%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E7%B7%A8-%E7%A7%81%E3%81%8C1%E7%95%AA%E5%88%9D%E3%82%81%E3%81%AB%E3%83%99%E3%83%BC%E3%82%B4%E3%83%9E%E3%81%AB%E3%81%A7%E3%81%82%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%AF-2000%E5%B9%B4%E9%87%8E%E5%A4%96%E6%B4%BB%E5%8B%95%E3%83%9C%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E3%81%A7%E8%A8%AA%E3%82%8C%E3%81%9F-%E8%A5%BF%E5%AE%AE%E6%88%8E%E3%81%AE%E8%8C%B6%E5%BA%97%E3%81%A7%E3%81%82%E3%81%A3%E3%81%9F-%E3%81%9D%E3%81%AE%E6%99%82%E3%81%AB%E8%B3%BC%E5%85%A5/25269427482647356/",
+    "https://www.facebook.com/100064105922450/posts/%E9%80%B1%E9%96%93%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%82%A2%E3%81%8B%E3%82%89%E5%8F%96%E6%9D%90%E3%82%92%E5%8F%97%E3%81%91%E6%98%A8%E6%97%A5%E8%A8%98%E4%BA%8B%E3%81%8C%E6%8E%B2%E8%BC%89%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E3%81%93%E3%81%AE%E3%82%B5%E3%82%A4%E3%83%88%E3%81%AF%E5%83%8D%E3%81%8F%E7%94%B7%E3%81%8C%E7%BC%B6%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E7%89%87%E6%89%8B%E3%81%AB%E8%AA%AD%E3%82%80%E3%82%B9%E3%83%9E%E3%83%9B%E3%83%9E%E3%82%AC%E3%82%B8%E3%83%B3%E3%81%A0%E3%81%A8%E3%81%AE%E3%81%93%E3%81%A8%E3%81%A7%E3%81%9D%E3%81%AE%E4%B8%AD%E3%81%AE%E3%83%8B%E3%83%83%E3%83%9D%E3%83%B3%E3%81%AE%E3%83%9B%E3%83%9E%E3%83%AC%E3%83%A2%E3%83%8E%E3%81%A8%E3%81%84%E3%81%86%E9%80%A3%E8%BC%89%E8%A8%98%E4%BA%8B/1000692003327384/",
+    "https://www.facebook.com/100063712773915/posts/4485269524893662/",
+    "https://www.facebook.com/displaykyoei/?locale=ja_JP",
+    "https://www.facebook.com/TakedaClinic/posts/%E5%B8%B8%E5%8B%A4%E9%9D%9E%E5%B8%B8%E5%8B%A4%E3%81%AE%E7%9C%8B%E8%AD%B7%E5%B8%AB%E3%81%95%E3%82%93%E5%8B%9F%E9%9B%86%E4%B8%AD%E3%81%A7%E3%81%99%E3%81%94%E9%80%A3%E7%B5%A1%E4%B8%8B%E3%81%95%E3%81%84infotakeda-clinicjp0463-96-1024/4235656896458788/",
+    "https://www.facebook.com/chiyononnon/posts/%EF%B8%8F%E4%B9%85%E4%BF%9D%E5%AD%90%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E3%82%86%E3%81%A3%E3%81%8D%E3%83%BC%E5%90%9B%E3%81%AE%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%EF%B8%8F%E3%83%AC%E3%83%88%E3%83%AD%E5%8F%AF%E6%84%9B%E3%81%84line%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%EF%B8%8F%E6%B0%97%E3%81%AB%E5%85%A5%E3%81%A3%E3%81%A6%E3%81%8F%E3%82%8C%E3%81%9F%E3%82%89%E8%B2%B7%E3%81%A3%E3%81%A6%E3%81%8F%E3%83%BC%E3%81%A0%E3%81%95%E3%81%84%E4%B9%85%E4%BF%9D%E5%AD%90%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E3%82%86%E3%81%A3%E3%81%8D%E3%83%BC%E5%90%9B%E3%81%AE%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97-love%E3%81%A1%E3%82%83/1390856586361891/",
+    "https://www.facebook.com/kyoeidc/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "共栄ダイカスト note 社長",
+   "results": [
+    "https://note.com/naoto_kanesaka/n/nd8d73cf89ea5",
+    "https://smepprd-kansai-meti-gov.note.jp/n/nd74895051d4a",
+    "https://shukatsu-higashiosaka.jp/pickup/kyoeidc/",
+    "https://www.ipros.com/company/detail/142398/",
+    "https://kyoeidc.com/",
+    "https://osaka-takumi-monodzukuri.com/company/104040/",
+    "https://kyoeidc.exblog.jp/",
+    "https://note.com/naoto_kanesaka/m/m39f0e4822fee/archive/2025-07",
+    "https://note.com/kyoei_casket/m/m6e72db7f6cdf",
+    "https://www.kyoei-casket.co.jp/blog/note/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "共栄ダイカスト X 投稿",
+   "results": [
+    "https://kyoeidc.com/",
+    "https://kyoeidc.exblog.jp/",
+    "https://osaka-takumi-monodzukuri.com/company/104040/",
+    "https://smepprd-kansai-meti-gov.note.jp/n/nd74895051d4a",
+    "https://www.ipros.com/company/detail/142398/",
+    "https://www.youtube.com/watch?v=J6zVuFT6LQA",
+    "https://shukatsu-higashiosaka.jp/pickup/kyoeidc/",
+    "https://x.com/sankyo_die",
+    "https://kyoeidc.com/2023/01/06/hello-world/",
+    "https://kyoeidc.exblog.jp/page/2/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部10頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部10頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部10頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部10頁・検索9回）"
+ }
+}

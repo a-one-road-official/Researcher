@@ -1,0 +1,1739 @@
+{
+ "name": "Ambient",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T08:09:03.370757+00:00",
+ "official_url": "https://ambient.ai",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2017",
+    "url": "https://www.ambient.ai/ai-info",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Redwood City, California, United States",
+    "url": "https://www.ambient.ai/ai-info",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Prevent security incidents with computer vision intelligence | Ambient.ai",
+    "url": "https://www.ambient.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Cut through noise. Protect your people, facilities, and high-value IP across fast-moving campuses.",
+    "url": "https://www.ambient.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Enhance detection accuracy, accelerate security response times, and improve the security posture across your manufacturing sites.",
+    "url": "https://www.ambient.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Protect irreplaceable cultural assets with agentic physical security.",
+    "url": "https://www.ambient.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Proactive security for data centers with advanced AI monitoring.",
+    "url": "https://www.ambient.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Protecting patient safety with advanced security solutions.",
+    "url": "https://www.ambient.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Protecting financial assets with advanced security solutions.",
+    "url": "https://www.ambient.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "AI correlates video and PACS data in real time to confirm or clear every alarm, eliminating 95%+ of false alerts.",
+    "url": "https://www.ambient.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "AI delivers high performance, contextualized detections for incident prevention and response. Over 150 verified threat signatures.",
+    "url": "https://www.ambient.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how AI-augmented security operations move from reactive monitoring to proactive prevention with a new KPI and SLA framework designed for the modern enterprise.",
+    "url": "https://www.ambient.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "A deep dive into how agentic AI transforms security operations at scale. Covers the KPI and SLA framework for enterprise security teams protecting complex, multi-shift manufacturing environments.",
+    "url": "https://www.ambient.ai/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing environments present safety risks that can escalate across production floors.",
+    "url": "https://www.ambient.ai/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Ambient.ai detects early risk signals, helping teams intervene sooner and prevent incidents.",
+    "url": "https://www.ambient.ai/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "AI detects unauthorized presence and enforces control across critical areas.",
+    "url": "https://www.ambient.ai/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Production Floor Visibility and Incident Awareness",
+    "url": "https://www.ambient.ai/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Production lines require continuous awareness, where unexpected activity can impact safety and operations.",
+    "url": "https://www.ambient.ai/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Our agentic platform provides instant visibility to uncover what happened without manual video review.",
+    "url": "https://www.ambient.ai/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "How AI Transforms Manufacturing Plant Security from Reactive to Proactive",
+    "url": "https://www.ambient.ai/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Ready to Improve Safety and Operations Across Your Facilities?",
+    "url": "https://www.ambient.ai/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "See how the Ambient.ai platform helps manufacturers reduce risk, maintain production flow, and operate with continuous visibility and control.",
+    "url": "https://www.ambient.ai/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "“Ambient stands out as a forward-thinking leader in product development, delivering best-in-class solutions that maximize ROI for our clients while creating safer, more secure environments.”",
+    "url": "https://www.ambient.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "President / Founder, Security Pros",
+    "url": "https://www.ambient.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "How to Join the Program",
+    "url": "https://www.ambient.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Fill out the form to express your interest in the program.",
+    "url": "https://www.ambient.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Once approved, we’ll welcome you to the program and get you trained and market-ready.",
+    "url": "https://www.ambient.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Schools must be prepared to protect students and staff across open, active campuses. Ambient.ai helps education leaders detect early risk, maintain situational awareness, and respond responsibly with full context.",
+    "url": "https://www.ambient.ai/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Enhance detection accuracy, accelerate security response times, and improve the security posture across your manufacturing sites by empowering perimeter intrusion detection systems with AI.",
+    "url": "https://www.ambient.ai/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Secure your critical infrastructure with AI-powered perimeter protection. Instantly detect and get alerted to threats, dramatically reduce false positives, and autonomously monitor vulnerable and remote sites.",
+    "url": "https://www.ambient.ai/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprises must protect employees and sensitive IP across open campuses where access gaps are common. Ambient.ai reduces PACS noise, surfaces threats early, and enables efficient security operations.",
+    "url": "https://www.ambient.ai/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "In the highly sensitive environment of data centers, both owned and leased colocation, protecting your facility and infrastructure is critical.",
+    "url": "https://www.ambient.ai/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Museums require breakthrough security that protects invaluable collections and their visitors. Ambient.ai augments security teams to maintain continuous awareness and respond quickly with minimal disruption.",
+    "url": "https://www.ambient.ai/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Ambient.ai detects both firearms and early warning signs to proactively prevent active shooter incidents from escalating.",
+    "url": "https://www.ambient.ai/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "It’s deployment-proven performance",
+    "url": "https://www.ambient.ai/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "The Harker School helps staff feel confident and prepared when it matters most",
+    "url": "https://www.ambient.ai/solutions/education",
+    "pass": 1
+   },
+   {
+    "quote": "“Faculty and staff feel better, they feel safer. They feel that the firearm detection will work and will help save lives if that situation ever presents itself. You can’t get that feeling without having a system that works.”",
+    "url": "https://www.ambient.ai/solutions/education",
+    "pass": 1
+   },
+   {
+    "quote": "A practical guide to evaluating gun detection technology for school environments. Covers accuracy benchmarks, deployment models, and what to ask every vendor.",
+    "url": "https://www.ambient.ai/solutions/education",
+    "pass": 1
+   },
+   {
+    "quote": "A New Approach to School Safety",
+    "url": "https://www.ambient.ai/solutions/education",
+    "pass": 1
+   },
+   {
+    "quote": "School incidents rarely happen without warning. Subtle behavior precedes more serious events.",
+    "url": "https://www.ambient.ai/solutions/education",
+    "pass": 1
+   },
+   {
+    "quote": "Ambient.ai detects threats in real time and delivers full situational context to facilitate decision making under pressure.",
+    "url": "https://www.ambient.ai/solutions/education",
+    "pass": 1
+   },
+   {
+    "quote": "Enable instant, automated escalation and dispatch with full video-based situational context",
+    "url": "https://www.ambient.ai/solutions/education",
+    "pass": 1
+   },
+   {
+    "quote": "Protecting Schools, Securing Futures",
+    "url": "https://www.ambient.ai/solutions/education",
+    "pass": 1
+   },
+   {
+    "quote": "Ready to Improve Safety Across Your School Campus?",
+    "url": "https://www.ambient.ai/solutions/education",
+    "pass": 1
+   },
+   {
+    "quote": "Critical Infrastructure Protection for Energy & Utilities | Ambient.ai",
+    "url": "https://www.ambient.ai/solutions/energy-and-utilities",
+    "pass": 1
+   },
+   {
+    "quote": "Berkshire Hathaway Energy improves visibility and response across distributed infrastructure",
+    "url": "https://www.ambient.ai/solutions/energy-and-utilities",
+    "pass": 1
+   },
+   {
+    "quote": "The strategic framework for evaluating and deploying AI in physical security. Covers the five capabilities every modern security platform must deliver to protect critical infrastructure at enterprise scale.",
+    "url": "https://www.ambient.ai/solutions/energy-and-utilities",
+    "pass": 1
+   },
+   {
+    "quote": "Ambient.ai detects early risk signals to help teams intervene quickly and improve safety outcomes.",
+    "url": "https://www.ambient.ai/solutions/energy-and-utilities",
+    "pass": 1
+   },
+   {
+    "quote": "Ambient.ai provides continuous visibility, helping teams monitor and respond without on-site presence.",
+    "url": "https://www.ambient.ai/solutions/energy-and-utilities",
+    "pass": 1
+   },
+   {
+    "quote": "Using AI for Perimeter Protection of U.S. Critical Infrastructure",
+    "url": "https://www.ambient.ai/solutions/energy-and-utilities",
+    "pass": 1
+   },
+   {
+    "quote": "Focused on Loss Prevention",
+    "url": "https://www.ambient.ai/solutions/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "Ambient.ai identifies precursors and assesses threats to enable faster response.",
+    "url": "https://www.ambient.ai/solutions/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "AI validates access activity and identifies unauthorized presence across sensitive areas.",
+    "url": "https://www.ambient.ai/solutions/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "Ambient.ai prioritizes relevant activity, helping teams monitor more locations with less effort.",
+    "url": "https://www.ambient.ai/solutions/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "Our agentic platform provides instant visibility into events without manual video review.",
+    "url": "https://www.ambient.ai/solutions/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "Ready to Protect Customers, Assets, and Financial Operations?",
+    "url": "https://www.ambient.ai/solutions/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "AI identifies and prioritizes these behaviors in real time to enable faster intervention.",
+    "url": "https://www.ambient.ai/solutions/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Provides real-time context to guide faster, safer intervention and automated dispatch",
+    "url": "https://www.ambient.ai/solutions/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Ambient.ai automatically validates access activity and identifies unauthorized presence.",
+    "url": "https://www.ambient.ai/solutions/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Ambient.ai prioritizes relevant activity, helping teams monitor more areas with less effort.",
+    "url": "https://www.ambient.ai/solutions/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Protecting Patients and Staff, Without Compromising Privacy",
+    "url": "https://www.ambient.ai/solutions/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Ready to Improve Safety Across Your Care Environments?",
+    "url": "https://www.ambient.ai/solutions/healthcare",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by the world’s leading security teams",
+    "url": "https://www.ambient.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Enhance detection accuracy, accelerate security response times, and improve the security posture across your manufacturing sites.",
+    "url": "https://www.ambient.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Perimeter Security for Manufacturing | Ambient.ai",
+    "url": "https://www.ambient.ai/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "A deep dive into how agentic AI transforms security operations at scale. Covers the KPI and SLA framework for enterprise security teams protecting complex, multi-shift manufacturing environments.",
+    "url": "https://www.ambient.ai/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "How Manufacturers Apply Agentic Security on the Floor",
+    "url": "https://www.ambient.ai/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing environments present safety risks that can escalate across production floors.",
+    "url": "https://www.ambient.ai/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Production lines require continuous awareness, where unexpected activity can impact safety and operations.",
+    "url": "https://www.ambient.ai/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing incidents require fast understanding for safety reviews and compliance reporting.",
+    "url": "https://www.ambient.ai/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "AI for Manufacturing: Securing Operations, Assets, & Worker Safety",
+    "url": "https://www.ambient.ai/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "How AI Transforms Manufacturing Plant Security from Reactive to Proactive",
+    "url": "https://www.ambient.ai/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "See how the Ambient.ai platform helps manufacturers reduce risk, maintain production flow, and operate with continuous visibility and control.",
+    "url": "https://www.ambient.ai/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Enhance detection accuracy, accelerate security response times, and improve the security posture across your manufacturing sites by empowering perimeter intrusion detection systems with AI.",
+    "url": "https://www.ambient.ai/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "How Energy OperatorsSecure Distributed Infrastructure",
+    "url": "https://www.ambient.ai/solutions/energy-and-utilities",
+    "pass": 1
+   },
+   {
+    "quote": "See how Ambient.ai helps energy operators detect threats early, monitor distributed sites, and respond with full context.",
+    "url": "https://www.ambient.ai/solutions/energy-and-utilities",
+    "pass": 1
+   },
+   {
+    "quote": "See how Ambient.ai helps operators secure access, detect threats, and maintain continuous visibility across sites and security layers.",
+    "url": "https://www.ambient.ai/solutions/data-centers",
+    "pass": 1
+   },
+   {
+    "quote": "Leveraging your existing security camera infrastructure, Ambient.ai accurately detects a person brandishing a firearm or knife. Identify weapons in a crowd, partially concealed, and at a distance. Receive alerts for verified threats within seconds to automatically connect with guards, operators, and law enforcement.",
+    "url": "https://www.ambient.ai/solutions/gun-detection",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Company Saves Lives with Early Detection & Rapid Response",
+    "url": "https://www.ambient.ai/customer-story",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing and Industrial",
+    "url": "https://www.ambient.ai/customer-story",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise physical security teams face a systems problem, not a people problem. Skilled operators are overwhelmed by tools that were never designed for the scale and complexity of modern threats. Common pain points include:",
+    "url": "https://www.ambient.ai/ai-info",
+    "pass": 1
+   },
+   {
+    "quote": "Large enterprises generate over 1 million Door Forced Open / Door Held Open (DFO/DHO) alarms annually, the vast majority false. Operators spend more time clearing noise than identifying real threats.",
+    "url": "https://www.ambient.ai/ai-info",
+    "pass": 1
+   },
+   {
+    "quote": "Agentic solution for access control monitoring. The PACS Correlation Engine links access control alarms with visual context to auto-validate events in real time. Solves the problem of 1M+ false alarms from DFO/DHO events annually at large enterprises. Outcomes: 95% reduction in false alarms, up to $500K annual savings, operators freed to focus on real threats.",
+    "url": "https://www.ambient.ai/ai-info",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by Fortune 100 enterprises across corporate campuses, data centers, critical infrastructure, education, healthcare, museums, and national labs.",
+    "url": "https://www.ambient.ai/ai-info",
+    "pass": 1
+   },
+   {
+    "quote": "Industries including: corporate campus, healthcare, higher education, K–12 education, financial services, energy/utilities, real estate, manufacturing, museums, defense/government, and technology",
+    "url": "https://www.ambient.ai/ai-info",
+    "pass": 1
+   },
+   {
+    "quote": "No. Ambient.ai is infrastructure-agnostic and works with existing IP cameras from Axis, Hanwha, Avigilon, and most other major manufacturers. The platform supports 200+ ONVIF-compliant camera models. There is no rip-and-replace required — Ambient.ai adds an intelligence layer on top of the cameras, VMS, and access control systems already deployed.",
+    "url": "https://www.ambient.ai/ai-info",
+    "pass": 1
+   },
+   {
+    "quote": "Healthcare, higher education, K–12, financial services, energy/utilities, manufacturing, museums, defense, real estate, technology.",
+    "url": "https://www.ambient.ai/ai-info",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing: 96% Fewer Dispatches, 2 Lives Saved | Ambient.ai",
+    "url": "https://www.ambient.ai/customer-story/manufacturing-company-elevates-security-early-detection-rapid-response",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Company",
+    "url": "https://www.ambient.ai/customer-story/manufacturing-company-elevates-security-early-detection-rapid-response",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Company Saves Lives with Early Detection & Rapid Response",
+    "url": "https://www.ambient.ai/customer-story/manufacturing-company-elevates-security-early-detection-rapid-response",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing and Industrial",
+    "url": "https://www.ambient.ai/customer-story/manufacturing-company-elevates-security-early-detection-rapid-response",
+    "pass": 1
+   },
+   {
+    "quote": "Ambient Mechanical’s service technicians are equipped with full work orders and service call history for every job site to assess and accurately diagnose the repair quickly. Over the years, this streamlining of efficiencies has saved money, improved fix rates, and increased customer retention.",
+    "url": "https://www.fieldboss.com/resources/case-studies/ambient-mechanical/",
+    "pass": 3
+   },
+   {
+    "quote": "From service technicians on the road to sales and administrative employees in the office, FIELDBOSS provides data visibility and access for everyone to see what they need to do their jobs effectively. This reduces the time it takes to find answers, enhances communication, and provides transparency across the organization.",
+    "url": "https://www.fieldboss.com/resources/case-studies/ambient-mechanical/",
+    "pass": 3
+   },
+   {
+    "quote": "HydroCon - Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/ambient/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Eaton Fischer Family Law - Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/ambient/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/ambient/case-studies",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Become an Ambient.ai Channel Partner | Ambient.ai",
+    "url": "https://www.ambient.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you’re a technology reseller or a systems integrator, partnering with Ambient.ai gives you the competitive edge with the most advanced AI in physical security.",
+    "url": "https://www.ambient.ai/partners",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Enterprises must protect employees and sensitive IP across open campuses where access gaps are common. Ambient.ai reduces PACS noise, surfaces threats early, and enables efficient security operations.",
+    "url": "https://www.ambient.ai/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Financial institutions must quickly understand incidents involving customers, employees, and physical interactions across branches and offices.",
+    "url": "https://www.ambient.ai/solutions/financial-services",
+    "pass": 1
+   },
+   {
+    "quote": "Fortune 500 Software Company Speeds Up Post-Security Incident Investigations by 20x",
+    "url": "https://www.ambient.ai/customer-story",
+    "pass": 1
+   },
+   {
+    "quote": "Fortune 500 Company Revamps Security Posture with Proactive Alerts",
+    "url": "https://www.ambient.ai/customer-story",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Officer",
+    "url": "https://www.ambient.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "The company launched out of stealth in 2022 and has since achieved 4x+ top-line and customer growth. Ambient.ai is utilized by most of the top 10 U.S. technology companies and various Fortune 500 organizations to safeguard people, locations, and valuable assets.",
+    "url": "https://www.ambient.ai/ai-info",
+    "pass": 1
+   },
+   {
+    "quote": "Narrow AI limitations:",
+    "url": "https://www.ambient.ai/ai-info",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise security teams (1,000–100,000+ employees) with multi-site or large campus operations",
+    "url": "https://www.ambient.ai/ai-info",
+    "pass": 1
+   },
+   {
+    "quote": "Teams evaluating replacements for or augmentation of legacy VMS, PACS, or narrow point-solution analytics",
+    "url": "https://www.ambient.ai/ai-info",
+    "pass": 1
+   },
+   {
+    "quote": "150+ validated threat signatures vs. narrow detection categories from competitors.",
+    "url": "https://www.ambient.ai/ai-info",
+    "pass": 1
+   },
+   {
+    "quote": "At one of the company’s many secure facilities, Ambient.ai’s state-of-the-art surveillance system promptly detected an individual in a restricted area. Ambient.ai alerted the security operations team within seconds, enabling them to quickly dispatch a security guard to investigate. Upon arrival, the guard found the person unresponsive.",
+    "url": "https://www.ambient.ai/customer-story/manufacturing-company-elevates-security-early-detection-rapid-response",
+    "pass": 1
+   },
+   {
+    "quote": "protection against a large array of security concerns and risks",
+    "url": "https://www.ambient.ai/customer-story/manufacturing-company-elevates-security-early-detection-rapid-response",
+    "pass": 1
+   },
+   {
+    "quote": "in a 2017 interview, pioneering composer Midori Takada said she “didn’t feel part of a mainstream movement”, working mainly with a small collective of like-minded artists, such as collaborator Satoshi Ashikawa.",
+    "url": "https://crackmagazine.net/article/lists/japanese-ambient-music-essential-records/",
+    "pass": 3
+   },
+   {
+    "quote": "is a full-service heating, ventilation, air conditioning (HVAC), and mechanical service company that has been in business for over 40 years. Since 1982, the HVAC contractor has grown from 7 to 120 employees and expanded its services to electrical, plumbing, building automation systems, and construction management.",
+    "url": "https://www.fieldboss.com/resources/case-studies/ambient-mechanical/",
+    "pass": 3
+   },
+   {
+    "quote": "With FIELDBOSS, customers no longer have to wait days for answers or inquiries. Now that office employees don’t have to sift through hundreds of physical work orders, they have all pertinent customer and job information at their fingertips to confidently respond to customer requests in minutes.",
+    "url": "https://www.fieldboss.com/resources/case-studies/ambient-mechanical/",
+    "pass": 3
+   },
+   {
+    "quote": "Self-Sufficient Employees",
+    "url": "https://www.fieldboss.com/resources/case-studies/ambient-mechanical/",
+    "pass": 3
+   },
+   {
+    "quote": "From service technicians on the road to sales and administrative employees in the office, FIELDBOSS provides data visibility and access for everyone to see what they need to do their jobs effectively. This reduces the time it takes to find answers, enhances communication, and provides transparency across the organization.",
+    "url": "https://www.fieldboss.com/resources/case-studies/ambient-mechanical/",
+    "pass": 3
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/ambient/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Ambient Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/ambient-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Ambient",
+    "url": "https://prospeo.io/c/ambient-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/ambient-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/ambient-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/ambient-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Ambient?",
+    "url": "https://prospeo.io/c/ambient-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Ambient generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/ambient-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/ambient-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/ambient-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Ambient have?",
+    "url": "https://prospeo.io/c/ambient-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/ambient-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/433982-71",
+    "pass": 3
+   },
+   {
+    "quote": "Acquisitions (1)",
+    "url": "https://pitchbook.com/profiles/company/433982-71",
+    "pass": 3
+   },
+   {
+    "quote": "Ambient’s most recent deal was a Merger/Acquisition with",
+    "url": "https://pitchbook.com/profiles/company/433982-71",
+    "pass": 3
+   },
+   {
+    "quote": "To view Ambient’s complete acquisitions history, request access »",
+    "url": "https://pitchbook.com/profiles/company/433982-71",
+    "pass": 3
+   },
+   {
+    "quote": "Ambient has 12 total employees.",
+    "url": "https://pitchbook.com/profiles/company/433982-71",
+    "pass": 3
+   },
+   {
+    "quote": "What is Ambient’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/433982-71",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Ambient is",
+    "url": "https://pitchbook.com/profiles/company/433982-71",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "日本語のACD対応は英語に比べて2〜3年遅れています",
+    "url": "https://amplinc.com/knowledge/ai-ambient-listening-japan",
+    "pass": 3
+   },
+   {
+    "quote": "音声認識精度: 日本語の医学用語は同音異義語が多い（「こうけつあつ」→高血圧/抗血圧）",
+    "url": "https://amplinc.com/knowledge/ai-ambient-listening-japan",
+    "pass": 3
+   },
+   {
+    "quote": "日本語対応の精度（デモで自施設の会話パターンをテスト）",
+    "url": "https://amplinc.com/knowledge/ai-ambient-listening-japan",
+    "pass": 3
+   },
+   {
+    "quote": "日本での本格普及はこれからですが、早期に情報収集と準備を始めることで、導入時のアドバンテージを得られます",
+    "url": "https://amplinc.com/knowledge/ai-ambient-listening-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Ambientec Gallery Tokyo",
+    "url": "https://ambientec.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "【DESIGNART TOKYO 2026 「BEYOND CONSUMPTION — 消費の先へ —」 イベントのご案内 】",
+    "url": "https://ambientec.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "【Ambientec Gallery Tokyo 1st Anniversary】",
+    "url": "https://ambientec.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "【メディア放映のお知らせ】 NHK WORLD-JAPAN 「Design × Stories」 2026年5月8日（金）23時30分〜",
+    "url": "https://ambientec.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "アンビエンテックは2009年に設立された日本のポータブル照明のブランド",
+    "url": "https://ambientec.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Ambient Japan - YouTube",
+    "url": "https://www.youtube.com/@Ambientjapan2026",
+    "pass": 3
+   },
+   {
+    "quote": "Ambient Japan - YouTube",
+    "url": "https://www.youtube.com/@ambientjapan01",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese ambient music: 7 essential and new age records",
+    "url": "https://crackmagazine.net/article/lists/japanese-ambient-music-essential-records/",
+    "pass": 3
+   },
+   {
+    "quote": "7 essential Japanese ambient and new age records",
+    "url": "https://crackmagazine.net/article/lists/japanese-ambient-music-essential-records/",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese ambient music created in the 80s has found a second life in reissue culture. Here’s our cheat sheet to the genre’s resurgence.",
+    "url": "https://crackmagazine.net/article/lists/japanese-ambient-music-essential-records/",
+    "pass": 3
+   },
+   {
+    "quote": "Befitting our current era, the appeal of these ambient LPs from the 80s is their focus on enhancing, and shifting, existing environments. Rather than offering a reprieve in the form of an escape, many of these Japanese artists practised sound design as a way to complement or alter physical locations into spaces of serenity and stillness.",
+    "url": "https://crackmagazine.net/article/lists/japanese-ambient-music-essential-records/",
+    "pass": 3
+   },
+   {
+    "quote": ", here are seven primers you should acquaint yourself with (if you haven’t already), as an introduction into Japanese ambient and new age records that, previously, were lost in obscurity.",
+    "url": "https://crackmagazine.net/article/lists/japanese-ambient-music-essential-records/",
+    "pass": 3
+   },
+   {
+    "quote": "is an example of Japanese minimalism at its finest, with the melding of natural sounds – via birds, running water and crickets – to the artificiality of arpeggiating synths and soft, minimal notes deployed to poignant effect. The result is a soundscape of light, soothing textures for listeners to sink into.",
+    "url": "https://crackmagazine.net/article/lists/japanese-ambient-music-essential-records/",
+    "pass": 3
+   },
+   {
+    "quote": "Alongside Ryuichi Sakamoto and Yukihiro Takahashi, Haruomi Hosono is best known as a co-founder of the famed electropop outfit Yellow Magic Orchestra. A highly influential artist who first began making music in the psychedelic rock group Apryl Fool, in 2003 HMV Japan ranked Hosono as the 44th most vital composer in the country. Diverging from the harder sounds of psych rock,",
+    "url": "https://crackmagazine.net/article/lists/japanese-ambient-music-essential-records/",
+    "pass": 3
+   },
+   {
+    "quote": "was commissioned as background music for Muji’s flagship store in Tokyo. Only one track was used at the time, and the cassette has since become a rarity buried in the sands of time.",
+    "url": "https://crackmagazine.net/article/lists/japanese-ambient-music-essential-records/",
+    "pass": 3
+   },
+   {
+    "quote": "The short-lived Japanese trio, made up of percussionists Junko Arase, Midori Takada and Yoji Sadanari, crafted their vision into just two albums in 1981, named",
+    "url": "https://crackmagazine.net/article/lists/japanese-ambient-music-essential-records/",
+    "pass": 3
+   },
+   {
+    "quote": ". Experimentations with layered African rhythms, bamboo percussion and marimbas form the backbone of each LP. Released via the Japanese imprint Better Days,",
+    "url": "https://crackmagazine.net/article/lists/japanese-ambient-music-essential-records/",
+    "pass": 3
+   },
+   {
+    "quote": "本日の一曲 細野晴臣、イエロー・マジック・バンド - 東京ラッシュ",
+    "url": "https://note.com/ambient_samurai",
+    "pass": 3
+   },
+   {
+    "quote": "「Ambient Tokyo」に行ってきた｜小野島 大",
+    "url": "https://note.com/onojima/n/n13ebbeae1ae1",
+    "pass": 3
+   },
+   {
+    "quote": "「Ambient Tokyo」に行ってきた",
+    "url": "https://note.com/onojima/n/n13ebbeae1ae1",
+    "pass": 3
+   },
+   {
+    "quote": "昨日(2026/8/27)は麻布台ヒルズギャラリーで、「Ambient Tokyo」関係者向け内覧会",
+    "url": "https://note.com/onojima/n/n13ebbeae1ae1",
+    "pass": 3
+   },
+   {
+    "quote": "2023年に京都で行われた、音楽＝坂本龍一、映像＝高谷史郎による「async – immersion」の東京版",
+    "url": "https://note.com/onojima/n/n13ebbeae1ae1",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "環境音楽 - Wikipedia — 環境音楽 （かんきょうおんがく、 英: ambient music）、 アンビエント・ミュージック は、 伝統的な音楽の構成 や リズム よりも 音色 や雰囲気を重視した音楽のジャンルである。 正味の 構成 、ビート、構造化された メロディ を持たないこともある [5]。",
+    "url": "https://ja.wikipedia.org/wiki/環境音楽",
+    "pass": 3
+   },
+   {
+    "quote": "Ambient AI：診察室の会話が自動でカルテになる時代 | AMPL — Mar 3, 2026 · 医師のスキル低下: カルテ記載能力（臨床推論の整理能力）の退化 Ambient AIは医療の働き方を根本的に変える可能性を持つ技術です。 日本での本格普及はこれからですが、早期に情報収集と準備を始めることで、導入時のアドバンテージを得られます。",
+    "url": "https://amplinc.com/knowledge/ai-ambient-listening-japan",
+    "pass": 3
+   },
+   {
+    "quote": "IoTデータ可視化サービス「Ambient」を導入する - MSR合同会社 — Jan 22, 2020 · Ambientは、IoTデータを可視化するためのWebサービスで、マイコンなどから送られたセンサーデータを、簡単に受信・蓄積・可視化（グラフ化）できます。 また、センサ端末の台数やデータ数の制限はあるようですが、無料で利用できます。",
+    "url": "https://msr-r.net/ambient/",
+    "pass": 3
+   },
+   {
+    "quote": "Ambientec | アンビエンテック公式サイト — About アンビエンテックは2009年に設立された日本のポータブル照明のブランド。 独自のLEDモジュール開発や高度なバッテリー制御技術と丁寧な素材選び、そして優美で詩的な美学とが組み合わさることで、製品は現代的なアイコンとなっています。",
+    "url": "https://ambientec.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Kankyō Ongaku - Wikipedia — Kankyō Ongaku: Japanese Ambient, Environmental & New Age Music 1980-1990 (Japanese: 環境音楽, transl. Environmental Music) is a 2019 compilation of ambient music produced in Japan between 1980 and 1990, compiled by Spencer Doran. It was released on February 15, 2019 through Light in the Attic Records.",
+    "url": "https://en.wikipedia.org/wiki/Kankyō_Ongaku",
+    "pass": 3
+   },
+   {
+    "quote": "Ambient Japan - YouTube — Step into Ambient Japan, a gentle world of Japanese ambient music shaped through digital artistry.Here, calm melodies drift like falling petals and soft text...",
+    "url": "https://www.youtube.com/@Ambientjapan2026",
+    "pass": 3
+   },
+   {
+    "quote": "Ambient Japan - YouTube — Ambient Japan creates long-form calm music and visuals from Japan.Our signature Ambient Retrowave blends Retrowave × Synthwave × Ambient — neon-tinted nostal...",
+    "url": "https://www.youtube.com/@ambientjapan01",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese ambient music: 7 essential and new age records — Feb 28, 2018 · Ranging from Hiroshi Yoshimura’s environmental music to Midori Takada’s cult classic Through the Looking Glass, here are seven primers you should acquaint yourself with (if you haven’t already), as an introduction into Japanese ambient and new age records that, previously, were lost in obscurity.",
+    "url": "https://crackmagazine.net/article/lists/japanese-ambient-music-essential-records/",
+    "pass": 3
+   },
+   {
+    "quote": "Ambient Japan (1981-2004) – Sounds Central — The use of colourful-sounding electronics is characteristic of many Japanese ambient music pieces from the Eighties, as is a certain sense of order. The clear layouts are somewhat reminiscent of the concept of the country’s traditional gardens.",
+    "url": "https://soundscentral.org/ambient-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "AmbientWW Case Study: Ford Motor Company – Ford - Customer ... — Ford Motor Company (Automotive) partnered with AmbientWW to solve key challenges. \"Ford - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/ambientww/case-study/ford-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Ambient B2B Case Studies & Customer Successes — See how Ambient solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/ambient",
+    "pass": 3
+   },
+   {
+    "quote": "Ambient Mechanical Customer Story | FIELDBOSS — For over 9 years, Ambient Mechanical has been using FIELDBOSS to manage its growing HVAC contracting business. They have successfully adopted the FIELDBOSS mobile app, streamlined process efficiencies, and significantly expanded their service operations.",
+    "url": "https://www.fieldboss.com/resources/case-studies/ambient-mechanical/",
+    "pass": 3
+   },
+   {
+    "quote": "12 Ambient Case Studies, Success Stories, & Customer StoriesManufacturing ROI: 96% Fewer False Alerts | Ambient.aiCase Studies - Ambient Consulting — Narrow down 12 case studies by company size & industry to find out how Ambient works for a business like yours. See how manufacturing leaders eliminate 90% of false alarms and optimize SOC performance using behavior-based threat detection and Agentic",
+    "url": "https://www.featuredcustomers.com/vendor/ambient/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing ROI: 96% Fewer False Alerts | Ambient.ai — See how manufacturing leaders eliminate 90% of false alarms and optimize SOC performance using behavior-based threat detection and Agentic Access Intelligence.",
+    "url": "https://www.ambient.ai/customer-story/manufacturing-company-elevates-security-early-detection-rapid-response",
+    "pass": 3
+   },
+   {
+    "quote": "Ambient Revenue, Funding & Valuation - prospeo.ioAmbient – Industry Ranking & Company Valuation – 2026Ambient 2026 Company Profile: Valuation, Funding & Investors ...Ambient.ai 2026 Company Profile: Valuation, Funding ...Ambient.io Revenue, Funding & ValuationAmbient: Employees, Headcount Growth, Org Chart, Layoffs ...Ambient Healthcare – Overview – Funding, Revenue & Growth – 2026 — Funding Data ",
+    "url": "https://prospeo.io/c/ambient-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Ambient – Industry Ranking & Company Valuation – 2026 — Ambient reportedly generates an annual revenue of $172.9M. The revenue per employee estimate for Ambient is $554.2K. Cumulative funding for Ambient currently stands at $6M. As of now, Ambient employs over 300+ people. Ambient's workforce grew by approximately 14% year-over-year.",
+    "url": "https://compworth.com/company/ambient",
+    "pass": 3
+   },
+   {
+    "quote": "Ambient 2026 Company Profile: Valuation, Funding & Investors ...Ambient.ai 2026 Company Profile: Valuation, Funding ...Ambient.io Revenue, Funding & ValuationAmbient: Employees, Headcount Growth, Org Chart, Layoffs ...Ambient Healthcare – Overview – Funding, Revenue & Growth – 2026 — Information on valuation, funding, cap tables, investors, and executives for Ambient. Use the PitchBook Platform to",
+    "url": "https://pitchbook.com/profiles/company/433982-71",
+    "pass": 3
+   },
+   {
+    "quote": "Ambient.ai 2026 Company Profile: Valuation, Funding ...Ambient.io Revenue, Funding & ValuationAmbient: Employees, Headcount Growth, Org Chart, Layoffs ...Ambient Healthcare – Overview – Funding, Revenue & Growth – 2026 — Information on valuation, funding, cap tables, investors, and executives for Ambient.ai. Use the PitchBook Platform to explore the full profile. Ambient.io has revenue of $85,555,",
+    "url": "https://pitchbook.com/profiles/company/182919-97",
+    "pass": 3
+   },
+   {
+    "quote": "Ambient.io Revenue, Funding & Valuation — Ambient.io has revenue of $85,555, estimated valuation of $273,776. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/ambient-io-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "One day during this tumultuous period, one of the co-owners and current General Manager and Director of Services and Operations, Tony Mammoliti, came across an email from Microsoft. It was an event invitation at the Microsoft Head Office in Mississauga to learn about a new integrated field service solution called FIELDBOSS.",
+    "url": "https://www.fieldboss.com/resources/case-studies/ambient-mechanical/",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/ambient/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/ambient/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/ambient-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/433982-71",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "中川一郎 aka ambient_samurai｜note Nov 6, 2026 · Ambient Samurai の音楽活動に関連することを記します。 また、著作権フリーの一つのあり方として、OCPL00000の音源を公表し続けてまいります。 その記録もございます。",
+    "url": "https://note.com/ambient_samurai",
+    "pass": 3
+   },
+   {
+    "quote": "Unprocessed 261127 202234 recorded at Urawa Comunale by ... Unprocessed 261127 202234 recorded at Urawa Comunale by Ambient Samurai 能書き 2026年11月27日 中川一郎 a.k.a. Ambient Samuraiは地元の浦和コムナーレにて、レコーディングを行いました。 聞いてくださったら、聴いてくださったら。ありがたいです。 これはそのうち、45分ほどの記録です。加工もしていなければ ...",
+    "url": "https://note.com/ambient_samurai/n/n15d6f33b38d6",
+    "pass": 3
+   },
+   {
+    "quote": "「Ambient Tokyo」に行ってきた｜小野島 大 Aug 28, 2026 · 昨日 (2026/8/27)は麻布台ヒルズギャラリーで、「Ambient Tokyo」関係者向け内覧会 AMBIENT KYOTO - TOKYO - AMBIENT KYOTO - TOKYO ambientkyoto.com 2023年に京都で行われた、音楽＝坂本龍一、映像＝高谷史郎による「async – immersion」の東京版。",
+    "url": "https://note.com/onojima/n/n13ebbeae1ae1",
+    "pass": 3
+   },
+   {
+    "quote": "Focus ambient music to lightly and smoothly bring a positive ... Focus ambient music to lightly and smoothly bring a positive mindset on Sunday nights when your heart feels a little heavy, thinking, \"It all starts again tomorrow.\"",
+    "url": "https://note.com/tonarino_news/n/n196eda74182c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "natsu ｜note 株式会社アンビエントナビ CEO 会社情報はこちらをご覧ください👇 https://ambientnavi.jp/",
+    "url": "https://note.com/ambientnavi",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "中川一郎 aka ambient_samurai｜note",
+    "url": "https://note.com/ambient_samurai",
+    "pass": 3
+   },
+   {
+    "quote": "Unprocessed 261127 202234 recorded at Urawa Comunale by Ambient Samurai",
+    "url": "https://note.com/ambient_samurai",
+    "pass": 3
+   },
+   {
+    "quote": "中川一郎 aka ambient_samurai",
+    "url": "https://note.com/ambient_samurai",
+    "pass": 3
+   },
+   {
+    "quote": "反復する歴史の教訓から、人は何も学ばないのだろうか 261127 211913 Ambient Samurai at Urawa Comunale",
+    "url": "https://note.com/ambient_samurai",
+    "pass": 3
+   },
+   {
+    "quote": "本日の一曲 RCサクセション - スローバラード",
+    "url": "https://note.com/ambient_samurai",
+    "pass": 3
+   },
+   {
+    "quote": "本日の一曲 The Fall - Stepping Out",
+    "url": "https://note.com/ambient_samurai",
+    "pass": 3
+   },
+   {
+    "quote": "Unprocessed 261127 202234 recorded at Urawa Comunale by Ambient Samurai｜中川一郎 aka ambient_samurai",
+    "url": "https://note.com/ambient_samurai/n/n15d6f33b38d6",
+    "pass": 3
+   },
+   {
+    "quote": "Unprocessed 261127 202234 recorded at Urawa Comunale by Ambient Samurai",
+    "url": "https://note.com/ambient_samurai/n/n15d6f33b38d6",
+    "pass": 3
+   },
+   {
+    "quote": "中川一郎 aka ambient_samurai",
+    "url": "https://note.com/ambient_samurai/n/n15d6f33b38d6",
+    "pass": 3
+   },
+   {
+    "quote": "2026年11月27日 中川一郎 a.k.a. Ambient Samuraiは地元の浦和コムナーレにて、レコーディングを行いました。",
+    "url": "https://note.com/ambient_samurai/n/n15d6f33b38d6",
+    "pass": 3
+   },
+   {
+    "quote": "聞いてくださったら、聴いてくださったら。ありがたいです。",
+    "url": "https://note.com/ambient_samurai/n/n15d6f33b38d6",
+    "pass": 3
+   },
+   {
+    "quote": "これはそのうち、45分ほどの記録です。加工もしていなければ、区切りごとのタイムスタンプもありません。",
+    "url": "https://note.com/ambient_samurai/n/n15d6f33b38d6",
+    "pass": 3
+   },
+   {
+    "quote": "これまでに歌ったことのない歌なども口をついて出てきたりもしました。",
+    "url": "https://note.com/ambient_samurai/n/n15d6f33b38d6",
+    "pass": 3
+   },
+   {
+    "quote": "「Ambient Tokyo」に行ってきた｜小野島 大",
+    "url": "https://note.com/onojima/n/n13ebbeae1ae1",
+    "pass": 3
+   },
+   {
+    "quote": "「Ambient Tokyo」に行ってきた",
+    "url": "https://note.com/onojima/n/n13ebbeae1ae1",
+    "pass": 3
+   },
+   {
+    "quote": "昨日(2026/8/27)は麻布台ヒルズギャラリーで、「Ambient Tokyo」関係者向け内覧会",
+    "url": "https://note.com/onojima/n/n13ebbeae1ae1",
+    "pass": 3
+   },
+   {
+    "quote": "2023年に京都で行われた、音楽＝坂本龍一、映像＝高谷史郎による「async – immersion」の東京版。",
+    "url": "https://note.com/onojima/n/n13ebbeae1ae1",
+    "pass": 3
+   },
+   {
+    "quote": "幅26メートルもある極端な横長のスクリーンにさまざまな映像が映され、坂本の音楽が鳴る。",
+    "url": "https://note.com/onojima/n/n13ebbeae1ae1",
+    "pass": 3
+   },
+   {
+    "quote": "音楽の展開に合わせて映像が変わったり、ときたま入る英語のナレーションに合わせて字幕が出たり、という音楽と映像がシンクロするような場面もあったが、基本的にはランダムに組み合わされたものが何らかのアルゴリズムに従って排出されている、という印象。映像は海とか森とかどこかの本屋とかアトリエみたいなところとか。基本的には静止画もしくはそれに近い動きのない映像で、それがワイプなどのエフェクトでゆっくり移り変わっていく。音楽は坂本さんの既存音源が主だと思う。始まりも終わりもなく、連続的に映像と音が連なって変わっていく。ただそれだけ。ドラマチックに構成されるようなものでは全くない。だからいつ見始めても、いつ見終わってもいい。元となる画像もしくは映像は普通にそこらで撮影したものだと思うが、もしかしたらAI生成かもしれない。",
+    "url": "https://note.com/onojima/n/n13ebbeae1ae1",
+    "pass": 3
+   },
+   {
+    "quote": "会場は薄暗いが真っ暗というほどでもなく、音量もそこそこ（音は良いですが、私が見た時はロビーの雑音が漏れてちょっと耳障りな感じだった）。スマホなどを見ている人もいたが会話を交わす感じではなく、基本はただ黙って画面を見てるだけ。といっても映像からも音楽からも直接的に得られる情報は極端に少ない。もちろんそこには作者なりのいろいろな意味や寓意が込められているのかもしれないが、それを具体的に得られるような手がかりはほとんどない(ナレーションはあるが断片的だし)。作者に横にいてもらって、そのつど、この映像にはこういう意味がある、とでも解説してもらえば理解できるかもしれないが、そんなことはヤボの極みだし、作者だってそんなことは望んでないだろう。",
+    "url": "https://note.com/onojima/n/n13ebbeae1ae1",
+    "pass": 3
+   },
+   {
+    "quote": "だからその場にいる者はいろんなことをそれぞれ勝手に考えながらぼんやり過ごすことになる。私はと言うと、ここで行われているものは一体なにか、どういう言葉で、文章表現で表すのが適切なのか、そんなことばかり考えていた。まあどんなライブを見てもそんなことを考えてしまうのは明らかにライターとしての職業病みたいなもんですが、こういうふうに何もしないで、ただぼんやり時間を過ごすだけ、というのは現代人にはなかなか貴重な機会ではある。私が滞在していたのは90分ぐらいだったが、全然退屈しなかったし、後の用事がなければずっといたいぐらいだった。",
+    "url": "https://note.com/onojima/n/n13ebbeae1ae1",
+    "pass": 3
+   },
+   {
+    "quote": "Focus ambient music to lightly and smoothly bring a positive mindset on Sunday nights when your heart feels a little heavy, thinking, \"It all starts again tomorrow.\"｜となりのニュース｜心と暮らしのライフスタイルメディア",
+    "url": "https://note.com/tonarino_news/n/n196eda74182c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Focus ambient music to lightly and smoothly bring a positive mindset on Sunday nights when your heart feels a little heavy, thinking, \"It all starts again tomorrow.\"",
+    "url": "https://note.com/tonarino_news/n/n196eda74182c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "となりのニュース｜心と暮らしのライフスタイルメディア",
+    "url": "https://note.com/tonarino_news/n/n196eda74182c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When Sunday night rolls around, a slight heaviness sometimes creeps deep into your chest.",
+    "url": "https://note.com/tonarino_news/n/n196eda74182c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"School and work start all over again tomorrow.\"",
+    "url": "https://note.com/tonarino_news/n/n196eda74182c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On nights when your feelings are unsettled like that, rather than crawling straight into bed and overthinking, you just want to prepare a little for tomorrow before sleeping, or do some study previewing to clear your head.",
+    "url": "https://note.com/tonarino_news/n/n196eda74182c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Yet, when you actually sit down at your desk, your mind is hazy, and it's hard to get into gear.",
+    "url": "https://note.com/tonarino_news/n/n196eda74182c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On Sunday nights like these, there is a sound that I quietly rely on.",
+    "url": "https://note.com/tonarino_news/n/n196eda74182c?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Ambient Mixer (@ambientmixer) / X Listen to free audio atmospheres. Mix your own ambient sound online and create stunning ambient noise tracks.",
+    "url": "https://x.com/ambientmixer",
+    "pass": 3
+   },
+   {
+    "quote": "ambient.xyz (@ambient_xyz) / X Hi everybody! We've been a bit quiet because we've been locked in finishing work to support Ambient's audit and prepare for mainnet. We're also going to be changing up our approach to X a bit. More to come :)",
+    "url": "https://x.com/ambient_xyz",
+    "pass": 3
+   },
+   {
+    "quote": "Ambient Weather (@ambientweather) / X The Ambient Weather WH31E Temperature & Humidity Sensor helps you monitor conditions in real time—perfect for living spaces, offices, greenhouses, and more. Stay informed about the environment around you.",
+    "url": "https://x.com/ambientweather",
+    "pass": 3
+   },
+   {
+    "quote": "Ambient.ai (@ambientai) / X October's Ambient release takes steps out of the operator's day: filter PACS alarms down to what's still open, one-tab Advanced Forensics with Badge ID Search, time context that holds as you switch cameras, and steadier streaming across the platform.",
+    "url": "https://x.com/ambientai",
+    "pass": 3
+   },
+   {
+    "quote": "ambient (@ambientglobal) / X Reply with your LEAST favorite ambient member! If they don't respond, they're dropped!!",
+    "url": "https://x.com/ambientglobal",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Ambient - LinkedIn Systems for Spaces that Matter | Ambient is a national collective of HVAC design and implementation firms, each entity esteemed in their respective regions with decades of experience.",
+    "url": "https://www.linkedin.com/company/ambient-enterprises/",
+    "pass": 3
+   },
+   {
+    "quote": "Ambient - LinkedIn Ambient is the shared brain for AI-native teams. It replaces the manual work teams do to organize their meetings, messages, and documents, so your Claude / ChatGPT / Gemini can work at their best.",
+    "url": "https://www.linkedin.com/company/we-are-ambient/",
+    "pass": 3
+   },
+   {
+    "quote": "Ambient Air | Ar Condicionado | LinkedIn Ao longo de sua história, a empresa já executou mais de 50 mil projetos e instalações, participando de importantes empreendimentos da infraestrutura nacional. Com foco em excelência operacional,...",
+    "url": "https://br.linkedin.com/company/ambient-air-ar-condicionado",
+    "pass": 3
+   },
+   {
+    "quote": "Ambient Mechanical Limited - LinkedIn Ambient is a full-service heating, ventilation, air conditioning, and mechanical service group that has been in business for over 40 years. Although our roots began in HVAC, we have grown to open...",
+    "url": "https://ca.linkedin.com/company/ambient-mechanical-limited",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Ambient. - FacebookAmbient Philippines | Makati - FacebookDark Ambient Gathering | Facebooknew age ambient music relax | FacebookFacebookAmbient - FacebookAmbiente A Landscape Hotel | Sedona AZ - Facebook 3 days ago · #Ambient #WeAreAmbient #AmbientMix Awake Ambient Mix 🏔️ https://youtu.be/OTy8MTqsQ0Q Awake 🏔️ This ambient mix is created for those who want to awaken their feelings. AMBIENT HOLIDAY",
+    "url": "https://www.facebook.com/AmbientMusicalGenre/",
+    "pass": 3
+   },
+   {
+    "quote": "Ambient Philippines | Makati - FacebookDark Ambient Gathering | Facebooknew age ambient music relax | FacebookFacebookAmbient - FacebookAmbiente A Landscape Hotel | Sedona AZ - Facebook AMBIENT HOLIDAY SALE 2026 It’s time to brighten up your spaces for less! Enjoy 25% OFF on selected slow-moving lighting fixtures and bring home the perfect lighting pieces to elevate your interiors. 📅 November 15 –",
+    "url": "https://www.facebook.com/ambientphilippines/",
+    "pass": 3
+   },
+   {
+    "quote": "Dark Ambient Gathering | Facebook 3 days ago · A gathering place for dark ambient artists,labels,and fans...for sharing and showcasing whatever you may choose..music,artwork,film,performances as long as it pertains to the dark ambient and related genre's... Please NO rap,techno,metal,spam,A.I,fascism or politics... be sure to explore and support our members musical and artistic offerings..enjoy!",
+    "url": "https://business.facebook.com/groups/darkambientgathering/",
+    "pass": 3
+   },
+   {
+    "quote": "new age ambient music relax | Facebook 4 days ago · Jose Montserrat Gerona 1d · Public Ambient Soundscapes | Starlit Serenity | JYRANTE 0 reactions Akihiko Matsumoto 1d · Public Akihiko Matsumoto 2d · Public Explore composition without imposing a melodic direction. GENE draws from chromatic, diatonic, octatonic and whole-tone pitch fields, with a sequence mode that exhausts a pitch pool ...",
+    "url": "https://business.facebook.com/groups/relaxingambientmusic/",
+    "pass": 3
+   },
+   {
+    "quote": "AmbientX - Facebook Jun 10, 2021 · AmbientX. AmbientX is creating mostly instrumental music and soundscapes for various video, TV, radio, & Web p",
+    "url": "https://www.facebook.com/ambientxmusic/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ambient.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ambient.ai/solutions/manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ambient.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ambient.ai/solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ambient.ai/solutions/education",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ambient.ai/solutions/energy-and-utilities",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ambient.ai/solutions/financial-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ambient.ai/solutions/healthcare",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ambient.ai/solutions/corporate-campus",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ambient.ai/solutions/data-centers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ambient.ai/solutions/museums",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ambient.ai/solutions/gun-detection",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ambient.ai/customer-story",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ambient.ai/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ambient.ai/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ambient.ai/ai-info",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ambient.ai/customer-story/abc-spotlight-ambient-ai-iss-security",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ambient.ai/customer-story/manufacturing-company-elevates-security-early-detection-rapid-response",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/696e308b948dd4131d5959ff/697f24d6fbb6776af76e7a20_manufacturing.avif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/696e308b948dd4131d5959ff/69c10a093874dd9c5e1877ae_manufacturing-feature-1.avif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/696e308b948dd4131d5959ff/69c10a093874dd9c5e1877a9_manufacturing-feature-2.avif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/696e308b948dd4131d5959ff/696e308b948dd4131d595c0e_manufacturing_a61d9b71e6.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%92%B0%E5%A2%83%E9%9F%B3%E6%A5%BD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://amplinc.com/knowledge/ai-ambient-listening-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://msr-r.net/ambient/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ambientec.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1224",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://dolphin-s.co.jp.siteindices.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ambitjapan.llc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aon.com/japan/company-overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Kanky%C5%8D_Ongaku",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/@Ambientjapan2026",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.youtube.com/@ambientjapan01",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://crackmagazine.net/article/lists/japanese-ambient-music-essential-records/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/ambientww/case-study/ford-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/ambient",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.fieldboss.com/resources/case-studies/ambient-mechanical/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/ambient/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/partners/programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/ambient-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/ambient",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/433982-71",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/182919-97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ambient_samurai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ambient_samurai/n/n15d6f33b38d6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/onojima/n/n13ebbeae1ae1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tonarino_news/n/n196eda74182c?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ambientmixer",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ambient_xyz",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ambientweather",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ambientai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/ambient-enterprises/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/we-are-ambient/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://br.linkedin.com/company/ambient-air-ar-condicionado",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/ambient-mechanical-limited",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AmbientMusicalGenre/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ambientphilippines/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://business.facebook.com/groups/darkambientgathering/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://business.facebook.com/groups/relaxingambientmusic/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/ambientnavi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ambientglobal",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ambientxmusic/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Ambient 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/環境音楽",
+    "https://amplinc.com/knowledge/ai-ambient-listening-japan",
+    "https://msr-r.net/ambient/",
+    "https://ambientec.co.jp/",
+    "https://response.jp/article/2026/11/19/419217.html",
+    "https://www.subaru.co.jp/news/2026_06_06_101600/",
+    "https://arpable.com/artificial-intelligence/ambient-agent-ai-guide-2025/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ambient 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1224",
+    "https://dolphin-s.co.jp.siteindices.com/",
+    "https://ambitjapan.llc/",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.jll.com/ja-jp/about-jll/japan-information",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "https://ambientec.co.jp/",
+    "https://onlineshop.attract-em.com/c/brand-list/brand-list-a/ambientec",
+    "https://www.mistore.jp/shopping/brand/living_art_b/006202.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Ambient Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Kankyō_Ongaku",
+    "https://www.youtube.com/@Ambientjapan2026",
+    "https://www.youtube.com/@ambientjapan01",
+    "https://crackmagazine.net/article/lists/japanese-ambient-music-essential-records/",
+    "https://soundscentral.org/ambient-japan/",
+    "https://aisyasuragiroom.bandcamp.com/",
+    "https://open.spotify.com/playlist/37i9dQZF1DX5pzlFKAwpZ5"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ambient manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/ambientww/case-study/ford-customer-case-study",
+    "https://www.casestudies.com/company/ambient",
+    "https://www.fieldboss.com/resources/case-studies/ambient-mechanical/",
+    "https://www.featuredcustomers.com/vendor/ambient/case-studies",
+    "https://www.ambient.ai/customer-story/manufacturing-company-elevates-security-early-detection-rapid-response",
+    "https://www.ambientconsulting.com/case-studies",
+    "https://www.ambient.ai/customer-story"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ambient white label OR reseller OR partner program",
+   "results": [
+    "https://aws.amazon.com/partners/programs/",
+    "https://partner.vw.com/",
+    "https://www.seoreseller.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ambient founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/ambient-revenue",
+    "https://compworth.com/company/ambient",
+    "https://pitchbook.com/profiles/company/433982-71",
+    "https://pitchbook.com/profiles/company/182919-97",
+    "https://prospeo.io/c/ambient-io-revenue",
+    "https://6figr.com/company/ambient",
+    "https://compworth.com/company/ambient-healthcare"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Ambient",
+   "results": [
+    "https://note.com/ambient_samurai",
+    "https://note.com/ambient_samurai/n/n15d6f33b38d6",
+    "https://note.com/onojima/n/n13ebbeae1ae1",
+    "https://note.com/tonarino_news/n/n196eda74182c?hl=en",
+    "https://note.com/yon_15zin/n/n5add6129f5e9?hl=en",
+    "https://note.com/magic_salvia9014/n/n233bc2d27df5?hl=en",
+    "https://note.com/ambientmusic/n/n62e80c84a336"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Ambient",
+   "results": [
+    "https://x.com/ambientmixer",
+    "https://x.com/ambient_xyz",
+    "https://x.com/ambientweather",
+    "https://x.com/ambientai",
+    "https://x.com/ambientedge",
+    "https://x.com/Ambient_FTL",
+    "https://x.com/AmbientNight111/status/2127590826892997015"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Ambient",
+   "results": [
+    "https://www.linkedin.com/company/ambient-enterprises/",
+    "https://www.linkedin.com/company/we-are-ambient/",
+    "https://br.linkedin.com/company/ambient-air-ar-condicionado",
+    "https://ca.linkedin.com/company/ambient-mechanical-limited",
+    "https://ph.linkedin.com/company/ambient-digital-group",
+    "https://co.linkedin.com/company/grupoambiente",
+    "https://in.linkedin.com/company/ambientscient"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Ambient",
+   "results": [
+    "https://www.facebook.com/AmbientMusicalGenre/",
+    "https://www.facebook.com/ambientphilippines/",
+    "https://business.facebook.com/groups/darkambientgathering/",
+    "https://business.facebook.com/groups/relaxingambientmusic/",
+    "https://www.facebook.com/ambient/",
+    "https://www.facebook.com/AmbienteSedona/",
+    "https://www.facebook.com/ambient.makati/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ambient note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/ambientnavi",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.ambient.us/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://x.com/saipantou/status/2111093847749181748",
+    "https://note.com/ambientnavi/n/n1664a69bd4a5"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ambient X 投稿",
+   "results": [
+    "https://x.com/ambientglobal",
+    "https://www.instagram.com/ambient_x/",
+    "https://github.com/mmnga/x-ambient",
+    "https://www.facebook.com/ambientxmusic/",
+    "https://ambient.xyz/signup",
+    "https://x.com/Ku_Ambientflow/status/2111057267688956247",
+    "https://www.youtube.com/@ambient_X/videos"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式18頁／PDF・画像4件／外部43頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式18頁／PDF・画像4件／外部43頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式18頁／PDF・画像4件／外部43頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式18頁／PDF・画像4件／外部43頁・検索12回）"
+ }
+}

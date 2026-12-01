@@ -1,0 +1,1758 @@
+{
+ "name": "Autocalls.ai",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T07:43:16.496411+00:00",
+ "official_url": "https://autocalls.ai",
+ "identified_by": "given",
+ "profile": {
+  "料金": [
+   {
+    "label": "Pricing",
+    "value": "$0.07 to $0.31 a Minute vs $0.09 a Minute on Agency Plans",
+    "url": "https://autocalls.ai/article/best-retell-alternative",
+    "pass": 1
+   },
+   {
+    "label": "Pricing",
+    "value": "The Real Cost of Callfluent vs Autocalls",
+    "url": "https://autocalls.ai/article/best-callfluent-alternative",
+    "pass": 1
+   },
+   {
+    "label": "料金体系",
+    "value": "透明性の高い従量課金モデル",
+    "url": "https://skywork.ai/skypage/ja/autocaller-ai-guide/1985212028135854080",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "that book meetings, qualify leads, and support customers — in",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-grade security: ISO 27001 · ISO 9001 · GDPR · HIPAA",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Watch video testimonials",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Working through 1,000 old leads",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "For property managers",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Searched your price list",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Is your financing pre-approved?",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Called 34 seconds after the form. Most leads wait hours.",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Campaign running · 1,000 leads, 9am to 6pm, retries on voicemail",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Hi Linda, it's Max from Sunpath Solar. You asked about panels last spring. Still thinking about it?",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Hi, this is Northside Clinic confirming your appointment tomorrow at 9:40 with Dr. Okafor. Press 1 to confirm, or 2 to reschedule.",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Presses 1",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Parcel Lane support. Type your order number on the keypad, then press hash.",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Saved field · promise to pay, Fri, $240",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "A promise to pay, made politely, inside allowed hours.",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Property manager call, Oakridge Properties, phone, inbound",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Oakridge Properties maintenance line. What's going on?",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Every row is a product you can sell under your brand. Your price, your Stripe.",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "See the white-label program →",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "See the white-label program",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Suggested retail, you set your own price",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "working through 1,000 old leads",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": ". Suggested retail prices are examples: you set your own price. CRMs connect through automations, webhooks, your API or MCP.",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "🔊 Preview voices in our library",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "and other service providers often have to juggle appointment scheduling. AI voice agents can",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-grade security: ISO 27001 · ISO 9001 · GDPR · HIPAA",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Watch video testimonials",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Hire more dispatchers",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Same professionalism every call",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Staff turnover, retraining costs",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Improves, zero churn",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Books service appointments by phone with customer name, address, issue description, and preferred time. Syncs with ServiceTitan, Housecall Pro, or your own scheduling system.",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Callers ask about pricing, service areas, technician availability, and warranty — the AI answers from your knowledge base naturally, without a phone tree or voicemail.",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Connects to ServiceTitan, Housecall Pro, Jobber, and 300+ tools. Jobs sync automatically after every call — no manual re-entry, no double bookings.",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "ServiceTitan / Housecall Pro Sync",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Connect to ServiceTitan, Housecall Pro, Jobber, and more. Jobs and customer records flow automatically — no double-booking, no manual re-entry.",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Upload your service list, pricing, coverage area, and policies. The AI answers accurately — \"Yes, we service your ZIP code\" — without guessing.",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Detect stressed or urgent callers in real time. The AI escalates emergencies to your on-call technician immediately and flags high-priority jobs.",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Jobs sync to ServiceTitan, Housecall Pro, or your CRM automatically. Full call logs, recordings, and analytics in your dashboard. Zero manual data entry.",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Manages project inquiry calls, estimate requests, sub-contractor scheduling, and renovation consultations. Captures scope, timeline, and budget details so your estimators arrive prepared.",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Project inquiry intake",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Books recurring and one-time cleaning appointments, handles rescheduling calls, answers service area and pricing questions, and manages waitlist for popular time slots — all without a receptionist on staff.",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing & service area inquiries",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Easily manage AI voice agents without the need for programming skills.",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Powerful CRM that offers tools for sales, customer service, and marketing automa...",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "See full pricing details",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Does it integrate with ServiceTitan and Housecall Pro?",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. The AI receptionist for home services integrates with ServiceTitan, Housecall Pro, Jobber, and 300+ tools via native connectors, Zapier, Make, and webhooks. Jobs and customer records sync automatically after every call — no double-booking, no manual re-entry. See",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. You configure on-call routing rules — by technician, by service type, by time of day, or by coverage zone. When the AI identifies an emergency, it immediately transfers the call or sends an SMS/push notification to your on-call technician with all job details pre-captured. No more customers sitting in front of a flooded basement waiting for a callback.",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. HVAC companies face summer AC rush and winter heating emergencies. Plumbers spike after freeze events. The AI scales instantly — no hiring, no training, no overtime. Handle 10x your normal call volume during seasonal peaks without adding headcount. Scale back down just as fast when demand drops. That's the advantage of AI receptionist software for plumbers and HVAC over traditional staffing.",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-grade security: ISO 27001 · ISO 9001 · GDPR · HIPAA",
+    "url": "https://autocalls.ai/industries/restaurant",
+    "pass": 1
+   },
+   {
+    "quote": "Watch video testimonials",
+    "url": "https://autocalls.ai/industries/restaurant",
+    "pass": 1
+   },
+   {
+    "quote": "of diners prefer calling over booking online",
+    "url": "https://autocalls.ai/industries/restaurant",
+    "pass": 1
+   },
+   {
+    "quote": "Same professionalism every call",
+    "url": "https://autocalls.ai/industries/restaurant",
+    "pass": 1
+   },
+   {
+    "quote": "Staff turnover, retraining",
+    "url": "https://autocalls.ai/industries/restaurant",
+    "pass": 1
+   },
+   {
+    "quote": "Improves, zero churn",
+    "url": "https://autocalls.ai/industries/restaurant",
+    "pass": 1
+   },
+   {
+    "quote": "Handles phone-in takeout orders, confirms items and customizations, provides estimated pickup times, and processes payment if integrated.",
+    "url": "https://autocalls.ai/industries/restaurant",
+    "pass": 1
+   },
+   {
+    "quote": "When you're fully booked, the AI adds callers to the waitlist, provides estimated wait times, and notifies them when a table opens.",
+    "url": "https://autocalls.ai/industries/restaurant",
+    "pass": 1
+   },
+   {
+    "quote": "Date, time, party size, indoor/outdoor preference, special occasions, dietary needs — captured in one natural conversation.",
+    "url": "https://autocalls.ai/industries/restaurant",
+    "pass": 1
+   },
+   {
+    "quote": "Menu items, allergens, parking, dress code, private dining, corkage fees — the AI knows your restaurant and answers accurately.",
+    "url": "https://autocalls.ai/industries/restaurant",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by real customers:",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Found it. Order 4412 left the warehouse yesterday and arrives Thursday. Want the tracking link on WhatsApp?",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by real customers:",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "An AI answering service for plumbers, HVAC technicians, electricians, and contractors that handles emergency dispatch, job scheduling, and service inquiries — 24/7, with no hold times and no missed service calls.",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Works alongside your technicians — not instead of them",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "AI handles every inbound service call so your technicians stay focused on the job site, not the phone.",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Customer name, address, best contact number, issue description, access instructions — all captured in one natural conversation, structured for your technicians.",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by real customers:",
+    "url": "https://autocalls.ai/industries/restaurant",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by real customers:",
+    "url": "https://autocalls.ai/industries/legal",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by real customers:",
+    "url": "https://autocalls.ai/industries/car-dealership",
+    "pass": 1
+   },
+   {
+    "quote": "Dealer groups & automotive tech",
+    "url": "https://autocalls.ai/industries/car-dealership",
+    "pass": 1
+   },
+   {
+    "quote": "Common questions about AI voice agents for car dealerships, BDC teams, and automotive sales.",
+    "url": "https://autocalls.ai/industries/car-dealership",
+    "pass": 1
+   },
+   {
+    "quote": "is perfect for automotive marketing companies, dealer group technology providers, and automotive software vendors who want to offer AI voice agents to their dealership clients under their own brand. Build a recurring revenue stream by reselling AI BDC solutions to car dealerships across your network.",
+    "url": "https://autocalls.ai/industries/car-dealership",
+    "pass": 1
+   },
+   {
+    "quote": "Full answering service for automotive",
+    "url": "https://autocalls.ai/industries/car-dealership",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by real customers:",
+    "url": "https://autocalls.ai/industries/debt-collection",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by real customers:",
+    "url": "https://autocalls.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by real customers:",
+    "url": "https://autocalls.ai/white-label",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by real customers:",
+    "url": "https://autocalls.ai/ai-receptionist",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "For insurance agencies",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Every row is a product you can sell under your brand. Your price, your Stripe.",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Agency White Label from $419/mo with 3,500 minutes.",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "See the white-label program →",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "See the white-label program",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "More about white label",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Agencies and businesses rate Autocalls 4.9/5 on G2 and 5.0 on Capterra and Trustpilot. Some went on camera to explain why.",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "We don't just give you the platform. We give you the path. The exact playbook agencies use to launch, win their first ten clients, and scale a profitable white-label voice AI business. No fluff. No theory. Just the moves that worked.",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Resell Autocalls with white label",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Take advantage of the booming Voice AI market and offer AI voice solutions as your own by white labeling Autocalls. Limited spots available.",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Ideal for agencies scaling customer engagement with automation.",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "The full path forward. Strategy, scripts, pricing, and the operating cadence agencies use to scale a white-label voice AI business. Free PDF, delivered to your inbox.",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Can I white-label this for my contractor clients?",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Agencies and businesses rate Autocalls 4.9/5 on G2 and 5.0 on Capterra and Trustpilot. Some went on camera to explain why.",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "The full path forward. Strategy, scripts, pricing, and the operating cadence agencies use to scale a white-label voice AI business. Free PDF, delivered to your inbox.",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Can I white-label this for my restaurant clients?",
+    "url": "https://autocalls.ai/industries/restaurant",
+    "pass": 1
+   },
+   {
+    "quote": "is perfect for restaurant technology companies, POS resellers, and hospitality groups who want to offer AI voice agents to their restaurant clients under their own brand. Build a recurring revenue stream by reselling AI answering services to restaurants across your network.",
+    "url": "https://autocalls.ai/industries/restaurant",
+    "pass": 1
+   },
+   {
+    "quote": "Agencies and businesses rate Autocalls 4.9/5 on G2 and 5.0 on Capterra and Trustpilot. Some went on camera to explain why.",
+    "url": "https://autocalls.ai/industries/restaurant",
+    "pass": 1
+   },
+   {
+    "quote": "The full path forward. Strategy, scripts, pricing, and the operating cadence agencies use to scale a white-label voice AI business. Free PDF, delivered to your inbox.",
+    "url": "https://autocalls.ai/industries/restaurant",
+    "pass": 1
+   },
+   {
+    "quote": "Can I white-label this for my legal clients?",
+    "url": "https://autocalls.ai/industries/legal",
+    "pass": 1
+   },
+   {
+    "quote": "is perfect for legal tech companies, practice management software providers, and legal marketing agencies who want to offer AI voice agents to their law firm clients under their own brand. Build a recurring revenue stream by reselling AI receptionists to attorneys and law firms.",
+    "url": "https://autocalls.ai/industries/legal",
+    "pass": 1
+   },
+   {
+    "quote": "Agencies and businesses rate Autocalls 4.9/5 on G2 and 5.0 on Capterra and Trustpilot. Some went on camera to explain why.",
+    "url": "https://autocalls.ai/industries/legal",
+    "pass": 1
+   },
+   {
+    "quote": "The full path forward. Strategy, scripts, pricing, and the operating cadence agencies use to scale a white-label voice AI business. Free PDF, delivered to your inbox.",
+    "url": "https://autocalls.ai/industries/legal",
+    "pass": 1
+   },
+   {
+    "quote": "Can I white-label this for my dealer clients?",
+    "url": "https://autocalls.ai/industries/car-dealership",
+    "pass": 1
+   },
+   {
+    "quote": "Agencies and businesses rate Autocalls 4.9/5 on G2 and 5.0 on Capterra and Trustpilot. Some went on camera to explain why.",
+    "url": "https://autocalls.ai/industries/car-dealership",
+    "pass": 1
+   },
+   {
+    "quote": "The full path forward. Strategy, scripts, pricing, and the operating cadence agencies use to scale a white-label voice AI business. Free PDF, delivered to your inbox.",
+    "url": "https://autocalls.ai/industries/car-dealership",
+    "pass": 1
+   },
+   {
+    "quote": "Can I white-label this for my collection clients?",
+    "url": "https://autocalls.ai/industries/debt-collection",
+    "pass": 1
+   },
+   {
+    "quote": "Resell AI voice agents to collection agencies",
+    "url": "https://autocalls.ai/industries/debt-collection",
+    "pass": 1
+   },
+   {
+    "quote": "Agencies and businesses rate Autocalls 4.9/5 on G2 and 5.0 on Capterra and Trustpilot. Some went on camera to explain why.",
+    "url": "https://autocalls.ai/industries/debt-collection",
+    "pass": 1
+   },
+   {
+    "quote": "The full path forward. Strategy, scripts, pricing, and the operating cadence agencies use to scale a white-label voice AI business. Free PDF, delivered to your inbox.",
+    "url": "https://autocalls.ai/industries/debt-collection",
+    "pass": 1
+   },
+   {
+    "quote": "Four plans: Starter $34, Pro $129, Agency $249 and Agency White Label $419 a month.",
+    "url": "https://autocalls.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Ideal for agencies scaling customer engagement with automation.",
+    "url": "https://autocalls.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Agencies and resellers",
+    "url": "https://autocalls.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Your brand, your Stripe, your prices. We stay invisible.",
+    "url": "https://autocalls.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "For agencies running AI phone agents for clients under their own operations.",
+    "url": "https://autocalls.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Your brand, your Stripe",
+    "url": "https://autocalls.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Agencies start on Agency at $249 a month and move to Agency White Label at $419 a month when they want their own brand, domain, client sub-accounts and billing through their own Stripe account. There is no revenue share, no fee per client and no setup fee, and every plan can be cancelled monthly.",
+    "url": "https://autocalls.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Illustrative, at Agency White Label rates. Most partners also charge a monthly",
+    "url": "https://autocalls.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "See the white label platform",
+    "url": "https://autocalls.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "More about white label",
+    "url": "https://autocalls.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Unused minutes reset at the start of each billing cycle so we can keep prices as low as possible. Only on white label plan you are able to keep unused minutes for next months. You can monitor usage in real time from your dashboard.",
+    "url": "https://autocalls.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, on Agency White Label. You connect your own Stripe account, build your own pricing plans with their own included minutes and overage rates, and your clients pay you directly. We take no revenue share and we never appear on their invoice.",
+    "url": "https://autocalls.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Starter runs 3 calls in parallel, Pro runs 10, Agency runs 500 and Agency White Label runs 1,000. The limit applies across your whole account, including every client sub-account on the white label plan.",
+    "url": "https://autocalls.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Is there a per-client or per-sub-account fee on the white label plan?",
+    "url": "https://autocalls.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "No. Agency White Label is $419 a month for unlimited client sub-accounts. There is no setup fee, no fee per client and no revenue share. You pay the plan plus $0.09 for each minute over the 3,500 included.",
+    "url": "https://autocalls.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Agency at $249 a month gets you the $0.09 per-minute rate, unlimited assistants and 500 parallel calls, without white label. Move to Agency White Label at $419 when you want your own brand, your own domain, client sub-accounts and billing through your own Stripe.",
+    "url": "https://autocalls.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "What is the difference between Agency and Agency White Label?",
+    "url": "https://autocalls.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "How much margin do white label partners make?",
+    "url": "https://autocalls.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Can I start on Agency and upgrade to white label later?",
+    "url": "https://autocalls.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Agencies and businesses rate Autocalls 4.9/5 on G2 and 5.0 on Capterra and Trustpilot. Some went on camera to explain why.",
+    "url": "https://autocalls.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "We don't just give you the platform. We give you the path. The exact playbook agencies use to launch, win their first ten clients, and scale a profitable white-label voice AI business. No fluff. No theory. Just the moves that worked.",
+    "url": "https://autocalls.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "White-Label AI Voice Agent Platform for Agencies",
+    "url": "https://autocalls.ai/white-label",
+    "pass": 1
+   },
+   {
+    "quote": "The white-label AI voice agent platform for agencies. Your brand, your Stripe, your prices.",
+    "url": "https://autocalls.ai/white-label",
+    "pass": 1
+   },
+   {
+    "quote": "Launch your own AI calling platform in 24 hours: unlimited subaccounts, Stripe rebilling, custom dashboards, white-labeled docs and promo, and 1-to-1 partner support (Slack/WhatsApp).",
+    "url": "https://autocalls.ai/white-label",
+    "pass": 1
+   },
+   {
+    "quote": "Reseller program terms",
+    "url": "https://autocalls.ai/white-label",
+    "pass": 1
+   },
+   {
+    "quote": "Your brand, your Stripe, your prices. No revenue share.",
+    "url": "https://autocalls.ai/white-label",
+    "pass": 1
+   },
+   {
+    "quote": "Official Agency White Label pricing and reseller program terms for agencies that resell AI voice agents and AI receptionists under their own brand.",
+    "url": "https://autocalls.ai/white-label",
+    "pass": 1
+   },
+   {
+    "quote": "Web call widget under your brand",
+    "url": "https://autocalls.ai/white-label",
+    "pass": 1
+   },
+   {
+    "quote": "White-labeled documentation",
+    "url": "https://autocalls.ai/white-label",
+    "pass": 1
+   },
+   {
+    "quote": "100% White Label",
+    "url": "https://autocalls.ai/white-label",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Found it. Order 4412 left the warehouse yesterday and arrives Thursday. Want the tracking link on WhatsApp?",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Done, it'll arrive on WhatsApp in a moment. Anything else?",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Cars24 · 10,000+ employees",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Callers ask about pricing, service areas, technician availability, and warranty — the AI answers from your knowledge base naturally, without a phone tree or voicemail.",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Sends booking confirmation, estimated arrival time, and technician details. Customers know exactly what to expect — reducing no-shows and callbacks.",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Manages project inquiry calls, estimate requests, sub-contractor scheduling, and renovation consultations. Captures scope, timeline, and budget details so your estimators arrive prepared.",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "The AI answers every after-hours call instantly. For emergencies, it dispatches your on-call technician immediately with all job details. For non-urgent calls, it captures the customer information and books the first available appointment during business hours — so no lead is ever lost to voicemail. 40% of service calls come after hours; that's revenue you're currently leaving on the table.",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "is perfect for field service software companies, franchise networks, and home services groups who want to offer AI voice agents to their contractor clients under their own brand. Build a recurring revenue stream by reselling AI receptionist software for plumbers, HVAC companies, and electricians across your network.",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Cars24 · 10,000+ employees",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "average monthly revenue lost from missed reservation calls",
+    "url": "https://autocalls.ai/industries/restaurant",
+    "pass": 1
+   },
+   {
+    "quote": "is perfect for restaurant technology companies, POS resellers, and hospitality groups who want to offer AI voice agents to their restaurant clients under their own brand. Build a recurring revenue stream by reselling AI answering services to restaurants across your network.",
+    "url": "https://autocalls.ai/industries/restaurant",
+    "pass": 1
+   },
+   {
+    "quote": "Cars24 · 10,000+ employees",
+    "url": "https://autocalls.ai/industries/restaurant",
+    "pass": 1
+   },
+   {
+    "quote": "is perfect for legal tech companies, practice management software providers, and legal marketing agencies who want to offer AI voice agents to their law firm clients under their own brand. Build a recurring revenue stream by reselling AI receptionists to attorneys and law firms.",
+    "url": "https://autocalls.ai/industries/legal",
+    "pass": 1
+   },
+   {
+    "quote": "Cars24 · 10,000+ employees",
+    "url": "https://autocalls.ai/industries/legal",
+    "pass": 1
+   },
+   {
+    "quote": "is perfect for automotive marketing companies, dealer group technology providers, and automotive software vendors who want to offer AI voice agents to their dealership clients under their own brand. Build a recurring revenue stream by reselling AI BDC solutions to car dealerships across your network.",
+    "url": "https://autocalls.ai/industries/car-dealership",
+    "pass": 1
+   },
+   {
+    "quote": "Cars24 · 10,000+ employees",
+    "url": "https://autocalls.ai/industries/car-dealership",
+    "pass": 1
+   },
+   {
+    "quote": "Credit card collections, auto loan delinquency, mortgage arrears, and balance transfer offers — voice AI handles outreach at any volume.",
+    "url": "https://autocalls.ai/industries/debt-collection",
+    "pass": 1
+   },
+   {
+    "quote": "Mortgage arrears outreach",
+    "url": "https://autocalls.ai/industries/debt-collection",
+    "pass": 1
+   },
+   {
+    "quote": "is perfect for collection technology providers, BPOs, and debt collection software companies who want to offer AI voice agents to their clients under their own brand. Build a recurring revenue stream by reselling AI debt collection automation across your client portfolio — fully branded, fully managed.",
+    "url": "https://autocalls.ai/industries/debt-collection",
+    "pass": 1
+   },
+   {
+    "quote": "Cars24 · 10,000+ employees",
+    "url": "https://autocalls.ai/industries/debt-collection",
+    "pass": 1
+   },
+   {
+    "quote": "Agencies start on Agency at $249 a month and move to Agency White Label at $419 a month when they want their own brand, domain, client sub-accounts and billing through their own Stripe account. There is no revenue share, no fee per client and no setup fee, and every plan can be cancelled monthly.",
+    "url": "https://autocalls.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Telephony (carrier cost)",
+    "url": "https://autocalls.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Call rates vary by destination country and are covered by your plan minutes, with no separate carrier account or setup needed.",
+    "url": "https://autocalls.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, on Agency White Label. You connect your own Stripe account, build your own pricing plans with their own included minutes and overage rates, and your clients pay you directly. We take no revenue share and we never appear on their invoice.",
+    "url": "https://autocalls.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "No. Agency White Label is $419 a month for unlimited client sub-accounts. There is no setup fee, no fee per client and no revenue share. You pay the plan plus $0.09 for each minute over the 3,500 included.",
+    "url": "https://autocalls.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, upgrades apply immediately with prorated credit, and your assistants, numbers and campaigns carry over.",
+    "url": "https://autocalls.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Cars24 · 10,000+ employees",
+    "url": "https://autocalls.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Your brand, your Stripe, your prices. No revenue share.",
+    "url": "https://autocalls.ai/white-label",
+    "pass": 1
+   },
+   {
+    "quote": "built right in. You get full control to manage subscriptions, track revenue, and",
+    "url": "https://autocalls.ai/white-label",
+    "pass": 1
+   },
+   {
+    "quote": "💵 Track revenue and customer subscriptions",
+    "url": "https://autocalls.ai/white-label",
+    "pass": 1
+   },
+   {
+    "quote": "Be in charge of your revenue. Set your pricing and create plans that cater to your clients’",
+    "url": "https://autocalls.ai/white-label",
+    "pass": 1
+   },
+   {
+    "quote": "“White-label AI voice agents turned into our biggest revenue stream. 28 clients, over $14k MRR, and it's all under our brand.”",
+    "url": "https://autocalls.ai/white-label",
+    "pass": 1
+   },
+   {
+    "quote": "You connect your own Stripe account, build your own pricing plans with their own included minutes and overage rates, and your clients pay you directly. We take no revenue share and we never appear on their invoice.",
+    "url": "https://autocalls.ai/white-label",
+    "pass": 1
+   },
+   {
+    "quote": "You can provision numbers directly in the platform in 150+ countries, or connect your own carrier via SIP.",
+    "url": "https://autocalls.ai/white-label",
+    "pass": 1
+   },
+   {
+    "quote": "0% revenue share",
+    "url": "https://autocalls.ai/synthflow-alternative",
+    "pass": 1
+   },
+   {
+    "quote": "“White-label AI voice agents turned into our biggest revenue stream. 28 clients, over $14k MRR, and it's all under our brand.”",
+    "url": "https://autocalls.ai/synthflow-alternative",
+    "pass": 1
+   },
+   {
+    "quote": "No. Agency White Label is $419 a month for unlimited client sub-accounts. No setup fee, no fee per client, no revenue share. You pay the plan plus $0.09 for each minute over the 3,500 included.",
+    "url": "https://autocalls.ai/synthflow-alternative",
+    "pass": 1
+   },
+   {
+    "quote": "It depends on the country and on the carrier you are leaving. You can buy numbers in over 150 countries directly inside the platform, or connect your existing carrier over SIP and keep the numbers exactly where they are. Send us your list and we will tell you which numbers port and which are faster to replace.",
+    "url": "https://autocalls.ai/synthflow-alternative",
+    "pass": 1
+   },
+   {
+    "quote": "0% revenue share",
+    "url": "https://autocalls.ai/my-ai-front-desk-reseller-alternative",
+    "pass": 1
+   },
+   {
+    "quote": "Your own SIP carrier: no platform daily limit. Platform numbers: daily limits under carrier compliance regulations, lower on new accounts",
+    "url": "https://autocalls.ai/my-ai-front-desk-reseller-alternative",
+    "pass": 1
+   },
+   {
+    "quote": "Clients keep their number at their carrier: forward it, connect it over SIP, or import it from",
+    "url": "https://autocalls.ai/my-ai-front-desk-reseller-alternative",
+    "pass": 1
+   },
+   {
+    "quote": "“White-label AI voice agents turned into our biggest revenue stream. 28 clients, over $14k MRR, and it's all under our brand.”",
+    "url": "https://autocalls.ai/my-ai-front-desk-reseller-alternative",
+    "pass": 1
+   },
+   {
+    "quote": "No. Agency White Label is $419 a month for unlimited client accounts. No setup fee, no fee per client, no revenue share and no minimum number of clients.",
+    "url": "https://autocalls.ai/my-ai-front-desk-reseller-alternative",
+    "pass": 1
+   },
+   {
+    "quote": "A client who forwards their own number only points the forwarding somewhere new. For a number set up on the old platform we found no published port-out process, so ask before you cancel anything. With us a client can keep the number at their carrier and forward it, connect it over SIP, or import it from their own Twilio or Telnyx account, and you can buy new numbers. We don't port numbers in.",
+    "url": "https://autocalls.ai/my-ai-front-desk-reseller-alternative",
+    "pass": 1
+   },
+   {
+    "quote": "$0.07 to $0.31 a minute depending on model and voice; telephony listed separately",
+    "url": "https://autocalls.ai/article/best-retell-alternative",
+    "pass": 1
+   },
+   {
+    "quote": "on its pricing page, depending on the AI model and voice: $0.055 for its voice infrastructure, ElevenLabs voices at $0.04 to $0.10, plus the model. Telephony is listed separately (checked 27 November 2026).",
+    "url": "https://autocalls.ai/article/best-retell-alternative",
+    "pass": 1
+   },
+   {
+    "quote": "5,000 minutes at $0.07 to $0.31 a minute, with telephony listed separately and the client dashboard yours to build.",
+    "url": "https://autocalls.ai/article/best-retell-alternative",
+    "pass": 1
+   },
+   {
+    "quote": ". The all-inclusive model eliminates hidden fees, the omnichannel capability future-proofs your investment, and the white-label program turns AI calling into a recurring revenue business.",
+    "url": "https://autocalls.ai/article/best-retell-alternative",
+    "pass": 1
+   },
+   {
+    "quote": "Cars24 · 10,000+ employees",
+    "url": "https://autocalls.ai/article/best-retell-alternative",
+    "pass": 1
+   },
+   {
+    "quote": "It depends on volume and on what you count. Retell lists $0.07 to $0.31 a minute, with telephony listed separately, and you build the client dashboard and billing yourself. On Autocalls, $0.09 a minute on Agency plans includes the AI model, voices, transcription and telephony, and Agency White Label adds the white label platform for $419 a month with 3,500 minutes.",
+    "url": "https://autocalls.ai/article/best-retell-alternative",
+    "pass": 1
+   },
+   {
+    "quote": "Cars24 · 10,000+ employees",
+    "url": "https://autocalls.ai/article/best-callfluent-alternative",
+    "pass": 1
+   },
+   {
+    "quote": "your own billing and markup, no per-client fee, no revenue share, data retention controls and",
+    "url": "https://autocalls.ai/white-label/whatsapp-voice-chat",
+    "pass": 1
+   },
+   {
+    "quote": "Cars24 · 10,000+ employees",
+    "url": "https://autocalls.ai/ai-receptionist",
+    "pass": 1
+   },
+   {
+    "quote": "Autocalls.ai Revenue 2025: $220K Est.",
+    "url": "https://getlatka.com/companies/autocalls.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Autocalls.ai has not published its revenue. GetLatka estimates it at about $220K a year (July 2025).",
+    "url": "https://getlatka.com/companies/autocalls.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Autocalls.ai CEO & employees",
+    "url": "https://getlatka.com/companies/autocalls.ai",
+    "pass": 3
+   },
+   {
+    "quote": "What is Autocalls.ai's revenue?",
+    "url": "https://getlatka.com/companies/autocalls.ai",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Autocalls.ai's revenue at about",
+    "url": "https://getlatka.com/companies/autocalls.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/autocalls.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/autocalls.ai",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Campaign running · 1,000 leads, 9am to 6pm, retries on voicemail",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Wednesday at 2:30pm is yours. Which email should the invite go to?",
+    "url": "https://autocalls.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Callers ask about pricing, service areas, technician availability, and warranty — the AI answers from your knowledge base naturally, without a phone tree or voicemail.",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Still have questions? Contact us",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "The AI answers every after-hours call instantly. For emergencies, it dispatches your on-call technician immediately with all job details. For non-urgent calls, it captures the customer information and books the first available appointment during business hours — so no lead is ever lost to voicemail. 40% of service calls come after hours; that's revenue you're currently leaving on the table.",
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "pass": 1
+   },
+   {
+    "quote": "Still have questions? Contact us",
+    "url": "https://autocalls.ai/industries/restaurant",
+    "pass": 1
+   },
+   {
+    "quote": "An AI answering service for lawyers that handles new client intake, appointment scheduling, case status updates, and after-hours routing — 24/7, in 100+ languages. The best AI assistant for lawyers who want every potential client captured, not lost to voicemail.",
+    "url": "https://autocalls.ai/industries/legal",
+    "pass": 1
+   },
+   {
+    "quote": "67% won't leave voicemail",
+    "url": "https://autocalls.ai/industries/legal",
+    "pass": 1
+   },
+   {
+    "quote": "of potential clients won't leave a voicemail and call another attorney",
+    "url": "https://autocalls.ai/industries/legal",
+    "pass": 1
+   },
+   {
+    "quote": "Still have questions? Contact us",
+    "url": "https://autocalls.ai/industries/legal",
+    "pass": 1
+   },
+   {
+    "quote": "Still have questions? Contact us",
+    "url": "https://autocalls.ai/industries/car-dealership",
+    "pass": 1
+   },
+   {
+    "quote": "Voicemail or no answer",
+    "url": "https://autocalls.ai/industries/debt-collection",
+    "pass": 1
+   },
+   {
+    "quote": "of debtor contact attempts go to voicemail or no answer",
+    "url": "https://autocalls.ai/industries/debt-collection",
+    "pass": 1
+   },
+   {
+    "quote": "Still have questions? Contact us",
+    "url": "https://autocalls.ai/industries/debt-collection",
+    "pass": 1
+   },
+   {
+    "quote": "Human collectors cost $5–$15 per contact attempt, regardless of whether they reach the debtor or leave a voicemail. AI agents for debt collection cost $0.03–$0.27 per attempt (depending on call length and plan). At scale — thousands of accounts per month — the cost savings are overwhelming. A collector making 60 calls/day at $10/attempt costs $600/day. AI makes the same attempts for under $20. See",
+    "url": "https://autocalls.ai/industries/debt-collection",
+    "pass": 1
+   },
+   {
+    "quote": "have questions? Contact us",
+    "url": "https://autocalls.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Branded client emails",
+    "url": "https://autocalls.ai/white-label",
+    "pass": 1
+   },
+   {
+    "quote": "not answered? You can contact us at",
+    "url": "https://autocalls.ai/white-label",
+    "pass": 1
+   },
+   {
+    "quote": "Have a question? Contact us",
+    "url": "https://autocalls.ai/white-label",
+    "pass": 1
+   },
+   {
+    "quote": "Your own brand, domain, client logins and branded emails",
+    "url": "https://autocalls.ai/my-ai-front-desk-reseller-alternative",
+    "pass": 1
+   },
+   {
+    "quote": "No. Call records and recordings do not move between platforms, so download what you need first. Their help pages document call, text and voicemail log downloads.",
+    "url": "https://autocalls.ai/my-ai-front-desk-reseller-alternative",
+    "pass": 1
+   },
+   {
+    "quote": "Full: custom domain, email, branding, Stripe rebilling",
+    "url": "https://autocalls.ai/article/best-retell-alternative",
+    "pass": 1
+   },
+   {
+    "quote": "Custom domain, branded emails, Stripe rebilling, unlimited subaccounts. Launch your own AI calling platform in 24 hours.",
+    "url": "https://autocalls.ai/article/best-retell-alternative",
+    "pass": 1
+   },
+   {
+    "quote": ", with custom domain, branded emails, Stripe rebilling, unlimited subaccounts and dedicated partner support included. Starting from zero? See",
+    "url": "https://autocalls.ai/article/best-retell-alternative",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. The Agency White Label plan ($419/mo) includes custom domain, branded emails, Stripe rebilling, unlimited subaccounts, and dedicated partner support. Your clients never see the Autocalls brand.",
+    "url": "https://autocalls.ai/article/best-retell-alternative",
+    "pass": 1
+   },
+   {
+    "quote": "The Voice AI Playbook: 156 pages on launching a white-label voice AI agency, from picking a niche to landing your first 3 clients. It ships with a 20-slide customer pitch deck you can rebrand and present as your own (PowerPoint + PDF + rebrand guide). Free, delivered by email.",
+    "url": "https://autocalls.ai/article/best-retell-alternative",
+    "pass": 1
+   },
+   {
+    "quote": "Full: custom domain, email, branding, Stripe rebilling",
+    "url": "https://autocalls.ai/article/best-callfluent-alternative",
+    "pass": 1
+   },
+   {
+    "quote": "Custom domain, branded emails, Stripe rebilling, unlimited subaccounts. Callfluent only offers logo swap — Autocalls gives you a full platform.",
+    "url": "https://autocalls.ai/article/best-callfluent-alternative",
+    "pass": 1
+   },
+   {
+    "quote": "— system emails come from your domain",
+    "url": "https://autocalls.ai/article/best-callfluent-alternative",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. The Agency White Label plan ($419/mo) includes custom domain, branded emails, Stripe rebilling, unlimited subaccounts, and dedicated partner support. Your clients never see the Autocalls brand.",
+    "url": "https://autocalls.ai/article/best-callfluent-alternative",
+    "pass": 1
+   },
+   {
+    "quote": "The Voice AI Playbook: 156 pages on launching a white-label voice AI agency, from picking a niche to landing your first 3 clients. It ships with a 20-slide customer pitch deck you can rebrand and present as your own (PowerPoint + PDF + rebrand guide). Free, delivered by email.",
+    "url": "https://autocalls.ai/article/best-callfluent-alternative",
+    "pass": 1
+   },
+   {
+    "quote": "colors in the dashboard, get emails in your name, read white-labeled docs and put a widget",
+    "url": "https://autocalls.ai/white-label/whatsapp-voice-chat",
+    "pass": 1
+   },
+   {
+    "quote": "Client emails from your brand",
+    "url": "https://autocalls.ai/white-label/whatsapp-voice-chat",
+    "pass": 1
+   },
+   {
+    "quote": "of callers won't leave a voicemail — they just call the next business",
+    "url": "https://autocalls.ai/ai-receptionist",
+    "pass": 1
+   },
+   {
+    "quote": "Any business that gets phone calls benefits from an AI receptionist. Handle general inquiries, route calls to the right department, take messages, and ensure no customer is ever left on hold or sent to voicemail.",
+    "url": "https://autocalls.ai/ai-receptionist",
+    "pass": 1
+   },
+   {
+    "quote": "Still have questions? Contact us",
+    "url": "https://autocalls.ai/ai-receptionist",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us via the live chat",
+    "url": "https://docs.autocalls.ai/provisioning/supported-countries",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Yes. The AI supports 100+ languages with auto-detection — it identifies the caller's language within seconds and switches naturally mid-call. Critical for restaurants in tourist-heavy locations where French, Spanish, Mandarin, Japanese, or other languages represent a significant share of your guests.",
+    "url": "https://autocalls.ai/industries/restaurant",
+    "pass": 1
+   },
+   {
+    "quote": "完全なホワイトラベル対応: 代理店やSaaS事業者は、Autocalls.aiのプラットフォームを自社のロゴやドメインでカスタマイズし、独自のサービスとして顧客に再販できます",
+    "url": "https://skywork.ai/skypage/ja/autocaller-ai-guide/1985212028135854080",
+    "pass": 3
+   },
+   {
+    "quote": "マーケティング代理店・MSP事業者: ホワイトラベル機能を活用し、自社ブランドのAI電話サービスとしてクライアントに提供",
+    "url": "https://skywork.ai/skypage/ja/autocaller-ai-guide/1985212028135854080",
+    "pass": 3
+   },
+   {
+    "quote": "ホワイトラベル (White-Label): 代理店として、自社ブランドでサービスを提供できるか",
+    "url": "https://skywork.ai/skypage/ja/autocaller-ai-guide/1985212028135854080",
+    "pass": 3
+   },
+   {
+    "quote": "Autocalls.aiを選ぶべき人: 迅速な導入、グローバルな顧客対応、コストの予測可能性、そして自社ブランドでのサービス再販を重視する、あらゆる規模のビジネスや代理店",
+    "url": "https://skywork.ai/skypage/ja/autocaller-ai-guide/1985212028135854080",
+    "pass": 3
+   },
+   {
+    "quote": "アシスタントの役割を定義するプロンプトを、平易な日本語で入力します",
+    "url": "https://skywork.ai/skypage/ja/autocaller-ai-guide/1985212028135854080",
+    "pass": 3
+   },
+   {
+    "quote": "結論として、Autocalls.aiは「迅速な導入」「高品質な音声体験」「グローバルな言語対応」「透明性の高い価格設定」という強力な武器を手に、競争の激しいAI電話市場において、特に中小企業や非技術者、そして自社ブランドでのサービス展開を目指す代理店にとって、極めて魅力的な選択肢となっています",
+    "url": "https://skywork.ai/skypage/ja/autocaller-ai-guide/1985212028135854080",
+    "pass": 3
+   },
+   {
+    "quote": "営業・マーケティング代理店: 多数のクライアントのリード獲得・育成キャンペーンを効率的に管理し、ホワイトラベル機能で自社サービスとして提供したい代理店",
+    "url": "https://skywork.ai/skypage/ja/autocalls-ai-tools/1985521475286650880",
+    "pass": 3
+   },
+   {
+    "quote": "このセクションでは、「グローバルな主要競合」と「日本国内のソリューション」という2つの軸で、Autocalls.aiの立ち位置を客観的に分析します",
+    "url": "https://skywork.ai/skypage/ja/autocalls-ai-tools/1985521475286650880",
+    "pass": 3
+   },
+   {
+    "quote": "国内（日本市場）ソリューションとの比較 次に、日本国内でよく知られるAI電話・ボイスボットサービスと比較してみましょう",
+    "url": "https://skywork.ai/skypage/ja/autocalls-ai-tools/1985521475286650880",
+    "pass": 3
+   },
+   {
+    "quote": "出典: 各社公式サイト (2025-11-04) 日本語への特化度とサポート: 国内サービスは当然ながら、日本語の音声認識精度や、日本特有の言い回しへの対応に強みを持ちます",
+    "url": "https://skywork.ai/skypage/ja/autocalls-ai-tools/1985521475286650880",
+    "pass": 3
+   },
+   {
+    "quote": "また、導入サポートや問い合わせが日本語でスムーズに行える点は大きな安心材料です",
+    "url": "https://skywork.ai/skypage/ja/autocalls-ai-tools/1985521475286650880",
+    "pass": 3
+   },
+   {
+    "quote": "これらの比較から、Autocalls.aiの日本市場におけるポジショニングは明確になります",
+    "url": "https://skywork.ai/skypage/ja/autocalls-ai-tools/1985521475286650880",
+    "pass": 3
+   },
+   {
+    "quote": "日本語サポートの手厚さや円建て決済を最優先するなら国内サービスに軍配が上がります",
+    "url": "https://skywork.ai/skypage/ja/autocalls-ai-tools/1985521475286650880",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、「最新のAI技術をいち早く試したい」「多言語対応が必須」「世界中のSaaSと連携させたい」「代理店としてホワイトラベルでサービス展開したい」といったグローバル志向の強い企業にとっては、Autocalls.aiが非常に魅力的な選択肢となるでしょう",
+    "url": "https://skywork.ai/skypage/ja/autocalls-ai-tools/1985521475286650880",
+    "pass": 3
+   },
+   {
+    "quote": "（出典: Skywork.ai Review） Q2: 日本語には対応していますか？また、日本語の音声は自然ですか？ A: はい、100以上の言語に対応しており、日本語も含まれています",
+    "url": "https://skywork.ai/skypage/ja/autocalls-ai-tools/1985521475286650880",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "【2025年完全ガイド】autocaller ai「Autocalls.ai」とは？料金、使い... — AI電話自動化プラットフォーム「Autocalls.ai」で業務効率化を実現！使いやすいノーコード設計、透明な料金体系と多言語対応を詳しく解説します。",
+    "url": "https://skywork.ai/skypage/ja/autocaller-ai-guide/1985212028135854080",
+    "pass": 3
+   },
+   {
+    "quote": "Supported Countries - Autocalls — Autocalls.ai can provide phone numbers in any country. There are two ways to get a number: 1. Instant Provisioning Numbers in these regions are available directly from your dashboard: United States Canada United Kingdom Most Western European countries Australia New Zealand And more… Simply go to Phone Numbers in your dashboard and select from the dropdown. 2. Cust",
+    "url": "https://docs.autocalls.ai/provisioning/supported-countries",
+    "pass": 3
+   },
+   {
+    "quote": "AIツール「Autocalls.ai」徹底解説：機能、競合比較、活用法、そして... — Nov 6, 2025 · 次世代AI電話エージェント「Autocalls.ai」を徹底解説。ノーコードで自動化、業界比較、活用法を紹介し、ビジネス成長をサポートします。",
+    "url": "https://skywork.ai/skypage/ja/autocalls-ai-tools/1985521475286650880",
+    "pass": 3
+   },
+   {
+    "quote": "Autocalls.ai Revenue 2025: $220K Est. - getlatka.com — Sep 2, 2026 · Autocalls.ai 2025 estimated revenue: $220K. 2 employees. Industry: Voice AI Agents. Founded 2023. HQ: Romania. Updated Sep 2, 2026.",
+    "url": "https://getlatka.com/companies/autocalls.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Autocalls.ai - 2026 Company Profile & Competitors - Tracxn — Autocalls.ai - About the company Autocalls.ai is an unfunded company based in Bucharest (Romania), founded in 2023. It operates as a Provider of AI voice agents for automating phone calls. Autocalls.ai has not raised any funding yet. The company has 3223 active competitors, including 349 funded and 135 that have exited. Its top competito",
+    "url": "https://tracxn.com/d/companies/autocallsai/__UP1kowo9iFoBFfoXTeG7jc0ujwy14NARG3ENIfatmPI",
+    "pass": 3
+   },
+   {
+    "quote": "Autocalls.ai vs Spoke.ai: Revenue, Funding & Team Compared — Autocalls.ai generates $220K in revenue; Spoke.ai generates $220K. Autocalls.ai and Spoke.ai are close to the same size by revenue. The table below compares Autocalls.ai and Spoke.ai on funding, valuation, customers, team size and headquarters — every figure GetLatka has verified for each company.",
+    "url": "https://getlatka.com/companies/autocalls.ai/vs/spoke.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Autocalls AI - Crunchbase Company Profile & Funding — Autocalls.ai is a powerful AI voice platform that enables agencies, call centers, and SaaS companies to automate outbound and inbound customer calls. Leveraging advanced AI voice technology, Autocalls.ai allows users to create custom, branded call agents for lead generation, appointment scheduling, customer support, debt collection, and more.",
+    "url": "https://www.crunchbase.com/organization/autocalls-ai",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Autocalls.ai - LinkedIn Autocalls.ai offers AI voice agents for automated phone interactions, suitable for both inbound and outbound calls. These agents efficiently handle repetitive tasks like customer support and cold ...",
+    "url": "https://www.linkedin.com/company/autocalls-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Stefan Petrea - ⚡️ Building the fastest voice AI for phone ...Apostol Eusebiu - Founder, ApoCore AI · Websites and ...Steven Minnikin - Principal AI Architect | Agentic AI for ...OnlineJobs.PH hiring Autocalls.AI Virtual Assistant in ...#customersupport #ai #automation #businessinnovation # ... ⚡️ Building the fastest voice AI for phone calls @ Autocalls · 👉 With over a decade of experience in sof",
+    "url": "https://ro.linkedin.com/in/stefanpetrea",
+    "pass": 3
+   },
+   {
+    "quote": "Steven Minnikin - Principal AI Architect | Agentic AI for ...OnlineJobs.PH hiring Autocalls.AI Virtual Assistant in ...#customersupport #ai #automation #businessinnovation # ... Principal AI Architect | Agentic AI for regulated financial services, with human approval built in | MCP, Claude, RAG, LangGraph | Built Autocalls, a live UK investment platform | Founder, Minibit · I design, build and run",
+    "url": "https://uk.linkedin.com/in/steven-minnikin",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Autocalls.ai | Pipera - Facebook Dec 16, 2024 · Autocalls.ai, Pipera. 216 likes. Build and deploy no-code AI phone call agents to automate incoming and outgoing calls.",
+    "url": "https://www.facebook.com/61560819256569/",
+    "pass": 3
+   },
+   {
+    "quote": "Autocalls.ai | Pipera - Facebook Dec 16, 2024 · Autocalls.ai, Pipera. 162 likes · 38 talking about this. Build and deploy no-code AI phone call agents to automate incoming and outgoing calls.",
+    "url": "https://www.facebook.com/p/Autocallsai-61560819256569/",
+    "pass": 3
+   },
+   {
+    "quote": "Autocalls.ai | Pipera - Facebook Autocalls.ai, Pipera, Bucuresti, Romania. 128 likes · 4 talking about this. Build and deploy no-code AI phone call agents to automate incoming and outgoing calls.",
+    "url": "https://www.facebook.com/61560819256569/reels/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://autocalls.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://autocalls.ai/industries/home-services-and-hvac",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://autocalls.ai/industries/restaurant",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://autocalls.ai/industries/legal",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://autocalls.ai/industries/car-dealership",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://autocalls.ai/industries/debt-collection",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://autocalls.ai/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://autocalls.ai/white-label",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://autocalls.ai/synthflow-alternative",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://autocalls.ai/my-ai-front-desk-reseller-alternative",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://autocalls.ai/article/best-retell-alternative",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://autocalls.ai/article/best-callfluent-alternative",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://autocalls.ai/ai-voice-agent-pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://autocalls.ai/white-label/whatsapp-voice-chat",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://autocalls.ai/ai-receptionist",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://skywork.ai/skypage/ja/autocaller-ai-guide/1985212028135854080",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://docs.autocalls.ai/provisioning/supported-countries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://skywork.ai/skypage/ja/autocalls-ai-tools/1985521475286650880",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/Anthropic",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://saix.co.jp/anthropic-japan-entity/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vialtopartners.com/ja/home-page",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airesellerprogram.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.whitelabelcomm.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://resellaitools.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fusioncalling.com/whitelabel/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/autocalls.ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/autocallsai/__UP1kowo9iFoBFfoXTeG7jc0ujwy14NARG3ENIfatmPI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://acquirezy.com/organization/autocalls-ai",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/autocalls.ai#competitors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/autocalls-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ro.linkedin.com/in/stefanpetrea",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/steven-minnikin",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61560819256569/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Autocallsai-61560819256569/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61560819256569/reels/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/autocalls-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/autocalls-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Autocalls.ai 日本 導入",
+   "results": [
+    "https://autocalls.ai/",
+    "https://skywork.ai/skypage/ja/autocaller-ai-guide/1985212028135854080",
+    "https://docs.autocalls.ai/provisioning/supported-countries",
+    "https://skywork.ai/skypage/ja/autocalls-ai-tools/1985521475286650880",
+    "https://toolpotion.ai/ja/ai-apps/autocalls-voice-agent-platform",
+    "https://autocalls.ai/ai-call-center-software",
+    "https://autocall.app/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Autocalls.ai 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Anthropic",
+    "https://saix.co.jp/anthropic-japan-entity/",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://vialtopartners.com/ja/home-page",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.anthropic.com/news/opening-our-tokyo-office",
+    "https://insuremo.com/jp/about-us"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Autocalls.ai Japan",
+   "results": [
+    "https://autocalls.ai/country/japan",
+    "https://autocalls.ai/language/japanese",
+    "https://autocalls.ai/",
+    "https://autocalls.ai/demo",
+    "https://skywork.ai/skypage/ja/autocaller-ai-guide/1985212028135854080",
+    "https://aixies.com/products/autocalls-ai/",
+    "https://autocall.app/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Autocalls.ai manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Autocalls.ai white label OR reseller OR partner program",
+   "results": [
+    "https://airesellerprogram.com/",
+    "https://www.whitelabelcomm.com/",
+    "https://resellaitools.com/",
+    "https://www.fusioncalling.com/whitelabel/reseller-program",
+    "https://learn.microsoft.com/en-us/autopilot/partner-registration",
+    "https://resellaitools.com/top-10-ai-reseller-programs",
+    "https://www.articsledge.com/post/ai-reseller-programs"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Autocalls.ai founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/autocalls.ai",
+    "https://tracxn.com/d/companies/autocallsai/__UP1kowo9iFoBFfoXTeG7jc0ujwy14NARG3ENIfatmPI",
+    "https://acquirezy.com/organization/autocalls-ai",
+    "https://getlatka.com/companies/autocalls.ai/vs/spoke.ai",
+    "https://www.crunchbase.com/organization/autocalls-ai",
+    "https://www.crunchbase.com/organization/autocalls-ai/financial_details",
+    "https://exa.ai/exapedia/aircall"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Autocalls.ai",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/winracingclub",
+    "https://note.com/dashboard",
+    "https://note.com/hasekinn/n/nf8eeb167f0c6",
+    "https://note.com/hasekinn/n/naa72e2712887",
+    "https://note.com/amphib_enbion/n/nf81cd67844ec",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Autocalls.ai",
+   "results": [
+    "https://x.com/autocalls",
+    "https://x.com/hashtag/AutoCalls",
+    "https://x.com/SPLICESoftware/status/1167816668783009792",
+    "https://x.com/AzureLain/status/2068786344705282451",
+    "https://x.com/",
+    "https://x.com/YIsah16",
+    "https://x.com/Minotauromma"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Autocalls.ai",
+   "results": [
+    "https://www.linkedin.com/company/autocalls-ai",
+    "https://ro.linkedin.com/in/stefanpetrea",
+    "https://ro.linkedin.com/in/aeusebiu",
+    "https://uk.linkedin.com/in/steven-minnikin",
+    "https://www.linkedin.com/company/autocallaus",
+    "https://cd.linkedin.com/jobs/view/autocalls-ai-virtual-assistant-at-onlinejobs-ph-4426637179",
+    "https://www.linkedin.com/posts/autocalls-ai_in-a-world-where-time-is-money-businesses-activity-7170719926406529026-c1pi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Autocalls.ai",
+   "results": [
+    "https://www.facebook.com/61560819256569/",
+    "https://www.facebook.com/p/Autocallsai-61560819256569/",
+    "https://www.facebook.com/autocalls/",
+    "https://www.facebook.com/61560819256569/reels/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/61560819256569/videos/1127143845687699/",
+    "https://www.facebook.com/61560819256569/videos/1246093547114751/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Autocalls.ai note 社長",
+   "results": [
+    "https://autocalls.ai/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.linkedin.com/company/autocalls-ai",
+    "https://autocalls.ai/contact",
+    "https://tracxn.com/d/companies/autocallsai/__UP1kowo9iFoBFfoXTeG7jc0ujwy14NARG3ENIfatmPI",
+    "https://note.com/claudeceo",
+    "https://note.com/agent_works_jp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Autocalls.ai X 投稿",
+   "results": [
+    "https://autocalls.ai/",
+    "https://x.com/autocalls",
+    "https://github.com/Autocalls/",
+    "https://www.linkedin.com/company/autocalls-ai",
+    "https://autocalls.ai/integrations",
+    "https://x.com/CA_A15688093/status/2126275120897691815",
+    "https://automate.autocalls.ai/sign-in"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部23頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部23頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部23頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部23頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部23頁・検索12回）"
+ }
+}

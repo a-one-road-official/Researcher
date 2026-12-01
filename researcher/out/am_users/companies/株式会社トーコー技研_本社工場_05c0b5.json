@@ -1,0 +1,618 @@
+{
+ "name": "株式会社トーコー技研 本社工場",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T07:36:27.496117+00:00",
+ "official_url": "http://www.tohkoh-giken.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "第１工場：栃木県足利市多田木町128 第２工場：栃木県足利市寺岡町440",
+    "url": "https://www.tohkoh-giken.co.jp/company-overview/gaiyo",
+    "pass": 1
+   },
+   {
+    "label": "住所 必須",
+    "value": "郵便番号 都道府県 北海道 青森県 岩手県 宮城県 秋田県 山形県 福島県 茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県 新潟県 富山県 石川県 福井県 山梨県 長野県 岐阜県 静岡県 愛知県 三重県 滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県 鳥取県 島根県 岡山県 広島県 山口県 徳島県 香川県 愛媛県 高知県 福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県 沖縄県 住所",
+    "url": "https://www.tohkoh-giken.co.jp/recruit",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "電話(代表)",
+    "value": "0284-91-3700",
+    "url": "https://www.tohkoh-giken.co.jp/company-overview/gaiyo",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役会長　澁澤　享 代表取締役社長　澁澤　岳",
+    "url": "https://www.tohkoh-giken.co.jp/company-overview/gaiyo",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "83名　（直近年度のデータ）",
+    "url": "https://www.tohkoh-giken.co.jp/company-overview/gaiyo",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "第１工場",
+    "value": "栃木県足利市多田木町128",
+    "url": "https://www.tohkoh-giken.co.jp/company-overview/gaiyo",
+    "pass": 1
+   },
+   {
+    "label": "第２工場",
+    "value": "栃木県足利市寺岡町440",
+    "url": "https://www.tohkoh-giken.co.jp/company-overview/gaiyo",
+    "pass": 1
+   },
+   {
+    "label": "第１工場",
+    "value": "工場敷地 10,164㎡ 工場建物 3,120㎡",
+    "url": "https://www.tohkoh-giken.co.jp/company-overview/gaiyo",
+    "pass": 1
+   },
+   {
+    "label": "第２工場",
+    "value": "工場敷地 2,970㎡ 工場建物 1,000㎡",
+    "url": "https://www.tohkoh-giken.co.jp/company-overview/gaiyo",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "試作から、金型製作、プレス量産、専用加工機、溶接、切削、組立工程まで一貫した生産体制を構築しております",
+    "url": "https://www.tohkoh-giken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金属試作品加工 | 営業案内 | トーコー技研",
+    "url": "https://www.tohkoh-giken.co.jp/business-guide/kinzokushisaku",
+    "pass": 1
+   },
+   {
+    "quote": "試作、量産、ASSY工程まで、お客様の様々なニーズにお応え致します",
+    "url": "https://www.tohkoh-giken.co.jp/product/annnai",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "弊社は、1957年（昭和32年）にプレス金型製作メーカーとして創業いたしました",
+    "url": "https://www.tohkoh-giken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から、金型製作、プレス量産、専用加工機、溶接、切削、組立工程まで一貫した生産体制を構築しております",
+    "url": "https://www.tohkoh-giken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金属プレス金型・金属加工・金属プレスについてのお困りごとは、是非、株式会社トーコー技研にご相談下さい",
+    "url": "https://www.tohkoh-giken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス用金型の設計と製作なら、お任せ下さい",
+    "url": "https://www.tohkoh-giken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、自動車産業部品での売り上げ比率が約60％を占めています",
+    "url": "https://www.tohkoh-giken.co.jp/product/annnai",
+    "pass": 1
+   },
+   {
+    "quote": "プレス量産品以外にも金型の販売、生産設備の販売も行っております",
+    "url": "https://www.tohkoh-giken.co.jp/product/annnai",
+    "pass": 1
+   },
+   {
+    "quote": "厚板深絞り加工、成型品においても自社金型にて実現可能です",
+    "url": "https://www.tohkoh-giken.co.jp/product/annnai",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型製品であれば家電製品、電子製品問わず、",
+    "url": "https://www.tohkoh-giken.co.jp/product/annnai",
+    "pass": 1
+   },
+   {
+    "quote": "澁澤敏治が足利市栄町にプレス用金型製作所「丸敏鉄工所」を設立",
+    "url": "https://www.tohkoh-giken.co.jp/company-overview/gaiyo",
+    "pass": 1
+   },
+   {
+    "quote": "(大型プレス機導入・PMX-300及びロボット搬送プレスライン導入)",
+    "url": "https://www.tohkoh-giken.co.jp/company-overview/gaiyo",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット搬送プレスライン新設（200t 3台ライン）",
+    "url": "https://www.tohkoh-giken.co.jp/company-overview/gaiyo",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット搬送5台ラインの搬送ロボットを更新",
+    "url": "https://www.tohkoh-giken.co.jp/company-overview/gaiyo",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット搬送プレスライン（200t 3台ライン）を5台ラインへ編成",
+    "url": "https://www.tohkoh-giken.co.jp/company-overview/gaiyo",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット搬送プレスラインの連結化 950tライン+950tライン 計1900t",
+    "url": "https://www.tohkoh-giken.co.jp/company-overview/gaiyo",
+    "pass": 1
+   },
+   {
+    "quote": "自社設計・施工の多軸ロボットプレスラインを新設",
+    "url": "https://www.tohkoh-giken.co.jp/company-overview/gaiyo",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型・専用加工機・治具 | 営業案内 | トーコー技研",
+    "url": "https://www.tohkoh-giken.co.jp/business-guide/presskana",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作からスタートした当社は社内で生産する金型はもちろん、金型販売も行っております",
+    "url": "https://www.tohkoh-giken.co.jp/business-guide/presskana",
+    "pass": 1
+   },
+   {
+    "quote": "順送金型、ロボット搬送ライン金型、トランスファー金型など、多数の製作実績がございます",
+    "url": "https://www.tohkoh-giken.co.jp/business-guide/presskana",
+    "pass": 1
+   },
+   {
+    "quote": "金型の製作をご検討の際は、是非お問合せくださいませ",
+    "url": "https://www.tohkoh-giken.co.jp/business-guide/presskana",
+    "pass": 1
+   },
+   {
+    "quote": "例えば、金型の設計・製作工程ではCAE解析を駆使し、最善な工程と新たな工法を追求し、品質課題の未然防止に取り組んでおります",
+    "url": "https://www.tohkoh-giken.co.jp/business-guide/quality",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作設備 | 設備一覧 | トーコー技研",
+    "url": "https://www.tohkoh-giken.co.jp/equipment-list/kinzoku",
+    "pass": 1
+   },
+   {
+    "quote": "AIDA(搬送ロボットORII RHQ120L1 )",
+    "url": "https://www.tohkoh-giken.co.jp/equipment-list/seizo",
+    "pass": 1
+   },
+   {
+    "quote": "AIDA(搬送ロボットORII RHN120L1)",
+    "url": "https://www.tohkoh-giken.co.jp/equipment-list/seizo",
+    "pass": 1
+   },
+   {
+    "quote": "AIDA(搬送ロボットORII RYN120L1 )",
+    "url": "https://www.tohkoh-giken.co.jp/equipment-list/seizo",
+    "pass": 1
+   },
+   {
+    "quote": "CO2ロボット溶接機",
+    "url": "https://www.tohkoh-giken.co.jp/equipment-list/seizo",
+    "pass": 1
+   },
+   {
+    "quote": "自動車ボディーや、足回り、エンジン等に使われる部品",
+    "url": "https://www.tohkoh-giken.co.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "生産ラインのロボットの設置・調整等も自社で手掛けております",
+    "url": "https://www.tohkoh-giken.co.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "例えば、弊社で作っている自動車部品が1つでも欠けると自動車は完成しません",
+    "url": "https://www.tohkoh-giken.co.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "2022年の半導体不足の中も、2024年以降の米国の関税騒動の中でも安定した経営ができております",
+    "url": "https://www.tohkoh-giken.co.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "コロナ禍や半導体不足の環境下においても業績維持ができております",
+    "url": "https://www.tohkoh-giken.co.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "金属プレス5名・機械検査2名・金型製作技能士1名・治工具仕上げ1名・フライス盤1名",
+    "url": "https://www.tohkoh-giken.co.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "金属プレス金型・金属加工・金属プレスのことなら当社にお任せください！",
+    "url": "https://mono.ipros.com/company/detail/2067582/category/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、自動車産業部品での売り上げ比率が約60％を占めており、",
+    "url": "https://mono.ipros.com/company/detail/2067582/category/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "住宅用換気口製品 建築部品 照明部品 etc",
+    "url": "https://www.tohkoh-giken.co.jp/business-guide/press",
+    "pass": 1
+   },
+   {
+    "quote": "● 下記加工につきましてはサプライヤー様に委託し、当社製品と併せてご対応しております",
+    "url": "https://www.tohkoh-giken.co.jp/business-guide/press",
+    "pass": 1
+   },
+   {
+    "quote": "プレス製品との加締め、組付け等のアッセンブリ対応品",
+    "url": "https://www.tohkoh-giken.co.jp/business-guide/press",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工、溶接加工、切削等の2次加工も、製品内容により外部委託検討をさせて頂いております",
+    "url": "https://www.tohkoh-giken.co.jp/business-guide/press",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工部品から、複雑形状品、深絞り製品",
+    "url": "https://www.tohkoh-giken.co.jp/product/annnai",
+    "pass": 1
+   },
+   {
+    "quote": "従来、焼結品や切削品でしかできなかった製品のプレス化を提案致します",
+    "url": "https://www.tohkoh-giken.co.jp/product/annnai",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型製品であれば家電製品、電子製品問わず、",
+    "url": "https://www.tohkoh-giken.co.jp/product/annnai",
+    "pass": 1
+   },
+   {
+    "quote": "住宅用換気口製品 建築部品 照明部品 etc",
+    "url": "https://www.tohkoh-giken.co.jp/business-guide/presskana",
+    "pass": 1
+   },
+   {
+    "quote": "製品品質を磨くため、常に生産技術の向上に取り組んでおります",
+    "url": "https://www.tohkoh-giken.co.jp/business-guide/quality",
+    "pass": 1
+   },
+   {
+    "quote": "マンションや、戸建てに使われる吸排気口の製品",
+    "url": "https://www.tohkoh-giken.co.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "幅広い業界の製品を手掛けているため、1つの業界が不調でも影響が少ないのが強みです",
+    "url": "https://www.tohkoh-giken.co.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "トーコー技研の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2067582/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2067582/category/",
+    "pass": 3
+   },
+   {
+    "quote": "精密加工部品から、複雑形状品、深絞り製品、アルミ、ステンレスの",
+    "url": "https://mono.ipros.com/company/detail/2067582/category/",
+    "pass": 3
+   },
+   {
+    "quote": "プレス化製品など製品の立ち上がりから量産、ASSY工程まで、",
+    "url": "https://mono.ipros.com/company/detail/2067582/category/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "CAM(3D)",
+    "url": "https://www.tohkoh-giken.co.jp/equipment-list/sekkei",
+    "pass": 1
+   },
+   {
+    "quote": "PAM-STAM 2G",
+    "url": "https://www.tohkoh-giken.co.jp/equipment-list/sekkei",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.tohkoh-giken.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohkoh-giken.co.jp/business-guide/press",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohkoh-giken.co.jp/business-guide/kinzokushisaku",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohkoh-giken.co.jp/product/annnai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohkoh-giken.co.jp/lineup_category/kako",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohkoh-giken.co.jp/company-overview/gaiyo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohkoh-giken.co.jp/company-overview/access",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohkoh-giken.co.jp/business-guide/presskana",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohkoh-giken.co.jp/business-guide/quality",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohkoh-giken.co.jp/equipment-list/kinzoku",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohkoh-giken.co.jp/equipment-list/sekkei",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohkoh-giken.co.jp/equipment-list/seizo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohkoh-giken.co.jp/equipment-list/kensa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohkoh-giken.co.jp/company-overview/soshikizu",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohkoh-giken.co.jp/recruit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohkoh-giken.co.jp/skill_pickup/430",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.tohkoh-giken.co.jp/wp/wp-content/uploads/2017/08/product01_large.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tohkoh-giken.co.jp/wp/wp-content/uploads/2025/12/company_gaiyo01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tohkoh-giken.co.jp/wp/wp-content/uploads/2025/12/company_gaiyo02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2067582/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohkohpro.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.metal-toko.co.jp/contact/inquiry.html",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "トーコー技研 本社工場 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/2067582/category/",
+    "http://www.tohkoh-giken.co.jp/",
+    "https://www.tohkoh-giken.co.jp/product/annnai",
+    "https://ja.nc-net.or.jp/company/72187/",
+    "https://ja.nc-net.or.jp/company/72187/product/",
+    "https://mono.ipros.com/company/detail/2067582/catalog/",
+    "https://www.sbic.co.jp/investeecompany/detail/index.php?id=2137"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "トーコー技研 本社工場 会社概要 事業内容",
+   "results": [
+    "https://www.tohkoh-giken.co.jp/company-overview/gaiyo",
+    "http://www.tohkoh-giken.co.jp/",
+    "https://www.tohkohpro.com/company/",
+    "https://www.toko-ss.co.jp/400_company/outline.php",
+    "https://www.atengineer.com/pr/tohkoh-giken/company",
+    "https://www.toko-corp.co.jp/corporate/outline/",
+    "https://www.metal-toko.co.jp/company/profile.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "トーコー技研 本社工場 お問い合わせ メール",
+   "results": [
+    "https://www.tohkoh-giken.co.jp/company-overview/contact-us",
+    "http://www.tohkoh-giken.co.jp/",
+    "https://www.metal-toko.co.jp/contact/inquiry.html",
+    "https://www.tokoc.co.jp/soken/mail.html",
+    "https://toko-c.co.jp/contact/",
+    "https://www.toko-corp.co.jp/contact/",
+    "https://k-toko.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com トーコー技研 本社工場",
+   "results": [
+    "https://note.com/tokon_insights/n/nfe01c4c8a0c6",
+    "https://note.com/tohkoh",
+    "https://note.com/takumigiken/m/m549b80e867c0",
+    "https://note.com/hikinojinji/n/ndc79f4ee7fb8",
+    "https://note.com/888x/n/n5192d1b51293",
+    "https://note.com/semicontimes/n/n0ec8962447d2",
+    "https://note.com/tkk_tech/n/nbf2ce9a829ae"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com トーコー技研 本社工場",
+   "results": [
+    "https://jf.x.com/images/media-preview/2122208040334037089",
+    "https://x.com/tokokagawa",
+    "https://x.com/TOKO_cp",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/TOHKON_official",
+    "https://x.com/ACTOKO1",
+    "https://x.com/to__ko"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com トーコー技研 本社工場",
+   "results": [
+    "https://www.linkedin.com/in/john-danka-65b28614",
+    "https://ch.linkedin.com/in/melissa-mulholland",
+    "https://uk.linkedin.com/in/ed-hanson-364bb811",
+    "https://jp.linkedin.com/company/（株）ワコー技研",
+    "https://jp.linkedin.com/in/inoue-yasuaki-558902369",
+    "https://www.linkedin.com/jobs/sports-2027-internships-jobs",
+    "https://hu.linkedin.com/in/judit-csenge-vizi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com トーコー技研 本社工場",
+   "results": [
+    "https://www.facebook.com/株式会社トーコー技研-102450991889027/",
+    "https://www.facebook.com/トーコー技研-100458796786012/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/toko.cp/",
+    "https://www.facebook.com/トーコー-121581754582512/",
+    "https://www.facebook.com/toko.funpages/",
+    "https://www.facebook.com/people/株式会社トーコー/100054598293029/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "トーコー技研 本社工場 note 社長",
+   "results": [
+    "https://www.tohkoh-giken.co.jp/company-overview/gaiyo",
+    "http://www.tohkoh-giken.co.jp/",
+    "https://compalyze.co.jp/company/1060001018910",
+    "https://www.jdmia.or.jp/srvchg/search/member.php?C_ID=798",
+    "https://www.metal-toko.co.jp/company/profile.html",
+    "https://www.metal-toko.co.jp/company/message.html",
+    "https://www.toko-ss.co.jp/400_company/president.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "トーコー技研 本社工場 X 投稿",
+   "results": [
+    "http://www.tohkoh-giken.co.jp/",
+    "https://mono.ipros.com/en/company/detail/2067582/",
+    "https://www.tohkoh-giken.co.jp/author/tohkoh",
+    "https://x.com/TOKO_cp",
+    "https://k-toko.com/",
+    "https://x.com/tnfee_2nd/status/2106215154136605032",
+    "https://www.toko-corp.co.jp/corporate/outline/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式16頁／PDF・画像3件／外部3頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式16頁／PDF・画像3件／外部3頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式16頁／PDF・画像3件／外部3頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式16頁／PDF・画像3件／外部3頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式16頁／PDF・画像3件／外部3頁・検索9回）"
+ }
+}
